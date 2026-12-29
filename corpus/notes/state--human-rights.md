@@ -17,3 +17,14 @@ Part of `corpus/notes/state.md`, which names the other parts.
 - **Wording to compare with the authentic text before a finding rests on it**: Covenant čl. 9 st. 2 (charge 'pismenim putem'), čl. 9 st. 5 (no 'unlawful' before arrest), čl. 2 st. 3 ('žalba' for remedy); Convention čl. 2 st. 1
   (still prints the death penalty, which Protocols 6 and 13 abolish), čl. 13 ('pravni lijek' without 'djelotvorni', which only the heading has), čl. 28 st. 3, čl. 47 st. 2 and 3. The norm's `action` says so.
 - The candidate search follows in MH-2084 (within themselves, criminal and misdemeanour procedure). Against the laws on foreigners, associations, defamation and gatherings it was done in MH-2085 (BIH-3371 to BIH-3385 without 3379 and 3384).
+
+## Convention 108 on personal data and its protocols (MH-2853)
+
+- **What binds**: Convention 108 (`konvencija-za-zastitu-lica-s-obzirom-na-automatsku-obradu-licnih-podataka`) and the Additional Protocol ETS 181 (`dodatni-protokol-uz-konvenciju-za-zastit…`), both since 2006. CETS 223 (`protokol-kojim-se-mijenja-i-dopunjuje-ko…`) is
+  ratified but not in force; do not use it as binding law. BiH is reported to apply it early towards Parties that declared the same (čl. 37 st. 3), but the declaration was not read. The amendments of 1999 are not shown to be in force.
+- **Addressee**: `state party (strana, Strana-potpisnica)`. Most articles order the state to put principles into its law (čl. 4, 10): against the state law 12/25 ask whether that law gives less than čl. 5 to 8, and
+  whether an exception meets čl. 9 st. 2. Čl. 11 allows more protection, so a stricter domestic rule is no conflict. A higher rank does not settle a pair (`docs/method/conflicts.md`).
+- **Citing**: Convention čl. 12 prints '1.' twice: cite the second as the act's second paragraph and say so. Čl. 2 and 5 have points without letters. Convention čl. 13 to 27 use other terms than čl. 1 to 11 for the same things.
+- **CETS 223**: 'st. N' is the Protocol's paragraph; the articles of the amended Convention stand quoted inside it (its čl. 7 holds the new čl. 5, čl. 17 the new čl. 14, čl. 19 the new čl. 15).
+- **Wording**: a translation with slips (list in `meta.json`); compare the English text before a finding rests on one word.
+- **Next**: norms in MH-2914, candidate search against the state law 12/25 in MH-2915. The amendments of 1999 are not extracted: not shown to be in force, and they only name the European Communities in procedural articles.

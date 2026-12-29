@@ -207,6 +207,27 @@ FBiH Krivični zakon čl. 363 st. 1 is the provision that led to it. Read on 202
 
 - **Amendments**: act lists 2025–2026 (`gazette_toc.py --gazette bih --match 'LICNIH PODATAKA'`, 2026-12-25) show none. Not checked: 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
 
+## Council of Europe treaties on personal data (MH-2853)
+
+`scripts/corpus/data_protection_treaties.py` (`--offline` uses `raw/`; its corrections of the text layer are in `data_protection_treaties_fixes.json`). Full URLs in each `meta.json`.
+
+| Treaty | Međunarodni ugovori | Status |
+|---|---|---|
+| Convention 108 (ETS 108), 1981 | consent 3/04 (62/04), ratification 7/04, item 52 | **Ingested** (27 articles); in force for BiH since 2006 |
+| Its amendments of 15 June 1999 (accession of the European Communities) | the same decision | **Ingested** as an act of its own (6 articles); not shown to be in force |
+| Additional Protocol (ETS 181), 2001 | consent 3/04 (61/04), ratification 7/04, item 51 | **Ingested** (3 articles); in force for BiH since 2006 |
+| Amending Protocol (CETS 223), 2018 | consent 5/22, ratification 7/22, item 52 | **Ingested** (40 articles and the Dodatak); **not in force** on 2026-12-29 |
+
+- **Source**: the act pages have only the decisions; the texts are in the free PDFs of the whole issues (`PdfDownload?BrojIzdanja=7&NivoIzdavanja_FK=7&GodinaIzdanja=2004`, `…2022`), three language editions one after
+  another, the Bosnian first. 7/04 is in the old Latin YU font; 7/22 gives č, ž, đ as 'ĉ', 'ţ', 'Ċ'. The English originals (`rm.coe.int/1680078b37`, `1680080626`, `16808ac918`) were read next to them.
+- **CETS 223 in force?** No. Čl. 37 asks for all Parties or, from 11 October 2023, for 38; the Convention's Committee counted 34 in June 2026 (`rm.coe.int/t-pd-2026-50rapabr-en/48802c2217`; the last was Moldova, 15 May 2026),
+  and web searches of 2026-12-29 found no later one.
+- **Early application by BiH**: a notice on coe.int says that BiH handed over its instrument on 7 July 2023 and is 'among the five State Parties already applying the provisions of the amending Protocol' (čl. 37 st. 3: only
+  towards Parties with the same declaration). Read only as a search engine quotes it. The declaration was not found.
+- **Dates for BiH**: coe.int gives 1 July 2006 for the Convention (as a search engine quotes it), eucrim.eu gives 1 June 2006 for ETS 181. The two do not fit together well, and the Treaty Office's list was not readable.
+- **Not readable**: coe.int (treaty lists, reservations and declarations, country pages) answers automated requests with 403; web.archive.org was offline on the day; treatydatabase.overheid.nl gave 404 for the two treaty numbers tried.
+- **Amendments and denunciation**: act lists of Međunarodni ugovori 2001–2026 (`gazette_toc.py --gazette mu --match PODATAKA`, 2026-12-29) name no other act on these treaties; issues not checked are in `meta.json`.
+
 ## Data protection laws (MH-104)
 
 Searched on 2026-12-26 for a law on personal data below the state level: **none found**, so nothing was ingested. The state Zakon o zaštiti ličnih podataka 12/25 ("Personal data protection law (MH-1424)" above)

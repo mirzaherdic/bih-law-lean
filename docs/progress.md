@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2853 · Ingested Council of Europe Convention 108, its amendments of 1999, the Additional Protocol ETS 181 (Međunarodni ugovori 7/04) and the Amending Protocol CETS 223 (7/22; not in force: 34 of 38 ratifications); filed MH-2914 and MH-2915
 - 2026-12-29 · MH-2834 · RS laws on domestic violence, cultural goods, nature protection, weapons and hunting ingested (452 articles, two with their amendments applied); extraction and search filed
 - 2026-12-29 · MH-2822 · Ingested the state law on international legal assistance in criminal matters (53/09 with 58/13 applied, 106 articles) and the law on the application of the Rome Statute (84/09, 41 articles); 1 lint entry; extraction and candidate search filed
 - 2026-12-29 · MH-2823 · Ingested seven FBiH acts on confiscation of proceeds of crime and on corruption and organised crime: laws 71/14 and 59/14, rulebook 5/16 with 106/21, decrees 49/22 and 95/24, instruction 57/16, decision 60/16 (180 articles or points); lint: no errors; norm extraction (MH-2898) and candidate search filed.
