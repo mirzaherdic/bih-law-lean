@@ -89,6 +89,8 @@ Printed forms of a rulebook (MH-1739) are entries named as printed (`"Obrazac br
 
 Annexes printed as tables (MH-462). An annex entry whose paragraphs are table rows, their cells joined by " | " (the RS List of medical devices, `Prilog 1`, MH-456), is cited in `norms.jsonl` by row and by note: `Prilog 1 tač. 5.2.3` is the row numbered "3." under the last group or subgroup title printed above it ("5.2. Ортодонски апарат"), and `Prilog 1 napomena 1.1.2` the paragraph printed over the table's width after the rows of 1.1.2. A row number printed again under the same title gets `@2` (`Prilog 1 tač. 1.6.1@2`: the rows the List starts again at "1." after the note under 1.6, with no title of their own). Header rows (whose first cell is no row number) and titles are not cited. Ids are `#prilog-1-t5.2.3`, `#prilog-1-n1.1.2` (further norms `.2`, …); the whole entry is `Prilog 1` (`#prilog-1`). `check_norms.annex_units` reads the rows and notes. A table annex that any norm cites needs a norm on each row and note, in the annex's order; `coverage.py` leaves annex entries out. Findings cite a row the same way (`check_findings.py`).
 
+Annex entries called `Tabela I.1` (table I, list 1; ids `#tabela-I-1`, `#tabela-I-1-t5`): `notes/state--health.md`, MH-3087.
+
 Unnumbered rows: `notes/fbih--labour-and-civil-service.md`, MH-1093; `notes/fbih--health.md`, MH-1177.
 
 International treaties (MH-244) go under the legal order that ratified them (`state`) with rank `law`, as the schema has

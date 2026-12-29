@@ -246,6 +246,12 @@ class CheckNorms(unittest.TestCase):
         self.assertTrue(check_norms.ANNEX.fullmatch("Lista A"))
         self.assertIsNone(check_norms.ANNEX.fullmatch("Lista AB"))
 
+    def test_annex_called_a_table(self):   # MH-3087: "Tabela I.1" (table I, list 1) of the state List of narcotic drugs
+        row = check_norms.ANNEX.fullmatch("Tabela II.1 tač. 65")
+        self.assertEqual((row["name"], row["key"], check_norms.annex_id(row)), ("Tabela II.1", "65", "tabela-II-1-t65"))
+        self.assertEqual(check_norms.annex_id(check_norms.ANNEX.fullmatch("Tabela IV")), "tabela-IV")
+        self.assertIsNone(check_norms.ANNEX.fullmatch("Tabela 1"))
+
     def test_annex_called_a_list(self):   # MH-1024: "Lista A" of the state Pravilnik o izdavanju diplomatskih pasoša
         annex = {"article": "Lista A", "heading": "", "paragraphs": ["1. Predsjedavajući Predsjedništva BiH", "2. Članovi"]}
         (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [annex]))

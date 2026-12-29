@@ -55,7 +55,7 @@ ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?(?:dž|lj|nj|(?P<dbl>[a-z])(?P
 # calls a list: "Lista A" (diplomatic passports, MH-1024), "Lista" (state-capital companies, MH-80); the only annex, without a number: "Prilog", "Prilog tač. 1.3.1"
 # (its printed point: Kanton Sarajevo accessibility decree 5/00, MH-1211); an amendment to a constitution kept as an entry, "Amandman CX", and the
 # operative text of the decision that enacts it, "odluka" (MH-2327); a printed form of a rulebook: "Obrazac broj 3" (MH-1739), "Obrazac 1" (MH-1791), "Obrazac ZOPP-I" (MH-2884), "Obrazac 5a" (MH-2945).
-ANNEX = re.compile(r"(?P<name>(?:Prilog|Aneks)(?: (?:\d+|[IVX]+))?|Lista(?: [A-Z])?|Program|Kriterij(?:i|umi)|Dodatak|Obrazac(?:(?: broj)? \d+[a-z]?| [A-Z]+(?:-[IVX]+)?)?|Amandman [IVXLC]+|odluka)(?: (?P<kind>tač\.(?= )|napomena)(?: (?P<key>\d+(?:\.\d+)*(?:@\d+)?)|(?<=napomena)(?P<again>@\d+)?))?")
+ANNEX = re.compile(r"(?P<name>(?:Prilog|Aneks)(?: (?:\d+|[IVX]+))?|Lista(?: [A-Z])?|Tabela [IVX]+(?:\.\d+)?|Program|Kriterij(?:i|umi)|Dodatak|Obrazac(?:(?: broj)? \d+[a-z]?| [A-Z]+(?:-[IVX]+)?)?|Amandman [IVXLC]+|odluka)(?: (?P<kind>tač\.(?= )|napomena)(?: (?P<key>\d+(?:\.\d+)*(?:@\d+)?)|(?<=napomena)(?P<again>@\d+)?))?")
 ANNEX_ROW = re.compile(r"(\d+)\.")                                     # first cell of a table row: "3."
 ANNEX_TITLE = re.compile(r"(\d+(?:\.\d+)*)\.?\s*[^\W\d_]")             # "5.2. Ортодонски апарат", "1.4.1 Орт…", "1.3.2.1.1.Орт…"
 ANNEX_POINT = re.compile(r"(\d+(?:\.\d+)+)\.?\s")                      # a point of an annex printed as text: "1.3.1. Rampom …"
@@ -207,7 +207,7 @@ def annex_id(match: re.Match, points: bool = False) -> str:
     """The id of an annex reference; the numbers of a point are joined by "-" ("prilog-t1-3-1"), so that the second norm
     of point 1.3 ("prilog-t1-3.2") is not read as point 1.3.2."""
     kind, _, name = match["name"].replace("Obrazac broj", "Obrazac-broj").partition(" ")   # "#obrazac-broj-3" (MH-1739)
-    base = f"{kind.lower()}-{name}" if name else kind.lower()
+    base = f"{kind.lower()}-{name.replace('.', '-')}" if name else kind.lower()   # "#tabela-I-1" (MH-3087)
     if match["kind"]:
         key = match["key"] or match["again"] or ""   # "Prilog napomena@2": a note under no numbered title (MH-1571)
         base += ("-t" if match["kind"] == "tač." else "-n") + (key.replace(".", "-") if points else key)

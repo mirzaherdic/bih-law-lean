@@ -5640,6 +5640,74 @@
   "found_in": "MH-3052"
  },
  {
+  "id": "LINT-00546",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga",
+  "article": "čl. 63",
+  "quote": "(član 22., stav (3))",
+  "target": "čl. 22 st. 3",
+  "target_act": "state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga",
+  "target_article": "čl. 22",
+  "target_paragraph": 3,
+  "evidence": "state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga čl. 22 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StateZakonOSprecavanjuISuzbijanjuZloupotrebeOpojnihDroga.lint_00546",
+  "found_in": "MH-3087"
+ },
+ {
+  "id": "LINT-00547",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga",
+  "article": "čl. 74",
+  "quote": "stavu (4) ovog člana",
+  "target": "čl. 74 st. 4",
+  "target_act": "state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga",
+  "target_article": "čl. 74",
+  "target_paragraph": 4,
+  "evidence": "state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga čl. 74 has 3 paragraph(s) (numbered 1 to 3).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOSprecavanjuISuzbijanjuZloupotrebeOpojnihDroga.lint_00547",
+  "found_in": "MH-3087"
+ },
+ {
+  "id": "LINT-00548",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga",
+  "article": "čl. 83",
+  "quote": "stava (1) tačke 1) do 7) i 10) ovog člana",
+  "target": "čl. 83 st. 1 tač. 7",
+  "target_act": "state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga",
+  "target_article": "čl. 83",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "7"
+  },
+  "evidence": "state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga čl. 83 st. 1 lists 5 numbered points (1, 2, 3, 4, 5) and no point 7.",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOSprecavanjuISuzbijanjuZloupotrebeOpojnihDroga.lint_00548",
+  "found_in": "MH-3087"
+ },
+ {
+  "id": "LINT-00549",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga",
+  "article": "čl. 83",
+  "quote": "stava (1) tačke 1) do 7) i 10) ovog člana",
+  "target": "čl. 83 st. 1 tač. 10",
+  "target_act": "state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga",
+  "target_article": "čl. 83",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "10"
+  },
+  "evidence": "state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga čl. 83 st. 1 lists 5 numbered points (1, 2, 3, 4, 5) and no point 10.",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOSprecavanjuISuzbijanjuZloupotrebeOpojnihDroga.lint_00549",
+  "found_in": "MH-3087"
+ },
+ {
   "id": "LINT-00550",
   "category": "repeated_word",
   "act": "state/pravilnik-o-nacinu-prijavljivanja-prikupljanja-i-pracenja-nezeljenih-reakcija-na-lijekove",

@@ -46,6 +46,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Central Election Commission by-laws on candidacy, ballot order and media (MH-2927) | `notes/state--elections.md` |
 | Central Election Commission by-laws on polling station committees and election commissions, 2026 (MH-2929) | `notes/state--elections.md` |
 | Central Election Commission by-laws on mandates, indirect elections, dormant mandates and declarations of assets (MH-2928) | `notes/state--elections.md` |
+| Narcotic drugs (MH-3087) | `notes/state--health.md` |
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `notes/state--human-rights.md` |
 | The conventions on the rights of the child, against torture and on racial discrimination, with protocols (MH-2871) | `notes/state--human-rights.md` |
 | Convention 108 on personal data and its protocols (MH-2853) | `notes/state--human-rights.md` |

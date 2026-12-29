@@ -47588,7 +47588,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **219** · reference to a deleted provision: **52** · repeated word: **75**
+Total: broken reference to another act: **3** · broken internal reference: **223** · reference to a deleted provision: **52** · repeated word: **75**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -48919,6 +48919,15 @@ broken internal reference: 2
 broken internal reference: 1
 
 - LINT-00007 (certain, broken internal reference) čl. 26: “članu 2. st. (2) i (3) ovog zakona” → čl. 2 st. 3. state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine čl. 2 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.StateZakonOSlobodiPristupaInformacijamaNaNivouInstitucijaBos.lint_00007`
+
+### corpus/state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga
+
+broken internal reference: 4
+
+- LINT-00546 (probable, broken internal reference) čl. 63: “(član 22., stav (3))” → čl. 22 st. 3. state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga čl. 22 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.StateZakonOSprecavanjuISuzbijanjuZloupotrebeOpojnihDroga.lint_00546`
+- LINT-00547 (certain, broken internal reference) čl. 74: “stavu (4) ovog člana” → čl. 74 st. 4. state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga čl. 74 has 3 paragraph(s) (numbered 1 to 3). Lean: `BihLaw.Lint.Generated.StateZakonOSprecavanjuISuzbijanjuZloupotrebeOpojnihDroga.lint_00547`
+- LINT-00548 (certain, broken internal reference) čl. 83: “stava (1) tačke 1) do 7) i 10) ovog člana” → čl. 83 st. 1 tač. 7. state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga čl. 83 st. 1 lists 5 numbered points (1, 2, 3, 4, 5) and no point 7. Lean: `BihLaw.Lint.Generated.StateZakonOSprecavanjuISuzbijanjuZloupotrebeOpojnihDroga.lint_00548`
+- LINT-00549 (certain, broken internal reference) čl. 83: “stava (1) tačke 1) do 7) i 10) ovog člana” → čl. 83 st. 1 tač. 10. state/zakon-o-sprecavanju-i-suzbijanju-zloupotrebe-opojnih-droga čl. 83 st. 1 lists 5 numbered points (1, 2, 3, 4, 5) and no point 10. Lean: `BihLaw.Lint.Generated.StateZakonOSprecavanjuISuzbijanjuZloupotrebeOpojnihDroga.lint_00549`
 
 ### corpus/state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti
 

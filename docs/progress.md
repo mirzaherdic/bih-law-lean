@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3087 · Ingested the state law on narcotic drugs 8/06, the List with its tables as changed up to 58/26, and the decision on border crossings, the rulebook on seized drugs 28/12 and the safety conditions 69/13. The import and export instruction 41/02 is not freely available. Lint: four broken internal references in the law. Follow-ups: MH-3330, MH-3331, MH-3332.
 - 2026-12-29 · MH-3094 · Ingested six FBiH public health bylaws (immunisation 23/25+53/25, programme 5/26, reporting 101/12, supervision 20/08+39/14, hospital infections 84/10, extent 69/12+39/14+22/16); lint clean. Not found: 96/25 (after 23/08, 99/15), 44/13, 77/19. Follow-ups MH-3354, MH-3355, MH-3356.
 - 2026-12-29 · MH-3090 · 14 state bylaws on medicines ingested (clinical trials 52/26 and 4/10, adverse reactions 27/26 and 58/12, manufacture, GMP, gases, wholesale, GDP, quality, waste, inspection, exam); 1 lint entry; follow-ups MH-3333 to MH-3341
 - 2026-12-29 · MH-3092 · Ingested and linted the FBiH laws on blood (9/10), transplantation (75/09 with 95/17, 53/24) and assisted reproduction (59/18 with 44/22) and the rulebook on transfusion premises (29/11): 239 articles, no lint entry. The linter leaves a title followed by the gazette of another act of that title unresolved. Bylaws and extraction filed.
