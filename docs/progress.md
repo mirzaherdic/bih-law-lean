@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2916 · Extract norms, three state bylaws on personal data: biometric data for identity cards 38 norms, data exchange with the Agency for identification documents 5, records of the Court Police 30; every paragraph and list item linked. Candidate search filed: MH-2969
 - 2026-12-29 · MH-2914 · Extracted the norms of Convention 108 (102), its Additional Protocol ETS 181 (27) and the Amending Protocol CETS 223 (185, each with the condition that it is not in force); every paragraph linked or reviewed. Next: MH-2915
 - 2026-12-29 · MH-2893 · Ingested three RS rulebooks under the law on confiscated property 65/18 from the managing Agency's media library: management 91/20 (122 articles), records and registers 21/19 (21 articles, 13 forms; an XPS with outlined letters, new reader `scripts/corpus/xps_text.py`), identity card 100/18 (10 articles). The rulebook on costs (čl. 51 st. 2) has no title in the act lists 2010-2026 and is recorded as unavailable. Filed MH-2952 (norms) and MH-2953 (candidates).
 - 2026-12-29 · MH-2903 · Norms of the RS law on hunting (63/24): 504 norms, every paragraph and list item of the 90 articles; leads for MH-2904 in corpus/notes/rs--criminal-law.md

@@ -110,3 +110,8 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `interval_months`, `count_max`.
   The two RS rulebooks 86/14 (MH-1767) use the same words and those of MH-1405 and MH-1415, with `ministry (Ministarstvo uprave i lokalne samouprave)`, `record of issued guarantees` and, for the
   form's clause on revocation and remedy, norms on `Prilog 1`.
+
+- State bylaws on biometric data for identity cards, exchange with the Agency and records of the Court Police (MH-2916) use the words of MH-870 and MH-1023, with `official (službeno lice)` also for the
+  'referent na lokaciji', and add: `Court Police of BiH (Sudska policija BiH)`, `authorised officer of the Court Police (ovlašteni službenik Sudske policije)`, `commander of the Court Police (zapovjednik, komandir
+  Sudske policije)` and, for its contents, each book itself (`book of orders (Upisnik naredbi)`, `book of detained persons (Upisnik zadržanih lica)`, `record of detained persons (Evidencija zadržanih lica)`). A drawing the
+  act makes binding is one `obligation` on `Prilog 1`. Value keys: `period_months`, `score_min`, `score_max`, `distance_min_m`, `distance_max_m`, `angle_under_degrees`, `rows_min`, `copy_count`, `retention_years`.

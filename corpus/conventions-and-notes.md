@@ -224,6 +224,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | State rulebooks on the registers of the Agency for identification documents (MH-1720) | `conventions/traffic-and-identity.md` |
 | State bylaws on access to the Agency's systems, its fee and the protection of personal data (MH-1733) | `conventions/traffic-and-identity.md` |
 | RS citizenship law and the dual citizenship treaties (MH-1761) | `conventions/traffic-and-identity.md` |
+| State bylaws on biometric data for identity cards, exchange with the Agency and records of the Court Police (MH-2916) | `conventions/traffic-and-identity.md` |
 | Veterinary laws (MH-1634, the FBiH Zakon o veterinarstvu 46/00) | `conventions/veterinary.md` |
 | Value keys besides deadlines and fines (MH-1634) | `conventions/veterinary.md` |
 | Lists (MH-1634) | `conventions/veterinary.md` |

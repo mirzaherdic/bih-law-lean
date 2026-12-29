@@ -273,3 +273,13 @@ Act: `state/okvirni-zakon-o-registraciji-poslovnih-subjekata-u-bosni-i-hercegovi
   - čl. 13 and 14 require the entry of changes, status changes, deletion and the list of documents to be regulated 'in an identical way'; the three laws differ.
   - čl. 7 st. 4: the application may be handed in at any registration court; RS čl. 6 st. 1 has it submitted to the Agency.
   - čl. 22: regulations within 60 days of entry into force (st. 2), application at the latest after 180 days (st. 1), alignment within 30 days of the start of application (st. 3).
+
+## Biometric data for identity cards, exchange with the Agency, records of the Court Police (MH-2916)
+
+Acts: `state/pravilnik-o-nacinu-uzimanja-biometrijskih-podataka-u-postupku-izdavanja-licnih-karata`, `state/uputstvo-o-nacinu-razmjene-podataka-izmedju-agencije-za-identifikacione-dokumente-i-nadleznih-organa`, `state/pravilnik-o-vodjenju-evidencija-i-koristenju-licnih-podataka-u-sudskoj-policiji-bosne-i-hercegovine`
+
+- Biometric rulebook čl. 5 st. 2 sets an order of fingers ('ovim redosljedom'), st. 3 a list without one ('srednjeg prsta, prstenjaka ili palca') from which the highest score counts; the norms keep the difference.
+  A duty 'uzimaju se' is on the competent authority, a note on the application on the official. `Prilog 1` is one norm on both drawings; that the measures are the distance and angle to be kept is read from čl. 4 st. 3.
+- Čl. 7 of that rulebook and čl. 4 of the instruction on exchange hold two norms each, entry into force and application; the day of application depends on the decision 13/13, which is not in `corpus/`.
+- Court Police rulebook: the references to the earlier data protection law and to the Pravilnik 67/09 are kept in `refs` and `action` as printed; what they mean under the law of 12/25 is for the candidate search. Čl. 6 st. 2
+  names two of the three books, and its norms say so. The three forms are not in the corpus text.

@@ -77,6 +77,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Access to the Agency's systems, its fee, technical protection of personal data (MH-1733) | `notes/state--registers-and-travel.md` |
 | Dual citizenship treaties (MH-1761) | `notes/state--registers-and-travel.md` |
 | Okvirni zakon o registraciji poslovnih subjekata u BiH: norms (MH-81) | `notes/state--registers-and-travel.md` |
+| Biometric data for identity cards, exchange with the Agency, records of the Court Police (MH-2916) | `notes/state--registers-and-travel.md` |
 | Zakon o sistemu državne pomoći u BiH (MH-2196) | `notes/state--state-aid.md` |
 | State bylaws on state aid (MH-2206) | `notes/state--state-aid.md` |
 | State decision on de minimis aid (MH-2223) | `notes/state--state-aid.md` |
