@@ -33,3 +33,24 @@ Built by `scripts/corpus/labour_rs_brcko.py` (all addresses in its `ACTS` and in
   earlier disputes law 71/09. 104/25 holds no law on disputes, only the Government's decision on the fees of arbitrators and conciliators.
 - **Constitutional Court of RS**: its site did not answer, so its decisions on these laws were not checked.
 - **Seen, not ingested**: the bylaws under these laws and that decision on fees.
+
+## Employment mediation and unemployment rights (MH-3038)
+
+`corpus/rs/zakon-o-posredovanju-u-zaposljavanju-i-pravima-za-vrijeme-nezaposlenosti` and the rulebook on the cash benefit and pension insurance, built by `scripts/corpus/rs_employment.py`. Read on 2026-12-29.
+
+| Act | Gazette | Text used (Employment Institute, zzzrs.net, `/files/`; pages `/propisi/zakoni`, `/propisi/pravilnici`) |
+|---|---|---|
+| Law | 30/10 (12. 4. 2010) | a Word-made PDF, the text consolidated to 112/23; its author is not stated and its layout is that of a commercial edition. Only the law's words were taken |
+| izmjene i dopune | 102/12 (5. 11. 2012) | gazette page, scan; read by eye against the consolidated text |
+| izmjene i dopune | 94/19 (11. 11. 2019) | gazette pages, text layer; compared by script |
+| izmjene i dopuna | 112/23 (22. 12. 2023) | gazette page, scan; read by eye |
+| izmjene i dopune | 114/25 (29. 12. 2025) | gazette pages, scan; transcribed and applied |
+| Pravilnik (benefit and pension insurance) | 6/26 (27. 1. 2026) | gazette pages, scan; transcribed with its three forms. Repeals 72/24 |
+
+- **Gazette page of 30/10, not read**: it exists as `vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon-Posredovanje-Zaposljavanje.pdf` (seen in a web search), but vladars.net and vladars.rs did not answer, and the Wayback Machine refused this
+  runner's requests (429, "suspected abusive bot traffic"). The provisions no amendment touched should be compared with it when either answers.
+- **National Assembly** (narodnaskupstinars.net): refused connections, so the adopted texts were not compared. **Constitutional Court of RS**: not checked.
+- **zzzrs.net** stops answering for some minutes after several downloads at once: one file at a time.
+- **Act lists** 2010–2026 (`gazette_toc.py`): no other amendment; not conclusive 45, 48, 51, 130/10, 50, 80, 108/12, 39, 105/14, 75, 99/16, 55, 110/18, 113/20, 3/21, 116/22, 74, 104/24.
+- **Seen on the Institute's pages, not ingested**: rulebooks on active job search (1/25), records of unemployed persons (100/20) and active employment measures; the laws on records in labour and health insurance, on vocational
+  rehabilitation and employment of persons with disabilities, and on adult education. Also under this law: the agreement of the employment institutes on the cash benefit (103/12, čl. 41 st. 4), seen in the act list only.
