@@ -1,0 +1,27 @@
+{
+  "title": "Zakon o dobrovoljnim penzijskim fondovima",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 104/16",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/31.html",
+    "https://www.komvp.gov.ba/dokument/146"
+  ],
+  "fetched_at": "2026-12-29T19:31:54Z",
+  "consolidated": false,
+  "articles": 129,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 104/16 (30. 12. 2016), in force on the eighth day after publication, 7. 1. 2017, applied six months later (čl. 129). MH-3036.",
+    "Text: the Government of FBiH's old register of laws (Bosnian page). On every run the script compares it word for word with the Bosnian text of the gazette pages of 104/16 that the Securities Commission of the Federation posts (komvp.gov.ba, which labels the file 104/17). Only čl. 85 differed: the gazette numbers its last two paragraphs (5) and (6), the register (4) and (5); the gazette's numbers are used.",
+    "Quirks of numbering, as in the gazette: čl. 43 has no st. (4); čl. 85 has two paragraphs (3) and no (4); in čl. 122 st. 1 the offence 'ne objavi prinos dobrovoljnog penzijskog fonda …', between points e) and f), has no letter; čl. 94 has a single paragraph numbered (1).",
+    "Kept as printed: 'saglasnot' (čl. 31 g), 'određenog penzijskog dobrovoljnog penzijskog programa' (čl. 3 h), 'u pojedine vrijednosni papiri' (čl. 45 st. 3 b), 'iz stava (1) tačka i) ovog zakona' (čl. 46 st. 6), 'ovog članka' and 'tačke 1. ovog stava' (čl. 47), 'ostale elementima' (čl. 96), 'član prave' for 'član uprave' (čl. 127), 'ne izvijestiti' (čl. 126 g). In čl. 45 the register types the Cyrillic 'ј' in Latin words ('dobrovolјnog'); it is written 'j' here.",
+    "The gazette's Croatian text has the same articles, paragraphs and points (its čl. 85 numbers the last two paragraphs (4) and (5)); the numbers it cites differ in one place, čl. 110 st. 5 (Bosnian 'iz stava (1)', Croatian 'iz stavka (2)'). Compare the three official texts before a finding rests on that paragraph.",
+    "Act lists of Službene novine FBiH 104/16 to 101/26 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-29): no amending or repealing act; 17 rulebooks of the Securities Commission in 97/17 (15. 12. 2017), not ingested. Not conclusive (no act listed): 90/18, 59/19, 61/19, 4/22 and 5/22.",
+    "Lines the register's page breaks inside a sentence joined (2×): 'čko lice koje, neposredno' / 'ili preko organizatora pe'; 'vljanje ulaže prikupljena' / 'sredstva;'."
+  ],
+  "published": {
+    "issue": "104/16",
+    "date": "2016-12-30",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3036)"
+  }
+}

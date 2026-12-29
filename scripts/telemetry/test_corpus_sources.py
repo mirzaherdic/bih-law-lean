@@ -34,7 +34,7 @@ SOURCES_MAX_CHARS = 55_000   # one Read call (about 25k tokens; MH-642 read the 
 POINTER_HEADING = "## Source records of particular acts"   # last section of SOURCES.md: one paragraph naming INDEX
 INDEX = "sources/README.md"
 INDEX_HEADING = "# Source records of particular acts (index)"
-INDEX_ROW = re.compile(r"\| (.+?) \| ((?:`[a-z0-9-]+`(?:, )?)+) \|")   # digits: `canton-10` (MH-229)
+INDEX_ROW = re.compile(r"\| (.+?) \| ([a-z0-9-]+(?:, [a-z0-9-]+)*) \|")   # digits: `canton-10` (MH-229)
 RECORDS = ("para", "row")
 
 
@@ -166,7 +166,7 @@ class CorpusSourcesSplit(unittest.TestCase):
         for line in self.files[INDEX].splitlines():
             m = INDEX_ROW.fullmatch(line)
             if m:
-                rows.setdefault(m.group(1), []).append(re.findall(r"`([a-z0-9-]+)`", m.group(2)))
+                rows.setdefault(m.group(1), []).append(m.group(2).split(", "))
         sections = moved_sections()
         for heading in set(rows) - set(sections):   # sections added after the split
             self.assertEqual(len(rows[heading]), 1, heading)

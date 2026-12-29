@@ -1,0 +1,47 @@
+{
+  "title": "Zakon o vanrednom usklađivanju penzija ostvarenih po Zakonu o službi u Oružanim snagama Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 25/22",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bs/16-zakon-o-vanrednom-uskladivanju-penzija-ostvarenih-po-zakonu-o-sluzbi-u-oruzanim-snagama-bosne-i-hercegovine",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2022/Zakon%20o%20vanrednom%20uskladj_penzija.pdf",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2023/Presuda_-US_FBiH-19-22-vanredno-uskladjivanje-penzija(1).pdf"
+  ],
+  "fetched_at": "2026-12-29T19:31:52Z",
+  "consolidated": false,
+  "articles": 7,
+  "notes": [
+    "NOT APPLIED since the judgment U-19/22 of 5. 4. 2023 of the Constitutional Court of the Federation of BiH, which found the whole law unconstitutional, as the shortened and the urgent procedure of its adoption broke the rules of procedure of both houses; it did not review the content. Operative part (the Court's Bosnian page, MH-1152): 'Utvrđuje se da Zakon o vanrednom usklađivanju penzija ostvarenih po Zakonu o službi u Oružanim snagama Bosne i Hercegovine (\"Službene novine Federacije BiH\", broj: 25/22) nije u skladu sa Ustavom Federacije Bosne i Hercegovine, jer postupak njegovog donošenja nije proveden u skladu sa Poslovnikom Predstavničkog doma …'. The Croatian copy the Parliament posts was read (a scan with a poor text layer). It sets no transitional rule. The law 81/23 regulates the matter since 21. 10. 2023. Never cite this law as law in force; the text is kept for earlier facts.",
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 25/22 (31. 3. 2022), in force on the eighth day after publication (čl. 7). MH-3036.",
+    "Text: the Government of FBiH's register of laws of 2022 (a page with the text as published, not the gazette page). The script compares the Parliament's adopted text on every run: the same words but for 'Službene novine FBIH' in čl. 3 st. 2, where the Government's page has 'Službene novine Federacije BiH'.",
+    "Act lists of Službene novine FBiH 25/22 to 101/26 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-29): no act amends or repeals it. Not conclusive (no act listed): none.",
+    "Kept as printed: 'Fonda PIO/MIO Federacije BiH' (čl. 1; čl. 5 has the Institute's name), 'profesionalna vojna lica koji' (čl. 2), 'br. 13/18' (čl. 3 st. 2), 'Službene novine FBIH' (čl. 3 st. 4)."
+  ],
+  "published": {
+    "issue": "25/22",
+    "date": "2022-03-31",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3036)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2022-04-08",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 7",
+      "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja"
+    },
+    "applies_from": {
+      "date": "2022-04-08",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 7",
+      "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja"
+    },
+    "ends": {
+      "unknown": "the Constitutional Court of the Federation found the whole law unconstitutional (U-19/22 of 5. 4. 2023); the day its judgment took effect was not found, as the act lists print 'PRESUDU' without number or law",
+      "decided_by": "the issue of Službene novine Federacije BiH of 2023 that published judgment U-19/22 (Constitution of the Federation, čl. IV.C.12)"
+    },
+    "issue": "MH-3036"
+  }
+}
