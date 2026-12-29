@@ -275,6 +275,10 @@ Acts: `brcko/zakon-o-zastiti-svjedoka-pod-prijetnjom-i-ugrozenih-svjedoka-brcko-
   - R čl. 3 st. 1 lists offences 'against children and juveniles', though after 14/24 the code defines a child as anyone under 18.
   - R čl. 15 st. 1 fines the 'responsible person' of čl. 6, who is an official of the court or the institution; its ranges next to the misdemeanour law's limits.
   - P čl. 13 st. 2 cites tač. a and c for a request to delete a conviction, so a request can go on after the convicted person's death.
+- **Norms** (MH-2880): complete, 452 (W 84, C 202, R 65, P 83, A 18), written by `scripts/corpus/brcko_criminal_special_norms.py`; every paragraph and item has a norm.
+  - 'Sud' in C is the Basic Court (čl. 2 tač. g): the norms say `court (sud)`, and `Basic Court (Osnovni sud)` where the article does. C čl. 30's first paragraph has no number: its norm is on `čl. 30`.
+  - W čl. 12 st. 7: the court 'ukida' the decision on the prosecutor's proposal, a duty; under st. 6 it may, of its own motion or on the defence's proposal.
+  - C čl. 17 st. 7 opens the appeal against the decision of st. 4 (extending or revoking the measure, or the same decision of st. 3 with its time): the text is not clear which.
 
 ## Elections, political organisations, party financing, immunity, deputies (MH-2869)
 
