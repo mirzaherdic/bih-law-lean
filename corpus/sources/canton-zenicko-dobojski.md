@@ -367,4 +367,4 @@ Recipe: `scripts/corpus/zdk_zp_officials_property.py zdk`. File: the Bosnian iss
 | Zakon o prijavljivanju i postupku provjere podataka o imovini nosilaca javnih funkcija | 12/26 (29. 5. 2026, item 470, pp. 1269–1276; SHA-256 `eccc05e563486678…`) | **Ingested**, as published |
 | Decree on the Register (čl. 6 st. (5), 25) | due by 4. 9. 2026 | In no issue to 29/26: **check later issues** |
 
-Norms: MH-2979. Amendment check (2026-12-29): the text of 13/26 to 29/26 (fileId 7860 to 7892, even numbers; 29/26 is the last posted). Not ingested: the rulebook on the internal organisation of the Office for the fight against corruption (18/26), a rule of one body.
+Norms: MH-2979 (done). Amendment check (2026-12-29): the text of 13/26 to 29/26 (fileId 7860 to 7892, even numbers; 29/26 is the last posted). Not ingested: the rulebook on the internal organisation of the Office for the fight against corruption (18/26), a rule of one body.

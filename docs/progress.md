@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2979 · Norms of the Zenica-Doboj law on officials' property 12/26 (169), the Posavina law 10/26 with its form (158) and the Posavina decree on the register 15/26 (72); every paragraph and item linked; the Zenica-Doboj decree on the Register still not published (to 29/26); candidate search filed as MH-3001
 - 2026-12-29 · MH-2793 · Tier 2 inventory of banking and anti-money laundering: 37 acts, 6 open candidates, none needing a batch; missing are the state law on freezing terrorist assets (31/26), deposit insurance, the laws on payments, microcredit, leasing and factoring, RS and Brčko foreign exchange and most agency decisions; the RS licence decision is stale (125/26); no cantonal act; 35 batches filed (MH-3127 to MH-3161) (documentation/tier2/mh-2793.md)
 - 2026-12-29 · MH-3002 · Ingested the RS laws on scientific research and technological development (6/12, 33/14, 66/18, 84/19 applied; 118 articles) and on innovation (62/25; 43 articles); 1 lint entry; BIH-0323 read again and left a candidate; norms: MH-3126
 - 2026-12-29 · MH-2792 · Tier 2 inventory of health care and health insurance (documentation/tier2/mh-2792.md): 84 acts, missing special laws and bylaws of every legal order, 104 open candidates sorted; 39 batches filed (MH-3087 to MH-3125). The RS medicines law 118/21 was struck down (U-17/22); the West Herzegovina 'insurance law' is the federal one, source row corrected.

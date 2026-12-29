@@ -212,6 +212,12 @@ Acts: `canton-posavski/zakon-o-prijavi-i-postupku-provjere-podataka-o-imovini-no
   misdemeanour order) beside čl. 54 st. (2) of that law, which lets an order set only the lowest fine of a range; decree čl. 13 st. (3) (a faulty declaration goes to čl. 21 of the law) against the law's čl. 18 st. (3) (15 days to correct it);
   law čl. 14 st. (3) (a gift to 200 KM is kept) with st. (4) (all gifts of a year to 1000 KM, also from several persons); law čl. 20 st. (3) and (4) (everything of čl. 8 and 17 published, relatives not left out) and čl. 19 st. (4) (consent in the form) against the state law
   on personal data; law čl. 7 st. (2) (the Government may not ask about single cases) with st. (6) a) (the report names single cases).
+- Norms (MH-2979): law 158 (25 of them on the form), decree 72, every paragraph and item. More leads from the extraction:
+  - Law čl. 8 st. (1) b) (movables subject to registration in BiH and abroad) beside decree čl. 7 g) (registered movables only with bodies in BiH). Law čl. 6 st. (3) (Register by hand or automatic) beside decree čl. 3 st. (1) (electronic).
+  - Law čl. 21 st. (1): the opening words cover gifts and false data given with intent, but items a) to d) set fines only for late or missing declarations of property; the 15 days to correct have no starting event.
+  - Law čl. 4 i) and 14 st. (3) (gifts to 200 KM outside the law) beside čl. 14 st. (6) (no money or securities 'bez obzira na iznos'); čl. 14 st. (1) and (2) define and forbid gifts otherwise than čl. 4 i).
+  - The form (part 3) asks for all persons of the common household; law čl. 1 st. (2), 8 st. (2) and 17 st. (1) b) name only close relatives.
+  - Law čl. 23: the decree was due 30 days after the entry into force (12. 10. 2026) and was made on 3. 12. 2026.
 
 ## Free legal aid (MH-2950)
 

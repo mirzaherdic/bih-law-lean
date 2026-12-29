@@ -286,4 +286,4 @@ Recipe: `scripts/corpus/zdk_zp_officials_property.py zp` and `zpu`. Files: whole
 | Uredba o uspostavljanju i vođenju Registra osobnih podataka o imovini i postupku provjere imovine nositelja javnih funkcija u Županiji Posavskoj | 15/26 (14. 12. 2026, pp. 1031–1034) | `Narodne novine ŽP br. 15.pdf`, `20aa3b00cd90f1b8…` | **Ingested**, as published |
 
 The form is ruled tables: the rows and blank cells were read from the rules' positions, and every printed line is compared with the page.
-Norms: MH-2979. Amendment check (2026-12-29): the text of 11/26 to 15/26 (15/26 is the last in the share). Not ingested: the rulebook on the Office for the fight against corruption (12/26), a rule of one body.
+Norms: MH-2979 (done). Amendment check (2026-12-29): the text of 11/26 to 15/26 (15/26 is the last in the share). Not ingested: the rulebook on the Office for the fight against corruption (12/26), a rule of one body.

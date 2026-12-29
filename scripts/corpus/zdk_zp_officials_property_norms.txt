@@ -1,0 +1,404 @@
+# Norms of the Zenica-Doboj and Posavina laws on officials' property and the Posavina decree on the register, by hand after reading each article (MH-2979).
+# Format and codes: scripts/corpus/zdk_zp_officials_property_norms.py. Wording and value keys as in the Kanton Sarajevo norms (MH-2974).
+@ zdk
+1 | d | LAW | lays down the duty of holders of public office in the Canton to declare the property and income they have, its origin and changes, and the gifts received in office, how the data are collected, processed, used, protected and kept, and the duties of the bodies that carry out and supervise the Law
+2..a | d | LAW | 'holder of public office' (nosilac javne funkcije) is an elected official: a deputy in the Assembly of the Canton and a councillor in a city or municipal council in the Canton | q: nosiocem javne funkcije...teritoriji Kantona
+2..a | d | LAW | 'holder of public office' is a holder of executive office who was appointed: the premier and ministers of the Canton, a city mayor and a municipal mayor | q: nosilac izvršne funkcije...općinski načelnik
+2..a | d | LAW | 'holder of public office' is the director, executive director or deputy director of an agency, fund, public enterprise, public institution or institution | c: the body was founded by the Canton, or by a city or municipality in the Canton | q: direktor, izvršni direktor...na području Kantona
+2..a | d | LAW | 'holder of public office' is the president or a member of the assembly of a public enterprise, or of the management or supervisory board of a directorate, institute, public institution, public enterprise or other institution in the Canton | c: elected or appointed, or the Assembly or Government of the Canton, a mayor or a city or municipal council approved the election or appointment | q: predsjednik i član skupštine...općinskog vijeća
+2..a | d | LAW | 'holder of public office' is the cantonal, city or municipal attorney (pravobranilac) and the attorney's deputy, an adviser, and a person acting in any of the listed offices (vršilac dužnosti) | q: nosilac dužnosti kantonalnog...pobrojanih funkcija
+2..b | d | LAW | 'public office' (javna funkcija) is the office performed by the persons of tač. a) | r: čl. 2 tač. a
+2..c | d | LAW | 'close relative' (bliski srodnik) is the spouse or unmarried partner, child, mother, father, adoptive parent and adopted child of the holder of public office
+2..d | d | LAW | 'institution' (institucija) is every public body, administration, agency, institute, public enterprise, public institution, public service or other body with public powers | c: founded by the Canton, or by a city or municipality in the Canton
+2..e | d | LAW | 'property' (imovina) is the things and rights the holder of public office acquired: all things and rights, in particular immovables and movables, claims, debts, business shares, securities, money, works of art, precious metals and stones, owned by the holder or a close relative
+2..f | d | LAW | 'business share' (poslovni udjel) is the investment of money, things and rights in the ownership structure of a business entity | c: the text cites 'stav (1) tačka e)' of an article without numbered paragraphs | r: čl. 2 tač. e
+2..g | d | LAW | 'gift' (poklon) is money, cryptocurrency, a security, a thing, a right or a service rendered without adequate consideration, and any other benefit given to the holder of public office or a close relative | c: in connection with the performance of public office
+2..h | d | LAW | 'protocol gift' (protokolarni poklon) is a gift of representatives of foreign countries, institutions of Bosnia and Herzegovina at all levels, a domestic or international governmental or non-governmental organisation, an institution or a company, given at official visits
+3 | d | LAW | words with a gender meaning apply equally to the male and female gender
+4.1 | o | PO | act lawfully, efficiently, impartially and honourably in office, and keep to the principles of responsibility, honesty and conscientiousness | q: Nosilac javne funkcije...poštenja, savjesnosti
+4.1 | x | PO | put a private interest, or anyone's interest, above the public interest in office | q: u vršenju javne funkcije ne smije...javnog interesa
+4.2 | x | PO | seek or accept any benefit, for the holder or others, in performing official duties
+4.3 | o | PO | behave conscientiously and responsibly, not endanger the citizens' trust, and respect the laws and other rules on the rights, duties and responsibilities of public office
+4.4 | d | LAW | has the purpose of securing the principles of conduct, transparency and the integrity of public office, and of preventing corrupt conduct in office, unlawful enrichment and money laundering
+5.1 | c | OF | carry out this Law
+5.2 | c | OF | collect, process and check data on the property of holders of public office and its changes | q: Ured je nadležan...nosioca javne funkcije
+5.2 | c | OF | set up and keep the Register of data on holders of public office and their property | q: uspostavljanje i vođenje Registra...i imovini
+5.2 | c | OF | start misdemeanour proceedings and file criminal reports for breaches of this Law | q: pokretanje prekršajnog...ovog Zakona
+6.1 | o | PO | deliver data on changes in the course of acquiring property | c: PASSIVE
+6.2.a | o | OF | receive the declarations and check the data on property
+6.2.b | o | OF | enter and update the data on holders of public office and property in the Register
+6.2.c | o | OF | keep the personal data on property for five years after the end of the office | v: retention_years=5, period_from=the end of the office
+6.2.d | o | OF | destroy the data after five years from the end of the office | v: retention_years=5, period_from=the end of the office
+6.2.e | o | OF | record and control gifts
+6.3 | o | OF | keep the Register, by hand or by automatic processing, as a collection of personal data on property and holders of public office, in accordance with the rules on general and technical protection of personal data | q: Ured vodi Registar...ličnih podataka
+6.3 | o | OF | enter the collected data correctly (responsible for it) | q: odgovoran je za tačnost unosa prikupljenih podataka
+6.4 | d | REG | is kept to control the property of holders of public office, for transparency and responsibility in public office | c: the text ends 'i mogućnost koruptivnog djelovanja' (and the possibility of corrupt conduct), without a verb
+6.5 | o | GOV | regulate in detail by a decree the form and way of keeping the Register and other questions on keeping it, on the proposal of the Office | r: čl. 25 st. 1
+7.1 | o | BO | inform the Office of the beginning or the end of the performance of public office | v: deadline_days=15, deadline_from=the beginning or the end of the performance of public office
+7.2 | o | BO | appoint an authorised person for delivering the data of st. 1 | v: deadline_days=30, deadline_from=the entry into force of this Law | r: čl. 7 st. 1
+7.3 | o | AI | deliver the data in time (responsible for it) | q: Ovlaštena osoba odgovorna...dostavljenih podataka
+7.3 | o | AI | acquaint the holder of public office with the duties under this Law | q: dužna upoznati...ovog Zakona
+8.1 | o | OF | check whether the data in the declaration are timely, correct and complete, by comparing them with the data on the holder's property and income collected from the institutions, bodies and legal persons that hold them
+8.2.a | o | OF | check the declaration by an administrative check (administrativna provjera)
+8.2.b | o | OF | check the declaration by an arithmetical check (računska provjera)
+8.2.c | o | OF | check the declaration by a full check (potpuna provjera)
+8.3 | o | OF | carry out the administrative check for every declaration submitted | c: PASSIVE | q: Administrativna provjera se provodi za svaku podnesenu prijavu imovine
+8.3.a | o | OF | check in the administrative check whether the holder submitted the declaration within the time limit of the Law
+8.3.b | o | OF | check in the administrative check whether the form of declaration is completed correctly and in full
+8.4 | d | arithmetical check (računska provjera) | establishes whether the financial inflows and outflows stated in the declaration are in balance | q: Računskom provjerom...javne funkcije
+8.4 | o | OF | carry out the arithmetical check on a sample of the declarations submitted | c: until the electronic system for collecting and processing declarations is set up;PASSIVE | q: Ova provjera se provodi...obradu prijava
+8.4 | o | OF | carry out the arithmetical check on all declarations delivered | c: after the electronic system for collecting and processing declarations is set up;PASSIVE | q: kada će ovom provjerom...prijave imovine
+8.5 | d | full check (potpuna provjera) | establishes whether the data in the declaration are correct, by comparing them with the data of public and private legal and natural persons in Bosnia and Herzegovina and abroad that hold them
+8.6.a | o | OF | carry out the full check | c: the arithmetical check shows that the declaration is not financially balanced;PASSIVE
+8.6.b | o | OF | carry out the full check | c: on the basis of a reasoned report (obrazložena prijava);PASSIVE
+8.6.c | o | OF | carry out the full check on a random sample | c: PASSIVE
+8.7 | o | PO | deliver to the Office the data for checking declarations of property
+8.8 | o | PO | respond in writing and deliver data on the grounds on which the property and income were acquired | c: the check shows that the declaration does not agree with the actual state the Office established, or that the increase in the value of the property does not agree with the declared income;the Office asks for it | v: deadline_days=30
+8.9 | o | PO | deliver the answer to the Office's request of st. 8 and enclose the evidence needed to bring the declaration into line with the data established in the check | v: deadline_days=30 | r: čl. 8 st. 8
+8.10 | x | OF | make the procedure of checking data accessible to the public | c: until the Office makes the final decision on it;PASSIVE
+9.1 | o | OF | submit information to the Assembly once a year, through the Government | v: count_per_year=1
+9.2 | o | OF | publish the information on its website | r: čl. 9 st. 1
+9.3.a | o | OF | state in the information the total value of the property and property rights found, separately by level of government
+9.3.b | o | OF | state in the information the value of the gifts recorded for each calendar year
+9.3.c | o | OF | state in the information the misdemeanour penalties imposed
+9.3.d | o | OF | state in the information the reports submitted to the competent prosecutor's office
+9.4 | p | OF | submit also a special report on activities in carrying out this Law | c: the Assembly or the Government asks for it
+10.1.a | o | PO | declare the ownership of immovables in the country and abroad
+10.1.b | o | PO | declare the ownership of movables subject to registration with the competent bodies in the country and abroad
+10.1.c | o | PO | declare the ownership of movables worth more than 5,000 KM in the country and abroad | v: amount_over_km=5000
+10.1.d | o | PO | declare stocks, shares and bonds, shares in legal persons and other securities in the country and abroad
+10.1.e | o | PO | declare deposits, dividends, savings and obligations to banks and other financial organisations in the country and abroad
+10.1.f | o | PO | declare rights from copyright, patents and similar rights of intellectual property in the country and abroad
+10.1.g | o | PO | declare financial claims against natural and legal persons in the country and abroad in an amount above 5,000 KM | v: amount_over_km=5000
+10.1.h | o | PO | declare the source and amount of the yearly money income in the country and abroad
+10.1.i | o | PO | declare protocol gifts
+10.1.j | o | PO | declare a gift
+10.2 | o | PO | declare separately, enclosed with the holder's own declaration, the property of each close relative registered in that relative's name | c: the property of the close relatives is separate;PASSIVE
+10.3 | o | PO | state the amount and kind of source of each income, and the amount and kind of the financial claims
+11.1 | o | PO | submit to the Office a declaration of financial state and property, for the holder and close relatives, as on the day the office began | v: deadline_days=30, deadline_from=the beginning of the performance of public office
+11.2 | o | OF | call on the holder of public office in writing to deliver the declaration | c: the time of st. 1 has passed | q: Po isteku...dostavi prijavu imovine | r: čl. 11 st. 1
+11.2 | o | PO | deliver the declaration | c: the time of st. 1 has passed;the Office called on the holder in writing | v: deadline_days=30 | q: nosioca javne funkcije...30 dana | r: čl. 11 st. 1
+12.1 | o | PO | state in the declaration the personal data of the holder and close relatives, with the personal identity number, and the data on the office held | q: Prijava sadrži lične podatke...funkcije obnaša
+12.1.a | o | PO | state in the declaration the ownership of immovables in the country and abroad
+12.1.b | o | PO | state in the declaration the ownership of movables subject to registration with the competent bodies in the country and abroad
+12.1.c | o | PO | state in the declaration the ownership of other movables worth more than 5,000 KM (valuables, collections, works of art, objects and the like) | v: amount_over_km=5000
+12.1.d | o | PO | state in the declaration deposits and savings in banks and other financial organisations in the country and abroad
+12.1.e | o | PO | state in the declaration insurance policies
+12.1.f | o | PO | state in the declaration stocks and shares in a legal person, cryptocurrencies and other securities
+12.1.g | o | PO | state in the declaration rights from copyright, patents and similar rights of intellectual property
+12.1.h | o | PO | state in the declaration debts (principal, interest and time for repayment)
+12.1.i | o | PO | state in the declaration the source and amount of the net income from public office
+12.1.j | o | PO | state in the declaration claims (principal, interest)
+12.1.k | o | PO | state in the declaration the right to use a flat for official needs
+12.1.l | o | PO | state in the declaration the source and amount of other net income
+12.1.m | o | PO | state in the declaration other work and activities performed in accordance with the law
+12.1.n | o | PO | state in the declaration the membership of bodies of non-governmental and non-profit organisations
+12.1.o | o | PO | state in the declaration other data and evidence the holder considers important for the application of this Law
+12.2 | o | PO | state in the declaration correct and complete data, the property of st. 1 at its market value on the day of submission | r: čl. 12 st. 1
+12.3.a | o | PO | submit an updated declaration once a year, for the previous year, by 31 March of the current year at the latest | c: while the office is held | v: count_per_year=1, end_day=31, end_month=3
+12.3.b | o | PO | submit a supplement to the declaration for every change in the data of st. 1 | c: while the office is held | v: deadline_days=30, deadline_from=the day of the change | q: dopunu prijave imovine...ovog člana … u roku od 30 dana od dana nastanka promjene | r: čl. 12 st. 1
+12.3.b | o | PO | submit a supplement to the declaration when the financial state changes by an increase of property, on any ground, of more than 10,000 KM | c: while the office is held | v: amount_over_km=10000, deadline_days=30, deadline_from=the day of the change | q: u slučaju promjene...nastanka promjene
+12.3.c | o | PO | submit an updated declaration at the request of the Office | c: while the office is held;proceedings to establish a breach of this Law were started | v: deadline_days=30, deadline_from=receipt of the request
+13.1 | o | PO | declare property after the end of the public office | v: deadline_days=30, deadline_from=the end of the public office
+13.2 | o | OF | call on the holder of public office in writing to deliver the declaration | c: the time of st. 1 has passed | q: Po isteku...dostavi prijavu imovine | r: čl. 13 st. 1
+13.2 | o | PO | deliver the declaration | c: the time of st. 1 has passed;the Office called on the holder in writing | v: deadline_days=30 | q: nosioca javne funkcije...30 dana | r: čl. 13 st. 1
+13.3 | o | PO | give a statement whether activities to acquire property after the end of the office were started, on any ground, and which | c: when declaring property after the end of the office
+13.4 | o | PO | submit a declaration also for the period of one year after the end of the public office | v: period_years=1, deadline_days=30, deadline_from=the end of the one-year period
+14.1 | c | OF | ask the holder of public office for information on property
+14.2 | o | PO | deliver the requested information on property | c: the Office asked for it | v: deadline_days=30, deadline_from=delivery of the Office's request | r: čl. 14 st. 1
+15.1 | o | PO | state true and complete data on property and gifts, the sources of the means and the way they were acquired (responsible for it)
+15.2 | o | OF | take the actions of čl. 23 against the holder of public office | c: the holder breached st. 1 | q: Ured će poduzeti...ovog člana | r: čl. 23;čl. 15 st. 1
+15.2 | o | OF | inform the public body where the office is held of the breach | c: the holder breached st. 1 | q: te će o tome...javnu funkciju | r: čl. 15 st. 1
+16 | p | PO | inspect the holder's own personal data and data on property kept in the Register | q: Nosilac javne funkcije ima pravo uvida...vode u Registru
+16 | p | PO | require that the holder's personal data or data on property be corrected or erased | c: the data are found to be incorrect, wrongly stated or processed contrary to the law and the rules on data processing | q: pravo da zahtijeva...ili izbrišu
+17.1 | o | PO | hand a protocol gift to the institution where the office is held | v: deadline_days=7, deadline_from=receipt of the gift | q: U roku od sedam dana po prijemu protokolarnog poklona … nosilac javne funkcije protokolarni poklon mora predati...javnu funkciju
+17.1 | o | PO | hand a protocol gift received outside Bosnia and Herzegovina to the institution where the office is held | c: the gift was received outside Bosnia and Herzegovina | v: deadline_days=7, deadline_from=the return to Bosnia and Herzegovina | q: sedam dana nakon povratka...javnu funkciju
+17.2 | d | protocol gift (protokolarni poklon) | becomes the property of the institution where the holder performs the duty | c: unless a special rule provides otherwise
+17.3 | p | PO | use protocol gifts, state symbols, medals and protocol insignia while performing the official duty | c: PASSIVE
+17.4 | o | BO | deliver to the Office the information on a protocol gift | v: deadline_days=15, deadline_from=receipt of the gift
+18.1 | x | PO | seek or receive a gift or other advantages, for the holder or relatives, for performing official duties | q: Nosilac javne funkcije ne može tražiti...svojih dužnosti
+18.1 | x | PO | seek or receive gifts that influence or can influence the performance of official duties | q: Nosilac javne funkcije ne može tražiti niti primiti … poklone koji utiču...njegovih dužnosti
+18.2 | p | PO | keep a gift worth up to 20% of the average net pay in the Federation, by the last published statistical figure, without declaring it | v: average_net_wage_percent_max=20
+18.3 | d | LAW | several gifts from the same person within one calendar year count as a gift that may be kept | c: their total value does not exceed the amount of st. 2 | v: average_net_wage_percent_max=20, period_years=1 | r: čl. 18 st. 2
+18.4 | x | PO | keep a gift worth more than the amount of st. 2 | v: average_net_wage_percent_over=20 | q: Poklon iznad...ne može zadržati | r: čl. 18 st. 2
+18.4 | o | PO | hand a gift worth more than the amount of st. 2 to the institution where the office is held | v: average_net_wage_percent_over=20, deadline_days=3, deadline_from=receipt of the gift | q: Poklon iznad vrijednosti … obavezan je isti...javnu funkciju | r: čl. 18 st. 2
+18.5 | o | BO | deliver to the Office the information on the gift | v: deadline_days=15, deadline_from=receipt of the gift
+18.6 | x | PO | receive money, cryptocurrency or another security, whatever the value | c: an exception from st. 2 and 3 | q: Izuzetno od...na vrijednost | r: čl. 18 st. 2;čl. 18 st. 3
+18.6 | x | PO | receive a service, whatever its value | c: an exception from st. 2 and 3 | q: nosioc javne funkcije ne može primiti … niti uslugu...vrijednost iste | r: čl. 18 st. 2;čl. 18 st. 3
+18.7 | d | LAW | the value of a gift is its market price on the day it was offered or received: the average market price of the object or service, or of one of a similar kind and value in free sale
+18.8 | o | PO | address a question to the Office | c: the value of the gift is in doubt | v: deadline_days=15, deadline_from=receipt of the gift
+18.9 | o | OF | enter in the Register all gifts received, their value and the names of the persons that gave and received them | c: PASSIVE;the text cites čl. 6 st. 5, the decree on the Register, where the Register is kept under st. 3 | r: čl. 6 st. 5;čl. 6 st. 3
+18.10 | d | LAW | the provisions on the procedure, the declaration of property and its time limits also apply to gifts
+19.1.a | o | PO | state in the form of declaration the declarant's name, surname and office
+19.1.b | o | PO | state in the form of declaration the name and surname of the close relatives for whom the declaration is submitted
+19.1.c | o | PO | state in the form of declaration the personal identity number | q: matični broj
+19.1.c | x | OF | publish the personal identity number | c: PASSIVE | q: matični broj, koji se ne objavljuje javno
+19.1.d | o | PO | state in the form of declaration the name and address of the institution where the office is held and the date the office began
+19.1.e | o | PO | state in the form of declaration the date it was drawn up
+19.1.f | o | PO | state in the form of declaration the immovable property: kind, municipality or city, the state if abroad, area, origin, purchase value, owner, co-ownership and its percentage, kind and source of the means it was bought with
+19.1.g | o | PO | state in the form of declaration the movable property: kind, year of production or purchase, purchase value, owner
+19.1.h | o | PO | state in the form of declaration full data on stocks in companies or other institutions, securities and financial claims against natural and legal persons
+19.1.i | o | PO | state in the form of declaration the participation in an assembly, supervisory or management board or other managing body | c: the work or participation is for a fee
+19.1.j | o | PO | state in the form of declaration the total yearly income by source
+19.1.k | o | PO | give in the form of declaration a personal statement, under full moral, criminal and civil responsibility, that the data are true
+19.1.l | o | PO | sign the form of declaration
+19.2 | o | OF | process personal data from the Register in accordance with the laws and bylaws on personal data protection | c: PASSIVE | r: ZZLP
+19.3 | o | OF | draw up the form for delivering the data and deliver it to all institutions to which this Law applies
+20 | o | OF | inform the competent prosecutor's office and deliver to it all data and documents it has | c: income and property are disproportionate, or there are grounds to suspect the truth of the data and the lawfulness of the acquisition
+21.1 | c | OF | obtain and process data in accordance with the state data protection law | c: only to check that the statements in the declaration are correct and true | r: ZZLP
+21.2 | c | OF | ask all competent institutions and legal and natural persons for data | c: they hold data relevant for the checks laid down by this Law
+21.3 | o | DB | give the Office access to the data they hold, or deliver the requested documents, within the time and in the way the Office sets | c: the data are necessary for the Office's work within its competence
+22.1 | o | OF | make all its activities, information and other acts that the Government and the Assembly consider accessible and public on its website
+22.2 | o | OF | make the data of čl. 10 on the property of holders of public office accessible and publish them on the website of the Office or the Canton | c: except the property of close relatives;PASSIVE | r: čl. 10
+22.2 | x | OF | publish the property of close relatives of the holder of public office | c: PASSIVE | q: izuzev imovine bliskih srodnika nosioca javne funkcije
+23 | x | PO | state false data on property and income (criminal offence) | c: with intent to conceal data on property and income | v: prison_min_months=6, prison_max_years=3
+24.1.a | x | responsible person of the institution (odgovorna osoba u instituciji) | leave the authorised person of čl. 7 unappointed (misdemeanour) | v: fine_km=3000 | r: čl. 7 st. 2
+24.1.b | x | AI | fail to act under čl. 7 st. 3 and čl. 27 st. 2 (misdemeanour) | v: fine_km=1000 | r: čl. 7 st. 3;čl. 27 st. 2
+24.1.c | x | PO | fail to act under čl. 8 st. 9, not answering the Office's request in the check (misdemeanour) | v: fine_km=3000 | r: čl. 8 st. 9
+24.1.d | x | PO | fail to declare property on taking office (misdemeanour) | c: the time of the Office's written call has passed | v: fine_km=3000 | r: čl. 11
+24.1.e | x | PO | fail to submit the updated yearly declaration of property (misdemeanour) | v: fine_km=3000 | r: čl. 12 st. 3
+24.1.f | x | PO | fail to declare property after the end of the office (misdemeanour) | v: fine_km=5000 | r: čl. 13
+24.1.g | x | PO | fail to declare property at the request of the Office (misdemeanour) | c: the time has passed | v: fine_km=3000 | r: čl. 14
+24.1.h | x | PO | fail to hand over protocol gifts (misdemeanour) | v: fine_km=5000 | r: čl. 17
+24.1.i | x | PO | fail to declare a gift by the procedure of čl. 18 (misdemeanour) | v: fine_km=3000 | r: čl. 18
+24.2 | x | PO | repeat a misdemeanour of st. 1 | v: fine_km=6000 | r: čl. 24 st. 1
+24.3 | c | OF | start misdemeanour proceedings for the misdemeanours of this article in accordance with the misdemeanour law | r: ZOP
+25.1 | o | GOV | issue the decree of čl. 6 st. 5, which regulates the form, content and keeping of the registers and other questions on keeping the Register, on the proposal of the Office | v: deadline_days=90, deadline_from=the entry into force of this Law | r: čl. 6 st. 5
+25.2 | p | secretary of the Office (sekretar Ureda) | issue instructions to make the carrying out of this Law possible
+26 | o | OF | cooperate with the state Agency for the prevention of corruption, delivering all necessary data and information at its request | c: for preventing corruption and making and carrying out the strategy against corruption and action plans
+27.1 | o | PO | declare the property and gifts of čl. 10, 17 and 18 | c: the holder is in office when this Law enters into force | v: deadline_days=30, deadline_from=the making of the decree of čl. 25 | r: čl. 10;čl. 17;čl. 18;čl. 25
+27.2 | o | AI | make the first delivery to the Office of data on all holders of public office | v: deadline_days=30, deadline_from=the making of the decree of čl. 25 | r: čl. 7;čl. 25
+28 | d | LAW | the administrative procedure law of the Federation applies to delivery, summoning, notification and communication with parties and institutions | c: this Law does not regulate the question | r: ZUP
+29 | d | LAW | enters into force on the eighth day after its publication in the Službene novine Zeničko-dobojskog kantona | v: days_after_publication=8
+@ zplaw
+1.1 | d | LAW | lays down the duty of elected and appointed officials, holders of executive office and advisers (holders of public office) to declare the property and income they have, its origin and changes, and the gifts received in office, how the data are collected, processed, used, protected and kept, and the duties of the bodies that carry out and supervise the Law
+1.1 | d | LAW | does not cover members of school boards | q: nositelji javnih funkcija), izuzev članova školskih odbora
+1.2 | d | LAW | the duty of st. 1 also covers delivering data on the property of close relatives of the holder of public office | r: čl. 1 st. 1
+2.1 | o | PO | act lawfully, efficiently, impartially and honourably in office, and keep to the principles of responsibility, honesty, conscientiousness, openness and credibility
+2.2 | x | PO | be in any relation of dependence on a person who could influence the holder's objectivity
+2.3 | x | PO | put a private interest above the public interest in office
+2.4 | x | PO | seek or accept an undue benefit for performing official duties
+2.5 | d | performance of public office (obavljanje javnih funkcija) | is transparent and subject to public control, above all to the citizens' right to know how the holder of public office behaves
+2.6 | x | PO | use the public office for personal gain or for the gain of a person connected with the holder
+2.7 | o | PO | behave conscientiously and responsibly, not endanger the citizens' trust, and respect the laws and other rules on the rights, duties and responsibilities of public office
+3 | d | purpose of processing data on property (svrha obrade podataka o imovini) | is to secure the principles of čl. 2, transparency and the integrity of public office, and to prevent corrupt conduct in office and unlawful enrichment | r: čl. 1;čl. 2
+4..a | d | LAW | 'elected officials' (izabrani dužnosnici) are the deputies in the Assembly of the Canton and the councillors in the councils of the units of local self-government in the Canton
+4..b | d | LAW | 'holders of executive office' (nositelji izvršnih funkcija) are the president and members of the Government of the Canton, the mayor of the city of Orašje and the municipal mayors in the Canton | q: "nositeljima izvršnih funkcija"...općina na području Županije Posavske
+4..b | d | LAW | 'holders of executive office' are the directors and deputy directors of agencies, funds, public enterprises, public institutions and institutions founded by the Canton | q: direktori i zamjenici...osnivač Županija Posavska
+4..b | d | LAW | 'holders of executive office' are the members of assemblies, management and supervisory boards of directorates, institutes, public institutions, public enterprises and other institutions in the Canton | c: elected and appointed, or the legislature of the Canton, the city or a municipal council or the Government of the Canton approved the election or appointment | q: članovi skupština...Vlade Županije Posavske
+4..c | d | LAW | 'advisers' (savjetnici) are the advisers of elected officials and holders of executive office who are appointed under special rules (lex specialis)
+4..d | d | LAW | 'close relative' (bliski srodnik) is the spouse or unmarried partner, child, mother, father, adoptive parent and adopted child of the holder of public office
+4..e | d | LAW | 'connected person' (povezana osoba) is a close relative, a relative in the direct line, in the collateral line to the fourth degree, by marriage to the second degree, a child of the spouse, or any legal or natural person in a personal, political, economic or other relation with the holder of public office that could affect the holder's objectivity | v: collateral_degree_max=4, in_law_degree_max=2
+4..f | d | LAW | 'institution' (institucija) of tač. b) is an entity with public powers and legal personality founded by the Canton | c: the text cites 'stavak (1)' of an article without numbered paragraphs | r: čl. 4 tač. b
+4..g | d | LAW | 'property' (imovina) is the things and rights the holder of public office acquired: all things and rights, in particular immovables and movables, claims, business shares, securities, money, works of art, precious metals and stones, owned by the holder or a close relative
+4..h | d | LAW | 'business share' (poslovni udjel) is the investment of money, things and rights in the ownership structure of an enterprise | c: the text cites tač. f), the institution, where the property is tač. g) | r: čl. 4 tač. f;čl. 4 tač. g
+4..i | d | LAW | 'gift' (poklon) is any payment, act, service or object of value given directly to the recipient without a fee or the expectation of one | q: "poklon"...očekivanja naknade
+4..i | d | LAW | does not cover gifts received from a close relative | q: Pokloni primljeni od bliskog srodnika … nisu obuhvaćeni ovim Zakonom
+4..i | d | LAW | does not cover gifts whose value does not exceed 200 KM | v: amount_max_km=200 | q: pokloni čija vrijednost...ovim Zakonom
+4..j | d | LAW | 'protocol gift' (protokolarni poklon) is a gift of representatives of foreign countries and international organisations at official visits
+4..k | d | LAW | 'performance of public office' (obavljanje javne funkcije) is the work of the persons of tač. a) to c) | r: čl. 4 tač. a;čl. 4 tač. b;čl. 4 tač. c
+4..l | d | LAW | 'holders of public office' (nositelji javnih funkcija) are the persons of tač. a) to c) | r: čl. 4 tač. a;čl. 4 tač. b;čl. 4 tač. c
+5 | c | OF | carry out this Law
+6.1 | c | OF | collect, check and process data on the property of holders of public office | q: Ured je nadležan i ovlašten...nositelja javnih funkcija
+6.1 | c | OF | set up and keep the Register of data on property | q: uspostavljanje i vođenje Registra podataka o imovini
+6.1 | c | OF | start misdemeanour proceedings and initiate criminal proceedings for breaches of this Law | q: pokretanje prekršajnog...ovog Zakona
+6.2.a | o | OF | receive the declarations of property
+6.2.b | o | OF | enter and update the data on property in the Register
+6.2.c | o | OF | keep the personal data on property for five years after the end of the office | v: retention_years=5, period_from=the end of the office
+6.2.d | o | OF | destroy the data after five years from the end of the office | v: retention_years=5, period_from=the end of the office
+6.2.e | o | OF | check the data on property
+6.3 | o | OF | keep the Register, by hand or by automatic processing, as a collection of data on property, in accordance with the rules on general and technical protection of personal data
+6.4 | o | OF | keep, besides the Register, a file (dosje) for each person whose data on property are held, with the documents that person enclosed, in the way of st. 2 | c: PASSIVE | r: čl. 6 st. 3;čl. 6 st. 2
+7.1 | c | Government of Županija Posavska (Vlada) and Assembly of Županija Posavska (Skupština) | follow the work of the Office, consider its information and other questions on carrying out this Law
+7.2 | x | GOV | influence the daily work of the Office or ask for information on individual cases
+7.3 | p | GOV | ask for special reports on activities within the competence of the Office | c: for following the supervision of this Law
+7.4 | o | OF | submit to the Government and the Assembly once a year information on its work, the information collected and the irregularities noticed | v: count_per_year=1 | q: Ured podnosi informaciju...utvrđenom ovim Zakonom
+7.4 | o | OF | publish the information on its own website or that of the Government | q: ove informacije Ured objavljuje na svojoj ili Vladinoj web stranici
+7.5.a | o | OF | state in the information, as statistics, the total value of the property and property rights found, separately by level of government
+7.5.b | o | OF | state in the information, as statistics, the increase in the value of the property in the reporting period | c: the text cites 'točke a) stavak (6)' where the property found is in st. 5 tač. a) | r: čl. 7 st. 5 tač. a;čl. 7 st. 6 tač. a
+7.5.c | o | OF | state in the information, as statistics, the value of the gifts recorded in the reporting period
+7.6.a | o | OF | state in the information the individual cases of excessive increase of property, of refusal to deliver personal data and of delivery of incorrect data | c: the competent bodies established them in the reporting period
+7.6.b | o | OF | state in the information the misdemeanour penalties imposed
+7.6.c | o | OF | state in the information the reports submitted to the competent prosecutor's office
+7.7 | d | sessions of the Government and the Assembly (sjednice Vlade i Skupštine) | are open to the public | c: the Office's information of this article is considered
+8.1.a | o | PO | declare the ownership of immovables in the country and abroad
+8.1.b | o | PO | declare the ownership of movables subject to registration with the competent bodies in the country and abroad
+8.1.c | o | PO | declare the ownership of movables worth more than 5,000 KM in the country and abroad | v: amount_over_km=5000
+8.1.d | o | PO | declare stocks, bonds, shares in legal persons and other securities in the country and abroad
+8.1.e | o | PO | declare deposits, dividends and savings in banks and other financial organisations in the country and abroad
+8.1.f | o | PO | declare rights from copyright, patents and similar rights of intellectual property in the country and abroad
+8.1.g | o | PO | declare financial obligations to natural and legal persons in the country and abroad in an amount above 5,000 KM | v: amount_over_km=5000
+8.1.h | o | PO | declare the source and amount of the yearly money income in the country and abroad
+8.2 | o | PO | declare separately, enclosed with the holder's own declaration, the property of each close relative registered in that relative's name | c: the property of the close relatives is separate;PASSIVE
+8.3 | o | OF | ask ex officio for the data needed to declare the property of a close relative | c: the holder of public office is not able to obtain them
+8.4 | o | PO | state the amount and kind of source of each income, and the amount and kind of the financial obligations
+9 | o | PO | declare the property of čl. 8 on taking office | v: deadline_days=30, deadline_from=the day of taking the public office | r: čl. 8
+10 | o | PO | declare the property of čl. 8 every year from 1 to 28 February | c: while the office is held;PASSIVE | v: start_day=1, start_month=2, end_day=28, end_month=2 | r: čl. 8
+11.1 | o | PO | declare the property of čl. 8 after the end of the public office on any ground | v: deadline_days=30, deadline_from=the end of the public office | r: čl. 8
+11.2 | o | PO | give a statement that no activities to acquire property of čl. 8 were started | c: the public office ended, on any ground | r: čl. 8;čl. 11 st. 1
+12 | c | OF | ask holders of public office to deliver the requested information on the property of čl. 8 | r: čl. 8
+13 | p | PO | inspect the holder's own personal data on property kept in the Register | q: Nositelj javne funkcije ima pravo uvida...vode u Registru
+13 | p | PO | require that the holder's personal data on property be corrected or erased | c: the data are found to be incorrect, wrongly stated or processed contrary to the law and the rules on data processing | q: pravo zahtijevati...ili izbrišu
+14.1 | x | PO | seek or receive gifts or other advantages, for the holder, close relatives or third persons, for performing official duties | c: except protocol gifts | q: Nositelj javne funkcije ne može tražiti...obavljanje svojih dužnosti … osim protokolarnih poklona
+14.1 | x | PO | seek or receive gifts that influence or can influence the performance of official duties | c: except protocol gifts | q: Nositelj javne funkcije ne može tražiti, niti primiti … poklone koji utječu...protokolarnih poklona
+14.2 | d | LAW | 'gift' (poklon) is a personal benefit connected with the public duty: things, rights, services without a fee and any other personal benefit given or promised to the holder of public office
+14.3 | p | PO | keep a gift worth up to 200 KM without declaring it | v: amount_max_km=200
+14.4 | d | LAW | several gifts from one or more persons within one year count as a gift of st. 3 | c: the total value of the gifts in one year does not exceed 1,000 KM | v: amount_max_km=1000, period_years=1 | r: čl. 14 st. 3
+14.5 | x | PO | keep a gift worth more than the amount of st. 3 | v: amount_over_km=200 | q: Poklone iznad vrijednosti...ne smiju zadržati | r: čl. 14 st. 3
+14.5 | o | PO | declare a gift worth more than the amount of st. 3 and hand it to the public body in whose name the duty is performed | v: amount_over_km=200 | q: Poklone iznad vrijednosti … obvezni prijaviti...javnu dužnost | r: čl. 14 st. 3
+14.6 | x | PO | receive money, a cheque or another security, whatever the amount
+14.7 | o | PO | ask the giver for the bill | c: the value of the gift is in doubt
+14.8 | d | LAW | the value of a gift is its market value
+14.9 | d | LAW | st. 1 to 8 also apply to a person who receives a gift for the benefit of the holder of public office | r: čl. 14 st. 1;čl. 14 st. 8
+15.1 | d | LAW | protocol gifts are gifts of representatives of foreign countries and international organisations at official visits
+15.2 | o | PO | inform the body or institution where the office is held of a protocol gift | c: the holder received a protocol gift | v: deadline_days=7, deadline_from=the return to the country
+15.3 | d | protocol gifts (protokolarni pokloni) | become the property of the body or institution where the holder performs the duty
+15.4 | p | PO | use protocol gifts that are state symbols, medals and protocol insignia while performing the official duty | c: PASSIVE
+16.1 | o | OF | enter in the Register all gifts received worth more than 200 KM and the names of the persons that gave and received them | c: PASSIVE | v: amount_over_km=200 | r: čl. 6 st. 3
+16.2 | d | LAW | the provisions on the procedure, the declaration of property and its time limits also apply to gifts
+17.1.a | o | PO | state in the form of declaration the declarant's name, surname and office
+17.1.b | o | PO | state in the form of declaration the name and surname of the close relatives for whom the declaration is submitted
+17.1.c | o | PO | state in the form of declaration the personal identity number | q: matični broj
+17.1.c | x | OF | publish the personal identity number | c: PASSIVE | q: matični broj, koji se ne objavljuje javno
+17.1.d | o | PO | state in the form of declaration the name of the body or institution of employment or appointment, its address and the date of appointment
+17.1.e | o | PO | state in the form of declaration the date of submission
+17.1.f | o | PO | state in the form of declaration the immovable property: kind, municipality or city, the state if abroad, area, origin, purchase value, owner, co-ownership and its percentage, kind and source of the means it was bought with
+17.1.g | o | PO | state in the form of declaration the movable property: kind, year of production or purchase, purchase value, owner, with full data on stocks in companies or other institutions, securities and financial obligations to natural and legal persons
+17.1.h | o | PO | state in the form of declaration the participation in supervisory, management and similar boards, with or without a fee
+17.1.i | o | PO | state in the form of declaration the total yearly income by source
+17.1.j | o | PO | give in the form of declaration a personal statement, under full moral, material and criminal responsibility, that the data are true
+17.1.k | o | PO | give in the form of declaration a personal statement, under full moral, material and criminal responsibility, that no part of the property was left out
+17.1.l | o | PO | sign the form of declaration
+17.2 | d | form of declaration (Obrazac prijave) | is a part of this Law and annexed to it | r: čl. 17 st. 1;Prilog
+17.3 | o | OF | process personal data from the Register in accordance with the state data protection law in force | c: PASSIVE | r: ZZLP
+18.1 | c | OF | control the declaration of property and gifts of holders of public office
+18.2 | o | OF | check every declaration for material errors or wrongly completed forms | c: PASSIVE
+18.3 | o | OF | inform the declarant | c: material errors, a wrongly completed or an incomplete declaration are found | q: Ako se utvrde...podnositelja prijave
+18.3 | o | PO | correct or complete the declaration | c: the Office gave notice of errors or an incomplete declaration | v: deadline_days=15, deadline_from=receipt of the notice | q: podnositelja prijave koji je...ispravi ili dopuniti
+18.4 | c | OF | control the data on property and the sources and kind of income it was bought with
+18.5 | o | OF | inform the competent prosecutor's office or other competent bodies | c: income and property are disproportionate, or there are grounds to suspect the truth of the data and the lawfulness of the acquisition
+19.1 | c | OF | check the data submitted in the declaration of property
+19.2 | c | OF | obtain and process personal data in accordance with the state data protection law | c: only to check that the statements in the declaration are correct and true | r: ZZLP
+19.3 | c | OF | ask all competent institutions and legal and natural persons for data | c: they hold data relevant for the checks laid down by this Law
+19.4 | o | PO | agree in the form of declaration with the Office's powers of st. 1 to 3, which the form states expressly | r: čl. 19 st. 1;čl. 19 st. 2;čl. 19 st. 3;Prilog
+20.1 | o | bodies competent for carrying out this Law | make all their activities (reports, information and the like) accessible and public on their website
+20.2 | o | OF | make accessible to the public the information on refusals to deliver personal data on property and other data from the records | c: PASSIVE
+20.3 | d | public access to personal data on the whole property of a holder of public office | is given by stating where the property is, in accordance with čl. 8 and 17 | r: čl. 8;čl. 17
+20.4 | o | OF | make the data of čl. 8 and 17 accessible and publish them on the website | c: PASSIVE | r: čl. 8;čl. 17
+21.1 | p | PO | correct the declaration within 15 days | c: the error was accidental;the text names no event the 15 days run from | v: deadline_days=15 | q: ima rok od 15 dana...pogreške slučajno
+21.1 | x | PO | fail to declare property or a gift to the Office, or give false data on property or a gift (breach of the duties of this Law) | c: with intent to conceal data on property and the gift;the breach has no elements of a criminal offence;the accidental error was not corrected within 15 days;items a) to d) set fines only for late or missing declarations of property, none for false data or gifts | q: Nositelj javne funkcije koji ne prijavi...kaznenih djela, kaznit će se
+21.1.a | x | PO | be late with the yearly declaration of property (misdemeanour) | c: the conditions of the opening words of st. 1 | v: fine_min_km=1000, fine_max_km=2500 | r: čl. 10
+21.1.b | x | PO | fail to declare property on taking office (misdemeanour) | c: the conditions of the opening words of st. 1 | v: fine_min_km=2000, fine_max_km=5000 | r: čl. 9
+21.1.c | x | PO | fail to declare property at the request of the Office (misdemeanour) | c: the conditions of the opening words of st. 1 | v: fine_min_km=2000, fine_max_km=5000 | r: čl. 12
+21.1.d | x | PO | fail to declare property after leaving the office (misdemeanour) | c: the conditions of the opening words of st. 1 | v: fine_min_km=2000, fine_max_km=5000 | r: čl. 11
+21.2 | x | PO | repeat the misdemeanour of st. 1 a), being late with the yearly declaration | v: fine_min_km=3000, fine_max_km=6000 | r: čl. 21 st. 1 tač. a
+21.3 | c | OF | start misdemeanour proceedings for the misdemeanours of this article in accordance with the misdemeanour law of the Federation | r: ZOP
+21.4 | o | OF | file a criminal report with the competent prosecutor's office | c: the breach has the elements of a criminal offence | q: Ako prekršaj...nadležnom tužiteljstvu
+21.4 | d | form of declaration (Obrazac prijave) | has the status of an official document under the criminal code of the Federation | q: obrazac prijave imovine, stupanjem...Federacije Bosne i Hercegovine | r: KZF
+22.1 | o | OF | start the proceedings to establish responsibility for breaches of this Law within 30 days of learning of the breach | c: PASSIVE | v: deadline_days=30, deadline_from=the day of learning of the breach | q: Postupak za utvrđivanje...slučajevima kršenja ovog Zakona
+22.1 | o | OF | start the proceedings to establish responsibility for breaches of this Law within five years of the breach at the latest | c: PASSIVE | v: limitation_years=5, period_from=the day of the breach | q: Postupak za utvrđivanje … najkasnije...kršenja ovog Zakona.
+22.2 | d | LAW | acts with the elements of criminal offences of the criminal code of the Federation become time-barred under that code | r: KZF
+23 | o | GOV | issue the decree on setting up and keeping the Register and on the procedure for checking property, which regulates the form, content and keeping of the Register, on the proposal of the Office | c: the time runs from the entry into force (12. 9. 2026), before the Law applies | v: deadline_days=30, deadline_from=the entry into force of this Law | r: čl. 1
+24 | o | OF | cooperate with the state Agency for the prevention of corruption and other competent bodies | c: for preventing corruption and making and carrying out the strategy against corruption and action plans
+25 | o | PO | declare the property and gifts of čl. 8 | c: the holder is already in office (zatečeni nositelji javne funkcije) | v: deadline_days=90, deadline_from=the day this Law begins to apply | r: čl. 8;čl. 27
+26 | d | LAW | words with a gender meaning apply equally to the male and female gender
+27 | d | LAW | enters into force on the eighth day after its publication in the Narodne novine Županije Posavske | v: days_after_publication=8 | q: Ovaj Zakon stupa...Županije Posavske"
+27 | d | LAW | applies from 1 January 2027 | v: applies_from=2027-01-01 | q: a primjenjivat će se od 01.01.2027. godine
+P | o | PO | enter in the form the purpose and date of submission, and the declarant's name, surname and personal identity number | q: #1-5
+P | o | PO | enter in the form the name, surname and relation of the close relative | q: #6-16
+P | o | PO | enter in the form the name, surname and relation of each person living in a common household with the holder | c: the articles of the Law name only close relatives | q: #17-23 | r: čl. 1 st. 2;čl. 17 st. 1 tač. b
+P | o | PO | enter in the form the office, the body or institution of appointment or election and its address, the dates of appointment and dismissal and the date of the declaration | q: #24-30
+P | o | PO | enter in the form the immovable property: kind, area, municipality or city, state, way of acquisition or origin, kind of ownership, co-ownership in percent, estimated value, purchase value, kind and source of the means it was bought with | q: #31-42
+P | o | PO | enter in the form the movable property: kind, year of production, year of purchase, purchase value, estimated value, form of ownership | q: #43-49
+P | o | PO | enter in the form, with the legal person, state and amount, stocks, savings, ownership shares in a legal person, deposits, dividends, bonds, copyright and patents, and other forms of intellectual property | q: #50-60
+P | o | PO | enter in the form the financial obligations to other persons: kind, creditor's name, amount, state of the creditor's seat | q: #61-65
+P | o | PO | enter in the form other appointments: legal person, office, whether there is a fee and its amount | q: #66-70
+P | o | PO | enter in the form the gifts: date of receipt, kind, market value, giver, the body or institution the gift was handed to, date of handing over, and whether it is a protocol gift and its kind | q: #71-79
+P | o | PO | enter in the form the total yearly income and its source | q: #80-82
+Pn2 | o | PO | state in the form the relation of the close relative to the holder: spouse, unmarried partner, child, mother, father, adoptive parent or adopted child
+Pt3.1 | o | PO | enter in the form the first person living in the common household
+Pt3.2 | o | PO | enter in the form the second person living in the common household
+Pt3.3 | o | PO | enter in the form the third person living in the common household
+Pt3.4 | o | PO | enter in the form the fourth person living in the common household
+Pt3.5 | o | PO | enter in the form the fifth person living in the common household
+Pn3 | o | PO | give in part 4 of the form the data on the office and the institution of appointment or election
+Pn12 | o | PO | make the statements of the form under full moral, material and criminal responsibility
+Pn12@2 | o | PO | state in the form that the data in it are true
+Pn12@3 | o | PO | state in the form that no part of the property was left out
+Pn12@4 | o | PO | agree in the form with the Office's requests for data to all competent institutions and legal and natural persons that hold data relevant for the checks
+Pn12@5 | o | PO | sign the form by hand
+Pn12@6 | o | PO | date the form
+Pn12@7 | o | PO | confirm by the signature that all statements in the form, this one included, are correct
+@ zpdecree
+1.1 | d | DEC | regulates the content, form and keeping of the Register of data on holders of public office and property and other questions on keeping it
+1.2 | d | DEC | holders of public office in Županija Posavska are elected and appointed officials, holders of executive office and advisers, except members of school boards
+2 | d | DEC | words with a gender meaning are neutral and apply equally to the male and female gender
+3.1 | d | REG | is an electronic collection of data on the property of holders of public office and a part of the single anti-corruption information system the Office sets up and runs
+3.2 | o | OF | erase the data from the Register ex officio after five years from the end of the public office | c: PASSIVE | v: retention_years=5, period_from=the end of the public office
+3.3 | o | OF | publish the data from the Register on its website in accordance with the Law | c: PASSIVE | r: ZPI čl. 20
+4.1 | o | OF | open a separate file (dosje) for each holder of public office
+4.2 | d | file of a holder of public office (dosje) | contains the initial declaration (holders in office when the Law began to apply), the declaration on taking office, the yearly declarations, those after the end of the office and those at the request of the Office, the documents collected in the control, the misdemeanour orders issued, the reports to the competent bodies and all other documents on the holder and close relatives collected in declaring, controlling and checking property and gifts | r: ZPI
+4.3 | o | OF | record the declarations received in the register of incoming acts (djelovodnik) | c: PASSIVE | r: čl. 4 st. 2
+4.4 | o | OF | enter in the register of incoming acts the number and date of receipt of the declarations and the holder's name, surname, personal identity number and residence | c: PASSIVE | r: čl. 4 st. 2
+5 | o | OF | set up and keep the Register and enter and update the data in it, on the basis of the data collected on property and gifts
+6.1 | o | OF | compare the declared data with the data of the competent institutions and other legal persons that hold them | c: to establish whether the data in the declaration of property and gifts are correct and true | r: ZPI
+6.2 | o | DB | deliver the requested data and information relevant for the controls, or give the requested documents for inspection, within the time and in the way the Office sets | r: čl. 6 st. 1;ZPI
+7..a | o | REG | contain the declarant's name, surname and office
+7..b | o | REG | contain the name and surname of the close relatives for whom declarations are submitted and the kind of relation
+7..c | o | REG | contain the personal identity number of the holder of public office | q: matični broj nositelja javne funkcije
+7..c | x | OF | publish the personal identity number of the holder of public office | c: PASSIVE | q: matični broj nositelja javne funkcije koji se ne objavljuju javno
+7..d | o | REG | contain the name of the body or institution of employment or appointment, its address and the date of appointment
+7..e | o | REG | contain the date of submission of the declaration
+7..f | o | REG | contain the immovable property: kind, municipality or city, the state if abroad, area, origin, purchase value, owner, co-ownership and its percentage, kind and source of the means it was bought with
+7..g | o | REG | contain the movable property in the country and abroad worth more than 5,000 KM each: kind, year of production or purchase, purchase value, owner | v: amount_over_km=5000 | q: pokretnu imovinu i njenu vrstu...5.000,00 KM … godinu proizvodnje...vlasništvu
+7..g | o | REG | contain the movable property subject to registration with the competent bodies in Bosnia and Herzegovina: year of production or purchase, purchase value, owner | q: pokretnu imovinu koja podliježe...vlasništvu
+7..h | o | REG | contain the data on stocks, shares and bonds, shares in legal persons and other securities in the country and abroad
+7..i | o | REG | contain the data on deposits, dividends and savings in banks and other financial organisations in the country and abroad
+7..j | o | REG | contain the data on rights from copyright, patents and similar rights of intellectual property in the country and abroad
+7..k | o | REG | contain the data on financial obligations to natural and legal persons in the country and abroad in an amount above 5,000 KM | v: amount_over_km=5000
+7..l | o | REG | contain the data on the participation in supervisory, management and similar boards, with or without a fee
+7..m | o | REG | contain the source and amount of the yearly money income in the country and abroad
+7..n | o | REG | contain the data on gifts with a market value above 200 KM | v: amount_over_km=200
+7..o | o | REG | contain the data on protocol gifts
+8.1 | o | HO | authorise an employee of the Office as the person responsible for entering and controlling data in the Register, with the status of chief operator
+8.2 | p | HO | appoint in the way of st. 1 one or more employees as assistant operators, setting out precisely their rights and duties in entering data | r: čl. 8 st. 1
+8.3 | o | OP | enter and update the data in the Register correctly and in time (responsible for it)
+8.4 | o | OP | enter the data from the declaration of property and gifts in the Register | v: deadline_days=30, deadline_from=receipt of the declaration | r: čl. 8 st. 1
+9.1 | d | REG | gives each subject of entry a permanent register number, used on all acts of the Register on that subject
+9.2 | d | register number (registarski broj) | starts from 1, continues without a break and does not change with the calendar year
+10.1 | o | OF | complete the columns of the register of incoming acts with the data marked for each | c: PASSIVE | q: Rubrike u djelovodniku...posebno
+10.1 | x | OF | erase or correct the text entered in the register of incoming acts | c: except as in st. 2;PASSIVE | q: Tekst upisan...ispravljati | r: čl. 10 st. 2
+10.2 | o | OF | strike out smaller errors with a horizontal line, with the signature of the head of the Office and the date of the correction | c: PASSIVE | q: Iznimno...datum ispravke
+10.2 | o | OF | annul the whole entry by striking out the column with a slanting red line and enter the text in the first free column | c: the errors are larger;PASSIVE | q: Ako se radi...slobodnu rubriku
+11.1 | o | OF | keep the declarations of property and gifts, other data collected on property and other documents in the original written form and in electronic form | c: from receipt until the duty to keep them ends;PASSIVE
+11.2 | o | OF | take measures against unauthorised or accidental access to personal data, their change, destruction, loss or unauthorised transfer, other unlawful processing and misuse
+11.3 | o | OF | protect personal data in accordance with the state data protection law 12/25 | c: PASSIVE | r: ZZLP
+11.4 | o | OF | keep the files of holders of public office in separate rooms, in metal or wooden cabinets with locks, with adequate protection | c: PASSIVE
+12 | d | DEC | the administrative procedure law of the Federation applies to all questions the Decree does not regulate | r: ZUP
+13.1 | o | OP | check whether the declaration has material errors or errors in completing it or is incomplete | c: on receipt of the data and their entry in the Register
+13.2 | o | OP | draw up an official note | c: the operator notices material errors, errors in completing the declaration or an incomplete declaration
+13.3 | o | OF | act as laid down by čl. 21 of the Law | c: a material error, an error in completing the declaration or an incomplete declaration is found;PASSIVE;čl. 21 is the penal article, the notice and the 15 days to correct are in čl. 18 st. 3 of the Law | r: ZPI čl. 21;ZPI čl. 18 st. 3
+14.1 | o | OF | control in a calendar year the data on property, gifts and the sources and kind of income of at least 20 holders of public office | v: count_min=20
+14.2 | o | OF | choose at random the holders of public office for regular controls | c: PASSIVE | q: Redovne kontrole...slučajnog odabira
+14.2 | x | OF | control one holder of public office in a regular control more than once | c: unless all holders of public office were controlled before;PASSIVE | q: ne može vršiti...obuhvaćeni kontrolom
+14.3 | o | OF | adopt from 1 to 31 January the plan of controls for each calendar year, on the basis of an analysis of the checks carried out | v: start_day=1, start_month=1, end_day=31, end_month=1
+15.1 | c | official of the Office (službena osoba Ureda) | conduct the procedure of controlling the data on property, gifts and the sources and kind of income
+15.2 | o | HO | issue a separate act authorising the official of st. 1, with the official's personal data, the extent of the powers and duties, and the subject of the control | r: čl. 15 st. 1
+16.1 | o | OF | control property by collecting and checking documents and evidence on ownership, purchase value, the source and kind of income it was bought with, and on the subject's income, expenses and financial obligations | c: PASSIVE
+16.2 | o | AO | ask the competent institutions for the documents and evidence needed and compare the declared data with those of the public bodies and other legal persons | q: U cilju izvršenja...drugih pravnih osoba
+16.2 | o | DB | deliver the requested data and information relevant for the controls within the time and in the way the Office sets | q: Sva tijela...javnih funkcija
+17 | o | AO | take statements of third persons | c: the authorised person finds it necessary
+18.1 | o | AO | engage an expert | c: the authorised person finds it necessary
+18.2 | o | OF | bear the costs of the expert
+19 | o | AO | let the subject of the control comment on all facts and circumstances relevant for the control | c: before the control is formally ended
+20.1 | o | AO | end the control by drawing up a report on the control of property, gifts and the sources and kind of income
+20.2 | o | OF | put the report in the file of the holder, and the control is deemed ended | c: no disproportion between income and property was noticed and there are no grounds to suspect the truth of the data;PASSIVE
+20.3 | o | OF | forward the report with all documents and evidence without delay to the competent prosecutor's office and/or other competent institutions | c: a disproportion between income and property was noticed, or there are grounds to suspect the truth of the data and the lawfulness of the acquisition
+21 | o | OF | act under the misdemeanour law when starting misdemeanour proceedings | r: ZOP
+22 | c | OF | punish holders of public office by a misdemeanour order for breaches of duties of the Law | c: the breach has no elements of a criminal offence | r: ZPI
+23 | c | HO | issue a misdemeanour order in accordance with čl. 21 of the Law | r: ZPI čl. 21
+24.1 | o | OF | cooperate with the state Agency for the prevention of corruption, delivering all necessary data and information at its request | c: for preventing corruption and making and carrying out the strategy against corruption and action plans
+24.2 | o | OF | initiate cooperation and a memorandum of understanding with the competent institutions, including the prosecutors' offices and the State Investigation and Protection Agency
+25 | d | DEC | enters into force on the day it is made (3 December 2026) | q: Ova Uredba stupa na snagu danom donošenja
+25 | d | DEC | applies from 1 January 2027 | v: applies_from=2027-01-01 | q: primjenjivat će se od 01.01.2027.godine
+25 | o | DEC | be published in the Narodne novine Županije Posavske | c: PASSIVE | q: objavit će se...Posavske

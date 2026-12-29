@@ -311,6 +311,11 @@ Act: `canton-zenicko-dobojski/zakon-o-prijavljivanju-i-postupku-provjere-podatak
 - **Citing.** Čl. 2 has items a) to h) and no numbered paragraph. The Register is kept under čl. 6 st. (3), though čl. 18 st. (9) cites st. (5). Čl. 10 and čl. 12 st. (1) each list what is declared, in different words (insurance policies, and debts other than those to banks and financial organisations, only in čl. 12).
 - **Leads, not findings**: čl. 23 (a criminal offence with prison from six months to three years, in a cantonal law) against the Federation's competence and the FBiH criminal code; čl. 8 st. (8) and (9), čl. 11 st. (2) and čl. 13 st. (2) (a second 30 days) beside
   the fines of čl. 24 st. (1), of which only d) and g) wait for the second period; čl. 22 st. (2) (publication of all data of čl. 10) and čl. 10 st. (2) against the state law on personal data; čl. 6 st. (2) d) (data destroyed after five years).
+- Norms (MH-2979): 169, every paragraph and item. The decree on the Register is still not published (29/26 is the last issue on zdk.ba, 29. 12. 2026). More leads from the extraction:
+  - Čl. 10 st. (1) j) (every gift is declared) and čl. 18 st. (9) (all gifts received are entered in the Register) beside čl. 18 st. (2) (a gift up to 20% of the average net pay is kept without declaring it).
+  - Čl. 24 st. (1) e) names only the yearly declaration but cites the whole of čl. 12 st. (3): no clear fine for the supplement after a change (b) or the declaration in proceedings (c).
+  - Čl. 24 st. (1) i) fines not declaring a gift 'prema propisanoj proceduri iz člana 18.', which orders the gift handed over, not declared; the institution reports it to the Office.
+  - Čl. 15 st. (2) sends the Office to 'radnje iz člana 23.', a criminal offence with no action of the Office in it. Čl. 21 st. (3) and 17 st. (4) bind institutions without a fine.
 
 ## Free legal aid (MH-2945)
 
