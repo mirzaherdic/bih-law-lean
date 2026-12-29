@@ -43,6 +43,38 @@ Acts:
 In the other acts: ballot decision čl. 3 st. 5 cites čl. 2 st. 3 (none; the colours are in st. 2); complaints instruction čl. 11 st. 3 cites st. 1 where st. 2
 fits, and čl. 12 st. 3 says 'ovog zakona'. Which article "fits" is the extraction's reading, not a correction made by the Commission.
 
+## Financing of political parties and its by-laws (MH-2932)
+
+Acts (ingest and sources: MH-2867, `corpus/sources/state--elections.md`):
+- `state/zakon-o-finansiranju-politickih-stranaka` ("the law"; 110 norms)
+- `state/pravilnik-o-finansijskim-izvjestajima-politickih-stranaka` ("party rulebook", 19/26; 100)
+- `state/pravilnik-o-finansijskim-izvjestajima-nezavisnih-kandidata` ("candidate rulebook", 32/26; 78)
+- `state/uputstvo-o-posebnom-racunu-za-finansiranje-troskova-izborne-kampanje` ("account instruction"; 31)
+- `state/uputstvo-o-donosenju-programa-utroska-sredstava-politicke-stranke` ("programme instruction"; 37)
+- `state/pravilnik-o-administrativnim-procedurama-pregleda-kontrole-i-revizije-finansijskih-izvjestaja-politickih-stranaka` ("audit rulebook"; 54)
+
+**Norms**: every paragraph and list item of the six acts. The printed forms are not ingested.
+
+- **Citing the law**: čl. 11, 19 and 20 print their first paragraph without a number and the second as '(2)' (41/16). The first is cited as `čl. 11`,
+  `čl. 19 tač. a` …, `čl. 20 tač. a` …, the second as `st. 2`.
+- **Fines of the law**: čl. 19 500 to 10,000 KM, čl. 20 up to three times the funds received (`fine_multiplier_max`; no minimum is stated), both with 200 to
+  2,000 KM for the natural person who commits the offence.
+- **Passive rules, the extraction's reading**: the audit rulebook's 'dostavlja se' (čl. 12 st. 7, 18 st. 7) is given to the Commission, because čl. 20 st. 1 says that it
+  delivers the final reports; the preliminary reports (čl. 10 st. 2, 16 st. 2) are given to the auditor who prepares them. 'Neće biti dostupni javnosti' in the two
+  rulebooks is a prohibition on the Commission, which publishes the reports. Who distributes the budget funds of the law's čl. 7 st. 3 is not said: `authority`.
+- **The audit rulebook's čl. 4** gives two norms: the Service's notice, and the party's seven days to remedy.
+
+**References and wording that do not fit**, kept as printed:
+
+| Where | Text | Problem |
+|---|---|---|
+| law čl. 4 st. 2 | report submitted 'u skladu s članom 11.' | the duty to submit it and its date are in čl. 12 |
+| audit rulebook čl. 20 st. 2 | audit opinions are published under čl. 13 st. 5 of the law | čl. 13 st. 5 is on the parties' reports; the opinions are in čl. 10 st. 7 |
+| audit rulebook čl. 3 st. 1 | the rulebooks on annual and on election reports | replaced by the party rulebook (its čl. 39) |
+| account instruction čl. 4 | 'pojedini kandidat političke stranke' | the article is on lists of independent candidates |
+| candidate rulebook čl. 13 | 'Obrazac 3.6.' | the form is N3.6 |
+| programme instruction čl. 3 st. 1, 2 | the content of the programme twice | only st. 2 asks for the link with the ledger accounts and an explanation; st. 1 asks for the number and date of the decision, st. 2 of the programme |
+
 ## Central Election Commission by-laws on candidacy, ballot order and media (MH-2927)
 
 Acts:

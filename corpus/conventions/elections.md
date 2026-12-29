@@ -16,6 +16,14 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `remainder_threshold`, `rounding_unit`. A clock hour is never a `deadline_hours` value.
 - Passive rules on packing and delivering election material go to the body that the same act makes provide it.
 - A list of grounds for an invalid ballot, or of definitions, has one norm per point, as further norms on the article (`.2`, `.3`, …).
+- Acts on the financing of political parties and of election campaigns (MH-2932) use the addressees of chapter 15 of the election law: `political party`, `independent candidate`,
+  `political party and independent candidate`, `authorised person for financial reports`, `Central Election Commission of BiH`; further `Audit Service of the Central
+  Election Commission of BiH` (Služba za reviziju), `auditor`, `natural person`, `legal person`, `member of a political party`.
+- A rule on what a form contains ('U Obrazac 3.2. … unose se') is one obligation of the party or candidate on the paragraph; its action lists every item. The list of prohibited or
+  permitted sources of financing and the list of offences have one norm per item.
+- Value keys: `deadline_month_day` for a day of each year ('do 31.3.' is "03-31"), `amount_max_km` (highest contribution), `share_max_percent`, `fine_multiplier_max` (a fine of up to N
+  times the amount received), `earliest_months_before`, `period_months`, `retention_years_min`. 'Three days before election day' is `deadline_days_before` with
+  `deadline_from`; the election law's own norms (čl. 15.1d st. 3) have it as `days_before`, so a search compares both keys.
 - By-laws of the Central Election Commission on candidacy, the order on the ballot and media (MH-2927) add these addressees: `political subject` (politički subjekt: party, independent
   candidate, coalition or list of independent candidates; the narrower `political party or independent candidate`, `coalition or list of independent candidates` where the provision names only
   them), `person responsible for collecting signatures`, `user of the electronic services` and `applicant for certification` (the by-law's own words for the same subject), `media`, `electronic media`,
