@@ -25,12 +25,12 @@ Tier 2, searched on 2026-12-29: the bylaws in force that set rights, duties, lim
 | Disciplinary procedure, solitary confinement and isolation | 22/23, am. 50/23 | `akt/o8Evb3r6Rjo=`, `akt/TnP2sgztz5k76kjn45hfbUUY=` | MH-2905 |
 | Classification of prisoners | 28/21 | `akt/ohz4nh78h77vr85vvBPohz4nh78h77I=` | MH-2905 |
 | Use of force | 28/21, am. 85/26 | `akt/auE2UUD9geY=`, `akt/4wLGvx6XCsw=`. Taken in: it limits what may be done to a prisoner | MH-2905 |
-| Criteria for assignment to prisons | 103/12 | `akt/JCx1m3pMCuQ=` | MH-2906 |
-| Pay for prisoners' work | 8/25 | `akt/zux6F3Yohz4nh78h773m4=` | MH-2906 |
-| Work for the common good | consolidated 97/15 | `akt/t3JrZJMWgztz5k76kjn45hjo=` | MH-2906 |
-| Security measures of psychiatric and addiction treatment | consolidated 20/12 | `akt/de7rPIY4jHM=` | MH-2906 |
-| Testing for infections and drugs | 73/13 | `akt/dyvohz4nh78h77bFvJhhc=` | MH-2906 |
-| Detainees' money | 35/10 | `akt/XYEBxkIjYh0=` | MH-2906 |
+| Criteria for assignment to prisons | 103/12 | `akt/JCx1m3pMCuQ=` | MH-2906 (ingested) |
+| Pay for prisoners' work | 8/25 | `akt/zux6F3Yohz4nh78h773m4=` | MH-2906 (ingested) |
+| Work for the common good | consolidated 97/15 | `akt/t3JrZJMWgztz5k76kjn45hjo=` | MH-2906 (ingested) |
+| Security measures of psychiatric and addiction treatment | consolidated 20/12 | `akt/de7rPIY4jHM=` | MH-2906 (ingested) |
+| Testing for infections and drugs | 73/13 | `akt/dyvohz4nh78h77bFvJhhc=` | MH-2906 (ingested) |
+| Detainees' money | 35/10 | `akt/XYEBxkIjYh0=` | MH-2906 (ingested) |
 | Costs of criminal procedure (procedure law čl. 192) | Council of Ministers 44/05, am. 62/10, 80/12, 90/24 | amendments: `akt/gLPQQDWTYig=`, `akt/WWOv2A6MsQA=`, `akt/ohz4nh78h77ohz4nh78h77QDQtoXZohz4nh78h77g=`. Base: the archive lists a capture of `http://www.mpr.gov.ba/biblioteka/podzakonski_akti/44_05_BJ_Odluka o troskovima ZKP.pdf`; on 29 December it refused the download each time (HTTP 429, 503), so **the base text was not read** | MH-2907 |
 | DNA samples (procedure law čl. 115) | 35/07 | archive, capture 20080908062436 of `http://www.mpr.gov.ba:80/userfiles/file/Biblioteka/akti/bh/Pravilnik DNK - 35-07.pdf`, 13 articles | MH-2907 |
 | Prisoners' requests and complaints | 42/05 | archive, capture 20081119033234 of `http://www.mpr.gov.ba/userfiles/file/Biblioteka/akti/bh/Pravilnik o upucivanju molbi, zalbi 42-05.pdf` | MH-2907 |

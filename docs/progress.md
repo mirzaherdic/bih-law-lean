@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2906 · Six state bylaws on the execution of sanctions ingested (103/12, 8/25, 97/15, 20/12, 73/13, 35/10); norms MH-2954, search MH-2955
 - 2026-12-29 · MH-2867 · State law on financing political parties (95/12, 41/16) and five by-laws of the Central Election Commission ingested (132 articles); the audit rulebook's original is 103/08, on izbori.ba; no lint errors; extraction MH-2932 filed
 - 2026-12-29 · MH-2902 · Norms of the RS law on nature protection (49/24): 647, every paragraph and list item of the 116 articles linked; leads for the search MH-2904 in corpus/notes/rs--environment.md
 - 2026-12-29 · MH-2901 · Norms of the RS law on cultural goods (38/22): 463 norms on 106 articles, every paragraph and list item linked; leads for MH-2904 in the notes

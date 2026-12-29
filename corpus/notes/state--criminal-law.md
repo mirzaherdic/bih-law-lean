@@ -176,3 +176,46 @@ Acts: `state/zakon-bosne-i-hercegovine-o-pomilovanju` (93/05), `state/zakon-o-pr
   - 83/16 čl. 47 st. 1 asks for a form of the list of providers, 43/18 has none; 43/18 (records) čl. 1 announces a record of issued orders whose content no article gives;
   - 83/16 čl. 25 st. 1 and 2 leave defence before the Court to lawyers on the list, and the criminal procedure law's čl. 46 has the judge appoint counsel for a person without means: two routes with two tests (čl. 17 of 83/16: 40% of the average net pay; čl. 46 of the procedure law: cannot bear the costs) and two tariffs (25/19; the rules on costs under čl. 185 of the procedure law, 44/05 and 90/24: MH-2905 to MH-2907);
   - 25/19 čl. 4 st. 1 names the fee for defence before the criminal and the appellate panel 'u slučaju ukinute presude'; it is unclear whether these words limit only the appellate panel. Čl. 3 cites its paragraphs as points.
+
+## Assignment, pay, work for the common good, security measures, testing, detainees' money (MH-2906)
+
+Acts: `state/pravilnik-o-kriterijima-za-upucivanje-osudjenih-lica-na-izdrzavanje-kazne-zatvora` (103/12), `state/pravilnik-o-naknadama-za-rad-pritvorenika-i-zatvorenika-u-zavodu-za-izvrsenje-krivicnih-sankcija-pritvora-i-drugih-mjera` (8/25), `state/pravilnik-o-vrsti-i-uslovima-za-izvrsenje-krivicne-sankcije-rada-za-opce-dobro-na-slobodi` (97/15), `state/pravilnik-o-izvrsenju-mjera-sigurnosti-obaveznog-psihijatrijskog-lijecenja-i-obaveznog-lijecenja-od-ovisnosti` (20/12), `state/pravilnik-o-testiranju-pritvorenika-i-zatvorenika-na-zarazne-bolesti-ili-uzimanja-opojnih-droga-ili-psihoaktivnih-sredstava` (73/13), `state/uputstvo-o-principima-vodjenja-blagajne-novcanog-depozita-pritvorenih-osoba` (35/10)
+
+- **Not extracted yet** (norms MH-2954, search MH-2955). Sources: `corpus/sources/state--criminal-law.md`, the section of this issue. The record of 73/13 is the entry `Obrazac ZAPISNIK` (`#obrazac-ZAPISNIK`); point N of 35/10 is `čl. N`.
+- **Old article numbers.** All but 8/25 cite the law on execution (L) by the text 12/10. In L 22/16: testing čl. 76 is čl. 85, breaches of discipline čl. 100 is čl. 112. Read the citation by its subject.
+- **In force** (reckoned): 103/12 on 2. 1. 2013, 73/13 on 1. 10. 2013, 35/10 on 2. 6. 2010; on publication: 8/25 (18. 2. 2025), 97/15 (21. 12. 2015), 20/12 (13. 3. 2012).
+- **Leads, not findings** (read at ingest, not searched). Assignment, 103/12:
+  - čl. 16 st. 1 allows a request for transfer to a prisoner who has served half and spends annual leave with the family; L čl. 184 st. 1 asks for half and privileges outside the prison;
+  - čl. 6 st. 1 starts also detention only when the decision is final; compare the criminal procedure law on detention;
+  - čl. 16 st. 5 and čl. 22 st. 2: the appeal against the Minister's decision goes to the Ministry; čl. 18 st. 2 and 22 st. 3 exclude the administrative dispute (L čl. 184 st. 6 and 186 st. 2 do so for transfers on request);
+  - čl. 3 rests on BiH having no prison of its own: compare 54/19, the decision on the first day of work of the prison (title read only);
+  - čl. 13 and 14 name entity rulebooks that have later ones.
+- Pay, 8/25:
+  - čl. 3 st. 1 and čl. 6 (a base of at least 20% of the civil servants' base times 3 to 4) next to L čl. 106 st. 3 (a quarter to a half of the average pay on similar work); čl. 4 st. 1 wants both met;
+  - čl. 16 raises pay for overtime (35%) and holidays (50%) but not for night work or hard conditions, which L čl. 106 st. 4 names, and leaves other non-working days without a rate;
+  - čl. 14: 70% of the prisoner's own pay of the month before; L čl. 106 st. 5: 70% of the average pay of its st. 3;
+  - čl. 20 st. 2 and 3 cap the money a prisoner may send out in a month; L čl. 109: free disposal;
+  - čl. 21 opens half the pay of detainees too, for maintenance and damage; L čl. 161 speaks of prisoners, and of other obligations as well;
+  - čl. 4 st. 9 takes pay away only for escape and solitary confinement, čl. 15 also for the measure of isolation.
+- Work for the common good, 97/15:
+  - čl. 22 st. 1: the decision on the place of work within 15 days of the final judgment; L čl. 231 st. 1: within eight days;
+  - čl. 7 st. 4: sending to work not before one month from service of the judgment on the Ministry; the criminal code čl. 43 st. 3 has one month to one year for doing the work;
+  - čl. 4 st. 2 (at least ten working days in the first month) next to the code's ten to 90 days in all, set by the court;
+  - čl. 23: no administrative dispute against the Minister's decision; no such rule in L čl. 230 and 231;
+  - čl. 31 st. 4 and 6; čl. 7 st. 2 (90 days) and čl. 3 (90 working days).
+- Security measures, 20/12:
+  - čl. 25 st. 2: bathing once a week, more often if allowed; L čl. 71 st. 6: at least once a day;
+  - čl. 55 st. 2 and 56: letters are handed over open, may be kept back or banned for harm to health; L čl. 241 st. 1: an unlimited right to letters from the family and others, čl. 90 st. 2: closed letters. Čl. 57 protects only letters to bodies;
+  - čl. 34 st. 3: rights limited only by a law; L čl. 240 st. 4: by a law or another special regulation. The rulebook itself limits them;
+  - čl. 2 st. 1 (carried out in the forensic psychiatry institution) next to L čl. 232 st. 1 and 233 st. 1 (in the prison) and čl. 234 st. 2; čl. 2 st. 3 next to L čl. 232 st. 2 and 233 st. 2, which refer to the entity's law;
+  - čl. 87 st. 1: work for the common good with a sentence of at most six months; the code čl. 43 st. 1: up to one year;
+  - čl. 40: electroconvulsive treatment without consent in an emergency; čl. 38 st. 6 (no guardian: examination by st. 2 and 3); compare the laws on persons with mental disorders and the European Convention čl. 3 and 8;
+  - čl. 43 st. 1: records open to the court only, against its st. 4 and čl. 42 st. 3, and the patient's own access under the data protection law;
+  - čl. 70: penalties for patients (loss of visits, of therapy work) that L čl. 114 does not list; čl. 83: a report to the court once a year (European Convention čl. 5 st. 4).
+- Testing, 73/13:
+  - čl. 3 st. 1: tests by random choice, at admission and after every absence; L čl. 85 st. 1: only on a founded suspicion;
+  - čl. 3 st. 2 and čl. 7 st. 4 make refusal a breach of discipline, čl. 7 st. 5 presumes that who refuses is under the influence; L čl. 112 st. 3 lists no refusal (the rulebook relies on items 2 c, 7 and 13);
+  - čl. 6 st. 6 and 7: up to five hours, exceptionally six, in a separate room under a guard; L čl. 85 st. 2: under a doctor's supervision;
+  - čl. 8 st. 1 has a repeated test asked for 'u roku … utvrđen ovim pravilnikom', and no article sets one: the record says at once ('odmah'), čl. 6 st. 4 keeps the sample six days;
+  - čl. 3 st. 3 needs consent for HIV and hepatitis C only.
+- Detainees' money, 35/10: point 4 has the director approve every payment, 15/20 (being ingested in MH-2905) the body that conducts the proceedings; point 20 threatens liability though point 1 calls the act recommendations.

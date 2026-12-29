@@ -99,3 +99,24 @@ State and FBiH bylaws on the misdemeanour record, the register of fines, the for
   Issues whose page lists no act and whose PDF is not conclusive: 17, 25/07; 16/13; 91/14; 15, 47, 49, 64, 66/15; 27, 50, 73/16; 31, 61, 63, 65/17; 73/18; 18, 31, 47, 49, 51, 57, 58, 67, 71/19; 3, 5, 9, 11, 19, 37, 42, 50/20; 37, 55, 72/21; 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88/22; 33, 67, 69, 73, 89/23; 1, 30, 45, 76/24; 19, 27, 55, 61, 80/25; 1, 5/26.
 - **Not read**: the gazette page of 93/05 (no act page, no free PDF); the rulebook on the staff of the legal aid office (83/16 čl. 9), which the lists do not show; court decisions on these laws.
 - **Access**: on 2026-12-29 the Wayback Machine sent now an HTML page 'Temporarily Offline', now error 503; repeat.
+
+## Bylaws on assignment to prisons, pay, work for the common good, security measures, testing and detainees' money (MH-2906)
+
+`scripts/corpus/state_sanctions_bylaws.py` (`--offline` uses `raw/`). The texts were found by MH-2829 (`several--criminal-bylaws.md`). All are act pages, `sluzbenilist.ba/page/akt/<id>`.
+
+| Act | Text | Use |
+|---|---|---|
+| Criteria for assignment to prisons 103/12 (25. 12. 2012) | `JCx1m3pMCuQ=` | **Ingested**, 30 articles |
+| Pay for the work of detainees and prisoners 8/25 (18. 2. 2025) | `zux6F3Yohz4nh78h773m4=` | **Ingested**, 24 articles |
+| Work for the common good at liberty, consolidated 97/15 (21. 12. 2015) | `t3JrZJMWgztz5k76kjn45hjo=` | **Ingested**, 45 articles. 18/06, 43/10 and 18/14, which it takes in, were not compared |
+| Security measures of psychiatric and addiction treatment, consolidated 20/12 (13. 3. 2012) | `de7rPIY4jHM=` | **Ingested**, 90 articles. 65/05, 58/10 and 2/11, which it takes in, were not compared |
+| Testing for infections and drugs 73/13 (23. 9. 2013) | `dyvohz4nh78h77bFvJhhc=`; its three images are the record | **Ingested**, 9 articles and the record, transcribed by hand |
+| Instruction on the cash desk of detainees' deposits 35/10 (3. 5. 2010) | `XYEBxkIjYh0=` | **Ingested**, 21 points |
+
+- **Act pages against the gazette**: every line, and every join between two lines, was looked up in the free PDF of the issue. The page of 73/13 numbers the paragraphs of čl. 3 wrongly and has four slips more, that of 8/25 one word; the PDF is followed (`PRINTED` in the recipe). The PDF of 35/10 is in a Latin YU font. The PDF holds
+  three editions, so a word that only the Croatian one prints would pass the search line by line.
+- **Amendment check**: act lists of Službeni glasnik BiH 2010–2026, to 89/26 (`gazette_toc.py --gazette bih`, patterns for sanctions, prison, detention, convicts, common good, psychiatric, addiction, testing, deposit, cash desk, security measures): no act that amends or repeals any of the six.
+  Searched for a repealing clause, none of which names one of the six: 15/20, 65/20, 19/21 and 50/25 (house rules), 22/23 and 50/23 (discipline), 28/21 (classification; use of force), 85/26.
+  Issues whose page lists no act and whose PDF is not conclusive: 16/13; 91/14; 15, 47, 49, 64, 66/15; 27, 50, 73/16; 31, 61, 63, 65/17; 73/18; 18, 31, 47, 49, 51, 57, 58, 67, 71/19; 3, 5, 9, 11, 19, 37, 42, 50/20; 37, 55, 72/21; 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88/22; 33, 67, 69, 73, 89/23; 1, 30, 45, 76/24; 19, 27, 55, 61, 80/25; 1, 5/26.
+- **Not ingested**: fees of the commissioners 6/16, their choice 54/07 and 41/10, the instruction on the register of convicts (41/10), left out by MH-2829 or without a rule on rights; the director's rulebook on the jobs of prisoners (8/25 čl. 22), an internal act the lists do not show.
+- **Not read**: court decisions on these acts.

@@ -412,3 +412,4 @@ Every section of the source records in this directory and the files that hold it
 | Legal aid: RS and Brčko ingested (MH-2885) | `several--legal-aid` |
 | Laws on free legal aid of Sarajevo, Zeničko-dobojski and Tuzlanski (MH-2886) | `several--legal-aid` |
 | Legal aid laws of Unsko-sanski, Bosansko-podrinjski and Hercegovačko-neretvanski kanton: ingest (MH-2887) | `several--legal-aid` |
+| Bylaws on assignment to prisons, pay, work for the common good, security measures, testing and detainees' money (MH-2906) | `state--criminal-law` |
