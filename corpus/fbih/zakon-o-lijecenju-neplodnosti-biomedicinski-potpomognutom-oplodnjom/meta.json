@@ -1,0 +1,26 @@
+{
+  "title": "Zakon o liječenju neplodnosti biomedicinski potpomognutom oplodnjom",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 59/18, 44/22",
+  "source_urls": [
+    "https://fmoh.gov.ba/uploads/files/Zakon_o_BMPO_59_18.pdf",
+    "https://fmoh.gov.ba/uploads/files/Zakon%20o%20izmjenama%20BMPO.pdf"
+  ],
+  "fetched_at": "2026-12-29T22:31:28Z",
+  "consolidated": false,
+  "articles": 74,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 59/18 of 27. 7. 2018, in force 4. 8. 2018 (čl. 74), with the amendment 44/22 of 8. 6. 2022 (decree 01-02-1-264-01/22), in force 9. 6. 2022 and applied from 1. 1. 2023 (its čl. 5).",
+    "No official consolidated text was found. The amendment is applied edit by edit from scripts/corpus/amendments/fbih-zakon-o-lijecenju-neplodnosti-biomedicinski-potpomognutom-oplodnjom.json by scripts/corpus/fbih_blood_transplantation.py, which checks that each inserted text is in the Bosnian text of the amending law. Its transitional provision and its entry into force (44/22 čl. 4, 5) are in amending_acts.jsonl.",
+    "Text: gazette pages posted by the Federal Ministry of Health; the Bosnian text is taken. The script compares it on every run with the Croatian and the Serbian text of the same pages: the same 74 articles and the same numbers, except that čl. 63, 64 and 65 print 'tri do 10 godina' where the other two write 'deset'.",
+    "Amendments: act lists of Službene novine FBiH 2018–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih; read 2026-12-29, MH-3092): 44/22, no other. Issues whose page lists no act and whose PDF was not conclusive are not covered (2012/072, 2018/090, 2019/059, 061, 2022/004, 005). The lists give titles only, so a change inside another act would not show.",
+    "44/22 čl. 2 replaces čl. 29 st. 1, and moves the cost from compulsory health insurance to the budget of the Federation, but leaves the article's title '… na teret sredstava obaveznog zdravstvenog osiguranja' as it was.",
+    "Kept as printed: 'emriona' (čl. 25), 'transparetnog', 'stava (1) član 16.' (čl. 70). Čl. 19 has two unnumbered paragraphs among the numbered ones, after (3) and after (5), in the source."
+  ],
+  "published": {
+    "issue": "59/18",
+    "date": "2018-07-27",
+    "source": "act list of Službene novine FBiH 59/18 on sluzbenilist.ba (gazette_toc.py, MH-3092)"
+  }
+}

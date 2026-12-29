@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3092 · Ingested and linted the FBiH laws on blood (9/10), transplantation (75/09 with 95/17, 53/24) and assisted reproduction (59/18 with 44/22) and the rulebook on transfusion premises (29/11): 239 articles, no lint entry. The linter leaves a title followed by the gazette of another act of that title unresolved. Bylaws and extraction filed.
 - 2026-12-29 · MH-3064 · Kanton Sarajevo social protection law and kindergarten subsidy decree, techniques left open: 4 candidates (BIH-3994 to 3997: full institution, refugees' social aid, half-time compensation, placement without consent), 2 finite-case schedules (ks-szz-131, ks-szz-38, no defect); read against the federal laws 52/22 and 13/25; certify batch MH-3313
 - 2026-12-29 · MH-3089 · Ingested nine state bylaws on medicines (authorisation 75/11, classification 50/25, labelling 52/26, advertising 40/10, prices 3/17, import 23/11 twice, humanitarian import 54/14, costs 70/09; 241 articles), no lint entries; follow-ups MH-3321 to MH-3324
 - 2026-12-29 · MH-3091 · FBiH laws on patients' rights (40/10), doctors (56/13), nursing and midwifery (43/13) and the rulebook on consent forms (95/13, forms transcribed) ingested: 214 articles, no lint entries, no amendment found; follow-ups MH-3325, MH-3326, MH-3327, MH-3328, MH-3329

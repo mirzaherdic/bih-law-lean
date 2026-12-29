@@ -637,6 +637,15 @@ class UnanchoredTest(unittest.TestCase):
                             title="Zakon o radu")
         self.assertEqual((hits, linter.stats["unresolved: own title followed by a gazette"]), ([], 1))
 
+    def test_title_with_the_gazette_of_another_act(self):
+        # FBiH Zakon o krvi i krvnim sastojcima čl. 63 st. 3 (MH-3092): the health care law of 1997, not that of 2010
+        law = fake_act({"čl. 85": ["a"]}, title="Zakon o zdravstvenoj zaštiti")
+        law.rel, law.meta["gazette"] = "fbih/z", "Službene novine Federacije BiH 46/10, 75/13"
+        text = 'odredbe člana 85. stav 2. Zakona o zdravstvenoj zaštiti ("Službene novine Federacije BiH", {}).'
+        for issue, found in (("broj 29/97", 0), ("br. 46/10 i 75/13", 1), ("br. 46/10, 75/13 i 1/20", 1)):
+            hits, linter = lint({"čl. 1": [text.format(issue)]}, [law], title="Zakon o krvi")
+            self.assertEqual((len(hits), linter.stats["unresolved: title followed by the gazette of another act"]), (found, 1 - found))
+
     def test_bare_ustava_in_a_constitution(self):
         arts = {"čl. 85": ["(1) a", "Odredbe čl. 85. do 89. Ustava o predsjedniku odnose se i na potpredsjednika."],
                 "čl. 86": ["a"], "čl. 87": ["a"], "čl. 88": ["a"]}

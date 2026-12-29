@@ -1,0 +1,26 @@
+{
+  "title": "Zakon o krvi i krvnim sastojcima",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 9/10",
+  "source_urls": [
+    "https://fmoh.gov.ba/uploads/files/zakon_o_krvi_i_krvnim_sastojcima_09-10.pdf",
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/Zakon%2520o%2520krvi%2520ikrvnim%2520sastojcima%2520SlnFBiH%25209-10.pdf"
+  ],
+  "fetched_at": "2026-12-29T22:31:25Z",
+  "consolidated": false,
+  "articles": 66,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, promulgated by decree 01-02-87/10, Službene novine Federacije BiH 9/10 of 26. 2. 2010, in force on the eighth day after publication (čl. 66), 6. 3. 2010.",
+    "Text: the Bosnian text posted by the Federal Ministry of Health, typed, not a gazette page. scripts/corpus/fbih_blood_transplantation.py compares it on every run, word for word, with the copy posted by the Ministry of Health of Kanton Sarajevo: they differ in five words, four of them typing errors of the other copy ('solidar' nosti', 'antitjela' twice, 'sadžavati') and 'PRELAZNE' against 'PRIJELAZNE' in the title of part XIV. No gazette page was found. The decree and the signatures are left out.",
+    "Amendments: act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih; read 2026-12-29, MH-3092): none found. Issues whose page lists no act and whose PDF was not conclusive are not covered (2012/072, 2018/090, 2019/059, 061, 2022/004, 005). The lists give titles only, so a change inside another act would not show.",
+    "Corrected: the hyphen of 'transfuziju-infektivno', lost at a line end. Everything else is kept as printed, such as 'davaoc' beside 'davalac'.",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'); list items ('•', cited as 'alineja', '1.') follow after line breaks. The titles printed between articles are in `section`."
+  ],
+  "published": {
+    "issue": "9/10",
+    "date": "2010-02-26",
+    "source": "act list of Službene novine FBiH 9/10 on sluzbenilist.ba (gazette_toc.py, MH-3092)"
+  }
+}

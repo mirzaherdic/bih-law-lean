@@ -1,0 +1,30 @@
+{
+  "title": "Zakon o transplantaciji organa i tkiva u svrhu liječenja",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 75/09, 95/17, 53/24",
+  "source_urls": [
+    "https://fmoh.gov.ba/uploads/files/Zakon_o_transplantaciji_organa_i_tkiva_u_svrhu_lijecenja_-_75-09.pdf",
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/7%2520-%2520Broj%252075%2520od%252009.pdf",
+    "https://fmoh.gov.ba/uploads/files/Zakon%20o%20izmjenama%20i%20dopunama%20-TRANSPLANTACIJA-95_17.pdf",
+    "https://fmoh.gov.ba/uploads/files/Zakon-53_24.pdf"
+  ],
+  "fetched_at": "2026-12-29T22:31:27Z",
+  "consolidated": false,
+  "articles": 63,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, promulgated by decree 01-02-492/09, Službene novine Federacije BiH 75/09 of 2. 12. 2009, in force 10. 12. 2009 (čl. 62), with the amendments 95/17 of 8. 12. 2017 (decree 01-02-568-01/17, in force 16. 12. 2017) and 53/24 of 11. 7. 2024 (decree 01-02-1-322-01/24, in force 12. 7. 2024).",
+    "No official consolidated text was found. The amendments are applied edit by edit from scripts/corpus/amendments/fbih-zakon-o-transplantaciji-organa-i-tkiva-u-svrhu-lijecenja.json by scripts/corpus/fbih_blood_transplantation.py, which checks that each inserted text is in the Bosnian text of the amending law. The entry into force of the amending laws (95/17 čl. 19, 53/24 čl. 3) is in amending_acts.jsonl.",
+    "Text of 75/09: the Bosnian text posted by the Federal Ministry of Health, compared on every run, word for word, with the gazette pages posted by the Ministry of Health of Kanton Sarajevo; they differ in two words, where the gazette has the misprints 'skpadu' and 'uskpaditi'. The amending laws are gazette pages posted by the Federal Ministry of Health.",
+    "Amendments: act lists of Službene novine FBiH 2009–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih; read 2026-12-29, MH-3092): 95/17 and 53/24, no other. Issues whose page lists no act and whose PDF was not conclusive are not covered (2012/072, 2018/090, 2019/059, 061, 2022/004, 005). The lists give titles only, so a change inside another act would not show.",
+    "95/17 čl. 13 replaces 'koje su' by 'koje nisu' in čl. 45 st. 1 tač. 4, where the law prints 'koja su'; applied as 'koja nisu'. 95/17 čl. 5 quotes 'kao što su koža' where čl. 29 prints 'kao što su: koža'; the words are deleted with the colon. 95/17 čl. 18 deletes čl. 59.",
+    "Kept as printed: 'Hercevine' (čl. 41), 'st. 1.1 2.' (čl. 50), 'razm'o tkiva' (čl. 52), 'alijena' (čl. 58), 'postupak. dostavljanja' (čl. 31, from 95/17), 'procjena historije bolesti darivanja' (čl. 20 st. 6, from 53/24; the Croatian and Serbian texts have the donor's history). 'darovalac' of 75/09 stands beside 'darivalac' of the amendments.",
+    "The law of 2009 does not number its paragraphs and cites them by position; the paragraphs written by the amending laws are numbered '(1)', and their positions agree with the numbers. The dashes of new list items ('-') stand beside the bullets ('•') of the first text. The three unnumbered sentences after the list of čl. 20 st. 6 speak of 'ovog stava' and are part of that paragraph."
+  ],
+  "published": {
+    "issue": "75/09",
+    "date": "2009-12-02",
+    "source": "act list of Službene novine FBiH 75/09 on sluzbenilist.ba (gazette_toc.py, MH-3092)"
+  }
+}

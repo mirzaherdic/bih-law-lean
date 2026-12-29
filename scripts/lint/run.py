@@ -323,6 +323,16 @@ def left_out(act: "Act", ident: str) -> bool:
     return bool(m) and any(lo <= int(m.group(1)) <= hi for lo, hi in ranges)
 
 
+def other_gazette(target: "Act", after: str) -> bool:
+    """The title is followed by a gazette parenthesis with none of the target's issues ("Zakona o zdravstvenoj zaštiti
+    ("Službene novine Federacije BiH", broj 29/97)", where corpus/ has the later law 46/10): another act of that title (MH-3092)."""
+    m = re.match(r"\s*\(\s*[\"„“”]?\s*služben\w* [^()]*\)", after, re.I)
+    issue = r"\b(\d{1,3})/(\d{2})\b"
+    cited = re.findall(issue, m[0]) if m else []
+    own = re.findall(issue, target.meta.get("gazette", ""))
+    return bool(cited and own) and not {(int(n), y) for n, y in cited} & {(int(n), y) for n, y in own}
+
+
 def draft_ref(act: "Act", citing: str, quote: str) -> bool:
     """Whether the citation is one that meta.json 'draft_refs' records for this article: words of a bill, used where the
     gazette page was not read, that cite an article the act as published does not have (MH-867)."""
@@ -623,6 +633,8 @@ class Linter:
                     return self.skip(act, citing, para, ch, "own title followed by a gazette")
                 anchor, quote_end = "title", ext[1]
             elif ext:
+                if other_gazette(ext[0], lat[ext[1]:]):
+                    return self.skip(act, citing, para, ch, "title followed by the gazette of another act")
                 target_act, quote_end = ext
                 category = "broken_external_ref"
                 self.stats["external"] += 1

@@ -38,7 +38,8 @@ errors, and all of them to the generated `findings/lint.json` (`documentation/fi
   - `roman_self`: in the FBiH Constitution, an id of more than one part ("članom IV. C. 10. (1)") not followed by an
     act's name (no other corpus act numbers so; "(1)" after the id is its paragraph);
   - `title`: the act's own title after the chain, also with "BiH" for "Bosne i Hercegovine" ("članova 1.8а, 1.8b ili
-    1.8с Izbornog zakona BiH"), unless a gazette follows (an earlier act of the same title);
+    1.8с Izbornog zakona BiH"), unless a gazette follows (an earlier act of the same title); another act's title followed by a gazette with none
+    of that act's issues ("Zakona o zdravstvenoj zaštiti ("Službene novine Federacije BiH", broj 29/97)", corpus: 46/10) is unresolved (MH-3092);
   - `ustava`: "Ustava" with no qualifier after the chain in a constitution's own text ("čl. 85. do 89. Ustava").
 - Labels are read as printed with two normalisations: in a text mostly in Latin letters, a Cyrillic letter that looks
   like a Latin one is read by shape ("1.8с" is 1.8c); an article's letter after a dot is its suffix ("IX.11.a.",
