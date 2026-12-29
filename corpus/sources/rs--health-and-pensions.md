@@ -140,6 +140,30 @@ The annexes of 69/24 as first published and as replaced by 53/26 (its čl. 1 and
 | rs | Pravilnik of the Minister of Finance (čl. 158 st. 3, čl. 181 st. 2) | — | čl. 157–159 were deleted (MH-393) | Not applicable |
 | rs | Одлука о одређивању износа најниже пензије, Одлука о (ванредном) усклађивању пензија и општег бода (Government; čl. 84a, 85) | yearly (e.g. 4/25, 64/26) | — | Not ingested: yearly amounts, not rules |
 
+## Social card, voluntary pension funds, Pension Reserve Fund, social protection rulebooks (MH-3041)
+
+Built by `scripts/corpus/rs_social_security.py`; read on 2026-12-29. Dates and amendments: the act lists of the gazette 2006–2026 (`gazette_toc.py`); issues without a conclusive list are in each `meta.json`.
+
+| Act | Gazette | Source | Status |
+|---|---|---|---|
+| Закон о социјалној карти | 62/25 (18. 7. 2025) | Institute for Social Protection of RS (zszrs.org, `/dokumenti/социјална-заштита/`): gazette page, text layer | **Ingested** (27) |
+| Правилник о техничким условима за успостављање и вођење Социјалне карте | 115/26 (4. 12. 2026) | act list only; not on the Institute's page nor in a web search; the Ministry's pages on vladars.rs time out | Not found; MH-3268 looks once more |
+| Закон о добровољним пензијским фондовима и пензијским плановима | 13/09, 107/19, 100/25 (18. 11. 2025) | Insurance Agency of RS (azors.rs.ba, `wp-content/uploads/2022/06/`, `2025/11/broj100.pdf`): its own copies of 13/09 and 107/19, a scan of 100/25 | **Ingested** (107), 60 edits |
+| Закон о Пензијском резервном фонду | 73/08, 50/10, 102/12, 20/18, 111/21 (act lists) | see below | Not ingested; MH-3268 |
+| Правилник о хранитељству | 27/14 | Institute, text layer | **Ingested** (25 and Прилог 1) |
+| Правилник о самосталном обављању послова социјалне заштите | 90/17 | Institute, text layer without word spaces | **Ingested** (10) |
+
+- **Pension Reserve Fund**: the page "Регулатива" of the fund's company, pref.rs.ba, says that unofficial consolidated texts are attached. The page was read; the site then answered 429 (Retry-After 3600), so the attachments
+  were not reached and nothing of the law was read. narodnaskupstinars.net refused connections, vladars.rs and vladars.net timed out, web.archive.org answered 429, the page for 111/21 on mup.vladars.rs timed out.
+- **Lists of professional diseases and bodily damage, 103/25**: searched once more (web search; the Ministry's pages time out). The act list confirms the two amending rulebooks of 25. 11. 2025. The adopted text is only on a paid site, which is not used: not found.
+- **Rulebooks under the social protection law 37/12 on the Institute's page, not ingested** (scans without a text layer unless said otherwise; `wp-content/uploads/2024/04/<no.>-…`):
+  conditions for founding institutions 90/17 (133 articles, no. 16) with 89/22 and 70/23 (outlines instead of text, 17 and 18) and 65/26 (text layer; it replaces čl. 11): MH-3269;
+  ability of persons and functional state 116/12, 111/13, 9/17 (6–8), home care 2/14 (10), day care 2/14 (11), needs of children with disabilities 117/12, 16/18 (12, 13), participation in costs 88/13 (14), bodily damage 14/20 (24): MH-3270;
+  records 113/16 (15), register of institutions 5/14 (19), professional exam 14/17 (20), price of services 12/13 (22), supervision 15/15 (23), instructions 88/17, 43/17, 59/12 (25–27): MH-3271.
+  The yearly decisions on prices and co-financing (1/25, 116/25) are not rules to check.
+- **In the act lists, not on the Institute's page**: traineeship in social protection, 66/15; the need for care by a parent-carer, 70/18, 14/20.
+- **Bylaws of the Insurance Agency on voluntary pension funds** (2009–2026) are on azors.rs.ba; not ingested: MH-3272.
+
 ## Law on social protection (MH-2526)
 
 `corpus/rs/zakon-o-socijalnoj-zastiti`, 37/12 with four amending acts and a decree with force of law, built by `scripts/corpus/rs_social_protection.py` (`rs_education.build`). Read on 2026-12-27.
