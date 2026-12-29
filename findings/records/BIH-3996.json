@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3996",
+  "title": "Employed mother working half time because of a child with severe developmental difficulties older than three, Kanton Sarajevo: pay compensation ends with the third year of the child (KS Zakon o socijalnoj zaštiti čl. 153 st. 3) vs compensation goes with the right, which has no age limit (FBiH Zakon o radu čl. 69 st. 1, 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 153 st. 1",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/sl_novine_kantona_sarajevo_broj_38-16.pdf",
+      "quote": "Ženi - majci koja u skladu sa propisima o radu ima pravo na rad sa polovinom punog radnog vremena, naknada plaće za polovinu radnog vremena kada ne radi, utvrđuje se u iznosu od 30% prosječne plaće."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 153 st. 3",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/40-22.pdf",
+      "quote": "pravo na naknadu plaće ženi-majci i dodatnu pomoć na ime brige i njege djeteta ostvaruje najduže do navršene treće godine djeteta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 69 st. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Jedan od roditelja djeteta sa težim smetnjama u razvoju (teže hendikepiranog djeteta) ima pravo da radi polovinu punog radnog vremena"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 69 st. 2",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Roditelju, koji koristi pravo iz stava 1. ovog člana, pripada pravo na naknadu plaće, u skladu sa zakonom."
+    }
+  ],
+  "explanation": "Who: an employed single mother in Kanton Sarajevo of a child of six with severe developmental difficulties who is not placed in an institution, working half time under čl. 69 of the labour law. The labour law gives her pay compensation while she uses that right and sets no age; the cantonal law, which pays the compensation to every mother with a right to half-time work 'u skladu sa propisima o radu', stops it at the child's third birthday. Main doubts: (1) 'u skladu sa zakonom' leaves the conditions to another law, and the canton's limit may be such a condition; against it, a condition that ends the compensation for every child over three leaves the right of čl. 69 st. 2 empty for most of the years it is made for. (2) Čl. 153 may be meant only for the half-time work of čl. 63 and 64 of the labour law, which itself ends at one to three years; then the canton has no rule for čl. 69 and the matter is a failure to implement, not a conflict. (3) Pay rules for the police and public servants of the canton give the compensation separately; the witness is an employee outside them. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a cross-order pair.",
+  "status": "candidate",
+  "found_in": "MH-3064",
+  "found_at": "2026-12-29"
+}

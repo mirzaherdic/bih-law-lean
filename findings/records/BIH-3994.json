@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3994",
+  "title": "Full social-care institution in Kanton Sarajevo that turns away a person the Centre referred: fined 2.000–15.000 KM, no exception (KS Zakon o socijalnoj zaštiti čl. 173 st. 1 tač. 4) vs the institution may refuse when its capacity is full or its activity does not allow suitable services (FBiH Zakon o osnovama socijalne zaštite čl. 43 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 173 st. 1",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf",
+      "quote": "Novčanom kaznom u iznosu od 2.000,00 do 15.000,00 KM kaznit će se za prekršaj ustanova odnosno subjekt"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 173 st. 1 tač. 4",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+      "quote": "ne primi na smještaj osobu koju uputi Centar ili drugi nadležni organ"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 43 st. 2",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Ustanova je dužna primiti na smještaj lice koje uputi centar za socijalni rad."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 43 st. 3",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Izuzetno od odredbe stava 2. ovog člana, ustanova može uskratiti prijem upućenog lica u slučaju popunjenosti kapaciteta, kao i u slučaju da, s obzirom na svoju djelatnost, nije u mogućnosti pružiti odgovarajuće usluge"
+    }
+  ],
+  "explanation": "Who: a social-care institution in Kanton Sarajevo whose places are all taken, and a person the Centre refers to it. The federal law lets the institution refuse; the cantonal law fines it for not admitting the person and names no exception. The federal penal item for the same act (čl. 98 st. 1) points to čl. 43 and so carries the exception; the cantonal item does not. Main doubt: the exception may come in all the same, because KS čl. 2 applies the federal law to questions the cantonal law does not regulate, and an act the law allows is not unlawful; then nothing collides. Against it: the canton does regulate the question, in the penal item itself, and other items there (1, 9) are limited by 'protivno odredbama ovog zakona' and 'protivno zakonu', this one not. KS čl. 76 leaves only the manner of admission to the institution's own act. The fine ranges of the two laws are not the point here (dropped as in BIH-0887). Related: BIH-2128, which rests on čl. 43 while there is room. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a cross-order pair.",
+  "status": "candidate",
+  "found_in": "MH-3064",
+  "found_at": "2026-12-29"
+}

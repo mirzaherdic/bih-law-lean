@@ -1,0 +1,129 @@
+{
+ "act_dir": "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+ "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+ "jurisdiction": "canton-sarajevo",
+ "canton_name": "Sarajevo",
+ "rank": "law",
+ "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+ "version": "the corpus text of 38/14 with the amendments to 13/25 applied",
+ "id": "ks-szz-131",
+ "module": "KsSzz131",
+ "title": "Kanton Sarajevo Zakon o socijalnoj zaštiti čl. 4 st. 1, 120, 131: which body decides in the first instance, by area",
+ "situation": {
+  "name": "FirstInstanceCase",
+  "doc": "A first-instance case on a right of the Law, by the area the right belongs to."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "area",
+   "kind": "enum",
+   "type": "LawArea",
+   "name": "the area the right belongs to",
+   "evidence": {
+    "article": "čl. 1",
+    "quote": "djelatnost socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom"
+   },
+   "values": [
+    {
+     "ctor": "social",
+     "label": "socijalne zaštite",
+     "evidence": {
+      "article": "čl. 1",
+      "quote": "djelatnost socijalne zaštite"
+     }
+    },
+    {
+     "ctor": "civilVictims",
+     "label": "zaštite civilnih žrtava rata",
+     "evidence": {
+      "article": "čl. 1",
+      "quote": "zaštite civilnih žrtava rata"
+     }
+    },
+    {
+     "ctor": "family",
+     "label": "zaštite porodice sa djecom",
+     "evidence": {
+      "article": "čl. 1",
+      "quote": "zaštite porodice sa djecom"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "FirstBody",
+  "doc": "the body that acts in the first instance",
+  "values": [
+   {
+    "ctor": "centre",
+    "label": "Kantonalni centar za socijalni rad"
+   },
+   {
+    "ctor": "mayor",
+    "label": "općinski načelnik"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every case in one of the three areas of čl. 1",
+  "evidence": {
+   "article": "čl. 1",
+   "quote": "djelatnost socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 4 st. 1",
+   "norm": "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom#cl-4-1",
+   "given": [
+    [
+     "area",
+     "social",
+     "iz oblasti socijalne zaštite"
+    ]
+   ],
+   "when": [],
+   "out": "centre",
+   "evidence": "Poslove iz oblasti socijalne zaštite u prvom stepenu obavlja Javna ustanova \"Kantonalni centar za socijalni rad\""
+  },
+  {
+   "cite": "čl. 120",
+   "norm": "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom#cl-120",
+   "given": [
+    [
+     "area",
+     "civilVictims",
+     "O pravima civilnih žrtava rata"
+    ]
+   ],
+   "when": [],
+   "out": "mayor",
+   "evidence": "O pravima civilnih žrtava rata u prvom stepenu rješava općinski načelnik."
+  },
+  {
+   "cite": "čl. 131",
+   "norm": "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom#cl-131",
+   "given": [
+    [
+     "area",
+     "family",
+     "u oblasti zaštite porodice sa djecom"
+    ]
+   ],
+   "when": [],
+   "out": "mayor",
+   "evidence": "O pravima u oblasti zaštite porodice sa djecom u prvom stepenu rješava općinski načelnik."
+  }
+ ],
+ "readings": [
+  "Čl. 4 st. 1 speaks of 'poslove' in the first instance; deciding on rights of social protection is read as one of them.",
+  "Čl. 4 st. 2 (the mayor organises the municipal service for the other two areas) states the same division and is not a separate rule here.",
+  "'Socijalna zaštita' is read as the first of the three areas of čl. 1, not as the name of all three."
+ ],
+ "outside": [],
+ "known": []
+}

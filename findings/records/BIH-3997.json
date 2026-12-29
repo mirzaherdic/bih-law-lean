@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3997",
+  "title": "Child at risk whose parents are present, able to care for the child and refuse consent, Kanton Sarajevo: the Centre may place the child without their consent whenever the child's best interest asks for it (KS Zakon o socijalnoj zaštiti čl. 97 st. 6) vs without consent if the parents are absent, prevented or incapable (FBiH Porodični zakon čl. 147 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 97 st. 6",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/sl_novine_kantona_sarajevo_broj_38-16.pdf",
+      "quote": "Centar kao organ starateljstva, radi zaštite najboljeg interesa djeteta, a na prijedlog Stručnog tima, rješenjem može odlučiti o njegovom smještaju u organizacionu jedinicu iz stava 5. ovog člana i bez pristanka roditelja, koje može trajati najduže dva mjeseca."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Porodični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 147 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+      "quote": "organ starateljstva može odlučiti o smještaju djeteta i povjeravanju njegovog čuvanja i odgoja drugoj osobi ili ustanovi, ako je to potrebno radi zaštite najboljeg interesa djeteta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Porodični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 147 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+      "quote": "Odluku iz stava 1. ovog člana organ starateljstva donijet će bez pristanka roditelja ako su oni odsutni, spriječeni ili nesposobni starati se o djetetu, a nisu povjerili čuvanje i odgoj osobi koja ispunjava uvjete za staratelja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Porodični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 153 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+      "quote": "Sud će u vanparničnom postupku roditelju oduzeti pravo da živi sa djetetom, a čuvanje i odgoj djeteta povjeriti drugoj osobi ili ustanovi"
+    }
+  ],
+  "explanation": "Who: a child of fourteen at risk in Kanton Sarajevo, whose parents are at home and able to care for the child and refuse the placement the expert team proposes. The cantonal rule copies čl. 147 of the family law (same body, best interest, two months, an appeal that does not stay the decision) but leaves out its condition: absent, prevented or incapable parents. The family law gives the power to separate a child from parents who endanger the child to the court (čl. 153 st. 1). Main doubt: the prohibition is an inference from the contrary. Čl. 147 st. 2 says when the body decides without consent and nowhere forbids it otherwise in so many words; st. 1 lets it act ex officio in the child's best interest without naming consent, and čl. 150 st. 1 and 5 have it take the measures needed, among them ones that separate the child from the parents. If st. 1 is a power of its own, nothing collides; but then the list in st. 2 would have no work to do. 'Nesposobni' may also be read widely enough to cover parents who leave the child at risk; the witness is a parent who is able. Priority: family law and the guardianship body's powers are regulated by the Federation's law, and social policy is a shared competence (Ustav FBiH čl. III.2 e)); the federal law is of the higher order, which names the norm to apply but does not settle a cross-order pair.",
+  "status": "candidate",
+  "found_in": "MH-3064",
+  "found_at": "2026-12-29"
+}

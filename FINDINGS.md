@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1765** (cross-checked: **1765**) · Candidates: **1080** · Rejected: **875**
+Certified: **1765** (cross-checked: **1765**) · Candidates: **1084** · Rejected: **875**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -30673,6 +30673,51 @@ Rests on a human determination: 'završen bez uspjeha' (čl. 103 st. 4), decided
 - **Brčko District**, Zakon o stečaju, čl. 102 st. 6 (Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf)
   > Stečajni sudija otvara stečajni postupak nad imovinom stečajnog dužnika ako je prijedlog dopušten, ako postoji stečajni razlog i ako će imovina stečajnog dužnika prema predviđanju biti dovoljna da namiri troškove postupka.
 
+### BIH-3995 · Refugee or foreigner under subsidiary protection in need of social aid in Kanton Sarajevo: no rights for non-citizens (KS Zakon o socijalnoj zaštiti čl. 6) vs a right to social aid (state Zakon o azilu čl. 78 st. 1 tač. g)
+
+Severity: high · Kind: permission conflict · Scope: entity vs state
+
+Who: a recognised refugee living in Kanton Sarajevo without income and unable to work, who asks the Centre for social work for the aid a citizen in the same position would get. The state law gives refugees and foreigners under subsidiary protection a right to social aid; the cantonal law excludes everyone who is not a citizen from every right it gives, and the articles that say otherwise (čl. 132 st. 3, 148a, 156 st. 2) do not name refugees; čl. 132 st. 2 lifts only the year of residence, for the child supplement. Main doubt: čl. 78 st. 4 has access to that right ensured by the state Ministry for Human Rights and Refugees; if the right is one the Ministry performs itself, by its own bylaw, the canton owes nothing and both laws can be kept. That bylaw (43/17, named in the FBiH law 52/22 čl. 9 st. 4) is not in the corpus and was not read. Against it: st. 4 says who ensures access, not that the aid is another one than that of the social protection regulations. The same bar stands in the FBiH law 36/99 čl. 7 st. 4. Related: BIH-2136, 2593 and 2623, the same cantonal article with other state rules. Priority: asylum is a competence of Bosnia and Herzegovina (Ustav BiH čl. III.1 f)), whose law is of the higher order; that names the norm to apply but does not settle a pair across legal orders.
+
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 6 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf)
+  > Prava po ovom zakonu ne mogu ostvariti osobe koje nisu državljani Bosne i Hercegovine, ukoliko ovim zakonom nije drugačije propisano.
+- **BiH (state)**, Zakon o azilu, čl. 78 st. 1 (Službeni glasnik BiH 11/16, 16/16) [source](https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=)
+  > Izbjeglica i stranac pod supsidijarnom zaštitom imaju pravo na:
+- **BiH (state)**, Zakon o azilu, čl. 78 st. 1 tač. g (Službeni glasnik BiH 11/16, 16/16) [source](https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=)
+  > socijalnu pomoć
+- **BiH (state)**, Zakon o azilu, čl. 78 st. 4 (Službeni glasnik BiH 11/16, 16/16) [source](https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=)
+  > osigurava Ministarstvo za ljudska prava i izbjeglice BiH.
+
+### BIH-3996 · Employed mother working half time because of a child with severe developmental difficulties older than three, Kanton Sarajevo: pay compensation ends with the third year of the child (KS Zakon o socijalnoj zaštiti čl. 153 st. 3) vs compensation goes with the right, which has no age limit (FBiH Zakon o radu čl. 69 st. 1, 2)
+
+Severity: high · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: an employed single mother in Kanton Sarajevo of a child of six with severe developmental difficulties who is not placed in an institution, working half time under čl. 69 of the labour law. The labour law gives her pay compensation while she uses that right and sets no age; the cantonal law, which pays the compensation to every mother with a right to half-time work 'u skladu sa propisima o radu', stops it at the child's third birthday. Main doubts: (1) 'u skladu sa zakonom' leaves the conditions to another law, and the canton's limit may be such a condition; against it, a condition that ends the compensation for every child over three leaves the right of čl. 69 st. 2 empty for most of the years it is made for. (2) Čl. 153 may be meant only for the half-time work of čl. 63 and 64 of the labour law, which itself ends at one to three years; then the canton has no rule for čl. 69 and the matter is a failure to implement, not a conflict. (3) Pay rules for the police and public servants of the canton give the compensation separately; the witness is an employee outside them. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a cross-order pair.
+
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 153 st. 1 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/sl_novine_kantona_sarajevo_broj_38-16.pdf)
+  > Ženi - majci koja u skladu sa propisima o radu ima pravo na rad sa polovinom punog radnog vremena, naknada plaće za polovinu radnog vremena kada ne radi, utvrđuje se u iznosu od 30% prosječne plaće.
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 153 st. 3 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/40-22.pdf)
+  > pravo na naknadu plaće ženi-majci i dodatnu pomoć na ime brige i njege djeteta ostvaruje najduže do navršene treće godine djeteta.
+- **Federation of BiH**, Zakon o radu, čl. 69 st. 1 (Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24) [source](https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf)
+  > Jedan od roditelja djeteta sa težim smetnjama u razvoju (teže hendikepiranog djeteta) ima pravo da radi polovinu punog radnog vremena
+- **Federation of BiH**, Zakon o radu, čl. 69 st. 2 (Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24) [source](https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf)
+  > Roditelju, koji koristi pravo iz stava 1. ovog člana, pripada pravo na naknadu plaće, u skladu sa zakonom.
+
+### BIH-3997 · Child at risk whose parents are present, able to care for the child and refuse consent, Kanton Sarajevo: the Centre may place the child without their consent whenever the child's best interest asks for it (KS Zakon o socijalnoj zaštiti čl. 97 st. 6) vs without consent if the parents are absent, prevented or incapable (FBiH Porodični zakon čl. 147 st. 2)
+
+Severity: high · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: a child of fourteen at risk in Kanton Sarajevo, whose parents are at home and able to care for the child and refuse the placement the expert team proposes. The cantonal rule copies čl. 147 of the family law (same body, best interest, two months, an appeal that does not stay the decision) but leaves out its condition: absent, prevented or incapable parents. The family law gives the power to separate a child from parents who endanger the child to the court (čl. 153 st. 1). Main doubt: the prohibition is an inference from the contrary. Čl. 147 st. 2 says when the body decides without consent and nowhere forbids it otherwise in so many words; st. 1 lets it act ex officio in the child's best interest without naming consent, and čl. 150 st. 1 and 5 have it take the measures needed, among them ones that separate the child from the parents. If st. 1 is a power of its own, nothing collides; but then the list in st. 2 would have no work to do. 'Nesposobni' may also be read widely enough to cover parents who leave the child at risk; the witness is a parent who is able. Priority: family law and the guardianship body's powers are regulated by the Federation's law, and social policy is a shared competence (Ustav FBiH čl. III.2 e)); the federal law is of the higher order, which names the norm to apply but does not settle a cross-order pair.
+
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 97 st. 6 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/sl_novine_kantona_sarajevo_broj_38-16.pdf)
+  > Centar kao organ starateljstva, radi zaštite najboljeg interesa djeteta, a na prijedlog Stručnog tima, rješenjem može odlučiti o njegovom smještaju u organizacionu jedinicu iz stava 5. ovog člana i bez pristanka roditelja, koje može trajati najduže dva mjeseca.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 147 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > organ starateljstva može odlučiti o smještaju djeteta i povjeravanju njegovog čuvanja i odgoja drugoj osobi ili ustanovi, ako je to potrebno radi zaštite najboljeg interesa djeteta.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 147 st. 2 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Odluku iz stava 1. ovog člana organ starateljstva donijet će bez pristanka roditelja ako su oni odsutni, spriječeni ili nesposobni starati se o djetetu, a nisu povjerili čuvanje i odgoj osobi koja ispunjava uvjete za staratelja.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 153 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Sud će u vanparničnom postupku roditelju oduzeti pravo da živi sa djetetom, a čuvanje i odgoj djeteta povjeriti drugoj osobi ili ustanovi
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -40818,6 +40863,21 @@ Who: a person whose foreign qualification the Ministry itself decides on, for ac
   > Zakonima iz st. 1. i 2. ovog člana određuje se i organ koji će rješavati o žalbi.
 - **Federation of BiH**, Zakon o upravnom postupku, čl. 224 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
   > O žalbi protiv prvostepenih rješenja kantonalnih organa uprave i ustanova donesenih na osnovu zakona i drugih propisa kantona rješava nadležni organ kantona određen zakonom kantona.
+
+### BIH-3994 · Full social-care institution in Kanton Sarajevo that turns away a person the Centre referred: fined 2.000–15.000 KM, no exception (KS Zakon o socijalnoj zaštiti čl. 173 st. 1 tač. 4) vs the institution may refuse when its capacity is full or its activity does not allow suitable services (FBiH Zakon o osnovama socijalne zaštite čl. 43 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: a social-care institution in Kanton Sarajevo whose places are all taken, and a person the Centre refers to it. The federal law lets the institution refuse; the cantonal law fines it for not admitting the person and names no exception. The federal penal item for the same act (čl. 98 st. 1) points to čl. 43 and so carries the exception; the cantonal item does not. Main doubt: the exception may come in all the same, because KS čl. 2 applies the federal law to questions the cantonal law does not regulate, and an act the law allows is not unlawful; then nothing collides. Against it: the canton does regulate the question, in the penal item itself, and other items there (1, 9) are limited by 'protivno odredbama ovog zakona' and 'protivno zakonu', this one not. KS čl. 76 leaves only the manner of admission to the institution's own act. The fine ranges of the two laws are not the point here (dropped as in BIH-0887). Related: BIH-2128, which rests on čl. 43 while there is room. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a cross-order pair.
+
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 173 st. 1 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf)
+  > Novčanom kaznom u iznosu od 2.000,00 do 15.000,00 KM kaznit će se za prekršaj ustanova odnosno subjekt
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 173 st. 1 tač. 4 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf)
+  > ne primi na smještaj osobu koju uputi Centar ili drugi nadležni organ
+- **Federation of BiH**, Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom, čl. 43 st. 2 (Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23) [source](https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm)
+  > Ustanova je dužna primiti na smještaj lice koje uputi centar za socijalni rad.
+- **Federation of BiH**, Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom, čl. 43 st. 3 (Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23) [source](https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm)
+  > Izuzetno od odredbe stava 2. ovog člana, ustanova može uskratiti prijem upućenog lica u slučaju popunjenosti kapaciteta, kao i u slučaju da, s obzirom na svoju djelatnost, nije u mogućnosti pružiti odgovarajuće usluge
 
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 

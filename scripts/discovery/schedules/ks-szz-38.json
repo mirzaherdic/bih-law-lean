@@ -1,0 +1,126 @@
+{
+ "act_dir": "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+ "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+ "jurisdiction": "canton-sarajevo",
+ "canton_name": "Sarajevo",
+ "rank": "law",
+ "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+ "version": "the corpus text of 38/14 with the amendments to 13/25 applied",
+ "id": "ks-szz-38",
+ "module": "KsSzz38",
+ "title": "Kanton Sarajevo Zakon o socijalnoj zaštiti čl. 38 st. 1: which body establishes the ground for training, by group",
+ "situation": {
+  "name": "TrainingApplicant",
+  "doc": "A person asking for schooling or training for life and work, by the article that gives the person the right."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "group",
+   "kind": "enum",
+   "type": "TrainingGroup",
+   "name": "the article that gives the right",
+   "evidence": {
+    "article": "čl. 38 st. 1",
+    "quote": "za osobe iz člana 35. ovog zakona"
+   },
+   "values": [
+    {
+     "ctor": "art35",
+     "label": "osobe iz člana 35.",
+     "evidence": {
+      "article": "čl. 38 st. 1",
+      "quote": "za osobe iz člana 35. ovog zakona"
+     }
+    },
+    {
+     "ctor": "art36",
+     "label": "osobe iz čl. 36.",
+     "evidence": {
+      "article": "čl. 38 st. 1",
+      "quote": "za osobe iz čl. 36. i 37. ovog zakona"
+     }
+    },
+    {
+     "ctor": "art37",
+     "label": "osobe iz čl. 36. i 37.",
+     "evidence": {
+      "article": "čl. 38 st. 1",
+      "quote": "za osobe iz čl. 36. i 37. ovog zakona"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "AssessingBody",
+  "doc": "the body that establishes the ground for the right",
+  "values": [
+   {
+    "ctor": "commission",
+    "label": "Stručna komisija"
+   },
+   {
+    "ctor": "institution",
+    "label": "Stručna institucija"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every person with the right under čl. 35, 36 or 37",
+  "evidence": {
+   "article": "čl. 38 st. 1",
+   "quote": "Utvrđivanje postojanja osnova za ostvarivanje prava na školovanje i osposobljavanje za život i rad"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 38 st. 1 clause 1",
+   "norm": "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom#cl-38-1",
+   "given": [
+    [
+     "group",
+     "art35",
+     "za osobe iz člana 35. ovog zakona"
+    ]
+   ],
+   "when": [],
+   "out": "commission",
+   "evidence": "za osobe iz člana 35. ovog zakona vrši Stručna komisija"
+  },
+  {
+   "cite": "čl. 38 st. 1 clause 2",
+   "norm": "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom#cl-38-1.2",
+   "given": [
+    [
+     "group",
+     "art36",
+     "za osobe iz čl. 36."
+    ]
+   ],
+   "when": [],
+   "out": "institution",
+   "evidence": "za osobe iz čl. 36. i 37. ovog zakona Stručna institucija",
+   "or": [
+    {
+     "given": [
+      [
+       "group",
+       "art37",
+       "i 37. ovog zakona"
+      ]
+     ],
+     "when": [],
+     "evidence": "za osobe iz čl. 36. i 37. ovog zakona Stručna institucija"
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "The three groups are read as apart: čl. 36 asks for finished primary schooling, čl. 35 st. 2 is for those who could not finish it, and čl. 37 is for adults who could not use čl. 36."
+ ],
+ "outside": [],
+ "known": []
+}

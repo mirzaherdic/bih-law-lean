@@ -1,0 +1,260 @@
+{
+ "issue": "MH-3064",
+ "kind": "sweep",
+ "title": "Kanton Sarajevo social protection law and kindergarten subsidy decree: the techniques the ledger showed open",
+ "date": "2026-12-29",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo",
+   "fingerprint": "95d2f397411d048f7e83c2a9561f4644ad4cb80dee4de8815fd5fe5af5db8ea8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+   "fingerprint": "3882fbea2ba2deed5c2fe1e9dce53efe97e32031c8c0bca9cf78f6fb6a7eac67",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom"
+    ],
+    "provisions": [
+     "KS čl. 1–191"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3064-ks-social-protection-open-techniques.md"
+    ],
+    "note": "Read whole against the FBiH laws on families with children (52/22) and disability (13/25), and against the labour, family, juvenile and asylum laws where it touches them. The deferral of MH-1563 (čl. 13a, 175, 179) was done in MH-1569. Pairs dropped are in the leads file.",
+    "whole_act": true,
+    "findings": [
+     "BIH-3994",
+     "BIH-3995",
+     "BIH-3996",
+     "BIH-3997"
+    ],
+    "related": [
+     "BIH-2123",
+     "BIH-2128",
+     "BIH-2136",
+     "BIH-2139",
+     "BIH-2593",
+     "BIH-2623"
+    ],
+    "replaces": [
+     "MH-1551",
+     "MH-1563"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ],
+    "provisions": [
+     "Decree čl. 1–17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3064-ks-social-protection-open-techniques.md"
+    ],
+    "note": "Read whole again, within itself and against the Law and the federal laws in force since. Nothing beyond the findings already recorded.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1528",
+     "MH-1531"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom"
+    ],
+    "provisions": [
+     "KS čl. 4 st. 1, 120, 131",
+     "KS čl. 38 st. 1"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/ks-szz-131.json",
+     "scripts/discovery/schedules/ks-szz-38.json",
+     "documentation/leads/mh-3064-ks-social-protection-open-techniques.md"
+    ],
+    "note": "Which body decides, by area; which body establishes the ground, by group. No overlap and no gap for any case.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only ks-szz-131 ks-szz-38"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom"
+    ],
+    "provisions": [
+     "KS čl. 1–191"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3064-ks-social-protection-open-techniques.md"
+    ],
+    "note": "The rest: lists of groups with a right (čl. 6, 132, 136, 148a, 156, 162), which never clash on the grid, and conditions with open terms and one outcome each. Not searched by the tool; read by hand.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1551",
+     "MH-1563"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ],
+    "provisions": [
+     "Decree čl. 1–17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3064-ks-social-protection-open-techniques.md"
+    ],
+    "note": "The categories of čl. 5 to 7 are grounds of rights and čl. 8 is an exception to all of them, as MH-1528 found.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1528",
+     "MH-1531"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ],
+    "provisions": [
+     "Decree čl. 1–17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3064-ks-social-protection-open-techniques.md"
+    ],
+    "note": "One threshold only (čl. 6 st. 2), a share of an average pay computed elsewhere; no second rule sorts cases by it. Not searched by the tool; read by hand: BIH-2123.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1528",
+     "MH-1531"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ],
+    "provisions": [
+     "Decree čl. 1–17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3064-ks-social-protection-open-techniques.md"
+    ],
+    "note": "Every condition and reference read again; each can hold. The Law was searched whole in MH-1563.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ],
+    "provisions": [
+     "Decree čl. 1–17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3064-ks-social-protection-open-techniques.md"
+    ],
+    "note": "Every duty read again with its time and what it needs; each can be met. The Law was searched whole in MH-1563.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ],
+    "provisions": [
+     "Decree čl. 1–17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3064-ks-social-protection-open-techniques.md"
+    ],
+    "note": "definitions.py: 4 definitions, no circle, no term defined twice.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ],
+    "provisions": [
+     "Decree čl. 1–17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3064-ks-social-protection-open-techniques.md"
+    ],
+    "note": "Read against its express domain (čl. 1). Parents outside the groups of čl. 5 to 7 have no right, which is an outcome; the days of March 2020 were settled in MH-1531.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1528",
+     "MH-1531"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ],
+    "provisions": [
+     "Decree čl. 1–17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3064-ks-social-protection-open-techniques.md"
+    ],
+    "note": "Čl. 15 to 17 and the amendments 16/21 to 46/23: none replaces a rule that another still states for the same case. The handover of 2020 was settled in MH-1531.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1528",
+     "MH-1531"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ],
+    "provisions": [],
+    "note": "No quotas or shares that several duties set for parts of one whole; the subsidies are separate rights."
+   }
+  ]
+ }
+}

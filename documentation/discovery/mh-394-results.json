@@ -28192,6 +28192,40 @@
       "known": []
     },
     {
+      "id": "ks-szz-131",
+      "title": "Kanton Sarajevo Zakon o socijalnoj zaštiti čl. 4 st. 1, 120, 131: which body decides in the first instance, by area",
+      "module": "BihLaw.Discovery.KsSzz131",
+      "rules": 3,
+      "features": [
+        {
+          "field": "area",
+          "kind": "enum",
+          "values": [
+            "social",
+            "civilVictims",
+            "family"
+          ],
+          "article": "čl. 1"
+        }
+      ],
+      "assignments": 3,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "ks-szz-149",
       "title": "Kanton Sarajevo Zakon o socijalnoj zaštiti čl. 149 st. 1–2: pay compensation of an employed mother, by the months of employment before maternity leave",
       "module": "BihLaw.Discovery.KsSzz149",
@@ -28206,6 +28240,40 @@
           "why": "a share of another pay (the canton's average), for half-time work after the leave: another case and a computed amount"
         }
       ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "ks-szz-38",
+      "title": "Kanton Sarajevo Zakon o socijalnoj zaštiti čl. 38 st. 1: which body establishes the ground for training, by group",
+      "module": "BihLaw.Discovery.KsSzz38",
+      "rules": 2,
+      "features": [
+        {
+          "field": "group",
+          "kind": "enum",
+          "values": [
+            "art35",
+            "art36",
+            "art37"
+          ],
+          "article": "čl. 38 st. 1"
+        }
+      ],
+      "assignments": 3,
+      "exceptions": [],
+      "outside": [],
       "variants": [
         {
           "name": "text",
