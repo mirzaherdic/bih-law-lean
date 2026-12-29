@@ -16,6 +16,25 @@ Part of `corpus/sources/rs.md`, which names the other parts and still holds the 
 - **Not read**: the gazette pages of the three acts (web.archive.org did not answer on 2026-12-26).
 - 86/19 has only an Assembly conclusion on the draft that became 68/20; the rulebooks the lists show (101/10, 52/15, 88/23) and the Government's decree 10/10 are bylaws, not ingested.
 
+## Laws on domestic violence, cultural goods, nature, weapons and hunting (MH-2834)
+
+Built by `scripts/corpus/rs_protection_weapons_hunting.py` (its notes: `rs_protection_notes.py`). Read on 2026-12-29. The file names and URLs are in the script.
+
+| Act | Gazette | Text used |
+|---|---|---|
+| Zakon o zaštiti od nasilja u porodici | 102/12, 108/13, 82/15, 84/19 | gazette pages posted by the RS Ministry of the Interior (`mup.vladars.net/zakoni/rs_cir/`), Internet Archive copies; 82/15 transcribed (drawn letters) |
+| Zakon o kulturnim dobrima | 38/22 | gazette pages, Republic Institute for the Protection of Heritage (`nasljedje.org`) |
+| Zakon o zaštiti prirode | 49/24 | gazette pages, `nasljedje.org`; compared with FAOLEX `bih234730.pdf` |
+| Zakon o oružju i municiji | 26/16, 18/17, 31/18, 58/19 | gazette pages of the Ministry, Internet Archive copies; 26/16 has drawn letters (glyph table), 18/17 and 31/18 transcribed |
+| the same | 86/24 (Constitutional Court of RS, U-80/23) | the Court's PDF, `ustavnisud.org/database/pdf/U-80_23.pdf` |
+| the same | 62/25 | National Assembly, adopted text (RTF in a ZIP), Internet Archive copy; **gazette page not found** |
+| the same | 67/26 | gazette pages on `lovcirs.com` (RS hunters' association) |
+| Zakon o lovstvu | 63/24 | gazette pages on `lovcirs.com`; compared with FAOLEX `bih234729.pdf` |
+
+- **Amendment check**: act lists of Službeni glasnik Republike Srpske (`gazette_toc.py --gazette rs`), 2013 to 124/26: no other amending act. Issues not conclusive: 2014/039, 105; 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104. The lists of 2009 to 2012 did not answer.
+- `narodnaskupstinars.net` did not answer on 2026-12-29; its adopted texts were reached only through the Internet Archive.
+- The laws these replaced (118/05 and 17/08; 11/95 and 103/08; 20/14; 70/07 and its amendments; 60/09 and 50/13) are not ingested, nor are the bylaws.
+
 ## Confiscation of property derived from crime; corruption, organised and economic crime (MH-2825)
 
 `corpus/rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-djela` and

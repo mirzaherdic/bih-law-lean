@@ -89,6 +89,9 @@ GAZETTE_CHECKED = {
         "the gazette page of Službene novine Kantona Sarajevo 31/19 prints 'ne može biti kraće od od šest mjeseci' (the "
         "pages posted by the Ministry for Upbringing and Education, mo.ks.gov.ba, whose glyphs type3_text.py reads one by "
         "one; MH-874)",
+    ("rs/zakon-o-lovstvu", "čl. 23", "са са"):
+        "the gazette page of Službeni glasnik Republike Srpske 63/24 prints 'у складу са са прописима' (text layer of the "
+        "copy on lovcirs.com; the FAOLEX copy, bih234729, has the same; MH-2834)",
 }
 
 # Repetitions that are two cells of one table row, read on the act's own table (act, article, the repeated words):

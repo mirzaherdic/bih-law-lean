@@ -1,0 +1,36 @@
+{
+  "title": "Закон о оружју и муницији",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26",
+  "source_urls": [
+    "https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf",
+    "https://web.archive.org/web/20210426053646id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20IZMJENAMA%20ZAKONA%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2018.17).pdf",
+    "https://web.archive.org/web/20210426002740id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20IZMJENAMA%20ZAKONA%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2031.18).pdf",
+    "https://web.archive.org/web/20190921032307id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20IZMJENAMA%20I%20DOPUNAMA%20ZAKONA%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2058.19).pdf",
+    "https://web.archive.org/web/20251229100640id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_izmjeni_zakona_o_oruzju_i_municiji_ci.zip",
+    "https://lovcirs.com/wp-content/uploads/2026/08/Zakon-o-oruzju-i-municiji-izmjene-67-26.pdf",
+    "http://www.ustavnisud.org/database/pdf/U-80_23.pdf"
+  ],
+  "fetched_at": "2026-12-29T08:52:01Z",
+  "consolidated": false,
+  "articles": 85,
+  "published": {
+    "issue": "26/16",
+    "date": "2016-04-04",
+    "source": "act list of Službeni glasnik Republike Srpske 26/2016 on online.slglasnik.org (gazette_toc.py, MH-2834)"
+  },
+  "notes": [
+    "Law of the National Assembly of Republika Srpska, adopted on 17 March 2016 (Broj: 02/1-021-314/16), Službeni glasnik Republike Srpske 26/16 of 4 April 2016, in force on the eighth day after publication (čl. 82). It repealed the law of the same name, 70/07, 24/09, 118/09 and 40/11 (čl. 81).",
+    "Not an official consolidated text: the text is 26/16 with five amending laws applied by hand-written edits (scripts/corpus/amendments/rs-zakon-o-oruzju-i-municiji.json, scripts/corpus/rs_protection_weapons_hunting.py): 18/17 (23 February 2017), 31/18 (16 April 2018), 58/19 (9 July 2019), 62/25 (18 July 2025) and 67/26 (21 July 2026). Each amending law names the ones before it, so none is missing between them.",
+    "Constitutional Court of RS, U-80/23 of 25 September 2024 (86/24): čl. 21 st. 1 and 3 and čl. 54 st. 6 as then worded were not in line with the Constitution of RS. 67/26 has since written čl. 21 anew and changed čl. 54.",
+    "Source: the gazette pages the RS Ministry of the Interior posts (mup.vladars.net, read in the Internet Archive) for 26/16 to 58/19. The letters of 26/16 are drawn as outlines and read glyph by glyph (scripts/corpus/outline_glyphs/rs-zakon-o-oruzju-i-municiji-26-16.json); 18/17 and 31/18 were transcribed from renderings (scripts/corpus/transcribed/). 67/26: the gazette pages on the site of the RS hunters' association (lovcirs.com), not an official host.",
+    "62/25 was read only in the National Assembly's adopted text (3 July 2025, Broj: 02/1-021-833/25); its gazette page was not found. It changed one date (čl. 77 st. 1), which 67/26 has replaced again (30 June 2027).",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2016 to 124/26 (gazette_toc.py --gazette rs, read 2026-12-29) name no other amending law. Issues whose page lists no act and whose PDF was not conclusive: 2014/039, 105; 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104.",
+    "čl. 73: 67/26 čl. 31 replaces t. 6 and 7 of st. 1, though repair without permission stood in t. 16 and 17. As written, the old t. 6 (category C) and t. 7 (seller's failure to notify) are gone and t. 6 and 7 now repeat t. 16 and 17. st. 2 still counts t. 1, 4 and 13 to 19.",
+    "čl. 54: st. 6 is deleted by an edit named after U-80/23. 67/26 replaces st. 5 (now on the reasons of the decision) and renumbers st. 7 to 9 as 6 to 8, without a word on the old st. 6, which it so treats as gone. The references were not adapted: st. 6 'ст. 5. и 6.', st. 7 'става 7.', čl. 56 st. 1 'члана 54. ст. 5. и 6.'.",
+    "References left behind by the new čl. 11 (67/26): čl. 19 st. 1, čl. 61 st. 2 and čl. 76 cite its points or paragraphs by the old order. čl. 70: the title says 1.200 to 1.500 KM, the text since 31/18 300 to 500 KM.",
+    "Kept as printed: 'ГАВА VI' for the sixth chapter, 'електрошкова' (čl. 43, 70), 'овог закона' for the article in čl. 48 st. 3, 'став 3)' in čl. 11 st. 5, 'сврстава' in čl. 7; čl. 6 st. 1 t. 46 ends without a mark.",
+    "The law has no criminal provision. It says who may hold, carry, trade in and repair weapons and which are forbidden, which čl. 361 of the RS Criminal Code presupposes ('neovlašteno'); čl. 11 names the criminal offences that bar a permit; čl. 78 st. 2 frees from liability for unlawful possession the person who hands weapons in."
+  ]
+}

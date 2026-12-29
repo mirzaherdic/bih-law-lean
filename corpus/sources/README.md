@@ -387,3 +387,4 @@ Every section of the source records in this directory and the files that hold it
 | Witness protection, confiscation, pardon, amnesty, register of convicted persons (MH-2827) | `brcko` |
 | Laws on free legal aid and free defence in criminal proceedings (MH-2828) | `several--legal-aid` |
 | State laws on pardon and amnesty (MH-2828) | `several--legal-aid` |
+| Laws on domestic violence, cultural goods, nature, weapons and hunting (MH-2834) | `rs--criminal-law` |

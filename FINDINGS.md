@@ -47101,7 +47101,7 @@ Who is affected: bodies of the Brčko District and the persons in their records.
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **182** · reference to a deleted provision: **45** · repeated word: **67**
+Total: broken reference to another act: **3** · broken internal reference: **182** · reference to a deleted provision: **45** · repeated word: **68**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -47989,6 +47989,12 @@ broken internal reference: 2
 
 - LINT-00354 (certain, broken internal reference) čl. 43: “ст. 32. до 54. овог члана” → čl. 43 st. 32. rs/zakon-o-izvrsnom-postupku čl. 43 has 6 paragraph(s) (numbered 1 to 6). Lean: `BihLaw.Lint.Generated.RsZakonOIzvrsnomPostupku.lint_00354`
 - LINT-00355 (certain, broken internal reference) čl. 43: “ст. 32. до 54. овог члана” → čl. 43 st. 54. rs/zakon-o-izvrsnom-postupku čl. 43 has 6 paragraph(s) (numbered 1 to 6). Lean: `BihLaw.Lint.Generated.RsZakonOIzvrsnomPostupku.lint_00355`
+
+### corpus/rs/zakon-o-lovstvu
+
+repeated word: 1
+
+- LINT-00465 (certain, repeated word) čl. 23: “са са”. 'са са' in čl. 23 st. 5, the same word twice in a row. Checked: the gazette page of Službeni glasnik Republike Srpske 63/24 prints 'у складу са са прописима' (text layer of the copy on lovcirs.com; the FAOLEX copy, bih234729, has the same; MH-2834). Lean: `BihLaw.Lint.Generated.RsZakonOLovstvu.lint_00465`
 
 ### corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju
 

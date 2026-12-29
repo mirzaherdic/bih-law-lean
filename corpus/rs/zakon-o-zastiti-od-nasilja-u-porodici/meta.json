@@ -1,0 +1,28 @@
+{
+  "title": "Закон о заштити од насиља у породици",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 102/12, 108/13, 82/15, 84/19",
+  "source_urls": [
+    "https://web.archive.org/web/20170206195457id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ZASTITI%20OD%20NASILJA%20U%20PORODICI%20(Sluzbeni%20glasnik%20RS,%20broj:%20102.12).pdf",
+    "https://web.archive.org/web/20221202060953id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20IZMJENAMA%20I%20DOPUNAMA%20ZAKONA%20O%20ZASTITI%20OD%20NASILJA%20U%20PORODICI%20(Sluzbeni%20glasnik%20RS,%20broj%20108.13).pdf",
+    "https://web.archive.org/web/20160529164130id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20IZMJENAMA%20I%20DOPUNAMA%20ZAKONA%20O%20ZASTITI%20OD%20NASILJA%20U%20PORODICI%20(Sluzbeni%20glasnik%20RS,%20broj%2082.15).pdf",
+    "https://web.archive.org/web/20210425234322id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20IZMJENAMA%20I%20DOPUNAMA%20ZAKONA%20O%20ZASTITI%20OD%20NASILJA%20U%20PORODICI%20(Sluzbeni%20glasnik%20RS,%20broj%2084.19).pdf"
+  ],
+  "fetched_at": "2026-12-29T08:51:48Z",
+  "consolidated": false,
+  "articles": 55,
+  "published": {
+    "issue": "102/12",
+    "date": "2012-11-05",
+    "source": "masthead of the gazette page: 'Понедјељак, 5. новембар 2012. године'"
+  },
+  "notes": [
+    "Law of the National Assembly of Republika Srpska, adopted on 18 October 2012 (Broj: 01-1481/12), Službeni glasnik Republike Srpske 102/12 of 5 November 2012, in force on the eighth day after publication (čl. 48). It repealed the law of the same name, 118/05 and 17/08 (čl. 47).",
+    "Not an official consolidated text: the text is 102/12 with three amending laws applied by hand-written edits (scripts/corpus/amendments/rs-zakon-o-zastiti-od-nasilja-u-porodici.json, scripts/corpus/rs_protection_weapons_hunting.py): 108/13 (10 December 2013), 82/15 (6 October 2015) and 84/19 (10 October 2019, in force on 1 May 2020). Each amending law names the ones before it, so none is missing between them.",
+    "Source: the gazette pages the RS Ministry of the Interior posts (mup.vladars.net, read in the Internet Archive). In 108/13 the letters have glyph names of the font, which are decoded; in 82/15 they are drawn, so the page was transcribed from a rendering (scripts/corpus/transcribed/). Six word gaps the text layer of 102/12 has wrong were set right.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2013 to 124/26 (gazette_toc.py --gazette rs, read 2026-12-29) name no other amending law. Issues whose page lists no act and whose PDF was not conclusive: 2014/039, 105; 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104. The lists of 2012 did not answer; 108/13 cites only 102/12.",
+    "čl. 23b, added by 108/13, was deleted by 84/19 and is kept as '(брисано)'. Since 84/19 čl. 42 fines failures to report and to act, no longer the violence itself, and čl. 43 sends a breach of an urgent or protective measure to the law that sets criminal offences.",
+    "Kept as printed: 82/15 čl. 1 writes 'из става 4. овог закона' in čl. 12 st. 5 where the paragraph of the same article is meant; čl. 14 still names the misdemeanour department of the court; čl. 43a cites 'члан 20. став 4. Закона'."
+  ]
+}

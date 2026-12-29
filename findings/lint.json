@@ -4761,5 +4761,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.StateZakonOMedjunarodnojPravnojPomociUKrivicnimStvarima.lint_00438",
   "found_in": "MH-2822"
+ },
+ {
+  "id": "LINT-00465",
+  "category": "repeated_word",
+  "act": "rs/zakon-o-lovstvu",
+  "article": "čl. 23",
+  "quote": "са са",
+  "target": "'са' twice",
+  "word": "са",
+  "paragraph": 5,
+  "offset": 101,
+  "evidence": "'са са' in čl. 23 st. 5, the same word twice in a row. Checked: the gazette page of Službeni glasnik Republike Srpske 63/24 prints 'у складу са са прописима' (text layer of the copy on lovcirs.com; the FAOLEX copy, bih234729, has the same; MH-2834).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.RsZakonOLovstvu.lint_00465",
+  "found_in": "MH-2834"
  }
 ]
