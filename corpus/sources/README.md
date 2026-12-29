@@ -431,3 +431,4 @@ Every section of the source records in this directory and the files that hold it
 | Optional Protocol to the convention on discrimination against women (MH-2936) | `state--human-rights` |
 | Scientific research and innovation laws (MH-3002) | `rs--education` |
 | Education bylaws, part 4 (MH-3005) | `rs--education` |
+| Treaties on the recognition of qualifications (MH-3007) | `state--education` |
