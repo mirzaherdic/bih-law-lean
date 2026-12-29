@@ -274,6 +274,18 @@ Act: `state/okvirni-zakon-o-registraciji-poslovnih-subjekata-u-bosni-i-hercegovi
   - čl. 7 st. 4: the application may be handed in at any registration court; RS čl. 6 st. 1 has it submitted to the Agency.
   - čl. 22: regulations within 60 days of entry into force (st. 2), application at the latest after 180 days (st. 1), alignment within 30 days of the start of application (st. 3).
 
+## Official records on foreigners: norms (MH-2973)
+
+Act: `state/pravilnik-o-sadrzaju-nacinu-vodjenja-i-koristenja-sluzbenih-evidencija-o-strancima` (46/25)
+
+- **Norms**: every article, paragraph and list item, written by `scripts/corpus/state_foreigners_records_norms.py`; conventions: `corpus/conventions/border-and-residence.md`.
+- **Read as meant, said in the norm's conditions**: čl. 12 st. 3 'tačka 22)' is item 22 of st. 1 tač. d (čl. 22 st. 3 says so for the same record); čl. 53 st. 4 'stav tačka ee)' is čl. 128 st. 1 tač. ee.
+- **Kept as printed**: čl. 7 st. 3 (čl. 18 of the data protection law, no gazette named); čl. 41 st. 1 tač. c prints a) to i) again under its items 3) and 4), so its norm sits on the paragraph.
+- **Biometric data** (čl. 9 st. 3) are entered in the records of čl. 12, 17, 22, 31, 32, 36, 40, 45, 47, 53, 56 and 59 (all records of the Zakon o strancima čl. 128 st. 2, and that of asylum seekers) and in that of
+  refugee travel documents (čl. 61 st. 1 tač. b, a list of its own). The photograph is both basic data (čl. 9 st. 2 tač. h) and special-category data (st. 3 tač. a), so records without the second still hold it.
+- **Titles wider than the text**: čl. 17 names a certificate on remaining in its title and lists no data on one; čl. 36 names revoked and annulled visas in its title, st. 1 opens with annulled ones only and then lists data on both.
+- **Read beside the parent laws at extraction, not searched**: the leads are in the body of the candidate search, MH-2996, and its comment.
+
 ## Biometric data of foreigners, passenger data, border video surveillance: norms (MH-2918)
 
 Acts: `state/odluka-o-obavezi-davanja-biometrijskih-podataka-stranaca` (37/25), `state/pravilnik-o-registrovanju-biometrijskih-podataka-stranaca` (46/25),

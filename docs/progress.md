@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2973 · Norms of the state rulebook on the official records on foreigners (46/25): 809 norms, every paragraph and list item; the candidate search of both 46/25 rulebooks is MH-2996
 - 2026-12-29 · MH-2967 · Norms of five FBiH bylaws (MH-2908): decrees on educational recommendations (241), the juvenile prison in Orašje (6) and unfounded detention (10; čl. 2 marked as not the text in force), rulebooks on house rules in detention (330) and electronic monitoring (48); every paragraph and list item linked; leads for the search MH-2968 in the notes
 - 2026-12-29 · MH-2977 · Norms of the Tuzla law on officials' property 22/21 (168, with its form), its decree on the Register 7/22 (71) and the decree on the protection of schools 15/23 (54); every paragraph and item linked; candidate search filed as MH-2999
 - 2026-12-29 · MH-2945 · Extracted 652 norms of the laws on free legal aid of Kanton Sarajevo (154), Zeničko-dobojski (184, with its two rulebooks 108 and 9) and Tuzlanski (197), full paragraph coverage; check_norms.py accepts forms named with a letter (Obrazac 5a); search: MH-2946

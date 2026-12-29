@@ -40,6 +40,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   Value keys: `document_age_days_max`, `document_age_months_max`, `absence_months_total_max`, `absence_months_once_max`,
   `presence_days_min`, `reference_period_days`, `reference_period_years`, `bih_employees_per_foreigner_min`, `average_salary_multiple_min`,
   `amount_month_km`, `age_years_min`, `age_years_max`, `residence_years_min`, `retention_years`.
+- Official records on foreigners (MH-2973, state 46/25, 64 articles that repeat one pattern; `scripts/corpus/state_foreigners_records_norms.py`) use the names of the aliens and asylum laws and:
+  `Immigration Sector of the Ministry (…)`, `Asylum Sector of the Ministry (…)`, `organisational unit of the Service for Foreigners' Affairs (…)`, `diplomatic or consular mission of BiH (…, DKP BiH)` where the
+  article says who keeps the record. Each lettered item of a list of data is one `obligation` of that body, 'enter in the record of …', whose action names every item inside it and writes out the data of čl. 9 it cites;
+  items with two letters ('jj)') are further norms on the paragraph, the letters in `action`. The form of a record and the way data are collected are an `obligation`; controller, legal basis, purpose, data subject and
+  source are a `definition` of `this Rulebook`.
 - Biometric data, passenger data and border video bylaws (MH-2918, state 37/25, 46/25, 6/26, 17/26) use the names of the aliens, asylum and border
   control laws. A passive duty in 46/25, whose čl. 4 divides the bodies by procedure, is put on `competent authority` with the condition 'the text
   names no body'; in 6/26 and 17/26 on the Border Police. A rule that data may be used 'isključivo' for a purpose is a `prohibition` of any other use.
