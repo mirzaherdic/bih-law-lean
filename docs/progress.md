@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3056 · Norms of the rest of the RS law on social protection (37/12 to 59/26): 552 added, 578 in all, no unread or ambiguous unit; notes and conventions; search filed.
 - 2026-12-29 · MH-3054 · Ingested the Sarajevo Canton veterans' law (31/22, 8/24, 13/25), the day workshops decree (39/24, 41/25) and the instruction on social protection amounts (20/26); norms: MH-3296, search: MH-3300, further ingests: MH-3297 to MH-3299.
 - 2026-12-29 · MH-3051 · Hercegovačko-neretvanski kanton: ingested the law on the supplementary rights of veterans (6/18 with 4/21, 7/22, 11/23; 62 articles, 32 edits). No readable official text of the social protection law (1/25) or the law on support to families with children (9/22): searches recorded in corpus/sources/
 - 2026-12-29 · MH-3055 · Norms of the FBiH law on employment mediation and the social security of the unemployed: 219, whole act, every paragraph and item read; no new law in the 2026 act lists to 101/26; search filed as MH-3295

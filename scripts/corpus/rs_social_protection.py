@@ -225,8 +225,6 @@ ACT = {
                   "source": "act list of Službeni glasnik Republike Srpske 37/2012 on online.slglasnik.org (gazette_toc.py, MH-2526)"},
     "base": {"act": "37/12", "url": FILES + "usvojeni_zakoni/Zakon_o_socijalnoj%20zastiti_0.zip", "file": "37-12.zip"},
     "numbered_subtitles": True,
-    "norms_partial": "MH-2526: norms extracted only for the health insurance of beneficiaries (čl. 29, 35, 41, 45) and financing (čl. 132 to 135), read for BIH-3597. The rest of the act is not extracted and was not "
-                     "searched for candidates.",
     "spaced": True,
     "strict": True,   # compared with case and punctuation too
     "gazette_pages": {

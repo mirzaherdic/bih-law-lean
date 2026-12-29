@@ -178,7 +178,7 @@ Built by `scripts/corpus/rs_social_security.py`; read on 2026-12-29. Dates and a
 | 59/26 | `javna_rasprava/Zak o dop Zak o soc zastiti.zip` | `2026/07/Zakon-o-dopunama-…-broj-5926.pdf`: text layer |
 
 - **The Institute's page** (`/dokumenti/социјална-заштита/`) also posts gazette pages of the bylaws of this law. The instruction on paying funds to local self-government units (59/12, čl. 135 st. 2) is there as a scan; not ingested.
-- **Norms** only for čl. 29, 35, 41, 45 and 132 to 135 (BIH-3597). The rest was not searched. Items đ) and ž) of čl. 133 stand on the paragraph.
+- **Norms**: čl. 29, 35, 41, 45 and 132 to 135 for BIH-3597 (MH-2526), the rest in MH-3056 (`corpus/notes/rs--social-protection.md`). Not yet searched for candidates beyond BIH-3597. Items đ) and ž) of čl. 133 stand on the paragraph.
 
 ## Law on the protection of mental health (MH-2783)
 
