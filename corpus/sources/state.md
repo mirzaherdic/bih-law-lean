@@ -11,6 +11,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/state--criminal-law.md`: the criminal code of BiH, international legal assistance, the Rome Statute.
 `corpus/sources/state--labour.md`: treaties on work and social rights (European Social Charter, ILO Convention 183, CEDAW).
 `corpus/sources/state--human-rights.md`: general human rights treaties (Covenant on Civil and Political Rights, European Convention with its protocols).
+`corpus/sources/state--elections.md`: by-laws of the Central Election Commission (MH-2864, MH-2866); the election law's earlier acts are in `state--courts-and-officials.md` (MH-2438).
 
 ## Labour bylaws (MH-68, MH-257)
 

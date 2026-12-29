@@ -1,0 +1,35 @@
+{
+  "title": "Uputstvo o stavljanju mandata u mirovanje i aktiviranju mandata u mirovanju",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 32/26, 78/26, 81/26, 83/26, 84/26",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/WoXoUCZK1m0=",
+    "https://www.sluzbenilist.ba/page/akt/ullDBxxUxTw=",
+    "https://www.sluzbenilist.ba/page/akt/zWrkJHngztz5k76kjn45hLkQ=",
+    "https://www.sluzbenilist.ba/page/akt/CUhSTsFxtOg=",
+    "https://www.sluzbenilist.ba/page/akt/Yohz4nh78h77zUWmzu10Y=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=81&NivoIzdavanja_FK=1&GodinaIzdanja=2026",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=83&NivoIzdavanja_FK=1&GodinaIzdanja=2026",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=84&NivoIzdavanja_FK=1&GodinaIzdanja=2026"
+  ],
+  "fetched_at": "2026-12-29T09:51:14Z",
+  "consolidated": false,
+  "articles": 10,
+  "notes": [
+    "Instruction of the Central Election Commission of BiH under čl. 2.9 st. 1 tač. 2 and čl. 1.8a, 1.8b and 1.8c of the Izborni zakon BiH (corpus/state/izborni-zakon-bosne-i-hercegovine): a member of a legislature who takes an executive office lets the mandate rest. Not limited to one election.",
+    "Not an official consolidated text of what is in force. The base is the Commission's 'Prečišćeni tekst' 81/26 (10. 11. 2026; made 5. 11. 2026 at its 86th session, Broj 05-1-02-2-722-3/26), which covers the original 32/26 (7. 5. 2026) and the amendments 78/26 (3. 11. 2026). The correction 84/26 (20. 11. 2026) is applied to its numbering (the second 'Član 8.' is čl. 9, 'Član 9.' is čl. 10) and the later amendments 83/26 (17. 11. 2026) are applied by this project.",
+    "32/26 and 78/26 were read and compared with the clean text, which differs from the two applied together in a few words: čl. 6 st. 5 'u skladu s odredbom člana 9.7a' where 78/26 has 'analogno rješenjima iz člana 9.7a'; čl. 3 st. 4 'objavljuje se' for 'bit će objavljena'; čl. 5 'iz člana 3. stav (7)', as in 32/26, where 78/26 wrote 'dosadašnjeg stava (7)' (83/26 makes it st. 9). It adds čl. 9 on the acts it covers.",
+    "Dates: 32/26 in force 6. 5. 2026, 78/26 on 3. 11. 2026, 83/26 on its publication, 17. 11. 2026 (its čl. 4). Before 78/26 every request had to be made before the constituent session (32/26 čl. 3 st. 5, deleted), and the head of the legislature also signed the request to reactivate (čl. 4 st. 2).",
+    "Source: the act page of sluzbenilist.ba (free HTML), Bosnian text, compared line by line with the free PDF of the issue (state_election_mandates.py --compare). Cyrillic letters that stand in Latin words are written in Latin. The page of 32/26 garbles the title line of čl. 5 ('Član 5.E trajanja …'); the clean text has it right.",
+    "Kept as printed: 'organa vlasi' (čl. 6 st. 2), 'dodjeljuje mandata' (čl. 3 st. 8). Čl. 5 speaks of čl. 3 st. 2 for the persons whose mandates rest, though a request under st. 1 leads to the same.",
+    "The forms PPU-1, MM-1 and MM-2 (čl. 7) are not ingested.",
+    "Act lists of Službeni glasnik BiH 2026 to 89/26 (gazette_toc.py, 2026-12-29): the original in 32/26, the amendments in 78/26 and 83/26, the clean text in 81/26 and its correction in 84/26, no other act on this instruction. The pages of 1/26 and 5/26, both earlier than this act, list no act.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/state-uputstvo-o-stavljanju-mandata-u-mirovanje-i-aktiviranju-mandata-u-mirovanju.json; every inserted text was found in the amending act's page): 83/26 čl. 1: replace čl. 5; 83/26 čl. 2: insert_paragraph čl. 6."
+  ],
+  "published": {
+    "date": "2026-05-07",
+    "issue": "32/26",
+    "source": "act list of Službeni glasnik BiH 32/26 on sluzbenilist.ba (gazette_toc.py, MH-2866)"
+  }
+}

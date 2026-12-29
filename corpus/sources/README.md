@@ -398,4 +398,5 @@ Every section of the source records in this directory and the files that hold it
 | Data of foreigners and passengers, video surveillance at the border (MH-2854) | `state--registers-and-travel` |
 | Biometric data for identity cards, exchange with the Agency, records of the Court Police (MH-2855) | `state--registers-and-travel` |
 | Personal data, biometrics, video surveillance: titles and gazettes (MH-2856) | `several--personal-data` |
+| By-laws of the Central Election Commission on candidacy, mandates, indirect elections and media (MH-2866) | `state--elections` |
 | Elections, political organisations, party financing, immunity, deputies (MH-2869) | `brcko--constitution-and-elections` |

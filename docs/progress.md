@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2866 · Ingest: eight by-laws of the Central Election Commission of BiH on candidacy, electronic applications, indirect elections, mandates, assets, ballot order and media (31/24, 32/26, 78/26, 81/26 with 83/26 and 84/26; 217 articles); no lint errors; none settles a tied vote in a majority election (BIH-0533, BIH-2298); extractions filed as MH-2927 and MH-2928.
 - 2026-12-29 · MH-2826 · RS laws on pardon 31/25, the register of persons convicted of sexual abuse of children 28/23, amnesty 61/18 and witness protection 48/03 ingested (81 articles, no lint entry); the linter reads the criminal code's articles in a list it introduces as the code's
 - 2026-12-29 · MH-2869 · Ingested five Brčko laws (123 articles): election law, political organisations, party financing, immunity, deputies of the Assembly, amendments applied; lint clean; extraction filed as MH-2931
 - 2026-12-29 · MH-2854 · Four state bylaws on data of foreigners and passengers and on border video surveillance ingested (37/25, 46/25, 6/26 with correction 27/26, 17/26; 62 articles, not yet extracted); extraction MH-2918 and ingest of two more rulebooks of 46/25 (MH-2917) filed
