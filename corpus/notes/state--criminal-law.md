@@ -75,3 +75,32 @@ Acts: `state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i
 - **Differs from the FBiH law, part 2** (state / FBiH article): privileges after three fifths (čl. 174 st. 1 / 90 st. 1: half) and, for eight to ten years, half (čl. 174 st. 2 / 90 st. 2: a third); rest after 11 months of work (čl. 162 st. 1 / 79 st. 1: six); own job
   kept with up to three months to serve (čl. 159 st. 1 / 64 st. 1: six); illness postpones without a period of its own (čl. 145 st. 2 / 27 st. 2: one year); transfer after half (čl. 184 st. 1 / 61: a third); a new request for release after a year (čl. 200 st. 2 /
   115 st. 2: three months); information on the beginning of the sentence the same day (čl. 139 st. 7 / 24 st. 6: 24 hours).
+
+## Zakon o međunarodnoj pravnoj pomoći u krivičnim stvarima (MH-2822)
+
+Acts: `state/zakon-o-medjunarodnoj-pravnoj-pomoci-u-krivicnim-stvarima`
+
+- **Text.** 53/09 with 58/13 applied here; read `meta.json` notes first. čl. 41 is deleted; čl. 14 and 94 have two paragraphs without numbers. 58/13 deleted the definition of 'okrivljeni' (čl. 2) and of the bodies in misdemeanour matters, but čl. 13, 14, 17 and 91 and the title of chapter III still use the word.
+- **Trap.** čl. 93 st. 1 and čl. 98 name chapters XXX and XXXI of the Zakon o krivičnom postupku BiH as they stood in 2009 (legal assistance, extradition). 93/09 deleted them and gave the numbers to the chapters on compensation and on search notices: those are not repealed.
+- **Wrong references as printed**: čl. 94 (čl. 3 and 10 are the amending law's), čl. 24a st. 8 (st. 1 tač. d for st. 2 tač. d). čl. 85 st. 5 speaks of the 'organ države moliteljice' where st. 4 sends the letter back to the domestic body that wrote it; čl. 38 st. 6 of the 'zamoljena država' that sends no extradition request, which is the requesting one.
+- **Leads, not judged** (for the candidate search):
+  - Provisional detention: čl. 38 st. 4 and 5 (18 days, at most 40), čl. 39 st. 3 (six months for detention for extradition 'iz st. (1) i (2)'). čl. 39 st. 2 cites the provisional detention of čl. 38 'stav (5)', which only extends that of st. 4. čl. 36 st. 4 needs the grounds of čl. 39 for the provisional detention, čl. 37 only the danger of flight.
+  - čl. 34 tač. a) makes foreign citizenship a condition of extradition; čl. 40 st. 2 (58/13) extradites citizens of BiH where a treaty allows it, by the provisions on foreigners. čl. 52 st. 3 has the record of a simplified extradition state that the person is no citizen.
+  - Mandatory refusal in čl. 9 st. 1 ('odbit će') and, for want of factual reciprocity, optional refusal in st. 3; čl. 12 st. 1 makes reciprocity a condition where there is no treaty. čl. 1 st. 1 lost 'ili ako međunarodni ugovor ne postoji', while čl. 35 st. 5 gained it.
+  - čl. 9 st. 1 tač. b and c except by čl. 10 st. 1 the crimes against humanity; čl. 34 tač. e) and čl. 63 st. 2 tač. b have no such exception.
+  - Transfer of prosecution: čl. 83 st. 5 (58/13) only hears the injured party; the Zakon o krivičnom postupku FBiH čl. 433 st. 4, that of Brčko District čl. 412 st. 4 and that of RS čl. 406 st. 4 bar the transfer when an injured citizen objects.
+    čl. 93 st. 2 told the entities and the District to align their laws within six months.
+  - Foreign judgments: appeal in 30 days (čl. 69 st. 1), in the entity and Brčko laws by their own rules on appeals (FBiH čl. 431 st. 5; Brčko čl. 410 st. 5; RS čl. 404 st. 7). Jurisdiction as for the prosecution (čl. 64), in RS by the last residence (čl. 404 st. 4).
+  - Transport of a sentenced person: at the cost of the budget that finances the court (čl. 82 st. 2); Brčko čl. 410 st. 7: of the Ministry of Justice of BiH. Channel: directly where a treaty provides for it (čl. 4 st. 2); FBiH čl. 429, Brčko čl. 408, RS čl. 402: the diplomatic way.
+  - A foreign judgment is enforced only where a treaty provides for it (čl. 62 st. 1); the RS law on the execution of sanctions čl. 231 has a treaty and laws, 'odnosno' reciprocity, as the condition for serving a foreign sentence in RS,
+    and its čl. 232 refers the taking over and transfer to this law.
+  - Those laws apply 'ukoliko zakonom Bosne i Hercegovine … nije što drugo određeno' (FBiH čl. 428, RS čl. 401; read Brčko čl. 407): a priority rule to weigh before any of these is called a conflict.
+
+## Zakon o primjeni Rimskog statuta (MH-2822)
+
+Acts: `state/zakon-o-primjeni-rimskog-statuta-medjunarodnog-krivicnog-suda-i-saradnji-s-medjunarodnim-krivicnim-sudom`
+
+- **Text.** 84/09 as published. It leans on the Rome Statute, which is not in the corpus: a norm whose content is a cited article of the Statute cannot be compared further.
+- **Leads, not judged**: čl. 12 st. 3 and 4: the proceedings are discontinued ('obustavlja se'), the discontinuance lasts until the Court's case ends, and then the prosecutor discontinues them again; čl. 14 st. 3 and 5 call it a stay ('prekid'), čl. 15 speaks of 'obustavljen' proceedings that may go on.
+  čl. 7 sets aside every immunity 'predviđeni posebnim zakonima': compare the Constitution and the laws on immunity. čl. 32 st. 1 has the final decision 'konačno', st. 3 lets the Minister postpone the surrender. čl. 40 gives 6 March 2002 as the entry into force of
+  the Statute: to be checked against the Statute. čl. 38 st. 1 cites the law on the High Judicial and Prosecutorial Council by its gazettes to 15/08.

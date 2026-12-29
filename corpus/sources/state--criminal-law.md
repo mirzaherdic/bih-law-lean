@@ -18,6 +18,21 @@ Part of `corpus/sources/state.md`, which names the other parts.
 - **The register's list was wrong**: 8/17 and 81/23 are decisions on the commission that monitors prisons, not amendments; 31/23 (decision 10/23 of the High Representative, čl. 219b) and 47/23 (decision 13/23, čl. 156, 203a, 239, in force on 2. 7. 2023) were missing.
 - **Not read**: judgments of the Constitutional Court of BiH and the Court of BiH on this law; the gazette pages of 37/03 to 8/10 (the Prosecutor's copies are retyped).
 
+## International legal assistance and the Rome Statute (MH-2822)
+
+`scripts/corpus/state_criminal_cooperation.py` (`--offline` uses `raw/`, `--compare` the other copies), edits in `scripts/corpus/amendments/state-zakon-o-medjunarodnoj-pravnoj-pomoci-u-krivicnim-stvarima.json`.
+
+| Text | File | Use |
+|---|---|---|
+| 53/09 (7. 7. 2009), Zakon o međunarodnoj pravnoj pomoći u krivičnim stvarima | Prosecutor's Office of BiH, `tuzilastvobih.gov.ba/files/docs/Zakon_o_medjunarodnoj_pravnoj_pomoci_53_09_bos.pdf` | **Ingested**, the base |
+| 58/13 (23. 7. 2013), its amending law | act page `sluzbenilist.ba/page/akt/3Lshtd1ntvI=`; the same words in the Office's `novi_zakoni/Zakon_o_medjunarodnoj_pravnoj_pomoci_u_krivicnim_stvarima-izmjene.bos.pdf` (the Serbian end, the Bosnian and a Croatian text in one file) | Applied; every inserted text found in the act page |
+| 84/09 (27. 10. 2009), Zakon o primjeni Rimskog statuta Međunarodnog krivičnog suda i saradnji s Međunarodnim krivičnim sudom | the Office's `Zakon_o_primjeni_Rimskog_statuta_…_84_09_bos.pdf` | **Ingested** |
+| Croatian and Serbian copies of both laws (`…_hrv.pdf`, `…_srp.pdf`; the list with `&jezik=h` and `&jezik=s`) | the same folder; the Serbian 53/09 is in a Cyrillic YU font | Articles, labels and numbers compared: the same, but for numbers in words |
+
+- **Amendment check**: act lists of Službeni glasnik BiH 2009–2026 (`gazette_toc.py --gazette bih`): 58/13 and no other. parlament.ba (law 684) gives no gazette number for it. The issues whose page lists no act are named in `meta.json`.
+- **Not read**: the gazette pages of 53/09 and 84/09 (no act page, no free issue PDF). No consolidated text was looked for beyond the Office's library.
+- **Not in the corpus**: the Rome Statute (Međunarodni ugovori 2/02) and the instructions and forms of the Minister of Justice and the Ministry of Security under čl. 4, 29, 94, 95 and 96.
+
 ## Witness protection and cases transferred from the ICTY (MH-2821)
 
 `scripts/corpus/state_witnesses.py` (`--offline` uses `raw/`, `--compare` lists the differences from the texts only compared), edits in `scripts/corpus/amendments/state-zakon-o-zastiti-svjedoka-….json` and `state-zakon-o-ustupanju-predmeta-….json`. Library of the Prosecutor's Office of BiH, `https://tuzilastvobih.gov.ba/?opcija=sadrzaj&kat=4&id=40` (each URL in `meta.json`).

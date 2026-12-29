@@ -381,6 +381,7 @@ Every section of the source records in this directory and the files that hold it
 | ŽZH: 2026 amendment of the interior ministry's collective agreement, not readable (MH-2669) | `canton-zapadnohercegovacki` |
 | Law on the protection of mental health (MH-2783) | `rs--health-and-pensions` |
 | Witness protection and cases transferred from the ICTY (MH-2821) | `state--criminal-law` |
+| International legal assistance and the Rome Statute (MH-2822) | `state--criminal-law` |
 | Confiscation of proceeds of crime; corruption and organised crime (MH-2823) | `fbih--confiscation` |
 | Confiscation of property derived from crime; corruption, organised and economic crime (MH-2825) | `rs--criminal-law` |
 | Witness protection, confiscation, pardon, amnesty, register of convicted persons (MH-2827) | `brcko` |

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2822 · Ingested the state law on international legal assistance in criminal matters (53/09 with 58/13 applied, 106 articles) and the law on the application of the Rome Statute (84/09, 41 articles); 1 lint entry; extraction and candidate search filed
 - 2026-12-29 · MH-2823 · Ingested seven FBiH acts on confiscation of proceeds of crime and on corruption and organised crime: laws 71/14 and 59/14, rulebook 5/16 with 106/21, decrees 49/22 and 95/24, instruction 57/16, decision 60/16 (180 articles or points); lint: no errors; norm extraction (MH-2898) and candidate search filed.
 - 2026-12-29 · MH-2828 · Sources: laws on free legal aid found for the state, RS, Brčko and nine cantons (Srednjobosanski and the Federation: none), state pardon law 93/05 found, no state amnesty law; 5 ingest issues filed (MH-2884 to MH-2887, MH-2889)
 - 2026-12-29 · MH-2825 · Ingested the RS laws on the confiscation of property derived from crime (65/18, 84 articles) and on the suppression of corruption, organised and economic crime (39/16 with 91/17, 35 articles) from gazette pages; no lint entries; linter reads articles in a list of offences the criminal code prescribes as that code's; filed MH-2888 (norms), MH-2890 (candidates) and the rulebooks

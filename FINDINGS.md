@@ -47101,7 +47101,7 @@ Who is affected: bodies of the Brčko District and the persons in their records.
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **181** · reference to a deleted provision: **45** · repeated word: **67**
+Total: broken reference to another act: **3** · broken internal reference: **182** · reference to a deleted provision: **45** · repeated word: **67**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -48206,6 +48206,12 @@ broken internal reference: 1 · reference to a deleted provision: 2
 - LINT-00328 (certain, reference to a deleted provision) čl. 174: “čl. 408. i 409. ovog zakona” → čl. 408. state/zakon-o-krivicnom-postupku-bosne-i-hercegovine čl. 408 was repealed by 93/09 čl. 5, which reads 'Čl. 407., 408., 409., 410., 412. i 413. brišu se.'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.StateZakonOKrivicnomPostupkuBosneIHercegovine.lint_00328`
 - LINT-00329 (certain, reference to a deleted provision) čl. 174: “čl. 408. i 409. ovog zakona” → čl. 409. state/zakon-o-krivicnom-postupku-bosne-i-hercegovine čl. 409 was repealed by 93/09 čl. 5, which reads 'Čl. 407., 408., 409., 410., 412. i 413. brišu se.'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.StateZakonOKrivicnomPostupkuBosneIHercegovine.lint_00329`
 - LINT-00334 (certain, broken internal reference) čl. 368: “člana 283. tačke d) do f) ovog zakona” → čl. 283 st. 1 tač. f. state/zakon-o-krivicnom-postupku-bosne-i-hercegovine čl. 283 st. 1 (čl. 283 has a single paragraph) lists 5 lettered points (a, b, c, d, e) and no point f. Lean: `BihLaw.Lint.Generated.StateZakonOKrivicnomPostupkuBosneIHercegovine.lint_00334`
+
+### corpus/state/zakon-o-medjunarodnoj-pravnoj-pomoci-u-krivicnim-stvarima
+
+broken internal reference: 1
+
+- LINT-00438 (probable, broken internal reference) čl. 24a: “stava (1) tačka d) ovog člana” → čl. 24a st. 1 tač. d. state/zakon-o-medjunarodnoj-pravnoj-pomoci-u-krivicnim-stvarima čl. 24a st. 1 prints no lettered points at any level, as lines or in its text, so it has no point d. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateZakonOMedjunarodnojPravnojPomociUKrivicnimStvarima.lint_00438`
 
 ### corpus/state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini
 
