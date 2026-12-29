@@ -105,3 +105,34 @@ Acts: `rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske`
   - čl. 137 st. 5 gives two hours outdoors as a minimum, čl. 164 st. 2 in solitary confinement 'najmanje do dva sata' (no clear minimum).
 - **References as printed**: čl. 196 applies čl. 72 to 196, itself included (its `refs` leave itself out); čl. 190 st. 6 and 7 cite st. 3 for the ruling revoking conditional release, which st. 2 and 5 give; čl. 165 (stopping solitary confinement) stands under the title on material liability.
 - **As printed**: čl. 3 st. 2 'obez6jeđuje' (a digit for 'b'; not compared again with the Assembly's file); čl. 73 st. 4 cites the Law on Criminal Procedure as '53/12 i 91/17', though it was amended later; čl. 92 st. 2 gives food in 'džula' (12.500 and 14.500), as the FBiH law does.
+
+## Confiscation of property derived from crime; corruption, organised and economic crime: norms (MH-2888)
+
+Acts: `rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-djela` (C, 65/18), `rs/zakon-o-suzbijanju-korupcije-organizovanog-i-najtezih-oblika-privrednog-kriminala` (S, 39/16 with 91/17)
+
+- **Norms**: C 382, S 138, every paragraph and list item. Written by hand in `scripts/corpus/rs_confiscation_corruption_norms/`; change them there and run `rs_confiscation_corruption_norms.py`. Conventions: `corpus/conventions/criminal-law.md` (MH-2888).
+- **Reading**: C covers three things with their own rules: temporary confiscation (čl. 15 to 21), the security measure (čl. 22 to 29) and permanent confiscation (čl. 36 to 47); čl. 30 to 35 are the procedure without a criminal trial. Much of C is passive and names no actor; the norm then names the one another
+  paragraph gives and says "(the text names no actor)". 91/17 čl. 4 (pending cases) is not in the text of S and has no norm.
+- **As printed**: C čl. 80 st. 1 tač. 2 to 4 cite čl. 42 to 44 for the bases of čl. 49 to 51 (`refs` keep the printed ones, `action` names the right ones); C čl. 35 includes itself (its `refs` leave itself out); C čl. 22 tač. 4 is an order to a bank to pay money out ('da … izvrši isplatu'), where
+  the other measures are prohibitions; S čl. 29 st. 5 'republički javni tužilac', without 'glavni'; S čl. 13 st. 1 tač. 23 '(292)', without 'član'.
+- **Leads for MH-2890, seen at extraction, not searched or decided** (beside those in the issue):
+  - C čl. 15 st. 3 with čl. 16 and 17: the owner gets the request and 15 days to answer before the hearing, though the ground is a danger that confiscation will be frustrated (čl. 15 st. 1).
+  - C čl. 12 st. 1 allows a search of a dwelling without naming a court order: read it with čl. 3 st. 4 (the Law on Criminal Procedure applies) and čl. 24 of the RS Constitution.
+  - C čl. 20 st. 1 tač. 1 ends temporary confiscation by itself when no request is filed in time; st. 3 has the court lift it by a decision.
+  - C čl. 27 st. 1: conditions for lifting a security measure (not needed, or replaceable, and 'te' bail given) beside čl. 20, which čl. 27 st. 4 applies to lifting too.
+  - C čl. 34 st. 2 gives an appeal (15 days) against the decision of čl. 33 st. 1; for the refusal of čl. 33 st. 3 no appeal is named. The other appeals: 8 days (čl. 19, 46, 77), 3 days (čl. 24).
+  - C čl. 33 and 34 speak only of the mentally ill person (čl. 30 st. 1 tač. 1); čl. 35 extends them to the unavailable and the dead.
+  - C čl. 37 st. 2 takes silence as not disputing, čl. 32 st. 7 as disputing (the person not examined).
+  - C čl. 38 st. 2 and 41 st. 2 hold the hearing even if the summoned, the prosecutor included, do not come; čl. 41 st. 5 adjourns it when the prosecutor does not.
+  - C čl. 47 st. 1 speaks of an appeal against 'the decision of Article 46', which is a decision of čl. 43.
+  - C čl. 52 st. 5: the Agency evicts a lessee itself, within 72 hours, with no court decision: compare čl. 24 of the RS Constitution (the dwelling) and the enforcement law.
+  - C čl. 58 st. 4 (sale at the estimated value or more) and st. 5 (direct agreement after two failed sales, no price named).
+  - C čl. 60 st. 1 lets the Agency entrust the estimate freely, st. 2 only when it cannot make it itself.
+  - C čl. 8 st. 1 tač. 6: the Agency manages property confiscated by courts of BiH, the Federation and the Brčko District: compare the FBiH law and the Brčko law on the same subject.
+  - C čl. 13 st. 4: no secret, a state or military one included, can be relied on against the Unit: compare the state law on the protection of secret data.
+  - C čl. 47 st. 2 and čl. 79 st. 1: when a decision on permanent confiscation is final. čl. 79 leaves out the decision nobody appealed.
+  - S čl. 13 st. 4 keeps a case only where the offence is not one of st. 1; the offences of st. 2 and 3 are not named. S čl. 6 gives the prosecutor's department all offences of čl. 13.
+  - S čl. 17 st. 2 makes a rulebook an official secret: compare čl. 109 of the RS Constitution (regulations are published before they enter into force).
+  - S čl. 18 st. 3, 19 st. 2 and 21 st. 2 (salary supplements of 10 and 20%) beside the RS law on the salaries of judges and prosecutors.
+  - S čl. 25 st. 2 begins the appointments on the day of publication, before the law is in force (1 July 2016); S čl. 25 gives duties to the High Judicial and Prosecutorial Council, a state body.
+  - S čl. 27 st. 1 leaves confirmed cases to the earlier courts, st. 2 gives those of the earlier special department to the new one.

@@ -242,6 +242,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Krivični zakonik Republike Srpske (MH-2314) | `notes/rs--criminal-law.md` |
 | Zakon o krivičnom postupku Republike Srpske (MH-2581) | `notes/rs--criminal-law.md` |
 | Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske (MH-2619, MH-2622) | `notes/rs--criminal-law.md` |
+| Confiscation of property derived from crime; corruption, organised and economic crime: norms (MH-2888) | `notes/rs--criminal-law.md` |
 | Закон о привредним друштвима Републике Српске (MH-303) | `notes/rs--finance.md` |
 | Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322) | `notes/rs--finance.md` |
 | Decrees on state aid (MH-2207) | `notes/rs--finance.md` |

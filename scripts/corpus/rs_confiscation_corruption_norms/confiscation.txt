@@ -1,0 +1,383 @@
+# Norms of the RS law on the confiscation of property derived from crime (65/18), written by hand after reading each article (MH-2888). Format and codes: rs_confiscation_corruption_norms.py.
+1 | d | LAW | governs the conditions, the procedure and the bodies competent for detecting, confiscating and managing property derived from a criminal offence
+2.1.1 | d | LAW | applies to property derived from these offences of the Criminal Code of RS against life and body: aggravated murder (čl. 125 st. 2), kidnapping (čl. 142)
+2.1.2 | d | LAW | applies to property derived from these offences of the Criminal Code of RS against freedoms and rights: trafficking in persons (čl. 145), trafficking in children (čl. 146), association to commit them (čl. 147)
+2.1.3 | d | LAW | applies to property derived from the offence of the Criminal Code of RS against sexual integrity: inducing to prostitution (čl. 169)
+2.1.4 | d | LAW | applies to property derived from these offences of the Criminal Code of RS of sexual abuse and exploitation of a child: exploiting children for pornography (čl. 175), exploiting children for pornographic performances (čl. 176), using a computer network or other means of communication to commit such offences (čl. 178), inducing a child to prostitution (čl. 180)
+2.1.5 | d | LAW | applies to property derived from the offence of the Criminal Code of RS against health: unauthorised production of and trade in narcotic drugs (čl. 207)
+2.1.6 | d | LAW | applies to property derived from these offences of the Criminal Code of RS against the economy and payments: unlawful conduct in business (čl. 248), abuse of position by a responsible person (čl. 249), harming creditors (čl. 254), taking a bribe in business (čl. 256), giving a bribe in business (čl. 257), money laundering (čl. 263), evasion of taxes and contributions (čl. 264), prohibited trade (čl. 271)
+2.1.7 | d | LAW | applies to property derived from the terrorism offence of the Criminal Code of RS: financing terrorist activities (čl. 300)
+2.1.8 | d | LAW | applies to property derived from these offences of the Criminal Code of RS against official duty: abuse of office or authority (čl. 315), embezzlement (čl. 316), fraud in office (čl. 317), taking a bribe (čl. 319), giving a bribe (čl. 320), trading in influence (čl. 321), unlawfully granting advantages to businesses (čl. 325)
+2.1.9 | d | LAW | applies to property derived from these offences of the Criminal Code of RS against legal transactions: forging and using securities (čl. 353), forging credit and cashless payment cards (čl. 354), forging value tokens (čl. 355), making, procuring and giving another the means for forging (čl. 356)
+2.1.10 | d | LAW | applies to property derived from these offences of the Criminal Code of RS against public order: making and procuring weapons and means intended for committing offences (čl. 360), prohibited production of and trade in weapons or explosives (čl. 361), association to commit offences (čl. 365), committing an offence as part of a criminal association (čl. 366)
+2.1.11 | d | LAW | applies to property derived from these offences of the Criminal Code of RS against the security of computer data: computer fraud (čl. 410), unauthorised use of a computer or computer network (čl. 413)
+2.1.12 | d | LAW | applies to property derived from the offences of the Criminal Code of RS against humanity and values protected by international law (no article is named)
+2.2 | d | LAW | applies to property derived from other offences of the Criminal Code, of other laws and of laws no longer in force | the gain obtained by the offence, or the value of its objects, exceeds 50,000 KM | threshold_km=50000
+3.1 | d | parties to the confiscation procedure | are the public prosecutor and the owner
+3.2 | p | BODY | use evidence obtained in the criminal proceedings in the confiscation procedure
+3.3 | o | P | propose the confiscation of other property equal in value to the property derived from the offence | confiscating the property derived from the offence is not possible
+3.4 | d | LAW | the Law on Criminal Procedure of RS applies accordingly | this Law does not provide otherwise
+4.1.1 | d | property (imovina) | means goods of every kind, material or immaterial, movable or immovable, shares in a legal person, legal documents in any form proving a right or interest in such goods, income or other benefit derived directly or indirectly from a criminal offence, and goods into which it was converted or with which it was mixed
+4.1.2 | d | property derived from a criminal offence (imovina koja je proistekla izvršenjem krivičnog djela) | means the owner's property that is manifestly disproportionate to the owner's lawful income
+4.1.3 | d | lawful income (zakoniti prihodi) | means the owner's available funds whose lawful acquisition can be established
+4.1.4 | d | owner (vlasnik) | means the suspect, the accused, the convicted person, the decedent, the legal successor or a third person
+4.1.5 | d | decedent (ostavilac) | means a person against whom, because of death, criminal proceedings were not started or were discontinued, and whom proceedings against others found to have committed with them an offence covered by Article 2
+4.1.6 | d | legal successor (pravni sljedbenik) | means an heir of the convicted person or of the decedent, or an heir of their heirs
+4.1.7 | d | third person (treće lice) | means a natural or legal person to whom property derived from the offence was transferred
+4.1.8 | d | confiscation (oduzimanje) | means the temporary or permanent taking of property derived from a criminal offence
+4.2 | d | terms of masculine or feminine gender in this Law | include both sexes
+5.1.1 | c | P | detect, confiscate and manage property derived from crime, as one of the competent bodies
+5.1.2 | c | C | detect, confiscate and manage property derived from crime, as one of the competent bodies
+5.1.3 | c | MUP | detect, confiscate and manage property derived from crime, as one of the competent bodies
+5.1.4 | c | AG | detect, confiscate and manage property derived from crime, as one of the competent bodies
+5.2 | d | competence of the public prosecutor and the court in the confiscation procedure | follows the court's jurisdiction over the offence from which the property stems
+6.1 | c | UN | detect property derived from crime and perform other tasks under this Law
+6.2 | o | UN | perform its tasks of its own motion or on a decision of the competent public prosecutor's office and the court
+7.1 | o | AG | perform its tasks of its own motion or on a decision of the public prosecutor's office and the court
+7.2 | o | PB | assist the Unit and the Agency and deliver all data they need for their tasks
+7.3 | o | AUTH | issue an identity card (legitimacija) to Agency employees who work on managing confiscated property (the text names no issuer)
+7.4 | c | M | lay down by rulebook the content and appearance of the identity card | on the proposal of the Agency
+8.1.1 | c | AG | manage temporarily and permanently confiscated property derived from crime
+8.1.2 | c | AG | manage confiscated objects and proceeds of a criminal offence | in accordance with Article 82 of the Criminal Code
+8.1.3 | c | AG | manage confiscated material gain, and income or other benefit from gain obtained by a criminal offence | in accordance with Articles 83 to 85 of the Criminal Code
+8.1.4 | c | AG | manage property given as bail in criminal proceedings and as security (jemstvo) under Article 27
+8.1.5 | c | AG | manage objects and material gain confiscated for a misdemeanour
+8.1.6 | c | AG | manage property confiscated temporarily or permanently by decisions of the courts of BiH, of the Federation of BiH and of the Brčko District
+8.1.7 | c | AG | manage property whose disposal is restricted by decisions of the United Nations and other international organisations of which RS and BiH are members
+8.1.8 | c | AG | manage property confiscated temporarily or permanently by a foreign body | on that body's request for international legal assistance, within the meaning of this Law
+8.2 | d | management of confiscated property (upravljanje oduzetom imovinom) | covers taking over, storing, keeping and valuing the property, selling it and managing the proceeds, decisions on managing securities and shares in companies, leasing, giving for use, destroying and returning it, and other tasks under this Law
+8.3 | o | AG | keep records of the property it manages and of the court proceedings that decided on it, process and monitor data on confiscated property for analyses of the application of the law, take part in international legal assistance and in training civil servants in managing confiscated property, and perform other tasks under this Law
+9.1 | d | financial investigation (finansijska istraga) | is started against the owner of property | there are grounds for suspicion that the owner has property derived from crime
+9.2 | o | P; UN | collect in the investigation evidence of the owner's property, lawful income, way of life and living costs, of property the legal successor inherited, and of property transferred to a third person and the consideration for it (the paragraph names no actor)
+9.3 | o | P | end the investigation by filing a request for permanent confiscation | the public prosecutor finds the matter sufficiently clarified | | Јавни тужилац...трајно одузимање имовине
+9.3 | o | P | discontinue the investigation by order | the conditions for filing a request for permanent confiscation are not established | | или наредбом
+10.1 | o | all participants in the investigation | act with particular urgency
+10.2 | d | data related to the investigation | are confidential and are secret data under the law on the secrecy of data
+10.3 | x | any person | disclose data related to the investigation: officials and any other person to whom the data become available
+10.4 | o | OFF | inform another person that data related to the investigation are secret data
+11.1 | c | P | start the investigation by order
+11.2 | c | P | direct the investigation
+11.3 | o | UN | collect the evidence of Article 9 paragraph 2 | on the public prosecutor's request or of its own motion; under the public prosecutor's supervision
+12.1 | p | BODY | search the dwelling, other premises and movables of the owner or of other persons (the text names no actor) | there are sufficient grounds for suspicion that evidence under Article 9 paragraph 2 will be found
+12.2 | p | BODY | search the owner or other persons (the text names no actor) | it is likely that the search will find evidence under Article 9 paragraph 2
+13.1 | o | BODY | temporarily seize objects that can serve as evidence under Article 9 paragraph 2 (the text names no actor) | under the Law on Criminal Procedure; on an order of the court; on the proposal of the public prosecutor
+13.2 | p | BODY | temporarily seize the objects of paragraph 1 without a court order (the text names no actor) | there is a danger in delay; in accordance with the Law on Criminal Procedure
+13.3 | o | PB | allow the Unit to inspect, access and take over data from their electronic databases, and to inspect and receive records, documents, data and other objects
+13.4 | x | PB | refuse inspection or delivery under paragraph 3 by relying on a duty to keep a business, official, state or military secret
+14.1 | o | C | order a bank or another financial organisation to deliver to the Unit data on the owner's business and personal accounts and safes, and to allow inspection of the safes | on a reasoned request of the public prosecutor
+14.2 | p | C | allow the Unit, in that order, to process automatically the data on the owner's business and personal accounts and safes
+15.1 | p | P | file a request for temporary confiscation | there is a danger that later confiscation of the property derived from crime would be made difficult or impossible
+15.2.1 | o | P | state in the request for temporary confiscation the data on the owner
+15.2.2 | o | P | state in the request for temporary confiscation the description and statutory name of the offence
+15.2.3 | o | P | identify in the request for temporary confiscation the property to be confiscated
+15.2.4 | o | P | give in the request for temporary confiscation the evidence on the property
+15.2.5 | o | P | state in the request for temporary confiscation the circumstances from which reasonable suspicion arises that the property derives from crime
+15.2.6 | o | P | state in the request for temporary confiscation the reasons that justify the need for it
+15.3 | o | C | deliver the request for temporary confiscation to the owner without delay, with an instruction on the right to answer (the text names no actor) | | | Захтјев из става 1...са поуком
+15.3 | p | OW | answer the request for temporary confiscation, with evidence of how the property was acquired | | deadline_days=15; deadline_from=receipt of the request | у року од 15 дана
+15.4.1 | c | JPP | decide on the request for temporary confiscation | depending on the stage of the proceedings
+15.4.2 | c | JPH | decide on the request for temporary confiscation | depending on the stage of the proceedings
+15.4.3 | c | JT | decide on the request for temporary confiscation: the judge or president of the panel of the first-instance court before which the main trial is held, or of the panel that gave the first-instance judgment | depending on the stage of the proceedings
+16.1 | o | C | schedule a hearing at once and summon the owner, the owner's counsel or proxy and the public prosecutor | the owner's answer was received, or the 15 days for answering have passed | period_days=15
+16.2 | o | C | deliver the summons to the address or seat of the persons of paragraph 1, with a warning that the hearing will be held even if they do not come (the text names no actor)
+17.1 | o | C | hold the hearing on temporary confiscation | | deadline_days=8; deadline_from=receipt of the answer to the request, or expiry of the time limit for answering
+17.2 | o | C | complete the hearing, once begun, without interruption or adjournment | as a rule (po pravilu)
+17.3 | o | P | present at the hearing evidence of the property the owner has, the circumstances of the reasonable suspicion that it derives from crime, and those showing a danger that later confiscation would be made difficult or impossible
+17.4 | p | OW; CO | present evidence that the public prosecutor's allegations are unfounded or that the property is of lawful origin
+18.1 | o | C | grant or refuse the request for temporary confiscation by a procedural decision | the hearing has ended
+18.2.1 | o | C | state in the decision on temporary confiscation the data on the owner
+18.2.2 | o | C | state in the decision on temporary confiscation the description and statutory name of the offence
+18.2.3 | o | C | state in the decision on temporary confiscation the data on the property confiscated
+18.2.4 | o | C | state in the decision on temporary confiscation the circumstances from which reasonable suspicion arises that the property derives from crime
+18.2.5 | o | C | state in the decision on temporary confiscation the reasons that justify the need for it and the time for which the property is taken
+18.2.6 | o | C | include in the decision on temporary confiscation the note of it in the public register of immovables and real rights, or in the registers kept by courts, other bodies or legal persons
+18.3.1 | o | C | order temporary confiscation by a procedural decision (condition 1 of 3) | there is reasonable suspicion that a natural or legal person committed an offence covered by Article 2; the conditions of points 2 and 3 are met too
+18.3.2 | o | C | order temporary confiscation by a procedural decision (condition 2 of 3) | there is reasonable suspicion that the owner's property derives from crime; the conditions of points 1 and 3 are met too
+18.3.3 | o | C | order temporary confiscation by a procedural decision (condition 3 of 3) | there are reasons justifying it under Article 15 paragraph 1; the conditions of points 1 and 2 are met too
+18.4 | o | C | refuse the request for temporary confiscation by a procedural decision | the conditions of paragraph 3 are not met
+18.5 | p | C | decide that temporary confiscation does not cover property to be exempted under the rules protecting an acquirer in good faith | | | Суд рјешењем може...савјесног стицаоца
+18.5 | p | C | leave the owner the use of part of the temporarily confiscated property | taking it would endanger the maintenance of the owner or of persons the owner must maintain by law | | а власнику може
+18.6 | o | C | deliver the decision on the request for temporary confiscation to the owner, the owner's counsel or proxy, the public prosecutor, the Unit and the Agency
+18.7 | x | C | temporarily confiscate property exempt from enforcement under the Law on Enforcement Procedure
+19.1 | p | ENT | appeal against the decision on the request for temporary confiscation (the text names no person) | | deadline_days=8; deadline_from=delivery of the decision | Против рјешења...достављања рјешења
+19.1 | d | the appeal against the decision on temporary confiscation | does not suspend the execution of the decision | | | која не одгађа
+19.2 | c | PO | decide on the appeal against the decision on the request for temporary confiscation
+19.3 | o | C | decide on the appeal | | deadline_days=15; deadline_from=receipt of the file for decision
+19.4 | c | officers of the Unit (policijski službenici Jedinice) or other bodies laid down by law for the kind of property | carry out the decision on temporary confiscation, in order to hand the property over to the Agency
+19.5 | c | CRS; registry court (nadležni registarski sud) | carry out the decision on temporary confiscation: the Central Registry for securities, the registry court for shares in companies
+20.1.1 | d | the decision on temporary confiscation | ceases to have effect | the public prosecutor does not file a request for permanent confiscation within one year of the final end of the criminal proceedings | period_years=1; period_from=the final end of the criminal proceedings
+20.1.2 | d | the decision on temporary confiscation | ceases to have effect | it is finally set aside before the time limit of point 1 expires | | | čl. 20 st. 1 tač. 1
+20.1.3 | d | the decision on temporary confiscation | ceases to have effect | it is replaced by a security measure
+20.2 | d | temporary confiscation | lasts at most until the court decides on the request for permanent confiscation
+20.3 | o | C | lift the temporary confiscation of its own motion by a procedural decision and return the property to the owner | the public prosecutor does not file a request for permanent confiscation within the time limit of Article 36 paragraph 1
+20.4 | o | C | deliver the decision to the owner, the owner's counsel or proxy, the public prosecutor, the Unit, the Agency or another body competent to execute it
+20.5 | o | C | review whether temporary confiscation is still justified | until the request for permanent confiscation is filed | interval_months=6; period_from=the last decision | До подношења захтјева...посљедњег рјешења
+20.5 | p | C | lift temporary confiscation or replace it by a security measure on that review | until the request for permanent confiscation is filed | | и може привремено
+20.6 | d | an appeal against the decision of paragraph 3 (lifting temporary confiscation) | does not suspend the execution of the decision
+21.1 | p | C | review the decision on temporary confiscation and replace it by a security measure of Article 22 | managing the property is difficult or causes disproportionately high costs; on a reasoned proposal of the public prosecutor; on the initiative of the Agency
+21.2 | p | C | schedule a hearing to review the decision on temporary confiscation | before deciding under paragraph 1
+21.3 | o | C | summon to the hearing the persons of Article 16 and a representative of the Agency | | | На рочиште...представник Агенције
+21.3 | p | C | hold the hearing without persons who did not come | they were duly summoned | | а недолазак
+21.4 | o | C | order the security measure replacing temporary confiscation | the public prosecutor's proposal is justified; the measure can secure permanent confiscation
+21.5 | x | P | appeal against the decision refusing the proposal to review the decision on temporary confiscation
+21.6 | x | P | file a new proposal for review | it rests on the same facts
+22..1 | p | P | propose the temporary security measure of prohibiting the alienation and encumbrance of immovables or registered real rights, with a note of the prohibition in the public register | SEC | SECV
+22..2 | p | P | propose the temporary security measure of prohibiting the owner, or another person to whom the property was transferred, to alienate, hide, encumber or dispose of movables | SEC | SECV
+22..3 | p | P | propose the temporary security measure of prohibiting a debtor of the owner or transferee to perform the obligation voluntarily, and prohibiting the owner or transferee to receive performance or dispose of the claims | SEC | SECV
+22..4 | p | P | propose the temporary security measure of an order to a bank, another financial organisation or another legal person concerning payments from the account of the owner or transferee, in the value for which the measure is ordered (printed as an order 'da … izvrši isplatu', to make the payment, where a prohibition would be expected) | SEC | SECV
+22..5 | p | P | propose the temporary security measure of prohibiting the alienation and encumbrance of securities, fund units or business shares, with a note in the Central Registry of Securities or the register of business entities, and prohibiting the use or disposal of the rights they carry | SEC | SECV
+22..6 | p | P | propose the temporary security measure of prohibiting a debtor of the owner or transferee to hand over things, transfer a right or make another monetary transaction to them | SEC | SECV
+23.1 | c | C | decide by procedural decision on the public prosecutor's proposal for a temporary security measure: the court with jurisdiction to try the offence from which the property derives
+23.2.1 | c | JPP | decide on the proposal for a temporary security measure | depending on the stage of the proceedings
+23.2.2 | c | JPH | decide on the proposal for a temporary security measure | depending on the stage of the proceedings
+23.2.3 | c | JT | decide on the proposal for a temporary security measure: the judge or president of the panel of the first-instance court before which the main trial is held, or of the panel that gave the first-instance judgment | depending on the stage of the proceedings
+24.1 | p | ENT | appeal to the panel outside the main trial against the decision on a security measure (the text names no person) | | deadline_days=3; deadline_from=receipt of the decision | Против рјешења...дана пријема
+24.1 | d | the appeal against the decision on a security measure | does not suspend the execution of the decision | | | која не одгађа
+24.2 | o | C | deliver the decision on a security measure to the owner, the owner's counsel or proxy, the public prosecutor, the Unit, the Agency or another body competent to execute it, at once and at the latest on the first working day after it is made (the text names no actor) | | deadline_working_days=1; deadline_from=the making of the decision
+24.3 | c | C; UN; other bodies laid down by law | execute the decision on a security measure
+25.1 | o | C | order in its decision the entry of the security measure in the public registers, or in the registers kept by courts, other bodies or legal persons | the measure needs to be entered
+25.2 | o | C | order in its decision the deletion of the security measure from those registers | the measure needs to be deleted
+26 | d | a transaction by which the owner disposes of the things or right under a security measure | has no legal effect | it was made after the measure was entered in the public register or register
+27.1 | p | C | lift a temporary security measure or replace it by another before the time for which it was ordered, or the time limit of Article 36 paragraph 1, expires | on the owner's proposal; the court finds that the measure is not needed or that another temporary measure can secure the claim; the owner or a third person gives security (jemstvo)
+27.2 | o | OW; TP | give the security (jemstvo) in cash, exceptionally in things or rights that in the court's assessment can be turned into money within a short time
+27.3 | p | P | propose that the security measure be extended | it was ordered for a time shorter than the time limit of Article 36 paragraph 1
+27.4 | d | LAW | Article 20 applies to the procedure for ending, lifting, extending, replacing or adding a security measure
+28.1 | d | a temporary security measure | lasts at most 60 days after the court notifies the owner that the decision on permanent confiscation under Article 43 paragraph 1 has become final | | duration_days_max=60; period_from=delivery to the owner of the notice that the decision is final
+28.2 | d | the period of paragraph 1 | runs from the day on which the proposer of the security measure receives the second-instance decision confirming permanent confiscation | the decision of Article 43 paragraph 1 was challenged by an appeal
+29.1 | o | RS | answer for damage caused by a temporary security measure
+29.2 | p | OW | bring a civil action for damages before the competent court | | deadline_years=1; deadline_from=finality of the decision refusing the request for permanent confiscation
+30.1.1 | d | LAW | applies also when criminal proceedings against the perpetrator cannot be conducted for legal or factual reasons | the person against whom proceedings were started is unable to take part because of a mental illness that has arisen
+30.1.2 | d | LAW | applies also when criminal proceedings against the perpetrator cannot be conducted for legal or factual reasons | the person against whom proceedings were started is out of reach of the prosecuting bodies and the court
+30.1.3 | d | LAW | applies also when criminal proceedings against the perpetrator cannot be conducted for legal or factual reasons | the person against whom proceedings were started has died
+30.2 | d | the procedure where criminal proceedings are not possible | is started and conducted on the request of the public prosecutor
+30.3 | o | P | start by a request a separate procedure and collect in it the evidence and facts needed to establish whether the person committed an unlawful act defined by law as a criminal offence, whether the person acquired property by it, and in what amount | in the cases of paragraph 1
+30.4 | o | person against whom criminal proceedings cannot be conducted (čl. 30 st. 1) | have counsel | the request of paragraph 3 was filed
+30.5 | d | the person to whom the property was transferred (legal successor or third person) | has the position of a party and all rights this Law gives the suspect or the accused | the property derived from the unlawful act was transferred to that person; in the procedure of paragraph 1
+31.1 | o | P | propose in the request that the court establish that the person committed an unlawful act and acquired property by it, and that the property be confiscated from that person or from the person to whom it was transferred | in the cases of Article 30 paragraph 1
+31.2 | o | P | try to examine the person before filing the request, in the presence of an expert witness and counsel | the person is unable to take part in criminal proceedings because of a mental illness that has arisen
+31.3 | o | P | file the request of paragraph 1 | the person of Article 30 paragraph 1 point 1 cannot be examined
+31.4 | o | P | file the request with the judge for the preliminary hearing of the competent court | | | Захтјев из става 1...надлежног суда
+31.4 | o | JPH | examine beforehand whether there are grounds to reject or refuse the request or to approve its withdrawal, applying Articles 243, 247 and 248 of the Law on Criminal Procedure accordingly | | | који ће претходно...Закона о кривичном поступку
+31.4 | o | JPH | reject or refuse the request, or approve its withdrawal, by a procedural decision | the grounds exist | | и ако постоје
+31.5 | o | C | deliver the decision to the public prosecutor, the person of Article 30 paragraph 1 point 1 and counsel
+31.6 | o | JPH | pass the case to the judge or panel to whom it is assigned, for a hearing to be scheduled | none of the decisions of paragraph 4 is made
+32.1 | o | C | decide on the public prosecutor's request of Article 31 paragraph 1 | a hearing was held
+32.2 | o | C | inform of the hearing the legal representative of the person of Article 30 paragraph 1 point 1 (if there is none, the spouse, unmarried partner or closest relative), counsel, the person to whom the property was transferred and whoever claims a right in the property that prevents the application of these provisions
+32.3 | o | JT | try to examine the person present, in the presence of an expert witness, before the hearing, in order to assess the ability to take part in the procedure
+32.4 | o | C | inform the public prosecutor, the person of Article 30 paragraph 1 point 1, counsel and the legal representative or closest relative of the time and place of the examination | | | Суд обавјештава...најближег сродника
+32.4 | p | C | carry out the examination without the legal representative or closest relative | that person was duly summoned | | с тим да
+32.5 | o | C | hold the hearing in the absence of the person of Article 30 paragraph 1 point 1 | the court finds, after examining the expert witness, that the person is unable to take part
+32.6 | o | C | examine, on the person's ability to take part, the expert witness who examined that person
+32.7 | d | the person of Article 30 paragraph 1 | is taken to have disputed the request of Article 31 paragraph 1 | the person was not examined | | Ако лице...овог закона, а
+32.7 | o | C | read the records of the person's earlier examination after the evidence procedure ends | the person was examined earlier; such records exist | | ако је лице раније
+33.1 | o | C | establish by a procedural decision that the person committed an unlawful act and acquired property by it | the public prosecutor filed the request of Article 31 paragraph 1; after the hearing the court finds that the person of Article 30 paragraph 1 point 1 committed the act and acquired property by it
+33.2.1 | o | C | state in the decision which things or rights are property derived from the unlawful act
+33.2.2 | o | C | state in the decision the monetary equivalent of the things or rights | depending on the circumstances
+33.2.3 | o | C | establish in the decision that the things or rights have become the property of Republika Srpska
+33.2.4 | o | C | order in the decision the person, or the person to whom the property was transferred, to hand over the things or transfer the rights to Republika Srpska, or to pay their monetary equivalent, within 15 days | the things or rights have not already passed to Republika Srpska | deadline_days=15; deadline_from=finality of the decision
+33.2.5 | o | C | order in the decision the entry of the right in favour of Republika Srpska in the public registers or registers
+33.3 | o | C | refuse the request of Article 31 paragraph 1 by a procedural decision | the court does not establish that the person committed an unlawful act and acquired property, or the property is wholly covered by a claim under property law that was awarded
+34.1 | o | C | deliver the decisions of Article 33 paragraphs 1 and 3 to the public prosecutor, the person of Article 30 paragraph 1 point 1 and counsel, the legal representative (if there is none, the spouse, unmarried partner or closest relative) and the person to whom the property was transferred
+34.2 | p | all persons entitled to appeal against a judgment | appeal against the decision of Article 33 paragraph 1 | under the Law on Criminal Procedure | deadline_days=15; deadline_from=receipt of the decision
+35 | d | LAW | Articles 30 to 35 apply accordingly where the person against whom criminal proceedings were started is not available or has died (the range includes Article 35 itself)
+36.1 | o | P | file the request for permanent confiscation of property derived from crime | after the indictment is confirmed | deadline_years=1; deadline_from=the final end of the criminal proceedings
+36.2.1 | o | P | state in the request for permanent confiscation the data on the owner
+36.2.2 | o | P | state in the request for permanent confiscation the description and statutory name of the offence
+36.2.3 | o | P | identify in the request for permanent confiscation the property to be confiscated
+36.2.4 | o | P | give in the request for permanent confiscation the evidence on the property the owner has and on the lawful income
+36.2.5 | o | P | state in the request for permanent confiscation the circumstances showing a manifest disproportion between property and income
+36.2.6 | o | P | state in the request for permanent confiscation the reasons that justify the need for it
+36.3 | o | P | give in the request evidence that the legal successor inherited property derived from crime | the request is against a legal successor | | Захтјев против правног...кривичног дјела
+36.3 | o | P | give in the request evidence that the property derived from crime was transferred without consideration, or for consideration that does not match its real value, in order to prevent confiscation | the request is against a third person | | а захтјев против
+36.4 | c | C | decide on the request for permanent confiscation
+36.5 | d | the procedure for permanent confiscation | is urgent
+37.1 | o | C | call on the owner to state at the main trial whether the owner will dispute the request | the request for permanent confiscation was filed during the first-instance proceedings
+37.2 | d | the owner | is taken not to dispute the request | the owner does not come to the main trial or makes no statement on the request
+37.3 | o | C | decide on the request in the judgment | the owner states that he or she does not dispute the request | | Ако се власник...у пресуди
+37.3 | p | ENT | challenge the decision on the request by the appeal against the judgment (the text names no person) | the owner stated that he or she does not dispute the request | | а та се
+37.4 | o | C | decide on the request at the main hearing (glavno ročište) in the procedure of this Law | the owner states that he or she disputes the request
+37.5 | o | C | decide on the request at the main hearing in the procedure of this Law | the request was filed after the criminal proceedings ended finally
+37.6 | o | C | deliver to the Tax Administration of RS the judgment rejecting the charge or acquitting the accused, or the decision refusing the request for permanent confiscation, for action under the regulations in force
+38.1 | o | C | schedule a preparatory hearing for evidence to be proposed | before the main hearing | deadline_days=30; deadline_from=the filing of the public prosecutor's request
+38.2 | o | C | summon the public prosecutor, the owner and the owner's proxy to the preparatory hearing, with a warning that it will be held even if they do not come
+38.3 | o | C | deliver the summons to the owner at the address known to the court or, for a legal person, at its seat (the text names no actor)
+38.4 | d | delivery of the summons to the owner | is taken to have been duly made | the summons was delivered directly to the owner or the proxy
+39.1 | o | C | appoint for the owner an ex officio proxy in the procedure for permanent confiscation | the summons cannot be delivered as Article 38 lays down
+39.2 | o | C | deliver the summons to the owner eight days before the preparatory hearing (the text names no actor) | | deadline_days_before=8
+39.3 | p | P; OW; PX | state facts and propose evidence supporting or disputing the public prosecutor's request at the preparatory hearing
+40.1 | o | C | hold the main hearing | | deadline_months=3; deadline_from=the day of the preparatory hearing
+40.2 | p | C | adjourn the main hearing for at most three more months | circumstances show that some evidence cannot be obtained within the time limit of paragraph 1, or evidence is to be obtained from abroad | extension_months_max=3
+40.3 | o | C | hold the main hearing even though a piece of evidence was not obtained | six months have passed since the preparatory hearing | period_months=6; period_from=the day of the preparatory hearing
+41.1 | o | C | summon to the main hearing the public prosecutor, the owner, the owner's proxy and other persons whose presence is needed
+41.2 | o | C | deliver the summons to the known address, or the seat of a legal person, with a warning that the hearing will be held even if they do not come (the text names no actor)
+41.3 | o | C | deliver the summons to the owner 15 days before the main hearing (the text names no actor) | | deadline_days_before=15
+41.4 | o | C | appoint an ex officio proxy for the owner | the owner has no proxy; the owner does not come to a hearing of which he or she was duly informed
+41.5 | o | C | adjourn the main hearing and inform the competent chief public prosecutor (the text names no actor) | the public prosecutor does not come
+42.1 | d | the main hearing | begins with the content of the public prosecutor's request
+42.2 | o | C | complete the hearing, once begun, without interruption and adjournment | if possible (po mogućnosti)
+42.3 | o | P | present evidence on the property the owner has, on the lawful income and on the circumstances showing a manifest disproportion between them | the request concerns the owner's property
+42.4 | p | OW; PX | respond to the public prosecutor's allegations
+42.5 | o | P | present evidence that the legal successor inherited property derived from crime, or that the property was transferred to a third person without consideration, or for consideration that manifestly does not match its real value, in order to prevent confiscation | the request concerns the property of a legal successor or a third person
+42.6 | p | SUC; TP; PX | respond to the public prosecutor's allegations
+43.1 | o | C | grant or refuse the request for permanent confiscation by a procedural decision | the main hearing has ended
+43.2.1 | o | C | state in the decision on permanent confiscation the data on the owner
+43.2.2 | o | C | state in the decision on permanent confiscation the description and statutory name of the offence from the judgment
+43.2.3 | o | C | state in the decision on permanent confiscation the data on the property confiscated, or the value taken from the owner if he or she disposed of the property derived from crime in order to prevent confiscation
+43.2.4 | o | C | include in the decision on permanent confiscation the order to enter the ownership of Republika Srpska in the public registers or registers
+43.2.5 | o | C | include in the decision on permanent confiscation the decision on the costs of managing the temporarily confiscated property, on the injured party's claim under property law and on the costs of representation
+43.3 | p | C | leave the owner part of the property | the maintenance of the owner or of persons the owner must maintain by law would be endangered
+44.1 | o | C | deliver the decision on the request for permanent confiscation to the public prosecutor, the owner, the owner's proxy, the Unit and the Agency
+44.2 | o | AG | take measures to manage the confiscated property | the decision is final
+44.3 | c | officers of the Unit (policijski službenici Jedinice) or another body laid down by law | carry out the final decision, in order to hand the permanently confiscated property over to the Agency
+45.1 | o | C | set aside from the confiscated property, in the decision on permanent confiscation, the amount awarded to the injured party | a final judgment decided on the injured party's claim under property law | | Ако је правоснажном...одузете имовине
+45.1 | p | C | set aside part of the property to satisfy the claim under property law | no such decision was made | | а ако таква
+45.2 | p | C | decide in the decision on permanent confiscation on the injured party's claim under property law | a final judgment established that the claim exists
+45.3 | o | C | set aside from the confiscated property the costs of managing the temporarily confiscated property and of the ex officio proxy | the decision settled those costs; they cannot be collected from the owner
+46.1 | p | persons entitled to appeal (ovlaštena lica) | appeal against the decision on the request for permanent confiscation | | deadline_days=8; deadline_from=delivery of the decision | Против рјешења...достављања рјешења
+46.1 | c | C2 | decide on the appeal against the decision on the request for permanent confiscation | | | о којој одлучује
+46.2 | d | the appeal against the decision on the request for permanent confiscation | suspends the execution of the decision
+47.1 | p | C2 | reject the appeal as late or inadmissible, refuse it as unfounded, or allow it and alter the decision, or quash it and send the case back for a new decision
+47.2 | d | the decision on the request for permanent confiscation | becomes final when it can no longer be challenged by an appeal or when no appeal is allowed
+48.1 | d | property derived from crime, or its value | is retained in the division in bankruptcy from the day bankruptcy proceedings are opened until the decision on permanent confiscation is final or the decision on temporary confiscation or the security measure is lifted | bankruptcy proceedings are opened over the property of a legal person or an individual debtor; a final decision on temporary confiscation (Article 18) or on a security measure (Article 22) was made against that person
+48.2 | d | property derived from crime, or its value | counts from the day bankruptcy proceedings are opened as an amount due, with a right of separation (izlučno pravo) in favour of Republika Srpska | bankruptcy proceedings are opened over the property of a legal person or an individual debtor; a final decision on permanent confiscation (Article 43) was made against that person
+48.3 | o | body keeping the register of business entities | inform the Agency of the start of bankruptcy or liquidation proceedings and give it the data on the bankruptcy or liquidation administrator | a note of temporary confiscation or of a security measure is entered in the register
+49.1 | o | AG | manage the confiscated property under this Law and its bylaws | it has taken the property over
+49.2 | o | AG | manage the confiscated property with the care of a good householder or a good expert | until temporary confiscation is lifted or the procedure for permanent confiscation ends finally
+49.3 | o | AG | manage the confiscated property until the procedure of disposing of it under this Law ends | the decision on permanent confiscation is final
+49.4 | c | M | regulate by rulebook how the tasks of managing confiscated property are performed | on the proposal of the Agency
+50.1.1 | o | AUTH | enter in the record of the confiscated property the data on the owner: name, address of residence or stay or the seat of a legal person, the legal person's unique identification number, the name of its authorised representative (the text names no actor)
+50.1.2 | o | AUTH | enter in the record the data on the property and the condition in which it was taken over (the text names no actor)
+50.1.3 | o | AUTH | enter in the record the data of Article 43 paragraph 2 on the value of the property confiscated (the text names no actor)
+50.1.4 | o | AUTH | enter in the record whether the property is confiscated temporarily or permanently (the text names no actor)
+50.1.5 | o | AUTH | enter in the record whether the temporarily confiscated property is entrusted to a natural or legal person under Article 51 paragraph 3, and other data (the text names no actor)
+50.2 | c | M | prescribe the content and manner of making the record and of keeping the records of the Agency's tasks under Article 8 paragraph 3 | on the proposal of the Agency
+50.3 | o | AG | keep the records in accordance with the regulation on the protection of personal data
+51.1 | o | AG | bear the costs of keeping, maintaining and managing temporarily confiscated property | from the day it takes the property over
+51.2 | c | M | regulate by rulebook the kinds of these costs and how they are determined | on the proposal of the Agency
+51.3.1 | p | AG | entrust temporarily confiscated property, by a management contract, to a natural or legal person for keeping and maintenance | the person meets the requirements for managing that kind of property; the maintenance of the property is specific (aircraft, vessels, animals and the like)
+51.3.2 | p | AG | entrust temporarily confiscated property, by a management contract, to a natural or legal person for keeping and maintenance | the person meets the requirements for managing that kind of property; in order to preserve its value
+51.3.3 | p | AG | entrust temporarily confiscated property, by a management contract, to a natural or legal person for keeping and maintenance | the person meets the requirements for managing that kind of property; for security reasons
+51.3.4 | p | AG | entrust temporarily confiscated property, by a management contract, to a natural or legal person for keeping and maintenance | the person meets the requirements for managing that kind of property; in other justified cases
+51.4 | c | AG | supervise the performance of the contract of paragraph 3
+52.1 | p | AG | lease out temporarily confiscated immovable property (the text names no actor) | in accordance with its purpose
+52.2 | o | AG | conclude the lease on market terms with the existing lessee or the owner (the text names no actor) | the lessee or the owner applies
+52.3 | p | AG | advertise publicly the offer to lease the immovable | there is no lessee under paragraph 2 | | У случају да нема...јавно огласити
+52.3 | o | AG | conclude the lease with the best bidder | the offer was advertised publicly | | а уговор о закупу
+52.4 | o | AG | deliver the termination of the lease with a request that the lessee move out and hand over the immovable in the condition in which it was leased | the Agency terminates the lease
+52.5 | c | AG | evict the lessee directly, if necessary with the assistance of police officers of the Ministry of the Interior | the lessee does not comply with the request of paragraph 4; the notice period has expired | deadline_hours=72; deadline_from=expiry of the notice period
+52.6 | o | AG | pay the rent into the special-purpose account of the Treasury system (the text names no actor) | | | Новчана средства...система пословања
+52.6 | p | AG | use the rent for the necessary costs of maintaining the owner's temporarily confiscated movable and immovable property (the text names no actor) | | | и могу се
+52.7 | o | AG | return to the owner the rent less the amount spent on the necessary maintenance costs of paragraph 6 (the text names no actor) | the temporarily confiscated property is returned
+53.1 | p | AG | give temporarily confiscated immovable property for use free of charge to ministries and other bodies, legal persons founded by RS or a local self-government unit, institutions, public enterprises and others performing a public service, by a management contract | it could not be leased under Article 52; on their reasoned request; for socially useful tasks
+53.2 | o | user of the immovable (korisnik) | care for the property with the care of a good householder and bear the costs of keeping and maintaining it
+53.3 | c | AG | supervise the use of the property
+54.1 | o | AG | hand temporarily confiscated objects of historical, artistic and scientific value for keeping to the institutions competent for them | until the time limit for ending the procedure on the request for permanent confiscation expires
+54.2 | o | AG | hand temporarily confiscated foreign currency and foreign cash, objects of precious metals, precious and semi-precious stones and pearls for keeping to the Treasury of RS | until the time limit for ending the procedure on the request for permanent confiscation expires
+54.3 | o | AG | keep temporarily confiscated money in domestic currency on the special-purpose account of the Treasury system (the text names no actor) | until the time limit for ending the procedure on the request for permanent confiscation expires
+54.4 | c | MUP | deal with temporarily confiscated weapons and ammunition | in accordance with the Law on Weapons and Ammunition
+55.1 | o | AG | manage temporarily confiscated securities and shares in companies under the regulations on the securities market and on companies (the text names no actor)
+55.2 | d | AG | has, in managing the property of paragraph 1, all rights that the law on companies attaches to the shares and securities
+55.3 | p | AG | choose the director or management board of the company, or entrust the management of the property of paragraph 1 to another legal person licensed for business with securities | in justified cases
+55.4 | o | AG | place the dividend or profit paid on the securities and shares on the special-purpose account of the Treasury system (the text names no actor) | | | Дивиденда...система пословања
+55.4 | p | AG | use it for the necessary costs of maintaining the owner's temporarily confiscated movable and immovable property (the text names no actor) | | | те се могу
+55.5 | o | AG | return to the owner the funds less the amount spent on the necessary costs of maintaining the owner's property under paragraph 4 (the text names no actor) | the property of paragraph 1 is returned
+56.1 | p | AG | cover the necessary costs of keeping and maintaining the owner's immovable property from the owner's money or from the proceeds of selling the movable property | movable and immovable property of the owner is temporarily confiscated
+56.2 | o | AG | place the money of paragraph 1 on the special-purpose account of the Treasury system (the text names no actor)
+56.3 | o | AG | return to the owner the money less the amount spent on the necessary costs of keeping and maintaining the property under paragraph 1 (the text names no actor) | the temporarily confiscated property is returned
+57.1 | o | C | decide on the Agency's request for consent to the sale | | deadline_days=3; deadline_from=the Agency's request for consent | која се доноси...давање сагласности
+57.1.1 | p | AG | decide to sell temporarily confiscated movable property and securities, or to entrust the sale to a natural or legal person | with the consent of the court; the estimated costs of keeping, maintaining or managing the property greatly exceed its value
+57.1.2 | p | AG | decide to sell temporarily confiscated movable property and securities, or to entrust the sale to a natural or legal person | with the consent of the court; the property is in danger of decay or of a considerable loss of value
+57.1.3 | p | AG | decide to sell temporarily confiscated movable property and securities, or to entrust the sale to a natural or legal person | with the consent of the court; keeping the property is dangerous
+57.2 | p | AG | carry out the sale without delay and without the prior consent of the court | the property is perishable goods or animals
+58.1 | o | AG | sell the temporarily confiscated movable property of Article 56 paragraph 1 and Article 57 paragraph 1 by public sale, advertised in at least one daily newspaper available in RS or BiH and on the internet (the text names no actor) | | count_min=1
+58.2 | d | public sale (javna prodaja) | is made by public auction or by public collection of offers
+58.3 | p | AG | sell perishable goods and animals by direct agreement (the text names no actor)
+58.4 | o | AG | sell the property at a price equal to or higher than the value the Agency estimated under Article 60 (the text names no actor)
+58.5 | p | AG | sell the property by direct agreement (the text names no actor) | it was not sold after two public sales | count=2
+58.6 | o | AG | sell securities under the regulations on trade in securities (the text names no actor)
+59.1 | p | GOV; AG | give the unsold movable property of Article 57 for humanitarian purposes or destroy it (paragraphs 2 and 3 say who decides) | the property was not sold
+59.2 | c | GOV | decide to give away the property of Article 57 | on the proposal of the Agency
+59.3 | c | AG | decide to destroy the property of Article 57 | for health, veterinary, phytosanitary, security or other reasons laid down by law
+59.4 | o | AG | supervise the destruction of the property, under the special regulations on destroying particular kinds of property
+59.5 | d | the costs of destroying temporarily confiscated movable property | are paid from the special-purpose account of the Treasury system, and the difference, if the money there is not enough, from the budget of RS, from the planned items of the Agency
+60.1 | c | AG | estimate the value of the confiscated property itself or entrust this by contract to another qualified natural or legal person
+60.2 | p | AG | entrust the estimate to another qualified natural or legal person by a contract for estimating confiscated property | the Agency cannot make the estimate itself
+61 | o | AG | keep the proceeds of selling the property on the special-purpose account of the Treasury system (the text names no actor) | until temporary confiscation is lifted or the time limit for ending the procedure on the request for permanent confiscation expires
+62.1 | o | AG | return to the owner without delay the property and the money obtained under Articles 52, 55, 56 and 57 (paragraph 2 names the Agency) | it was established under this Law that the temporarily confiscated property does not stem from a criminal offence
+62.2 | o | AG | return the property and the money of its own motion
+62.3 | d | LAW | Article 63 applies to property dealt with under Article 59 paragraphs 1 and 3
+63.1 | o | RS | answer for damage that resulted from temporary confiscation | it is proved that the property does not derive from a criminal offence
+63.2 | p | OW | file with the Agency a claim for damage caused by temporary confiscation | the confiscated property and money were returned to the owner under this Law | deadline_days=30; deadline_from=the return of the funds
+63.3 | p | OW | sue for damages before the competent court under the Law on Civil Procedure | the claim is not accepted, or the Agency makes no decision within 90 days of the claim | period_days=90; period_from=the filing of the claim
+63.4 | p | OW | sue for the rest of the claim | the claim was accepted only in part
+64.1 | o | C | establish by a procedural decision that the property becomes the property of Republika Srpska | the owner, or the person to whom a court decision ordered the return of temporarily confiscated property, does not take it over within one year of due delivery of the final decision ordering the return | period_years=1; period_from=due delivery of the final court decision ordering the return
+64.2 | c | court that decided on the return of the temporarily confiscated property | make the decision of paragraph 1
+64.3 | d | LAW | the property of paragraph 1 is disposed of under Articles 65 and 66
+65.1 | d | property permanently confiscated by final court decisions | becomes the property of Republika Srpska | | | Имовина која...Републике Српске
+65.1 | c | GOV | dispose of permanently confiscated property | in accordance with this Law | | са којом располаже
+65.2 | o | AG | give permanently confiscated objects of historical, artistic and scientific value free of charge to the institutions competent for keeping them | on the basis of a decision of the Government
+65.3 | c | GOV | decide what is done with permanently confiscated objects of precious metals, precious and semi-precious stones and pearls
+65.4 | o | AUTH | pay confiscated money into the accounts of public revenue of the budget of RS (the text names no actor)
+65.5 | o | AUTH | enter immovable property confiscated by a final court decision in the public register as the property of Republika Srpska and deal with it as the Government decides (the text names no actor)
+65.6 | o | AUTH | enter the securities in the Central Registry of Securities as the property of Republika Srpska and deal with them as the Government decides (the text names no actor)
+65.7 | o | AUTH | enter the shares in companies in the register as the property of Republika Srpska and deal with them as the Government decides (the text names no actor)
+66.1 | c | GOV | decide that permanently confiscated movable property is sold or otherwise disposed of
+66.2 | p | GOV | dispose of the property of paragraph 1 in the public interest or for social purposes
+66.3 | c | AG | sell the property of paragraph 1 | | | Продају имовине...врши Агенција
+66.3 | d | the proceeds of the sale | are budget revenue of RS and are paid into the account of public revenue of the budget of RS | | | а средства добијена
+66.4 | o | AUTH | destroy permanently confiscated movable property that has no use value or cannot be put on the market (the text names no actor)
+66.5 | o | AG | supervise the destruction of the property, under the special regulations on destroying particular kinds of property
+66.6 | d | the costs of destroying permanently confiscated movable property under paragraph 4 | are paid from the special-purpose account of the Treasury system, and the difference, if the money there is not enough, from the budget of RS, from the planned items of the Agency
+67.1 | o | AUTH | pay the proceeds of selling permanently confiscated property into the account of public revenue of the budget of RS and distribute them as the Government decides (the text names no actor) | after deducting the costs of managing the confiscated property
+67.2 | o | AUTH | keep on the special-purpose account the money deducted for the costs of managing confiscated property, the rent of temporarily confiscated property and the dividends and profit, and use it for the necessary costs of managing confiscated property and for compensating damage for temporarily confiscated property dealt with under Article 59 paragraphs 1 and 3 (the text names no actor)
+67.3 | d | the difference, where the money on the account of paragraph 2 is not enough | is paid from the budget of RS, from the planned items of the Agency
+68.1 | d | international cooperation for confiscating property derived from crime | takes place on the basis of an international treaty
+68.2 | d | international cooperation | takes place on the basis of this Law | there is no international treaty, or the treaty leaves some questions open
+68.3 | d | LAW | the law on international legal assistance in criminal matters applies accordingly to questions of international cooperation that this Law does not regulate
+69.1.1 | d | international cooperation under this Law | covers assistance in finding property derived from crime
+69.1.2 | d | international cooperation under this Law | covers assistance related to security measures
+69.1.3 | d | international cooperation under this Law | covers assistance related to temporary or permanent confiscation of property derived from crime
+69.1.4 | d | international cooperation under this Law | covers assistance in managing confiscated property
+69.2 | d | competence of the domestic public prosecutor's office or court in international cooperation | is determined by applying accordingly the provisions of law on international legal assistance and the execution of international treaties in criminal matters
+70..1 | d | condition for giving assistance under Article 69 | is that the measure sought is not contrary to the basic principles of the domestic legal order
+70..2 | d | condition for giving assistance under Article 69 | is that executing the foreign body's request would not harm the sovereignty, public order or other interests of BiH and RS
+70..3 | d | condition for giving assistance under Article 69 | is that the standards of a fair trial were met in the foreign proceedings that decided on permanent confiscation
+70..4 | d | condition for giving assistance under Article 69 | is that reciprocity exists between BiH, or RS, and the foreign state
+71.1 | o | MJ | pass a foreign body's request for cooperation to the competent domestic body, through the Ministry of Justice of BiH
+71.2 | o | MJ | pass a request or decision of the domestic bodies to the foreign body in the same way
+71.3 | p | UN | pass a request for finding property, for a security measure or for temporary confiscation | in urgent cases; reciprocity exists
+72.1.1 | o | REQ | state in the request for cooperation the name of the requesting body
+72.1.2 | o | REQ | state in the request for cooperation the data on the person concerned: name, date and place of birth, citizenship, stay and residence, or the seat of a legal person
+72.1.3 | o | REQ | state in the request for cooperation the data on the property concerned and its connection with the person of point 2 | | | | čl. 72 st. 1 tač. 2
+72.1.4 | o | REQ | state in the request for cooperation the specific actions to be taken and the provisions of the requesting state's law that are the basis for coercive measures
+72.2 | o | REQ | state also the circumstances from which grounds for suspicion arise that the property derives from crime | the request is for finding property
+72.3 | o | REQ | attach also the decision starting the financial investigation or the public prosecutor's request to start the procedure for temporary confiscation from the person of paragraph 1 point 2 | the request is for a security measure or temporary confiscation
+72.4 | o | REQ | attach also the court's decision on permanent confiscation from the person of paragraph 1 point 2 | the request is for permanent confiscation
+73 | o | P; C | examine whether the conditions of Article 70 are met | the request of Article 72 was received
+74.1 | o | P | send the Unit a request to take the necessary actions to detect and find the property | a decision granting the request to find property derived from crime was made
+74.2 | o | UN | take measures under Articles 9 to 14 to find and secure evidence of the existence, place or movement, kind, legal status or value of the property derived from crime | on the request of paragraph 1
+75.1 | c | PO | decide on a foreign request for a security measure, temporary or permanent confiscation | the request contains all elements of Article 72
+75.2 | o | PO | inform the public prosecutor and the appointed counsel or proxy of the session of the panel (the text names no actor)
+75.3 | p | C | order a security measure on the property, valid until the court decides on the request | there is a danger that the person of Article 72 paragraph 1 point 2 will dispose of the property before the request is decided
+76.1 | p | C | grant or refuse the request of Article 72 by a procedural decision
+76.2 | o | C | include in the decision on temporary confiscation the data of Article 18, in the decision on a security measure those of Article 22 and in the decision on permanent confiscation those of Article 43
+76.3 | o | C | deliver the decision of paragraph 2 to the public prosecutor, the appointed counsel or proxy, the Unit and the Agency
+77.1 | p | ENT | appeal against the decision on the request of Article 72 (the text names no person) | | deadline_days=8; deadline_from=delivery of the decision
+77.2 | c | C2 | decide on the appeal
+77.3 | d | the appeal | does not suspend the execution of the decision on temporary confiscation and does not prevent the Agency from taking measures to manage the confiscated property
+78.1 | d | temporary confiscation on a foreign request | lasts until the criminal proceedings, or the procedure on the request for permanent confiscation, end in the requesting state
+78.2 | o | C | lift temporary confiscation of its own motion | the procedure of paragraph 1 has not ended within two years of the decision on temporary confiscation | period_years=2; period_from=the decision on temporary confiscation
+78.3 | o | C | inform the foreign body of the consequences of the expiry of the time limit, every six months before the time limit of paragraph 2 expires | | interval_months=6
+78.4 | p | C | decide that temporary confiscation lasts for at most two more years | exceptionally; the foreign body delivers the necessary evidence before the time limit expires | extension_months_max=24
+78.5 | o | requesting state (država koja podnosi molbu) | bear the costs of keeping and maintaining the temporarily confiscated property
+79.1 | d | the decision on permanent confiscation (international cooperation) | becomes final when the court refuses as unfounded the appeal against it, or allows the appeal against the decision refusing the request for permanent confiscation and orders permanent confiscation
+79.2 | d | LAW | permanently confiscated property is disposed of under this Law | an international treaty does not lay down otherwise
+80.1.1 | o | M | adopt a rulebook on the content and appearance of the identity card for Agency employees who manage confiscated property | | BYV | | čl. 7 st. 4
+80.1.2 | o | M | adopt a rulebook on how the tasks of managing confiscated property are performed (the law cites čl. 42 st. 5 as its basis; the basis is in čl. 49 st. 4) | | BYV | | čl. 42 st. 5
+80.1.3 | o | M | adopt a rulebook on the content and manner of making the record and of keeping the records of the Agency's tasks (the law cites čl. 43 st. 2; the basis is in čl. 50 st. 2) | | BYV | | čl. 43 st. 2
+80.1.4 | o | M | adopt a rulebook on the kinds of costs of keeping, maintaining and managing temporarily confiscated property and how they are determined (the law cites čl. 44 st. 2; the basis is in čl. 51 st. 2) | | BYV | | čl. 44 st. 2
+80.2 | o | AG | align its rulebook on internal organisation and job classification with this Law | the minister's opinion was obtained | deadline_days=90; deadline_from=the entry into force of this Law
+81 | d | bylaws adopted under the earlier law | apply until the bylaws of Article 80 are adopted | they are not contrary to this Law
+82 | d | confiscation procedures started before this Law entered into force | are completed under the law in force when they were started
+83 | d | Zakon o oduzimanju imovine stečene izvršenjem krivičnog djela (Službeni glasnik RS 12/10) | ceases to have effect when this Law enters into force
+84 | d | LAW | enters into force on the eighth day after publication in Službeni glasnik Republike Srpske | | period_days=8; period_from=publication

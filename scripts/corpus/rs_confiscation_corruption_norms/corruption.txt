@@ -1,0 +1,139 @@
+# Norms of the RS law on the suppression of corruption, organised and the gravest forms of economic crime (39/16, 91/17), written by hand after reading each article (MH-2888). Format and codes: rs_confiscation_corruption_norms.py.
+1 | d | LAW | governs the founding, organisation and competence of special organisational units of the public prosecutor's office, the court and other bodies in RS, the powers of authorised officials, and the conditions for effectively detecting, prosecuting and trying perpetrators of the offences it names
+2 | d | LAW | is adopted in order to suppress effectively corruption offences, organised crime, the gravest forms of economic crime and other offences it names
+3.1 | d | SDP | is founded in the Republic Public Prosecutor's Office of RS and is independent in its work
+3.2 | d | LAW | the Law on Prosecutor's Offices of RS applies to the Special Department of the prosecutor's office | this Law does not provide otherwise
+4.1 | d | SDP | consists of the deputy Chief Republic Public Prosecutor who is the special prosecutor (specijalni tužilac) and the republic public prosecutors assigned to it | | | Посебно одјељење...одјељење тужилаштва
+4.1 | o | SP; RP | answer to the Chief Republic Public Prosecutor for their work | | | који за свој рад
+4.2 | c | SP | head the Special Department of the prosecutor's office
+4.3 | d | SP | is appointed under the rules and procedure for a deputy Chief Republic Public Prosecutor
+4.4 | d | SP | continues in the office of republic public prosecutor | the term of office has expired, or he or she has resigned from the post of special prosecutor
+4.5 | o | CRP | assign a number of appointed republic public prosecutors to the Special Department of the prosecutor's office | on the proposal of the special prosecutor
+4.6 | p | CRP | assign republic public prosecutors to the Special Department, and from it to the General Department | on the proposal of the special prosecutor; in accordance with the needs of the Republic Public Prosecutor's Office
+5.1 | d | Collegium of the Special Department (Kolegijum Posebnog odjeljenja tužilaštva) | consists of the special prosecutor and the republic public prosecutors assigned to the Special Department
+5.2 | d | the work of the Collegium | is regulated in detail by the rulebook on the internal organisation and work of the prosecutor's offices of RS
+6 | c | SDP | conduct investigative actions and prosecute the perpetrators of the offences of Article 13 on the whole territory of RS
+7.1 | d | Unit for Investigations and Security (Jedinica za istrage i bezbjednost) | is founded within the Special Department of the prosecutor's office and consists of its head and the prosecution investigators
+7.2 | d | the work of the Unit | is regulated by the rulebook on the internal organisation and work of the Prosecutor's Office of RS
+8.1 | d | prosecution investigators (tužilački istražioci) | are authorised officials who perform the tasks of the Unit | in accordance with the powers laid down by the Law on Criminal Procedure of RS
+8.2 | p | INV | use also the powers laid down for police officers of RS | they act on the order of a prosecutor
+8.3 | c | CRP | lay down by a special rulebook the conditions for using the powers, means of coercion, equipment and insignia of prosecution investigators | on the proposal of the special prosecutor
+9.1 | d | prosecution investigators | are taken over by agreement from the authorised officials of the Ministry of the Interior of RS or from persons employed in the law-enforcement security agencies in BiH | | | Тужилачки истражиоци...Босни и Херцеговини
+9.1 | o | body selecting prosecution investigators (the text names no actor) | give priority to candidates with proven specialised experience in fighting corruption offences and organised crime | | | а предност
+9.2 | d | the conditions for appointment and the number of prosecution investigators | are laid down by the rulebook on the internal organisation and work of the prosecutor's offices of RS
+10.1 | c | SP | appoint the head of the Unit from among the prosecution investigators | | | Специјални тужилац...начелника Јединице
+10.1 | o | HU | answer to the special prosecutor for his or her work | | | који му одговара
+10.2 | c | SP | appoint and dismiss prosecution investigators | on the proposal of the head of the Unit | | Специјални тужилац...тужилачке истражиоце
+10.2 | o | INV | answer for their work to the head of the Unit or to the special prosecutor | | | који за свој рад
+10.3 | d | a dismissed prosecution investigator | continues in the post held before the appointment as prosecution investigator
+11 | p | AUTH | appoint a number of professional associates and administrative staff to the Special Department of the prosecutor's office (the text names no actor) | | | У Посебно...административног особља
+11 | d | the internal organisation and job classification | is regulated in detail by the rulebook on the internal organisation and work of the prosecutor's offices of RS | | | а ближи услови
+12.1 | d | SDC | is founded in the District Court in Banja Luka
+12.2 | c | PSD | head the Special Department of the court | | | Радом Посебног...Посебног одјељења суда)
+12.2 | o | PSD | answer to the president of the District Court for his or her work | | | који је за свој рад
+12.3 | c | PDC | assign the president and judges of the Special Department of the court from the judges of that court | they have relevant experience in criminal law
+12.4 | c | PDC | adopt a rulebook regulating in detail the organisation and functioning of the Special Department of the court | on the proposal of the president of the Special Department
+13.1.1 | c | SDC | TRY aggravated murder (čl. 125 st. 1 tač. 8, and st. 2 in connection with st. 1)
+13.1.2 | c | SDC | TRY kidnapping (čl. 142)
+13.1.3 | c | SDC | TRY trafficking in persons (čl. 145)
+13.1.4 | c | SDC | TRY trafficking in children (čl. 146)
+13.1.5 | c | SDC | TRY association to commit trafficking in persons and children (čl. 147)
+13.1.6 | c | SDC | TRY taking a bribe in business (čl. 256)
+13.1.7 | c | SDC | TRY giving a bribe in business (čl. 257)
+13.1.8 | c | SDC | TRY evasion of taxes and contributions (čl. 264 st. 3) | the obligation evaded exceeds 200,000 KM | threshold_km=200000
+13.1.9 | c | SDC | TRY attack on the constitutional order (čl. 278)
+13.1.10 | c | SDC | TRY endangering territorial integrity (čl. 279)
+13.1.11 | c | SDC | TRY bringing RS into subordination or dependence (čl. 280)
+13.1.12 | c | SDC | TRY murder of a representative of the highest bodies of RS (čl. 281)
+13.1.13 | c | SDC | TRY kidnapping of the highest representatives of RS (čl. 282)
+13.1.14 | c | SDC | TRY armed rebellion (čl. 283)
+13.1.15 | c | SDC | TRY preventing the fight against the enemy (čl. 284)
+13.1.16 | c | SDC | TRY service in an enemy army (čl. 285)
+13.1.17 | c | SDC | TRY aiding the enemy (čl. 286)
+13.1.18 | c | SDC | TRY unlawfully forming paramilitary and parapolice forces (čl. 287)
+13.1.19 | c | SDC | TRY undermining the defensive power of RS (čl. 288)
+13.1.20 | c | SDC | TRY diversion (diverzija, čl. 289)
+13.1.21 | c | SDC | TRY sabotage (čl. 290)
+13.1.22 | c | SDC | TRY espionage (čl. 291)
+13.1.23 | c | SDC | TRY disclosing a secret of RS (čl. 292; printed '(292)', without 'član')
+13.1.24 | c | SDC | TRY sending armed groups, weapons and ammunition into the territory of RS (čl. 293)
+13.1.25 | c | SDC | TRY calling for a violent change of the constitutional order of RS (čl. 294)
+13.1.26 | c | SDC | TRY helping a perpetrator after an offence against the constitutional order of RS (čl. 295)
+13.1.27 | c | SDC | TRY creating a group or organised criminal group to commit offences against the constitutional order of RS (čl. 296)
+13.1.28 | c | SDC | TRY preparing offences against the constitutional order of RS (čl. 297)
+13.1.29 | c | SDC | TRY terrorism (čl. 299)
+13.1.30 | c | SDC | TRY financing terrorist activities (čl. 300)
+13.1.31 | c | SDC | TRY creating terrorist groups or organisations (čl. 301)
+13.1.32 | c | SDC | TRY public incitement to terrorist activities (čl. 302)
+13.1.33 | c | SDC | TRY recruiting and training for terrorist acts (čl. 303)
+13.1.34 | c | SDC | TRY forming and training groups to join foreign terrorist organisations (čl. 304)
+13.1.35 | c | SDC | TRY taking hostages (čl. 305)
+13.1.36 | c | SDC | TRY abuse of office or authority (čl. 315) | the perpetrator is an official or responsible person elected or appointed by the National Assembly of RS, the Government of RS and its ministries, or the High Judicial and Prosecutorial Council
+13.1.37 | c | SDC | TRY taking a bribe (čl. 319)
+13.1.38 | c | SDC | TRY giving a bribe (čl. 320)
+13.1.39 | c | SDC | TRY trading in influence (čl. 321)
+13.1.40 | c | SDC | TRY negligent performance of duty (čl. 322) | the perpetrator is an official or responsible person elected or appointed by the National Assembly of RS, the Government of RS and its ministries, or the High Judicial and Prosecutorial Council
+13.1.41 | c | SDC | TRY attack on a judge or public prosecutor (čl. 339)
+13.1.42 | c | SDC | TRY breach of law by a judge or public prosecutor (čl. 346)
+13.1.43 | c | SDC | TRY association to commit offences (čl. 365)
+13.1.44 | c | SDC | TRY committing an offence as part of a criminal association (čl. 366)
+13.2 | c | SDC | try, on the whole territory of RS, the offences against the judiciary of Chapter XXVI of the Criminal Code of RS | they were committed in connection with the offences of paragraph 1
+13.3 | c | SDC | try, on the whole territory of RS, money laundering under čl. 263 of the Criminal Code of RS | it was committed in connection with the offences of paragraph 1
+13.4 | x | SDC | pass the case to the competent court | the court finds during the main trial that the offence is not one of paragraph 1 | | Ако у току...надлежном суду
+13.4 | o | SDC | conduct the proceedings and decide itself | the court finds during the main trial that the offence is not one of paragraph 1 | | него ће сам
+14.1 | c | SPA | decide on appeals against the decisions of the Special Department of the court
+14.2 | c | PCD | head the Special Panel | | | Радом Посебног...Врховног суда и
+14.2 | o | PCD | answer to the president of the Supreme Court for the work | | | за свој рад
+14.3 | c | PSC | assign the president and judges of the Special Panel from the judges of that court | they have relevant experience in criminal law
+14.4 | c | PSC | adopt a rulebook regulating in detail the organisation and functioning of the Special Panel | on the proposal of the president of the Criminal Department
+15 | d | LAW | the Law on Courts of RS applies to the work of the Special Department of the court and of the Special Panel | this Law does not provide otherwise
+16 | d | SDP | has its own budget, a part of the budget of the Republic Public Prosecutor's Office, proposed and executed on the request and with the approval of the special prosecutor
+17.1 | d | SDP | has a cash fund for special operative tasks | | | Посебно одјељење...оперативне послове
+17.1 | c | CRP | regulate the use of the cash fund by a special rulebook | on the proposal of the special prosecutor | | чије се коришћење
+17.2 | d | the rulebook of paragraph 1 | is an official secret
+18.1 | p | SP; RP; EMP | receive a salary and other rights from work or from the office held (right)
+18.2 | d | LAW | the law on the salaries and other compensation of judges and prosecutors in RS applies to the salaries of the special prosecutor and the republic public prosecutors
+18.3 | p | SP | receive a special supplement to the salary for heading the department (right) | | share_percent=10
+19.1 | d | LAW | the law on the salaries of employees in the judicial institutions of RS applies to the salaries and other rights from work of the other employees of the Special Department of the prosecutor's office
+19.2 | p | HU; INV | receive a special supplement to the salary for complexity and risk (right) | | share_percent=20
+20.1 | o | District Court in Banja Luka (Okružni sud u Banjoj Luci) | provide in its budget special funds for the functioning of the Special Department of the court (the text names no actor) | | | У оквиру буџета...одјељења суда
+20.1 | c | PDC | draw up and execute those funds | | | који сачињава
+20.2 | o | Supreme Court of the Republic (Vrhovni sud Republike) | provide in its budget special funds for the functioning of the Special Panel (the text names no actor) | | | У оквиру буџета...Посебног вијећа
+20.2 | c | PSC | draw up and execute those funds | | | који сачињава
+21.1 | d | LAW | the law on the salaries and other compensation of judges and prosecutors in RS applies to the salaries of the presidents and judges of the Special Department of the court and of the Special Panel
+21.2 | p | PSD; PCD | receive a special supplement to the salary for heading the department (right) | | share_percent=10
+22 | o | POF | allow without delay unhindered inspection of a criminal case file | the Special Department of the prosecutor's office requests it
+23.1 | o | POF; AUT | allow the republic public prosecutors of the Special Department, or persons working under their authority, unhindered inspection of official documents, and give all necessary help and support, including premises, equipment and the technical means they have | on their request
+23.2 | o | AUT | execute without delay the requests and orders the Special Department of the prosecutor's office gives | the requests and orders are in accordance with the Law on Criminal Procedure of RS
+24 | o | AUT | take without delay the measures and actions within their competence to secure the physical integrity of the special prosecutor, the republic public prosecutors assigned to the Special Department, the judges of the Special Department of the court and of the Special Panel, and their families | on the request of the special prosecutor
+25.1 | o | HJPC | conduct the procedure of selecting and appointing a number of republic public prosecutors and the special prosecutor
+25.2 | d | the procedures of paragraph 1 | begin on the day this Law is published in Službeni glasnik Republike Srpske | | | Спровођење...Републике Српске
+25.2 | o | the appointed prosecutors | take office when this Law enters into force | | | а именовани
+25.3 | o | HJPC | give priority in the selection to candidates with proven specialised knowledge of corruption offences and organised crime | all other conditions are equal
+26.1 | o | PDC | assign judges to the Special Department of the court and take the other necessary actions when this Law enters into force
+26.2 | o | PSC | assign judges to the Special Panel of the Supreme Court when this Law enters into force
+27.1 | d | criminal proceedings for the offences of Article 13 | are completed before the courts that had subject-matter and territorial jurisdiction before this Law entered into force | the indictment was confirmed before this Law entered into force
+27.2 | o | SDC | complete the criminal proceedings | the indictment was confirmed by the Special Department for Organised and the Gravest Forms of Economic Crime of the District Court in Banja Luka before this Law entered into force
+27.3 | d | the Special Prosecutor's Office (Specijalno tužilaštvo) at the District Prosecutor's Office in Banja Luka | ceases to work when this Law enters into force
+27.4 | o | CRP | deliver the cases of the Special Prosecutor's Office to the competent prosecutor's offices, and those for the offences of Article 13 to the Special Department of the prosecutor's office | when this Law enters into force
+27.5 | o | SDP | take all procedural actions for which there is a danger in delay | until the Chief Republic Public Prosecutor decides under paragraph 4
+28.1 | o | CRP | provide in the draft budget of the Republic Public Prosecutor's Office special funds for founding and running the Special Department of the prosecutor's office
+28.2 | o | Republic Public Prosecutor's Office - Special Department (Republičko javno tužilaštvo – Posebno odjeljenje tužilaštva) | take over the material and technical means of the Special Prosecutor's Office | when this Law enters into force
+28.3 | o | PDC | provide in the draft budget of the District Court in Banja Luka special funds for founding and running the Special Department of the court
+28.4 | o | PSC | provide in the draft budget of the Supreme Court special funds for the work of the Special Panel
+29.1 | d | prosecutors of the Special Prosecutor's Office | remain in the District Prosecutor's Office in Banja Luka as district prosecutors | the High Judicial and Prosecutorial Council does not appoint them to the Republic Public Prosecutor's Office
+29.2 | d | prosecution investigators of the Special Prosecutor's Office | are dismissed and returned to the post they held before their appointment as investigators | the special prosecutor does not assign them to the Unit for Investigations and Security
+29.3 | d | professional associates of the Special Prosecutor's Office | remain in the District Prosecutor's Office in Banja Luka | they are not taken over into the Republic Public Prosecutor's Office
+29.4 | d | other employees of the Special Prosecutor's Office | are assigned to the District Prosecutor's Office in Banja Luka according to its needs and their qualifications | they are not taken over into the Republic Public Prosecutor's Office
+29.5 | c | republic public prosecutor (republički javni tužilac; printed without 'glavni') | decide on taking over and assigning professional associates and other employees to the Special Department of the prosecutor's office | on the proposal of the special prosecutor
+30.1 | d | detention ordered in criminal proceedings for the offences of Article 13 | is executed in the Special Detention Unit of the Penal-Correctional Institution in Banja Luka
+30.2 | c | M | regulate in detail the organisation and work of the Special Detention Unit and the treatment of detainees in it | in accordance with the Law on Criminal Procedure of RS and the law on the execution of criminal sanctions
+30.3 | d | the funds for the Special Detention Unit | are provided in the budget of the Penal-Correctional Institution in Banja Luka
+31..1 | o | CRP | adopt the rulebook on the internal organisation and work of the prosecutor's offices of RS | | NV | | čl. 5 st. 2; čl. 7 st. 2; čl. 9 st. 2; čl. 11
+31..2 | o | CRP | adopt the rulebook on the use of powers, means of coercion, equipment and insignia of prosecution investigators | | NV | | čl. 8 st. 3
+31..3 | o | CRP | adopt the rulebook on the use of funds for special operative tasks | | NV | | čl. 17
+32 | o | M | align the act on the organisation, work and treatment of detainees in the Special Detention Unit | | NV | | čl. 30 st. 2
+33.1 | o | PDC | adopt the rulebook on the organisation and work of the Special Department of the court | | NV | | čl. 12 st. 4
+33.2 | o | PSC | adopt the rulebook on the organisation and work of the Special Panel | | NV | | čl. 14 st. 4
+34 | d | Zakon o suzbijanju organizovanog i najtežih oblika privrednog kriminala (Službeni glasnik RS 37/06, 69/06, 99/07) | ceases to have effect when this Law enters into force
+35 | d | LAW | is published in Službeni glasnik Republike Srpske and enters into force on 1 July 2016 | | in_force_date=2016-07-01
