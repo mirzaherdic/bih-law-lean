@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00492",
+  "category": "broken_internal_ref",
+  "act": "state/pravilnik-o-postupku-imenovanja-i-razrjesenja-predsjednika-i-clanova-birackih-odbora-u-bosni-i-hercegovini",
+  "article": "čl. 36",
+  "quote": "člana 31. stav (9) ovog pravilnika",
+  "target": "čl. 31 st. 9",
+  "target_act": "state/pravilnik-o-postupku-imenovanja-i-razrjesenja-predsjednika-i-clanova-birackih-odbora-u-bosni-i-hercegovini",
+  "target_article": "čl. 31",
+  "target_paragraph": 9,
+  "evidence": "state/pravilnik-o-postupku-imenovanja-i-razrjesenja-predsjednika-i-clanova-birackih-odbora-u-bosni-i-hercegovini čl. 31 has 4 paragraph(s) (numbered 1 to 4).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StatePravilnikOPostupkuImenovanjaIRazrjesenjaPredsjednikaICl.lint_00492",
+  "found_in": "MH-2865"
+ }
+]

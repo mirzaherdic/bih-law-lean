@@ -399,6 +399,7 @@ Every section of the source records in this directory and the files that hold it
 | Biometric data for identity cards, exchange with the Agency, records of the Court Police (MH-2855) | `state--registers-and-travel` |
 | Personal data, biometrics, video surveillance: titles and gazettes (MH-2856) | `several--personal-data` |
 | By-laws of the Central Election Commission on voting, counting and complaints, 2026 (MH-2864) | `state--elections` |
+| By-laws of the Central Election Commission on election bodies, polling places, voter lists and observers (MH-2865) | `state--election-bodies` |
 | By-laws of the Central Election Commission on candidacy, mandates, indirect elections and media (MH-2866) | `state--elections` |
 | Elections, political organisations, party financing, immunity, deputies (MH-2869) | `brcko--constitution-and-elections` |
 | RS election law, referendum, immunity and party financing (MH-2870) | `rs--constitution-and-elections` |

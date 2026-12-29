@@ -47170,7 +47170,7 @@ As BIH-1862 (Hercegovačko-neretvanski kanton), 3266 (Kanton 10) and 3276 (Posav
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **185** · reference to a deleted provision: **46** · repeated word: **70**
+Total: broken reference to another act: **3** · broken internal reference: **188** · reference to a deleted provision: **46** · repeated word: **70**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -48234,6 +48234,12 @@ broken internal reference: 1
 
 - LINT-00258 (probable, broken internal reference) čl. 76: “člana 74. stav (1) tačka d) ovog Pravilnika” → čl. 74 st. 1 tač. d. state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje čl. 74 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point d. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.StatePravilnikODisciplinskojIMaterijalnojOdgovornostiZaposle.lint_00258`
 
+### corpus/state/pravilnik-o-postupku-imenovanja-i-razrjesenja-predsjednika-i-clanova-birackih-odbora-u-bosni-i-hercegovini
+
+broken internal reference: 1
+
+- LINT-00492 (certain, broken internal reference) čl. 36: “člana 31. stav (9) ovog pravilnika” → čl. 31 st. 9. state/pravilnik-o-postupku-imenovanja-i-razrjesenja-predsjednika-i-clanova-birackih-odbora-u-bosni-i-hercegovini čl. 31 has 4 paragraph(s) (numbered 1 to 4). Lean: `BihLaw.Lint.Generated.StatePravilnikOPostupkuImenovanjaIRazrjesenjaPredsjednikaICl.lint_00492`
+
 ### corpus/state/pravilnik-o-pravilima-vodjenja-koristenja-i-pristupa-podacima-o-putnicima-te-mehanizmima-zastite-i-tehnicke-obrade-podataka-koji-se-obradjuju-i-rokovima-cuvanja-podataka
 
 repeated word: 1
@@ -48277,6 +48283,13 @@ broken reference to another act: 2
 repeated word: 1
 
 - LINT-00160 (probable, repeated word) čl. 6: “u u”. 'u u' in čl. 6 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.StateUputstvoOOsnovnimElementimaSadrzajuOblikuINacinuRadaNau.lint_00160`
+
+### corpus/state/uputstvo-o-vrstama-nacinu-i-rokovima-za-odredjivanje-birackih-mjesta
+
+broken internal reference: 2
+
+- LINT-00493 (certain, broken internal reference) čl. 16: “člana 16. stav (3) ovog Uputstva” → čl. 16 st. 3. state/uputstvo-o-vrstama-nacinu-i-rokovima-za-odredjivanje-birackih-mjesta čl. 16 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.StateUputstvoOVrstamaNacinuIRokovimaZaOdredjivanjeBirackihMj.lint_00493`
+- LINT-00494 (certain, broken internal reference) čl. 16: “člana 16. stav (4) ovog Uputstva” → čl. 16 st. 4. state/uputstvo-o-vrstama-nacinu-i-rokovima-za-odredjivanje-birackih-mjesta čl. 16 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.StateUputstvoOVrstamaNacinuIRokovimaZaOdredjivanjeBirackihMj.lint_00494`
 
 ### corpus/state/zakon-o-akcizama-u-bosni-i-hercegovini
 

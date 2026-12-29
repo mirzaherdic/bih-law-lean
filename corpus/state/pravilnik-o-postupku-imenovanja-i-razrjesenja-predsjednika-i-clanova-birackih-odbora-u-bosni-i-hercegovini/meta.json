@@ -1,0 +1,41 @@
+{
+  "title": "Pravilnik o postupku imenovanja i razrješenja predsjednika i članova biračkih odbora u Bosni i Hercegovini",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 6/26, 16/26, 32/26, 41/26, 54/26, 62/26",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/0tRvi0v69e8=",
+    "https://www.sluzbenilist.ba/page/akt/nBFdzFEWwf4=",
+    "https://www.sluzbenilist.ba/page/akt/Xzgztz5k76kjn45hPr8BCgYc=",
+    "https://www.sluzbenilist.ba/page/akt/vr1eGC8nXPw=",
+    "https://www.sluzbenilist.ba/page/akt/1gztz5k76kjn45hY5OpVrXHI=",
+    "https://www.sluzbenilist.ba/page/akt/AdDB6Q10yOE=",
+    "https://www.sluzbenilist.ba/page/akt/TYZUlEUiaDU=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=32&NivoIzdavanja_FK=1&GodinaIzdanja=2026",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=41&NivoIzdavanja_FK=1&GodinaIzdanja=2026",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=54&NivoIzdavanja_FK=1&GodinaIzdanja=2026",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=62&NivoIzdavanja_FK=1&GodinaIzdanja=2026"
+  ],
+  "fetched_at": "2026-12-29T09:50:16Z",
+  "consolidated": false,
+  "articles": 53,
+  "notes": [
+    "Rulebook of the Central Election Commission of BiH under čl. 1.5 st. 3, 2.9 st. 1 tač. 2 and 2.19 of the Izborni zakon BiH (corpus/state/izborni-zakon-bosne-i-hercegovine) on polling boards: conditions, competition, training and appointment of presidents (čl. 7 to 27) and members (čl. 28 to 38), operators of the machines, polling boards abroad, mobile teams. Not limited to one election.",
+    "The base is the '(PREČIŠĆENI TEKST)' of 32/26 (7. 5. 2026, Broj 05-1-02-2-712-1/26), which the Commission established ('utvrdila') on 6. 5. 2026. It covers the original 6/26 (27. 1. 2026), the correction 16/26 and the amendments 05-1-02-2-711-1/26, published in 32/26 too (čl. 52). It keeps no clause on entry into force; the original was in force on the day it was made, 13. 1. 2026.",
+    "The amendments 41/26 (11. 6. 2026), 54/26 (22. 7. 2026) and 62/26 (20. 8. 2026) are applied here, so the text as a whole is not an official one. Each was in force on the day it was made, before its publication (16. 6., 31. 7., 25. 8. 2026).",
+    "54/26 čl. 4 deletes in čl. 30 st. 2 tač. a 'u višečlanoj izbornoj jedinici u čijem sastavu je ta osnovna izborna jedinica'. The text has 'za Parlamentarnu skupštinu BiH' between 'jedinici' and 'u čijem'. Only the quoted words are deleted; what is left has the form tač. c has after the same act ('na općim izborima za Narodnu skupštinu RS').",
+    "54/26 čl. 5 cites 'članu 50. stav (1)'; čl. 50 has one unnumbered paragraph. The items are replaced there.",
+    "Source: the act page of sluzbenilist.ba (free HTML), Bosnian text, compared with the Bosnian edition in the free PDF of the issue (state_election_bodies.py --compare). Cyrillic letters that stand in Latin words are written in Latin. Taken from the PDF where the page departs from it: the end of the title of odjeljak C in poglavlje III ('… članova biračkih odbora') and 'Službenim novinama Federacije BiH' in čl. 53. In čl. 13 the Bosnian text of the PDF prints the rows of Tabela 2 under Tabela 1 as well; the page's Tabela 1 is kept, since the Croatian and Serbian texts of 32/26 and the page of 6/26 have it.",
+    "Tables (čl. 13, 32, 34) are one line per row, cells joined by ' | '. In čl. 34 the cells '001A001' and '001A044' span two rows; the second row starts with the next cell. The empty rows of the table in čl. 32 are left out.",
+    "Kept as printed: 'HERCEGOVNI' stands in the gazette's title and is written 'Hercegovini' in the title here; čl. 34 has st. 6 and 7 twice (after st. 9 again); poglavlje II has two odjeljci D and two E; references that no longer fit after renumbering (čl. 32, 35, 36).",
+    "After 41/26 and 62/26 čl. 39 has no st. 3 and čl. 41, on the training of operators, is deleted.",
+    "The forms (čl. 50) are pictures on the page and are not ingested.",
+    "Later changes: the act lists of Službeni glasnik BiH 2011 to 89/26 (gazette_toc.py, acts of the IZBORNA KOMISIJA, 2026-12-29) have no act on this rulebook but those named here. The lists of some issues could not be read (corpus/sources/, MH-2865).",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/state-pravilnik-o-postupku-imenovanja-i-razrjesenja-predsjednika-i-clanova-birackih-odbora-u-bosni-i-hercegovini.json; every inserted text was found in the amending act's page): 41/26 čl. 1: replace čl. 39; 41/26 čl. 1: delete_paragraph čl. 39; 54/26 čl. 1: insert_paragraph čl. 8; 54/26 čl. 1: insert_paragraph čl. 8; 54/26 čl. 1: insert_paragraph čl. 8; 54/26 čl. 2: replace čl. 11; 54/26 čl. 3: insert_paragraph čl. 29; 54/26 čl. 3: insert_paragraph čl. 29; 54/26 čl. 3: insert_paragraph čl. 29; 54/26 čl. 4: replace čl. 30; 54/26 čl. 4: replace čl. 30; 54/26 čl. 4: replace čl. 30; 54/26 čl. 4: replace čl. 30; 54/26 čl. 4: replace čl. 30; 54/26 čl. 4: replace čl. 30; 54/26 čl. 5: replace čl. 50; 54/26 čl. 5: replace čl. 50; 62/26 čl. 1: replace_article čl. 41."
+  ],
+  "published": {
+    "issue": "32/26",
+    "date": "2026-05-07",
+    "source": "act list of Službeni glasnik BiH 32/26 on sluzbenilist.ba (gazette_toc.py, MH-2865)"
+  }
+}

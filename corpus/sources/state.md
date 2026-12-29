@@ -4,6 +4,7 @@ Records of the sources of particular acts of the state, Bosnia and Herzegovina (
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/state--agriculture.md`: animal welfare, veterinary matters, plant health and plant protection products.
+`corpus/sources/state--election-bodies.md`: by-laws of the Central Election Commission on polling boards, election commissions, polling places, voter lists, observers and its procedure (MH-2865).
 `corpus/sources/state--finance.md`: taxes, banking, companies, procurement and concessions.
 `corpus/sources/state--registers-and-travel.md`: personal documents, registers, travel documents, aliens and asylum.
 `corpus/sources/state--education.md`: education, preschool and adult education, scientific research.
