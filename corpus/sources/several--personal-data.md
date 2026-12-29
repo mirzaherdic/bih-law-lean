@@ -12,8 +12,8 @@ sources in the issues named. "Sha" is the beginning of the file's SHA-256 on tha
 | Act | Result | Next step |
 |---|---|---|
 | FBiH: Pravilnik o načinu prikupljanja, čuvanja i saopštavanja ličnih podataka o darovaocima i primaocima organa i tkiva u svrhu liječenja, Federal Ministry of Health, 3/14 | **Unavailable**, see below | None |
-| FBiH: Uredba o poslovima tehničke zaštite koji se odnose na upotrebu alarmnih sistema, videonadzora ili drugih tehničkih sredstava i opreme te poslove intervencije u slučaju aktiviranja alarmnog sistema, 72/15 (item 1294, 54 articles) | **Readable**: fbihvlada.gov.ba `bosanski/zakoni/2015/uredbe/23.html` (windows-1250, sha `51e355f8accaa777`); gazette issue uip-zzh.com `files/zakoni/79/72-15.pdf` (9 pages, text layer, sha `56a24ee75aea5bb6`) | MH-2920 |
-| FBiH: Zakon o agencijama i unutrašnjim službama za zaštitu ljudi i imovine 78/08, 67/13, which the decree implements; not in the corpus | **Readable**: fbihvlada.gov.ba `bosanski/zakoni/2008/zakoni/33bos.htm`, `bosanski/zakoni/2013/zakoni/29bos.html`; gazette copy of 78/08 (17 pages, sha `538435e8af51c999`) on propisi.ks.gov.ba, in the Internet Archive | MH-2920 |
+| FBiH: Uredba o poslovima tehničke zaštite koji se odnose na upotrebu alarmnih sistema, videonadzora ili drugih tehničkih sredstava i opreme te poslove intervencije u slučaju aktiviranja alarmnog sistema, 72/15 (item 1294, 54 articles) | **Readable**: fbihvlada.gov.ba `bosanski/zakoni/2015/uredbe/23.html` (windows-1250, sha `51e355f8accaa777`); gazette issue uip-zzh.com `files/zakoni/79/72-15.pdf` (9 pages, text layer, sha `56a24ee75aea5bb6`) | **Ingested** (MH-2920), `fbih--security-agencies.md` |
+| FBiH: Zakon o agencijama i unutrašnjim službama za zaštitu ljudi i imovine 78/08, 67/13, which the decree implements | **Readable**: fbihvlada.gov.ba `bosanski/zakoni/2008/zakoni/33bos.htm`, `bosanski/zakoni/2013/zakoni/29bos.html`; gazette copy of 78/08 (17 pages, sha `538435e8af51c999`) on propisi.ks.gov.ba, in the Internet Archive | **Ingested** (MH-2920), `fbih--security-agencies.md` |
 | KS: Uredba o uspostavljanju i vođenju Registra ličnih podataka o imovini i postupku provjere imovine nosioca javnih funkcija, 25/19 (34 articles) | **Readable**: propisi.ks.gov.ba `files/25-19.pdf`, Internet Archive copy of 2024 (4 pages, old YU font, sha `6e33bf1748af4630`) | MH-2921 |
 | KS: its amendment 19/22 (from p. 14) | **Readable**: the same site and archive, `files/19-22_1.pdf` (2 pages of images, no text layer, sha `0d709ce025a1db5a`) | MH-2921 |
 | KS: the law it implements, 18/19, 12/22; not in the corpus | **Readable**: one PDF of mpu.ks.gov.ba with both (11 pages, sha `75115004a06798a4`) | MH-2921 |
@@ -25,7 +25,7 @@ transplantation, not this one); the Internet Archive's file lists of fmoh.gov.ba
 sluzbenilist.ba gives the issue's text to subscribers only.
 
 Not to be used for 72/15: the `.doc` on fmup.gov.ba is the draft of July 2014, with other article numbers. The same site has the rulebook on
-technical means and equipment (92/14, 98/15) only as a working version.
+technical means and equipment (92/14) only as a working version (98/15 is not its amendment: `fbih--security-agencies.md`).
 
 ### Acts found by the search
 
