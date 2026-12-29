@@ -1,0 +1,45 @@
+{
+  "title": "Правилник о поступку признавања стране високошколске квалификације",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 56/25",
+  "published": {
+    "issue": "56/25",
+    "date": "2025-07-02",
+    "source": "table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003)"
+  },
+  "source_urls": [
+    "https://avors.org/images/propisi/Pravilnik_o_postupku_priznavanja_strane_visokoskolske_kvalifikacije25.pdf"
+  ],
+  "fetched_at": "2026-12-29T17:48:01Z",
+  "consolidated": false,
+  "articles": 15,
+  "notes": [
+    "Bylaw of the director of the Agency for Higher Education under the Zakon o Agenciji za visoko obrazovanje Republike Srpske čl. 54 st. 1; in force 10. 7. 2025. It repealed the rulebook of the same title of 7 April 2023 (čl. 14), which is not ingested.",
+    "Text: the Agency for Higher Education's own copy, linked on its page of regulations (avors.org, 'Прописи', read 2026-12-29), with a Cyrillic text layer (pdf_text.py); it is not a gazette page, and no gazette page was found, so the text was not checked against the gazette.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2014–2026 (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003; patterns 'VISOKOM OBRAZOVANJU', 'VISOKOG OBRAZOVANJA' for all years, 'VISOKO OBRAZOVANJE', 'VISOKOSKOLSK', 'AKREDITACIJ' for 2014 and 2020–2026; issues listing no act and not conclusive from their PDF: 2014/39, 105, 2016/75, 99, 2018/55, 110, 2020/113, 2021/3, 2022/116, 2024/74, 104) list no amendment.",
+    "Lines joined (a paragraph broken in the source): the previous line + 'Агенција).'; the previous line + 'Правилник о накнадама).'; the previous line + 'ЦИП).'.",
+    "Cyrillic words with Latin letters of the same shape in the text layer, kept as published: čl. 5 'oригинална', čl. 10 'улoжити', čl. 10 'je'."
+  ],
+  "validity": {
+    "in_force": {
+      "date": "2025-07-10",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 15",
+      "words": "Овај правилник ступа на снагу осмог дана од дана објављивања"
+    },
+    "applies_from": {
+      "date": "2025-07-10",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 15",
+      "words": "Овај правилник ступа на снагу осмог дана од дана објављивања",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službeni glasnik Republike Srpske 2014–2026 (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003; patterns 'VISOKOM OBRAZOVANJU', 'VISOKOG OBRAZOVANJA' for all years, 'VISOKO OBRAZOVANJE', 'VISOKOSKOLSK', 'AKREDITACIJ' for 2014 and 2020–2026; issues listing no act and not conclusive from their PDF: 2014/39, 105, 2016/75, 99, 2018/55, 110, 2020/113, 2021/3, 2022/116, 2024/74, 104) list no act repealing it"
+    },
+    "issue": "MH-3003"
+  }
+}

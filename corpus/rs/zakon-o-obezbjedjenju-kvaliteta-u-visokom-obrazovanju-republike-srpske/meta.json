@@ -1,0 +1,98 @@
+{
+  "title": "Закон о обезбјеђењу квалитета у високом образовању Републике Српске",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 67/20, 16/23",
+  "published": {
+    "issue": "67/20",
+    "date": "2020-07-10",
+    "source": "table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003)"
+  },
+  "source_urls": [
+    "https://www.pof.ues.rs.ba/Dokumenti/Zakon-o-obezbjedjenju-kvaliteta-u-visokom-obrazovanju.pdf",
+    "https://avors.org/images/propisi/Zakon_o_izmjeni_i_dopuni_Zakona_o_obezbjedjenju_kvaliteta_u_visokom%20_obrazovanju_2_23.pdf"
+  ],
+  "fetched_at": "2026-12-29T17:47:59Z",
+  "consolidated": false,
+  "articles": 51,
+  "notes": [
+    "Repealed: the Zakon o Agenciji za visoko obrazovanje Republike Srpske (42/24, corpus/rs/zakon-o-agenciji-za-visoko-obrazovanje-republike-srpske) čl. 62 ended this law on its own entry into force, 25. 5. 2024. It is kept because bylaws and decisions of 2020–2024 rest on it; 42/24 čl. 59 st. 4 keeps its bylaws until new ones are adopted, where they are not contrary to 42/24, and čl. 60 continues pending proceedings under 42/24.",
+    "Text: the pages of Službeni glasnik Republike Srpske 67/20 with this law, posted by the Faculty of Agriculture of the University of East Sarajevo (pof.ues.rs.ba; the gazette's own site needs a login), text layer read by pdf_text.py. Compared word by word with two other copies: the issue's pages posted by the Faculty of Medicine in Foča (mef.ues.rs.ba, ZAKONI-2020.pdf; no difference) and the Agency's adopted text (avors.org, archive of regulations), which differs only in two typing slips of its own ('закононом', 'вискоког').",
+    "Amended by 16/23 (20. 2. 2023, in force 28. 2. 2023), applied from the Agency's copy of the adopted text (8 February 2023), not a gazette page. 16/23 čl. 2 says 'Досадашњи став 7. постаје став 8.' and replaces the former st. 8, now st. 9.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2014–2026 (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003; patterns 'VISOKOM OBRAZOVANJU', 'VISOKOG OBRAZOVANJA' for all years, 'VISOKO OBRAZOVANJE', 'VISOKOSKOLSK', 'AKREDITACIJ' for 2014 and 2020–2026; issues listing no act and not conclusive from their PDF: 2014/39, 105, 2016/75, 99, 2018/55, 110, 2020/113, 2021/3, 2022/116, 2024/74, 104) list 16/23 as the only amendment.",
+    "Lines joined (a paragraph broken in the source): 'е основана у сврху обезбјеђења' + 'квалитета у високом образовању'; ' рецензената за рецензију сту-' + 'дијских програма, начин за при'; the previous line + 'European Network of Informatio'; the previous line + 'т. 8) и 9) овог закона'.",
+    "Corrected: 'Члaн 12.' → 'Члан 12.' (the heading is typed with a Latin 'a').",
+    "Corrected: 'Члaн 13.' → 'Члан 13.' (the heading is typed with a Latin 'a').",
+    "Corrected: 'рецензију сту- дијских' → 'рецензију студијских' (a word hyphenated at the foot of a column, which pdf_text.py does not join).",
+    "Amendments applied by scripts/corpus/rs_higher_education.py (amend.py, edits in scripts/corpus/amendments/rs-zakon-o-obezbjedjenju-kvaliteta-u-visokom-obrazovanju-republike-srpske.json; every inserted text was found in the amending act): 16/23 čl. 1: insert_paragraph čl. 16; 16/23 čl. 1: insert_paragraph čl. 16; 16/23 čl. 1: replace čl. 16; 16/23 čl. 1: replace čl. 16; 16/23 čl. 1: replace čl. 16; 16/23 čl. 1: replace čl. 16; 16/23 čl. 1: replace čl. 16; 16/23 čl. 2: replace_paragraph čl. 24; 16/23 čl. 2: insert_paragraph čl. 24; 16/23 čl. 2: replace čl. 24; 16/23 čl. 2: replace_paragraph čl. 24.",
+    "Cyrillic words with Latin letters of the same shape in the text layer, kept as published: čl. 3 'Eвропским', čl. 4 'програмa', čl. 4 'Европскa', čl. 5 'Грaматички', čl. 10 'квалитeта', čl. 18 'улoжити', čl. 18 'Упрaвнoм', čl. 18 'oдбoру', čl. 18 'Aгeнциje', čl. 18 'рoку', čl. 18 'oд', čl. 18 'дaнa', čl. 18 'oд', čl. 18 'дaнa', čl. 18 'приjeмa', čl. 18 'рjeшeњa', čl. 18 'Oдлукa', čl. 18 'Упрaвнoг', čl. 18 'oдбoрa', čl. 18 'стaвa', čl. 18 'oвoг', čl. 18 'члaнa', čl. 18 'кoнaчнa', čl. 18 'прoтив', čl. 18 'њe', čl. 18 'сe', čl. 18 'тужбoм', čl. 18 'мoжe', čl. 18 'пoкрeнути', čl. 18 'упрaвни', čl. 18 'спoр', čl. 18 'je', čl. 20 'нeзaвисне', čl. 24 'улoжити', čl. 24 'je'."
+  ],
+  "validity": {
+    "in_force": {
+      "date": "2020-07-18",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 51",
+      "words": "Овај закон ступа на снагу осмог дана од дана објављивања"
+    },
+    "applies_from": {
+      "date": "2020-07-18",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 51",
+      "words": "Овај закон ступа на снагу осмог дана од дана објављивања",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "date": "2024-05-25",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 63",
+      "words": "Овај закон ступа на снагу осмог дана од дана објављивања",
+      "repealed_by": {
+        "act": "rs/zakon-o-agenciji-za-visoko-obrazovanje-republike-srpske",
+        "article": "čl. 62",
+        "words": "Ступањем на снагу овог закона престаје да важи Закон о обезбјеђењу квалитета у високом образовању Републике Српске",
+        "published": {
+          "issue": "42/24",
+          "date": "2024-05-17",
+          "source": "table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003)"
+        }
+      }
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 16 st. 3",
+          "čl. 16 st. 4",
+          "čl. 24 st. 6",
+          "čl. 24 st. 7",
+          "čl. 24 st. 9"
+        ],
+        "by": "16/23",
+        "published": {
+          "issue": "16/23",
+          "date": "2023-02-20",
+          "source": "table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003)"
+        },
+        "in_force": {
+          "date": "2023-02-28",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 3",
+          "words": "Овај закон ступа на снагу осмог дана од дана објављивања"
+        },
+        "applies_from": {
+          "date": "2023-02-28",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 3",
+          "words": "Овај закон ступа на снагу осмог дана од дана објављивања",
+          "note": "the act names no other day of application: applied from its entry into force"
+        },
+        "note": "16/23 inserts čl. 16 st. 3 and 4 and čl. 24 st. 7, and replaces čl. 24 st. 6 and the former st. 8, now st. 9; the other paragraphs of both articles only change number"
+      }
+    ],
+    "issue": "MH-3003"
+  }
+}

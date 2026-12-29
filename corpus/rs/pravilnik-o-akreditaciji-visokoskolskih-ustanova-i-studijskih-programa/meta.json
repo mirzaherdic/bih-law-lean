@@ -1,0 +1,47 @@
+{
+  "title": "Правилник о акредитацији високошколских установа и студијских програма",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 19/26",
+  "published": {
+    "issue": "19/26",
+    "date": "2026-03-06",
+    "source": "table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003)"
+  },
+  "source_urls": [
+    "https://avors.org/images/propisi/Pravilnik_o_akreditaciji_VSU_SP_10_3_26.pdf"
+  ],
+  "fetched_at": "2026-12-29T17:48:02Z",
+  "consolidated": false,
+  "articles": 46,
+  "notes": [
+    "Bylaw of the director of the Agency for Higher Education under the Zakon o Agenciji za visoko obrazovanje Republike Srpske čl. 43 st. 1; in force 14. 3. 2026. It repealed the rulebook of 30 December 2021 and its amendment of 26 December 2022 (čl. 46 st. 2), which are not ingested; the Agency's page still links the latter.",
+    "Text: the Agency for Higher Education's own copy, linked on its page of regulations (avors.org, 'Прописи', read 2026-12-29), with a Cyrillic text layer (pdf_text.py); it is not a gazette page, and no gazette page was found, so the text was not checked against the gazette.",
+    "Kept as published: čl. 40 has one paragraph, numbered '(1)'. Čl. 31 st. 1 is a table of four levels, its cells joined by ' | '. The forms the rulebook names (ОБ АВОРС …) are not in the file.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2014–2026 (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003; patterns 'VISOKOM OBRAZOVANJU', 'VISOKOG OBRAZOVANJA' for all years, 'VISOKO OBRAZOVANJE', 'VISOKOSKOLSK', 'AKREDITACIJ' for 2014 and 2020–2026; issues listing no act and not conclusive from their PDF: 2014/39, 105, 2016/75, 99, 2018/55, 110, 2020/113, 2021/3, 2022/116, 2024/74, 104) list no amendment.",
+    "Lines joined (a paragraph broken in the source): the previous line + 'Стандарди за студијске програм'; the previous line + 'Комисија стручњака).'; the previous line + 'ОБ АВОРС 13.'; the previous line + 'АВОРС 14.'; the previous line + 'Регистар), који води Агенција.'.",
+    "The division title 'I ОПШТЕ ОДРЕДБЕ' printed between the act's title and its first article is set as the part of the articles up to the next division title (split_articles cannot tell it from the act's title in capitals).",
+    "Cyrillic words with Latin letters of the same shape in the text layer, kept as published: čl. 9 'акредитацијe', čl. 9 'Mинистарство', čl. 9 'прoтив', čl. 9 'њe', čl. 9 'сe', čl. 9 'тужбoм', čl. 9 'мoжe', čl. 9 'пoкрeнути', čl. 9 'упрaвни', čl. 9 'спoр', čl. 10 'ЕСТS', čl. 12 'умjетности', čl. 20 'Комисијe', čl. 25 'Koмисије', čl. 36 'Oдлукa', čl. 36 'Упрaвнoг', čl. 36 'oдбoрa', čl. 36 'стaвa', čl. 36 'oвoг', čl. 36 'члaнa', čl. 36 'кoнaчнa', čl. 36 'прoтив', čl. 36 'њe', čl. 36 'сe', čl. 36 'тужбoм', čl. 36 'мoжe', čl. 36 'пoкрeнути', čl. 36 'упрaвни', čl. 36 'спoр', čl. 36 'je', čl. 42 'прoтив', čl. 42 'њe', čl. 42 'сe', čl. 42 'тужбoм', čl. 42 'мoжe', čl. 42 'пoкрeнути', čl. 42 'упрaвни', čl. 42 'спoр'."
+  ],
+  "validity": {
+    "in_force": {
+      "date": "2026-03-14",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 46",
+      "words": "Правилник ступа на снагу осмог дана од дана објављивања"
+    },
+    "applies_from": {
+      "date": "2026-03-14",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 46",
+      "words": "Правилник ступа на снагу осмог дана од дана објављивања",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službeni glasnik Republike Srpske 2014–2026 (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003; patterns 'VISOKOM OBRAZOVANJU', 'VISOKOG OBRAZOVANJA' for all years, 'VISOKO OBRAZOVANJE', 'VISOKOSKOLSK', 'AKREDITACIJ' for 2014 and 2020–2026; issues listing no act and not conclusive from their PDF: 2014/39, 105, 2016/75, 99, 2018/55, 110, 2020/113, 2021/3, 2022/116, 2024/74, 104) list no act repealing it"
+    },
+    "issue": "MH-3003"
+  }
+}

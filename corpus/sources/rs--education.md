@@ -1,4 +1,4 @@
-# Sources: Republika Srpska: education laws and bylaws, academic titles, scientific research and innovation
+# Sources: Republika Srpska: education laws and bylaws, academic titles, scientific research and innovation, the Agency for Higher Education
 
 Part of `corpus/sources/rs.md`, which names the other parts; moved here word for word.
 
@@ -124,6 +124,33 @@ and `/2025/09/`. Its neighbouring pages have the rulebooks on research projects,
 - The Ministry's print of 33/14 (`ues.rs.ba`, 2017/10) was used to read, not as the text.
 - Act lists of Službeni glasnik Republike Srpske 2012-2026 (gazette_toc.py --gazette rs, read 2026-12-29; not conclusive: 2012/050, 080, 108, 2014/039, 105, 2016/075, 099, 2018/055, 110, 2020/113, 2021/003, 2022/116, 2024/074, 104): the law, its three amending laws and 62/25, no other law on either subject but the Zakon o Akademiji nauka i umjetnosti Republike Srpske
   (108/13), not ingested. Ministerial rulebooks under both laws are in the lists too, not ingested.
+
+## Quality assurance and the Agency (MH-3003)
+
+The laws on quality assurance in higher education, on the Agency for Higher Education and on the titles acquired by completing
+higher education, with the Agency's rulebooks. Recipe: `scripts/corpus/rs_higher_education.py`. Act lists of Službeni glasnik
+Republike Srpske 2014–2026 read on 2026-12-29 (`gazette_toc.py --gazette rs`; the patterns and the inconclusive issues are in
+each act's `meta.json`). The answers they and the texts give:
+
+- 42/24 replaced 67/20 and 16/23: its čl. 62 ends them on 25. 5. 2024. The Assembly adopted a separate decision in the same issue on
+  the general interest in the retroactive effect of a provision of 42/24.
+- 33/14 is in force, amended once (63/14); a draft of 2015 (76/15) led to no law.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| rs | Закон о обезбјеђењу квалитета у високом образовању Републике Српске | 67/20, 16/23 | Gazette pages of 67/20: Faculty of Agriculture of the University of East Sarajevo (`pof.ues.rs.ba/Dokumenti/`); the same pages at `mef.ues.rs.ba` (`ZAKONI-2020.pdf`); adopted text and 16/23: the Agency (`avors.org`) | **Ingested** (51), 16/23 applied (11 edits); repealed |
+| rs | Закон о Агенцији за високо образовање Републике Српске | 42/24 | The Agency's copy (`avors.org/images/propisi/`); no gazette page found | **Ingested** (63) |
+| rs | Одлука о постојању општег интереса за одређивање повратног дејства одредбе Закона о Агенцији … | 42/24 | Searched: the Agency's pages 'Прописи' and 'Архива прописа', the web; the Assembly's site did not answer | **Unavailable** |
+| rs | Закон о звањима која се стичу завршетком високог образовања | 33/14, 63/14 | Gazette pages: Univerzitet Apeiron (`apeiron-uni.eu/wp-content/uploads/2022/03/1.4-…`, `1.4.1-…`); adopted texts: University of Banja Luka (`unibl.org/uploads/files/strane/zakoni_i_interni_propisi/2017/Zakoni/`), used to compare. The copy at `ubn.rs.ba` is in the style of a commercial consolidation and not used | **Ingested** (28), 63/14 applied |
+| rs | Правилник о почетној акредитацији високошколских установа и студијских програма | 56/25, 24/26 | The Agency's copy of 56/25 and the gazette page of 24/26, both on `avors.org` | **Ingested** (24), 24/26 applied (11 edits) |
+| rs | Правилник о поступку признавања стране високошколске квалификације | 56/25 | The Agency's copy | **Ingested** (15) |
+| rs | Правилник о акредитацији високошколских установа и студијских програма | 19/26 | The Agency's copy | **Ingested** (46) |
+| rs | Standards for initial accreditation, for institutions and for study programmes 73/26; rulebooks on thematic evaluation, the register, fees and internal quality assurance; the Agency's Statute | 73/26; others not dated | `avors.org/index.php/sr/propisi` links all of them | Left for MH-3164, with the rulebook on the List of titles (117/14); norms of the ingested acts: MH-3163 |
+
+- The text layer of the 33/14 gazette pages gives Cyrillic letters as codes U+0230–U+0286, a fixed distance below the letters;
+  `rs_higher_education.shift` decodes them. The decoding was checked word by word against the adopted text.
+- On 2026-12-29 narodnaskupstinars.net did not answer all day, several other sites refused connections for minutes at a time, and
+  the Wayback Machine answered 'Too many requests'. A second try some minutes later was enough for the university sites.
 
 ## Education bylaws, part 4 (MH-3005)
 

@@ -522,6 +522,7 @@ def build(act: dict, offline: bool) -> None:
                               preamble_start=act.get("preamble_start", act["start"]),
                               numbered_paragraphs=act.get("numbered_paragraphs", False),
                               line_paragraphs=act.get("line_paragraphs", False),
+                              title_above=act.get("title_above", False),   # titles over the headings (MH-3003)
                               list_item=act.get("list_item"))
     checked = list(articles)
     for skipped, why in act.get("skipped_numbers", []):   # a number the act itself skips (MH-420)

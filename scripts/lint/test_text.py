@@ -91,6 +91,7 @@ class RepeatTest(unittest.TestCase):
         self.assertEqual(self.words("Mjesto: 5 5 dana"), [])
         self.assertEqual(self.words("ne primi razliku u PDV-u u roku"), [])   # the end of a hyphenated word (MH-73)
         self.assertEqual(self.words("jedan - u u roku"), ["u"])
+        self.assertEqual(self.words("Први циклус | 6 | ꟾ ꟾ и ꟾ | 240"), [])   # Roman II in a table of levels (MH-3003)
 
     def test_generated_theorem_cuts_the_paragraph(self):
         para = "Rok je je osam dana."

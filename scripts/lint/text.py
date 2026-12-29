@@ -54,7 +54,7 @@ DIGITS = re.compile(rf"(?<![\d.,/])(?P<d>\d{{1,2}})\.\s?(?P<m>\d{{1,2}})\.\s?(?:
 MARKER = re.compile(rf"(?<![{L}])(?:najkasnije|najdalje|najduže|zaključno\s+sa?|u\s+roku)\s+(?:do\s+)?(?:dana\s+)?$")
 END_OF = re.compile(rf"(?:kraja\s+)?(?:{MONTH_RE})(?![{L}])\s*(?P<y>{YEAR})(?!\d)|kraja\s+(?P<yy>{YEAR})\.?\s*godine")
 SUNSET = re.compile(rf"presta\w*\s+(?:da\s+)?(?:se\s+)?(?:važ|primjenj|primenj)\w*\s+(?:sa\s+|s\s+|danom\s+|dana\s+)?")
-ROMAN = re.compile(r"[IVXLCDM]+")
+ROMAN = re.compile(r"[IVXLCDM\uA7FE]+")   # U+A7FE "ꟾ": the mark a level table draws its numeral I with (MH-3003)
 # characters that may stand next to a repeated word; the same list as `isBreak` in BihLaw/Lint/Text.lean
 BREAKS = set(" \n,.;:()!?\"„“”-–")
 # repetitions read on the gazette page itself (act, article, quote) -> where

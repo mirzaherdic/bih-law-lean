@@ -1,0 +1,75 @@
+{
+  "title": "Закон о звањима која се стичу завршетком високог образовања",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 33/14, 63/14",
+  "published": {
+    "issue": "33/14",
+    "date": "2014-04-30",
+    "source": "table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003)"
+  },
+  "source_urls": [
+    "https://apeiron-uni.eu/wp-content/uploads/2022/03/1.4-Zakon-o-zvanjima-koja-se-sticu-zavrsetkom-visokog-obrazovanja-Sl.-glasnik-RS-33-14.pdf",
+    "https://apeiron-uni.eu/wp-content/uploads/2022/03/1.4.1-Zakon-o-izmjeni-Zakona-o-zvanjima-koja-se-sticu-zavrsetkom-visokog-obrazovanja-Sl.-glasnik-RS-63-14.pdf"
+  ],
+  "fetched_at": "2026-12-29T17:48:00Z",
+  "consolidated": false,
+  "articles": 28,
+  "notes": [
+    "Still in force: the act lists of Službeni glasnik Republike Srpske 2014–2026 (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003; patterns 'VISOKOM OBRAZOVANJU', 'VISOKOG OBRAZOVANJA' for all years, 'VISOKO OBRAZOVANJE', 'VISOKOSKOLSK', 'AKREDITACIJ' for 2014 and 2020–2026; issues listing no act and not conclusive from their PDF: 2014/39, 105, 2016/75, 99, 2018/55, 110, 2020/113, 2021/3, 2022/116, 2024/74, 104) list one amendment, 63/14, and no repeal; the draft of 2015 to amend it (conclusion in 76/15) led to no law in the lists. The Zakon o visokom obrazovanju 67/20 was adopted later.",
+    "Text: the pages of Službeni glasnik Republike Srpske 33/14 (30. 4. 2014) and 63/14 (18. 7. 2014) with these laws, posted by Univerzitet Apeiron (apeiron-uni.eu). The text layer of the 33/14 pages gives every Cyrillic letter as a code a fixed distance below its own; decoded by rs_higher_education.shift.",
+    "Compared word by word with the adopted texts posted by the University of Banja Luka (unibl.org, 'Zakon_o_zvanjima.pdf', 'Zakon_o_izmjenama_zakona_o_zvanjima.pdf'): 33/14 differs only in 'правилник' / 'Правилник' (čl. 13 st. 6, 26), 'коришћењу' / 'кориштењу' (čl. 18) and 'годину дана' / 'године дана' (čl. 27); the gazette's wording is kept.",
+    "Amendments applied by scripts/corpus/rs_higher_education.py (amend.py, edits in scripts/corpus/amendments/rs-zakon-o-zvanjima-koja-se-sticu-zavrsetkom-visokog-obrazovanja.json; every inserted text was found in the amending act): 63/14 čl. 1: replace_article čl. 6.",
+    "Cyrillic words with Latin letters of the same shape in the text layer, kept as published: čl. 1 'Републикa', čl. 5 'Eвропском', čl. 5 'ЕCTS', čl. 5 'ЕCTS', čl. 5 'ЕCTS', čl. 5 'ЕCTS', čl. 5 'ЕCTS', čl. 5 'ЕCTS', čl. 6 'сe', čl. 6 'ЕCTS', čl. 7 'ЕCTS', čl. 7 'ЕCTS', čl. 7 'ЕCTS', čl. 8 'ЕCTS', čl. 9 'ЕCTS', čl. 9 'академскo', čl. 9 'звањe', čl. 10 'ЕCTS', čl. 11 'ЕCTS', čl. 11 'ЕCTS', čl. 15 'звањe', čl. 15 'ЕCTS'."
+  ],
+  "validity": {
+    "in_force": {
+      "date": "2014-05-08",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 28",
+      "words": "Овај закон ступа на снагу осмог дана од дана објављивања"
+    },
+    "applies_from": {
+      "date": "2014-05-08",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 28",
+      "words": "Овај закон ступа на снагу осмог дана од дана објављивања",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službeni glasnik Republike Srpske 2014–2026 (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003; patterns 'VISOKOM OBRAZOVANJU', 'VISOKOG OBRAZOVANJA' for all years, 'VISOKO OBRAZOVANJE', 'VISOKOSKOLSK', 'AKREDITACIJ' for 2014 and 2020–2026; issues listing no act and not conclusive from their PDF: 2014/39, 105, 2016/75, 99, 2018/55, 110, 2020/113, 2021/3, 2022/116, 2024/74, 104) list no act repealing it"
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 6"
+        ],
+        "by": "63/14",
+        "published": {
+          "issue": "63/14",
+          "date": "2014-07-18",
+          "source": "table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003)"
+        },
+        "in_force": {
+          "date": "2014-07-26",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 2",
+          "words": "Овај закон ступа на снагу осмог дана од дана објављивања"
+        },
+        "applies_from": {
+          "date": "2014-07-26",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 2",
+          "words": "Овај закон ступа на снагу осмог дана од дана објављивања",
+          "note": "the act names no other day of application: applied from its entry into force"
+        },
+        "note": "63/14 čl. 1 replaces čl. 6"
+      }
+    ],
+    "issue": "MH-3003"
+  }
+}

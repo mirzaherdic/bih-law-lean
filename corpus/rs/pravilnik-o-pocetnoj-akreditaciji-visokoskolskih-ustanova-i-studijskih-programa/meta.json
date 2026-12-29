@@ -1,0 +1,87 @@
+{
+  "title": "Правилник о почетној акредитацији високошколских установа и студијских програма",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 56/25, 24/26",
+  "published": {
+    "issue": "56/25",
+    "date": "2025-07-02",
+    "source": "table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003)"
+  },
+  "source_urls": [
+    "https://avors.org/images/propisi/Pravilnik_o_pocetnoj_akreditaciji_visokoskolskih_ustanova_i_studijskih_programa25.pdf",
+    "https://avors.org/images/propisi/Pravilnik_o_izmjeni_Pravilnika_PA.pdf"
+  ],
+  "fetched_at": "2026-12-29T17:48:01Z",
+  "consolidated": false,
+  "articles": 24,
+  "notes": [
+    "Bylaw of the director of the Agency for Higher Education under the Zakon o Agenciji za visoko obrazovanje Republike Srpske čl. 32 st. 1; in force 10. 7. 2025.",
+    "Text: the Agency for Higher Education's own copy, linked on its page of regulations (avors.org, 'Прописи', read 2026-12-29), with a Cyrillic text layer (pdf_text.py); it is not a gazette page, and no gazette page was found, so the text was not checked against the gazette.",
+    "Amended by 24/26 (20. 3. 2026, in force 28. 3. 2026), applied from its gazette page, posted by the Agency. Where it deletes words that stand between commas (čl. 7 st. 2, 18 st. 1 and 3), the comma that opened them is deleted too, and in čl. 18 st. 3 the closing one. Its čl. 5 adds 'став 2' to čl. 22 without a printed number. Its čl. 6 calls the new čl. 23 with the words 'који гласи' after the renumbering clause.",
+    "Layout: čl. 17 st. 2 prints item '6)' on the line of item 5), set on a line of its own here; čl. 20 st. 1 is a table of three levels, its cells joined by ' | '. The forms the rulebook names (ОБ-П АВОРС …) are not in the file.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2014–2026 (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003; patterns 'VISOKOM OBRAZOVANJU', 'VISOKOG OBRAZOVANJA' for all years, 'VISOKO OBRAZOVANJE', 'VISOKOSKOLSK', 'AKREDITACIJ' for 2014 and 2020–2026; issues listing no act and not conclusive from their PDF: 2014/39, 105, 2016/75, 99, 2018/55, 110, 2020/113, 2021/3, 2022/116, 2024/74, 104) list 24/26 as the only amendment.",
+    "Lines joined (a paragraph broken in the source): the previous line + 'Mинистарство), достављањем'; the previous line + 'АВОРС 02).'.",
+    "Corrected: 'Члан.17' → 'Члан 17.' (the heading is misprinted 'Члан.17').",
+    "The division title 'I ОПШТЕ ОДРЕДБЕ' printed between the act's title and its first article is set as the part of the articles up to the next division title (split_articles cannot tell it from the act's title in capitals).",
+    "Amendments applied by scripts/corpus/rs_higher_education.py (amend.py, edits in scripts/corpus/amendments/rs-pravilnik-o-pocetnoj-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa.json; every inserted text was found in the amending act): 24/26 čl. 1: replace čl. 7; 24/26 čl. 1: replace čl. 7; 24/26 čl. 2: replace čl. 9; 24/26 čl. 2: replace čl. 9; 24/26 čl. 2: replace čl. 9; 24/26 čl. 3: replace čl. 16; 24/26 čl. 4: replace čl. 18; 24/26 čl. 4: replace čl. 18; 24/26 čl. 5: insert_paragraph čl. 22; 24/26 čl. 6: renumber_article čl. 23; 24/26 čl. 6: insert_article čl. 23.",
+    "Cyrillic words with Latin letters of the same shape in the text layer, kept as published: čl. 3 'Mинистарствa', čl. 3 'Mинистарство', čl. 7 'Комисијe', čl. 10 'Koмисија', čl. 10 'Koмисија'."
+  ],
+  "validity": {
+    "in_force": {
+      "date": "2025-07-10",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 24",
+      "words": "Овај правилник ступа на снагу осмог дана од дана објављивања"
+    },
+    "applies_from": {
+      "date": "2025-07-10",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 24",
+      "words": "Овај правилник ступа на снагу осмог дана од дана објављивања",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službeni glasnik Republike Srpske 2014–2026 (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003; patterns 'VISOKOM OBRAZOVANJU', 'VISOKOG OBRAZOVANJA' for all years, 'VISOKO OBRAZOVANJE', 'VISOKOSKOLSK', 'AKREDITACIJ' for 2014 and 2020–2026; issues listing no act and not conclusive from their PDF: 2014/39, 105, 2016/75, 99, 2018/55, 110, 2020/113, 2021/3, 2022/116, 2024/74, 104) list no act repealing it"
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 7 st. 2",
+          "čl. 7 st. 3",
+          "čl. 9",
+          "čl. 16 st. 1",
+          "čl. 18 st. 1",
+          "čl. 18 st. 3",
+          "čl. 22 st. 2",
+          "čl. 23"
+        ],
+        "by": "24/26",
+        "published": {
+          "issue": "24/26",
+          "date": "2026-03-20",
+          "source": "table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003)"
+        },
+        "in_force": {
+          "date": "2026-03-28",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 7",
+          "words": "Овај правилник ступа на снагу осмог дана од дана објављивања"
+        },
+        "applies_from": {
+          "date": "2026-03-28",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 7",
+          "words": "Овај правилник ступа на снагу осмог дана од дана објављивања",
+          "note": "the act names no other day of application: applied from its entry into force"
+        },
+        "note": "24/26 čl. 6 inserts čl. 23; the former čl. 23 is now čl. 24, its text unchanged"
+      }
+    ],
+    "issue": "MH-3003"
+  }
+}

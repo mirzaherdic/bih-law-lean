@@ -1,0 +1,46 @@
+{
+  "title": "Закон о Агенцији за високо образовање Републике Српске",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 42/24",
+  "published": {
+    "issue": "42/24",
+    "date": "2024-05-17",
+    "source": "table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003)"
+  },
+  "source_urls": [
+    "https://avors.org/images/propisi/Zakon_o_Agenciji_za_visoko_obrazovanje_RS.pdf"
+  ],
+  "fetched_at": "2026-12-29T17:48:00Z",
+  "consolidated": false,
+  "articles": 63,
+  "notes": [
+    "In force since 25. 5. 2024 (čl. 63). It repealed the Zakon o obezbjeđenju kvaliteta u visokom obrazovanju Republike Srpske 67/20, 16/23 (čl. 62; corpus/rs/zakon-o-obezbjedjenju-kvaliteta-u-visokom-obrazovanju-republike-srpske).",
+    "Text: the Agency for Higher Education's own copy, linked on its page of regulations (avors.org, 'Прописи', read 2026-12-29), with a Cyrillic text layer (pdf_text.py); it is not a gazette page, and no gazette page was found, so the text was not checked against the gazette. The same file is posted by the University of Banja Luka and its Faculty of Medicine. The act was adopted on 14 March 2024.",
+    "The same issue of the gazette lists an 'Одлука о постојању општег интереса за одређивање повратног дејства одредбе Закона о Агенцији за високо образовање Републике Српске'. Its text was not found, so which provision it concerns is not known; čl. 60 (pending proceedings) is the likely one, a guess, not a reading.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2014–2026 (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003; patterns 'VISOKOM OBRAZOVANJU', 'VISOKOG OBRAZOVANJA' for all years, 'VISOKO OBRAZOVANJE', 'VISOKOSKOLSK', 'AKREDITACIJ' for 2014 and 2020–2026; issues listing no act and not conclusive from their PDF: 2014/39, 105, 2016/75, 99, 2018/55, 110, 2020/113, 2021/3, 2022/116, 2024/74, 104) list no act amending or repealing it.",
+    "Lines joined (a paragraph broken in the source): the previous line + 'Савјет).'; the previous line + '67/20 и 16/23).'.",
+    "Cyrillic words with Latin letters of the same shape in the text layer, kept as published: čl. 41 'препорукe', čl. 41 'je', čl. 41 'акредитaцији', čl. 44 'ЕNQA', čl. 52 'информиcање', čl. 53 'улoжити', čl. 53 'je'."
+  ],
+  "validity": {
+    "in_force": {
+      "date": "2024-05-25",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 63",
+      "words": "Овај закон ступа на снагу осмог дана од дана објављивања"
+    },
+    "applies_from": {
+      "date": "2024-05-25",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 63",
+      "words": "Овај закон ступа на снагу осмог дана од дана објављивања",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službeni glasnik Republike Srpske 2014–2026 (gazette_toc.py --gazette rs, read 2026-12-29, MH-3003; patterns 'VISOKOM OBRAZOVANJU', 'VISOKOG OBRAZOVANJA' for all years, 'VISOKO OBRAZOVANJE', 'VISOKOSKOLSK', 'AKREDITACIJ' for 2014 and 2020–2026; issues listing no act and not conclusive from their PDF: 2014/39, 105, 2016/75, 99, 2018/55, 110, 2020/113, 2021/3, 2022/116, 2024/74, 104) list no act repealing it"
+    },
+    "issue": "MH-3003"
+  }
+}
