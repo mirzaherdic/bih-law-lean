@@ -4,7 +4,7 @@ Part of `corpus/sources/several.md`, which names the other parts.
 
 ## Laws on free legal aid and free defence in criminal proceedings (MH-2828)
 
-Searched on 2026-12-29. The criminal procedure laws give a person without means free counsel; these laws say who gives the aid and to whom. No text is ingested here: the
+Searched on 2026-12-29. The criminal procedure laws give a person without means free counsel; these laws say who gives the aid and to whom. No text was ingested by that issue: the
 ingest issues are named in the table. "Read" means that the title, the gazette and the rules on criminal proceedings were read, not the whole law.
 Zapadnohercegovački is in the corpus since MH-994 (`canton-zapadnohercegovacki.md`).
 
@@ -14,9 +14,9 @@ Zapadnohercegovački is in the corpus since MH-994 (`canton-zapadnohercegovacki.
 | FBiH | **None.** The law is a matter of the cantons | see below | – |
 | RS | 67/20, amended 67/26 (21. 7. 2026) | National Assembly, `/la/akti/usvojeni-zakoni/zakon-o-ostvarivanju-prava-na-besplatnu-pravnu-pomoc-u-republici-srpskoj` and `…/zakon-o-izmjenama-i-dopunama-zakona-o-…`; **not read**: the site refused every connection all day, and the Wayback Machine gave no copy | MH-2885 |
 | Brčko | Zakon o Kancelariji za pravnu pomoć 19/07 (annex VIII of the Supervisor's order of 26. 6. 2007), 23/19 (deletes čl. 9 st. 2) | Assembly's register; both read. The republic's law of 1977 was ended by 2/02 | MH-2885 |
-| Sarajevo | 1/12, 26/14, 40/17, 19/23 | Gazette pages in one PDF, Ministry of Justice and Administration; read | MH-2886 |
-| Zeničko-dobojski | 1/14 | Whole issue, Bosnian edition, fileId 7341; read | MH-2886 |
-| Tuzlanski | 17/23 (item 978); repeals 10/08, 11/17, 22/21 | Whole issue; read | MH-2886 |
+| Sarajevo | 1/12, 26/14, 40/17, 19/23 | Gazette pages in one PDF, Ministry of Justice and Administration; read | ingested by MH-2886 |
+| Zeničko-dobojski | 1/14 | Whole issue, Bosnian edition, fileId 7341; read | ingested by MH-2886 |
+| Tuzlanski | 17/23 (item 978); repeals 10/08, 11/17, 22/21 | Whole issue; read | ingested by MH-2886 |
 | Unsko-sanski | 22/12, 3/16, 7/24 (applies from 1. 4. 2024) | The institute's site; 22/12 has a text layer, the amendments are one scanned page each; read | MH-2887 |
 | Bosansko-podrinjski | 2/13 (item 122) | Government's site; 11 pages drawn as vector outlines; first page read | MH-2887 |
 | Hercegovačko-neretvanski | 7/13 (item 284), amended 3/26 (29. 1. 2026) | Ministry of Justice; 7/13 is 8 scanned pages, 3/26 has a text layer; first page and the amendment read | MH-2887 |
@@ -26,7 +26,7 @@ Zapadnohercegovački is in the corpus since MH-994 (`canton-zapadnohercegovacki.
 | Srednjobosanski | **None found** | see below | – |
 
 Bylaws met on the way: state 43/18 (two rulebooks: records; forms), 17/19 with 29/25 (list of providers), 25/19 (Council of Ministers, tariff and costs in criminal proceedings);
-RS 39/21 (form of the request); Sarajevo 47/12 (forms and records); Zeničko-dobojski 2/14 (office days, cited); Posavski 1/22 (records); Kanton 10 4/17 (forms and records).
+RS 39/21 (form of the request); Sarajevo 47/12 (forms and records); Zeničko-dobojski 2/14 (office days, and forms and records: ingested by MH-2886); Posavski 1/22 (records); Kanton 10 4/17 (forms and records).
 
 | File | SHA-256 |
 |---|---|
@@ -62,6 +62,22 @@ of 67/26 prints several laws in one line. Sarajevo: act lists 2012–2026, which
 Zeničko-dobojski, Posavski and Kanton 10: the text of the issues that earlier sessions downloaded (from 2013; the whole archive; 1996 to 2025). Tuzlanski: registers of 2023 to 2025 and
 the issues of 2026 (1 to 14). Unsko-sanski and Hercegovačko-neretvanski: the institutes' own citations. Bosansko-podrinjski: the Assembly's list of laws and the text of the issues of
 2017 to 2026; 2013 to 2016 not searched. Brčko: the Assembly's folder.
+
+## Laws on free legal aid of Sarajevo, Zeničko-dobojski and Tuzlanski (MH-2886)
+
+Searched on 2026-12-29. Ingested by `scripts/corpus/cantonal_legal_aid.py`: the three laws of the table above and, for Zeničko-dobojski, both rulebooks of 2/14.
+
+- **Zeničko-dobojski 2/14** (12. 5. 2014, Bosnian edition): `https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7343`, SHA-256
+  `4e0a9f6e58e4688da7328308c477c68a44ceff537866c4bdd30f04c19ab9437d`. Item 237 (pp. 310–327) is the rulebook on forms and records, item 238 (p. 328) that on office days. Both cover what čl. 51 of the
+  law orders. Amendments: the text of the 299 issue files to 29/26 names only 1/14 in later citations; the register of 2014 is a scan without text, those of 2015 to 2025 list none.
+- **Sarajevo, rulebook 47/12 on forms and records: unavailable.** Searched: the Ministry of Justice and Administration's list of regulations (`mpu.ks.gov.ba/propisi`, 6 pages); the institute's site
+  `zbpp.ks.gov.ba` (regulations, internal acts; only web pages of the forms, `/obrazac/obrazac-1` to `-4`, without the rulebook's text); `propisi.ks.gov.ba` (404; the Wayback Machine's copy of
+  `29.11.PRAVILNIK_O_EVIDENCIJAMA_0.pdf` is a forestry rulebook of 2013); web search. The issue is known only from citations. Also met: amendments of the
+  institute's pay rulebook (10/24, 25/25) and of its rulebook on internal organisation (28/26): not ingested.
+- **Sarajevo, amendments**: act lists of 2012, 2013 (2013/014 unchecked) and 2023 to 2026 read again: nothing beyond 26/14, 40/17 and 19/23. The act list dates issue 1/12 17. 2. 2012, the pages 9. 1. 2012
+  (the odd ones '2011'); the pages are followed.
+- **Tuzlanski, the two rulebooks of čl. 53** (records; 'Pravni dani'; due by 11. 5. 2024): **not found** in the registers of 2023 to 2025, the issues 1 to 14 of 2026 or by web search. Whether they were issued is open;
+  the register is a list of titles, so this is not proof that they were not. No amendment of 17/23 in the same sources.
 
 ## State laws on pardon and amnesty (MH-2828)
 

@@ -408,3 +408,4 @@ Every section of the source records in this directory and the files that hold it
 | The conventions on the rights of the child, against torture and on racial discrimination, with protocols (MH-2871) | `state--human-rights` |
 | Economic and social rights, persons with disabilities, prevention of torture (MH-2872) | `state--human-rights` |
 | Pardon; free legal aid with its bylaws (MH-2884) | `state--criminal-law` |
+| Laws on free legal aid of Sarajevo, Zeničko-dobojski and Tuzlanski (MH-2886) | `several--legal-aid` |
