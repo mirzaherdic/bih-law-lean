@@ -191,6 +191,22 @@ Built by `scripts/corpus/rs_social_security.py`; read on 2026-12-29. Dates and a
 - **Act lists** 2020–2026: no amending act; not conclusive 2020/113, 2021/003, 2022/116, 2024/074, 2024/104.
 - **Bylaws, not ingested**: rulebook on joint planning of release, 120/20; rulebook on the general risk assessment, 55/21; programmes of promotion, 13/21 and 49/25; decision on records, 32/23.
 
+## Child protection and support for parents of four or more children (MH-3039)
+
+Six folders of `corpus/rs/`, built by `scripts/corpus/rs_child_protection.py`: `zakon-o-djecjoj-zastiti`, `zakon-o-podrsci-nezaposlenom-roditelju-cetvoro-i-vise-djece-u-republici-srpskoj` and the rulebooks
+70/18 (two), 74/18 and 14/20. Read on 2026-12-29. The act on support for the unemployed parent, listed by the inventory MH-2790 as a decree, is a law: 132/22.
+
+- **Gazette pages**: the Institute for Social Protection of RS, `https://zszrs.org/dokumenti/дјечија-заштита/` (files under `/wp-content/uploads/2024/04/` and `/2026/07/`): 114/17, 122/18, 107/19, 119/21, 45/25, the
+  Constitutional Court's decision 9/25 and the rulebooks have a text layer (74/18 is a scan, transcribed); 112/23 draws Cyrillic as outlines, transcribed. A second copy of 114/17: iskrabl.com. Issue 132/22: the RS Statistics
+  Institute, `rzs.rs.ba/static/uploads/pravni_akti/o_zavodu/SluzbeniGlasnik_132_22.pdf` (refuses now and then; a retry works).
+- **Adopted texts**: House of Peoples, vijecenarodars.net, one ZIP per session: 107/19, 119/21, 112/23, 132/22 and 1/26. Compared word by word; the gazette is followed where it differs.
+- **Not found**: the gazette page of 1/26 (its adopted text is used; date 12. 1. 2026 from the contents list). Out of reach during the work: narodnaskupstinars.net, jfdz.org, vladars.rs, djeca.rs.ba (connection refused), web.archive.org (429).
+- **Contents lists** 2017–2026 to 124/26: no act on these laws and rulebooks besides those applied; not conclusive 2018/055, 110, 2020/113, 2021/003, 2022/116, 2024/074, 104.
+- **Not ingested**: the Government's yearly decisions on the base for rights and income limits (čl. 21: 127/22, 5/24 with the correction 11/24, 114/24, 115/25, 36/26, 56/26) and on the monthly amount for the parent of
+  four or more children (7/23, 64/26); the Assembly's decision on the retroactive effect of 45/25 (45/25); the Fund's instruction on internal supervision, 54/18 (its basis, čl. 56, is deleted); the rulebook
+  14/03, under the law of 15/96, which 114/17 repealed; the rulebook on the degree of bodily damage, 14/20 (a scan on the same page of the Institute; under the social protection law čl. 35в, so MH-3041); the law on
+  temporary maintenance of children, 29/26 (text layer, same page). 29/26 and the Government's decisions: MH-3255.
+
 ## Laws on veterans, civilian war victims and victims of war torture (MH-3040)
 
 `corpus/rs/zakon-o-pravima-boraca-vojnih-invalida-i-porodica-poginulih-boraca-odbrambeno-otadzbinskog-rata-republike-srpske`, `corpus/rs/zakon-o-zastiti-civilnih-zrtava-rata` and `corpus/rs/zakon-o-zastiti-zrtava-ratne-torture`, built by `scripts/corpus/rs_veterans.py`. Read on 2026-12-29.
