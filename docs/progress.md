@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2882 · Norms of the state laws on the protection of witnesses (86), the witness protection programme (164) and the transfer of cases from the ICTY (33): 283 in all, every paragraph and list item linked; conventions and leads recorded, no findings (candidate search already filed).
 - 2026-12-29 · MH-2888 · Extracted the norms of the RS laws on the confiscation of property derived from crime (65/18: 382) and on the suppression of corruption, organised and economic crime (39/16, 91/17: 138), every paragraph and list item linked; leads for MH-2890 in corpus/notes/rs--criminal-law.md
 - 2026-12-29 · MH-2891 · Extracted the state and FBiH misdemeanour bylaws (record 43/18 with forms, request forms 5/10 and 105/14, ne bis in idem instruction 66/21): 191 norms, coverage complete. Candidate search filed as MH-2949
 - 2026-12-29 · MH-2886 · Laws on free legal aid ingested: Sarajevo (1/12 with 26/14, 40/17, 19/23), Zeničko-dobojski (1/14, with its two rulebooks of 2/14 and their 13 forms), Tuzlanski (17/23); lint: no error. Sarajevo's rulebook 47/12 is unavailable and Tuzlanski's two rulebooks were not found. Norms: MH-2945, then the candidate search with Zapadnohercegovački.

@@ -124,6 +124,26 @@ Acts: `state/zakon-o-primjeni-rimskog-statuta-medjunarodnog-krivicnog-suda-i-sar
   čl. 7 sets aside every immunity 'predviđeni posebnim zakonima': compare the Constitution and the laws on immunity. čl. 32 st. 1 has the final decision 'konačno', st. 3 lets the Minister postpone the surrender. čl. 40 gives 6 March 2002 as the entry into force of
   the Statute: to be checked against the Statute. čl. 38 st. 1 cites the law on the High Judicial and Prosecutorial Council by its gazettes to 15/08.
 
+## Witness protection, the protection programme and ICTY cases (MH-2882)
+
+Acts: `state/zakon-o-zastiti-svjedoka-pod-prijetnjom-i-ugrozenih-svjedoka` (W), `state/zakon-o-programu-zastite-svjedoka-u-bosni-i-hercegovini` (P),
+`state/zakon-o-ustupanju-predmeta-od-strane-mksj-i-koristenju-dokaza-pribavljenih-od-mksj` (T)
+
+- **Text.** Read each `meta.json` first: W is 21/03 with 61/04 and 55/05 applied here, with the readings of 61/04; P has no čl. 26, and its čl. 16 st. 2 cites paragraphs čl. 2 does not have (the norm keeps the citation and says so).
+- **T cites old paragraphs of the criminal procedure law.** In the text in the corpus the time for preliminary objections is in čl. 228 st. 5 (T čl. 2 st. 3 cites st. 4), čl. 233 st. 2 is on excluding evidence, and čl. 139 st. 4 is on release when the
+  suspect is not brought in time (T čl. 2 st. 5 cites it for the decision on detention, now st. 5 and 6). The norms keep the citations as printed.
+- **Leads, not judged** (for the candidate search):
+  - W čl. 17 st. 1 (appeal within seven days of the decision) next to čl. 16 st. 3 (the parties are told of it within three days).
+  - W čl. 15 st. 4 (a panel of three where the indictment is not confirmed) next to čl. 15 st. 1 and čl. 16 st. 1 (the Court); čl. 16 st. 2 tač. b still has the panel.
+  - W čl. 12 st. 8 (data disclosed at the latest at the testimony) next to čl. 13 st. 1 (confidential up to 30 years after the decision is final) and čl. 14 to 21: different measures, compare their conditions before calling it a conflict.
+  - W čl. 5a (measures only with the witness's consent) next to the measures the Court orders ex officio (čl. 10 st. 1, 13 st. 1, 15 st. 1).
+  - W čl. 23 and T čl. 3 st. 2: the same limit on a conviction, for different evidence. T čl. 5 st. 1 next to W čl. 21 st. 4: cross-examination (T čl. 5 st. 3) of a witness who was protected.
+  - T čl. 2 st. 5 (48 hours for the decision on detention) next to the criminal procedure law čl. 139 st. 6 (24 hours): T names itself an exception.
+  - P čl. 8 st. 3: the Chief Prosecutor or the president of the Court decides on the initiative and sends the request, with no word on refusing it.
+  - P čl. 10 st. 3 (the Commission decides on relocation and concealed identity) next to čl. 13 and 14 st. 2 (the head of the Department decides on them as urgent measures).
+  - P čl. 9 st. 2 tač. j (no court dispute over the agreement's obligations): compare the right of access to a court.
+  - P čl. 15 st. 2 and W čl. 24a rely on the laws on personal data and on access to information as they then stood; both fields have later laws. W čl. 24 st. 1 says 'službena tajna', P čl. 16 st. 1 'tajni podaci' under the secret data law.
+
 ## Pardon and free legal aid (MH-2884)
 
 Acts: `state/zakon-bosne-i-hercegovine-o-pomilovanju` (93/05), `state/zakon-o-pruzanju-besplatne-pravne-pomoci` (83/16), `state/pravilnik-o-sadrzaju-i-nacinu-vodjenja-evidencija-o-pruzanju-besplatne-pravne-pomoci` (43/18), `state/pravilnik-o-obliku-i-sadrzaju-obrazaca-potrebnih-u-postupku-ostvarivanja-prava-na-besplatnu-pravnu-pomoc` (43/18), `state/pravilnik-o-nacinu-prijave-vodjenju-i-azuriranju-liste-pruzalaca-besplatne-pravne-pomoci` (17/19, 29/25), `state/odluka-o-tarifi-i-naknadi-troskova-krivicnog-postupka-prema-zakonu-o-pruzanju-besplatne-pravne-pomoci` (25/19)
