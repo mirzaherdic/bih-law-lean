@@ -1,7 +1,7 @@
 # Roadmap and queue
 
 The project runs unattended: the agent runner works one Linear issue at a time (team MH,
-label `BiH-Law`, state Todo) until the Tier 1 queue is empty ("The bounded queue"), then stops. This file
+label `BiH-Law`, state Todo) until the delivery queue is empty, then stops. This file
 is the plan those sessions follow.
 
 ## Legal orders in scope
@@ -16,8 +16,8 @@ is the plan those sessions follow.
 
 ## Phases
 
-The phases describe how a stage is done. Since MH-2298 they apply only to Tier 1 ("The bounded queue"): no new domain or
-canton sweep and no maintenance round starts from this list.
+The phases describe how a stage is done. Tier 2 uses the same methods as Tier 1, with its own all-domain inventories.
+See [Tier 2 delivery](tier2.md) for what to file and how each workstream continues.
 
 1. **Bootstrap.** Toolchain builds on the runner and in CI; the demo proves.
 2. **Sources.** `corpus/SOURCES.md` lists, per legal order, where official texts can be
@@ -50,13 +50,21 @@ canton sweep and no maintenance round starts from this list.
 5. **Cantons.** The same sweeps for cantonal laws in the domains cantons legislate
    (education, health, police, spatial planning), one canton per sweep, with the same coverage report for
    extraction and the same applicable-analysis record for each candidate search.
-6. **Maintenance.** Paused (MH-2298): a round runs only when the owner files it. Check the gazettes for amendments to ingested acts; re-ingest them; run
+6. **Maintenance.** A round runs only when the owner files it. Check the gazettes for amendments to ingested acts; re-ingest them; run
    `python3 scripts/maintenance/delta.py` on the round (`docs/method/maintenance.md`, "Maintenance: amendments": validated edits,
    affected provisions, dates with evidence or explicitly unknown, pre/post lint, findings and ledger entries to
    recheck, window overlaps) and commit its one consolidated report; re-run only the affected candidates and ledger
    entries; mark findings an amendment resolved as `rejected` ("resolved by …"). No issue per act or amendment.
 
+## Tier 2
+
+The owner authorized Tier 2 in MH-2785, covering all registered legal domains across the applicable legal orders.
+Each domain starts with an inventory and files the batches it needs through the existing runner, from source
+acquisition to independent proof checks. See [Tier 2 delivery](tier2.md).
+
 ## The bounded queue
+
+These are the Tier 1 rules used through its closure audit. Tier 2 uses the separate scope above.
 
 Owner's decision, 26 December 2026 (MH-2298): **only Tier 1, through v1.0; then the project pauses.** The queue is
 meant to drain. An empty queue is the intended end, not a fault: no session refills it, and there is no Tier 2 or

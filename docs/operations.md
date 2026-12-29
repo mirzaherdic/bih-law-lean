@@ -9,9 +9,8 @@ label `BiH-Law` in state Todo, runs one AI session following
 merged to `main`. Several issues may run at once (the runner's `parallelIssues`); their PRs are merged one at a time by
 `scripts/merge_queue.py` (`documentation/merge-queue.md`: status, recovery, rollback).
 
-The queue is bounded to Tier 1 and is not refilled (MH-2298; `docs/roadmap.md`, "The bounded queue"): when it is empty the
-runner finds nothing and stays idle until the owner resumes the project. `python3 scripts/queue.py audit` lists open issues that
-would be handed back.
+Tier 2 runs from the domain inventories and their follow-up batches (`docs/tier2.md`). When the queue is empty the
+runner stays idle. `python3 scripts/queue.py audit` lists open issues that would be handed back.
 
 Pause it on the runner's settings page (project `bih-law`, "Pause delivery"), or remove the
 `BiH-Law` label from the open issues.

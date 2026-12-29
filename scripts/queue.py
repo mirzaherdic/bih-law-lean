@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The project's bounded Linear queue: Tier 1 only, until v1.0 (MH-2298; docs/roadmap.md "The bounded queue").
+"""The project's Linear delivery queue (docs/roadmap.md).
 
   queue.py list                       open queue issues (Todo / In Progress) with the label
   queue.py add --title T --body-file F [--blocked-by MH-12] REFERENCE [--dry-run]
@@ -9,6 +9,11 @@
         --core-gap civil-procedure          an approved core gap; only for an ingest
         --core-finding BIH-0123             a live finding that cites a core act (those in the title count already)
         --dependency FILE.json              an act outside the core that a core provision cannot be decided without
+      Or for Tier 2:
+        --tier2-domain NAME                 domain from corpus/legal-domains.json
+        --tier2-act ORDER/ACT               corpus act in the domain (repeat for a batch)
+  queue.py seed-tier2 [--parent MH-123] [--dry-run]
+                                      files the initial inventory for each registered domain once
   queue.py check MH-123               may this issue run? (step 1 of the deliver skill; reads only)
   queue.py audit                      the same for every open issue (reads only)
   queue.py handoff [--finished MH-123] [--dry-run]
@@ -16,8 +21,8 @@
   queue.py park --issue MH-123 --title T --reason R [--act A]
                                       keeps a lead outside the scope in documentation/leads/out-of-scope/; files nothing
 
-Exit status: 0 done, or an issue already covers it; 2 refused (nothing was filed). An empty queue is the intended end:
-nothing here refills it. Guide: documentation/tier1-queue.md.
+Exit status: 0 done, or an issue already covers it; 2 refused (nothing was filed).
+Guides: docs/tier2.md and documentation/tier1-queue.md.
 
 Reads LINEAR_API_KEY from the environment. Priorities follow scripts/backlog/queue_policy.py (MH-727): ingestion,
 source acquisition, norm extraction and a canton's candidate search at P2 (High), everything else at P3 (Medium).
@@ -32,6 +37,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "backlog"))
 import tier1  # noqa: E402
+import tier2  # noqa: E402
 from queue_policy import FOLLOW_UP_DEFAULT, priority  # noqa: E402
 
 CONTRACT = json.loads((Path(__file__).resolve().parent.parent / ".agent/runner.json").read_text(encoding="utf8"))
@@ -72,9 +78,9 @@ def issues(where: dict, fields: str = "") -> list[dict]:
         after = page["pageInfo"]["endCursor"]
 
 
-def unfinished() -> list[dict]:
+def unfinished(fields: str = "") -> list[dict]:
     """Open and deferred issues: everything not completed or canceled, the Backlog too."""
-    return issues({"state": {"type": {"nin": ["completed", "canceled", "duplicate"]}}})
+    return issues({"state": {"type": {"nin": ["completed", "canceled", "duplicate"]}}}, fields)
 
 
 def is_open(issue: dict) -> bool:
@@ -115,7 +121,7 @@ def covering(title: str, known: list[dict]) -> dict | None:
 
 def refuse(problems: list[str]) -> int:
     print("Not added:", *problems, sep="\n- ")
-    print("Outside Tier 1? Keep the lead with `queue.py park`; file nothing (documentation/tier1-queue.md).")
+    print("See docs/tier2.md and documentation/tier1-queue.md for queue references and `queue.py park`.")
     return REFUSED
 
 
@@ -123,31 +129,51 @@ def add_issue(args) -> int:
     title = " ".join(args.title.split())
     body = Path(args.body_file).read_text(encoding="utf8")
     guard = tier1.Guard()
-    try:
-        dependencies = [json.loads(Path(f).read_text(encoding="utf8")) for f in args.dependency]
-    except (OSError, ValueError) as e:
-        return refuse([f"dependency file: {e}"])
-    ref = {"acts": args.core_act, "gaps": args.core_gap, "dependencies": dependencies,
-           "findings": list(dict.fromkeys(tier1.finding_ids(title) + args.core_finding))}
-    problems = guard.problems(title, ref)
-    if tier1.MARKER in body:
-        problems.append("the body already holds a core reference: give it as options, the script writes the block")
+    if tier1.MARKER in body or tier2.MARKER in body:
+        return refuse(["give the reference as options; the script writes the block"])
+    if args.tier2_domain:
+        if any((args.core_act, args.core_gap, args.core_finding, args.dependency)):
+            return refuse(["use either a Tier 1 or a Tier 2 reference"])
+        ref = {"domain": args.tier2_domain, "acts": args.tier2_act}
+        problems = tier2.problems(guard, title, **ref)
+        reference = tier2.block(**ref)
+    elif args.tier2_act:
+        return refuse(["--tier2-act requires --tier2-domain"])
+    else:
+        try:
+            dependencies = [json.loads(Path(f).read_text(encoding="utf8")) for f in args.dependency]
+        except (OSError, ValueError) as e:
+            return refuse([f"dependency file: {e}"])
+        ref = {"acts": args.core_act, "gaps": args.core_gap, "dependencies": dependencies,
+               "findings": list(dict.fromkeys(tier1.finding_ids(title) + args.core_finding))}
+        problems = guard.problems(title, ref)
+        reference = tier1.block(ref)
     if not problems and "cross_check" in tier1.kinds(title):
-        expected = tier1.cross_check_issue.body(ref["findings"], guard.findings)
+        expected = tier1.cross_check_issue.body(tier1.finding_ids(title), guard.findings)
         if body.strip() != expected.strip():
             problems.append("the body of a cross-check is exactly what scripts/cross_check_issue.py prints (blind review)")
     if problems:
         return refuse(problems)
-    known = unfinished()
+    known = unfinished("description" if args.tier2_domain else "")
+    if args.tier2_domain:
+        # A backlog item parked under the old scope will never run for this programme.
+        known = [issue for issue in known if is_open(issue) or tier2.parse(issue["description"])]
+        if tier1.CROSS_CHECK_TITLE.fullmatch(title):
+            named = tier1.finding_ids(title)
+            remaining = [i for i in named if not covering(f"Cross-check: {i}", known)]
+            if 0 < len(remaining) < len(named):
+                return refuse(["other issues already cover part of this batch; file a blind batch for "
+                               + ", ".join(remaining)])
     if issue := covering(title, known):
         print(f"Not added: {issue['identifier']} ({issue['state']['name']}) already covers it.")
         return 0
-    limit, count = guard.registry["limits"]["max_open"], sum(map(is_open, known))
-    if count >= limit:
-        problems.append(f"{count} queue issues are already open (max {limit})")
-    problems += guard.over_limit(title, ref, guarded())
-    if problems:
-        return refuse(problems)
+    if not args.tier2_domain:
+        limit, count = guard.registry["limits"]["max_open"], sum(map(is_open, known))
+        if count >= limit:
+            problems.append(f"{count} queue issues are already open (Tier 1 filing limit {limit})")
+        problems += guard.over_limit(title, ref, guarded())
+        if problems:
+            return refuse(problems)
     if args.dry_run:
         print(f"Would add at priority {priority(title, FOLLOW_UP_DEFAULT)}: {title}")
         return 0
@@ -155,18 +181,44 @@ def add_issue(args) -> int:
     blocker = None
     if args.blocked_by:
         blocker = gql("query($id: String!) { issue(id: $id) { id } }", {"id": args.blocked_by})["issue"]["id"]
-    i = ids()
-    # The queue policy (MH-727): breadth work at P2, other follow-ups (the next certify batch, a cross-check) at P3.
+    create_issue(ids(), title, body.rstrip() + reference, blocker=blocker)
+    return 0
+
+
+def create_issue(i: dict, title: str, description: str, blocker: str | None = None, parent: str | None = None) -> None:
     payload = {"teamId": i["team"], "stateId": i["state"], "labelIds": [i["label"]], "title": title,
-               "description": body.rstrip() + tier1.block(ref), "priority": priority(title, FOLLOW_UP_DEFAULT)}
+               "description": description, "priority": priority(title, FOLLOW_UP_DEFAULT)}
     if i["project"]:
         payload["projectId"] = i["project"]
+    if parent:
+        payload["parentId"] = parent
     created = gql("""mutation($input: IssueCreateInput!) { issueCreate(input: $input) { issue { id identifier url } } }""",
                   {"input": payload})["issueCreate"]["issue"]
     if blocker:
         gql("""mutation($input: IssueRelationCreateInput!) { issueRelationCreate(input: $input) { success } }""",
             {"input": {"issueId": blocker, "relatedIssueId": created["id"], "type": "blocks"}})
     print(f"Added {created['identifier']} at priority {payload['priority']} {created['url']}")
+
+
+def seed_tier2(parent_identifier: str | None, dry_run: bool) -> int:
+    """Create the starting inventories once, including across retries after a partial launch."""
+    existing = issues({"description": {"contains": tier2.MARKER}}, "description")
+    filed = {(normal(issue["title"]), ref["domain"]) for issue in existing
+             if (ref := tier2.parse(issue["description"]))}
+    pending = [(domain, title, body) for domain, title, body in tier2.inventories()
+               if (normal(title), domain) not in filed]
+    if not pending or dry_run:
+        for _, title, _ in pending:
+            print(f"Would add: {title}")
+        print(f"{len(pending)} Tier 2 inventories to file")
+        return 0
+    parent = None
+    if parent_identifier:
+        parent = gql("query($id: String!) { issue(id: $id) { id } }", {"id": parent_identifier})["issue"]["id"]
+    i = ids()
+    for domain, title, body in pending:
+        create_issue(i, title, body + tier2.block(domain, []), parent=parent)
+    print(f"Filed {len(pending)} Tier 2 inventories")
     return 0
 
 
@@ -222,7 +274,13 @@ def admission(issue: dict, guard: tier1.Guard, known: list[dict]) -> list[str]:
         return [f"the final audit waits for the queue to drain ({len(waits)} other open issues: {some(waits)})"] if waits else []
     if number in guard.registry["owner_issues"] or number in guard.registry["migration_issues"]:
         return []
-    ref = tier1.parse(issue["description"])
+    body = issue["description"] or ""
+    if tier2.MARKER in body:
+        tier2_ref = tier2.parse(body)
+        if tier2_ref is None or tier1.MARKER in body:
+            return ["no valid Tier 2 reference in its body"]
+        return tier2.problems(guard, issue["title"], **tier2_ref)
+    ref = tier1.parse(body)
     return ["no valid core reference in its body"] if ref is None else guard.problems(issue["title"], ref)
 
 
@@ -245,7 +303,7 @@ def audit() -> int:
         if problems := admission(issue, guard, current):
             bad += 1
             print(f"{issue['identifier']}\t{issue['state']['name']}\t{issue['title']}\n  - " + "\n  - ".join(problems))
-    print(f"{len(current)} open, {bad} may not run (max open {guard.registry['limits']['max_open']})")
+    print(f"{len(current)} open, {bad} may not run (Tier 1 filing limit {guard.registry['limits']['max_open']})")
     return REFUSED if bad else 0
 
 
@@ -320,12 +378,16 @@ def main() -> int:
     hand = sub.add_parser("handoff")
     hand.add_argument("--finished", metavar="MH-123")
     hand.add_argument("--dry-run", action="store_true")
+    seed = sub.add_parser("seed-tier2")
+    seed.add_argument("--parent", metavar="MH-123")
+    seed.add_argument("--dry-run", action="store_true")
     add = sub.add_parser("add")
     add.add_argument("--title", required=True)
     add.add_argument("--body-file", required=True)
     add.add_argument("--blocked-by")
     add.add_argument("--dry-run", action="store_true")
-    for option in ("--core-act", "--core-gap", "--core-finding", "--dependency"):
+    add.add_argument("--tier2-domain")
+    for option in ("--core-act", "--core-gap", "--core-finding", "--dependency", "--tier2-act"):
         add.add_argument(option, action="append", default=[])
     lead = sub.add_parser("park")
     for option in ("--issue", "--title", "--reason"):
@@ -334,6 +396,8 @@ def main() -> int:
     args = parser.parse_args()
     if args.command == "add":
         return add_issue(args)
+    if args.command == "seed-tier2":
+        return seed_tier2(args.parent, args.dry_run)
     if args.command == "check":
         return check_issue(args.issue)
     if args.command == "audit":
@@ -345,7 +409,7 @@ def main() -> int:
     current = issues({"state": {"name": {"in": [READY, RUNNING]}}})
     for issue in current:
         print(f"{issue['identifier']}\t{issue['state']['name']}\t{issue['title']}")
-    print(f"{len(current)} open (max {tier1.Guard().registry['limits']['max_open']}); an empty queue is the intended end")
+    print(f"{len(current)} open")
     return 0
 
 

@@ -19,7 +19,8 @@ do it), never "no defect" for what was not searched. Reread each tool hit agains
 
 ## Procedure: bulk and retrospective runs
 
-Paused outside Tier 1 (MH-2298): take only entries of core acts, and start no new sweep from the ledger.
+For Tier 1, take only entries of core acts. For Tier 2, take the batches identified by the domain inventory
+(`docs/tier2.md`).
 
 MH-509, MH-525 and any issue that takes its acts from `documentation/ledger/outstanding.jsonl`. Use a batch
 (`documentation/bulk/README.md`): write or reuse `documentation/bulk/<id>/batch.json`, run
@@ -65,9 +66,9 @@ Each technique gets one or more entries, each with its `provisions` and a `note`
 - `unsupported`: the material is there but no tool here takes it (a computed value, a measure against a measure,
   an open term, shares of two measures, a predicate with no proof shape). Not searched, so it is never reported as
   "no defect"; formalize it by hand when it matters, or leave it recorded.
-- `deferred`: not done in this issue; `issue` names the issue that will do it. If none covers it and the work is in Tier 1, file
-  one (`docs/roadmap.md`, "The bounded queue"); if it is not, or `queue.py add` refuses it, name MH-239, the final audit, which
-  reports it as not searched, and say so in the `note`.
+- `deferred`: not done in this issue; `issue` names the issue that will do it. File the next in-scope batch when none
+  covers it. In Tier 2, record any remaining out-of-scope work in the domain inventory and name its issue. In Tier 1,
+  MH-239 records what its scope left unsearched. Explain the limit in the `note`.
 
 Partial coverage is written as several entries of one technique (the schedules searched; the provisions
 `unsupported`; the rest `deferred`). Rules:

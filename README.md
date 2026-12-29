@@ -4,7 +4,8 @@ Finds contradictions in the legislation of Bosnia and Herzegovina (state, Federa
 Republika Srpska, Brčko District, cantons) and proves each one with a Lean 4 theorem.
 
 It runs unattended: the [agent runner](https://github.com/Mirza-Herdic/agent-runner) works one
-Linear issue at a time (team MH, label `BiH-Law`). The queue is bounded to Tier 1 and pauses when it is empty.
+Linear issue at a time (team MH, label `BiH-Law`). [Tier 2](docs/tier2.md) works through the domain inventories and
+their follow-ups. The runner pauses when its queue is empty.
 
 - **Results:** [searchable website](https://mirzaherdic.github.io/bih-law-lean/) (GitHub Pages, rebuilt on every push to `main` by `scripts/site/build.py`) · [FINDINGS.md](FINDINGS.md)
 - **How it works:** [docs/method.md](docs/method.md) (modules: [docs/method/](docs/method/README.md)) · proof templates: [docs/patterns.md](docs/patterns.md) · joint compliance: [docs/collective.md](docs/collective.md) · plan: [docs/roadmap.md](docs/roadmap.md) · ops: [docs/operations.md](docs/operations.md)

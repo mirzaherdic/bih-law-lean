@@ -12,6 +12,7 @@ from unittest import mock
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import tier1  # noqa: E402
+import tier2  # noqa: E402
 
 LABOUR = "fbih/zakon-o-radu"
 OUTSIDE = "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
@@ -279,6 +280,55 @@ class QueueTest(unittest.TestCase):
     def test_a_forged_block_is_refused(self):
         body = "x" + tier1.block(ref(acts=[LABOUR]))
         self.assertEqual(self.add("Find candidates: x", "--core-act", LABOUR, body=body)[0], 2)
+
+    def test_tier2_search_references_and_admission(self):
+        title = "Find candidates: police pay"
+        domain = json.loads((tier1.ROOT / "corpus" / OUTSIDE / "domains.json").read_text())["domains"][0]
+        self.assertEqual(self.add(title, "--tier2-domain", domain)[0], 2)
+        self.assertEqual(self.add(title, "--tier2-domain", "Invalid", "--tier2-act", OUTSIDE)[0], 2)
+        self.assertEqual(self.add(title, "--tier2-domain", domain, "--tier2-act", OUTSIDE, "--core-act", LABOUR)[0], 2)
+        self.assertEqual(self.add(title, "--tier2-domain", domain, "--tier2-act", OUTSIDE)[0], 0)
+        issue = self.linear.created[0]
+        self.assertEqual(tier2.parse(issue["description"]), {"domain": domain, "acts": [OUTSIDE]})
+        self.linear.put("MH-9000", title, description=issue["description"])
+        self.assertEqual(self.run_cli("check", "MH-9000")[0], 0)
+
+    def test_tier2_cross_check_keeps_the_blind_body(self):
+        title, blind = "Cross-check: BIH-0003", tier1.cross_check_issue.body(["BIH-0003"], FINDINGS)
+        domain = json.loads((tier1.ROOT / "corpus" / OUTSIDE / "domains.json").read_text())["domains"][0]
+        self.assertEqual(self.add(title, "--tier2-domain", "Forests", body=blind)[0], 2)
+        self.assertEqual(self.add(title, "--tier2-domain", domain, body=blind + "\nFirst proof details.")[0], 2)
+        self.assertEqual(self.add(title, "--tier2-domain", domain, body=blind)[0], 0)
+        self.assertNotIn("SECRET", self.linear.created[0]["description"])
+
+    def test_tier2_uses_active_or_tier2_duplicates_but_not_legacy_backlog(self):
+        title = "Ingest the current primary education acts, part 1"
+        self.linear.put("MH-9001", title, "Backlog", kind="backlog")
+        self.assertEqual(self.add(title, "--tier2-domain", "Education")[0], 0)
+        self.assertEqual(len(self.linear.created), 1)
+        self.linear.put("MH-9002", title, "Backlog", tier2.block("Education", []), "backlog")
+        self.assertIn("MH-9002 (Backlog)", self.add(title, "--tier2-domain", "Education")[1])
+        self.assertEqual(len(self.linear.created), 1)
+
+    def test_tier2_cross_check_partial_overlap_names_the_remaining_findings(self):
+        self.linear.put("MH-9001", "Cross-check: BIH-0001")
+        named = ["BIH-0001", "BIH-0002"]
+        blind = tier1.cross_check_issue.body(named, FINDINGS)
+        code, out = self.add("Cross-check: " + ", ".join(named), "--tier2-domain", "Labour", body=blind)
+        self.assertEqual(code, 2)
+        self.assertIn("blind batch for BIH-0002", out)
+        self.assertEqual(self.linear.created, [])
+
+    def test_tier2_seed_covers_all_domains_and_skips_an_existing_inventory(self):
+        domain = "Education"
+        self.linear.put("MH-2785", "Launch Tier 2", "Backlog", kind="backlog")
+        self.linear.put("MH-9001", f"Tier 2 inventory: {domain}", "Done", tier2.block(domain, []), "completed")
+        self.assertEqual(self.run_cli("seed-tier2", "--dry-run")[0], 0)
+        self.assertEqual(self.linear.created, [])
+        self.assertEqual(self.run_cli("seed-tier2", "--parent", "MH-2785")[0], 0)
+        self.assertEqual({tier2.parse(i["description"])["domain"] for i in self.linear.created},
+                         set(tier2.domains()) - {domain})
+        self.assertTrue(all(i["parentId"] == "blocker" for i in self.linear.created))
 
     def test_duplicates_on_a_later_page_and_in_the_backlog(self):
         for n in range(5):
