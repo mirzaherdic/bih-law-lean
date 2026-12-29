@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2788 · Tier 2 inventory of misdemeanours: 36 acts, 57 open candidates; public order laws of RS and Brčko and all implementing acts are missing; 14 batches filed (MH-2839 to MH-2852), 28 candidates stay open with the reason; the public order laws of Posavina and Zapadna Hercegovina get this domain (documentation/tier2/mh-2788.md)
 - 2026-12-29 · MH-2786 · Tier 2 inventory of constitutional law and elections (documentation/tier2/mh-2786.md): 42 acts, 74 open candidates, gazette act lists of the state, FBiH, RS and Kanton Sarajevo searched; 16 batches filed, MH-2864 to MH-2879 (9 ingests, 1 extraction, 5 candidate searches, 1 cross-check).
 - 2026-12-29 · MH-2787 · Tier 2 inventory of personal data (documentation/tier2/MH-2787.md): 14 legal orders, 20 open findings; 11 follow-ups filed (MH-2853 to MH-2863); 14 acts also tagged Personal data
 - 2026-12-29 · MH-2789 · Tier 2 inventory of criminal law and procedure (documentation/tier2/mh-2789.md): state of the main acts, missing laws and open findings per legal order; 18 batches filed (MH-2821 to MH-2838)
