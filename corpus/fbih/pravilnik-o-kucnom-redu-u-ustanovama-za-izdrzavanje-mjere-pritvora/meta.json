@@ -1,0 +1,29 @@
+{
+  "title": "Pravilnik o kućnom redu u ustanovama za izdržavanje mjere pritvora",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 57/03, 104/24",
+  "source_urls": [
+    "https://kpzptsa.gov.ba/file/pravilnik/6",
+    "https://web.archive.org/web/2025id_/https://fmpvs.gov.ba/wp-content/uploads/2025/01/Sluzbene%20novine%20FBiH%20104-24%20-%20Dopuna%20pravilnika%20o%20proizvodnjama.pdf",
+    "https://fmpvs.gov.ba/wp-content/uploads/2025/01/Sluzbene%20novine%20FBiH%20104-24%20-%20Dopuna%20pravilnika%20o%20proizvodnjama.pdf"
+  ],
+  "fetched_at": "2026-12-29T12:42:48Z",
+  "consolidated": false,
+  "articles": 93,
+  "notes": [
+    "Bylaw of the Federal Minister of Justice under čl. 161 of the Zakon o krivičnom postupku FBiH (35/03), of 3. 11. 2003, Službene novine Federacije BiH 57/03 (21. 11. 2003), in force on the eighth day after publication (čl. 93), amended by 104/24 (31. 12. 2024), in force on the eighth day after publication: a new čl. 2, by which detention may also be served in units elsewhere in BiH under an agreement. It replaced the rulebook 20/89 of SR BiH and an instruction on free visits (čl. 92).",
+    "Text: the PDF on the site of the prison in Sarajevo (kpzptsa.gov.ba), a retyped copy, not a gazette page. It has 57/03 without 104/24. Word breaks left inside lines were undone ('pritvore- nicima', 5 places).",
+    "104/24: gazette page 40 in three languages, posted by the Federal Ministry of Agriculture with its own rulebook from the same page (fmpvs.gov.ba, '… 104-24 - Dopuna pravilnika o proizvodnjama.pdf'); Bosnian version. Its articles are numbered 1 and 3, with no čl. 2, in the Bosnian and Croatian versions. The new čl. 2 numbers its paragraphs '(1)', '(2)' where the rest of the act numbers none, and no longer says that detention units are of the closed type.",
+    "Kept as printed: 'dragocijenosti' (čl. 13, 90), 'vrijedost' (čl. 40), 'na može' (čl. 42), 'liječnju' (čl. 49), 'staražar' (čl. 63); energy values in 'J.' (čl. 38, 41, 42), by their size kilojoules; čl. 32 names 'osoba iz stava 1. člana 31.', the doctor.",
+    "Amendment check: the act lists of Službene novine FBiH 2003-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-29, up to 101 issues of 2026): 57/03, 104/24, and no other act amending or repealing it. The matches included KUĆNO, PRITVOR. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 list no act and were not conclusive.",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana').",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-pravilnik-o-kucnom-redu-u-ustanovama-za-izdrzavanje-mjere-pritvora.json; every inserted text was found in the amending act's page): 104/24 čl. 1: replace_article čl. 2."
+  ],
+  "published": {
+    "issue": "57/03",
+    "date": "2003-11-21",
+    "source": "act list of Službene novine FBiH 57/03 on sluzbenilist.ba (gazette_toc.py, MH-2908)"
+  },
+  "paragraphs_by_position": true
+}

@@ -196,3 +196,16 @@ Acts: `fbih/zakon-o-imunitetu-federacije-bosne-i-hercegovine` (19/03)
   its para. 37 calls protection from arrest a 'proceduralni imunitet', the best argument for the wider reading.
 - **Searched for candidates in MH-1719** (`documentation/leads/mh-1719-immunity.md`): BIH-2288, the ministry sets the procedure and names the court (čl. 6 st. 2, 7 st. 1), which the Constitution leaves to laws.
   'Konačna' in čl. 6 st. 3 and 7 st. 2 means final for the ordinary courts: the same paragraph gives the appeal to the Constitutional Court of the Federation. The rulebook of 1/03 was not found.
+
+## Decrees on educational recommendations, the juvenile prison in Orašje and unfounded detention; house rules in detention; electronic monitoring (MH-2908)
+
+Acts: `fbih/uredba-o-primjeni-odgojnih-preporuka-prema-maloljetnicima`, `fbih/uredba-o-uspostavi-maloljetnickog-zatvora-u-orasju`,
+`fbih/uredba-o-jedinstvenim-kriterijima-za-naknadu-stete-zbog-neosnovanog-pritvora`,
+`fbih/pravilnik-o-kucnom-redu-u-ustanovama-za-izdrzavanje-mjere-pritvora`, `fbih/pravilnik-o-nacinu-provodjenja-elektronskog-nadzora`
+
+- **Compensation decree: not the text in force.** Without 7/21 and 85/26, of which only titles were found. Claim no defect in čl. 2, or from its silence on
+  house detention with electronic monitoring: by press reports these are what the two amendments change.
+- **Orašje decree** ends when a new law on the execution of sanctions is adopted (čl. 4); an amending law such as 39/24 is not one.
+- **Recommendations decree**: čl. 22 has two unnumbered paragraphs in the Bosnian text and five numbered ones in the Croatian. It applies from 7. 2. 2015,
+  before its publication on 11. 2. 2015 (čl. 53).
+- **House rules**: čl. 2 is the text of 104/24, the rest of 2003. Norms: MH-2967; candidate search: MH-2968.

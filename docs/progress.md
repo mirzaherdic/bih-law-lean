@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2908 · Ingested five FBiH bylaws: decrees on educational recommendations (11/15, 53 articles), the juvenile prison in Orašje (11/18, 6) and compensation for unfounded detention (6/13, 70/13, 5; 7/21 and 85/26 not found, so not the text in force), house rules in detention (57/03 with 104/24, found on a gazette page, 93), electronic monitoring (11/12, 18). Linter: no errors. Filed MH-2967 (norms) and MH-2968 (candidate search).
 - 2026-12-29 · MH-2927 · Norms of four Central Election Commission by-laws: candidacy rulebook 32/26 (91), portal instruction 31/24 (92), ballot-order lot 32/26 (26), media rulebook 32/26 (88); every paragraph and item read; candidate search filed
 - 2026-12-29 · MH-2922 · Ingested the Una-Sana law on declaring officials' property (17/22 with 10/23 and 20/24; earlier versions 17/22 and 7/21) and its decree on the Register (20/22 with 15/24; earlier version 20/22): 5 folders, 159 articles, 49 edits, no lint entries; judgment U-23/24 recorded; norms filed as MH-2975 and MH-2976
 - 2026-12-29 · MH-2925 · Extracted the norms of the public order laws of RS (111) and Brčko (102); every paragraph and item linked, no review record needed; candidate search is MH-2926

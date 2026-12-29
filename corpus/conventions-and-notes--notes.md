@@ -125,6 +125,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o krivičnom postupku Federacije BiH (MH-1289) | `notes/fbih--criminal-procedure.md` |
 | Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku FBiH (MH-1297) | `notes/fbih--criminal-procedure.md` |
 | Zakon o imunitetu Federacije BiH (MH-1706) | `notes/fbih--criminal-procedure.md` |
+| Decrees on educational recommendations, the juvenile prison in Orašje and unfounded detention; house rules in detention; electronic monitoring (MH-2908) | `notes/fbih--criminal-procedure.md` |
 | Zakon o zaštiti okoliša (MH-1629) | `notes/fbih--environment.md` |
 | Zakon o vodama (MH-1631) | `notes/fbih--environment.md` |
 | Zakon o zaštiti zraka (MH-1630) | `notes/fbih--environment.md` |

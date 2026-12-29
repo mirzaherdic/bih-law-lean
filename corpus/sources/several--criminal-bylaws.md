@@ -45,8 +45,8 @@ Left out: fees of the commissioners for work for the common good (6/16) and of t
 |---|---|---|---|
 | Educational recommendations for juveniles (juvenile law čl. 125) | Government decree 11/15, 53 articles; replaces 6/09 | `http://www.fbihvlada.gov.ba/bosanski/zakoni/2015/uredbe/4.html` (Croatian `4h.html`) | MH-2908 |
 | Juvenile prison in Orašje | Government decree 11/18 | `http://www.fbihvlada.gov.ba/bosanski/zakoni/2018/uredbe/3.html` | MH-2908 |
-| Compensation for unfounded detention (procedure law čl. 436) | Government decree 6/13, am. 70/13, 7/21, 85/26 | `http://www.fbihvlada.gov.ba/bosanski/zakoni/2013/uredbe/4.html` and `18.html`; **7/21 and 85/26 only as titles** in the registers of 2021 and 2026 | MH-2908 |
-| House rules in detention | 57/03, 93 articles, am. 104/24 | `https://kpzptsa.gov.ba/file/pravilnik/6`; **104/24 none** | MH-2908 |
+| Compensation for unfounded detention (procedure law čl. 436) | Government decree 6/13, am. 70/13, 7/21, 85/26 | `http://www.fbihvlada.gov.ba/bosanski/zakoni/2013/uredbe/4.html` and `18.html`; **7/21 and 85/26 only as titles** in the registers of 2021 and 2026 | MH-2908, ingested |
+| House rules in detention | 57/03, 93 articles, am. 104/24 | `https://kpzptsa.gov.ba/file/pravilnik/6`; 104/24 found by MH-2908 (below) | MH-2908, ingested |
 | Electronic monitoring (house imprisonment, leave, conditional release) | 11/12, 18 articles | `https://kpzptsa.gov.ba/file/pravilnik/5`; the gazette's page in Croatian: `https://pravosudje.ba/vstvfo-api/vijest/download/126372` | MH-2908 |
 | House rules of a prison (execution law čl. 100), one per prison | Sarajevo, October 2024, 110 articles; Zenica, 7. 12. 2017, 211 articles | `https://kpzptsa.gov.ba/file/pravilnik/4`; `https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf`. Tuzla's site has none; the sites of Mostar, Bihać, Orašje and Busovača did not answer | MH-2909 (ingested) |
 | Criteria for assignment to prisons | 29/21 | none | none |
@@ -95,3 +95,28 @@ The disciplinary rulebooks FBiH 10/15 and RS 101/10 were searched again at the s
   So the Minister treated the extended visits as a benefit the measure takes away, and the weekly visit as untouched. It is a lower act: evidence for a reading, and it cannot bind the law. MH-2910 read it with BIH-3677: the status stays.
 - **Brčko's rulebook** has two articles and sends juveniles held in an entity to that entity's rulebook.
 - Zenica's house rules leave juvenile prison to the juvenile law and its bylaws, so they add nothing.
+
+## FBiH decrees on juveniles and unfounded detention, house rules in detention, electronic monitoring (MH-2908)
+
+Recipe: `scripts/corpus/fbih_detention_juvenile_bylaws.py` (notes and repairs: `…_notes.py`). Read on 2026-12-29. No gazette page was read but
+those named here.
+
+| Act | Gazette (act list on sluzbenilist.ba) | Text | Compared with |
+|---|---|---|---|
+| Uredba o primjeni odgojnih preporuka prema maloljetnicima | 11/15 (11. 2. 2015) | Government's old register, `2015/uredbe/4.html`, a scan read by machine: about 45 slips undone | Croatian page `4h.html` |
+| Uredba o uspostavi maloljetničkog zatvora u Orašju | 11/18 (14. 2. 2018) | The same, `2018/uredbe/3.html` | `3h.html` |
+| Uredba o … naknade zbog neosnovanog pritvora | 6/13 (23. 1. 2013), 70/13 (11. 9. 2013) | The same, `2013/uredbe/4.html`, `18.html` | no Croatian page (404) |
+| Pravilnik o kućnom redu u ustanovama za izdržavanje mjere pritvora | 57/03 (21. 11. 2003), 104/24 (31. 12. 2024) | `kpzptsa.gov.ba/file/pravilnik/6`; 104/24: gazette page 40 | the amendment's three language versions |
+| Pravilnik o načinu provođenja elektronskog nadzora | 11/12 (8. 2. 2012) | `kpzptsa.gov.ba/file/pravilnik/5` | gazette pages 5–6 in Croatian, `pravosudje.ba/vstvfo-api/vijest/download/126372` |
+
+- **104/24 found**: the Federal Ministry of Agriculture posted its own rulebook as whole gazette pages, and the amendment of the house rules ends on the first of
+  them: `https://fmpvs.gov.ba/wp-content/uploads/2025/01/Sluzbene%20novine%20FBiH%20104-24%20-%20Dopuna%20pravilnika%20o%20proizvodnjama.pdf`. The
+  site's certificate chain is incomplete for the runner; the Internet Archive has the file. **A way to find other short acts**: search the web for the
+  gazette number, and look in the files of the bodies whose acts stand beside it in the same issue.
+- **7/21 and 85/26 not found** (compensation for unfounded detention): the Government's registers of 2021 and 2026 name them without a link; web searches,
+  also limited to `fbihvlada.gov.ba`, `fmp.gov.ba`, `fmf.gov.ba` and `pravosudje.ba`, gave press reports only. By those, 7/21 adds a paragraph with
+  20 KM a day for house detention with electronic monitoring, and 85/26 raises the 60 KM of čl. 2 to 80 KM. A lead, not a text. The Internet Archive's index
+  did not answer that day.
+- **Amendment check**: act lists of Službene novine FBiH 2003–2026 (`gazette_toc.py`, matches PRITVOR, ELEKTRONSK…NADZ, ODGOJN…PREPORUK, MALOLJETNI,
+  NEOSNOVAN, KUĆNO, KRIVIČNIH SANKCIJA), to issue 101/26: no amendment but those named. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 stay
+  not conclusive. No new law on the execution of criminal sanctions was adopted (39/24 amends the old one), so the decree 11/18 has not ended by its čl. 4.

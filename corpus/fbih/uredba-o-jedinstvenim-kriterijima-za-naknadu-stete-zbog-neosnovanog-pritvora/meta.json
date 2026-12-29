@@ -1,0 +1,28 @@
+{
+  "title": "Uredba o utvrđivanju i primjeni jedinstvenih kriterija za zaključivanje Sporazuma, odnosno sudske nagodbe o postojanju štete, vrsti i visini naknade zbog neosnovanog pritvora, odnosno neosnovanog lišenja slobode",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 6/13, 70/13",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2013/uredbe/4.html",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2013/uredbe/18.html"
+  ],
+  "fetched_at": "2026-12-29T12:42:45Z",
+  "consolidated": false,
+  "articles": 5,
+  "notes": [
+    "**Not the text in force.** Bylaw of the Government of FBiH under čl. 436 st. 2 of the Zakon o krivičnom postupku FBiH, of 16. 1. 2013, Službene novine Federacije BiH 6/13 (23. 1. 2013), in force the day after publication, with 70/13 (11. 9. 2013, čl. 4). Two later amendments have no text that could be found: 7/21 (27. 1. 2021, a supplement, 'Uredba o dopuni') and 85/26 (3. 11. 2026, 'Uredba o izmjeni').",
+    "What the press says of them, as a lead only: 7/21 adds a paragraph setting 20 KM a day for unfounded house detention with electronic monitoring (paragraf.ba news of 25. 1. 2021, quoting the Government's site); 85/26 raises the 60 KM a day of čl. 2 to 80 KM (several portals, November 2026). **No defect may be claimed in čl. 2, or from a silence on house detention, on this text**; which other articles they touch is not known.",
+    "Text: the Government of FBiH's old register of decrees, Bosnian page, its machine-read copy of the decree as published, not a gazette page. It has no Croatian page. Scanning slips undone: 'Član l.', 'stava l.'. The gazette pages were not read.",
+    "Kept as printed: čl. 1 'odnosne' (twice) for 'odnosno'. 70/13 cites the decree's title without 'neosnovanog pritvora, odnosno'.",
+    "Amendment check: the act lists of Službene novine FBiH 2003-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-29, up to 101 issues of 2026): 6/13, 70/13, 7/21, 85/26, and no act repealing it. The Government's registers of 2021 and 2026 name 7/21 and 85/26 without a link. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 list no act and were not conclusive.",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana').",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-uredba-o-jedinstvenim-kriterijima-za-naknadu-stete-zbog-neosnovanog-pritvora.json; every inserted text was found in the amending act's page): 70/13 čl. 1: replace_article čl. 4."
+  ],
+  "published": {
+    "issue": "6/13",
+    "date": "2013-01-23",
+    "source": "act list of Službene novine FBiH 6/13 on sluzbenilist.ba (gazette_toc.py, MH-2908)"
+  },
+  "paragraphs_by_position": true
+}
