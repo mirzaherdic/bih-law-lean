@@ -1,3 +1,4 @@
+import BihLaw.Lint.Generated.BrckoPravilnikOPrimjeniVaspitnihPreporukaPremaMaloljetnimUci
 import BihLaw.Lint.Generated.BrckoZakonOIzvrsnomPostupkuBrckoDistriktaBosneIHercegovine
 import BihLaw.Lint.Generated.BrckoZakonOLikvidacionomPostupku
 import BihLaw.Lint.Generated.BrckoZakonOObrazovanjuOdraslihUBrckoDistriktuBosneIHercegovi

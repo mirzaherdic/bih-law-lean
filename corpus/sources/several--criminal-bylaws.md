@@ -78,14 +78,14 @@ The prison in Doboj publishes its director's instructions on visits and parcels 
 | Bylaw | In force | Official text | Batch |
 |---|---|---|---|
 | Work for the common good (execution law čl. 60) | 4/12 | gazette pages: `https://pravosudje.ba/vstvfo-api/vijest/download/138003` | MH-2911 |
-| Special obligations of juveniles | 29. 10. 2012 | `…/download/79513` (Latin), `79514` (Cyrillic) | MH-2911 |
+| Special obligations of juveniles | 29. 10. 2012, gazette issue not established | `…/download/79513` (Latin), `79514` (Cyrillic) | MH-2911 |
 | Educational recommendations | 1/13 (29. 10. 2012) | `…/download/79515`, `79516`; end of it on the gazette page `138020` | MH-2911 |
 | Discipline of juveniles | 1/13 (29. 10. 2012), two articles | `…/download/79518`, `79519` | MH-2911 |
 | Costs of keeping seized property | decision of the Judicial Commission | `…/download/79676`, a scan without a text layer; belongs with the law on confiscation (MH-2827) | left out |
 | Costs of criminal procedure (procedure law čl. 192) | not established | none: a search result names a decision amending a "decision on compensation of costs of criminal procedure" on the Commission's old site `pkbd.ba`; that address now shows the new site's front page, and its lists do not have the decision | none |
 | Criminal records, electronic monitoring, DNA, house rules, assignment | none in the Commission's lists | sentences and detention are carried out in the entities' institutions (execution law čl. 13, 23), so the entities' rules on life in prison reach these persons. Its gazette's act list was not searched, only the Commission's lists | none |
 
-Left out: fees of commissioners (1/13, `138020`), programme of education (`79521`), court police.
+Ingested too: the commissioners' choice and work (1/13, `138020`; `corpus/sources/brcko--criminal-law.md`, MH-2911). Left out: fees of commissioners (1/13, `138020`), programme of education (`79521`), court police.
 
 ### What this gives for the discipline of juveniles (BIH-2161, 3676, 3677)
 

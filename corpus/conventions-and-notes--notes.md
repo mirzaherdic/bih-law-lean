@@ -277,7 +277,6 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o prekršajima Brčko distrikta BiH (MH-98) | `notes/brcko.md` |
 | Zakon o prekršajima Brčko distrikta BiH: norms (MH-100) | `notes/brcko.md` |
 | Zakon o stečaju and Zakon o likvidacionom postupku: norms (MH-2321) | `notes/brcko.md` |
-| Krivični zakon and the law on children and juveniles in criminal proceedings (MH-2315) | `notes/brcko.md` |
 | Porodični zakon Brčko distrikta BiH (MH-2319) | `notes/brcko.md` |
 | Zakon o upravnim sporovima Brčko Distrikta BiH (MH-2316) | `notes/brcko.md` |
 | Zakon o vanparničnom postupku Brčko distrikta BiH (MH-2324) | `notes/brcko.md` |
@@ -286,9 +285,11 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Strike and safety at work in Brčko District (MH-2325) | `notes/brcko.md` |
 | Zakon o slobodi pristupa informacijama u Brčko distriktu BiH (MH-2331) | `notes/brcko.md` |
 | Zakon o zaštiti lica s mentalnim poremećajima (MH-2456) | `notes/brcko.md` |
-| Zakon o krivičnom postupku Brčko distrikta BiH (MH-94) | `notes/brcko.md` |
 | Zakon o registraciji poslovnih subjekata u Brčko distriktu BiH: norms (MH-81) | `notes/brcko.md` |
 | Zakon o preduzećima Brčko distrikta BiH: norms (MH-2574) | `notes/brcko.md` |
-| Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera Brčko distrikta BiH: norms (MH-2620) | `notes/brcko.md` |
-| Witness protection, confiscation, pardon, amnesty, register of convicted persons (MH-2827) | `notes/brcko.md` |
 | Elections, political organisations, party financing, immunity, deputies (MH-2869) | `notes/brcko.md` |
+| Krivični zakon and the law on children and juveniles in criminal proceedings (MH-2315) | `notes/brcko--criminal-law.md` |
+| Zakon o krivičnom postupku Brčko distrikta BiH (MH-94) | `notes/brcko--criminal-law.md` |
+| Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera Brčko distrikta BiH: norms (MH-2620) | `notes/brcko--criminal-law.md` |
+| Witness protection, confiscation, pardon, amnesty, register of convicted persons (MH-2827) | `notes/brcko--criminal-law.md` |
+| Bylaws of the Judicial Commission: work for the common good, juveniles (MH-2911) | `notes/brcko--criminal-law.md` |

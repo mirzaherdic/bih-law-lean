@@ -12,7 +12,7 @@ Every section of the source records in this directory and the files that hold it
 | Company bylaws: the dependency check (MH-80) | `fbih--business` |
 | Civil procedure and enforcement laws (MH-85) | `state--courts-and-officials`, `fbih--environment`, `brcko` |
 | Civil procedure bylaws: the dependency check (MH-86) | `state--courts-and-officials` |
-| Criminal procedure and execution of sanctions (MH-92) | `state`, `rs`, `brcko` |
+| Criminal procedure and execution of sanctions (MH-92) | `state`, `rs`, `brcko--criminal-law` |
 | Criminal procedure bylaws: the dependency check (MH-93) | `fbih--criminal-law-and-registers` |
 | Misdemeanour law (MH-98) | `rs`, `brcko` |
 | Misdemeanour bylaws: the dependency check (MH-99) | `fbih--criminal-law-and-registers` |
@@ -353,7 +353,7 @@ Every section of the source records in this directory and the files that hold it
 | Zeničko-dobojski kanton: Constitution (MH-2312) | `canton-zenicko-dobojski` |
 | Criminal code of BiH (MH-2313) | `state--criminal-law` |
 | RS Criminal Code, the whole act (MH-2314) | `rs` |
-| Criminal code and juvenile justice law (MH-2315) | `brcko` |
+| Criminal code and juvenile justice law (MH-2315) | `brcko--criminal-law` |
 | Juvenile justice law (MH-2315) | `rs--criminal-law` |
 | Administrative disputes (MH-2316) | `rs--administration`, `brcko` |
 | Court of BiH law and Rules of the Constitutional Court (MH-2317) | `state--courts-and-officials` |
@@ -386,7 +386,7 @@ Every section of the source records in this directory and the files that hold it
 | Witness protection, pardon, amnesty, register of sexual offenders (MH-2824) | `fbih--pardon-amnesty-and-witnesses` |
 | Confiscation of property derived from crime; corruption, organised and economic crime (MH-2825) | `rs--criminal-law` |
 | Pardon, amnesty, register of sexual offenders against children, witness protection (MH-2826) | `rs--criminal-law` |
-| Witness protection, confiscation, pardon, amnesty, register of convicted persons (MH-2827) | `brcko` |
+| Witness protection, confiscation, pardon, amnesty, register of convicted persons (MH-2827) | `brcko--criminal-law` |
 | Laws on free legal aid and free defence in criminal proceedings (MH-2828) | `several--legal-aid` |
 | State laws on pardon and amnesty (MH-2828) | `several--legal-aid` |
 | Criminal procedure, juvenile and execution of sanctions bylaws (MH-2829) | `several--criminal-bylaws` |
@@ -420,6 +420,7 @@ Every section of the source records in this directory and the files that hold it
 | FBiH decrees on juveniles and unfounded detention, house rules in detention, electronic monitoring (MH-2908) | `several--criminal-bylaws` |
 | House rules of the prisons in Sarajevo and Zenica (MH-2909) | `fbih--prisons` |
 | House rules for prison sentences and for the correctional home for juveniles (MH-2910) | `rs--criminal-law` |
+| Bylaws of the Judicial Commission: work for the common good, juveniles (MH-2911) | `brcko--criminal-law` |
 | Central database and official records on foreigners (MH-2917) | `state--registers-and-travel` |
 | Security agencies and technical protection (MH-2920) | `fbih--security-agencies` |
 | Kanton Sarajevo: law and decree on the register of officials' property (MH-2921) | `canton-sarajevo--constitution-and-government` |

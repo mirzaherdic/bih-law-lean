@@ -3,6 +3,9 @@
 Notes on single acts (or a few acts) of this legal order. The general rules are in `corpus/README.md`; the conventions for kinds of act in
 `corpus/conventions/`. Each section names its acts' directories under `corpus/`.
 
+Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`corpus/notes/brcko--criminal-law.md`: criminal code, criminal procedure, execution of sanctions, juveniles, pardon, witnesses, their bylaws.
+
 ## Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75)
 
 Acts: `brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine`, `brcko/zakon-o-porezu-na-dobit`, `brcko/zakon-o-porezu-na-dohodak`
@@ -65,31 +68,6 @@ Acts: `brcko/zakon-o-stecaju`, `brcko/zakon-o-likvidacionom-postupku`
     Čl. 19 st. 2 caps the trustee's liability at five times the reward, čl. 45 st. 4 has no cap. Čl. 50 st. 4 sets the decision aside on any appeal, without examining it.
     Čl. 54 st. 1 (30 days for claims) and čl. 27 st. 2 tač. c (30 days) agree; čl. 22 st. 2 starts the time limit for an appeal five working days after publication, čl. 50 st. 3 on it.
   - The liquidation law ends the Zakon o stečaju, prinudnom poravnanju i likvidaciji 1/02 (čl. 60) as does the bankruptcy law (čl. 298): the same issue 16/19.
-
-## Krivični zakon and the law on children and juveniles in criminal proceedings (MH-2315)
-
-Acts: `brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine` (K), `brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine` (M)
-
-- **Norms**: K 1,187, M 850, every paragraph and item read. The wording started from the norms of the parallel FBiH act (MH-1303 and later); every
-  provision whose text differs was read against the Brčko text and rewritten, and each penalty value was parsed from the Brčko text itself.
-  Conventions: `corpus/conventions/criminal-law.md`, `criminal-procedure.md`.
-- **Numbering**: K numbers its articles about three to six lower than the FBiH code (theft 280, not 286). K čl. 43a and 43b number paragraphs '1)', which
-  the corpus reads as items (`čl. 43b tač. 5`). In K čl. 302 and 387 one paragraph has no number; its norm is on the article or on the paragraph before.
-- **Read as printed**: K čl. 201 st. 6 'zatvora najmanje deset' without a unit (read as years); čl. 267a st. 2 '100.0000 KM' (no threshold value is
-  recorded); čl. 2 st. 12, 49 st. 2, 125a st. 5, 368 and 394 cite a paragraph or article the text no longer has there.
-- **Leads** (seen at extraction; searched in MH-2347, `documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md`):
-  - K čl. 14 st. 2 applies the general part to juveniles unless a law says otherwise, čl. 10 sends them to M; after 14/24 'child' is everyone under 18 while
-    čl. 10, 14, 167 and 202 keep 'maloljetnik', which čl. 2 no longer defines. čl. 167 st. 2 (juvenile: 1 to 10 years) and st. 3 (child: at least 5 years) then cover the same persons.
-    The definitions 14/24 čl. 1 replaced, as printed in 19/20 (the register's PDF, read again in MH-2645): čl. 2 st. 13 'Dijete je, u smislu ovog zakona, lice koje nije
-    navršilo 14 godina života.', st. 14 'Maloljetnik je, u smislu ovog zakona, lice koje nije navršilo 18 godina života.' (no lower age, unlike M čl. 2 st. 3). 14/24 struck
-    'maloljetnik' from čl. 177, 216, 233 and 339 and others and left it in čl. 167 and 202 (BIH-3639).
-  - K čl. 207a (trafficking in persons, at least 5 years) and 207b (children, at least 10 years); čl. 207a st. 4 (use of a victim's services, 6 months to
-    5 years) and 207b st. 3 (10 to 20 years); čl. 207b st. 3 next to 207h st. 2 (sexual services of a child from 15, 6 months to 5 years).
-  - K čl. 218 st. 1 and st. 2 (domestic violence; the same penalty with and without a common household), st. 6 next to čl. 163 st. 2.
-  - K čl. 49 st. 2 cites the definition of hatred at čl. 2 st. 37 (nuclear material); it is st. 42. čl. 127 st. 3 cites čl. 11 for conditions that are in čl. 13.
-    čl. 64 st. 2 cites čl. 62 st. 2 and 3 for the two-year limit of st. 1. čl. 368 punishes under čl. 369 'Krivotvorenje isprave', which is čl. 367.
-  - K čl. 213 st. 1 (extramarital union with a child under 16) next to čl. 207d st. 9 and the marriage age of the District's family law.
-  - M čl. 162 st. 4 cites čl. 163 st. 4 for an age limit that stands in st. 6.
 
 ## Porodični zakon Brčko distrikta BiH (MH-2319)
 
@@ -179,19 +157,6 @@ Acts: `brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima` (12/06); 48 norms, o
   čl. 38 st. 2 has the commission sit 'jedanput mjesečno a najmanje jedanput u šest mjeseci'.
 - **Searched in MH-2456** (`documentation/leads/mh-2456-mental-disorders.md`): BIH-3827 (čl. 25 with čl. 24). Not searched: čl. 32 and 33 against the criminal laws; the articles outside placement.
 
-## Zakon o krivičnom postupku Brčko distrikta BiH (MH-94)
-
-Acts: `brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine`
-
-- **Norms.** 1,863, all 411 articles with text (čl. 340–374 are repealed); every paragraph and item is linked. The wording started from the norms of the parallel state act, some from the FBiH one; every provision whose text differs was
-  read against the Brčko text and rewritten. Conventions: `corpus/conventions/criminal-procedure.md`.
-- **Read as printed**: čl. 126b begins with paragraph (3); čl. 72 st. 3 says twice that the data stay sealed, once until the court's 'potvrda', once until its 'naredba' (one norm each).
-- **Leads** (seen at extraction, not judged; for MH-96):
-  - čl. 34 st. 1: the chief prosecutor decides on the exclusion of prosecutors; st. 2: 'O izuzeću tužioca odlučuje kolegij Tužilaštva'. Two bodies for the same person, unless 'tužilac' in st. 2 is only the chief prosecutor.
-  - čl. 72 st. 3: sealed until the court's confirmation or its order (above).
-  - čl. 226 st. 3: the chief prosecutor sets a new limit of at most 15 days, while the next sentence speaks of a 'obavezujuće uputstvo' that the paragraph does not provide for.
-  - čl. 157 st. 4 and 186 st. 3 name the 'vijeće apelacionog odjeljenja', which čl. 23 does not have (the Appellate Court decides on appeals).
-
 ## Zakon o registraciji poslovnih subjekata u Brčko distriktu BiH: norms (MH-81)
 
 Act: `brcko/zakon-o-registraciji-poslovnih-subjekata-u-brcko-distriktu-bosne-i-hercegovine`
@@ -230,55 +195,6 @@ Act: `brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine` (consolidat
     likvidacionom postupku; the eight days to report a change (čl. 19), the data and documents of čl. 157 and 346, and the liquidation entries with the law on registration; the fines of čl. 432 to 438 with the
     limits of the Zakon o prekršajima; bank exceptions (čl. 182, 186) with the Zakon o bankama.
   - **With the entities:** minimum capital (čl. 136, 343), when a supervisory board is mandatory (čl. 202), and the size classes of companies (čl. 32) with the FBiH and RS company and accounting laws.
-
-## Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera Brčko distrikta BiH: norms (MH-2620)
-
-Act: `brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine` (31/11, no amendment in the register)
-
-- **Norms**: 247, every paragraph and list item. Conventions: `corpus/conventions/criminal-law.md` (MH-1315, MH-2620). The items of čl. 28 st. 1 are printed '1.', so each ground is a further norm on the paragraph
-  (`#cl-28-1.2` to `.10`), with its longest period from st. 2; item lj of čl. 2 stands on the article.
-- **Reading.** 'Sud' is the Basic Court (čl. 2 tač. i), 'zavod' an institution of an entity (tač. d), 'ministarstva pravde' those of RS and FBiH (tač. l). The District has no prison of its own in this law: life in the
-  institution follows the entity's law (čl. 3 st. 5), and what this law leaves out follows the state law (čl. 78). Read both before calling a missing rule a gap. Where a paragraph in the passive names nobody, the norm says so.
-- **References that do not fit, as printed** (in the norms' conditions): čl. 43 st. 2 sends the content of the director's proposal to čl. 40 (it is in čl. 42); čl. 46 st. 1 speaks of the Commission's decision 'iz člana 43'
-  (čl. 44); čl. 55 st. 1 of documentation 'iz člana 52' (čl. 54).
-- **Leads for the candidate search (MH-2623)**, read in the text but not searched or decided. BIH-3523 (čl. 46 st. 1 against the administrative procedure law) is already rejected.
-  - Within the act: postponement for illness lasts as long as the illness, and for a pardon until the decision (čl. 28 st. 2), but all grounds together at most 12 months except item 7 (čl. 29 st. 9). A request on a ground that
-    arises after the three days is allowed only for illness (čl. 29 st. 2), not for a death in the family. Čl. 29 st. 4 names no body for the evidence of item 9. Čl. 3 st. 2 gives the convicted person the choice of entity;
-    čl. 37 lets a transfer be asked only after half of the sentence. Čl. 37 st. 5 sends the appeal from the president of the Judicial Commission to the Commission. Čl. 36 st. 3 names no appeal body. Čl. 40 st. 5 speaks of
-    substitutes no provision appoints. Čl. 39 and 42 st. 4 item 6 ('prijedlog za izmještanje') may be left over from another text. Čl. 1 st. 4 executes sanctions of the Court of BiH and the entity courts under this law, čl. 48 their
-    conditional release under the state law.
-  - With the Krivični zakon: conditional release after half, exceptionally a third, of the sentence, three fifths of long-term imprisonment (KZ čl. 45), while the director must propose it only near two thirds (čl. 43 st. 1);
-    čl. 49 (the director, after 4/5). Psychiatric treatment may go with a suspended sentence (KZ čl. 74 st. 2), but čl. 61 has a rule only for prison and community service. Community service: KZ čl. 44 st. 7 and čl. 60.
-  - With the Zakon o krivičnom postupku: čl. 4 st. 1 and 5 begin detention, too, when the decision is final, while an appeal against extending detention does not suspend it (ZKP čl. 135); st. 2 leaves out detention where it allows an
-    earlier start. Wanted notice (čl. 25 st. 10, 26 st. 3; ZKP čl. 425) and supervision of detention (čl. 19; ZKP čl. 146) agree.
-  - With the juvenile law of the District: čl. 73 lets educational measures begin before the decision is final; its čl. 133 st. 1 wants finality unless that law says otherwise. It is likely the special law; its čl. 134
-    (supervision by the judge) agrees with čl. 74, and its čl. 133 st. 2 names the guardianship body, which this law does not.
-  - With the state law: its čl. 1 st. 6 executes sanctions of the Court of BiH under itself also in an entity institution, čl. 1 st. 4 here under this law; its čl. 202 on who decides conditional release of prisoners of
-    other courts, beside čl. 48.
-
-## Witness protection, confiscation, pardon, amnesty, register of convicted persons (MH-2827)
-
-Acts: `brcko/zakon-o-zastiti-svjedoka-pod-prijetnjom-i-ugrozenih-svjedoka-brcko-distrikta-bosne-i-hercegovine` (W), `brcko/zakon-o-oduzimanju-nezakonito-stecene-imovine` (C),
-`brcko/zakon-o-posebnom-registru-lica-pravosnazno-osudjenih-za-krivicna-djela-spolnog-zlostavljanja-i-iskoristavanja-djeteta` (R), `brcko/zakon-o-pomilovanju-brcko-distrikta-bih` (P), `brcko/zakon-o-amnestiji` (A)
-
-- **W refers to old article numbers.** čl. 2 st. 1 cites čl. 83 of the criminal procedure law as of 2007; the consolidated text 33/13 in the corpus still has the right to refuse testimony there.
-- **C čl. 16** numbers its paragraphs '1)' and '2)'; they are two entries (`čl. 16 st. 1`, `st. 2`). C čl. 30 st. 1 and W čl. 4 have paragraphs without a number.
-- **A can still apply** (reasons in its `meta.json`). Its čl. 6 cites the procedure law 7/00, which 10/03 repealed.
-- **Leads** seen at ingest, not searched:
-  - C čl. 3 st. 5 (the court acts on the prosecutor's proposal) and st. 6 (without one it decides on its own motion).
-  - C čl. 22 st. 2 (action within a year, on acquittal or refusal of the proposal) next to čl. 29 st. 4 and 5 (claim to the service first, then an action 'in line with čl. 22').
-  - C čl. 13 st. 5 (a natural person who ignores the order: up to three months in prison) next to the criminal procedure law's rules on such orders.
-  - C and the criminal code's chapter on confiscation of gain; C čl. 4 st. 2 gives C priority.
-  - W čl. 16 st. 1 (the court, since 8/07) next to čl. 15 st. 4 (a panel of three named by the president of the court).
-  - W čl. 17 st. 1 (appeal within seven days of the decision) next to čl. 16 st. 3 (the parties are told of it within three days).
-  - R čl. 5 st. 2 (data kept for good, never deleted) next to deletion of a conviction in the criminal code and by pardon (P čl. 4 tač. d, čl. 7).
-  - R čl. 3 st. 1 lists offences 'against children and juveniles', though after 14/24 the code defines a child as anyone under 18.
-  - R čl. 15 st. 1 fines the 'responsible person' of čl. 6, who is an official of the court or the institution; its ranges next to the misdemeanour law's limits.
-  - P čl. 13 st. 2 cites tač. a and c for a request to delete a conviction, so a request can go on after the convicted person's death.
-- **Norms** (MH-2880): complete, 452 (W 84, C 202, R 65, P 83, A 18), written by `scripts/corpus/brcko_criminal_special_norms.py`; every paragraph and item has a norm.
-  - 'Sud' in C is the Basic Court (čl. 2 tač. g): the norms say `court (sud)`, and `Basic Court (Osnovni sud)` where the article does. C čl. 30's first paragraph has no number: its norm is on `čl. 30`.
-  - W čl. 12 st. 7: the court 'ukida' the decision on the prosecutor's proposal, a duty; under st. 6 it may, of its own motion or on the defence's proposal.
-  - C čl. 17 st. 7 opens the appeal against the decision of st. 4 (extending or revoking the measure, or the same decision of st. 3 with its time): the text is not clear which.
 
 ## Elections, political organisations, party financing, immunity, deputies (MH-2869)
 
