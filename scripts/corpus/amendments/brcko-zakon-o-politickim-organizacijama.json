@@ -1,0 +1,63 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "19/07 čl. 1",
+  "article": "čl. 20",
+  "paragraph": 3,
+  "expect": "Rješenje kojim",
+  "text": "Rješenje kojim je odlučeno o zahtjevu za upis dostavlja se podnosiocu zahtjeva i tužiocu Distrikta."
+ },
+ {
+  "op": "replace_article",
+  "by": "19/07 čl. 2",
+  "article": "čl. 22",
+  "expect": "U postupku",
+  "paragraphs": [
+   "U postupku registracije političkih organizacija shodno se primjenjuju odredbe Zakona o registraciji poslovnih subjekata u Brčko distriktu BiH (\"Službeni glasnik Brčko distrikta BiH\", broj: 15/05)."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "19/07 čl. 3",
+  "article": "čl. 24",
+  "paragraph": 2,
+  "expect": "Zahtjev za brisanje",
+  "text": "Zahtjev za brisanje političke organizacije, zbog razloga iz tačke 3 prethodnog člana podnosi tužilac."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "19/07 čl. 4",
+  "article": "čl. 25",
+  "paragraph": 2,
+  "expect": "Postupak za zabranu",
+  "text": "Postupak za zabranu rada političke organizacije pokreće se na zahtjev tužioca, a odluku o zahtjevu donosi registarski sud."
+ },
+ {
+  "op": "replace_article",
+  "by": "19/07 čl. 5",
+  "article": "čl. 26",
+  "expect": "Ako je podnesen",
+  "paragraphs": [
+   "Ako je podnesen zahtjev za zabranu rada političke organizacije, sud će u roku od 8 dana održati pretres na koji će pozvati tužioca i predstavnika političke organizacije.",
+   "Pretres će se održati i ako se jedna od uredno pozvanih strana ne odazove pozivu, a na to je izričito upozorena."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "19/07 čl. 6",
+  "article": "čl. 27",
+  "expect": "Ako ovim",
+  "paragraphs": [
+   "Ako ovim zakonom nije drugačije određeno, u postupku zabrane rada političke organizacije se shodno primjenjuju odgovarajuće odredbe Zakona o krivičnom postupku (\"Službeni glasnik Brčko distrikta BiH\", brojevi: 10/03, 48/04, 6/05 i 12/07)."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "2/08 čl. 1",
+  "article": "čl. 28",
+  "expect": "Političke organizacije",
+  "paragraphs": [
+   "Političke organizacije se finansiraju u skladu sa Zakonom o finansiranju političkih stranaka iz budžeta Brčko distrikta BiH."
+  ]
+ }
+]

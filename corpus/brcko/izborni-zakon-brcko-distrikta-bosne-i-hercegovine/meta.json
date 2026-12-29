@@ -1,0 +1,33 @@
+{
+  "title": "Izborni zakon Brčko distrikta Bosne i Hercegovine",
+  "jurisdiction": "brcko",
+  "rank": "law",
+  "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 43/08, 49/18",
+  "source_urls": [
+    "https://skupstinabd.ba/3-zakon/ba/Izborni%20zakon%20Brc--ko%20Distrikta/001%2017-08%20Izborni%20zakon%20Brcko%20distrikta%20BiH-Sl.glasnik%20BDBIH.pdf",
+    "https://skupstinabd.ba/3-zakon/ba/Izborni%20zakon%20Brc--ko%20Distrikta/002%2043-08%20Zakon%20o%20izmjenama%20i%20dopunama%20Izbornog%20zakona%20Brcko%20distrikta%20BiH.pdf",
+    "https://skupstinabd.ba/3-zakon/ba/Izborni%20zakon%20Brc--ko%20Distrikta/003%2049-18%20Zakon%20o%20izmjenama%20%20i%20dopunama%20%20Izbornog%20zakona%20BOS.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/IZ_BRCKO_DISTRIKT-BOS.PDF",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/DOC010_IzBrC.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/BD/Izmjene_Izbornog_zakona_Brcko_distrikta-bos.pdf",
+    "https://skupstinabd.ba/index.php/ba/zakon.html?lang=ba&id=/Izborni%20zakon%20Brc--ko%20Distrikta"
+  ],
+  "fetched_at": "2026-12-29T10:04:10Z",
+  "consolidated": false,
+  "articles": 47,
+  "notes": [
+    "Election law of the Brčko District of BiH: Aneks II of the Supervisor's order of 6 May 2008, Službeni glasnik Brčko distrikta BiH 17/08 of 13 May 2008. The heading of the annex says 'koji stupa na snagu 6. maja 2008. godine'; no article sets the day of entry into force. It repealed the election law 20/03 (čl. 10.1).",
+    "Not an official consolidated text: 17/08 with 43/08 (Aneks I of the Supervisor's order of 24 October 2008) and 49/18 (30 October 2018, 01-02-463/18, gazette of 1 November 2018, in force on the next day). Text: the Assembly's register of laws (skupstinabd.ba), Bosnian edition, read 2026-12-29; its Croatian and Serbian folders name no later act. The District's gazette has no free act lists, so an act the register lacks cannot be excluded.",
+    "Checked against the gazette: scans of 17/08 (pages 561-565) and 49/18 on izbori.ba, read as images; the izbori.ba copy of 43/08 is a scan of the annex and has the same five articles as the register's. 43/08 has no article on its entry into force, and the day of its publication is not known.",
+    "How 43/08 was read: čl. 3 replaces words 'u članu 2.2, stavu 2' that stand only in st. 1 (the Croatian edition names the same paragraph); the change is made in st. 1, where the words are. Its new words 'Centralne izborne komisija BiH' are kept as printed. In čl. 2.4 the items after the deleted item 3 are renumbered 3 to 11.",
+    "Articles are numbered per chapter ('Član 1.1') and keep these numbers. The file's fonts name no encoding for č, ć, đ and Č; these letters were read in context and against the gazette page. Lines the file breaks inside a paragraph are joined as the gazette prints them (čl. 1.1, 4.1, 5.1, 6.1, 6.2, 8.3).",
+    "Printed as in the source: 'Distikta' (čl. 6.1 st. 1), 'moraju biti upisan' (čl. 4.3 st. 1 tač. a), 'BiH; i:' (čl. 2.4), 'trideset jednog (31) zastupnika' (čl. 8.1 st. 1), 'članovima 6.4 i 6.6. Izbornog zakona BiH' (čl. 6.1 st. 2).",
+    "Not searched: decisions of the Constitutional Court of BiH on this law.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/brcko-izborni-zakon-brcko-distrikta-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 43/08 čl. 1: replace čl. 1.6; 43/08 čl. 2: replace_paragraph čl. 2.1; 43/08 čl. 3: replace čl. 2.2; 43/08 čl. 4: replace čl. 2.4; 43/08 čl. 4: replace čl. 2.4; 43/08 čl. 4: replace čl. 2.4; 43/08 čl. 4: replace čl. 2.4; 43/08 čl. 4: replace čl. 2.4; 43/08 čl. 4: replace čl. 2.4; 43/08 čl. 4: replace čl. 2.4; 43/08 čl. 4: replace čl. 2.4; 43/08 čl. 4: replace čl. 2.4; 43/08 čl. 4: replace čl. 2.4; 43/08 čl. 4: replace čl. 2.4; 43/08 čl. 5: replace čl. 4.2; 49/18 čl. 1: replace_paragraph čl. 1.1; 49/18 čl. 2: insert_article čl. 2.2a."
+  ],
+  "published": {
+    "issue": "17/08",
+    "date": "2008-05-13",
+    "source": "gazette pages 561-565, 'Utorak, 13. maj 2008. god.' (https://www.izbori.ba/Documents/documents/ZAKONI/IZ_BRCKO_DISTRIKT-BOS.PDF)"
+  }
+}

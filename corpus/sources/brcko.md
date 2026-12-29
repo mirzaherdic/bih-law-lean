@@ -2,6 +2,9 @@
 
 Records of the sources of particular acts of Brčko District (`brcko`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts, moved unchanged from `corpus/SOURCES.md` by MH-642. A section that covered several legal orders is split by legal order under the same heading, with its table header repeated; its blocks that concern several legal orders (a sweep's lead paragraph) are in `corpus/sources/several.md`. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it. Words such as 'above', 'below', 'next section' or 'the RS table' refer to the order of the old single file: look the section up in that index.
 
+Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`corpus/sources/brcko--constitution-and-elections.md`: the Statute, elections, political parties, deputies and immunity.
+
 ## Administrative procedure bylaws (MH-58)
 
 | Law, provision | Bylaw (issuing body) | Found | Status |
@@ -174,14 +177,6 @@ only). The entity laws name Brčko District in some provisions (FBiH čl. 82 st.
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
 | brcko | Education bylaws | — | bdcentral.net retried 2026-12-16: connection timed out (https and http) | **Not available** |
-
-## Statute, Amendment I (MH-1153)
-
-| Legal order | Act | Source | Status |
-|---|---|---|---|
-| brcko | Amandman I na Statut Brčko distrikta Bosne i Hercegovine (No. 01-02-1735-K/26, 16 December 2026; Službeni glasnik Brčko distrikta BiH 40/26) | Assembly, Važni dokumenti: `/images/dokumenti/ba/1735._Amandman_I_na_Statut_Brcko_distrikta_Bosne_i_Hercegovine_BOS.pdf` (Bosnian, one page, text layer, file of 18 December 2026); Croatian `/images/dokumenti/hr/…_H.pdf`, read to compare. `amandman1.pdf` on the same page is listed under the Constitution of BiH (its Amendment I; not opened) | **Applied** to čl. 41 st. 2 (`scripts/corpus/constitutions.py`). The gazette number is the page's label ('40-26'); the issue itself and its day were not read (bdcentral.net: connection timed out, 2026-12-24) |
-
-The Assembly's server refused some connections on 2026-12-24: fetch one file at a time and retry after a few seconds.
 
 ## Decrees on state aid (MH-2207)
 

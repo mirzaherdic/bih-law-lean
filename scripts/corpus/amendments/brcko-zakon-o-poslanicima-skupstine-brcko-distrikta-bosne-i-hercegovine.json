@@ -1,0 +1,138 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "8/19 čl. 1",
+  "article": "čl. 13",
+  "paragraph": 2,
+  "expect": "(2) ",
+  "text": "(2) Predsjednik Skupštine ima pravo na mjesečnu bruto novčanu naknadu u sumi koja će iznositi 100 % mjesečne bruto plate gradonačelnika Brčko distrikta BiH."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/19 čl. 1",
+  "article": "čl. 13",
+  "paragraph": 3,
+  "expect": "(3) ",
+  "text": "(3) Dopredsjednik Skupštine ima pravo na mjesečnu bruto novčanu naknadu u sumi koja će iznositi 100 % mjesečne bruto plate dogradonačelnika Brčko distrikta BiH."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/19 čl. 1",
+  "article": "čl. 13",
+  "paragraph": 4,
+  "expect": "(4) ",
+  "text": "(4) Poslanici Skupštine imaju pravo na mjesečnu bruto novčanu naknadu u sumi koja će iznositi 70 % mjesečne bruto novčane naknade predsjednika Skupštine Brčko distrikta BiH."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/19 čl. 1",
+  "article": "čl. 13",
+  "paragraph": 5,
+  "expect": "(5) ",
+  "text": "(5) Predsjedavajući komisija imaju pravo na uvećanje mjesečne novčane naknade iz stava 4 ovoga člana u visini od 5 %."
+ },
+ {
+  "op": "set_title",
+  "by": "8/19 čl. 2",
+  "article": "čl. 15",
+  "field": "heading",
+  "text": "(Dodatak na novčanu naknadu)"
+ },
+ {
+  "op": "replace_article",
+  "by": "8/19 čl. 2",
+  "article": "čl. 15",
+  "expect": "(1) Na kraju",
+  "paragraphs": [
+   "Dodatak na osnovnu novčanu naknadu profesionalnih zastupnika predstavlja uvećanje novčane naknade po osnovu radnog staža i to kao dodatak od 0, 30 % na osnovnu platu za svaku navršenu godinu radnog staža."
+  ]
+ },
+ {
+  "op": "delete_article",
+  "by": "8/19 čl. 3",
+  "article": "čl. 18",
+  "expect": "Poslanik koji obavlja"
+ },
+ {
+  "op": "renumber_article",
+  "by": "8/19 čl. 3",
+  "article": "čl. 19",
+  "to": "čl. 18"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/19 čl. 1",
+  "article": "čl. 13",
+  "paragraph": 2,
+  "expect": "(2) ",
+  "text": "(2) Predsjednik Skupštine ima pravo na mjesečnu osnovnu platu u sumi koja će iznositi 100 % mjesečne osnovne plate gradonačelnika Brčko distrikta BiH."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/19 čl. 1",
+  "article": "čl. 13",
+  "paragraph": 3,
+  "expect": "(3) ",
+  "text": "(3) Dopredsjednik Skupštine ima pravo na mjesečnu osnovnu platu u sumi koja će iznositi 100 % mjesečne osnovne plate dogradonačelnika Brčko distrikta BiH."
+ },
+ {
+  "op": "set_title",
+  "by": "21/22 čl. 1",
+  "article": "čl. 13",
+  "field": "heading",
+  "text": "(Novčana naknada)"
+ },
+ {
+  "op": "replace_article",
+  "by": "21/22 čl. 1",
+  "article": "čl. 13",
+  "expect": "(1) Poslanici",
+  "paragraphs": [
+   "(1) Poslanici imaju pravo na odgovarajuću novčanu naknadu s ciljem podržavanja svoje nezavisnosti.",
+   "(2) Predsjednik Skupštine ima pravo na mjesečnu osnovnu novčanu naknadu u sumi koja će iznositi 100% mjesečne osnovne plate gradonačelnika Brčko distrikta BiH.",
+   "(3) Potpredsjednik Skupštine ima pravo na mjesečnu osnovnu novčanu naknadu u sumi koja će iznositi 100% mjesečne osnovne plate zamjenika gradonačelnika Brčko distrikta BiH.",
+   "(4) Poslanici Skupštine imaju pravo na mjesečnu osnovnu novčanu naknadu u sumi koja će iznositi 70% mjesečne osnovne naknade predsjednika Skupštine Brčko distrikta BiH.",
+   "(5) Predsjedavajući skupštinskih komisija imaju pravo na dodatnu mjesečnu novčanu naknadu u visini od 5% naknade iz stava 4 ovoga člana.",
+   "(6) Novčane naknade iz stavova 2, 3, 4 i 5 ovoga člana podliježu porezu na dohodak.",
+   "(7) Visina novčane naknade predsjednika, potpredsjednika i poslanika utvrđuje se rješenjem koje donosi nadležna skupštinska komisija."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "21/22 čl. 2",
+  "article": "čl. 14",
+  "field": "heading",
+  "text": "(Naknada određenih materijalnih troškova i druge naknade)"
+ },
+ {
+  "op": "replace_article",
+  "by": "21/22 čl. 2",
+  "article": "čl. 14",
+  "expect": "Članovi imaju",
+  "paragraphs": [
+   "Poslanici imaju pravo na nadoknadu svih materijalnih troškova koji su nastali kao rezultat obavljanja poslaničke dužnosti, kao i pravo na druge nadoknade propisane zakonima ili opštim aktima Skupštine kojima se uređuju prava, obaveze i odgovornosti poslanika u Skupštini."
+  ],
+  "inserts": [
+   "Poslanici imaju pravo na nadoknadu svih materijalnih troškova koji su nastali kao rezultat obavljanja poslaničke dužnosti, kao i pravo na druge nadoknade",
+   "propisane zakonima ili opštim aktima Skupštine kojima se uređuju prava, obaveze i odgovornosti poslanika u Skupštini."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "21/22 čl. 3",
+  "article": "čl. 15",
+  "expect": "Dodatak na",
+  "paragraphs": [
+   "Dodatak na osnovnu naknadu poslanika koji su profesionalizovali mandat predstavlja uvećanje naknade po osnovu radnog staža i to kao dodatak od 0,30 % (nula zarez trideset posto) na osnovnu naknadu za svaku navršenu godinu radnog staža."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "21/22 čl. 4",
+  "article": "čl. 17",
+  "expect": "Doprinosi",
+  "paragraphs": [
+   "Doprinosi se izračunavaju u skladu s važećim propisima na osnovu novčanih naknada i dodataka propisanih članovima 13 i 15 ovog zakona i odobravaju se u budžetu Brčko distrikta BiH."
+  ]
+ }
+]

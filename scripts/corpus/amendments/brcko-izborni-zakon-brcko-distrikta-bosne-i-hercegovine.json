@@ -1,0 +1,166 @@
+[
+ {
+  "op": "replace",
+  "by": "43/08 čl. 1",
+  "article": "čl. 1.6",
+  "paragraph": 1,
+  "old": "iz budžeta Distrikta.",
+  "new": "iz budžeta Distrikta u skladu sa Izbornim zakonom BiH.",
+  "inserts": [
+   "u skladu sa Izbornim zakonom BiH"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "43/08 čl. 2",
+  "article": "čl. 2.1",
+  "paragraph": 1,
+  "expect": "(1) Organi nadležni",
+  "text": "(1) Organi nadležni za sprovođenje izbora su:\na) Centralna izborna komisija Bosne i Hercegovine (u daljnjem tekstu: Centralna izborna komisija BiH) u skladu sa Izbornim zakonom BiH,\nb) Izborna komisija Distrikta i\nc) birački odbori."
+ },
+ {
+  "op": "replace",
+  "by": "43/08 čl. 3",
+  "article": "čl. 2.2",
+  "paragraph": 1,
+  "old": "Centralne izborne komisije Bosne i Hercegovine (u daljnjem tekstu: Centralna izborna komisija BiH)",
+  "new": "Centralne izborne komisija BiH"
+ },
+ {
+  "op": "replace",
+  "by": "43/08 čl. 4",
+  "article": "čl. 2.4",
+  "paragraph": 1,
+  "old": "ovog zakona;\n3.",
+  "new": "ovog zakona, a u skladu sa Izbornim zakonom BiH;\n3.",
+  "inserts": [
+   "a u skladu sa Izbornim zakonom BiH"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "43/08 čl. 4",
+  "article": "čl. 2.4",
+  "paragraph": 1,
+  "old": "3. osigurava da sve kandidatske liste za Skupštinu Distrikta budu sastavljene u skladu sa zakonom i dostavlja ih na odobrenje Centralnoj izbornoj komisiji BiH;\n",
+  "new": "",
+  "renumber": "Dosadašnje tačke 4, 5, 6, 7, 8, 9, 10, 11 i 12 postaju tačke 3, 4, 5, 6, 7, 8, 9, 10 i 11."
+ },
+ {
+  "op": "replace",
+  "by": "43/08 čl. 4",
+  "article": "čl. 2.4",
+  "paragraph": 1,
+  "old": "\n4. nadgleda",
+  "new": "\n3. nadgleda",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "43/08 čl. 4",
+  "article": "čl. 2.4",
+  "paragraph": 1,
+  "old": "\n5. određuje",
+  "new": "\n4. određuje",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "43/08 čl. 4",
+  "article": "čl. 2.4",
+  "paragraph": 1,
+  "old": "\n6. sprovodi",
+  "new": "\n5. sprovodi",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "43/08 čl. 4",
+  "article": "čl. 2.4",
+  "paragraph": 1,
+  "old": "\n7. osigurava",
+  "new": "\n6. osigurava",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "43/08 čl. 4",
+  "article": "čl. 2.4",
+  "paragraph": 1,
+  "old": "\n8. obavještava",
+  "new": "\n7. obavještava",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "43/08 čl. 4",
+  "article": "čl. 2.4",
+  "paragraph": 1,
+  "old": "\n9. odgovorna",
+  "new": "\n8. odgovorna",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "43/08 čl. 4",
+  "article": "čl. 2.4",
+  "paragraph": 1,
+  "old": "\n10. odgovorna",
+  "new": "\n9. odgovorna",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "43/08 čl. 4",
+  "article": "čl. 2.4",
+  "paragraph": 1,
+  "old": "\n11. prikuplja",
+  "new": "\n10. prikuplja",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "43/08 čl. 4",
+  "article": "čl. 2.4",
+  "paragraph": 1,
+  "old": "\n12. obavlja",
+  "new": "\n11. obavlja",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "43/08 čl. 5",
+  "article": "čl. 4.2",
+  "paragraph": 2,
+  "old": ", preko Izborne komisije Distrikta dostavlja Centralnoj izbornoj komisiji BiH.",
+  "new": " dostavlja Centralnoj izbornoj komisiji BiH u skladu sa Izbornim zakonom BiH.",
+  "inserts": [
+   "u skladu sa Izbornim zakonom BiH"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "49/18 čl. 1",
+  "article": "čl. 1.1",
+  "paragraph": 1,
+  "expect": "(1) Ovim zakonom",
+  "text": "(1) Izbornim zakonom Brčko distrikta Bosne i Hercegovine uređuju se izbor zastupnika u Skupštinu Brčko distrikta Bosne i Hercegovine (u daljnjem tekstu: Skupština Distrikta), organi nadležni za provođenje izbora na području Brčko distrikta Bosne i Hercegovine, izbor, imenovanje, sastav, način odlučivanja i nadležnost Izborne komisije Brčko distrikta Bosne i Hercegovine, zapošljavanje u Izbornoj komisiji Brčko distrikta Bosne i Hercegovine i ostala pitanja koja se odnose na provođenje izbora na području Brčko distrikta Bosne i Hercegovine."
+ },
+ {
+  "op": "insert_article",
+  "by": "49/18 čl. 2",
+  "after": "čl. 2.2",
+  "article": {
+   "article": "čl. 2.2a",
+   "paragraphs": [
+    "(1) Izborna komisija Distrikta ima zaposlene koji obavljaju stručne poslove, te pružaju administrativnu i tehničku pomoć u radu Izborne komisije Distrikta i omogućavaju redovno i nesmetano djelovanje Izborne komisije Distrikta.",
+    "(2) Zapošljavanje u Izbornoj komisiji Distrikta vrši se u skladu sa Statutom i zakonima Distrikta, na osnovu profesionalnih sposobnosti putem javnog konkursa i odražava sastav stanovništva, a na način i po postupku propisanim za zapošljavanje u Stručnoj službi Skupštine Distrikta.",
+    "(3) Na zaposlene iz stava 1 ovog člana primjenjuju se propisi koji se odnose na državne službenike i namještenike Skupštine Distrikta.",
+    "(4) Pravilnikom o sistematizaciji radnih mjesta Skupštine Distrikta utvrđuju se radna mjesta i opis poslova, broj službenika i namještenika, uslovi u pogledu stručne spreme i ostali uslovi za obavljanje poslova, broj službenika i namještenika, platni razred radnog mjesta i ostala pitanja vezana za zaposlene iz stava 1 ovog člana.",
+    "(5) Nakon procedure sprovedene u skladu sa stavom 2 ovog člana, akt o zasnivanju radnog odnosa potpisuje predsjednik Izborne komisije Distrikta ili osoba koju on ovlasti.",
+    "(6) O pravima, obavezama i odgovornostima iz radnog odnosa za zaposlene iz stava 1 ovog člana odlučuje predsjednik Izborne komisije Distrikta ili osoba koju on ovlasti.",
+    "(7) Zaposleni u Izbornoj komisiji ne mogu biti članovi Izborne komisije."
+   ]
+  }
+ }
+]
