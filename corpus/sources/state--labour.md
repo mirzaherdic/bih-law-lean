@@ -23,3 +23,26 @@ Part of `corpus/sources/state.md`, which names the other parts.
 - **CEDAW**: ohchr.org refuses the runner and mhrr.gov.ba times out; the translation read is unofficial.
 - **Declaration to Convention 183** (čl. 4 st. 2; Dutch database): leave of one year, 28 days of it before the birth; 18 months for twins and later children.
 - **Amendments and denunciation**: act lists of Međunarodni ugovori 2001–2026 (2026-12-25) show none for the ingested treaties; issues not checked are in `meta.json`.
+
+## Social security agreements with Croatia, Slovenia, Montenegro, North Macedonia and Austria (MH-3033)
+
+`scripts/corpus/social_security_treaties.py` (`--offline` uses `raw/`), texts and notes in `social_security_treaties_notes.py`. All from the free
+whole-issue PDFs of Službeni glasnik BiH – Međunarodni ugovori, Bosnian edition; decision numbers and consents are in each `meta.json`.
+
+| State | Treaty | Implementing agreement | In force (source) |
+|---|---|---|---|
+| Croatia, signed 4 October 2000 | 6/01, 47 articles | 6/01, 18 articles | 1 November 2001 (Narodne novine – Međunarodni ugovori 14/2001) |
+| Slovenia, 19 February 2007 | 8/07, 38 articles, čl. 5 as amended (3/11) | 1/08, 18 articles; no ratification decision printed | 1 July 2008 (fzmiopio.ba) |
+| Montenegro, 19 March 2025 | 10/25, 42 articles | 10/25, 22 articles | 1 December 2025 (fzmiopio.ba) |
+| North Macedonia, 17 February 2005 | 1/06, 45 articles | 1/06, 24 articles | 1 April 2006 (fzmiopio.ba) |
+| Austria, 12 February 1999 | 2/01, 38 articles | 2/01, protocol, 18 articles | 1 October 2001 (Austrian Ministry of Social Affairs) or 1 November 2001 (fzmiopio.ba): **unresolved** |
+
+- **Slovenian amendment** (17 December 2010): 3/11 prints the consent decision and, on PDF pages 15-16, the whole text under the Presidency's decision on
+  provisional application (15 June 2011). Applied to čl. 5. Date of definitive entry into force **not found**: no ratification decision in the act lists of
+  2011-2026; pages of uradni-list.si returned no usable text (Uradni list RS 23/2011 is the reference a web search gives; not read).
+- **Other amendments**: none listed for the five states (act lists 2001-2026, read 2026-12-29). Issues with no act listed and no conclusive PDF:
+  9/02, 6/03, 4, 5, 10, 11/08, 1, 3, 4/12, 9/22.
+- **Not read**: the Parliamentary Assembly's consent decisions, the Croatian and Serbian editions, the other states' publications of the texts, the forms the
+  liaison bodies agree on, and the earlier Austrian–Yugoslav agreement (Austria čl. 37 st. 3).
+- **Free issues**: the whole-issue PDFs 2/01, 6/01, 1/06, 8/07, 1/08, 3/11 and 10/25 are free and have a text layer (until 2011 in the old YU font, 10/25 in
+  Unicode), so the row for Međunarodni ugovori in `corpus/SOURCES--state.md` ("PDFs of 2003 free") holds for other years too.

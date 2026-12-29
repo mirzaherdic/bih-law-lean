@@ -1,0 +1,21 @@
+{
+  "title": "Administrativni dogovor o provođenju Sporazuma o socijalnom osiguranju između Bosne i Hercegovine i Republike Slovenije",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH – Međunarodni ugovori 1/08 (Ministarstvo civilnih poslova BiH; potpisan u Sarajevu 7. 11. 2007)",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=1&NivoIzdavanja_FK=7&GodinaIzdanja=2008"
+  ],
+  "fetched_at": "2026-12-29T19:01:47Z",
+  "consolidated": false,
+  "published": {
+    "issue": "Međunarodni ugovori 1/2008",
+    "date": "2008-02-25",
+    "source": "the gazette's act list (sluzbenilist.ba, read with gazette_toc.py --gazette mu, MH-3033)"
+  },
+  "articles": 18,
+  "notes": [
+    "International treaty or its implementing agreement, not a law: the corpus schema has no rank for treaties, so rank is 'law' (corpus/README.md, MH-244). Text: the Bosnian edition in the free whole-issue PDF of Službeni glasnik BiH – Međunarodni ugovori on sluzbenilist.ba, read from its text layer by scripts/corpus/social_security_treaties.py (MH-3033), which joins the lines and undoes splits made by kerning ('or gan', 'pe riod'); the Croatian and Serbian editions of the issue were not compared. Issues of 2001-2008 are set in the old Latin YU font 'CC-TimesRoman' (decoded with yu_font.SIMPLE), 10/25 in Unicode. Typing slips are kept as printed. Entries: 'odluka', where present, is the Presidency's ratification decision; 'preambula' and 'čl. N' are the agreement. Left out: the title above the text, the closing formula and the signatures. Amendments: the act lists of Međunarodni ugovori 2001-2026 (gazette_toc.py --gazette mu, matches SOCIJALN, ZDRAVSTVEN, PENZIJ, MIROVIN; read 2026-12-29). Issues that list no act and whose PDF was not conclusive: 9/02, 6/03, 4, 5, 10, 11/08, 1, 3, 4/12, 9/22.",
+    "Signed in Sarajevo on 7 November 2007 under čl. 26 st. 1 of the agreement with Slovenia (8/07) and published by the Ministry of Civil Affairs; the issue prints no ratification decision for it. In force together with the agreement (čl. 18; see that act's notes for the date). No amending agreement is listed. The amending agreement of 2010 (3/11) changes only čl. 5 of the main agreement."
+  ]
+}

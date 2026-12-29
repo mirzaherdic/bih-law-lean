@@ -438,4 +438,5 @@ Every section of the source records in this directory and the files that hold it
 | Kanton Sarajevo: implementing acts on preschools and schools (MH-3008) | `canton-sarajevo--education` |
 | BPK Goražde: pedagogical standards for four levels of education (MH-3010) | `canton-bosansko-podrinjski--education` |
 | Education: research, textbooks, student standard and implementing acts, not found (MH-3012) | `brcko` |
+| Social security agreements with Croatia, Slovenia, Montenegro, North Macedonia and Austria (MH-3033) | `state--labour` |
 | Conventions taken over from Yugoslavia (MH-3035) | `state--social-security` |

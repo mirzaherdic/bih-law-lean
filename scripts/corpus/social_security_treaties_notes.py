@@ -1,0 +1,82 @@
+"""The acts of social_security_treaties.py (MH-3033): where each text stands in its issue, and the notes of its meta.json."""
+
+GAZETTE = "Službeni glasnik BiH – Međunarodni ugovori "
+COMMON = "International treaty or its implementing agreement, not a law: the corpus schema has no rank for treaties, so rank is 'law' (corpus/README.md, MH-244). Text: the Bosnian edition in the free whole-issue PDF of Službeni glasnik BiH – Međunarodni ugovori on sluzbenilist.ba, read from its text layer by scripts/corpus/social_security_treaties.py (MH-3033), which joins the lines and undoes splits made by kerning ('or gan', 'pe riod'); the Croatian and Serbian editions of the issue were not compared. Issues of 2001-2008 are set in the old Latin YU font 'CC-TimesRoman' (decoded with yu_font.SIMPLE), 10/25 in Unicode. Typing slips are kept as printed. Entries: 'odluka', where present, is the Presidency's ratification decision; 'preambula' and 'čl. N' are the agreement. Left out: the title above the text, the closing formula and the signatures. Amendments: the act lists of Međunarodni ugovori 2001-2026 (gazette_toc.py --gazette mu, matches SOCIJALN, ZDRAVSTVEN, PENZIJ, MIROVIN; read 2026-12-29). Issues that list no act and whose PDF was not conclusive: 9/02, 6/03, 4, 5, 10, 11/08, 1, 3, 4/12, 9/22."
+FIXES = [("or gan", "organ"), ("pe riod", "period"), ("Pe riod", "Period"), ("stu pa", "stupa"), ("([Vv])a luta", r"\1aluta"), ("pe - riod", "period"), ("stu - pa", "stupa"), ("Trans fer", "Transfer"),
+         (r"\b([Oo]rgan(?:i|a|u|e|ima)?) (?=[,;.\"])", r"\1")]
+CG = {"columns": ((60, 293), (305, 538)), "sections": "GLAVA", "plain_titles": True}
+
+ACTS = [
+    {"slug": "ugovor-o-socijalnom-osiguranju-izmedju-bosne-i-hercegovine-i-republike-hrvatske",
+     "title": "Ugovor o socijalnom osiguranju između Bosne i Hercegovine i Republike Hrvatske",
+     "issue": "6/2001", "date": "2001-10-11", "gazette": GAZETTE + "6/01 (Odluka Predsjedništva BiH o ratifikaciji, broj 014-02-815/01 od 14. 6. 2001; saglasnost Parlamentarne skupštine BiH: Odluka broj 24/01 od 23. 5. 2001)", "articles": 47,
+     "title_start": "O RATIFIKACIJI UGOVORA O SOCIJALNOM", "nth": 2, "body": "Bosna i Hercegovina i Republika Hrvatska", "closing": "U potvrdu navedenog",
+     "decision": "broj 014-02-815/01, 14. juna 2001. godine", "fixes": [("socijalnog\nosiguranja sklapaju", "socijalnog osiguranja sklapaju", 1), ("pruža: u Bosni i Hercegovini:", "pruža:\nu Bosni i Hercegovini:", 1)],
+     "notes": [
+         "Signed in Zagreb on 4 October 2000; one ratification decision covers the treaty and its administrative agreement (an act of its own in corpus). The consent decision is listed in Međunarodni ugovori 4/01 and was not read.",
+         "Entry into force: čl. 47 st. 2. The date given by the Croatian side is 1 November 2001 (notice in Narodne novine – Međunarodni ugovori 14/2001, https://narodne-novine.nn.hr/clanci/medunarodni/2001_12_14_136.html); no BiH notice was found. Not a `validity` record: a foreign gazette's notice is none of its evidence kinds. Croatia published the treaty in Narodne novine – Međunarodni ugovori 3/2001; that text was not used. No amending agreement is listed. "]},
+    {"slug": "administrativni-sporazum-o-provodjenju-ugovora-o-socijalnom-osiguranju-izmedju-bosne-i-hercegovine-i-republike-hrvatske",
+     "title": "Administrativni sporazum o provođenju Ugovora o socijalnom osiguranju između Bosne i Hercegovine i Republike Hrvatske",
+     "issue": "6/2001", "date": "2001-10-11", "gazette": GAZETTE + "6/01 (ratifikovan Odlukom Predsjedništva BiH broj 014-02-815/01 od 14. 6. 2001, zajedno s Ugovorom)", "articles": 18,
+     "title_start": "ADMINISTRATIVNI SPORAZUM", "nth": 2, "body": "Na osnovu člana 29.", "closing": "Sastavljen u Zagrebu", "fixes": [("Srpskoj: - Javni", "Srpskoj:\n- Javni", 1), ("(osiguranje za\nslučaj", "(osiguranje za slučaj", 1)],
+     "notes": [
+         "Signed in Zagreb on 4 October 2000 under čl. 29 of the treaty; ratified and printed with it, and in force together with it (čl. 18; see the treaty's notes for the date). The ratification decision is the entry 'odluka' of the treaty. No amending agreement is listed. ",
+         "The BiH institutions in čl. 2 are those of 2000 (e.g. Društveni fond PIO BiH, Zavod MIO Mostar); the text was not updated for their successors."]},
+    {"slug": "sporazum-o-socijalnom-osiguranju-izmedju-bosne-i-hercegovine-i-republike-slovenije",
+     "title": "Sporazum o socijalnom osiguranju između Bosne i Hercegovine i Republike Slovenije",
+     "issue": "8/2007", "date": "2007-09-20", "gazette": GAZETTE + "8/07 (Odluka Predsjedništva BiH o ratifikaciji, broj 01-011-2140-11/07 od 27. 6. 2007; saglasnost Parlamentarne skupštine BiH: Odluka broj 59/07 od 22. 5. 2007), with the Sporazum o izmjeni of 17. 12. 2010, 3/11", "articles": 38,
+     "title_start": "O RATIFIKACIJI SPORAZUMA O SOCIJALNOM", "nth": 2, "body": "Bosna i Hercegovina i Republika Slovenija", "closing": "Radi potvrđivanja",
+     "decision": "broj 01-011-2140-11/07, 27. juna 2007. godine", "fixes": [("dip lo matskog", "diplomatskog", 1)],
+     "urls": ["https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=3&NivoIzdavanja_FK=7&GodinaIzdanja=2011"], "notes": [
+         "Signed in Sarajevo on 19 February 2007. The consent decision is listed in 3/07 and was not read. Entry into force: čl. 38 st. 2; 1 July 2008 according to the Federalni zavod za penzijsko i invalidsko osiguranje, page 'Rad u inostranstvu' (https://www.fzmiopio.ba/rad-u-inostranstvu/). Not a `validity` record: a liaison body's statement is none of its evidence kinds, and the clause cannot be reckoned without the date of the last notification or exchange.",
+         "Not an official consolidated text: the Sporazum o izmjeni Sporazuma o socijalnom osiguranju (Brdo kod Kranja, 17 December 2010) is applied by amend.py (scripts/corpus/amendments/state-<slug>.json, 2 edits). Its čl. 1 st. 1 replaces čl. 5 st. 3 and st. 2 adds čl. 5 st. 4: unemployment benefit, funeral costs and the death grant are no longer in st. 3 but in st. 4, which allows them to a beneficiary with residence or stay in the state where the right was acquired. Its Bosnian text is in Međunarodni ugovori 3/11 (28 July 2011, PDF pages 15-16) under the Presidency's decision broj 01-50-1-1899-19/11 of 15 June 2011, which 'odobrava … privremena primjena do stupanja na snagu'.",
+         "STATUS OF THE AMENDMENT: by that decision (in force on its adoption) BiH applies it provisionally from 15 June 2011. Its čl. 2 needs ratification and takes effect on receipt of the last notification; the date was not found. The Parliamentary Assembly's consent is in the same issue, but no ratification decision is in the act lists of Međunarodni ugovori 2011-2026. A web search says Slovenia ratified it (Uradni list RS 23/2011, not read). A finding that turns on čl. 5 st. 3 or 4 must say so. Wording of 2007 (čl. 5 st. 3): 'Odredbe st. 1. i 2. ovog člana se ne odnose na zaštitni dodatak, dodatak za pomoć i njegu, na novčane naknade koje osobe primaju po osnovu invaliditeta, nezaposlenosti, troškove sahrane (pogrebnina) i davanje za slučaj smrti (posmrtnina). Ova davanja se isplaćuju samo ako osoba koja je ostvarila to pravo ima prebivalište na teritoriji države ugovornice po čijim pravnim propisima je to pravo ostvareno.'",
+         "Kept as printed: 'odreduju' (čl. 37 st. 2), 'zbog što su napisani' (čl. 26 st. 6), '13.\"davanje\"' (čl. 1). Slovenia's own publication (Uradni list RS) was not used."]},
+    {"slug": "administrativni-dogovor-o-provodjenju-sporazuma-o-socijalnom-osiguranju-izmedju-bosne-i-hercegovine-i-republike-slovenije",
+     "title": "Administrativni dogovor o provođenju Sporazuma o socijalnom osiguranju između Bosne i Hercegovine i Republike Slovenije",
+     "issue": "1/2008", "date": "2008-02-25", "gazette": GAZETTE + "1/08 (Ministarstvo civilnih poslova BiH; potpisan u Sarajevu 7. 11. 2007)", "articles": 18,
+     "title_start": "ADMINISTRATIVNI DOGOVOR", "body": "Na osnovu člana 26.", "closing": "Sastavljeno u Sarajevu", "notes": [
+         "Signed in Sarajevo on 7 November 2007 under čl. 26 st. 1 of the agreement with Slovenia (8/07) and published by the Ministry of Civil Affairs; the issue prints no ratification decision for it. In force together with the agreement (čl. 18; see that act's notes for the date). No amending agreement is listed. The amending agreement of 2010 (3/11) changes only čl. 5 of the main agreement."]},
+    {"slug": "sporazum-izmedju-bosne-i-hercegovine-i-crne-gore-o-socijalnom-osiguranju",
+     "title": "Sporazum između Bosne i Hercegovine i Crne Gore o socijalnom osiguranju",
+     "issue": "10/2025", "date": "2025-08-25", "gazette": GAZETTE + "10/25 (Odluka Predsjedništva BiH o ratifikaciji, broj 01-50-1-1993-7/25 od 7. 8. 2025; saglasnost Parlamentarne skupštine BiH: Odluka broj 01,02-21-1-1171/25 od 17. 7. 2025)", "articles": 42,
+     "title_start": "O RATIFIKACIJI SPORAZUMA IZMEĐU BOSNE I", "body": "Bosna i Hercegovina i Crna Gora (u", "closing": "U potvrdu ovoga",
+     "decision": "broj 01-50-1-1993-7/25, 7. augusta 2025. godine", "notes": [
+         "Signed in Sarajevo on 19 March 2025 (date and place from the ratification decision; the printed closing formula leaves them blank). One decision ratifies the agreement and its administrative agreement (an act of its own in corpus). The consent decision is listed in 6/25 and was not read.",
+         "Entry into force: čl. 41 st. 3; 1 December 2025 according to the Federalni zavod za penzijsko i invalidsko osiguranje, page 'Rad u inostranstvu' (https://www.fzmiopio.ba/rad-u-inostranstvu/). Not a `validity` record: a liaison body's statement is none of its evidence kinds, and the clause cannot be reckoned without the date of the last notification or exchange. No amending agreement is listed. ",
+         "Relation to earlier law: čl. 42 st. 4 ends, between BiH and Montenegro, the BiH–FR Yugoslavia agreement of 29 October 2002 (Međunarodni ugovori 16/03, in corpus), except for acquired rights and pending proceedings. With Serbia that agreement goes on."], **CG},
+    {"slug": "administrativni-sporazum-za-provodjenje-sporazuma-izmedju-bosne-i-hercegovine-i-crne-gore-o-socijalnom-osiguranju",
+     "title": "Administrativni sporazum za provođenje Sporazuma između Bosne i Hercegovine i Crne Gore o socijalnom osiguranju",
+     "issue": "10/2025", "date": "2025-08-25", "gazette": GAZETTE + "10/25 (ratifikovan Odlukom Predsjedništva BiH broj 01-50-1-1993-7/25 od 7. 8. 2025, zajedno sa Sporazumom)", "articles": 22, "titles_above": True,
+     "title_start": "ADMINISTRATIVNI SPORAZUM", "body": "Na osnovu člana 31.", "closing": "Potpisano u", "fixes": [("preko: U Crnoj Gori:", "preko:\nU Crnoj Gori:", 1)],
+     "notes": [
+         "Signed in Sarajevo on 19 March 2025 (from the ratification decision, the entry 'odluka' of the agreement) under čl. 31 of the agreement; in force with it (čl. 22; see that act's notes for the date). No amending agreement is listed. ",
+         "The article titles stand above 'Član N.' in this text and are read as the headings of the article below them."], **CG},
+    {"slug": "ugovor-izmedju-bosne-i-hercegovine-i-republike-makedonije-o-socijalnom-osiguranju",
+     "title": "Ugovor između Bosne i Hercegovine i Republike Makedonije o socijalnom osiguranju",
+     "issue": "1/2006", "date": "2006-02-15", "gazette": GAZETTE + "1/06 (Odluka Predsjedništva BiH o ratifikaciji, broj 01-011-1773-42/05 od 28. 12. 2005; saglasnost Parlamentarne skupštine BiH: Odluka broj 241/05 od 28. 11. 2005)", "articles": 45,
+     "title_start": "O RATIFIKACIJI UGOVORA IZMEĐU BOSNE I HERCEGOVINE I REPUBLIKE MAKEDONIJE", "body": "Bosna i Hercegovina", "closing": "U potvrdu ovoga",
+     "decision": "broj 01-011-1773-42/05, 28. decembra 2005. godine", "notes": [
+         "Signed in Sarajevo on 17 February 2005 with the then Republic of Macedonia (now North Macedonia); the title is kept. The consent decision was not read. Entry into force: čl. 44 st. 2; 1 April 2006 according to the Federalni zavod za penzijsko i invalidsko osiguranje, page 'Rad u inostranstvu' (https://www.fzmiopio.ba/rad-u-inostranstvu/). Not a `validity` record: a liaison body's statement is none of its evidence kinds, and the clause cannot be reckoned without the date of the last notification or exchange. No amending agreement is listed. "]},
+    {"slug": "administrativni-sporazum-za-provodjenje-ugovora-izmedju-bosne-i-hercegovine-i-republike-makedonije-o-socijalnom-osiguranju",
+     "title": "Administrativni sporazum za provođenje Ugovora između Bosne i Hercegovine i Republike Makedonije o socijalnom osiguranju",
+     "issue": "1/2006", "date": "2006-02-15", "gazette": GAZETTE + "1/06 (Odluka Predsjedništva BiH o ratifikaciji, broj 01-011-1773-41/05 od 28. 12. 2005; saglasnost Parlamentarne skupštine BiH: Odluka broj 243/05 od 28. 11. 2005)", "articles": 24,
+     "title_start": "O RATIFIKACIJI ADMINISTRATIVNOG SPORAZUMA", "body": "Na osnovu člana 31.", "closing": "Sačinjeno u Sarajevu",
+     "decision": "broj 01-011-1773-41/05, 28. decembra 2005. godine", "notes": [
+         "Signed in Sarajevo on 17 February 2005 under čl. 31 of the treaty with the then Republic of Macedonia; ratified by its own decision. In force together with the treaty (čl. 24; see that act's notes for the date). The consent decision was not read. No amending agreement is listed. "]},
+    {"slug": "sporazum-izmedju-republike-austrije-i-bosne-i-hercegovine-o-socijalnom-osiguranju",
+     "title": "Sporazum između Republike Austrije i Bosne i Hercegovine o socijalnom osiguranju",
+     "issue": "2/2001", "date": "2001-05-14", "gazette": GAZETTE + "2/01 (Odluka Predsjedništva BiH o ratifikaciji, broj 014-02-323/01 od 23. 3. 2001; saglasnost Parlamentarne skupštine BiH: Odluka broj 31/99 od 3. 12. 1999)", "articles": 38,
+     "title_start": "O RATIFIKACIJI SPORAZUMA IZMEĐU BOSNE I HERCEGOVINE I REPUBLIKE AUSTRIJE", "nth": 2, "body": "Republika Austrija", "closing": "U POTVRDU TOGA",
+     "decision": "broj 014-02-323/01, 23. marta 2001. godine", "fixes": [("izra - žena", "izražena", 1)],
+     "notes": [
+         "Signed in Sarajevo on 12 February 1999; the Presidency adopted the decision on 8 December 1999, and it bears the date 23 March 2001. It covers the agreement and the implementing protocol (an act of its own in corpus). The consent decision was not read (the act lists begin in 2001).",
+         "Entry into force: čl. 37 st. 2. The sources disagree: 1 October 2001 according to the overview of the Austrian Ministry of Social Affairs (Austrian publication BGBl. III 229/2001), 1 November 2001 according to the Federalni zavod za penzijsko i invalidsko osiguranje, page 'Rad u inostranstvu' (https://www.fzmiopio.ba/rad-u-inostranstvu/). Neither is a `validity` record; settle it before a finding turns on that month. Čl. 37 st. 3 applies the provisions on benefits from 1 October 1996 to persons under the earlier agreement (with Yugoslavia, not in corpus). No amending agreement is listed. ",
+         "Kept as printed: 'Hercgovine' and 'Odluke broj PS BiH broj 31/99' (odluka), 'regionalana' (čl. 14), 'nosioci se trebaju srazmjerno namire' (čl. 33 st. 2), 'vijeme' (čl. 36 st. 3), 'u razmjeniti' (čl. 37 st. 1), missing or extra spaces at punctuation. The German text, equally authentic, was not compared."]},
+    {"slug": "protokol-o-provodjenju-sporazuma-o-socijalnom-osiguranju-izmedju-bosne-i-hercegovine-i-republike-austrije",
+     "title": "Protokol o provođenju Sporazuma o socijalnom osiguranju između Bosne i Hercegovine i Republike Austrije",
+     "issue": "2/2001", "date": "2001-05-14", "gazette": GAZETTE + "2/01 (ratifikovan Odlukom Predsjedništva BiH broj 014-02-323/01 od 23. 3. 2001, zajedno sa Sporazumom)", "articles": 18,
+     "title_start": "O PROVOĐENJU SPORAZUMA O SOCIJALNOM", "body": "Na osnovu člana 26.", "closing": "SASTAVLJENO u Sarajevu", "notes": [
+         "The implementing protocol under čl. 26 st. 1 of the agreement with Austria; ratified and printed with it (the decision is the entry 'odluka' of the agreement). In force with the agreement and applied from 1 October 1996 (čl. 18; see that act's notes for the date). Austrian publication: BGBl. III 230/2001, not used. No amending agreement is listed. ",
+         "Kept as printed: 'u dalje tekstu', 'obložneni', amounts in Austrian schillings (čl. 6 st. 4 t. 13: 2.000 ATS, 300 KM). The BiH institutions in čl. 2 are those of 1999."]},
+]
