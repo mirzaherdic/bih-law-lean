@@ -80,3 +80,22 @@ State and FBiH bylaws on the misdemeanour record, the register of fines, the for
 - **Amendment check**: the act lists of Službeni glasnik BiH 2003–2026 (`gazette_toc.py --gazette bih`, titles with 'SVJEDOK', 'SVEDOK', 'USTUPANJU PREDMETA') confirm every number and date above and show no other amendment. On 2026-12-29 www.sluzbenilist.ba refused connections from the runner; the lists were read from the pages other sessions had cached the same day. Unchecked, because the page lists no act and the PDF edition is not conclusive: 17, 25/07; 16/13; 91/14; 15, 47, 49, 64, 66/15; 27, 50, 73/16; 31, 61, 63, 65/17; 73/18; 18, 31, 47, 49, 51, 57, 58, 67, 71/19; 3, 5, 9, 11, 19, 37, 42, 50/20; 37, 55, 72/21; 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88/22; 33, 67, 69, 73, 89/23; 1, 30, 45, 76/24; 19, 27, 55, 61, 80/25; 1, 5/26. A decision the list prints without a title would not be found either.
 - **Seen, not ingested**: the Council of Ministers' decisions appointing the Commission for the programme (52/15, 20/16, 14/17, 23/22, 21/23, 56/26), appointments without rules; the decision adopting the rules on the protection of victims of trafficking who are citizens of BiH (66/07), outside this issue. The rulebooks of the director of SIPA under 36/14 (čl. 9, 11, 15, 25) were not searched for.
 - **Not read**: the gazette pages of 3/03 to 76/06 (the Prosecutor's copies are retyped or pasted); court decisions on these laws.
+
+## Pardon; free legal aid with its bylaws (MH-2884)
+
+`scripts/corpus/state_legal_aid.py` (`--offline` uses `raw/`), edits in `scripts/corpus/amendments/state-pravilnik-o-nacinu-prijave-….json`. The texts were found by MH-2828 (`several--legal-aid.md`).
+
+| Act | Text | Use |
+|---|---|---|
+| Zakon Bosne i Hercegovine o pomilovanju 93/05 (30. 12. 2005) | Ministry of Justice, PDF with a text layer, Wayback Machine copy of 10. 12. 2023 (`web.archive.org/web/20231210083126id_/http://www.mpr.gov.ba/biblioteka/zakoni/bs/default.aspx?id=2031&langTag=bs-BA`), SHA-256 `6262a5832775f5c3c4de3c2887bd0ee03c0f237ac1343ca2ca3163fd0d8543a9` (checked by the recipe) | **Ingested**, 23 articles |
+| Zakon o pružanju besplatne pravne pomoći 83/16 (4. 11. 2016) | act page `swszK4T5D5Y=` | **Ingested**, 48 articles |
+| Rulebook on the records 43/18 (26. 6. 2018) | `pxwTMohz4nh78h77pJ4T4=` | **Ingested**, 6 articles |
+| Rulebook on the forms 43/18 | `jrbkKWMh4Qg=`; its ten images are the five forms | **Ingested**, 10 articles and the forms, transcribed by hand |
+| Rulebook on the list of providers 17/19 (5. 3. 2019) with 29/25 (20. 5. 2025) | `HxFaY4erzBE=`, `VMD55WtNW7g=` | **Ingested**, 11 articles, 29/25 applied |
+| Decision on the tariff and costs in criminal proceedings 25/19 (2. 4. 2019) | `ikQ1PoHCjL0=` | **Ingested**, 12 articles |
+
+- **Act pages against the gazette**: each act of 2016 to 2025 was compared from its first to its last line with the free PDF of its issue. Five places were typed differently on the page (four in the rulebook on the records, one in 17/19); the PDF is followed (`PRINTED` in the recipe). A page can drop a paragraph number, which a search line by line does not show.
+- **Amendment check**: act lists of Službeni glasnik BiH 2005–2026 (`gazette_toc.py --gazette bih`, patterns POMILOVANJ, PRAVNE POMO, PRAVNU POMO, ADVOKAT and the like): 29/25 and no other amendment. Beside them only decisions pardoning single persons (the last found is 87/16) and the decisions on the pay of the pardon commission's members (96/09, 90/16; not ingested, no rule on pardon).
+  Issues whose page lists no act and whose PDF is not conclusive: 17, 25/07; 16/13; 91/14; 15, 47, 49, 64, 66/15; 27, 50, 73/16; 31, 61, 63, 65/17; 73/18; 18, 31, 47, 49, 51, 57, 58, 67, 71/19; 3, 5, 9, 11, 19, 37, 42, 50/20; 37, 55, 72/21; 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88/22; 33, 67, 69, 73, 89/23; 1, 30, 45, 76/24; 19, 27, 55, 61, 80/25; 1, 5/26.
+- **Not read**: the gazette page of 93/05 (no act page, no free PDF); the rulebook on the staff of the legal aid office (83/16 čl. 9), which the lists do not show; court decisions on these laws.
+- **Access**: on 2026-12-29 the Wayback Machine sent now an HTML page 'Temporarily Offline', now error 503; repeat.

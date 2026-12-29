@@ -122,3 +122,30 @@ Acts: `state/zakon-o-primjeni-rimskog-statuta-medjunarodnog-krivicnog-suda-i-sar
 - **Leads, not judged**: čl. 12 st. 3 and 4: the proceedings are discontinued ('obustavlja se'), the discontinuance lasts until the Court's case ends, and then the prosecutor discontinues them again; čl. 14 st. 3 and 5 call it a stay ('prekid'), čl. 15 speaks of 'obustavljen' proceedings that may go on.
   čl. 7 sets aside every immunity 'predviđeni posebnim zakonima': compare the Constitution and the laws on immunity. čl. 32 st. 1 has the final decision 'konačno', st. 3 lets the Minister postpone the surrender. čl. 40 gives 6 March 2002 as the entry into force of
   the Statute: to be checked against the Statute. čl. 38 st. 1 cites the law on the High Judicial and Prosecutorial Council by its gazettes to 15/08.
+
+## Pardon and free legal aid (MH-2884)
+
+Acts: `state/zakon-bosne-i-hercegovine-o-pomilovanju` (93/05), `state/zakon-o-pruzanju-besplatne-pravne-pomoci` (83/16), `state/pravilnik-o-sadrzaju-i-nacinu-vodjenja-evidencija-o-pruzanju-besplatne-pravne-pomoci` (43/18), `state/pravilnik-o-obliku-i-sadrzaju-obrazaca-potrebnih-u-postupku-ostvarivanja-prava-na-besplatnu-pravnu-pomoc` (43/18), `state/pravilnik-o-nacinu-prijave-vodjenju-i-azuriranju-liste-pruzalaca-besplatne-pravne-pomoci` (17/19, 29/25), `state/odluka-o-tarifi-i-naknadi-troskova-krivicnog-postupka-prema-zakonu-o-pruzanju-besplatne-pravne-pomoci` (25/19)
+
+- **Not extracted yet** (norms MH-2941, search MH-2942). Sources: `corpus/sources/state--criminal-law.md`, the section of this issue. The forms are entries `Obrazac ZOPP`, `Obrazac ZOPP-I`, `Obrazac ZOPP-II`, `Obrazac N`, `Obrazac OTS` (`#obrazac-ZOPP`, …).
+- **In force** (reckoned): 93/05 on 7. 1. 2006, 83/16 on 12. 11. 2016, both rulebooks of 43/18 on 4. 7. 2018, 25/19 on 10. 4. 2019; on publication: 17/19 (5. 3. 2019) and 29/25 (20. 5. 2025).
+- **Leads, not findings** (read at ingest, not searched). Pardon:
+  - 93/05 čl. 9 st. 1 lets a petition be filed once the judgment is final, whatever the sentence; the criminal code's čl. 42b st. 5 allows a pardon from long-term imprisonment only after three fifths of it. Čl. 9 st. 3 of the pardon law has its own rule for that sentence (a new petition after three years);
+  - 93/05 čl. 7 st. 1: deletion of a conviction by pardon is not limited by the sentence; the code's čl. 121 st. 4 never deletes a conviction to long-term imprisonment, st. 5 and 6 bar deletion in other cases. Čl. 7 st. 2 gives it the effect of deletion under the code;
+  - 93/05 čl. 8 st. 3: a petition does not hold back execution; the law on execution of sanctions, čl. 145, lists a filed petition among the reasons to postpone;
+  - 93/05 čl. 18 and the 24 hours for release in čl. 210 st. 2 of the law on execution;
+  - 93/05 čl. 12: the Ministry sends the Presidency also a petition filed too early or by a person without the right; no provision says what the Presidency then does. No time limit binds the Ministry or the Presidency;
+  - 93/05 čl. 3 (no pardon for genocide, war crimes, crimes against humanity) and čl. 119 of the code, which names no crime; čl. 1 and 2 against čl. 119 st. 2 (whose sentences the Presidency may pardon), and čl. 71 of the law on legal assistance;
+  - 93/05 čl. 22 against the pardon laws of the FBiH, RS and Brčko, all three in the corpus.
+- Free legal aid:
+  - 83/16 čl. 18 counts income of six months before the request, 43/18 (forms) čl. 5 st. 1 g and form ZOPP, note to table G.1, of 12 months;
+  - 83/16 čl. 22 st. 2 always asks for certified statements on property; čl. 15 st. 1 gives the right by status, and form ZOPP then asks for no data on property; 43/18 čl. 4 st. 2 and 6 ask for a written statement, not a certified one;
+  - 83/16 čl. 26 st. 3 has the Minister approve the costs, 43/18 čl. 9 st. 3 a person the Ministry authorizes;
+  - 43/18 čl. 7 st. 2 and form ZOPP D.1 and D.2 speak of exemption from costs and court fees, a form of aid that čl. 11 of the law does not list;
+  - 43/18 čl. 5 st. 1 c lets the applicant choose from five kinds of proceedings, form ZOPP from seven; st. 1 d names proceedings before the Constitutional Court as a form of aid, form ZOPP does not;
+  - time limits found only in the rulebook: 15 days to decide (čl. 3 st. 2), 30 days for the lawyer to return the order (čl. 9 st. 1);
+  - 83/16 čl. 26 st. 1: the Office names the lawyer; 17/19 čl. 7: the beneficiary chooses from the list, the Office only if he does not;
+  - 17/19 čl. 8 st. 4 cites čl. 5 for the appointment of a new provider, which čl. 7 governs;
+  - 83/16 čl. 47 st. 1 asks for a form of the list of providers, 43/18 has none; 43/18 (records) čl. 1 announces a record of issued orders whose content no article gives;
+  - 83/16 čl. 25 st. 1 and 2 leave defence before the Court to lawyers on the list, and the criminal procedure law's čl. 46 has the judge appoint counsel for a person without means: two routes with two tests (čl. 17 of 83/16: 40% of the average net pay; čl. 46 of the procedure law: cannot bear the costs) and two tariffs (25/19; the rules on costs under čl. 185 of the procedure law, 44/05 and 90/24: MH-2905 to MH-2907);
+  - 25/19 čl. 4 st. 1 names the fee for defence before the criminal and the appellate panel 'u slučaju ukinute presude'; it is unclear whether these words limit only the appellate panel. Čl. 3 cites its paragraphs as points.

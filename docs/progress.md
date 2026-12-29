@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2884 · Ingest: state laws on pardon (93/05, 23 articles) and free legal aid (83/16, 48) with four bylaws (43/18 records and forms with the five forms, 17/19 with 29/25 applied, 25/19 tariff); every line of the 2016–2025 acts compared with the issue PDFs; `check_norms.py` reads forms named by letters (`Obrazac ZOPP-I`). Filed MH-2941 (norms), MH-2942 (search).
 - 2026-12-29 · MH-2880 · Extracted 452 norms of five Brčko laws (witness protection, confiscation of unlawful property, register of sexual offenders against children, pardon, amnesty); every paragraph and list item linked. Search: MH-2881.
 - 2026-12-29 · MH-2865 · Seven by-laws of the Central Election Commission ingested (polling boards, election commissions and their numbers, polling places, voter-list extracts, observers, rules of procedure; 190 articles), with nine amending acts of 2026 applied; the voter register rulebook 32/16 recorded as ended in 2018. Extraction filed in two issues.
 - 2026-12-29 · MH-2872 · Ingested the Covenant on Economic, Social and Cultural Rights with its Optional Protocol, the First Optional Protocol to the Civil Covenant, the disability convention with its protocol and the European torture prevention convention (6 acts, 158 articles); lint finds no error; extractions filed as MH-2938, MH-2939

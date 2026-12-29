@@ -34,6 +34,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon BiH o izvršenju krivičnih sankcija, pritvora i drugih mjera (MH-2618, MH-2621) | `notes/state--criminal-law.md` |
 | Zakon o međunarodnoj pravnoj pomoći u krivičnim stvarima (MH-2822) | `notes/state--criminal-law.md` |
 | Zakon o primjeni Rimskog statuta (MH-2822) | `notes/state--criminal-law.md` |
+| Pardon and free legal aid (MH-2884) | `notes/state--criminal-law.md` |
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `notes/state--human-rights.md` |
 | Convention 108 on personal data and its protocols (MH-2853) | `notes/state--human-rights.md` |
 | Economic and social rights, persons with disabilities, prevention of torture (MH-2872) | `notes/state--human-rights.md` |

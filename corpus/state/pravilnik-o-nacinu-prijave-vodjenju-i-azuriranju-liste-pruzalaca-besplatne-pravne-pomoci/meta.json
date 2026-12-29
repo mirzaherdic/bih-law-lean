@@ -1,0 +1,30 @@
+{
+  "title": "Pravilnik o načinu prijave, vođenju i ažuriranju liste pružalaca besplatne pravne pomoći",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 17/19, 29/25",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/HxFaY4erzBE=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=17&NivoIzdavanja_FK=1&GodinaIzdanja=2019",
+    "https://www.sluzbenilist.ba/page/akt/VMD55WtNW7g=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=29&NivoIzdavanja_FK=1&GodinaIzdanja=2025"
+  ],
+  "fetched_at": "2026-12-29T10:57:43Z",
+  "consolidated": false,
+  "articles": 11,
+  "published": {
+    "issue": "17/19",
+    "date": "2019-03-05",
+    "source": "act list of Službeni glasnik BiH 17/19 on sluzbenilist.ba (gazette_toc.py, MH-2884)"
+  },
+  "notes": [
+    "Bylaw of the Minister of Justice of BiH under čl. 25 st. 4 of the Zakon o pružanju besplatne pravne pomoći (corpus/state/zakon-o-pruzanju-besplatne-pravne-pomoci), signed 15. 2. 2019, Broj 06-02-1646/19; in force on the day of publication (čl. 11), 5. 3. 2019.",
+    "Amended by 29/25 (signed 5. 5. 2025, Broj 23-02-2-3739/25), in force on its publication (its čl. 4), 20. 5. 2025: čl. 3 st. 3, čl. 5 st. 2 to 5 and čl. 6 st. 1 (point c deleted, d is now c). It calls the rulebook '… liste pružatelja …' and cites 17/19.",
+    "Before 29/25 čl. 5 gave the candidate at least 15 days, had a listed lawyer struck off for wrong data and barred a new application for three years; the new text sets no minimum time and no bar, and has no removal from the list for wrong data.",
+    "Text: the act page of sluzbenilist.ba, every line found in the free PDF of the issue (dashes, quotation marks and spaces apart). The page says 'Ovaj akt nije unešen na bosanskom jeziku' and still carries the Bosnian text. So was every line of 29/25.",
+    "In čl. 9 the page has 'zakonu' where the PDF of 17/19 prints 'Zakonu'; the PDF is followed.",
+    "Kept as printed: 'saznanja daje kandidat' (čl. 5 st. 2 of the first text); čl. 8 st. 4 has a new provider appointed 'na osnovu člana 5. ovog pravilnika', but the choice of a provider is in čl. 7; the text mixes 'pružalac' and 'uslov' with 'uvjet' (29/25).",
+    "Amendments: the act lists of Službeni glasnik BiH 2019–2026 (gazette_toc.py --gazette bih, read 2026-12-29) show 29/25 and no other act that amends or repeals it. Issues whose page lists no act are named in corpus/sources/state--criminal-law.md (MH-2884).",
+    "Amendment applied (edits in scripts/corpus/amendments/state-pravilnik-o-nacinu-prijave-vodjenju-i-azuriranju-liste-pruzalaca-besplatne-pravne-pomoci.json): 29/25 čl. 1: replace čl. 3; 29/25 čl. 2: replace_paragraph čl. 5; 29/25 čl. 2: replace_paragraph čl. 5; 29/25 čl. 2: replace_paragraph čl. 5; 29/25 čl. 2: insert_paragraph čl. 5; 29/25 čl. 3: replace čl. 6."
+  ]
+}

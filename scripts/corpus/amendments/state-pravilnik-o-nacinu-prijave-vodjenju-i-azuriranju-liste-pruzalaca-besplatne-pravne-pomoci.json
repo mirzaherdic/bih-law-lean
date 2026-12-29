@@ -1,0 +1,14 @@
+[
+ {"op": "replace", "by": "29/25 čl. 1", "article": "čl. 3", "paragraph": 3,
+  "old": "koji mogu naći na internet stranici Ministarstva pravde www.mpr.gov.ba", "new": "koji je sastavni dio javnog poziva"},
+ {"op": "replace_paragraph", "by": "29/25 čl. 2", "article": "čl. 5", "paragraph": 2, "expect": "(2) Ako Ured dođe do saznanja",
+  "text": "(2) Ako je kandidat naveo nepotpune podatke u obrascu za prijavu, od kandidata će se zatražiti da u određenom roku dopuni obrazac."},
+ {"op": "replace_paragraph", "by": "29/25 čl. 2", "article": "čl. 5", "paragraph": 3, "expect": "(3) Ako kandidat ne postupi",
+  "text": "(3) Ako postoje indicije da je kandidat naveo netačne podatke u obrascu za prijavu od kandidata će se zatražiti da u određenom roku dostavi dokaz o ispunjavanju traženih uvjeta."},
+ {"op": "replace_paragraph", "by": "29/25 čl. 2", "article": "čl. 5", "paragraph": 4, "expect": "(4) Kandidati iz stava (3)",
+  "text": "(4) Ako kandidat ne postupi u skladu sa st. (2) i (3) ovog člana smatrat će se da je odustao od prijave i neće se uvrstiti na listu."},
+ {"op": "insert_paragraph", "by": "29/25 čl. 2", "article": "čl. 5", "after": 4,
+  "text": "(5) Ako se utvrdi da kandidat ne ispunjava uvjete iz javnog poziva neće se uvrstiti na listu."},
+ {"op": "replace", "by": "29/25 čl. 3", "article": "čl. 6", "paragraph": 1,
+  "old": "c) na osnovu člana 5. stav (3) ovog pravilnika;\nd) prestankom", "new": "c) prestankom", "inserts": "c)"}
+]

@@ -404,3 +404,4 @@ Every section of the source records in this directory and the files that hold it
 | Elections, political organisations, party financing, immunity, deputies (MH-2869) | `brcko--constitution-and-elections` |
 | RS election law, referendum, immunity and party financing (MH-2870) | `rs--constitution-and-elections` |
 | Economic and social rights, persons with disabilities, prevention of torture (MH-2872) | `state--human-rights` |
+| Pardon; free legal aid with its bylaws (MH-2884) | `state--criminal-law` |

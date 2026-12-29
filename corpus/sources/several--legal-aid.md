@@ -68,7 +68,7 @@ the issues of 2026 (1 to 14). Unsko-sanski and Hercegovačko-neretvanski: the in
 - **Pardon: Zakon Bosne i Hercegovine o pomilovanju, 93/05** (30. 12. 2005), 23 articles. The act lists of Službeni glasnik BiH show no amendment to 2026. The gazette gives no free text of 2005. Text: the Ministry
   of Justice's library, `https://www.mpr.gov.ba/biblioteka/zakoni/bs/default.aspx?id=2031&langTag=bs-BA`, unreachable from the runner; the Wayback Machine's copy
   (`https://web.archive.org/web/2023id_/<url>`) is a PDF with a text layer, SHA-256 `6262a5832775f5c3c4de3c2887bd0ee03c0f237ac1343ca2ca3163fd0d8543a9`. A lawyer's copy
-  (advokat-prnjavorac.com) has the same words; it is not a source. Ingest: MH-2884.
+  (advokat-prnjavorac.com) has the same words; it is not a source. Ingested: MH-2884 (`state--criminal-law.md`).
 - Its čl. 22 orders the entities and Brčko to bring their laws into line within three months: a lead for the pardon laws of MH-2824, MH-2826, MH-2827.
 - **Earlier law**: 42/04 (in force from 18. 9. 2004), repealed by the High Representative's decision 300/04 (54/04), which Parliament adopted in 32/07. Decision 366/05 (65/05) suspended every power to pardon until each
   level had a law that respects the state's competence; the texts are on ohr.int.
