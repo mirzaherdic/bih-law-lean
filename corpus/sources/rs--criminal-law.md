@@ -62,3 +62,27 @@ Built by `scripts/corpus/rs_protection_weapons_hunting.py` (its notes: `rs_prote
   and registers of the Agency (21/19) and on the management of confiscated property (91/20). The Agency's page 'Подзаконски акти'
   (`auoirs.net`) posts only the issues with its internal organisation rulebook (86/20, 11/21, 80/23, 14/25, 89/26). No title in the act lists shows
   the rulebook on the costs of keeping the property (čl. 51 st. 2).
+
+## Implementing acts of the misdemeanour law (MH-2841)
+
+Searched on 2026-12-29 for the acts MH-99 knew by title (`corpus/sources/fbih--criminal-law-and-registers.md`, "Misdemeanour bylaws"). **No text was found; nothing was ingested, and the branch ends here**: no extraction or candidate search is filed.
+The titles are from the gazette's act lists (`online.slglasnik.org/sr/propisi/<issue>`), read again for these four issues.
+
+| Provision | Act | Gazette | Result |
+|---|---|---|---|
+| čl. 226 st. 3 | Pravilnik o sadržaju i načinu vođenja prekršajne evidencije Registra (Ministry of Justice) | 21/19 (14. 3. 2019) | **Not available** |
+| čl. 74 st. 6 | Pravilnik o primjeni mjere policijskog upozorenja (Ministry of the Interior) | 32/17 (3. 4. 2017) | **Not available**. The list gives the title only: that its basis is this law, and not čl. 124 of the juvenile justice law, is MH-99's reading and could not be checked |
+| čl. 98 st. 1, čl. 242 | Uputstvo o načinu vođenja evidencija o izrečenim vaspitnim mjerama (Ministry of Health and Social Protection) | 2/15 (19. 1. 2015) | **Not available** |
+| čl. 10 st. 3 | Pravilnik o izgledu i sadržaju Dokumenta o pravima okrivljenih i zadržanih lica u prekršajnom postupku (Ministry of Justice) | 72/14 (13. 8. 2014) | **Not available**; by its title a form |
+| čl. 149 st. 8 | form of the misdemeanour order: each authorised body sets its own, after the Ministry of Justice's opinion | none | A form; none was found. The archive has only the Ministry of the Interior's procurement decisions for printing them |
+
+What was searched:
+
+- **Direct**: vladars.rs, vladars.net, mup.vladars.rs, mup.vladars.net do not answer from the runner. The gazette's texts need a login. The Tax Administration (poreskaupravars.org) answers; its site search shows nothing on the misdemeanour record.
+- **Internet Archive** (CDX index, file names, then the pages named): the Ministry of Justice's folder on both domains (275 and 85 documents); all ministries on vladars.net and all of vladars.rs for names with prekršaj, upozorenje, vaspitn-, zadržan- in both scripts;
+  the Ministry of the Interior on both domains, whose own list of bylaws (`index.php?vijest=propisi&vrsta=podzakonskiakti`, captures of February and July 2024) and folders `zakoni/podzakonski_cir`, `novi-panel/uploads/propisi/podzakonski` hold other acts only. A file whose name says nothing of its content could be missed.
+- **Judicial portal** (pravosudje.ba) and the web, in both scripts, by title and gazette number: copies of the law and articles about it, no text of these acts. Commercial databases were not used.
+
+**Gazette page of 90/23 found** (MH-98 had only the adopted text): the Ministry of the Interior's copy, Cyrillic, text layer, issue pp. 7-8:
+`https://www.mup.vladars.net/zakoni/rs_cir/ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O PREKRSAJIMA REPUBLIKE SRPSKE (Sluzbeni glasnik RS, broj 90.23).pdf`, archive capture 20240530134858. Its čl. 1 to 8 were compared with the edits applied to
+`corpus/rs/zakon-o-prekrsajima-republike-srpske` (whole new paragraphs and čl. 191 letter by letter after transliteration, the inserted words by reading): no difference. The note in that act's `meta.json` that no gazette page was found is superseded by this.

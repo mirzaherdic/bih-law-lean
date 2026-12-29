@@ -341,3 +341,20 @@ Built by `scripts/corpus/brcko_criminal_special.py` from the Assembly's register
 - **Pardon law**: a Ghostscript PDF whose Type 1 fonts name no encoding for č, ć, đ, š, ž; `pdf_text.py` leaves these letters out. The recipe reads them from the fonts' `/CharSet`.
 - **Access**: the server refuses connections for some minutes after about fifteen quick requests (2026-12-29); leave several seconds between them.
 - **Not ingested**: the earlier pardon law 8/00, 1/01, repealed by 13/07 čl. 21; the bylaws under the confiscation law.
+
+## Implementing acts of the misdemeanour law (MH-2841)
+
+Searched on 2026-12-29. **No text and no title was found; nothing was ingested, and the branch ends here**: no extraction or candidate search is filed. Whether the acts were ever adopted is not known.
+
+| Provision (24/07 and later) | Act | Result |
+|---|---|---|
+| čl. 83 st. 3 | rulebook on the content and keeping of the misdemeanour record (Judicial Commission, with the consent of the Chief of Police) | **Not found** |
+| čl. 92 st. 7 | rulebook on work for the common good or the local community (Judicial Commission, within 90 days) | **Not found**. The Commission's Pravilnik o vrsti i uslovima rada za opće dobro na slobodi is of the criminal sanction (MH-99) |
+| čl. 35 st. 7, 42 st. 1, 59 st. 4 | forms of the misdemeanour order, the request and the decision (Judicial Commission) | **Not found**; forms, whose contents the law lists |
+
+What was searched:
+
+- **Judicial Commission**: its list of rulebooks (category 117828, 30 entries in Bosnian and 30 in Serbian): none on misdemeanours. The portal's downloads 79400 to 79760, where its older acts lie (261 files; the other 100 ids do not exist): none with a text layer is an implementing act of this law or speaks of the misdemeanour record or order. 78 are scans or give no usable text and were not read.
+- **Government** (bdcentral.net): no answer again, http and https. In the Internet Archive no file with prekršaj, pravosudn- or dobro in its name is an implementing act; the hits are the law of 2000 with its amendments, the law on the tax administration's page, procurement and news.
+  No issue of the gazette is archived there either (names with 'službeni glasnik': tenders for printing and binding it, and copies of single laws of 2000 to 2005).
+- **Gazette** (sg.skupstinabd.ba): login page. The Assembly's register holds laws (MH-98). Web searches, also limited to the sites of the Police, the Assembly, the Government and the courts: no copy.
