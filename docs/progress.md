@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2840 · Misdemeanour bylaws ingested: state 43/18 (record, with 8 forms), 5/10 (request form), 66/21 (ne bis in idem), FBiH 105/14; FBiH 44/08 and 80/07 unavailable, 50/07 rests on the ended law 31/06
 - 2026-12-29 · MH-2824 · Ingested seven FBiH acts: witness protection (36/03), pardon (22/09 with 91/15), the register of sexual offenders against children (13/24) and its rulebook (73/24), amnesties 48/99, 42/06 and 5/14; four older amnesty laws left out with reasons. Lint: no error; the linter now reads a list of offences in small letters as the criminal code's articles. Next: MH-2896 (norms), MH-2897 (candidates).
 - 2026-12-29 · MH-2853 · Ingested Council of Europe Convention 108, its amendments of 1999, the Additional Protocol ETS 181 (Međunarodni ugovori 7/04) and the Amending Protocol CETS 223 (7/22; not in force: 34 of 38 ratifications); filed MH-2914 and MH-2915
 - 2026-12-29 · MH-2834 · RS laws on domestic violence, cultural goods, nature protection, weapons and hunting ingested (452 articles, two with their amendments applied); extraction and search filed

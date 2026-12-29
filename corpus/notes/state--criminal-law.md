@@ -2,6 +2,24 @@
 
 Part of `corpus/notes/state.md`, which names the other parts.
 
+## Misdemeanour bylaws of the state (MH-2840)
+
+Acts: `state/pravilnik-o-sadrzaju-i-nacinu-vodjenja-prekrsajne-evidencije` (43/18), `state/pravilnik-o-obrascu-zahtjeva-za-pokretanje-prekrsajnog-postupka` (5/10), `state/uputstvo-za-postupanje-u-krivicnim-i-prekrsajnim-predmetima-u-situacijama-kada-postoji-mogucnost-povrede-nacela-ne-bis-in-idem` (66/21)
+
+- The FBiH rulebook 105/14: `corpus/notes/fbih--criminal-law.md`, same issue.
+- **Not extracted yet.** Sources, and the acts left out: `corpus/sources/state--criminal-law.md`, the section of this issue.
+- **In force** (reckoned): 43/18 on 4. 7. 2018, 66/21 on 6. 11. 2021; 5/10 by its čl. 6 on its adoption, 4. 1. 2010, before its publication on 25. 1. 2010.
+- **Leads, not findings** (read at ingest, not searched):
+  - BIH-3035 (who adopts the state rulebook): 43/18 was adopted by the Minister under čl. 37 of the law, and can now be cited;
+  - 43/18 čl. 9 st. 1 speaks of fines collectable for three years from entry in the record; the law's čl. 40 st. 2 deletes a fine from the register five years after it became final;
+  - 43/18 čl. 8 st. 1 lets data out 'samo ako za to postoje opravdani razlozi', also to citizens on their own request, and form 1 makes them explain the legal basis; the law's čl. 39 st. 6 asks citizens for no reason;
+  - 43/18 čl. 7 gives all bodies of čl. 2 st. 1 b) free access; the law's čl. 39 st. 2 ties data to a proceeding;
+  - 43/18 čl. 12 keeps data entered under earlier rules for good; the law's čl. 38 deletes after two years;
+  - 43/18 čl. 5 st. 2 has the court enter the opening of proceedings when it decides; the law's čl. 37 st. 3 when it receives the request;
+  - 43/18: form 7 rests on čl. 39 st. 3 of the law, form 8 on st. 2, for the same data on a natural and a legal person; čl. 9 st. 2 and čl. 11 st. 2 cite wrong paragraphs;
+  - 5/10 čl. 6: in force before publication;
+  - 66/21 čl. 5 st. 3 holds back misdemeanour proceedings until the section answers, čl. 8 until the prosecutor decides; no time limit for the answer. Compare the limitation periods of the law's čl. 22 to 25.
+
 ## Krivični zakon Bosne i Hercegovine (MH-2313)
 
 Acts: `state/krivicni-zakon-bosne-i-hercegovine`

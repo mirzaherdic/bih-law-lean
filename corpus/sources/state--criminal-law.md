@@ -2,6 +2,33 @@
 
 Part of `corpus/sources/state.md`, which names the other parts.
 
+## Misdemeanour bylaws (MH-2840)
+
+State and FBiH bylaws on the misdemeanour record, the register of fines, the forms and *ne bis in idem*, read on 2026-12-29. Recipe: `scripts/corpus/misdemeanour_bylaws.py`. The list came from MH-99 (`fbih--criminal-law-and-registers.md`) and MH-2788.
+
+| Act | Gazette | Status |
+|---|---|---|
+| State: rulebook on the misdemeanour record | 43/18 (`/page/akt/L5Hz07OxZQ0=`) | **Ingested**: 14 articles, forms 1 to 8 (they ask for reasons, fix what a certificate holds and say who gets deleted data) |
+| The rulebook of the same title | 25/09 | Not ingested: repealed by 43/18 čl. 13. Copy: `mup.ks.gov.ba/propisi_svi`, page 9 of the list |
+| State: rulebook on the form of the request to open proceedings | 5/10 (`8W9Eeuw5avw=`: Croatian edition; Bosnian text in the issue's free PDF) | **Ingested**: 6 articles. The form holds no rule |
+| State: instruction of the Indirect Taxation Authority on *ne bis in idem* | 66/21 (`zYW7ra5SWds=`) | **Ingested**: 13 articles. Not made under the misdemeanour law, but it says when the Authority may open misdemeanour proceedings. The form of the notice holds no rule |
+| The instruction of the same title | 64/16 (`cTSIcqenYMU=`) | Not ingested, read whole: repealed by 66/21 čl. 12 (notice within 10 days, now 15) |
+| FBiH: rulebook on the form of the request | 105/14 | **Ingested**: 6 articles, gazette page on `mup.ks.gov.ba/propisi_svi` (page 11 of the list). The form holds no rule |
+| FBiH: the rulebook of the same title | 15/14 (the same list) | Not ingested, read whole: made under čl. 41 of the law 31/06, replaced in substance by 105/14, which does not repeal it in words |
+| FBiH: rulebook on the misdemeanour record | 50/07 | Not ingested, read whole; see below. Copy, not a gazette page: `web.archive.org/web/20220806170123id_/http://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/pravilnik_o_sadrzaju_i_nacinu_vodenja_prekrsajne_evidencije_50-07.pdf` |
+| FBiH: its amendment | 44/08 | **Unavailable** |
+| FBiH: instruction on entering data in the register of fines | 80/07 | **Unavailable** from an official source; a commercial site (podaci.net) shows a text, not used |
+| FBiH: rulebook on the police warning | 90/15 (`mup.ks.gov.ba/propisi_svi`, page 10 of the list) | Not ingested here: čl. 1 implements the FBiH law on children and juveniles in criminal proceedings (7/14, now 74/20). Lead for MH-2829 |
+
+- **Do the FBiH rulebooks of 2007 and 2008 still apply?** The law 63/14 ends the law 31/06 (čl. 113 st. 1) and no provision of čl. 109 to 114 keeps the acts made under it. Čl. 99 st. 5 has the Minister of the Interior make a new act on the record, čl. 102 st. 3 the Ministry one on entering fines within three months.
+  The act lists of 2014 to 2026 show neither. So 50/07 and 80/07 rest on an ended law; whether practice still follows them was not found. Their articles cite 31/06 throughout. Without 44/08 the last text of 50/07 is unknown too, so nothing of it may be cited.
+- **Searched for 44/08 and 80/07**: sluzbenilist.ba (titles only; the issue PDFs of 50/07, 80/07, 44/08, 15/14, 105/14 and 90/15 need a login); the list of the Ministry of the Interior of Kanton Sarajevo (15 pages, of which pages 2 and 3 did not answer); the Wayback Machine's files of
+  mup.ks.gov.ba, fmup.gov.ba and fmp.gov.ba, by file name; web searches by title and number.
+- **Amendment check**: act lists of Službeni glasnik BiH 2009–2026 and Službene novine FBiH 2006–2026, patterns PREKRŠAJ, NOVČANIH KAZN, NE BIS IN IDEM, POLICIJSK… UPOZOR, all issues read. They show nothing later on these acts. The lists of these issues are empty (not checked further):
+  BiH 2013: 16, 81; 2014: 33, 91; 2015: 15, 47, 49, 64, 66; 2016: 1, 15, 27, 50, 73; 2017: 31, 61, 63, 65; 2018: 44, 73; 2019: 18, 31, 38, 40, 47, 49, 51, 57, 58, 67, 71; 2020: 3, 5, 9, 11, 19, 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88;
+  2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5. FBiH 2012: 72; 2018: 90; 2019: 59, 61; 2022: 4, 5.
+- **Access**: sluzbenilist.ba and mup.ks.gov.ba refuse connections for minutes at a time; repeat. The links of `mup.ks.gov.ba` that search engines show (`/sites/mup.ks.gov.ba/files/…`) answer 404, those of the list (`/sites/default/files/…`) work.
+
 ## Criminal code of BiH (MH-2313)
 
 `scripts/corpus/state_criminal_code.py` (`--offline` uses `raw/`), edits in `scripts/corpus/amendments/state-krivicni-zakon-bosne-i-hercegovine.json`. Copies of the Prosecutor's Office of BiH, `https://tuzilastvobih.gov.ba/files/docs/` (each URL in `meta.json`).

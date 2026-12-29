@@ -182,3 +182,12 @@ Acts: `fbih/krivicni-zakon-federacije-bosne-i-hercegovine`
       prijavom' ('blagovremenom'). For čl. 398 the copy prints '500.00 KM'; the register's 500.000 KM is kept.
     - Wording in both copies: čl. 345 st. 2 'kazna zatvora pet godina zatvora', čl. 335 st. 2 'imovnu', čl. 350 'instititucije', čl. 348 st. 5 'šest mjeseca', čl. 370 st. 2 'Ko … učinitelj će se
       kazniti'; 'većih razmjera' (čl. 332, 354) beside 'velikih razmjera' and 'većeg opsega'.
+
+## Request to open misdemeanour proceedings (MH-2840)
+
+Act: `fbih/pravilnik-o-obrascu-zahtjeva-za-pokretanje-prekrsajnog-postupka` (105/14)
+
+- **Not extracted yet.** In force on 3. 1. 2015 (reckoned). Sources, and the FBiH acts left out: `corpus/sources/state--criminal-law.md`, the section of this issue.
+- **Leads, not findings** (read at ingest, not searched):
+  - 105/14 čl. 3 c) asks for a foreigner's passport number only; the FBiH law's čl. 62 st. 1 item 3 also for the state that issued it and the date of birth;
+  - gap: FBiH čl. 99 st. 5 and čl. 102 st. 3 call for acts the act lists of 2014 to 2026 do not show; the acts of 2007 rest on the law 31/06, ended by čl. 113.

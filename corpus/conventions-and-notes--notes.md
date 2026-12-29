@@ -28,6 +28,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o zaštiti i dobrobiti životinja, Zakon o fitofarmaceutskim sredstvima BiH (MH-1661) | `notes/state--agriculture.md` |
 | Zakon o zaštiti zdravlja bilja (MH-1662) | `notes/state--agriculture.md` |
 | Ustav Bosne i Hercegovine (MH-2327) | `notes/state--constitution.md` |
+| Misdemeanour bylaws of the state (MH-2840) | `notes/state--criminal-law.md` |
 | Krivični zakon Bosne i Hercegovine (MH-2313) | `notes/state--criminal-law.md` |
 | Zakon o krivičnom postupku Bosne i Hercegovine (MH-94) | `notes/state--criminal-law.md` |
 | Zakon BiH o izvršenju krivičnih sankcija, pritvora i drugih mjera (MH-2618, MH-2621) | `notes/state--criminal-law.md` |
@@ -108,6 +109,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o prekršajima (MH-939) | `notes/fbih--criminal-law.md` |
 | Zakon o izvršenju krivičnih sankcija FBiH (MH-1310) | `notes/fbih--criminal-law.md` |
 | Krivični zakon FBiH (MH-1292) | `notes/fbih--criminal-law.md` |
+| Request to open misdemeanour proceedings (MH-2840) | `notes/fbih--criminal-law.md` |
 | Zakon o krivičnom postupku Federacije BiH (MH-1289) | `notes/fbih--criminal-procedure.md` |
 | Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku FBiH (MH-1297) | `notes/fbih--criminal-procedure.md` |
 | Zakon o imunitetu Federacije BiH (MH-1706) | `notes/fbih--criminal-procedure.md` |

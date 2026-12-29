@@ -389,4 +389,5 @@ Every section of the source records in this directory and the files that hold it
 | Laws on free legal aid and free defence in criminal proceedings (MH-2828) | `several--legal-aid` |
 | State laws on pardon and amnesty (MH-2828) | `several--legal-aid` |
 | Laws on domestic violence, cultural goods, nature, weapons and hunting (MH-2834) | `rs--criminal-law` |
+| Misdemeanour bylaws (MH-2840) | `state--criminal-law` |
 | Council of Europe treaties on personal data (MH-2853) | `state` |

@@ -99,6 +99,8 @@ Probed on 2026-12-23; the URLs are in each act's `meta.json`.
 
 ## Misdemeanour bylaws: the dependency check (MH-99)
 
+Tier 2 took these bylaws up: `corpus/sources/state--criminal-law.md`, MH-2840 (what is now in `corpus/`, what is unavailable).
+
 Tier 1 check of what the four misdemeanour laws (state, FBiH, RS, Brčko) leave to a bylaw, 2026-12-26. A bylaw is taken in only where a core provision or a live finding cannot be decided without it. **None qualifies; nothing was ingested.**
 Act lists, titles only (`gazette_toc.py`, patterns on misdemeanours, records of fines, community work, deprivation of liberty, police warning, educational measures, rights of detained persons): Službeni glasnik BiH 2007–2026,
 Službene novine FBiH 2006–2026 (from 2014 also every act of the Federal Ministry of Justice), Službeni glasnik RS 2014–2026. Brčko: the list of bylaws of the Judicial Commission on the judicial portal; the District's gazette has no free act lists.
