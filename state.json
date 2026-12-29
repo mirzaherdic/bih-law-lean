@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "failures": {
   "github_search": 0,
   "lean_law_map": 0,
@@ -39,6 +39,75 @@
     "t": [
      "proved-vs-read",
      "ref-resolve"
+    ]
+   },
+   "andorra-ivanpayan": {
+    "h": {
+     "approach": "05205b332f83",
+     "audit": "7e10a3771b39",
+     "corpus": "c76935f53ee8",
+     "derived_projects": "b6a96eec6aa4",
+     "id": "f4c13680a50f",
+     "jurisdiction": "1ec5aefe697a",
+     "kind": "835df9df5902",
+     "legal_domain": "63dd8a324128",
+     "posts": "97d170e1550e",
+     "replication": "ba9715046c67",
+     "repo": "bfd5e28a1c5e",
+     "sources": "eeb787a92f69",
+     "techniques": "dee5944d8435",
+     "title": "a5132a1eae94",
+     "who": "bc8b20ce8214"
+    },
+    "n": {
+     "approach.bommarito_level": "L1",
+     "approach.route": "A",
+     "audit.confirmed": 29,
+     "audit.faults_proved": 75,
+     "audit.refs_checked": 11739,
+     "audit.units": 880,
+     "corpus.size": "880 documents, 27,219 articles, 11,739 references checked, 892 theorems; 882 .lean files (2.6 MB)",
+     "replication.ci": "green"
+    },
+    "t": [
+     "proved-vs-read",
+     "ref-resolve",
+     "source-fidelity"
+    ]
+   },
+   "andorra-l3wi": {
+    "h": {
+     "approach": "30ac12dcf843",
+     "audit": "bcfd9762d038",
+     "corpus": "80e950e79f7f",
+     "derived_projects": "97d170e1550e",
+     "id": "4bcd7d03d830",
+     "jurisdiction": "1ec5aefe697a",
+     "kind": "835df9df5902",
+     "legal_domain": "1608e468eac7",
+     "posts": "97d170e1550e",
+     "replication": "2e4d07f218d6",
+     "repo": "7fdaeac80b90",
+     "sources": "53c11b7b5314",
+     "techniques": "3870016a05d5",
+     "title": "4f5d96388e25",
+     "who": "f951776ff686"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "B",
+     "audit.confirmed": 83,
+     "audit.refs_checked": 6047,
+     "audit.units": 881,
+     "corpus.size": "348 of 881 instruments modelled; 367 Lean files and 18,605 theorems (README); 374 .lean files in the repository (27.1 MB)",
+     "replication.ci": "none"
+    },
+    "t": [
+     "calc-properties",
+     "in-force",
+     "ref-resolve",
+     "source-fidelity",
+     "versions"
     ]
    },
    "argentina-lucasputer": {
@@ -509,8 +578,8 @@
    "bosnia-bih-law-lean-herdic": {
     "h": {
      "approach": "738f00c75e9b",
-     "audit": "9fbca4315a9a",
-     "corpus": "7a8b660fc5b6",
+     "audit": "2c7512643118",
+     "corpus": "4cfac6eb7a16",
      "id": "4cedb90f8bff",
      "jurisdiction": "80be17b540c7",
      "kind": "835df9df5902",
@@ -526,8 +595,8 @@
     "n": {
      "approach.bommarito_level": "L3",
      "approach.route": "C",
-     "audit.faults_proved": 1405,
-     "corpus.size": "1,405 certified findings, 1,339 candidates, 811 rejected (FINDINGS.md, 27 Dec 2026)",
+     "audit.faults_proved": 1765,
+     "corpus.size": "1,765 certified findings, 1,058 candidates, 875 rejected (FINDINGS.md, 29 Dec 2026)",
      "replication.ci": "green"
     },
     "t": [
@@ -1110,7 +1179,7 @@
    "bulgaria-alethia": {
     "h": {
      "approach": "05205b332f83",
-     "audit": "57dfab6d674c",
+     "audit": "bf5bdfb28f94",
      "corpus": "afc61b97f56f",
      "derived_projects": "97d170e1550e",
      "id": "ee6075d7ccae",
@@ -1128,8 +1197,8 @@
     "n": {
      "approach.bommarito_level": "L1",
      "approach.route": "A",
-     "audit.faults_proved": 190,
-     "audit.refs_checked": 62542,
+     "audit.faults_proved": 178,
+     "audit.refs_checked": 62604,
      "audit.units": 49,
      "corpus.size": "8 acts; 14 Lean files (0.1 MB) in kernel/",
      "replication.ci": "green"
@@ -1690,7 +1759,7 @@
    "china-lean-cn-law": {
     "h": {
      "approach": "5c12c0c8e98b",
-     "audit": "4178e93f2f49",
+     "audit": "a30f33bb4b72",
      "corpus": "7cca5b71a632",
      "derived_projects": "97d170e1550e",
      "id": "6b8036e8177f",
@@ -1709,7 +1778,7 @@
      "approach.bommarito_level": "L1 + L3 (boundary rules)",
      "approach.route": "A+B",
      "audit.confirmed": 16,
-     "audit.faults_proved": 731,
+     "audit.faults_proved": 738,
      "audit.units": 23256,
      "corpus.size": "300 of 300 national laws (23,257 articles) checked for structure; 23,256 articles compiled to 48,546 rights, duties and penalty rules; deeper verification of 103 laws and regulations (4,842 articles)",
      "replication.ci": "green"
@@ -2101,7 +2170,7 @@
      "jurisdiction": "5ac1fe2302f1",
      "kind": "05c78576f4a6",
      "legal_domain": "ad677fb7b003",
-     "posts": "689c42d2236f",
+     "posts": "2757afbebb93",
      "replication": "9b49453cff2f",
      "repo": "2be88ca4242c",
      "sources": "97d170e1550e",
@@ -2315,6 +2384,38 @@
      "ref-resolve",
      "source-fidelity",
      "versions"
+    ]
+   },
+   "cuba-luba-reyneill": {
+    "h": {
+     "approach": "30ac12dcf843",
+     "audit": "3cca4cd1ee2c",
+     "corpus": "12baaa0d1c57",
+     "derived_projects": "97d170e1550e",
+     "id": "dc159042a036",
+     "jurisdiction": "ed3ca42c2978",
+     "kind": "835df9df5902",
+     "legal_domain": "82d1a6601dcd",
+     "posts": "ce9107767983",
+     "replication": "2e4d07f218d6",
+     "repo": "ff6201001169",
+     "sources": "97d170e1550e",
+     "techniques": "a6164618cf47",
+     "title": "f3137ec58d30",
+     "who": "1cc800466165"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "B",
+     "audit.units": 3367,
+     "corpus.size": "3,367 paragraphs and items (88,677 words); 19 .lean files (1.7 MB)",
+     "replication.ci": "none"
+    },
+    "t": [
+     "conflicts",
+     "open-texture",
+     "proved-vs-read",
+     "source-fidelity"
     ]
    },
    "cyprus-north-kktc": {
@@ -3706,6 +3807,40 @@
      "versions"
     ]
    },
+   "ghana-constitution-dotaziz": {
+    "h": {
+     "approach": "a2fce1549d16",
+     "audit": "81319d55903d",
+     "corpus": "db3965cb0212",
+     "derived_projects": "97d170e1550e",
+     "id": "4c9db09f0d7f",
+     "jurisdiction": "0643568117de",
+     "kind": "835df9df5902",
+     "legal_domain": "e8d81af86b67",
+     "posts": "97d170e1550e",
+     "replication": "ba9715046c67",
+     "repo": "29847788d7de",
+     "sources": "9d78cbb81376",
+     "techniques": "72d649d7a9a3",
+     "title": "77914bf96771",
+     "who": "36c94dd47df3"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "A+B",
+     "audit.refs_checked": 1229,
+     "audit.units": 349,
+     "corpus.size": "349 provisions, 1,857 text units; 40 .lean files (1.5 MB)",
+     "replication.ci": "green"
+    },
+    "t": [
+     "open-texture",
+     "procedure",
+     "proved-vs-read",
+     "ref-resolve",
+     "versions"
+    ]
+   },
    "guatemala-lean-guatemalan-law-esnorki2008": {
     "h": {
      "approach": "a54c05a695f8",
@@ -4056,8 +4191,8 @@
    "hungary-szilagyi": {
     "h": {
      "approach": "a2fce1549d16",
-     "audit": "a7fae2c74405",
-     "corpus": "d428ac8097d8",
+     "audit": "a36c11c6991c",
+     "corpus": "b48181413546",
      "derived_projects": "97d170e1550e",
      "id": "a6bf99a2ea35",
      "jurisdiction": "141a40b58bc8",
@@ -4074,9 +4209,9 @@
     "n": {
      "approach.bommarito_level": "L3",
      "approach.route": "A+B",
-     "audit.refs_checked": 245497,
+     "audit.refs_checked": 242146,
      "audit.units": 2048,
-     "corpus.size": "2,048 Acts, 433,397 provisions, 247,186 references kept",
+     "corpus.size": "2,048 Acts, 427,438 provisions, 246,597 references kept",
      "replication.ci": "green"
     },
     "t": [
@@ -4586,7 +4721,7 @@
      "jurisdiction": "3f5395ee1127",
      "kind": "835df9df5902",
      "legal_domain": "62cc56afab63",
-     "posts": "7b3dda36f784",
+     "posts": "d2196928a55a",
      "replication": "ba9715046c67",
      "repo": "fd54b1662a2a",
      "sources": "97d170e1550e",
@@ -5027,17 +5162,52 @@
      "ref-resolve"
     ]
    },
+   "italy-jyrki": {
+    "h": {
+     "approach": "30ac12dcf843",
+     "audit": "5cfb7f98007b",
+     "corpus": "c49920212b2d",
+     "derived_projects": "97d170e1550e",
+     "id": "351fca3edfae",
+     "jurisdiction": "7dcb102447d8",
+     "kind": "835df9df5902",
+     "legal_domain": "028b17abe34f",
+     "posts": "97d170e1550e",
+     "replication": "2e4d07f218d6",
+     "repo": "8c590f67aa82",
+     "sources": "97d170e1550e",
+     "techniques": "5866cb92af9c",
+     "title": "b419222fc861",
+     "who": "8f4a28bf9725"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "B",
+     "audit.faults_proved": 3589,
+     "audit.refs_checked": 220031,
+     "audit.units": 2965,
+     "corpus.size": "149 modules, 2,246 theorems, 8,611 checked quotations; 358 .lean files (38 MB)",
+     "replication.ci": "none"
+    },
+    "t": [
+     "calc-properties",
+     "differential",
+     "ref-resolve",
+     "source-fidelity",
+     "three-valued"
+    ]
+   },
    "italy-lorenzo": {
     "h": {
      "approach": "05205b332f83",
-     "audit": "4d9572a828c6",
+     "audit": "2b129b6258fa",
      "corpus": "3739e97a957a",
      "derived_projects": "97d170e1550e",
      "id": "495c0be7666a",
      "jurisdiction": "dd4328a7570e",
      "kind": "835df9df5902",
      "legal_domain": "4468e5c7d1b9",
-     "posts": "f1daf42c292d",
+     "posts": "defbb2c4d862",
      "replication": "ba9715046c67",
      "repo": "1e1762e1a8e5",
      "sources": "97d170e1550e",
@@ -5048,8 +5218,8 @@
     "n": {
      "approach.bommarito_level": "L1",
      "approach.route": "A",
-     "audit.faults_proved": 36243,
-     "audit.refs_checked": 902633,
+     "audit.faults_proved": 39652,
+     "audit.refs_checked": 905557,
      "audit.units": 97925,
      "corpus.size": "2,071 Lean files (169.8 MB)",
      "replication.ci": "green"
@@ -7064,7 +7234,7 @@
      "kind": "835df9df5902",
      "legal_domain": "4de1cb0ab82c",
      "outside_recheck": "6197b89cd7fd",
-     "posts": "0f411e7a2c20",
+     "posts": "36c396dfcc77",
      "replication": "ba9715046c67",
      "repo": "1754fee1f4b8",
      "sources": "4bbe355db64d",
@@ -8216,7 +8386,7 @@
      "legal_domain": "b81cad3e5c78",
      "posts": "97d170e1550e",
      "replication": "ba9715046c67",
-     "repo": "460fce473ab1",
+     "repo": "bf98ff2efff3",
      "sources": "97d170e1550e",
      "techniques": "3c4a7ca513d9",
      "title": "3f9059a1071e",
@@ -8476,15 +8646,15 @@
    "slovenia-kokelj": {
     "h": {
      "approach": "cfb4c7cf3dda",
-     "audit": "562d13a3a76e",
-     "corpus": "6dd89eb7b234",
+     "audit": "c32bc6db5523",
+     "corpus": "6f52cc859a28",
      "derived_projects": "97d170e1550e",
      "id": "57c62d30abc3",
      "jurisdiction": "ed265e2b887b",
      "kind": "835df9df5902",
      "legal_domain": "8c7502652e4a",
      "posts": "12087c69ff1b",
-     "replication": "2e4d07f218d6",
+     "replication": "ba9715046c67",
      "repo": "b0b2effadf1f",
      "sources": "97d170e1550e",
      "techniques": "b8b55743078b",
@@ -8495,10 +8665,10 @@
      "approach.bommarito_level": "L1 (structure and references); small executable rules for a contract checker",
      "approach.route": "A",
      "audit.faults_read": 14,
-     "audit.refs_checked": 85671,
+     "audit.refs_checked": 85765,
      "audit.units": 2079,
-     "corpus.size": "62 acts, about 16,000 articles, 49,288 paragraphs, 27,560 references checked, 1,129 Lean theorems (README)",
-     "replication.ci": "none"
+     "corpus.size": "2,079 acts, 63,398 articles, 177,459 paragraphs, 85,765 references checked, 30,379 Lean theorems (README)",
+     "replication.ci": "green"
     },
     "t": [
      "calc-properties",
@@ -8792,6 +8962,41 @@
      "versions"
     ]
    },
+   "spain-jyrki": {
+    "h": {
+     "approach": "30ac12dcf843",
+     "audit": "feb9537471f7",
+     "corpus": "ca12efd1f5d4",
+     "derived_projects": "97d170e1550e",
+     "id": "1b70734bdb26",
+     "jurisdiction": "cce61789c855",
+     "kind": "835df9df5902",
+     "legal_domain": "b71532985ff8",
+     "posts": "97d170e1550e",
+     "replication": "2e4d07f218d6",
+     "repo": "839fbb1786ba",
+     "sources": "97d170e1550e",
+     "techniques": "6c0ba49cd479",
+     "title": "8dd3e2532702",
+     "who": "8f4a28bf9725"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "B",
+     "audit.faults_proved": 882,
+     "audit.refs_checked": 148216,
+     "audit.units": 8551,
+     "corpus.size": "363 modules, 4,729 theorems, 22,836 checked quotations; 529 .lean files (34.7 MB)",
+     "replication.ci": "none"
+    },
+    "t": [
+     "calc-properties",
+     "differential",
+     "ref-resolve",
+     "source-fidelity",
+     "three-valued"
+    ]
+   },
    "spain-leyprobada": {
     "h": {
      "approach": "231ebea2b0ba",
@@ -8838,7 +9043,7 @@
      "jurisdiction": "451c249c86b1",
      "kind": "835df9df5902",
      "legal_domain": "d4220c8b671a",
-     "posts": "6ecfde5bea2c",
+     "posts": "02325a9e267b",
      "replication": "ba9715046c67",
      "repo": "2c34dae0c9c4",
      "sources": "4a700b3198a3",
@@ -8993,14 +9198,14 @@
     "h": {
      "approach": "30ac12dcf843",
      "corpus": "20f118a7bd0b",
-     "derived_projects": "97d170e1550e",
+     "derived_projects": "ce23dbb29ec4",
      "id": "fc4911c9cfa1",
      "jurisdiction": "68689df140f5",
      "kind": "835df9df5902",
      "legal_domain": "8d5de03a7f6c",
      "posts": "b03cec9e7421",
      "replication": "fa88f941b740",
-     "repo": "013f5c70ae5d",
+     "repo": "8707bfb26385",
      "sources": "1490c09ff380",
      "techniques": "837aee710d5a",
      "title": "1a93b04fab94",
@@ -9455,6 +9660,42 @@
      "in-force",
      "open-texture",
      "procedure",
+     "proved-vs-read",
+     "ref-resolve",
+     "versions"
+    ]
+   },
+   "turkey-mevzuatlean-hasanimer": {
+    "h": {
+     "approach": "05205b332f83",
+     "audit": "21e397b68875",
+     "corpus": "daf461a954b9",
+     "derived_projects": "97d170e1550e",
+     "id": "19be27177ca4",
+     "jurisdiction": "2508594a92a2",
+     "kind": "835df9df5902",
+     "legal_domain": "a992c7730db3",
+     "posts": "97d170e1550e",
+     "replication": "ba9715046c67",
+     "repo": "641bc9c9c224",
+     "sources": "81f1fd30009e",
+     "techniques": "586e61dfe5b4",
+     "title": "7bf2283909b6",
+     "who": "ef7e1b1b3e15"
+    },
+    "n": {
+     "approach.bommarito_level": "L1",
+     "approach.route": "A",
+     "audit.confirmed": 277,
+     "audit.faults_proved": 260,
+     "audit.refs_checked": 15618,
+     "audit.units": 887,
+     "corpus.size": "887 statutes, 15,618 article references, 260 theorems for the main scan; 25 .lean files (1.2 MB)",
+     "replication.ci": "green"
+    },
+    "t": [
+     "in-force",
+     "llm-extraction",
      "proved-vs-read",
      "ref-resolve",
      "versions"
@@ -10026,6 +10267,40 @@
      "source-fidelity"
     ]
    },
+   "us-eagle-naturalintell": {
+    "h": {
+     "approach": "30ac12dcf843",
+     "audit": "c9b0de06e389",
+     "corpus": "63db2fa2d4b1",
+     "derived_projects": "97d170e1550e",
+     "id": "3028f6c348a7",
+     "jurisdiction": "829c70c049e3",
+     "kind": "835df9df5902",
+     "legal_domain": "64d8a2697eba",
+     "posts": "97d170e1550e",
+     "replication": "ba9715046c67",
+     "repo": "8148d1406e6a",
+     "sources": "86b2add70dcd",
+     "techniques": "5965da309855",
+     "title": "8402571265c4",
+     "who": "33897366cdf4"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "B",
+     "audit.faults_proved": 35,
+     "audit.units": 3212155,
+     "corpus.size": "3,212,155 sections in force, 25,006,825 rules, 311 theorems (README and docs/COVERAGE.md); 43 .lean files (0.9 MB)",
+     "replication.ci": "green"
+    },
+    "t": [
+     "calc-properties",
+     "conflicts",
+     "defeasibility",
+     "source-fidelity",
+     "three-valued"
+    ]
+   },
    "us-fda-gmp-provengmp": {
     "h": {
      "approach": "738f00c75e9b",
@@ -10325,6 +10600,36 @@
     },
     "t": [
      "source-fidelity",
+     "three-valued"
+    ]
+   },
+   "usa-constitution-danome": {
+    "h": {
+     "approach": "738f00c75e9b",
+     "corpus": "c90c49a8ccad",
+     "derived_projects": "97d170e1550e",
+     "id": "e51b5fd64b78",
+     "jurisdiction": "11f39ca2a499",
+     "kind": "835df9df5902",
+     "legal_domain": "df9f0d8d31cd",
+     "posts": "97d170e1550e",
+     "replication": "ba9715046c67",
+     "repo": "cc8d981fe276",
+     "sources": "97d170e1550e",
+     "techniques": "6c9cbd590d92",
+     "title": "9a3536559def",
+     "who": "f64dff7eac5b"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "C",
+     "corpus.size": "8 .lean files, about 6 modules",
+     "replication.ci": "green"
+    },
+    "t": [
+     "conflicts",
+     "open-texture",
+     "procedure",
      "three-valued"
     ]
    },
@@ -10697,6 +11002,7 @@
   "jurisdictions": [
    "202 countries and territories",
    "alberta",
+   "andorra",
    "argentina",
    "australia",
    "austria",
@@ -10719,6 +11025,7 @@
    "comparative",
    "council of europe",
    "croatia",
+   "cuba",
    "cyprus",
    "czechia",
    "delaware",
@@ -10732,6 +11039,7 @@
    "general",
    "georgia",
    "germany",
+   "ghana",
    "global",
    "guatemala",
    "halifax",
@@ -10786,6 +11094,7 @@
    "taiwan province of china",
    "thailand",
    "toronto",
+   "turkey",
    "türkiye",
    "ukraine",
    "united kingdom",
@@ -10798,19 +11107,26 @@
   "spotted": [
    "ad-he-nx/mgk-stationary-law-lean",
    "aturio/indonesia-law-lean",
+   "crabresearch/two-bridge-signature-laws-lean4",
    "danome/us-constitution-lean",
    "domgag96/dvns-law",
+   "dotaziz/lean-ghana-constitution",
    "emberian/deodeflog",
    "fierthraix/rectangular-rook-mobility",
    "goodvernance/govlean",
    "hasanimer/mevzuatlean",
    "j0ss3/lean-honduran-law",
    "jacoposchenetti/osservatorio-spesa-pubblica",
+   "jyrkialakuijala/italian-law-lean",
+   "jyrkialakuijala/spanish-law-lean",
+   "jyrkialakuijala/swiss-law-lean",
    "kaloorfali/lean-ihl",
    "king-ty/sizhi",
+   "l3wi/lean-ad",
    "linas-p/lean-lithuanian-law",
    "mohitsethi1/canada-merger-control-lean",
    "moise-daniel-sci/universal-law-reentrant-flutter-lean4",
+   "naturalintell/eagle",
    "pcambre/lean-uruguayan-law",
    "pinchen147/singapore-law-lean",
    "richardsondx/lean-toronto-law",
@@ -10820,7 +11136,7 @@
    "xunhaoz/taiwan-traffic-law-lean",
    "zharia/legal-za-domestic-violence-act"
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "vocabulary": [
    "calc-properties",
    "conflicts",
@@ -12196,6 +12512,7 @@
   "conao3/lean-ritsuryo": "2026-12-19",
   "conao3/rust-ritsulint": "2026-12-19",
   "coystan/lean-mexican-law": "2026-12-19",
+  "crabresearch/two-bridge-signature-laws-lean4": "2026-12-29",
   "crafter-research/leyes-pe": "2026-12-19",
   "craneq-io/engine": "2026-12-19",
   "crazykingdra/legal-act-classification": "2026-12-19",
@@ -12214,6 +12531,7 @@
   "devskale/lean4austrianlaw": "2026-12-19",
   "dg996/dvns-law": "2026-12-19",
   "dhrupo/bangladesher-songbidhan": "2026-12-19",
+  "dingmao-wx/triangular-trap-critical-count": "2026-12-29",
   "dj-booth/lean-nz-law": "2026-12-21",
   "djcopp/nz-law-lean": "2026-12-19",
   "docceri/finnishlawlean": "2026-12-19",
@@ -12293,6 +12611,7 @@
   "isaac-kwon/lawlean": "2026-12-19",
   "itaru372/jp-constitution-loophole-lean": "2026-12-19",
   "ivandimitrov55/vechnitebojiizakoni": "2026-12-19",
+  "ivanpayan/lean-dret-andorra": "2026-12-29",
   "ivanpayan/lean-spanish-law": "2026-12-19",
   "j0ss3/lean-honduran-law": "2026-12-19",
   "jacopoborga/lis-power-law-bounds-lean": "2026-12-24",
@@ -12309,6 +12628,9 @@
   "jurisatlas/ba-legal-mcp": "2026-12-19",
   "jyjung-pineipfirm/kr-ip-law-lean": "2026-12-19",
   "jyrkialakuijala/finnish-law-lean": "2026-12-19",
+  "jyrkialakuijala/italian-law-lean": "2026-12-29",
+  "jyrkialakuijala/spanish-law-lean": "2026-12-29",
+  "jyrkialakuijala/swiss-law-lean": "2026-12-29",
   "jyrkialakuijala/swisslaw-lean": "2026-12-19",
   "kaijin7/constitution-ec": "2026-12-19",
   "kalbornoz-vibe/br-tax-lean": "2026-12-19",
@@ -12328,6 +12650,7 @@
   "kuberwastaken/leanvidhan": "2026-12-19",
   "kuil09/korea-constitution-lean": "2026-12-19",
   "l0cka/lean-aus-law": "2026-12-19",
+  "l3wi/lean-ad": "2026-12-29",
   "larsbx/hanbali-formal-kernel": "2026-12-19",
   "larsbx/hanbali-legal-inference": "2026-12-19",
   "larsbx/hanbali-qawaid-research": "2026-12-19",
@@ -13667,6 +13990,7 @@
   "muhamed2805/lexbh": "2026-12-19",
   "muratataturo/japan-law-as-code": "2026-12-19",
   "murzzsite/zakonidelo-bankrotstvo": "2026-12-19",
+  "naturalintell/eagle": "2026-12-29",
   "neopunisher/texas-law-lean": "2026-12-19",
   "nibzard/nn-ingest": "2026-12-19",
   "nicolasburtey/el-salvador-laws": "2026-12-19",
@@ -13721,6 +14045,7 @@
   "renoirvieir4/lean-brazilian-criminal-code": "2026-12-19",
   "renoirvieir4/lean-brazilian-federal-constitution": "2026-12-19",
   "reowszer/hong-kong-law-lean": "2026-12-19",
+  "reyneill/luba": "2026-12-29",
   "richardsondx/lean-alberta-law": "2026-12-19",
   "richardsondx/lean-british-columbia-law": "2026-12-19",
   "richardsondx/lean-canadian-law": "2026-12-19",
