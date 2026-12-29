@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Writes norms.jsonl (and coverage.jsonl) of the Covenant on Civil and Political Rights and the European Convention with
-Protocols 1, 4, 7, 12 and 16 (human_rights_treaties.py; MH-2071), and of the Convention on the Elimination of
+Protocols 1, 4, 7, 12 and 16 (human_rights_treaties.py; MH-2071), of the Covenant on Economic, Social and Cultural Rights
+and the first protocols to both Covenants (social_rights_treaties.py; MH-2938), of the Convention on the Elimination of
 Discrimination against Women (maternity_treaties.py; MH-2873), and of the conventions on the rights of the child, against
 torture and on racial discrimination with their four protocols (human_rights_treaties.py; MH-2935).
 
@@ -9,7 +10,7 @@ torture and on racial discrimination with their four protocols (human_rights_tre
 The norms are written by hand, after reading each article, in human_rights_treaties_norms.txt: '@ <slug>' starts an act ('@ <slug> <issue>'
 names the issue of its review records), then one line per norm: cite | modality | addressee | action | conditions | values | quote | refs. `cite` is '14.3.a' (čl. 14 st. 3
 tač. a; in an article of one paragraph '25.a' is the item). `<cite> | KEEP` leaves the provision's norms as they are in
-norms.jsonl (Covenant čl. 15 and Convention čl. 7, which BIH-2989 rests on). A `o*` modality also writes a `covered` record: the
+norms.jsonl (Covenant čl. 15 and Convention čl. 7, which BIH-2989 rests on). `10¶1 | - | note` writes a `no_norm` record on that unit. A `o*` modality also writes a `covered` record: the
 action names every item. The quote: empty, the whole provision without its number; '^', its first line without the items;
 '#2' or '#1-2', its sentences; '@b', the item printed 'b.', '@(ii)' or '@ii)' the one printed so (an item cited as 'tač.' keeps the points nested in it);
 'a...b', from the words a to the words b; anything else, those words. Run it again after a rebuild of the text.
@@ -27,6 +28,7 @@ WHO = {
     "SP": "state party (država članica)", "HCP": "high contracting party (visoka strana ugovornica)", "AP": "any person",
     "ACC": "person charged with a criminal offence", "CIT": "citizen (građanin)", "ALI": "alien lawfully resident in the territory of the state",
     "SGU": "Secretary-General of the United Nations", "SGC": "Secretary General of the Council of Europe",
+    "CES": "Committee on Economic, Social and Cultural Rights (Komitet)", "ESC": "Economic and Social Council (Ekonomski i socijalni savjet)",
     "HRC": "Human Rights Committee (Komitet)", "MEM": "members of the Human Rights Committee",
     "CHR": "chairman of the Human Rights Committee (predsjednik Komiteta)",
     "CC": "ad hoc Conciliation Commission (Komisija)", "MCC": "members of the ad hoc Conciliation Commission",
@@ -77,7 +79,9 @@ def provision(entry: dict, key: str) -> str:
     """The text of the provision `key` names, without its number or letter."""
     _, *rest = key.split(".")
     pars = entry["paragraphs"]
-    par = pars[int(rest[0]) - 1] if rest and rest[0].isdigit() else pars[0]
+    par = pars[0]
+    if rest and rest[0].isdigit():  # the paragraph printed with that number (after a lead-in), else the one in that place
+        par = next((p for p in pars if p.startswith(f"{rest[0]}. ")), None) or pars[int(rest[0]) - 1]
     if len(pars) > 1 and not rest:
         sys.exit(f"{entry['article']}: cite the paragraph")
     if rest and not rest[-1].isdigit():
@@ -158,6 +162,9 @@ def main() -> int:
                 if not kept:
                     sys.exit(f"{slug} čl. {f[0]}: nothing to keep")
                 out += kept
+                continue
+            if f[1] == "-":
+                records.append(json.dumps({"provision": f"čl. {f[0].replace('¶', ' ¶')}", "status": "no_norm", "note": f[2], "issue": issues[slug]}, ensure_ascii=False))
                 continue
             seen[f[0]] = seen.get(f[0], 0) + 1
             n = norm(slug, entries[cite(f[0].split('.')[0])], f, seen[f[0]])

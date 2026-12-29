@@ -59,7 +59,11 @@ Part of `corpus/notes/state.md`, which names the other parts.
 - **Citing**: the Covenant's čl. 10 has a lead-in before '1.': cite st. 1 to 3 as printed. Disability convention: čl. 5 prints '2' without a stop; čl. 23 st. 1 has two points '(b)': cite the second as printed
   third and say so. Points are '(a)', in the torture prevention convention 'a)'.
 - **Wording**: slips and phrases to compare with the authentic text are in each `meta.json`. In the Covenant čl. 12 st. 1 prints 'psihičko i mentalno' for 'physical and mental'.
-- **Next**: norms in MH-2938 (the Covenant and the first protocols to both Covenants) and MH-2939 (disability, torture prevention); each files its candidate search.
+- **Norms of the Covenant and the first protocols to both Covenants** (MH-2938): all 67 articles, 234 norms (105, 91, 38), written by hand in `scripts/corpus/human_rights_treaties_norms.txt` (change them there and run the `.py` of the same name). The preambles and the ratification decision have none.
+- **Print against the English text** of the Covenant (read on Wikisource, not an official copy; the norm's `action` says so): čl. 2 st. 2 leaves out religion; čl. 8 st. 1 (a) 'uz jedini uvjet da pravila budu utvrđena …' for 'subject only to the rules of the organization concerned'; čl. 10 st. 1 'obrazovanje' for the
+  establishment of the family; čl. 13 st. 3 is garbled (schools other than public ones, which meet the state's minimum standards); čl. 29 st. 3 'kasnije' for 'any earlier amendment'. In the Optional Protocol čl. 11 st. 3 'uz garanciju' stands where a visit is warranted, by the sense (its English text was not read).
+- **Not shown to bind BiH**: Optional Protocol čl. 10 (complaints between states) and čl. 11 (inquiry) need a declaration, which was not looked for.
+- **Next**: norms of the disability and torture prevention conventions in MH-2939, which files their search. Candidate searches of the Covenant and the first protocols: MH-2991 (labour, unions, strike, health, social security, and the treaties within themselves), MH-2992 (education).
 
 ## Convention on the Elimination of Discrimination against Women (MH-2873)
 
