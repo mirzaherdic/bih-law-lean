@@ -44,3 +44,10 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   the same wording, so that a search can pair them.
 - More value keys: `effect_day` (takes effect on the N-th day), `canton` (its number), `count_bosniak`, `count_croat`, `count_serb`, `count_others` (seats per group; `count` is the sum).
 - References to the election law are kept as the by-law prints them, also where the number does not fit the consolidated text in `corpus/` (`corpus/notes/state--elections.md`).
+- Entity laws on elections, referendum, immunity and party financing (MH-2937, RS) use the words of the state election law for the same person or act, so that the parallel provisions pair, and add: `Republic
+  Election Commission (Republička izborna komisija)`, `city election commission (gradska izborna komisija)` only where the law sets it apart from the municipal one, `polling station committee` also for the 'glasački odbor' of the
+  referendum law, `recall commission (Komisija za sprovođenje postupka opoziva)`, `head of municipality (načelnik opštine)`, `mayor of a city (gradonačelnik)`, `citizen with the right to vote in a referendum`, `initiative committee
+  (inicijativni odbor)`, `body that called the referendum`, `competent commission (Republic Election Commission or municipal election commission)`. 'Voters' register' is the birački spisak, 'voters' list' the glasački spisak of the referendum law.
+- A ground that ends a mandate or allows a recall, the number of councillors for a size of municipality, and an electoral unit with its deputies are one `definition` each. Items printed "1." or "а)" are further norms on the article or paragraph.
+- Value keys of these laws: `count_max_above_mandates` and `share_max_above_mandates_percent` (candidates beyond the mandates), `councillors_min` / `councillors_max` (size of the electing assembly), `voters_threshold` (more than),
+  `count_min_voters`, `count_min_deputies`, `share_fraction` (a fixed part, "1/3"), `share_equal_percent`, `deadline_months_max`, `deadline_day_of_month`, `notice_days`.

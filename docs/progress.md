@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2937 · Norms of the RS election law (300), the law on referendum and citizens' initiative (287), the immunity law (10) and the party financing law (35), every paragraph and item read; candidate search filed
 - 2026-12-29 · MH-2938 · Extracted the norms of the Covenant on Economic, Social and Cultural Rights and of the first optional protocols to both Covenants: 67 articles, 234 norms, coverage complete; candidate searches filed as MH-2991 and MH-2992
 - 2026-12-29 · MH-2941 · Norms of the state pardon law (93/05), the free legal aid law (83/16) and its four bylaws: 469 norms, every paragraph and item linked; the candidate search is MH-2942
 - 2026-12-29 · MH-2931 · Norms of five Brčko acts (election law 161, political organisations 80, party financing 31, immunity 22, deputies 50): 344, every paragraph and list item linked. Notes moved to `corpus/notes/brcko--constitution-and-elections.md`. Candidate search filed.

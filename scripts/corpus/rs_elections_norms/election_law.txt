@@ -1,0 +1,303 @@
+# Norms of the Election Law of RS (34/02 to 18/20), written by hand after reading each article (MH-2937). Format: ../rs_elections_norms.py.
+1 | d | LAW | governs the election of the President and Vice-Presidents of RS, deputies of the National Assembly and delegates of the Council of Peoples, city and municipal councillors, mayors of cities, heads of municipalities and members of the councils of local communities, the appointment of the election bodies, and the financing of elections and campaigns
+2 | o | Republika Srpska, city and municipality | secure the funds for conducting the elections in the budget | the elections are held for that level of government
+3 | d | LAW | bodies of government are elected on the basis of general and equal suffrage, by direct and secret ballot | unless the Election Law of BiH provides otherwise
+4.1 | p | citizen of Republika Srpska and BiH | vote and be elected (biračko pravo) | the citizen has reached 18 years of age; in accordance with the Election Law of BiH and this Law | age_min_years=18
+4.2 | o | citizen of Republika Srpska and BiH | be entered in the Central Voters' Register (Centralni birački spisak) in order to exercise the right to vote
+4.3 | d | V | may be registered in the Central Voters' Register for one municipality only | | count_max=1
+5 | d | elected holder of a mandate | the mandate belongs to the elected holder and not to the political party, coalition or list of independent candidates that proposed the holder on the candidate list | | | Мандат припада...кандидатској листи.
+5 | x | ANY | end a mandate except in the cases and under the conditions provided by this Law and the Election Law of BiH | | | Мандат не може престати
+6.1#1 | d | EM | the mandate ends before the term expires on the day of resignation
+6.1#2 | d | EM | the mandate ends before the term expires if the member is recalled in accordance with the law
+6.1#3 | d | EM | the mandate ends before the term expires on the day of death
+6.1#4 | d | EM | the mandate ends on the day a judgment sentencing the member to imprisonment of six months or more becomes final | | prison_min_months=6
+6.1#5 | d | EM | the mandate ends on the day a court decision depriving the member of legal capacity becomes final
+6.1#6 | d | EM | the mandate ends on the day of election or appointment to an office incompatible by law with that of elected member of the body
+6.1#7 | d | EM | the mandate ends if the member deregisters residence from the electoral unit in which the member is entered in the Central Voters' Register and was elected, on expiry of six months from the day of deregistering | | period_months=6; deadline_from=day of deregistering residence
+6.1#8 | d | EM | the mandate ends if the member loses the right to be elected for reasons laid down by law
+6.2 | d | EM | the mandate does not end before the term expires | membership in the party that nominated the member ends during the mandate
+6.3 | d | EM | the mandate ends on the day the Central Election Commission of BiH establishes it
+7 | p | candidates and other participants in the election process | move freely and carry out election activities freely during the campaign in the whole of Republika Srpska | | | Кандидати свих...целе Републике Српске.
+7 | o | AUTH | secure freedom of movement of candidates, supporters and voters during the whole election process | | | Надлежни органи обезбедиће
+8#1 | d | RIK | is a body for conducting elections
+8#2 | d | GIK | is a body for conducting elections
+8#3 | d | OIK | is a body for conducting elections
+8#4 | d | BO | is a body for conducting elections
+9 | o | election commission and polling station committee | be independent and impartial in their work | | | Органи за спровођење...свом раду.
+9 | x | member of an election body | take part in making a decision | the member or a member of the member's immediate family has a financial or other personal interest in the matter, or there is another conflict of interest that may cast doubt on the member's impartiality | | Члан органа
+10 | o | appointing authority | compose the election bodies multi-ethnically, reflecting the representation of the constituent peoples and the Others, with regard to the last census conducted at state level
+11.1#1 | x | appointing authority | appoint to an election commission or polling station committee a person who cannot stand for election under čl. 1.6 and 1.7 of the Election Law of BiH
+11.1#2 | x | appointing authority | appoint to an election commission or polling station committee a member of the highest executive political body of a political party or coalition (president, vice-president, general secretary, secretary, member of the executive or main board)
+11.1#3 | x | appointing authority | appoint to an election commission or polling station committee a holder of an election mandate or member of an executive body of government | except in the cases of čl. 2.12 of the Election Law of BiH
+11.1#4 | x | appointing authority | appoint to an election commission or polling station committee a candidate in elections for any level of government
+11.1#5 | x | appointing authority | appoint to an election commission or polling station committee a person sanctioned for an act that is a serious breach of election laws or regulations for which the person is personally responsible | in the last four years from the day the decision became final | period_years=4; deadline_from=finality of the decision
+11.2 | c | CIK | decide whether the gravity of the breach and the personal responsibility under point 5 make a person unfit to be a member of an election commission or polling station committee
+12.1 | d | RIK | is an independent body with a president and six members | | count=7
+12.2 | c | NS | appoint the president and members of the Republic Election Commission | on the proposal of the Commission for Selection and Appointment; in accordance with the Election Law of BiH; after a public competition; from among legal experts with experience in conducting elections
+12.3 | x | NS | elect to the Republic Election Commission a person who holds a duty in the bodies of a political party, or in an association or foundation linked to a political party in organisation or finance
+12.4 | o | NS | appoint to the Republic Election Commission persons from all three constituent peoples and the group of Others, with at least one representative of each | | count_min_per_people=1; count_min_others=1
+12.5 | d | member of the Republic Election Commission | is appointed for seven years | | term_years=7
+12.6 | o | RIK | submit a report on its work to the National Assembly of RS once a year | | interval_years=1
+13#2 | c | RIK | adopt general acts on the recall of the mayor of a city and the head of a municipality | | | доноси општа акта...начелника општине
+13#2 | o | RIK | conduct the procedure for recalling the mayor of a city or head of a municipality before the mandate expires, supervise it and answer for its lawful conduct | | | спроводи поступак
+13#3 | o | RIK | give expert help to the municipal or city assembly and to the bodies conducting the recall procedure
+13#4 | c | RIK | adopt acts setting the criteria for distributing the funds for financing the election campaign
+13#5 | c | RIK | adopt general acts and instructions for the election of the council of a local community
+13#6 | o | RIK | supervise the elections of the councils of local communities
+13#7 | c | RIK | adopt acts governing its internal organisation and manner of work | with the consent of the National Assembly of RS
+13#8 | o | RIK | propose the budget for the Republic Election Commission and report on its execution within the annual report to the National Assembly of RS
+13#9 | o | RIK | perform tasks transferred to it by the Central Election Commission of BiH and other tasks laid down by its own acts, this Law and the Election Law of BiH
+14.1 | c | GIK | conduct the election of the city bodies | the city does not consist of several municipalities
+14.2 | d | GIK | čl. 17 and 18 apply correspondingly to its composition, election and competence | the city does not consist of several municipalities
+15.1 | c | GIK | conduct the elections of the city bodies | the city consists of several municipalities
+15.2 | d | GIK | has five members | the city consists of several municipalities | count=5 | Комисија из...пет чланова
+15.2 | c | GS | appoint the members of the city election commission | the city consists of several municipalities; with the consent of the Republic Election Commission | | које именује градска
+15.3 | c | members of the city election commission | elect its president | the city consists of several municipalities
+16#1 | o | GIK | coordinate the work of the municipal election commissions in the election of the city bodies | the city consists of several municipalities | | | čl. 15
+16#2 | o | GIK | deliver the election results to the Republic Election Commission | the city consists of several municipalities | | | čl. 15
+16#3 | o | GIK | perform other tasks laid down by this Law and the by-laws of the Election Commission of BiH | the city consists of several municipalities | | | čl. 15
+17.1 | d | OIK | has three, five or seven members, depending on the number of voters in the Central Voters' Register and the size of the municipality | | members_min=3; members_max=7
+17.2 | p | president or judge of a regular court, secretary of the municipal assembly, person professionally employed in a municipal administrative body, and other persons | be a member of the municipal election commission | they meet the conditions of the Election Law of BiH
+17.3 | c | SO | appoint the members of the municipal election commission and its president | with the consent of the Central Election Commission of BiH
+17.4 | p | OIK | have a secretary for administrative and technical tasks | it has seven members | count=7
+18#1 | o | OIK | secure that all candidate lists for the municipal assembly are composed in accordance with the Election Law of BiH and deliver them for approval to the Central Election Commission of BiH
+18#3 | o | OIK | conduct and supervise the elections of members of the council of a local community and convene its constitutive session
+18#4 | c | OIK | designate polling stations in the municipality for voting at all levels of government in BiH
+18#5 | c | OIK | appoint and train the members of polling station committees
+18#6 | o | OIK | look after the security of election material and its delivery to the polling station committees for voting at all levels of elections in BiH
+18#7 | o | OIK | inform voters of everything necessary for conducting the elections, in accordance with the regulations of the Central Election Commission of BiH
+18#8 | o | OIK | answer for arranging the polling station and other technical preparations for elections
+18#9 | o | OIK | answer for the correct counting of ballots at polling stations and in municipal counting centres
+18#9а | o | OIK | combine the election results from all polling stations in the municipality, separately for each body elected, and deliver them to the Central Election Commission of BiH
+18#11 | o | OIK | perform other tasks in accordance with this Law and the Election Law of BiH
+19.1 | d | BO | consists of a president and two or four members | | members_min=3; members_max=5 | Бирачки одбор се...четири члана.
+19.1 | d | BO | its president and members have deputies | | | Председник и чланови
+19.2 | o | OIK | appoint the members of the polling station committee and their deputies | | deadline_days_before=30; deadline_from=election day | Именовање чланова...дана избора.
+19.2 | o | CIK | appoint the members of the polling station committee and their deputies | the municipal election commission does not appoint them; in accordance with the Election Law of BiH | | Ако општинска
+19.3 | p | PS | take part in the drawing of lots for seats on the polling station committee, conducted by the municipal election commission | its participation is certified in that electoral unit; in accordance with the law
+19.4 | o | PS | deliver to the municipal election commission the names of the candidates for members of the polling station committee in which it won a seat | it took part in the drawing of lots | deadline_days=7; deadline_from=the drawing of lots
+19.5 | o | BOP | direct the work of the polling station committee and answer for its lawfulness
+20.1 | o | BO | directly manage the work of the polling station, secure the regularity and duration (trajnost, as printed) of voting and record the results of voting there
+20.2 | o | BOP | secure that voting at the polling station runs without disturbance, under Chapters 5 and 7 of the Election Law of BiH
+21.1#1 | p | PS | campaign in a peaceful environment
+21.1#2 | p | PS | organise and hold public gatherings where it can freely state its views to win voters' support
+21.1#3 | p | PS | print and distribute posters and other campaign material
+21.2 | d | organiser of a public gathering | no approval of the competent body is needed for the gathering | | | За јавни скуп...надлежног органа | čl. 21 st. 1
+21.2 | o | organiser of a public gathering | notify the body competent for public order of the gathering | | deadline_hours_before=24; deadline_from=the gathering | с тим што
+22.1 | o | MUN | treat political subjects equally in their requests to use public places and buildings for the campaign, including gatherings and displaying notices and posters
+22.2 | x | ANY | remove, cover, damage or alter printed notices, posters or other material lawfully used in the campaign of political subjects
+22.3 | o | AUTH | not allow political subjects to put notices and posters or write names or slogans of the campaign in or on buildings housing public institutions of RS, on or over public roads, or on traffic signs
+22.4 | o | MUN | designate public places and buildings where gatherings may be held and notices, posters and other election material displayed, with movable boards and the like
+23.1#1 | x | STAFF | carry and show weapons at political gatherings, polling stations and their surroundings and gatherings connected with activities of political subjects in the election process
+23.1#2 | x | STAFF | disturb gatherings of other political subjects or incite others to do so
+23.1#3 | x | STAFF | prevent journalists from doing their work under the rules of the profession and election rules
+23.1#4 | x | STAFF | promise money rewards to win voters' support, or threaten supporters of other political subjects
+23.1#5 | x | STAFF | incite a person without the right to vote to vote
+23.1#6 | x | STAFF | incite persons to vote more than once in the same elections or in the name of another person
+23.1#7 | x | STAFF | use language that could lead or incite someone to violence or the spreading of hatred, or images, symbols or other material that may have that effect
+23.2 | x | ANY | falsely present oneself in the name of any political party, coalition, list of independent candidates or independent candidate
+24 | x | PS | take part in public political activities | from 24 hours before polling stations open until they close | silence_hours=24 | У периоду...следеће:
+24#1 | x | PS | hold gatherings for the election campaign | from 24 hours before polling stations open until they close | silence_hours=24
+24#2 | x | PS | display at the polling station and in its surroundings any material meant to influence voters | from 24 hours before polling stations open until they close | silence_hours=24
+24#3 | x | PS | use domestic and international media to influence voters | from 24 hours before polling stations open until they close | silence_hours=24
+24#4 | x | PS | use megaphones or other loudspeakers to influence voters | from 24 hours before polling stations open until they close | silence_hours=24
+24#5 | x | PS | carry out any activity that hinders and obstructs the election process | from 24 hours before polling stations open until they close | silence_hours=24
+25 | o | PS | be certified with the Central Election Commission of BiH in order to take part in elections
+26.1#1 | o | CAND | be entered in the Central Voters' Register in the municipality where the candidate stands, or in a municipality within the electoral unit if standing for a higher level of government | in order to be certified
+26.1#2 | x | CAND | stand for office in more than one electoral unit at any level of government, or appear on more than one list of a political party, coalition or independent candidates | in order to be certified | count_max=1
+26.2 | d | LAW | "electoral unit" (čl. 26) means a multi-member electoral unit laid down by this Law and the Election Law of BiH
+27 | o | PP | be registered with the competent body in accordance with the law in order to take part in elections | | | Да би учествовала...у складу са законом.
+27 | o | PP | enclose with the request for certification proof that it is registered with the competent body | | | Уз захтев...надлежног органа.
+27 | o | PP | submit the request for certification under the same name under which it is registered with the competent body | | | Политичка странка мора поднети
+28.1 | o | PI | submit with the request for certification a list with the name, original signature and personal number of every registered voter supporting it
+28.2 | c | CIK | determine the signature form | | | Формулар за...Босне и Херцеговине.
+28.2 | d | LAW | the forms are printed in advance, with space for the name of the party or independent candidate and regular serial numbers | | | Формулари се унапред
+28.3 | o | PI | collect signatures only on the forms allotted by the Central Election Commission of BiH | | | Политичке странке или...Босне и Херцеговине.
+28.3 | d | LAW | other forms delivered by a political party or independent candidate are not taken into account | | | Остали формулари
+28.4 | d | LAW | the signature form also contains the name, original signature and personal number of the person responsible for collecting the supporting signatures
+28.5 | o | PP | submit to the Republic Election Commission an application to take part in the elections, with at least the signatures of points 1 to 4 | except for the election of the member of the Presidency of BiH and of the House of Representatives of the Parliamentary Assembly of BiH | | Да би се оверила...најмање:
+28.5#1 | o | PP | support the application with at least 3,000 signatures of voters entered in the Central Voters' Register | for the elections for members of the Presidency of BiH; the first sentence of st. 5 excepts these elections | count_min=3000
+28.5#2 | o | PP | support the application with at least 3,000 signatures of voters entered in the Central Voters' Register | for the elections for the House of Representatives of the Parliamentary Assembly of BiH; the first sentence of st. 5 excepts these elections | count_min=3000
+28.5#3 | o | PP | support the application with at least 2,000 signatures of voters entered in the Central Voters' Register | for the elections for the National Assembly of RS or for the President and Vice-President of RS | count_min=2000
+28.5#4 | o | PP | support the application with at least 100 signatures of registered voters | for the elections for the municipal assembly and head of municipality; the number of registered voters in the municipality at the previous elections was not above 10,000 | count_min=100; voters_max=10000 | сто потписа...десет хиљада бирача
+28.5#4 | o | PP | support the application with at least 200 signatures of registered voters | for the elections in a municipality; the number of registered voters in the municipality at the previous elections was above 10,000 | count_min=200; voters_threshold=10000 | или две стотине
+29.1 | d | PP | is freed from collecting the signatures of čl. 28 | its member holds a mandate in the same body for which it requests certification; except for the elections for members of the Presidency of BiH
+29.2 | o | PP | submit a statement signed by the elected official and a confirmation form showing that the official was a member of the party when winning the mandate and still is | it relies on st. 1
+30.1 | o | PS | submit the application for certification to the Republic Election Commission | except for the election of the member of the Presidency of BiH and of the House of Representatives of the Parliamentary Assembly of BiH | deadline_days_before=140; deadline_from=election day
+30.2 | o | RIK | submit the application for certification to the Central Election Commission of BiH | it established that the application was submitted in accordance with the Election Law of BiH | deadline_days_before=110; deadline_from=election day
+31.1 | o | LIST | deliver to the Central Election Commission of BiH the candidate lists for the House of Representatives of the Parliamentary Assembly of BiH and the candidates for members of the Presidency of BiH
+31.2 | o | LIST | submit the candidate lists for elections at all other levels of government to the competent election commission in the electoral unit in which it is certified | | | Листе кандидата...за кандидатуру.
+31.2 | o | competent election commission | submit the candidate list for certification to the Central Election Commission of BiH | it confirmed that the list was submitted in accordance with the law | | Након потврђивања
+32.1 | o | certified political party or coalition | submit a separate candidate list for each electoral unit
+32.2 | p | political party, coalition or list of independent candidates | put on the list up to 10 % more candidates than the number of mandates allocated | in municipal elections | share_max_above_mandates_percent=10
+32.3 | p | political party or coalition | put on the list two candidates more than the number of mandates allocated in the unit | in the multi-member electoral units laid down by this Law and the Election Law of BiH | count_max_above_mandates=2
+32.4 | o | LIST | include candidates of both sexes on every list | | | Свака листа...женског пола.
+32.4 | o | LIST | place candidates of the less represented sex: at least one among the first two, two among the first five, three among the first eight, and so on | | count_min_first_2=1; count_min_first_5=2; count_min_first_8=3 | Кандидати пола...осам кандидата итд.
+32.4 | o | LIST | have at least as many candidates of the less represented sex as the total number of candidates on the list divided by three, rounded down | | share_min_fraction=1/3 | Број кандидата мање
+32.5 | o | LIST | give on the list each candidate's name, address of residence, personal number and signature, and the signature of the president of the political party or presidents of the parties in the coalition
+33.1 | x | PS | withdraw the name of a candidate from a list after the Central Election Commission of BiH has certified the list | | | Име кандидата...Босне и Херцеговине.
+33.1 | o | CIK | remove the candidate's name from the list and allocate the mandate under čl. 9.11 of the Election Law of BiH, or čl. 12.5 for municipal lists | the candidate is deprived of legal capacity, or refuses the mandate after the election results are certified | | Ако је кандидат...12.5 Изборног закона Босне и Херцеговине. | Izborni zakon Bosne i Hercegovine čl. 9.11; Izborni zakon Bosne i Hercegovine čl. 12.5
+33.1 | o | candidate or the candidate's legal representative | submit a written statement refusing the mandate to the Central Election Commission of BiH | the mandate is refused; the legal representative acts where the candidate is incapable | | Кандидат или његов
+33.2 | x | CAND | withdraw the candidacy before the election results are certified
+34.1 | o | political party, coalition or list of independent candidates | submit the candidate list to the competent election commission | | deadline_days_before=95; deadline_from=election day
+34.2 | o | competent election commission | submit the lists of political parties, coalitions and independent candidates to the Central Election Commission of BiH | | deadline_days_before=85; deadline_from=election day
+35.1 | d | LAW | the campaign is financed under the principles of the Election Law of BiH and the further criteria of this article
+35.2 | o | Republika Srpska; municipality | secure part of the funds for campaign costs in the election of deputies or councillors in the budget
+35.3#1 | o | body distributing the campaign funds | give one third of the funds to parties with deputies or councillors in the assemblies: 50 % of it in equal amounts to all of them, the rest in proportion to the number of mandates | | share_fraction=1/3; share_equal_percent=50 | | čl. 35 st. 2
+35.3#2 | o | body distributing the campaign funds | give one third of the funds to political parties whose election lists are confirmed | | share_fraction=1/3 | | čl. 35 st. 2
+35.3#3 | o | body distributing the campaign funds | give one third of the funds to political parties that win mandates, in proportion to the number won in the National Assembly or the municipal assembly | | share_fraction=1/3 | | čl. 35 st. 2
+35.4 | o | PS | submit the application for campaign funds to the Republic Election Commission (election of deputies of the National Assembly) or to the municipal election commission (election of councillors)
+35.5 | p | minister of finance (RS) or head of municipality | withhold further payment of the funds | the political party uses the budget funds of this Law unlawfully; on the proposal of the Supreme Office for the Republika Srpska Public Sector Auditing (glavna služba za reviziju)
+36.1 | o | Republika Srpska, city and municipality | secure in the budget funds for part of the campaign costs of independent candidates and lists of independent candidates
+36.2 | c | RIK | determine the manner and criteria for distributing the campaign funds of independent candidates and their lists
+37 | d | LAW | the campaign for the election of the President and two Vice-Presidents of RS is financed in accordance with čl. 14.10 of the Election Law of BiH
+38.1 | d | NS | has 83 deputies elected directly by voters registered to vote for RS | | count=83
+38.2 | d | NS | at least four members of each constituent people are represented | | count_min_per_people=4
+38.3 | d | LAW | mandates in multi-member electoral units and compensatory mandates are allocated in accordance with the Election Law of BiH
+39.1 | d | NS | 63 deputies are elected in nine multi-member electoral units | | count_direct=63; count_units=9 | За избор...изборних јединица:
+39.1#1 | d | NS | electoral unit 1 elects 7 deputies: city of Prijedor; municipalities Krupa na Uni, Novi Grad, Kozarska Dubica, Oštra Luka, Kostajnica | | count=7
+39.1#2 | d | NS | electoral unit 2 elects 7 deputies: municipalities Gradiška, Laktaši, Srbac, Prnjavor | | count=7
+39.1#3 | d | NS | electoral unit 3 elects 12 deputies: city of Banja Luka; municipalities Petrovac, Čelinac, Istočni Drvar, Ribnik, Mrkonjić Grad, Jezero, Kneževo, Kotor Varoš, Šipovo, Kupres | | count=12
+39.1#4 | d | NS | electoral unit 4 elects 4 deputies: municipalities Derventa, Brod, Vukosavlje, Modriča | | count=4
+39.1#5 | d | NS | electoral unit 5 elects 6 deputies: city of Doboj; municipalities Petrovo, Stanari, Teslić | | count=6
+39.1#6 | d | NS | electoral unit 6 elects 9 deputies: city of Bijeljina; municipalities Šamac, Donji Žabar, Pelagićevo, Lopare, Ugljevik; voters of the Brčko District registered to vote in RS | | count=9
+39.1#7 | d | NS | electoral unit 7 elects 7 deputies: city of Zvornik; municipalities Osmaci, Šekovići, Vlasenica, Bratunac, Srebrenica, Milići | | count=7
+39.1#8 | d | NS | electoral unit 8 elects 4 deputies: municipalities Sokolac, Han Pijesak, Istočna Ilidža, Istočni Stari Grad, Istočno Novo Sarajevo, Trnovo, Pale, Rogatica | | count=4
+39.1#9 | d | NS | electoral unit 9 elects 7 deputies: city of Trebinje; municipalities Višegrad, Istočni Mostar, Nevesinje, Kalinovik, Gacko, Foča, Novo Goražde, Čajniče, Rudo, Berkovići, Ljubinje, Bileća | | count=7
+39.2 | d | NS | the remaining 20 mandates are compensatory mandates allocated in accordance with this Law and the Election Law of BiH | | count_compensatory=20
+39a | o | NS | review every four years the electoral units and the number of mandates allocated to each, to secure the principle of geographical limitation on democratic principles, in particular proportionality between mandates and registered voters | on the proposal of the competent working body of the Assembly | interval_years=4
+40.1 | d | VN | its composition is based on parity: each constituent people has the same number of representatives
+40.2 | d | VN | consists of 28 delegates, eight from each constituent people and four from the Others | | count=28; count_per_people=8; count_others=4
+40.3 | c | corresponding club of deputies in the National Assembly of RS | elect the members of the Council of Peoples of RS | the club is formed only for that purpose by the national affiliation of the deputies
+40.4 | c | ad hoc club formed from all councillors of the constituent people or the Others in the municipal and city assemblies of RS | elect an additional number of deputies | the number of members to be elected to a club of delegates is larger than the number of representatives in the corresponding club of deputies of the National Assembly
+40.5 | p | political party represented in the clubs of deputies, or any member of such a club, ad hoc members included | propose one or more candidates on the list for the election of delegates of that club
+40.6 | p | proposer of a candidate list for the Council of Peoples | put more candidates on the list than the number of delegates elected
+40.7 | x | deputies of the National Assembly of RS and councillors of a municipal assembly | be candidates for the Council of Peoples of RS
+40.8 | d | deputy in the National Assembly of RS | votes once, for a list within the deputy's own club | | count=1
+40.9 | d | LAW | delegates of the Council of Peoples are elected by secret ballot | | | Гласање се...гласањем.
+40.9 | o | corresponding club of deputies in the National Assembly of RS | communicate the results of the vote to the Central Election Commission of BiH for the final allocation of mandates | | | Резултати гласања
+40.10 | d | LAW | mandates are distributed one by one to the lists or candidates with the highest quotients under the proportional formula of the Election Law of BiH | | | Мандати се...Босне и Херцеговине.
+40.10 | d | LAW | a mandate won by a list goes to the candidate at the top of the list | | | Када једна
+40.11 | d | LAW | a vacant seat of a delegate is filled by the next qualified candidate of the same list as the delegate whose mandate ended | a seat in the Council of Peoples of RS is vacant
+40.12 | d | LAW | the mandate goes to the unelected candidate with the highest quotient on another list standing for the same constituent people or the Others | no candidates are left on that list | | | čl. 40 st. 11
+40.13 | o | CIK | draw lots to choose the candidate | several candidates have the same quotient
+40.14 | o | CIK | organise new elections for the constituent people, in accordance with the Election Law of BiH and the Law | there is no such candidate | | | čl. 40 st. 12
+40.15 | o | NS | start the election of delegates to the Council of Peoples when the National Assembly is constituted | | | Избор делегата...Републике Српске, а
+40.15 | o | NS | hold the election of delegates to the Council of Peoples | | deadline_months=1; deadline_from=confirmation of the election results by the Central Election Commission of BiH | а одржава се
+40.16 | d | delegate in the Council of Peoples of RS | the mandate lasts four years | the mandate does not end earlier | term_years=4 | Мандат делегата...раније.
+40.16 | d | VN | its mandate ends | the mandate of the National Assembly of RS is shortened, or the National Assembly is dissolved | | У случају скраћивања
+41.1 | c | voters entered in the Central Voters' Register to vote in Republika Srpska | elect the President and two Vice-Presidents of RS directly from the territory of RS
+41.2 | d | V | may vote for only one candidate for President of RS | | count_max=1
+41.3 | d | PRES | are elected directly from the list of candidates for President: the candidate with the most votes is President, and the candidates of the other two constituent peoples with the most votes after the President are Vice-Presidents | | count_vice_presidents=2
+41.4 | d | PRES | the mandate lasts four years | | term_years=4
+42 | d | LAW | councillors of municipal assemblies are elected under the Election Law of BiH
+42a.1 | d | SOG | its mandates are allocated by proportional representation in accordance with the Election Law of BiH
+42a.2 | d | SOG | the mandate lasts four years | | term_years=4
+42a.3 | d | SOG | the mandate may end before the term expires | in accordance with the law
+42b.1#1 | d | SO | has 11 councillors | the municipality has up to 1,000 voters in the Central Voters' Register | count=11; voters_max=1000
+42b.1#2 | d | SO | has 13 councillors | the municipality has 1,000 to 3,000 voters in the Central Voters' Register | count=13; voters_min=1000; voters_max=3000
+42b.1#3 | d | SO | has 15 councillors | the municipality has 3,001 to 5,000 voters in the Central Voters' Register | count=15; voters_min=3001; voters_max=5000
+42b.1#4 | d | SO | has 17 councillors | the municipality has 5,001 to 8,000 voters in the Central Voters' Register | count=17; voters_min=5001; voters_max=8000
+42b.1#5 | d | SO | has 19 councillors | the municipality has 8,001 to 11,000 voters in the Central Voters' Register | count=19; voters_min=8001; voters_max=11000
+42b.1#6 | d | SO | has 21 councillors | the municipality has 11,001 to 13,000 voters in the Central Voters' Register | count=21; voters_min=11001; voters_max=13000
+42b.1#7 | d | SO | has 23 councillors | the municipality has 13,001 to 15,000 voters in the Central Voters' Register | count=23; voters_min=13001; voters_max=15000
+42b.1#8 | d | SO | has 25 councillors | the municipality has 15,001 to 20,000 voters in the Central Voters' Register | count=25; voters_min=15001; voters_max=20000
+42b.1#9 | d | SO | has 27 councillors | the municipality has 20,001 to 30,000 voters in the Central Voters' Register | count=27; voters_min=20001; voters_max=30000
+42b.1#10 | d | SO | has 29 councillors | the municipality has 30,001 to 50,000 voters in the Central Voters' Register | count=29; voters_min=30001; voters_max=50000
+42b.1#11 | d | SOG | has 31 councillors | the city or municipality has more than 50,000 voters in the Central Voters' Register | count=31; voters_threshold=50000
+42b.2 | o | SOG | determine the number of its councillors by the statute of the municipality or city, in accordance with st. 1
+42b.3 | o | SOG | review and determine in the last year of the current mandate the number of councillor mandates for the next election cycle | in accordance with the Law
+42v.1 | d | LAW | members of national minorities take part in the elections for the municipal or city assembly under the Election Law of BiH
+42v.2 | o | SOG | determine by the statute the number of members of national minorities elected directly to the assembly | in accordance with the Election Law of BiH
+43.1 | c | citizens | elect the head of municipality in general direct elections for four years | | term_years=4
+43.2 | d | MAY | the candidate with the highest number of votes from the number of voters who turned out is elected
+44.1 | p | citizen of Republika Srpska and BiH | be elected head of municipality | in accordance with čl. 4
+44.2 | d | MAY | the mandate begins on the third day after the Central Election Commission of BiH certifies it | | effect_days=3; deadline_from=certification of the mandate
+45.1 | d | MAY | the mandate may end by recall
+45.2#1 | d | MAY | recall may be started if the head does not secure the execution of laws, other regulations and general acts
+45.2#2 | d | MAY | recall may be started if the head does not secure the implementation of strategic documents of importance to the Republic
+45.2#3 | d | MAY | recall may be started if the head does not implement decisions of the municipal assembly and strategic development documents of the municipality
+45.2#4 | d | MAY | recall may be started if the municipality suffers material damage because acts within the head's competence were adopted or not adopted
+45.2#5 | d | MAY | recall may be started if the head does not submit a report on work to the assembly
+45.2#6 | d | MAY | recall may be started if the head does not propose the municipal budget within the time limit laid down by law
+45.3 | p | one third of the councillors, or 10 % of the voters in the voters' register of the municipality | start an initiative to recall the head of municipality | | share_min_fraction=1/3; share_min_percent=10
+45.4 | o | initiator of the recall | give reasons for the initiative to recall the head of municipality
+45.5 | o | SO | put every initiative to recall the head of municipality on the agenda
+45.6 | c | SO | adopt the decision to start the recall of the head of municipality by a majority of the total number of councillors | | majority=majority of the total number of councillors
+45.7 | o | municipality | secure the funds for the recall procedure in its budget
+45a.1 | o | SO; REC | conduct the recall procedure | | deadline_days=30; deadline_from=entry into force of the decision to start the recall
+45a.2 | c | citizens | decide in the recall procedure by direct secret ballot
+45a.3 | d | MAY | the mandate ends if more than half of the voters who turned out to vote on the recall vote for it | | majority=more than half of the voters who voted
+45a.4 | x | recall initiators and municipal assembly | start a new recall procedure within one year | the head of municipality was not recalled | interval_years=1; deadline_from=day the voters voted on the recall
+45b.1#1 | o | SO | determine in the decision to start the recall the question on which citizens vote
+45b.1#2 | o | SO | determine in the decision to start the recall the date of the vote
+45b.1#3 | o | SO | determine in the decision to start the recall the funds needed for the recall procedure
+45b.2 | o | SO | appoint the recall commission at the same time as it adopts the decision to start the recall
+45b.3 | d | REC | has three, five or seven members, one of whom is president | | members_min=3; members_max=7
+45b.4 | d | REC | its president and members have deputies
+45b.5 | d | REC | has as many members as the municipal election commission | | | Број чланова...изборне комисије и
+45b.5 | p | members of the municipal election commission | be appointed to the recall commission | | | у њен састав
+45b.6 | o | SO | appoint as president and members of the recall commission persons who meet the conditions for members of the municipal election commission
+45v#1 | o | REC | look after the lawful conduct of the recall procedure
+45v#2 | o | REC | designate voting places for the vote of citizens on the recall
+45v#3 | o | REC | look after securing the voting material and deliver it to the polling station committees
+45v#4 | o | REC | designate polling stations
+45v#5 | o | REC | appoint and train the members of polling station committees and look after the regularity of their work
+45v#6 | o | REC | inform voters of all matters of the recall procedure
+45v#7 | o | REC | answer for arranging the polling station and other technical preparations for the recall
+45v#8 | o | REC | answer for the correct counting of ballots
+45v#9 | o | REC | combine the results of the vote from all polling stations
+45v#10 | o | REC | make and submit to the municipal assembly a report on the results of the vote on the recall
+45v#11 | o | REC | deliver to the municipal assembly the voting material: ballots (valid, invalid and unused), posters, audio and video recordings informing voters, the list of polling stations, proof of registered mail sent to voters by post, and extracts from the final voters' register
+45v#12 | o | REC | perform other tasks laid down by election regulations and acts of the Republic Election Commission
+45g.1 | c | SO | adopt the report of the recall commission | | | Скупштина општине усваја...за опозив и
+45g.1 | o | SO | deliver to the Republic Election Commission the decision adopting the report and the voting material of čl. 45v point 11 | | | доставља Републичкој
+45g.2 | o | RIK | check the lawfulness of the assembly's decision adopting the report and of the whole recall procedure
+45g.3 | o | RIK | deliver the report on the recall procedure with the data to the Central Election Commission of BiH, to check the lawfulness of the end of the mandate under the Election Law of BiH | the head of municipality was recalled
+46.1 | o | CIK | adopt a decision calling early elections, in accordance with the law | the mandate of the head of municipality ended by recall
+46.2 | o | CIK | set the exact date of the elections in the decision calling early elections
+46.3 | o | CIK | hold the early elections, in accordance with the law | | deadline_days=90; deadline_from=end of the mandate of the head of municipality
+46.4 | d | MAY | the mandate of a head elected in early elections lasts until the end of the current mandate of the bodies elected in regular elections
+47 | d | GS | has 31 councillors | | count=31
+48 | d | GS; CMAY | councillors and the mayor are elected, and the mayor recalled, in the manner and procedure of this Law for councillors of the municipal assembly and the head of municipality | the city does not consist of several municipalities
+49.1 | c | SO | elect the councillors of the city assembly in accordance with the Election Law of BiH | the city consists of several municipalities
+49.2 | o | SO | elect the councillors of the city assembly | the city consists of several municipalities | deadline_days=15; deadline_from=constitution of the municipal assembly
+50#1 | c | SO | elect three councillors to the city assembly | the municipal assembly has 11, 13 or 15 councillors; the city consists of several municipalities (čl. 49) | count=3; councillors_min=11; councillors_max=15 | | čl. 49
+50#2 | c | SO | elect five councillors to the city assembly | the municipal assembly has 17 or 19 councillors; the city consists of several municipalities (čl. 49) | count=5; councillors_min=17; councillors_max=19 | | čl. 49
+50#3 | c | SO | elect six councillors to the city assembly | the municipal assembly has 21 or 23 councillors; the city consists of several municipalities (čl. 49) | count=6; councillors_min=21; councillors_max=23 | | čl. 49
+50#4 | c | SO | elect eight councillors to the city assembly | the municipal assembly has 25 or more councillors; the city consists of several municipalities (čl. 49) | count=8; councillors_min=25 | | čl. 49
+51.1 | d | CMAY | is elected and recalled in the manner and procedure of the Election Law of RS for the head of municipality | the city consists of several municipalities
+51.2 | c | voters in the Central Voters' Register of the municipalities of the city | elect the mayor of the city | the city consists of several municipalities
+52.1 | p | at least one third of the councillors of the city assembly | start the procedure to recall the mayor | the mayor does not perform the office in accordance with the law or does not implement decisions of the city assembly | share_min_fraction=1/3
+52.2 | p | 10 % of the voters in the voters' register of the city | start the procedure to recall the mayor | | share_min_percent=10
+52.3 | p | associations of citizens | start an initiative to recall the mayor | under the condition of st. 2 (10 % of the voters) | share_min_percent=10
+52.4 | o | GS | put every recall initiative on the agenda
+52.5 | d | CMAY | is deemed recalled if more than half of the total number of councillors vote for the recall | | majority=more than half of the total number of councillors
+53 | d | president of the city assembly | čl. 50 applies correspondingly to the election
+53a.1 | d | local community (mjesna zajednica) | has a council
+53a.2 | d | SMZ | the mandate lasts four years | | term_years=4
+53a.3#1 | d | SMZ | has five members | the local community has up to 1,000 registered voters | count=5; voters_max=1000
+53a.3#2 | d | SMZ | has seven members | the local community has 1,000 to 5,000 registered voters | count=7; voters_min=1000; voters_max=5000
+53a.3#3 | d | SMZ | has nine members | the local community has 5,000 to 10,000 registered voters | count=9; voters_min=5000; voters_max=10000
+53a.3#4 | d | SMZ | has eleven members | the local community has more than 10,000 registered voters | count=11; voters_threshold=10000
+53b.1 | c | SO | call the elections for members of the council of a local community
+53b.2 | c | OIK; BO | conduct the elections of the council of a local community
+53b.3 | o | SO | hold the elections for the council of a local community | | deadline_days=90; deadline_from=constitution of the local bodies of government | Избори за Савјет...органа власти.
+53b.3 | d | LAW | "constitution" of the local bodies means the election of the president of the municipal or city assembly | | | Под конституисањем
+53b.4 | d | SMZ | its members are elected at assemblies of citizens by secret ballot
+53b.5 | c | voters entered in the Central Voters' Register with residence in the local community | elect the council of the local community
+53v.1 | o | SO | determine by the municipal statute the number of citizens who must be present at the assembly of citizens for the election of the council of a local community
+53v.2 | d | SMZ | the candidates with the most votes of the voters who voted at the assembly of citizens are elected
+53g.1 | d | LAW | the council of a local community is elected in accordance with this Law and the instruction of the Republic Election Commission
+53g.2 | o | RIK | prescribe in the instruction the nomination and appointment of members of polling station committees and their manner of work, the right and manner of proposing candidates for the council, the content of the ballot and the convening of the constitutive session of the council
+63.1 | x | ANY | stand for election, or hold an elected mandate or appointed office | the person has not left real property owned by displaced persons or refugees, or a flat on which they have the occupancy right, or a flat managed by the municipal housing body or the RS Ministry for Refugees and Displaced Persons given as alternative accommodation; within the time limit in the administrative decision, the decision on enforcing the decision (certificate) of the Commission for Real Property Claims, or the court decision returning the property or flat
+63.2 | x | ANY | stand for election, or hold an elected mandate or appointed office | the person has not left real property owned by a refugee or displaced person, or a flat on which such a person has the occupancy right, within 120 days after the request to enforce the decision (certificate) of the Commission for Real Property Claims was submitted to the competent administrative body | deadline_days=120; deadline_from=submission of the request for enforcement
+63.3 | d | ANY | does not breach this article | the Central Election Commission of BiH did not notify the person 30 days in advance of the request to enforce the decision (certificate) of the Commission for Real Property Claims | notice_days=30
+64 | d | LAW | the Election Law of BiH applies to matters not governed by this Law | the matter concerns the election of the President and Vice-Presidents of RS, deputies of the National Assembly, councillors of municipal and city assemblies, mayors of cities and heads of municipalities, the financing of the campaign, or the rights of citizens based on the right to vote
+65 | d | LAW | ends čl. 19, 22, 23, 53 and 56 of the Law on Local Self-Government (35/99) and čl. 5, 6 and 7 of the Law on Financing Political Parties from the Budget (17/00) on entering into force | | | | Zakon o lokalnoj samoupravi (35/99); Zakon o finansiranju političkih stranaka iz budžeta Republike, opštine i grada (17/00)
+66 | d | LAW | ends the Law on the Election of Deputies and Councillors (11/94), the Law on the Election and Recall of the President and Vice-President (16/96) and the Law on Electoral Units for the National Assembly (19/96, 3/98) on entering into force | | | | Zakon o izboru narodnih poslanika i odbornika (11/94); Zakon o izboru i opozivu predsjednika i potpredsjednika Republike Srpske (16/96); Zakon o izbornim jedinicama za izbor poslanika u Narodnoj skupštini (19/96 i 3/98)
+67 | o | RIK | adopt the Instruction on the election of the council of a local community | | deadline_days=30; deadline_from=entry into force of this Law
+67a | o | SOG | align its general acts with this Law | | deadline_days=90; deadline_from=entry into force of this Law
+68 | d | LAW | enters into force on the eighth day after publication in Službeni glasnik Republike Srpske | | deadline_days=8; deadline_from=publication in Službeni glasnik Republike Srpske
+@čl. 18 | covered | Read: points 1, 3 to 9, 9а and 11 have one norm each; points 2 and 10 are printed '(брисано)' (deleted by 109/12).
+@čl. 63 st. 1 | covered | Read: points 1 to 3 (administrative decision, decision on enforcing the certificate of the Commission, court decision) are the documents that set the time limit; the second condition of the norm names all three.

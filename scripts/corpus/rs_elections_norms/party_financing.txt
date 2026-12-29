@@ -1,0 +1,36 @@
+# Norms of the RS law on financing political parties from the budget (65/08), written by hand after reading each article (MH-2937). Format: ../rs_elections_norms.py.
+1 | d | LAW | governs the conditions, amount, securing and distribution of funds from the budgets of RS and of the city and municipality (unit of local self-government) for the regular work and part of the campaign costs of political parties, coalitions, independent deputies and councillors, and for the work of clubs and groups of deputies, delegates and councillors
+2#а | p | political parties and coalitions with deputies or councillors in the assembly | receive funds under this Law
+2#б | p | independent deputies and independent councillors | receive funds under this Law | they were elected as independent candidates
+2#в | p | political parties, lists of independent candidates and independent candidates | receive funds under this Law | their election lists are confirmed
+2#г | p | registered coalitions | receive funds under this Law | they have a confirmed single candidate list
+3#а | o | beneficiaries of the funds | use the funds to finance part of the costs of the regular work of the political party, coalition, or independent deputy or councillor
+3#б | o | beneficiaries of the funds | use the funds to cover part of the campaign costs of political parties, coalitions, independent lists and independent candidates | their election lists for the election of deputies or councillors are confirmed
+3#в | o | beneficiaries of the funds | use the funds to cover part of the costs of the work of clubs and groups of deputies, delegates or councillors
+4 | o | Republika Srpska | secure the funds for the costs of čl. 3 in its budget | within the scope of the Republic | | Финансијска средства...у буџету Републике
+4 | o | units of local self-government | secure the funds for the costs of čl. 3 in their budgets | within the scope of the units of local self-government | | у дјелокругу јединица локалне
+5.1 | o | RSLSU | secure in the budget for regular work (čl. 3 a) at least 0.2 % of the total budget revenue of the previous year | | share_min_percent=0.2
+5.2#а | o | MF | distribute 20 % of the funds in equal amounts to the political parties and coalitions with deputies or councillors in the assembly and to the independent deputies or councillors | | share_percent=20 | | čl. 5 st. 1
+5.2#б | o | MF | distribute 80 % of the funds in proportion to the number of mandates won that the political party, coalition, independent deputy or councillor has in the assembly | | share_percent=80 | | čl. 5 st. 1
+6 | d | political party the deputy or councillor belonged to | keeps the funds | the deputy or councillor leaves the political party during the mandate
+7.1 | o | MF | pay the funds of čl. 5 st. 2 to the political parties, coalitions and independent deputies or councillors by the 10th of the month for the previous month | | deadline_day_of_month=10
+7.2 | o | independent deputies and councillors | open a separate account for the regular financing of their activity
+8#а | d | LAW | campaign costs are the costs of printing posters and of postering
+8#б | d | LAW | campaign costs are the costs of printing pre-election notices, proclamations, statements and the like in the press
+8#в | d | LAW | campaign costs are the costs of organising and holding pre-election gatherings
+8#г | d | LAW | campaign costs are the costs of printing, reproducing and sending pre-election material to voters
+8#д | d | LAW | campaign costs are other activities connected with these | in the period from the day the elections are called to the day they are held
+9.1 | o | RSLSU | secure in the budget for the election campaign at least 0.05 % of the total budget revenue of the previous year | the budget is for the year in which elections are held | share_min_percent=0.05
+9.2 | o | MF | pay two thirds of the campaign funds by the day of the elections | | share_min_fraction=2/3; deadline_from=no later than the day of the elections
+9.3 | o | RSLSU | secure the campaign funds under st. 1 | early elections are held
+9.4 | d | LAW | the campaign funds are divided in accordance with the election regulations
+10#а | o | body deciding on the distribution (čl. 12) | grant the funds for clubs and groups to cover lump-sum costs of work in the electoral units of the deputies or councillors
+10#б | o | body deciding on the distribution (čl. 12) | grant the funds for clubs and groups to cover the costs of travel abroad | the organiser is not the National Assembly or the Council of Peoples of RS or the assembly of the unit of local self-government
+10#в | o | body deciding on the distribution (čl. 12) | grant the funds for clubs and groups to cover the costs of buying material: fuel, press, official gazettes and publications
+10#г | o | body deciding on the distribution (čl. 12) | grant the funds for clubs and groups to cover the accommodation and food of deputies, delegates or councillors | at times when no sessions of the assembly or council are held
+10#д | o | body deciding on the distribution (čl. 12) | grant the funds for clubs and groups to cover other costs of the work of deputies, delegates or councillors in clubs and groups
+11 | p | body deciding on the distribution (čl. 12) | grant the funds for the work of clubs and groups to political parties to cover the costs of čl. 10, and to other organisations and beneficiaries | by decision of the club or group
+12 | c | Administrative Commissions of the National Assembly and of the Council of Peoples of RS | determine the decision on, and the manner of, distributing the funds of čl. 10 | | | Одлуку и начин...Републике Српске
+12 | c | body named in the rules of procedure of the assembly of the unit of local self-government | determine the decision on, and the manner of, distributing the funds of čl. 10 | in the unit of local self-government | | односно надлежни орган | čl. 10
+13 | d | LAW | ends the Law on Financing Political Parties from the Budget of the Republic, Municipality and City (17/00, 62/04) on entering into force | | | | Zakon o finansiranju političkih stranaka iz budžeta Republike, opštine i grada (17/00 i 62/04)
+14 | d | LAW | enters into force on the eighth day after publication in Službeni glasnik Republike Srpske | | deadline_days=8; deadline_from=publication in Službeni glasnik Republike Srpske

@@ -87,6 +87,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Acts on the financing of political parties and of election campaigns (MH-2932) | `conventions/elections.md` |
 | By-laws of the Central Election Commission on candidacy, the order on the ballot and media (MH-2927) | `conventions/elections.md` |
 | By-laws of the Central Election Commission on mandates, indirect elections, dormant mandates and declarations of assets (MH-2928) | `conventions/elections.md` |
+| Entity laws on elections, referendum, immunity and party financing (MH-2937, RS) | `conventions/elections.md` |
 | Electricity laws (MH-1454, the FBiH Zakon o električnoj energiji 60/23) | `conventions/energy-and-communal-services.md` |
 | Value keys of electricity laws (MH-1454) | `conventions/energy-and-communal-services.md` |
 | Lists in electricity laws (MH-1454) | `conventions/energy-and-communal-services.md` |

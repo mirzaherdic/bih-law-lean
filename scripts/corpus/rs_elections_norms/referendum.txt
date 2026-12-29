@@ -1,0 +1,288 @@
+# Norms of the RS law on referendum and citizens' initiative (61/24), written by hand after reading each article (MH-2937). Format: ../rs_elections_norms.py.
+1 | d | LAW | governs calling and conducting referendums in RS (republic referendum) and in a city or municipality (local referendum), the referendum bodies, the voters' list, voting places, the work of polling station committees, how citizens declare themselves, establishing the results at the voting place, protection of citizens' rights, and the citizens' initiative
+2.1 | p | NS | call a republic referendum for a prior declaration of citizens | in accordance with the Constitution of RS | | | Ustav Republike Srpske; čl. 11 st. 1
+2.2 | p | SOG | call a local referendum for a prior declaration of citizens | on matters within the competence of the city or municipality laid down by law and statute | | | čl. 11 st. 3
+2.3 | o | OIK; BO | conduct a local referendum in the manner and procedure laid down by this Law and the statute of the city or municipality
+3 | p | citizens | initiate a change of the Constitution of RS, initiate or propose the adoption of laws, other regulations and general acts of the National Assembly, city or municipality and the calling of a referendum on a particular question, and submit other proposals (citizens' initiative) | in the manner laid down by this Law; in accordance with the Constitution, law and the statute of the city or municipality | | | Ustav Republike Srpske
+4.1 | p | citizens with the right to vote (biračko pravo) | declare themselves in a referendum | they have the right to vote under the Constitution and the law | | | Ustav Republike Srpske
+4.2 | p | citizens with the right to vote (biračko pravo) | take part in a citizens' initiative | they have the right to vote under the Constitution and the law | | | Ustav Republike Srpske
+5.1 | d | LAW | referendum and citizens' initiative are forms of direct and free declaration of citizens
+5.2 | x | ANY | call a citizen to account for declaring in a referendum or taking part in a citizens' initiative | the citizen acted in accordance with this Law
+6.1 | p | CIT | vote in person in the unit of local self-government of residence in RS
+6.2 | p | CIT | vote in person under st. 1, or at places abroad designated by the Republic Election Commission | the citizen lives abroad
+6.3 | o | RIK | regulate by rulebook voting abroad: the procedure and time limits for registering, appointment of polling station committees, number and distribution of voting places, and conduct of the vote
+6.4 | o | RIK | regulate by rulebook the voting of citizens who cannot vote at the voting place because of age, illness or disability, or are in institutions for the execution of criminal and misdemeanour sanctions or other institutions
+7.1 | o | CIT | declare on one or more questions in person and in secret, on ballots
+7.2 | d | citizens | take part in a citizens' initiative by signing the proposal
+8.1 | o | Republika Srpska | secure the funds for a republic referendum in the budget of RS, on separate budget items of the National Assembly
+8.2 | o | city or municipality | secure the funds for a local referendum in its budget
+8.3 | d | LAW | no fees are paid for actions, acts, submissions and other documents connected with a referendum or a citizens' initiative
+9.1 | d | LAW | the procedure of conducting a referendum is public
+9.2 | p | CITIZEN | be informed in time and truthfully of all stages of the procedure, through the media or in another suitable way, on equal terms
+9.3 | d | LAW | the referendum campaign is conducted by public gatherings, by printing and distributing posters and other printed material, and through the internet and social networks
+9.4 | o | MEDIA | follow the referendum activities fairly, professionally and expertly in the media campaign, observing the journalistic code, democratic principles and rules, and above all the freedom of expression
+9.5 | o | MEDIA | follow the activities before the referendum observing the principles of balance, honesty and impartiality
+9.6 | x | ANY | campaign for the referendum in the media and at public gatherings after the campaign ends | from 24 hours before the day of the referendum | silence_hours=24; deadline_from=day of the referendum
+9.7 | o | RIK | adopt an instruction on the conduct of the media and interested subjects in the referendum campaign
+10.1 | p | CITIZEN | have rights protected in the referendum procedure, and point to omissions and shortcomings in the procedure of a citizens' initiative
+10.2 | x | ANY | use for other purposes personal data collected in a referendum or citizens' initiative | | | Подаци о личности...у друге сврхе
+10.2 | d | LAW | personal data collected in a referendum or citizens' initiative are protected under this Law and the law on personal data protection | | | уживају заштиту
+11.1 | c | NS | adopt the decision to call a republic referendum by a majority of the total number of deputies | | majority=majority of the total number of deputies
+11.2 | p | President of RS, Government of RS, at least 30 deputies of the National Assembly, or at least 10,000 voters | propose the calling of a republic referendum | | count_min_deputies=30; count_min_voters=10000
+11.3 | c | SOG | adopt the decision to call a local referendum by a majority of the total number of councillors | | majority=majority of the total number of councillors
+11.4 | p | one third of the councillors, mayor of the city or head of municipality, or at least 10 % of the voters in the voters' list of the city or municipality | propose the calling of a local referendum | | share_min_fraction=1/3; share_min_percent=10 | Приједлог за...града, односно општине или
+11.4 | p | 3,000 voters | propose the calling of a local referendum | more than 30,000 voters are in the voters' list of the city or municipality | count_min_voters=3000; voters_threshold=30000 | 3000 гласача ако
+11.5 | o | CALL | set the referendum at least 30 days and at most six months after the decision calling it enters into force | | deadline_days_min=30; deadline_months_max=6; deadline_from=entry into force of the decision calling the referendum
+12.1 | o | CALL | state in the decision calling the referendum in particular the territory, the question or questions, and the time of the referendum
+12.2 | o | CALL | publish the decision calling the referendum in the way its acts are published
+13.1 | d | LAW | the referendum bodies are the Republic Election Commission, the city or municipal election commission and the polling station committee (glasački odbor)
+13.2 | c | OIK | form the polling station committees for a republic and a local referendum
+14.1 | o | RIK | conclude an agreement with the competent authorities of the Brčko District on conducting the referendum for citizens of the District who are citizens of RS | a republic referendum is called | deadline_days=15; deadline_from=entry into force of the decision calling the republic referendum
+14.2 | o | RIK | designate voting places in the territory of RS for citizens resident in the Brčko District who are citizens of RS | the agreement of st. 1 is not concluded, for whatever reason; republic referendum
+15 | o | republic bodies and organisations and bodies of units of local self-government | deliver to the referendum bodies the data on which they keep official records and give them expert and technical help | in accordance with the Constitution, election and other laws and regulations | | | Ustav Republike Srpske
+16 | d | LAW | the work of the referendum bodies is public
+17.1 | c | RIK; OIK; BO | conduct a republic referendum
+17.2 | c | OIK; BO | conduct a local referendum
+18 | d | LAW | the composition, organisation, competence and other matters of the work of the Republic Election Commission and the city or municipal election commission are governed by the Election Law of RS | | | | Izborni zakon Republike Srpske
+19.1 | o | OIK | appoint a polling station committee for every voting place | | deadline_days_before=10; deadline_from=day of the referendum | | čl. 13 st. 2
+19.2 | d | BO | consists of a president and two members | | count=3
+19.3 | o | OIK | appoint deputies to the president and members of the polling station committee | | | | čl. 13 st. 2
+19.4 | o | OIK | take account, in appointing the polling station committees, of the proportional representation of political parties in the assembly that called the referendum | | | | čl. 13 st. 2
+19.5 | o | president and members of the polling station committee | have the right to vote (biračko pravo)
+20.1 | o | BO | direct the voting at the voting place, secure the regularity and secrecy of voting and establish the results of voting there
+20.2 | o | BO | look after order at the voting place during the referendum
+21.1 | d | LAW | "voters' list (glasački spisak)": the record of citizens who under this Law have the right to declare in a referendum
+21.2 | d | LAW | the voters' list is formed, kept and used for organising and conducting republic and local referendums
+21.3 | p | citizens | inspect the voters' list
+22.1 | d | LAW | the voters' list is single, permanent and regularly updated
+22.2.1 | o | RIK | enter in the voters' list citizens with the right to declare in a referendum who have reached 18 years | | age_min_years=18 | | čl. 24 st. 1
+22.2.2 | o | RIK | enter in the voters' list citizens with the right to declare in a referendum who have registered residence in RS | | | | čl. 24 st. 1
+22.2.3 | o | RIK | enter in the voters' list citizens with the right to declare in a referendum who will reach 18 years on the day of the referendum | | age_min_years=18 | | čl. 24 st. 1
+22.2.4 | o | RIK | enter in the voters' list citizens with the right to vote in a referendum who live abroad | | | | čl. 24 st. 1
+22.3 | x | RIK | have in the voters' list the names of citizens deprived of legal capacity | the decision of the competent body is final | | | čl. 24 st. 1
+22.4 | o | RIK | delete from the voters' list a person of st. 3 who is entered in it | | | Ако је лице...брисаће се | čl. 24 st. 1
+22.4 | o | RIK | enter in the voters' list a person whose legal capacity is restored | by a final decision of the competent body | | ако се лицу | čl. 24 st. 1
+23.1 | o | RIK | make and keep the voters' list on the basis of the records of the personal number and of residence and stay kept by the Ministry of the Interior | | | | čl. 24 st. 1
+23.2 | o | RIK | enter in the voters' list data on citizens of RS resident in the Brčko District, taken over through the Ministry of the Interior | | | | čl. 24 st. 1
+23.3 | o | body competent for keeping the records of the data | answer for the accuracy and currency of the data needed for the voters' list
+24.1 | c | RIK | keep the voters' list | | | Републичка комисија води гласачки списак
+24.1 | o | RIK | answer for the accuracy, currency and overall integrity of the voters' list | | | одговорна је
+24.2.1 | o | RIK | notify the competent bodies of shortcomings noticed and take measures to remove irregularities and restore the accuracy and currency of the voters' list
+24.2.2 | o | RIK | keep separate records of persons whose right to vote was taken away on the basis of law
+24.2.3 | o | RIK | close and confirm the final extracts from the voters' list used for the referendum
+24.3 | c | RIK | prescribe the time limits and manner of closing and confirming the final voters' list and of delivering data on changes in the record of citizens voting abroad
+25.1.1 | o | RIK | have in the voters' list each citizen's surname
+25.1.2 | o | RIK | have in the voters' list each citizen's name
+25.1.3 | o | RIK | have in the voters' list the name of one parent
+25.1.4 | o | RIK | have in the voters' list the date of birth
+25.1.5 | o | RIK | have in the voters' list the personal number (jedinstveni matični broj)
+25.1.6 | o | RIK | have in the voters' list the sex
+25.1.7 | o | RIK | have in the voters' list the name of the unit of local self-government where the voter has residence
+25.1.8 | o | RIK | have in the voters' list the place of residence
+25.1.9 | o | RIK | have in the voters' list the street of residence
+25.1.10 | o | RIK | have in the voters' list the house number
+25.1.11 | o | RIK | have in the voters' list the voting place
+25.1.12 | o | RIK | have in the voters' list the date of registering residence
+25.1.13 | o | RIK | have in the voters' list a column for remarks
+25.2 | o | RIK | keep and process the voters' list in electronic form
+25.3 | o | bodies processing data for the voters' list | access the voters' list and its extracts and process the data by the same methodology and data processing system at all places
+25.4 | c | MUP; RIK | determine the content and use of the single methodology and system by which the voters' list is kept
+25.4 | o | MUP | deliver the list of citizens with data on residence | | | Министарство унутрашњих послова, које доставља списак грађана са подацима о пребивалишту
+25.5 | o | RIK | take care of the protection of personal data when publishing data from the voters' list and opening its content to the public
+27.1 | o | RIK | make an extract from the voters' list with data on all citizens with the right to vote in the referendum and deliver it to the city or municipal election commission | | deadline_days_before=10; deadline_from=day of the referendum
+27.2 | d | LAW | the extract from the voters' list is kept by voting place according to the citizens' place of residence
+27.3 | d | CIT | is in one extract from the voters' list and at one voting place | | count=1
+27.4 | d | CIT | is entered in the extract from the voters' list in the unit of local self-government of registered residence
+28.1 | d | CIT | is on the extract from the voters' list at the voting place in the unit of local self-government of the residence before the change | the citizen changes residence 30 days before the day of the referendum | days_before=30
+28.2 | o | MUP | check the accuracy of data on the change of residence and stay and make an official report on it
+29.1 | p | CIT | inspect the extract from the voters' list | | | Сваки грађанин...из гласачког списка
+29.1 | p | CIT | request corrections of the extract from the voters' list | the correction concerns the citizen's own personal data | | захтијева његове
+29.2 | o | CIT | submit the request to correct data in the extract in writing to the body that keeps the official records of the data | | | Захтјев за...о тим подацима
+29.2 | c | body competent for keeping the records of the data | decide on the request and make the corrections in the official records | | | који одлучује
+31.1 | o | CIT | submit to the Republic Election Commission an application on the place of declaring in the referendum | the citizen lives abroad and is entered in the voters' list
+31.2 | o | CIT | submit with the signed application proof of identity in accordance with this Law, data on the address abroad and a statement on the option of voting abroad | the citizen lives abroad
+32.1 | p | CIT | vote at the voting place of the citizen's residence | the citizen is not on the closed extract from the voters' list; the citizen shows a valid identification document and a certificate of the place of residence
+32.2 | o | RIK | prescribe by rulebook the manner and procedure of voting of the citizens of st. 1
+33.1 | d | LAW | voting takes place at voting places | unless this Law provides otherwise
+33.2 | d | LAW | voting takes place at places designated as polling stations under the election regulations | | | | izborni propisi
+34.1 | c | OIK | designate the voting places | | deadline_days_before=15; deadline_from=day of the referendum | Гласачка мјеста...одржавања референдума
+34.1 | c | RIK | designate the voting places abroad | | | и Републичка комисија
+34.2 | o | OIK | notify the Republic Election Commission of the location of the voting places in the unit of local self-government | after designating the voting places
+34.3 | p | RIK | change the location of a voting place | it establishes that the voting place is not suitable for voting
+34.4 | o | OIK | mark every voting place with a serial number
+34.5 | o | OIK | publish which voting places are designated and where voters may vote | | deadline_days_before=10; deadline_from=day of the referendum
+35.1 | o | OIK | designate a voting place by the number of voters, up to 1,000, with regard to the distance of voters from it | | voters_max=1000
+35.2 | o | OIK | arrange in the voting room a separate space where the secrecy of voting is secured
+35.3 | o | OIK | secure in time that the space designated as voting place is prepared and open during voting
+35.4 | d | LAW | "voting place and its surroundings": the voting place and the area within 50 metres of the entrance to the building in which it is | | distance_m=50
+36.1 | o | OIK | deliver to the polling station committee the voting material: ballot boxes, ballots, the extract from the voters' list for the voting place and the form of the minutes | in accordance with the instruction of the Republic Election Commission | deadline_hours_before=12; deadline_from=opening of the voting places on the day of the referendum | Градска, односно...гласачког одбора, о чему
+36.1 | o | OIK; BO | make minutes of the delivery, signed by all members of the polling station committee | | | о чему се сачињава
+36.2 | o | BO | notify the city or municipal commission | the voting material is incomplete or not in proper condition | | У случају...општинску комисију
+36.2 | o | OIK | remove all shortcomings of the voting material at once, and at the latest by the opening of the voting place | the voting material is incomplete or not in proper condition | | која је дужна
+36.3 | o | BO | answer for the safety of the voting material from receipt until all duties after closing are finished and the material is handed to the city or municipal commission
+37.1 | o | RIK | secure for the polling station committee a sufficient number of ballots, with additional ballots beyond the number needed by the extract from the voters' list
+37.2 | o | RIK | regulate by instruction how ballots are charged to each voting place and controlled
+37.3 | o | OIK | confirm the number of ballots received and of ballots delivered to the polling station committees | in accordance with the instruction of the Republic Election Commission
+38 | o | all members of the polling station committee or their deputies | be present at the whole process of voting, including the establishing of the results at the voting place
+39.1 | o | BOP | keep order at the voting place and its surroundings, together with the other members of the committee
+39.2 | p | BOP | ask for the help of the bodies of the interior | order at the voting place is disturbed
+39.3 | o | BO | interrupt the voting | while members of the bodies of the interior are at the voting place
+39.4 | o | BOP | determine the duties of each member of the committee when the voting place opens and record them in the minutes
+39.5 | p | BOP | remove from the voting place and its surroundings any person who disturbs order
+39.6 | o | BO | enter every removal from the voting place in the minutes
+39.7 | c | BO | decide on the removal of an accredited observer from the voting place
+39.8 | x | ANY | carry weapons or dangerous objects at the voting place and in its surroundings | except members of the bodies of the interior in the case of st. 2
+39.9 | x | ANY | bring or display marks and symbols with a political connotation at the voting place and in its surroundings
+40.1 | o | BO | keep minutes of its work during the voting
+40.2 | o | BO | enter in the minutes information on the voting and other events at the voting place and in its surroundings, from its opening until the results of the referendum are established
+40.3 | c | RIK | prescribe by instruction the form and content of the minutes of the polling station committee
+40.4.1 | o | BO | enter in the minutes the list and quantity of voting material delivered to the voting place
+40.4.2 | o | BO | enter in the minutes the list of all accredited observers at the voting place
+40.4.3 | o | BO | enter in the minutes all data that this Law requires in them
+40.5 | p | member of a polling station committee, voter or accredited observer | enter an opinion or remarks on the voting in the minutes, or hand them over in writing | | | Члан гласачког...у писаној форми
+40.5 | o | BOP | issue a confirmation of the written opinion or remarks and notify the city or municipal election commission | the opinion or remarks are handed over in writing | | о чему предсједник
+40.6 | d | LAW | the opinion or remarks are not considered | the person of st. 5 does not sign the minutes | | Ако лице...разматрати
+40.6 | p | member of a polling station committee, voter or accredited observer | deliver the opinion or remarks to the city or municipal election commission | the person is prevented from entering them in the minutes | | ако му се онемогући | čl. 40 st. 5
+41..1 | o | BO | show the empty ballot boxes and seal them | before voting begins; in the presence of accredited observers
+41..2 | o | BO | count and enter in the forms the total number of voters for the voting place on the basis of the extract and the voters' list | before voting begins; in the presence of accredited observers
+41..3 | o | BO | count and enter in the forms the total number of ballots received for the voting place | before voting begins; in the presence of accredited observers
+42.1 | d | LAW | the voting place is open from 7.00 to 19.00 | | opening_hour=7; closing_hour=19
+42.2 | o | BO | close the voting when the time set for voting expires | | | Гласање се...за гласање
+42.2 | o | BO | let citizens vote who are at the voting place at the moment it closes | | | грађанима који
+42.3 | p | BO | close the voting before the time set expires | all citizens entered in the record of voters at the voting place have voted
+43.1 | o | BOP | decide to extend the voting by the length of the interruption | voting was interrupted for up to three hours because order was disturbed | interruption_max_hours=3
+43.2 | c | OIK | decide by how long the voting is extended | the interruption lasted more than three hours | interruption_min_hours=3
+43.3 | p | BOP | decide to extend the voting by the length of the delay | the voting place did not open on time and the delay was up to three hours | delay_max_hours=3
+43.4 | c | OIK | decide by how long the voting is extended | the delay lasted more than three hours | delay_min_hours=3
+44.1 | o | members of a polling station committee | explain the manner of voting to the voter and secure the secrecy of voting
+44.2 | x | members of a polling station committee | influence the voter's decision
+44.3 | o | BOP | approve that another person chosen by the voter helps in signing the extract from the voters' list and in voting | the voter is blind, illiterate or physically unable; at the voter's request
+44.4 | x | member of a polling station committee or accredited observer | be the person helping a voter to vote
+44.5 | o | person helping a voter | write the person's own name in block letters on the extract from the voters' list next to the voter's name and sign
+44.6 | x | person helping a voter | help more than one voter | | count_max=1 | Једно лице...једном гласачу
+44.6 | d | person helping a voter | need not be a registered voter | | | не мора бити
+45.1 | o | V | vote at the voting place for which the voter is entered in the voters' list
+45.2 | o | president or member of a polling station committee | establish the voter's identity by a valid personal document
+45.3.1 | d | LAW | an identity card is a valid personal document with a photograph
+45.3.2 | d | LAW | a passport is a valid personal document with a photograph
+45.3.3 | d | LAW | a driving licence is a valid personal document with a photograph
+45.4 | o | V | show, with one of the documents of st. 3, the act of the competent body on the change of personal name | the voter changed the personal name
+46.1 | o | BO | direct the citizen to vote at the voting place where the citizen is entered in the voters' list | the citizen comes to another voting place in the city or municipality of residence
+46.2 | o | BO | let the citizen vote, on an unconfirmed ballot (nepotvrđeni glasački listić) | the citizen comes to a voting place outside the place of residence
+47.1 | o | BOM | establish the voter's identity, mark the voter's name in the extract from the voters' list, which the voter signs, and then issue the ballot
+47.2 | o | V | sign the extract from the voters' list so that the signature matches the one on the personal document shown | | | Потпис гласача...гласачког одбора о чему
+47.2 | o | BOM | warn the voter that the signature must match the one on the personal document | | | о чему је члан
+48.1 | o | body formulating the referendum question | express the question clearly, so that it can be answered with 'for' or 'against', or 'yes' or 'no'
+48.2 | o | body formulating the referendum question | formulate each question separately on the ballot, so that each can be answered with 'for' or 'against', or 'yes' or 'no' | citizens declare on several questions at once
+49..1 | o | COM | have on the ballot the name of the body that called the referendum | | | | čl. 50 st. 1
+49..2 | o | COM | have on the ballot the date of the referendum | | | | čl. 50 st. 1
+49..3 | o | COM | have on the ballot the question or questions of the referendum | | | | čl. 50 st. 1
+49..4 | o | COM | have on the ballot the words 'for' and 'against', or 'yes' and 'no', side by side | | | | čl. 50 st. 1
+49..5 | o | COM | have on the ballot the stamp of the competent commission | | | | čl. 50 st. 1
+50.1 | c | RIK | prepare the ballots | a republic referendum is conducted | | Гласачке листиће...републички референдум
+50.1 | c | OIK | prepare the ballots | a local referendum is conducted | | градска, односно
+50.2 | o | COM | determine the number of ballots, which must equal the number of citizens with the right to declare entered in the voters' list, and the number of reserve ballots
+50.3 | o | COM | have the ballots printed in one place | | | | čl. 50 st. 1
+51.1 | o | COM | have the ballot printed in two parts: a control coupon (counterfoil) with a unique serial number, and the ballot | | | | čl. 50 st. 1
+51.2 | x | COM | print the unique serial number on the ballot itself | | | | čl. 50 st. 1
+51.3 | d | LAW | the control coupon and the ballot are separated by a perforation
+51.4 | d | LAW | the unique serial number has seven digits, starting from 0000001 | | digits=7
+51.5 | d | LAW | the range of serial numbers matches the number of voters in the voters' list | | | Распон серијских...у гласачки списак
+51.5 | o | COM | determine for each voting place the number of ballots by the order of the serial numbers on the control coupon | | | број гласачких листића по | čl. 50 st. 1
+51.6 | o | COM | print the control coupon at most half as wide as the ballot | | share_max_fraction=1/2 | | čl. 50 st. 1
+52 | d | V | votes by circling one of the possible answers on the ballot
+53.1 | o | BO | establish the results of voting at the voting place and make minutes of them | the voting is finished
+53.2 | d | LAW | a ballot is invalid if both 'for' and 'against', or both 'yes' and 'no', are circled, if it is not filled in, or if it is filled in so that it cannot be established with certainty how the citizen declared
+53.3 | d | LAW | a ballot is invalid if it has marks added by the voter from which the voter's identity can be established, or contains other data contrary to čl. 49
+53.4 | o | BO | state in the minutes of the result: date and place, voting place, names of the committee members, the proposal put to the referendum, number of citizens with the right to vote, number who voted, unused, valid and invalid ballots, votes for and against (yes and no) or for each of several proposals, the result, and other facts important for the voting and the work of the committee
+53.5 | p | BOM | give a separate opinion and remarks on the minutes | | | Сваки члан...записник.
+53.5 | o | members of a polling station committee | sign the minutes | | | Записник потписују
+53.6 | o | BO | deliver the minutes and other voting material to the competent commission | | deadline_hours=12; deadline_from=closing of the voting place
+54.1 | o | COM | deliver the report on the referendum to the body that called it | | deadline_days=15; deadline_from=day the voting ended
+54.2 | o | CALL | state the results of the referendum at its first next session after the report of the commission is submitted | | deadline_from=submission of the report of the competent commission
+54.3 | o | NS | publish the result of a republic referendum as a report in Službeni glasnik Republike Srpske | | deadline_days=30; deadline_from=day the results were stated
+54.4 | o | SOG | publish the results of a local referendum in the way the decision calling it is published | | deadline_days=30; deadline_from=day the results were stated | | čl. 12 st. 2
+55 | d | LAW | the referendum question is supported if more than half of the citizens who voted in the referendum declared for it | | majority=more than half of the citizens who voted
+56 | o | AUTH | adopt the corresponding act, in accordance with the Constitution and the law | citizens declared on the question in a prior referendum | deadline_months=6; deadline_from=day of the referendum | | Ustav Republike Srpske
+57 | x | CALL | have citizens declare again in a referendum on the same question within six months | whatever the result | interval_months=6; deadline_from=day of the referendum held
+58.1 | p | CIT | submit an objection (prigovor) to the competent commission for irregularities in conducting the referendum
+58.2 | o | complainant | submit the objection | | deadline_hours=24; deadline_from=moment the decision was made, the act done or the omission made
+58.3 | c | RIK | receive objections to the work of the polling station committee | a republic referendum is conducted | | Приговор који...Републичкој комисији
+58.3 | c | OIK | receive objections to the work of the polling station committee | a local referendum is conducted | | кад се спроводи локални
+58.4 | c | RIK | receive objections to the work of the city or municipal election commission
+58.5 | o | commission competent to decide on the objection | ask the next lower body for a statement on the objection and for the voting material it concerns
+58.6 | o | COM | decide on the objection and deliver the decision to the complainant | | deadline_hours=48; deadline_from=submission of the objection
+59.1 | o | COM | annul the vote at the voting places concerned | an irregularity at one or more voting places significantly affected the results | | Ако је неправилност...гласачким мјестима и
+59.1 | o | COM | set the date of the repeated vote | the vote at the voting places was annulled | deadline_days=7; deadline_from=annulment of the vote | одредити датум
+59.2 | o | OIK | notify the Republic Election Commission of the annulment of the vote | a republic referendum is conducted
+59.3 | o | RIK | annul the irregular acts and order that they be repeated | the irregularity in a republic referendum arose from the conduct of the city or municipal election commission
+60.1 | p | complainant | appeal to the Supreme Court of RS | against the decision of the commission of čl. 58, or where the commission did not decide on the objection in time | deadline_hours=48; deadline_from=receipt of the commission's decision, or expiry of its time limit
+60.2 | o | SC | decide on the appeal | | deadline_hours=48; deadline_from=receipt of the appeal
+60.3 | d | SC | its decision on the appeal is final
+61.1 | o | citizens | form an initiative committee of at least three members with the right to vote | in order to exercise a citizens' initiative | count_min=3
+61.2 | p | IO | form separate committees for collecting signatures at particular places
+62.1 | o | IO | have at least 3,000 signatures of citizens on the list of signatories | the initiative seeks a change of the Constitution, laws, other regulations or general acts within the competence of the National Assembly | count_min=3000 | | Ustav Republike Srpske
+62.2 | o | IO | have on the list of signatories the number of signatures of citizens in the voters' register of the city or municipality that the statute sets under the regulations on local self-government | the initiative seeks a change of regulations and general acts within the competence of the city or municipal assembly | | | propisi lokalne samouprave
+63.1 | o | IO | draw up the proposal so that the directions of the changes or the solutions on which the competent body is to declare are clear from it
+63.2 | o | members of the initiative committee | sign the proposal
+63.3 | o | IO | draw up the proposal to change or adopt an act in accordance with the rules of procedure of the body competent to adopt it
+64.1 | o | IO | deliver the proposal to the body competent to adopt the act or decide on the matter, as notice that signatures are being collected for it
+64.2 | o | CB | confirm receipt of the proposal on its first page and certify every page in as many copies as the initiative committee submits
+64.3 | o | CB | keep one copy of the proposal for which signatures are collected
+64.4 | x | IO | change or supplement the proposal after submitting it
+65.1 | o | IO | report the collection of signatures to the organisational unit of the Ministry of the Interior in the city or municipality where signatures will be collected
+65.2 | o | IO | submit the report before the collection of signatures begins | | deadline_days_before=3; deadline_from=beginning of the collection of signatures
+65.3 | o | IO | state in the report the body to which the proposal was submitted and its receipt number, the place, time and manner of collecting signatures, personal data of the persons collecting them, and the measures against possible abuse
+65.4 | o | members of the initiative committee or of the committee collecting signatures | sign the report
+66..1 | o | IO | have on the list of signatories the designation of the proposal with the receipt number of the competent body
+66..2 | o | IO | have on the list of signatories, for each signatory: serial number, personal name in block letters confirmed by a handwritten signature, address, personal number and register number of the identity card
+66..3 | o | IO | have on the list of signatories the date and place of collecting signatures
+66..4 | o | IO | have on the list of signatories a statement of the committee that all signatories have the right to take part in the initiative and signed only once, and a note on any withdrawn signature
+66..5 | o | IO | have on the list of signatories the signatures of the members of the initiative committee or of the committee that collected the signatures
+67.1 | o | IO | collect signatures for at most 30 days | | period_days=30; deadline_from=the starting day named in the report to the Ministry of the Interior
+67.2 | x | CITIZEN | sign the list of signatories more than once | | count_max=1
+67.3 | p | CITIZEN | withdraw the signature by the end of the last day set for collecting signatures
+67.4 | o | CITIZEN | withdraw the signature in writing | | | Потпис се...форми
+67.4 | o | committee collecting signatures | note the withdrawal in the list of signatories | | | одбор за прикупљање
+68 | o | IO | display at the place where signatures are collected the text of the proposal, certified by the competent body and marked with its receipt number, so that it is accessible to citizens
+69 | p | CITIZEN | point out to the competent body omissions and shortcomings in the collection of signatures
+70.1 | o | IO | deliver the list of signatories to the competent body
+70.2 | o | CB | check whether the list of signatories accords with čl. 66 and whether the required number of signatures was collected, considering also remarks of citizens on the collection
+70.3 | p | citizen or initiative committee | appeal to the Supreme Court of RS | the appellant considers that the competent body acted irregularly in the actions of st. 2 | deadline_days=15; deadline_from=receipt of the notice of the competent body
+70.4 | o | SC | decide on the appeal | | deadline_days=30; deadline_from=receipt of the appeal
+70.5 | d | SC | its decision on the appeal is final
+71 | o | CB | decide on the proposal in the manner and procedure laid down by the Constitution and law, or by the statute or rules of procedure | the list of signatories accords with čl. 66; the required number of signatures was collected | | | Ustav Republike Srpske
+72.1 | o | CB | notify the initiative committee | it does not accept the proposal of čl. 63
+72.2 | p | IO | appeal to the Supreme Court of RS | it considers that the competent body did not act correctly in the case of st. 1 | deadline_days=15; deadline_from=receipt of the notice of the competent body
+72.3 | o | SC | decide on the appeal | | deadline_days=30; deadline_from=receipt of the appeal
+72.4 | d | SC | its decision on the appeal is final
+73.1.1 | x | OFF | fail to update the data needed for the voters' list | | F1
+73.1.2 | x | OFF | prevent a citizen from requesting the correction of personal data in the extract from the voters' list | | F1
+73.1.3 | x | OFF | fail to notify the Republic Election Commission of the location of voting places in the unit of local self-government | | F1 | не обавијести...став 2.)
+73.1.3 | x | OFF | fail to publish, within the time limit of čl. 34 st. 5, which voting places are designated and where voters may vote | | F1 | ако у року
+73.1.4 | x | OFF | fail to arrange in the voting room a separate space where the secrecy of voting is secured | | F1
+73.1.5 | x | OFF | fail to secure in time that the space designated as voting place is prepared and open during voting | | F1
+73.1.6 | x | OFF | fail to remove shortcomings of the voting material within the time limit of čl. 36 st. 2 | | F1 | не отклони...члана 36. став 2.
+73.1.6 | x | OFF | fail to secure the voting material in the period prescribed in čl. 36 st. 3 | | F1 | не обезбиједи
+73.1.7 | x | OFF | fail, as members of the polling station committee or their deputies, to be all present at the whole process of voting, including the establishing of the results | | F1
+73.1.8 | x | OFF | fail to keep order at the voting place and in its surroundings | | F1
+73.1.9 | x | OFF | have minutes of the polling station committee without the data of čl. 40 st. 2 and 4 | | F1
+73.1.10 | x | OFF | have minutes of the result of voting without the data of čl. 53 st. 4 | | F1
+73.1.11 | x | OFF | fail to deliver the minutes and other voting material to the competent commission within 12 hours of the closing of the voting place | | fine_min_km=500; fine_max_km=1500; deadline_hours=12; deadline_from=closing of the voting place
+73.1.12 | x | OFF | fail to notify the Republic Election Commission of the annulment of the vote | | F1
+73.2.1 | x | OFF | prevent a citizen from voting in person in the unit of local self-government of residence, or at the places abroad designated by the Republic Election Commission | | F2
+74 | c | RIK | supervise the application of this Law
+75.1.1 | o | RIK | adopt the rulebook on registering for voting abroad, appointing polling station committees, the number and distribution of voting places and the conduct of voting abroad | | M6
+75.1.2 | o | RIK | adopt the rulebook on the voting of citizens who cannot vote at the regular voting place because of age, illness, disability or stay in institutions for the execution of sanctions or other institutions | | M6
+75.1.3 | o | RIK | adopt the instruction on the conduct of the media and interested subjects in the referendum campaign | | M6
+75.1.4 | o | RIK | adopt the rulebook on the form and content of the voters' list of čl. 22 st. 5 | STRUCK | M6
+75.1.5 | o | RIK | adopt the rulebook on the time limits and manner of closing and confirming the final voters' list | | M6
+75.1.6 | o | RIK | adopt the rulebook on the time limits for delivering data on changes in the record of citizens voting abroad | | M6
+75.1.7 | o | RIK | adopt the instruction on making the extract from the voters' list for voters bound to their homes or in institutions, of čl. 30 | STRUCK | M6
+75.1.8 | o | RIK | adopt the rulebook on the voting of citizens who are not on the closed extract from the voters' list | | M6
+75.1.9 | o | RIK | adopt the instruction on charging and controlling ballots and confirming the number received | | M6
+75.1.10 | o | RIK | adopt the instruction on the form and content of the minutes of the polling station committee | | M6
+75.2 | d | LAW | by-laws based on the election regulations apply correspondingly | until the by-laws of st. 1 are adopted; they are not contrary to this Law
+76 | d | LAW | election regulations apply correspondingly to other matters of conducting a referendum not governed by this Law | | | | izborni propisi
+77 | d | LAW | ends the Law on Referendum and Citizens' Initiative (42/10, 46/10) on entering into force | | | | Zakon o referendumu i građanskoj inicijativi (42/10 i 46/10)
+78 | d | LAW | enters into force on the eighth day after publication in Službeni glasnik Republike Srpske | | deadline_days=8; deadline_from=publication in Službeni glasnik Republike Srpske
