@@ -149,6 +149,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | General human rights treaties (MH-2071, the Covenant on Civil and Political Rights, the European Convention and Protocols 1, 4, 7, 12, 16) | `conventions/human-rights.md` |
 | Discrimination against women (MH-2873, CEDAW) | `conventions/human-rights.md` |
 | Economic and social rights and complaints to the UN Committees (MH-2938, the Covenant on Economic, Social and Cultural Rights, its Optional Protocol, the first protocol to the Civil Covenant) | `conventions/human-rights.md` |
+| Complaints on discrimination against women (MH-2990, the Optional Protocol to CEDAW) | `conventions/human-rights.md` |
 | Personal data treaties (MH-2914, Convention 108, ETS 181, CETS 223) | `conventions/human-rights.md` |
 | An amending treaty kept as an act of its own (MH-2914, CETS 223) | `conventions/human-rights.md` |
 | Rights of the child, torture and racial discrimination (MH-2935, the three UN conventions and four protocols) | `conventions/human-rights.md` |

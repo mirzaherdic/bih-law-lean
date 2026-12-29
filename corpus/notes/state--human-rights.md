@@ -96,4 +96,5 @@ Part of `corpus/notes/state.md`, which names the other parts.
   from ill-treatment and intimidation (čl. 11), publicity (čl. 13). It gives no rule on how domestic remedies are to be shaped; čl. 4 st. 1 only asks that they are exhausted.
 - **Citing**: points are '(a)' (čl. 4 st. 2, čl. 20). The text cites 'članu 8.4' for čl. 8 st. 4 (čl. 9 st. 2).
 - **Wording**: a complaint is 'predstavka', in čl. 19 st. 2 'saopćenje'; compare the English text for čl. 6 st. 2 (`meta.json`).
-- **Next**: norms in MH-2990, which files or joins the candidate search.
+- **Norms** (MH-2990): all 21 articles (59 norms), written by hand in `scripts/corpus/human_rights_treaties_norms.txt` (change them there and run the `.py` of the same name). The preamble and the ratification decision have none. The norm of čl. 8 st. 1 carries the opt-out of čl. 10 as a condition; that of čl. 6 st. 2 follows the print and names the English text.
+- **Next**: candidate search together with the convention, MH-2934.

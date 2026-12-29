@@ -2,7 +2,7 @@
 """Writes norms.jsonl (and coverage.jsonl) of the Covenant on Civil and Political Rights and the European Convention with
 Protocols 1, 4, 7, 12 and 16 (human_rights_treaties.py; MH-2071), of the Covenant on Economic, Social and Cultural Rights
 and the first protocols to both Covenants (social_rights_treaties.py; MH-2938), of the Convention on the Elimination of
-Discrimination against Women (maternity_treaties.py; MH-2873), and of the conventions on the rights of the child, against
+Discrimination against Women (maternity_treaties.py; MH-2873) with its Optional Protocol (un_conventions.py; MH-2990), and of the conventions on the rights of the child, against
 torture and on racial discrimination with their four protocols (human_rights_treaties.py; MH-2935).
 
   python3 scripts/corpus/human_rights_treaties_norms.py
