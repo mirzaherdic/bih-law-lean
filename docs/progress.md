@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2961 · Norms of three state bylaws: decision on costs of criminal procedure (130), rulebook on DNA samples (46), rulebook on prisoners' and detainees' submissions (50); every paragraph and item read; conventions added, one lead of MH-2907 on the opening of letters corrected (law čl. 90 st. 3); candidate search MH-2962 waits for this
 - 2026-12-29 · MH-2947 · Norms of the free legal aid laws of Unsko-sanski (168), Bosansko-podrinjski (142) and Hercegovačko-neretvanski kanton (163), every paragraph and item linked; leads in the cantons' notes; the search is MH-2948
 - 2026-12-29 · MH-2939 · Extracted the norms of the disability convention (295), its Optional Protocol (51) and the European torture prevention convention (92): 91 articles and the appendix, coverage complete, compared with the English text; candidate searches filed as MH-2993, MH-2994, MH-2995
 - 2026-12-29 · MH-2930 · Norms of four Central Election Commission by-laws: polling places (67), voter lists (172), observers (130), rules of procedure (113); every paragraph and item read, coverage recorded; notes with the cross-references that miss their target; candidate search filed as MH-2983.

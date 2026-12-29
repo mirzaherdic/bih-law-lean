@@ -83,6 +83,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | RS law (MH-2581) | `conventions/criminal-procedure.md` |
 | Legal assistance and the International Criminal Court (MH-2894, the two state laws) | `conventions/criminal-procedure.md` |
 | Witness protection laws and the transfer of ICTY cases (MH-2882, the state laws) | `conventions/criminal-procedure.md` |
+| State bylaws on costs, DNA samples and prisoners' submissions (MH-2961: 44/05, 35/07, 42/05; table WHO of scripts/corpus/state_costs_dna_complaints_norms.py) | `conventions/criminal-procedure.md` |
 | Data protection laws (MH-1424, MH-106; the state Zakon o zaštiti ličnih podataka 12/25) | `conventions/data-protection.md` |
 | By-laws of the Central Election Commission on voting, counting and complaints (MH-2919) | `conventions/elections.md` |
 | By-laws of the Central Election Commission on polling places, voter lists, observers and its own procedure (MH-2930) | `conventions/elections.md` |

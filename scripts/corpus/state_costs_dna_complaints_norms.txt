@@ -1,0 +1,231 @@
+# Norms of the state decision on costs of criminal procedure, the DNA samples rulebook and the rulebook on prisoners' submissions,
+# written by hand after reading each article (MH-2961). Format and codes: scripts/corpus/state_costs_dna_complaints_norms.py.
+@ state/odluka-o-naknadi-troskova-krivicnog-postupka-prema-zakonu-o-krivicnom-postupku-bosne-i-hercegovine
+1 | d | DEC | regulates how the costs of criminal proceedings, from their start to their end, are paid to court-appointed counsel, witnesses, expert witnesses, interpreters, professional and other persons who take part in court proceedings when summoned by the court or on its decision, the costs of the injured party in criminal proceedings and in special court proceedings, and the amount of the flat-rate sum in criminal proceedings
+2.1.a | d | costs of criminal proceedings (troškovi krivičnog postupka) | include the costs for witnesses, expert witnesses, interpreters and professional persons and the costs of a crime scene investigation (uviđaj)
+2.1.b | d | costs of criminal proceedings (troškovi krivičnog postupka) | include the transport costs of the suspect or accused
+2.1.c | d | costs of criminal proceedings (troškovi krivičnog postupka) | include the expenses of bringing the suspect, the accused or a person deprived of liberty
+2.1.d | d | costs of criminal proceedings (troškovi krivičnog postupka) | include the transport and travel costs of officials
+2.1.e | d | costs of criminal proceedings (troškovi krivičnog postupka) | include the costs of medical treatment of the suspect or accused while in detention, and of childbirth | except costs paid from the health insurance fund
+2.1.f | d | costs of criminal proceedings (troškovi krivičnog postupka) | include the costs of the technical inspection of a vehicle, of blood analysis and of the transport of a body to the place of autopsy
+2.1.g | d | costs of criminal proceedings (troškovi krivičnog postupka) | include the flat-rate sum (paušalni iznos)
+2.1.h | d | costs of criminal proceedings (troškovi krivičnog postupka) | include the fee and necessary expenses of counsel
+2.1.i | d | costs of criminal proceedings (troškovi krivičnog postupka) | include the necessary expenses of the injured party and of his or her legal representative
+2.2 | o | BP | determine the flat-rate sum by the duration and complexity of the proceedings and the financial situation of the person ordered to pay it | PASSIVE |  |  | čl. 27
+2.3 | o | PCT | pay in advance, from the funds of the prosecutor's office or the court, the costs of st. 1 tač. a) to f) and the necessary expenses of appointed counsel |  |  | Troškovi iz stava 1. ...odnosno Suda | čl. 2 st. 1 tač. a;čl. 2 st. 1 tač. b;čl. 2 st. 1 tač. c;čl. 2 st. 1 tač. d;čl. 2 st. 1 tač. e;čl. 2 st. 1 tač. f
+2.3 | o | BP | collect the costs paid in advance later from the persons who must reimburse them under the Criminal Procedure Code | PASSIVE |  | a naplaćuju se kasnije...postupku BiH | ZKP
+2.3 | o | BP | enter all costs paid in advance in a list attached to the case file |  |  | Organ koji vodi...prilaže spisu | čl. 25
+2.4 | x | BP | collect from the persons who must reimburse the costs of the criminal proceedings the costs of translation into the language of a party, witness or other participant that arise from applying the Criminal Procedure Code | PASSIVE |  |  | ZKP
+3 | p | persons of čl. 1 (lica iz člana 1.) | receive compensation of costs | under the conditions set by law and this Decision |  |  | čl. 1
+4.1 | d | compensation of costs (naknada troškova) | is determined at the request of the person entitled to it
+4.2 | o | BP | warn the person entitled to compensation of costs of that right and of its loss | the right is lost if the request is not submitted within the set time limit or in the manner set by law
+4.3 | o | BP | enter the warning of st. 2 and the person's statement on the request for costs in the record | PASSIVE |  |  | čl. 4 st. 2
+5.1 | d | travel costs (putni troškovi) | cover the compensation for transport by public transport or the compensation by kilometres travelled
+5.2 | d | travel costs (putni troškovi) | cover the expenses of coming from the domicile or residence to the place of the hearing, expert examination, interpreting or other action, and of returning |  |  |  | čl. 5 st. 1
+5.3 | d | public transport (sredstva javnog saobraćaja) | are railway, bus and air transport | within the meaning of this Decision
+6.1 | o | BP | determine the compensation for transport by the price of the ticket in public transport | PASSIVE
+6.2 | d | compensation for transport (naknada za prevoz) | is not due to a witness, expert witness, interpreter, professional or other person who has the right to permanent free travel
+7.1 | d | compensation by kilometres travelled (naknada po osnovu pređenih kilometara) | is due only on routes without public transport | as a rule;exceptions in st. 2 |  |  | čl. 7 st. 2
+7.2 | p | W4 | receive the compensation by kilometres travelled also where public transport exists | it cannot be used because of an interruption of traffic or a bad connection, or could not be used for other justified reasons |  |  | čl. 7 st. 1
+7.3 | d | compensation by kilometres travelled (naknada po osnovu pređenih kilometara) | is due only if the distance from the domicile or residence to the place of the hearing, expert examination or interpreting, or to the railway or bus station, is over 5 km in one direction |  | distance_over_km=5
+7.4 | o | BP | calculate the compensation by the kilometres travelled in both directions, at 20% of the current price of petrol for each kilometre | PASSIVE | share_percent=20 |  | čl. 7 st. 3
+7.5 | o | BP | determine the distance on the basis of official data of the competent administrative body or another competent body or organisation | PASSIVE
+8 | o | BP | determine the compensation of transport costs in the amount laid down in čl. 7 | the journey was made with one's own means of transport;PASSIVE |  |  | čl. 7
+9.1 | c | BP | determines the compensation for food and accommodation, by the price of food and accommodation of a hotel other than category 'A'
+9.2 | p | W4 | receive compensation for food | because of answering the summons the person had to spend more than eight hours outside the domicile or residence, counting the time of the testimony, expert examination, interpreting or other action and of the return | duration_hours_over=8
+10.1 | p | EMP | receive compensation of pay | absence because of answering a summons as a witness, expert witness, interpreter or professional person |  | Naknada zarade...u radnom odnosu
+10.1 | p | SELF | receive compensation for lost earnings | the activity is carried out with privately owned means;answering a summons as a witness, expert witness, interpreter or professional person |  | a naknada za izgubljenu...svojini
+10.2 | p | EMP | receive the compensation of pay also without having been absent from work | works the night shift and performed the duty of witness, expert witness, interpreter or professional person in the time for rest and preparation for regular work in the night shift |  |  | čl. 10 st. 1
+11.1 | o | BP | determine the compensation of pay for absence from work on a summons in the amount of the employed person's daily pay with the employer | PASSIVE |  |  | čl. 10 st. 1
+11.2 | c | BP | determines the compensation for lost earnings of a self-employed person, in the amount of the person's daily earnings |  |  |  | čl. 10 st. 1
+12 | d | W4 | are due the compensation of čl. 5 to 11 only once (a single amount of the costs) | on the same day or on several consecutive days the duty was performed in several cases |  | Svjedoku, vještaku...iznosa troškova | čl. 5;čl. 6;čl. 7;čl. 8;čl. 9;čl. 10;čl. 11
+12 | o | BP | divide that amount among all the cases in which the person took part, in proportion to the time spent in each | PASSIVE |  | Ovaj iznos...pojedinom predmetu
+13 | p | WI | receive compensation of costs for a companion too, under čl. 5 to 11 | the witness needs a companion because of illness, physical defects or age |  |  | čl. 5;čl. 6;čl. 7;čl. 8;čl. 9;čl. 10;čl. 11
+14.1 | p | EX | receive a fee for giving a written finding and opinion and compensation of the costs of the expert examination
+14.2 | o | EX | submit with the finding and opinion a statement of costs (troškovnik) for the expert examination carried out
+14.3 | c | BP | determines the amount of the expert's fee at its free discretion, taking into account the work invested and the complexity of the expert examination
+15.1 | p | EX | receive compensation of the costs of the expert examination: the expenses for material used and other actual costs in connection with it (right)
+15.2 | p | INS | receive the compensation of the actual expenses (right) | the expert witness used its devices or material
+16.1 | p | INS | receive the fee for the expert examination | the expert examination was entrusted to it
+16.2 | p | INS | receive compensation of the costs of the expert examination too (right) | the expert examination was entrusted to it |  |  | čl. 16 st. 1
+17 | c | CT | determines the compensation of the costs of the crime scene investigation in each case on the basis of the invoices submitted, and of transport costs under this Decision
+18.1.a | p | IN | is due for the translation of a document from a language in official use in BiH into a foreign language: 4 points | document of up to 15 lines | points=4, lines_max=15 |  | čl. 37
+18.1.b | p | IN | is due for the translation of a document from a language in official use in BiH into a foreign language: 1.5 points for every further 5 lines | document of over 15 lines | points=1.5, lines_per_step=5 |  | čl. 37
+18.2.a | p | IN | is due for the translation of a document from a foreign language into a language in official use in BiH: 3 points | document of up to 15 lines | points=3, lines_max=15 |  | čl. 37
+18.2.b | p | IN | is due for the translation of a document from a foreign language into a language in official use in BiH: 1 point for every further 5 lines | document of over 15 lines | points=1, lines_per_step=5 |  | čl. 37
+18.3.a | p | IN | is due for the translation of a document from a foreign language into a foreign language: 4 points | document of up to 15 lines | points=4, lines_max=15 |  | čl. 37
+18.3.b | p | IN | is due for the translation of a document from a foreign language into a foreign language: 1.5 points for every further 5 lines | document of over 15 lines | points=1.5, lines_per_step=5 |  | čl. 37
+18.4.a | p | IN | is due for the translation of a document from one language in official use in BiH into another: 2 points | document of up to 15 lines | points=2, lines_max=15 |  | čl. 37
+18.4.b | p | IN | is due for the translation of a document from one language in official use in BiH into another: 0.5 points for every further 5 lines | document of over 15 lines | points=0.5, lines_per_step=5 |  | čl. 37
+18.5 | o | BP | calculate the amounts of st. 1 to 4 by the line of the typed translation, a line begun counting as a whole line | PASSIVE |  |  | čl. 18 st. 1;čl. 18 st. 2;čl. 18 st. 3;čl. 18 st. 4
+18.6 | p | BP | raise the amount by at most 50% for the translation of complex scientific and professional texts and texts in a special script (Arabic, Chinese, Japanese and others) | PASSIVE | share_percent_max=50
+18.7.a | p | IN | is due for the simultaneous oral translation of a spoken text from a language in official use in BiH into a foreign language or the reverse, or between foreign languages: 15 points | translation of up to one hour | points=15 |  | čl. 37
+18.7.b | p | IN | is due for the simultaneous oral translation of a spoken text from a language in official use in BiH into a foreign language or the reverse, or between foreign languages: 7 points for every further hour | translation of over one hour | points_per_hour=7 |  | čl. 37
+18.8.a | p | IN | is due for interpreting the speech of persons who are deaf-mute, only deaf or only mute: 15 points | interpreting of up to one hour | points=15 |  | čl. 37
+18.8.b | p | IN | is due for interpreting the speech of persons who are deaf-mute, only deaf or only mute: 7 points for every further hour | interpreting of over one hour | points_per_hour=7 |  | čl. 37
+18.9 | o | BP | calculate the amounts of st. 7 and 8 by the hour of translation or interpreting, an hour begun counting as a whole hour | PASSIVE |  |  | čl. 18 st. 7;čl. 18 st. 8
+18.10 | o | BP | raise the amount of st. 8 by 50% | the interpreting of the speech of persons who are deaf-mute, only deaf or only mute goes together with translation from a foreign language into a language in official use in BiH;PASSIVE | share_percent=50 |  | čl. 18 st. 8
+19.1 | o | SU | bear the transport costs and the costs of being brought, whatever the outcome of the criminal proceedings | the suspect or accused caused them by own fault
+19.2 | o | BP | determine the expenses of bringing the suspect or accused under this Decision | PASSIVE
+20.1 | o | BP | determine the compensation of transport costs and daily allowances of officials for official travel under the regulations on travel costs for official travel | PASSIVE
+20.2 | o | BP | determine under the regulations of st. 1 the compensation for transport and the daily allowance for taking part as a party in special court proceedings | PASSIVE |  |  | čl. 20 st. 1
+21.1 | d | costs of medical treatment of the suspect or accused (troškovi liječenja) | include (item 1) the treatment of the suspect in a health institution while in detention | the suspect has no right to health care |  | Troškovi liječenja osumnjičenog ili optuženog obuhvataju … Troškove liječenja u zdravstvenoj ustanovi...zdravstvenu zaštitu
+21.1 | d | costs of medical treatment of the suspect or accused (troškovi liječenja) | include (item 2) the treatment of a suspect or accused sent for observation to a health institution for mentally ill persons |  |  | Troškove liječenja osumnjičenog ili optuženog upućenog...bolesna lica
+21.1 | d | costs of medical treatment of the suspect or accused (troškovi liječenja) | include (item 3) the childbirth of a suspect who is in detention | the suspect has no right to health care |  | Troškove porođaja...zdravstvenu zaštitu
+21.1 | d | costs of medical treatment of the suspect or accused (troškovi liječenja) | include (item 4) the treatment of a detained person |  |  | Troškove liječenja pritvorenog lica
+21.2 | d | transport costs of the suspect or accused (troškovi prevoza) | cover transport to the health institution and back, and from the penal institution to the court or prosecutor's office and back
+21.3 | o | BP | determine the compensation of the costs of treatment on the basis of the invoice of the health institution | PASSIVE
+22 | o | CT | bear the costs of the technical inspection and extraordinary technical inspection of a vehicle, of blood analysis and of the transport of a body to the place of autopsy | on the basis of the invoice of the authorised institution for technical inspection and of the health institution
+23.1 | d | compensation of the injured party's necessary expenses and lost earnings (naknada za nužne izdatke i izgubljenu zaradu) | covers the costs under čl. 5 to 13 | it is due to the injured party or the legal representative under the Criminal Procedure Code |  |  | ZKP;čl. 5;čl. 6;čl. 7;čl. 8;čl. 9;čl. 10;čl. 11;čl. 12;čl. 13
+23.2 | p | injured party | receive compensation of the costs recognised to witnesses (right) | the injured party is summoned as a witness
+24 | o | BP | pay the compensation of pay of čl. 10 | at the request for a refund of the body, enterprise, other organisation or person that employs the witness, expert witness, interpreter or professional person |  |  | čl. 10
+25 | o | BP | enter all costs paid in advance from budget funds in a separate list of costs attached to the case file | PASSIVE |  |  | čl. 2 st. 3
+26.1 | o | W4 | submit the request for compensation of costs or payment of the fee immediately after the testimony, expert examination, interpreting or explanation
+26.2 | o | BP | issue to employed persons, immediately after the testimony, expert examination, interpreting or explanation, a certificate of the time spent on those duties, so that they can exercise the rights of this Decision | PASSIVE
+26.3 | o | OFF | submit the request for travel costs within the time limit of the regulations on travel costs for official travel
+26.4 | o | ENT | submit the request within the time limit set by special regulations | it is entitled to costs, to a fee for an expert examination carried out or to the costs of treatment of the suspect or accused
+26.5 | o | bodies and organisations of st. 4; CL | submit evidence that justifies the expenses incurred | where needed |  |  | čl. 26 st. 4
+27 | o | BP | determine the flat-rate sum at free discretion for each proceedings, assessing their duration and complexity and the financial situation of the person ordered to pay it | PASSIVE |  | Paušalni iznos...paušalnog iznosa | čl. 2 st. 2
+27 | x | BP | set the flat-rate sum above 5,000 KM | PASSIVE | amount_max_km=5000 | s tim da visina...5.000 KM
+28.1 | p | CO | is due 20% of the fee of čl. 30 st. 1 for submissions in the preliminary procedure, after confirmation of the indictment and during the main trial |  | share_percent=20 |  | čl. 30 st. 1
+28.2 | p | CO | is due 50% of the fee of čl. 30 st. 1 for an objection against the indictment |  | share_percent=50 |  | čl. 30 st. 1
+28.3 | p | CO | is due for a proposal to postpone execution of the punishment, for parole or for deletion of the conviction: 65 points | WAR | points=65 | Prijedlozi za odlaganje...osude … odsjek I za...65 bodova | čl. 37
+28.3 | p | CO | is due for a proposal to postpone execution of the punishment, for parole or for deletion of the conviction: 50 points | ORG | points=50 | Prijedlozi za odlaganje...osude … odsjek II za...50 bodova | čl. 37
+28.3 | p | CO | is due for a proposal to postpone execution of the punishment, for parole or for deletion of the conviction: 30 points | OTH | points=30 | Prijedlozi za odlaganje...osude … odsjek III za...30 bodova | čl. 37
+28.4 | p | CO | is due for a proposal for rehabilitation or a petition (molba): 65 points | WAR | points=65 | Prijedlozi za rehabilitaciju i molbe … odsjek I za...65 bodova | čl. 37
+28.4 | p | CO | is due for a proposal for rehabilitation or a petition (molba): 50 points | ORG | points=50 | Prijedlozi za rehabilitaciju i molbe … odsjek II za...50 bodova | čl. 37
+28.4 | p | CO | is due for a proposal for rehabilitation or a petition (molba): 30 points | OTH | points=30 | Prijedlozi za rehabilitaciju i molbe … odsjek III za...30 bodova | čl. 37
+28.5 | p | CO | is due for another submission with a shorter notice or information in connection with actions in the proceedings: 15 points | WAR | points=15 | Drugi podnesci...radnjama postupka … odsjek I za...15 bodova | čl. 37
+28.5 | p | CO | is due for another submission with a shorter notice or information in connection with actions in the proceedings: 10 points | ORG | points=10 | Drugi podnesci...radnjama postupka … odsjek II za...10 bodova | čl. 37
+28.5 | p | CO | is due for another submission with a shorter notice or information in connection with actions in the proceedings: 5 points | OTH | points=5 | Drugi podnesci...radnjama postupka … odsjek III za...5 bodova | čl. 37
+29.1 | p | LA | is due 50% of the defence fee of čl. 30 st. 1 for taking part as counsel in the investigation at the questioning of the accused |  | share_percent=50 | Za učestvovanje...ove odluke | čl. 30 st. 1
+29.1 | p | LA | is due, besides the fee, for the second and every further hour begun of the questioning in the investigation: 35 points | the lawyer takes part as counsel;WAR | points_per_hour=35 | te za svaki drugi...sat i to … odsjek I za...35 bodova | čl. 37
+29.1 | p | LA | is due, besides the fee, for the second and every further hour begun of the questioning in the investigation: 25 points | the lawyer takes part as counsel;ORG | points_per_hour=25 | te za svaki drugi...sat i to … odsjek II za...25 bodova | čl. 37
+29.1 | p | LA | is due, besides the fee, for the second and every further hour begun of the questioning in the investigation: 15 points | the lawyer takes part as counsel;OTH | points_per_hour=15 | te za svaki drugi...sat i to … odsjek III za...15 bodova | čl. 37
+29.2 | p | LA | is due 50% of the fee of st. 1 (printed 'tačka 1') for taking part as counsel in actions of proof (search of a dwelling, premises, persons and the like) |  | share_percent=50 | Za učestvovanje...tački 1. ovog člana | čl. 29 st. 1
+29.2 | p | LA | is due, for the second and every further hour begun of the actions of proof, the fee laid down in st. 1 |  |  | te nagrada za svaki...previđeno | čl. 29 st. 1
+29.3 | p | LA | is due, besides the fee for time spent, the fee of st. 1 (printed 'tačka 1') and the reimbursement of costs of čl. 36 | the actions are carried out outside the court |  |  | čl. 29 st. 1;čl. 36
+30.1 | p | LA | is due for the defence of the accused before the criminal panel and the appellate panel: 260 points | QUASHED;WAR | points=260 | Za odbranu...sljedeća nagrada … odsjek I za...260 bodova | čl. 37
+30.1 | p | LA | is due for the defence of the accused before the criminal panel and the appellate panel: 200 points | QUASHED;ORG | points=200 | Za odbranu...sljedeća nagrada … odsjek II za...200 bodova | čl. 37
+30.1 | p | LA | is due for the defence of the accused before the criminal panel and the appellate panel: 120 points | QUASHED;OTH | points=120 | Za odbranu...sljedeća nagrada … odsjek III za...120 bodova | čl. 37
+30.2 | p | LA | is due for the defence of the accused before the appellate panel on an appeal against the first-instance judgment: 220 points | WAR | points=220 | Za odbranu...pripada nagrada … odsjek I za...220 bodova | čl. 37
+30.2 | p | LA | is due for the defence of the accused before the appellate panel on an appeal against the first-instance judgment: 160 points | ORG | points=160 | Za odbranu...pripada nagrada … odsjek II za...160 bodova | čl. 37
+30.2 | p | LA | is due for the defence of the accused before the appellate panel on an appeal against the first-instance judgment: 120 points | OTH | points=120 | Za odbranu...pripada nagrada … odsjek III za...120 bodova | čl. 37
+30.3 | p | LA | is due the fee of st. 1 (printed 'tačka 1') for the first day of the trial and 50% for the second and every further day | the main trial lasts without interruption longer than one day | share_percent=50 | Kada glavni pretres...svaki dalji dan pretresa | čl. 30 st. 1
+30.3 | p | LA | is due the fee of st. 1 for the repeated trial | the main trial starts anew because of an interruption or adjournment |  | Ako zbog prekida...ovog člana | čl. 30 st. 1
+30.4 | p | LA | is due the reimbursements of čl. 36 | after the indictment was brought and before evidence was taken, the proceedings were discontinued or the trial was adjourned |  |  | čl. 36
+30.5 | p | LA | is due the defence fee of this article and the reimbursement of čl. 36 | presence at testimony, reconstructions and other court actions carried out outside the court's building |  |  | čl. 30;čl. 36
+31 | p | LA | is due an increase of 10% of the fee as counsel for all actions of this Decision undertaken while detention lasts | the suspect or accused is in detention | share_percent=10
+32 | p | LA | is due the fee for taking part in the defence under čl. 30 st. 1 for taking part in negotiations with the prosecutor on the guilt of the suspect | the negotiations led to a plea agreement |  |  | čl. 30 st. 1
+33 | p | LA | is due 30% of the defence fee of čl. 30 st. 1 for taking part in the plea the accused enters before the judge for the preliminary hearing |  | share_percent=30 |  | čl. 30 st. 1
+34.1 | p | LA | is due for an appeal against a judgment the same fee as for defence or representation under čl. 30 st. 1 |  | share_percent=100 |  | čl. 30 st. 1
+34.2 | p | LA | is due 50% of the fee of st. 1 for an answer to an appeal against a judgment |  | share_percent=50 |  | čl. 34 st. 1
+34.3 | p | LA | is due 25% of the fee of st. 1 for appeals against decisions ordering or extending detention, on security measures, on committal to an institution for treatment or a psychiatric institution, on confiscation of objects, other decisions open to appeal, and the decision on costs |  | share_percent=25 |  | čl. 34 st. 1
+34.4 | p | LA | is due 50% of the fee of čl. 30 st. 1 for proposals to reopen the proceedings and appeals against decisions refusing them |  | share_percent=50 |  | čl. 30 st. 1
+35 | p | LA | is due an increase of 20% of the basic items of this Decision | the lawyer represents more than one person in the same proceedings | share_percent=20
+36.1 | p | LA | is due the reimbursement of all actual expenses that were necessary to perform the tasks entrusted
+36.2 | p | LA | is due the reimbursement of travel costs for transport | the tasks are performed outside the seat of the law office
+36.3 | p | LA | is due the reimbursement of transport costs at the price of the air ticket or of another means of public transport used
+36.4 | p | LA | is due 20% of the current price of petrol for every kilometre travelled | the lawyer uses their own car | share_percent=20
+36.5 | p | LA | is due a fee for lost time: 10 points for every hour of travel begun | the seat of the law office is more than 50 km from the Court of BiH or from the place where the procedural action is carried out | points_per_hour=10, distance_over_km=50 |  | čl. 37
+37 | d | value of a point (vrijednost boda) | is 3 KM for the amounts of čl. 18 |  | amount_km=3 | Vrijednost boda...3 KM | čl. 18
+37 | d | value of a point (vrijednost boda) | is 4 KM for the amounts of čl. 28 to 36 |  | amount_km=4 | a za naknade iz čl. 28...iznosi 4 KM | čl. 28;čl. 29;čl. 30;čl. 31;čl. 32;čl. 33;čl. 34;čl. 35;čl. 36
+38 | d | DEC | enters into force on the eighth day from publication in the Službeni glasnik BiH |  | days_after_publication=8
+@ state/pravilnik-o-nacinu-prikupljanja-i-uzimanja-uzoraka-bioloskog-materijala-za-potrebe-analize-dezoksiribonukleinske-kiseline-u-krivicnom-postupku
+1 | d | RB | lays down how samples of biological material of people and other living beings and other traces are collected and taken for DNA analysis in criminal proceedings, how the material is packed, and how samples and the results of the analysis are kept, processed and stored, in BiH
+2 | o | COL | collect and take all available and usable samples of disputed and undisputed biological material for DNA analysis in criminal proceedings | PASSIVE
+3.1 | c | DOC | takes from a living person samples of blood, semen and other body fluids, urine and pubic hair, swabs from body openings other than the mouth, and dental impressions, for forensic DNA analysis |  |  | Uzorak biološkog materijala...specijalističkog usmjerenja
+3.1 | o | AO | be present at the taking of the sample and be of the same sex as the person from whom it is taken |  |  | u prisutnosti...uzima uzorak
+3.2 | p | MED | take the other samples of biological material | samples other than those of st. 1 |  | Ostale uzorke...specijalističkog usmjerenja | čl. 3 st. 1
+3.2 | o | AO | be present at the taking of the other samples and control it directly, in the manner of st. 1 (an official of the same sex) |  |  | u prisutnosti i pod...ovog člana | čl. 3 st. 1
+3.3 | o | TAK | take a sample from a minor, a person with mental disturbances or an insufficiently mentally developed person in the presence also of the person's legal representative | PASSIVE
+3.4 | c | AUT | takes the sample for forensic DNA analysis from the remains of a dead person (body) |  |  | Uzorak biološkog materijala...uzima obducent
+3.4 | o | AO | be present at the taking of the sample from the remains |  |  | u prisutnosti ovlaštenog službenog lica
+4.1 | c | CT | orders the taking of samples from the suspect or accused for DNA analysis | under čl. 109 of the Criminal Procedure Code |  | Uzimanje uzoraka...naredbe suda | ZKP čl. 109
+4.1 | c | PRO | orders the taking of samples from the suspect or accused for DNA analysis | in urgent cases;under čl. 109 of the Criminal Procedure Code |  | a u hitnim slučajevima...Hercegovine | ZKP čl. 109
+4.2 | p | TAK | take the samples of st. 1 from persons deprived of liberty | after the person was informed of the rights of čl. 5 and 6 of the Criminal Procedure Code;PASSIVE |  |  | čl. 4 st. 1;ZKP čl. 5;ZKP čl. 6
+4.3 | o | TAK | take samples for DNA analysis from other persons on the basis of their written consent | except in the cases of čl. 109 of the Criminal Procedure Code;PASSIVE |  |  | ZKP čl. 109
+5.1 | o | COL | collect, pack, mark and deliver biological traces for forensic DNA analysis by the rules of the criminalistic profession and the rules on taking, handling and transporting material for forensic DNA analysis | PASSIVE
+5.2 | o | COL | make a record of each action undertaken, photograph the traces and fill in a card with all data on the place and time of taking and the description of the sample | PASSIVE |  |  | čl. 5 st. 1
+6.1 | o | COL | mark by a bar code or a suitable code samples of evidence and biological material taken from a person for whom there are grounds for suspicion that he or she committed an offence, and deliver them so marked to the forensic DNA laboratory | PASSIVE
+6.2 | o | COL | mark with the name, surname and unique number samples taken from persons to determine identity or whether the traces found come from the suspect or accused or the injured party | PASSIVE |  | Imenom i prezimenom...uzimaju i to … od lica radi...oštećenog
+6.2 | o | COL | mark with the name, surname and unique number samples taken from family members to establish the identity of a dead person | PASSIVE |  | Imenom i prezimenom...uzimaju i to … od članova porodice...mrtvog lica
+6.3 | o | COL | mark the sample of a dead body by the established rules of criminalistics | PASSIVE
+6.4 | o | COL | put the samples of st. 1, 2 and 3 in a package marked with the bar code or code, the date and place of taking and the name and surname of the persons who collect and take them, and photograph the package | PASSIVE |  |  | čl. 6 st. 1;čl. 6 st. 2;čl. 6 st. 3
+6.5 | o | COL | pack and photograph the samples in the manner of st. 4, to prevent later damage to the integrity of the package | PASSIVE |  |  | čl. 6 st. 4
+6.6 | o | COL | deliver the card with the personal data and the bar code or code of the sample of st. 1 at the same time to a separate database at the Ministry of Security of BiH | PASSIVE |  |  | čl. 6 st. 1
+7.1 | o | MS | store the samples of čl. 6 st. 1, 2 and 3 | the text says they are stored in the Ministry (passive) |  |  | čl. 6 st. 1;čl. 6 st. 2;čl. 6 st. 3
+7.2 | c | MS | sets the time for which the samples of st. 1 are kept |  |  |  | čl. 7 st. 1
+8.1 | o | HOLD | protect samples of evidence and biological material collected for forensic DNA analysis, and the results obtained, for a criminal investigation and criminal proceedings | PASSIVE |  | Uzorci dokaznog...moraju biti zaštićeni
+8.1 | x | ANY | use the samples and results collected for a criminal investigation and criminal proceedings for other purposes | exception in st. 3;PASSIVE |  | Uzorci dokaznog...krivičnog postupka … ne mogu se koristiti u druge svrhe | čl. 8 st. 3
+8.2 | x | ANY | use for a criminal investigation and criminal proceedings samples collected from living persons for DNA analysis for medical purposes, and the results of such analysis | PASSIVE
+8.3 | p | ANY | use the samples taken for forensic DNA analysis and the results for scientific research and statistics | a special law so provides;PASSIVE
+8.4 | o | HOLD | protect names, surnames and other identification data before a DNA sample is used for the purpose of st. 3 | PASSIVE |  |  | čl. 8 st. 3
+9.1 | o | MS | store the results from the material of čl. 6 st. 1 in the DNA register of suspects, accused and convicted persons, under the same bar code or code as the sample from which the DNA profile was obtained | the text says the register is kept at the Ministry (passive) |  | Rezultati dobijeni...Ministarstvu sigurnosti | čl. 6 st. 1
+9.1 | d | results in the DNA register of suspects, accused and convicted persons | are an official secret |  |  | i smatraju se službenom tajnom
+9.2 | o | MS | store the results from material of unestablished origin in the register of DNA profiles of biological traces found at the scene of the offence, under the same bar code or code as the sample from which the DNA profile was obtained | the text says the register is kept at the Ministry (passive) |  | Rezultati dobijeni...bezbjednosti BiH
+9.2 | d | results in the register of DNA profiles of biological traces | are an official secret |  |  | i smatraju se službenom tajnom
+9.3 | o | LAB | store the results from the biological material of a dead person in its own records | it carried out the analysis;PASSIVE
+9.4 | d | results for persons against whom the investigation or proceedings ended without conviction | are an official secret | the investigation was discontinued, the charge was rejected, the person was acquitted by a final judgment or the proceedings were discontinued by a final decision |  | Rezultati dobijeni...smatraju se službenom tajnom
+9.4 | o | HOLD | keep those results until the time limit for the limitation of prosecution of the offence for which the proceedings were conducted has passed | the investigation was discontinued, the charge was rejected, the person was acquitted by a final judgment or the proceedings were discontinued by a final decision;exception in st. 5;PASSIVE |  | i čuvaju se do proteka...vođen | čl. 9 st. 5
+9.5 | o | HOLD | destroy a sample and a result of forensic DNA analysis that is not used to establish identity | by way of exception from st. 4;PASSIVE |  |  | čl. 9 st. 4
+10.1 | o | LAB | carry out forensic DNA analysis by molecular biological procedures set by the international standards accepted in BiH, including the recommendations of the Council of Europe and Interpol standards | PASSIVE
+10.2 | c | LAB | carries out the analyses of st. 1 | it has the necessary expertise, in staff and equipment, under čl. 112 of the Criminal Procedure Code |  |  | čl. 10 st. 1;ZKP čl. 112
+11.1 | p | HOLD | deliver results of DNA analysis to foreign law enforcement bodies to establish the identity of a missing person or of an unidentified body | in accordance with the Statute of Interpol;PASSIVE |  | Rezultati DNK analize...Statuta Interpola
+11.1 | p | HOLD | deliver results of DNA analysis to foreign law enforcement bodies for other purposes | in accordance with international agreements on international legal assistance;PASSIVE |  | a u druge svrhe...pravne pomoći
+11.2 | o | HOLD | deliver data from the records to foreign law enforcement bodies marked only by the standard table of the DNA profile established | the text cites the records 'of čl. 8 st. 1', which names no records (the registers are in čl. 9);PASSIVE |  |  | čl. 8 st. 1
+12.1 | c | LAB | regulates by its own rules the receipt of evidence and biological material for DNA analysis, the standards and quality of work in the laboratory and the issuing of results
+12.2 | o | MS | regulate how the database is used
+13 | d | RB | enters into force on the day it is adopted |  |  | Ovaj Pravilnik...donošenja
+13 | o | MJ | publish the Rulebook in the Službeni glasnik BiH | PASSIVE |  | a objavit će se...BiH"
+@ state/pravilnik-o-upucivanju-molbi-zalbi-i-drugih-podnesaka-zatvorenika-i-pritvorenika-u-zavodima-za-izvrsenje-krivicnih-sankcija-pritvora-i-drugih-mjera-bosne-i-hercegovine
+1 | d | RB | regulates the handling of requests, appeals and other submissions (predstavke) of prisoners and detainees in the prisons of BiH, how data are collected and checked, the time for resolving submissions and all other handling needed to resolve each of them
+2 | d | handling of submissions (postupanje sa predstavkama) | covers the collection of the data needed and of information on circumstances important for a correct assessment, direct examination, professional processing, giving an opinion and other actions connected with resolving the submission
+3.1 | p | PR | file submissions in writing, individually or in a group |  |  | Predstavke se podnose...ili grupno
+3.1 | p | PR | file submissions orally |  |  | a mogu se podnositi i usmeno
+3.1 | d | submissions (predstavke) | are free of any fee (taksa) |  |  | Na predstavke se ne plaća taksa
+3.2 | x | PR | file a group submission | unless there is a single event, a connection between several persons on the same legal situation or the participation of several persons in the same event;and only if it will not affect the correct resolution of the legal situation or delay the procedure
+3.3 | x | BC | take anonymous submissions into procedure | PASSIVE
+4 | x | ZA | let prisoners and detainees suffer any harmful consequences for filing submissions | PASSIVE |  | Zatvorenici i pritvorenici...podnošenja predstavki
+4 | x | ZA | call prisoners and detainees to account for filing submissions | except where they commit a criminal offence by it;PASSIVE |  | niti zbog toga...krivično djelo
+5 | o | ZA | allow prisoners and detainees to write letters and give them letters (pisma, as printed) and envelopes for it | PASSIVE |  | Zatvorenicima i pritvorenicima...koverte
+5 | o | PR | hand over their letter closed in an envelope |  |  | Zatvorenik odnosno...u koverti
+5 | x | ST | open the letter | except where letters or correspondence are controlled on the basis of a decision made by the competent body on the basis of a law |  | Nijedan službenik...nadležnog organa
+6.1 | o | BC | answer a submission in the shortest possible time and within 30 days | PASSIVE;exception in st. 3 | deadline_days=30 |  | čl. 6 st. 3
+6.2 | o | BC | answer in writing | the submission was made in writing;PASSIVE |  | Odgovor na predstavke...obratio pismeno
+6.2 | o | BC | answer orally | the submission was made orally;PASSIVE |  | a u slučaju usmene...usmeno
+6.3 | o | BC | answer within 60 days, if possible (po mogućnosti) | the submission makes graver allegations of unlawfulness whose verification needs a longer time, monitoring or other means allowed by law;PASSIVE | deadline_days=60 |  | čl. 6 st. 1
+7 | o | BC | assess, when examining a submission, all circumstances important for a correct assessment of its allegations | PASSIVE |  | Pri ispitivanju...njihovih navoda
+7 | o | BC | assess in particular (item 1) whether the conduct of authorised prison officers or employees violated constitutional and legal rights of prisoners and detainees | PASSIVE |  | da li su postupanjem...pritvorenika
+7 | o | BC | assess in particular (item 2) whether the European minimum rules on the treatment of prisoners, detainees or minors were applied to them | PASSIVE |  | da li su prema toj...maloljetnim licima
+7 | o | BC | assess in particular (item 3) whether human rights were respected and the treatment was humane, preserving physical and mental health | PASSIVE |  | da li su poštovana...kategorije lica
+7 | o | BC | assess in particular (item 4) whether equal treatment and equal conditions of stay and work were applied | PASSIVE |  | da li je primijenjen...tih lica
+7 | o | BC | assess in particular (item 5) whether the provisions on house rules, privileges and annual leave, and all other matters of work, education, sport, culture, information and the like, are applied correctly | PASSIVE |  | da li se pravilno primjenjuju odredbe...slične okolnosti
+7 | o | BC | assess in particular (item 6) whether all other rights arising from the Law or bylaws in this field are applied correctly | PASSIVE |  | da li se pravilno primjenjuju i sva...navedene oblasti
+8 | x | person against whom the complaint was filed | decide on the complaint
+9 | x | authorised prison officer (ovlašteni zavodski službenik); superior officer (rukovodeći službenik); other official | prevent prisoners and detainees from making a request, appeal or other submission (disciplinary liability) |  |  | Ovlašteni zavodski...disciplinskoj odgovornosti | čl. 1
+9 | d | preventing prisoners and detainees from making a submission | may be the criminal offence of čl. 148 of the Criminal Code of BiH | under the conditions laid down by law |  | a pod uslovima...Bosne i Hercegovine | KZ čl. 148
+10.1 | o | PR | carry out an order received from an official of the prison, and only after that file a submission or complaint | exception in st. 2 |  |  | čl. 10 st. 2
+10.2 | p | PR | send a complaint about the order at once to the superior official or the prison director (right) | carrying out the order would be a criminal offence |  | Ako bi izvršenje...Upravniku Zavoda | čl. 10 st. 1
+10.2 | p | PR | refuse to carry out the order first given (right) | carrying out the order would be a criminal offence |  | Ako bi izvršenje...krivično djelo … da odbiju izvršenje...zapovijesti | čl. 10 st. 1
+10.3 | o | PR | carry out an order of the prison director or a superior officer that is given again | it is given again after the complaint or refusal of st. 2 |  | Naredba ili zapovijest...dužna su je izvršiti | čl. 10 st. 2
+10.3 | p | PR | file a complaint at once with the Ministry of Justice of BiH or the inspector supervising the prison, for a check of the lawfulness of the conduct of the prison's officials (right) | after carrying out the order given again |  | nakon izvršenja imaju pravo...Bosne i Hercegovine | čl. 10 st. 2
+11 | x | any person (lica koja nagovaraju druge) | persuade others to file complaints from unhealthy, dishonourable, malicious or similar motives (disciplinary liability, with consequences for the use of privileges, and in the circumstances laid down by law criminal liability)
+12 | o | PR | make requests, appeals and other submissions through the administrative service of the prison | as a rule |  | Po pravilu...službe Zavoda
+12 | p | PR | send submissions to the Ministry of Justice of BiH, the inspector supervising the prison or the state ombudsmen | in justified circumstances;the submission concerns prison matters |  | a u opravdanim...ombudsmenima
+13.1 | p | PR | hand their appeals and requests to the inspector during an inspection
+13.2 | p | PR | talk with the inspector without the presence of the prison director or other superior officers |  |  |  | čl. 13 st. 1
+13.3 | o | DIR | act on the measures ordered by the inspector
+14.1 | o | ZA | enable prisoners and detainees to file requests and appeals on every working day with the prison director, the superior officer who stands in for the director or the person authorised for the exercise of these rights | PASSIVE |  |  | čl. 12
+14.2 | o | ZA | inform prisoners and detainees, when they are admitted to the prison, of their rights to file requests, appeals or other submissions under the Law and this Rulebook | PASSIVE
+15 | o | persons who handle or resolve the submission | keep to the regulations on handling secret data, by law or the Ministry's rulebook on keeping official secrets | the submission contains data that are an official or other secret
+16 | o | BC | deliver the submission, request or appeal at once to the competent body for action | it has the meaning of a request or legal remedy in court, administrative or other regular proceedings;PASSIVE |  | Ako predstavka...na postupanje
+16 | o | BC | inform the person who filed the submission of its delivery to the competent body | PASSIVE |  | o čemu će...predstavke
+17 | p | JU | visit detainees at any time, talk with them and receive complaints from them
+18 | o | ZA | provide all administrative and logistic support needed so that prisoners and detainees can file in time legal remedies in court proceedings and submissions on life in the prison, respect of the rules of conduct and the improvement of life and work in the prison
+19.1 | o | DIR | analyse breaches of duty at least once in 6 months |  | interval_months=6 | Upravnik Zavoda će...povreda dužnosti
+19.1 | o | DIR | take measures to remove such irregularities in the future or propose to the Minister of Justice of BiH additional regulations or other measures within the competence of the Ministry |  |  | i preduzeti mjere...nadležnosti ministarstva
+19.2 | c | INSP | may act as in st. 1 and take other action under the Law, when carrying out supervision | the text cites 'čl. 40 of the Law' by the numbers of 2005: čl. 50 of the consolidated text 22/16 |  |  | čl. 19 st. 1;ZIKS čl. 50
+20 | d | RB | applies also to persons serving a sentence of juvenile imprisonment | unless the laws of BiH on minors provide otherwise
+21 | d | RB | enters into force on the day it is adopted |  |  | Ovaj Pravilnik...donošenja
+21 | o | MJ | publish the Rulebook in the Službeni glasnik BiH | PASSIVE |  | a objavit će se...BiH"

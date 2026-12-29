@@ -65,7 +65,7 @@ Acts: `state/pravilnik-o-kriterijima-za-upucivanje-osudjenih-lica-na-izdrzavanje
 
 ## Costs of criminal procedure, DNA samples, prisoners' complaints (MH-2907)
 
-Recipe `scripts/corpus/state_criminal_bylaws.py`; sources: `corpus/sources/state--criminal-law.md` (MH-2907).
+Recipe `scripts/corpus/state_criminal_bylaws.py`; sources: `corpus/sources/state--criminal-law.md` (MH-2907). Norms: MH-2961 (130, 46 and 50; `scripts/corpus/state_costs_dna_complaints_norms.py`); candidate search: MH-2962.
 
 - **None of the three is a consolidated text.** 44/05 has 62/10, 80/12 and 90/24 applied by us; 35/07 and 42/05 were never amended. The base texts are the Ministry of Justice's retyped copies.
 - **Points and dates (44/05)**: one point was 3 KM for all fees; since 1 January 2025 it is 3 KM for interpreters (čl. 18) and 4 KM for counsel (čl. 28 to 36), and counsel gets 10 points for each hour of travel (čl. 36 st. 5). 62/10 lives on only as čl. 18 st. 6, which 80/12 wrote anew.
@@ -89,10 +89,13 @@ DNA (35/07), against the same law:
 - čl. 8 st. 1 bars other uses of samples and results; čl. 114 of the law allows the data in other criminal proceedings against the same person;
 - čl. 11 st. 2 cites čl. 8 st. 1 for a record that is in čl. 9.
 
+- čl. 7 st. 1 stores the samples in the Ministry of Security, čl. 9 st. 3 the results for dead persons in the laboratory (read at extraction, MH-2961);
+- čl. 3 st. 2 asks for an official of the same sex also for samples such as a swab of the mouth ('na način kao u stavu 1.'): the norm reads the words so; they may also mean only the presence of the official.
+
 Complaints (42/05), against the law on execution of sanctions:
 
 - čl. 12: submissions go through the prison's administration 'po pravilu', to the Ministry, the inspector or the ombudsmen only 'u opravdanim okolnostima'; čl. 90 st. 6 and čl. 172 st. 7 of the law let the prisoner turn to them without such a condition ('bez ikakvih ograničenja', on the decisions of st. 5);
-- čl. 5: a letter may be opened under a decision based on a law; čl. 90 st. 2 of the law says no official may open it, without an exception (for detainees see čl. 144 st. 3 of the procedure law);
+- čl. 5: a letter may be opened under a decision based on a law; čl. 90 st. 2 of the law says no official may open it, st. 3 excepts a founded suspicion (corrected in MH-2961: the exception was overlooked) and wants no decision, but the presence of the detainee or prisoner (for detainees see čl. 144 st. 3 of the procedure law);
 - čl. 6: 30 days, or 60 'po mogućnosti', for an answer; čl. 90 st. 5 of the law: without delay;
 - čl. 10: an order is carried out first and complained of later; st. 2 lets the prisoner refuse an order that is a criminal offence, st. 3 makes him carry it out when it is repeated;
 - čl. 3 st. 3 (anonymous submissions are not taken up) and čl. 11 (discipline for urging others to complain from 'dishonourable' motives) against čl. 90 st. 4 of the law and čl. 148 of the criminal code.
