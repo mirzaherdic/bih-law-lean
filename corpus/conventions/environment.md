@@ -76,6 +76,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `share_percent_min_exclusive`, `share_min_exclusive` (a fraction as a string, "1/3"), `rounds_max` (of a weapon), `distance_m` and its forms, `percent_user`,
   `percent_canton`, `percent_federation`, `percent_municipality` (shares of a cost, a fee or damages), `times_per_year_min`, `period_from` / `period_to`
   (days of a year in words), `education_degree_min` (a string), `rank_min`.
+- RS hunting law (MH-2903, `rs/zakon-o-lovstvu`): the addressees and value keys of MH-1633, with these differences. The items are `tač.`. `Minister` and `Ministry of Agriculture, Forestry and Water Management` decide what the
+  cantonal or federal bodies decide in the FBiH law; new are `hunting association (lovačko udruženje)`, `hunter (lovac)`, `home hunter (matični lovac)`, `legal person or hunting ground user (pravno lice, odnosno korisnik lovišta)` (čl. 83
+  and 84), `manager of public roads (upravljač javnih puteva)`. A bylaw or ruling the Minister issues is a `competence`; the bylaws with a time limit (čl. 87) are an `obligation` too. A penal item that only cites articles has one norm, the subject of
+  the articles in brackets; the responsible person (st. 2) has one norm for all items. Shares of damages: `percent_republic`, `percent_municipality`, `percent_user`, `percent_road_manager`. Other new keys: `members_min`, `wire_rows_min`,
+  `distance_m_max`, `distance_m_min_exclusive`. `rounds_max` 5 is the magazine still allowed (čl. 17 st. 1 tač. 6 bans more than five).
 - Nature protection laws (MH-1652, the FBiH Zakon o zaštiti prirode 66/13) use these addressees besides the ministries and the Federal Minister: `Federal Institute for Nature
   Protection (Federalni zavod za zaštitu prirode)`, `owner or user of rights (vlasnik ili korisnik prava)`, `developer or user of natural goods (nosilac zahvata, korisnik
   prirodnih dobara)`, `management body of the protected natural value (organ upravljanja; …)`, `manager of the protected area (upravitelj zaštićenog područja)`, `owner of real

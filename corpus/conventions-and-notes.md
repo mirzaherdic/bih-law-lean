@@ -105,6 +105,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Cultural goods (MH-2901, the RS Zakon o kulturnim dobrima 38/22) | `conventions/environment.md` |
 | Hunting and freshwater fishing laws (MH-1633, the FBiH Zakon o lovstvu and Zakon o slatkovodnom ribarstvu) | `conventions/environment.md` |
 | Value keys of these laws (MH-1633) | `conventions/environment.md` |
+| RS hunting law (MH-2903, rs/zakon-o-lovstvu) | `conventions/environment.md` |
 | Nature protection laws (MH-1652, the FBiH Zakon o zaštiti prirode 66/13) | `conventions/environment.md` |
 | A lead-in that fines a natural and a legal person with different amounts (MH-1652) | `conventions/environment.md` |
 | Value keys of nature protection laws (MH-1652) | `conventions/environment.md` |

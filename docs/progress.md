@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2903 · Norms of the RS law on hunting (63/24): 504 norms, every paragraph and list item of the 90 articles; leads for MH-2904 in corpus/notes/rs--criminal-law.md
 - 2026-12-29 · MH-2889 · Laws on free legal aid of Županija Posavska (6/20) and Kanton 10 (9/16) ingested with their rulebooks on records (1/22, 4/17): 183 articles, 9 forms, no lint entry; MH-2950 (norms) and MH-2951 (search) filed
 - 2026-12-29 · MH-2900 · Norms of the RS laws on protection from domestic violence (220) and on weapons and ammunition (560), every paragraph and list item linked; leads for MH-2904 in corpus/notes/rs--criminal-law.md
 - 2026-12-29 · MH-2898 · Extracted 656 norms of seven FBiH acts on confiscation of proceeds of crime, corruption and organised crime (laws 71/14 and 59/14, rulebook 5/16, decrees 49/22 and 95/24, instruction 57/16, decision 60/16); every paragraph and list item linked. Search: MH-2899.

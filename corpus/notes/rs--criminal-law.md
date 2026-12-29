@@ -190,6 +190,34 @@ Acts: `rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-dje
   - S čl. 25 st. 2 begins the appointments on the day of publication, before the law is in force (1 July 2016); S čl. 25 gives duties to the High Judicial and Prosecutorial Council, a state body.
   - S čl. 27 st. 1 leaves confirmed cases to the earlier courts, st. 2 gives those of the earlier special department to the new one.
 
+## Zakon o lovstvu (MH-2903)
+
+Acts: `rs/zakon-o-lovstvu`
+
+- **Norms**: 504, every paragraph and list item of the 90 articles. Written by hand in `scripts/corpus/rs_hunting_norms.txt`; change them there and run `rs_hunting_norms.py`. Conventions: `corpus/conventions/environment.md`, "RS hunting law (MH-2903)".
+- **Reading**: 'ministar' and 'Ministarstvo' are those of agriculture, forestry and water management (čl. 3 st. 2), 'Inspektorat' the Republic Administration for Inspection Affairs (čl. 36 st. 2). 'Divljač visokog lova' (čl. 4 tač. 1) and 'visoka divljač' (čl. 17, 27; čl. 392 of the
+  Criminal Code) are both given as big game; the law does not define the second.
+- **References that seem wrong, as printed** (the norm's `action` or `conditions` says so): čl. 87 st. 1 tač. 7 cites čl. 50 st. 7 for the rulebook of st. 8; čl. 84 st. 1 tač. 13 cites čl. 76 st. 7 for the duty to issue the gamekeeper's equipment, which is in st. 8;
+  čl. 66 st. 4 and 7 have the road manager act 'u skladu sa st. 1. i 3', but st. 1 binds the hunting ground user.
+- **Leads for the candidate search (MH-2904), read but not searched or decided**:
+  - čl. 66 st. 6 and 7: damage in traffic as a consequence of hunting is the user's alone, 'u kom slučaju nema odgovornosti' of the road manager (st. 6), or is shared 50/50 when the road manager did not mark the road (st. 7);
+  - čl. 66 st. 4 and 8: with no hunt and a careful driver, the road manager who did not mark the road answers (st. 4), or RS and the user pay half each (st. 8, which has no exception); st. 10 makes the motorway manager answer in the case of st. 8;
+  - čl. 82 with čl. 7 st. 7 to 9 (a criminal offence, čl. 392 of the Criminal Code) and čl. 83 st. 1 tač. 4 and 5 and čl. 85 tač. 4, 5 and 11 (a misdemeanour for hunting in the close season, čl. 17 st. 1 tač. 9; with means of mass destruction, tač. 2; on non-hunting areas, čl. 19 st. 2;
+    without a hunting permit, čl. 50 st. 4): the same conduct punished twice;
+  - čl. 46 st. 2 and 3: the plan runs from 1 April but is submitted by 30 April; čl. 83 st. 1 tač. 10 fines the use of the ground without consent to it;
+  - čl. 17 st. 4 (no hunting or disturbing game with dogs outside the training ground, 1 March to 31 July) and čl. 19 st. 3 (no training on the training ground in March, April and May);
+  - čl. 57 st. 2 makes the top trophy the hunter's property, čl. 52 st. 1 gives caught game and its parts to the user, čl. 3 st. 2 makes game the property of RS;
+  - čl. 26 st. 2 to 4: a ground without 70% of its area in one altitude band is of no type, so čl. 27 st. 2 gives it no minimum area; st. 4 says '70%', st. 2 and 3 'najmanje 70%';
+  - čl. 63: only damage by protected game is compensated; for unprotected game (wolf, wild boar) and temporarily protected game no payer is named. st. 3 makes 'subjekat koji je propisao zabranu' pay, though the permanent ban stands in the law itself (čl. 8);
+  - čl. 65 st. 3 and 4: the right to compensation is lost after 60 days: compare the limitation periods of the law on obligations;
+  - čl. 84 st. 1 tač. 12 is worded for a legal person or hunting ground user, while the duty to mark the road is the road manager's (čl. 66 st. 3);
+  - čl. 45 st. 1 and 2 (consent of the Ministry) beside čl. 44 st. 2 and 6 (the Minister consents; the Ministry issues the ruling);
+  - čl. 21 st. 3 (shooting stray dogs and cats): compare the law on the protection and welfare of animals; čl. 20 st. 1 (no movement outside public roads without the user's approval): compare the law on forests;
+    čl. 6 and 9 (hunting of bear, wolf, wild cat, beaver): compare the nature protection law and its lists of strictly protected species; čl. 20 st. 2 (carrying weapons): compare the law on weapons and ammunition;
+    čl. 38 st. 3 (concession up to 20 years): compare the law on concessions; čl. 59 st. 2 tač. 15 (consent to the statute of an association): compare the law on associations and foundations;
+  - with the FBiH law: the definitions of big game, the minimum areas, the compensation shares for damage by bear, and the ranges of fines.
+- **As printed**: čl. 71 st. 4 'iza stava 1.' (for 'iz'), čl. 23 st. 5 'sa sa propisima', čl. 3 st. 1 'Program razvoj lovstva'.
+
 ## Zakon o kulturnim dobrima: norms (MH-2901)
 
 Acts: `rs/zakon-o-kulturnim-dobrima`
