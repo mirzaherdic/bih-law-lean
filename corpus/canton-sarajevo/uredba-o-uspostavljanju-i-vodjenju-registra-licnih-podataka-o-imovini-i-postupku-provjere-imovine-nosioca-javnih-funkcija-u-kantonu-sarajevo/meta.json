@@ -1,0 +1,30 @@
+{
+  "title": "Uredba o uspostavljanju i vođenju Registra ličnih podataka o imovini i postupku provjere imovine nosioca javnih funkcija u Kantonu Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 25/19, 19/22",
+  "source_urls": [
+    "https://web.archive.org/web/20241110085920id_/https://propisi.ks.gov.ba/sites/propisi.ks.gov.ba/files/25-19.pdf",
+    "https://web.archive.org/web/20241110090057id_/https://propisi.ks.gov.ba/sites/propisi.ks.gov.ba/files/19-22_1.pdf"
+  ],
+  "fetched_at": "2026-12-29T13:35:20Z",
+  "consolidated": false,
+  "articles": 34,
+  "published": {
+    "issue": "25/19",
+    "date": "2019-06-20",
+    "source": "the issue's masthead ('Godina XXIV – Broj 25', 'Četvrtak, 20. juna 2019. godine')"
+  },
+  "source_files": {
+    "25-19.pdf": "6e33bf1748af46304fa432ea93c4f724cf83c6784065bcb20fab24e6f4da9109",
+    "19-22.pdf": "0d709ce025a1db5a03e3e76c4054e53b9c36ebea9afb016a319bc086fa375701"
+  },
+  "notes": [
+    "No consolidated text: the decree as published in 25/19 of 20. 6. 2019 (Broj 02-05-23496-3/19; in force from 28. 6. 2019) with the Uredba o izmjenama 19/22 of 12. 5. 2022 (Broj 02-04-18014-9/22, adopted 28. 4. 2022; in force from 20. 5. 2022, the eighth day after publication) applied. The wording before 20. 5. 2022 is the folder with '-25-19'.",
+    "19/22 is a scan of pp. 14 and 15 without a text layer, transcribed by hand from renderings (scripts/corpus/transcribed/) with no second text to compare. Closing quotation marks are missing in its čl. 4 and 5; '(daljem tekstu: Zakon)' in the new čl. 1 lacks 'u', as printed; 'ime iprezime' (čl. 4 st. (4)) is read as 'ime i prezime', a narrow word gap.",
+    "Source: the gazette pages once on propisi.ks.gov.ba, read in the Internet Archive's copy of 10. 11. 2024. 25/19: Latin YU font, decoded; word gaps from 0.08 em. The gazette prints the title 'O USPOSTAVLJANU I VOĐENJU'; 'uspostavljanju' is the word of 19/22 and of the law 12/22.",
+    "Kept as printed in 25/19: two chapters numbered III; 'upostavlja' (čl. 6), 'navednih' (čl. 7), 'nabavnu vrijednosti' (čl. 10 before 19/22), 'Šef Ured može' (čl. 12), 'javne funkcija' (čl. 11), 'javnih funkcije' (čl. 16), 'se izdaje se', 'sadržavat' and the last point of čl. 29 st. (1) labelled '1)' for 'l)', 'Državnu agencije' (čl. 33).",
+    "Amendment check (2026-12-29, MH-2921): the act lists of Službene novine Kantona Sarajevo 2019 to 2026 (scripts/corpus/gazette_toc.py --gazette ks, titles with 'IMOVIN' and 'JAVNIH FUNKCIJ'; what could not be read is in corpus/sources/canton-sarajevo--constitution-and-government.md, MH-2921) name 25/19 and 19/22 and no other amendment, correction or repeal.",
+    "Edits applied: 19/22 čl. 1: replace_article čl. 1; 19/22 čl. 2: replace_article čl. 4; 19/22 čl. 3: replace čl. 8; 19/22 čl. 4: replace_article čl. 10; 19/22 čl. 5: replace_paragraph čl. 12; 19/22 čl. 6: replace čl. 15; 19/22 čl. 7: replace_paragraph čl. 19."
+  ]
+}

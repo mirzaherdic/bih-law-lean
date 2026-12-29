@@ -1,0 +1,36 @@
+{
+  "title": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Kantonu Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 18/19, 12/22",
+  "source_urls": [
+    "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakona_o_prijavljivanju_i_postupku_provjere_podataka_o_imovini_nosioca_javnih_funkcija_u_kantonu_sarajevo.pdf"
+  ],
+  "fetched_at": "2026-12-29T13:35:19Z",
+  "consolidated": false,
+  "articles": 32,
+  "published": {
+    "issue": "18/19",
+    "date": "2019-05-03",
+    "source": "the issue's masthead ('Godina XXIV – Broj 18', 'Petak, 3. maja 2019. godine')"
+  },
+  "source_files": {
+    "18-19-i-12-22.pdf": "75115004a06798a4be5d79a49366e0fe1403267fa1563fae55cb641719789640"
+  },
+  "repealed": {
+    "čl. 26": {
+      "by": "12/22 čl. 13",
+      "footnote": "Član 26. se briše."
+    }
+  },
+  "notes": [
+    "No consolidated text: the law as published in 18/19 of 3. 5. 2019 (Broj 01-02-17658/19; in force from 11. 5. 2019) with the Zakon o izmjenama i dopunama 12/22 of 24. 3. 2022 (Broj 01-02-10754/22, adopted 15. 3. 2022; in force from 1. 4. 2022, the eighth day after publication) applied. The wording before 1. 4. 2022 is the folder with '-18-19'.",
+    "How the amendment was read: 12/22 čl. 5 adds ', odnosno nazivi institucija' after 'lica' in čl. 16 st. (1): 'imena lica, odnosno nazivi institucija koja su dala …'. čl. 17, 19 and 22 lose their last paragraphs and keep '(1)' and so on as printed. čl. 20a goes into Poglavlje VI, as 12/22 čl. 9 says, although it follows čl. 20 of Poglavlje V. čl. 26 is deleted and kept empty ('repealed').",
+    "The form is the entry 'Prilog' in the version printed after 12/22 (čl. 18a), transcribed from the three images of pp. 3 to 5: one paragraph per title or row, cells joined by ' | ', '___' for a cell to fill in. No title is printed above it; 'OBRAZAC PRIJAVE IMOVINE' is its name in čl. 18a. 12/22 does not say in words that it replaces the form of 18/19; čl. 17 st. (2), which annexed that form, is deleted.",
+    "Not written into the text, 12/22 čl. 14: 'U roku od 30 dana od dana stupanja na snagu ovog zakona, Vlada je dužna, na prijedlog Ureda, uskladiti Uredbu o uspostavljanju i vođenju registra ličnih podataka o imovini i postupku provjere imovine nosioca javnih funkcija u Kantonu Sarajevo (\"Službene novine Kantona Sarajevo\" broj 25/19) sa odredbama ovog zakona.' The decree was amended by 19/22.",
+    "Source: one PDF of the cantonal Ministry of Justice and Administration (mpu.ks.gov.ba) with the gazette pages of 18/19 (pp. 1 to 6, Latin YU font, decoded; word gaps from 0.08 em) and 12/22 (pp. 1 to 5; its fonts' ĉ, Ĉ, ţ, Ţ, Ċ read as č, Č, ž, Ž, đ).",
+    "Kept as printed in 18/19: čl. 7 has no paragraph (7), and its st. (5) b) cites 'tačke a) stava (6) ovog člana' where the value of the property found is in st. (5) a); 'opšinskim', 'opšina' beside 'općina' (čl. 4 before 12/22); 'posebene' (čl. 5), 'podake' (čl. 17), 'zasposlenika', 'podliježe' (čl. 23), 'infomacije' (čl. 25 before 12/22). čl. 4 speaks of its own 'stav (1)' and has no numbered paragraph; its point on the business share cites 'tačke f)', which in 18/19 is the institution and not the property.",
+    "Amendment check (2026-12-29, MH-2921): the act lists of Službene novine Kantona Sarajevo 2019 to 2026 (scripts/corpus/gazette_toc.py --gazette ks, titles with 'IMOVIN' and 'JAVNIH FUNKCIJ'; what could not be read is in corpus/sources/canton-sarajevo--constitution-and-government.md, MH-2921) name 18/19 and 12/22 and no other amendment, correction or repeal.",
+    "Edits applied: 12/22 čl. 1: replace_paragraph čl. 1; 12/22 čl. 2: replace_article čl. 4; 12/22 čl. 3: replace čl. 8; 12/22 čl. 4: replace čl. 10; 12/22 čl. 5: replace čl. 16; 12/22 čl. 6: delete_paragraph čl. 17; 12/22 čl. 6: delete_paragraph čl. 17; 12/22 čl. 7: insert_article čl. 18a; 12/22 čl. 7: insert_article čl. 18b; 12/22 čl. 8: delete_paragraph čl. 19; 12/22 čl. 9: insert_article čl. 20a; 12/22 čl. 10: replace_article čl. 21; 12/22 čl. 10: set_title čl. 21; 12/22 čl. 11: delete_paragraph čl. 22; 12/22 čl. 12: replace_article čl. 25; 12/22 čl. 13: repeal čl. 26."
+  ]
+}

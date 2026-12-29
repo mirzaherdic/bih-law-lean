@@ -186,3 +186,17 @@ Act: `canton-sarajevo/zakon-o-radu-u-kantonu-sarajevo` (38 norms)
 - Čl. 10 and 11 (conciliation council): the FBiH law 49/21 čl. 10 leaves the council of a canton to a cantonal regulation, and čl. 33 applies the federal rules until one is adopted.
 - Leads, not findings: čl. 6 gives 30 to 45 working days of leave; the federal čl. 47 has at most 30, longer only by a collective agreement. Čl. 15 fines only the employer that is a legal person, and no breach of čl. 3, 5 or 9.
 - Dash lists: one norm per case of čl. 7, one norm with a review record for čl. 1 and čl. 6 st. 2.
+
+## Register of officials' property (MH-2921)
+
+Acts: `canton-sarajevo/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-kantonu-sarajevo`, `canton-sarajevo/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-kantonu-sarajevo-18-19`, `canton-sarajevo/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-i-postupku-provjere-imovine-nosioca-javnih-funkcija-u-kantonu-sarajevo`, `canton-sarajevo/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-i-postupku-provjere-imovine-nosioca-javnih-funkcija-u-kantonu-sarajevo-25-19`. Leads for the extraction and the search, not findings:
+
+- Two versions of each. Until 31. 3. 2022 the law fined 10.000 to 20.000 KM for failing to declare (čl. 21 st. (1) b) to d)) and 1.000 to 2.500 KM for a late yearly declaration;
+  since then 1.000 to 3.000 KM for all four. Compare each with the FBiH Zakon o prekršajima 63/14 on its own dates.
+- čl. 20a (since 12/22) makes a false declaration a criminal offence, with prison of six months to three years, in a cantonal law: check who may create criminal offences.
+- čl. 22 st. (1) orders proceedings within 30 days of knowledge and five years of the breach: compare with the limitation periods of the Zakon o prekršajima.
+- Law čl. 18b st. (1): the electronic form 'mogu podnositi', besides the paper one; decree čl. 10 st. (1) since 19/22: 'na Obrascu prijave imovine i elektronskom obrascu', both.
+- Law čl. 20 st. (3) and (4) publish data on the whole property (čl. 8 and 17), with only the identity number held back (čl. 17 st. (1) c)); decree čl. 10 st. (6) publishes the electronic
+  form's data at once, before any check. Compare with the state data protection law of 2025; the decree (čl. 15 st. (3)) still cites the law 49/06, 76/11, 89/11.
+- Law čl. 1 st. (2) covers members of the household since 12/22; čl. 8 st. (2), 17 st. (1) b) and 18b st. (2) still name only close relatives. The form of 12/22 has a part on the household.
+- Decree čl. 8 st. (2), not changed by 19/22, still asks for 'imena lica' that gave a gift; the law since 12/22 (čl. 16 st. (1)) also for the names of institutions.

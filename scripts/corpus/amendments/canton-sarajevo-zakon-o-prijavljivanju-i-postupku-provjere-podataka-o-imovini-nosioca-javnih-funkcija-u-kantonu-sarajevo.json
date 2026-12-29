@@ -1,0 +1,146 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "12/22 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 2,
+  "expect": "(2) Obaveza",
+  "text": "(2) Obaveza iz stava (1) ovog člana odnosi se i na dostavljanje podataka o imovini bliskih srodnika nosioca javnih funkcija i lica koja žive u zajedničkom domaćinstvu sa nosiocima javnih funkcija."
+ },
+ {
+  "op": "replace_article",
+  "by": "12/22 čl. 2",
+  "article": "čl. 4",
+  "expect": "Izrazi",
+  "paragraphs": [
+   "Izrazi korišteni u ovom zakonu imaju sljedeće značenje:\na) \"izabranim dužnosnicima\" smatraju se zastupnici u Skupštini Kantona Sarajevo (u daljem tekstu: Skupština), vijećnici u Gradskom vijeću Grada Sarajevo i općinskim vijećima općina na teritoriji Kantona Sarajevo;\nb) \"nosiocima izvršnih funkcija\" smatraju se premijer Kantona Sarajevo i članovi Vlade Kantona Sarajevo (u daljem tekstu: Vlada), gradonačelnik Grada Sarajevo i općinski načelnici općina na teritoriji Kantona Sarajevo, rektor Univerziteta u Sarajevu, direktori, izvršni direktori, pomoćnici direktora agencija, fondova, javnih preduzeća, javnih ustanova i institucija koji se imenuju ili postavljaju na mandatni period, zamjenici direktora agencija, fondova, javnih preduzeća, javnih ustanova i institucija, predsjednici i članovi skupština javnih preduzeća, punomoćnici Vlade za vršenje ovlaštenja skupštine u javnim preduzećima, predsjednici i članovi nadzornih odbora javnih preduzeća, predsjednici i članovi upravnih i nadzornih odbora agencija, fondova, javnih ustanova i drugih institucija čiji je osnivač Kanton Sarajevo, Grad Sarajevo ili općina na teritoriji Kantona Sarajevo ili u kojima Kanton Sarajevo, Grad Sarajevo ili općina na teritoriji Kantona Sarajevo učestvuje sa više od 50% ukupnog kapitala, kao i druga lica, koja su izabrana i imenovana, ili je za njihov izbor ili imenovanje data saglasnost od strane Skupštine, Gradskog vijeća, općinskog vijeća, Vlade, Gradonačelnika ili načelnika. Nosiocima izvršnih funkcija smatraju se i vršioci dužnosti prethodno pobrojanih izvršnih funkcija;\nc) \"savjetnicima\" se smatraju savjetnici izabranih dužnosnika i nosioca izvršnih funkcija koji se imenuju po lex specialis propisima;\nd) \"bliskim srodnikom\" se smatraju bračni i vanbračni drug, dijete, majka, otac, usvojilac i usvojenik nosioca javne funkcije;\ne) \"institucija\" u smislu stava (1) tačke b) ovog člana je svaki subjekt kojeg je osnovao Kanton Sarajevo, Grad Sarajevo ili općina na teritoriji Kantona Sarajevo ili u kojima Kanton Sarajevo, Grad Sarajevo ili općina na teritoriji Kantona Sarajevo učestvuje sa više od 50% ukupnog kapitala, koji vrši javna ovlaštenja i koji ima svojstvo pravnog lica;\nf) \"imovinu\" predstavljaju stvari i prava koja je stekao nosilac javne funkcije, a obuhvata sve stvari i prava, a posebno nekretnine i pokretnine, potraživanja, poslovne udjele, vrijednosne papire, novac, umjetnine, plemenite metale i drago kamenje u njegovom vlasništvu ili vlasništvu njegovog bliskog srodnika;\ng) \"poslovni udjel\" u smislu stava (1) tačke f) ovog člana je ulaganje novca, stvari i prava u vlasničku strukturu preduzeća;\nh) \"poklon\" predstavlja svaku isplatu, djelovanje, uslugu ili predmet od vrijednosti učinjene izravno primatelju, bez naknade ili očekivanja naknade. Pokloni primljeni od bliskog srodnika, kao i pokloni čija vrijednost ne prelazi 200,00 KM nisu obuhvaćeni ovim zakonom;\ni) \"protokolarnim poklonom\" smatra se poklon koji nosilac javne funkcije primi od predstavnika druge države, domaće ili međunarodne vladine ili nevladine organizacije, institucije ili privrednog društva koji se daje prilikom službenih posjeta;\nj) \"obavljanjem javne funkcije\" smatraju se poslovi koje obavljaju lica iz tač. a) do c) ovog člana;\nk) \"nosiocima javnih funkcija\" u smislu ovog zakona smatraju se lica iz tač. a) do c) ovog člana;\nl) \"zajedničko domaćinstvo\" je ekonomska zajednica jedne ili više porodica u kojoj se zajednički stiču i troše novčana i druga materijalna sredstva, stečena radom i korištenjem zajedničkih materijalnih dobara (zemljište, zgrade i drugo), a koje su prijavljene na istoj adresi prebivališta."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "12/22 čl. 3",
+  "article": "čl. 8",
+  "paragraph": 1,
+  "old": "kamate",
+  "new": "štednja"
+ },
+ {
+  "op": "replace",
+  "by": "12/22 čl. 4",
+  "article": "čl. 10",
+  "old": "31. januara",
+  "new": "28. februara"
+ },
+ {
+  "op": "replace",
+  "by": "12/22 čl. 5",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "old": " koja su dala",
+  "new": ", odnosno nazivi institucija koja su dala"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "12/22 čl. 6",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "expect": "(3) Svaka"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "12/22 čl. 6",
+  "article": "čl. 17",
+  "paragraph": 2,
+  "expect": "(2) Obrazac"
+ },
+ {
+  "op": "insert_article",
+  "by": "12/22 čl. 7",
+  "after": "čl. 18",
+  "article": {
+   "article": "čl. 18a",
+   "heading": "(Obrazac prijave imovine)",
+   "paragraphs": [
+    "Obrazac prijave imovine iz čl. 8. i 17. stav (1) ovog zakona, sastavni je dio i prilog ovog zakona."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "12/22 čl. 7",
+  "after": "čl. 18a",
+  "article": {
+   "article": "čl. 18b",
+   "heading": "(Elektronski obrazac)",
+   "paragraphs": [
+    "(1) Nosioci javne funkcije, osim na Obrascu prijave imovine iz člana 18a. ovog zakona, prijavu podataka o imovini mogu podnositi i na elektronskom obrascu koji je dostupan na internetskoj stranici Ureda (www.anticorrupiks.com).",
+    "(2) Nosilac javne funkcije koji prijavljuje imovinu na elektronskom obrascu, na svoj e-mail dobija pristupnu šifru za pristup elektronskom obrascu, za unos podataka sa obaveznim rubrikama, u koji unosi potrebne podatke o svojoj imovini i imovini bliskih srodnika.",
+    "(3) Nakon unosa podataka u elektronski obrazac i njihovog spremanja, nosilac javne funkcije štampa, potpisuje i dostavlja obrazac Uredu.",
+    "(4) Svaki elektronski obrazac sadrži jedinstveni bar-kod.",
+    "(5) Ured će u roku od 15 dana od dana stupanja na snagu ovog zakona izraditi posebno uputstvo kojim će se detaljno propisati način popunjavanja obrasca prijave imovine iz člana 18a. ovog zakona i elektronskog obrasca iz stava (1) ovog člana. Uputstvo će se objaviti na internetskoj stranici Ureda i u \"Službenim novinama Kantona Sarajevo\"."
+   ]
+  }
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "12/22 čl. 8",
+  "article": "čl. 19",
+  "paragraph": 4,
+  "expect": "(4) Smatra se"
+ },
+ {
+  "op": "insert_article",
+  "by": "12/22 čl. 9",
+  "after": "čl. 20",
+  "article": {
+   "article": "čl. 20a",
+   "part": "POGLAVLJE VI - KAZNENE ODREDBE",
+   "heading": "(Davanje lažnih podataka o imovini i prihodima)",
+   "paragraphs": [
+    "Nosilac javne funkcije koji suprotno odredbama ovog zakona navede lažne podatke o imovini i prihodima, u namjeri da prikrije podatke o imovini i prihodima, kaznit će se zatvorom od šest mjeseci do tri godine."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "12/22 čl. 10",
+  "article": "čl. 21",
+  "expect": "(1) Nosilac",
+  "paragraphs": [
+   "(1) Novčanom kaznom u iznosu od 1.000,00 KM do 3.000,00 KM kaznit će se za prekršaj nosilac javne funkcije koji:\na) ne izvrši prijavljivanje imovine prilikom preuzimanja dužnosti (član 9. ovog zakona);\nb) ne izvrši godišnje prijavljivanje imovine (član 10. ovog zakona);\nc) ne izvrši prijavljivanje imovine poslije završetka dužnosti ili razrješenja (član 11. ovog zakona);\nd) ne izvrši prijavljivanje imovine na zahtjev Ureda (član 12. ovog zakona).",
+   "(2) Za ponovljeni prekršaj iz stava (1) tačka b) ovog člana, nosilac javne funkcije kaznit će se novčanom kaznom od 3.000,00 do 6.000,00 KM.",
+   "(3) Ured pokreće prekršajni postupak za prekršaje iz ovog člana, u skladu sa Zakonom o prekršajima (\"Službene novine Federacije BiH\", broj 63/14)."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "12/22 čl. 10",
+  "article": "čl. 21",
+  "field": "heading",
+  "text": "(Prekršaji i prekršajne kazne)"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "12/22 čl. 11",
+  "article": "čl. 22",
+  "paragraph": 2,
+  "expect": "(2) Djela"
+ },
+ {
+  "op": "replace_article",
+  "by": "12/22 čl. 12",
+  "article": "čl. 25",
+  "expect": "Ured će",
+  "paragraphs": [
+   "Ured će ostvariti saradnju sa Agencijom za prevenciju korupcije i koordinaciju borbe protiv korupcije, tužilaštvima, policijskim agencijama i poreznim upravama, dostavljajući sve potrebne podatke i informacije po zahtjevu ovih organa, a u cilju sprječavanja korupcije, izrade i provođenja strategije za borbu protiv korupcije i akcionim planovima."
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "12/22 čl. 13",
+  "article": "čl. 26",
+  "expect": [
+   "U slučaju da se drugi"
+  ]
+ }
+]

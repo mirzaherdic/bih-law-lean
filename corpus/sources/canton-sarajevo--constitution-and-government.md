@@ -30,3 +30,24 @@ Files used (three lists: `https://skupstina.ks.gov.ba/node/1083565`, `https://mu
 - **Not seen**: the gazette pages of 1/96, 14/00, 4/01 and 28/04.
 - **Amendment check**: act lists 1996 to 2026 (`gazette_toc.py --gazette ks`; USTAV, AMANDMAN, O VLADI KANTONA, ISPRAVK); the issues that could not be checked are named in each `meta.json`.
 - **Norms**: none yet; what a reader has to know is in `corpus/notes/canton-sarajevo.md`.
+
+## Kanton Sarajevo: law and decree on the register of officials' property (MH-2921)
+
+Found in MH-2856 (`several--personal-data.md`). Recipe: `scripts/corpus/ks_officials_property.py` (notes: `ks_officials_property_notes.py`), edit lists
+`scripts/corpus/amendments/canton-sarajevo-<slug>.json`. Read on 2026-12-29; the files are those of MH-2856 (same SHA-256).
+
+| Act | Gazette (Službene novine KS) | In force | Folder |
+|---|---|---|---|
+| Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Kantonu Sarajevo | 18/19 (3. 5. 2019) | 11. 5. 2019 to 31. 3. 2022 | `zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-kantonu-sarajevo-18-19` |
+| The same as amended | 12/22 (24. 3. 2022) | from 1. 4. 2022 | `zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-kantonu-sarajevo` |
+| Uredba o uspostavljanju i vođenju Registra ličnih podataka o imovini i postupku provjere imovine nosioca javnih funkcija u Kantonu Sarajevo | 25/19 (20. 6. 2019) | 28. 6. 2019 to 19. 5. 2022 | `uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-i-postupku-provjere-imovine-nosioca-javnih-funkcija-u-kantonu-sarajevo-25-19` |
+| The same as amended | 19/22 (12. 5. 2022) | from 20. 5. 2022 | `uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-i-postupku-provjere-imovine-nosioca-javnih-funkcija-u-kantonu-sarajevo` |
+
+- **Law**: one PDF of the Ministry of Justice (`mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakona_o_prijavljivanju_i_postupku_provjere_podataka_o_imovini_nosioca_javnih_funkcija_u_kantonu_sarajevo.pdf`), pages 1–6 = 18/19, 7–11 = 12/22.
+  18/19 is in the Latin YU font: `ks_internal_affairs.YU`, not `yu_font.decode`, which turns 'web' and 'lex' into 'njeb' and 'ledž'. The forms are images
+  (two in 18/19, stored upside down; three in 12/22), transcribed in `scripts/corpus/transcribed/`.
+- **Decree**: propisi.ks.gov.ba, Internet Archive copies of 10. 11. 2024 (`25-19.pdf`, `19-22_1.pdf`). 19/22 has no text layer: rendered with `g4.py --place` and transcribed.
+- **Not found**: the Office's instruction on filling in the forms (law čl. 18b st. (5), to be published in the gazette) and the declaration of čl. 11 st. (2)
+  (decree čl. 10); neither was searched beyond the act lists below.
+- **Amendment check** (2026-12-29): the act lists of 2019 to 2026 (`gazette_toc.py --gazette ks`, 'IMOVIN' and 'JAVNIH FUNKCIJ'; 2026 to no. 51): only the four acts above. No list for 8/19 (before the law) and 3/21.
+- **Linter**: no entry. **Norms**: none yet (MH-2974).

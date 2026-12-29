@@ -420,3 +420,4 @@ Every section of the source records in this directory and the files that hold it
 | House rules of the prisons in Sarajevo and Zenica (MH-2909) | `fbih--prisons` |
 | House rules for prison sentences and for the correctional home for juveniles (MH-2910) | `rs--criminal-law` |
 | Central database and official records on foreigners (MH-2917) | `state--registers-and-travel` |
+| Kanton Sarajevo: law and decree on the register of officials' property (MH-2921) | `canton-sarajevo--constitution-and-government` |
