@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2856 · Sources: official texts found for FBiH 72/15 (and its law 78/08, 67/13) and Kanton Sarajevo 25/19, 19/22 (and its law 18/19, 12/22); FBiH 3/14 unavailable. Gazettes of eight cantons searched by text, those of Brčko and Herzegovina-Neretva not open; laws on officials' property registers found in Una-Sana, Tuzla, Zenica-Doboj and Posavina. Five ingest issues filed (MH-2920 to MH-2924)
 - 2026-12-29 · MH-2855 · Ingested three state bylaws on personal data: biometric data for identity cards (102/12, 96/14), data exchange between IDDEEA and the authorities (8/13), records of the Court Police (63/11, 85/12); all in force by the act lists 2001–2026; lint clean; extraction filed as MH-2916
 - 2026-12-29 · MH-2841 · Sources: the implementing acts of the RS misdemeanour law (21/19, 32/17, 2/15, 72/14) and of the Brčko one have no readable official text (ministries, gazettes, judicial portal, Internet Archive searched); nothing ingested, the branch ends. Found the gazette page of RS 90/23: it agrees with the law's text in the corpus.
 - 2026-12-29 · MH-2840 · Misdemeanour bylaws ingested: state 43/18 (record, with 8 forms), 5/10 (request form), 66/21 (ne bis in idem), FBiH 105/14; FBiH 44/08 and 80/07 unavailable, 50/07 rests on the ended law 31/06
