@@ -1,0 +1,148 @@
+{
+  "act_dir": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+  "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+  "version": "20/24 as published (no amending act found, BIH-0270)",
+  "id": "usk-pson-20",
+  "module": "UskPson20",
+  "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 20 st. 4: the share of a teaching aids operator's post recognised to a primary school, by the number of pupils",
+  "situation": {
+    "name": "School",
+    "doc": "A primary school, by its number of pupils."
+  },
+  "measures": [
+    {
+      "field": "pupils",
+      "name": "broj učenika",
+      "unit": "učenik",
+      "evidence": {
+        "article": "čl. 20 st. 4",
+        "quote": "Škola koja ima do 250 učenika"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Share",
+    "doc": "the share of a teaching aids operator's post recognised to the school",
+    "values": [
+      {
+        "ctor": "r25",
+        "label": "0,25 izvršioca"
+      },
+      {
+        "ctor": "r50",
+        "label": "0,50 izvršioca"
+      },
+      {
+        "ctor": "r75",
+        "label": "0,75 izvršioca"
+      },
+      {
+        "ctor": "r100",
+        "label": "1 izvršioc"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every primary school: st. 4 sorts schools from 'do 250' to 'preko 750' pupils",
+    "evidence": {
+      "article": "čl. 20 st. 4",
+      "quote": "Škola koja ima do 250 učenika, priznaje joj se 0,25 izvršioca"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 20 st. 4 row 1",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje#cl-20-4",
+      "when": [
+        [
+          "le",
+          "pupils",
+          250
+        ]
+      ],
+      "out": "r25",
+      "evidence": "Škola koja ima do 250 učenika, priznaje joj se 0,25 izvršioca"
+    },
+    {
+      "cite": "čl. 20 st. 4 row 2",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje#cl-20-4.2",
+      "when": [
+        [
+          "ge",
+          "pupils",
+          251
+        ],
+        [
+          "le",
+          "pupils",
+          500
+        ]
+      ],
+      "out": "r50",
+      "evidence": "škola koja ima od 251-500 učenika, priznaje joj se 0,50 izvršioca"
+    },
+    {
+      "cite": "čl. 20 st. 4 row 3",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje#cl-20-4.3",
+      "when": [
+        [
+          "ge",
+          "pupils",
+          501
+        ],
+        [
+          "le",
+          "pupils",
+          750
+        ]
+      ],
+      "out": "r75",
+      "evidence": "škola koja ima od 501-750 učenika, priznaje joj se 0,75 izvršioca"
+    },
+    {
+      "cite": "čl. 20 st. 4 row 4",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje#cl-20-4.4",
+      "when": [
+        [
+          "gt",
+          "pupils",
+          750
+        ]
+      ],
+      "out": "r100",
+      "evidence": "škola koja ima preko 750 učenika, priznaje joj se 1 izvršioc"
+    }
+  ],
+  "readings": [
+    "Measure: the school's number of pupils, a whole number. 'do 250' includes 250, because the next clause starts at 251; both ends of 'od 251-500' and 'od 501-750' are included; 'preko 750' is above 750 (MH-3020).",
+    "The paragraph is one sentence whose four clauses each start 'škola koja ima'; they are cited as rows of the declared run."
+  ],
+  "outside": [
+    {
+      "article": "čl. 20 st. 5",
+      "quote": "Škola može zaposliti rukovaoca nastavnom tehnikom uz prethodno pribavljenu saglasnost ministra",
+      "status": "unsupported",
+      "why": "the minister's consent: no count"
+    }
+  ],
+  "variants": [],
+  "known": [],
+  "table_rows": [
+    {
+      "article": "čl. 20 st. 4",
+      "header": "(4)",
+      "rows": [
+        "Škola koja ima do 250 učenika, priznaje joj se 0,25 izvršioca,",
+        "škola koja ima od 251-500 učenika, priznaje joj se 0,50 izvršioca,",
+        "škola koja ima od 501-750 učenika, priznaje joj se 0,75 izvršioca i",
+        "škola koja ima preko 750 učenika, priznaje joj se 1 izvršioc."
+      ]
+    }
+  ]
+}

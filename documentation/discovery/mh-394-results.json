@@ -43379,6 +43379,35 @@
       "known": []
     },
     {
+      "id": "usk-pson-20",
+      "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 20 st. 4: the share of a teaching aids operator's post recognised to a primary school, by the number of pupils",
+      "module": "BihLaw.Discovery.UskPson20",
+      "rules": 4,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 20 st. 5",
+          "status": "unsupported",
+          "why": "the minister's consent: no count"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "usk-pson-40",
       "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 40 st. 5: the primary school director's pay supplement by the number of pupils",
       "module": "BihLaw.Discovery.UskPson40",
@@ -43626,6 +43655,35 @@
               ]
             }
           ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "usk-psso-15",
+      "title": "USK Pedagoški standardi i normativi za srednje obrazovanje čl. 15 st. 7: the pedagogue and psychologist posts recognised to a secondary school, by the number of pupils",
+      "module": "BihLaw.Discovery.UskPsso15",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 15 st. 7",
+          "status": "unsupported",
+          "why": "the director's budgeting duty: no count"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
           "unreachable": [],
           "collisions": []
         }

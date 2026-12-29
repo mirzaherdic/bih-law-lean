@@ -1,0 +1,114 @@
+{
+  "act_dir": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje",
+  "act": "Pedagoški standardi i normativi za srednje obrazovanje",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 2/23, 23/23, 28/24",
+  "version": "2/23 with 23/23 and 28/24 applied",
+  "id": "usk-psso-15",
+  "module": "UskPsso15",
+  "title": "USK Pedagoški standardi i normativi za srednje obrazovanje čl. 15 st. 7: the pedagogue and psychologist posts recognised to a secondary school, by the number of pupils",
+  "situation": {
+    "name": "School",
+    "doc": "A secondary school, by its number of pupils."
+  },
+  "measures": [
+    {
+      "field": "pupils",
+      "name": "broj učenika",
+      "unit": "učenik",
+      "evidence": {
+        "article": "čl. 15 st. 7 sentence 2",
+        "quote": "školi koja ima manje od 150 učenika"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Posts",
+    "doc": "the posts of the pedagogical-psychological service the paragraph recognises to the school",
+    "values": [
+      {
+        "ctor": "ped1",
+        "label": "priznaje se 1 izvršilac, pedagog ili pedagog-psiholog ili ekvivalent"
+      },
+      {
+        "ctor": "psi05",
+        "label": "priznaje se 0,5 izvršioca psihologa ili ekvivalent"
+      },
+      {
+        "ctor": "psi1",
+        "label": "priznaje se 1 izvršioc psiholog ili ekvivalent"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every secondary school: st. 7 sorts schools 'ovisno o broju učenika' from 'manje od 150' to 'preko 300'",
+    "evidence": {
+      "article": "čl. 15 st. 7 sentence 1",
+      "quote": "Ovisno o veličini škole, odnosno ovisno o broju učenika"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 15 st. 7 sentence 2",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje#cl-15-7.2",
+      "when": [
+        [
+          "lt",
+          "pupils",
+          150
+        ]
+      ],
+      "out": "ped1",
+      "evidence": "školi koja ima manje od 150 učenika, priznaje se 1 izvršilac, pedagog ili pedagog-psiholog ili ekvivalent"
+    },
+    {
+      "cite": "čl. 15 st. 7 sentence 3",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje#cl-15-7.3",
+      "when": [
+        [
+          "ge",
+          "pupils",
+          150
+        ],
+        [
+          "le",
+          "pupils",
+          300
+        ]
+      ],
+      "out": "psi05",
+      "evidence": "Školi koja ima od 150 do 300 učenika, uz 1 izvršioca pedagoga, priznaje se 0,5 izvršioca psihologa ili ekvivalent"
+    },
+    {
+      "cite": "čl. 15 st. 7 sentence 4",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje#cl-15-7.4",
+      "when": [
+        [
+          "gt",
+          "pupils",
+          300
+        ]
+      ],
+      "out": "psi1",
+      "evidence": "Školi koja ima preko 300 učenika, uz 1 izvršioca pedagoga, priznaje se 1 izvršioc psiholog ili ekvivalent"
+    }
+  ],
+  "readings": [
+    "Measure: the school's number of pupils. 'manje od 150' is below 150, 'od 150 do 300' inclusive at both ends, 'preko 300' above 300 (MH-3020).",
+    "The outcome is what the paragraph recognises to the school (one pedagogue; with one pedagogue, half or one psychologist), as in usk-pson-11."
+  ],
+  "outside": [
+    {
+      "article": "čl. 15 st. 7",
+      "quote": "Direktor ustanove je dužan blagovremeno i adekvatno planirati sredstva u budžetu ustanove",
+      "status": "unsupported",
+      "why": "the director's budgeting duty: no count"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

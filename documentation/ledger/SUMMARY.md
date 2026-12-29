@@ -12,15 +12,15 @@ Acts: 1137 (1093 with extracted norms). Techniques: 10. Pairs: 11370.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 22 | 44 | 286 | 323 | 4 | 0 | 0 | 458 | 675 |
-| finite_case | 16 | 44 | 340 | 245 | 12 | 119 | 321 | 40 | 645 |
-| threshold_grid | 30 | 44 | 355 | 255 | 45 | 173 | 219 | 16 | 684 |
-| dead_rule | 21 | 44 | 230 | 302 | 0 | 0 | 10 | 530 | 597 |
-| impossible_duty | 22 | 44 | 230 | 313 | 0 | 0 | 11 | 517 | 609 |
-| definition_defect | 20 | 0 | 276 | 95 | 0 | 0 | 117 | 629 | 391 |
-| gap | 22 | 44 | 233 | 409 | 0 | 0 | 17 | 412 | 708 |
-| temporal_scope | 23 | 44 | 228 | 466 | 3 | 0 | 34 | 339 | 761 |
-| joint_compliance | 14 | 44 | 348 | 120 | 8 | 40 | 562 | 1 | 526 |
+| semantic | 22 | 44 | 286 | 317 | 4 | 0 | 0 | 464 | 669 |
+| finite_case | 16 | 44 | 340 | 239 | 12 | 119 | 327 | 40 | 639 |
+| threshold_grid | 30 | 44 | 355 | 249 | 45 | 173 | 220 | 21 | 678 |
+| dead_rule | 21 | 44 | 230 | 296 | 0 | 0 | 10 | 536 | 591 |
+| impossible_duty | 22 | 44 | 230 | 307 | 0 | 0 | 11 | 523 | 603 |
+| definition_defect | 20 | 0 | 276 | 95 | 0 | 0 | 116 | 630 | 391 |
+| gap | 22 | 44 | 233 | 403 | 0 | 0 | 17 | 418 | 702 |
+| temporal_scope | 23 | 44 | 228 | 460 | 3 | 0 | 34 | 345 | 755 |
+| joint_compliance | 14 | 44 | 348 | 117 | 8 | 40 | 565 | 1 | 523 |
 | amendment_regression | 4 | 0 | 384 | 3 | 0 | 130 | 578 | 38 | 391 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,7 +31,7 @@ Acts: 1137 (1093 with extracted norms). Techniques: 10. Pairs: 11370.
 | banking | 0 | 0 | 37 | 128 | 0 | 5 | 25 | 25 | 165 |
 | company | 0 | 0 | 9 | 9 | 1 | 5 | 19 | 47 | 18 |
 | constitutions | 13 | 0 | 109 | 17 | 8 | 39 | 52 | 142 | 139 |
-| education | 18 | 240 | 179 | 286 | 20 | 64 | 182 | 401 | 723 |
+| education | 18 | 240 | 179 | 241 | 20 | 64 | 191 | 437 | 678 |
 | elections | 4 | 0 | 48 | 1 | 0 | 1 | 1 | 5 | 53 |
 | health | 17 | 16 | 87 | 169 | 4 | 24 | 92 | 171 | 289 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
@@ -55,7 +55,7 @@ Acts: 1137 (1093 with extracted norms). Techniques: 10. Pairs: 11370.
 | canton-sarajevo | 0 | 96 | 88 | 65 | 3 | 26 | 70 | 102 | 249 |
 | canton-srednjobosanski | 3 | 0 | 29 | 107 | 5 | 14 | 91 | 131 | 139 |
 | canton-tuzlanski | 0 | 0 | 66 | 32 | 11 | 15 | 57 | 129 | 98 |
-| canton-unsko-sanski | 0 | 0 | 77 | 161 | 3 | 14 | 60 | 55 | 238 |
+| canton-unsko-sanski | 0 | 0 | 77 | 116 | 3 | 14 | 69 | 91 | 193 |
 | canton-zapadnohercegovacki | 19 | 0 | 34 | 95 | 2 | 33 | 106 | 161 | 148 |
 | canton-zenicko-dobojski | 3 | 0 | 62 | 41 | 8 | 16 | 52 | 118 | 106 |
 | fbih | 61 | 48 | 596 | 609 | 13 | 109 | 424 | 720 | 1314 |
@@ -301,9 +301,9 @@ Acts: 1137 (1093 with extracted norms). Techniques: 10. Pairs: 11370.
 | `canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona` | searched | limited | limited | searched | searched | not_applicable | searched | not_applicable | not_applicable | pending |
 | `canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `canton-unsko-sanski/odluka-o-utvrdjivanju-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
-| `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje` | partial | partial | partial | partial | partial | not_applicable | partial | partial | partial | not_applicable |
-| `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
-| `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
+| `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje` | searched | not_applicable | searched | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje` | searched | not_applicable | searched | searched | searched | searched | searched | searched | not_applicable | unsupported |
+| `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje` | searched | not_applicable | searched | searched | searched | searched | searched | searched | not_applicable | unsupported |
 | `canton-unsko-sanski/pravilnik-o-radnim-mjestima-za-koja-se-dodjeljuje-trajni-dodatak-na-placu-policijskih-sluzbenika` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
 | `canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2024` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
@@ -319,13 +319,13 @@ Acts: 1137 (1093 with extracted norms). Techniques: 10. Pairs: 11370.
 | `canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti` | partial | not_applicable | unsupported | partial | partial | searched | partial | partial | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-obrazovanju-odraslih` | pending | partial | pending | partial | partial | searched | partial | partial | partial | not_applicable |
 | `canton-unsko-sanski/zakon-o-oruzju-i-municiji-unsko-sanskog-kantona` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
-| `canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | unsupported |
+| `canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju` | searched | not_applicable | searched | searched | searched | searched | searched | searched | not_applicable | unsupported |
 | `canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona` | partial | unsupported | unsupported | partial | partial | not_applicable | partial | searched | not_applicable | not_applicable |
-| `canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | not_applicable |
+| `canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
 | `canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `canton-unsko-sanski/zakon-o-srednjem-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | not_applicable |
+| `canton-unsko-sanski/zakon-o-srednjem-obrazovanju` | searched | not_applicable | searched | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu` | pending | pending | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona` | partial | unsupported | unsupported | partial | partial | not_applicable | partial | partial | not_applicable | unsupported |
 | `canton-unsko-sanski/zakon-o-uvjetima-za-rad-kantonalne-bolnice` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
@@ -1235,6 +1235,7 @@ Acts: 1137 (1093 with extracted norms). Techniques: 10. Pairs: 11370.
 - `documentation/screening/mh-2714.json (MH-2714)`
 - `documentation/screening/mh-2715.json (MH-2715)`
 - `documentation/screening/mh-2878.json (MH-2878)`
+- `documentation/screening/mh-3020.json (MH-3020)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
 - `documentation/screening/mh-500.json (MH-500)`
@@ -1344,4 +1345,4 @@ Acts: 1137 (1093 with extracted norms). Techniques: 10. Pairs: 11370.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3318.
+Findings named by `searched` entries (new or related): 3348.

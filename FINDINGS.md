@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1765** (cross-checked: **1765**) · Candidates: **1058** · Rejected: **875**
+Certified: **1765** (cross-checked: **1765**) · Candidates: **1067** · Rejected: **875**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -40571,6 +40571,66 @@ The twin of BIH-3024, 3267, 3277, 3474, 3506 and 3510, here for the cantonal cou
 - **Federation of BiH**, Zakon o sudovima u Federaciji Bosne i Hercegovine, čl. 25 tač. 8 (Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm)
   > Kantonalni sud u Širokom Brijegu za područje Zapadnohercegovačkog kantona
 
+### BIH-3972 · Pay of the staff who work in extended stay at a preschool institution in Unsko-sanski kanton: from the cantonal budget (Zakon o predškolskom odgoju i obrazovanju čl. 31 st. 2) vs wholly from the parents' payments (Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. V st. 6, čl. X st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Addressee: the preschool institution that organises extended stay for pupils of the first two grades with the Ministry's consent, and the canton that funds it. The law splits the cost: staff from the cantonal budget, stay and meals from the parents, and its economic price leaves the staff out. The standards charge the whole, the educators' work included, to the parents, and let such educators be paid only from the institution's own revenue. Witness: a public kindergarten in Bihać employs an educator in extended stay; the salary must come from the cantonal budget and must not come from it. Doubt: whether čl. 31 st. 2 covers private institutions too; the witness is public. The law's čl. 31 st. 4 leaves to the standards the procedure for setting the conditions of extended stay, not its funding. The law keeps the 2018 standards in application until new ones are adopted (čl. 96 st. 2) and does not say 'unless contrary to this law'; none are adopted to the date of the corpus. The law ranks above the standards, which does not settle a finding between ranks (docs/method.md). Lead: documentation/leads/mh-3020-usk-education.md.
+
+- **Canton Unsko-sanski**, Zakon o predškolskom odgoju i obrazovanju, čl. 31 st. 2 (Službeni glasnik Unsko-sanskog kantona 5/26) [source](https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf)
+  > Sredstva za rad produženog boravka se osiguravaju na način da se rad zaposlenika u produženom boravku finansira iz Budžeta Kantona, a da se boravak i ishrana djece - korisnika usluge produženog boravka, finansira iz uplata roditelja
+- **Canton Unsko-sanski**, Pedagoški standardi i normativi za predškolski odgoj i obrazovanje, čl. V st. 6 (Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25) [source](https://www.sluzbeniglasnikusk.com/files/5b926791e8532_27.pdf)
+  > Sredstva za rad produženog boravka u cijelosti se osiguravaju iz uplata roditelja, na osnovu utvrđene ekonomske cijene boravka koju čine troškovi za rad odgajatelja i troškovi boravka i ishrane djece.
+- **Canton Unsko-sanski**, Pedagoški standardi i normativi za predškolski odgoj i obrazovanje, čl. X st. 1 (Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25) [source](https://www.sluzbeniglasnikusk.com/files/630f38be54256_26.pdf)
+  > Odgajatelji angažovani u produženom boravku mogu biti finansirani isključivo iz vlastitih prihoda predškolske ustanove.
+- **Canton Unsko-sanski**, Zakon o predškolskom odgoju i obrazovanju, čl. 96 st. 2 (Službeni glasnik Unsko-sanskog kantona 5/26) [source](https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf)
+  > Do donošenja Pedagoških standarda i normativa iz člana 35. ovog Zakona primjenjivat će se postojeći Pedagoški standardi i normativi za predškolski odgoj i obrazovanje
+
+### BIH-3973 · Staff of a private preschool institution in Unsko-sanski kanton: the same staffing standards as a public one (Zakon o predškolskom odgoju i obrazovanju čl. 13 st. 2) vs expert associates and technical staff only as the private institution needs and can afford (Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. XI st. 15, čl. XIII st. 13)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Addressee: a private preschool institution. The law has public and private institutions work under equal staffing standards and lets them differ only in founder and funding. The standards set numbers for the public ones (here one cleaner per 300 m²) and let the private ones staff the same posts 'po potrebi', and engage expert associates as they need and can. Witness: a private kindergarten with 600 m² indoors engages one cleaner because it needs no more; the standards allow it, while under the law it must meet the public institution's norm of two. Doubt: the law says 'u skladu s pedagoškim standardima i normativima', which could be read as leaving the content of equality to the standards; but then 'isključivo' in the same sentence would say nothing. For the expert associates the difference from čl. XI st. 1–2 is smaller, since those are mostly permissions too; čl. XIII st. 13 is the clearer half. The law keeps the 2018 standards in application until new ones are adopted (čl. 96 st. 2) and does not say 'unless contrary to this law'; none are adopted to the date of the corpus. The law ranks above the standards, which does not settle a finding between ranks (docs/method.md). Lead: documentation/leads/mh-3020-usk-education.md.
+
+- **Canton Unsko-sanski**, Zakon o predškolskom odgoju i obrazovanju, čl. 13 st. 2 (Službeni glasnik Unsko-sanskog kantona 5/26) [source](https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf)
+  > Javne i privatne predškolske ustanove osnivaju se i rade pod jednakim pedagoškim, kadrovskim, prostornim i programskim standardima, u skladu s pedagoškim standardima i normativima te razlike među njima mogu postojati isključivo u pogledu osnivača i izvora finansiranja
+- **Canton Unsko-sanski**, Pedagoški standardi i normativi za predškolski odgoj i obrazovanje, čl. XI st. 15 (Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25) [source](https://www.sluzbeniglasnikusk.com/files/630f38be54256_26.pdf)
+  > Stručni saradnici u privatnim predškolskim ustanovama mogu se angažirati po potrebi i mogućnosti privatne ustanove
+- **Canton Unsko-sanski**, Pedagoški standardi i normativi za predškolski odgoj i obrazovanje, čl. XIII st. 13 (Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25) [source](https://www.sluzbeniglasnikusk.com/files/630f38be54256_26.pdf)
+  > 5. Spremačica 1 Na 300m² unutrašnjeg prostora ili po potrebi privatnih predškolskih ustanova*
+- **Canton Unsko-sanski**, Zakon o predškolskom odgoju i obrazovanju, čl. 96 st. 2 (Službeni glasnik Unsko-sanskog kantona 5/26) [source](https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf)
+  > Do donošenja Pedagoških standarda i normativa iz člana 35. ovog Zakona primjenjivat će se postojeći Pedagoški standardi i normativi za predškolski odgoj i obrazovanje
+
+### BIH-3978 · Transport of a primary school pupil with developmental difficulties enrolled outside the school area in Unsko-sanski kanton: the founder need not pay (Zakon o osnovnom odgoju i obrazovanju čl. 107 st. 2) vs the founder must organise and pay it whatever the school (Pedagoški standardi i normativi za osnovno obrazovanje čl. 50 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Addressee: the founder of a primary school. The law frees the founder from the cost of transporting a pupil who lives more than three kilometres away and enrols outside the school area; its exception for pupils with greater mobility problems or a greater disability concerns the distance and binds the school. The standards bind the founder for every pupil with developmental difficulties, whatever the home and the school. Witness: a pupil with a speech disorder, without mobility problems or a greater disability, lives five kilometres from a school outside the area and attends it: the law lets the founder refuse the cost, the standards forbid refusing. Doubts: (1) 'nije dužan' only removes the law's own duty, and a bylaw may add one; it is read as a permission not to pay, as elsewhere in this project; (2) the standards' rule is narrower in persons, but specialis does not reach across ranks. The standards' 1 km of čl. 50 st. 1 against the law's 3 km is not claimed: the law does not deny transport to nearer pupils. Lead: documentation/leads/mh-3020-usk-education.md.
+
+- **Canton Unsko-sanski**, Zakon o osnovnom odgoju i obrazovanju, čl. 107 st. 2 (Službeni glasnik Unsko-sanskog kantona 19/23, 20/24, 5/26) [source](https://www.sluzbeniglasnikusk.com/files/650a05e042994_19.pdf)
+  > Ako se učenik iz stava (1) ovog člana upiše u školu izvan školskog područja, osnivač nije dužan snositi troškove prijevoza učenika.
+- **Canton Unsko-sanski**, Zakon o osnovnom odgoju i obrazovanju, čl. 107 st. 1 (Službeni glasnik Unsko-sanskog kantona 19/23, 20/24, 5/26) [source](https://www.sluzbeniglasnikusk.com/files/650a05e042994_19.pdf)
+  > Učenici osnovne škole koji stanuju na udaljenosti više od tri kilometra od škole koju pohađaju imaju pravo na besplatan prijevoz do škole.
+- **Canton Unsko-sanski**, Zakon o osnovnom odgoju i obrazovanju, čl. 107 st. 3 (Službeni glasnik Unsko-sanskog kantona 19/23, 20/24, 5/26) [source](https://www.sluzbeniglasnikusk.com/files/650a05e042994_19.pdf)
+  > Ako učenik ima veće probleme sa kretanjem ili ima veće onesposobljenje, škola će osigurati sredstva za prijevoz neovisno o udaljenosti između kuće i škole.
+- **Canton Unsko-sanski**, Pedagoški standardi i normativi za osnovno obrazovanje, čl. 50 st. 2 (Službeni glasnik Unsko-sanskog kantona 20/24) [source](https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf)
+  > Za učenike sa teškoćama u razvoju besplatan prijevoz organizira i potrebna sredstva osigurava osnivač, neovisno od njihovog mjesta stanovanja i škole koju pohađaju.
+
+### BIH-3980 · Secondary school employee in Unsko-sanski kanton serving up to three months of prison: employment rights rest (Zakon o srednjem obrazovanju čl. 137 st. 4) vs the school must end the employment after a final conviction (čl. 135 st. 7)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Addressee: the school. Čl. 135 st. 7 has it end the employment of a teacher or other employee finally convicted of an offence of st. 5, which takes in every offence for which three months of prison or more can be imposed. Čl. 137 st. 4–5 has it issue a decision that the rights of an employee serving up to three months rest, so the employment goes on. The first looks at the penalty that can be imposed, the second at the one being served. Witness: a teacher indicted and finally sentenced to two months of prison for an offence punishable by up to one year begins serving it: the school must end the employment and must let it rest. Doubts: (1) čl. 137 st. 4 may be read as covering only persons still employed after čl. 135 st. 7, such as those convicted of an offence with a lower maximum; then it is almost empty; (2) čl. 135 st. 7 may be the special rule for school staff, but st. 4 too speaks only of school employees, and neither circle holds the other. Kin: BIH-2659 (čl. 135 st. 7 against the Krivični zakon). Lead: documentation/leads/mh-3020-usk-education.md.
+
+- **Canton Unsko-sanski**, Zakon o srednjem obrazovanju, čl. 137 st. 4 (Službeni glasnik Unsko-sanskog kantona 29/25) [source](https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf)
+  > Uposlenicima koji izdržavaju kaznu zatvora do tri mjeseca, za vrijeme trajanja izdržavanja kazne zatvora, prava iz radnog odnosa miruju.
+- **Canton Unsko-sanski**, Zakon o srednjem obrazovanju, čl. 137 st. 5 (Službeni glasnik Unsko-sanskog kantona 29/25) [source](https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf)
+  > O mirovanju prava uposlenika iz stava (3) i (4) ovog člana donosi se rješenje u roku od 15 dana od nastupanja okolnosti koje predstavljaju razlog za mirovanje prava.
+- **Canton Unsko-sanski**, Zakon o srednjem obrazovanju, čl. 135 st. 7 (Službeni glasnik Unsko-sanskog kantona 29/25) [source](https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf)
+  > Licima iz stava (5) ovog člana kojima je izrečena osuđujuća pravosnažna presuda ili mjera zbog počinjenog jednog ili više krivičnih djela iz stava (5) ovog člana škola je obavezna donijeti rješenje o prestanku radnog odnosa
+- **Canton Unsko-sanski**, Zakon o srednjem obrazovanju, čl. 135 st. 5 (Službeni glasnik Unsko-sanskog kantona 29/25) [source](https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf)
+  > kao i djela za koje se može izreći kazna zatvora u trajanju od tri mjeseca i više, škola je obavezna donijeti odluku o suspenziji tih lica do okončanja krivičnog postupka
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -46287,6 +46347,67 @@ As BIH-1862 (Hercegovačko-neretvanski kanton), 3266 (Kanton 10) and 3276 (Posav
   > rukovođenja i nadzora nad istragom, kao i radi upravljanja aktivnostima ovlaštenih službenih osoba
 - **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 45 st. 3 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
   > svi organi koji učestvuju u istrazi dužni su da o svakoj poduzetoj radnji obavijeste tužitelja i da postupe po svakom njegovom zahtjevu.
+
+### BIH-3974 · Compulsory preschool programme in the year before school in Unsko-sanski kanton: one to four hours a day, 300 hours (Zakon o predškolskom odgoju i obrazovanju čl. 21 st. 2) vs at most three hours a day (Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. V st. 13)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+Addressee: the preschool institution organising the programme for children in no other form of preschool education, between 1 October and 30 June. The law lets a day last from one to four hours; the standards cap it at three. Witness: an institution holds the programme on 75 days of four hours, 300 hours in all; the law allows the four-hour day, the standards forbid it. No collision on the total: the law's 300 hours satisfy the standards' 'najmanje 150', which is only out of date. Doubts: (1) the institution can obey both with days of up to three hours, so this is a permission against a prohibition, not two duties; (2) the law's hour range could be read as a duty whose detail the standards fix, but a cap of three removes a length the law names. The law keeps the 2018 standards in application until new ones are adopted (čl. 96 st. 2) and does not say 'unless contrary to this law'; none are adopted to the date of the corpus. The law ranks above the standards, which does not settle a finding between ranks (docs/method.md). Lead: documentation/leads/mh-3020-usk-education.md.
+
+- **Canton Unsko-sanski**, Zakon o predškolskom odgoju i obrazovanju, čl. 21 st. 2 (Službeni glasnik Unsko-sanskog kantona 5/26) [source](https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf)
+  > Program obaveznog predškolskog odgoja i obrazovanja zasnovanog na ishodima učenja i razvoja za djecu koja nisu obuhvaćena nekim oblikom institucionalnog predškolskog odgoja i obrazovanja, predškolska ustanova organizuje i provodi u periodu od 1. oktobra do 30. juna naredne godine i traje od jedan do četiri sata dnevno, odnosno 300 sati
+- **Canton Unsko-sanski**, Pedagoški standardi i normativi za predškolski odgoj i obrazovanje, čl. V st. 13 (Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25) [source](https://www.sluzbeniglasnikusk.com/files/5b926791e8532_27.pdf)
+  > u razdoblju od 1. oktobra do 30. juna u maksimalnom dnevnom trajanju od tri sata, a u ukupnom trajanju od najmanje 150 sati
+- **Canton Unsko-sanski**, Zakon o predškolskom odgoju i obrazovanju, čl. 96 st. 2 (Službeni glasnik Unsko-sanskog kantona 5/26) [source](https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf)
+  > Do donošenja Pedagoških standarda i normativa iz člana 35. ovog Zakona primjenjivat će se postojeći Pedagoški standardi i normativi za predškolski odgoj i obrazovanje
+
+### BIH-3975 · Coordinator of a public preschool institution in Unsko-sanski kanton: a VI or VII degree of the preschool or teaching branch (Zakon o predškolskom odgoju i obrazovanju čl. 41 st. 5) vs only preschool education, pedagogy or psychology (Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. XII st. 2)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+Addressee: a public preschool institution choosing its coordinator, with the minister's prior consent. The law admits a degree of the preschool or the teaching branch ('nastavničkog'); the standards' list of qualifications for the post leaves the rest of the teaching branch out. Witness: a class teacher with a VII degree; the law allows the appointment, the standards do not. Doubts: (1) the law's čl. 42 st. 1 tač. c lets the diploma be fixed by the law or by the standards, so the standards could be read as narrowing the law's circle; but for this post the law names the branches itself; (2) the branch may qualify only the Bologna degrees, which would make the law's circle wider still. The other direction (a psychologist, whom the standards admit and the law may not) was looked at in MH-474 and is not claimed. Kin: BIH-0286 (the director). The law keeps the 2018 standards in application until new ones are adopted (čl. 96 st. 2) and does not say 'unless contrary to this law'; none are adopted to the date of the corpus. The law ranks above the standards, which does not settle a finding between ranks (docs/method.md). Lead: documentation/leads/mh-3020-usk-education.md.
+
+- **Canton Unsko-sanski**, Zakon o predškolskom odgoju i obrazovanju, čl. 41 st. 5 (Službeni glasnik Unsko-sanskog kantona 5/26) [source](https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf)
+  > Javna predškolska ustanova može imati koordinatora u skladu sa uvjetima stručne spreme koji odgovaraju VI ili VII stepenu stručne spreme, odnosno I, II ili III stepenu bolonjskog visokog obrazovnog procesa predškolskog ili nastavničkog smjera uz prethodno pribavljenu saglasnost ministra
+- **Canton Unsko-sanski**, Pedagoški standardi i normativi za predškolski odgoj i obrazovanje, čl. XII st. 2 tač. a (Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25) [source](https://www.sluzbeniglasnikusk.com/files/5b926791e8532_27.pdf)
+  > Završen prvi ciklus visokog obrazovanja ili ekvivalent, usmjerenje predškolski odgoj i obrazovanje, pedagog, psiholog, pedagog-psiholog.
+- **Canton Unsko-sanski**, Pedagoški standardi i normativi za predškolski odgoj i obrazovanje, čl. XII st. 2 tač. b (Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25) [source](https://www.sluzbeniglasnikusk.com/files/5b926791e8532_27.pdf)
+  > Završeno više obrazovanje, usmjerenje predškolski odgoj i obrazovanje
+- **Canton Unsko-sanski**, Zakon o predškolskom odgoju i obrazovanju, čl. 96 st. 2 (Službeni glasnik Unsko-sanskog kantona 5/26) [source](https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf)
+  > Do donošenja Pedagoških standarda i normativa iz člana 35. ovog Zakona primjenjivat će se postojeći Pedagoški standardi i normativi za predškolski odgoj i obrazovanje
+
+### BIH-3976 · Other tasks of a primary school teacher in Unsko-sanski kanton: six hours of the 40-hour week (Pedagoški standardi i normativi za osnovno obrazovanje čl. 9 st. 2, table) vs items that add up to eight and a half hours (čl. 9 st. 2 tač. f)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Addressee: a teacher with a full teaching norm. The table gives 31 hours to teaching with its preparation and support, 3 to the class-teacher's work and 6 to other tasks, 40 in all. Item f lists the same other tasks with their hours: 1,5 + 1,5 + 2,5 + 2,0 + 1 = 8,5. Witness: a class teacher of mathematics with 16 lessons; doing every item of f gives 42,5 hours, and a week of 40 leaves 2,5 of them undone. The secondary standards have the same shape but cap the sum at six hours (čl. 13 st. 9), which this act does not. Doubt: item a has the other tasks recorded 'kao prosječan broj sati sedmično'; an average of each item still adds up to an average of 8,5. A reading of f as the maximum of each item, from which the school picks six, would remove the collision, but nothing in the text says so. Lead: documentation/leads/mh-3020-usk-education.md.
+
+- **Canton Unsko-sanski**, Pedagoški standardi i normativi za osnovno obrazovanje, čl. 9 st. 2 (Službeni glasnik Unsko-sanskog kantona 20/24) [source](https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf)
+  > 3. Ostali poslovi 6 6 6 6 Ukupno 2+3 9 9 9 9 Ukupno 1+2+3 40 40 40 40
+- **Canton Unsko-sanski**, Pedagoški standardi i normativi za osnovno obrazovanje, čl. 9 st. 2 tač. f (Službeni glasnik Unsko-sanskog kantona 20/24) [source](https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf)
+  > Dodatna, dopunska i fakultativna nastava 1,5 sat Slobodne aktivnosti i drugi poslovi utvrđeni godišnjim programom rada 1,5 sat Rad u stručnim organima, stručno usavršavanje i inovacije 2,5 sati Dežurstvo izvan nastave 2,0 sata e-škola/digitalizacija 1 sat
+
+### BIH-3977 · Yearly full report of a centre for inclusive practice in Unsko-sanski kanton: to the director in August (Pedagoški standardi i normativi za osnovno obrazovanje čl. 29 st. 2) vs in June (čl. 29 st. 4 tač. d)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Addressee: the coordinator (head) of the centre. Both provisions have the coordinator hand the director one full report on the centre's work a year; st. 2 says in August, st. 4 tač. d in June. Witness: the report for 2025/2026. Handed over once, in June, it is not handed over in August, and the reverse. Doubts: (1) 'jednom godišnje' in tač. d stands before 'te dostavljanje' and may belong to collecting the cabinets' reports; the report is still to be delivered in June; (2) a coordinator who files it twice meets both dates, though not 'jednom godišnje'. St. 7 tač. d (yearly reports in December and June) sides with June; st. 4 tač. e puts the plan, not the report, in August. Lead: documentation/leads/mh-3020-usk-education.md.
+
+- **Canton Unsko-sanski**, Pedagoški standardi i normativi za osnovno obrazovanje, čl. 29 st. 2 (Službeni glasnik Unsko-sanskog kantona 20/24) [source](https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf)
+  > jednom godišnje predaje cjelovit izvještaj o radu i plan rada za narednu godinu Centra direktoru (u augustu)
+- **Canton Unsko-sanski**, Pedagoški standardi i normativi za osnovno obrazovanje, čl. 29 st. 4 tač. d (Službeni glasnik Unsko-sanskog kantona 20/24) [source](https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf)
+  > dostavljanje cjelovitog izvještaja o radu Centra direktoru ustanove pri kojoj Centar djeluje (u junu)
+
+### BIH-3979 · Personal support plan for a child with difficulties in Unsko-sanski kanton: drawn up at most six months after entry in the register (Pedagoški standardi i normativi za osnovno obrazovanje čl. 37 st. 1 tač. c) vs issued only after at least six months of assessment (čl. 35 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Addressee: the expert body that assesses the child. The plan must be drawn up by the end of the sixth month after registration, and may be issued only after six months of assessment. Witness: a child is registered on 1 March and the assessment starts on 1 April; the plan must be drawn up by 1 September, when five months of assessment have passed. If the assessment starts on the day of registration, the two leave a single day. Doubts: (1) 'izrada' and 'izdavanje' may be two steps, a plan drawn up in time and issued later; then both can be met, though a plan is finished before the assessment it rests on; (2) an assessment begun before registration avoids the collision; čl. 37 st. 1 lists registration first (tač. a), the assessment after it (tač. b). Lead: documentation/leads/mh-3020-usk-education.md.
+
+- **Canton Unsko-sanski**, Pedagoški standardi i normativi za osnovno obrazovanje, čl. 37 st. 1 tač. c (Službeni glasnik Unsko-sanskog kantona 20/24) [source](https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf)
+  > izrada lično usmjerenog plana podrške najkasnije do 6 mjeseci nakon upisa u Registar procjene
+- **Canton Unsko-sanski**, Pedagoški standardi i normativi za osnovno obrazovanje, čl. 35 st. 3 (Službeni glasnik Unsko-sanskog kantona 20/24) [source](https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf)
+  > izdaju lično usmjereni plan podrške nakon najmanje 6 mjeseci procjene djeteta
 
 ## Rejected candidates
 

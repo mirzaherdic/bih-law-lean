@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3020 · Unsko-sanski kanton preschool, primary and secondary school laws and their three pedagogical standards read whole for every open technique: nine new candidates (BIH-3972 to BIH-3980), two new schedules, certify batches MH-3212 and MH-3213.
 - 2026-12-29 · MH-3010 · Ingested Bosansko-podrinjski kanton's standards for preschool, primary, secondary and higher education (4 acts, 88 edits); Prilog 1 of the primary standards is image pages (MH-3185); norms MH-3182 to MH-3184
 - 2026-12-29 · MH-3006 · Seven state education acts ingested (Agency for preschool, primary and secondary education 88/07; minimum standards in higher education 100/11, 26/19, 36/26; experts for accreditation 22/23 ×3; diplomas 86/09, 39/23; education of persons with international protection 42/17); čl. 46–48 of the framework law 18/03 recorded as repealed by 88/07, 12 norms dropped; extraction filed.
 - 2026-12-29 · MH-3013 · RS rulebook on the qualifications of teachers in technical and vocational schools: norms of all rows of Prilog 2 to 14 (944 new, 974 in all); the glyph 'џ' of the 29/12 fonts corrected; its search is MH-3018

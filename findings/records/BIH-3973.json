@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3973",
+  "title": "Staff of a private preschool institution in Unsko-sanski kanton: the same staffing standards as a public one (Zakon o predškolskom odgoju i obrazovanju čl. 13 st. 2) vs expert associates and technical staff only as the private institution needs and can afford (Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. XI st. 15, čl. XIII st. 13)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 13 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Javne i privatne predškolske ustanove osnivaju se i rade pod jednakim pedagoškim, kadrovskim, prostornim i programskim standardima, u skladu s pedagoškim standardima i normativima te razlike među njima mogu postojati isključivo u pogledu osnivača i izvora finansiranja"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25",
+      "article": "čl. XI st. 15",
+      "url": "https://www.sluzbeniglasnikusk.com/files/630f38be54256_26.pdf",
+      "quote": "Stručni saradnici u privatnim predškolskim ustanovama mogu se angažirati po potrebi i mogućnosti privatne ustanove"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25",
+      "article": "čl. XIII st. 13",
+      "url": "https://www.sluzbeniglasnikusk.com/files/630f38be54256_26.pdf",
+      "quote": "5. Spremačica 1 Na 300m² unutrašnjeg prostora ili po potrebi privatnih predškolskih ustanova*"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 96 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Do donošenja Pedagoških standarda i normativa iz člana 35. ovog Zakona primjenjivat će se postojeći Pedagoški standardi i normativi za predškolski odgoj i obrazovanje"
+    }
+  ],
+  "explanation": "Addressee: a private preschool institution. The law has public and private institutions work under equal staffing standards and lets them differ only in founder and funding. The standards set numbers for the public ones (here one cleaner per 300 m²) and let the private ones staff the same posts 'po potrebi', and engage expert associates as they need and can. Witness: a private kindergarten with 600 m² indoors engages one cleaner because it needs no more; the standards allow it, while under the law it must meet the public institution's norm of two. Doubt: the law says 'u skladu s pedagoškim standardima i normativima', which could be read as leaving the content of equality to the standards; but then 'isključivo' in the same sentence would say nothing. For the expert associates the difference from čl. XI st. 1–2 is smaller, since those are mostly permissions too; čl. XIII st. 13 is the clearer half. The law keeps the 2018 standards in application until new ones are adopted (čl. 96 st. 2) and does not say 'unless contrary to this law'; none are adopted to the date of the corpus. The law ranks above the standards, which does not settle a finding between ranks (docs/method.md). Lead: documentation/leads/mh-3020-usk-education.md.",
+  "explanation_bs": "Zakon traži da javne i privatne predškolske ustanove rade pod jednakim kadrovskim standardima i da se razlikuju isključivo po osnivaču i izvoru finansiranja. Standardi za javne ustanove propisuju broj izvršilaca, a privatnima za ista radna mjesta dozvoljavaju angažman po potrebi i mogućnosti.",
+  "found_in": "MH-3020",
+  "found_at": "2026-12-29"
+}

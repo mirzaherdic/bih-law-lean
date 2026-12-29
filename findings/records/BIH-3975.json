@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3975",
+  "title": "Coordinator of a public preschool institution in Unsko-sanski kanton: a VI or VII degree of the preschool or teaching branch (Zakon o predškolskom odgoju i obrazovanju čl. 41 st. 5) vs only preschool education, pedagogy or psychology (Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. XII st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 41 st. 5",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Javna predškolska ustanova može imati koordinatora u skladu sa uvjetima stručne spreme koji odgovaraju VI ili VII stepenu stručne spreme, odnosno I, II ili III stepenu bolonjskog visokog obrazovnog procesa predškolskog ili nastavničkog smjera uz prethodno pribavljenu saglasnost ministra"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25",
+      "article": "čl. XII st. 2 tač. a",
+      "url": "https://www.sluzbeniglasnikusk.com/files/5b926791e8532_27.pdf",
+      "quote": "Završen prvi ciklus visokog obrazovanja ili ekvivalent, usmjerenje predškolski odgoj i obrazovanje, pedagog, psiholog, pedagog-psiholog."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25",
+      "article": "čl. XII st. 2 tač. b",
+      "url": "https://www.sluzbeniglasnikusk.com/files/5b926791e8532_27.pdf",
+      "quote": "Završeno više obrazovanje, usmjerenje predškolski odgoj i obrazovanje"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 96 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Do donošenja Pedagoških standarda i normativa iz člana 35. ovog Zakona primjenjivat će se postojeći Pedagoški standardi i normativi za predškolski odgoj i obrazovanje"
+    }
+  ],
+  "explanation": "Addressee: a public preschool institution choosing its coordinator, with the minister's prior consent. The law admits a degree of the preschool or the teaching branch ('nastavničkog'); the standards' list of qualifications for the post leaves the rest of the teaching branch out. Witness: a class teacher with a VII degree; the law allows the appointment, the standards do not. Doubts: (1) the law's čl. 42 st. 1 tač. c lets the diploma be fixed by the law or by the standards, so the standards could be read as narrowing the law's circle; but for this post the law names the branches itself; (2) the branch may qualify only the Bologna degrees, which would make the law's circle wider still. The other direction (a psychologist, whom the standards admit and the law may not) was looked at in MH-474 and is not claimed. Kin: BIH-0286 (the director). The law keeps the 2018 standards in application until new ones are adopted (čl. 96 st. 2) and does not say 'unless contrary to this law'; none are adopted to the date of the corpus. The law ranks above the standards, which does not settle a finding between ranks (docs/method.md). Lead: documentation/leads/mh-3020-usk-education.md.",
+  "explanation_bs": "Zakon dozvoljava da koordinator bude osoba sa VI ili VII stepenom predškolskog ili nastavničkog smjera. Standardi priznaju samo predškolski odgoj i obrazovanje, pedagogiju i psihologiju, pa nastavnika razredne nastave isključuju.",
+  "found_in": "MH-3020",
+  "found_at": "2026-12-29"
+}

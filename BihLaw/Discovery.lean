@@ -327,10 +327,12 @@ import BihLaw.Discovery.TkZzz193
 import BihLaw.Discovery.UskKup16
 import BihLaw.Discovery.UskKup35
 import BihLaw.Discovery.UskPson11
+import BihLaw.Discovery.UskPson20
 import BihLaw.Discovery.UskPson40
 import BihLaw.Discovery.UskPson41Knj
 import BihLaw.Discovery.UskPson41
 import BihLaw.Discovery.UskPspo12
+import BihLaw.Discovery.UskPsso15
 import BihLaw.Discovery.UskPsso30
 import BihLaw.Discovery.UskZds52
 import BihLaw.Discovery.UskZoo167

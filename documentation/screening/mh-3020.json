@@ -1,0 +1,540 @@
+{
+ "issue": "MH-3020",
+ "kind": "sweep",
+ "title": "Unsko-sanski kanton: preschool, primary and secondary school laws and their pedagogical standards, every open technique",
+ "date": "2026-12-29",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+   "fingerprint": "5b9e4c41d1d6f1e717b6c5448c3f1dbfe8b9fb18c0b3f1d502a69034b1d40c1e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje",
+   "fingerprint": "1921d2f19299cf211b131ec42b60d27fb9aeb6652d2c41d7f44aa9104bacc817",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje",
+   "fingerprint": "b2600ebed421007de81847876f26e08b468da76a0a9ee2d3ca0fcaf96a5c6f70",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+   "fingerprint": "c9b0ed0c51c31baf2b4c7666c9b11d33a4c8d87dedfee72196889e96c2a47a54",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+   "fingerprint": "2fb9040cd089adddf63ab8e4acb3b59a16bf46c753026be12464d36f280c86d9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-srednjem-obrazovanju",
+   "fingerprint": "7e59dde2ecce7ce6fe801663fda593f885d99e3971fa3a12878ef5dc9a44f360",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "every article of the primary standards"
+    ],
+    "note": "Read whole, compared within itself and with the law as now in force. Lists of equipment only skimmed. Dropped pairs in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533"
+    ],
+    "findings": [
+     "BIH-3976",
+     "BIH-3977",
+     "BIH-3978",
+     "BIH-3979"
+    ],
+    "related": [
+     "BIH-0270",
+     "BIH-0271",
+     "BIH-0285",
+     "BIH-1642"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "every article of the preschool standards"
+    ],
+    "note": "Read whole, compared within itself and with the law as now in force. Lists of equipment only skimmed. Dropped pairs in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje"
+    ],
+    "replaces": [
+     "MH-533"
+    ],
+    "findings": [
+     "BIH-3972",
+     "BIH-3973",
+     "BIH-3974",
+     "BIH-3975"
+    ],
+    "related": [
+     "BIH-0263",
+     "BIH-0286"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "every article of the secondary standards"
+    ],
+    "note": "Read whole, compared within itself and with the law as now in force. Lists of equipment only skimmed. Dropped pairs in the leads file. Nothing new.",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje"
+    ],
+    "replaces": [
+     "MH-533"
+    ],
+    "related": [
+     "BIH-0272",
+     "BIH-0284"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "every article of the primary law"
+    ],
+    "note": "Read whole, compared within itself and with the pedagogical standards. Dropped pairs in the leads file. The comparisons with the criminal procedure law and the criminal code that earlier records deferred were made in MH-1301, MH-1305, MH-1947 and MH-2336 (their records), not again here.",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "acts": [
+     "canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju"
+    ],
+    "replaces": [
+     "MH-533"
+    ],
+    "findings": [
+     "BIH-3978"
+    ],
+    "related": [
+     "BIH-0258",
+     "BIH-0268",
+     "BIH-0275",
+     "BIH-0285",
+     "BIH-0382",
+     "BIH-2202",
+     "BIH-2658",
+     "BIH-2674",
+     "BIH-3299",
+     "BIH-3425"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "every article of the preschool law"
+    ],
+    "note": "Read whole, compared within itself and with the pedagogical standards. Dropped pairs in the leads file. The comparisons with the criminal procedure law and the criminal code that earlier records deferred were made in MH-1301, MH-1305, MH-1947 and MH-2336 (their records), not again here.",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "acts": [
+     "canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju"
+    ],
+    "replaces": [
+     "MH-533"
+    ],
+    "findings": [
+     "BIH-3972",
+     "BIH-3973",
+     "BIH-3974",
+     "BIH-3975"
+    ],
+    "related": [
+     "BIH-0261",
+     "BIH-0262",
+     "BIH-0263",
+     "BIH-0266",
+     "BIH-0267",
+     "BIH-0286",
+     "BIH-0287",
+     "BIH-0288",
+     "BIH-1803",
+     "BIH-2203",
+     "BIH-2660",
+     "BIH-2674",
+     "BIH-3425",
+     "BIH-3426"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "every article of the secondary law"
+    ],
+    "note": "Read whole, compared within itself and with the pedagogical standards. Dropped pairs in the leads file. The comparisons with the criminal procedure law and the criminal code that earlier records deferred were made in MH-1301, MH-1305, MH-1947 and MH-2336 (their records), not again here.",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "acts": [
+     "canton-unsko-sanski/zakon-o-srednjem-obrazovanju"
+    ],
+    "replaces": [
+     "MH-533"
+    ],
+    "findings": [
+     "BIH-3980"
+    ],
+    "related": [
+     "BIH-0282",
+     "BIH-0283",
+     "BIH-0284",
+     "BIH-0381",
+     "BIH-0383",
+     "BIH-1802",
+     "BIH-2204",
+     "BIH-2216",
+     "BIH-2659",
+     "BIH-2674",
+     "BIH-3299"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "every article of the six acts, the category leads of the bulk runs included"
+    ],
+    "note": "Read: the categories (kind of teacher, post, class, school) each take a rule of their own, and no two provisions of an act sort the same cases by yes/no features. The one with a category and a number (post and years, primary standards čl. 41 st. 4, preschool standards čl. XII) is under threshold_grid.",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-538"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 11 st. 5, čl. 20 st. 4, čl. 40 st. 5, čl. 41 st. 3 and 4 of the primary standards"
+    ],
+    "note": "Two of the schedules find nothing (čl. 11 and the new one for čl. 20); the hits of the others are recorded.",
+    "evidence": [
+     "scripts/discovery/schedules/usk-pson-11.json",
+     "scripts/discovery/schedules/usk-pson-20.json",
+     "scripts/discovery/schedules/usk-pson-40.json",
+     "scripts/discovery/schedules/usk-pson-41.json",
+     "scripts/discovery/schedules/usk-pson-41-knj.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only usk-pson-11 usk-pson-20 usk-pson-40 usk-pson-41 usk-pson-41-knj"
+    ],
+    "related": [
+     "BIH-0270",
+     "BIH-0271",
+     "BIH-0449"
+    ],
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "čl. XII st. 4–5 and 7–8 of the preschool standards"
+    ],
+    "note": "Hits recorded earlier.",
+    "evidence": [
+     "scripts/discovery/schedules/usk-pspo-12.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only usk-pspo-12"
+    ],
+    "related": [
+     "BIH-0450"
+    ],
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 15 st. 7, čl. 30 st. 3 of the secondary standards"
+    ],
+    "note": "The new schedule for čl. 15 finds nothing; the hit of čl. 30 is recorded.",
+    "evidence": [
+     "scripts/discovery/schedules/usk-psso-15.json",
+     "scripts/discovery/schedules/usk-psso-30.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only usk-psso-15 usk-psso-30"
+    ],
+    "related": [
+     "BIH-0272"
+    ],
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 167 st. 3–4 of the primary law"
+    ],
+    "note": "No defect within the law; the pair with the standards is BIH-0285.",
+    "evidence": [
+     "scripts/discovery/schedules/usk-zoo-167.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only usk-zoo-167"
+    ],
+    "acts": [
+     "canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 155 st. 1 of the secondary law"
+    ],
+    "note": "The search meets one point: with exactly 200 pupils tač. b gives half a norm and tač. c a fifth. Read: both permit ('može imati'), so a school may take either and no duty is broken; dropped, as when the schedule was written.",
+    "evidence": [
+     "scripts/discovery/schedules/usk-zso-155.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only usk-zso-155"
+    ],
+    "acts": [
+     "canton-unsko-sanski/zakon-o-srednjem-obrazovanju"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the rest of each act, the named leads of the bulk runs included"
+    ],
+    "note": "Read: each remaining number is one condition or one outcome (ages, years of experience, terms, lessons, areas), exceptions say so ('izuzetno'), and the nested supplements of the primary standards čl. 12 st. 8 leave no doubt at their bounds. No two provisions of an act sort the same cases by an amount.",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-538"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every article of the six acts"
+    ],
+    "note": "Conditions of every article read in the same reading. The secondary law's čl. 137 st. 4 is nearly empty on one reading of čl. 135 st. 7; that is a doubt in BIH-3980. Wrong references are mechanical.",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-533"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every article of the six acts"
+    ],
+    "note": "Every duty and time limit read. The duties that cannot be met together are pairs, recorded under semantic (BIH-3976, 3977, 3979).",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-533"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every article of the six acts"
+    ],
+    "note": "One question in the six runs: the secondary law's čl. 2 st. 1 tač. a repeats its term in the definition, a full form after the abbreviation, no circle. Pairs of the primary standards čl. 30 are headings with the same text for different cabinets.",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje",
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje",
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-srednjem-obrazovanju"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "every article of the primary standards"
+    ],
+    "note": "Read against the domain the act states. No new gap.",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533"
+    ],
+    "related": [
+     "BIH-0449"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "every article of the preschool standards"
+    ],
+    "note": "Read against the domain the act states. No new gap.",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje"
+    ],
+    "replaces": [
+     "MH-533"
+    ],
+    "related": [
+     "BIH-0450",
+     "BIH-0537"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every article of the secondary standards and the three laws"
+    ],
+    "note": "Read against the domain the act states. No gap.",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje",
+     "canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+     "canton-unsko-sanski/zakon-o-srednjem-obrazovanju"
+    ],
+    "replaces": [
+     "MH-533"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every article of the six acts"
+    ],
+    "note": "Final provisions and dates read: the laws of 2025 and 2026 end the earlier laws and keep the earlier standards in application until new ones are adopted, so the standards and the laws apply together. No provision outlives its date.",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-533"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "every article of the six acts"
+    ],
+    "note": "No floors, quotas or shares on parts of one whole. The weekly tables give one fixed number for each task; adding them up is part of the reading (BIH-3976; the primary standards čl. 48 is in the leads file).",
+    "evidence": [
+     "documentation/leads/mh-3020-usk-education.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-538"
+    ]
+   }
+  ]
+ }
+}
