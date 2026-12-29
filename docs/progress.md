@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2952 · Norms of three RS rulebooks on confiscated property (91/20, 21/19, 100/18): 675 norms, every paragraph and list item read
 - 2026-12-29 · MH-2950 · Norms of the legal aid laws of Županija Posavska (142) and Kanton 10 (189) and of their rulebooks on records (98, 100, with forms 1 to 4), every paragraph and item; the forms read against the laws and leads for MH-2951 in the notes
 - 2026-12-29 · MH-2954 · Norms of six state bylaws on the execution of criminal sanctions (103/12, 8/25, 97/15, 20/12, 73/13, 35/10): 635 norms, no unread or ambiguous unit; the search is MH-2955
 - 2026-12-29 · MH-2929 · Norms of three Central Election Commission by-laws on election bodies: polling station committees (273), qualifications and appointment of election commissions (107), their names and numbers of members (7); every paragraph and item read, coverage recorded; notes with the time limits by event, leads against the election law and cross-references that miss their target; candidate search filed as MH-2982
