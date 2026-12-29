@@ -341,3 +341,11 @@ Act: `canton-tuzlanski/zakon-o-arhivskoj-djelatnosti` (15/00 with 2/02, 13/11 an
 - **Value keys**: `period_years_min` in čl. 24 and 25 (the material opens after that time) with `period_years_from_birth_min`; `deadline_years` for the handover (čl. 18); `period_years` for terms of office.
 - **References that do not fit**, each in the norm's `conditions`: čl. 15 st. 3 (the ruling is in čl. 16), čl. 57 st. 2 (the exam rule is čl. 58 st. 3).
 - Leads for the candidate search: `documentation/leads/mh-1715-archive-law.md`.
+
+## Zakon o pružanju besplatne pravne pomoći (MH-2945)
+
+Act: `canton-tuzlanski/zakon-o-pruzanju-besplatne-pravne-pomoci` (17/23; 197 norms). Conventions: `corpus/conventions/legal-profession.md`; the three cantons' laws side by side: `corpus/notes/canton-sarajevo.md`.
+
+- **Readings.** Čl. 14 st. 2: every status needs 'bez imovine u smislu … člana 16. stav (1)', a condition of each item. Čl. 43 st. 2 has a double negation, kept as printed. Čl. 50 st. 2: 'eventualno obavještava' is a `permission`.
+- **Leads, not findings**: čl. 13 st. 1 asks every beneficiary for a lack of funds, čl. 14 st. 2 the persons by status only for a lack of property; čl. 16 st. 1 and 4 give two tests of property; čl. 6 st. 1 does not
+  list the constitutional appeal and the application to the European Court, which čl. 7 st. 3 covers and čl. 21 st. 2 allows only after the Institute's own representation.

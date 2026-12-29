@@ -27,6 +27,17 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `person of poor means (osoba lošeg imovinskog stanja)`, `right to free legal aid (…)`. A paragraph that grants and refers in one sentence is two norms (the duty to return costs, the separate decision on it).
   - **Forms**: one norm for what the request states, one per attachment, one for each declaration; the applicant's and the household members' forms have their own addressee. Where a form asks for more than the Law, or words a condition otherwise,
     `conditions` says so and `refs` names the article of the Law. The declared income limit has the Law's keys (`income_limit_percent`, `income_base`), months of receipts `reference_months` with `period_from`, printed choices `count_options`.
+- Cantonal laws on free legal aid (MH-2945: Kanton Sarajevo 1/12, Zeničko-dobojski 1/14 with its two rulebooks of 2/14, Tuzlanski 17/23) use the canton's institute by its own name
+  (`Cantonal Institute for the Provision of Free Legal Aid (…)`, `Cantonal Legal Aid Institute (Kantonalni zavod za pravnu pomoć; …)`), also where the text says 'nadležni organ', which the
+  definitions make the institute; `director of the Institute (…)`, `legal aid representative (pravni zastupnik)`, `legal aid beneficiary (korisnik besplatne pravne pomoći)`, `applicant for legal aid
+  (podnosilac zahtjeva)`, `cantonal minister of justice and administration (…)`. `free legal aid (besplatna pravna pomoć)` and `right to free legal aid (…)` stand for forms, proceedings covered and
+  not covered, and exemption from fees; `this Law` for definitions and references.
+- **Who has the right by status** is a `permission` norm of that person ("has the right to free legal aid on the ground of status"), one per list item, with every further test (no other household members, no property,
+  placed in an institution, only in matters of that status) in `conditions`. `person of poor means (…)` is the addressee of the income test, a `definition`. Refusal and cancelling are `obligation` norms of the institute, one per ground.
+- Remedies keep their names: `appeal (žalba)`, `complaint (pritužba)`, `administrative dispute`. A power of attorney the representative cancels and one the beneficiary cancels are kept apart.
+- Value keys: `income_limit_percent`, `income_limit_percent_per_further_member`, `income_base` (a string: whose pay, which period), `period_days`, `increase_percent`, `experience_years_min`, `ects_min`, `reports_per_year`,
+  `office_days_per_month`, `kinship_degree_collateral_max`, `affinity_degree_max`, `days_after_publication`; on forms `form_number`, `width_cm`, `height_cm`, `count_columns`.
+- **Against the state law** (MH-2941, below): its income limit is `share_percent_max`, here `income_limit_percent`; its ground of refusal is a `prohibition` to approve, here an `obligation` to refuse. Compare them as the same rule.
 - Laws on notaries (MH-2020, the FBiH Zakon o notarima 45/02) use `notary (notar)`, `deputy notary (zamjenik notara)`, `acting notary (vršilac dužnosti notara)`,
   `notarial assistant (notarski pomoćnik)`, `professional associate (stručni saradnik)`, `Notary Chamber (Notarska komora)`, `cantonal administrative authority
   (kantonalni organ za upravu)` and, where the text names its head, `head of the cantonal administrative authority (rukovodilac …)`, `Federal Ministry of Justice`,

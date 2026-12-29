@@ -200,3 +200,23 @@ Acts: `canton-sarajevo/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imo
   form's data at once, before any check. Compare with the state data protection law of 2025; the decree (čl. 15 st. (3)) still cites the law 49/06, 76/11, 89/11.
 - Law čl. 1 st. (2) covers members of the household since 12/22; čl. 8 st. (2), 17 st. (1) b) and 18b st. (2) still name only close relatives. The form of 12/22 has a part on the household.
 - Decree čl. 8 st. (2), not changed by 19/22, still asks for 'imena lica' that gave a gift; the law since 12/22 (čl. 16 st. (1)) also for the names of institutions.
+
+## Zakon o pružanju besplatne pravne pomoći (MH-2945)
+
+Act: `canton-sarajevo/zakon-o-pruzanju-besplatne-pravne-pomoci` (1/12 with 26/14, 40/17, 19/23; 154 norms). Conventions: `corpus/conventions/legal-profession.md`.
+
+- **Readings.** Čl. 9 a) is two norms: a citizen with residence in the canton, and any other natural person with temporary residence anywhere in BiH. Čl. 28 st. 2 cites itself (st. 1 is meant) and čl. 30 st. 2 has a
+  double negation; both are kept as printed, the doubt in `conditions`. Where čl. 19 to 21 name no actor for the separate decision, the addressee is the director, because čl. 18 applies to it.
+- **The three laws side by side** (Sarajevo; Zeničko-dobojski, ZDK; Tuzlanski, TK), leads for a candidate search, not findings:
+
+| Question | Sarajevo | ZDK | TK |
+|---|---|---|---|
+| Status | enough alone, čl. 11 st. 1 | enough alone, čl. 13 | only without property, čl. 14 st. 2 |
+| Child | every child | every child | without parental care |
+| Income limit | 40% of the FBiH average net pay per member, previous year (čl. 13) | 30% of the canton's for one member, 10% for each further one (čl. 15) | 40% of the FBiH average per member, latest data (čl. 16) |
+| Property test | nothing to meet the costs from; the social protection law's (st. 1, 3) | nothing open to enforcement | both (st. 1, 4) |
+| Decision | 8 days, čl. 18 | 15 days, čl. 18 | 15 days, čl. 20 |
+| Remedy | appeal to the minister (8 days; 8 to decide), then administrative dispute | complaint to the Ministry (8 days; 8 to decide), čl. 20 | no appeal; administrative dispute |
+| Fees (takse) | exemption included, čl. 2 st. 3 | included, čl. 2 st. 3 | court and administrative fees not included, čl. 6 st. 3; none on the request, čl. 20 st. 3 |
+| Return of awarded costs | on the institute's request, no time limit, čl. 20 | not regulated | 30 days from finality, čl. 23 |
+| Representative's experience after or with the bar exam | 3 years, čl. 26 | director 5, assistant 3, čl. 30, 32 | 5 and 5, čl. 33, 35 |

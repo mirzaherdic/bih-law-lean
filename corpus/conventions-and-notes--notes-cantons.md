@@ -80,6 +80,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o arhivskoj djelatnosti (MH-2115) | `notes/canton-sarajevo.md` |
 | Zakon o radu u Kantonu Sarajevo (MH-2326) | `notes/canton-sarajevo.md` |
 | Register of officials' property (MH-2921) | `notes/canton-sarajevo.md` |
+| Zakon o pružanju besplatne pravne pomoći (MH-2945) | `notes/canton-sarajevo.md` |
 | Police officials law (MH-197) | `notes/canton-srednjobosanski.md` |
 | Zakon o prostornom uređenju and Zakon o građenju (MH-199) | `notes/canton-srednjobosanski.md` |
 | Zakon o unutarnjim poslovima (MH-773) | `notes/canton-srednjobosanski.md` |
@@ -115,6 +116,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o visokom obrazovanju: final articles of 16/22 and the earlier čl. 62 and 28 (MH-735) | `notes/canton-tuzlanski.md` |
 | Zakon o oružju i municiji (MH-1645) | `notes/canton-tuzlanski.md` |
 | Zakon o arhivskoj djelatnosti (MH-2134) | `notes/canton-tuzlanski.md` |
+| Zakon o pružanju besplatne pravne pomoći (MH-2945) | `notes/canton-tuzlanski.md` |
 | Ustav Tuzlanskog kantona (MH-2311) | `notes/canton-tuzlanski--constitution.md` |
 | Pravilnik o uvjetima za rad Kantonalne bolnice (MH-477) | `notes/canton-unsko-sanski.md` |
 | Pedagoški standardi i normativi za osnovno obrazovanje (MH-444) | `notes/canton-unsko-sanski.md` |
@@ -165,3 +167,4 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Ustav Zeničko-dobojskog kantona (MH-2312) | `notes/canton-zenicko-dobojski.md` |
 | Zakon o radu (MH-2326) | `notes/canton-zenicko-dobojski.md` |
 | Law on declaring officials' property (MH-2924) | `notes/canton-zenicko-dobojski.md` |
+| Free legal aid (MH-2945) | `notes/canton-zenicko-dobojski.md` |

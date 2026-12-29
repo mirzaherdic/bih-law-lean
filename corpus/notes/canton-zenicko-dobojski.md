@@ -311,3 +311,13 @@ Act: `canton-zenicko-dobojski/zakon-o-prijavljivanju-i-postupku-provjere-podatak
 - **Citing.** Čl. 2 has items a) to h) and no numbered paragraph. The Register is kept under čl. 6 st. (3), though čl. 18 st. (9) cites st. (5). Čl. 10 and čl. 12 st. (1) each list what is declared, in different words (insurance policies, and debts other than those to banks and financial organisations, only in čl. 12).
 - **Leads, not findings**: čl. 23 (a criminal offence with prison from six months to three years, in a cantonal law) against the Federation's competence and the FBiH criminal code; čl. 8 st. (8) and (9), čl. 11 st. (2) and čl. 13 st. (2) (a second 30 days) beside
   the fines of čl. 24 st. (1), of which only d) and g) wait for the second period; čl. 22 st. (2) (publication of all data of čl. 10) and čl. 10 st. (2) against the state law on personal data; čl. 6 st. (2) d) (data destroyed after five years).
+
+## Free legal aid (MH-2945)
+
+Acts: `canton-zenicko-dobojski/zakon-o-pruzanju-besplatne-pravne-pomoci` (1/14; 184 norms), `canton-zenicko-dobojski/pravilnik-o-obrascima-nacinu-vodjenja-i-sadrzaju-evidencija-o-pruzenoj-besplatnoj-pravnoj-pomoci` (2/14; 108 norms, forms
+included) and `canton-zenicko-dobojski/pravilnik-o-obavljanju-uredovnih-dana-kantonalnog-zavoda-za-pravnu-pomoc` (2/14; 9 norms). Conventions: `corpus/conventions/legal-profession.md`; the three cantons' laws side by side: `corpus/notes/canton-sarajevo.md`.
+
+- **Forms** are entries `Obrazac 1` to `Obrazac 8a` (`#obrazac-5a`): norms for what is filled in, the format and the columns. Entries in the registers that name no actor have the office-work employee of čl. 5 as addressee.
+- **Leads, not findings**: Obrazac 2 gives 8 days to decide, čl. 18 of the law 15; Obrazac 3 and 4 measure income by the pay in the Federation, per member and with the percentage left blank, čl. 15 st. 2 of the law by the pay in the
+  canton, 30% and 10%; the rulebook's čl. 14 and the law's čl. 21 st. 3 speak of a decision (rješenje) granting aid, čl. 18 names no form; čl. 20 opens only a complaint against a refusal and says nothing of an administrative dispute;
+  čl. 8 e) leaves out proceedings on immovable property, which čl. 7 covers as civil litigation.
