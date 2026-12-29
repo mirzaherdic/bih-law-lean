@@ -29,6 +29,20 @@ Part of `corpus/notes/state.md`, which names the other parts.
 - **Wording**: a translation with slips (list in `meta.json`); compare the English text before a finding rests on one word.
 - **Next**: norms in MH-2914, candidate search against the state law 12/25 in MH-2915. The amendments of 1999 are not extracted: not shown to be in force, and they only name the European Communities in procedural articles.
 
+## Economic and social rights, persons with disabilities, prevention of torture (MH-2872)
+
+- **Weight**: the Covenant on Economic, Social and Cultural Rights, the first protocol to the Civil Covenant and the torture prevention convention are in Aneks I of the BiH Constitution (tač. 8, 7, 11). The
+  disability convention is not: it binds as a ratified treaty.
+- **Kind of duty**: most of the Covenant (čl. 2 st. 1) and the social rights of the disability convention (čl. 4 st. 2) are to be reached step by step within the resources available. A domestic rule that gives
+  less is not for that reason a conflict; look at the parts that bind at once (no discrimination, free and compulsory primary schooling, čl. 13 st. 2 tač. (a), unions and strike, čl. 8; for persons with
+  disabilities legal capacity, čl. 12, liberty, čl. 14, voting, čl. 29).
+- **Addressee**: `state party`: 'država članica' in the Covenant and the protocols to both Covenants, 'država potpisnica' in the disability convention and its protocol, 'strana ugovornica' in the torture
+  prevention convention. The three protocols and the torture prevention convention mostly bind the Committee and the state towards it.
+- **Citing**: the Covenant's čl. 10 has a lead-in before '1.': cite st. 1 to 3 as printed. Disability convention: čl. 5 prints '2' without a stop; čl. 23 st. 1 has two points '(b)': cite the second as printed
+  third and say so. Points are '(a)', in the torture prevention convention 'a)'.
+- **Wording**: slips and phrases to compare with the authentic text are in each `meta.json`. In the Covenant čl. 12 st. 1 prints 'psihičko i mentalno' for 'physical and mental'.
+- **Next**: norms in MH-2938 (the Covenant and the first protocols to both Covenants) and MH-2939 (disability, torture prevention); each files its candidate search.
+
 ## Convention on the Elimination of Discrimination against Women (MH-2873)
 
 - **Norms**: all 30 articles (134 norms), written by hand in `scripts/corpus/human_rights_treaties_norms.txt` (change them there and run the `.py` of the same name; the norms on maternity are those of MH-1970).

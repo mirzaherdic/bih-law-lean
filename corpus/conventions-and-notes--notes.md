@@ -36,6 +36,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o primjeni Rimskog statuta (MH-2822) | `notes/state--criminal-law.md` |
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `notes/state--human-rights.md` |
 | Convention 108 on personal data and its protocols (MH-2853) | `notes/state--human-rights.md` |
+| Economic and social rights, persons with disabilities, prevention of torture (MH-2872) | `notes/state--human-rights.md` |
 | Convention on the Elimination of Discrimination against Women (MH-2873) | `notes/state--human-rights.md` |
 | Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u UIO (MH-1848) | `notes/state--indirect-taxation.md` |
 | Zakon o slobodnim zonama u BiH (MH-2242) | `notes/state--indirect-taxation.md` |

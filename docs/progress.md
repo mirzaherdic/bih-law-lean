@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2872 · Ingested the Covenant on Economic, Social and Cultural Rights with its Optional Protocol, the First Optional Protocol to the Civil Covenant, the disability convention with its protocol and the European torture prevention convention (6 acts, 158 articles); lint finds no error; extractions filed as MH-2938, MH-2939
 - 2026-12-29 · MH-2878 · Ten cantonal constitutions, techniques left open: 5 candidates (BIH-3967 to 3971: war crimes bars in Kanton 10 and Posavina, founding of courts in HNK and ŽZH, supervision of investigations in ŽZH); joint compliance proved for eight constitutions (BihLaw.Collective.CantonalConstitutions); amendment lint run forward on six constitutions from their first text (scripts/lint/constitution_base.py), no new defect; certify batch MH-2940.
 - 2026-12-29 · MH-2864 · Ingest: four by-laws of the Central Election Commission of BiH of 2026 on voting, complaints, ballots and the counting centre (32/26, 56/26, 60/26, 66/26, 74/26; 210 articles); none settles a tied vote (BIH-0533, BIH-2298 stay open, MH-2866 brings the mandates instruction); 2 lint entries; extraction filed as MH-2919.
 - 2026-12-29 · MH-2873 · Extracted the whole Convention on the Elimination of Discrimination against Women: 134 norms (6 before), coverage complete, norms_partial cleared. Candidate search filed as MH-2934
