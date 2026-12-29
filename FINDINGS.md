@@ -47170,7 +47170,7 @@ As BIH-1862 (Hercegovačko-neretvanski kanton), 3266 (Kanton 10) and 3276 (Posav
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **188** · reference to a deleted provision: **46** · repeated word: **70**
+Total: broken reference to another act: **3** · broken internal reference: **189** · reference to a deleted provision: **46** · repeated word: **70**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -47738,6 +47738,12 @@ broken internal reference: 1
 repeated word: 1
 
 - LINT-00033 (probable, repeated word) čl. 6: “i i”. 'i i' in čl. 6 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihPravilnikODodjeljivanjuIdentifikacionihBrojevaRegistraci.lint_00033`
+
+### corpus/fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo
+
+broken internal reference: 1
+
+- LINT-00498 (certain, broken internal reference) čl. 50: “članom 72. stav (1) tačka u) ovog Pravilnika” → čl. 72 st. 1 tač. u. fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo čl. 72 st. 1 lists 9 lettered points (a, b, c, d, e, f, g, h, i) and no point u. Lean: `BihLaw.Lint.Generated.FbihPravilnikOKucnomReduKaznenoPopravnogZavodaPoluotvorenogT.lint_00498`
 
 ### corpus/fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite
 

@@ -1,0 +1,21 @@
+[
+ {
+  "id": "LINT-00498",
+  "category": "broken_internal_ref",
+  "act": "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo",
+  "article": "čl. 50",
+  "quote": "članom 72. stav (1) tačka u) ovog Pravilnika",
+  "target": "čl. 72 st. 1 tač. u",
+  "target_act": "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo",
+  "target_article": "čl. 72",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "u"
+  },
+  "evidence": "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo čl. 72 st. 1 lists 9 lettered points (a, b, c, d, e, f, g, h, i) and no point u.",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.FbihPravilnikOKucnomReduKaznenoPopravnogZavodaPoluotvorenogT.lint_00498",
+  "found_in": "MH-2909"
+ }
+]

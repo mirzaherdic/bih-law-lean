@@ -11,6 +11,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/fbih--environment.md`: environment, air, water, waste, noise, hunting, fishing, veterinary law, advocates, civil procedure, notaries, national monuments.
 `corpus/sources/fbih--business.md`: banking, companies, procurement and concessions.
 `corpus/sources/fbih--insolvency.md`: bankruptcy and liquidation.
+`corpus/sources/fbih--prisons.md`: house rules of single prisons.
 `corpus/sources/fbih--criminal-law-and-registers.md`: criminal law and procedure, misdemeanours, family, names, registers, citizenship.
 `corpus/sources/fbih--pardon-amnesty-and-witnesses.md`: witness protection, pardon, amnesty, the register of sexual offenders against children.
 `corpus/sources/fbih--confiscation.md`: confiscation of the proceeds of crime, suppression of corruption and organised crime.

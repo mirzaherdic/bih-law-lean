@@ -48,7 +48,7 @@ Left out: fees of the commissioners for work for the common good (6/16) and of t
 | Compensation for unfounded detention (procedure law čl. 436) | Government decree 6/13, am. 70/13, 7/21, 85/26 | `http://www.fbihvlada.gov.ba/bosanski/zakoni/2013/uredbe/4.html` and `18.html`; **7/21 and 85/26 only as titles** in the registers of 2021 and 2026 | MH-2908 |
 | House rules in detention | 57/03, 93 articles, am. 104/24 | `https://kpzptsa.gov.ba/file/pravilnik/6`; **104/24 none** | MH-2908 |
 | Electronic monitoring (house imprisonment, leave, conditional release) | 11/12, 18 articles | `https://kpzptsa.gov.ba/file/pravilnik/5`; the gazette's page in Croatian: `https://pravosudje.ba/vstvfo-api/vijest/download/126372` | MH-2908 |
-| House rules of a prison (execution law čl. 100), one per prison | Sarajevo, October 2024, 110 articles; Zenica, 7. 12. 2017, 211 articles | `https://kpzptsa.gov.ba/file/pravilnik/4`; `https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf`. Tuzla's site has none; the sites of Mostar, Bihać, Orašje and Busovača did not answer | MH-2909 |
+| House rules of a prison (execution law čl. 100), one per prison | Sarajevo, October 2024, 110 articles; Zenica, 7. 12. 2017, 211 articles | `https://kpzptsa.gov.ba/file/pravilnik/4`; `https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf`. Tuzla's site has none; the sites of Mostar, Bihać, Orašje and Busovača did not answer | MH-2909 (ingested) |
 | Criteria for assignment to prisons | 29/21 | none | none |
 | Clothing, discipline, solitary confinement | 15/99 | none; the two house rules above repeat much of its procedure | none |
 | House detention with electronic monitoring (procedure law čl. 144e) | 92/21, am. 24/25 | none | none |
