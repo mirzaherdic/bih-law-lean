@@ -177,6 +177,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Pravilnik o kancelarijskom poslovanju (MH-1373) | `notes/fbih--office-work-and-archives.md` |
 | Zakon o arhivskoj građi (MH-2105) | `notes/fbih--office-work-and-archives.md` |
 | Decrees on archival work and on the archivist exam (MH-2114) | `notes/fbih--office-work-and-archives.md` |
+| Witness protection, pardon, register of sexual offenders with its rulebook, three amnesties (MH-2896) | `notes/fbih--pardon-amnesty-and-witnesses.md` |
 | Zakon o prostornom planiranju i korištenju zemljišta na nivou FBiH (MH-501) | `notes/fbih--property-and-planning.md` |
 | Zakon o šumama and Uredba o šumama (MH-699) | `notes/fbih--property-and-planning.md` |
 | Naputak o načinu obračunavanja … naknada za zaštitu i unaprjeđenje šuma (MH-705) | `notes/fbih--property-and-planning.md` |

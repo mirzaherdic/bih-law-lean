@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2896 · Extracted 392 norms of seven FBiH acts (witness protection, pardon, register of sexual offenders against children with its rulebook and forms, three amnesties); every paragraph and list item linked. Search: MH-2897.
 - 2026-12-29 · MH-2885 · Ingested the RS law on free legal aid 67/20 with 67/26 (51 articles) and the law on the Office for legal aid of Brčko 19/07 with 23/19 (53 articles); lint found no errors; rulebook RS 39/21 recorded as unavailable; follow-ups MH-2943 (norms) and MH-2944 (search).
 - 2026-12-29 · MH-2882 · Norms of the state laws on the protection of witnesses (86), the witness protection programme (164) and the transfer of cases from the ICTY (33): 283 in all, every paragraph and list item linked; conventions and leads recorded, no findings (candidate search already filed).
 - 2026-12-29 · MH-2888 · Extracted the norms of the RS laws on the confiscation of property derived from crime (65/18: 382) and on the suppression of corruption, organised and economic crime (39/16, 91/17: 138), every paragraph and list item linked; leads for MH-2890 in corpus/notes/rs--criminal-law.md
