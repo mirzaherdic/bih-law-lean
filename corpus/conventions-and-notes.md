@@ -106,6 +106,8 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Nature protection laws (MH-1652, the FBiH Zakon o zaštiti prirode 66/13) | `conventions/environment.md` |
 | A lead-in that fines a natural and a legal person with different amounts (MH-1652) | `conventions/environment.md` |
 | Value keys of nature protection laws (MH-1652) | `conventions/environment.md` |
+| Nature protection law of RS (MH-2902, 49/24) | `conventions/environment.md` |
+| Its fines (MH-2902) | `conventions/environment.md` |
 | Anti-discrimination law (MH-1788, the state Zakon o zabrani diskriminacije) | `conventions/equality.md` |
 | Rulebook on data on discrimination (MH-1791, 51/23) | `conventions/equality.md` |
 | State law on gender equality (MH-2331, 32/10) | `conventions/equality.md` |

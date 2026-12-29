@@ -87,3 +87,9 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
 - Value keys of nature protection laws (MH-1652): `trees_percent` (dead and old trees left standing), `pool_ha_min_exclusive`, `marsh_ha_min_exclusive`, `riparian_belt_m`,
   `length_m_min_exclusive`, `depth_m_max`, `rounds_max`, `period_months_max`, `period_days_min`, `plan_years`, `ects_min`, `experience_years_min`,
   `document_age_days_max`, `inspection_deadline_days` (the commission's own time limit, a condition of the claim), `deadline_date`.
+- Nature protection law of RS (MH-2902, 49/24) uses the general addressees and those of MH-1652 where they fit, and: `Ministry (Ministarstvo za prostorno uređenje, građevinarstvo i ekologiju)`, `Institute
+  (Republički zavod za zaštitu kulturno-istorijskog i prirodnog nasljeđa)`, `manager of the protected area (Upravljač)`, `body competent to declare the protected area (nadležni organ, čl. 60)`, `project developer
+  (nosilac projekta)`, `legal person, entrepreneur or natural person`, `guard of the protected area (čuvar)`, `expert or scientific institution`. A passive sentence that names nobody has the condition "the text names no actor".
+  "Allowed only", "on the basis of a permit" are a `prohibition` of the rest. A decision that is final but open to an administrative dispute gives two norms: no appeal (`prohibition`), the dispute (`permission`).
+- Its fines (MH-2902): one norm per offence for the legal person; the paragraphs that fine the responsible person, the entrepreneur and the natural person for the same offences are one norm each, with the offences in `action` and `refs`.
+  Value keys: `ban_min_days`, `ban_max_months` (protective measure), `period_days` (public inspection), `period_years_max`, `date_annual`, `speed_kmh_min_exclusive`, `copies`, `rounds_max`.
