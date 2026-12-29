@@ -123,10 +123,6 @@ RULEBOOK = {
     # the annexes ingested from 29/12, with the line that opens each; Прилог број 1 (general subjects) was replaced by
     # 80/14 and again by 83/15 and is not ingested
     "annexes": [(n, f"Прилог број {n}.") for n in range(2, 15)],
-    "norms_partial": (
-        "MH-580: every article has its norms; of the annexes only the practical-training qualification for the "
-        "occupation car mechanic in Prilog 5 (row 2) is extracted, for candidate BIH-0320. The other rows of Prilog 2-14 "
-        "are not extracted (coverage.py leaves annex entries out)."),
     "corrections": [
         # a justified last line whose letters the gazette spaces apart (syllable_spaces keeps them)
         ("министар просвјете и култ у р е д о н о с и", "министар просвјете и културе доноси"),
@@ -164,6 +160,7 @@ RULEBOOK = {
         "ветеринар Практична настава'), the line is kept as it comes. Occupation names broken over several lines in "
         "their narrow column ('ТЕХНИЧАР / ЕЛЕКТРО- / ЕНЕРГЕТИ- / КЕ') stay so. Прилог број 1 (general-education "
         "subjects, čl. 4) is not ingested: it was replaced by 80/14 and again by 83/15, and no candidate needs it.",
+        "Annexes, checked in MH-3013: the glyph of 'џ' in the fonts of 29/12 was read as 'ў' ('менаўер', 'Менаўмент' in Prilog 11 and Prilog 12) and is now read as 'џ' (glyph_char: the font has no U+045D); corrected in the entries by hand, as the Wayback Machine refused the PDF (HTTP 429) on 2026-12-29. Prilog 14 keeps, between two rows of occupation 1, a notice of the Republički zavod za statistiku printed on the same gazette page ('Републички завод за статистику' to 'Др Радмила Чичковић, с.р.'): it is not part of this rulebook and has no norm.",
         "Language as published: ijekavian, Cyrillic.",
     ],
 }
@@ -206,12 +203,12 @@ def glyph_char(name: str) -> "str | None":
     m = re.fullmatch(r"g(\d+)", name)
     if m:   # Times New Roman glyph ids
         n = int(m.group(1))
-        if 556 <= n <= 569:
-            return chr(0x400 + n - 555)
+        if 556 <= n <= 569:   # the font has no U+040D and U+045D: Ў, Џ and ў, џ follow Ќ and ќ (MH-3013)
+            return "ЎЏ"[n - 568] if n >= 568 else chr(0x400 + n - 555)
         if 570 <= n <= 633:
             return chr(0x410 + n - 570)
-        if 634 <= n <= 648:
-            return chr(0x451 + n - 634)
+        if 634 <= n <= 647:
+            return "ўџ"[n - 646] if n >= 646 else chr(0x451 + n - 634)
         return None
     if re.fullmatch(r"uni[0-9A-F]{4}", name):
         return chr(int(name[3:], 16))

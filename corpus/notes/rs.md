@@ -261,3 +261,16 @@ The text is 59/03 with nine amending laws applied by hand; sources: `corpus/sour
   - čl. 90 st. 3 sends to the conditions of čl. 69 st. 4, rewritten by 57/12;
   - čl. 43 st. 6 cites 'st. 32. do 54. ovog člana' in an article of six paragraphs (LINT-00354, LINT-00355; the FBiH law has 3 to 5);
   - čl. 231a postpones the application of čl. 231 until special laws are passed, čl. 229a the enforcement of claims on budgets from 1992 to 1996.
+
+## Правилник о врсти стручне спреме наставника … у средњим техничким и средњим стручним школама (MH-3013)
+
+Acts: `rs/pravilnik-o-vrsti-strucne-spreme-nastavnika-i-strucnih-saradnika-u-srednjim-tehnickim-i-srednjim-strucnim-skolama`
+
+- **Annexes 2 to 14**: 945 norms, one per row (occupation, subject) and, where a row divides the subject (theory, exercises; module; occupation of a group), one per part. They cite the
+  annex (`Prilog 6`, `#prilog-6.12`), as the subject rows have no numbers; `permission`, the qualifications in `action` as printed, the occupation in the first condition. `scripts/corpus/rs_teacher_qualifications_norms.py`
+  writes them: rerun it after a rebuild. `#prilog-5` (MH-580) is kept by hand.
+- **How the rows were read**: from the text lines, not the drawn table (the PDF could not be fetched again). An occupation ends with its practical training, or where its first subject comes again. Each printed name
+  falls inside the rows so read, and no subject comes twice in one occupation.
+- **No norm**: the statistics office's notice inside Prilog 14 (another act on the same page), column headings, a second 'Практична настава' in Prilog 5. Prilog 1 (general subjects) is not in the corpus.
+- **Leads, not findings**: the same qualification is printed twice in one row at `#prilog-2.11`, `#prilog-3.69`, `#prilog-3.70`, `#prilog-6.74`, `#prilog-10.90`, `#prilog-12.57`, `#prilog-13.125`. The same subject has different lists for
+  different occupations. Čl. 19: the order of a list is no priority; čl. 20, 20a and 21 admit other teachers.

@@ -151,9 +151,7 @@ def read(source: dict, slug: str, offline: bool) -> list[str]:
     with contextlib.redirect_stderr(io.StringIO()):
         if source.get("outline"):
             return outline_text.checked_lines(raw, HERE / "outline_glyphs" / source["outline"])
-        lines = pdf_text.pdf_lines(glyph_names_fixed(raw) if source.get("glyphs") else raw)
-    # glyph_names_fixed() reads the glyph of 'џ' in this font as 'ў'
-    return [x.replace("ў", "џ") for x in lines] if source.get("glyphs") else lines
+        return pdf_text.pdf_lines(glyph_names_fixed(raw) if source.get("glyphs") else raw)
 
 
 def between(lines: list[str], start, end: str) -> list[str]:
