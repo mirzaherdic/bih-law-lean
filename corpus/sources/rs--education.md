@@ -1,0 +1,126 @@
+# Sources: Republika Srpska: education laws and bylaws, academic titles, scientific research and innovation
+
+Part of `corpus/sources/rs.md`, which names the other parts; moved here word for word.
+
+## Education bylaws (MH-143)
+
+The Ministry's PDFs are its own copies of the signed acts (a cover page, the act, its signature, then forms and the
+explanatory statement), with a clean Cyrillic text layer; they are not gazette pages, and the gazette texts (login
+needed) could not be compared. The Ministry's page still links some acts the gazette lists as replaced, so each act's
+currency was checked in the act lists, not on the page.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| rs | Правилник о оцјењивању ученика у настави и полагању испита у средњој школи (Minister; Zakon o srednjem obrazovanju i vaspitanju čl. 78 st. 11) | 24/19 | Ministry's copy | **Ingested** (48) |
+| rs | Правилник о поступку за пријем у радни однос у средњој школи и начину бодовања критеријума за пријем (čl. 108 st. 5) | 24/19 | Ministry's copy | **Ingested** (25) |
+| rs | Правилник о упису и начину полагања испита ванредних ученика (čl. 98 st. 5) | 98/19 | Ministry's copy | **Ingested** (15) |
+| rs | Правилник о начину образовања ученика у дуалном систему образовања и практичној настави код послодавца (čl. 46 st. 5) | 5/24 (the earlier rulebook 65/19, 12/21 is not repealed by name) | Ministry's copy | **Ingested** (20); form not ingested |
+| rs | Правилник о поступку спровођења стручно-педагошког надзора у средњој школи (čl. 166 st. 4) | 6/21 | Ministry's copy | **Ingested** (13) |
+| rs | Правилник о садржају и начину полагања матурског испита у гимназији (čl. 80 st. 12) | 34/25 | Ministry's copy | **Ingested** (37) |
+| rs | Правилник о стандардима рада наставника и стручних сарадника у средњој школи (čl. 105 st. 6) | 75/23 | Ministry's copy | **Ingested** (13); Прилог 1 not ingested |
+| rs | Правилник о упису ученика у први разред средњих школа (čl. 63 st. 12) | 31/19, amended 36/25 and 36/26 | Ministry's copy of 31/19 only; the two amending rulebooks were not found (Ministry's folders, web search) | **Not ingested** (it would be out of date) |
+| rs | Правилник о полагању стручног испита у средњој школи (čl. 112) | 66/21 (it replaced 26/19), amended 89/26 | The Ministry posts only the 2019 rulebook (26/19), labelled as current | **Not ingested** (66/21 and 89/26 not found) |
+| rs | Правилник о садржају и начину вођења Регистра средњих школа (čl. 23 st. 4) | 70/23 | Ministry's copy without number and date in its signature line (an unsigned version) | Not ingested |
+| rs | Правилник о садржају и начину полагања завршног и матурског испита у средњим стручним и техничким школама, … у музичким школама; Правилник о условима и поступку избора и разрјешења директора средње школе (8/24); Правилник о садржају и начину вођења документације … у средњој школи (58/24 amends it); Правилник о 40-часовној радној седмици у средњој школи (three amendments); Правилник о нормативима и стандардима за финансирање средњих школа (with a correction); Уредба о педагошким нормативима за средње образовање и васпитање; Правилник о стручним профилима и звањима наставника … у гимназији (mostly a table) | 34/25 and others | Ministry's page (most) | Left for the follow-up issue |
+| rs | Bylaws of the Zakon o osnovnom vaspitanju i obrazovanju 81/22 (e.g. директора основне школе 70/23, школског одбора 72/23, наставни план и програм 74/23, 77/24, 112/25, стручни испит у основној школи 103/26) and of the Zakon o visokom obrazovanju 67/20 | 2023–2026 | The Ministry's folders hold mostly the bylaws of the repealed primary law 44/17 and of the old higher-education law; higher education moved to the Ministry for Scientific-Technological Development and Higher Education | Left for the follow-up issue |
+
+## Preschool and adult education laws (MH-418)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| rs | Zakon o obrazovanju odraslih (111/21; repealed 59/09, 1/12) | National Assembly, `/la/akti/usvojeni-zakoni/zakon-o-obrazovanju-odraslih-0` (`Zakon. o obrazovanju odraslih_la.zip`, DOCX; `--word-numbering`). Gazette page 11 of 111/21 (čl. 50 st. 2–55) in the RS Ministry of the Interior's PDF of the Zakon o dopunama Zakona o republičkoj upravi (mup.vladars.rs, Wayback 20240714110116); the Ministry of Education and Culture's copy of the law (vladars.rs `PAO/PublishingImages/Pages/Srednje_obrazovanje/Закон о образовању одраслих.pdf`, Wayback 20260113134836, 7 pages) has no text layer and no filled outlines `render_outlines.py` can draw | **Ingested** (MH-418); čl. 1 to čl. 50 st. 1 not checked against the gazette |
+| rs | Zakon o predškolskom vaspitanju i obrazovanju (100/25, 59/26; 100/25 replaced the law 79/15, 63/20, 64/22) | National Assembly, `/la/akti/usvojeni-zakoni/zakon-o-predskolskom-vaspitanju-i-obrazovanju-0` (`lat_zakon_o_predskolskom_vaspitanju_i_obrazovanju.zip`; Cyrillic `/ci/…/zakon_o_predskolskom_vaspitanju_i_obrazovanju.zip`), both legacy `.doc`, and 59/26 (`/akti/javna_rasprava/Zak o izmj i dop Zak o predskol vaspit.zip`, DOCX). Gazette page of 100/25 (issue pages, Cyrillic, text layer): Savez sindikata RS, `savezsindikatars.org/wp-content/uploads/2026/07/zakon-o-predskolskom-25.pdf` (the file moved from `/2025/11/`; the site's WordPress media list, `/wp-json/wp/v2/media?search=predskol`, finds it); its text layer runs the words of three lines together (`rs_education` `layer_fixes`). The Ministry's copies on vladars.rs (`PAO/PublishingImages/Pages/Predskolsko_Obrazovanje/`) are unreachable, not in the Wayback Machine for 2025–2026, and Save Page Now fails on them. No gazette page of 59/26 was found | **Ingested** (MH-423): `scripts/corpus/rs_education.py`, the .doc's 142 Word list numbers taken from the gazette page (the same numbers the .doc's own list tables give, read as a check in MH-423), 3 words and 2 commas corrected to the gazette; 59/26 checked against its adopted text only |
+
+## Education bylaws, part 2 (MH-420)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| rs | Правилник о садржају и начину полагања завршног и матурског испита у средњим стручним и техничким школама (čl. 80 st. 12) | 34/25 | Ministry's copy (page 'Средње образовање', Wayback) | **Ingested** (36: the copy numbers čl. 1–37 and has no 'Члан 21.'; čl. 26 cites čl. 21, LINT-00071) |
+| rs | Правилник о садржају и начину полагања матурског испита у музичким школама (čl. 80 st. 12) | 34/25 | Ministry's copy | **Ingested** (34) |
+| rs | Правилник о садржају и начину вођења документације и евиденције и обрасцима јавних исправа у средњој школи (čl. 151 st. 5) | 71/19, amended 58/24 | Ministry's copies of both | **Ingested** (37), 58/24 applied (10 edits); forms not ingested |
+| rs | Правилник о упису ученика у први разред средњих школа (čl. 63 st. 12) | 31/19, amended 36/25 and 36/26 (act lists) | Ministry's copy of 31/19 only; no copy of 36/25 or 36/26 in the Ministry's folders (CDX), on its pages, on rpz-rs.org or found by web search | **Not ingested** (it would be out of date) |
+| rs | Правилник o полагању стручнoг испита у средњој школи (čl. 112) | 66/21 (it replaced 26/19), amended 89/26 (act lists) | The Ministry posts only 26/19 (labelled current); its exam page (capture of 1 October 2026) links schedules and decisions, not the rulebook; no copy found elsewhere | **Not ingested** (neither 66/21 nor 89/26 found) |
+| rs | Правилник о условима и поступку избора и разрјешења директора средње школе | 8/24 (act lists) | Not linked on the Ministry's page; no copy in its folders or found by web search | **Not ingested** (not found) |
+| rs | Правилник о садржају и начину вођења Регистра средњих школа (čl. 23 st. 4) | 70/23 (act lists) | Ministry's copy without number and date in its signature line (an unsigned version); no signed copy or gazette page found | **Not ingested** |
+| rs | Правилник о условима и поступку избора и разрјешења директора основне школе; Правилник о раду и поступку избора и разрјешења чланова школског одбора (Zakon o osnovnom vaspitanju i obrazovanju 81/22) | 70/23; 72/23 (act lists) | The Ministry's page 'Основно образовање' (capture of 12 August 2025) links PDFs of both titles (which versions they hold could not be read); vladars.rs refuses connections and the Wayback Machine holds no copy of either PDF (CDX and its availability API) | **Not ingested** (not readable); the other primary bylaws it links are of the repealed law 44/17 or older |
+| rs | Правилник о 40-часовној радној седмици у средњој школи (82/21; amended 74/22, 70/23, 80/25); Правилник о нормативима и стандардима за финансирање средњих школа (109/23; Исправка 5/24); Уредба о педагошким нормативима за средње образовање и васпитање | — | Ministry's page (copies of most) | Not in this issue's list; ingested by MH-427 (below) |
+
+## Education bylaws, part 3 (MH-427)
+
+The RS secondary-school bylaws the Ministry of Education and Culture posts with their amendments, which MH-420 left
+(above); recipe `scripts/corpus/education_bylaws.py`. Searched on 2026-12-16: the Ministry's page 'Средње образовање'
+(`mpk/PAO/Pages/Srednje_obrazovanje.aspx`, Wayback capture of 13 January 2026), which links all seven files; the Wayback
+Machine's CDX for each file on vladars.rs and www.vladars.net (one capture each on vladars.rs, of 13 January 2026; the
+base rulebook and 74/22 also on www.vladars.net, 2023); and the act lists of Službeni glasnik Republike Srpske 2010–2026
+(`gazette_toc.py --gazette rs`, patterns '40-CASOVN', '40 CASOVN', 'FINANSIRANJE SREDNJIH', 'NORMATIV.*SREDNJ', 'PEDAGOSKIM
+NORMATIVIMA' for 2015–2026 and 'PEDAGOSKIM NORMATIVIMA', 'PEDAGOSKIM STANDARDIMA', '40-CASOVN', 'FINANSIRANJ.*SREDNJIH' for
+2010–2014; issues listing no act with no conclusive PDF unchecked: 2010/045, 048, 051, 130, 2012/050, 080, 108, 2014/039,
+105, 2016/075, 099, 2018/055, 110, 2020/113, 2021/003, 2022/116, 2024/074, 104). vladars.rs refuses connections from the
+runner, so only archived copies could be read.
+
+The two rulebooks are the Ministry's own copies of the acts (a cover page, cut off; the financing rulebook also its
+explanatory statement, cut off), with a Cyrillic text layer; not gazette pages. The Uredba's file is a copy of the gazette
+pages themselves, printed with 'Microsoft: Print To PDF', every glyph drawn as an outline in blocks of whole words (so
+`outline_text.py`, which needs one glyph per block, does not read it) and no text layer; it was transcribed by hand from
+renderings (`render_outlines.py`, `scripts/corpus/transcribed/`), not machine-checked.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| rs | Правилник о 40-часовној радној седмици у средњој школи (Minister; Zakon o srednjem obrazovanju i vaspitanju čl. 114 st. 4) | 82/21, amended 74/22, 70/23, 80/25 (act lists: 10. 9. 2021, 5. 8. 2022, 8. 8. 2023, 16. 9. 2025) | Ministry's copies of all four (page 'Средње образовање', Wayback); the copy of 70/23 is unsigned ('Број: МИНИСТАР Датум:', no number or date) | **Ingested** (26, čl. 13 deleted by 74/22), the three amendments applied (15 edits). Article headings written 'Члaн' with a Latin 'a' (three of them open a page, which `pdf_text.py` would drop as running headers): read with `latin_a_lines` and corrected; the other 1 056 mixed-script words kept as published and counted in the notes |
+| rs | Правилник о нормативима и стандардима за финансирање средњих школа (Minister; čl. 158 st. 7) | 109/23 (19. 12. 2023), Исправка 5/24 (19. 1. 2024) | Ministry's copies of both; the rulebook's copy is unsigned (no number or date) but has '3.' in čl. 11 st. 1–3 where the Исправка says the published text has it, so it is the published text | **Ingested** (38), the Исправка applied (3 edits) |
+| rs | Уредба о педагошким нормативима за средње образовање (Government; Zakon o srednjem obrazovanju i vaspitanju 74/08 čl. 14 st. 4) | 4/11 (21. 1. 2011); no amending act and no new decree in the act lists 2010–2026 | Gazette pages 1–2 posted by the Ministry (the file named '… за средње образовање и васпитање') | **Ingested** (16), transcribed by hand. Still applied: the 2018 law requires a new Уредба о педагошким нормативима за средње образовање и васпитање (čl. 16 st. 2, čl. 172 st. 1) and until then applies bylaws of the law 74/08 not contrary to it (čl. 175); none was adopted. The tables of norms (čl. 10, 11 st. 2) were left for a separate publication, not in the gazette |
+| rs | Уредба о педагошким стандардима за средње образовање (Government) | 5/10, amended 76/11, 70/13, 120/14 (act lists) | Not looked for (named in čl. 3 st. 2 of the Uredba above) | Not ingested: outside this issue |
+
+## Rulebook on election to academic titles (MH-484)
+
+The RS Правилник о условима за избор у научно-наставна, умјетничко-наставна, наставна и сарадничка звања, the rulebook the
+minister adopts under the Zakon o visokom obrazovanju čl. 87 st. 1 and from whose entry into force čl. 138 st. 3 applies the
+law's minimum conditions for election (čl. 81–85). Recipe: `scripts/corpus/education_bylaws.py` (the act `pravilnik-o-uslovima-za-izbor-…`).
+Searched on 2026-12-17: act lists of Službeni glasnik Republike Srpske 2020–2026 (`gazette_toc.py --gazette rs --from 2020
+--to 2026`, patterns 'IZBOR U NAUCNO', 'SARADNICKA ZVANJA', 'IZBOR U ZVANJ', 'KATEGORIZACIJ.*CASOPIS', 'VISOKOM
+OBRAZOVANJU'; 850 issues, not conclusive: 2020/113, 2021/003, 2022/116, 2024/074, 104); web searches for each title (Latin and
+Cyrillic) and gazette number; the Wayback Machine's CDX for the Ministry's folder (`…/Ministarstva/mnrvoid/`: 14 captures,
+none of the rulebooks; the Archive answered 'Temporarily Offline' to part of the requests). vladars.rs was not tried again
+(it refuses the runner, MH-420).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| rs | Правилник о условима за избор у научно-наставна, умјетничко-наставна, наставна и сарадничка звања (first rulebook; Minister for Scientific-Technological Development, Higher Education and Information Society) | 2/22 (17. 1. 2022) | Only a copy in the style of a commercial consolidation ('("Сл. гласник РС", бр. 2/2022)', no enacting sentence or signature) on the site of the University of Bijeljina (ubn.rs.ba), not an official source; its čl. 9 there reads 'ступа на снагу осмог дана од дана објављивања' | **Not ingested** (no official copy); repealed by 69/23 čl. 40 |
+| rs | Правилник о условима за избор у научно-наставна, умјетничко-наставна, наставна и сарадничка звања (Minister; Zakon o visokom obrazovanju čl. 87 st. 1) | 69/23 (2. 8. 2023) | Gazette pages of issue 69/23 (acts 1702–1707, text layer) posted by the Faculty of Orthodox Theology of the University of East Sarajevo (`bogoslovski.ues.rs.ba/wp-content/uploads/2024/02/Sluzbeni-glasnik-RS-69-23-…pdf`) | **Ingested** (41), 53/24 applied (4 edits) |
+| rs | Правилник о измјенама и допунама Правилника о условима за избор … (Minister for Scientific-Technological Development and Higher Education) | 53/24 (18. 6. 2024) | The Ministry's signed copy (number and date) posted by the University of East Sarajevo (`ues.rs.ba/wp-content/uploads/2025/09/13.1.-Pravilnik-o-izmjenama-izbor-u-zvanja.pdf`); no gazette page found | Applied to 69/23 |
+| rs | The same acts in English and a consolidated text of 69/23 with 53/24 | — | University of East Sarajevo (translations, 2026) and ubn.rs.ba (consolidation in the style of a commercial database) | Not used as text; the ingested text was compared with the ubn.rs.ba consolidation word for word only to look for reading errors (it agrees except where that copy drops the hyphen of a compound broken at a line end) |
+
+## Texts for education candidates BIH-0317, BIH-0318, BIH-0320 (MH-580)
+
+Recipe: `scripts/corpus/rs_education_witnesses.py`. Searched on 2026-12-18.
+
+| Act | Gazette | Source | Status |
+|---|---|---|---|
+| Zakon o zapošljavanju stranih državljana i lica bez državljanstva | 24/09, 117/11, 56/22 | National Assembly adopted texts of 24/09 and 56/22 (legacy .doc in ZIPs); 117/11 has no Assembly page and was read from the copy of its gazette page in FAOLEX (faolex.fao.org/docs/pdf/bih205511.pdf, UN FAO, free), the only copy found, which 56/22 confirms | **Ingested** (MH-580), 18 articles, 76 norms |
+| Правилник о врсти стручне спреме наставника и стручних сарадника у средњим техничким и средњим стручним школама | 29/12, 80/14, 83/15 | gazette pages linked from the Ministry of Education and Culture's page 'Средње образовање' (vladars.rs, through the Wayback Machine; the CDX of `…/Ministarstva/mpk/` from both hosts) | **Ingested** (MH-580): articles and Prilog 2–14; Prilog 1 not ingested |
+| Krivični zakonik Republike Srpske | 64/17 … 78/26 | Assembly adopted texts (64/17 and amendments, 92/25 not found); BiH Prosecutor's Office copies (tuzilastvobih.gov.ba) | **Not ingested** here: about 410 articles with ten amending laws and Constitutional Court decisions, too big for this issue; filed as MH-584, which ingested GLAVA XI, XII, XIV, XV, XVI and XXV (see "RS Criminal Code, chapters for BIH-0318 (MH-584)"; 92/25 is the Zakon o prestanku važenja zakona) |
+
+Notes for later sessions:
+
+- vladars.rs and vladars.net do not answer from the runner. The Internet Archive was offline for part of the session (HTTP 503); retrying after a few minutes worked.
+- The 29/12 gazette pages draw the annexes in TrueType subsets whose /ToUnicode tables give glyph names ('/g617') instead of letters. The fonts' /Differences name the glyphs by Times New Roman glyph id: g570–g633 = А–я, g556–g569 = U+0401–U+040E, g634–g648 = U+0451–U+045F. `rs_education_witnesses.glyph_names_fixed` rebuilds the tables, checked on words such as ЗАНИМАЊЕ, ГЕОЛОГИЈА, ЖЕЉЕЗНИЧКОГ. Other RS gazette pages of 2010–2013 may need the same reader.
+- The profiles rulebook that Zakon o srednjem obrazovanju i vaspitanju 41/18 čl. 104 st. 12 calls for, for technical and vocational schools, was not found: not on the Ministry's page (capture of 7 August 2025) and not in the act lists 2017–2026. The rulebook on profiles 'наставника, стручних сарадника и васпитача' (77/09, 86/10, 25/14, 76/15) and those for the gymnasium (34/15, 83/15; 120/20) are other acts.
+- The Assembly's list of adopted laws has no page for some laws: 117/11 of this act, and 92/25 of the Criminal Code. Check the gazette act lists (`gazette_toc.py`) before trusting the list.
+
+## Scientific research and innovation laws (MH-3002)
+
+Recipe: `scripts/corpus/rs_research.py`. The University of East Sarajevo posts the gazette pages of all these laws on its page
+'Zakoni' (`ues.rs.ba/la/nauka-2/kancelarija-za-nir-2/pravni-i-administrativni-okvir/zakoni/`), files under `/wp-content/uploads/2020/10/`
+and `/2025/09/`. Its neighbouring pages have the rulebooks on research projects, not read here.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| rs | Закон о научноистраживачкој дјелатности и технолошком развоју | 6/12 | gazette pages, text layer with the words spaced into syllables; word spaces from the Latin copy at oikosinstitut.org (an institute, not an official site), every letter from the gazette | **Ingested** (118 articles with the amendments) |
+| rs | its amending laws | 33/14, 66/18, 84/19 | gazette pages: 33/14 on shifted code points (`shifted_cyrillic.py`), 66/18 plain, 84/19 without a text layer, transcribed by eye | Applied (138 edits) |
+| rs | 'Неслужбени пречишћени текст' of the same law | 6/12 … 84/19 | the University's consolidation, unofficial | Used only to compare: no amendment is read otherwise |
+| rs | Закон о иновационој дјелатности Републике Српске | 62/25 | gazette pages, text layer | **Ingested** (43 articles) |
+
+- `igr.unibl.org` no longer has its copy (404). `narodnaskupstinars.net` refused connections and `vladars.rs` timed out on 2026-12-29; neither was needed.
+- The Ministry's print of 33/14 (`ues.rs.ba`, 2017/10) was used to read, not as the text.
+- Act lists of Službeni glasnik Republike Srpske 2012-2026 (gazette_toc.py --gazette rs, read 2026-12-29; not conclusive: 2012/050, 080, 108, 2014/039, 105, 2016/075, 099, 2018/055, 110, 2020/113, 2021/003, 2022/116, 2024/074, 104): the law, its three amending laws and 62/25, no other law on either subject but the Zakon o Akademiji nauka i umjetnosti Republike Srpske
+  (108/13), not ingested. Ministerial rulebooks under both laws are in the lists too, not ingested.

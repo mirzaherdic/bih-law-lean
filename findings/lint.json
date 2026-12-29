@@ -4987,5 +4987,20 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.StatePravilnikOCentralnojBaziPodatakaOStrancima.lint_00501",
   "found_in": "MH-2917"
+ },
+ {
+  "id": "LINT-00502",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-naucnoistrazivackoj-djelatnosti-i-tehnoloskom-razvoju",
+  "article": "čl. 59",
+  "quote": "члана 57. став 3. овог закона",
+  "target": "čl. 57 st. 3",
+  "target_act": "rs/zakon-o-naucnoistrazivackoj-djelatnosti-i-tehnoloskom-razvoju",
+  "target_article": "čl. 57",
+  "target_paragraph": 3,
+  "evidence": "rs/zakon-o-naucnoistrazivackoj-djelatnosti-i-tehnoloskom-razvoju čl. 57 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonONaucnoistrazivackojDjelatnostiITehnoloskomRazvoju.lint_00502",
+  "found_in": "MH-3002"
  }
 ]

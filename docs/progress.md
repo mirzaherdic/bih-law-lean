@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3002 · Ingested the RS laws on scientific research and technological development (6/12, 33/14, 66/18, 84/19 applied; 118 articles) and on innovation (62/25; 43 articles); 1 lint entry; BIH-0323 read again and left a candidate; norms: MH-3126
 - 2026-12-29 · MH-2792 · Tier 2 inventory of health care and health insurance (documentation/tier2/mh-2792.md): 84 acts, missing special laws and bylaws of every legal order, 104 open candidates sorted; 39 batches filed (MH-3087 to MH-3125). The RS medicines law 118/21 was struck down (U-17/22); the West Herzegovina 'insurance law' is the federal one, source row corrected.
 - 2026-12-29 · MH-2791 · Tier 2 inventory of education in all 14 legal orders (documentation/tier2/mh-2791.md): 128 acts, 72 open candidates; missing RS laws on research, innovation, quality assurance, student and pupil standard, a state Agency law, recognition treaties and most bylaws; 31 batches filed (MH-3002 to MH-3032)
 - 2026-12-29 · MH-2790 · Tier 2 inventory of pensions and social security; 54 batches filed

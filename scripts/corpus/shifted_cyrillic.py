@@ -8,9 +8,9 @@ subjekata, MH-302) draws Cyrillic letters whose text layer reads 'ɇɚ ɨɫɧɨ�
 ToUnicode table puts А…я (U+0410–U+044F) 0x1D6 code points lower (U+023A–U+0279), and the letters outside that
 block on their own code points (Ј ȳ, Њ ȵ, ђ ɻ, ј ʁ, љ ʂ, њ ʃ, ћ ʄ; Љ ȴ and Ђ ȭ, read in 'ɍɉɊȺȼȴȺȵȿ' УПРАВЉАЊЕ and 'ɊɍɄɈȼɈȭȿȵȿ' РУКОВОЂЕЊЕ of the RS Zakon o
 Agenciji za bankarstvo 59/13, whose gazette page the Ministry of Finance posted in the same font, MH-318; Ћ ȶ in 'ɂɋɉɅȺȶȿɇɂɏ'
-ИСПЛАЋЕНИХ of the RS Zakon o obaveznom zdravstvenom osiguranju 93/22, posted by the Health Insurance Fund, MH-341). Latin letters, digits and punctuation are
+ИСПЛАЋЕНИХ of the RS Zakon o obaveznom zdravstvenom osiguranju 93/22, posted by the Health Insurance Fund, MH-341; џ ʇ in 'ɛɭʇɟɬɭ' буџету of the RS law 33/14, MH-3002). Latin letters, digits and punctuation are
 read correctly. decode() maps them back; any other character of U+0200–U+02FF stops it, so a letter not yet seen
-(Ђ, Љ, Ћ, Џ, џ) is never guessed.
+(Џ) is never guessed.
 
 The capitals read as Latin small letters, so the text is decoded before pdf_text.py's layout steps (running headers,
 headings in capitals). Each printed line of that PDF starts in one font ("TimesNewRomanPSMT-Identity-H") and ends in
@@ -24,7 +24,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 SHIFT = 0x1D6
-OTHERS = {"ȭ": "Ђ", "ȳ": "Ј", "ȴ": "Љ", "ȵ": "Њ", "ȶ": "Ћ", "ɻ": "ђ", "ʁ": "ј", "ʂ": "љ", "ʃ": "њ", "ʄ": "ћ"}
+OTHERS = {"ȭ": "Ђ", "ȳ": "Ј", "ȴ": "Љ", "ȵ": "Њ", "ȶ": "Ћ", "ɻ": "ђ", "ʁ": "ј", "ʂ": "љ", "ʃ": "њ", "ʄ": "ћ", "ʇ": "џ"}
 
 
 def decode(text: str) -> str:

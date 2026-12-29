@@ -134,6 +134,7 @@ import BihLaw.Lint.Generated.RsPravilnikOUslovimaNacinuIPostupkuOstvarivanjaPrav
 import BihLaw.Lint.Generated.RsZakonOBankamaRepublikeSrpske
 import BihLaw.Lint.Generated.RsZakonOIzvrsnomPostupku
 import BihLaw.Lint.Generated.RsZakonOLovstvu
+import BihLaw.Lint.Generated.RsZakonONaucnoistrazivackojDjelatnostiITehnoloskomRazvoju
 import BihLaw.Lint.Generated.RsZakonOObaveznomZdravstvenomOsiguranju
 import BihLaw.Lint.Generated.RsZakonOOsnovnomVaspitanjuIObrazovanju
 import BihLaw.Lint.Generated.RsZakonOPenzijskomIInvalidskomOsiguranju

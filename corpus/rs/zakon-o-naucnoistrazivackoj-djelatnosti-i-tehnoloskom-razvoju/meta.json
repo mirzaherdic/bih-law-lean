@@ -1,0 +1,32 @@
+{
+  "title": "Закон о научноистраживачкој дјелатности и технолошком развоју",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 6/12, 33/14, 66/18, 84/19",
+  "published": {
+    "issue": "6/12",
+    "date": "2012-01-26",
+    "source": "act list of Službeni glasnik Republike Srpske (gazette_toc.py, online.slglasnik.org): '006/2012 [26. јануар 2012.]'"
+  },
+  "source_urls": [
+    "https://www.ues.rs.ba/wp-content/uploads/2020/10/Закон-о-научноистраживачкој-дјелатности-и-технолошком-развоју-26.01.2012..pdf",
+    "https://www.ues.rs.ba/wp-content/uploads/2020/10/1.1.-Измјене-и-допуне-Закона-о-научноистраживачкој-дјелатности-и-технолошком-развоју-30.04.2014..pdf",
+    "https://www.ues.rs.ba/wp-content/uploads/2020/10/1.2.-Измјене-и-допуне-Закона-о-научноистраживачкој-дјелатности-и-технолошком-развоју-17.07.2018..pdf",
+    "https://www.ues.rs.ba/wp-content/uploads/2020/10/1.3.-Измјене-и-допуне-Закона-о-научноистраживачкој-дјелатности-и-технолошком-развоју-10.10.2019..pdf",
+    "https://www.ues.rs.ba/wp-content/uploads/2017/10/uis-zakon-o-izmjenama-i-dopunama-zakona-o-naucnoistrazivackoj-djelatnosti-i-tehnoloskom-razvoju.pdf",
+    "https://www.ues.rs.ba/wp-content/uploads/2020/10/Закон-о-научно-истраживачкој-дјелатности-неслужбени-пречишћени-текст.pdf",
+    "http://oikosinstitut.org/wp-content/uploads/2016/11/zakon_o_nausnoistrazivackoj_djelatnosti.pdf"
+  ],
+  "fetched_at": "2026-12-29T17:27:58Z",
+  "consolidated": false,
+  "articles": 118,
+  "notes": [
+    "Not an official consolidated text: the law of 15 December 2011 (6/12, Број: 01-2009/11) with 33/14 (30 April 2014), 66/18 (17 July 2018) and 84/19 (10 October 2019) applied by hand (MH-3002), edit by edit in scripts/corpus/amendments/rs-zakon-o-naucnoistrazivackoj-djelatnosti-i-tehnoloskom-razvoju.json, rebuilt by scripts/corpus/rs_research.py. Each law entered into force on the eighth day after publication.",
+    "Sources: the gazette pages of all four laws, posted by the University of East Sarajevo (ues.rs.ba, page 'Zakoni'). 6/12: every letter and mark is the gazette page's; its text layer spaces words into syllables, so the word spaces, hyphens and line breaks come from a Latin copy of the same law (oikosinstitut.org). The two differ in about 80 letters, words or commas, and the gazette is followed. 33/14 and 66/18: text layer. 84/19: no text layer, transcribed by eye (scripts/corpus/transcribed/rs-research-84-19.txt). Every inserted text was found in the amending law letter for letter. Latin letters of the same shape inside Cyrillic words are read as Cyrillic.",
+    "Compared word by word with the University's 'Неслужбени пречишћени текст' (rs_research.py --compare). It agrees but for small wordings of 6/12 (plural verbs in čl. 32-34, 39, 45, 47, 51, 52, 90 and the like), where it has the words of the Latin copy and not those of the gazette page, and its own typing slips. No amendment is read otherwise there.",
+    "How the amendments were read. 33/14 čl. 21, 66/18 čl. 12 and 84/19 čl. 23 leave the 'и' and commas of the lists as they stood, except where a deletion took the 'и' with it. 84/19 čl. 14 deletes the word 'научноистраживачка' in čl. 63-68: read as the word before 'организација' and 'установа'; 'обављање научноистраживачке дјелатности' in čl. 64 st. 1 stays, as in the new čl. 62 st. 1 and in the University's text. 84/19 čl. 9 deletes 'удружење' in čl. 30 st. 1, with the comma before it. Čl. 34 and 40 keep the number '(1)' of their only paragraph.",
+    "References left behind by the amendments, kept as published: čl. 59 st. 1 cites čl. 57 st. 3, which 84/19 deleted; čl. 112 tač. а cites čl. 7 st. 2 (now st. 3), tač. н čl. 62 st. 2 (now st. 3), tač. о čl. 91 st. 3 (now st. 4); čl. 112 tač. м still says 'центра изузетних вриједности'. 'Овог закона' in čl. 70 st. 8, 110а, 112а and 112б means the amending law that added them.",
+    "Act lists of Službeni glasnik Republike Srpske 2012-2026 (gazette_toc.py --gazette rs, read 2026-12-29; not conclusive: 2012/050, 080, 108, 2014/039, 105, 2016/075, 099, 2018/055, 110, 2020/113, 2021/003, 2022/116, 2024/074, 104): no other law on this act. Decisions of the Constitutional Court of Republika Srpska were not searched for.",
+    "Deleted articles read '(брисано)': čl. 19, 36, 38, 58, 93, 94, 109. Čl. 114 repealed the law on scientific research 48/02, 63/02, 97/04, 68/07, 13/10, which is not ingested."
+  ]
+}

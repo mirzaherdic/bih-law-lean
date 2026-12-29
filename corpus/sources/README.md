@@ -28,7 +28,7 @@ Every section of the source records in this directory and the files that hold it
 | Pension and disability insurance bylaws (MH-130) | `fbih--health-and-pensions`, `rs--health-and-pensions`, `several` |
 | Property and inheritance laws (MH-135) | `fbih--property-and-planning`, `rs--property-and-planning`, `brcko`, `several` |
 | Property and inheritance bylaws (MH-136) | `state`, `fbih--property-and-planning`, `rs--property-and-planning`, `brcko`, `several` |
-| Education bylaws (MH-143) | `state--education`, `fbih`, `rs`, `brcko`, `several` |
+| Education bylaws (MH-143) | `state--education`, `fbih`, `rs--education`, `brcko`, `several` |
 | Unsko-sanski kanton: health care laws (MH-150) | `canton-unsko-sanski` |
 | Unsko-sanski kanton: internal affairs laws (MH-152) | `canton-unsko-sanski` |
 | Unsko-sanski kanton: spatial planning and construction (MH-154) | `fbih--property-and-planning`, `canton-unsko-sanski` |
@@ -56,17 +56,17 @@ Every section of the source records in this directory and the files that hold it
 | Health insurance bylaws, part 2 (MH-395) | `fbih--health-and-pensions`, `rs--health-and-pensions`, `brcko`, `several` |
 | Asylum law (MH-415) | `state--registers-and-travel` |
 | Health insurance bylaws, part 3 (MH-416) | `rs--health-and-pensions` |
-| Preschool and adult education laws (MH-418) | `state--education`, `rs`, `brcko`, `several` |
+| Preschool and adult education laws (MH-418) | `state--education`, `rs--education`, `brcko`, `several` |
 | Property and inheritance bylaws, part 2 (MH-419) | `fbih--property-and-planning`, `rs--property-and-planning`, `brcko`, `several` |
-| Education bylaws, part 2 (MH-420) | `state--education`, `rs`, `brcko`, `several` |
-| Education bylaws, part 3 (MH-427) | `rs` |
+| Education bylaws, part 2 (MH-420) | `state--education`, `rs--education`, `brcko`, `several` |
+| Education bylaws, part 3 (MH-427) | `rs--education` |
 | Property and inheritance bylaws, part 3 (MH-430) | `rs--property-and-planning` |
 | Sports law (MH-433) | `rs` |
 | Non-contentious procedure law (MH-440) | `rs` |
 | Treaty dates (MH-445) | `state` |
 | Health insurance bylaws, repealed rulebook on medical rehabilitation (MH-447) | `rs--health-and-pensions` |
 | Agricultural land law (MH-471) | `state`, `rs--property-and-planning` |
-| Rulebook on election to academic titles (MH-484) | `rs` |
+| Rulebook on election to academic titles (MH-484) | `rs--education` |
 | Spatial planning and legalisation laws (MH-490) | `rs--property-and-planning` |
 | FBiH rulebook on space, equipment and staff of health institutions (MH-495) | `fbih--health-and-pensions` |
 | FBiH framework laws for the cantonal internal affairs laws (MH-499) | `fbih` |
@@ -74,7 +74,7 @@ Every section of the source records in this directory and the files that hold it
 | FBiH Zakon o organizaciji organa uprave (MH-513) | `fbih--administration` |
 | FBiH law on citizenship of the Federation (MH-517) | `fbih--criminal-law-and-registers` |
 | FBiH Zakon o inspekcijama (MH-530) | `fbih--administration` |
-| Texts for education candidates BIH-0317, BIH-0318, BIH-0320 (MH-580) | `rs` |
+| Texts for education candidates BIH-0317, BIH-0318, BIH-0320 (MH-580) | `rs--education` |
 | RS Criminal Code, chapters for BIH-0318 (MH-584) | `rs` |
 | Medical devices rulebooks of the Agency (MH-653) | `state` |
 | Lexifina lead: data exclusivity in the Zakon o lijekovima i medicinskim sredstvima (MH-664) | `state` |
@@ -429,3 +429,4 @@ Every section of the source records in this directory and the files that hold it
 | Zeničko-dobojski kanton: law on declaring officials' property (MH-2924) | `canton-zenicko-dobojski` |
 | Županija Posavska: law and decree on the register of officials' property (MH-2924) | `canton-posavski` |
 | Optional Protocol to the convention on discrimination against women (MH-2936) | `state--human-rights` |
+| Scientific research and innovation laws (MH-3002) | `rs--education` |
