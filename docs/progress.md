@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3037 · Sources of FBiH pension and social protection bylaws: increased service (26/19, 13/20, 63/25), funeral costs (47/18, 2/25, 21/26) and aid for newborns (36/24) found, ingest MH-3242; 48/22, 52/22 with its amendments, 96/18, 98/18, 91/26, 7/25, 87/26, 24/25 and the veterans' rulebooks not found
 - 2026-12-29 · MH-3034 · Social security agreements with Turkey, Hungary, Belgium, Luxembourg, Switzerland and the Czech Republic ingested with five administrative agreements (eleven acts, 386 articles); no text of the Belgian administrative agreement in a language of BiH; extraction and search filed as MH-3230 to MH-3241.
 - 2026-12-29 · MH-3040 · Ingested the RS laws on the rights of veterans (134/11 to 67/26, applied by hand; the correction 9/12 not found, its effect deduced), on civilian war victims (24/10, official consolidated text) and on victims of war torture (90/18, still applies); lint entry LINT-00505; norms, candidate search and bylaws filed.
 - 2026-12-29 · MH-3042 · Brčko law on employment and rights during unemployment ingested (1/23 with 19/23, 31/24, 38/26 applied, 85 articles, no lint entry); the Employment Institute's bylaws found on zzzbrcko.org and filed (MH-3263), extraction MH-3264 and candidate search filed

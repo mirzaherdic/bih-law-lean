@@ -1,6 +1,7 @@
 # Sources: Federation of BiH: social protection, persons with disabilities, foster care
 
 Part of `corpus/sources/fbih.md`, which names the other parts. The law on the basics of social protection (MH-1536), with the list of the laws that ended parts of it, is in `corpus/sources/fbih--health-and-pensions.md`.
+Searched again in MH-3037 (2026-12-29): 7/25, 87/26 and the veterans' rulebooks and amendments, not found; the decree on aid for newborns 36/24 found: `corpus/sources/fbih--pension-bylaws.md`.
 
 ## Own provisions of 14/09 amending the law on the basics of social protection (MH-1569)
 

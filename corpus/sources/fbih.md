@@ -20,6 +20,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/fbih--civil-protection.md`: fire protection and firefighting.
 `corpus/sources/fbih--administration.md`: organisation of the administration, inspections, institutions, local self-government, office work, archival material, administrative procedure and fees.
 `corpus/sources/fbih--security-agencies.md`: private security agencies, internal guard services, technical protection and video surveillance.
+`corpus/sources/fbih--pension-bylaws.md`: bylaws on increased service, funeral costs, difference to the lowest pension and aid for newborns; bylaws on social protection and veterans searched again (MH-3037).
 `corpus/sources/fbih--health-records.md`: rulebooks on report forms and documentation in health care; the law on persons with mental disorders.
 
 ## Education bylaws (MH-143)
