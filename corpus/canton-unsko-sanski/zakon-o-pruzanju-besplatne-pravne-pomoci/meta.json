@@ -1,0 +1,59 @@
+{
+  "title": "Zakon o pružanju besplatne pravne pomoći",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "law",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 22/12, 3/16, 7/24",
+  "source_urls": [
+    "https://www.zbpp-usk.ba/files/media/676e76b5160b5.pdf",
+    "https://www.zbpp-usk.ba/files/media/676e76cb78b3b.pdf",
+    "https://www.zbpp-usk.ba/files/media/676e76e097704.pdf"
+  ],
+  "fetched_at": "2026-12-29T11:13:10Z",
+  "consolidated": false,
+  "articles": 48,
+  "published": {
+    "issue": "22/12",
+    "date": "2012-08-10",
+    "source": "the issue's masthead ('Godina XVI - Broj 22 / 10. augusta 2012.')"
+  },
+  "source_files": {
+    "22/12": {
+      "name": "sg-usk-22-12.pdf",
+      "sha256": "551481f9fc10a7ca7a3b10cc9954812873b50de7df48250ef7a27c67cbd355fd"
+    },
+    "3/16": {
+      "name": "sg-usk-3-16.pdf",
+      "sha256": "61403ed72ae87c53058e0ff1167c1eb2c9668a58063ef10eff45897f039125d5"
+    },
+    "7/24": {
+      "name": "sg-usk-7-24.pdf",
+      "sha256": "ae21a28e59ba8a008ca081d304c0be5195ee17027e98d296cf5e2cb2b5337b79"
+    }
+  },
+  "repealed": {
+    "čl. 15": {
+      "by": "3/16 čl. 1",
+      "footnote": "član 15. briše se."
+    },
+    "čl. 21": {
+      "by": "3/16 čl. 4",
+      "footnote": "Član 21. Zakona briše se."
+    },
+    "čl. 24": {
+      "by": "3/16 čl. 7",
+      "footnote": "Član 24. briše se."
+    },
+    "čl. 44": {
+      "by": "3/16 čl. 8",
+      "footnote": "Član 44. briše se."
+    }
+  },
+  "notes": [
+    "No consolidated text: the law as published in 22/12 of 10. 8. 2012 (pp. 1029 to 1037; Broj 01-02-1-385/12, adopted 18. 7. 2012) with the Zakon o izmjenama i dopunama 3/16 of 10. 2. 2016 (item 85; Broj 01-02-1-262/16, 25. 1. 2016; in force the day after publication) and the Zakon o dopunama 7/24 of 7. 3. 2024 (item 269; Broj 01/1-2-45-268/24, 21. 2. 2024; applies from 1. 4. 2024) applied. The law entered into force on the eighth day after publication and applies from the day the institute began to work (čl. 48), a date not found.",
+    "Source: the gazette pages on the site of the canton's institute for free legal aid (zbpp-usk.ba). 3/16 and 7/24 are scans, transcribed by hand. Transcription: scripts/corpus/transcribed/, one line per paragraph; the recipe scripts/corpus/legal_aid_usk_bpk_hnk.py checks that it has the same characters as the text layer of 22/12 (white space and hyphens aside).",
+    "Amendment check (2026-12-29): the text of the gazette's issues 5/24 to 29/26 (23. 12. 2026) names no later amendment; four files (ids 669 to 672) are scans without text and were not read. The Government's programme printed in 7/26 plans an amending law (draft in May, proposal in August) on the means test: check again. Between 22/12 and 7/24 the citation in 7/24 ('22/12 i 3/16') was relied on.",
+    "How the amendments were read: 3/16 čl. 5 deletes the words 'potpuno ili djelomično' in čl. 22 st. (1), where 22/12 prints 'potpuno ili djelimično': those words were deleted. 3/16 čl. 3 adds 'od strane Zavoda ili stranke.' before 'opozvana' in čl. 20 st. (1): added without its full stop. 3/16 čl. 2 leaves 'pomoći, i o otkazivanju' in čl. 19 st. (1). čl. 15, 21, 24 and 44 are deleted and kept empty ('repealed').",
+    "As printed: the paragraph '4)' of čl. 6 lacks its first bracket; čl. 13 a) has no mark at its end and e) a comma; '( daljem tekstu: Zavod)' (čl. 4 e); 'Pravni zastupnik kao branitelji' (čl. 38); 'stanke' (čl. 44, deleted); čl. 31 is titled 'Pomoćnici direktora' and speaks of the legal representatives; čl. 16 st. (4) shuts out the appeal that čl. 19 st. (2) gives; čl. 16 st. (1) a) names čl. 13 only, not čl. 14. Spaces were added after list letters ('a)Pravo').",
+    "Edits applied: 3/16 čl. 1: repeal čl. 15; 3/16 čl. 2: replace čl. 19; 3/16 čl. 3: replace čl. 20; 3/16 čl. 4: repeal čl. 21; 3/16 čl. 5: replace čl. 22; 3/16 čl. 6: replace_article čl. 23; 3/16 čl. 6: set_title čl. 23; 3/16 čl. 7: repeal čl. 24; 3/16 čl. 8: repeal čl. 44; 7/24 čl. 1: replace čl. 13."
+  ]
+}

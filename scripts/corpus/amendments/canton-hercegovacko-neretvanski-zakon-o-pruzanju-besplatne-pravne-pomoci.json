@@ -1,0 +1,10 @@
+[
+  {"op": "replace", "by": "3/26 čl. 1", "article": "čl. 11", "paragraph": 1, "old": " bez roditeljskog staranja", "new": ""},
+  {"op": "replace", "by": "3/26 čl. 1", "article": "čl. 11", "paragraph": 1, "old": "iz člana 9. tačka b) ovog Zakona.", "new": "iz člana 9. tačka b) ovog Zakona.\nh) lice sa invaliditetom u stvarima zaštite i ostvarivanja njegovih prava po osnovu invaliditeta."},
+  {"op": "replace", "by": "3/26 čl. 2", "article": "čl. 13", "paragraph": 1, "old": "25%", "new": "40%", "added": "40"},
+  {"op": "replace_paragraph", "by": "3/26 čl. 3", "article": "čl. 26", "paragraph": 1, "expect": "(1) Pravni zastupnik nadležnog organa je rukovodeći", "text": "(1) Pravni zastupnik nadležnog organa je rukovodilac, pomoćnik rukovodioca i stručni savjetnik u nadležnom organu (u daljem tekstu: pravni zastupnik)."},
+  {"op": "insert_paragraph", "by": "3/26 čl. 4", "article": "čl. 45", "after": 1, "expect": "Nadzor nad", "text": "(2) U cilju vršenja nadzora nad zakonitošću rada, Zavod je obavezan Ministarstvu iz stava (1) ovog člana dostavljati polugodišnji i godišnji izvještaj o radu."},
+  {"op": "set_title", "by": "3/26 čl. 5", "article": "čl. 46", "field": "heading", "text": "(Kontrola kvaliteta)"},
+  {"op": "insert_paragraph", "by": "3/26 čl. 5", "article": "čl. 46", "after": 3, "expect": "(3) Korisnik", "text": "(4) Ukoliko se pritužba odnosi na rad direktora Zavoda, pravni zastupnik ili korisnik besplatne pravne pomoći o tome obavještavaju ministra pravosuđa, uprave i lokalne samouprave koji preispituje osnovanost primljene pritužbe i o tome eventualno obavještava Vladu Kantona."},
+  {"op": "insert_article", "by": "3/26 čl. 6", "after": "čl. 46", "article": {"article": "čl. 46a", "heading": "(Kontrola kvaliteta koju vrši organ pred kojim se vodi postupak)", "paragraphs": ["U slučaju nestručnog i nesavjesnog pružanja besplatne pravne pomoći, organ pred kojim se vodi postupak dužan je na to upozoriti pravnog zastupnika i o tome sastaviti službenu zabilješku u spisu, kao i o nestručnom i nesavjesnom postupanju pravnog zastupnika pismeno upozoriti direktora Zavoda i korisnika."]}}
+]

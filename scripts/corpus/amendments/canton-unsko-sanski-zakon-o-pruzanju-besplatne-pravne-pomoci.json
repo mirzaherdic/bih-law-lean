@@ -1,0 +1,12 @@
+[
+  {"op": "repeal", "by": "3/16 čl. 1", "article": "čl. 15", "expect": ["Kada podnosilac zahtjeva"]},
+  {"op": "replace", "by": "3/16 čl. 2", "article": "čl. 19", "paragraph": 1, "old": "pomoći, o djelimičnoj naknadi troškova postupka i", "new": "pomoći, i"},
+  {"op": "replace", "by": "3/16 čl. 3", "article": "čl. 20", "paragraph": 1, "old": "otkazana ili opozvana", "new": "otkazana ili od strane Zavoda ili stranke opozvana"},
+  {"op": "repeal", "by": "3/16 čl. 4", "article": "čl. 21", "expect": ["(1) Kada je korisnik potpuno"]},
+  {"op": "replace", "by": "3/16 čl. 5", "article": "čl. 22", "paragraph": 1, "old": "mogućnosti potpuno ili djelimično vratiti", "new": "mogućnosti vratiti"},
+  {"op": "replace_article", "by": "3/16 čl. 6", "article": "čl. 23", "expect": "Troškovi ostvareni", "paragraphs": ["U slučajevima iz člana 22. Zakona, troškovi ostvareni po osnovu pružene pravne pomoći obračunavaju se prema advokatskoj tarifi, a prihod su budžeta Kantona."]},
+  {"op": "set_title", "by": "3/16 čl. 6", "article": "čl. 23", "field": "heading", "text": "(Način obračuna troškova i pripadnost)"},
+  {"op": "repeal", "by": "3/16 čl. 7", "article": "čl. 24", "expect": ["Kada korisnik izgubi spor"]},
+  {"op": "repeal", "by": "3/16 čl. 8", "article": "čl. 44", "expect": ["(1) Pravni zastupnik može"]},
+  {"op": "replace", "by": "7/24 čl. 1", "article": "čl. 13", "paragraph": 1, "old": "nasilja na osnovu spola,", "new": "nasilja na osnovu spola,\nf) lica kojima je priznat status civilne žrtve rata;\ng) članovi uže porodice posebne kategorije civilnih žrtava rata;\nh) žrtve nasilja tokom oružanog sukoba u BiH;\ni) tražitelji azila, izbjeglice, osobe pod supsidijarnom ili privremenom zaštitom, osobe u postupku protjerivanja, apatridi, osobe u riziku od apatridije, osobe bez identifikacionih dokumenata, žrtve trgovinom ljudima, a u skladu sa obavezama koje BiH ima prema međunarodnim konvencijama"}
+]

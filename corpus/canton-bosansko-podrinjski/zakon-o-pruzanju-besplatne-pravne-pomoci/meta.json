@@ -1,0 +1,29 @@
+{
+  "title": "Zakon o pružanju besplatne pravne pomoći",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/13",
+  "source_urls": [
+    "https://www.bpkg.gov.ba/media/images/2011/05/Zakon-o-pru%C5%BEanju-besplatne-pravne-pomo%C4%87i-u-BPK.pdf"
+  ],
+  "fetched_at": "2026-12-29T11:13:14Z",
+  "consolidated": false,
+  "articles": 45,
+  "published": {
+    "issue": "2/13",
+    "date": "2013-02-05",
+    "source": "the running header of the gazette pages ('05. februar/veljača 2013 … Broj 2 – strana 157')"
+  },
+  "source_files": {
+    "2/13": {
+      "name": "sn-bpk-2-13.pdf",
+      "sha256": "d1bc3298457ddb07a565a32199f78968edbe5cc6ee5bab6a934108e911513d82"
+    }
+  },
+  "notes": [
+    "As published in 2/13 of 5. 2. 2013 (item 122, pp. 157 to 167; Broj: 01-02-70/13, adopted 22. 1. 2013; in force on the eighth day after publication, čl. 45).",
+    "Source: the act's pages on the Government's site, drawn as outlines, transcribed by hand from renderings (render_outlines.py). Transcription: scripts/corpus/transcribed/, one line per paragraph; the recipe scripts/corpus/legal_aid_usk_bpk_hnk.py checks that it has the same characters as the text layer of the whole issue 2/13 in the Government's gazette archive (white space and hyphens aside).",
+    "Amendment check (2026-12-29): the text of the issues of 2013 to 2016 names no amendment (4/16, a scan, was not among the files searched); MH-2828 searched 2017 to 2026 and the Assembly's list of laws. 5/14 (item 276) has the Minister's rulebook on records and forms (čl. 44), not ingested.",
+    "As printed: the items of čl. 6 st. (2) are labelled '1.' to '5.', then 'f)' and 'g)'; čl. 18 st. (3) cites st. (3) and čl. 27 st. (2) cites st. (2), each itself; čl. 42 st. (2) says 'stava (1) ovog Zakona'; two chapters are numbered XI; čl. 25 has a paragraph (1) only; '28. Ovog Zakona' (čl. 29), 'ministartvu' (čl. 38), 'predstavlju' (čl. 42), 'punoljenih' (čl. 44)."
+  ]
+}

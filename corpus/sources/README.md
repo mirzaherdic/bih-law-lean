@@ -410,3 +410,4 @@ Every section of the source records in this directory and the files that hold it
 | Pardon; free legal aid with its bylaws (MH-2884) | `state--criminal-law` |
 | Legal aid: RS and Brčko ingested (MH-2885) | `several--legal-aid` |
 | Laws on free legal aid of Sarajevo, Zeničko-dobojski and Tuzlanski (MH-2886) | `several--legal-aid` |
+| Legal aid laws of Unsko-sanski, Bosansko-podrinjski and Hercegovačko-neretvanski kanton: ingest (MH-2887) | `several--legal-aid` |

@@ -17,9 +17,9 @@ Zapadnohercegovački is in the corpus since MH-994 (`canton-zapadnohercegovacki.
 | Sarajevo | 1/12, 26/14, 40/17, 19/23 | Gazette pages in one PDF, Ministry of Justice and Administration; read | ingested by MH-2886 |
 | Zeničko-dobojski | 1/14 | Whole issue, Bosnian edition, fileId 7341; read | ingested by MH-2886 |
 | Tuzlanski | 17/23 (item 978); repeals 10/08, 11/17, 22/21 | Whole issue; read | ingested by MH-2886 |
-| Unsko-sanski | 22/12, 3/16, 7/24 (applies from 1. 4. 2024) | The institute's site; 22/12 has a text layer, the amendments are one scanned page each; read | MH-2887 |
-| Bosansko-podrinjski | 2/13 (item 122) | Government's site; 11 pages drawn as vector outlines; first page read | MH-2887 |
-| Hercegovačko-neretvanski | 7/13 (item 284), amended 3/26 (29. 1. 2026) | Ministry of Justice; 7/13 is 8 scanned pages, 3/26 has a text layer; first page and the amendment read | MH-2887 |
+| Unsko-sanski | 22/12, 3/16, 7/24 (applies from 1. 4. 2024) | The institute's site; 22/12 has a text layer, the amendments are one scanned page each; read | ingested by MH-2887 |
+| Bosansko-podrinjski | 2/13 (item 122) | Government's site; 11 pages drawn as vector outlines; read | ingested by MH-2887 |
+| Hercegovačko-neretvanski | 7/13 (item 284), amended 3/26 (29. 1. 2026) | Ministry of Justice; 7/13 is 8 scanned pages, 3/26 has a text layer; read | ingested by MH-2887 |
 | Posavski | 6/20; repeals 3/10, 1/12, 2/13 | Whole issue, Proton Drive share; read | MH-2889 |
 | Kanton 10 | 9/16 (item 298; adopted 28. 10. 2016) | Whole issue, Government's gazette archive; read | MH-2889 |
 | Zapadnohercegovački | 5/08, 4/09, 20/13, 10/17, 26/24 | ingested | search: MH-2886 |
@@ -95,6 +95,30 @@ Searched on 2026-12-29. Ingested by `scripts/corpus/cantonal_legal_aid.py`: the 
   (the odd ones '2011'); the pages are followed.
 - **Tuzlanski, the two rulebooks of čl. 53** (records; 'Pravni dani'; due by 11. 5. 2024): **not found** in the registers of 2023 to 2025, the issues 1 to 14 of 2026 or by web search. Whether they were issued is open;
   the register is a list of titles, so this is not proof that they were not. No amendment of 17/23 in the same sources.
+
+## Legal aid laws of Unsko-sanski, Bosansko-podrinjski and Hercegovačko-neretvanski kanton: ingest (MH-2887)
+
+Fetched on 2026-12-29 from the addresses in the table of MH-2828 above; all six files had the hashes recorded there. Recipe: `scripts/corpus/legal_aid_usk_bpk_hnk.py`, which takes hand
+transcriptions from `scripts/corpus/transcribed/`.
+
+| Text | Checked against |
+|---|---|
+| USK 22/12, HNK 3/26 | the file's own text layer: the same characters, white space and hyphens aside (USK p. 1031 mixes its columns; the order was rebuilt from the positions) |
+| BPK 2/13 | the text layer of the whole issue, `https://www.bpkg.gov.ba/media/images/2011/07/novine-02-13.pdf`: the same characters |
+| USK 3/16 and 7/24, HNK 7/13 | **nothing**: scans, no second text found |
+
+**Amendment check.**
+
+- USK: the text of issues 5/24 to 29/26 on the gazette's site (file ids 643 to 739) names only 7/24 itself; ids 669 to 672 are scans and were not read. Before 7/24, its own citation
+  ("22/12 i 3/16") was relied on. The Government's programme for 2026, printed in 7/26 (2. 4. 2026), plans an amending law on the means test (draft in May, proposal in August): **check again**.
+- BPK: the text of the issues of 2013 to 2016 (60 files; 4/16 was not read) names no amendment; MH-2828 searched 2017 to 2026.
+- HNK: 3/26 cites 7/13 alone. The gazette is not free online; issues after 3/26 were not searched.
+
+**Not found:** the days on which the institutes of USK (čl. 48) and HNK (čl. 51) began to work, from which those laws apply.
+
+**Met, not ingested:** BPK 5/14 (item 276), the Minister's rulebook on records and forms of legal aid (čl. 44 of the law).
+
+The site bpkg.gov.ba answers 406 to the bare user agent "Mozilla/5.0"; a longer one works.
 
 ## State laws on pardon and amnesty (MH-2828)
 
