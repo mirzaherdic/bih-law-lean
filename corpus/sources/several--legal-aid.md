@@ -20,8 +20,8 @@ Zapadnohercegovački is in the corpus since MH-994 (`canton-zapadnohercegovacki.
 | Unsko-sanski | 22/12, 3/16, 7/24 (applies from 1. 4. 2024) | The institute's site; 22/12 has a text layer, the amendments are one scanned page each; read | ingested by MH-2887 |
 | Bosansko-podrinjski | 2/13 (item 122) | Government's site; 11 pages drawn as vector outlines; read | ingested by MH-2887 |
 | Hercegovačko-neretvanski | 7/13 (item 284), amended 3/26 (29. 1. 2026) | Ministry of Justice; 7/13 is 8 scanned pages, 3/26 has a text layer; read | ingested by MH-2887 |
-| Posavski | 6/20; repeals 3/10, 1/12, 2/13 | Whole issue, Proton Drive share; read | MH-2889 |
-| Kanton 10 | 9/16 (item 298; adopted 28. 10. 2016) | Whole issue, Government's gazette archive; read | MH-2889 |
+| Posavski | 6/20; repeals 3/10, 1/12, 2/13 | Whole issue, Proton Drive share; read | ingested (MH-2889) |
+| Kanton 10 | 9/16 (item 298; adopted 28. 10. 2016) | Whole issue, Government's gazette archive; read | ingested (MH-2889) |
 | Zapadnohercegovački | 5/08, 4/09, 20/13, 10/17, 26/24 | ingested | search: MH-2886 |
 | Srednjobosanski | **None found** | see below | – |
 
@@ -131,3 +131,20 @@ The site bpkg.gov.ba answers 406 to the bare user agent "Mozilla/5.0"; a longer 
   level had a law that respects the state's competence; the texts are on ohr.int.
 - **Amnesty: no state law found.** The act lists 1997–2026 have no act with 'amnest' in the title (issues listing no act, unchecked: among others 2000/025, 2007/017, 2007/025, 2013/016). Lists before 1997 were not read; web
   collections name a law of 1996 (refworld.org), which was not looked into: it is older than the criminal codes in force.
+
+## Laws on free legal aid of Županija Posavska and Kanton 10 (MH-2889)
+
+Ingested on 2026-12-29 from the four whole issues in the file table above (the hashes are the same). Recipe: `scripts/corpus/zp_k10_legal_aid.py`.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Posavska: Zakon o pružanju besplatne pravne pomoći | 6/20 (9. 6. 2020), pp. 234–241 | **Ingested**, as published; 46 articles |
+| Posavska: Pravilnik o načinu vođenja i sadržaju evidencije o pruženoj pravnoj pomoći | 1/22 (28. 1. 2022), pp. 59–68 | **Ingested**, as published; 40 articles, 4 forms |
+| Posavska: Zakon o pružanju pravne pomoći | 3/10, 1/12, 2/13 | Not ingested: ended by 6/20 čl. 45 |
+| Kanton 10: Zakon o pružanju besplatne pravne pomoći | 9/16 (15. 12. 2016), item 298, pp. 637–647 | **Ingested**, as published; 58 articles |
+| Kanton 10: Pravilnik o obrascima, načinu vođenja i sadržaju evidencija … | 4/17 (22. 3. 2017), item 143, pp. 217–275 | **Ingested**, as published; 39 articles, forms 1 to 4. Forms 5 to 18 (registers and file covers, tables turned on their side) are left out |
+
+- Both gazettes' files have a text layer made by Word or InDesign, with no scan behind it, so their misprints are the gazette's own and are kept; `meta.json` lists them.
+- Kanton 10 sets each paragraph with an indent, so a citation carried to the start of a line ("(4) ovog članka") is told from a paragraph by its place; Posavska hangs "(1)" at the column's edge.
+- Amendment check: the search of MH-2828, made the same day (the paragraph "Amendment check" above), was relied on and not repeated. Not checked: the Kanton 10 issues of 2026 (for subscribers).
+- **Next**: norms MH-2950, candidate search MH-2951.
