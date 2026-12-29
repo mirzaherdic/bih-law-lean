@@ -28,3 +28,26 @@ Part of `corpus/sources/state.md`, which names the other parts.
   eight acts has a rule for equal votes in a majority election.
 - **Later changes**: act lists of Službeni glasnik BiH 2026 to 89/26 (`gazette_toc.py`; 1/26 and 5/26 list no act), for 31/24 also 2024 and 2025. Nothing beyond the acts above.
 - **Not ingested**: the forms these acts name (OB-1, PPU-1, PPU-2, MM-1, MM-2, the forms of čl. 103a of the indirect-election instruction, the candidacy forms, the asset declaration).
+
+## By-laws of the Central Election Commission on voting, counting and complaints, 2026 (MH-2864)
+
+`scripts/corpus/state_election_bylaws.py` (`--offline` uses `raw/`; `--compare` looks every line up in the free PDFs of the issues). Read on 2026-12-29. Source: the free act pages of sluzbenilist.ba, `https://www.sluzbenilist.ba/page/akt/<id>`, Bosnian text.
+
+| Act | Published | Page id | Status |
+|---|---|---|---|
+| Pravilnik o provođenju Općih izbora 2026 | clean text 60/26 (19. 8. 2026) | `3Mi8PG6rGZs=` | **Ingested** (144 articles) |
+| – original; amendments; correction of čl. 120 st. 2 | 32/26; 60/26; 66/26 | `RkLnSCH8wPk=`; `6egztz5k76kjn45hfmyK0xKM=`; `Gi4Mxtxy0ZQ=` | The first two compared with the clean text; 66/26 applied |
+| Uputstvo o procedurama za rješavanje po prigovorima i žalbama | 32/26 (7. 5. 2026) | `vS81FD90djA=` | **Ingested** (19) |
+| Odluka o izgledu … glasačkog listića | 56/26 (7. 8. 2026) | `coDGs9dYxXw=` | **Ingested** (9) |
+| – correction of the language on two candidate lists (K05, K15) | 70/26 | `CFNYG74b7h4=` | Changes no article |
+| Pravilnik o organizaciji rada … u Glavnom centru za brojanje | 74/26 (6. 10. 2026) | `1Vgztz5k76kjn45hEnB6L07g=` | **Ingested** (38). Not in the inventory of MH-2786; in force 7. 10. 2026, after polling day |
+| Decision that the technical conditions are met (which part of the rulebook applies) | 74/26 | `fr3zQqBaPWA=` | Read, not ingested: a single finding of fact |
+| Decision on the election results | 78/26 | `iohz4nh78h77nm7gztz5k76kjn45hVjjh8=` | Read for ties, not ingested |
+
+- **Tied votes (BIH-0533, BIH-2298): none of the four acts settles a tie.** The conduct rulebook only defines the majority system (čl. 2 tač. 32: most votes win); its articles on results, recounts and
+  confirmation (čl. 60 to 64, 125 to 127), the complaints instruction, the ballot decision and the counting rulebook have no rule for equal votes. The results decision 78/26 has none either.
+  The one rule on lots seen is in the Uputstvo o dodjeli i prestanku mandata, 32/26 (`pMqIl0O5xGc=`), for equal quotients (and the seats kept for constituent peoples and Others); MH-2866 ingested it (section above).
+- **Checked**: no line of the four pages is missing from the PDFs of issues 32, 56, 60 and 74, and no line of the acts in the PDFs from the pages, with one exception: the page of 60/26 leaves out the line 'Član 119.' (put back). Look-alike characters (Cyrillic letters, U+037E for a semicolon) are normalised.
+- **Later changes**: act lists of Službeni glasnik BiH 2026 to 89/26 (`gazette_toc.py`); the pages of 1/26 and 5/26 list no act. Nothing beyond the acts above.
+- **Not ingested**: the forms (conduct čl. 140, complaints čl. 17, counting čl. 37), the counting centre's organisation chart and the ballot samples; they are forms and pictures.
+- **Seen for MH-2865**: the correction in 16/26 of the polling-board rulebook (`AdDB6Q10yOE=`).

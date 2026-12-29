@@ -47101,7 +47101,7 @@ Who is affected: bodies of the Brčko District and the persons in their records.
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **184** · reference to a deleted provision: **46** · repeated word: **69**
+Total: broken reference to another act: **3** · broken internal reference: **185** · reference to a deleted provision: **46** · repeated word: **70**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -48182,6 +48182,13 @@ repeated word: 1
 broken internal reference: 1
 
 - LINT-00032 (probable, broken internal reference) čl. 135: “stava 2, tačka 4. ovog člana” → čl. 135 st. 2 tač. 4. state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost čl. 135 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 4; its list has 4 lettered points (a, b, c, d). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.StatePravilnikOPrimjeniZakonaOPorezuNaDodatuVrijednost.lint_00032`
+
+### corpus/state/pravilnik-o-provodjenju-opcih-izbora-2026-godine-u-bosni-i-hercegovini
+
+broken internal reference: 1 · repeated word: 1
+
+- LINT-00490 (certain, broken internal reference) čl. 71: “članovima 93, 94, 100, 104. i 108. ovog Pravilnika” → čl. 94. state/pravilnik-o-provodjenju-opcih-izbora-2026-godine-u-bosni-i-hercegovini has 144 numbered articles, čl. 1 to čl. 146, and no čl. 94 (article list: state/pravilnik-o-provodjenju-opcih-izbora-2026-godine-u-bosni-i-hercegovini/articles.jsonl). Lean: `BihLaw.Lint.Generated.StatePravilnikOProvodjenjuOpcihIzbora2026GodineUBosniIHerceg.lint_00490`
+- LINT-00491 (probable, repeated word) čl. 41: “u u”. 'u u' in čl. 41, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.StatePravilnikOProvodjenjuOpcihIzbora2026GodineUBosniIHerceg.lint_00491`
 
 ### corpus/state/pravilnik-o-sadrzaju-i-nacinu-vodjenja-prekrsajne-evidencije
 

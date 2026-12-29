@@ -1,0 +1,41 @@
+{
+  "title": "Pravilnik o provođenju Općih izbora 2026. godine u Bosni i Hercegovini",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 32/26, 60/26, 66/26",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/3Mi8PG6rGZs=",
+    "https://www.sluzbenilist.ba/page/akt/Gi4Mxtxy0ZQ=",
+    "https://www.sluzbenilist.ba/page/akt/RkLnSCH8wPk=",
+    "https://www.sluzbenilist.ba/page/akt/6egztz5k76kjn45hfmyK0xKM=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=60&NivoIzdavanja_FK=1&GodinaIzdanja=2026"
+  ],
+  "fetched_at": "2026-12-29T09:35:47Z",
+  "consolidated": true,
+  "articles": 144,
+  "notes": [
+    "Rulebook of the Central Election Commission of BiH under čl. 2.9 st. 1 tač. 2 and 7 of the Izborni zakon BiH (corpus/state/izborni-zakon-bosne-i-hercegovine) on the general elections of 4 October 2026: voting and counting with biometric identification and scanners (dio drugi, čl. 3 to 64) and without them (dio treći, čl. 65 to 127), early, repeat and postponed elections (dio četvrti, čl. 128 to 139). By čl. 142 the Commission says in a separate act which part applies; the decision published in 74/26 (6. 10. 2026) found the technical conditions met for all regular polling places.",
+    "The text is the 'Prečišćeni tekst' of 60/26 (19. 8. 2026). The Central Election Commission, which made the rulebook, established this clean text at its 44th session, on 23. 7. 2026. It covers the original 32/26 (7. 5. 2026) and the amendments 60/26. The two were read too: the clean text differs from 32/26 only in articles the amending act names, but for spacing, two spellings of 'BiH' (čl. 14, 72), a semicolon (čl. 53), the letters of the last two items of čl. 68 st. 1 (e and f, in 32/26 again a and b) and the closing articles.",
+    "The clean text keeps no clause on entry into force: čl. 146 only orders publication. 32/26 čl. 145 has it: 'Ovaj Pravilnik stupa na snagu danom donošenja', which is 7. 5. 2026. By čl. 144 it replaces the rulebook 31/24, 43/24.",
+    "Source: the act page of sluzbenilist.ba (free HTML), Bosnian text, compared line by line with the free PDF of the issue (state_election_bylaws.py --compare). The page leaves out the line 'Član 119.' above '(Supervizori izbornih rezultata)', which the PDF of 60/26 and the page of 32/26 print; it is put back. Čl. 60 st. 1 is numbered 'a.' on the page and in the PDF of 60/26; '(1)' is taken from the amending act in the same issue, which words the article so. Cyrillic letters that stand in Latin words are written in Latin. Dashes and semicolons the page writes with look-alike characters are written '-' and ';'.",
+    "Čl. 94 and 95 were deleted by 60/26 without renumbering; the clean text drops their numbers, so čl. 1 to 146 are 144 articles.",
+    "66/26 replaces 'biračka mjesta koja' by 'izborne komisije koje' in čl. 120 st. 2, where the words stand four times (items on 50 to 250 polling places); all four are replaced, as the first item already says 'izborne komisije koje'.",
+    "Čl. 74 st. 2 numbers its fourteen items (1) to (14); they are kept in st. 2. Its next paragraph is numbered (4); there is no st. 3.",
+    "Kept as printed: čl. 5 and čl. 6 have no st. 3; čl. 140 lists 24 forms, which are not ingested; čl. 145 cites '31/26' for the original, published in 32/26, and leaves the number and date of the amending act incomplete; typing slips ('Centraln izborne', 'povrda', 'interent-stranici', 'refernti').",
+    "Ties: the rulebook does not say who is elected when two candidates have the same number of votes. Čl. 2 tač. 32 defines the majority system as one in which the candidate with most votes gets the mandate; čl. 60 to 64 and 125 to 127 (results, recounts, confirmation) do not mention equal votes or lots (BIH-0533, BIH-2298).",
+    "Act lists of Službeni glasnik BiH 2026 to 89/26 (gazette_toc.py --match IZBOR --match GLASA --match PRIGOVOR, 2026-12-29): the amendments and the clean text in 60/26, the correction in 66/26 (8. 9. 2026), no other act on this rulebook. The pages of 1/26 and 5/26, both earlier than this act, list no act.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/state-pravilnik-o-provodjenju-opcih-izbora-2026-godine-u-bosni-i-hercegovini.json; every inserted text was found in the amending act's page): 66/26 čl. 1: replace čl. 120."
+  ],
+  "published": {
+    "issue": "32/26",
+    "date": "2026-05-07",
+    "source": "act list of Službeni glasnik BiH 32/26 on sluzbenilist.ba (gazette_toc.py, MH-2864)"
+  },
+  "consolidation": {
+    "status": "official",
+    "by": "Central Election Commission of BiH",
+    "by_bs": "Centralna izborna komisija Bosne i Hercegovine",
+    "label": "Prečišćeni tekst",
+    "evidence": "The Central Election Commission, which made the rulebook, established this clean text at its 44th session"
+  }
+}

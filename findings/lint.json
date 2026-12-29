@@ -4812,6 +4812,36 @@
   "found_in": "MH-2854"
  },
  {
+  "id": "LINT-00490",
+  "category": "broken_internal_ref",
+  "act": "state/pravilnik-o-provodjenju-opcih-izbora-2026-godine-u-bosni-i-hercegovini",
+  "article": "čl. 71",
+  "quote": "članovima 93, 94, 100, 104. i 108. ovog Pravilnika",
+  "target": "čl. 94",
+  "target_act": "state/pravilnik-o-provodjenju-opcih-izbora-2026-godine-u-bosni-i-hercegovini",
+  "target_article": "čl. 94",
+  "target_paragraph": null,
+  "evidence": "state/pravilnik-o-provodjenju-opcih-izbora-2026-godine-u-bosni-i-hercegovini has 144 numbered articles, čl. 1 to čl. 146, and no čl. 94 (article list: state/pravilnik-o-provodjenju-opcih-izbora-2026-godine-u-bosni-i-hercegovini/articles.jsonl).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StatePravilnikOProvodjenjuOpcihIzbora2026GodineUBosniIHerceg.lint_00490",
+  "found_in": "MH-2864"
+ },
+ {
+  "id": "LINT-00491",
+  "category": "repeated_word",
+  "act": "state/pravilnik-o-provodjenju-opcih-izbora-2026-godine-u-bosni-i-hercegovini",
+  "article": "čl. 41",
+  "quote": "u u",
+  "target": "'u' twice",
+  "word": "u",
+  "paragraph": 1,
+  "offset": 197,
+  "evidence": "'u u' in čl. 41, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StatePravilnikOProvodjenjuOpcihIzbora2026GodineUBosniIHerceg.lint_00491",
+  "found_in": "MH-2864"
+ },
+ {
   "id": "LINT-00495",
   "category": "broken_internal_ref",
   "act": "rs/zakon-o-referendumu-i-gradjanskoj-inicijativi",

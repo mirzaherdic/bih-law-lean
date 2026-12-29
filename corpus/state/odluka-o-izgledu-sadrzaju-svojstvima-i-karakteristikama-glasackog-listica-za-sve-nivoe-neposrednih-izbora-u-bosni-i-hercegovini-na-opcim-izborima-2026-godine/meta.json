@@ -1,0 +1,26 @@
+{
+  "title": "Odluka o izgledu, sadržaju, svojstvima i karakteristikama glasačkog listića za sve nivoe neposrednih izbora u Bosni i Hercegovini na Općim izborima 2026. godine",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 56/26",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/coDGs9dYxXw=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=56&NivoIzdavanja_FK=1&GodinaIzdanja=2026",
+    "https://www.sluzbenilist.ba/page/akt/CFNYG74b7h4="
+  ],
+  "fetched_at": "2026-12-29T09:31:21Z",
+  "consolidated": false,
+  "articles": 9,
+  "notes": [
+    "Decision of the Central Election Commission of BiH under čl. 2.9 st. 1 tač. 7 and 8 and čl. 5.14 of the Izborni zakon BiH (corpus/state/izborni-zakon-bosne-i-hercegovine), 23. 7. 2026 (Broj 05-1-02-2-1213-2/26), Službeni glasnik BiH 56/26 (7. 8. 2026). In force on the day it was made (čl. 9). It replaces the Commission's decision 05-1-02-2-1213-1/26 of 7. 5. 2026 (čl. 8), which was not looked for.",
+    "Source: the act page of sluzbenilist.ba (free HTML), Bosnian text, compared line by line with the free PDF of the issue (state_election_bylaws.py --compare). The table in čl. 5 st. 2 is one line per row, its cells joined by ' | '.",
+    "Kept as printed: čl. 3 st. 5 tač. a and c cite 'člana 2. stav (3) tačke a) do f)', though the colours stand in st. 2 and čl. 2 has no st. 3; čl. 4 letters its items a), f), g), h); the preamble cites the election law's amendment 18/13 as '87/13'.",
+    "The samples of the ballots (čl. 7) are pictures and are not ingested. 70/26 (22. 9. 2026) corrects the language of the first page of two candidate lists (K05, K15) in part C of the ballot; it changes no article.",
+    "Act lists of Službeni glasnik BiH 2026 to 89/26 (gazette_toc.py --match IZBOR --match GLASA --match PRIGOVOR, 2026-12-29): the correction in 70/26, no other act on this decision. The pages of 1/26 and 5/26, both earlier than this act, list no act."
+  ],
+  "published": {
+    "issue": "56/26",
+    "date": "2026-08-07",
+    "source": "act list of Službeni glasnik BiH 56/26 on sluzbenilist.ba (gazette_toc.py, MH-2864)"
+  }
+}
