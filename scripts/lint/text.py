@@ -139,6 +139,9 @@ TWO_WORDS = {
     ("rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom", "čl. 34", "продаје продаје"):
         "'Имовина која је предмет продаје продаје се по истој или вишој цијени …': the noun 'продаја' (genitive, 'the subject "
         "of the sale') followed by the verb 'продавати се' ('is sold'); MH-2893",
+    ("state/protokol-o-uklanjanju-nezakonite-trgovine-duhanskim-proizvodima", "čl. 31", "osoba osoba"):
+        "'… ili, ako je ta osoba osoba bez državljanstva, države na čijoj teritoriji …': the subject 'ta osoba' followed by its "
+        "predicate 'osoba bez državljanstva' ('a stateless person'); MH-3088",
 }
 
 

@@ -1,0 +1,220 @@
+"""The treaties health_treaties.py ingests: where each is printed, its notes and its word fixes (MH-3088)."""
+ISSUE = "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja={}&NivoIzdavanja_FK=7&GodinaIzdanja={}"
+TREATY = "This is an international treaty: it stands under the legal order that ratified it, with rank 'law' (corpus/README.md, MH-244). "
+LISTS = ("Amendments and denunciation: none in the act lists of Međunarodni ugovori 2001-2026 (read 2026-12-29); issues not checked: 2002: 9; "
+         "2003: 6; 2008: 4, 5, 10, 11; 2012: 1, 3, 4; 2022: 9.")
+
+BIOMED = "konvencija-o-ljudskim-pravima-i-biomedicini"
+RESEARCH = "dodatni-protokol-uz-konvenciju-o-ljudskim-pravima-i-biomedicini-koji-se-odnosi-na-biomedicinska-istrazivanja"
+CLONING = "dodatni-protokol-uz-konvenciju-o-ljudskim-pravima-i-biomedicini-o-zabrani-kloniranja-ljudskih-bica"
+MEDICRIME = "konvencija-vijeca-evrope-o-krivotvorenju-medicinskih-proizvoda-i-slicnim-krivicnim-djelima"
+TOBACCO = "okvirna-konvencija-svjetske-zdravstvene-organizacije-o-kontroli-duhana"
+ILLICIT = "protokol-o-uklanjanju-nezakonite-trgovine-duhanskim-proizvodima"
+WATER = "protokol-o-vodi-i-zdravlju"
+
+
+def published(issue: str, date: str) -> dict:
+    return {"issue": f"Međunarodni ugovori {issue}", "date": date, "source": "the header of the issue's pages (sluzbenilist.ba PDF, MH-3088)"}
+
+
+ACTS = {
+    BIOMED: {
+        "title": "Konvencija o zaštiti ljudskih prava i dostojanstva ljudskog bića po pitanju primjene biologije i medicine: Konvencija o ljudskim pravima i biomedicini",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 11/07", "url": ISSUE.format(11, 2007), "file": "issue.pdf", "pages": (70, 79), "yu": True, "hung": True, "lead": 9.0,
+        "start": "Na osnovu člana V", "consent": "49/07", "stop": "Broj 01-", "preamble": "Države članice", "closing": "U potvrdu navedenog",
+        "part": r"Poglavlje [IVX]+",
+        "decision": "Odluka o ratifikaciji (Predsjedništvo BiH, broj 01-011-1105-17/07, 11. aprila 2007. godine)", "articles": 38,
+        "published": published("11/07", "2007-10-29"),
+        "notes": [
+            TREATY + "It is the Council of Europe's Oviedo Convention of 4 April 1997 (ETS 164). Entry 'odluka' is the Presidency's ratification "
+             "decision, item 132 of the issue (consent of the Parliamentary Assembly: Odluka PS BiH 49/07 of 30 March 2007, in Međunarodni "
+             "ugovori 2/07); it also ratifies the Dodatni protokol, which the issue prints after the Convention: corpus act "
+             "dodatni-protokol-uz-konvenciju-o-ljudskim-pravima-i-biomedicini-koji-se-odnosi-na-biomedicinska-istrazivanja. (MH-3088)",
+            "In force for BiH since 1 September 2007: signed 16 December 2005, ratified 11 May 2007 (charts of the Council of Europe on "
+             "rm.coe.int; their dates were read in a search engine's extract, since the treaty office refuses automated requests).",
+            "Čl. 23-25 oblige the parties to provide judicial protection, compensation and sanctions; čl. 26 lists the restrictions allowed; "
+             "čl. 27 lets a party give wider protection; čl. 36 allows reservations (none by BiH was found or searched for in the treaty "
+             "office's own list).",
+            "Source: Bosnian edition in the free PDF of the whole issue, pp. 70-79, in the old YU font; words the text layer splits are "
+             "joined by a list in the recipe. Left out: the closing formula and the translator's note (NAPOMENA) after it. Slips of the print "
+             "are kept ('Zabranje je' in čl. 11): the authentic texts are the English and French ones.",
+            LISTS]},
+    RESEARCH: {
+        "title": "Dodatni protokol uz Konvenciju o ljudskim pravima i biomedicini koji se odnosi na biomedicinska istraživanja",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 11/07", "url": ISSUE.format(11, 2007), "file": "issue.pdf", "pages": (70, 79), "yu": True, "hung": True, "lead": 9.0,
+        "start": "Evropski sporazumi - br. 195", "stop": r"Član 3\.$", "preamble": "Države članice", "closing": "Potvrđujući ovo",
+        "part": r"[IVX]+\. POGLAVLJE", "appendix": "DODATAK DOPUNSKOM",
+        "lines": {"Član 16. - Zaštita osoba koje nisu sposobne pristanu na": "Član 15. - Zaštita osoba koje nisu sposobne pristanu na"}, "groups": ("Opis projekta", "Sudionici, pristanak i informacije", "Ostale informacije"),
+        "articles": 40,
+        "published": published("11/07", "2007-10-29"),
+        "notes": [
+            TREATY + "It is the protocol of 25 January 2005 on biomedical research (CETS 195) to the Oviedo Convention. It is ratified by the same "
+             "decision as the Convention (entry 'odluka' of corpus act konvencija-o-ljudskim-pravima-i-biomedicini), which calls it only "
+             "'Dodatni protokol'; the issue prints it after the Convention, before čl. 3 of the decision. The inventory of MH-2792 called it "
+             "the protocol on transplantation (CETS 186): that one is not in the issue. (MH-3088)",
+            "BiH is a party (Council of Europe Action Plan for BiH 2026-2029, read in a search engine's extract); the day it entered into "
+             "force for BiH was not found. The protocol entered into force generally on 1 September 2007. Settle the day before a finding "
+             "rests on it.",
+            "Entry 'Dodatak' is the appendix on the information given to the ethics committee. Source: Bosnian edition in the free PDF of the"
+             " whole issue, pp. 70-79, in the old YU font. The gazette prints the number 16 twice: the first ('Zaštita osoba koje nisu "
+             "sposobne pristanu na istraživanje') is čl. 15 here, as the other articles cite it. Poglavlje VIII is printed without a title. "
+             "Other slips of the print are kept ('istukstvo', 'STRAŽIVANJIMA', 'razultate'): the authentic texts are the English and French "
+             "ones.",
+            LISTS]},
+    CLONING: {
+        "title": "Dodatni protokol uz Konvenciju Vijeća Evrope o zaštiti ljudskih prava i dostojanstva ljudskog bića u pogledu primjene biologije i medicine o zabrani kloniranja ljudskih bića",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 2/15", "url": ISSUE.format(2, 2015), "file": "issue.pdf", "pages": (264, 265), "untitled": True,
+        "start": "Na osnovu člana V", "consent": "1223/14", "stop": "Broj 01-", "preamble": "Države", "closing": "Kao potvrdu toga",
+        "part": "@@",
+        "decision": "Odluka o ratifikaciji (Predsjedništvo BiH, broj 01-50-1-749-39/15, 26. marta 2015. godine)", "articles": 8,
+        "published": published("2/15", "2015-04-09"),
+        "notes": [
+            TREATY + "It is the protocol of 12 January 1998 (ETS 168) to the Oviedo Convention. Entry 'odluka' is the Presidency's ratification "
+             "decision (consent of the Parliamentary Assembly 01,02-05-2-1223/14 of 5 March 2015, in Međunarodni ugovori 1/15). (MH-3088)",
+            "In force for BiH since 1 October 2015 by reckoning: signed 31 July 2014, ratification deposited 4 June 2015 (seventh national "
+             "report of BiH, rm.coe.int/168075a485), and čl. 5 st. 2 gives the first day of the month after three months. No source was read "
+             "that names the day itself.",
+            "Source: Bosnian edition in the free PDF of the whole issue, pp. 264-265. The articles have no titles. The closing formula is left out.",
+            LISTS]},
+    MEDICRIME: {
+        "title": "Konvencija Vijeća Evrope o krivotvorenju medicinskih proizvoda i sličnim krivičnim djelima koja predstavljaju prijetnju za javno zdravlje",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 12/20", "url": ISSUE.format(12, 2020), "file": "issue.pdf", "pages": (10, 16), "hung": True, "romans": True, "indent": 19.9,
+        "as_printed": {"čl. 21": [2, 3, 4]},
+        "start": "Na osnovu člana V", "stop": "Broj 01-", "preamble": "Države članice", "closing": "U potvrdu čega",
+        "part": r"Poglavlje [IVX]+",
+        "decision": "Odluka o ratifikaciji (Predsjedništvo BiH, broj 01-50-1-1430-33/20, 13. maja 2020. godine)", "articles": 33,
+        "published": published("12/20", "2020-08-24"),
+        "notes": [
+            TREATY + "It is the MEDICRIME Convention of 28 October 2011 (CETS 211). Entry 'odluka' is the Presidency's ratification decision (consent "
+             "of the Parliamentary Assembly 01,02-21-1-1768/19 of 23 January 2020, in Međunarodni ugovori 1/20). (MH-3088)",
+            "In force for BiH since 1 January 2021: signed 4 December 2015, ratified 18 September 2020 (the Council of Europe's MEDICRIME "
+             "page; Dutch treaty database, treaty 012602).",
+            "Čl. 5-13 oblige the parties to make acts criminal offences and to set sanctions, čl. 10 to establish jurisdiction; čl. 15-22 "
+             "bind the authorities that prosecute, supervise and cooperate.",
+            "Source: Bosnian edition in the free PDF of the whole issue, pp. 10-16. The gazette numbers the paragraphs of čl. 21 from 2 to 4,"
+             " without a 1: compare the English text before a finding rests on it. Slips of the print are kept (čl. 33 tačka f cites 'član "
+             "46.'; the Convention has 33 articles). Spaces lost between two words are restored by a list in the recipe. The closing formula "
+             "is left out.",
+            LISTS]},
+    TOBACCO: {
+        "title": "Okvirna konvencija Svjetske zdravstvene organizacije o kontroli duhana",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 4/09", "url": ISSUE.format(4, 2009), "file": "issue.pdf", "pages": (34, 45), "yu": True, "plain_titles": True, "plain_parts": True, "indent": 14.2,
+        "start": "Na osnovu člana V", "stop": "Broj 01-", "preamble": "Potpisnice", "closing": "KAO POTVRDU",
+        "part": r"DIO [A-ZČĆŽŠĐ]+:",
+        "decision": "Odluka o ratifikaciji (Predsjedništvo BiH, broj 01-011-839-35/09, 17. marta 2009. godine)", "articles": 38,
+        "published": published("4/09", "2009-05-08"),
+        "notes": [
+            TREATY + "It is the WHO Framework Convention on Tobacco Control of 21 May 2003. Entry 'odluka' is the Presidency's ratification decision, "
+             "item 49 of the issue (consent of the Parliamentary Assembly 312/09 of 26 February 2009, in Međunarodni ugovori 2/09). (MH-3088)",
+            "In force for BiH since 8 October 2009, 90 days after its deposit on 10 July 2009 (United Nations Treaty Collection, IX-4; Dutch "
+             "treaty database, treaty 010032). The time limits that run from entry into force for a party end for BiH on: čl. 11 st. 1 "
+             "(packaging, three years) 8 October 2012; čl. 13 st. 2 and 3 (advertising, five years) 8 October 2014.",
+            "Čl. 5, 6, 8-16, 19 and 21 bind a legislator or an authority; many of them only 'po potrebi' or within national law. Its "
+             "protocol: corpus act protokol-o-uklanjanju-nezakonite-trgovine-duhanskim-proizvodima.",
+            "Source: Bosnian edition in the free PDF of the whole issue, pp. 34-45, in the old YU font; words the text layer splits are "
+             "joined by a list in the recipe. Left out, as not part of the treaty: the foreword, Aneks 1 (resolution SZS 56.1), Aneks 2 "
+             "(history) and the closing formula. Slips of the print are kept.",
+            LISTS]},
+    ILLICIT: {
+        "title": "Protokol o uklanjanju nezakonite trgovine duhanskim proizvodima",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 10/26", "url": ISSUE.format(10, 2026), "file": "issue.pdf", "pages": (1, 18), "plain_titles": True, "plain_parts": True, "indent": 19.8, "smallest": 8,
+        "as_printed": {"čl. 8": [1, 2, 3, 4, 4, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]},
+        "start": "Na osnovu člana V", "stop": "Broj 01-", "preamble": "Strane ovog protokola", "closing": "Prilog 1", "skip": 200,
+        "part": r"DIO [IVX]+",
+        "decision": "Odluka o ratifikaciji (Predsjedništvo BiH, broj 01-50-1-2342-32/26, 3. septembra 2026. godine)", "articles": 47,
+        "published": published("10/26", "2026-10-05"),
+        "notes": [
+            TREATY + "It is the protocol of 12 November 2012 to the WHO Framework Convention on Tobacco Control (corpus act "
+             "okvirna-konvencija-svjetske-zdravstvene-organizacije-o-kontroli-duhana). Entry 'odluka' is the Presidency's ratification "
+             "decision (consent of the Parliamentary Assembly 01,02-21-1-1299/26 of 30 June 2026, in Međunarodni ugovori 5/26). (MH-3088)",
+            "NOT YET IN FORCE for BiH on 2026-12-29: accession deposited 5 November 2026, in force from 3 February 2027 (United Nations "
+             "Treaty Collection, IX-4-a; Dutch treaty database, treaty 012149). A finding on a conflict with it may be made only for the time "
+             "from 3 February 2027. Time limits run from entry into force for the party (čl. 8 st. 3: five and ten years; čl. 12 st. 1: three "
+             "years).",
+            "Čl. 4-19 and 26-31 bind a legislator or an authority: licences (6), customer checks (7), tracking (8), records (9), free zones "
+             "(12), offences and sanctions (14-16), jurisdiction (26), legal assistance (29), extradition (30).",
+            "Source: Bosnian edition in the free PDF of the whole issue, pp. 1-18. The gazette numbers paragraph 4 of čl. 8 as 4.1, 4.2 and "
+             "4.3: each stands as a paragraph. Footnotes stand in the text in brackets, '[fusnota 1: …]'. Left out: the WHO's front matter, "
+             "foreword and contents, the closing formula and Prilog 1-4 (the decision of the Conference of the Parties, history, articles of "
+             "the Framework Convention), which are not part of the protocol, and a stray title line printed before čl. 14 st. 4. 'Okvirne "
+             "ncije' in čl. 3 is the print's slip.",
+            LISTS]},
+    WATER: {
+        "title": "Protokol o vodi i zdravlju uz Konvenciju o zaštiti i korištenju prekograničnih vodotokova i međunarodnih jezera iz 1992.",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 7/10", "url": "https://aarhus.ba/sarajevo/images/docs/Protokol_voda_i_zdravlje.pdf", "file": "protokol.pdf", "pages": (1, 23),
+        "lead": 13.8, "flush": True, "start": "PROTOKOL O VODI", "stop": "@@", "preamble": "Strane ovog", "closing": "U POVODU NAVEDENOG",
+        "part": "@@", "articles": 26,
+        "published": {"issue": "Međunarodni ugovori 7/10", "date": "2010-07-29",
+                      "source": "the act list of the issue on sluzbenilist.ba (MH-3088); the issue itself is not free"},
+        "notes": [
+            TREATY + "It is the protocol of London, 17 June 1999, to the Helsinki water convention of 1992. Ratified by the Presidency's decision "
+             "01-05-1-2019-31/10 of 7 July 2010 in Međunarodni ugovori 7/10 (act page sluzbenilist.ba/page/akt/GnipcUK3BrU=, which has the "
+             "decision and not the protocol, so there is no entry 'odluka'); the consent of the Parliamentary Assembly is in 9/10. (MH-3088)",
+            "In force for BiH since 11 January 2012, 90 days after its deposit on 13 October 2011 (United Nations Treaty Collection, "
+             "XXVII-5-a; Dutch treaty database, treaty 009183). The time limits end for BiH on: čl. 6 st. 3 (targets, two years) 11 January "
+             "2014; čl. 8 st. 3 (surveillance and early warning, three years) 11 January 2015.",
+            "The text is NOT the gazette's: the PDF of 7/10 is not free. It is a Bosnian translation on the site of the Aarhus Centre in "
+             "Sarajevo, which names no gazette; the ministry's copy of the same title (mvteo.gov.ba) could not be reached. Compare the wording"
+             " with the English text, or with the gazette if it becomes readable, before a finding is certified on it.",
+            "Čl. 4-10 bind a legislator or an authority: measures (4), targets and dates (6), data and reports (7), surveillance and plans "
+             "(8), public information (10). Slips of the copy are kept ('koncenzusom', 'ditektno'); the closing formula is left out.",
+            LISTS]},
+}
+
+FIXES: dict[str, list[tuple[str, str, int]]] = {
+    BIOMED: [
+        ("med i - cine", "medicine", 1),
+        ("med i cine", "medicine", 9),
+        ("MED I CINE", "MEDICINE", 1),
+        ("stu pa ", "stupa ", 9),
+        ("in stru ment", "instrument", 1),
+        ("in vi tro", "in vitro", 2)],
+    RESEARCH: [
+        ("med i cine", "medicine", 2),
+        ("in vi tro", "in vitro", 1),
+        ("mon i tor ing", "monitoring", 1),
+        ("min i - mum", "minimum", 1),
+        ("min i mum", "minimum", 1),
+        ("pro ce - dure", "procedure", 1)],
+    CLONING: [],
+    MEDICRIME: [
+        ("odnosnečlanice ,", "odnosne članice,", 1),
+        ("zamoljenečlanice ,", "zamoljene članice,", 1),
+        ("svogdomaćeg", "svog domaćeg", 1),
+        ("preduzetineophodne", "preduzeti neophodne", 1),
+        ("kažnjivaefikasnim", "kažnjiva efikasnim", 1)],
+    TOBACCO: [
+        ("stu pa ", "stupa ", 5),
+        ("prob lem", "problem", 1),
+        ("pe riod", "period", 3),
+        ("stan - dard", "standard", 1),
+        ("stan dard", "standard", 1),
+        ("sta tus", "status", 2),
+        ("među - narodnim", "međunarodnim", 1),
+        ("tekstu - alne", "tekstualne", 1),
+        ("ogla ša - vanja", "oglašavanja", 1),
+        ("zakono - davne", "zakonodavne", 1),
+        ("for - malnog", "formalnog", 1),
+        ("al ter na tive", "alternative", 1),
+        ("min i mum", "minimum", 1),
+        ("Orig i nal", "Original", 1),
+        ("au tom ata", "automata", 2),
+        ("\"Regionalna organizacija za ekonomsku integraciju\"\noznačava", "\"Regionalna organizacija za ekonomsku integraciju\" označava", 1)],
+    ILLICIT: [
+        ("proizvodnog procesa\ue0001\ue001.", "proizvodnog procesa [fusnota 1: Strane mogu u tu svrhu uključiti upućivanje na Harmonizirani sistem terminologije i brojčanog označavanja robe Svjetske carinske organizacije, gdje je to primjenjivo.].", 1),
+        ("tim pitanjima\ue0002\ue001.", "tim pitanjima [fusnota 2: Prema potrebi, nacionalni ili domaći, odnosi se jednako na organizacije za regionalnu ekonomsku integraciju.].", 1),
+        ("u sigurnoj\ue0001\ue001 razmjeni", "u sigurnoj [fusnota 1: Sigurna razmjena informacija između dviju strana otporna je na presretanje i neovlašteno mijenjanje (krivotvorenje). Drugim riječima, informacije razmijenjene između dviju strana ne može pročitati ili izmijeniti treća strana.] razmjeni", 1),
+        ("učestvovalа", "učestvovala", 1),
+        ("\nProtokol o uklanjanju nezakonite trgovine duhanskim proizvodima 4. Kako", "\n4. Kako", 1)],
+    WATER: [
+        ("SАRADNJA", "SARADNJA", 1),
+        ("te n) Pri", "te\nn) Pri", 1),
+        ("ili c) Ako", "ili\nc) Ako", 1),
+        ("budućih generacija ;", "budućih generacija;", 1)],
+}
+
+BREAKS = {
+    TOBACCO: ["3. Potpisnice obezbjeđuju stope"],
+    ILLICIT: ["4.1 Kako bi", "4.2 Informacije iz", "4.3 Ako informacije", "4. Kako bi se poboljšala"],
+    WATER: ["Primajući na znanje Konvenciju o procjeni"],
+}
