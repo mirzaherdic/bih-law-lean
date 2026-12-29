@@ -294,3 +294,15 @@ Acts: `state/pravilnik-o-nacinu-uzimanja-biometrijskih-podataka-u-postupku-izdav
 - Čl. 7 of that rulebook and čl. 4 of the instruction on exchange hold two norms each, entry into force and application; the day of application depends on the decision 13/13, which is not in `corpus/`.
 - Court Police rulebook: the references to the earlier data protection law and to the Pravilnik 67/09 are kept in `refs` and `action` as printed; what they mean under the law of 12/25 is for the candidate search. Čl. 6 st. 2
   names two of the three books, and its norms say so. The three forms are not in the corpus text.
+
+## Central database on foreigners: norms (MH-2972)
+
+Act: `state/pravilnik-o-centralnoj-bazi-podataka-o-strancima` (46/25)
+
+- **Norms**: every article, paragraph and list item; conventions: `corpus/conventions/border-and-residence.md`. The references to čl. 6 are written out in the actions, so that the data of two records compare without opening čl. 6.
+- **Access** differs by article: all six bodies of the Zakon o strancima čl. 129 st. 4 in čl. 9–12, 16 and most of the residence articles; without the MVP in čl. 20, 24, 26–28, 41, 42; without the MVP and the Border Police in čl. 39;
+  without the MVP, the OSA and the police in čl. 15, 36, 37. The DKP BiH are named as recipients in čl. 13, 17, 19, 21–23, 25, 40, and as controllers in čl. 13, 22, 23, though čl. 4 tač. e and f name only the MVP.
+- **Biometric data** (čl. 6 st. 3) are entered in the records of čl. 9, 20, 25, 30, 32, 39 and 42; not in that of čl. 12, nor in that of asylum seekers (čl. 44), for which the Zakon o azilu čl. 80 st. 3 has them.
+- **Odd wording kept**: čl. 21 st. 2 opens 'Podaci o pozivaocu' and lists data on the invited foreigner too (tač. c); čl. 33's second paragraph (3) is cited as `čl. 33`; čl. 51 st. 9 calls a requesting authority 'primalac podataka', which čl. 4 tač. g
+  says it is not. Čl. 13, 17 and 40 st. 1 tač. f are two norms each, as st. 2 divides the entry between the two instances after item 6.
+- **Read beside the parent laws at extraction, not searched**: the leads are in the body of the candidate search, MH-2996.

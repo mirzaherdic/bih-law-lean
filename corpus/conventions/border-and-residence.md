@@ -46,3 +46,7 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   A provision that waits for technical conditions carries that as a condition, and the postponing paragraph is a `definition`. Value keys:
   `retention_years`, `retention_years_max`, `retention_hours`, `retention_hours_max`, `retention_from`, `retention` ('permanent'),
   `available_hours`, `reuse_months_under`, `age_under`, `fingerprints`, `threshold_hours`.
+- Central database on foreigners (MH-2972, state 46/25) uses the same names and: `IT and Telecommunications Sector of the Ministry (…)`, `Immigration Sector of the Ministry (…)`, `Asylum Sector of the Ministry (…)`, `organisational unit of the
+  Service for Foreigners' Affairs (…)`, `first-instance authority`, `second-instance authority`, `OSA and police (…)`, `requesting authority (…)`, `person given a user account (…)`. Each lettered item of a list of data is one `obligation` of the
+  body that does the technical processing, naming the record and every numbered sub-item; items with two or three letters ('aa)', 'hhh)') are further norms on the paragraph, the letters in `action`. Technical processing is a
+  `competence`, access a `permission` whose `action` names every recipient, the controller a `definition`. Value keys: `fine_km_from` (a fine of that amount or more as a ground for entry in a record), `frequency_per_year_min`, `members`.
