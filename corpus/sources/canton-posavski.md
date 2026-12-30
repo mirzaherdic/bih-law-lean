@@ -4,6 +4,7 @@ Records of the sources of particular acts of Posavski kanton (`canton-posavski`)
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/canton-posavski--education.md`: education laws and bylaws found by survey, to ingest.
+`corpus/sources/canton-posavski--health.md`: health insurance bylaws found by survey, to ingest.
 
 ## Posavski kanton: health care laws (MH-159)
 

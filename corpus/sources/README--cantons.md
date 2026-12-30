@@ -164,3 +164,10 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Health insurance law and pharmacy rulebooks (MH-3103) | canton-10--health |
 | Rulebooks 10/18 and 1/19 (MH-3103) | canton-hercegovacko-neretvanski--health |
 | Decrees and rulebooks on health care and health insurance (MH-3104) | canton-sarajevo--health |
+| BPK Goražde: health insurance bylaws not yet in the corpus (MH-3105) | canton-bosansko-podrinjski--health |
+| Posavski kanton: health insurance bylaws not yet in the corpus (MH-3105) | canton-posavski--health |
+| SBK: health insurance law and bylaws not yet in the corpus (MH-3105) | canton-srednjobosanski--health |
+| Tuzlanski kanton: health insurance bylaws not yet in the corpus (MH-3105) | canton-tuzlanski--health |
+| Unsko-sanski kanton: health insurance bylaws not yet in the corpus (MH-3105) | canton-unsko-sanski--health |
+| Zeničko-dobojski kanton: health insurance bylaws not yet in the corpus (MH-3105) | canton-zenicko-dobojski--health |
+| ŽZH: health institution laws and health insurance bylaws not yet in the corpus (MH-3105) | canton-zapadnohercegovacki--health-and-planning |

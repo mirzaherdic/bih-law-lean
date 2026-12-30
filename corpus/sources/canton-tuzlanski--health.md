@@ -107,3 +107,33 @@ Quirks:
   'Број:' after the President's name, so the amending text is cut after 'с.р.'.
 - 9/12 sets its laws in TimesNewRomanPSMT with a ToUnicode map (Cyrillic as printed); its masthead and running heads are
   in Cyrillic YU fonts ('IZDAWE' for 'ИЗДАЊЕ').
+
+## Tuzlanski kanton: health insurance bylaws not yet in the corpus (MH-3105)
+
+Searched on 2026-12-30. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses and from the institute's site; the acts below are **not in the corpus** and may not be cited until ingested. 'Site only' means that no gazette number was found: the ingest looks for one first.
+
+**Basis.** The institute posts the gazette pages of its acts at `https://zzotk.ba/odluke-i-uredbe/`, `/pravilnici/` and `/zakoni/`; the gazette is at `https://skupstinatk.gov.ba/Dokumenti/sl_novine/YYYY/` (read to 14/26; later issues answered 404). Both sites refuse the bare agent `Mozilla/5.0` with 406 and serve plain `curl`. Ingest: MH-3400 (co-payment, devices, sick pay), MH-3401 (the rest).
+
+| Subject | Act | Gazette (Službene novine TK) | State |
+|---|---|---|---|
+| Co-payment | Decision | 10/23 (item 629, p. 1466); earlier 17/17 (item 677, p. 1423) | Readable |
+| Refund of the premium | Instruction | 11/23, 15/23; earlier 5/18, 18/18, 2/19, 7/21, 20/22 | Readable |
+| Medical devices | Decree | 11/22 (item 487, p. 1220), changes 17/22 (item 897), 2/24 (item 108, p. 166), 3/26 (p. 265); earlier 13/18, 18/13 | Readable |
+| Medical devices, list | List for 2026 | 1/26; earlier 18/13, 14/14, 15/15, 5/17, 14/18, 11/19, 1/22, 2/23, 16/23, 2/24 (corrected 3/24), 1/25 | Readable |
+| Sick pay | Rulebook | 7/22 (item 390, p. 713), changes 17/23 (item 1123), 8/25 (item 503, p. 1036), 18/25 (item 1053, p. 2574); control 17/17 (item 747) | Readable; lowest amount, decision of 28. 4. 2022, site only |
+| Rehabilitation | Rulebook | 7/21 (item 431, p. 969), changes 18/21 (p. 2234), 4/24 (p. 755, corrected 5/24) | Readable |
+| Co-financing of services | Decision | 2/24 (item 233, p. 271) | Readable |
+| Transport costs | Decision | 18/18 (p. 1926), change 2/24 (item 232) | Readable |
+| Treatment abroad | Instruction of 2017, change 3/25 (p. 238); pupils and students 7/22 (item 389, p. 712); foreign insurance 11/22 (item 540) | as named | Readable |
+| CT, MR, eye tests, screening | Decisions | 4/23 (from item 411), 18/23, 16/26 (pp. 1788–1791) | Readable; 16/26 at the institute's site |
+| Control of contracted institutions | Rulebook | 7/21 (item 432), 2/23 (p. 217) | Readable |
+| Medical commission of second instance | Rulebook | 4/16 (item 337) | Readable |
+| Pharmacies | Locations, each year | 5/26 (item 397) | Readable |
+| Medicines | Decree on lists of medicines | probably 10/22 (page headed 20. 5. 2022) | Readable (`2022/06/Uredba-o-lijekovima…`); check the number |
+| Veterans | Wider rights 11/20 with 17/23, 9/24; rehabilitation and devices 9/24, 1/25 | as named | Readable |
+| Other | Contributions 14/22 (item 679, p. 1535); own insurance 17/22 (p. 1802); electronic card 12/22, 1/24, 9/24, 16/26 (item 1319); health council 17/22, 12/23; statute 4/16 (item 338, p. 381) | as named | Readable |
+
+- **Assisted reproduction**: 2/22 and an earlier decision, repealed by 11/23.
+- **Site only**: procedure for services in short supply (20. 6. 2025).
+- **Treatment outside the canton**: no separate act found besides the co-payment, transport and co-financing decisions.
+- **Waiting lists**: no act of the canton found. The federal rules apply where they exist; nothing further to search.

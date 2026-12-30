@@ -5,6 +5,7 @@ Records of the sources of particular acts of Zeničko-dobojski kanton (`canton-z
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/canton-zenicko-dobojski--police-and-pay.md`: internal affairs, police and pay.
 `corpus/sources/canton-zenicko-dobojski--education.md`: education bylaws found by survey, to ingest.
+`corpus/sources/canton-zenicko-dobojski--health.md`: health insurance bylaws found by survey, to ingest.
 
 ## ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181)
 

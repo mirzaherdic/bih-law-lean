@@ -14,7 +14,7 @@ Roadmap phase 5, Zapadnohercegovački kanton, health. Recipe: `scripts/corpus/zz
 |---|---|---|
 | Zakon o zdravstvenoj zaštiti | Narodne novine Županije Zapadnohercegovačke 3/13 of 8. 2. 2013 (item 27, pp. 38–73; Assembly, 8. 2. 2013, Broj: 01-02-1-XXIV-136/13); Zakoni o izmjenama i dopuni / dopunama 21/17 (item 481, Broj: 01-02-1-XXVIII-1218/17), 23/20 (item 372, Broj: 01-02-1-XVIII-868/20), 19/22 (item 469, Broj: 01-02-1-XXX-696/22) | **Ingested**, the three amending laws applied by amend.py; 209 articles (čl. 61a inserted, čl. 202 deleted), 994 norms. It ended the application of the earlier law 7/99 (čl. 207; not ingested) |
 | Zakon o ljekarničkoj djelatnosti | 6/21 of 31. 3. 2021 (item 195, pp. 370–382; Assembly, 31. 3. 2021, Broj: 01-02-1-XXII-336/21) | **Ingested**, as published (no amending law); 69 articles, 328 norms |
-| Zakon o preuzimanju prava i obveza i usklađivanju organizacije i poslovanja Zavoda za javno zdravstvo ŽZH; the four laws of the same title on the Dom zdravlja Široki Brijeg, Ljubuški, Posušje and Grude | 35/23 of 20. 10. 2023 (adopted the same day, 11th session); the Zakoni o izmjeni of the Zavod's and the Dom zdravlja Grude's laws 2/25 of 23. 1. 2025 (items 51 and 52) | **Not ingested**: the gazette text of 35/23 was not found on a free official site (MH-796, "laws on single health institutions" below) |
+| Zakon o preuzimanju prava i obveza i usklađivanju organizacije i poslovanja Zavoda za javno zdravstvo ŽZH; the four laws of the same title on the Dom zdravlja Široki Brijeg, Ljubuški, Posušje and Grude | 35/23 of 20. 10. 2023 (adopted the same day, 11th session); the Zakoni o izmjeni of the Zavod's and the Dom zdravlja Grude's laws 2/25 of 23. 1. 2025 (items 51 and 52) | Not ingested yet: the text is readable as a guest in the gazette's archive (MH-3105, last section); ingest: MH-3395 |
 | Zakon o zdravstvenom osiguranju (posted by the canton's institute) | on the insurance institute's site (zzozzh.com, 'Zakoni': 'ZAKON-O-ZDRAVSTVENOM-OSIGURANJU-sa-izmjenama.pdf') | **No cantonal law** (MH-2792, file opened 2026-12-29): the file is the federal Zakon o zdravstvenom osiguranju, Službene novine FBiH 30/97, 7/02, 70/08, 48/11, which is in the corpus |
 
 **Where the texts are.** The gazette (Narodne novine Županije Zapadnohercegovačke) is published by the Assembly
@@ -68,6 +68,8 @@ in Službene novine FBiH were not searched. The same pages show the five health 
 amendments (table above).
 
 ### ŽZH: laws on single health institutions, search for the gazette text (MH-796)
+
+**Superseded by MH-3105**: the guest entry of the gazette's archive gives 35/23 and 2/25 whole (last section of this file).
 
 Searched on 2026-12-22; **nothing ingested**: the five base laws are in Narodne novine ŽZH 35/23, of which no free official
 site found posts the pages that hold them.
@@ -171,3 +173,26 @@ short procedure (its press release names the articles changed, as applied here);
 construction or spatial planning on its agenda (the 25th session, 9. 4. 2026, adopted a decision on the commission for
 expert opinions under the Zakon o prostornom uređenju and heard a draft Zakon o zaštiti prirode). The gazette's own lists
 need a login and were not read.
+
+## ŽZH: health institution laws and health insurance bylaws not yet in the corpus (MH-3105)
+
+Searched on 2026-12-30. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses and from the institute's site; the acts below are **not in the corpus** and may not be cited until ingested. 'Site only' means that no gazette number was found: the ingest looks for one first.
+
+**Basis.** The gazette's archive gives every issue older than 365 days to a guest (`scripts/corpus/zzh_pay_base.py`, `archive(year, number)`), which MH-796 did not know. The institute's site is `https://zzozzh.com` ('Prava osiguranika'; paths below under `/wp-content/uploads/`), the Ministry's page 'Propisi' is at `https://mzrss-zzh.com`. No cantonal insurance law exists. Ingest: MH-3395 (laws), MH-3396 (bylaws).
+
+| Subject | Act | Gazette (Narodne novine ŽZH) | State |
+|---|---|---|---|
+| **Laws on single health institutions** | Zavod za javno zdravstvo; Dom zdravlja Ljubuški, Široki Brijeg, Grude, Posušje | 35/23, items 767 (p. 1194), 768, 769 (p. 1202), 770, 771 (p. 1210); changes 2/25, items 51 and 52 (pp. 122–123) | **Full text readable** in the guest archive |
+| Co-payment | Decision | 1/17; earlier 1/06, 3/07, 3/09, 5/10 | Readable |
+| Medical devices | Decree | 3/19, changes 23/21, 33/23, 27/25; earlier 17/08, 20/09, 19/11 | Readable; list of February 2026 site only (`testNewSite/wp-content/uploads/2026/02/Lista-pomagala-veljaca-2026.pdf`) |
+| Sick pay | Decision U-V-12-48-9-II/20 of 31. 8. 2020, change of 14. 5. 2022 | none | Site only (`2021/05/odluka-o-naknadi-place-2020.pdf`, `2025/03/`) |
+| Travel costs, funeral costs | Decisions of 31. 1. 2023 | none | Site only (`2023/02/`) |
+| Pharmacies | Rulebook | 13/21, changes 38/23, 15/24, 2/25; earlier locations 3/19 | Readable |
+| Free choice of doctor | Rulebook | 6/08 | Readable |
+| Examination of the dead | Instruction | 24/22, changes 33/22, 19/23, 24/25 | Readable |
+| Medicines | Lists | 9/16, 14/17, 23/17, 12/18, 13/21, 18/22 (item 455), 8/25 | Readable; lists, low priority |
+| Other | Contributions 10/09, changes 11/14, 14/23; uninsured clergy 25/23; the institute's statute 12/11 (earlier 11/02, 17/07) | as named | Readable |
+
+- **Site only**: assisted reproduction (2. 6. 2021), PET/CT (1. 4. 2026), biological medicines (11. 7. 2024), enteral food (11. 6. 2025), gluten-free food (9. 4. 2024), one-off aid (20. 12. 2023), Vancomycin (8. 2. 2022), Fragmin and Clexane, aids for the deaf.
+- **Treatment outside the canton**: no act found.
+- **Waiting lists**: no act of the canton found. The federal rules apply where they exist; nothing further to search.

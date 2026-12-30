@@ -4,6 +4,7 @@ Records of the sources of particular acts of Unsko-sanski kanton (`canton-unsko-
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/canton-unsko-sanski--education.md`: education laws and bylaws found by survey, to ingest.
+`corpus/sources/canton-unsko-sanski--health.md`: health insurance bylaws found by survey, to ingest.
 
 ## Unsko-sanski kanton: health care laws (MH-150)
 
