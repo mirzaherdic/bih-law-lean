@@ -163,3 +163,4 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Kanton Sarajevo: veterans' law and bylaws under the social protection law (MH-3054) | canton-sarajevo--social-protection |
 | Health insurance law and pharmacy rulebooks (MH-3103) | canton-10--health |
 | Rulebooks 10/18 and 1/19 (MH-3103) | canton-hercegovacko-neretvanski--health |
+| Decrees and rulebooks on health care and health insurance (MH-3104) | canton-sarajevo--health |

@@ -47588,7 +47588,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **228** · reference to a deleted provision: **52** · repeated word: **75**
+Total: broken reference to another act: **3** · broken internal reference: **229** · reference to a deleted provision: **52** · repeated word: **75**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -47950,6 +47950,12 @@ repeated word: 1
 repeated word: 1
 
 - LINT-00207 (probable, repeated word) čl. 68: “ovog ovog”. 'ovog ovog' in čl. 68, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonSarajevoKolektivniUgovorIzmedjuVladeKantonaSarfbc670cd.lint_00207`
+
+### corpus/canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava
+
+broken internal reference: 1
+
+- LINT-00560 (probable, broken internal reference) čl. 15: “stavu (5) tačka a) ovog člana” → čl. 15 st. 5 tač. a. canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava čl. 15 st. 5 prints no lettered points at any level, as lines or in its text, so it has no point a. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonSarajevoPravilnikOKontroliPropisivanjaIzradeIsporukePr.lint_00560`
 
 ### corpus/canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo
 

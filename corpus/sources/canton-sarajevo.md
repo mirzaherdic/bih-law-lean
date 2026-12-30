@@ -7,6 +7,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/canton-sarajevo--constitution-and-government.md`: the Constitution, the Government and the administration.
 `corpus/sources/canton-sarajevo--education.md`: kindergartens, implementing acts on preschools, schools and higher education, co-financing of State institutions (the education laws themselves are in the main file).
 `corpus/sources/canton-sarajevo--social-protection.md`: veterans, and the bylaws under the social protection law (that law itself is in the main file).
+`corpus/sources/canton-sarajevo--health.md`: health care and health insurance.
 
 ## Zakon o ustanovama: whether the canton has a law of its own (MH-1190)
 
