@@ -47588,7 +47588,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **224** · reference to a deleted provision: **52** · repeated word: **75**
+Total: broken reference to another act: **3** · broken internal reference: **226** · reference to a deleted provision: **52** · repeated word: **75**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -48568,6 +48568,12 @@ broken internal reference: 1
 
 - LINT-00031 (probable, broken internal reference) čl. 4: “става 2. тачка 1) овог члана” → čl. 4 st. 2 tač. 1. rs/pravilnik-o-uslovima-nacinu-i-postupku-ostvarivanja-prava-na-oporezivanje-dohotka-iz-stranih-izvora čl. 4 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 1. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.RsPravilnikOUslovimaNacinuIPostupkuOstvarivanjaPravaNaOporez.lint_00031`
 
+### corpus/rs/zakon-o-apotekarskoj-djelatnosti
+
+broken internal reference: 1
+
+- LINT-00554 (probable, broken internal reference) čl. 51: “(члан 17. став 3.)” → čl. 17 st. 3. rs/zakon-o-apotekarskoj-djelatnosti čl. 17 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOApotekarskojDjelatnosti.lint_00554`
+
 ### corpus/rs/zakon-o-bankama-republike-srpske
 
 broken internal reference: 1
@@ -48706,6 +48712,12 @@ broken internal reference: 4
 - LINT-00346 (probable, broken internal reference) čl. 71: “člana 8. stav 2, člana 13. stav 4, člana 15. stav 2, člana 18. stav 6, člana 48. stav 3, člana 50. stav 4, člana 53. stav 2. i člana 55. stav 2. ovog zakona” → čl. 18 st. 6. rs/zakon-o-zastiti-na-radu čl. 18 has 5 paragraph(s) (numbered 1 to 5). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOZastitiNaRadu.lint_00346`
 - LINT-00347 (probable, broken internal reference) čl. 71: “člana 8. stav 2, člana 13. stav 4, člana 15. stav 2, člana 18. stav 6, člana 48. stav 3, člana 50. stav 4, člana 53. stav 2. i člana 55. stav 2. ovog zakona” → čl. 50 st. 4. rs/zakon-o-zastiti-na-radu čl. 50 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOZastitiNaRadu.lint_00347`
 - LINT-00348 (probable, broken internal reference) čl. 71: “člana 8. stav 2, člana 13. stav 4, člana 15. stav 2, člana 18. stav 6, člana 48. stav 3, člana 50. stav 4, člana 53. stav 2. i člana 55. stav 2. ovog zakona” → čl. 55 st. 2. rs/zakon-o-zastiti-na-radu čl. 55 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOZastitiNaRadu.lint_00348`
+
+### corpus/rs/zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva
+
+broken internal reference: 1
+
+- LINT-00555 (probable, broken internal reference) čl. 55: “(члан 29. став 4)” → čl. 29 st. 4. rs/zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva čl. 29 has 3 paragraph(s) (numbered 1 to 3). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.RsZakonOZdravstvenojDokumentacijiIEvidencijamaUOblastiZdravs.lint_00555`
 
 ### corpus/rs/zakon-o-zdravstvenoj-zastiti
 

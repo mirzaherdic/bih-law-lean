@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00555",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva",
+  "article": "čl. 55",
+  "quote": "(члан 29. став 4)",
+  "target": "čl. 29 st. 4",
+  "target_act": "rs/zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva",
+  "target_article": "čl. 29",
+  "target_paragraph": 4,
+  "evidence": "rs/zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva čl. 29 has 3 paragraph(s) (numbered 1 to 3). The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOZdravstvenojDokumentacijiIEvidencijamaUOblastiZdravs.lint_00555",
+  "found_in": "MH-3097"
+ }
+]

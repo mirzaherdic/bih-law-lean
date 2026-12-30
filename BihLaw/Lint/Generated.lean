@@ -142,6 +142,7 @@ import BihLaw.Lint.Generated.RsPravilnikOPostupanjuUZemljisnoknjiznimStvarima
 import BihLaw.Lint.Generated.RsPravilnikOSadrzajuINacinuPolaganjaZavrsnogIMaturskogIspita
 import BihLaw.Lint.Generated.RsPravilnikOTransfernimCijenamaIMetodamaZaNjihovoUtvrdjivanj
 import BihLaw.Lint.Generated.RsPravilnikOUslovimaNacinuIPostupkuOstvarivanjaPravaNaOporez
+import BihLaw.Lint.Generated.RsZakonOApotekarskojDjelatnosti
 import BihLaw.Lint.Generated.RsZakonOBankamaRepublikeSrpske
 import BihLaw.Lint.Generated.RsZakonOIzvrsnomPostupku
 import BihLaw.Lint.Generated.RsZakonOLovstvu
@@ -163,6 +164,7 @@ import BihLaw.Lint.Generated.RsZakonOUpravnimSporovima
 import BihLaw.Lint.Generated.RsZakonOUredjenjuProstoraIGradjenju
 import BihLaw.Lint.Generated.RsZakonOZastitiIPostupanjuSaDjecomIMaloljetnicimaUKrivicnomP
 import BihLaw.Lint.Generated.RsZakonOZastitiNaRadu
+import BihLaw.Lint.Generated.RsZakonOZdravstvenojDokumentacijiIEvidencijamaUOblastiZdravs
 import BihLaw.Lint.Generated.RsZakonOZdravstvenojZastiti
 import BihLaw.Lint.Generated.StateEvropskaSocijalnaPoveljaRevidirana
 import BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine

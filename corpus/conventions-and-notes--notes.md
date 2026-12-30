@@ -285,6 +285,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o doprinosima (MH-2323) | `notes/rs--finance.md` |
 | Zakon o registraciji poslovnih subjekata u Republici Srpskoj: norms (MH-81) | `notes/rs--finance.md` |
 | Zakon o zaštiti mentalnog zdravlja (MH-2783) | `notes/rs--health.md` |
+| Pharmacy, health documentation and health chambers (MH-3097) | `notes/rs--health.md` |
 | Zakon o ostvarivanju prava na besplatnu pravnu pomoć: norms (MH-2943) | `notes/rs--legal-aid.md` |
 | Pardon, register of sexual offenders against children, amnesty, witness protection: norms (MH-2912) | `notes/rs--pardon-amnesty-and-witnesses.md` |
 | Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske (MH-2619, MH-2622) | `notes/rs--prisons.md` |

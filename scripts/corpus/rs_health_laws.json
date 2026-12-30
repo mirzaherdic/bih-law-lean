@@ -1,0 +1,136 @@
+{
+ "zakon-o-apotekarskoj-djelatnosti": {
+  "title": "Закон о апотекарској дјелатности",
+  "gazette": "Službeni glasnik Republike Srpske 119/08, 1/12, 33/14, 90/23",
+  "articles": 63,
+  "published": [
+   "119/08",
+   "2008-12-18"
+  ],
+  "files": [
+   [
+    "https://fkrs.org/wp-content/uploads/2020/01/Zakon_o_apotekarskoj_djelatnosti.pdf",
+    "Zakon_o_apotekarskoj_djelatnosti.pdf"
+   ],
+   [
+    "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/18423",
+    "pravosudje-18423.pdf"
+   ]
+  ],
+  "more_urls": [],
+  "domains": [
+   "Health care and health insurance"
+  ],
+  "known_differences": [
+   "čl. 10: reublike | republike",
+   "čl. 21a: brisano | brisan",
+   "čl. 33: brisano | brisan",
+   "čl. 34: brisano | brisan",
+   "čl. 35: brisano | brisan",
+   "čl. 49: ako | -"
+  ],
+  "notes": [
+   "Not an official consolidated text: none was found. The text is the Zakon o apotekarskoj djelatnosti as published in Službeni glasnik Republike Srpske 119/08 (18 December 2008), with the amending laws 1/12 (5 January 2012), 33/14 (30 April 2014) and 90/23 (9 October 2023) applied by hand (MH-3097), edit by edit in scripts/corpus/amendments/rs-zakon-o-apotekarskoj-djelatnosti.json, by scripts/corpus/rs_health_laws.py. Each of the four laws enters into force on the eighth day after its publication. Kept in the gazette's Cyrillic.",
+   "Source: one PDF of the Pharmaceutical Chamber of Republika Srpska (fkrs.org) with the gazette pages of all four laws. Every text an edit puts in was found in the amending law's gazette page. After 33/14 the result was compared word by word with the consolidation of 119/08, 1/12 and 33/14 posted by the High Judicial and Prosecutorial Council (pravosudje.ba; Latin): it differs in čl. 10 (the gazette prints 'Реублике'), in the word for a deleted article and in čl. 49 st. 1, where the copy leaves out 'ako' in the item on working hours; that item was rewritten by 90/23. The edits of 90/23 have no second consolidation to compare with; every text they put in also stands in the whole issue 90/23 posted by the RS Institute of Statistics (rzs.rs.ba), and the result was read against the gazette page.",
+   "Amendments: the act lists of Službeni glasnik Republike Srpske 2008 to 2026 on online.slglasnik.org (gazette_toc.py), read by title for this issue, show 1/12, 33/14 and 90/23 and no other act on this law; 90/23 čl. 1 cites it as 'бр. 119/08, 1/12 и 33/14'.",
+   "How the amending laws were read. 1/12 čl. 2 deletes čl. 2 item a) and says the other items 'move up': relettered in Cyrillic order (б–љ become а–л). 33/14 undoes what 1/12 had added on the 'дипломирани фармацеут са 180 ECTS бодова' (čl. 20, 21а, 23, 24, 29, 51). 1/12 čl. 14 deletes čl. 33 to 35 and 33/14 čl. 2 deletes čl. 21а: '(брисано)'. Where an amending law adds a word such as 'и' or a comma to a list, or rewrites an item without its closing mark, the list's punctuation is completed as its place requires (čl. 49 st. 1 items б), в), д); closing full stops that 90/23 prints outside the quotation marks).",
+   "As printed, kept: čl. 7 st. 1 'осим, снабдијевања'; čl. 10 st. 1 'Реублике'; čl. 44 'Минстарство'; čl. 49 st. 1 е) 'члана 24.,'; čl. 53 st. 1 б) 'осталим производа' and a full stop inside the list. čl. 51 st. 1 б) punishes heading several pharmacies by reference to 'члан 17. став 3.', but čl. 17 has two paragraphs. čl. 41 st. 2 forbids trade in pharmaceutical waste 'у складу са овим законом'. čl. 53 st. 2 and čl. 55 cite the earlier medicines law as 19/01 and 34/08 (its amendment 113/05 is not named).",
+   "čl. 55 ended čl. 61 to 64 of the earlier Zakon o lijekovima. On that law, on the medicines law 118/21 and on the state law 58/08 see corpus/sources/rs--health-professions.md."
+  ],
+  "published_source": "the running header of the gazette pages of 119/08 in the Pharmaceutical Chamber's PDF ('Четвртак, 18. децембар 2008.'); online.slglasnik.org has no readable act list for this issue"
+ },
+ "zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva": {
+  "title": "Закон о здравственој документацији и евиденцијама у области здравства",
+  "gazette": "Službeni glasnik Republike Srpske 57/22",
+  "articles": 58,
+  "published": [
+   "57/22",
+   "2022-06-16"
+  ],
+  "files": [
+   [
+    "https://komorastomatologa.com/wp-content/uploads/2023/03/SG_57-22-Zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama.pdf",
+    "SG_57-22.pdf"
+   ],
+   [
+    "https://vstv.pravosudje.ba/vstvfo-api/vijest/download/90774",
+    "pravosudje-90774.pdf"
+   ]
+  ],
+  "more_urls": [
+   "https://porodicnamedicina.com/wp-content/uploads/2020/09/SG_57-22-Zakon-o-zdrav-dok-i-evidenc.pdf"
+  ],
+  "line_ends": [
+   [
+    "јавноздравственог",
+    "јавно-здравственог"
+   ],
+   [
+    "социјалномедицинског",
+    "социјално-медицинског"
+   ],
+   [
+    "и/ или ћелија",
+    "и/или ћелија"
+   ]
+  ],
+  "domains": [
+   "Health care and health insurance",
+   "Personal data"
+  ],
+  "known_differences": [],
+  "notes": [
+   "The Zakon o zdravstvenoj dokumentaciji i evidencijama u oblasti zdravstva as published in one gazette issue, no amendment: Službeni glasnik Republike Srpske 57/22 (16 June 2022; Broj: 02/1-021-579/22), in force on the eighth day after publication (čl. 58). čl. 57 repealed the Zakon o evidencijama i statističkim istraživanjima u oblasti zdravstvene zaštite (53/07), which is not ingested. Kept in the gazette's Cyrillic.",
+   "Source: the gazette pages posted by the Chamber of Dental Medicine of Republika Srpska (komorastomatologa.com); porodicnamedicina.com posts the same file, byte for byte. Compared word by word with the copy of the High Judicial and Prosecutorial Council (pravosudje.ba; Latin half): no word differs.",
+   "Corrected from the page's typesetting (scripts/corpus/rs_health_laws.py): a hyphen lost at a line end in 'јавно-здравственог', 'социјално-медицинског' and a space in 'и/или'; six lines cut by a column or page break put together (čl. 2, 10, 28, 45, 48, 51); Latin letters a and o set in Cyrillic words (title of ГЛАВА II, čl. 28, 41, 52) written in Cyrillic.",
+   "Amendments: the act lists of Službeni glasnik Republike Srpske 2022 to 2026 on online.slglasnik.org (gazette_toc.py), read by title for this issue, show none.",
+   "As printed, kept. References that do not fit: čl. 35 st. 6 to 8 make exceptions to 'став 4.', which sets time limits for individual reports, though they concern the collective reports of st. 5; čl. 55 st. 1 t. 1) names 'члан 29. став 4' and čl. 29 has three paragraphs; čl. 52 st. 1 t. 15) names 'члан 37. став 1' and čl. 37 has one unnumbered paragraph. čl. 29 st. 2 lists čl. 29 itself. Words: 'извештај' (čl. 10 t. 14)), 'здравственом установа' (čl. 41 st. 3), 'начину раду' (čl. 39 st. 5), '2) 3)' without a comma (čl. 52 st. 2)."
+  ],
+  "continuations": [
+   "обављају и здравствену дјелатност (у даљем",
+   "документације и извјештаја и служи",
+   "3) овог члана сачињава се",
+   "23. и 24. овог закона десет",
+   "и Фонда, као и на захтјев",
+   "ИЗИС,"
+  ]
+ },
+ "zakon-o-zdravstvenim-komorama": {
+  "title": "Закон о здравственим коморама",
+  "gazette": "Službeni glasnik Republike Srpske 35/03",
+  "articles": 25,
+  "published": [
+   "35/03",
+   "2003-05-17"
+  ],
+  "files": [
+   [
+    "https://fkrs.org/wp-content/uploads/2020/01/1Zakon_o_zdravstvenimKomoramaRS.pdf",
+    "1Zakon_o_zdravstvenimKomoramaRS.pdf"
+   ],
+   [
+    "https://komorastomatologa.com/wp-content/uploads/2022/05/Zakon-o-zdravstvenim-komorama.pdf",
+    "Zakon-o-zdravstvenim-komorama.pdf"
+   ]
+  ],
+  "more_urls": [
+   "https://porodicnamedicina.com/wp-content/uploads/2020/09/zakon-zdravstvenim-komorama-_35_03.pdf"
+  ],
+  "domains": [
+   "Health care and health insurance"
+  ],
+  "known_differences": [
+   "čl. 5: zdrvstvene | zdravstvene",
+   "čl. 5: plan | član",
+   "čl. 11: iz | go",
+   "čl. 13: natpolovičnom | nad polovičnom",
+   "čl. 19: oblici | oblasti"
+  ],
+  "notes": [
+   "The Zakon o zdravstvenim komorama as published in one gazette issue, no amendment: Službeni glasnik Republike Srpske 35/03 (17 May 2003; adopted on 2 April 2003, Broj: 01-272/03), in force on the eighth day after publication (čl. 25). čl. 23 repealed the Zakon o Zdravstvenoj komori Republike Srpske (32/01), which is not ingested. Kept in the gazette's Cyrillic.",
+   "Source: the gazette pages posted by the Pharmaceutical Chamber (fkrs.org); porodicnamedicina.com posts pages with the same text. The masthead of the issue, which the text layer puts inside čl. 8 st. 1, is left out. Compared word by word with a retyped Latin copy of the Chamber of Dental Medicine: the gazette prints 'здрвствене' (čl. 5), 'план мреже' where the copy has 'član mreže' (čl. 5), 'регија из сваке' where it has 'go' (čl. 11), 'натполовичном' (čl. 13) and 'облици рада' where it has 'oblasti rada' (čl. 19); the gazette is followed.",
+   "Amendments: the act lists of Službeni glasnik Republike Srpske 2003 to 2026 on online.slglasnik.org (gazette_toc.py), read by title for this issue, show none, only the Assembly's conclusions on drafts of an amending law (17/2017 and 65/2026).",
+   "The paragraphs are not numbered in the source; they are counted by position. čl. 8 cites 'претходног става'."
+  ]
+ }
+}

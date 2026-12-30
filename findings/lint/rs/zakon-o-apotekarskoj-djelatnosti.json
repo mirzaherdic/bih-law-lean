@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00554",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-apotekarskoj-djelatnosti",
+  "article": "čl. 51",
+  "quote": "(члан 17. став 3.)",
+  "target": "čl. 17 st. 3",
+  "target_act": "rs/zakon-o-apotekarskoj-djelatnosti",
+  "target_article": "čl. 17",
+  "target_paragraph": 3,
+  "evidence": "rs/zakon-o-apotekarskoj-djelatnosti čl. 17 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOApotekarskojDjelatnosti.lint_00554",
+  "found_in": "MH-3097"
+ }
+]
