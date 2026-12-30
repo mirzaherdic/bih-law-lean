@@ -1,0 +1,110 @@
+[
+ {
+  "op": "replace",
+  "by": "32/19 čl. 1",
+  "article": "*",
+  "old": "BiH",
+  "new": "Bosne i Hercegovine",
+  "word": true,
+  "count": 12
+ },
+ {
+  "op": "replace",
+  "by": "32/19 čl. 2",
+  "article": "čl. 1",
+  "paragraph": 1,
+  "old": "duhanskih proizvoda kao i",
+  "new": "duhanskih proizvoda, nargila, kao i",
+  "inserts": [
+   "nargila,"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "32/19 čl. 3",
+  "article": "čl. 2",
+  "expect": "(1) Javno mjesto",
+  "paragraphs": [
+   "Javno mjesto, u smislu ovog zakona je svaki zatvoreni prostor koji je javno dostupan, namijenjen za pružanje usluga za javnost i obavljanje poslovne djelatnosti, uključujući a ne ograničavajući se na:\na) organe javne uprave Brčko distrikta Bosne i Hercegovine, kao i državne i entitetske organe na teritoriji Brčko distrikta Bosne i Hercegovine, javne institucije, javna preduzeća, javne ustanove i zavode;\nb) vaspitno-obrazovne ustanove;\nc) ustanove za smještaj i boravak, djece, učenika i studenata;\nd) zdravstvene ustanove;\ne) ustanove kulture kao što su pozorište, kino, dom kulture i slično;\nf) sportske dvorane i druge slične objekte;\ng) mjesta na kojima se proizvodi, prodaje ili poslužuje hrana ili piće;\nh) sredstva javnog prijevoza kojima se obavlja prijevoz lica, službena vozila za prijevoz lica i stvari;\ni) radna mjesta u pravnim licima i druga mjesta gdje se obavlja poslovna djelatnost;\nj) mjesta privremeno dostupna javnosti;\nk) ostala radna mjesta kao što su banka, pošta, prodavnica, tržni centar, tržnica i slično;\nl) druge pripadajuće zatvorene prostore kao što su hodnik, lift, stepenište, predvorje, zajedničke prostorije, toalet, čekaonica, kantina, pomoćni objekt, magacin, garaža i slično."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "32/19 čl. 4",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "old": "koja se sastoje od grafičkog znaka zabrane pušenja i teksta koji glasi: \"Zabranjeno pušenje\", kao i informacije o načinu prijavljivanja i sankcioniranju",
+  "new": "koja mora biti istaknuta na način i u veličini koji obezbjeđuje da postoji razumna vjerovatnoća da je lice u prostoriji vidi, a sastoji se od grafičkog znaka prekrižene cigarete i teksta \"Zabranjeno pušenje\""
+ },
+ {
+  "op": "replace",
+  "by": "32/19 čl. 4",
+  "article": "čl. 6",
+  "paragraph": 2,
+  "old": "se ne prodaje ili ne poslužuje hrana",
+  "new": "se proizvodi, prodaje ili poslužuje isključivo piće",
+  "inserts": [
+   "proizvodi, prodaje ili poslužuje isključivo piće"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "32/19 čl. 4",
+  "article": "čl. 6",
+  "paragraph": 5,
+  "expect": "(5) U slučaju",
+  "text": "(5) U slučaju da lice ne ispoštuje zabranu i nakon što vlasnik, odnosno korisnik prostora ili mjesta u kojem je pušenje zabranjeno, postupi po ovlaštenju iz stava 4 ovog člana, vlasnik odnosno korisnik prostora ili mjesta u kojem je pušenje zabranjeno, dužan je pismenim ili usmenim putem, kao i telefonskim pozivom obavijestiti Policiju Brčko distrikta Bosne i Hercegovine."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "32/19 čl. 5",
+  "article": "čl. 7",
+  "paragraph": 2,
+  "expect": "(2) Prostor za pušenje",
+  "text": "(2) U posebno određenim prostorijama za pušenje iz stava 1 ovog člana mora biti obezbijeđena funkcionalna prirodna ili vještačka ventilacija. Duhanskim dimom onečišćeni zrak iz prostora za pušenje ne smije prelaziti u druge prostorije namijenjene za nepušače."
+ },
+ {
+  "op": "replace",
+  "by": "32/19 čl. 5",
+  "article": "čl. 7",
+  "paragraph": 3,
+  "old": "Znakovi moraju sadržavati ili simbol u obliku cigarete ili izraz „Prostorija za pušenje“",
+  "new": "Znak iz stava 1 ovog člana mora sadržavati simbol u obliku cigarete i izraz “Prostorija za pušenje\""
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "32/19 čl. 5",
+  "article": "čl. 7",
+  "after": 4,
+  "text": "(5) U prostoriji iz stavova 1 i 2 ovog člana može se prodavati ili posluživati hrana ili piće.",
+  "inserts": [
+   "U prostoriji iz stavova 1 i 2 ovog člana može se prodavati ili posluživati hrana ili piće"
+  ],
+  "renumber": "Dosadašnji stav 5 postaje stav 6."
+ },
+ {
+  "op": "replace",
+  "by": "32/19 čl. 5",
+  "article": "čl. 7",
+  "paragraph": 6,
+  "old": "(5) Pušenje je dozvoljeno",
+  "new": "(6) Pušenje je dozvoljeno",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "32/19 čl. 6",
+  "article": "čl. 9",
+  "paragraph": 2,
+  "old": "c) naložiti određivanje prostorije za pušenje iz člana 7 stavova 1 i 2 ovog zakona;",
+  "new": "c) naložiti otklanjanje nedostataka u posebnoj prostoriji za pušenje iz člana 7 stavova 1 i 2 ovog zakona;"
+ },
+ {
+  "op": "replace",
+  "by": "32/19 čl. 7",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "old": "b) ne odredi prostoriju za pušenje (člana 7 ovog zakona).",
+  "new": "b) odredi prostoriju za pušenje suprotno odredbama ovog zakona (član 7 ovog zakona)."
+ }
+]

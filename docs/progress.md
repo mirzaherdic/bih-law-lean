@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-30 · MH-3102 · Brčko laws on infectious diseases (41/20, 68 articles) and on the smoking ban (53/17 with 32/19 applied, 15 articles) ingested; no lint errors; norms MH-3386, search MH-3387
 - 2026-12-30 · MH-3101 · RS rulebook on risk assessment in mental health 55/21 ingested; the other listed bylaws on public health, medicines, assisted reproduction, transplantation and discharge planning could not be downloaded (MH-3382, MH-3383)
 - 2026-12-30 · MH-3100 · Twelve RS bylaws on health institutions, health workers, IZIS and services ingested; the IZIS decree 30/17 has ended, 53/17 still applies; four texts missing (MH-3381)
 - 2026-12-30 · MH-3099 · Ingested the RS laws on smoking in public places, tobacco advertising and spas, and the law on tobacco and minors as amended to 96/05 (its amendment in 92/09 was not found: MH-3374); norms MH-3372, search MH-3373

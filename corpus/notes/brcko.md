@@ -225,3 +225,21 @@ Act: `brcko/zakon-o-zaposljavanju-i-pravima-za-vrijeme-nezaposlenosti`. No norms
 - **Dismissal**: čl. 18 st. 9 and čl. 15 st. 3 make the decision final and open to an administrative dispute.
 - **Pensions**: čl. 63 needs an entity's pension law and does not say which (`corpus/sources/brcko--social-security.md`); čl. 72 st. 1 tač. h ends the record at 65.
 - **Two transitional rules, two dates**: 'ovog zakona' in čl. 81a is 31/24, in čl. 18a 38/26.
+
+## Infectious diseases and the smoking ban (MH-3102)
+
+Acts: `brcko/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti-brcko-distrikta-bosne-i-hercegovine` (41/20), `brcko/zakon-o-zabrani-pusenja-i-drugih-oblika-upotrebe-duhana-i-duhanskih-proizvoda-na-javnim-mjestima-u-brcko-distriktu-bosne-i-hercegovine` (53/17, 32/19)
+
+Ingested, no norms. Wrong references as printed are in each `meta.json`; the linter reports none, since their targets exist. Leads read in the text while ingesting, not searched or decided:
+
+- **41/20, hepatitis B and refusal**: čl. 64 st. 1 tač. b fines a person who refuses vaccination against hepatitis B, st. 2 a parent who refuses a child's; for an adult who refuses another compulsory vaccination
+  (čl. 32 st. 5 c, čl. 33, čl. 34 st. 1) no fine is named, although čl. 32 st. 1 allows no refusal.
+- **41/20, contraindication**: a doctor or the Commission finds it (čl. 32 st. 1), but for school and for employment only the Commission (st. 7, 8), whose task is permanent ones (st. 3 tač. c).
+- **41/20, traveller's data**: čl. 61 st. 1 tač. s fines the health institution where the traveller gave no true data or did not come to the examination.
+- **41/20, trainees**: čl. 20 tač. j puts trainees for the work of a) to i) under supervision; čl. 21 st. 6 settles the costs only for a) to h).
+- **41/20, quarantine**: compensation is decided by the mayor (čl. 28 st. 5) and its amount by the Government (st. 7).
+- **41/20, appeal**: does not suspend the inspector's decision (čl. 60 st. 3); compare the laws on inspections and administrative procedure.
+- **53/17, smoking rooms**: people under 18 may not enter (čl. 7 st. 4), but food and drink may be served there (st. 5, from 32/19), and patients may smoke in separate rooms (st. 6).
+- **53/17, small bars**: čl. 6 st. 2 lets premises to 50 m² choose to be for smokers 'izuzetno od stava 1', the duty to put up the sign; čl. 7, 'Izuzeci od zabrane', does not name them.
+- **53/17, duties without a fine**: warning, refusing service and calling the Police (čl. 6 st. 4, 5). The report goes to the Police, while the measures are the inspectors' (čl. 9).
+- **Fines** of both laws against čl. 12 of the misdemeanour law (`brcko/zakon-o-prekrsajima-brcko-distrikta-bih`).
