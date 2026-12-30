@@ -289,6 +289,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Infectious diseases, infertility treatment, transplantation, transfusion and abortion (MH-3098) | `notes/rs--health.md` |
 | Smoking, tobacco advertising, tobacco and minors; spas (MH-3099) | `notes/rs--health.md` |
 | Bylaws on health institutions, health workers, IZIS and services (MH-3100) | `notes/rs--health.md` |
+| Rulebook on risk assessment in mental health 55/21 (MH-3101) | `notes/rs--health.md` |
 | Zakon o ostvarivanju prava na besplatnu pravnu pomoć: norms (MH-2943) | `notes/rs--legal-aid.md` |
 | Pardon, register of sexual offenders against children, amnesty, witness protection: norms (MH-2912) | `notes/rs--pardon-amnesty-and-witnesses.md` |
 | Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske (MH-2619, MH-2622) | `notes/rs--prisons.md` |

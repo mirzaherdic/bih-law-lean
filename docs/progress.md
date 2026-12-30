@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-30 · MH-3101 · RS rulebook on risk assessment in mental health 55/21 ingested; the other listed bylaws on public health, medicines, assisted reproduction, transplantation and discharge planning could not be downloaded (MH-3382, MH-3383)
 - 2026-12-30 · MH-3100 · Twelve RS bylaws on health institutions, health workers, IZIS and services ingested; the IZIS decree 30/17 has ended, 53/17 still applies; four texts missing (MH-3381)
 - 2026-12-30 · MH-3099 · Ingested the RS laws on smoking in public places, tobacco advertising and spas, and the law on tobacco and minors as amended to 96/05 (its amendment in 92/09 was not found: MH-3374); norms MH-3372, search MH-3373
 - 2026-12-30 · MH-3098 · Ingested six RS health laws: infectious diseases (90/17 with 42/20, 98/20, 63/22), infertility treatment, transplantation of organs and of tissues and cells, transfusion, abortion. The correction 85/20 of the infertility law was not found. Norms: MH-3365 to MH-3369; searches: MH-3370, MH-3371.

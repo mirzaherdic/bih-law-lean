@@ -54,3 +54,12 @@ Acts: `rs/pravilnik-o-uslovima-za-pocetak-rada-zdravstvene-ustanove` (53/17 to 8
 - **Amending words as printed**: 79/21 takes 'психијатрију' out of čl. 206, 207 st. 1 and 208; čl. 110а has two items '1)'.
 - **Wrong references** are in its `meta.json`; LINT-00557 (čl. 238 st. 6) is linted.
 - **Annexes**: a table row is one paragraph with cells separated by ' | '. Printed forms are not ingested.
+
+## Rulebook on risk assessment in mental health 55/21 (MH-3101)
+
+Act: `rs/pravilnik-o-postupku-opste-procjene-rizika-i-plan-pracenja-rizika-lica-sa-smetnjama-u-mentalnom-zdravlju`. Ingested, no norms.
+
+- **Wording as printed**: čl. 7 st. 1 and čl. 8 st. 1 name the risk of self-harm or suicide ("ризика од самоповређивања/суицида") for the instruments on neglect and on violent behaviour. The text layer was read, not an image of the page.
+- **čl. 10 st. 4** calls the instrument for physical risk the one "из става 1."; st. 3 is the paragraph that names it.
+- **Forms** (Прилог 1 to 9) are questionnaires and are not ingested.
+- **Companion**: the rulebook on joint planning of discharge 120/20 (čl. 12 refers to that planning) is not in the corpus (MH-3383).

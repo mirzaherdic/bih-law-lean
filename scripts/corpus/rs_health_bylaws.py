@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ingests the RS bylaws on health institutions, health workers and health records (MH-3100), in Cyrillic.
+"""Ingests the RS bylaws on health institutions, health workers and health records (MH-3100) and on mental health (MH-3101), in Cyrillic.
 
   python3 scripts/corpus/rs_health_bylaws.py [--offline] [--only SLUG] [--check]
       --offline: use the originals in raw/; --check: print the lines that may be broken by a column or page, and write nothing
@@ -35,7 +35,7 @@ SPECS = json.loads((HERE / "rs_health_bylaws.json").read_text(encoding="utf8"))
 FILES = SPECS.pop("files")
 CHECKED = SPECS.pop("checked")
 CONDITIONS = "pravilnik-o-uslovima-za-pocetak-rada-zdravstvene-ustanove"
-LISTS = "act list of Službeni glasnik Republike Srpske {} on online.slglasnik.org (gazette_toc.py, MH-3100)"
+LISTS = "act list of Službeni glasnik Republike Srpske {} on online.slglasnik.org (gazette_toc.py, {})"
 RUNNING = re.compile(r"\s*(?:\d{1,3} |\d{1,2}\.\d{1,2}\.\d{4}\. )?СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број \d+(?: \d{1,2}\.\d{1,2}\.\d{4}\.)?(?: \d{1,3})?$")
 LABEL = re.compile(r"^\d{1,2}[).]$")
 STARTS = re.compile(r"^(?:\(\d+\)|\d{1,2}[).]|-|–|Члан \d+[а-я]?\.|[“„(А-ЯЂЈЉЊЋЏA-Z])")
@@ -108,6 +108,10 @@ def act_lines(slug: str, lines: list[str], spec: dict) -> list[str]:
         broken = text != line and bool(text)
     lines = kept
     lines = joined(slug, lines, spec.get("continuations", []))
+    for old, new in spec.get("line_breaks", []):   # a space that only a line break after "/" gave; the text is otherwise unchanged
+        if sum(line.count(old) for line in lines) != 1:
+            raise SystemExit(f"{slug}: {old!r} is not in the text once")
+        lines = [line.replace(old, new) for line in lines]
     for old, new in spec.get("corrected", []):   # a typing or reading error of the source; the second copy has the right words
         if sum(line.count(old) for line in lines) != 1:
             raise SystemExit(f"{slug}: {old!r} is not in the text once")
@@ -258,8 +262,8 @@ def build(slug: str, offline: bool, check: bool) -> None:
         "source_urls": [FILES[name] for name in spec["files"]],
         "fetched_at": old["fetched_at"] if offline and old.get("fetched_at") else dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": not (log or spec.get("amended")), "articles": spec["articles"],
-        "published": {"issue": issue, "date": date, "source": LISTS.format(issue)},
-        "notes": ([] if log or spec.get("amended") else [f"{issue}: one gazette issue, no amendment."]) + spec["notes"] + ([f"Corrected (typing or reading errors of the Ministry's file; the second copy has the right words): {'; '.join(f'{old} → {new}' for old, new in spec['corrected'])}."] if "corrected" in spec else []) + [CHECKED] + ([f"Amendments applied (scripts/corpus/amendments/rs-{slug}.json): " + "; ".join(log) + "."] if log else []),
+        "published": {"issue": issue, "date": date, "source": LISTS.format(issue, spec.get("issue", "MH-3100"))},
+        "notes": ([] if log or spec.get("amended") else [f"{issue}: one gazette issue, no amendment."]) + spec["notes"] + ([f"Corrected (typing or reading errors of the Ministry's file; the second copy has the right words): {'; '.join(f'{old} → {new}' for old, new in spec['corrected'])}."] if "corrected" in spec else []) + [spec.get("checked", CHECKED)] + ([f"Amendments applied (scripts/corpus/amendments/rs-{slug}.json): " + "; ".join(log) + "."] if log else []),
     }
     if meta["consolidated"]:
         by, by_bs = spec["issued_by"]
@@ -271,7 +275,7 @@ def build(slug: str, offline: bool, check: bool) -> None:
     with (folder / "articles.jsonl").open("w", encoding="utf8") as out:
         for article in articles:
             out.write(json.dumps(article, ensure_ascii=False) + "\n")
-    domains = {"domains": spec["domains"], "reviewed_in": "MH-3100"}
+    domains = {"domains": spec["domains"], "reviewed_in": spec.get("issue", "MH-3100")}
     (folder / "domains.json").write_text(json.dumps(domains, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     print(f"corpus/rs/{slug}: {len(articles)} entries, {len(log)} edits")
 
