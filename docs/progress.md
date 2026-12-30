@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-30 · MH-3100 · Twelve RS bylaws on health institutions, health workers, IZIS and services ingested; the IZIS decree 30/17 has ended, 53/17 still applies; four texts missing (MH-3381)
 - 2026-12-30 · MH-3099 · Ingested the RS laws on smoking in public places, tobacco advertising and spas, and the law on tobacco and minors as amended to 96/05 (its amendment in 92/09 was not found: MH-3374); norms MH-3372, search MH-3373
 - 2026-12-30 · MH-3098 · Ingested six RS health laws: infectious diseases (90/17 with 42/20, 98/20, 63/22), infertility treatment, transplantation of organs and of tissues and cells, transfusion, abortion. The correction 85/20 of the infertility law was not found. Norms: MH-3365 to MH-3369; searches: MH-3370, MH-3371.
 - 2026-12-30 · MH-3097 · Ingested the RS laws on pharmacy (119/08 with 1/12, 33/14, 90/23), health documentation (57/22) and health chambers (35/03). The narcotics law 110/03 has no free copy; its rules on production, trade and possession ceased through the state law 8/06. Whether the RS medicines law 19/01 revived after U-17/22 is unsettled. Next: MH-3362 to MH-3364.

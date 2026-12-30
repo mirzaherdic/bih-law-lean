@@ -47588,7 +47588,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **227** · reference to a deleted provision: **52** · repeated word: **75**
+Total: broken reference to another act: **3** · broken internal reference: **228** · reference to a deleted provision: **52** · repeated word: **75**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -48567,6 +48567,12 @@ broken internal reference: 1
 broken internal reference: 1
 
 - LINT-00031 (probable, broken internal reference) čl. 4: “става 2. тачка 1) овог члана” → čl. 4 st. 2 tač. 1. rs/pravilnik-o-uslovima-nacinu-i-postupku-ostvarivanja-prava-na-oporezivanje-dohotka-iz-stranih-izvora čl. 4 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 1. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.RsPravilnikOUslovimaNacinuIPostupkuOstvarivanjaPravaNaOporez.lint_00031`
+
+### corpus/rs/pravilnik-o-uslovima-za-pocetak-rada-zdravstvene-ustanove
+
+broken internal reference: 1
+
+- LINT-00557 (probable, broken internal reference) čl. 238: “члана 160. став 1. тачка 20) овог правилника” → čl. 160 st. 1 tač. 20. rs/pravilnik-o-uslovima-za-pocetak-rada-zdravstvene-ustanove čl. 160 st. 1 lists 11 numbered points (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11) and no point 20. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsPravilnikOUslovimaZaPocetakRadaZdravstveneUstanove.lint_00557`
 
 ### corpus/rs/zakon-o-apotekarskoj-djelatnosti
 

@@ -12,6 +12,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/rs--health-professions.md`: pharmacy, health documentation, health chambers, narcotic drugs, medicines.
 `corpus/sources/rs--infectious-diseases-transplantation-and-reproduction.md`: infectious diseases, infertility treatment, transplantation, transfusion, abortion.
 `corpus/sources/rs--tobacco-and-spas.md`: smoking in public places, tobacco advertising, tobacco and minors, spas.
+`corpus/sources/rs--health-institutions-and-records.md`: conditions for starting work, certification, IZIS, nomenclature, community care, laboratory samples.
 `corpus/sources/rs--obligations.md`: law on obligations.
 `corpus/sources/rs--property-and-planning.md`: property, inheritance, agricultural land, spatial planning.
 `corpus/sources/rs--administration.md`: administrative procedure and disputes, access to information.

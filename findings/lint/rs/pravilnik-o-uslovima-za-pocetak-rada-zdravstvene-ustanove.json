@@ -1,0 +1,21 @@
+[
+ {
+  "id": "LINT-00557",
+  "category": "broken_internal_ref",
+  "act": "rs/pravilnik-o-uslovima-za-pocetak-rada-zdravstvene-ustanove",
+  "article": "čl. 238",
+  "quote": "члана 160. став 1. тачка 20) овог правилника",
+  "target": "čl. 160 st. 1 tač. 20",
+  "target_act": "rs/pravilnik-o-uslovima-za-pocetak-rada-zdravstvene-ustanove",
+  "target_article": "čl. 160",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "20"
+  },
+  "evidence": "rs/pravilnik-o-uslovima-za-pocetak-rada-zdravstvene-ustanove čl. 160 st. 1 lists 11 numbered points (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11) and no point 20. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsPravilnikOUslovimaZaPocetakRadaZdravstveneUstanove.lint_00557",
+  "found_in": "MH-3100"
+ }
+]

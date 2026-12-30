@@ -43,3 +43,14 @@ Acts: `rs/zakon-o-zabrani-pusenja-duvanskih-proizvoda-na-javnim-mjestima` (46/04
 - **Advertising: the penalties cite the old number.** čl. 6 st. 1 and čl. 6a st. 1 punish advertising "(члан 4)"; the ban is now čl. 3, and čl. 4 is the exception for professional publications.
 - **Smoking: čl. 4 is the exception** (smoking rooms); since 92/09 no penalty cites it.
 - **Paragraphs** of the tobacco laws are unnumbered and counted by position; those of the spa law are numbered.
+
+## Bylaws on health institutions, health workers, IZIS and services (MH-3100)
+
+Acts: `rs/pravilnik-o-uslovima-za-pocetak-rada-zdravstvene-ustanove` (53/17 to 85/21), `rs/pravilnik-o-postupku-certifikacije-i-registru-certifikovanih-zdravstvenih-ustanova` (72/26), `rs/pravilnik-o-postupku-utvrdjivanja-i-revidiranja-standarda-kvaliteta-i-sigurnosti-u-procesu-pruzanja-zdravstvene-zastite` (27/26), `rs/pravilnik-o-nomenklaturi-zdravstvenih-usluga-na-primarnom-nivou-zdravstvene-zastite` (81/25, 103/25), `rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-registra-zdravstvenih-radnika-i-zdravstvenih-saradnika` (106/25), `rs/uredba-o-integrisanom-zdravstvenom-informacionom-sistemu` (30/17), the Fund's IZIS rulebooks (69/24 twice, 89/24), `rs/pravilnik-o-pruzanju-usluga-zdravstvene-njege-u-zajednici` (6/24), `rs/pravilnik-o-nacinu-upucivanja-i-transporta-laboratorijskih-uzoraka-do-zdravstvene-ustanove-viseg-nivoa` (71/24), `rs/pravilnik-o-uslovima-i-postupku-za-dodjelu-zvanja-primarijus` (24/23). Ingested, no norms.
+
+- **The IZIS decree 30/17 has ended** by its own čl. 21. Extract no norms from it and cite nothing in it as law in force. It is kept for the years 2017 to 2022.
+- **Conditions for starting work 53/17 is older than the law** and applies only so far as it is not contrary to 57/22 (čl. 227). A conflict between the two is decided by that clause: it is no finding.
+- **53/17 follows the Ministry's typing.** Before a finding rests on one word or list number, look at the dental chamber's reading in `known_differences_third` of `scripts/corpus/rs_health_bylaws.json`.
+- **Amending words as printed**: 79/21 takes 'психијатрију' out of čl. 206, 207 st. 1 and 208; čl. 110а has two items '1)'.
+- **Wrong references** are in its `meta.json`; LINT-00557 (čl. 238 st. 6) is linted.
+- **Annexes**: a table row is one paragraph with cells separated by ' | '. Printed forms are not ingested.
