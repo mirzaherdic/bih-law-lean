@@ -1,0 +1,32 @@
+{
+  "title": "Uputstvo o sadržaju i obliku zdravstvene legitimacije",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 43/14, 47/15",
+  "source_urls": [
+    "https://uip-zzh.com/Datoteke/Legislativa/5_20251124_1149_naputak-o-sadrzaju-i-obliku-zdravstvene-legitimacije-43-14.pdf",
+    "https://uip-zzh.com/Datoteke/Legislativa/5_20251124_1149_naputak-o-sadrzaju-i-obliku-zdravstvene-legitimacije-47-15.pdf",
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/uputstvo_legitimacija_sa_prilogom_broj-47.pdf",
+    "https://uip-zzh.com/zakoni-detaljno?id=5",
+    "https://mz.ks.gov.ba/propisi/propisi-ministarstva"
+  ],
+  "fetched_at": "2026-12-30T00:17:54Z",
+  "consolidated": false,
+  "articles": 16,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Instruction of the Federal Minister of Health under čl. 53 st. 3 of the Zakon o zdravstvenom osiguranju (30/97, fbih/zakon-o-zdravstvenom-osiguranju), no. 01-37-3421/14 of 22. 5. 2014, Službene novine Federacije BiH 43/14 of 30. 5. 2014, in force on the eighth day after publication, 7. 6. 2014. It repeals the instruction 11/00 with 8/13 (tačka 13).",
+    "**Points, not articles**: the act has points 1 to 16, which it cites as 'tačka'. They are 'čl. 1' to 'čl. 16' here.",
+    "Text: gazette pages with a text layer posted by the institute for public health of West Herzegovina (uip-zzh.com), the Bosnian version. The script checks on every run that the Croatian version (same file) has the same paragraphs, list items and numbers in every article.",
+    "Amendment: 47/15 (19. 6. 2015, no. 01-37-3829/15 of 15. 6. 2015, in force 27. 6. 2015) replaces the annex 'Elektronska zdravstvena legitimacija' whole. Its annex is Prilog 1 here, under the title it prints, 'Elektronska zdravstvena iskaznica'.",
+    "Prilog 1 is a page image in the file of the Ministry of Health of Kanton Sarajevo (mz.ks.gov.ba): it was typed from it into scripts/corpus/transcribed/fbih-zdravstvena-legitimacija-47-15-prilog.txt ('___' is an empty cell). The drawings of the card are not described. Compare the wording with the page before a finding quotes it.",
+    "Not ingested: the form of the printed card (page images of 43/14), which tačka 3 makes part of the instruction.",
+    "Amendments: 47/15, no other act in the act lists of Službene novine FBiH 2002–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, matched by title words, read 2026-12-30, MH-3096). Not conclusive: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005. The lists give titles only, so a repeal inside another act would not show.",
+    "Paragraphs are not numbered and are cited by position; list items ('–') are cited as 'alineja'. Kept as printed: in Prilog 1 'PROMIJENJIVE', 'd.d.mm.ggg', and the same colour values for PANTONE Reflex Blue C and 116 C."
+  ],
+  "published": {
+    "issue": "43/14",
+    "date": "2014-05-30",
+    "source": "act list of Službene novine FBiH 43/14 on sluzbenilist.ba (gazette_toc.py, MH-3096)"
+  }
+}

@@ -1,0 +1,78 @@
+1. Dimenzije
+Fizičke karakteristike elektronske zdravstvene legitimacije trebaju biti sukladne standardu ISO/IEC 7810: 2003 Identification cards- Physical characteristics.
+Dimenzija elektronske zdravstvene legitimacije dozvoljene su prema tipu kartice ID-1 standarda ISO/IEC 7810: 2003 Identification cards- Physical characteristics.
+Dužina: 85,60 mm
+Širina: 53,98 mm
+==
+2. Boje
+PANTONE Reflex Blue C (100C 72M 0Y 6K)
+PANTONE 116 C (100C 72M 0Y 6K)
+40% PANTONE 116 C (100C 72M 0Y 6K)
+POLJA ZA PROMIJENJIVE GRAFIČKE ELEMENTE
+==
+3. Specifikacije kartice
+==
+3.1. Prednja strana
+3.1.1. Tekst
+1. Grb države
+2. Naziv države
+3. Naziv entiteta
+4. Naziv kantona
+5. Grb kantona
+6. Logo kantonalnog zavoda zdravstvenog osiguranja
+7. Naziv kartice
+8. Ime osiguranika
+9. Prezime osiguranika
+10. Datum rođenja
+11. JMB
+12. Broj osiguranika
+13. Spol
+14. Broj kartice
+15. Datum isteka
+==
+3.2. Zadnja strana
+3.2.1. Tekst
+16. Dezen kantonalnog zavoda zdravstvenog osiguranja
+17. 2D - Data Matrix kod
+18. Neophodne informacije
+==
+Za digitalno očitanje osiguranika na poleđini kartice treba stajati 2D Data Matrix kod koji će sadržavati sljedeće podatke koji će biti odijeljeni simbolom %: JMB osiguranika, ime, prezime, datum rođenja (d.d.mm.ggg), spol (M ili Ž), šifra kantona (dva numerička simbola), broj osiguranika, kontrolni broj (20 alfanumeričkih simbola).
+==
+Primjer zapisa 2D Data Matrix koda:
+0103982123456%IME%PREZIME%01.03.1982%M%09%123456789%54HF6LHSGE4584HOGF87
+==
+Ukoliko postoji potreba zavoda za većom sigurnošću i dodatnom autentifikacijom po potrebi se mogu izdavati bezkontaktne kartice prema standardu ISO14443A/B koje će imati jednak vizualan izgled kako je propisano ovim Naputkom.
+==
+4. Tekst
+Za tekst kartice korišteni su slijedeći fontovi i karakteri:
+==
+Specifikacija polja za unos
+R. broj | Ime polje | Broj simbola | Vrsta simbola | Pismo | Veličina pisma | Boja pisma | Komentari
+1. | Ime | 1 -25 | alfabet | Open Sans Condensed Bold | 10 | crna | Sa kvačicama
+2. | Prezime | 1 -25 | alfabet | Open Sans Condensed Bold | 10 | crna | Sa kvačicama
+3. | Datum rođenja | 10 | numerički | Open Sans Condensed Bold | 10 | crna | dd.mm.gggg
+4. | JMB | 13 | numerički | Open Sans Condensed Bold | 10 | crna | samo brojevi
+5. | Broj osiguranika | 9 | numerički (po modulu 11) | Open Sans Condensed Bold | 10 | crna | samo brojevi
+6. | Spol | 1 | alfabet | Open Sans Condensed Bold | 10 | crna | M ili Ž
+7. | Broj kartice | 8 | alfanumerički | Open Sans Condensed Bold | 10 | crna | slova (A, E, J, K M, T) i brojevi
+8. | Datum isteka | 10 | numerički | Open Sans Condensed Bold | 10 | crna | dd.mm.gggg
+==
+Specifikacija zadanih polja
+R. broj | Ime polja | Broj simbola | Vrsta simbola | Pismo | Veličina pisma | Boja pisma | Komentari
+1. | Grb države | ___ | logo | ___ | ___ | ___ | ___
+2. | Naziv države | ___ | alfabet | Open Sans Condensed Bold | 6 | crna | trojezični naziv države
+3. | Naziv entiteta | ___ | alfabet | Open Sans Condensed Bold | 5 | crna | trojezični naziv entiteta
+4. | Naziv županije | ___ | alfabet | Open Sans Condensed Light | 5 | crna | trojezični naziv kantona
+5. | Grb županije/ kantona | ___ | logo | ___ | ___ | ___ | ___
+6. | Logo županijskog/ kantonalnog zavoda zdravstvenog osiguranja | ___ | logo | ___ | ___ | ___ | ___
+7. | Naziv kartice | ___ | alfabet | Open Sans Condensed Bold | 9 | Pantone Reflex Blue C | trojezični naziv kartice
+8. | Ime osiguranika | ___ | alfabet | Open Sans Condensed Bold | 4,5 | crna | trojezični naziv polja za unos
+9. | Prezime osiguranika | ___ | alfabet | Open Sans Condensed Bold | 4,5 | crna | trojezični naziv polja za unos
+10. | Datum rođenja | ___ | numerički | Open Sans Condensed Bold | 4,5 | crna | trojezični naziv polja za unos
+11. | JMB | ___ | numerički | Open Sans Condensed Bold | 4,5 | crna | trojezični naziv polja za unos
+12. | Broj osiguranika | ___ | numerički | Open Sans Condensed Bold | 4,5 | crna | trojezični naziv polja za unos
+13. | Spol | ___ | alfabet | Open Sans Condensed Bold | 4,5 | crna | trojezični naziv polja za unos
+14. | Broj kartice | ___ | alfanumerički | Open Sans Condensed Bold | 4,5 | crna | trojezični naziv polja za unos
+15. | Datum isteka | ___ | numerički | Open Sans Condensed Bold | 4,5 | crna | trojezični naziv polja za unos
+16. | 2D kod | 112 | alfanumerički | Data Matrix | ___ | crna | Sadrži sljedeće podatke: JMB osiguranika, ime, prezime, datum rođenja (d.d.mm.ggg), spol (M ili Ž), šifra kantona (dva numerička simbola), broj osiguranika, kontrolni broj (20 alfanumeričkih simbola)
+17. | Neophodne informacije | 100 | alfanumerički | Open Sans Condensed Bold | 6 | crna | ___

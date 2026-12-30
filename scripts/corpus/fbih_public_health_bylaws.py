@@ -214,7 +214,7 @@ def write(title: str, gazette: str, names: list[str], articles: list[dict], note
     folder.mkdir(parents=True, exist_ok=True)
     path = folder / "meta.json"
     old = json.loads(path.read_text(encoding="utf8")) if path.exists() else {}
-    issue = gazette.split(",")[0].split()[-1]
+    issue = re.search(r"\d+/\d+", gazette)[0]
     meta = {
         "title": title, "jurisdiction": "fbih", "rank": rank, "gazette": gazette,
         "source_urls": [SOURCES[n] for n in names] + list(pages),

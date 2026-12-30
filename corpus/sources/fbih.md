@@ -22,6 +22,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/fbih--security-agencies.md`: private security agencies, internal guard services, technical protection and video surveillance.
 `corpus/sources/fbih--pension-bylaws.md`: bylaws on increased service, funeral costs, difference to the lowest pension and aid for newborns; bylaws on social protection and veterans searched again (MH-3037).
 `corpus/sources/fbih--health-records.md`: rulebooks on report forms and documentation in health care; the law on persons with mental disorders.
+`corpus/sources/fbih--health-insurance.md`: bylaws on health insurance: treatment and stay abroad, health card, participation amounts, extent of assisted reproduction (MH-3096).
 `corpus/sources/fbih--medicines-tobacco-and-accreditation.md`: medicines, tobacco, accreditation of health institutions and their financial consolidation (MH-3093).
 `corpus/sources/fbih--blood-transplantation-and-reproduction.md`: blood, transplantation, stem cells, assisted reproduction.
 

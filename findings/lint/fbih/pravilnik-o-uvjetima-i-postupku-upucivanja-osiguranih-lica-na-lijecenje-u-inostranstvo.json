@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00553",
+  "category": "broken_internal_ref",
+  "act": "fbih/pravilnik-o-uvjetima-i-postupku-upucivanja-osiguranih-lica-na-lijecenje-u-inostranstvo",
+  "article": "čl. 3",
+  "quote": "člana 4. stav (2) ovog pravilnika",
+  "target": "čl. 4 st. 2",
+  "target_act": "fbih/pravilnik-o-uvjetima-i-postupku-upucivanja-osiguranih-lica-na-lijecenje-u-inostranstvo",
+  "target_article": "čl. 4",
+  "target_paragraph": 2,
+  "evidence": "fbih/pravilnik-o-uvjetima-i-postupku-upucivanja-osiguranih-lica-na-lijecenje-u-inostranstvo čl. 4 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.FbihPravilnikOUvjetimaIPostupkuUpucivanjaOsiguranihLicaNaLij.lint_00553",
+  "found_in": "MH-3096"
+ }
+]

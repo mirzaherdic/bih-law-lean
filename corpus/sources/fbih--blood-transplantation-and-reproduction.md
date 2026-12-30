@@ -33,7 +33,7 @@ Built by `scripts/corpus/fbih_blood_transplantation.py` on 2026-12-29. FMOH is `
 | Assisted reproduction: conditions for institutions | 3/20 | `https://fmoh.gov.ba/stranica/31/lijecenje-neplodnosti-biomedicinski-pomognutom-oplodnjom` links it and the next three rows |
 | Consent form, destruction record, register, adverse events | 11/20 (four) | same page |
 | Reporting (replaces the 11/20 form) | 4/23 | same page |
-| Scope of rights to assisted reproduction | 73/24 | `https://fmoh.gov.ba/uploads/file_manager/4fabe6b59e84cf22cf568ca20f1fdb7f0dca8388.pdf` |
+| Scope of rights to assisted reproduction | 73/24 | ingested (MH-3096): [`fbih--health-insurance.md`](fbih--health-insurance.md) |
 
 ### Not found in free sources
 

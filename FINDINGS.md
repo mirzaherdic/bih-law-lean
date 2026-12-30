@@ -47588,7 +47588,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **223** · reference to a deleted provision: **52** · repeated word: **75**
+Total: broken reference to another act: **3** · broken internal reference: **224** · reference to a deleted provision: **52** · repeated word: **75**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -48302,6 +48302,12 @@ repeated word: 1
 broken internal reference: 1
 
 - LINT-00180 (probable, broken internal reference) čl. 8: “stava (1) tačka a) ovog člana” → čl. 8 st. 1 tač. a. fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu čl. 8 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point a. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.FbihPravilnikOUpotrebiSredstavaIOpremeLicneZastiteNaRadu.lint_00180`
+
+### corpus/fbih/pravilnik-o-uvjetima-i-postupku-upucivanja-osiguranih-lica-na-lijecenje-u-inostranstvo
+
+broken internal reference: 1
+
+- LINT-00553 (certain, broken internal reference) čl. 3: “člana 4. stav (2) ovog pravilnika” → čl. 4 st. 2. fbih/pravilnik-o-uvjetima-i-postupku-upucivanja-osiguranih-lica-na-lijecenje-u-inostranstvo čl. 4 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.FbihPravilnikOUvjetimaIPostupkuUpucivanjaOsiguranihLicaNaLij.lint_00553`
 
 ### corpus/fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse
 
