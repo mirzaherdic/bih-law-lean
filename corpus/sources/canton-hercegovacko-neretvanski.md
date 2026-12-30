@@ -6,6 +6,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/canton-hercegovacko-neretvanski--education.md`: education.
 `corpus/sources/canton-hercegovacko-neretvanski--constitution-and-local-government.md`: the canton's Constitution and Government law, local self-government, the City of Mostar.
 `corpus/sources/canton-hercegovacko-neretvanski--social-protection.md`: social protection, families with children, veterans.
+`corpus/sources/canton-hercegovacko-neretvanski--health.md`: health rulebooks 10/18, 1/19.
 
 ## HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208)
 

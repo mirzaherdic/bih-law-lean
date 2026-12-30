@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-30 · MH-3103 · Ingested the Kanton 10 health insurance law (12/05, 105 articles), its pharmacy rulebooks 11/17 with 2/19, 8/17 and 6/14, and the Herzegovina-Neretva rulebook on the free choice of doctor 10/18 (scan, letters missing in čl. 2 to 6 marked). The Herzegovina-Neretva rulebook 1/19 has no free copy. No amendment of 12/05 found to 2025. Next: norms MH-3388, then the search MH-3389.
 - 2026-12-30 · MH-3102 · Brčko laws on infectious diseases (41/20, 68 articles) and on the smoking ban (53/17 with 32/19 applied, 15 articles) ingested; no lint errors; norms MH-3386, search MH-3387
 - 2026-12-30 · MH-3101 · RS rulebook on risk assessment in mental health 55/21 ingested; the other listed bylaws on public health, medicines, assisted reproduction, transplantation and discharge planning could not be downloaded (MH-3382, MH-3383)
 - 2026-12-30 · MH-3100 · Twelve RS bylaws on health institutions, health workers, IZIS and services ingested; the IZIS decree 30/17 has ended, 53/17 still applies; four texts missing (MH-3381)

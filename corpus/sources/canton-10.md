@@ -8,6 +8,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/canton-10--police-and-weapons.md`: internal affairs, police, weapons, public order.
 `corpus/sources/canton-10--social-protection.md`: social protection, the unemployed, child and maternity allowances; the veterans' law found.
 `corpus/sources/canton-10--education.md`: school, higher and adult education laws, recognition, education inspection and research; the minister's rules.
+`corpus/sources/canton-10--health.md`: health insurance law, pharmacy rulebooks.
 
 ## Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898, MH-974, MH-1211)
 
@@ -19,9 +20,9 @@ Roadmap phase 5, Kanton 10, health care. Recipe: `scripts/corpus/hbz_health.py`;
 | Act | Gazette | Status |
 |---|---|---|
 | Zakon o zdravstvenoj zaštiti | Narodne novine Hercegbosanske županije 11/05 (item 232), 10/22 (item 379, Zakon o izmjenama i dopuni) | **Ingested**, the amending law applied (5 edits) |
-| Zakon o zdravstvenom osiguranju | 12/05 | Not ingested: health insurance, not health care (as MH-168, MH-177, MH-213 left the cantonal insurance laws) |
+| Zakon o zdravstvenom osiguranju | 12/05 | Ingested in MH-3103: `corpus/sources/canton-10--health.md` |
 | The federal health laws the Ministry lists (Zakon o zdravstvenoj zaštiti 46/10, 75/13; Zakon o pravima, obavezama i odgovornostima pacijenata; Zakon o ljekarničkoj djelatnosti; …) | Službene novine FBiH | Not cantonal |
-| The Ministry's bylaws (Pravilnik o ljekarnama 11/17, 2/19; Pravilnik o početku, završetku i rasporedu radnog vremena u ljekarnama 8/17; the coroners' decisions; …) | Narodne novine HBŽ | Not ingested: bylaws, outside "laws" |
+| The Ministry's bylaws (Pravilnik o ljekarnama 11/17, 2/19; Pravilnik o početku, završetku i rasporedu radnog vremena u ljekarnama 8/17; the coroners' decisions; …) | Narodne novine HBŽ | The pharmacy rulebooks are ingested (MH-3103, `corpus/sources/canton-10--health.md`); the rest are not: bylaws, outside "laws" |
 
 Files: the whole issues from the Government's gazette archive (https://www.vladahbz.com/narodne-novine/, one link per
 issue; 1996–2025 free, 2026 for subscribers only): 11/05

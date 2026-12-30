@@ -161,3 +161,5 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | ŽZH: social protection, families with children, veterans (MH-3052) | canton-zapadnohercegovacki--social-protection |
 | Kanton 10: social protection, employment mediation, allowances (MH-3053) | canton-10--social-protection |
 | Kanton Sarajevo: veterans' law and bylaws under the social protection law (MH-3054) | canton-sarajevo--social-protection |
+| Health insurance law and pharmacy rulebooks (MH-3103) | canton-10--health |
+| Rulebooks 10/18 and 1/19 (MH-3103) | canton-hercegovacko-neretvanski--health |
