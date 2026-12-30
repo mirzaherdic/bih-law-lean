@@ -237,3 +237,20 @@ Ten acts ingested, no norms yet: `fbih/zakon-o-lijekovima`, `fbih/zakon-o-sistem
   - Accreditation law čl. 43 gives an appeal against withdrawal under čl. 42 st. 1 and 3; withdrawal is also provided for in st. 2 and 4. Čl. 46 cites čl. 40 and 45 for the procedure and time limits of renewal.
   - Accreditation law after 52/11: board, director and accreditation rules no longer have the Council's opinion; čl. 34 st. 2 still cites the health care law 29/97.
   - Consolidation law čl. 6 st. 6 says the period 'prestaje teći', st. 7 calls the same event 'prekid roka'; whether it starts anew is not said.
+
+## Law on protection from infectious diseases (MH-3106)
+
+Act: `fbih/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (29/05). All 74 articles extracted, 316 norms.
+
+- **How it is cited.** Paragraphs are unnumbered and counted by position. Lists are printed "1." or with bullets, so an item's norm sits on its paragraph and `action` opens with "(item N)". The 84 diseases of čl. 8 st. 1 are one norm.
+- **Passive duties.** Where the text names no body, the addressee is read from a neighbouring article and a condition says so: čl. 24 st. 3 for anti-epidemic disinfection (čl. 25 to 27), čl. 66 and 68 for the employment bans (čl. 32 to 34), čl. 65 for čl. 53, health care institutions for the examinations of čl. 31.
+- **'Hemoprofilaksa'** is protection by medicines (čl. 43): "chemoprophylaxis" in the norms.
+- **Leads seen while reading, not findings.**
+  - Čl. 49 gives measures in large epidemics and disasters, a work obligation among them, to the Government on the minister's proposal; Zakon o zdravstvenoj zaštiti čl. 188 st. 1 gives the minister measures of mobilisation in the same events.
+  - Čl. 16 reports a death from an infectious disease to the two institutes; Zakon o zdravstvenoj zaštiti čl. 206 st. 3 sends the person establishing death to the cantonal ministry.
+  - Čl. 31 st. 3 and 4: a health worker who carries hepatitis antibodies falls under both the yearly and the twice-yearly examination.
+  - Čl. 35 st. 2 bans work with medicines during infectious tuberculosis; čl. 65 and 67 fine a breach of čl. 35, čl. 66 (companies) does not name it.
+  - Čl. 38 names who bears the costs of čl. 31 st. 1 items 1 to 4; the examinations of persons who are not employees (čl. 30 items 5 and 6) have none named.
+  - Čl. 41 st. 2 and čl. 28 st. 2 cite 'the expert advisory body of čl. 64'; čl. 64 has two.
+  - Čl. 67 st. 2 and čl. 68 st. 2 order a ban on the activity; Zakon o prekršajima čl. 32 st. 3 lets the court impose one, from three months to one year.
+  - Čl. 50 st. 2 and čl. 61 give tasks to ministries of Bosnia and Herzegovina, čl. 55 and 56 sanitary supervision at the border to federal inspectors.
