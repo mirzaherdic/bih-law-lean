@@ -21,3 +21,15 @@ Acts: `rs/zakon-o-apotekarskoj-djelatnosti` (119/08, 1/12, 33/14, 90/23), `rs/za
 - **Wrong references as printed** are in each `meta.json`; two are linted: pharmacy čl. 51 (čl. 17 st. 3) and documentation čl. 55 (čl. 29 st. 4).
 - **Chambers law**: unnumbered paragraphs, counted by position; dash lists.
 - **Medicines and narcotic drugs**: `corpus/sources/rs--health-professions.md` says which RS laws may not be cited.
+
+## Infectious diseases, infertility treatment, transplantation, transfusion and abortion (MH-3098)
+
+Acts: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20, 63/22), `rs/zakon-o-lijecenju-neplodnosti-postupcima-biomedicinski-potpomognute-oplodnje` (68/20), `rs/zakon-o-transplantaciji-ljudskih-organa` and `rs/zakon-o-transplantaciji-ljudskih-tkiva-i-celija` (14/10), `rs/zakon-o-transfuzijskoj-djelatnosti` (44/15), `rs/zakon-o-uslovima-i-postupku-za-prekid-trudnoce` (34/08). Ingested, no norms.
+
+- **Infectious diseases: the decree's words** (42/20) come from the gazette's edition in the language of the Bosniak people. čl. 58 st. 3 to 5, čl. 61 st. 2 and čl. 63 have them. Do not quote them as the Serbian text.
+- **Infectious diseases: penalties lag behind the duties.** čl. 60 st. 1 t. 15 and čl. 61 st. 1 t. 12 cite čl. 55 st. 1 for the employer's hepatitis B vaccination; since 63/22 that paragraph is on the budget and the employer is in st. 2.
+- **čl. 50 and 50a**: measures during an emergency situation or state of emergency, and after it by the minister's order.
+- **Infertility: the correction in 85/20 was not found.** Its effect on the text is unknown.
+- **The two transplantation laws are parallel**: the same divisions to čl. 47; the tissues law then adds the bank (čl. 48 to 62). A finding in one often has a twin in the other.
+- **Abortion**: čl. 10 gives the time limits to the bodies that decide, čl. 11 the grounds, čl. 14 the institutions. Weeks are gestational.
+- **Wrong references as printed** are in each `meta.json`; LINT-00556 (infertility čl. 42) is linted.

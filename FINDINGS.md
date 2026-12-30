@@ -47588,7 +47588,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **226** · reference to a deleted provision: **52** · repeated word: **75**
+Total: broken reference to another act: **3** · broken internal reference: **227** · reference to a deleted provision: **52** · repeated word: **75**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -48586,6 +48586,12 @@ broken internal reference: 2
 
 - LINT-00354 (certain, broken internal reference) čl. 43: “ст. 32. до 54. овог члана” → čl. 43 st. 32. rs/zakon-o-izvrsnom-postupku čl. 43 has 6 paragraph(s) (numbered 1 to 6). Lean: `BihLaw.Lint.Generated.RsZakonOIzvrsnomPostupku.lint_00354`
 - LINT-00355 (certain, broken internal reference) čl. 43: “ст. 32. до 54. овог члана” → čl. 43 st. 54. rs/zakon-o-izvrsnom-postupku čl. 43 has 6 paragraph(s) (numbered 1 to 6). Lean: `BihLaw.Lint.Generated.RsZakonOIzvrsnomPostupku.lint_00355`
+
+### corpus/rs/zakon-o-lijecenju-neplodnosti-postupcima-biomedicinski-potpomognute-oplodnje
+
+broken internal reference: 1
+
+- LINT-00556 (probable, broken internal reference) čl. 42: “члана 40. став 1. тачка 14) овог закона” → čl. 40 st. 1 tač. 14. rs/zakon-o-lijecenju-neplodnosti-postupcima-biomedicinski-potpomognute-oplodnje čl. 40 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 14. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.RsZakonOLijecenjuNeplodnostiPostupcimaBiomedicinskiPotpomogn.lint_00556`
 
 ### corpus/rs/zakon-o-lovstvu
 
