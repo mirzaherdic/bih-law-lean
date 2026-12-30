@@ -1,0 +1,32 @@
+{
+  "title": "Закон о забрани пушења дуванских производа на јавним мјестима",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 46/04, 74/04, 92/09",
+  "source_urls": [
+    "https://assets.tobaccocontrollaws.org/uploads/legislation/Bosnia%20and%20Herzegovina/Bosnia-and-Herzegovina-Gazette-No.-46-04-native.pdf",
+    "https://web.archive.org/web/20200919134539id_/http://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/MZSZ/Documents/Zakon%20o%20zabrani%20pusenja%20duvanskih%20proizvoda%20na%20javnim%20mjestima.pdf",
+    "https://assets.tobaccocontrollaws.org/uploads/legislation/Bosnia%20and%20Herzegovina/Bosnia-and-Herzegovina-Gazette-74-04-native.pdf",
+    "https://web.archive.org/web/20220125021313id_/https://www.vladars.net:443/sr-SP-Cyrl/Vlada/Ministarstva/MZSZ/Documents/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20zabrani%20pusenja%20duvanskih%20proizvoda%20na%20javnim%20mjestima%202.pdf"
+  ],
+  "fetched_at": "2026-12-30T02:03:24Z",
+  "consolidated": false,
+  "articles": 11,
+  "published": {
+    "issue": "46/04",
+    "date": "2004-05-21",
+    "source": "act list of Službeni glasnik Republike Srpske 46/04 on online.slglasnik.org (gazette_toc.py, MH-3099)"
+  },
+  "notes": [
+    "Not an official consolidated text. 46/04 with the laws 74/04 and 92/09 applied. The law in 96/05 did not amend this act.",
+    "Base: the gazette pages of 46/04 (Cyrillic YU font, decoded by yu_font.py). Compared word for word with the Ministry of Health's retyped copy; the differences are listed in scripts/corpus/rs_smoking_and_spas.json (known_differences) and the gazette is followed.",
+    "74/04: gazette pages. 92/09: the Ministry of Health's copy only; its gazette page was not read, so exact wording from 92/09 rests on that copy.",
+    "ARTICLES ARE RENUMBERED. 92/09 čl. 7 deletes čl. 9 (the fine of 30 KM on the spot) and says \"остали чланови помјерају се\": 10, 11 and 12 are now 9, 10 and 11.",
+    "čl. 8 has one amount since 92/09 (\"Новчаном казном од 100 КМ\"): the words \"до 200\" were deleted.",
+    "No paragraph is numbered; the law cites them by position (\"члана 2. став 4.\").",
+    "A new law on protection from tobacco products, which would have repealed the three laws of 2004, was adopted by the National Assembly in December 2025 but returned by the acting President, and was voted down on 18 March 2026 (press reports, seen only as web search results). The act lists of 2026 do not show it published, so the laws of 2004 stay in force.",
+    "Act lists read by title (gazette_toc.py, 2004 to 2026). Issues that list no act and are not conclusive: 2004/079, 2006/048, 055, 080, 089, 096, 114, 2007/021, 025, 033, 2008/050, 058, 082, 109, 119, 2010/045, 048, 051, 130, 2012/050, 080, 108, 2014/039, 105, 2016/075, 099, 2018/055, 110, 2020/113, 2021/003, 2022/116, 2024/074, 104.",
+    "Amendments applied (scripts/corpus/amendments/rs-zakon-o-zabrani-pusenja-duvanskih-proizvoda-na-javnim-mjestima.json): 74/04 čl. 1: replace_paragraph čl. 11; 92/09 čl. 1: replace čl. 2; 92/09 čl. 1: replace čl. 2; 92/09 čl. 1: replace čl. 2; 92/09 čl. 2: replace čl. 4; 92/09 čl. 3: replace_article čl. 5; 92/09 čl. 4: replace_article čl. 6; 92/09 čl. 5: replace čl. 7; 92/09 čl. 5: replace čl. 7; 92/09 čl. 5: insert_paragraph čl. 7; 92/09 čl. 6: replace čl. 8; 92/09 čl. 6: replace čl. 8; 92/09 čl. 7: delete_article čl. 9; 92/09 čl. 7: renumber_article čl. 10; 92/09 čl. 7: renumber_article čl. 11; 92/09 čl. 7: renumber_article čl. 12."
+  ],
+  "paragraphs_by_position": true
+}

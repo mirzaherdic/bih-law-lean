@@ -33,3 +33,13 @@ Acts: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20
 - **The two transplantation laws are parallel**: the same divisions to čl. 47; the tissues law then adds the bank (čl. 48 to 62). A finding in one often has a twin in the other.
 - **Abortion**: čl. 10 gives the time limits to the bodies that decide, čl. 11 the grounds, čl. 14 the institutions. Weeks are gestational.
 - **Wrong references as printed** are in each `meta.json`; LINT-00556 (infertility čl. 42) is linted.
+
+## Smoking, tobacco advertising, tobacco and minors; spas (MH-3099)
+
+Acts: `rs/zakon-o-zabrani-pusenja-duvanskih-proizvoda-na-javnim-mjestima` (46/04, 74/04, 92/09), `rs/zakon-o-zabrani-reklamiranja-duvanskih-proizvoda` (46/04, 74/04, 96/05, 92/09), `rs/zakon-o-zabrani-prodaje-i-upotrebe-duvanskih-proizvoda-licima-mladjim-od-18-godina-46-04` (46/04, 74/04, 96/05), `rs/zakon-o-banjama` (20/18). Ingested, no norms.
+
+- **The minors law is not the current text**: its amendment in 92/09 was not found. Extract no norms from it and cite nothing in it as law in force until it is.
+- **Smoking and advertising are renumbered** (92/09, "остали чланови помјерају се"); the old numbers are in each `meta.json`. Other acts may cite the old ones.
+- **Advertising: the penalties cite the old number.** čl. 6 st. 1 and čl. 6a st. 1 punish advertising "(члан 4)"; the ban is now čl. 3, and čl. 4 is the exception for professional publications.
+- **Smoking: čl. 4 is the exception** (smoking rooms); since 92/09 no penalty cites it.
+- **Paragraphs** of the tobacco laws are unnumbered and counted by position; those of the spa law are numbered.

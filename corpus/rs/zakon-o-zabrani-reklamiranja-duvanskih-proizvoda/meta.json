@@ -1,0 +1,33 @@
+{
+  "title": "Закон о забрани рекламирања дуванских производа",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 46/04, 74/04, 96/05, 92/09",
+  "source_urls": [
+    "https://assets.tobaccocontrollaws.org/uploads/legislation/Bosnia%20and%20Herzegovina/Bosnia-and-Herzegovina-Gazette-No.-46-04-native.pdf",
+    "https://web.archive.org/web/20220125030640id_/https://www.vladars.net:443/sr-SP-Cyrl/Vlada/Ministarstva/MZSZ/Documents/Zakon%20o%20zabrani%20reklamiranja%20duvanskih%20proizvoda.pdf",
+    "https://assets.tobaccocontrollaws.org/uploads/legislation/Bosnia%20and%20Herzegovina/Bosnia-and-Herzegovina-Gazette-74-04-native.pdf",
+    "https://assets.tobaccocontrollaws.org/uploads/legislation/Bosnia%20and%20Herzegovina/Bosnia-and-Herzegovina-Gazette-No.-96-05-native.pdf",
+    "https://web.archive.org/web/20220125021807id_/https://www.vladars.net:443/sr-SP-Cyrl/Vlada/Ministarstva/MZSZ/Documents/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20zabrani%20reklamiranja%20duvanskih%20proizvoda%203.pdf"
+  ],
+  "fetched_at": "2026-12-30T02:04:05Z",
+  "consolidated": false,
+  "articles": 10,
+  "published": {
+    "issue": "46/04",
+    "date": "2004-05-21",
+    "source": "act list of Službeni glasnik Republike Srpske 46/04 on online.slglasnik.org (gazette_toc.py, MH-3099)"
+  },
+  "notes": [
+    "Not an official consolidated text. 46/04 with the laws 74/04, 96/05 and 92/09 applied.",
+    "Base: the gazette pages of 46/04 (Cyrillic YU font, decoded by yu_font.py). Compared word for word with the Ministry of Health's retyped copy; the differences are listed in scripts/corpus/rs_smoking_and_spas.json (known_differences) and the gazette is followed.",
+    "74/04 and 96/05: gazette pages. 92/09: the Ministry of Health's copy only; its gazette page was not read, so exact wording from 92/09 rests on that copy (it prints \"дуваских\" in čl. 2 st. 5).",
+    "ARTICLES ARE RENUMBERED. 92/09 deletes čl. 3 (its čl. 2) and čl. 9 and 10 (its čl. 8), each time with \"остали чланови помјерају се\", and names every article by its number before the change. So all changes were made first: 4 to 8 are now 3 to 7, 7a is 6a, 11 and 12 are 8 and 9. That 7a also moves is our reading.",
+    "The penalties of čl. 6 st. 1 and čl. 6a st. 1 (92/09) cite \"члан 4\" for the ban on advertising. That was its number before the renumbering in the same law; the ban is now čl. 3, and čl. 4 is the exception for professional publications. čl. 7 (\"Уз казну из претходног члана\") followed čl. 7 of 2004 and now follows čl. 6a.",
+    "No paragraph is numbered; the law cites them by position (\"члана 2. став 4.\").",
+    "A new law on protection from tobacco products, which would have repealed the three laws of 2004, was adopted by the National Assembly in December 2025 but returned by the acting President, and was voted down on 18 March 2026 (press reports, seen only as web search results). The act lists of 2026 do not show it published, so the laws of 2004 stay in force.",
+    "Act lists read by title (gazette_toc.py, 2004 to 2026). Issues that list no act and are not conclusive: 2004/079, 2006/048, 055, 080, 089, 096, 114, 2007/021, 025, 033, 2008/050, 058, 082, 109, 119, 2010/045, 048, 051, 130, 2012/050, 080, 108, 2014/039, 105, 2016/075, 099, 2018/055, 110, 2020/113, 2021/003, 2022/116, 2024/074, 104.",
+    "Amendments applied (scripts/corpus/amendments/rs-zakon-o-zabrani-reklamiranja-duvanskih-proizvoda.json): 74/04 čl. 1: replace_paragraph čl. 11; 96/05 čl. 1: replace čl. 2; 96/05 čl. 1: replace čl. 2; 96/05 čl. 2: delete_paragraph čl. 4; 96/05 čl. 3: replace_article čl. 6; 96/05 čl. 4: replace čl. 9; 96/05 čl. 4: replace čl. 9; 96/05 čl. 5: replace čl. 10; 92/09 čl. 1: replace_paragraph čl. 2; 92/09 čl. 3: replace čl. 4; 92/09 čl. 3: replace čl. 4; 92/09 čl. 4: replace čl. 6; 92/09 čl. 5: replace_article čl. 7; 92/09 čl. 6: insert_article čl. 7a; 92/09 čl. 7: replace čl. 8; 92/09 čl. 2: delete_article čl. 3; 92/09 čl. 8: delete_article čl. 9; 92/09 čl. 8: delete_article čl. 10; 92/09 čl. 2: renumber_article čl. 4; 92/09 čl. 2: renumber_article čl. 5; 92/09 čl. 2: renumber_article čl. 6; 92/09 čl. 2: renumber_article čl. 7; 92/09 čl. 2: renumber_article čl. 7a; 92/09 čl. 2: renumber_article čl. 8; 92/09 čl. 2, 8: renumber_article čl. 11; 92/09 čl. 2, 8: renumber_article čl. 12."
+  ],
+  "paragraphs_by_position": true
+}
