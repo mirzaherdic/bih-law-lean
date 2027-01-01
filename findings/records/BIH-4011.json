@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4011",
+  "title": "Prisoner sentenced to one year who has worked eleven months without a break: at least 18 working days of rest vs one day a month (state law on the execution of sanctions čl. 162 st. 1, 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+      "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+      "article": "čl. 162 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+      "quote": "Zatvorenici koji su na neprekidnom radu proveli 11 mjeseci, uključujući i vrijeme provedeno na liječenju zbog povrede na radu ili profesionalnog oboljenja do kojeg je došlo radom u zavodu, imaju pravo na neprekidan odmor od najmanje 18, a najviše 30 radnih dana u toku jedne godine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+      "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+      "article": "čl. 162 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+      "quote": "Zatvorenici koji su osuđeni na kaznu zatvora do jedne godine i koji su na radu proveli neprekidno šest mjeseci imaju pravo na odmor u trajanju od jednog dana za svakih navršenih mjesec dana rada."
+    }
+  ],
+  "explanation": "Who: the prison, which sets the length of a prisoner's annual rest. Witness: a prisoner sentenced to exactly one year starts work on arrival and works eleven months without a break. Under st. 1 the prison owes an uninterrupted rest of at least 18 working days; under st. 2 the rest lasts one day for each completed month of work, which is eleven days. Conditions: st. 1 asks for eleven months of uninterrupted work and says nothing of the sentence; st. 2 asks for a sentence 'do jedne godine' and six months of uninterrupted work. Each holds without the other, so they cross and neither is the special rule as written; both are paragraphs of one article, and no clause orders them. Inference: 'u trajanju od jednog dana za svakih navršenih mjesec dana rada' fixes the length of the rest, so eleven days and at least eighteen cannot both be right; 'šest mjeseci' is a minimum, since the rest grows with each completed month. Doubts: (1) if st. 2 only names the least a prisoner gets, a rest of 18 days satisfies both and nothing collides; (2) st. 2 can be read as the special rule for short sentences, made for prisoners who cannot reach the eleven months, so that it gives way, or takes precedence, in the overlap; (3) the case is narrow: a sentence of more than eleven months and up to one year, no detention counted in, work almost from the first day, no early release. St. 4 leaves the length and use of the rest to the rulebook on house rules; the state rulebook on house rules in the corpus has no rule on the length. Not run through a schedule: '11 mjeseci' and 'šest mjeseci' have no endpoint word, and the tool would read them as exact values. Found by reading. Text: the official consolidated text 22/16. Lead: documentation/leads/mh-2837-finite-cases-procedure.md.",
+  "found_in": "MH-2837",
+  "found_at": "2027-01-01"
+}

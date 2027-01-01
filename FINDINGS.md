@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1765** (cross-checked: **1765**) · Candidates: **1084** · Rejected: **876**
+Certified: **1765** (cross-checked: **1765**) · Candidates: **1085** · Rejected: **876**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -46705,6 +46705,17 @@ Who: an institution registered in education for ten years, such as an adult educ
   > ustanova registrovana za obavljanje djelatnosti u oblasti obrazovanja i to nakon registracije u vremenskom trajanju od najmanje deset godina
 - **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 30 st. 1 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
   > Univerzitet je visokoškolska ustanova koja provodi najmanje pet različitih akademskih studijskih programa iz najmanje tri naučne oblasti
+
+### BIH-4011 · Prisoner sentenced to one year who has worked eleven months without a break: at least 18 working days of rest vs one day a month (state law on the execution of sanctions čl. 162 st. 1, 2)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the prison, which sets the length of a prisoner's annual rest. Witness: a prisoner sentenced to exactly one year starts work on arrival and works eleven months without a break. Under st. 1 the prison owes an uninterrupted rest of at least 18 working days; under st. 2 the rest lasts one day for each completed month of work, which is eleven days. Conditions: st. 1 asks for eleven months of uninterrupted work and says nothing of the sentence; st. 2 asks for a sentence 'do jedne godine' and six months of uninterrupted work. Each holds without the other, so they cross and neither is the special rule as written; both are paragraphs of one article, and no clause orders them. Inference: 'u trajanju od jednog dana za svakih navršenih mjesec dana rada' fixes the length of the rest, so eleven days and at least eighteen cannot both be right; 'šest mjeseci' is a minimum, since the rest grows with each completed month. Doubts: (1) if st. 2 only names the least a prisoner gets, a rest of 18 days satisfies both and nothing collides; (2) st. 2 can be read as the special rule for short sentences, made for prisoners who cannot reach the eleven months, so that it gives way, or takes precedence, in the overlap; (3) the case is narrow: a sentence of more than eleven months and up to one year, no detention counted in, work almost from the first day, no early release. St. 4 leaves the length and use of the rest to the rulebook on house rules; the state rulebook on house rules in the corpus has no rule on the length. Not run through a schedule: '11 mjeseci' and 'šest mjeseci' have no endpoint word, and the tool would read them as exact values. Found by reading. Text: the official consolidated text 22/16. Lead: documentation/leads/mh-2837-finite-cases-procedure.md.
+
+- **BiH (state)**, Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera, čl. 162 st. 1 (Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)) [source](https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=)
+  > Zatvorenici koji su na neprekidnom radu proveli 11 mjeseci, uključujući i vrijeme provedeno na liječenju zbog povrede na radu ili profesionalnog oboljenja do kojeg je došlo radom u zavodu, imaju pravo na neprekidan odmor od najmanje 18, a najviše 30 radnih dana u toku jedne godine.
+- **BiH (state)**, Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera, čl. 162 st. 2 (Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)) [source](https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=)
+  > Zatvorenici koji su osuđeni na kaznu zatvora do jedne godine i koji su na radu proveli neprekidno šest mjeseci imaju pravo na odmor u trajanju od jednog dana za svakih navršenih mjesec dana rada.
 
 ## Rejected candidates
 

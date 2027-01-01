@@ -3,6 +3,8 @@ import BihLaw.Discovery.FeatureDemo
 import BihLaw.Discovery.PermissionDemo
 import BihLaw.Discovery.ShareDemo
 import BihLaw.Discovery.BdZkp137
+import BihLaw.Discovery.BdZkp139
+import BihLaw.Discovery.BdZkp218
 import BihLaw.Discovery.BdZospi27
 import BihLaw.Discovery.BihPcpi2
 import BihLaw.Discovery.BihPnpi2
@@ -19,6 +21,8 @@ import BihLaw.Discovery.BihPvstv72a
 import BihLaw.Discovery.BihVstv23
 import BihLaw.Discovery.BihVstvImovina19
 import BihLaw.Discovery.BihZkp137
+import BihLaw.Discovery.BihZkp139
+import BihLaw.Discovery.BihZkp218
 import BihLaw.Discovery.BihZosbs185
 import BihLaw.Discovery.BihZospi26
 import BihLaw.Discovery.BihZpi29
@@ -147,11 +151,14 @@ import BihLaw.Discovery.FbihZdb31
 import BihLaw.Discovery.FbihZdm56
 import BihLaw.Discovery.FbihZdm72
 import BihLaw.Discovery.FbihZfup14
+import BihLaw.Discovery.FbihZiks143
 import BihLaw.Discovery.FbihZiks23
 import BihLaw.Discovery.FbihZiks32
 import BihLaw.Discovery.FbihZiks90
 import BihLaw.Discovery.FbihZip138
 import BihLaw.Discovery.FbihZkp151
+import BihLaw.Discovery.FbihZkp153
+import BihLaw.Discovery.FbihZkp233
 import BihLaw.Discovery.FbihZmk27
 import BihLaw.Discovery.FbihZmppd22
 import BihLaw.Discovery.FbihZmrrs8
@@ -266,9 +273,12 @@ import BihLaw.Discovery.RsZdm56
 import BihLaw.Discovery.RsZdm72
 import BihLaw.Discovery.RsZikps142
 import BihLaw.Discovery.RsZikps188
+import BihLaw.Discovery.RsZikps37
 import BihLaw.Discovery.RsZip138
 import BihLaw.Discovery.RsZjo30
 import BihLaw.Discovery.RsZkp202
+import BihLaw.Discovery.RsZkp204
+import BihLaw.Discovery.RsZkp226
 import BihLaw.Discovery.RsZlp24
 import BihLaw.Discovery.RsZlp51
 import BihLaw.Discovery.RsZor192

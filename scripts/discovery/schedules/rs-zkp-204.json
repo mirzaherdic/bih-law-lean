@@ -1,0 +1,130 @@
+{
+ "act_dir": "rs/zakon-o-krivicnom-postupku-republike-srpske",
+ "act": "Закон о кривичном поступку Републике Српске",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+ "version": "53/12 with the amendments to 15/21 applied (not an official consolidated text)",
+ "id": "rs-zkp-204",
+ "module": "RsZkp204",
+ "title": "RS ZKP čl. 204 st. 1 and 2: the longest time before the police bring an arrested person to the prosecutor, by the kind of offence",
+ "situation": {
+  "name": "Arrest204",
+  "doc": "A person deprived of liberty by the police, by the kind of offence of which the person is suspected."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "terror",
+   "kind": "bool",
+   "name": "an offence of terrorism",
+   "evidence": {
+    "article": "čl. 204 st. 2",
+    "quote": "кривичним дјелима тероризма"
+   }
+  },
+  {
+   "field": "life",
+   "kind": "bool",
+   "name": "an offence that may carry imprisonment for life",
+   "evidence": {
+    "article": "čl. 204 st. 2",
+    "quote": "кривичним дјелима за која се може изрећи казна доживотног затвора"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Hours204",
+  "doc": "the latest time for bringing the person to the prosecutor",
+  "values": [
+   {
+    "ctor": "h24",
+    "label": "у року од 24 часа"
+   },
+   {
+    "ctor": "h48",
+    "label": "у року од 48 часова"
+   },
+   {
+    "ctor": "h72",
+    "label": "у року од 72 часа"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every person deprived of liberty by the police",
+  "evidence": {
+   "article": "čl. 204 st. 1",
+   "quote": "полицијски орган дужан је да такво лице без одгађања, а најкасније у року од 24 часа"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 204 st. 1",
+   "norm": "rs/zakon-o-krivicnom-postupku-republike-srpske#cl-204-1.2",
+   "given": [],
+   "when": [],
+   "out": "h24",
+   "evidence": "полицијски орган дужан је да такво лице без одгађања, а најкасније у року од 24 часа",
+   "unless": [
+    {
+     "field": "terror",
+     "is": true,
+     "cite": "čl. 204 st. 2",
+     "words": "Изузетно од става 1. овог члана",
+     "reading": "st. 2 names itself the exception to st. 1 for offences of terrorism"
+    },
+    {
+     "field": "life",
+     "is": true,
+     "cite": "čl. 204 st. 2",
+     "words": "Изузетно од става 1. овог члана",
+     "reading": "st. 2 names itself the exception to st. 1 for offences that may carry imprisonment for life"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 204 st. 2 clause 1",
+   "norm": "rs/zakon-o-krivicnom-postupku-republike-srpske#cl-204-2",
+   "given": [
+    [
+     "life",
+     true,
+     "за која се може изрећи казна доживотног затвора"
+    ]
+   ],
+   "when": [],
+   "out": "h48",
+   "evidence": "Изузетно од става 1. овог члана, када је ријеч о кривичним дјелима за која се може изрећи казна доживотног затвора, лице се мора спровести тужиоцу најкасније у року од 48 часова"
+  },
+  {
+   "cite": "čl. 204 st. 2 clause 2",
+   "norm": "rs/zakon-o-krivicnom-postupku-republike-srpske#cl-204-2.2",
+   "given": [
+    [
+     "terror",
+     true,
+     "кривичним дјелима тероризма"
+    ]
+   ],
+   "when": [],
+   "out": "h72",
+   "evidence": "када је ријеч о кривичним дјелима тероризма, у року од 72 часа."
+  }
+ ],
+ "readings": [
+  "Each limit is a latest time ('najkasnije'), so different limits can be met together by keeping the shorter one. A raw collision is therefore reread against that reading before it is called a conflict."
+ ],
+ "outside": [
+  {
+   "article": "čl. 204 st. 5",
+   "quote": "у року од 24 часа",
+   "status": "unsupported",
+   "why": "the prosecutor's own time limit after the person is brought in, a later step for another addressee"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

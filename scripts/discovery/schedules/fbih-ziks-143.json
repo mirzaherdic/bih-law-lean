@@ -1,0 +1,90 @@
+{
+ "act_dir": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine",
+ "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+ "version": "44/98 with 42/99, 12/09, 42/11 and 39/24 applied here (no official consolidated text)",
+ "id": "fbih-ziks-143",
+ "module": "FbihZiks143",
+ "title": "FBiH law on the execution of sanctions čl. 143 st. 3: what a guard sent to another prison is paid, by the length of the assignment",
+ "situation": {
+  "name": "GuardSent",
+  "doc": "A prison guard sent temporarily to another prison, by the length of the assignment in days."
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "length of the assignment",
+   "unit": "dan",
+   "evidence": {
+    "article": "čl. 143 st. 3",
+    "quote": "ako je na rad upućen do 30 dana"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Pay143",
+  "doc": "the allowance due",
+  "values": [
+   {
+    "ctor": "daily",
+    "label": "dnevnice"
+   },
+   {
+    "ctor": "apart",
+    "label": "naknada za odvojeni život"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every temporary assignment to another prison",
+  "evidence": {
+   "article": "čl. 143 st. 3",
+   "quote": "Stražaru koji je, u smislu st. 1. i 2. ovog člana, privremeno upućen na rad u drugu ustanovu"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 143 st. 3 clause 1",
+   "norm": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine#cl-143-3",
+   "when": [
+    [
+     "le",
+     "length",
+     30
+    ]
+   ],
+   "out": "daily",
+   "evidence": "Stražaru koji je, u smislu st. 1. i 2. ovog člana, privremeno upućen na rad u drugu ustanovu pripadaju dnevnice u visini određenoj općim aktom ustanove u kojoj je pripadnik straže zaposlen, ako je na rad upućen do 30 dana"
+  },
+  {
+   "cite": "čl. 143 st. 3 clause 2",
+   "norm": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine#cl-143-3.2",
+   "when": [
+    [
+     "gt",
+     "length",
+     30
+    ]
+   ],
+   "out": "apart",
+   "evidence": "ako je upućen na rad preko 30 dana pripada mu naknada za odvojeni život."
+  }
+ ],
+ "readings": [
+  "The length is that of the whole assignment, as ruled; a later extension makes it longer and moves it to the second clause."
+ ],
+ "outside": [
+  {
+   "article": "čl. 143 st. 2",
+   "quote": "ovaj rad može trajati i duže od šest mjeseci",
+   "status": "unsupported",
+   "why": "names no upper limit; with the guard's consent it widens st. 1 in its own words"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

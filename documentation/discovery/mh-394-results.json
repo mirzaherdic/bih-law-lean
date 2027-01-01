@@ -58,6 +58,134 @@
       "known": []
     },
     {
+      "id": "bd-zkp-139",
+      "title": "Brčko ZKP čl. 139 st. 1 and 2: the longest time before the police bring an arrested person to the prosecutor, by the kind of offence",
+      "module": "BihLaw.Discovery.BdZkp139",
+      "rules": 2,
+      "features": [
+        {
+          "field": "terror",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 139 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 139 st. 1",
+          "exception": "čl. 139 st. 2",
+          "when": {
+            "terror": true
+          },
+          "reading": "st. 2 names itself the exception to st. 1 for offences of terrorism"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 139 st. 5",
+          "status": "unsupported",
+          "why": "the prosecutor's own time limit after the person is brought in, a later step for another addressee"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 139 st. 1",
+                "čl. 139 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "terror": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 139 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "terror": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 139 st. 1",
+            "čl. 139 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "terror": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "bd-zkp-218",
+      "title": "Brčko ZKP čl. 218 st. 1 and 3: when the official tells the prosecutor of an offence, by the prescribed prison sentence",
+      "module": "BihLaw.Discovery.BdZkp218",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 218 st. 2",
+          "status": "unsupported",
+          "why": "danger in delay is an open term, and the paragraph adds a duty to act to that of st. 1; it sets no other time"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bd-zospi-27",
       "title": "Brčko Zakon o slobodi pristupa informacijama čl. 24 st. 9, 26 st. 3 and 27 st. 3: the form in which an institution turns down a request",
       "module": "BihLaw.Discovery.BdZospi27",
@@ -1770,6 +1898,134 @@
               "related": []
             }
           ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bih-zkp-139",
+      "title": "state ZKP čl. 139 st. 1 and 2: the longest time before the police bring an arrested person to the prosecutor, by the kind of offence",
+      "module": "BihLaw.Discovery.BihZkp139",
+      "rules": 2,
+      "features": [
+        {
+          "field": "terror",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 139 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 139 st. 1",
+          "exception": "čl. 139 st. 2",
+          "when": {
+            "terror": true
+          },
+          "reading": "st. 2 names itself the exception to st. 1 for offences of terrorism"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 139 st. 5",
+          "status": "unsupported",
+          "why": "the prosecutor's own time limit after the person is brought in, a later step for another addressee"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 139 st. 1",
+                "čl. 139 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "terror": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 139 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "terror": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 139 st. 1",
+            "čl. 139 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "terror": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "bih-zkp-218",
+      "title": "state ZKP čl. 218 st. 1 and 3: when the official tells the prosecutor of an offence, by the prescribed prison sentence",
+      "module": "BihLaw.Discovery.BihZkp218",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 218 st. 2",
+          "status": "unsupported",
+          "why": "danger in delay is an open term, and the paragraph adds a duty to act to that of st. 1; it sets no other time"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
         }
       ],
       "removed_by_exceptions": [],
@@ -19809,6 +20065,35 @@
       "known": []
     },
     {
+      "id": "fbih-ziks-143",
+      "title": "FBiH law on the execution of sanctions čl. 143 st. 3: what a guard sent to another prison is paid, by the length of the assignment",
+      "module": "BihLaw.Discovery.FbihZiks143",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 143 st. 2",
+          "status": "unsupported",
+          "why": "names no upper limit; with the guard's consent it widens st. 1 in its own words"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-ziks-23",
       "title": "FBiH law on the execution of sanctions čl. 23 st. 8: who decides on an absence from house arrest, by its length",
       "module": "BihLaw.Discovery.FbihZiks23",
@@ -20201,6 +20486,147 @@
               "related": []
             }
           ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-zkp-153",
+      "title": "FBiH ZKP čl. 153 st. 1 and 2: the longest time before the police bring an arrested person to the prosecutor, by the kind of offence",
+      "module": "BihLaw.Discovery.FbihZkp153",
+      "rules": 2,
+      "features": [
+        {
+          "field": "terror",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 153 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 153 st. 1",
+          "exception": "čl. 153 st. 2",
+          "when": {
+            "terror": true
+          },
+          "reading": "st. 2 names itself the exception to st. 1 for offences of terrorism"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 153 st. 5",
+          "status": "unsupported",
+          "why": "the prosecutor's own time limit after the person is brought in, a later step for another addressee"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 153 st. 1",
+                "čl. 153 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "terror": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 153 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "terror": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": [
+                {
+                  "id": "BIH-3864",
+                  "status": "certified",
+                  "kind": "permission_conflict",
+                  "scope": "cross_jurisdiction"
+                },
+                {
+                  "id": "BIH-3865",
+                  "status": "certified",
+                  "kind": "permission_conflict",
+                  "scope": "cross_jurisdiction"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 153 st. 1",
+            "čl. 153 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "terror": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "fbih-zkp-233",
+      "title": "FBiH ZKP čl. 233 st. 1 and 3: when the official tells the prosecutor of an offence, by the prescribed prison sentence",
+      "module": "BihLaw.Discovery.FbihZkp233",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 233 st. 2",
+          "status": "unsupported",
+          "why": "danger in delay is an open term, and the paragraph adds a duty to act to that of st. 1; it sets no other time"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
         }
       ],
       "removed_by_exceptions": [],
@@ -36817,6 +37243,39 @@
       "known": []
     },
     {
+      "id": "rs-zikps-37",
+      "title": "RS law on the execution of sanctions čl. 37 st. 1: longest temporary assignment to another prison, with and without consent",
+      "module": "BihLaw.Discovery.RsZikps37",
+      "rules": 2,
+      "features": [
+        {
+          "field": "consent",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 37 st. 1"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "rs-zip-138",
       "title": "RS Zakon o izvršnom postupku čl. 138 st. 1, 2: the largest share of a monthly income that enforcement may take",
       "module": "BihLaw.Discovery.RsZip138",
@@ -37198,6 +37657,268 @@
               "related": []
             }
           ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-zkp-204",
+      "title": "RS ZKP čl. 204 st. 1 and 2: the longest time before the police bring an arrested person to the prosecutor, by the kind of offence",
+      "module": "BihLaw.Discovery.RsZkp204",
+      "rules": 3,
+      "features": [
+        {
+          "field": "terror",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 204 st. 2"
+        },
+        {
+          "field": "life",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 204 st. 2"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [
+        {
+          "rule": "čl. 204 st. 1",
+          "exception": "čl. 204 st. 2",
+          "when": {
+            "terror": true
+          },
+          "reading": "st. 2 names itself the exception to st. 1 for offences of terrorism"
+        },
+        {
+          "rule": "čl. 204 st. 1",
+          "exception": "čl. 204 st. 2",
+          "when": {
+            "life": true
+          },
+          "reading": "st. 2 names itself the exception to st. 1 for offences that may carry imprisonment for life"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 204 st. 5",
+          "status": "unsupported",
+          "why": "the prosecutor's own time limit after the person is brought in, a later step for another addressee"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 204 st. 2 clause 1",
+                "čl. 204 st. 2 clause 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "terror": true,
+                  "life": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "terror": false,
+                  "life": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "terror": true,
+                  "life": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 204 st. 1",
+                "čl. 204 st. 2 clause 1"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "terror": false,
+                  "life": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 204 st. 2 clause 1",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "terror": false,
+                  "life": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 204 st. 1",
+                "čl. 204 st. 2 clause 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "terror": true,
+                  "life": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 204 st. 2 clause 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "terror": false,
+                  "life": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 204 st. 2 clause 1",
+                "čl. 204 st. 2 clause 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "terror": true,
+                  "life": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "terror": false,
+                  "life": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "terror": true,
+                  "life": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 204 st. 1",
+            "čl. 204 st. 2 clause 1"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "terror": false,
+              "life": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 204 st. 1",
+            "čl. 204 st. 2 clause 2"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "terror": true,
+              "life": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "rs-zkp-226",
+      "title": "RS ZKP čl. 226 st. 1 and 3: when the official tells the prosecutor of an offence, by the prescribed prison sentence",
+      "module": "BihLaw.Discovery.RsZkp226",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 226 st. 2",
+          "status": "unsupported",
+          "why": "danger in delay is an open term, and the paragraph adds a duty to act to that of st. 1; it sets no other time"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
         }
       ],
       "removed_by_exceptions": [],

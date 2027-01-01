@@ -1,0 +1,92 @@
+{
+ "act_dir": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine",
+ "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+ "version": "35/03 with the amendments to 74/20 applied (not an official consolidated text)",
+ "id": "fbih-zkp-233",
+ "module": "FbihZkp233",
+ "title": "FBiH ZKP čl. 233 st. 1 and 3: when the official tells the prosecutor of an offence, by the prescribed prison sentence",
+ "situation": {
+  "name": "Report233",
+  "doc": "An offence punishable by imprisonment of which an authorised official has learned, by the longest prescribed prison sentence in years."
+ },
+ "measures": [
+  {
+   "field": "penalty",
+   "name": "prescribed prison sentence, upper end",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 233 st. 3",
+    "quote": "Ako postoje osnovi sumnje da je izvršeno krivično djelo za koje je zakonom propisana kazna zatvora do pet godina, ovlaštena službena osoba je dužna obavijestiti tužitelja o svim raspoloživim informacijama, radnjama i mjerama koje je preduzela najkasnije sedam dana"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Notice233",
+  "doc": "the time the official has to inform the prosecutor",
+  "values": [
+   {
+    "ctor": "atOnce",
+    "label": "odmah obavijestiti"
+   },
+   {
+    "ctor": "sevenDays",
+    "label": "najkasnije sedam dana"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every offence punishable by imprisonment",
+  "evidence": {
+   "article": "čl. 233 st. 3",
+   "quote": "Ako postoje osnovi sumnje da je izvršeno krivično djelo za koje je zakonom propisana kazna zatvora do pet godina, ovlaštena službena osoba je dužna obavijestiti tužitelja o svim raspoloživim informacijama, radnjama i mjerama koje je preduzela najkasnije sedam dana"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 233 st. 1",
+   "norm": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine#cl-233-1",
+   "when": [
+    [
+     "gt",
+     "penalty",
+     5
+    ]
+   ],
+   "out": "atOnce",
+   "evidence": "Ako postoji osnovana sumnja da je izvršeno krivično djelo s propisanom kaznom zatvora preko pet godina, ovlaštena službena osoba je dužna odmah obavijestiti tužitelja"
+  },
+  {
+   "cite": "čl. 233 st. 3",
+   "norm": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine#cl-233-3",
+   "when": [
+    [
+     "le",
+     "penalty",
+     5
+    ]
+   ],
+   "out": "sevenDays",
+   "evidence": "Ako postoje osnovi sumnje da je izvršeno krivično djelo za koje je zakonom propisana kazna zatvora do pet godina, ovlaštena službena osoba je dužna obavijestiti tužitelja o svim raspoloživim informacijama, radnjama i mjerama koje je preduzela najkasnije sedam dana"
+  }
+ ],
+ "readings": [
+  "The prescribed sentence is measured by its upper end, as in the schedules on the longest detention.",
+  "An offence punishable only by a fine is outside the domain: neither paragraph names it, and the general duty of officials to report stands in another article.",
+  "Sentences are counted in whole years; a limit of some years and months behaves like the next whole year above the threshold."
+ ],
+ "outside": [
+  {
+   "article": "čl. 233 st. 2",
+   "quote": "Ako postoje osnovi sumnje da je izvršeno krivično djelo iz stava 1. ovog člana, ovlaštena",
+   "status": "unsupported",
+   "why": "danger in delay is an open term, and the paragraph adds a duty to act to that of st. 1; it sets no other time"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

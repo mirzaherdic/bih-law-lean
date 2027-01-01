@@ -1,0 +1,96 @@
+{
+ "act_dir": "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Zakon o krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 33/13 (prečišćeni tekst), 27/14, 3/19, 16/20",
+ "version": "33/13 (consolidated text) with the amendments to 16/20 applied",
+ "id": "bd-zkp-139",
+ "module": "BdZkp139",
+ "title": "Brčko ZKP čl. 139 st. 1 and 2: the longest time before the police bring an arrested person to the prosecutor, by the kind of offence",
+ "situation": {
+  "name": "Arrest139",
+  "doc": "A person deprived of liberty by the police, by the kind of offence of which the person is suspected."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "terror",
+   "kind": "bool",
+   "name": "an offence of terrorism",
+   "evidence": {
+    "article": "čl. 139 st. 2",
+    "quote": "krivičnim djelima terorizma"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Hours139",
+  "doc": "the latest time for bringing the person to the prosecutor",
+  "values": [
+   {
+    "ctor": "h24",
+    "label": "u roku od 24 sata"
+   },
+   {
+    "ctor": "h72",
+    "label": "u roku od 72 sata"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every person deprived of liberty by the police",
+  "evidence": {
+   "article": "čl. 139 st. 1",
+   "quote": "policijski organ dužan da takvo lice bez odgađanja, a najkasnije u roku od 24 sata"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 139 st. 1",
+   "norm": "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-139-1.2",
+   "given": [],
+   "when": [],
+   "out": "h24",
+   "evidence": "policijski organ dužan da takvo lice bez odgađanja, a najkasnije u roku od 24 sata",
+   "unless": [
+    {
+     "field": "terror",
+     "is": true,
+     "cite": "čl. 139 st. 2",
+     "words": "Izuzetno od stava 1 ovog člana",
+     "reading": "st. 2 names itself the exception to st. 1 for offences of terrorism"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 139 st. 2",
+   "norm": "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-139-2",
+   "given": [
+    [
+     "terror",
+     true,
+     "krivičnim djelima terorizma"
+    ]
+   ],
+   "when": [],
+   "out": "h72",
+   "evidence": "Izuzetno od stava 1 ovog člana, kada se radi o krivičnim djelima terorizma, lice se mora sprovesti tužiocu najkasnije u roku od 72 sata."
+  }
+ ],
+ "readings": [
+  "Each limit is a latest time ('najkasnije'), so different limits can be met together by keeping the shorter one. A raw collision is therefore reread against that reading before it is called a conflict."
+ ],
+ "outside": [
+  {
+   "article": "čl. 139 st. 5",
+   "quote": "u roku od 24 sata",
+   "status": "unsupported",
+   "why": "the prosecutor's own time limit after the person is brought in, a later step for another addressee"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

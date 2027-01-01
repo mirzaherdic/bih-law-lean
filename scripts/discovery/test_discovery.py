@@ -1094,6 +1094,7 @@ class Answers(unittest.TestCase):
         ("brcko-kz-dijete", "čl. 200 st. 1", "čl. 218a"): "MH-2347: čl. 200 st. 3 displaces st. 1 and 2 for a family member; recorded against st. 3 as BIH-3628",
         ("brcko-kz-dijete", "čl. 200 st. 1", "čl. 207d st. 2"): "MH-2347: a child under 15 cannot validly consent and čl. 207d asks for no refusal, so čl. 207d is the special rule by age",
         ("brcko-kz-dijete", "čl. 200 st. 1", "čl. 200 st. 2"): "MH-2347: whoever is forced does not consent, so st. 2 is the graver and narrower form of st. 1",
+        ("rs-zkp-204", "čl. 204 st. 2 clause 1", "čl. 204 st. 2 clause 2"): "MH-2837: 48 and 72 hours are both latest times for one duty, and the shorter meets both (as BIH-3862, rejected)",
         ("brcko-kz-dijete", "čl. 200 st. 1", "čl. 207d st. 3"): "MH-2347: a child under 15 cannot validly consent and čl. 207d asks for no refusal, so čl. 207d is the special rule by age",
     }
 

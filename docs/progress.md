@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-2837 · Finite cases and thresholds searched in the rest of the four criminal procedure laws and the four laws on the execution of sanctions: ten new schedules, one candidate (BIH-4011), certify batch MH-3532.
 - 2027-01-01 · MH-2831 · Execution laws of the state, RS and Brčko against their procedure laws, and the state criminal code against both: no candidate; dropped pairs in documentation/leads/mh-2831-execution-against-procedure.md
 - 2027-01-01 · MH-3191 · Ingested 14 school and preschool rulebooks of Srednjobosanski kanton (261 articles; supervision, boards, special needs, exams, excursions, own revenue, register, preschool) with seven later amendments applied; norms: MH-3517 to MH-3520
 - 2027-01-01 · MH-2835 · Find candidates: what the amendments broke in the FBiH criminal code, criminal procedure, juvenile and execution of sanctions laws (721 edits, linted whole and per amending act): no candidate; 5 shifted letters beside LINT-00187, all mechanical; definitions of the criminal code searched again on the 58/25 text, no defect. constitution_base.py takes the four laws. Record mh-2835.json

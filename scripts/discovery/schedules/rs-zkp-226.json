@@ -1,0 +1,92 @@
+{
+ "act_dir": "rs/zakon-o-krivicnom-postupku-republike-srpske",
+ "act": "Закон о кривичном поступку Републике Српске",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+ "version": "53/12 with the amendments to 15/21 applied (not an official consolidated text)",
+ "id": "rs-zkp-226",
+ "module": "RsZkp226",
+ "title": "RS ZKP čl. 226 st. 1 and 3: when the official tells the prosecutor of an offence, by the prescribed prison sentence",
+ "situation": {
+  "name": "Report226",
+  "doc": "An offence punishable by imprisonment of which an authorised official has learned, by the longest prescribed prison sentence in years."
+ },
+ "measures": [
+  {
+   "field": "penalty",
+   "name": "prescribed prison sentence, upper end",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 226 st. 3",
+    "quote": "Ако постоје основи сумње да је извршено кривично дјело за које је законом прописана казна затвора до пет година, овлашћено службено лице дужно је да обавијести тужиоца о свим расположивим информацијама и истражним радњама које је предузело најкасније седам дана"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Notice226",
+  "doc": "the time the official has to inform the prosecutor",
+  "values": [
+   {
+    "ctor": "atOnce",
+    "label": "одмах обавијести"
+   },
+   {
+    "ctor": "sevenDays",
+    "label": "најкасније седам дана"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every offence punishable by imprisonment",
+  "evidence": {
+   "article": "čl. 226 st. 3",
+   "quote": "Ако постоје основи сумње да је извршено кривично дјело за које је законом прописана казна затвора до пет година, овлашћено службено лице дужно је да обавијести тужиоца о свим расположивим информацијама и истражним радњама које је предузело најкасније седам дана"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 226 st. 1",
+   "norm": "rs/zakon-o-krivicnom-postupku-republike-srpske#cl-226-1",
+   "when": [
+    [
+     "gt",
+     "penalty",
+     5
+    ]
+   ],
+   "out": "atOnce",
+   "evidence": "Ако постоје основи сумње да је извршено кривично дјело за које је законом прописана казна затвора већа од пет година, овлашћено службено лице дужно је да одмах обавијести тужиоца"
+  },
+  {
+   "cite": "čl. 226 st. 3",
+   "norm": "rs/zakon-o-krivicnom-postupku-republike-srpske#cl-226-3",
+   "when": [
+    [
+     "le",
+     "penalty",
+     5
+    ]
+   ],
+   "out": "sevenDays",
+   "evidence": "Ако постоје основи сумње да је извршено кривично дјело за које је законом прописана казна затвора до пет година, овлашћено службено лице дужно је да обавијести тужиоца о свим расположивим информацијама и истражним радњама које је предузело најкасније седам дана"
+  }
+ ],
+ "readings": [
+  "The prescribed sentence is measured by its upper end, as in the schedules on the longest detention.",
+  "An offence punishable only by a fine is outside the domain: neither paragraph names it, and the general duty of officials to report stands in another article.",
+  "Sentences are counted in whole years; a limit of some years and months behaves like the next whole year above the threshold."
+ ],
+ "outside": [
+  {
+   "article": "čl. 226 st. 2",
+   "quote": "Ако постоје основи сумње да је извршено кривично дјело из става 1. овог члана, овлашћено",
+   "status": "unsupported",
+   "why": "danger in delay is an open term, and the paragraph adds a duty to act to that of st. 1; it sets no other time"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

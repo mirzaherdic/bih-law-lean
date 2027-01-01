@@ -1,0 +1,96 @@
+{
+ "act_dir": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine",
+ "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+ "version": "35/03 with the amendments to 74/20 applied (not an official consolidated text)",
+ "id": "fbih-zkp-153",
+ "module": "FbihZkp153",
+ "title": "FBiH ZKP čl. 153 st. 1 and 2: the longest time before the police bring an arrested person to the prosecutor, by the kind of offence",
+ "situation": {
+  "name": "Arrest153",
+  "doc": "A person deprived of liberty by the police, by the kind of offence of which the person is suspected."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "terror",
+   "kind": "bool",
+   "name": "an offence of terrorism",
+   "evidence": {
+    "article": "čl. 153 st. 2",
+    "quote": "krivičnim djelima terorizma"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Hours153",
+  "doc": "the latest time for bringing the person to the prosecutor",
+  "values": [
+   {
+    "ctor": "h24",
+    "label": "u roku od 24 sata"
+   },
+   {
+    "ctor": "h72",
+    "label": "u roku od 72 sata"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every person deprived of liberty by the police",
+  "evidence": {
+   "article": "čl. 153 st. 1",
+   "quote": "policijski organ dužan takvu osobu bez odlaganja, a najkasnije u roku od 24 sata"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 153 st. 1",
+   "norm": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine#cl-153-1.2",
+   "given": [],
+   "when": [],
+   "out": "h24",
+   "evidence": "policijski organ dužan takvu osobu bez odlaganja, a najkasnije u roku od 24 sata",
+   "unless": [
+    {
+     "field": "terror",
+     "is": true,
+     "cite": "čl. 153 st. 2",
+     "words": "Izuzetno od stava (1) ovog člana",
+     "reading": "st. 2 names itself the exception to st. 1 for offences of terrorism"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 153 st. 2",
+   "norm": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine#cl-153-2",
+   "given": [
+    [
+     "terror",
+     true,
+     "krivičnim djelima terorizma"
+    ]
+   ],
+   "when": [],
+   "out": "h72",
+   "evidence": "Izuzetno od stava (1) ovog člana, kada se radi o krivičnim djelima terorizma osoba se mora sprovesti tužitelju najkasnije u roku od 72 sata."
+  }
+ ],
+ "readings": [
+  "Each limit is a latest time ('najkasnije'), so different limits can be met together by keeping the shorter one. A raw collision is therefore reread against that reading before it is called a conflict."
+ ],
+ "outside": [
+  {
+   "article": "čl. 153 st. 5",
+   "quote": "u roku od 24 sata",
+   "status": "unsupported",
+   "why": "the prosecutor's own time limit after the person is brought in, a later step for another addressee"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

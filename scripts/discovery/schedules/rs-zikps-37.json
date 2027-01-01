@@ -1,0 +1,86 @@
+{
+ "act_dir": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+ "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+ "version": "63/18 with 55/23 and 29/26 applied in this project (no official consolidated text)",
+ "id": "rs-zikps-37",
+ "module": "RsZikps37",
+ "title": "RS law on the execution of sanctions čl. 37 st. 1: longest temporary assignment to another prison, with and without consent",
+ "situation": {
+  "name": "Assignment37",
+  "doc": "An authorised official sent temporarily to another prison, by whether he or she consents."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "consent",
+   "kind": "bool",
+   "name": "the official consents",
+   "evidence": {
+    "article": "čl. 37 st. 1",
+    "quote": "uz njegovu saglasnost"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Longest37",
+  "doc": "the longest assignment",
+  "values": [
+   {
+    "ctor": "m6",
+    "label": "najduže šest mjeseci"
+   },
+   {
+    "ctor": "m12",
+    "label": "najduže 12 mjeseci"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every temporary assignment to another prison",
+  "evidence": {
+   "article": "čl. 37 st. 1",
+   "quote": "Ovlašćeno službeno lice iz člana 31. stav 1. ovog zakona, zbog potreba posla ili povećanog obima posla, može biti privremeno upućeno"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 37 st. 1 clause 1",
+   "norm": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske#cl-37-1",
+   "given": [
+    [
+     "consent",
+     false,
+     "bez njegove saglasnosti"
+    ]
+   ],
+   "when": [],
+   "out": "m6",
+   "evidence": "Ovlašćeno službeno lice iz člana 31. stav 1. ovog zakona, zbog potreba posla ili povećanog obima posla, može biti privremeno upućeno bez njegove saglasnosti u drugu Ustanovu, najduže šest mjeseci u toku jedne godine"
+  },
+  {
+   "cite": "čl. 37 st. 1 clause 2",
+   "norm": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske#cl-37-1.2",
+   "given": [
+    [
+     "consent",
+     true,
+     "uz njegovu saglasnost"
+    ]
+   ],
+   "when": [],
+   "out": "m12",
+   "evidence": "uz njegovu saglasnost, najduže 12 mjeseci."
+  }
+ ],
+ "readings": [
+  "Consent is taken as given or not for the whole assignment."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}
