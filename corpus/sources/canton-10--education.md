@@ -106,12 +106,12 @@ Ministry (primary čl. 32, secondary čl. 37), and yearly decisions list them. T
 
 | Act | Gazette | Notes |
 |---|---|---|
-| Pedagoški standard osnovne škole | 9/02 | with class size and staff numbers |
-| Norma nastavnika, osnovna; srednja škola | 12/03, 7/06, am. 1/24; 7/06 | |
-| Broj učenika u razrednom odjelu, osnovna and srednja | 7/06; later 5/21 (Ministry) or 5/22 (gazette search) | Ministry copies are scans |
+| Pedagoški standard osnovne škole | 9/02 | in `corpus/` (MH-3194) |
+| Norma nastavnika, osnovna; srednja škola | 12/03, 7/06, am. 1/24; 7/06 | in `corpus/` (MH-3194) |
+| Broj učenika u razrednom odjelu, osnovna and srednja | 7/06, repealed by 5/21 | 5/21 in `corpus/` (MH-3194) |
 | Stručna sprema, osnovna | 1/12, 3/12, 1/14, 6/19, 2/20 | |
 | Stručna sprema, srednja | 1/12, 1/14, 6/19, 5/20 | two Ministry files with different names have the same text |
-| Radno vrijeme osnovnih škola | 9/22, 10/24, 3/25 | |
+| Radno vrijeme osnovnih škola | 9/22, 10/24 (3/25 not confirmed, MH-3194) | |
 | Vrednovanje učenika | 6/11, am. 9/22 | also pedagogical measures |
 | Učenici s poteškoćama u razvoju | 8/17, am. 3/22, 1/24, 3/24 | earlier 7/05 |
 | Stručno-pedagoški nadzor; ocjenjivanje i napredovanje učitelja | 7/18; 4/18 | |
@@ -126,3 +126,21 @@ Ministry (primary čl. 32, secondary čl. 37), and yearly decisions list them. T
 | Naputak o zapošljavanju u školama | December 2026 | Ministry, scan, 4 pages |
 
 Not found: a rulebook on disciplinary measures. Hiring: the general decree already in `corpus/` (MH-974).
+
+### Kanton 10: pedagogical standard, workload, class size (MH-3194)
+
+Searched on 2027-01-01. In `corpus/` from the gazette's free archive (`vladahbz.com`, issues with a text layer), by
+`scripts/corpus/hbz_school_standards.py`: 9/02, 12/03, 7/06 (items 173 and 174), 5/21 (items 209 and 210) and 1/24 (item 83).
+
+**The later class-size rulebooks are in 5/21**, not 5/22 or 4/21: the title page says 'BROJ 5' and '26. srpanj 2021.'. The running headers
+of that issue misprint 'Broj 4', and the site keeps the file under `objave/2022/05/`. Both repeal the rulebooks of 7/06 (items 175 and
+176), which were not ingested.
+
+**Amendments.** The text layers of 288 issue files from 2002 to 10/25 were searched for the names of the six acts. Only 1/24 amends one of
+them, and no act repeals one. Not searched: 7/02, 15/03, 5/05, 2/06, 3/10 and 8/10 (scans), 7/09 (the file holds 8/09), 10/21 and 11/21
+(not on the archive's page), image pages inside other issues (mostly budget issues; their contents lists were read) and 2026 (subscription).
+Leads seen on the way: an agreement in 3/14 (item 103) and the collective agreements 9/17, 2/18, 7/20 and 9/24 lower the weekly norm by
+years of service; the Assembly's conclusion in 5/16 sent draft standards for both levels 'u daljnju proceduru', and none was found adopted.
+
+**Left for later issues**: qualifications of school staff (MH-3510); working-time criteria 9/22 and 10/24 and the instruction on hiring of
+December 2026 (MH-3511). '3/25' in the table above looks wrong: that issue has one act of the Ministry, on a music school.

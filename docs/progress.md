@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3194 · Kanton 10: pedagogical standard 9/02, teachers' workload 12/03, 7/06 (with 1/24) and class size 5/21 ingested; extraction and two ingest issues filed; 3/25 found to replace the maintenance-aid base
 - 2027-01-01 · MH-3189 · Ingested 19 Zapadnohercegovački kanton rulebooks (weekly work and secretaries of primary and secondary schools, school registers, textbooks, adult education, higher education with accreditation and costs of 2013, expert groups, advisory councils, practical teaching, mentors); 23/20 with 12/26 applied; the two 2026 issues transcribed from the Ministry's drawn pages
 - 2027-01-01 · MH-3179 · Ingested the Kanton Sarajevo pedagogical standards for primary and secondary schools (3/25 with 29/25 applied; 4 articles and 35 annex entries, tables by row, `scripts/corpus/ks_school_standards.py`); `check_norms.py` accepts annex chapters `Prilog I.4`; extraction filed as MH-3485.
 - 2027-01-01 · MH-3192 · Ingest: ten bylaws of Srednjobosanski kanton on higher and adult education (accreditation 5/25, its costs 8/25, register 5/26, diploma 5/25 with 6/26, fields 5/25, titles 8/25, standards 11/13, founding commission 9/13, adult education standards 2/19 and organiser procedure 2/25) and the interpretation 12/25; 9/13 and 11/13 from the Ministry's copies, their gazette pages are unavailable; norms: MH-3513 to MH-3516

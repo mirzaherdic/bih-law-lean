@@ -42,6 +42,21 @@ Acts: `canton-10/zakon-o-predskolskom-odgoju-i-obrazovanju`, `canton-10/zakon-o-
   without a full stop into sentences on starting proceedings; the replacement is read as covering the whole paragraph.
 - The research law dates from 1999; its 'Ministarstvo' is the Ministarstvo društvenih djelatnosti.
 
+## School standards, teachers' workload and class size (MH-3194)
+
+Acts: `canton-10/odluka-o-pedagoskim-standardima-osnovnog-skolstva`,
+`canton-10/pravilnik-o-normi-neposrednog-odgojno-obrazovnog-rada-u-osnovnoj-skoli` (7/06) and the same slug with `-12-03`,
+`canton-10/pravilnik-o-normi-rada-nastavnika-i-drugih-djelatnika-u-srednjoskolskoj-ustanovi`,
+`canton-10/pravilnik-o-broju-ucenika-u-razrednom-odjelu-u-osnovnoj-skoli` and `…-u-srednjim-skolama`
+
+- **Two primary workload rulebooks of the same title**: 7/06 repeals only 13/99, not 12/03. Most of 12/03 returns in 7/06, but its staffing
+  by number of pupils (čl. 13–15) does not. Whether 12/03 still applies is open; a finding that needs it must name that as its doubt.
+- **1/24 cites the rulebook it amends as '12/04'** (the number of the school law). It is applied to 7/06.
+- Class size is regulated by the decision 9/02 (čl. 4: as a rule 25, at most 30; older than the nine-year school) and by the rulebook 5/21
+  (14 to 28), which does not mention the decision. The primary school law čl. 8 leaves the standard to the Government.
+- Tables are given row by row, cells divided by ' | '. Three tables of the primary rulebook 7/06 print
+  40 hours where their rows give 39 (čl. 10, pedagogue), 45 (čl. 11, speech therapist) and 37 (čl. 13, secretary); read on the page.
+
 ## Internal affairs laws (MH-233)
 
 Acts: `canton-10/zakon-o-unutarnjim-poslovima-kantona-10`, `canton-10/zakon-o-policijskim-sluzbenicima-kantona-10`
