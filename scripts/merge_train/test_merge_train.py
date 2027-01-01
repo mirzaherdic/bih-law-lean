@@ -33,15 +33,15 @@ class Train(simulated.Simulated):
 
     def test_ci_runs_on_several_at_once_and_each_is_tested_once(self):
         self.outside_merge("moved.txt")
-        self.three(*(self.note(9200 + n) for n in range(1, 7)))
-        heads = {n: self.origin_git("rev-parse", f"pr-{n}").strip() for n in range(1, 7)}
+        self.three(*(self.note(9200 + n) for n in range(1, 9)))
+        heads = {n: self.origin_git("rev-parse", f"pr-{n}").strip() for n in range(1, 9)}
         self.hub.verdict = lambda sha: None                  # nothing has finished
         self.worker.prepare()
-        for _ in range(12):
+        for _ in range(16):
             self.worker.step()
-        self.assertEqual(self.worker.train, [1, 2, 3, 4])      # PARALLEL
+        self.assertEqual(self.worker.train, [1, 2, 3, 4, 5, 6])  # PARALLEL
         base = self.origin_git("rev-parse", "main").strip()
-        for n in (1, 2, 3, 4):                                # each candidate is one commit on the one ahead
+        for n in (1, 2, 3, 4, 5, 6):                              # each candidate is one commit on the one ahead
             self.assertEqual(self.origin_git("rev-parse", f"merge-queue/{n}^").strip(), base)
             base = self.origin_git("rev-parse", f"merge-queue/{n}").strip()
         self.assertEqual({n: self.origin_git("rev-parse", f"pr-{n}").strip() for n in heads}, heads)     # untouched
@@ -49,10 +49,10 @@ class Train(simulated.Simulated):
 
         self.hub.verdict = lambda sha: "success"
         self.worker.drain()
-        self.assertEqual([self.state(n) for n in heads], ["merged"] * 6)
-        self.assertEqual(self.origin_git("log", "--reverse", "--format=%s", "main~6..main").split("\n")[:6],
+        self.assertEqual([self.state(n) for n in heads], ["merged"] * 8)
+        self.assertEqual(self.origin_git("log", "--reverse", "--format=%s", "main~8..main").split("\n")[:8],
                          [f"MH-{n}: change {n} (#{n})" for n in heads])
-        self.assertEqual(set(self.origin_git("rev-list", "main~6..main").split()), set(self.hub.asked))
+        self.assertEqual(set(self.origin_git("rev-list", "main~8..main").split()), set(self.hub.asked))
         self.assertNotIn("merge-queue", self.origin_git("branch"))
 
     def test_the_log_stays_newest_first_and_a_later_pr_still_merges(self):

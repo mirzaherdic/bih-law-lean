@@ -42,7 +42,7 @@ HERE = Path(__file__).resolve()
 SOURCE = HERE.read_text(encoding="utf8")   # read once: the session that started the worker removes its worktree after its merge
 MAIN = "main"
 REQUIRED = ("check",)        # the job of .github/workflows/ci.yml; a repository rule can add names, never remove one
-PARALLEL = 4                 # candidates CI runs on at once; GitHub runs 20 jobs at a time for a free account
+PARALLEL = 6                 # candidates CI runs on at once; GitHub runs 20 jobs at a time for a free account
 QUEUE_BRANCH = "merge-queue/"   # .github/workflows/ci.yml runs on these branches
 MAX_REBUILDS = 5             # candidates built for one attempt because main moved
 MAX_ATTEMPTS = 5             # unsuccessful attempts of one PR in one round before `land` refuses it

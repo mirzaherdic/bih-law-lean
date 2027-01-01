@@ -1,7 +1,7 @@
 # Merge queue (MH-957)
 
 Sessions work in parallel; their pull requests are merged in order by `scripts/merge_queue.py`, which has CI run on up to
-four of them at once. What it guarantees:
+six of them at once. What it guarantees:
 **every commit it puts on `main` is a commit on which the whole CI passed**, with the `main` it was tested on as its parent.
 
 ## Why not GitHub's merge queue
@@ -39,7 +39,7 @@ no finding and prints only file names and the output of failed checks.
 ## Several at once
 
 With A, B and C queued, the candidates are `main`+A, `main`+A+B and `main`+A+B+C, each one commit on the one before. CI runs on
-all of them at the same time (`PARALLEL`, 4). When A's passes, A is merged, and B's candidate, already tested, is on `main`'s
+all of them at the same time (`PARALLEL`, 6; 4 until 2027-01-01, when 12 sessions waited for it with the host idle). When A's passes, A is merged, and B's candidate, already tested, is on `main`'s
 tip: it is merged as soon as its own CI passed, with no new run. Only the building is done one by one.
 
 | What happens | Then |
