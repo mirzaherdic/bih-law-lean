@@ -1,0 +1,189 @@
+{
+ "act_dir": "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine",
+ "act": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
+ "version": "21/24 consolidated with 4/26 applied (čl. 82 unchanged by 4/26)",
+ "id": "brcko-zvo-82",
+ "module": "BrckoZvo82",
+ "title": "Brčko Zakon o visokom obrazovanju čl. 82: the grade a student gets, by points",
+ "situation": {
+  "name": "Result",
+  "doc": "A student's result in an exam, in whole points from 0 to 100."
+ },
+ "measures": [
+  {
+   "field": "points",
+   "name": "bodovi",
+   "unit": "bod",
+   "evidence": {
+    "article": "čl. 82 tač. a",
+    "quote": "nosi 95-100 bodova"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Grade",
+  "doc": "the grade",
+  "values": [
+   {
+    "ctor": "g10",
+    "label": "10 ili A"
+   },
+   {
+    "ctor": "g9",
+    "label": "9 ili B"
+   },
+   {
+    "ctor": "g8",
+    "label": "8 ili C"
+   },
+   {
+    "ctor": "g7",
+    "label": "7 ili D"
+   },
+   {
+    "ctor": "g6",
+    "label": "6 ili E"
+   },
+   {
+    "ctor": "g5",
+    "label": "5 ili F, FX"
+   }
+  ]
+ },
+ "domain": {
+  "when": [
+   [
+    "le",
+    "points",
+    100
+   ]
+  ],
+  "doc": "every result up to the highest number of points of the scale",
+  "evidence": {
+   "article": "čl. 82",
+   "quote": "vrednuje se i ocjenjuje sistemom uporedivim sa ECTS sistemom kako slijedi:"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 82 tač. a",
+   "norm": "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine#cl-82-ta",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "points",
+     95
+    ],
+    [
+     "le",
+     "points",
+     100
+    ]
+   ],
+   "out": "g10",
+   "evidence": "a) 10 ili A, izuzetan uspjeh bez grešaka ili s neznatnim greškama, nosi 95-100 bodova;"
+  },
+  {
+   "cite": "čl. 82 tač. b",
+   "norm": "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine#cl-82-tb",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "points",
+     85
+    ],
+    [
+     "le",
+     "points",
+     94
+    ]
+   ],
+   "out": "g9",
+   "evidence": "b) 9 ili B, iznad prosjeka, s ponekom greškom, nosi 85-94 boda;"
+  },
+  {
+   "cite": "čl. 82 tač. c",
+   "norm": "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine#cl-82-tc",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "points",
+     75
+    ],
+    [
+     "le",
+     "points",
+     84
+    ]
+   ],
+   "out": "g8",
+   "evidence": "c) 8 ili C, prosječan, s primjetnim greškama, nosi 75-84 boda;"
+  },
+  {
+   "cite": "čl. 82 tač. d",
+   "norm": "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine#cl-82-td",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "points",
+     65
+    ],
+    [
+     "le",
+     "points",
+     74
+    ]
+   ],
+   "out": "g7",
+   "evidence": "d) 7 ili D, općenito dobar, ali sa značajnijim nedostacima, nosi 65-74 boda;"
+  },
+  {
+   "cite": "čl. 82 tač. e",
+   "norm": "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine#cl-82-te",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "points",
+     55
+    ],
+    [
+     "le",
+     "points",
+     64
+    ]
+   ],
+   "out": "g6",
+   "evidence": "e) 6 ili E, zadovoljava minimalne kriterije, nosi 55-64 boda;"
+  },
+  {
+   "cite": "čl. 82 tač. f",
+   "norm": "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine#cl-82-tf",
+   "given": [],
+   "when": [
+    [
+     "lt",
+     "points",
+     55
+    ]
+   ],
+   "out": "g5",
+   "evidence": "f) 5 ili F, FX, ne zadovoljava minimalne kriterije, manje od 55 bodova."
+  }
+ ],
+ "readings": [
+  "Whole points: every band ends one point below the next, which leaves nothing between them only if points are whole. The act does not say whether half points may be given; with them 64,5 would fall between two bands. That depends on the scale the institution uses and is not searched.",
+  "A band printed 'nosi 85-94 boda' includes both numbers."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

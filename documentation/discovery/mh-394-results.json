@@ -9468,6 +9468,50 @@
       "known": []
     },
     {
+      "id": "brcko-zos-73",
+      "title": "Brčko school law čl. 73 st. 1, 3: the make-up exam or repeating the grade, by the number of failing final grades",
+      "module": "BihLaw.Discovery.BrckoZos73",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "stances": {
+        "čl. 73 st. 1": "duty",
+        "čl. 73 st. 3": "duty"
+      },
+      "widenings": [],
+      "outside": [
+        {
+          "article": "čl. 73 st. 2",
+          "status": "unsupported",
+          "why": "the number of repeated grades, another measure. Read: a secondary pupil who would have to repeat a second time loses regular education; čl. 73 st. 1 sends to repeat 'u toku redovnog obrazovanja' only once"
+        },
+        {
+          "article": "čl. 73 st. 4",
+          "status": "unsupported",
+          "why": "whether the grade may be given at all, not what follows from it"
+        },
+        {
+          "article": "čl. 73 st. 5",
+          "status": "unsupported",
+          "why": "the result of the make-up exam is not a count; it follows st. 3"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "brcko-zpp-323",
       "title": "Brčko Zakon o parničnom postupku čl. 323, 415, 419, 426: the time limit for an appeal against a judgment of first instance",
       "module": "BihLaw.Discovery.BrckoZpp323",
@@ -9970,6 +10014,29 @@
           "kind": "text",
           "overlaps": "none",
           "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "brcko-zvo-82",
+      "title": "Brčko Zakon o visokom obrazovanju čl. 82: the grade a student gets, by points",
+      "module": "BihLaw.Discovery.BrckoZvo82",
+      "rules": 6,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
           "gap_points": [],
           "unreachable": [],
           "collisions": []

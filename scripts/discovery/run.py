@@ -410,8 +410,9 @@ COUNTED_UNITS = {
     "tona": r"ton(?:a|e|u|i|ama)?|t",
     "litra": r"lit(?:ar|ra|re|ri|ru|ara|rima)",
     # MH-176: failing grades as the ZDK primary law counts them ('jednu ili dvije nedovoljne ocjene', 'ocjena
-    # nedovoljan (1)', 'tri i više nedovoljnih ocjena', 'dvije nedovoljne zaključne brojčane ocjene')
-    "nedovoljna ocjena": r"ocjen(?:a|e|u|i|ama)\s+nedovoljan|nedovoljn(?:a|e|ih|u|im|ima)\s+"
+    # nedovoljan (1)', 'tri i više nedovoljnih ocjena', 'dvije nedovoljne zaključne brojčane ocjene'); MH-3014: also
+    # 'tri ili više zaključnih ocjena nedovoljan (1)' (the Brčko school law)
+    "nedovoljna ocjena": r"(?:zaključn\w*\s+)?ocjen(?:a|e|u|i|ama)\s+nedovoljan|nedovoljn(?:a|e|ih|u|im|ima)\s+"
                          r"(?:(?:zaključn|brojčan)\w*\s+){0,2}ocjen(?:a|e|u|i|ama)",
     # MH-230: school subjects as the Kanton 10 school laws count failing ones ('iz najviše dva predmeta', 'iz tri ili
     # više predmeta', 'iz najviše jednog nastavnog predmeta', 'iz najviše dva nastavna predmeta')

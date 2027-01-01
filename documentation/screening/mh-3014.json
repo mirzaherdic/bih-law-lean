@@ -1,0 +1,989 @@
+{
+ "issue": "MH-3014",
+ "kind": "sweep",
+ "title": "Four Brčko education laws (adult, primary and secondary, preschool, higher) within themselves, against each other, the four state framework laws and the state law against discrimination",
+ "date": "2027-01-01",
+ "acts": [
+  {
+   "dir": "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine",
+   "fingerprint": "4c05f35a39bfa9eeaf9152f6f7dee858c2a740bc77ac8adb622ba0dab202dd03",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "3cccdce38c3e2876826d197b096c068901f697844015cf1c0cea871d3037eaaa",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine",
+   "fingerprint": "6b2c47a65bef42e49456c899c100165fd7b249ffcf74426c935f3db9ac74d386",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine",
+   "fingerprint": "86dcf122fd2a564e281f321cfdf2d1df58ffda774c2edf4e50d04d74f0d17a80",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "O (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Read whole within itself, against S and the framework laws; the dropped pairs are in the leads file.",
+    "findings": [
+     "BIH-4082",
+     "BIH-4083",
+     "BIH-4084"
+    ],
+    "related": [
+     "BIH-0378",
+     "BIH-2039"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "S (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Read whole within itself, against O, P and the framework laws; the dropped pairs are in the leads file.",
+    "findings": [
+     "BIH-4092",
+     "BIH-4094",
+     "BIH-4095"
+    ],
+    "related": [
+     "BIH-0291",
+     "BIH-0294",
+     "BIH-0295",
+     "BIH-0350",
+     "BIH-0351",
+     "BIH-0352",
+     "BIH-0379",
+     "BIH-0380",
+     "BIH-2034",
+     "BIH-2035",
+     "BIH-2037"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "P (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Read whole within itself and against the framework law; čl. 35 was read as replaced by 39/08.",
+    "findings": [
+     "BIH-4085",
+     "BIH-4086",
+     "BIH-4093"
+    ],
+    "related": [
+     "BIH-0341",
+     "BIH-0342",
+     "BIH-0343",
+     "BIH-0376",
+     "BIH-2036"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "V (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Read whole again with 4/26 applied (čl. 12, 13, 14, 35 st. 5, 35a), within itself and against the framework law; the amendment gives express exceptions and no new candidate.",
+    "findings": [
+     "BIH-4087",
+     "BIH-4088",
+     "BIH-4089",
+     "BIH-4090",
+     "BIH-4091"
+    ],
+    "related": [
+     "BIH-0333",
+     "BIH-0334",
+     "BIH-0335",
+     "BIH-0340",
+     "BIH-0371"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "O (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Read, the category leads of the bulk runs included: no two provisions sort the same cases by yes/no features with different outcomes. Formal and non-formal programmes (čl. 31) are two cases with one rule each.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "S (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Read, the category leads of the bulk runs included: no two provisions sort the same cases by yes/no features with different outcomes. Primary and secondary, public and private, regular and adult pupils each take their own rule.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "P (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Read, the category leads of the bulk runs included: no two provisions sort the same cases by yes/no features with different outcomes. Public and private institutions (čl. 15, 35) each take their own rule.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "V (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Read, the category leads of the bulk runs included: no two provisions sort the same cases by yes/no features with different outcomes. Founders, kinds of institution and cycles each take their own rule; čl. 36 st. 4, 103 st. 3 leave the sorting to the licence or to other acts, čl. 106 st. 1 tač. c to an open criterion.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "V čl. 82"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/brcko-zvo-82.json",
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Points and grades: no overlap and no gap from 0 to 100 whole points, every band reachable.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only brcko-zvo-82 brcko-zos-73"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "V čl. 35 st. 2",
+     "V čl. 84 st. 3, 4",
+     "V, every other number"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "čl. 35 counts shares of an unstated number of criteria (read by hand: the case of exactly half is BIH-0339); čl. 84 sets a share against a share (read by hand: complements). The periods of čl. 35, 35a and 38, which the triage links, answer different questions; every other number is one condition or one outcome.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "S čl. 73 st. 1, 3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/brcko-zos-73.json",
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Failing grades: no count falls under both; one or two go to the exam, three or more repeat.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only brcko-zvo-82 brcko-zos-73"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "S čl. 24 st. 2–4, 6",
+     "S čl. 72 st. 2",
+     "S, every other number"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Class sizes: a maximum with exceptions that widen it ('izuzetno', 'većim od broja iz stavova 2 i 3'); averages with decimals. Both read by hand, no collision. Every other number is one condition or one outcome.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "O (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Numbers are single conditions or outcomes and the two fine ranges (BIH-4082, read); the triage finds no eligible group.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "P (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Numbers are single conditions or outcomes; čl. 7 st. 3, 4 give two permissions that meet at the age of three. The triage finds no eligible group.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "O (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Every condition read, with the definitions and the amendments in the text; none is impossible or emptied by another rule. On one reading of BIH-4082 the reference of čl. 62 tač. c to čl. 31 is without effect; that is a doubt of that finding.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "S (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Every condition read, with the definitions and the amendments in the text; none is impossible or emptied by another rule.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "P (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Every condition read, with the definitions and the amendments in the text; none is impossible or emptied by another rule.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "V (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "No new one; BIH-0516 is recorded and BIH-0372 was rejected. Apart from them: Every condition read, with the definitions and the amendments in the text; none is impossible or emptied. čl. 35a (4/26) has its own cases beside čl. 35.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ],
+    "related": [
+     "BIH-0372",
+     "BIH-0516"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "O (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Every duty and period read; each can be met.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "S (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Every duty and period read; each can be met.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "P (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "No new one; BIH-0514 is recorded. Every duty and period read; each of the others can be met. The board of five (čl. 35) can be met inside the act on the balanced reading (BIH-0343, rejected); against the framework law it is BIH-4085.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ],
+    "related": [
+     "BIH-0514"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "V (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "No new one; BIH-0515 is recorded. Every duty and period read; each of the others can be met. The periods of the transitional articles are past and not preclusive.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ],
+    "related": [
+     "BIH-0515"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "O, every definition and short name"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "34 of the run's 68 definitions. Its one question, 'obrazovanje odraslih' twice in the act (čl. 2 tač. o, čl. 32): čl. 32 lists what the activity covers and does not define the term again.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "V, every definition and short name"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "24 definitions. Circle student – studij (čl. 2 tač. q, r): each has its own content, harmless. 'evropski prostor visokog obrazovanja' names itself in its description, harmless. 'Student' asks for an accredited institution although a new one is only licensed: read, not recorded (leads file). 'Univerzitet' (tač. t) has the express exception of čl. 16 st. 2.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "P, every definition and short name"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "1 definition, no question raised by the run.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "S, every definition and short name"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "9 definitions, no question raised by the run.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-548"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "O (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Read for cases a provision undertakes to settle and leaves out: none.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "S (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Read likewise; čl. 73 covers every number of failing grades.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "P (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Read likewise: none.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "V (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Read again with 4/26: the gap of čl. 35 st. 2 at exactly half the criteria stays and is recorded; čl. 158 applies the framework law to what the act does not regulate.",
+    "related": [
+     "BIH-0339"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "O (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Transitional and final provisions read with the dates of the amendments: one version; no two regimes for one situation.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "S (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Transitional and final provisions read with the dates of the amendments: 27/26 and 35/26 change single provisions and leave no situation under two regimes.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "P (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Transitional and final provisions read with the dates of the amendments: no situation under two regimes; the consolidation was made by hand from the ten amendments.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "V (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Transitional and final provisions read with the dates of the amendments: čl. 161 was rejected as BIH-0372, the exceptions of 4/26 as BIH-0371; no other situation under two regimes.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "O (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "No quota or composition of more than one rule.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "S čl. 119 st. 2, 3",
+     "S čl. 119a st. 2, 3",
+     "S čl. 125 st. 4–7"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Read by hand, no schedule or model made: the fixed seats of the two commissions add up to five; the school board of five from four groups with 'ravnopravna zastupljenost' and the national structure are open terms, met on the balanced reading taken in MH-489 for the same words (BIH-0351, rejected).",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "P čl. 35 st. 4–7"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "The number of members, the three groups and the national structure of the board: open terms ('ravnopravna zastupljenost', 'odražava'), no schedule or model made. Inside the act rejected as BIH-0343; against the framework law it is the pair BIH-4085 (semantic).",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "V čl. 26 st. 2",
+     "V čl. 49 st. 1, 2",
+     "V čl. 52 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "Read by hand, no schedule or model made: seven to eleven board members with at least a third from the founder, a commission of at least five and at least 15% students in the senate can each be met.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543"
+    ]
+   }
+  ],
+  "amendment_regression": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "V čl. 12, 13, 14, 35, 35a (4/26)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "The five edits give the corpus text back word for word; no reference broken or shifted.",
+    "command": [
+     "python3 scripts/lint/amendment.py brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-509"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "S, every amendment"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "The tool cannot undo the edits: 27/26 čl. 2 renumbered a paragraph of čl. 56. The amended provisions were read in the consolidated text.",
+    "command": [
+     "python3 scripts/lint/amendment.py brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "P, every amendment"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3014-brcko-education.md"
+    ],
+    "note": "The tool cannot undo the edits: some edits do not record the text they replaced. The amended provisions were read in the consolidated text.",
+    "command": [
+     "python3 scripts/lint/amendment.py brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine"
+    ]
+   }
+  ]
+ }
+}

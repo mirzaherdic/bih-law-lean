@@ -476,6 +476,8 @@ class Mh176(unittest.TestCase):
         self.assertEqual(got("ima jednu ili dvije ocjene nedovoljan (1) prevodi se"), [(1, "ge"), (2, "le")])
         self.assertEqual(got("ima tri i više nedovoljnih ocjena i učenik"), [(3, "ge")])
         self.assertEqual(got("ima više od dvije nedovoljne zaključne brojčane ocjene ne ponavlja"), [(2, "gt")])
+        self.assertEqual(got("ima tri ili više zaključnih ocjena nedovoljan (1), upućuje se"), [(3, "ge")])
+        self.assertEqual(got("ima jednu ili dvije zaključne ocjene nedovoljan (1), upućuje se"), [(1, "ge"), (2, "le")])
         self.assertEqual(got("ima tri ocjene odličan"), [])  # not failing grades
         self.assertEqual(run.validate(schedule("zdk-os-53")), [])
         t = copy.deepcopy(schedule("zdk-os-53"))

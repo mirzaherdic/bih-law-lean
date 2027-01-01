@@ -12,16 +12,16 @@ Acts: 1656 (1132 with extracted norms). Techniques: 10. Pairs: 16560.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 24 | 524 | 311 | 303 | 4 | 0 | 2 | 488 | 1162 |
-| finite_case | 17 | 524 | 366 | 218 | 22 | 131 | 338 | 40 | 1125 |
-| threshold_grid | 31 | 524 | 376 | 235 | 53 | 185 | 231 | 21 | 1166 |
-| dead_rule | 22 | 524 | 262 | 273 | 0 | 0 | 10 | 565 | 1081 |
-| impossible_duty | 23 | 524 | 262 | 283 | 0 | 0 | 12 | 552 | 1092 |
-| definition_defect | 20 | 0 | 788 | 92 | 0 | 0 | 114 | 642 | 900 |
-| gap | 23 | 524 | 265 | 375 | 0 | 0 | 17 | 452 | 1187 |
-| temporal_scope | 24 | 524 | 260 | 436 | 3 | 0 | 33 | 376 | 1244 |
-| joint_compliance | 15 | 524 | 372 | 99 | 9 | 46 | 582 | 9 | 1010 |
-| amendment_regression | 4 | 0 | 515 | 3 | 0 | 170 | 922 | 42 | 522 |
+| semantic | 23 | 524 | 309 | 302 | 4 | 0 | 2 | 492 | 1158 |
+| finite_case | 16 | 524 | 366 | 215 | 22 | 131 | 342 | 40 | 1121 |
+| threshold_grid | 30 | 524 | 374 | 234 | 55 | 185 | 233 | 21 | 1162 |
+| dead_rule | 21 | 524 | 262 | 270 | 0 | 0 | 10 | 569 | 1077 |
+| impossible_duty | 22 | 524 | 262 | 280 | 0 | 0 | 12 | 556 | 1088 |
+| definition_defect | 19 | 0 | 788 | 92 | 0 | 0 | 114 | 643 | 899 |
+| gap | 22 | 524 | 265 | 372 | 0 | 0 | 17 | 456 | 1183 |
+| temporal_scope | 23 | 524 | 260 | 433 | 3 | 0 | 33 | 380 | 1240 |
+| joint_compliance | 14 | 524 | 372 | 96 | 9 | 49 | 583 | 9 | 1006 |
+| amendment_regression | 3 | 0 | 515 | 3 | 0 | 170 | 922 | 43 | 521 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
@@ -31,7 +31,7 @@ Acts: 1656 (1132 with extracted norms). Techniques: 10. Pairs: 16560.
 | banking | 0 | 576 | 128 | 110 | 0 | 11 | 76 | 39 | 814 |
 | company | 0 | 0 | 9 | 9 | 1 | 5 | 19 | 47 | 18 |
 | constitutions | 13 | 56 | 116 | 17 | 8 | 40 | 58 | 142 | 202 |
-| education | 10 | 784 | 547 | 181 | 20 | 80 | 291 | 497 | 1522 |
+| education | 0 | 784 | 543 | 161 | 22 | 83 | 298 | 519 | 1488 |
 | elections | 4 | 0 | 48 | 1 | 0 | 1 | 1 | 5 | 53 |
 | health | 17 | 600 | 194 | 137 | 5 | 29 | 152 | 196 | 948 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
@@ -47,7 +47,7 @@ Acts: 1656 (1132 with extracted norms). Techniques: 10. Pairs: 16560.
 
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| brcko | 22 | 88 | 215 | 119 | 6 | 27 | 74 | 179 | 444 |
+| brcko | 12 | 88 | 211 | 99 | 8 | 30 | 81 | 201 | 410 |
 | canton-10 | 7 | 360 | 99 | 49 | 8 | 14 | 103 | 120 | 515 |
 | canton-bosansko-podrinjski | 3 | 16 | 73 | 56 | 8 | 11 | 53 | 80 | 148 |
 | canton-hercegovacko-neretvanski | 9 | 72 | 51 | 36 | 1 | 17 | 57 | 67 | 168 |
@@ -82,14 +82,14 @@ Acts: 1656 (1132 with extracted norms). Techniques: 10. Pairs: 16560.
 | `brcko/zakon-o-mirnom-okupljanju` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `brcko/zakon-o-nasljedjivanju-brcko-distrikta-bosne-i-hercegovine` | limited | partial | pending | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `brcko/zakon-o-obligacionim-odnosima` | partial | unsupported | unsupported | partial | partial | partial | partial | partial | not_applicable | unsupported |
-| `brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | partial | not_applicable |
-| `brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
+| `brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine` | searched | not_applicable | limited | searched | searched | searched | searched | searched | unsupported | unsupported |
 | `brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine` | searched | searched | searched | searched | searched | searched | partial | searched | not_applicable | pending |
 | `brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine` | searched | pending | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `brcko/zakon-o-porezu-na-dobit` | searched | pending | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `brcko/zakon-o-porezu-na-dohodak` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `brcko/zakon-o-postupku-ocjene-uskladjenosti-pravnih-akata-brcko-distrikta-bih` | partial | unsupported | unsupported | searched | searched | partial | partial | partial | not_applicable | not_applicable |
-| `brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | partial | unsupported |
+| `brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | unsupported |
 | `brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine` | searched | not_applicable | unsupported | searched | searched | searched | searched | partial | not_applicable | pending |
 | `brcko/zakon-o-prekrsajima-brcko-distrikta-bih` | searched | searched | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine` | partial | not_applicable | partial | stale | stale | searched | partial | partial | not_applicable | unsupported |
@@ -104,7 +104,7 @@ Acts: 1656 (1132 with extracted norms). Techniques: 10. Pairs: 16560.
 | `brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine` | searched | searched | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine` | partial | searched | unsupported | searched | partial | searched | searched | searched | not_applicable | pending |
-| `brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | stale |
+| `brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine` | searched | not_applicable | limited | searched | searched | searched | searched | searched | unsupported | searched |
 | `brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima` | limited | pending | pending | searched | searched | searched | searched | partial | not_applicable | unsupported |
 | `brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine` | searched | limited | limited | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
@@ -1246,6 +1246,7 @@ Acts: 1656 (1132 with extracted norms). Techniques: 10. Pairs: 16560.
 - `documentation/screening/mh-2878.json (MH-2878)`
 - `documentation/screening/mh-2904.json (MH-2904)`
 - `documentation/screening/mh-2998.json (MH-2998)`
+- `documentation/screening/mh-3014.json (MH-3014)`
 - `documentation/screening/mh-3019.json (MH-3019)`
 - `documentation/screening/mh-3020.json (MH-3020)`
 - `documentation/screening/mh-3021.json (MH-3021)`
@@ -1362,4 +1363,4 @@ Acts: 1656 (1132 with extracted norms). Techniques: 10. Pairs: 16560.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3408.
+Findings named by `searched` entries (new or related): 3442.
