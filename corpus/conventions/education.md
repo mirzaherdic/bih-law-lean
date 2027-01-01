@@ -187,3 +187,11 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
   institution itself where the text commands it: `higher education institution` (`(public)`), `recognition centre (ENIC/NARIC centar; in BiH CIP)`, `institution in a party (ustanova u strani)`, `recognition authority (nadležni organ)`
   for the passive of the 30 days, `student (holder of a secondary education qualification from another party)`, `Joint Commission for … (Zajednička komisija)` with its full name, as there are two. The last condition of
   each norm but the final clauses says since when the agreement binds BiH. Value keys: `members_per_party`, `members_per_party_max`, `validity_days`, `recognition_days`, `waiting_days`, `reports_per_year`.
+
+- State acts on the Agency for preschool, primary and secondary education, on diplomas and on the education of persons granted international protection (MH-3172:
+  88/07; 86/09 with 39/23; 42/17) use `Agency for Pre-primary, Primary and Secondary Education (…, APOSO)` with its organs after a semicolon (`…; Board; Odbor Agencije)`, `…; Board
+  member; član Odbora)`, `…; director; ravnatelj)`), `higher education institution (accredited; …)` where the text says so, `diploma supplement (dodatak diplome)`, `form (Aneks I, …)`,
+  and for 42/17 the asylum law's names with `person granted international protection (…; čl. 5)`, `child granted international protection (…)`, `… or the legal guardian (…)`,
+  `authorities competent under čl. 3 (…)`. The supplement's contents (čl. 10 st. 3) are one norm per section 1. to 8., every field in the action; Aneks I has norms only where it
+  departs from čl. 10; Aneks II has one norm per field, "(Field 4.5) …" at the start of `action`. Value keys: `count_per_constituent_people`, `count_others`,
+  `count_votes_per_constituent_people_min`, `count_deputies`.

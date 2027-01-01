@@ -12,6 +12,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | RS laws and bylaws on quality assurance and the Agency for Higher Education, and on titles (MH-3163 …) | `conventions/education.md` |
 | Treaties on the recognition of qualifications (MH-3169, the Lisbon and the Global Convention) | `conventions/education.md` |
 | Regional agreements on higher education (MH-3170: the Western Balkans agreements of 2022 and 2024; text in scripts/corpus/western_balkans_education_norms.txt) | `conventions/education.md` |
+| State acts on the Agency for preschool, primary and secondary education, on diplomas and on the education of persons granted international protection (MH-3172: 88/07; 86/09 with 39/23; 42/17) | `conventions/education.md` |
 | Cantonal education laws of Srednjobosanski kanton (MH-193 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Cantonal preschool, adult education and recognition laws of Srednjobosanski kanton (MH-767 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | The Srednjobosanski kanton rulebook on assessing teachers (MH-1222: 7/21 with 4/22, 6/23, 2/25; Bosnian, Latin) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |

@@ -95,6 +95,9 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Biometric data of foreigners, passenger data, border video surveillance: norms (MH-2918) | `notes/state--registers-and-travel.md` |
 | Biometric data for identity cards, exchange with the Agency, records of the Court Police (MH-2916) | `notes/state--registers-and-travel.md` |
 | Central database on foreigners: norms (MH-2972) | `notes/state--registers-and-travel.md` |
+| Zakon o Agenciji za predškolsko, osnovno i srednje obrazovanje (MH-3172) | `notes/state--schools-and-diplomas.md` |
+| Uputstvo o formi i sadržaju diplome i dodatka diplome (MH-3172) | `notes/state--schools-and-diplomas.md` |
+| Pravilnik o načinu ostvarivanja prava na obrazovanje osoba kojima je priznata međunarodna zaštita (MH-3172) | `notes/state--schools-and-diplomas.md` |
 | Zakon o sistemu državne pomoći u BiH (MH-2196) | `notes/state--state-aid.md` |
 | State bylaws on state aid (MH-2206) | `notes/state--state-aid.md` |
 | State decision on de minimis aid (MH-2223) | `notes/state--state-aid.md` |
