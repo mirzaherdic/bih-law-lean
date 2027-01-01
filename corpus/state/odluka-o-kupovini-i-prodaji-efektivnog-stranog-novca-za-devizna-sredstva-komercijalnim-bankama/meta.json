@@ -1,0 +1,26 @@
+{
+  "title": "Odluka o kupovini i prodaji efektivnog stranog novca za devizna sredstva komercijalnim bankama",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 64/18, 22/21",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/inDSKsDbA64=",
+    "https://www.sluzbenilist.ba/page/akt/vvJnzikQwDg="
+  ],
+  "fetched_at": "2027-01-01T15:40:29Z",
+  "consolidated": false,
+  "articles": 7,
+  "published": {
+    "issue": "64/18",
+    "date": "2018-09-18",
+    "source": "act list of Službeni glasnik BiH 64/18 on sluzbenilist.ba (gazette_toc.py, MH-3134)"
+  },
+  "notes": [
+    "Decision UV-122-01-1-73/18 of 29. 8. 2018 under čl. 2 st. 4 tač. b, čl. 7 st. 1 tač. b and čl. 70 of the Zakon o Centralnoj banci; in force the eighth day after publication, 26. 9. 2018, and applied from 1. 10. 2018 (čl. 7). Amended by 22/21 (29. 3. 2021; in force 21. 4. 2021, applied from 1. 5. 2021).",
+    "Source: the act pages https://www.sluzbenilist.ba/page/akt/inDSKsDbA64=, https://www.sluzbenilist.ba/page/akt/vvJnzikQwDg=, which say 'Ovaj akt nije unešen na bosanskom jeziku' but carry the Bosnian edition. Every line was looked for in the text layer of the free issue PDF (https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=64&NivoIzdavanja_FK=1&GodinaIzdanja=2018, https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=22&NivoIzdavanja_FK=1&GodinaIzdanja=2021), spaces, hyphens and quotation marks apart: one difference, corrected from the print: 'deviznih sredstava' for 'deviznih sredstva' (čl. 2 st. 1, čl. 5 st. 1; the PDF's text layer has a Cyrillic letter there, which the page lost).",
+    "Not an official consolidated text: the amending acts are applied by amend.py (3 edits in scripts/corpus/amendments/state-odluka-o-kupovini-i-prodaji-efektivnog-stranog-novca-za-devizna-sredstva-komercijalnim-bankama.json); every inserted text was found in the amending act's page.",
+    "MH-118 left this decision out as operational. It is ingested because it sets duties and time limits for banks.",
+    "Čl. 4 st. 6 (22/21) no longer requires the bank to give the reason for an earlier execution.",
+    "Amendment check (2027-01-01, MH-3134): all acts of the Central Bank in the act lists of Službeni glasnik BiH 2001-2026 (gazette_toc.py --gazette bih --match . --body 'CENTRALNA BANKA', 2026 to its 90th issue) show 22/21 as its only amendment; the Bank's public register of regulations (https://www.cbbh.ba/RegistryRegulations?lang=bs) lists the decision with the same gazette numbers. Issues listing no act whose PDF was not conclusive are named in corpus/sources/state--banking.md."
+  ]
+}

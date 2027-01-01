@@ -1,0 +1,28 @@
+{
+  "title": "Odluka o operativnim pravilima za žirokliring sistem",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 37/19, 9/26",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/WAVX2l4FhlE=",
+    "https://www.sluzbenilist.ba/page/akt/vGNeNttPMYw="
+  ],
+  "fetched_at": "2027-01-01T15:40:28Z",
+  "consolidated": false,
+  "articles": 25,
+  "published": {
+    "issue": "37/19",
+    "date": "2019-05-28",
+    "source": "act list of Službeni glasnik BiH 37/19 on sluzbenilist.ba (gazette_toc.py, MH-3134)"
+  },
+  "notes": [
+    "Decision UV-122-01-1-1405-4/19 of 22. 5. 2019 under čl. 2 st. 3 tač. c and čl. 7 st. 1 tač. b of the Zakon o Centralnoj banci; in force the day after publication, 29. 5. 2019, and applied from 1. 6. 2019 (čl. 25). Čl. 24 ends the rules of the same subject 31/16 with 9/17 (not ingested). Amended by 9/26 (20. 12. 2025; in force 14. 2. 2026).",
+    "Source: the act pages https://www.sluzbenilist.ba/page/akt/WAVX2l4FhlE=, https://www.sluzbenilist.ba/page/akt/vGNeNttPMYw=, which say 'Ovaj akt nije unešen na bosanskom jeziku' but carry the Bosnian edition. Every line was looked for in the text layer of the free issue PDF (https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=37&NivoIzdavanja_FK=1&GodinaIzdanja=2019, https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=9&NivoIzdavanja_FK=1&GodinaIzdanja=2026), spaces, hyphens and quotation marks apart: two differences, corrected from the print: 'izmijeniti' for 'izmjeniti' (čl. 7 st. 4) and 'Odgovornost' for 'Ogovornost' (title of čl. 8).",
+    "Not an official consolidated text: the amending acts are applied by amend.py (1 edits in scripts/corpus/amendments/state-odluka-o-operativnim-pravilima-za-zirokliring-sistem.json); every inserted text was found in the amending act's page.",
+    "9/26 čl. 1 adds to čl. 4 'stav (4) koji glasi', but the text it gives is numbered '(5)'. It is kept so: čl. 4 goes from (3) to (5).",
+    "The four forms that are part of the decision (čl. 9 st. 1 tač. e and h, čl. 17 st. 3, čl. 23 st. 2) are images on the act page, transcribed by eye (scripts/corpus/transcribed/state-obrasci-zirokliring-37-19.txt). They carry no number: Obrazac 1 to 4 is our numbering, in their order.",
+    "The Governor's decisions under čl. 4 st. 3 (daily schedule, 10. 6. 2019) and čl. 5 st. 3 (computers, reserve site) are on the Bank's site only (cbbh.ba/Content/Read/1241); operational, not ingested.",
+    "Kept as printed: 'orginalni' (čl. 3 st. 4), 'računim' (čl. 12 st. 2), 'banake' (čl. 20 st. 2); čl. 12 st. 2 lists tač. c) after the dashes of tač. b), as a sentence of its own.",
+    "Amendment check (2027-01-01, MH-3134): all acts of the Central Bank in the act lists of Službeni glasnik BiH 2001-2026 (gazette_toc.py --gazette bih --match . --body 'CENTRALNA BANKA', 2026 to its 90th issue) show 9/26 as its only amendment; the Bank's public register of regulations (https://www.cbbh.ba/RegistryRegulations?lang=bs) lists the decision with the same gazette numbers. Issues listing no act whose PDF was not conclusive are named in corpus/sources/state--banking.md."
+  ]
+}

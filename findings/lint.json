@@ -5825,6 +5825,36 @@
   "found_in": "MH-3104"
  },
  {
+  "id": "LINT-00561",
+  "category": "repeated_word",
+  "act": "state/odluka-o-konacnosti-poravnanja-u-platnim-sistemima",
+  "article": "čl. 2",
+  "quote": "imaju imaju",
+  "target": "'imaju' twice",
+  "word": "imaju",
+  "paragraph": 2,
+  "offset": 44,
+  "evidence": "'imaju imaju' in čl. 2 st. 2, the same word twice in a row. Checked: the pages of Službeni glasnik BiH 39/25 print 'Izrazi koji se koriste u ovoj odluci, a imaju imaju rodno značenje' (text layer of the free PDF of the issue on sluzbenilist.ba, read in MH-3134).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateOdlukaOKonacnostiPoravnanjaUPlatnimSistemima.lint_00561",
+  "found_in": "MH-3134"
+ },
+ {
+  "id": "LINT-00562",
+  "category": "repeated_word",
+  "act": "state/odluka-o-konacnosti-poravnanja-u-platnim-sistemima",
+  "article": "čl. 6",
+  "quote": "rada rada",
+  "target": "'rada' twice",
+  "word": "rada",
+  "paragraph": 2,
+  "offset": 25,
+  "evidence": "'rada rada' in čl. 6 st. 2, the same word twice in a row. Checked: the pages of Službeni glasnik BiH 39/25 print 'u skladu s pravilima rada rada platnog sistema' (text layer of the free PDF of the issue on sluzbenilist.ba, read in MH-3134).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateOdlukaOKonacnostiPoravnanjaUPlatnimSistemima.lint_00562",
+  "found_in": "MH-3134"
+ },
+ {
   "id": "LINT-00564",
   "category": "broken_internal_ref",
   "act": "rs/odluka-o-davanju-saglasnosti-i-odobrenja-drustvu-za-upravljanje-imovinom",

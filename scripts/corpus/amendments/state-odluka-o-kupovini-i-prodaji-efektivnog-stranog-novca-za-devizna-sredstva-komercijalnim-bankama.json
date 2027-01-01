@@ -1,0 +1,5 @@
+[
+  {"op": "insert_paragraph", "by": "22/21 čl. 1", "article": "čl. 2", "after": 3, "text": "(4) Radni dan u smislu ove odluke je dan na koji rade Centralna banka i TARGET sistem. Neradni dan za Centralnu banku su subota, nedjelja, 1. i 2. januar i 1. i 2. maj i drugi dani koje u skladu sa propisima iz opravdanih razloga odredi guverner Centralne banke. Neradni dani za TARGET su definisani propisima Eurosistema."},
+  {"op": "replace_paragraph", "by": "22/21 čl. 2", "article": "čl. 4", "paragraph": 6, "expect": "(6) Banka je dužna", "text": "(6) Centralna banka u zavisnosti od trenutne raspoloživosti deviznih rezervi, planu investiranja i ranije preuzetim obavezama može odobriti zahtjev iz stava (5) ovog člana."},
+  {"op": "replace_article", "by": "22/21 čl. 3", "article": "čl. 6", "expect": "(1) Centralna banka vrši obračun", "paragraphs": ["Centralna banka vrši obračun i naplatu naknade u skladu s propisom o tarifi naknada Centralne banke."]}
+]

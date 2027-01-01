@@ -1,0 +1,25 @@
+{
+  "title": "Odluka o pravilima rada sistema instant plaćanja Centralne banke Bosne i Hercegovine",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 50/26",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/ohz4nh78h77o8FKfOhmrI="
+  ],
+  "fetched_at": "2027-01-01T15:40:26Z",
+  "consolidated": false,
+  "articles": 41,
+  "published": {
+    "issue": "50/26",
+    "date": "2026-07-17",
+    "source": "act list of Službeni glasnik BiH 50/26 on sluzbenilist.ba (gazette_toc.py, MH-3134)"
+  },
+  "notes": [
+    "Decision UV-122-02-1-1024-6/26 of 10. 7. 2026 under čl. 2 st. 3 tač. c and čl. 7 st. 1 tač. b of the Zakon o Centralnoj banci and čl. 7 of the decision on settlement finality 39/25. In force the day after publication, 18. 7. 2026 (čl. 41). Banks with at least a million transactions from 1. 1. to 30. 6. 2026 must take part from 1. 1. 2027 (čl. 7 st. 1).",
+    "Source: the act page https://www.sluzbenilist.ba/page/akt/ohz4nh78h77o8FKfOhmrI=, which says 'Ovaj akt nije unešen na bosanskom jeziku' but carries the Bosnian edition. Every line was looked for in the text layer of the free issue PDF (https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=50&NivoIzdavanja_FK=1&GodinaIzdanja=2026), spaces, hyphens and quotation marks apart: no difference.",
+    "Prilog 1 to 3 are images on the act page, transcribed by eye (scripts/corpus/transcribed/state-pravila-rada-ips-50-26.txt): two forms and the parameters of čl. 9 st. 4. Prilog 2 draws a grid of boxes before each application and right; the rights of the TIPS application stand in one paragraph here.",
+    "Printed so, and not corrected: Prilog 3 gives 5 seconds as 'Maksimalno vrijeme izvršenja za instant plaćanja', čl. 12 'maksimalnom vremenu za okončanje transakcije od 10 sekundi' (the 'hard timeout' of Prilog 3).",
+    "Kept as printed: čl. 25 has no paragraph (2); the title of čl. 4 stands without brackets; 'ovih pravila rada' for this decision; 'IPS CBBiH' (čl. 8 st. 1); 'pozdanost' (čl. 2 st. 2), 'nesuklađenost' (čl. 35). Prilog 1 calls the decision 'Odluka o operativnim pravilima za IPS BiH'.",
+    "Amendment check (2027-01-01, MH-3134): all acts of the Central Bank in the act lists of Službeni glasnik BiH 2001-2026 (gazette_toc.py --gazette bih --match . --body 'CENTRALNA BANKA', 2026 to its 90th issue) show no amendment; the Bank's public register of regulations (https://www.cbbh.ba/RegistryRegulations?lang=bs) lists the decision with the same gazette numbers. Issues listing no act whose PDF was not conclusive are named in corpus/sources/state--banking.md."
+  ]
+}

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3134 · Ingested eight Central Bank decisions: oversight of payment systems, settlement finality, the instant payment system and its rules, gross settlement, giro clearing, and the purchase and sale of KM and foreign cash (184 articles, seven annexes). Two misprints recorded by the linter. Filed: ingest of two decisions found only on the Bank's site (MH-3411), norm extraction (MH-3412), candidate search (MH-3413).
 - 2027-01-01 · MH-3142 · FBiH laws on payment services (139 articles) and on electronic money (76), 59/26, ingested with validity; no amendment or implementing act in the act lists to 101/26; extraction MH-3435 and its candidate search filed
 - 2027-01-01 · MH-3129 · State law on deposit insurance 32/20, the Agency's statute 48/23, its coverage decisions 75/26 (100.000 KM from 1. 11. 2026) and 70/22 (70.000 KM before), and the premium and membership fee for 2027 ingested (80 articles), with the decisions' dates in validity; source record corpus/sources/state--banking.md; extraction and candidate search filed
 - 2027-01-01 · MH-3139 · Twelve bylaws of the FBiH Banking Agency on the restructuring of banks ingested (179 articles with the chapters of the Metodologija; nine decisions of 26/18, 44/19 and 54/20 with 61/21 applied, Metodologija 26/22; 35/25 applied to the reorganisation plans); guidelines 75/22, 49/24, 58/26 recorded only; no lint entry; extraction filed as MH-3432 and MH-3433, candidate search after them

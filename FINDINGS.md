@@ -47588,7 +47588,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **233** · reference to a deleted provision: **52** · repeated word: **75**
+Total: broken reference to another act: **3** · broken internal reference: **233** · reference to a deleted provision: **52** · repeated word: **77**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -48779,6 +48779,13 @@ broken internal reference: 3
 - LINT-00005 (probable, broken internal reference) čl. 7.2a: “članu 1.8, stav (6) ovog zakona” → čl. 1.8 st. 6. state/izborni-zakon-bosne-i-hercegovine čl. 1.8 has 5 paragraph(s) (numbered 1 to 5). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine.lint_00005`
 - LINT-00013 (probable, broken internal reference) čl. 3.8: “stava (2) tačke d) i e) ovog člana” → čl. 3.8 st. 2 tač. d. state/izborni-zakon-bosne-i-hercegovine čl. 3.8 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point d. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine.lint_00013`
 - LINT-00014 (probable, broken internal reference) čl. 3.8: “stava (2) tačke d) i e) ovog člana” → čl. 3.8 st. 2 tač. e. state/izborni-zakon-bosne-i-hercegovine čl. 3.8 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point e. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine.lint_00014`
+
+### corpus/state/odluka-o-konacnosti-poravnanja-u-platnim-sistemima
+
+repeated word: 2
+
+- LINT-00561 (certain, repeated word) čl. 2: “imaju imaju”. 'imaju imaju' in čl. 2 st. 2, the same word twice in a row. Checked: the pages of Službeni glasnik BiH 39/25 print 'Izrazi koji se koriste u ovoj odluci, a imaju imaju rodno značenje' (text layer of the free PDF of the issue on sluzbenilist.ba, read in MH-3134). Lean: `BihLaw.Lint.Generated.StateOdlukaOKonacnostiPoravnanjaUPlatnimSistemima.lint_00561`
+- LINT-00562 (certain, repeated word) čl. 6: “rada rada”. 'rada rada' in čl. 6 st. 2, the same word twice in a row. Checked: the pages of Službeni glasnik BiH 39/25 print 'u skladu s pravilima rada rada platnog sistema' (text layer of the free PDF of the issue on sluzbenilist.ba, read in MH-3134). Lean: `BihLaw.Lint.Generated.StateOdlukaOKonacnostiPoravnanjaUPlatnimSistemima.lint_00562`
 
 ### corpus/state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-prekovremeni-rad-rad-u-neradne-dane-nocni-rad-i-rad-u-dane-drzavnih-praznika-u-institucijama-bosne-i-hercegovine
 

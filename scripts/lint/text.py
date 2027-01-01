@@ -59,6 +59,12 @@ ROMAN = re.compile(r"[IVXLCDM\uA7FE]+")   # U+A7FE "ꟾ": the mark a level table
 BREAKS = set(" \n,.;:()!?\"„“”-–")
 # repetitions read on the gazette page itself (act, article, quote) -> where
 GAZETTE_CHECKED = {
+    ("state/odluka-o-konacnosti-poravnanja-u-platnim-sistemima", "čl. 2", "imaju imaju"):
+        "the pages of Službeni glasnik BiH 39/25 print 'Izrazi koji se koriste u ovoj odluci, a imaju imaju rodno značenje' (text layer of the "
+        "free PDF of the issue on sluzbenilist.ba, read in MH-3134)",
+    ("state/odluka-o-konacnosti-poravnanja-u-platnim-sistemima", "čl. 6", "rada rada"):
+        "the pages of Službeni glasnik BiH 39/25 print 'u skladu s pravilima rada rada platnog sistema' (text layer of the free PDF of the "
+        "issue on sluzbenilist.ba, read in MH-3134)",
     ("state/pravilnik-o-pravilima-vodjenja-koristenja-i-pristupa-podacima-o-putnicima-te-"
      "mehanizmima-zastite-i-tehnicke-obrade-podataka-koji-se-obradjuju-i-rokovima-cuvanja-podataka", "čl. 6", "i i"):
         "the pages of Službeni glasnik BiH 6/26 print 'Vrsta (tip i i troslovna oznaka zemlje' in the Bosnian, the Croatian and the Serbian text "
@@ -148,6 +154,10 @@ TWO_WORDS = {
 # Dates after a strong deadline word that end a period the provision counts, read in their sentence (act, article, the
 # quote): not a deadline to act, left out of expired_at_publication (MH-393).
 PERIOD_ENDS = {
+    ("state/odluka-o-pravilima-rada-sistema-instant-placanja-centralne-banke-bosne-i-hercegovine", "čl. 7", "zaključno sa 30.6.2026"):
+        "'Svaka banka koja u periodu od 1.1.2026. godine zaključno sa 30.6.2026. godine, izvrši minimalno jedan milion transakcija …, obavezna "
+        "je da bude učesnik IPS BiH od 1.1.2027. godine': the last day of the period in which transactions are counted, not a deadline; "
+        "MH-3134",
     ("rs/zakon-o-penzijskom-i-invalidskom-osiguranju", "čl. 37", "najdalje do 19. juna 1996"):
         "'Poseban staž … računa se zaključno sa danom demobilizacije, odnosno sa danom oslobađanja iz zarobljeništva ili "
         "završetka liječenja i medicinske rehabilitacije, a najdalje do 19. juna 1996. godine': the last day of war service "

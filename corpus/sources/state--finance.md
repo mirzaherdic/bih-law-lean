@@ -1,6 +1,7 @@
 # Sources: Bosnia and Herzegovina (state): taxes, banking, companies, procurement and concessions
 
-Part of `corpus/sources/state.md`, which names the other parts; moved here word for word.
+Part of `corpus/sources/state.md`, which names the other parts; moved here word for word. The Central Bank decisions 64/18, 22/21,
+which MH-118 below left out, were ingested by MH-3134: `corpus/sources/state--banking.md`.
 
 ## Tax laws (MH-73)
 

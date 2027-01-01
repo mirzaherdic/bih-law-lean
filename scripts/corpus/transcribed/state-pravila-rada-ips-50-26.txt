@@ -1,0 +1,49 @@
+=== Prilog 1 | IZJAVA O PRIHVATANJU PRAVILA RADA IPS BIH
+CENTRALNA BANKA BOSNE I HERCEGOVINE
+PODACI O UČESNIKU
+Naziv učesnika (iz sudskog registra) | ___
+SWIFT BIC za IPS | ___
+Adresa | ___
+Poštanski broj | ___
+Mjesto | ___
+Telefon | ___
+Izjavljujem da u cijelosti prihvatam operativna pravila za IPS BiH propisana Odlukom o operativnim pravilima za IPS BiH ("Službeni glasnik BiH”, broj: ___)
+Mjesto i datum ___
+Pečat i potpis ovlaštene osobe ___
+M.P.
+Napomena: popunjenu izjavu poslati poštom na adresu Maršala Tita 25, 71000 Sarajevo.
+=== Prilog 2 | ZAHTJEV ZA AKTIVACIJU/DEAKTIVACIJU OVLAŠTENE OSOBE UČESNIKA IPS BIH
+CENTRALNA BANKA BOSNE I HERCEGOVINE
+PODACI O UČESNIKU
+Naziv učesnika (iz sudskog registra) | ___
+SWIFT BIC za IPS | ___
+Adresa | ___
+Poštanski broj | ___
+Mjesto | ___
+Telefon | ___
+PODACI O OVLAŠTENOJ OSOBI ZA RAD U IPS-u
+Ime i prezime | ___
+E-mail adresa učesnika | ___
+Kontakt-telefon | ___
+Označiti znakom „X“
+Aktivacija (nova ovlaštena osoba ili izmijenjena ovlaštenja postojeće ovlaštene osobe) | Deaktivacija ovlaštene osobe (svih ovlaštenja)
+Aplikacija RDM | Aplikacija RDM
+Aplikacija TIPS | Aplikacija TIPS
+Aktivacija, Aplikacija TIPS: Instruct Liquidity Transfer; Query All; Modifying CMB Blocking Status; Adjust CMB Limit; Display Broadcast; New Broadcast
+Deaktivacija ovlaštene osobe od datuma: ___ godine
+E-mail adresa na koju želite da se dostavi informacija o deaktivaciji ovlaštene osobe: ___@___
+Mjesto i datum ___
+Pečat i potpis ___
+M.P.
+Napomena: popunjen zahtjev poslati poštom na adresu Maršala Tita 25, 71000 Sarajevo.
+=== Prilog 3 | Parametri IPS BiH
+• SCT INST: vremenska oznaka (Timeout): 7 sekundi
+• HARD TIMEOUT: 10 sekundi
+• Odgoda (Offset) na strani nalogodavca: 1 sekunda
+• Odgoda (Offset) na strani korisnika: 0 sekundi
+• Vremensko ograničenje (Timeout) za IPT1: 6 sekundi (Vremensko ograničenje za SCTInst vremensku oznaku minus odgoda (Offset) na strani nalogodavca)
+• Vremensko ograničenje (Timeout) za IPT2: 7 sekundi: (Vremensko ograničenje za SCTInst vremensku oznaku plus odgoda (Offset) na strani korisnika)
+• Maksimalno vrijeme izvršenja za instant plaćanja: 5 sekundi
+• Odgoda (Offset) istrage za poruke o plaćanju: 2 sekunde
+• Vremensko ograničenje istrage: 9 sekundi (vremensko ograničenje za SCTInst vremensku oznaku plus odgoda (Offset) istrage)
+• Odgoda (Offset) istrage za poruke koje se ne odnose na plaćanje: petnaest (15) radnih dana

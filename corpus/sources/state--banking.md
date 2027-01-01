@@ -1,6 +1,7 @@
-# Sources: Bosnia and Herzegovina (state): deposit insurance
+# Sources: Bosnia and Herzegovina (state): deposit insurance, decisions of the Central Bank
 
-Part of `corpus/sources/state.md`, which names the other parts.
+Part of `corpus/sources/state.md`, which names the other parts. The Central Bank law and the AML laws and bylaws are in
+`corpus/sources/state--finance.md` (MH-117, MH-118, MH-319).
 
 ## Deposit insurance (MH-3129)
 
@@ -30,3 +31,43 @@ Built by `scripts/corpus/state_deposit_insurance.py`. Read on 2027-01-01. All te
 **Amendments.** Act lists 2002 to 2026 no. 90 (`gazette_toc.py --gazette bih --match DEPOZIT`; the same with `--match . --body 'OSIGURANJ. DEPOZIT'`): none of 32/20 or 48/23. Issues since 32/20 that list no act and whose PDF was not conclusive: 2020: 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
 
 **For the search.** The statute ends 'Statut … br. 20/02, 79/09 i 75/13' (čl. 26), but the first statute is in 22/03; 20/02 is the issue of the earlier law.
+
+## Payment systems, settlement finality, instant payments, KM and foreign cash (MH-3134)
+
+Recipe: `scripts/corpus/state_payment_systems.py` (`--offline` re-splits `raw/`); amendments in `scripts/corpus/amendments/state-<slug>.json`,
+annexes that are images in `scripts/corpus/transcribed/`. Read on 2027-01-01. The act pages of Službeni glasnik BiH are free; each says 'Ovaj
+akt nije unešen na bosanskom jeziku' and carries the Bosnian edition. Every line, the amending acts' too, was looked for in the free issue
+PDF; the corrections are in the `meta.json` notes.
+
+| Legal order | Act | Gazette | Source (sluzbenilist.ba) | Status |
+|---|---|---|---|---|
+| state | Odluka o nadgledanju funkcionisanja platnih sistema | 76/22 | `/page/akt/K3gztz5k76kjn45hq9gdohz4nh78h77MeI=` | **Ingested** (22 articles) |
+| state | Odluka o konačnosti poravnanja u platnim sistemima | 39/25 | `/page/akt/v7AaVl3DXzQ=` | **Ingested** (50 articles) |
+| state | Odluka o uspostavljanju Instant platnog sistema Bosne i Hercegovine | 50/26 | `/page/akt/XkQRzvPgztz5k76kjn45hvpw=` | **Ingested** (5 articles) |
+| state | Odluka o pravilima rada sistema instant plaćanja Centralne banke Bosne i Hercegovine | 50/26 | `/page/akt/ohz4nh78h77o8FKfOhmrI=` | **Ingested** (41 articles) |
+| state | Odluka o utvrđivanju operativnih pravila za bruto poravnanje u realnom vremenu | 31/16, 37/19, 9/26 | `/page/akt/LAOaz1RVm94=`, `/page/akt/pTx47mAnngg=`, `/page/akt/2fbtqINF1Yw=` | **Ingested** (27 articles; amendments applied) |
+| state | Odluka o operativnim pravilima za žirokliring sistem | 37/19, 9/26 | `/page/akt/WAVX2l4FhlE=`, `/page/akt/vGNeNttPMYw=` | **Ingested** (25 articles; amendments applied) |
+| state | Odluka o kupovini i prodaji efektivnog stranog novca za devizna sredstva komercijalnim bankama | 64/18, 22/21 | `/page/akt/inDSKsDbA64=`, `/page/akt/vvJnzikQwDg=` | **Ingested** (7 articles; amendments applied) |
+| state | Odluka o kupovini i prodaji konvertibilnih maraka komercijalnim bankama | 64/18, 22/21 | `/page/akt/y9Wp1KWfEys=`, `/page/akt/Jb0ohz4nh78h7751Ta1rk=` | **Ingested** (7 articles; amendments applied) |
+
+- **All bind banks.** The issue allowed the gross settlement, KM and cash decisions to be left out as operational. They were ingested: each sets
+  duties, time limits or consequences for banks.
+- **Repealed, not ingested.** Odluka o utvrđivanju operativnih pravila za žirokliring sistem 31/16 (`/page/akt/t1yft9PEqc0=`) with 9/17
+  (`/page/akt/HR7e7VGvzyk=`), by 37/19 čl. 24. Free: ingest them when a finding needs their period.
+- **On the Bank's site only, not ingested yet.** Odluka o metodologiji nadgledanja platnih sistema (12 articles, Prilog 1 and 2) and Odluka o
+  dostavljanju podataka o funkcionisanju platnog sistema (14. 8. 2024, UV-122-02-1-1505-4/24, 9 articles), both under 76/22. Listed at
+  `https://www.cbbh.ba/Content/Read/1240?lang=bs`; DOCX at `/content/DownloadAttachment/?id=<guid>&langTag=bs` with
+  `9810b1e2-e83a-4b42-b315-1a326e95bbf8` and `4433de72-1f00-4da4-98a5-78f12056a23b`. The act lists of Službeni glasnik BiH do not have them.
+  Their list labels are Word numbering, not text. Left to MH-3411.
+- **Operational, not ingested.** The Governor's decision on the daily schedule of žirokliring (10. 6. 2019, 122-17-2-1537-2/19) and the minimum
+  configurations (`/Content/Read/1241`); clearing of international payments 42/07; the instruction on reserve accounts 61/23, 50/26; the
+  tariff decisions; the single register of accounts 26/23, 40/24; handling of cash 17/17, 25/26; the reserve requirement (14/26 and earlier).
+- **SWIFT MX messages.** The Bank's notice to all banks (`id=2c887427-0e51-4f92-a0f5-9d1685bd2b02`, a scan with a text layer) sets the change of
+  čl. 12 st. 3 and 4 of the gross settlement rules at 2. 11. 2026.
+- **Amendments.** `gazette_toc.py --gazette bih --match . --body 'CENTRALNA BANKA'`, 2001–2026 (2026 to its 90th issue), shows none but those
+  applied. The Bank's register (`https://www.cbbh.ba/RegistryRegulations?lang=bs`) lists the eight acts with the same gazette numbers.
+  Issues that list no act and whose PDF was not conclusive: 2007: 17, 25; 2013: 16; 2014: 91; 2015: 15, 47, 49, 64, 66; 2016: 27, 50, 73; 2017:
+  31, 61, 63, 65; 2018: 73; 2019: 18, 31, 47, 49, 51, 57, 58, 67, 71; 2020: 3, 5, 9, 11, 19, 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32,
+  34, 36, 48, 52, 58, 61, 63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
+
+Norm extraction: MH-3412. Candidate search: MH-3413.

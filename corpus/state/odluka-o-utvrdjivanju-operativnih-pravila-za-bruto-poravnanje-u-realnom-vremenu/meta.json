@@ -1,0 +1,29 @@
+{
+  "title": "Odluka o utvrđivanju operativnih pravila za bruto poravnanje u realnom vremenu",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 31/16, 37/19, 9/26",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/LAOaz1RVm94=",
+    "https://www.sluzbenilist.ba/page/akt/pTx47mAnngg=",
+    "https://www.sluzbenilist.ba/page/akt/2fbtqINF1Yw="
+  ],
+  "fetched_at": "2027-01-01T15:40:27Z",
+  "consolidated": false,
+  "articles": 27,
+  "published": {
+    "issue": "31/16",
+    "date": "2016-04-29",
+    "source": "act list of Službeni glasnik BiH 31/16 on sluzbenilist.ba (gazette_toc.py, MH-3134)"
+  },
+  "notes": [
+    "Decision UV-122-01-1-22/16 of 31. 3. 2016 under čl. 2 st. 3 tač. c and čl. 7 st. 1 tač. b of the Zakon o Centralnoj banci; in force 15 days after publication, 14. 5. 2016 (čl. 24). Amended by 37/19 (22. 5. 2019; in force 29. 5. 2019, applied from 1. 6. 2019) and 9/26 (20. 12. 2025; in force the eighth day after publication, 14. 2. 2026).",
+    "Source: the act pages https://www.sluzbenilist.ba/page/akt/LAOaz1RVm94=, https://www.sluzbenilist.ba/page/akt/pTx47mAnngg=, https://www.sluzbenilist.ba/page/akt/2fbtqINF1Yw=, which say 'Ovaj akt nije unešen na bosanskom jeziku' but carry the Bosnian edition. Every line was looked for in the text layer of the free issue PDF (https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=31&NivoIzdavanja_FK=1&GodinaIzdanja=2016, https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=37&NivoIzdavanja_FK=1&GodinaIzdanja=2019, https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=9&NivoIzdavanja_FK=1&GodinaIzdanja=2026), spaces, hyphens and quotation marks apart: one difference, corrected from the print: 'obezbijedi' for 'obezbjedi' (čl. 6a tač. a).",
+    "Not an official consolidated text: the amending acts are applied by amend.py (11 edits in scripts/corpus/amendments/state-odluka-o-utvrdjivanju-operativnih-pravila-za-bruto-poravnanje-u-realnom-vremenu.json); every inserted text was found in the amending act's page.",
+    "37/19 čl. 2 deletes čl. 3 st. (3) without renumbering: the article goes from (2) to (4).",
+    "Čl. 12 st. 3 and 4 (9/26) leave the change to SWIFT MX messages to the Governor. The Bank's notice to all banks (cbbh.ba/content/DownloadAttachment/?id=2c887427-0e51-4f92-a0f5-9d1685bd2b02, read from its scanned text layer) sets it at 2. 11. 2026, so st. 3 (MT messages) has applied only until then.",
+    "Čl. 18 st. 5 no longer gives the participant 15 minutes to find the money: 37/19 čl. 5 has the Bank move it from the reserve account.",
+    "Kept as printed: 'BPVR-a' (čl. 6 st. 3), 'prenos sredstva' (čl. 18 st. 5), 'otvora račun' (čl. 6b st. 2); the last sentence of čl. 18 has no number and is kept in st. 7; čl. 9 ends without a full stop.",
+    "Amendment check (2027-01-01, MH-3134): all acts of the Central Bank in the act lists of Službeni glasnik BiH 2001-2026 (gazette_toc.py --gazette bih --match . --body 'CENTRALNA BANKA', 2026 to its 90th issue) show 37/19 and 9/26 as its only amendments; the Bank's public register of regulations (https://www.cbbh.ba/RegistryRegulations?lang=bs) lists the decision with the same gazette numbers. Issues listing no act whose PDF was not conclusive are named in corpus/sources/state--banking.md."
+  ]
+}
