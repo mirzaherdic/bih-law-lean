@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3184 · 386 norms of the Bosansko-podrinjski kanton pedagogical standards for preschool education (9/10, 12/14, 4/18, 1/22) extracted, coverage complete; candidate search MH-3494 filed
 - 2027-01-01 · MH-3176 · Ingested four Kanton Sarajevo rulebooks on higher education (student records 46/23, public documents 46/23 with 3/24, register of student organisations 47/14, co-financing procedure of 2026, not in the gazette); the recognition (51/17) and information system (23/19) rulebooks are repealed by 36/22 čl. 179 and left out; extraction filed as MH-3482
 - 2027-01-01 · MH-3161 · Ingested 14 decisions of the RS Banking Agency: three on exchange offices and eleven on electronic money companies (150 articles; amendments 96/25, 70/26 and 92/26 applied; nine texts are scans transcribed by eye; not compared with the gazette); microcredit, leasing and savings organisations go to MH-3488 and MH-3489, norms to MH-3486, search to MH-3487 (corpus/sources/rs--electronic-money-and-exchange-offices.md)
 - 2027-01-01 · MH-3173 · Extract norms: state minimum standards in higher education (100/11, 26/19, 36/26; 135 norms, annex included) and three acts on experts for accreditation (22/23; 42, 78, 37); every paragraph and item read; search filed

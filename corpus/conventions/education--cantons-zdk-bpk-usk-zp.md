@@ -209,6 +209,12 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   8. 5. 2014), 12/19 (25. 9. 2019) or 7/26 (12. 6. 2026). Value keys besides the MH-744 ones: `hours_full_day`, `hours_half_day`,
   `hours_short_stay_min` / `_max`, `groups_min`, `age_years_min_primary_completed`, `age_years_below`, `count_from_parents`,
   `count_from_employees`. Leads: `documentation/leads/mh-759-bpk-preschool-adult.md`.
+- Pedagogical standards for preschool education of Bosansko-podrinjski kanton (MH-3184: 9/10 with 12/14, 4/18, 1/22; text in `scripts/corpus/bpk_preschool_standards_norms.txt`) follow the USK standards (MH-435) and the canton's preschool law
+  (MH-759). Parts are cited `čl. V st. 4`, a finding names the part's title. In čl. V and VIII the headings or items are numbered too, and `st. N` is then the printed number: a paragraph that number hides stands on the article (`#cl-V.3`) with the
+  condition 'paragraph 5 of the part by position …', its coverage key `čl. V ¶5`. A list of equipment is one `definition` per printed paragraph, every item in the action, with a `covered` record; the centres' lists (čl. XIX to XXVI) carry the
+  condition that they are only a framework (čl. XVIII st. 5), and the table of common means (čl. XVIII st. 8) is one obligation per row (`count`, `per`: `group` / `kindergarten`). The quality criteria (čl. XXVIII to XXXI) are one `definition` per
+  numbered criterion, with the condition that they serve self-assessment. Further addressees: `preschool institution (coordinator; koordinator)`, `(secretary; tajnik)`, `professional associate (defectologist/rehabilitator; …)`, `educators' team
+  of the group`, and a programme by its name. Keys: `count_special_needs` (`_min`, `_max`, without the child itself, `_added`), `medical_worker_count`, `educator_count`, `hours_per_week_direct`, `hours_total_min_upper`, `humidity_percent_min` / `_max`.
 - Pedagogical standards for primary education of Bosansko-podrinjski kanton Goražde (MH-3182: 10/23 with 7/24 to 10/26; text in
   `scripts/corpus/bpk_primary_standards_norms.txt`) use the MH-184 bodies and the MH-435 rules for tables: one norm per row of a class-size, teaching-norm
   or preparation table, one norm on the paragraph for a table of weekly hours (every task with its hours in `action`, the total and the larger items in

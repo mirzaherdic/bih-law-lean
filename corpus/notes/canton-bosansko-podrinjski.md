@@ -304,6 +304,30 @@ Acts: `canton-bosansko-podrinjski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zr
 - **Leads, not findings** (search: MH-3288)**.** Čl. 103 st. (1) and (3) let the parent file until 30 April, st. (5) ends the right by 31 March; čl. 105 st. (3) was upheld in U-9/24 (4/25): a candidate about its 60 days
   starts from that judgment; veterans čl. 78 st. (2) finishes pending procedures under the old law, social protection čl. 133 st. (2) under the new one.
 
+## Pedagogical standards for preschool education (MH-3184)
+
+Act: `canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje` (STD); the preschool law 15/09, 7/14 is ZPO. The numerals of the parts are the corpus's; a finding names the part's title.
+
+- **Dates**: the three amending acts entered into force on adoption, the dates printed at their signatures: 12/14 on 28. 8. 2014, 4/18 on 20. 3. 2018, 1/22 on 31. 12. 2021 (each published later). Where 12/14 only changed a word ('odgajatelj',
+  'medicinski radnik'), the norm says 'as amended by'.
+- **Coverage**: 31 parts, 386 norms, no unit unread; 30 paragraphs are headings or introductory explanation (`no_norm`). The closing part 'Završne odredbe' has no norm (not a numbered entry): in force on adoption, it ended the standards 12/01. Next: candidate search MH-3494.
+
+Leads noticed while reading, none searched or decided:
+
+- Direct work of the educator: 27,5 hours (čl. XII st. 5) against 30 of the 40-hour week (čl. XIII st. 1).
+- Medical worker: secondary education suffices in STD čl. XII st. 29, ZPO čl. 47 st. 3 (as 7/14 replaced it) asks for the VI degree or the first cycle.
+- Duration: STD čl. VII st. 4 full day up to 11 hours, half day 3 to 5, short programme up to 3; ZPO čl. 28 st. 2 ten and a half, five, and three to five hours. STD čl. XII st. 9 and XIV st. 5 and 7 count with a 10-hour programme, and the table of meals
+  ends at 10 hours.
+- Group before school: at most 25 children (čl. V st. 23), while the preparatory groups '(Obavezni program)' have 20 to 30 (čl. X st. 2, 12/14), and čl. X st. 3 allows 20% more with the Ministry's consent.
+- Defectologist: one per 30 groups (čl. XII st. 11, 4/18), while the list left below st. 32 gives one for up to 14, two for up to 28 and three for up to 42 groups. Social worker: one per 30 groups (st. 11), 'ima socijalnog radnika' without a number (st. 21).
+- Staff per group (čl. XI): children of 2 to 3 years fall in two rows with different staff (1 to 3 and 2 to 3 years); čl. XI has no row for a programme of other than 20 or 25 hours a week.
+- More educators than the standard: the founder's consent (čl. XII st. 9, 10), more children than the standard: the Ministry's (čl. X st. 3).
+- Cooks (čl. XII st. 42): at 75 children both rows apply; none is given below 25 or above 150 children.
+- Programme of extended stay (čl. V st. 33): adopted by the institution with the opinions of the founder and the Pedagogical Institute; it is not among the programmes of čl. V ¶1 or ZPO čl. 33.
+- Compulsory programme: STD čl. V st. 20 is for children not covered by another form; ZPO čl. 39 st. 1 makes it compulsory for all children in the year before school. 'Najmanje 150-170 sati' is a minimum given as a range, as in ZPO čl. 16 st. 3.
+- Assistants: VII degree or the first cycle (čl. XII st. 25, 1/22), while ZPO čl. 48 lets persons with secondary education take part as assistants.
+- Programme for children of 3 to 6 years (čl. V st. 4 b)) and ZPO čl. 28 st. 1 (kindergarten 3 to 5, preparation 5 to 6).
+
 ## Pedagogical standards for primary education (MH-3182)
 
 Act: `canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-osnovni-odgoj-i-obrazovanje`
