@@ -646,6 +646,19 @@ class UnanchoredTest(unittest.TestCase):
             hits, linter = lint({"čl. 1": [text.format(issue)]}, [law], title="Zakon o krvi")
             self.assertEqual((len(hits), linter.stats["unresolved: title followed by the gazette of another act"]), (found, 1 - found))
 
+    def test_title_of_an_act_later_than_an_ended_one(self):
+        # FBiH measures on interest rates 79/22 … 98/25 čl. 3 st. 2 (MH-3131): the credit risk decision of 2019, not that of 2025
+        import run
+        target = fake_act({"čl. 19": ["a"]}, title="Odluka o upravljanju kreditnim rizikom")
+        target.rel, target.meta["published"] = "fbih/z", {"date": "2025-12-31"}
+        ended = {"date": "2026-07-01"}
+        for ends, last, skipped in ((ended, "2025-12-24", True), ({"unrepealed": "x"}, "2025-12-24", False),
+                                    (ended, "2026-01-02", False)):
+            act = fake_act({"čl. 3": ["u skladu sa članom 19. stav (4) Odluke o upravljanju kreditnim rizikom."]})
+            act.meta.update(published={"date": "2022-10-05"},
+                            validity={"ends": ends, "provisions": [{"published": {"date": last}}]})
+            self.assertEqual(run.outlived(act, target), skipped)
+
     def test_bare_ustava_in_a_constitution(self):
         arts = {"čl. 85": ["(1) a", "Odredbe čl. 85. do 89. Ustava o predsjedniku odnose se i na potpredsjednika."],
                 "čl. 86": ["a"], "čl. 87": ["a"], "čl. 88": ["a"]}

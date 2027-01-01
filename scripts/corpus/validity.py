@@ -85,6 +85,14 @@ REQUIRED = [
     "fbih/odluka-o-nacinu-utvrdjivanja-sistemski-znacajne-banke-i-zastitnog-sloja-kapitala-za-sistemski-z"
     "nacajnu-banku",
     "fbih/odluka-o-zahtjevima-za-konsolidovanu-bankarsku-grupu",
+    # MH-3131
+    "fbih/odluka-o-planovima-oporavka-banke-i-bankarske-grupe",
+    "fbih/odluka-o-eksternoj-reviziji-i-sadrzaju-revizije-u-banci",
+    "fbih/odluka-o-objavljivanju-podataka-i-informacija-banke",
+    "fbih/odluka-o-upravljanju-eksternalizacijom-u-banci",
+    "fbih/odluka-o-upravljanju-informaciono-komunikacionim-sistemom-i-ikt-rizikom-u-banci",
+    "fbih/odluka-o-privremenim-mjerama-za-ogranicavanje-izlozenosti-banke",
+    "fbih/odluka-o-privremenim-mjerama-za-ublazavanje-rizika-rasta-kamatnih-stopa",
     "rs/odluka-o-izracunavanju-kapitala-banaka",
     "rs/odluka-o-nacinu-provodjenja-nadzora-banaka-i-preduzimanju-mjera-nadzora",
     "rs/odluka-o-poslovanju-banaka-sa-licima-u-posebnom-odnosu-sa-bankom",

@@ -5927,6 +5927,21 @@
   "found_in": "MH-3128"
  },
  {
+  "id": "LINT-00568",
+  "category": "repeated_word",
+  "act": "fbih/odluka-o-planovima-oporavka-banke-i-bankarske-grupe",
+  "article": "čl. 1",
+  "quote": "o o",
+  "target": "'o' twice",
+  "word": "o",
+  "paragraph": 3,
+  "offset": 253,
+  "evidence": "'o o' in čl. 1 st. 3, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihOdlukaOPlanovimaOporavkaBankeIBankarskeGrupe.lint_00568",
+  "found_in": "MH-3131"
+ },
+ {
   "id": "LINT-00573",
   "category": "broken_internal_ref",
   "act": "rs/pravilnik-o-procjeni-rizika-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti-notarska-komora",

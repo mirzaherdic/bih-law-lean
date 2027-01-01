@@ -97,6 +97,9 @@ class Operations(unittest.TestCase):
         self.assertEqual(a[3]["section"], "5a. Novi odjeljak")
         self.assertEqual(list(a[3]), ["article", "part", "section", "heading", "paragraphs"])
         self.assertEqual(log[0], "50/10 čl. 6: insert_article čl. 1a")
+        annex, _ = run([{"op": "insert_article", "by": "26/22 čl. 7", "after": "čl. 1",
+                         "article": {"article": "Prilog 1", "part": "", "paragraphs": ["x"]}}])
+        self.assertNotIn("part", next(x for x in annex if x["article"] == "Prilog 1"))   # MH-3131
         new, _ = run([{"op": "insert_article", "by": "15/21 čl. 1", "after": "čl. 1",
                        "article": {"article": "čl. 1a", "part": "NOVA GLAVA", "paragraphs": ["Novi član."]}}])
         self.assertEqual([x["part"] for x in new][:2], ["PRVI DEO", "NOVA GLAVA"])

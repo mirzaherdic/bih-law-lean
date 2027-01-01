@@ -333,6 +333,17 @@ def other_gazette(target: "Act", after: str) -> bool:
     return bool(cited and own) and not {(int(n), y) for n, y in cited} & {(int(n), y) for n, y in own}
 
 
+def outlived(act: "Act", target: "Act") -> bool:
+    """An act that no longer applies (`validity.ends` has a day) cites a title whose text in corpus/ was published after the
+    last words of the act: it cited the earlier act of that title, whose numbering the later one does not keep (FBiH measures
+    on interest rates 79/22 … 98/25, ended 30. 6. 2026, and the credit risk decision 100/25; MH-3131). An act that still
+    applies is not excused: its reference now reaches the later text."""
+    validity = act.meta.get("validity") or {}
+    written = [r["published"].get("date") for r in [act.meta, *validity.get("provisions", [])] if r.get("published")]
+    later = (target.meta.get("published") or {}).get("date")
+    return bool((validity.get("ends") or {}).get("date") and later and written and all(written)) and max(written) < later
+
+
 def draft_ref(act: "Act", citing: str, quote: str) -> bool:
     """Whether the citation is one that meta.json 'draft_refs' records for this article: words of a bill, used where the
     gazette page was not read, that cite an article the act as published does not have (MH-867)."""
@@ -635,6 +646,8 @@ class Linter:
             elif ext:
                 if other_gazette(ext[0], lat[ext[1]:]):
                     return self.skip(act, citing, para, ch, "title followed by the gazette of another act")
+                if outlived(act, ext[0]):
+                    return self.skip(act, citing, para, ch, "act no longer applied, title of a later act")
                 target_act, quote_end = ext
                 category = "broken_external_ref"
                 self.stats["external"] += 1

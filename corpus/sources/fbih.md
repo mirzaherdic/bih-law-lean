@@ -3,6 +3,7 @@
 Records of the sources of particular acts of the Federation of BiH (`fbih`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts, moved unchanged from `corpus/SOURCES.md` by MH-642. A section that covered several legal orders is split by legal order under the same heading, with its table header repeated; its blocks that concern several legal orders (a sweep's lead paragraph) are in `corpus/sources/several.md`. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it. Words such as 'above', 'below', 'next section' or 'the RS table' refer to the order of the old single file: look the section up in that index.
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`corpus/sources/fbih--banking.md`, also: the Banking Agency's decisions on recovery plans, audit, disclosure, outsourcing, ICT and temporary limits (MH-3131).
 `corpus/sources/fbih--finance.md`: taxes, contributions, revenue, budget, debt.
 `corpus/sources/fbih--health-and-pensions.md`: health insurance, health institutions and workers, pharmacies, pensions.
 `corpus/sources/fbih--labour-and-civil-service.md`: labour, safety at work, civil service and pay.

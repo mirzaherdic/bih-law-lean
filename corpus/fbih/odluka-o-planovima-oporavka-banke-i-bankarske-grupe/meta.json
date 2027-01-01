@@ -1,0 +1,96 @@
+{
+  "title": "Odluka o planovima oporavka banke i bankarske grupe",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 81/17, 48/21, 26/22",
+  "source_urls": [
+    "https://www.fba.ba/images/banke_podzakonski_2/12_odluka_o_planovima_oporavka_bos.pdf",
+    "https://www.fba.ba/upload/docs/odluka_o_izmj_odluke_o_plan_oporavka_banke_bos_11_06_21_usvojena_pZi.pdf",
+    "https://www.fba.ba/upload/docs/2_odluka_o_izmj_i_dop_odluke_o_plan_oporavka_banke_za_uo_31_03_22_bos_sA1.pdf",
+    "https://www.fba.ba/bs/podzakonski-akti-banke"
+  ],
+  "fetched_at": "2027-01-01T15:50:20Z",
+  "consolidated": false,
+  "articles": 23,
+  "notes": [
+    "Decision of the Upravni odbor of the Agencija za bankarstvo Federacije Bosne i Hercegovine of 13 October 2017 (broj U.O.-08-13/17) under Zakon o bankama 27/17 čl. 132, 133, 135, 136 and 248 and Zakon o Agenciji za bankarstvo FBiH 75/17 čl. 5 st. 1, čl. 19 st. 1 tač. c; Službene novine Federacije BiH 81/17 (20. 10. 2017). In force on the eighth day after publication (čl. 23); the first recovery plan was due by 30. 9. 2018 (čl. 22 st. 2).",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Banke', PDFs 12_odluka_o_planovima_oporavka_bos.pdf, odluka_o_izmj_odluke_o_plan_oporavka_banke_bos_11_06_21_usvojena_pZi.pdf and 2_odluka_o_izmj_i_dop_odluke_o_plan_oporavka_banke_za_uo_31_03_22_bos_sA1.pdf; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Not an official consolidated text: the decisions on amendments U.O.-62-03/21 of 11 June 2021 (48/21, 18. 6. 2021) and U.O.-74-03/22 of 31 March 2022 (26/22, 6. 4. 2022), each in force on the eighth day after publication, applied by scripts/corpus/fbih_bank_decisions.py (amend.py). 26/22 čl. 8 applies it to the recovery plans due by 30. 9. 2022.",
+    "Readings of the amendments: 26/22 čl. 2 names 'stav (1) tačka b) alineja 1)' of čl. 5, which has one unnumbered paragraph: its tač. b) 1). The new čl. 6 st. 10 is quoted in two printed paragraphs, the second without a number; kept as two lines of st. 10. 26/22 čl. 5 gives 'kod koje Agencija nije utvrdila postojanje ključnih funkcija' for the words 'čija neto bilansna aktiva ne prelazi dvije milijarde KM' in čl. 16 st. 3, which now reads 'nije sistemski značajna i kod koje Agencija nije utvrdila …'.",
+    "Prilog 1 (the table of indicators, čl. 6 st. 24) is kept in the version of 26/22 čl. 7 as an entry after the articles, a line per row: the title, the three column heads, the indicators with their two empty columns left out, and the three footnotes. Prilog 2 to 5 (čl. 9 st. 2, čl. 13 st. 6, čl. 16 st. 6) are blank forms for the bank to fill in and are not ingested.",
+    "Kept as printed: 'Zakona o o bankama' (čl. 1 st. 3) and the lines 'Odredbe ove odluke primjenjuju se i na sadržaj plana oporavka bankarske grupe.' under čl. 19 st. 2, which has no number of its own.",
+    "Amendments: the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih, by the words of the title and 'ISPRAVK', read 2027-01-01 up to issue 100/26, MH-3131; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list 48/21 and 26/22 as the only acts amending this decision, and none repealing it. The Agency's page 'Podzakonski akti - Banke' shows the same.",
+    "Words the text layer damages, read as printed on the page: 'ј' as 'j' (13×, a Cyrillic 'ј' typed in a Latin word).",
+    "Unlike the other articles, čl. 22, čl. 23 print a title below the heading; kept as 'heading'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-odluka-o-planovima-oporavka-banke-i-bankarske-grupe.json; every inserted text was found in the amending act's page): 48/21 čl. 1 st. 1: replace čl. 16; 48/21 čl. 1 st. 2: replace čl. 16; 26/22 čl. 1 st. 1: insert_paragraph čl. 1; 26/22 čl. 1 st. 2: replace čl. 1; 26/22 čl. 2: replace čl. 5; 26/22 čl. 3 st. 1: replace čl. 6; 26/22 čl. 3 st. 2: replace čl. 6; 26/22 čl. 3 st. 3: replace_paragraph čl. 6; 26/22 čl. 3 st. 3: replace_paragraph čl. 6; 26/22 čl. 4 st. 1: replace_paragraph čl. 7; 26/22 čl. 4 st. 1: replace_paragraph čl. 7; 26/22 čl. 4 st. 2: insert_paragraph čl. 7; 26/22 čl. 4 st. 2: insert_paragraph čl. 7; 26/22 čl. 5 st. 1: replace čl. 16; 26/22 čl. 5 st. 2: replace čl. 16; 26/22 čl. 6: replace_paragraph čl. 20; 26/22 čl. 6: replace_paragraph čl. 20; 26/22 čl. 7: insert_article Prilog 1."
+  ],
+  "published": {
+    "issue": "81/17",
+    "date": "2017-10-20",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3131)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2017-10-28",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 23",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“"
+    },
+    "applies_from": {
+      "date": "2017-10-28",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 23",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih, by the words of the title and 'ISPRAVK', read 2027-01-01 up to issue 100/26, MH-3131; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list 48/21 and 26/22 as the only acts amending this decision, and none repealing it. The Agency's page 'Podzakonski akti - Banke' shows the same."
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 1 st. 5",
+          "čl. 5",
+          "čl. 6 st. 5",
+          "čl. 6 st. 6",
+          "čl. 6 st. 10",
+          "čl. 6 st. 11",
+          "čl. 7 st. 2",
+          "čl. 7 st. 3",
+          "čl. 7 st. 4",
+          "čl. 7 st. 5",
+          "čl. 16 st. 2",
+          "čl. 16 st. 3",
+          "čl. 20 st. 1",
+          "čl. 20 st. 2",
+          "Prilog 1"
+        ],
+        "by": "26/22",
+        "published": {
+          "issue": "26/22",
+          "date": "2022-04-06",
+          "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2027-01-01, MH-3131)"
+        },
+        "in_force": {
+          "date": "2022-04-14",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 8",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“"
+        },
+        "applies_from": {
+          "date": "2022-04-14",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 8",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“",
+          "note": "26/22 čl. 8 names the plans it applies to ('na planove oporavka koje su banke dužne dostaviti Agenciji do 30.09.2022. godine'), not a first day: taken from its entry into force; the plans due by 30. 9. 2022 are the first it governs"
+        },
+        "note": "26/22 čl. 1 to 7. The old čl. 1 st. 5 became st. 6: renumbering is its only change. The words 48/21 (18. 6. 2021) put in čl. 16 st. 2 and 3 were replaced by 26/22, so 48/21 has no group of its own"
+      }
+    ],
+    "issue": "MH-3131"
+  }
+}

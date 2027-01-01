@@ -1,0 +1,50 @@
+{
+  "title": "Odluka o upravljanju eksternalizacijom u banci",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 75/22",
+  "source_urls": [
+    "https://www.fba.ba/upload/docs/odluka_o_upravljanju_eksternalizacijom_za_uo_final_13_09_22_bos_5xI.pdf",
+    "https://www.fba.ba/bs/podzakonski-akti-banke"
+  ],
+  "fetched_at": "2027-01-01T15:48:52Z",
+  "consolidated": false,
+  "articles": 33,
+  "notes": [
+    "Decision of the Upravni odbor of the Agencija za bankarstvo Federacije Bosne i Hercegovine of 13 September 2022 (broj U.O.-02-05/22) under Zakon o bankama 27/17 čl. 75, 77 and 78 and Zakon o Agenciji za bankarstvo FBiH 75/17 čl. 5 st. 1, čl. 19 st. 1 tač. c; Službene novine Federacije BiH 75/22 (21. 9. 2022). In force on the eighth day after publication; it replaced the decision of the same title 81/17, and banks had until 31. 12. 2022 to bring their outsourcing into line (čl. 32, 33).",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Banke', PDF odluka_o_upravljanju_eksternalizacijom_za_uo_final_13_09_22_bos_5xI.pdf; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Amendments: the act lists of Službene novine FBiH 2022–2026 (gazette_toc.py --gazette fbih, by the words of the title and 'ISPRAVK', read 2027-01-01 up to issue 100/26, MH-3131; issues 2022/004 and 2022/005 list no act and were not conclusive) list no act amending or repealing this decision. The Agency's page 'Podzakonski akti - Banke' shows the same.",
+    "The line '6., 7. i 16. ove odluke. …' continues the sentence above it (a reference broken at the line end), not a new paragraph; joined.",
+    "The line '5. ove odluke, ako je primjenjivo, …' continues the sentence above it (a reference broken at the line end), not a new paragraph; joined.",
+    "The line '15. i 16. ove odluke, …' continues the sentence above it (a reference broken at the line end), not a new paragraph; joined.",
+    "Words the text layer damages, read as printed on the page: 'materijalnoznačajnim' as 'materijalno-značajnim' (1×, a compound's hyphen at the line end); 'ј' as 'j' (1×, a Cyrillic 'ј' typed in a Latin word).",
+    "Lines of one sentence that the PDF breaks at a page end (a line inside a paragraph that starts with a lower-case letter, or one listed in the recipe's 'join_also') joined with a space (1×): čl. 30: 'nja pružaoca usluge (eng.' + '„step in“ rizik),'. Lines that start with a capital letter and no paragraph or item number ('Međutim, …', 'Pri tome …') are the act's own unnumbered sentences after a list and stay on their own line."
+  ],
+  "published": {
+    "issue": "75/22",
+    "date": "2022-09-21",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3131)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2022-09-29",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 33",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“"
+    },
+    "applies_from": {
+      "date": "2022-09-29",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 33",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2022–2026 (gazette_toc.py --gazette fbih, by the words of the title and 'ISPRAVK', read 2027-01-01 up to issue 100/26, MH-3131; issues 2022/004 and 2022/005 list no act and were not conclusive) list no act amending or repealing this decision. The Agency's page 'Podzakonski akti - Banke' shows the same."
+    },
+    "note": "čl. 32 st. 1 ends the decision of 81/17 'danom početka primjene ove odluke', but no article names such a day: the entry into force is taken. čl. 32 st. 2 (31. 12. 2022) and st. 3 (12 months, existing contracts) are deadlines to align.",
+    "issue": "MH-3131"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "title": "Odluka o privremenim mjerama za ograničavanje izloženosti banke",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 26/23, 55/24, 96/24, 87/25, 91/26",
+  "source_urls": [
+    "https://www.fba.ba/upload/docs/odluka_o_privremenim_mjerama_za_ogranicavanje_izlozenosti_banke_fin_KtO.pdf",
+    "https://www.fba.ba/upload/docs/odluka_o_izmj_odluke_o_pm_za_ogr_izloz_banke_10_07_24_final_bos_j0F.pdf",
+    "https://www.fba.ba/upload/docs/odluka_o_izmj_odl_o_pm_za_ogr_izl_banke_bos_26_11_24_Y0Z.pdf",
+    "https://www.fba.ba/upload/docs/odluka_o_izmj_odl_o_pm_za_ogr_izl_banke_za_uo_04_11_25_bos_Tsv.pdf",
+    "https://www.fba.ba/upload/docs/odluka_o_izmjeni_odluke_o_privremenim_mjerama_za_ogranicavanje_izlozenosti_banke_g2q.pdf",
+    "https://www.fba.ba/bs/podzakonski-akti-banke"
+  ],
+  "fetched_at": "2027-01-01T15:48:50Z",
+  "consolidated": false,
+  "articles": 5,
+  "notes": [
+    "Decision of the Upravni odbor of the Agencija za bankarstvo Federacije Bosne i Hercegovine of 4 April 2023 (broj U.O.-10-02/23) under Zakon o bankama 27/17 čl. 90 and Zakon o Agenciji za bankarstvo FBiH 75/17 čl. 5 st. 1, čl. 19 st. 1 tač. c; Službene novine Federacije BiH 26/23 (12. 4. 2023). In force on the eighth day after publication (čl. 5). Temporary: it applies until 31. 12. 2027 or until the Agency revokes it (čl. 4 st. 2 as amended by 91/26), so it still applied when ingested (2027-01-01).",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Banke', one PDF for the decision and one for each of the four amendments (the URLs are in source_urls); text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Not an official consolidated text: the decisions on amendments U.O.-26-03/24 of 10 July 2024 (55/24, 17. 7. 2024: two references corrected), U.O.-30-02/24 of 26 November 2024 (96/24, 4. 12. 2024), U.O.-39-02/25 of 4 November 2025 (87/25, 12. 11. 2025) and U.O.-51-03/26 of 5 November 2026 (91/26, 18. 11. 2026), each in force on the eighth day after publication, applied by scripts/corpus/fbih_bank_decisions.py (amend.py). The last three each moved the last day of application by a year: 31. 12. 2024, 2025, 2026, 2027.",
+    "Amendments: the act lists of Službene novine FBiH 2023–2026 (gazette_toc.py --gazette fbih, by the words of the title and 'ISPRAVK', read 2027-01-01 up to issue 100/26, MH-3131; no issue of these years list no act and were not conclusive) list 55/24, 96/24, 87/25 and 91/26 as the only acts amending this decision, and none repealing it. The Agency's page 'Podzakonski akti - Banke' shows the same.",
+    "The PDF prints the title of these articles on the line of the article's first sentence; split off as the article's heading: Član 5. 'Stupanje na snagu'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-odluka-o-privremenim-mjerama-za-ogranicavanje-izlozenosti-banke.json; every inserted text was found in the amending act's page): 55/24 čl. 1: replace čl. 2; 55/24 čl. 2: replace čl. 3; 96/24 čl. 1: replace čl. 4; 87/25 čl. 1: replace čl. 4; 91/26 čl. 1: replace čl. 4."
+  ],
+  "published": {
+    "issue": "26/23",
+    "date": "2023-04-12",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3131)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2023-04-20",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 5",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\""
+    },
+    "applies_from": {
+      "date": "2023-04-20",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 5",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "date": "2028-01-01",
+      "evidence": "text",
+      "article": "čl. 4",
+      "words": "primjenjuje se do 31.12.2027. godine",
+      "note": "the first day it no longer applies: the day named is the last one of application"
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 2",
+          "čl. 3 st. 1"
+        ],
+        "by": "55/24",
+        "published": {
+          "issue": "55/24",
+          "date": "2024-07-17",
+          "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2027-01-01, MH-3131)"
+        },
+        "in_force": {
+          "date": "2024-07-25",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 3",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“"
+        },
+        "applies_from": {
+          "date": "2024-07-25",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 3",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“",
+          "note": "the amending act names no other day of application: applied from its entry into force"
+        },
+        "note": "55/24 čl. 1 and 2 correct the references to the decision on own funds (čl. 2 tač. b and čl. 3 st. 1)"
+      },
+      {
+        "provisions": [
+          "čl. 4 st. 2"
+        ],
+        "by": "91/26",
+        "published": {
+          "issue": "91/26",
+          "date": "2026-11-18",
+          "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2027-01-01, MH-3131)"
+        },
+        "in_force": {
+          "date": "2026-11-26",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 2",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\""
+        },
+        "applies_from": {
+          "date": "2026-11-26",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 2",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"",
+          "note": "the amending act names no other day of application: applied from its entry into force"
+        },
+        "note": "the last day of application, moved from 31. 12. 2024 to 2025 by 96/24, to 2026 by 87/25 and to 2027 by 91/26: the decision applied without a gap"
+      }
+    ],
+    "note": "'ili do opoziva od strane Agencije' (čl. 4 st. 2): no revocation in the act lists read.",
+    "issue": "MH-3131"
+  }
+}

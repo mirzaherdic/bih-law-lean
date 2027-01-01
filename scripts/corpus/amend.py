@@ -29,7 +29,8 @@ edits before it), so write them in the order the amending article states its cha
       the article's own title too ("Član 243a. briše se.", kept as "paragraphs": ["(brisano)"], RS company law, MH-303).
   {"op": "insert_article", "by": …, "after": "čl. 31",
    "article": {"article": "čl. 31a", "section": "5a. …", "heading": "…", "paragraphs": ["…"]}}
-      The new article takes the "part" and the "section" of the article before it, unless it gives its own.
+      The new article takes the "part" and the "section" of the article before it, unless it gives its own
+      ("part": "" for an annex after the last division, which belongs to none, MH-3131).
       An article id may appear only once, unless the edit says "duplicate": true: an amending act that numbers
       a new article like an existing one (RS Zakon o srednjem obrazovanju i vaspitanju, two "Član 173a.", MH-249).
       Later edits that name such an article reach its first entry.
@@ -143,7 +144,7 @@ def insert_article(articles: list[dict], edit: dict) -> None:
         raise EditError(f"{new['article']} exists already" if exists else f"{new['article']} is not a duplicate")
     before = articles[i]
     out = {"article": new["article"]}
-    if new.get("part") or "part" in before:   # a new chapter gives its own title (RS Krivični zakonik GLAVA XVIIa, MH-2314)
+    if new.get("part") or ("part" in before and new.get("part") != ""):   # a new chapter gives its own title (RS Krivični zakonik GLAVA XVIIa, MH-2314)
         out["part"] = new.get("part") or before["part"]
     section = new.get("section", before.get("section"))
     if section:

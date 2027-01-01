@@ -1,0 +1,20 @@
+[
+  {"op": "replace", "by": "26/22 čl. 1 st. 1", "article": "čl. 1", "paragraph": 1, "old": "minimalni standardi i kriteriji", "new": "minimalni uslovi i kriteriji", "inserts": ["uslovi"]},
+  {"op": "replace", "by": "26/22 čl. 1 st. 1", "article": "čl. 1", "paragraph": 1, "old": "revizije godišnjih finansijskih", "new": "revizije finansijskih", "inserts": []},
+  {"op": "insert_paragraph", "by": "26/22 čl. 1 st. 2", "article": "čl. 1", "after": 3, "text": "(4) Na pitanja vezana za eksternu reviziju u banci koja nisu regulisana ovom odlukom, a regulisana su drugim propisima, primjenjivat će se odredbe tih propisa."},
+  {"op": "replace", "by": "26/22 čl. 2 st. 1", "article": "čl. 2", "paragraph": 1, "old": "c) da ima u radnom odnosu na neodređeno vrijeme sa punim radnim vremenom zaposlena najmanje dva ovlaštena revizora sa važećom licencom na poslovima revizije;\n", "new": ""},
+  {"op": "replace", "by": "26/22 čl. 2 st. 2", "article": "čl. 2", "paragraph": 1, "old": "da ima najmanje 10 zaposlenih", "new": "da ima najmanje 10 zaposlenih u radnom odnosu na neodređeno vrijeme sa punim radnim vremenom", "inserts": ["da ima najmanje 10 zaposlenih", "u radnom odnosu na neodređeno vrijeme sa punim radnim vremenom"]},
+  {"op": "replace", "by": "26/22 čl. 2 st. 3", "article": "čl. 2", "paragraph": 1, "old": "\nd) da ima najmanje", "new": "\nc) da ima najmanje", "inserts": ["c)"]},
+  {"op": "replace", "by": "26/22 čl. 2 st. 3", "article": "čl. 2", "paragraph": 1, "old": "\ne) da nadležno", "new": "\nd) da nadležno", "inserts": ["d)"]},
+  {"op": "replace", "by": "26/22 čl. 2 st. 3", "article": "čl. 2", "paragraph": 1, "old": "\nf) da nema", "new": "\ne) da nema", "inserts": ["e)"]},
+  {"op": "replace", "by": "26/22 čl. 2 st. 3", "article": "čl. 2", "paragraph": 1, "old": "\ng) da društvo", "new": "\nf) da društvo", "inserts": ["f)"]},
+  {"op": "replace", "by": "26/22 čl. 2 st. 3", "article": "čl. 2", "paragraph": 1, "old": "\nh) reviziju", "new": "\ng) reviziju", "inserts": ["g)"]},
+  {"op": "replace", "by": "26/22 čl. 3 st. 1", "article": "čl. 9", "paragraph": 2, "old": "ocjenom/mišljenjem", "new": "mišljenjem"},
+  {"op": "replace", "by": "26/22 čl. 3 st. 2", "article": "čl. 9", "paragraph": 3, "old": "Ocjena/mišljenje", "new": "Mišljenje"},
+  {"op": "replace", "by": "26/22 čl. 3 st. 3", "article": "čl. 9", "paragraph": 4, "old": "ocjenom", "new": "mišljenjem"},
+  {"op": "replace", "by": "26/22 čl. 3 st. 4", "article": "čl. 9", "paragraph": 5, "old": "ocjenu/mišljenje", "new": "mišljenje"},
+  {"op": "replace", "by": "26/22 čl. 3 st. 4", "article": "čl. 9", "paragraph": 5, "old": "ocjenu", "new": "mišljenje"},
+  {"op": "delete_paragraph", "by": "26/22 čl. 4 st. 1", "article": "čl. 17", "paragraph": 11, "expect": "(11) Osim"},
+  {"op": "delete_paragraph", "by": "26/22 čl. 4 st. 1", "article": "čl. 17", "paragraph": 11, "expect": "(12) Izvještaj", "renumber": "Dosadašnji stav (13) postaje stav (11)."},
+  {"op": "replace", "by": "26/22 čl. 4 st. 2", "article": "čl. 17", "paragraph": 11, "old": "(13) ", "new": "(11) ", "inserts": ["(11)"]}
+]
