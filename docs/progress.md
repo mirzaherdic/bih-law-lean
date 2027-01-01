@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3160 · Ten decisions of the FBiH Banking Agency on microcredit organisations ingested (133 articles); leasing and factoring filed as MH-3470, extraction MH-3471, search MH-3472
 - 2027-01-01 · MH-3174 · Kanton Sarajevo: norms of the Normativi i standardi for higher education 41/26 (342) and the co-financing law 17/24 (30), every unit covered; search filed as MH-3480.
 - 2027-01-01 · MH-3169 · Norms of the Lisbon Convention (131) and the Global Convention (165) on recognition of qualifications, all paragraphs read; day of entry into force of the Lisbon Convention for BiH confirmed (1 March 2004, Dutch treaty database); search filed: MH-3473
 - 2027-01-01 · MH-3165 · Ingested eight RS bylaws on primary schools (director 70/23, school board 72/23, hiring 74/23, excursions 83/24) and adult education (two each in 50/23 and 51/23), 132 articles, one lint entry. The register of secondary schools (70/23) is not ingested: the end of its text stands only in a copy the Wayback Machine refused (MH-3466). Norms: MH-3465.

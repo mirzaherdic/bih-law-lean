@@ -1,0 +1,46 @@
+{
+  "title": "Odluka o ocjeni održivosti poslovnog modela mikrokreditne organizacije",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 16/25",
+  "source_urls": [
+    "https://www.fba.ba/upload/docs/odluka_o_ocj_odrz_posl_modela_mko_25_02_25_bos_S35.pdf",
+    "https://www.fba.ba/bs/odluka-o-ocjeni-odrzivosti-poslovnog-modela-mikrokreditne-organizacije-sluzbene-novine"
+  ],
+  "fetched_at": "2027-01-01T18:08:36Z",
+  "consolidated": false,
+  "articles": 8,
+  "notes": [
+    "Adopted by the Upravni odbor of the Agency on 25 February 2025 (broj U.O.-32-02/25) under Zakon o Agenciji za bankarstvo FBiH 75/17 čl. 5 st. 1 tač. a, b and h and čl. 19 st. 1 tač. c (it names no article of the Zakon o mikrokreditnim organizacijama); Službene novine Federacije BiH 16/25 (5. 3. 2025).",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Mikrokreditne organizacije'; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Kept as printed: the bands of čl. 3 st. 2 leave 10,00% and the values just above each bound (10,005%) and exactly 100,01% without a weight ('<10,00%', '10,01% - 20,00%', …, '>100,01%').",
+    "Amendments: the act lists of Službene novine FBiH 2006–2026 (gazette_toc.py --gazette fbih, patterns MIKROKREDIT, LIZING, FAKTORING and TARIFI, read 2027-01-01, MH-3160; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list no act amending or repealing it; the Agency's page lists the same.",
+    "Čl. 3 st. 2: the table of effective interest rates and risk weights, which the text layer runs into one line, was read on a pdf.js rendering of page 2; each row is one line, its cells joined by ' | ', the dash before it ours.",
+    "Čl. 3 st. 4: the formula, printed as a fraction (K over ∑OI, times 100), was read on the same rendering and is written on one line in square brackets (ours), the key of its symbols one symbol to a line, the dash before each line ours.",
+    "These lines continue the line above them (a word, reference or title the PDF breaks), not a new line; joined: 'Agencija).'; '(1) ili (4) ove odluke'."
+  ],
+  "published": {
+    "issue": "16/25",
+    "date": "2025-03-05",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3160)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2025-03-13",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 8",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u ''Službenim novinama Federacije BiH''"
+    },
+    "applies_from": {
+      "date": "2025-06-30",
+      "evidence": "text",
+      "article": "čl. 8",
+      "words": "a primjenjuje se počev od izvještavanja sa finansijskim datumom 30.06.2025. godine"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2006–2026 (gazette_toc.py --gazette fbih, patterns MIKROKREDIT, LIZING, FAKTORING and TARIFI, read 2027-01-01, MH-3160; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list no act repealing it."
+    },
+    "issue": "MH-3160"
+  }
+}

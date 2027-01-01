@@ -1,0 +1,83 @@
+{
+  "title": "Odluka o minimalnim standardima za dokumentovanje kreditnih aktivnosti mikrokreditnih organizacija i procjenu kreditne sposobnosti",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 23/14, 54/20",
+  "source_urls": [
+    "https://www.fba.ba/images/Micro_Documents/MKO_Minimalni_standradi_18_bos.pdf",
+    "https://www.fba.ba/upload/docs/odluka_o_izmjenama_odluke_o_dok_kred_akt_mko_29_07_20_final_bos_XiL.pdf",
+    "https://www.fba.ba/bs/odluka-o-minimalnim-standardima-za-dokumentovanje-kreditnih-aktivnosti-mko-i"
+  ],
+  "fetched_at": "2027-01-01T18:08:39Z",
+  "consolidated": false,
+  "articles": 13,
+  "notes": [
+    "Adopted by the Upravni odbor of the Agency on 18 March 2014 (broj U.O.-56-9/14) under Zakon o mikrokreditnim organizacijama 59/06 čl. 2, Zakon o zaštiti žiranata u FBiH 100/13 čl. 13 and the earlier Zakon o Agenciji za bankarstvo FBiH (9/96 … 77/12) čl. 9 and 25; Službene novine Federacije BiH 23/14 (26. 3. 2014).",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Mikrokreditne organizacije'; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Not an official consolidated text: the Odluka o izmjenama i dopunama … (U.O.-47-02/20 of 29 July 2020; Službene novine Federacije BiH 54/20), in force on the eighth day after publication, applied here (amend.py).",
+    "Čl. 5 prints its one paragraph without a number; 54/20 cites it as 'stav (1)' and adds st. (2) to (4), so the '(1)' is put before it here. 54/20 čl. 2 quotes the sentences it deletes with 'domačinstva' where the decision prints 'domaćinstva', read as the same words; its new tač. c is quoted without a closing quotation mark.",
+    "Čl. 4 st. 1 refers to the Agency's decision on minimum standards against money laundering in microcredit organisations (48/12), since replaced by the decision 79/24 (corpus/fbih/odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti).",
+    "Kept as printed: 'odgovarajucih', 'otpate' (čl. 2, 3), 'potvđuje', 'potvrdjuje' (čl. 5), 'podrazumjievaju', 'MKO je dužan' (čl. 7), 'Zakonu o radu' (čl. 7 st. 2), 'ugovora kreditni odnos' (čl. 8 st. 3 and 4).",
+    "Amendments: the act lists of Službene novine FBiH 2006–2026 (gazette_toc.py --gazette fbih, patterns MIKROKREDIT, LIZING, FAKTORING and TARIFI, read 2027-01-01, MH-3160; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list 54/20 as the only amendments; the Agency's page lists the same.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-odluka-o-minimalnim-standardima-za-dokumentovanje-kreditnih-aktivnosti-mikrokreditnih-organizacija-i-procjenu-kreditne-sposobnosti.json; every inserted text was found in the amending act's page): 54/20 čl. 1: replace čl. 5; 54/20 čl. 1: replace čl. 5; 54/20 čl. 1: replace čl. 5; 54/20 čl. 1: replace čl. 5; 54/20 čl. 1: replace čl. 5; 54/20 čl. 1: replace čl. 5; 54/20 čl. 1: replace čl. 5; 54/20 čl. 1: replace čl. 5; 54/20 čl. 1: replace čl. 5; 54/20 čl. 1: insert_paragraph čl. 5; 54/20 čl. 1: insert_paragraph čl. 5; 54/20 čl. 1: insert_paragraph čl. 5; 54/20 čl. 2: replace čl. 7; 54/20 čl. 2: replace čl. 7; 54/20 čl. 2: replace čl. 7."
+  ],
+  "published": {
+    "issue": "23/14",
+    "date": "2014-03-26",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3160)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2014-03-27",
+      "evidence": "text",
+      "article": "čl. 13",
+      "words": "Ova odluka stupa na snagu narednog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"",
+      "note": "the day after the publication of 23/14 (2014-03-26)"
+    },
+    "applies_from": {
+      "date": "2014-03-27",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 13",
+      "words": "Ova odluka stupa na snagu narednog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2006–2026 (gazette_toc.py --gazette fbih, patterns MIKROKREDIT, LIZING, FAKTORING and TARIFI, read 2027-01-01, MH-3160; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list no act repealing it (amended by 54/20)."
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 5 st. 1",
+          "čl. 5 st. 2",
+          "čl. 5 st. 3",
+          "čl. 5 st. 4",
+          "čl. 7 st. 1"
+        ],
+        "by": "54/20",
+        "published": {
+          "issue": "54/20",
+          "date": "2020-08-07",
+          "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3160)"
+        },
+        "in_force": {
+          "date": "2020-08-15",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 3",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\""
+        },
+        "applies_from": {
+          "date": "2020-08-15",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 3",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"",
+          "note": "the act names no other day of application: applied from its entry into force"
+        },
+        "note": "54/20 inserts čl. 5 st. 2 to 4; in čl. 5 st. 1 it deletes tač. p, moves tač. q to v to p to u and writes 'garanta' for 'žiranta' in the old tač. q; in čl. 7 st. 1 it cuts tač. b and inserts tač. c. The rest of both paragraphs keeps the act's dates."
+      }
+    ],
+    "issue": "MH-3160"
+  }
+}

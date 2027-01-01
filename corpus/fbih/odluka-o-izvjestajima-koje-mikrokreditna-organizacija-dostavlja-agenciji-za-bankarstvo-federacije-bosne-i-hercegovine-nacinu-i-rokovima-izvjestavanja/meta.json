@@ -1,0 +1,45 @@
+{
+  "title": "Odluka o izvještajima koje mikrokreditna organizacija dostavlja Agenciji za bankarstvo Federacije Bosne i Hercegovine, načinu i rokovima izvještavanja",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 30/25",
+  "source_urls": [
+    "https://www.fba.ba/upload/docs/1_odluka_o_izvjestajima_mko_15_04_25_final_bos_iZH.pdf",
+    "https://www.fba.ba/bs/odluka-o-izvjestajima-koje-mikrokreditna-organizacija-dostavlja-agenciji-federacije-bosne-i-hercegovine-nacinu-i-rokovima-izvjestavanja-sluzbene-novine-federacije-bih"
+  ],
+  "fetched_at": "2027-01-01T18:08:37Z",
+  "consolidated": false,
+  "articles": 8,
+  "notes": [
+    "Adopted by the Upravni odbor of the Agency on 15 April 2025 (broj U.O.-33-03/25) under Zakon o mikrokreditnim organizacijama 59/06 čl. 19; Službene novine Federacije BiH 30/25 (23. 4. 2025).",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Mikrokreditne organizacije'; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "It repealed the reporting decision 87/19, 85/23 from the start of its application (čl. 7). The forms are part of the director's Uputstvo 01-3770/25 of 26 June 2025 (čl. 5), not ingested.",
+    "Kept as printed: the list of čl. 2 st. 1 has no 'q)' (p, r, s, t, u).",
+    "Amendments: the act lists of Službene novine FBiH 2006–2026 (gazette_toc.py --gazette fbih, patterns MIKROKREDIT, LIZING, FAKTORING and TARIFI, read 2027-01-01, MH-3160; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list no act amending or repealing it; the Agency's page lists the same.",
+    "These lines continue the line above them (a word, reference or title the PDF breaks), not a new line; joined: 'Agencija) izvještaje'."
+  ],
+  "published": {
+    "issue": "30/25",
+    "date": "2025-04-23",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3160)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2025-05-01",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 8",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u ''Službenim novinama Federacije BiH''"
+    },
+    "applies_from": {
+      "date": "2025-06-30",
+      "evidence": "text",
+      "article": "čl. 8",
+      "words": "a primjenjuje se počev od izvještavanja sa finansijskim datumom 30.06.2025. godine"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2006–2026 (gazette_toc.py --gazette fbih, patterns MIKROKREDIT, LIZING, FAKTORING and TARIFI, read 2027-01-01, MH-3160; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list no act repealing it."
+    },
+    "issue": "MH-3160"
+  }
+}

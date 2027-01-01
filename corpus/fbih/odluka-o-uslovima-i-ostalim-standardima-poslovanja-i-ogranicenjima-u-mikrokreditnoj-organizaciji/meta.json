@@ -1,0 +1,47 @@
+{
+  "title": "Odluka o uslovima i ostalim standardima poslovanja i ograničenjima u mikrokreditnoj organizaciji",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 103/18",
+  "source_urls": [
+    "https://www.fba.ba/images/Micro_Documents/3_odluka_o_uslovima_ogranic_i_stand_poslovanja_mko_-_26_12_18_bos.pdf",
+    "https://www.fba.ba/bs/odluka-o-uslovima-i-ostalim-standardima-poslovanja-i-ogranicenjima-u-mikrokreditnoj-organizaciji-brsluzbene-novine-fbih-br-10318"
+  ],
+  "fetched_at": "2027-01-01T18:08:37Z",
+  "consolidated": false,
+  "articles": 15,
+  "notes": [
+    "Adopted by the Upravni odbor of the Agency on 17 December 2018 (broj U.O.-28-06/18) under Zakon o mikrokreditnim organizacijama 59/06 čl. 21; Službene novine Federacije BiH 103/18 (26. 12. 2018).",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Mikrokreditne organizacije'; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "It repealed the Odluka o ostalim općim uslovima za poslovanje mikrokreditne organizacije 27/07 (čl. 14), not ingested.",
+    "Kept as printed: 'iz člana 2. stav (1) ove odluke' (čl. 3 st. 5; čl. 2 has no numbered paragraph) and the semicolon closing it; 'naknade … troškove' (čl. 4 st. 1), 'kod određivanje' (čl. 4 st. 2); čl. 13 st. 2 tač. a, which cites the standards 'iz člana 11.' and has no closing punctuation.",
+    "Amendments: the act lists of Službene novine FBiH 2006–2026 (gazette_toc.py --gazette fbih, patterns MIKROKREDIT, LIZING, FAKTORING and TARIFI, read 2027-01-01, MH-3160; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list no act amending or repealing it; the Agency's page lists the same.",
+    "These lines continue the line above them (a word, reference or title the PDF breaks), not a new line; joined: 'Agencija).'; 'Zakona i ciljeva utvrđenih'."
+  ],
+  "published": {
+    "issue": "103/18",
+    "date": "2018-12-26",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3160)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2019-01-03",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 15",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\""
+    },
+    "applies_from": {
+      "date": "2019-01-03",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 15",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2006–2026 (gazette_toc.py --gazette fbih, patterns MIKROKREDIT, LIZING, FAKTORING and TARIFI, read 2027-01-01, MH-3160; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list no act repealing it."
+    },
+    "issue": "MH-3160"
+  }
+}

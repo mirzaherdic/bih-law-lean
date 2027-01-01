@@ -14,6 +14,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/fbih--internal-payments.md`: internal payments, cash payments, payment transactions (MH-3146).
 `corpus/sources/fbih--payments.md`: payment services and electronic money (MH-3142).
 `corpus/sources/fbih--banking.md`: the Banking Agency's acts on credit, customers, complaints and the ombudsman (MH-3135), and on liquidity, interest and currency risk, capital assessment, supervisory review, buffers and groups (MH-3128); the laws on microcredit organisations, leasing and users of financial services (MH-3149); the laws on factoring and on the Development Bank with its supervision decree (MH-3153).
+`corpus/sources/fbih--microcredit-leasing-factoring.md`: the Banking Agency's decisions on microcredit organisations, leasing and factoring companies (MH-3160).
 `corpus/sources/fbih--insolvency.md`: bankruptcy and liquidation.
 `corpus/sources/fbih--bank-restructuring.md`: restructuring of banks (the Banking Agency's bylaws).
 `corpus/sources/fbih--prisons.md`: house rules of single prisons.

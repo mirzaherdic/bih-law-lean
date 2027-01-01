@@ -1,0 +1,83 @@
+{
+  "title": "Odluka o nadzoru mikrokreditnih organizacija i postupcima Agencije za bankarstvo Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 103/18, 98/23",
+  "source_urls": [
+    "https://www.fba.ba/images/Micro_Documents/1_odluka_o_nadzoru_mko_i_postupcima_agencije_-_26_12_18_bos.pdf",
+    "https://www.fba.ba/upload/docs/mko06_odluka_o_izm_i_dop_odluke_o_nadzoru_mko_15_12_23_za_uo_bos_bMa.pdf",
+    "https://www.fba.ba/bs/odluka-o-nadzoru-mikrokreditnih-organizacija-i-postupcima-agencije-za-bankarstvo-fbih-brsluzbene-novine-fbih-br-10318"
+  ],
+  "fetched_at": "2027-01-01T18:08:39Z",
+  "consolidated": false,
+  "articles": 20,
+  "notes": [
+    "Adopted by the Upravni odbor of the Agency on 17 December 2018 (broj U.O.-28-04/18) under Zakon o mikrokreditnim organizacijama 59/06 čl. 21; Službene novine Federacije BiH 103/18 (26. 12. 2018).",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Mikrokreditne organizacije'; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Not an official consolidated text: the Odluka o izmjenama i dopunama … (U.O.-17-06/23 of 15 December 2023; Službene novine Federacije BiH 98/23), in force on the eighth day after publication, applied here (amend.py).",
+    "Kept as printed: the comma closing čl. 2 st. 3 and čl. 14 st. 1; 'može podnijeli žalbu' (čl. 9 st. 5); no full stop after čl. 10 st. 3; 'prema odredbama Odluka o nadzoru poslovanju' (čl. 18 st. 2); words typed with the Cyrillic 'ј' ('obavlјa', 'cilјevi').",
+    "Čl. 3 st. 2 names the reporting decision by a title it no longer has (now 30/25, corpus/fbih/odluka-o-izvjestajima-koje-mikrokreditna-organizacija-dostavlja-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine-nacinu-i-rokovima-izvjestavanja); čl. 15 the licence decision of 103/18, repealed by 100/25.",
+    "Amendments: the act lists of Službene novine FBiH 2006–2026 (gazette_toc.py --gazette fbih, patterns MIKROKREDIT, LIZING, FAKTORING and TARIFI, read 2027-01-01, MH-3160; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list 98/23 as the only amendments; the Agency's page lists the same.",
+    "The PDF prints the title of these articles on the line of the article's first sentence; split off as the article's heading: Član 15. 'Oduzimanje dozvole za rad'; Član 17. 'Izricanje novčane kazne'; Član 19. 'Stupanje na snagu'.",
+    "These lines continue the line above them (a word, reference or title the PDF breaks), not a new line; joined: 'MKO.'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-odluka-o-nadzoru-mikrokreditnih-organizacija-i-postupcima-agencije-za-bankarstvo-federacije-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 98/23 čl. 1: replace čl. 3; 98/23 čl. 2: replace čl. 12; 98/23 čl. 2: replace čl. 12; 98/23 čl. 3: replace čl. 14; 98/23 čl. 3: insert_paragraph čl. 14; 98/23 čl. 4: insert_article čl. 14a."
+  ],
+  "published": {
+    "issue": "103/18",
+    "date": "2018-12-26",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3160)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2019-01-03",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 19",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\""
+    },
+    "applies_from": {
+      "date": "2019-01-03",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 19",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2006–2026 (gazette_toc.py --gazette fbih, patterns MIKROKREDIT, LIZING, FAKTORING and TARIFI, read 2027-01-01, MH-3160; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list no act repealing it (amended by 98/23)."
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 3 st. 3",
+          "čl. 12 st. 4",
+          "čl. 14 st. 5",
+          "čl. 14a"
+        ],
+        "by": "98/23",
+        "published": {
+          "issue": "98/23",
+          "date": "2023-12-20",
+          "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3160)"
+        },
+        "in_force": {
+          "date": "2023-12-28",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 5",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\""
+        },
+        "applies_from": {
+          "date": "2023-12-28",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 5",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"",
+          "note": "the act names no other day of application: applied from its entry into force"
+        },
+        "note": "98/23 inserts čl. 14 st. 5 and čl. 14a and changes words of čl. 3 st. 3 and čl. 12 st. 4 (and the title of čl. 14); the rest of those paragraphs keeps the act's dates."
+      }
+    ],
+    "issue": "MH-3160"
+  }
+}

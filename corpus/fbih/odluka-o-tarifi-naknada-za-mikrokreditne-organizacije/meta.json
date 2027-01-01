@@ -1,0 +1,107 @@
+{
+  "title": "Odluka o tarifi naknada za mikrokreditne organizacije",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 46/18, 69/19, 86/20",
+  "source_urls": [
+    "https://www.fba.ba/images/Micro_Documents/odluka_o_tarifi_naknada_za_mko_-_uo_30_05_18_bos.pdf",
+    "https://www.fba.ba/upload/docs/5_izmjena_odluke_o_tarifi_naknada_za_mko_bos_11_09_19_1HK.pdf",
+    "https://www.fba.ba/upload/docs/4_izmjena_i_dopuna_odluke_o_tarifi_naknada_za_mko_bos_19_11_20_Lle.pdf",
+    "https://www.fba.ba/bs/odluka-o-tarifi-naknada-za-mikrokreditne-organizacijebrsluzbene-novine-federacije-bih"
+  ],
+  "fetched_at": "2027-01-01T18:08:58Z",
+  "consolidated": false,
+  "articles": 6,
+  "notes": [
+    "Adopted by the Upravni odbor of the Agency on 30 May 2018 (broj U.O.-21-07/18) under Zakon o Agenciji za bankarstvo FBiH 75/17 čl. 45; Službene novine Federacije BiH 46/18 (13. 6. 2018).",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Mikrokreditne organizacije'; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Not an official consolidated text: 69/19 (U.O.-36-5/19 of 11 September 2019) and 86/20 (U.O.-51-05/20 of 19 November 2020), each in force on the eighth day after publication, applied here (amend.py).",
+    "Kept as printed: the sub-items '1)', '2)' of čl. 4 st. 1 are called 'alineja' or 'alinea'; 'koje se uplaćuje' (69/19, tač. c) 1)).",
+    "Amendments: the act lists of Službene novine FBiH 2006–2026 (gazette_toc.py --gazette fbih, patterns MIKROKREDIT, LIZING, FAKTORING and TARIFI, read 2027-01-01, MH-3160; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list 69/19 and 86/20 as the only amendments; the Agency's page lists the same.",
+    "These lines continue the line above them (a word, reference or title the PDF breaks), not a new line; joined: 'MKO) plaća'.",
+    "46/18 prints 'Član 4.' twice and then 'Član 5.'. 69/19 corrects this (čl. 2: the article that begins 'Danom stupanja na snagu…' is to be 'Član 5.'; čl. 3: 'Član 5.' is to be 'Član 6.'); the numbers are the corrected ones.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-odluka-o-tarifi-naknada-za-mikrokreditne-organizacije.json; every inserted text was found in the amending act's page): 69/19 čl. 1: replace čl. 4; 69/19 čl. 1: replace čl. 4; 69/19 čl. 1: replace čl. 4; 86/20 čl. 1: replace čl. 4."
+  ],
+  "published": {
+    "issue": "46/18",
+    "date": "2018-06-13",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3160)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2018-06-21",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 6",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\""
+    },
+    "applies_from": {
+      "date": "2018-06-21",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 6",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2006–2026 (gazette_toc.py --gazette fbih, patterns MIKROKREDIT, LIZING, FAKTORING and TARIFI, read 2027-01-01, MH-3160; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list no act repealing it (amended by 69/19 and 86/20)."
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 4 st. 1"
+        ],
+        "by": "69/19",
+        "published": {
+          "issue": "69/19",
+          "date": "2019-09-20",
+          "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3160)"
+        },
+        "in_force": {
+          "date": "2019-09-28",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 4",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“"
+        },
+        "applies_from": {
+          "date": "2019-09-28",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 4",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“",
+          "note": "the act names no other day of application: applied from its entry into force"
+        },
+        "note": "69/19 replaces tač. b) 5) and tač. c) 1) and adds tač. b) 8); the rest of the paragraph keeps the act's dates, but for tač. a) 2), changed by 86/20."
+      },
+      {
+        "provisions": [
+          "čl. 4 st. 1"
+        ],
+        "by": "86/20",
+        "published": {
+          "issue": "86/20",
+          "date": "2020-11-27",
+          "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3160)"
+        },
+        "in_force": {
+          "date": "2020-12-05",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 2",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“"
+        },
+        "applies_from": {
+          "date": "2020-12-05",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 2",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“",
+          "note": "the act names no other day of application: applied from its entry into force"
+        },
+        "note": "86/20 replaces tač. a) 2) only; the rest of the paragraph keeps its dates."
+      }
+    ],
+    "issue": "MH-3160"
+  }
+}
