@@ -1,0 +1,462 @@
+{
+ "issue": "MH-3019",
+ "kind": "sweep",
+ "title": "State framework laws on education and the accreditation acts: the techniques the ledger showed open",
+ "date": "2027-01-01",
+ "acts": [
+  {
+   "dir": "state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini",
+   "fingerprint": "ff6018106c29d28f1e71b231a6739f09870b25df5dbd02a12a968847866df43a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini",
+   "fingerprint": "c1ce00842c455229e9ca37eae22cd924eef4b2ba1cc4d074db3f211b22cdd261",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini",
+   "fingerprint": "a05f1b486e57dacdf5226b824c39e2a5d508c510eff947e3af31b73212fbf7e7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini",
+   "fingerprint": "5d0873a8210bc97c989dd80e83e73c00703ef2d8ea59bbf813c81e1ea55043e0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini",
+   "fingerprint": "25e27fac00f3b1cc2dad9fdaaa43e4aa072cba96d5fa2dc06d6874b9e3d83e81",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+   "fingerprint": "b68d0415ca6ec6261f21df757b8a1da2f33533d613260d90e411b336199904b7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini",
+   "fingerprint": "7f7a5d05d0d739b31195e0e09a8aaadd98957e7ac3b813f3fafcf63f3bd5385f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+     "state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini",
+     "state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini",
+     "state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini"
+    ],
+    "provisions": [
+     "OSO čl. 1–61",
+     "PRED čl. 1–55",
+     "SSO čl. 1–25",
+     "VO čl. 1–66",
+     "96/16 čl. 1–3, Kriteriji 1–10",
+     "47/17 čl. 1–3, Kriteriji 1.1–10.3",
+     "REG čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3019-state-framework-education.md"
+    ],
+    "note": "Read whole, definitions, scope and transitional articles first: each act within itself, the four laws against each other, the three bylaws against VO. Pairs dropped, each with its reason, are in the leads file. Already rejected and unchanged: BIH-0353, 0354, 0365, 0366, 0367, 0373. Comparisons with entity, cantonal and Brčko acts are in those searches. No rule on publication before entry into force was found for state bylaws (96/16, REG).",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini"
+    ],
+    "provisions": [
+     "OSO čl. 1–61",
+     "PRED čl. 1–55",
+     "SSO čl. 1–25",
+     "VO čl. 1–66"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3019-state-framework-education.md"
+    ],
+    "note": "Cases sorted by kind of institution, title, cycle, programme or founder: each kind has one rule (VO čl. 10, 27–31, 33; PRED čl. 19, 23, 37; SSO čl. 6), or a second rule that is its express exception (OSO čl. 12, 19, 31). No second rule gives the same case another value, so nothing for the finite search. Not searched by the tool; read by hand.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini",
+     "state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini",
+     "state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini"
+    ],
+    "provisions": [
+     "96/16 čl. 1–3, Kriteriji 1–10",
+     "47/17 čl. 1–3, Kriteriji 1.1–10.3",
+     "REG čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3019-state-framework-education.md"
+    ],
+    "note": "The criteria apply alike to every accreditation (čl. 2 of each decision); the register sorts only institutions from programmes, each with its own book and data.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini"
+    ],
+    "provisions": [
+     "OSO čl. 1–61",
+     "PRED čl. 1–55",
+     "SSO čl. 1–25",
+     "VO čl. 1–66"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3019-state-framework-education.md"
+    ],
+    "note": "scripts/bulk/triage.py: no eligible group in any act. The counts, shares, ages and periods (VO čl. 5, 10, 15, 16, 28–31, 33, 46, 51; OSO čl. 16, 57; PRED čl. 19, 31, 49, 54; SSO čl. 6, 9) each stand in one rule, with nothing in the act to compare on a grid. Not searched by the tool; read by hand.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini",
+     "state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini",
+     "state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini"
+    ],
+    "provisions": [
+     "96/16 čl. 1–3, Kriteriji 1–10",
+     "47/17 čl. 1–3, Kriteriji 1.1–10.3",
+     "REG čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3019-state-framework-education.md"
+    ],
+    "note": "No rule sorts cases by an amount, count or date: one minimum share (47/17 criterion 8.1) and time limits for single acts (REG čl. 7, 8, 12, 15).",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+     "state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini",
+     "state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini",
+     "state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini"
+    ],
+    "provisions": [
+     "OSO čl. 1–61",
+     "PRED čl. 1–55",
+     "SSO čl. 1–25",
+     "VO čl. 1–66",
+     "96/16 čl. 1–3, Kriteriji 1–10",
+     "47/17 čl. 1–3, Kriteriji 1.1–10.3",
+     "REG čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3019-state-framework-education.md"
+    ],
+    "note": "Every condition and reference read, also after the repeal of OSO čl. 46–48 by the Agency law 88/07 čl. 17; each rule has cases. VO čl. 59 st. 3–4 (reference to st. 2 where the words fit st. 1) still has cases.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+     "state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini",
+     "state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini",
+     "state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini"
+    ],
+    "provisions": [
+     "OSO čl. 1–61",
+     "PRED čl. 1–55",
+     "SSO čl. 1–25",
+     "VO čl. 1–66",
+     "96/16 čl. 1–3, Kriteriji 1–10",
+     "47/17 čl. 1–3, Kriteriji 1.1–10.3",
+     "REG čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3019-state-framework-education.md"
+    ],
+    "note": "Every duty read with its time and what it needs. Closest, with the reading that keeps them possible: a third of seven or ten members each year (VO čl. 46 st. 5, 51 st. 9), exams by 15 April 'tekuće godine' (OSO čl. 13 st. 4), the degree required at once (PRED čl. 54), the structure by the 1991 census (OSO čl. 51 st. 4, PRED čl. 36 st. 5). REG čl. 15 st. 3: as MH-533.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+     "state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini",
+     "state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini",
+     "state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini"
+    ],
+    "provisions": [
+     "OSO čl. 1–61",
+     "PRED čl. 1–55",
+     "SSO čl. 1–25",
+     "VO čl. 1–66",
+     "96/16 čl. 1–3, Kriteriji 1–10",
+     "47/17 čl. 1–3, Kriteriji 1.1–10.3",
+     "REG čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3019-state-framework-education.md"
+    ],
+    "note": "definitions.py: 9 definitions, no circle; one term in two acts (equal access, OSO čl. 4 and PRED čl. 6), the same words, two scopes. By reading also VO čl. 10, which the tool does not take: institution, university and college use each other, harmless as genus and two kinds.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini corpus/state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini corpus/state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini corpus/state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini corpus/state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini corpus/state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+     "state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini",
+     "state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini",
+     "state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini"
+    ],
+    "provisions": [
+     "OSO čl. 1–61",
+     "PRED čl. 1–55",
+     "SSO čl. 1–25",
+     "VO čl. 1–66",
+     "96/16 čl. 1–3, Kriteriji 1–10",
+     "47/17 čl. 1–3, Kriteriji 1.1–10.3",
+     "REG čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3019-state-framework-education.md"
+    ],
+    "note": "The matters each act says it governs (OSO čl. 1, PRED čl. 1, SSO čl. 1, VO čl. 1, čl. 1 of each bylaw) read against its rules. The laws are frameworks and leave the rest to the competent authorities' laws (OSO čl. 50, PRED čl. 35, SSO čl. 4, VO čl. 63). Children under six months (PRED čl. 19, 24) and an authority that does not answer (REG čl. 12 st. 4–6): outcome found.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+     "state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini",
+     "state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini",
+     "state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini"
+    ],
+    "provisions": [
+     "OSO čl. 1–61",
+     "PRED čl. 1–55",
+     "SSO čl. 1–25",
+     "VO čl. 1–66",
+     "96/16 čl. 1–3, Kriteriji 1–10",
+     "47/17 čl. 1–3, Kriteriji 1.1–10.3",
+     "REG čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3019-state-framework-education.md"
+    ],
+    "note": "Transitional and final articles read, with meta.json. The one change since MH-533: OSO čl. 46–48 ended on 28. 11. 2007; what still refers to them is spent (čl. 59 st. 1) or taken over (čl. 33 st. 3, by the Agency law čl. 6 tač. f). No two regimes at once. 96/16 was in force before its publication: no state norm found that forbids it.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini"
+    ],
+    "provisions": [
+     "VO čl. 15, 16, 46, 49, 51",
+     "VO čl. 1–66 (rest: no composition rule)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3019-state-framework-education.md"
+    ],
+    "note": "Five bodies with several composition rules; the conditions mix numbers of members, peoples, professors and votes, not floors on shares of one whole. Not searched by the tool; counted by hand, each body has a composition that meets all its rules (leads file).",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini",
+     "state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini"
+    ],
+    "provisions": [
+     "OSO čl. 51 st. 3–4; the rest of čl. 1–61 has no composition rule",
+     "PRED čl. 36 st. 2, 3, 5; the rest of čl. 1–55 has none",
+     "SSO čl. 16 st. 2–3, 18; the rest of čl. 1–25 has none"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3019-state-framework-education.md"
+    ],
+    "note": "Equal representation of groups together with the national structure of pupils, staff and community: 'odražavati' and 'u principu' are open terms. Not searched by the tool.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini",
+     "state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini",
+     "state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini"
+    ],
+    "provisions": [
+     "96/16 čl. 1–3, Kriteriji 1–10",
+     "47/17 čl. 1–3, Kriteriji 1.1–10.3",
+     "REG čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3019-state-framework-education.md"
+    ],
+    "note": "No composition rules and no shares of one whole beyond the single minimum of 47/17 criterion 8.1.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538"
+    ]
+   }
+  ]
+ }
+}

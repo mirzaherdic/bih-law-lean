@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3019 · Searched the four state framework laws on education, the two accreditation criteria decisions and the register rulebook with every open technique: no new candidate; the seven acts have no open technique left. Pairs dropped: documentation/leads/mh-3019-state-framework-education.md.
 - 2027-01-01 · MH-2848 · Public order laws of ZDK, TK and BPK, two fines for one act: BIH-2799, 2800 (order closing a place in an epidemic) proved once; BIH-2801, 2913 (drunk and quarrelling) proved once on the reading of one misdemeanour and left open, since no words decide whether there are one or two. Cross-check filed.
 - 2027-01-01 · MH-3196 · Ingested 11 rulebooks of Kanton 10 (224 articles): adult education (3/22 four, 4/22), accreditation (2/13), diplomas (1/10), recognition fee (5/09 with 4/21 applied), exams of preschool (5/10) and school staff (2/09), supplementary pedagogical education (5/10); superseded exam rulebooks recorded; norms: MH-3526, MH-3527
 - 2027-01-01 · MH-3187 · Ingested three by-laws on education of Zapadnohercegovački kanton: the pedagogical standards of primary and secondary schools (1/09, which replaced 15/08) and of preschools (8/07; the Ministry's file says 8/17). The criteria for hiring school staff (11/10) were put out of force by 6/13 and not ingested. Extraction: MH-3500 to MH-3502.

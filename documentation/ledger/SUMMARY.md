@@ -12,15 +12,15 @@ Acts: 1656 (1132 with extracted norms). Techniques: 10. Pairs: 16560.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 24 | 524 | 323 | 307 | 4 | 0 | 2 | 472 | 1178 |
-| finite_case | 18 | 524 | 377 | 227 | 22 | 118 | 332 | 38 | 1146 |
-| threshold_grid | 32 | 524 | 391 | 238 | 53 | 175 | 224 | 19 | 1185 |
-| dead_rule | 23 | 524 | 269 | 284 | 0 | 0 | 10 | 546 | 1100 |
-| impossible_duty | 24 | 524 | 269 | 295 | 0 | 0 | 11 | 533 | 1112 |
-| definition_defect | 21 | 0 | 795 | 91 | 0 | 0 | 115 | 634 | 907 |
-| gap | 24 | 524 | 272 | 390 | 0 | 0 | 17 | 429 | 1210 |
-| temporal_scope | 25 | 524 | 267 | 447 | 3 | 0 | 34 | 356 | 1263 |
-| joint_compliance | 16 | 524 | 386 | 113 | 8 | 42 | 566 | 1 | 1039 |
+| semantic | 24 | 524 | 320 | 306 | 4 | 0 | 2 | 476 | 1174 |
+| finite_case | 17 | 524 | 373 | 225 | 22 | 122 | 335 | 38 | 1139 |
+| threshold_grid | 31 | 524 | 386 | 237 | 53 | 179 | 227 | 19 | 1178 |
+| dead_rule | 22 | 524 | 269 | 278 | 0 | 0 | 10 | 553 | 1093 |
+| impossible_duty | 23 | 524 | 269 | 289 | 0 | 0 | 11 | 540 | 1105 |
+| definition_defect | 20 | 0 | 795 | 91 | 0 | 0 | 115 | 635 | 906 |
+| gap | 23 | 524 | 272 | 384 | 0 | 0 | 17 | 436 | 1203 |
+| temporal_scope | 24 | 524 | 267 | 441 | 3 | 0 | 34 | 363 | 1256 |
+| joint_compliance | 15 | 524 | 382 | 112 | 8 | 45 | 569 | 1 | 1033 |
 | amendment_regression | 4 | 0 | 515 | 3 | 0 | 170 | 922 | 42 | 522 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,7 +31,7 @@ Acts: 1656 (1132 with extracted norms). Techniques: 10. Pairs: 16560.
 | banking | 0 | 576 | 133 | 127 | 0 | 8 | 71 | 25 | 836 |
 | company | 0 | 0 | 9 | 9 | 1 | 5 | 19 | 47 | 18 |
 | constitutions | 13 | 56 | 116 | 17 | 8 | 40 | 58 | 142 | 202 |
-| education | 18 | 784 | 563 | 210 | 20 | 69 | 282 | 464 | 1575 |
+| education | 10 | 784 | 547 | 181 | 20 | 80 | 291 | 497 | 1522 |
 | elections | 4 | 0 | 48 | 1 | 0 | 1 | 1 | 5 | 53 |
 | health | 17 | 600 | 194 | 169 | 4 | 29 | 146 | 171 | 980 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
@@ -60,7 +60,7 @@ Acts: 1656 (1132 with extracted norms). Techniques: 10. Pairs: 16560.
 | canton-zenicko-dobojski | 3 | 16 | 64 | 41 | 8 | 17 | 53 | 118 | 124 |
 | fbih | 69 | 960 | 755 | 588 | 16 | 121 | 498 | 733 | 2372 |
 | rs | 14 | 1232 | 838 | 508 | 8 | 61 | 289 | 280 | 2592 |
-| state | 62 | 616 | 1180 | 550 | 6 | 119 | 569 | 728 | 2408 |
+| state | 54 | 616 | 1164 | 521 | 6 | 130 | 578 | 761 | 2355 |
 
 ## Acts with recorded analysis
 
@@ -743,8 +743,8 @@ Acts: 1656 (1132 with extracted norms). Techniques: 10. Pairs: 16560.
 | `state/krivicni-zakon-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `state/medjunarodni-pakt-o-gradjanskim-i-politickim-pravima` | searched | unsupported | stale | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/odluka-o-koristenju-jedinstvenog-rjecnika-javnih-nabavki` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
-| `state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
-| `state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/odluka-o-kriterijima-za-utvrdjivanje-novcane-naknade-za-rad-u-upravnim-odborima-nadzornim-i-drugim-odborima-i-drugim-radnim-tijelima-iz-nadleznosti-institucija-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | unsupported |
 | `state/odluka-o-listi-drzava-u-kojima-je-osiguran-adekvatan-nivo-zastite-licnih-podataka` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-drzavnih-sluzbenika-za-obavljanje-poslova-drugog-radnog-mjesta-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | unsupported | searched | searched | partial | searched | partial | not_applicable | not_applicable |
@@ -782,11 +782,11 @@ Acts: 1656 (1132 with extracted norms). Techniques: 10. Pairs: 16560.
 | `state/odluka-o-visini-regresa-za-godisnji-odmor-u-institucijama-bosne-i-hercegovine-za-2026-godinu` | searched | not_applicable | unsupported | searched | searched | partial | searched | partial | not_applicable | not_applicable |
 | `state/odluka-o-visini-regresa-za-godisnji-odmor-u-institucijama-bosne-i-hercegovine-za-2027-godinu` | searched | not_applicable | unsupported | searched | searched | partial | searched | partial | not_applicable | not_applicable |
 | `state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini` | pending | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
-| `state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini` | pending | partial | pending | partial | partial | searched | partial | partial | partial | not_applicable |
+| `state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
+| `state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `state/okvirni-zakon-o-registraciji-poslovnih-subjekata-u-bosni-i-hercegovini` | searched | not_applicable | pending | searched | searched | searched | searched | partial | not_applicable | not_applicable |
-| `state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
-| `state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini` | partial | partial | partial | partial | partial | searched | partial | partial | unsupported | searched |
+| `state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
+| `state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | unsupported | searched |
 | `state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `state/pravila-o-postupku-registracije-korisnika-na-portalu-javnih-nabavki` | searched | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravila-ustavnog-suda-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
@@ -840,7 +840,7 @@ Acts: 1656 (1132 with extracted norms). Techniques: 10. Pairs: 16560.
 | `state/pravilnik-o-ulasku-i-boravku-stranaca` | searched | partial | limited | searched | partial | searched | searched | searched | not_applicable | pending |
 | `state/pravilnik-o-uslovima-i-nacinu-koristenja-e-aukcije` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-uspostavljanju-i-radu-komisije-za-nabavke` | searched | partial | pending | partial | partial | searched | partial | partial | partial | unsupported |
-| `state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini` | searched | pending | pending | partial | partial | searched | partial | partial | pending | searched |
+| `state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | searched |
 | `state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-vrsenju-nadzora-nad-provedbom-zakona-o-jedinstvenom-maticnom-broju` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-vrsenju-nadzora-nad-provodjenjem-zakona-o-putnim-ispravama-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -1238,6 +1238,7 @@ Acts: 1656 (1132 with extracted norms). Techniques: 10. Pairs: 16560.
 - `documentation/screening/mh-2835.json (MH-2835)`
 - `documentation/screening/mh-2837.json (MH-2837)`
 - `documentation/screening/mh-2878.json (MH-2878)`
+- `documentation/screening/mh-3019.json (MH-3019)`
 - `documentation/screening/mh-3020.json (MH-3020)`
 - `documentation/screening/mh-3021.json (MH-3021)`
 - `documentation/screening/mh-3064.json (MH-3064)`
