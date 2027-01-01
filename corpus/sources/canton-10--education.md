@@ -118,11 +118,11 @@ Ministry (primary čl. 32, secondary čl. 37), and yearly decisions list them. T
 | Matura i završni ispit; popravni ispiti | 7/05, 5/11, 10/17, 12/17; 7/10 | |
 | Upis: osnovna; elementi i kriteriji za srednje | 5/05; 7/22, 8/22, 6/23, 7/25 | the first a scan |
 | Daroviti učenici; umjetničko školovanje; registri škola | 7/05; 5/05; 5/05 | the last two scans |
-| Stručni ispiti; dopunsko obrazovanje | 4/01, 4/02, 3/06, 2/09, preschool 5/10; 4/01, 5/10 | |
+| Stručni ispiti; dopunsko obrazovanje | 4/01, 4/02, 5/05, 3/06, 2/09, preschool 5/10; 4/01, 5/10 | 2/09 and 5/10 ingested (MH-3196) |
 | Dokumentacija, osnovna; srednja | 6/21, 7/21, 11/22, 1/24; 6/22, 11/22, 5/23 | mostly forms |
 | Naputak o podršci; prevencija diskriminacije | 7/21; 7/24 | the first is in issue 7 of 2021 (21. 10. 2021), filed in the archive under 2022/05 |
-| Obrazovanje odraslih (five rulebooks) | 3/22, 4/22 | text layer |
-| Akreditacija; diploma; naknada za nostrifikaciju | 2/13; 1/10; 5/09, 4/21, 4/22 | |
+| Obrazovanje odraslih (five rulebooks) | 3/22, 4/22 | ingested (MH-3196) |
+| Akreditacija; diploma; naknada za nostrifikaciju | 2/13; 1/10; 5/09, 4/21 | ingested (MH-3196) |
 | Naputak o zapošljavanju u školama | December 2026 | Ministry, scan, 4 pages |
 
 Not found: a rulebook on disciplinary measures. Hiring: the general decree already in `corpus/` (MH-974).
@@ -177,3 +177,27 @@ the Government's archive. All have a text layer but the two acts of 5/05, which 
 **Not ingested.** The enrolment criteria of 7/22 (with 8/22), 6/23 and 7/24: ended by 7/25 čl. 8. The yearly decisions on the number of pupils to enrol: quotas for one
 year. The rulebook on pupils with difficulties of 7/05: repealed by 6/15, and that by 8/17. The forms the rulebooks of 5/05 (enrolment), 4/18 and 7/21 name are not on
 the gazette pages.
+
+### Kanton 10: adult education, higher education and professional exams (MH-3196)
+
+Recipe: `scripts/corpus/hbz_education_bylaws.py` (11 rulebooks, 224 articles; norms: MH-3526, MH-3527). Read on 2027-01-01 from the gazette pages on the Ministry's page
+"Propisi Ministarstva" and compared with the whole issues in the Government's archive.
+
+| Subject | In `corpus/` | Left out |
+|---|---|---|
+| Adult education: standards; records; duration; form of public documents | 3/22 (35, 27, 9, 20 articles) | the correction in 4/22 changes only the preamble of the rulebook on duration |
+| Adult education: content and issue of public documents | 4/22 (17) | |
+| Accreditation; diploma and diploma supplement | 2/13 (25); 1/10 (13) | |
+| Fee for the recognition of foreign certificates | 5/09 with 4/21 applied (6) | no act on this fee stands in 4/22: the archive keeps issue 4/21 in its folder 2022/05 |
+| Exam of preschool staff; supplementary pedagogical education | 5/10 (27; 7) | both repeal the rulebooks of 4/01; forms SI-1 to SI-5 |
+| Exam of teachers in schools | 2/09 (38) | forms SI-1 to SI-5 (images); the superseded rulebooks below |
+
+**Superseded, not ingested.** School exam: 4/01; the rulebook of 4/02 was put out of force by a decision in 5/03, which kept 4/01; then
+5/05 (a scan), amended by 3/06; 2/09 čl. 37 repeals both. Adult education: 5/05, repealed by the law 1/17 čl. 41.
+
+**Two rulebooks on the same documents.** 3/22 (name, content and form) and 4/22 (content and issue) both regulate the certificates of
+adult education, and 4/22 does not repeal 3/22.
+
+**Amendments.** 302 issues of 2001 to 2025 were searched by text. Without a text layer: 1, 2, 3, 10 to 13/2001, 7/2002, 15/2003, 5/2005,
+3/2010, 8/2010; parts of 7/2014, 1/2018, 3/2020, 6/2020 and 9/2025. Not available: 7/2009 (the archive's file holds 8/2009), 10 and 11/2021
+(not on the archive's page) and the issues of 2026 (subscription), so a change made there would not be seen.
