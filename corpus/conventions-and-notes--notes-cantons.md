@@ -22,7 +22,6 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Free legal aid (MH-2950) | `notes/canton-10.md` |
 | Social protection and maternity acts (MH-3053) | `notes/canton-10.md` |
 | Internal affairs laws (MH-188) | `notes/canton-bosansko-podrinjski.md` |
-| Preschool and adult education laws (MH-759) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde (MH-190) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o Kantonalnom zavodu zdravstvenog osiguranja (MH-758) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o državnoj službi (MH-934) | `notes/canton-bosansko-podrinjski.md` |
@@ -38,8 +37,10 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Ustav Bosansko-podrinjskog kantona Goražde (MH-2312) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o pružanju besplatne pravne pomoći (MH-2947) | `notes/canton-bosansko-podrinjski.md` |
 | Social protection law and veterans' supplementary rights law (MH-3049) | `notes/canton-bosansko-podrinjski.md` |
-| Pedagogical standards for preschool education (MH-3184) | `notes/canton-bosansko-podrinjski.md` |
-| Pedagogical standards for primary education (MH-3182) | `notes/canton-bosansko-podrinjski.md` |
+| Preschool and adult education laws (MH-759) | `notes/canton-bosansko-podrinjski--education.md` |
+| Standards for secondary and for higher education (MH-3183) | `notes/canton-bosansko-podrinjski--education.md` |
+| Pedagogical standards for preschool education (MH-3184) | `notes/canton-bosansko-podrinjski--education.md` |
+| Pedagogical standards for primary education (MH-3182) | `notes/canton-bosansko-podrinjski--education.md` |
 | Zakon o gradnji (MH-208) | `notes/canton-hercegovacko-neretvanski.md` |
 | Internal affairs law (MH-206) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o prostornom uređenju (MH-786) | `notes/canton-hercegovacko-neretvanski.md` |

@@ -4,26 +4,12 @@ Notes on single acts (or a few acts) of this legal order. The general rules are 
 for kinds of act in `corpus/conventions/` (the canton's internal affairs laws: `corpus/conventions/internal-affairs.md`,
 MH-188). Each section names its acts' directories under `corpus/`.
 
+Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`corpus/notes/canton-bosansko-podrinjski--education.md`: education laws and pedagogical standards..
+
 ## Internal affairs laws (MH-188)
 
 The BPK Zakon o unutrašnjim poslovima (MH-188; 6/15, `canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde`) and Zakon o policijskim službenicima (13/19 with 7/20 and 11/21, `canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde`), read for the candidate search: the words 11/21 wrote are in Cyrillic (the amending law is printed only in Cyrillic), so a search for a Latin word misses the provisions it changed (čl. 57 st. (1), 62, 63, 66 st. (2), 82, 86, 89 st. (5), 112 st. (8), 119 st. (1) tač. e), 120 st. (5), 122, 123, 136, 138, 139). 11/21 relettered čl. 119 st. (1) (items m) to gg) became n) to hh), a new item m) split off the former l)) but left the provisions that count by those letters as they were: čl. 119 st. (2) gives 25 points for 'l) do r)' and 30 for 's) do gg)', and čl. 125 st. (1) allows termination of employment for 'tačke od l) do gg)', so item hh) (the former gg)) is in neither and item s) (the former r)) changed group; items m) and z) both name the use of means of coercion contrary to the Law. Also 11/21: čl. 112 st. (8) now reads 'koji су troškovi za putovanje' (the 'nisu' replaced by 'су'), čl. 139 st. (2) 'u roku od 30 дана dana', čl. 87 st. (1) tač. c) and d) lost 'najmanje' before '180 ECTS' but not before '240 ECTS', and čl. 89 st. (5) still scores 'po kriterijma … iz člana 85. stav (2)' (the general test; the criteria are in čl. 86 st. (2)). As printed and worth a reader's eye: police law čl. 54 st. (5) cites 'opći uvjeti iz člana 54.' (its own article; st. (1) meant); čl. 75 st. (5) 'Raspolaganje iz stava (2)' (st. (3) places the officer at disposal), st. (6) 'u vremenu iz stava (4)' (the period is in st. (5)), st. (9) gives an appeal against the decision 'iz stava (7)', which has its own appeal clause, and st. (10) repeats st. (7); čl. 112 st. (7) and (8) cite 'stava (4)' and '(7)' for the schedule of st. (6) and the change of st. (7) (already off before 11/21 deleted st. (3)); čl. 146 lists the repealed law with 10/18 in its first, unnumbered paragraph and without it in st. (1). Interior law: čl. 6 st. (3) 'iz stava (1) ovog Zakona' (čl. 6 st. (1) meant); čl. 28 st. (3) limits to two consecutive terms the members 'iz stava (2)' (the paragraph on the term; st. (1) appoints them); čl. 38 st. (3) cites 'člana 36. Stav (3) tačka c)' (st. (4) tač. c) meant; LINT entry); čl. 44 st. (5) allows an objection to the decision 'iz stava (3)' (the assessment is decided under st. (4)); čl. 58 st. (2) cites 'članom 26. stav (1) tačke a), c), d), …' where čl. 26 numbers no paragraph; čl. 81 tač. e) names a decree on the Public Complaints Board under 'član 62. stav (2)', a one-paragraph article (LINT entry); čl. 22 st. (3) letters its items without 'd)'.
-
-## Preschool and adult education laws (MH-759)
-
-Acts: `canton-bosansko-podrinjski/zakon-o-predskolskom-odgoju-i-obrazovanju`, `canton-bosansko-podrinjski/zakon-o-obrazovanju-odraslih`
-
-- Versions and dates: the preschool law 15/09 (published 29. 12. 2009, in force the next day, 30. 12. 2009) with 7/14
-  (published 30. 4. 2014, in force 8. 5. 2014); the adult education law 5/15 (published 13. 5. 2015, in force 21. 5. 2015)
-  with 12/19 (published 17. 9. 2019, in force 25. 9. 2019) and 7/26 (published 4. 6. 2026, in force 12. 6. 2026). Deadlines
-  counted from a law's entry into force carry the day in `deadline_from`.
-- Scripts and terms: the three paragraphs 7/26 wrote in the adult education law (čl. 4 st. (2), 47 st. (2), 66 st. (1)) are in
-  Latin, the rest in Cyrillic. 12/19 replaced 'установа' by 'организатор образовања одраслих' in čl. 15–21, 25, 28, 37, 50, 53
-  and 54 only: čl. 13, 33, 44
-  st. (5), 49, 51, 58, 63, 65, 69, 70, 72 and 74, among others, still say 'установа'.
-- Read and kept as printed: adult education čl. 18 st. (5) allows an appeal against the decision 'из става (5)', its own
-  number (st. (4) meant: 12/19 left the sentence before it unnumbered), čl. 62 st. (1) cites 'члана 60. тачка а.' (the plan
-  is in čl. 61 item а)); preschool čl. 28 writes
-  'stava I', čl. 72 'oba Registra' (the law sets up one).
 
 ## Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde (MH-190)
 
@@ -303,46 +289,3 @@ Acts: `canton-bosansko-podrinjski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zr
 - **Citing.** Social protection čl. 88 st. (2) numbers the rights '1.' to '11.'; st. (3) and čl. 89–93b cite them as items a) to k), as the gazette prints them (LINT-00515 to 00530). Čl. 58 st. (1) has a second, unnumbered sentence on a line of its own.
 - **Leads, not findings** (search: MH-3288)**.** Čl. 103 st. (1) and (3) let the parent file until 30 April, st. (5) ends the right by 31 March; čl. 105 st. (3) was upheld in U-9/24 (4/25): a candidate about its 60 days
   starts from that judgment; veterans čl. 78 st. (2) finishes pending procedures under the old law, social protection čl. 133 st. (2) under the new one.
-
-## Pedagogical standards for preschool education (MH-3184)
-
-Act: `canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje` (STD); the preschool law 15/09, 7/14 is ZPO. The numerals of the parts are the corpus's; a finding names the part's title.
-
-- **Dates**: the three amending acts entered into force on adoption, the dates printed at their signatures: 12/14 on 28. 8. 2014, 4/18 on 20. 3. 2018, 1/22 on 31. 12. 2021 (each published later). Where 12/14 only changed a word ('odgajatelj',
-  'medicinski radnik'), the norm says 'as amended by'.
-- **Coverage**: 31 parts, 386 norms, no unit unread; 30 paragraphs are headings or introductory explanation (`no_norm`). The closing part 'Završne odredbe' has no norm (not a numbered entry): in force on adoption, it ended the standards 12/01. Next: candidate search MH-3494.
-
-Leads noticed while reading, none searched or decided:
-
-- Direct work of the educator: 27,5 hours (čl. XII st. 5) against 30 of the 40-hour week (čl. XIII st. 1).
-- Medical worker: secondary education suffices in STD čl. XII st. 29, ZPO čl. 47 st. 3 (as 7/14 replaced it) asks for the VI degree or the first cycle.
-- Duration: STD čl. VII st. 4 full day up to 11 hours, half day 3 to 5, short programme up to 3; ZPO čl. 28 st. 2 ten and a half, five, and three to five hours. STD čl. XII st. 9 and XIV st. 5 and 7 count with a 10-hour programme, and the table of meals
-  ends at 10 hours.
-- Group before school: at most 25 children (čl. V st. 23), while the preparatory groups '(Obavezni program)' have 20 to 30 (čl. X st. 2, 12/14), and čl. X st. 3 allows 20% more with the Ministry's consent.
-- Defectologist: one per 30 groups (čl. XII st. 11, 4/18), while the list left below st. 32 gives one for up to 14, two for up to 28 and three for up to 42 groups. Social worker: one per 30 groups (st. 11), 'ima socijalnog radnika' without a number (st. 21).
-- Staff per group (čl. XI): children of 2 to 3 years fall in two rows with different staff (1 to 3 and 2 to 3 years); čl. XI has no row for a programme of other than 20 or 25 hours a week.
-- More educators than the standard: the founder's consent (čl. XII st. 9, 10), more children than the standard: the Ministry's (čl. X st. 3).
-- Cooks (čl. XII st. 42): at 75 children both rows apply; none is given below 25 or above 150 children.
-- Programme of extended stay (čl. V st. 33): adopted by the institution with the opinions of the founder and the Pedagogical Institute; it is not among the programmes of čl. V ¶1 or ZPO čl. 33.
-- Compulsory programme: STD čl. V st. 20 is for children not covered by another form; ZPO čl. 39 st. 1 makes it compulsory for all children in the year before school. 'Najmanje 150-170 sati' is a minimum given as a range, as in ZPO čl. 16 st. 3.
-- Assistants: VII degree or the first cycle (čl. XII st. 25, 1/22), while ZPO čl. 48 lets persons with secondary education take part as assistants.
-- Programme for children of 3 to 6 years (čl. V st. 4 b)) and ZPO čl. 28 st. 1 (kindergarten 3 to 5, preparation 5 to 6).
-
-## Pedagogical standards for primary education (MH-3182)
-
-Act: `canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-osnovni-odgoj-i-obrazovanje`
-
-- **Dates.** Every amending act entered into force on adoption, before publication (read in the gazette issues): 7/24 on 23. 7. 2024, 7/25 on 13. 6. 2025, 10/25 on 10. 10. 2025,
-  13/25 on 16. 12. 2025, 9/26 on 13. 7. 2026; the corrections are of 3. 12. 2025 (13/25) and 20. 7. 2026 (10/26). The act itself: 5. 7. 2023, published 29. 8. 2023.
-- **Prilog broj 1** (čl. 50, 73) is the entry `Prilog 1`, transcribed from pictures (MH-3185), one paragraph per table row. Its 14 norms (`#prilog-1`, …) cite the annex as a
-  whole and hold only what the tables add to čl. 50: rules printed in or under a table (mathematics, geography, history), the biology cabinet, computers for informatics, sports facilities, special
-  teaching and the day stay. The other rows are numbers of aids under čl. 50 st. (1) and (4) and have no norm of their own. Nearly all row numbers start again under each title, so cite the table's name too.
-- **Leads from the annex** (search: MH-3493): computers 15 for informatics, 7 at school level in čl. 51 st. (1) a); picture sequences 1 and 6, dictaphone and vibraphone one per
-  cabinet and 2 and 4 (čl. 51 st. (1) b), for special schools; the annex table is for the special educator's cabinet of a regular school). The annex may only be more detailed.
-- **Leads, not findings** (search: MH-3493)**.** Within the act: music school classes čl. 6 st. (1) (6, 12, 24) and čl. 54 st. (2) (5, 18, 30); choir and orchestra čl. 8 (12 to 36) and čl. 54 st. (4) c) (20 to
-  50); chamber music 2 to 11 and 2 to 8; special classes čl. 8 (maxima 4 to 8, or 2 to 10 in a regular school), čl. 58 st. (3) a) (6 to 10) and st. (8) (2 to 10); lesson of grade I in a
-  special school 35 minutes (čl. 58 st. (4)) and 40 in a special class (st. (8)); land 15 to 20 m² per pupil (čl. 36 st. (4)), 'exceptionally' up to 15, and 12 m² as the minimum in čl. 39; a vacant post of
-  porter only above 35 classes (čl. 35 st. (9)), the maximum of čl. 6; čl. 53 st. (2) describes čl. 9 and 10 as class-size rules; the correction 10/26 removed the number of porters.
-- **Against the law on primary education** (5/16 …): lesson in a special school 40 minutes (čl. 29 st. (3)) and 35 here; at least 6 classes to found a music school (čl. 14 st. (1)) and 5 here; at most 25 hours of
-  direct educational work a week (čl. 76 st. (2), exceptionally 30 for one half-year) and 30 here for the extended-stay leader (čl. 19) and the group in training for work (čl. 20 st. (1)).
-- **Assistants**: čl. 21 st. (2) accepts viša or visoka sprema of a teaching field, čl. 28 st. (4) (7/25) only visoka with listed profiles; they concern different classes (special, regular).

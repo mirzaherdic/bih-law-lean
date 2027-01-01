@@ -45,6 +45,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | The Zeničko-dobojski kanton University law (MH-745: Zakon o Javnoj ustanovi Univerzitet u Zenici, 1/18 – prečišćeni tekst with 10/18, 13/21 and 12/26; Bosnian, Latin) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal education laws of Bosansko-podrinjski kanton Goražde (MH-184 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal preschool and adult education laws of Bosansko-podrinjski kanton Goražde (MH-759 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
+| Standards of Bosansko-podrinjski kanton for secondary and higher education (MH-3183 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Pedagogical standards for preschool education of Bosansko-podrinjski kanton (MH-3184: 9/10 with 12/14, 4/18, 1/22; text in scripts/corpus/bpk_preschool_standards_norms.txt) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Pedagogical standards for primary education of Bosansko-podrinjski kanton Goražde (MH-3182: 10/23 with 7/24 to 10/26; text in scripts/corpus/bpk_primary_standards_norms.txt) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal internal affairs laws (MH-152, the USK Zakon o unutrašnjim poslovima and Zakon o policijskim službenicima) | `conventions/internal-affairs.md` |

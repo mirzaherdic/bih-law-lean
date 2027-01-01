@@ -209,6 +209,20 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   8. 5. 2014), 12/19 (25. 9. 2019) or 7/26 (12. 6. 2026). Value keys besides the MH-744 ones: `hours_full_day`, `hours_half_day`,
   `hours_short_stay_min` / `_max`, `groups_min`, `age_years_min_primary_completed`, `age_years_below`, `count_from_parents`,
   `count_from_employees`. Leads: `documentation/leads/mh-759-bpk-preschool-adult.md`.
+- Standards of Bosansko-podrinjski kanton for secondary and higher education (MH-3183: Pedagoški standardi i normativi za srednje
+  obrazovanje i odgoj 10/23 with 7/25, 10/25, 4/26 and 14/26; Odluka on higher education 13/26; Latin, with Cyrillic words written by 7/25
+  and 10/25; text in `scripts/corpus/bpk_standards_norms.txt`) use the MH-184 bodies, the post names of MH-435 and the USK secondary standards
+  and, for higher education, the MH-3174 keys. `Standards and norms (Standardi i normativi)` is what the act itself does; `secondary education
+  institution (ustanova) or founder (osnivač)` where the duty is on either. A table stands inside a paragraph: one norm per row, its quote the
+  row as transcribed (cells joined by ' | '), with a `covered` record; a division of the 40-hour week is one norm per post (table) or per column,
+  every row with its hours in `action`, also where the director's tasks are items a) to h). An optimal or minimal number, a norm of lessons and a
+  qualification are `definition`; staff a school 'može' have is a `permission`; 'treba' is an obligation with the word as a condition. Secondary
+  čl. 10 begins its numbering again: the second '(1)' and '(2)' are cited on `čl. 10` with a condition, '(3)' to '(16)' as printed; the blocks
+  printed without an article number are `čl. XI` (`#cl-XI-1`) and `čl. XIII`. Amended provisions carry 'as replaced by' / 'as amended by' /
+  'inserted by' with the gazette number only: the days of entry into force of the amendments are not in the corpus. Value keys besides those:
+  `hours_per_week_correction`, `_other_direct`, `_direct_work`, `_consultations`, `_bodies`, `_research`, `preparation_hours_per_lesson`,
+  `hours_per_meeting`, `hours_per_pupil_written` / `_oral`, `volume_m3_per_pupil_min` / `_opt`, `pupils_per_cubicle`, `students_per_cubicle`,
+  `senior_library_clerk_count`, `library_clerk_count`, `multiple_max`, `percent` (a share of the teaching norm), `access_points_min`.
 - Pedagogical standards for preschool education of Bosansko-podrinjski kanton (MH-3184: 9/10 with 12/14, 4/18, 1/22; text in `scripts/corpus/bpk_preschool_standards_norms.txt`) follow the USK standards (MH-435) and the canton's preschool law
   (MH-759). Parts are cited `čl. V st. 4`, a finding names the part's title. In čl. V and VIII the headings or items are numbered too, and `st. N` is then the printed number: a paragraph that number hides stands on the article (`#cl-V.3`) with the
   condition 'paragraph 5 of the part by position …', its coverage key `čl. V ¶5`. A list of equipment is one `definition` per printed paragraph, every item in the action, with a `covered` record; the centres' lists (čl. XIX to XXVI) carry the
