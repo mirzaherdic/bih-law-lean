@@ -1,0 +1,30 @@
+{
+  "title": "Одлука о облику и садржају извјештаја које банке достављају Агенцији за банкарство Републике Српске",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 120/21, 74/22",
+  "source_urls": [
+    "https://abrs.ba/wp-content/uploads/2023/10/OdlOblSadrIzvjestajaBanaka.pdf",
+    "https://abrs.ba/wp-content/uploads/2023/10/Izm1OdlOblSadrIzvjestajaBanakaN.pdf",
+    "https://abrs.ba/category/podzakonski-akti/pod-banke/"
+  ],
+  "fetched_at": "2027-01-01T15:44:02Z",
+  "consolidated": false,
+  "articles": 4,
+  "notes": [
+    "Act of the Управни одбор of the Агенција за банкарство Републике Српске: УО-285/21 of 27 December 2021 under Zakon o bankama Republike Srpske čl. 179 st. 4; Službeni glasnik Republike Srpske 120/21 (30. 12. 2021); in force on the eighth day after publication. It replaced 116/17, 109/19 and 73/21 (čl. 4).",
+    "Not an official consolidated text: the decision УО-363/22 of 28 July 2022 (74/22, 5. 8. 2022; in force on the eighth day after publication), a one-page scan, applied by scripts/corpus/rs_banking_customers.py (amend.py): new čl. 2 st. 1 tač. 8 and čl. 3 st. 1 and 3; the liquidity reports of tač. 8 are due from the reporting date 31. 12. 2022. The amended čl. 3 st. 3 cites 'подтачка 5.-7. и 9.-10' of tač. 8.",
+    "Kept as printed: čl. 2 st. 2 'из става 1. ове одлуке' (for 'овог члана'), čl. 3 st. 1, 2 and 7 'члана 2. став 1. тачка … овог члана'; 74/22 opens the new čl. 3 st. 1 with a quotation mark it never closes.",
+    "The forms (Excel workbooks on the Agency's site) are not ingested.",
+    "Text: the Agency's PDF of the decision as adopted (abrs.ba, PDF /wp-content/uploads/2023/10/OdlOblSadrIzvjestajaBanaka.pdf), not the gazette page: Službeni glasnik Republike Srpske has no free act text. Not compared with the gazette.",
+    "Amendments: the tables of contents of Službeni glasnik Republike Srpske 2017–2026 (gazette_toc.py --gazette rs, issuing body Агенција за банкарство Републике Српске, read 2026-12-31, MH-3130; issues 2018/055, 2018/110, 2020/113, 2021/003, 2022/116, 2024/074 and 2024/104 list no act and were not conclusive) list only the amending decision 74/22; the Agency's page lists the same.",
+    "The Agency's PDF is a scan with no text layer (4 pages); the text was transcribed by hand from pdf.js renderings, zoomed where the scan is damaged (scripts/corpus/transcribed/rs-abrs-120-21-izvjestaji.txt, one line per paragraph, list item or title, page by page). Spelling slips of the printed text are kept as printed; letters broken by speckle noise are read as the printed word they show.",
+    "The title of čl. 1 ('Предмет') stands between the enacting sentence and the article; kept as its heading, not as part of the preamble.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/rs-odluka-o-obliku-i-sadrzaju-izvjestaja-koje-banke-dostavljaju-agenciji-za-bankarstvo-republike-srpske.json; every inserted text was found in the amending act's page): 74/22 čl. 1: replace čl. 2; 74/22 čl. 2: replace_paragraph čl. 3; 74/22 čl. 2: replace_paragraph čl. 3."
+  ],
+  "published": {
+    "issue": "120/21",
+    "date": "2021-12-30",
+    "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-3130)"
+  }
+}

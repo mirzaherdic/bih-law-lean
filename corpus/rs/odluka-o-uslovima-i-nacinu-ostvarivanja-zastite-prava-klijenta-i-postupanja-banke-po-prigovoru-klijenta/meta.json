@@ -1,0 +1,28 @@
+{
+  "title": "Одлука о условима и начину остваривања заштите права клијента и поступања банке по приговору клијента",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 4/18, 1/23",
+  "source_urls": [
+    "https://abrs.ba/wp-content/uploads/2023/10/OdlPrigKlijenata.pdf",
+    "https://abrs.ba/wp-content/uploads/2023/10/Izm1OdlPostupanjuBankePrigovor.pdf",
+    "https://abrs.ba/category/podzakonski-akti/pod-banke/"
+  ],
+  "fetched_at": "2027-01-01T15:44:00Z",
+  "consolidated": false,
+  "articles": 10,
+  "notes": [
+    "Act of the Управни одбор of the Агенција за банкарство Републике Српске: УО-357/17 of 28 December 2017 under Zakon o bankama Republike Srpske čl. 125 st. 4 and čl. 162 st. 9; Službeni glasnik Republike Srpske 4/18 (17. 1. 2018); in force on the eighth day after publication. It replaced the decision 58/10, except its čl. 9 for the reports of 2017 (čl. 10).",
+    "Not an official consolidated text: the Одлука о измјенама … (УО-398/22 of 27 December 2022; 1/23, 5. 1. 2023; in force on the eighth day after publication), a one-page scan, applied by scripts/corpus/rs_banking_customers.py (amend.py): in čl. 6 st. 5 the words on legal advice and 'the comma' are deleted (the comma read as the one after 'клијента'), in čl. 6 st. 7 the bank's deadline goes from 30 to 15 days.",
+    "Text: the Agency's PDF of the decision as adopted by its Управни одбор (abrs.ba, 'Подзаконски акти - Банке', PDF /wp-content/uploads/2023/10/OdlPrigKlijenata.pdf; text layer, Cyrillic), not the gazette page: Službeni glasnik Republike Srpske has no free act text. Not compared with the gazette.",
+    "Amendments: the tables of contents of Službeni glasnik Republike Srpske 2017–2026 (gazette_toc.py --gazette rs, issuing body Агенција за банкарство Републике Српске, read 2026-12-31, MH-3130; issues 2018/055, 2018/110, 2020/113, 2021/003, 2022/116, 2024/074 and 2024/104 list no act and were not conclusive) list only the amending decision 1/23; the Agency's page lists the same.",
+    "The enacting sentence is broken over 2 lines in the PDF; joined into one.",
+    "The title of čl. 1 ('Предмет одлуке') stands between the enacting sentence and the article; kept as its heading, not as part of the preamble.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/rs-odluka-o-uslovima-i-nacinu-ostvarivanja-zastite-prava-klijenta-i-postupanja-banke-po-prigovoru-klijenta.json; every inserted text was found in the amending act's page): 1/23 čl. 1: replace čl. 6; 1/23 čl. 1: replace čl. 6."
+  ],
+  "published": {
+    "issue": "4/18",
+    "date": "2018-01-17",
+    "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-3130)"
+  }
+}

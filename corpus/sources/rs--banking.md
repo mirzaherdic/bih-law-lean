@@ -1,4 +1,4 @@
-# Sources: Republika Srpska: bank restructuring
+# Sources: Republika Srpska: decisions of the Banking Agency on bank restructuring, customers, reports, ICT and the ombudsman
 
 Part of `corpus/sources/rs.md`, which names the other parts. The law on banks, the Agency's law and the other decisions
 of the Banking Agency are in `corpus/sources/rs--finance.md`.
@@ -63,3 +63,46 @@ Follow-ups: norm extraction MH-3414, candidate search MH-3415. The deposit insur
 
 **Technique**: `g4.py` cannot decode page 3 of the MREL scan ("bad Huffman code"); a pdf.js rendering reads it. The text
 layer of 106/25 scatters the MREL formulas; they are written on one line each in the edit list.
+
+## Decisions on customers, reports, ICT, the ombudsman and the Investment-Development Bank (MH-3130)
+
+Found on 2026-12-31 through `https://abrs.ba/wp-json/wp/v2/posts?categories=<id>`: 66 customers, 65 reports of banks, 67 licence and
+register, 72 information technology, 64 other (Investment-Development Bank, IRB); the ombudsman's acts are on `https://abrs.ba/akti/`.
+Files under `https://abrs.ba/wp-content/uploads/`, recipe `scripts/corpus/rs_banking_customers.py`. Scans were read from pdf.js
+renderings; the transcriptions are `scripts/corpus/transcribed/rs-abrs-*.txt`. None was compared with the gazette, whose texts are not free.
+
+| Act | Gazette (date of the first issue) | File | Status |
+|---|---|---|---|
+| Одлука о условима и начину остваривања заштите права клијента и поступања банке по приговору клијента | 4/18, 1/23 (2018-01-17) | `2023/10/OdlPrigKlijenata.pdf` + `2023/10/Izm1OdlPostupanjuBankePrigovor.pdf` | **Ingested** (10 (+ preamble)): Zakon o bankama RS čl. 125, 162; 1/23 (a one-page scan, transcribed) applied by `amend.py` (2 edits): **not an official consolidated text** |
+| Одлука о јединственом начину обрачуна и исказивања ефективне каматне стопе на кредите и депозите | 75/17 (2017-08-10) | `2023/10/OdlJedNacObrIskEKSKredDep.pdf` | **Ingested** (13 (+ preamble)): Zakon o bankama RS čl. 144; replaced 15/12; the Agency's instruction not ingested |
+| Одлука о условима пријевремене отплате кредита физичких лица који нису намијењени њиховој пословној или другој комерцијалној дјелатности | 74/17 (2017-08-07) | `2023/10/OdlUslPrijevrOtplKredFizLicaZaNekomercAkt.pdf` | **Ingested** (9 (+ preamble)): Zakon o bankama RS čl. 151; replaced 15/12 |
+| Одлука о евиденцији банака | 74/17 (2017-08-07) | `2023/10/OdlEvidBanaka.pdf` | **Ingested** (8 (+ preamble)): Zakon o bankama RS čl. 27; text layer |
+| Одлука о изјави о имовинском стању чланова управе и надзорног одбора банке | 116/17, 62/21 (2017-12-25) | `2023/10/OdlImovStanjuClanUpraveNO.pdf` + `2023/10/IzmOdlIzjavaImovinStanju.pdf` | **Ingested** (6 (+ preamble)): Zakon o bankama RS čl. 75; 62/21 (a scan, transcribed) applied (2 edits): **not an official consolidated text**; the form not ingested |
+| Одлука о облику и садржају извјештаја које банке достављају Агенцији за банкарство Републике Српске | 120/21, 74/22 (2021-12-30) | `2023/10/OdlOblSadrIzvjestajaBanaka.pdf` + `2023/10/Izm1OdlOblSadrIzvjestajaBanakaN.pdf` | **Ingested** (4 (+ preamble)): Zakon o bankama RS čl. 179; a 4-page scan, transcribed; 74/22 (a scan, transcribed) applied (3 edits): **not an official consolidated text**; replaced 116/17, 109/19, 73/21; forms not ingested |
+| Одлука о садржају, роковима и начину достављања података о међубанкарским накнадама | 74/22 (2022-08-05) | `2023/10/OdlDostPodOMedjubankNaknadama.pdf` | **Ingested** (3 (+ preamble)): law on interbank fees 38/22 čl. 5; a scan, transcribed; form НАК-1 not ingested |
+| Одлука о утврђивању листе најрепрезентативнијих услуга повезаних са платним рачуном | 74/22 (2022-08-05) | `2023/10/OdlUtvrdjListeNajreprezUslugaPovSaPlatniRacunom.pdf` | **Ingested** (7 (+ preamble, Prilog 1)): Zakon o unutrašnjem platnom prometu čl. 7a; a scan, transcribed; Прилог 1, the list of ten services, is the entry 'Prilog 1' |
+| Одлука о утврђивању садржаја информативног прегледа услуга и накнада повезаних са платним рачуном | 74/22 (2022-08-05) | `2023/10/OdlUtvrdjInformPreglUslNaknPovSaPlatRacunom.pdf` | **Ingested** (7 (+ preamble)): Zakon o unutrašnjem platnom prometu čl. 7b, 7g; a scan, transcribed; Прилог 1 (form) not ingested |
+| Одлука о утврђивању форме и садржаја извјештаја о накнадама за услуге повезане са платним рачуном | 74/22 (2022-08-05) | `2023/10/OdlSadrzajFormaIzvjNaknPovSaPlatnimRacunom.pdf` | **Ingested** (5 (+ preamble)): Zakon o unutrašnjem platnom prometu čl. 7v; a scan, transcribed; Прилог 1 (form) not ingested |
+| Правила поступања Омбудсмана за банкарски систем Републике Српске по обавјештењу или приговору корисника финансијских услуга | 76/17 (2017-08-14) | `2023/11/PravilaZaPostOmb.pdf` | **Ingested** (27 (+ preamble, Obrazac)): Zakon o Agenciji za bankarstvo RS čl. 16; replaced 111/11; the form for mediation is the entry 'Obrazac' |
+| Правилник о Омбудсману за банкарски систем Републике Српске | 52/26 (2026-06-10) | `2026/06/PravilnikOmbBankSistRS08062026n.pdf` | **Ingested** (12 (+ preamble)): Zakon o Agenciji za bankarstvo RS čl. 15, 20; a 3-page scan, transcribed; replaced the rulebook УО 209/16 |
+| Одлука о управљању информационим системом и ризицима информационе и комуникационе технологије у банци | 42/25 (2025-05-20) | `2025/05/OdlUprInfSistBanke13052025.pdf` | **Ingested** (54 (+ preamble)): Zakon o Agenciji za bankarstvo RS; applied from 1. 4. 2026, replacing 116/17; the Agency's instructions not ingested |
+| Одлука о начину провођења надзора над обављањем дјелатности примања новчаних депозита и обављања платног промета Инвестиционо-развојне банке Републике Српске | 43/25 (2025-05-23) | `2025/05/OdlNacinProvodjenjaNadzoraIRB23052025.pdf` | **Ingested** (16 (+ preamble)): Zakon o Investiciono-razvojnoj banci RS čl. 20; text layer |
+| Одлука о издавању сагласности/дозволе Инвестиционо-развојној банци Републике Српске за обављање платног промета и примање новчаних депозита | 43/25 (2025-05-23) | `2025/05/OdlZaIzdavanjeSaglIRB23052025.pdf` | **Ingested** (2 (+ preamble)): Zakon o Investiciono-razvojnoj banci RS čl. 11a, 20; a 2-page scan, transcribed |
+
+Amendments: every table of contents of the gazette from 2002 to 2026 was read for acts of the Agency (`gazette_toc.py --gazette rs`; 2017 to 2026 also by title, whatever body the
+list names).
+Issues that list no act and could not be settled, from 2017: 2018: 55, 110; 2020: 113; 2021: 3; 2022: 116; 2024: 74, 104. No amending
+act besides 1/23, 62/21 and 74/22 was found, to the last issue of 2026 (126/26, 30. 12. 2026).
+
+Left out, with the reason:
+
+- **Instructions**, which are not decisions: for the effective interest rate (`2023/10/UputEKSBanke.pdf`), for reports on information
+  systems (20/21) and the five of 30. 10. 2025 under čl. 53 of the ICT decision (`2025/10/D19_…` to `D23_….pdf`).
+- **Forms**: the Excel workbooks of the reports, НАК-1, НПС 1, the layouts of the fee overview and the fee report (Прилог 1 of each), the
+  statement of assets (`2026/12/Izjava_o_imovinskom_stanju_organa_banke.pdf`).
+- **Repealed**: complaints 58/10; the ombudsman's rulebook УО 209/16 (51/16, 22. 6. 2016; `2023/11/PravilnikOmbBankSistRS.pdf`); reports of organisational parts of FBiH and Brčko banks 75/17, repealed by УО-284/21.
+- **Appointments** of the ombudsman (2021; 21. 7. 2026): acts on a person.
+- Complaints against microcredit organisations (58/10, 1/23) belong to the acts on microcredit, not read here.
+
+For the search: the ombudsman's rules 76/17 čl. 3 let a user turn to the ombudsman when the provider has not answered within 30 days;
+since 1/23 a bank has 15 days (4/18 čl. 6 st. 7). The ombudsman's rules were not changed.
