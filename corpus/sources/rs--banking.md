@@ -1,4 +1,4 @@
-# Sources: Republika Srpska: decisions of the Banking Agency on bank restructuring, customers, reports, ICT and the ombudsman
+# Sources: Republika Srpska: decisions of the Banking Agency on bank restructuring, customers, reports, ICT and the ombudsman; foreign exchange
 
 Part of `corpus/sources/rs.md`, which names the other parts. The law on banks, the Agency's law and the other decisions
 of the Banking Agency are in `corpus/sources/rs--finance.md`.
@@ -106,3 +106,66 @@ Left out, with the reason:
 
 For the search: the ombudsman's rules 76/17 čl. 3 let a user turn to the ombudsman when the provider has not answered within 30 days;
 since 1/23 a bank has 15 days (4/18 čl. 6 st. 7). The ombudsman's rules were not changed.
+
+## Foreign exchange: the law and its by-laws (MH-3147)
+
+Read on 2027-01-01. Recipe: `scripts/corpus/rs_foreign_exchange.py` (`--offline`, `--only KEY`), notes of the acts in
+`rs_foreign_exchange_notes.py`.
+
+| Act (`corpus/rs/…`) | Gazette | Source | Status |
+|---|---|---|---|
+| `zakon-o-deviznom-poslovanju` | 96/03, 123/06, 92/09, 20/14, 20/18, 107/24 | National Assembly | **Ingested in part** (48 of the law's articles, 5 of them deleted) |
+| `uredba-o-fizickom-prenosu-gotovine` | 20/26 (10. 3. 2026) | Tax Administration, `…/2026/03/Uredba-o-fizickom-prenosu-gotovine.pdf` (text layer) | **Ingested**, without the forms |
+| `uredba-o-uslovima-za-otvaranje-deviznog-racuna-u-inostranstvu` | 92/15, 66/16, 29/21, 25/22 | the same, `…/2025/07/`: `1-.pdf`, `2-1.pdf`, `3-1.pdf`, `4.pdf` (scans) | **Ingested**, amendments applied |
+| `odluka-o-placanju-i-naplati-u-efektivnom-stranom-novcu-…` | 46/15 (12. 6. 2015) | the same, `…/2025/07/Scan23072025.pdf` (scan) | **Ingested** |
+| `pravilnik-o-izvjestavanju-o-kreditnim-poslovima-sa-inostranstvom` | 5/26 (22. 1. 2026) | the same, `…/2026/01/Scan29012026.pdf` (scan) | **Ingested**, without the forms |
+
+**A source for gazette pages**: the RS Tax Administration, which controls foreign exchange dealings since 107/24, posts the gazette pages of the
+by-laws at <https://poreskaupravars.org/propisi-o-deviznom-poslovanju-2/> (files under `/wp-content/uploads/`). It posts the law nowhere.
+
+**The law: what was found.** <https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni?combine=deviznom> has the five amending laws
+(123/06 and 92/09 as web pages, the others as zips), not the law of 2003. The Government's bill that became 107/24 (`/la/akti/zakoni-u-proceduri/`,
+`pr_zak_o_izmj_i_dop_zak_o_deviznom_posl.zip`) has an annex with every article the bill changed, printed whole with the changes in it. The
+annex and the articles the amending laws write whole give 43 articles in force.
+
+**The law: unavailable.** Čl. 1, 5, 6, 8, 12, 17, 20–23, 25–32, 34–39, 42, 43, 47, 49, 52, 55, 56 and 61–66. Searched for 96/03 or an official
+consolidated text:
+
+- the National Assembly's lists of adopted laws and of bills, and the draft of 2024 (`nc_zakon_o_izmj_i_dop_zakona_o_deviznom_poslovanju_0.zip`, the same annex);
+- the Ministry of Finance on `vladars.rs` and `vladars.net` (search engines show an unofficial consolidated text and the gazette page `…/DeviznoPoslovanje/PublishingImages/Pages/Obavljanje_mjenjackih_poslova/96-03.pdf`): no answer from this host nor from the web fetch tool, six addresses;
+- the Wayback Machine (429 on four tries) and Common Crawl (no answer): not repeated;
+- the Tax Administration's and the Banking Agency's pages of laws and by-laws, the gazette's own site, and ten web searches by title, number and words of
+  the law: only copies of law offices and commercial databases, which are not sources here.
+
+To try again: the two Ministry addresses, when `vladars.rs` answers.
+
+**Repealed, not ingested** (gazette pages on the same site, `…/2025/07/`): the decree on carrying foreign cash, KM, cheques and securities 16/05
+(`2005-1.pdf`), 15/07 (`2.pdf`), 46/17 (`3.pdf`), replaced by 20/26 čl. 14, which the issue did not know; the rulebook on credit reports 84/14
+(`1-1.pdf`), 42/18 (`2-3.pdf`), replaced by 5/26 čl. 12; the decision on exchange offices 7/04 (`1.pdf`), 112/09 (`2-2.pdf`), 33/14 (`3-2.pdf`), whose
+place the Agency's decision 113/25 took when čl. 33a changed (12. 12. 2025). No text repealing 7/04 was seen.
+
+**Not found as text**: the decision on set-off, assignment and pledge of claims in concession projects 32/12 and the decision 33/14 that
+repealed the general one on set-off; the rulebook on supervision of foreign exchange dealings 28/04, 95/07. Only their titles are known, from
+the gazette's tables of contents. No act under čl. 7 st. 9, 19 st. 10 or 19g st. 3 is listed there.
+
+**Other bodies' acts**: the Banking Agency's decisions on exchange offices (113/25 with 92/26, tariff 9/26) belong to MH-3161. The Council of
+Ministers' decision on permits for taking funds out of BiH 22/98 and its amendment 48/25, which the Tax Administration also posts
+(`…/2025/07/BiH-1.pdf`, `BiH-2.pdf`, `…/2025/11/SLUZBENI-GLASNIK-BIH-izmjena-odluke-o-iznosenju-sredstava.pdf`), are state acts: parked.
+
+**Amendments**: the tables of contents of Službeni glasnik RS 2003–2026 (`gazette_toc.py --gazette rs`) list no act amending 20/26, 46/15 or 5/26 and
+none on 92/15 after 25/22. Issues whose contents could not be read are not covered.
+
+**Leads seen while reading** (for the candidate search; none examined):
+
+- Decision 46/15 tač. XVI fines cash payments against it 5,000 to 10,000 KM; the law's čl. 60a tač. 2 fines cash used against the
+  Government's rules 5,000 to 20,000 KM. The same for the responsible person (1,500 to 3,000 against 2,500 to 10,000) and the entrepreneur.
+- Decree 92/15 čl. 7 st. 2 and decision 46/15 tač. XV name the Republički devizni inspektorat; the law gives control to the Tax Administration.
+- Decree 20/26 čl. 3 makes 10,000 EUR or more declarable, čl. 10 lets a non-resident take out up to 10,000 EUR; the forms threaten
+  sanctions for an incomplete declaration, as čl. 60 tač. 42 of the law does.
+- The law's čl. 60 has no tač. 38, tač. 22 fines only čl. 19g st. 2, and čl. 60a tač. 2 speaks of foreign cash, while čl. 3 st. 2 now also covers KM.
+- Rulebook 5/26 čl. 4 cites 'član 2. stav 1. tačka 14)' of the law, which has no paragraphs there.
+- The law's čl. 2 tač. 1 counts residents of all of BiH, the decree 20/26 čl. 5 gives the permit to residents living in RS.
+
+Follow-ups: norm extraction MH-3451, candidate search MH-3452.
+
+**Technique**: the scans have no text layer; pdf.js decodes their JBIG2 and JPEG images, which were then written out as PNG strips and read.
