@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00579",
+  "category": "repeated_word",
+  "act": "fbih/uredba-o-kriterijima-i-nacinu-vodjenja-nadzora-nad-poslovanjem-razvojne-banke-federacije-bosne-i-hercegovine",
+  "article": "čl. 42",
+  "quote": "obuhvataju obuhvataju",
+  "target": "'obuhvataju' twice",
+  "word": "obuhvataju",
+  "paragraph": 1,
+  "offset": 100,
+  "evidence": "'obuhvataju obuhvataju' in čl. 42, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihUredbaOKriterijimaINacinuVodjenjaNadzoraNadPoslovanjemRa.lint_00579",
+  "found_in": "MH-3153"
+ },
+ {
+  "id": "LINT-00580",
+  "category": "repeated_word",
+  "act": "fbih/uredba-o-kriterijima-i-nacinu-vodjenja-nadzora-nad-poslovanjem-razvojne-banke-federacije-bosne-i-hercegovine",
+  "article": "čl. 170",
+  "quote": "koje koje",
+  "target": "'koje' twice",
+  "word": "koje",
+  "paragraph": 1,
+  "offset": 148,
+  "evidence": "'koje koje' in čl. 170, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihUredbaOKriterijimaINacinuVodjenjaNadzoraNadPoslovanjemRa.lint_00580",
+  "found_in": "MH-3153"
+ }
+]

@@ -38,13 +38,15 @@ CORPUS = ROOT / "corpus"
 AMENDMENTS = ROOT / "scripts" / "corpus" / "amendments"
 
 # The banking and AML bylaws (MH-118, MH-321 to MH-324, MH-1882, MH-3128,
-# MH-3139): they must carry `validity` (MH-358).
+# MH-3139, MH-3153): they must carry `validity` (MH-358).
 REQUIRED = [
     "state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
     "state/uputstvo-o-primjeni-ciljanih-i-proporcionalnih-mjera-prema-rizicnim-neprofitnim-organizacijama-s-ciljem-"
     "sprecavanja-zloupotrebe-neprofitnih-organizacija-za-finansiranje-teroristickih-aktivnosti",
     "fbih/metodologija-agencije-za-bankarstvo-federacije-bosne-i-hercegovine-za-odredjivanje-minimalnog-"
     "zahtjeva-za-kapitalom-i-prihvatljivim-obavezama-banke",
+    "fbih/uredba-o-kriterijima-i-nacinu-vodjenja-nadzora-nad-poslovanjem-razvojne-banke-federacije-bosne-i-"
+    "hercegovine",
     "fbih/odluka-o-minimalnim-zahtjevima-za-kapitalom-i-prihvatljivim-obavezama-banke",
     "fbih/odluka-o-osnivanju-banke-za-posebne-namjene",
     "fbih/odluka-o-osnivanju-uslovima-i-nacinu-davanja-saglasnosti-drustvu-za-upravljanje-imovinom",

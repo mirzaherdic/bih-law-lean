@@ -1,4 +1,4 @@
-# Sources: Federation of BiH: the Banking Agency's acts on credit, customers, risks and supervision
+# Sources: Federation of BiH: the Banking Agency's acts on credit, customers, risks and supervision; factoring; the Development Bank
 
 Part of `corpus/sources/fbih.md`, which names the other parts. Earlier banking acts: `corpus/sources/fbih--business.md`.
 
@@ -82,3 +82,23 @@ Read on 2027-01-01. Recipe: `scripts/corpus/fbih_financial_services.py` (`--only
 - **Act lists** (`gazette_toc.py --gazette fbih`, 2006–2026, titles with microcredit, leasing, financial services): no other amending law. Not conclusive: 2012/072, 2018/090, 2019/059, 2019/061, 2022/004, 2022/005.
 - **Not available**: gazette pages of 31/14, 59/06, 85/08, 39/09, 65/13, 104/16 and 36/26 (subscription); an official consolidated text of any of the three laws; the Government register's page of 31/14.
 - **Next**: the Agency's decisions under these laws in MH-3160; norms in MH-3447, then the candidate search in MH-3448.
+
+## Factoring and the Development Bank (MH-3153)
+
+Read on 2027-01-01. Recipe: `scripts/corpus/fbih_factoring_development_bank.py` (`--compare` prints the word differences between the sources).
+
+| Act (folder in `corpus/fbih/`) | Gazette | Text used | SHA-256 | Status |
+|---|---|---|---|---|
+| `zakon-o-faktoringu` | 14/16 (24. 2. 2016), 74/20 (16. 10. 2020) | Ministry of Finance, unofficial consolidated Word file, linked on fmf.gov.ba/Content/Read/zakoni (`/Content/Open/100789?n=Zakon_o_faktoringu.docx`; the server wants that page as Referer) | `f5dea4b062b41851f295e7214791920c580e39460f4c57a37f824ff80fbe90d2` | **Ingested** (106) |
+| `zakon-o-razvojnoj-banci-federacije-bosne-i-hercegovine` | 37/08 (26. 6. 2008) | fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/15bos.htm | `707296663cbeb1952f065e6952db2ecb59d2975b44566a713a1fbb086609c87f` | **Ingested** (40) |
+| `uredba-o-kriterijima-i-nacinu-vodjenja-nadzora-nad-poslovanjem-razvojne-banke-federacije-bosne-i-hercegovine` | 96/26 (9. 12. 2026) | fba.ba, 'Zakoni' → 'Razvojna banka FBiH': PDF of the gazette's own pages, text layer (`/upload/docs/uredba_o_kriterijima_i_nacinu_vodenja_nadzora_nad_poslovanjem_razvojne_banke_federacije_bosne_i_hercegovine_V1Q.pdf`; `banking_bylaws.fetch`) | `5b3a51a2b120e2c33f9efa3617070ae3862b58189c68721a0a28e29eccccdc7d` | **Ingested** (219) |
+
+- **Official consolidated text**: none found for the factoring law. Compared with the register's pages of 14/16 (`/2016/zakoni/1.html`) and 74/20 (`/2020/Zakoni/12.htm`): what differs is what 74/20 changed, and five damaged places of the register.
+- **Development Bank law**: the register, the PDF on rbfbih.ba and the Ministry's Word file agree but for the misprints listed in `meta.json`.
+- **Decree**: every word of the PDF's text layer is in `articles.jsonl` but the masthead, the title and the signature (checked by program). The formula of čl. 53 is a picture, read on a rendering. Čl. 1 to 52 and 55 to 67 were read through; the rest was checked by program only (order of articles, paragraphs and points; broken lines).
+- **Old decree, not ingested**: 57/08 (10. 9. 2008), 77/08 (3. 12. 2008), 62/10, 59/14 (23. 7. 2014), repealed by 96/26 čl. 218. The Ministry of Finance still links its consolidated Word file, the bank's site the text of 57/08.
+- **Searched for 96/26 without result** before fba.ba: the Government's register of decrees 2026, the Ministry's and the bank's pages, ohr.int, the Government's session pages.
+- **Act lists** 2008 to 2026 (`gazette_toc.py --gazette fbih`, titles with FAKTORING or RAZVOJN; 101 issues of 2026 listed): no other amendment, correction or repeal. Not conclusive: 2012/072, 2018/090, 2019/059, 2019/061, 2022/004, 2022/005. 62/10 is known only from 96/26 čl. 218 and the Ministry's title.
+- **Not ingested here**: the Agency's decisions under the factoring law, 70/16 (nine, 7. 9. 2016), 104/16, 90/17, 46/18, 69/19, 22/20, 25/20, 92/25 (MH-3160); the reporting forms the decree names in čl. 214, which the gazette does not print with it.
+- **Lint**: LINT-00576, LINT-00577 (Development Bank law čl. 10 st. 4 cites points of st. 1; the list is in st. 3), LINT-00579, LINT-00580 (a word printed twice, decree čl. 42, 170): read, as printed.
+- **Next**: norms in MH-3459 (the laws) and MH-3460 (the decree), then the candidate search in MH-3461.

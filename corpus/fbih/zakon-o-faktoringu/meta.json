@@ -1,0 +1,35 @@
+{
+  "title": "Zakon o faktoringu",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 14/16, 74/20",
+  "source_urls": [
+    "https://www.fmf.gov.ba/Content/Open/100789?n=Zakon_o_faktoringu.docx",
+    "https://www.fmf.gov.ba/Content/Read/zakoni",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/1.html",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2020/Zakoni/12.htm"
+  ],
+  "fetched_at": "2027-01-01T17:24:45Z",
+  "consolidated": true,
+  "articles": 106,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 14/16, amended by 74/20. Text: the Federal Ministry of Finance's unofficial consolidated text ('prečišćena neslužbena verzija'), a Word file. Not an official consolidated text; the gazette pages were not read.",
+    "Checked (--compare, MH-3153) word by word against the Government's register of laws, which has 14/16 and 74/20 as published: the two texts differ only by what 74/20 changed and by five places where the register's copy is damaged (four words run together or capitalised, and čl. 55 st. 4, where it lacks the words 'na rok od tri mjeseca, ako je to nužno zbog osiguranja'; the register's Croatian page has them).",
+    "74/20 (in force on the eighth day after publication), read on the register's page and found in the text in full: čl. 11 st. 2 (the seller transfers 'iznos tražbine u visini isplaćenog avansa uvećan za kamatu', before 'razliku između tražbine i isplaćenog avansa umanjenog za kamatu … i naknade faktora'); new čl. 24a; čl. 102 st. 2 and 3 (appeal to the Agency's Drugostepena komisija; before, no appeal but an administrative dispute). It did not change čl. 39 st. 6, by which the decision on the licence is final and open to an administrative dispute.",
+    "Repaired: the title of čl. 24a, 'faaktoringa' in the Ministry's file, 'faktoringa' in 74/20 čl. 2.",
+    "As published: čl. 2 opens with a sentence outside the numbered paragraphs; čl. 14 st. 6 and čl. 15 st. 2 take the persons who may contract from čl. 2 st. 1, which defines factoring (the business entities are in st. 13); čl. 100 st. 1 c) cites čl. 96 st. 1 for the inspection of books that čl. 95 st. 3 provides; čl. 17 st. 2 'o kojoj' for the factor of whom the buyer was told; čl. 39 st. 4 tač. 10 has an unnumbered line under it.",
+    "Act lists of Službene novine Federacije BiH 2008 to 2026 (gazette_toc.py --gazette fbih, MH-3153, titles with FAKTORING or RAZVOJN; the 101 issues of 2026 listed on 2027-01-01 included): 74/20 is the only amending law; no correction and no repeal. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive. A draft of further amendments was reported in October 2026 and is not law. The Agency's bylaws under the law (70/16 and later) are listed in corpus/sources/fbih--banking.md."
+  ],
+  "published": {
+    "issue": "14/16",
+    "date": "2016-02-24",
+    "source": "act list of Službene novine FBiH 14/16 on sluzbenilist.ba (gazette_toc.py, MH-3153)"
+  },
+  "consolidation": {
+    "status": "unofficial",
+    "by": "Federal Ministry of Finance",
+    "by_bs": "Federalno ministarstvo finansija",
+    "label": "prečišćena neslužbena verzija",
+    "evidence": "the Federal Ministry of Finance's unofficial consolidated text ('prečišćena neslužbena verzija')"
+  }
+}
