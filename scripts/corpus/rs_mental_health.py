@@ -32,8 +32,6 @@ NOTES = [
     "Kept as printed: wrong references ('stava 2.' in čl. 17 st. 2, 'stava 5.' in čl. 42 st. 5, 'člana 26.' in čl. 42 st. 2 tač. 3 and in čl. 66, where čl. 25 lists the health workers), and čl. 63 st. 1 tač. 11, which fines a legal person "
     "that 'zabrani druge radnje koje su suprotne ovom zakonu'.",
 ]
-PARTIAL = ("MH-2783: only the provisions on admission, detention or placement without consent, withdrawal of consent, release, the reference to other laws and the final provisions (čl. 8, 24, 29 to 35, 43, 67, 68) have norms, for the "
-           "comparison with the law on non-contentious procedure; the rest of the act was read, not extracted.")
 
 
 def main() -> int:
@@ -58,7 +56,6 @@ def main() -> int:
     meta["published"] = {"issue": "67/20", "date": "2020-07-10",
                          "source": "act list of Službeni glasnik Republike Srpske 67/20 on online.slglasnik.org (gazette_toc.py, MH-2783: '067/2020 [10. јул 2020.]')"}
     meta["notes"] = NOTES
-    meta["norms_partial"] = PARTIAL
     path.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     return 0
 

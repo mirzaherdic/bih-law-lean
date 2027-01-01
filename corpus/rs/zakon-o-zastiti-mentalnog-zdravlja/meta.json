@@ -27,6 +27,5 @@
     "The DOCX keeps the numbers of most list items, of the paragraphs of čl. 11 and 12 and of the first section title of GLAVA IV as Word list numbering; they are written into the text (fetch_act.py --word-numbering). Every line of the source was then found in the split text and every list runs 1, 2, 3, … without a gap.",
     "Amendments: the act lists of Službeni glasnik Republike Srpske 2020 to 2026 (gazette_toc.py --match MENTALN, read 2026-12-28) name no act that amends it. Issues that list no act and whose PDF was not conclusive: 2020/113, 2021/003, 2022/116, 2024/074, 2024/104.",
     "Kept as printed: wrong references ('stava 2.' in čl. 17 st. 2, 'stava 5.' in čl. 42 st. 5, 'člana 26.' in čl. 42 st. 2 tač. 3 and in čl. 66, where čl. 25 lists the health workers), and čl. 63 st. 1 tač. 11, which fines a legal person that 'zabrani druge radnje koje su suprotne ovom zakonu'."
-  ],
-  "norms_partial": "MH-2783: only the provisions on admission, detention or placement without consent, withdrawal of consent, release, the reference to other laws and the final provisions (čl. 8, 24, 29 to 35, 43, 67, 68) have norms, for the comparison with the law on non-contentious procedure; the rest of the act was read, not extracted."
+  ]
 }

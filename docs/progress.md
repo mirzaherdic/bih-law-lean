@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3107 · Three laws on persons with mental disorders extracted in full: FBiH 221 norms, RS 234, Brčko 215 (529 more than before); their fines are now prohibitions, one per item; search filed as MH-3404
 - 2026-12-30 · MH-3106 · FBiH law on protection from infectious diseases (29/05): 316 norms, all 74 articles, coverage complete; search MH-3403
 - 2026-12-30 · MH-3105 · Surveyed the health insurance bylaws of seven cantons; Central Bosnia's insurance law and West Herzegovina's five institution laws found readable, 9 ingest issues filed
 - 2026-12-30 · MH-3104 · Sarajevo Canton health insurance: decree on medical devices 22/20 with its six amendments (77 articles), sick pay 42/24 and 25/20, rehabilitation 32/21, waiting lists 36/22 with 40/22, treatment in the other entity 52/24, control of devices 53/18 ingested; LINT-00560. Not found: working time 32/21, 23/23, 30/25, contracting 1/24, 41/19. Follow-ups MH-3390, MH-3391, MH-3392, MH-3393.

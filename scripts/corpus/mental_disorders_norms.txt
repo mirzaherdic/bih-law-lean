@@ -1,18 +1,119 @@
-# Norms on detention and involuntary placement in the FBiH, Brčko and RS laws on persons with mental disorders, written by hand after reading each article (MH-2456; RS: MH-2783).
-# cite | modality | addressee | action | conditions | values | quote | refs; codes: mental_disorders_norms.py.
+# Norms of the FBiH, Brčko and RS laws on persons with mental disorders, written by hand after reading each article (MH-2456; RS: MH-2783; whole acts: MH-3107).
+# cite | modality | addressee | action | conditions | values | quote | refs; '! cite | c | note': review record; codes: mental_disorders_norms.py.
 @ fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama
+1 | d | LAW | lays down the basic principles, the organisation and carrying out of protection, and the conditions for measures and treatment towards persons with mental disorders
+2 | d | protection and improvement of the health of persons with mental disorders | (item 1) is achieved by enabling suitable diagnosis and treatment | | | 1. omogućavanjem
+2 | d | protection and improvement of the health of persons with mental disorders | (item 2) is achieved by scientific research in the field, and by protecting the persons from medical or scientific research without their consent or that of their representatives | | | 2. znanstvenim
+2 | d | protection and improvement of the health of persons with mental disorders | (item 3) is achieved by including the persons in educational programmes of the mental health institution or of another institution where they are placed | | | 3. uključivanjem
+2 | d | protection and improvement of the health of persons with mental disorders | (item 4) is achieved by recovery through inclusion in the family, work and social environment, respecting the person's choice whenever possible | | | 4. oporavkom
+2 | d | protection and improvement of the health of persons with mental disorders | (item 5) is achieved by training the persons engaged in their protection | | | 5. izobrazbom
+2 | d | protection and improvement of the health of persons with mental disorders | (item 6) is achieved by the association of the persons to realise their rights | | | 6. udruživanjem
+3 | d | osoba sa duševnim smetnjama (person with mental disorders) | is a mentally ill person, a person with a mental disorder, an insufficiently mentally developed person, a person addicted to alcohol or drugs, or a person with other mental disorders | | | 1. Osoba
+3 | d | osoba sa težim duševnim smetnjama (person with severe mental disorders) | is a person with such disorders who cannot understand the meaning of his or her conduct or control his or her will, or in whom these abilities are so reduced that psychiatric help is necessary | | | 2. Osoba
+3 | d | ustanova za mentalno zdravlje (mental health institution; in the text: health institution) | is a health institution providing specialist-consultative and hospital care in psychiatry, founded under the Law on Health Care (46/10) | | | 3. Ustanova | Zakon o zdravstvenoj zaštiti (Službene novine FBiH 46/10)
+3 | d | psihijatar (psychiatrist) | is a doctor of medicine specialised in psychiatry or neuropsychiatry | | | 4. Psihijatar
+3 | d | dijete (child) | is a person under 14 years of age | | age_years_max=14 | 5. Dijete
+3 | d | maloljetna osoba (minor) | is a person over 14 who has not turned 18 and has not acquired legal capacity | | age_years_min=14; age_years_max=18 | 6. Maloljetna
+3 | d | liječnički postupak (medical procedure) | is a form of treatment, a diagnostic procedure, admission and placement in a health institution for diagnosis and treatment, inclusion in its educational programmes, and research on the protection of the health of persons with mental disorders | | | 7. Liječnički
+3 | d | prijem u zdravstvenu ustanovu (admission) | is the procedure from the person's arrival or being brought for examination or treatment until the decision on voluntary placement, detention or release | | | 8. Prijem
+3 | d | pristanak (consent) | is the freely given agreement of the person to a certain medical procedure, based on suitable knowledge of its purpose, nature, consequences, benefits and dangers and of other possible treatment | | | 9. Pristanak
 3 | d | dobrovoljni smještaj (voluntary placement) | is the placement of a person with mental disorders in a health institution with his or her consent | | | 10. Dobrovoljni smještaj
 3 | d | prisilno zadržavanje (detention) | is the placement of a person with severe mental disorders in a health institution from the psychiatrist's decision to detain without consent until the court's decision on involuntary placement | | | 11. Prisilno zadržavanje
 3 | d | prisilni smještaj (involuntary placement) | is the placement of a person with severe mental disorders in a health institution without his or her consent, or of a child, a minor or a person deprived of legal capacity without the consent of the legal representative, under the conditions and procedure of chapter V | | | 12. Prisilni smještaj
+4.1 | p | PERSON | have his or her health protected and improved (right)
+4.2 | p | PERSON | have equal conditions of treatment as any other person receiving health care (right)
+4.3 | x | any person | restrict the freedoms and rights of a person with mental disorders | except by law, where it is necessary to protect the health or safety of that person or of others
+5.1 | o | any person | protect and respect the dignity of persons with mental disorders in all circumstances | the text names no actor
+5.2 | p | PERSON | be protected from any form of ill-treatment and from degrading treatment (right)
+5.3 | x | any person | put a person with mental disorders in an unequal position because of the disorder | the text names no actor | | Osobe sa duševnim...duševne smetnje.
+5.3 | d | special measures to protect the rights or improve the health of persons with mental disorders | are not regarded as unequal treatment | | | Posebne mjere
+5.4 | o | any person | protect persons with mental disorders also from gender-based violence, harassment and sexual harassment, under the Law on Gender Equality in BiH | the text names no actor | | | Zakon o ravnopravnosti spolova u Bosni i Hercegovini
+5a.1 | o | institution where the person died | have an autopsy carried out, in accordance with the law | a person with mental disorders has died, in whatever institution; the text names no actor
+5a.2 | o | canton of the deceased person's permanent or temporary residence (kanton) | bear the costs of the autopsy from its budget | the case of st. 1 | | | čl. 5a st. 1
+6 | o | H | organise the treatment so that it restricts the person's freedom and rights, causes physical and mental discomfort and offends personality and dignity as little as possible | the text names no actor
+7 | o | psychiatrists and other health workers (psihijatri i drugi zdravstveni radnici) | give voluntary cooperation in treatment, and respect for the person's wishes and needs, precedence over coercive measures
+8.1 | x | H; health workers | examine the person or submit the person to a medical procedure without his or her written consent | the person can understand the nature, consequences and danger of the proposed procedure and on that basis decide and express his or her will; the text names no actor
+8.2 | o | doctor of medicine (doktor medicine); P | establish the person's ability to consent at the time of the decision and issue a written certificate of it | | | Sposobnost osobe...pisanu potvrdu.
+8.2 | o | doctor of medicine (doktor medicine); P | place the certificate in the medical file | the text names no actor | | Ova se potvrda...dokumentaciju.
+8.2 | p | PERSON | require that a person he or she trusts be present when consent is given | the person can consent (st. 1) | | Osoba iz stava 1. | čl. 8 st. 1
+8.3 | x | H; health workers | submit the person to a medical procedure that is not in his or her best interest | the person is not able to consent, because at that time he or she cannot understand the nature, consequences or danger of the procedure, or cannot decide or express free will; the text names no actor
+8.4 | x | H; health workers | examine a child or minor or submit the child or minor to a medical procedure without the consent of the legal representative | the child or minor is not able to consent; the text names no actor | | Dijete ili...zakonskog zastupnika.
+8.4 | o | H; health workers | take the minor's opinion into account according to age and maturity | the text names no actor | | Mišljenje maloljetnika
+8.5 | x | H; health workers | examine an adult or submit an adult to a medical procedure without the consent of the legal representative, or, if there is none, of the commission for the protection of persons with mental disorders at the institution | the adult is not able to consent; the text names no actor
+8.6 | o | P | give the persons who consent under st. 4 and 5 the information owed to the person with mental disorders when he or she consents, under the same conditions | | | | čl. 8 st. 4; čl. 8 st. 5
+8.7 | p | PERSON; legal representative; COM | withdraw the consent of st. 1, 4 or 5 at any time | | | Pristanak iz...trenutku. | čl. 8 st. 1; čl. 8 st. 4; čl. 8 st. 5
+8.7 | o | H; health workers | explain to the person who withdraws consent the consequences of ending the medical procedure | the text names no actor | | Osobi koja povlači
+8.8 | d | waiver of the right to give consent by a person with mental disorders | has no legal effect
+9.1 | p | H; health workers | carry out a medical procedure without seeking the consent of čl. 8 | obtaining it would directly endanger the person's life or threaten serious and direct danger of graver harm to health; the text names no actor | | Traženje pristanka...zdravlja. | čl. 8 st. 1; čl. 8 st. 4; čl. 8 st. 5
+9.1 | x | H; health workers | continue the medical procedure without consent after the danger has ended | the text names no actor | | Liječnički postupak može
+9.2 | c | head of ward in the health institution (šef odjela); psychiatrist authorised by the head of ward | decide on the necessity and urgency of the medical procedure | | | Šef odjela...liječničkog postupka.
+9.2 | o | head of ward in the health institution (šef odjela); psychiatrist authorised by the head of ward | inform the person's legal representative of the procedure without delay | the person has a legal representative; the text names no actor | | O tom postupku
+9.3 | p | H | examine the person or submit the person to a medical procedure without his or her consent | the person has severe mental disorders and is involuntarily placed; the procedure treats the disorders for which the person was placed; without it grave damage to the person's health would occur; the text names no actor
+9.4 | o | H; health workers | explain the possible treatment to the person and include the person in planning it, as far as possible | the procedure is carried out without the person's consent under čl. 8 st. 4 and 5 or čl. 9 st. 2 and 3; the text names no actor | | | čl. 8 st. 4; čl. 8 st. 5; čl. 9 st. 2; čl. 9 st. 3
 10.1 | c | C | decides on every involuntary placement without consent
 10.2 | d | LAW | procedures under this Law are urgent
 10.3 | o | H | inform the commission for the protection of persons with mental disorders of every case of deprivation of liberty | the case is one of st. 1
+11.1 | p | PLACED | (item 1) be informed of his or her rights and duties at admission, and later on express request, and be instructed how to realise them (right) | | | 1. biti
+11.1 | p | PLACED | (item 2) be informed of the reasons and aims of the placement and of the purpose, nature, consequences, benefits and dangers of the proposed treatment and of other possible treatment (right) | | | 2. biti
+11.1 | p | PLACED | (item 3) take part in planning and carrying out his or her treatment, recovery and resocialisation (right) | | | 3. radno
+11.1 | p | PLACED | (item 4) be educated under a suitable general or special curriculum (right) | | | 4. obrazovati
+11.1 | p | PLACED | (item 5) receive a money compensation for work in occupational therapy from which the institution earns income (right) | | | 5. na novčanu
+11.1 | p | PLACED | (item 6) complain directly to the director or the head of ward about treatment, diagnosis, release and breach of rights and freedoms (right) | | | 6. podnositi
+11.1 | p | PLACED | (item 7) file requests, objections, appeals and other remedies with courts and administrative bodies, without supervision or restriction (right) | | | 7. postavljati
+11.1 | p | PLACED | (item 8) consult in private, at his or her own cost, a doctor or an attorney of his or her choice (right) | | | 8. savjetovati
+11.1 | p | PLACED | (item 9) associate with other persons in the institution and receive visits (right) | | | 9. družiti
+11.1 | p | PLACED | (item 10) send and receive post, parcels and magazines and telephone, at his or her own cost, without supervision or restriction (right) | | | 10. o svom
+11.1 | p | PLACED | (item 11) keep objects for personal use (right) | | | 11. posjedovati
+11.1 | p | PLACED | (item 12) take part in religious activities of his or her choice, within the possibilities of the institution (right) | | | 12. sudjelovati
+11.1 | p | PLACED | (item 13) vote in accordance with the law (right) | | | 13. da glasa
+11.2 | o | H | enter the information of st. 1 items 1 and 2 in the person's medical file | the text names no actor | | | čl. 11 st. 1
+11.3 | p | family members or other persons acting in the person's interest | realise in the person's name the rights of st. 1 items 1, 2, 3, 5, 6 and 7 | | | | čl. 11 st. 1
+11.4 | p | C | restrict the rights of st. 1 items 9, 10 and 11 | on a reasoned proposal of the health institution; there is reasonable suspicion that the person is trying to obtain a weapon or drugs or is arranging an escape or an offence, or the person's state of health requires it | | Prava iz stava 1....stanje osobe. | čl. 11 st. 1
+11.4 | o | H | enter the data on the restriction in the medical file | the text names no actor | | Prednji podaci
+12.1 | o | H | provide the necessary treatment in a suitable institution in the place of the person's permanent residence, failing that of temporary residence, failing that where the person was found, and if that place has no institution, in the nearest one | treatment in a health institution is necessary; the text names no actor
+12.2 | p | H | provide the treatment in an institution that does not meet the conditions of st. 1 | the person or the legal representative gave written consent under čl. 8 st. 1, 4 and 5, or the persons entitled to consent asked for it in writing; the text names no actor | | | čl. 8 st. 1; čl. 8 st. 4; čl. 8 st. 5; čl. 12 st. 1
+12.3 | o | H | carry out the psychiatric treatment of children and minors on a ward for children and youth separate from the wards for adults
+13 | o | H | treat an insufficiently mentally developed person in institutions or wards adapted to the special needs of such persons | the person lacks the mental abilities to be included in treatment as other persons with mental disorders; the text names no actor
+14.1 | o | H | organise and carry out the psychiatric treatment of children with behavioural disorders, of children with bodily or mental damage or mental illness, and of persons with bodily or mental damage or illness
 14.2 | d | LAW | involuntary placement of the persons of st. 1 (children with behavioural disorders, persons with bodily or mental damage or illness) follows this Law
+! 15.1 | c | the conditions of the norm hold all five items a) to e)
+15.1 | x | H; health workers | apply electrostimulation (EST) or hormonal treatment without all the conditions being met | allowed only if: a) the person consented in writing or, if unable, the persons of čl. 8 st. 4 and 5 did; b) a second psychiatrist gave a positive opinion on the need and consequences; c) all other methods of treatment were exhausted before; d) the methods are necessary for the person's treatment; e) no negative side effects are expected; the text names no actor | | | čl. 8 st. 4; čl. 8 st. 5
+15.2 | p | H | apply electrostimulation (EST) treatment without the consent of the person or of the persons of čl. 8 st. 4 and 5 | the person has severe mental disorders and is detained or involuntarily placed; the commission at the institution approves; the other conditions of st. 1 are met; the text names no actor | | | čl. 8 st. 4; čl. 8 st. 5; čl. 15 st. 1
+15.3 | o | H | enter the treatment of st. 1 and 2 in the medical file, with the written consent and the opinion of the second doctor | the text names no actor | | | čl. 15 st. 1; čl. 15 st. 2
+15.4 | x | any person | apply psychosurgery, castration or sterilisation | the text names no actor
+! 16.1 | c | the conditions of the norm hold all five items a) to e)
+16.1 | p | H | carry out clinical trials of medicines on persons with mental disorders under čl. 50 to 56 of the state law on medicines | a) the research concerns treatment of the mental disorder the person shows; b) the presumed danger is not disproportionate to the benefit; c) the BiH Agency for Medicines and Medical Devices approved the trial; d) the persons were informed of their rights and legal protection and are additionally insured; e) the persons gave written consent; the text names no actor | | | Zakon o lijekovima i medicinskim sredstvima (Službeni glasnik BiH 58/08), čl. 50 do 56
+16.2 | p | H | carry out clinical trials of medicines on persons with mental disorders who are not able to consent | the conditions of st. 1 are met; the persons of čl. 8 st. 4 and 5 gave written consent; the text names no actor | | | čl. 8 st. 4; čl. 8 st. 5; čl. 16 st. 1
+16.3 | p | person who gave the consent of čl. 16 st. 1 or 2 | withdraw the written consent at any time | | | | čl. 16 st. 1; čl. 16 st. 2
+16.4 | o | producer who supplied the medicines for the trial (proizvođač) | pay for the additional insurance of the trial subjects | | | | čl. 16 st. 1 tač. d
+17.1 | o | CARER | keep as a professional secret everything they learn or notice in the course of that activity
+17.2 | x | CARER | disclose what they learned or noticed about mentally ill persons without the consent of those persons or their legal representative | the cases of st. 3 are excepted | | | čl. 17 st. 1
+17.3.a | p | CARER | disclose without consent, to another psychiatrist or doctor of medicine, what they learned | it is necessary to give the person medical help
+17.3.b | p | CARER | disclose without consent, to officials of centres for social work and other administrative bodies, what they learned | it is necessary for those officials to act on the person within their powers; the person is not able to consent; there is no reason to believe that the person would oppose the disclosure
+17.3.c | p | CARER | disclose without consent what they learned | it is necessary in the general interest or in an interest of another person that outweighs keeping the secret
+17.4 | x | CARER; recipients of the data | disclose more data than the purposes of st. 3 require, or use the data for other purposes than those they were given for | the text names no actor | | | čl. 17 st. 3
+17.5.a | d | interest outweighing the secret (opći interes ili interes važniji od čuvanja tajne) | is disclosing that the person is preparing an offence punishable by five years of prison or more | | prison_years_min=5 | | čl. 17 st. 3
+17.5.b | d | interest outweighing the secret (opći interes ili interes važniji od čuvanja tajne) | is the detection or trial of the gravest offences | it would be considerably slowed or made impossible without disclosing the protected data | | | čl. 17 st. 3
+17.5.c | d | interest outweighing the secret (opći interes ili interes važniji od čuvanja tajne) | is the protection of public health and safety | | | | čl. 17 st. 3
+17.5.d | d | interest outweighing the secret (opći interes ili interes važniji od čuvanja tajne) | is preventing another person's exposure to direct and serious danger to life or health | | | | čl. 17 st. 3
+17.6 | o | psychiatrist and doctor of medicine of čl. 17 st. 1; officials of čl. 17 st. 3 | keep everything about the person as a professional secret (psychiatrist, doctor) or an official secret (officials) | | | | čl. 17 st. 1; čl. 17 st. 3
+17.7 | o | authors of lectures and scientific journals using clinical and other material | conceal the identity of the persons with mental disorders spoken of | the text names no actor
+18.1 | x | H | make the medical file on treatment available to anyone but the court for the needs of pending proceedings | the text names no actor
+18.2 | d | medical file (liječnička dokumentacija) | contains only the data necessary for the purpose for which its delivery is requested
+18.3 | x | C | use as evidence statements of the person in the medical file that relate to the commission of an offence | the text names no actor
+18.4 | p | H | give data from the medical file for official purposes to bodies competent for health, social, family or pension protection | on the request of the body; the person consents or, if not able to consent, it is reasonably believed that he or she would not oppose it; the text names no actor
+19 | o | H | enter every medical procedure in the medical file, with a note whether it was carried out with or without consent | the text names no actor
+20.1 | p | P | allow a placed person to be interviewed by authorised persons of SIPA, the Federal or cantonal ministry of the interior, the prosecutor, the health inspector and professionals of the centre for social work | only if the person's state of health allows it
+20.2 | p | P | propose that the interview of st. 1 not take place | in the psychiatrist's opinion the person is not able to understand his or her situation or the consequences of the interview | | | čl. 20 st. 1
+20.3 | c | C | decide on the psychiatrist's proposal of st. 2 | reference as printed: st. 2 'ovog zakona' (st. 2 of this article is meant) | | | čl. 20 st. 2
+20.4 | o | P | enter the decision of st. 1 and 2 in the medical file | | | | čl. 20 st. 1; čl. 20 st. 2
 21.1 | p | H | place a person in the institution at his or her request or that of a third person, with the person's written consent | the person can understand the purpose and consequences of the placement and make a free decision; the text names no actor
 21.2 | d | voluntary placement of a minor, or of an adult unable to consent | is made on the written consent of the legal representative | | | | čl. 8 st. 4; čl. 8 st. 5
 22.1 | p | H | place a person with severe mental disorders in the institution without his or her consent, by the procedure for detention and involuntary placement | because of the disorder the person seriously and directly endangers his or her own life, health or safety, or that of others; the text names no actor
 22.2 | p | H | place a child, a minor or a person deprived of legal capacity in the institution without the consent of the legal representative | the reasons of st. 1
 23.1 | o | H | admit the person of čl. 22 on the referral of a doctor of medicine who is not employed in the institution and has examined the person | | | | čl. 22; čl. 12 st. 1
+23.2 | o | federal minister of health (federalni ministar zdravstva) | prescribe the form of the document of st. 1 | | | Obrazac...zdravstva. | čl. 23 st. 1
+23.2 | o | doctor of medicine who issues the document (doktor medicine) | state and explain in the document the reasons why detention is considered necessary | the text names no actor | | U ispravi
 24 | p | POL | bring a person to the competent health institution without the prior examination of čl. 23 st. 1 | reasonable suspicion that the person may directly endanger his or her own life or health or that of others; especially urgent cases | | | čl. 23 st. 1
 25.1 | o | P | examine the admitted person at once, to establish whether there are reasons for detention | the person was admitted under čl. 23 or 24 | | | čl. 22; čl. 23; čl. 24
 25.2 | o | P | release the person and enter the reasoned decision in the medical file | the psychiatrist finds no reasons for detention | | | čl. 22
@@ -20,14 +121,21 @@
 26.2 | o | P | tell the detained person the decision, its reasons and aims, and the person's rights and duties
 27.1 | o | H | deliver to the court of its area a notice of the detention with the medical file and the reasons | the institution has detained a person of čl. 22 | deadline_hours=24; deadline_from=the decision on detention | | čl. 22
 27.2 | o | H | deliver the notice also to the issuer of the referral, the legal representative, the centre for social work and the commission | | deadline_hours=24; deadline_from=the decision on detention | | čl. 27 st. 1
+27.3 | c | centre for social work of the detained person's last permanent or temporary residence (centar za socijalni rad) | is the centre that receives the notice of st. 2; if the residence is unknown, the centre of the area where the health institution is | | | | čl. 27 st. 2
+27.4 | o | federal minister of health (federalni ministar zdravstva) | prescribe the form and content of the notice of detention
 28.1 | d | LAW | the procedure of čl. 26 and 27 applies also to a voluntarily placed person who withdraws the consent, or in whom the conditions of čl. 22 have arisen, and to a person who came to be in the institution in another way | | | | čl. 22; čl. 26; čl. 27
 28.2 | d | time limit for the notice of detention | runs from the withdrawal of the consent | the case of st. 1 | deadline_hours=24
 29.1 | c | C | decides on involuntary placement in non-contentious procedure
 29.2 | d | LAW | the public is excluded from the procedure | the court does not decide otherwise
+29.3 | d | exclusion of the public | does not apply to the person's legal representative and attorney
+29.4 | o | C | allow officials engaged in the treatment and protection of persons with mental disorders, scientists and public workers to be present at the hearing | the text names no actor | | Dopustit će se...javni radnici
+29.4 | p | C | allow the person's spouse and close relatives to be present at the hearing | the person does not oppose it or, if not able to oppose, the legal representative or attorney does not; the text names no actor | | a ukoliko se osoba
+29.5 | o | C | warn those present at the hearing that they must keep secret what they learned there, and of the consequences of disclosure | the text names no actor
 30.1 | o | C | make a ruling opening the procedure ex officio and appoint an attorney for the person | the court receives the notice of detention or learns of the detention in another way; the person has not appointed one and the protection of rights is not ensured in another way
 30.2 | o | C | examine all circumstances that matter for the ruling and hear all persons who know essential facts
 30.3 | o | C | hear the person | it is possible and will not harm the person's health
 31.1 | o | C | obtain the written opinion of a psychiatrist from the list of permanent court experts, not employed in the institution, on whether involuntary placement is necessary | before the decision on involuntary placement or release | | Prije donošenja odluke...neophodan.
+31.1 | o | C | obtain the opinion from a psychiatrist specialised in treating children and minors, or with longer experience in working with children | the court decides on the involuntary placement of a child or minor | | Kada odlučuje
 31.2 | o | psychiatrist of čl. 31 st. 1 (court expert) | give the written opinion after examining the person in person
 32.1 | o | C | make a ruling deciding whether the person may be detained further or is to be released | the procedure has ended | deadline_days=3
 32.2 | o | C | inform the centre for social work of the decision
@@ -38,6 +146,8 @@
 35.1 | o | C | make the ruling on extended placement by the same procedure as the first ruling
 35.2 | o | C | make the ruling on extended placement at the latest by the end of the placement set before
 36.1 | o | C | serve the ruling on the person, the legal representative, the close relative in the same household, the attorney, the centre for social work, the commission and the institution | the text names no actor
+! 36.2 | c | the action names the six dash items in their order
+36.2 | d | bliski srodnik (close relative) of st. 1 | is, in this exclusive order: the spouse or common-law partner, adult children, parents or adoptive parents, adult siblings, a grandparent, adult grandchildren | | | | čl. 36 st. 1
 37.1 | p | H; detained person; guardian or temporary representative; centre for social work (centar za socijalni rad) | appeal against the ruling on involuntary placement or on release | | deadline_days=8; deadline_from=receipt of the ruling
 37.2 | d | appeal (žalba) | does not stay enforcement | the court does not decide otherwise for justified reasons
 37.3 | o | C | send the appeal with the file to the second-instance court without delay | | | Prvostepeni sud...drugostepenom sudu
@@ -46,27 +156,201 @@
 39 | o | H | release the person at once when the time of placement set in the ruling has ended | the text names no actor
 40 | o | C | decide on release before the time set has ended, ex officio or on the proposal of the detained person, the guardian, the institution or the commission | the court finds that the person's health has improved so much that the reasons for placement have ceased
 41.1 | o | H | transfer the person to a social institution by the procedure of the regulations on social protection | the person is to be released, cannot take care of himself or herself and has nobody obliged and able to do so; the text names no actor
+41.2 | o | H | inform at once the court that decided on placement or release of the transfer of st. 1 | | | | čl. 41 st. 1
 42 | p | H | allow an involuntarily placed person to leave the institution temporarily, for recovery or medical therapy | the person is not placed in execution of a security measure and did not commit an offence in a state of insanity
+43 | p | PERSON | have quality protection and improvement of his or her health under equal conditions as all other citizens, whether or not he or she has committed an offence (right)
+43a.1 | o | special health institution (specijalna zdravstvena ustanova) | carry out the security measure of compulsory psychiatric treatment, under the Agreement on placement and costs (Službeni glasnik BiH 89/09) | the measure was imposed with a prison sentence on an offender in a state of diminished or substantially diminished accountability; applied from the start of work of the institution, at the latest 12 months after the entry into force of the law that inserted it (čl. 56a) | | | čl. 56a
+43a.2 | o | secondary-level health institution (bolnica) | carry out the security measure of compulsory psychiatric treatment in accordance with čl. 12 st. 1 | the measure was imposed with community service or a suspended sentence; the court expert finds hospital treatment necessary | | Mjera sigurnosti...(bolnica) | čl. 12 st. 1
+43a.2 | o | primary-level health institution (dom zdravlja, centar za mentalno zdravlje u zajednici) | carry out the security measure of compulsory psychiatric treatment in accordance with čl. 12 st. 1 | the measure was imposed with community service or a suspended sentence; the court expert finds hospital treatment not necessary | | odnosno primarnog nivoa | čl. 12 st. 1
+43b | d | security measure of compulsory treatment of addiction (obavezno liječenje od ovisnosti) | is carried out in accordance with čl. 43a | the offence was committed under the decisive influence of addiction to alcohol, narcotic drugs or other psychotropic substances | | | čl. 43a
 44.1 | o | court in non-contentious procedure (nadležni sud u vanparničnom postupku) | order the involuntary placement of a person found in criminal proceedings to have committed an offence in a state of insanity
 44.2 | d | involuntary placement of an insane offender | is carried out in a special health institution under the Agreement of čl. 43a | | | | čl. 43a
 44.3 | d | LAW | čl. 22 to 37 apply to the placement of the persons of st. 1 | | | | čl. 22; čl. 37
-54.1 | o | legal person (pravna osoba) | pay a fine of 5.000 to 15.000 KM | it does not notify the court of the detention within 24 hours of the decision on detention | fine_min_km=5000; fine_max_km=15000; deadline_hours=24 | 8. o prisilnom zadržavanju | čl. 27 st. 1
-54.1 | o | legal person (pravna osoba) | pay a fine of 5.000 to 15.000 KM | it does not ask the court, within 30 days before the end of the placement, for a ruling on the extended placement of an insane person | fine_min_km=5000; fine_max_km=15000; deadline_days=30 | 9. u roku od 30 dana | čl. 34 st. 1
-54.1 | o | legal person (pravna osoba) | pay a fine of 5.000 to 15.000 KM | it does not release the person at the end of the placement set by the court | fine_min_km=5000; fine_max_km=15000 | 10. ne otpusti | čl. 39
-54.1 | o | legal person (pravna osoba) | pay a fine of 5.000 to 15.000 KM | it does not release the person on a ruling ordering early release | fine_min_km=5000; fine_max_km=15000 | 11. ne otpusti | čl. 40
-54.2 | o | responsible person in the legal person (odgovorna osoba u pravnoj osobi) | pay a fine of 500 to 3.000 KM for the misdemeanours of st. 1 | | fine_min_km=500; fine_max_km=3000 | | čl. 54 st. 1
+44a | o | canton of the placed person's permanent residence (kanton) | bear from its budget the costs of the security measures of čl. 43a and 43b and of the placement of insane offenders of čl. 44; if the permanent residence is unknown, the canton of the last temporary residence | | | | čl. 43a; čl. 43b; čl. 44
+45.1 | x | H | use physical force or isolation (izdvajanje) on the person | allowed only when it is the only means to prevent the person from endangering by an attack another's or his or her own life or health, or from violently destroying or damaging another's property of greater value
+45.2 | x | H | use physical force or isolation beyond the extent and manner necessary to remove the danger caused by the person's attack | | | | čl. 45 st. 1
+45.3 | x | H | continue physical force or isolation longer than needed to achieve the purpose of st. 1 | | | | čl. 45 st. 1
+46 | d | fizička sila (physical force) | is the use of means for physically restricting the movement and action of the person (special belts and other means that will not injure the patient)
+47.1 | c | P | decide on the use of physical force or isolation and supervise it | | | | čl. 45
+47.2 | p | doctor of medicine (doktor medicine); nurse or medical technician (medicinska sestra-tehničar) | decide on the use of physical force or isolation | because of exceptional urgency the psychiatrist's decision cannot be awaited | | Kada zbog...medicinska sestra-tehničar
+47.2 | o | doctor of medicine (doktor medicine); nurse or medical technician (medicinska sestra-tehničar) | inform the psychiatrist at once, who decides on further use | they decided on the use of physical force or isolation | | koji su dužni
+48 | o | H | ensure constant monitoring of the person's bodily and mental state by professional medical staff | the person is isolated, or a straitjacket or another form of physical restraint is used; the text names no actor
+49.1 | o | H; health workers | warn the person before physical force is used | it is possible in the circumstances of the case; the text names no actor
+49.2 | o | H | enter in the medical file the reasons, manner and extent of physical force and the name of the person who decided on it | the text names no actor
+49.3 | o | H | inform at once the parents of a minor, or the legal representative or guardian of the person, of the use of physical force or isolation | the text names no actor
+50.1 | o | POL | help health workers to overcome the bodily resistance of a person of čl. 22 | at the call of a doctor of medicine; only while the person resists and until care is ensured and the direct danger removed | | | čl. 22
+50.2 | o | POL | give urgent help in the health institution | at the call of the director or of a health worker authorised by the director; direct danger that the person will attack someone's life or body, or take, destroy or gravely damage the institution's property
+50.3 | o | person who called the police under čl. 50 st. 1 or 2 | explain the call afterwards in writing and place the explanation in the medical file | | | | čl. 50 st. 1; čl. 50 st. 2
+51.1 | o | health institution specialised in treating persons with mental disorders | set up a commission for the protection of persons with mental disorders | the text names no actor
+51.2 | c | federal minister of health (federalni ministar zdravstva) | prescribe the organisation and work of the commissions
+51.3 | x | health worker employed in the health institution for which the commission is set up | be a member of the commission
+51.4 | o | COM | monitor the protection of persons with mental disorders, whether voluntarily placed, detained or involuntarily placed
+51.5 | o | members of the commission | keep the professional or official secret under čl. 17 | | | | čl. 17
+52.1.a | o | COM | take measures to prevent mental illness and other mental disorders
+52.1.b | o | COM | improve the treatment of persons with mental disorders
+52.1.c | o | COM | monitor the procedures of this Law and propose to the health institution and the competent administrative body measures to remove unlawfulness
+52.1.d | o | COM | monitor respect for the human rights, freedoms and dignity of persons with mental disorders
+52.1.e | o | COM | examine individual cases of detention or involuntary placement, and of the placement of children, minors, persons deprived of legal capacity and adults not able to consent | of its own assessment or on the proposal of a third person
+52.1.f | o | COM | cooperate with the commission for patients' complaints, the commission for quality and safety, the Federal Commission of čl. 52a, community mental health centres and other institutions and bodies in the community | | | | čl. 52a
+52.1.g | o | COM | propose to the competent court a decision on release from the health institution
+52.2 | o | COM | submit a report on its work to the cantonal and the Federal ministry of health, and propose measures to improve protection and treatment | | count_per_year_min=1
+52a.1 | d | Federal Commission for monitoring the protection of the rights of persons with mental disorders (Federalna komisija) | is set up besides the commissions of čl. 51 | | | | čl. 51
+52a.2 | d | Federal Commission (Federalna komisija) | is an expert and independent advisory body of the Federal Ministry of Health that monitors the protection of the rights of persons with mental disorders in health institutions of primary, secondary and tertiary care
+52a.3 | o | Federal Commission (Federalna komisija) | monitor also the protection of the rights of persons with mental disorders placed in social protection institutions founded under the law on taking over the founder's rights over them (31/08, 27/12)
+52b | o | Federal Commission (Federalna komisija) | carry out the tasks of čl. 52 st. 1 a) to d) and cooperate continuously with the commissions at health institutions, ethics committees, health councils and other bodies in the community | | | | čl. 52 st. 1; Zakon o zdravstvenoj zaštiti; Zakon o pravima, obavezama i odgovornostima pacijenata (Službene novine FBiH 40/10)
+52c.1 | d | Federal Commission (Federalna komisija) | has six members and a technical secretary; each member has a deputy of the same profession | | count=6
+52c.2 | d | Federal Commission (Federalna komisija) | consists of a neuropsychiatrist or psychiatrist, a graduate psychologist, a graduate nurse or technician, a graduate lawyer, a graduate social worker and a representative of the users' association
+52c.3 | o | federal minister of health (federalni ministar zdravstva) | choose the members on the basis of a public notice, ensuring equal representation of both sexes | the text names no actor
+52c.4 | c | federal minister of health (federalni ministar zdravstva) | make the ruling appointing the Federal Commission
+52c.5 | o | federal minister of health (federalni ministar zdravstva) | publish the ruling of st. 4 in Službene novine FBiH | the text names no actor | | | čl. 52c st. 4
+52c.6 | p | Federal Commission (Federalna komisija) | receive a compensation, set by the federal minister of health for each calendar year according to the possibilities of the Federation's budget (right)
+52c.7 | c | federal minister of health (federalni ministar zdravstva) | lay down by a special regulation the detailed conditions for the choice, organisation and work of the Federal Commission
+53.1 | c | health inspector (zdravstvena inspekcija) | supervise the carrying out of this Law, under the powers of the Law on Health Care (46/10) and the Law on Inspections (69/05) | | | | Zakon o zdravstvenoj zaštiti (46/10); Zakon o inspekcijama u Federaciji Bosne i Hercegovine (69/05)
+53.2 | c | Federal Ministry of Health (Federalno ministarstvo zdravstva) | approve and supervise research projects carried out in health institutions
+54.1 | x | legal person (pravna osoba) | (item 1) examine a person with mental disorders or submit the person to a medical procedure without valid prior consent | | fine_min_km=5000; fine_max_km=15000 | 1. pregleda | čl. 8; čl. 9
+54.1 | x | legal person (pravna osoba) | (item 2) hinder or deny the person the rights of čl. 11 | | fine_min_km=5000; fine_max_km=15000 | 2. osobi | čl. 11
+54.1 | x | legal person (pravna osoba) | (item 3) treat the person contrary to čl. 15 | | fine_min_km=5000; fine_max_km=15000 | 3. u liječenju | čl. 15
+54.1 | x | legal person (pravna osoba) | (item 4) carry out clinical trials of medicines on persons with mental disorders contrary to čl. 16 | | fine_min_km=5000; fine_max_km=15000 | 4. poduzima | čl. 16
+54.1 | x | legal person (pravna osoba) | (item 5) breach the duty to keep the professional or official secret | | fine_min_km=5000; fine_max_km=15000 | 5. povrijedi | čl. 17
+54.1 | x | legal person (pravna osoba) | (item 6) keep and handle the medical file contrary to čl. 18 and 19 | | fine_min_km=5000; fine_max_km=15000 | 6. vodi | čl. 18; čl. 19
+54.1 | x | legal person (pravna osoba) | (item 7) place a person voluntarily contrary to čl. 21 | | fine_min_km=5000; fine_max_km=15000 | 7. dobrovoljno | čl. 21
+54.1 | x | legal person (pravna osoba) | (item 8) fail to notify the court of the detention within 24 hours of the decision on detention | | fine_min_km=5000; fine_max_km=15000; deadline_hours=24 | 8. o prisilnom zadržavanju | čl. 27 st. 1
+54.1 | x | legal person (pravna osoba) | (item 9) fail to ask the court, within 30 days before the end of the placement, for a ruling on the extended placement of an insane person | | fine_min_km=5000; fine_max_km=15000; deadline_days=30 | 9. u roku od 30 dana | čl. 34 st. 1
+54.1 | x | legal person (pravna osoba) | (item 10) fail to release the person at the end of the placement set by the court | | fine_min_km=5000; fine_max_km=15000 | 10. ne otpusti | čl. 39
+54.1 | x | legal person (pravna osoba) | (item 11) fail to release the person on a ruling ordering early release | | fine_min_km=5000; fine_max_km=15000 | 11. ne otpusti | čl. 40
+54.1 | x | legal person (pravna osoba) | (item 12) abuse the powers of čl. 47 | | fine_min_km=5000; fine_max_km=15000 | 12. zloupotrijebi | čl. 47
+54.2 | x | responsible person in the legal person (odgovorna osoba u pravnoj osobi) | commit the misdemeanours of st. 1 | | fine_min_km=500; fine_max_km=3000 | | čl. 54 st. 1
+55 | o | H | inform the court of all persons found in the institution without consent on the day this Law entered into force | transitional | deadline_days=15; deadline_from=entry into force of this Law
+56 | o | C | make rulings on involuntary placement for all persons detained in the institution before this Law entered into force | transitional | deadline_days=7; deadline_from=receipt of the notice of čl. 55 | | čl. 55
+56a | d | čl. 43a st. 1 and čl. 44 st. 2 | apply from the start of work of the special health institution, at the latest 12 months after the entry into force of this Law | inserted by 14/13, so 'ovog zakona' is read as that amending law | deadline_months=12 | | čl. 43a st. 1; čl. 44 st. 2
+57 | o | federal minister of health (federalni ministar zdravstva) | adopt the implementing regulations this Law empowers him or her to adopt | transitional | deadline_days=30; deadline_from=entry into force of this Law
+58 | d | LAW | enters into force on the day after its publication in Službene novine FBiH
 @ brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima
+1 | d | LAW | lays down the basic principles, the organisation and carrying out of the protection and improvement of mental health, and the conditions for measures and treatment towards persons with mental disorders
+2..a | d | protection and improvement of the health of persons with mental disorders | is achieved by enabling suitable diagnosis, treatment and rehabilitation
+2..b | d | protection and improvement of the health of persons with mental disorders | is achieved by scientific research on mental health, and by protecting the patients from medical or scientific experiments without their consent or that of their guardians
+2..c | d | protection and improvement of the health of persons with mental disorders | is achieved by including the persons in educational or other programmes promoting mental health, carried out in an institution set by law
+2..d | d | protection and improvement of the health of persons with mental disorders | is achieved by recovery through inclusion in the family, work and social environment
+2..e | d | protection and improvement of the health of persons with mental disorders | is achieved by educating mental health workers and protecting their health
+2..f | d | protection and improvement of the health of persons with mental disorders | is achieved by supporting the creation and work of associations of persons with mental disorders
+2..g | d | protection and improvement of the health of persons with mental disorders | is achieved by ensuring compulsory financing for mentally ill persons from the budget of the Brčko District and the local community
+! 3 | c | items a) to z) have their own norms; the norm on the article is on the second item printed 'z)'
+3 | d | kastracija (castration) | is an operation inducing sterility, applied in suitable ways in both sexes | the item is the second one printed 'z)' | | Kastracija je
+3..a | d | lice s mentalnim poremećajima (person with mental disorders) | is a person who uses mental health care because of mental disorders or illness
+3..b | d | Centar za mentalno zdravlje (Mental Health Centre) | is a primary care institution whose function is the protection and improvement of mental health in the Brčko District; its users are covered by primary, secondary and tertiary preventive activities
+3..c | d | zaštitna kuća (sheltered house) | is a unit of a social and health institution for users of mental health care who cannot be cared for otherwise
+3..d | d | zaštitna radionica (sheltered workshop) | is a unit for work under special conditions that employs at least 51% persons with mental disorders | | percent_min=51 | Zaštitna radionica...mentalnim poremećajem
+3..d | p | Government of the Brčko District (Vlada Brčko distrikta); legal person | found a sheltered workshop | with state subsidies | | a mogu je
+3..e | d | zdravstvene ustanove (health institutions) | are health centres, the Mental Health Centre, the hospital, independent outpatient clinics and practices, dispensaries and counselling centres
+3..f | d | ustanova za mentalno zdravlje (mental health institution) | is any service of a health institution whose primary function is the protection and improvement of mental health
+3..g | d | socijalna ustanova (social institution) | is an institution for social and child protection regulated by the laws on social protection, family relations and child protection | | | | Zakon o socijalnoj zaštiti; Zakon o porodičnim odnosima; Zakon o dječijoj zaštiti
+3..h | d | dijete (child) | is a person under 14 years of age | | age_years_max=14
+3..i | d | maloljetno lice (minor) | is a person over 14 who has not turned 18 | | age_years_min=14; age_years_max=18
+3..j | d | medicinska zaštita (medical protection) | is a diagnostic procedure, a form of treatment, admission and placement in a health institution, inclusion in its educational programmes, and research on the protection of the health of persons with mental disorders
+3..k | d | prijem u zdravstvenu ustanovu (admission) | is the procedure from the person's arrival or being brought for examination or treatment until the decision on voluntary placement or detention
+3..l | d | pristanak (consent) | is the freely given agreement of the person to a certain medical procedure, based on suitable knowledge of its purpose, nature, consequences, benefits and dangers and of other possible treatment
 3..m | d | dobrovoljni smještaj (voluntary placement) | is the placement of a person with mental disorders in a health institution with his or her consent
 3..n | d | prisilno zadržavanje (detention) | is the placement of a person with severe mental disorders in a health institution from the decision of the family doctor or the competent psychiatrist to detain without consent until the court's decision on involuntary placement
 3..o | d | prisilni smještaj (involuntary placement) | is the placement of a person with severe mental disorders in a health institution without consent, under the conditions and procedure of this Law
+3..p | d | fizička sila (physical force) | is the use of means for physically restricting the movement and action of the person (fixing with a straitjacket, or isolation)
+3..r | d | zakonski zastupnik (legal representative) | is, for a minor, the parent not deprived of parental rights; for a minor without parents or parental care, the guardian; for an adopted minor, the adoptive parent; for an adult under extended parental rights, the parent; for an adult deprived of legal capacity or restricted in it, the guardian
+3..s | d | komisija za zaštitu lica s mentalnim poremećajima (commission) | is the commission that supervises the protection and improvement of the health of persons with mental disorders
+3..t | d | doktor medicine (doctor of medicine) | is the family doctor
+3..u | d | mentalno-zdravstveni radnici (mental health workers) | are persons engaged in the protection, improvement of health and treatment of persons with mental disorders
+3..v | d | elektrokonvulzivna terapija (electroconvulsive therapy) | is a procedure in which electric current induces convulsions; indications are catatonic forms of schizophrenia, some forms of schizoaffective psychosis and depression resistant to antidepressants
+3..z | d | psihohirurgija (psychosurgery) | is the treatment of mental patients by operations on a brain that is organically intact
+4.1 | p | PERSON | have quality protection and improvement of his or her health under equal conditions as all other citizens (right)
+4.2 | p | PERSON | have equal conditions of treatment as any other person receiving health care, regardless of sex, race, nation or religion (right)
+4.3 | x | any person | restrict the freedoms and rights of a person with mental disorders | except by law, where it is necessary to protect the health or safety of that person or of others
+4.4 | o | any person | protect and respect the dignity of persons with mental disorders in all circumstances | the text names no actor
+4.5 | p | PERSON | be protected from any form of ill-treatment and from degrading treatment (right)
+4.6 | x | any person | put a person with mental disorders in an unequal position because of the disorders | the text names no actor | | Lica s mentalnim...svojih mentalnih poremećaja.
+4.6 | d | special measures to protect the rights or improve the health of persons with mental disorders | are not regarded as unequal treatment | | | Posebne mjere
+4.7 | o | any person | protect persons with mental disorders also from gender-based violence, harassment and sexual harassment, within the meaning of the Law on Gender Equality in BiH | the text names no actor | | | Zakon o ravnopravnosti spolova u BiH
+4.8 | o | H | organise the treatment so that it restricts the person's freedom and rights, causes physical and mental discomfort and offends personality and dignity as little as possible | the text names no actor
+5.1 | o | H; MW | base the treatment and care of each patient on an individual plan, agreed with the patient where possible, regularly checked and revised if needed | the text names no actor
+5.2 | o | MW | give voluntary cooperation in treatment, and respect for the person's wishes and needs, precedence over coercive measures
+6.1 | x | H; MW | examine the person or submit the person to a medical procedure without his or her written consent and the signing of a treatment contract | the person can understand the nature, consequences and danger of the proposed procedure and on that basis decide and express his or her will; the text names no actor
+6.2 | o | doctor of medicine (doktor medicine); P | establish the person's ability to consent at the time of the decision and issue a written certificate of it | | | Sposobnost lica
+6.2 | o | doctor of medicine (doktor medicine); P | place the certificate in the medical file | the text names no actor | | Ova se potvrda...dokumentaciju.
+6.2 | p | PERSON | require that a person he or she trusts be present when consent is given | the person can consent (st. 1) | | Lice iz stava 1 | čl. 6 st. 1
+6.3 | x | H; MW | examine a child or minor or submit the child or minor to a medical procedure without the consent of the legal representative | the child or minor is not able to consent; the text names no actor | | Dijete ili...zakonskog zastupnika.
+6.3 | o | H; MW | take the minor's opinion into account according to age and maturity | the text names no actor | | Mišljenje maloljetnika
+6.4 | x | H; MW | examine an adult or submit an adult to a medical procedure without the consent of the guardian, or, if there is none, of the commission for the protection of persons with mental disorders | the adult is not able to consent; the case is not urgent; the text names no actor
+6.5 | o | P | give the persons who consent under st. 3 and 4 the information owed to the person with mental disorders when he or she consents, under the same conditions | | | | čl. 6 st. 3; čl. 6 st. 4
+6.6 | p | PERSON; legal representative or guardian; COM | withdraw the consent of st. 1, 3 or 4 at any time, in writing | | | Pristanak lica...trenutku. … Opoziv pristanka | čl. 6 st. 1; čl. 6 st. 3; čl. 6 st. 4
+6.6 | o | H; MW | explain to the person who withdraws consent the consequences of ending the medical procedure | the text names no actor | | Licu koje povlači...postupka.
+6.7 | d | waiver of the right to give consent by a person with mental disorders | has no legal effect
+7.1 | p | H; MW | carry out a medical procedure without seeking the consent of čl. 6 | obtaining it would directly endanger the person's life or threaten serious and direct danger of graver harm to health; the text names no actor | | Traženje pristanka...njegovog zdravlja. | čl. 6 st. 1; čl. 6 st. 3; čl. 6 st. 4
+7.1 | x | H; MW | continue the medical procedure without consent after the danger has ended | the text names no actor | | Ljekarski postupak može
+7.2 | c | head of service in the health institution (šef službe); competent psychiatrist of the institution | decide on the necessity and urgency of the medical procedure | | | Šef službe...ljekarskog postupka.
+7.2 | o | head of service in the health institution (šef službe); competent psychiatrist of the institution | inform the person's legal representative of the procedure | the person has a legal representative | | O tom postupku
+7.3 | p | H | examine the person or submit the person to a medical procedure without his or her consent | the person is involuntarily placed; the procedure treats the disorders for which the person was placed; without it grave damage to the person's health would occur; the text names no actor
+7.4 | o | H; MW | explain the possible treatment to the person and include the person in planning it, as far as possible | the procedure is carried out without the person's consent under čl. 6 st. 3 and 4 or čl. 7 st. 2 and 3; the text names no actor | | | čl. 6 st. 3; čl. 6 st. 4; čl. 7 st. 2; čl. 7 st. 3
 7.5 | c | C | decides on every involuntary placement without consent
 7.6 | d | LAW | procedures under this Law are urgent
 7.7 | o | H | inform the commission for the protection of persons with mental disorders of every case of restriction of freedoms
+8.1.a | p | PLACED | have an individually adapted treatment set according to the person's state, the quality of social support and the possibilities of the institution (right)
+8.1.b | p | PLACED | have precedence given to treatment outside hospital (mental health centres, day hospitals), with a network of social support in the family and local community (right) | whenever possible
+8.1.c | p | PLACED | be informed of his or her rights and duties at admission and inclusion in treatment, and later on express request, and be instructed how to realise them (right)
+8.1.d | p | PLACED | be informed of the reasons and aims of the placement, of the purpose, nature, consequences, benefits and dangers of the proposed and of other possible treatment, and of the consequences of no treatment (right)
+8.1.e | p | PLACED | take part in planning and carrying out his or her treatment, recovery and resocialisation (right)
+8.1.f | p | PLACED | be educated under a suitable general or special curriculum (right)
+8.1.g | p | PLACED | receive a money compensation for work in occupational therapy from which the institution earns income (right)
+8.1.h | p | PLACED | complain directly to the heads of the health institution or the head of service about treatment, diagnosis, release and breach of rights and freedoms (right)
+8.1.i | p | PLACED | file requests, objections, appeals and other remedies with courts and administrative bodies, without supervision or restriction (right)
+8.1.j | p | PLACED | consult a doctor of his or her choice (right)
+8.1.k | p | PLACED | associate with other persons placed in the institution and receive visits (right)
+8.1.l | p | PLACED | send and receive post and magazines without supervision, and telephone and receive parcels under supervision, at his or her own cost (right)
+8.1.m | p | PLACED | keep objects for personal use (right) | except objects with which the person may endanger his or her own or others' life or health
+8.1.n | p | PLACED | take part in religious activities of his or her choice, within the possibilities of the institution (right)
+8.2 | o | H | enter data on the use of the rights of st. 1 a and b in the person's medical file | the text names no actor | | | čl. 8 st. 1 tač. a; čl. 8 st. 1 tač. b
+8.3 | p | family members or other persons acting in the person's interest | realise in the person's name the rights of st. 1 a, b, c, e, f and g | | | | čl. 8 st. 1
+9.1 | o | H | provide the necessary treatment in a suitable institution in the place of the person's permanent residence, failing that of temporary residence, failing that where the person was found, and if that place has no institution, in the nearest one | treatment in a health institution is necessary; the text names no actor
+9.2 | x | H | place and treat persons with mental disorders in institutions other than the psychiatric institutions designated by the Department of Health | the text names no actor
+9.3 | p | H | provide the treatment in an institution that does not meet the conditions of st. 1 | the person or the legal representative gave written consent under čl. 6 st. 1, 3 and 4, or the persons entitled to consent asked for it in writing; the text names no actor | | | čl. 6 st. 1; čl. 6 st. 3; čl. 6 st. 4; čl. 9 st. 1
+9.4 | o | H | carry out the psychiatric treatment of children and minors in a part of the service for children and youth separate from the part for adults
+9.5 | o | H | treat an insufficiently mentally developed person in an institution adapted to the special needs of such persons | the person lacks the mental abilities to be included in treatment as other persons with mental disorders; the text names no actor
+10.1 | o | H | organise and carry out the psychiatric treatment of children with behavioural disorders, of mentally damaged or ill children and of mentally damaged or ill persons
 10.2 | d | LAW | involuntary placement of the persons of st. 1 follows this Law
+! 11.1 | c | the conditions of the norm hold all five items a) to e)
+11.1 | x | H; MW | apply electroconvulsive treatment without all the conditions being met | allowed only if, cumulatively: a) the person consented in writing or, if unable, the persons of čl. 6 st. 3 and 4 did; b) a second psychiatrist gave a positive opinion on the need and consequences; c) all other methods of treatment were exhausted before; d) the methods are necessary for the person's treatment; e) no negative side effects are expected; the text names no actor | | | čl. 6 st. 3; čl. 6 st. 4
+11.2 | p | H | apply electroconvulsive treatment without the consent of the person or of the persons of čl. 6 st. 3 and 4 | the person is detained or involuntarily placed; the commission approves; the other conditions of st. 1 are met; the text names no actor | | | čl. 6 st. 3; čl. 6 st. 4; čl. 11 st. 1
+11.3 | o | H | enter the treatment of st. 1 and 2 in the medical file, with the written consent and the opinion of the second doctor | the text names no actor | | | čl. 11 st. 1; čl. 11 st. 2
+11.4 | x | any person | apply psychosurgery or castration | the text names no actor
+! 12.1 | c | the conditions of the norm hold all five items a) to e)
+12.1 | p | H | carry out biomedical research on persons with mental disorders, only to study and treat mental disorders and guided by the Helsinki Declaration | a) there is no suitable alternative to research on humans; b) the danger is not disproportionate to the benefit; c) the Department of Health approved the project after an independent review of its scientific merit, the importance of its aim and its ethics; d) the persons were informed of their rights and legal protection; e) the persons gave written consent, which they may withdraw at any time; the text names no actor
+! 12.2 | c | the conditions of the norm hold all four items a) to d)
+12.2 | p | H | carry out biomedical research on a person with mental disorders who is not able to consent | the conditions of st. 1 a, b, c and d are met; a) the results are expected to be of real and direct benefit to the person's health; b) research on persons able to consent would not give equally good results; c) the persons of čl. 6 st. 3 and 4 gave written consent; d) the person did not expressly oppose that or such research; the text names no actor | | | čl. 6 st. 3; čl. 6 st. 4; čl. 12 st. 1
+12.3 | p | H | carry out biomedical research on children and minors | the conditions of st. 2 are met; the commission for the protection of persons with mental disorders and the ethics commission for mental health approve; the text names no actor | | | čl. 12 st. 2
+12.4 | x | H | carry out biomedical research on persons serving a security measure of confinement and treatment | the text names no actor
+13.1 | o | MW | keep as a professional secret everything they learn or notice in the course of their activities
+13.2 | x | MW | disclose what they learned or noticed about mentally ill persons without the consent of those persons or their legal representative | the cases of st. 3 are excepted
+13.3.a | p | MW | disclose without consent, to another psychiatrist or doctor of medicine, what they learned | it is necessary to give the person medical help
+13.3.b | p | MW | disclose without consent, to officials of guardianship and other administrative bodies, what they learned | it is necessary for those officials to act on the person within their powers; the person is not able to consent
+13.3.c | p | MW | disclose without consent what they learned | it is necessary in the general interest or in an interest of another person that outweighs keeping the secret
+13.4 | x | MW; recipients of the data | disclose more data than the purposes of st. 3 require, or use the data for other purposes than those they were given for | the text names no actor | | | čl. 13 st. 3
+13.5.a | d | interest outweighing the secret (opći interes ili interes važniji od čuvanja tajne) | is disclosing that the person is preparing an offence for which the law prescribes a prison sentence | | | | čl. 13 st. 3
+13.5.b | d | interest outweighing the secret (opći interes ili interes važniji od čuvanja tajne) | is the detection or trial of the gravest offences | it would be considerably slowed or made impossible without disclosing the protected data | | | čl. 13 st. 3
+13.5.c | d | interest outweighing the secret (opći interes ili interes važniji od čuvanja tajne) | is preventing another person's exposure to direct and serious danger to life or health | | | | čl. 13 st. 3
+13.5.d | d | interest outweighing the secret (opći interes ili interes važniji od čuvanja tajne) | is preventing the exposure of the person with mental disorders to direct and serious danger to life or health from another person | | | | čl. 13 st. 3
+13.6 | o | officials of čl. 13 st. 3 tač. b | keep everything about the person as an official secret | | | | čl. 13 st. 3 tač. b
+13.7 | o | authors of lectures and scientific journals using clinical and other material | conceal the identity of the persons with mental disorders spoken of | the text names no actor
+14.1 | x | H | make the medical file on treatment available to anyone but the court for the needs of pending proceedings | the text names no actor
+14.2 | d | medical file (ljekarska dokumentacija) | contains only the data necessary for the purpose for which its delivery is requested
+14.3 | x | C | use as evidence statements of the person in the medical file that relate to the commission of an offence | the text names no actor
+14.4 | p | H | give data from the medical file for official purposes to bodies competent for health, social, family, legal or pension protection | on the request of the body; the person consents or, if not able to consent, it is reasonably believed that he or she would not oppose it; the text names no actor
+14.5 | o | H | enter every medical procedure in the medical file, with a note whether it was carried out with or without consent | the text names no actor
+15.1 | p | P | allow a placed person to be interviewed by authorised persons of the Police, a judge and professionals of the guardianship body | only if the person's state of health allows it
+15.2 | x | P | allow the interview requested by a person of st. 1 with a person who is not able to understand his or her situation or the consequences of the interview | | | | čl. 15 st. 1
+15.3 | o | P | enter the decision of st. 1 and 2 in the medical file | | | | čl. 15 st. 1; čl. 15 st. 2
 16.1 | p | H | place a person in the institution with his or her written consent or request, on a referral | the person can understand the purpose and consequences of the placement and decide; the text names no actor
+16.2 | o | head of service (šef službe); psychiatrist on duty (dežurni psihijatar) | establish by an independent examination whether the person is one in whom suitable therapeutic results cannot be achieved by treatment outside the institution | the person is placed voluntarily under st. 1 | | | čl. 16 st. 1
 17.1 | p | H | place a person in the institution without consent, by the procedure for detention and involuntary placement | because of the disorder the person seriously and directly endangers his or her own life, health or safety, or that of others; the person absolutely needs hospital care; the text names no actor
 17.2 | p | H | place a child, a minor or a person deprived of legal capacity in the institution without the consent of the legal representative | the reasons of st. 1
 18.1 | o | H | admit the person of čl. 17 on the referral of a doctor of medicine who is not employed in the service and has examined the person | | | | čl. 17; čl. 9 st. 1
+18.2 | o | HEAD | prescribe the form of the document of st. 1 | | | Obrazac...Brčko distrikta BiH. | čl. 18 st. 1
+18.2 | o | doctor of medicine who issues the document (doktor medicine) | state and explain in the document the reasons why detention is considered necessary | the text names no actor | | U ispravi
 19 | o | POL | bring the person to a health institution | reasonable suspicion that the person may directly endanger his or her own life or health or that of others; especially urgent cases
 20.1 | o | P | examine the admitted person at once, to establish whether there are reasons for detention | the person was admitted under čl. 17 | | | čl. 17
 20.2 | o | P | not detain the person and enter the reasoned decision in the medical file | the psychiatrist finds no reasons for detention
@@ -74,13 +358,20 @@
 20.4 | o | P | tell the detained person the decision, its reasons and aims, and the person's rights and duties
 21.1 | o | H | deliver to the court of its area a notice of the detention with the medical file and the reasons | the institution has detained a person of čl. 17 | deadline_hours=24; deadline_from=the decision on detention | | čl. 17
 21.2 | o | H | deliver the notice also to the issuer of the referral, the legal representative and the commission | | deadline_hours=24; deadline_from=the decision on detention | | čl. 21 st. 1
+21.3 | o | HEAD | prescribe the form and content of the notice of detention
 22.1 | d | LAW | the procedure of čl. 20 st. 3 and 4 applies also to a voluntarily placed person who withdraws the consent while the conditions for involuntary placement have arisen, and to a person who came to be in the institution in another way | | | | čl. 20 st. 3; čl. 20 st. 4
 22.2 | d | time limit for the notice of detention | runs from the withdrawal of the consent | the case of st. 1 | deadline_hours=24
 23.1 | c | C | decides on involuntary placement in non-contentious procedure
+23.2 | d | LAW | the public is excluded from the procedure | the court does not decide otherwise
+23.3 | d | exclusion of the public | does not apply to the person's legal representative and attorney
+23.4 | o | C | allow officials engaged in the treatment and protection of persons with mental disorders and scientists to be present at the hearing | the text names no actor | | Dopustit će se...naučni radnici
+23.4 | p | C | allow the person's spouse and close relatives to be present at the hearing | the person does not oppose it or, if not able to oppose, the legal representative or attorney does not; the text names no actor | | a ukoliko se lice
+23.5 | o | C | warn those present at the hearing that they must keep secret what they learned there, and of the consequences of disclosure | the text names no actor
 23.6 | o | C | make a ruling opening the procedure ex officio and appoint an attorney for the person | the court receives the notice of detention or learns of the detention in another way; the person has not appointed one and the protection of rights is not ensured in another way
 23.7 | o | C | examine all circumstances that matter for the ruling and hear all persons who know essential facts
 23.8 | o | C | hear the person | it is possible and will not harm the person's health
 23.9 | o | C | obtain the written opinion of a psychiatrist from the list of permanent court experts, not employed in the institution, on whether involuntary placement is necessary | before the decision on involuntary placement or release
+23.10 | o | C | obtain the opinion from a psychiatrist specialised in treating children and minors, or with more than three years of experience in working with children | the court decides on the involuntary placement of a child or minor | work_experience_years_min=3
 23.11 | o | psychiatrist of čl. 23 st. 9 (court expert) | give the written opinion after examining the person in person
 23.12 | o | C | make a ruling deciding whether the person may be detained further or is to be released | the procedure has ended | deadline_days=3
 23.13 | o | C | inform the guardianship body of the decision
@@ -95,20 +386,191 @@
 28.2 | d | appeal (žalba) | does not stay enforcement of the ruling | the court does not decide otherwise for justified reasons
 28.3 | o | C | send the appeal with the file to the second-instance court without delay | | | Prvostepeni sud...drugostepenom sudu
 28.3 | o | C2 | decide on the appeal | | deadline_days=3; deadline_from=receipt of the appeal | koji je dužan da donese
+29.1 | o | H | release a voluntarily placed person from one service as from another, but detain the person under čl. 22 where the conditions of čl. 17 have arisen | | | | čl. 17; čl. 22
+29.2 | o | H | inform the person of the possibility of treatment outside hospital in the Mental Health Centre | release under st. 1; the text names no actor | | | čl. 29 st. 1
 29.3 | o | H | release the person at once when the time of placement set in the ruling has ended | the text names no actor
 29.4 | p | C | decide on release before the time set has ended, ex officio on the proposal of the responsible doctor, or at the request of the detained person, the guardian or the commission
 29.5 | p | H | release the person before the end of the time set by the court, at the request of the detained person, the guardian or the commission | the person's health has improved so much that the reasons for placement have ceased; the text names no actor | | Prisilno smješteno lice...prisilni smještaj.
 29.5 | o | H | inform the court of the decision on early release | | | O ovoj odluci
+30.1 | o | H | transfer the person to a social institution or include the person in a programme of psychosocial support | the person is to be released, cannot take care of himself or herself and has nobody obliged and able to do so; the text names no actor
+30.2 | o | H | inform at once the court that decided on placement or release, and the guardianship body, of the transfer of st. 1 | | | | čl. 30 st. 1
 31 | p | H | allow an involuntarily placed person temporary absence or leave | a need for medical treatment or socialisation to prepare the person for release
-41..h | o | legal person (pravno lice) | pay a fine of 2.000 to 10.000 KM | it does not notify the court of the detention within 24 hours of the decision on detention | fine_min_km=2000; fine_max_km=10000; deadline_hours=24 | | čl. 21; čl. 22
-41..i | o | legal person (pravno lice) | pay a fine of 2.000 to 10.000 KM | it does not ask the court, within 7 days before the end of the placement, for a ruling on extended placement | fine_min_km=2000; fine_max_km=10000; deadline_days=7 | | čl. 25
-41..j | o | legal person (pravno lice) | pay a fine of 2.000 to 10.000 KM | it does not release the person at the end of the placement set by the court | fine_min_km=2000; fine_max_km=10000 | | čl. 29 st. 3
-41..k | o | legal person (pravno lice) | pay a fine of 2.000 to 10.000 KM | it does not release the person on a ruling ordering early release | fine_min_km=2000; fine_max_km=10000 | | čl. 29 st. 4; čl. 29 st. 5
+32.1 | o | court in criminal or misdemeanour proceedings (sud) | impose a security measure or a protective measure, in accordance with the Criminal Code or the Law on Misdemeanours of the Brčko District | the offender committed a criminal offence or misdemeanour in a state of insanity or substantially diminished accountability | | | Krivični zakon Brčko distrikta BiH; Zakon o prekršajima Brčko distrikta BiH
+32.2 | d | security and protective measures of st. 1 | are carried out in accordance with the District's law on the execution of criminal and misdemeanour sanctions | | | | čl. 32 st. 1; Zakon o izvršenju krivičnih i prekršajnih sankcija Brčko distrikta BiH
+33 | o | health institution that applies the measure of compulsory treatment and confinement | assess the person's mental health every six months and report to the court that imposed the measure | | period_months=6
+34.1 | x | H | use physical force on the person | allowed only when it is the only means to prevent the person from endangering by an attack another's or his or her own life or health, or from violently destroying or damaging another's property
+34.2 | x | H | use physical force beyond the extent and manner necessary to remove the danger caused by the person's attack
+34.3 | x | H | continue physical force longer than needed to achieve the purpose of st. 1 | | | | čl. 34 st. 1
+34.4 | c | P | decide on the use of physical force or isolation and supervise it | reference as printed: 'člana 48' (this Law has 43 articles; čl. 34 st. 1 is presumably meant) | | | čl. 48
+34.5 | x | P; H | continue physical force for longer than four hours | except in special cases where the psychiatrist judges longer use necessary | duration_hours_max=4
+34.6 | p | P | decide to extend the use of physical force, for no longer than four hours, or in special cases no longer than needed to achieve its purpose | exceptional cases | duration_hours_max=4
+34.7 | p | doctor of medicine (doktor medicine); nurse or medical technician (medicinska sestra - tehničar) | decide on the use of physical force or isolation | because of exceptional urgency the psychiatrist's decision cannot be awaited | | Kada zbog...medicinska sestra - tehničar
+34.7 | o | doctor of medicine (doktor medicine); nurse or medical technician (medicinska sestra - tehničar) | inform the psychiatrist at once, who decides on further use | they decided on the use of physical force or isolation | | koji su dužni
+34.8 | o | H | ensure constant monitoring of the person's bodily and mental state by professional medical staff | physical restraint or a straitjacket is used; the text names no actor
+35.1 | o | H; MW | warn the person before physical force is used | it is possible in the circumstances of the case; the text names no actor
+35.2 | o | H | enter in the medical file the reasons, manner and extent of physical force and the name of the person who decided on it | the text names no actor
+35.3 | o | H | inform the parents of a minor, or the legal representative or guardian of the person, of the use of physical force or isolation | the text names no actor
+36.1 | o | POL | help health workers to overcome the bodily resistance of a person of čl. 17 | at the call of a doctor of medicine; only while the person resists and until care is ensured and the direct danger removed | | | čl. 17
+36.2 | o | POL | give urgent help in the health institution | at the call of a health worker of the institution; direct danger that the person will attack someone's life or body, or take, destroy or gravely damage the institution's property
+36.3 | o | person who called the police under čl. 36 st. 1 or 2 | explain the call afterwards in writing and place the explanation in the medical file | | | | čl. 36 st. 1; čl. 36 st. 2
+37.1 | d | COM | is set up at the level of the Brčko District for health institutions and for institutions outside health care (prison, detention)
+37.2 | o | COM | monitor the protection of persons with mental disorders, whether voluntarily placed, detained or involuntarily placed in a health institution
+37.3 | d | COM | consists of a president and three members: a neuropsychiatrist or psychiatrist, a social worker, a graduate lawyer and a psychologist; the president is the neuropsychiatrist or psychiatrist | | members_count=3 | Komisija za...je obavezno neuropsihijatar/psihijatar
+37.3 | x | president of the commission (predsjednik) | be employed in the service of the institution under control | | | i ne može biti
+37.4 | c | Mayor (gradonačelnik) | prescribe the organisation, work and financing of the commission | on the proposal of the head of the Department of Health | | | čl. 37 st. 1
+37.5 | o | health institution or other institution under control | bear the costs of the commission's work | | | | čl. 37 st. 1
+37.6 | o | members of the commission | keep the professional or official secret under čl. 13 | | | | čl. 13
+38.1.a | o | COM | improve the treatment of persons with mental disorders
+38.1.b | o | COM | monitor the procedures of this Law and propose to the health institution and the competent administrative body measures to remove unlawfulness
+38.1.c | o | COM | monitor respect for the human rights, freedoms and dignity of persons with mental disorders
+38.1.d | o | COM | examine individual cases of detention or involuntary placement, and of the placement of children, minors, persons deprived of legal capacity and adults not able to consent | of its own assessment or on the proposal of a third person
+38.1.e | o | COM | receive objections and complaints of the persons, their legal representatives, family members, attorneys, third persons or guardianship bodies, and take the necessary measures
+38.1.f | o | COM | propose to the competent court a decision on release from the health institution
+38.1.g | o | COM | examine the working conditions in health institutions and propose measures to improve them
+38.2 | o | COM | sit once a month and at least once in six months | as printed: 'jedanput mjesečno a najmanje jedanput u šest mjeseci' | count_per_month=1; count_per_six_months_min=1 | Komisija za...šest mjeseci
+38.2 | o | COM | submit a report on its work to the Department of Health and propose measures to improve protection and treatment | | | te podnosi izvještaj
+39 | c | health inspector (zdravstveni inspektor) | supervise the carrying out of this Law, under the powers of the Law on Health Care | | | | Zakon o zdravstvenoj zaštiti
+40 | c | DEPT | approve and supervise research projects carried out in health institutions
+41..a | x | legal person (pravno lice) | examine a person with mental disorders or submit the person to a medical procedure without valid prior consent | | fine_min_km=2000; fine_max_km=10000 | | čl. 6; čl. 7
+41..b | x | legal person (pravno lice) | hinder or deny the person the rights of čl. 8 | | fine_min_km=2000; fine_max_km=10000 | | čl. 8
+41..c | x | legal person (pravno lice) | treat the person contrary to čl. 11 | | fine_min_km=2000; fine_max_km=10000 | | čl. 11
+41..d | x | legal person (pravno lice) | carry out biomedical research on persons with mental disorders contrary to čl. 12 | | fine_min_km=2000; fine_max_km=10000 | | čl. 12
+41..e | x | legal person (pravno lice) | breach the duty to keep the professional or official secret | | fine_min_km=2000; fine_max_km=10000 | | čl. 13
+41..f | x | legal person (pravno lice) | keep and handle the medical file contrary to čl. 14 | | fine_min_km=2000; fine_max_km=10000 | | čl. 14
+41..g | x | legal person (pravno lice) | place a person voluntarily contrary to čl. 17 | reference as printed: čl. 17 (čl. 16 is presumably meant) | fine_min_km=2000; fine_max_km=10000 | | čl. 17
+41..h | x | legal person (pravno lice) | fail to notify the court of the detention within 24 hours of the decision on detention | | fine_min_km=2000; fine_max_km=10000; deadline_hours=24 | | čl. 21; čl. 22
+41..i | x | legal person (pravno lice) | fail to ask the court, within 7 days before the end of the placement, for a ruling on extended placement | | fine_min_km=2000; fine_max_km=10000; deadline_days=7 | | čl. 25
+41..j | x | legal person (pravno lice) | fail to release the person at the end of the placement set by the court | | fine_min_km=2000; fine_max_km=10000 | | čl. 29 st. 3
+41..k | x | legal person (pravno lice) | fail to release the person on a ruling ordering early release | | fine_min_km=2000; fine_max_km=10000 | | čl. 29 st. 4; čl. 29 st. 5
+41..l | x | legal person (pravno lice) | abuse the powers of čl. 34 | | fine_min_km=2000; fine_max_km=10000 | | čl. 34
+42 | o | HEAD | prescribe the forms this Law empowers him or her to prescribe | transitional | deadline_days=90; deadline_from=entry into force of this Law
+43 | d | LAW | enters into force on the eighth day after its publication in the gazette
 @ rs/zakon-o-zastiti-mentalnog-zdravlja
+1 | d | LAW | regulates the promotion of mental health, prevention and early detection of disorders, rights and duties, medical intervention, confidentiality of medical files and records, social inclusion and life in the community, prohibitions, supervision and other questions of mental health protection
+2.1 | d | zaštita mentalnog zdravlja (protection of mental health) | comprises measures and activities in promotion, prevention and early detection of disorders and in medical intervention, in line with current medical science and practice
+2.2 | d | protection of mental health | is of general interest for Republika Srpska
+3 | d | principle of accessibility (načelo dostupnosti) | is realised by ensuring all citizens of the Republic an equal possibility of mental health protection, with respect for medical justification and medical standards
+4 | d | principle of protection of dignity (načelo zaštite dostojanstva) | is realised through the citizen's right to humane treatment, with full respect for human dignity and physical and spiritual integrity
+5 | d | principle of respect for the diagnosis (načelo poštovanja dijagnoze) | is based on the internationally recognised classifications of mental health disorders in force
+6 | d | principle of efficiency (načelo efikasnosti) | is realised through the timely provision of adequate services
+7 | d | principle of solidarity (načelo solidarnosti) | is realised through multisectoral and intersectoral cooperation
 8 | d | LAW | matters it does not regulate follow the regulations on non-contentious procedure, health care, social protection, health records and statistics, health activities and chambers, criminal procedure, the execution of sanctions, the register of persons convicted of sexual offences against children, personal data and family relations | the matter is not regulated by this Law
+9..1 | d | mentalno zdravlje (mental health) | is a state of mental well-being in which a person realises his or her potential, copes with everyday stress, works productively and contributes to the community
+9..2 | d | smetnja u mentalnom zdravlju (mental health disorder) | is a mental health problem, a mental disorder, or a disorder or impaired functioning connected with distress, symptoms or a clinically manifest mental disorder
+9..3 | d | mentalni problem (mental problem) | is a problem that interferes with cognitive, emotional or social abilities, without the clinical picture of a developed mental disorder
+9..4 | d | mentalni poremećaj (mental disorder) | is a developed, clinically manifest and diagnosed psychiatric illness that interferes with cognitive, emotional or social abilities and affects daily functioning
+9..5 | d | mentalno zdravlje u društvenoj sredini (community mental health) | is an interdisciplinary field developed within psychiatry to pursue emancipatory aims, respecting the principles of work in the community
+9..6 | d | zaštitni faktor (protective factor) | is a factor that maintains mental health
+9..7 | d | faktor rizika (risk factor) | is a factor that may harm mental health
+9..8 | d | lice sa smetnjama u mentalnom zdravlju (person with mental health disorders) | is a person who has a mental problem, a mental disorder, or a disorder or impaired functioning connected with distress, symptoms or a clinically manifest mental disorder
+9..9 | d | život u zajednici (life in the community) | is the part of social inclusion that enables reintegration into the community with its support
+9..10 | d | društvena sredina (community) | is the physical and social environment in which citizens live and interact with health and social institutions, local self-government, schools, media, NGOs and associations of the persons and their families
+10 | d | grammatical expressions of one gender in this Law | cover both genders
+11.1 | d | promocija mentalnog zdravlja (promotion of mental health) | is an activity undertaken to improve the mental health, quality of life and well-being of citizens
+! 11.2 | c | the action names all six items
+11.2 | d | promotion of mental health | is realised through 1) raising awareness of its importance, 2) understanding of its protection and of disorders, 3) understanding and reducing risk factors and strengthening protective factors, 4) reducing stigmatisation and discrimination, 5) multisectoral cooperation in campaigns, 6) measures for a better quality of life and for inclusion of citizens and vulnerable groups in the family, work and social environment | | | | čl. 11 st. 1
+11.3 | o | MIN | plan and carry out the Programme for the promotion of citizens' mental health, together with the Institute of Public Health and the mental health centre of the health centre
+11.4 | d | Programme for the promotion of mental health | is carried out in the family, work and social environment | | | | čl. 11 st. 3
+11.5 | o | MR | adopt the Programme for the promotion of citizens' mental health | | | | čl. 11 st. 3
+12.1 | d | prevencija smetnji (prevention of disorders) | is an activity undertaken before a disorder appears, to prevent its development
+12.2 | d | rano otkrivanje smetnji (early detection of disorders) | is an activity undertaken to detect disorders before the first symptoms and signs or before the clinical picture develops
+! 12.3 | c | the action names all three items
+12.3 | d | prevention of disorders | comprises the 1) primary, 2) secondary and 3) tertiary level | | | | čl. 12 st. 1
+12.4 | d | primary prevention | reduces the incidence of disorders and suppresses the risk factors | | | | čl. 12 st. 3 tač. 1
+12.5 | d | secondary prevention | reduces the prevalence and shortens the duration of disorders by early detection and treatment | | | | čl. 12 st. 3 tač. 2
+12.6 | d | tertiary prevention | reduces the severity of illness and disability by medical intervention and programmes of psychosocial rehabilitation | | | | čl. 12 st. 3 tač. 3
+12.7 | o | INS | plan and carry out the Programme for prevention and early detection of citizens' mental health disorders, together with health institutions
+12.8 | o | director of the Institute of Public Health (direktor Instituta) | adopt the Programme for prevention and early detection | with the consent of the minister | | | čl. 12 st. 7
+13 | p | citizen (građanin) | have his or her mental health protected, through promotion, prevention, early detection and medical intervention (right)
+14 | o | citizen (građanin) | protect and improve his or her own mental health and that of others in the family, work and social environment
+15 | p | PW | have his or her mental health protected, through medical intervention in a health institution, participation in the individual recovery plan and reintegration into the family, work and social environment (right)
+16.1.1 | p | PW | be informed of his or her state of health (right)
+16.1.2 | p | PW | be informed of the diagnosis (right)
+16.1.3 | p | PW | be informed of the prognosis of treatment (right)
+16.1.4 | p | PW | be informed of the regulations on mental health protection (right)
+16.1.5 | p | PW | be informed of the possibility to take an active part in planning and carrying out the intervention, the individual recovery plan and reintegration (right)
+16.1.6 | p | PW | be informed of the identity and professional status of the health workers and associates taking part in them (right)
+16.1.7 | p | PW | be informed how to realise his or her rights and fulfil his or her duties (right)
+16.1.8 | p | PW | be informed of the assessment of the ability to consent to the intervention (right)
+16.1.9 | p | PW | be informed of giving written consent and that the right to give consent cannot be waived (right)
+16.1.10 | p | PW | be informed of the possibility that a trusted person be present when consent is given (right)
+16.1.11 | p | PW | be informed of the possibility to withdraw at any time the consent given to any intervention (right)
+16.1.12 | p | PW | be informed of the possibility of work training under a programme for persons with mental health disorders (right)
+16.1.13 | p | PW | be informed of the possibility to file requests, objections, appeals and other remedies with judicial and Republic bodies and bodies of the health institution (right)
+16.1.14 | p | PW | be informed of the possibility to request termination of pregnancy after the tenth week because of mental health disorders, with the obligatory opinion of a psychiatrist (right) | | pregnancy_weeks_min=10
+16.2.1 | p | WARD | be informed that he or she may rest, associate with others, take part in recreation and receive visits (right)
+16.2.2 | p | WARD | be informed that he or she may, at his or her own cost and in full privacy, without supervision or restriction, send and receive post, parcels and newspapers and telephone (right) | it was clinically assessed that there is no possibility of abuse
+16.2.3 | p | WARD | be informed that he or she has access to multimedia content (right)
+16.2.4 | p | WARD | be informed that no information, photograph, audio or video recording may be released to the media without his or her consent (right)
+16.2.5 | p | WARD | be informed that he or she may keep objects that are safe for personal use (right)
+16.2.6 | p | WARD | be informed that he or she may take part in religious activities of his or her choice, within the possibilities of the institution (right)
+16.2.7 | p | WARD | be informed that he or she will be placed in a room with a person of the same sex (right)
+16.2.8 | p | WARD | be informed that he or she has access to his or her medical file and records, in accordance with the law (right)
+16.2.9 | p | WARD | be informed of a restriction of the rights of st. 2 items 2, 3 and 4 (right) | the possibility or intention of leaving the institution without permission, or of obtaining a weapon or a controlled psychoactive substance, was clinically assessed | | | čl. 16 st. 2 tač. 2; čl. 16 st. 2 tač. 3; čl. 16 st. 2 tač. 4
+16.2.10 | p | WARD | be informed that on release he or she will be told of the possibilities of further intervention and continuity of care in the mental health centre (right)
+16.3 | p | PWD | be informed of the possibility to consult a person he or she trusts, as support in giving consent (right) | that person is known | | | čl. 16 st. 1
+16.4 | p | PWD | be informed that the legal representative will consent to the intervention (right) | even after the consultation the person may endanger his or her own life and safety or those of others | | | čl. 16 st. 2
+16.5 | p | parent or guardian of a child with mental health disorders | have the information of st. 1 and 2 (right) | | | | čl. 16 st. 1; čl. 16 st. 2
+17.1 | p | child with mental health disorders (dijete) | give information on his or her mental health and risk factors, and decide with whom to share it (right)
+! 17.2 | c | the conditions of the norm hold both items
+17.2 | o | legal representative of the child (zakonski zastupnik) | give the information instead of the child | there is suspicion of violence against or abuse of the child (tač. 1), or that the child may endanger his or her own life and safety or those of others (tač. 2); reference as printed: 'stava 2.' (st. 1 is presumably meant) | | | čl. 17 st. 2
+17.3 | d | dijete (child) | is a person until the age of 18, except persons over whom parental rights were extended | | age_years_max=18
+18 | o | PW | take an active part in planning and carrying out the intervention, the individual recovery plan, reintegration and the planned release | the person understands the purpose, nature, consequences, benefits and dangers of the intervention
+19.1.1 | p | HW | have adequate conditions and means for work (right)
+19.1.2 | p | HW | have programmes for the prevention of burnout (right)
+19.1.3 | p | HW | have continuous and additional education in specific fields (right)
+19.1.4 | p | HW | have external supervision and intervision (right)
+19.1.5 | p | HW | carry out scientific research (right)
+19.2 | o | governing and managing bodies of the health institution (organi upravljanja i rukovođenja) | answer for the realisation of the rights of st. 1 | | | | čl. 19 st. 1
+20.1.1 | o | PS | make the person acquainted with the right to information of čl. 16 | | | | čl. 16
+20.1.2 | o | PS | assess the person's ability to consent to the intervention, in accordance with this Law
+20.1.3 | o | PS | examine the person to establish whether an intervention is justified in the mental health centre, the specialist psychiatric outpatient clinic, the psychiatric ward, the clinic or a special hospital
+20.2 | o | health associate (zdravstveni saradnik) | respect the rights of persons with mental health disorders in accordance with this Law
+21.1 | d | medicinska intervencija (medical intervention) | is a health service given to the person in a health institution through preventive, diagnostic, therapeutic and rehabilitation activities, to improve his or her physical and mental health
+! 21.2 | c | the addressee names all six items
+21.2 | c | 1) health centre (dom zdravlja); 2) specialist psychiatric outpatient clinic; 3) hospital; 4) special hospital; 5) clinical centre; 6) institute for forensic psychiatry | carry out the medical intervention at the primary, secondary and tertiary level of health care | | | | čl. 21 st. 1
+22.1 | c | health centre (dom zdravlja), through its mental health centre | carry out the medical intervention for persons with mental health disorders
+! 22.2 | c | the action names all five items
+22.2 | o | CMH | carry out the intervention with a biopsychosocial and multidisciplinary approach, through 1) teamwork, 2) individual treatment, 3) group treatment, 4) coordinated care, 5) a programme of psychosocial rehabilitation | | | | čl. 22 st. 1
+22.3 | d | timski rad (teamwork) | is the joint work of health workers and associates of different profiles with clearly defined aims, shared responsibility and leadership and adequate procedures | | | | čl. 22 st. 2 tač. 1
+22.4 | d | individualni tretman (individual treatment) | comprises counselling, diagnostic, psychodiagnostic, pharmacotherapeutic, psychotherapeutic and sociotherapeutic procedures under valid domestic or international guidelines, carried out by a health worker or associate within his or her competences | | | | čl. 22 st. 2 tač. 2
+22.5 | d | grupni tretman (group treatment) | comprises simultaneous work with persons with disorders of related categories, by counselling, psychotherapeutic or sociotherapeutic techniques | | | | čl. 22 st. 2 tač. 3
+22.6 | d | koordinisana briga (coordinated care) | is carried out for persons with complex, multiple needs who are at high risk or have a diagnosed mental disorder and need an individual recovery plan and coordination of services between the institutions of čl. 21 st. 2 and community partners, for continuity of care and to prevent repeated intervention in hospital | | | | čl. 21 st. 2; čl. 22 st. 2 tač. 4
+22.7 | d | programi psihosocijalne rehabilitacije (programmes of psychosocial rehabilitation) | are carried out by improving the quality of life, developing skills through occupational therapy and promoting independence, for better social inclusion | | | | čl. 22 st. 2 tač. 5
+! 22.8 | c | the action names all three items
+22.8 | o | CMH | create, and carry out with community partners, programmes of 1) promotion of mental health, 2) primary, secondary and tertiary prevention and early detection, 3) reduction of stigmatisation and discrimination
+! 23 | c | the action names both items
+23 | d | intervention in a specialist psychiatric outpatient clinic | is carried out through 1) the individual treatment of čl. 22 st. 4 and 2) the programmes of psychosocial rehabilitation of čl. 22 st. 7 | | | | čl. 22 st. 4; čl. 22 st. 7
 24.1 | c | the psychiatric ward of a hospital, the psychiatric clinic of a clinical centre, or a special hospital | carry out the medical intervention for persons with mental health disorders
 24.2 | d | medical intervention in the institutions of st. 1 | is carried out when it is the only or best way to protect the person's mental health; it comprises admission, detention or placement (zadržavanje, odnosno smještaj), individual treatment, group treatment, coordinated care, joint planning of release, and release | | | | čl. 24 st. 1
 24.3 | d | institute for forensic psychiatry (zavod za forenzičku psihijatriju) | carries out admission, detention or placement and release under the regulations on the execution of sanctions, and the other interventions of st. 2 under this Law | | | | čl. 24 st. 1; čl. 24 st. 2
+25.1 | o | HW | carry out the intervention in the institutions of čl. 21 st. 2 according to their competences, with a multidisciplinary approach and constant cooperation | | | | čl. 21 st. 2
+! 25.2 | c | the action names all three items
+25.2 | d | health workers of st. 1 | are 1) a doctor specialised in psychiatry or in child and adolescent psychiatry, 2) a graduate occupational therapist, 3) a graduate nurse, nurse or medical technician | | | | čl. 25 st. 1
+! 25.3 | c | the action names all five items
+25.3 | d | health associates of st. 1 | are 1) a graduate psychologist or specialist in medical psychology, 2) a graduate social worker, 3) a graduate professor of special education and rehabilitation, 4) a graduate special educator and rehabilitator for developmental disorders, 5) a graduate speech therapist or specialist in speech therapy or surdoaudiology | | | | čl. 25 st. 1
+26.1 | d | individualni plan oporavka (individual recovery plan) | is a recovery plan that covers the medical intervention and is made on the basis of the person's assessed needs, including the risk of the intervention
+26.2 | d | individual recovery plan | includes also a release plan | the intervention is applied in a psychiatric ward, a psychiatric clinic, a special hospital or an institute for forensic psychiatry | | | čl. 26 st. 1
+26.3 | c | TEAM | set the individual recovery plan; the team consists of the health workers and associates of čl. 25, in the institutions of čl. 21 st. 2 items 1 and 3 to 6 | | | | čl. 21 st. 2; čl. 25
+26.4 | o | TEAM | set the individual recovery plan with the person's participation, depending on the medical indications
+26.5 | o | TEAM | set the individual recovery plan with the participation of the legal representative and/or a person the person trusts | the person is wholly or partly deprived of legal capacity and the legal representative gave written consent to the intervention | | | čl. 26 st. 4
+26.6 | o | TEAM | set the individual recovery plan with the participation of the parent or guardian | the person is a child and the parent or guardian gave written consent to the intervention | | | čl. 26 st. 4
+26.7 | o | TEAM | revise the individual recovery plan together with the person, the family, the legal representative and/or the trusted person | the text names no actor beyond those who take part | count_per_year_min=1 | | čl. 26 st. 1
+26.8 | o | TEAM | place the individual recovery plan in the medical file | the text names no actor | | | čl. 26 st. 1
+27.1 | o | RCOM | carry out tasks that ensure protection of the rights of persons with mental health disorders by directing work and activities, on the principles of professional ethics and deontology
+27.2 | x | members of the Commission | receive a compensation
+27.3 | o | members of the Commission | keep the personal data on persons with mental health disorders as a professional secret, during and after the mandate
+27.4 | c | MR | appoint and dismiss the members of the Commission
+! 27.5 | c | the action names all five items
+27.5 | d | RCOM | has at least five members: 1) a doctor specialised in psychiatry or in child and adolescent psychiatry, 2) a graduate psychologist or specialist in medical psychology, 3) a graduate social worker, 4) a civil servant of the Ministry, 5) a representative of the association of persons with mental health disorders | | count_min=5 | | čl. 27 st. 1
+27.6 | d | RCOM | is appointed for a period of four years | | period_years=4
+27.7 | o | RCOM | adopt rules of procedure
+27.8 | o | RCOM | submit to the Ministry a report on its work and propose measures to improve mental health protection | | count_per_year_min=1
+28..1 | o | RCOM | establish the working conditions and the carrying out of the intervention in the mental health centre, ward, clinic, special hospital or institute for forensic psychiatry
+28..2 | o | RCOM | establish whether health workers and associates there fulfil their duties
+28..3 | o | RCOM | establish whether the rights of persons with mental health disorders are respected, also by receiving objections and complaints of the person, the legal representative, family members or the guardianship authority
+28..4 | o | RCOM | establish whether persons with mental health disorders fulfil their duties
+28..5 | o | RCOM | establish whether the procedures are carried out in accordance with this Law
 29.1 | c | emergency medical service, family medicine service or mental health centre of a health centre (dom zdravlja) | start the procedure for a medical intervention because the person's mental health has worsened | on the proposal of the person, a family member, the legal representative, or a doctor of medicine of one of these services
 29.2 | p | person with mental health disorders | turn to the mental health centre, the family medicine service or the emergency service, where a doctor of medicine assesses and establishes the need for further intervention in the centre, the psychiatric ward or the clinic | the person's mental health has worsened
 29.3 | o | family members; legal representative; guardianship authority; doctor of medicine of čl. 29 st. 1 | inform orally the ministry responsible for internal affairs and the emergency medical service of the person's threatening behaviour | they learn directly that the person's state endangers his or her own life and safety or those of others | | | čl. 29 st. 1
@@ -138,9 +600,102 @@
 35.4 | p | H | submit the person to the intervention without consent under čl. 32 | the consent was withdrawn; the text names no actor | | | čl. 32
 35.5 | o | P | place the written withdrawal in the medical file
 35.6 | o | P | enter the withdrawal in the medical file | the person does not want to withdraw the consent in writing
+! 36.1 | c | the conditions of the norm hold all three items
+36.1 | x | H | physically restrain a placed person | allowed exceptionally, when it is the only way to prevent the person from 1) seriously endangering his or her own life and safety, 2) seriously endangering the life and safety of others, or 3) destroying property of greater value; the text joins the three items by no word
+36.2 | o | doctor specialised in psychiatry, neuropsychiatry or child and adolescent psychiatry (doktor medicine – specijalista) | warn the person before the restraint that it will be used | | | | čl. 36 st. 1
+36.3 | o | H | enter in the medical file the measures and duration of the restraint and the name of the doctor who decided on it | the text names no actor | | | čl. 36 st. 2
+36.4 | o | HEADW | inform at once of the restraint the legal representative of a person wholly or partly deprived of legal capacity, or the parent or guardian of a child | | | | čl. 36 st. 2
+36.5 | x | H | continue the restraint for longer than four hours | unless a doctor specialised in psychiatry or in child and adolescent psychiatry decides otherwise on medical indications | duration_hours_max=4 | | čl. 36 st. 2
+36.6 | o | doctor of čl. 36 st. 5 | make and sign an explanation of the extension of the measures, which is placed in the medical file | the restraint is extended | | | čl. 36 st. 2; čl. 36 st. 5
+37 | o | PS | monitor and record in the medical file the person's physical and mental state | physical restraint is applied | | | čl. 36 st. 2
+38.1 | o | police official (policijski službenik) | respond to the call of a health worker | additional help is needed to overcome the person; only while the person resists physically and until care is ensured and the direct danger to that person or others removed
+38.2 | o | health worker who called the police (zdravstveni radnik) | explain the call afterwards in writing and place the explanation in the medical file
+38.3 | o | HEADW | deliver the explanation of st. 2 without delay to the ministry responsible for internal affairs | | | | čl. 38 st. 2
+39 | o | police official (policijski službenik) | take measures to find and return a person who left the ward, clinic, special hospital or institute for forensic psychiatry without permission | on the written or oral report of a doctor specialised in psychiatry, neuropsychiatry or child and adolescent psychiatry of that institution
+! 40.1 | c | the conditions of the norm hold all four items
+40.1 | x | H | apply electroconvulsive treatment without all the conditions being met | allowed only if, cumulatively: 1) it is in the person's best interest with regard to health; 2) all other methods of treatment were tried before; 3) the person was informed of the treatment in writing; 4) the person consented to it by a written statement; the text names no actor
+40.2 | x | H | apply electroconvulsive treatment without prior medication, that is anaesthetics and muscle relaxants | the text names no actor
+40.3 | o | H | place the data on the treatment and the person's written consent in the medical file | the text names no actor | | | čl. 40 st. 1 tač. 4
+41 | p | H | treat a person with mental health disorders for the purpose of clinical research | in accordance with the regulation on health care; the text names no actor
+42.1 | d | zajedničko planiranje otpusta (joint planning of release) | includes assessing the person's medical, social and economic needs during the intervention, the possibility of return to the family and the services of community partners, to ensure continuity of care after release
+! 42.2 | c | the addressee names all six items
+42.2 | o | 1) doctor specialised in psychiatry or in child and adolescent psychiatry; 2) nurse, medical technician or social worker as release coordinator; 3) health worker or associate of the mental health centre as care coordinator; 4) representative of the centre for social work; 5) the person; 6) the person's family | take part in the joint planning of release | reference as printed: item 3 cites čl. 26 (čl. 25 is presumably meant) | | | čl. 26; čl. 42 st. 1
+! 42.3 | c | the addressee names all three items
+42.3 | o | persons of st. 2 items 1 to 4; 1) the person wholly or partly deprived of legal capacity; 2) legal representative; 3) person he or she trusts | take part in the joint planning of release | the person is wholly or partly deprived of legal capacity; items 2 and 3 are joined by 'i/ili' | | | čl. 42 st. 2
+42.4 | o | MR | adopt the rulebook on the joint planning of release
+42.5 | o | MR | prescribe in the rulebook the kinds of release plans, the assessment of needs and the manner of planning, coordinating and carrying out the plan | reference as printed: 'stava 5.' (st. 4 is presumably meant) | | | čl. 42 st. 5
 43.1 | o | H | release the person with a release plan, in accordance with the regulation on health records and statistics | the person gave written consent; the health reasons for the intervention have ceased; the text names no actor
 43.2 | o | H | release the person with a release plan, in accordance with the regulations on non-contentious procedure | the person did not give written consent; the health reasons for the intervention have ceased; the text names no actor | | | čl. 43 st. 1
 43.3 | o | institute for forensic psychiatry (zavod za forenzičku psihijatriju) | release the person with a release plan, in accordance with the regulations on criminal procedure and the execution of sanctions | | | | čl. 43 st. 1
 43.4 | o | H | send a copy of the release letter to the mental health centre | the text names no actor
+44 | o | H | keep the medical file and records of persons with mental health disorders in accordance with the law on health records and statistics | the text names no actor
+45.1 | d | data from the medical file and records | are personal data under the regulations on personal data protection
+45.2 | o | health workers and health associates treating the person; other employees of health institutions | keep the data of st. 1 in accordance with the regulations on personal data, health care and criminal law | | | | čl. 45 st. 1
+46.1 | p | H | deliver data from the medical file to the court and the prosecutor's office | in accordance with the regulations on criminal procedure; the text names no actor
+46.2 | p | H | deliver data from the medical file to the guardianship authority | in accordance with the regulations on social protection and family relations; the text names no actor
+! 46.3 | c | the action names all three items
+46.3 | p | H | deliver data from the records to 1) the Health Insurance Fund, 2) the Republic Institute of Statistics, 3) the Institute of Public Health | the text names no actor
+46.4 | d | medical file of st. 1 and records of st. 2 | contain only the data necessary for the purpose for which their delivery is requested | as printed the records are those 'iz stava 2.' (st. 3 speaks of records) | | | čl. 46 st. 1; čl. 46 st. 2
+47 | d | socijalna inkluzija (social inclusion) | is realised by raising the person's social functioning, mental health and quality of life in the family, work and social environment, with the aim of deinstitutionalisation
+48.1 | d | life in the community | gives the person more natural and stimulating living conditions, more frequent and varied daily activities, more social interaction and reintegration, and more personal independence than an institution
+48.2 | d | life in the community | is realised through sheltered housing units | | | | čl. 48 st. 1
+48.3 | d | special form of life in the community | is realised through homofamily and heterofamily placement
+49.1 | o | zaštićena stambena jedinica (sheltered housing unit) | provide accommodation to a person who cannot be cared for otherwise | the person's state does not require detention or placement in a special hospital
+! 49.2 | c | the action names both items
+49.2 | d | life in a sheltered housing unit | is ensured through 1) sheltered living and 2) living with support
+49.3 | d | zaštićeno stanovanje (sheltered living) | provides 24-hour supervision and support by health workers, health associates and social protection professionals to persons living in small groups and housing units, who learn social skills to prepare for independent life | | hours_per_day=24 | | čl. 49 st. 2 tač. 1
+49.4 | d | stanovanje uz podršku (living with support) | provides care in which professional support depends on the persons' needs and 24-hour supervision is not needed | | | | čl. 49 st. 2 tač. 2
+50 | d | homoporodični i heteroporodični smještaj (homofamily and heterofamily placement) | is a model of placement based on a contract between the special hospital that treated the person and the person's own or another family, to prepare for reintegration
+51 | x | any person | discriminate in any way against a citizen or patient in mental health protection
+52 | x | any person | abuse mental health protection, by ill-treatment, neglect, exploitation, stigmatisation, abuse, or inhuman or degrading treatment of a citizen or patient
+53 | x | any person | apply psychosurgery or sterilisation in the treatment of persons with mental health disorders
+54 | x | any person | apply electroconvulsive treatment to a child
+55 | c | MIN | carry out administrative supervision over the application of this Law
+56 | c | INSP | carry out inspection supervision over the application of this Law, in accordance with the law on inspections
+57.1.1 | c | INSP | order that the medical file and records prescribed by this Law be kept
+57.1.2 | c | INSP | order the director of the hospital, clinical centre, special hospital or institute for forensic psychiatry to carry out the measures the Commission proposed
+57.1.3 | c | INSP | prohibit any discrimination of a citizen or patient in mental health protection
+57.1.4 | c | INSP | prohibit abuse of a citizen or patient in mental health protection
+57.1.5 | c | INSP | prohibit psychosurgery and sterilisation in the treatment of persons with mental health disorders
+57.1.6 | c | INSP | prohibit electroconvulsive treatment of a child with mental health disorders
+57.1.7 | c | INSP | prohibit other acts contrary to this Law and to regulations based on it
+57.2 | o | INSP | file a criminal report with the prosecutor's office | suspicion of the acts of items 3 to 6; reference as printed: items 'ovog člana' (those of st. 1 are meant) | | | čl. 57 st. 1
+! 58 | c | the action names both items
+58 | d | supervision over the work of health institutions | comprises 1) professional supervision and 2) internal supervision
+59.1 | d | professional supervision (stručni nadzor) | is carried out regularly and extraordinarily
+59.2 | c | MIN | carry out regular and extraordinary professional supervision, in accordance with the regulation on health care | | | | čl. 59 st. 1
+60.1 | o | H | carry out internal supervision over the work of its units, health workers and health associates
+60.2 | o | director of the health institution (direktor zdravstvene ustanove) | prescribe by a general act how internal supervision is carried out | | | | čl. 60 st. 1
+61.1 | c | MR | appoint by a ruling the commission for regular professional supervision, made up of civil servants of the Ministry
+61.2 | c | MR | appoint by a ruling the commission for extraordinary professional supervision, made up of civil servants of the Ministry and/or distinguished experts in psychiatry, with both sexes represented | on the proposal of the health chamber
+61.3 | x | members of the commissions of čl. 61 st. 1 and 2 | receive a compensation | | | | čl. 61 st. 1; čl. 61 st. 2
+61.4 | o | commission for professional supervision (komisija) | submit a report to the minister on the state found and propose measures if it is not satisfactory | after the supervision of st. 1 or 2 | | | čl. 61 st. 1; čl. 61 st. 2
+61.5 | o | MR | make a ruling with a time limit for the measures of st. 4 | | | | čl. 61 st. 4
+61.6 | p | MR | temporarily prohibit psychiatric activity in the health institution | the institution did not carry out the ordered measures within the time set
+62 | x | person with a lower professional title than the highest title of an employee of the supervised institution | take part in extraordinary professional supervision | the commission is made up of distinguished experts under čl. 61 st. 2 | | | čl. 61 st. 2
+63.1.1 | x | legal person (pravno lice) | deny or breach the person's rights of čl. 15 and 16 | | fine_min_km=10000; fine_max_km=100000 | | čl. 15; čl. 16
+63.1.2 | x | legal person (pravno lice) | fail to obtain the person's written consent to the intervention | | fine_min_km=10000; fine_max_km=100000 | | čl. 31
+63.1.3 | x | legal person (pravno lice) | fail to let a person wholly or partly deprived of legal capacity consult a person he or she trusts | | fine_min_km=10000; fine_max_km=100000 | | čl. 31
+63.1.4 | x | legal person (pravno lice) | fail to obtain the legal representative's written consent to the intervention | | fine_min_km=10000; fine_max_km=100000 | | čl. 31
+63.1.5 | x | legal person (pravno lice) | fail to explain beforehand in writing the consequences of ending the intervention to a person who withdrew consent | | fine_min_km=10000; fine_max_km=100000 | | čl. 35
+63.1.6 | x | legal person (pravno lice) | fail to explain beforehand in writing the consequences of ending the intervention to the parent, guardian or legal representative who withdraws consent | | fine_min_km=10000; fine_max_km=100000 | | čl. 35
+63.1.7 | x | legal person (pravno lice) | fail to monitor and record the person's physical and mental state during physical restraint | | fine_min_km=10000; fine_max_km=100000 | | čl. 37
+63.1.8 | x | legal person (pravno lice) | have a health worker who does not explain the call to the police in writing | | fine_min_km=10000; fine_max_km=100000 | | čl. 38
+63.1.9 | x | legal person (pravno lice) | have a head of ward or director who does not deliver the explanation to the ministry responsible for internal affairs | | fine_min_km=10000; fine_max_km=100000 | | čl. 38
+63.1.10 | x | legal person (pravno lice) | carry out clinical research on a person with mental health disorders contrary to čl. 41 | | fine_min_km=10000; fine_max_km=100000 | | čl. 41
+63.1.11 | x | legal person (pravno lice) | 'prohibit' other acts contrary to this Law and to regulations based on it | as printed: 'zabrani druge radnje koje su suprotne ovom zakonu'; the same words are the inspector's power in čl. 57 st. 1 item 7 | fine_min_km=10000; fine_max_km=100000
+63.2 | x | responsible person in the legal person (odgovorno lice u pravnom licu) | commit the misdemeanours of st. 1 | | fine_min_km=1000; fine_max_km=20000 | | čl. 63 st. 1
+63.3 | d | legal person or health institution where clinical research contrary to čl. 41 is carried out | bears criminal responsibility under the criminal legislation | the research causes a considerable worsening of someone's health | | | čl. 41
+64.1.1 | x | natural person (fizičko lice) | act contrary to čl. 20 | | fine_min_km=1000; fine_max_km=10000 | | čl. 20
+64.1.2 | x | natural person (fizičko lice) | act contrary to čl. 35 | | fine_min_km=1000; fine_max_km=10000 | | čl. 35
+64.1.3 | x | natural person (fizičko lice) | act contrary to čl. 37 | | fine_min_km=1000; fine_max_km=10000 | | čl. 37
+64.1.4 | x | natural person (fizičko lice) | act contrary to čl. 38 | | fine_min_km=1000; fine_max_km=10000 | | čl. 38
+64.1.5 | x | natural person (fizičko lice) | act contrary to čl. 39 | | fine_min_km=1000; fine_max_km=10000 | | čl. 39
+64.2 | d | responsible person in the legal person, or natural person who approves or carries out clinical research contrary to čl. 41 in a health institution | bears criminal responsibility under the criminal legislation | the research causes a considerable worsening of someone's health | | | čl. 41
+! 65.1 | c | the action names both items
+65.1 | o | MR | adopt the rulebooks on 1) the general risk assessment and risk monitoring plan (čl. 30) and 2) the joint planning of release (čl. 42) | transitional | deadline_years=1; deadline_from=entry into force of this Law | | čl. 30; čl. 42
+! 65.2 | c | the action names the only item
+65.2 | o | MR | adopt the programme for 1) the promotion of citizens' mental health in the Republic for a period of three years (čl. 11) | transitional | deadline_months=6; deadline_from=entry into force of this Law; period_years=3 | | čl. 11
+66 | p | health worker or health associate who met the requirements on education under the earlier regulations, or trained in health education institutions, and whose title has changed | work in mental health protection under equal conditions as the health workers and associates of čl. 26 st. 2 and 3 | with the education acquired; reference as printed: 'člana 26.' (čl. 25 is presumably meant) | | | čl. 26 st. 2; čl. 26 st. 3
 67 | d | Zakon o zaštiti lica sa mentalnim poremećajima (46/04) | ceases to be in force when this Law enters into force
 68 | d | LAW | enters into force on the eighth day after its publication in the gazette

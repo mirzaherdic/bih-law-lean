@@ -4,11 +4,19 @@ Part of `corpus/notes/rs.md`, which names the other parts; moved here word for w
 
 ## Zakon o zaštiti mentalnog zdravlja (MH-2783)
 
-Act: `rs/zakon-o-zastiti-mentalnog-zdravlja` (67/20, no amendment); 39 norms, only on admission, detention or placement, consent, release and the references to other laws (čl. 8, 24, 29 to 35, 43, 67, 68).
+Act: `rs/zakon-o-zastiti-mentalnog-zdravlja` (67/20, no amendment); all 68 articles extracted in MH-3107, 234 norms.
 
 - **It leaves detention without consent to the law on non-contentious procedure** (čl. 33; also čl. 8, 30 st. 1, 43 st. 2): no longest time and no time for proposing an extension of its own, unlike the laws of FBiH
   and Brčko. So čl. 44 to 59 of that law govern, with one year (čl. 54) and 30 days (čl. 55). Forensic psychiatry follows criminal procedure and the law on the execution of sanctions (čl. 34).
 - **What it adds**: its own grounds for detention without consent (čl. 32), wider than danger; st. 1 joins its three items with no word, so whether one is enough is not written.
+- **Leads seen while reading in MH-3107, not findings.**
+  - Čl. 36 st. 2 and 3 let a neuropsychiatrist order physical restraint; st. 5 (extension) and čl. 37 (monitoring) name only the psychiatrist and the child psychiatrist.
+  - Čl. 35 st. 2 and 3 ask for an explanation of the consequences and an official note; čl. 63 st. 1 items 5 and 6 fine an explanation that was not in writing.
+  - Čl. 40 st. 1 item 4 asks for the person's own consent to electroconvulsive treatment and has no rule for a person unable to consent; čl. 31 st. 3 lets the legal representative consent to interventions.
+  - Čl. 16 st. 2 item 9 allows restricting items 2, 3 and 4; item 4 is the ban on media use of recordings without consent.
+  - Čl. 63 st. 1 item 11 fines a legal person that 'prohibits' unlawful acts, the words of the inspector's power in čl. 57 st. 1 item 7.
+  - No fine for a breach of čl. 36 (when restraint is allowed), 40 (electroconvulsive treatment) or 51 to 54 (prohibitions); čl. 57 st. 2 has the inspector file a criminal report for the latter.
+  - Compare the fines of čl. 63 and 64 with the limits of the RS misdemeanour law, and čl. 16 st. 1 item 14 with the abortion law 34/08.
 - **Used for** BIH-3963. **Not searched** for candidates: neither within itself nor against čl. 44 to 59, the health care law or the criminal laws.
 - **Wrong references as printed** are in `meta.json`.
 

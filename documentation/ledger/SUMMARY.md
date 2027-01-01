@@ -12,15 +12,15 @@ Acts: 1342 (1095 with extracted norms). Techniques: 10. Pairs: 13420.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 22 | 247 | 286 | 313 | 4 | 0 | 0 | 470 | 868 |
-| finite_case | 16 | 247 | 340 | 236 | 13 | 119 | 331 | 40 | 839 |
-| threshold_grid | 30 | 247 | 354 | 247 | 45 | 175 | 223 | 21 | 878 |
-| dead_rule | 21 | 247 | 232 | 291 | 0 | 0 | 10 | 541 | 791 |
-| impossible_duty | 22 | 247 | 232 | 302 | 0 | 0 | 11 | 528 | 803 |
-| definition_defect | 20 | 0 | 481 | 95 | 0 | 0 | 116 | 630 | 596 |
-| gap | 22 | 247 | 235 | 397 | 0 | 0 | 17 | 424 | 901 |
-| temporal_scope | 23 | 247 | 230 | 454 | 3 | 0 | 34 | 351 | 954 |
-| joint_compliance | 14 | 247 | 349 | 115 | 8 | 42 | 566 | 1 | 725 |
+| semantic | 24 | 247 | 286 | 311 | 4 | 0 | 0 | 470 | 868 |
+| finite_case | 18 | 247 | 340 | 234 | 13 | 119 | 331 | 40 | 839 |
+| threshold_grid | 32 | 247 | 354 | 245 | 45 | 175 | 223 | 21 | 878 |
+| dead_rule | 23 | 247 | 232 | 289 | 0 | 0 | 10 | 541 | 791 |
+| impossible_duty | 24 | 247 | 232 | 300 | 0 | 0 | 11 | 528 | 803 |
+| definition_defect | 22 | 0 | 481 | 95 | 0 | 0 | 116 | 628 | 598 |
+| gap | 24 | 247 | 235 | 395 | 0 | 0 | 17 | 424 | 901 |
+| temporal_scope | 25 | 247 | 230 | 452 | 3 | 0 | 34 | 351 | 954 |
+| joint_compliance | 16 | 247 | 349 | 113 | 8 | 42 | 566 | 1 | 725 |
 | amendment_regression | 4 | 0 | 438 | 3 | 0 | 158 | 701 | 38 | 445 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 1342 (1095 with extracted norms). Techniques: 10. Pairs: 13420.
 | health | 17 | 600 | 185 | 169 | 4 | 29 | 145 | 171 | 971 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 40 | 71 | 74 | 0 | 8 | 37 | 52 | 193 |
-| other | 95 | 840 | 2254 | 1064 | 20 | 217 | 1176 | 1754 | 4253 |
+| other | 113 | 840 | 2254 | 1048 | 20 | 217 | 1176 | 1752 | 4255 |
 | pensions | 0 | 168 | 41 | 42 | 0 | 20 | 15 | 14 | 251 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
 | property | 15 | 0 | 76 | 119 | 4 | 23 | 60 | 93 | 210 |
@@ -47,7 +47,7 @@ Acts: 1342 (1095 with extracted norms). Techniques: 10. Pairs: 13420.
 
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| brcko | 13 | 72 | 215 | 142 | 2 | 26 | 69 | 171 | 442 |
+| brcko | 22 | 72 | 215 | 134 | 2 | 26 | 69 | 170 | 443 |
 | canton-10 | 7 | 112 | 63 | 56 | 8 | 14 | 76 | 114 | 238 |
 | canton-bosansko-podrinjski | 3 | 48 | 41 | 57 | 8 | 11 | 53 | 79 | 149 |
 | canton-hercegovacko-neretvanski | 9 | 16 | 43 | 36 | 1 | 17 | 51 | 67 | 104 |
@@ -58,7 +58,7 @@ Acts: 1342 (1095 with extracted norms). Techniques: 10. Pairs: 13420.
 | canton-unsko-sanski | 0 | 16 | 73 | 89 | 3 | 18 | 76 | 115 | 178 |
 | canton-zapadnohercegovacki | 19 | 80 | 48 | 95 | 2 | 33 | 112 | 161 | 242 |
 | canton-zenicko-dobojski | 3 | 16 | 64 | 41 | 8 | 17 | 53 | 118 | 124 |
-| fbih | 61 | 392 | 669 | 609 | 13 | 112 | 454 | 720 | 1731 |
+| fbih | 70 | 392 | 669 | 601 | 13 | 112 | 454 | 719 | 1732 |
 | rs | 14 | 392 | 633 | 518 | 2 | 59 | 216 | 276 | 1557 |
 | state | 62 | 560 | 1052 | 559 | 2 | 119 | 553 | 723 | 2233 |
 
@@ -107,7 +107,7 @@ Acts: 1342 (1095 with extracted norms). Techniques: 10. Pairs: 13420.
 | `brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | stale |
 | `brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima` | limited | pending | pending | searched | searched | searched | searched | partial | not_applicable | unsupported |
 | `brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine` | partial | searched | searched | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
+| `brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
 | `brcko/zakon-o-zastiti-od-klevete-brcko-distrikta-bosne-i-hercegovine` | searched | unsupported | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | searched |
@@ -598,7 +598,7 @@ Acts: 1342 (1095 with extracted norms). Techniques: 10. Pairs: 13420.
 | `fbih/zakon-o-zastiti-od-klevete-federacije-bosne-i-hercegovine` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-zastiti-od-pozara-i-vatrogastvu` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-zastiti-okolisa` | searched | partial | partial | searched | searched | searched | searched | searched | partial | not_applicable |
-| `fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama` | partial | partial | partial | partial | partial | searched | partial | partial | partial | pending |
+| `fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `fbih/zakon-o-zastiti-prirode` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-zastiti-zraka` | searched | partial | partial | searched | searched | searched | searched | searched | partial | not_applicable |
 | `fbih/zakon-o-zdravstvenoj-zastiti` | partial | partial | pending | partial | partial | searched | partial | partial | partial | searched |

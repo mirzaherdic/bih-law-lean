@@ -134,8 +134,6 @@ REGISTER = "https://fbihvlada.gov.ba/bosanski/zakoni/"
 FOLDER = "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem/"
 
 
-PARTIAL = ("MH-2456: only the provisions on detention, involuntary placement, its extension, release, appeal and their fines have norms "
-           "(mental_disorders_norms.txt), for the comparison with the law on non-contentious procedure; the rest of the act was read, not extracted.")
 
 
 def amendment(issue: str, page: str) -> dict:
@@ -210,7 +208,7 @@ def main() -> int:
             check_gazette(act, args.offline)
         procurement.build_act(act, args.offline)
         path = procurement.folder(act) / "meta.json"
-        meta = {**json.loads(path.read_text(encoding="utf8")), "norms_partial": PARTIAL}
+        meta = json.loads(path.read_text(encoding="utf8"))
         if act.get("layout"):   # build_act does not write it
             meta["paragraphs_by_position"] = True
         path.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")

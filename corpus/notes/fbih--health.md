@@ -216,13 +216,21 @@ Act: `fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije`
 
 ## Zakon o zaštiti osoba sa duševnim smetnjama (MH-2456)
 
-Acts: `fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama` (37/01, 40/02, 52/11, 14/13); 54 norms, only on detention, placement, extension, release, appeal and their fines.
+Acts: `fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama` (37/01, 40/02, 52/11, 14/13); all 66 articles extracted in MH-3107, 221 norms.
 
 - **It goes before the law on non-contentious procedure** (ZVP čl. 45–59) where both have a rule: later and narrower. Six months, not one year (čl. 33); extension proposed 15 days, not 30, before the end (čl. 34).
   What it leaves open, the ZVP fills (seven days for the whole procedure, consent before witnesses).
 - **Paragraphs carry no numbers** and are cited by position; items are '1.', '2.', so their norms stay on the paragraph.
 - **Searched in MH-2456** (`documentation/leads/mh-2456-mental-disorders.md`): BIH-3825 (čl. 34 vs the fine of čl. 54 st. 1 tač. 9, which 52/11 left at 30 days), BIH-3826.
 - **Not searched:** čl. 43a and 44 (insane offenders) against the criminal laws; the articles outside placement.
+- **Conditions in lists** (čl. 15 st. 1, 16 st. 1) are one norm whose conditions hold all items. The fines of čl. 54 are prohibitions, one per item.
+- **Leads seen while reading in MH-3107, not findings.**
+  - Čl. 8 st. 3 lets a person unable to consent have the procedure in his or her best interest; st. 4 and 5 ask for the representative's or the commission's consent.
+  - Čl. 18 st. 1 keeps the medical file for the court alone ('isključivo'); st. 4 and čl. 17 st. 3 let data go to other bodies.
+  - Čl. 20 st. 2 and 3: the psychiatrist proposes that an interview not take place and the court decides; st. 4 calls both st. 1 and st. 2 a decision of the psychiatrist.
+  - Čl. 3 item 5: a child is under 14; the RS law (čl. 17 st. 3) goes to 18.
+  - Čl. 25 st. 1 asks for an examination at once, čl. 26 st. 1 gives 72 hours for the decision; the court's 24 hours run only from that decision (čl. 27).
+  - Čl. 54 has no fine for a breach of čl. 45, 48 or 49 (physical force), only for abuse of čl. 47.
 
 ## Medicines, accreditation, tobacco, financial consolidation (MH-3093)
 
