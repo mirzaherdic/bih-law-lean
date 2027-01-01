@@ -164,3 +164,14 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
   `innovation entity (inovacioni subjekat)`, `innovation infrastructure entity (…)`, `beneficiary of the Fund (…)`. Value keys:
   `count_min_scientific_title`, `count_min_research_associate`, `grade_average_min` with `grade_average_min_scale_5` ('8,0 или
   3,5'), `election_periods_min`, `fraction_min` / `fraction_max_employed`, `deadline_day` ("03-31", a day of every year).
+
+- RS laws and bylaws on quality assurance and the Agency for Higher Education, and on titles (MH-3163: Zakon o Agenciji za visoko obrazovanje 42/24;
+  Zakon o zvanjima 33/14, 63/14; the Agency's rulebooks 56/25, 24/26, 19/26) use `accreditation agency (Agencija za visoko obrazovanje Republike
+  Srpske)` with its organs after a semicolon (`…; director; direktor)`, `…; governing board; upravni odbor)`, `…; Accreditation Council;
+  Akreditacijsko vijeće)`, `…; Appeals and Complaints Committee; Odbor za žalbe i prigovore)`, `…; coordinator; koordinator akreditacije)`), `review
+  commission (Komisija recenzenata)` (initial accreditation), `expert commission (Komisija stručnjaka)` (accreditation), `reviewer (recenzent)`,
+  `accreditation agency (Agencija za razvoj visokog obrazovanja i osiguranje kvaliteta, HEA)` for the state one, `holder of a foreign higher education
+  qualification (…)`, `applicant for recognition (…)`, `person who completed a … study of the … cycle` and `holder of a title` (titles). 'Work permit'
+  is dozvola za rad. Value keys: `level_min`, `share_min_level_2` / `share_above_level_3` / `count_min_level_1` (levels at which standards are met),
+  `count_academic`, `count_business`, `count_students` (composition), `ects_credits_total`, `semesters_min`, `extension_days_max`, `report_age_years_max`;
+  a deadline before an event has `deadline_from` "counted back from …". What a rulebook is to prescribe is one norm per paragraph.

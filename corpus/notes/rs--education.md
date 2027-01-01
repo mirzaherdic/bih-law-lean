@@ -1,4 +1,4 @@
-# Notes on single acts: Republika Srpska: scientific research and innovation.
+# Notes on single acts: Republika Srpska: scientific research, innovation and higher education.
 
 Part of `corpus/notes/rs.md`, which names the other parts.
 
@@ -28,3 +28,28 @@ Acts: `rs/zakon-o-naucnoistrazivackoj-djelatnosti-i-tehnoloskom-razvoju` (6/12, 
   - Both are in force and define apart: innovation (čl. 2 item р; čl. 6 tač. 2), innovation centre (čl. 97; čl. 27), science and technology park (čl. 100; čl. 33), technology transfer centre (čl. 101, 'exclusively' for transfer; čl. 28, 36).
   - Čl. 98 st. 1 of the research law lets the park be an institution, company, association or foundation; čl. 33 of the innovation law only a company.
 - **BIH-0323.** Čl. 44 st. 2 asks a scientific title of the director of a public institute founded by the Government. Čl. 52 leaves an institute within a higher education institution to the law on higher education and the institution's statute.
+
+## Quality assurance in higher education, the Agency and titles (MH-3163)
+
+Acts: `rs/zakon-o-agenciji-za-visoko-obrazovanje-republike-srpske` (42/24, 258 norms), `rs/zakon-o-zvanjima-koja-se-sticu-zavrsetkom-visokog-obrazovanja` (33/14, 63/14, 70), `rs/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa` (19/26, 201), `rs/pravilnik-o-pocetnoj-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa` (56/25, 24/26, 87), `rs/pravilnik-o-postupku-priznavanja-strane-visokoskolske-kvalifikacije` (56/25, 61). Every article, paragraph and item read.
+
+- **The repealed law 67/20, 16/23 has no norms, on purpose.** All 51 articles were read. 42/24 čl. 60 has evaluation and recognition procedures begun before 25. 5. 2024 continue and end *under 42/24*, so they need nothing of the old law; čl. 59 st. 4 keeps the old *bylaws* for a time, not the law; čl. 61 keeps office holders until their term ends. 67/20 čl. 49 (old rules for procedures begun earlier) concerned procedures begun before 67/20 and ended with it. A finding on a decision taken before 25. 5. 2024 would need its norms extracted then.
+- **Missing decision.** The Assembly's decision on retroactive effect of a provision of 42/24 was not found: whether čl. 60 is the provision is not known.
+- **Passive duties.** Where the text names no body, the addressee is read from a neighbouring provision and a condition says so. Cyrillic items of the titles law have no `tač.` form: `action` names them "(item а)".
+- **Wrong references as printed** (19/26): čl. 36 st. 4 cites 'st. 2' for the appeal of st. 3, and st. 5 'st. 3' for the decision of st. 4; čl. 41 cites 'čl. 32–35', the decision is in čl. 36.
+- **Leads seen while reading, not findings.** Within 42/24 and its rulebooks:
+  - 42/24 čl. 36 st. 3 has the director adopt the annual plan of accreditation; 19/26 čl. 3 st. 3 the Agency, after consulting the institutions.
+  - 42/24 čl. 30 st. 3 asks the Ministry's opinion for the List of Reviewers; 56/25 čl. 5 st. 4 and 19/26 čl. 15 st. 4 do not mention it.
+  - 42/24 čl. 41 st. 1 names HEA's recommendation for all three outcomes; 19/26 čl. 36 st. 2 only for the two decisions, not for the letter of expectation.
+  - 42/24 čl. 36 st. 2 has every licensed programme accredited; 19/26 čl. 4 caps the programmes applied for with a university at eight, with a college at four (čl. 5 opens applications between cycles).
+  - 42/24 čl. 45 st. 1 interrupts for facts affecting the decision; 19/26 čl. 9 st. 4 adds facts affecting 'legitimacy'. 19/26 čl. 8 st. 3 rejects an improper application and names no remedy.
+  - 42/24 čl. 28 st. 2 and 3: a changed place, name or field needs initial accreditation; 56/25 čl. 17 sends these to the shortened procedure. Čl. 16 st. 1 (24/26) asks two members present at a virtual visit, čl. 17 st. 1 allows a fully virtual one.
+  - 24/26 took the review reports out of 56/25 čl. 9 and 18; čl. 8 st. 2 and 12 st. 1 still speak of them.
+  - 19/26 čl. 31 st. 2: a standard with one requirement at level I and another at level II fits items 2 and 3.
+  - 42/24 čl. 53 st. 1 and 56/25 čl. 10 st. 4 list different contents of the recognition decision. 56/25 čl. 5 st. 1 tač. 3 asks a certificate of citizenship of BiH *and* Republika Srpska.
+- **With other acts:**
+  - 42/24 čl. 41 st. 5 has an authority prohibit the activity after a final refusal; Zakon o visokom obrazovanju čl. 43 tač. 5 ends the institution's work on that day by law.
+  - 42/24 čl. 51 st. 5 recognises Serbian qualifications on request for the labour market; Zakon o visokom obrazovanju čl. 109 st. 4 only for employment in the institutions of BiH, the Federation and Brčko.
+  - The titles law speaks of the Minister of Education and Culture (čl. 13, 15, 22); higher education is now with another ministry (42/24 čl. 8 st. 4).
+  - 42/24 čl. 24 st. 3 and 4 tie the RS standards to the state criteria; the composition of the expert commission (19/26 čl. 19) and the expert lists (42/24 čl. 10 st. 1 tač. 12) compare with the state framework law čl. 48, 49.
+  - State framework law čl. 49 has the accreditation decision issued by the ministry of Republika Srpska (sixth indent), and the list of experts set by a state commission and adopted by all the education ministries (second and third indents); 42/24 čl. 41 st. 1 gives the decision to the director of the RS Agency, čl. 10 st. 1 tač. 12 the List of Experts to its governing board.

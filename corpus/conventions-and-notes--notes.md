@@ -276,6 +276,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o lovstvu (MH-2903) | `notes/rs--criminal-law.md` |
 | Zakon o kulturnim dobrima: norms (MH-2901) | `notes/rs--criminal-law.md` |
 | Laws on scientific research and on innovation (MH-3126) | `notes/rs--education.md` |
+| Quality assurance in higher education, the Agency and titles (MH-3163) | `notes/rs--education.md` |
 | Zakon o zaštiti prirode: norms (MH-2902) | `notes/rs--environment.md` |
 | Закон о привредним друштвима Републике Српске (MH-303) | `notes/rs--finance.md` |
 | Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322) | `notes/rs--finance.md` |
