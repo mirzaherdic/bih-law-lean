@@ -253,6 +253,7 @@ Recipe: `scripts/corpus/sbk_primary_assessment_amendments.py`; the files, pages 
 
 Searched on 2026-12-29. "Text layer" means the file was opened and its opening and article numbers seen; no file was compared with a
 second copy. Ingest issues: MH-3190 (standards, textbooks, hiring), MH-3191 (school rulebooks), MH-3192 (higher and adult education).
+The higher and adult education acts are ingested: `canton-srednjobosanski--higher-education.md`.
 
 **Searched.** 158 issue files of Službene novine SBK (2013–2019, 2026), the registers of 2016 and 2020–2025, the Assembly's work
 programmes 2014–2026 and the pages of the Ministry (`mozks-ksb.ba/dokumenti/`). Not covered: issues before 2013 are not posted, and

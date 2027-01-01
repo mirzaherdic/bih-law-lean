@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3192 · Ingest: ten bylaws of Srednjobosanski kanton on higher and adult education (accreditation 5/25, its costs 8/25, register 5/26, diploma 5/25 with 6/26, fields 5/25, titles 8/25, standards 11/13, founding commission 9/13, adult education standards 2/19 and organiser procedure 2/25) and the interpretation 12/25; 9/13 and 11/13 from the Ministry's copies, their gazette pages are unavailable; norms: MH-3513 to MH-3516
 - 2027-01-01 · MH-3193 · Ingested seven Hercegovačko-neretvanski kanton bylaws: higher education norms 7/12, founding commission and register 1/13, accreditation 4/14 with 8/24, its costs 9/14, scholarships 15/24, education inspectors' card 6/05; norms: MH-3508
 - 2027-01-01 · MH-3188 · Ingested three Zapadnohercegovački kanton school rulebooks: assessment (15/18 with 24/26), supervision (15/18), school boards (12/18 with 13/18); 83 articles. Filed MH-3497 (norms), MH-3498 (the other rulebooks) and MH-3499 (school laws lack 13/24 and 17/24).
 - 2027-01-01 · MH-3183 · Norms of the Bosansko-podrinjski kanton standards for secondary (10/23, 252 norms) and higher education (13/26, 224 norms) extracted, every paragraph and item covered; candidate search filed as MH-3490

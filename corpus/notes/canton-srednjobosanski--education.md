@@ -129,3 +129,15 @@ Acts: `canton-srednjobosanski/pravilnik-o-udzbenickom-standardu`, `canton-srednj
 - **Silence proves nothing** in the preschool standards after čl. 16 item 5, nor at a `[…]` in the secondary standards; `meta.json` has what the Croatian column says there.
 - **Preschool standards** rest on the law of 11/01, repealed by 10/17; the gazette still cites them as in force in 2025 and 2026.
 - **Class sizes of 2020/2021**: 11/20, item 660, allowed other numbers for that school year only. Not in the text.
+
+## Higher education and adult education bylaws (MH-3192)
+
+Acts: `canton-srednjobosanski/pravilnik-o-postupku-akreditacije-visokoskolskih-ustanova-i-studijskih-programa-prvog-i-drugog-ciklusa-studija`, `canton-srednjobosanski/odluka-o-visini-troskova-akreditacije-visokoskolskih-ustanova-i-studijskih-programa`, `canton-srednjobosanski/pravilnik-o-registru-visokoskolskih-ustanova-i-studijskih-programa`, `canton-srednjobosanski/pravilnik-o-sastavu-i-radu-povjerenstva-maticara`, `canton-srednjobosanski/pravilnik-o-sadrzaju-diplome-i-dodatka-diplomi-koje-izdaju-visokoskolske-ustanove`, `canton-srednjobosanski/pravilnik-o-naucnim-podrucjima-poljima-i-granama`, `canton-srednjobosanski/pravilnik-o-sticanju-i-koristenju-akademskih-titula-naucnih-i-strucnih-zvanja-na-visokoskolskim-ustanovama`, `canton-srednjobosanski/standardi-i-normativi-za-obrazovanje-odraslih-osoba`, `canton-srednjobosanski/pravilnik-o-postupku-utvrdjivanja-zadovoljenosti-uslova-za-rad-organizatora-obrazovanja-odraslih-osoba`, `canton-srednjobosanski/standardi-i-normativi-za-obavljanje-djelatnosti-visokoga-obrazovanja-na-podrucju-kantona`, `canton-srednjobosanski/autenticno-tumacenje-clana-29-stava-7-i-clana-31-stava-1-pravilnika-o-postupku-akreditacije`
+
+- **Two languages**: the standards 11/13 and the rulebook on the founding commission (matičari) 9/13 are the Croatian text, the others the Bosnian, like the law.
+- **Accreditation in three acts**: read the rulebook with its authentic interpretation (čl. I and II bind čl. 29 st. 7 and čl. 31 st. 1) and with the decision on costs.
+- **Most acts are in force from adoption**, weeks before publication; the register alone waits for the eighth day after it.
+- **Forms and the list of titles are not in the text**: a norm may name them, a finding may not rest on what they say.
+- **Diploma**: čl. 9 st. 1 has the letters of 6/26; 'tač. h' is the record number, not the student's status.
+- **Citation**: čl. 2 and 3 of the diploma rulebook are cited `st. 1` and on; in čl. 13 C) of the register '(1)' and '(2)' are list items.
+- **Tables** (11/13, and Prilog 1 of the fields): cells divided by ' | '; a row is a line of its paragraph.
