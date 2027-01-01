@@ -1,4 +1,4 @@
-# Sources: Republika Srpska: decisions of the Banking Agency on bank restructuring, customers, reports, ICT, the ombudsman, risks and supervision; foreign exchange
+# Sources: Republika Srpska: decisions of the Banking Agency on bank restructuring, customers, reports, ICT, the ombudsman, risks and supervision; laws on microcredit, leasing, factoring, savings organisations and the development bank; foreign exchange
 
 Part of `corpus/sources/rs.md`, which names the other parts. The law on banks, the Agency's law and the other decisions
 of the Banking Agency are in `corpus/sources/rs--finance.md`.
@@ -106,6 +106,39 @@ Left out, with the reason:
 
 For the search: the ombudsman's rules 76/17 čl. 3 let a user turn to the ombudsman when the provider has not answered within 30 days;
 since 1/23 a bank has 15 days (4/18 čl. 6 st. 7). The ombudsman's rules were not changed.
+
+## Microcredit, leasing, factoring, savings and credit organisations, Investment-Development Bank (MH-3151)
+
+Five laws built by `scripts/corpus/rs_nonbank_finance.py` (`--offline` rebuilds from `raw/`, `--only SLUG` one act). Read on 2027-01-01. All addresses are in `scripts/corpus/rs_nonbank_finance.json`.
+
+| Law | Gazette | Text read | Second copy |
+|---|---|---|---|
+| Zakon o mikrokreditnim organizacijama | 64/06 (7. 7. 2006) | National Assembly, RTF in Latin letters (both pages link it) | Banking Agency's PDF: the same words |
+| izmjene i dopune | 116/11 (23. 11. 2011) | **only** in the Agency's PDF, after the base law | none |
+| izmjena i dopune | 67/26 (21. 7. 2026) | National Assembly, Cyrillic | its Latin file: the same words |
+| Zakon o lizingu | 70/07 (8. 8. 2007) | National Assembly, Cyrillic (the Latin page answers 404) | Agency's PDF: the same words |
+| izmjene i dopune | 116/11 | **only** in the Agency's PDF, after the base law | none |
+| Zakon o faktoringu | 123/20 (14. 12. 2020) | National Assembly, Cyrillic; the file is named 'Prijedlog zakona' | its Latin file: the same words |
+| ispravka | 26/21 (26. 3. 2021) | gazette page posted by the Securities Commission, transcribed | none |
+| Zakon o štedno-kreditnim organizacijama | 93/06 (26. 9. 2006) | National Assembly, Cyrillic | its Latin file and the Agency's `Zakon_o_SKO.pdf`: the same words |
+| Zakon o Investiciono-razvojnoj banci | 56/06 (14. 6. 2006) | National Assembly, Cyrillic Word file without article headings | its Latin file: the same words |
+| izmjene i dopune | 28/13 | National Assembly: printed on the page itself, no file | the Latin page |
+| izmjene i dopune | 63/24 (16. 7. 2024), 67/26 | National Assembly, Cyrillic | its Latin files: the same words |
+
+- **Not compared with the gazette**: no gazette page was found, except of the factoring law (below). The second copies above come from the same adopted texts, so they show slips of a file, not changes the gazette made.
+- **National Assembly's search** (`?combine=`): some titles mix Cyrillic 'е' into Latin words ('mikrokrеditnim', 'Invеsticiono'), so a Latin word finds nothing. Search by a part without 'e' (`mikrokr`, `razvojn`) and on the
+  Cyrillic list (`/ci/`, `лизинг`). Neither amending law of 116/11 is there: the searches and the pages of the list for 2011 and early 2012 (42 to 45) do not show them.
+- **Banking Agency**: the page <https://abrs.ba/zakoni/> loads its list by script. Its files `wp-content/uploads/2023/10/Zakon_o_lizingu.pdf` and `Zakon_o_SKO.pdf` answer; `Zakon_o_MKO.pdf` answers 404 there and was read at the
+  same path on the Agency's second host, `develop.abrs.ba`, which search engines list. Look there again if the recipe's download fails; the original is in no other place we know.
+- **Wayback Machine** (the Ministry of Finance's gazette pages on vladars.net): it refused the list of files with 429 ('suspected abusive bot traffic') on every try, so whether it holds gazette pages of these laws is **not known**. Worth one
+  query when it answers again: `mf/Documents/`, names with 116-11, 64-06, 70-07, 123-20. vladars.rs timed out. irbrs.org links no laws on its home page.
+- **Securities Commission** (<https://secrs.gov.ba/Regulativa/Regulativa.aspx?id=1>, its laws with gazette numbers and files): the gazette pages of 123/20 and of the correction 26/21, found through the act lists; the inventory did
+  not have the correction. Both draw Cyrillic letters as outlines (`outline_text.py` stops on this file's way of writing the page), so 26/21 was transcribed by hand and of 123/20 only the numbers were compared: no difference.
+- **Amendment check**: act lists of Službeni glasnik Republike Srpske 2006 to 2026 (to 126/26; `gazette_toc.py`, patterns MIKROKREDIT, LIZING, FAKTORING, STEDNO, RAZVOJN…BAN, INVESTICIONO). They show the laws of the table and 26/21, listed under the
+  Union of Municipalities and Towns, and nothing else. Not conclusive: 2006/048, 055, 080, 089, 096, 114; 2007/021, 025, 033; 2008/050, 058, 082, 109, 119; 2010/045, 048, 051, 130; 2012/050, 080, 108; 2014/039, 105; 2016/075, 099; 2018/055, 110;
+  2020/113; 2021/003; 2022/116; 2024/074, 104. Constitutional Court decisions are listed without the act's name.
+
+Follow-ups: norm extraction MH-3449, candidate search MH-3450. The Agency's bylaws under these laws: MH-3161.
 
 ## Foreign exchange: the law and its by-laws (MH-3147)
 

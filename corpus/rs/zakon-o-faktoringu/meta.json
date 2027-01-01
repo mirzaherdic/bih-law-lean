@@ -1,0 +1,26 @@
+{
+  "title": "Закон о факторингу",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 123/20, 26/21 (ispravka)",
+  "source_urls": [
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog%20zakona%20o%20faktoringu%20cirilica_ci.zip",
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/prijedlog%20zakona%20o%20faktoringu%20latinica_la.zip",
+    "https://secrs.gov.ba/Documents/Regulativa/2020de26-b962-44ad-be8c-e74326032021_sr-Latn-CS.pdf"
+  ],
+  "fetched_at": "2027-01-01T16:54:39Z",
+  "consolidated": false,
+  "articles": 72,
+  "published": {
+    "issue": "123/20",
+    "date": "2020-12-14",
+    "source": "act list of Službeni glasnik Republike Srpske 123/20 on online.slglasnik.org (gazette_toc.py, MH-3151)"
+  },
+  "notes": [
+    "Not an official consolidated text. Base: 123/20 (14 December 2020) as posted by the National Assembly among the adopted laws (Cyrillic Word file, named 'Prijedlog zakona', bill), with the correction 26/21 (26 March 2021) applied. No word differs between the Assembly's Cyrillic and Latin files.",
+    "The gazette pages of 123/20 are posted by the Securities Commission (https://secrs.gov.ba/Documents/Regulativa/2020de26-b962-44ad-be8c-e74394a01812_sr-Latn-CS.pdf). They draw the Cyrillic letters as outlines, so only the numbers were compared, in order: all of them (articles, paragraphs, references, deadlines, amounts) are the same. The words were not compared with the gazette's print.",
+    "The correction 26/21, by the Secretary General of the National Assembly (number 02/2-315-2/21, 25 March 2021), was read on its gazette page posted by the Securities Commission and transcribed by hand: the same outlines. It changes the paragraph cited in čl. 4 st. 5, 7 and 8 and in čl. 53 st. 2. A letter of the other script typed inside a Cyrillic word is read as Cyrillic.",
+    "Act lists of Službeni glasnik Republike Srpske 2020 to 2026 (to issue 126/26): no other law or correction of this one. Issues that list no act and are not conclusive: 2020/113; 2021/003; 2022/116; 2024/074, 104. Decisions of the Constitutional Court are listed without the act's name, so one on this law would not show.",
+    "Amendments applied (scripts/corpus/amendments/rs-zakon-o-faktoringu.json): 26/21 tač. 1: replace čl. 4; 26/21 tač. 1: replace čl. 4; 26/21 tač. 1: replace čl. 4; 26/21 tač. 2: replace čl. 53."
+  ]
+}

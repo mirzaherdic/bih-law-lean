@@ -5,7 +5,7 @@ MH-638. The general rules are in `corpus/README.md`; the conventions for kinds o
 Each section names its acts' directories under `corpus/`.
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
-`corpus/notes/rs--finance.md`: taxes, contributions, companies, insolvency, state aid and free zones.
+`corpus/notes/rs--finance.md`: taxes, contributions, companies, insolvency, state aid and free zones; microcredit, leasing, factoring, savings organisations and the development bank.
 `corpus/notes/rs--payments.md`: payment services, electronic money, internal payments, interbank fees.
 `corpus/notes/rs--administration.md`: administrative disputes, courts and constitutional review, access to information.
 `corpus/notes/rs--civil-procedure.md`: the law on civil procedure.

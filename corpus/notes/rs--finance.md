@@ -1,4 +1,4 @@
-# Notes on single acts: Republika Srpska: taxes, contributions, companies, insolvency, state aid and free zones
+# Notes on single acts: Republika Srpska: taxes, contributions, companies, insolvency, state aid, free zones, microcredit, leasing, factoring and the development bank
 
 Part of `corpus/notes/rs.md`, which names the other parts; moved here word for word.
 
@@ -168,3 +168,21 @@ Act: `rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj`
   - čl. 32a st. 2 v) names only čl. 32 st. 1 b) for the proof of settled direct taxes, which čl. 32 st. 1 a) also requires.
   - čl. 72 st. 1: a change occurs on the day the decision on it becomes final; FBiH čl. 67 st. 1 and Brčko čl. 70 st. 1 say the day the decision is made.
   - The Agency's role and the court's full examination (čl. 6, 11, 13) against the state law čl. 7 st. 4 and čl. 17 st. 2: see `corpus/notes/state--registers-and-travel.md`.
+
+## Zakoni o mikrokreditnim organizacijama, lizingu, faktoringu, štedno-kreditnim organizacijama i Investiciono-razvojnoj banci (MH-3151)
+
+Acts: `rs/zakon-o-mikrokreditnim-organizacijama` (64/06, 116/11, 67/26), `rs/zakon-o-lizingu` (70/07, 116/11), `rs/zakon-o-faktoringu` (123/20, 26/21),
+`rs/zakon-o-stedno-kreditnim-organizacijama` (93/06), `rs/zakon-o-investiciono-razvojnoj-banci-republike-srpske` (56/06, 28/13, 63/24, 67/26)
+
+- **Texts and sources**: `corpus/sources/rs--banking.md`. The microcredit law is in Latin letters, the others in Cyrillic; article ids are Latin. Items are lettered in Cyrillic order (а, б, в, г, д, ђ), also in the Latin text (a, b, v, g, d, đ): `čl. 49b`, `čl. 49v`, `čl. 49g`.
+- **Dates**: the 67/26 changes of the microcredit law apply from 1 January 2027, with the law on payment services; those of the development bank law from the eighth day after 21 July 2026.
+- **Supervisor**: the Banking Agency for microcredit, leasing and savings organisations, and for the development bank only in čl. 11a; the Securities Commission (Комисија) for factoring.
+- **Paragraphs**: microcredit čl. 21 and leasing čl. 8 open with a paragraph without a number, before "(2)". Development bank čl. 16 has (1), (3), (4).
+- **The linter** reads 316 chains in the five acts and reports none.
+- **Leads, not searched** (seen at ingestion):
+  - Microcredit čl. 49a st. 2 punishes the responsible person for the offences 'of st. 2 of this article', itself; the offences are in st. 1.
+  - Microcredit čl. 49 st. 1 sets one fixed fine of 100.000 KM, and none for the responsible person (st. 3 covers st. 2 only); compare the RS law on misdemeanours. Čl. 48 punishes the same conduct as a crime.
+  - Microcredit čl. 16 st. 1 and 3 (only microcredit; no deposits) and čl. 25 st. 5 to 7 (electronic money, payment services, insurance agency).
+  - Microcredit čl. 25 names the law on companies; čl. 26, 28 and 33 still the law on enterprises.
+  - Development bank čl. 9 st. 3 cites the principles of čl. 8 st. 2, which are in st. 3. Čl. 11a allows it to take deposits and make payments since 63/24: compare the law on banks on who may do so. Čl. 23 no longer says who distributes the profit.
+  - Savings organisations čl. 71 st. 1 fines conduct in more than twenty items; its amounts are still those of 2006, while 116/11 raised those of microcredit and leasing.

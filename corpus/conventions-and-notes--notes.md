@@ -289,6 +289,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o poreskom postupku, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/rs--finance.md` |
 | Zakon o doprinosima (MH-2323) | `notes/rs--finance.md` |
 | Zakon o registraciji poslovnih subjekata u Republici Srpskoj: norms (MH-81) | `notes/rs--finance.md` |
+| Zakoni o mikrokreditnim organizacijama, lizingu, faktoringu, štedno-kreditnim organizacijama i Investiciono-razvojnoj banci (MH-3151) | `notes/rs--finance.md` |
 | Zakon o zaštiti mentalnog zdravlja (MH-2783) | `notes/rs--health.md` |
 | Pharmacy, health documentation and health chambers (MH-3097) | `notes/rs--health.md` |
 | Infectious diseases, infertility treatment, transplantation, transfusion and abortion (MH-3098) | `notes/rs--health.md` |
