@@ -17,6 +17,7 @@
     "The questionnaire (Прилог 1, 'Упитник') printed after the articles is not ingested. In the PDF it stands between čl. 40 and the scanned last page; the order of the text is kept as the act numbers it.",
     "Not an official consolidated text: the Одлука о измјенама … (УО-254/26 of 25 February 2026; Službeni glasnik Republike Srpske 18/26, 3. 3. 2026, the act list naming it among the Agency's acts of that issue; in force on the eighth day after publication, its čl. 3) applied by scripts/corpus/banking_bylaws.py (amend.py).",
     "Amendments: the tables of contents of Službeni glasnik Republike Srpske 2013–2026 (gazette_toc.py --gazette rs, issuing body Агенција за банкарство Републике Српске, read 2026-12-15, MH-118) list only the amending decision 18/26; the Agency's page lists the same.",
+    "Not applied: the Одлука о измјенама … broj УО-324/26, Službeni glasnik Republike Srpske 125/26 (29. 12. 2026; the issue's act list). This text may be out of date from that amendment's entry into force, a day not known; which articles it changes is not known either. Its text was on no free official source on 2027-01-01 (MH-3137; what was searched: corpus/sources/rs--finance.md).",
     "Page 36 of the PDF is a scan with no text layer; it was rendered (pdf.js) and transcribed by hand (21 lines, from '(3) Издавањем сагласности Агенције за сп' to 'Ова одлука ступа на снагу осмог дана од '; TRANSCRIBED_* in scripts/corpus/banking_bylaws.py).",
     "The division title 'ИЗДАВАЊЕ, ОДБИЈАЊЕ ИЗДАВАЊА И ОДУЗИМАЊЕ ДОЗВОЛА, ОДОБРЕЊА И САГЛАСНОСТИ' is printed on two lines; joined.",
     "Numbered section titles ('1. …', '1.1. …', '1.1.1. …') are recorded in 'section', the levels joined by ' / '.",
@@ -78,6 +79,7 @@
         "note": "18/26 čl. 1 changes čl. 36 st. 1 tač. 5 and st. 2 tač. 7; čl. 2 changes čl. 37 st. 1 tač. 5"
       }
     ],
-    "issue": "MH-358"
+    "issue": "MH-358",
+    "note": "125/26 (29. 12. 2026) amends this act; its text was not available on 2027-01-01, so the provisions it changes and their dates are not recorded here (MH-3137)"
   }
 }

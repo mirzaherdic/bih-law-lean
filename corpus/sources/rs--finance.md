@@ -140,6 +140,20 @@ only two besides 79/18. **None of the five was ingested: no free official text w
 
 Part 4 (MH-323, 2026-12-15): the RS capital decision 6/24 and large exposures decision 106/25, same recipe, from abrs.ba (`/wp-json/wp/v2/posts?categories=60` and `=61`, posts 'О израчунавању капитала банака и извјештавању' and 'О великим изложеностима'). Tables of contents re-read with `gazette_toc.py --gazette rs --from 2023 --to 2026 --match "izracunavanju kapitala" --match "velikim izlozenost" --match "AGENCIJA ZA BANKARSTVO"` (issues 2024/074 and 2024/104 not conclusive): the capital decision is amended only by 70/26 (УО-289/26), and the large exposures decision by 103/26 (УО-304/26 of 2 November 2026), which MH-323 did not name; both amending decisions are scans, transcribed from renderings (`TRANSCRIBED_70_26`, `TRANSCRIBED_103_26`) and both apply partly or wholly from 31. 12. 2026. Tooling: `replace_lines` takes `exact` (a caption "Табела 1" is not "Табела 10"); `annexes` reads headings "ПРИЛОГ 1. …"; `fetch_act.titles_above` no longer takes a table row (cells joined by " | ") ending the article above as part of the next article's title; the tables and formulas of the capital decision are in `scripts/corpus/rs_capital.py`, each replacement checked word by word against the text-layer lines it replaces. The 16 acts of parts 1–3 rebuild unchanged.
 
+## Decision on bank licences: amendment 125/26 not available (MH-3137)
+
+The act in `corpus/` (96/25, 18/26) is stale from Službeni glasnik Republike Srpske **125/26** (29. 12. 2026), whose act list names the
+Одлука о измјенама Одлуке о условима и поступку издавања дозвола, одобрења и сагласности банкама …, број УО-324/26. Which articles it
+changes and when it enters into force are not known. Searched on 2027-01-01:
+
+- **abrs.ba**: all 273 public posts of `/wp-json/wp/v2/posts`, every category, read for 'УО-324' and for links to files on licences or
+  from November and December 2026. The decision's own post (3241, last changed 2026-03-11) links only УО-215 and УО-254; the archive of bank
+  acts (8801, changed 2026-12-28) has only the versions of 2018 to 2023; the post on drafts ('Прописи у припреми', 3305) is empty. The list of media files needs a login.
+- **Gazette**: `online.slglasnik.org/sr/propisi/125-2026` shows the title only; the PDF needs a login. The next and last issue, 126/26 (30. 12. 2026), lists no act on banks.
+- **Web archive**: no copy of a file on licences under `abrs.ba/wp-content/uploads/2026/`. **Web search**: nothing on УО-324/26.
+
+Look first at post 3241: the Agency adds amendments there (18/26, published 3 March 2026, was linked by 11 March).
+
 ## Decrees on state aid (MH-2207)
 
 Decrees of the Government of Republika Srpska under the state Zakon o sistemu državne pomoći u BiH (10/12, 39/20). Recipe: `scripts/corpus/rs_state_aid.py`

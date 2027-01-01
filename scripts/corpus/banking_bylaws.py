@@ -1039,6 +1039,10 @@ ACTS = {
             "Republike Srpske 18/26, 3. 3. 2026, the act list naming it among the Agency's acts of that issue; in force on "
             "the eighth day after publication, its čl. 3) applied by scripts/corpus/banking_bylaws.py (amend.py).",
             ABRS_TOC.format("only the amending decision 18/26"),
+            "Not applied: the Одлука о измјенама … broj УО-324/26, Službeni glasnik Republike Srpske 125/26 (29. "
+            "12. 2026; the issue's act list). This text may be out of date from that amendment's entry into "
+            "force, a day not known; which articles it changes is not known either. Its text was on no free "
+            "official source on 2027-01-01 (MH-3137; what was searched: corpus/sources/rs--finance.md).",
         ],
     },
     "rs-related": {
