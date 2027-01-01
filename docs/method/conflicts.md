@@ -153,6 +153,9 @@ One article of a law says that a matter is laid down by another law ('Odredbama 
 - **A clause that only asks for conformity** ('prijem, raspoređivanje i prestanak rada … vrši se u skladu sa zakonima', collective agreement 14/25 čl. 8; MH-2745, BIH-2620, proved twice): it may be such a reference or only repeat that
   the lower act must keep to the laws, and no clause decides. Prove both; the finding stays a `candidate`.
 
+- **A law that leaves 'druge kriterije' of a right to the Government** (Kanton Sarajevo social protection law čl. 164; BIH-2106, 2123, 2124, proved twice): whether these include grounds that leave out someone the law names decides the result.
+  Prove both; without words that decide, the finding stays a `candidate`. So too where a framework law has a cost borne 'u skladu s odgovarajućim zakonima' of the cantons (state preschool law čl. 44; BIH-2136).
+
 ## Cantonal laws beside a federal law
 
 Decided in MH-2460 on the labour laws of two cantons:
