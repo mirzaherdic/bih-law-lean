@@ -1,0 +1,583 @@
+# Norms of four Kanton Sarajevo acts on schools, by hand after reading each article (MH-3178): admission of school workers 8/25, 37/25, 16/26;
+# enrolment in the first grade of primary school 19/25; criteria for enrolment in secondary schools 11/25, 37/25; recognition of certificates 10/25, 29/26.
+# Format and codes: ks_school_admission_norms.py, which also adds the conditions naming the amending act.
+@ pravilnik-za-prijem-radnika-u-radni-odnos-u-osnovnim-i-srednjim-skolama-kao-javnim-ustanovama-na-podrucju-kantona-sarajevo
+1.1 | d | RB | regulates the matters listed in items a to k for the admission of workers to employment | | | ^
+1.1.a | d | RB | regulates the aim of the rulebook
+1.1.b | d | RB | regulates the conditions and manner of publishing the public competition (konkurs) for admission of workers to employment in primary and secondary schools as public institutions in Kanton Sarajevo ('ustanova')
+1.1.c | d | RB | regulates exceptions
+1.1.d | d | RB | regulates admission procedures with scoring criteria and preference under the supplementary rights of defenders of BiH (borci – branitelji)
+1.1.e | d | RB | regulates registration of applicants and application to the competition
+1.1.f | d | RB | regulates appointment, dismissal and work of the committee
+1.1.g | d | RB | regulates the making of the decision on admission to employment
+1.1.h | d | RB | regulates the filing of objections (primjedba) and appeals (žalba)
+1.1.i | d | RB | regulates annulment of the competition
+1.1.j | d | RB | regulates the conclusion of the employment contract
+1.1.k | d | RB | regulates supervision of application
+1.2 | d | CHS | do not carry out the procedure of this rulebook | the founder is a church or religious community | | Izuzetno, ustanove...po ovom pravilniku
+1.2 | o | CHS | obtain the written consent of the Ministry to announce a competition and inform the Ministry of its results | the founder is a church or religious community | | ali su obavezne...Ministarstvo.
+2 | d | RB | aims to secure transparency of admission and equal treatment and protection of applicants from discrimination | admission runs through the EMIS module for placement and employment of workers ('Modul')
+3 | d | gendered words in the rulebook | refer equally to the male and female gender
+4.1 | d | conditions for starting an admission procedure by competition | are those of items a and b, both required | | | ^
+4.1.a | o | SCH | has funds secured in the budget of Kanton Sarajevo before the admission procedure starts | the post is a new one established by the curriculum and the Pedagogical standards and norms
+4.1.b | o | SCH | has carried out the procedure of the rulebook on placing workers whose work has partly or wholly ceased to be needed before the admission procedure starts | | | | Pravilnik o zbrinjavanju radnika za čijim je radom djelimično ili potpuno prestala potreba
+4.2 | p | SCH | announces a competition for admission of workers | only after the prior consent of the minister is obtained
+4.3 | d | MOD | automatically generates the text of the consent to announce the competition and delivers it to the schools
+4.4 | o | DIR | publishes the competition no later than 10 days from receiving the consent, the duties and time limits of st. 5 and 6 included | | deadline_days=10, deadline_from=receipt of the minister's consent | | 4.5; 4.6
+4.5 | o | SCH | enters in the Module the elements of the competition text not defined in the minister's consent but prescribed by law and this rulebook | | deadline_working_days=2, deadline_from=the decision to announce the competition | Ustanova je obavezna...ovim pravilnikom
+4.5 | d | MOD | automatically takes the data of the consent and the profile and professional qualification for each post | | | pri čemu se podaci...iz Modula.
+4.6 | o | MIN | approves later entry of the data on profile and professional qualification | the Module does not take the data automatically; the school requests it
+5.1 | o | MIN | publishes on its website once a year a notice telling the public that competitions in primary and secondary schools as public institutions are published and carried out through the Module | | count_per_year=1
+5.2 | o | MOA | sends the competition text through the Module for publication on the Ministry's website and at the same time to the Employment Service of Kanton Sarajevo for publication on its website, stating the day the time limit for applications ends
+5.3 | o | MIN | keeps the competition published on its website during the application period
+5.4 | d | time limit for applications | is eight days from publication of the competition on the Ministry's website | | deadline_days=8, deadline_from=publication of the competition on the website of the Ministry
+6 | o | SCH | states in the competition at least the data of items a to k | on publication on the websites of čl. 5 st. 2; the text names no body | | ^ | 5.2
+6.a | o | SCH | states in the competition the name of the institution
+6.b | o | SCH | states in the competition the name of the post
+6.c | o | SCH | states in the competition the description of the work and the required conditions from the rulebook on the systematisation of posts
+6.d | o | SCH | states in the competition whether admission is for an indefinite or a fixed term, and the duration of fixed-term employment
+6.e | o | SCH | states in the competition the duration of probationary work | probationary work is prescribed
+6.f | o | SCH | states in the competition the place of work and working time
+6.g | o | SCH | states in the competition the amount of the basic salary for the post
+6.h | o | SCH | states in the competition the time limit for applications
+6.i | o | SCH | states in the competition the web address of the Module
+6.j | o | SCH | states in the competition the documents to be added through the Module
+6.k | o | SCH | states in the competition the manner and time limit of handing in the original documents or certified copies
+7.1 | p | SCH | establishes employment for a fixed or an indefinite term without publishing a competition | in the manner and under the conditions of the collective agreements in force for preschool upbringing, primary education and secondary education in Kanton Sarajevo | | | kolektivni ugovori za djelatnosti predškolskog odgoja, osnovnog odgoja i obrazovanja i za djelatnost srednjeg obrazovanja u Kantonu Sarajevo
+7.2 | d | applicants in the field 'Angažman iz penzije' (engagement from retirement) | are subject to the provisions of this rulebook | | | Na aplikante/kandidate...ovog pravilnika
+7.2 | p | APR | enters fixed-term employment, or is engaged in the manner and under the conditions of st. 1 | only if there are no applicants on the final list of čl. 20 | | i mogu zasnovati...ovog člana. | 20; 7.1
+8 | d | scoring of applicants in the competition | follows the criteria of items a to d | | | ^
+8.a | d | scoring of applicants in the competition | counts academic titles (akademska zvanja)
+8.b | d | scoring of applicants in the competition | counts length of service (radni staž)
+8.c | d | scoring of applicants in the competition | counts professional titles (stručna zvanja)
+8.d | d | scoring of applicants in the competition | counts special recognitions (posebna priznanja)
+9.1 | d | APT | receives points for an academic title acquired in line with the law, as items a and b set | applies for a post of teacher, professional associate or associate | | ^
+9.1.a | d | APT | receives 5 points for the title of magistar of science or arts under the pre-Bologna system | applies for a post of teacher, professional associate or associate | points=5
+9.1.b | d | APT | receives 10 points for the title of doctor of science | applies for a post of teacher, professional associate or associate | points=10
+9.2 | d | APT | can receive points on only one of the criteria of st. 1, the one more favourable to the applicant | | | | 9.1
+9.3 | d | scoring for academic titles | is based on the diploma or certificate of the academic title | | | | 9.1
+10.1 | d | AP1 | receives points for length of service for every completed month, as items a to d set | | period_months=1 | ^
+10.1.a | d | AP1 | receives 1 point for every completed month of work as a teacher in education institutions, at most 75 points | after acquiring the qualification and profile sought by the competition | points=1, period_months=1, points_max=75
+10.1.b | d | AP1 | receives 0.75 points for every completed month of work in education institutions as a teacher not sought by the competition, as assistant director or head of part of the teaching process, or as director, at most 55 points | | points=0.75, period_months=1, points_max=55
+10.1.c | d | AP1 | receives 0.5 points for every completed month of other work, at most 37.5 points | after acquiring the qualification and profile sought by the competition | points=0.5, period_months=1, points_max=37.5
+10.1.d | d | AP1 | receives 1 additional point for every completed month of the work of items a and b in the institution in which the scoring is done, at most 36 points | | points=1, period_months=1, points_max=36 | | 10.1.a; 10.1.b
+10.2 | d | AP2 | receives points for length of service for every completed month, as items a to d set | | period_months=1 | ^
+10.2.a | d | AP2 | receives 1 point for every completed month of work as a professional associate in education institutions, at most 75 points | after acquiring the qualification and profile sought by the competition | points=1, period_months=1, points_max=75
+10.2.b | d | AP2 | receives 0.75 points for every completed month of work in education institutions as a professional associate not sought by the competition, teacher, assistant director or head of part of the teaching process, or director, at most 55 points | | points=0.75, period_months=1, points_max=55
+10.2.c | d | AP2 | receives 0.5 points for every completed month of other work, at most 37.5 points | after acquiring the qualification and profile sought by the competition | points=0.5, period_months=1, points_max=37.5
+10.2.d | d | AP2 | receives 1 additional point for every completed month of the work of items a and b in the institution in which the scoring is done, at most 36 points | | points=1, period_months=1, points_max=36 | | 10.2.a; 10.2.b
+10.3 | d | AP3 | receives points for length of service for every completed month, as items a to d set | | period_months=1 | ^
+10.3.a | d | AP3 | receives 1 point for every completed month of work in education institutions that matches the qualification and other conditions sought by the competition, at most 75 points | | points=1, period_months=1, points_max=75
+10.3.b | d | AP3 | receives 0.75 points for every completed month of other work of support staff in education institutions, at most 55 points | | points=0.75, period_months=1, points_max=55
+10.3.c | d | AP3 | receives 0.5 points for every completed month of other work, at most 37.5 points | after acquiring the qualification and profile sought by the competition | points=0.5, period_months=1, points_max=37.5
+10.3.d | d | AP3 | receives 1 additional point for every completed month of the work of items a and b in the institution in which the scoring is done, at most 36 points | | points=1, period_months=1, points_max=36 | | 10.3.a; 10.3.b
+10.4 | d | APP | can obtain at most 75 points for length of service under items a, b and c of st. 1, 2 and 3 | | points_max=75 | | 10.1; 10.2; 10.3
+10.5 | d | APP | receives the points of item d of st. 1, 2 and 3 on top of the maximum of st. 4 | | | | 10.1.d; 10.2.d; 10.3.d; 10.4
+10.6 | d | scoring for length of service | is based on a certificate issued by the entity institute or fund for pension and disability insurance
+11.1 | d | APT | receives points for a professional title relevant to the work applied for and acquired in line with the law, as items a to c set | applies for a post of teacher, professional associate or associate | | ^
+11.1.a | d | APT | receives 5 points for the title of mentor, independent professional associate or junior officer (mlađi referent) | | points=5
+11.1.b | d | APT | receives 7 points for the title of adviser (savjetnik), senior professional associate, consultant or officer (referent) | | points=7
+11.1.c | d | APT | receives 10 points for the title of senior adviser, professional associate adviser, senior consultant or senior officer | | points=10
+11.2 | d | APT | can receive points on only one of the criteria of st. 1, the one more favourable to the applicant | | | | 11.1
+11.3 | d | scoring for professional titles | is based on the decision on acquiring the special professional title relevant to the work applied for, issued by the employer under the bylaw on assessment, promotion and professional titles of educators, teachers and professional associates in Kanton Sarajevo | | | | 11.1.a; 11.1.b; 11.1.c
+11.4 | d | criteria of čl. 9 and of st. 1 | exclude each other, and the applicant receives the points more favourable to them | | | | 9; 11.1
+12.1 | d | APT | receives points for special recognitions of the University of Sarajevo (UNSA), as items a to c set | applies for a post of teacher, professional associate or associate | | ^
+12.1.a | d | APT | receives 5 points for the charter (povelja) of UNSA | | points=5
+12.1.b | d | APT | receives 10 points for the silver badge of UNSA | | points=10
+12.1.c | d | APT | receives 20 points for the golden badge of UNSA | | points=20
+12.2 | d | APT | can receive points on only one of the criteria of st. 1, the one more favourable to the applicant | | | | 12.1
+12.3 | d | scoring for special recognitions | is based on a certificate of the special recognition of UNSA | | | | 12.1
+13.1 | o | SEL | adds to the total of points the points prescribed by the decree on uniform criteria and rules for employing defenders and members of their families in institutions in Kanton Sarajevo | the applicant belongs to the defenders' population (defenders and members of their families); after scoring on the general and special criteria; the text names no body | | | Uredba o jedinstvenim kriterijima i pravilima za zapošljavanje branilaca i članova njihovih porodica u institucijama u Kantonu Sarajevo (37/20, 27/21)
+13.2 | d | additional points of st. 1 | are calculated under the instruction on the closer application of the scoring criteria of that decree | | | | 13.1; Instrukcija o bližoj primjeni kriterija vrednovanja (38/20, 28/21)
+14.1 | o | APP | submits the application to the competition electronically through the Module
+14.2 | o | APP | registers in the Module before applying to the competition | | | | 14.1
+14.3 | o | APP | adds to the Module statements certified by the competent municipal body that confirm items a to c | on registering the profile (securing the OID number) and after confirming their identity | | ^
+14.3.a | o | APP | confirms in a certified statement consent to the use and processing of their data, information and documents for the competition and the employment contract
+14.3.b | o | APP | confirms in a certified statement consent that all communication runs through the application and that all notices and documents are delivered by e-mail
+14.3.c | o | APP | confirms in a certified statement that they have not acquired the right to a pension and will not acquire it by 1 September of the current year | | deadline_day=09-01
+14.4 | d | Obrazac 1 | is the form of the statement of st. 3 and a part of this rulebook | | | | 14.3
+14.5 | p | APR | registers a profile (securing the OID number) through the field 'Angažman iz penzije' | has acquired the right to a pension or will acquire it by 1 September of the current year | deadline_day=09-01 | Izuzetno, kandidat/aplikant..."Angažman iz penzije"
+14.5 | o | APR | adds to the Module statements certified by the competent municipal body that confirm items a to c | after confirming their identity | | a nakon potvrde...kojom potvrđuje:
+14.5.a | o | APR | confirms in a certified statement consent to the use and processing of their data, information and documents for the competition and the employment contract
+14.5.b | o | APR | confirms in a certified statement consent that all communication runs through the application and that all notices and documents are delivered by e-mail
+14.5.c | o | APR | confirms in a certified statement that they have acquired the right to a pension or will acquire it by 1 September of the current year | | deadline_day=09-01
+14.6 | d | Obrazac 1a | is the form of the statement of st. 5 and a part of this rulebook | | | | 14.5
+14.7 | p | APP | applies for one or more individual posts
+14.8 | o | APP | adds the documents sought by the competition and enters the required data in the compulsory fields of the electronic form in the Module | on applying
+14.9 | o | SEL | rejects (odbacuje) the application | the applicant has not attached the compulsory documents that confirm the data entered in the compulsory fields, or those data are not identical with the data of the attached documents; the text names no body
+14.10 | d | APP | receives no points on a criterion | additional documents are not attached, the fields provided are not filled in, or the added documents and the data entered on them are not identical
+14.11 | d | user instructions on registration, application and other activities in the system | are available to all users through the Module
+15.1 | o | APP | adds the compulsory documents of items a to f | on applying to the competition | | ^
+15.1.a | o | APP | adds a short biography
+15.1.b | o | APP | adds the diploma or certificate of the professional qualification, or the decision on recognition (nostrifikacija) of a foreign educational document
+15.1.c | o | APP | adds an extract from the register of births
+15.1.d | o | APP | adds a certificate of citizenship of Bosnia and Herzegovina, not older than six months | | document_age_months_max=6
+15.1.e | o | APP | adds the signed statement on Obrazac 2, certified by the competent municipal body
+15.1.f | o | APP | adds other proof of meeting the conditions of the post | stated in the competition under the law and other regulations in force
+15.2 | d | additional documents (dodatna dokumentacija) | are those of items a to g | | | ^
+15.2.a | d | additional documents | include a certificate with the occupation code issued by the Federal pension and disability insurance institute
+15.2.b | d | additional documents | include the decision on exercising the right to a pension
+15.2.c | d | additional documents | include the certificate of the passed professional examination (stručni ispit)
+15.2.d | d | additional documents | include the decision on acquiring a special professional title | issued under the rulebook on assessment, promotion and professional titles 19/04 | | | Pravilnik o ocjenjivanju, napredovanju i stjecanju stručnih zvanja odgajatelja, profesora/nastavnika i stručnih saradnika (19/04)
+15.2.e | d | additional documents | include the certificate of a special recognition of UNSA
+15.2.f | d | additional documents | include the diploma or certificate of an academic title
+15.2.g | d | additional documents | include certificates and decisions of the competent bodies on belonging to the defenders' population, points 1 to 10 | | | ^
+15.2.g | d | additional documents | (point 1) include the certificate of the status of child of a šehid, killed fighter or missing defender | | | @1)
+15.2.g | d | additional documents | (point 2) include the decision recognising the right to family disability benefit for the wife of a šehid, killed, deceased or missing defender, the certificate of their participation in the armed forces, and the decision recognising the status of war military invalid | | | @2)
+15.2.g | d | additional documents | (point 3) include proof of marriage to a war military invalid | | | @3)
+15.2.g | d | additional documents | (point 4) include the decision recognising the right to a monthly payment to the holder of a recognition | | | @4)
+15.2.g | d | additional documents | (point 5) include the certificate of participation in the armed forces | | | @5)
+15.2.g | d | additional documents | (point 6) include the certificate of the status of child of a war military invalid | | | @6)
+15.2.g | d | additional documents | (point 7) include the decision recognising the right to disability benefit or monthly supplement, issued by the municipal service for veterans and invalids or the group for military records of the place of residence, not older than six months | | document_age_months_max=6 | @7)
+15.2.g | d | additional documents | (point 8) include the certificate of registered permanent or temporary residence in Kanton Sarajevo, not older than six months | | document_age_months_max=6 | @8)
+15.2.g | d | additional documents | (point 9) include the certificate of unemployed status from the employment service of the applicant's place of residence, not older than the day the competition was published | | | @9)
+15.2.g | d | additional documents | (point 10) include the employer's certificate that the applicant is employed for a fixed term or with a lower qualification than the one held, stating the qualification level and profile or occupation of that employment, not older than the day the competition was published | | | @10)
+15.3 | o | APP | adds only documents legible so that all data in them are clearly visible | | | Svaki dokument...sadržani
+15.3 | x | SEL | verifies a document that is not legible | | | u protivnom...ovog pravilnika. | 16
+15.4 | d | application without additional documents, or whose additional documents do not meet st. 3 | is considered complete, but the applicant is scored only on the criteria for which documents fit for verification were added | | | | 15.3
+16.1 | o | DIR | appoints and dismisses by decision the committee of a primary school, made up of three members: the person responsible for EMIS and two members from the workers of the institution | | count=3, count_from_employees=2
+16.2 | o | DIR | appoints and dismisses by decision the committee of a secondary school, made up of three members: the president of the trade union organisation or a person they authorise, the person responsible for EMIS and one member from the workers of the institution | | count=3, count_from_employees=1
+16.3 | o | DIR | appoints, by the same decision, substitute members who act when there are grounds for recusal or other objective hindrance | | | | 16.1; 16.2; 17.4
+16.4 | o | CMM | elect the president and deputy president of the committee and adopt rules of procedure at the constituting session
+16.5 | o | SEL | keeps minutes of its work, signed by all members
+16.6 | o | CMM | have at least the same level of professional qualification as the competition sets for the applicant
+16.7 | o | CMM | are independent and impartial in their work | | | #1
+16.7 | d | term of office of the committee members | is four years | | period_years=4 | #2
+16.8 | p | SEL | receives a fee for its work | under a special decision of the minister | | | 16.1; 16.2
+16.9 | o | SEC | provides the committee with all relevant regulations on which workers are admitted
+17.1 | o | SEL | verifies in the Module the applications, those in the field 'Angažman iz penzije' included, by checking items a to d, with no possibility of changing the entered data or documents | after the competition closes | deadline_days=12, deadline_from=the closing of the competition | ^
+17.1.a | o | SEL | checks whether the required documents are added
+17.1.b | o | SEL | checks whether the added documents meet the condition of legibility of čl. 15 st. 3 | | | | 15.3
+17.1.c | o | SEL | checks whether the data are entered in the fields provided
+17.1.d | o | SEL | checks whether the data entered are identical with the content of the added documents
+17.2 | d | MOD | automatically sends the applicant an e-mail on the status of the verification of documents | after the committee's verification
+17.3 | o | CMM | add a signed statement that there is no conflict of interest on Obrazac 3, which includes the duty of recusal | | | #1
+17.3 | o | CMM | requests recusal immediately on learning of the grounds of items a and b | | | Član Komisije odmah...ukoliko je:
+17.3.a | o | CMM | requests recusal when they have applied to the competition
+17.3.b | o | CMM | requests recusal when a relative of an applicant in the direct line, the collateral line to the fourth degree or by marriage to the second degree, or when the applicant is the child of their spouse, a close relative or a related person under the laws on conflict of interest, for a post of the competition in the institution | | kinship_degree_collateral_max=4, kinship_degree_by_marriage_max=2
+17.4 | o | DIR | decides on the request for recusal and at the same time appoints a substitute member | | deadline_days=2, deadline_from=the filing of the request | | 17.3; 16.1; 16.2
+17.5 | p | appellant (the text names none) | appeals to the school board against the decision on recusal | | deadline_days=2 | | 17.4
+17.6 | d | decision of the school board on recusal | is final and no appeal is allowed against it | | | Odluka školskog odbora...žalba
+17.6 | p | appellant (the text names none) | starts a dispute by an action before the Municipal Court in Sarajevo | | deadline_days=30, deadline_from=receipt of the decision | ali se može...odluke.
+18.1 | d | MOD | generates the scoring list of applicants and the scoring list 'Angažman iz penzije' | after the points are added up, those of čl. 13 included | | Nakon zbrajanja..."Angažman iz penzije" | 13
+18.1 | p | APP | files an objection (primjedba) to the scoring list through the Module | | deadline_working_days=5, deadline_from=receipt of the notice that the scoring lists are generated | na koju aplikanti/kandidati...bodovne liste.
+18.2 | o | SEL | enters its response to the objection in the Module | | deadline_working_days=2, deadline_from=receipt of the objection | | 18.1
+18.3 | p | APP | turns to the Cantonal Administration for Inspection Affairs through the Module | is not satisfied with the response of the committee | deadline_days=2, deadline_from=receipt of the response | | 18.2
+18.4 | p | INS | has access to the Module | within its competence
+18.5 | o | INS | informs the applicant and the institution through the Module how it acted in line with the law
+18.6 | p | Anti-Corruption Office (Ured za borbu protiv korupcije Kantona Sarajevo) | has access to the Module | within its competence
+19 | d | ranking on the final list | follows the order of items a to i | one or more applicants have the same number of points after all criteria are added up | | ^
+19.a | d | ranking on the final list | (rank 1) prefers applicants with points for the supplementary rights of defenders of BiH | equal number of points | priority_rank=1
+19.b | d | ranking on the final list | (rank 2) prefers applicants with more points before the criteria of supplementary rights were applied | two or more applicants of item a have the same number of points | priority_rank=2 | | 19.a
+19.c | d | ranking on the final list | (rank 3) prefers, in this order, family members of šehidi and killed, deceased or missing defenders; war military invalids; holders of the highest war recognitions; demobilised defenders | two or more applicants of item b have the same number of points | priority_rank=3 | | 19.b
+19.d | d | ranking on the final list | (rank 4) prefers applicants with points for special recognitions | equal number of points | priority_rank=4
+19.e | d | ranking on the final list | (rank 5) prefers applicants with points for a professional title | equal number of points | priority_rank=5
+19.f | d | ranking on the final list | (rank 6) prefers applicants with points for length of service | equal number of points | priority_rank=6
+19.g | d | ranking on the final list | (rank 7) prefers applicants with points for academic titles | equal number of points | priority_rank=7
+19.h | d | ranking on the final list | (rank 8) prefers applicants with more points for length of service in education | equal number of points | priority_rank=8
+19.i | d | ranking on the final list | (rank 9) prefers the applicant who applied to the competition earlier | equal number of points after the preferences of items a to h | priority_rank=9
+20.1 | o | MOD | forms the final list of applicants and the final list 'Angažman iz penzije' no later than 30 days | after the procedures of čl. 18 are completed | deadline_days=30, deadline_from=the end of the procedures of čl. 18 | | 18
+20.2 | p | SEL | changes the final list in the Module to carry out corrective administrative measures | ordered by the competent inspection | deadline_days_max=5, deadline_from=receipt of the decision on the measure | | 20.1
+20.3 | d | MOD | automatically sends all applicants an e-mail that the final lists are established, with notice of the start of the period in which the first-ranked applicant may choose a post | after the list is updated | | | 20.1; 20.2
+20.4 | p | AP0 | chooses the post, as the only one with that right | after notice through the Module that they are in first place | deadline_days_max=1, deadline_from=receipt of the notice
+20.5 | d | MOD | gives the first-ranked applicant the option to accept or refuse the post
+20.6 | d | AP0 | is considered to have withdrawn from the further competition on the list where they are first-ranked, and the second-ranked becomes first-ranked, so after each update of the list | does not respond to the notice of st. 4 | | | 20.4
+20.7 | d | MOD | deletes the applicant from all other positions applied for | the applicant accepts a post with a full teaching or work norm
+20.8 | d | applicant who accepts a post with less than a full norm | is not deleted from other positions that could increase their norm, at most to the full norm (plus two lessons or the matching number of hours for teaching staff) | | lessons_above_norm_max=2
+20.9 | d | MOD | continuously updates the final lists after the steps of the first-ranked applicant, and all participants can see them | | | | 20.6; 20.7; 20.8
+20.10 | o | SCH | carries out the further procedure for the applicants on the final list 'Angažman iz penzije' | there are no applicants on the final ranking list
+21.1 | o | APP | delivers the originals or certified copies of the documents added to the Module | after choosing the post | deadline_working_days=2, deadline_from=the choice of the post | Aplikant/kandidat nakon izbora...na konkurs
+21.1 | d | APP | is considered to have withdrawn from the post | does not deliver the documents | | te ukoliko...radnog mjesta.
+21.2 | o | DIA | confirms in the Module that the delivered documents are identical with those in the Module and makes the decision on admission of the applicant, which must contain instruction on the legal remedy | | deadline_working_days=2
+21.3 | o | DIA | states in a note why the documents were not verified | the documents entered in the Module are not identical with those delivered | | | 21.1; 21.2
+21.4 | d | competition for the given position | is annulled | the applicant did not deliver the documents in time, or the documents were not verified
+21.5 | d | decision on admission and the notice of the results of the competition | are entered in the Module and delivered automatically to all applicants at the e-mail addresses entered on registration | | | | 21.2
+22.1 | p | APP | appeals to the school board against the decision on admission | is not satisfied with the decision of čl. 21 st. 2 | deadline_days=7, deadline_from=receipt of the decision | | 21.2
+22.2 | o | APP | files the appeal in writing, by registered post or in person at the registry of the institution that announced the competition
+22.3 | o | BOA | decides on the appeal and delivers the decision by registered post to the appellant at the address given in the application, with the original decision appealed against attached | | deadline_days=8, deadline_from=receipt of the appeal
+22.4 | o | BOA | makes a decision annulling the competition for the given position | it upholds the appeal as founded
+22.5 | o | BOA | obtains the minister's consent for the decision annulling the competition in the appeal procedure | | | | 22.4
+22.6 | d | decision of the school board on the appeal | is final and no appeal is allowed against it | | | Odluka školskog odbora...žalba
+22.6 | p | APP | starts a dispute by an action before the Municipal Court in Sarajevo | | deadline_days=30, deadline_from=receipt of the decision | ali se može...odluke.
+23.1 | x | SCH | annuls the competition after it is published | except in the cases of st. 2 | | | 23.2
+23.2 | p | SCH | annuls the competition in the cases of items a to g | with the consent of the minister | | ^ | 23.1
+23.2.a | p | SCH | annuls the competition on a change of the responsible person in the institution that announced it | with the consent of the minister | deadline_days=30, deadline_from=the change
+23.2.b | p | SCH | annuls the competition on a change of the institution's legal status | with the consent of the minister | deadline_days=30, deadline_from=the change
+23.2.c | p | SCH | annuls the competition on a change of the systematisation of the posts announced | with the consent of the minister | deadline_days=15, deadline_from=the entry into force of the change
+23.2.d | p | SCH | annuls the competition when the need to fill the post ends | with the consent of the minister
+23.2.e | p | SCH | annuls the competition in the case of čl. 21 st. 4 (documents late or not verified) | with the consent of the minister | | | 21.4
+23.2.f | p | SCH | annuls the competition in the case of čl. 22 st. 4 (appeal upheld) | with the consent of the minister | | | 22.4
+23.2.g | p | SCH | annuls the competition in other cases in line with the law | with the consent of the minister
+23.3 | o | SCH | submits the request for consent to annulment to the Ministry through the Module on Obrazac 4
+23.4 | d | MOD | automatically generates the consent to annulment and delivers it to the schools
+23.5 | o | BOA | makes the decision annulling the competition | | deadline_days=7
+23.6 | o | SCH | adds the decision of st. 5 to the Module and enters the data of Obrazac 4 for publication of the notice of annulment on the Ministry's website | | deadline_days=2 | | 23.5
+24.1 | o | chosen applicant (izabrani aplikant/kandidat) | delivers a medical certificate of the competent health institution not older than six months, and other documents under the law and internal acts of the institution | the decision of čl. 21 st. 2 or čl. 22 st. 6 is final | document_age_months_max=6 | Nakon konačnosti...aktima ustanove | 21.2; 22.6
+24.1 | o | DIR | concludes the employment contract with the chosen applicant | the documents are delivered | | nakon čega...aplikantom/kandidatom.
+24.2 | d | systematic medical examination organised under the collective agreements for primary and secondary education | is equivalent to the medical certificate of st. 1 | | | | 24.1; Kolektivni ugovor za djelatnosti predškolskog i osnovnog odgoja i obrazovanja; Kolektivni ugovor za djelatnost srednjeg obrazovanja
+25.1 | c | MIN | supervises the application of this rulebook
+25.2 | c | labour inspection of the Cantonal Administration for Inspection Affairs (inspekcija rada) | carries out inspection supervision
+25.3 | c | MIN | gives the authentic interpretation of this rulebook | | | Za autentično...Ministarstvo
+25.3 | o | MIN | delivers the authentic interpretation to all schools at the same time | | | koje ima obavezu...ustanovama.
+25.4 | o | MIN | consults the two education trade unions (their Kanton Sarajevo boards) when giving an authentic interpretation
+25.5 | o | MIN | publishes the rulebook and its authentic interpretation on its website and adds them to the Module | the text names no body
+26 | o | APP; SCH | submit statements, requests and the notice on the prescribed forms, which are part of this rulebook and available through the Module | the text names no body
+27 | o | SCH | aligns its rulebook on work with this rulebook | | deadline_days=30, deadline_from=the entry into force of this rulebook
+28 | d | competition procedures begun before this rulebook started to apply | are completed under the earlier rulebooks for secondary (12/22, 22/22) and primary schools (12/22, 22/22, 30/24)
+29 | d | earlier rulebooks on admission for secondary schools (12/22, 22/22) and primary schools (12/22, 22/22, 30/24) | cease to be in force on the day this rulebook starts to apply | | applies_from=2025-05-01
+30 | d | RB | enters into force on the day after publication in Službene novine Kantona Sarajevo and applies from 1 May 2025 | | applies_from=2025-05-01
+F 1 | d | Obrazac 1 (statement of an active job seeker) | holds, under criminal, moral and material liability, the applicant's consent to data processing and to electronic communication and the statement that they have not acquired the right to a pension and will not by 1 September of the current year | filled in by the applicant | | Pod punom krivičnom...tekuće godine. | 14.3
+F 1a | d | Obrazac 1a (statement for engagement from retirement) | holds, under criminal, moral and material liability, the applicant's consent to data processing and to electronic communication and the statement that they have acquired the right to a pension or will by 1 September of the current year | filled in by the applicant | | Pod punom krivičnom...tekuće godine. | 14.5
+F 2 | o | APP | states that čl. IX.1 of the Constitution of BiH (sentence or indictment of the international tribunal, not obeyed) does not apply to them | statement under criminal, moral and material liability, filed with the application | | - Na mene...Tribunalom); | 15.1.e; Ustav Bosne i Hercegovine
+F 2 | o | APP | states that they have not been finally convicted of a criminal offence against sexual freedom and morals towards children and minors in the Federation of BiH | statement under criminal, moral and material liability | | - Nisam lice koje je pravosnažno...Federaciji BiH; | 15.1.e
+F 2 | o | APP | states that no indictment has been confirmed and no final judgment or measure imposed on them for an offence punishable under the Criminal Code of the Federation of BiH by imprisonment of six months or more | statement under criminal, moral and material liability | prison_months_min=6 | - Nisam lice protiv kog...i više; | 15.1.e; Krivični zakon Federacije Bosne i Hercegovine
+F 2 | o | APP | states that they are not an alcoholic or addicted to opiates and do not suffer from a contagious or mental illness | statement under criminal, moral and material liability | | - Nisam lice koje je alkoholičar...bolesti. | 15.1.e
+F 3 | o | CMM | states that there is no conflict of interest: that they are not an applicant and that no applicant is their relative in the direct line, collateral line to the fourth degree or by marriage to the second degree, the child of their spouse, a close relative or a related person under the laws on conflict of interest | | kinship_degree_collateral_max=4, kinship_degree_by_marriage_max=2 | Na osnovu člana 17. stav (3)...u ustanovi. | 17.3
+F 4 | o | SCH | requests annulment of the competition by naming the item of čl. 23 st. 2, the minister's consent, the publication of the competition and the positions | | | zbog nastupanja okolnosti...rednim brojem/vima: | 23.3; 23.2
+F 4 | o | SCH | describes the reasons for annulment and attaches material evidence of the circumstances of čl. 23 st. 2 | | | (opisati razloge...tačka ___). | 23.2
+F 5 | d | Obrazac 5 (notice of annulment of a public competition) | names the minister's consent, the decision of the school board, the institution, the vacant posts and the reasons for the annulment | filled in by the institution | | Poništava se javni konkurs...iz razloga ___ . | 23.6
+@ pravilnik-o-uvjetima-za-upis-ucenika-u-prvi-razred-osnovne-skole
+1 | d | RB | regulates the content and manner of assessing a child's maturity for primary school, the forming and work of the committee, the conditions and reasons for postponed or early enrolment, the documents and records, the forming of classes, the final enrolment in the first grade and other questions of that enrolment
+2 | d | gendered words in the rulebook | refer equally to the male and female gender
+3.1 | o | municipal body (nadležni organ općine on whose territory the school lies) | delivers to the schools the lists of children of compulsory school age (školski obveznici) before enrolment | | deadline_from=counted back from the start of the enrolment period
+3.2 | o | DIR | publishes on the school's website the public call with which enrolment in the first grade begins, no later than 1 February of the current year | | deadline_day=02-01
+3.3 | p | SCP | enrols pupils in the first grade also in August, beginning with a public call the director publishes on the school's website
+4.1 | o | PAR | delivers, on registering the child for enrolment, the extract from the register of births, a medical certificate on the child's psychophysical condition and health status, and a certificate of attending the compulsory preschool programme | the certificate of the preschool programme: for children in the year before starting school
+4.2 | p | PPS | asks the preschool institution that carries out the compulsory preschool programme for an opinion on the child's developmental needs and for the compulsory documents of preschool institutions
+4.3 | o | SCP | keeps, in electronic and/or printed form, documents and records on the pupil and the pupil's educational process
+5.1 | o | SCP | collects, keeps and protects data on the child in line with the regulations on personal data protection | the text names no body
+5.2 | x | SCP | uses the collected data for purposes other than assessing maturity, giving the child the support needed and forming classes | the text names no body
+5.3 | o | PPS | keeps the documents on the child's enrolment in the first grade in its archive
+6.1 | o | SCP | has the child's maturity assessed before enrolment in primary school | the text names no body
+6.2 | d | assessment of maturity (procjena zrelosti) | is an expert procedure that establishes the level of the child's physical, emotional, social and cognitive development, to give an opinion on readiness for the educational process
+6.3 | d | assessment of maturity | covers items a to f | | | ^
+6.3.a | d | assessment of maturity | covers physical maturity: state of health and general physical development
+6.3.b | d | assessment of maturity | covers cognitive maturity: understanding, concentration and problem solving
+6.3.c | d | assessment of maturity | covers emotional maturity: managing emotions, self-control and self-confidence
+6.3.d | d | assessment of maturity | covers social maturity: interaction with peers and adaptability in a group
+6.3.e | d | assessment of maturity | covers fine motor skills: precise movements such as writing, drawing and eye-hand coordination
+6.3.f | d | assessment of maturity | covers gross motor skills: larger body movements such as running and jumping
+6.4 | p | ENC | departs from st. 3 in the assessment in relation to the child's development | the child has difficulties (djeca s teškoćama); the text names no body | | | 6.3
+7.1 | c | ENC | assesses the child's maturity; it is made up of a pedagogue, a psychologist, an educator-rehabilitator (defektolog) and a class teacher (nastavnik razredne nastave) | | count=4
+7.2 | o | DIR | appoints the committee for each school year | on the proposal of the teachers' council | count_per_year=1
+7.3 | o | ENC | assesses maturity with at least three members present, the pedagogue and the psychologist always among them | | count_min=3
+7.4 | o | ENC | carries out the assessment in the school by a schedule planned and agreed in advance with the parents | in line with the statutory time limits
+7.5 | o | ENC | assesses maturity individually or in a group of at most four children | | count_max=4
+7.6 | p | ENC | refers the child to a repeated assessment in August | the child does not show readiness and maturity for enrolment in the assessment
+7.7 | o | ENC | informs the child's parent and the class teacher who will lead the first grade of the results of the assessment
+7.8 | o | PAR | brings the committee a certificate of the institution or organisation where the child stays or is treated, so that the assessment can be made later | the child is of the age of the right and duty to enrol; the child is in hospital treatment, rehabilitation in a health institution, a social protection institution or a home and cannot attend the assessment
+8.1 | d | standardised instruments (standardizirani instrumentarij) | are a general criterion for comparing the results children achieve under čl. 6 st. 3 | | | | 6.3
+8.2 | o | ENC | assesses maturity by standardised tests
+8.3 | o | PAR | fills in the questionnaire on the child's general data, social and health status
+8.4 | d | test results | are established against the average abilities of children of the same age, in motor, speech, cognitive, emotional and behavioural development
+8.5 | o | PIN | gives professional training on the standardised instruments for assessing maturity
+9.1 | p | ENC | gives an opinion on postponing the child's enrolment, based on the assessed maturity | only if it is in the best interest of the child
+9.2 | p | DIR | temporarily exempts the child from enrolment in a regular school, until the age of seven at the latest | on the opinion of the committee; the text names no body (čl. 9 st. 4) | age_years_max=7 | | 9.1
+9.3 | x | DIR | postpones enrolment | the child will turn seven during the school year; the text names no body (čl. 9 st. 4) | age_years=7
+9.4 | c | DIR | decides on postponing enrolment in the first grade | on the opinion of the committee | | | 9.1
+9.5 | o | SCP | informs the parents of the postponement and of recommendations for additional support or interventions that could help the child become ready for school | in the best interest of the child
+9.6 | d | postponement of the start of school | may last one school year | | period_school_years=1 | Odgoda polaska...školsku godinu
+9.6 | o | ENC | assesses the child's maturity again | after the postponement; the text names no body | | nakon čega...djeteta.
+9.7 | p | PAR | sees the results of the assessment | | | Roditelji imaju pravo na uvid u rezultate procjene
+9.7 | p | PAR | appeals to the school board against the director's decision on postponement | | deadline_days=5, deadline_from=delivery of the decision to the parent | mogućnosti žalbe...roditelju. | 9.4
+9.8 | d | decision of the school board on the appeal | is final and no appeal is allowed against it | | | Odluka školskog odbora...žalba
+9.8 | p | PAR | starts an administrative dispute before the competent court in Sarajevo | | deadline_days=30, deadline_from=receipt of the decision | ali se može...odluke.
+9.9 | o | PAR | attends the repeated assessment of maturity | the start of education was postponed
+9.10 | o | DIR | informs the Ministry of the postponement of enrolment
+9.11 | p | SCP | enrols a child younger than the age set for the start of compulsory education | the school has the space and staff; the parent requests it in writing; the school, having considered the committee's recommendations, gives the opinion that it is in the best interest of the child
+9.12 | x | SCP | enrols a child early who does not turn six by the end of the calendar year | except under st. 13 | age_years_min=6 | | 9.11; 9.13
+9.13 | p | SCP | enrols a child who turns six after the end of the calendar year | exceptionally; with the expert opinion of a committee appointed by the Ministry | age_years=6 | | 9.12
+9.14 | o | PAR; professional associate (pedagogue; pedagog); professional associate (psychologist; psiholog) | attend the assessment of maturity for early enrolment
+9.15 | o | PIN | gives professional training to professional associates on postponed and early enrolment
+10.1 | d | criteria for forming first-grade classes | are those of items a to d | | | ^
+10.1.a | d | criteria for forming first-grade classes | include the results of the assessment of maturity
+10.1.b | d | criteria for forming first-grade classes | include the child's developmental needs
+10.1.c | d | criteria for forming first-grade classes | include an even distribution of girls and boys
+10.1.d | d | criteria for forming first-grade classes | include a proper distribution of children of vulnerable categories among classes
+10.2 | c | ENC | takes part in forming the classes, only its appointed members
+10.3 | o | professional associate (pedagogue and/or psychologist) | presents the pupils to the class teacher who will lead the first grade, explains the criteria for forming the class and tells of the known facts on the pupils' family circumstances
+10.4 | d | cooperation of the school pedagogue, psychologist and class teacher | is a precondition for the successful creation of the class community
+10.5 | d | child | is considered a pupil of the school from the first day of the school year
+10.6 | o | SCP | updates the documents and data in the EMIS system for the enrolled pupils | | deadline_days=30, deadline_from=the start of teaching
+11.1 | o | MIN | compares the lists of enrolled pupils with the lists of children of compulsory school age delivered by the municipality and the data on postponed and early enrolment, and takes measures to secure every child's right to education
+11.2 | o | MIN | informs the competent bodies of the list of children not enrolled in school
+12 | d | RB | enters into force on the day after publication in Službene novine Kantona Sarajevo and applies from 1 September 2025 | | applies_from=2025-09-01
+@ odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo
+1.1 | p | CAN | enrols in the first grade of secondary school as a regular pupil | has completed primary school; is not older than 18, or ('odnosno') does not turn 18 by the end of the current year | age_years_below=18
+1.2 | p | candidate for enrolment (pupil with difficulties in development) | enrols in the first grade of secondary school | meets the other conditions; does not turn 22 by the end of the current year | age_years_below=22
+1.3 | d | gendered words in the decision | cover both genders
+2.1 | o | SCS | enrols pupils in the first grade in line with the Plan of enrolment in secondary schools as public institutions | | | Srednje škole vrše...Kantona Sarajevo
+2.1 | c | GOV | adopts the Plan of enrolment | on the proposal of the Ministry | | koji na prijedlog...Vlada).
+2.2 | o | MIN | consults the Employment Service, the Employers' Association and the Chamber of Economy of Kanton Sarajevo when preparing the Plan of enrolment | | | Ministarstvo je dužno...Kantona Sarajevo, te | 2.1
+2.2 | o | MIN | makes regular analyses of labour market trends with the cantonal ministries of labour and of economy | | | te vršiti...Ministarstvom privrede Kantona Sarajevo.
+2.3 | c | GOV | approves changes, additions or extension of the Plan of enrolment, as the only body | not for private secondary schools, Gazi Husrev-begova medresa and Katolički školski centar | | Izmjene i dopune...samo Vlada | 2.1; 2.2
+2.3 | c | FOU | decides on changes, additions or extension of the plan | private secondary schools, Gazi Husrev-begova medresa and Katolički školski centar; in line with the criteria of this decision and the Pedagogical standards and norms 3/25 | | osim za privatne...broj 3/25). | Pedagoški standardi i normativi za odgoj i obrazovanje u osnovnoj i srednjoj školi (3/25)
+2.4 | o | CAN; SCS | carry out application and enrolment in the first grade only through the EMIS information system, by on-line enrolment | the text names no body
+2.5 | d | application and enrolment in Gazi Husrev-begova medresa and Katolički školski centar | are combined: partly through EMIS, partly under special criteria of the school's founder
+2.6 | d | application and enrolment in secondary schools or centres for pupils with difficulties in development | run through EMIS or by delivering the documents directly to the school or centre
+2.7 | p | CAN | chooses at most three education programmes, occupations or elective areas, in one or more schools | within the competition period | count_max=3 | | Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo (27/24)
+2.8 | p | CAN | makes one choice and two re-choices in the first competition period | | count_choices=1, count_rechoices=2 | Tokom prvog...dva reizbora | 2.7
+2.8 | p | CAN | makes one choice and one re-choice in the second competition period | | count_choices=1, count_rechoices=1 | a tokom drugog...ovog člana. | 2.7
+2.9 | o | SCS | publishes the ranking list of all admitted candidates through EMIS, on its notice board and website | the text names no body
+3 | d | enrolment in the first grade of secondary school | is made in line with the law for all pupils: citizens of Bosnia and Herzegovina, returnees from abroad, foreign citizens and stateless persons | | | | Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo (27/24)
+4.1 | d | this decision | governs the choice of candidates for public and private secondary schools, is part of the competition for enrolment and must regulate the appeal procedure
+4.2 | o | MIN | publishes the first competition for public secondary schools on its website and a notice of it in one daily newspaper, no later than two months before the next school year begins | the text names no body | deadline_months=2, deadline_from=counted back from the start of the next school year | Prvi konkurs...školske godine
+4.2 | d | first competition for public secondary schools | is open for at least five working days | | working_days_min=5 | otvoren je najmanje pet radnih dana
+4.3 | o | MIN | publishes the first competition for private secondary schools on its website on the same day as that of st. 2, no later than two months before the next school year begins | the text names no body | deadline_months=2, deadline_from=counted back from the start of the next school year | Prvi konkurs...školske godine | 4.2
+4.3 | d | first competition for private secondary schools | is open for at least five working days | | working_days_min=5 | otvoren je najmanje pet radnih dana
+4.4 | o | MIN | announces a second competition for public secondary schools that did not fill the planned places in the first competition period | in line with the Plan of enrolment | | | 2
+4.5 | o | MIN | publishes the second competition on its website and a notice of it in one daily newspaper, no later than 15 days before the school year begins | the text names no body | deadline_days=15, deadline_from=counted back from the start of the school year | Konkurs iz stava...školske godine | 4.4
+4.5 | d | second competition | is open for three working days | | working_days=3 | otvoren je tri radna dana
+4.6 | x | CAN | takes part in the second competition period | was admitted in the first competition period
+5.1 | o | CAS | takes the entrance examination (prijemni ispit) or physical ability test, completed no later than two days before the end of on-line enrolment | | deadline_days=2, deadline_from=counted back from the end of on-line enrolment
+5.2 | o | CAS | has obtained the minimum of points for enrolment under čl. 17 st. 5 and 10 before taking the entrance examination or test | during earlier schooling | | | 5.1; 17.5; 17.10
+5.3 | p | school (secondary; art schools) | holds the entrance examination in the school or online | | | Mjesto i satnica polaganja prijemnog ispita...ili online
+5.3 | o | school (secondary; art schools and gimnazija with the sports elective area) | publishes the place and time of the entrance examination and of the physical ability test on its notice board and website | the text names no body | | Mjesto i satnica...tih škola.
+5.4 | d | entrance examination in the secondary art school and secondary music school | follows the curriculum of those schools
+5.5 | o | SCE | enters the results of the entrance examination or physical ability test in EMIS | | | #1
+5.5 | o | SCE | secures accurate and credible entry of the results | | | Škola je dužna...prijemnog ispita
+5.5 | x | SCE | changes the entered results later | | | i oni se ne mogu naknadno mijenjati.
+5.6 | o | CAS | takes the entrance examination once the application is made through EMIS | | | | 5.1
+5.7 | d | entrance examination of st. 1 | is eliminatory | | | | 5.1
+5.8 | d | CAS | has not passed the entrance examination | is given a negative mark in any part of the entrance examination or physical ability test
+5.9 | o | TC | sets the programme of the entrance examination and test, the manner of eliminatory marking and the criteria for evaluating the results, and delivers them to the Ministry no later than seven days before the testing | | deadline_days=7, deadline_from=counted back from the testing
+5.10 | o | SCE; MIN | publish the programme and criteria of the entrance examination or test on the school's notice board and website and on the Ministry's website no later than the day the competition is published | the text names no body | deadline_from=the day the competition is published
+5.11 | o | TC | appoints the expert committee before which the entrance examination or test is taken, for all kinds of occupations
+5.12 | d | entrance examination for the Secondary School of Applied Arts | contains at least items a to c | | | ^
+5.12.a | d | entrance examination for the Secondary School of Applied Arts | contains drawing
+5.12.b | d | entrance examination for the Secondary School of Applied Arts | contains painting
+5.12.c | d | entrance examination for the Secondary School of Applied Arts | contains modelling
+5.13 | d | entrance examination for the Secondary Music School | contains at least items a to c | | | ^
+5.13.a | d | entrance examination for the Secondary Music School | for a solo musician: a practical test of the main subject, solfeggio and music theory
+5.13.b | d | entrance examination for the Secondary Music School | for a musician of the general course: a test of the main subject solfeggio (rhythm, memory, ear, music theory)
+5.13.c | d | entrance examination for the Secondary Music School | for the ballet department: a practical test of basic ballet techniques
+5.14 | o | candidate for enrolment (Secondary Music School) | has an adequate medical certificate | solo singing: of an otorhinolaryngologist, ballet: of an orthopaedist
+5.15 | d | physical ability test for gimnazija, sports elective area | contains at least items a to f | | | ^
+5.15.a | d | physical ability test for gimnazija, sports elective area | contains the long jump
+5.15.b | d | physical ability test for gimnazija, sports elective area | contains push-ups
+5.15.c | d | physical ability test for gimnazija, sports elective area | contains basketball
+5.15.d | d | physical ability test for gimnazija, sports elective area | contains volleyball
+5.15.e | d | physical ability test for gimnazija, sports elective area | contains gymnastics
+5.15.f | d | physical ability test for gimnazija, sports elective area | contains swimming (sports hall and pool)
+6.1 | o | CAG | takes the entrance examination, completed no later than two days before the end of on-line enrolment | | deadline_days=2, deadline_from=counted back from the end of on-line enrolment
+6.2 | o | CAG | has obtained the minimum of points for enrolment in a gimnazija under čl. 17 st. 7 before taking the entrance examination | during earlier schooling | | | 6.1; 17.7
+6.3 | o | TC | sets the programme of the entrance examination, the manner of marking and the criteria for evaluating the results and delivers them to the Ministry no later than seven days before the testing | | deadline_days=7, deadline_from=counted back from the testing
+6.4 | o | SPG; MIN | publish the programme and criteria of the entrance examination on the school's notice board and website and on the Ministry's website no later than the publication of the competition | the text names no body | deadline_from=the publication of the competition
+6.5 | o | SPG | publishes the place and time of the entrance examination on its notice board and website | the text names no body
+6.6 | o | TC | appoints the expert committee before which the entrance examination is taken
+6.7 | d | CAG | is considered not to have passed the entrance examination | is given a negative mark in any part of it
+6.8 | o | SPG | enters the results of the entrance examination in EMIS no later than two days before the end of on-line enrolment | | deadline_days=2, deadline_from=counted back from the end of on-line enrolment
+7.1 | d | candidates who completed the primary school of Katolički školski centar Sarajevo or are registered for its boarding school | are enrolled in Katolički školski centar only under special criteria of the school's founder | apply to Katolički školski centar | | Kandidati koji konkurišu...osnivač škole
+7.1 | o | FOU | delivers the special criteria to the Ministry for inspection | Katolički školski centar | | i iste dostavlja Ministarstvu na uvid.
+7.2 | x | pupil of st. 1 | enrols in Katolički školski centar | applies to any of the schools through EMIS | | | 7.1
+7.3 | o | pupil (ninth grade of the primary school of Katolički školski centar) | takes the external matura in their home school at the end of the school year 2025/2026 | attends the ninth grade in 2025/2026; had an average mark of 5.0 during schooling there; continues education in Kanton Sarajevo outside Katolički školski centar | grade_average=5.0
+7.4 | o | CKS | attends an interview, which is scored, no later than two days before the end of on-line enrolment | | deadline_days=2, deadline_from=counted back from the end of on-line enrolment
+7.5 | o | CKS | has obtained the minimum of points of items a and b before the interview | during earlier schooling | | ^ | 7.4
+7.5.a | o | CKS | has the minimum of points of čl. 17 st. 7 | enrolment in Opća-realna gimnazija | | | 17.7
+7.5.b | o | CKS | has the minimum of points of čl. 17 st. 8 | enrolment in Srednja medicinska škola | | | 17.8
+7.6 | o | FOU | sets the programme, place, time, manner of marking and topics of the interview | Katolički školski centar | | Program, mjesto...utvrđuje osnivač
+7.6 | o | SKC | publishes them on its notice board and website no later than the publication of the competition | | deadline_from=the publication of the competition | a škola objavljuje...konkursa.
+7.7 | o | CKS | attends the interview before the enrolment committee, which is appointed under criteria of the school's founder
+7.8 | d | CKS | is considered not to meet the condition for enrolment in Katolički školski centar | is given a negative mark in any part of the interview
+7.9 | o | SKC | enters the results of the interview in EMIS no later than two days before the end of on-line enrolment | | deadline_days=2, deadline_from=counted back from the end of on-line enrolment | #1
+7.9 | o | SKC | secures accurate and credible entry of the results of the entrance examination | | | Škola je dužna...prijemnog ispita
+7.9 | x | SKC | changes the entered results later | | | i oni se ne mogu naknadno mijenjati.
+8.1 | o | CMH | takes the entrance examination or ('odnosno') attends an interview
+8.2 | o | CMH | has obtained at least the minimum of points of čl. 17 st. 9 before the entrance examination or interview | during earlier schooling | | | 17.9
+8.3 | o | TC | sets the programme, place, time and manner of marking | Školski centar 'Mehmed Handžić' | | Program, mjesto...nastavničko vijeće | 8.1
+8.3 | o | school (Školski centar 'Mehmed Handžić') | publishes them on its notice board and website no later than the publication of the competition | the text names no body | deadline_from=the publication of the competition | a objavljuje...konkursa.
+8.4 | o | CMH | takes the entrance examination or interview before the enrolment committee, which is appointed under criteria of the founder
+9.1 | o | CEM | takes the entrance examination, completed no later than two days before the end of on-line enrolment | | deadline_days=2, deadline_from=counted back from the end of on-line enrolment
+9.2 | o | CEM | has obtained the minimum of points under čl. 17 st. 8 before taking the entrance examination | during earlier schooling | | | 9.1; 17.8
+9.3 | o | TC | sets the programme of the entrance examination, the manner of marking and the criterion for evaluating the results and delivers them to the Ministry no later than seven days before the testing | European Medical College | deadline_days=7, deadline_from=counted back from the testing
+9.4 | o | EMC; MIN | publish the programme and criteria of the entrance examination on the school's notice board and website and on the Ministry's website no later than the publication of the competition | the text names no body | deadline_from=the publication of the competition
+9.5 | o | EMC | publishes the place and time of the entrance examination on its notice board and website | the text names no body
+9.6 | o | TC | appoints the expert committee before which the entrance examination is taken | European Medical College
+9.7 | d | CEM | is considered not to have passed the entrance examination | is given a negative mark in any part of it
+9.8 | o | EMC | enters the results of the entrance examination in EMIS no later than two days before the end of on-line enrolment | | deadline_days=2, deadline_from=counted back from the end of on-line enrolment
+10.1 | d | enrolment in secondary schools | is made on the criteria of items a to d | | | ^
+10.1.a | d | enrolment in secondary schools | counts points for results during schooling, at most 100 | | points_max=100
+10.1.b | d | enrolment in secondary schools | counts additional points for a completed primary music or ballet school, at most 2 | | points_max=2
+10.1.c | d | enrolment in secondary schools | counts additional points for the status of a promising athlete (perspektivni sportista), at most 2 | | points_max=2
+10.1.d | d | enrolment in secondary schools | counts additional points from competitions in school subjects or areas, at most 7 | | points_max=7
+10.2 | d | CAN | can obtain at most 111 points on all criteria of st. 1 | | points_max=111 | | 10.1
+11 | d | subjects of special importance for a kind of secondary school or occupation | are set in the table of twelve rows | | | Predmeti posebno značajni...kako slijedi:
+11 | d | subjects of special importance: gimnazija, medresa | (row 1) are Bosnian, Croatian or Serbian language and literature, mathematics and the first foreign language | | | gimnazija, medresa ¦...prvi strani jezik
+11 | d | subjects of special importance: economic and trade schools, Srednja poslovna škola Ilidža | (row 2) are mathematics, informatics and the first foreign language | | | ekonomska škola...prvi strani jezik
+11 | d | subjects of special importance: gimnazija, sports elective area | (row 3) are Bosnian, Croatian or Serbian language and literature, mathematics and physical and health education | | | gimnazija-sportsko...zdravstveni odgoj
+11 | d | subjects of special importance: gimnazija of information technology | (row 4) are Bosnian, Croatian or Serbian language and literature, mathematics and informatics | | | gimnazija informacione...Matematika, Informatika
+11 | d | subjects of special importance: medical, dental technician and veterinary schools | (row 5) are chemistry, biology and physics | | | medicinska, zubotehnička...Fizika
+11 | d | subjects of special importance: food, agricultural, cosmetician and hairdresser schools | (row 6) are chemistry, biology and informatics | | | prehrambena...Informatika
+11 | d | subjects of special importance: catering and tourism schools | (row 7) are history, geography and the first foreign language | | | ugostiteljsko...prvi strani jezik
+11 | d | subjects of special importance: textile and leather schools | (row 8) are Bosnian, Croatian or Serbian language and literature, art and biology | | | tekstilna...Biologija
+11 | d | subjects of special importance: school of applied arts | (row 9) are Bosnian, Croatian or Serbian language and literature, history and art | | | škola primijenjenih...Likovna kultura
+11 | d | subjects of special importance: music school | (row 10) are Bosnian, Croatian or Serbian language and literature, music and the first foreign language | | | muzička škola...prvi strani jezik
+11 | d | subjects of special importance: wood and forestry schools | (row 11) are chemistry, mathematics and biology | | | drvna...Biologija
+11 | d | subjects of special importance: other schools (mechanical, railway, metal, electrical, construction, geodetic, traffic, graphic) | (row 12) are mathematics, physics and informatics | | | ostale škole/struke...Informatika
+12 | d | points for success in primary school and in the external matura | are established as items a to c set | | | ^
+12.a | d | points for general success in grades VI to IX | are at most 52: the sum of the average marks, to two decimals, multiplied by 2.60 | | points_max=52, coefficient=2.60, decimals=2
+12.b | d | points for subjects of special importance | are at most 24: the sum of the marks in grades VIII and IX in the three subjects of čl. 11 multiplied by 0.80 | | points_max=24, coefficient=0.80, subjects_count=3 | | 11
+12.c | d | points for the external matura | are at most 24: the points of the external matura multiplied by 0.80 | | points_max=24, coefficient=0.80
+13.1 | d | CMU | receives additional points as items a and b set | the school is entered in the register of primary schools of Kanton Sarajevo; the curriculum lasted six years | study_years=6 | ^
+13.1.a | d | CMU | receives 2 points | completed the school with excellent success and exemplary conduct | points=2
+13.1.b | d | CMU | receives 1 point | completed the school | points=1
+13.2 | d | CMU | is scored on one of the two criteria of st. 1 only | | | | 13.1.a; 13.1.b
+13.3 | d | primary music or ballet school completed outside Kanton Sarajevo | counts only if it is registered with the competent education body of the area the candidate comes from and its curriculum is equivalent to that of Kanton Sarajevo
+14.1 | d | CSP | receives 2 points | delivers proof of the status in at least one of the last four years of schooling, under čl. 4 st. 1 item f of the rulebook on the categorisation of athletes 1/22; had excellent success and exemplary conduct in the last four years of schooling | points=2, years_min=1, period_years=4 | | Pravilnik o kategorizaciji sportista prema ostvarenim rezultatima (1/22)
+14.2 | d | CSP | receives 1 point | delivers proof of the status in at least one of the last four years of schooling; whatever the success in learning and conduct | points=1, years_min=1, period_years=4
+14.3 | d | CSP | is scored on only one of the criteria of st. 1 and 2 | | | | 14.1; 14.2
+15.1 | p | CAN | receives additional points for results achieved as a pupil at competitions in the last four years of schooling in the areas of items a to d | | period_years=4 | ^
+15.1.a | p | CAN | receives points for individual competitions in nine school subjects: Bosnian, Croatian or Serbian language and literature; first foreign language; second foreign language; mathematics; physics; informatics; technical culture; geography; chemistry | individual competitions only | subjects_count=9
+15.1.b | p | CAN | receives points for sports competitions in individual sports | only for enrolment in gimnazija, sports elective area
+15.1.c | p | CAN | receives points for sports competitions in team sports | only for enrolment in gimnazija, sports elective area
+15.1.d | p | CAN | receives points for individual and chamber competitions in classical music or ballet | only for enrolment in the Secondary Music School
+15.2 | p | CAN | receives points for school subjects on results at cantonal competitions organised by the Ministry and the higher-level competitions that follow from them (entity, state, international) | | | | 15.1.a
+15.3 | p | candidate for enrolment (from outside Kanton Sarajevo) | has results of competitions of st. 1 item a from their own area recognised | organised by the competent education body | | | 15.1.a
+15.4 | d | CAN | receives points for a place won at a cantonal competition, as items a to c set | | | ^ | 15.1
+15.4.a | d | CAN | receives 3 points for first place at a cantonal competition | | points=3
+15.4.b | d | CAN | receives 2 points for second place at a cantonal competition | | points=2
+15.4.c | d | CAN | receives 1 point for third place at a cantonal competition | | points=1
+15.5 | d | CAN | receives points for a place won at a competition of primary school pupils at the level of an entity or of Bosnia and Herzegovina, as items a to c set | | | ^
+15.5.a | d | CAN | receives 4 points for first place at an entity or state competition | | points=4
+15.5.b | d | CAN | receives 3 points for second place at an entity or state competition | | points=3
+15.5.c | d | CAN | receives 2 points for third place at an entity or state competition | | points=2
+15.6 | d | CAN | receives points for a place won at an international competition of primary school pupils, as items a to c set | | | ^
+15.6.a | d | CAN | receives 5 points for first place at an international competition | | points=5
+15.6.b | d | CAN | receives 4 points for second place at an international competition | | points=4
+15.6.c | d | CAN | receives 3 points for third place at an international competition | | points=3
+15.7 | d | international competition | is one in which at least four states take part | | count_min=4
+15.8 | d | sports competitions at the level of a canton in the Federation of BiH | are those in disciplines on the official programme of the championship organised by the home cantonal sports federation
+15.9 | d | sports competitions at the level of an entity and of Bosnia and Herzegovina | are those in disciplines on the official programme of the championship of the home entity or state sports federation and of the Cup of Bosnia and Herzegovina of the home state federation
+15.10 | d | international sports competitions | are the Olympic, Paralympic and Special Olympic games, world and European championships, the Mediterranean games and the Balkan games or championships
+15.11 | d | competitions in classical music or ballet | count only for the first three places of the first-prize winners in a category (I1, I2, I3) | | count_max=3
+15.12 | d | points from competitions | count the best result in one subject or area in one school year | | | #1
+15.12 | d | CAN | has the results in each of the subjects or areas recognised | achieved results of st. 4, 5 and 6 in more than one subject or area in one school year | | #2 | 15.4; 15.5; 15.6; 15.1
+15.13 | o | CAN | proves the results of st. 4, 5 and 6 as items a to d set | | | ^ | 15.4; 15.5; 15.6
+15.13.a | o | CAN | proves results in school subjects by a diploma
+15.13.b | o | CAN | proves results in individual sports by a certificate of the home sports federation of the level of the competition
+15.13.c | o | CAN | proves results in team sports by a certificate of the home sports federation of the level of the competition
+15.13.d | o | CAN | proves results in classical music or ballet by a diploma recorded in EMIS by the pupil's home music or ballet school | | | za individualna...baletska škola
+15.13.d | o | school (director of the music or ballet school the pupil attended) | answers for the credibility of the data on the first three places of the first-prize winners in a category | | | a za vjerodostojnost...pohađao.
+15.14 | x | CAN | obtains more than 7 points in total from competitions | | points_max=7
+15.15 | d | points from competitions | are recognised only if the attached diplomas or certificates are verified by the committee of čl. 16 | | | | 16
+16 | o | minister (ministar za odgoj i obrazovanje) | appoints a committee for verifying diplomas and certificates from competitions, with the tasks of items a to c | | | ^ | 15
+16.a | o | VER | verifies competitions in school subjects | | | | 15.1.a
+16.b | o | VER | verifies competitions in physical education and sport and certificates of the status of a promising athlete | | | | 15.1.b; 15.1.c; 14
+16.c | o | VER | verifies competitions in music | | | | 15.1.d
+17.1 | o | SCS | establishes for each candidate the total of points on the results of čl. 12, 13, 14 and 15 | the text names no body | | | 12; 13; 14; 15
+17.2 | o | SCS | admits all candidates with 100 points, up to the maximum number of pupils per class under the Pedagogical standards and norms or the standards of the IB Programme | two or more candidates with 100 points under čl. 12 are on the ranking list after the competition period; to be made visible in the online system; the text names no body | points=100 | | 12; Pedagoški standardi i normativi za odgoj i obrazovanje u osnovnoj i srednjoj školi
+17.3 | d | preference among candidates with an equal number of points | goes, in this order, to better general success; more points for subjects of special importance; more points for the external matura or its equivalent; better results in the entrance examination where one is taken; preference under čl. 19 | two or more candidates with equal points are in the last place of the ranking list | | | 19
+17.4 | o | CAN | has at least 78 points on all grounds | enrolment in a gimnazija | points_min=78
+17.5 | o | CAN | has at least 78 points on all grounds, composed as items a and b set | enrolment in gimnazija, sports elective area | points_min=78 | ^
+17.5.a | o | CAN | has at least 73 points on the grounds of čl. 12 to 15 | enrolment in gimnazija, sports elective area | points_min=73 | | 12; 13; 14; 15
+17.5.b | o | CAN | has at least 5 additional points from the physical ability test | enrolment in gimnazija, sports elective area | points_min=5
+17.6 | o | CAN | has at least 71 points | enrolment in schools of the health profession, Srednja elektrotehnička škola, Srednja ekonomska škola, or the occupation of economic technician in secondary school centres | points_min=71
+17.7 | o | CAN | has at least 78 points on all grounds, composed as items a and b set | enrolment in private gimnazije or Katolički školski centar – Opća-realna gimnazija | points_min=78 | ^
+17.7.a | o | CAN | has at least 71 points on the grounds of čl. 12 to 15 | enrolment in private gimnazije or Katolički školski centar – Opća-realna gimnazija | points_min=71 | | 12; 13; 14; 15
+17.7.b | o | CAN | has at least 7 additional points from the entrance examination or interview | enrolment in private gimnazije or Katolički školski centar – Opća-realna gimnazija | points_min=7
+17.8 | o | CAN | has at least 71 points on all grounds, composed as items a and b set | enrolment in Katolički školski centar – Srednja medicinska škola or European Medical College | points_min=71 | ^
+17.8.a | o | CAN | has at least 68 points on the grounds of čl. 12 to 15 | enrolment in Katolički školski centar – Srednja medicinska škola or European Medical College | points_min=68 | | 12; 13; 14; 15
+17.8.b | o | CAN | has at least 3 additional points from the interview | enrolment in Katolički školski centar – Srednja medicinska škola or European Medical College | points_min=3
+17.9 | o | CAN | has at least 71 points on all grounds, composed as items a and b set | enrolment in Školski centar 'Mehmed Handžić' | points_min=71 | ^
+17.9.a | o | CAN | has at least 64 points on the grounds of čl. 12 to 15 | enrolment in Školski centar 'Mehmed Handžić' | points_min=64 | | 12; 13; 14; 15
+17.9.b | o | CAN | has at least 7 points from the entrance examination or interview | enrolment in Školski centar 'Mehmed Handžić' | points_min=7
+17.10 | o | CAN | has at least 63 points on all grounds | enrolment in other schools for occupations of four years | points_min=63, study_years=4
+17.11 | d | enrolment in a three-year school | has no minimum number of points | | study_years=3
+18.1 | d | missing mark in a subject of special importance | is replaced by the average mark of all subjects in the last two grades of primary school (arithmetic mean) | the candidate completed primary school abroad; has no such subject in grades VIII and IX or the last two grades
+18.2 | d | equivalent of points for the external matura | is the sum of general success in the last four grades multiplied by 1.50, entered in EMIS at the primary school the Ministry determines | the candidate completed primary school abroad or comes from a registered primary school in Bosnia and Herzegovina that carries out curricula of other states or associations of states | coefficient=1.50
+18.3 | p | SCS | enrols a pupil in a school whose criteria of čl. 17 they meet | the pupil completed primary school in Bosnia and Herzegovina outside Kanton Sarajevo and did not take or pass the matura; has as many or more points than the last pupil on the ranking list with the right to enrol in that school; the text names no body | | | 17
+18.4 | d | equivalent of points for the external matura | is the sum of the final marks in grades VI to IX in the subjects of items a to c multiplied by 0.50, which the primary school enters in the form of the regulation on the external matura | a candidate from Kanton Sarajevo did not take the examination for justified reasons, or the external matura is not organised in Kanton Sarajevo | coefficient=0.50 | ^
+18.4.a | d | equivalent of points for the external matura | is determined for Bosnian, Croatian or Serbian language and literature
+18.4.b | d | equivalent of points for the external matura | is determined for the first foreign language
+18.4.c | d | equivalent of points for the external matura | is determined for mathematics
+18.5 | d | decision on whether the reasons for not taking the external matura are justified | is made under the regulation on the external matura | | | | 18.4
+19 | d | preference under equal conditions | belongs to the children of items a to f, under čl. 1, 2, 6 and 26 of the law on supplementary rights of defenders | | | ^ | Zakon o dopunskim pravima boraca-branitelja Bosne i Hercegovine (31/22, 8/24)
+19.a | d | preference under equal conditions | belongs to children of defenders of Bosnia and Herzegovina
+19.b | d | preference under equal conditions | belongs to children of war military invalids
+19.c | d | preference under equal conditions | belongs to children of deceased war military invalids
+19.d | d | preference under equal conditions | belongs to children of organisers of the resistance
+19.e | d | preference under equal conditions | belongs to children of veterans of the first fighting (veterani-prvoborci)
+19.f | d | preference under equal conditions | belongs to children of holders of the highest war recognitions
+20.1 | o | CAN | hands in at the school, by its schedule, the documents of items a to f | after the competition ends and the final ranking list is published | deadline_days=4, deadline_from=publication of the results of on-line enrolment | ^
+20.1.a | o | CAN | hands in the application for enrolment
+20.1.b | o | CAN | hands in a certified copy of the extract from the register of births
+20.1.c | o | CAN | hands in the original certificate of completed primary school
+20.1.d | o | CAN | hands in the original certificate of success in grades VI, VII and VIII
+20.1.e | o | CAN | hands in the original certificate of the results of the external matura
+20.1.f | o | CAN | hands in other documents relevant to the points under čl. 13, 14 and 15 | | | | 13; 14; 15
+20.2 | d | application for enrolment | is printed from EMIS on the final ranking list and proves that the candidate has the right to enrol in the school
+21.1 | p | PUP | transfers from one school to another in Kanton Sarajevo during the first grade | with the written consent of the Ministry; only in the exceptional situations of items a to d | | ^
+21.1.a | p | PUP | transfers on the death of a parent or guardian, with a death certificate or extract from the register of deaths | with the written consent of the Ministry
+21.1.b | p | PUP | transfers on a diagnosis of a serious illness of the pupil who enrols | with the written consent of the Ministry
+21.1.c | p | PUP | transfers to Gazi Husrev-begova medresa holding a diploma of hafiz issued by the Islamic Community in BiH | with the written consent of the Ministry
+21.1.d | p | PUP | transfers when placed in foster care or without parental care in the public care system | with the written consent of the Ministry
+21.2 | d | time limit for requesting the Ministry's consent to transfer | ends on 30 September of the current year | | deadline_day=09-30 | | 21.1
+22.1 | o | SCS | enrols pupils who are citizens of Bosnia and Herzegovina and completed primary school in Bosnia and Herzegovina outside Kanton Sarajevo under the same conditions as pupils from Kanton Sarajevo | the text names no body
+22.2 | p | SCS | enrols children of returnees in Republika Srpska and of families returning from the diaspora under more favourable conditions | on a decision of the Government; the text names no body
+22.3 | p | SCS | enrols children who are foreign citizens under more favourable conditions | on a decision of the Government; the text names no body
+23 | d | earlier decision on criteria for admission to the first grade of secondary schools (16/24, 23/24) | ceases to be in force on the day this decision enters into force
+24 | d | this decision | enters into force on the day after publication in Službene novine Kantona Sarajevo
+@ pravilnik-o-nostrifikaciji-i-ekvivalenciji-inostranih-svjedodzbi-obrazovnih-isprava-u-osnovnoj-i-srednjoj-skoli
+1 | d | RB | regulates the conditions, manner, procedure and subjects of recognition (nostrifikacija) or equivalence (ekvivalencija) of foreign certificates and educational documents issued by competent education institutions and acquired outside the education system of Bosnia and Herzegovina
+2.1 | d | nostrifikacija | recognises a foreign certificate of completed primary or secondary education as equal to the corresponding certificate in Kanton Sarajevo, for continuing education or employment
+2.2 | d | ekvivalencija | recognises a foreign certificate of education begun abroad as equal to the corresponding certificate of single completed grades in Kanton Sarajevo, for continuing education
+2.3 | d | gendered words in the rulebook | refer equally to the male and female gender
+3 | d | foreign certificate of completed primary or secondary education or of single grades | is made equal by recognition or equivalence to the corresponding certificate in Kanton Sarajevo, for continuing education or employment in Kanton Sarajevo
+4.1 | p | citizen of Bosnia and Herzegovina; foreign citizen; stateless person | has a foreign certificate recognised | has a legal interest in recognition of certificates in Kanton Sarajevo
+4.2 | d | conditions on the credibility of the legal interest | do not apply to persons with the status of refugee or displaced person (prognanik) under the regulations on the matter
+5.1 | d | recognition procedure | is started by a request to the Ministry on Obrazac N/E 1 | | | | 1
+5.2 | p | REQ | submits the request in person or through a proxy | acquired the foreign certificate outside the education system of Bosnia and Herzegovina | | | 5.1
+5.3 | o | proxy (opunomoćenik) | attaches a certified power of attorney to the request | the request is filed by a proxy | | | 5.1
+6.1 | c | MIN | carries out recognition or equivalence of a foreign certificate of completed education | in line with its rulebook on internal organisation | | | Pravilnik o unutrašnjoj organizaciji Ministarstva za odgoj i obrazovanje Kantona Sarajevo
+6.2 | o | MIN | applies comparative grading scales in the procedure | the text names no body
+6.3 | o | MIN | expresses the equivalents for the subjects of grades 6 to 9 of primary and 1 to 4 of secondary school in line with the law, as part of its decision | the text names no body
+6.4 | o | MIN | takes the achieved success (numerical, percentage, descriptive or letter marks) into account as the equivalent of a mark, as in the table of six rows | the text names no body; the table is given as an example ('kao na primjer') and its columns have no heads | | ^
+6.4 | d | foreign marks '7 (100-80%)', 'A+', 'A (81-100%)', 'A/B+' | (row 1) are equivalent to 5 (excellent) | example table without column heads | grade=5 | 7 (100-80%)...5 (odličan)
+6.4 | d | foreign marks '6 (79-70%)', 'B', 'B (69-80%)', 'B-/C+', '1-1,5', 'A' | (row 2) are equivalent to 5 (excellent) | example table without column heads | grade=5 | 6 (79-70%)...5 (odličan)
+6.4 | d | foreign marks '5 (69-60%)', 'C', 'C (58-68%)', 'C-/D+', '1,6-2,5', 'A/B' | (row 3) are equivalent to 4 (very good) | example table without column heads | grade=4 | 5 (69-60%)...4 (vrlodobar)
+6.4 | d | foreign marks '4 (59-50%)', 'D', 'D (50-57%)', 'D', '2,6-3,5', 'B' | (row 4) are equivalent to 3 (good) | example table without column heads | grade=3 | 4 (59-50%)...3 (dobar)
+6.4 | d | foreign marks '3', 'F', 'F (below 50%)', 'F', '3,6-4,9', 'C' | (row 5) are equivalent to 2 (sufficient) | example table without column heads | grade=2 | 3 ¦ F...2 (dovoljan)
+6.4 | d | foreign marks '1/2 (50%)', '5,0-6,0', 'F' | (row 6) are equivalent to 1 (insufficient) | example table without column heads | grade=1 | 1/2 (50%)...1 (nedovoljan)
+6.5 | d | equivalent of Bosnian, Croatian or Serbian language and literature | is the achieved success in the mother tongue | pupils who come from abroad
+6.6 | p | PUP | takes a subject examination (predmetni ispit) | exceptionally; no corresponding subject can be established from the foreign certificate for a subject of the curriculum of Kanton Sarajevo
+6.7 | o | school (primary or secondary) | enters marks in EMIS on the Ministry's decision and for pupils who passed the subject examination, so that the pupil can use further rights to education | the text names no body (čl. 8 st. 4 names the school) | | Na osnovu rješenja...na obrazovanje | 6.3; 6.6
+6.7 | x | school (primary or secondary) | issues a public document for the passed subject examination | the text names no body | | bez mogućnosti...ispit.
+7.1 | o | REQ | attaches to the request the documents of items a to h | | | ^
+7.1.a | o | REQ | attaches a translation of the foreign certificate into one of the official languages of Bosnia and Herzegovina, certified and signed by a court interpreter
+7.1.b | o | REQ | attaches certified copies of the original foreign certificate
+7.1.c | o | REQ | attaches a transcript of marks
+7.1.d | o | REQ | attaches an extract from the register of births
+7.1.e | o | REQ | attaches the grading scale translated, certified and signed by an authorised court interpreter | the education ministry of the country the pupil comes from issues an interpretation of the grading scale
+7.1.f | o | REQ | attaches proof of payment for the recognition
+7.1.g | o | REQ | attaches a certified power of attorney | the request is filed by a proxy
+7.1.h | p | REQ | attaches other documents and data on the content and course of schooling abroad | the applicant considers them useful in the procedure
+7.2 | p | MIN | asks the applicant for the foreign certificate of the previous grade or education and other relevant evidence | it considers it necessary
+7.3 | o | MIN | takes into account the education system of the state of the certificate, the curriculum of the institution, the duration of education and other conditions, the rights the certificate gives in that state and other relevant facts | the text names no body | | U postupku nostrifikacije...inostrane svjedodžbe, te
+7.3 | o | MIN | establishes the subject and the mark in it in line with the curriculum of Kanton Sarajevo | the text names no body | | te je potrebno...Kantonu Sarajevo.
+7.4 | o | MIN | applies the law on administrative procedure in the recognition procedure | the text names no body | | | Zakon o upravnom postupku (Službene novine Federacije BiH 2/98, 48/99, 61/22)
+8.1 | o | MIN | completes the recognition procedure | | deadline_days=30, deadline_from=the filing of a proper request
+8.2 | o | MIN | ends the procedure with a decision on nostrifikacija (completed education) or on ekvivalencija (education begun abroad) | the text names no body
+8.3 | d | decision of the Ministry on recognition | is final in the administrative procedure and no appeal is allowed against it | | | Rješenje je konačno...žalba
+8.3 | p | REQ | starts an administrative dispute by an action before the Cantonal Court in Sarajevo | | deadline_days=30, deadline_from=receipt of the decision | ali se može...rješenja.
+8.4 | o | school (primary or secondary) | decides on the pupil's enrolment and enters the pupil's marks in EMIS | on the issued decision on recognition
+9.1 | o | MIN | establishes in the decision of čl. 8 st. 2 the duty to take grade or subject examinations | the curriculum under which the foreign certificate was acquired differs considerably from that of Kanton Sarajevo | | | 8.2
+9.2 | o | TC | sets the organisation, manner and conditions of the grade or subject examination | the school in which the pupil continues education; in line with the law | | | 9.1
+9.3 | o | MIN | recognises a related occupation in the profession | the occupation of the foreign certificate does not exist in Bosnia and Herzegovina; completed secondary education; the text names no body
+10 | d | certificate issued by competent education institutions in the territory of the former SFRJ until 6 April 1992 | has the same legal force as educational documents and is not subject to recognition or equivalence | | issued_until=1992-04-06
+11.1 | p | REQ | requests revision of the marks of the recognition decision against the final marks of the continued schooling | the pupil achieves considerably better results in Kanton Sarajevo, or is given marks considerably different from those of the recognition | | | 7.1
+11.2 | o | REQ | files the request for revision no later than 10 June of the school year in which the pupil completes primary or secondary school | | deadline_day=06-10 | | 11.1
+12.1 | o | MIN | keeps records and documents of the recognition procedures on which decisions were issued
+12.2 | o | MIN | enters the issued decision in the book of issued decisions on Obrazac N/E 2 and Obrazac N/E 3, kept separately for primary and secondary education | the text names no body
+12.3 | o | MIN | authorises by special decision a civil servant to keep the book of issued decisions | | | | 12.2
+12.4 | o | MIN | keeps the book of issued decisions in printed and electronic form | | | | 12.2
+13 | o | GOV | adopts a decision on the costs of recognition | on the proposal of the minister
+14 | d | earlier rulebook on recognition of educational documents in primary and secondary school (23/21) | ceases to be in force on the day this rulebook enters into force
+15 | d | RB | enters into force on the day after publication in Službene novine Kantona Sarajevo
+F N/E 1 | d | Obrazac N/E 1 (request) | asks for the applicant's name, place, state and date of birth, address, telephone, e-mail, the institution that issued the certificate, the duration of schooling abroad, earlier education in BiH and the school and grade in which education is to continue | | | Ime i prezime...Kantonu Sarajevo | 5.1
+F N/E 1 | o | REQ | attaches to the request the same eight kinds of documents as čl. 7 st. 1 | | | Uz zahtjev, potrebno...ekvivalencije. | 7.1
+F N/E 1 | p | MIN | asks for other documents and data on education abroad | as needed | | Ministarstvo za odgoj i obrazovanje Kantona Sarajevo, u postupku...u inostranstvu. | 7.2
+F N/E 1 | o | REQ | files the request at the registry in the building of the Government of Kanton Sarajevo | | | Zahtjev za nostrifikaciju/ekvivalenciju podnosi se...broj 1.
+F N/E 2 | d | Obrazac N/E 2 (book of decisions, primary education) | is printed in A3 format, hard bound | | format=A3 | Obrazac N/E 2 štampa...uvezom | 12.2
+F N/E 2 | d | Obrazac N/E 2 (book of decisions, primary education) | has eight columns: ordinal number, case number and date, name, state, number and date of the decision, grade completed abroad, grade of enrolment, remark | | columns=8 | Redni broj...Napomena | 12.2
+F N/E 3 | d | Obrazac N/E 3 (book of decisions, secondary education) | is printed in A3 format, hard bound | the footnote is printed 'Obrazac N/E 2' | format=A3 | Obrazac N/E 2 štampa...uvezom | 12.2
+F N/E 3 | d | Obrazac N/E 3 (book of decisions, secondary education) | has eight columns: ordinal number, case number and date, name, state, number and date of the decision, grade completed abroad, grade of enrolment, remark | | columns=8 | Redni broj...Napomena | 12.2

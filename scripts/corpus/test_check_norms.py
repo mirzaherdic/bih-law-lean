@@ -315,6 +315,15 @@ class CheckNorms(unittest.TestCase):
         self.assertEqual(self.run_check(lines), [])
         self.assertIn("Obrazac N is not an entry", "\n".join(self.run_check(lines[:-1] + [dict(lines[-1], article="Obrazac N")])))
 
+    def test_printed_form_named_with_a_slash(self):   # MH-3178: "Obrazac N/E 1" of the Kanton Sarajevo rulebook on recognition
+        form = {"article": "Obrazac N/E 1", "heading": "ZAHTJEV", "paragraphs": ["Ime i prezime | ___"]}
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [form]))
+        rel = f"{self.tmp.name}/probni-zakon"
+        lines = self.good() + [norm("Obrazac N/E 1", "obrazac-N-E-1", "Ime i prezime")]
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        self.assertEqual(self.run_check(lines), [])
+
     def test_annex_without_a_number(self):   # MH-1093: "Program" of the FBiH rulebooks on the safety examination
         annex = {"article": "Program", "heading": "", "paragraphs": ["1. Ustav Federacije", "2. Zakon o radu"]}
         (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [annex]))

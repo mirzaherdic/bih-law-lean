@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3178 · Kanton Sarajevo: norms of the rulebook on admission of school workers 8/25 (234), enrolment in primary school 19/25 (65), criteria for secondary schools 11/25 (214) and recognition of certificates 10/25 (63), every unit covered; search filed as MH-3483.
 - 2027-01-01 · MH-3186 · Ingested the Zapadnohercegovački kanton law on research 7/98 (48 articles) and its rulebooks on the register of scientific organisations 22/15 (21) and the classification of scientific fields 14/17 (4); no amendment found; norms: MH-3496
 - 2027-01-01 · MH-3185 · Prilog broj 1 of the BPK primary education standards (10/23, 18 picture pages, 21 equipment tables) transcribed as the entry Prilog 1 and checked against the pictures; 14 norms added for what it sets beyond čl. 50 and 73; search stays MH-3493
 - 2027-01-01 · MH-3184 · 386 norms of the Bosansko-podrinjski kanton pedagogical standards for preschool education (9/10, 12/14, 4/18, 1/22) extracted, coverage complete; candidate search MH-3494 filed

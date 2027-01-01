@@ -35,6 +35,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | The Kanton Sarajevo rulebook on the Register of research institutes (MH-1288: Službene novine KS 22/22) | `conventions/education--cantons-ks-tk.md` |
 | Kanton Sarajevo rulebooks on pupils (MH-3177: discipline 33/24, records of behaviour 33/24, discrimination 8/25, inclusive education 37/25; text in scripts/corpus/ks_pupils_rulebooks_norms/) | `conventions/education--cantons-ks-tk.md` |
 | The Kanton Sarajevo norms for higher education and the law on co-financing state institutions (MH-3174 …) | `conventions/education--cantons-ks-tk.md` |
+| The Kanton Sarajevo acts on admission of school workers, enrolment and recognition of certificates (MH-3178 …) | `conventions/education--cantons-ks-tk.md` |
 | The Kanton Sarajevo rulebooks on higher education (MH-3175: registers 46/23, accreditation 48/23, titles 46/23 with 3/24 and 41/24; text in scripts/corpus/ks_higher_education_rulebooks_norms.txt) | `conventions/education--cantons-ks-tk.md` |
 | Cantonal education laws (MH-148, the Unsko-sanski kanton laws on primary, secondary and higher education) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal pedagogical standards (MH-435, the USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |

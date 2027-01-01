@@ -76,7 +76,6 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | The earlier agreements for the police, all ended (MH-1580; the same slug with -14-20, -42-20, -6-22, -4-24) | `notes/canton-sarajevo.md` |
 | Decree on architectural barriers (MH-1211) | `notes/canton-sarajevo.md` |
 | Zakon o lokalnoj samoupravi (MH-1378) | `notes/canton-sarajevo.md` |
-| Subsidies for places in kindergartens (MH-1520) | `notes/canton-sarajevo.md` |
 | Social protection law (MH-1529) | `notes/canton-sarajevo.md` |
 | Weapons law (MH-1670) | `notes/canton-sarajevo.md` |
 | Public order law (MH-1672) | `notes/canton-sarajevo.md` |
@@ -87,10 +86,12 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o radu u Kantonu Sarajevo (MH-2326) | `notes/canton-sarajevo.md` |
 | Register of officials' property (MH-2921) | `notes/canton-sarajevo.md` |
 | Zakon o pružanju besplatne pravne pomoći (MH-2945) | `notes/canton-sarajevo.md` |
-| Implementing acts on schools (MH-3008) | `notes/canton-sarajevo.md` |
-| Rulebooks on pupils: norms (MH-3177) | `notes/canton-sarajevo.md` |
-| Norms for higher education and the law on co-financing state institutions (MH-3174) | `notes/canton-sarajevo.md` |
-| Rulebooks on registers, accreditation and academic titles (MH-3175) | `notes/canton-sarajevo.md` |
+| Subsidies for places in kindergartens (MH-1520) | `notes/canton-sarajevo--education.md` |
+| Implementing acts on schools (MH-3008) | `notes/canton-sarajevo--education.md` |
+| Rulebooks on pupils: norms (MH-3177) | `notes/canton-sarajevo--education.md` |
+| Norms for higher education and the law on co-financing state institutions (MH-3174) | `notes/canton-sarajevo--education.md` |
+| Admission of school workers, enrolment, recognition of certificates: norms (MH-3178) | `notes/canton-sarajevo--education.md` |
+| Rulebooks on registers, accreditation and academic titles (MH-3175) | `notes/canton-sarajevo--education.md` |
 | Police officials law (MH-197) | `notes/canton-srednjobosanski.md` |
 | Zakon o prostornom uređenju and Zakon o građenju (MH-199) | `notes/canton-srednjobosanski.md` |
 | Zakon o unutarnjim poslovima (MH-773) | `notes/canton-srednjobosanski.md` |

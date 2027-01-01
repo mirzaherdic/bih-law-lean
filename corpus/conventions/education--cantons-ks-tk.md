@@ -186,6 +186,11 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   `canton (Kanton Sarajevo; its budget)`. Keys: `students_per_line`, `students_per_line_part_time`, `students_per_group` (`_min`, `_max`), `hours_per_year_min` / `_max`, `hours_per_lecture_hour`,
   `per_students`, `per_users`, `users_min` / `_max` / `_above`, `librarian_count`, `clerk_count`, `computers_min` / `_max` / `_above`, `area_m2_per_student` (`_min`, `_max`), `area_m2_per_worker`, `fraction_min_teachers`.
 
+- The Kanton Sarajevo acts on admission of school workers, enrolment and recognition of certificates (MH-3178: 8/25, 19/25, 11/25, 10/25 with their amendments; text in `scripts/corpus/ks_school_admission_norms.txt`) follow MH-220 and the hiring forms of
+  MH-145, with `job applicant (aplikant/kandidat)` (the post, `first-ranked` or the field 'Angažman iz penzije' in the bracket), `selection committee (Komisija)`, `EMIS module (Modul)` for what the system does by itself (a `definition`), `enrolment committee
+  (Komisija za upis učenika u prvi razred)`, `candidate for enrolment (<school>)`, `applicant for recognition (podnosilac zahtjeva)`. A minimum of points is an `obligation` of the candidate; points given are a `definition`. A table in an article is one norm per row.
+  A form `Obrazac N/E 1` is `#obrazac-N-E-1`. Keys: `points`, `points_min`, `points_max`, `coefficient`, `document_age_months_max`, `deadline_working_days`, `deadline_day` ("02-01"), `kinship_degree_collateral_max`, `kinship_degree_by_marriage_max`, `count_choices`, `count_rechoices`.
+
 - The Kanton Sarajevo rulebooks on higher education (MH-3175: registers 46/23, accreditation 48/23, titles 46/23 with 3/24 and 41/24; text in `scripts/corpus/ks_higher_education_rulebooks_norms.txt`) follow the higher education law's
   conventions (MH-220) and add `expert commission (ekspertna komisija)`, `registrar commission (Komisija matičara)`, `professional commission (stručna komisija)`, `accreditation commission (Komisija stručnjaka)`, each with
   `… member`, `reviewer (recenzent)`, `higher education institution or member unit (visokoškolska ustanova/članica)`, `Register of higher education institutions (…)`, `Register of study programmes (…)`, `List of academic titles
