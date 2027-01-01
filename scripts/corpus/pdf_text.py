@@ -19,11 +19,18 @@ Steps:
 
 No OCR: pages without a text layer give no lines, and a PDF without any text is refused.
 """
+import gzip
+import hashlib
 import io
+import json
 import math
+import os
 import re
 import sys
+import tempfile
+import time
 import unicodedata
+import zlib
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -98,6 +105,7 @@ class PageReader:
         # with white full stops (".....samouprave", "(1).Na", MH-148); they advance the line but are not seen.
         self.skip_white = skip_white
         self.fonts: dict = {}
+        self.warned = False   # something was reported on stderr: page_lines does not cache such a result
         self.pieces: list[Piece] = []
         # outline(subpaths, size) -> str | (str, rise) | None: reads a filled path drawn between glyphs as a
         # letter (Win2PDF draws letters its fonts lack as outlines: win2pdf.py). subpaths are point lists in
@@ -110,6 +118,7 @@ class PageReader:
         fonts = (resources.get("/Font") or DictionaryObject()).get_object()
         ref = fonts.raw_get(name) if name in fonts else None
         if ref is None:
+            self.warned = True
             print(f"pdf: font {name} not in the page resources; its text is skipped", file=sys.stderr)
             return None
         key = (ref.idnum, ref.generation) if hasattr(ref, "idnum") else id(ref)
@@ -117,6 +126,7 @@ class PageReader:
             try:
                 font = Font.from_font_resource(ref.get_object())
             except Exception as error:  # noqa: BLE001 (a broken font must not stop the whole act)
+                self.warned = True
                 print(f"pdf: font {name} unreadable ({error}); its text is skipped", file=sys.stderr)
                 self.fonts[key] = None
             else:
@@ -514,10 +524,81 @@ def syllable_space(pieces: list[Piece], i: int) -> bool:
     return abs(q.y - p.y) <= 0.4 * p.size and abs(q.x0 - p.x0) <= 0.05 * p.size
 
 
+CACHE_DAYS = 14          # an entry not used for this long is deleted
+
+
+def cache_path(raw: bytes, *options) -> Path | None:
+    """Where page_lines keeps its result for these bytes and options; None when caching is off (PDF_TEXT_CACHE=off).
+
+    A gazette issue takes seconds to read and a session reads the same one many times. The key covers all the
+    result depends on: the PDF, the options, this file, pypdf and Python (its Unicode tables). The folder is
+    $PDF_TEXT_CACHE, else ~/.cache/bih-law-lean/pdf-text; it can be deleted at any time."""
+    setting = os.environ.get("PDF_TEXT_CACHE", "")
+    if setting == "off":
+        return None
+    try:
+        folder = Path(setting) if setting else Path(
+            os.environ.get("XDG_CACHE_HOME") or Path.home() / ".cache") / "bih-law-lean" / "pdf-text"
+        key = hashlib.sha256(repr((options, PYPDF_VERSION, sys.version)).encode())
+        key.update(hashlib.sha256(Path(__file__).read_bytes()).digest())
+        key.update(hashlib.sha256(raw).digest())
+    except (OSError, RuntimeError):
+        return None
+    return folder / f"{key.hexdigest()}.json.gz"
+
+
+def encode_pages(pages) -> bytes:
+    return json.dumps([[bottom, top, [[*list(vars(line).values())[:-1], list(line.chars.items())] for line in lines]]
+                       for bottom, top, lines in pages]).encode()
+
+
+def decode_pages(data: bytes):
+    return [(bottom, top, [Line(*values, {size: n for size, n in chars}) for *values, chars in lines])
+            for bottom, top, lines in json.loads(data)]
+
+
+def read_cache(path: Path):
+    """The cached pages, new objects on every call (callers change them); None if there is no usable entry."""
+    try:
+        pages = decode_pages(gzip.decompress(path.read_bytes()))
+        os.utime(path)
+        return pages
+    except (OSError, EOFError, ValueError, TypeError, zlib.error):
+        return None
+
+
+def write_cache(path: Path, pages) -> None:
+    """Stores pages for read_cache. A cache that cannot be written never stops the work."""
+    temporary = None
+    try:
+        data = encode_pages(pages)
+        if decode_pages(data) != pages:
+            return
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.NamedTemporaryFile(dir=path.parent, suffix=".tmp", delete=False) as file:
+            temporary = Path(file.name)
+            file.write(gzip.compress(data, 1))
+        temporary.replace(path)   # atomic: sessions share the folder
+        for old in path.parent.glob("*.json.gz"):
+            if old.stat().st_mtime < time.time() - CACHE_DAYS * 86400:
+                old.unlink(missing_ok=True)
+    except (OSError, ValueError, TypeError):
+        if temporary:
+            temporary.unlink(missing_ok=True)
+
+
 def page_lines(raw: bytes, space_gap: float = SPACE_GAP, outline=None,
                syllable_spaces: bool = False, skip_white: bool = False) -> list[tuple[float, float, list[Line]]]:
     """syllable_spaces: drop zero-width spaces that mark syllable breaks (syllable_space); skip_white: drop
-    glyphs filled in white or drawn with an invisible render mode (PageReader)."""
+    glyphs filled in white or drawn with an invisible render mode (PageReader).
+
+    The result is cached outside the repository (cache_path), except with `outline` or while a caller has replaced
+    a function of this module (ks_health.py: clean), whose code the key cannot name."""
+    changed = outline is not None or (clean, to_lines, syllable_space, PageReader, Font, pypdf.PdfReader) != ORIGINALS
+    path = None if changed else cache_path(raw, space_gap, syllable_spaces, skip_white)
+    cached = read_cache(path) if path else None
+    if cached is not None:
+        return cached
     reader = pypdf.PdfReader(io.BytesIO(raw))
     if reader.is_encrypted:
         reader.decrypt("")
@@ -531,7 +612,12 @@ def page_lines(raw: bytes, space_gap: float = SPACE_GAP, outline=None,
         pages.append((float(box.bottom), float(box.top), to_lines(pieces, space_gap)))
     if not any(lines for _, _, lines in pages):
         raise SystemExit("the PDF has no text layer (scanned?); OCR is out of scope")
+    if path and not interpreter.warned:
+        write_cache(path, pages)
     return pages
+
+
+ORIGINALS = (clean, to_lines, syllable_space, PageReader, Font, pypdf.PdfReader)
 
 
 def pdf_lines(raw: bytes, protect=None, syllable_spaces: bool = False) -> list[str]:
