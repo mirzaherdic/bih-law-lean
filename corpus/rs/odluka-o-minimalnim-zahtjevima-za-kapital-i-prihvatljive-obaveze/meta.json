@@ -1,0 +1,30 @@
+{
+  "title": "Одлука о минималним захтјевима за капитал и прихватљиве обавезе",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 19/23, 106/25",
+  "source_urls": [
+    "https://abrs.ba/wp-content/uploads/2023/12/OdlMinZahtjevKapitPrihvObavBankeMREL.pdf",
+    "https://abrs.ba/wp-content/uploads/2025/12/UO222Izm1OdlMinZahtjevKapitPrihvObavBankeMREL03122025.pdf",
+    "https://abrs.ba/restrukturiranje-banaka/"
+  ],
+  "fetched_at": "2027-01-01T15:40:47Z",
+  "consolidated": false,
+  "articles": 10,
+  "notes": [
+    "Broj УО-410/23 of 20 February 2023, under Zakon o bankama Republike Srpske 4/17, 19/18, 54/19 čl. 250; in force on the eighth day after publication. It replaced the decision of 20/18 on the same subject (čl. 10). Decision of the Управни одбор of the Агенција за банкарство Републике Српске (Zakon o Agenciji za bankarstvo Republike Srpske 59/13, 4/17 čl. 5 st. 1 tač. b, čl. 20 st. 2 tač. b, čl. 37).",
+    "Text: the Agency's PDF of the decision as adopted by its Управни одбор (abrs.ba, 'Реструктурирање банака', PDF /wp-content/uploads/2023/12/OdlMinZahtjevKapitPrihvObavBankeMREL.pdf and, for the amendment, /2025/12/UO222Izm1OdlMinZahtjevKapitPrihvObavBankeMREL03122025.pdf), not the gazette page: Službeni glasnik Republike Srpske has no free act text. Not compared with the gazette.",
+    "Not an official consolidated text: the Одлука о измјенама и допунама Одлуке о минималним захтјевима за капитал и прихватљиве обавезе (broj УО-222/25 of 3 December 2025; Službeni glasnik Republike Srpske 106/25, 5. 12. 2025; in force on the eighth day after publication) applied by scripts/corpus/rs_bank_restructuring.py (amend.py).",
+    "Readings of 106/25: čl. 6 st. 1 deletes the words 'став 4.' of čl. 6 st. 1, printed there 'став. 4': deleted. The formulas of its čl. 4 and 5, whose parts the text layer scatters, were read on a rendering of the page and are written on one line each.",
+    "Left by 106/25 as they are: čl. 3 st. 9 (the old st. 10) still cites 'укупне обавезе из члана 2. став 3. ове Одлуке', the paragraph 106/25 čl. 2 deleted (the present st. 3 is the old st. 4, on the Agency's rješenje); čl. 7 st. 1 and 3 still cite čl. 4, 5 and 6 as replaced.",
+    "Amendments: the tables of contents of Službeni glasnik Republike Srpske 2018–2026 (gazette_toc.py --gazette rs, titles matched on restructuring and on the decision's own words, read 2027-01-01, MH-3133; issues 2018/055, 2018/110, 2020/113, 2021/003, 2022/116, 2024/074 and 2024/104 list no act and were not conclusive) list 106/25 as the only act amending this decision, and none repealing it; the Agency's page lists the same.",
+    "The Agency's PDF is a scan with no text layer (5 pages); the text was transcribed by hand from pdf.js renderings, zoomed where the scan is damaged (scripts/corpus/transcribed/rs-odluka-o-minimalnim-zahtjevima-za-kapital-i-prihvatljive-obaveze-19-23.txt, one line per paragraph, list item or title, page by page). Spelling slips of the printed text are kept as printed; letters broken by speckle noise are read as the printed word they show.",
+    "The title of čl. 1 ('Предмет') stands between the enacting sentence and the article; kept as its heading, not as part of the preamble.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/rs-odluka-o-minimalnim-zahtjevima-za-kapital-i-prihvatljive-obaveze.json; every inserted text was found in the amending act's page): 106/25 čl. 1: replace_paragraph čl. 1; 106/25 čl. 1: delete_paragraph čl. 1; 106/25 čl. 1: replace čl. 1; 106/25 čl. 1: replace čl. 1; 106/25 čl. 2: replace_paragraph čl. 2; 106/25 čl. 2: delete_paragraph čl. 2; 106/25 čl. 2: replace čl. 2; 106/25 čl. 2: replace čl. 2; 106/25 čl. 2: replace čl. 2; 106/25 čl. 3: replace čl. 3; 106/25 čl. 3: replace čl. 3; 106/25 čl. 3: replace čl. 3; 106/25 čl. 3: replace čl. 3; 106/25 čl. 3: replace čl. 3; 106/25 čl. 3: replace čl. 3; 106/25 čl. 3: delete_paragraph čl. 3; 106/25 čl. 3: replace čl. 3; 106/25 čl. 3: replace čl. 3; 106/25 čl. 4: replace_article čl. 4; 106/25 čl. 5: replace_article čl. 5; 106/25 čl. 6: replace čl. 6; 106/25 čl. 6: replace čl. 6; 106/25 čl. 7: replace čl. 7; 106/25 čl. 7: replace čl. 7; 106/25 čl. 8: replace čl. 9."
+  ],
+  "published": {
+    "issue": "19/23",
+    "date": "2023-02-27",
+    "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-3133)"
+  }
+}

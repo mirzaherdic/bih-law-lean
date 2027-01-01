@@ -1,0 +1,34 @@
+{
+  "title": "Одлука о плановима реорганизације пословања банке",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 20/18",
+  "source_urls": [
+    "https://abrs.ba/wp-content/uploads/2023/12/07_OdlPlanReorgPoslovanja.pdf",
+    "https://abrs.ba/restrukturiranje-banaka/"
+  ],
+  "fetched_at": "2027-01-01T15:40:26Z",
+  "consolidated": false,
+  "articles": 9,
+  "notes": [
+    "Broj УО-375/18 of 26 February 2018, under Zakon o bankama Republike Srpske 4/17 čl. 254; in force on the eighth day after publication. Decision of the Управни одбор of the Агенција за банкарство Републике Српске (Zakon o Agenciji za bankarstvo Republike Srpske 59/13, 4/17 čl. 5 st. 1 tač. b, čl. 20 st. 2 tač. b, čl. 37).",
+    "Text: the Agency's PDF of the decision as adopted by its Управни одбор (abrs.ba, 'Реструктурирање банака', PDF /wp-content/uploads/2023/12/07_OdlPlanReorgPoslovanja.pdf), not the gazette page: Službeni glasnik Republike Srpske has no free act text. Not compared with the gazette.",
+    "The text layer types many words with Latin letters that look like Cyrillic ones ('Aгeнциja'), as the Agency's file does; kept as in the file (as in MH-118).",
+    "Amendments: the tables of contents of Službeni glasnik Republike Srpske 2018–2026 (gazette_toc.py --gazette rs, titles matched on restructuring and on the decision's own words, read 2027-01-01, MH-3133; issues 2018/055, 2018/110, 2020/113, 2021/003, 2022/116, 2024/074 and 2024/104 list no act and were not conclusive) list no act amending or repealing this decision; the Agency's page lists the same.",
+    "'Члaн 2.': 'Члaн' is typed with a Latin 'a'; the heading is read as 'Члан'.",
+    "'Члaн 3.': 'Члaн' is typed with a Latin 'a'; the heading is read as 'Члан'.",
+    "'Члaн 4.': 'Члaн' is typed with a Latin 'a'; the heading is read as 'Члан'.",
+    "'Члaн 5.': 'Члaн' is typed with a Latin 'a'; the heading is read as 'Члан'.",
+    "'Члaн 6.': 'Члaн' is typed with a Latin 'a'; the heading is read as 'Члан'.",
+    "'Члaн 7.': 'Члaн' is typed with a Latin 'a'; the heading is read as 'Члан'.",
+    "'Члaн 8.': 'Члaн' is typed with a Latin 'a'; the heading is read as 'Члан'.",
+    "'Члaн 9.': 'Члaн' is typed with a Latin 'a'; the heading is read as 'Члан'.",
+    "The title of čl. 1 ('Предмет Одлуке') stands between the enacting sentence and the article; kept as its heading, not as part of the preamble.",
+    "Lines of one sentence that the PDF breaks at a page end (a line inside a paragraph that starts with a lower-case letter, or one listed in the recipe's 'join_also') joined with a space (1×): čl. 3: 'е Српске (у даљем тексту:' + 'Закон),'. Lines that start with a capital letter and no paragraph or item number ('Međutim, …', 'Pri tome …') are the act's own unnumbered sentences after a list and stay on their own line."
+  ],
+  "published": {
+    "issue": "20/18",
+    "date": "2018-03-09",
+    "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-3133)"
+  }
+}

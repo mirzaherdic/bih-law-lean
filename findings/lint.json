@@ -5823,5 +5823,39 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonSarajevoPravilnikOKontroliPropisivanjaIzradeIsporukePr.lint_00560",
   "found_in": "MH-3104"
+ },
+ {
+  "id": "LINT-00564",
+  "category": "broken_internal_ref",
+  "act": "rs/odluka-o-davanju-saglasnosti-i-odobrenja-drustvu-za-upravljanje-imovinom",
+  "article": "čl. 3",
+  "quote": "става 1. тачка 1. овог члана",
+  "target": "čl. 3 st. 1 tač. 1",
+  "target_act": "rs/odluka-o-davanju-saglasnosti-i-odobrenja-drustvu-za-upravljanje-imovinom",
+  "target_article": "čl. 3",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "1"
+  },
+  "evidence": "rs/odluka-o-davanju-saglasnosti-i-odobrenja-drustvu-za-upravljanje-imovinom čl. 3 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 1. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsOdlukaODavanjuSaglasnostiIOdobrenjaDrustvuZaUpravljanjeImo.lint_00564",
+  "found_in": "MH-3133"
+ },
+ {
+  "id": "LINT-00565",
+  "category": "broken_internal_ref",
+  "act": "rs/odluka-o-mjerama-zastite-drugih-ugovornih-strana",
+  "article": "čl. 5",
+  "quote": "чланом 3. став. 6. ове oдлуке",
+  "target": "čl. 3 st. 6",
+  "target_act": "rs/odluka-o-mjerama-zastite-drugih-ugovornih-strana",
+  "target_article": "čl. 3",
+  "target_paragraph": 6,
+  "evidence": "rs/odluka-o-mjerama-zastite-drugih-ugovornih-strana čl. 3 has 3 paragraph(s) (numbered 1 to 3).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.RsOdlukaOMjeramaZastiteDrugihUgovornihStrana.lint_00565",
+  "found_in": "MH-3133"
  }
 ]

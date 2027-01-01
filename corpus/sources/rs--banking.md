@@ -1,0 +1,65 @@
+# Sources: Republika Srpska: bank restructuring
+
+Part of `corpus/sources/rs.md`, which names the other parts. The law on banks, the Agency's law and the other decisions
+of the Banking Agency are in `corpus/sources/rs--finance.md`.
+
+## Banking Agency: decisions on bank restructuring (MH-3133)
+
+The Agency lists its restructuring acts at <https://abrs.ba/restrukturiranje-banaka/> (WordPress category 176, 29 files,
+read 2027-01-01). Recipe: `scripts/corpus/rs_bank_restructuring.py` (`--offline` rebuilds from `raw/`, `--only KEY` one act).
+abrs.ba refuses connections now and then; a retry works. The texts are the Agency's PDFs; they were not compared with
+the gazette pages.
+
+| Act (`corpus/rs/…`) | Gazette | Basis in Zakon o bankama RS | Status |
+|---|---|---|---|
+| `odluka-o-mjerama-zastite-drugih-ugovornih-strana` (УО-368/18) | 20/18 | čl. 258 st. 7 | **Ingested** |
+| `odluka-o-prodaji-akcija-imovine-prava-i-obaveza-banke-u-restrukturiranju` (УО-370/18) | 20/18 | čl. 241 | **Ingested** |
+| `odluka-o-banci-za-posebne-namjene` (УО-371/18) | 20/18, 96/25 | čl. 243, 245 | **Ingested**, 96/25 applied |
+| `odluka-o-davanju-saglasnosti-i-odobrenja-drustvu-za-upravljanje-imovinom` (УО-372/18) | 20/18 | čl. 247 | **Ingested** |
+| `odluka-o-procjeni-mogucnosti-restrukturiranja-banke-i-bankarske-grupe` (УО-374/18) | 20/18, 106/25 | čl. 227 st. 5 | **Ingested**, 106/25 applied |
+| `odluka-o-planovima-reorganizacije-poslovanja-banke` (УО-375/18) | 20/18 | čl. 254 | **Ingested** |
+| `odluka-o-uslovima-i-nacinu-vrsenja-nezavisne-procjene-vrijednosti-…` (УО-376/18) | 20/18, 96/25 | čl. 232, 257 | **Ingested**, 96/25 applied |
+| `odluka-o-uslovima-kada-se-banka-smatra-nesolventnom` (УО-378/18) | 20/18 | čl. 272 | **Ingested** |
+| `odluka-o-minimalnim-zahtjevima-za-kapital-i-prihvatljive-obaveze` (MREL, УО-410/23) | 19/23, 106/25 | čl. 250 st. 5 | **Ingested**; 19/23 is a scan, transcribed by hand; 106/25 applied |
+| `odluka-o-podacima-i-informacijama-koje-se-dostavljaju-…` (УО-442/23) | 68/23 | čl. 225 st. 3 | **Ingested**; a scan, transcribed by hand; forms not ingested |
+| `odluka-o-postupku-i-nacinu-vrsenja-otpisa-i-konverzije-…` (УО-220/25) | 106/25 | čl. 230, 249 | **Ingested** |
+| `odluka-o-nacinu-sprovodjenja-kontrole-i-nalaganja-mjera-…` (УО-221/25) | 106/25 | Agency's law | **Ingested** |
+
+**Replaced, not ingested**: the write-down decision УО-369/18 (20/18); the earlier MREL decision (20/18); the data decisions
+51/19 and 120/21; the control decisions 62/21, 15/22 and 84/24.
+
+**In force but not ingested**: `Упутство за електронско достављање података из области реструктурирања банака` (Д-11/19,
+60/19), a director's instruction on file formats and XML, without articles. Two more files only repeal instructions: the
+one of 19/23 (repeals the MREL instruction 33/22) and the director's decision Д-3/26 (15/26, 23. 2. 2026; repeals the reporting
+instruction Д-19/23, 76/23).
+
+**Guidelines and working papers, not ingested**: guidance under the Agency's general powers, binding nobody by itself and not in the gazette's
+tables of contents. Operational guidelines on contingency plans for financial market infrastructure and on continuity of
+business in restructuring (both 2 July 2026), on management information systems (17 June 2025, with a workbook), on the
+bail-in manual (20 June 2024, with a workbook of minimum data); `Очекивања од банака у планирању реструктурирања –
+Смјернице` (9 April 2024); the form БРС-РЕС-АБРС (5 September 2023).
+
+**`Инструкција за попуњавање извјештаја`** (posted 3 March 2026, 45 pages on 21 forms, with a zip of annexes) is a separate
+case: it cites čl. 5 st. 2 of decision 68/23 as its basis and prescribes how banks report, after Д-3/26 ended the
+instruction published in 76/23. No gazette number is on it and none was found. Not ingested (form-filling rules); whether
+it binds without publication is a question for the candidate search.
+
+**Amendments**: the tables of contents of Službeni glasnik RS 2018–2026 (`gazette_toc.py --gazette rs`) show 96/25 and 106/25 as
+the only acts amending the decisions of 20/18 and 19/23. Not conclusive, because the contents could not be read: 55/18, 110/18,
+113/20, 3/21, 116/22, 74/24, 104/24. The index files the decisions of 19/23 and 120/21 under "Влада РС" and those of 20/18 under
+"АГЕНЦИЈЕ", so a search by `--body "AGENCIJA ZA BANKARSTVO"` misses them: search by title. The gazette also lists a
+decision opening the restructuring of Sberbank a.d. Banja Luka (19/22), an individual act that is not on the page.
+
+**Leads seen while reading** (for the candidate search; none examined):
+
+- MREL čl. 3 st. 9 still cites "члан 2. став 3", the paragraph 106/25 deleted; the present st. 3 is about something else.
+- 96/25 cites the amendment of the law on banks as 65/24; the corpus has it as 63/24.
+- Decision 68/23 čl. 2 st. 8 relies on an instruction that no longer applies (see the Инструкција above).
+
+- Two references that cannot be right are linter entries: the decision on the asset management company čl. 3 st. 4 cites st. 1
+  tač. 1 where the conditions are in st. 2, and the counterparties decision čl. 5 st. 5 cites čl. 3 st. 6, which does not exist.
+
+Follow-ups: norm extraction MH-3414, candidate search MH-3415. The deposit insurance law these acts touch is not in the corpus yet (ingest: MH-3129).
+
+**Technique**: `g4.py` cannot decode page 3 of the MREL scan ("bad Huffman code"); a pdf.js rendering reads it. The text
+layer of 106/25 scatters the MREL formulas; they are written on one line each in the edit list.
