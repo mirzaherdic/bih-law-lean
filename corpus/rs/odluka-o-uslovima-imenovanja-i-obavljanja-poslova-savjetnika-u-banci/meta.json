@@ -1,0 +1,27 @@
+{
+  "title": "Одлука о условима именовања и обављања послова савјетника у банци",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 117/17, 96/25",
+  "source_urls": [
+    "https://abrs.ba/wp-content/uploads/2023/10/OdlUslImenSavjBanke.pdf",
+    "https://abrs.ba/wp-content/uploads/2025/11/UO202Izm1OdlUslImenSavjBanke04112025.pdf",
+    "https://abrs.ba/wp-json/wp/v2/posts?categories=64&per_page=100"
+  ],
+  "fetched_at": "2027-01-01T17:20:20Z",
+  "consolidated": false,
+  "articles": 10,
+  "notes": [
+    "Broj УО-337/17 of 11 December 2017 under Zakon o bankama Republike Srpske čl. 205; in force on the eighth day after publication.",
+    "Not an official consolidated text: the decision УО-202/25 of 4 November 2025 (96/25) applied by scripts/corpus/rs_banking_risks.py (amend.py); each in force on the eighth day after publication.",
+    "Text: the Agency's PDF of the decision as adopted by its Управни одбор (abrs.ba, PDF /wp-content/uploads/2023/10/OdlUslImenSavjBanke.pdf), not the gazette page: Službeni glasnik Republike Srpske has no free act text. Not compared with the gazette.",
+    "Amendments: the tables of contents of Službeni glasnik Republike Srpske 2017–2026 (gazette_toc.py --gazette rs, titles matched on bank, risk, capital and outsourcing, read 2027-01-01, MH-3158; issues 2018/055, 2018/110, 2020/113, 2021/003, 2022/116, 2024/074 and 2024/104 list no act and were not conclusive) list 96/25 as the only act amending this decision, and none repealing it; the Agency's page lists the same.",
+    "The title of čl. 1 ('Опште одредбе') stands between the enacting sentence and the article; kept as its heading, not as part of the preamble.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/rs-odluka-o-uslovima-imenovanja-i-obavljanja-poslova-savjetnika-u-banci.json; every inserted text was found in the amending act's page): 96/25 čl. 1: replace čl. 3; 96/25 čl. 1: replace čl. 4."
+  ],
+  "published": {
+    "issue": "117/17",
+    "date": "2017-12-27",
+    "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-3158)"
+  }
+}

@@ -1,4 +1,4 @@
-# Sources: Republika Srpska: decisions of the Banking Agency on bank restructuring, customers, reports, ICT and the ombudsman; foreign exchange
+# Sources: Republika Srpska: decisions of the Banking Agency on bank restructuring, customers, reports, ICT, the ombudsman, risks and supervision; foreign exchange
 
 Part of `corpus/sources/rs.md`, which names the other parts. The law on banks, the Agency's law and the other decisions
 of the Banking Agency are in `corpus/sources/rs--finance.md`.
@@ -169,3 +169,64 @@ none on 92/15 after 25/22. Issues whose contents could not be read are not cover
 Follow-ups: norm extraction MH-3451, candidate search MH-3452.
 
 **Technique**: the scans have no text layer; pdf.js decodes their JBIG2 and JPEG images, which were then written out as PNG strips and read.
+
+## Decisions on risks, capital assessment, supervision and groups (MH-3158)
+
+Found on 2027-01-01 through `https://abrs.ba/wp-json/wp/v2/posts?categories=<id>`: 60 capital, 61 risks, 64 supervision. Files under
+`https://abrs.ba/wp-content/uploads/`; recipe `scripts/corpus/rs_banking_risks.py` (`--only KEY` one act, keys in the table). Scans and
+formulas were read from pdf.js renderings. The gazette's texts are not free, so none was compared with it.
+
+| Act | Gazette (date of the first issue) | File | Status |
+|---|---|---|---|
+| `fx` Одлука о минималним стандардима за управљање девизним ризиком банака | 96/25 (2025-11-07) | `2025/11/UO203OdlMinStandUprDevRiz04112025.pdf` | **Ingested** (5 (+ preamble)): Zakon o bankama RS čl. 89, 90; replaced 12/03 … 56/20 |
+| `irrbb` Одлука о управљању каматним ризиком у банкарској књизи | 6/24, 96/25 (2024-01-23) | `2024/01/OdlUprKamRizN.pdf` + `2025/11/UO205Izm1OdlUprKamRizN04112025.pdf` | **Ingested** (21 (+ preamble)): Zakon o bankama RS čl. 89, 90; 96/25 applied by `amend.py` (1 edit): **not an official consolidated text**; applied from 30. 6. 2025, replacing 75/17; the instruction and forms not ingested |
+| `ilaap` Одлука о поступку интерне процјене адекватности ликвидности у банци | 48/19, 117/22, 106/25 (2019-06-12) | `2023/10/OdlInternaProcjenaAdekvLikvidnosti.pdf` + `2023/10/OdlukaDopunaOdlukeILAAP.pdf` + `2025/12/UO228Izm2OdlInternaProcjenaAdekvLikvidnosti03122025.pdf` | **Ingested** (17 (+ preamble, Prilog 1)): Zakon o bankama RS čl. 100; 117/22 (a scan, transcribed), 106/25 applied by `amend.py` (4 edits): **not an official consolidated text**; one page of the PDF a scan, transcribed; the report's content is the entry 'Prilog 1' |
+| `icaap` Одлука о поступку интерне процјене адекватности капитала у банкама | 127/20, 106/25 (2020-12-24) | `2023/10/OdlIntProcjAdekvKap-1.pdf` + `2025/12/UO226Izm1OdlIntProcjAdekvKap03122025.pdf` | **Ingested** (19 (+ preamble)): Zakon o bankama RS čl. 100; 106/25 applied by `amend.py` (3 edits): **not an official consolidated text**; forms not ingested |
+| `outsourcing` Одлука о управљању екстернализацијом | 114/20, 26/22 (2020-11-16) | `2023/10/OdlukaUprEksternalizacijom.pdf` + `2023/10/Izm1OdlukaUprEksternalizacijom.pdf` | **Ingested** (18 (+ preamble)): Zakon o bankama RS čl. 114; 26/22 (a scan, transcribed) applied by `amend.py` (2 edits): **not an official consolidated text**; one page of the PDF a scan, transcribed; replaced 75/17 |
+| `long-term-loans` Одлука о укључивању посебних услова за уговарање дугорочних ненамјенских и замјенских кредита физичким лицима у систем управљања ризицима у банци | 101/17, 120/21, 6/24 (2017-11-06) | `2023/10/OdlUslovUgovarNenamjZamjDugKredFLRiz.pdf` + `2023/10/Izm1OdlUslovUgovarNenamjZamjDugKredFLRiz.pdf` + `2024/01/Izm2OdlUslovUgovarNenamjZamjDugKredFLRiz.pdf` | **Ingested** (5 (+ preamble)): Zakon o bankama RS čl. 89 st. 3; 120/21 (a scan, transcribed), 6/24 applied by `amend.py` (4 edits): **not an official consolidated text**; 120/21 deletes čl. 4 and renumbers; form НЗК fell away with it |
+| `osii` Одлука о заштитном слоју капитала за системски значајне банке | 109/24 (2024-12-17) | `2024/12/OdlZastSlojKapitalaZaSistemskiZnacajneBanke.pdf` | **Ingested** (5 (+ preamble)): Zakon o bankama RS čl. 37, 187; applied from 30. 6. 2025; the formula written on one line |
+| `osii-method` Одлука о методологији за утврђивање системски значајних банака и заштитног слоја капитала за системски значајне банке | 109/24 (2024-12-17) | `2024/12/MetodologijaZastSlojKapitalaZaSistemskiZnacajneBanke.pdf` | **Ingested** (5 (+ preamble)): Zakon o bankama RS čl. 37, 187; applied from 30. 6. 2025; two tables a row per line, the formula on one line |
+| `systemic-risk` Одлука о заштитном слоју капитала за системски ризик | 6/24 (2024-01-23) | `2024/01/OdlZastSlojKapitalaZaSistemskiRizik.pdf` | **Ingested** (7 (+ preamble)): Zakon o bankama RS čl. 37; applied from 30. 6. 2024; the formula written on one line |
+| `systemic-rate` Одлука о стопи и начину одржавања заштитног слоја капитала за структурни системски ризик | 45/24 (2024-05-28) | `2024/05/OdlStopaNacinOdrzavanjaZastSlojaKapZaSistRizik21052024.pdf` | **Ingested** (5 (+ preamble)): Zakon o bankama RS čl. 37; applied from 30. 6. 2024; its table a row per line |
+| `capital-reports` Одлука о извјештавању о адекватности капитала банке | 116/17, 48/19, 45/24 (2017-12-25) | `2023/10/OdlIzvAdekvKap.pdf` + `2023/10/Izm1OdlIzvAdekvKap.pdf` + `2024/05/Izm2OdlIzvAdekvKap21052024.pdf` | **Ingested** (10 (+ preamble)): Zakon o bankama RS čl. 179; 48/19 (a scan, transcribed), 45/24 applied by `amend.py` (9 edits): **not an official consolidated text**; forms and filling-in instruction not ingested |
+| `reserves` Одлука о условима за укључење формираних резерви за кредитне губитке у редовни основни капитал банке | 117/18 (2018-12-19) | `2024/02/Odluk%D0%B0UslUkljFormRKGuRedOsnKap.pdf` | **Ingested** (3 (+ preamble)): Zakon o Agenciji za bankarstvo RS; cites decisions replaced since, never repealed by name |
+| `group` Одлука о захтјевима на консолидованој основи за банкарску групу | 106/25 (2025-12-05) | `2025/12/UO229OdlZahtjKonsolidOsnZaBankGrupu03122025.pdf` | **Ingested** (23 (+ preamble)): Zakon o bankama RS čl. 219; Прилог 1 (forms) not ingested |
+| `placements` Одлука о купопродаји пласмана банака | 89/17, 96/25 (2017-09-27) | `2023/10/OdlKupoprodPlasmana.pdf` + `2025/11/UO214Izm1OdlKupoprodPlasmana04112025.pdf` | **Ingested** (15 (+ preamble)): Zakon o bankama RS čl. 116, 118; 96/25 (a scan, transcribed) applied by `amend.py` (7 edits): **not an official consolidated text** |
+| `audit` Одлука о обављању спољне ревизије у банкама | 116/17, 117/18, 109/24 (2017-12-25) | `2023/10/OdlObavljSpoljneRevizijeBanka.pdf` + `2023/12/Izm1OdlObavljSpoljneRevizijeBanka.pdf` + `2024/12/Izm2OdlObavljSpoljneRevizijeBanka.pdf` | **Ingested** (15 (+ preamble)): Zakon o bankama RS čl. 170, 172, 175, 178; 117/18, 109/24 applied by `amend.py` (8 edits): **not an official consolidated text**; the instruction on information systems (100/19) not ingested |
+| `disclosure` Одлука о објављивању података и информација банке | 89/17 (2017-09-27) | `2023/10/OdlObjPodInfBan.pdf` | **Ingested** (16 (+ preamble)): Zakon o bankama RS čl. 180; the instruction on forms not ingested |
+| `recovery` Одлука о плановима опоравка банке и банкарске групе | 116/17, 26/22, 35/23 (2017-12-25) | `2023/10/OdlPlanOporavkaBankeBankGrupe.pdf` + `2023/10/Izm1OdlPlanOporavkaBankeBankGrupe.pdf` + `2023/10/Izm2OdlPlanOporavkaBankeBankGrupe.pdf` | **Ingested** (21 (+ preamble, Prilog 1)): Zakon o bankama RS čl. 101–105; 26/22 (a scan, transcribed), 35/23 (a scan, transcribed) applied by `amend.py` (21 edits): **not an official consolidated text**; Прилог 1 in the table of 26/22 is the entry 'Prilog 1'; Прилози 2–5 (empty forms) not ingested |
+| `advisers` Одлука о условима именовања и обављања послова савјетника у банци | 117/17, 96/25 (2017-12-27) | `2023/10/OdlUslImenSavjBanke.pdf` + `2025/11/UO202Izm1OdlUslImenSavjBanke04112025.pdf` | **Ingested** (10 (+ preamble)): Zakon o bankama RS čl. 205; 96/25 applied by `amend.py` (2 edits): **not an official consolidated text** |
+| `temporary-administration` Одлука о условима увођења и обављања привремене управе у банци | 117/17 (2017-12-27) | `2023/10/OdlUslUvodjPU.pdf` | **Ingested** (17 (+ preamble)): Zakon o bankama RS čl. 210 |
+| `liquidation` Одлука о поступку утврђивања потраживања и расподјеле имовине и утврђивања и извршавања обавеза банке у поступку ликвидације | 116/17 (2017-12-25) | `2023/10/OdlPostRaspImovObavBanLikv.pdf` | **Ingested** (9 (+ preamble)): Zakon o bankama RS čl. 267 |
+| `tariff` Одлука о јединственој тарифи по којој се наплаћују накнаде од банака за обављање послова Агенције за банкарство Републике Српске | 9/26 (2026-02-06) | `2026/02/UO241OdlJedTarifeBan25122025.pdf` | **Ingested** (5 (+ preamble)): Zakon o Agenciji za bankarstvo RS; a scan, transcribed; replaced 73/21, 104/23 |
+
+**Not read yet, filed as a further ingest (MH-3457)**, because of their size: liquidity risk 62/21 (about 160,000 characters, formulas; a
+correction, 117/22 and 103/26), supervisory review and evaluation (SREP) 103/21 (6/24, 115/24, 106/25, 18/26), documentation of
+credit activities 101/23 (a scan; 96/25, 18/26). The Agency's temporary measures on exposures (five files) and on the risk of
+rising interest rates are in category 62, customers; they are in that issue too.
+
+**Already in the corpus** and on the same pages: capital 6/24, large exposures 106/25, governance, credit risk 50/26, connected persons 109/24,
+money laundering 22/24, supervision 96/25, licences (all `rs--finance.md`); the two decisions on the Investment-Development Bank (above).
+
+Left out, with the reason:
+
+- **Repealed**: interest rate risk 75/17 (`2023/10/OdlUprKamRiz.pdf`), capital 74/17 with its five amendments. The decision of 103/21 that only
+  repeals the criteria for the internal ranking of banks (12/03).
+- **Instructions, filling-in rules and forms**: on interest rate risk (57/24 and 5. 2. 2026), capital, software valuation and profit (37/24), NSFR, LCR,
+  ICAAP, disclosure, the audit of information systems (100/19); the Excel workbooks; Прилози 2–5 of the recovery decision.
+- **Guidelines and explanations**: climate risk (12. 12. 2023), the explanation of the systemic risk buffer (24. 1. 2024).
+
+Amendments: the tables of contents of 2017 to 2026 (`gazette_toc.py --gazette rs`, titles on banks, risk, capital and outsourcing) list only the
+amending acts in the table. Issues that could not be settled are the same as above (MH-3130).
+
+Leads seen while ingesting (for the candidate search; none examined):
+
+- Buffer rate for the structural systemic risk (45/24 čl. 3 st. 6): the table covers "below" and "above" 5% and 65%, not exactly 5% or 65%.
+- `reserves` (117/18) still cites the capital decision 74/17 and the credit risk decision 49/13, both replaced.
+- `capital-reports`: 48/19 gives the form for ownership securities the code of the form for debt securities (ТР-СП-РПДХОВ); the act had РПВХОВ.
+- `recovery` čl. 1 st. 5 (26/22) lets a bank without critical functions revise its plan every two years; the law on banks čl. 101 st. 4 says at
+  least once a year, and st. 2 lets the Agency prescribe less frequent updating for some banks.
+- `tariff` čl. 3: "0,18 промила (један од хиљаду)", a rate and words that do not agree.
+- `audit` and `disclosure`: deadlines for the audit report and its publication, next to those of the law on banks and of the accounting law.
+
+Follow-ups: norm extraction MH-3455 (risks and capital) and MH-3456 (supervision and groups), candidate search MH-3458, further ingest MH-3457.

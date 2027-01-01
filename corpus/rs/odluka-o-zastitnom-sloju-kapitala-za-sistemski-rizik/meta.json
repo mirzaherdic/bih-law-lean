@@ -1,0 +1,27 @@
+{
+  "title": "Одлука о заштитном слоју капитала за системски ризик",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 6/24",
+  "source_urls": [
+    "https://abrs.ba/wp-content/uploads/2024/01/OdlZastSlojKapitalaZaSistemskiRizik.pdf",
+    "https://abrs.ba/wp-json/wp/v2/posts?categories=60&per_page=100"
+  ],
+  "fetched_at": "2027-01-01T17:20:11Z",
+  "consolidated": false,
+  "articles": 7,
+  "notes": [
+    "Broj УО-46/23 of 26 December 2023 under Zakon o bankama Republike Srpske čl. 37 st. 9 tač. 3; in force on the eighth day after publication, applied from 30 June 2024 (čl. 7).",
+    "The formula of čl. 4 st. 5, set in a mathematical font whose parts the text layer scatters, was read on a pdf.js rendering of the page and is written on one line; '∑(i)' is the sum over i, and the subscripts of the symbols are written beside them in plain letters (BSR, rT, ET, ri, Ei).",
+    "The Agency's explanation for introducing the buffer (24. 1. 2024) is not ingested.",
+    "Text: the Agency's PDF of the decision as adopted by its Управни одбор (abrs.ba, PDF /wp-content/uploads/2024/01/OdlZastSlojKapitalaZaSistemskiRizik.pdf), not the gazette page: Službeni glasnik Republike Srpske has no free act text. Not compared with the gazette.",
+    "Amendments: the tables of contents of Službeni glasnik Republike Srpske 2017–2026 (gazette_toc.py --gazette rs, titles matched on bank, risk, capital and outsourcing, read 2027-01-01, MH-3158; issues 2018/055, 2018/110, 2020/113, 2021/003, 2022/116, 2024/074 and 2024/104 list no act and were not conclusive) list no act amending or repealing this decision; the Agency's page lists the same.",
+    "The title of čl. 1 ('Предмет Одлуке') stands between the enacting sentence and the article; kept as its heading, not as part of the preamble.",
+    "Lines of one sentence that the PDF breaks at a page end (a line inside a paragraph that starts with a lower-case letter, or one listed in the recipe's 'join_also') joined with a space (2×): čl. 2: 'аду са чланом 38. став 3.' + 'Одлуке о израчунавању кап'; čl. 4: 'же износити максимално 3%' + 'укупног износа изложеност'. Lines that start with a capital letter and no paragraph or item number ('Međutim, …', 'Pri tome …') are the act's own unnumbered sentences after a list and stay on their own line."
+  ],
+  "published": {
+    "issue": "6/24",
+    "date": "2024-01-23",
+    "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-3158)"
+  }
+}

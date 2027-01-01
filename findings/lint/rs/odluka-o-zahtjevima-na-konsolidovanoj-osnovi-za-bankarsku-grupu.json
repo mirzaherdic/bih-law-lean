@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00578",
+  "category": "repeated_word",
+  "act": "rs/odluka-o-zahtjevima-na-konsolidovanoj-osnovi-za-bankarsku-grupu",
+  "article": "čl. 11",
+  "quote": "зa зa",
+  "target": "'зa' twice",
+  "word": "зa",
+  "paragraph": 2,
+  "offset": 22,
+  "evidence": "'зa зa' in čl. 11 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsOdlukaOZahtjevimaNaKonsolidovanojOsnoviZaBankarskuGrupu.lint_00578",
+  "found_in": "MH-3158"
+ }
+]

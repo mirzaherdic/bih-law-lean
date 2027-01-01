@@ -1,0 +1,31 @@
+{
+  "title": "Одлука о управљању каматним ризиком у банкарској књизи",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 6/24, 96/25",
+  "source_urls": [
+    "https://abrs.ba/wp-content/uploads/2024/01/OdlUprKamRizN.pdf",
+    "https://abrs.ba/wp-content/uploads/2025/11/UO205Izm1OdlUprKamRizN04112025.pdf",
+    "https://abrs.ba/wp-json/wp/v2/posts?categories=61&per_page=100"
+  ],
+  "fetched_at": "2027-01-01T17:19:57Z",
+  "consolidated": false,
+  "articles": 21,
+  "notes": [
+    "Broj УО-44/23 of 26 December 2023 under Zakon o bankama Republike Srpske čl. 89 and 90; in force on the eighth day after publication, applied from 30 June 2025 (čl. 21); from then the decision 75/17 ceased to apply.",
+    "Not an official consolidated text: the decision УО-205/25 of 4 November 2025 (96/25, applied from 31 December 2025) applied by scripts/corpus/rs_banking_risks.py (amend.py); each in force on the eighth day after publication.",
+    "The Agency's instruction on the standardised approaches (July 2024, changed on 6. 2. 2026) and the reporting forms are not ingested.",
+    "Text: the Agency's PDF of the decision as adopted by its Управни одбор (abrs.ba, PDF /wp-content/uploads/2024/01/OdlUprKamRizN.pdf), not the gazette page: Službeni glasnik Republike Srpske has no free act text. Not compared with the gazette.",
+    "Amendments: the tables of contents of Službeni glasnik Republike Srpske 2017–2026 (gazette_toc.py --gazette rs, titles matched on bank, risk, capital and outsourcing, read 2027-01-01, MH-3158; issues 2018/055, 2018/110, 2020/113, 2021/003, 2022/116, 2024/074 and 2024/104 list no act and were not conclusive) list 96/25 as the only act amending this decision, and none repealing it; the Agency's page lists the same.",
+    "The enacting sentence is broken over 2 lines in the PDF; joined into one.",
+    "Numbered section titles ('1. …', '1.1. …', '1.1.1. …') are recorded in 'section', the levels joined by ' / '.",
+    "The title of čl. 1 ('Предмет одлуке') stands between the enacting sentence and the article; kept as its heading, not as part of the preamble.",
+    "Lines of one sentence that the PDF breaks at a page end (a line inside a paragraph that starts with a lower-case letter, or one listed in the recipe's 'join_also') joined with a space (3×): čl. 2: 'ода трајања као посљедица' + 'промјене каматних стопа. '; čl. 2: ' non-maturity deposits) –' + 'депозити без уговореног р'; čl. 18: ' ризик у банкарској књизи' + 'банке, као и израчун мјер'. Lines that start with a capital letter and no paragraph or item number ('Međutim, …', 'Pri tome …') are the act's own unnumbered sentences after a list and stay on their own line.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/rs-odluka-o-upravljanju-kamatnim-rizikom-u-bankarskoj-knjizi.json; every inserted text was found in the amending act's page): 96/25 čl. 1: replace čl. 15."
+  ],
+  "published": {
+    "issue": "6/24",
+    "date": "2024-01-23",
+    "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-3158)"
+  }
+}
