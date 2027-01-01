@@ -7,6 +7,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/brcko--criminal-law.md`: criminal code, criminal procedure, execution of sanctions, juveniles, pardon, witnesses, their bylaws.
 `corpus/sources/brcko--social-security.md`: unemployment, social protection, veterans, and their bylaws.
 `corpus/sources/brcko--health.md`: infectious diseases, smoking ban.
+`corpus/sources/brcko--banking.md`: foreign exchange, payment transactions, their bylaws.
 
 ## Administrative procedure bylaws (MH-58)
 

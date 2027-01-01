@@ -250,3 +250,22 @@ Ingested, no norms. Wrong references as printed are in each `meta.json`; the lin
 - **53/17, small bars**: čl. 6 st. 2 lets premises to 50 m² choose to be for smokers 'izuzetno od stava 1', the duty to put up the sign; čl. 7, 'Izuzeci od zabrane', does not name them.
 - **53/17, duties without a fine**: warning, refusing service and calling the Police (čl. 6 st. 4, 5). The report goes to the Police, while the measures are the inspectors' (čl. 9).
 - **Fines** of both laws against čl. 12 of the misdemeanour law (`brcko/zakon-o-prekrsajima-brcko-distrikta-bih`).
+
+## Foreign exchange and payment transactions (MH-3141)
+
+Acts: `brcko/zakon-o-deviznom-poslovanju-u-brcko-distriktu-bosne-i-hercegovine` (23/16), `brcko/zakon-o-platnim-transakcijama-brcko-distrikta-bosne-i-hercegovine` (5/01, 23/16)
+
+Ingested, no norms. Both apply from 1. 1. 2017 in their present form. Leads read in the text while ingesting, not searched or decided:
+
+- **Foreign exchange, investment works abroad**: čl. 11 gives eight working days ('osam radnih dana') to bring the profit in; čl. 59 st. 1 tač. b fines after 'osam dana'.
+- **Foreign exchange, whose conditions**: čl. 7 st. 3 lets the bank apply the conditions of its seat; čl. 60 st. 1 tač. f fines acting against 'propisu Vlade (član 7 stav 3)'.
+- **Foreign exchange, void contract**: čl. 23 st. 3 voids a contract made against st. 2, which only says that the District gives no guarantee.
+- **Foreign exchange, credit in convertible marks**: čl. 21 st. 9 forbids it between residents and non-residents; compare čl. 4 st. 1 and čl. 2 st. 1 tač. v.
+- **Foreign exchange, definition of a bank**: čl. 2 st. 1 tač. d; compare the Brčko law on banks. Supervision of exchange offices: čl. 47, 48, 50.
+- **Foreign exchange, čl. 58 st. 1 tač. b** cites čl. 54 for the duty of čl. 53. čl. 47 has two paragraphs '(3)'.
+- **Foreign exchange, fixed fines**: čl. 56 to 62 set single amounts ('od 1.500 KM'), and čl. 63 st. 1 makes the seizure of objects obligatory; compare the misdemeanour law.
+- **Payments, cash**: čl. 36b st. 1 makes exceptions from čl. 37 (the mayor's rules); the duty is in čl. 36a. čl. 36g and 36h fine no breach of čl. 36d.
+- **Payments, who supervises**: čl. 36f names the Porezna uprava, by the rules on the Directorate for Finance.
+- **Payments, companies**: čl. 36a to 36h speak of 'preduzeća' and 'preduzetnici'; čl. 2 tač. 16 defines 'pravno lice'. čl. 2 tač. 15 'sredstva' counts cash, tač. 2 defines it.
+- **Payments, priority**: čl. 38 puts this law above every other law on the matter; compare 23/16 on foreign exchange čl. 8 (the same duties of the receiving bank) and the law on banks.
+- **Both, credit to the payee**: payments čl. 18 and foreign exchange čl. 8 st. 6, at the latest the next banking day.

@@ -315,6 +315,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Civilian war victims and veterans (MH-3044) | `notes/brcko.md` |
 | Employment and rights during unemployment in Brčko District (MH-3042) | `notes/brcko.md` |
 | Infectious diseases and the smoking ban (MH-3102) | `notes/brcko.md` |
+| Foreign exchange and payment transactions (MH-3141) | `notes/brcko.md` |
 | Elections, political organisations, party financing, immunity, deputies (MH-2869) | `notes/brcko--constitution-and-elections.md` |
 | Krivični zakon and the law on children and juveniles in criminal proceedings (MH-2315) | `notes/brcko--criminal-law.md` |
 | Zakon o krivičnom postupku Brčko distrikta BiH (MH-94) | `notes/brcko--criminal-law.md` |

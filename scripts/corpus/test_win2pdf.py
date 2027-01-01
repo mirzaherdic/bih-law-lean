@@ -38,6 +38,14 @@ class Outline(unittest.TestCase):
         self.assertEqual(win2pdf.outline([CARON, box(19, 0, 0, 4, 4.5)], SIZE), "ž")
         self.assertEqual(win2pdf.outline([box(11, 1, 1, 3, 4), box(33, 0, 0, 5, 6.8)], SIZE), "đ")
 
+    def test_headings_of_5_01(self):
+        # MH-3141: the headings of the Brčko Zakon o platnim transakcijama 5/01; Ž and bold ž share (8, 18).
+        self.assertEqual(win2pdf.outline([box(5, 2, 8.0, 4, 9.0), box(27, 0, 0, 6.3, 6.8)], SIZE), "Ć")
+        self.assertEqual(win2pdf.outline([box(8, 1, 8.0, 4, 9.0), box(41, 0, 0, 4.4, 6.8)], SIZE), "Š")
+        self.assertEqual(win2pdf.outline([box(8, 1, 8.0, 4, 9.1), box(18, 0, 0, 6.3, 6.8)], SIZE), "Ž")
+        self.assertEqual(win2pdf.outline([CARON, box(18, 0, 0, 4.1, 4.7)], SIZE), "ž")
+        self.assertEqual(win2pdf.outline([box(10, 1, 1, 3, 4), box(30, 0, 0, 5, 6.8)], SIZE), "đ")
+
     def test_short_capital_is_lower_case(self):
         # The bold č has the point counts of the regular Č (8, 20) but the height of a lower-case letter.
         self.assertEqual(win2pdf.outline([CARON, box(20, 0, 0, 4.9, 5.4)], SIZE), "č")
