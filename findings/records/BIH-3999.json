@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3999",
+  "title": "Weapon owner in Kanton 10 convicted of an offence (most traffic offences aside), also with a fine or a suspended sentence: weapon papers and approval must be taken, a new approval refused (Zakon o oružju i streljivu čl. 9 st. 2 tač. d, čl. 21 st. 3, čl. 48 st. 1) vs no legal consequence can follow a fine or a suspended sentence, and a ban on acquiring a permit lasts at most ten years (FBiH Krivični zakon čl. 117 st. 2, čl. 118 st. 1 tač. c, čl. 119 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "status": "candidate",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "article": "čl. 9 st. 2 tač. d",
+      "quote": "da nije osuđivana za kazneno djelo ili da se protiv osobe ne vodi kazneni postupak, osim za kaznena djela protiv sigurnosti javnog prometa učinjena iz nehaja, koja za posljedicu imaju tjelesnu povredu ili materijalnu štetu"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "article": "čl. 21 st. 3",
+      "quote": "rješenjem će se ukinuti ako fizička osoba prestane ispunjavati uvjete iz članka 9. ovog zakona"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "article": "čl. 48 st. 1",
+      "quote": "Vatreno oružje, bitni dijelovi, streljivo i isprave o oružju oduzimaju se od vlasnika oružja ako prestane ispunjavati uvjete iz članka 9."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 118 st. 1 tač. c",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "oduzimanje dozvola ili odobrenja koja se izdaju odlukom organa vlasti ili statusa koji se priznaje odlukom organa vlasti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 119 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude koje se sastoje u zabrani sticanja određenih prava traju najduže deset godina od dana izdržane, oproštene ili zastarjele kazne, ako za pojedine pravne posljedice nije zakonom propisano kraće trajanje"
+    }
+  ],
+  "explanation": "Who: the police body of Kanton 10 that decides on weapons. First case (the claim): the owner of a hunting weapon with valid papers is fined for theft (KZ čl. 286 st. 1, a fine or prison up to three years); the judgment is final. Čl. 48 st. 1 has the weapon and its papers taken when the owner ceases to meet čl. 9, and čl. 21 st. 3 has an unused approval annulled; čl. 9 st. 2 tač. d asks that the person is not convicted. The condition asks only for the conviction, not for a sentence, and leaves nothing to weigh. KZ čl. 117 st. 2 lets no legal consequence follow a fine, a court admonition or a suspended sentence, and čl. 118 st. 1 tač. c names the taking of 'dozvola ili odobrenja koja se izdaju odlukom organa vlasti' as such a consequence. So the police must take the papers and may not take them because of the conviction. Second case: a new approval. It is refused to everyone once convicted, also after a fine, and to somebody who served six years of prison for robbery eleven years ago. That conviction is deleted only after 15 years (čl. 125 st. 1 tač. f), while a ban on acquiring a permit (čl. 118 st. 2 tač. c) lasts at most ten (čl. 119 st. 2). After a prison sentence, within those ten years, nothing collides. Open question shared with BIH-2217, BIH-2656 and BIH-2664: is a loss or a bar that a body must carry out because of a conviction a legal consequence of the conviction ('pravna posljedica osude')? It may decide this pair too. For yes: KZ defines legal consequences by content and names this very measure, which a body has to carry out; BIH-2216 (a teacher's licence) and MH-1934 read it so. Against: čl. 117 st. 3 has them begin 'po sili zakona', here a decision of the police comes between; and the condition may be one of public safety, fitness to hold a weapon, not a consequence. But the act has a separate ground that weighs the danger of misuse. If the answer is no, nothing collides in the first case. The second, eleven years after prison, can still rest on KZ čl. 121 st. 1 (after the sentence a person can acquire every right not limited by a security measure or a legal consequence). 'Ili' in the condition ('nije osuđivan … ili da se … ne vodi postupak') is read as asking for both, decided once in module Bih3429; read as true alternatives, a convicted person against whom nothing runs meets it and nothing collides. Other doubts: (a) the weapon is property, no permit, so the claim rests on the approval and the papers; (b) whether the Federation's general part binds the canton's conditions for a permit (KZ čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (c) another ground (misuse, a misdemeanour, a security measure of the court) stays open and would honour both laws, so the witness meets every other condition. The conviction is not yet deleted (KZ čl. 125). Adults only (čl. 14 st. 2). Convictions under the codes of BiH, RS or Brčko are not covered. Negligent traffic offences with bodily injury or material damage are left out, and the act does not apply to the services of čl. 5 that carry weapons under their own rules. Čl. 10 st. 8 tač. a lets the police weigh conduct behind a deleted conviction under tač. f, another ground. Priority: two legal orders, so neither the special nor the later law prevails, and no clause orders them. BIH-3438 holds the bar of the same law because of running proceedings (against the criminal procedure law); this finding is about the conviction. KZ text: 36/03 with its amending acts applied in the corpus (no official consolidation). Found in MH-2833 (documentation/leads/mh-2833-weapons-permits-after-conviction.md).",
+  "found_in": "MH-2833",
+  "found_at": "2027-01-01"
+}

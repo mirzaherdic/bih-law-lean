@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-2833 · Searched weapon permits taken from convicted owners (ten cantons), the KS social protection law čl. 113 and 115 and two ŽZH school laws against KZ FBiH čl. 117 to 119: 12 candidates (BIH-3999 to 4010); the deferral of MH-1594 is closed; certify MH-3529 to 3531
 - 2027-01-01 · MH-2837 · Finite cases and thresholds searched in the rest of the four criminal procedure laws and the four laws on the execution of sanctions: ten new schedules, one candidate (BIH-4011), certify batch MH-3532.
 - 2027-01-01 · MH-2831 · Execution laws of the state, RS and Brčko against their procedure laws, and the state criminal code against both: no candidate; dropped pairs in documentation/leads/mh-2831-execution-against-procedure.md
 - 2027-01-01 · MH-3191 · Ingested 14 school and preschool rulebooks of Srednjobosanski kanton (261 articles; supervision, boards, special needs, exams, excursions, own revenue, register, preschool) with seven later amendments applied; norms: MH-3517 to MH-3520

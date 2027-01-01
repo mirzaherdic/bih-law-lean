@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4009",
+  "title": "School employee in Županija Zapadnohercegovačka finally found guilty of a listed offence: the school board must end the employment (Zakon o odgoju i obrazovanju u osnovnoj školi čl. 77 st. 9, u srednjoj školi čl. 86 st. 9) vs no legal consequence can follow a fine or a suspended sentence (FBiH Krivični zakon čl. 117 st. 2, čl. 118 st. 1 tač. b)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "high",
+  "status": "candidate",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli.pdf",
+      "article": "čl. 77 st. 9",
+      "quote": "Školski odbor je dužan donijeti odluku o prestanku radnog odnosa zaposleniku škole ako bude pravomoćno proglašen krivim za kaznena djela protiv života i tijela"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
+      "article": "čl. 86 st. 9",
+      "quote": "Školski odbor je dužan donijeti odluku o prestanku radnog odnosa zaposleniku škole ako bude pravomoćno proglašen krivim za kaznena djela protiv života i tijela"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 118 st. 1 tač. b",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "prestanak zaposlenja ili prestanak vršenja određenog zvanja, poziva ili zanimanja"
+    }
+  ],
+  "explanation": "Who: the school board of a primary or secondary school in Županija Zapadnohercegovačka. A teacher is fined for light bodily injury (KZ čl. 173 st. 1, a fine or prison up to a year), an offence against 'život i tijelo'; the judgment is final. The board 'je dužan donijeti odluku o prestanku radnog odnosa' because the employee was finally found guilty. The laws ask for no prison sentence and leave the board nothing to weigh. KZ čl. 118 st. 1 tač. b names the end of employment as a legal consequence of a conviction, and čl. 117 st. 2 lets none follow a fine, a court admonition, a suspended sentence or a remitted punishment. So the board must end the employment and may not end it because of the conviction. 'Proglašen krivim' covers each of these: in all of them the judgment finds the accused guilty. After a prison sentence nothing collides. Open question shared with BIH-2217, BIH-2656 and BIH-2664: is a loss or a bar that a body must carry out because of a conviction a legal consequence of the conviction ('pravna posljedica osude')? It may decide this pair too. For yes: the same measure, in the same words of duty ('obavezna', 'obavezan'), was read as a legal consequence for Kanton Sarajevo and Unsko-sanski kanton (BIH-2657 to 2659, decided in MH-1934). Against: čl. 117 st. 3 has consequences begin 'po sili zakona', here a decision of the board comes between; and the ground may be read as the loss of a condition for work with children. If the answer is no, nothing collides. Other doubts: (a) whether the Federation's general part binds the canton's rules on school staff (KZ čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (b) another ground for ending the employment under labour law stays open and would honour both laws; the witness gives none; (c) 'zdravlja ljudi i imovine' names two chapters of KZ or one, which does not touch the witness. Only offences 'iz Kaznenog zakona Federacije BiH' count, so the codes of BiH, RS and Brčko are outside the rule itself. Adults only (KZ čl. 14 st. 2). Priority: two legal orders, so neither the special nor the later law prevails, and no clause orders them. Not the same as BIH-2206 and 2207 (a convicted person may not be taken on), BIH-2666 (the inspector orders the employment ended) or BIH-2684 (suspension on the indictment). Both laws carry the same rule, so they are one finding, as in BIH-2684. KZ text: 36/03 with its amending acts applied in the corpus (no official consolidation). Seen in the cross-check MH-2306, found in MH-2833 (documentation/leads/mh-2833-weapons-permits-after-conviction.md).",
+  "found_in": "MH-2833",
+  "found_at": "2027-01-01"
+}

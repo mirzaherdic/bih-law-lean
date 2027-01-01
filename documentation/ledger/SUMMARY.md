@@ -12,12 +12,12 @@ Acts: 1642 (1132 with extracted norms). Techniques: 10. Pairs: 16420.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 24 | 510 | 323 | 309 | 4 | 0 | 0 | 472 | 1166 |
+| semantic | 24 | 510 | 323 | 307 | 4 | 0 | 2 | 472 | 1164 |
 | finite_case | 18 | 510 | 377 | 227 | 22 | 118 | 332 | 38 | 1132 |
 | threshold_grid | 32 | 510 | 391 | 238 | 53 | 175 | 224 | 19 | 1171 |
 | dead_rule | 23 | 510 | 269 | 284 | 0 | 0 | 10 | 546 | 1086 |
 | impossible_duty | 24 | 510 | 269 | 295 | 0 | 0 | 11 | 533 | 1098 |
-| definition_defect | 21 | 0 | 781 | 91 | 0 | 0 | 116 | 633 | 893 |
+| definition_defect | 21 | 0 | 781 | 91 | 0 | 0 | 115 | 634 | 893 |
 | gap | 24 | 510 | 272 | 390 | 0 | 0 | 17 | 429 | 1196 |
 | temporal_scope | 25 | 510 | 267 | 447 | 3 | 0 | 34 | 356 | 1249 |
 | joint_compliance | 16 | 510 | 386 | 113 | 8 | 42 | 566 | 1 | 1025 |
@@ -28,7 +28,7 @@ Acts: 1642 (1132 with extracted norms). Techniques: 10. Pairs: 16420.
 | Domain | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | administrative-procedure | 9 | 0 | 10 | 27 | 0 | 4 | 16 | 24 | 46 |
-| banking | 0 | 576 | 133 | 128 | 0 | 8 | 70 | 25 | 837 |
+| banking | 0 | 576 | 133 | 127 | 0 | 8 | 71 | 25 | 836 |
 | company | 0 | 0 | 9 | 9 | 1 | 5 | 19 | 47 | 18 |
 | constitutions | 13 | 56 | 116 | 17 | 8 | 40 | 58 | 142 | 202 |
 | education | 18 | 696 | 552 | 210 | 20 | 69 | 271 | 464 | 1476 |
@@ -36,9 +36,9 @@ Acts: 1642 (1132 with extracted norms). Techniques: 10. Pairs: 16420.
 | health | 17 | 600 | 194 | 169 | 4 | 29 | 146 | 171 | 980 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 40 | 80 | 74 | 0 | 8 | 38 | 52 | 202 |
-| other | 112 | 1928 | 2434 | 1008 | 37 | 224 | 1268 | 1779 | 5482 |
+| other | 112 | 1928 | 2434 | 1008 | 37 | 224 | 1267 | 1780 | 5482 |
 | pensions | 0 | 168 | 41 | 42 | 0 | 20 | 15 | 14 | 251 |
-| procurement | 0 | 16 | 62 | 141 | 0 | 15 | 35 | 71 | 219 |
+| procurement | 0 | 16 | 62 | 140 | 0 | 15 | 36 | 71 | 218 |
 | property | 15 | 0 | 76 | 119 | 4 | 23 | 60 | 93 | 210 |
 | spatial-planning | 0 | 0 | 10 | 25 | 0 | 5 | 77 | 43 | 35 |
 | taxes | 2 | 0 | 55 | 203 | 1 | 16 | 38 | 105 | 260 |
@@ -52,13 +52,13 @@ Acts: 1642 (1132 with extracted norms). Techniques: 10. Pairs: 16420.
 | canton-bosansko-podrinjski | 3 | 16 | 73 | 57 | 8 | 11 | 53 | 79 | 149 |
 | canton-hercegovacko-neretvanski | 9 | 72 | 51 | 36 | 1 | 17 | 57 | 67 | 168 |
 | canton-posavski | 0 | 64 | 73 | 53 | 4 | 12 | 70 | 134 | 190 |
-| canton-sarajevo | 0 | 176 | 223 | 59 | 4 | 27 | 85 | 106 | 458 |
+| canton-sarajevo | 0 | 176 | 223 | 59 | 4 | 27 | 84 | 107 | 458 |
 | canton-srednjobosanski | 3 | 256 | 69 | 107 | 5 | 14 | 115 | 131 | 435 |
 | canton-tuzlanski | 0 | 16 | 69 | 32 | 11 | 15 | 58 | 129 | 117 |
 | canton-unsko-sanski | 0 | 16 | 73 | 89 | 3 | 18 | 76 | 115 | 178 |
 | canton-zapadnohercegovacki | 19 | 280 | 76 | 95 | 2 | 33 | 134 | 161 | 470 |
 | canton-zenicko-dobojski | 3 | 16 | 64 | 41 | 8 | 17 | 53 | 118 | 124 |
-| fbih | 69 | 960 | 755 | 590 | 16 | 121 | 496 | 733 | 2374 |
+| fbih | 69 | 960 | 755 | 588 | 16 | 121 | 498 | 733 | 2372 |
 | rs | 14 | 1232 | 838 | 508 | 8 | 61 | 289 | 280 | 2592 |
 | state | 62 | 616 | 1180 | 550 | 6 | 119 | 569 | 728 | 2408 |
 
@@ -230,7 +230,7 @@ Acts: 1642 (1132 with extracted norms). Techniques: 10. Pairs: 16420.
 | `canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira` | searched | partial | partial | searched | searched | searched | partial | searched | not_applicable | pending |
 | `canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
 | `canton-sarajevo/zakon-o-radu-u-kantonu-sarajevo` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | not_applicable |
-| `canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` | searched | limited | unsupported | searched | searched | not_applicable | searched | searched | not_applicable | pending |
+| `canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` | searched | limited | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo` | partial | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo` | partial | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo` | partial | unsupported | unsupported | partial | partial | not_applicable | partial | partial | not_applicable | pending |
@@ -416,7 +416,7 @@ Acts: 1642 (1132 with extracted norms). Techniques: 10. Pairs: 16420.
 | `fbih/odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti` | pending | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `fbih/odluka-o-uslovima-i-ogranicenjima-u-obavljanju-poslova-s-licima-u-posebnom-odnosu-s-bankom-i-obavezi-banke-o-obavjestavanju-agencije-za-bankarstvo-federacije-bosne-i-hercegovine` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
 | `fbih/odluka-o-uslovima-i-postupku-za-izdavanje-i-odbijanje-izdavanja-saglasnosti-za-izbor-odnosno-imenovanje-clanova-nadzornog-odbora-i-uprave-banke-i-ukidanje-izdatih-saglasnosti` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
-| `fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | not_applicable |
+| `fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke` | not_applicable | partial | partial | partial | partial | searched | partial | partial | not_applicable | not_applicable |
 | `fbih/odluka-o-uspostavljanju-i-upravljanju-garancijskim-fondom` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | partial | not_applicable |
 | `fbih/odluka-o-utvrdjivanju-osnovnog-paketa-zdravstvenih-prava` | partial | pending | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `fbih/odluka-o-velikim-izlozenostima` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -527,7 +527,7 @@ Acts: 1642 (1132 with extracted norms). Techniques: 10. Pairs: 16420.
 | `fbih/zakon-o-izvrsnom-postupku` | searched | searched | searched | searched | searched | partial | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa-invaliditetom-u-federaciji-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa` | searched | unsupported | unsupported | searched | partial | searched | searched | searched | not_applicable | pending |
-| `fbih/zakon-o-koncesijama` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | searched |
+| `fbih/zakon-o-koncesijama` | not_applicable | partial | partial | partial | partial | searched | partial | partial | not_applicable | searched |
 | `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine` | partial | limited | limited | searched | searched | searched | searched | searched | not_applicable | searched |
 | `fbih/zakon-o-licnom-imenu` | partial | unsupported | unsupported | searched | searched | partial | partial | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-lijekovima-koji-se-upotrebljavaju-u-veterinarstvu` | searched | unsupported | not_applicable | searched | partial | searched | searched | partial | not_applicable | pending |
@@ -1234,6 +1234,7 @@ Acts: 1642 (1132 with extracted norms). Techniques: 10. Pairs: 16420.
 - `documentation/screening/mh-2715.json (MH-2715)`
 - `documentation/screening/mh-2830.json (MH-2830)`
 - `documentation/screening/mh-2831.json (MH-2831)`
+- `documentation/screening/mh-2833.json (MH-2833)`
 - `documentation/screening/mh-2835.json (MH-2835)`
 - `documentation/screening/mh-2837.json (MH-2837)`
 - `documentation/screening/mh-2878.json (MH-2878)`
@@ -1349,4 +1350,4 @@ Acts: 1642 (1132 with extracted norms). Techniques: 10. Pairs: 16420.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3366.
+Findings named by `searched` entries (new or related): 3378.
