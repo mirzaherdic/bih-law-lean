@@ -3,7 +3,7 @@
   "title": "Driver who plays far too loud music from a car in public: 200–400 KM for noise from a vehicle (Kanton 10 Zakon o javnom redu i miru čl. 8 st. 2) vs 500–1.000 KM for playing too loud music (čl. 8 st. 3)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,6 @@
   ],
   "explanation": "Who: a person in a car. Witness: someone parks on a square with the doors open and plays music far above the permitted level, which disturbs order. St. 2 ('bukom … iz vozila') punishes that with at most 400 KM, st. 3 ('puštanjem … preglasne glazbe') with at least 500 KM. No amount satisfies both. By čl. 2 noise is any sound above the permitted level, so music is noise too. Neither paragraph is narrower: st. 2 also covers engines and screeching tyres, st. 3 also music from cafés and loudspeakers, so lex specialis does not decide. One act, so lex posterior is not used. Main objection: two misdemeanours, each with its own fine (FBiH Zakon o prekršajima čl. 24), and then nothing collides. The conflict rests on reading them as one, described twice (docs/method/conflicts.md, 'Two fine ranges for one act'): the same person, the same music, the same disturbance of order in a public place. Second objection: the definition of 'preglasna glazba' (čl. 2 st. 1 tač. i) lists cafés, halls, flats and 'other public places' but no vehicles; a square is a public place, and st. 3 asks for no more. Other noise from a vehicle is not in question: 'stvaranjem buke na drugi način' in st. 3 is residual and gives way to st. 2. Mitigation (čl. 19) could lower a minimum, so the witness has no mitigating circumstances. Text: 6/23 with the correction 7/23 applied in corpus/; no official consolidated text; the issues of 2026 were not searched for amendments. Found in MH-1681 (documentation/leads/mh-1681-public-order-sbk-hnk-k10.md).",
   "found_in": "MH-1681",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "Settled for st. 2, the special rule for noise from a vehicle, proved in Lean (MH-2849): BihLaw.Findings.Bih2967.settled, not_genuine. St. 3 closes with 'ili stvaranjem buke na drugi način', so the too loud music before it is one way of making noise, a class compared whole; noise is every sound above the permitted level (čl. 2 st. 1 tač. u). St. 2 lists different facts, compared one by one: 'bukom vozila ili iz vozila' is then always a case of st. 3 and not the other way round, and the fine is 200–400 KM. Were st. 2 not the exception, all vehicle noise would fall under both paragraphs; and 'iz vozila', beside 'vozila', means the sound that comes out of a car and not its engine. The definition of too loud music (čl. 2 st. 1 tač. i) names no vehicles either. This is an inference, not a clause: compared with the words on too loud music alone (conflict_if_music_alone), or with st. 2 whole, light signals included (conflict_if_whole), the conflict would be genuine. BIH-2899 and BIH-2962 are answered otherwise because their heavier item is on music without approval and not on noise made in any way."
 }

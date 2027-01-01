@@ -128,6 +128,10 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
   An article that only classes conduct (traffic law čl. 42a, 'smatra se') is no rule of its own; the rule is the one breached.
 - **Which conditions to compare for specialis** (MH-1247): alternatives that are different facts (alcohol 'ili' drugs) are compared one by one, on both
   sides (BIH-1679 settled); a list that names one thing with its parts, or a class, is compared whole. Prove what the other division gives.
+- **Noise against music in the cantonal public order laws** (MH-2849). Ask which item is the class of all noise ('ili na drugi način') and compare that one whole:
+  - the heavier item is the class and the lighter one names noise 'iz vozila': the lighter one is special and prevails (Kanton 10 čl. 8 st. 2 and 3, BIH-2967, rejected).
+  - the heavier item is on music 'bez odobrenja' (BIH-2899, 2962, proved once): only its limb on too loud recorded music is narrower than the item on noise. Take a live performance over loudspeakers, and prove the limbs one by one.
+  - the lighter item is the class and the other is on songs beside banners and graffiti (BIH-2896, proved once): the words may mean songs that disturb by their content. Prove both; the finding stays a `candidate`, also after a cross-check.
 - **Two points that punish breaches of different rules**, though by one act: two misdemeanours, no collision.
 - **Two laws of one body**: čl. 12 st. 3 does not separate them. Apply the same-rule test; if they are one, specialis and posterior come next.
 - **A weapon at a gathering, gathering law and later weapons law of one canton** (MH-2368): one rule stated twice. Compare the rules that fine (who is fined), not the bans they refer to. 'Oružje' is a class, compared whole:

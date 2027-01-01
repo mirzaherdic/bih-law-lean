@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-2849 · Certify: public order laws, loud music and rockets: BIH-2896, 2897, 2899, 2962 proved once (titles of 2899 and 2962 now name a live performance, which collides on every division), BIH-2967 rejected as settled for the rule on noise from a vehicle; method note on noise against music
 - 2027-01-01 · MH-2998 · Searched the Una-Sana law and decree on the register of officials' property (texts in force), also against 12/25, the FBiH misdemeanour and administrative procedure laws and the cantonal civil service law: 5 candidates (BIH-4012 to 4016), two schedules without a hit; certification filed as MH-3535
 - 2027-01-01 · MH-3019 · Searched the four state framework laws on education, the two accreditation criteria decisions and the register rulebook with every open technique: no new candidate; the seven acts have no open technique left. Pairs dropped: documentation/leads/mh-3019-state-framework-education.md.
 - 2027-01-01 · MH-2848 · Public order laws of ZDK, TK and BPK, two fines for one act: BIH-2799, 2800 (order closing a place in an epidemic) proved once; BIH-2801, 2913 (drunk and quarrelling) proved once on the reading of one misdemeanour and left open, since no words decide whether there are one or two. Cross-check filed.
