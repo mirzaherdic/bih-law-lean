@@ -95,7 +95,7 @@ in the acts' `meta.json` notes. The reader's change left the five acts of MH-211
 inspection administration's 'Legislativa', a web search, vladazzh.com in the Wayback Machine); found by MH-865, below.
 
 **Amendment check.** The Ministry's page and media library list no act amending the four laws. The Pravilnik o pedagoškim
-standardima predškolskog odgoja (item 209, Government session of 27. 6. 2007) cites the preschool law as 7/98 alone. The
+standardima predškolskog odgoja (8/07, item 209, Assembly session of 27. 6. 2007; MH-3187) cites the preschool law as 7/98 alone. The
 gazette's lists need a login and were not read, so later amendments are not excluded, above all for the 1998 law.
 
 ### ŽZH: vocational education law (MH-794)
@@ -164,9 +164,9 @@ cites it as 7/98, 26/22 names it without a number. Ingested by MH-3186, below. I
 
 | Act | Gazette | Notes |
 |---|---|---|
-| Pedagoški standard, osnovna and srednja škola | 15/08, items 531 and 532, pp. 530 and 544 | adopted under the earlier school laws |
-| Jedinstveni kriteriji i postupak izbora uposlenika u školama | 15/08 | list of contents: p. 594 |
-| Pedagoški standardi predškolskog odgoja | 8/17 | earlier 2007, item 209 |
+| Pedagoški standard, osnovna and srednja škola | 15/08, items 531 and 532, pp. 530 and 544 | replaced by 1/09, **ingested** (MH-3187, below) |
+| Jedinstveni kriteriji i postupak izbora uposlenika u školama | 15/08 | replaced by 6/09, 6/10 and 11/10; out of force since 2013 (MH-3187, below) |
+| Pedagoški standardi predškolskog odgoja | 8/07, item 209 ("8/17" is the Ministry's misprint) | **ingested** (MH-3187, below) |
 | Praćenje i ocjenjivanje učenika | 15/18, p. 947 | amendment posted by the Ministry in December 2026, scan |
 | Stručno-pedagoški nadzor | 15/18, p. 959 | |
 | Školski odbori | 12/18, p. 878; am. 13/18, p. 900 | |
@@ -188,6 +188,48 @@ cites it as 7/98, 26/22 names it without a number. Ingested by MH-3186, below. I
 
 Not found: a rulebook on disciplinary measures. "Pedagoška mjerila" on the number of pupils and on teaching hours are named in the exam literature of
 11/21 and 4/23, but no issue with them was found. Files of the Ministry: `mozkszzh.gov.ba/wp-content/uploads/<year>/<month>/`.
+
+### ŽZH: pedagogical standards; criteria for hiring school staff (MH-3187)
+
+Searched on 2026-12-30 to 2027-01-01. Recipe `scripts/corpus/zzh_school_standards.py` (acts and notes in `zzh_school_standards_acts.py`).
+Source: whole issues from the gazette's archive (`skupstina-zzh.ba`, guest login, one issue at a time; the server often times out).
+
+| Act | Version ingested | Earlier versions, not ingested |
+|---|---|---|
+| Pedagoški standard osnovnoškolskog sustava | 1/09 of 21. 1. 2009, item 2, pp. 2–16, 51 articles and the annex | 15/08 of 31. 10. 2008, item 531, pp. 530–543 |
+| Pedagoški standard srednjoškolskog sustava | 1/09, item 3, pp. 17–31, 66 articles and the annex | 15/08, item 532, pp. 544–557 |
+| Pravilnik o pedagoškim standardima predškolskog odgoja i naobrazbe | 8/07 of 29. 6. 2007, item 209, from p. 221, 18 articles | – |
+
+SHA-256 of the issues: 6/13 `52cbadc4a4b21a85a358de95b1226fa4af6a30b0e6c5f21582efe0e61d9fa87e`, 1/09 `aa88542ca38dfe025f1669c5de26189f02fe72bfc30a744e01fabf912f2cb829`, 11/10
+`474eb9808b9efb7bd610dc370236157b4e706cebd6b8b077888080e4d22b298e`, 8/07 in the act's `meta.json`, 15/08 (compared, not ingested)
+`f8f454d4d3128d5445a66800da8acb24d11d7e4da8555e2db5a523a056134914`.
+
+**The school standards were published twice.** The Government adopted them again on 14. 1. 2009, and 1/09 puts those of 15/08 out of force (čl. 50;
+čl. 65). Word by word, the texts differ little (the differences are in the notes of the acts); 1/09 adds the annex with the coefficients
+of feasibility, which 15/08 cites but does not print. Much of both entered into force in steps up to 1. 1. 2017.
+
+**They still apply.** The laws of 20/17 order new standards within six months (čl. 103 st. 2; čl. 112 st. 2) and keep the earlier by-laws in
+use until then, unless contrary to the law (st. 3). No new standard was found; 26/22 still cites both.
+
+**The criteria for hiring school staff are out of force, so they were not ingested.** Pravilnik o jedinstvenim kriterijima, pravilima i postupku
+izbora uposlenika u osnovnim i srednjim školama was published in 15/08 (item 591) and replaced by 6/09 (item 106), 6/10 (item 216) and 11/10 of
+22. 12. 2010 (item 319, 14 articles, Broj 07-01-1150/10). The two laws amending the school laws in 6/13 of 4. 4. 2013 (items 83 and 84, čl. 2 of
+each) put 11/10 out of force from 12. 4. 2013. No later rulebook was found; the laws of 20/17 regulate the competition themselves (čl. 77; čl. 86) and
+name no criteria. The yearly index does not show the repeal: only the issue's text does.
+
+**The preschool rulebook is of 8/07, not 8/17.** The Ministry's file `…-NN-ZZH-8-17.pdf` (SHA-256
+`4dacce5d757bed796e061e9b80d9f8839f3d49470689f67f93f3c23556d25e5c`) holds the pages of 8/07. The issue 8/17 was read and has nothing on the subject.
+
+**Searched for amendments**: the text of every issue of 2009 to 2025 in the archive (searched for the names of the acts, spaces left out) and the
+yearly indexes to 2020. Nothing changes or repeals the three standards. Issues of 2026 need a subscription. The ordinances on
+"jedinstveni kriteriji" of 17/13, 16/18 and 8/24 are on trainees in the civil service, not on schools.
+
+**Lead.** 7/10 of 10. 8. 2010, item 233, p. 227: Odluka o standardima i normativima za područje visokog obrazovanja u Županiji
+Zapadnohercegovačkoj (Government). Not read through; higher education is for MH-3189.
+
+**Not available.** "Pedagoška mjerila o broju učenika u razrednom odjelu" and "o normi neposrednog rada": topics 34 and 36 of the exam
+programme (11/21, 4/23), beside topic 29 "Pedagoški standardi školskog sustava". No index and no issue read has acts of these names; the number of pupils is
+regulated by the standards themselves (primary čl. 7 to 11, secondary čl. 4 and 5), the teaching hours by the workload rulebooks (MH-3189).
 
 ### ŽZH: research law and its two rulebooks (MH-3186)
 

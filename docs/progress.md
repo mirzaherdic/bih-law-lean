@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3187 · Ingested three by-laws on education of Zapadnohercegovački kanton: the pedagogical standards of primary and secondary schools (1/09, which replaced 15/08) and of preschools (8/07; the Ministry's file says 8/17). The criteria for hiring school staff (11/10) were put out of force by 6/13 and not ingested. Extraction: MH-3500 to MH-3502.
 - 2027-01-01 · MH-2833 · Searched weapon permits taken from convicted owners (ten cantons), the KS social protection law čl. 113 and 115 and two ŽZH school laws against KZ FBiH čl. 117 to 119: 12 candidates (BIH-3999 to 4010); the deferral of MH-1594 is closed; certify MH-3529 to 3531
 - 2027-01-01 · MH-2837 · Finite cases and thresholds searched in the rest of the four criminal procedure laws and the four laws on the execution of sanctions: ten new schedules, one candidate (BIH-4011), certify batch MH-3532.
 - 2027-01-01 · MH-2831 · Execution laws of the state, RS and Brčko against their procedure laws, and the state criminal code against both: no candidate; dropped pairs in documentation/leads/mh-2831-execution-against-procedure.md
