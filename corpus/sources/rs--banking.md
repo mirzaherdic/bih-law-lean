@@ -138,7 +138,7 @@ Five laws built by `scripts/corpus/rs_nonbank_finance.py` (`--offline` rebuilds 
   Union of Municipalities and Towns, and nothing else. Not conclusive: 2006/048, 055, 080, 089, 096, 114; 2007/021, 025, 033; 2008/050, 058, 082, 109, 119; 2010/045, 048, 051, 130; 2012/050, 080, 108; 2014/039, 105; 2016/075, 099; 2018/055, 110;
   2020/113; 2021/003; 2022/116; 2024/074, 104. Constitutional Court decisions are listed without the act's name.
 
-Follow-ups: norm extraction MH-3449, candidate search MH-3450. The Agency's bylaws under these laws: MH-3161.
+Follow-ups: norm extraction MH-3449, candidate search MH-3450. The Agency's bylaws under these laws: MH-3488 (microcredit), MH-3489 (leasing, savings organisations).
 
 ## Foreign exchange: the law and its by-laws (MH-3147)
 
@@ -181,7 +181,7 @@ place the Agency's decision 113/25 took when čl. 33a changed (12. 12. 2025). No
 repealed the general one on set-off; the rulebook on supervision of foreign exchange dealings 28/04, 95/07. Only their titles are known, from
 the gazette's tables of contents. No act under čl. 7 st. 9, 19 st. 10 or 19g st. 3 is listed there.
 
-**Other bodies' acts**: the Banking Agency's decisions on exchange offices (113/25 with 92/26, tariff 9/26) belong to MH-3161. The Council of
+**Other bodies' acts**: the Banking Agency's decisions on exchange offices (113/25 with 92/26, 18/26, tariff 9/26) are in `corpus/sources/rs--electronic-money-and-exchange-offices.md`. The Council of
 Ministers' decision on permits for taking funds out of BiH 22/98 and its amendment 48/25, which the Tax Administration also posts
 (`…/2025/07/BiH-1.pdf`, `BiH-2.pdf`, `…/2025/11/SLUZBENI-GLASNIK-BIH-izmjena-odluke-o-iznosenju-sredstava.pdf`), are state acts: parked.
 

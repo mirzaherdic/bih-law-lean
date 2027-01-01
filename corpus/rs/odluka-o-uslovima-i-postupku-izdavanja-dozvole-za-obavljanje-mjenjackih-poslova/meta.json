@@ -1,0 +1,29 @@
+{
+  "title": "Одлука о условима и поступку издавања дозволе за обављање мјењачких послова",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 113/25, 92/26",
+  "source_urls": [
+    "https://abrs.ba/wp-content/uploads/2025/12/UO239Odluka_o_uslovima_i_postupku_za_izdavanja_dozvole_za_obavljanje_mjenjackih_poslova_24122025.pdf",
+    "https://abrs.ba/wp-content/uploads/2026/10/Izm1_UO297Odluka_o_uslovima_i_postupku_za_izdavanja_dozvole_za_obavljanje_mjenjackih_poslova_290926.pdf",
+    "https://abrs.ba/wp-json/wp/v2/posts?categories=239&per_page=100"
+  ],
+  "fetched_at": "2027-01-01T19:46:41Z",
+  "consolidated": false,
+  "articles": 13,
+  "notes": [
+    "УО-239/25 of 24 December 2025 under Zakon o deviznom poslovanju čl. 33a st. 5; Službeni glasnik Republike Srpske 113/25 (25. 12. 2025); in force on the eighth day after publication. It repeals no earlier act by name.",
+    "Not an official consolidated text: the Одлука о измјени и допуни … (УО-297/26 of 29 September 2026; 92/26, 1. 10. 2026), a one-page scan, transcribed, applied by scripts/corpus/rs_emoney_exchange.py (amend.py); in force on the eighth day after publication.",
+    "92/26 deletes čl. 7 (extension of the licence) and renumbers čl. 8–14 as čl. 7–13; the act's own references need no change, as none points to a renumbered article. Kept as printed: 'подио захтјев' (čl. 5 st. 2 tač. 5, čl. 7 st. 2 tač. 3).",
+    "Text: the Agency's PDF of the decision as adopted by its Управни одбор (abrs.ba, PDF /wp-content/uploads/2025/12/UO239Odluka_o_uslovima_i_postupku_za_izdavanja_dozvole_za_obavljanje_mjenjackih_poslova_24122025.pdf), not the gazette page: Službeni glasnik Republike Srpske has no free act text. Not compared with the gazette.",
+    "Amendments: the tables of contents of Službeni glasnik Republike Srpske 2023–2026 (gazette_toc.py --gazette rs, titles matched on electronic money, exchange and the Agency's name, read 2027-01-01, MH-3161; issues 2024/074 and 2024/104 list no act and were not conclusive) list only the amending decision 92/26; the Agency's page lists the same.",
+    "The Agency's PDF is a scan with no text layer (4 pages); the text was transcribed by hand from pdf.js renderings, zoomed where the scan is damaged (scripts/corpus/transcribed/rs-abrs-113-25-mjenjaci-dozvola.txt, one line per paragraph, list item or title, page by page). Spelling slips of the printed text are kept as printed; letters broken by speckle noise are read as the printed word they show.",
+    "The title of čl. 1 ('Предмет одлуке') stands between the enacting sentence and the article; kept as its heading, not as part of the preamble.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/rs-odluka-o-uslovima-i-postupku-izdavanja-dozvole-za-obavljanje-mjenjackih-poslova.json; every inserted text was found in the amending act's page): 92/26 čl. 1: insert_paragraph čl. 5; 92/26 čl. 1: delete_article čl. 7; 92/26 čl. 1: renumber_article čl. 8; 92/26 čl. 1: renumber_article čl. 9; 92/26 čl. 1: renumber_article čl. 10; 92/26 čl. 1: renumber_article čl. 11; 92/26 čl. 1: renumber_article čl. 12; 92/26 čl. 1: renumber_article čl. 13; 92/26 čl. 1: renumber_article čl. 14."
+  ],
+  "published": {
+    "issue": "113/25",
+    "date": "2025-12-25",
+    "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-3161)"
+  }
+}

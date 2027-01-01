@@ -9,6 +9,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/rs--criminal-law.md`: juvenile justice; domestic violence, cultural monuments, nature protection, weapons and hunting (the Criminal Code is below).
 `corpus/sources/rs--finance.md`: taxes, banking, companies, procurement and concessions.
 `corpus/sources/rs--banking.md`: the Banking Agency's decisions on bank restructuring, and on customers, reports, ICT, the ombudsman, the Investment-Development Bank, risks, capital assessment, supervision and groups; laws on microcredit, leasing, factoring, savings and credit organisations and the Investment-Development Bank; the law on foreign exchange with its by-laws (other banking acts: `rs--finance.md`).
+`corpus/sources/rs--electronic-money-and-exchange-offices.md`: the Banking Agency's decisions on electronic money and exchange offices.
 `corpus/sources/rs--insolvency.md`: bankruptcy and liquidation.
 `corpus/sources/rs--health-and-pensions.md`: health insurance, pensions and social protection.
 `corpus/sources/rs--health-professions.md`: pharmacy, health documentation, health chambers, narcotic drugs, medicines.

@@ -1,0 +1,9 @@
+[
+  {"op": "replace", "by": "96/25 čl. 1 st. 1", "article": "čl. 4", "paragraph": 2, "old": " који је добио претходну сагласност Агенције за обављање ревизије финансијских извјештаја тог друштва,", "new": "", "count": 1},
+  {"op": "replace", "by": "96/25 čl. 1 st. 2 and 3", "article": "čl. 4", "paragraph": 2, "old": "трошкове,\n4. Агенција је одобрила друштву укључивање добити у редовни основни капитал.", "new": "трошкове.", "inserts": [], "count": 1},
+  {"op": "delete_paragraph", "by": "96/25 čl. 1 st. 4", "article": "čl. 4", "paragraph": 3, "expect": "(3) Везано за примјену"},
+  {"op": "delete_paragraph", "by": "96/25 čl. 1 st. 4", "article": "čl. 4", "paragraph": 3, "expect": "(4) Рјешење по захтјеву"},
+  {"op": "replace", "by": "96/25 čl. 1 st. 4", "article": "čl. 4", "paragraph": 3, "old": "(5) ", "new": "(3) ", "count": 1},
+  {"op": "replace", "by": "96/25 čl. 1 st. 4", "article": "čl. 4", "paragraph": 4, "old": "(6) ", "new": "(4) ", "count": 1},
+  {"op": "replace", "by": "96/25 čl. 1 st. 4", "article": "čl. 4", "paragraph": 5, "old": "(7) ", "new": "(5) ", "count": 1}
+]

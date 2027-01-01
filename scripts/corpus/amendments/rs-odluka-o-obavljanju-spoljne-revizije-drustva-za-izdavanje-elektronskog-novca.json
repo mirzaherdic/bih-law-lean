@@ -1,0 +1,16 @@
+[
+  {"op": "set_title", "by": "96/25 čl. 1 st. 1", "article": "čl. 3", "field": "heading", "text": "Услови и критеријуми за именовање спољног ревизора"},
+  {"op": "delete_paragraph", "by": "96/25 čl. 1 st. 2", "article": "čl. 3", "paragraph": 2, "expect": "(2) Друштво уз захтјев"},
+  {"op": "delete_paragraph", "by": "96/25 čl. 1 st. 2", "article": "čl. 3", "paragraph": 2, "expect": "(3) Рјешење по захтјеву"},
+  {"op": "delete_paragraph", "by": "96/25 čl. 1 st. 2", "article": "čl. 3", "paragraph": 2, "expect": "(4) Додатне услове"},
+  {"op": "delete_paragraph", "by": "96/25 čl. 1 st. 2", "article": "čl. 3", "paragraph": 3, "expect": "(6) Друштво уз захтјев"},
+  {"op": "delete_paragraph", "by": "96/25 čl. 1 st. 2", "article": "čl. 3", "paragraph": 3, "expect": "(7) Рјешење по захтјеву"},
+  {"op": "replace", "by": "96/25 čl. 1 st. 2", "article": "čl. 3", "paragraph": 2, "old": "(5) ", "new": "(2) ", "count": 1},
+  {"op": "replace", "by": "96/25 čl. 1 st. 2", "article": "čl. 3", "paragraph": 3, "old": "(8) ", "new": "(3) ", "count": 1},
+  {"op": "delete_paragraph", "by": "96/25 čl. 1 st. 3", "article": "čl. 4", "paragraph": 1, "expect": "(1) Друштво најкасније"},
+  {"op": "delete_paragraph", "by": "96/25 čl. 1 st. 3", "article": "čl. 4", "paragraph": 1, "expect": "(2) Рок за именовање"},
+  {"op": "delete_paragraph", "by": "96/25 čl. 1 st. 3", "article": "čl. 4", "paragraph": 1, "expect": "(3) По достављању"},
+  {"op": "replace", "by": "96/25 čl. 1 st. 3", "article": "čl. 4", "paragraph": 1, "old": "(4) ", "new": "(1) ", "count": 1},
+  {"op": "replace", "by": "96/25 čl. 1 st. 3", "article": "čl. 4", "paragraph": 2, "old": "(5) ", "new": "(2) ", "count": 1},
+  {"op": "replace", "by": "96/25 čl. 1 st. 3", "article": "čl. 4", "paragraph": 3, "old": "(6) ", "new": "(3) ", "count": 1}
+]

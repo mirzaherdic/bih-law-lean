@@ -27,4 +27,4 @@ Four laws built by `scripts/corpus/rs_payments.py` (`--offline` rebuilds from `r
 - **Amendment check**: act lists of Službeni glasnik Republike Srpske 2012 to 2026 (to 126/26; `gazette_toc.py`, patterns PLATN, PLACANJ, ELEKTRONSK… NOV). Nothing else amends these laws. Not conclusive: 2012/050, 080, 108, 2014/039, 105,
   2016/075, 099, 2018/055, 110, 2020/113, 2021/003, 2022/116, 2024/074, 104. The list prints the correction 92/12 under the State Electricity Regulatory Commission. Constitutional Court decisions are listed without the act's name, so one on these laws would not show.
 - **Seen, not ingested**: the ended law on payment transactions 12/01 and the Ministry's instructions on payment orders (86/02, 95/05, 40/19), posted in the same folders; the Agency's decisions on fees for payment accounts (74/22)
-  and on electronic money (from 94/24; MH-3161); the law on the single register of business accounts, named in čl. 15 of the internal payments law.
+  and on electronic money (ingested since: `corpus/sources/rs--electronic-money-and-exchange-offices.md`); the law on the single register of business accounts, named in čl. 15 of the internal payments law.
