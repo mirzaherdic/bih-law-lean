@@ -1,0 +1,42 @@
+{
+  "title": "Odluka o iznosu pokrića osiguranih prikladnih depozita",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 75/26",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/ohz4nh78h77hriJyxHV2g=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=75&NivoIzdavanja_FK=1&GodinaIzdanja=2026",
+    "https://aod.ba/wp-content/uploads/2026/10/Odluka-o-visini-iznosa-osiguranog-depozita-2026.-BOS.pdf"
+  ],
+  "fetched_at": "2027-01-01T15:47:46Z",
+  "consolidated": false,
+  "articles": 3,
+  "notes": [
+    "Decision of the Agency's Management Board of 23. 9. 2026 under čl. 5 st. 2 and čl. 29 tač. l of the Zakon o osiguranju depozita u bankama Bosne i Hercegovine (32/20). It raises the coverage from 70.000 to 100.000 KM and applies from 1. 11. 2026, when the decision 70/22 ends (čl. 3). The act 70/22 is corpus/state/odluka-o-iznosu-pokrica-osiguranih-prikladnih-depozita-70-22.",
+    "Text: the act page of Službeni glasnik BiH on sluzbenilist.ba, which says that the act 'was not entered in Bosnian' ('Ovaj akt nije unešen na bosanskom jeziku') though the text on it is the Bosnian one. Compared line by line, whitespace, hyphens and quotation marks removed, with the text layer of the free issue PDF (https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=75&NivoIzdavanja_FK=1&GodinaIzdanja=2026): no difference.",
+    "The Agency's own copy (aod.ba) differs only in style ('prestaje važiti' for 'prestaje da važi', full names of the gazette).",
+    "Act lists of Službeni glasnik BiH 2002–2026 (gazette_toc.py --gazette bih, by the word DEPOZIT in the title and by the Agency as issuing body, read 2027-01-01, MH-3129; 2026 to its 90th issue): no later decision on the coverage. The issues whose page lists no act are named in corpus/sources/state--banking.md."
+  ],
+  "published": {
+    "issue": "75/26",
+    "date": "2026-10-09",
+    "source": "act list of Službeni glasnik BiH 75/26 on sluzbenilist.ba (gazette_toc.py, MH-3129)"
+  },
+  "validity": {
+    "in_force": {
+      "unknown": "the decision names only the day from which it applies, not the day it enters into force",
+      "decided_by": "neither the decision, the law 32/20 nor the statute 48/23 (čl. 20 st. 2) names a day for the Agency's decisions"
+    },
+    "applies_from": {
+      "date": "2026-11-01",
+      "evidence": "text",
+      "article": "čl. 3",
+      "words": "Ova odluka primjenjivat će se počev od 01.11.2026. godine"
+    },
+    "ends": {
+      "unrepealed": "act lists of Službeni glasnik BiH to 2026 no. 90 (read 2027-01-01, MH-3129): no later decision on the subject; 2026 nos. 1 and 5 list no act"
+    },
+    "note": "Coverage of 100.000 KM from 1. 11. 2026. Before that: 70.000 KM from 1. 11. 2022 (70/22), 50.000 KM under the decision 94/13.",
+    "issue": "MH-3129"
+  }
+}

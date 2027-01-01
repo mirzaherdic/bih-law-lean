@@ -1,0 +1,42 @@
+{
+  "title": "Odluka o visini članarine za 2027. godinu",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 75/26",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/dUpohz4nh78h77qg0skCs=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=75&NivoIzdavanja_FK=1&GodinaIzdanja=2026",
+    "https://aod.ba/wp-content/uploads/2026/10/Odluka-o-visini-clanarine-za-2027.-BOS-1.pdf"
+  ],
+  "fetched_at": "2027-01-01T15:47:47Z",
+  "consolidated": false,
+  "articles": 4,
+  "notes": [
+    "Decision of the Agency's Management Board of 23. 9. 2026 under čl. 34 st. 1 and 2 of the Zakon o osiguranju depozita u bankama Bosne i Hercegovine (32/20): the membership fee of the banks for 2027, 0,02 % a year of the eligible deposits. A new decision is made every year; those for 2023 to 2026 are listed in corpus/sources/state--banking.md.",
+    "Text: the act page of Službeni glasnik BiH on sluzbenilist.ba, which says that the act 'was not entered in Bosnian' ('Ovaj akt nije unešen na bosanskom jeziku') though the text on it is the Bosnian one. Compared line by line, whitespace, hyphens and quotation marks removed, with the text layer of the free issue PDF (https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=75&NivoIzdavanja_FK=1&GodinaIzdanja=2026): the page repeats an 'i' in the enacting sentence ('Bosne i i Hercegovine'); nothing else differs.",
+    "Act lists of Službeni glasnik BiH 2002–2026 (gazette_toc.py --gazette bih, by the word DEPOZIT in the title and by the Agency as issuing body, read 2027-01-01, MH-3129; 2026 to its 90th issue): no later decision on the fee. The issues whose page lists no act are named in corpus/sources/state--banking.md.",
+    "Kept as printed: 'Premet odluke' (title of čl. 1), 'tromjesječju' and 'Tromjesječja' (čl. 2). The Agency's own copy has 'kvartalno', 'kvartala' there."
+  ],
+  "published": {
+    "issue": "75/26",
+    "date": "2026-10-09",
+    "source": "act list of Službeni glasnik BiH 75/26 on sluzbenilist.ba (gazette_toc.py, MH-3129)"
+  },
+  "validity": {
+    "in_force": {
+      "unknown": "the decision names only the day from which it applies, not the day it enters into force",
+      "decided_by": "neither the decision, the law 32/20 nor the statute 48/23 (čl. 20 st. 2) names a day for the Agency's decisions"
+    },
+    "applies_from": {
+      "date": "2027-01-01",
+      "evidence": "text",
+      "article": "čl. 4",
+      "words": "Utvrđena visina članarine primjenjivat će se počev od 01.01.2027. godine."
+    },
+    "ends": {
+      "unrepealed": "act lists of Službeni glasnik BiH to 2026 no. 90 (read 2027-01-01, MH-3129): no later decision on the subject; 2026 nos. 1 and 5 list no act"
+    },
+    "note": "The fee is set for 2027 only (čl. 1); the decision names no end.",
+    "issue": "MH-3129"
+  }
+}

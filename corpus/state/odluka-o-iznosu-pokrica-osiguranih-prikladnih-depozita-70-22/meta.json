@@ -1,0 +1,54 @@
+{
+  "title": "Odluka o iznosu pokrića osiguranih prikladnih depozita (70/22)",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 70/22",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/WdjubNFUmfI=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=70&NivoIzdavanja_FK=1&GodinaIzdanja=2022",
+    "https://aod.ba/wp-content/uploads/2022/10/odluka-70.000-BOS.pdf"
+  ],
+  "fetched_at": "2027-01-01T15:47:46Z",
+  "consolidated": false,
+  "articles": 3,
+  "notes": [
+    "Decision of the Agency's Management Board of 6. 10. 2022 under čl. 5 st. 2 and čl. 29 tač. l of the Zakon o osiguranju depozita u bankama Bosne i Hercegovine (32/20). It raised the coverage from 50.000 to 70.000 KM from 1. 11. 2022 and ended the decision of 27. 11. 2013 (94/13). NO LONGER IN FORCE: the decision 75/26 ended it on 1. 11. 2026. Kept because the amount depends on the day of the insured event (law čl. 5). The gazette number in the title is ours.",
+    "Text: the act page of Službeni glasnik BiH on sluzbenilist.ba, which says that the act 'was not entered in Bosnian' ('Ovaj akt nije unešen na bosanskom jeziku') though the text on it is the Bosnian one. Compared line by line, whitespace, hyphens and quotation marks removed, with the text layer of the free issue PDF (https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=70&NivoIzdavanja_FK=1&GodinaIzdanja=2022): no difference.",
+    "Act lists of Službeni glasnik BiH 2002–2026 (gazette_toc.py --gazette bih, by the word DEPOZIT in the title and by the Agency as issuing body, read 2027-01-01, MH-3129; 2026 to its 90th issue): only 75/26 changes the coverage after it. The issues whose page lists no act are named in corpus/sources/state--banking.md."
+  ],
+  "published": {
+    "issue": "70/22",
+    "date": "2022-10-21",
+    "source": "act list of Službeni glasnik BiH 70/22 on sluzbenilist.ba (gazette_toc.py, MH-3129)"
+  },
+  "validity": {
+    "in_force": {
+      "unknown": "the decision names only the day from which it applies, not the day it enters into force",
+      "decided_by": "neither the decision, the law 32/20 nor the statute 48/23 (čl. 20 st. 2) names a day for the Agency's decisions"
+    },
+    "applies_from": {
+      "date": "2022-11-01",
+      "evidence": "text",
+      "article": "čl. 3",
+      "words": "Ova odluka primjenjivat će se počev od 1.11.2022. godine"
+    },
+    "ends": {
+      "date": "2026-11-01",
+      "evidence": "text",
+      "article": "čl. 3",
+      "words": "Ova odluka primjenjivat će se počev od 01.11.2026. godine",
+      "repealed_by": {
+        "act": "state/odluka-o-iznosu-pokrica-osiguranih-prikladnih-depozita",
+        "article": "čl. 3",
+        "words": "kada prestaje da važi dosadašnja odluka Upravnog odbora broj 01-1-01-1-286/3-22",
+        "published": {
+          "issue": "75/26",
+          "date": "2026-10-09",
+          "source": "act list of Službeni glasnik BiH 75/26 on sluzbenilist.ba (gazette_toc.py, MH-3129)"
+        }
+      }
+    },
+    "note": "Coverage of 70.000 KM for insured events from 1. 11. 2022 to 31. 10. 2026; 1. 11. 2026 is the first day it no longer applies.",
+    "issue": "MH-3129"
+  }
+}

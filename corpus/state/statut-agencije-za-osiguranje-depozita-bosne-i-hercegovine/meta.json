@@ -1,0 +1,25 @@
+{
+  "title": "Statut Agencije za osiguranje depozita Bosne i Hercegovine",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 48/23",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/1nxrJcjwco0=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=48&NivoIzdavanja_FK=1&GodinaIzdanja=2023"
+  ],
+  "fetched_at": "2027-01-01T15:47:45Z",
+  "consolidated": false,
+  "articles": 26,
+  "notes": [
+    "Adopted by the Agency's Management Board on 6. 6. 2023 under čl. 25 and čl. 29 tač. c of the Zakon o osiguranju depozita u bankama Bosne i Hercegovine (32/20). It replaced the statute 20/02, 79/09 and 75/13 (čl. 26); the act lists show the first statute in 22/03, not in 20/02, which is the issue of the earlier law.",
+    "Dates: čl. 25 st. 1 puts it in force on the day of its adoption, 6. 6. 2023, before its publication on 11. 7. 2023. No `validity` is recorded, because scripts/corpus/validity.py takes an entry into force before publication as an error.",
+    "Text: the act page of Službeni glasnik BiH on sluzbenilist.ba, which says that the act 'was not entered in Bosnian' ('Ovaj akt nije unešen na bosanskom jeziku') though the text on it is the Bosnian one. Compared line by line, whitespace, hyphens and quotation marks removed, with the text layer of the free issue PDF (https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=48&NivoIzdavanja_FK=1&GodinaIzdanja=2023): the page lacks one comma of the enacting sentence; nothing else differs.",
+    "Act lists of Službeni glasnik BiH 2002–2026 (gazette_toc.py --gazette bih, by the word DEPOZIT in the title and by the Agency as issuing body, read 2027-01-01, MH-3129; 2026 to its 90th issue): no act amending the statute 48/23. The issues whose page lists no act are named in corpus/sources/state--banking.md.",
+    "Kept as printed: the number '(3)' at the end of čl. 13 st. 2 tač. e, which is repeated before st. 3; 'odgovoran je zakonitost rada' (čl. 17 st. 1). The sub-title 'Upravni odbor' above čl. 11 is the `section` of čl. 11 to 16."
+  ],
+  "published": {
+    "issue": "48/23",
+    "date": "2023-07-11",
+    "source": "act list of Službeni glasnik BiH 48/23 on sluzbenilist.ba (gazette_toc.py, MH-3129)"
+  }
+}
