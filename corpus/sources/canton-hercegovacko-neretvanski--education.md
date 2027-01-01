@@ -212,3 +212,24 @@ schools (2004, items 461, 462); pedagogical standards and norms of primary and s
 children of national minorities (2005, item 10); children with special needs (2005, item 11); professional supervision (6/05, item 156);
 register of preschool institutions (4/04, item 408); professional exam in preschools (2/04, item 356); primary education of adults
 (2/04, item 357). After 2006 the lists have no ministerial rulebook on schools. No rulebook on assessment, discipline or hiring was found.
+
+### HNK: higher education bylaws (MH-3193)
+
+Recipe: `scripts/corpus/hnk_higher_education_bylaws.py` (`--compare`: numbers against the Croatian edition; `--only WORD`: one act). Read on 2027-01-01.
+Files `https://www.monkshnk.gov.ba/storage/propisi/<id>.pdf`; SHA-256 in the recipe and in each act's `meta.json`. All seven acts of the MH-3012 list are ingested.
+
+| Act | Gazette, pages | Bosnian edition (the text) | Croatian edition (compared) |
+|---|---|---|---|
+| Uredba o kriterijima, standardima i normativima | 7/12 of 17. 7. 2012, item 308, pp. 80–83 | `01K8N04WGAX93Q49YRNEFK2VA9` | `01K8N06ESXD4DJ2T6Q07XAVM0Q` |
+| Rad komisije matičara | 1/13 of 22. 2. 2013, item 61, pp. 54–56 | `01K94Q7GTHN1YVMVV5MZ6VE1PK` | `01K94Q8HTWZAHSD34P43W6QNMM` |
+| Registar visokoškolskih ustanova | 1/13, item 62, pp. 56–75 (forms from p. 59) | `01K94NF6SWTHK7YYK1G32J1JKE` | `01K94NGD2ZG995JEESF2J05BFB` |
+| Akreditacija | 4/14 of 28. 4. 2014, item 193, pp. 215–220 | `01K94PAJE5584D3KXN2AQ9SR5Q` | `01K94PBWF8SEGETSCBQWH0M16C` |
+| Its supplement | 8/24 of 15. 5. 2024, p. 166 | `01K94PV819A469MA6E3TV5SF9K` | `01K94PX0Z7W18XWEQX3HP4K602` (not compared) |
+| Troškovi akreditacije | 9/14 of 26. 11. 2014, item 652, p. 50 | `01K8N116PTJH5THY3N65MR4GZS` | `01K8N12NNWDT02E8B7NS0E95G2` |
+| Stipendije | 15/24 of 30. 9. 2024, item 660, pp. 111–115 | `01K8MZB3DTY84648WCBC95QT6R` | `01K8MZ5BFXA4EB680BF3SRZZFT` |
+| Iskaznica prosvjetnog inspektora | 6/05 of 22. 12. 2005, item 155, pp. 91–95 | `01K94S2N806N99JDKFHRZAKMKQ` (**a scan**; its OCR layer drops the diacritics) | `01K94S0TM63KV3WB76EMZ92VAX` (a scan) |
+
+- **Text layer.** It loses the '10' at the foot of p. 113 of 15/24 (a cell of the table in čl. 17, taken for a page number) and runs the cells of tables together: the tables are written out from the page.
+- **Later amendments.** None found but 8/24. Searched: the Ministry's register (43 entries, all five pages), the Assembly's lists 2002–2024 (words 'akreditac', 'matičar', 'stipendi', 'visokoškolsk', 'visokom obraz', 'iskaznic';
+  after 2006 they hold no ministerial rulebook), web searches. The Ministry's call for scholarships 2026/27 cites 15/24 alone. The gazette has no free archive, so a later amendment the Ministry does not post would not be seen.
+- **Ended acts named in them**: the scholarship rulebook 10/17 (repealed by 15/24 čl. 24); not searched for.

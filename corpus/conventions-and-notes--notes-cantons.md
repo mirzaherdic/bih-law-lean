@@ -45,9 +45,6 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Internal affairs law (MH-206) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o prostornom uređenju (MH-786) | `notes/canton-hercegovacko-neretvanski.md` |
 | Police officials law (MH-784) | `notes/canton-hercegovacko-neretvanski.md` |
-| Zakon o osnovnom odgoju i obrazovanju (MH-778) | `notes/canton-hercegovacko-neretvanski.md` |
-| Secondary school law (MH-779) | `notes/canton-hercegovacko-neretvanski.md` |
-| Preschool, education inspection, recognition and adult education laws (MH-780) | `notes/canton-hercegovacko-neretvanski.md` |
 | Civil service: the decree applying the FBiH law (MH-935) | `notes/canton-hercegovacko-neretvanski.md` |
 | The decree on police pay (MH-1179) | `notes/canton-hercegovacko-neretvanski.md` |
 | Constitution and Government law (MH-1326) | `notes/canton-hercegovacko-neretvanski.md` |
@@ -56,6 +53,10 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o arhivskoj građi (MH-2134) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o pružanju besplatne pravne pomoći (MH-2947) | `notes/canton-hercegovacko-neretvanski.md` |
 | Statut Grada Mostara (MH-2933) | `notes/canton-hercegovacko-neretvanski.md` |
+| Zakon o osnovnom odgoju i obrazovanju (MH-778) | `notes/canton-hercegovacko-neretvanski--education.md` |
+| Secondary school law (MH-779) | `notes/canton-hercegovacko-neretvanski--education.md` |
+| Preschool, education inspection, recognition and adult education laws (MH-780) | `notes/canton-hercegovacko-neretvanski--education.md` |
+| Higher education bylaws, scholarships and the inspectors' card (MH-3193) | `notes/canton-hercegovacko-neretvanski--education.md` |
 | Health bylaws (MH-522) | `notes/canton-posavski.md` |
 | Zakon o prostornom uređenju i građenju Županije Posavske (MH-163) | `notes/canton-posavski.md` |
 | Zakon o državnim službenicima i namještenicima (MH-934) | `notes/canton-posavski.md` |

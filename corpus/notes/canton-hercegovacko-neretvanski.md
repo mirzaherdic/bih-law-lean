@@ -5,6 +5,9 @@ for kinds of act in `corpus/conventions/` (the canton's education laws: `corpus/
 `corpus/conventions/internal-affairs.md`, MH-206).
 Each section names its acts' directories under `corpus/`.
 
+Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`corpus/notes/canton-hercegovacko-neretvanski--education.md`: the canton's education laws and bylaws.
+
 ## Zakon o gradnji (MH-208)
 
 Acts: `canton-hercegovacko-neretvanski/zakon-o-gradnji`
@@ -192,58 +195,6 @@ Read when the norms were extracted (MH-785; 863 norms, conventions in `corpus/co
 - čl. 131 to 133: deadlines of three months from 22. 11. 2007; čl. 129 (until 31. 12. 2008) and čl. 126 are spent transitional provisions.
 - Searched in MH-791 (`documentation/leads/mh-791-hnk-internal-affairs.md`, BIH-0912 to BIH-0920). For pairs with the interior law start
   from čl. 136 st. (1), which ended the older provisions on matters this law regulates.
-
-## Zakon o osnovnom odgoju i obrazovanju (MH-778)
-
-Acts: `canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju`
-
-- The HNK Zakon o osnovnom odgoju i obrazovanju (MH-778; the unofficial consolidation to 7/16 with 7/22 from the Assembly's minutes;
-  455 norms, Croatian text) uses the MH-144, MH-211 and MH-229 school addressees with the canton's bodies: `ministry (Ministarstvo
-  prosvjete, znanosti, kulture i športa)`, `government (Vlada Županije)`, `Assembly (Skupština Županije)`, `canton (Županija; its budget)`,
-  `municipality (općina)`, `local self-government unit (municipal council; općinsko vijeće)` / `(municipal administration body for
-  education)`, `local self-government unit / founder of the school (jedinica lokalne samouprave/osnivač škole)` (čl. 15, 53, as the text
-  names them together), `school (parents' council; Vijeće roditelja i škole)`, `school (pupils' council; Vijeće učenika)`, `commission in
-  place of the school board (povjerenstvo)`. No paragraph is numbered: `čl. N st. P` is the P-th entry (`paragraphs_by_position`), an
-  article of one entry `čl. N`. Items printed 'a.)' (čl. 4), '1.' and '-' have no `tač.` form: one norm per item on the paragraph
-  ("(item 3) …", "(indent 2) …"); only čl. 59 st. 2 has `tač. a` to `e`. The penal items of čl. 110 are one norm each.
-- **Read no finding off this text without the gazette page.** The base is an unofficial consolidation that has lost words (čl. 92 st. 1)
-  and may have lost paragraphs (čl. 52), and a second consolidation says other things in čl. 14, 22, 22a, 30 st. 2, 37, 37a, 37b, 52, 65
-  st. 5, 90, 92, 95 and 101 st. 2 (meta.json notes list each). A broken reference or a missing rule there can be the copy's fault:
-  čl. 37 st. 3 ('članku 16. stavak 4'), čl. 104a st. 3 ('člankom 25. točka d.') and čl. 30 st. 2 ('otkloni' for 'ne otkloni').
-- Compared again in MH-1229: čl. 54, 55, 73 and 75 say the same in both consolidations. The schools' copy of čl. 22a repeats framework čl. 12 st. 3
-  (the Ministry's exemption on the parents' request); whether it is in force decides how čl. 55 reads. BIH-1102 and BIH-1103 wait for the gazette.
-- čl. 97 st. 4 (the director's term) is the text of 7/22 as read into the Assembly's minutes of 2. 8. 2022; its norms say so in a
-  condition. The limit of one reappointment, which the consolidation still prints, ended with 7/22. Its day of publication is unknown.
-- čl. 93 and 94 (adults) are repealed by 4/18 čl. 60; norms of čl. 2 and 32 st. 2 that mention adults say so in a condition.
-
-## Secondary school law (MH-779)
-
-Act: `canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju`
-
-- **Not a gazette text.** The Ministry's unofficial consolidation; the amending acts 4/04, 5/04 and 8/06 were not found. A
-  finding that rests on this act says so, and none may rest on a point listed in `meta.json` `norms_partial`: čl. 13
-  (international matura), 21 (teaching in the mother tongue on request; discrimination of pupils), 76 (the two terms), 83
-  (matura certificate), 95 (practical instruction), 101 (medical examination once, or once in three years), 111 st. 1 and 112
-  (less than, or at least, ten years; the time limit), 118, 122, 124 st. 2–3 and 126.
-- 'Upravni odbor' (8/00) and 'Školski odbor' (2004 on) are one body (čl. 5), as are 'pravila' and 'statut'. Čl. 56–58, 58a, 60a,
-  61 (from st. 5) and 62a are among the provisions written after 8/00.
-- As printed: čl. 93 st. 4 'U slučajevima iz stava 1.' (the shortage of teachers is st. 3); čl. 114 'člana 97. stava 4.' (the
-  Ministry's regulation is st. 5 of the present čl. 97); čl. 109 fines acts contrary to čl. 32 and čl. 122 cites čl. 31, both
-  repealed by 4/18 čl. 60 (linter entries). The other slips are in the `meta.json` notes.
-
-## Preschool, education inspection, recognition and adult education laws (MH-780)
-
-Acts: `canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju`, `canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji`,
-`canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava`,
-`canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona`.
-
-- What the texts are: 4/18 is read from the gazette pages; 5/00 is a hand transcription of a scan of the gazette pages; 4/04 and 5/05 are the
-  Ministry's typed copies, not gazette pages: before a finding rests on their exact words, say so. 9/22 is the gazette page.
-- The laws of 5/00, 4/04 and 5/05 cite paragraphs by position (`paragraphs_by_position`). čl. 6, 7 and 8 of 4/04 are deleted (9/22, in force
-  14. 10. 2022): their text is in the act's `meta.json` notes, and čl. 36 still cites čl. 6.
-- 5/00 calls every preschool institution 'dječji vrtić' (čl. 1 st. 3), private ones 'dječji vrtić u privatnom vlasništvu' (čl. 7 st. 4).
-  Check for a new preschool law before using it: a draft was accepted on 13. 5. 2025.
-- Dates in force: 5/00 15. 8. 2000, 4/04 16. 6. 2004, 4/18 11. 5. 2018; 5/05 on the eighth day after a publication date not found.
 
 ## Civil service: the decree applying the FBiH law (MH-935)
 
