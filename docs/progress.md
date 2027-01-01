@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3127 · Ingested the state law on restricting disposal of assets against terrorism 31/26 (42 articles), the decision 18/24 it ended (33) and the restrictive measures law 25/06 it left in force in part (20); no exemption bylaw found; norms MH-3407, search MH-3408
 - 2027-01-01 · MH-3137 · RS decision on bank licences recorded as stale from 125/26 (УО-324/26, 29. 12. 2026): its text is on no free official source; BIH-3876 and BIH-0139 say so; candidate search filed as MH-3405
 - 2027-01-01 · MH-3126 · Norms of the RS laws on scientific research (385) and on innovation (164) extracted, every article, paragraph and item linked; leads in corpus/notes/rs--education.md; candidate search filed as MH-3406.
 - 2027-01-01 · MH-3107 · Three laws on persons with mental disorders extracted in full: FBiH 221 norms, RS 234, Brčko 215 (529 more than before); their fines are now prohibitions, one per item; search filed as MH-3404
