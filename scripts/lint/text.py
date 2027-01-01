@@ -59,6 +59,9 @@ ROMAN = re.compile(r"[IVXLCDM\uA7FE]+")   # U+A7FE "ꟾ": the mark a level table
 BREAKS = set(" \n,.;:()!?\"„“”-–")
 # repetitions read on the gazette page itself (act, article, quote) -> where
 GAZETTE_CHECKED = {
+    ("canton-sarajevo/odluka-o-pedagoskim-standardima-i-normativima-za-predskolski-odgoj-i-obrazovanje", "čl. 16", "studija studija"):
+        "the gazette page of Službene novine Kantona Sarajevo 46/16 (p. 6) prints 'odgovarajućeg ekonomskog studija studija' in items 3 and 4 of "
+        "st. 7 d) (rendering of the Ministry's file, read in MH-3180)",
     ("rs/zakon-o-mjenici", "čl. 57", "ако ако"):
         "the gazette page of Službeni glasnik Republike Srpske 32/01 prints 'ако ако' (scan posted by the Ministry of Finance, Wayback Machine "
         "snapshot of 20 January 2022, read in MH-3155)",

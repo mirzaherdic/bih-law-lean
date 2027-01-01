@@ -92,6 +92,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Norms for higher education and the law on co-financing state institutions (MH-3174) | `notes/canton-sarajevo--education.md` |
 | Admission of school workers, enrolment, recognition of certificates: norms (MH-3178) | `notes/canton-sarajevo--education.md` |
 | Rulebooks on registers, accreditation and academic titles (MH-3175) | `notes/canton-sarajevo--education.md` |
+| Preschool standards (MH-3180) | `notes/canton-sarajevo--preschools.md` |
 | Police officials law (MH-197) | `notes/canton-srednjobosanski.md` |
 | Zakon o prostornom uređenju and Zakon o građenju (MH-199) | `notes/canton-srednjobosanski.md` |
 | Zakon o unutarnjim poslovima (MH-773) | `notes/canton-srednjobosanski.md` |

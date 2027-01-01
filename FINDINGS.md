@@ -47588,7 +47588,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **239** · reference to a deleted provision: **52** · repeated word: **85**
+Total: broken reference to another act: **3** · broken internal reference: **239** · reference to a deleted provision: **52** · repeated word: **86**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -47950,6 +47950,12 @@ repeated word: 1
 repeated word: 1
 
 - LINT-00207 (probable, repeated word) čl. 68: “ovog ovog”. 'ovog ovog' in čl. 68, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonSarajevoKolektivniUgovorIzmedjuVladeKantonaSarfbc670cd.lint_00207`
+
+### corpus/canton-sarajevo/odluka-o-pedagoskim-standardima-i-normativima-za-predskolski-odgoj-i-obrazovanje
+
+repeated word: 1
+
+- LINT-00611 (certain, repeated word) čl. 16: “studija studija”. 'studija studija' in čl. 16 st. 7, the same word twice in a row. Checked: the gazette page of Službene novine Kantona Sarajevo 46/16 (p. 6) prints 'odgovarajućeg ekonomskog studija studija' in items 3 and 4 of st. 7 d) (rendering of the Ministry's file, read in MH-3180). Lean: `BihLaw.Lint.Generated.CantonSarajevoOdlukaOPedagoskimStandardimaINormativimaZaPred.lint_00611`
 
 ### corpus/canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava
 

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00611",
+  "category": "repeated_word",
+  "act": "canton-sarajevo/odluka-o-pedagoskim-standardima-i-normativima-za-predskolski-odgoj-i-obrazovanje",
+  "article": "čl. 16",
+  "quote": "studija studija",
+  "target": "'studija' twice",
+  "word": "studija",
+  "paragraph": 7,
+  "offset": 2008,
+  "evidence": "'studija studija' in čl. 16 st. 7, the same word twice in a row. Checked: the gazette page of Službene novine Kantona Sarajevo 46/16 (p. 6) prints 'odgovarajućeg ekonomskog studija studija' in items 3 and 4 of st. 7 d) (rendering of the Ministry's file, read in MH-3180).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoOdlukaOPedagoskimStandardimaINormativimaZaPred.lint_00611",
+  "found_in": "MH-3180"
+ }
+]

@@ -22,11 +22,29 @@ Gap found in MH-1515. Recipe: `scripts/corpus/ks_kindergartens.py`; edit list `s
   which now reads a filter given as a list of one. 46/23: a text layer with ĉ, Ĉ, ţ, Ţ, Ċ for č, Č, ž, Ž, đ. 16/26: proper Unicode.
 - **Amendment check.** Act lists of 2020 to 50/26 (`gazette_toc.py --gazette ks`; SUBVENCION, SUFINANSIRANJ, PREDŠKOLSK; only 3/21 could not be checked): no other act.
 
+## Kanton Sarajevo: preschool standards (MH-3180)
+
+Read on 2027-01-01. Recipe: `scripts/corpus/ks_preschool_standards.py`; edit list `scripts/corpus/amendments/canton-sarajevo-odluka-o-pedagoskim-standardima-i-normativima-za-predskolski-odgoj-i-obrazovanje.json`. File URLs and SHA-256 are in `meta.json`.
+
+| Act | Gazette (Službene novine KS) | Status |
+|---|---|---|
+| Odluka o pedagoškim standardima i normativima za predškolski odgoj i obrazovanje (the Government) | 46/16 (17. 11. 2016), 12/21 (25. 3. 2021), 20/22 (19. 5. 2022), 35/24 (5. 9. 2024), 3/25 (23. 1. 2025) | **Ingested**, the four amendments applied; 25 articles |
+| Pedagoški standardi za predškolski odgoj i obrazovanje i normative prostora, opreme, i didaktičkih sredstava … | 11/03 | Ended by 46/16 čl. 24; not searched, not ingested |
+| Normativi za planiranje, projektovanje, izgradnju i namještaj ustanova za predškolsko vaspitanje i obrazovanje u SRBiH | Republički zavod za školsku izgradnju, 1978 | In use under čl. 9 st. (4) until new ones are made; not a gazette text, not searched |
+
+- **Where.** The list of regulations of the Ministry for Upbringing and Education, `https://mo.ks.gov.ba/propisi-ministarstvo`. Each file is the gazette pages with the act.
+- **Kinds of file.** 46/16 and 12/21: Type 3 fonts; the glyph table lacked eight of their drawings (bold 4, x twice, brackets, quotation mark, plus sign and slash), added from the sheet of `type3_text.py --sheet`. 20/22, 35/24 and
+  3/25: a text layer, in 35/24 with ĉ, Ĉ, ţ, Ţ, Ċ for č, Č, ž, Ž, đ.
+- **Layout.** Lists of 46/16 print labels as '(4)' three columns in and continue lines with '(1) ovog člana', so `split_articles` would take them for paragraphs; the recipe goes by the position of the label.
+- **Amendment check.** Act lists of 2016 to 51/26 (`gazette_toc.py --gazette ks`; PREDŠKOLSK, PEDAGOŠK, STANDARD, NORMATIV): the four amendments and no repeal. No list for 28/16, 29/16, 20/17, 28/17, 40/17, 28/18,
+  43/18, 8/19, 3/21; 12/21 cites the decision with 46/16 alone.
+
 ## Kanton Sarajevo: implementing acts on preschools and schools (MH-3008)
 
 Read on 2026-12-29. Titles and numbers from the inventory `documentation/tier2/mh-2791.md` and the act lists; texts from the list of regulations of the Ministry for Upbringing and Education,
 `https://mo.ks.gov.ba/propisi-ministarstvo?page=0` … `12`. Recipe: `scripts/corpus/ks_school_bylaws.py` (data: `ks_school_bylaws_data.py`; forms printed as images, transcribed:
 `scripts/corpus/transcribed/canton-sarajevo-school-bylaws-forms.txt`; edit lists: `scripts/corpus/amendments/canton-sarajevo-<slug>.json`). File URLs and SHA-256 are in each `meta.json`.
+The table shows the state of that day; the preschool standards (MH-3180) have been ingested since, section above.
 
 | Act | Gazette (Službene novine KS) | Status |
 |---|---|---|
