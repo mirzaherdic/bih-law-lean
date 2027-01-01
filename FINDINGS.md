@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1766** (cross-checked: **1766**) · Candidates: **1103** · Rejected: **877**
+Certified: **1766** (cross-checked: **1766**) · Candidates: **1105** · Rejected: **877**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -41140,6 +41140,44 @@ Law 20/24 added the 'ostala imenovana lica' to čl. 1 st. 1 and as tač. g to č
   > „nosiocima javnih funkcija“ u smislu ovog zakona smatraju se lica iz tačke a) do d) ovog člana.
 - **Canton Unsko-sanski**, Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 4 tač. g (Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658)
   > „ostalim imenovanim licima“ smatraju se lica zaposlena u institucijama iz tačke f) ovog člana imenovana u komisije ili radna tijela
+
+### BIH-4045 · Board of a health institution owned by a municipality: three members, one each for the founder, the professional staff and the cantonal ministry (FBiH Zakon o zdravstvenoj zaštiti čl. 64 st. 5) vs at least 40 % of each sex in its management (state Zakon o ravnopravnosti spolova čl. 20 st. 1, 2)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: a municipal council that appoints the board of a dom zdravlja the municipality owns. Situation: in 2027 it appoints a new board. FBiH čl. 64 st. 5 fixes three members. The state law asks for at least 40 % of each sex. Three members split 3 to 0 or 2 to 1, so the less represented sex has at most 33.3 %; five members (2 of 5) would do, but the council may not appoint five. Neither norm gives way: the state law binds legal persons owned or controlled by a canton, town or municipality and bodies of local self-government (čl. 20 st. 1), and a law of a lower order is no special or later exception to it; lex superior names the norm to apply without making the collision disappear, as in BIH-0875. The Izborni zakon čl. 2.14 st. 1 shows what is missing: for election commissions of three it accepts one third, which is why BIH-3812 was rejected; the health care law has no such rule. Čl. 64 st. 10 even asks for 'ravnopravna zastupljenost oba pola' in the boards of st. 5, without a figure. Doubts: (1) čl. 20 st. 2 literally asks 40 % of 'jedan od spolova', which any body meets; it is read, as in BIH-3811 and 3812, as the share of the less represented sex; (2) 'osigurat će i promovirati' may be read as a duty to strive, and st. 4 answers a shortfall with special measures, but st. 3 calls any shortfall discrimination; (3) the one third of the Izborni zakon might be applied by analogy; (4) st. 10 may be a looser rule of its own, met by 2 to 1, but it does not release from the state law. Related: BIH-0875 (Kanton 10 gives the same board five members). Found in MH-3118 (documentation/leads/mh-3118-health-institutions-four-cantons.md).
+
+- **Federation of BiH**, Zakon o zdravstvenoj zaštiti, čl. 64 st. 5 (Službene novine Federacije BiH 46/10, 75/13) [source](https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf)
+  > Upravni odbor zdravstvene ustanove u svojini opštine ima tri člana i čine ga predstavnici: … osnivača - jedan član; … stručnih radnika zdravstvene ustanove - jedan član; … kantonalnog ministarstva - jedan član.
+- **BiH (state)**, Zakon o ravnopravnosti spolova u Bosni i Hercegovini, čl. 20 st. 1 (Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)) [source](https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=)
+  > pravna lica koja su u vlasništvu ili pod kontrolom države, entiteta, kantona, grada ili općine … osigurat će i promovirati ravnopravnu zastupljenost spolova u upravljanju, procesu odlučivanja i predstavljanju.
+- **BiH (state)**, Zakon o ravnopravnosti spolova u Bosni i Hercegovini, čl. 20 st. 2 (Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)) [source](https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=)
+  > Ravnopravna zastupljenost spolova postoji u slučaju kada je jedan od spolova zastupljen najmanje u procentu 40% u tijelima iz stava (1) ovog člana.
+- **Federation of BiH**, Zakon o zdravstvenoj zaštiti, čl. 64 st. 8 (Službene novine Federacije BiH 46/10, 75/13) [source](https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf)
+  > Predsjednika i članove upravnog odbora zdravstvene ustanove iz stava 5. ovog člana imenuje i razrješava opštinsko vijeće, na prijedlog opštinskog načelnika.
+- **Federation of BiH**, Zakon o zdravstvenoj zaštiti, čl. 64 st. 10 (Službene novine Federacije BiH 46/10, 75/13) [source](https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf)
+  > Članstvo u upravnim odborima iz st. 2., 3., 4. i 5. ovog člana odražavaće ravnopravnu zastupljenost oba pola.
+- **BiH (state)**, Zakon o ravnopravnosti spolova u Bosni i Hercegovini, čl. 20 st. 3 (Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)) [source](https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=)
+  > Diskriminacijom po osnovu spola smatra se situacija kada ne postoji ravnopravna zastupljenost iz stava (2) ovog člana.
+
+### BIH-4046 · Board of a health institution owned by a municipality or town in the Tuzlanski kanton: three members, one each for the founder, the professional staff and the cantonal ministry (TK Zakon o zdravstvenoj zaštiti čl. 60 st. 4) vs at least 40 % of each sex in its management (state Zakon o ravnopravnosti spolova čl. 20 st. 1, 2)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the council of a municipality or town in the Tuzlanski kanton that appoints the board of a dom zdravlja it owns. Situation: in 2027 it appoints a new board. TK čl. 60 st. 4 fixes three members. The state law asks for at least 40 % of each sex. Three members split 3 to 0 or 2 to 1, so the less represented sex has at most 33.3 %. Neither norm gives way: the state law binds legal persons owned or controlled by a canton, town or municipality and bodies of local self-government (čl. 20 st. 1), and a law of a lower order is no special or later exception to it; lex superior names the norm to apply without making the collision disappear, as in BIH-0875. The Izborni zakon čl. 2.14 st. 1 shows what is missing: for election commissions of three it accepts one third, which is why BIH-3812 was rejected; the TK law has no such rule. TK čl. 60 st. 10 asks for equal representation only in the boards of st. 2 and 3: it leaves out the board of three, but a cantonal law cannot release from the state law and does not say that it does. Doubts: (1) čl. 20 st. 2 literally asks 40 % of 'jedan od spolova', which any body meets; it is read, as in BIH-3811 and 3812, as the share of the less represented sex; (2) 'osigurat će i promovirati' may be read as a duty to strive, and st. 4 answers a shortfall with special measures, but st. 3 calls any shortfall discrimination; (3) the one third of the Izborni zakon might be applied by analogy; (4) st. 10 may be read as a deliberate exception for st. 4. The same collision for the federal law is a finding of its own; the two laws agree with each other. Found in MH-3118 (documentation/leads/mh-3118-health-institutions-four-cantons.md).
+
+- **Canton Tuzlanski**, Закон о здравственој заштити Тузланског кантона, čl. 60 st. 4 (Službene novine Tuzlanskog kantona 12/25, 2/26) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf)
+  > Управни одбор здравствене установе у власништву ЈЛС има три члана и чине га представници: … оснивача - један члан, … стручних радника здравствене установе - један члан, … Министарства - један члан.
+- **BiH (state)**, Zakon o ravnopravnosti spolova u Bosni i Hercegovini, čl. 20 st. 1 (Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)) [source](https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=)
+  > pravna lica koja su u vlasništvu ili pod kontrolom države, entiteta, kantona, grada ili općine … osigurat će i promovirati ravnopravnu zastupljenost spolova u upravljanju, procesu odlučivanja i predstavljanju.
+- **BiH (state)**, Zakon o ravnopravnosti spolova u Bosni i Hercegovini, čl. 20 st. 2 (Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)) [source](https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=)
+  > Ravnopravna zastupljenost spolova postoji u slučaju kada je jedan od spolova zastupljen najmanje u procentu 40% u tijelima iz stava (1) ovog člana.
+- **Canton Tuzlanski**, Закон о здравственој заштити Тузланског кантона, čl. 60 st. 8 (Službene novine Tuzlanskog kantona 12/25, 2/26) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf)
+  > Предсједника и чланове управног одбора здравствене установе из става (4) овог члана именује и разрјешава вијеће ЈЛС, на приједлог начелника/ градоначелника.
+- **Canton Tuzlanski**, Закон о здравственој заштити Тузланског кантона, čl. 60 st. 10 (Službene novine Tuzlanskog kantona 12/25, 2/26) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf)
+  > Чланство у управним одборима из ставова (2) и (3) овог члана одражаваће равноправну заступљеност оба пола.
+- **BiH (state)**, Zakon o ravnopravnosti spolova u Bosni i Hercegovini, čl. 20 st. 3 (Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)) [source](https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=)
+  > Diskriminacijom po osnovu spola smatra se situacija kada ne postoji ravnopravna zastupljenost iz stava (2) ovog člana.
 
 ### BIH-4047 · Patient's health data asked for by the chamber without consent or court case: health workers in Županija Zapadnohercegovačka must hand it over (Zakon o zdravstvenoj zaštiti čl. 116 st. 5) vs are released from secrecy only by consent or for a prosecutor or court (FBiH Zakon o evidencijama u oblasti zdravstva čl. 63 st. 5, Zakon o pravima, obavezama i odgovornostima pacijenata čl. 28 st. 4)
 

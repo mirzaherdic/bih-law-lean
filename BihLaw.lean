@@ -19,6 +19,7 @@ import BihLaw.CollectiveDemo
 import BihLaw.Collective.BrckoStatute
 import BihLaw.Collective.CantonalConstitutions
 import BihLaw.Collective.Composition
+import BihLaw.Collective.HealthInstitutions
 import BihLaw.Collective.Medicines
 import BihLaw.Threshold
 import BihLaw.ThresholdDemo
