@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4021",
+  "title": "Applicant for free legal aid in Kanton 10 against a family member of means in the same household: not a person of poor means (čl. 14 st. 3) vs that member's income and property are left out of account (čl. 14 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Narodne novine Hercegbosanske županije 9/16",
+      "article": "čl. 14 st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf",
+      "quote": "Ne smatra se građaninom lošeg imovnog stanja osoba koja živi u zajedničkom kućanstvu sa punoljetnim članom svoje obitelji, a koji je takvog imovinskog stanja daje u mogućnosti da snosi njegove troškove odvjetmčkih usluga."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Narodne novine Hercegbosanske županije 9/16",
+      "article": "čl. 14 st. 4",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf",
+      "quote": "Kod utvrđivanja lošeg imovinskog stanja građanina iz stavka 2. ovog članka, neće se uzimati u obzir prihod i imovina članova obitelji korisnika pravne pomoći, koji sa njim žive u zajedničkom kućanstvu a protivne stranke su u postupku."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Narodne novine Hercegbosanske županije 9/16",
+      "article": "čl. 14 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf",
+      "quote": "Građaninom lošeg imovinskog stanja se, po odredbama ovog zakona, smatra osoba čija ukupna imovna primanja i prihodi po članu kućanstva ne prelaze iznos od 25% najniže prosječne isplaćene mjesečne neto plaće zaposlenih u Federaciji Bosne i Hercegovine u prethodnoj kalendarskoj godini a koja nema ni imovine iz koje se mogu podmiriti troškovi tražene pravne pomoći."
+    }
+  ],
+  "explanation": "Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md). Addressee: the director of the legal aid institute, who decides the application. Witness: a wife without income or property sues for divorce; she still lives with her husband, the opposing party, who could pay a lawyer. By st. 3 she is not a person of poor means because of what he owns; by st. 4 his income and property may not be taken into account, so she meets st. 2. The conditions cross: st. 3 also covers members who are not opponents, st. 4 also opponents of modest means, such as those whose income only raises the average per member. Discovery schedule k10-zpbpp-14 finds the collision and no priority rule between the two. Doubts: (1) st. 4 can be taken as the exception to st. 3 as well, which is what it is for, since counting an opponent's wealth defeats the aid; but it names only st. 2, and no clause extends it; (2) st. 3 can be read as resting on a duty of the member to support the applicant, which an opponent would not fulfil; the text asks only whether the member is able to pay. If (1) is right the pair is settled and is to be rejected. Severity high: divorce and maintenance cases between people who still share a home.",
+  "found_in": "MH-2951",
+  "found_at": "2027-01-01"
+}

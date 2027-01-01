@@ -20631,6 +20631,126 @@
       }
     },
     {
+      "schedule": "k10-zpbpp-14",
+      "pair": [
+        "čl. 14 st. 3",
+        "čl. 14 st. 4"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "memberHasMeans": true,
+          "memberIsOpponent": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Zpbpp14",
+        "theorem": "BihLaw.Discovery.K10Zpbpp14.genuine_c14_3_c14_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4021",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton 10 law on free legal aid (9/16) čl. 14 st. 3, 4: čl. 14 st. 3 and čl. 14 st. 4 both apply at  (memberHasMeans = true, memberIsOpponent = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o pružanju besplatne pravne pomoći",
+            "gazette": "Narodne novine Hercegbosanske županije 9/16",
+            "article": "čl. 14 st. 3",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf",
+            "quote": "Ne smatra se građaninom lošeg imovnog stanja osoba koja živi u zajedničkom kućanstvu sa punoljetnim članom svoje obitelji, a koji je takvog imovinskog stanja daje u mogućnosti da snosi njegove troškove odvjetmčkih usluga"
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o pružanju besplatne pravne pomoći",
+            "gazette": "Narodne novine Hercegbosanske županije 9/16",
+            "article": "čl. 14 st. 4",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf",
+            "quote": "neće se uzimati u obzir prihod i imovina članova obitelji korisnika pravne pomoći, koji sa njim žive u zajedničkom kućanstvu a protivne stranke su u postupku"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-zpbpp-14: at  (memberHasMeans = true, memberIsOpponent = true) both čl. 14 st. 3 and čl. 14 st. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Both paragraphs speak of the same family member, an adult of the household. St. 3 makes that member's means a bar; st. 4 takes the income and property of a member who is the opposing party out of account when poor means are established. St. 4 refers to the citizen of st. 2, the person whose poor means are to be established; st. 3 speaks of the same status. Whether st. 4 is meant as the exception to st. 3 as well is left to the finding: no clause says so. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-zpbpp-22",
+      "pair": [
+        "čl. 22",
+        "čl. 24"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "meansImproved": true,
+          "lostCase": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Zpbpp22",
+        "theorem": "BihLaw.Discovery.K10Zpbpp22.genuine_c22_c24"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4024",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton 10 law on free legal aid čl. 22, čl. 24: čl. 22 and čl. 24 both apply at  (meansImproved = true, lostCase = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o pružanju besplatne pravne pomoći",
+            "gazette": "Narodne novine Hercegbosanske županije 9/16",
+            "article": "čl. 22",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf",
+            "quote": "utvrdi da su se financijske prilike korisnika ili članova njegovog obiteljskog kućanstva bitno izmijenile tako da je isti u mogućnosti potpuno ili djelomično vratiti troškove za pruženu pravnu pomoć, korisnik je dužan vratiti u proračun Županije sredstva utrošena na pružanje pravne pomoći"
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o pružanju besplatne pravne pomoći",
+            "gazette": "Narodne novine Hercegbosanske županije 9/16",
+            "article": "čl. 24",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf",
+            "quote": "Kada korisnik izgubi spor za čije vođenje mu je odobrena besplatna pravna pomoć, nije dužan nadoknaditi troškove pravne pomoći"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-zpbpp-22: at  (meansImproved = true, lostCase = true) both čl. 22 and čl. 24 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The first ground of the duty to repay, cancellation for abuse, has the same outcome and is left out of the grid: the same collision arises when the user then loses the case. 'Nije dužan' frees from the duty; entered as the outcome opposed to 'dužan vratiti'. 'Troškove pravne pomoći' and 'sredstva utrošena na pružanje pravne pomoći' are read as the same expense: the next-door article counts both by the lawyers' tariff. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "k10-zps-101",
       "pair": [
         "čl. 101 st. 2 row 2",
@@ -33012,6 +33132,66 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-zop-16: at vrijednost predmeta ugovora = 0 fening (movable = true) both čl. 16 st. 2 and čl. 16 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 16 st. 3 is strictly narrower): not a candidate. Readings taken as input: 'ne prelazi iznos od 5.000,00 KM' is at most 5.000 KM (le), counted in fening. St. 2 orders the opinion for every contract it lists; st. 3 says for some 'ugovora iz stavka (2)' that it is not obligatory. The two outcomes exclude each other, so their overlap is a raw collision; st. 3 is the narrower rule and names st. 2. Not modelled: čl. 16 st. 4 (time limits of another duty (the office gives the opinion); 'posebno složeni slučajevi' is an open term).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zp-zpbpp-20",
+      "pair": [
+        "čl. 20 st. 1",
+        "čl. 22"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "meansImproved": true,
+          "lostCase": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpZpbpp20",
+        "theorem": "BihLaw.Discovery.ZpZpbpp20.genuine_c20_1_c22"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4023",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Županija Posavska law on free legal aid čl. 20 st. 1, čl. 22: čl. 20 st. 1 and čl. 22 both apply at  (meansImproved = true, lostCase = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o pružanju besplatne pravne pomoći",
+            "gazette": "Narodne novine Županije Posavske 6/20",
+            "article": "čl. 20 st. 1",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "utvrdi da su se financijske prilike korisnika ili članova njegovog obiteljskog kućanstva bitno izmijenile tako da je isti u mogućnosti potpuno ili djelomično vratiti troškove za pruženu pravnu pomoć, korisnik je dužan vratiti u proračun Županije sredstva utrošena na pružanje pravne pomoći"
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o pružanju besplatne pravne pomoći",
+            "gazette": "Narodne novine Županije Posavske 6/20",
+            "article": "čl. 22",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "Kada korisnik izgubi spor za čije vođenje mu je odobrena besplatna pravna pomoć, nije dužan nadoknaditi troškove pravne pomoći"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-zpbpp-20: at  (meansImproved = true, lostCase = true) both čl. 20 st. 1 and čl. 22 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The first ground of the duty to repay, cancellation for abuse, has the same outcome and is left out of the grid: the same collision arises when the user then loses the case. 'Nije dužan' frees from the duty; entered as the outcome opposed to 'dužan vratiti'. 'Troškove pravne pomoći' and 'sredstva utrošena na pružanje pravne pomoći' are read as the same expense: the next-door article counts both by the lawyers' tariff. Not modelled: .",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }

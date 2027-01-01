@@ -1,0 +1,90 @@
+{
+ "act_dir": "canton-posavski/zakon-o-pruzanju-besplatne-pravne-pomoci",
+ "act": "Zakon o pružanju besplatne pravne pomoći",
+ "jurisdiction": "canton-posavski",
+ "canton_name": "Posavski",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Posavske 6/20",
+ "version": "as published in 6/20; no amending act found",
+ "id": "zp-zpbpp-20",
+ "module": "ZpZpbpp20",
+ "title": "Županija Posavska law on free legal aid čl. 20 st. 1, čl. 22: whether the user repays the cost of the aid",
+ "situation": {
+  "name": "AidedUser",
+  "doc": "A user of approved free legal aid, by whether the user's means have improved enough to repay and whether the user lost the case."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "meansImproved",
+   "kind": "bool",
+   "name": "bitno izmijenjene financijske prilike",
+   "evidence": {
+    "article": "čl. 20 st. 1",
+    "quote": "utvrdi da su se financijske prilike korisnika ili članova njegovog obiteljskog kućanstva bitno izmijenile tako da je isti u mogućnosti potpuno ili djelomično vratiti troškove za pruženu pravnu pomoć, korisnik je dužan vratiti u proračun Županije sredstva utrošena na pružanje pravne pomoći"
+   }
+  },
+  {
+   "field": "lostCase",
+   "kind": "bool",
+   "name": "izgubljen spor",
+   "evidence": {
+    "article": "čl. 22",
+    "quote": "Kada korisnik izgubi spor za čije vođenje mu je odobrena besplatna pravna pomoć, nije dužan nadoknaditi troškove pravne pomoći"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Repayment",
+  "doc": "whether the cost of the legal aid is repaid",
+  "values": [
+   {
+    "ctor": "repays",
+    "label": "korisnik je dužan vratiti"
+   },
+   {
+    "ctor": "free",
+    "label": "nije dužan nadoknaditi"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "cite": "čl. 20 st. 1",
+   "norm": "canton-posavski/zakon-o-pruzanju-besplatne-pravne-pomoci#cl-20-1",
+   "given": [
+    [
+     "meansImproved",
+     true,
+     "bitno izmijenile"
+    ]
+   ],
+   "when": [],
+   "out": "repays",
+   "evidence": "utvrdi da su se financijske prilike korisnika ili članova njegovog obiteljskog kućanstva bitno izmijenile tako da je isti u mogućnosti potpuno ili djelomično vratiti troškove za pruženu pravnu pomoć, korisnik je dužan vratiti u proračun Županije sredstva utrošena na pružanje pravne pomoći"
+  },
+  {
+   "cite": "čl. 22",
+   "norm": "canton-posavski/zakon-o-pruzanju-besplatne-pravne-pomoci#cl-22",
+   "given": [
+    [
+     "lostCase",
+     true,
+     "Kada korisnik izgubi spor"
+    ]
+   ],
+   "when": [],
+   "out": "free",
+   "evidence": "Kada korisnik izgubi spor za čije vođenje mu je odobrena besplatna pravna pomoć, nije dužan nadoknaditi troškove pravne pomoći"
+  }
+ ],
+ "readings": [
+  "The first ground of the duty to repay, cancellation for abuse, has the same outcome and is left out of the grid: the same collision arises when the user then loses the case.",
+  "'Nije dužan' frees from the duty; entered as the outcome opposed to 'dužan vratiti'. 'Troškove pravne pomoći' and 'sredstva utrošena na pružanje pravne pomoći' are read as the same expense: the next-door article counts both by the lawyers' tariff."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": [],
+ "no_domain_why": "A user who neither lost nor came into means falls under other articles (costs awarded on success, or no repayment at all); the two articles claim no common domain."
+}

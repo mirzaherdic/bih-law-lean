@@ -1,0 +1,209 @@
+{
+ "issue": "MH-2951",
+ "kind": "sweep",
+ "title": "Laws on free legal aid of Županija Posavska and Kanton 10 and their rulebooks, within themselves and against the FBiH procedure, juvenile and advocacy laws",
+ "date": "2027-01-01",
+ "acts": [
+  {
+   "dir": "canton-posavski/zakon-o-pruzanju-besplatne-pravne-pomoci",
+   "fingerprint": "6ba5d64148667135a5e0ee0bc2125a0f57efc7378130a53b53e7017cb510f39a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/pravilnik-o-nacinu-vodjenja-i-sadrzaju-evidencije-o-pruzenoj-pravnoj-pomoci",
+   "fingerprint": "3a7b364aa326407a1588c5e6db027b14b53847fca14ecdc5c7990eb993bbae45",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-pruzanju-besplatne-pravne-pomoci",
+   "fingerprint": "566b1cf8b128a6d0f3d0397ea9d83dd0a0295b50edfbf36714f13b63d158c01b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/pravilnik-o-obrascima-nacinu-vodjenja-i-sadrzaju-evidencija-o-pruzenoj-besplatnoj-pravnoj-pomoci",
+   "fingerprint": "253dd281ce5f863cf0c791c2e164f6305b4af70182fa00424ea487179eeeea0f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "both laws and both rulebooks, whole, with the forms in the corpus",
+     "against the articles of the FBiH procedure, juvenile, advocacy and administrative procedure laws listed in the leads file"
+    ],
+    "note": "Every article of the four acts read. The federal laws were searched by word and only the listed articles read. Pairs dropped are in the leads file with the reason. Forms 5 to 18 of the Kanton 10 rulebook are not in the corpus and were not searched. Not compared with a cantonal law on court fees: none is in the corpus.",
+    "evidence": [
+     "documentation/leads/mh-2951-free-legal-aid-posavina-k10.md"
+    ],
+    "findings": [
+     "BIH-4017",
+     "BIH-4018",
+     "BIH-4019",
+     "BIH-4020"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "Kanton 10 law čl. 14 st. 3, 4",
+     "Posavska law čl. 20 st. 1, 22",
+     "Kanton 10 law čl. 22, 24"
+    ],
+    "note": "Three schedules with yes/no features; each finds one collision that no priority rule settles. Gaps not searched: these articles claim no common domain.",
+    "evidence": [
+     "scripts/discovery/schedules/k10-zpbpp-14.json",
+     "scripts/discovery/schedules/zp-zpbpp-20.json",
+     "scripts/discovery/schedules/k10-zpbpp-22.json",
+     "BihLaw/Discovery/K10Zpbpp14.lean",
+     "BihLaw/Discovery/ZpZpbpp20.lean",
+     "BihLaw/Discovery/K10Zpbpp22.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only k10-zpbpp-14 zp-zpbpp-20 k10-zpbpp-22"
+    ],
+    "findings": [
+     "BIH-4021",
+     "BIH-4023",
+     "BIH-4024"
+    ],
+    "acts": [
+     "canton-posavski/zakon-o-pruzanju-besplatne-pravne-pomoci",
+     "canton-10/zakon-o-pruzanju-besplatne-pravne-pomoci"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "comparisons across two acts",
+     "who is a user and who has a status: Posavska čl. 9, 11; Kanton 10 čl. 9, 12"
+    ],
+    "note": "One schedule takes one act. The lists of persons are alternatives that all give the same right, so there are no two outcomes to compare; they were read by hand.",
+    "evidence": [
+     "documentation/leads/mh-2951-free-legal-aid-posavina-k10.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Posavska law čl. 13 st. 1 (30 % of the average net pay)",
+     "Kanton 10 law čl. 14 st. 2 (25 %)"
+    ],
+    "note": "The limit is a share of a figure published each year, not a constant; each law has one limit and its forms repeat it (read by hand).",
+    "acts": [
+     "canton-posavski/zakon-o-pruzanju-besplatne-pravne-pomoci",
+     "canton-10/zakon-o-pruzanju-besplatne-pravne-pomoci"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "Otherwise only single periods (8, 15, 30 days) that sort no cases; the rulebooks hold no thresholds. Periods were compared with the ZUP by hand under semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "both laws and both rulebooks, whole, with the forms in the corpus"
+    ],
+    "note": "Read for conditions that cannot hold together. Posavska čl. 28 st. 2 ('osim ako … nije') is ordinary usage for 'unless'; Kanton 10 čl. 14 st. 3 keeps cases beside st. 2.",
+    "evidence": [
+     "documentation/leads/mh-2951-free-legal-aid-posavina-k10.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "both laws and both rulebooks, whole, with the forms in the corpus"
+    ],
+    "note": "Posavska čl. 12 wants proof of status from the institute itself. No other duty found that cannot be met.",
+    "evidence": [
+     "documentation/leads/mh-2951-free-legal-aid-posavina-k10.md"
+    ],
+    "findings": [
+     "BIH-4022"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "both laws and both rulebooks, whole, with the forms in the corpus"
+    ],
+    "note": "16 definitions, 11 aliases, 7 uses, one circle: 'pravni zastupnik' in Posavska čl. 24 is a short name that contains itself, harmless. Same-scope pairs: 'korisnik' (čl. 3 c and 9 in both laws) is defined by the approval and by the group of persons, which add up; 'pravni zastupnik' (Posavska čl. 3 g, 24) agree. Poor means (Posavska čl. 3 d, 13; Kanton 10 čl. 3 d, 14), not paired by the tool: meaning and measure, see the leads file.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-posavski/zakon-o-pruzanju-besplatne-pravne-pomoci corpus/canton-posavski/pravilnik-o-nacinu-vodjenja-i-sadrzaju-evidencije-o-pruzenoj-pravnoj-pomoci corpus/canton-10/zakon-o-pruzanju-besplatne-pravne-pomoci corpus/canton-10/pravilnik-o-obrascima-nacinu-vodjenja-i-sadrzaju-evidencija-o-pruzenoj-besplatnoj-pravnoj-pomoci"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2951-free-legal-aid-posavina-k10.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "both laws and both rulebooks, whole, with the forms in the corpus"
+    ],
+    "note": "Looked at the appeal of a refused applicant, who is not a 'korisnik' by the definition: the ZUP gives the appeal. Proceedings before the constitutional courts and the European Court, missing from čl. 6, are covered by Posavska čl. 18 st. 2 and Kanton 10 čl. 20 st. 2.",
+    "evidence": [
+     "documentation/leads/mh-2951-free-legal-aid-posavina-k10.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "both laws and both rulebooks, whole, with the forms in the corpus"
+    ],
+    "note": "One version of each act, no later dates of application. Posavska čl. 45 ends the earlier law; Kanton 10 repeals none. The ban of ZUP čl. 158 st. 4 is from 61/22, later than all four acts; they still govern beside it, and between two legal orders the date settles nothing.",
+    "evidence": [
+     "documentation/leads/mh-2951-free-legal-aid-posavina-k10.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No quotas, shares or composition rules."
+   }
+  ]
+ }
+}

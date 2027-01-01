@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1766** (cross-checked: **1766**) · Candidates: **1145** · Rejected: **877**
+Certified: **1766** (cross-checked: **1766**) · Candidates: **1153** · Rejected: **877**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -30771,6 +30771,19 @@ An official's yearly declaration for 2023 was due by 31 January 2024 (čl. 10 in
 - **BiH (state)**, Konvencija za zaštitu ljudskih prava i osnovnih sloboda, čl. 7 st. 1 (Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation) [source](https://www.echr.coe.int/documents/d/echr/Convention_BOS)
   > Isto tako, izrečena kazna neće biti teža od one koja se primjenjivala u vrijeme izvršenja krivičnog djela.
 
+### BIH-4021 · Applicant for free legal aid in Kanton 10 against a family member of means in the same household: not a person of poor means (čl. 14 st. 3) vs that member's income and property are left out of account (čl. 14 st. 4)
+
+Severity: high · Kind: duty conflict · Scope: intra act
+
+Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md). Addressee: the director of the legal aid institute, who decides the application. Witness: a wife without income or property sues for divorce; she still lives with her husband, the opposing party, who could pay a lawyer. By st. 3 she is not a person of poor means because of what he owns; by st. 4 his income and property may not be taken into account, so she meets st. 2. The conditions cross: st. 3 also covers members who are not opponents, st. 4 also opponents of modest means, such as those whose income only raises the average per member. Discovery schedule k10-zpbpp-14 finds the collision and no priority rule between the two. Doubts: (1) st. 4 can be taken as the exception to st. 3 as well, which is what it is for, since counting an opponent's wealth defeats the aid; but it names only st. 2, and no clause extends it; (2) st. 3 can be read as resting on a duty of the member to support the applicant, which an opponent would not fulfil; the text asks only whether the member is able to pay. If (1) is right the pair is settled and is to be rejected. Severity high: divorce and maintenance cases between people who still share a home.
+
+- **Canton 10**, Zakon o pružanju besplatne pravne pomoći, čl. 14 st. 3 (Narodne novine Hercegbosanske županije 9/16) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf)
+  > Ne smatra se građaninom lošeg imovnog stanja osoba koja živi u zajedničkom kućanstvu sa punoljetnim članom svoje obitelji, a koji je takvog imovinskog stanja daje u mogućnosti da snosi njegove troškove odvjetmčkih usluga.
+- **Canton 10**, Zakon o pružanju besplatne pravne pomoći, čl. 14 st. 4 (Narodne novine Hercegbosanske županije 9/16) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf)
+  > Kod utvrđivanja lošeg imovinskog stanja građanina iz stavka 2. ovog članka, neće se uzimati u obzir prihod i imovina članova obitelji korisnika pravne pomoći, koji sa njim žive u zajedničkom kućanstvu a protivne stranke su u postupku.
+- **Canton 10**, Zakon o pružanju besplatne pravne pomoći, čl. 14 st. 2 (Narodne novine Hercegbosanske županije 9/16) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf)
+  > Građaninom lošeg imovinskog stanja se, po odredbama ovog zakona, smatra osoba čija ukupna imovna primanja i prihodi po članu kućanstva ne prelaze iznos od 25% najniže prosječne isplaćene mjesečne neto plaće zaposlenih u Federaciji Bosne i Hercegovine u prethodnoj kalendarskoj godini a koja nema ni imovine iz koje se mogu podmiriti troškovi tražene pravne pomoći.
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -41140,6 +41153,143 @@ Law 20/24 added the 'ostala imenovana lica' to čl. 1 st. 1 and as tač. g to č
   > „nosiocima javnih funkcija“ u smislu ovog zakona smatraju se lica iz tačke a) do d) ovog člana.
 - **Canton Unsko-sanski**, Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 4 tač. g (Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658)
   > „ostalim imenovanim licima“ smatraju se lica zaposlena u institucijama iz tačke f) ovog člana imenovana u komisije ili radna tijela
+
+### BIH-4017 · Application for free legal aid in Županija Posavska by an unemployed person: a certificate of the employment service is enclosed (Pravilnik 1/22 Obrazac 2, zakon 6/20 čl. 15 st. 1) vs a party may not be required to obtain public documents on facts in official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md). Same family as BIH-1575 and BIH-1191. Addressees: the cantonal legal aid institute, which decides by a ruling under the ZUP (čl. 17 st. 1), and the applicant. The law has the application filed with the proofs enclosed, on the prescribed form; the form for persons of poor means lists the employment service's certificate that the applicant is unemployed. The ZUP forbids the body to require a party to obtain such certificates and has it obtain the data itself. Witness: an unemployed person on the service's records, who holds no certificate, applies. Official records: the services keep records of the unemployed (employment law čl. 14), called official in čl. 11, and give cantonal bodies the data on request (čl. 16). Priority: two legal orders; the ZUP gives way only to a special federal law (čl. 2), and cantonal rules must conform to it (čl. 1 st. 2). Doubts: (1) the form can be read as a list of what the file may hold, which the institute completes itself: čl. 16 st. 2 lets it ask other bodies for data, but to check the statement on property, not in place of the proofs; then nothing collides; (2) an applicant who already holds the certificate obtains nothing new; (3) the employment service must be an institution with public powers (ZUP čl. 1 st. 3). The same form also asks for the household list certified by the municipality and the certificates for unemployed members of the household; not formalized separately. The ZUP text is an unofficial consolidation; the ban was written by 61/22, after the cantonal law.
+
+- **Canton Posavski**, Pravilnik o načinu vođenja i sadržaju evidencije o pruženoj pravnoj pomoći, Obrazac 2 (Narodne novine Županije Posavske 1/22) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2022/Narodne novine ŽP br. 1._  .pdf))
+  > 5. Uvjerenje službe za upošljavanje da se radi o neuposlenoj osobi izdano od
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 158 st. 4 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti.
+- **Canton Posavski**, Zakon o pružanju besplatne pravne pomoći, čl. 15 st. 1 (Narodne novine Županije Posavske 6/20) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf))
+  > Zahtjev za pružanje besplatne pravne pomoći, uz priložene dokaze o ispunjavanju uvjeta propisanih ovim zakonom, podnosi se Zavodu na obrascu kojeg propisuje ministar.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 14 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 1 st. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu.
+- **Federation of BiH**, Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba, čl. 14 (Službene novine Federacije BiH 41/01, 22/05, 9/08) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf)
+  > U službi za zapošljavanje vode se neophodne evidencije:
+- **Federation of BiH**, Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba, čl. 11 (Službene novine Federacije BiH 41/01, 22/05, 9/08) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf)
+  > razmjenjivati informacije o kojima vode službene evidenciju
+- **Federation of BiH**, Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba, čl. 16 (Službene novine Federacije BiH 41/01, 22/05, 9/08) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf)
+  > Na zahtjev nadležnih tijela Federacije odnosno kantona, služba za zapošljavanje dostavlja podatke o kojima vodi evidencije.
+
+### BIH-4018 · Application for free legal aid in Kanton 10 by an unemployed person: a certificate of the employment service is enclosed (Pravilnik 4/17 Obrazac 2, zakon 9/16 čl. 17 st. 1) vs a party may not be required to obtain public documents on facts in official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md). Same family as BIH-1575 and BIH-1191. Addressees: the cantonal legal aid institute, which decides by a ruling under the ZUP (čl. 19 st. 1), and the applicant. The law has the application filed with the proofs enclosed, on the prescribed form; the form for persons of poor means lists the employment service's certificate that the applicant is unemployed. The ZUP forbids the body to require a party to obtain such certificates and has it obtain the data itself. Witness: an unemployed person on the service's records, who holds no certificate, applies. Official records: the services keep records of the unemployed (employment law čl. 14), called official in čl. 11, and give cantonal bodies the data on request (čl. 16). Priority: two legal orders; the ZUP gives way only to a special federal law (čl. 2), and cantonal rules must conform to it (čl. 1 st. 2). Doubts: (1) the form can be read as a list of what the file may hold, which the institute completes itself: čl. 18 st. 2 lets it ask other bodies for data, but to check the statement on property, not in place of the proofs; then nothing collides; (2) an applicant who already holds the certificate obtains nothing new; (3) the employment service must be an institution with public powers (ZUP čl. 1 st. 3). The same form also asks for the household list certified by the municipality and the certificates for unemployed members of the household; not formalized separately. The ZUP text is an unofficial consolidation; the ban was written by 61/22, after the cantonal law.
+
+- **Canton 10**, Pravilnik o obrascima, načinu vođenja i sadržaju evidencija o pruženoj besplatnoj pravnoj pomoći, Obrazac 2 (Narodne novine Hercegbosanske županije 4/17) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2017/narodne%20novine%204.pdf)
+  > 5. Uvjerenje Službe za zapošljavanje da sam nezaposleno lice, izdato od
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 158 st. 4 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti.
+- **Canton 10**, Zakon o pružanju besplatne pravne pomoći, čl. 17 st. 1 (Narodne novine Hercegbosanske županije 9/16) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf)
+  > Zahtjev za pružanje besplatne pravne pomoći, uz priložene dokaze o ispunjavanju uvjeta propisanih ovim zakonom, podnosi se nadležnom tijelu na obrascu koji propisuje ministar pravosuđa.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 14 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 1 st. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu.
+- **Federation of BiH**, Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba, čl. 14 (Službene novine Federacije BiH 41/01, 22/05, 9/08) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf)
+  > U službi za zapošljavanje vode se neophodne evidencije:
+- **Federation of BiH**, Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba, čl. 11 (Službene novine Federacije BiH 41/01, 22/05, 9/08) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf)
+  > razmjenjivati informacije o kojima vode službene evidenciju
+- **Federation of BiH**, Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba, čl. 16 (Službene novine Federacije BiH 41/01, 22/05, 9/08) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf)
+  > Na zahtjev nadležnih tijela Federacije odnosno kantona, služba za zapošljavanje dostavlja podatke o kojima vodi evidencije.
+
+### BIH-4019 · Appeal against the ruling on free legal aid in Županija Posavska: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs eight days (Zakon o pružanju besplatne pravne pomoći čl. 17 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md). The question of BIH-0381 and BIH-0606; see docs/method/conflicts.md, 'Another appeal period in a cantonal law'. Addressee: the minister of justice, who decides the appeal. Witness: the refusal is delivered on day 0 and the applicant appeals on day 10: late under the cantonal law, in time under the ZUP. Whole doubt: whether 'zakonom' in ZUP čl. 227 st. 1 includes a cantonal law. For: čl. 222 st. 2; 48/99 added 'federalnim' to čl. 2 and 3 but not here. Against: čl. 2 allows departures only by a special federal law, and čl. 1 st. 2. If it does, the express clause settles the pair and the finding is to be rejected; if not, the conflict is genuine. The cantonal law has the ruling made under the ZUP itself but sets the period in the next paragraph, which fits either reading. Not for a certify batch until a judgment or a lawyer's reading decides the question. The article gives the appeal to the 'korisnik', by the definitions a person whose aid was approved; here it is read as the party, otherwise a refused applicant has the 15 days of the ZUP.
+
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 227 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno.
+- **Canton Posavski**, Zakon o pružanju besplatne pravne pomoći, čl. 17 st. 2 (Narodne novine Županije Posavske 6/20) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf))
+  > Protiv rješenja iz stavka (1) ovog članka korisnik ima pravo izjaviti žalbu u roku od osam dana od prijema rješenja.
+- **Canton Posavski**, Zakon o pružanju besplatne pravne pomoći, čl. 17 st. 1 (Narodne novine Županije Posavske 6/20) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf))
+  > u skladu s odredbama Zakona o upravnom postupku Federacije Bosne i Hercegovine
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 1 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi (u daljnjem tekstu: organi) kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 1 st. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 222 st. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti.
+
+### BIH-4020 · Appeal against the ruling on free legal aid in Kanton 10: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs eight days (Zakon o pružanju besplatne pravne pomoći čl. 19 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md). The question of BIH-0381 and BIH-0606; see docs/method/conflicts.md, 'Another appeal period in a cantonal law'. Addressee: the minister of justice, who decides the appeal. Witness: the refusal is delivered on day 0 and the applicant appeals on day 10: late under the cantonal law, in time under the ZUP. Whole doubt: whether 'zakonom' in ZUP čl. 227 st. 1 includes a cantonal law. For: čl. 222 st. 2; 48/99 added 'federalnim' to čl. 2 and 3 but not here. Against: čl. 2 allows departures only by a special federal law, and čl. 1 st. 2. If it does, the express clause settles the pair and the finding is to be rejected; if not, the conflict is genuine. The cantonal law has the ruling made under the ZUP itself but sets the period in the next paragraph, which fits either reading. Not for a certify batch until a judgment or a lawyer's reading decides the question. The article gives the appeal to the 'korisnik', by the definitions a person whose aid was approved; here it is read as the party, otherwise a refused applicant has the 15 days of the ZUP.
+
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 227 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno.
+- **Canton 10**, Zakon o pružanju besplatne pravne pomoći, čl. 19 st. 2 (Narodne novine Hercegbosanske županije 9/16) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf)
+  > Protiv rješenja iz stavka (1) ovog članka korisnik ima pravo uložiti žalbu u roku od osam dana od dana prijema rješenja.
+- **Canton 10**, Zakon o pružanju besplatne pravne pomoći, čl. 19 st. 1 (Narodne novine Hercegbosanske županije 9/16) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf)
+  > sukladno odredbama federalnog zakona kojim se regulira upravni postupak
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 1 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi (u daljnjem tekstu: organi) kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 1 st. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 222 st. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti.
+
+### BIH-4022 · Proof of status for free legal aid in Županija Posavska: only by documents issued by the legal aid institute itself (čl. 12), enclosed with the application to it (čl. 15 st. 1), though other bodies establish those statuses
+
+Severity: medium · Kind: impossible duty · Scope: intra act
+
+Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md). Addressee: an applicant who relies on a status of čl. 11 st. 1. Witness: an unemployed person, registered with the employment service, applies. Čl. 12 wants a document issued by the Zavod by which the status was established. Čl. 3 tač. f makes 'Zavod' the legal aid institute. The act gives the institute only the giving of legal aid (čl. 37) and the finding of poor means (čl. 11 st. 2), no power to establish or certify unemployment, a pension, legal incapacity or a child's age. So no such document exists when the application with its proofs is filed. For refugees, stateless persons and victims of trafficking čl. 15 st. 4 has documents of the competent body and is the special rule; they are outside the witness. Doubts: (1) 'od Zavoda' is most likely a slip for 'nadležnog tijela', the words of Kanton 10 čl. 13 ('od mjerodavnog organa') and of the rulebook's Obrazac 1, which asks for a certificate of the competent body; read so, nothing is wrong; (2) nothing says in so many words that the institute may not issue a paper on a status it has checked; a certifying session must source that it cannot; (3) the article may be a rule of evidence for the institute, not a duty of the applicant. The rulebook's different answer is part of this defect and not recorded as a conflict of its own.
+
+- Duty: Zakon o pružanju besplatne pravne pomoći, čl. 12
+- Situation in its scope: An unemployed person registered with the employment service applies for free legal aid on the ground of that status (čl. 11 st. 1 tač. e).
+- Why it cannot be met: The proof has to be a document of the legal aid institute by which the status was established, enclosed with the application; the institute establishes no such status and the act gives it no power to, so at the time of the application no such document exists.
+
+- **Canton Posavski**, Zakon o pružanju besplatne pravne pomoći, čl. 12 (Narodne novine Županije Posavske 6/20) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf))
+  > Status osoba iz članka 11. stavak (1) ovog Zakona dokazuje se odgovarajućim ispravama izdanim od Zavoda kojima je utvrđen status te osobe.
+- **Canton Posavski**, Zakon o pružanju besplatne pravne pomoći, čl. 3 tač. f (Narodne novine Županije Posavske 6/20) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf))
+  > Županijski zavod za pružanje pravne pomoći (u daljnjem tekstu: Zavod)
+- **Canton Posavski**, Zakon o pružanju besplatne pravne pomoći, čl. 11 st. 1 tač. e (Narodne novine Županije Posavske 6/20) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf))
+  > nezaposlena osoba
+- **Canton Posavski**, Zakon o pružanju besplatne pravne pomoći, čl. 15 st. 1 (Narodne novine Županije Posavske 6/20) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf))
+  > Zahtjev za pružanje besplatne pravne pomoći, uz priložene dokaze o ispunjavanju uvjeta propisanih ovim zakonom, podnosi se Zavodu na obrascu kojeg propisuje ministar.
+- **Canton Posavski**, Zakon o pružanju besplatne pravne pomoći, čl. 37 (Narodne novine Županije Posavske 6/20) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf))
+  > Zavod osigurava pružanje besplatne pravne pomoći na način i pod uvjetima utvrđenim ovim Zakonom.
+- **Canton Posavski**, Pravilnik o načinu vođenja i sadržaju evidencije o pruženoj pravnoj pomoći, Obrazac 1 (Narodne novine Županije Posavske 1/22) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2022/Narodne novine ŽP br. 1._  .pdf))
+  > 1. Uvjerenje broj: od … (nadležno tijelo i datum)
+
+### BIH-4023 · User of free legal aid in Županija Posavska whose means improved and who then loses the case: pays back the cost of the aid (čl. 20 st. 1) vs is not obliged to (čl. 22)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md). Addressees: the user of approved aid and the institute that asks for the money. Witness: during a civil case the user's means improve so much that the user can pay back the cost of the aid; the case is then lost. čl. 20 st. 1 orders the cost paid back into the canton's budget; čl. 22 says that a user who loses the case for which aid was approved is not obliged to. The same arises when the aid was cancelled for abuse and the user loses. The conditions cross: one says nothing of the outcome, the other nothing of means or abuse. Discovery schedule zp-zpbpp-20 finds the collision and no priority rule between the two. Both articles are read as speaking of one expense; the article on calculation counts it by the lawyers' tariff. Doubts: (1) the two articles may be meant for different grounds: čl. 22 as the counterpart of the article on costs awarded to a user who wins, so that losing alone gives no duty, while the duty from improved means or abuse stays; that is a sensible reading, but no clause says it; (2) where aid was cancelled for abuse, the case may no longer be one 'za čije vođenje mu je odobrena' aid; that does not reach the witness, whose aid was not cancelled. If (1) is right nothing collides.
+
+- **Canton Posavski**, Zakon o pružanju besplatne pravne pomoći, čl. 20 st. 1 (Narodne novine Županije Posavske 6/20) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf))
+  > Kada se u tijeku postupka donese rješenje o otkazivanju besplatne pravne pomoći zbog zloupotrebe prava na besplatnu pravnu pomoć ili se utvrdi da su se financijske prilike korisnika ili članova njegovog obiteljskog kućanstva bitno izmijenile tako da je isti u mogućnosti potpuno ili djelomično vratiti troškove za pruženu pravnu pomoć, korisnik je dužan vratiti u proračun Županije sredstva utrošena na pružanje pravne pomoći
+- **Canton Posavski**, Zakon o pružanju besplatne pravne pomoći, čl. 22 (Narodne novine Županije Posavske 6/20) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf))
+  > Kada korisnik izgubi spor za čije vođenje mu je odobrena besplatna pravna pomoć, nije dužan nadoknaditi troškove pravne pomoći
+
+### BIH-4024 · User of free legal aid in Kanton 10 whose means improved and who then loses the case: pays back the cost of the aid (čl. 22) vs is not obliged to (čl. 24)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md). Addressees: the user of approved aid and the institute that asks for the money. Witness: during a civil case the user's means improve so much that the user can pay back the cost of the aid; the case is then lost. čl. 22 orders the cost paid back into the canton's budget; čl. 24 says that a user who loses the case for which aid was approved is not obliged to. The same arises when the aid was cancelled for abuse and the user loses. The conditions cross: one says nothing of the outcome, the other nothing of means or abuse. Discovery schedule k10-zpbpp-22 finds the collision and no priority rule between the two. Both articles are read as speaking of one expense; the article on calculation counts it by the lawyers' tariff. Doubts: (1) the two articles may be meant for different grounds: čl. 24 as the counterpart of the article on costs awarded to a user who wins, so that losing alone gives no duty, while the duty from improved means or abuse stays; that is a sensible reading, but no clause says it; (2) where aid was cancelled for abuse, the case may no longer be one 'za čije vođenje mu je odobrena' aid; that does not reach the witness, whose aid was not cancelled. If (1) is right nothing collides.
+
+- **Canton 10**, Zakon o pružanju besplatne pravne pomoći, čl. 22 (Narodne novine Hercegbosanske županije 9/16) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf)
+  > Kada se u toku postupka donese rješenje o otkazivanju besplatne pravne pomoći zbog zlouporabe prava na besplatnu pravnu pomoć ili se utvrdi da su se financijske prilike korisnika ili članova njegovog obiteljskog kućanstva bitno izmijenile tako da je isti u mogućnosti potpuno ili djelomično vratiti troškove za pruženu pravnu pomoć, korisnik je dužan vratiti u proračun Županije sredstva utrošena na pružanje pravne pomoći
+- **Canton 10**, Zakon o pružanju besplatne pravne pomoći, čl. 24 (Narodne novine Hercegbosanske županije 9/16) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf)
+  > Kada korisnik izgubi spor za čije vođenje mu je odobrena besplatna pravna pomoć, nije dužan nadoknaditi troškove pravne pomoći
 
 ### BIH-4039 · 'Poklon' defined twice in the Tuzla Canton law on officials' property: čl. 4 tač. h any payment, service or thing of value made without compensation, čl. 17 st. 2 only a personal benefit connected with the office, also a promised one, so a friend's costly birthday present is a gift under one and not under the other
 

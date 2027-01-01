@@ -1,0 +1,76 @@
+{
+  "id": "BIH-4019",
+  "title": "Appeal against the ruling on free legal aid in Županija Posavska: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs eight days (Zakon o pružanju besplatne pravne pomoći čl. 17 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 227 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Narodne novine Županije Posavske 6/20",
+      "article": "čl. 17 st. 2",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf)",
+      "quote": "Protiv rješenja iz stavka (1) ovog članka korisnik ima pravo izjaviti žalbu u roku od osam dana od prijema rješenja."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Narodne novine Županije Posavske 6/20",
+      "article": "čl. 17 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf)",
+      "quote": "u skladu s odredbama Zakona o upravnom postupku Federacije Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi (u daljnjem tekstu: organi) kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+    }
+  ],
+  "explanation": "Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md). The question of BIH-0381 and BIH-0606; see docs/method/conflicts.md, 'Another appeal period in a cantonal law'. Addressee: the minister of justice, who decides the appeal. Witness: the refusal is delivered on day 0 and the applicant appeals on day 10: late under the cantonal law, in time under the ZUP. Whole doubt: whether 'zakonom' in ZUP čl. 227 st. 1 includes a cantonal law. For: čl. 222 st. 2; 48/99 added 'federalnim' to čl. 2 and 3 but not here. Against: čl. 2 allows departures only by a special federal law, and čl. 1 st. 2. If it does, the express clause settles the pair and the finding is to be rejected; if not, the conflict is genuine. The cantonal law has the ruling made under the ZUP itself but sets the period in the next paragraph, which fits either reading. Not for a certify batch until a judgment or a lawyer's reading decides the question. The article gives the appeal to the 'korisnik', by the definitions a person whose aid was approved; here it is read as the party, otherwise a refused applicant has the 15 days of the ZUP.",
+  "found_in": "MH-2951",
+  "found_at": "2027-01-01"
+}

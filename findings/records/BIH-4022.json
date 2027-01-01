@@ -1,0 +1,72 @@
+{
+  "id": "BIH-4022",
+  "title": "Proof of status for free legal aid in Županija Posavska: only by documents issued by the legal aid institute itself (čl. 12), enclosed with the application to it (čl. 15 st. 1), though other bodies establish those statuses",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Narodne novine Županije Posavske 6/20",
+      "article": "čl. 12",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf)",
+      "quote": "Status osoba iz članka 11. stavak (1) ovog Zakona dokazuje se odgovarajućim ispravama izdanim od Zavoda kojima je utvrđen status te osobe."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Narodne novine Županije Posavske 6/20",
+      "article": "čl. 3 tač. f",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf)",
+      "quote": "Županijski zavod za pružanje pravne pomoći (u daljnjem tekstu: Zavod)"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Narodne novine Županije Posavske 6/20",
+      "article": "čl. 11 st. 1 tač. e",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf)",
+      "quote": "nezaposlena osoba"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Narodne novine Županije Posavske 6/20",
+      "article": "čl. 15 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf)",
+      "quote": "Zahtjev za pružanje besplatne pravne pomoći, uz priložene dokaze o ispunjavanju uvjeta propisanih ovim zakonom, podnosi se Zavodu na obrascu kojeg propisuje ministar."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Narodne novine Županije Posavske 6/20",
+      "article": "čl. 37",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf)",
+      "quote": "Zavod osigurava pružanje besplatne pravne pomoći na način i pod uvjetima utvrđenim ovim Zakonom."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu vođenja i sadržaju evidencije o pruženoj pravnoj pomoći",
+      "gazette": "Narodne novine Županije Posavske 1/22",
+      "article": "Obrazac 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2022/Narodne novine ŽP br. 1._  .pdf)",
+      "quote": "1. Uvjerenje broj: od … (nadležno tijelo i datum)"
+    }
+  ],
+  "explanation": "Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md). Addressee: an applicant who relies on a status of čl. 11 st. 1. Witness: an unemployed person, registered with the employment service, applies. Čl. 12 wants a document issued by the Zavod by which the status was established. Čl. 3 tač. f makes 'Zavod' the legal aid institute. The act gives the institute only the giving of legal aid (čl. 37) and the finding of poor means (čl. 11 st. 2), no power to establish or certify unemployment, a pension, legal incapacity or a child's age. So no such document exists when the application with its proofs is filed. For refugees, stateless persons and victims of trafficking čl. 15 st. 4 has documents of the competent body and is the special rule; they are outside the witness. Doubts: (1) 'od Zavoda' is most likely a slip for 'nadležnog tijela', the words of Kanton 10 čl. 13 ('od mjerodavnog organa') and of the rulebook's Obrazac 1, which asks for a certificate of the competent body; read so, nothing is wrong; (2) nothing says in so many words that the institute may not issue a paper on a status it has checked; a certifying session must source that it cannot; (3) the article may be a rule of evidence for the institute, not a duty of the applicant. The rulebook's different answer is part of this defect and not recorded as a conflict of its own.",
+  "found_in": "MH-2951",
+  "found_at": "2027-01-01",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "An unemployed person registered with the employment service applies for free legal aid on the ground of that status (čl. 11 st. 1 tač. e).",
+    "why_impossible": "The proof has to be a document of the legal aid institute by which the status was established, enclosed with the application; the institute establishes no such status and the act gives it no power to, so at the time of the application no such document exists."
+  }
+}

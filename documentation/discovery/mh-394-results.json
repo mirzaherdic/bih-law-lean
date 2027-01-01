@@ -27761,6 +27761,176 @@
       "known": []
     },
     {
+      "id": "k10-zpbpp-14",
+      "title": "Kanton 10 law on free legal aid (9/16) čl. 14 st. 3, 4: whether the means of an adult family member in the household count against the applicant",
+      "module": "BihLaw.Discovery.K10Zpbpp14",
+      "rules": 2,
+      "features": [
+        {
+          "field": "memberHasMeans",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 14 st. 3"
+        },
+        {
+          "field": "memberIsOpponent",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 14 st. 4"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 14 st. 3",
+                "čl. 14 st. 4"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "memberHasMeans": true,
+                  "memberIsOpponent": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "memberHasMeans": true,
+                  "memberIsOpponent": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "memberHasMeans": false,
+                  "memberIsOpponent": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4021",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "k10-zpbpp-22",
+      "title": "Kanton 10 law on free legal aid čl. 22, čl. 24: whether the user repays the cost of the aid",
+      "module": "BihLaw.Discovery.K10Zpbpp22",
+      "rules": 2,
+      "features": [
+        {
+          "field": "meansImproved",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 22"
+        },
+        {
+          "field": "lostCase",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 24"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 22",
+                "čl. 24"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "meansImproved": true,
+                  "lostCase": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "meansImproved": true,
+                  "lostCase": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "meansImproved": false,
+                  "lostCase": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4024",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "k10-zpkp-33",
       "title": "Kanton 10 Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije čl. 33 st. 3: the per diem of a civil servant, employee or worker by the length of the official travel",
       "module": "BihLaw.Discovery.K10Zpkp33",
@@ -48781,6 +48951,91 @@
               "y_not_x": null,
               "constraints_broken": [],
               "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "zp-zpbpp-20",
+      "title": "Županija Posavska law on free legal aid čl. 20 st. 1, čl. 22: whether the user repays the cost of the aid",
+      "module": "BihLaw.Discovery.ZpZpbpp20",
+      "rules": 2,
+      "features": [
+        {
+          "field": "meansImproved",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 20 st. 1"
+        },
+        {
+          "field": "lostCase",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 22"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 20 st. 1",
+                "čl. 22"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "meansImproved": true,
+                  "lostCase": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "meansImproved": true,
+                  "lostCase": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "meansImproved": false,
+                  "lostCase": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4023",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
               "related": []
             }
           ]

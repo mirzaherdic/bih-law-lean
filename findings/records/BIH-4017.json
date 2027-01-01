@@ -1,0 +1,94 @@
+{
+  "id": "BIH-4017",
+  "title": "Application for free legal aid in Županija Posavska by an unemployed person: a certificate of the employment service is enclosed (Pravilnik 1/22 Obrazac 2, zakon 6/20 čl. 15 st. 1) vs a party may not be required to obtain public documents on facts in official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu vođenja i sadržaju evidencije o pruženoj pravnoj pomoći",
+      "gazette": "Narodne novine Županije Posavske 1/22",
+      "article": "Obrazac 2",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2022/Narodne novine ŽP br. 1._  .pdf)",
+      "quote": "5. Uvjerenje službe za upošljavanje da se radi o neuposlenoj osobi izdano od"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Narodne novine Županije Posavske 6/20",
+      "article": "čl. 15 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf)",
+      "quote": "Zahtjev za pružanje besplatne pravne pomoći, uz priložene dokaze o ispunjavanju uvjeta propisanih ovim zakonom, podnosi se Zavodu na obrascu kojeg propisuje ministar."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 14",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba",
+      "gazette": "Službene novine Federacije BiH 41/01, 22/05, 9/08",
+      "article": "čl. 14",
+      "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf",
+      "quote": "U službi za zapošljavanje vode se neophodne evidencije:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba",
+      "gazette": "Službene novine Federacije BiH 41/01, 22/05, 9/08",
+      "article": "čl. 11",
+      "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf",
+      "quote": "razmjenjivati informacije o kojima vode službene evidenciju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba",
+      "gazette": "Službene novine Federacije BiH 41/01, 22/05, 9/08",
+      "article": "čl. 16",
+      "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf",
+      "quote": "Na zahtjev nadležnih tijela Federacije odnosno kantona, služba za zapošljavanje dostavlja podatke o kojima vodi evidencije."
+    }
+  ],
+  "explanation": "Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md). Same family as BIH-1575 and BIH-1191. Addressees: the cantonal legal aid institute, which decides by a ruling under the ZUP (čl. 17 st. 1), and the applicant. The law has the application filed with the proofs enclosed, on the prescribed form; the form for persons of poor means lists the employment service's certificate that the applicant is unemployed. The ZUP forbids the body to require a party to obtain such certificates and has it obtain the data itself. Witness: an unemployed person on the service's records, who holds no certificate, applies. Official records: the services keep records of the unemployed (employment law čl. 14), called official in čl. 11, and give cantonal bodies the data on request (čl. 16). Priority: two legal orders; the ZUP gives way only to a special federal law (čl. 2), and cantonal rules must conform to it (čl. 1 st. 2). Doubts: (1) the form can be read as a list of what the file may hold, which the institute completes itself: čl. 16 st. 2 lets it ask other bodies for data, but to check the statement on property, not in place of the proofs; then nothing collides; (2) an applicant who already holds the certificate obtains nothing new; (3) the employment service must be an institution with public powers (ZUP čl. 1 st. 3). The same form also asks for the household list certified by the municipality and the certificates for unemployed members of the household; not formalized separately. The ZUP text is an unofficial consolidation; the ban was written by 61/22, after the cantonal law.",
+  "found_in": "MH-2951",
+  "found_at": "2027-01-01"
+}

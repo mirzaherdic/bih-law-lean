@@ -1,0 +1,90 @@
+{
+ "act_dir": "canton-10/zakon-o-pruzanju-besplatne-pravne-pomoci",
+ "act": "Zakon o pružanju besplatne pravne pomoći",
+ "jurisdiction": "canton-10",
+ "canton_name": "10",
+ "rank": "law",
+ "gazette": "Narodne novine Hercegbosanske županije 9/16",
+ "version": "as published in 9/16; no amending act found",
+ "id": "k10-zpbpp-14",
+ "module": "K10Zpbpp14",
+ "title": "Kanton 10 law on free legal aid (9/16) čl. 14 st. 3, 4: whether the means of an adult family member in the household count against the applicant",
+ "situation": {
+  "name": "Applicant",
+  "doc": "An applicant for free legal aid, by whether an adult family member in the household can bear the costs of a lawyer and whether a family member in the household is the opposing party."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "memberHasMeans",
+   "kind": "bool",
+   "name": "punoljetni član obitelji koji može snositi troškove odvjetnika",
+   "evidence": {
+    "article": "čl. 14 st. 3",
+    "quote": "Ne smatra se građaninom lošeg imovnog stanja osoba koja živi u zajedničkom kućanstvu sa punoljetnim članom svoje obitelji, a koji je takvog imovinskog stanja daje u mogućnosti da snosi njegove troškove odvjetmčkih usluga"
+   }
+  },
+  {
+   "field": "memberIsOpponent",
+   "kind": "bool",
+   "name": "član obitelji je protivna stranka",
+   "evidence": {
+    "article": "čl. 14 st. 4",
+    "quote": "neće se uzimati u obzir prihod i imovina članova obitelji korisnika pravne pomoći, koji sa njim žive u zajedničkom kućanstvu a protivne stranke su u postupku"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Means",
+  "doc": "whether the means of the family member decide against the applicant",
+  "values": [
+   {
+    "ctor": "counted",
+    "label": "Ne smatra se građaninom lošeg imovnog stanja"
+   },
+   {
+    "ctor": "leftOut",
+    "label": "neće se uzimati u obzir prihod i imovina"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "cite": "čl. 14 st. 3",
+   "norm": "canton-10/zakon-o-pruzanju-besplatne-pravne-pomoci#cl-14-3",
+   "given": [
+    [
+     "memberHasMeans",
+     true,
+     "u mogućnosti da snosi njegove troškove"
+    ]
+   ],
+   "when": [],
+   "out": "counted",
+   "evidence": "Ne smatra se građaninom lošeg imovnog stanja osoba koja živi u zajedničkom kućanstvu sa punoljetnim članom svoje obitelji, a koji je takvog imovinskog stanja daje u mogućnosti da snosi njegove troškove odvjetmčkih usluga"
+  },
+  {
+   "cite": "čl. 14 st. 4",
+   "norm": "canton-10/zakon-o-pruzanju-besplatne-pravne-pomoci#cl-14-4",
+   "given": [
+    [
+     "memberIsOpponent",
+     true,
+     "protivne stranke su u postupku"
+    ]
+   ],
+   "when": [],
+   "out": "leftOut",
+   "evidence": "neće se uzimati u obzir prihod i imovina članova obitelji korisnika pravne pomoći, koji sa njim žive u zajedničkom kućanstvu a protivne stranke su u postupku"
+  }
+ ],
+ "readings": [
+  "Both paragraphs speak of the same family member, an adult of the household. St. 3 makes that member's means a bar; st. 4 takes the income and property of a member who is the opposing party out of account when poor means are established.",
+  "St. 4 refers to the citizen of st. 2, the person whose poor means are to be established; st. 3 speaks of the same status. Whether st. 4 is meant as the exception to st. 3 as well is left to the finding: no clause says so."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": [],
+ "no_domain_why": "The act does not say that every household is to fall under st. 3 or 4; where neither applies, st. 2 alone decides."
+}

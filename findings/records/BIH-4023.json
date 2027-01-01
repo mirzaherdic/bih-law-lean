@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4023",
+  "title": "User of free legal aid in Županija Posavska whose means improved and who then loses the case: pays back the cost of the aid (čl. 20 st. 1) vs is not obliged to (čl. 22)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Narodne novine Županije Posavske 6/20",
+      "article": "čl. 20 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf)",
+      "quote": "Kada se u tijeku postupka donese rješenje o otkazivanju besplatne pravne pomoći zbog zloupotrebe prava na besplatnu pravnu pomoć ili se utvrdi da su se financijske prilike korisnika ili članova njegovog obiteljskog kućanstva bitno izmijenile tako da je isti u mogućnosti potpuno ili djelomično vratiti troškove za pruženu pravnu pomoć, korisnik je dužan vratiti u proračun Županije sredstva utrošena na pružanje pravne pomoći"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Narodne novine Županije Posavske 6/20",
+      "article": "čl. 22",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2020/Narodne novine ŽP br. 6_ .pdf)",
+      "quote": "Kada korisnik izgubi spor za čije vođenje mu je odobrena besplatna pravna pomoć, nije dužan nadoknaditi troškove pravne pomoći"
+    }
+  ],
+  "explanation": "Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md). Addressees: the user of approved aid and the institute that asks for the money. Witness: during a civil case the user's means improve so much that the user can pay back the cost of the aid; the case is then lost. čl. 20 st. 1 orders the cost paid back into the canton's budget; čl. 22 says that a user who loses the case for which aid was approved is not obliged to. The same arises when the aid was cancelled for abuse and the user loses. The conditions cross: one says nothing of the outcome, the other nothing of means or abuse. Discovery schedule zp-zpbpp-20 finds the collision and no priority rule between the two. Both articles are read as speaking of one expense; the article on calculation counts it by the lawyers' tariff. Doubts: (1) the two articles may be meant for different grounds: čl. 22 as the counterpart of the article on costs awarded to a user who wins, so that losing alone gives no duty, while the duty from improved means or abuse stays; that is a sensible reading, but no clause says it; (2) where aid was cancelled for abuse, the case may no longer be one 'za čije vođenje mu je odobrena' aid; that does not reach the witness, whose aid was not cancelled. If (1) is right nothing collides.",
+  "found_in": "MH-2951",
+  "found_at": "2027-01-01"
+}
