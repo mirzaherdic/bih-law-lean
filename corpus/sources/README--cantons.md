@@ -173,5 +173,6 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | ŽZH: health institution laws and health insurance bylaws not yet in the corpus (MH-3105) | canton-zapadnohercegovacki--health-and-planning |
 | Kanton Sarajevo: student records, public documents, student organisations, co-financing procedure (MH-3176) | canton-sarajevo--education |
 | Kanton Sarajevo: preschool standards (MH-3180) | canton-sarajevo--education |
+| Kanton Sarajevo: adult education rulebooks (MH-3181) | canton-sarajevo--education |
 | BPK Goražde: Prilog broj 1 of the primary education standards (MH-3185) | canton-bosansko-podrinjski--education |
 | SBK: textbook standard, pedagogical standards, criteria on redundant teachers (MH-3190) | canton-srednjobosanski--school-standards |

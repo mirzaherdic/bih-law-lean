@@ -1,0 +1,24 @@
+{
+  "title": "Pravilnik o formi i sadržaju javnih isprava u obrazovanju odraslih",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 12/26",
+  "published": {
+    "issue": "12/26",
+    "date": "2026-03-26",
+    "source": "the running header of the gazette page and the act list of the issue on sluzbenilist.ba"
+  },
+  "source_urls": [
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2026-03/Pravilnik%20o%20formi%20i%20sadr%C5%BEaju%20javnih%20isprava%20u%20OO.pdf"
+  ],
+  "fetched_at": "2027-01-01T19:51:17Z",
+  "consolidated": false,
+  "articles": 32,
+  "notes": [
+    "In force since 27. 3. 2026, the day after publication (čl. 32); čl. 31 repeals the rulebook of the same name 3/22. The act lists of Službene novine KS 2026 up to 51/26 name no amendment or repeal.",
+    "Two sets of forms: IO-1, IO-2, IO-4, IO-5, IO-7, IO-8 and IO-9 until the canton's information system is used, OOI1 to OOI7 from then on (čl. 30). The gazette prints no IO-3 and no IO-6.",
+    "Printed so, kept: 'Oganizatora' (čl. 7 st. 5 a), 'Kanton Sarajevo' for 'Kantona' (čl. 3 st. 3), no item l) in čl. 10 st. 6, 'zaštitu od sprečavanja zloupotrebe' (čl. 12, 26), '\" Službenim' (čl. 32).",
+    "The gazette pages have no text layer. The articles are read from the letters' outlines (scripts/corpus/ks_adult_education_bylaws.py, outline_glyphs/ks-sluzbene-novine-12-26.json); enacting clause, title and signature left out. The forms are images transcribed by eye, one paragraph per printed line or table row: cells joined by ' | ', '___' for a blank, empty rows left out.",
+    "Read 2027-01-01. SHA-256: 322c2848e4d55bfc452999bbe01d6ba54f342abe069fd0a4b60aacf4dd2c7a18."
+  ]
+}

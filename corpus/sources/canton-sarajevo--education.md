@@ -58,7 +58,7 @@ The table shows the state of that day; the preschool standards (MH-3180) have be
 | Pravilnik o inkluzivnom obrazovanju | 37/25, 14/26 | **Ingested**, amendment applied |
 | Pedagoški standardi i normativi za odgoj i obrazovanje u osnovnoj i srednjoj školi | 3/25, 29/25 | Found, not ingested: mostly tables; MH-3179 |
 | Odluka o pedagoškim standardima i normativima za predškolski odgoj i obrazovanje | 46/16, 12/21, 20/22, 35/24, 3/25 | Found, not ingested: MH-3180. 46/16 and 12/21 are set in Type 3 fonts (`scripts/corpus/type3_text.py`, glyph table `ks-sluzbene-novine-type3.json`) |
-| Pravilnik o formi i sadržaju javnih isprava … u obrazovanju odraslih | 12/26 | Found, not ingested: a scan of 10 MB with forms; MH-3181 |
+| Pravilnik o formi i sadržaju javnih isprava u obrazovanju odraslih | 12/26 | **Ingested** in MH-3181, last section |
 | Pravilnik o stručnom nadzoru u predškolskim ustanovama | 42/26 (22. 10. 2026) | **Unavailable**: title only, see below |
 
 - **Not found: 42/26.** The act list of the issue names it. Searched: all 13 pages of the Ministry's list and the site's own search; the title filter of `propisi.ks.gov.ba` (no result); two web
@@ -68,7 +68,7 @@ The table shows the state of that day; the preschool standards (MH-3180) have be
   10/25 and 37/25 are images. The Ministry's page also lists the Government's consents to the admission rulebook; they hold no rules.
 - **Education inspection.** 51/25 (25. 12. 2025) publishes 'Zakon o stavljanju van snage Zakona o prosvjetnoj inspekciji': the canton had such a law until then, contrary to MH-2791. Both texts were read in MH-3009 (last section).
 - **Other acts of the Ministry seen in the act lists, not in the corpus**: profile and qualifications of teachers 9/25, 14/25, 48/25, 27/26; EMIS 35/25, 46/25; school boards 46/24, 3/25; register
-  of schools 14/25; trips and excursions 34/24, 10/25, 45/25; measures of support 33/24; supervision 43/24; instruction on exclusion from secondary school 2/25; andragogic documentation 12/26;
+  of schools 14/25; trips and excursions 34/24, 10/25, 45/25; measures of support 33/24; supervision 43/24; instruction on exclusion from secondary school 2/25;
   preschool documentation 22/16, 27/24, 38/24; food in schools 10/24.
 
 ## Kanton Sarajevo: acts on higher education (MH-3009)
@@ -110,6 +110,21 @@ or repealed (primary, secondary and higher education laws of 2004 to 2015); no o
 | Pravilnik o jedinstvenom informacionom sistemu visokoškolske ustanove | 23/19 | act list only |
 
 Left out as acts of one institution or on one year's money: the University's own-revenue rulebook (7/16, 37/17), decisions on costs and fees, enrolment, the student centre. Collective agreements in higher education (10/24, 27/26) belong to labour.
+
+## Kanton Sarajevo: adult education rulebooks (MH-3181)
+
+Recipe: `scripts/corpus/ks_adult_education_bylaws.py` (addresses and SHA-256 in ACTS). Read on 2027-01-01.
+
+| Act | Gazette (Službene novine KS) | Status |
+|---|---|---|
+| Pravilnik o formi i sadržaju javnih isprava u obrazovanju odraslih | 12/26 (26. 3. 2026) | **Ingested**: 32 articles, 14 forms |
+| Pravilnik o sadržaju i načinu vođenja i čuvanja andragoške dokumentacije i evidencije | 12/26 (26. 3. 2026) | **Ingested**: 52 articles, 20 forms |
+| The two rulebooks of the same names | 3/22 | Repealed by the two above (čl. 31, 51); not ingested |
+| Odluka o standardima i normativima za realizaciju programa obrazovanja odraslih | 32/16, 27/21 | Found on the Ministry's list (`2024-06/odluka_o_standardima_…_32_16.pdf`, `…_snks_27_21.pdf`), not ingested: MH-3492 |
+
+- **Where.** The Ministry's list, `https://mo.ks.gov.ba/propisi-ministarstva`; files under `2026-03/`. The gazette pages have no text layer: letters drawn as outlines (glyph table
+  `outline_glyphs/ks-sluzbene-novine-12-26.json`, 170 shapes), forms as images (`transcribed/canton-sarajevo-adult-education-forms.txt`).
+- **Amendment check.** Act lists of 2026 to 51/26 (`gazette_toc.py --gazette ks`; ODRASLIH, ANDRAGO): no amendment or repeal.
 
 ## Kanton Sarajevo: student records, public documents, student organisations, co-financing procedure (MH-3176)
 

@@ -1,4 +1,4 @@
-# Notes on single acts: Kanton Sarajevo: acts on schools, pupils, kindergartens and higher education
+# Notes on single acts: Kanton Sarajevo: acts on schools, pupils, kindergartens, adult and higher education
 
 Part of `corpus/notes/canton-sarajevo.md`, which names the other parts; moved here word for word.
 
@@ -103,3 +103,20 @@ contents. Leads noticed while reading, none searched or decided:
   st. (2)), by the council (HEL čl. 50 st. (4)).
 - Guarantee: REG čl. 8 st. (3) cites 'st. (1)' for st. (2) c) and adds the product to 500.000 KM up to 1.000.000 KM, which fits the range of HEL čl. 45 st. (1). REG čl. 25 st. (1) cites čl. 30 for čl. 26.
 - Titles: TIT čl. 6 and čl. 2 e) to h) give both magistar and doktor for the same integrated study of 300 or 360 ECTS and leave the choice to the List, which is not in the corpus.
+
+## Rulebooks on adult education (MH-3181)
+
+Acts: `canton-sarajevo/pravilnik-o-formi-i-sadrzaju-javnih-isprava-u-obrazovanju-odraslih`, `canton-sarajevo/pravilnik-o-sadrzaju-i-nacinu-vodjenja-i-cuvanja-andragoske-dokumentacije-i-evidencije` (both 12/26), made under čl. 24 st. (5) of the law on adult education. For the extraction and the search; leads, not findings:
+
+- **Two regimes in each act**: division II holds until the canton's information system is used, division III from then on (čl. 30; čl. 50). No day is named, so norms of both divisions need the condition.
+- **Forms** are entries (`Obrazac IO-1`, `Obrazac OOI1`, `Obrazac OO-1`, `Obrazac OO1` …; `OO-1` and `OO1` are different forms). Unmarked forms are named by their title. The id pattern for annexes in
+  `check_norms.py` takes none of these names yet. The instructions printed in the forms give orders too (who enters data, with what, what is kept).
+- **Size of the register books**: 200 pages (čl. 4 st. 4, čl. 7 st. 4) against 160 participants in the instruction of the forms and in čl. 24 and 26.
+- **Form marks**: čl. 7 st. (5) names OO-1 for the second book, čl. 50 st. (1) lists OO-1 and OO-2.
+- **Final examinations**: čl. 19 and 37 on the matura speak of programmes of primary education; compare čl. 18, 36 and the law.
+- **Certificates**: the law's čl. 56 st. (2) names 'svjedodžbe i diplome'; the rulebook has no diploma.
+- **Time limits**: 60 days to print a certificate (documents čl. 25 st. 3, records čl. 23 st. 5) and to issue a duplicate (documents čl. 28 st. 9); records čl. 23 st. (6) allows printing after the limit with approval.
+- **Remedies**: documents čl. 3 st. (6) excludes an appeal and gives 30 days for an administrative dispute, as the law's čl. 21 st. (9) and 27 st. (5) do for other decisions; records čl. 13 st. (4) gives an appeal to the managing body
+  within 15 days, though the decision is made by a body of the organiser.
+- **Lost originals** are declared void in Službene novine Federacije BiH (documents čl. 28 st. 2); compare the school rules.
+- **Next**: norms MH-3491; standards 32/16 and 27/21: MH-3492.

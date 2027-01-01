@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3181 · Ingested the two Kanton Sarajevo rulebooks on adult education in Službene novine KS 12/26 (public documents: 32 articles, 14 forms; andragogic documentation and records: 52 articles, 20 forms), read from outlines and images; norms MH-3491, standards 32/16 and 27/21 MH-3492.
 - 2027-01-01 · MH-3190 · Ingested five acts of Srednjobosanski kanton: textbook standard (6/24, 4/26), criteria on redundant teachers (11/20, which replaced 9/18), pedagogical standards of preschools (17/04, 8/06; incomplete), primary (8/05) and secondary schools (15/02); norms MH-3506, MH-3507
 - 2027-01-01 · MH-3180 · Kanton Sarajevo preschool standards ingested (46/16 with 12/21, 20/22, 35/24, 3/25 applied): 25 articles, 1 lint entry (LINT-00611); eight drawings added to the KS Type 3 glyph table; extraction filed as MH-3484
 - 2027-01-01 · MH-3178 · Kanton Sarajevo: norms of the rulebook on admission of school workers 8/25 (234), enrolment in primary school 19/25 (65), criteria for secondary schools 11/25 (214) and recognition of certificates 10/25 (63), every unit covered; search filed as MH-3483.
