@@ -7,6 +7,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/several--criminal-bylaws.md`: Bylaws under the criminal procedure, juvenile and execution of sanctions laws.
 `corpus/sources/several--legal-aid.md`: Laws on free legal aid in all legal orders, and the state laws on pardon and amnesty.
 `corpus/sources/several--personal-data.md`: Personal data, biometrics and video surveillance in the FBiH, its cantons and Brčko.
+`corpus/sources/several--anti-money-laundering.md`: Money laundering acts and guidelines of the supervisors other than the banking agencies' decisions.
 
 ## Administrative procedure bylaws (MH-58)
 

@@ -1,0 +1,28 @@
+{
+  "title": "Правилник о процјени ризика од прања новца и финансирања терористичких активности",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 71/24, 44/26",
+  "source_urls": [
+    "https://notarrs.com/wp-content/uploads/2024/08/Pravilnik-Komore-SPNFTA-71-2024.pdf",
+    "https://notarrs.com/wp-content/uploads/2026/05/Izmjene-Pravilnika-Komore-ZOSPN.pdf",
+    "https://notarrs.com/propisi/"
+  ],
+  "fetched_at": "2027-01-01T16:37:45Z",
+  "consolidated": false,
+  "articles": 42,
+  "notes": [
+    "Broj 1511/2024, adopted by the Assembly of the Нотарска комора Републике Српске on 31 May 2024 under its Statute and Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 čl. 9 and 57 st. 2; in force on the eighth day after publication (čl. 42). It replaced the rulebook of 51/15 (čl. 41) and also binds notaries seated in Brčko who are entered in the Chamber's registers (čl. 40).",
+    "Text: the gazette pages of both issues the Chamber posts (text layer). Not an official consolidated text: 44/26 (22. 5. 2026; in force on the eighth day after publication) is applied by this project.",
+    "Readings of 44/26: čl. 3 prints two paragraphs '(4)' in the new čl. 14: kept as printed. Its čl. 8 numbers the new item of čl. 36 st. 1 '(4)'; written '4)' like the other items. Its own čl. 10 to 12 (subsidiary rules, 30 days to align, entry into force) are in amending_acts.jsonl.",
+    "Words the text layer splits were joined ('држав а', 'кривичног д јела', 'ЗСПН- ФТА', 'oﬀ shore').",
+    "Amendments: the tables of contents of Službeni glasnik Republike Srpske 2024–2026 (read 2027-01-01; 2024/074 and 2024/104 not conclusive) show only 44/26.",
+    "Прилог број 4 (the list of indicators čl. 34 st. 4 obliges notaries to adopt) is the entry 'Prilog 4', one paragraph per titled group (8), as printed after the signature of 44/26. No article of 44/26 says that it replaces the list of 71/24; its title does ('… са Листом индикатора …'), and it prints the whole list again with indicators 19 to 22 on parties added to the first group. Not ingested: the forms Прилог 1, 2 and 3 of 71/24 (risk assessment, statement and questionnaire on politically exposed persons).",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/rs-pravilnik-o-procjeni-rizika-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti-notarska-komora.json; every inserted text was found in the amending act's page): 44/26 čl. 1: replace_article čl. 12; 44/26 čl. 2: insert_paragraph čl. 13; 44/26 čl. 2: insert_paragraph čl. 13; 44/26 čl. 3: replace_article čl. 14; 44/26 čl. 4: insert_paragraph čl. 16; 44/26 čl. 4: insert_paragraph čl. 16; 44/26 čl. 5: replace_paragraph čl. 21; 44/26 čl. 6: replace_article čl. 23; 44/26 čl. 7: replace_paragraph čl. 31; 44/26 čl. 8: replace čl. 36; 44/26 čl. 9: replace_paragraph čl. 38."
+  ],
+  "published": {
+    "issue": "71/24",
+    "date": "2024-08-13",
+    "source": "table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-3145)"
+  }
+}

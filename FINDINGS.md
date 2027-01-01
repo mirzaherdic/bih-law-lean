@@ -47588,7 +47588,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **233** · reference to a deleted provision: **52** · repeated word: **77**
+Total: broken reference to another act: **3** · broken internal reference: **234** · reference to a deleted provision: **52** · repeated word: **77**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -48574,6 +48574,12 @@ repeated word: 1
 broken internal reference: 1
 
 - LINT-00073 (probable, broken internal reference) čl. 41: “тачке 1. става 1. овог члана” → čl. 41 st. 1 tač. 1. rs/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima čl. 41 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 1. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.RsPravilnikOPostupanjuUZemljisnoknjiznimStvarima.lint_00073`
+
+### corpus/rs/pravilnik-o-procjeni-rizika-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti-notarska-komora
+
+broken internal reference: 1
+
+- LINT-00573 (probable, broken internal reference) čl. 14: “члана 2. став 4. овог правилника” → čl. 2 st. 4. rs/pravilnik-o-procjeni-rizika-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti-notarska-komora čl. 2 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsPravilnikOProcjeniRizikaOdPranjaNovcaIFinansiranjaTerorist.lint_00573`
 
 ### corpus/rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-zavrsnog-i-maturskog-ispita-u-srednjim-strucnim-i-tehnickim-skolama
 

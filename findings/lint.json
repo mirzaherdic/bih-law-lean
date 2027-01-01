@@ -5925,5 +5925,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.FbihOdlukaOUpravljanjuKamatnimRizikomUBankarskojKnjizi.lint_00567",
   "found_in": "MH-3128"
+ },
+ {
+  "id": "LINT-00573",
+  "category": "broken_internal_ref",
+  "act": "rs/pravilnik-o-procjeni-rizika-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti-notarska-komora",
+  "article": "čl. 14",
+  "quote": "члана 2. став 4. овог правилника",
+  "target": "čl. 2 st. 4",
+  "target_act": "rs/pravilnik-o-procjeni-rizika-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti-notarska-komora",
+  "target_article": "čl. 2",
+  "target_paragraph": 4,
+  "evidence": "rs/pravilnik-o-procjeni-rizika-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti-notarska-komora čl. 2 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsPravilnikOProcjeniRizikaOdPranjaNovcaIFinansiranjaTerorist.lint_00573",
+  "found_in": "MH-3145"
  }
 ]
