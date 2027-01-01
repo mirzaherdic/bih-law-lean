@@ -32,9 +32,12 @@ ACTS = {
             TREATY + "It is the Lisbon Recognition Convention of the Council of Europe and UNESCO (ETS 165, 11 April 1997). Entry 'odluka' is the "
             "Presidency's ratification decision of 19 November 2003 (consent of the Parliamentary Assembly 103/03 of 29 October 2003). (MH-3007)",
             "It binds BiH: signed on 17 July 2003 (UNESCO's page of the convention), ratified by the decision here, and BiH stands in the Council "
-            "of Europe's list of parties. In force for BiH since 1 March 2004 by a table of studyineurope.eu, which is not official; that day fits "
-            "čl. XI.2 (first day of the month after one month from the deposit) with the deposit on 9 January 2004 that a search result quotes from a paper of "
-            "the FBiH Ministry of Education. The depositary's own page refused automated requests, so the day is to be confirmed before a finding turns on it.",
+            "of Europe's list of parties. In force for BiH since 1 March 2004, after the deposit on 9 January 2004 (Dutch treaty database, treatydatabase.overheid.nl, "
+            "treaty 007848, read 2027-01-01; it fits čl. XI.2: first day of the month after one month from the deposit). The database lists no reservation or declaration of BiH, "
+            "so neither one under čl. XI.7 nor the statement of čl. II.1 and II.2. The Council of Europe's own page refused automated requests. (MH-3169)",
+            "The print departs from the English text: čl. XI.3 has no st. 4 (entry into force for acceding states), which čl. XI.9 st. 2 cites; in čl. IV.8 non-traditional "
+            "qualifications 'prihvataju se na isti način', in English they 'shall be assessed in a similar manner'; in čl. III.3 st. 3 the information is 'o nosiocu' "
+            "(about the holder), in English it goes to the holder. (MH-3169)",
             "Printed once, in Cyrillic (decision and text; the title above is our transliteration), in the free PDF of the whole issue; the act list of 16/03 on sluzbenilist.ba leaves this item "
             "(115) out. 'mutatis mutandis' is set in Cyrillic letters in čl. II.1 and in Latin in čl. IV.2. The authentic texts are the "
             "English, French, Russian and Spanish. Left out: the closing formula and signatures.",

@@ -130,7 +130,7 @@ unavailable.
 
 | Treaty | Gazette | In force for BiH | Source of the status (read 2026-12-29) | Status |
 |---|---|---|---|---|
-| Lisbon Recognition Convention (ETS 165), 11 April 1997 | 16/03, item 115 | Yes, since 1 March 2004 (the day by an unofficial source) | UNESCO's page of the convention (signed 17 July 2003); the list of parties of the Council of Europe in a copy of TU München; table of studyineurope.eu (1 March 2004) | **Ingested** (44 articles) |
+| Lisbon Recognition Convention (ETS 165), 11 April 1997 | 16/03, item 115 | Yes, since 1 March 2004 | UNESCO's page of the convention (signed 17 July 2003); the list of parties of the Council of Europe in a copy of TU München; Dutch treaty database, treaty 007848 (signed 17 July 2003, deposit 9 January 2004, in force 1 March 2004; read 2027-01-01, MH-3169) | **Ingested** (44 articles) |
 | Global Convention, 25 November 2019 | 2/25, item 8 | Yes, since 18 June 2025 | Dutch treaty database, treaty 013577 (deposit 18 March 2025); NIAD-QE (Japan) has the same | **Ingested** (25) |
 | Western Balkans agreement on higher education qualifications, 3 November 2022 | 1/24, item 14 | Yes, since 21 February 2024 (MH-3170) | CIP, cip.gov.ba/news/98, 6 March 2024; generally since 1 June 2023 (MIA, 1 June 2023) | **Ingested** (17) |
 | CEFTA: doctors, dentists, architects, 3 November 2022 | 1/24, item 15 | Yes, since 21 February 2024 (MH-3170) | the same notice of CIP | **Ingested** (25 and Aneks I-III) |
@@ -147,7 +147,9 @@ most of CIP's later news pages (104-200) gave a server error, scantv.al refused;
 
 Searched without result, so that nobody repeats it: the Council of Europe's treaty office, NATLEX and pjp-eu.coe.int refuse automated requests; a paper of the
 Federal Ministry of Education and Science (2011), which a search result quotes for a deposit of the Lisbon Convention on 9 January 2004, could not be opened
-(its server's certificate names another host).
+(its server's certificate names another host). The Dutch treaty database (`https://treatydatabase.overheid.nl/en/Treaty/Details/007848_p`) settled the day
+in MH-3169; it lists no reservation or declaration of BiH to the Lisbon Convention.
+English texts read for the comparison in MH-3169: Lisbon, likumi.lv (`https://m.likumi.lv/ta/id/24680-…`); Global, Tractatenblad 2021, 114 (`https://zoek.officielebekendmakingen.nl/trb-2021-114.html`).
 
 The act list of 16/03 on sluzbenilist.ba leaves the Lisbon Convention out: a search of the act lists by title does not find it, the issue's PDF does. Amendments and
 denunciations: none in the act lists of Međunarodni ugovori 2001-2026; not checked: 2002: 9; 2003: 6; 2008: 4, 5, 10, 11; 2012: 1, 3, 4; 2022: 9.

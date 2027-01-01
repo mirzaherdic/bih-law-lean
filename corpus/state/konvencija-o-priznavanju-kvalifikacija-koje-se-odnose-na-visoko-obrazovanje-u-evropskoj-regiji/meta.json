@@ -16,10 +16,33 @@
   },
   "notes": [
     "This is an international treaty: it stands under the legal order that ratified it, with rank 'law' (corpus/README.md, MH-244). It is the Lisbon Recognition Convention of the Council of Europe and UNESCO (ETS 165, 11 April 1997). Entry 'odluka' is the Presidency's ratification decision of 19 November 2003 (consent of the Parliamentary Assembly 103/03 of 29 October 2003). (MH-3007)",
-    "It binds BiH: signed on 17 July 2003 (UNESCO's page of the convention), ratified by the decision here, and BiH stands in the Council of Europe's list of parties. In force for BiH since 1 March 2004 by a table of studyineurope.eu, which is not official; that day fits čl. XI.2 (first day of the month after one month from the deposit) with the deposit on 9 January 2004 that a search result quotes from a paper of the FBiH Ministry of Education. The depositary's own page refused automated requests, so the day is to be confirmed before a finding turns on it.",
+    "It binds BiH: signed on 17 July 2003 (UNESCO's page of the convention), ratified by the decision here, and BiH stands in the Council of Europe's list of parties. In force for BiH since 1 March 2004, after the deposit on 9 January 2004 (Dutch treaty database, treatydatabase.overheid.nl, treaty 007848, read 2027-01-01; it fits čl. XI.2: first day of the month after one month from the deposit). The database lists no reservation or declaration of BiH, so neither one under čl. XI.7 nor the statement of čl. II.1 and II.2. The Council of Europe's own page refused automated requests. (MH-3169)",
+    "The print departs from the English text: čl. XI.3 has no st. 4 (entry into force for acceding states), which čl. XI.9 st. 2 cites; in čl. IV.8 non-traditional qualifications 'prihvataju se na isti način', in English they 'shall be assessed in a similar manner'; in čl. III.3 st. 3 the information is 'o nosiocu' (about the holder), in English it goes to the holder. (MH-3169)",
     "Printed once, in Cyrillic (decision and text; the title above is our transliteration), in the free PDF of the whole issue; the act list of 16/03 on sluzbenilist.ba leaves this item (115) out. 'mutatis mutandis' is set in Cyrillic letters in čl. II.1 and in Latin in čl. IV.2. The authentic texts are the English, French, Russian and Spanish. Left out: the closing formula and signatures.",
     "The text layer splits words set with wide gaps ('ди плома', 'пе риод'); scripts/corpus/recognition_treaties_data.py lists each repair. Slips of the print are kept, among them 'дерогирање' for 'дерогација' in čl. II.3.",
     "Later treaties on the same matter: the Global Convention (2/25; its čl. 19 governs the relation) and the Western Balkans agreements (1/24, 6/25). (MH-3007)",
     "Amendments and denunciation: none in the act lists of Međunarodni ugovori 2001-2026 (read 2026-12-29); issues not checked: 2002: 9; 2003: 6; 2008: 4, 5, 10, 11; 2012: 1, 3, 4; 2022: 9."
-  ]
+  ],
+  "validity": {
+    "in_force": {
+      "date": "2004-03-01",
+      "evidence": "gazette",
+      "issue": "treaty 007848",
+      "article": "čl. XI.2",
+      "words": "За сваку другу државу ступа на снагу првог дана мјесеца који слиједи окончање периода од мјесец дана од дана изражавања свог пристанка на обавезност овој конвенцији.",
+      "source": "Dutch treaty database, treatydatabase.overheid.nl, treaty 007848: parties with deposit and entry into force (read 2027-01-01, MH-3169)"
+    },
+    "applies_from": {
+      "date": "2004-03-01",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. XI.2",
+      "words": "За сваку другу државу ступа на снагу првог дана мјесеца који слиједи окончање периода од мјесец дана од дана изражавања свог пристанка на обавезност овој конвенцији."
+    },
+    "ends": {
+      "unrepealed": "No amendment or denunciation in the act lists of Međunarodni ugovori 2001-2026 (read 2026-12-29, MH-3007); not checked: 2002: 9; 2003: 6; 2008: 4, 5, 10, 11; 2012: 1, 3, 4; 2022: 9."
+    },
+    "note": "A treaty: in force for BiH on the first day of the month after one month from its deposit (9 January 2004), not by its publication.",
+    "issue": "MH-3169"
+  }
 }

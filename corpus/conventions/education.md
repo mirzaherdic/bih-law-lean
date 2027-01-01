@@ -176,6 +176,13 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
   `count_academic`, `count_business`, `count_students` (composition), `ects_credits_total`, `semesters_min`, `extension_days_max`, `report_age_years_max`;
   a deadline before an event has `deadline_from` "counted back from …". What a rulebook is to prescribe is one norm per paragraph.
 
+- Treaties on the recognition of qualifications (MH-3169, the Lisbon and the Global Convention). A duty worded 'svaka članica / država potpisnica' is an `obligation` of `state party (država članica)`; a rule on how
+  applications are decided that names the deciding body, or is passive ('odluke o priznavanju donose se …'), one of `competent recognition authority (nadležno tijelo za priznavanje)`. Others: `applicant for recognition (podnosilac
+  zahtjeva)`, `holder of a foreign qualification (nosilac kvalifikacije)`, `national information centre (…)`, `ENIC Network (…)`, `depositary (depozitar)`, `competent authorities of the components of a state party (…)`. Duties to recognise carry
+  'except where a substantial difference …' as a condition; the alternative ('dovoljno je … omogućiti procjenu') is a `permission` of the state. Where the print departs from the English text, `action` or the condition names the difference.
+  Cyrillic points 'а)' have no `tač.` form: further norms on the paragraph, the Latin label in `action`. The day of entry into force for BiH stands in `validity` with evidence `gazette`, the treaty database as `source`.
+  Value keys: those of `human-rights.md`, and `consequences_min`, `outcomes_min`, `representatives_per_party`, `member_states_min`.
+
 - Regional agreements on higher education (MH-3170: the Western Balkans agreements of 2022 and 2024; text in `scripts/corpus/western_balkans_education_norms.txt`) use `state party (strana)` for a duty of the parties, and the
   institution itself where the text commands it: `higher education institution` (`(public)`), `recognition centre (ENIC/NARIC centar; in BiH CIP)`, `institution in a party (ustanova u strani)`, `recognition authority (nadležni organ)`
   for the passive of the 30 days, `student (holder of a secondary education qualification from another party)`, `Joint Commission for … (Zajednička komisija)` with its full name, as there are two. The last condition of
