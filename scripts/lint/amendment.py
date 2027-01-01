@@ -43,7 +43,8 @@ clause is data, written on the edit that carries it out as a note amend.py does 
   "renumber": {"clause": "…", "article": "čl. 60", "unit": "point", "paragraph": 3, "from": ["l"], "to": ["m"]}
 
 ("unit": "paragraph", "point" or "indent"; "paragraph" is the paragraph's number before the amendment, and may be left
-out for an article of one paragraph; "article" defaults to the edit's; a list of such notes is allowed.) The report
+out for an article of one paragraph; "article" defaults to the edit's; a list of such notes is allowed; a clause kept
+as a plain string is not compared.) The report
 compares each with the shift the tool computes from the two texts: where the unit's text before the amendment is,
 word for word (printed number or label aside), after it. A clause agrees, disagrees (the text is at another number),
 or cannot be checked (the text is gone or changed). Shifts the tool computes in an edited article that no clause
@@ -294,11 +295,15 @@ UNITS = ("paragraph", "point", "indent")
 
 
 def renumber_notes(edits: list[dict]) -> list[dict]:
-    """The renumbering clauses written on the edits ("renumber"), checked for form; each with the edit's "by"."""
+    """The renumbering clauses written on the edits ("renumber"), checked for form; each with the edit's "by". A
+    clause kept only in words (a string, or a list not made of objects) states no numbers to compare: it is passed
+    over, and its shift is listed among the unstated ones."""
     out = []
     for number, e in enumerate(edits, 1):
         notes = e.get("renumber", [])
         for note in notes if isinstance(notes, list) else [notes]:
+            if not isinstance(note, dict):
+                continue
             art = e.get("article")
             art = note.get("article", art["article"] if isinstance(art, dict) else art)
             frm, to = note.get("from"), note.get("to")

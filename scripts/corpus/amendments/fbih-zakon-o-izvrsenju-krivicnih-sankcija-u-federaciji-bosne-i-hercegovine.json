@@ -383,7 +383,16 @@
   "article": "čl. 34",
   "after": 3,
   "text": "U matičnu knjigu se upisuju i osobe koje izdržavaju kućni zatvor sa elektronskim nadzorom i za njih se formira osobni list.",
-  "renumber": "Dosadašnji stav 4. postaje stav 5."
+  "renumber": {
+   "clause": "Dosadašnji stav 4. postaje stav 5.",
+   "unit": "paragraph",
+   "from": [
+    4
+   ],
+   "to": [
+    5
+   ]
+  }
  },
  {
   "op": "replace",

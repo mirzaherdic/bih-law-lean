@@ -131,6 +131,13 @@ class Items(unittest.TestCase):
                 report([{"op": "replace", "by": "Nacrt čl. 1", "article": "čl. 4", "old": "30 dana", "new": "20 dana",
                          "renumber": {"unit": "stav", "from": [2], "to": [3]}}], Path(tmp), base="articles-items.jsonl")
 
+    def test_clause_in_words_only_is_passed_over(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            data = report([{"op": "replace", "by": "Nacrt čl. 1", "article": "čl. 4", "old": "30 dana", "new": "20 dana",
+                            "renumber": "Dosadašnji stav 2. postaje stav 3."}], Path(tmp), base="articles-items.jsonl")
+        self.assertEqual(data["renumbering"], [])
+
 
 class Invert(unittest.TestCase):
     def base(self) -> list[dict]:

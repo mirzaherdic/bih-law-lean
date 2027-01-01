@@ -200,9 +200,11 @@ MandateId=7&Status=-1`; each bill's page links its PDFs, mostly scans with an OC
 lists its bills under `la/akti/zakoni-u-proceduri` (ZIPs with DOCX, or legacy `.doc`, which
 `scripts/corpus/doc_text.py` reads).
 
-## A constitution whose edits cannot be undone (MH-2878)
+## A constitution or law whose edits cannot be undone (MH-2878, MH-2835)
 
 The first form stops at an edit that does not record the text it replaced. For the constitutions of Kanton 10, Bosansko-podrinjski, Sarajevo, Tuzlanski,
 Unsko-sanski and Zeničko-dobojski kanton `scripts/lint/constitution_base.py` takes the first text from the ingest recipe, checks that the edits applied to it give
 `corpus/` word for word, and writes both files for the second form (`--base`, `--edits`). Another act with an ingest recipe that keeps its first text can be added the same way.
+MH-2835 added four laws the same way, `fbih-kz`, `fbih-zkp`, `fbih-zdm` and `fbih-ziks` (criminal code, criminal procedure, juveniles, execution of sanctions). For these it also writes one folder per
+amending act (`--base`, `--edits` and `--meta` in it): a shift is found word for word, so a later rewording of the same paragraph hides it from the run over all amendments.
 In the second form the articles `meta.json` calls repealed are taken as repealed only in the text after.

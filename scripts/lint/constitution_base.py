@@ -1,19 +1,24 @@
 #!/usr/bin/env python3
-"""The text of a cantonal constitution before its amendments, for the forward form of amendment.py (MH-2878):
+"""The text of an act before its amendments, for the forward form of amendment.py: six cantonal constitutions (MH-2878) and the
+FBiH criminal code, criminal procedure, juvenile and execution of sanctions laws (MH-2835):
 
-  python3 scripts/lint/constitution_base.py k10|bpk|zdk|usk|tk|ks OUT_DIR
+  python3 scripts/lint/constitution_base.py k10|bpk|zdk|usk|tk|ks|fbih-kz|fbih-zkp|fbih-zdm|fbih-ziks OUT_DIR
 
-amendment.py ACT_PATH rebuilds the text before by undoing the edits, which these six acts do not allow: some edits do not record the
+amendment.py ACT_PATH rebuilds the text before by undoing the edits, which these acts do not allow: some edits do not record the
 text they replaced. Their ingest recipes hold the first text anyway, so this runs the recipe up to the point where it applies the
 edits and writes OUT_DIR/base.jsonl (the first text) and OUT_DIR/edits.json, after checking that the edits applied to the first text
 give corpus/ word for word. It changes nothing in corpus/ but raw/ (not in git), where the recipe keeps the files it fetches. Then:
 
   python3 scripts/lint/amendment.py --base OUT_DIR/base.jsonl --meta corpus/ACT/meta.json --edits OUT_DIR/edits.json --rel ACT
 
+For the four laws it also writes OUT_DIR/<n>-<amending act>/ with base.jsonl, edits.json and meta.json of each amending act alone, on
+the text as it stood when that act came: a shift of paragraphs is found word for word, so it is seen best one amendment at a time.
+
 Python 3 standard library (usk and tk: also pypdf, as their recipe).
 """
 import copy
 import importlib
+import itertools
 import json
 import logging
 import sys
@@ -22,6 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts" / "corpus"))
 import amend  # noqa: E402
+from amendment import meta_before  # noqa: E402
 
 RECIPES = {
     "k10": ("k10_zp_constitutions", "canton-10/ustav-hercegbosanske-zupanije"),
@@ -31,14 +37,61 @@ RECIPES = {
     "tk": ("usk_tk_constitutions", "canton-tuzlanski/ustav-tuzlanskog-kantona"),
     "ks": ("ks_constitution_government", "canton-sarajevo/ustav-kantona-sarajevo"),
 }
+LAWS = {   # ingested by procurement.build_act
+    "fbih-kz": ("fbih_criminal_code", "fbih/krivicni-zakon-federacije-bosne-i-hercegovine"),
+    "fbih-zkp": ("fbih_criminal_procedure", "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine"),
+    "fbih-zdm": ("fbih_juveniles", "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"),
+    "fbih-ziks": ("fbih_criminal_sanctions", "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine"),
+}
+RECIPES.update(LAWS)
 
 
 class Reached(Exception):
     """The recipe has come to amend.apply."""
 
 
+def law_before(recipe, rel: str) -> tuple[list[dict], list[dict]]:
+    """Runs procurement.build_act up to its amendments, so only the page of the first text is fetched."""
+    import labour_bylaws
+    import procurement
+    apply = labour_bylaws.apply_amendments
+
+    def stop(act, articles, offline, read):
+        raise Reached(copy.deepcopy(articles))
+    labour_bylaws.apply_amendments = stop
+    try:
+        procurement.build_act(recipe.ACT, False)
+    except Reached as r:
+        edits = ROOT / "scripts" / "corpus" / "amendments" / (rel.replace("/", "-") + ".json")
+        return r.args[0], json.loads(edits.read_text(encoding="utf8"))
+    finally:
+        labour_bylaws.apply_amendments = apply
+    raise SystemExit(f"{rel}: the recipe applied no edits")
+
+
+def write(out: Path, base: list[dict], edits: list[dict]) -> None:
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "base.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in base), encoding="utf8")
+    (out / "edits.json").write_text(json.dumps(edits, ensure_ascii=False), encoding="utf8")
+
+
+def write_steps(out: Path, rel: str, base: list[dict], edits: list[dict]) -> None:
+    """One folder per run of edits of the same amending act ('58/25 čl. 59' is of 58/25), with the meta.json that fits its result:
+    an article a later act repeals is not repealed yet."""
+    text = copy.deepcopy(base)
+    meta = json.loads((ROOT / "corpus" / rel / "meta.json").read_text(encoding="utf8"))
+    runs = [(act, list(group)) for act, group in itertools.groupby(edits, key=lambda e: e["by"].split()[0].rstrip(","))]
+    for n, (act, group) in enumerate(runs, 1):
+        step = out / f"{n:02d}-{act.replace('/', '-')}"
+        write(step, text, group)
+        amend.apply(text, group)
+        (step / "meta.json").write_text(json.dumps(meta_before(meta, text), ensure_ascii=False), encoding="utf8")
+
+
 def before_and_edits(key: str) -> tuple[list[dict], list[dict]]:
     recipe = importlib.import_module(RECIPES[key][0])
+    if key in LAWS:
+        return law_before(recipe, RECIPES[key][1])
     if key in ("k10", "bpk"):               # their first text and edits are in git (scripts/corpus/transcribed/): nothing to fetch
         act = recipe.ACTS[key]
         path = ROOT / "scripts" / "corpus" / "amendments" / (RECIPES[key][1].replace("/", "-") + ".json")
@@ -73,9 +126,9 @@ def main() -> int:
     words = [[(a["article"], a["paragraphs"]) for a in side] for side in (after, stored)]
     if words[0] != words[1]:
         raise SystemExit(f"{key}: the edits applied to the first text do not give corpus/")
-    out.mkdir(parents=True, exist_ok=True)
-    (out / "base.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in base), encoding="utf8")
-    (out / "edits.json").write_text(json.dumps(edits, ensure_ascii=False), encoding="utf8")
+    write(out, base, edits)
+    if key in LAWS:
+        write_steps(out, RECIPES[key][1], base, edits)
     print(f"{RECIPES[key][1]}: {len(base)} entries before, {len(edits)} edits; applied they give corpus/ word for word")
     return 0
 

@@ -17,11 +17,11 @@ Acts: 1628 (1132 with extracted norms). Techniques: 10. Pairs: 16280.
 | threshold_grid | 32 | 496 | 391 | 245 | 47 | 175 | 223 | 19 | 1164 |
 | dead_rule | 23 | 496 | 269 | 289 | 0 | 0 | 10 | 541 | 1077 |
 | impossible_duty | 24 | 496 | 269 | 300 | 0 | 0 | 11 | 528 | 1089 |
-| definition_defect | 22 | 0 | 767 | 95 | 0 | 0 | 116 | 628 | 884 |
+| definition_defect | 21 | 0 | 767 | 95 | 0 | 0 | 116 | 629 | 883 |
 | gap | 24 | 496 | 272 | 395 | 0 | 0 | 17 | 424 | 1187 |
 | temporal_scope | 25 | 496 | 267 | 452 | 3 | 0 | 34 | 351 | 1240 |
 | joint_compliance | 16 | 496 | 386 | 113 | 8 | 42 | 566 | 1 | 1011 |
-| amendment_regression | 4 | 0 | 515 | 3 | 0 | 170 | 898 | 38 | 522 |
+| amendment_regression | 4 | 0 | 511 | 3 | 0 | 170 | 898 | 42 | 518 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
@@ -36,7 +36,7 @@ Acts: 1628 (1132 with extracted norms). Techniques: 10. Pairs: 16280.
 | health | 17 | 592 | 193 | 169 | 4 | 29 | 145 | 171 | 971 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 40 | 80 | 74 | 0 | 8 | 38 | 52 | 202 |
-| other | 113 | 1920 | 2437 | 1046 | 24 | 225 | 1265 | 1750 | 5516 |
+| other | 112 | 1920 | 2433 | 1046 | 24 | 225 | 1265 | 1755 | 5511 |
 | pensions | 0 | 168 | 41 | 42 | 0 | 20 | 15 | 14 | 251 |
 | procurement | 0 | 16 | 62 | 141 | 0 | 15 | 35 | 71 | 219 |
 | property | 15 | 0 | 76 | 119 | 4 | 23 | 60 | 93 | 210 |
@@ -58,7 +58,7 @@ Acts: 1628 (1132 with extracted norms). Techniques: 10. Pairs: 16280.
 | canton-unsko-sanski | 0 | 16 | 73 | 89 | 3 | 18 | 76 | 115 | 178 |
 | canton-zapadnohercegovacki | 19 | 280 | 76 | 95 | 2 | 33 | 134 | 161 | 470 |
 | canton-zenicko-dobojski | 3 | 16 | 64 | 41 | 8 | 17 | 53 | 118 | 124 |
-| fbih | 70 | 960 | 759 | 601 | 13 | 122 | 496 | 719 | 2390 |
+| fbih | 69 | 960 | 755 | 601 | 13 | 122 | 496 | 724 | 2385 |
 | rs | 14 | 1232 | 838 | 517 | 4 | 61 | 289 | 275 | 2601 |
 | state | 62 | 616 | 1180 | 559 | 2 | 119 | 569 | 723 | 2417 |
 
@@ -400,7 +400,7 @@ Acts: 1628 (1132 with extracted norms). Techniques: 10. Pairs: 16280.
 | `canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona` | partial | unsupported | unsupported | partial | partial | not_applicable | partial | partial | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-uvjetima-koje-treba-ispunjavati-kantonalna-bolnica` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
-| `fbih/krivicni-zakon-federacije-bosne-i-hercegovine` | partial | partial | limited | partial | partial | stale | partial | partial | not_applicable | pending |
+| `fbih/krivicni-zakon-federacije-bosne-i-hercegovine` | partial | partial | limited | partial | partial | searched | partial | partial | not_applicable | searched |
 | `fbih/lista-invaliditeta` | searched | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma` | partial | searched | unsupported | partial | partial | partial | partial | partial | partial | not_applicable |
 | `fbih/naredba-o-standardima-i-normativima-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
@@ -523,12 +523,12 @@ Acts: 1628 (1132 with extracted norms). Techniques: 10. Pairs: 16280.
 | `fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
 | `fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
-| `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
+| `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | searched |
 | `fbih/zakon-o-izvrsnom-postupku` | searched | searched | searched | searched | searched | partial | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa-invaliditetom-u-federaciji-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa` | searched | unsupported | unsupported | searched | partial | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-koncesijama` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | searched |
-| `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine` | partial | unsupported | limited | partial | partial | searched | partial | partial | not_applicable | pending |
+| `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine` | partial | unsupported | limited | partial | partial | searched | partial | partial | not_applicable | searched |
 | `fbih/zakon-o-licnom-imenu` | partial | unsupported | unsupported | searched | searched | partial | partial | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-lijekovima-koji-se-upotrebljavaju-u-veterinarstvu` | searched | unsupported | not_applicable | searched | partial | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-likvidacionom-postupku` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -592,7 +592,7 @@ Acts: 1628 (1132 with extracted norms). Techniques: 10. Pairs: 16280.
 | `fbih/zakon-o-veterinarstvu` | searched | not_applicable | partial | searched | searched | searched | searched | searched | partial | not_applicable |
 | `fbih/zakon-o-vodama` | searched | partial | partial | searched | searched | searched | searched | searched | partial | not_applicable |
 | `fbih/zakon-o-zastiti-civilnih-zrtava-rata` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
+| `fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | searched |
 | `fbih/zakon-o-zastiti-na-radu` | partial | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/zakon-o-zastiti-od-buke` | searched | partial | partial | searched | searched | searched | searched | searched | partial | not_applicable |
 | `fbih/zakon-o-zastiti-od-klevete-federacije-bosne-i-hercegovine` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -997,7 +997,6 @@ Acts: 1628 (1132 with extracted norms). Techniques: 10. Pairs: 16280.
 - `documentation/screening/mh-1265.json (MH-1265)`
 - `documentation/screening/mh-1278.json (MH-1278)`
 - `documentation/screening/mh-1288.json (MH-1288)`
-- `documentation/screening/mh-1292.json (MH-1292)`
 - `documentation/screening/mh-1298.json (MH-1298)`
 - `documentation/screening/mh-1301.json (MH-1301)`
 - `documentation/screening/mh-1305.json (MH-1305)`
@@ -1234,6 +1233,7 @@ Acts: 1628 (1132 with extracted norms). Techniques: 10. Pairs: 16280.
 - `documentation/screening/mh-2714.json (MH-2714)`
 - `documentation/screening/mh-2715.json (MH-2715)`
 - `documentation/screening/mh-2830.json (MH-2830)`
+- `documentation/screening/mh-2835.json (MH-2835)`
 - `documentation/screening/mh-2878.json (MH-2878)`
 - `documentation/screening/mh-3020.json (MH-3020)`
 - `documentation/screening/mh-3021.json (MH-3021)`
