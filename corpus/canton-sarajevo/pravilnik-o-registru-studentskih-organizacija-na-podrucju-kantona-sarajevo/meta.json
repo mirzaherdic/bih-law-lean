@@ -1,0 +1,27 @@
+{
+  "title": "Pravilnik o registru studentskih organizacija na području Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 47/14",
+  "published": {
+    "issue": "47/14",
+    "date": "2014-11-27",
+    "source": "the gazette page itself ('Četvrtak, 27. novembra 2014. godine')"
+  },
+  "source_urls": [
+    "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-12/Pravilnik%20o%20registru%20student.org_.KS_.pdf"
+  ],
+  "source_files": {
+    "47-14.pdf": "12f7ab8a0c34f6502d15667eb9c2340e13cb41a8e6d9770e1749c879854a97b1"
+  },
+  "fetched_at": "2027-01-01T19:08:44Z",
+  "consolidated": false,
+  "articles": 12,
+  "notes": [
+    "Made by the Minister for Education, Science and Youth of Kanton Sarajevo under čl. 12 of the Zakon o studentskom organizovanju (11/10); Broj 11-05-38-28970-1/14 of 18. 11. 2014, in force from the day it was made (čl. 12), nine days before publication on 27. 11. 2014 (pp. 1–5). The ministry's tasks are now those of the Ministry for Science, Higher Education and Youth, which publishes the rulebook in its list of regulations. čl. 179 of the Zakon o visokom obrazovanju (36/22) does not name it among the bylaws it repealed.",
+    "The forms (Obrazac upisa, Obrazac promjene, Obrazac R-SO) are entries after the articles, transcribed from images the PDF stores upside down; letterhead and signature lines are left out. The instruction printed on the cover of the register repeats čl. 6 st. (5) to (8) and is left out.",
+    "Kept as printed: 'ogranizacije' (title of čl. 3), 'Registra udruženja' in the form of entry; that form lists four annexes, čl. 4 st. (4) five (the aims of the organisation, c)).",
+    "Text as extracted: the text layer uses the old Latin YU font (CC-TimesRoman; scripts/corpus/yu_fonts.py), decoded; word gaps from 0.08 em. Words divided at a line end are joined; the issue's masthead, printed between čl. 5 st. (1) and (2), is left out.",
+    "Amendment check (2027-01-01, MH-3176): the act lists of every issue of Službene novine Kantona Sarajevo from 47/14 to 51/26 (scripts/corpus/gazette_toc.py --gazette ks; the issues whose page lists no act are in corpus/sources/canton-sarajevo--education.md), titles with 'STUDENTSK': no amendment, correction or repeal. The lists of the second half of 2014 and of several issues of 2015 are not conclusive."
+  ]
+}

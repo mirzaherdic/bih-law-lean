@@ -80,7 +80,7 @@ Recipe: `scripts/corpus/ks_higher_education.py` (addresses and SHA-256 in FILES)
 2015/005, 027, 036 to 043, 045, 046, 049; 2016/028, 029; 2017/020, 028, 040; 2018/028, 043; 2019/008; 2021/003. The other issues were read. The education laws of 2004 to 2016 in them are in the corpus (preschool 26/08, student organisation 11/10, adult education 40/15, research 26/16)
 or repealed (primary, secondary and higher education laws of 2004 to 2015); no other law in force was found; for the issues named, and the second half of 2014 above all, that is not conclusive. Laws before 2004 are not in any list.
 
-**Found, not ingested** (filed as MH-3176):
+**Found, not ingested** (filed as MH-3176; what became of each: next section):
 
 | Act | Gazette | Where |
 |---|---|---|
@@ -92,3 +92,22 @@ or repealed (primary, secondary and higher education laws of 2004 to 2015); no o
 | Pravilnik o jedinstvenom informacionom sistemu visokoškolske ustanove | 23/19 | act list only |
 
 Left out as acts of one institution or on one year's money: the University's own-revenue rulebook (7/16, 37/17), decisions on costs and fees, enrolment, the student centre. Collective agreements in higher education (10/24, 27/26) belong to labour.
+
+## Kanton Sarajevo: student records, public documents, student organisations, co-financing procedure (MH-3176)
+
+Recipe: `scripts/corpus/ks_higher_education.py` (keys `records`, `documents`, `students`, `procedures`; addresses and SHA-256 in FILES). Read on 2027-01-01.
+
+| Act | Published | Source and status |
+|---|---|---|
+| Pravilnik o sadržaju i izgledu, načinu vođenja matičnih knjiga i evidencije o izdatim diplomama | 46/23 (2. 11. 2023) | **Ingested** from unsa.ba, text layer; the forms (images) are left out |
+| Pravilnik o sadržaju javnih isprava | 46/23, 3/24 | **Ingested**, amendment applied. 46/23 on unsa.ba, text layer, forms (37 pages of images) left out; 3/24 on mon.ks.gov.ba, a scan of a printout of the gazette's web page |
+| Pravilnik o registru studentskih organizacija na području Kantona Sarajevo | 47/14 (27. 11. 2014) | **Ingested** from mon.ks.gov.ba: Latin YU font, word gaps from 0.08 em; the three forms are images stored upside down, transcribed |
+| Pravilnik o internim procedurama sufinansiranja institucija … čiji je osnivač BiH | Broj 27-11-1010/26 of 12. 3. 2026 | **Ingested** from mon.ks.gov.ba (`2026-03/`), a signed scan of 2 pages. **Not published in the gazette**: its čl. 10 asks for publication on the Ministry's website only, and no act list of 2026 names it |
+| Pravilnik o priznavanju inostranih visokoškolskih kvalifikacija | 51/17, 20/20 | **Not ingested: repealed** by čl. 179 st. (1) c) of the Zakon o visokom obrazovanju (36/22), from 16. 9. 2022. Both texts were read (scan of 51/17, pp. 295–300; 20/20, pp. 13–14, changes two time limits from 7 to 15 days). The Ministry's list still carries them |
+| Pravilnik o jedinstvenom informacionom sistemu visokoškolske ustanove | 23/19 | **Unavailable, and repealed** by čl. 179 st. (1) b) of the same law. Searched: the Ministry's list (`mon.ks.gov.ba/propisi?page=0` … `4`), one web search with title and number. No need to look again |
+
+- **Recognition since 2022.** Čl. 82 st. (6) of the law leaves the procedure to a rulebook of each institution. Those of the University of Sarajevo (Senate, 27. 10. 2022) and the International University of Sarajevo
+  (10. 10. 2022) came up in a web search (ff.unsa.ba, ius.edu.ba; not read); acts of one institution, left out. Čl. 12 of the rulebook on public documents and čl. 47 of the rulebook on records still set the content of the
+  decision on recognition and of its register.
+- **Amendment check.** Act lists of 2014 to 51/26, `gazette_toc.py --gazette ks` (DIPLOM, MATIČN … KNJIG, JAVNIH ISPRAVA, STUDENTSK, INOSTRANIH, INTERNIM PROCEDUR, SUFINANSIRANJ): of the four acts ingested only 3/24 amends one; no repeal. The issues whose
+  page lists no act are those named in the section of MH-3009 (for 47/14 above all the rest of 2014 and thirteen issues of 2015 are not conclusive).

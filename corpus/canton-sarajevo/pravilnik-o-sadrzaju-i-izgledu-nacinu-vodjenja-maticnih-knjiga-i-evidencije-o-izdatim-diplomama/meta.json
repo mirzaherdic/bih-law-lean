@@ -1,0 +1,27 @@
+{
+  "title": "Pravilnik o sadržaju i izgledu, načinu vođenja matičnih knjiga i evidencije o izdatim diplomama",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 46/23",
+  "published": {
+    "issue": "46/23",
+    "date": "2023-11-02",
+    "source": "the gazette page itself ('Četvrtak, 2. 11. 2023.')"
+  },
+  "source_urls": [
+    "https://unsa.ba/sites/default/files/dodatak/2024-01/Pravilnik%20maticne%20knjige%20i%20evidencije.pdf"
+  ],
+  "source_files": {
+    "46-23-records.pdf": "7c477b9ec92c5f8c81848c63a88155cf483a75c4194a5bc6d436802995cfd146"
+  },
+  "fetched_at": "2027-01-01T19:07:11Z",
+  "consolidated": false,
+  "articles": 52,
+  "notes": [
+    "Made by the Minister for Science, Higher Education and Youth of Kanton Sarajevo under čl. 75 st. (2) of the Zakon o visokom obrazovanju (36/22); Broj 27/03-34-29992-9/23 of 20. 10. 2023, in force from 3. 11. 2023, applied from the academic year 2024/2025 (čl. 52). It repeals no earlier rulebook; for students of the pre-Bologna system čl. 51 points to the rulebook of the Socialist Republic (Službeni list SR BiH 26/91, R BiH 17/93).",
+    "The forms named in čl. 4 to 46 (prilog 1 to 18, VŠO-ST to VŠO-NO-D) are not entries here: those that are printed follow the signature as images of ruled pages. What each register contains is in the articles themselves.",
+    "Kept as printed: 'ušešće' (čl. 3, 11), 'učešče' (čl. 7), 'opaćina' (čl. 17), 'na daljin - DL' (čl. 21), 'cjdoživotnog' (čl. 30), 'specijalističog' (čl. 41), 'VŠO-R- prilog 10.' (čl. 28), a closing bracket without an opening one (čl. 45); lists that go from p) to r); čl. 38, on the dual study, speaks of the 'prvi ciklus studija'; čl. 30 i) lists the registers of incoming students among the records of documents issued. The title of čl. 25 has no brackets.",
+    "Amendment check (2027-01-01, MH-3176): the act lists of every issue of Službene novine Kantona Sarajevo from 46/23 to 51/26 (scripts/corpus/gazette_toc.py --gazette ks; the issues whose page lists no act are in corpus/sources/canton-sarajevo--education.md), titles with 'DIPLOM' and 'MATIČN': no amendment, correction or repeal.",
+    "Text as extracted (scripts/corpus/ks_higher_education.py): the fonts' ĉ, Ĉ, ţ, Ţ, Ċ and Ď read as č, Č, ž, Ž and đ; running headers, enacting clause, title and signature left out. Titles printed over two lines, moved to the heading: čl. 17, čl. 19, čl. 32, čl. 34, čl. 36, čl. 38, čl. 40, čl. 42, čl. 44, čl. 45, čl. 46, čl. 48."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Pravilnik o sadržaju javnih isprava",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 46/23, 3/24",
+  "published": {
+    "issue": "46/23",
+    "date": "2023-11-02",
+    "source": "the gazette page itself ('Četvrtak, 2. 11. 2023.')"
+  },
+  "source_urls": [
+    "https://unsa.ba/sites/default/files/dodatak/2024-01/Pravilnik%20o%20sadrzaju%20javnih%20isprava.pdf",
+    "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-02/Pravilnik%20o%20dopunama%20Pravilnika%20o%20sadrzaju%20javnih%20isprava%202024_0.pdf"
+  ],
+  "source_files": {
+    "46-23-documents.pdf": "aab7eb87981977a006d4d8702a092f916a88ae44a1852b4ae34ad87018cefeef",
+    "3-24-documents.pdf": "cbe08436debe1d612a3102d663f671eeb14649a544b282c91f156837868ad99d"
+  },
+  "fetched_at": "2027-01-01T19:08:46Z",
+  "consolidated": false,
+  "articles": 20,
+  "notes": [
+    "Made by the Minister for Science, Higher Education and Youth of Kanton Sarajevo under čl. 76 st. (3) of the Zakon o visokom obrazovanju (36/22); Broj 27/03-34-29987-5/23 of 24. 10. 2023, in force from 3. 11. 2023 (čl. 20). It repealed the rulebook of 49/19 (čl. 19). The documents are those issued by institutions of higher education in the canton (čl. 1).",
+    "Amendment applied: 3/24 (25. 1. 2024), which prints the same number, Broj 27/03-34-29987-5/23, with the date 15. 1. 2024: čl. 15 st. (5) and (6), in force the day after publication. Its text was transcribed from the Ministry's scan of a printout of the gazette's web page.",
+    "The forms (Obrazac 1 to 15.1, 37 pages of images) are not entries here; the articles give the size of each document and the number of its form.",
+    "Kept as printed: 'istaknutnog' (čl. 6), 'prizanavanja' (čl. 12), 'cerifikatu' (čl. 13), 'predbolonjskom', an unclosed bracket in čl. 18, 'a štampa Obrascu 7.2.' (čl. 4); čl. 3 st. (8) prints the diploma of the dual study at 21 cm x 29,7 cm on the form 'iz stava (3)', which is 25 cm x 35 cm; čl. 5 st. (5) to (7) give one size for the second, integrated and third cycle.",
+    "Amendment check (2027-01-01, MH-3176): the act lists of every issue of Službene novine Kantona Sarajevo from 46/23 to 51/26 (scripts/corpus/gazette_toc.py --gazette ks; the issues whose page lists no act are in corpus/sources/canton-sarajevo--education.md), titles with 'JAVNIH ISPRAVA': 3/24 and no repeal.",
+    "Edits applied: 3/24 čl. 1: insert_paragraph čl. 15; 3/24 čl. 1: insert_paragraph čl. 15.",
+    "Text as extracted (scripts/corpus/ks_higher_education.py): the fonts' ĉ, Ĉ, ţ, Ţ, Ċ and Ď read as č, Č, ž, Ž and đ; running headers, enacting clause, title and signature left out. Titles printed over two lines, moved to the heading: čl. 7."
+  ]
+}

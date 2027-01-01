@@ -81,6 +81,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Public order law (MH-1672) | `notes/canton-sarajevo.md` |
 | Constitution and law on the Government (MH-2054) | `notes/canton-sarajevo.md` |
 | Law on the ministries and other administrative bodies (MH-2042) | `notes/canton-sarajevo.md` |
+| Implementing acts on higher education, second part (MH-3176) | `notes/canton-sarajevo.md` |
 | Zakon o arhivskoj djelatnosti (MH-2115) | `notes/canton-sarajevo.md` |
 | Zakon o radu u Kantonu Sarajevo (MH-2326) | `notes/canton-sarajevo.md` |
 | Register of officials' property (MH-2921) | `notes/canton-sarajevo.md` |
