@@ -1,0 +1,46 @@
+{
+  "title": "Pravilnik o postupku, načinu i uvjetima ocjenjivanja i napredovanja učitelja, nastavnika i stručnih suradnika u osnovnoj i srednjoj školi",
+  "jurisdiction": "canton-posavski",
+  "rank": "bylaw",
+  "gazette": "Narodne novine Županije Posavske 16/22, 4/24, 1/26",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2027-01-01T23:32:58Z",
+  "consolidated": false,
+  "articles": 30,
+  "published": {
+    "issue": "16/22",
+    "date": "2022-10-21",
+    "source": "the issue's masthead ('Godina 27 Broj 16 Orašje, 21. listopada 2022. godine')"
+  },
+  "source_files": {
+    "16/22": {
+      "folder": "2022",
+      "name": "Narodne novine ŽP br. 16_ .pdf",
+      "sha256": "c921cb2dc80806d85e86ff30486bdc46c6ab8a1a71e27b1a3f9da62fa88b9d46"
+    },
+    "4/24": {
+      "folder": "2024",
+      "name": "Narodne novine ŽP br. 4.pdf",
+      "sha256": "f17b7dd513d83234529b9682266bac93a1aba7cce71ae7e5a6fa0c482cdd2e5a"
+    },
+    "1/26": {
+      "folder": "2026",
+      "name": "Narodne novine ŽP br. 1.pdf",
+      "sha256": "1eaed29b45b8cd4999e7d71099786ed5c491f8b8bc3ee895a67bf189ce7cc815"
+    }
+  },
+  "notes": [
+    "Source: whole issues of Narodne novine Županije Posavske in the Government's Proton Drive share, read 2027-01-01 (names and SHA-256 in source_files). The issues of 1999 to 2007 are Word files, the later ones PDFs with a text layer. Text layer and Word text only, no page images compared.",
+    "Base: 16/22 of 21. 10. 2022 (from p. 1309; Broj: 06-34-252-7/22; in force on adoption, 3. 10. 2022). Applied: 4/24 (pp. 234-235; Broj: 06-02-127-4/24; in force on adoption, 6. 3. 2024). 1/26 (p. 37; in force on adoption, 28. 1. 2026) replaces only the forms Prilog 1 and Prilog 2 and changes no article. Applied by scripts/corpus/amendments/canton-posavski-<slug>.json; no consolidated text holds them.",
+    "Amendment check (2027-01-01): the yearly registers in the share (1998 to 2010, 2015, 2018 to 2025) and the text of every issue from 1/22 to 15/26, the last in the share, were searched for the act's title; for the years without a register (2011 to 2014, 2016, 2017) the search of every issue made in MH-3011 (2026-12-29) is relied on. Nothing beyond the issues named here. Judgments published only in Službene novine FBiH were not searched.",
+    "4/24 čl. 6 and 14 delete čl. 8 and 9 and renumber čl. 10 to 32 as čl. 8 to 30. **It does not adapt the references inside the text**: they still give the numbers of 16/22. So 'članak 13.' and 'članak 14.' (marks) are now čl. 11 and 12, 'članak 15.' (the commission) is čl. 13, 'članak 19.' and 'članak 20.' (mentor, savjetnik) are čl. 17 and 18, 'članak 21.' is čl. 19, 'članaka 5. do 11.' is čl. 5 to 9. They are kept as printed.",
+    "The lists of elements (Prilog 1 to 6, the scoring forms printed after 4/24 and, for Prilog 1 and 2, after 1/26) are not in articles.jsonl: the indicators and points they hold must be read in the issue before a finding rests on a score.",
+    "4/24 čl. 15 replaces 'Prilog 1', 'Prilog 2' and 'Prilog 3' by three new ones, while the new čl. 6 st. (2) names six.",
+    "As printed: words run together in 16/22 ('svaprava uvrijeme', 'radastručnog', 'natemelju', 'sukladnoovom'); čl. 11 st. (1) 'nezadovoljava' beside 'ne zadovoljava'; čl. 12 st. (6) names points a) and b) of čl. 6, which 4/24 gave to other elements; the last article of 1/26 is numbered 16.",
+    "Hyphens at line ends were kept (compounds): odgojno-obrazovnih, odgojno-obrazovnog, odgojno-obrazovnoj, stručno-pedagoškog, stručno-pedagoškom, suradnika-knjižničara).",
+    "Edits applied: 46."
+  ]
+}

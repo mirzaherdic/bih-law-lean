@@ -6304,5 +6304,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.Canton10PravilnikOUpisuDjeceUOsnovnuSkolu.lint_00630",
   "found_in": "MH-3195"
+ },
+ {
+  "id": "LINT-00631",
+  "category": "broken_internal_ref",
+  "act": "canton-posavski/pravilnik-o-postupku-nacinu-i-uvjetima-ocjenjivanja-i-napredovanja-ucitelja-nastavnika-i-strucnih-suradnika-u-osnovnoj-i-srednjoj-skoli",
+  "article": "čl. 13",
+  "quote": "članka 13. stavak (5) i članka 14. stavak (5) ovoga Pravilnika",
+  "target": "čl. 14 st. 5",
+  "target_act": "canton-posavski/pravilnik-o-postupku-nacinu-i-uvjetima-ocjenjivanja-i-napredovanja-ucitelja-nastavnika-i-strucnih-suradnika-u-osnovnoj-i-srednjoj-skoli",
+  "target_article": "čl. 14",
+  "target_paragraph": 5,
+  "evidence": "canton-posavski/pravilnik-o-postupku-nacinu-i-uvjetima-ocjenjivanja-i-napredovanja-ucitelja-nastavnika-i-strucnih-suradnika-u-osnovnoj-i-srednjoj-skoli čl. 14 has 4 paragraph(s) (numbered 1 to 4). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonPosavskiPravilnikOPostupkuNacinuIUvjetimaOcjenjivanjaI.lint_00631",
+  "found_in": "MH-3198"
  }
 ]
