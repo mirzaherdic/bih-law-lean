@@ -1,0 +1,47 @@
+{
+  "title": "Правилник о тематском вредновању",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 1/26",
+  "published": {
+    "issue": "1/26",
+    "date": "2026-01-12",
+    "source": "table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs, read 2027-01-01, MH-3164)"
+  },
+  "source_urls": [
+    "https://avors.org/images/propisi/Pravilnik_o_tematskom_vrednovanju_26.pdf"
+  ],
+  "fetched_at": "2027-01-01T17:50:38Z",
+  "consolidated": false,
+  "articles": 16,
+  "notes": [
+    "Bylaw of the director of the Agency for Higher Education under the Zakon o Agenciji za visoko obrazovanje Republike Srpske (42/24, corpus/rs/zakon-o-agenciji-za-visoko-obrazovanje-republike-srpske) čl. 50 st. 1, 27 November 2025; in force 20. 1. 2026. It repealed the rulebook of 8 October 2021 (čl. 15), which is not ingested.",
+    "Text: the Agency for Higher Education's own copy, linked on the Agency's page of regulations (avors.org, 'Прописи', read 2027-01-01, MH-3164), with a Cyrillic text layer (pdf_text.py); it is not a gazette page. Its cover names 1/26; the act list of that issue (12. 1. 2026) has the rulebook.",
+    "Kept as published: the typing slips 'Кооридинатор', 'врдновања', 'рецензаната'; čl. 2 st. 7 'из става 1, Т 2, 3. и 4.'; čl. 13 st. 4 refers to the plan 'из става 2.', which st. 3 names. The forms (ТВ АВОРС 01, 02, ОБ АВОРС 09) are not in the file.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2014–2026 (gazette_toc.py --gazette rs, read 2027-01-01, MH-3164; every act listed under the Agency, and the patterns 'ZVANJA', 'STRUKOVNIH', 'VISOKOSKOLSK', 'AKREDITACIJ', 'STUDIJSK', 'TEMATSK', 'STATUT.*AGENCIJ', 'INTERN.*KVALITETA'; issues listing no act and not conclusive from their PDF: 2014/39, 105, 2016/75, 99, 2018/55, 110, 2020/113, 2021/3, 2022/116, 2024/74, 104) list no amendment.",
+    "Lines joined (a paragraph broken in the source): the previous line + 'АВОРС 01).'; the previous line + 'ОБ АВОРС 09.'; the previous line + '01/1.5.398/21'.",
+    "The division title 'I ОПШТА ОДРЕДБА' printed between the act's title and its first article is set as the part of the articles up to the next division title (split_articles cannot tell it from the act's title in capitals).",
+    "Cyrillic words with Latin letters of the same shape in the text layer, kept as published: čl. 11 'Комисијa'."
+  ],
+  "validity": {
+    "in_force": {
+      "date": "2026-01-20",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 16",
+      "words": "Овај правилник ступа на снагу осмог дана од дана објављивања"
+    },
+    "applies_from": {
+      "date": "2026-01-20",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 16",
+      "words": "Овај правилник ступа на снагу осмог дана од дана објављивања",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službeni glasnik Republike Srpske 2014–2026 (gazette_toc.py --gazette rs, read 2027-01-01, MH-3164; every act listed under the Agency, and the patterns 'ZVANJA', 'STRUKOVNIH', 'VISOKOSKOLSK', 'AKREDITACIJ', 'STUDIJSK', 'TEMATSK', 'STATUT.*AGENCIJ', 'INTERN.*KVALITETA'; issues listing no act and not conclusive from their PDF: 2014/39, 105, 2016/75, 99, 2018/55, 110, 2020/113, 2021/3, 2022/116, 2024/74, 104) list no act repealing it"
+    },
+    "issue": "MH-3164"
+  }
+}

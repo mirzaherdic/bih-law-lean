@@ -145,7 +145,7 @@ each act's `meta.json`). The answers they and the texts give:
 | rs | Правилник о почетној акредитацији високошколских установа и студијских програма | 56/25, 24/26 | The Agency's copy of 56/25 and the gazette page of 24/26, both on `avors.org` | **Ingested** (24), 24/26 applied (11 edits) |
 | rs | Правилник о поступку признавања стране високошколске квалификације | 56/25 | The Agency's copy | **Ingested** (15) |
 | rs | Правилник о акредитацији високошколских установа и студијских програма | 19/26 | The Agency's copy | **Ingested** (46) |
-| rs | Standards for initial accreditation, for institutions and for study programmes 73/26; rulebooks on thematic evaluation, the register, fees and internal quality assurance; the Agency's Statute | 73/26; others not dated | `avors.org/index.php/sr/propisi` links all of them | Left for MH-3164, with the rulebook on the List of titles (117/14); norms of the ingested acts: MH-3163 |
+| rs | Standards 73/26; rulebooks on thematic evaluation, the register, fees and internal quality assurance; the Agency's Statute; the List of titles (117/14) | see the record | `corpus/sources/rs--higher-education-agency.md` | **Ingested** (MH-3164); norms of the acts above: MH-3163 |
 
 - The text layer of the 33/14 gazette pages gives Cyrillic letters as codes U+0230–U+0286, a fixed distance below the letters;
   `rs_higher_education.shift` decodes them. The decoding was checked word by word against the adopted text.

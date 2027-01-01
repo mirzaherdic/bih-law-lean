@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00608",
+  "category": "repeated_word",
+  "act": "rs/pravilnik-o-vodjenju-registra-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa",
+  "article": "čl. 3",
+  "quote": "се се",
+  "target": "'се' twice",
+  "word": "се",
+  "paragraph": 2,
+  "offset": 70,
+  "evidence": "'се се' in čl. 3 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsPravilnikOVodjenjuRegistraAkreditovanihVisokoskolskihUstan.lint_00608",
+  "found_in": "MH-3164"
+ }
+]

@@ -1,0 +1,25 @@
+{
+  "title": "Правилник о одређивању висине накнада за пружање услуга из надлежности Агенције за високо образовање Републике Српске и врстама и начину расподјеле властитих прихода",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Numbers 01/6.5.141-1/21 of 23 April 2021, 01/6.5.276-3/21 of 2 July 2021 and 1-02-1-92-4/23 of 6 April 2023 (website of the Agency; not in a gazette)",
+  "source_urls": [
+    "https://avors.org/images/propisi/Pravilnik_o_odredjivanju_visine_naknada_AVORS.pdf",
+    "https://avors.org/images/propisi/121Pravilnik_o_dopunama_Pravilnika_o_odredjivanju_visine_naknada_za_pruzanje_usluga_iz_nadleznosti_Agencije_za_visoko_obrazovanje_Republike_Srpske.pdf",
+    "https://avors.org/images/propisi/122Pravilnik_o_izmjenama_i_dopunama_Pravilnika_o_odredjivanju_visine_naknada_Agencije.pdf"
+  ],
+  "fetched_at": "2027-01-01T17:50:50Z",
+  "consolidated": false,
+  "articles": 30,
+  "notes": [
+    "Bylaw of the Management Board of the Agency for Higher Education under the Zakon o obezbjeđenju kvaliteta u visokom obrazovanju Republike Srpske 67/20 (corpus/rs/zakon-o-obezbjedjenju-kvaliteta-u-visokom-obrazovanju-republike-srpske) čl. 39; in force on its adoption, 23 April 2021 (čl. 29). Amended on 2 July 2021 (in force the same day) and on 6 April 2023 (in force the next day).",
+    "That law ended on 25. 5. 2024; the Zakon o Agenciji za visoko obrazovanje Republike Srpske (42/24, corpus/rs/zakon-o-agenciji-za-visoko-obrazovanje-republike-srpske) čl. 59 st. 4 keeps the bylaws made under it until new ones are adopted, where they are not contrary to 42/24. The Agency's page still lists the rulebook and both amendments among the regulations in force, and no later rulebook on fees was found. Its references to the Statute are to the Statute of 2020 (103/20).",
+    "Text: the Agency for Higher Education's own copy, linked on the Agency's page of regulations (avors.org, 'Прописи', read 2027-01-01, MH-3164), with a Cyrillic text layer (pdf_text.py); it is not a gazette page.",
+    "Not published in Službeni glasnik Republike Srpske: the act lists of Službeni glasnik Republike Srpske 2014–2026 (gazette_toc.py --gazette rs, read 2027-01-01, MH-3164; every act listed under the Agency, and the patterns 'ZVANJA', 'STRUKOVNIH', 'VISOKOSKOLSK', 'AKREDITACIJ', 'STUDIJSK', 'TEMATSK', 'STATUT.*AGENCIJ', 'INTERN.*KVALITETA'; issues listing no act and not conclusive from their PDF: 2014/39, 105, 2016/75, 99, 2018/55, 110, 2020/113, 2021/3, 2022/116, 2024/74, 104) do not list it. The Statute of 2024 čl. 57 st. 2 publishes the Agency's acts other than the standards and four named rulebooks on its website.",
+    "The amendment of 6 April 2023 inserts a new čl. 24 under a new title of division VII, and the former čl. 24 (fee for a professional opinion) becomes čl. 24a. It adds the words ', уколико …' after '150 КМ' in čl. 24a st. 1; the full stop that followed the amount is dropped.",
+    "Corrected: 'организацију научностручног скупа' → 'организацију научно-стручног скупа' (the page breaks the word at its own hyphen; čl. 18 st. 1 prints 'научних и стручних скупова').",
+    "The division title 'I ОПШТЕ ОДРЕДБЕ' printed between the act's title and its first article is set as the part of the articles up to the next division title (split_articles cannot tell it from the act's title in capitals).",
+    "Amendments applied by scripts/corpus/rs_higher_education_bylaws.py (amend.py, edits in scripts/corpus/amendments/rs-pravilnik-o-odredjivanju-visine-naknada-za-pruzanje-usluga-iz-nadleznosti-agencije-za-visoko-obrazovanje.json; every inserted text was found in the amending act): 01/6.5.276-3/21 čl. 1: replace čl. 14; 01/6.5.276-3/21 čl. 1: replace čl. 14; 01/6.5.276-3/21 čl. 1: insert_paragraph čl. 14; 01/6.5.276-3/21 čl. 1: insert_paragraph čl. 14; 1-02-1-92-4/23 čl. 1: replace čl. 2; 1-02-1-92-4/23 čl. 2: replace čl. 12; 1-02-1-92-4/23 čl. 3: renumber_article čl. 24; 1-02-1-92-4/23 čl. 3: set_title čl. 24a; 1-02-1-92-4/23 čl. 3: insert_article čl. 24; 1-02-1-92-4/23 čl. 3: replace čl. 24a.",
+    "Cyrillic words with Latin letters of the same shape in the text layer, kept as published: čl. 6 'KM', čl. 6 'KM', čl. 7 'KM', čl. 7 'KM', čl. 7 'KM', čl. 7 'KM', čl. 8 'програмa', čl. 11 'програмa', čl. 11 'програмa', čl. 20 'научноистраживачкиx', čl. 20 'тe', čl. 27 'одрeђивању'."
+  ]
+}

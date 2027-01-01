@@ -47588,7 +47588,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **236** · reference to a deleted provision: **52** · repeated word: **78**
+Total: broken reference to another act: **3** · broken internal reference: **236** · reference to a deleted provision: **52** · repeated word: **79**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -48622,6 +48622,12 @@ broken internal reference: 1
 broken internal reference: 1
 
 - LINT-00557 (probable, broken internal reference) čl. 238: “члана 160. став 1. тачка 20) овог правилника” → čl. 160 st. 1 tač. 20. rs/pravilnik-o-uslovima-za-pocetak-rada-zdravstvene-ustanove čl. 160 st. 1 lists 11 numbered points (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11) and no point 20. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsPravilnikOUslovimaZaPocetakRadaZdravstveneUstanove.lint_00557`
+
+### corpus/rs/pravilnik-o-vodjenju-registra-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa
+
+repeated word: 1
+
+- LINT-00608 (probable, repeated word) čl. 3: “се се”. 'се се' in čl. 3 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.RsPravilnikOVodjenjuRegistraAkreditovanihVisokoskolskihUstan.lint_00608`
 
 ### corpus/rs/zakon-o-apotekarskoj-djelatnosti
 
