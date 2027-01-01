@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3186 · Ingested the Zapadnohercegovački kanton law on research 7/98 (48 articles) and its rulebooks on the register of scientific organisations 22/15 (21) and the classification of scientific fields 14/17 (4); no amendment found; norms: MH-3496
 - 2027-01-01 · MH-3185 · Prilog broj 1 of the BPK primary education standards (10/23, 18 picture pages, 21 equipment tables) transcribed as the entry Prilog 1 and checked against the pictures; 14 norms added for what it sets beyond čl. 50 and 73; search stays MH-3493
 - 2027-01-01 · MH-3184 · 386 norms of the Bosansko-podrinjski kanton pedagogical standards for preschool education (9/10, 12/14, 4/18, 1/22) extracted, coverage complete; candidate search MH-3494 filed
 - 2027-01-01 · MH-3176 · Ingested four Kanton Sarajevo rulebooks on higher education (student records 46/23, public documents 46/23 with 3/24, register of student organisations 47/14, co-financing procedure of 2026, not in the gazette); the recognition (51/17) and information system (23/19) rulebooks are repealed by 36/22 čl. 179 and left out; extraction filed as MH-3482

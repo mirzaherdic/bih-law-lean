@@ -159,8 +159,8 @@ and 2016/17 are partly garbled), the issue texts of 2017–2018 and 2020–2025 
 pages (`mozkszzh.gov.ba`, slow). Issues of 2026 need a subscription.
 
 **The canton has a law on research**: Zakon o znanstvenoistraživačkoj djelatnosti, Narodne novine ŽZH 7/98, p. 327 (index 1998, item 12;
-adopted 26. 5. 1998). The issue is in the guest archive; its text layer garbles č, ž and others. No amendment was found; 22/15 (item 328) and
-26/22 cite it as 7/98. Its rulebooks: register of scientific organisations 22/15, p. 706; scientific fields 14/17, p. 535.
+adopted 26. 5. 1998). The issue is in the guest archive; its text layer garbles č, ž and others. No amendment was found; 22/15 (item 328)
+cites it as 7/98, 26/22 names it without a number. Ingested by MH-3186, below. Its rulebooks: register of scientific organisations 22/15, p. 706; scientific fields 14/17, p. 535.
 
 | Act | Gazette | Notes |
 |---|---|---|
@@ -188,3 +188,22 @@ adopted 26. 5. 1998). The issue is in the guest archive; its text layer garbles 
 
 Not found: a rulebook on disciplinary measures. "Pedagoška mjerila" on the number of pupils and on teaching hours are named in the exam literature of
 11/21 and 4/23, but no issue with them was found. Files of the Ministry: `mozkszzh.gov.ba/wp-content/uploads/<year>/<month>/`.
+
+### ŽZH: research law and its two rulebooks (MH-3186)
+
+Recipe: `scripts/corpus/zzh_research.py` (transcription
+`scripts/corpus/transcribed/canton-zapadnohercegovacki-zakon-o-znanstvenoistrazivackoj-djelatnosti-7-98.txt`). Searched on 2027-01-01.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o znanstvenoistraživačkoj djelatnosti | Narodne novine Županije Zapadnohercegovačke 7/98 of 16. 6. 1998 (item 62, pp. 327–332; adopted 26. 5. 1998, Broj: 01-X-110/98) | **Ingested**, as published; 48 articles |
+| Pravilnik o postupku utvrđivanja uvjeta, sadržaju i načinu vođenja registra znanstvenih organizacija | 22/15 of 11. 9. 2015 (item 328, pp. 706–709; Broj: 07-01-84-4/15) | **Ingested**, as published; 21 articles and the form of the Register |
+| Pravilnik o klasifikaciji znanstvenih područja, polja i grana | 14/17 of 30. 8. 2017 (item 363, pp. 535–540; Broj: 07-01-542-2/17) | **Ingested**, as published; 4 articles. Made under the higher education law (čl. 155 g)), not the research law |
+
+**Files read**: the whole issues from the guest archive of `skupstina-zzh.ba` (`zzh_pay_base.archive`; SHA-256 in the recipe). 7/98 is a scan
+(JPEG background with fax masks, drawn with `g4.py --place`; PDF pages 27–32): transcribed, then compared with its OCR layer letter for
+letter, diacritics folded. 22/15 and 14/17 have a text layer; the form on p. 709 is an image in strips, transcribed.
+
+**Amendment check.** The yearly indexes to 2019 (that of 2016 partly garbled; that of 2020 without text) and the issues of 2017, 2018 and 2020
+to 27/25, searched for the words of the titles: no later act on any of the three. Issues of the last 365 days need a subscription. The rulebooks that
+čl. 34 and 36 of the law require (records of scientists and of experts) were not found in the same search.
