@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3144 · Central Bank law, Brčko law on banks and the laws on the two banking agencies, techniques left open: six candidates (BIH-4096 to 4101: Governor's term, reserve assets, money market, consent of a Brčko bank regulator that does not exist (twins), fine without a limit); no list or threshold for a schedule; certify batches MH-3555 and MH-3556
 - 2027-01-01 · MH-2904 · RS laws on domestic violence, cultural goods, nature, weapons and hunting searched within themselves and against KZ RS čl. 190, 244, 361, 375, 379, 392: 14 candidates (BIH-4061 to 4074), none against the code (ZoP čl. 8 orders misdemeanour and offence); certify MH-3547, MH-3549
 - 2027-01-01 · MH-3118 · Health acts of the Una-Sana, Tuzla, Zenica-Doboj and Bosnian-Podrinje cantons and the laws on institutions: open techniques closed; boards of three against 40 % of each sex (BIH-4045, 4046), certify in MH-3545.
 - 2027-01-01 · MH-3117 · Find candidates: health laws of Kanton 10, ŽZH and Posavina, techniques left open: 3 candidates (BIH-4047 to 4049, against the FBiH records and patients' rights laws), record mh-3117.json

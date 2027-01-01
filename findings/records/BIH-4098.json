@@ -1,0 +1,32 @@
+{
+  "id": "BIH-4098",
+  "title": "Short-term foreign government securities: the Central Bank of BiH may engage in no money market operation, including securities of any kind (Zakon o Centralnoj banci čl. 37) vs it invests its foreign assets in liquid government and central bank securities (čl. 50 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+      "article": "čl. 37",
+      "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+      "quote": "Centralna banka se neće uključivati u nikakve operacije na tržištu novca, uključujući tu i vrijednosne papire bilo koje vrste."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+      "article": "čl. 50 st. 2",
+      "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+      "quote": "Centralna banka investira stranu aktivu u skladu sa principima i praksom zdravog ulaganja i samo u likvidnim vrijednosnim papirima koje izdaje Vlada ili centralna banka zemlje u čijoj valuti su izraženi vrijednosni papiri"
+    }
+  ],
+  "explanation": "Who: the Central Bank. Witness: it buys six-month treasury bills of the government in whose currency they are issued. čl. 50 st. 2 tells it to invest foreign assets in just such liquid securities; čl. 37 forbids 'any operations on the money market, including securities of any kind', without an exception or a reference to čl. 50. Treasury bills are traded on the money market. Doubts for the certify session, the first strong: (1) čl. 37 stands among the monetary functions and may mean operations on the domestic market (open market operations), which a currency board does not conduct; the text does not say so; (2) čl. 50 st. 2 may be the special rule for the reserves; (3) the law does not define the money market. That a six-month bill is a money market instrument is a fact outside the law. Found in MH-3144 (documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md).",
+  "explanation_bs": "Primjer: Centralna banka kupi šestomjesečne trezorske zapise strane vlade. Čl. 50 st. 2 nalaže ulaganje strane aktive u takve likvidne papire, a čl. 37 zabranjuje sve operacije na tržištu novca, uključujući vrijednosne papire bilo koje vrste. Sumnja: čl. 37 možda misli samo na domaće tržište, a čl. 50 može biti posebno pravilo za rezerve.",
+  "found_in": "MH-3144",
+  "found_at": "2027-01-01"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "BIH-4097",
+  "title": "Reserve assets of the Central Bank of BiH: the Governing Board may acquire and hold gold, foreign cash and deposits with foreign banks (Zakon o Centralnoj banci čl. 34 st. 1, čl. 31 st. 2) vs foreign assets are invested only in liquid securities of a government or central bank (čl. 50 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+      "article": "čl. 34 st. 1",
+      "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+      "quote": "U skladu sa odredbama stavova 2. i 3. ovog člana, Upravno vijeće Centralne banke ima ovlaštenje da preduzme sve neophodne djelatnosti u cilju sticanja, držanja i raspolaganja deviznom rezervnom aktivom na siguran i profitabilan način, kako je definisano članom 31. stav 2. ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+      "article": "čl. 31 st. 2",
+      "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+      "quote": "(A) svo zlato i drugi plemeniti metali i drago kamenje koji se drže od ili za račun Centralne banke; … (C) svako potraživanje naplativo u slobodno konvertibilnoj valuti koje se drži na računima Centralne banke, u knjigama stranih centralnih banaka ili drugih stranih finansijskih institucija;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+      "article": "čl. 50 st. 2",
+      "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+      "quote": "Centralna banka investira stranu aktivu u skladu sa principima i praksom zdravog ulaganja i samo u likvidnim vrijednosnim papirima koje izdaje Vlada ili centralna banka zemlje u čijoj valuti su izraženi vrijednosni papiri"
+    }
+  ],
+  "explanation": "Who: the Governing Board and the Central Bank. Witness: the Board places part of the foreign assets in gold, or as a term deposit with a foreign commercial bank. čl. 34 st. 1 empowers it to take all steps needed to acquire, hold and dispose of the reserve assets 'as defined in čl. 31 st. 2', a list that begins with gold and includes claims on foreign financial institutions. čl. 50 st. 2 says foreign assets are invested 'samo' in liquid securities issued by the government or central bank of the country of the currency; gold and a deposit are neither. čl. 50 st. 1 itself lets the reserve consist of all the assets of čl. 31. Doubts for the certify session: (1) 'investira' may cover only the placing of assets for return and leave holding gold or cash alone: then use the deposit as witness; (2) čl. 50 st. 2 may be the limit within which the power of čl. 34 is used (čl. 34 names only its own st. 2 and 3 as limits); (3) čl. 31 may only define how reserves are counted. Found in MH-3144 (documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md).",
+  "explanation_bs": "Primjer: Upravno vijeće dio strane aktive drži u zlatu ili oroči kod strane komercijalne banke. Čl. 34 st. 1 ga ovlašćuje na sticanje i držanje devizne rezervne aktive iz čl. 31 st. 2, koji navodi zlato i potraživanja kod stranih finansijskih institucija; čl. 50 st. 2 kaže da se strana aktiva investira samo u likvidne vrijednosne papire vlade ili centralne banke. Sumnja: čl. 50 može biti granica ovlaštenja iz čl. 34, a 'investirati' možda ne obuhvata držanje.",
+  "found_in": "MH-3144",
+  "found_at": "2027-01-01"
+}

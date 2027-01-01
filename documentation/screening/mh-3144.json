@@ -1,0 +1,437 @@
+{
+ "issue": "MH-3144",
+ "kind": "sweep",
+ "title": "Central Bank law, Brčko law on banks and the laws on the two banking agencies: each within itself, against each other and against the entity laws on banks",
+ "date": "2027-01-01",
+ "acts": [
+  {
+   "dir": "state/zakon-o-centralnoj-banci-bosne-i-hercegovine",
+   "fingerprint": "eb213e29afebda1697a541df07d8120c8e88c792e91b6f3e7abaaae80684477a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine",
+   "fingerprint": "7453f8cc1d442da303efb71d94a5cc4eb278d2719038ec539bf46f1d1505fc80",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine",
+   "fingerprint": "022df20c2a267d120ac9cf670b007e3e68716bcc3a2fcd68d53fe6415ab85408",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-agenciji-za-bankarstvo-republike-srpske",
+   "fingerprint": "d205f6ccb85ce822b801d265b3225794e949cc939f547134d44b46ba5aec1429",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "CBL (all articles)"
+    ],
+    "acts": [
+     "state/zakon-o-centralnoj-banci-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md"
+    ],
+    "note": "Read whole within itself; against the other three acts where they name the Central Bank. Pairs dropped with reasons in the leads file.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-532",
+     "MH-533",
+     "MH-538",
+     "MH-541",
+     "MH-548"
+    ],
+    "findings": [
+     "BIH-4096",
+     "BIH-4097",
+     "BIH-4098"
+    ],
+    "related": [
+     "BIH-0128",
+     "BIH-2119",
+     "BIH-3585",
+     "BIH-3746"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "BL (all articles)"
+    ],
+    "acts": [
+     "brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md"
+    ],
+    "note": "Read whole within itself; against the Brčko law on misdemeanours, the entity laws on banks, the agency laws and the state law on money laundering in the articles the leads file names.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-532",
+     "MH-533",
+     "MH-538",
+     "MH-541",
+     "MH-548"
+    ],
+    "findings": [
+     "BIH-4101"
+    ],
+    "related": [
+     "BIH-0129"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FAL (all articles)",
+     "RAL (all articles)"
+    ],
+    "acts": [
+     "fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine",
+     "rs/zakon-o-agenciji-za-bankarstvo-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md"
+    ],
+    "note": "FAL read whole within itself; RAL was read whole in MH-541 and read again here with CBL and BL. Both against the entity laws on banks in the articles the leads file names; the rest of those laws is MH-3148 and MH-3156. Nothing beyond the findings already recorded (BIH-0091, 0092, 0097, 0098, 3495).",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-532",
+     "MH-533",
+     "MH-538",
+     "MH-541",
+     "MH-548"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "CBL (all articles)",
+     "BL (all articles)",
+     "FAL (all articles)",
+     "RAL (all articles)"
+    ],
+    "acts": [
+     "state/zakon-o-centralnoj-banci-bosne-i-hercegovine",
+     "brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine",
+     "fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine",
+     "rs/zakon-o-agenciji-za-bankarstvo-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md"
+    ],
+    "note": "The category leads of the triage (CBL čl. 37, BL čl. 2, FAL čl. 21 st. 5, 24 st. 6, 25 st. 4, 49 st. 1, RAL čl. 38 st. 1) have one rule each, so there is no second rule to sort a case against. The remaining pairs are express exceptions (FAL čl. 12 st. 2, 3) or join two acts, and a schedule takes one. Compared by hand, no tool run.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-532",
+     "MH-533",
+     "MH-538",
+     "MH-541",
+     "MH-548"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "CBL (all articles)",
+     "BL (all articles)",
+     "RAL (all articles)"
+    ],
+    "acts": [
+     "state/zakon-o-centralnoj-banci-bosne-i-hercegovine",
+     "brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine",
+     "rs/zakon-o-agenciji-za-bankarstvo-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md"
+    ],
+    "note": "Triage: no eligible group. Each number is a single condition or bounds a magnitude of its own; read by hand: CBL čl. 14 st. 6 splits the quorum by time without overlap or hole, CBL čl. 33, 34, 36, 44 bound different amounts, BL čl. 15 st. 5 has one amount. BL čl. 19 st. 4 meets a limit of another act (BIH-4101, under semantic).",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-532",
+     "MH-533",
+     "MH-538",
+     "MH-541",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FAL (all articles)"
+    ],
+    "acts": [
+     "fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md"
+    ],
+    "note": "The one eligible triage group, čl. 22 with čl. 18, asks the same five years for two different offices: one condition each, nothing to sort. The periods of čl. 12 are a rule and its express exception.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-532",
+     "MH-533",
+     "MH-538",
+     "MH-541",
+     "MH-548"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "CBL (all articles)",
+     "BL (all articles)",
+     "FAL (all articles)",
+     "RAL (all articles)"
+    ],
+    "acts": [
+     "state/zakon-o-centralnoj-banci-bosne-i-hercegovine",
+     "brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine",
+     "fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine",
+     "rs/zakon-o-agenciji-za-bankarstvo-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md"
+    ],
+    "note": "Every condition read. The spent transitional rules (CBL čl. 25 st. 2, 42, 72; BL čl. 20) once had cases.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-532",
+     "MH-533",
+     "MH-538",
+     "MH-541",
+     "MH-548"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "BL (all articles)"
+    ],
+    "acts": [
+     "brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md"
+    ],
+    "note": "Every duty and period read. The duty lies in the entity laws on banks (FBiH čl. 16 st. 6, 7; RS čl. 20 st. 6, 7); BL čl. 3 st. 2 and čl. 9 make it impossible.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-532",
+     "MH-533",
+     "MH-538",
+     "MH-541",
+     "MH-548"
+    ],
+    "findings": [
+     "BIH-4099",
+     "BIH-4100"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "CBL (all articles)",
+     "FAL (all articles)",
+     "RAL (all articles)"
+    ],
+    "acts": [
+     "state/zakon-o-centralnoj-banci-bosne-i-hercegovine",
+     "fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine",
+     "rs/zakon-o-agenciji-za-bankarstvo-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md"
+    ],
+    "note": "Every duty and period read; each can be met. FAL čl. 24 st. 7, 8 (majority of all members while the occasional ones have no vote) is workable when only voting members count: leads file. The impossible rate of BIH-3925 was found before.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-532",
+     "MH-533",
+     "MH-538",
+     "MH-541",
+     "MH-548"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "CBL (all articles)",
+     "BL (all articles)",
+     "FAL (all articles)",
+     "RAL (all articles)"
+    ],
+    "acts": [
+     "state/zakon-o-centralnoj-banci-bosne-i-hercegovine",
+     "brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine",
+     "fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine",
+     "rs/zakon-o-agenciji-za-bankarstvo-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md"
+    ],
+    "note": "Rerun: 17 definitions, four questions, all loops by name that point to another act (an organisation governed by the law on it); none a circle. No term defined twice in one legal order. CBL čl. 74 and BL were read by hand, the script finds no definition there.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-532",
+     "MH-533",
+     "MH-538",
+     "MH-541",
+     "MH-548"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-centralnoj-banci-bosne-i-hercegovine corpus/brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine corpus/fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine corpus/rs/zakon-o-agenciji-za-bankarstvo-republike-srpske"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "CBL (all articles)",
+     "BL (all articles)",
+     "FAL (all articles)",
+     "RAL (all articles)"
+    ],
+    "acts": [
+     "state/zakon-o-centralnoj-banci-bosne-i-hercegovine",
+     "brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine",
+     "fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine",
+     "rs/zakon-o-agenciji-za-bankarstvo-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md"
+    ],
+    "note": "Read situation by situation in the matters the acts regulate: organs, vacancies, end of office, licences, reports, supervision. RAL čl. 23 after six months without an appointment is an ambiguity, not a proven gap. CBL has no express domain clause.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-532",
+     "MH-533",
+     "MH-538",
+     "MH-541",
+     "MH-548"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "CBL (all articles)",
+     "BL (all articles)",
+     "FAL (all articles)",
+     "RAL (all articles)"
+    ],
+    "acts": [
+     "state/zakon-o-centralnoj-banci-bosne-i-hercegovine",
+     "brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine",
+     "fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine",
+     "rs/zakon-o-agenciji-za-bankarstvo-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md"
+    ],
+    "note": "Transitional and final provisions read with the gazettes of each act; all four acts are in force together. The order of BL (5/03) and the Brčko law on misdemeanours (24/07, 6/22), and čl. 93 st. 2 of the latter, decide which provisions of BL čl. 19 survive: leads file and BIH-4101.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-532",
+     "MH-533",
+     "MH-538",
+     "MH-541",
+     "MH-548"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "CBL (all articles)",
+     "BL (all articles)",
+     "FAL (all articles)",
+     "RAL (all articles)"
+    ],
+    "acts": [
+     "state/zakon-o-centralnoj-banci-bosne-i-hercegovine",
+     "brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine",
+     "fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine",
+     "rs/zakon-o-agenciji-za-bankarstvo-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md"
+    ],
+    "note": "No several duties on parts of one whole. CBL čl. 27 b (40 and 60 %) makes up the whole; BL čl. 16 gives alternatives; the boards and commissions have a number of members and no quotas.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-532",
+     "MH-533",
+     "MH-538",
+     "MH-541",
+     "MH-548"
+    ]
+   }
+  ]
+ }
+}

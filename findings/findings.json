@@ -218449,5 +218449,270 @@
     "explanation_bs": "Podaci monitoringa prirode su javni (st. 5), a Zavod ih ne smije objaviti ni dati bez saglasnosti Ministarstva poljoprivrede (st. 4).",
     "found_in": "MH-2904",
     "found_at": "2027-01-01"
+  },
+  {
+    "id": "BIH-4096",
+    "title": "Governor of the Central Bank of BiH elected from a member who fills a vacancy: six years as Governor, not replaceable while the mandate lasts (Zakon o Centralnoj banci čl. 8 st. 2 b) vs membership that ends with the predecessor's term (čl. 13)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+        "article": "čl. 8 st. 2 tač. b",
+        "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+        "quote": "Upravno vijeće između svojih članova bira Guvernera na period od šest godina; za vrijeme trajanja svog mandata Guverner neće biti zamijenjen, osim ako je njegovo uklanjanje iz Upravnog vijeća u skladu s članom 11. ovog zakona"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+        "article": "čl. 13",
+        "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+        "quote": "Svako slobodno mjesto u Upravnom vijeću se popunjava imenovanjem novog člana Upravnog vijeća u skladu s članom 8. s tim da njegov mandat traje do isteka mandata člana na čije je mjesto došao."
+      }
+    ],
+    "explanation": "Who: the Governing Board, which elects the Governor from its members, and the person elected. Witness: a member resigns after three years; the successor's mandate lasts three years (čl. 13); the Board elects that member Governor for six years (čl. 8 st. 2 b). After three years the membership is over, yet the Governor's mandate runs three more, and the Governor may be replaced during it only if removed from the Board under čl. 11, which does not list the end of a term. The Governor must be one of the members ('između svojih članova'). The same happens with a regular member elected after the first year of the six-year mandate (čl. 8 st. 4). Doubts for the certify session: (1) the office of Governor may be read to end with the membership it rests on, or the member may be reappointed, so that the two terms meet in fact; (2) the Board can avoid the case by electing only a member with six years left, which the law does not say; (3) čl. 13 may be read as the special rule. Different from BIH-3746 (čl. 13 against the Constitution on a member's term), which names this consequence in passing. Text: the Central Bank's published texts of 1/97 with its amendments, applied in corpus/. Found in MH-3144 (documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md).",
+    "explanation_bs": "Primjer: član Upravnog vijeća podnese ostavku nakon tri godine; mandat njegovog nasljednika traje još tri godine (čl. 13), a Vijeće ga izabere za guvernera na šest godina (čl. 8 st. 2 b). Nakon tri godine članstvo prestaje, a mandat guvernera traje još tri godine i može prestati samo uklanjanjem po čl. 11, koji istek mandata ne navodi. Sumnja: funkcija guvernera se može čitati tako da prestaje s članstvom.",
+    "found_in": "MH-3144",
+    "found_at": "2027-01-01"
+  },
+  {
+    "id": "BIH-4097",
+    "title": "Reserve assets of the Central Bank of BiH: the Governing Board may acquire and hold gold, foreign cash and deposits with foreign banks (Zakon o Centralnoj banci čl. 34 st. 1, čl. 31 st. 2) vs foreign assets are invested only in liquid securities of a government or central bank (čl. 50 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+        "article": "čl. 34 st. 1",
+        "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+        "quote": "U skladu sa odredbama stavova 2. i 3. ovog člana, Upravno vijeće Centralne banke ima ovlaštenje da preduzme sve neophodne djelatnosti u cilju sticanja, držanja i raspolaganja deviznom rezervnom aktivom na siguran i profitabilan način, kako je definisano članom 31. stav 2. ovog zakona."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+        "article": "čl. 31 st. 2",
+        "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+        "quote": "(A) svo zlato i drugi plemeniti metali i drago kamenje koji se drže od ili za račun Centralne banke; … (C) svako potraživanje naplativo u slobodno konvertibilnoj valuti koje se drži na računima Centralne banke, u knjigama stranih centralnih banaka ili drugih stranih finansijskih institucija;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+        "article": "čl. 50 st. 2",
+        "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+        "quote": "Centralna banka investira stranu aktivu u skladu sa principima i praksom zdravog ulaganja i samo u likvidnim vrijednosnim papirima koje izdaje Vlada ili centralna banka zemlje u čijoj valuti su izraženi vrijednosni papiri"
+      }
+    ],
+    "explanation": "Who: the Governing Board and the Central Bank. Witness: the Board places part of the foreign assets in gold, or as a term deposit with a foreign commercial bank. čl. 34 st. 1 empowers it to take all steps needed to acquire, hold and dispose of the reserve assets 'as defined in čl. 31 st. 2', a list that begins with gold and includes claims on foreign financial institutions. čl. 50 st. 2 says foreign assets are invested 'samo' in liquid securities issued by the government or central bank of the country of the currency; gold and a deposit are neither. čl. 50 st. 1 itself lets the reserve consist of all the assets of čl. 31. Doubts for the certify session: (1) 'investira' may cover only the placing of assets for return and leave holding gold or cash alone: then use the deposit as witness; (2) čl. 50 st. 2 may be the limit within which the power of čl. 34 is used (čl. 34 names only its own st. 2 and 3 as limits); (3) čl. 31 may only define how reserves are counted. Found in MH-3144 (documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md).",
+    "explanation_bs": "Primjer: Upravno vijeće dio strane aktive drži u zlatu ili oroči kod strane komercijalne banke. Čl. 34 st. 1 ga ovlašćuje na sticanje i držanje devizne rezervne aktive iz čl. 31 st. 2, koji navodi zlato i potraživanja kod stranih finansijskih institucija; čl. 50 st. 2 kaže da se strana aktiva investira samo u likvidne vrijednosne papire vlade ili centralne banke. Sumnja: čl. 50 može biti granica ovlaštenja iz čl. 34, a 'investirati' možda ne obuhvata držanje.",
+    "found_in": "MH-3144",
+    "found_at": "2027-01-01"
+  },
+  {
+    "id": "BIH-4098",
+    "title": "Short-term foreign government securities: the Central Bank of BiH may engage in no money market operation, including securities of any kind (Zakon o Centralnoj banci čl. 37) vs it invests its foreign assets in liquid government and central bank securities (čl. 50 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+        "article": "čl. 37",
+        "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+        "quote": "Centralna banka se neće uključivati u nikakve operacije na tržištu novca, uključujući tu i vrijednosne papire bilo koje vrste."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+        "article": "čl. 50 st. 2",
+        "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+        "quote": "Centralna banka investira stranu aktivu u skladu sa principima i praksom zdravog ulaganja i samo u likvidnim vrijednosnim papirima koje izdaje Vlada ili centralna banka zemlje u čijoj valuti su izraženi vrijednosni papiri"
+      }
+    ],
+    "explanation": "Who: the Central Bank. Witness: it buys six-month treasury bills of the government in whose currency they are issued. čl. 50 st. 2 tells it to invest foreign assets in just such liquid securities; čl. 37 forbids 'any operations on the money market, including securities of any kind', without an exception or a reference to čl. 50. Treasury bills are traded on the money market. Doubts for the certify session, the first strong: (1) čl. 37 stands among the monetary functions and may mean operations on the domestic market (open market operations), which a currency board does not conduct; the text does not say so; (2) čl. 50 st. 2 may be the special rule for the reserves; (3) the law does not define the money market. That a six-month bill is a money market instrument is a fact outside the law. Found in MH-3144 (documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md).",
+    "explanation_bs": "Primjer: Centralna banka kupi šestomjesečne trezorske zapise strane vlade. Čl. 50 st. 2 nalaže ulaganje strane aktive u takve likvidne papire, a čl. 37 zabranjuje sve operacije na tržištu novca, uključujući vrijednosne papire bilo koje vrste. Sumnja: čl. 37 možda misli samo na domaće tržište, a čl. 50 može biti posebno pravilo za rezerve.",
+    "found_in": "MH-3144",
+    "found_at": "2027-01-01"
+  },
+  {
+    "id": "BIH-4099",
+    "title": "Branch in Brčko District of a bank seated in the Federation: it must obtain and deliver the consent of the District's regulatory institution (FBiH Zakon o bankama čl. 16 st. 6, 7), but the District has none; the entity agency issues the permit (Brčko Zakon o bankama čl. 3 st. 2, čl. 9)",
+    "kind": "impossible_duty",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 16 st. 6",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Banka je dužna poslije izdavanja rješenja iz stava (11) ovog člana da se obrati regulatornoj instituciji RS, odnosno Brčko Distrikta u cilјu dobivanja njihove saglasnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 16 st. 7",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Banka je dužna Agenciji dostaviti Rješenje o odobrenju osnivanja organizacionog dijela izdato od institucije iz stava (6) ovog člana"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o bankama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 5/03, 19/07, 3/22",
+        "article": "čl. 3 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20bankama%20Brc--ko%20Distrikta%20BiH/000%2005-03%20Zakon%20o%20bankama%20u%20Brc--ko%20Distriktu.pdf",
+        "quote": "Za osnivanje supsidijarnog lica otvaranje filijale, i predstavništva u Distriktu neophodno je da agencija za bankarstvo koja nadgleda rad domaće glavne banke izda dozvolu ili ovlaštenje, u skladu sa odgovarajućim zakonom o bankama entiteta."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o bankama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 5/03, 19/07, 3/22",
+        "article": "čl. 9 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20bankama%20Brc--ko%20Distrikta%20BiH/000%2005-03%20Zakon%20o%20bankama%20u%20Brc--ko%20Distriktu.pdf",
+        "quote": "Nadzor nad poslovanjem banke u Distriktu obavlja agencija za bankarstvo koja je izdala dozvolu ili ovlaštenje (u daljem tekstu: nadležna agencija za bankarstvo), u skladu sa odgovarajućim entitetskim zakonom o bankama."
+      }
+    ],
+    "explanation": "Who: a bank seated in the Federation that opens a branch or other unit in Brčko District. FBiH Zakon o bankama čl. 16 st. 5 to 7. After its own agency's approval the bank must turn to the regulatory body of Brčko District for consent and then deliver that body's approval. The Brčko law on banks knows no such body: the permit for a branch is issued by the entity agency that supervises the parent bank (čl. 3 st. 2), which also supervises the branch (čl. 9). The consent cannot be obtained and the approval cannot be delivered. Read for a District body: the whole Brčko law on banks; the Central Bank's branch in Brčko only keeps the list of banks (čl. 7) and gives no consent. Doubts for the certify session: (1) the 'regulatory body of Brčko District' may be read as the body competent for the District, which is the same entity agency, so that the duty is met by its own permit; (2) a duty to send something to a recipient described by a relation is owed only where the recipient exists (docs/method/defects.md, BIH-2023); here the law names the District itself, and every bank that goes there meets the duty; (3) the addressees and orders differ, but no rule of either law resolves it. The same defect stands in the other entity's law and is a separate candidate. Found in MH-3144 (documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md).",
+    "explanation_bs": "Banka iz Federacije koja otvara filijalu u Brčkom mora, nakon odobrenja svoje agencije, pribaviti i dostaviti odobrenje regulatornog organa Brčko distrikta. Takav organ ne postoji: po Zakonu o bankama u Brčko distriktu dozvolu izdaje entitetska agencija koja nadgleda glavnu banku (čl. 3 st. 2) i ona vrši nadzor (čl. 9). Sumnja: pod tim organom se može razumjeti ista entitetska agencija.",
+    "found_in": "MH-3144",
+    "found_at": "2027-01-01",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "A bank seated in the Federation has its agency's approval to open a branch in Brčko District.",
+      "why_impossible": "Brčko District has no regulatory body for banks: under čl. 3 st. 2 and čl. 9 of its law on banks the entity agency that supervises the parent bank issues the permit and supervises the branch, so there is no District body whose consent could be obtained and delivered."
+    }
+  },
+  {
+    "id": "BIH-4100",
+    "title": "Branch in Brčko District of a bank seated in Republika Srpska: it must obtain and deliver the approval of the District's regulatory body (RS Zakon o bankama čl. 20 st. 6, 7), but the District has none; the entity agency issues the permit (Brčko Zakon o bankama čl. 3 st. 2, čl. 9)",
+    "kind": "impossible_duty",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 20 st. 6",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "Nakon dobijanja odobrenja Agencije, po osnovu zahtjeva iz stava 5. ovog člana, banka je dužna da se obrati regulatornom organu Federacije Bosne i Hercegovine ili Brčko Distrikta Bosne i Hercegovine radi dobijanja odobrenja tog organa"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 20 st. 7",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "Banka je dužna da Agenciji dostavi odobrenje iz stava 6. ovog člana"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o bankama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 5/03, 19/07, 3/22",
+        "article": "čl. 3 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20bankama%20Brc--ko%20Distrikta%20BiH/000%2005-03%20Zakon%20o%20bankama%20u%20Brc--ko%20Distriktu.pdf",
+        "quote": "Za osnivanje supsidijarnog lica otvaranje filijale, i predstavništva u Distriktu neophodno je da agencija za bankarstvo koja nadgleda rad domaće glavne banke izda dozvolu ili ovlaštenje, u skladu sa odgovarajućim zakonom o bankama entiteta."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o bankama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 5/03, 19/07, 3/22",
+        "article": "čl. 9 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20bankama%20Brc--ko%20Distrikta%20BiH/000%2005-03%20Zakon%20o%20bankama%20u%20Brc--ko%20Distriktu.pdf",
+        "quote": "Nadzor nad poslovanjem banke u Distriktu obavlja agencija za bankarstvo koja je izdala dozvolu ili ovlaštenje (u daljem tekstu: nadležna agencija za bankarstvo), u skladu sa odgovarajućim entitetskim zakonom o bankama."
+      }
+    ],
+    "explanation": "Who: a bank seated in Republika Srpska that opens a branch or other unit in Brčko District. RS Zakon o bankama čl. 20 st. 5 to 7. After its own agency's approval the bank must turn to the regulatory body of Brčko District for consent and then deliver that body's approval. The Brčko law on banks knows no such body: the permit for a branch is issued by the entity agency that supervises the parent bank (čl. 3 st. 2), which also supervises the branch (čl. 9). The consent cannot be obtained and the approval cannot be delivered. Read for a District body: the whole Brčko law on banks; the Central Bank's branch in Brčko only keeps the list of banks (čl. 7) and gives no consent. Doubts for the certify session: (1) the 'regulatory body of Brčko District' may be read as the body competent for the District, which is the same entity agency, so that the duty is met by its own permit; (2) a duty to send something to a recipient described by a relation is owed only where the recipient exists (docs/method/defects.md, BIH-2023); here the law names the District itself, and every bank that goes there meets the duty; (3) the addressees and orders differ, but no rule of either law resolves it. The same defect stands in the other entity's law and is a separate candidate. Found in MH-3144 (documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md).",
+    "explanation_bs": "Banka iz Republike Srpske koja otvara filijalu u Brčkom mora, nakon odobrenja svoje agencije, pribaviti i dostaviti odobrenje regulatornog organa Brčko distrikta. Takav organ ne postoji: po Zakonu o bankama u Brčko distriktu dozvolu izdaje entitetska agencija koja nadgleda glavnu banku (čl. 3 st. 2) i ona vrši nadzor (čl. 9). Sumnja: pod tim organom se može razumjeti ista entitetska agencija.",
+    "found_in": "MH-3144",
+    "found_at": "2027-01-01",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "A bank seated in Republika Srpska has its agency's approval to open a branch in Brčko District.",
+      "why_impossible": "Brčko District has no regulatory body for banks: under čl. 3 st. 2 and čl. 9 of its law on banks the entity agency that supervises the parent bank issues the permit and supervises the branch, so there is no District body whose consent could be obtained and delivered."
+    }
+  },
+  {
+    "id": "BIH-4101",
+    "title": "Fine for taking deposits or lending in Brčko District without a licence: up to twenty times the damage, without an upper limit (Brčko Zakon o bankama čl. 19 st. 4) vs at most 10,000 KM for a natural person and 200,000 KM for a legal person (Brčko Zakon o prekršajima čl. 12 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o bankama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 5/03, 19/07, 3/22",
+        "article": "čl. 19 st. 4",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20bankama%20Brc--ko%20Distrikta%20BiH/000%2005-03%20Zakon%20o%20bankama%20u%20Brc--ko%20Distriktu.pdf",
+        "quote": "Za prekršaje iz stavova 1 i 2 ovog člana može se u srazmjeri s visinom pričinjene štete ili neizvršene obaveze izreći novčana kazna koja ne prelazi dvadesetostruki iznos pričinjene štete ili neizvršene obaveze koja je predmet prekršajne prijave."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o bankama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 5/03, 19/07, 3/22",
+        "article": "čl. 19 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20bankama%20Brc--ko%20Distrikta%20BiH/000%2005-03%20Zakon%20o%20bankama%20u%20Brc--ko%20Distriktu.pdf",
+        "quote": "1. pravno ili fizičko lice koje se protivno odredbama članova 2, 3 i 4 ovog zakona bavi primanjem novčanih depozita i daje kredite u Distriktu bez dozvole agencije za bankarstvo"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o prekršajima Brčko distrikta BiH",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+        "article": "čl. 12 st. 5",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+        "quote": "Za prekršaj propisan zakonom novčana kazna se može propisati, za fizičko lice do 10.000,00 KM, za odgovorno lice u pravnom licu i preduzetnika do 20.000,00 KM, a za pravno lice do 200.000,00 KM"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o prekršajima Brčko distrikta BiH",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+        "article": "čl. 12 st. 7",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+        "quote": "Za prekršaje iz oblasti poreza i carina, novčane kazne mogu se propisati u višestrukom iznosu porezne ili carinske obaveze koja je trebalo da bude plaćena ili kao procent ili višestruki iznos vrijednosti robe koja je predmet prekršaja, ali ne u iznosu većem od 200.000,00 KM"
+      }
+    ],
+    "explanation": "Who: the body that fines under the Brčko law on banks. Witness: a natural person takes deposits without a licence and causes damage of 50,000 KM; čl. 19 st. 4 allows a fine in proportion, up to 1,000,000 KM. Under the misdemeanour law a fine for a natural person can be prescribed only up to 10,000 KM (legal person 200,000 KM), and a multiple only for taxes and customs, even there not above 200,000 KM (čl. 12 st. 7). Priority: two laws of one Assembly; the law on banks (5/03) is earlier and narrower, the misdemeanour law (24/07) later and general, so specialis and posterior point opposite ways. Shape of BIH-3804. Doubts for the certify session: (1) 'može se propisati' speaks to the legislator and may leave an older law alone; for the upper limit no sentence reaches the court as čl. 12 st. 3 does for the lower one; (2) čl. 93 st. 2 of the misdemeanour law ends contrary provisions only on proceedings before other bodies, so it ends the agency's commission of čl. 19, not the amount of the fine; the two must be kept apart; (3) čl. 19 st. 9 sends the proceedings to the entity law on misdemeanours, which could be read to bring that law's limits. Found in MH-3144 (documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md).",
+    "explanation_bs": "Primjer: fizičko lice bez dozvole prima depozite i prouzrokuje štetu od 50.000 KM; čl. 19 st. 4 Zakona o bankama dopušta kaznu do 1.000.000 KM, a Zakon o prekršajima za fizičko lice najviše 10.000 KM (čl. 12 st. 5); višestruki iznos dopušta samo za poreze i carine (st. 7). Sumnja: 'može se propisati' se obraća zakonodavcu i možda ne dira stariji zakon.",
+    "found_in": "MH-3144",
+    "found_at": "2027-01-01"
   }
 ]

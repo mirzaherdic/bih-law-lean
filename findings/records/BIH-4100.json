@@ -1,0 +1,55 @@
+{
+  "id": "BIH-4100",
+  "title": "Branch in Brčko District of a bank seated in Republika Srpska: it must obtain and deliver the approval of the District's regulatory body (RS Zakon o bankama čl. 20 st. 6, 7), but the District has none; the entity agency issues the permit (Brčko Zakon o bankama čl. 3 st. 2, čl. 9)",
+  "kind": "impossible_duty",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o bankama Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+      "article": "čl. 20 st. 6",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+      "quote": "Nakon dobijanja odobrenja Agencije, po osnovu zahtjeva iz stava 5. ovog člana, banka je dužna da se obrati regulatornom organu Federacije Bosne i Hercegovine ili Brčko Distrikta Bosne i Hercegovine radi dobijanja odobrenja tog organa"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o bankama Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+      "article": "čl. 20 st. 7",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+      "quote": "Banka je dužna da Agenciji dostavi odobrenje iz stava 6. ovog člana"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o bankama u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 5/03, 19/07, 3/22",
+      "article": "čl. 3 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20bankama%20Brc--ko%20Distrikta%20BiH/000%2005-03%20Zakon%20o%20bankama%20u%20Brc--ko%20Distriktu.pdf",
+      "quote": "Za osnivanje supsidijarnog lica otvaranje filijale, i predstavništva u Distriktu neophodno je da agencija za bankarstvo koja nadgleda rad domaće glavne banke izda dozvolu ili ovlaštenje, u skladu sa odgovarajućim zakonom o bankama entiteta."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o bankama u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 5/03, 19/07, 3/22",
+      "article": "čl. 9 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20bankama%20Brc--ko%20Distrikta%20BiH/000%2005-03%20Zakon%20o%20bankama%20u%20Brc--ko%20Distriktu.pdf",
+      "quote": "Nadzor nad poslovanjem banke u Distriktu obavlja agencija za bankarstvo koja je izdala dozvolu ili ovlaštenje (u daljem tekstu: nadležna agencija za bankarstvo), u skladu sa odgovarajućim entitetskim zakonom o bankama."
+    }
+  ],
+  "explanation": "Who: a bank seated in Republika Srpska that opens a branch or other unit in Brčko District. RS Zakon o bankama čl. 20 st. 5 to 7. After its own agency's approval the bank must turn to the regulatory body of Brčko District for consent and then deliver that body's approval. The Brčko law on banks knows no such body: the permit for a branch is issued by the entity agency that supervises the parent bank (čl. 3 st. 2), which also supervises the branch (čl. 9). The consent cannot be obtained and the approval cannot be delivered. Read for a District body: the whole Brčko law on banks; the Central Bank's branch in Brčko only keeps the list of banks (čl. 7) and gives no consent. Doubts for the certify session: (1) the 'regulatory body of Brčko District' may be read as the body competent for the District, which is the same entity agency, so that the duty is met by its own permit; (2) a duty to send something to a recipient described by a relation is owed only where the recipient exists (docs/method/defects.md, BIH-2023); here the law names the District itself, and every bank that goes there meets the duty; (3) the addressees and orders differ, but no rule of either law resolves it. The same defect stands in the other entity's law and is a separate candidate. Found in MH-3144 (documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md).",
+  "explanation_bs": "Banka iz Republike Srpske koja otvara filijalu u Brčkom mora, nakon odobrenja svoje agencije, pribaviti i dostaviti odobrenje regulatornog organa Brčko distrikta. Takav organ ne postoji: po Zakonu o bankama u Brčko distriktu dozvolu izdaje entitetska agencija koja nadgleda glavnu banku (čl. 3 st. 2) i ona vrši nadzor (čl. 9). Sumnja: pod tim organom se može razumjeti ista entitetska agencija.",
+  "found_in": "MH-3144",
+  "found_at": "2027-01-01",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A bank seated in Republika Srpska has its agency's approval to open a branch in Brčko District.",
+    "why_impossible": "Brčko District has no regulatory body for banks: under čl. 3 st. 2 and čl. 9 of its law on banks the entity agency that supervises the parent bank issues the permit and supervises the branch, so there is no District body whose consent could be obtained and delivered."
+  }
+}
