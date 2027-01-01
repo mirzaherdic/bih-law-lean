@@ -47589,7 +47589,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **239** · reference to a deleted provision: **52** · repeated word: **86**
+Total: broken reference to another act: **7** · broken internal reference: **242** · reference to a deleted provision: **52** · repeated word: **86**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -47694,6 +47694,33 @@ broken internal reference: 1
 repeated word: 1
 
 - LINT-00047 (probable, repeated word) čl. 71: “za za”. 'za za' in čl. 71, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.BrckoZakonOZdravstvenomOsiguranjuBrckoDistriktaBosneIHercego.lint_00047`
+
+### corpus/canton-10/naputak-o-nacinu-i-obliku-provodjenja-odgojno-obrazovne-podrske-i-strucnog-tretmana
+
+broken reference to another act: 4
+
+- LINT-00624 (probable, broken reference to another act) čl. 16: “člankom 3. stavkom (1) točkama b) i c) Zakona o osnovnom školstvu” → canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 tač. b. canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.Canton10NaputakONacinuIOblikuProvodjenjaOdgojnoObrazovnePodr.lint_00624`
+- LINT-00625 (probable, broken reference to another act) čl. 16: “člankom 3. stavkom (1) točkama b) i c) Zakona o osnovnom školstvu” → canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 tač. c. canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point c. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.Canton10NaputakONacinuIOblikuProvodjenjaOdgojnoObrazovnePodr.lint_00625`
+- LINT-00626 (probable, broken reference to another act) čl. 26: “člankom 3., stavkom (1) točkama b) i c) Zakona o osnovnom školstvu” → canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 tač. b. canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.Canton10NaputakONacinuIOblikuProvodjenjaOdgojnoObrazovnePodr.lint_00626`
+- LINT-00627 (probable, broken reference to another act) čl. 26: “člankom 3., stavkom (1) točkama b) i c) Zakona o osnovnom školstvu” → canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 tač. c. canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point c. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.Canton10NaputakONacinuIOblikuProvodjenjaOdgojnoObrazovnePodr.lint_00627`
+
+### corpus/canton-10/pravilnik-o-nacinima-postupcima-i-elementima-vrednovanja-ucenika-u-osnovnoj-i-srednjoj-skoli
+
+broken internal reference: 1
+
+- LINT-00628 (probable, broken internal reference) čl. 15: “članka 13. stavak 1. točka (5) ovog Pravilnika” → čl. 13 st. 1 tač. 5. canton-10/pravilnik-o-nacinima-postupcima-i-elementima-vrednovanja-ucenika-u-osnovnoj-i-srednjoj-skoli čl. 13 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 5. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.Canton10PravilnikONacinimaPostupcimaIElementimaVrednovanjaUc.lint_00628`
+
+### corpus/canton-10/pravilnik-o-srednjoskolskom-obrazovanju-darovitih-ucenika
+
+broken internal reference: 1
+
+- LINT-00629 (probable, broken internal reference) čl. 11: “članka 2. stavka 2. točke 5. ovoga Pravilnika” → čl. 2 st. 2 tač. 5. canton-10/pravilnik-o-srednjoskolskom-obrazovanju-darovitih-ucenika čl. 2 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 5; its list has 6 indents (1, 2, 3, 4, 5, 6). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.Canton10PravilnikOSrednjoskolskomObrazovanjuDarovitihUcenika.lint_00629`
+
+### corpus/canton-10/pravilnik-o-upisu-djece-u-osnovnu-skolu
+
+broken internal reference: 1
+
+- LINT-00630 (probable, broken internal reference) čl. 11: “stavka 3. točke 1. ovoga članka” → čl. 11 st. 3. canton-10/pravilnik-o-upisu-djece-u-osnovnu-skolu čl. 11 has 2 paragraph(s) (not numbered; the act cites its paragraphs by position and they are the entries of articles.jsonl, meta.json 'paragraphs_by_position'). Lean: `BihLaw.Lint.Generated.Canton10PravilnikOUpisuDjeceUOsnovnuSkolu.lint_00630`
 
 ### corpus/canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji
 

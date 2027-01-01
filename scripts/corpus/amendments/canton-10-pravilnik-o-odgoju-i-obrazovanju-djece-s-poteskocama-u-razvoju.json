@@ -1,0 +1,79 @@
+[
+ {
+  "op": "replace_article",
+  "by": "3/22 čl. 1",
+  "article": "čl. 16",
+  "expect": "Uključivanje asistenta u odgojno",
+  "paragraphs": [
+   "(1) Uključivanje asistenata u odgojno-obrazovnom procesu uz ranije pribavljeno Rješenje iz članka 15. stavka (1) ovog Pravilnika te dokumentaciju iz članka 18. ovog Pravilnika može se ostvariti kroz slijedeće modele:\na) programima pripravničkog/vježbeničkog staža,\nb) sukladno zakonskoj natječajnoj proceduri na određeno ili neodređeno radno vrijeme uz prethodnu pribavljenu suglasnost Ministarstva.\nc) osobnom zamolbom pojedinca u svrhu stjecanja iskustva (volonterski rad).",
+   "(2) Nakon uključivanja asistenta u odgojno-obrazovni proces sukladno točkama a) ili b) stavka (1) članka 16. ovog članka, odgojno-obrazovna ustanova je dužna asistentu izdati Rješenje o 40 satnom radnom vremenu na temelju oblasti rada asistenta iz članka 19. ovog Pravilnika.",
+   "(3) Sufinanciranje i druge potpore uključivanja asistenata u odgojno-obrazovnom procesu mogu se vršiti kroz slijedeće modele:\na) programima suradnje s nevladinim udrugama,\nb) projektima predškolske ustanove/škole prema donatorima,\nc) programima potpore koje implementira osnivač škole,\nd) programima potpore koje implementira Zavod za odgoj i obrazovanje,\ne) programima Zavoda za zapošljavanje,\nf) programima u suradnji s Ministarstvom rada, zdravstva, socijalne skrbi i prognanih,\ng) potporom roditelja učenika,\nh) potporom Ministarstva u izvanrednom uključivanju stručnog tima."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "3/22 čl. 2",
+  "article": "čl. 17",
+  "expect": "Profil i stručna sprema asistenta",
+  "paragraphs": [
+   "(1) Profili i stručne spreme asistenata koji se uključuju u odgojno-obrazovni proces u osnovnim školama i srednjim školama, te centrima za odgoj i obrazovanje mladeži s poteškoćama u razvoju Hercegbosanske županije su jedne od sljedećih:\na) VSS ili završen drugi ciklus Bolonjskog procesa (300 ECTS bodova) - razredne nastave\nb) VSS ili završen drugi ciklus Bolonjskog procesa (300 ECTS bodova) -.predmetne nastave\nc) VSS ili završen drugi ciklus Bolonjskog procesa (300 ECTS bodova) -socijalni rad\nd) VSS ili završen drugi ciklus Bolonjskog procesa (300 ECTS bodova) -psihologija\ne) VSS ili završen drugi ciklus Bolonjskog procesa (300 ECTS bodova) -pedagogija\nf) VSS ili završen drugi ciklus Bolonjskog procesa (300 ECTS bodova)- edukator-rehabilitator.",
+   "(2) Profili i stručna spreme asistenata koji se uključuju u odgojno-obrazovni proces u predškolskim ustanovama Hercegbosanske županije su jedne od sljedećih:\na) VSS, VSS ili najmanje 180 ECTS bodova-razredna nastave\nb) VSS, VŠS ili najmanje 180 ECTS bodova - predmetna nastave\nc) VSS, VŠS ili najmanje 180 ECTS bodova - socijalni rad\nd) VSS, VŠS ili najmanje 180 ECTS bodova - psihologija\ne) VSS, VŠS ili najmanje 180 ECTS -pedagogija\nf) VSS, VŠS ili najmanje 180 ECTS bodova-edukator-rehabilitator"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "3/22 čl. 3",
+  "after": "čl. 17",
+  "article": {
+   "article": "čl. 17a",
+   "paragraphs": [
+    "(1) Asistenti koji se na dan stupanja na snagu ovog Pravilnika zateknu u radnom odnosu na neodređeno vrijeme, a nemaju stručnu spremu propisanu ovim Pravilnikom mogu nastaviti s obavljanjem poslova svog radnog mjesta pod uvjetom da u roku od 4 godine od dana stupanja na snagu ovog Pravilnika steknu propisanu stručnu spremu.",
+    "(2) Sukladno stavku (1) ovog članka Ravnatelj škole dužan je asistentima koji ne ispunjavaju uvjete iz članka 17. stavka (1) izdati Rješenje kojim će narediti stjecanje potrebne stručne spreme i/ili polaganja stručnog ispita."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "3/22 čl. 4",
+  "article": "čl. 18",
+  "paragraph": 3,
+  "expect": "Prateća dokumentacija zahtjeva",
+  "text": "(3) Prateća dokumentacija zahtjeva za asistenciju podrazumijeva informacije o modelu uključenja sukladne članku 16. stavku (1) te sufinanciranje i druge potpore uključivanja asistenata sukladne stavku (3) članka. 16, ovog Pravilnika te Program asistencije za razdoblje ne kraće od 6 mjeseci."
+ },
+ {
+  "op": "replace",
+  "by": "1/24 čl. 1",
+  "article": "čl. 17",
+  "paragraph": 2,
+  "old": "ECTS bodova-edukator-rehabilitator",
+  "new": "ECTS bodova-edukator-rehabilitator\ng) VSS, VSS ili najmanje 180 ECTS bodova - odgojitelj",
+  "added": "VSS, VSS ili najmanje 180 ECTS bodova - odgojitelj"
+ },
+ {
+  "op": "replace",
+  "by": "3/24 čl. 1",
+  "article": "čl. 17",
+  "paragraph": 1,
+  "old": "edukator-rehabilitator.",
+  "new": "edukator-rehabilitator.\ng) VSS ili završen drugi ciklus Bolonjskog procesa (300 ECTS - bodova) - odgojitelj",
+  "added": "VSS ili završen drugi ciklus Bolonjskog procesa (300 ECTS - bodova) - odgojitelj"
+ },
+ {
+  "op": "replace",
+  "by": "3/24 čl. 1",
+  "article": "čl. 17",
+  "paragraph": 2,
+  "old": "180 ECTS bodova - odgojitelj",
+  "new": "180 ECTS bodova - odgojitelj\n(h) VSS, VŠS ili najmanje 180 ECTS bodova - logoped",
+  "added": "VSS, VŠS ili najmanje 180 ECTS bodova - logoped"
+ },
+ {
+  "op": "replace",
+  "by": "3/24 čl. 1",
+  "article": "čl. 17",
+  "paragraph": 2,
+  "old": "bodova - logoped",
+  "new": "bodova - logoped\n(i) VSS, VŠS ili najmanje 180 ECTS bodova - fizioterapeut",
+  "added": "VSS, VŠS ili najmanje 180 ECTS bodova - fizioterapeut"
+ }
+]

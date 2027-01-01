@@ -6158,5 +6158,134 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.CantonSarajevoOdlukaOPedagoskimStandardimaINormativimaZaPred.lint_00611",
   "found_in": "MH-3180"
+ },
+ {
+  "id": "LINT-00624",
+  "category": "broken_external_ref",
+  "act": "canton-10/naputak-o-nacinu-i-obliku-provodjenja-odgojno-obrazovne-podrske-i-strucnog-tretmana",
+  "article": "čl. 16",
+  "quote": "člankom 3. stavkom (1) točkama b) i c) Zakona o osnovnom školstvu",
+  "target": "canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 tač. b",
+  "target_act": "canton-10/zakon-o-osnovnom-skolstvu",
+  "target_article": "čl. 3",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "b"
+  },
+  "evidence": "canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10NaputakONacinuIOblikuProvodjenjaOdgojnoObrazovnePodr.lint_00624",
+  "found_in": "MH-3195"
+ },
+ {
+  "id": "LINT-00625",
+  "category": "broken_external_ref",
+  "act": "canton-10/naputak-o-nacinu-i-obliku-provodjenja-odgojno-obrazovne-podrske-i-strucnog-tretmana",
+  "article": "čl. 16",
+  "quote": "člankom 3. stavkom (1) točkama b) i c) Zakona o osnovnom školstvu",
+  "target": "canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 tač. c",
+  "target_act": "canton-10/zakon-o-osnovnom-skolstvu",
+  "target_article": "čl. 3",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "c"
+  },
+  "evidence": "canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point c. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10NaputakONacinuIOblikuProvodjenjaOdgojnoObrazovnePodr.lint_00625",
+  "found_in": "MH-3195"
+ },
+ {
+  "id": "LINT-00626",
+  "category": "broken_external_ref",
+  "act": "canton-10/naputak-o-nacinu-i-obliku-provodjenja-odgojno-obrazovne-podrske-i-strucnog-tretmana",
+  "article": "čl. 26",
+  "quote": "člankom 3., stavkom (1) točkama b) i c) Zakona o osnovnom školstvu",
+  "target": "canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 tač. b",
+  "target_act": "canton-10/zakon-o-osnovnom-skolstvu",
+  "target_article": "čl. 3",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "b"
+  },
+  "evidence": "canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10NaputakONacinuIOblikuProvodjenjaOdgojnoObrazovnePodr.lint_00626",
+  "found_in": "MH-3195"
+ },
+ {
+  "id": "LINT-00627",
+  "category": "broken_external_ref",
+  "act": "canton-10/naputak-o-nacinu-i-obliku-provodjenja-odgojno-obrazovne-podrske-i-strucnog-tretmana",
+  "article": "čl. 26",
+  "quote": "člankom 3., stavkom (1) točkama b) i c) Zakona o osnovnom školstvu",
+  "target": "canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 tač. c",
+  "target_act": "canton-10/zakon-o-osnovnom-skolstvu",
+  "target_article": "čl. 3",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "c"
+  },
+  "evidence": "canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point c. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10NaputakONacinuIOblikuProvodjenjaOdgojnoObrazovnePodr.lint_00627",
+  "found_in": "MH-3195"
+ },
+ {
+  "id": "LINT-00628",
+  "category": "broken_internal_ref",
+  "act": "canton-10/pravilnik-o-nacinima-postupcima-i-elementima-vrednovanja-ucenika-u-osnovnoj-i-srednjoj-skoli",
+  "article": "čl. 15",
+  "quote": "članka 13. stavak 1. točka (5) ovog Pravilnika",
+  "target": "čl. 13 st. 1 tač. 5",
+  "target_act": "canton-10/pravilnik-o-nacinima-postupcima-i-elementima-vrednovanja-ucenika-u-osnovnoj-i-srednjoj-skoli",
+  "target_article": "čl. 13",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "5"
+  },
+  "evidence": "canton-10/pravilnik-o-nacinima-postupcima-i-elementima-vrednovanja-ucenika-u-osnovnoj-i-srednjoj-skoli čl. 13 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 5. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10PravilnikONacinimaPostupcimaIElementimaVrednovanjaUc.lint_00628",
+  "found_in": "MH-3195"
+ },
+ {
+  "id": "LINT-00629",
+  "category": "broken_internal_ref",
+  "act": "canton-10/pravilnik-o-srednjoskolskom-obrazovanju-darovitih-ucenika",
+  "article": "čl. 11",
+  "quote": "članka 2. stavka 2. točke 5. ovoga Pravilnika",
+  "target": "čl. 2 st. 2 tač. 5",
+  "target_act": "canton-10/pravilnik-o-srednjoskolskom-obrazovanju-darovitih-ucenika",
+  "target_article": "čl. 2",
+  "target_paragraph": 2,
+  "target_item": {
+   "kind": "number",
+   "label": "5"
+  },
+  "evidence": "canton-10/pravilnik-o-srednjoskolskom-obrazovanju-darovitih-ucenika čl. 2 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 5; its list has 6 indents (1, 2, 3, 4, 5, 6). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10PravilnikOSrednjoskolskomObrazovanjuDarovitihUcenika.lint_00629",
+  "found_in": "MH-3195"
+ },
+ {
+  "id": "LINT-00630",
+  "category": "broken_internal_ref",
+  "act": "canton-10/pravilnik-o-upisu-djece-u-osnovnu-skolu",
+  "article": "čl. 11",
+  "quote": "stavka 3. točke 1. ovoga članka",
+  "target": "čl. 11 st. 3",
+  "target_act": "canton-10/pravilnik-o-upisu-djece-u-osnovnu-skolu",
+  "target_article": "čl. 11",
+  "target_paragraph": 3,
+  "evidence": "canton-10/pravilnik-o-upisu-djece-u-osnovnu-skolu čl. 11 has 2 paragraph(s) (not numbered; the act cites its paragraphs by position and they are the entries of articles.jsonl, meta.json 'paragraphs_by_position').",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10PravilnikOUpisuDjeceUOsnovnuSkolu.lint_00630",
+  "found_in": "MH-3195"
  }
 ]

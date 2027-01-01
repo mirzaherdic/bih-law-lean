@@ -294,3 +294,13 @@ Acts: `canton-10/zakon-o-socijalnoj-skrbi`, `canton-10/odluka-o-pravu-na-naknadu
   position, st. 1 to 4. Čl. 231 st. 1 fines in KM, its st. 2 still in kuna.
 - In the maternity decision, točka III st. 1 holds two sentences on separate lines (10/26): the numbers 10/26 gives the later
   paragraphs fit only so. Točka VI st. 4 cites 'točke II. stavka 2.' for the father, whose paragraph is now st. 3.
+
+## School rulebooks: assessment, special needs, matura, enrolment (MH-3195)
+
+- **Numbers.** The assessment, supervision (7/18), advancement (4/18) and discrimination (7/24) acts print paragraph numbers; the others are cited by position, and the
+  acts of 5/05 and 7/05 cite some of their own paragraphs one off, because sentences run into one paragraph (each `meta.json`).
+- **Difficulties 8/17.** 3/22 rewrote čl. 16 and 17 with printed numbers; they agree with the positions.
+- **Matura 7/05.** 10/17 put a new čl. 29 in and moved the former čl. 29–32 to 30–33; 12/17 names a 'stavak 5.' of čl. 6 that does not exist (the fifth sentence is meant).
+- **Enrolment in secondary schools 7/25.** Čl. 7 weighs the subjects underlined in čl. 6; the underlining is only in `meta.json`.
+- **Enrolment in primary school.** The rulebook of 5/05 and the age limit decision of 5/25 are read together; 5/25 čl. 3 cites 5/05 as in force.
+- **Supervision 7/18.** An act of a public institution of two cantons; the date it entered into force was not found.

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00630",
+  "category": "broken_internal_ref",
+  "act": "canton-10/pravilnik-o-upisu-djece-u-osnovnu-skolu",
+  "article": "čl. 11",
+  "quote": "stavka 3. točke 1. ovoga članka",
+  "target": "čl. 11 st. 3",
+  "target_act": "canton-10/pravilnik-o-upisu-djece-u-osnovnu-skolu",
+  "target_article": "čl. 11",
+  "target_paragraph": 3,
+  "evidence": "canton-10/pravilnik-o-upisu-djece-u-osnovnu-skolu čl. 11 has 2 paragraph(s) (not numbered; the act cites its paragraphs by position and they are the entries of articles.jsonl, meta.json 'paragraphs_by_position').",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10PravilnikOUpisuDjeceUOsnovnuSkolu.lint_00630",
+  "found_in": "MH-3195"
+ }
+]

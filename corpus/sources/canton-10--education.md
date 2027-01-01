@@ -112,7 +112,7 @@ Ministry (primary čl. 32, secondary čl. 37), and yearly decisions list them. T
 | Stručna sprema, osnovna | 1/12, 3/12, 1/14, 6/19, 2/20 | |
 | Stručna sprema, srednja | 1/12, 1/14, 6/19, 5/20 | two Ministry files with different names have the same text |
 | Radno vrijeme osnovnih škola | 9/22, 10/24 (3/25 not confirmed, MH-3194) | |
-| Vrednovanje učenika | 6/11, am. 9/22 | also pedagogical measures |
+| Vrednovanje učenika | 6/11, am. 9/21 (the Ministry's page says 9/22) | also pedagogical measures |
 | Učenici s poteškoćama u razvoju | 8/17, am. 3/22, 1/24, 3/24 | earlier 7/05 |
 | Stručno-pedagoški nadzor; ocjenjivanje i napredovanje učitelja | 7/18; 4/18 | |
 | Matura i završni ispit; popravni ispiti | 7/05, 5/11, 10/17, 12/17; 7/10 | |
@@ -120,7 +120,7 @@ Ministry (primary čl. 32, secondary čl. 37), and yearly decisions list them. T
 | Daroviti učenici; umjetničko školovanje; registri škola | 7/05; 5/05; 5/05 | the last two scans |
 | Stručni ispiti; dopunsko obrazovanje | 4/01, 4/02, 3/06, 2/09, preschool 5/10; 4/01, 5/10 | |
 | Dokumentacija, osnovna; srednja | 6/21, 7/21, 11/22, 1/24; 6/22, 11/22, 5/23 | mostly forms |
-| Naputak o podršci; prevencija diskriminacije | 7/22; 7/24 | the Ministry's page gives 7/21 for the first, its file is 7/22 |
+| Naputak o podršci; prevencija diskriminacije | 7/21; 7/24 | the first is in issue 7 of 2021 (21. 10. 2021), filed in the archive under 2022/05 |
 | Obrazovanje odraslih (five rulebooks) | 3/22, 4/22 | text layer |
 | Akreditacija; diploma; naknada za nostrifikaciju | 2/13; 1/10; 5/09, 4/21, 4/22 | |
 | Naputak o zapošljavanju u školama | December 2026 | Ministry, scan, 4 pages |
@@ -144,3 +144,36 @@ years of service; the Assembly's conclusion in 5/16 sent draft standards for bot
 
 **Left for later issues**: qualifications of school staff (MH-3510); working-time criteria 9/22 and 10/24 and the instruction on hiring of
 December 2026 (MH-3511). '3/25' in the table above looks wrong: that issue has one act of the Ministry, on a music school.
+
+### Kanton 10: assessment, special needs, matura, supervision, advancement, enrolment, gifted pupils, support, discrimination (MH-3195)
+
+Recipe: `scripts/corpus/hbz_school_rules.py` (acts in `_acts.py`, notes in `_notes.py`); edit lists `scripts/corpus/amendments/canton-10-<slug>.json`;
+transcriptions in `scripts/corpus/transcribed/`. Searched and read on 2026-12-31 and 2027-01-01.
+
+| Act | Narodne novine Hercegbosanske županije | Status |
+|---|---|---|
+| Pravilnik o načinima, postupcima i elementima vrednovanja učenika u osnovnoj i srednjoj školi | 6/11 of 14. 11. 2011 (pp. 260–265), 9/21 of 27. 12. 2021 (pp. 632–633): **not an official consolidated text**; 9/21 applied (7 edits) | **Ingested**, 18 articles |
+| Pravilnik o odgoju i obrazovanju djece s poteškoćama u razvoju | 8/17 of 4. 9. 2017 (pp. 569–580), 3/22 of 28. 2. 2022, 1/24 of 23. 1. 2024, 3/24 of 8. 3. 2024: **not an official consolidated text**; the three amendments applied (8 edits), with Privitak 1 and 2 | **Ingested**, 25 articles |
+| Pravilnik o polaganju mature i završnog ispita | 7/05 of 25. 8. 2005 (pp. 236–240), 5/11 of 6. 7. 2011, 10/17 of 13. 10. 2017, 12/17 of 28. 12. 2017: **not an official consolidated text**; the three amendments applied (8 edits; new čl. 29) | **Ingested**, 33 articles |
+| Pravilnik o načinu i uvjetima polaganja popravnih ispita u srednjim školama | 7/10 of 5. 8. 2010 (pp. 339–340): as published | **Ingested**, 13 articles |
+| Pravilnik o stručno-pedagoškom nadzoru | 7/18 of 22. 10. 2018 (pp. 481–484; the Zavod za odgoj i obrazovanje for two cantons): as published | **Ingested**, 22 articles |
+| Pravilnik o ocjenjivanju i napredovanju odgojitelja i stručnih suradnika u predškolskim ustanovama te učitelja, nastavnika/profesora i stručnih suradnika u osnovnim i srednjim školama | 4/18 of 27. 4. 2018 (pp. 239–247): as published, without forms 1 to 6 | **Ingested**, 28 articles |
+| Pravilnik o upisu djece u osnovnu školu | 5/05 of 25. 6. 2005 (pp. 156–158): a scan **transcribed by hand**; Prilozi 1 to 6 not printed on the pages posted | **Ingested**, 22 articles |
+| Odluka o dobnoj granici upisa djece u osnovnu školu na području Hercegbosanske županije | 5/25 of 16. 4. 2025 (item 224, p. 718): as published | **Ingested**, 4 articles |
+| Pravilnik o osnovnom umjetničkom školovanju | 5/05 of 25. 6. 2005 (pp. 153–156): a scan **transcribed by hand** | **Ingested**, 29 articles |
+| Pravilnik o osnovnoškolskom odgoju i obrazovanju darovitih učenika | 7/05 of 25. 8. 2005 (pp. 234–236): as published | **Ingested**, 14 articles |
+| Pravilnik o srednjoškolskom obrazovanju darovitih učenika | 7/05 of 25. 8. 2005 (pp. 240–243): as published | **Ingested**, 24 articles |
+| Odluka o elementima i kriterijima za izbor kandidata za upis u srednje škole u Hercegbosanskoj županiji | 7/25 of 8. 8. 2025 (pp. 881–884; ends 7/22, 8/22, 6/23, 7/24): as published; the underlined (decisive) subjects are in `meta.json` | **Ingested**, 9 articles |
+| Naputak o načinu i obliku provođenja odgojno-obrazovne podrške i stručnog tretmana | 7/21 of 21. 10. 2021 (pp. 486–494): as published | **Ingested**, 33 articles |
+| Smjernice za prevenciju, prepoznavanje i zaštitu od diskriminacije u obrazovanju u osnovnim i srednjim školama Hercegbosanske županije | 7/24 of 13. 8. 2024 (pp. 737–744): as published, without the explanation and Prilozi 1 and 2 | **Ingested**, 21 articles |
+
+**Where the texts are.** The Ministry's page (MH-229, above) posts the gazette pages of the acts up to 4/18, of 9/21 and of 3/22; the rest are in the whole issues of
+the Government's archive. All have a text layer but the two acts of 5/05, which are scans.
+
+**Amendment check.** The text of 216 issue files of 2005 to 10/25 was searched for each act's title: nothing beyond the amendments above. Four files have no text layer
+(5/2005, 2/2006, 3/2010, 8/2010) and were not searched, nor were the announcement supplements and the issues of 2026 (subscription);
+7/09, 10/21 and 11/21 are not in the archive (MH-3194).
+
+**Not ingested.** The enrolment criteria of 7/22 (with 8/22), 6/23 and 7/24: ended by 7/25 čl. 8. The yearly decisions on the number of pupils to enrol: quotas for one
+year. The rulebook on pupils with difficulties of 7/05: repealed by 6/15, and that by 8/17. The forms the rulebooks of 5/05 (enrolment), 4/18 and 7/21 name are not on
+the gazette pages.

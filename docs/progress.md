@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3195 · Kanton 10, fourteen school rulebooks ingested (`scripts/corpus/hbz_school_rules.py`): assessment 6/11 with 9/21, pupils with difficulties 8/17 with 3/22, 1/24, 3/24, matura 7/05 with 5/11, 10/17, 12/17, repeat examinations, supervision, advancement, enrolment (5/05, the age limit 5/25, the criteria 7/25), gifted pupils, primary art schools, support, discrimination; two are scans transcribed by hand; seven broken references recorded by lint; norms filed as MH-3521 to MH-3524.
 - 2027-01-01 · MH-2830 · Brčko and RS juvenile laws and the Brčko code against the procedure and execution laws: juvenile laws settled by their čl. 11; one candidate, BIH-3998 (offences abroad), certify MH-3528; BIH-3681 rejected as the duplicate of BIH-3612
 - 2027-01-01 · MH-3197 · Ingested five education acts of Županija Posavska: inspection 5/01, recognition 8/17, textbooks 1/10 with 7/24, research 17/25, textbook standard 9/24 with 7/25 and 3/26 (168 articles, 24 edits); no lint errors; extraction filed as MH-3525
 - 2027-01-01 · MH-3194 · Kanton 10: pedagogical standard 9/02, teachers' workload 12/03, 7/06 (with 1/24) and class size 5/21 ingested; extraction and two ingest issues filed; 3/25 found to replace the maintenance-aid base

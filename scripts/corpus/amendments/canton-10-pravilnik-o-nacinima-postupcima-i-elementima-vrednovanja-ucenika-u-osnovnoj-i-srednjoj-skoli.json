@@ -1,0 +1,53 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "9/21 čl. 1",
+  "article": "čl. 13",
+  "paragraph": 4,
+  "expect": "(4) Ukoliko učenik",
+  "text": "(4) Ukoliko učenik nije zadovoljan zaključnom ocjenom iz pojedinog predmeta, sukladno članku 83. Zakona o srednjem školstvu HBŽ, ima pravo Razrednom vijeću podnijeti zahtjev za ponovnim ispitom pred povjerenstvom. Razredno vijeće dužno je u roku od 3 dana od primitka učenikova zahtjeva donijeti odluku o omogućavanju učeniku polaganja ispita pred povjerenstvom. Razredno vijeće imenovat će ispitno povjerenstvo koje će provesti ispit u roku koji ne smije biti kraći od 3 dana niti dulje od 7 dana. Ispitno povjerenstvo čine tri člana: predmetni nastavnik, nastavnik istog ili srodnog predmeta i razrednik. Predsjednik ispitnog povjerenstva ne može biti ispitivač. Članom povjerenstva može biti imenovan nastavnik istog ili srodnog predmeta iz druge škole. Predmetni nastavnik čijom ocjenom učenik nije zadovoljan ne može biti član ispitnog povjerenstva. Ocjena povjerenstva je konačna."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "9/21 čl. 2",
+  "article": "čl. 14",
+  "paragraph": 8,
+  "expect": "(8) Ukoliko roditelj",
+  "text": "(8) Ukoliko roditelj ili staratelj nije zadovoljan zaključnom ocjenom iz pojedinog predmeta, sukladno članku 54. Zakona o osnovnom školstvu HBŽ, ima pravo u roku tri dana od pismene obavijesti o uspjehu učenika podnijeti zahtjev za ponovnim ispitom pred ispitnim povjerenstvom. Učiteljsko vijeće dužno je u roku od 3 dana od primitka zahtjeva roditelja ili staratelja donijeti odluku o omogućavanju učeniku polaganja ispita pred povjerenstvom. Učiteljsko vijeće imenovat će ispitno povjerenstvo koje će provesti ispit u roku koji ne smije biti kraći od 3 dana niti dulji od 7 dana. Ispitno povjerenstvo čine tri člana: predmetni nastavnik, nastavnik istog ili srodnog predmeta i razrednik. Predsjednik ispitnog povjerenstva ne može biti ispitivač. Članom povjerenstva može biti imenovan nastavnik iz druge škole. Predmetni nastavnik čijom ocjenom roditelj ili staratelj nije zadovoljan ne može biti član ispitnog povjerenstva. Ocjena povjerenstva je konačna."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "9/21 čl. 2",
+  "article": "čl. 14",
+  "paragraph": 9,
+  "expect": "Ukoliko utvrdi da postoje"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "9/21 čl. 2",
+  "article": "čl. 14",
+  "paragraph": 9,
+  "expect": "Predsjednik ispitnog povjerenstva"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "9/21 čl. 3",
+  "article": "čl. 13",
+  "after": 4,
+  "text": "(5) Učenik srednje škole koji sudjeluje na federalnim, državnim ili međunarodnim športskim natjecanjima za vrijeme održavanja istih kao športaš pojedinac (što dokazuje ovjerenom izjavom) ili član športskog kluba (što dokazuje potvrdom iz kluba) ima pravo na provjeru znanja prema terminima ispitivanja koji se utvrđuju sa svakim predmetnim profesorom u svakom pojedinom slučaju najmanje pet (5) dana unaprijed."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "9/21 čl. 3",
+  "article": "čl. 13",
+  "after": 5,
+  "text": "(6) Kako bi koristio prava na provjeru znanja sukladno točci (5) ovog članka, učenik športaš pojedinac ili član športskog kluba mora dostaviti na znanje razredniku termine održavanja federalnih, državnih ili međunarodnih natjecanja na početku natjecateljske sezone ili 30 dana prije njihovog održavanja."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "9/21 čl. 4",
+  "article": "čl. 15",
+  "after": 7,
+  "text": "(8) Razrednik je dužan obavijestiti predmetne nastavnike svoga razreda o učenicima koji imaju prava na provjeru znanja sukladno odredbi članka 13. stavak 1. točka (5) ovog Pravilnika."
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "op": "replace",
+  "by": "5/11 čl. 1",
+  "article": "čl. 4",
+  "paragraph": 1,
+  "old": "u ljetnom roku, mjesec dana nakon završetka nastave",
+  "new": "u ljetnom roku, minimalno 21 dan od dana završetka redovite nastave",
+  "added": "u ljetnom roku, minimalno 21 dan od dana završetka redovite nastave"
+ },
+ {
+  "op": "replace_article",
+  "by": "10/17 čl. 1",
+  "article": "čl. 6",
+  "expect": "Matura, odnosno završni ispit, prijavljuje",
+  "paragraphs": [
+   "Matura, odnosno završni ispit, prijavljuje se na prijavnici i to do roka propisanog kalendarom iz članka 5. ovog Pravilnika, kojoj se prilaže svjedodžba o završnom razredu gimnazije, odnosno svjedodžba o završnom razredu strukovne, odnosno umjetničke škole.",
+   "Svaki nastavnik (mentor) član Nastavničkog vijeća dužan je do 1. prosinca tekuće godine ponuditi najmanje pet tema za izradu maturalnih ili završnih radova. Učenici su dužni izabrati temu i nastavnika mentora do završetka prvog polugodišta. Učenici u gimnazijama i strukovnim školama mogu izabrati bilo koju temu ili nastavnika iste struke i zanimanja, bez obzira je li taj nastavnik član Razrednog vijeća ili ne. Uvažavajući opterećenost mentora maksimalan broj radova po jednom mentoru ograničava se na deset (10) maturalnih radova."
+  ]
+ },
+ {
+  "op": "renumber_article",
+  "by": "10/17 čl. 2",
+  "article": "čl. 32",
+  "to": "čl. 33"
+ },
+ {
+  "op": "renumber_article",
+  "by": "10/17 čl. 2",
+  "article": "čl. 31",
+  "to": "čl. 32"
+ },
+ {
+  "op": "renumber_article",
+  "by": "10/17 čl. 2",
+  "article": "čl. 30",
+  "to": "čl. 31"
+ },
+ {
+  "op": "renumber_article",
+  "by": "10/17 čl. 2",
+  "article": "čl. 29",
+  "to": "čl. 30"
+ },
+ {
+  "op": "insert_article",
+  "by": "10/17 čl. 2",
+  "after": "čl. 28",
+  "article": {
+   "article": "čl. 29",
+   "part": "V. PRIJELAZNE I ZAVRŠNE ODREDBE",
+   "paragraphs": [
+    "Mentorstvo za izradu maturalnog rada u gimnazijama i strukovnim četverogodišnjim školama zanimanjima vrednuje se s dva (2) honorarna sata, odnosno u trogodišnjim strukovnim zanimanjima s jednim i pol (1,5) honorarnim satom (neto) koji će biti obračunat i isplaćen uz plaću za srpanj ili kolovoz tekuće godine. Visinu honorarnog sata utvrđuje Vlada Hercergbosanske županije."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "12/17 čl. 1",
+  "article": "čl. 6",
+  "paragraph": 2,
+  "old": "ograničava se na deset (10) maturalnih radova.",
+  "new": "ograničava se na deset (10) maturalnih radova. Ova ograničenja maturalnim radovima ne odnose se na pojedina strukovna zanimanja.",
+  "added": "Ova ograničenja maturalnim radovima ne odnose se na pojedina strukovna zanimanja."
+ }
+]
