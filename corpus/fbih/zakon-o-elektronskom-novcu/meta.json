@@ -1,0 +1,48 @@
+{
+  "title": "Zakon o elektronskom novcu",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 59/26",
+  "source_urls": [
+    "https://www.fmf.gov.ba/Content/Open/102948?n=Zakon_o_elektronskom_novcu.docx"
+  ],
+  "fetched_at": "2027-01-01T16:09:46Z",
+  "consolidated": false,
+  "articles": 76,
+  "notes": [
+    "Text: the Federal Ministry of Finance's DOCX file (fmf.gov.ba, 'Zakoni'), headed '(„Službene novine Federacije BiH“, broj: 59/26)'; a retyped text, not the gazette page. The gazette page needs a subscription and was not read.",
+    "Act lists of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih --from 2026 --to 2026, read 2027-01-01 up to issue 101/26): no amending act, no correction and no implementing act of this law.",
+    "In force on the eighth day after publication (13. 8. 2026), and applied from then: čl. 75 names no other day. The laws it leans on (payment services, payment accounts, 59/26) have their own dates.",
+    "75 numbered articles and čl. 5a (postal electronic money), which the law as first published already has.",
+    "The numbers of paragraphs '(1)' and items 'a)', '1)' are Word's automatic numbering, written into the text.",
+    "Implementing acts ordered: the Agency's, in six months from the entry into force (čl. 74). None is in the act lists to 101/26.",
+    "Kept as printed: čl. 27 st. 2 tač. d cites čl. 58 (reporting on the execution of a decision) for 'naloge i mjere'; čl. 39 st. 5 speaks of a 'hibridna platna institucija', where the law's own term is 'hibridno društvo'; čl. 6 st. 3 tač. a 'zahtjeva' for 'zahtijeva'; čl. 27 st. 5 'dozove'; čl. 71 st. 2 'kaznit će i'.",
+    "Missing space or line break written: 'IZDAVALACA ELEKTRONSKOG NOVCA POGLAVLJE I.' read 'IZDAVALACA ELEKTRONSKOG NOVCA / POGLAVLJE I.'.",
+    "Lines the file breaks inside a sentence joined (15×): 'o namjeri' / 'početka izdavanja'; 'u skladu sa članom' / '14. ovog zakona.'; 'maksimalni iznos' / 'poštanskog elektronskog'; 'kapitala iz člana' / '21. stav (1)'; 'kapitalnih zahtjeva' / 'izračunatih u skladu'; 'društava iz člana' / '28. ovog zakona'; 'a u oba' / 'slučaja ta sredstva'; 'do 31.05.' / 'tekuće godine'; 'okolnostima iz stava' / '(6) ovog člana'; 'stav (1) tač.' / 'a) i b) ovog zakona.'; 'potrebni za' / 'postupke koje provode'; 'članom 17. stav' / '(5) ovog zakona;'; 'suprotno čl. 18. i' / '19. ovog zakona;'; 'u skladu sa članom' / '44. stav (1)'; 'članom 5. stav' / '(2) ovog zakona.'."
+  ],
+  "published": {
+    "issue": "59/26",
+    "date": "2026-08-05",
+    "source": "act list of Službene novine FBiH 59/26 on sluzbenilist.ba (gazette_toc.py, MH-3142), which lists the ukaz"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2026-08-13",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 75",
+      "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u"
+    },
+    "applies_from": {
+      "date": "2026-08-13",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 75",
+      "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u"
+    },
+    "ends": {
+      "unrepealed": "act lists of Službene novine FBiH (gazette_toc.py --gazette fbih --from 2026 --to 2026, read 2027-01-01 up to issue 101/26): no repealing act"
+    },
+    "issue": "MH-3142"
+  }
+}

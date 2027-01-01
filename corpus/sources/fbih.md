@@ -10,6 +10,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/fbih--forests-and-veterinary.md`: forests, forest charges, veterinary charges.
 `corpus/sources/fbih--environment.md`: environment, air, water, waste, noise, hunting, fishing, veterinary law, advocates, civil procedure, notaries, national monuments.
 `corpus/sources/fbih--business.md`: banking, companies, procurement and concessions.
+`corpus/sources/fbih--payments.md`: payment services and electronic money (MH-3142).
 `corpus/sources/fbih--banking.md`: the Banking Agency's acts on credit, customers, complaints and the ombudsman (MH-3135), and on liquidity, interest and currency risk, capital assessment, supervisory review, buffers and groups (MH-3128).
 `corpus/sources/fbih--insolvency.md`: bankruptcy and liquidation.
 `corpus/sources/fbih--bank-restructuring.md`: restructuring of banks (the Banking Agency's bylaws).

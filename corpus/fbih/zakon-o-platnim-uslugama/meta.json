@@ -1,0 +1,43 @@
+{
+  "title": "Zakon o platnim uslugama",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 59/26",
+  "source_urls": [
+    "https://www.fmf.gov.ba/Content/Open/102950?n=Zakon_o_platnim_uslugama.docx"
+  ],
+  "fetched_at": "2027-01-01T16:09:46Z",
+  "consolidated": false,
+  "articles": 139,
+  "notes": [
+    "Text: the Federal Ministry of Finance's DOCX file (fmf.gov.ba, 'Zakoni'), headed '(„Službene novine Federacije BiH“, broj: 59/26)'; a retyped text, not the gazette page. The gazette page needs a subscription and was not read.",
+    "Act lists of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih --from 2026 --to 2026, read 2027-01-01 up to issue 101/26): no amending act, no correction and no implementing act of this law.",
+    "In force on the eighth day after publication (13. 8. 2026); applied 'nakon isteka šest mjeseci od dana njegovog stupanja na snagu' (čl. 139). On the day application starts, the Zakon o platnim transakcijama 32/00, 28/03 ends (čl. 138; its ingest: MH-3146). Until then that law governs.",
+    "Division titles: 'Odjeljak C.' of Poglavlje III and its 'Pododjeljak 1)' to '8)' (čl. 80 to 110) are in `part`.",
+    "Implementing acts ordered: the Ministry's on the form and content of payment orders, in three months (čl. 136 st. 1); the Agency's, in six months (čl. 136 st. 3, 4). None is in the act lists to 101/26.",
+    "Kept as printed: čl. 7 tač. g podtač. 2 and 4 cite 'podtačke a)' and 'podtačke c)' of a list numbered 1) to 7); čl. 8 st. 1 names the exemption of čl. 7 tač. k also as 'tačka i)'; čl. 41 st. 8 'iz člana st. (3) i (4) ovog člana'; čl. 47 st. 1 and 48 st. 2 cite čl. 64 st. 7 (the published tariff) for informing the payer; čl. 127 st. 1 tač. eee 'člana 77. stav (2) ovog člana'; čl. 128 st. 1 cites 'člana 7. stav (1)' of an article with one unnumbered paragraph; čl. 129 st. 1 tač. c cites čl. 135 for the elements of a payment order, which čl. 136 st. 1 leaves to the Ministry.",
+    "Missing space or line break written: 'dostupnogizvora' read 'dostupnog izvora'; 'ozahtjevu' read 'o zahtjevu'; 'Agencijaizdaje' read 'Agencija izdaje'; 'savažećim' read 'sa važećim'; 'obavijestitiAgenciju' read 'obavijestiti Agenciju'."
+  ],
+  "published": {
+    "issue": "59/26",
+    "date": "2026-08-05",
+    "source": "act list of Službene novine FBiH 59/26 on sluzbenilist.ba (gazette_toc.py, MH-3142), which lists the ukaz"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2026-08-13",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 139",
+      "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u"
+    },
+    "applies_from": {
+      "unknown": "čl. 139 counts the start of application in months from the entry into force ('a počet će se primjenjivati nakon isteka šest mjeseci od dana njegovog stupanja na snagu': six months from 13 August 2026, which leads to 13 February 2027, or to the day after it if the last day itself must have expired); validity.py has no rule that counts months, so the day is not recorded as reckoned",
+      "decided_by": "a month-counting rule in scripts/corpus/validity.py, or an official statement of the day"
+    },
+    "ends": {
+      "unrepealed": "act lists of Službene novine FBiH (gazette_toc.py --gazette fbih --from 2026 --to 2026, read 2027-01-01 up to issue 101/26): no repealing act"
+    },
+    "issue": "MH-3142"
+  }
+}
