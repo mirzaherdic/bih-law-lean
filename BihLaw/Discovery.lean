@@ -319,6 +319,7 @@ import BihLaw.Discovery.StateZip135
 import BihLaw.Discovery.StateZkom20
 import BihLaw.Discovery.StateZpp170
 import BihLaw.Discovery.StateZpp362
+import BihLaw.Discovery.TkImovina17
 import BihLaw.Discovery.TkPou57a
 import BihLaw.Discovery.TkZds53
 import BihLaw.Discovery.TkZjo35

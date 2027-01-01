@@ -1,0 +1,90 @@
+{
+  "act_dir": "canton-tuzlanski/zakon-o-prijavljivanju-porijeklu-i-kontroli-imovine-izabranih-duznosnika-nosilaca-izvrsnih-funkcija-i-savjetnika-u-tuzlanskom-kantonu",
+  "act": "Zakon o prijavljivanju, porijeklu i kontroli imovine izabranih dužnosnika, nosilaca izvršnih funkcija i savjetnika u Tuzlanskom kantonu",
+  "jurisdiction": "canton-tuzlanski",
+  "canton_name": "Tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 22/21",
+  "version": "22/21 (corpus/, MH-2923)",
+  "id": "tk-imovina-17",
+  "module": "TkImovina17",
+  "title": "TK law on officials' property čl. 17: what an official does with a gift, by its value",
+  "situation": {
+    "name": "GiftValue",
+    "doc": "One gift an official received, other than money, a cheque or a security (čl. 17 st. 6) and other than a protocol gift (čl. 18), by its market value (čl. 17 st. 8); gifts of one giver within a year count as one (st. 4)."
+  },
+  "measures": [
+    {
+      "field": "value",
+      "name": "vrijednost poklona",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 17 st. 3",
+        "quote": "Poklon u vrijednosti do 200 KM nosioci javne funkcije mogu zadržati i ne trebaju ga prijaviti."
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "GiftDuty",
+    "doc": "what čl. 17 lets or makes the official do with the gift",
+    "values": [
+      {
+        "ctor": "keep",
+        "label": "mogu zadržati"
+      },
+      {
+        "ctor": "handOver",
+        "label": "ne smiju zadržati"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every gift the official received that čl. 17 st. 3 and 5 sort by value",
+    "evidence": {
+      "article": "čl. 17 st. 3",
+      "quote": "Poklon u vrijednosti do 200 KM nosioci javne funkcije mogu zadržati i ne trebaju ga prijaviti."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 17 st. 3",
+      "norm": "canton-tuzlanski/zakon-o-prijavljivanju-porijeklu-i-kontroli-imovine-izabranih-duznosnika-nosilaca-izvrsnih-funkcija-i-savjetnika-u-tuzlanskom-kantonu#cl-17-3",
+      "when": [
+        [
+          "le",
+          "value",
+          200
+        ]
+      ],
+      "out": "keep",
+      "evidence": "Poklon u vrijednosti do 200 KM nosioci javne funkcije mogu zadržati i ne trebaju ga prijaviti."
+    },
+    {
+      "cite": "čl. 17 st. 5",
+      "norm": "canton-tuzlanski/zakon-o-prijavljivanju-porijeklu-i-kontroli-imovine-izabranih-duznosnika-nosilaca-izvrsnih-funkcija-i-savjetnika-u-tuzlanskom-kantonu#cl-17-5",
+      "when": [
+        [
+          "gt",
+          "value",
+          200,
+          {
+            "ref": "čl. 17 st. 3",
+            "quote": "Poklon u vrijednosti do 200 KM nosioci javne funkcije mogu zadržati i ne trebaju ga prijaviti.",
+            "words": "iznad vrijednosti iz stava (3)"
+          }
+        ]
+      ],
+      "out": "handOver",
+      "evidence": "Poklone iznad vrijednosti iz stava (3) ovog člana nosioci javne funkcije ne smiju zadržati, već su ih obavezni prijaviti i predati organu vlasti u čije ime vrše povjerenu javnu dužnost."
+    }
+  ],
+  "readings": [
+    "'do 200 KM' is at most 200 KM (le), as čl. 4 tač. h ('ne prelazi 200 KM') says for the same gifts; 'iznad vrijednosti iz stava (3)' is above 200 KM (gt), as čl. 10 st. 1 tač. i ('iznad 200 KM').",
+    "Money, cheques and securities are left out of the situation: čl. 17 st. 6 forbids them 'bez obzira na iznos' and so prevails over st. 3 by its own words.",
+    "Which benefits are gifts at all (čl. 4 tač. h and čl. 17 st. 2 differ) is not a question of value; it is a separate candidate."
+  ],
+  "outside": [],
+  "known": []
+}

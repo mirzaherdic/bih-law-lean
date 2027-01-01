@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4041",
+  "title": "Relative's tax data: the Tax Administration must give the Tuzla anti-corruption Office access to the data it holds (Tuzla Canton law on officials' property čl. 22 st. 5) vs tax secret, disclosed only to the listed recipients or with the taxpayer's written consent (FBiH Zakon o Poreznoj upravi čl. 3 tač. 4, čl. 7)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju, porijeklu i kontroli imovine izabranih dužnosnika, nosilaca izvršnih funkcija i savjetnika u Tuzlanskom kantonu",
+      "gazette": "Službene novine Tuzlanskog kantona 22/21",
+      "article": "čl. 22 st. 5",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKbroj22-2021.pdf",
+      "quote": "Nadležni organi i institucije, kao i pravna lica koja raspolažu podacima koja su Uredu neophodna za izvršavanje poslova iz svoje nadležnosti, dužni su Uredu omogućiti pristup podacima kojima raspolažu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 3 tač. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "Porezna tajna su sve informacije ili podaci o poreznom obvezniku kojima raspolažu porezni organi, izuzev: … Porezne informacije i podaci koji se smatraju poreznom tajnom mogu se dati : … drugim licima uz pisani pristanak poreznog obveznika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 7",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "čuvaju porezne tajne, osiguraju da angažirani vještaci i stručnjaci ne otkrivaju porezne tajne i poštuju pravila o arhiviranju informacija o poreznim obveznicima;"
+    }
+  ],
+  "explanation": "Situation: an official declares the income of a spouse (čl. 10 st. 1 tač. h, st. 2); to check it the Office asks the Tax Administration for the spouse's tax data, which the spouse has not agreed to disclose. The cantonal law obliges every competent organ that holds data the Office needs to give it access. The FBiH law makes all data on a taxpayer a tax secret, obliges the Tax Administration to keep it, and lists who may receive it: organs that establish tax obligations and tax offences, foreign tax authorities, others with the taxpayer's written consent, and certain governments, assemblies, mayors and federal bodies. The Office is on no item of the list. The official's own consent is presumed and printed in the form (čl. 20 st. 1 tač. l, 22 st. 4); the relative signs nothing. Doubts: (1) the list includes the cantonal Government ('Vladi kantona'); if the Office is a service of the Government, it may be read as a recipient; the Office is named separately in the law (čl. 6 st. 1) and the Government may not ask it for information on single officials (čl. 9 st. 2); the act founding the Office was not read; (2) čl. 7 lets the Tax Administration pass on tax secrets to competent organs when there is suspicion of an offence; the witness has no suspicion, only a routine check; (3) 'nadležni organi i institucije' may mean bodies of the canton only, a canton having no power over a federal administration: the text does not say so; (4) 'mogu se dati' is read as a closed list, since everything else is a secret the Administration must keep. Bank data are different: the FBiH Zakon o bankama čl. 104 has exceptions for bodies with such powers, so that pair was dropped. Found in MH-2999 (documentation/leads/mh-2999-tuzla-property-schools.md).",
+  "status": "candidate",
+  "found_in": "MH-2999",
+  "found_at": "2027-01-01"
+}

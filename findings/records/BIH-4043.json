@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4043",
+  "title": "Physical protection in Tuzla Canton schools: a school must procure it and conclude a framework agreement (school protection decree 15/23 čl. 7 st. 4, 3) vs a school may have it (primary school law čl. 31a st. 1, secondary school law čl. 34a st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "bylaw",
+      "act": "Uredba o osiguranju i provođenju odgovarajuće tehničke i fizičke zaštite u osnovnim i srednjim školama Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 15/23",
+      "article": "čl. 7 st. 4",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.15-20223.pdf",
+      "quote": "Škola je dužna provesti odgovarajuće postupke javne nabavke za osiguranje fizičke zaštite i zaključiti okvirni sporazum na period utvrđen Zakonom o javnim nabavkama Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "bylaw",
+      "act": "Uredba o osiguranju i provođenju odgovarajuće tehničke i fizičke zaštite u osnovnim i srednjim školama Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 15/23",
+      "article": "čl. 7 st. 3",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.15-20223.pdf",
+      "quote": "Osiguranje zaštite iz stava (1) ovog člana vrši se u školskim objektima srednjih škola, centralnim objektima osnovnih škola i objektima područnih škola u kojima se realizuje nastava od I do IX razreda."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о основном одгоју и образовању",
+      "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 8/21, 11/21, 22/21, 5/22, 6/22 – presuda Ustavnog suda FBiH U-31/21, 10/22, 11/22, 9/23 – presuda Ustavnog suda FBiH U-25/22, 12/23, 5/25",
+      "article": "čl. 31a st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+      "quote": "Школа може имати одговарајућу техничку и физичку заштиту."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о средњем образовању и одгоју",
+      "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25",
+      "article": "čl. 34a st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+      "quote": "Школа може имати одговарајућу техничку и физичку заштиту."
+    }
+  ],
+  "explanation": "Situation: a school decides not to engage a guard. The laws say a school may have physical protection; the decree says it must run the procurement and conclude a framework agreement, with no condition on money (unlike čl. 6 st. 4 and 7 st. 5). Doubts: (1) the decree's own čl. 7 st. 1 says the school 'može' conclude a contract with an agency, so st. 4 may only say how a school that chose protection proceeds; then nothing collides. Against it: st. 3 says protection 'vrši se' in all the listed buildings, and st. 5 is an exception only 'do okončanja postupka iz stava (4)'; (2) st. 2 of the articles of the laws lets the Government regulate details, as for technical protection. Separate from the candidate on technical protection: other provision, other doubts. Found in MH-2999 (documentation/leads/mh-2999-tuzla-property-schools.md).",
+  "status": "candidate",
+  "found_in": "MH-2999",
+  "found_at": "2027-01-01"
+}

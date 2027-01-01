@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4040",
+  "title": "Web publication of all declared data on the property of officials' close relatives, with their names (Tuzla Canton law on officials' property čl. 23 st. 4 with 10 and 20) vs personal data limited to what is necessary for the purpose (state Zakon o zaštiti ličnih podataka čl. 7 st. 1 tač. c)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju, porijeklu i kontroli imovine izabranih dužnosnika, nosilaca izvršnih funkcija i savjetnika u Tuzlanskom kantonu",
+      "gazette": "Službene novine Tuzlanskog kantona 22/21",
+      "article": "čl. 23 st. 4",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKbroj22-2021.pdf",
+      "quote": "Podaci iz članova 10. i 20. ovog zakona će biti dostupni i objavljeni na web stranici Ureda."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju, porijeklu i kontroli imovine izabranih dužnosnika, nosilaca izvršnih funkcija i savjetnika u Tuzlanskom kantonu",
+      "gazette": "Službene novine Tuzlanskog kantona 22/21",
+      "article": "čl. 10 st. 2",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKbroj22-2021.pdf",
+      "quote": "Kada je imovina bliskih srodnika odvojena, prijavljivanje se obavlja posebno za svakog bliskog srodnika sa registrovanom imovinom na njegovo ime i prilaže se prijavi lica koje ima obavezu za prijavljivanje."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju, porijeklu i kontroli imovine izabranih dužnosnika, nosilaca izvršnih funkcija i savjetnika u Tuzlanskom kantonu",
+      "gazette": "Službene novine Tuzlanskog kantona 22/21",
+      "article": "čl. 20 st. 1 tač. b",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKbroj22-2021.pdf",
+      "quote": "ime i prezime bliskih srodnika za koje podnose prijavu;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 7 st. 1 tač. c",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "podaci moraju biti primjereni, relevantni i ograničeni na ono što je neophodno u odnosu na svrhe za koje se obrađuju"
+    }
+  ],
+  "explanation": "The Office publishes on its web page the data of čl. 10 and 20, and those include the name of each close relative (also a child, čl. 4 tač. d) and the relative's savings, debts and property. Only the personal number is kept back (čl. 20 st. 1 tač. c). Under the state law the Office may publish only what the purpose needs (čl. 3 of the law: transparency, integrity of the office, prevention of corruption and unlawful enrichment). Where publishing a relative's name beside his or her savings is not necessary for that, because the Office can check the data without it, publishing breaks the state law and holding back breaks the cantonal one. Necessity is an open term, decided by the controller and on supervision by the Agency under court review: if publication is found necessary, nothing collides. Doubts: (1) the legislature itself may have judged the publication necessary; but a special law may restrict čl. 7 only as far as the measure is necessary and proportionate (čl. 25 st. 1), so the same question returns; (2) čl. 23 st. 3 speaks of publishing where the property of the official is; it says how the official's data are shown, not that nothing else is published; (3) čl. 20 st. 3 processes register data under the data protection law; it does not say that čl. 23 st. 4 gives way, but a court may read it so, which would settle the case. Dates: čl. 116 st. 2 gives controllers until 8. 3. 2027 for processing already begun, so the witness is a declaration first processed after the state law began to apply in October 2025 (čl. 120). Čl. 116 st. 1 tells lawmakers to align other laws by then and does not suspend čl. 7. Model: BIH-2345. Found in MH-2999 (documentation/leads/mh-2999-tuzla-property-schools.md).",
+  "status": "candidate",
+  "found_in": "MH-2999",
+  "found_at": "2027-01-01"
+}

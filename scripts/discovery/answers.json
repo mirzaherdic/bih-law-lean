@@ -415049,6 +415049,64 @@
       ]
     }
   },
+  "tk-imovina-17": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c17_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c17_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                201
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c17_3 c17_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c17_5 c17_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                201
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
   "usk-imov-13": {
     "text": {
       "overlaps": [

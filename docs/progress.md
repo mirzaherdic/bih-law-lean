@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-2999 · Searched the Tuzla law and decree on officials' property (22/21, 7/22) and the school protection decree (15/23) with every technique: six candidates, BIH-4039 to BIH-4044 (certify MH-3542, MH-3543); schedule tk-imovina-17, no overlap or gap.
 - 2027-01-01 · MH-3014 · Searched the four Brčko education laws with every technique, against the state framework laws and the state law on discrimination: 14 candidates (BIH-4082 to 4095), certify MH-3552 to MH-3554
 - 2027-01-01 · MH-3144 · Central Bank law, Brčko law on banks and the laws on the two banking agencies, techniques left open: six candidates (BIH-4096 to 4101: Governor's term, reserve assets, money market, consent of a Brčko bank regulator that does not exist (twins), fine without a limit); no list or threshold for a schedule; certify batches MH-3555 and MH-3556
 - 2027-01-01 · MH-2904 · RS laws on domestic violence, cultural goods, nature, weapons and hunting searched within themselves and against KZ RS čl. 190, 244, 361, 375, 379, 392: 14 candidates (BIH-4061 to 4074), none against the code (ZoP čl. 8 orders misdemeanour and offence); certify MH-3547, MH-3549

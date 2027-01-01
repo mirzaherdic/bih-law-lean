@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4044",
+  "title": "Guarding a Tuzla Canton school: only through a contract with a security agency (school protection decree 15/23 čl. 7 st. 4, čl. 8 st. 1) vs the legal person's choice between its own internal guard service and an agency (FBiH Zakon o agencijama i unutrašnjim službama za zaštitu ljudi i imovine čl. 37 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "bylaw",
+      "act": "Uredba o osiguranju i provođenju odgovarajuće tehničke i fizičke zaštite u osnovnim i srednjim školama Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 15/23",
+      "article": "čl. 7 st. 4",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.15-20223.pdf",
+      "quote": "Škola je dužna provesti odgovarajuće postupke javne nabavke za osiguranje fizičke zaštite i zaključiti okvirni sporazum na period utvrđen Zakonom o javnim nabavkama Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "bylaw",
+      "act": "Uredba o osiguranju i provođenju odgovarajuće tehničke i fizičke zaštite u osnovnim i srednjim školama Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 15/23",
+      "article": "čl. 8 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.15-20223.pdf",
+      "quote": "Čuvar-kontrolor ulaza je lice angažovano od strane agencije za zaštitu ljudi i imovine koje će savjesno i odgovorno obavljati poslove fizičke zaštite, dvorišta i prostorija škole u skladu sa ovom uredbom, ugovorom i propisima iz člana 10. ove uredbe."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o agencijama i unutrašnjim službama za zaštitu ljudi i imovine",
+      "gazette": "Službene novine Federacije BiH 78/08, 67/13",
+      "article": "čl. 37 st. 1",
+      "url": "https://www.fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/33bos.htm",
+      "quote": "Pravna lica koja se bave poslovima koji nisu obuhvaćeni čl. 26., 26.a i 26.b ovog zakona mogu organizirati vlastitu unutrašnju zaštitarsku službu za obavljanje poslova zaštite svoje imovine, objekata (nekretnina i prijevoznih sredstava) i lica koja se nalaze u tim objektima i prostora ili angažirati agenciju sklapanjem ugovora."
+    }
+  ],
+  "explanation": "Situation: a school, a legal person, wants to guard its building with its own licensed internal guard service and no agency. The FBiH law lets every legal person outside čl. 26 to 26b choose between the two; the decree makes the school procure the protection and has the guard engaged by an agency. If the canton has put its schools on the list of čl. 26a, čl. 26 st. 1 gives them the same choice ('organizirati vlastitu unutrašnju zaštitarsku službu … ili angažirati agenciju'), so the result does not depend on it. Doubts: (1) the decree's čl. 7 st. 1 says 'može'; if the decree regulates only schools that choose an agency, nothing collides; but čl. 8 defines the guard of a school as a person engaged by an agency and čl. 7 st. 4 is a duty; (2) decree čl. 10 applies the FBiH law only to questions the decree leaves open, so it does not restore the choice; (3) the canton as founder may direct how its schools use the choice; the FBiH law has no such exception in čl. 37 st. 1 (čl. 37 st. 3, on organs of administration, has one for special regulations; a school is read as no organ of administration, and if it is an 'institucija' of the canton under st. 3, the exception names only 'organe uprave i upravne organizacije'). Found in MH-2999 (documentation/leads/mh-2999-tuzla-property-schools.md).",
+  "status": "candidate",
+  "found_in": "MH-2999",
+  "found_at": "2027-01-01"
+}

@@ -217418,6 +217418,274 @@
     "explanation": "The act defines a gift twice for its whole text, with different receivers. What depends on it is whether a benefit given to a relative, or to a managing civil servant, has to be declared and handed over (čl. 13 st. 4, čl. 15). Doubts: (1) čl. 13 st. 4 binds the managing civil servant too and st. 1 speaks of 'poslova svog radnog mjesta', so st. 1 is loosely worded and a court may read it with čl. 4 tač. k; (2) čl. 13 st. 8 extends the rules on receiving to persons who take a gift 'u korist nosioca javne funkcije', which covers part of these cases but not a benefit the relative keeps; (3) čl. 4 tač. k leaves out gifts from close relatives and gifts up to 200 KM, which čl. 13 st. 1 does not say; čl. 13 st. 2 has the same limit, so this was not used."
   },
   {
+    "id": "BIH-4039",
+    "title": "'Poklon' defined twice in the Tuzla Canton law on officials' property: čl. 4 tač. h any payment, service or thing of value made without compensation, čl. 17 st. 2 only a personal benefit connected with the office, also a promised one, so a friend's costly birthday present is a gift under one and not under the other",
+    "kind": "definition_defect",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prijavljivanju, porijeklu i kontroli imovine izabranih dužnosnika, nosilaca izvršnih funkcija i savjetnika u Tuzlanskom kantonu",
+        "gazette": "Službene novine Tuzlanskog kantona 22/21",
+        "article": "čl. 4 tač. h",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKbroj22-2021.pdf",
+        "quote": "„poklon” predstavlja svaku isplatu, djelovanje, uslugu ili predmet od vrijednosti učinjene direktno primaocu, bez naknade ili očekivanja naknade. Pokloni primljeni od bliskog srodnika, kao i pokloni čija vrijednost ne prelazi 200 KM nisu obuhvaćeni ovim zakonom"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prijavljivanju, porijeklu i kontroli imovine izabranih dužnosnika, nosilaca izvršnih funkcija i savjetnika u Tuzlanskom kantonu",
+        "gazette": "Službene novine Tuzlanskog kantona 22/21",
+        "article": "čl. 17 st. 2",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKbroj22-2021.pdf",
+        "quote": "Poklonom u smislu ovog zakona smatra se lična korist u vezi sa vršenjem javne dužnosti, a podrazumijeva: stvari, prava, usluge bez naknade, te neku drugu ličnu korist datu ili obećanu nosiocu javne funkcije."
+      }
+    ],
+    "defect": {
+      "term": "poklon",
+      "definition_norms": [
+        1,
+        2
+      ],
+      "failure": "unsatisfiable",
+      "why": "Both give the meaning of the term for the whole law (čl. 4 'Izrazi korišteni u ovom zakonu', čl. 17 st. 2 'u smislu ovog zakona'). Witness: a friend from school, no close relative (čl. 4 tač. d), gives an official a watch worth 500 KM for a birthday, expects nothing, and the present has nothing to do with the office. By čl. 4 tač. h it is a gift ('svaku isplatu, … ili predmet od vrijednosti'); by čl. 17 st. 2 it is not, since it is no benefit 'u vezi sa vršenjem javne dužnosti'. No meaning of the term agrees with both. The other way round, a benefit only promised ('obećanu') is a gift by čl. 17 st. 2 and not by čl. 4 tač. h ('učinjene').",
+      "reading": "Each provision is read as a full definition of the term for the whole law, as both say ('predstavlja', 'smatra se'). Most favourable to the act: čl. 17 st. 2 narrows the term for the article on receiving gifts only, or čl. 4 tač. h is its general part; then the term has a meaning, but čl. 17 st. 2 says 'u smislu ovog zakona', not 'ovog člana'."
+    },
+    "explanation": "It matters for gifts above 200 KM: the official declares them (čl. 10 st. 1 tač. i), may not keep them and hands them over (čl. 17 st. 5), and is fined 10.000 KM for not declaring them (čl. 24 st. 1 tač. f). Under čl. 4 tač. h the birthday watch falls under all three, under čl. 17 st. 2 under none. Doubts: (1) the two may be read together, as above; (2) the last sentence of čl. 4 tač. h takes gifts of relatives and up to 200 KM out of the law: the witness is neither. Same pattern as BIH-0586 and BIH-1132. Version: 22/21 as published, no amendment found. Found in MH-2999 (documentation/leads/mh-2999-tuzla-property-schools.md).",
+    "status": "candidate",
+    "found_in": "MH-2999",
+    "found_at": "2027-01-01"
+  },
+  {
+    "id": "BIH-4040",
+    "title": "Web publication of all declared data on the property of officials' close relatives, with their names (Tuzla Canton law on officials' property čl. 23 st. 4 with 10 and 20) vs personal data limited to what is necessary for the purpose (state Zakon o zaštiti ličnih podataka čl. 7 st. 1 tač. c)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prijavljivanju, porijeklu i kontroli imovine izabranih dužnosnika, nosilaca izvršnih funkcija i savjetnika u Tuzlanskom kantonu",
+        "gazette": "Službene novine Tuzlanskog kantona 22/21",
+        "article": "čl. 23 st. 4",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKbroj22-2021.pdf",
+        "quote": "Podaci iz članova 10. i 20. ovog zakona će biti dostupni i objavljeni na web stranici Ureda."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prijavljivanju, porijeklu i kontroli imovine izabranih dužnosnika, nosilaca izvršnih funkcija i savjetnika u Tuzlanskom kantonu",
+        "gazette": "Službene novine Tuzlanskog kantona 22/21",
+        "article": "čl. 10 st. 2",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKbroj22-2021.pdf",
+        "quote": "Kada je imovina bliskih srodnika odvojena, prijavljivanje se obavlja posebno za svakog bliskog srodnika sa registrovanom imovinom na njegovo ime i prilaže se prijavi lica koje ima obavezu za prijavljivanje."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prijavljivanju, porijeklu i kontroli imovine izabranih dužnosnika, nosilaca izvršnih funkcija i savjetnika u Tuzlanskom kantonu",
+        "gazette": "Službene novine Tuzlanskog kantona 22/21",
+        "article": "čl. 20 st. 1 tač. b",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKbroj22-2021.pdf",
+        "quote": "ime i prezime bliskih srodnika za koje podnose prijavu;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "article": "čl. 7 st. 1 tač. c",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "quote": "podaci moraju biti primjereni, relevantni i ograničeni na ono što je neophodno u odnosu na svrhe za koje se obrađuju"
+      }
+    ],
+    "explanation": "The Office publishes on its web page the data of čl. 10 and 20, and those include the name of each close relative (also a child, čl. 4 tač. d) and the relative's savings, debts and property. Only the personal number is kept back (čl. 20 st. 1 tač. c). Under the state law the Office may publish only what the purpose needs (čl. 3 of the law: transparency, integrity of the office, prevention of corruption and unlawful enrichment). Where publishing a relative's name beside his or her savings is not necessary for that, because the Office can check the data without it, publishing breaks the state law and holding back breaks the cantonal one. Necessity is an open term, decided by the controller and on supervision by the Agency under court review: if publication is found necessary, nothing collides. Doubts: (1) the legislature itself may have judged the publication necessary; but a special law may restrict čl. 7 only as far as the measure is necessary and proportionate (čl. 25 st. 1), so the same question returns; (2) čl. 23 st. 3 speaks of publishing where the property of the official is; it says how the official's data are shown, not that nothing else is published; (3) čl. 20 st. 3 processes register data under the data protection law; it does not say that čl. 23 st. 4 gives way, but a court may read it so, which would settle the case. Dates: čl. 116 st. 2 gives controllers until 8. 3. 2027 for processing already begun, so the witness is a declaration first processed after the state law began to apply in October 2025 (čl. 120). Čl. 116 st. 1 tells lawmakers to align other laws by then and does not suspend čl. 7. Model: BIH-2345. Found in MH-2999 (documentation/leads/mh-2999-tuzla-property-schools.md).",
+    "status": "candidate",
+    "found_in": "MH-2999",
+    "found_at": "2027-01-01"
+  },
+  {
+    "id": "BIH-4041",
+    "title": "Relative's tax data: the Tax Administration must give the Tuzla anti-corruption Office access to the data it holds (Tuzla Canton law on officials' property čl. 22 st. 5) vs tax secret, disclosed only to the listed recipients or with the taxpayer's written consent (FBiH Zakon o Poreznoj upravi čl. 3 tač. 4, čl. 7)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prijavljivanju, porijeklu i kontroli imovine izabranih dužnosnika, nosilaca izvršnih funkcija i savjetnika u Tuzlanskom kantonu",
+        "gazette": "Službene novine Tuzlanskog kantona 22/21",
+        "article": "čl. 22 st. 5",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKbroj22-2021.pdf",
+        "quote": "Nadležni organi i institucije, kao i pravna lica koja raspolažu podacima koja su Uredu neophodna za izvršavanje poslova iz svoje nadležnosti, dužni su Uredu omogućiti pristup podacima kojima raspolažu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 3 tač. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "Porezna tajna su sve informacije ili podaci o poreznom obvezniku kojima raspolažu porezni organi, izuzev: … Porezne informacije i podaci koji se smatraju poreznom tajnom mogu se dati : … drugim licima uz pisani pristanak poreznog obveznika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 7",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "čuvaju porezne tajne, osiguraju da angažirani vještaci i stručnjaci ne otkrivaju porezne tajne i poštuju pravila o arhiviranju informacija o poreznim obveznicima;"
+      }
+    ],
+    "explanation": "Situation: an official declares the income of a spouse (čl. 10 st. 1 tač. h, st. 2); to check it the Office asks the Tax Administration for the spouse's tax data, which the spouse has not agreed to disclose. The cantonal law obliges every competent organ that holds data the Office needs to give it access. The FBiH law makes all data on a taxpayer a tax secret, obliges the Tax Administration to keep it, and lists who may receive it: organs that establish tax obligations and tax offences, foreign tax authorities, others with the taxpayer's written consent, and certain governments, assemblies, mayors and federal bodies. The Office is on no item of the list. The official's own consent is presumed and printed in the form (čl. 20 st. 1 tač. l, 22 st. 4); the relative signs nothing. Doubts: (1) the list includes the cantonal Government ('Vladi kantona'); if the Office is a service of the Government, it may be read as a recipient; the Office is named separately in the law (čl. 6 st. 1) and the Government may not ask it for information on single officials (čl. 9 st. 2); the act founding the Office was not read; (2) čl. 7 lets the Tax Administration pass on tax secrets to competent organs when there is suspicion of an offence; the witness has no suspicion, only a routine check; (3) 'nadležni organi i institucije' may mean bodies of the canton only, a canton having no power over a federal administration: the text does not say so; (4) 'mogu se dati' is read as a closed list, since everything else is a secret the Administration must keep. Bank data are different: the FBiH Zakon o bankama čl. 104 has exceptions for bodies with such powers, so that pair was dropped. Found in MH-2999 (documentation/leads/mh-2999-tuzla-property-schools.md).",
+    "status": "candidate",
+    "found_in": "MH-2999",
+    "found_at": "2027-01-01"
+  },
+  {
+    "id": "BIH-4042",
+    "title": "Technical protection in Tuzla Canton schools: every school must procure it (school protection decree 15/23 čl. 6 st. 4, 1) vs a school may have it (primary school law čl. 31a st. 1, secondary school law čl. 34a st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju i provođenju odgovarajuće tehničke i fizičke zaštite u osnovnim i srednjim školama Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 15/23",
+        "article": "čl. 6 st. 4",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.15-20223.pdf",
+        "quote": "Škole su dužne, na osnovu ove uredbe, procjeniti ugroženosti i elaborata iz stava (2) ovog člana, te, u skladu sa raspoloživim finansijskim sredstvima, provesti odgovarajuće postupke javne nabavke osiguranja tehničke zaštite u školskim objektima, te provesti odgovarajuće postupke servisiranja i održavanja sistema tehničke zaštite, najkasnije do 31.12.2023. godine."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju i provođenju odgovarajuće tehničke i fizičke zaštite u osnovnim i srednjim školama Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 15/23",
+        "article": "čl. 6 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.15-20223.pdf",
+        "quote": "Tehnička zaštita u školi osigurava se u svim školskim objektima osnovnih i srednjih škola u kojima se realizuje odgojno-obrazovni rad."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о основном одгоју и образовању",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 8/21, 11/21, 22/21, 5/22, 6/22 – presuda Ustavnog suda FBiH U-31/21, 10/22, 11/22, 9/23 – presuda Ustavnog suda FBiH U-25/22, 12/23, 5/25",
+        "article": "čl. 31a st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+        "quote": "Школа може имати одговарајућу техничку и физичку заштиту."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о средњем образовању и одгоју",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25",
+        "article": "čl. 34a st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+        "quote": "Школа може имати одговарајућу техничку и физичку заштиту."
+      }
+    ],
+    "explanation": "Situation: a primary or secondary school has the money for an alarm and video surveillance but decides not to install them. The laws leave it to the school ('може имати'); the decree, adopted under st. 2 of the same articles, obliges the school to procure technical protection, for all buildings where teaching takes place. Doubts: (1) 'u skladu sa raspoloživim finansijskim sredstvima' excuses a school without money; the witness has it; (2) 'може имати' may only give schools the power, leaving the Government to say when it is used; st. 2 lets it regulate 'ближи пропис о обезбјеђењу и провођењу' (how protection is ensured and carried out), and a court may read that as enough for a duty; (3) the deadline of 31. 12. 2023 has passed; the duty is read as continuing for a school that has not complied, and a historical case before that date is enough otherwise. The higher act prevails if the decree goes beyond it. Found in MH-2999 (documentation/leads/mh-2999-tuzla-property-schools.md).",
+    "status": "candidate",
+    "found_in": "MH-2999",
+    "found_at": "2027-01-01"
+  },
+  {
+    "id": "BIH-4043",
+    "title": "Physical protection in Tuzla Canton schools: a school must procure it and conclude a framework agreement (school protection decree 15/23 čl. 7 st. 4, 3) vs a school may have it (primary school law čl. 31a st. 1, secondary school law čl. 34a st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju i provođenju odgovarajuće tehničke i fizičke zaštite u osnovnim i srednjim školama Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 15/23",
+        "article": "čl. 7 st. 4",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.15-20223.pdf",
+        "quote": "Škola je dužna provesti odgovarajuće postupke javne nabavke za osiguranje fizičke zaštite i zaključiti okvirni sporazum na period utvrđen Zakonom o javnim nabavkama Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju i provođenju odgovarajuće tehničke i fizičke zaštite u osnovnim i srednjim školama Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 15/23",
+        "article": "čl. 7 st. 3",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.15-20223.pdf",
+        "quote": "Osiguranje zaštite iz stava (1) ovog člana vrši se u školskim objektima srednjih škola, centralnim objektima osnovnih škola i objektima područnih škola u kojima se realizuje nastava od I do IX razreda."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о основном одгоју и образовању",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 8/21, 11/21, 22/21, 5/22, 6/22 – presuda Ustavnog suda FBiH U-31/21, 10/22, 11/22, 9/23 – presuda Ustavnog suda FBiH U-25/22, 12/23, 5/25",
+        "article": "čl. 31a st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+        "quote": "Школа може имати одговарајућу техничку и физичку заштиту."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о средњем образовању и одгоју",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25",
+        "article": "čl. 34a st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+        "quote": "Школа може имати одговарајућу техничку и физичку заштиту."
+      }
+    ],
+    "explanation": "Situation: a school decides not to engage a guard. The laws say a school may have physical protection; the decree says it must run the procurement and conclude a framework agreement, with no condition on money (unlike čl. 6 st. 4 and 7 st. 5). Doubts: (1) the decree's own čl. 7 st. 1 says the school 'može' conclude a contract with an agency, so st. 4 may only say how a school that chose protection proceeds; then nothing collides. Against it: st. 3 says protection 'vrši se' in all the listed buildings, and st. 5 is an exception only 'do okončanja postupka iz stava (4)'; (2) st. 2 of the articles of the laws lets the Government regulate details, as for technical protection. Separate from the candidate on technical protection: other provision, other doubts. Found in MH-2999 (documentation/leads/mh-2999-tuzla-property-schools.md).",
+    "status": "candidate",
+    "found_in": "MH-2999",
+    "found_at": "2027-01-01"
+  },
+  {
+    "id": "BIH-4044",
+    "title": "Guarding a Tuzla Canton school: only through a contract with a security agency (school protection decree 15/23 čl. 7 st. 4, čl. 8 st. 1) vs the legal person's choice between its own internal guard service and an agency (FBiH Zakon o agencijama i unutrašnjim službama za zaštitu ljudi i imovine čl. 37 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju i provođenju odgovarajuće tehničke i fizičke zaštite u osnovnim i srednjim školama Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 15/23",
+        "article": "čl. 7 st. 4",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.15-20223.pdf",
+        "quote": "Škola je dužna provesti odgovarajuće postupke javne nabavke za osiguranje fizičke zaštite i zaključiti okvirni sporazum na period utvrđen Zakonom o javnim nabavkama Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju i provođenju odgovarajuće tehničke i fizičke zaštite u osnovnim i srednjim školama Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 15/23",
+        "article": "čl. 8 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.15-20223.pdf",
+        "quote": "Čuvar-kontrolor ulaza je lice angažovano od strane agencije za zaštitu ljudi i imovine koje će savjesno i odgovorno obavljati poslove fizičke zaštite, dvorišta i prostorija škole u skladu sa ovom uredbom, ugovorom i propisima iz člana 10. ove uredbe."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o agencijama i unutrašnjim službama za zaštitu ljudi i imovine",
+        "gazette": "Službene novine Federacije BiH 78/08, 67/13",
+        "article": "čl. 37 st. 1",
+        "url": "https://www.fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/33bos.htm",
+        "quote": "Pravna lica koja se bave poslovima koji nisu obuhvaćeni čl. 26., 26.a i 26.b ovog zakona mogu organizirati vlastitu unutrašnju zaštitarsku službu za obavljanje poslova zaštite svoje imovine, objekata (nekretnina i prijevoznih sredstava) i lica koja se nalaze u tim objektima i prostora ili angažirati agenciju sklapanjem ugovora."
+      }
+    ],
+    "explanation": "Situation: a school, a legal person, wants to guard its building with its own licensed internal guard service and no agency. The FBiH law lets every legal person outside čl. 26 to 26b choose between the two; the decree makes the school procure the protection and has the guard engaged by an agency. If the canton has put its schools on the list of čl. 26a, čl. 26 st. 1 gives them the same choice ('organizirati vlastitu unutrašnju zaštitarsku službu … ili angažirati agenciju'), so the result does not depend on it. Doubts: (1) the decree's čl. 7 st. 1 says 'može'; if the decree regulates only schools that choose an agency, nothing collides; but čl. 8 defines the guard of a school as a person engaged by an agency and čl. 7 st. 4 is a duty; (2) decree čl. 10 applies the FBiH law only to questions the decree leaves open, so it does not restore the choice; (3) the canton as founder may direct how its schools use the choice; the FBiH law has no such exception in čl. 37 st. 1 (čl. 37 st. 3, on organs of administration, has one for special regulations; a school is read as no organ of administration, and if it is an 'institucija' of the canton under st. 3, the exception names only 'organe uprave i upravne organizacije'). Found in MH-2999 (documentation/leads/mh-2999-tuzla-property-schools.md).",
+    "status": "candidate",
+    "found_in": "MH-2999",
+    "found_at": "2027-01-01"
+  },
+  {
     "id": "BIH-4045",
     "title": "Board of a health institution owned by a municipality: three members, one each for the founder, the professional staff and the cantonal ministry (FBiH Zakon o zdravstvenoj zaštiti čl. 64 st. 5) vs at least 40 % of each sex in its management (state Zakon o ravnopravnosti spolova čl. 20 st. 1, 2)",
     "kind": "duty_conflict",

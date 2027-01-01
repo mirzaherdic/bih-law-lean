@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4042",
+  "title": "Technical protection in Tuzla Canton schools: every school must procure it (school protection decree 15/23 čl. 6 st. 4, 1) vs a school may have it (primary school law čl. 31a st. 1, secondary school law čl. 34a st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "bylaw",
+      "act": "Uredba o osiguranju i provođenju odgovarajuće tehničke i fizičke zaštite u osnovnim i srednjim školama Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 15/23",
+      "article": "čl. 6 st. 4",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.15-20223.pdf",
+      "quote": "Škole su dužne, na osnovu ove uredbe, procjeniti ugroženosti i elaborata iz stava (2) ovog člana, te, u skladu sa raspoloživim finansijskim sredstvima, provesti odgovarajuće postupke javne nabavke osiguranja tehničke zaštite u školskim objektima, te provesti odgovarajuće postupke servisiranja i održavanja sistema tehničke zaštite, najkasnije do 31.12.2023. godine."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "bylaw",
+      "act": "Uredba o osiguranju i provođenju odgovarajuće tehničke i fizičke zaštite u osnovnim i srednjim školama Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 15/23",
+      "article": "čl. 6 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.15-20223.pdf",
+      "quote": "Tehnička zaštita u školi osigurava se u svim školskim objektima osnovnih i srednjih škola u kojima se realizuje odgojno-obrazovni rad."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о основном одгоју и образовању",
+      "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 8/21, 11/21, 22/21, 5/22, 6/22 – presuda Ustavnog suda FBiH U-31/21, 10/22, 11/22, 9/23 – presuda Ustavnog suda FBiH U-25/22, 12/23, 5/25",
+      "article": "čl. 31a st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+      "quote": "Школа може имати одговарајућу техничку и физичку заштиту."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о средњем образовању и одгоју",
+      "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25",
+      "article": "čl. 34a st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+      "quote": "Школа може имати одговарајућу техничку и физичку заштиту."
+    }
+  ],
+  "explanation": "Situation: a primary or secondary school has the money for an alarm and video surveillance but decides not to install them. The laws leave it to the school ('може имати'); the decree, adopted under st. 2 of the same articles, obliges the school to procure technical protection, for all buildings where teaching takes place. Doubts: (1) 'u skladu sa raspoloživim finansijskim sredstvima' excuses a school without money; the witness has it; (2) 'може имати' may only give schools the power, leaving the Government to say when it is used; st. 2 lets it regulate 'ближи пропис о обезбјеђењу и провођењу' (how protection is ensured and carried out), and a court may read that as enough for a duty; (3) the deadline of 31. 12. 2023 has passed; the duty is read as continuing for a school that has not complied, and a historical case before that date is enough otherwise. The higher act prevails if the decree goes beyond it. Found in MH-2999 (documentation/leads/mh-2999-tuzla-property-schools.md).",
+  "status": "candidate",
+  "found_in": "MH-2999",
+  "found_at": "2027-01-01"
+}

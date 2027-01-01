@@ -1,0 +1,206 @@
+{
+ "issue": "MH-2999",
+ "kind": "sweep",
+ "title": "Find candidates: the Tuzla law and decree on officials' property and the decree on the protection of schools, within themselves and against the FBiH, state and cantonal laws they meet",
+ "date": "2027-01-01",
+ "acts": [
+  {
+   "dir": "canton-tuzlanski/zakon-o-prijavljivanju-porijeklu-i-kontroli-imovine-izabranih-duznosnika-nosilaca-izvrsnih-funkcija-i-savjetnika-u-tuzlanskom-kantonu",
+   "fingerprint": "b428fafe1261b58df5bd8877dddacd096aac8990506d38ed65862471309df00c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/uredba-o-sadrzaju-i-nacinu-vodjenja-registra-podataka-o-nositeljima-javnih-funkcija-i-imovini-u-tuzlanskom-kantonu",
+   "fingerprint": "c4e94a6906e03e169a227804434287703d6a1428d052c2d3fc8a375a262f91c6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/uredba-o-osiguranju-i-provodjenju-odgovarajuce-tehnicke-i-fizicke-zastite-u-osnovnim-i-srednjim-skolama-tuzlanskog-kantona",
+   "fingerprint": "8ab5fdb6940cb67eeac08bdc3f5820979c8225475bf8077e73d3114d38f0f1e8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "law 22/21 (all)",
+     "register decree 7/22 (all)",
+     "school decree 15/23 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2999-tuzla-property-schools.md"
+    ],
+    "note": "Every provision read and compared within the acts, with each other and with the acts named in the leads file; dropped pairs are there. The FBiH conflict-of-interest law is not in the corpus.",
+    "findings": [
+     "BIH-4040",
+     "BIH-4041",
+     "BIH-4042",
+     "BIH-4043",
+     "BIH-4044"
+    ],
+    "related": [
+     "BIH-2345"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "law čl. 4, 10 st. 3, 20 st. 1",
+     "register decree čl. 7, 14, 16, 20",
+     "school decree čl. 7 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2999-tuzla-property-schools.md"
+    ],
+    "note": "The categories (offices, kinds of property, kinds of school building) each have one outcome, or list data to be declared; no two norms sort cases by a category to different outcomes."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 17 st. 3, 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2999-tuzla-property-schools.md",
+     "scripts/discovery/schedules/tk-imovina-17.json",
+     "BihLaw/Discovery/TkImovina17.lean"
+    ],
+    "note": "Gift up to and above 200 KM: fresh Lean search, no overlap, no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only tk-imovina-17"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "law čl. 4, 6, 7, 10–14, 21, 24, 29",
+     "register decree čl. 7, 14",
+     "school decree čl. 4–6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2999-tuzla-property-schools.md"
+    ],
+    "note": "The other amounts and periods are outcomes, deadlines or single conditions (5.000 KM for movables and for debts are two measures); no second norm sorts cases by the same measure to another outcome."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law 22/21 (all)",
+     "register decree 7/22 (all)",
+     "school decree 15/23 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2999-tuzla-property-schools.md"
+    ],
+    "note": "Every joined condition and in-text reference read. Law čl. 24 st. 1 d stays alive through čl. 14 st. 3.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law 22/21 (all)",
+     "register decree 7/22 (all)",
+     "school decree 15/23 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2999-tuzla-property-schools.md"
+    ],
+    "note": "Every time limit read with its starting event, and the full declaration for an unwilling relative: hard, not impossible (leads file).",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "law 22/21 (all)",
+     "register decree 7/22 (all)",
+     "school decree 15/23 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2999-tuzla-property-schools.md"
+    ],
+    "note": "definitions.py: 4 definitions, 9 aliases, no circle, no pair; the second definition of poklon was found by hand.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-prijavljivanju-porijeklu-i-kontroli-imovine-izabranih-duznosnika-nosilaca-izvrsnih-funkcija-i-savjetnika-u-tuzlanskom-kantonu corpus/canton-tuzlanski/uredba-o-sadrzaju-i-nacinu-vodjenja-registra-podataka-o-nositeljima-javnih-funkcija-i-imovini-u-tuzlanskom-kantonu corpus/canton-tuzlanski/uredba-o-osiguranju-i-provodjenju-odgovarajuce-tehnicke-i-fizicke-zastite-u-osnovnim-i-srednjim-skolama-tuzlanskog-kantona"
+    ],
+    "findings": [
+     "BIH-4039"
+    ],
+    "related": [
+     "BIH-0586",
+     "BIH-1132"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 1, 4, 11–14, 17, 24, 29",
+     "register decree čl. 14, 22, 23",
+     "school decree čl. 1, 6, 7, 10"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2999-tuzla-property-schools.md"
+    ],
+    "note": "The acts' own domains read against their provisions; school decree čl. 10 sends open questions to the FBiH acts. No case the acts promise to settle is left without an outcome."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 29 and final provisions",
+     "register decree final provisions",
+     "school decree čl. 6, 7, 11",
+     "12/25 čl. 116, 120"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2999-tuzla-property-schools.md"
+    ],
+    "note": "Dates of every act in the candidates read; all govern together today. 12/25 applies since October 2025, with time until 8. 3. 2027 for processing already begun (in BIH-4040)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "law 22/21 (all)",
+     "register decree 7/22 (all)",
+     "school decree 15/23 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2999-tuzla-property-schools.md"
+    ],
+    "note": "No composition rule for a collective body and no set of duties that share one limited quantity."
+   }
+  ]
+ }
+}
