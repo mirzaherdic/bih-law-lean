@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00575",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-zastiti-korisnika-finansijskih-usluga",
+  "article": "čl. 46",
+  "quote": "član 17. stav (5) tačka 1) i član 33. ovog zakona",
+  "target": "čl. 17 st. 5",
+  "target_act": "fbih/zakon-o-zastiti-korisnika-finansijskih-usluga",
+  "target_article": "čl. 17",
+  "target_paragraph": 5,
+  "evidence": "fbih/zakon-o-zastiti-korisnika-finansijskih-usluga čl. 17 has 4 paragraph(s) (numbered 1 to 4). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOZastitiKorisnikaFinansijskihUsluga.lint_00575",
+  "found_in": "MH-3149"
+ }
+]

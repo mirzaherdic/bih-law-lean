@@ -64,3 +64,21 @@ Read on 2027-01-01 on fba.ba ('Podzakonski akti - Banke'), PDFs with a text laye
 - **Checked**: every line of the decisions as adopted is in `articles.jsonl` but the titles, the signatures and the forms OKS 1–3; every inserted text was found in the amending decision's PDF; the changed articles were compared with the amending decisions one by one.
 - **Not ingested**: the Director's instructions and guidelines the decisions refer to (LCR and NSFR, standardised approach for interest rate risk, currency risk, Smjernice on ICAAP and ILAAP), which are acts of their own; the forms OKS 1–3 of the decision on groups, empty tables; the yearly list of systemically important banks; the SREP Metodologija, internal and not published.
 - **Next**: norms in MH-3427 and MH-3428, then the candidate search in MH-3429.
+
+## Laws on microcredit organisations, leasing and users of financial services (MH-3149)
+
+Read on 2027-01-01. Recipe: `scripts/corpus/fbih_financial_services.py` (`--only users`, `microcredit`, `leasing`); how each text was checked: `meta.json`, `notes`.
+
+| Act | Gazette | Source of the text | Status |
+|---|---|---|---|
+| Zakon o zaštiti korisnika finansijskih usluga | 31/14 (23. 4. 2014) | fba.ba `/images/zakoni_banke/Zakon_o_zastiti_korisnika_finansijskih_usluga_bos.pdf` (sha256 `40cdc24e…`) | **Ingested** (53 with 59/26) |
+| the same, amendments | 59/26 (5. 8. 2026) | fbihvlada.gov.ba `/bs/20-zakon-o-izmjenama-i-dopunama-zakona-o-zastiti-korisnika-finansijskih-usluga` (`b0f0726e…`) | Applied |
+| Zakon o mikrokreditnim organizacijama | 59/06 (4. 10. 2006), 59/26 (5. 8. 2026) | fmf.gov.ba `/Content/Open/102935` (Word, unofficial consolidation, `afb835ec…`) | **Ingested** (56) |
+| Zakon o lizingu | 85/08 (26. 12. 2008), 39/09, 65/13, 104/16, 36/26 (15. 5. 2026) | fmf.gov.ba `/Content/Open/102934` (Word, unofficial consolidation, `296d2408…`) | **Ingested** (123) |
+
+- **Amendment 59/26 found**: the inventory had not found the text of the amendment to the users' law. Three places have it: the Government's register, the Agency's laws page as gazette pages 4 and 5 (`/upload/docs/zakon_o_izmjenama_i_dopunama_zakona_zastiti_korisnika_finansijkih_usluga_4nM.pdf`), and for the microcredit law gazette pages 8 and 9 (`…/zakon_o_izmjenama_i_dopunama_zakona_o_mikrokreditnim_organizacijama_JsN.pdf`). The PDFs have no text layer (letters drawn as outlines; `render_outlines.py`).
+- **Access**: fmf.gov.ba gives a file only to a request with its page `/Content/Read/zakoni` as `Referer`; fba.ba needs the intermediate certificate (`banking_bylaws.fetch`).
+- **Other copies compared, not used**: the register's pages of 59/06, 85/08, 39/09, 65/13 and 104/16; the Agency's unofficial consolidation of the leasing law 2026 (typing errors: numbers and headings lost or doubled); the Ministry's Word file of 31/14; the Agency's PDF of 59/06, a variant with Croatian wording.
+- **Act lists** (`gazette_toc.py --gazette fbih`, 2006–2026, titles with microcredit, leasing, financial services): no other amending law. Not conclusive: 2012/072, 2018/090, 2019/059, 2019/061, 2022/004, 2022/005.
+- **Not available**: gazette pages of 31/14, 59/06, 85/08, 39/09, 65/13, 104/16 and 36/26 (subscription); an official consolidated text of any of the three laws; the Government register's page of 31/14.
+- **Next**: the Agency's decisions under these laws in MH-3160; norms in MH-3447, then the candidate search in MH-3448.

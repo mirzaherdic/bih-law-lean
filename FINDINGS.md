@@ -47588,7 +47588,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **234** · reference to a deleted provision: **52** · repeated word: **77**
+Total: broken reference to another act: **3** · broken internal reference: **236** · reference to a deleted provision: **52** · repeated word: **77**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -48409,6 +48409,12 @@ broken internal reference: 1
 
 - LINT-00187 (probable, broken internal reference) čl. 389: “člana 298. tač. od d) do f) ovog zakona” → čl. 298 st. 1 tač. f. fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine čl. 298 st. 1 (čl. 298 has a single paragraph) lists 5 lettered points (a, b, c, d, e) and no point f. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOKrivicnomPostupkuFederacijeBosneIHercegovine.lint_00187`
 
+### corpus/fbih/zakon-o-lizingu
+
+broken internal reference: 1
+
+- LINT-00574 (certain, broken internal reference) čl. 91: “članom 30. stav (3) ovog Zakona” → čl. 30 st. 3. fbih/zakon-o-lizingu čl. 30 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.FbihZakonOLizingu.lint_00574`
+
 ### corpus/fbih/zakon-o-lovstvu
 
 broken internal reference: 1
@@ -48523,6 +48529,12 @@ broken internal reference: 3
 - LINT-00020 (probable, broken internal reference) čl. 36: “stava 3. člana 16. ovog zakona” → čl. 16 st. 3. fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca čl. 16 has 2 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod.lint_00020`
 - LINT-00021 (probable, broken internal reference) čl. 146: “člana 16. stav 3. ovog zakona” → čl. 16 st. 3. fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca čl. 16 has 2 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod.lint_00021`
 - LINT-00022 (probable, broken internal reference) čl. 187: “člana 16. stav 3. ovog zakona” → čl. 16 st. 3. fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca čl. 16 has 2 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod.lint_00022`
+
+### corpus/fbih/zakon-o-zastiti-korisnika-finansijskih-usluga
+
+broken internal reference: 1
+
+- LINT-00575 (probable, broken internal reference) čl. 46: “član 17. stav (5) tačka 1) i član 33. ovog zakona” → čl. 17 st. 5. fbih/zakon-o-zastiti-korisnika-finansijskih-usluga čl. 17 has 4 paragraph(s) (numbered 1 to 4). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiKorisnikaFinansijskihUsluga.lint_00575`
 
 ### corpus/fbih/zakon-o-zastiti-okolisa
 

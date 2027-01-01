@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00574",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-lizingu",
+  "article": "čl. 91",
+  "quote": "članom 30. stav (3) ovog Zakona",
+  "target": "čl. 30 st. 3",
+  "target_act": "fbih/zakon-o-lizingu",
+  "target_article": "čl. 30",
+  "target_paragraph": 3,
+  "evidence": "fbih/zakon-o-lizingu čl. 30 has 2 paragraph(s) (numbered 1 to 2).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOLizingu.lint_00574",
+  "found_in": "MH-3149"
+ }
+]

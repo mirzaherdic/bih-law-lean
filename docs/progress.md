@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3149 · FBiH laws on users of financial services (31/14, 59/26), microcredit organisations (59/06, 59/26) and leasing (85/08 to 36/26) ingested, 232 articles, no other amendment in the act lists; two lint entries; norms MH-3447, search MH-3448
 - 2027-01-01 · MH-3147 · RS foreign exchange ingested: the law as an excerpt (48 articles; the base text 96/03 is on no reachable official site), the cash decree 20/26, the decree on accounts abroad 92/15 to 25/22, the decision on cash payments 46/15, the rulebook on credit reports 5/26; follow-ups MH-3451, MH-3452.
 - 2027-01-01 · MH-3145 · Ingested four money laundering acts of other supervisors (FBiH securities 16/25, insurance 96/25 with 45/26; RS notaries 71/24 with 44/26, securities 42/25; 156 articles), 1 linter entry; RS bar 38/19 is replaced by a 2025 rulebook; RS insurance 114/24 unavailable; guidelines and state lists recorded in several--anti-money-laundering.md; follow-ups MH-3443 (ingest), MH-3444, MH-3445 (extraction), MH-3446 (search)
 - 2027-01-01 · MH-3134 · Ingested eight Central Bank decisions: oversight of payment systems, settlement finality, the instant payment system and its rules, gross settlement, giro clearing, and the purchase and sale of KM and foreign cash (184 articles, seven annexes). Two misprints recorded by the linter. Filed: ingest of two decisions found only on the Bank's site (MH-3411), norm extraction (MH-3412), candidate search (MH-3413).

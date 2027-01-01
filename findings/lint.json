@@ -5940,5 +5940,35 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.RsPravilnikOProcjeniRizikaOdPranjaNovcaIFinansiranjaTerorist.lint_00573",
   "found_in": "MH-3145"
+ },
+ {
+  "id": "LINT-00574",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-lizingu",
+  "article": "čl. 91",
+  "quote": "članom 30. stav (3) ovog Zakona",
+  "target": "čl. 30 st. 3",
+  "target_act": "fbih/zakon-o-lizingu",
+  "target_article": "čl. 30",
+  "target_paragraph": 3,
+  "evidence": "fbih/zakon-o-lizingu čl. 30 has 2 paragraph(s) (numbered 1 to 2).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOLizingu.lint_00574",
+  "found_in": "MH-3149"
+ },
+ {
+  "id": "LINT-00575",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-zastiti-korisnika-finansijskih-usluga",
+  "article": "čl. 46",
+  "quote": "član 17. stav (5) tačka 1) i član 33. ovog zakona",
+  "target": "čl. 17 st. 5",
+  "target_act": "fbih/zakon-o-zastiti-korisnika-finansijskih-usluga",
+  "target_article": "čl. 17",
+  "target_paragraph": 5,
+  "evidence": "fbih/zakon-o-zastiti-korisnika-finansijskih-usluga čl. 17 has 4 paragraph(s) (numbered 1 to 4). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOZastitiKorisnikaFinansijskihUsluga.lint_00575",
+  "found_in": "MH-3149"
  }
 ]

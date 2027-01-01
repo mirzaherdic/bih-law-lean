@@ -118,6 +118,7 @@ import BihLaw.Lint.Generated.FbihZakonOHraniteljstvuUFederacijiBosneIHercegovine
 import BihLaw.Lint.Generated.FbihZakonOJedinstvenimNacelimaIOkviruMaterijalnePodrskeLicim
 import BihLaw.Lint.Generated.FbihZakonOJedinstvenomSistemuRegistracijeKontroleINaplateDop
 import BihLaw.Lint.Generated.FbihZakonOKrivicnomPostupkuFederacijeBosneIHercegovine
+import BihLaw.Lint.Generated.FbihZakonOLizingu
 import BihLaw.Lint.Generated.FbihZakonOLovstvu
 import BihLaw.Lint.Generated.FbihZakonOMaticnimKnjigama
 import BihLaw.Lint.Generated.FbihZakonOMjenici
@@ -135,6 +136,7 @@ import BihLaw.Lint.Generated.FbihZakonOUpravljanjuOtpadom
 import BihLaw.Lint.Generated.FbihZakonOUstanovamaSocijalneZastiteFederacijeBosneIHercegov
 import BihLaw.Lint.Generated.FbihZakonOVodama
 import BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod
+import BihLaw.Lint.Generated.FbihZakonOZastitiKorisnikaFinansijskihUsluga
 import BihLaw.Lint.Generated.FbihZakonOZastitiOkolisa
 import BihLaw.Lint.Generated.FbihZakonOZastitiPrirode
 import BihLaw.Lint.Generated.FbihZakonOZdravstvenomOsiguranju
