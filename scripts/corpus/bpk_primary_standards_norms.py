@@ -7,7 +7,7 @@
 The norms are written by hand, after reading each article, in the .txt file next to this script, in the format of
 ks_higher_education_rulebooks_norms.py (cite | modality | addressee | action | c: | v: | q: | r:). Of its own: '¦' in a quote stands
 for the '|' between the cells of a table; a quote piece '=words' is the whole line that starts with the words, '=words#2' the second
-such line; '<cite> | - | note' writes a `no_norm` record; decimal values become numbers. Python 3 standard library.
+such line; '<cite> | - | note' writes a `no_norm` record; the key 'A' is the annex, 'Prilog 1' (MH-3185), cited as a whole; decimal values become numbers. Python 3 standard library.
 """
 import json
 import re
@@ -20,6 +20,7 @@ import check_norms  # noqa: E402
 import misdemeanour_bylaws_norms as writer  # noqa: E402
 
 ISSUE = "MH-3182"
+ANNEX = "Prilog 1"
 ACT = "canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-osnovni-odgoj-i-obrazovanje"
 WHO = {
     "ST": "these Standards (Pedagoški standardi i normativi)", "S": "school (primary; osnovna škola)",
@@ -67,7 +68,10 @@ def row(lines: list[str], choice: str, where: str) -> str:
 
 
 def quote(entry: dict, article: str, choice: str) -> str:
-    text, problem = check_norms.provision(entry["paragraphs"], check_norms.ARTICLE.fullmatch(article))
+    if article == ANNEX:
+        text, problem = "\n".join(entry["paragraphs"]), None
+    else:
+        text, problem = check_norms.provision(entry["paragraphs"], check_norms.ARTICLE.fullmatch(article))
     if problem:
         sys.exit(f"{article}: {problem}")
     lines = text.strip().split("\n")
@@ -86,7 +90,7 @@ def main() -> int:
         if not line or line.startswith("#"):
             continue
         key, mod, *rest = [x.strip() for x in line.split(" | ")]
-        article = writer.cite(key)
+        article = ANNEX if key == "A" else writer.cite(key)
         if mod == "-":
             records.append({"provision": article, "status": "no_norm", "note": rest[0], "issue": ISSUE})
             continue
@@ -95,7 +99,7 @@ def main() -> int:
         if len(extra) != len(rest) or set(extra) - set("cvqr"):
             sys.exit(f"wrong fields: {line}")
         seen[key] = count = seen.get(key, 0) + 1
-        ident = f"{ACT}#{writer.ident(key)}" + (f".{count}" if count > 1 else "")
+        ident = f"{ACT}#{'prilog-1' if key == 'A' else writer.ident(key)}" + (f".{count}" if count > 1 else "")
         norms.append({
             "id": ident, "article": article, "modality": writer.MODALITY[mod[0]], "addressee": WHO.get(who, who), "action": expand(action),
             "conditions": listed(extra.get("c", "")),

@@ -10,7 +10,7 @@ Tier 2, Education. Recipe: `scripts/corpus/bpk_standards.py` (URLs, dates and SH
 | Act | Gazette (item) | Status |
 |---|---|---|
 | Pedagoški standardi i normativi za predškolski odgoj i obrazovanje | 9/10 (570), 12/14 (647), 4/18 (254), 1/22 (65) | **Ingested**, three amending acts applied (69 edits); 31 titled parts and a closing part |
-| Pedagoški standardi i normativi za osnovni odgoj i obrazovanje | 10/23 (840), 7/24 (891), 7/25 (746), 10/25 (1100), 13/25 (correction; 1368), 9/26 (821), 10/26 (correction) | **Ingested**, all applied (11 edits); 75 articles. Prilog broj 1 not transcribed (below) |
+| Pedagoški standardi i normativi za osnovni odgoj i obrazovanje | 10/23 (840), 7/24 (891), 7/25 (746), 10/25 (1100), 13/25 (correction; 1368), 9/26 (821), 10/26 (correction) | **Ingested**, all applied (11 edits); 75 articles and Prilog 1 (transcribed from pictures, MH-3185, below) |
 | Pedagoški standardi i normativi za srednje obrazovanje i odgoj | 10/23 (839), 7/25 (747), 10/25 (1101), 4/26 (346), 14/26 (1339) | **Ingested**, all applied (8 edits); 36 entries |
 | Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja | 13/26 (1238; Government) | **Ingested**, as published; 51 articles |
 | The same decision, earlier | 12/14 (629) | Not ingested: ended by 13/26 čl. 50 |
@@ -23,8 +23,8 @@ MH-759 record said; only the higher education decision is the Government's.
   standards or normatives of the four levels. The amending acts themselves cite the chain before them, and the citations agree with
   the lists above (9/26, 14/26; for preschool 10/26). 4/16 and 7/16 are mostly scans; nothing cites either for these standards.
   The correction in 10/26 was not in the inventory's list.
-- **Unavailable as text: Prilog broj 1** of the primary standards (10/23, gazette pp. 2176–2193, čl. 50 and 73): 18 pages of
-  pictures. Readable by eye; to be transcribed in MH-3185.
+- **Prilog broj 1** of the primary standards (10/23, gazette pp. 2176–2193, PDF pp. 156–173; čl. 50 and 73) is 18 pictures without
+  a text layer. Transcribed in MH-3185 (next section).
 - **Tables.** Most of the text is ruled tables. The recipe reads the ruling lines of the page (`read_pages`) and gives one row
   per line. The table of 14/26 is a picture and was transcribed from the page.
 - **Scripts.** 7/24, 7/25, 10/25, 13/25 and 9/26 print these acts in Cyrillic only; their words stand in Cyrillic in the Latin base.
@@ -33,6 +33,22 @@ MH-759 record said; only the higher education decision is the Government's.
 - How each unclear amending instruction was applied is in the acts' `meta.json` notes.
 
 Norms: MH-3182 (primary), MH-3183 (secondary, higher), MH-3184 (preschool).
+
+## BPK Goražde: Prilog broj 1 of the primary education standards (MH-3185)
+
+Source: `https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf` (SHA-256 as in `ISSUES`), PDF pages 156–173, one picture of about
+535 x 800 pixels each. Transcription: `scripts/corpus/transcribed/canton-bosansko-podrinjski-pedagoski-standardi-osnovni-10-23-prilog-1.txt`;
+`bpk_standards.py` (`annex`) makes it the entry `Prilog 1`. The site answers 406 to a bare `Mozilla/5.0` user agent.
+
+- **Content.** 21 tables in three parts: I. Razredna nastava (5), II. Predmetna nastava (13), III. Specijalna nastava (hearing,
+  sight, developmental difficulties, with the speech therapy, music therapy and psychomotor cabinets and the day stay). Columns: number,
+  aid, unit, minimum, optimum (part III: maximum).
+- **Second check**, by program from the pictures: the ruled lines give the cells; on each page
+  the number of rows and the filled and empty cells agree with the transcription (apart from merged cells). Equal pictures of a number
+  or unit always have the same transcription (3,866 cells). The printed width of the text in the second column was compared with the width of
+  the transcribed letters (1,042 cells of one line, 79 of several): every difference comes from a larger font, bold type, double spaces or the small square.
+  This does not show two letters of the same width taken for each other (č and ć); rare words were read again.
+- **Unreadable**: one mark in the unit column (Geografija, Štampani materijal, row 15). Misprints kept: the act's `meta.json` notes.
 
 ## Education laws and bylaws not yet in the corpus (MH-3011)
 

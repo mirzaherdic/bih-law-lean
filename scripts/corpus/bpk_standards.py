@@ -429,6 +429,22 @@ def split_parts(lines: list[str], act: dict) -> list[dict]:
     return entries
 
 
+def annex(name: str, title: str) -> dict:
+    """The entry of an annex printed as pictures, from its transcription (transcribed/<name>): one paragraph per table row
+    or printed line, a numbered list item joined to the paragraph above it."""
+    lines = (HERE / "transcribed" / name).read_text(encoding="utf8").splitlines()
+    lines = [line for line in lines if line and not line.startswith(("# ", "=== str. "))]
+    if lines[0] != title:
+        raise SystemExit(f"{name}: starts {lines[0]!r}, not {title!r}")
+    paragraphs: list[str] = []
+    for line in lines[1:]:
+        if re.match(r"^\d+\. ", line):
+            paragraphs[-1] += "\n" + line
+        else:
+            paragraphs.append(line)
+    return {"article": "Prilog 1", "paragraphs": paragraphs}
+
+
 def fetch(number: str, folder: Path, offline: bool) -> bytes:
     raw = usk.fetch(ISSUES[number][0], folder / "raw" / bpk.raw_name(number), offline)
     digest = hashlib.sha256(raw).hexdigest()
@@ -461,6 +477,8 @@ def build(slug: str, offline: bool) -> list[dict]:
     names = [a["article"] for a in articles]
     if names != act["expected"]:
         raise SystemExit(f"{slug}: entries {names}")
+    if "annex" in act:
+        articles.append(annex(*act["annex"]))
     texts = {}
     for key in act["amendments"]:
         amending = AMENDING[key]
@@ -612,6 +630,7 @@ ACTS = {
                    ("u trezor", "Obavljanje")),
         "rejoin": (("kantona", "Goražde (u daljem"), ("od 35", "- 45")),
         "expected": [f"čl. {n}" for n in range(1, 76)], "sections": (),
+        "annex": ("canton-bosansko-podrinjski-pedagoski-standardi-osnovni-10-23-prilog-1.txt", "Prilog br. 1"),
         "headings": ("Priprema po jednom času za različite oblike neposrednog odgojno-obrazovnog rada",
                      "Ostali redovni i vanredni poslovi", "Ostala planiranja i programiranja", "Opća nastavna sredstva",
                      "(Rukovalac nastavnom tehnikom i EMIS odgovorna osoba)",
@@ -632,9 +651,21 @@ ACTS = {
             "Script: the base is in Latin. 7/24, 7/25, 10/25, 13/25 and 9/26 are printed in Cyrillic, so the "
             "words they wrote stand in Cyrillic inside the Latin text (čl. 24 st. (4), 28, 35 st. (4), (5), "
             "(8), (9)); the correction 10/26 is in Latin.",
-            "Prilog broj 1 (gazette pp. 2176–2193), the tables of teaching equipment by subject and grade that "
-            "čl. 50 and 73 make part of the act, is printed as 18 pages of pictures with no text layer. It is "
-            "NOT transcribed here.",
+            "Prilog broj 1 (gazette pp. 2176–2193; printed 'Prilog br. 1'), the tables of teaching equipment by "
+            "subject that čl. 50 and 73 make part of the act, is printed as 18 pages of pictures with no text layer. It is "
+            "the entry 'Prilog 1', transcribed by hand (MH-3185, scripts/corpus/transcribed/"
+            "canton-bosansko-podrinjski-pedagoski-standardi-osnovni-10-23-prilog-1.txt): one paragraph per table row or "
+            "line printed over the table's width; a row whose first cell is empty starts with '| ' (Hemija row 15, four lines in one ruled row, is four rows). Second check against "
+            "the pictures: see corpus/sources/canton-bosansko-podrinjski--education.md. No amending act changes the annex.",
+            "Prilog 1, unreadable: one mark in the unit column (Geografija, Štampani materijal, row 15), given as '[…]'. "
+            "Read with a doubt: 'Šestar' (Matematika, Pribor, row 3) and 'Šuplji' (row 16), whose caron the cell's edge "
+            "cuts off. '•' stands for the small raised square printed for a multiplication sign ('2 m • 0,5 m') or a bullet; '„' and "
+            "'»' in the unit column are printed ditto marks.",
+            "Prilog 1, kept as printed: 'NJ' for the unit W ('350 NJ') and in 'Otpornik' for the ohm, 'LJ metar'; 'I' for 1 in five number cells; ']' for j ('ti]ela', "
+            "'pod]ela', 'Fotografi]e', 'um]etnika'); 'Č0VJEKA', 'C02', '0,1 1', '199 ml', '1v+1m'; '?' as the optimum of "
+            "'Mornarske ljestve'; '11' as the unit of 'Metarska vrpca'; 'Unutraštnji', 'sotoni tenis', 'piranske', "
+            "'embriologijja', 'historjskih', 'fotoapatarat', 's a', 'Maketa u uređaja'. Row numbers the tables skip: Tehnička kultura 5, Fizika (pribor od "
+            "stakla) 9, Historija 18 and (potrošni materijal) 3. Empty number cells are empty in the gazette.",
             "Correction 10/26 applied literally: in čl. 35 st. (9) it puts, in place of the words '1 "
             "извршилац', the sentence 'Radno mjesto portira organizuje se u dvije smjene …', which gives "
             "'портир – Radno mjesto portira organizuje se … u prvoj i drugoj smjeni: III или IV степен стручне "

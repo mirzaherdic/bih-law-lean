@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3185 · Prilog broj 1 of the BPK primary education standards (10/23, 18 picture pages, 21 equipment tables) transcribed as the entry Prilog 1 and checked against the pictures; 14 norms added for what it sets beyond čl. 50 and 73; search stays MH-3493
 - 2027-01-01 · MH-3184 · 386 norms of the Bosansko-podrinjski kanton pedagogical standards for preschool education (9/10, 12/14, 4/18, 1/22) extracted, coverage complete; candidate search MH-3494 filed
 - 2027-01-01 · MH-3176 · Ingested four Kanton Sarajevo rulebooks on higher education (student records 46/23, public documents 46/23 with 3/24, register of student organisations 47/14, co-financing procedure of 2026, not in the gazette); the recognition (51/17) and information system (23/19) rulebooks are repealed by 36/22 čl. 179 and left out; extraction filed as MH-3482
 - 2027-01-01 · MH-3161 · Ingested 14 decisions of the RS Banking Agency: three on exchange offices and eleven on electronic money companies (150 articles; amendments 96/25, 70/26 and 92/26 applied; nine texts are scans transcribed by eye; not compared with the gazette); microcredit, leasing and savings organisations go to MH-3488 and MH-3489, norms to MH-3486, search to MH-3487 (corpus/sources/rs--electronic-money-and-exchange-offices.md)
