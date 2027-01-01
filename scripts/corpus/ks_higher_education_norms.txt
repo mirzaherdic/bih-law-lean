@@ -1,0 +1,376 @@
+# Norms of the Kanton Sarajevo norms for higher education 41/26 and of the co-financing law 17/24, by hand after reading each article (MH-3174).
+# Format and codes: ks_higher_education_norms.py. '¦' in a quote is the '|' between the cells of a table.
+@ normativi-i-standardi-za-obavljanje-djelatnosti-visokog-obrazovanja-na-podrucju-kantona-sarajevo
+1.1 | d | NS | lay down the criteria that must be met to carry out higher education in Kanton Sarajevo, and other questions of setting up and securing the quality system
+1.2 | d | NS | lay down the minimum staffing, space and other material and technical conditions needed for higher education and for scientific or artistic research | in line with the framework law and the law on higher education of the canton | | | Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini; Zakon o visokom obrazovanju (Kanton Sarajevo, 36/22, 28/25)
+2 | d | NS | aim at securing the quality of higher education in Kanton Sarajevo
+3.1.a | d | NS | apply in the procedure of founding higher education institutions and member units
+3.1.b | d | NS | apply in the procedure of founding new departments (odsjek)
+3.1.c | d | NS | apply as the basis for the internal organisation of a higher education institution
+3.2.a | d | NS | set staffing standards: the number and structure of teaching staff needed for teaching and research
+3.2.b | d | NS | set staffing standards: the number and structure of non-teaching professional, administrative and technical staff
+3.2.c | d | NS | set the space, equipment, teaching aids, technical, safety and other conditions for teaching in the scope and quality of the curriculum
+3.2.d | d | NS | set the work with students under pedagogical standards: lectures, exercises, seminars, consultations and examinations within the hours of the curriculum and the working time of teachers, assistants and other associates
+3.3 | d | NS | are the basis for securing the quality system under the regulations of Bosnia and Herzegovina and for alignment with the European standards and guidelines (EHEA)
+4.1 | p | HEI | carries out higher education | it has the needed number of teaching and non-teaching staff employed full time, or ('odnosno') two thirds of teachers, two thirds of associates and two thirds of other employees employed full time; as the study programmes it delivers require | fraction_min_teachers=2/3, fraction_min_associates=2/3, fraction_min_other_employees=2/3
+4.2 | d | number and structure of teaching staff | are determined under these standards, the curriculum, the kind of study, the number of students and the set teaching load in weekly hours of lectures or exercises in a study year
+4.3 | o | HEI | has a responsible teacher for every subject of the curriculum | under the laws on the matter and the statute | | #1
+4.3 | d | subject teachers and associates | take part in teaching the subject beside the responsible teacher | as a rule ('u pravilu') | | #2
+5.1 | d | teaching (nastava) | is carried out by lectures, exercises, seminars, consultative teaching, professional practice and visits, consultations, mentoring, continuous assessment, examinations and other forms; by organisation it can be of three kinds (items a to c) | | | ^
+5.1.a | d | classical teaching (klasična nastava) | is teaching held live in classrooms or in the field, depending on the curriculum
+5.1.b | d | mixed (hybrid) teaching (mješovita nastava) | combines contact teaching in the classroom with online teaching: some students attend physically while others follow at a distance at the same time
+5.1.c | d | distance or online teaching (nastava na daljinu) | is carried out wholly or mainly through digital platforms, with the duty to secure the same standards of quality, evaluation, academic integrity, personal data protection and copyright as in classical teaching
+5.2 | d | lecture (predavanje) | is the basic form of teaching, in which a teacher teaches students the theoretical, artistic and practical foundations of the profession
+5.3 | d | exercises (vježbe) | are a form of teaching in which procedures for solving concrete tasks are presented and mastered | | | #1
+5.3 | d | exercises (vježbe) | can be auditory or practical (computer, graphic, laboratory, experimental, kinesiological and other specific ones) | | | #2
+5.4 | d | seminar | is an interactive form of teaching in a smaller group, for deeper understanding, critical thinking and application of knowledge
+5.5 | o | HEI | organises consultative teaching (konsultativna nastava) | the number of students taking the subject is three or fewer | students_max=3 | #1
+5.5 | d | consultative teaching (konsultativna nastava) | combines direct work of the teacher with students, consultations, mentoring meetings and project and research activities | | | #2
+5.5 | x | HEI | holds consultative teaching in a scope below 50% of the hours of regular teaching | | percent_min=50 | Obim konsultativne...redovnu nastavu
+5.5 | o | HEI | makes the planned learning outcomes attainable through consultative teaching | | | a mora omogućiti...učenja.
+5.6 | d | professional practice (stručna praksa) | is learning and teaching in real circumstances, such as school practice, depending on the study programme
+5.7 | o | TA; AS | hold consultations as part of teaching, by a schedule set and published in advance, also by e-mail and other electronic communication | | | #1
+5.7 | d | consultations (konsultacije) | give the student instructions for all forms of teaching | | | #2
+5.8 | p | HEI | organises professional visits of students to significant institutions or companies as a supplement to teaching
+5.9 | d | continuous assessment (kontinuirane provjere) | is the testing and grading of knowledge and skills during teaching through colloquia, practical tasks, seminar papers, artistic performances and production, project tasks and other forms
+5.10 | d | examinations (ispiti) | are the final testing and grading of students' knowledge, skills and competences | as a rule ('u pravilu')
+5.11 | d | forms of teaching of this article | give the knowledge, skills and competences of the study programme
+6.1 | d | NS | set the optimal number of students per lecture line (nastavna linija) in the first, second and integrated cycle by group of sciences (table of six rows) | | | ^
+6.1 | d | lecture line: arts (Umjetnosti) | (row 1) the optimal number is 50 students, with none set for part-time study | first, second or integrated cycle | students_per_line=50 | Umjetnosti ¦ 50 ¦ -
+6.1 | d | lecture line: humanities | (row 2) the optimal number is 100 students, 50 in part-time study | first, second or integrated cycle | students_per_line=100, students_per_line_part_time=50 | Humanističkih nauka ¦ 100 ¦ 50
+6.1 | d | lecture line: natural sciences, mathematics and biotechnical sciences | (row 3) the optimal number is 100 students, 50 in part-time study | first, second or integrated cycle | students_per_line=100, students_per_line_part_time=50 | Prirodno-matematičkih i biotehničkih nauka ¦ 100 ¦ 50
+6.1 | d | lecture line: medical sciences | (row 4) the optimal number is 100 students, with none set for part-time study | first, second or integrated cycle | students_per_line=100 | Medicinskih nauka ¦ 100 ¦ -
+6.1 | d | lecture line: technical sciences | (row 5) the optimal number is 100 students, 50 in part-time study | first, second or integrated cycle | students_per_line=100, students_per_line_part_time=50 | Tehničkih nauka ¦ 100 ¦ 50
+6.1 | d | lecture line: social sciences | (row 6) the optimal number is 100 students, 50 in part-time study | first, second or integrated cycle | students_per_line=100, students_per_line_part_time=50 | Društvenih nauka ¦ 100 ¦ 50
+6.2 | o | HEI | forms two lecture lines | the number of enrolled students exceeds the value of the table by more than 50% ('prelazi 50% u odnosu na vrijednosti'); not in the first year of study, where up to 60% more is allowed | percent_above=50 | #1 | 6.1
+6.2 | p | HEI | has up to 60% more students in one lecture line than the set number | first year of study | percent_max=60 | #2 | 6.1
+6.3 | d | number of lecture lines | is determined for each year of study by the number of students enrolled in that year
+7.1 | d | NS | set the optimal number of students for exercises and seminar work in the first, second and integrated cycle by group of sciences (table of six rows) | | | ^
+7.1 | d | teaching group: arts | (row 1 a) individual teaching: 1 student | | students_per_group=1 | 1. ¦ Umjetnost: >> a) individualna nastava, ¦ 1
+7.1 | d | teaching group: arts | (row 1 b) professional subjects, depending on the study programme: 2 to 10 students | | students_per_group_min=2, students_per_group_max=10 | 1. ¦ Umjetnost: >> b) stručni predmeti...2-10
+7.1 | d | teaching group: arts | (row 1 c) auditory, computational and similar exercises: 25 students | | students_per_group=25 | 1. ¦ Umjetnost: >> c) auditorne vježbe...¦ 25
+7.1 | d | teaching group: arts | (row 1 d) seminars: 25 students | | students_per_group=25 | 1. ¦ Umjetnost: >> d) seminari. ¦ 25
+7.1 | d | teaching group: humanities | (row 2 a) subjects of teaching methodology: 5 students | | students_per_group=5 | 2. ¦ Humanističke nauke: >> a) nastavni predmeti metodike nastave, ¦ 5
+7.1 | d | teaching group: humanities | (row 2 b) a foreign language as the main subject: 10 students | | students_per_group=10 | 2. ¦ Humanističke nauke: >> b) nastavni predmeti stranog jezika...¦ 10
+7.1 | d | teaching group: humanities | (row 2 c) auditory, computational and similar exercises: 25 students | | students_per_group=25 | 2. ¦ Humanističke nauke: >> c) auditorne vježbe...¦ 25
+7.1 | d | teaching group: humanities | (row 2 d) seminars: 25 students | | students_per_group=25 | 2. ¦ Humanističke nauke: >> d) seminari. ¦ 25
+7.1 | d | teaching group: natural sciences, mathematics and biotechnical sciences | (row 3 a) subjects with a more complex teaching process: 10 students | more than 50% experimental, graphic and laboratory work | students_per_group=10 | 3. ¦ Prirodno-matematičke i biotehničke nauke: >> a) nastavni predmeti sa složenijim...¦ 10
+7.1 | d | teaching group: natural sciences, mathematics and biotechnical sciences | (row 3 b) subjects with up to 50% experimental, graphic and laboratory work, laboratory exercises: 15 students | | students_per_group=15 | 3. ¦ Prirodno-matematičke i biotehničke nauke: >> b) nastavni predmeti do 50%...¦ 15
+7.1 | d | teaching group: natural sciences, mathematics and biotechnical sciences | (row 3 c) auditory, computational and similar exercises: 25 students | | students_per_group=25 | 3. ¦ Prirodno-matematičke i biotehničke nauke: >> c) auditorne vježbe...¦ 25
+7.1 | d | teaching group: natural sciences, mathematics and biotechnical sciences | (row 3 d) seminars: 25 students | | students_per_group=25 | 3. ¦ Prirodno-matematičke i biotehničke nauke: >> d) seminari. ¦ 25
+7.1 | d | teaching group: medical sciences | (row 4 a) special clinical exercises: 5 students | | students_per_group=5 | 4. ¦ Medicinske nauke: >> a) posebne kliničke vježbe, ¦ 5
+7.1 | d | teaching group: medical sciences | (row 4 b) clinical exercises: 10 students | | students_per_group=10 | 4. ¦ Medicinske nauke: >> b) kliničke vježbe, ¦ 10
+7.1 | d | teaching group: medical sciences | (row 4 c) subjects with a more complex teaching process: 10 students | more than 50% experimental and laboratory work | students_per_group=10 | 4. ¦ Medicinske nauke: >> c) nastavni predmeti sa složenijim...¦ 10
+7.1 | d | teaching group: medical sciences | (row 4 d) subjects with up to 50% experimental and laboratory work, laboratory exercises, preclinical subjects: 15 students | | students_per_group=15 | 4. ¦ Medicinske nauke: >> d) nastavni predmeti do 50%...¦ 15
+7.1 | d | teaching group: medical sciences | (row 4 e) auditory, computational and similar exercises: 25 students | | students_per_group=25 | 4. ¦ Medicinske nauke: >> e) auditorne vježbe...¦ 25
+7.1 | d | teaching group: medical sciences | (row 4 f) seminars: 25 students | | students_per_group=25 | 4. ¦ Medicinske nauke: >> f) seminari. ¦ 25
+7.1 | d | teaching group: technical sciences | (row 5 a) special subjects, and subjects with a more complex teaching process with more than 50% experimental, graphic and laboratory work: 10 students | | students_per_group=10 | 5. ¦ Tehničke nauke: >> a) posebni nastavni predmeti...¦ 10
+7.1 | d | teaching group: technical sciences | (row 5 b) subjects with up to 50% experimental, graphic and laboratory work, and laboratory exercises: 20 students | | students_per_group=20 | 5. ¦ Tehničke nauke: >> b) nastavne predmete do 50%...¦ 20
+7.1 | d | teaching group: technical sciences | (row 5 c) auditory, computational and similar exercises: 25 students | | students_per_group=25 | 5. ¦ Tehničke nauke: >> c) auditorne vježbe...¦ 25
+7.1 | d | teaching group: technical sciences | (row 5 d) seminars: 25 students | | students_per_group=25 | 5. ¦ Tehničke nauke: >> d) seminari. ¦ 25
+7.1 | d | teaching group: social sciences | (row 6 a) subjects in kinesiology: 15 students | | students_per_group=15 | 6. ¦ Društvene nauke: >> a) predmeti iz oblasti kinezologije, ¦ 15
+7.1 | d | teaching group: social sciences | (row 6 b) auditory, computational and similar exercises: 25 students | | students_per_group=25 | 6. ¦ Društvene nauke: >> b) auditorne vježbe...¦ 25
+7.1 | d | teaching group: social sciences | (row 6 c) seminars: 25 students | | students_per_group=25 | 6. ¦ Društvene nauke: >> c) seminari. ¦ 25
+7.2 | d | special clinical exercises (posebne kliničke vježbe) | are clinical teaching that needs smaller groups because of its content, the patient's safety, privacy and dignity, direct supervision, the clinical setting or sensitive or invasive procedures | | | #1
+7.2 | o | HEI | classifies exercises as special clinical ones in the curriculum, the syllabus and the plan of teaching | | | #2
+7.3 | o | HEI | forms a new group for exercises, seminars and other group work | the students above the number of the table are more than 50% of it; unless it is regulated otherwise for particular forms | percent_above=50 | | 7.1; 7.4
+7.4 | o | HEI | forms a new group for the exercises | clinical exercises, or laboratory exercises with a more complex teaching process with more than 50% experimental, graphic and laboratory work; the number of students exceeds that of the table; in line with the limits of the material, technical and other conditions at the institution and the teaching base | | | 7.1
+7.5 | p | HEI | forms groups of 50 students in the social sciences | set more precisely by the statute and general act | students_per_group_max=50 | | 7.1
+7.6 | p | HEI | holds exercises for several groups at the same time or in the same space | only if each group is led by its own assigned teacher, associate or other professional teaching staff; in line with the curriculum, syllabus and plan of teaching | | #1
+7.6 | o | HEI | records and recognises each such group as a separate teaching group | groups taught at the same time, each by its own assigned person | | #2
+7.6 | x | HEI | lets the total number of students exceed the number set for one group in the table | one teacher, associate or other professional teaching staff member holds the exercises | | #3 | 7.1
+7.7 | p | HEI | holds lectures with an associate present and actively taking part | the content requires that theory be demonstrated at the same time by performance, practical display or work on an instrument, device or material | | #1
+7.7 | o | HEI | counts the hours of such lectures in the teaching load of both the teacher and the associate, one hour of lecture as one hour of exercises for the associate | lectures held with an associate under this paragraph | exercise_hours_per_lecture_hour=1 | #2
+7.7 | c | MC | determines the subjects and number of hours to which this calculation applies, before the start of the academic year | on a reasoned proposal of the department or chair | | #3
+7.8 | c | HEI | determines the category of each subject through the curriculum or the plan of teaching | | | | 7.1
+8.1 | d | distance study programme (studijski program na daljinu) | is a programme based on specific methods and technologies of learning and on the staff and IT resources that secure its quality
+8.2 | p | HEI | organises a distance study programme for any area and any scientific or artistic field | | | Studijski program...polje
+8.2 | o | HEI | organises distance study so that it leads to the same learning outcomes required by the level of qualification as traditional teaching | | | pri čemu...nastave.
+8.3 | o | HEI | secures that the competences gained in distance study equal those gained in the traditional way
+8.4 | d | distance study (studij na daljinu) | is a study programme in which at least one third of the hours of regular study is delivered online | | fraction_min=1/3
+8.5 | d | distance study (studij na daljinu) | is treated as study delivered in the traditional way | | | Studij na daljinu...studiranja
+8.5 | p | STU | moves from one form of study to the other without additional requirements | the conditions for it exist | | studenti bez...uslovi.
+9.1 | o | HEI | enables enrolment in a distance study programme under the same conditions as in programmes delivered in the traditional way
+9.2 | o | HEI | calculates the teaching load of teachers and associates in distance study in the same way as in traditional study, by the planned hours of teaching
+9.3 | o | HEI | gives for every online subject a detailed weekly online schedule of student activities and a list of the basic digital materials for each week, available on the distance learning platform | | | #1
+9.3 | p | HEI | chooses the digital platform on its own | the platform meets the set standards of security and quality | | #2
+9.4 | o | HEI | holds the activities of distance study in a virtual classroom and publishes their schedule at the start of the study year
+9.5 | p | HEI | provides other forms of distance teaching and assessment: scheduled broadcasts, recorded lectures, live discussions, video recordings, online examinations, virtual workshops and others
+9.6 | o | HEI | provides a virtual environment for teaching: software platforms for administering, monitoring, documenting, reporting and exchanging digital teaching materials
+9.7 | o | HEI; MU | enables those in distance study to search online its electronic and physical library holdings | the institution or member unit that organises the distance study
+9.8 | d | number of teaching staff for a distance study programme | is calculated in the same way as for traditional teaching, from the number of students and the planned hours
+10.1 | d | dual study (dualni studij) | is a model of teaching that combines academic study with practical training and work at an employer or with professional training
+10.2 | d | teaching staff, academic mentor and mentors from the work organisation | take part in educating the students | dual study
+10.3 | d | employer (poslodavac) | is a legal person or entrepreneur whose activity enables the learning through work set by the study programme | for the purposes of this article
+10.4 | d | learning through work (učenje kroz rad) | is an integral part of the study programme and an organised process in which students apply theory in a real environment under the supervision of a mentor in the work organisation; it can take place in two ways (items a and b) | | | ^
+10.4.a | p | STU | learns through work wholly at one or more employers
+10.4.b | p | STU | combines learning at an employer with learning at the higher education institution or a third person (training centres, university clinics, another employer, another institution and others)
+10.5 | d | mentor in the work organisation (mentor u radnoj organizaciji) | is a person employed by the employer who directly secures and carries out the teaching of the content set by the curriculum | | | #1
+10.5 | o | mentor in the work organisation (mentor u radnoj organizaciji) | is responsible, together with the academic mentor, for the student gaining the competences of the qualification standard | | | #2
+10.6 | d | academic mentor (akademski mentor) | is a teacher or associate at the higher education institution who, together with the mentor from the organisation, monitors, carries out and secures learning through work
+11.1 | d | dual study programmes | can be programmes of integrated training, of integrated practice, and integrated with individual career goals (items a to c) | | | ^
+11.1.a | d | programmes of integrated training | combine academic education with training in regulated professions that require formal education, the phases linked in time and content
+11.1.b | d | programmes of integrated practice | usually alternate phases of academic education and practical work in a company, with linked content
+11.1.c | d | programmes integrated with individual career goals | combine distance teaching with professional training; students as a rule master academic content at their own pace
+11.2 | d | employers | take part in drawing up dual study programmes together with the teachers of the higher education institution
+11.3 | o | HEI | sets in the study programme the ratio of hours between teaching at the institution and learning through work: on average over the whole study at most 50% in the classroom and at least 50% at the employer | | percent_max_classroom=50, percent_min_work=50
+11.4 | o | HEI; employer; STU | regulate their mutual relations by contract | dual study | | #1
+11.4 | o | HEI; employer | regulate their relations by a contract on the dual model | | | Međusobni odnos visokoškolske ustanove i poslodavca uređuje...dualnom modelu
+11.4 | o | employer; STU | regulate their relations by a contract on learning alongside work | | | a međusobni...uz rad.
+11.5 | c | HEI | prescribes the content of the contracts by a general act | | | | 11.4
+12.1 | d | TA; AS | have as their basic tasks within the 40-hour week the preparation and holding of all forms of teaching in the first, second and integrated cycle | regulated more precisely by the statute and general act | hours_per_week=40
+12.2.a | o | TA | organises and holds lectures and exercises | within the 40-hour week; first, second or integrated cycle
+12.2.b | o | TA | prepares and carries out the forms of testing knowledge and skills | within the 40-hour week; first, second or integrated cycle
+12.2.c | o | TA | enters grades in the institution's information system | within the 40-hour week; first, second or integrated cycle
+12.2.d | o | TA | holds regular consultations with students | within the 40-hour week; first, second or integrated cycle
+12.2.e | o | TA | works on drawing up and modernising curricula | within the 40-hour week; first, second or integrated cycle
+12.2.f | o | TA | works on improving digital teaching methods and e-learning | within the 40-hour week; first, second or integrated cycle
+12.2.g | o | TA | organises individual and joint scientific or artistic work with students | within the 40-hour week; first, second or integrated cycle
+12.2.h | o | TA | works on and mentors final papers of the first, second and integrated cycle | within the 40-hour week
+12.2.i | o | TA | takes part in committees that approve, grade or hear the defence of master's or diploma papers | within the 40-hour week
+12.2.j | o | TA | takes part in committees for election to academic titles | within the 40-hour week
+12.2.k | o | TA | cooperates with associates in all forms of teaching | within the 40-hour week; first, second or integrated cycle
+12.2.l | o | TA | takes part in the work of the chair, department, councils and other professional bodies of the member unit or institution | within the 40-hour week
+12.2.m | o | TA | takes part in the committee for the entrance examination and the committees for enrolment in the first, second and integrated cycle | within the 40-hour week
+12.2.n | o | TA | takes part in committees on the delivery of the first, second and integrated cycle | within the 40-hour week
+12.2.o | o | TA | does other work of teachers set by the Law, the statute and the general act | within the 40-hour week | | | Zakon o visokom obrazovanju (Kanton Sarajevo, 36/22, 28/25)
+12.3.a | o | AS | organises and holds exercises in the first, second and integrated cycle | within the 40-hour week
+12.3.b | o | AS | prepares and carries out the forms of testing knowledge | within the 40-hour week; first, second or integrated cycle
+12.3.c | o | AS | holds regular consultations with students | within the 40-hour week; first, second or integrated cycle
+12.3.d | o | AS | works on drawing up and modernising study programmes | within the 40-hour week; first, second or integrated cycle
+12.3.e | o | AS | works on improving digital teaching methods and e-learning | within the 40-hour week; first, second or integrated cycle
+12.3.f | o | AS | cooperates with students in all forms of teaching | within the 40-hour week; first, second or integrated cycle
+12.3.g | o | AS | takes part in programmes of professional education and training | within the 40-hour week; first, second or integrated cycle
+12.3.h | o | AS | takes part in the work of the chair, department, councils and other professional bodies of the member unit | within the 40-hour week
+12.3.i | o | AS | takes part in committees on the delivery of the first, second and integrated cycle | within the 40-hour week
+12.3.j | o | AS | keeps records of attendance, teaching carried out, continuous assessment, points earned and other elements of grading students | within the 40-hour week
+12.3.k | o | AS | does other work of teachers ('poslova nastavnika', as printed) set by the Law, the statute and the general act | within the 40-hour week | | | Zakon o visokom obrazovanju (Kanton Sarajevo, 36/22, 28/25)
+12.4 | o | TA; AS | actively do scientific research and artistic work, which takes 20 hours of the 40-hour week and in particular means the nine activities of items a to i | employed at a higher education institution | hours_per_week=20, hours_per_week_total=40 | ^
+12.4.a | o | TA; AS | prepare, publish and present scientific, professional and artistic papers, communications and reports in journals and at domestic and international gatherings | within the 20 hours of research work
+12.4.b | o | TA; AS | write and publish books, monographs, textbooks, problem collections, practicums, catalogues, manuals and other materials for students and for the quality of the first, second and integrated cycle | within the 20 hours of research work
+12.4.c | o | TA; AS | prepare and apply for domestic and international scientific and professional projects | within the 20 hours of research work
+12.4.d | o | TA; AS | follow domestic and foreign literature | within the 20 hours of research work
+12.4.e | o | TA; AS | create and publicly present works of art | within the 20 hours of research work
+12.4.f | o | TA; AS | undergo continuous professional and scientific training | within the 20 hours of research work
+12.4.g | o | TA; AS | develop laboratories and design laboratory installations and devices | within the 20 hours of research work
+12.4.h | o | TA; AS | work on creating forms of intellectual property in line with the areas of research | within the 20 hours of research work
+12.4.i | o | TA; AS | carry out activities that contribute to science and art at the institution and in the wider community | within the 20 hours of research work
+12.5 | o | TA; AS | take part in programmes of professional and pedagogical training, international mobility programmes included
+12.6 | o | TA; AS | include in teaching the knowledge gained through their scientific and artistic work
+12.7 | o | TA; AS | work on the 'third mission' of higher education, which means items a to d | within the 40-hour week; in line with the Law | hours_per_week_total=40 | ^ | Zakon o visokom obrazovanju (Kanton Sarajevo, 36/22, 28/25)
+12.7.a | o | TA; AS | transfer technologies, knowledge and innovation | third mission, within the 40-hour week
+12.7.b | o | TA; AS | work on social involvement and inclusion through social innovation and civil initiatives | third mission, within the 40-hour week
+12.7.c | o | TA; AS | work on cultural involvement and involvement in decision-making and the adoption of public policies | third mission, within the 40-hour week
+12.7.d | o | TA; AS | raise the accessibility and applicability of knowledge for different interest groups, with less harm to the environment and more sustainability | third mission, within the 40-hour week
+12.8 | p | HEI | sets other duties and tasks of teachers and associates within the 40-hour week | regulated more precisely by the statute or general act
+13.1 | d | optimal load of teachers and associates | is, on the annual level, a single normative framework in Kanton Sarajevo and applies to all higher education institutions | regardless of the founder
+13.2 | d | TA | has an optimal load of four to six hours within the 40-hour week, or 120 to 180 hours a year | at all higher education institutions | hours_per_week_min=4, hours_per_week_max=6, hours_per_year_min=120, hours_per_year_max=180
+13.3 | d | AS | has an optimal load of 10 to 12 hours within the 40-hour week, or 300 to 360 hours a year | at all higher education institutions | hours_per_week_min=10, hours_per_week_max=12, hours_per_year_min=300, hours_per_year_max=360
+13.4 | d | optimal load from which the basic salary is calculated | is set by the collective agreement for public institutions | | | Optimalno opterećenje...javne visokoškolske ustanove
+13.4 | d | optimal load from which the basic salary is calculated | is set by the statute or another general act for other institutions | | | a statutom...ustanove.
+13.5 | o | HEI; HEAD | secure that all academic staff take part in teaching, in a load that does not considerably ('značajno') exceed the optimal norm | with regard to an even distribution of the load over the available teaching staff of the department or chair and the branch of science
+13.6 | o | HEI | counts in the optimal load, in full, the teaching hours of distance, part-time and dual study | the hours are planned in the curriculum
+13.7 | c | MC | determines before the start of the study year the optimal load of teachers and associates at art academies, by the number of students and the features of the subject | because teaching there includes individual teaching
+13.8 | p | ACA | takes part in specialisations and subspecialisations | group of medical sciences; in line with the laws and bylaws on the matter | | Član akademskog...oblast
+13.8 | x | HEI | counts the engagement in specialisations and subspecialisations in the teaching norm | group of medical sciences | | ali se taj...standardima.
+13.8 | c | HEI | regulates the engagement in specialisations and subspecialisations by the statute and general act | | | #2
+13.9 | p | ACA | provides health services | group of medical sciences; in line with the laws and bylaws on the matter
+13.10 | p | HEI | engages visiting professors and experts from practice in teaching | regulated more precisely by the statute and general act
+13.11 | c | HEI | regulates other questions of the teaching load by the statute or general act
+14.1 | d | TA; AS | reaches the optimal teaching load at the home member unit | at public institutions; in principle ('u principu'); in line with the employment contract
+14.2 | o | PUB | counts in the optimal load the hours of consultative teaching, up to the full number of lecture hours | | | | 5.5
+14.3 | o | TA | holds exercises at the home member unit, or lectures at other member units of the public institution | the teacher lacks the full number of lecture hours (seminars included) set by the collective agreement
+14.4 | o | AS | holds exercises at the home member unit from a related branch of science, or at other member units of the public institution | the associate lacks the full number of hours of exercises set by the collective agreement
+14.5 | d | optimal load of teachers and associates employed at teaching bases | is set by the collective agreement, the contract between the institution and the teaching base and other general acts | the teaching base has recognised status under the law and the statute
+14.6 | x | PUB | counts in the annual load for which the basic salary is paid: work on domestic and international projects, teaching in the third cycle, professional, specialist, inter-, multi- and transdisciplinary study delivered alone or with another institution or business, preparatory teaching, summer and winter schools, non-cycle and lifelong education, and intellectual, professional and other services | within the 40-hour week
+14.7 | d | HEI (rector; rektor) | has an optimal load of up to 40% of the teaching norm | with the other duties within the 40-hour week | percent_max=40 | #1
+14.7 | d | vice-rectors, deans or heads of member units, and directors of colleges (prorektori, dekani, rukovodioci članica, direktori visoke škole) | have an optimal load of up to 50% of the teaching norm | with the other duties within the 40-hour week | percent_max=50 | Optimalno opterećenje za prorektore...50% od utvrđene nastavne norme
+14.7 | d | member unit (vice-dean; prodekan) | has an optimal load of up to 60% of the teaching norm | with the other duties within the 40-hour week | percent_max=60 | dok se...60% od utvrđene nastavne norme.
+14.8 | p | employee working part time (zaposlenik sa nepunim radnim vremenom) | has the right to pay in proportion to the percentage of working time in the employment contract | regardless of the optimal load set by the Norms or the collective agreement and of the tasks in the teaching coverage plan
+14.9 | d | teaching engagement, calculation and payment of teachers and associates employed in health institutions | are regulated by the collective agreement, the contract between the institution and the teaching base, the teaching coverage plan and the institution's general acts | the health institution is a recognised teaching base; the person has a part-time employment contract with the higher education institution
+15.1 | p | ACA | teaches beyond the optimal norm | as teaching needs require; the heading limits the article to private institutions, the text says 'na visokoškolskim ustanovama' | | | 13
+15.2 | d | work beyond the optimal teaching norm | is regulated by the general act, the teaching coverage plan and the financial means of the institution | the heading limits the article to private institutions
+16.1 | p | ACA; RES | has the right to a supplement to the basic salary for teaching beyond the optimal norm of academic staff, or beyond the 40-hour week of research staff | in line with the collective agreement and the teaching coverage plan; first, second or integrated cycle; the heading limits the article to public institutions
+16.2 | p | PUB | sets work beyond the optimal teaching norm | teaching in the branch or subject cannot first be covered by the available academic staff elected for it within the member unit
+16.3 | o | canton (Kanton Sarajevo; its budget) | finances work beyond the optimal norm up to at most 20% of the net salary of the member of academic staff | | percent_max=20 | #1
+16.3 | o | PUB | pays the supplement in line with the funds planned in the cantonal budget and the financial means and available funds of the member unit | | | #2
+16.4 | c | HEAD | decides on the coefficient for work beyond the norm and issues the decision (rješenje) on payment, which sets how long the work lasts and how the increase is paid | | | #1
+16.4 | o | HEAD | includes in the decision on the coefficient a detailed overview of the total individual tasks of the teacher or associate for the academic year | | | #2
+16.5 | o | HEAD | prepares the decision on the coefficient and the decision on payment each semester, with regard to the financial means and available funds of the member unit within the cantonal budget | the text names no body; st. (4) names the head of the member unit | count_per_year=2 | | 16.4
+16.6 | d | coefficient for teachers | is the hours of lectures beyond the annual optimal norm of the collective agreement divided by twice the teacher's annual optimal norm | | divisor_multiple=2
+16.7 | d | coefficient for associates | is the hours of exercises beyond the annual optimal norm of the collective agreement divided by twice the associate's annual optimal norm | | divisor_multiple=2
+16.8 | p | PUB | pays a teacher at most 10% of the net salary for holding exercises, two hours of exercises counting as one hour of lectures | the teacher has the teaching norm of the collective agreement and also holds exercises | percent_max=10, hours_per_lecture_hour=2
+16.9 | p | PUB | pays a teacher at most 5% of the net salary of the title for consultative teaching, two hours of it counting as one hour of lectures | the teacher has the teaching norm of the collective agreement and holds consultative teaching | percent_max=5, hours_per_lecture_hour=2
+16.10 | o | HEAD | calculates the coefficient for rectors, vice-rectors, deans, heads, directors and vice-deans under st. (6) and (8), on the hours above the upper threshold of their load | their load exceeds the threshold for objective reasons of carrying out the curriculum; the text names no body | | | 14.7; 16.6; 16.8
+16.11 | x | TA; AS | receives a supplement for work beyond the optimal teaching norm | employed part time
+16.12 | o | PUB | pays the supplement to academic staff monthly, by the method of pay calculation of its general act
+16.13 | p | ACA; RES | takes part in teaching at another member unit of the institution
+16.14 | o | HEI (dean or director of the home member unit and dean of the member unit where the teaching is held) | sign the individual decision that sets the teaching load of staff who teach at other member units
+16.15 | o | MU | pays staff who teach at other member units from the available funds of the member unit where the teaching is held, and for the first, second and integrated cycle from the cantonal budget by the methods of the institution's general act | with regard to the equivalent academic titles of research staff under the law on scientific research
+16.16 | p | ACA | has the right to payment for teaching at another member unit | only if the hours at the home member unit reach the optimal norm of the collective agreement; except under st. (17)
+16.17 | p | ACA | has the right to payment for teaching at another member unit | the optimal norm cannot be reached at the home member unit for objective reasons; only after the hours at the institution reach the optimal norm | | | 16.16
+17.1 | d | RES | has as its basic task within the 40-hour week scientific or artistic research | regulated more precisely by the statute and general act, and the collective agreement for public institutions | hours_per_week=40
+17.2 | o | RES | actively does scientific research and artistic work, which takes 40 hours of the 40-hour week and in particular means the nine activities of items a to i | employed at a higher education institution | hours_per_week=40, hours_per_week_total=40 | ^
+17.2.a | o | RES | prepares, publishes and presents scientific, professional and artistic papers, communications and reports in journals and at domestic and international gatherings | within the 40-hour week
+17.2.b | o | RES | writes and publishes books, monographs, textbooks, problem collections, practicums, catalogues, manuals and other materials for students and for the quality of the first, second and integrated cycle | within the 40-hour week
+17.2.c | o | RES | follows domestic and foreign literature | within the 40-hour week
+17.2.d | o | RES | creates and publicly presents works of art | within the 40-hour week
+17.2.e | o | RES | undergoes continuous professional and scientific training | within the 40-hour week
+17.2.f | o | RES | develops laboratories and designs laboratory installations and devices | within the 40-hour week
+17.2.g | o | RES | prepares and applies for domestic and international scientific and professional projects | within the 40-hour week
+17.2.h | o | RES | develops patents and other forms of intellectual property | within the 40-hour week
+17.2.i | o | RES | carries out activities that contribute to science and art at the institution and in the wider community | within the 40-hour week
+17.3 | p | RES | is engaged in all forms of teaching in the first, second, third and integrated cycle | in line with the laws on the matter and the statute | | Naučnoistraživačko, odnosno...prvog i drugog ciklusa
+17.3 | d | teaching of research staff | does not count in the 40-hour week | | hours_per_week=40 | a angažman...sedmicu.
+18.1 | d | professional staff in teaching and research (stručno osoblje) | help in practical teaching and research: laboratory technicians, lectors, librarians, methodologists, répétiteurs, art associates, tuners, nurses, technicians, professional associates for forestry and horticulture, experts from practice and others | depending on the kind of study or activity; regulated more precisely by the statute | | | Zakon o visokom obrazovanju (Kanton Sarajevo, 36/22, 28/25)
+18.2 | c | HEI; MU | determines the number of professional staff by the number of students or groups for the kind of study and the planned hours of practical teaching | | | | 18.1
+18.3 | o | professional staff in teaching and research (stručno osoblje) | do the work of preparing and carrying out teaching and research during teaching, and work by order of the head of the home member unit when there is no active teaching or research
+19.1 | d | internationalisation of higher education | is the planned inclusion of the institutions of Kanton Sarajevo in the European and global academic space through cooperation, exchange and joint programmes
+19.2 | o | HEI | adopts and carries out a strategy of internationalisation that covers the five subjects of items a to e | | | ^
+19.2.a | o | HEI | covers in the strategy the international mobility of teachers, associates and students
+19.2.b | o | HEI | covers in the strategy the development of joint or double degree study programmes
+19.2.c | o | HEI | covers in the strategy international research and development projects
+19.2.d | o | HEI | covers in the strategy teaching in a foreign language and digital mobility (virtual exchange)
+19.2.e | o | HEI | covers in the strategy participation in European networks of quality and accreditation (ENQA, EQAR, EUA)
+19.3 | d | mobility of students and teaching staff | is an integral part of the quality of study and is assessed in institutional evaluation
+19.4 | o | HEI | secures academic recognition of periods of study and work abroad | in line with the rules of the EHEA and the Lisbon Convention | | | Konvencija o priznavanju kvalifikacija koje se odnose na visoko obrazovanje u evropskoj regiji
+19.5 | o | MIN; HEI | jointly encourage participation in Erasmus+, Horizon Europe and other international projects and the founding of joint research centres and networks
+20.1 | d | NON | are employees of the institution not directly involved in teaching, needed for professional, administrative, technical, accounting, legal, advisory, library and other general work
+20.2 | o | HEI; MU | sets the number of non-teaching staff by its needs, at most 35% of all staff employed full time | the total includes the academic staff of teaching bases and experts from practice engaged under the teaching coverage plan; does not limit the rectorate, joint services and a special member unit or office (st. 3) | percent_max=35 | | 20.1; 20.3
+20.3 | d | number of staff in the rectorate, joint services and a special member unit or office | is not limited by the number of st. (2) and is set by the needs of the institution | regulated more precisely by the general act | | | 20.2
+21.1 | d | number of employees in student services | is determined by the number of students in all cycles and other studies, preparatory teaching, summer and winter schools and non-cycle and lifelong education (table of four rows, the head of the service included) | | | ^
+21.1 | d | student service (studentska služba) | (row 1) has 1 employee | up to 350 students | count=1, students_max=350 | do 350 studenata ¦ 1
+21.1 | d | student service (studentska služba) | (row 2) has 2 employees | 351 to 800 students | count=2, students_min=351, students_max=800 | od 351 do 800 studenata ¦ 2
+21.1 | d | student service (studentska služba) | (row 3) has 3 employees | 801 to 1,300 students | count=3, students_min=801, students_max=1300 | od 801 do 1.300 studenata ¦ 3
+21.1 | d | student service (studentska služba) | (row 4) has 4 employees | 1,301 students or more | count=4, students_min=1301 | od 1.301 i više studenata ¦ 4
+21.2 | o | HEI | employs one more person in the student service for every further 500 students | beyond the numbers of the table | count=1, per_students=500 | | 21.1
+21.3 | p | MU | has more employees in the student service than the table | specific needs of the third cycle, professional, specialist, inter-, multi- and transdisciplinary study with another institution or business, preparatory teaching, summer and winter schools, non-cycle and lifelong education; work in two shifts, at weekends and during annual leave; regulated more precisely by the general act of the institution and member unit | | | 21.1
+22.1 | o | librarian (bibliotekar) | does the professional work in the libraries of institutions and member units, and has the suitable higher education and meets the conditions of the law on library activity
+22.2 | o | library clerk (knjižničar) | does the administrative and technical work in the libraries, and has secondary education (SSS)
+22.3 | d | number of librarians and library clerks | is determined by the number of users: students in all cycles and other studies, preparatory teaching, summer and winter schools, non-cycle and lifelong education, teaching, scientific and professional staff, and external users with full rights (table of four rows) | | | ^
+22.3 | d | LIB | (row 1) has 1 librarian and no library clerk | up to 500 users | librarian_count=1, clerk_count=0, users_max=500 | do 500 korisnika ¦ 1 ¦ -
+22.3 | d | LIB | (row 2) has 1 librarian and 1 library clerk or other employee | 501 to 1,000 users | librarian_count=1, clerk_count=1, users_min=501, users_max=1000 | od 501 do 1.000 korisnika ¦ 1 ¦ 1
+22.3 | d | LIB | (row 3) has 2 librarians and 1 library clerk or other employee | 1,001 to 1,500 users | librarian_count=2, clerk_count=1, users_min=1001, users_max=1500 | od 1.001 do 1.500 korisnika ¦ 2 ¦ 1
+22.3 | d | LIB | (row 4) has 2 librarians and 2 library clerks or other employees | 1,501 users or more | librarian_count=2, clerk_count=2, users_min=1501 | od 1.501 i više korisnika ¦ 2 ¦ 2
+22.4 | o | HEI; MU | sets the exact number of library staff in its job classification, taking into account the size of the holdings, electronic sources, number of users, organisation of the library and other specific features
+22.5 | o | HEI | adds one library clerk for every 500 further users and one librarian for every 20,000 units above 40,000 | more than 1,500 users and a library of more than 40,000 units | users_above=1500, library_units_above=40000, per_users=500, per_library_units=20000
+22.6 | p | MU | has more library staff than the table | group of the humanities; specific needs; regulated more precisely by the general act; the text names the table of st. (1), which stands in st. (3) | | | 22.3
+23.1 | o | HEI; MU | engages staff for information and communication technology (IKT) by the number of computers (items a to c) | in line with specific teaching, artistic and research needs | | ^
+23.1.a | o | HEI; MU | has at least one ICT employee | up to 200 computers | count_min=1, computers_max=200
+23.1.b | o | HEI; MU | has at least two ICT employees | up to 300 computers | count_min=2, computers_max=300
+23.1.c | o | HEI; MU | has three or more ICT employees | more than 300 computers; depending on the complexity of the work | count_min=3, computers_above=300
+23.2 | o | ICT staff (IKT osoblje) | has the knowledge to manage ICT services, websites, LMS, e-mail, collaboration, video conferencing, multimedia and users, and supports staff in daily work
+23.3 | d | number of cleaning and auxiliary staff | is not set by the number of st. (1), which is about ICT staff, and is determined by the total floor area of the member unit, with a norm of area per worker (table of three rows) | | | ^ | 23.1
+23.3 | d | cleaning worker | (row 1) has a norm of 500 m² of floor area | member units of the group of arts | area_m2_per_worker=500 | Članice iz grupacije umjetnosti ¦ 500 m²
+23.3 | d | cleaning worker | (row 2) has a norm of 700 m² of floor area | member units with more than 50% experimental and laboratory exercises | area_m2_per_worker=700 | Članice na kojima je više od 50% eksperimentalnih i laboratorijskih vježbi ¦ 700 m²
+23.3 | d | cleaning worker | (row 3) has a norm of 900 m² of floor area | other member units | area_m2_per_worker=900 | Ostale članice visokoškolske ustanove ¦ 900 m²
+23.4 | p | HEI | has fewer or more employees than the table | in line with its specific organisation and special needs of space; regulated more precisely by the general act; the text names the table of st. (1), while the only table stands in st. (3) and st. (1) is a list on ICT staff | | | 23.1; 23.3
+23.5 | p | HEI | has more cleaning workers than the norm of st. (3) | it has specialised teaching, research or professional infrastructure; on a reasoned proposal of the member unit and with the consent of the institution | | | 23.3
+24.1 | o | HEI | has premises that serve the purpose for which it was founded and suit its study programmes
+24.2 | o | HEI | has a structure and organisation of working space that meets the needs of teaching, scientific and artistic work, study programmes and research
+24.3 | o | HEI | provides adequate premises whose capacity, size and equipment suit the study programmes and the needs of students, covering items a to i | | | ^
+24.3.a | o | HEI | provides classrooms, amphitheatres and other teaching space (laboratories, computer rooms, practical work and additional space)
+24.3.b | o | HEI | provides library space and reading rooms
+24.3.c | o | HEI | provides space for the group and individual work of art students (practice rooms, classes, performance halls, a hall for choir and orchestra included)
+24.3.d | o | HEI | provides offices for employed academic staff
+24.3.e | o | HEI | provides rooms for external associates
+24.3.f | o | HEI | provides rooms for the work of its bodies
+24.3.g | o | HEI | provides rooms for the students' representative body
+24.3.h | o | HEI | provides offices and space for administrative services
+24.3.i | o | HEI | provides other common and multi-purpose space (meeting rooms, sanitary facilities, reception rooms, corridors, stores, archive, lifts, stairs and other)
+24.4 | o | HEI | has adequate laboratory and other equipment for teaching and research, in line with the learning outcomes of the study programme
+24.5 | d | premises of art academies | also include practice rooms, classes, halls and stages
+24.6 | d | adequacy of the premises | is established in the prescribed procedure under the laws on the matter
+25.1 | d | NS | set the optimal total area per student, to meet basic pedagogical standards | | | U cilju...po jednom studentu
+25.1 | o | HEI | has a structure of space that meets the basic preconditions of teaching and research and other conditions of area, volume, light, function, temperature, safety and similar | | | struktura prostora...i sl.
+25.2 | d | NS | set the optimal area per student by area of study (table of six rows) | | | ^
+25.2 | d | area per student: arts | (row 1) is optimally 25 to 30 m² | | area_m2_per_student_min=25, area_m2_per_student_max=30 | Umjetnost ¦ 25-30 m²
+25.2 | d | area per student: medical sciences | (row 2) is optimally 17 m² | | area_m2_per_student=17 | Medicinske nauke ¦ 17 m²
+25.2 | d | area per student: technical sciences | (row 3) is optimally 15 m² | | area_m2_per_student=15 | Tehničke nauke ¦ 15 m²
+25.2 | d | area per student: mathematics | (row 4 a) is optimally 8 m² | natural sciences, mathematics and biotechnical sciences | area_m2_per_student=8 | a) matematika, ¦ 8 m²
+25.2 | d | area per student: theoretical physics and geography | (row 4 b) is optimally 10 m² | natural sciences, mathematics and biotechnical sciences | area_m2_per_student=10 | b) teorijska fizika i geografija, ¦ 10 m²
+25.2 | d | area per student: chemistry, biology, experimental physics and informatics | (row 4 c) is optimally 12 m² | natural sciences, mathematics and biotechnical sciences | area_m2_per_student=12 | c) hemija, biologija, eksperimentalna fizika i informatika, ¦ 12 m²
+25.2 | d | area per student: biotechnical sciences | (row 4 d) is optimally 15 m² | natural sciences, mathematics and biotechnical sciences | area_m2_per_student=15 | d) biotehničke nauke. ¦ 15 m²
+25.2 | d | area per student: humanities | (row 5) is optimally 7 m² | | area_m2_per_student=7 | Humanističke nauke ¦ 7 m²
+25.2 | d | area per student: social sciences | (row 6) is optimally 7 m² | | area_m2_per_student=7 | Društvene nauke ¦ 7 m²
+25.3 | x | HEI | has an area per student below 75% of the optimal one of the table | | percent_min=75 | | 25.2
+25.4 | d | students past their final year (apsolventi) and students not obliged to attend classes | are left out when it is established whether the conditions of space are met | not obliged to attend under the Law | | | Zakon o visokom obrazovanju (Kanton Sarajevo, 36/22, 28/25)
+25.5 | p | HEI | has research institutes, centres and laboratories that use the space and technical conditions of an existing member unit, jointly with others or within several | the study on founding (elaborat) or the founding decision provides for it
+25.6 | p | HEI | applies the increased standards of space in phases over the next three years | existing institutions | period_years=3 | #1
+25.6 | o | HEI | applies the new standards of space | newly founded institutions, new member units and new study programmes | | #2
+26.1 | o | LIB | supports teaching, scientific and artistic work by the kind and size of its holdings in the areas of the study programmes
+26.2 | o | LIB | gives every student on enrolment in the library instructions for using the holdings and the IT and technical means
+26.3 | d | library material (bibliotečka građa) | covers all printed, manuscript, audio-visual and digital material, such as books, journals, newspapers, recordings, sheet music, reference collections, maps, dictionaries, manuals, encyclopaedias, dissertations, final papers, photographs, prospectuses, catalogues and brochures, needed for teaching and research
+26.4 | o | HEI; MU | holds the set compulsory literature in its library in a quantity for at least 10% of the students enrolled for the first time in the year of study | | percent_min=10
+26.5 | o | HEI | provides access to scientific databases of reference journals for the cycles of study, and training of users in them
+26.6 | o | HEI; MU | provides access in the library to master's papers and doctoral dissertations made at the member unit, for inspection and use
+26.7 | o | HEI; MU | keeps a record of scientific and artistic research papers made at the member unit
+26.8 | o | HEI | provides adequate reading space | | | Visokoškolska ustanova mora...čitaonički prostor
+26.8 | o | HEI | provides space for group work and individual learning | in line with the possibilities and the specific needs and requests of the member unit | | te u skladu...učenje.
+27.1 | o | LIB | processes library material by the international standards of bibliographic description
+27.2 | o | LIB | has an electronic database or catalogue of all its material, works made at the institution and archive material included, with data on direct access to digital libraries and scientific databases
+27.3 | o | LIB | works in standard library software based on universal machine-readable cataloguing formats (UNIMARC)
+27.4 | o | HEI | concludes agreements on academic partnership to support study through the use and exchange of library material | | | Visokoškolska ustanova...bibliotečke građe
+27.4 | d | holdings used under such agreements | do not count in the total library holdings | | | ali taj...građe.
+28.1 | o | HEI | provides teaching aids and other specialised means that the curriculum requires | in cooperation with the founder
+28.2 | o | HEI | defines in the curriculum the teaching aids and equipment needed to deliver it, which can include laboratories, workshops, computers, sound and image devices, cameras, instruments and other
+28.3 | o | HEI | secures in laboratory teaching space the conditions of a workplace for every student and all means and measures of laboratory protection | | | #1
+28.3 | o | HEI | meets the criteria of laboratory practice and international laboratory standards | | | #2
+29.1.a | o | HEI | has at least one computer room for every 300 enrolled students, with 10 to 20 computers and internet access | | count_min=1, per_students=300, computers_min=10, computers_max=20
+29.1.b | o | HEI | has at least one computer for every 300 students in an accessible place in the building, for registering for examinations, information and other basic actions | | count_min=1, per_students=300
+29.1.c | o | HEI | has one computer in the room of the students' representative body | | count=1
+29.1.d | o | HEI | has a website optimised for mobile devices
+29.2 | o | HEI | provides computer rooms for all study programmes or subjects that need computers under the curriculum
+29.3 | o | HEI | provides the needed computer equipment for teaching and research staff, and for non-teaching staff whose work involves it
+29.4 | o | HEI | connects all computers and computer equipment in a single local network and the academic and research network
+30.1 | o | HEI | has a permanent internet connection
+30.2 | o | HEI | connects to a network and the internet the computers in computer rooms and in the space for teaching, research and non-teaching staff
+30.3 | o | HEI; MU | enables internet access with redundant access points, in line with the study programme, laboratories and building | the institution, or a member unit with a separate building
+30.4 | d | bandwidth and throughput of the network | depend on the need and type of study programmes, the laboratories and the research at the institution | | | #1
+30.4 | o | HEI | provides a system that monitors network performance and measures throughput | | | #2
+31.1 | o | HEI | secures that licensed software is installed on all computers | in cooperation with the founder
+31.2 | o | HEI | provides adequate technical and software protection of computer equipment and the security of all data from its work and business
+31.3 | o | HEI | secures the management, supervision and an adequate security system of the local network and its resources, especially the information systems and electronic records set by the Law | | | | Zakon o visokom obrazovanju (Kanton Sarajevo, 36/22, 28/25)
+31.4 | o | HEI | adopts a general act with the rules of use of and access to computer equipment, the local network, network services, information systems and electronic records set by the Law | | | | Zakon o visokom obrazovanju (Kanton Sarajevo, 36/22, 28/25)
+32.1 | o | HEI | enables persons with disabilities unobstructed access to and movement in the building where teaching is held, and meets the other conditions of the laws on the matter
+32.2 | o | HEI | founds a centre or office for student support | regulated more precisely by the statute and general act
+33.1 | o | HEI | secures the right to accessible information for all students, teaching, research and non-teaching staff, registration, enrolment and other forms included
+33.2 | o | HEI | provides teaching literature and other working materials in digital and other formats that suit all students, students with disabilities included (audio books, easy-to-read books, Braille, video books with subtitles or sign language) | in cooperation with the founder; in line with the available funds
+33.3 | o | HEI | enables students to make audio recordings of teaching | there is a need for it; with the written consent of the teacher and associate; respecting the ethical standards of the institution
+33.4 | o | HEI | provides assistive technology (devices, instruments, computer programs and other products) for students, teaching and non-teaching staff | in cooperation with the founder
+33.5 | o | HEI | recognises the right and enables students, teaching and non-teaching staff to use assistive technology in teaching, examinations and other activities, and a sign language interpreter, teaching assistant and personal assistant | in line with its possibilities
+33.6 | o | HEI | creates official websites that meet the standards of accessibility of content for all users
+34 | d | NS | are amended in the same way and by the same procedure as they are adopted
+35 | c | MIN | supervises the work of higher education institutions licensed in Kanton Sarajevo under the Law and the Norms | | | | Zakon o visokom obrazovanju (Kanton Sarajevo, 36/22, 28/25)
+36 | d | Standardi i normativi za obavljanje djelatnosti visokog obrazovanja na području Kantona Sarajevo (17/19) | cease to apply when the Norms enter into force | the Norms have no provision of their own on entry into force; the Government's decision that adopts them (not an entry here, meta.json notes) puts them into force on the day of adoption, 1 October 2026
+@ zakon-o-privremenom-preuzimanju-sufinansiranja-institucija-kulture-i-obrazovanja-ciji-je-osnivac-bosna-i-hercegovina
+1 | d | this law | regulates the temporary co-financing of cultural and educational institutions founded by Bosnia and Herzegovina, the canton's public interest in it, the planning of their work and finances, and the reporting on work, business and the use of the funds
+2.1.a | d | this law | applies temporarily to the Zemaljski muzej Bosne i Hercegovine | until the condition of st. (2) is met
+2.1.b | d | this law | applies temporarily to the Nacionalna i univerzitetska biblioteka Bosne i Hercegovine | until the condition of st. (2) is met
+2.1.c | d | this law | applies temporarily to the Historijski muzej Bosne i Hercegovine | until the condition of st. (2) is met
+2.1.d | d | this law | applies temporarily to the Muzej književnosti i pozorišne umjetnosti Bosne i Hercegovine | until the condition of st. (2) is met
+2.1.e | d | this law | applies temporarily to the Kinoteka Bosne i Hercegovine | until the condition of st. (2) is met
+2.1.f | d | this law | applies temporarily to the Umjetnička galerija Bosne i Hercegovine | until the condition of st. (2) is met
+2.1.g | d | this law | applies temporarily to the Biblioteka za slijepa i slabovidna lica u Bosni i Hercegovini | until the condition of st. (2) is met
+2.2 | d | this law | applies to the institutions until Bosnia and Herzegovina, as their founder, begins to exercise the rights and duties of founder over them | | | | 2.1
+3 | d | this law | establishes the public interest of Kanton Sarajevo in temporarily co-financing the institutions, consisting of items a to d | | | ^ | 2
+3.a | d | public interest of Kanton Sarajevo | is the right of its citizens to access the services of the institutions within their registered activities
+3.b | d | public interest of Kanton Sarajevo | is the right and duty of the institutions to carry out the work of general social interest within their registered activity regulated by special laws on culture
+3.c | d | public interest of Kanton Sarajevo | is the employees' rights to work and income for work within the registered activity of the institutions
+3.d | d | public interest of Kanton Sarajevo | is the protection of the buildings that house the institutions from further decay, especially declared national monuments
+4 | d | principle of legality (zakonitost) | (first item a) is the rights and duties of the institutions to carry out the work of their registered activity as the law prescribes | | | Zakonitost - prava...zakonom.
+4 | d | principle of responsibility (odgovornost) | (second item a) is the responsibility of Kanton Sarajevo for the sustainability of the institutions, and towards citizens for unhindered access to them and for the use of public funds | | | Odgovornost - podrazumjeva...sredstava; | 2.1
+4.b | d | principle of publicity and transparency (javnost i transparentnost) | concerns the bodies of Kanton Sarajevo in sustaining the work of the institutions, financing, monitoring and reporting on the use of budget funds
+5.1 | o | canton (Kanton Sarajevo; its budget) | co-finances the Nacionalna i univerzitetska biblioteka Bosne i Hercegovine through the Ministry for Science, Higher Education and Youth | | | Kanton Sarajevo će...biblioteke Bosne i Hercegovine
+5.1 | o | canton (Kanton Sarajevo; its budget) | co-finances the Zemaljski muzej Bosne i Hercegovine through the Rectorate of the University of Sarajevo | | | odnosno putem Rektorata...Hercegovine.
+5.2 | o | canton (Kanton Sarajevo; its budget) | co-finances the institutions of čl. 2 items c to g through the Ministry of Culture and Sport | the text names no paragraph of čl. 2; the items stand in st. (1) | | | 2.1
+5.3 | o | canton (Kanton Sarajevo; its budget) | co-finances the institutions temporarily with funds for the purposes of items a and b | until the condition of čl. 2 st. (2) is met | | ^ | 2.1; 2.2
+5.3.a | o | canton (Kanton Sarajevo; its budget) | co-finances salaries, meal allowance, holiday allowance and other allowances | until the condition of čl. 2 st. (2) is met
+5.3.b | o | canton (Kanton Sarajevo; its budget) | co-finances the running costs of the institutions | until the condition of čl. 2 st. (2) is met
+6.1 | o | INS | submits a regular annual report on work and finances for the past year to the Government and the Assembly, through the competent ministry, for the funds of čl. 5 st. (3) | | count_per_year=1 | Institucije su obavezne...člana 5. stav (3) ovog zakona | 5.3
+6.1 | o | INS | submits periodic reports on those funds | the Government or the Assembly requests it ('na njihov zahtjev') | | a na njihov...sredstva. | 5.3
+6.2 | o | INS | submits regular annual plans and programmes of work with financial plans for the current year to the Government and the Assembly, through the competent ministry | the plan uses the funds of čl. 5 st. (3) | count_per_year=1 | | 5.3
+6.3 | o | INS | submits the annual programmes with financial plans and the annual reports with financial reports in the way set by a special contract on co-financing the institution
+7 | c | ministry (Ministarstvo za nauku, visoko obrazovanje i mlade Kantona Sarajevo); ministry (Ministarstvo kulture i sporta Kantona Sarajevo); ministry (Ministarstvo finansija Kantona Sarajevo) | supervises the application of this law | each within its own competence
+8 | d | Zakon o ustanovama (Službeni list RBiH 6/92, 8/93, 13/94) and the laws or other founding acts of the institutions at the level of Bosnia and Herzegovina | apply to the institutions accordingly | in line with this law | | | 2.1; Zakon o ustanovama
+9 | d | this law | enters into force on the eighth day after its publication in the Službene novine Kantona Sarajevo | | in_force_days_after_publication=8

@@ -167,3 +167,11 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   conventions (MH-874), with `ministry (Ministarstvo za nauku, visoko obrazovanje i mlade Kantona Sarajevo)` as the rulebook names it and
   `Register of research subjects (Registar naučnoistraživačkih subjekata)` for what the book contains and looks like (one `definition` per
   column). The form is the entry `Prilog`, one paragraph per row, with one norm. Keys `count_leaves`, `count_pages`, `font_size_*`.
+
+- The Kanton Sarajevo norms for higher education and the law on co-financing state institutions (MH-3174: Normativi i standardi 41/26; Zakon 17/24; text in
+  `scripts/corpus/ks_higher_education_norms.txt`) follow MH-220, with `Norms and standards (Normativi i standardi)` for what the act itself does, `academic staff member (teacher; nastavnik)`, `research
+  staff member (…)`, `professional staff in teaching and research (stručno osoblje)`, `non-teaching staff (nenastavno osoblje)`, `library (…)`, `member unit (head; rukovodilac članice)`. The
+  tables stand inside a paragraph: one norm per row, or per lettered line of a row, the row named at the start of `action` ("(row 3 b) …"); where the line recurs in other rows, the quote opens with the row's title.
+  An optimal number, load or area is a `definition`; a floor or ceiling is an `obligation`, `prohibition` or `permission`. 17/24: `institution (one of the seven institutions of čl. 2 st. (1))`,
+  `canton (Kanton Sarajevo; its budget)`. Keys: `students_per_line`, `students_per_line_part_time`, `students_per_group` (`_min`, `_max`), `hours_per_year_min` / `_max`, `hours_per_lecture_hour`,
+  `per_students`, `per_users`, `users_min` / `_max` / `_above`, `librarian_count`, `clerk_count`, `computers_min` / `_max` / `_above`, `area_m2_per_student` (`_min`, `_max`), `area_m2_per_worker`, `fraction_min_teachers`.

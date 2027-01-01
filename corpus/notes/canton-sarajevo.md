@@ -241,3 +241,24 @@ Acts: `canton-sarajevo/pravilnik-o-izricanju-odgojno-disciplinskih-mjera-u-osnov
 - Discipline: compare the measures, bodies and time limits with čl. 94 and following of the law on schools (27/24). Prilog 1 has had no article that refers to it since 51/24.
 - Discrimination čl. 27 repeats the actions of the state law on the prohibition of discrimination, down to 'ovim zakonom'; compare the wording and the time limits. No division IV exists.
 - Recognition čl. 6 st. (6) and (7) (29/26) let a pupil sit an examination in a subject without an equivalent. čl. 7 st. (4) cites the FBiH law on administrative procedure.
+
+## Norms for higher education and the law on co-financing state institutions (MH-3174)
+
+Acts: `canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-obrazovanja-na-podrucju-kantona-sarajevo` (41/26), `canton-sarajevo/zakon-o-privremenom-preuzimanju-sufinansiranja-institucija-kulture-i-obrazovanja-ciji-je-osnivac-bosna-i-hercegovina` (17/24). Leads, not findings:
+
+- **Entry into force**: the Government's decision puts the Norms into force on 1. 10. 2026; they were published on 15. 10. 2026. The Constitution of the canton, čl. 21 st. (3), lets general acts enter into force only once published,
+  but st. (1) there defines 'propisi' as acts of the Assembly; the FBiH Constitution, čl. V.7 st. (7), speaks of cantonal laws. The law on the Government, čl. 29, only orders publication. The decision's own words are only in the
+  `meta.json` notes: a finding on them needs them as an entry first.
+- **Wrong references**: čl. 22 st. (6) and čl. 23 st. (4) name a table in st. (1) that stands in st. (3). In čl. 23, st. (1) is a list on ICT staff, so st. (4) can be read on either; st. (5) already lets the cleaning norm be exceeded on other conditions.
+- **Groups (čl. 7)**: st. (3) forms a new group when the excess is over 50%, 'unless regulated otherwise'; st. (4) does so for clinical and complex laboratory exercises at any excess; st. (6) forbids one teacher any number above the table.
+  Compare st. (6) with the tolerance of st. (3), and with st. (5) (50 students in the social sciences against 25 in the table).
+- **Lecture lines (čl. 6 st. (2))**: 'prelazi 50% u odnosu na vrijednosti' is read as more than 50% above the table, because the exception allows 'do 60% veći'.
+- **Load (čl. 13)**: 4 to 6 and 10 to 12 hours a week, 120 to 180 and 300 to 360 a year (30 weeks). A word search of the law 36/22 ('optereć', 'nastavna norma', '40-satna') found no rule on teachers' hours; čl. 26 st. (2) sends pay to the pay
+  regulations, the collective agreement and these Norms. The collective agreements in higher education (10/24, 27/26) are not in the corpus.
+- **Beyond the norm**: čl. 15 and 16 are limited to private and public institutions only by their headings. Čl. 16 st. (16) pays for teaching at another member unit only once the norm is reached at home, while čl. 14 st. (3) and (4) oblige those below the
+  norm to teach there; st. (17) is the exception. Ceilings of net salary: 20% (st. (3)), 10% (st. (8)), 5% (st. (9)).
+- **Staff (čl. 4 st. (1))**: all full time, 'odnosno' two thirds of each group; which of the two is the minimum is not clear. Compare with the founding conditions of the law 36/22.
+- **Space**: at least 75% of the optimal area (čl. 25 st. (3)); existing institutions have three years (st. (6)), with no starting day.
+- **17/24**: čl. 4 has two items a) (the norms stand on the article). Čl. 5 st. (2) cites 'člana 2. tač. c) do g)' without the paragraph. Čl. 8 applies the law on institutions (`fbih/uredba-sa-zakonskom-snagom-o-ustanovama`) and the founding acts at the
+  level of BiH 'accordingly'. The Ministry's internal rulebook that carries the law out is MH-3176.
+- **Coverage**: all 36 and 9 articles, 342 and 30 norms, no unit unread. Next: candidate search MH-3480.
