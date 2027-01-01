@@ -43,6 +43,8 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Western Balkans agreements on higher education (MH-3170) | `notes/state--education.md` |
 | CEFTA agreements on professional qualifications (MH-3171) | `notes/state--education.md` |
 | The Lisbon and the Global Convention on recognition of qualifications (MH-3169) | `notes/state--education.md` |
+| Minimum standards in higher education (MH-3173) | `notes/state--education.md` |
+| Experts for accreditation (MH-3173) | `notes/state--education.md` |
 | Central Election Commission by-laws on voting, counting and complaints, 2026 (MH-2919) | `notes/state--elections.md` |
 | Central Election Commission by-laws on polling places, voter lists, observers and its rules of procedure (MH-2930) | `notes/state--elections.md` |
 | Financing of political parties and its by-laws (MH-2932) | `notes/state--elections.md` |

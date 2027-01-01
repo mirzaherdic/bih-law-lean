@@ -58,3 +58,28 @@ Acts: `state/konvencija-o-priznavanju-kvalifikacija-koje-se-odnose-na-visoko-obr
 - **No ground for a finding by itself**: 'u razumnom roku' names no number of days, and foreign qualifications here are those issued in another party.
 - **Wording**: where the print departs from the English text the norm follows the print and names the difference (Lisbon čl. III.1 st. 2, III.3 st. 3, IV.8, XI.3 st. 1, and the missing st. 4 of XI.3; Global čl. 1, 4 st. 1, 5 st. 1, 7, 8 st. 2, 10 st. 2, 15 st. 3).
 - **Next**: the candidate search, MH-3473.
+
+## Minimum standards in higher education (MH-3173)
+
+Act: `state/odluka-o-normama-kojima-se-odredjuju-minimalni-standardi-u-podrucju-visokog-obrazovanja-u-bosni-i-hercegovini` (100/11, 26/19, 36/26; 135 norms)
+
+- **Citing**: every norm of the annex is on `Prilog` (ids `#prilog`, `#prilog.2`, …), since most of its paragraphs have no point number that can be cited. The first condition names the
+  paragraph and the criterion ("Prilog, paragraph 34 (Izvještaj Komisije)"). All 37 paragraphs have a norm except the headings 2, 3, 14 and 25. `coverage.py` does not count annexes.
+- **What binds** (our reading): paragraphs 4–13 and 15–24 (criteria, stated as facts) and 26–32, 34, 35, 37 (title 'Minimalni standardi za vanjsko osiguranje kvaliteta') are minimum standards by čl. I, so
+  `obligation`; those worded 'treba' say "(treba)" in the action and are weaker than 'dužna je'. Paragraphs 33 and 36 are titled 'Preporuka': `permission`, "is recommended to", with a condition saying so.
+  Paragraph 34 binds the expert commission's opinion; the decision on accreditation is the education authority's (framework law čl. 49 al. 6).
+- **Same criteria elsewhere**: paragraphs 4–13 repeat the criteria of 96/16 word for word, 15–24 those of 47/17 but for slips and item 2.6, which breaks off here. Each norm refers to that decision.
+- **Accreditation periods** (paragraph 34 a, by 36/26, in force 30. 5. 2026): five, six, seven years. Item 3 ('ispunjenost prethodna dva uslova') does not say which two conditions.
+- **Leads of the extraction, not searched**: b) needs more than half of the criteria fully or substantially met, c) 1 more than half partially met: with exactly half and half (ten criteria, five and five) no outcome
+  fits; paragraph 28 has the education authorities publish the report on the external evaluation, paragraph 35 the institution and the Agency publish the commission's report.
+
+## Experts for accreditation (MH-3173)
+
+Acts: `state/odluka-o-nacinu-formiranja-komisije-za-izbor-strucnjaka-za-ocjenu-i-reviziju-kvaliteta-visokoskolskih-ustanova` (42 norms), `state/odluka-o-kriterijima-za-izbor-strucnjaka-za-ocjenu-i-reviziju-kvaliteta-visokoskolskih-ustanova` (78),
+`state/pravilnik-o-nacinu-provodjenja-javnog-konkursa-za-izbor-strucnjaka-za-ocjenjivanje-i-reviziju-kvaliteta-visokoskolskih-ustanova` (37), all 22/23; every paragraph and item linked
+
+- **Two commissions**: the one that chooses experts (five members, framework law čl. 49 al. 2) and the expert commission that assesses an institution (al. 4). 'Komisija' is the first in these three acts, except where the
+  decision on criteria speaks of work in accreditation (čl. 9 st. 2, čl. 14 st. 1).
+- **Leads of the extraction, not searched**: decision on criteria čl. 9 lets the Agency appoint an expert who is not on the list, framework law čl. 49 al. 4 and Prilog paragraph 32 of the minimum standards take experts from the list;
+  rulebook čl. 9 st. 1 has the Agency establish the draft list, framework law čl. 49 al. 2 the commission; rulebook čl. 9 st. 3 takes silence of 15 days as adoption, al. 3 asks for submission 'na usvajanje';
+  decision on forming the commission čl. 4 st. 5 has the Agency choose the member of a body that stays silent, al. 2 speaks of that body's representative.

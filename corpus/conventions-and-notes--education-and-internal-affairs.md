@@ -8,6 +8,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state acts of the Agency for Development of Higher Education and Quality Assurance) | `conventions/education.md` |
 | The state framework law on scientific research (MH-730 …) | `conventions/education.md` |
 | The Ministry of Civil Affairs' instructions on scientific research (MH-886: Službeni glasnik BiH 47/12 (two), 17/15, 10/18) | `conventions/education.md` |
+| State bylaws on experts for accreditation and minimum standards (MH-3173: Službeni glasnik BiH 22/23 (three acts); 100/11, 26/19, 36/26) | `conventions/education.md` |
 | RS laws on scientific research and on innovation (MH-3126 …) | `conventions/education.md` |
 | RS laws and bylaws on quality assurance and the Agency for Higher Education, and on titles (MH-3163 …) | `conventions/education.md` |
 | Treaties on the recognition of qualifications (MH-3169, the Lisbon and the Global Convention) | `conventions/education.md` |

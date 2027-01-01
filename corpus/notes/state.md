@@ -10,7 +10,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/state--indirect-taxation.md`: the Indirect Taxation Authority's bylaws on its staff, and the customs policy law.
 `corpus/notes/state--criminal-law.md`: the criminal code of BiH.
 `corpus/notes/state--health.md`: narcotic drugs, their List and bylaws.
-`corpus/notes/state--education.md`: education: the treaties on recognition of qualifications, the Western Balkans agreements on higher education and the CEFTA agreements on professional qualifications.
+`corpus/notes/state--education.md`: education: the treaties on recognition of qualifications, the Western Balkans agreements on higher education and the CEFTA agreements on professional qualifications; the Agency for higher education's minimum standards and its acts on experts for accreditation.
 `corpus/notes/state--labour.md`: treaties on work and social rights.
 `corpus/notes/state--human-rights.md`: general human rights treaties.
 `corpus/notes/state--registers-and-travel.md`: personal documents, registers, travel documents, citizenship, aliens and the Agency for identification documents.

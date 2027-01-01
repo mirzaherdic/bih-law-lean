@@ -154,6 +154,11 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
   `points_min_table_1`, `points_min_table_2`, `points_group_1` to `points_group_3` (the groups of sciences of čl. 5),
   `share_percent`, `count_authors*`, `count_per_month_min`. An annex that is a classification gets no norms.
 
+- State bylaws on experts for accreditation and minimum standards (MH-3173: Službeni glasnik BiH 22/23 (three acts); 100/11, 26/19, 36/26) use the Agency's forms of MH-3163
+  (`accreditation agency (Agencija za razvoj visokog obrazovanja i osiguranje kvaliteta, HEA)`, `…, HEA; director; direktor)`), `commission for choosing experts (Komisija za izbor stručnjaka)` with `(…; president; predsjednik)` and
+  `(…; secretary; sekretar)`, `member of the commission for choosing experts (…)`, `expert commission (Komisija stručnjaka)`, `expert (<category>)`, `candidate for expert (kandidat na javnom konkursu)`. 'Treba' is an `obligation` with
+  "(treba)" in the action; a part titled 'Preporuka' is a `permission` ("is recommended to …") with a condition saying so. Keys `age_years_below`, `grade_average_min` with `grade_average_min_scale_5`, `reelections_max`, `period_years` (also of an accreditation).
+
 - RS laws on scientific research and on innovation (MH-3126: Zakon o naučnoistraživačkoj djelatnosti i tehnološkom razvoju
   6/12, 33/14, 66/18, 84/19; Zakon o inovacionoj djelatnosti 62/25; Serbian Cyrillic) use the MH-730 forms with the ministry and
   minister as each law names them, `council (Republički savjet za nauku i tehnologiju)`, `research organisation (public; javna
