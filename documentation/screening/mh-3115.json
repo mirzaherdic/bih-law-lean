@@ -1,0 +1,448 @@
+{
+ "issue": "MH-3115",
+ "kind": "sweep",
+ "title": "Brčko health care law and health insurance law: the techniques the ledger showed open 2027-01-01",
+ "date": "2027-01-01",
+ "acts": [
+  {
+   "dir": "brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine",
+   "fingerprint": "6652f180aca2b277c3ef01512e0166cfc871468734de2445ed230aad037e2fb3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "0088e20c89c912f7ed8fabedbc288ebceb9f052b4d7e1eb4031ea9fd9c22eb35",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "H čl. 1–190"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "Read whole, the amendments of 31/24 and 38/26 first, then against the insurance law, the misdemeanour law (every fine and ban is within its limits) and the law on persons with mental disorders. Dropped pairs are in the leads file.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ],
+    "findings": [
+     "BIH-4075",
+     "BIH-4076",
+     "BIH-4077",
+     "BIH-4079",
+     "BIH-4080"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "I čl. 1–102"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "Read whole, 14/24 first, then against the health care law, the misdemeanour law (every fine is within its limits), the labour law and the administrative procedure law. Dropped pairs are in the leads file.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ],
+    "findings": [
+     "BIH-4078",
+     "BIH-4081"
+    ],
+    "related": [
+     "BIH-0165",
+     "BIH-0176"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "acts": [
+     "brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "H čl. 153 st. 2 and 3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/brcko-zzz-153.json",
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "Who bears the costs of an autopsy, by four of the ten cases of st. 2 (c, d, g, i); all ten at once are too many assignments for the Lean proof, so the other six were read by hand. Three overlaps: a/b is the candidate, a/c and b/c are named in its explanation.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only brcko-zzz-153"
+    ],
+    "findings": [
+     "BIH-4075"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "I čl. 33 st. 1, 48 st. 1, 49"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/brcko-zzo-33.json",
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "Who bears the salary compensation, by the part of the absence and its ground. No gap. Three overlaps: 48/49 is the candidate, 33/49 is BIH-0176 (rejected), 33/48 is settled by reading (48 is the special rule).",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only brcko-zzo-33"
+    ],
+    "findings": [
+     "BIH-4081"
+    ],
+    "related": [
+     "BIH-0176"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "H čl. 1–190"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "The rest: the category leads of category_screen.py stand in one provision each or are delegated to a bylaw, and the other conditions have open terms. Not searched by the tool; read by hand.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "I čl. 1–102"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "The rest: the category leads of category_screen.py stand in one provision each or are delegated to a bylaw, and the lists of insured persons are grounds of one right. Not searched by the tool; read by hand.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "H čl. 1–190"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "triage.py leaves two eligible groups: čl. 121 (MH-548: unsupported) and čl. 147 (30 working days of notice, 4 years at most: different measures). Every other threshold stands in one provision. Not searched by the tool; read by hand.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "I čl. 1–102"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "triage.py leaves one eligible group, čl. 34 (30 days and 12 months: units that do not convert exactly, joined by an express 'Izuzetno'). Every other threshold stands in one provision. Not searched by the tool; read by hand.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "H čl. 1–190"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "Every condition and internal reference read: each can hold. Wrong references (čl. 122 st. 4, 169 st. 5) are lint matters.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "I čl. 1–102"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "Every condition and internal reference read, with the joined conditions of čl. 27 and 45: each can hold.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "H čl. 1–190"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "Every duty read with its time and what it needs: each can be met. The two deputies of čl. 85 st. 1 follow from the institution's level; the deadline of čl. 79 st. 5 runs from receipt of the notice.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "I čl. 1–102"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "Every duty read with its time and what it needs: each can be met.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine",
+     "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "every definition of the two laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "definitions.py: one self-mention (harmless), and two terms met twice in H (akreditacija, čl. 2 and 132; javno zdravstvo, čl. 49 st. 1 and 2), whose texts agree.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "H čl. 1–190"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "Read against the domain clause of čl. 1: each matter it names is regulated. Čl. 153 st. 3 covers all ten cases of st. 2.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "I čl. 1–102"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "Read by subject (čl. 1 and the headings): each matter is regulated. The schedule of čl. 33, 48 and 49 has no gap.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "H čl. 1–190"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "Čl. 179 to 190 and the final provisions of the amendments read: no two dates or regimes for one case. 'Ovog zakona' in čl. 188a and 188b is read as the amending law.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "I čl. 1–102"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "Čl. 95 to 102 and the final provisions of 14/24 read: no two dates or regimes for one case.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "H čl. 1–190"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "Composition rules (čl. 71 st. 1 and 2, 86 st. 1, 162 st. 3 and the commissions): čl. 71 speaks of different institutions, and the national and gender composition is an open term without a share. Not searched by the tool; read by hand.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-3115-brcko-health-laws.md"
+    ],
+    "note": "No quotas or shares that several duties set for parts of one body; the composition rules give one number each.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-538",
+     "MH-548"
+    ]
+   }
+  ]
+ }
+}

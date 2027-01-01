@@ -7497,6 +7497,357 @@
       }
     },
     {
+      "schedule": "brcko-zzo-33",
+      "pair": [
+        "čl. 33 st. 1 clause 2",
+        "čl. 49"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "first30": false,
+          "transplant": false,
+          "malignant": false,
+          "workInjury": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BrckoZzo33",
+        "theorem": "BihLaw.Discovery.BrckoZzo33.genuine_c33_1_k2_c49"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0176",
+          "status": "rejected",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Brčko Zakon o zdravstvenom osiguranju čl. 33 st. 1, 48 st. 1 and 49: čl. 33 st. 1 clause 2 and čl. 49 both apply at  (first30 = false, transplant = false, malignant = false, workInjury = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o zdravstvenom osiguranju Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 14/24",
+            "article": "čl. 33 st. 1 clause 2",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenom%20osiguranju%20Brc--ko%20Distrikta%20BiH/precisceni%20tekst%2007B19-20%20Zakon%20o%20zdravstvenom%20osiguranju.pdf",
+            "quote": "dalje na teret Fonda zdravstvenog osiguranja"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o zdravstvenom osiguranju Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 14/24",
+            "article": "čl. 49",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenom%20osiguranju%20Brc--ko%20Distrikta%20BiH/precisceni%20tekst%2007B19-20%20Zakon%20o%20zdravstvenom%20osiguranju.pdf",
+            "quote": "Naknadu plate zbog povrede na radu ili profesionalnog oboljenja obračunava i isplaćuje u skladu sa članom 37 stav 2 ovog zakona pravno/fizičko lice kod koga je osiguranik zaposlen, iz svojih sredstava."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on brcko-zzo-33: at  (first30 = false, transplant = false, malignant = false, workInjury = true) both čl. 33 st. 1 clause 2 and čl. 49 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'A dalje' in čl. 33 st. 1 is every day after the thirtieth; the twelve-month end of the same sentence is outside the situation type. Čl. 48 st. 1 takes over two grounds of čl. 37 st. 2 by reference; tač. e was added to both articles by 14/24. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "brcko-zzo-33",
+      "pair": [
+        "čl. 48 st. 1",
+        "čl. 49"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "first30": false,
+          "transplant": false,
+          "malignant": true,
+          "workInjury": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BrckoZzo33",
+        "theorem": "BihLaw.Discovery.BrckoZzo33.genuine_c48_1_c49"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4081",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "amendment"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Brčko Zakon o zdravstvenom osiguranju čl. 33 st. 1, 48 st. 1 and 49: čl. 48 st. 1 and čl. 49 both apply at  (first30 = false, transplant = false, malignant = true, workInjury = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o zdravstvenom osiguranju Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 14/24",
+            "article": "čl. 48 st. 1",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenom%20osiguranju%20Brc--ko%20Distrikta%20BiH/precisceni%20tekst%2007B19-20%20Zakon%20o%20zdravstvenom%20osiguranju.pdf",
+            "quote": "Naknada plate u vezi sa korištenjem zdravstvene zaštite iz člana 37, stav 2, tačka c) i tačka e) ovog zakona obračunava se i isplaćuje osiguraniku na teret sredstava Fonda zdravstvenog osiguranja, od prvog dana korištenja prava."
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o zdravstvenom osiguranju Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 14/24",
+            "article": "čl. 49",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenom%20osiguranju%20Brc--ko%20Distrikta%20BiH/precisceni%20tekst%2007B19-20%20Zakon%20o%20zdravstvenom%20osiguranju.pdf",
+            "quote": "Naknadu plate zbog povrede na radu ili profesionalnog oboljenja obračunava i isplaćuje u skladu sa članom 37 stav 2 ovog zakona pravno/fizičko lice kod koga je osiguranik zaposlen, iz svojih sredstava."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on brcko-zzo-33: at  (first30 = false, transplant = false, malignant = true, workInjury = true) both čl. 48 st. 1 and čl. 49 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'A dalje' in čl. 33 st. 1 is every day after the thirtieth; the twelve-month end of the same sentence is outside the situation type. Čl. 48 st. 1 takes over two grounds of čl. 37 st. 2 by reference; tač. e was added to both articles by 14/24. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "brcko-zzo-33",
+      "pair": [
+        "čl. 33 st. 1 clause 1",
+        "čl. 48 st. 1"
+      ],
+      "witness": {
+        "assignment": 10,
+        "features": {
+          "first30": true,
+          "transplant": false,
+          "malignant": true,
+          "workInjury": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BrckoZzo33",
+        "theorem": "BihLaw.Discovery.BrckoZzo33.genuine_c33_1_k1_c48_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Brčko Zakon o zdravstvenom osiguranju čl. 33 st. 1, 48 st. 1 and 49: čl. 33 st. 1 clause 1 and čl. 48 st. 1 both apply at  (first30 = true, transplant = false, malignant = true, workInjury = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o zdravstvenom osiguranju Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 14/24",
+            "article": "čl. 33 st. 1 clause 1",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenom%20osiguranju%20Brc--ko%20Distrikta%20BiH/precisceni%20tekst%2007B19-20%20Zakon%20o%20zdravstvenom%20osiguranju.pdf",
+            "quote": "Naknada plate u slučajevima iz člana 32 ovog zakona, osiguraniku pripada i isplaćuje se na teret poslodavca do 30-tog dana privremene spriječenosti za rad"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o zdravstvenom osiguranju Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 14/24",
+            "article": "čl. 48 st. 1",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenom%20osiguranju%20Brc--ko%20Distrikta%20BiH/precisceni%20tekst%2007B19-20%20Zakon%20o%20zdravstvenom%20osiguranju.pdf",
+            "quote": "Naknada plate u vezi sa korištenjem zdravstvene zaštite iz člana 37, stav 2, tačka c) i tačka e) ovog zakona obračunava se i isplaćuje osiguraniku na teret sredstava Fonda zdravstvenog osiguranja, od prvog dana korištenja prava."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on brcko-zzo-33: at  (first30 = true, transplant = false, malignant = true, workInjury = false) both čl. 33 st. 1 clause 1 and čl. 48 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'A dalje' in čl. 33 st. 1 is every day after the thirtieth; the twelve-month end of the same sentence is outside the situation type. Čl. 48 st. 1 takes over two grounds of čl. 37 st. 2 by reference; tač. e was added to both articles by 14/24. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "brcko-zzz-153",
+      "pair": [
+        "čl. 153 st. 3 tač. b",
+        "čl. 153 st. 3 tač. c"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "certifier": false,
+          "unknownCause": false,
+          "within24": true,
+          "family": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BrckoZzz153",
+        "theorem": "BihLaw.Discovery.BrckoZzz153.genuine_c153_3_b_c153_3_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Brčko Zakon o zdravstvenoj zaštiti čl. 153 st. 3: čl. 153 st. 3 tač. b and čl. 153 st. 3 tač. c both apply at  (certifier = false, unknownCause = false, within24 = true, family = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+            "article": "čl. 153 st. 3 tač. b",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+            "quote": "pod tačkom c), d), e) i f) zdravstvena ustanova"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+            "article": "čl. 153 st. 3 tač. c",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+            "quote": "pod tačkom a), h), g) i j) podnosilac zahtjeva za obdukciju"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on brcko-zzz-153: at  (certifier = false, unknownCause = false, within24 = true, family = true) both čl. 153 st. 3 tač. b and čl. 153 st. 3 tač. c apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The cases of st. 2 do not exclude each other: a death within 24 hours of admission (d) may also be one where the health worker who establishes the cause asks for the autopsy (i). Nothing in st. 2 or 3 says which case prevails. 'Snosi' gives the whole cost to the one named; the article knows no sharing. Cases a), b), e), f), h) and j) are left out of every rule alike: with all ten flags the grid has 1,024 assignments and Lean's stack overflows. They repeat the same pattern, two payers for one autopsy, and were read by hand. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "brcko-zzz-153",
+      "pair": [
+        "čl. 153 st. 3 tač. a",
+        "čl. 153 st. 3 tač. c"
+      ],
+      "witness": {
+        "assignment": 9,
+        "features": {
+          "certifier": true,
+          "unknownCause": false,
+          "within24": false,
+          "family": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BrckoZzz153",
+        "theorem": "BihLaw.Discovery.BrckoZzz153.genuine_c153_3_a_c153_3_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Brčko Zakon o zdravstvenoj zaštiti čl. 153 st. 3: čl. 153 st. 3 tač. a and čl. 153 st. 3 tač. c both apply at  (certifier = true, unknownCause = false, within24 = false, family = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+            "article": "čl. 153 st. 3 tač. a",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+            "quote": "pod tačkama b) i i) Odjeljenje"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+            "article": "čl. 153 st. 3 tač. c",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+            "quote": "pod tačkom a), h), g) i j) podnosilac zahtjeva za obdukciju"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on brcko-zzz-153: at  (certifier = true, unknownCause = false, within24 = false, family = true) both čl. 153 st. 3 tač. a and čl. 153 st. 3 tač. c apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The cases of st. 2 do not exclude each other: a death within 24 hours of admission (d) may also be one where the health worker who establishes the cause asks for the autopsy (i). Nothing in st. 2 or 3 says which case prevails. 'Snosi' gives the whole cost to the one named; the article knows no sharing. Cases a), b), e), f), h) and j) are left out of every rule alike: with all ten flags the grid has 1,024 assignments and Lean's stack overflows. They repeat the same pattern, two payers for one autopsy, and were read by hand. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "brcko-zzz-153",
+      "pair": [
+        "čl. 153 st. 3 tač. a",
+        "čl. 153 st. 3 tač. b"
+      ],
+      "witness": {
+        "assignment": 10,
+        "features": {
+          "certifier": true,
+          "unknownCause": false,
+          "within24": true,
+          "family": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BrckoZzz153",
+        "theorem": "BihLaw.Discovery.BrckoZzz153.genuine_c153_3_a_c153_3_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4075",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Brčko Zakon o zdravstvenoj zaštiti čl. 153 st. 3: čl. 153 st. 3 tač. a and čl. 153 st. 3 tač. b both apply at  (certifier = true, unknownCause = false, within24 = true, family = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+            "article": "čl. 153 st. 3 tač. a",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+            "quote": "pod tačkama b) i i) Odjeljenje"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+            "article": "čl. 153 st. 3 tač. b",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+            "quote": "pod tačkom c), d), e) i f) zdravstvena ustanova"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on brcko-zzz-153: at  (certifier = true, unknownCause = false, within24 = true, family = false) both čl. 153 st. 3 tač. a and čl. 153 st. 3 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The cases of st. 2 do not exclude each other: a death within 24 hours of admission (d) may also be one where the health worker who establishes the cause asks for the autopsy (i). Nothing in st. 2 or 3 says which case prevails. 'Snosi' gives the whole cost to the one named; the article knows no sharing. Cases a), b), e), f), h) and j) are left out of every rule alike: with all ten flags the grid has 1,024 assignments and Lean's stack overflows. They repeat the same pattern, two payers for one autopsy, and were read by hand. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-igre-odobrenje",
       "pair": [
         "čl. 8 st. 2",

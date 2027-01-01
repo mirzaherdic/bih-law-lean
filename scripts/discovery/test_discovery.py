@@ -1098,6 +1098,9 @@ class Answers(unittest.TestCase):
         ("brcko-kz-dijete", "čl. 200 st. 1", "čl. 200 st. 2"): "MH-2347: whoever is forced does not consent, so st. 2 is the graver and narrower form of st. 1",
         ("rs-zkp-204", "čl. 204 st. 2 clause 1", "čl. 204 st. 2 clause 2"): "MH-2837: 48 and 72 hours are both latest times for one duty, and the shorter meets both (as BIH-3862, rejected)",
         ("brcko-kz-dijete", "čl. 200 st. 1", "čl. 207d st. 3"): "MH-2347: a child under 15 cannot validly consent and čl. 207d asks for no refusal, so čl. 207d is the special rule by age",
+        ("brcko-zzo-33", "čl. 33 st. 1 clause 1", "čl. 48 st. 1"): "MH-3115: čl. 48 st. 1 is the special rule for its grounds and starts \"od prvog dana\", so it displaces the employer's first 30 days",
+        ("brcko-zzz-153", "čl. 153 st. 3 tač. a", "čl. 153 st. 3 tač. c"): "MH-3115: the same overlap of the ten cases as BIH-4075, in its explanation, not one by one",
+        ("brcko-zzz-153", "čl. 153 st. 3 tač. b", "čl. 153 st. 3 tač. c"): "MH-3115: the same overlap of the ten cases as BIH-4075, in its explanation, not one by one",
     }
 
     def test_no_new_candidates(self):

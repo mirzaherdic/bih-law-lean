@@ -10106,6 +10106,395 @@
       "known": []
     },
     {
+      "id": "brcko-zzo-33",
+      "title": "Brčko Zakon o zdravstvenom osiguranju čl. 33 st. 1, 48 st. 1 and 49: who bears the salary compensation, by the part of the absence and its ground",
+      "module": "BihLaw.Discovery.BrckoZzo33",
+      "rules": 4,
+      "features": [
+        {
+          "field": "first30",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 33 st. 1"
+        },
+        {
+          "field": "transplant",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 37 st. 2 tač. c"
+        },
+        {
+          "field": "malignant",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 37 st. 2 tač. e"
+        },
+        {
+          "field": "workInjury",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 49"
+        }
+      ],
+      "assignments": 16,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 33 st. 1 clause 2",
+                "čl. 49"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "first30": false,
+                  "transplant": false,
+                  "malignant": false,
+                  "workInjury": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "first30": false,
+                  "transplant": false,
+                  "malignant": false,
+                  "workInjury": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 9,
+                "features": {
+                  "first30": true,
+                  "transplant": false,
+                  "malignant": false,
+                  "workInjury": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0176",
+                  "status": "rejected",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 48 st. 1",
+                "čl. 49"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "first30": false,
+                  "transplant": false,
+                  "malignant": true,
+                  "workInjury": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "first30": false,
+                  "transplant": false,
+                  "malignant": true,
+                  "workInjury": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "first30": false,
+                  "transplant": false,
+                  "malignant": false,
+                  "workInjury": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4081",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "amendment"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 33 st. 1 clause 1",
+                "čl. 48 st. 1"
+              ],
+              "witness": {
+                "assignment": 10,
+                "features": {
+                  "first30": true,
+                  "transplant": false,
+                  "malignant": true,
+                  "workInjury": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "first30": true,
+                  "transplant": false,
+                  "malignant": false,
+                  "workInjury": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "first30": false,
+                  "transplant": false,
+                  "malignant": true,
+                  "workInjury": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "brcko-zzz-153",
+      "title": "Brčko Zakon o zdravstvenoj zaštiti čl. 153 st. 3: who bears the costs of a mandatory autopsy, by four of the ten cases of st. 2 (c, d, g, i)",
+      "module": "BihLaw.Discovery.BrckoZzz153",
+      "rules": 3,
+      "features": [
+        {
+          "field": "certifier",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 153 st. 2 tač. i"
+        },
+        {
+          "field": "unknownCause",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 153 st. 2 tač. c"
+        },
+        {
+          "field": "within24",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 153 st. 2 tač. d"
+        },
+        {
+          "field": "family",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 153 st. 2 tač. g"
+        }
+      ],
+      "assignments": 16,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 153 st. 3 tač. b",
+                "čl. 153 st. 3 tač. c"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "certifier": false,
+                  "unknownCause": false,
+                  "within24": true,
+                  "family": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "certifier": false,
+                  "unknownCause": false,
+                  "within24": true,
+                  "family": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "certifier": false,
+                  "unknownCause": false,
+                  "within24": false,
+                  "family": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 153 st. 3 tač. a",
+                "čl. 153 st. 3 tač. c"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "certifier": true,
+                  "unknownCause": false,
+                  "within24": false,
+                  "family": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "certifier": true,
+                  "unknownCause": false,
+                  "within24": false,
+                  "family": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "certifier": false,
+                  "unknownCause": false,
+                  "within24": false,
+                  "family": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 153 st. 3 tač. a",
+                "čl. 153 st. 3 tač. b"
+              ],
+              "witness": {
+                "assignment": 10,
+                "features": {
+                  "certifier": true,
+                  "unknownCause": false,
+                  "within24": true,
+                  "family": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "certifier": true,
+                  "unknownCause": false,
+                  "within24": false,
+                  "family": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "certifier": false,
+                  "unknownCause": false,
+                  "within24": true,
+                  "family": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4075",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-igre-odobrenje",
       "title": "FBiH Zakon o igrama na sreću čl. 8, 9, 10, 14, 19 and 48: the approval under which a game of chance is organised, by organiser (Lutrija BiH or another legal person) and kind of game (classic, tombola-bingo in closed premises, special)",
       "module": "BihLaw.Discovery.FbihIgreOdobrenje",

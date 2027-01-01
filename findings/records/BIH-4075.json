@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4075",
+  "title": "Costs of an autopsy after a death within 24 hours of admission that the health worker establishing the cause of death asked for: the health institution (Brčko Zakon o zdravstvenoj zaštiti čl. 153 st. 3 tač. b) vs the Department of Health (tač. a)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+      "article": "čl. 153 st. 3 tač. b",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "pod tačkom c), d), e) i f) zdravstvena ustanova"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+      "article": "čl. 153 st. 3 tač. a",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "pod tačkama b) i i) Odjeljenje"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+      "article": "čl. 153 st. 2 tač. d",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "ako smrt nastupi u roku od 24 sata od prijema lica u zdravstvenu ustanovu"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+      "article": "čl. 153 st. 2 tač. i",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "na zahtjev zdravstvenog radnika koji utvrđuje uzrok smrti"
+    }
+  ],
+  "explanation": "Candidate only, not formalized (MH-3115). Situation: a patient dies in hospital within 24 hours of admission, and the health worker who establishes the cause of death asks for an autopsy. That is case d) and case i) of st. 2 at once. St. 3 puts the costs of case d) on the health institution and those of case i) on the Department; each 'snosi' the costs, and the article knows no sharing. The cases cross: a death within 24 hours needs no such request, and the request can also concern a death at home or later, so neither rule is the special one. One act, one rank, no clause that orders the cases. Compare BIH-0170 (FBiH, rejected): there the overlap was 'cause not established' with the doctor's request, and the FBiH law obliges the doctor to ask for an autopsy in every such case, which made one case part of the other. The Brčko law has no such duty in čl. 151 to 153, and the case taken here is the death within 24 hours. The same overlap exists for case c) with i), and for c) and d) with g), h) or j), where st. 3 tač. c puts the costs on the applicant (the family, the investigating body, the treating health worker); the search is scripts/discovery/schedules/brcko-zzz-153.json. Doubts: (1) case i) may be read as meant only for autopsies that are not already mandatory on another ground; the text does not say so. (2) The opening words of st. 3 give way to a special regulation; none was found in corpus/. (3) Čl. 176 st. 1 tač. ii fines an institution that does not ask for an autopsy 'radi utvrđivanja tačnog uzroka smrti', which hints at a duty to ask, but only where the cause is unknown.",
+  "found_in": "MH-3115",
+  "found_at": "2027-01-01"
+}

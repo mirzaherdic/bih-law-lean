@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3115 · Brčko health care and health insurance laws read whole for every open technique: candidates BIH-4075 to 4081 (autopsy costs, expert bodies, diagnostics, appeals, mentally ill patients' refusal and file access, occupational cancer pay); fines within the misdemeanour law's limits; certify MH-3550, MH-3551
 - 2027-01-01 · MH-2951 · Searched the laws on free legal aid of Županija Posavska and Kanton 10 with their rulebooks: 8 candidates (BIH-4017 to 4024), three discovery schedules; certify MH-3536, MH-3537; BIH-4019 and 4020 (appeal periods) wait with BIH-0381
 - 2027-01-01 · MH-2999 · Searched the Tuzla law and decree on officials' property (22/21, 7/22) and the school protection decree (15/23) with every technique: six candidates, BIH-4039 to BIH-4044 (certify MH-3542, MH-3543); schedule tk-imovina-17, no overlap or gap.
 - 2027-01-01 · MH-3014 · Searched the four Brčko education laws with every technique, against the state framework laws and the state law on discrimination: 14 candidates (BIH-4082 to 4095), certify MH-3552 to MH-3554

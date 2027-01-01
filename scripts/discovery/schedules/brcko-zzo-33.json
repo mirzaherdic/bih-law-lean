@@ -1,0 +1,163 @@
+{
+ "act_dir": "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Zakon o zdravstvenom osiguranju Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 14/24",
+ "version": "19/20 (prečišćeni tekst) with 14/24 applied (corpus/)",
+ "id": "brcko-zzo-33",
+ "module": "BrckoZzo33",
+ "title": "Brčko Zakon o zdravstvenom osiguranju čl. 33 st. 1, 48 st. 1 and 49: who bears the salary compensation, by the part of the absence and its ground",
+ "situation": {
+  "name": "Absence",
+  "doc": "An insured employee temporarily prevented from work in the sense of čl. 32, during the first twelve months, by whether the day is one of the first thirty and by the ground."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "first30",
+   "kind": "bool",
+   "name": "do 30-tog dana privremene spriječenosti za rad",
+   "evidence": {
+    "article": "čl. 33 st. 1",
+    "quote": "do 30-tog dana privremene spriječenosti za rad"
+   }
+  },
+  {
+   "field": "transplant",
+   "kind": "bool",
+   "name": "transplantacija organa i tkiva u korist druge osobe",
+   "evidence": {
+    "article": "čl. 37 st. 2 tač. c",
+    "quote": "zbog transplantacije organa i živog tkiva u korist neke druge osobe"
+   }
+  },
+  {
+   "field": "malignant",
+   "kind": "bool",
+   "name": "maligno oboljenje čije je liječenje u toku",
+   "evidence": {
+    "article": "čl. 37 st. 2 tač. e",
+    "quote": "zbog malignog oboljenja, čije je liječenje u toku"
+   }
+  },
+  {
+   "field": "workInjury",
+   "kind": "bool",
+   "name": "povreda na radu ili profesionalno oboljenje",
+   "evidence": {
+    "article": "čl. 49",
+    "quote": "zbog povrede na radu ili profesionalnog oboljenja"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Payer",
+  "doc": "from whose funds the compensation is paid",
+  "values": [
+   {
+    "ctor": "employer",
+    "label": "na teret poslodavca",
+    "spellings": [
+     "na teret poslodavca",
+     "iz svojih sredstava"
+    ]
+   },
+   {
+    "ctor": "fund",
+    "label": "na teret Fonda",
+    "spellings": [
+     "na teret Fonda",
+     "na teret sredstava Fonda"
+    ]
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every absence of čl. 32 within the first twelve months",
+  "evidence": {
+   "article": "čl. 33 st. 1",
+   "quote": "Naknada plate u slučajevima iz člana 32 ovog zakona"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 33 st. 1 clause 1",
+   "norm": "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine#cl-33-1",
+   "given": [
+    [
+     "first30",
+     true,
+     "do 30-tog dana"
+    ]
+   ],
+   "when": [],
+   "out": "employer",
+   "evidence": "Naknada plate u slučajevima iz člana 32 ovog zakona, osiguraniku pripada i isplaćuje se na teret poslodavca do 30-tog dana privremene spriječenosti za rad"
+  },
+  {
+   "cite": "čl. 33 st. 1 clause 2",
+   "norm": "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine#cl-33-1",
+   "given": [
+    [
+     "first30",
+     false,
+     "dalje"
+    ]
+   ],
+   "when": [],
+   "out": "fund",
+   "evidence": "dalje na teret Fonda zdravstvenog osiguranja"
+  },
+  {
+   "cite": "čl. 48 st. 1",
+   "norm": "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine#cl-48-1",
+   "given": [
+    [
+     "transplant",
+     true,
+     "tačka c)"
+    ]
+   ],
+   "when": [],
+   "out": "fund",
+   "evidence": "Naknada plate u vezi sa korištenjem zdravstvene zaštite iz člana 37, stav 2, tačka c) i tačka e) ovog zakona obračunava se i isplaćuje osiguraniku na teret sredstava Fonda zdravstvenog osiguranja, od prvog dana korištenja prava.",
+   "or": [
+    {
+     "given": [
+      [
+       "malignant",
+       true,
+       "tačka e)"
+      ]
+     ],
+     "when": [],
+     "evidence": "Naknada plate u vezi sa korištenjem zdravstvene zaštite iz člana 37, stav 2, tačka c) i tačka e) ovog zakona obračunava se i isplaćuje osiguraniku na teret sredstava Fonda zdravstvenog osiguranja, od prvog dana korištenja prava."
+    }
+   ]
+  },
+  {
+   "cite": "čl. 49",
+   "norm": "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine#cl-49",
+   "given": [
+    [
+     "workInjury",
+     true,
+     "zbog povrede na radu ili profesionalnog oboljenja"
+    ]
+   ],
+   "when": [],
+   "out": "employer",
+   "evidence": "Naknadu plate zbog povrede na radu ili profesionalnog oboljenja obračunava i isplaćuje u skladu sa članom 37 stav 2 ovog zakona pravno/fizičko lice kod koga je osiguranik zaposlen, iz svojih sredstava."
+  }
+ ],
+ "readings": [
+  "'A dalje' in čl. 33 st. 1 is every day after the thirtieth; the twelve-month end of the same sentence is outside the situation type.",
+  "Čl. 48 st. 1 takes over two grounds of čl. 37 st. 2 by reference; tač. e was added to both articles by 14/24."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

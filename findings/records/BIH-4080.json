@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4080",
+  "title": "A patient's inspection of their own medical file on treatment for a mental disorder: every patient's right (Brčko Zakon o zdravstvenoj zaštiti čl. 41 st. 1) vs a file available exclusively to the court (Zakon o zaštiti lica s mentalnim poremećajima čl. 14 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+      "article": "čl. 41 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Pacijent ima pravo uvida u svoju medicinsku dokumentaciju i može postavljati pitanja o sadržaju dokumentacije."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zaštiti lica s mentalnim poremećajima",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/06",
+      "article": "čl. 14 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem/000%2012-06%20Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem.pdf",
+      "quote": "Ljekarska dokumentacija o liječenju lica s mentalnim poremećajima dostupna je isključivo sudu za potrebe postupka koji je u toku."
+    }
+  ],
+  "explanation": "Candidate only, not formalized (MH-3115). Situation: a person treated for a mental disorder asks the health institution to see their own medical file; no court proceedings are pending. The health care law gives every patient that right and fines the institution that denies it (čl. 176 st. 1 tač. p). The law on persons with mental disorders makes the file available 'isključivo sudu' and fines whoever handles it otherwise (čl. 41 tač. f). The older rule is narrower (files on the treatment of mental disorders), the later law (in force 11 November 2011) is general, so lex specialis and lex posterior point opposite ways. Doubts: (1) čl. 14 st. 1 may be read as a rule on third persons only, since st. 4 deals with giving data to authorities and čl. 8 st. 1 tač. c and d have the patient told of the treatment; but it says 'isključivo'. (2) State data protection law gives a right of access to one's own data and was not compared here.",
+  "found_in": "MH-3115",
+  "found_at": "2027-01-01"
+}
