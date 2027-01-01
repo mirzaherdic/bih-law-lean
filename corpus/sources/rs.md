@@ -11,6 +11,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/rs--insolvency.md`: bankruptcy and liquidation.
 `corpus/sources/rs--health-and-pensions.md`: health insurance, pensions and social protection.
 `corpus/sources/rs--health-professions.md`: pharmacy, health documentation, health chambers, narcotic drugs, medicines.
+`corpus/sources/rs--payments.md`: payment services, electronic money, internal payments, interbank fees (the laws on banks and the Agency's bylaws: `rs--finance.md`).
 `corpus/sources/rs--infectious-diseases-transplantation-and-reproduction.md`: infectious diseases, infertility treatment, transplantation, transfusion, abortion.
 `corpus/sources/rs--tobacco-and-spas.md`: smoking in public places, tobacco advertising, tobacco and minors, spas.
 `corpus/sources/rs--health-institutions-and-records.md`: conditions for starting work, certification, IZIS, nomenclature, community care, laboratory samples; public health, medicines, assisted reproduction and mental health (MH-3101).

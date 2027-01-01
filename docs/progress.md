@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3143 · RS laws on payment services (67/26, in force 1 January 2027), electronic money (1/24, 67/26), internal payments (52/12 to 67/26) and interbank fees (38/22) ingested; no lint entry; extraction and search filed
 - 2027-01-01 · MH-3163 · Norms of five RS acts on higher education extracted: 42/24 on the Agency (258), 33/14 on titles (70), the Agency's rulebooks on accreditation (201), initial accreditation (87) and recognition (61); the repealed 67/20 left out with the reason (42/24 čl. 60)
 - 2027-01-01 · MH-3158 · RS Banking Agency, risks, capital assessment, supervision and groups: 21 decisions ingested, 10 of them with 15 amending decisions applied (8 scans transcribed); liquidity risk, supervisory review, credit documentation and the temporary measures left to MH-3457. Extraction MH-3455, MH-3456; search MH-3458.
 - 2027-01-01 · MH-3149 · FBiH laws on users of financial services (31/14, 59/26), microcredit organisations (59/06, 59/26) and leasing (85/08 to 36/26) ingested, 232 articles, no other amendment in the act lists; two lint entries; norms MH-3447, search MH-3448

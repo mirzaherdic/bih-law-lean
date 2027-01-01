@@ -6,6 +6,7 @@ Each section names its acts' directories under `corpus/`.
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/notes/rs--finance.md`: taxes, contributions, companies, insolvency, state aid and free zones.
+`corpus/notes/rs--payments.md`: payment services, electronic money, internal payments, interbank fees.
 `corpus/notes/rs--administration.md`: administrative disputes, courts and constitutional review, access to information.
 `corpus/notes/rs--civil-procedure.md`: the law on civil procedure.
 `corpus/notes/rs--constitution-and-elections.md`: election law, referendum, immunity, party financing.

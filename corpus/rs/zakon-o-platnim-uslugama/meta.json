@@ -1,0 +1,50 @@
+{
+  "title": "Закон о платним услугама",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 67/26",
+  "source_urls": [
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/ci/Zak%20o%20pl%20usl.zip",
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/ci/Zak%20o%20pl%20usl_0.zip"
+  ],
+  "fetched_at": "2027-01-01T16:15:48Z",
+  "consolidated": true,
+  "articles": 179,
+  "published": {
+    "issue": "67/26",
+    "date": "2026-07-21",
+    "source": "act list of Službeni glasnik Republike Srpske 67/26 on online.slglasnik.org (gazette_toc.py, MH-3143)"
+  },
+  "notes": [
+    "As adopted by the National Assembly on 9 July 2026 and posted on its site (Cyrillic Word file, published as 67/26 on 21 July 2026); no word differs from the Assembly's Latin file. No gazette page was found, so the text was not compared with the gazette's print.",
+    "In force from 1 January 2027 (čl. 179); the law names no other day of application. Banks have nine months from that day to align their business and general acts (čl. 176); the minister and the Agency have six months to issue the bylaws (čl. 177). It ends the Zakon o platnim transakcijama 12/01 (čl. 178 st. 1); that law's bylaws stay in force until the new ones are issued (čl. 178 st. 2).",
+    "As printed: GLAVA XII (čl. 169 to 175) stands before GLAVA XI (čl. 176 to 179); čl. 103 numbers its only paragraph '(1)'; čl. 4 and čl. 6 number the lower level of their lists '1.', '2.'.",
+    "Four lines of čl. 6 st. 1 that the Word file breaks inside a sentence are joined. Latin letters typed inside three Cyrillic words are read as Cyrillic.",
+    "Act lists of Službeni glasnik Republike Srpske 2012 to 2026 (to issue 126/26): no other law amends this one. Issues that list no act and are not conclusive: 2012/050, 080, 108, 2014/039, 105, 2016/075, 099, 2018/055, 110, 2020/113, 2021/003, 2022/116, 2024/074, 104."
+  ],
+  "consolidation": {
+    "status": "as_published",
+    "by": "National Assembly of Republika Srpska",
+    "by_bs": "Narodna skupština Republike Srpske",
+    "evidence": "no other law amends this one"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2027-01-01",
+      "evidence": "text",
+      "article": "čl. 179",
+      "words": "Овај закон се објављује у „Службеном гласнику Републике Српске“, а ступа на снагу 1. јануара 2027. године."
+    },
+    "applies_from": {
+      "date": "2027-01-01",
+      "evidence": "text",
+      "article": "čl. 179",
+      "words": "Овај закон се објављује у „Службеном гласнику Републике Српске“, а ступа на снагу 1. јануара 2027. године.",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službeni glasnik Republike Srpske 2026 to issue 126/26 (gazette_toc.py --gazette rs, patterns 'PLATN', 'PLACANJ', read 2027-01-01, MH-3143) list no act amending or repealing it"
+    },
+    "issue": "MH-3143"
+  }
+}
