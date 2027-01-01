@@ -12,9 +12,9 @@ Acts: 1614 (1132 with extracted norms). Techniques: 10. Pairs: 16140.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 24 | 482 | 323 | 311 | 4 | 0 | 0 | 470 | 1140 |
-| finite_case | 18 | 482 | 377 | 234 | 13 | 119 | 331 | 40 | 1111 |
-| threshold_grid | 32 | 482 | 391 | 245 | 45 | 175 | 223 | 21 | 1150 |
+| semantic | 24 | 482 | 323 | 309 | 4 | 0 | 0 | 472 | 1138 |
+| finite_case | 18 | 482 | 377 | 234 | 15 | 119 | 331 | 38 | 1111 |
+| threshold_grid | 32 | 482 | 391 | 245 | 47 | 175 | 223 | 19 | 1150 |
 | dead_rule | 23 | 482 | 269 | 289 | 0 | 0 | 10 | 541 | 1063 |
 | impossible_duty | 24 | 482 | 269 | 300 | 0 | 0 | 11 | 528 | 1075 |
 | definition_defect | 22 | 0 | 753 | 95 | 0 | 0 | 116 | 628 | 870 |
@@ -36,7 +36,7 @@ Acts: 1614 (1132 with extracted norms). Techniques: 10. Pairs: 16140.
 | health | 17 | 592 | 193 | 169 | 4 | 29 | 145 | 171 | 971 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 40 | 80 | 74 | 0 | 8 | 38 | 52 | 202 |
-| other | 113 | 1896 | 2433 | 1048 | 20 | 225 | 1263 | 1752 | 5490 |
+| other | 113 | 1896 | 2433 | 1046 | 24 | 225 | 1263 | 1750 | 5488 |
 | pensions | 0 | 168 | 41 | 42 | 0 | 20 | 15 | 14 | 251 |
 | procurement | 0 | 16 | 62 | 141 | 0 | 15 | 35 | 71 | 219 |
 | property | 15 | 0 | 76 | 119 | 4 | 23 | 60 | 93 | 210 |
@@ -47,7 +47,7 @@ Acts: 1614 (1132 with extracted norms). Techniques: 10. Pairs: 16140.
 
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| brcko | 22 | 88 | 218 | 134 | 2 | 26 | 70 | 170 | 462 |
+| brcko | 22 | 88 | 218 | 133 | 4 | 26 | 70 | 169 | 461 |
 | canton-10 | 7 | 160 | 70 | 56 | 8 | 14 | 81 | 114 | 293 |
 | canton-bosansko-podrinjski | 3 | 16 | 73 | 57 | 8 | 11 | 53 | 79 | 149 |
 | canton-hercegovacko-neretvanski | 9 | 72 | 51 | 36 | 1 | 17 | 57 | 67 | 168 |
@@ -59,7 +59,7 @@ Acts: 1614 (1132 with extracted norms). Techniques: 10. Pairs: 16140.
 | canton-zapadnohercegovacki | 19 | 280 | 76 | 95 | 2 | 33 | 134 | 161 | 470 |
 | canton-zenicko-dobojski | 3 | 16 | 64 | 41 | 8 | 17 | 53 | 118 | 124 |
 | fbih | 70 | 960 | 759 | 601 | 13 | 122 | 496 | 719 | 2390 |
-| rs | 14 | 1232 | 838 | 518 | 2 | 61 | 289 | 276 | 2602 |
+| rs | 14 | 1232 | 838 | 517 | 4 | 61 | 289 | 275 | 2601 |
 | state | 62 | 616 | 1180 | 559 | 2 | 119 | 569 | 723 | 2417 |
 
 ## Acts with recorded analysis
@@ -106,7 +106,7 @@ Acts: 1614 (1132 with extracted norms). Techniques: 10. Pairs: 16140.
 | `brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine` | partial | searched | unsupported | searched | partial | searched | searched | searched | not_applicable | pending |
 | `brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | stale |
 | `brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima` | limited | pending | pending | searched | searched | searched | searched | partial | not_applicable | unsupported |
-| `brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine` | partial | searched | searched | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine` | searched | limited | limited | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
 | `brcko/zakon-o-zastiti-od-klevete-brcko-distrikta-bosne-i-hercegovine` | searched | unsupported | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -727,7 +727,7 @@ Acts: 1614 (1132 with extracted norms). Techniques: 10. Pairs: 16140.
 | `rs/zakon-o-ustavnom-sudu-republike-srpske` | partial | unsupported | unsupported | searched | searched | partial | partial | partial | not_applicable | pending |
 | `rs/zakon-o-vanparnicnom-postupku` | limited | partial | pending | searched | searched | searched | searched | partial | not_applicable | unsupported |
 | `rs/zakon-o-visokom-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
-| `rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku` | partial | searched | searched | searched | searched | searched | searched | searched | not_applicable | pending |
+| `rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku` | searched | limited | limited | searched | searched | searched | searched | searched | not_applicable | pending |
 | `rs/zakon-o-zastiti-na-radu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `rs/zakon-o-zastiti-od-klevete` | searched | unsupported | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `rs/zakon-o-zdravstvenoj-zastiti` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -1233,6 +1233,7 @@ Acts: 1614 (1132 with extracted norms). Techniques: 10. Pairs: 16140.
 - `documentation/screening/mh-2713.json (MH-2713)`
 - `documentation/screening/mh-2714.json (MH-2714)`
 - `documentation/screening/mh-2715.json (MH-2715)`
+- `documentation/screening/mh-2830.json (MH-2830)`
 - `documentation/screening/mh-2878.json (MH-2878)`
 - `documentation/screening/mh-3020.json (MH-3020)`
 - `documentation/screening/mh-3021.json (MH-3021)`
@@ -1346,4 +1347,4 @@ Acts: 1614 (1132 with extracted norms). Techniques: 10. Pairs: 16140.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3364.
+Findings named by `searched` entries (new or related): 3365.

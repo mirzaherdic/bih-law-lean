@@ -80,7 +80,7 @@ Certify issue: see section 6. "FBiH" names the twin and its status when this sea
 | BIH-3676 | BIH-3677 | čl. 155 st. 1, 152 st. 1 a vs 154: visits withdrawn | 2161 k |
 | BIH-3678 | BIH-3679 | čl. 175 st. 3 vs 31 st. 1: one negation too many | 2162 k |
 | BIH-3680 | none: sentence deleted | čl. 82 st. 1: who appoints the special guardian | none: 'predlaže' |
-| none: čl. 15 has no such rule | BIH-3681 | čl. 15 st. 2 with 79 st. 2 vs courts law čl. 30 | 2285 k |
+| none: čl. 15 has no such rule | BIH-3681 (rejected in MH-2830: duplicate of BIH-3612) | čl. 15 st. 2 with 79 st. 2 vs courts law čl. 30 | 2285 k |
 
 ## 3. Compared and dropped
 

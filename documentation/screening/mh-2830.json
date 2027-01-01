@@ -1,0 +1,297 @@
+{
+ "issue": "MH-2830",
+ "kind": "sweep",
+ "title": "Brčko and RS laws on children and juveniles in criminal proceedings, and the Brčko criminal code, against the laws on criminal procedure and on the execution of sanctions of the same legal order",
+ "date": "2027-01-01",
+ "acts": [
+  {
+   "dir": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "040ba36f6619e42a913e3da0201f46b6113a6473a8c5da555bf17b3b9efa7cf9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "fdf7e818d85ba072af97d83f3ff62d3f22e82a5280834356ea10b7acbf7fd630",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+   "fingerprint": "ff836de6e5df66743890f164b0ee0c3ce2974ca7da29791833a255709f304dc8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "2fec164e6635ffe182e24a0038b22fcde8463a9f7a310e4661b6226b711f969d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-krivicnom-postupku-republike-srpske",
+   "fingerprint": "65cf423dcfc6f1b6bb68ca6b06d26bcf8b51f24e2da48ece0836e0c23be9e148",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine",
+   "fingerprint": "48f8885f85d03e12ec5c53ee2d204ee5f23fc7876075366d2b29b239a45f83c6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+   "fingerprint": "929e34cff27bba5b767348f5d4638ba66aca7fb2f4b6711c0884036b9ea78e1c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "M and R against the Brčko and RS laws on criminal procedure and on the enforcement of sanctions"
+    ],
+    "note": "Read side by side with the FBiH searches MH-1301 and MH-1317 as a map. Every difference is settled by čl. 11, 72, 161 and 178 of M and R, which apply the other laws only where they do not provide otherwise, or both rules can be met; row by row in the leads file.",
+    "acts": [
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2830-brcko-rs-juvenile-code-procedure-execution.md"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "K čl. 3–20, 25, 41–78, 110–149, 182–186, 336–350, 384–392 against the Brčko laws on criminal procedure and on the execution of sanctions"
+    ],
+    "note": "Read with MH-1298, 1305, 1317 and 1336 as a map; the twins of BIH-2170, 2171 and 2172 were rejected in the Federation and are dropped here. What MH-2623 compared is not repeated.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2830-brcko-rs-juvenile-code-procedure-execution.md"
+    ],
+    "findings": [
+     "BIH-3998"
+    ],
+    "related": [
+     "BIH-2170",
+     "BIH-2171",
+     "BIH-2172"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the provisions on children, juveniles and educational measures; RS procedure law čl. 46a–46k, 147, 148, 350–357, 383–383ž; RS execution law čl. 14–16, 25, 78–82, 92, 131, 135, 152–162, 186–190, 222–227a, 241"
+    ],
+    "note": "The RS side of the comparison with R.",
+    "acts": [
+     "rs/zakon-o-krivicnom-postupku-republike-srpske",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2830-brcko-rs-juvenile-code-procedure-execution.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "comparisons across two acts"
+    ],
+    "note": "A schedule takes one act. Kinds of measure, institution and applicant were compared by reading (leads file, sections 3 and 4).",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+     "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-krivicnom-postupku-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "comparisons across two acts"
+    ],
+    "note": "A schedule takes one act. Ages, lengths of postponement, review periods, food and group size were compared by reading (leads file, section 3).",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+     "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-krivicnom-postupku-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "M, R and K as far as the procedure and execution laws could empty a condition"
+    ],
+    "note": "Read. No case is emptied. ZB čl. 84 st. 4 d) and 117 c) cite offences of K that 14/24 deleted and wrote anew: wrong references, as MH-1298 treated them.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+     "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-krivicnom-postupku-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2830-brcko-rs-juvenile-code-procedure-execution.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "duties of M, R and K together with the procedure and execution laws"
+    ],
+    "note": "Read. Each can be met. Separate institutions for juveniles (R čl. 175) that do not exist are a fact, not a second norm.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+     "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-krivicnom-postupku-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2830-brcko-rs-juvenile-code-procedure-execution.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "definitions and short names of the seven acts"
+    ],
+    "note": "Run in three groups (code and juvenile laws; procedure laws; execution laws). The circles are short names that name themselves. Each act fixes its terms for itself; M and R have their own 'dijete' and 'maloljetnik' (BIH-3667).",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+     "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-krivicnom-postupku-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine corpus/brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine corpus/rs/zakon-o-krivicnom-postupku-republike-srpske",
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine corpus/rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "matters M, R and K leave to the procedure and execution laws"
+    ],
+    "note": "Read. M and R čl. 11 and the Brčko execution law čl. 78 send what they do not regulate to another law.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+     "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-krivicnom-postupku-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2830-brcko-rs-juvenile-code-procedure-execution.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "dates of the provisions compared"
+    ],
+    "note": "Read. R čl. 11 was enacted again by 68/20; the later amendments of the RS procedure law (15/21) and execution law (55/23, 29/26) claim no priority over it. For K čl. 13 and ZB čl. 210 the consolidated texts show no later one.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+     "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-krivicnom-postupku-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2830-brcko-rs-juvenile-code-procedure-execution.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the pairs compared"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+     "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-krivicnom-postupku-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2830-brcko-rs-juvenile-code-procedure-execution.md"
+    ]
+   }
+  ]
+ }
+}

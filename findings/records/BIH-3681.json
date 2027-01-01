@@ -3,7 +3,7 @@
   "title": "First-instance court for a juvenile tried together with an adult: the basic court, as in any criminal proceedings against a juvenile (RS courts law čl. 30 item a 4) vs the second-instance court (RS law on children and juveniles in criminal proceedings čl. 15 st. 2 with čl. 79 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -66,5 +66,6 @@
   "lean": {
     "module": "BihLaw.Findings.Bih3681",
     "theorem": "BihLaw.Findings.Bih3681.conflict"
-  }
+  },
+  "rejected_reason": "Duplicate of BIH-3612: the same provisions (RS law on courts čl. 30 vs RS law on juveniles čl. 15 st. 2 with čl. 79 st. 2), the same situation and the same claim, recorded in parallel by MH-2347 and MH-2348. BIH-3612 stays the candidate and carries what this record added (MH-2830). The rejection says nothing against the conflict: the two Lean modules stand and agree with those of BIH-3612."
 }
