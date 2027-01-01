@@ -1,10 +1,29 @@
 # Sources: Županija Posavska: education laws and bylaws to ingest
 
-Part of `corpus/sources/canton-posavski.md`, which names the other parts and holds the records of the education laws already ingested.
+Part of `corpus/sources/canton-posavski.md`, which names the other parts and holds the records of the education laws ingested by MH-157 and MH-528.
+
+## Županija Posavska: education inspection, recognition, textbooks, research (MH-3197)
+
+Recipe: `scripts/corpus/zp_education_other.py` (edits in `scripts/corpus/amendments/canton-posavski-*.json`, notes in `zp_education_other_notes.py`). Whole issues from the Government's Proton Drive share of the gazette; file names and SHA-256 in each `meta.json`, `source_files`. Read 2027-01-01.
+
+| Act | Base | Amendments applied | Status |
+|---|---|---|---|
+| Zakon o prosvjetnoj inspekciji | 5/01 (from p. 133; Word file; in force 14. 6. 2001) | none | **Ingested**, 39 articles |
+| Zakon o priznavanju inozemnih obrazovnih kvalifikacija | 8/17 (from p. 697; in force 12. 10. 2017) | none | **Ingested**, 40 articles |
+| Zakon o udžbenicima i drugim nastavnim sredstvima za osnovne i srednje škole u Županiji Posavskoj | 1/10 (from p. 29; in force 26. 2. 2010) | 7/24 (pp. 348–349; in force 1. 6. 2024) | **Ingested**, 33 articles, 22 edits |
+| Zakon o znanstvenoistraživačkoj djelatnosti | 17/25 (from p. 1045; in force 28. 12. 2025) | none | **Ingested**, 40 articles |
+| Udžbenički standard (the Ministry) | 9/24 (from p. 472; in force 11. 7. 2024) | 7/25, 3/26 (p. 155), both on čl. 11 st. 1 | **Ingested**, 16 articles, 2 edits |
+| Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava | 7/98, 2/08 | – | Not ingested: ended by 8/17 čl. 35 |
+
+- **Amendment check**: the yearly registers in the share (1998–2010, 2015, 2018–2025) and the text of 18/25, 19/25 and 1/26 to 15/26 searched for the titles; for 2011–2014, 2016 and 2017 the search of every issue in MH-3011 is relied on. Nothing else found. Two decisions of 2026 (9/26, 10/26) cite the textbook law as '11/10, 7/24', a misprint of 1/10.
+- **Not compared**: page images; the text rests on the PDFs' text layer and the Word file.
+- **Rulebooks the research law orders** (čl. 20 st. 8, 31 st. 1, 39): not in the issues to 15/26 under its title; the term is two years from 28. 12. 2025.
+- **Norms**: MH-3525.
+- **Not read**: the general Zakon o inspekcijama 9/13 and the bylaws in the survey below.
 
 ## Education laws and bylaws not yet in the corpus (MH-3011)
 
-Searched on 2026-12-29. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses; the acts below are **not in the corpus** and may not be cited until ingested.
+Searched on 2026-12-29. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses; the acts below are **not in the corpus** and may not be cited until ingested, except the four education laws and the textbook standard, ingested by MH-3197 (section above).
 
 **Basis.** The text of every issue of Narodne novine Županije Posavske from 1996 to 14/26 in the Government's Proton share (414 texts; how to fetch them: `corpus/SOURCES.md`), searched for law titles and for the enacting clauses of education bylaws. All acts below have a text layer or are Word files.
 

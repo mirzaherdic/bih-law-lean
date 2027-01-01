@@ -1,0 +1,43 @@
+{
+  "title": "Udžbenički standard",
+  "jurisdiction": "canton-posavski",
+  "rank": "bylaw",
+  "gazette": "Narodne novine Županije Posavske 9/24, 7/25, 3/26",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2027-01-01T21:35:01Z",
+  "consolidated": false,
+  "articles": 16,
+  "published": {
+    "issue": "9/24",
+    "date": "2024-07-10",
+    "source": "the issue's masthead ('Godina 29 Broj 9 Orašje, 10. srpnja 2024. godine')"
+  },
+  "source_files": {
+    "9/24": {
+      "folder": "2024",
+      "name": "Narodne novine ŽP br. 9.pdf",
+      "sha256": "4183552eff720df5228f7f3eb839fff733770c2de449ee5a59f4fc22a2c4431b"
+    },
+    "7/25": {
+      "folder": "2025",
+      "name": "Narodne novine ŽP br. 7.pdf",
+      "sha256": "bd4a0d91b1deee234ad8e35a257ba66ae2fa370619e6abd0541f58e24e536c6f"
+    },
+    "3/26": {
+      "folder": "2026",
+      "name": "Narodne novine ŽP br. 3.pdf",
+      "sha256": "0dc4864de80a46fb807440cbf6b68d268e6aab5199b5d69461fd5b1d8db86684"
+    }
+  },
+  "notes": [
+    "Source: whole issues of Narodne novine Županije Posavske in the Government's Proton Drive share, read 2027-01-01 (names and SHA-256 in source_files). 5/01 is a Word file, the others PDFs with a text layer. Text layer and Word text only, no page images compared.",
+    "Base 9/24 of 10. 7. 2024 (from p. 472; the Ministry, Broj: 06-02-801-2/24 of 28. 6. 2024; in force 11. 7. 2024, čl. 16), made under čl. 8 st. (5) of the textbook law. Amendments 7/25 of 9. 6. 2025 (Broj: 06-02-658/25; in force on adoption, 30. 5. 2025) and 3/26 of 6. 3. 2026 (p. 155; Broj: 06-02-112/26; in force on adoption, 4. 2. 2026), both on čl. 11 st. (1), applied by scripts/corpus/amendments/canton-posavski-udzbenicki-standard.json. No consolidated text.",
+    "Amendment check (2027-01-01): the yearly registers in the share (1998 to 2010, 2015, 2018 to 2025) and the text of issues 18/25, 19/25 and 1/26 to 15/26, the last in the share, were searched for the act's title; for the years without a register (2011 to 2014, 2016, 2017) the search of every issue made in MH-3011 (2026-12-29) is relied on. Nothing beyond the issues named here. Judgments published only in Službene novine FBiH were not searched.",
+    "The act has no kind in its title; čl. 1 calls it a 'provedbeni propis'. Čl. 15 st. (1): the legend 'm – …' of the formula is a line of the paragraph.",
+    "Hyphens at line ends were kept (compounds): edukacijsko-rehabilitacijskim, odgojno-obrazovni, odgojno-obrazovnim, odgojno-obrazovnoga.",
+    "Edits applied: 2."
+  ]
+}

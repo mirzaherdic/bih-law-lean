@@ -178,3 +178,4 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | BPK Goražde: Prilog broj 1 of the primary education standards (MH-3185) | canton-bosansko-podrinjski--education |
 | SBK: textbook standard, pedagogical standards, criteria on redundant teachers (MH-3190) | canton-srednjobosanski--school-standards |
 | SBK: higher education and adult education bylaws (MH-3192) | canton-srednjobosanski--higher-education |
+| Županija Posavska: education inspection, recognition, textbooks, research (MH-3197) | canton-posavski--education |
