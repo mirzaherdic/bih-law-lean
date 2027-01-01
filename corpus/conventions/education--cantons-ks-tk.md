@@ -168,6 +168,16 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   `Register of research subjects (Registar naučnoistraživačkih subjekata)` for what the book contains and looks like (one `definition` per
   column). The form is the entry `Prilog`, one paragraph per row, with one norm. Keys `count_leaves`, `count_pages`, `font_size_*`.
 
+- Kanton Sarajevo rulebooks on pupils (MH-3177: discipline 33/24, records of behaviour 33/24, discrimination 8/25, inclusive education 37/25; text in
+  `scripts/corpus/ks_pupils_rulebooks_norms/`) use the school law's addressees (MH-220) and add `school (professional service; stručna služba škole)`, `school
+  (Professional Team for Inclusion; …)` with its `(coordinator …)`, `Mobile Professional Team (Mobilni stručni tim)`, a member as `…: psychologist (psiholog)`, `Mobile
+  Professional Team of the centres (…)`, `school (working body for a case of discrimination; radno tijelo)`, `participant in education (…)`, `assistant in the hospital school (…)`.
+  Forms of discrimination are one `definition` per item, as in `equality.md`, the ground ('lično svojstvo ili pripadnost') a condition; the ban on reprisals is a `prohibition`.
+  'IPP' is the individual support plan (plan podrške) in the discipline rulebook and the individually adapted programme (prilagođeni program) in the one on inclusion: two things.
+  A described indicator (Prilog 2 of the records) is one `definition`, its number in `action`. The instructions for filling in a form are the entry `Uputa`, `#uputa`. Value keys:
+  `absence_hours_min` / `_max`, `absence_days`, `absence_working_days_max`, `absence_days_max_half_year` / `_year`, `retention_school_years`, `retention_school_years_primary`, `count_per_half_year_min`,
+  `count_per_month`, `period_days_min` / `_max`, `period_months_min`, `days_per_week`.
+
 - The Kanton Sarajevo norms for higher education and the law on co-financing state institutions (MH-3174: Normativi i standardi 41/26; Zakon 17/24; text in
   `scripts/corpus/ks_higher_education_norms.txt`) follow MH-220, with `Norms and standards (Normativi i standardi)` for what the act itself does, `academic staff member (teacher; nastavnik)`, `research
   staff member (…)`, `professional staff in teaching and research (stručno osoblje)`, `non-teaching staff (nenastavno osoblje)`, `library (…)`, `member unit (head; rukovodilac članice)`. The

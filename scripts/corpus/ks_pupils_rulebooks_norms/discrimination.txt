@@ -1,0 +1,152 @@
+# Pravilnik o prepoznavanju, prevenciji i zaštiti od diskriminacije (MH-3177). Format: ks_pupils_rulebooks_norms.py.
+1 | d | RB | sets detailed criteria for recognising, preventing and protecting from discrimination in education in primary and secondary schools, in line with the Guidelines for recognising discrimination in education in BiH and the law on the prohibition of discrimination (59/09, 66/16) | r: ZZD
+2/1 | d | RB | discrimination (diskriminacija): every different treatment, including every exclusion, restriction or preference, on real or presumed grounds, towards a person or group and those related or otherwise connected to them, because of race, skin colour, language, religion, ethnic affiliation, disability, age, national or social origin, connection with a national minority, political or other conviction, property, membership of a trade union or other association, education, social position and sex, sexual orientation, gender identity, sex characteristics, and every other circumstance | c: its purpose or effect is to prevent or endanger the recognition, enjoyment or exercise, on an equal footing, of rights and freedoms in any area of life
+2/2 | d | RB | the acts of items a) to h) are in particular discrimination in education | q: ^
+2/2/a | d | RB | (discrimination) denying the right to primary and secondary education on equal conditions
+2/2/b | d | RB | (discrimination) hindering or preventing the enrolment of a person or group in a primary or secondary school | c: GROUND
+2/2/c | d | RB | (discrimination) excluding a person or group from the education system | c: GROUND
+2/2/d | d | RB | (discrimination) hindering or denying a person or group the following of classes and participation in other educational activities | c: GROUND
+2/2/e | d | RB | (discrimination) discriminating against a pupil for using any official language of BiH in speech and writing
+2/2/f | d | RB | (discrimination) sorting a participant in education on the basis of a personal characteristic or affiliation
+2/2/g | d | RB | (discrimination) abusing a participant in education | c: GROUND
+2/2/h | d | RB | (discrimination) making an unjustified difference or treating a participant in education unequally in another way
+3 | d | RB | terms in the feminine or masculine gender include both genders
+4 | d | RB | direct discrimination (neposredna diskriminacija): every different treatment, or act or omission, in education by which a person or group is, was or could be put in a less favourable position than another person or group in similar situations, in particular in the cases of items a) to c) | c: GROUND | q: ^ | r: ZZD čl. 3 st. 1
+4//a | d | RB | (direct discrimination) a teacher or other employee discriminates in or in connection with education
+4//b | d | RB | (direct discrimination) a school organ or body discriminates in or in connection with education
+4//c | d | RB | (direct discrimination) discrimination is committed directly in other ways in or in connection with education
+5 | d | RB | indirect discrimination (posredna diskriminacija): every situation in which an apparently neutral provision, criterion or practice in education has or would have the effect of putting a person or group in an unfavourable or less favourable position than another | c: GROUND | r: ZZD čl. 3 st. 2
+6 | d | RB | harassment and degrading treatment (uznemiravanje i ponižavajuće postupanje) in or in connection with education is discrimination where treatment connected with the grounds of čl. 2 has the purpose or effect of violating dignity and creating an intimidating, hostile, degrading, humiliating or offensive environment, in particular as in items a) to e) | c: GROUND | q: ^ | r: 2; ZZD čl. 4 st. 1
+6//a | d | RB | (harassment) using derogatory names, nicknames, prejudices and stereotypes that offend the dignity of a person or group | c: GROUND
+6//b | d | RB | (harassment) exposing to ridicule the achievements of a participant in education | c: GROUND
+6//c | d | RB | (harassment) exposing to ridicule for physical appearance, social origin, connection with a national minority, gender, sex or any other personal characteristic or affiliation
+6//d | d | RB | (harassment) publicly humiliating and threatening a participant in education with inappropriate sanctions
+6//e | d | RB | (harassment) different treatment contrary to the Constitution and the law that leads to harassment or degrading treatment of a participant in education
+7 | d | RB | segregation (segregacija), an especially serious form of discrimination, exists where a person or group is unjustifiably separated from others in or in connection with education on the basis of a personal characteristic or affiliation and one of the grounds of čl. 2, in particular as in items a) and b) | q: ^ | r: 2; ZZD čl. 4 st. 4
+7//a | d | RB | (segregation) at enrolment in a primary or secondary school
+7//b | d | RB | (segregation) forming separate classes based on pupils' social, ethnic or economic status, affiliation to a minority group, lack of knowledge of the language of instruction, or other reasons contrary to the law
+8 | d | RB | association for discrimination (udruživanje radi vršenja diskriminacije) exists where associations and groups with the aims of items a) to c) are formed in or in connection with education | q: ^
+8//a | d | RB | (association) provoking and spreading national, racial, religious and other hatred and intolerance towards a participant in education | c: GROUND
+8//b | d | RB | (association) preventing participation in education because of racial, national or religious affiliation or any other personal characteristic or affiliation
+8//c | d | RB | (association) every other case where association, contrary to the Constitution and the law, aims at discrimination
+9 | d | RB | hate speech (govor mržnje): every form of spreading ideas, information and opinions that incites discrimination, hatred and violence against persons or groups, with any connection with education or the work of the school, in particular as in items a) to d) | c: GROUND | q: ^
+9//a | d | RB | (hate speech) writing messages or symbols on the school building or near it that incite discrimination, hatred and violence | c: GROUND
+9//b | d | RB | (hate speech) using textbooks, magazines and other media, websites and other means of communication with messages of hate
+9//c | d | RB | (hate speech) using other content in education that speaks negatively and disparagingly of a person or group | c: GROUND
+9//d | d | RB | (hate speech) a participant in education publicly expressing ideas, information and opinions that call for unequal treatment or violence | c: GROUND
+10 | x | P0 | no participant in education may suffer any consequences for seeking or intending to seek protection from discrimination, or for offering or intending to offer evidence of discriminatory treatment, in particular those of items a) to d) | q: ^
+10//a | x | T | giving a pupil unjustifiably lower grades or assessing the pupil's work differently for that reason | c: REPRISAL
+10//b | x | P0 | threats and blackmail against a pupil, parent, teacher or other employee or a school organ or body for that reason | c: REPRISAL
+10//c | x | P0 | putting a pupil, parent, teacher or other employee or a school organ or body in a less favourable position than another in the same or a similar situation for that reason | c: REPRISAL
+10//d | x | P0 | humiliating and ridiculing a pupil, parent, teacher or other employee or a school organ or body, or ignoring their remarks and requests, for that reason | c: REPRISAL
+11 | d | RB | the special forms of discrimination in education are discrimination in the areas of items a) to j) | q: ^
+11//a | d | RB | (area) achievements and standards in education | r: 12
+11//b | d | RB | (area) the right to education at school | r: 13
+11//c | d | RB | (area) use of language in education | r: 14
+11//d | d | RB | (area) safety of participants in education | r: 15
+11//e | d | RB | (area) respect of the rules of conduct at school | r: 16
+11//f | d | RB | (area) planning and carrying out education | r: 17
+11//g | d | RB | (area) management of the school | r: 18
+11//h | d | RB | (area) pupils' right to participate in decisions in education | r: 19
+11//i | d | RB | (area) processing of special data on pupils and other participants in education | r: 20
+11//j | d | RB | (area) other areas of importance for education
+12 | d | RB | discrimination in achievements and standards exists in the cases of items a) to j) | q: ^
+12//a | d | RB | (discrimination) criteria and expected achievements are lowered unjustifiably and in advance for a pupil or group, because they are not expected to reach them | c: GROUND
+12//b | d | RB | (discrimination) conditions are not secured that let every pupil reach the achievements, in particular if varied forms of teaching, supplementary teaching and adapted learning and assessment are not used
+12//c | d | RB | (discrimination) the curriculum carried out with other pupils is informally shortened or narrowed on a personal assessment, because of lower expectations | c: GROUND
+12//d | d | RB | (discrimination) standards are not applied or are unjustifiably adapted, resulting in a lower or low level of the pupil's education | c: GROUND
+12//e | d | RB | (discrimination) lower or higher assessment criteria are set for a pupil unjustifiably, only on the teacher's personal assessment | c: GROUND
+12//f | d | RB | (discrimination) a pupil's failure to reach achievements is put down to a personal characteristic or affiliation
+12//g | d | RB | (discrimination) a pupil is moved to a higher grade without having mastered the curriculum of the previous one, and so lacks the knowledge to continue schooling | c: GROUND
+12//h | d | RB | (discrimination) special criteria for achievements set by law are not used for a pupil, in particular a pupil with difficulties in development | c: GROUND
+12//i | d | RB | (discrimination) special criteria for achievements set by law are not used for especially gifted pupils, and their development is not constantly monitored | c: GROUND
+12//j | d | RB | (discrimination) in other ways in general achievements and standards
+13 | d | RB | discrimination in the right to education exists if the school acts as in items a) to f) | q: ^
+13//a | d | RB | (discrimination) the school does not apply special and other legal measures of support at the enrolment of pupils of vulnerable categories, in particular pupils with difficulties in development and of national minorities
+13//b | d | RB | (discrimination) the lack of documents required by law or bylaw at enrolment (birth certificate, citizenship certificate and the like) is used as a ground for excluding the pupil, without regard to the interest of the child, which comes first
+13//c | d | RB | (discrimination) the school does not apply legal measures of regular and additional educational, health and social support to pupils who need it and are entitled to it
+13//d | d | RB | (discrimination) the school denies a pupil a certificate of regular attendance, of a completed grade or of a completed level of education | c: GROUND
+13//e | d | RB | (discrimination) pupils, in particular of vulnerable categories, do not have equal working conditions in line with educational standards | c: GROUND
+13//f | d | RB | (discrimination) the school breaches the ban on discrimination in the right to education in other ways
+14 | d | RB | discrimination in the use of language exists in the cases of items a) and b) | q: ^
+14//a | d | RB | (discrimination) the study and use of the languages and scripts of the constituent peoples is not secured in a non-discriminatory way
+14//b | d | RB | (discrimination) members of national minorities are prevented from education in their mother tongue in line with the law, in a non-discriminatory way
+15 | d | RB | discrimination in safety exists if the school, contrary to the legal ban on violence, abuse and neglect, does not secure the same level of safety to all participants in education at school and in all activities the school organises | c: GROUND
+16 | d | RB | discrimination in respect of the school's internal acts on rules of conduct exists in the cases of items a) to c) | q: ^
+16//a | d | RB | (discrimination) rules and the consequences of breaking them are applied selectively or not equally to all, or individuals or groups of pupils are sanctioned because of a personal characteristic and affiliation
+16//b | d | RB | (discrimination) the rules of conduct tolerate unacceptable behaviour to which individuals or groups are exposed | c: GROUND
+16//c | d | RB | (discrimination) an unjustified difference is made in other ways in respect of the rules of conduct | c: GROUND
+17 | d | RB | discrimination in carrying out education exists in the cases of items a) to j) | q: ^
+17//a | d | RB | (discrimination) the individual knowledge and abilities of pupils are not taken into account | c: GROUND
+17//b | d | RB | (discrimination) no measures are taken to secure parents' participation in school activities on the principle of full equality of all parents, in particular their inclusion in school organs and bodies and joint consultations
+17//c | d | RB | (discrimination) a teacher or other employee does not react equally to a pupil's absence, makes an unjustified difference, or finds or tolerates such behaviour as desirable or acceptable because of affiliation or non-affiliation to a group | c: GROUND
+17//d | d | RB | (discrimination) pupils of vulnerable categories are put in supplementary programmes without a prior check and assessment of their real possibilities, knowledge and abilities, or without continuous monitoring of their progress | c: GROUND
+17//e | d | RB | (discrimination) a pupil's progress from the initial knowledge and experience is not monitored, or exceptional achievement is not praised, rewarded and promoted | c: GROUND
+17//f | d | RB | (discrimination) pupils, in particular of vulnerable categories, are unjustifiably excluded from pupils' organisations or are included without really equal standing | c: GROUND
+17//g | d | RB | (discrimination) a pupil or parent is excluded from extracurricular activities, in particular because of affiliation to a vulnerable category | c: GROUND
+17//h | d | RB | (discrimination) a pupil's access to school clubs or additional teaching is restricted | c: GROUND
+17//i | d | RB | (discrimination) the values of the communities of pupils or parents, as their cultural values, are ridiculed or belittled, or seen as less valuable than those of the majority population
+17//j | d | RB | (discrimination) in other ways in carrying out education
+18 | d | RB | discrimination in the management of the school exists in the cases of items a) to e) | q: ^
+18//a | d | RB | (discrimination) a pupil, parent, teacher or other employee is excluded from the work of a school organ or body as a member of a vulnerable category or for another personal characteristic or affiliation
+18//b | d | RB | (discrimination) the analysis of the educational needs of pupils of vulnerable groups is not taken into account in the school's development plan
+18//c | d | RB | (discrimination) parents and pupils of vulnerable groups are not in the representative sample when the quality of the school's work is assessed
+18//d | d | RB | (discrimination) pupils are not included in domestic and international research on achievements and standards | c: GROUND
+18//e | d | RB | (discrimination) in other ways in the management of the school
+19 | d | RB | discrimination in the right to participate in decisions exists if a pupil is denied the legal right to take part and give opinions and proposals to a school organ or body, or in other ways in respect of pupils' rights | c: GROUND
+20 | d | RB | discrimination in the processing of special data on pupils, parents, teachers and other employees exists where the controller or processor unlawfully collects or uses such data to put a participant in education in an unequal position, in particular for unequal treatment | c: GROUND
+21/1 | o | PART | respects the provisions on the prohibition of discrimination and equality in rights and duties of the constitutions, the laws named and this rulebook | q: Svaki učesnik...ovim pravilnikom | r: Ustav Bosne i Hercegovine; Ustav Federacije Bosne i Hercegovine; Ustav Kantona Sarajevo; ZZD; Zakon o ravnopravnosti spolova u Bosni i Hercegovini; Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini; Krivični zakon Federacije Bosne i Hercegovine; ZOO
+21/1 | x | PART | must refrain in education from every act or omission that may lead to discrimination and inequality | q: da se u procesu odgoja...neravnopravnosti.
+21/2 | o | S | informs pupils and parents of the duties and responsibilities of participants in education as to the prohibition of discrimination
+21/3 | o | S | continuously develops a partnership with parents on the prohibition and prevention of discrimination
+22/1 | p | P0 | may report discrimination | c: has knowledge of discrimination
+22/2 | p | P0 | may make the report anonymously
+22/3 | o | P0 | submits the report to the school through its registry or by post, on Obrazac 1 or in writing with a short description of the case | r: Obrazac 1
+22/4 | p | S | may conduct the procedure also on the basis of another way of learning of possible discrimination | c: PASSIVE
+22/5 | o | S | starts the procedure and ends it urgently in the shortest possible time | c: after receiving a report or learning of possible discrimination
+22/6 | o | SE | notify the director and the school board at once | c: on learning of possible discrimination
+22/7 | o | DIR | appoints a working body for each case: the school secretary, the pedagogue and/or psychologist, a member of the teachers' council and the president of the parents' council, or the deputy in the president's absence, respecting the law on conflict of interest | c: on learning of possible discrimination
+22/8 | o | DIR | notifies the pupil's parents, or the employee | c: the report concerns a pupil, or a school employee, respectively
+22/9 | o | WB | collects information on the reported discrimination and establishes all circumstances, its intensity, gravity and duration | q: Radno tijelo...prijavljenu diskriminaciju | r: 22/7
+22/9 | o | WB | makes a detailed, objective report without assessments and interpretations, respecting the privacy of pupils and others | c: after the procedure | q: nakon provedenog postupka...prijavljenim slučajem
+22/9 | o | WB | proposes in the report a set of measures to stop and prevent the repetition of the unlawful acts | q: sastavni dio izvještaja...nedozvoljenih radnji
+22/9 | o | WB | all its members sign a statement binding them to the secrecy of the data in the procedure | q: svi članovi radnog tijela...u postupku.
+22/10 | o | PSY | collects information from the pupils and makes an official note of it | q: Uloga pedagoga...službenu zabilješku
+22/10 | p | WB | may question a pupil only with the prior consent and in the presence of the pupil's parent | c: prior consent of the parent; presence of the parent | q: radno tijelo može...roditelja učenika.
+22/11 | o | WB | hands the report of st. (9) to the director for further action | c: PASSIVE | r: 22/9
+22/12 | o | DIR | considers the working body's report and notifies the school board of it | q: Direktor škole dužan...školski odbor o izvještaju
+22/12 | o | DIR | takes measures to prevent discrimination, sanction school employees where needed and stop further unequal treatment, by the circumstances established in the report, and notifies the school board in writing | q: direktor škole će preduzeti...pismenim putem.
+22/13 | o | DIR | notifies the person who made the report that they may start administrative and court proceedings under the law on the prohibition of discrimination and turn to the Ombudsman of BiH | r: ZZD
+23/1 | d | PART | a breach of the ban on discrimination in education is subject to criminal, disciplinary and other responsibility under the law, bylaws and the school's internal acts
+23/2 | o | S | starts disciplinary proceedings under laws and bylaws against a participant in education who acts contrary to this rulebook | c: PASSIVE
+23/3 | o | DIR | takes measures to stop further unequal treatment and, if needed, asks other employees for help, calls in the parents and, as needed, the competent institutions
+23/4 | o | S | urgently gives help and professional support to a pupil who experiences or was exposed to discrimination, and talks with the pupil with special care
+23/5 | o | S | informs the parents of a pupil who is a victim of discrimination of the pupil's situation and of possible advisory and professional help at school or outside it
+23/6 | o | S | consults the competent professional bodies to help pupils and witnesses of discrimination | c: the discrimination is of an especially serious form, intensity or long duration and may have negative effects on other pupils who were present
+23/7 | o | S | starts and carries out as soon as possible an individual support or care plan with the pupil who did not respect the ban on discrimination, and informs the parents | q: #1
+23/7 | o | S | shows the pupil that the behaviour is unacceptable and harmful, encourages a change and takes all measures for reconciliation and tolerant, friendly behaviour at school | c: PASSIVE | q: #2
+23/8 | o | S | notifies other competent institutions and gives the victim adequate support | c: the discrimination is committed by a parent or another adult who is not a school employee
+23/9 | o | DIR | organises training of participants in education to prevent discrimination and its repetition
+24/1 | o | the school psychologist and/or secretary (psiholog i/ili sekretar škole) | keeps records of cases of discrimination at the school, with data on the kind of reported discrimination and the measures taken
+24/2 | x | the school psychologist and/or secretary (psiholog i/ili sekretar škole) | must not put personal data in the records of st. (1) | r: 24/1
+24/3 | o | S | trains pupils and employees once a year on recognising, preventing and protecting from discrimination | v: count_per_year=1
+25/1 | c | OMB | is the central institution competent for protection from discrimination | r: ZZD
+25/2 | c | OMB | receives individual and group complaints about discrimination, and informs the complainants of their rights and duties and of court and other protection | q: #1
+25/2 | c | OMB | gives opinions and recommendations to prevent and combat discrimination, proposes legal and other solutions to competent institutions and has other powers on the prohibition of discrimination | q: #2
+25/3 | o | competent institutions in BiH (nadležne institucije) | cooperate with the Ombudsman and give written answers and notices within the time limit the Ombudsman sets, and on the effect of recommendations to remove discrimination
+26/1 | p | VIC | may seek protection of their rights in existing court and administrative proceedings | c: they consider that they were discriminated against
+26/2 | p | VIC | may start court proceedings for protection from discrimination in spite of an appeal in administrative proceedings or an administrative dispute seeking annulment of the administrative act | c: the breach of the right to equal treatment arises from an administrative act | r: 26/1
+26/3 | o | court (sud); other bodies | take all necessary measures so that proceedings on claims of discrimination are carried out urgently and ended in the shortest possible time | c: in line with the general rules of procedure
+27 | p | VIC | may bring an action and claim what items a) to d) list | q: ^ | r: ZZD čl. 12 st. 1
+27//a | p | VIC | may claim a finding that the defendant breached the claimant's right to equal treatment, or that an act or omission may directly lead to such a breach (action for a finding of discrimination)
+27//b | p | VIC | may claim a ban on acts that breach or may breach the right to equal treatment, or acts that remove discrimination or its effects (action for a ban or removal of discrimination)
+27//c | p | VIC | may claim compensation of material and non-material damage caused by the breach of the rights (action for damages) | c: the text says 'prava zaštićenih ovim zakonom', words of the state law on the prohibition of discrimination
+27//d | p | VIC | may claim publication in the media, at the defendant's cost, of the judgment that found the breach
+28 | o | S | organises professional training of all employees, suited to their post, on the adequate application of this rulebook
+29 | c | MIN | supervises the application of this rulebook | q: Nadzor nad primjenom...Kantona Sarajevo
+29 | c | INS | carries out professional supervision of the application of this rulebook | q: stručni nadzor...obrazovanja Kantona Sarajevo
+29 | c | INSP | carries out inspection supervision of the application of this rulebook | q: inspekcijski nadzor...poslove Kantona Sarajevo.
+30 | o | S | all primary and secondary schools of Kanton Sarajevo bring their internal acts and work into line with this rulebook | v: deadline_date=2025-09-01
+31 | d | RB | repeals the rulebook on recognising, preventing and protecting from discrimination in primary schools (52/19) on the day it enters into force | r: Pravilnik o prepoznavanju, prevenciji i zaštiti od diskriminacije u osnovnim školama (52/19)
+32 | d | RB | enters into force the day after publication
+Obrazac 1 | d | form (Obrazac 1, Prijava slučaja diskriminacije) | contains the name of the person who reports (not needed in an anonymous report), against whom the report is made, when and where the discrimination took place, a description of the event and the date of the report | q: Ime i prezime...Datum podnošenja prijave | r: 22/3

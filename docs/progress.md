@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3177 · Norms of four Kanton Sarajevo rulebooks on pupils: discipline (90), records of behaviour (122), discrimination (151), inclusive education (336), with annexes and forms; leads in corpus/notes/canton-sarajevo.md
 - 2027-01-01 · MH-3171 · Norms of the two CEFTA agreements on professional qualifications (211 and 172, annexes included); the 2023 one is in force for BiH by 16 October 2025 by a press report only; searches MH-3476, MH-3477
 - 2027-01-01 · MH-3168 · RS laws on student standard (63/21), student organising (58/16, 63/21) and pupil standard (107/24, 59/26) and six rulebooks ingested, 275 articles; no lint error; decree 72/25 and bylaws 39/25, 52/25, 6/26 not found; extraction MH-3475
 - 2027-01-01 · MH-3175 · Norms of three Kanton Sarajevo rulebooks on higher education extracted: registers 46/23 (190), accreditation 48/23 before 21/25 (191), titles 46/23 with 3/24 and 41/24 (34); coverage complete; candidate search filed

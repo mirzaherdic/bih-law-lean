@@ -1,0 +1,123 @@
+# Pravilnik o vođenju evidencije o neprihvatljivim oblicima ponašanja (MH-3177). Format: ks_pupils_rulebooks_norms.py.
+1 | d | RB | this rulebook prescribes the duty of primary and secondary schools of Kanton Sarajevo to keep records of pupils' unacceptable behaviour and other factors that may endanger the best interest and protection of pupils, who keeps them, their purpose, content, form, manner and safekeeping, and the protection of personal data
+2 | o | S | creates conditions for healthy mental and physical development and well-being, cares for pupils' safety, secures conditions for success in learning and conduct, monitors pupils' health at school and informs parents of it, and gives pupils advisory work | r: 1
+3/1 | d | RB | the terms used in the rulebook have the meanings of items a) to e) | q: ^
+3/1/a | d | RB | early recognition of unacceptable behaviour (rano prepoznavanje): the use of a mechanism for assessing pupils' behaviour, by the school's professional service, by the indicator 'observed behaviour' and the risk factors of the List of indicators
+3/1/b | d | RB | observed behaviour (primijećeno ponašanje): identified forms of a pupil's behaviour that point to risk factors with a negative effect on the pupil's development and adaptation in society
+3/1/c | d | RB | unacceptable behaviour of pupils (neprihvatljivi oblici ponašanja): any behaviour that hinders the pupil's regular functioning and may be harmful or dangerous to the pupil or the surroundings; all behaviour the law defines as prohibited and sanctions, which warns of unfavourable development without timely intervention; also harassing or endangering pupils in the digital space
+3/1/d | d | RB | prevention of unacceptable behaviour (sprečavanje): the school's duty to take every measure of the Law, this rulebook and other rules adopted under the Law that aims at early recognition of signs that may grow into unacceptable behaviour | r: ZOO
+3/1/e | d | RB | protection of pupils (zaštita učenika): action by all those included in the educational process in line with the best interest of the child, in particular under the UN Convention on the Rights of the Child | r: Konvencija o pravima djeteta
+3/2 | d | RB | terms with a gender meaning are used equally for the male and female gender
+4 | o | PS | keeps records of unacceptable behaviour and other factors that may endanger the best interest of pupils, and of measures protecting pupils who need educational support and professional treatment
+5 | d | records (evidencija) | the purposes of the records are those in items a) to e) | q: ^ | r: 4
+5//a | d | records (evidencija) | (purpose) early recognition of risk factors with a negative effect on the pupil's development and adaptation in society
+5//b | d | records (evidencija) | (purpose) early recognition of unacceptable behaviour in schools of Kanton Sarajevo, for prevention and protection of pupils
+5//c | d | records (evidencija) | (purpose) timely measures of the school's professional service for the safety and protection of pupils under čl. 2 | r: 2
+5//d | d | records (evidencija) | (purpose) timely and continuous educational support and professional treatment of pupils with risk factors and pupils who show unacceptable behaviour, under the rulebook on educational support and professional treatment | r: PPM
+5//e | d | records (evidencija) | (purpose) collection of statistical, aggregate data, without personal data that could identify a pupil, for analysis and measures improving prevention and protection
+6/1 | d | records (evidencija) | the records consist of the documents in items a) and b) | q: ^
+6/1/a | d | records (evidencija) | (part) the Record Sheet (Evidencioni list)
+6/1/b | d | records (evidencija) | (part) the description of observed behaviours
+6/2 | d | Record Sheet (Evidencioni list) | is given in Prilog 1, part of this rulebook, and has the two parts of items a) and b) | q: ^ | r: Prilog 1
+6/2/a | d | Record Sheet (Evidencioni list) | (part) List of indicators for early recognition of risk factors and other factors that may endanger the best interest of pupils
+6/2/b | d | Record Sheet (Evidencioni list) | (part) form for recording the observed behaviour
+6/3 | o | PS | enters in the form for recording the observed behaviour the data of items a) to e) | c: PASSIVE | q: ^ | r: 7/2
+6/3/a | o | PS | (data entered) name and surname of the pupil
+6/3/b | o | PS | (data entered) grade and class
+6/3/c | o | PS | (data entered) description of the risk factor or other factor from the List of indicators
+6/3/d | o | PS | (data entered) name of the teacher who observed the behaviour
+6/3/e | o | PS | (data entered) date on which the behaviour was observed
+6/4 | d | records (evidencija) | the description of observed behaviours, by the List of indicators, is set in Prilog 2, part of this rulebook | r: Prilog 2
+7/1 | o | PS | keeps the records in written form | c: PASSIVE | r: 4
+7/2 | o | PS | enters data and observed behaviours in the form of čl. 6 st. (3) | r: 6/3
+7/3 | o | DIR | appoints at the start of each school year a person from the professional service who does the work of st. (2) | r: 7/2
+7/4 | x | S | must not keep any other records of pupils' unacceptable behaviour, in 'disciplinary notebooks', notes in the electronic register or any other form | c: except the records of čl. 6 | r: 6
+7/5 | o | DIR | takes measures against the employee and starts the procedure establishing disciplinary responsibility | c: it is suspected or known that the pupil is exposed to any form of unacceptable behaviour by a school employee | q: Ukoliko postoji...disciplinske odgovornosti
+7/5 | o | S | secures educational support and professional treatment for the pupil | c: it is suspected or known that the pupil is exposed to unacceptable behaviour by a school employee; PASSIVE | q: a za učenika...stručni tretman.
+7/6 | o | PS | includes in the support of the pupil the Mobile Professional Team for support to inclusive education and the class assistant, if the pupil has an assistant | c: a pupil with difficulties in development shows unacceptable behaviour or is exposed to violence by other pupils
+8/1 | o | PS | the records are kept only in a separate archive in the rooms of the professional service | c: PASSIVE
+8/2 | o | the appointed person of the professional service (čl. 7 st. 3) | has sole disposal of the data in the records, in line with the law, professional standards and the best interest of the pupil | r: 7/3
+8/3 | o | S | keeps the data, which are part of the pupil's pedagogical file, for one school year after the end of primary school, and until the last day of the school year in which the pupil gained the secondary school diploma | c: PASSIVE | v: retention_school_years_primary=1
+8/4 | o | S | keeps the records for two school years | c: the pupil leaves the school or abandons schooling for any reason; PASSIVE | v: retention_school_years=2
+8/5 | o | PA | keep the data with strict respect for ethical and professional standards and the official secret | c: PASSIVE
+8/6 | o | S | starts the procedure establishing disciplinary responsibility of professional associates | c: they do not act in line with st. (5); PASSIVE | r: 8/5
+8/7 | o | S | prints a new Record Sheet at the start of each school year for that year | c: PASSIVE | r: 6/2
+8/8 | o | PS | enters in the Record Sheet only a pupil, of any grade and class, with an observed behaviour of the List of indicators in the teacher's view and by the professional assessment of the professional service | c: PASSIVE | q: #1
+8/8 | x | PS | must not enter in the form pupils with no observed behaviour of the List of indicators | c: PASSIVE | q: #2 | r: 6/2
+8/9 | o | PS | gives the director the content of the pupil's Record Sheet for inspection | c: on the director's request; in case of need, to monitor the keeping of records for educational support of pupils
+8/10 | o | PS | gives the pupil's Record Sheet for inspection on request of the Ministry, the Institute and the Cantonal Administration for Inspection Affairs | c: during supervision monitoring the keeping of records for support of pupils
+8/11 | d | S | the data on a pupil in the Record Sheet are an official secret | q: Podaci o učeniku...službenu tajnu | r: 6
+8/11 | x | P0 | must not disclose the data of the Record Sheet without control: it is a breach of the personal data protection law and of other rules protecting the identity and data of minors | q: nekontrolisano otkrivanje...maloljetnim osobama. | r: ZZLP
+8/12 | o | PS | keeps the Record Sheet, part of the pupil's pedagogical file, and updates, monitors and supplements it by the pupil's needs | c: PASSIVE
+9/1 | o | INS | prepares topics for the catalogue of professional training of directors, teachers and professional associates on all forms of unacceptable behaviour and other factors that may endanger pupils | c: in line with the Programme of compulsory professional training of the rulebook on educational support and professional treatment | r: PPM
+9/2 | o | S | the three topics of items a) to c) are presented at the teachers' council during the school year | c: PASSIVE | v: count=3 | q: ^ | r: 9/3
+9/2/a | o | S | (topic) the importance of applying this rulebook
+9/2/b | o | S | (topic) the school community's responsibility for pupils' well-being, with stress on safety in school surroundings
+9/2/c | o | S | (topic) the importance of multisectoral cooperation of the school and other competent services in the community to protect pupils
+9/3 | o | PS | is charged with presenting the topics of st. (2) (pedagogue, psychologist, social worker) | r: 9/2
+9/4 | o | DIR | continuously monitors and initiates the presentation of the topics | q: #1
+9/4 | p | DIR | may engage as lecturers, besides the school's professional associates, experts in the field and representatives of the social protection service, mental health centres, family counselling and the competent police administration | c: if needed | q: #2
+9/5 | o | S | keeps records of the training of st. (2) and at the end of the teaching year sends the Institute a report with the topic, the date and the name of the lecturer | r: 9/2
+10/1 | d | records (evidencija) | the personal data protection law of BiH (49/06, 76/11, 89/11) applies to the collection, processing and giving of personal data in the records | r: ZZLP
+10/2 | d | records (evidencija) | pupils' personal data in the records are an official secret
+10/3 | o | S | handles pupils' data from the records only for keeping the records under this rulebook and the Law and for the aims and principles of primary education set by the Law | c: PASSIVE | q: Svako postupanje...obrazovanja | r: ZOO
+10/3 | x | S | must not use the data for other purposes | c: PASSIVE | q: i u druge svrhe se ne može koristiti.
+11/1 | o | DIR | monitors and takes part in carrying out this rulebook during the teaching year
+11/2 | o | PS | monitors and takes part in carrying out this rulebook during the teaching year
+11/3 | o | T | take part in carrying out this rulebook during the teaching year
+11/4 | o | DIR | considers every written complaint of parents and other interested parties about partial or complete failure to carry out this rulebook, and answers it | v: deadline_days=10; deadline_from=not stated: 'najkasnije u roku od deset dana'
+11/5 | d | SE | an employee who does not carry out the duties of this rulebook is subject to disciplinary responsibility under the school's acts and the laws on education in Kanton Sarajevo
+12 | o | S | all primary and secondary schools of Kanton Sarajevo bring their internal acts and work into line with this rulebook | v: deadline_days=30; deadline_from=entry into force of the rulebook
+13 | d | RB | repeals the rulebook on records of unacceptable behaviour and protection of pupils (29/19, 38/22) on the day this rulebook begins to apply | r: Pravilnik o vođenju evidencije o neprihvatljivim oblicima ponašanja i zaštiti učenika (29/19, 38/22)
+14 | d | RB | enters into force the day after publication and applies from the first day of the school year 2024/2025
+Prilog 1 | d | Record Sheet (Evidencioni list) | the List of indicators has 47 numbered observed behaviours, described in Prilog 2, the last being anything else that concerns the best interest of the pupil | v: count=47 | q: LISTA INDIKATORA ZA RANO PREPOZNAVANJE...ZAŠTITE UČENIKA | r: 6/2/a; Prilog 2
+Prilog 1 | d | Record Sheet (Evidencioni list) | (indicator 4) signs that a pupil endangers others, or is endangered, in the digital space: anger or frustration after using a device, sudden end of use, hiding the device, nervousness at messages, too much time online, avoiding friends, new profiles, messages or calls from unknown persons, loss of motivation for school, withdrawal | q: 4. učenik/učenica ugrožava...povlači u sebe
+Prilog 1 | d | Record Sheet (Evidencioni list) | (indicator 33) signs of vagrancy, begging or suspected exploitation: repeated or long absence, absence at the start and end of the school year, no explanation, lateness, no basic knowledge for the age, fear, hiding bruises, changed behaviour before adults, avoiding questions and medical checks, uninterested parents, unknown persons accompanying the pupil, the pupil's own request for help | q: 33. učenik/učenica skita...sličnim problemom
+Prilog 1 | o | PS | only the school's professional service fills in the form for recording the observed behaviour: surname and name of the pupil, the observed behaviour from the list, name of the teacher who observed it, date | q: ISKLJUČIVO POPUNJAVA STRUČNA SLUŽBA ŠKOLE | r: 6/3
+%3 | defiant and in constant resistance to school rules, or breaks them: in most lessons and extracurricular activities
+%4 | constantly absent: running away from lessons, and constant absence for which the parents have no adequate justification under the school's rules
+%5 | violent to peers (verbal, physical, relational): behaviour intended to hurt a peer emotionally or physically, also on the internet; recorded even if it was seen only once
+%6 | endangers peers or others in the digital space: harassing content, insults, hacking, exclusion from groups, rumours, compromising photographs; the forms listed are cyberstalking, denigration, exclusion, falsifying identity, flaming, impersonation, online grooming, outing, phishing, sexting, sextortion, live stream and trickery
+%7 | passively witnesses and films violence among peers: films it, encourages it by being present, or does not react or report it to teachers and the professional service
+%8 | verbal and physical conflict with a teacher: different kinds of aggressive and unacceptable behaviour towards teachers
+%9 | very often blames others for own bad acts: thinks that someone else is always at fault
+%10 | reacts inadequately to own mistakes: intense distress and worry that last long by the teacher's assessment
+%11 | strong outbursts of anger at minimal stimuli: marked reactions in situations felt as frustrating
+%12 | thinks that own future cannot be influenced: helplessness about own life, no short-term or long-term goals, no independence in decisions for the age
+%13 | thinks that others determine own life: believes that decisions cannot be made independently
+%14 | avoids asking others for help: refuses help offered, does not come to appointments for professional support
+%15 | starts or takes part in fights, in or outside school, with peers of the same or another school
+%16 | deliberately destroys public property in and around the school: breaks a window, sprays the facade and the like
+%17 | takes other people's things at school: inclined to appropriate things of peers or teachers
+%18 | untidy and inappropriately dressed: judged by the part of the school's rules of conduct on clothing, as 'inappropriate' may be read subjectively
+%19 | neglected hygiene: signs of neglect are observed
+%20 | no emotional closeness between parents and pupil: no intimacy, joy or spontaneity when they meet
+%21 | parents complain of the pupil's behaviour and their relationship: parents state that they cannot influence or adequately raise the child, or that the child is aggressive to the family
+%22 | the pupil complains of the parents' behaviour: says that they neglect, physically punish or insult the pupil
+%23 | overprotective parents: do the pupil's duties though the child can do them for the age, or show excessive irrational worry
+%24 | difficulties in mastering the teaching material compared with peers: makes no effort, refuses to learn out of spite or has no interest
+%25 | does not do homework: continuously indifferent or resistant; not marked where the pupil is uneasy about it and forgot it once or twice
+%26 | often does not bring school equipment: continuously over a period, such as a month or a half-year
+%27 | no interest in classes: continuous, seen in several lessons, in spite of the teacher's attempts to include the pupil
+%28 | problem with attention and concentration: intense and continuous, for a longer period in spite of the teacher's effort, with regard to the developmental stage
+%29 | talks too much and cannot sit still in class: for a longer period in spite of the teacher's effort, with regard to age
+%30 | impulsive behaviour: continuous and clearly different from that of other pupils
+%31 | uses alcohol, tobacco, narcotics or other smoking or nicotine products: observed or suspected, in school, the school yard or outside school
+%32 | spends time in betting shops before, during and after classes: alone or with peers or adults
+%33 | connects with or belongs to groups inclined to deviant behaviour: it is known that the pupil is a member or is connected with such a group
+%34 | brings dangerous objects to school: any dangerous object that is not school equipment
+%35 | roams or begs, or is suspected to be a victim of another form of exploitation: alone or with parents, during or after classes; one or more preliminary indicators do not necessarily mean that the pupil is a victim of trafficking, but are an alarm for special monitoring and protection
+%36 | expresses xenophobic views or hate speech: publicly expresses views or theories that spread, encourage, promote or justify racial hatred, xenophobia, discrimination or violence against persons or groups on the ground of race, colour, national or ethnic origin, religion and other grounds
+%37 | difficulties in communication with peers: uneasy, shy, avoids spontaneous talk
+%38 | avoids eye contact with teachers, professional associates or peers: from fear or shame of social interaction
+%39 | no interest in others: prefers to be alone in breaks even when peers call, for a longer period
+%40 | seems timid in contact with peers, teachers or professional associates
+%41 | seems unhappy and sad for a longer period
+%42 | seems lonely and isolated: alone for a longer time during classes and breaks
+%43 | inclined to self-harm: hits head or body against a wall, bites nails, pinches skin, pulls hair, throws self to the floor, has scars from cutting
+%44 | excessive sexualised behaviour: excessive coarse words, interest in genitals, sexualised motifs in drawings or stories
+%45 | sudden changes of weight: significant loss or gain in a month or a quarter
+%46 | often goes to the toilet: several times in a day or even a lesson, for a longer period
+%47 | uneasy at physical contact: upset at the least touch by peers or teachers
+%48 | specific content of drawings and written work: unusual motifs, colours or patterns, such as constant very dark drawings, daggers, aggressive or self-aggressive motifs
+%49 | anything else not in the list that concerns the best interest of the pupil, to be written in

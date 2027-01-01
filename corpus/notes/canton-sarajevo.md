@@ -242,6 +242,23 @@ Acts: `canton-sarajevo/pravilnik-o-izricanju-odgojno-disciplinskih-mjera-u-osnov
 - Discrimination čl. 27 repeats the actions of the state law on the prohibition of discrimination, down to 'ovim zakonom'; compare the wording and the time limits. No division IV exists.
 - Recognition čl. 6 st. (6) and (7) (29/26) let a pupil sit an examination in a subject without an equivalent. čl. 7 st. (4) cites the FBiH law on administrative procedure.
 
+## Rulebooks on pupils: norms (MH-3177)
+
+Acts: the first three and the last of MH-3008 above (discipline, records of behaviour, discrimination, inclusive education). Leads for the search, not findings; ZOO is the law on schools (27/24):
+
+- Inclusion čl. 11 st. (25) and (26): a first request is assessed in at most 60 days, a pupil of the first grade of primary school in at least 120. A first-grader with a first request falls under both;
+  st. (27) excepts only those who had an adapted programme in preschool. Look first at whether st. (26) is the special rule.
+- Inclusion čl. 18 st. (3) and (9): the two teams, and the director, are each 'responsible' for the ITP (possibly for drawing it up and for its being done).
+- Inclusion čl. 31 st. (1) allows other uses of data with consent, st. (6) none at all. Records čl. 10 st. (3) is worded like st. (6).
+- Inclusion čl. 20 st. (2) speaks of disciplinary measures 'prescribed by' the rulebook on educational support, which is not in the corpus.
+- Discrimination čl. 22 st. (2) and (13): a report may be anonymous, and the director must notify the person who made it. St. (9) wants a report 'without assessments' that proposes measures.
+- Discrimination čl. 24 st. (3) asks for yearly training of pupils and employees, čl. 28 for training of employees without a period.
+- Discipline čl. 10 st. (7): the Institute is notified 'at once' after the exclusion is adopted; ZOO čl. 95 st. (6): once the decision is final.
+- Discipline čl. 9 st. (3) and čl. 10 st. (1) do not repeat the limits of ZOO čl. 94 st. (3) on transfer (grades five to nine, at most twice).
+- Discipline čl. 7 st. (2) makes an absence unexcused without a doctor's certificate, st. (4) lets the parent excuse five days in a half-year without one. čl. 6 st. (9) cites 'st. (8) of this rulebook'.
+- Records čl. 8 st. (3) and (4): one school year after primary school, two when the pupil leaves. Data of the Record Sheet are part of the pedagogical file: compare its retention period.
+- Discipline čl. 6 st. (15) and records čl. 8 st. (11) and čl. 10 st. (1) cite the data protection law 49/06, 76/11, 89/11: compare with the state law of 2025.
+
 ## Norms for higher education and the law on co-financing state institutions (MH-3174)
 
 Acts: `canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-obrazovanja-na-podrucju-kantona-sarajevo` (41/26), `canton-sarajevo/zakon-o-privremenom-preuzimanju-sufinansiranja-institucija-kulture-i-obrazovanja-ciji-je-osnivac-bosna-i-hercegovina` (17/24). Leads, not findings:
