@@ -1741,38 +1741,48 @@ def known_findings(root: Path = ROOT) -> list[dict]:
     return findings_store.load(root)
 
 
-def citing(sch: dict, pair: list[str], findings: list[dict]) -> list[tuple[dict, bool]]:
-    """Findings citing both provisions of the pair in the schedule's act, each with whether all its norms are of
-    that act."""
-    out = []
+def by_act(findings: list[dict]) -> dict[tuple[str, str], list[tuple[dict, Counter, bool]]]:
+    """(act, jurisdiction) -> the findings with a norm of that act, in order: each with how often it cites each
+    provision of the act, and whether all its norms are of the act. Built once per run: most findings cite other acts."""
+    out: dict[tuple[str, str], list[tuple[dict, Counter, bool]]] = {}
     for f in findings:
-        same = [n["act"] == sch["act"] and n["jurisdiction"] == findings_jurisdiction(sch) for n in f["norms"]]
-        # MH-198: a finding cites a numbered sub-item of a lettered item as 'tač. b podtač. 1' (check_findings.py), a
-        # schedule as 'tač. b 1'
-        arts = [re.sub(r"(tač\. [a-zčćšđž]+) podtač\. ([0-9]+)$", r"\1 \2", n["article"])
-                for n, ok in zip(f["norms"], same) if ok]
-        # A finding cites a paragraph, not a sentence (MH-156): a sentence or clause of the pair (MH-216: or a table
-        # row) is matched by its paragraph, and two sentences of one paragraph need that paragraph cited once for each.
-        want = Counter(re.sub(r" (?:sentence|clause|row) [0-9]+", "", c) for c in pair)
-        if all(Counter(arts)[c] >= k for c, k in want.items()):
-            out.append(({"id": f["id"], "status": f["status"], "kind": f["kind"], "scope": f.get("scope")}, all(same)))
+        cited: dict[tuple[str, str], Counter] = {}
+        for n in f["norms"]:
+            # MH-198: a finding cites a numbered sub-item of a lettered item as 'tač. b podtač. 1' (check_findings.py), a
+            # schedule as 'tač. b 1'
+            art = re.sub(r"(tač\. [a-zčćšđž]+) podtač\. ([0-9]+)$", r"\1 \2", n["article"])
+            cited.setdefault((n["act"], n["jurisdiction"]), Counter())[art] += 1
+        for act, arts in cited.items():
+            out.setdefault(act, []).append((f, arts, len(cited) == 1))
     return out
 
 
-def duplicates(sch: dict, pair: list[str], findings: list[dict]) -> list[dict]:
+def citing(sch: dict, pair: list[str], index: dict) -> list[tuple[dict, bool]]:
+    """Findings citing both provisions of the pair in the schedule's act, each with whether all its norms are of
+    that act. `index`: by_act(findings)."""
+    # A finding cites a paragraph, not a sentence (MH-156): a sentence or clause of the pair (MH-216: or a table
+    # row) is matched by its paragraph, and two sentences of one paragraph need that paragraph cited once for each.
+    want = Counter(re.sub(r" (?:sentence|clause|row) [0-9]+", "", c) for c in pair)
+    return [({"id": f["id"], "status": f["status"], "kind": f["kind"], "scope": f.get("scope")}, own)
+            for f, arts, own in index.get((sch["act"], findings_jurisdiction(sch)), [])
+            if all(arts[c] >= k for c, k in want.items())]
+
+
+def duplicates(sch: dict, pair: list[str], index: dict) -> list[dict]:
     """Findings of the same act citing both provisions of the pair, and no provision of another act."""
-    return [e for e, own in citing(sch, pair, findings) if own]
+    return [e for e, own in citing(sch, pair, index) if own]
 
 
-def related(sch: dict, pair: list[str], findings: list[dict]) -> list[dict]:
+def related(sch: dict, pair: list[str], index: dict) -> list[dict]:
     """Findings citing both provisions of the pair together with provisions of another act (a law against its
     bylaw, MH-394): not duplicates of an intra-act collision, but listed for the reader."""
-    return [e for e, own in citing(sch, pair, findings) if not own]
+    return [e for e, own in citing(sch, pair, index) if not own]
 
 
 def analyse(schedules: list[dict], answers: dict, findings: list[dict]) -> tuple[dict, list]:
     res = {"issue": ISSUE, "schedules": []}
     cands = []
+    index = by_act(findings)
     for sch in schedules:
         ans = answers[sch["id"]]
         if bound_kind(sch):
@@ -1804,8 +1814,8 @@ def analyse(schedules: list[dict], answers: dict, findings: list[dict]) -> tuple
             unreachable = [r["cite"] for r in rules if summary(a["reach"][ident(r["cite"])]) == "none"]
             cols = collisions(sch, ans, name)
             for c in cols:
-                c["duplicates"] = duplicates(sch, c["pair"], findings) if v is None or v.get("auto") else []
-                c["related"] = related(sch, c["pair"], findings) if v is None or v.get("auto") else []
+                c["duplicates"] = duplicates(sch, c["pair"], index) if v is None or v.get("auto") else []
+                c["related"] = related(sch, c["pair"], index) if v is None or v.get("auto") else []
             gaps = a.get("gaps")
             ve = {"name": name, "kind": "text" if v is None else v["kind"],
                   "overlaps": summary(a["overlaps"]), "gaps": summary(gaps) if gaps else "not searched",

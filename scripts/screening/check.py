@@ -48,6 +48,8 @@ import multiprocessing
 import os
 import re
 import sys
+import tempfile
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -113,8 +115,83 @@ def _coverage_job(job: tuple[Path, Path]) -> dict:
 
 def coverage_of(dirs, root: Path) -> dict[Path, dict]:
     """`coverage_counts` of each act directory once, read by up to four processes when there are many (MH-954: records
-    name the same act about three times, and the counts of all acts take over a minute in one process)."""
+    name the same act about three times, and the counts of all acts take over a minute in one process).
+
+    Counts are kept between runs (counts_cache): a session changes a few acts and runs this many times."""
     dirs = sorted(set(dirs))
+    path = counts_cache()
+    if path is None:
+        return count_all(dirs, root)
+    known = read_counts(path)
+    keys = {d: counts_key(d) for d in dirs}
+    fresh = count_all([d for d in dirs if keys[d] not in known], root)
+    if fresh:
+        # what other sessions stored meanwhile stays; an entry lost to a race is only counted again
+        write_counts(path, {**read_counts(path), **{keys[d]: c for d, c in fresh.items()}})
+    return {d: fresh[d] if d in fresh else dict(known[keys[d]]) for d in dirs}
+
+
+CACHE_DAYS = 14   # the counts of a version of the code not used for this long are deleted
+
+
+def counting_code() -> list[Path]:
+    """The scripts coverage_counts runs (test_screening.py compares this with what coverage.py loads)."""
+    return [ROOT / "scripts/corpus/coverage.py", ROOT / "scripts/corpus/check_norms.py", ROOT / "scripts/findings_store.py",
+            ROOT / "scripts/lint_store.py", *sorted((ROOT / "scripts/lint").glob("*.py"))]
+
+
+def counts_cache() -> Path | None:
+    """The file with the counts made by this version of the code; None when off (COVERAGE_CACHE=off). In the folder
+    $COVERAGE_CACHE, else ~/.cache/bih-law-lean/coverage, which can be deleted at any time. CI starts without one,
+    so the counts of every merged commit are made afresh."""
+    setting = os.environ.get("COVERAGE_CACHE", "")
+    if setting == "off":
+        return None
+    try:
+        folder = Path(setting) if setting else Path(
+            os.environ.get("XDG_CACHE_HOME") or Path.home() / ".cache") / "bih-law-lean" / "coverage"
+        h = hashlib.sha256(sys.version.encode())
+        for p in counting_code():
+            h.update(p.name.encode() + b"\0" + hashlib.sha256(p.read_bytes()).digest())
+    except (OSError, RuntimeError):
+        return None
+    return folder / f"{h.hexdigest()}.json"
+
+
+def counts_key(act_dir: Path) -> str:
+    """All of an act that coverage_counts reads: what `fingerprint` covers, and meta.json."""
+    meta = act_dir / "meta.json"
+    return hashlib.sha256(fingerprint(act_dir).encode() + (meta.read_bytes() if meta.exists() else b"")).hexdigest()
+
+
+def read_counts(path: Path) -> dict[str, dict]:
+    try:
+        data = json.loads(path.read_text(encoding="utf8"))
+        os.utime(path)
+    except (OSError, ValueError):
+        return {}
+    return {k: c for k, c in data.items() if isinstance(c, dict) and set(c) == set(COVERAGE_KEYS)} \
+        if isinstance(data, dict) else {}
+
+
+def write_counts(path: Path, counts: dict[str, dict]) -> None:
+    """A cache that cannot be written never stops a check."""
+    temporary = None
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.NamedTemporaryFile("w", dir=path.parent, suffix=".tmp", delete=False, encoding="utf8") as file:
+            temporary = Path(file.name)
+            json.dump(counts, file)
+        temporary.replace(path)   # atomic: sessions share the folder
+        for old in path.parent.glob("*.json"):
+            if old.stat().st_mtime < time.time() - CACHE_DAYS * 86400:
+                old.unlink(missing_ok=True)
+    except OSError:
+        if temporary:
+            temporary.unlink(missing_ok=True)
+
+
+def count_all(dirs: list[Path], root: Path) -> dict[Path, dict]:
     workers = min(4, os.cpu_count() or 1)
     if len(dirs) < 8 or workers < 2 or "fork" not in multiprocessing.get_all_start_methods():
         return {d: coverage_counts(d, root) for d in dirs}

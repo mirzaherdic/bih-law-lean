@@ -32,6 +32,7 @@ LINT = ROOT / "findings" / "lint.json"
 ASCII = str.maketrans("čćžšđČĆŽŠĐ", "cczsdCCZSD")
 
 
+@functools.lru_cache(maxsize=None)
 def camel(rel: str) -> str:
     words = re.split(r"[^A-Za-z0-9]+", rel.translate(ASCII))
     return "".join(w[:1].upper() + w[1:] for w in words if w)
@@ -42,6 +43,7 @@ def corpus_acts() -> tuple[str, ...]:
     return tuple(sorted(str(m.parent.relative_to(ROOT / "corpus")) for m in (ROOT / "corpus").glob("*/*/meta.json")))
 
 
+@functools.lru_cache(maxsize=None)
 def module_name(rel: str) -> str:
     """`rs/zakon-o-radu` -> `RsZakonORadu`; long slugs are cut to 60 characters (stable, readable). Where acts in
     corpus/ cut to the same name (a repealed act kept beside its successor of the same title, MH-447), the first in

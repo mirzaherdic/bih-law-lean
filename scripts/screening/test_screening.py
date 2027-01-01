@@ -4,11 +4,14 @@ The fixture tree (fixtures/tree) is a fictional act, findings and one record tha
 in a copy of it and expects the checker to say so. The repository's own records must pass too."""
 import copy
 import json
+import os
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -226,6 +229,60 @@ class Coverage(Base):
         self.fails(rec, "coverage_note")
         rec["acts"][0]["coverage_note"] = "čl. 2 not extracted; deferred to MH-9003"
         self.assertEqual(self.errors(rec), [])
+
+
+class CountsCache(Base):
+    """coverage_of keeps counts between runs, keyed by all they depend on."""
+    def setUp(self):
+        super().setUp()
+        patch = mock.patch.dict(os.environ, {"COVERAGE_CACHE": str(self.tmp / "cache")})
+        patch.start()
+        self.addCleanup(patch.stop)
+        self.act = self.root / "corpus/fixture/zakon-o-primjeru"
+
+    def counted(self):
+        """(result, acts counted afresh)"""
+        with mock.patch.object(check, "coverage_counts", wraps=check.coverage_counts) as count:
+            return check.coverage_of([self.act], self.root)[self.act], count.call_count
+
+    def test_second_run_reads_the_cache(self):
+        first = self.counted()
+        self.assertEqual(first, (check.coverage_counts(self.act, self.root), 1))
+        self.assertEqual(self.counted(), (first[0], 0))
+
+    def test_every_file_of_the_act_counts(self):
+        self.counted()
+        norms = self.act / "norms.jsonl"
+        norms.write_text("\n".join(norms.read_text(encoding="utf8").splitlines()[:2]) + "\n", encoding="utf8")
+        self.assertEqual(self.counted(), (check.coverage_counts(self.act, self.root), 1))
+        for name in ("articles.jsonl", "meta.json", "coverage.jsonl"):
+            path = self.act / name
+            path.write_text((path.read_text(encoding="utf8") if path.exists() else "") + "\n", encoding="utf8")
+            self.assertEqual(self.counted()[1], 1, name)
+
+    def test_changed_code_and_damaged_cache_count_again(self):
+        first, _ = self.counted()
+        extra = self.tmp / "code.py"
+        extra.write_text("x = 1\n", encoding="utf8")
+        with mock.patch.object(check, "counting_code", return_value=[extra]):
+            self.assertEqual(self.counted(), (first, 1))
+        for damage in ("", "[]", '{"a": 1}'):
+            check.counts_cache().write_text(damage, encoding="utf8")
+            self.assertEqual(self.counted(), (first, 1))
+
+    def test_off_and_unusable_folder(self):
+        with mock.patch.dict(os.environ, {"COVERAGE_CACHE": "off"}):
+            self.assertEqual([self.counted()[1], self.counted()[1]], [1, 1])
+        (self.tmp / "cache").write_text("a file", encoding="utf8")
+        self.assertEqual(self.counted()[1], 1)
+
+    def test_key_names_all_code_that_is_loaded(self):
+        code = ("import sys; from pathlib import Path; root = Path(sys.argv[1]); sys.path.insert(0, str(root / 'scripts/corpus')); "
+                "import coverage; print(*[m.__file__ for m in list(sys.modules.values()) if getattr(m, '__file__', None) "
+                "and root in Path(m.__file__).parents], sep='\\n')")
+        loaded = subprocess.run([sys.executable, "-c", code, str(check.ROOT)], check=True, capture_output=True, text=True).stdout
+        self.assertTrue(loaded.strip())
+        self.assertEqual({Path(p) for p in loaded.split("\n") if p} - set(check.counting_code()), set())
 
 
 if __name__ == "__main__":
