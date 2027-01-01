@@ -982,8 +982,9 @@ def offence_list(before: str) -> bool:
 
 
 # "Na ček se primjenjuju sljedeće odredbe Zakona o mjenici (…):" and a list "5) o plaćanju (član 42.),": the introduction
-# names the act the articles in parentheses are of (MH-1964, FBiH Zakon o čeku čl. 26).
-APPLIED = re.compile(r"[^\n]*primjenjuj\w*[^\n:]*\bodred[^\n:]*[ \t]Zakona[ \t]+o\b[^\n]*:[ \t]*\n", re.I)
+# names the act the articles in parentheses are of (MH-1964, FBiH Zakon o čeku čl. 26; in the RS law in ekavian Cyrillic, whose њ is read ň,
+# MH-3155). "odredbe ovog zakona o trasiranoj mjenici" are this act's own.
+APPLIED = re.compile(r"[^\n]*primj?e(?:nj|ň)uj\w*[^\n:]*\bodred[^\n:]*(?<!\bovog)[ \t]Zakona[ \t]+o\b[^\n]*:[ \t]*\n", re.I)
 
 
 def applied_provisions(before: str) -> bool:

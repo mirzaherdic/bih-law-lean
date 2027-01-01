@@ -159,6 +159,7 @@ import BihLaw.Lint.Generated.RsZakonOBankamaRepublikeSrpske
 import BihLaw.Lint.Generated.RsZakonOIzvrsnomPostupku
 import BihLaw.Lint.Generated.RsZakonOLijecenjuNeplodnostiPostupcimaBiomedicinskiPotpomogn
 import BihLaw.Lint.Generated.RsZakonOLovstvu
+import BihLaw.Lint.Generated.RsZakonOMjenici
 import BihLaw.Lint.Generated.RsZakonONaucnoistrazivackojDjelatnostiITehnoloskomRazvoju
 import BihLaw.Lint.Generated.RsZakonOObaveznomZdravstvenomOsiguranju
 import BihLaw.Lint.Generated.RsZakonOOsnovnomVaspitanjuIObrazovanju

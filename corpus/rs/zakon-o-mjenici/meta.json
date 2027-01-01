@@ -1,0 +1,33 @@
+{
+  "title": "Закон о меници",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 32/01",
+  "source_urls": [
+    "http://web.archive.org/web/20220120110353id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mf/Documents/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%BC%D1%98%D0%B5%D0%BD%D0%B8%D1%86%D0%B8%20%D0%A1%D0%93%20%D0%A0%D0%A1%2032_01.pdf",
+    "http://web.archive.org/web/20240424184312/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mf/PAO/Pages/default.aspx"
+  ],
+  "fetched_at": "2027-01-01T18:06:44Z",
+  "consolidated": true,
+  "articles": 116,
+  "notes": [
+    "32/01: one gazette issue, no amendment.",
+    "Закон о меници, Službeni glasnik Republike Srpske 32/01 (14. 7. 2001, No. 846), in force on the eighth day after publication (čl. 116). The gazette prints the ekavian title and text; later acts and the Ministry cite it as 'Закон о мјеници'.",
+    "Text: gazette pages 720 to 730 of Službeni glasnik Republike Srpske 32/01, a scan without a text layer that the Ministry of Finance of RS posted on its page (vladars.net), read in the Wayback Machine and transcribed by eye (scripts/corpus/transcribed/rs-zakon-o-mjenici-32-01.txt); the file's hash is checked on every build. The signature and the closing formula are left out.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 1992 to 2026 (gazette_toc.py, MH-3155) and the Assembly's list of laws (from December 2003) name no act that amends, corrects or repeals this law; the Ministry's page of April 2024 lists it with 32/01 alone. Issues whose list could not be read: corpus/sources/rs--bills-and-cheques.md.",
+    "Compared word by word with the FBiH law on the same subject (corpus/fbih/zakon-o-mjenici), which has the same model: every difference was looked at on the scan. The articles are numbered alike up to čl. 97 only.",
+    "Paragraphs carry no numbers, except in čl. 114, where they are printed '1.' and '2.'; elsewhere '1.', '1)' and '-' are list items.",
+    "Slips of the print kept as they stand: čl. 15 'идносирати'; čl. 17 st. 1 'ток другог'; čl. 26 st. 1 'прихваћена' without its opening quotation mark; čl. 32 st. 2 'издржава' (for 'изражава'); čl. 42 st. 2 'трасат може одредити' (the FBiH law: 'trasant'); čl. 47 st. 1 'Трасат' (the sense needs 'трасант'); čl. 57 'ако ако'; čl. 63 'се о потврдити'; čl. 79 st. 2 'став овог закона' without the paragraph's number; čl. 84 st. 1 'парничну неспособност' (for 'способност'); čl. 94 'против трасата'; čl. 97 'државне'; čl. 104 'ставу' and 'надележни'; čl. 108 'чињења које'. A rule that turns on one of these words must say so."
+  ],
+  "published": {
+    "issue": "32/01",
+    "date": "2001-07-14",
+    "source": "act list of Službeni glasnik Republike Srpske 32/01 on online.slglasnik.org (gazette_toc.py, MH-3155)"
+  },
+  "consolidation": {
+    "status": "as_published",
+    "by": "the National Assembly of RS",
+    "by_bs": "Narodna skupština RS",
+    "evidence": "one gazette issue, no amendment"
+  }
+}

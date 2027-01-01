@@ -16,6 +16,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/rs--tobacco-and-spas.md`: smoking in public places, tobacco advertising, tobacco and minors, spas.
 `corpus/sources/rs--health-institutions-and-records.md`: conditions for starting work, certification, IZIS, nomenclature, community care, laboratory samples; public health, medicines, assisted reproduction and mental health (MH-3101).
 `corpus/sources/rs--obligations.md`: law on obligations.
+`corpus/sources/rs--bills-and-cheques.md`: bills of exchange and cheques.
 `corpus/sources/rs--property-and-planning.md`: property, inheritance, agricultural land, spatial planning.
 `corpus/sources/rs--administration.md`: administrative procedure and disputes, access to information.
 `corpus/sources/rs--labour.md`: labour, strike, safety at work and labour disputes.

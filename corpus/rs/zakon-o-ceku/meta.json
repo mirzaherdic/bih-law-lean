@@ -1,0 +1,33 @@
+{
+  "title": "Закон о чеку",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 32/01",
+  "source_urls": [
+    "http://web.archive.org/web/20220120112232id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mf/Documents/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D1%87%D0%B5%D0%BA%D1%83%20%D0%A1%D0%93%20%D0%A0%D0%A1%2032_01.pdf",
+    "http://web.archive.org/web/20240424184312/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mf/PAO/Pages/default.aspx"
+  ],
+  "fetched_at": "2027-01-01T18:06:44Z",
+  "consolidated": true,
+  "articles": 30,
+  "notes": [
+    "32/01: one gazette issue, no amendment.",
+    "Закон о чеку, Službeni glasnik Republike Srpske 32/01 (14. 7. 2001, No. 845), in force on the eighth day after publication (čl. 30). Čl. 26 applies named articles of the Закон о меници (corpus/rs/zakon-o-mjenici) to the cheque.",
+    "Text: gazette pages 718 to 720 of Službeni glasnik Republike Srpske 32/01, a scan without a text layer that the Ministry of Finance of RS posted on its page (vladars.net), read in the Wayback Machine and transcribed by eye (scripts/corpus/transcribed/rs-zakon-o-ceku-32-01.txt); the file's hash is checked on every build. The signature and the closing formula are left out.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 1992 to 2026 (gazette_toc.py, MH-3155) and the Assembly's list of laws (from December 2003) name no act that amends, corrects or repeals this law; the Ministry's page of April 2024 lists it with 32/01 alone. Issues whose list could not be read: corpus/sources/rs--bills-and-cheques.md.",
+    "Compared word by word with the FBiH law on the same subject (corpus/fbih/zakon-o-ceku), which has the same model: every difference was looked at on the scan. Čl. 15 st. 1 tač. 3 prints forty days for a cheque issued outside Europe, where the FBiH law has sixty.",
+    "Paragraphs carry no numbers; '1.' and '1)' are list items.",
+    "Slips of the print kept as they stand: čl. 7 st. 2 'Трасат који изда чек' (the sense needs 'трасант'); čl. 8 'реминент'; čl. 22 'утрђује'; čl. 26 tač. 2 'садрже', tač. 11 'застерелости' with 'чл. 81. до 86.' (limitation is čl. 80 to 86 of the Закон о меници), tač. 16 'о остале одредбе'; čl. 27 'прописи … који важи'. A rule that turns on one of these words must say so."
+  ],
+  "published": {
+    "issue": "32/01",
+    "date": "2001-07-14",
+    "source": "act list of Službeni glasnik Republike Srpske 32/01 on online.slglasnik.org (gazette_toc.py, MH-3155)"
+  },
+  "consolidation": {
+    "status": "as_published",
+    "by": "the National Assembly of RS",
+    "by_bs": "Narodna skupština RS",
+    "evidence": "one gazette issue, no amendment"
+  }
+}

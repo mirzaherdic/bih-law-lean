@@ -47588,7 +47588,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **238** · reference to a deleted provision: **52** · repeated word: **81**
+Total: broken reference to another act: **3** · broken internal reference: **238** · reference to a deleted provision: **52** · repeated word: **82**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -48673,6 +48673,12 @@ broken internal reference: 1
 repeated word: 1
 
 - LINT-00465 (certain, repeated word) čl. 23: “са са”. 'са са' in čl. 23 st. 5, the same word twice in a row. Checked: the gazette page of Službeni glasnik Republike Srpske 63/24 prints 'у складу са са прописима' (text layer of the copy on lovcirs.com; the FAOLEX copy, bih234729, has the same; MH-2834). Lean: `BihLaw.Lint.Generated.RsZakonOLovstvu.lint_00465`
+
+### corpus/rs/zakon-o-mjenici
+
+repeated word: 1
+
+- LINT-00606 (certain, repeated word) čl. 57: “ако ако”. 'ако ако' in čl. 57 st. 3, the same word twice in a row. Checked: the gazette page of Službeni glasnik Republike Srpske 32/01 prints 'ако ако' (scan posted by the Ministry of Finance, Wayback Machine snapshot of 20 January 2022, read in MH-3155). Lean: `BihLaw.Lint.Generated.RsZakonOMjenici.lint_00606`
 
 ### corpus/rs/zakon-o-naucnoistrazivackoj-djelatnosti-i-tehnoloskom-razvoju
 

@@ -70,8 +70,13 @@ class OffenceListTest(unittest.TestCase):
         self.assertEqual(hits("Na ček se primjenjuju sljedeće odredbe Zakona o mjenici (\"Službene novine\", broj 32/00):\n"
                               "1) o razlikama o svoti (član 8.)\n2) o protestu (čl. 71. do 78. i član 79. stav 2.),"), [])
 
+    def test_list_of_another_laws_provisions_in_ekavian(self):
+        self.assertEqual(hits("На чек се примењују следеће одредбе Закона о меници:\n1) о разликама у износу (члан 8.);\n"
+                              "2) о протесту (чл. 71. до 78. и члан 79. став 2.)."), [])
+
     def test_list_of_this_laws_provisions(self):
         self.assertEqual(hits("Na vlastitu mjenicu primjenjuju se odredbe ovog zakona:\n- o plaćanju (čl. 42.),"), ["čl. 42"])
+        self.assertEqual(hits("Примењују се одредбе овог закона о трасираној меници:\n- о плаћању (чл. 42.),"), ["čl. 42"])
 
     def test_list_of_offences_the_criminal_code_prescribes(self):
         text = "(1) Zakon se primjenjuje na krivična djela propisana %s:\n1) protiv života:\n1. teško ubistvo (član 125. stav 2),"
