@@ -1,0 +1,29 @@
+{
+  "title": "Odluka o jedinstvenom načinu obračuna i iskazivanja efektivne kamatne stope na kredite i depozite",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 81/17",
+  "source_urls": [
+    "https://www.fba.ba/images/banke_podzakonski_2/19_odluka_o_jedinstvenom_obracunu_eks_na_kredite_i_depo_bos.pdf"
+  ],
+  "fetched_at": "2027-01-01T15:39:52Z",
+  "consolidated": false,
+  "articles": 11,
+  "notes": [
+    "Decision of 13 October 2017 (broj U.O.-08-20/17) under Zakon o bankama 27/17 čl. 114 and 248, Zakon o mikrokreditnim organizacijama 59/06 čl. 17 and Zakon o zaštiti korisnika finansijskih usluga 31/14 čl. 11; in force on the eighth day after publication. It ends the decision of the same title 48/12 (consolidated) and 23/14, except its čl. 17 for the reports of čl. 10 st. 2.",
+    "Text: the Agency's PDF of the act as adopted by its Upravni odbor (fba.ba, /images/banke_podzakonski_2/19_odluka_o_jedinstvenom_obracunu_eks_na_kredite_i_depo_bos.pdf; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Act of the Upravni odbor of the Agencija za bankarstvo Federacije Bosne i Hercegovine (Zakon o Agenciji za bankarstvo FBiH 75/17 čl. 5 st. 1 tač. h, čl. 19 st. 1). It reaches beyond banks: it binds microcredit organisations too (čl. 1).",
+    "The Metodologija, which čl. 4 makes part of the decision, is the entry 'Metodologija' after the articles. Its Obrazac 1 (Plan otplate kredita) and Obrazac 2 (Plan isplate depozita) are empty tables whose columns the Metodologija describes in parts IV and V: not ingested.",
+    "In the formulas the index of NNTk, DIKk, IKk, DTNDk and TNDk is a subscript, the exponent is written after '^', and a fraction with '/'. Kept as printed: part IV tač. 14 refers to 'tački 1.'; 'UDTNDk =∑k DTNDk' in tač. 15.",
+    "Amendments: the act lists of Službene novine FBiH 2014–2026 (gazette_toc.py --gazette fbih, issuing body Agencija za bankarstvo FBiH, 302 acts, read 2027-01-01 up to issue 100/26, MH-3135; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 were not conclusive) list no act amending or repealing it.",
+    "Lines the PDF breaks inside a sentence joined (3×): '17), čl. 114. i 248.' + 'Zakona o bankama („S'; 'Federacije BiH“, br.' + '48/12-prečišćen teks'; 'te (u daljem tekstu:' + 'Odluka).'.",
+    "Titles the PDF prints on the line of the article's first sentence split off as its heading: Pojmovi; Metodologija izračuna efektivne kamatne stope.",
+    "Formulas, which the PDF's text layer scatters or omits, read from a rendering of the page and written on one line in their place: 'NNTk × (1 + GKS/100)^(-(d/t))'; 'd/t = [(yyyy(0).12.31. - dat(0)) / t(0)] + [yyyy(k) - yyyy(0) - 1] + [(dat(k) - (yyyy(k) - 1).12.31.) / t(k)]'; 'd/t = [(yyyy(0).12.31. - dat(0)) / t(0)] + [yyyy(k) - yyyy(0) - 1] + [(dat(k) - (yyyy(k) - 1).12.31.) / t(k)]'; '∑k [NNTk × (1 + GKS/100)^(-(d/t))] = 0.'; 'EKS = GKS × UDIK / (UDIK - UDTND)'; 'DIKk = [(IKk) × (1 + GKS/100)^(-(d/t))]'; 'DTNDk = [(TNDk) × (1 + GKS/100)^(-(d/t))]'; 'NNTk × (1 + EKS/100)^(-(d/t))'; '∑k [NNTk × (1 + EKS/100)^(-(d/t))] = 0.'.",
+    "Cyrillic letters inside Latin words replaced by the Latin letters they look like: zaklјučenog."
+  ],
+  "published": {
+    "issue": "81/17",
+    "date": "2017-10-20",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3135)"
+  }
+}

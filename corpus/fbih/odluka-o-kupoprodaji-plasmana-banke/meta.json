@@ -1,0 +1,38 @@
+{
+  "title": "Odluka o kupoprodaji plasmana banke",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 81/17, 86/20, 35/25",
+  "source_urls": [
+    "https://www.fba.ba/upload/docs/odluka_o_kupoprodaji_plasmana_banke_nesl_pr_tekst_final_kH2.pdf",
+    "https://www.fba.ba/images/banke_podzakonski_2/11_odluka_o_kupoprodaji_plasmana_bos.pdf",
+    "https://www.fba.ba/upload/docs/3_odluke_o_izmjeni_i_dopuni_odluke_o_kupoprod_plasm_banke_19_11_20_bos_M5t.pdf",
+    "https://www.fba.ba/upload/docs/3_odluka_o_izm_odluke_o_kupoprodaji_plasm_banke_za_uo_bos_aAg.pdf"
+  ],
+  "fetched_at": "2027-01-01T15:39:51Z",
+  "consolidated": true,
+  "articles": 16,
+  "notes": [
+    "Decision of 13 October 2017 (81/17) amended by 86/20 (27. 11. 2020) and 35/25 (14. 5. 2025), under Zakon o bankama 27/17.",
+    "Text: the consolidated text on the Agency's page (fba.ba, PDF with a text layer, Bosnian), labelled 'Neslužbeno prečišćeni tekst'. Not compared with the gazette, which has no free act text.",
+    "Neslužbeno prečišćeni tekst of the Agency: its text was compared word by word with the Agency's PDF of the decision as first published (/images/banke_podzakonski_2/11_odluka_o_kupoprodaji_plasmana_bos.pdf) and with the two amending decisions; every difference follows from them, except spelling ('donijeti će' for 'donijet će') and spacing (MH-3135). It prints no preamble.",
+    "Decision of the Upravni odbor of the Agencija za bankarstvo Federacije Bosne i Hercegovine (Zakon o Agenciji za bankarstvo FBiH 75/17 čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c). It binds banks with their seat in FBiH that hold the Agency's licence; banks licensed in FBiH that work in Brčko District are supervised by the Agency under the entity law (Brčko Zakon o bankama čl. 9).",
+    "čl. 7 cites 'članom 1 0.' and 'članu 1 1.' (the numbers printed with a space): written 10. and 11.",
+    "Kept as printed: 'Nominalnu knjigovodstvena vrijednost' (čl. 2 st. 1 tač. e).",
+    "Prilog 1 (the form of the request for the Agency's consent) and Prilog 2 (the form of the report on the sale) are tables to be filled in and are not ingested.",
+    "Amendments: the act lists of Službene novine FBiH 2014–2026 (gazette_toc.py --gazette fbih, issuing body Agencija za bankarstvo FBiH, 302 acts, read 2027-01-01 up to issue 100/26, MH-3135; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 were not conclusive) list 86/20 and 35/25 as the only acts amending it and none repealing it.",
+    "Layout of the PDF repaired (a space inside a number, a hyphen lost at a line end): 'članom 1 0. ove' → 'članom 10. ove'; 'članu 1 1. ove' → 'članu 11. ove'; 'prodavca . Ugovorom' → 'prodavca. Ugovorom'."
+  ],
+  "published": {
+    "issue": "81/17",
+    "date": "2017-10-20",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3135)"
+  },
+  "consolidation": {
+    "status": "unofficial",
+    "by": "Agencija za bankarstvo Federacije Bosne i Hercegovine",
+    "by_bs": "Agencija za bankarstvo Federacije Bosne i Hercegovine",
+    "label": "Neslužbeno prečišćeni tekst",
+    "evidence": "Neslužbeno prečišćeni tekst of the Agency"
+  }
+}
