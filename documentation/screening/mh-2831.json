@@ -1,0 +1,237 @@
+{
+ "issue": "MH-2831",
+ "kind": "sweep",
+ "title": "State, RS and Brčko laws on the execution of sanctions against their criminal procedure laws, and the state criminal code against its procedure and execution laws",
+ "date": "2027-01-01",
+ "acts": [
+  {
+   "dir": "state/krivicni-zakon-bosne-i-hercegovine",
+   "fingerprint": "50b1861f7dcdf2849f283f7cc97c0d52351cd0a14a5a711863f334088f09b735",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine",
+   "fingerprint": "d412f38e29b6c417711a137d81cb59b6a4427228984c7ded9fc6182096c29a0c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-krivicnom-postupku-republike-srpske",
+   "fingerprint": "65cf423dcfc6f1b6bb68ca6b06d26bcf8b51f24e2da48ece0836e0c23be9e148",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "2fec164e6635ffe182e24a0038b22fcde8463a9f7a310e4661b6226b711f969d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+   "fingerprint": "68860606e7e6320aaa2445bfc59f451bc44842b926426cb97fc1d2de8cfcc955",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+   "fingerprint": "929e34cff27bba5b767348f5d4638ba66aca7fb2f4b6711c0884036b9ea78e1c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine",
+   "fingerprint": "48f8885f85d03e12ec5c53ee2d204ee5f23fc7876075366d2b29b239a45f83c6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 1–252"
+    ],
+    "note": "Nothing new found; `found` only carries over the findings of MH-2345. Closes what MH-2345 left to MH-96: the code against the state procedure and execution laws. Čl. 1–144 and 243–245 read for this; the other articles of 145–252 only searched by word for matters of execution and procedure (leads file). MH-2345 read the code whole within itself and against other laws; its findings are listed as related because this entry takes the place of its entry on the same provisions.",
+    "evidence": [
+     "documentation/leads/mh-2831-execution-against-procedure.md",
+     "documentation/leads/mh-2345-state-criminal-code.md"
+    ],
+    "related": [
+     "BIH-3559",
+     "BIH-3562",
+     "BIH-3564",
+     "BIH-3565",
+     "BIH-3566",
+     "BIH-3567",
+     "BIH-3568",
+     "BIH-3569",
+     "BIH-3570",
+     "BIH-3571",
+     "BIH-3572",
+     "BIH-3573",
+     "BIH-3574",
+     "BIH-3575",
+     "BIH-3576",
+     "BIH-3577",
+     "BIH-3578",
+     "BIH-3579",
+     "BIH-3580",
+     "BIH-3581",
+     "BIH-3582",
+     "BIH-3583",
+     "BIH-3584",
+     "BIH-3585",
+     "BIH-3586",
+     "BIH-3587",
+     "BIH-3588",
+     "BIH-3589",
+     "BIH-3590"
+    ],
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "execution laws against the procedure law of the same legislator: start of execution, calling to serve, postponement, interruption, conditional release, security measures, house imprisonment, fines turned into prison, objects and gain, costs"
+    ],
+    "note": "Read by topic against the procedure law of the same legislator; articles listed in the leads file. Brčko procedure law compared with the state one by machine, differences read. Each pair is settled by a priority rule, an express clause, or conduct that honours both.",
+    "evidence": [
+     "documentation/leads/mh-2831-execution-against-procedure.md"
+    ],
+    "acts": [
+     "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine",
+     "rs/zakon-o-krivicnom-postupku-republike-srpske",
+     "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "comparisons across two acts"
+    ],
+    "note": "One schedule takes one act. Read by hand. Schedules within the execution laws: MH-2623."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "comparisons across two acts"
+    ],
+    "note": "One schedule takes one act. Periods of two laws (review of psychiatric treatment in RS: BIH-3863, rejected) compared by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "execution laws against the procedure law of the same legislator: start of execution, calling to serve, postponement, interruption, conditional release, security measures, house imprisonment, fines turned into prison, objects and gain, costs",
+     "state criminal code against the state procedure and execution laws, same topics"
+    ],
+    "note": "No rule of one act found empty because of the other.",
+    "evidence": [
+     "documentation/leads/mh-2831-execution-against-procedure.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "execution laws against the procedure law of the same legislator: start of execution, calling to serve, postponement, interruption, conditional release, security measures, house imprisonment, fines turned into prison, objects and gain, costs",
+     "state criminal code against the state procedure and execution laws, same topics"
+    ],
+    "note": "No duty of one act found that the other makes impossible.",
+    "evidence": [
+     "documentation/leads/mh-2831-execution-against-procedure.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "definitions and short names of the seven acts"
+    ],
+    "note": "133 definitions, 31 aliases, 133 uses, 20 circles. The circles are names that contain themselves (Sud, tužilac, Krivični zakon), original and copy, or convicted person and recidivist: harmless. Terms defined in both acts of one order (osuđeni, pravno lice, ovlašćeno službeno lice): each holds for its own act; the RS difference on osuđeni is in the leads file.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/krivicni-zakon-bosne-i-hercegovine corpus/state/zakon-o-krivicnom-postupku-bosne-i-hercegovine corpus/rs/zakon-o-krivicnom-postupku-republike-srpske corpus/brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine corpus/state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera corpus/rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske corpus/brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2831-execution-against-procedure.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "execution laws against the procedure law of the same legislator: start of execution, calling to serve, postponement, interruption, conditional release, security measures, house imprisonment, fines turned into prison, objects and gain, costs",
+     "state criminal code against the state procedure and execution laws, same topics"
+    ],
+    "note": "Two silences looked at: the psychiatric measure for a person not accountable (RS) and a convict of the Brčko court living in an entity. Both have an outcome through the court's decision or a reference to another law.",
+    "evidence": [
+     "documentation/leads/mh-2831-execution-against-procedure.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "execution laws against the procedure law of the same legislator: start of execution, calling to serve, postponement, interruption, conditional release, security measures, house imprisonment, fines turned into prison, objects and gain, costs",
+     "state criminal code against the state procedure and execution laws, same topics"
+    ],
+    "note": "Dates of the acts used for priority in each pair. The consolidated state execution law does not show which amendment wrote which article; no dropped pair depends on that.",
+    "evidence": [
+     "documentation/leads/mh-2831-execution-against-procedure.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No quotas or shares of one whole between these acts. Whether both norms of a pair can be honoured was judged by hand under semantic."
+   }
+  ]
+ }
+}
