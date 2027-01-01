@@ -38,6 +38,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Ustav Bosansko-podrinjskog kantona Goražde (MH-2312) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o pružanju besplatne pravne pomoći (MH-2947) | `notes/canton-bosansko-podrinjski.md` |
 | Social protection law and veterans' supplementary rights law (MH-3049) | `notes/canton-bosansko-podrinjski.md` |
+| Pedagogical standards for primary education (MH-3182) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o gradnji (MH-208) | `notes/canton-hercegovacko-neretvanski.md` |
 | Internal affairs law (MH-206) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o prostornom uređenju (MH-786) | `notes/canton-hercegovacko-neretvanski.md` |

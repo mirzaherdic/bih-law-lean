@@ -209,3 +209,12 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   8. 5. 2014), 12/19 (25. 9. 2019) or 7/26 (12. 6. 2026). Value keys besides the MH-744 ones: `hours_full_day`, `hours_half_day`,
   `hours_short_stay_min` / `_max`, `groups_min`, `age_years_min_primary_completed`, `age_years_below`, `count_from_parents`,
   `count_from_employees`. Leads: `documentation/leads/mh-759-bpk-preschool-adult.md`.
+- Pedagogical standards for primary education of Bosansko-podrinjski kanton Goražde (MH-3182: 10/23 with 7/24 to 10/26; text in
+  `scripts/corpus/bpk_primary_standards_norms.txt`) use the MH-184 bodies and the MH-435 rules for tables: one norm per row of a class-size, teaching-norm
+  or preparation table, one norm on the paragraph for a table of weekly hours (every task with its hours in `action`, the total and the larger items in
+  `values`), one norm per cabinet for equipment (`<item>_count`), one per letter for lists of rooms. The table a row stands in is a condition. Where two
+  provisions of the act give different numbers for the same thing, each norm has a condition naming the other. Further addressees: `these Standards (…)`,
+  `school (music, ballet or art; …)`, `school with special status (…)`, `teacher (extended stay leader; …)`, `professional associate (teaching technology
+  operator and EMIS officer; …)`, `school employee (caretaker-stoker; …)`, `(cleaner; …)`, `(cook; …)`, `(driver; …)`, `(porter; …)`. Value keys: `count_opt`,
+  `classes_min` / `_opt` / `_max`, `<post>_count_per_class` (0.03), `preparation_hours_per_lesson`, `lessons_per_week_per_pupil_above_max`, `lesson_minutes_<grades>`,
+  `hours_per_week_total` (the whole week on the last part of a split table), `corridor_width_cm_min_<case>`; decimals are JSON numbers.

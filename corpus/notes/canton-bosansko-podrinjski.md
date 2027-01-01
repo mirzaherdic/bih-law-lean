@@ -303,3 +303,18 @@ Acts: `canton-bosansko-podrinjski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zr
 - **Citing.** Social protection čl. 88 st. (2) numbers the rights '1.' to '11.'; st. (3) and čl. 89–93b cite them as items a) to k), as the gazette prints them (LINT-00515 to 00530). Čl. 58 st. (1) has a second, unnumbered sentence on a line of its own.
 - **Leads, not findings** (search: MH-3288)**.** Čl. 103 st. (1) and (3) let the parent file until 30 April, st. (5) ends the right by 31 March; čl. 105 st. (3) was upheld in U-9/24 (4/25): a candidate about its 60 days
   starts from that judgment; veterans čl. 78 st. (2) finishes pending procedures under the old law, social protection čl. 133 st. (2) under the new one.
+
+## Pedagogical standards for primary education (MH-3182)
+
+Act: `canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-osnovni-odgoj-i-obrazovanje`
+
+- **Dates.** Every amending act entered into force on adoption, before publication (read in the gazette issues): 7/24 on 23. 7. 2024, 7/25 on 13. 6. 2025, 10/25 on 10. 10. 2025,
+  13/25 on 16. 12. 2025, 9/26 on 13. 7. 2026; the corrections are of 3. 12. 2025 (13/25) and 20. 7. 2026 (10/26). The act itself: 5. 7. 2023, published 29. 8. 2023.
+- **Not covered**: Prilog broj 1 (čl. 50, 73) is not in the text (MH-3185).
+- **Leads, not findings** (search: MH-3493)**.** Within the act: music school classes čl. 6 st. (1) (6, 12, 24) and čl. 54 st. (2) (5, 18, 30); choir and orchestra čl. 8 (12 to 36) and čl. 54 st. (4) c) (20 to
+  50); chamber music 2 to 11 and 2 to 8; special classes čl. 8 (maxima 4 to 8, or 2 to 10 in a regular school), čl. 58 st. (3) a) (6 to 10) and st. (8) (2 to 10); lesson of grade I in a
+  special school 35 minutes (čl. 58 st. (4)) and 40 in a special class (st. (8)); land 15 to 20 m² per pupil (čl. 36 st. (4)), 'exceptionally' up to 15, and 12 m² as the minimum in čl. 39; a vacant post of
+  porter only above 35 classes (čl. 35 st. (9)), the maximum of čl. 6; čl. 53 st. (2) describes čl. 9 and 10 as class-size rules; the correction 10/26 removed the number of porters.
+- **Against the law on primary education** (5/16 …): lesson in a special school 40 minutes (čl. 29 st. (3)) and 35 here; at least 6 classes to found a music school (čl. 14 st. (1)) and 5 here; at most 25 hours of
+  direct educational work a week (čl. 76 st. (2), exceptionally 30 for one half-year) and 30 here for the extended-stay leader (čl. 19) and the group in training for work (čl. 20 st. (1)).
+- **Assistants**: čl. 21 st. (2) accepts viša or visoka sprema of a teaching field, čl. 28 st. (4) (7/25) only visoka with listed profiles; they concern different classes (special, regular).
