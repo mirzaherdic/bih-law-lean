@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3170 · Norms of the two Western Balkans agreements on higher education extracted (44 and 42, every paragraph and item read); the agreement on qualifications and the CEFTA agreement on doctors, dentists and architects bind BiH since 21 February 2024 (CIP); search filed as MH-3474
 - 2027-01-01 · MH-3155 · RS Zakon o mjenici and Zakon o čeku (both 32/01) and the rulebook on the form of the bill (55/01 with 87/05, 116/08, 33/09 applied) ingested from gazette scans the Ministry of Finance posted (Wayback Machine, transcribed); no amendment of either law found 1992 to 2026; linter reads a list of another law's provisions in Cyrillic ekavian; extraction filed as MH-3462, search after it
 - 2027-01-01 · MH-3153 · Ingested the FBiH laws on factoring (14/16, 74/20; 106 articles) and on the Development Bank (37/08; 40) and the new Government decree on the bank's supervision (96/26, gazette pages found on fba.ba; 219); four lint entries; filed MH-3459, MH-3460 (norms) and MH-3461 (candidate search).
 - 2027-01-01 · MH-3146 · FBiH payment acts ingested from the Ministry of Finance's Word files: law on internal payments 48/15 (ended 13. 8. 2026 by 59/26 on payment accounts), cash decree 72/15, 82/15, law on payment transactions 32/00, 28/03 and five instructions. The three instructions of 83/15 ended with 100/26 and were left out. Follow-ups: norms MH-3437, search MH-3438, decree on transport of cash MH-3439.

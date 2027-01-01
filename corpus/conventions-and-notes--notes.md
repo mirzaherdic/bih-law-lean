@@ -40,6 +40,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Prison and detention bylaws (MH-2905) | `notes/state--criminal-law-bylaws.md` |
 | Assignment, pay, work for the common good, security measures, testing, detainees' money (MH-2906) | `notes/state--criminal-law-bylaws.md` |
 | Costs of criminal procedure, DNA samples, prisoners' complaints (MH-2907) | `notes/state--criminal-law-bylaws.md` |
+| Western Balkans agreements on higher education (MH-3170) | `notes/state--education.md` |
 | Central Election Commission by-laws on voting, counting and complaints, 2026 (MH-2919) | `notes/state--elections.md` |
 | Central Election Commission by-laws on polling places, voter lists, observers and its rules of procedure (MH-2930) | `notes/state--elections.md` |
 | Financing of political parties and its by-laws (MH-2932) | `notes/state--elections.md` |

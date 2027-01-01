@@ -132,13 +132,18 @@ unavailable.
 |---|---|---|---|---|
 | Lisbon Recognition Convention (ETS 165), 11 April 1997 | 16/03, item 115 | Yes, since 1 March 2004 (the day by an unofficial source) | UNESCO's page of the convention (signed 17 July 2003); the list of parties of the Council of Europe in a copy of TU München; table of studyineurope.eu (1 March 2004) | **Ingested** (44 articles) |
 | Global Convention, 25 November 2019 | 2/25, item 8 | Yes, since 18 June 2025 | Dutch treaty database, treaty 013577 (deposit 18 March 2025); NIAD-QE (Japan) has the same | **Ingested** (25) |
-| Western Balkans agreement on higher education qualifications, 3 November 2022 | 1/24, item 14 | In force generally and ratified by BiH; the day for BiH not found | Declaration of the EU-Western Balkans summit, 13 December 2023 (eeas.europa.eu); Regional Cooperation Council (all six ratified) | **Ingested** (17) |
-| CEFTA: doctors, dentists, architects, 3 November 2022 | 1/24, item 15 | In force generally and ratified by BiH; the day for BiH not found | the same two | **Ingested** (25 and Aneks I-III) |
+| Western Balkans agreement on higher education qualifications, 3 November 2022 | 1/24, item 14 | Yes, since 21 February 2024 (MH-3170) | CIP, cip.gov.ba/news/98, 6 March 2024; generally since 1 June 2023 (MIA, 1 June 2023) | **Ingested** (17) |
+| CEFTA: doctors, dentists, architects, 3 November 2022 | 1/24, item 15 | Yes, since 21 February 2024 (MH-3170) | the same notice of CIP | **Ingested** (25 and Aneks I-III) |
 | CEFTA: nurses, veterinarians, pharmacists, midwives, 16 October 2023 | 6/24 | Not established | Cooperation and Development Institute, Tirana, 10 December 2024 (BiH ratified, being implemented); no day of deposit or entry into force found | **Ingested** (25 and Aneks I-IV) |
-| Western Balkans agreement on access to higher education, 14 October 2024 (not in the inventory of MH-2791; its čl. 7 recognises secondary qualifications) | 6/25 | Not established | Cooperation and Development Institute, 23 July 2025 (ratified by Albania, BiH, Montenegro, North Macedonia; three are needed) | **Ingested** (11) |
+| Western Balkans agreement on access to higher education, 14 October 2024 (not in the inventory of MH-2791; its čl. 7 recognises secondary qualifications) | 6/25 | By inference, since a day before 16 October 2025 (MH-3170) | Chair's conclusions of the economic ministerial, 16 October 2025 (gov.uk: in force in four signatories, not named); Cooperation and Development Institute, 23 July 2025 (the four that ratified: Albania, BiH, Montenegro, North Macedonia) | **Ingested** (11) |
 
 The last four enter into force for a party on the 30th day after its own deposit, or after the third deposit if that is later; North Macedonia is
 the depositary. No list of deposits by it was found. For the CEFTA agreement of 2023 and the agreement on access, look again before a finding rests on either.
+
+Second look for the days (MH-3170, 2027-01-01). CIP's notice: 'za Bosnu i Hercegovinu stupili su na snagu 21.02.2024. godine', on the two agreements of 2022. Albanian list of treaties:
+`punetejashtme.gov.al/wp-content/uploads/2024/08/Aktet-e-Western-Balkans-1.pdf` (both of 2022 in force on 1 June 2023; no day for that of 2023). Radio Slobodna Evropa, 16 October 2025
+(`slobodnaevropa.org/a/33561802.html`): all four agreements 'zvanično stupili na snagu u BiH', without a day. Still no day for the agreement on access or for the CEFTA agreement of 2023: mcp.gov.ba did not answer,
+most of CIP's later news pages (104-200) gave a server error, scantv.al refused; searches in English, Bosnian, Macedonian and Albanian gave no notice of the depositary.
 
 Searched without result, so that nobody repeats it: the Council of Europe's treaty office, NATLEX and pjp-eu.coe.int refuse automated requests; a paper of the
 Federal Ministry of Education and Science (2011), which a search result quotes for a deposit of the Lisbon Convention on 9 January 2004, could not be opened

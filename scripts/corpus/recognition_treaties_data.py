@@ -68,7 +68,10 @@ ACTS = {
             TREATY + "Signed in Berlin on 3 November 2022 by Albania, BiH, Kosovo, Montenegro, North Macedonia and Serbia. Entry 'odluka' is the Presidency's "
             "ratification decision of 27 November 2023 (consent of the Parliamentary Assembly 01,02-21-1-2104/23 of 31 October 2023). (MH-3007)",
             DEPOSIT.format("čl. 14") + "In force generally: the declaration of the EU-Western Balkans summit of 13 December 2023 (eeas.europa.eu) welcomes its entry "
-            "into force, and the Regional Cooperation Council says that all six ratified. The day for BiH was not found: its deposit can only follow the decision here.",
+            "into force, and the Regional Cooperation Council says that all six ratified.",
+            "By a notice of CIP, the state centre for information and recognition (cip.gov.ba, news 98, 6 March 2024), it entered into force for BiH on 21 February 2024; "
+            "that is a statement of a state body, not the depositary's. General entry into force: 1 June 2023, for North Macedonia, Albania and Kosovo (MIA, 1 June 2023; "
+            "list of the Albanian foreign ministry). The day of BiH's deposit was not found. (MH-3170)",
             "Source: Bosnian edition in the free PDF of the whole issue, from p. 117. " + KOSOVO,
             LISTS]},
     DOCTORS: {
@@ -83,8 +86,9 @@ ACTS = {
             TREATY + "Signed in Berlin on 3 November 2022 under CEFTA 2006 by Albania, BiH, Kosovo, Montenegro, North Macedonia and Serbia. Entry 'odluka' is "
             "the Presidency's ratification decision of 27 November 2023 (consent of the Parliamentary Assembly 01,02-21-1-2103/23 of 31 October 2023). (MH-3007)",
             DEPOSIT.format("čl. 21") + "In force generally: the declaration of the EU-Western Balkans summit of 13 December 2023 (eeas.europa.eu) welcomes the entry "
-            "into force of the agreements on diplomas and professional qualifications signed in 2022. The day for BiH was not found: its deposit can only "
-            "follow the decision here. The parties adapt their laws within 18 months of the entry into force (čl. 19).",
+            "into force of the agreements on diplomas and professional qualifications signed in 2022. The parties adapt their laws within 18 months of the entry into force (čl. 19).",
+            "By a notice of CIP, the state centre for information and recognition (cip.gov.ba, news 98, 6 March 2024), it entered into force for BiH on 21 February 2024; "
+            "that is a statement of a state body, not the depositary's. General entry into force: 1 June 2023 (list of the Albanian foreign ministry). (MH-3170)",
             "Aneks I (doktor medicine; the gazette prints its title without the word 'ANEKS I'), II (doktori dentalne medicine) and III (arhitekt) are whole "
             "entries, their own articles being paragraphs that open with 'Član N.'. Tables of evidence of qualifications are printed as empty header rows, "
             "to be filled under čl. 20. Aneks I čl. 8: the empty columns 'Strana' and 'Naziv' are left out, one line per speciality.",
@@ -121,10 +125,13 @@ ACTS = {
             TREATY + "Signed in Berlin on 14 October 2024 by Albania, BiH, Kosovo, Montenegro, North Macedonia and Serbia. Entry 'odluka' is the Presidency's "
             "ratification decision of 4 July 2025 (consent of the Parliamentary Assembly 01,02-21-1-1181/25 of 26 June 2025). Its čl. 7 has the parties recognise "
             "qualifications of secondary education for access to higher education. (MH-3007)",
-            DEPOSIT.format("čl. 9") + "Whether it is in force was not established: by the Cooperation and Development Institute (23 July 2025) Albania, BiH, Montenegro "
-            "and North Macedonia had ratified by 21 July 2025, more than the three that are needed, but no source with a day of deposit or of entry into force was found. "
-            "Settle this before a finding rests on it.",
-            "Source: Bosnian edition in the free PDF of the whole issue, from p. 179. " + KOSOVO + "Čl. 7 st. 5 and 6 are printed with the same text but for a word.",
+            DEPOSIT.format("čl. 9") + "In force in four parties by 16 October 2025: the chair's conclusions of the Western Balkans economic ministerial of that day "
+            "(gov.uk) note 'its ratification and entry into force in 4 WB6 signatories'. They do not name the four; Albania, BiH, Montenegro and North Macedonia are those that "
+            "had ratified by 21 July 2025 (Cooperation and Development Institute, 23 July 2025), and Radio Slobodna Evropa (16 October 2025) says of this and the other agreements "
+            "that they 'su i zvanično stupili na snagu u BiH'. So it binds BiH by inference; no official statement for BiH and no day were found. A finding that rests on it "
+            "says so and claims no day. (MH-3170)",
+            "Source: Bosnian edition in the free PDF of the whole issue, from p. 179. " + KOSOVO + "Čl. 7 st. 5 and 6 have the same text, but st. 6 adds "
+            "'omogućavajući pohađanje nastave, ali ne i polaganje ispita'; so does the Serbian translation in the bill of ratification (paragraf.rs).",
             LISTS]},
 }
 

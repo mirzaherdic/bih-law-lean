@@ -175,3 +175,8 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
   is dozvola za rad. Value keys: `level_min`, `share_min_level_2` / `share_above_level_3` / `count_min_level_1` (levels at which standards are met),
   `count_academic`, `count_business`, `count_students` (composition), `ects_credits_total`, `semesters_min`, `extension_days_max`, `report_age_years_max`;
   a deadline before an event has `deadline_from` "counted back from …". What a rulebook is to prescribe is one norm per paragraph.
+
+- Regional agreements on higher education (MH-3170: the Western Balkans agreements of 2022 and 2024; text in `scripts/corpus/western_balkans_education_norms.txt`) use `state party (strana)` for a duty of the parties, and the
+  institution itself where the text commands it: `higher education institution` (`(public)`), `recognition centre (ENIC/NARIC centar; in BiH CIP)`, `institution in a party (ustanova u strani)`, `recognition authority (nadležni organ)`
+  for the passive of the 30 days, `student (holder of a secondary education qualification from another party)`, `Joint Commission for … (Zajednička komisija)` with its full name, as there are two. The last condition of
+  each norm but the final clauses says since when the agreement binds BiH. Value keys: `members_per_party`, `members_per_party_max`, `validity_days`, `recognition_days`, `waiting_days`, `reports_per_year`.

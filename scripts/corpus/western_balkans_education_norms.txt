@@ -1,0 +1,90 @@
+# Norms of the Western Balkans agreements on higher education, written by hand after reading each article (MH-3170).
+# Format: scripts/corpus/human_rights_treaties_norms.py; codes and the added condition: western_balkans_education_norms.py.
+@ sporazum-o-priznavanju-visokoskolskih-kvalifikacija-na-zapadnom-balkanu
+1.1 | d | this agreement | governs the recognition of higher education qualifications, the continuation of studies and access to the non-regulated labour market in each party
+1.2 | d | this agreement | applies to higher education qualifications obtained at the public accredited higher education institutions of the parties | the institution is on the list the Joint Commission determines; private institutions only after an extension under čl. 12 | | | 12
+1.2 | c | JCR | determines the list of the public accredited higher education institutions whose qualifications the agreement covers | | | čiji će popis...kvalifikacija. | 8.1; 10
+1.3 | c | HEI | exercises autonomously, under its own system, its authority over access to higher education, continuation of studies and the acquisition of qualifications, which the agreement protects | taking into account the coordination framework of the agreement
+1.4 | d | — | correspondence between qualifications under the agreement does not exempt from other obligations connected with access to the parties' higher education institutions and enrolment in a study programme
+1.5 | d | — | the agreement does not affect an earlier arrangement, practice or agreement between two or more parties | it is more favourable to natural persons or holders of higher education qualifications | | Ovaj sporazum...kvalifikacija
+1.5 | d | — | the agreement is no obstacle to any further arrangement or agreement | | | nije prepreka...sporazuma.
+2.1 | d | higher education qualification (visokoškolska kvalifikacija) | any title, diploma or other certificate issued by an authorised higher education institution of a party that proves the successful completion of a study programme offered by an accredited institution
+2.2 | o | SP | carries out the recognition of higher education qualifications issued by the parties' institutions under the correspondence, which sets the recognition procedures and the rules of the three indents | the corresponding study programme was completed; in line with the legal framework in force in the party concerned | | Priznavanje visokoškolskih...kako slijedi:
+2.2 | o | SP | assesses and recognises qualifications in line with the right acquired by the qualification in the party that issued it (first indent) | | | kvalifikacije će se ocjenjivati...izdala kvalifikaciju
+2.2 | o | SP | recognises qualifications in a flexible way (second indent) | | | strane će priznavati...način
+2.2 | x | SP | refuses recognition (second indent) | except where there are significant differences, which are to be elaborated | | do nepriznavanja...razraditi.
+2.2 | o | CEN | answers a request of another ENIC/NARIC centre within seven days, or informs it that further inquiry is needed (second indent) | another ENIC/NARIC centre made a request | deadline_days=7 | Na zahtjev drugih...dodatna istraga
+2.2 | o | institution in a party (ustanova u strani) | answers a request for additional information within seven days (third indent) | the ENIC/NARIC centre of that party made the request | deadline_days=7 | za dobivanje...sedam dana.
+3 | p | SP | evaluates and recognises as valid the qualifications of short and other study programmes offered by the parties' higher education institutions | they guarantee higher education achievements that correspond to ECTS or learning outcomes; also in relation to the appropriate level of the qualifications frameworks and the relevant regulations of the parties
+4 | d | enrolment in study programmes of the next level | is subject to compliance with the internal regulations of the higher education institutions in the receiving party
+5.1 | o | SP | encourages the greatest possible cooperation between the ENIC/NARIC centres: exchange and sharing of experience, tools and databases, cooperation through the Regional Recognition Database (RRD) and on projects on the assessment of qualifications, transparency of the documents submitted for recognition, and the fight against forged documents
+5.2 | o | HEI | answers free of charge, within 14 days of receiving it, a request to confirm the authenticity of a qualification | an ENIC/NARIC centre of a party made the request | deadline_days=14, deadline_from=receipt of the request, amount_km=0
+6 | c | JCR | is established by the agreement to organise, coordinate and monitor the activities that implement it
+7.1 | d | JCR | consists of three representatives of each party | | members_per_party=3
+7.2 | c | Regional Cooperation Council (Vijeće za regionalnu saradnju) | coordinates the work of the Joint Commission | in cooperation with the Education Reform Initiative of South Eastern Europe (ERI SEE)
+8.1 | o | SP | submits to the Joint Commission its own list of the accredited higher education institutions covered by the agreement, within three months of the entry into force of the agreement | | deadline_months=3, deadline_from=entry into force of the agreement | Strane će dostaviti...ovog sporazuma | 1.2
+8.1 | p | JCR | reviews the list a party submitted | one of the parties asks for it | | koji Zajednička komisija...strana.
+8.2 | o | JCR | meets at least twice a year, or at the request of a party | | count_per_year_min=2 | Komisija će se sastajati...zahtjev strane
+8.2 | o | JCR | reports to the parties once a year on the implementation and application of the agreement | | reports_per_year=1 | jednom će...sporazuma.
+8.3 | c | JCR | adopts its own rules and procedures
+8.4 | o | JCR | takes all its decisions by consensus of all parties
+9.a | c | JCR | facilitates cooperation and communication among the quality assurance agencies, visits to accreditation agencies included where feasible
+9.b | c | JCR | enables unhindered cooperation among the relevant institutions through the Regional Recognition Database (RRD)
+9.c | c | JCR | deals with questions on the significant differences in the recognition of qualifications | | | | 2.2
+9.d | c | JCR | analyses questions on the recognition of qualifications and proposes joint action
+10 | c | JCR | reviews and approves the updates of the lists the parties submitted, to enter changes in the accreditation status of higher education institutions | | | #1 | 8.1
+10 | d | updates of the lists (ažuriranja spiska) | imply the responsibility of the parties for the organisation of their education systems | | | #2
+11 | d | — | the agreement is amended only with the written consent of all parties and by the same procedure as for its conclusion
+12 | p | SP | extends the scope of the agreement to accredited private higher education institutions | all parties consent in writing | | | 1.2
+13 | o | SP | discusses all disputes from the implementation of the agreement within the Joint Commission | the text refers to the Commission 'established in line with čl. 8', as printed: čl. 6 establishes it | | | 6; 8
+14.1 | o | SP | ratifies, accepts or approves the agreement as its own law requires, and deposits the official notification with the depositary
+14.2 | d | — | the agreement enters into force on the thirtieth day after the deposit of the third official notification, for the parties that have deposited theirs | | count=3, waiting_days=30
+14.3 | d | — | the agreement enters into force for a later party on the thirtieth day after the day it deposits its own official notification | the party deposits after the third deposit; this is the rule for BiH, which ratified after the general entry into force of 1 June 2023 | waiting_days=30
+14.4 | o | North Macedonia, depositary (Sjeverna Makedonija, depozitar) | informs all parties of every notification received under this article and of every other act or notice on the agreement
+15 | d | — | on a party's withdrawal the agreement ceases to apply for that party only, within 30 days of the delivery of the notice to the depositary | a party withdraws | deadline_days=30, deadline_from=delivery of the notice of withdrawal to the depositary
+16.a | d | — | termination of the agreement does not affect recognition decisions taken before it under the agreement
+16.b | d | — | termination of the agreement does not affect recognition assessments still under way under the agreement
+17 | d | — | the agreement is drawn up in English in one original, which the depositary keeps; each party receives one certified copy
+@ sporazum-o-pristupu-visokom-obrazovanju-i-prijemu-na-studije-na-zapadnom-balkanu
+1.1 | d | this agreement | governs access to higher education and admission to study at the accredited public higher education institutions of the parties, for acquiring the right to study in each party | | | #1
+1.1 | d | rights to free education, accommodation and scholarships | are governed by the legislation of each party | | | #2
+1.2 | o | SP | enables applicants from the other parties to have access and admission to its public higher education institutions under the same or equivalent criteria as applicants from the host party | | | | 3.f
+2.1 | d | this agreement | applies to all levels of higher education
+2.2 | d | — | the agreement does not prejudice an earlier arrangement, practice or agreement between two or more parties | it is more favourable to holders of the qualifications of secondary or higher education concerned | | Ovaj sporazum...visokog obrazovanja
+2.2 | d | — | the agreement is no obstacle to any further arrangement, practice or agreement | | | ne predstavlja...sporazuma.
+3.a | d | access to higher education (pristup visokom obrazovanju) | the right of qualified candidates to apply and to be considered for admission to higher education
+3.b | d | admission to study (prijem na studije) | the act or system that lets qualified applicants pursue studies at a given public higher education institution or in a given programme
+3.c | d | higher education institutions (visokoškolske ustanove, VŠU) | accredited public higher education institutions in the Western Balkans, on the list of the Joint Commission for the recognition of higher education qualifications | | | | Sporazum o priznavanju visokoškolskih kvalifikacija na Zapadnom Balkanu
+3.d | d | home party (domaća Strana) | the party in which the student acquired the qualification
+3.e | d | host party (Strana domaćin) | the party in which the student wants to enrol at a higher education institution
+3.f | d | equivalent criteria of access and admission (ekvivalentni kriterijumi) | all criteria defined by the legislation of the host party
+4 | d | — | the agreement gives no exemption or privilege from the legislation in force on residence permits in the parties
+5 | o | CAN | meets requirements for specific qualifications or achievements in a subject or subjects on terms that correspond to those for applicants from the host party | admission to the study programme requires them
+6.1 | o | SP | has applicants from the other parties selected under the same or equivalent rules as applicants from the host party | admission to the study programmes is limited | | #1
+6.1 | o | SP | strives to apply admission rules that give applicants from the other parties, as far as possible, equal treatment with applicants from the host party | | | #2
+6.2 | o | SP | provides information on the study programmes available at the higher education institutions across the Western Balkans
+7.1 | c | JCA | reviews and agrees the common list of secondary education institutions | for access and admission to higher education | | | 8
+7.2 | o | SP | recognises the qualifications issued by the other parties that meet the general requirements for access to higher education there, for access to the programmes of its own higher education system | except where a substantial difference between the general requirements for access can be shown | | #1
+7.2 | o | SP | explains the substantial difference in detail in its decision | recognition is refused for a substantial difference between the general requirements for access | | #2
+7.3 | o | SP | gives holders of a qualification that gives access only to specific types of institution or programme access to similar specific programmes in its own higher education system | the qualification gives access only to those types in the party where it was acquired; except where a substantial difference between the requirements for access can be shown | | #1
+7.3 | o | SP | explains the substantial difference in detail in its decision | access is refused for a substantial difference between the requirements for access | | #2
+7.4 | p | PUB | sets the special requirements for admission to a programme on equal terms for holders of qualifications of the other parties, or assesses whether such candidates already meet equivalent special requirements | admission to the programme depends on special requirements besides the host party's general requirements for access
+7.5 | p | SP | makes access conditional on the additional qualifying examinations being met, or offers another way of meeting them within its own education system | in the party of origin the secondary school certificate gives access to higher education only together with additional qualifying examinations
+7.6 | p | SP | makes access conditional on the additional qualifying examinations being met, letting the person attend classes but not sit examinations, or offers another way of meeting them within its own education system | in the party of origin the secondary school certificate gives access to higher education only together with additional qualifying examinations
+7.7 | p | PUB | makes admission conditional on proof of sufficient competence of the candidate in the language or languages of instruction at the institution, or in other specified languages
+7.8 | o | AUT | completes the procedure of recognising secondary education qualifications, the results of the final examination or matura included, within 30 days at most | the text names neither the body that acts nor the event the time limit runs from; the chapter concerns recognition for access and admission to higher education | deadline_days=30
+7.9 | p | student (holder of a secondary education qualification from another party) | applies for enrolment at a higher education institution with a certificate of the competent authority that the recognition of the secondary qualification is under way | the recognition procedure cannot be completed within 30 days | recognition_days=30 | #1 | 7.8
+7.9 | d | certificate that recognition is under way (potvrda nadležnog organa) | is valid for 30 days only | | validity_days=30 | #2
+7.9 | o | student (holder of a secondary education qualification from another party) | submits the competent authority's decision on the recognition of the secondary qualification on the day of enrolment | the student applied with a certificate that recognition is under way | | #3
+8.1 | c | JCA | is established under the agreement to organise, coordinate and monitor the activities that implement it
+8.2 | d | JCA | consists of at most three representatives of each party | | members_per_party_max=3
+8.3 | o | JCA | takes all its decisions with the consent of all parties
+8.4 | c | JCA | adopts its own rules of procedure
+8.5 | o | JCA | meets at least twice a year | | count_per_year_min=2
+9.1 | o | SP | ratifies, accepts or approves the agreement as its own law requires, and deposits the official notification with the depositary
+9.2 | d | — | the agreement enters into force on the thirtieth day after the deposit of the third official notification, for the parties that have deposited theirs | | count=3, waiting_days=30
+9.3 | d | — | the agreement enters into force for a later party on the thirtieth day after the day it deposits its own official notification | the party deposits after the third deposit | waiting_days=30
+9.4 | o | North Macedonia, depositary (Sjeverna Makedonija, depozitar) | informs all parties of every notification received under this article and of every other act or notice on the agreement
+10.1 | o | SP | settles every dispute from the application of the agreement through the Joint Commission | | | | 8
+10.2 | d | — | the agreement is amended only with the written consent of all parties and by the same procedure as for its conclusion
+11 | d | — | on a party's withdrawal the agreement ceases to apply for that party only, within 30 days of the delivery of the notice to the depositary | a party withdraws | deadline_days=30, deadline_from=delivery of the notice of withdrawal to the depositary
