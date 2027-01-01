@@ -19,6 +19,28 @@ Part of `corpus/notes/state.md`, which names the other parts.
 - **Norms**: all articles (44 and 42), by hand in `scripts/corpus/western_balkans_education_norms.txt`; the preambles and ratification decisions have none.
 - **Next**: candidate search MH-3474.
 
+## CEFTA agreements on professional qualifications (MH-3171)
+
+`state/sporazum-o-priznavanju-strucnih-kvalifikacija-doktora-medicine-doktora-dentalne-medicine-i-arhitekata` (2022, MU 1/24) and
+`state/sporazum-o-priznavanju-strucnih-kvalifikacija-medicinskih-sestara-veterinara-farmaceuta-i-babica` (2023, MU 6/24). Sources and status: `corpus/sources/state--education.md`.
+
+- **Time**: the first binds BiH since 21 February 2024 (notice of CIP), and its 18 months to adapt the laws (čl. 19) ended on 21 August 2025. The second is in force for BiH by 16 October 2025 by a press report only; its day is not before
+  11 November 2024, so its 18 months end between 11 May 2026 and 16 April 2027. A conflict within those months is no breach.
+- **Scope**: natural persons ('fizička lica' as Annex I of Additional Protocol 6 of CEFTA defines them, which is not in the corpus: read it before a finding turns on nationality) with qualifications of Albania, BiH, Kosovo, Montenegro, North Macedonia and Serbia, in the seven professions; access to the profession, not further study. Where the evidence does not meet the
+  annex, the 'general system of recognition' applies (čl. 2 st. 1), which neither agreement contains: then domestic law governs.
+- **Whom they bind**: most duties are the party's (`docs/method/conflicts.md`, "A treaty that binds only the state"). But čl. 9 st. 1 and 2, čl. 10 and čl. 11 st. 3 speak to the competent authority or the appeal body about a single application, čl. 2 st. 4 to
+  higher education institutions, čl. 12 to the applicant and to associations (chambers).
+- **Automatic recognition is not complete**: the tables of evidence in the annexes are printed empty, to be filled within 18 months (čl. 20), and čl. 6 covers only evidence listed there. Acquired rights (čl. 8) need dates that the Joint Working Group
+  proposes; in January 2025 it was not set up. A finding on čl. 6 or 8 says whether the lists and dates exist; čl. 9 to 11 do not depend on them by their words.
+- **Time limits**: acknowledgement within 30 days of receipt; decision within three months of the *complete* file (čl. 9). No time limit is set for the applicant's additions, though st. 1 speaks of missing one.
+- **Appeal**: čl. 9 st. 3 leaves it to the general rules of each party, also for silence; čl. 10 asks for a body composed differently and a hearing. The 2022 print says that the applicant 'mora se obratiti' to it, the 2023 one 'mora imati pristup'.
+- **References that miss**: 2022 Aneks I čl. 2 st. 2 (durations 'iz člana 7', in čl. 8), st. 4 (basic training 'iz člana 7', in čl. 6), čl. 4 st. 5 and čl. 5 (general practice 'iz člana 6', in čl. 9), 'Multilateralni odbor'; 2023 Aneks I čl. 1 st. 7 (points of
+  'stav (4)', in st. 6), Aneks III čl. 1 st. 2 and čl. 2 (evidence of nurses 'u članu 4. Aneksa III', in Aneks I); both čl. 20 st. 3 ('članom 6. stavom 1. tačkom 2.', which does not exist) and čl. 6 st. 2 ('takva ažuriranja', not named before). The norms say so.
+- **Aneks I čl. 8 (2022)**: 54 norms for 56 lines, two being printed twice. `Pedijatrija` has 4 years and, between thoracic and vascular surgery, 5 years: the second is probably paediatric surgery, which the print does not say.
+- **Aneks I, II and III (2023)** make 'specialist medical education' depend on 'basic medical education' in annexes on nurses, veterinarians and midwives, and Aneks II čl. 2 calls the evidence of qualifications 'activities': kept as printed.
+- **Norms**: all articles and annexes (211 and 172), by hand; the preambles and ratification decisions have none.
+- **Next**: candidate searches MH-3476 (laws with norms) and MH-3477 (doctors, nurses, RS pharmacy, foreign internships).
+
 ## The Lisbon and the Global Convention on recognition of qualifications (MH-3169)
 
 Acts: `state/konvencija-o-priznavanju-kvalifikacija-koje-se-odnose-na-visoko-obrazovanje-u-evropskoj-regiji`,

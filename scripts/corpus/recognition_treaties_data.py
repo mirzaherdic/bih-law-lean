@@ -109,9 +109,11 @@ ACTS = {
         "notes": [
             TREATY + "Signed in Tirana on 16 October 2023 under CEFTA 2006 by Albania, BiH, Kosovo, Montenegro, North Macedonia and Serbia. Entry 'odluka' is "
             "the Presidency's ratification decision of 12 October 2024 (consent of the Parliamentary Assembly 01,02-21-1-1355/24 of 10 October 2024). (MH-3007)",
-            DEPOSIT.format("čl. 21") + "Whether it is in force was not established: the Cooperation and Development Institute (Tirana, 10 December 2024) counts BiH as having "
-            "ratified and in the phase of implementation, and the Regional Cooperation Council says that all six ratified the agreements on these professions; no "
-            "source with a day of deposit or of entry into force was found. Settle this before a finding rests on it.",
+            DEPOSIT.format("čl. 21") + "In force for BiH by 16 October 2025 by a press report only: Radio Slobodna Evropa of that day names it among the agreements that "
+            "'su i zvanično stupili na snagu u BiH'. The Cooperation and Development Institute (Tirana, 10 December 2024) counts BiH as having ratified and in the phase of "
+            "implementation, and the Regional Cooperation Council says that all six ratified. No official statement for BiH and no day of deposit or of entry into force were found, "
+            "also on a second look (MH-3171). The day is not before 11 November 2024 (30 days after the ratification decision), so the 18 months of čl. 19 end between "
+            "11 May 2026 and 16 April 2027, if the report is right. A finding that rests on it says so and claims no day.",
             "Aneks I (medicinske sestre odgovorne za opću njegu), II (veterinari), III (babice) and IV (farmaceuti) are whole entries, their own articles being "
             "paragraphs that open with 'Član N.'. The gazette prints 'PRIZNAVANJE NA OSNOVU KOORDINACIJE MINIMALNIH UVJETA OBRAZOVANJA' over all four. "
             "Tables of evidence of qualifications are printed as empty header rows, to be filled under čl. 20.",

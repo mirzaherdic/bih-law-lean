@@ -188,6 +188,13 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
   for the passive of the 30 days, `student (holder of a secondary education qualification from another party)`, `Joint Commission for … (Zajednička komisija)` with its full name, as there are two. The last condition of
   each norm but the final clauses says since when the agreement binds BiH. Value keys: `members_per_party`, `members_per_party_max`, `validity_days`, `recognition_days`, `waiting_days`, `reports_per_year`.
 
+- Agreements on professional qualifications (MH-3171: the two CEFTA agreements; text in `scripts/corpus/cefta_qualifications_norms.txt`, one block for the articles both have) use `state party (strana)`, `receiving party (strana
+  primalac)`, `issuing party (strana izdavalac / dodjelilac)`, `competent authority of the receiving party (nadležni organ)` and `… of the issuing party`, `applicant for recognition (podnosilac zahtjeva)`, `professional from another
+  party (…)`, `appeal body (…)`, `professional association or organisation (…)`, `Joint Working Group on the Recognition of Professional Qualifications (Zajednička radna grupa, JWGRPQ)`. A document that may be asked for is a `permission` of the authority.
+  Annexes are cited whole (`Aneks I`), and `action` opens with the place: '(čl. 1 st. 2) …'. What a basic study must contain or how long it lasts is an `obligation` of `higher education institution`, since čl. 2 st. 4 commands it to align its programmes; specialist
+  training, exemptions and the issue of evidence are an `obligation` or `permission` of the `state party`. Each speciality of a list is one norm. Value keys: `study_years_min`, `hours_min`, `training_years_min`, `training_months_min`,
+  `theory_fraction_min`, `clinical_fraction_min`, `fraction_max`, `full_time_years_min`, `traineeship_months_min`, `consecutive_years_min` with `reference_period_years`, `languages_max`, `waiting_months`.
+
 - State acts on the Agency for preschool, primary and secondary education, on diplomas and on the education of persons granted international protection (MH-3172:
   88/07; 86/09 with 39/23; 42/17) use `Agency for Pre-primary, Primary and Secondary Education (…, APOSO)` with its organs after a semicolon (`…; Board; Odbor Agencije)`, `…; Board
   member; član Odbora)`, `…; director; ravnatelj)`), `higher education institution (accredited; …)` where the text says so, `diploma supplement (dodatak diplome)`, `form (Aneks I, …)`,
