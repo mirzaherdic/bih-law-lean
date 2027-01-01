@@ -130,6 +130,11 @@ TABLE_CELLS = {
      "NAZIV NAZIV"):
         "the header row of each account table prints the columns 'NAZIV' (the holder) and 'NAZIV BANKE' ('NAZIV NAZIV "
         "BANKE BROJ RAČUNA', tač. 12.1.4 to 12.1.11; MH-688)",
+    # one cell that lists several items, and beside it their units one under the other (Službene novine KS 3/25); MH-3179
+    **{("canton-sarajevo/odluka-o-pedagoskim-standardima-i-normativima-za-odgoj-i-obrazovanje-u-osnovnoj-i-srednjoj-skoli", chapter, words):
+       "the units of the items of one table row, one under the other in the column 'Jedinica mjere'; MH-3179"
+       for chapter, words in [("Prilog I.2", "zbirka zbirka"), ("Prilog I.2", "komplet komplet"), ("Prilog II.2", "zbirka zbirka"),
+                              ("Prilog II.2", "komplet komplet"), ("Prilog II.2", "kom kom")]},
 }
 
 

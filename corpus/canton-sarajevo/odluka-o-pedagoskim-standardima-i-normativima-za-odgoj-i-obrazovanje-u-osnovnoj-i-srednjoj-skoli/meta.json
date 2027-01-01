@@ -1,0 +1,28 @@
+{
+  "title": "Odluka o pedagoškim standardima i normativima za odgoj i obrazovanje u osnovnoj i srednjoj školi",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 3/25, 29/25",
+  "published": {
+    "issue": "3/25",
+    "date": "2025-01-23",
+    "source": "the running header of the gazette pages ('Četvrtak, 23. 1. 2025.') and the act list of the issue on sluzbenilist.ba"
+  },
+  "source_urls": [
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-01/Pedago%C5%A1ki%20standardi%20i%20normativi%20za%20%20odgoj%20i%20obrazovanje%20u%20O%C5%A0%20i%20S%C5%A0%20%20%20SNKS%203%2025.pdf",
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-08/Odluka%20o%20izmjeni%20i%20dopuni%20Odluke%20o%20pedago%C5%A1kim%20standardima%20i%20normativima%20za%20odgoj%20i%20obrazovanje%20u%20O%C5%A0%20i%20S%C5%A0%20SN%20kS%2029%2025.pdf"
+  ],
+  "fetched_at": "2027-01-01T19:40:14Z",
+  "consolidated": false,
+  "articles": 4,
+  "notes": [
+    "Decision of the Government of Kanton Sarajevo, Broj 02-04-1065-5/25 of 16. 1. 2025 (the standards themselves: Broj 02-04-1065-5.1/25), published on 23. 1. 2025. By čl. 4 it is in force from the day of adoption and applies from 1. 9. 2025. By čl. 3 the two decisions on pedagogical standards for primary and for secondary schools (10/24, 21/24, 35/24) cease when its application begins.",
+    "No official consolidated text. Applied here: Odluka o izmjeni i dopuni …, 29/25 (24. 7. 2025; Broj 02-04-38588-42/25 of 9. 7. 2025), in force from adoption and applied from 1. 9. 2025, the same day as the act itself: it replaces row 1.9. of the table of school premises in chapter 1 of primary school and adds row 1.9.a. The act as published in 3/25 was therefore never applied without it.",
+    "Amendment check (2027-01-01, MH-3179): the act lists of 2025 and 2026 (to 51/26) name no other act amending, correcting or repealing it.",
+    "Entries: čl. 1-4 of the decision; 'Prilog', the introduction (UVOD); 'Prilog I.1' to 'Prilog I.17', the chapters of OSNOVNA ŠKOLA, and 'Prilog II.1' to 'Prilog II.17', those of SREDNJA ŠKOLA. The act prints both parts with chapters 1 to 17 and without a number for the part: I and II are ours, and 'Prilog' is what 29/25 calls the standards. Point numbers inside a chapter (4.2.3., 2.3.1.4.) are paragraphs of its entry. A table row is one paragraph, its cells joined by ' | '; a cell that spans several rows is given in the first, and the following rows open with an empty cell. Where one cell lists several items, the units and quantities beside them follow in the same order, separated by spaces ('kom. kom. | 2 20').",
+    "Kept as printed: words run together ('stimulaciji,procjenistanja', 'rehabilitaciji,poticanje', 'iprimjena', 'sobaricei'), '2. 3.1.', '4. 1.', 'Red .br.', '1. 1. Pedagog. 1 izvršilac', 'NASTAVNA SREDSTAVA', brackets left open in the lists of chapter 6 of secondary school, a numbered table under 2.3.1.1. that goes from 6 to 9, 'namjenjen' and the row label '1.9.a.' where the text of 29/25 says '1.9a.'.",
+    "Text as read (scripts/corpus/ks_school_standards.py): 3/25 from the text layer of the Ministry's 103 gazette pages, the tables from their ruling lines; every printed character was compared with the entries. A, B, C (a formula), ∅, Ω and ° have no letter in the text layer and were read from their shapes. 29/25 draws most glyphs as outlines: transcribed from renderings. Paragraph ends are not marked in print where a last line fills the column; there they were placed by sentence end and word spacing.",
+    "SHA-256: 3/25 04df8fdea48961ddaf86e7ecbd7ceb75f58ce6b3623513243277deded08dbead; 29/25 e1e5b7d2a7451c70d04d12eefbefac89b2274793d22fe800ce84be184e81827a.",
+    "Edits applied: 29/25 čl. 1 st. 1: replace_paragraph Prilog I.1; 29/25 čl. 1 st. 2: insert_paragraph Prilog I.1."
+  ]
+}

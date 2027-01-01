@@ -252,6 +252,13 @@ class CheckNorms(unittest.TestCase):
         self.assertEqual(check_norms.annex_id(check_norms.ANNEX.fullmatch("Tabela IV")), "tabela-IV")
         self.assertIsNone(check_norms.ANNEX.fullmatch("Tabela 1"))
 
+    def test_chapter_of_a_part_of_an_annex(self):   # MH-3179: "Prilog I.4" of the school standards of Kanton Sarajevo
+        self.assertEqual(check_norms.annex_id(check_norms.ANNEX.fullmatch("Prilog I.4")), "prilog-I-4")
+        row = check_norms.ANNEX.fullmatch("Prilog II.12 tač. 3")
+        self.assertEqual((row["name"], row["key"], check_norms.annex_id(row)), ("Prilog II.12", "3", "prilog-II-12-t3"))
+        for article in ("Prilog 1.4", "Prilog I.", "Prilog I.4.2"):
+            self.assertIsNone(check_norms.ANNEX.fullmatch(article))
+
     def test_annex_called_a_list(self):   # MH-1024: "Lista A" of the state Pravilnik o izdavanju diplomatskih pasoša
         annex = {"article": "Lista A", "heading": "", "paragraphs": ["1. Predsjedavajući Predsjedništva BiH", "2. Članovi"]}
         (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [annex]))

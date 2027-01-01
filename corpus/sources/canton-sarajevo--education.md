@@ -56,7 +56,7 @@ The table shows the state of that day; the preschool standards (MH-3180) have be
 | Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo (the Government) | 11/25, 37/25 | **Ingested**, amendment applied |
 | Pravilnik o nostrifikaciji i ekvivalenciji inostranih svjedodžbi/obrazovnih isprava … | 10/25, 29/26 | **Ingested**, amendment applied |
 | Pravilnik o inkluzivnom obrazovanju | 37/25, 14/26 | **Ingested**, amendment applied |
-| Pedagoški standardi i normativi za odgoj i obrazovanje u osnovnoj i srednjoj školi | 3/25, 29/25 | Found, not ingested: mostly tables; MH-3179 |
+| Pedagoški standardi i normativi za odgoj i obrazovanje u osnovnoj i srednjoj školi | 3/25, 29/25 | Ingested in MH-3179, below |
 | Odluka o pedagoškim standardima i normativima za predškolski odgoj i obrazovanje | 46/16, 12/21, 20/22, 35/24, 3/25 | Found, not ingested: MH-3180. 46/16 and 12/21 are set in Type 3 fonts (`scripts/corpus/type3_text.py`, glyph table `ks-sluzbene-novine-type3.json`) |
 | Pravilnik o formi i sadržaju javnih isprava u obrazovanju odraslih | 12/26 | **Ingested** in MH-3181, last section |
 | Pravilnik o stručnom nadzoru u predškolskim ustanovama | 42/26 (22. 10. 2026) | **Unavailable**: title only, see below |
@@ -110,6 +110,18 @@ or repealed (primary, secondary and higher education laws of 2004 to 2015); no o
 | Pravilnik o jedinstvenom informacionom sistemu visokoškolske ustanove | 23/19 | act list only |
 
 Left out as acts of one institution or on one year's money: the University's own-revenue rulebook (7/16, 37/17), decisions on costs and fees, enrolment, the student centre. Collective agreements in higher education (10/24, 27/26) belong to labour.
+
+## Kanton Sarajevo: pedagogical standards for primary and secondary schools (MH-3179)
+
+Recipe: `scripts/corpus/ks_school_standards.py` (addresses and SHA-256 in TEXTS). Searched on 2027-01-01.
+
+| Act | Gazette | Source and status |
+|---|---|---|
+| Odluka o pedagoškim standardima i normativima za odgoj i obrazovanje u osnovnoj i srednjoj školi | 3/25 (23. 1. 2025) | **Ingested.** mo.ks.gov.ba, `2025-01/Pedagoški standardi i normativi … SNKS 3 25.pdf`: 103 gazette pages with a text layer, tables with ruling lines |
+| Odluka o izmjeni i dopuni … | 29/25 (24. 7. 2025) | **Applied** (rows 1.9. and 1.9.a. of `Prilog I.1`). mo.ks.gov.ba, `2025-08/Odluka o izmjeni i dopuni … SN kS 29 25.pdf`: most glyphs drawn as outlines, transcribed |
+| The two decisions of 2024, for primary and for secondary schools | 10/24, 21/24, 35/24 | Not ingested: repealed by čl. 3 from 1. 9. 2025 |
+
+`gazette_toc.py --gazette ks --from 2025 --to 2026` (titles with pedago…, standard, normativ): every issue of 2025 (52) and 2026 (51) read; only 3/25 and 29/25 concern the act.
 
 ## Kanton Sarajevo: adult education rulebooks (MH-3181)
 
