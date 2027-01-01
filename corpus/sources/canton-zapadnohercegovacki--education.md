@@ -184,7 +184,7 @@ cites it as 7/98, 26/22 names it without a number. Ingested by MH-3186, below. I
 | Praktična nastava; obuka mentora; postupanje u slučajevima ugroze | 2026 | Ministry, August and September 2026, scans |
 | Dokumentacija: osnovna, srednja, andragoška | 20/19; 21/19, am. 30/22; 28/19 | mostly forms; new editions 2025 and 2026 |
 | Obrazovanje odraslih: standardi; upis, registar | 1/18, p. 37; 23/17, pp. 1186, 1188 | |
-| Visoko obrazovanje: registar; matičari; diploma; akreditacija and costs | 15/12, p. 376; 10/14, p. 692; 14/09; 2013 | |
+| Visoko obrazovanje: registar; matičari; diploma; akreditacija and costs | 15/12, p. 376; 10/14, p. 692; 14/09; 2/13 and 6/13 (MH-3189) | |
 
 Not found: a rulebook on disciplinary measures. "Pedagoška mjerila" on the number of pupils and on teaching hours are named in the exam literature of
 11/21 and 4/23, but no issue with them was found. Files of the Ministry: `mozkszzh.gov.ba/wp-content/uploads/<year>/<month>/`.
@@ -232,3 +232,39 @@ Issues of 2026 need a subscription.
 
 **Found on the way: two acts of 2024 missing from the school laws** (MH-3499). 13/24 (item 457) corrects 11/24 čl. 15: the new text is čl. 88a of
 the secondary school law, not čl. 88. 17/24 (Zakon o dopuni) adds words to čl. 23 st. (1) of the primary school law.
+
+### ŽZH: rulebooks on school workload, registers, textbooks, adult, higher and vocational education (MH-3189)
+
+Recipe: `scripts/corpus/zzh_education_bylaws.py` (titles, notes and SHA-256 in `zzh_education_bylaws_notes.py`). Read on 2027-01-01. Issues up to 27/25 are in the Assembly's guest archive, with a text layer. The Ministry's
+PDFs of 4/20 (both rulebooks) and 25/25 repeat the gazette pages and were not used.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Pravilnik o tjednim poslovima učitelja i stručnih suradnika te načinu utvrđivanja broja izvršitelja na tim poslovima u osnovnoj školi | 4/20 (179-184 (item 130)) | **Ingested** |
+| Pravilnik o djelokrugu rada tajnika te administrativno-tehničkim i pomoćnim poslovima koji se obavljaju u osnovnoj školi | 4/20 (185-186 (item 131)) | **Ingested** |
+| Pravilnik o tjednim poslovima nastavnika, stručnih suradnika, strukovnih učitelja i suradnika u nastavi te načinu utvrđivanja broja izvršitelja na tim poslovima u srednjoj školi | 23/20, 12/26 (615-621 (item 393); 771-773 (item 471)) | **Ingested** |
+| Pravilnik o djelokrugu rada tajnika te administrativno-tehničkim i pomoćnim poslovima koji se obavljaju u srednjoj školi | 23/20 (621-623 (item 394)) | **Ingested** |
+| Pravilnik o postupku utvrđivanja uvjeta, sadržaju i načinu vođenja registra osnovnih škola | 12/18 (879-881 (item 240)) | **Ingested**; The form of the register (p. 881) is not reproduced. |
+| Pravilnik o postupku utvrđivanja uvjeta, sadržaju i načinu vođenja registra srednjih škola | 12/18 (882-884 (item 241)) | **Ingested**; The form of the register (p. 884) is not reproduced. |
+| Pravilnik o obveznim udžbenicima i pripadajućim dopunskim nastavnim sredstvima | 12/18 (885-886 (item 242)) | **Ingested** |
+| Pravilnik o standardima i normativima, odnosno uvjetima za izvođenje programa obrazovanja odraslih | 1/18 (37-40 (item 26)) | **Ingested** |
+| Pravilnik o uvjetima upisa u programe obrazovanja odraslih, načinu izvođenja programa obrazovanja odraslih i načinu završavanja obrazovanja odraslih | 23/17 (1186-1187 (item 547)) | **Ingested** |
+| Pravilnik o postupku utvrđivanja uvjeta, sadržaju i načinu vođenja, upisu, te brisanju iz registra institucija/ustanova za obrazovanje odraslih | 23/17 (1188-1194 (item 548)) | **Ingested**; The forms (pp. 1190-1194) are not reproduced. |
+| Pravilnik o postupku utvrđivanja uvjeta, sadržaju i načinu vođenja registra visokoškolskih ustanova | 15/12 (376-379 (item 291)) | **Ingested**; The form of the register (p. 379) is not reproduced. |
+| Pravilnik o postupku akreditacije visokoškolskih ustanova i studijskih programa | 2/13 (32-36 (item 26)) | **Ingested** |
+| Pravilnik o naknadi troškova postupka osnivanja visokoškolskih ustanova | 6/13 (202-203 (item 91)) | **Ingested** |
+| Pravilnik o sastavu i radu povjerenstva matičara | 10/14 (692-693 (item 150)) | **Ingested** |
+| Pravilnik o formi i sadržaju diplome i dodatka diplomi | 14/09 (1160-1166 (item 411)) | **Ingested**; Forms 1 to 4 (pp. 1163-1166), which čl. 11 makes part of the act, are not reproduced. |
+| Pravilnik o djelokrugu rada, načinu formiranja i opisu poslova županijskih stručnih aktiva | 15/24 (610-612 (item 482)) | **Ingested** |
+| Pravilnik o djelokrugu rada i poslovima općinskog/gradskog savjetodavnog vijeća za srednje strukovno obrazovanje i obuku | 25/25 (2091-2094 (item 751)) | **Ingested**; The application form (p. 2094) is not reproduced. |
+| Pravilnik o provedbi praktične nastave | 12/26 (749-770 (item 470)) | **Ingested**; The model contracts and forms (pp. 756-770) are not reproduced. |
+| Pravilnik o programu obuke mentora | 15/26 (946-949 (item 570)) | **Ingested**; The form of the certificate (p. 949) is not reproduced. |
+
+- **Issues of 2026** (12/26, 15/26) need a subscription. The Ministry posts the pages (`mozkszzh.gov.ba/wp-content/uploads/2026/08/`, `/2026/09/`) with letters drawn as outlines; `render_outlines.py --scale 2` draws them cleanly and they
+  were transcribed by eye (`scripts/corpus/transcribed/`). Item numbers and one line lost in the drawing come from the files' small text layer.
+- **The accreditation and cost rulebooks of 2013** are in 2/13, item 26, and 6/13, item 91.
+- **Left out** as the issue asks: the school-records rulebooks (20/19, 21/19, 30/22, 28/19 and the editions of 2025 and 2026), which are mostly forms.
+- **Amendment check** (titles of rulebooks, and repeal clauses in the full texts of 2017 to 2025): the yearly indexes 2009 to 2015 (that of 2012 is partly garbled), the contents of every issue from 1/16 to 27/25, and the Ministry's media list
+  to December 2026. Only 12/26 amends one of these acts. Not seen: the issues of 2026, but for the pages the Ministry posts.
+- Fees for the adult-education procedures (1/18 čl. 20 st. (9), (11)) are to be set by a special act; no such act is in these lists.
+- The amendments 13/24 (a correction) and 17/24 of the school laws, cited by the acts of 2026, are not applied in the corpus: MH-3499.
