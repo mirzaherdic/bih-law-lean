@@ -1,0 +1,29 @@
+{
+  "title": "Pravilnik o polaganju stručnog ispita odgojitelja i stručnih saradnika u predškolskim ustanovama, učitelja, nastavnika i stručnih saradnika u osnovnom školstvu te nastavnika, profesora i stručnih saradnika u srednjem školstvu",
+  "jurisdiction": "canton-srednjobosanski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Srednjobosanskog kantona 3/14, 16/20, 2/22, 3/22, 12/26",
+  "source_urls": [
+    "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_3_2014.pdf",
+    "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2020/Slubene%20novine%20SBK%20br.16%20%20-%202020.pdf",
+    "https://www.sbk-ksb.gov.ba/media/documents/br%202%202022.pdf",
+    "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2022/Slubene%20novine%20SBK%20br.%2003-2022.pdf",
+    "https://www.sbk-ksb.gov.ba/files/SN%20-%20br.%2012.pdf"
+  ],
+  "fetched_at": "2027-01-01T21:23:57Z",
+  "consolidated": false,
+  "articles": 40,
+  "notes": [
+    "No consolidated text. Base: Službene novine SBK 3/14 (March 2014, item 113; adopted 30. 1. 2014, Broj: 03-02-108/14), Bosnian edition of the gazette issue. The day of publication is not printed (masthead 'marta 2014.'), so `published` is left out; in force 'od dana objavljivanja' (čl. 40). It repeals the rulebook 16/04, 3/11, 7/11 and 17/12.",
+    "Amended by 16/20 (31. 12. 2020, item 974; adopted 3. 12. 2020, Broj: 03-34-1056/20): čl. 21 (exam terms). By 2/22 (18. 2. 2022, item 168; adopted 18. 11. 2021, Broj: 03-34-1243/21): čl. 22 st. (1) tač. a), st. (3). By 3/22 (31. 3. 2022, item 281; adopted 19. 1. 2022, Broj: 03-34-73/22): čl. 35 st. (3) (costs of volunteers). By 12/26 (9. 10. 2026, item 947; adopted 25. 9. 2026, Broj: 03-34-1556/26): čl. 24. Each is in force on adoption, before it was published. The Ministry's site posts only the first two.",
+    "12/26 cites the rulebook as '3/14' alone, without the three earlier amendments; its text touches none of their provisions.",
+    "12/26 replaces the text of čl. 24 without its title, so the title '(Imenovanje ispitne komisije)' stays. Spaces and word divisions of its columns are not kept ('odgojno - obrazovnih').",
+    "Forms SI-1 to SI-5, printed after the signature and part of the rulebook under čl. 37, are left out.",
+    "Compared with the Ministry's own copy of the Croatian text, article by article (paragraph numbers, items, figures): the same rules (base text).",
+    "Kept as printed: 'suradnik' (čl. 7 st. (2)), 'prije počeka ispitnog roka' (čl. 18 st. (1)), 'prisustvovati rada' (čl. 11 st. (1)). Legal basis: čl. 35 of the repealed preschool law 11/01, čl. 59 of the primary, čl. 89 of the secondary school law; 12/26 cites čl. 47 of the preschool law 10/17.",
+    "Amendment check (MH-3191, 2027-01-01): the text of the issues of 2013 to 2019 and 2026 (to 15/26) posted on the Government's site and the gazette's registers of 2020 to 2025 were searched, spaces and hyphens removed, for the titles of the school bylaws in both editions: 5/22 and 7/26 (supervision), 16/20, 2/22, 3/22 and 12/26 (professional exam) and 5/26 (excursions) are the only amendments found. Not posted, so not read: issues before 2013, 3/13 and 6/13 to the end of 2013; parts II and III of 2/17 have no text layer.",
+    "Files read on 2027-01-01: sn-sbk-03-2014.pdf, SHA-256 3900d246c3a3ccc5b1f89b78ac67ba6aef1c843810f51f6d92c9f03ca7195930; sn-sbk-16-2020.pdf, SHA-256 7f31782be48348868d0c2e0733c1bfde693ac441801bd90f52241bc2ced7caa7; sn-sbk-02-2022.pdf, SHA-256 cae2e77067b0c07737f0a333adf6ed50e41e302630d5fa63b24edb9fb9aa69a5; sn-sbk-03-2022.pdf, SHA-256 4f32366299743a421c542b59115d2ad07d6cd872f3aca1d87b0448a1e5715b2e; sn-sbk-12-2026.pdf, SHA-256 2c26cc3961f347923b8473723577312dfc18a9fab2e8d93a57e2be5df27d40e3.",
+    "Text as extracted (scripts/corpus/sbk_school_rulebooks.py): lines joined into paragraphs; the enacting clause above the title and the signature left out. Line-end hyphens, each a compound's, kept: odgojno-obrazovne, odgojno-obrazovnim, odgojno-obrazovnoj, pedagoško-psihološko-metodičko-didaktičku.",
+    "Edits applied: 16/20 čl. 1: replace_article čl. 21; 2/22 čl. 1: replace čl. 22; 2/22 čl. 1: replace_paragraph čl. 22; 3/22 čl. 1: replace_paragraph čl. 35; 12/26 čl. 1: replace_article čl. 24."
+  ]
+}

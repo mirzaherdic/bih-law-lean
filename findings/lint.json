@@ -6160,6 +6160,23 @@
   "found_in": "MH-3180"
  },
  {
+  "id": "LINT-00622",
+  "category": "impossible_date",
+  "act": "canton-srednjobosanski/pravilnik-o-registru-srednjih-skola",
+  "article": "čl. 8",
+  "quote": "31. travnja",
+  "target": "31. 4.",
+  "date": {
+   "day": 31,
+   "month": 4,
+   "year": null
+  },
+  "evidence": "'31. travnja' reads as day 31 of month 4; 30 days in month 4.",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiPravilnikORegistruSrednjihSkola.lint_00622",
+  "found_in": "MH-3191"
+ },
+ {
   "id": "LINT-00624",
   "category": "broken_external_ref",
   "act": "canton-10/naputak-o-nacinu-i-obliku-provodjenja-odgojno-obrazovne-podrske-i-strucnog-tretmana",

@@ -1,0 +1,24 @@
+{
+  "title": "Pravilnik o organizovanju i izvođenju školskih izleta i školskih ekskurzija te drugih odgojno-obrazovnih aktivnosti izvan škole",
+  "jurisdiction": "canton-srednjobosanski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Srednjobosanskog kantona 13/14, 5/26",
+  "source_urls": [
+    "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_13_2014.pdf",
+    "https://www.sbk-ksb.gov.ba/media/documents/NOVINE%205-26.pdf"
+  ],
+  "fetched_at": "2027-01-01T21:24:00Z",
+  "consolidated": false,
+  "articles": 29,
+  "notes": [
+    "No consolidated text. Base: Službene novine SBK 13/14 (November 2014, item 628; adopted 9. 10. 2014, Broj: 01-02-1194/14), Bosnian edition of the gazette issue. The day of publication is not printed (masthead 'novembra 2014.'), so `published` is left out. 'Stupa na snagu od školske godine 2014./2015.' (čl. 29), which had begun before it was adopted.",
+    "Amended by 5/26 (10. 4. 2026, item 447; adopted 18. 3. 2026, Broj: 01-34-510/26-2): čl. 13 st. (2) replaced (who may not answer the public call: the head or responsible person of the school in place of any employee). In force on adoption, before it was published.",
+    "The form for the public call is called part of the rulebook (čl. 13 st. (3)), but the gazette prints none; čl. 12 st. (7) says the forms are on the websites of the schools and the Ministry.",
+    "Compared with the Ministry's own copy of the Croatian text, article by article (paragraph numbers, items, figures): the same rules.",
+    "Kept as printed: 'upravni odbor škole (u daljnjem tekstu: upravni odbor škole)' (čl. 4 st. (4)), 'imenovati u nastavnika pratioca' (čl. 11 st. (2)), 'nju će se razmatrati' (čl. 13 st. (9)), 'nedopuštenih sredstva' (čl. 21), 'izuzeće za učešćem' (čl. 22), 'komisije škole' (čl. 28). The text speaks of 'školski kurikulum' (čl. 5), 'učiteljsko' and 'nastavničko vijeće' side by side.",
+    "Amendment check (MH-3191, 2027-01-01): the text of the issues of 2013 to 2019 and 2026 (to 15/26) posted on the Government's site and the gazette's registers of 2020 to 2025 were searched, spaces and hyphens removed, for the titles of the school bylaws in both editions: 5/22 and 7/26 (supervision), 16/20, 2/22, 3/22 and 12/26 (professional exam) and 5/26 (excursions) are the only amendments found. Not posted, so not read: issues before 2013, 3/13 and 6/13 to the end of 2013; parts II and III of 2/17 have no text layer.",
+    "Files read on 2027-01-01: sn-sbk-13-2014.pdf, SHA-256 72141c292c8ea1dbdfa82e517017303b232a80df748972703a4acd045e087872; sn-sbk-05-2026.pdf, SHA-256 27b4eb235178b8910a756e01ed4828b3abd3e620f952e8ba01769ddf974313ee.",
+    "Text as extracted (scripts/corpus/sbk_school_rulebooks.py): lines joined into paragraphs; the enacting clause above the title and the signature left out. Line-end hyphens, each a compound's, kept: odgojno-obrazovne, odgojno-obrazovnih, odgojno-obrazovnim.",
+    "Edits applied: 5/26 čl. 1: replace_paragraph čl. 13."
+  ]
+}

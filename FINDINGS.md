@@ -47589,7 +47589,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **7** · broken internal reference: **242** · reference to a deleted provision: **52** · repeated word: **86**
+Total: broken reference to another act: **7** · broken internal reference: **242** · impossible date: **1** · reference to a deleted provision: **52** · repeated word: **86**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -48039,6 +48039,12 @@ repeated word: 2
 broken internal reference: 1
 
 - LINT-00313 (certain, broken internal reference) čl. 40: “stava (19) ovoga članka” → čl. 40 st. 19. canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona čl. 40 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiKolektivniUgovorZaPolicijskeSluzbenikeU.lint_00313`
+
+### corpus/canton-srednjobosanski/pravilnik-o-registru-srednjih-skola
+
+impossible date: 1
+
+- LINT-00622 (certain, impossible date) čl. 8: “31. travnja”. '31. travnja' reads as day 31 of month 4; 30 days in month 4. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiPravilnikORegistruSrednjihSkola.lint_00622`
 
 ### corpus/canton-srednjobosanski/uredba-o-nacinu-ostvarivanja-prava-na-naknade-i-dodatke-na-platu-policijskih-sluzbenika
 

@@ -1,0 +1,31 @@
+{
+  "title": "Pravilnik o stručno-pedagoškom nadzoru u odgojno-obrazovnim ustanovama u Srednjobosanskom kantonu",
+  "jurisdiction": "canton-srednjobosanski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Srednjobosanskog kantona 6/15, 5/22, 7/26",
+  "published": {
+    "issue": "6/15",
+    "date": "2015-04-30",
+    "source": "the footnote of the Ministry's Croatian copy ('broj 6/15 od 30. travnja 2015'); the masthead prints only 'aprila 2015.'"
+  },
+  "source_urls": [
+    "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2015/bosanski_jezik_sluzbene_novine_6_2015.pdf",
+    "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2022/Slubene%20novine%20SBK%20br.%2005-2022.pdf",
+    "https://www.sbk-ksb.gov.ba/media/documents/NOVINE%207-26.pdf"
+  ],
+  "fetched_at": "2027-01-01T21:23:48Z",
+  "consolidated": false,
+  "articles": 15,
+  "notes": [
+    "No consolidated text. Base: Službene novine SBK 6/15 (30. 4. 2015, item 232; adopted 17. 3. 2015, Broj: 01-38-322/15), Bosnian edition of the gazette issue. 'Stupa na snagu danom donošenja' (čl. 15), so on 17. 3. 2015, before it was published.",
+    "Amended by 5/22 (20. 5. 2022, item 494; adopted 10. 5. 2022, Broj: 03-34-529/22): čl. 5 st. (1) tač. b) (eleven years of experience) deleted. By 7/26 (9. 6. 2026, item 608; adopted 25. 5. 2026, Broj: 03-34-852/26): new čl. 4 st. (5) and (6) (supervision of religious education, 'stručno-teološki nadzor'). Both in force on adoption. The issue that asked for this act named no amendment.",
+    "After 5/22 čl. 5 st. (1) still announces a list and keeps one item, a), which ends in a semicolon. Čl. 6 st. (4) and (5) still ask for twenty years of experience where the higher degree is missing, and for 'potrebno radno iskustvo', which čl. 5 no longer sets.",
+    "Legal basis as 6/15 states it: čl. 36 and 37 of the repealed preschool law 11/01, čl. 68 and 69 of the primary and čl. 96 and 98 of the secondary school law; 5/22 and 7/26 cite čl. 49 st. 3 of the preschool law 10/17.",
+    "Compared with the Ministry's own copy of the Croatian text, article by article (paragraph numbers, items, figures): the same rules; čl. 6 st. (2) cites čl. 7 in the Bosnian and čl. 5 in the Croatian text, and čl. 5 is right (čl. 7 is on independence and responsibility). čl. 9 of the Bosnian text is partly in Croatian ('članka', 'stavka', 'Osobe') and has slips ('u prema posebnoj Odluci', 'u skladu s zakonu').",
+    "Kept as printed: 'b) na stražnjoj strani;' before a list (čl. 8 st. (2)); čl. 12 st. (1) 'iz članova 9. i 10.', though the work is listed in čl. 10 and 11.",
+    "Amendment check (MH-3191, 2027-01-01): the text of the issues of 2013 to 2019 and 2026 (to 15/26) posted on the Government's site and the gazette's registers of 2020 to 2025 were searched, spaces and hyphens removed, for the titles of the school bylaws in both editions: 5/22 and 7/26 (supervision), 16/20, 2/22, 3/22 and 12/26 (professional exam) and 5/26 (excursions) are the only amendments found. Not posted, so not read: issues before 2013, 3/13 and 6/13 to the end of 2013; parts II and III of 2/17 have no text layer.",
+    "Files read on 2027-01-01: sn-sbk-06-2015.pdf, SHA-256 92df6d8d11bd75f2dd72b9e12e22857f01733fe2962c0fa3b87ce6e9ccad8a70; sn-sbk-05-2022.pdf, SHA-256 4e43e7e1c02d1943fc7cc861fb9cffeff61521306715c0be8d6999eb79d94eed; sn-sbk-07-2026.pdf, SHA-256 357ae9cd6e09e70dc7ae7b8d10cb3ba79999f8418d2cfa3e5fbe0087a9e15350.",
+    "Text as extracted (scripts/corpus/sbk_school_rulebooks.py): lines joined into paragraphs; the enacting clause above the title and the signature left out. Lines rejoined where the layout step broke a paragraph: 'agoškog nadzora iz stavka' / '(1) imaju pravo na naknad'. Line-end hyphens, each a compound's, kept: odgojno-obrazovne, odgojno-obrazovnim, odgojno-obrazovnoj, stručno-pedagoški, stručno-pedagoškoga.",
+    "Edits applied: 5/22 čl. 1: replace čl. 5; 7/26 čl. 1: insert_paragraph čl. 4; 7/26 čl. 1: insert_paragraph čl. 4."
+  ]
+}

@@ -6,6 +6,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/canton-srednjobosanski--education.md`: education.
 `corpus/sources/canton-srednjobosanski--school-standards.md`: the textbook standard, the pedagogical standards, the criteria on redundant teachers.
 `corpus/sources/canton-srednjobosanski--higher-education.md`: the bylaws on higher education and adult education.
+`corpus/sources/canton-srednjobosanski--school-rulebooks.md`: the school and preschool rulebooks (supervision, boards, special needs, exams, excursions, own revenue).
 `corpus/sources/canton-srednjobosanski--government-and-pay.md`: the budget laws, appeals against the administration, the working bodies, the law on pay and fees and its bylaws, police allowances.
 `corpus/sources/canton-srednjobosanski--social-protection.md`: the social protection law and the law on supplementary rights of veterans.
 `corpus/sources/canton-srednjobosanski--health.md`: health insurance bylaws found by survey, to ingest (with the insurance law).

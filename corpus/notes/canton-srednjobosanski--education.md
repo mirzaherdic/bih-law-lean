@@ -141,3 +141,31 @@ Acts: `canton-srednjobosanski/pravilnik-o-postupku-akreditacije-visokoskolskih-u
 - **Diploma**: čl. 9 st. 1 has the letters of 6/26; 'tač. h' is the record number, not the student's status.
 - **Citation**: čl. 2 and 3 of the diploma rulebook are cited `st. 1` and on; in čl. 13 C) of the register '(1)' and '(2)' are list items.
 - **Tables** (11/13, and Prilog 1 of the fields): cells divided by ' | '; a row is a line of its paragraph.
+
+## School and preschool rulebooks (MH-3191)
+
+Acts: `canton-srednjobosanski/pravilnik-o-strucno-pedagoskom-nadzoru-u-odgojno-obrazovnim-ustanovama`,
+`canton-srednjobosanski/pravilnik-o-izboru-imenovanju-i-radu-upravnih-odbora-osnovnih-i-srednjih-skola`,
+`canton-srednjobosanski/pravilnik-o-odgoju-i-obrazovanju-djece-s-teskocama-u-razvoju-i-s-posebnim-obrazovnim-potrebama`,
+`canton-srednjobosanski/pravilnik-o-polaganju-strucnog-ispita-odgojitelja-ucitelja-nastavnika-i-strucnih-saradnika`,
+`canton-srednjobosanski/pravilnik-o-polaganju-predmetnih-i-razrednih-ispita-u-osnovnoj-skoli`,
+`canton-srednjobosanski/pravilnik-o-organizovanju-i-izvodjenju-skolskih-izleta-i-skolskih-ekskurzija`,
+`canton-srednjobosanski/pravilnik-o-vrsti-vlastitih-i-ostalih-prihoda-osnovnih-i-srednjih-skola`,
+`canton-srednjobosanski/kriteriji-oslobadjanja-ucenika-od-placanja-naknade-i-upisnine-participacije`,
+`canton-srednjobosanski/pravilnik-o-vrstama-vlastitih-javnih-prihoda`,
+`canton-srednjobosanski/pravilnik-o-registru-srednjih-skola`,
+`canton-srednjobosanski/pravilnik-o-eksperimentalnim-programima-u-osnovnim-skolama`,
+`canton-srednjobosanski/pravilnik-o-posebnim-uvjetima-i-mjerilima-ostvarivanja-programa-predskolskog-odgoja`,
+`canton-srednjobosanski/obavezni-program-za-djecu-u-godini-pred-polazak-u-skolu`,
+`canton-srednjobosanski/pravilnik-o-izgledu-dokumentacije-i-evidencije-u-ustanovama-za-predskolski-odgoj-i-obrazovanje`
+
+- **Two languages**: the acts of 2003–2006 are the Croatian text, the others the Bosnian. 'Školski odbor' of the Croatian edition is the 'upravni odbor'
+  of the Bosnian: one body.
+- **Cited by position**: the acts of 2003–2006 and the programme 6/19 number no paragraphs (`paragraphs_by_position`). The programme has points: cite `čl. IV`.
+- **Annexes**: the list of kinds of difficulty is `Prilog 1` of 13/06, the instruction on keeping the register is `Naputak` of 3/05.
+- **Own revenue, two rulebooks**: 13/15 (Ministry of Education) leaves 30 % to the cantonal budget (čl. 11, 14); 6/24 (Ministry of Finance, later,
+  all budget users) gives the users 100 % (čl. 6) and repeals nothing in words. The decree 13/15 rests on is no longer in force.
+- **Supervision**: after 5/22 čl. 5 asks for no years of experience; čl. 6 st. (4) and (5) still refer to them.
+- **Subject and grade exams** 10/03 are written for the eight-year school.
+- **Repealed bases**: several preschool rules rest on the law 11/01; čl. 79 st. (2) of 10/17 keeps them where they do not contradict it.
+- **In force before publication**: 6/15, 8/15, 13/15, 4/16, 6/19 and every amendment take effect on adoption; 13/14 from a school year already begun.

@@ -268,6 +268,8 @@ of 2013 only 1, 2, 4 and 5.
 
 The first six acts of the table are settled in MH-3190 (`canton-srednjobosanski--school-standards.md`): 9/18 is repealed, 11/20 (item 679) replaced it.
 
+The rows from 'Stručno-pedagoški nadzor' to 'Izleti …' and 'Predškolski odgoj' are settled in MH-3191 (`canton-srednjobosanski--school-rulebooks.md`), with amendments this table lacks.
+
 **Implementing acts.** Files under `https://mozks-ksb.ba/wp-content/uploads/` unless another address is given.
 
 | Act | Gazette | File | State |

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3191 · Ingested 14 school and preschool rulebooks of Srednjobosanski kanton (261 articles; supervision, boards, special needs, exams, excursions, own revenue, register, preschool) with seven later amendments applied; norms: MH-3517 to MH-3520
 - 2027-01-01 · MH-2835 · Find candidates: what the amendments broke in the FBiH criminal code, criminal procedure, juvenile and execution of sanctions laws (721 edits, linted whole and per amending act): no candidate; 5 shifted letters beside LINT-00187, all mechanical; definitions of the criminal code searched again on the 58/25 text, no defect. constitution_base.py takes the four laws. Record mh-2835.json
 - 2027-01-01 · MH-3195 · Kanton 10, fourteen school rulebooks ingested (`scripts/corpus/hbz_school_rules.py`): assessment 6/11 with 9/21, pupils with difficulties 8/17 with 3/22, 1/24, 3/24, matura 7/05 with 5/11, 10/17, 12/17, repeat examinations, supervision, advancement, enrolment (5/05, the age limit 5/25, the criteria 7/25), gifted pupils, primary art schools, support, discrimination; two are scans transcribed by hand; seven broken references recorded by lint; norms filed as MH-3521 to MH-3524.
 - 2027-01-01 · MH-2830 · Brčko and RS juvenile laws and the Brčko code against the procedure and execution laws: juvenile laws settled by their čl. 11; one candidate, BIH-3998 (offences abroad), certify MH-3528; BIH-3681 rejected as the duplicate of BIH-3612

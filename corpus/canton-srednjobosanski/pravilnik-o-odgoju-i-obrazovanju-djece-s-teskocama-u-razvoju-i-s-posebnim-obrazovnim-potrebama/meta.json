@@ -1,0 +1,23 @@
+{
+  "title": "Pravilnik o odgoju i obrazovanju djece s teškoćama u razvoju i s posebnim obrazovnim potrebama u osnovnoj i srednjoj školi",
+  "jurisdiction": "canton-srednjobosanski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Srednjobosanskog kantona 13/06",
+  "source_urls": [
+    "https://mozks-ksb.ba/wp-content/uploads/2019/11/Pravilnik-o-odgoju-i-obrazovanju-djece-s-teskocama-u-razvoju-i-s-posebnim-obrazovnim-potrebama-u-osnovnoj-i-srednjoj-skoli.pdf"
+  ],
+  "fetched_at": "2027-01-01T21:23:52Z",
+  "consolidated": false,
+  "articles": 21,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Original text: Službene novine SBK 13/06 (adopted by the Ministry on 19. 10. 2006, Broj: 01-02-150/06). NOT READ ON A GAZETTE PAGE: the gazette site posts issues from 2013 only. The text is the Croatian edition in a Word-made PDF on the Ministry's site, whose footnote says 'Objavljen u Službenim novinama Kantona Središnja Bosna, broj 13/06'. The item number and the day of publication are unknown, so `published` is left out.",
+    "In force 'u školskoj godini 2006./2007., s danom objave' (čl. 20); čl. 21 repeals all other bylaws on inclusive teaching.",
+    "The Orijentacijska lista (Prilog 1, part of the rulebook under čl. 2) is the entry `Prilog 1`: the list of kinds, then one paragraph per numbered kind. The text layer prints 'l. oštećenja vida' for '1.'; read as '1.'.",
+    "The paragraphs are not numbered and are cited by position ('stavka 2. ovoga članka', čl. 9): `paragraphs_by_position`.",
+    "Kept as printed: 'neosobnost' (Prilog 1, point 1), 'frekvencama' (point 2), 'delikvencija'. The list speaks of 'mentalna retardacija' and counts pupils' delinquency as a kind of difficulty (point 9).",
+    "Amendment check (MH-3191, 2027-01-01): the text of the issues of 2013 to 2019 and 2026 (to 15/26) posted on the Government's site and the gazette's registers of 2020 to 2025 were searched, spaces and hyphens removed, for the titles of the school bylaws in both editions: 5/22 and 7/26 (supervision), 16/20, 2/22, 3/22 and 12/26 (professional exam) and 5/26 (excursions) are the only amendments found. Not posted, so not read: issues before 2013, 3/13 and 6/13 to the end of 2013; parts II and III of 2/17 have no text layer.",
+    "Files read on 2027-01-01: mozks-pravilnik-13-06.pdf, SHA-256 9ed57f42d7ac52bd60a4411bb4c04d27637242098718376ec63b2a4318a7efeb.",
+    "Text as extracted (scripts/corpus/sbk_school_rulebooks.py): lines joined into paragraphs; the enacting clause above the title and the signature left out. Lines rejoined where the layout step broke a paragraph: 'porta (u daljnjem tekstu:' / 'Ministarstvo), zbog oteža'. Line-end hyphens, each a compound's, kept: odgojno-obrazovne, socijalno-zaštitnih."
+  ]
+}
