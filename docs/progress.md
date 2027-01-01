@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3139 · Twelve bylaws of the FBiH Banking Agency on the restructuring of banks ingested (179 articles with the chapters of the Metodologija; nine decisions of 26/18, 44/19 and 54/20 with 61/21 applied, Metodologija 26/22; 35/25 applied to the reorganisation plans); guidelines 75/22, 49/24, 58/26 recorded only; no lint entry; extraction filed as MH-3432 and MH-3433, candidate search after them
 - 2027-01-01 · MH-3130 · RS Banking Agency: 15 acts on customers, reports, ICT, the ombudsman and the Investment-Development Bank ingested (183 articles; 1/23, 62/21, 74/22 applied; ten scans transcribed); norms filed as MH-3423 to MH-3425, search as MH-3426
 - 2027-01-01 · MH-3141 · Brčko laws on foreign exchange (23/16, 68 articles) and on payment transactions (5/01 with 23/16 applied, 47 articles) ingested and linted without errors; win2pdf.py reads more heading letters; their bylaws exist by title only, no text available; norms MH-3430, search MH-3431
 - 2027-01-01 · MH-3128 · Eight decisions of the FBiH Banking Agency ingested from its PDFs (liquidity, interest rate and currency risk, ICAAP and ILAAP, SREP, systemic buffers, systemically important banks, banking groups), ten amending decisions applied, validity dates recorded; 2 lint entries; norms filed as MH-3427 and MH-3428, the search as MH-3429.

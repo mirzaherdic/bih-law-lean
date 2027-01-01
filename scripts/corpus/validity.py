@@ -37,11 +37,29 @@ ROOT = Path(__file__).resolve().parents[2]
 CORPUS = ROOT / "corpus"
 AMENDMENTS = ROOT / "scripts" / "corpus" / "amendments"
 
-# The banking and AML bylaws (MH-118, MH-321 to MH-324, MH-1882, MH-3128): they must carry `validity` (MH-358).
+# The banking and AML bylaws (MH-118, MH-321 to MH-324, MH-1882, MH-3128,
+# MH-3139): they must carry `validity` (MH-358).
 REQUIRED = [
     "state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
     "state/uputstvo-o-primjeni-ciljanih-i-proporcionalnih-mjera-prema-rizicnim-neprofitnim-organizacijama-s-ciljem-"
     "sprecavanja-zloupotrebe-neprofitnih-organizacija-za-finansiranje-teroristickih-aktivnosti",
+    "fbih/metodologija-agencije-za-bankarstvo-federacije-bosne-i-hercegovine-za-odredjivanje-minimalnog-"
+    "zahtjeva-za-kapitalom-i-prihvatljivim-obavezama-banke",
+    "fbih/odluka-o-minimalnim-zahtjevima-za-kapitalom-i-prihvatljivim-obavezama-banke",
+    "fbih/odluka-o-osnivanju-banke-za-posebne-namjene",
+    "fbih/odluka-o-osnivanju-uslovima-i-nacinu-davanja-saglasnosti-drustvu-za-upravljanje-imovinom",
+    "fbih/odluka-o-planovima-reorganizacije-poslovanja-banke",
+    "fbih/odluka-o-podacima-i-informacijama-koje-se-dostavljaju-agenciji-za-bankarstvo-federacije-bosne-i-"
+    "hercegovine-za-potrebe-izrade-i-azuriranja-plana-restrukturiranja-banke-i-bankarske-grupe",
+    "fbih/odluka-o-postupku-i-nacinu-vrsenja-otpisa-ili-konverzije-instrumenata-kapitala-i-obaveza-banke",
+    "fbih/odluka-o-procjeni-mogucnosti-restrukturiranja-banke-i-bankarske-grupe",
+    "fbih/odluka-o-prodaji-dionica-imovine-prava-i-obaveza-banke-u-restrukturiranju",
+    "fbih/odluka-o-uslovima-i-nacinu-provodjenja-nadzora-i-nalaganja-mjera-u-cilju-izvrsavanja-ovlastenja-iz-"
+    "nadleznosti-restrukturiranja-banaka",
+    "fbih/odluka-o-uslovima-i-nacinu-vrsenja-nezavisne-procjene-vrijednosti-imovine-i-obaveza-banke-prije-i-u-"
+    "toku-postupka-restrukturiranja-banke",
+    "fbih/odluka-o-vrsti-ugovora-i-finansijskih-instrumenata-na-koje-se-primjenjuju-zastitne-mjere-za-druge-"
+    "ugovorne-strane",
     "fbih/odluka-o-izracunavanju-kapitala-banke",
     "fbih/odluka-o-izvjestajima-koje-banka-dostavlja-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine-u-nadzorne-i-"
     "statisticke-svrhe",

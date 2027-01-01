@@ -12,6 +12,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/fbih--business.md`: banking, companies, procurement and concessions.
 `corpus/sources/fbih--banking.md`: the Banking Agency's acts on credit, customers, complaints and the ombudsman (MH-3135), and on liquidity, interest and currency risk, capital assessment, supervisory review, buffers and groups (MH-3128).
 `corpus/sources/fbih--insolvency.md`: bankruptcy and liquidation.
+`corpus/sources/fbih--bank-restructuring.md`: restructuring of banks (the Banking Agency's bylaws).
 `corpus/sources/fbih--prisons.md`: house rules of single prisons.
 `corpus/sources/fbih--pensions.md`: parent carers, pensions of members of the armed forces, voluntary pension funds.
 `corpus/sources/fbih--criminal-law-and-registers.md`: criminal law and procedure, misdemeanours, family, names, registers, citizenship.

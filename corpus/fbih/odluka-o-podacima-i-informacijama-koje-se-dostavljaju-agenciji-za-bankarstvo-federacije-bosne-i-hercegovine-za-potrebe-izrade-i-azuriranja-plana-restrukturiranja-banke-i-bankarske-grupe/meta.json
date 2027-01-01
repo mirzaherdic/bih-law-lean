@@ -1,0 +1,88 @@
+{
+  "title": "Odluka o podacima i informacijama koje se dostavljaju Agenciji za bankarstvo Federacije Bosne i Hercegovine za potrebe izrade i ažuriranja plana restrukturiranja banke i bankarske grupe",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 44/19, 48/19, 61/21",
+  "source_urls": [
+    "https://www.fba.ba/upload/docs/odluka_o_podacima_i_informacijama_restrukt_bos_20_06_19_fxr.pdf",
+    "https://www.fba.ba/upload/docs/2_odluka_o_podacima_i_informacijama_izmj_i_dop_uo_29_07_21_bos_o7o.pdf",
+    "https://www.fba.ba/upload/docs/ispravka_odluke_restruktura_bos_2Du.pdf",
+    "https://www.fba.ba/bs/odluka-o-podacima-i-informacijama-koje-se-dostavljaju-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine-za-potrebe-izrade-i-azuriranja",
+    "https://www.fba.ba/bs/odluka-o-izmjeni-i-dopuni-odluke-o-podacima-i-informacijama",
+    "https://www.fba.ba/bs/ispravka-odluke-o-podacima-i-informacijama-koje-se-dostavljaju-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine-za-potrebe-izrade-i"
+  ],
+  "fetched_at": "2027-01-01T16:03:32Z",
+  "consolidated": false,
+  "articles": 7,
+  "notes": [
+    "Adopted by the Upravni odbor of the Agency on 20 June 2019 (broj U.O.-34-5/19) under Zakon o bankama 27/17 čl. 182 st. 11 and 183 st. 4 and Zakon o Agenciji za bankarstvo FBiH 75/17 čl. 5 st. 1 and čl. 19 st. 1; Službene novine Federacije BiH 44/19 (26. 6. 2019); in force on the eighth day after publication. It applies to banks with their seat in FBiH that hold the Agency's licence and the banking groups it supervises on a consolidated basis, and to the Agency as the restructuring authority.",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Restrukturiranje banaka'; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Not an official consolidated text: the Odluka o izmjeni i dopuni … (U.O.-63-03/21 of 29 July 2021; Službene novine Federacije BiH 61/21), in force on the eighth day after publication, applied here (amend.py). It quotes the form as 'Z 02.00 – Struktura obveza (SOB)'; the decision prints 'Z 02.00 - Struktura obaveza (SOB)', read as the same form.",
+    "The Ispravka of the Agency's director (01-2534/19 of 3 July 2019; 48/19) changes no article: it says that the forms Z 01.00 to Z 10.02 were sent to the gazette with the decision by mistake and belong to the director's Uputstvo (čl. 2 st. 1, čl. 6 st. 1). That Uputstvo (the Agency's page has its version of June 2024) tells how to fill the forms in and is not ingested.",
+    "It replaced the decision of a similar title of 26/18 (čl. 6 st. 3), not ingested and no longer on the Agency's page.",
+    "Kept as printed: 'iz stava 1. ovog člana' without parentheses (čl. 2 st. 3), the semicolon before the list of čl. 2 st. 3 tač. b, 'banke ili, odnosno nadređene banke' (čl. 4 st. 2 tač. c).",
+    "Amendments: the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih, patterns RESTRUKTURIRANJ, REORGANIZACIJE POSLOVANJA, PRIHVATLJIVIM OBAVEZ, POSEBNE NAMJENE, UPRAVLJANJE IMOVINOM, ZASTITNE MJERE, KONVERZIJ and AGENCIJ\\w* ZA BANKARSTVO, read 2027-01-01, MH-3139; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list 61/21 as the only act amending this one; the Agency's page lists the same.",
+    "The line '(KF-B). …' continues the sentence above it (a reference broken at the line end), not a new paragraph; joined.",
+    "The line '- Procjena ključnih funkcija (PKF); …' continues the sentence above it (a reference broken at the line end), not a new paragraph; joined.",
+    "The line '26/18). …' continues the sentence above it (a reference broken at the line end), not a new paragraph; joined.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-odluka-o-podacima-i-informacijama-koje-se-dostavljaju-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine-za-potrebe-izrade-i-azuriranja-plana-restrukturiranja-banke-i-bankarske-grupe.json; every inserted text was found in the amending act's page): 61/21 čl. 1: replace čl. 2; 61/21 čl. 1: replace čl. 2; 61/21 čl. 2: insert_paragraph čl. 3; 61/21 čl. 2: insert_paragraph čl. 3; 61/21 čl. 2: replace čl. 3; 61/21 čl. 2: replace čl. 3."
+  ],
+  "published": {
+    "issue": "44/19",
+    "date": "2019-06-26",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3139)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2019-07-04",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 7",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH”."
+    },
+    "applies_from": {
+      "date": "2019-07-04",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 7",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH”.",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih, patterns RESTRUKTURIRANJ, REORGANIZACIJE POSLOVANJA, PRIHVATLJIVIM OBAVEZ, POSEBNE NAMJENE, UPRAVLJANJE IMOVINOM, ZASTITNE MJERE, KONVERZIJ and AGENCIJ\\w* ZA BANKARSTVO, read 2027-01-01, MH-3139; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list no act repealing it (amended by 61/21)."
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 2 st. 1",
+          "čl. 2 st. 3",
+          "čl. 3 st. 1",
+          "čl. 3 st. 2"
+        ],
+        "by": "61/21",
+        "published": {
+          "issue": "61/21",
+          "date": "2021-08-04",
+          "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3139)"
+        },
+        "in_force": {
+          "date": "2021-08-12",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 3",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“."
+        },
+        "applies_from": {
+          "date": "2021-08-12",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 3",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“.",
+          "note": "the act names no other day of application: applied from its entry into force"
+        },
+        "note": "61/21 changes only the mark of one form in čl. 2 st. 1 tač. b and st. 3 tač. b; in čl. 3 it inserts st. 1 and 2 and renumbers the old ones to st. 3 and 4, which keep the act's dates."
+      }
+    ],
+    "issue": "MH-3139"
+  }
+}

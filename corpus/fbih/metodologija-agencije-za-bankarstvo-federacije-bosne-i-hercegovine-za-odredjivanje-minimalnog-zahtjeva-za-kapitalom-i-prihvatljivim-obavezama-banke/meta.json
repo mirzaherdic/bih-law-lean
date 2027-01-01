@@ -1,0 +1,49 @@
+{
+  "title": "Metodologija Agencije za bankarstvo Federacije Bosne i Hercegovine za određivanje minimalnog zahtjeva za kapitalom i prihvatljivim obavezama banke",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 26/22",
+  "source_urls": [
+    "https://www.fba.ba/upload/docs/3_metodologija_mrel_za_uo_31_03_22_bos_qUR.pdf",
+    "https://www.fba.ba/bs/metodologija-agencije-za-bankarstvo-federacije-bosne-i-hercegovine-za-odredivanje-minimalnog-zahtjeva-za-kapitalom-i-prihvatljivim-obavezama-banke-sluzbene-novine"
+  ],
+  "fetched_at": "2027-01-01T16:03:36Z",
+  "consolidated": false,
+  "articles": 11,
+  "notes": [
+    "Adopted by the Upravni odbor of the Agency on 31 March 2022 (broj U.O.-74-04/22) under Zakon o Agenciji za bankarstvo FBiH 75/17 čl. 5 st. 1 and čl. 19 st. 1; Službene novine Federacije BiH 26/22 (6. 4. 2022); in force on the eighth day after publication. It applies to banks with their seat in FBiH that hold the Agency's licence and the banking groups it supervises on a consolidated basis, and to the Agency as the restructuring authority.",
+    "Text: the Agency's PDF of the methodology as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Restrukturiranje banaka'; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Kept as printed: point 5.3, which breaks off ('U dijelu koji se odnosi na kapitalne zahtjeve tj. za kombinovani zaštitni sloj.') and states no adjustment; '5.6' without a full stop; 'Stup I'. Point 3.1 cites the capital decision 81/17, 50/19, 37/20, 81/20 and its čl. 34 and 37; that decision was replaced by 98/23 (corpus/fbih/odluka-o-izracunavanju-kapitala-banke).",
+    "It replaced the Agency's Metodologija 01-26/20 of 7 January 2020 (point 11.1), not ingested. It binds: point 6.5 obliges the parent bank, point 10.2 the bank, and the other points the Agency.",
+    "Amendments: the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih, patterns RESTRUKTURIRANJ, REORGANIZACIJE POSLOVANJA, PRIHVATLJIVIM OBAVEZ, POSEBNE NAMJENE, UPRAVLJANJE IMOVINOM, ZASTITNE MJERE, KONVERZIJ and AGENCIJ\\w* ZA BANKARSTVO, read 2027-01-01, MH-3139; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list no act amending or repealing this one; the Agency's page lists the same.",
+    "These list items start a line of their own in the PDF, but the text layer runs each into the line above; split off: (ii), (ii), (ii), (iii).",
+    "Points 3.4, 5.5 and 7.1 each end with a formula drawn in boxes, whose words the text layer scatters over other points; read on pdf.js renderings of pages 3, 4 and 5 and written in square brackets (ours) as the last line of the point.",
+    "The act has no articles: its eleven numbered chapters ('1. Opće odredbe' …) are the entries 'čl. 1' to 'čl. 11', the chapter's title as 'heading', and each numbered point ('3.4.', also '4.3.1.') is one entry of 'paragraphs'. The act cites them as 'tačka 3.3.' and 'tač. 3., 4. i 5. ove Metodologije'; cite 'čl. 3 st. 4' as its point 3.4. In chapter 4 the points 4.3.1 and 4.3.2 are the paragraphs 4 and 5, and 4.4 is the paragraph 6."
+  ],
+  "published": {
+    "issue": "26/22",
+    "date": "2022-04-06",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3139)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2022-04-14",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 11",
+      "words": "Ova Metodologija stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“."
+    },
+    "applies_from": {
+      "date": "2022-04-14",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 11",
+      "words": "Ova Metodologija stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“.",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih, patterns RESTRUKTURIRANJ, REORGANIZACIJE POSLOVANJA, PRIHVATLJIVIM OBAVEZ, POSEBNE NAMJENE, UPRAVLJANJE IMOVINOM, ZASTITNE MJERE, KONVERZIJ and AGENCIJ\\w* ZA BANKARSTVO, read 2027-01-01, MH-3139; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list no act repealing it."
+    },
+    "issue": "MH-3139"
+  }
+}
