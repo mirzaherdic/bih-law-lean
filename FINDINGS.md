@@ -47588,7 +47588,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **239** · reference to a deleted provision: **52** · repeated word: **83**
+Total: broken reference to another act: **3** · broken internal reference: **239** · reference to a deleted provision: **52** · repeated word: **85**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -48630,6 +48630,13 @@ broken internal reference: 1
 broken internal reference: 1
 
 - LINT-00071 (certain, broken internal reference) čl. 26: “члана 21. овог правилника” → čl. 21. rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-zavrsnog-i-maturskog-ispita-u-srednjim-strucnim-i-tehnickim-skolama has 36 numbered articles, čl. 1 to čl. 37, and no čl. 21 (article list: rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-zavrsnog-i-maturskog-ispita-u-srednjim-strucnim-i-tehnickim-skolama/articles.jsonl). Lean: `BihLaw.Lint.Generated.RsPravilnikOSadrzajuINacinuPolaganjaZavrsnogIMaturskogIspita.lint_00071`
+
+### corpus/rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-evidencija-koje-vodi-visokoskolska-ustanova
+
+repeated word: 2
+
+- LINT-00609 (probable, repeated word) čl. 7: “свеске свеске”. 'свеске свеске' in čl. 7, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.RsPravilnikOSadrzajuINacinuVodjenjaEvidencijaKojeVodiVisokos.lint_00609`
+- LINT-00610 (probable, repeated word) čl. 8: “свеске свеске”. 'свеске свеске' in čl. 8, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.RsPravilnikOSadrzajuINacinuVodjenjaEvidencijaKojeVodiVisokos.lint_00610`
 
 ### corpus/rs/pravilnik-o-transfernim-cijenama-i-metodama-za-njihovo-utvrdjivanje
 

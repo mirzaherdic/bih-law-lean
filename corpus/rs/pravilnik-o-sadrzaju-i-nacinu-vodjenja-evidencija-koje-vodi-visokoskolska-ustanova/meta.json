@@ -1,0 +1,47 @@
+{
+  "title": "Правилник о садржају и начину вођења евиденција које води високошколска установа",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 88/21",
+  "published": {
+    "issue": "88/21",
+    "date": "2021-10-06",
+    "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs --from 2021 --to 2026, read 2027-01-01, MH-3166)"
+  },
+  "source_urls": [
+    "https://ubn.rs.ba/Akreditacija/Zakonski_okvir/Visoko_obrazovanje/RS/6.Pravilnik_o_sadra%C5%BEaju_i_na%C4%8Dinu_vo%C4%91enja_evidencija_koje_vode_visoko%C5%A1kolske_ustanove.pdf"
+  ],
+  "fetched_at": "2027-01-01T18:01:53Z",
+  "consolidated": false,
+  "articles": 13,
+  "notes": [
+    "Bylaw of the RS Minister for Scientific-Technological Development, Higher Education and Information Society under Zakon o visokom obrazovanju (RS; corpus/rs/zakon-o-visokom-obrazovanju) čl. 112 st. 4. Adopted on 22 September 2021 (број 19.040/020-2287-3/21); in force 14. 10. 2021 (čl. 13). It repealed the rulebook of the same title, 79/11 and 48/14 (čl. 12).",
+    "Text: the Ministry's own copy (a cover page, the act, its number and date, its annexes) as posted by the University of Bijeljina on its page 'Законски оквир' (https://ubn.rs.ba/zakonski-okvir, file '6.Pravilnik_o_sadražaju_i_načinu_vođenja_evidencija_koje_vode_visokoškolske_ustanove.pdf', read 2027-01-01), with a Cyrillic text layer (pdf_text.py). It is not a gazette page, and no gazette page was found (the gazette needs a login), so the text was not checked against the gazette. The cover page is left out.",
+    "Spacing: the copy leaves out the space between many words ('сесадржај', 'правилниказа студијскепрограме'), after commas and after item labels ('3)опште'), and prints some items on the line of the one before. The spaces are added and each item is set on a line of its own (rs_ministry_higher_education_bylaws.spaced, records_lines), which checks that nothing but spaces changes.",
+    "Annexes, entries after the articles: read cell by cell from the rules of the tables (rs_ministry_higher_education_bylaws.py). Cells printed side by side make one paragraph, joined by ' | ' (an option printed under another beside the same label too); empty cells are left out, a blank to fill in is '___'; other text is one paragraph per printed line, a wrapped sentence joined. Prilog 1 to 5 are the pages of the student registers of the three cycles (čl. 6 to 8), of the record of diplomas issued (čl. 10) and of the record of recognised foreign documents (čl. 11).",
+    "Kept as published: 'свеске свеске' (čl. 7 st. 1, čl. 8 st. 1), 'годину студију' (čl. 6 st. 5 tač. 8), 'научна, односно умјетничка област' in a list of accusatives (čl. 8 st. 4 tač. 5). The enacting sentence cites čl. 82 st. 2 of the Zakon o republičkoj upravi 115/18 where the Minister's other rulebooks of 2021 cite čl. 76 st. 2.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2021–2026, to issue 126/26 (gazette_toc.py --gazette rs, read 2027-01-01, MH-3166; patterns 'OBLASTIMA OBRAZOVANJA', 'OBAVLJANJE DJELATNOSTI VISOK', 'REGIST.*VISOKOSKOLSK', 'EVIDENCIJ.*VISOKOSKOLSK', 'VISOKOSKOLSKA USTANOVA', 'VISOKOM OBRAZOVANJU'; issues listing no act and not conclusive from their PDF: 2021/003, 2022/116, 2024/074, 104) list this act and no act amending or repealing it.",
+    "Cyrillic words with Latin letters of the same shape in the text layer, kept as published: čl. 8 'ЕCTS', Prilog 4 'ЕCTS'."
+  ],
+  "validity": {
+    "in_force": {
+      "date": "2021-10-14",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 13",
+      "words": "Овај правилник ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске“."
+    },
+    "applies_from": {
+      "date": "2021-10-14",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 13",
+      "words": "Овај правилник ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске“.",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službeni glasnik Republike Srpske 2021–2026, to issue 126/26 (gazette_toc.py --gazette rs, read 2027-01-01, MH-3166; patterns 'OBLASTIMA OBRAZOVANJA', 'OBAVLJANJE DJELATNOSTI VISOK', 'REGIST.*VISOKOSKOLSK', 'EVIDENCIJ.*VISOKOSKOLSK', 'VISOKOSKOLSKA USTANOVA', 'VISOKOM OBRAZOVANJU'; issues listing no act and not conclusive from their PDF: 2021/003, 2022/116, 2024/074, 104) list no act repealing it"
+    },
+    "issue": "MH-3166"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Правилник о областима образовања",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 64/21",
+  "published": {
+    "issue": "64/21",
+    "date": "2021-07-09",
+    "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs --from 2021 --to 2026, read 2027-01-01, MH-3166)"
+  },
+  "source_urls": [
+    "https://ubn.rs.ba/Akreditacija/Zakonski_okvir/Visoko_obrazovanje/RS/1.Pravilnik_o_oblastima_obrazovanja.pdf"
+  ],
+  "fetched_at": "2027-01-01T18:01:52Z",
+  "consolidated": false,
+  "articles": 7,
+  "notes": [
+    "Bylaw of the RS Minister for Scientific-Technological Development, Higher Education and Information Society under Zakon o visokom obrazovanju (RS; corpus/rs/zakon-o-visokom-obrazovanju) čl. 31 st. 4. Adopted on 24 June 2021 (број 19.040/020-1601/21); in force 17. 7. 2021 (čl. 7). It repealed the rulebook of the same title, 70/14 and 104/17 (čl. 6).",
+    "Text: the Ministry's own copy (a cover page, the act, its number and date, its annexes) as posted by the University of Bijeljina on its page 'Законски оквир' (https://ubn.rs.ba/zakonski-okvir, file '1.Pravilnik_o_oblastima_obrazovanja.pdf', read 2027-01-01), with a Cyrillic text layer (pdf_text.py). It is not a gazette page, and no gazette page was found (the gazette needs a login), so the text was not checked against the gazette. The cover page is left out.",
+    "Prilog 1 (the nomenclature of čl. 4) is a table of six columns: code and name of the area of education, of the field, of the discipline, with merged cells for areas and fields. It is written here one code to a paragraph, 'code | name', each area (one digit) before its fields (two digits) and each field before its disciplines (three or four digits), after the header row. Three names a page break cuts (3, 431, 719) are joined.",
+    "Kept as published: 'обазовања' (čl. 4), 'технолигија' (code 5; čl. 2 has 'технологија'), 'едикација' (code 7114), 'комуникологија' (code 3113).",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2021–2026, to issue 126/26 (gazette_toc.py --gazette rs, read 2027-01-01, MH-3166; patterns 'OBLASTIMA OBRAZOVANJA', 'OBAVLJANJE DJELATNOSTI VISOK', 'REGIST.*VISOKOSKOLSK', 'EVIDENCIJ.*VISOKOSKOLSK', 'VISOKOSKOLSKA USTANOVA', 'VISOKOM OBRAZOVANJU'; issues listing no act and not conclusive from their PDF: 2021/003, 2022/116, 2024/074, 104) list this act and no act amending or repealing it."
+  ],
+  "validity": {
+    "in_force": {
+      "date": "2021-07-17",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 7",
+      "words": "Овај правилник ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске“."
+    },
+    "applies_from": {
+      "date": "2021-07-17",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 7",
+      "words": "Овај правилник ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске“.",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službeni glasnik Republike Srpske 2021–2026, to issue 126/26 (gazette_toc.py --gazette rs, read 2027-01-01, MH-3166; patterns 'OBLASTIMA OBRAZOVANJA', 'OBAVLJANJE DJELATNOSTI VISOK', 'REGIST.*VISOKOSKOLSK', 'EVIDENCIJ.*VISOKOSKOLSK', 'VISOKOSKOLSKA USTANOVA', 'VISOKOM OBRAZOVANJU'; issues listing no act and not conclusive from their PDF: 2021/003, 2022/116, 2024/074, 104) list no act repealing it"
+    },
+    "issue": "MH-3166"
+  }
+}

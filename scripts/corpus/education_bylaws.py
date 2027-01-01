@@ -34,12 +34,16 @@ health_insurance_bylaws.transcribed). The 40-hour rulebook's text layer writes i
 'a': latin_a_lines keeps the three that open a page (pdf_text.py would drop them as running headers), and a correction
 writes them in Cyrillic so that the article splitter reads them.
 
+MH-3166 added the four rulebooks under the Zakon o visokom obrazovanju 67/20 (fields of education 64/21, Register 71/21,
+records 88/21, licensing 102/21) with their annexes: rs_ministry_higher_education_bylaws.py holds their data and annex reader.
+
 MH-3165 added the RS bylaws on primary schools (director 70/23, school board 72/23, hiring 74/23: gazette pages a primary
 school posts as scans, transcribed by hand; excursions 83/24: the Ministry's copy, posted by another school) and on adult
 education (50/23, 51/23: gazette pages with a text layer, posted by the Institute for Adult Education). A page of those
 can hold other acts, which the start and end lines cut off.
 
-Forms (prilozi, obrasci) printed after an act's signature are not ingested; each act's notes say so. --offline re-splits
+Forms (prilozi, obrasci) printed after the signature of an act are not ingested, except those of MH-3166; each act's notes
+say so. --offline re-splits
 the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
 """
 import argparse
@@ -55,6 +59,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import health_insurance_bylaws as hib  # noqa: E402  (note_mixed_script)
 import pdf_text  # noqa: E402  (latin_a_lines)
+import rs_ministry_higher_education_bylaws as heb  # noqa: E402  (the acts of MH-3166)
 import labour_bylaws as lb  # noqa: E402  (source, cut, joins, corrections, amendments and the build are shared)
 
 WAYBACK = "https://web.archive.org/web/{}id_/{}"
@@ -873,6 +878,7 @@ ACTS += [
     ),
 ]
 
+ACTS += heb.ACTS   # MH-3166
 
 def flat_parts(act: dict) -> None:
     """The act's first division title, 'I. OPŠTI DIO', is read by fetch_act.Titles as a part ('DIO') and the next ones
@@ -989,7 +995,7 @@ def main() -> int:
         if act.get("flat_parts"):
             flat_parts(act)
         for step in act.get("post", []):
-            globals()[step](act)
+            (step if callable(step) else globals()[step])(act)
         (note_mixed_summary if act.get("mixed_summary") else hib.note_mixed_script)(act)
     return 0
 

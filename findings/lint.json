@@ -6113,5 +6113,35 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.RsPravilnikOVodjenjuRegistraAkreditovanihVisokoskolskihUstan.lint_00608",
   "found_in": "MH-3164"
+ },
+ {
+  "id": "LINT-00609",
+  "category": "repeated_word",
+  "act": "rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-evidencija-koje-vodi-visokoskolska-ustanova",
+  "article": "čl. 7",
+  "quote": "свеске свеске",
+  "target": "'свеске' twice",
+  "word": "свеске",
+  "paragraph": 1,
+  "offset": 97,
+  "evidence": "'свеске свеске' in čl. 7, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsPravilnikOSadrzajuINacinuVodjenjaEvidencijaKojeVodiVisokos.lint_00609",
+  "found_in": "MH-3166"
+ },
+ {
+  "id": "LINT-00610",
+  "category": "repeated_word",
+  "act": "rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-evidencija-koje-vodi-visokoskolska-ustanova",
+  "article": "čl. 8",
+  "quote": "свеске свеске",
+  "target": "'свеске' twice",
+  "word": "свеске",
+  "paragraph": 1,
+  "offset": 85,
+  "evidence": "'свеске свеске' in čl. 8, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsPravilnikOSadrzajuINacinuVodjenjaEvidencijaKojeVodiVisokos.lint_00610",
+  "found_in": "MH-3166"
  }
 ]

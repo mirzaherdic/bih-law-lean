@@ -139,3 +139,26 @@ Ingested on 2027-01-01 from the sources found by MH-3005 (above, "Found"); recip
   ODBORA, RADNI ODNOS.*SKOL, EKSKURZIJ, OBRAZOVAN.*ODRASLIH, ISPITNIH KOMISIJA, REGISTRA SREDNJIH): the nine acts and none amending or
   ending them; 2024/074 and 104 list no act.
 - mpoo.org serves the files at `https://www.mpoo.org/?wpdmdl=<id>` without the page's `refresh` value.
+
+## Higher education bylaws (MH-3166)
+
+The four rulebooks of the Minister for Scientific-Technological Development, Higher Education and Information Society under the
+Zakon o visokom obrazovanju 67/20 that part 4 (MH-3005) had found: ingested on 2027-01-01 by `scripts/corpus/education_bylaws.py`
+(data and annex reader: `scripts/corpus/rs_ministry_higher_education_bylaws.py`, which checks each file's SHA-256).
+
+| Act | Gazette | In force | File of `ubn.rs.ba/Akreditacija/Zakonski_okvir/Visoko_obrazovanje/RS/` |
+|---|---|---|---|
+| Правилник о областима образовања | 64/21 (9. 7. 2021) | 17. 7. 2021 | 1: 7 articles, nomenclature (Prilog 1) |
+| Правилник о садржају, начину и поступку уписа у Регистар високошколских установа | 71/21 (4. 8. 2021) | 12. 8. 2021 | 3: 18 articles, four request forms (Prilog 1–4) |
+| Правилник о садржају и начину вођења евиденција које води високошколска установа | 88/21 (6. 10. 2021) | 14. 10. 2021 | 6: 13 articles, pages of the registers (Prilog 1–5) |
+| Правилник о поступку утврђивања испуњености услова за обављање дјелатности високог образовања | 102/21 (11. 11. 2021) | 19. 11. 2021 | 2: 7 articles, two forms of the study (Prilog 1–2) |
+
+- **State of the copies.** The Ministry's Word-made copies with a cover page, not gazette pages; no second copy was compared. The
+  text layers are clean. 88/21 leaves out many word spaces, which the recipe restores (it checks that only spaces change).
+- **Annexes.** The tables have drawn rules, so their cells are read by position. After the build, the characters of each PDF were
+  counted against the entries: what is left over matches the cover page, the signature, the page numbers and the annex numbers and
+  titles that the headings carry.
+- **Currency.** The act lists of 2021–2026 (to 126/26) show no amendment or repeal of any of the four; issues 2021/003, 2022/116,
+  2024/074 and 104 list no act and are unchecked.
+- **Not taken.** File 7 (public documents, 88/21 with 107/23) is a consolidation in the style of a commercial database; file 8
+  (student exchange 67/21) was replaced by 42/25.

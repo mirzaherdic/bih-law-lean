@@ -1,0 +1,47 @@
+{
+  "title": "Правилник о поступку утврђивања испуњености услова за обављање дјелатности високог образовања",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 102/21",
+  "published": {
+    "issue": "102/21",
+    "date": "2021-11-11",
+    "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs --from 2021 --to 2026, read 2027-01-01, MH-3166)"
+  },
+  "source_urls": [
+    "https://ubn.rs.ba/Akreditacija/Zakonski_okvir/Visoko_obrazovanje/RS/2.Pravilnik_o_postupku_utvr%C4%91ivanja_ispunjenosti_uslova_za_obavljanje_djelatnosti_visokog_obrazovanja.pdf"
+  ],
+  "fetched_at": "2027-01-01T18:01:53Z",
+  "consolidated": false,
+  "articles": 7,
+  "notes": [
+    "Bylaw of the RS Minister for Scientific-Technological Development, Higher Education and Information Society under Zakon o visokom obrazovanju (RS; corpus/rs/zakon-o-visokom-obrazovanju) čl. 35 st. 6. Adopted on 19 October 2021 (број 19.040/020-2290/21); in force 19. 11. 2021 (čl. 7). It names no earlier rulebook it repeals.",
+    "Text: the Ministry's own copy (a cover page, the act, its number and date, its annexes) as posted by the University of Bijeljina on its page 'Законски оквир' (https://ubn.rs.ba/zakonski-okvir, file '2.Pravilnik_o_postupku_utvrđivanja_ispunjenosti_uslova_za_obavljanje_djelatnosti_visokog_obrazovanja.pdf', read 2027-01-01), with a Cyrillic text layer (pdf_text.py). It is not a gazette page, and no gazette page was found (the gazette needs a login), so the text was not checked against the gazette. The cover page is left out.",
+    "Annexes, entries after the articles: read cell by cell from the rules of the tables (rs_ministry_higher_education_bylaws.py). Cells printed side by side make one paragraph, joined by ' | ' (an option printed under another beside the same label too); empty cells are left out, a blank to fill in is '___'; other text is one paragraph per printed line, a wrapped sentence joined. Prilog 1 and 2 are the forms of the study on the justification (елаборат) of čl. 2 st. 3 and čl. 6 st. 3, with the applicant's declaration (čl. 2 st. 4); their footnotes follow the text of the page they are on, marks written as superscript figures.",
+    "Kept as published: 'студијског програм' and 'замљама' in the annexes.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2021–2026, to issue 126/26 (gazette_toc.py --gazette rs, read 2027-01-01, MH-3166; patterns 'OBLASTIMA OBRAZOVANJA', 'OBAVLJANJE DJELATNOSTI VISOK', 'REGIST.*VISOKOSKOLSK', 'EVIDENCIJ.*VISOKOSKOLSK', 'VISOKOSKOLSKA USTANOVA', 'VISOKOM OBRAZOVANJU'; issues listing no act and not conclusive from their PDF: 2021/003, 2022/116, 2024/074, 104) list this act and no act amending or repealing it.",
+    "Lines joined (a paragraph broken in the source): 'иватне високошколске установе,' + 'као и доказ да простор испуњав'.",
+    "Corrected: 'техничкотехнолошке' → 'техничко-технолошке' (čl. 2 st. 2: the compound is broken at a line end, where pdf_text.py drops the hyphen; čl. 6 st. 2 prints 'техничко-технолошке')."
+  ],
+  "validity": {
+    "in_force": {
+      "date": "2021-11-19",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 7",
+      "words": "Овај правилник ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске“."
+    },
+    "applies_from": {
+      "date": "2021-11-19",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 7",
+      "words": "Овај правилник ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске“.",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službeni glasnik Republike Srpske 2021–2026, to issue 126/26 (gazette_toc.py --gazette rs, read 2027-01-01, MH-3166; patterns 'OBLASTIMA OBRAZOVANJA', 'OBAVLJANJE DJELATNOSTI VISOK', 'REGIST.*VISOKOSKOLSK', 'EVIDENCIJ.*VISOKOSKOLSK', 'VISOKOSKOLSKA USTANOVA', 'VISOKOM OBRAZOVANJU'; issues listing no act and not conclusive from their PDF: 2021/003, 2022/116, 2024/074, 104) list no act repealing it"
+    },
+    "issue": "MH-3166"
+  }
+}
