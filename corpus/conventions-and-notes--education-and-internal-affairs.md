@@ -8,6 +8,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state acts of the Agency for Development of Higher Education and Quality Assurance) | `conventions/education.md` |
 | The state framework law on scientific research (MH-730 …) | `conventions/education.md` |
 | The Ministry of Civil Affairs' instructions on scientific research (MH-886: Službeni glasnik BiH 47/12 (two), 17/15, 10/18) | `conventions/education.md` |
+| RS laws on scientific research and on innovation (MH-3126 …) | `conventions/education.md` |
 | Cantonal education laws of Srednjobosanski kanton (MH-193 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Cantonal preschool, adult education and recognition laws of Srednjobosanski kanton (MH-767 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | The Srednjobosanski kanton rulebook on assessing teachers (MH-1222: 7/21 with 4/22, 6/23, 2/25; Bosnian, Latin) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |

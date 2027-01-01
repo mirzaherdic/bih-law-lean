@@ -15,6 +15,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/rs--health.md`: persons with mental disorders, pharmacy, health documentation, health chambers.
 `corpus/notes/rs--social-protection.md`: the law on social protection.
 `corpus/notes/rs--environment.md`: nature protection.
+`corpus/notes/rs--education.md`: scientific research and innovation.
 `corpus/notes/rs--pardon-amnesty-and-witnesses.md`: pardon, amnesty, register of sexual offenders against children, witness protection.
 `corpus/notes/rs--confiscated-property.md`: rulebooks on the management of confiscated property.
 

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3126 · Norms of the RS laws on scientific research (385) and on innovation (164) extracted, every article, paragraph and item linked; leads in corpus/notes/rs--education.md; candidate search filed as MH-3406.
 - 2027-01-01 · MH-3107 · Three laws on persons with mental disorders extracted in full: FBiH 221 norms, RS 234, Brčko 215 (529 more than before); their fines are now prohibitions, one per item; search filed as MH-3404
 - 2026-12-30 · MH-3106 · FBiH law on protection from infectious diseases (29/05): 316 norms, all 74 articles, coverage complete; search MH-3403
 - 2026-12-30 · MH-3105 · Surveyed the health insurance bylaws of seven cantons; Central Bosnia's insurance law and West Herzegovina's five institution laws found readable, 9 ingest issues filed

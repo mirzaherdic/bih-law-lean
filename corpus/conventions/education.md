@@ -154,3 +154,13 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
   `points_min_table_1`, `points_min_table_2`, `points_group_1` to `points_group_3` (the groups of sciences of čl. 5),
   `share_percent`, `count_authors*`, `count_per_month_min`. An annex that is a classification gets no norms.
 
+- RS laws on scientific research and on innovation (MH-3126: Zakon o naučnoistraživačkoj djelatnosti i tehnološkom razvoju
+  6/12, 33/14, 66/18, 84/19; Zakon o inovacionoj djelatnosti 62/25; Serbian Cyrillic) use the MH-730 forms with the ministry and
+  minister as each law names them, `council (Republički savjet za nauku i tehnologiju)`, `research organisation (public; javna
+  naučnoistraživačka organizacija)`, `research institute (…)`, `research and development institute (…)`, `research centre (…)`,
+  `virtual research institute (…)`, `scientific association (naučno udruženje)`, `scientific council (naučno vijeće)`, `title
+  committee (…)`, `Commission for acquiring scientific titles (…)`, `candidate for the title of …`, `organisation in the Register
+  (organizacija)`. Innovation: `Innovation Fund (…)` with `(governing board; upravni odbor)` and `(director; direktor)`,
+  `innovation entity (inovacioni subjekat)`, `innovation infrastructure entity (…)`, `beneficiary of the Fund (…)`. Value keys:
+  `count_min_scientific_title`, `count_min_research_associate`, `grade_average_min` with `grade_average_min_scale_5` ('8,0 или
+  3,5'), `election_periods_min`, `fraction_min` / `fraction_max_employed`, `deadline_day` ("03-31", a day of every year).
