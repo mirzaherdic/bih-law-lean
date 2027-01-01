@@ -1,0 +1,283 @@
+{
+ "issue": "MH-3117",
+ "kind": "sweep",
+ "title": "Health care laws of Kanton 10, West Herzegovina and Posavina and the Posavina rulebook 7/04: the techniques the ledger showed open",
+ "date": "2027-01-01",
+ "acts": [
+  {
+   "dir": "canton-10/zakon-o-zdravstvenoj-zastiti",
+   "fingerprint": "d879b50f5770ed64de698eb589fb61486199f167e8705258fae64bb27dae4852",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-zdravstvenoj-zastiti",
+   "fingerprint": "9c1c8e3e283363a1c5cc44932ddb3e0d11f1d180fa808344961b095e81ecf3e1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena",
+   "fingerprint": "fb8b8817156d80b1796a2cdbe48e73f4f39da1ab82e741063d9aa685c7e8196d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti",
+   "fingerprint": "ee1ae063b18340d7456dfe1ce84f44c0a67bbe160072913499669c17236b51fa",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti",
+   "fingerprint": "b1d543ef494f46f72636d2d8bb77168e92b91f061022fadaf3995113bee8ba75",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti",
+     "canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti",
+     "canton-posavski/zakon-o-zdravstvenoj-zastiti"
+    ],
+    "provisions": [
+     "ŽZH health law čl. 116, 117, 168–172, 194–208",
+     "ŽZH pharmacy law čl. 32–41, 47–52, 57–69",
+     "Posavina law čl. 72a, 94, 108c, 121–131"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3117-k10-zzh-posavina-health-laws.md"
+    ],
+    "note": "Read against the FBiH records law 37/12 and the patients' rights law 40/10, which the earlier records did not name. The comparisons with FBiH 46/10 and the pharmacy law stand in MH-214, MH-541 and MH-803.",
+    "findings": [
+     "BIH-4047",
+     "BIH-4048",
+     "BIH-4049"
+    ],
+    "related": [
+     "BIH-0461",
+     "BIH-0800"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-10/zakon-o-zdravstvenoj-zastiti"
+    ],
+    "provisions": [
+     "Kanton 10 čl. 32, 99, 129"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3117-k10-zzh-posavina-health-laws.md"
+    ],
+    "note": "The provisions on secrecy, reports and fines against 37/12. The ranges of fines overlap; čl. 32 names no exception that collides."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti",
+     "canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti"
+    ],
+    "provisions": [
+     "ŽZH health law čl. 1–208",
+     "ŽZH pharmacy law čl. 1–69"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3117-k10-zzh-posavina-health-laws.md"
+    ],
+    "note": "Outside the provisions MH-214 listed as unsupported, no categories sort cases to different outcomes: one rule for each. triage.py names no others.",
+    "whole_act": true
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena"
+    ],
+    "provisions": [
+     "Pravilnik 7/04 čl. 1–14"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3117-k10-zzh-posavina-health-laws.md"
+    ],
+    "note": "Outside čl. 2 st. 1–2 (schedule zp-rizv-2, MH-160) there is no second category; the approvals of čl. 3, 4 and 8 all apply.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena"
+    ],
+    "provisions": [
+     "Pravilnik 7/04 čl. 1–14"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3117-k10-zzh-posavina-health-laws.md"
+    ],
+    "note": "Outside čl. 1 and 2 (MH-160) the numbers are deadlines, not conditions that sort cases.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-10/zakon-o-zdravstvenoj-zastiti"
+    ],
+    "provisions": [
+     "Kanton 10 čl. 1–141"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3117-k10-zzh-posavina-health-laws.md"
+    ],
+    "note": "Every condition and reference read; each can hold, and čl. 138, 139 and 140 st. 1 are spent.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-10/zakon-o-zdravstvenoj-zastiti"
+    ],
+    "provisions": [
+     "Kanton 10 čl. 1–141"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3117-k10-zzh-posavina-health-laws.md"
+    ],
+    "note": "Every duty read with its time and what it needs; each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-10/zakon-o-zdravstvenoj-zastiti"
+    ],
+    "provisions": [
+     "Kanton 10 čl. 1–141"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3117-k10-zzh-posavina-health-laws.md"
+    ],
+    "note": "definitions.py: one definition, seven short names, no circle, no term defined twice. Descriptions of institutions read by hand.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-zdravstvenoj-zastiti"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-10/zakon-o-zdravstvenoj-zastiti"
+    ],
+    "provisions": [
+     "Kanton 10 čl. 1–141"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3117-k10-zzh-posavina-health-laws.md"
+    ],
+    "note": "Read against the express domain (čl. 1). Čl. 88 names nobody for the day of turning 35: a lead, not recorded.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-10/zakon-o-zdravstvenoj-zastiti"
+    ],
+    "provisions": [
+     "Kanton 10 čl. 1–141"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3117-k10-zzh-posavina-health-laws.md"
+    ],
+    "note": "Čl. 135–141 and the changes of 10/22: none replaces a rule that another still states for the same case.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-10/zakon-o-zdravstvenoj-zastiti"
+    ],
+    "provisions": [
+     "Kanton 10 čl. 1–141"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3117-k10-zzh-posavina-health-laws.md"
+    ],
+    "note": "Outside čl. 43 and 51 (MH-232, unsupported) no quotas or numbers that several duties set for parts of one whole.",
+    "whole_act": true
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti",
+     "canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti"
+    ],
+    "provisions": [
+     "ŽZH health law čl. 1–208",
+     "ŽZH pharmacy law čl. 1–69"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3117-k10-zzh-posavina-health-laws.md"
+    ],
+    "note": "Outside čl. 59, 68, 72 and 74 (MH-214, unsupported) no such numbers; equal representation in čl. 66, 70 and 73 has none.",
+    "whole_act": true
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-posavski/zakon-o-zdravstvenoj-zastiti"
+    ],
+    "provisions": [
+     "Posavina law čl. 1–136"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3117-k10-zzh-posavina-health-laws.md"
+    ],
+    "note": "Outside the composition rules of MH-160 and MH-538 (unsupported) only the budget floors of čl. 7 st. 4 and 8 st. 7. This closes the deferrals of the three older records, whose issues are done.",
+    "replaces": [
+     "MH-509",
+     "MH-532",
+     "MH-541"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}

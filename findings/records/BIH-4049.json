@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4049",
+  "title": "Record of medicines bought and used in a pharmacy in Županija Zapadnohercegovačka: may be kept by hand or electronically (Zakon o ljekarničkoj djelatnosti čl. 47 st. 3, čl. 49 st. 1 tač. f) vs must be kept in written and electronic form (FBiH Zakon o evidencijama u oblasti zdravstva čl. 6 st. 2, čl. 26 st. 2)",
+  "kind": "permission_conflict",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ljekarničkoj djelatnosti",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 6/21",
+      "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20ljekarni%C4%8Dkoj%20djelatnosti.pdf",
+      "article": "čl. 47 st. 3",
+      "quote": "Dokumentacija se može voditi ručno ili elektronski."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ljekarničkoj djelatnosti",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 6/21",
+      "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20ljekarni%C4%8Dkoj%20djelatnosti.pdf",
+      "article": "čl. 49 st. 1 tač. f",
+      "quote": "evidencija o nabavama i o potrošnji lijekova"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o evidencijama u oblasti zdravstva",
+      "gazette": "Službene novine Federacije BiH 37/12",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_evidencijama_oblasti_zdravstva_37_12.pdf",
+      "article": "čl. 6 st. 2",
+      "quote": "Subjekti iz stava 1. ovog člana smatraju se izvještajnim jedinicama koje su dužne voditi evidencije u pisanoj i elektronskoj formi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o evidencijama u oblasti zdravstva",
+      "gazette": "Službene novine Federacije BiH 37/12",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_evidencijama_oblasti_zdravstva_37_12.pdf",
+      "article": "čl. 26 st. 2",
+      "quote": "Evidenciju iz stava 1. ovog člana dužne su voditi apoteke zdravstvene ustanove, bolničke apoteke i apoteke u privatnoj praksi."
+    }
+  ],
+  "explanation": "Who: a pharmacy in Županija Zapadnohercegovačka that keeps its record of medicines bought and used only by hand. The cantonal law lists that record as obligatory documentation (čl. 49 st. 1 tač. f) and lets documentation be kept by hand or electronically, at the pharmacy's choice (čl. 47 st. 3). The federal records law makes every pharmacy keep the record of trade in and use of medicines (čl. 26 st. 2), and as a reporting unit keep its records 'u pisanoj i elektronskoj formi' (čl. 6 st. 2). Using the cantonal choice breaks the federal duty. A pharmacy that keeps both forms honours both laws, so this is a permission against a duty. Both apply: the federal law covers the whole Federation, the cantonal one the canton. Priority: two legal orders, so the later cantonal law (in force 8. 4. 2021) does not prevail, and no clause orders them. Doubts to settle: (a) 'i' may mean that either form is allowed; federal čl. 74 says entry and processing are done 'po pravilu' with programs for electronic processing, which fits a rule with exceptions. If either form is enough, nothing collides. (b) The two records may be different ones (the pharmacy's own documentation and the statistical record); they carry the same facts, quantities bought and dispensed, and the cantonal čl. 47 st. 1 includes records set by other regulations. (c) The narcotics book, which the cantonal čl. 50 st. 2 has kept by hand, is not meant here: 37/12 čl. 29 leaves it to other laws. (d) The FBiH pharmacy law 40/10 čl. 48 st. 3 has the same words; the pair within federal law belongs to MH-2857. Leads: documentation/leads/mh-3117-k10-zzh-posavina-health-laws.md.",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "found_in": "MH-3117",
+  "found_at": "2027-01-01"
+}

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3117 · Find candidates: health laws of Kanton 10, ŽZH and Posavina, techniques left open: 3 candidates (BIH-4047 to 4049, against the FBiH records and patients' rights laws), record mh-3117.json
 - 2027-01-01 · MH-2850 · Noise from a balcony in the public order laws of ŽZH, HNK and Kanton 10: BIH-2900, 2963, 2964, 2968, 2969 proved once; they stay candidates, since no words say whether the item on flats or the one on public places governs a balcony
 - 2027-01-01 · MH-3032 · Cross-check of BIH-2123, 2124, 2136 and 2383: BIH-2383 certified (works from before the last election at re-election, Tuzlanski kanton); BIH-2123 and 2124 proved twice but left candidates like BIH-2106 (whether 'druge kriterije' in čl. 164 of the KS social protection law include grounds of exclusion); BIH-2136 left a candidate (open term 'diskriminacija', and whether framework čl. 44 refers to the canton's law)
 - 2027-01-01 · MH-2849 · Certify: public order laws, loud music and rockets: BIH-2896, 2897, 2899, 2962 proved once (titles of 2899 and 2962 now name a live performance, which collides on every division), BIH-2967 rejected as settled for the rule on noise from a vehicle; method note on noise against music
