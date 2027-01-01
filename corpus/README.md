@@ -231,7 +231,7 @@ norm or a record. Acts extracted before MH-345 are remediated gradually (`docume
 `meta.json` `validity` says when an act governs, in the four dates of `BihLaw/Temporal.lean` (`docs/method/temporal.md`, "Temporal
 scope"): `published` is the top-level `published` record (the gazette's act list); `in_force` ('stupa na snagu'),
 `applies_from` ('a primjenjuje se od …') and `ends` are in `validity`. Only `applies_from` and `ends` decide whether a norm
-governs on a day; `in_force` is kept for the reader. The banking and AML bylaws carry it (19 acts, `REQUIRED` in
+governs on a day; `in_force` is kept for the reader. The banking and AML bylaws carry it (28 acts, `REQUIRED` in
 `scripts/corpus/validity.py`); other acts may follow.
 
 ```json

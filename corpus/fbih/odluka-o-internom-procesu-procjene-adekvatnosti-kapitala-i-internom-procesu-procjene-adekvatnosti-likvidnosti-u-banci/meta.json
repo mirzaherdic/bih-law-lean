@@ -1,0 +1,130 @@
+{
+  "title": "Odluka o internom procesu procjene adekvatnosti kapitala i internom procesu procjene adekvatnosti likvidnosti u banci",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 16/19, 30/20, 92/25",
+  "source_urls": [
+    "https://www.fba.ba/images/banke_podzakonski_2/odluka_o_ilaap_i_icaap_nakon_uo_-_27_02_19_bos_-_za_web.pdf",
+    "https://www.fba.ba/upload/docs/20200526021452_odluka_o_izmj_odluke_o_icaap_i_ilaap_usvojena_bos_04_05_20_1_rZk.pdf",
+    "https://www.fba.ba/upload/docs/2_izmj_i_dop_odl_icaap_ilaap_26_11_25_bos_9Jc.pdf",
+    "https://www.fba.ba/bs/odluka-o-internom-procesu-procjene-adekvatnosti-kapitala-i-internom-procesu-procjene-adekvatnosti-likvidnosti-u-bancibr-sluzbene-novine-federacije-bih-broj"
+  ],
+  "fetched_at": "2027-01-01T15:46:40Z",
+  "consolidated": false,
+  "articles": 20,
+  "notes": [
+    "Decision of 27 February 2019 (broj U.O.-31-03/19) under Zakon o bankama 27/17 čl. 27 st. 9 tač. d, čl. 79 tač. e and čl. 80 st. 5; Službene novine Federacije BiH 16/19 (15. 3. 2019); in force on the eighth day after publication, applied from 1. 1. 2020 (čl. 20). It replaced the Odluka o internom procesu procjene adekvatnosti kapitala u banci 81/17 (čl. 19 st. 2). Decision of the Upravni odbor of the Agencija za bankarstvo Federacije Bosne i Hercegovine (Zakon o Agenciji za bankarstvo FBiH 75/17 čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c). It binds banks with their seat in FBiH that hold the Agency's licence; banks licensed in FBiH that work in Brčko District are supervised by the Agency under the entity law (Brčko Zakon o bankama čl. 9).",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Banke', page of the decision, PDFs /images/banke_podzakonski_2/odluka_o_ilaap_i_icaap_nakon_uo_-_27_02_19_bos_-_za_web.pdf, /upload/docs/20200526021452_odluka_o_izmj_odluke_o_icaap_i_ilaap_usvojena_bos_04_05_20_1_rZk.pdf and 2_izmj_i_dop_odl_icaap_ilaap_26_11_25_bos_9Jc.pdf; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Not an official consolidated text: the decisions on amendments U.O.-44-02/20 of 4 May 2020 (30/20, 15. 5. 2020; applied from 1. 1. 2020, before its publication) and U.O.-40-04/25 of 26 November 2025 (92/25, 3. 12. 2025; in force on the eighth day after publication, applied from 1. 1. 2026), applied by scripts/corpus/banking_bylaws.py (amend.py); every inserted text was found in the amending decision's PDF.",
+    "Readings of the amendments: 92/25 čl. 2 st. 2 replaces 'profil rizičnosti' by 'rizični profil' in the whole text, in the case each place needs: čl. 4 st. 1 and 3, čl. 5 st. 2, čl. 6 st. 1, čl. 7 st. 8. 92/25 čl. 5 names st. 1 of čl. 8, which has one unnumbered paragraph; its words are deleted with the comma after them kept as the sentence's. 92/25 čl. 11 st. 4 names the old st. 5, now st. 6, and so its reference to the document of st. 4, now st. 5.",
+    "Kept as printed: 30/20 čl. 1 closes the new čl. 7 st. 6 without a full stop; 'makoroekonomskog' (čl. 7 st. 11), 'definiranju i praćenju ostvarenja strategije i politika za upravljanja rizicima' (čl. 14 st. 2); in čl. 17 the new st. 3 leaves the references of the following paragraphs to st. 1 right, and 92/25 corrects the one in st. 6; the old st. 6 of čl. 17, now st. 7, cites čl. 13 and 22 of the Smjernice of 2019.",
+    "Not ingested: the Director's Smjernice za izvještavanje … o primjeni ICAAP-a i ILAAP-a u banci (čl. 19 st. 1), a separate act.",
+    "Adopted under the Zakon o bankama 27/17 and the Zakon o Agenciji za bankarstvo FBiH 75/17; the Zakon o bankama was amended by 22/25 and 59/26 (corpus/fbih/zakon-o-bankama): read the articles the decision cites there.",
+    "Amendments: the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih, title searches for liquidity, interest and currency risk, SREP, capital buffers, systemic risk, systemically important banks, consolidation and capital adequacy, read 2027-01-01, MH-3128; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list 30/20 and 92/25 as the only acts amending this decision, and none repealing it; the Agency's page of bylaws for banks lists the same.",
+    "čl. 10 st. 1: 'ILAAP-a' is broken over two lines in the PDF; joined.",
+    "A hyphen inside a word that stands at the end of a printed line, which the text layer drops, is put back: 'ILAAP-a' (2×).",
+    "The line '(1), (2) i (3) ovog člana. …' continues the sentence above it (a reference broken at the line end), not a new paragraph; joined.",
+    "The PDF prints the title of these articles on the line of the article's first sentence; split off as the article's heading: Član 8. 'Testiranje otpornosti na stres za potrebe ICAAP-a i ILAAP-a'; Član 9. 'Definiranje raspoloživog kapitala za potrebe ICAAP-a'; Član 16. 'Uloga kontrolnih funkcija u ICAAP-u i ILAAP-u'; Član 20. 'Stupanje na snagu'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-odluka-o-internom-procesu-procjene-adekvatnosti-kapitala-i-internom-procesu-procjene-adekvatnosti-likvidnosti-u-banci.json; every inserted text was found in the amending act's page): 30/20 čl. 1: replace_paragraph čl. 7; 92/25 čl. 1: replace čl. 2; 92/25 čl. 1: replace čl. 2; 92/25 čl. 2: replace čl. 4; 92/25 čl. 2: replace čl. 4; 92/25 čl. 2: replace čl. 5; 92/25 čl. 2: replace čl. 6; 92/25 čl. 2: replace čl. 7; 92/25 čl. 2: replace čl. 4; 92/25 čl. 3: replace čl. 6; 92/25 čl. 3: insert_paragraph čl. 6; 92/25 čl. 4: replace čl. 7; 92/25 čl. 4: replace čl. 7; 92/25 čl. 4: replace čl. 7; 92/25 čl. 4: replace čl. 7; 92/25 čl. 4: replace čl. 7; 92/25 čl. 5: replace čl. 8; 92/25 čl. 6: replace čl. 10; 92/25 čl. 7: replace čl. 11; 92/25 čl. 8: replace čl. 12; 92/25 čl. 9: replace čl. 14; 92/25 čl. 10: replace čl. 15; 92/25 čl. 10: replace čl. 15; 92/25 čl. 10: replace čl. 15; 92/25 čl. 11: replace čl. 17; 92/25 čl. 11: replace čl. 17; 92/25 čl. 11: replace čl. 17; 92/25 čl. 11: replace čl. 17; 92/25 čl. 11: replace čl. 17; 92/25 čl. 11: replace čl. 17; 92/25 čl. 11: insert_paragraph čl. 17; 92/25 čl. 12: replace čl. 18; 92/25 čl. 12: replace čl. 18."
+  ],
+  "published": {
+    "issue": "16/19",
+    "date": "2019-03-15",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3128)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2019-03-23",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 20",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\""
+    },
+    "applies_from": {
+      "date": "2020-01-01",
+      "evidence": "text",
+      "article": "čl. 20",
+      "words": "a primjenjuje se od 01.01.2020. godine"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2019–2026 (gazette_toc.py --gazette fbih, title searches, read 2027-01-01, MH-3128; issues 2019/059, 2019/061, 2022/004, 2022/005 not conclusive) list the decision (16/19), the amendments 30/20 and 92/25 and no act repealing it."
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 7 st. 6"
+        ],
+        "by": "30/20",
+        "published": {
+          "issue": "30/20",
+          "date": "2020-05-15",
+          "source": "act list of Službene novine FBiH 30/20 on sluzbenilist.ba (gazette_toc.py, read 2027-01-01, MH-3128)"
+        },
+        "in_force": {
+          "date": "2020-05-23",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 3",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“"
+        },
+        "applies_from": {
+          "date": "2020-01-01",
+          "evidence": "text",
+          "article": "čl. 3",
+          "words": "a primjenjuje se od 01.01.2020. godine",
+          "note": "before its publication: the act's own words"
+        },
+        "note": "30/20 čl. 1 replaces čl. 7 st. (6)."
+      },
+      {
+        "provisions": [
+          "čl. 2 st. 2",
+          "čl. 4 st. 1",
+          "čl. 4 st. 3",
+          "čl. 4 st. 7",
+          "čl. 5 st. 2",
+          "čl. 6 st. 1",
+          "čl. 6 st. 3",
+          "čl. 7 st. 1",
+          "čl. 7 st. 2",
+          "čl. 7 st. 3",
+          "čl. 7 st. 4",
+          "čl. 7 st. 8",
+          "čl. 7 st. 9",
+          "čl. 8",
+          "čl. 10 st. 4",
+          "čl. 11 st. 2",
+          "čl. 12 st. 2",
+          "čl. 14 st. 2",
+          "čl. 15 st. 1",
+          "čl. 15 st. 2",
+          "čl. 17 st. 2",
+          "čl. 17 st. 3",
+          "čl. 17 st. 6",
+          "čl. 18 st. 1"
+        ],
+        "by": "92/25",
+        "published": {
+          "issue": "92/25",
+          "date": "2025-12-03",
+          "source": "act list of Službene novine FBiH 92/25 on sluzbenilist.ba (gazette_toc.py, read 2027-01-01, MH-3128)"
+        },
+        "in_force": {
+          "date": "2025-12-11",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 13",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\""
+        },
+        "applies_from": {
+          "date": "2026-01-01",
+          "evidence": "text",
+          "article": "čl. 13",
+          "words": "a primjenjuje se od 01.01.2026. godine"
+        },
+        "note": "Paragraphs changed or inserted by 92/25. It inserts čl. 6 st. (3) and čl. 17 st. (3); the later paragraphs of both are renumbered, which is the only change to them but for the reference in čl. 17 st. (6). In čl. 15 it also shortens the title."
+      }
+    ],
+    "issue": "MH-3128"
+  }
+}

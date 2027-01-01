@@ -1,0 +1,81 @@
+{
+  "title": "Odluka o utvrđivanju dodatnih kapitalnih zahtjeva i mjera za ograničavanje sistemskih rizika",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 98/23, 100/25",
+  "source_urls": [
+    "https://www.fba.ba/upload/docs/pb203_odluka_o_utvr_dod_kap_zah_15_12_23_za_uo_bos_jOs.pdf",
+    "https://www.fba.ba/upload/docs/3_izmj_odluke_o_utvr_kz_i_utvr_mjera_sist_zast_23_12_25_za_uo_bos_meT.pdf",
+    "https://www.fba.ba/bs/odluka-o-utvrdivanju-dodatnih-kapitalnih-zahtjeva-i-mjera-za-ogranicavanje-sistemskih-rizika-sluzbene-novine-federacije-bih-broj-9823"
+  ],
+  "fetched_at": "2027-01-01T15:46:46Z",
+  "consolidated": false,
+  "articles": 9,
+  "notes": [
+    "Decision of 15 December 2023 (broj U.O.-17-03/23) under Zakon o bankama 27/17 čl. 27, 80 and 81; Službene novine Federacije BiH 98/23 (20. 12. 2023); in force on the eighth day after publication; the SyRB rate and the risk weights of čl. 4 apply from 30. 6. 2024 (čl. 9 st. 1). It replaced the decision on special conditions for long-term non-purpose and replacement loans 81/17 (čl. 9 st. 2). Decision of the Upravni odbor of the Agencija za bankarstvo Federacije Bosne i Hercegovine (Zakon o Agenciji za bankarstvo FBiH 75/17 čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c). It binds banks with their seat in FBiH that hold the Agency's licence; banks licensed in FBiH that work in Brčko District are supervised by the Agency under the entity law (Brčko Zakon o bankama čl. 9).",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Banke', page of the decision, PDFs /upload/docs/pb203_odluka_o_utvr_dod_kap_zah_15_12_23_za_uo_bos_jOs.pdf and 3_izmj_odluke_o_utvr_kz_i_utvr_mjera_sist_zast_23_12_25_za_uo_bos_meT.pdf; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Not an official consolidated text: the decision on an amendment U.O.-42-05/25 of 23 December 2025 (100/25, 31. 12. 2025; in force on the eighth day after publication), which deletes čl. 3 (the limits of 10 years and 50.000 KM on non-purpose and replacement loans to natural persons) without renumbering; the article's title is kept, applied by scripts/corpus/banking_bylaws.py (amend.py); every inserted text was found in the amending decision's PDF.",
+    "Prilog 1, which čl. 6 st. 7 makes part of the decision, sets the rate and is an entry of its own. Its table leaves the values 5% and 65% themselves out ('<5%', '>5%', '<65%', '>65%').",
+    "Kept as printed: 'državama člancima Evropske unije' for 'članicama' (čl. 6 st. 3 tač. c); 'zaštitni sloj za sistemski rizik ne smije se dovesti do nesrazmjernih nepovoljnih utjecaja' (čl. 6 st. 4); 'primijeni' for 'primjeni' (čl. 7).",
+    "čl. 2 tač. d) to l) take terms from the Odluka o izračunavanju kapitala banke 98/23 and the Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka, replaced since by 100/25 (corpus/fbih/).",
+    "Adopted under the Zakon o bankama 27/17 and the Zakon o Agenciji za bankarstvo FBiH 75/17; the Zakon o bankama was amended by 22/25 and 59/26 (corpus/fbih/zakon-o-bankama): read the articles the decision cites there.",
+    "Amendments: the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih, title searches for liquidity, interest and currency risk, SREP, capital buffers, systemic risk, systemically important banks, consolidation and capital adequacy, read 2027-01-01, MH-3128; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list 100/25 as the only act amending this decision, and none repealing it; the Agency's page of bylaws for banks lists the same.",
+    "čl. 6 st. 5: the text layer scatters the formula over three lines; written on one line, a subscript after '_' in braces, and the symbols of its list the same way (read on a pdf.js rendering of pages 3 and 4).",
+    "Prilog 1: 'PRILOG 1' and its title are printed on two lines; the title is kept as 'heading'.",
+    "Prilog 1 tač. 1.1, table: the text layer gives the header on four lines and all rows on one; written a row per line, the cells joined by ' | ' (read on a pdf.js rendering of page 5).",
+    "Prilog 1 tač. 2: the formula and its symbols written as in čl. 6 st. 5 (rendering of page 5).",
+    "Annexes printed after the signature kept as entries after the articles ('Prilog 1': Stopa SyRB za banke u FBiH), the heading after 'PRILOG … - ' as 'heading' and the text, a line per item, as one entry of 'paragraphs'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-odluka-o-utvrdjivanju-dodatnih-kapitalnih-zahtjeva-i-mjera-za-ogranicavanje-sistemskih-rizika.json; every inserted text was found in the amending act's page): 100/25 čl. 1: repeal čl. 3."
+  ],
+  "published": {
+    "issue": "98/23",
+    "date": "2023-12-20",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3128)"
+  },
+  "repealed": {
+    "čl. 3": {
+      "by": "100/25 čl. 1",
+      "footnote": "U Odluci o utvrđivanju dodatnih kapitalnih zahtjeva i mjera za ograničavanje sistemskih rizika („Službene novine Federacije BiH“, broj 98/23), član 3. se briše."
+    }
+  },
+  "validity": {
+    "in_force": {
+      "date": "2023-12-28",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 9",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“"
+    },
+    "applies_from": {
+      "date": "2023-12-28",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 9",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2023–2026 (gazette_toc.py --gazette fbih, title searches, read 2027-01-01, MH-3128) list the decision (98/23), the amendment 100/25 and no act repealing it."
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 4 st. 3",
+          "čl. 4 st. 4",
+          "čl. 6 st. 5",
+          "čl. 6 st. 7",
+          "Prilog 1"
+        ],
+        "applies_from": {
+          "date": "2024-06-30",
+          "evidence": "text",
+          "article": "čl. 9",
+          "words": "Banka će primijeniti stopu SyRB i pondere rizika iz člana 4. ove odluke počevši od 30.06.2024. godine."
+        },
+        "note": "The risk weights of čl. 4, and the calculation and rate of the systemic risk buffer (also Prilog 1 tač. 3)."
+      }
+    ],
+    "note": "čl. 3 was repealed by 100/25 čl. 1 (published 31. 12. 2025, in force 8. 1. 2026); its entry in articles.jsonl is empty.",
+    "issue": "MH-3128"
+  }
+}

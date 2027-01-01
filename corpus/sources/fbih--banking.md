@@ -1,4 +1,4 @@
-# Sources: Federation of BiH: the Banking Agency's acts on credit and customers
+# Sources: Federation of BiH: the Banking Agency's acts on credit, customers, risks and supervision
 
 Part of `corpus/sources/fbih.md`, which names the other parts. Earlier banking acts: `corpus/sources/fbih--business.md`.
 
@@ -30,5 +30,37 @@ All are acts of the Upravni odbor of the Agencija za bankarstvo FBiH. Text: the 
 - **Financial inclusion**: 85/23 is ingested too, because it is the text that applies until 28. 2. 2027. The Ispravka (broj 01-7893/26, 14. 12. 2026) has no line in the act list of 100/26; that issue number comes from the Agency's page as read for `documentation/tier2/mh-2793.md`.
 - **Added to the issue's list**: the decision on general and special terms of business 62/14, still in force and linked on the same page.
 - **Not ingested**: the forms that are tables or fields to be filled in (sale of placements Prilog 1 and 2; effective interest rate Obrazac 1 and 2; ombudsman's rules PR1 and PR2).
-- **Not found**: Odluka o uključivanju posebnih uslova za ugovaranje dugoročnih nenamjenskih i zamjenskih kredita fizičkim licima, 81/17. It is in the act list, no later list repeals it, and the Agency's page does not link it. The framework decision 100/25 čl. 10 now regulates the same loans but has no repealing clause.
+- **Not found**: Odluka o uključivanju posebnih uslova za ugovaranje dugoročnih nenamjenskih i zamjenskih kredita fizičkim licima, 81/17. The Agency's page does not link it. It no longer applies: the decision on systemic buffers 98/23 čl. 9 st. 2 repealed it from its entry into force, 28. 12. 2023 (`corpus/fbih/odluka-o-utvrdjivanju-dodatnih-kapitalnih-zahtjeva-i-mjera-za-ogranicavanje-sistemskih-rizika`, MH-3128); the limits of its successor, čl. 3 there, were deleted by 100/25, and the framework decision 100/25 čl. 10 now regulates the same loans.
 - **Gap in the inventory**: the Zakon o računima za plaćanje 59/26 and the Agency's decisions on fees 96/26 belong to no earlier issue: MH-3419. Norms: MH-3416, MH-3417; search: MH-3418.
+
+## The Banking Agency's decisions on liquidity, interest and currency risk, capital assessment, supervisory review, buffers and groups (MH-3128)
+
+Read on 2027-01-01 on fba.ba ('Podzakonski akti - Banke'), PDFs with a text layer, as adopted by the Agency's Upravni odbor; not the gazette pages, which have no free text. Built by `scripts/corpus/banking_bylaws.py --only KEY`, recipes in `scripts/corpus/fbih_bank_risk.py` (keys `fbih-liquidity`, `fbih-interest-risk`, `fbih-currency-risk`, `fbih-icaap`, `fbih-srep`, `fbih-systemic-buffers`, `fbih-systemic-banks`, `fbih-banking-groups`).
+
+| Act | Gazette | File on fba.ba | Status |
+|---|---|---|---|
+| Odluka o upravljanju rizikom likvidnosti banke | 39/21 (19. 5. 2021) | `/upload/docs/1_odluka_o_upravljanju_rizikom_likvidnosti_uo_12_05_21_bos_final_MND.pdf` | **Ingested** (49 + Prilog 1–2) |
+| Odluka o upravljanju kamatnim rizikom u bankarskoj knjizi | 98/23 (20. 12. 2023) | `/upload/docs/pb405_odluka_o_upr_kr_u_bk_15_12_23_za_uo_bos_6wi.pdf` | **Ingested** (22) |
+| the same, amendments | 48/25 (27. 6. 2025) | `/upload/docs/odluka_o_izmj_i_dop_odluke_o_upr_kr_u_bk_17_06_25_final_bos_qdI.pdf` | Applied (8 edits) |
+| the same, amendments | 41/26 (3. 6. 2026) | `/upload/docs/s_r_odluka_o_izm_i_dop_odluke_o_irrbb_14052026_nomoteh_za_ub_final_s03.pdf` | Applied (9 edits) |
+| Odluka o upravljanju deviznim rizikom banke | 81/17 (20. 10. 2017) | `/images/banke_podzakonski_2/26_odluka_o_upravljanju_deviznim_rizikom_banke_bos.pdf` | **Ingested** (6) |
+| the same, amendments | 37/20 (10. 6. 2020) | `/upload/docs/3_odluka_o_izmj_odluke_o_upr_dr_banke_bos_NUt.pdf` | Applied (2 edits) |
+| Odluka o internom procesu procjene adekvatnosti kapitala i internom procesu procjene adekvatnosti likvidnosti u banci | 16/19 (15. 3. 2019) | `/images/banke_podzakonski_2/odluka_o_ilaap_i_icaap_nakon_uo_-_27_02_19_bos_-_za_web.pdf` | **Ingested** (20) |
+| the same, amendments | 30/20 (15. 5. 2020) | `/upload/docs/20200526021452_odluka_o_izmj_odluke_o_icaap_i_ilaap_usvojena_bos_04_05_20_1_rZk.pdf` | Applied (1 edit) |
+| the same, amendments | 92/25 (3. 12. 2025) | `/upload/docs/2_izmj_i_dop_odl_icaap_ilaap_26_11_25_bos_9Jc.pdf` | Applied (32 edits) |
+| Odluka o postupku supervizorskog pregleda i procjene banke | 94/21 (24. 11. 2021) | `/upload/docs/odluka_o_post_superviz_pregleda_i_procjene_banke_srep_bos_19_11_21_usvojeno_naV.pdf` | **Ingested** (18) |
+| the same, amendments | 101/24 (20. 12. 2024) | `/upload/docs/izmj_i_dop_odluke_o_post_superv_pregl_i_proc_bos_17_12_24_2iA.pdf` | Applied (15 edits) |
+| the same, amendments | 98/25 (24. 12. 2025) | `/upload/docs/2_odl_o_izm_i_dop_srep_16_12_25_za_uo_bos_R4R.pdf` | Applied (61 edits) |
+| Odluka o utvrđivanju dodatnih kapitalnih zahtjeva i mjera za ograničavanje sistemskih rizika | 98/23 (20. 12. 2023) | `/upload/docs/pb203_odluka_o_utvr_dod_kap_zah_15_12_23_za_uo_bos_jOs.pdf` | **Ingested** (9 + Prilog 1) |
+| the same, amendments | 100/25 (31. 12. 2025) | `/upload/docs/3_izmj_odluke_o_utvr_kz_i_utvr_mjera_sist_zast_23_12_25_za_uo_bos_meT.pdf` | Applied: čl. 3 repealed |
+| Odluka o načinu utvrđivanja sistemski značajne banke i zaštitnog sloja kapitala za sistemski značajnu banku | 96/24 (4. 12. 2024) | `/upload/docs/odluka_o_sistemski_znac_banke_26_11_24_bos_WpH.pdf` | **Ingested** (8 + Prilog 1) |
+| Odluka o zahtjevima za konsolidovanu bankarsku grupu | 81/17 (20. 10. 2017) | `/images/banke_podzakonski_2/13_odluka_o_kons_zahtjevima_za_bank_grupu_bos.pdf` | **Ingested** (22) |
+| the same, amendments | 43/22 (3. 6. 2022) | `/upload/docs/1_odluka_o_izmj_i_dop_odluke_o_zahtj_za_konsolidovanu_30_05_22_bos_1Il.pdf` | Applied (51 edits) |
+| the same, amendments | 55/24 (17. 7. 2024) | `/upload/docs/odluka_o_izmj_odluke_o_kons_bank_grupi_10_07_24_final_bos_L8a.pdf` | Applied (10 edits) |
+
+- **Act lists** (`gazette_toc.py --gazette fbih`, 2017–2026, every issue of 2026 up to the last one listed on 2027-01-01): no other amendment and no repeal. Issues 2018/090, 2019/059, 2019/061, 2022/004, 2022/005 not conclusive. The Agency's own list names the same acts.
+- **Retroactive application**, in the acts' own words: 37/20 from 31. 5. 2020 (published 10. 6. 2020), 30/20 from 1. 1. 2020 (published 15. 5. 2020), 98/25 from the financial date 31. 12. 2025 (in force 1. 1. 2026). Dates: `meta.json`, `validity`.
+- **Tables and formulas** were read on pdf.js renderings of their pages. The rating tables of the SREP decision keep each criterion on a line of its own after the row of its rating.
+- **Checked**: every line of the decisions as adopted is in `articles.jsonl` but the titles, the signatures and the forms OKS 1–3; every inserted text was found in the amending decision's PDF; the changed articles were compared with the amending decisions one by one.
+- **Not ingested**: the Director's instructions and guidelines the decisions refer to (LCR and NSFR, standardised approach for interest rate risk, currency risk, Smjernice on ICAAP and ILAAP), which are acts of their own; the forms OKS 1–3 of the decision on groups, empty tables; the yearly list of systemically important banks; the SREP Metodologija, internal and not published.
+- **Next**: norms in MH-3427 and MH-3428, then the candidate search in MH-3429.

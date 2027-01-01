@@ -1,0 +1,80 @@
+{
+  "title": "Odluka o upravljanju deviznim rizikom banke",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 81/17, 37/20",
+  "source_urls": [
+    "https://www.fba.ba/images/banke_podzakonski_2/26_odluka_o_upravljanju_deviznim_rizikom_banke_bos.pdf",
+    "https://www.fba.ba/upload/docs/3_odluka_o_izmj_odluke_o_upr_dr_banke_bos_NUt.pdf",
+    "https://www.fba.ba/bs/odluka-o-upravljanju-deviznim-rizikom-bankebrsluzbene-novine-federacije-bih-br"
+  ],
+  "fetched_at": "2027-01-01T15:46:37Z",
+  "consolidated": false,
+  "articles": 6,
+  "notes": [
+    "Decision of 13 October 2017 (broj U.O.-08-27/17) under Zakon o bankama 27/17 čl. 81 and 248; Službene novine Federacije BiH 81/17 (20. 10. 2017); in force on the eighth day after publication (čl. 6). It replaced the Odluka o minimalnim standardima za upravljanje deviznim rizikom banaka – prečišćen tekst 48/12 (čl. 5). Decision of the Upravni odbor of the Agencija za bankarstvo Federacije Bosne i Hercegovine (Zakon o Agenciji za bankarstvo FBiH 75/17 čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c). It binds banks with their seat in FBiH that hold the Agency's licence; banks licensed in FBiH that work in Brčko District are supervised by the Agency under the entity law (Brčko Zakon o bankama čl. 9).",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Banke', page of the decision, PDFs /images/banke_podzakonski_2/26_odluka_o_upravljanju_deviznim_rizikom_banke_bos.pdf and /upload/docs/3_odluka_o_izmj_odluke_o_upr_dr_banke_bos_NUt.pdf; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Not an official consolidated text: the decision on amendments U.O.-45-04/20 of 28 May 2020 (37/20, 10. 6. 2020), which raised the limits of čl. 3 st. 2 tač. b) and c) from 30% to 40%. It entered into force on the eighth day after publication but applies from 31. 5. 2020, before its publication (its čl. 3 st. 2), applied by scripts/corpus/banking_bylaws.py (amend.py); every inserted text was found in the amending decision's PDF.",
+    "The articles have no titles. Kept as printed: the quotation marks of čl. 2, opened and closed in different ways; 'preko-noći'.",
+    "Not ingested: the Director's Uputstvo of čl. 4 st. 2 (broj 01-4924/17 of 22. 12. 2017) and its reporting forms.",
+    "čl. 3 st. 1 takes 'priznati kapital' from Zakon o bankama čl. 2 tač. kk).",
+    "Adopted under the Zakon o bankama 27/17 and the Zakon o Agenciji za bankarstvo FBiH 75/17; the Zakon o bankama was amended by 22/25 and 59/26 (corpus/fbih/zakon-o-bankama): read the articles the decision cites there.",
+    "Amendments: the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih, title searches for liquidity, interest and currency risk, SREP, capital buffers, systemic risk, systemically important banks, consolidation and capital adequacy, read 2027-01-01, MH-3128; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list 37/20 as the only act amending this decision, and none repealing it; the Agency's page of bylaws for banks lists the same.",
+    "Lines of one sentence that the PDF breaks at a page end (a line inside a paragraph that starts with a lower-case letter, or one listed in the recipe's 'join_also') joined with a space (1×): čl. 5: 'ne Federacije BiH\", broj:' + '48/12).'. Lines that start with a capital letter and no paragraph or item number ('Međutim, …', 'Pri tome …') are the act's own unnumbered sentences after a list and stay on their own line.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-odluka-o-upravljanju-deviznim-rizikom-banke.json; every inserted text was found in the amending act's page): 37/20 čl. 1: replace čl. 3; 37/20 čl. 1: replace čl. 3."
+  ],
+  "published": {
+    "issue": "81/17",
+    "date": "2017-10-20",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3128)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2017-10-28",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 6",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u “Službenim novinama Federacije BiH”"
+    },
+    "applies_from": {
+      "date": "2017-10-28",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 6",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u “Službenim novinama Federacije BiH”",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih, title searches, read 2027-01-01, MH-3128; issues 2018/090, 2019/059, 2019/061, 2022/004, 2022/005 not conclusive) list the decision (81/17), the amendment 37/20 and no act repealing it."
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 3 st. 2"
+        ],
+        "by": "37/20",
+        "published": {
+          "issue": "37/20",
+          "date": "2020-06-10",
+          "source": "act list of Službene novine FBiH 37/20 on sluzbenilist.ba (gazette_toc.py, read 2027-01-01, MH-3128)"
+        },
+        "in_force": {
+          "date": "2020-06-18",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 3",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“"
+        },
+        "applies_from": {
+          "date": "2020-05-31",
+          "evidence": "text",
+          "article": "čl. 3",
+          "words": "Odredbe iz člana 1. ove odluke primjenjuju se od 31.05.2020. godine.",
+          "note": "ten days before its publication and eighteen before its entry into force: the act's own words"
+        },
+        "note": "37/20 čl. 1 raises the limits of tač. b) and c) from 30% to 40%; tač. a) is unchanged."
+      }
+    ],
+    "issue": "MH-3128"
+  }
+}

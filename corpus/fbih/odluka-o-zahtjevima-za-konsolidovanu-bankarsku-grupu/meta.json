@@ -1,0 +1,152 @@
+{
+  "title": "Odluka o zahtjevima za konsolidovanu bankarsku grupu",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 81/17, 43/22, 55/24",
+  "source_urls": [
+    "https://www.fba.ba/images/banke_podzakonski_2/13_odluka_o_kons_zahtjevima_za_bank_grupu_bos.pdf",
+    "https://www.fba.ba/upload/docs/1_odluka_o_izmj_i_dop_odluke_o_zahtj_za_konsolidovanu_30_05_22_bos_1Il.pdf",
+    "https://www.fba.ba/upload/docs/odluka_o_izmj_odluke_o_kons_bank_grupi_10_07_24_final_bos_L8a.pdf",
+    "https://www.fba.ba/bs/odluka-o-zahtjevima-za-konsolidovanu-bankarsku-grupubrsluzbene-novine-federacije-bih-br-8117"
+  ],
+  "fetched_at": "2027-01-01T15:46:51Z",
+  "consolidated": false,
+  "articles": 22,
+  "notes": [
+    "Decision of 13 October 2017 (broj U.O.-08-14/17) under Zakon o bankama 27/17 čl. 161, 162 and 248; Službene novine Federacije BiH 81/17 (20. 10. 2017); in force on the eighth day after publication (čl. 22). Decision of the Upravni odbor of the Agencija za bankarstvo Federacije Bosne i Hercegovine (Zakon o Agenciji za bankarstvo FBiH 75/17 čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c). It binds banks with their seat in FBiH that hold the Agency's licence; banks licensed in FBiH that work in Brčko District are supervised by the Agency under the entity law (Brčko Zakon o bankama čl. 9).",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Banke', page of the decision, PDFs /images/banke_podzakonski_2/13_odluka_o_kons_zahtjevima_za_bank_grupu_bos.pdf, /upload/docs/1_odluka_o_izmj_i_dop_odluke_o_zahtj_za_konsolidovanu_30_05_22_bos_1Il.pdf and odluka_o_izmj_odluke_o_kons_bank_grupi_10_07_24_final_bos_L8a.pdf; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Not an official consolidated text: the decisions on amendments U.O.-76-04/22 of 30 May 2022 (43/22, 3. 6. 2022) and U.O.-26-02/24 of 10 July 2024 (55/24, 17. 7. 2024), each in force on the eighth day after publication, applied by scripts/corpus/banking_bylaws.py (amend.py); every inserted text was found in the amending decision's PDF.",
+    "Readings of the amendments: 43/22 čl. 1 st. 2 puts 'Zakon o računovodstvu i reviziji u Federaciji Bosne i Hercegovine' in the nominative after 'odredbe' (čl. 1 st. 3); kept as it stands there, and the comma after the words is the sentence's. 43/22 čl. 3 st. 2 adds 'bankarske' after the first 'na konsolidovanoj osnovi' of tač. a). 43/22 čl. 12 st. 2 adds its words at the end of čl. 12 st. 1, before the full stop. 43/22 čl. 16 prints 'koeficijenata pokrića likvidnosti' (sic). 55/24 čl. 1 names st. 1 of čl. 2, which has one unnumbered paragraph.",
+    "Kept as printed: 'licima u posebnom odnosu sa bankom' (čl. 14 st. 2) beside 'u posebnom statusu' (title and st. 3), 'dužno je da … dostavljati' (čl. 6 st. 2), 'likvidonosnim' (čl. 3 st. 3 tač. j); čl. 4 st. 6 'Podaci iz prethodne tačke' for the data of st. 5.",
+    "The forms after the signature, which čl. 4 st. 6 makes part of the decision — Obrazac OKS 1 (Izvještaj o sastavu bankarske grupe), OKS 2 (Izvještaj o sastavu grupe društava) and OKS 3 (Podaci o članu bankarske grupe) — are empty tables to fill in and are not ingested; what they must contain is in čl. 4 st. 4 and 5. Read them in the Agency's PDF (pages 9 to 12).",
+    "čl. 7 st. 9 still cites čl. 14 of the 'Odluke o izračunavanju kapitala banaka', and 55/24 adjusted only the references in čl. 2, 8, 10 and 11 to the decision 98/23 (corpus/fbih/odluka-o-izracunavanju-kapitala-banke): a reference to check before relying on it.",
+    "Adopted under the Zakon o bankama 27/17 and the Zakon o Agenciji za bankarstvo FBiH 75/17; the Zakon o bankama was amended by 22/25 and 59/26 (corpus/fbih/zakon-o-bankama): read the articles the decision cites there.",
+    "Amendments: the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih, title searches for liquidity, interest and currency risk, SREP, capital buffers, systemic risk, systemically important banks, consolidation and capital adequacy, read 2027-01-01, MH-3128; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list 43/22 and 55/24 as the only acts amending this decision, and none repealing it; the Agency's page of bylaws for banks lists the same.",
+    "Lines of one sentence that the PDF breaks at a page end (a line inside a paragraph that starts with a lower-case letter, or one listed in the recipe's 'join_also') joined with a space (2×): čl. 8: 'la u skladu sa članom 39.' + 'Odluke o izračunavanju ka'; čl. 13: 'koji su definirani čl. od' + '89. do 92. Zakona, kao i '. Lines that start with a capital letter and no paragraph or item number ('Međutim, …', 'Pri tome …') are the act's own unnumbered sentences after a list and stay on their own line.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-odluka-o-zahtjevima-za-konsolidovanu-bankarsku-grupu.json; every inserted text was found in the amending act's page): 43/22 čl. 1: replace čl. 1; 43/22 čl. 1: replace čl. 1; 43/22 čl. 1: replace čl. 1; 43/22 čl. 1: replace čl. 1; 43/22 čl. 2: replace čl. 2; 43/22 čl. 3: replace čl. 3; 43/22 čl. 3: replace čl. 3; 43/22 čl. 3: replace čl. 3; 43/22 čl. 3: replace čl. 3; 43/22 čl. 3: replace čl. 3; 43/22 čl. 3: replace čl. 3; 43/22 čl. 3: replace čl. 3; 43/22 čl. 3: replace čl. 3; 43/22 čl. 4: replace čl. 4; 43/22 čl. 4: replace čl. 4; 43/22 čl. 4: replace čl. 4; 43/22 čl. 4: replace čl. 4; 43/22 čl. 5: replace čl. 5; 43/22 čl. 5: replace čl. 5; 43/22 čl. 5: replace čl. 5; 43/22 čl. 6: replace čl. 6; 43/22 čl. 7: replace čl. 7; 43/22 čl. 8: replace čl. 8; 43/22 čl. 8: replace čl. 8; 43/22 čl. 8: replace čl. 8; 43/22 čl. 8: replace čl. 8; 43/22 čl. 9: replace čl. 9; 43/22 čl. 9: replace čl. 9; 43/22 čl. 10: replace čl. 10; 43/22 čl. 10: replace čl. 10; 43/22 čl. 10: replace čl. 10; 43/22 čl. 10: replace čl. 10; 43/22 čl. 10: replace čl. 10; 43/22 čl. 11: replace čl. 11; 43/22 čl. 11: replace čl. 11; 43/22 čl. 11: replace čl. 11; 43/22 čl. 11: replace čl. 11; 43/22 čl. 8: replace čl. 8; 43/22 čl. 8: replace čl. 8; 43/22 čl. 8: replace čl. 8; 43/22 čl. 11: replace čl. 11; 43/22 čl. 12: set_title čl. 12; 43/22 čl. 12: replace čl. 12; 43/22 čl. 12: replace čl. 12; 43/22 čl. 13: replace čl. 14; 43/22 čl. 14: replace čl. 17; 43/22 čl. 15: replace čl. 18; 43/22 čl. 15: replace čl. 18; 43/22 čl. 16: replace čl. 19; 43/22 čl. 16: replace čl. 19; 43/22 čl. 17: replace čl. 21; 55/24 čl. 1: replace čl. 2; 55/24 čl. 2: replace čl. 8; 55/24 čl. 2: replace čl. 8; 55/24 čl. 2: replace čl. 8; 55/24 čl. 2: replace čl. 8; 55/24 čl. 2: replace čl. 8; 55/24 čl. 2: replace čl. 8; 55/24 čl. 3: replace čl. 10; 55/24 čl. 4: replace čl. 11; 55/24 čl. 4: replace čl. 11."
+  ],
+  "published": {
+    "issue": "81/17",
+    "date": "2017-10-20",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3128)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2017-10-28",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 22",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“"
+    },
+    "applies_from": {
+      "date": "2017-10-28",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 22",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih, title searches, read 2027-01-01, MH-3128; issues 2018/090, 2019/059, 2019/061, 2022/004, 2022/005 not conclusive) list the decision (81/17), the amendments 43/22 and 55/24 and no act repealing it."
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 1 st. 1",
+          "čl. 1 st. 3",
+          "čl. 1 st. 5",
+          "čl. 2",
+          "čl. 3 st. 1",
+          "čl. 3 st. 3",
+          "čl. 4 st. 2",
+          "čl. 4 st. 3",
+          "čl. 4 st. 4",
+          "čl. 5",
+          "čl. 6 st. 2",
+          "čl. 7 st. 7",
+          "čl. 8 st. 1",
+          "čl. 8 st. 2",
+          "čl. 8 st. 3",
+          "čl. 8 st. 4",
+          "čl. 8 st. 5",
+          "čl. 8 st. 6",
+          "čl. 9 st. 1",
+          "čl. 9 st. 2",
+          "čl. 10 st. 1",
+          "čl. 10 st. 2",
+          "čl. 10 st. 3",
+          "čl. 10 st. 4",
+          "čl. 10 st. 5",
+          "čl. 11 st. 1",
+          "čl. 11 st. 2",
+          "čl. 11 st. 3",
+          "čl. 11 st. 4",
+          "čl. 12 st. 1",
+          "čl. 12 st. 2",
+          "čl. 14 st. 3",
+          "čl. 17 st. 2",
+          "čl. 18",
+          "čl. 19",
+          "čl. 21"
+        ],
+        "by": "43/22",
+        "published": {
+          "issue": "43/22",
+          "date": "2022-06-03",
+          "source": "act list of Službene novine FBiH 43/22 on sluzbenilist.ba (gazette_toc.py, read 2027-01-01, MH-3128)"
+        },
+        "in_force": {
+          "date": "2022-06-11",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 18",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“"
+        },
+        "applies_from": {
+          "date": "2022-06-11",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 18",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“",
+          "note": "the act names no other day of application: applied from its entry into force"
+        },
+        "note": "Words replaced or added in each paragraph; čl. 12 also has a new title."
+      },
+      {
+        "provisions": [
+          "čl. 2",
+          "čl. 8 st. 1",
+          "čl. 8 st. 3",
+          "čl. 8 st. 4",
+          "čl. 8 st. 6",
+          "čl. 10 st. 3",
+          "čl. 11 st. 3",
+          "čl. 11 st. 4"
+        ],
+        "by": "55/24",
+        "published": {
+          "issue": "55/24",
+          "date": "2024-07-17",
+          "source": "act list of Službene novine FBiH 55/24 on sluzbenilist.ba (gazette_toc.py, read 2027-01-01, MH-3128)"
+        },
+        "in_force": {
+          "date": "2024-07-25",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 5",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“"
+        },
+        "applies_from": {
+          "date": "2024-07-25",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 5",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“",
+          "note": "the act names no other day of application: applied from its entry into force"
+        },
+        "note": "References to the articles of the Odluka o izračunavanju kapitala banke 98/23 adjusted."
+      }
+    ],
+    "issue": "MH-3128"
+  }
+}

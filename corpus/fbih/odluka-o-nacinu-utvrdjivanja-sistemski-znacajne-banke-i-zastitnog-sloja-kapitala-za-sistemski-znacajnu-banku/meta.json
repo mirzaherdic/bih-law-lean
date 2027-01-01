@@ -1,0 +1,53 @@
+{
+  "title": "Odluka o načinu utvrđivanja sistemski značajne banke i zaštitnog sloja kapitala za sistemski značajnu banku",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 96/24",
+  "source_urls": [
+    "https://www.fba.ba/upload/docs/odluka_o_sistemski_znac_banke_26_11_24_bos_WpH.pdf",
+    "https://www.fba.ba/bs/odluka-o-nacinu-utvrdivanja-sistemski-znacajne-banke-i-zastitnog-sloja-kapitala-za-sistemski-znacajnu-banku-sluzbene-novine-federacije-bih-broj"
+  ],
+  "fetched_at": "2027-01-01T15:46:48Z",
+  "consolidated": false,
+  "articles": 8,
+  "notes": [
+    "Decision of 26 November 2024 (broj U.O.-30-04/24) under Zakon o bankama 27/17 čl. 27 and 141; Službene novine Federacije BiH 96/24 (4. 12. 2024); in force on the eighth day after publication, applied from 30. 6. 2025 (čl. 8). A decision of its own, not an amendment of the decision on systemic risks 98/23; čl. 5 st. 7 adds the two buffers together. Decision of the Upravni odbor of the Agencija za bankarstvo Federacije Bosne i Hercegovine (Zakon o Agenciji za bankarstvo FBiH 75/17 čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c). It binds banks with their seat in FBiH that hold the Agency's licence; banks licensed in FBiH that work in Brčko District are supervised by the Agency under the entity law (Brčko Zakon o bankama čl. 9).",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Banke', page of the decision, PDF /upload/docs/odluka_o_sistemski_znac_banke_26_11_24_bos_WpH.pdf; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Kept as printed: 'kako si se dobili poeni' (čl. 3 st. 3 tač. c); 'definiranih u st. (1) ili (2) ovog člana' (čl. 4 st. 6); 'dodatnih kapitalnih zahtjeva' in the genitive (čl. 7 st. 1 tač. b); the ranges of Tabela 2 up to 799, below the threshold of 800 points, for the banks named under čl. 4 st. 2 (čl. 5 st. 5).",
+    "The list of systemically important banks of čl. 6 is published on the Agency's site once a year and is not part of the decision.",
+    "Adopted under the Zakon o bankama 27/17 and the Zakon o Agenciji za bankarstvo FBiH 75/17; the Zakon o bankama was amended by 22/25 and 59/26 (corpus/fbih/zakon-o-bankama): read the articles the decision cites there.",
+    "Amendments: the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih, title searches for liquidity, interest and currency risk, SREP, capital buffers, systemic risk, systemically important banks, consolidation and capital adequacy, read 2027-01-01, MH-3128; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list the decision (96/24) and no act amending or repealing it; the Agency's page of bylaws for banks lists the same.",
+    "The enacting sentence is broken over 2 lines in the PDF; joined into one.",
+    "čl. 3 st. 1, Tabela 1: the text layer runs rows and cells together; written a row per line, the cells joined by ' | ', the criterion merged over several rows repeated in each (read on pdf.js renderings of pages 1 and 2).",
+    "čl. 3 st. 4: the text layer scatters the formula over 33 lines; written on one line: subscripts after '_', superscripts after '^', fractions as '(numerator) / (denominator)' (read on a pdf.js rendering of page 2; 'KPS_{IJ}' has capital letters there).",
+    "čl. 3 st. 4: the list of the formula's symbols is a table without rules; written a row per line, symbol and meaning joined by ' | ', the subscripts as in the formula.",
+    "čl. 5 st. 4, Tabela 2: the text layer gives all rows on one line; written a row per line, the cells joined by ' | ' (read on a pdf.js rendering of page 4).",
+    "Prilog 1: 'PRILOG 1' and its title are printed on two lines; the title is kept as 'heading'.",
+    "Prilog 1, table: written a row per line, the two cells joined by ' | ' (read on a pdf.js rendering of page 6).",
+    "Annexes printed after the signature kept as entries after the articles ('Prilog 1': Pregled pokazatelja koji se koriste za utvrđivanje sistemski značajne banke u FBiH), the heading after 'PRILOG … - ' as 'heading' and the text, a line per item, as one entry of 'paragraphs'."
+  ],
+  "published": {
+    "issue": "96/24",
+    "date": "2024-12-04",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3128)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2024-12-12",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 8",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“"
+    },
+    "applies_from": {
+      "date": "2025-06-30",
+      "evidence": "text",
+      "article": "čl. 8",
+      "words": "a primjenjuje se od 30.06.2025. godine"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2024–2026 (gazette_toc.py --gazette fbih, title searches, read 2027-01-01, MH-3128) list the decision (96/24) and no act repealing it."
+    },
+    "issue": "MH-3128"
+  }
+}

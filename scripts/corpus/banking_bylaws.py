@@ -52,6 +52,10 @@
   fbih-bank-reports   Odluka o izvještajima koje banka dostavlja Agenciji za bankarstvo … u nadzorne i statističke svrhe
                       (89/24), with 98/25 and 91/26 applied.
 
+  MH-3128 (scripts/corpus/fbih_bank_risk.py):
+  fbih-liquidity, fbih-interest-risk, fbih-currency-risk, fbih-icaap, fbih-srep, fbih-systemic-buffers, fbih-systemic-banks,
+  fbih-banking-groups   Eight decisions on banks' risks, capital assessment, supervisory review, systemic buffers and groups.
+
 Scope and choice: corpus/sources/, 'Banking and AML bylaws (MH-118)', lists the bylaws found in the act lists of the
 three gazettes and which were left for MH-321. Brčko District has no banking or AML bylaws of its own: its
 Zakon o bankama leaves licensing and supervision to the two entity banking agencies (čl. 2, 9), whose decisions apply to
@@ -73,6 +77,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fbih_bank_risk  # noqa: E402
 import fbih_capital  # noqa: E402
 import labour_bylaws  # noqa: E402
 import procurement  # noqa: E402
@@ -277,6 +282,9 @@ def agency_read(act: dict, offline: bool) -> tuple[list[str], list[str]]:
         lines[starts[0]:i] = rows
         notes.append(f"{table['where']}: the text layer gives the table's cells on separate lines; each row is kept as one "
                      f"line, its cells joined by ' | ', the header row first ({table['rows']} rows).")
+    if act.get("mend") or act.get("rating_tables"):   # MH-3128
+        lines, more = fbih_bank_risk.mend(act, lines)
+        notes += more
     for line in list(lines):   # "Минималне стопе … Члaн 24." ("Члaн" with a Latin "a"): the title and the article
         hit = re.fullmatch(r"(?:(.+) )?(Чл[aа]н) (\d+)\.", line)   # heading on one line
         if act.get("cyrillic_headings") and hit and (hit.group(1) or hit.group(2) != "Члан"):
@@ -328,7 +336,7 @@ def agency_read(act: dict, offline: bool) -> tuple[list[str], list[str]]:
     act["_annexes"] = []
     for ident, heading, until in act.get("annexes", []):   # annexes after the signature, kept as entries (MH-322)
         first = [i for i, line in enumerate(lines) if line == heading]
-        last = [i for i, line in enumerate(lines) if line.startswith(until)]
+        last = [len(lines)] if until is None else [i for i, line in enumerate(lines) if line.startswith(until)]   # None: to the end
         if len(first) != 1 or len(last) != 1 or last[0] <= first[0]:
             raise SystemExit(f"{act['slug']}: annex {heading!r} … {until!r} not found once")
         title = heading.split(" - ", 1)[1] if " - " in heading else heading.split(" ", 2)[2]   # "ПРИЛОГ 1. …" (MH-323)
@@ -1898,6 +1906,9 @@ ACTS = {
         ],
     },
 }
+# MH-3128: liquidity, interest and currency risk, ICAAP and ILAAP, SREP, systemic buffers and banks, banking groups
+ACTS.update({key: {**act, "read": agency_read, "fix": agency_fix}
+             for key, act in fbih_bank_risk.acts(FBA, FBA_SOURCE, FBA_SCOPE).items()})
 
 
 def main() -> int:

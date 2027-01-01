@@ -37,7 +37,7 @@ ROOT = Path(__file__).resolve().parents[2]
 CORPUS = ROOT / "corpus"
 AMENDMENTS = ROOT / "scripts" / "corpus" / "amendments"
 
-# The banking and AML bylaws (MH-118, MH-321 to MH-324, MH-1882): they must carry `validity` (MH-358).
+# The banking and AML bylaws (MH-118, MH-321 to MH-324, MH-1882, MH-3128): they must carry `validity` (MH-358).
 REQUIRED = [
     "state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
     "state/uputstvo-o-primjeni-ciljanih-i-proporcionalnih-mjera-prema-rizicnim-neprofitnim-organizacijama-s-ciljem-"
@@ -55,6 +55,16 @@ REQUIRED = [
     "clanova-nadzornog-odbora-i-uprave-banke-i-ukidanje-izdatih-saglasnosti",
     "fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke",
     "fbih/odluka-o-velikim-izlozenostima",
+    "fbih/odluka-o-upravljanju-rizikom-likvidnosti-banke",
+    "fbih/odluka-o-upravljanju-kamatnim-rizikom-u-bankarskoj-knjizi",
+    "fbih/odluka-o-upravljanju-deviznim-rizikom-banke",
+    "fbih/odluka-o-internom-procesu-procjene-adekvatnosti-kapitala-i-internom-procesu-procjene-adekvatnos"
+    "ti-likvidnosti-u-banci",
+    "fbih/odluka-o-postupku-supervizorskog-pregleda-i-procjene-banke",
+    "fbih/odluka-o-utvrdjivanju-dodatnih-kapitalnih-zahtjeva-i-mjera-za-ogranicavanje-sistemskih-rizika",
+    "fbih/odluka-o-nacinu-utvrdjivanja-sistemski-znacajne-banke-i-zastitnog-sloja-kapitala-za-sistemski-z"
+    "nacajnu-banku",
+    "fbih/odluka-o-zahtjevima-za-konsolidovanu-bankarsku-grupu",
     "rs/odluka-o-izracunavanju-kapitala-banaka",
     "rs/odluka-o-nacinu-provodjenja-nadzora-banaka-i-preduzimanju-mjera-nadzora",
     "rs/odluka-o-poslovanju-banaka-sa-licima-u-posebnom-odnosu-sa-bankom",

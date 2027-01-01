@@ -1,0 +1,85 @@
+{
+  "title": "Odluka o upravljanju kamatnim rizikom u bankarskoj knjizi",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 98/23, 48/25, 41/26",
+  "source_urls": [
+    "https://www.fba.ba/upload/docs/pb405_odluka_o_upr_kr_u_bk_15_12_23_za_uo_bos_6wi.pdf",
+    "https://www.fba.ba/upload/docs/odluka_o_izmj_i_dop_odluke_o_upr_kr_u_bk_17_06_25_final_bos_qdI.pdf",
+    "https://www.fba.ba/upload/docs/s_r_odluka_o_izm_i_dop_odluke_o_irrbb_14052026_nomoteh_za_ub_final_s03.pdf",
+    "https://www.fba.ba/bs/odluka-o-upravljanju-kamatnim-rizikom-u-bankarskoj-knjizi-sluzbene-novine-federacije-bih-broj-9823"
+  ],
+  "fetched_at": "2027-01-01T15:46:35Z",
+  "consolidated": false,
+  "articles": 22,
+  "notes": [
+    "Decision of 15 December 2023 (broj U.O.-17-05/23) under Zakon o bankama 27/17 čl. 81 and 130; Službene novine Federacije BiH 98/23 (20. 12. 2023); in force on the eighth day after publication, applied from 30. 6. 2025 (čl. 22). It replaced the decision of the same title 41/20 (čl. 21 st. 1). Decision of the Upravni odbor of the Agencija za bankarstvo Federacije Bosne i Hercegovine (Zakon o Agenciji za bankarstvo FBiH 75/17 čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c). It binds banks with their seat in FBiH that hold the Agency's licence; banks licensed in FBiH that work in Brčko District are supervised by the Agency under the entity law (Brčko Zakon o bankama čl. 9).",
+    "Text: the Agency's PDF of the decision as adopted by its Upravni odbor (fba.ba, 'Podzakonski akti - Banke', page of the decision, PDFs /upload/docs/pb405_odluka_o_upr_kr_u_bk_15_12_23_za_uo_bos_6wi.pdf, odluka_o_izmj_i_dop_odluke_o_upr_kr_u_bk_17_06_25_final_bos_qdI.pdf and s_r_odluka_o_izm_i_dop_odluke_o_irrbb_14052026_nomoteh_za_ub_final_s03.pdf; text layer, Bosnian), not the gazette page: Službene novine Federacije BiH has no free act text. Not compared with the gazette.",
+    "Not an official consolidated text: the decisions on amendments U.O.-36-02/25 of 17 June 2025 (48/25, 27. 6. 2025; in force on the eighth day after publication) and U.O.-46-03/26 of 28 May 2026 (41/26, 3. 6. 2026; in force on the eighth day after publication, applied from 30. 9. 2026), applied by scripts/corpus/banking_bylaws.py (amend.py); every inserted text was found in the amending decision's PDF.",
+    "Readings of the amendments: 41/26 replaces čl. 8 and 16 as a whole, so the wording 48/25 gave them applied only until 29. 9. 2026 (it is in the edit list, scripts/corpus/amendments/). 41/26 čl. 5 quotes čl. 14 st. 5 with 'u daljnjem tekstu'; the decision has 'u daljem tekstu': the words named are replaced, and the full stop inside the quotation is the sentence's own. 41/26 čl. 6 quotes the title of chapter IV without the full stop after the number; the decision prints it, and it is kept.",
+    "Kept as printed: the new čl. 16 st. 2 and 3 cite 'stava (2) tačka a)' and 'tačka b)' of the article, although the effects they mean are now in st. 1 tač. a) and b) (they were in st. 2 before 41/26): an unadjusted reference. čl. 22 has no title.",
+    "Not ingested: the Director's Uputstvo on the standardised and the simplified standardised approach (čl. 8 st. 10), a separate act, and the reporting forms of the special decision of čl. 16 st. 10.",
+    "Adopted under the Zakon o bankama 27/17 and the Zakon o Agenciji za bankarstvo FBiH 75/17; the Zakon o bankama was amended by 22/25 and 59/26 (corpus/fbih/zakon-o-bankama): read the articles the decision cites there.",
+    "Amendments: the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih, title searches for liquidity, interest and currency risk, SREP, capital buffers, systemic risk, systemically important banks, consolidation and capital adequacy, read 2027-01-01, MH-3128; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list 48/25 and 41/26 as the only acts amending this decision, and none repealing it; the Agency's page of bylaws for banks lists the same.",
+    "The division title 'IV. STANDARDIZOVANI PRISTUP I SUPERVIZORSKI TEST NETIPIČNIH VRIJEDNOSTI' is printed on two lines; joined.",
+    "These list items start a line of their own in the PDF, but the text layer runs each into the line above; split off: aa).",
+    "Lines of one sentence that the PDF breaks at a page end (a line inside a paragraph that starts with a lower-case letter, or one listed in the recipe's 'join_also') joined with a space (2×): čl. 18: 'kcija ukupnoj izloženosti' + 'IRRBB,'; čl. 20: 'je utječu na nivo i smjer' + 'IRRBB,'. Lines that start with a capital letter and no paragraph or item number ('Međutim, …', 'Pri tome …') are the act's own unnumbered sentences after a list and stay on their own line.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-odluka-o-upravljanju-kamatnim-rizikom-u-bankarskoj-knjizi.json; every inserted text was found in the amending act's page): 48/25 čl. 1: replace_paragraph čl. 8; 48/25 čl. 1: replace_paragraph čl. 8; 48/25 čl. 1: replace čl. 8; 48/25 čl. 1: replace čl. 8; 48/25 čl. 1: replace čl. 8; 48/25 čl. 1: insert_paragraph čl. 8; 48/25 čl. 2: replace_paragraph čl. 16; 48/25 čl. 2: replace čl. 16; 41/26 čl. 1: delete_paragraph čl. 4; 41/26 čl. 2: replace čl. 6; 41/26 čl. 2: insert_paragraph čl. 6; 41/26 čl. 3: replace_article čl. 8; 41/26 čl. 4: replace čl. 10; 41/26 čl. 5: replace čl. 14; 41/26 čl. 6: set_title čl. 16; 41/26 čl. 7: set_title čl. 16; 41/26 čl. 7: replace_article čl. 16."
+  ],
+  "published": {
+    "issue": "98/23",
+    "date": "2023-12-20",
+    "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3128)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2023-12-28",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 22",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objave u „Službenim novinama Federacije BiH“"
+    },
+    "applies_from": {
+      "date": "2025-06-30",
+      "evidence": "text",
+      "article": "čl. 22",
+      "words": "a primjenjuje se od 30.06.2025. godine"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2023–2026 (gazette_toc.py --gazette fbih, title searches, read 2027-01-01, MH-3128) list the decision (98/23), the amendments 48/25 and 41/26 and no act repealing it."
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 6 st. 3",
+          "čl. 8",
+          "čl. 10 st. 1",
+          "čl. 14 st. 5",
+          "čl. 16"
+        ],
+        "by": "41/26",
+        "published": {
+          "issue": "41/26",
+          "date": "2026-06-03",
+          "source": "act list of Službene novine FBiH 41/26 on sluzbenilist.ba (gazette_toc.py, read 2027-01-01, MH-3128)"
+        },
+        "in_force": {
+          "date": "2026-06-11",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 8",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objave u „Službenim novinama Federacije BiH“"
+        },
+        "applies_from": {
+          "date": "2026-09-30",
+          "evidence": "text",
+          "article": "čl. 8",
+          "words": "a primjenjuje se od 30.09.2026. godine"
+        },
+        "note": "41/26 čl. 3 and 7 replace čl. 8 and 16; čl. 2 inserts čl. 6 st. (3), and the old st. (3) became st. (4): renumbering is the only change to it. čl. 1 deletes čl. 4 st. (7); čl. 6 changes the title of chapter IV."
+      }
+    ],
+    "note": "48/25 (27. 6. 2025, in force 5. 7. 2025) replaced čl. 8 st. 2 and 3, inserted čl. 8 st. 4 and changed čl. 16 st. 1 and 4; 41/26 replaced both articles whole, so nothing 48/25 wrote is in the current text. Its wording governed until 29. 9. 2026.",
+    "issue": "MH-3128"
+  }
+}
