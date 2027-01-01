@@ -12,7 +12,7 @@ Acts: `rs/zakon-o-zastiti-prirode` (49/24)
   Čl. 29 st. 1 and čl. 47 print points "1." inside items "1)": each point of čl. 29 has its own norm on the item, čl. 47 one norm per item.
 - **As printed**: čl. 107 st. 1 tač. 2 cites čl. 25 st. 1 (a duty to plan and carry out measures) for a ban that stands in st. 2; tač. 17 cites čl. 73 st. 3 (what the plan contains) for the duty of st. 4. `refs` have both, `action` says so.
   Čl. 93 st. 6 'услови за обављање услова под којима се обавља'. The note in `meta.json` that the law has no criminal provision is about criminal offences: čl. 106 to 108 are misdemeanours.
-- **Leads for the search (MH-2904), seen at extraction, not searched or decided**:
+- **Leads seen at extraction**, searched in MH-2904 (outcomes: `documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md`):
   - Čl. 51 st. 2 speaks of the management plan of a national park 'који доноси Управљач'; čl. 73 st. 6 has the Government adopt it (čl. 60 st. 1), and čl. 73 st. 9 and 69 st. 1 tač. 3 leave the manager only its preparation.
   - Čl. 33 st. 2 tač. 1 forbids intentionally killing or catching all wild birds, with no exception for game; the RS Zakon o lovstvu counts birds as game that may be hunted (čl. 5 st. 2, čl. 6 st. 3 and 5). Čl. 33 st. 2 tač. 5 presupposes that some may be
     hunted; čl. 79 st. 5 leaves to the hunting law only what this Law does not regulate.

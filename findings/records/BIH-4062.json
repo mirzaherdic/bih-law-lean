@@ -1,0 +1,32 @@
+{
+  "id": "BIH-4062",
+  "title": "Driver who breaks the traffic rules and hits game driven onto the road by a hunt in Republika Srpska: the driver is liable (Zakon o lovstvu čl. 66 st. 5) vs the hunting ground user pays and the driver is not liable (čl. 66 st. 6)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 66 st. 5",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "За штету насталу налетом моторног возила на дивљач одговоран је возач уколико се утврди да је управљао моторним возилом супротно одредбама прописа којима је уређена безбједност саобраћаја на путевима и постојећим саобраћајним знацима на дијелу пута на коме је настала штета."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 66 st. 6",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "Корисник ловишта је дужан надокнадити штету уколико се утврди да је штета настала као посљедица спровођења лова и узнемиравања дивљачи, у ком случају нема одговорности возача моторног возила и управљача јавног пута."
+    }
+  ],
+  "explanation": "Who: the driver. Witness: a hunt drives a wild boar onto the road, and a driver going faster than the signs allow hits it; the damage is found to be a consequence of the hunt. St. 5 makes the driver liable because of the speeding. St. 6 makes the user pay and says that in this case the driver is not liable. Priority: one act of one date. St. 5 covers speeding with no hunt, st. 6 a hunt with a careful driver, so the conditions cross and neither is the special rule. St. 9 treats both as cases of the same accident report. Doubts: (1) the speeding may break the causal link, so that the damage is no longer 'a consequence of the hunt'; the witness takes both causes as found, which st. 5 and 6 allow. (2) The general rules on shared fault in the law on obligations might divide the damage, but st. 6 excludes the driver's liability in words. Between st. 6 and 7 (the road manager) the second is the narrower, so that pair is not claimed. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
+  "explanation_bs": "Vozač prekorači brzinu, a divljač je na put istjerana lovom: po st. 5 odgovara vozač, po st. 6 nema njegove odgovornosti.",
+  "found_in": "MH-2904",
+  "found_at": "2027-01-01"
+}

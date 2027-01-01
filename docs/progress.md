@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-2904 · RS laws on domestic violence, cultural goods, nature, weapons and hunting searched within themselves and against KZ RS čl. 190, 244, 361, 375, 379, 392: 14 candidates (BIH-4061 to 4074), none against the code (ZoP čl. 8 orders misdemeanour and offence); certify MH-3547, MH-3549
 - 2027-01-01 · MH-3118 · Health acts of the Una-Sana, Tuzla, Zenica-Doboj and Bosnian-Podrinje cantons and the laws on institutions: open techniques closed; boards of three against 40 % of each sex (BIH-4045, 4046), certify in MH-3545.
 - 2027-01-01 · MH-3117 · Find candidates: health laws of Kanton 10, ŽZH and Posavina, techniques left open: 3 candidates (BIH-4047 to 4049, against the FBiH records and patients' rights laws), record mh-3117.json
 - 2027-01-01 · MH-2850 · Noise from a balcony in the public order laws of ŽZH, HNK and Kanton 10: BIH-2900, 2963, 2964, 2968, 2969 proved once; they stay candidates, since no words say whether the item on flats or the one on public places governs a balcony

@@ -1,0 +1,78 @@
+{
+  "id": "BIH-4064",
+  "title": "Edible dormouse, raccoon dog, muskrat, mongoose and coypu in Republika Srpska: game under Zakon o lovstvu čl. 5, but neither big nor small game (čl. 4 tač. 1, 2), so no document for hunting them is laid down (čl. 50 st. 4)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 50 st. 4",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "Лов дивљачи високог лова врши се на основу дозволе за лов, а лов дивљачи ниског лова врши се на основу ловне карте коју издаје корисник ловишта."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 4 tač. 1",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "дивљач високог лова су: мрки медвјед, обични јелен, јелен лопатар, дивокоза, срна, муфлон, вук, дивља свиња и мужјак великог тетријеба"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 4 tač. 2",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "дивљач ниског лова су: зец, шакал, лисица, дивља мачка, јазавац, куна златица и бјелица, твор, дабар, велика и мала ласица, те све ловостајем заштићене (осим мужјака великог тетријеба) и незаштићене врсте ловних птица"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 5 st. 1",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "велики пух (Glis glis L.)"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 5 st. 1",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "бизамски пацов (Ondatra zibethicus L.), мунгос (Herpestes auropunctatus Hodg.) и нутрија (Myocastor coypus Mol.)"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 17 st. 7 tač. 6",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "ловити пуха помоћу пухоловки (шкрињица)"
+    }
+  ],
+  "explanation": "Who: a hunter and the user of the hunting ground. The law counts the five mammals as game (čl. 5) and expects them to be hunted: the dormouse is protected only by a closed season (čl. 9 st. 2) and may be trapped (čl. 17 st. 7 tač. 6), the other four are unprotected game (čl. 6 st. 4). Čl. 50 st. 4 gives a document for big game and another for small game. The lists of čl. 4 are closed and name none of the five; of the mammals of čl. 5 only the otter, the lynx and the squirrel are missing besides them, and those may never be hunted (čl. 8). It matters because hunting contrary to čl. 50 st. 4 is fined (čl. 85 st. 1 tač. 11) and hunting without the permit needed for the species is an offence (Krivični zakonik čl. 392 st. 5). Doubts: (1) whatever is not big game may be meant as small game; the definition is a list, not a remainder. (2) The rulebook of čl. 50 st. 8 may name the species; it was not found in corpus/. The kind has no proof predicate, so this stays a candidate. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
+  "explanation_bs": "Puh, rakunopas, bizamski pacov, mungos i nutrija jesu divljač, ali nisu ni visoka ni niska, pa zakon ne kaže s kojom ispravom se love.",
+  "found_in": "MH-2904",
+  "found_at": "2027-01-01",
+  "defect": {
+    "domain": "all hunting of game species of čl. 5 that may be hunted",
+    "domain_norm": 1,
+    "situation": "In the open season a hunter wants to hunt a dormouse, or at any time a raccoon dog. Neither is on the list of big game or of small game, so čl. 50 st. 4 names neither the hunting permit nor the hunting card.",
+    "searched": [
+      "Zakon o lovstvu čl. 1-90 (all articles; the documents for hunting stand in čl. 4 tač. 3 and 13, čl. 50 st. 4 and 8, čl. 84 st. 1 tač. 9, čl. 87)",
+      "Krivični zakonik čl. 392"
+    ],
+    "not_discretion": "Čl. 50 st. 4 lays down a document for each of the two classes and leaves no choice; the rulebook of st. 8 is on the form, content, issue and validity of the two documents, not on the species."
+  }
+}

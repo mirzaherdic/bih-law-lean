@@ -1,0 +1,64 @@
+{
+  "id": "BIH-4070",
+  "title": "Heir of a weapon in Republika Srpska: must within six months apply for a weapon licence, sell the weapon, turn it into a trophy and hand it over to the Republic (Zakon o oružju i municiji čl. 52 st. 1)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о оружју и муницији",
+      "gazette": "Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26",
+      "article": "čl. 52 st. 1",
+      "url": "https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf",
+      "quote": "Лице које је проглашено за насљедника оружја дужно је да у року од шест мјесеци од дана правоснажности рјешења о насљеђивању:"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о оружју и муницији",
+      "gazette": "Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26",
+      "article": "čl. 52 st. 1 tač. 2",
+      "url": "https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf",
+      "quote": "сам нађе купца или оружје прода посредством овлашћеног предузећа за промет оружја и муниције"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о оружју и муницији",
+      "gazette": "Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26",
+      "article": "čl. 52 st. 1 tač. 3",
+      "url": "https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf",
+      "quote": "оружје претвори у трофеј и"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о оружју и муницији",
+      "gazette": "Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26",
+      "article": "čl. 52 st. 1 tač. 4",
+      "url": "https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf",
+      "quote": "оружје преда у власништво Републике Српске"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о оружју и муницији",
+      "gazette": "Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26",
+      "article": "čl. 72 st. 1 tač. 8",
+      "url": "https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf",
+      "quote": "у року од шест мјесеци од дана правоснажности рјешења о насљеђивању не поступи у складу са овим законом (члан 52. став 1)"
+    }
+  ],
+  "explanation": "Who: a person declared heir of a weapon. The four acts are joined by 'i' (and), under one 'dužno je da'. A weapon sold to a buyer cannot also be given to the Republic, and one turned into a trophy for the heir cannot be sold as a working weapon, so nobody can do all four within the six months; a fine of 500 to 1.000 KM follows a failure (čl. 72 st. 1 tač. 8). As written the duty cannot be met by any heir. Doubts: (1) the strongest: the four are plainly alternatives and 'i' is a slip for 'ili' (or), or only closes a list; every authority will read it so, and then there is no defect. (2) The heir might first sell, buy back and so on; absurd within one duty. The finding is about the text and of low weight: it is filed so that the wording is decided once, and it may well be rejected on reading (1). Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
+  "explanation_bs": "Četiri radnje nasljednika spojene su veznikom 'i', a međusobno se isključuju; očito su mišljene kao mogućnosti.",
+  "found_in": "MH-2904",
+  "found_at": "2027-01-01",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "An heir of a hunting rifle, in the six months after the inheritance decision became final.",
+    "why_impossible": "Handing the weapon into the Republic's ownership (tač. 4) excludes selling it to a buyer (tač. 2) and keeping it on a licence (tač. 1) or as a trophy (tač. 3); the text joins the four with 'i'."
+  }
+}

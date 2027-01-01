@@ -70,7 +70,7 @@ Acts: `rs/zakon-o-zastiti-od-nasilja-u-porodici`
 - **Norms**: 220, every paragraph and list item of the 54 articles with text (čl. 23b is deleted). Written by hand in `scripts/corpus/rs_domestic_violence_norms.txt`; change them there and run
   `rs_violence_weapons_norms.py`. Conventions: `corpus/conventions/criminal-law.md`, "RS law on protection from domestic violence".
 - **Reading**: 'hitne mjere zaštite' (čl. 13, 14) are urgent protection measures, 'zaštitne mjere' (čl. 23 to 28) protective measures. Čl. 45a, added by 84/19, counts six months from the entry into force of 'this Law'.
-- **Leads for MH-2904, read but not searched or decided**:
+- **Leads seen at extraction**, searched in MH-2904 (outcomes: `documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md`):
   - čl. 14 st. 4: an appeal against an urgent measure goes to a panel of the basic court that gave the decision; čl. 30 st. 2: against a protective measure to the district court;
   - čl. 14 st. 2: three days from the day the measure was *imposed*; čl. 30 st. 1: three days from delivery. The Zakon o prekršajima gives eight days from delivery (its čl. 204);
   - čl. 13 st. 1 'mogu se izreći' (urgent measures) beside čl. 24 to 28 'izriče se' and čl. 29 st. 1 'može' (protective measures): is the court bound once the conditions are met;
@@ -94,7 +94,7 @@ Acts: `rs/zakon-o-oruzju-i-municiji`
 - **References left behind by the amendments** (compared with 26/16 as first published; `refs` names the provision meant unless said otherwise, `conditions` says so): čl. 27 st. 2 (čl. 11 st. 5, now st. 7); čl. 54 st. 6, 7 and čl. 56 st. 1 (numbers of čl. 54 before 67/26);
   čl. 73 st. 1 tač. 11 and čl. 74 st. 1 tač. 10 (čl. 48 st. 2, now st. 4); čl. 74 st. 1 tač. 1 (čl. 12 st. 8, now st. 9); čl. 76 st. 1 tač. 1, 2 and 4 (čl. 9 st. 2, 11 st. 7, 40 st. 4: now st. 3, 8, 5). Čl. 19 st. 1 and čl. 61 st. 2 cite čl. 11 st. 3 tač. 6, which
   until 67/26 was the interests of security (now tač. 8, conduct); their `refs` stay as printed. Čl. 7 tač. 2 item 8 cites item 7 (repeating weapons), where item 6 has the semi-automatic ones.
-- **Leads for MH-2904, read but not searched or decided**:
+- **Leads seen at extraction**, searched in MH-2904 (outcomes: `documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md`):
   - čl. 70 st. 1 tač. 1, 7 and 8 and čl. 73 st. 1 tač. 6, 13 and 16 punish as misdemeanours acquiring, carrying, altering and trading without approval, which čl. 361 st. 1 and 4 of the Criminal Code makes offences;
   - čl. 78 st. 2 frees from liability whoever hands weapons in; čl. 361 of the Criminal Code has no such ground; čl. 78 st. 1 orders the handover of forbidden weapons 'odmah', čl. 77 st. 1 gives until 30 June 2027 for unregistered ones;
   - čl. 19 st. 4, 29 st. 6, 30 st. 6 and 32 st. 4 exclude an administrative dispute, čl. 21 st. 5, 54 st. 7, 55 st. 3 and 61 st. 6 allow it: compare čl. 16 of the RS Constitution, the Zakon o upravnim sporovima and U-80/23;
@@ -156,7 +156,7 @@ Acts: `rs/zakon-o-lovstvu`
   Criminal Code) are both given as big game; the law does not define the second.
 - **References that seem wrong, as printed** (the norm's `action` or `conditions` says so): čl. 87 st. 1 tač. 7 cites čl. 50 st. 7 for the rulebook of st. 8; čl. 84 st. 1 tač. 13 cites čl. 76 st. 7 for the duty to issue the gamekeeper's equipment, which is in st. 8;
   čl. 66 st. 4 and 7 have the road manager act 'u skladu sa st. 1. i 3', but st. 1 binds the hunting ground user.
-- **Leads for the candidate search (MH-2904), read but not searched or decided**:
+- **Leads seen at extraction**, searched in MH-2904 (outcomes: `documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md`):
   - čl. 66 st. 6 and 7: damage in traffic as a consequence of hunting is the user's alone, 'u kom slučaju nema odgovornosti' of the road manager (st. 6), or is shared 50/50 when the road manager did not mark the road (st. 7);
   - čl. 66 st. 4 and 8: with no hunt and a careful driver, the road manager who did not mark the road answers (st. 4), or RS and the user pay half each (st. 8, which has no exception); st. 10 makes the motorway manager answer in the case of st. 8;
   - čl. 82 with čl. 7 st. 7 to 9 (a criminal offence, čl. 392 of the Criminal Code) and čl. 83 st. 1 tač. 4 and 5 and čl. 85 tač. 4, 5 and 11 (a misdemeanour for hunting in the close season, čl. 17 st. 1 tač. 9; with means of mass destruction, tač. 2; on non-hunting areas, čl. 19 st. 2;
@@ -181,7 +181,7 @@ Acts: `rs/zakon-o-kulturnim-dobrima`
 
 - **Norms**: 463 on all 106 articles; every paragraph and list item has its own norm, no review record. Conventions: `corpus/conventions/environment.md` (MH-2901). The numbered sub-items '1.' inside items '1)' (čl. 18 st. 2, 34 st. 4, 38 st. 1) have no form of their own: the item's norm lists them all.
 - **References that fit their target badly, as printed**: čl. 93 st. 1 tač. 1 ('postupci uspostavljanja zaštite') cites čl. 35 st. 1, which is the duty to research, valorise and propose; čl. 93 st. 1 tač. 4 speaks of goods 'whose temporary export is permanently forbidden', čl. 71 of goods whose export would permanently impoverish the heritage; čl. 96 cites čl. 53 st. 1, a duty of the contractor.
-- **Leads for MH-2904, seen at extraction, not searched or decided**:
+- **Leads seen at extraction**, searched in MH-2904 (outcomes: `documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md`):
   - Against čl. 244 of the Criminal Code: st. 3 (unauthorised conservation, restoration or research works on a monument, or unauthorised excavation, where the monument is heavily damaged or destroyed) beside the consents and approvals of čl. 43, 45, 52 and 57 and the fines of čl. 94 st. 1 tač. 5 (with čl. 79 tač. 2) and čl. 98; st. 1 (appropriating excavated objects) beside čl. 53 st. 3 (finds are owned by Republika Srpska), 56 st. 5 and 96; st. 2 (destroying or damaging) beside čl. 94 st. 1 tač. 5. The Code says 'spomenik kulture', here only one kind of immovable cultural good (čl. 12 st. 1 tač. 1).
   - Čl. 68 st. 1 forbids permanent export of any cultural good; čl. 74 has the Institute approve permanent export of antiques and works of art, and čl. 75 lets čl. 68 to 73 be applied to such objects.
   - Čl. 68 st. 2 leaves out goods of exceptional significance, st. 3 does not. Čl. 69 st. 1 gives the approval to the Institute, st. 5 to its director on the commission's proposal.

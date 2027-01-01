@@ -1,0 +1,69 @@
+{
+  "id": "BIH-4066",
+  "title": "Damage done by temporarily protected game that has no closed season in Republika Srpska: the injured person has a right to compensation (Zakon o lovstvu čl. 63 st. 1), but no payer is named (čl. 63 st. 2, 3)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 63 st. 1",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "Правно или физичко лице коме је заштићена дивљач проузроковала штету (у даљем тексту: оштећени) има право на накнаду штете само ако је предузело мјере прописане овим законом за спречавање штете од дивљачи"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 63 st. 2",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "За штету коју учини ловостајем заштићена дивљач накнаду причињене штете плаћа корисник ловишта."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 63 st. 3",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "За штету коју учини дивљач за коју је прописана трајна забрана лова накнаду причињене штете плаћа субјекат који је прописао забрану."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 7 st. 2",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "дијели се на трајно заштићену, ловостајем заштићену и привремено заштићену дивљач"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 7 st. 5",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "Привремена заштита дивљачи може се одредити за врсте које су ловостајем заштићене или су у категорији незаштићене дивљачи, у случају значајног смањења њихове бројности и одрживости."
+    }
+  ],
+  "explanation": "Who: a farmer whose stock is killed by a wolf while the wolf, unprotected game by čl. 6 st. 4, is under temporary protection. Protected game has three kinds (čl. 7 st. 2), and st. 1 gives the right for damage by 'protected game'. St. 2 names the payer for game with a closed season, st. 3 for game under a permanent ban, st. 4 for the bear and the beaver; for temporary protection nobody is named. Doubts: (1) a species that has a closed season anyway and is then protected temporarily can stay under st. 2; the situation is therefore one of game otherwise unprotected. (2) 'Protected game' in st. 1 may mean only the species of čl. 6 st. 2 and 3, as čl. 7 st. 2 also says; then there is no right and no gap, but čl. 7 st. 5 makes unprotected species temporarily protected. (3) By the idea of st. 3 the body that ordered the ban would pay; st. 3 says 'permanent'. Nature protection adds to it: Zakon o zaštiti prirode čl. 90 st. 4 sends damage by strictly protected and protected wild species to the hunting law, which names a payer for game only. The kind has no proof predicate, so this stays a candidate. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
+  "explanation_bs": "Za štetu od privremeno zaštićene divljači (npr. vuka) oštećeni ima pravo na naknadu, a zakon ne kaže ko plaća.",
+  "found_in": "MH-2904",
+  "found_at": "2027-01-01",
+  "defect": {
+    "domain": "all damage by protected game for which čl. 63 st. 1 gives a right to compensation",
+    "domain_norm": 1,
+    "situation": "The wolf, unprotected game, is put under temporary protection under čl. 7 st. 5. A wolf kills sheep whose owner took every measure of čl. 62. St. 2, 3 and 4 do not cover it.",
+    "searched": [
+      "Zakon o lovstvu čl. 6-11, 60-67 and 71 (all articles of the law were read)",
+      "Zakon o zaštiti prirode čl. 90"
+    ],
+    "not_discretion": "St. 2 to 4 name the payer for each other kind of protected game; no body is given the choice of a payer, and the agreement of čl. 65 st. 1 is made with the \"body responsible for compensation\", which must already be known."
+  }
+}

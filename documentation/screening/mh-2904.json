@@ -1,0 +1,533 @@
+{
+ "issue": "MH-2904",
+ "kind": "sweep",
+ "title": "RS laws on domestic violence, cultural goods, nature, weapons and hunting, each within itself and against the RS Krivični zakonik čl. 190, 244, 361, 375, 379, 392",
+ "date": "2027-01-01",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-zastiti-od-nasilja-u-porodici",
+   "fingerprint": "90eb3b84d1146a90e5723bcdf27e3247fc05323bc2d23ac9e7e3e16a4902b558",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-kulturnim-dobrima",
+   "fingerprint": "00ace5afe3977b8234b311d6945272b871afa8d07b713c96f48ab3c963068a2f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-oruzju-i-municiji",
+   "fingerprint": "aac22ca2c8c6b6dfbe03052694e2d7d009e6160730f74cc06f0eed9d9a577e00",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-zastiti-prirode",
+   "fingerprint": "a55d015cb71f4b5d48008e68fea949af0695e4a0b976fa30a336835dd9e93c57",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-lovstvu",
+   "fingerprint": "6baac8e720c1ff04f5b2d4f2aaee88a33f4e3304c756e675bdac2d77d970bd4e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/krivicni-zakonik-republike-srpske",
+   "fingerprint": "33c177496e327519b90719509a6aecdbf7416ea7ed0894b4f9dfa5b638c1aa95",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "H čl. 1–90 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-lovstvu"
+    ],
+    "note": "Read whole within itself and against the nature law; pairs dropped with reasons in the leads file.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4061",
+     "BIH-4062",
+     "BIH-4063"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "W čl. 1–82 with 64a, 64b, 66a (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-oruzju-i-municiji"
+    ],
+    "note": "Read whole within itself.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4067",
+     "BIH-4068",
+     "BIH-4069"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "N čl. 1–116 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-zastiti-prirode"
+    ],
+    "note": "Read whole within itself and against the hunting law. BIH-4073 is a question of competence.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4072",
+     "BIH-4073",
+     "BIH-4074"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "DV čl. 1–48 with 12a, 21a, 23a, 42a, 43a, 45a (all)",
+     "CG čl. 1–106 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-zastiti-od-nasilja-u-porodici",
+     "rs/zakon-o-kulturnim-dobrima"
+    ],
+    "note": "Read whole within themselves; pairs dropped with reasons in the leads file.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KZ čl. 190, 244, 361, 375, 379, 392",
+     "W čl. 70–78",
+     "N čl. 83, 106, 107",
+     "CG čl. 79, 94–98",
+     "H čl. 7, 57, 82–85",
+     "DV čl. 6, 7, 43"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-zastiti-od-nasilja-u-porodici",
+     "rs/zakon-o-kulturnim-dobrima",
+     "rs/zakon-o-oruzju-i-municiji",
+     "rs/zakon-o-zastiti-prirode",
+     "rs/zakon-o-lovstvu",
+     "rs/krivicni-zakonik-republike-srpske"
+    ],
+    "note": "The five laws against the six articles. Zakon o prekršajima čl. 8 st. 3 and 4 order a misdemeanour and an offence for one act, so the fine and the sentence do not both bind; the amnesty of W čl. 78 has effect under KZ čl. 100."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "DV čl. 1–48 with 12a, 21a, 23a, 42a, 43a, 45a (all)",
+     "CG čl. 1–106 (all)",
+     "W čl. 1–82 with 64a, 64b, 66a (all)",
+     "N čl. 1–116 (all)",
+     "H čl. 1–90 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-zastiti-od-nasilja-u-porodici",
+     "rs/zakon-o-kulturnim-dobrima",
+     "rs/zakon-o-oruzju-i-municiji",
+     "rs/zakon-o-zastiti-prirode",
+     "rs/zakon-o-lovstvu"
+    ],
+    "note": "Cases were sorted by hand: the road damage of H čl. 66 (hunt, careful driver, marked road, motorway), which gave BIH-4061 to 4063, the seizures of W čl. 54 and 55, the zones of N čl. 59. No schedule was written, so there is no machine search to rest on.",
+    "whole_act": true
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KZ čl. 190, 244, 361, 375, 379, 392"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/krivicni-zakonik-republike-srpske"
+    ],
+    "note": "The Code against the five laws joins two acts; a schedule takes one. Compared by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "DV čl. 1–48 with 12a, 21a, 23a, 42a, 43a, 45a (all)",
+     "CG čl. 1–106 (all)",
+     "W čl. 1–82 with 64a, 64b, 66a (all)",
+     "N čl. 1–116 (all)",
+     "H čl. 1–90 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-zastiti-od-nasilja-u-porodici",
+     "rs/zakon-o-kulturnim-dobrima",
+     "rs/zakon-o-oruzju-i-municiji",
+     "rs/zakon-o-zastiti-prirode",
+     "rs/zakon-o-lovstvu"
+    ],
+    "note": "No schedule was written. Compared by hand: altitude shares (H čl. 26) and energy, speed and calibre of air weapons (W čl. 7), which gave the gaps BIH-4065 and 4071; ten weapons (W čl. 33 / 6 tač. 51), 450 N, ranges of fines, periods, ages and areas.",
+    "whole_act": true
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KZ čl. 190, 244, 361, 375, 379, 392"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/krivicni-zakonik-republike-srpske"
+    ],
+    "note": "The ranges of penalty stand in two acts; a schedule takes one. Compared by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "DV čl. 1–48 with 12a, 21a, 23a, 42a, 43a, 45a (all)",
+     "CG čl. 1–106 (all)",
+     "W čl. 1–82 with 64a, 64b, 66a (all)",
+     "N čl. 1–116 (all)",
+     "H čl. 1–90 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-zastiti-od-nasilja-u-porodici",
+     "rs/zakon-o-kulturnim-dobrima",
+     "rs/zakon-o-oruzju-i-municiji",
+     "rs/zakon-o-zastiti-prirode",
+     "rs/zakon-o-lovstvu"
+    ],
+    "note": "Every condition read; each has a case. W čl. 70 st. 1 tač. 26 and čl. 75 rest on a date that has passed (31 December 2018) and still punish who missed it. Wrong references are mechanical.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KZ čl. 190, 244, 361, 375, 379, 392"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/krivicni-zakonik-republike-srpske"
+    ],
+    "note": "Each of the six articles has a case under the five laws."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "W čl. 1–82 with 64a, 64b, 66a (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-oruzju-i-municiji"
+    ],
+    "note": "The heir of čl. 52 st. 1; weak.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4070"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "DV čl. 1–48 with 12a, 21a, 23a, 42a, 43a, 45a (all)",
+     "CG čl. 1–106 (all)",
+     "N čl. 1–116 (all)",
+     "H čl. 1–90 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-zastiti-od-nasilja-u-porodici",
+     "rs/zakon-o-kulturnim-dobrima",
+     "rs/zakon-o-zastiti-prirode",
+     "rs/zakon-o-lovstvu"
+    ],
+    "note": "Every duty and period read; each can be met (H čl. 46, DV čl. 33 in the leads file).",
+    "whole_act": true
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KZ čl. 190, 244, 361, 375, 379, 392"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/krivicni-zakonik-republike-srpske"
+    ],
+    "note": "The six articles lay down offences, no duty to act."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "DV čl. 1–48 with 12a, 21a, 23a, 42a, 43a, 45a (all)",
+     "CG čl. 1–106 (all)",
+     "W čl. 1–82 with 64a, 64b, 66a (all)",
+     "N čl. 1–116 (all)",
+     "H čl. 1–90 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-zastiti-od-nasilja-u-porodici",
+     "rs/zakon-o-kulturnim-dobrima",
+     "rs/zakon-o-oruzju-i-municiji",
+     "rs/zakon-o-zastiti-prirode",
+     "rs/zakon-o-lovstvu"
+    ],
+    "note": "No term is defined twice in any of the five. Circles reported by the tool were read: each is a use of the term in its own description, with one evident meaning (H dozvola za lov and divljač visokog lova; N alohtona and invazivna alohtona vrsta; W nadležni organ and the kinds of firearm). Disabled and trophy weapons, and short and long barrels, are in the leads file.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-zastiti-od-nasilja-u-porodici",
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-kulturnim-dobrima",
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-oruzju-i-municiji",
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-zastiti-prirode",
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-lovstvu"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KZ čl. 190, 244, 361, 375, 379, 392"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/krivicni-zakonik-republike-srpske"
+    ],
+    "note": "Čl. 190 st. 6 defines family members for its own offence. 'Spomenik kulture' in čl. 244 is not defined; an open term.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/krivicni-zakonik-republike-srpske"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "H čl. 1–90 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-lovstvu"
+    ],
+    "note": "Documents for five species, type of ground, payer for temporarily protected game.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4064",
+     "BIH-4065",
+     "BIH-4066"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "W čl. 1–82 with 64a, 64b, 66a (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-oruzju-i-municiji"
+    ],
+    "note": "Air weapons between the categories.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4071"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "DV čl. 1–48 with 12a, 21a, 23a, 42a, 43a, 45a (all)",
+     "CG čl. 1–106 (all)",
+     "N čl. 1–116 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-zastiti-od-nasilja-u-porodici",
+     "rs/zakon-o-kulturnim-dobrima",
+     "rs/zakon-o-zastiti-prirode"
+    ],
+    "note": "Domains stated by the laws themselves were read: measures of protection, categories of goods and who proclaims them, categories and zones of protected areas. The silences named at extraction are in the leads file or in corpus/notes.",
+    "whole_act": true
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KZ čl. 190, 244, 361, 375, 379, 392"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/krivicni-zakonik-republike-srpske"
+    ],
+    "note": "What is not laid down as an offence is not punished; no domain to fill."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "DV čl. 1–48 with 12a, 21a, 23a, 42a, 43a, 45a (all)",
+     "CG čl. 1–106 (all)",
+     "W čl. 1–82 with 64a, 64b, 66a (all)",
+     "N čl. 1–116 (all)",
+     "H čl. 1–90 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-zastiti-od-nasilja-u-porodici",
+     "rs/zakon-o-kulturnim-dobrima",
+     "rs/zakon-o-oruzju-i-municiji",
+     "rs/zakon-o-zastiti-prirode",
+     "rs/zakon-o-lovstvu"
+    ],
+    "note": "Current versions. The date of each rule compared is in the leads file where it decides the pair (W čl. 33 / 6 tač. 51; DV čl. 42 st. 4). Transitional articles read.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KZ čl. 190, 244, 361, 375, 379, 392"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/krivicni-zakonik-republike-srpske"
+    ],
+    "note": "In force since 18 July 2017 with amendments to 78/26; the hunting, nature and cultural goods laws are later."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "DV čl. 1–48 with 12a, 21a, 23a, 42a, 43a, 45a (all)",
+     "CG čl. 1–106 (all)",
+     "W čl. 1–82 with 64a, 64b, 66a (all)",
+     "N čl. 1–116 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-zastiti-od-nasilja-u-porodici",
+     "rs/zakon-o-kulturnim-dobrima",
+     "rs/zakon-o-oruzju-i-municiji",
+     "rs/zakon-o-zastiti-prirode"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "H čl. 63 st. 4, čl. 66 st. 7, 8"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/zakon-o-lovstvu"
+    ],
+    "note": "The shares of damage (50/50; 50/25/25) each add up to the whole; added by hand, no schedule.",
+    "whole_act": true
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KZ čl. 190, 244, 361, 375, 379, 392"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md"
+    ],
+    "acts": [
+     "rs/krivicni-zakonik-republike-srpske"
+    ],
+    "note": "No duties on parts of one whole."
+   }
+  ]
+ }
+}

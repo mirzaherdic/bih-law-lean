@@ -1,0 +1,32 @@
+{
+  "id": "BIH-4063",
+  "title": "Vehicle hits game on a motorway in Republika Srpska because of a hunt, the driver being careful: the road manager is not liable (Zakon o lovstvu čl. 66 st. 6) vs the motorway manager is liable (čl. 66 st. 10)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 66 st. 6",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "Корисник ловишта је дужан надокнадити штету уколико се утврди да је штета настала као посљедица спровођења лова и узнемиравања дивљачи, у ком случају нема одговорности возача моторног возила и управљача јавног пута."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 66 st. 10",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "За штету насталу налетом моторног возила на дивљач на ауто-путу, уколико се утврди да је возач управљао моторним возилом у складу са прописима којима је уређена безбједност саобраћаја на путевима и постојећим саобраћајним знацима, одговоран је управљач ауто-пута."
+    }
+  ],
+  "explanation": "Who: the manager of a motorway. Witness: a hunt beside the motorway drives game onto it, and a driver who keeps every traffic rule hits it. St. 6: the user pays, and the manager of the public road is not liable. St. 10: the motorway manager is liable. Priority: one act of one date. St. 6 asks for a hunt on any public road, st. 10 for a motorway and a careful driver with or without a hunt, so the conditions cross. Doubts: (1) the strongest: st. 10 repeats the words of st. 8 on the careful driver and may be only the motorway's version of st. 8, for accidents without a hunt; then st. 6 alone applies. St. 8 says 'a korisnik lovišta nije sprovodio lov', st. 10 leaves that out. (2) The opposite reading, that a fenced motorway answers for every animal on it, makes st. 10 the special rule. (3) A motorway manager may be thought not to be an 'upravljač javnog puta'; a motorway is a public road. The pair st. 8 and 10 is not claimed: there st. 10 is the rule for motorways. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
+  "explanation_bs": "Lov istjera divljač na auto-put: po st. 6 nema odgovornosti upravljača puta, po st. 10 odgovara upravljač auto-puta.",
+  "found_in": "MH-2904",
+  "found_at": "2027-01-01"
+}

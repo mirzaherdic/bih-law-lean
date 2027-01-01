@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1766** (cross-checked: **1766**) · Candidates: **1105** · Rejected: **877**
+Certified: **1766** (cross-checked: **1766**) · Candidates: **1119** · Rejected: **877**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -41205,6 +41205,203 @@ Who: a doctor in Županija Posavska. The competent chamber, outside any court ca
 - **Federation of BiH**, Zakon o pravima, obavezama i odgovornostima pacijenata, čl. 28 st. 4 (Službene novine Federacije BiH 40/10) [source](https://uip-zzh.com/files/zakoni/2305/40-10.pdf)
   > Dužnosti čuvanja tajnosti podataka, fizička lica iz st. 1. i 2. ovog člana, mogu biti oslobođeni samo na osnovu pisanog ili drugog jasno i nedvosmisleno izrečenog pristanka pacijenta ili u slučajevima predviđenim propisima o krivičnom postupku Federacije Bosne i Hercegovine, kao i propisima o parničnom postupku.
 
+### BIH-4061 · Vehicle hits game in Republika Srpska with no hunt under way, a careful driver and a road manager who did not put up the signs: the road manager is liable (Zakon o lovstvu čl. 66 st. 4) vs the Republic and the hunting ground user pay 50% each (čl. 66 st. 8)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the manager of a public road, the Republic and the user of the hunting ground. Witness: the user told the road manager of a crossing point and asked for signs, none were put up, and no hunt took place; a driver who keeps every traffic rule hits a deer. St. 4 makes the road manager liable for the damage. St. 8 has the same damage paid by the Republic and the user, half each, the whole of it. The damage is paid once, so both cannot be carried out. Priority: one act of one date. St. 4 asks that the road manager failed and says nothing of the driver; st. 8 asks that the driver was careful and says nothing of the road manager. Each covers cases the other does not (a careless driver; a marked road), so neither is the special rule. Doubts: (1) st. 8 may be meant only for the case where nobody is at fault, so that st. 4 goes first; the text has no such words, although st. 7 shows that the law names the road manager's failure where it wants it to count. (2) St. 4 cites st. 1, a duty of the user and not of the road manager; its reference to st. 3 is enough. (3) On a motorway st. 10 applies as well; the witness is on another public road. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.
+
+- **Republika Srpska**, Закон о ловству, čl. 66 st. 4 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > Уколико управљач јавног пута не поступи у складу са ст. 1. и 3. овог члана, одговоран је за причињену штету у случају да штета није настала као посљедица спровођења лова и узнемиравања дивљачи.
+- **Republika Srpska**, Закон о ловству, čl. 66 st. 8 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > Уколико се утврди да је возач управљао моторним возилом у складу са прописима којима је уређена безбједност саобраћаја на путевима и постојећим саобраћајним знацима, а корисник ловишта није спроводио лов, насталу штету плаћа Република из буџета у висини 50% и корисник ловишта у висини 50% процјене штете.
+- **Republika Srpska**, Закон о ловству, čl. 66 st. 3 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > обавезан је да критично подручје обиљежи одговарајућом саобраћајном сигнализацијом
+
+### BIH-4062 · Driver who breaks the traffic rules and hits game driven onto the road by a hunt in Republika Srpska: the driver is liable (Zakon o lovstvu čl. 66 st. 5) vs the hunting ground user pays and the driver is not liable (čl. 66 st. 6)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the driver. Witness: a hunt drives a wild boar onto the road, and a driver going faster than the signs allow hits it; the damage is found to be a consequence of the hunt. St. 5 makes the driver liable because of the speeding. St. 6 makes the user pay and says that in this case the driver is not liable. Priority: one act of one date. St. 5 covers speeding with no hunt, st. 6 a hunt with a careful driver, so the conditions cross and neither is the special rule. St. 9 treats both as cases of the same accident report. Doubts: (1) the speeding may break the causal link, so that the damage is no longer 'a consequence of the hunt'; the witness takes both causes as found, which st. 5 and 6 allow. (2) The general rules on shared fault in the law on obligations might divide the damage, but st. 6 excludes the driver's liability in words. Between st. 6 and 7 (the road manager) the second is the narrower, so that pair is not claimed. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.
+
+- **Republika Srpska**, Закон о ловству, čl. 66 st. 5 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > За штету насталу налетом моторног возила на дивљач одговоран је возач уколико се утврди да је управљао моторним возилом супротно одредбама прописа којима је уређена безбједност саобраћаја на путевима и постојећим саобраћајним знацима на дијелу пута на коме је настала штета.
+- **Republika Srpska**, Закон о ловству, čl. 66 st. 6 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > Корисник ловишта је дужан надокнадити штету уколико се утврди да је штета настала као посљедица спровођења лова и узнемиравања дивљачи, у ком случају нема одговорности возача моторног возила и управљача јавног пута.
+
+### BIH-4064 · Edible dormouse, raccoon dog, muskrat, mongoose and coypu in Republika Srpska: game under Zakon o lovstvu čl. 5, but neither big nor small game (čl. 4 tač. 1, 2), so no document for hunting them is laid down (čl. 50 st. 4)
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: a hunter and the user of the hunting ground. The law counts the five mammals as game (čl. 5) and expects them to be hunted: the dormouse is protected only by a closed season (čl. 9 st. 2) and may be trapped (čl. 17 st. 7 tač. 6), the other four are unprotected game (čl. 6 st. 4). Čl. 50 st. 4 gives a document for big game and another for small game. The lists of čl. 4 are closed and name none of the five; of the mammals of čl. 5 only the otter, the lynx and the squirrel are missing besides them, and those may never be hunted (čl. 8). It matters because hunting contrary to čl. 50 st. 4 is fined (čl. 85 st. 1 tač. 11) and hunting without the permit needed for the species is an offence (Krivični zakonik čl. 392 st. 5). Doubts: (1) whatever is not big game may be meant as small game; the definition is a list, not a remainder. (2) The rulebook of čl. 50 st. 8 may name the species; it was not found in corpus/. The kind has no proof predicate, so this stays a candidate. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.
+
+- Intended domain: all hunting of game species of čl. 5 that may be hunted
+- declared in: Закон о ловству, čl. 50 st. 4
+- Situation with no applicable outcome: In the open season a hunter wants to hunt a dormouse, or at any time a raccoon dog. Neither is on the list of big game or of small game, so čl. 50 st. 4 names neither the hunting permit nor the hunting card.
+- Provisions read: Zakon o lovstvu čl. 1-90 (all articles; the documents for hunting stand in čl. 4 tač. 3 and 13, čl. 50 st. 4 and 8, čl. 84 st. 1 tač. 9, čl. 87); Krivični zakonik čl. 392
+- Why not silence or a discretion: Čl. 50 st. 4 lays down a document for each of the two classes and leaves no choice; the rulebook of st. 8 is on the form, content, issue and validity of the two documents, not on the species.
+
+- **Republika Srpska**, Закон о ловству, čl. 50 st. 4 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > Лов дивљачи високог лова врши се на основу дозволе за лов, а лов дивљачи ниског лова врши се на основу ловне карте коју издаје корисник ловишта.
+- **Republika Srpska**, Закон о ловству, čl. 4 tač. 1 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > дивљач високог лова су: мрки медвјед, обични јелен, јелен лопатар, дивокоза, срна, муфлон, вук, дивља свиња и мужјак великог тетријеба
+- **Republika Srpska**, Закон о ловству, čl. 4 tač. 2 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > дивљач ниског лова су: зец, шакал, лисица, дивља мачка, јазавац, куна златица и бјелица, твор, дабар, велика и мала ласица, те све ловостајем заштићене (осим мужјака великог тетријеба) и незаштићене врсте ловних птица
+- **Republika Srpska**, Закон о ловству, čl. 5 st. 1 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > велики пух (Glis glis L.)
+- **Republika Srpska**, Закон о ловству, čl. 5 st. 1 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > бизамски пацов (Ondatra zibethicus L.), мунгос (Herpestes auropunctatus Hodg.) и нутрија (Myocastor coypus Mol.)
+- **Republika Srpska**, Закон о ловству, čl. 17 st. 7 tač. 6 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > ловити пуха помоћу пухоловки (шкрињица)
+
+### BIH-4065 · Hunting ground in Republika Srpska without 70% of its area in one altitude band: neither lowland, hill nor mountain (Zakon o lovstvu čl. 26), so it has no minimum area (čl. 27 st. 2)
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+As BIH-2767 in the FBiH law, with a higher share (70% instead of more than 50%) and with an effect: čl. 27 st. 2 fixes the minimum area by the type. Who: the body that sets up a hunting ground. Witness: 4,000 ha, 60% below 400 m and 40% between 400 and 1,000 m. It is of no type, so neither 3,000 nor 5,000 ha is asked of it. Čl. 27 st. 3 has another measure only for special and commercial grounds, so a sports and recreation ground is left without one. Doubts: (1) čl. 27 st. 1 describes the minimum area in general terms (a whole with the basic conditions for the game) and may serve where st. 2 gives no number. (2) St. 4 says '70%' where st. 2 and 3 say 'at least 70%'; read by the letter a ground with 80% above 1,000 m would not be mountain either, a slip. The kind has no proof predicate, so this stays a candidate. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.
+
+- Intended domain: all sports and recreation hunting grounds, sorted by altitude to fix their minimum area
+- declared in: Закон о ловству, čl. 27 st. 2
+- Situation with no applicable outcome: A sports and recreation ground of 4,000 ha: 2,400 ha below 400 m, 1,600 ha between 400 and 1,000 m. No band holds 70% of the area.
+- Provisions read: Zakon o lovstvu čl. 1-90 (all articles; the types are named only in čl. 26 and 27)
+- Why not silence or a discretion: Čl. 26 fixes each type by a number and čl. 27 st. 2 each area by the type; no body is given a choice, and there is no rule for the largest share.
+
+- **Republika Srpska**, Закон о ловству, čl. 27 st. 2 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > Минимална површина низијског ловишта је 3.000 хектара, брдског ловишта 5.000 хектара и планинског ловишта 8.000 хектара.
+- **Republika Srpska**, Закон о ловству, čl. 26 st. 1 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > С обзиром на надморску висину, ловишта могу бити низијска, брдска и планинска.
+- **Republika Srpska**, Закон о ловству, čl. 26 st. 2 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > Низијско ловиште је ловиште коме је најмање 70% површине испод 400 метара надморске висине.
+- **Republika Srpska**, Закон о ловству, čl. 26 st. 3 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > Брдско ловиште је ловиште коме је најмање 70% површине ловишта између 400 метара и 1.000 метара надморске висине.
+- **Republika Srpska**, Закон о ловству, čl. 26 st. 4 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > Планинско ловиште је ловиште коме је 70% површине изнад 1.000 метара надморске висине.
+
+### BIH-4066 · Damage done by temporarily protected game that has no closed season in Republika Srpska: the injured person has a right to compensation (Zakon o lovstvu čl. 63 st. 1), but no payer is named (čl. 63 st. 2, 3)
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: a farmer whose stock is killed by a wolf while the wolf, unprotected game by čl. 6 st. 4, is under temporary protection. Protected game has three kinds (čl. 7 st. 2), and st. 1 gives the right for damage by 'protected game'. St. 2 names the payer for game with a closed season, st. 3 for game under a permanent ban, st. 4 for the bear and the beaver; for temporary protection nobody is named. Doubts: (1) a species that has a closed season anyway and is then protected temporarily can stay under st. 2; the situation is therefore one of game otherwise unprotected. (2) 'Protected game' in st. 1 may mean only the species of čl. 6 st. 2 and 3, as čl. 7 st. 2 also says; then there is no right and no gap, but čl. 7 st. 5 makes unprotected species temporarily protected. (3) By the idea of st. 3 the body that ordered the ban would pay; st. 3 says 'permanent'. Nature protection adds to it: Zakon o zaštiti prirode čl. 90 st. 4 sends damage by strictly protected and protected wild species to the hunting law, which names a payer for game only. The kind has no proof predicate, so this stays a candidate. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.
+
+- Intended domain: all damage by protected game for which čl. 63 st. 1 gives a right to compensation
+- declared in: Закон о ловству, čl. 63 st. 1
+- Situation with no applicable outcome: The wolf, unprotected game, is put under temporary protection under čl. 7 st. 5. A wolf kills sheep whose owner took every measure of čl. 62. St. 2, 3 and 4 do not cover it.
+- Provisions read: Zakon o lovstvu čl. 6-11, 60-67 and 71 (all articles of the law were read); Zakon o zaštiti prirode čl. 90
+- Why not silence or a discretion: St. 2 to 4 name the payer for each other kind of protected game; no body is given the choice of a payer, and the agreement of čl. 65 st. 1 is made with the "body responsible for compensation", which must already be known.
+
+- **Republika Srpska**, Закон о ловству, čl. 63 st. 1 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > Правно или физичко лице коме је заштићена дивљач проузроковала штету (у даљем тексту: оштећени) има право на накнаду штете само ако је предузело мјере прописане овим законом за спречавање штете од дивљачи
+- **Republika Srpska**, Закон о ловству, čl. 63 st. 2 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > За штету коју учини ловостајем заштићена дивљач накнаду причињене штете плаћа корисник ловишта.
+- **Republika Srpska**, Закон о ловству, čl. 63 st. 3 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > За штету коју учини дивљач за коју је прописана трајна забрана лова накнаду причињене штете плаћа субјекат који је прописао забрану.
+- **Republika Srpska**, Закон о ловству, čl. 7 st. 2 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > дијели се на трајно заштићену, ловостајем заштићену и привремено заштићену дивљач
+- **Republika Srpska**, Закон о ловству, čl. 7 st. 5 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > Привремена заштита дивљачи може се одредити за врсте које су ловостајем заштићене или су у категорији незаштићене дивљачи, у случају значајног смањења њихове бројности и одрживости.
+
+### BIH-4067 · Shooting organisation in Republika Srpska that issues no document to a person carrying a sports weapon: fine of 10.000–15.000 KM (Zakon o oružju i municiji čl. 73 st. 1 tač. 12) vs 5.000–10.000 KM (čl. 74 st. 1 tač. 10)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the court that fines a shooting organisation. Witness: the organisation lends a member a sports rifle to take to the range and issues no document. Both items punish the breach of the same rule, čl. 49 st. 2, by the same act. Under čl. 73 a fine of 12.000 KM may be imposed and one of 6.000 KM may not; under čl. 74 the other way round. The ranges meet only at 10.000 KM. Čl. 73 also carries a ban on activity (st. 4) and 2.000 to 3.000 KM for the responsible person (st. 3), čl. 74 none and 1.000 to 3.000 KM (st. 2). Priority: both items stand since 26/16. Doubts: (1) the strongest: 'do strelišta' may make čl. 74 the narrower rule (carrying to a range) beside čl. 73 (any carrying), so that it prevails for the witness; against it, čl. 49 st. 2 knows only one document, and čl. 74 also covers hunting associations. (2) 'Isprava' and 'potvrda' may be two papers; both items cite the one paragraph that lays down one. (3) The court can pick 10.000 KM and honour both; the permission to fix another amount still collides. The like pair for hunting weapons (čl. 73 st. 1 tač. 11 and čl. 74 st. 1 tač. 10, both with čl. 48 st. 2, since 67/26 st. 4) is weaker, because tač. 11 joins the missing paper with the missing records, and is not claimed. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.
+
+- **Republika Srpska**, Закон о оружју и муницији, čl. 73 st. 1 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > Новчаном казном од 10.000 КМ до 15.000 КМ казниће се за прекршај правно лице ако:
+- **Republika Srpska**, Закон о оружју и муницији, čl. 73 st. 1 tač. 12 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > стрељачка организација не изда исправу лицу које преноси спортско оружје (члан 49. став 2)
+- **Republika Srpska**, Закон о оружју и муницији, čl. 74 st. 1 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > Новчаном казном од 5.000 до 10.000 КМ казниће се за прекршај правно лице ако:
+- **Republika Srpska**, Закон о оружју и муницији, čl. 74 st. 1 tač. 10 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > стрељачка организација или ловачко удружење не изда потврду за ношење оружја до стрелишта (члан 48. став 2. и члан 49. став 2)
+- **Republika Srpska**, Закон о оружју и муницији, čl. 49 st. 2 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > Лицу које користи спортско оружје стрељачка организација издаје исправу.
+
+### BIH-4068 · Weapon owner in Republika Srpska who commits a minor misdemeanour under the weapons law, such as not reporting a change of residence: the police must seize weapon and papers (Zakon o oružju i municiji čl. 54 st. 1 tač. 8) vs they may (čl. 54 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the police department. Witness: a hunter moves and does not report the new residence within 15 days (čl. 39), a misdemeanour under čl. 72 st. 1 tač. 5. Čl. 54 st. 1 tač. 8 orders the seizure from whoever does not act under 'other provisions of this law'. St. 3 leaves it to the department ('može') for whoever committed 'a misdemeanour laid down by this law'. Čl. 72 st. 2 fits the milder rule: for this item the court does not order seizure as a protective measure. Priority: both were written by 58/19 čl. 7. Tač. 8 covers breaches that no penal article names, and st. 3 covers breaches already in tač. 1 to 7 and misdemeanours of other laws, so the conditions cross. Doubts: (1) st. 3, for misdemeanours, may be taken as special to tač. 8, for breaches; then tač. 8 is left with breaches that nobody fines. (2) Tač. 8 is so wide that it may be read as covering only breaches of the conditions for holding a weapon, like tač. 1 to 7; the text says 'other provisions'. (3) St. 3 may ask for a misdemeanour already found by a court; the witness is then one who has been fined. Čl. 54 st. 2 (use of a weapon or a threat, 'će') against st. 3 is general and special and not claimed. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.
+
+- **Republika Srpska**, Закон о оружју и муницији, čl. 54 st. 1 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20190921032307id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20IZMJENAMA%20I%20DOPUNAMA%20ZAKONA%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2058.19).pdf)
+  > Надлежна полицијска управа ће одузети оружје, муницију и исправе о оружју физичком лицу:
+- **Republika Srpska**, Закон о оружју и муницији, čl. 54 st. 1 tač. 8 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20190921032307id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20IZMJENAMA%20I%20DOPUNAMA%20ZAKONA%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2058.19).pdf)
+  > ако не поступа у складу са другим одредбама овог закона
+- **Republika Srpska**, Закон о оружју и муницији, čl. 54 st. 3 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20190921032307id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20IZMJENAMA%20I%20DOPUNAMA%20ZAKONA%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2058.19).pdf)
+  > Надлежна полицијска управа може одузети оружје, муницију и исправе о оружју физичком лицу које је учинило прекршај против јавног реда и мира са обиљежјем насиља, прекршај прописан овим законом или прекршај са обиљежјима насиља прописан другим законом.
+- **Republika Srpska**, Закон о оружју и муницији, čl. 72 st. 1 tač. 5 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > у прописаном року не пријави промјену пребивалишта (члан 39)
+
+### BIH-4069 · Weapon seized from a legal person or entrepreneur in Republika Srpska: it becomes property of the Republic six months after the temporary seizure if no buyer is found (Zakon o oružju i municiji čl. 55 st. 4) vs the owner has six months from the final decision to find one (čl. 56 st. 1, 3)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: a security company whose weapons were seized, and the body that keeps them. Witness: temporary seizure on 1 January; the decision of čl. 55 st. 1 is final on 1 June after an appeal; on 1 September the company has found a buyer. By čl. 55 st. 4 the weapons have been the Republic's since 1 July. By čl. 56, which names the decision of čl. 55 st. 1 in words, the company may sell until 1 December, and only then does the weapon pass to the Republic. Priority: both rules stand since 26/16. Čl. 55 st. 4 is only for legal persons and entrepreneurs but also for a temporary seizure no decision follows; čl. 56 is for natural persons as well but only after a final decision. The conditions cross. Doubts: (1) 'privremeno oduzimanje' in čl. 55 st. 4 may be a loose name for the seizure of st. 1 itself; the two six months then still begin on different days (seizure and finality). (2) Čl. 55 st. 4 may be read as special for legal persons; but čl. 56 st. 1 makes the decision itself tell them that they have six months from finality. (3) An appeal by a legal person is not said to have no suspensive effect, so the temporary seizure is the only one before finality. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.
+
+- **Republika Srpska**, Закон о оружју и муницији, čl. 55 st. 4 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > Уколико правно лице или предузетник у року од шест мјесеци привременог одузимања не нађе купца, оружје постаје власништво Републике Српске.
+- **Republika Srpska**, Закон о оружју и муницији, čl. 56 st. 1 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > Рјешење из члана 54. ст. 5. и 6. и члана 55. став 1. овог закона садржи и поуку власнику да у року од шест мјесеци по правоснажности рјешења сам нађе купца или га прода посредством овлашћеног продавца.
+- **Republika Srpska**, Закон о оружју и муницији, čl. 56 st. 3 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > Ако власник одузетог оружја и муниције не поступи у складу са ставом 1. овог члана, оружје и муниција постају власништво Републике Српске.
+- **Republika Srpska**, Закон о оружју и муницији, čl. 55 st. 1 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > Оружје, муницију и исправе о оружју одузеће надлежна полицијска управа правном лицу и предузетнику уколико утврди да су престали разлози за држање оружја прописани овим законом
+
+### BIH-4071 · Air rifle of 4,5 mm with 16 J and 280 m/s, and weak air pistol of 5,5 mm, in Republika Srpska: in neither category C nor D (Zakon o oružju i municiji čl. 7 tač. 3 item 7, tač. 4 item 1), so neither report nor free holding is laid down
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: the owner of an air weapon. Category C (reported within eight days, from the age of 21, čl. 34) takes an air weapon of 10,5 J or more or 200 m/s or more 'i kalibra većeg od 4,5 mm'; category D (free from the age of 14, čl. 35) one below 10,5 J or below 200 m/s 'i kalibra maksimalno 4,5 mm'. If the calibre is asked in every case, a common 4,5 mm rifle with 16 J and 280 m/s is not C (calibre) and not D (energy and speed), and a 5,5 mm pistol with 5 J and 120 m/s is not D (calibre) and not C. Category A takes the rest only of firearms (tač. 1 item 10), and an air weapon is not one (čl. 6 tač. 1, 12). Doubts: (1) the grammar: the calibre may belong only to the speed ('energy, or speed and calibre'). Then the strong 4,5 mm rifle is C by its energy and the weak 5,5 mm pistol D by its energy, and the gap closes; but a 4,5 mm weapon with 11 J and 150 m/s is then in both categories, and čl. 34 st. 2 orders a report that čl. 35 says is not needed. That is the defect of BIH-2787 and BIH-2924 in two cantonal laws. One of the two defects exists on either reading. (2) A bylaw or the practice of the Ministry may settle it; none was found in corpus/. The kind has no proof predicate, so this stays a candidate. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.
+
+- Intended domain: all weapons in the sense of the law, air weapons among them
+- declared in: Закон о оружју и муницији, čl. 7
+- Situation with no applicable outcome: An air rifle of calibre 4,5 mm with a muzzle energy of 16 J and a muzzle speed of 280 m/s. C asks for a calibre over 4,5 mm; D for less than 10,5 J or less than 200 m/s.
+- Provisions read: Zakon o oružju i municiji čl. 1-78 with 64a and 66a (all articles; air weapons stand in čl. 6 tač. 11, 12 and 48 and čl. 7)
+- Why not silence or a discretion: Čl. 7 sorts weapons into four categories by fixed numbers, and čl. 8 and 34 to 35 attach the duties to the category; no body is given the choice of a category.
+
+- **Republika Srpska**, Закон о оружју и муницији, čl. 7 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > Оружје се, према овом закону, разврстава у четири категорије:
+- **Republika Srpska**, Закон о оружју и муницији, čl. 7 tač. 3 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://lovcirs.com/wp-content/uploads/2026/08/Zakon-o-oruzju-i-municiji-izmjene-67-26.pdf)
+  > ваздушно оружје чија кинетичка енергија је 10,5 Ј или већа или је брзина пројектила 200 m/s или већа и калибра већег од 4,5 mm
+- **Republika Srpska**, Закон о оружју и муницији, čl. 7 tač. 4 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > ваздушно оружје чија је кинетичка енергија мања од 10,5 Ј или је брзина пројектила мања од 200 m/s и калибра максимално 4,5 mm
+- **Republika Srpska**, Закон о оружју и муницији, čl. 6 tač. 12 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > ваздушно оружје су све врсте пушака, пиштоља, револвера и других направа које под притиском сабијеног ваздуха или другог гаса избацују кроз цијев зрно, дијаболу, куглицу или други пројектил
+- **Republika Srpska**, Закон о оружју и муницији, čl. 8 st. 3 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > Дозвољено оружје је:
+
+### BIH-4072 · Visitor in the part of a strict nature reserve under protection of degree Ia in Republika Srpska: visits are allowed (Zakon o zaštiti prirode čl. 49 st. 3) vs every activity but research, controlled education and emergencies is excluded (čl. 59 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: a visitor, and the manager of the reserve. Witness: a walker enters, for recreation and not for a course, the part of a strict nature reserve that is under degree Ia. Čl. 49 st. 3 allows a visit in a strict reserve; čl. 59 st. 3 excludes every use of the space and every activity but three, and a recreational visit is none of them. A legal person that breaks čl. 49 to 59 is fined, and so is a natural person (čl. 107 st. 1 tač. 13, st. 4). Priority: one act of one date. A strict reserve may also have other zones (čl. 59 st. 1 to 3 speak of a part of the area), and degree Ia may be set in a national park or another area, so the conditions cross. Doubts: (1) 'posjeta' may be read as a visit for research or controlled education only, since čl. 50 st. 4 speaks of visits to a strict reserve for education with the manager's permit; but čl. 49 st. 3 lists the visit beside research and names no purpose, and čl. 77 st. 2 opens protected areas to everybody. The manager may ban or limit visits (čl. 77 st. 3), and the act of protection may set details (čl. 50 st. 5); the witness is a reserve where neither has been done. (2) Passing through may be thought no 'korišćenje prostora' or 'aktivnost'. (3) Čl. 59 may be seen as the more detailed rule for the zone, or čl. 49 for the kind of area: each is narrower in one respect. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.
+
+- **Republika Srpska**, Закон о заштити природе, čl. 49 st. 3 (Službeni glasnik Republike Srpske 49/24) [source](https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf)
+  > У строгом резервату допуштена је посјета, обављање истраживања и праћења стања природе.
+- **Republika Srpska**, Закон о заштити природе, čl. 59 st. 3 (Službeni glasnik Republike Srpske 49/24) [source](https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf)
+  > Режим заштите Iа степена искључује све облике коришћења простора и активности, осим научних истраживања, контролисане едукације и интервентних активности у акцидентним ситуацијама, које се обављају уз стручно мишљење Завода.
+- **Republika Srpska**, Закон о заштити природе, čl. 59 st. 2 (Službeni glasnik Republike Srpske 49/24) [source](https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf)
+  > Режим заштите Iа степена спроводи се на дијелу заштићеног подручја са изворним, неизмијењеним или мало измијењеним екосистемима изузетног научног и практичног значаја којом се омогућава искључиво природна сукцесија.
+- **Republika Srpska**, Закон о заштити природе, čl. 77 st. 2 (Službeni glasnik Republike Srpske 49/24) [source](https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf)
+  > Посјећивање заштићеног подручја допуштено је свима под једнаким условима у складу са овим законом и прописима донесеним на основу овог закона.
+- **Republika Srpska**, Закон о заштити природе, čl. 50 st. 4 (Službeni glasnik Republike Srpske 49/24) [source](https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf)
+  > Посјете строгом и посебном резервату природе у циљу образовања могу се вршити на основу дозволе коју издаје Управљач.
+
+### BIH-4074 · Data from monitoring the state of nature in Republika Srpska: public, save for named exceptions (Zakon o zaštiti prirode čl. 96 st. 5) vs the Institute may not publish or pass them on without the consent of the Ministry of Agriculture (čl. 96 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the Institute (Zavod), which organises the monitoring (čl. 96 st. 1). Witness: it has counts of a common marsh bird, none of the exceptions of st. 5; the Ministry of Agriculture has given no consent, and a citizen or a university asks for the data. By st. 5 the data are public; by st. 4 the Institute may neither publish them nor hand them to another institution. Čl. 24 st. 4 even orders it to publish information on the areas of the ecological network, which it monitors (čl. 24 st. 3), without naming a consent. Priority: one act of one date. St. 4 covers also the data excepted by st. 5, st. 5 also data in other hands, so the conditions cross. Doubts: (1) 'public' may mean open to a request and not that the Institute must publish; but st. 4 also forbids giving them to another institution. (2) The consent may be a step and not a veto: where it is given both are met, so the collision is in the time before it and where it is refused; no ground for a refusal is named. (3) The data of st. 3 may be fewer than those of st. 5; both paragraphs speak of data collected by the monitoring of this article. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.
+
+- **Republika Srpska**, Закон о заштити природе, čl. 96 st. 5 (Službeni glasnik Republike Srpske 49/24) [source](https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf)
+  > Подаци прикупљени праћењем стања очуваности природе су јавни, осим ако се ради о подацима о критично угроженим врстама или о подацима о распрострањености ендемичних врста или њихових станишта, те о подацима изузетно ријетких фосила и минерала.
+- **Republika Srpska**, Закон о заштити природе, čl. 96 st. 4 (Službeni glasnik Republike Srpske 49/24) [source](https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf)
+  > Завод прикупљене и обрађене податке из става 3. овог члана не смије дистрибуирати другој институцији, домаћој и међународној организацији, нити објављивати на било који начин без сагласности Министарства пољопривреде, шумарства и водопривреде.
+- **Republika Srpska**, Закон о заштити природе, čl. 96 st. 3 (Službeni glasnik Republike Srpske 49/24) [source](https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf)
+  > Завод обезбјеђује техничку подршку за похрањивање и анализу прикупљених података
+- **Republika Srpska**, Закон о заштити природе, čl. 24 st. 4 (Službeni glasnik Republike Srpske 49/24) [source](https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf)
+  > Информације о подручјима Еколошке мреже објављује Завод на својој службеној интернет страници.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -47087,6 +47284,53 @@ Who: a pharmacy in Županija Zapadnohercegovačka that keeps its record of medic
   > Subjekti iz stava 1. ovog člana smatraju se izvještajnim jedinicama koje su dužne voditi evidencije u pisanoj i elektronskoj formi
 - **Federation of BiH**, Zakon o evidencijama u oblasti zdravstva, čl. 26 st. 2 (Službene novine Federacije BiH 37/12) [source](https://fmoh.gov.ba/uploads/files/Zakon_o_evidencijama_oblasti_zdravstva_37_12.pdf)
   > Evidenciju iz stava 1. ovog člana dužne su voditi apoteke zdravstvene ustanove, bolničke apoteke i apoteke u privatnoj praksi.
+
+### BIH-4063 · Vehicle hits game on a motorway in Republika Srpska because of a hunt, the driver being careful: the road manager is not liable (Zakon o lovstvu čl. 66 st. 6) vs the motorway manager is liable (čl. 66 st. 10)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Who: the manager of a motorway. Witness: a hunt beside the motorway drives game onto it, and a driver who keeps every traffic rule hits it. St. 6: the user pays, and the manager of the public road is not liable. St. 10: the motorway manager is liable. Priority: one act of one date. St. 6 asks for a hunt on any public road, st. 10 for a motorway and a careful driver with or without a hunt, so the conditions cross. Doubts: (1) the strongest: st. 10 repeats the words of st. 8 on the careful driver and may be only the motorway's version of st. 8, for accidents without a hunt; then st. 6 alone applies. St. 8 says 'a korisnik lovišta nije sprovodio lov', st. 10 leaves that out. (2) The opposite reading, that a fenced motorway answers for every animal on it, makes st. 10 the special rule. (3) A motorway manager may be thought not to be an 'upravljač javnog puta'; a motorway is a public road. The pair st. 8 and 10 is not claimed: there st. 10 is the rule for motorways. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.
+
+- **Republika Srpska**, Закон о ловству, čl. 66 st. 6 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > Корисник ловишта је дужан надокнадити штету уколико се утврди да је штета настала као посљедица спровођења лова и узнемиравања дивљачи, у ком случају нема одговорности возача моторног возила и управљача јавног пута.
+- **Republika Srpska**, Закон о ловству, čl. 66 st. 10 (Službeni glasnik Republike Srpske 63/24) [source](https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf)
+  > За штету насталу налетом моторног возила на дивљач на ауто-путу, уколико се утврди да је возач управљао моторним возилом у складу са прописима којима је уређена безбједност саобраћаја на путевима и постојећим саобраћајним знацима, одговоран је управљач ауто-пута.
+
+### BIH-4070 · Heir of a weapon in Republika Srpska: must within six months apply for a weapon licence, sell the weapon, turn it into a trophy and hand it over to the Republic (Zakon o oružju i municiji čl. 52 st. 1)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Who: a person declared heir of a weapon. The four acts are joined by 'i' (and), under one 'dužno je da'. A weapon sold to a buyer cannot also be given to the Republic, and one turned into a trophy for the heir cannot be sold as a working weapon, so nobody can do all four within the six months; a fine of 500 to 1.000 KM follows a failure (čl. 72 st. 1 tač. 8). As written the duty cannot be met by any heir. Doubts: (1) the strongest: the four are plainly alternatives and 'i' is a slip for 'ili' (or), or only closes a list; every authority will read it so, and then there is no defect. (2) The heir might first sell, buy back and so on; absurd within one duty. The finding is about the text and of low weight: it is filed so that the wording is decided once, and it may well be rejected on reading (1). Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.
+
+- Duty: Закон о оружју и муницији, čl. 52 st. 1
+- Situation in its scope: An heir of a hunting rifle, in the six months after the inheritance decision became final.
+- Why it cannot be met: Handing the weapon into the Republic's ownership (tač. 4) excludes selling it to a buyer (tač. 2) and keeping it on a licence (tač. 1) or as a trophy (tač. 3); the text joins the four with 'i'.
+
+- **Republika Srpska**, Закон о оружју и муницији, čl. 52 st. 1 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > Лице које је проглашено за насљедника оружја дужно је да у року од шест мјесеци од дана правоснажности рјешења о насљеђивању:
+- **Republika Srpska**, Закон о оружју и муницији, čl. 52 st. 1 tač. 2 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > сам нађе купца или оружје прода посредством овлашћеног предузећа за промет оружја и муниције
+- **Republika Srpska**, Закон о оружју и муницији, čl. 52 st. 1 tač. 3 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > оружје претвори у трофеј и
+- **Republika Srpska**, Закон о оружју и муницији, čl. 52 st. 1 tač. 4 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > оружје преда у власништво Републике Српске
+- **Republika Srpska**, Закон о оружју и муницији, čl. 72 st. 1 tač. 8 (Službeni glasnik Republike Srpske 26/16, 18/17, 31/18, 58/19, 86/24 (odluka Ustavnog suda), 62/25, 67/26) [source](https://web.archive.org/web/20210426053611id_/https://mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ORUZJU%20I%20MUNICIJI%20(Sluzbeni%20Glasnik%20RS,%20broj%2026.16).pdf)
+  > у року од шест мјесеци од дана правоснажности рјешења о насљеђивању не поступи у складу са овим законом (члан 52. став 1)
+
+### BIH-4073 · Management plan of a national park in Republika Srpska: adopted by the Manager (Zakon o zaštiti prirode čl. 51 st. 2) vs by the Government on the proposal of the Ministry (čl. 73 st. 6 with čl. 60 st. 1)
+
+Severity: low · Kind: competence · Scope: intra act
+
+A question of competence, a candidate only and never certified. Čl. 73 st. 6 gives the adoption of the plan for the areas of čl. 60 st. 1, which are the national parks, to the Government. Čl. 51 st. 2 speaks in passing of 'the management plan adopted by the Manager' of the national park. Doubts: (1) the strongest: čl. 51 st. 2 is on what is allowed in the park, and its relative clause may only describe, wrongly, the plan that the Manager prepares (čl. 73 st. 9); čl. 73 is the article on the plan. (2) It may have in mind the programme of čl. 73 st. 10, which the Manager does adopt until the plan exists. (3) Čl. 51 st. 3 leaves the protection and use of national parks to special laws, which may say who adopts the plan; they were not read here. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.
+
+- **Republika Srpska**, Закон о заштити природе, čl. 51 st. 2 (Službeni glasnik Republike Srpske 49/24) [source](https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf)
+  > у складу са овим законом и планом управљања који доноси Управљач
+- **Republika Srpska**, Закон о заштити природе, čl. 73 st. 6 (Službeni glasnik Republike Srpske 49/24) [source](https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf)
+  > План управљања за заштићена подручја из члана 60. ст. 1, 2. и 5. овог закона доноси Влада на приједлог Министарства.
+- **Republika Srpska**, Закон о заштити природе, čl. 60 st. 1 (Službeni glasnik Republike Srpske 49/24) [source](https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf)
+  > Национални парк проглашава Народна скупштина законом.
+- **Republika Srpska**, Закон о заштити природе, čl. 73 st. 9 (Službeni glasnik Republike Srpske 49/24) [source](https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf)
+  > а за његову припрему је одговоран Управљач
 
 ## Rejected candidates
 

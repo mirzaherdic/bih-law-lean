@@ -1,0 +1,50 @@
+{
+  "id": "BIH-4074",
+  "title": "Data from monitoring the state of nature in Republika Srpska: public, save for named exceptions (Zakon o zaštiti prirode čl. 96 st. 5) vs the Institute may not publish or pass them on without the consent of the Ministry of Agriculture (čl. 96 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о заштити природе",
+      "gazette": "Službeni glasnik Republike Srpske 49/24",
+      "article": "čl. 96 st. 5",
+      "url": "https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf",
+      "quote": "Подаци прикупљени праћењем стања очуваности природе су јавни, осим ако се ради о подацима о критично угроженим врстама или о подацима о распрострањености ендемичних врста или њихових станишта, те о подацима изузетно ријетких фосила и минерала."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о заштити природе",
+      "gazette": "Službeni glasnik Republike Srpske 49/24",
+      "article": "čl. 96 st. 4",
+      "url": "https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf",
+      "quote": "Завод прикупљене и обрађене податке из става 3. овог члана не смије дистрибуирати другој институцији, домаћој и међународној организацији, нити објављивати на било који начин без сагласности Министарства пољопривреде, шумарства и водопривреде."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о заштити природе",
+      "gazette": "Službeni glasnik Republike Srpske 49/24",
+      "article": "čl. 96 st. 3",
+      "url": "https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf",
+      "quote": "Завод обезбјеђује техничку подршку за похрањивање и анализу прикупљених података"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о заштити природе",
+      "gazette": "Službeni glasnik Republike Srpske 49/24",
+      "article": "čl. 24 st. 4",
+      "url": "https://nasljedje.org/wp-content/uploads/2024/06/Zakon_o_zastiti_prirode_49_24.pdf",
+      "quote": "Информације о подручјима Еколошке мреже објављује Завод на својој службеној интернет страници."
+    }
+  ],
+  "explanation": "Who: the Institute (Zavod), which organises the monitoring (čl. 96 st. 1). Witness: it has counts of a common marsh bird, none of the exceptions of st. 5; the Ministry of Agriculture has given no consent, and a citizen or a university asks for the data. By st. 5 the data are public; by st. 4 the Institute may neither publish them nor hand them to another institution. Čl. 24 st. 4 even orders it to publish information on the areas of the ecological network, which it monitors (čl. 24 st. 3), without naming a consent. Priority: one act of one date. St. 4 covers also the data excepted by st. 5, st. 5 also data in other hands, so the conditions cross. Doubts: (1) 'public' may mean open to a request and not that the Institute must publish; but st. 4 also forbids giving them to another institution. (2) The consent may be a step and not a veto: where it is given both are met, so the collision is in the time before it and where it is refused; no ground for a refusal is named. (3) The data of st. 3 may be fewer than those of st. 5; both paragraphs speak of data collected by the monitoring of this article. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
+  "explanation_bs": "Podaci monitoringa prirode su javni (st. 5), a Zavod ih ne smije objaviti ni dati bez saglasnosti Ministarstva poljoprivrede (st. 4).",
+  "found_in": "MH-2904",
+  "found_at": "2027-01-01"
+}

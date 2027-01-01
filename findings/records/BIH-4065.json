@@ -1,0 +1,68 @@
+{
+  "id": "BIH-4065",
+  "title": "Hunting ground in Republika Srpska without 70% of its area in one altitude band: neither lowland, hill nor mountain (Zakon o lovstvu čl. 26), so it has no minimum area (čl. 27 st. 2)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 27 st. 2",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "Минимална површина низијског ловишта је 3.000 хектара, брдског ловишта 5.000 хектара и планинског ловишта 8.000 хектара."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 26 st. 1",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "С обзиром на надморску висину, ловишта могу бити низијска, брдска и планинска."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 26 st. 2",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "Низијско ловиште је ловиште коме је најмање 70% површине испод 400 метара надморске висине."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 26 st. 3",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "Брдско ловиште је ловиште коме је најмање 70% површине ловишта између 400 метара и 1.000 метара надморске висине."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о ловству",
+      "gazette": "Službeni glasnik Republike Srpske 63/24",
+      "article": "čl. 26 st. 4",
+      "url": "https://lovcirs.com/wp-content/uploads/2024/07/Zakon-o-lovstvu_63-24.pdf",
+      "quote": "Планинско ловиште је ловиште коме је 70% површине изнад 1.000 метара надморске висине."
+    }
+  ],
+  "explanation": "As BIH-2767 in the FBiH law, with a higher share (70% instead of more than 50%) and with an effect: čl. 27 st. 2 fixes the minimum area by the type. Who: the body that sets up a hunting ground. Witness: 4,000 ha, 60% below 400 m and 40% between 400 and 1,000 m. It is of no type, so neither 3,000 nor 5,000 ha is asked of it. Čl. 27 st. 3 has another measure only for special and commercial grounds, so a sports and recreation ground is left without one. Doubts: (1) čl. 27 st. 1 describes the minimum area in general terms (a whole with the basic conditions for the game) and may serve where st. 2 gives no number. (2) St. 4 says '70%' where st. 2 and 3 say 'at least 70%'; read by the letter a ground with 80% above 1,000 m would not be mountain either, a slip. The kind has no proof predicate, so this stays a candidate. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
+  "explanation_bs": "Lovište bez 70% površine u jednom visinskom pojasu nije ni nizijsko, ni brdsko, ni planinsko, pa nema propisanu najmanju površinu.",
+  "found_in": "MH-2904",
+  "found_at": "2027-01-01",
+  "defect": {
+    "domain": "all sports and recreation hunting grounds, sorted by altitude to fix their minimum area",
+    "domain_norm": 1,
+    "situation": "A sports and recreation ground of 4,000 ha: 2,400 ha below 400 m, 1,600 ha between 400 and 1,000 m. No band holds 70% of the area.",
+    "searched": [
+      "Zakon o lovstvu čl. 1-90 (all articles; the types are named only in čl. 26 and 27)"
+    ],
+    "not_discretion": "Čl. 26 fixes each type by a number and čl. 27 st. 2 each area by the type; no body is given a choice, and there is no rule for the largest share."
+  }
+}
