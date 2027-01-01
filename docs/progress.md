@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3217 · Extracted the norms of the social security agreement with Croatia (47 articles, 178 norms) and its administrative agreement (18 articles, 37 norms), every paragraph and list item covered; notes in corpus/notes/state--labour.md
 - 2027-01-01 · MH-3198 · Ingested six rulebooks of Županija Posavska on school staff (qualifications in primary and secondary schools, assessment, internship and exam, norm of work, supervision; 149 articles, 112 edits). Follow-ups: norms MH-3557, scoring lists MH-3558
 - 2027-01-01 · MH-3115 · Brčko health care and health insurance laws read whole for every open technique: candidates BIH-4075 to 4081 (autopsy costs, expert bodies, diagnostics, appeals, mentally ill patients' refusal and file access, occupational cancer pay); fines within the misdemeanour law's limits; certify MH-3550, MH-3551
 - 2027-01-01 · MH-2951 · Searched the laws on free legal aid of Županija Posavska and Kanton 10 with their rulebooks: 8 candidates (BIH-4017 to 4024), three discovery schedules; certify MH-3536, MH-3537; BIH-4019 and 4020 (appeal periods) wait with BIH-0381

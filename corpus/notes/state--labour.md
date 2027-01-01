@@ -15,3 +15,20 @@ Part of `corpus/notes/state.md`, which names the other parts.
 - Norms of the Charter and Convention 183 are partial (`norms_partial`; CEDAW is complete since MH-2873, `corpus/notes/state--human-rights.md`): dismissal, leave, benefits, nursing breaks and the scope they need.
 - **State special laws on public employment** (civil service, police, indirect taxation) are silent on the dismissal of a pregnant woman and send to čl. 34 of the labour law of the institutions, a ban by reason
   (MH-1995). Against the Charter this is no finding: BIH-3316 to 3320, rejected in MH-2364.
+
+## Social security agreement with Croatia and its administrative agreement (MH-3217)
+
+`corpus/state/ugovor-o-socijalnom-osiguranju-izmedju-bosne-i-hercegovine-i-republike-hrvatske` (the Ugovor) and
+`corpus/state/administrativni-sporazum-o-provodjenju-ugovora-o-socijalnom-osiguranju-izmedju-bosne-i-hercegovine-i-republike-hrvatske`.
+
+- The addressees and the style follow the agreement with the FR Yugoslavia (MH-438, MH-441). In the administrative agreement `refs` and
+  `conditions` cite the main treaty as `Ugovor čl. N`; `čl. N` alone is the administrative agreement's own. Lists printed "1." stay on
+  their paragraph, one norm per item (`#cl-1-1` to `#cl-1-1.17`, in the printed order).
+- **The Brčko District is not named**: Ugovor čl. 1 st. 1 (item 4), čl. 15 and čl. 24 st. 3 and the administrative agreement's čl. 2, 4
+  and 5 name bodies of the FBiH and the RS only. The norms say so in `conditions`.
+- Read as printed: čl. 4 st. 1 of the administrative agreement speaks of "a choice under čl. 10" of the Ugovor, but čl. 10 is on
+  exceptions the competent authorities agree, and the worker's choice is in čl. 9 st. 4. Ugovor čl. 45 tač. c (both pensions together higher than the
+  earlier one) is printed in a list whose lead-in covers only lower ones. Ugovor čl. 12 st. 3 does not say for what the family
+  member needs consent.
+- Where a sentence in the passive names no actor, the addressee or a condition says "the text names none".
+- The day of entry into force (1 November 2001) comes only from the Croatian notice; no norm carries it as a value.
