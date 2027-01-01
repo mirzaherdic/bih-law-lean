@@ -6085,6 +6085,21 @@
   "found_in": "MH-3155"
  },
  {
+  "id": "LINT-00607",
+  "category": "broken_internal_ref",
+  "act": "rs/pravilnik-o-nacinu-rada-ispitnih-komisija-i-postupku-sprovodjenja-ispita",
+  "article": "čl. 5",
+  "quote": "члана 4. став 6. овог правилника",
+  "target": "čl. 4 st. 6",
+  "target_act": "rs/pravilnik-o-nacinu-rada-ispitnih-komisija-i-postupku-sprovodjenja-ispita",
+  "target_article": "čl. 4",
+  "target_paragraph": 6,
+  "evidence": "rs/pravilnik-o-nacinu-rada-ispitnih-komisija-i-postupku-sprovodjenja-ispita čl. 4 has 5 paragraph(s) (numbered 1 to 5).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.RsPravilnikONacinuRadaIspitnihKomisijaIPostupkuSprovodjenjaI.lint_00607",
+  "found_in": "MH-3165"
+ },
+ {
   "id": "LINT-00608",
   "category": "repeated_word",
   "act": "rs/pravilnik-o-vodjenju-registra-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa",

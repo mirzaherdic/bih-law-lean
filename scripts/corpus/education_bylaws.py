@@ -34,6 +34,11 @@ health_insurance_bylaws.transcribed). The 40-hour rulebook's text layer writes i
 'a': latin_a_lines keeps the three that open a page (pdf_text.py would drop them as running headers), and a correction
 writes them in Cyrillic so that the article splitter reads them.
 
+MH-3165 added the RS bylaws on primary schools (director 70/23, school board 72/23, hiring 74/23: gazette pages a primary
+school posts as scans, transcribed by hand; excursions 83/24: the Ministry's copy, posted by another school) and on adult
+education (50/23, 51/23: gazette pages with a text layer, posted by the Institute for Adult Education). A page of those
+can hold other acts, which the start and end lines cut off.
+
 Forms (prilozi, obrasci) printed after an act's signature are not ingested; each act's notes say so. --offline re-splits
 the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
 """
@@ -676,6 +681,195 @@ ACTS = [
                      "start": "На основу члана 87. став 1. Закона о високом образовању",
                      "end": "Број: 19.040/020-1863-7/23"}],
         post=["izbor_titles", "izbor_validity"],
+    ),
+]
+
+
+# MH-3165: RS bylaws on primary schools and adult education.
+LAW_PRIMARY = "Zakon o osnovnom vaspitanju i obrazovanju (RS; corpus/rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju)"
+LAW_ADULT = "Zakon o obrazovanju odraslih (RS; corpus/rs/zakon-o-obrazovanju-odraslih)"
+JJZMAJ = "https://jjzmaj.com/images/dokumenti/"
+MPOO = "https://www.mpoo.org/?wpdmdl="
+TOC_3165 = ("the act lists of Službeni glasnik Republike Srpske (gazette_toc.py --gazette rs): 2004–2026 read 2026-12-29 "
+            "(MH-3005), 2023–2026 read again 2027-01-01 (MH-3165)")
+UNAMENDED_3165 = ("Amendments: " + TOC_3165 + " list this act and no act amending or repealing it (issues whose page lists no "
+                  "act are not covered: 2024/074, 104).")
+
+
+def scan(file: str, pages: str, turned: str = "") -> str:
+    return (f"Text: {pages} of the gazette issue as posted by JU OŠ 'Jovan Jovanović Zmaj', a public primary school "
+            f"(jjzmaj.com, page /oglasna-tabla/dokumenta-za-preuzimanje, file {file}); the gazette's own site needs a login. "
+            f"The PDF is a scan without a text layer{turned}: the act was transcribed by hand from enlarged renderings of its "
+            f"images. No second copy of the act was found to compare the transcription with.")
+
+
+def adult(what: str) -> str:
+    return ("Text: the gazette page(s) as posted by the Institute for Adult Education (Завод за образовање одраслих, mpoo.org, "
+            "page /novi-pravilnici-u-obrazovanju-odraslih/, the file named in source_urls), Cyrillic text layer "
+            "(pdf_text.py)" + what + ".")
+
+
+def published_3165(issue: str, date: str) -> dict:
+    return {"issue": issue, "date": date,
+            "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org "
+                      "(gazette_toc.py --gazette rs --from 2023 --to 2026, read 2027-01-01, MH-3165)"}
+
+
+ACTS += [
+    rs_act(
+        "pravilnik-o-uslovima-i-postupku-izbora-i-razrjesenja-direktora-osnovne-skole",
+        "Правилник о условима и поступку избора и разрјешења директора основне школе",
+        "Službeni glasnik Republike Srpske 70/23", LAW_PRIMARY + " čl. 154 st. 2",
+        JJZMAJ + "pravilnik-izbor-direktora.pdf", "На основу члана 154. став 2.", "Број: 07.041/020-163/23",
+        [
+            "Bylaw of the RS Minister of Education and Culture under " + LAW_PRIMARY + " čl. 154 st. 2 (conditions and "
+            "procedure for the election and dismissal of the director of a primary school), 24 July 2023 (број "
+            "07.041/020-163/23); in force on the eighth day after publication (čl. 9). Službeni glasnik Republike Srpske "
+            "70/23 (8. 8. 2023), act 1736. It repealed the rulebook of the same title, 49/18 (čl. 8).",
+            scan("pravilnik-izbor-direktora.pdf", "pages 18–19"),
+            "Kept as published: čl. 5 st. 3 '(у даљем текст: Влада)'.",
+            UNAMENDED_3165,
+        ],
+        source="", read=hib.transcribed, published=published_3165("70/23", "2023-08-08"),
+        transcription="rs-pravilnik-izbor-direktora-osnovne-skole-70-23.txt",
+        transcription_note="Transcribed by hand from renderings of the gazette pages (MH-3165)",
+    ),
+    rs_act(
+        "pravilnik-o-radu-i-postupku-izbora-i-razrjesenja-clanova-skolskog-odbora",
+        "Правилник о раду и поступку избора и разрјешења чланова школског одбора",
+        "Službeni glasnik Republike Srpske 72/23", LAW_PRIMARY + " čl. 147 st. 19",
+        JJZMAJ + "pravilnik-skolski-odbor.pdf", "На основу члана 147. став 19.", "Број: 07.041/020-162/23",
+        [
+            "Bylaw of the RS Minister of Education and Culture under " + LAW_PRIMARY + " čl. 147 st. 19 (work of the school "
+            "board of a primary school, election and dismissal of its members), 4 August 2023 (број 07.041/020-162/23); in "
+            "force on the eighth day after publication (čl. 21). Službeni glasnik Republike Srpske 72/23 (15. 8. 2023), act "
+            "1820. It repealed the rulebook of the same title, 28/18 (čl. 20).",
+            scan("pravilnik-skolski-odbor.pdf", "pages 5–6"),
+            UNAMENDED_3165,
+        ],
+        source="", read=hib.transcribed, published=published_3165("72/23", "2023-08-15"),
+        transcription="rs-pravilnik-skolski-odbor-72-23.txt",
+        transcription_note="Transcribed by hand from renderings of the gazette pages (MH-3165)",
+    ),
+    rs_act(
+        "pravilnik-o-proceduri-prijema-kriterijumima-za-prijem-u-radni-odnos-i-nacinu-bodovanja-kandidata-u-osnovnoj-skoli",
+        "Правилник о процедури пријема, критеријумима за пријем у радни однос и начину бодовања кандидата у основној школи",
+        "Službeni glasnik Republike Srpske 74/23", LAW_PRIMARY + " čl. 127 st. 5",
+        JJZMAJ + "pravilnik-radni-odnos-2023.pdf", "На основу члана 127. став 5.", "Број: 07.041/020-2678/22",
+        [
+            "Bylaw of the RS Minister of Education and Culture under " + LAW_PRIMARY + " čl. 127 st. 5 (hiring in primary "
+            "schools: procedure, criteria and scoring), 2 August 2023 (број 07.041/020-2678/22); in force on the eighth day "
+            "after publication (čl. 25). Službeni glasnik Republike Srpske 74/23 (21. 8. 2023), act 1851. It repealed the "
+            "rulebook of the same title, 74/18 and 26/19 (čl. 24).",
+            scan("pravilnik-radni-odnos-2023.pdf", "pages 2–6", ", its pages turned by 90°"),
+            "Kept as published: čl. 5 tač. 6 names the certificate ('увјерење да против њега није покренут кривични "
+            "поступак …') where tač. 1–5 name conditions.",
+            UNAMENDED_3165,
+        ],
+        source="", read=hib.transcribed, published=published_3165("74/23", "2023-08-21"),
+        transcription="rs-pravilnik-prijem-u-radni-odnos-osnovna-skola-74-23.txt",
+        transcription_note="Transcribed by hand from renderings of the gazette pages (MH-3165)",
+    ),
+    rs_act(
+        "pravilnik-o-nacinu-organizovanja-ekskurzija-izleta-i-skola-u-prirodi",
+        "Правилник о начину организовања екскурзија, излета и школа у природи",
+        "Službeni glasnik Republike Srpske 83/24", LAW_PRIMARY + " čl. 61 st. 8",
+        "https://www.osdesankam-trn.org/wp-content/uploads/2025/10/pravilnik_ekskurzije_i_izleti.pdf",
+        "На основу члана 61. став 8.", "Број: 07.041/020-2855-2/22",
+        [
+            "Bylaw of the RS Minister of Education and Culture under " + LAW_PRIMARY + " čl. 61 st. 8 (excursions, day trips "
+            "and school in nature in primary schools), 17 September 2024 (број 07.041/020-2855-2/22); in force on the eighth "
+            "day after publication (čl. 18). Službeni glasnik Republike Srpske 83/24 (24. 9. 2024). It ended the Правилник о "
+            "начину организовања проширеног програма (37/19, 13/20, 72/21; not in corpus/) as to excursions, day trips and "
+            "school in nature (čl. 17).",
+            "Text: the Ministry of Education and Culture's own copy of the act (not a gazette page), as posted by a public "
+            "primary school (osdesankam-trn.org), Cyrillic text layer (pdf_text.py). Its cover page, which writes the title "
+            "'… излета и школе у природи', is cut off. No gazette page of the act was found, so the text was not checked "
+            "against the gazette.",
+            "Kept as published: čl. 3 has two paragraphs numbered (4) and no (7), so its seven paragraphs end with (6); "
+            "čl. 8 st. 3 tač. 5 'рзавоја'; čl. 13 st. 3 'аранжамана'; čl. 17 'број 37/19, 13/20 и 72/21'.",
+            UNAMENDED_3165,
+        ],
+        source="", published=published_3165("83/24", "2024-09-24"),
+        joins=["(2) Школе требају да прије"],
+        corrections=[(" 3)начин плаћања, 4)број понуђених", "\n3)начин плаћања,\n4)број понуђених",
+                      "čl. 12 st. 12: points 3) and 4), printed on lines of their own without a space after the label, which "
+                      "pdf_text.py joins to point 2)")],
+    ),
+    rs_act(
+        "pravilnik-o-postupku-izbora-organizatora-obrazovanja-odraslih",
+        "Правилник о поступку избора организатора образовања одраслих",
+        "Službeni glasnik Republike Srpske 50/23", LAW_ADULT + " čl. 12 st. 6",
+        MPOO + "62", "ПРАВИЛНИК", "Број: 07.032/020-1162/23",
+        [
+            "Bylaw of the RS Minister of Education and Culture, on a proposal of the Institute for Adult Education, under "
+            + LAW_ADULT + " čl. 12 st. 6 (choice of the providers of adult education programmes), 8 May 2023 (број "
+            "07.032/020-1162/23); in force on the eighth day after publication (čl. 10). Službeni glasnik Republike Srpske "
+            "50/23 (7. 6. 2023). It repealed the rulebook of the same title, 77/10 (čl. 9).",
+            adult(", page 30. The file starts with the act's title: its enacting sentence, printed above it, is not in the "
+                  "file, so there is no 'preambula' and the provision of the law it rests on is taken from the law (čl. 12 "
+                  "st. 6, čl. 52 tač. 1), not from the act"),
+            UNAMENDED_3165,
+        ],
+        source="", published=published_3165("50/23", "2023-06-07"),
+        preamble_start=None,   # not in the file: nothing above čl. 1 is an enacting sentence
+    ),
+    rs_act(
+        "pravilnik-o-nacinu-rada-ispitnih-komisija-i-postupku-sprovodjenja-ispita",
+        "Правилник о начину рада испитних комисија и поступку спровођења испита",
+        "Službeni glasnik Republike Srpske 50/23", LAW_ADULT + " čl. 38 st. 9",
+        MPOO + "60", "На основу члана 38. став 9.", "Број: 07.032/020-1166/23",
+        [
+            "Bylaw of the RS Minister of Education and Culture, on a proposal of the Institute for Adult Education, under "
+            + LAW_ADULT + " čl. 38 st. 9 (examination commissions and examinations in the Institute's Examination Centre), 8 "
+            "May 2023 (број 07.032/020-1166/23); in force on the eighth day after publication (čl. 11). Službeni glasnik "
+            "Republike Srpske 50/23 (7. 6. 2023), act 1290. It repealed the Правилник о формирању испитних комисија, начину "
+            "рада и спровођењу испита, 77/10 (čl. 10).",
+            adult(", pages 30–31; the decisions printed after the act are cut off"),
+            "Kept as published: čl. 5 st. 1 cites čl. 4 st. 6, but čl. 4 has five paragraphs (the date of the examination is "
+            "set in st. 5); čl. 10 'Правилних'.",
+            UNAMENDED_3165,
+        ],
+        source="", published=published_3165("50/23", "2023-06-07"),
+        append_to_previous=["Завод) подносе непосредно"],
+    ),
+    rs_act(
+        "pravilnik-o-sadrzaju-i-nacinu-vodjenja-registra-organizatora-obrazovanja-odraslih",
+        "Правилник о садржају и начину вођења Регистра организатора образовања одраслих",
+        "Službeni glasnik Republike Srpske 51/23", LAW_ADULT + " čl. 16 st. 3",
+        MPOO + "64", "На основу члана 16. став 3.", "Број: 07.032/020-1163/23",
+        [
+            "Bylaw of the RS Minister of Education and Culture, on a proposal of the Institute for Adult Education, under "
+            + LAW_ADULT + " čl. 16 st. 3 (register of adult education providers), 8 May 2023 (број 07.032/020-1163/23); in "
+            "force on the eighth day after publication (čl. 13). Službeni glasnik Republike Srpske 51/23 (9. 6. 2023), act "
+            "1312. It repealed the Правилник о садржају и начину вођења Регистра организатора образовања, 49/10 (čl. 12).",
+            adult(", pages 22–23"),
+            FORMS.format("Прилог 1: the register's form, čl. 2 st. 1"),
+            UNAMENDED_3165,
+        ],
+        source="", published=published_3165("51/23", "2023-06-09"),
+        corrections=[("11) подаци о промјенама, 9.6.2023. СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 51 23",
+                      "11) подаци о промјенама,", "the running header of page 23, which pdf_text.py joins to the last line of "
+                      "page 22")],
+    ),
+    rs_act(
+        "pravilnik-o-formi-i-sadrzaju-javnih-isprava-u-obrazovanju-odraslih",
+        "Правилник о форми и садржају јавних исправа у образовању одраслих",
+        "Službeni glasnik Republike Srpske 51/23", LAW_ADULT + " čl. 37 st. 5",
+        MPOO + "56", "На основу члана 37. став 5.", "Број: 07.032/020-1165/23",
+        [
+            "Bylaw of the RS Minister of Education and Culture, on a proposal of the Institute for Adult Education, under "
+            + LAW_ADULT + " čl. 37 st. 5 (form and content of certificates and diplomas in adult education), 8 May 2023 (број "
+            "07.032/020-1165/23); in force on the eighth day after publication (čl. 25). Službeni glasnik Republike Srpske "
+            "51/23 (9. 6. 2023). It repealed the rulebook of the same title, 75/10 (čl. 24).",
+            adult(""),
+            FORMS.format("Прилози 1–7, Обрасци 1–7: the certificates and diplomas, čl. 17 st. 2"),
+            "Kept as published: čl. 6 tač. 7 'предмете'; čl. 11 st. 4 'На средини свједочанства' in the article on the "
+            "diploma; čl. 13 st. 4 'Увјерење о оспособљености, боју, величине је 210 mm …' (the colour is missing); čl. 15 "
+            "st. 5 'У горењем дијелу'.",
+            UNAMENDED_3165,
+        ],
+        source="", published=published_3165("51/23", "2023-06-09"),
     ),
 ]
 

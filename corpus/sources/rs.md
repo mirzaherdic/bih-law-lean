@@ -20,6 +20,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/rs--property-and-planning.md`: property, inheritance, agricultural land, spatial planning.
 `corpus/sources/rs--administration.md`: administrative procedure and disputes, access to information.
 `corpus/sources/rs--labour.md`: labour, strike, safety at work and labour disputes.
+`corpus/sources/rs--education-bylaws.md`: implementing acts of the education laws: the inventory of MH-3005 and the ingests from it.
 `corpus/sources/rs--education.md`: education laws and bylaws, academic titles, scientific research and innovation, the Agency for Higher Education.
 `corpus/sources/rs--higher-education-agency.md`: the Agency for Higher Education's standards, Statute and other bylaws, the List of professional, academic and scientific titles.
 
