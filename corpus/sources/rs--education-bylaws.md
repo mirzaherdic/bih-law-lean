@@ -93,7 +93,7 @@ title) and Word files of 85/21 and of drafts of its amendments (`mnk/PAO/rvo/Doc
 from the runner. The Wayback Machine answers a few requests and then refuses (HTTP 429). It
 returned 85/21; it has no capture (404) of the pages and files asked for of 68/23 and 46/23, nor of "Основно образовање" under
 vladars.rs (MH-420 read one of 12 August 2025). The rest was not tried before it refused: the exact files are in MH-3167. An act
-of this table is unavailable unless that issue finds it.
+of this table is unavailable unless that issue finds it. It obtained none: `corpus/sources/rs--education-ministry-copies.md`.
 
 ### Copies not to be used as text
 

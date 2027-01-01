@@ -4,6 +4,7 @@ Records of the sources of particular acts of Republika Srpska (`rs`): one sectio
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/rs--civil-procedure.md`: civil procedure.
+`corpus/sources/rs--education-ministry-copies.md`: education bylaws whose copies stand on the Ministries' site (vladars.rs), which could not be read.
 `corpus/sources/rs--constitution-and-elections.md`: election law, referendum, immunity, party financing.
 `corpus/sources/rs--criminal-law.md`: juvenile justice; domestic violence, cultural monuments, nature protection, weapons and hunting (the Criminal Code is below).
 `corpus/sources/rs--finance.md`: taxes, banking, companies, procurement and concessions.

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3167 · RS education bylaws on vladars.rs: no text obtained (Wayback Machine refused with 429, the Ministry's site timed out, searches found no other copy); each act's state recorded, line of work closed; record in corpus/sources/rs--education-ministry-copies.md.
 - 2027-01-01 · MH-3151 · Ingested the RS laws on microcredit organisations, leasing, factoring, savings and credit organisations and the Investment-Development Bank (5 acts, 314 articles, 57 edits; the factoring law's correction 26/21 was not in the inventory); 116/11 found only in the Banking Agency's PDFs; follow-ups MH-3449, MH-3450
 - 2027-01-01 · MH-3160 · Ten decisions of the FBiH Banking Agency on microcredit organisations ingested (133 articles); leasing and factoring filed as MH-3470, extraction MH-3471, search MH-3472
 - 2027-01-01 · MH-3174 · Kanton Sarajevo: norms of the Normativi i standardi for higher education 41/26 (342) and the co-financing law 17/24 (30), every unit covered; search filed as MH-3480.
