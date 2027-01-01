@@ -1,0 +1,39 @@
+{
+  "title": "Pravilnik o načinu praćenja i ocjenjivanja učenika u osnovnoj i srednjoj školi",
+  "jurisdiction": "canton-zapadnohercegovacki",
+  "rank": "bylaw",
+  "gazette": "Narodne novine Županije Zapadnohercegovačke 15/18, 24/26",
+  "source_urls": [
+    "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+    "https://mozkszzh.gov.ba/wp-content/uploads/2026/12/Pravilnik-Anamarija.pdf"
+  ],
+  "fetched_at": "2027-01-01T20:47:06Z",
+  "consolidated": false,
+  "articles": 57,
+  "published": {
+    "issue": "15/18",
+    "date": "2018-08-21",
+    "source": "the issue's masthead"
+  },
+  "source_files": {
+    "15/18": {
+      "date": "2018-08-21",
+      "sha256": "3f2f028ff84ba404107d22ab39fed982db646c2c0da86edf33539e6775ec6190"
+    },
+    "24/26": {
+      "date": "2026-11-23",
+      "sha256": "2f983caccaa53a5739601fe1c6f307beddada8efef884b091a1596bbcf7b3aa0"
+    }
+  },
+  "notes": [
+    "No consolidated text: the rulebook as the minister adopted it on 30. 7. 2018 (15/18, item 321, pp. 947–959, Broj: 07-06-02-08-7/18) with the Pravilnik o izmjenama i dopunama 24/26 of 23. 11. 2026 (item 849, pp. 2164–2166, Broj: 07-06-02-35-3/26, 9. 11. 2026) applied by amend.py.",
+    "Source: whole issues of Narodne novine Županije Zapadnohercegovačke from the Assembly's archive (open to guests for issues older than 365 days), text layer, read with zzh_gazette.py. Enacting clause and signature left out. 24/26 is the Ministry's file, gazette pages traced to filled paths: read glyph by glyph (zzh_reader.py) and read a second time on renderings of the pages. The Ministry's own copy of 15/18 has the same text layer as the issue.",
+    "Dates: 15/18 is in force from the eighth day after publication (21. 8. 2018) and applied from the start of the school year 2018/2019 (čl. 55); čl. 54 ends the earlier rulebook 10/14. 24/26 is in force from the eighth day after publication, 1. 12. 2026 (its čl. 7). Its čl. 6, not part of this text: schools align their house rules on mobile phones within 30 days of its entry into force.",
+    "24/26: čl. 1 inserts čl. 38a and 38b; čl. 2 and 3 put a comma after each item of čl. 42 st. (1) and čl. 43 st. (1), add items g) to m) and g) to k), and čl. 42 st. (2) and (3); čl. 4 and 5 replace čl. 44 and 45 with their headings. The commas follow the amending act to the letter, so item e) of both articles ends 'ili,'. In the new čl. 44 st. (1) the label of item i) is printed twice ('i) i) dovođenja'): written once.",
+    "**čl. 46 and 47 keep the old names** 'strogi ukor/opomena pred isključenje' and 'premještaj …/ isključenje iz škole', which 24/26 did not change.",
+    "čl. 49 and 50 hold tables: written one row per line, cells joined by ' | ', the period repeated in each row, and compared with the cells of the page. The rows '15', '17' and '21' print a bare number, with no 'i više'.",
+    "Printed so: 'ženskirod' (čl. 1), 'Provjeravanjeje' (čl. 2), 'odgojno -obrazovanom' (čl. 12), 'predmeta.Višeminutne' and the closing comma (čl. 16 st. (9)), 'znaju' (čl. 19), 'utvrđenu' (čl. 20), 'obrazloženaza' (čl. 33), 'mjere,izuzev' (čl. 38), 'na brojne opravdanih izostanaka' in čl. 49, whose title and table speak of 'neopravdani izostanci' (čl. 50: 'na broj neopravdanih izostanaka'), 'DOBAR' beside 'dobro', 'PREDISKLJUČENJE' (čl. 50), 'o d r e d b e' (čl. 53). The heading 'Članak 39..' is read as čl. 39.",
+    "Amendment check: 24/26 cites the base as 15/18 alone, so no act amended it between 2018 and 23. 11. 2026. Later issues need a subscription; the Ministry's media library lists nothing later (1. 1. 2027).",
+    "Edits applied: 24/26 čl. 1: insert_article čl. 38a; 24/26 čl. 1: insert_article čl. 38b; 24/26 čl. 2 st. 1: replace čl. 42; 24/26 čl. 2 st. 1: replace čl. 42; 24/26 čl. 2 st. 1: replace čl. 42; 24/26 čl. 2 st. 1: replace čl. 42; 24/26 čl. 2 st. 1: replace čl. 42; 24/26 čl. 2 st. 1 i 2: replace čl. 42; 24/26 čl. 2 st. 3: insert_paragraph čl. 42; 24/26 čl. 2 st. 3: insert_paragraph čl. 42; 24/26 čl. 2 st. 4: replace čl. 42; 24/26 čl. 3 st. 1: replace čl. 43; 24/26 čl. 3 st. 1: replace čl. 43; 24/26 čl. 3 st. 1: replace čl. 43; 24/26 čl. 3 st. 1: replace čl. 43; 24/26 čl. 3 st. 1: replace čl. 43; 24/26 čl. 3 st. 1 i 2: replace čl. 43; 24/26 čl. 4: set_title čl. 44; 24/26 čl. 4: replace_article čl. 44; 24/26 čl. 5: set_title čl. 45; 24/26 čl. 5: replace_article čl. 45."
+  ]
+}

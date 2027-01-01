@@ -207,3 +207,28 @@ letter, diacritics folded. 22/15 and 14/17 have a text layer; the form on p. 709
 **Amendment check.** The yearly indexes to 2019 (that of 2016 partly garbled; that of 2020 without text) and the issues of 2017, 2018 and 2020
 to 27/25, searched for the words of the titles: no later act on any of the three. Issues of the last 365 days need a subscription. The rulebooks that
 čl. 34 and 36 of the law require (records of scientists and of experts) were not found in the same search.
+
+### ŽZH: rulebooks on assessment, supervision and school boards (MH-3188)
+
+Recipe: `scripts/corpus/zzh_school_rulebooks.py`. Read on 2027-01-01.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Pravilnik o načinu praćenja i ocjenjivanja učenika u osnovnoj i srednjoj školi | 15/18 of 21. 8. 2018 (item 321, pp. 947–959); am. 24/26 of 23. 11. 2026 (item 849, pp. 2164–2166; in force 1. 12. 2026) | **Ingested**, 24/26 applied; 57 articles |
+| Pravilnik o stručno-pedagoškom nadzoru | 15/18 (item 322, pp. 959–962) | **Ingested**, as published; 22 articles |
+| Pravilnik o utvrđivanju uvjeta za izbor i imenovanje članova školskih odbora | 12/18 of 18. 6. 2018 (item 239, p. 878); am. 13/18 of 3. 7. 2018 (item 262, p. 900) | **Ingested**, 13/18 applied; 4 articles |
+| Staff qualifications, exams, gifted pupils, pupils with difficulties | see (MH-3012) | not read; MH-3498 |
+
+**Files** (SHA-256 in the recipe): issues 12/18, 13/18 and 15/18 from the guest archive, text layer. 24/26 is the Ministry's
+`https://mozkszzh.gov.ba/wp-content/uploads/2026/12/Pravilnik-Anamarija.pdf` (the file's own title is 'nn 24 26.pdf'): not a scan but gazette
+pages traced to filled paths by 'Microsoft: Print To PDF'. The glyph tables of the 2017–2024 files read all of it but one digit of the enacting
+clause; `render_outlines.py --text` draws the pages. The Ministry also posts 15/18
+(`2023/10/Pravilnik-o-nacinu-pracenja-i-ocjenjivanja-ucenika-u-osnovnoj-i-srednjoj-skoli-NN-ZZH-15-18.pdf`), with the same text layer.
+
+**Amendment check.** Assessment: 24/26 cites the base as 15/18 alone. School boards: the Ministry's public notice of July 2026
+(`2026/07/natjecaj-sk.-odbori-srpanj-2026.pdf`, scan) cites '12/18 i 13/18'. Supervision: no amending act in the yearly indexes of 2018 and 2019 nor
+in the lists of contents of the issues of 2023 to 2025 (all but 1/23), read in MH-3188; for 2020 to 2022 this rests on the sweep of MH-3012, which lists none.
+Issues of 2026 need a subscription.
+
+**Found on the way: two acts of 2024 missing from the school laws** (MH-3499). 13/24 (item 457) corrects 11/24 čl. 15: the new text is čl. 88a of
+the secondary school law, not čl. 88. 17/24 (Zakon o dopuni) adds words to čl. 23 st. (1) of the primary school law.

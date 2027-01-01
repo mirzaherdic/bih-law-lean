@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3188 · Ingested three Zapadnohercegovački kanton school rulebooks: assessment (15/18 with 24/26), supervision (15/18), school boards (12/18 with 13/18); 83 articles. Filed MH-3497 (norms), MH-3498 (the other rulebooks) and MH-3499 (school laws lack 13/24 and 17/24).
 - 2027-01-01 · MH-3183 · Norms of the Bosansko-podrinjski kanton standards for secondary (10/23, 252 norms) and higher education (13/26, 224 norms) extracted, every paragraph and item covered; candidate search filed as MH-3490
 - 2027-01-01 · MH-3181 · Ingested the two Kanton Sarajevo rulebooks on adult education in Službene novine KS 12/26 (public documents: 32 articles, 14 forms; andragogic documentation and records: 52 articles, 20 forms), read from outlines and images; norms MH-3491, standards 32/16 and 27/21 MH-3492.
 - 2027-01-01 · MH-3190 · Ingested five acts of Srednjobosanski kanton: textbook standard (6/24, 4/26), criteria on redundant teachers (11/20, which replaced 9/18), pedagogical standards of preschools (17/04, 8/06; incomplete), primary (8/05) and secondary schools (15/02); norms MH-3506, MH-3507

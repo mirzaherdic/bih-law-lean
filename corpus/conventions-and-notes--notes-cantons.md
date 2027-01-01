@@ -151,8 +151,6 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Health care laws (MH-213) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o unutarnjim poslovima and Zakon o policijskim službenicima (MH-215) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-797) | `notes/canton-zapadnohercegovacki.md` |
-| Preschool, adult education, recognition and education inspection laws (MH-795) | `notes/canton-zapadnohercegovacki.md` |
-| Textbook law (MH-865) | `notes/canton-zapadnohercegovacki.md` |
 | Civil service laws and the budget users' pay law (MH-869) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o organizaciji tijela uprave (MH-948) | `notes/canton-zapadnohercegovacki.md` |
 | Laws on the attorney's office and the legal aid institute (MH-994) | `notes/canton-zapadnohercegovacki.md` |
@@ -169,6 +167,9 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Police collective agreement (MH-1871) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o radu (MH-1884) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o arhivskoj djelatnosti (MH-2140) | `notes/canton-zapadnohercegovacki.md` |
+| Preschool, adult education, recognition and education inspection laws (MH-795) | `notes/canton-zapadnohercegovacki--education.md` |
+| Textbook law (MH-865) | `notes/canton-zapadnohercegovacki--education.md` |
+| Rulebooks on assessment, supervision and school boards (MH-3188) | `notes/canton-zapadnohercegovacki--education.md` |
 | Spatial planning and construction laws (MH-217) | `notes/canton-zapadnohercegovacki--spatial-planning.md` |
 | Health care laws (MH-177) | `notes/canton-zenicko-dobojski.md` |
 | Zakon o prostornom uređenju i građenju (MH-181) | `notes/canton-zenicko-dobojski.md` |
