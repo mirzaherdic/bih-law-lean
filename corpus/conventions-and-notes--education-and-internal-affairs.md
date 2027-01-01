@@ -32,6 +32,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | The Tuzlanski kanton research bylaws (MH-1265: Službene novine TK 15/18 with 18/22, 16/18, 17/18 with 20/22 and 4/26, 18/18 with 3/26) | `conventions/education--cantons-ks-tk.md` |
 | The Kanton Sarajevo rulebook on the Register of research institutes (MH-1288: Službene novine KS 22/22) | `conventions/education--cantons-ks-tk.md` |
 | The Kanton Sarajevo norms for higher education and the law on co-financing state institutions (MH-3174 …) | `conventions/education--cantons-ks-tk.md` |
+| The Kanton Sarajevo rulebooks on higher education (MH-3175: registers 46/23, accreditation 48/23, titles 46/23 with 3/24 and 41/24; text in scripts/corpus/ks_higher_education_rulebooks_norms.txt) | `conventions/education--cantons-ks-tk.md` |
 | Cantonal education laws (MH-148, the Unsko-sanski kanton laws on primary, secondary and higher education) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal pedagogical standards (MH-435, the USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal education laws of Županija Posavska (MH-157 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |

@@ -262,3 +262,22 @@ Acts: `canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-o
 - **17/24**: čl. 4 has two items a) (the norms stand on the article). Čl. 5 st. (2) cites 'člana 2. tač. c) do g)' without the paragraph. Čl. 8 applies the law on institutions (`fbih/uredba-sa-zakonskom-snagom-o-ustanovama`) and the founding acts at the
   level of BiH 'accordingly'. The Ministry's internal rulebook that carries the law out is MH-3176.
 - **Coverage**: all 36 and 9 articles, 342 and 30 norms, no unit unread. Next: candidate search MH-3480.
+
+## Rulebooks on registers, accreditation and academic titles (MH-3175)
+
+Acts: `canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa` (REG), `canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa` (ACC), `canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama` (TIT); the law on higher education 36/22 is HEL. Every ACC norm carries the
+condition that it is the wording before 21/25 (29. 5. 2025); TIT čl. 10 st. (3) is missing (26/24) and has no norm. The form Reg-VŠU (REG Prilog 1) has no norm of its own: čl. 26 st. (1) and (2) hold its
+contents. Leads noticed while reading, none searched or decided:
+
+- Time of the first accreditation: ACC čl. 10 st. (1) lets a new institution apply three to five years after the work permit; HEL čl. 78 st. (1) has the procedure completed within four years of the ruling, HEL čl. 49 st. (3)
+  within one year.
+- Withdrawal of the permit: ACC čl. 29 st. (2) on the day the refusal becomes legally binding (pravomoćnost), čl. 34 within 15 days of the refusal. čl. 34 does not say which refusal it means, while after the refusal of a study
+  programme čl. 29 st. (3) only stops enrolment and allows a new request after one to two years.
+- Outcomes, ACC čl. 24 st. (3), 28 st. (1), 29 st. (1): where exactly half of the criteria are met fully or largely and half partly, neither b) (more than half met) nor c) (one not met, or more than half partly met) applies.
+- Comments on the draft report: 15 days (ACC čl. 14 st. (5), institution), 7 days (čl. 21 st. (5), study programmes); different procedures, unless a programme is accredited within the institution (čl. 16 st. (1) c)).
+- Renewal: ACC čl. 27 st. (2) and 33 and HEL čl. 79 st. (1) six months before expiry; ACC čl. 22 st. (4) 12 to 18 months for study programmes. The plan for removing shortcomings of ACC čl. 34 is named nowhere else in ACC.
+- Expert commission: REG čl. 10 st. (1) b) seats a representative of the applicant, while HEL čl. 42 st. (3) and REG čl. 10 st. (5) exclude a conflict of interest; REG čl. 13 st. (2) carries the same members over to the professional commission.
+- Member unit or department: REG čl. 15 st. (2) b) asks for the senate's consent, HEL čl. 50 st. (1) for that of the senate and of the Government; the members are proposed by the institution or the council of the member unit (REG čl. 16
+  st. (2)), by the council (HEL čl. 50 st. (4)).
+- Guarantee: REG čl. 8 st. (3) cites 'st. (1)' for st. (2) c) and adds the product to 500.000 KM up to 1.000.000 KM, which fits the range of HEL čl. 45 st. (1). REG čl. 25 st. (1) cites čl. 30 for čl. 26.
+- Titles: TIT čl. 6 and čl. 2 e) to h) give both magistar and doktor for the same integrated study of 300 or 360 ECTS and leave the choice to the List, which is not in the corpus.

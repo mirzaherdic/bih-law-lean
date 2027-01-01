@@ -175,3 +175,10 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   An optimal number, load or area is a `definition`; a floor or ceiling is an `obligation`, `prohibition` or `permission`. 17/24: `institution (one of the seven institutions of čl. 2 st. (1))`,
   `canton (Kanton Sarajevo; its budget)`. Keys: `students_per_line`, `students_per_line_part_time`, `students_per_group` (`_min`, `_max`), `hours_per_year_min` / `_max`, `hours_per_lecture_hour`,
   `per_students`, `per_users`, `users_min` / `_max` / `_above`, `librarian_count`, `clerk_count`, `computers_min` / `_max` / `_above`, `area_m2_per_student` (`_min`, `_max`), `area_m2_per_worker`, `fraction_min_teachers`.
+
+- The Kanton Sarajevo rulebooks on higher education (MH-3175: registers 46/23, accreditation 48/23, titles 46/23 with 3/24 and 41/24; text in `scripts/corpus/ks_higher_education_rulebooks_norms.txt`) follow the higher education law's
+  conventions (MH-220) and add `expert commission (ekspertna komisija)`, `registrar commission (Komisija matičara)`, `professional commission (stručna komisija)`, `accreditation commission (Komisija stručnjaka)`, each with
+  `… member`, `reviewer (recenzent)`, `higher education institution or member unit (visokoškolska ustanova/članica)`, `Register of higher education institutions (…)`, `Register of study programmes (…)`, `List of academic titles
+  (Spisak)`. Documents to enclose, tasks and conditions are one norm per item; the contents of a study (elaborat), report or register and the steps of a procedure one norm with a `covered` record. A window ('najranije … a najkasnije')
+  is a permission with `waiting_years_min` and an obligation with `deadline_years`. Keys: `deadline_working_days`, `fraction_min_teachers` / `_associates` / `_other_employees`, `fraction_above`, `fraction_above_partly_met`,
+  `count_min_not_met`, `count_academic` / `_international` / `_business` / `_students`, `count_min_study_programmes`, `generations_min`, `cycles_covered_min`, `ects_credits_longer` (the credits of the longer of two lengths of study).

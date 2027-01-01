@@ -86,6 +86,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o pružanju besplatne pravne pomoći (MH-2945) | `notes/canton-sarajevo.md` |
 | Implementing acts on schools (MH-3008) | `notes/canton-sarajevo.md` |
 | Norms for higher education and the law on co-financing state institutions (MH-3174) | `notes/canton-sarajevo.md` |
+| Rulebooks on registers, accreditation and academic titles (MH-3175) | `notes/canton-sarajevo.md` |
 | Police officials law (MH-197) | `notes/canton-srednjobosanski.md` |
 | Zakon o prostornom uređenju and Zakon o građenju (MH-199) | `notes/canton-srednjobosanski.md` |
 | Zakon o unutarnjim poslovima (MH-773) | `notes/canton-srednjobosanski.md` |

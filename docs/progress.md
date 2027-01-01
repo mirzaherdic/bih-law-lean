@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3175 · Norms of three Kanton Sarajevo rulebooks on higher education extracted: registers 46/23 (190), accreditation 48/23 before 21/25 (191), titles 46/23 with 3/24 and 41/24 (34); coverage complete; candidate search filed
 - 2027-01-01 · MH-3166 · Ingested the four RS higher education bylaws of 2021 (fields of education 64/21, Register 71/21, records 88/21, licensing procedure 102/21; 45 articles and 12 annexes); 2 lint entries; norm extraction filed.
 - 2027-01-01 · MH-3172 · 162 norms of three state education acts (Agency law 88/07: 67; diploma instruction 86/09, 39/23: 58; rulebook on the education of refugees 42/17: 37), every paragraph and item read; new notes file corpus/notes/state--schools-and-diplomas.md; search filed
 - 2027-01-01 · MH-3167 · RS education bylaws on vladars.rs: no text obtained (Wayback Machine refused with 429, the Ministry's site timed out, searches found no other copy); each act's state recorded, line of work closed; record in corpus/sources/rs--education-ministry-copies.md.
