@@ -148,6 +148,9 @@ TWO_WORDS = {
     ("state/protokol-o-uklanjanju-nezakonite-trgovine-duhanskim-proizvodima", "čl. 31", "osoba osoba"):
         "'… ili, ako je ta osoba osoba bez državljanstva, države na čijoj teritoriji …': the subject 'ta osoba' followed by its "
         "predicate 'osoba bez državljanstva' ('a stateless person'); MH-3088",
+    ("fbih/instrukcija-o-strukturi-i-upotrebi-medjunarodnog-broja-bankovnog-racuna-iban", "čl. 4", "xxxx xxxx"):
+        "'(xxxx xxxx xxxx xxxx xxxx)': a pattern of five groups of four characters, showing how the IBAN is printed on paper, "
+        "not words; MH-3146",
 }
 
 

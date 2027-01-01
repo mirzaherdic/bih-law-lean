@@ -1,0 +1,31 @@
+{
+  "title": "Uredba o uslovima i načinu plaćanja gotovim novcem",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 72/15, 82/15",
+  "source_urls": [
+    "https://www.fmf.gov.ba/Content/Open/100980?n=Uredba_o_uslovima_i_načinu_plaćanja_gotovim_novcem.docx"
+  ],
+  "fetched_at": "2027-01-01T16:29:09Z",
+  "consolidated": true,
+  "consolidation": {
+    "status": "unofficial",
+    "by": "Federal Ministry of Finance",
+    "by_bs": "Federalno ministarstvo finansija",
+    "label": "prečišćena neslužbena verzija",
+    "evidence": "headed 'prečišćena neslužbena verzija'"
+  },
+  "articles": 11,
+  "notes": [
+    "Text: the Federal Ministry of Finance's DOCX file (fmf.gov.ba, 'Zakoni'), headed 'prečišćena neslužbena verzija'; the project did not apply the amendments. The gazette pages need a subscription and were not read.",
+    "Act lists of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih --from 2000 --to 2026, read 2027-01-01 up to issue 101/26): no amendment but those named here. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004 and 005 were not conclusive.",
+    "Government of the Federation of BiH, under čl. 15 st. 2 of the Zakon o unutrašnjem platnom prometu 48/15. That law ended on 13. 8. 2026 (Zakon o računima za plaćanje 59/26, čl. 68); the decree is applied until the Government makes a new one under čl. 36 st. 8 of 59/26, where it does not contradict that law (59/26 čl. 66 st. 1, 3). No new decree is in the act lists to 101/26.",
+    "82/15 (23. 10. 2015) is in force from the day after its publication. Checked: compared word by word with 72/15 as published (the Tax Administration's PDF on pufbih.ba), every difference is a change that 82/15 orders.",
+    "Kept as printed: the first paragraph of čl. 8 has no '(1)', though st. 3 cites 'stav (1)'; čl. 10 st. 1 tač. f cites čl. 4 for the cash limit, which čl. 7 sets too; čl. 10 st. 1 'prekšaj'; čl. 3 st. 1 tač. i ends with 'i' though tač. k follows tač. j."
+  ],
+  "published": {
+    "issue": "72/15",
+    "date": "2015-09-18",
+    "source": "act list of Službene novine FBiH 72/15 on sluzbenilist.ba (gazette_toc.py, MH-3146)"
+  }
+}

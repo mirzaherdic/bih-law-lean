@@ -24,7 +24,7 @@ From the act lists and the Federal Ministry of Internal Affairs' list of rules o
 
 | Bylaw | Gazette | Text |
 |---|---|---|
-| Decree on the protection and transport of cash | 76/15 | **Readable**: Government `2015/uredbe/25.html` |
+| Decree on the protection and transport of cash | 76/15 | **Readable**: Government `2015/uredbe/25.html`; 73/21 amends it and was not found (MH-3146). Ingest: MH-3439 |
 | Rulebooks: firearms; identity card; record books of the Federal ministry, of the cantonal ministries, of agencies and internal services; guards' actions and use of force; periodic checks (60/15; new 40/16); technical means and equipment | 92/14 | Not found (uip-zzh.com, Internet Archive, two web searches); fmup.gov.ba has working versions only |
 | Rulebook on the end of the rulebook on kinds of technical devices (70/09); **not an amendment of 92/14** | 98/15 | Not found |
 | Certificate; training programme | 46/15, later 31/22 | PDFs on fmup.gov.ba; the archive copies tried are cut off at 1 MB: unread |

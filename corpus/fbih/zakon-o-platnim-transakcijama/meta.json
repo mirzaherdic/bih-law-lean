@@ -1,0 +1,55 @@
+{
+  "title": "Zakon o platnim transakcijama",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 32/00, 28/03",
+  "source_urls": [
+    "https://www.fmf.gov.ba/Content/Open/101015?n=Zakon_o_platnim_transakcijama.docx"
+  ],
+  "fetched_at": "2027-01-01T16:29:09Z",
+  "consolidated": true,
+  "consolidation": {
+    "status": "unofficial",
+    "by": "Federal Ministry of Finance",
+    "by_bs": "Federalno ministarstvo finansija",
+    "label": "prečišćena neslužbena verzija",
+    "evidence": "headed 'prečišćena neslužbena verzija'"
+  },
+  "articles": 40,
+  "notes": [
+    "Text: the Federal Ministry of Finance's DOCX file (fmf.gov.ba, 'Zakoni'), headed 'prečišćena neslužbena verzija'; the project did not apply the amendments. The gazette pages need a subscription and were not read.",
+    "Act lists of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih --from 2000 --to 2026, read 2027-01-01 up to issue 101/26): no amendment but those named here. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004 and 005 were not conclusive.",
+    "In force until the Zakon o platnim uslugama 59/26 starts to apply (its čl. 138, 139; ingest: MH-3142).",
+    "28/03 was published on 26. 6. 2003. Its text and the gazette pages of 32/00 were not found, so the consolidation is not checked against them.",
+    "Čl. 39 gives this law precedence over the law on internal payments, čl. 42 of the Zakon o unutrašnjem platnom prometu 48/15 (in force to 12. 8. 2026) gives it to that law. The law of 2000 that čl. 39 names ended with 56/04.",
+    "Paragraphs are printed '1)' in čl. 4 to 29 and 38, '(1)' in čl. 13, 30 to 37; points of čl. 2 and 29 '1)'.",
+    "Kept as printed: the title of čl. 5 breaks off ('Unutarbankarski transfer (intra) i'); čl. 35 has a '(1)' and no st. 2; 'Član 39' without a full stop; čl. 36 and 38 without a title; capital 'I' for 'i' in čl. 1; 'credita' and 'credit'; čl. 7 st. 2 'stava jedan'.",
+    "Spacing and line-end hyphens set right: 'treću stranu.U skladu' read 'treću stranu. U skladu'; 's krajnjom nepažnjom,odgovorna' read 's krajnjom nepažnjom, odgovorna'; 'jednosta- vnim' read 'jednostavnim'; '1)\"Račun\"' read '1) \"Račun\"'."
+  ],
+  "published": {
+    "issue": "32/00",
+    "date": "2000-08-30",
+    "source": "act list of Službene novine FBiH 32/00 on sluzbenilist.ba (gazette_toc.py, MH-3146)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2000-09-07",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 40",
+      "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u"
+    },
+    "applies_from": {
+      "date": "2000-09-07",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 40",
+      "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u"
+    },
+    "ends": {
+      "unknown": "it ends on the day the Zakon o platnim uslugama 59/26 starts to apply (its čl. 138), 'nakon isteka šest mjeseci' from 13 August 2026 (čl. 139), which leads to 13 or 14 February 2027; validity.py has no rule that counts months",
+      "decided_by": "a month-counting rule in scripts/corpus/validity.py, or an official statement of the day"
+    },
+    "issue": "MH-3146"
+  }
+}

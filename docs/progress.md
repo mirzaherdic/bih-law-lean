@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3146 · FBiH payment acts ingested from the Ministry of Finance's Word files: law on internal payments 48/15 (ended 13. 8. 2026 by 59/26 on payment accounts), cash decree 72/15, 82/15, law on payment transactions 32/00, 28/03 and five instructions. The three instructions of 83/15 ended with 100/26 and were left out. Follow-ups: norms MH-3437, search MH-3438, decree on transport of cash MH-3439.
 - 2027-01-01 · MH-3164 · Ingested ten acts on RS higher education: the Agency's three standards (73/26), its Statute, rulebooks on thematic evaluation, register, fees and internal quality, the instruction on changing study programmes, and the List of titles (117/14 with the List of 120/18, in force); extraction filed (MH-3467, MH-3468)
 - 2027-01-01 · MH-3143 · RS laws on payment services (67/26, in force 1 January 2027), electronic money (1/24, 67/26), internal payments (52/12 to 67/26) and interbank fees (38/22) ingested; no lint entry; extraction and search filed
 - 2027-01-01 · MH-3163 · Norms of five RS acts on higher education extracted: 42/24 on the Agency (258), 33/14 on titles (70), the Agency's rulebooks on accreditation (201), initial accreditation (87) and recognition (61); the repealed 67/20 left out with the reason (42/24 čl. 60)
