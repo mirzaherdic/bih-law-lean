@@ -116,3 +116,16 @@ Acts: `canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredo
 - `days_after_adoption` 0: in force 'danom donošenja'.
 - 'stavaka 1. i 2. ovoga članka' (7/16 čl. 1 st. 2) is read as the two paragraphs of the new čl. 14 st. 3; why: `meta.json`.
 - Candidates BIH-3109 and BIH-3110: `documentation/leads/mh-2148-sbk-assessment-amendments.md`.
+
+## School standards, textbook standard, criteria on redundant teachers (MH-3190)
+
+Acts: `canton-srednjobosanski/pravilnik-o-udzbenickom-standardu`, `canton-srednjobosanski/kriteriji-i-procedure-zbrinjavanja-nastavnika`,
+`canton-srednjobosanski/pravilnik-o-pedagoskim-mjerilima-za-osnovne-skole`, `canton-srednjobosanski/pedagoski-standardi-za-srednje-skole`,
+`canton-srednjobosanski/pedagoski-standardi-za-predskolski-odgoj-i-obrazovanje`
+
+- **Two languages**: the primary school rulebook is the Croatian text, the others the Bosnian. 'odjel' is 'odjeljenje', 'skupina' is 'grupa', 'ravnatelj' is 'direktor'.
+- **Chapters as articles**: the primary and secondary standards have no articles. Cite `čl. IV` and the paragraph by position; a table row is a line of its
+  paragraph, its cells divided by ' | '.
+- **Silence proves nothing** in the preschool standards after čl. 16 item 5, nor at a `[…]` in the secondary standards; `meta.json` has what the Croatian column says there.
+- **Preschool standards** rest on the law of 11/01, repealed by 10/17; the gazette still cites them as in force in 2025 and 2026.
+- **Class sizes of 2020/2021**: 11/20, item 660, allowed other numbers for that school year only. Not in the text.

@@ -265,6 +265,8 @@ of 2013 only 1, 2, 4 and 5.
 | Textbooks | None found. The proposal was postponed at the Assembly's session of 30. 11. 2011; 8/14 planned it again. The rulebook on the textbook standard 6/24 governs instead |
 | Primary school law čl. 6–12 and 92–99 | Not searched again; the record of MH-851 stands |
 
+The first six acts of the table are settled in MH-3190 (`canton-srednjobosanski--school-standards.md`): 9/18 is repealed, 11/20 (item 679) replaced it.
+
 **Implementing acts.** Files under `https://mozks-ksb.ba/wp-content/uploads/` unless another address is given.
 
 | Act | Gazette | File | State |
