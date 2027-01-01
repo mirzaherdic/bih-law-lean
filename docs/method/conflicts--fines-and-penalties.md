@@ -137,6 +137,10 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
 - **The parent of a child under 14: a cantonal fine for the neglect against ZP čl. 40 st. 7** ('kao da ga je sam učinio'; MH-2033, MH-2682, MH-2683, MH-2736, MH-2761, MH-2767, BIH-2797, 2798, 2891, 2892, 2908, 2909, certified): read as one misdemeanour. The person, omission and consequence are the same, and
   st. 7 has no fine of its own but sends to the canton's fine for the child's offence, so čl. 12 st. 3 does not make two. An inference: prove two misdemeanours as a control, and 'maloljetnik' kept to 14 to 18 (čl. 40 st. 8) as another. Where the ranges overlap, no two duties
   collide: write one range as a permission and the other as a duty (BIH-2798).
+- **An order that closes a place in an epidemic, under the item on orders barring a place and the later item on epidemic orders** (ZDK, TK; MH-2848, BIH-2799, 2800, proved once): one order, one act, so one misdemeanour. 'Mjere za zaštitu … od zaraznih bolesti' is a class,
+  compared whole, and the conditions cross. Prove the closures taken apart (the later item prevails) and two misdemeanours as controls.
+- **A drunk person's quarrel, under the item on quarrels and the item on drinking that leads to a disturbance** (TK, BPK; MH-2848, BIH-2801, 2913, proved once): the harm is the same, but the acts named differ (the quarrel, the drinking), and ZP čl. 2 st. 2 ties a misdemeanour to the act. No words
+  decide whether they are one or two. Prove both; the finding stays a `candidate`, also after a cross-check.
 - Čl. 19 lets a fine go below the minimum in mitigating circumstances: use a witness without them, or one above a ceiling.
 - **Fines of state acts** (state Zakon o prekršajima, 41/07 to 65/20; MH-1466): the same tests. Čl. 21 has the rule of čl. 24 and binds the courts of both
   entities and Brčko (čl. 8 st. 2). All state fines come from laws of BiH or decisions of the Council of Ministers (čl. 4), so two state laws are 'two laws of
