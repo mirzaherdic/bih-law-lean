@@ -1,0 +1,101 @@
+{
+  "act_dir": "canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu",
+  "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "law",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24",
+  "version": "the corpus text of 17/22 with 10/23 and 20/24 applied",
+  "id": "usk-imov-13",
+  "module": "UskImov13",
+  "title": "Una-Sana law on declaring officials' property čl. 13 st. 2, 4: keeping a gift, by its value",
+  "situation": {
+    "name": "Gift",
+    "doc": "A gift, other than money or a security, received in connection with public office, by its market value in KM."
+  },
+  "measures": [
+    {
+      "field": "value",
+      "name": "vrijednost poklona",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 13 st. 7",
+        "quote": "Vrijednost poklona je njegova tržišna vrijednost."
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Keeping",
+    "doc": "whether the gift may be kept",
+    "values": [
+      {
+        "ctor": "zadrzati",
+        "label": "mogu zadržati"
+      },
+      {
+        "ctor": "predati",
+        "label": "ne smiju zadržati"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every gift: čl. 13 st. 2 and 4 divide them by value",
+    "evidence": {
+      "article": "čl. 13 st. 4",
+      "quote": "Poklone iznad vrijednosti iz stava (2) ovog člana"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 13 st. 2",
+      "norm": "canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu#cl-13-2",
+      "when": [
+        [
+          "le",
+          "value",
+          200
+        ]
+      ],
+      "out": "zadrzati",
+      "evidence": "Poklon u vrijednosti do 200,00 KM nosioci javne funkcije, odnosno rukovodeći državni službenik mogu zadržati i ne trebaju ga prijaviti."
+    },
+    {
+      "cite": "čl. 13 st. 4",
+      "norm": "canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu#cl-13-4",
+      "when": [
+        [
+          "gt",
+          "value",
+          200,
+          {
+            "ref": "čl. 13 st. 2",
+            "quote": "Poklon u vrijednosti do 200,00 KM",
+            "words": "iznad vrijednosti iz stava (2) ovog člana"
+          }
+        ]
+      ],
+      "out": "predati",
+      "evidence": "Poklone iznad vrijednosti iz stava (2) ovog člana nosioci javne funkcije i rukovodeći državni službenik ne smiju zadržati, već su ih obavezni prijaviti i predati organu vlasti"
+    }
+  ],
+  "readings": [
+    "'do 200,00 KM' includes 200 (le), as čl. 4 tač. k says 'ne prelazi 200,00 KM'; 'iznad' is above (gt). 'Mogu zadržati' and 'ne smiju zadržati' are taken as the two outcomes of one question."
+  ],
+  "outside": [
+    {
+      "article": "čl. 13 st. 5",
+      "quote": "ne smije primiti novac, ček ili drugi vrijednosni papir bez obzira na iznos",
+      "status": "unsupported",
+      "why": "another act (receiving) and no threshold; read by hand: for money the special rule with 'bez obzira na iznos' prevails over st. 2"
+    },
+    {
+      "article": "čl. 4 tač. k",
+      "quote": "pokloni čija vrijednost ne prelazi 200,00 KM nisu obuhvaćeni ovim Zakonom",
+      "status": "unsupported",
+      "why": "scope, not an outcome; the same limit as st. 2"
+    }
+  ],
+  "known": []
+}

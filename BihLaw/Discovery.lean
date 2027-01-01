@@ -336,6 +336,8 @@ import BihLaw.Discovery.TkZso5
 import BihLaw.Discovery.TkZup32
 import BihLaw.Discovery.TkZzz161
 import BihLaw.Discovery.TkZzz193
+import BihLaw.Discovery.UskImov13
+import BihLaw.Discovery.UskImov4
 import BihLaw.Discovery.UskKup16
 import BihLaw.Discovery.UskKup35
 import BihLaw.Discovery.UskPson11

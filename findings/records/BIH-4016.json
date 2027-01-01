@@ -1,0 +1,41 @@
+{
+  "id": "BIH-4016",
+  "status": "candidate",
+  "found_in": "MH-2998",
+  "found_at": "2027-01-01",
+  "title": "'Poklon u smislu ovog Zakona' defined twice in the Una-Sana law on declaring officials' property: a benefit given to the holder of public office or to another person of čl. 1 (čl. 4 tač. k), and one given to the holder of public office (čl. 13 st. 1)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24",
+      "article": "čl. 4 tač. k",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658",
+      "quote": "„poklon“ u smislu ovog Zakona smatra se lična korist u vezi sa vršenjem javne dužnosti, a podrazumijeva: stvari, prava, usluge bez naknade, te neku drugu ličnu korist datu ili obećanu nosiocu javne funkcije ili drugom licu iz člana 1. ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24",
+      "article": "čl. 13 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658",
+      "quote": "Poklonom u smislu ovog Zakona smatra se lična korist u vezi sa vršenjem javne dužnosti, odnosno obavljanjem poslova svog radnog mjesta, a podrazumijeva: stvari, prava, usluge bez naknade, te neku drugu ličnu korist datu ili obećanu nosiocu javne funkcije."
+    }
+  ],
+  "defect": {
+    "term": "poklon",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "Both paragraphs say what a gift is 'u smislu ovog Zakona'. A free journey worth 1,000 KM given to the spouse who lives with an official, in connection with the office, is a gift by čl. 4 tač. k ('drugom licu iz člana 1.': čl. 1 st. 3 names relatives of the household) and not by čl. 13 st. 1, which names only the holder of public office as the one who gets it.",
+    "reading": "Each is read as a full definition ('u smislu ovog Zakona smatra se'), and 'drugo lice iz člana 1.' takes in the relatives of čl. 1 st. 3. If čl. 13 st. 1 were a short form of čl. 4 tač. k, one meaning would remain; the act does not say so."
+  },
+  "explanation": "The act defines a gift twice for its whole text, with different receivers. What depends on it is whether a benefit given to a relative, or to a managing civil servant, has to be declared and handed over (čl. 13 st. 4, čl. 15). Doubts: (1) čl. 13 st. 4 binds the managing civil servant too and st. 1 speaks of 'poslova svog radnog mjesta', so st. 1 is loosely worded and a court may read it with čl. 4 tač. k; (2) čl. 13 st. 8 extends the rules on receiving to persons who take a gift 'u korist nosioca javne funkcije', which covers part of these cases but not a benefit the relative keeps; (3) čl. 4 tač. k leaves out gifts from close relatives and gifts up to 200 KM, which čl. 13 st. 1 does not say; čl. 13 st. 2 has the same limit, so this was not used."
+}

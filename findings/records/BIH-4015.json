@@ -1,0 +1,50 @@
+{
+  "id": "BIH-4015",
+  "status": "candidate",
+  "found_in": "MH-2998",
+  "found_at": "2027-01-01",
+  "title": "'Nosioci javnih funkcija' in the Una-Sana law on declaring officials' property: with the 'ostala imenovana lica' (čl. 1 st. 1) and without them (čl. 4 tač. n, only tač. a to d)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24",
+      "article": "čl. 1 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658",
+      "quote": "izabranih i imenovanih dužnosnika, nosioca izvršnih funkcija, savjetnika, ostalih nosioca javnih funkcija i ostalih imenovanih lica (u daljem tekstu: nosioci javnih funkcija)"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24",
+      "article": "čl. 4 tač. n",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658",
+      "quote": "„nosiocima javnih funkcija“ u smislu ovog zakona smatraju se lica iz tačke a) do d) ovog člana."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24",
+      "article": "čl. 4 tač. g",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658",
+      "quote": "„ostalim imenovanim licima“ smatraju se lica zaposlena u institucijama iz tačke f) ovog člana imenovana u komisije ili radna tijela"
+    }
+  ],
+  "defect": {
+    "term": "nosiocima javnih funkcija",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "Čl. 1 st. 1 counts the 'ostala imenovana lica' among the holders of public office for the rest of the text. Čl. 4 tač. n says that in the sense of this law the holders are the persons of tač. a to d; the 'ostala imenovana lica' are tač. g. An employee of a public institution appointed to commissions, with yearly fees of two average wages or more, who holds none of the offices of tač. a to d, is a holder of public office by čl. 1 and not by čl. 4 tač. n.",
+    "reading": "Both are read as full definitions for the whole act: 'u daljem tekstu' and 'u smislu ovog zakona smatraju se'. If čl. 4 tač. n only gave examples, or čl. 1 only an abbreviation that čl. 4 then narrows, one meaning would remain; the act says neither."
+  },
+  "explanation": "Law 20/24 added the 'ostala imenovana lica' to čl. 1 st. 1 and as tač. g to čl. 4, and left the closing items m and n with 'tačke a) do d)'. The result matters for fines: these persons must declare their property ('lica iz člana 1.', čl. 9 to 11), but čl. 22a st. 1 fines the 'nosilac javne funkcije' and the managing civil servant. By čl. 1 they can be fined, by čl. 4 tač. n they cannot; the same for a request of the Office (čl. 11a) and for gifts (čl. 13). Doubts: (1) the amendment plainly meant to bring these persons in, so a court may read tač. n as left behind by mistake; no words say so; (2) an abbreviation in the scope article is often weaker than a definition in the article on terms; (3) tač. b also takes in 'druga lica, koja su izabrana i imenovana' by or with the consent of an assembly, a council, the Government or a mayor, so the witness must be someone appointed by the director of the institution."
+}

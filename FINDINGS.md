@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1765** (cross-checked: **1765**) · Candidates: **1097** · Rejected: **876**
+Certified: **1765** (cross-checked: **1765**) · Candidates: **1102** · Rejected: **876**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -30733,6 +30733,25 @@ Who: the school board of a primary or secondary school in Županija Zapadnoherce
 - **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 118 st. 1 tač. b (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm)
   > prestanak zaposlenja ili prestanak vršenja određenog zvanja, poziva ili zanimanja
 
+### BIH-4012 · Una-Sana law on declaring officials' property: proceedings already begun are finished under the amended law (čl. 28 st. 1), which fines a yearly declaration over three months late with 3,000 to 5,000 KM (čl. 22a st. 1 tač. e, čl. 4 tač. p), where the law at the time set 1,000 to 2,500 KM, vs no punishment whose amount was not laid down before the act (FBiH Zakon o prekršajima čl. 4) and none heavier than at the time (European Convention čl. 7 st. 1)
+
+Severity: high · Kind: duty conflict · Scope: cross jurisdiction
+
+An official's yearly declaration for 2023 was due by 31 January 2024 (čl. 10 in the version 17/22). It reached the Office in the middle of June 2024, and misdemeanour proceedings were begun in July. Law 20/24 came into force on 3 August 2024. The law at the time of the act knew for a yearly declaration only 'kašnjenje', with 1,000 to 2,500 KM and no limit of three months. The amended law calls a declaration more than three months late 'neprijavljivanje' and fines it with 3,000 to 5,000 KM; its čl. 28 st. 1 has the proceedings finished under it. So whoever decides must fine at least 3,000 KM, and may not go above 2,500 KM: that amount was not laid down before the act (Zakon o prekršajima čl. 4), and it is heavier than the one that applied (Convention čl. 7 st. 1). Čl. 113 st. 2 of the Zakon o prekršajima names the norm to apply against other laws in the Federation; across legal orders that leaves a finding of subordinate illegality. Čl. 28 st. 3 does not help: it gives the low fine (500 to 1,000 KM) only to those who had delivered no form by 3 August 2024, so the official who delivered late fares worse than the one who never did. Doubts: (1) 'započeti postupci' may mean only the Office's own procedures of receipt and verification; the heading 'Primjena Zakona na pokrenute postupke' and the words make no such difference, and st. 3 of the same article is about fines. (2) Čl. 4 may be read as asking only that some amount was laid down before, which it was; then the clash rests on the Convention alone. (3) The Convention speaks of a 'krivično djelo'; that it reaches such a misdemeanour follows from the Court's case law on the nature of the offence, not from the words. (4) Mitigation (Zakon o prekršajima čl. 19) lets the fine go below 3,000 KM and so meets both: the witness has no mitigating circumstances. (5) For most other acts 20/24 lowered the fines (false data 5,000 to 10,000, now 4,000 to 8,000 KM), and there nothing collides. Both versions of the law are consolidated texts read in corpus/; the version in force was put together by this project from 17/22, 10/23 and 20/24.
+
+- **Canton Unsko-sanski**, Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 28 st. 1 (Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658)
+  > Započeti postupci dovršit će se prema odredbama ovog Zakona.
+- **Canton Unsko-sanski**, Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 22a st. 1 tač. e (Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658)
+  > novčanom kaznom od 3.000 do 5.000 KM, za nepodnošenje godišnje prijave imovine (član 10)
+- **Canton Unsko-sanski**, Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 4 tač. p (Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658)
+  > u slučaju da je dostavljena Uredu u periodu dužem od tri mjeseca od isteka roka iz člana 9., 10., 11. i 11a. ovog Zakona
+- **Canton Unsko-sanski**, Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu (17/22), čl. 22a st. 1 tač. a (Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=581)
+  > Novčanom kaznom od 1.000 do 2.500 KM, za kašnjenje u godišnjem prijavljivanju imovine (član 10.)
+- **Federation of BiH**, Zakon o prekršajima, čl. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Niko ne može biti kažnjen za prekršaj, niti se prema njemu mogu primijeniti prekršajne sankcije ako radnja koja mu se stavlja na teret prije nego što je bila izvršena nije bila zakonom, ili na zakonu osnovanom propisu određena kao prekršaj i za koju zakonom ili drugom na zakonu osnovanom propisu nije propisana vrsta i visina sankcije za učinitelja.
+- **BiH (state)**, Konvencija za zaštitu ljudskih prava i osnovnih sloboda, čl. 7 st. 1 (Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation) [source](https://www.echr.coe.int/documents/d/echr/Convention_BOS)
+  > Isto tako, izrečena kazna neće biti teža od one koja se primjenjivala u vrijeme izvršenja krivičnog djela.
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -41107,6 +41126,36 @@ Who: the body that appoints the head (čl. 113) or the chair and members of the 
 - **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 118 st. 2 tač. a (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm)
   > zabrana vršenja određenih poslova ili funkcija u organima vlasti, trgovačkim društvima ili u drugim pravnim osobama
 
+### BIH-4013 · Una-Sana declaration of property on an electronic form: to be made possible under the law on electronic signature (law čl. 17a st. 1) vs forms signed by hand and handed in or sent by registered post (decree on the Register čl. 8 st. 5)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Once the Office has made electronic filing possible, an official may file the declaration on an electronic form with an electronic signature. The decree of 2022, not changed after law 20/24 brought in čl. 17a (in force 3 August 2024), still requires every form to be signed by hand and delivered in person or by registered post. An official who files only electronically uses what the law allows and breaks the decree. The law stands higher, which names the norm to apply but leaves the decree unlawful on this point. Doubts: (1) the clash arises only after the 'tehničke pretpostavke' exist and the Office opens the way; whether it has, was not found in corpus/; (2) a qualified electronic signature may count as one made by hand, but the two ways of delivery in the decree leave electronic filing out all the same; (3) an official can do both, so the clash is between a permission and a duty. The law's web form (čl. 16 st. 2, 4) was not used: 'preuzimaju od Ureda' may mean a form that is downloaded, printed and signed.
+
+- **Canton Unsko-sanski**, Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 17a st. 1 (Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658)
+  > Ured će omogućiti da se prijava imovine može podnositi na elektronskom obrascu u skladu sa odredbama Zakona o elektronskom potpisu BiH
+- **Canton Unsko-sanski**, Uredba o uspostavljanju i vođenju Registra ličnih podataka o imovini i postupku provjere imovine nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 8 st. 5 (Službeni glasnik Unsko-sanskog kantona 20/22, 15/24) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=584)
+  > Obrazac prijave imovine i Obrazac tabele moraju biti svojeručno potpisani i dostavljeni Uredu, neposredno ili preporučenom poštanskom pošiljkom.
+
+### BIH-4015 · 'Nosioci javnih funkcija' in the Una-Sana law on declaring officials' property: with the 'ostala imenovana lica' (čl. 1 st. 1) and without them (čl. 4 tač. n, only tač. a to d)
+
+Severity: medium · Kind: definition defect · Scope: intra act
+
+Law 20/24 added the 'ostala imenovana lica' to čl. 1 st. 1 and as tač. g to čl. 4, and left the closing items m and n with 'tačke a) do d)'. The result matters for fines: these persons must declare their property ('lica iz člana 1.', čl. 9 to 11), but čl. 22a st. 1 fines the 'nosilac javne funkcije' and the managing civil servant. By čl. 1 they can be fined, by čl. 4 tač. n they cannot; the same for a request of the Office (čl. 11a) and for gifts (čl. 13). Doubts: (1) the amendment plainly meant to bring these persons in, so a court may read tač. n as left behind by mistake; no words say so; (2) an abbreviation in the scope article is often weaker than a definition in the article on terms; (3) tač. b also takes in 'druga lica, koja su izabrana i imenovana' by or with the consent of an assembly, a council, the Government or a mayor, so the witness must be someone appointed by the director of the institution.
+
+- Term: nosiocima javnih funkcija
+- defined in: Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 1 st. 1; Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 4 tač. n
+- Failure: unsatisfiable
+- Why: Čl. 1 st. 1 counts the 'ostala imenovana lica' among the holders of public office for the rest of the text. Čl. 4 tač. n says that in the sense of this law the holders are the persons of tač. a to d; the 'ostala imenovana lica' are tač. g. An employee of a public institution appointed to commissions, with yearly fees of two average wages or more, who holds none of the offices of tač. a to d, is a holder of public office by čl. 1 and not by čl. 4 tač. n.
+- Reading it rests on: Both are read as full definitions for the whole act: 'u daljem tekstu' and 'u smislu ovog zakona smatraju se'. If čl. 4 tač. n only gave examples, or čl. 1 only an abbreviation that čl. 4 then narrows, one meaning would remain; the act says neither.
+
+- **Canton Unsko-sanski**, Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 1 st. 1 (Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658)
+  > izabranih i imenovanih dužnosnika, nosioca izvršnih funkcija, savjetnika, ostalih nosioca javnih funkcija i ostalih imenovanih lica (u daljem tekstu: nosioci javnih funkcija)
+- **Canton Unsko-sanski**, Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 4 tač. n (Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658)
+  > „nosiocima javnih funkcija“ u smislu ovog zakona smatraju se lica iz tačke a) do d) ovog člana.
+- **Canton Unsko-sanski**, Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 4 tač. g (Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658)
+  > „ostalim imenovanim licima“ smatraju se lica zaposlena u institucijama iz tačke f) ovog člana imenovana u komisije ili radna tijela
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -46944,6 +46993,36 @@ Who: the prison, which sets the length of a prisoner's annual rest. Witness: a p
   > Zatvorenici koji su na neprekidnom radu proveli 11 mjeseci, uključujući i vrijeme provedeno na liječenju zbog povrede na radu ili profesionalnog oboljenja do kojeg je došlo radom u zavodu, imaju pravo na neprekidan odmor od najmanje 18, a najviše 30 radnih dana u toku jedne godine.
 - **BiH (state)**, Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera, čl. 162 st. 2 (Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)) [source](https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=)
   > Zatvorenici koji su osuđeni na kaznu zatvora do jedne godine i koji su na radu proveli neprekidno šest mjeseci imaju pravo na odmor u trajanju od jednog dana za svakih navršenih mjesec dana rada.
+
+### BIH-4014 · Content of the statement that no property was acquired after leaving office: prescribed by the Office for the Fight against Corruption (Una-Sana law čl. 17 st. 1) vs by the cantonal Government on the Office's proposal (decree on the Register čl. 8 st. 4)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+Čl. 11 st. 2 of the law has an official who leaves office give a statement that no activities to acquire property were begun. Since law 20/24 (in force 3 August 2024) the Office prescribes the look and content of the form of that statement; before, the law said nothing on it and the decree of 2022 gave the content to the Government, on the Office's proposal. The decree was not changed. One content is to be fixed by two bodies: if the Office prescribes it alone, the decree is not followed; if the Government defines it, the content is not the Office's. The law stands higher and is later. Doubts: (1) the 'obrazac' of the statement and the 'sadržaj izjave' could be told apart, the Government giving the substance and the Office the form; but the law gives the Office the content too ('izgled i sadržaj'); (2) the two bodies can issue the same text, the Government on the Office's proposal; the clash is about who decides.
+
+- **Canton Unsko-sanski**, Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 17 st. 1 (Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658)
+  > Izgled i sadržaj obrasca prijave iz člana 16. i obrasca iz člana 11. stav (2) propisuje Ured.
+- **Canton Unsko-sanski**, Uredba o uspostavljanju i vođenju Registra ličnih podataka o imovini i postupku provjere imovine nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 8 st. 3 (Službeni glasnik Unsko-sanskog kantona 20/22, 15/24) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=584)
+  > izjavu da nije pokrenuo nikakve aktivnosti sticanja imovine iz člana 8. Zakona, po završetku javne funkcije po bilo kojem osnovu
+- **Canton Unsko-sanski**, Uredba o uspostavljanju i vođenju Registra ličnih podataka o imovini i postupku provjere imovine nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 8 st. 4 (Službeni glasnik Unsko-sanskog kantona 20/22, 15/24) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=584)
+  > Vlada Unsko-sanskog kantona će na prijedlog Ureda, definisati sadržaj izjave iz stava (3) ovog člana.
+
+### BIH-4016 · 'Poklon u smislu ovog Zakona' defined twice in the Una-Sana law on declaring officials' property: a benefit given to the holder of public office or to another person of čl. 1 (čl. 4 tač. k), and one given to the holder of public office (čl. 13 st. 1)
+
+Severity: low · Kind: definition defect · Scope: intra act
+
+The act defines a gift twice for its whole text, with different receivers. What depends on it is whether a benefit given to a relative, or to a managing civil servant, has to be declared and handed over (čl. 13 st. 4, čl. 15). Doubts: (1) čl. 13 st. 4 binds the managing civil servant too and st. 1 speaks of 'poslova svog radnog mjesta', so st. 1 is loosely worded and a court may read it with čl. 4 tač. k; (2) čl. 13 st. 8 extends the rules on receiving to persons who take a gift 'u korist nosioca javne funkcije', which covers part of these cases but not a benefit the relative keeps; (3) čl. 4 tač. k leaves out gifts from close relatives and gifts up to 200 KM, which čl. 13 st. 1 does not say; čl. 13 st. 2 has the same limit, so this was not used.
+
+- Term: poklon
+- defined in: Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 4 tač. k; Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 13 st. 1
+- Failure: unsatisfiable
+- Why: Both paragraphs say what a gift is 'u smislu ovog Zakona'. A free journey worth 1,000 KM given to the spouse who lives with an official, in connection with the office, is a gift by čl. 4 tač. k ('drugom licu iz člana 1.': čl. 1 st. 3 names relatives of the household) and not by čl. 13 st. 1, which names only the holder of public office as the one who gets it.
+- Reading it rests on: Each is read as a full definition ('u smislu ovog Zakona smatra se'), and 'drugo lice iz člana 1.' takes in the relatives of čl. 1 st. 3. If čl. 13 st. 1 were a short form of čl. 4 tač. k, one meaning would remain; the act does not say so.
+
+- **Canton Unsko-sanski**, Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 4 tač. k (Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658)
+  > „poklon“ u smislu ovog Zakona smatra se lična korist u vezi sa vršenjem javne dužnosti, a podrazumijeva: stvari, prava, usluge bez naknade, te neku drugu ličnu korist datu ili obećanu nosiocu javne funkcije ili drugom licu iz člana 1. ovog Zakona.
+- **Canton Unsko-sanski**, Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu, čl. 13 st. 1 (Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658)
+  > Poklonom u smislu ovog Zakona smatra se lična korist u vezi sa vršenjem javne dužnosti, odnosno obavljanjem poslova svog radnog mjesta, a podrazumijeva: stvari, prava, usluge bez naknade, te neku drugu ličnu korist datu ili obećanu nosiocu javne funkcije.
 
 ## Rejected candidates
 

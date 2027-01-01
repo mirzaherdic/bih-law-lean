@@ -44088,6 +44088,69 @@
       "known": []
     },
     {
+      "id": "usk-imov-13",
+      "title": "Una-Sana law on declaring officials' property čl. 13 st. 2, 4: keeping a gift, by its value",
+      "module": "BihLaw.Discovery.UskImov13",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 13 st. 5",
+          "status": "unsupported",
+          "why": "another act (receiving) and no threshold; read by hand: for money the special rule with 'bez obzira na iznos' prevails over st. 2"
+        },
+        {
+          "article": "čl. 4 tač. k",
+          "status": "unsupported",
+          "why": "scope, not an outcome; the same limit as st. 2"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "usk-imov-4",
+      "title": "Una-Sana law on declaring officials' property čl. 4 tač. o, p: delay or failure to declare, by the months after the time limit",
+      "module": "BihLaw.Discovery.UskImov4",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 22a st. 1",
+          "status": "unsupported",
+          "why": "a range left to whoever fines, not one outcome; the ranges of the items were compared by reading"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "usk-kup-16",
       "title": "USK collective agreement for the police čl. 16 st. 2: working days of annual leave by completed years of insurance",
       "module": "BihLaw.Discovery.UskKup16",

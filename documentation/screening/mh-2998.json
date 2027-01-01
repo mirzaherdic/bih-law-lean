@@ -1,0 +1,191 @@
+{
+ "issue": "MH-2998",
+ "kind": "sweep",
+ "title": "Una-Sana law and decree on the register of officials' property, each alone, against each other, and against the state data protection law, the FBiH misdemeanour and administrative procedure laws and the cantonal civil service law",
+ "date": "2027-01-01",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu",
+   "fingerprint": "b7eff778ea1ed47e428470f03abf8032180b2a9faa1e6dbbbacf5c1e35700538",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu",
+   "fingerprint": "7366e07c2076455ca1ce95efc2d5a3785bea4efa89c15670f27f07ad76a6c6cf",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "law čl. 1–30 (all)",
+     "decree čl. 1–32 (all)"
+    ],
+    "note": "Both acts read whole, alone and against each other, and against 12/25 čl. 4, 7–9, 11, 12, 19, 25, 32, 53–56, 116; ZP čl. 2–24, 50–63, 113; ZUP čl. 1–3, 67, 80, 88, 99, 100; civil service law čl. 11, 28, 29, 40, 86. Dropped pairs with reasons in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2998-usk-officials-property.md"
+    ],
+    "findings": [
+     "BIH-4012",
+     "BIH-4013",
+     "BIH-4014"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "law čl. 4, 11a, 11b, 22a"
+    ],
+    "note": "Who must declare and who is fined turn on overlapping descriptions of offices, not on a closed set of features; compared by reading (semantic, definition_defect).",
+    "evidence": [
+     "documentation/leads/mh-2998-usk-officials-property.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 4 tač. o, p",
+     "law čl. 13 st. 2, 4"
+    ],
+    "note": "Delay or failure by months, keeping a gift by value: no overlap and no gap at any value.",
+    "evidence": [
+     "scripts/discovery/schedules/usk-imov-4.json",
+     "scripts/discovery/schedules/usk-imov-13.json",
+     "documentation/leads/mh-2998-usk-officials-property.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only usk-imov-4 usk-imov-13"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "law čl. 8 st. 1",
+     "law čl. 22a",
+     "law čl. 6 st. 2, 7, čl. 9–11a, 18, 19",
+     "decree čl. 6, 9, 10, 16, 17"
+    ],
+    "note": "Fine ranges, single amounts in lists and single time limits of different acts: no two constant thresholds sort one case. Compared by reading.",
+    "evidence": [
+     "documentation/leads/mh-2998-usk-officials-property.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 1–30 (all)",
+     "decree čl. 1–32 (all)"
+    ],
+    "note": "Conditions of every rule read: none joins conditions that exclude each other.",
+    "evidence": [
+     "documentation/leads/mh-2998-usk-officials-property.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 1–30 (all)",
+     "decree čl. 1–32 (all)"
+    ],
+    "note": "Duties with a time limit or a document read (law čl. 6, 9–11b, 16–19, 26, 28; decree čl. 8–10, 16, 17): each can be met; the statement after leaving office and the yearly number of checks are in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2998-usk-officials-property.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "law čl. 1, 4, 13",
+     "decree čl. 1, 3, 7"
+    ],
+    "note": "definitions.py sees one definition (it does not split čl. 4) and no circle, so all items of čl. 4 and the definitions elsewhere were compared by reading.",
+    "evidence": [
+     "documentation/leads/mh-2998-usk-officials-property.md"
+    ],
+    "findings": [
+     "BIH-4015",
+     "BIH-4016"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu corpus/canton-unsko-sanski/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 1, 22a",
+     "decree čl. 1"
+    ],
+    "note": "The scope articles name matters, and each has rules; no fine for delay on a request of the Office is silence, not a gap in a domain the act says it covers.",
+    "evidence": [
+     "documentation/leads/mh-2998-usk-officials-property.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "law čl. 28",
+     "law 17/22 čl. 22a"
+    ],
+    "note": "The transitional article of 20/24 read against the version before it; the later law on personal data and the decree not adapted to 20/24 are covered under semantic.",
+    "evidence": [
+     "documentation/leads/mh-2998-usk-officials-property.md"
+    ],
+    "related": [
+     "BIH-4012"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "the versions of the law before 20/24 and of the decree before 15/24"
+    ],
+    "note": "Searched in their own issue.",
+    "evidence": [
+     "documentation/leads/mh-2998-usk-officials-property.md"
+    ],
+    "issue": "MH-3162"
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "law čl. 1–30 (all)",
+     "decree čl. 1–32 (all)"
+    ],
+    "note": "No quotas, shares of one whole or composition rules.",
+    "evidence": [
+     "documentation/leads/mh-2998-usk-officials-property.md"
+    ]
+   }
+  ]
+ }
+}

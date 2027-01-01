@@ -1,0 +1,91 @@
+{
+  "act_dir": "canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu",
+  "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "law",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24",
+  "version": "the corpus text of 17/22 with 10/23 and 20/24 applied",
+  "id": "usk-imov-4",
+  "module": "UskImov4",
+  "title": "Una-Sana law on declaring officials' property čl. 4 tač. o, p: delay or failure to declare, by the months after the time limit",
+  "situation": {
+    "name": "LateDeclaration",
+    "doc": "A declaration of property that reached the Office after the time limit of čl. 9, 10, 11 or 11a, by the months since that limit ended."
+  },
+  "measures": [
+    {
+      "field": "months",
+      "name": "vrijeme od isteka roka (mjeseci)",
+      "unit": "mjesec",
+      "evidence": {
+        "article": "čl. 4 tač. o",
+        "quote": "u periodu do tri mjeseca od isteka roka"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Breach",
+    "doc": "what the late declaration counts as",
+    "values": [
+      {
+        "ctor": "kasnjenje",
+        "label": "kašnjenje u prijavljivanju imovine"
+      },
+      {
+        "ctor": "neprijavljivanje",
+        "label": "neprijavljivanje"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every declaration delivered after the time limit: tač. o and p sort them by the time since it ended",
+    "evidence": {
+      "article": "čl. 4 tač. p",
+      "quote": "u slučaju da je dostavljena Uredu u periodu dužem od tri mjeseca od isteka roka iz člana 9., 10., 11. i 11a. ovog Zakona"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 4 tač. o",
+      "norm": "canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu#cl-4-to",
+      "when": [
+        [
+          "le",
+          "months",
+          3
+        ]
+      ],
+      "out": "kasnjenje",
+      "evidence": "„kašnjenje u prijavljivanju imovine“ postoji u slučaju da je prijava imovine dostavljena Uredu u periodu do tri mjeseca od isteka roka"
+    },
+    {
+      "cite": "čl. 4 tač. p",
+      "norm": "canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu#cl-4-tp.2",
+      "when": [
+        [
+          "gt",
+          "months",
+          3
+        ]
+      ],
+      "out": "neprijavljivanje",
+      "evidence": "„neprijavljivanje“ postoji u slučaju da prijava imovine nije uopće dostavljena Uredu ili u slučaju da je dostavljena Uredu u periodu dužem od tri mjeseca od isteka roka"
+    }
+  ],
+  "readings": [
+    "Months since the time limit ended. 'do tri mjeseca' is up to and including three (le), 'dužem od tri mjeseca' above three (gt); three months and some days is above three, and the two endpoints meet at three.",
+    "A declaration delivered in time is outside the situation."
+  ],
+  "outside": [
+    {
+      "article": "čl. 22a st. 1",
+      "quote": "novčanom kaznom od 500 do 1.000 KM za neopravdano kašnjenje",
+      "status": "unsupported",
+      "why": "a range left to whoever fines, not one outcome; the ranges of the items were compared by reading"
+    }
+  ],
+  "known": []
+}
