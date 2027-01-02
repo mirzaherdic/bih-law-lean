@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2238 · Certify: BIH-3239, 3241, 3242 and 3243 (Srednjobosanski kanton decree on police allowances against the police pay law) proved once, stay candidates until the cross-check
 - 2027-01-02 · MH-2218 · Cross-check certifies BIH-2410 (Posavina police floor of 70 % against the federal cap of 90 %) and BIH-3236 for the pay coefficients (BPK decree against čl. 107 of the police law); the travel allowance was taken out of BIH-3236 because federal law 45/10 čl. 34 gives its amount to the cantonal government.
 - 2027-01-02 · MH-2132 · Certify BIH-3094 and BIH-3095 (Srednjobosanski kanton, officials' travel and fees of the Kolegij): both proved once, left candidates with the open reading named; the Assembly's rules of procedure ingested (237 articles)
 - 2027-01-02 · MH-2179 · BIH-3161 and BIH-3163 proved once, stay candidates (3163 on the open term 'minimalan'); BIH-3162 rejected (settled: čl. 32m st. 3 is the special rule)

@@ -34,6 +34,9 @@ inferences: say so, and prove the other reading as a control.
   the law norm's `scope`. A paper the person cannot truthfully give is a condition.
 - **'Jednokratna' pays one event once, not one person once**, where the same law uses the word for something that can recur (there čl. 30 st. 2, 'trećeg i svakog sljedećeg djeteta'; the death of a family member in the state law čl. 42 st. 1).
 - **A limit to one family member that the law writes for one payment only** (čl. 35 st. 5, funeral costs) speaks against it for the others.
+- **The same in the canton's police pay law** (11/11 to 8/26 čl. 16, decree 13/26; MH-2238, BIH-3241 to 3243, proved once): there čl. 27 st. 2 leaves 'uvjeti' to the Government by name and čl. 16 does not, but the heading of čl. 31 speaks of 'uvjetima i
+  postupku': name it as the ground against. An earlier text of the article that had the decree's condition, left out since (support of the parents, 5/14), speaks against reading it back in.
+- **An average 'prije donošenja Budžeta' in the law, the latest one in the decree** (police čl. 24 st. 2, decree čl. 14; BIH-3239, proved once): prove the decree read with the law, and the law's figure as a minimum, as controls.
 
 ## Sick pay of officials against the health insurance law; fees for commissions
 

@@ -34,6 +34,9 @@ KU's clauses stand in the lower act and settle no clash with a law (`docs/method
 | BIH-3250 | decree in force two weeks before publication (čl. 25) vs Constitution čl. 34 st. 1; twin of BIH-3088 |
 | BIH-3251 | the annex's three grades vs the five of ZPS čl. 81 st. 1; twin of BIH-2453 |
 
+Formalized in MH-2238: BIH-3239 and BIH-3241 to 3243, each proved once against the law alone, with the other readings as controls. Until 8/26 the law's čl. 16 named the amounts itself and asked that the officer support the parents in
+a common household (text of 5/14); 8/26 left both out.
+
 BIH-3249 bears on every candidate that needs KU after 29. 7. 2026. BIH-3238, 3240, 3244 to 3248 and 3251 also hold for work from 1. 5. 2025 to 29. 7. 2026, except that ZPN čl. 20
 has its present wording from 4. 8. 2026 only. BIH-2050 (weekend work) is untouched: none of the three acts names an allowance for it.
 
