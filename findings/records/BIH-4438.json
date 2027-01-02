@@ -1,6 +1,6 @@
 {
   "id": "BIH-4438",
-  "title": "Request for the support of 1.200 KM in the first year of a child's life, Kanton 10: granted or refused without a formal decision (Uredba 5/26 čl. 6 st. 12) vs the body decides an administrative matter by a decision, open to appeal (FBiH Zakon o upravnom postupku čl. 200 st. 1, čl. 221 st. 1)",
+  "title": "Request for the support of 1.200 KM in the first year of a child's life, Kanton 10: granted or refused without a formal decision (Uredba 5/26 čl. 6 st. 12) vs the body decides an administrative matter by a decision (FBiH Zakon o upravnom postupku čl. 200 st. 1)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -52,7 +52,19 @@
       "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
     }
   ],
-  "explanation": "Found in MH-3306. Addressee: the cantonal ministry. Witness: a mother's request is refused because a residence entry could not be verified; she gets an e-mail and may object by e-mail (st. 8, 9), and is then refused 'konačno' (st. 10), with no decision she could appeal or bring before a court. The procedure law binds cantonal bodies that decide on rights and interests of citizens by directly applying rules; the decree lays down who is entitled, and a verified request 'se odobrava' (st. 7). Priority: only a special federal law may depart from the procedure law (čl. 2). Doubts: whether the support is an 'upravna stvar' or a gift of the budget; the decree speaks of 'može ostvariti', 'može se odobriti', but ties the grant to fixed conditions.",
+  "explanation": "Found in MH-3306, proved once in MH-3764. Addressee: the cantonal ministry. Witness: a mother's request is refused because her year of residence could not be verified; she gets an e-mail, may object by e-mail (čl. 6 st. 8, 9) and is then refused 'konačno' (st. 10), with no decision she could appeal (čl. 221 st. 1) or bring before a court (Zakon o upravnim sporovima čl. 8, 9). The procedure law binds cantonal administrative bodies that decide on rights, duties or legal interests of citizens in administrative matters by directly applying rules (čl. 1), and orders a decision (čl. 200 st. 1); the decree forbids one in every phase. Priority: two legal orders and ranks; only a special federal law may depart from the procedure law (čl. 2, 3), and cantonal supplementary rules must accord with it (čl. 1 st. 2). Open term: whether the request is an 'upravna stvar'. For: the decree sets fixed conditions, and a verified request 'se odobrava' (čl. 6 st. 7); the procedure law holds for free discretion too (čl. 4 st. 3). Against: 'može ostvariti', 'može se odobriti', and the decree's articles name no law behind the payment. If it is none, nothing collides (no_collision_if_no_administrative_matter). Čl. 200 st. 3 (an 'organ izvršne vlasti' with special rules) is an exception that does not reach the ministry: the law on the organisation of the administration (35/05) keeps administrative bodies apart from the executive ones (čl. 1, 57, 90); an inference (no_collision_if_excepted). If st. 12 only says that no decision is needed, the conflict stays (conflict_if_only_not_needed). Čl. 204 st. 1 lets special rules give a decision another name, but st. 12 excludes the decision itself and not its name.",
   "found_in": "MH-3306",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4438",
+    "theorem": "BihLaw.Findings.Bih4438.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "u upravnim stvarima",
+      "article": "čl. 1 st. 1",
+      "decided_by": "the body that decides on the request, under review of the court in an administrative dispute",
+      "why": "the procedure law does not define an administrative matter; whether a payment from the budget under a Government decree is one is for the court"
+    }
+  ]
 }

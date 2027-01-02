@@ -3,7 +3,7 @@
   "title": "Mother in Kanton 10 who gave birth in the calendar year before the payment and was not paid: may get the support (Uredba 5/26 čl. 3 st. 1) vs the child must be born in the calendar year of the payment (čl. 4 st. 1 b)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-3306. Addressee: the ministry. Witness: a child born on 20 December 2026; the mother applies in January 2027, within the time of čl. 7 (to 15 February of the next year), and is to be paid from the budget of 2027. Čl. 3 names her as a beneficiary; čl. 4 makes birth in the year of the payment a condition, and the exceptions of its st. 2 to 4 do not touch the year. Priority: one act, one date. Doubts: (1) čl. 3 begins 'Pod uvjetima utvrđenim ovom uredbom', so čl. 4 could prevail, which would leave its second half without any case; (2) čl. 3 could be the special rule that widens čl. 4, which settles the pair the other way; (3) the year of the payment may be read as the budget year in which the request was opened.",
   "found_in": "MH-3306",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4439",
+    "theorem": "BihLaw.Findings.Bih4439.not_genuine"
+  },
+  "rejected_reason": "Settled within the act, proved in Lean (MH-3764): BihLaw.Findings.Bih4439.not_genuine (settled). Čl. 4 st. 1 b shuts out every child not born in the year of the payment; the second half of čl. 3 st. 1 names one of those cases, a birth in the year before for which nothing was paid, and is the narrower rule. If čl. 4 held there too, that half would never apply to anything (second_half_never_usable_otherwise); read as its exception, čl. 4 still shuts out every earlier birth (cl4_keeps_a_use). Čl. 7 fits: requests are taken until 15 February of the next year. The opening words 'Pod uvjetima utvrđenim ovom uredbom' are taken to mean the other conditions (citizenship, residence). This is an inference, not a clause: read as a clause that reaches the year of birth too, they would point to čl. 4 and lex specialis to čl. 3, and the conflict would be genuine (conflict_if_proviso_reaches_the_year)."
 }

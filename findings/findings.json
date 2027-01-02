@@ -240433,7 +240433,7 @@
   },
   {
     "id": "BIH-4438",
-    "title": "Request for the support of 1.200 KM in the first year of a child's life, Kanton 10: granted or refused without a formal decision (Uredba 5/26 čl. 6 st. 12) vs the body decides an administrative matter by a decision, open to appeal (FBiH Zakon o upravnom postupku čl. 200 st. 1, čl. 221 st. 1)",
+    "title": "Request for the support of 1.200 KM in the first year of a child's life, Kanton 10: granted or refused without a formal decision (Uredba 5/26 čl. 6 st. 12) vs the body decides an administrative matter by a decision (FBiH Zakon o upravnom postupku čl. 200 st. 1)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -240485,16 +240485,28 @@
         "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the cantonal ministry. Witness: a mother's request is refused because a residence entry could not be verified; she gets an e-mail and may object by e-mail (st. 8, 9), and is then refused 'konačno' (st. 10), with no decision she could appeal or bring before a court. The procedure law binds cantonal bodies that decide on rights and interests of citizens by directly applying rules; the decree lays down who is entitled, and a verified request 'se odobrava' (st. 7). Priority: only a special federal law may depart from the procedure law (čl. 2). Doubts: whether the support is an 'upravna stvar' or a gift of the budget; the decree speaks of 'može ostvariti', 'može se odobriti', but ties the grant to fixed conditions.",
+    "explanation": "Found in MH-3306, proved once in MH-3764. Addressee: the cantonal ministry. Witness: a mother's request is refused because her year of residence could not be verified; she gets an e-mail, may object by e-mail (čl. 6 st. 8, 9) and is then refused 'konačno' (st. 10), with no decision she could appeal (čl. 221 st. 1) or bring before a court (Zakon o upravnim sporovima čl. 8, 9). The procedure law binds cantonal administrative bodies that decide on rights, duties or legal interests of citizens in administrative matters by directly applying rules (čl. 1), and orders a decision (čl. 200 st. 1); the decree forbids one in every phase. Priority: two legal orders and ranks; only a special federal law may depart from the procedure law (čl. 2, 3), and cantonal supplementary rules must accord with it (čl. 1 st. 2). Open term: whether the request is an 'upravna stvar'. For: the decree sets fixed conditions, and a verified request 'se odobrava' (čl. 6 st. 7); the procedure law holds for free discretion too (čl. 4 st. 3). Against: 'može ostvariti', 'može se odobriti', and the decree's articles name no law behind the payment. If it is none, nothing collides (no_collision_if_no_administrative_matter). Čl. 200 st. 3 (an 'organ izvršne vlasti' with special rules) is an exception that does not reach the ministry: the law on the organisation of the administration (35/05) keeps administrative bodies apart from the executive ones (čl. 1, 57, 90); an inference (no_collision_if_excepted). If st. 12 only says that no decision is needed, the conflict stays (conflict_if_only_not_needed). Čl. 204 st. 1 lets special rules give a decision another name, but st. 12 excludes the decision itself and not its name.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4438",
+      "theorem": "BihLaw.Findings.Bih4438.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "u upravnim stvarima",
+        "article": "čl. 1 st. 1",
+        "decided_by": "the body that decides on the request, under review of the court in an administrative dispute",
+        "why": "the procedure law does not define an administrative matter; whether a payment from the budget under a Government decree is one is for the court"
+      }
+    ]
   },
   {
     "id": "BIH-4439",
     "title": "Mother in Kanton 10 who gave birth in the calendar year before the payment and was not paid: may get the support (Uredba 5/26 čl. 3 st. 1) vs the child must be born in the calendar year of the payment (čl. 4 st. 1 b)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -240527,11 +240539,16 @@
     ],
     "explanation": "Found in MH-3306. Addressee: the ministry. Witness: a child born on 20 December 2026; the mother applies in January 2027, within the time of čl. 7 (to 15 February of the next year), and is to be paid from the budget of 2027. Čl. 3 names her as a beneficiary; čl. 4 makes birth in the year of the payment a condition, and the exceptions of its st. 2 to 4 do not touch the year. Priority: one act, one date. Doubts: (1) čl. 3 begins 'Pod uvjetima utvrđenim ovom uredbom', so čl. 4 could prevail, which would leave its second half without any case; (2) čl. 3 could be the special rule that widens čl. 4, which settles the pair the other way; (3) the year of the payment may be read as the budget year in which the request was opened.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4439",
+      "theorem": "BihLaw.Findings.Bih4439.not_genuine"
+    },
+    "rejected_reason": "Settled within the act, proved in Lean (MH-3764): BihLaw.Findings.Bih4439.not_genuine (settled). Čl. 4 st. 1 b shuts out every child not born in the year of the payment; the second half of čl. 3 st. 1 names one of those cases, a birth in the year before for which nothing was paid, and is the narrower rule. If čl. 4 held there too, that half would never apply to anything (second_half_never_usable_otherwise); read as its exception, čl. 4 still shuts out every earlier birth (cl4_keeps_a_use). Čl. 7 fits: requests are taken until 15 February of the next year. The opening words 'Pod uvjetima utvrđenim ovom uredbom' are taken to mean the other conditions (citizenship, residence). This is an inference, not a clause: read as a clause that reaches the year of birth too, they would point to čl. 4 and lex specialis to čl. 3, and the conflict would be genuine (conflict_if_proviso_reaches_the_year)."
   },
   {
     "id": "BIH-4440",
-    "title": "Support of 1.200 KM for parents in Kanton 10 as a subject of enforcement: never (Uredba 5/26 čl. 10 st. 2) vs not among the claims the FBiH Zakon o izvršnom postupku exempts or limits (čl. 137, 138)",
+    "title": "Support of 1.200 KM for parents in Kanton 10, paid to a bank account: no subject of enforcement (Uredba 5/26 čl. 10 st. 2) vs enforcement may be carried out on all funds on the debtor's accounts unless a law says otherwise (FBiH Zakon o izvršnom postupku čl. 166 st. 1)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -240551,23 +240568,35 @@
         "rank": "law",
         "act": "Zakon o izvršnom postupku",
         "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
-        "article": "čl. 6 st. 2",
+        "article": "čl. 166 st. 1",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm",
-        "quote": "Predmet izvršenja su stvari i prava na kojim se prema zakonu može provesti izvršenje radi ostvarenja potraživanja."
+        "quote": "Izvršenje radi ostvarenja novčanog potraživanja prema izvršeniku može se provesti na svim sredstvima na njegovim računima kod banke, osim ako zakonom nije drukčije određeno."
       },
       {
         "jurisdiction": "fbih",
         "rank": "law",
         "act": "Zakon o izvršnom postupku",
         "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
-        "article": "čl. 137 st. 1",
-        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm",
-        "quote": "Izuzeta su od izvršenja primanja po osnovu zakonskog izdržavanja ukoliko se ne radi o potraživanjima iste vrste."
+        "article": "čl. 138a",
+        "url": "https://fbihvlada.gov.ba/bs/15-zakon-o-izmjenama-i-dopunama-zakona-o-izvrsnom-postupku",
+        "quote": "Izuzeta su od izvršenja primanja po osnovu socijalne i humanitarne pomoći, primanja po osnovu dodatka na djecu i primanja po osnovu stipendije i pomoći učenicima i studentima."
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the court and the bank that carry out the enforcement. Witness: a creditor with a final judgment for 1.000 KM seeks enforcement on the mother's bank account, to which the support was paid. The enforcement law says which claims of the debtor are exempt (čl. 137) or limited (čl. 138); a cantonal support is in neither, and no clause lets a government decree add exemptions. Priority: two legal orders; a decree stands below the law. Doubts: (1) that the two articles are a closed list is an inference; (2) 'prema zakonu' in čl. 6 st. 2 may take in other rules that protect a payment; (3) money on an account is no longer the support itself.",
+    "explanation": "Found in MH-3306, proved once in MH-3764. Addressee: the court and the bank that carry out the enforcement. Witness: a creditor with a final judgment for 1.000 KM seeks enforcement on the bank account of a mother with a well paid job, to which the support was paid. The enforcement law allows it on all funds on the account 'osim ako zakonom nije drukčije određeno' (čl. 166 st. 1); the decree says the paid support cannot be its subject. The conflict stands only if the court finds that the support is NOT 'socijalna pomoć': čl. 138a (added by 19/25), which the search had not seen, exempts social aid, child allowance, and scholarships and aid to pupils and students. For social aid: the support is financed as 'Beneficije za socijalnu zaštitu' (čl. 10 st. 1). Against: it is paid whatever the parents earn, while the cantonal law on social care (čl. 3, 14) is for people without enough means. If it is social aid, both texts exempt it and nothing collides (no_collision_if_social_aid). It is no child allowance, which is a separate right. Čl. 137 and 138 do not name it. Priority: two legal orders and ranks. 'Zakonom' is taken not to cover a decree of a cantonal Government; if it did, the decree would prevail and the pair be settled (settled_if_decree_counts_as_law).",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4440",
+      "theorem": "BihLaw.Findings.Bih4440.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "primanja po osnovu socijalne i humanitarne pomoći",
+        "article": "čl. 138a",
+        "decided_by": "the court that decides on enforcement, on the debtor's objection (čl. 47)",
+        "why": "the law does not define social aid: this support is financed as 'Beneficije za socijalnu zaštitu' (Uredba čl. 10 st. 1), but is paid whatever the parents earn"
+      }
+    ]
   },
   {
     "id": "BIH-4441",

@@ -30,3 +30,8 @@ Decided in MH-2642 on the RS law (BIH-3951, 3953 to 3955, certified in MH-2643; 
 - **'Third hearing' after the third was abolished**: a hearing goes by its place in the act, not by a count of dates. One put off is not held. Look for a rule under which the first is held again.
 - **'Pravni lijek nije dozvoljen' against a constitution's right to an appeal**: go through the remedies one by one: the appeal against a later ruling (the civil procedure law opens it only where a *separate* appeal is excluded), the objection to the enforcement order, irregularities, the appeal to the Constitutional Court of BiH. The last protects
   constitutional rights only, while RS Constitution čl. 113 st. 2 asks for protection of rights 'i zakonitosti'. This differs from BIH-3942, where the complaint left open covered every right and interest.
+
+Used in MH-3764 on the FBiH law (BIH-4440, proved once):
+
+- **Exempt income stands in čl. 137 and in čl. 138a** (added by 19/25: social and humanitarian aid, child allowance, scholarships). Read both before saying that the law exempts a payment or not. 'Socijalna pomoć' is not defined: an `OpenTerm`, written as an
+  `Exception` of čl. 166 st. 1, the permission that meets a bylaw's own ban on enforcement of a payment already on an account.

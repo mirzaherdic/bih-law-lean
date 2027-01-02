@@ -1,6 +1,6 @@
 {
   "id": "BIH-4440",
-  "title": "Support of 1.200 KM for parents in Kanton 10 as a subject of enforcement: never (Uredba 5/26 čl. 10 st. 2) vs not among the claims the FBiH Zakon o izvršnom postupku exempts or limits (čl. 137, 138)",
+  "title": "Support of 1.200 KM for parents in Kanton 10, paid to a bank account: no subject of enforcement (Uredba 5/26 čl. 10 st. 2) vs enforcement may be carried out on all funds on the debtor's accounts unless a law says otherwise (FBiH Zakon o izvršnom postupku čl. 166 st. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -20,21 +20,33 @@
       "rank": "law",
       "act": "Zakon o izvršnom postupku",
       "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
-      "article": "čl. 6 st. 2",
+      "article": "čl. 166 st. 1",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm",
-      "quote": "Predmet izvršenja su stvari i prava na kojim se prema zakonu može provesti izvršenje radi ostvarenja potraživanja."
+      "quote": "Izvršenje radi ostvarenja novčanog potraživanja prema izvršeniku može se provesti na svim sredstvima na njegovim računima kod banke, osim ako zakonom nije drukčije određeno."
     },
     {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o izvršnom postupku",
       "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
-      "article": "čl. 137 st. 1",
-      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm",
-      "quote": "Izuzeta su od izvršenja primanja po osnovu zakonskog izdržavanja ukoliko se ne radi o potraživanjima iste vrste."
+      "article": "čl. 138a",
+      "url": "https://fbihvlada.gov.ba/bs/15-zakon-o-izmjenama-i-dopunama-zakona-o-izvrsnom-postupku",
+      "quote": "Izuzeta su od izvršenja primanja po osnovu socijalne i humanitarne pomoći, primanja po osnovu dodatka na djecu i primanja po osnovu stipendije i pomoći učenicima i studentima."
     }
   ],
-  "explanation": "Found in MH-3306. Addressee: the court and the bank that carry out the enforcement. Witness: a creditor with a final judgment for 1.000 KM seeks enforcement on the mother's bank account, to which the support was paid. The enforcement law says which claims of the debtor are exempt (čl. 137) or limited (čl. 138); a cantonal support is in neither, and no clause lets a government decree add exemptions. Priority: two legal orders; a decree stands below the law. Doubts: (1) that the two articles are a closed list is an inference; (2) 'prema zakonu' in čl. 6 st. 2 may take in other rules that protect a payment; (3) money on an account is no longer the support itself.",
+  "explanation": "Found in MH-3306, proved once in MH-3764. Addressee: the court and the bank that carry out the enforcement. Witness: a creditor with a final judgment for 1.000 KM seeks enforcement on the bank account of a mother with a well paid job, to which the support was paid. The enforcement law allows it on all funds on the account 'osim ako zakonom nije drukčije određeno' (čl. 166 st. 1); the decree says the paid support cannot be its subject. The conflict stands only if the court finds that the support is NOT 'socijalna pomoć': čl. 138a (added by 19/25), which the search had not seen, exempts social aid, child allowance, and scholarships and aid to pupils and students. For social aid: the support is financed as 'Beneficije za socijalnu zaštitu' (čl. 10 st. 1). Against: it is paid whatever the parents earn, while the cantonal law on social care (čl. 3, 14) is for people without enough means. If it is social aid, both texts exempt it and nothing collides (no_collision_if_social_aid). It is no child allowance, which is a separate right. Čl. 137 and 138 do not name it. Priority: two legal orders and ranks. 'Zakonom' is taken not to cover a decree of a cantonal Government; if it did, the decree would prevail and the pair be settled (settled_if_decree_counts_as_law).",
   "found_in": "MH-3306",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4440",
+    "theorem": "BihLaw.Findings.Bih4440.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "primanja po osnovu socijalne i humanitarne pomoći",
+      "article": "čl. 138a",
+      "decided_by": "the court that decides on enforcement, on the debtor's objection (čl. 47)",
+      "why": "the law does not define social aid: this support is financed as 'Beneficije za socijalnu zaštitu' (Uredba čl. 10 st. 1), but is paid whatever the parents earn"
+    }
+  ]
 }

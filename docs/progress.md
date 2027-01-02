@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3764 · BIH-4438 (Kanton 10 support without a formal decision) and BIH-4440 (its exemption from enforcement) proved once, each on an open term; BIH-4439 rejected as settled within the act. Cross-check filed; the federal twin decree parked.
 - 2027-01-02 · MH-3761 · Kanton 10 law on employment mediation: BIH-4427 (late claim for the benefit), 4428 (owner of a company) and 4431 (exactly five years at work) proved once; 4429 (unregistered farmer) waits for the FBiH law on agriculture
 - 2027-01-02 · MH-3763 · Certify: BIH-4435, 4436, 4437, 4444 (Kanton 10, cash aid to unemployed mothers) proved once; refugees taken out of BIH-4436 (state rulebook 43/17); legal basis of decision 6/23 recorded
 - 2027-01-02 · MH-3757 · Certify: BIH-4411 to 4415 (Kanton 10 social care law against the federal law) proved once; federal čl. 19 st. 2 read as in BIH-2125, the other doubts proved as controls
