@@ -192,3 +192,8 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   `(supervision commission; povjerenstvo)`, `(professional council; Stručno vijeće)`, `institution (managing body; organ upravljanja)`. Boards: `candidate for appointment (school board member; …)`, one `obligation`
   per criterion and kind of member. Value keys: `count_per_period_min` / `_max` (an education period, obrazovno razdoblje), `absence_hours` (a bare number in the table), `weeks_before_end_of_period`,
   `weeks_before_end_of_teaching_year`, `deadline_teaching_days`, `working_days_max` / `_above`, `level`. Leads: `documentation/leads/mh-3497-zzh-school-rulebooks.md`.
+- The Kanton 10 rulebooks on assessment, matura and make-up examinations (MH-3521; 6/11 with 9/21, 7/05 with 5/11, 10/17 and 12/17, 7/10; text in
+  `scripts/corpus/hbz_school_examinations_norms.txt`) use the MH-229 bodies and the MH-3497 rules for assessment (a limit on checks is a `prohibition` of more). The committee of a repeated or make-up examination is
+  `examination committee (ispitno povjerenstvo)` with `(examiner; ispitivač)` and `(president; …)`; at the matura `examination board (ispitni odbor)` and `examination committee (ispitna komisija)`. A composition the council
+  must appoint is its `obligation`. Addressees added: `teacher (mentor; nastavnik mentor)`, `pupil (secondary school athlete; učenik športaš)`, `matura examination (matura)`, `final examination (završni ispit)`. Value keys:
+  `count_per_half_year_min`, `deadline_teaching_days_before`, `attempts_min`, `fee_hours`, `grade_reduction`, `questions_per_slip`, `minutes_above`, `minutes_max_short`. Leads: `documentation/leads/mh-3521-k10-school-examinations.md`.

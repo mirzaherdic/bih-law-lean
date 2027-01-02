@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3521 · Norms of three Kanton 10 rulebooks on assessment, matura and make-up examinations (271 norms, every unit covered); leads recorded; search MH-3855
 - 2027-01-02 · MH-3515 · Extracted 291 norms of four Srednjobosanski kanton rulebooks on higher education: register of institutions (139), diploma and supplement (51), titles (37), scientific fields (64, with one norm per field of Prilog 1); every paragraph and list item read; leads recorded, search filed as MH-3849.
 - 2027-01-02 · MH-3513 · Norms of the Srednjobosanski kanton acts on accreditation in higher education: the rulebook 5/25 (288), its authentic interpretation 12/25 (5) and the decision on costs 8/25 (57); every paragraph and item read. Leads on the law's čl. 37 and 39; search MH-3847.
 - 2027-01-02 · MH-3505 · Norms of four Zapadnohercegovački kanton rulebooks (professional teams 15/24, advisory councils 25/25, practical teaching 12/26, mentors 15/26): 54, 76, 144 and 65 norms, every paragraph and item read; search filed as MH-3845

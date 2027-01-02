@@ -1,0 +1,276 @@
+# Norms of the Kanton 10 rulebooks on assessment, matura and make-up examinations, written by hand after reading each article
+# (MH-3521). Format: ks_higher_education_rulebooks_norms.py; codes: hbz_school_examinations_norms.py.
+@ canton-10/pravilnik-o-nacinima-postupcima-i-elementima-vrednovanja-ucenika-u-osnovnoj-i-srednjoj-skoli
+1.1 | d | RB | sets the ways, procedures and elements of evaluation of pupils' achievements in primary and secondary schools, the rights and duties of teachers, pupils, class teachers and directors in the evaluation during the school year, and the rights and duties of parents
+1.2 | d | RB | the terms used in the masculine gender are neutral and refer to both sexes
+2.1 | d | evaluation (vrednovanje) | is the systematic collection of data in the process of learning and on the achieved level of competences (knowledge, skills, abilities, independence and responsibility towards work), by ways, procedures and elements defined and accepted in advance; its components are following, checking and grading
+2.2 | d | following (praćenje) | is the systematic noticing and recording of observations on the achieved level of competences in a subject or area, on the set tasks defined by the curricula, on the pupil's attitude to work and tasks, on the development of interest, motivation and abilities, and on educational values
+2.3 | d | checking (provjeravanje) | is the estimate of the achieved level of competences in a subject or area and in other forms of work in the school during the school year
+2.4 | d | grading (ocjenjivanje) | is giving a numerical or descriptive value to the results of following and checking the pupil's work, by the components of grading of each subject
+3.1 | d | evaluation (vrednovanje) | its ways, procedures and elements follow from the subject curriculum, the teaching plan and programme, the vocational and the school curriculum, this Rulebook and the rules on pupils' conduct that the school adopts
+3.2 | o | T | draws up the elements of grading of the subject and the ways and procedures of evaluation in the subject-teachers' groups (stručni aktivi) at school, local or cantonal level | q: Elemente ocjenjivanja...županijskoj razini
+3.2 | d | elements of grading (elementi ocjenjivanja) | the basic ones in checking are: knowing, understanding and connecting the content, oral and written expression, creativity in using what was learned, development of skills, motivation and active part in learning, and development of psychophysical abilities | q: Osnovni elementi...psihofizičkih sposobnosti
+3.3 | o | T | grades a piece of work, practical work, experiment, laboratory or other exercise or performance (art schools) by the use of knowledge in the task, independence of the skills shown, the use of material, tools, instruments and aids, and the use of safety measures | c: PASSIVE
+3.4 | o | T | makes the grade an encouragement to the pupil's personal development in that field | c: fine arts, music, physical and health education, elective and optional subjects;'trebale bi biti';PASSIVE | q: Ocjene iz nastavnih...na tom polju
+3.4 | o | T | respects the pupil's abilities and possibilities when checking and grading | c: fine arts, music, physical and health education, elective and optional subjects;PASSIVE | q: prilikom postupka...sposobnosti i mogućnosti
+3.5 | c | school (professional commission of an art school; stručno povjerenstvo) | determines the ways, procedures and elements of evaluation in art schools | c: art schools | q: Načine, postupke...umjetničkih škola
+3.5 | c | EX | carries out the evaluation at public and internal performances and annual examinations | c: art schools | q: Vrednovanje provodi...godišnjim ispitima
+3.6 | o | CT | grades the pupil's conduct by the pupil's attitude to the self, to work, to other pupils, to teachers and other school staff, to school property and to the wider social and natural environment | c: the text names no actor here, čl. 15 st. (7) names the class teacher | r: čl. 15 st. 7
+4 | o | teacher (učitelj/nastavnik), class teacher (razrednik) or professional associate (stručni suradnik) | carries out the evaluation of pupils' competences and behaviour transparently, publicly and continuously, respecting the pupil's personality and giving every pupil an equal chance | q: Aktivnosti u procesu...jednaku priliku
+4 | o | T | grades the pupil's success in every subject by the set elements at least twice in a half-year | c: PASSIVE | v: count_per_half_year_min=2 | q: Učenikov uspjeh...pojedinom polugodištu
+4 | x | T | places the grading only at the end of the half-year | c: PASSIVE | q: Ocjenjivanje ne smije...kraj polugodišta
+5.1 | o | T | evaluates, for a pupil with difficulties, the attitude to work and set tasks and to educational values | c: DIS;'treba';PASSIVE
+5.2 | o | T | adapts the ways, procedures and elements of evaluation, conduct included, to the difficulty and personality of the pupil | c: DIS who follows an individual programme or a special curriculum;'trebaju'
+5.3 | o | T | directs the evaluation at encouraging the pupil to take an active part in lessons and extracurricular activities and develops the pupil's self-confidence and feeling of progress | c: DIS;'valja';PASSIVE
+5.4 | o | T | uses ways and procedures of evaluation that agree with the recommendations of the professional team for the area, suit the degree and kind of the difficulty and are clear to all participants | c: DIS;'trebaju';PASSIVE
+5.5 | o | T | checks the pupil's competences in the form in which the difficulty hinders the pupil least and the pupil can express best | c: DIS;'treba';PASSIVE | q: Razinu razvijenosti...najbolje može izraziti
+5.5 | o | T | corrects mistakes that come from the difficulty | c: DIS;PASSIVE | q: Pogreške nastale zbog teškoće moraju se ispraviti
+5.5 | x | T | lets mistakes that come from the difficulty influence the evaluation of the work as a whole, that is the grade | c: DIS;PASSIVE | q: Pogreške nastale zbog teškoće...na ocjenu
+5 | o | T | accompanies the grade with a description | c: DIS;'treba';unnumbered paragraph printed after paragraph (5);PASSIVE | q: Ocjenu treba popratiti opisno
+5.6 | p | T | lets the pupil be checked in writing, in agreement with the class council | c: the pupil has marked difficulties in voice and speech communication;PASSIVE
+5.7 | o | T | lets the pupil be checked orally, in agreement with the class council | c: the pupil has marked difficulties in written communication;'treba';PASSIVE
+6.1 | p | T | carries out an introductory (initial) check at the start of the teaching year, to see the achieved level of knowledge and competences of the pupils of a class in a subject
+6.2 | o | T | announces every initial check and carries it out by the end of the second week from the start of the teaching year | c: PASSIVE | v: deadline_weeks=2, deadline_from=start of the teaching year | q: Svako se inicijalno...nastavne godine
+6.2 | d | written initial checks (pisane inicijalne provjere) | do not count towards the number of planned written checks of čl. 10 | r: čl. 10 | q: pisane inicijalne provjere...ovoga Pravilnika
+6.3 | o | T | enters the result of the initial check in the notes on the pupil and uses it to inform the pupil and the parent in good time | c: PASSIVE | q: Rezultat...praćenju učenika … služi pravovremenome...učeniku i roditelju
+6.3 | x | T | grades the result of the initial check | c: PASSIVE | q: Rezultat...ne ocjenjuje se
+7.1 | d | oral checking (usmeno provjeravanje) | covers all oral forms of checking the level of competences that result in a grade | q: Pod usmenim...rezultiraju ocjenom
+7.1 | o | T | carries out oral checks continuously during the teaching year, after the content was taught and practised | c: RULE;PASSIVE | q: Usmeni se oblici...nastavnih sadržaja
+7.2 | p | T | checks and grades the pupil orally in any lesson, without a duty to announce it | c: PASSIVE | q: Usmeno provjeravanje...bez obveze najave
+7.2 | x | T | lets an oral check last longer than 15 minutes for a pupil | c: RULE;PASSIVE | v: minutes_max=15 | q: u pravilu, ne smije...po učeniku
+7.3 | x | T | checks a pupil orally in more than one subject on a day on which the pupil writes a written check | c: PASSIVE | v: count_per_day_max=1 | q: U danu kada...jednoga nastavnoga predmeta
+7.3 | x | T | checks a pupil orally in more than two subjects on a day without written checks | c: PASSIVE | v: count_per_day_max=2 | q: učenik može biti...nema pisanih provjera
+7 | o | T | enters the date of every oral check in the notes column | c: unnumbered paragraph printed after paragraph (3);PASSIVE | q: Datum svake...rubriku bilježaka
+8.1 | d | written checking (pisano provjeravanje) | covers all written forms of checking that result in a grade of the pupil's written work | q: Pod pisanim...pisanoga uratka
+8.1 | o | T | carries out written checks after the content was taught and practised, continuously during the teaching year | c: PASSIVE | q: Provodi se poslije...nastavne godine
+8.1 | x | T | checks and grades a pupil in writing in a subject for which the teaching plan and programme prescribes no written forms of checking | c: PASSIVE | q: Učenika se pismeno...pisane provjere
+8 | o | T | checks and grades in writing in Croatian, foreign languages, mathematics and informatics | c: unnumbered paragraph printed after paragraph (1);PASSIVE | q: Obvezno se pisano...i informatike
+8.2 | d | written checks (pisane provjere) | are of two kinds: those longer than 15 minutes (pisane provjere) and short ones of up to 15 minutes (kratke pisane provjere) | v: minutes_above=15, minutes_max_short=15 | q: Za potrebe...kratke pisane provjere)
+8.2 | o | T | makes written checks and short written checks differ essentially also in the extent of the content | c: PASSIVE | q: One se osim...nastavnoga sadržaja
+8.3 | o | T | enters the achievements of short written checks in the notes column of the register | c: RULE;PASSIVE
+8.4 | o | T | informs the pupils of the extent of the content to be checked and of the way the written check is carried out
+8.5 | x | T | has a pupil write more than one written check in a day | c: written checks longer than 15 minutes (čl. 8 st. 2);PASSIVE | v: count_per_day_max=1 | r: čl. 8 st. 2 | q: U jednome danu...jednu pisanu provjeru
+8.5 | x | T | has a pupil write more than three written checks in a week | c: written checks longer than 15 minutes (čl. 8 st. 2);PASSIVE | v: count_per_week_max=3 | r: čl. 8 st. 2 | q: učenik može pisati...tri pisane provjere
+9.1 | o | T | establishes the causes of the failure and repeats the written check | c: a written check with an unexpected achievement of the pupils;'treba' | q: Nakon pisane...ponoviti pisanu provjeru
+9.1 | o | T | informs the class teacher and the professional service of the school of what was agreed | c: a written check with an unexpected achievement of the pupils;'treba';PASSIVE | q: O dogovorenome...službu škole
+9.2 | o | T | organises supplementary lessons (dopunska nastava) before the written check is repeated | q: Prije ponavljanja...dopunsku nastavu
+9.2 | o | TN | informs the director and the pedagogue of the school, for a further agreement and suitable measures | c: the repeated written check shows that the majority of the pupils do not have the necessary knowledge | v: fraction_above=1/2 | q: Ako rezultati...odgovarajućih mjera
+9.3 | o | T | repeats the written check in regular lessons | c: the teacher establishes the failure or unexpected achievements of the pupils, or finds the achievements not sufficient to go on with teaching;PASSIVE
+10.1 | o | SCH | has a framework calendar of written checks for the current school year and attaches it to the school's annual plan and programme of work
+10.2 | o | SCH | publishes the calendar for all classes on the notice board or website of the school by the end of the third week of lessons in every half-year | v: deadline_weeks=3, deadline_from=start of lessons in the half-year
+10.3 | d | calendar of written checks (kalendar) | consists of the list of classes, the calendar of teaching days and the planned written checks, drawn up by the implementing plan and programme and the timetable of each class
+10.4 | o | T | announces short written checks and enters them in the calendar five teaching days before they are held | c: PASSIVE | v: deadline_teaching_days_before=5, deadline_from=counted back from the short written check
+10.5 | o | SV | adopts and publishes the calendar for every next month, at the latest 15 days ahead | c: by way of exception;vocational schools;PASSIVE | v: deadline_days_before=15, deadline_from=counted back from the month | r: čl. 10 st. 2
+10.6 | p | SCH | postpones a planned written check or gives up a check set by the calendar | c: exceptional situations;PASSIVE | q: U iznimnim...utvrđenu kalendarom
+10.6 | c | subject teacher, professional associate chosen by the director, and director | decide on it, after an explanation and a new agreement with the pupils | c: exceptional situations | q: Nakon obrazloženja...ravnatelj škole
+10.7 | c | T | proposes the calendar for the teacher's own subject | q: Kalendar predlaže...nastavni predmet
+10.7 | c | TB | harmonises and adopts the calendar | q: usklađuje i donosi...vijeće
+11.1 | d | final grade of a subject (zaključna ocjena) | expresses the achieved level of the pupil's competences and knowledge in the subject or area and is the result of the whole evaluation during the teaching year, drawn from the elements of evaluation
+11.2 | o | T | determines the elements, ways and procedures of concluding the grade in the subject-teachers' groups at the start of the school year
+11.3 | d | final grade of a subject (zaključna ocjena) | need not follow from the arithmetic mean of the entered grades at the end of the teaching year, especially if the pupil showed progress in the second half-year
+11.4 | c | T | determines the final grade of a subject | c: the teacher taught the subject | q: Zaključnu ocjenu...izvodio nastavu
+11.4 | o | DIR | authorises a teacher to conclude the grade | c: the teacher of the subject is prevented from concluding it | q: U slučaju spriječenosti...zaključiti ocjenu
+11.4 | o | SCH | has the final grade professionally verified, in line with the Naputak o verificiranju nestručno zastupljene nastave | c: the subject was taught by a person without the qualification (nestručno zastupljena);PASSIVE | r: Naputak o verificiranju nestručno zastupljene nastave | q: Ukoliko je nastava...zastupljene nastave
+12.1 | o | T | determines the elements of grading and the ways and procedures of evaluation with the teachers of the same subject or area
+12.2 | o | TG | harmonises the ways, procedures and elements of following at school, local or cantonal level, in all subjects and areas
+12.3 | o | T | acquaints the pupils, the class teacher and the professional service (pedagogue, psychologist and expert in education and rehabilitation) with the elements of grading and the ways and procedures of evaluation, at the start of and during the school year
+12.4 | o | T | follows the pupil's achievements and grades them descriptively, encouraging and preparing the pupil for later evaluation and grading | c: first grade and first half-year of the second grade of primary school | v: grade_level_max=2
+12.4 | x | T | grades the pupil numerically | c: first grade and first half-year of the second grade of primary school | v: grade_level_max=2 | q: Tijekom prvoga razreda...ne ocjenjuje brojčano
+12.5 | o | T | enters in the notes column only those observations that the teacher can notice, that the pupil and parent can understand and that can help the final grading of the subject or area
+12.6 | o | T | enters in the notes column also: the date of the written check, the last unit checked orally, the points achieved and possible in the written check, the topics and results of independent, seminar and other papers, the regularity of doing tasks and other information on which the grade is based | c: 'treba'
+12.7 | c | T | grades the pupil in the subject | c: the teacher teaches the subject
+12.8 | o | T | grades publicly, in the class or the education group | c: not in exceptional cases
+12.9 | o | T | announces every grade publicly, in the classroom, and explains it to the pupil
+12.10 | o | T | enters the announced grade in the proper section of the register
+12.11 | o | T | lets the pupil see the graded written work and other works and keeps them in the school until the end of the school year
+12.12 | c | ST | grades, with the examination committee, the pupil's knowledge at regular annual examinations | c: art schools;the teacher worked with the pupil during the teaching year | q: U umjetničkim...ispitno povjerenstvo
+12.12 | c | EX | grades the pupil at make-up, class, subject and difference examinations (popravni, razredni, predmetni, razlikovni ispit) | c: art schools | q: na popravnim...ispitno povjerenstvo
+13.1 | p | P | knows the elements of grading and the ways and procedures of evaluation of every teacher for every subject
+13.2 | o | P | keeps to all rules on the ways and procedures of evaluation and to the rules on pupils' conduct in the school
+13.3 | p | T | proposes a pedagogical measure to the class teacher, the class council or the teachers' council | c: the pupil does not keep to the rules | q: Ukoliko se učenik...nastavničkome vijeću
+13.3 | c | TB | may decide on imposing a pedagogical measure on the pupil | c: the pupil does not keep to the rules;on the teacher's proposal;'koje' may refer to the class council as well | q: razredniku, razrednome...mjere učeniku
+13.4 | p | P | submits to the class council a request for a repeated examination before a commission | c: R921;the pupil is not satisfied with the final grade in a subject;this paragraph sets no time limit, čl. 82 st. 2 of LAWS has 24 hours;WRONG83 | r: LAWS čl. 83;LAWS čl. 82 | q: Ukoliko učenik...pred povjerenstvom
+13.4 | o | CC | decides on letting the pupil take the examination before a commission within three days of receiving the request | c: R921 | v: deadline_days=3, deadline_from=receipt of the pupil's request | q: Razredno vijeće dužno...pred povjerenstvom
+13.4 | o | CC | appoints the examination committee | c: R921 | q: Razredno vijeće imenovat će ispitno povjerenstvo
+13.4 | o | EX | holds the examination within a time not shorter than three and not longer than seven days | c: R921;the text does not say from when the time runs | v: deadline_days_min=3, deadline_days_max=7 | q: ispitno povjerenstvo koje...od 7 dana
+13.4 | o | CC | composes the examination committee of three members: the subject teacher, a teacher of the same or a related subject and the class teacher | c: R921;PASSIVE | v: count=3 | q: Ispitno povjerenstvo čine...i razrednik
+13.4 | x | EXP | is the examiner | c: R921 | q: Predsjednik ispitnog...biti ispitivač
+13.4 | p | CC | appoints as a member a teacher of the same or a related subject from another school | c: R921;PASSIVE | q: Članom povjerenstva...druge škole
+13.4 | x | ST | is a member of the examination committee | c: R921;the pupil is not satisfied with this teacher's grade | q: Predmetni nastavnik čijom...ispitnog povjerenstva
+13.4 | d | EX | its grade is final | c: R921 | q: Ocjena povjerenstva je konačna
+13.5 | p | PS | has knowledge checked at times agreed with every subject teacher in each case, at least five days ahead | c: I921;the pupil takes part in federal, state or international sports competitions while they are held;as an individual athlete (proved by a certified statement) or a member of a sports club (proved by a certificate of the club) | v: deadline_days_before=5, deadline_from=counted back from the check of knowledge
+13.6 | o | PAT | informs the class teacher of the dates of federal, state or international competitions at the start of the competition season or 30 days before they are held | c: I921;to use the right of paragraph (5) | v: deadline_days_before=30, deadline_from=counted back from the competition | r: čl. 13 st. 5
+14.1 | p | PAR | knows the elements of grading and the ways and procedures of evaluation for every subject
+14.2 | o | CT | informs the parents of the ways and procedures of evaluation and grading at parents' meetings and individual information talks
+14.3 | o | PAR | follows the child's work, comes regularly to parents' meetings and individual talks with the class teacher, and justifies the child's absences in good time
+14.4 | p | PAR | sees the child's written and other works and grades at organised individual talks with the class teacher
+14.5 | p | PAR | asks the class teacher for an individual talk with the subject teacher
+14.6 | p | PAR | informs the director | c: the class teacher or the subject teacher refuses to give timely and necessary information on the child's success
+14.7 | p | PAR | submits written and oral complaints (remarks, comments and suggestions) on the evaluation of pupils to the director and/or the parents' council
+14.8 | p | PAR | submits a request for a repeated examination before an examination committee within three days of the written notice of the pupil's success | c: R921;the parent or guardian is not satisfied with the final grade in a subject;primary school (čl. 54 of LAWP) | v: deadline_days=3, deadline_from=written notice of the pupil's success | r: LAWP čl. 54 | q: Ukoliko roditelj...ispitnim povjerenstvom
+14.8 | o | TP | decides on letting the pupil take the examination before a commission within three days of receiving the request | c: R921;PRIM | v: deadline_days=3, deadline_from=receipt of the parent's or guardian's request | q: Učiteljsko vijeće dužno...pred povjerenstvom
+14.8 | o | TP | appoints the examination committee | c: R921;PRIM | q: Učiteljsko vijeće imenovat će ispitno povjerenstvo
+14.8 | o | EX | holds the examination within a time not shorter than three and not longer than seven days | c: R921;PRIM;the text does not say from when the time runs | v: deadline_days_min=3, deadline_days_max=7 | q: ispitno povjerenstvo koje...od 7 dana
+14.8 | o | TP | composes the examination committee of three members: the subject teacher, a teacher of the same or a related subject and the class teacher | c: R921;PRIM;PASSIVE | v: count=3 | q: Ispitno povjerenstvo čine...i razrednik
+14.8 | x | EXP | is the examiner | c: R921;PRIM | q: Predsjednik ispitnog...biti ispitivač
+14.8 | p | TP | appoints as a member a teacher from another school | c: R921;PRIM;PASSIVE | q: Članom povjerenstva...druge škole
+14.8 | x | ST | is a member of the examination committee | c: R921;PRIM;the parent or guardian is not satisfied with this teacher's grade | q: Predmetni nastavnik čijom...ispitnog povjerenstva
+14.8 | d | EX | its grade is final | c: R921;PRIM | q: Ocjena povjerenstva je konačna
+14.9 | x | SCH | holds parents' meetings and individual information talks in the last week before the end of the teaching year | c: PASSIVE | v: weeks_before_end_of_teaching_year=1
+15.1 | o | CT | informs the parents of the provisions of this Rulebook at the first parents' meeting, and the pupils at the first class teacher's lesson
+15.2 | c | CT | plans and adopts the schedule of parents' meetings and individual information talks | q: Raspored i vrijeme...donosi razrednik
+15.2 | o | CT | informs in writing the director, the professional service, the parents and the pupils of that schedule | q: Raspored i vrijeme...i učenike
+15.3 | o | CT | holds at least three parents' meetings during the teaching year, at which the class teacher reviews the achievements of the class in the past period, informs the parents of the activities in the class and sees to the exchange of information between parents and teachers, the professional service and the director | v: count_per_year_min=3
+15.4 | o | CT | organises once a week an individual information talk for parents, on the level of the child's competences in all subjects, absences and conduct | v: count_per_week=1 | q: Razrednik je dužan...i vladanju
+15.4 | o | CT | acquaints the pupils, parents, director and professional associates with the times of the talks at the start of the school year | q: o terminima informativnih...školske godine
+15.5 | o | CT | informs the parent in writing and in good time of the pupil's difficulties and failure | c: the parent does not come to individual talks and is not present at parents' meetings
+15.6 | o | CT | arranges an information talk with the subject teacher | c: the parent asks for it
+15.7 | c | CT | concludes the grade of the pupil's conduct, with the opinion of the class council
+15.8 | o | CT | informs the subject teachers of the class of the pupils who have the right to a check of knowledge under čl. 13 st. (5) | c: I921;printed 'članka 13. stavak 1. točka (5)': 9/21 calls the numbered paragraphs points of 'stavak 1.' | r: čl. 13 st. 5
+16.1 | o | DIR | informs all teachers and professional associates of the provisions of this Rulebook at the start of the school year
+16.2 | o | DS | follow the carrying out of this Rulebook during the teaching year
+16.3 | o | DIR | considers every written complaint of a parent or the parents' council about the ways and procedures of evaluation and answers in writing within 15 days at the latest | v: deadline_days=15, deadline_from=receipt of the complaint
+17 | d | Pravilnik o načinu praćenja i ocjenjivanja učenika u osnovnoj i srednjoj školi (5/05) | ceases to apply on the day this Rulebook enters into force | r: Pravilnik o načinu praćenja i ocjenjivanja učenika u osnovnoj i srednjoj školi (5/05)
+18 | d | RB | enters into force on the day of its adoption and is to be published in the Narodne novine Hercegbosanske županije
+@ canton-10/pravilnik-o-polaganju-mature-i-zavrsnog-ispita
+1 | d | RB | prescribes the conditions, manner and procedure of taking the matura in gymnasiums and the final examination in vocational and art schools
+2 | d | MF | checks and grades the knowledge and abilities the pupil gained in the gymnasium, or in the vocational or art school
+3.1 | p | P | (indent 1) takes the matura or the final examination | c: GYM, or FOUR;the pupil completed the final grade with success;the pupil made the matura or final thesis (maturalni, završni rad) successfully | q: Maturi, odnosno završnom...završni rad
+3.1 | p | P | (indent 2) takes the final examination | c: CRAFT;the pupil completed the final grade with success | q: Maturi, odnosno...mogu pristupiti: … učenici koji su s uspjehom završili završni razred obrtničke...praktičnom nastavom
+3.2 | p | PR | takes the matura or the final examination twice | v: count_max=2 | q: Redoviti učenici...dva puta
+3.2 | o | PR | bears the costs of the third and of every further taking of the matura or final examination | c: the pupil did not pass the second time | v: attempts_min=3 | q: Redoviti učenik koji...završnog ispita
+4.1.a | o | SS | holds the matura or final examination in the summer period, at least 21 days after the end of regular teaching | c: R511;PASSIVE | v: deadline_days_min=21, deadline_from=end of regular teaching
+4.1.b | o | SS | holds the matura or final examination in the second period, in the second half of August | c: PASSIVE | v: starts_on=08-16, ends_on=08-31
+4.1.c | o | SS | holds the matura or final examination in the winter period, in the first half of January | c: PASSIVE | v: starts_on=01-01, ends_on=01-15
+4.2 | p | TC | sets a special extraordinary period for the matura or final examination, with the consent of the Ministry | c: for pupils in special forms of education (adult education, education by special needs), or for regular pupils where there are specially justified reasons
+5.1 | o | DIR | adopts the calendar of examination periods by 30 September of the current school year, after the opinion of the teachers' council | v: deadline_date=09-30 | r: čl. 4 st. 1
+5.2 | d | calendar of examination periods (kalendar ispitnih rokova) | contains the time limits for handing in the matura and final thesis or the practical work, the start of the written and oral examinations, and the day the certificates are handed out
+5.3 | o | SS | informs the pupils of the calendar at the latest 30 days before the matura or final examination | v: deadline_days_before=30, deadline_from=counted back from the matura or final examination
+6.1 | o | P | applies for the matura or final examination on the application form by the time set in the calendar, with the certificate of the final grade attached | c: R1017;PASSIVE | r: čl. 5
+6.2 | o | ME | offers at least five topics for matura or final theses by 1 December of the current year | c: R1017;every teacher (mentor) who is a member of the teachers' council | v: count_min=5, deadline_date=12-01 | q: Svaki nastavnik...završnih radova
+6.2 | o | P | chooses the topic and the mentor by the end of the first half-year | c: R1017 | v: deadline_from=end of the first half-year | q: Učenici su dužni...prvog polugodišta
+6.2 | p | P | chooses any topic, or any teacher of the same profession and occupation, whether or not that teacher is a member of the class council | c: R1017;gymnasiums and vocational schools | q: Učenici u gimnazijama...vijeća ili ne
+6.2 | x | ME | supervises more than ten matura theses | c: R1017 | v: count_max=10 | q: Uvažavajući opterećenost...maturalnih radova
+6.2 | d | limit on the number of matura theses for a mentor | does not apply to certain vocational occupations | c: I1217;12/17 adds the sentence to 'stavku 5.' of čl. 6, which has two paragraphs: read as the fifth sentence, the limit of ten theses;the text does not name the occupations | q: Ova ograničenja...strukovna zanimanja
+7 | c | examination board (ispitni odbor) and examination committees (ispitne komisije) | carry out the matura or final examination | q: Maturu, odnosno...ispitne komisije
+7 | c | DIR | appoints the members of the examination committees for every period | q: Ravnatelj imenuje...pojedini rok
+7 | d | EB | consists of the director of the school and the members of the examination committees | q: Ravnatelj škole i članovi...ispitnog odbora
+7 | d | EB | its president is the director of the school | q: Predsjednik ispitnog...ravnatelj škole
+8.1 | c | DIR | calls the meetings of the examination board
+8.2 | x | any person | is present at the meetings of the examination board | c: the person is not a member of the examination board
+8.3 | d | EB | may decide if the majority of its members are present | v: fraction_above=1/2
+8.4 | d | EB | its decision is valid if the majority of its members vote for it | v: fraction_above=1/2
+9 | c | EB | (indent 1) determines the list of topics for matura and final theses and the list of tasks of practical works | q: utvrđuje popis tema...praktičnih radova
+9 | c | EB | (indent 2) determines the tasks of the written and the questions of the oral examination | q: utvrđuje zadaće...usmeni ispit
+9 | c | EB | (indent 3) sets the tasks and the way of work of the examination committees | q: određuje zadaće...ispitnih komisija
+9 | c | EB | (indent 4) determines the list of pupils for the matura or final examination | q: utvrđuje popis učenika...završni ispit
+9 | c | EB | (indent 5) determines the schedule of the parts of the examination | q: utvrđuje raspored...dijelova ispita
+9 | c | EB | (indent 6) determines the pupil's general grade at the matura or final examination, on the proposal of the examination committees | q: utvrđuje opću ocjenu...prijedlog ispitnih komisija
+9 | c | EB | (indent 7) does other work set by this Rulebook | q: obavlja i druge...ovim Pravilnikom
+10.1 | d | KO | consists of a president and two members, one of whom is the teacher of the subject examined | v: count=3
+10.2 | o | KO | carries out the examinations and decides in full composition | v: count=3
+10.3 | c | KO | determines the grades of the parts of the matura or final examination by a majority of votes, on the proposal of the examiner | v: fraction_above=1/2
+11.1 | o | ST | prepares the topics of the matura and final theses, the tasks of the written and the questions of the oral examinations
+11.2 | p | P | chooses the topic of the matura or final thesis from one or more subjects
+11.3 | o | P | chooses the topic at the latest by 10 February of the current school year | c: matura or final examination in the summer period;čl. 6 st. 2, as replaced by 10/17, sets the end of the first half-year;PASSIVE | v: deadline_date=02-10 | r: čl. 6 st. 2 | q: Za maturu...školske godine
+11.3 | o | P | chooses the topic at the latest 60 days before the start of the matura or final examination | c: the other periods;PASSIVE | v: deadline_days_before=60, deadline_from=counted back from the start of the matura or final examination | q: za ostale rokove...završnog ispita
+11.4 | o | P | completes the matura or final thesis at the latest 30 days before the start of the matura or final examination | c: PASSIVE | v: deadline_days_before=30, deadline_from=counted back from the start of the matura or final examination
+11.5 | o | ME | grades the matura or final thesis at the latest three days before the start of its defence | v: deadline_days_before=3, deadline_from=counted back from the start of the defence | q: Nastavnik mentor...obrane radnje
+11.5 | c | KO | determines the final grade of the matura or final thesis at its oral defence, on the proposal of the subject teacher | q: Konačnu ocjenu...predmetnog nastavnika
+11.6 | o | SS | organises the defence of the matura or final thesis at the latest two days before the written examination | c: PASSIVE | v: deadline_days_before=2, deadline_from=counted back from the written examination | r: čl. 12
+11.7 | x | P | takes the other parts of the matura or final examination | c: the thesis was not completed in the time of paragraph 4, or was graded negatively, or was graded negatively at the oral defence | r: čl. 11 st. 4 | q: Učenik čiji...odnosno završnog ispita
+11.7 | o | P | takes the whole matura or final examination in the next period | c: the thesis was not completed in the time of paragraph 4, or was graded negatively, or was graded negatively at the oral defence;PASSIVE | r: čl. 11 st. 4 | q: upućuje na polaganje...ispitnom roku
+12.1 | o | SS | holds a written examination of at most four hours | v: hours_max=4
+12.2 | c | KO | determines the grade of the written examination, on the proposal of the subject teacher
+12.3 | x | P | takes more than one examination, written or oral, in a day | v: count_per_day_max=1
+13 | o | EB | determines the pupil's success at the matura or final examination in line with čl. 86 of LAWS | c: the text names no actor here, čl. 9 names the examination board for the general grade;WRONG86 | r: LAWS čl. 86;LAWS čl. 85;čl. 9
+14 | p | P | (indent 1) is exempted from taking the matura or final examination | c: GYM, or FOUR;the pupil completed all grades with excellent success;the final thesis was graded excellent (5);čl. 90 st. 4 of LAWS asks only for excellent success throughout secondary education | v: grade=5 | r: LAWS čl. 90 st. 4 | q: Polaganja mature...odličan (5)
+14 | p | P | (indent 2) is exempted from taking the final examination | c: CRAFT;the pupil completed all grades with excellent success;the pupil had excellent success in practical teaching in all grades;the final thesis was graded excellent (5);čl. 90 st. 4 of LAWS asks only for excellent success throughout secondary education | v: grade=5 | r: LAWS čl. 90 st. 4 | q: Polaganja mature...oslobođeni su: … učenici obrtničkih...odličan (5)
+15 | o | ZAV | draws up professional instructions on the content of the matura or final examination and on the way it is held for each kind of school or programme
+16.1 | d | MAT | (indent 1) consists, among others, of the defence of the matura thesis | c: GYM | q: Matura u gimnaziji...maturalnog rada
+16.1 | d | MAT | (indent 2) consists, among others, of two compulsory subjects | c: GYM | v: count=2 | q: dva obvezna predmeta
+16.1 | d | MAT | (indent 3) consists, among others, of one elective subject | c: GYM | v: count=1 | q: jednog izbornog predmeta
+16.2 | o | P | takes the compulsory subjects in writing and orally | c: GYM;PASSIVE
+16.3 | o | P | takes the elective subject orally | c: GYM;PASSIVE
+17.1 | d* | compulsory matura subjects (obvezni predmeti) | in general gymnasiums are Croatian, Serbian or Bosnian, and a foreign language or mathematics by the pupil's choice | c: general gymnasium (opća gimnazija) | v: count=2 | q: Obvezni predmeti...izboru učenika
+17.2 | d* | compulsory matura subjects (obvezni predmeti) | in language gymnasiums are Croatian, Serbian or Bosnian, and a foreign language | c: language gymnasium (jezična gimnazija) | v: count=2 | q: Obvezni predmeti...strani jezik
+17.3 | d* | compulsory matura subjects (obvezni predmeti) | in classical gymnasiums are Croatian, Serbian or Bosnian, and Latin or Greek by the pupil's choice | c: classical gymnasium (klasična gimnazija) | v: count=2 | q: Obvezni predmeti...izboru učenika
+17.4 | d* | compulsory matura subjects (obvezni predmeti) | in science and mathematics gymnasiums are Croatian, Serbian or Bosnian, and mathematics | c: science and mathematics gymnasium (prirodoslovno-matematička gimnazija) | v: count=2 | q: Obvezni predmeti...- matematika
+18.1 | d | elective matura subject (izborni predmet) | is a subject of the teaching plan and programme of the gymnasium concerned
+18.2 | d | elective matura subject (izborni predmet) | may also be the subject in which the pupil registers the matura or final thesis
+18.3 | o | P | states the elective subject on the application form of čl. 6 | r: čl. 6
+19.1 | d* | FIN | in technical, art and other vocational schools of four years consists of the defence of the final thesis, a written and oral examination in Croatian, Serbian or Bosnian, and a written or oral examination in the professional subjects of the programme, in line with the instructions of čl. 15 | c: FOUR | r: čl. 15 | q: Završni ispit...ovoga Pravilnika
+19.2 | d* | FIN | in vocational schools for the lower professional qualification consists of a written examination in Croatian, Serbian or Bosnian and an oral examination of the knowledge of the programme, in line with the instructions of čl. 15 | c: vocational schools for the lower professional qualification (niža stručna sprema) | r: čl. 15 | q: Završni ispit...ovoga Pravilnika
+20 | d* | FIN | in craft, industrial and other secondary schools with practical teaching consists of the practical work, a written examination in Croatian, Serbian or Bosnian, and a written or oral examination of the knowledge of the programme or occupation, in line with the instructions of čl. 15 | c: CRAFT | r: čl. 15 | q: Završni ispit...ovoga Pravilnika
+21.1 | o | P | does the practical work in the workshop in which the pupil completed the programme of practical teaching, or in the school workshop | c: CRAFT
+21.2 | x | P | takes longer than 35 hours for the practical work | c: CRAFT;PASSIVE | v: hours_max=35
+22 | c | KOM | grades the practical work | c: craft secondary schools;the member was a vocational teacher (stručni učitelj) during the pupil's schooling
+23 | o | P | takes the examination in the next period and chooses another task of practical work | c: the pupil did not defend the practical work successfully;CRAFT
+24.1 | p | CHA | proposes one member each of the examination committee for the practical work of the final examination | c: industrial and other secondary schools with practical teaching
+24.2 | o | KOM | is a person of the suitable profession or occupation | c: a member proposed for a part of the final examination
+24.3 | o | DIR | appoints all members of the examination committees, in line with čl. 7 | c: the associations do not propose members in the time asked | r: čl. 7
+25.1 | d | P | has passed the matura or final examination | c: the pupil was graded positively in all subjects
+25.2 | p | P | takes a make-up examination in the next examination period | c: the pupil got the grade insufficient (nedovoljan) in one or more subjects | v: count_min=1
+25.3 | x | P | takes the make-up examination again | c: the pupil did not come to the make-up examination of a part of the matura or final examination in the set period, or broke it off without a justified reason | q: Ako učenik nije...polaganju popravnog ispita
+25.3 | o | P | repeats the whole matura or final examination in the next examination period | c: the pupil did not come to the make-up examination of a part of the matura or final examination in the set period, or broke it off without a justified reason | q: nego mora ponoviti...ispitnom roku
+26.1 | o | P | reports it to the examination board and gives proof | c: the pupil is prevented from taking the examination for justified reasons
+26.2 | c | EB | decides whether the reasons for the postponement are justified and on taking the matura or final examination in the next examination period
+26.3 | o | P | takes the whole matura or final examination in the next period | c: the examination board finds the reasons for breaking off or missing the examination not justified;PASSIVE
+27.1 | o | SS | issues a certificate of the matura or final examination | c: the pupil passed it;PASSIVE
+27.2 | o | SS | enters in the certificate the grade of the matura or final thesis or practical work, the grades of the subjects taken and the grade of general success | c: PASSIVE
+27.3 | o | SS | issues to an exempted pupil a certificate with the general grade excellent and a note that the pupil is exempted from taking the matura | c: pupils of čl. 14;PASSIVE | r: čl. 14
+28.1 | o | SS | keeps minutes during the matura or final examination and stores them in the school archive | c: PASSIVE
+28.2 | o | SS | enters in the minutes all more important data on the matura or final examination | c: PASSIVE
+28.3 | o | KOM | signs the minutes of the parts of the examination immediately after it ends | c: all members of the committee
+29 | o | SS | pays the mentor of a matura thesis two fee hours (honorarni sat, net) with the salary for July or August of the current year | c: I1017;gymnasiums and vocational occupations of four years;PASSIVE | v: fee_hours=2 | q: Mentorstvo...dva (2) honorarna sata … koji će biti obračunat...tekuće godine
+29 | o | SS | pays the mentor one and a half fee hours (honorarni sat, net) with the salary for July or August of the current year | c: I1017;vocational occupations of three years;PASSIVE | v: fee_hours=1.5 | q: u trogodišnjim...tekuće godine
+29 | c | GOV | determines the amount of the fee hour | c: I1017 | q: Visinu honorarnog...županije
+30 | o | SS | enters the data on the matura or final examination in the main register: the grade of the matura or final thesis or practical work, the grade of every subject taken and the grade of general success | c: PASSIVE
+31.1 | o | SS | sends the Ministry, on the prescribed form, a report on the results within 30 days of the end of the matura or final examination, for every period | v: deadline_days=30, deadline_from=end of the matura or final examination
+31.2 | o | MIN | prescribes the form of the report within 30 days of the entry into force of this Rulebook | v: deadline_days=30, deadline_from=entry into force of this Rulebook | r: čl. 31 st. 1
+32 | d | Pravilnik o uvjetima, načinu i postupku polaganja završnog ispita (13/99) | ceases to apply when this Rulebook enters into force | r: Pravilnik o uvjetima, načinu i postupku polaganja završnog ispita (13/99)
+33 | d | RB | enters into force on the day of its publication in the Narodne novine Hercegbosanske županije
+@ canton-10/pravilnik-o-nacinu-i-uvjetima-polaganja-popravnih-ispita-u-srednjim-skolama
+1 | d | RB | regulates the make-up examination (popravni ispit), the manner, the examination periods and the conditions of taking it
+2.1 | o | PR | takes a make-up examination | c: graded insufficient (nedovoljan) in at most two subjects at the end of the teaching year | v: count_max=2
+2.2 | o | SS | holds the make-up examination before a commission of three, at the earliest 15 days after the end of teaching | c: PASSIVE | v: count=3, deadline_days_min=15, deadline_from=end of teaching
+3.1 | x | P | takes the make-up examination more than once | v: count_max=1 | q: Popravni ispit se može polagati samo jednom
+3.1 | o | SS | organises make-up examinations in two examination periods: in June, as a rule only for pupils of final grades, and in August | c: the law (čl. 83 st. 2 of LAWS) speaks of one examination period | v: count=2 | r: LAWS čl. 83 st. 2 | q: škola organizira...i u kolovozu
+3.2 | p | TC | sets an additional period, with the consent of the Ministry | c: pupils who for justified reasons could not take the examination in the regular periods
+4.1 | o | SS | acquaints the Ministry with the schedule of the examinations before they start | v: deadline_from=counted back from the start of the examination
+4.2 | o | P | applies for the make-up examination on the prescribed form at least five days before it | v: deadline_days_before=5, deadline_from=counted back from the make-up examination
+5.1 | d | P | has used the examination period and is graded insufficient (nedovoljan) | c: the pupil did not come to the make-up examination or a part of it;not where the director finds the reasons of st. 2 justified | r: čl. 5 st. 3
+5.2 | o | P | informs the school of the reasons at the latest on the day of the examination | c: the pupil could not come to the make-up examination for justified reasons | v: deadline_days=0, deadline_from=day of the examination
+5.3 | c | DIR | assesses whether the reasons are justified | q: Opravdanost razloga ocjenjuje ravnatelj
+5.3 | d | P | paragraph 1 applies | c: the director does not find the reasons justified | r: čl. 5 st. 1 | q: U protivnom...ovog članka
+5.3 | o | P | asks the teachers' council to let the pupil take the examination later | c: 'Isti učenik': read as the pupil whose reasons are justified | q: Isti učenik...polaganje ispita
+6.1 | o | TC | appoints the three members of the commission for make-up examinations, on the proposal of the director: the subject teacher, a teacher of the same or a related subject and, as a rule, the class teacher | v: count=3
+6.2 | o | DIR | appoints another member of the commission from the teachers' council | c: a member is absent for a justified reason | r: čl. 6 st. 1
+7.1 | o | EX | adopts the grade unanimously | c: RULE
+7.2 | o | EX | adopts the grade by a majority of votes | c: no unanimous decision can be reached | v: fraction_above=1/2 | q: Ukoliko ne može...većinom glasova
+7.2 | p | EXM | has a separate opinion entered in the minutes | c: the member does not agree with the grade | q: član koji s ocjenom...u zapisnik
+7.3 | d | EX | its grade is final after confirmation by the teachers' council
+7.4 | o | MR | annuls the examination and orders a repeated examination before a new commission | c: it is established, after a complaint of the pupil or parent, that the work of the commission was unlawful
+8.1 | o | P | writes a written examination before the oral one | c: subjects in which a written test (pismena zadaća) is provided for in regular teaching;PASSIVE
+8.2 | d | written part of the make-up examination (pismeni dio ispita) | lasts 45 minutes | v: minutes=45
+8.3 | o | EXI | prepares and proposes three groups of questions or three topics for the written examination | v: count=3 | q: Pitanja za pismeni...tri teme
+8.3 | o | EX | chooses one of the three groups of questions or topics | v: count=1 | q: tri grupe...izabrati jednu
+8.4 | o | EXI | proposes the grade of the written examination | q: Prijedlog ocjene pismenog ispita daje ispitivač
+8.4 | o | EXM | countersigns the consent to that grade | c: the other two members | v: count=2 | q: svoju suglasnost...člana povjerenstva
+8.4 | d | P | does not lose the right to the oral part | c: graded insufficient (nedovoljan) in the written part | q: Ocjena nedovoljan...dijelu ispita
+8.4 | d | final grade of the make-up examination (konačna ocjena) | need not be the arithmetic mean of the grades of the written and oral parts | q: Konačna ocjena...usmenog dijela ispita
+9.1 | o | EX | holds the oral examination before the commission of three, for at most 30 minutes | c: PASSIVE | v: count=3, minutes_max=30
+9.2 | o | EXI | prepares before the oral examination slips with questions (as a rule three questions or tasks), certified with the school seal, at least five more than the pupils examined before that commission that day | v: count_above_pupils=5, questions_per_slip=3
+9.3 | o | EX | gives the pupil five to fifteen minutes to prepare the answer after drawing the slip | c: 'treba';PASSIVE | v: minutes_min=5, minutes_max=15
+9.4 | p | P | changes the drawn questions once | v: count_max=1 | q: Učenik može jedanput promijeniti izvučena pitanja
+9.4 | o | EXP | warns the pupil that the achieved grade is then lowered by one | c: the pupil changes the drawn questions | v: grade_reduction=1 | q: predsjednik Povjerenstva...jedan stupanj
+9.5 | x | EX | examines more than 25 candidates orally in one day | v: pupils_per_day_max=25
+10 | o | P | takes the make-up examination in the second examination period | c: graded negatively at the end of the teaching year in practical teaching or another subject that requires completing exercises;because of the duty to make up the practical teaching or exercises | q: Učenici koji su...drugom ispitnom roku
+10 | x | P | takes the make-up examination | c: the pupil did not make up the practical teaching or exercises by the second period, without justified reasons | q: Ako do drugog...popravnog ispita
+11.1 | o* | EX | keeps minutes of the make-up examination with: the subjects examined, the topic of the written part, the questions of the written examination, the grade of the written examination, the grade of the oral examination and the final grade of the make-up examination | c: PASSIVE | q: O popravnom ispitu...popravnog ispita
+11.2 | o | EXM | signs the minutes | c: all three members | v: count=3
+11.3 | p | EXM | enters a separate opinion in the minutes | c: the grade is adopted by a vote;the member is not satisfied with the grade
+12.1 | o | EX | hands the minutes to the class teacher after the examination | q: Nakon obavljenog...predaje razredniku
+12.1 | o | CT | enters the grades of the make-up examination in the class register and the main register | q: razredniku koji je dužan...knjigu učenika
+12.2 | o | SS | archives the minutes and the pupil's written work in the same way as the pupil's diary (dnevnik učenika)
+13 | d | RB | enters into force on the day of its adoption and is to be published in the Narodne novine HBŽ
