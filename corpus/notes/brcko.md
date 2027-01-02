@@ -208,7 +208,7 @@ Act: `brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine` (consolidat
 
 Acts: `brcko/zakon-o-civilnim-zrtvama-rata-brcko-distrikta-bosne-i-hercegovine`, `brcko/zakon-o-dopunskim-pravima-demobilisanih-boraca-i-clanova-porodica-demobilisanih-boraca-brcko-distrikta-bosne-i-hercegovine`, `brcko/zakon-o-dopunskim-pravima-porodica-poginulih-boraca-i-ratnih-vojnih-invalida`
 
-Not yet extracted. Leads read in the text while ingesting, not searched or decided:
+Norms extracted in MH-3261 (117, 64 and 59; every paragraph and item linked). Leads read in the text, not searched or decided:
 
 - **26/04 after the judgment 6/15**: čl. 9, 13 and 24a are without text (`corpus/sources/brcko--social-security.md`, MH-3044). Čl. 21 st. 1 still excepts the matters of čl. 9 and 13 from the veterans' service, so for spa treatment and
   housing no body is named, although čl. 4 tač. 2 and 6 and čl. 8 still give the rights. A finding on this must state both readings (the old čl. 9 and 13 revived, or not).
@@ -218,6 +218,13 @@ Not yet extracted. Leads read in the text while ingesting, not searched or decid
   who died; čl. 12 st. 3 and čl. 5 st. 6 name the competent medical commission differently.
 - **BIH-2821** (FBiH law 54/19 čl. 50d st. 3 makes the District's veterans' service decide on the Federation's borački dodatak): 13/26 čl. 14 st. 1 and 26/04 čl. 21 st. 1 give that service only the rights 'po ovom zakonu',
   'iz ovog zakona'. Neither takes over a task of the Federation. 13/26 čl. 2 tač. a takes the definition of a soldier from the two entity laws.
+- Leads of the extraction (MH-3261):
+  - **24/22 čl. 3 st. 1 tač. a** makes only the persons of čl. 2 tač. a beneficiaries, yet speaks of 'oštećenje organizma'; čl. 5 st. 1 tač. b, 9 and 16 st. 2 give rights to those of tač. b) to e), and čl. 8 gives health care
+    only to the beneficiaries of čl. 3. Čl. 3 st. 1 tač. f ('drugo lice pod uslovima utvrđenim odredbama ovog zakona') may close the gap.
+  - **24/22, start of the right**: čl. 15 from the day of the request; čl. 12 st. 1 tač. c, for victims of sexual violence with a judgment, from the day the criminal proceedings were started.
+  - **24/22 čl. 9** measures the orthopaedic allowance by that of war military invalids; 26/04 has no such allowance, so the base is in an entity law the text does not name. Čl. 17 cites the requests of čl. 12; the request is in čl. 11.
+  - **26/04 čl. 16**: st. 1 gives free textbooks also in primary schools; st. 2 names a payer only for secondary and higher education. **Čl. 23 st. 2** puts the veterans' service in the Pododjeljenje za socijalnu zaštitu, čl. 21 st. 1 at the Odjeljenje.
+  - **Time to report a change**: 15 days in 24/22 čl. 16 st. 1 and 26/04 čl. 23 st. 1, 30 days in 13/26 čl. 15 st. 1: different beneficiaries, so no collision by itself.
 
 ## Employment and rights during unemployment in Brčko District (MH-3042)
 

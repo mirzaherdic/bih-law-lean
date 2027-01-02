@@ -233,6 +233,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | The RS law on social protection (MH-3056, 37/12) | `conventions/social-protection.md` |
 | Early retirement of veterans and holders of war honours (MH-1655, 41/13 and 70/05) | `conventions/social-protection.md` |
 | Law on one institution (MH-1954, the FBiH law on the Institute for medical assessment 70/07) | `conventions/social-protection.md` |
+| Brčko laws on civilian war victims and veterans (MH-3261, 24/22, 13/26 and 26/04) | `conventions/social-protection.md` |
 | Parent carers (MH-3243, FBiH 75/21) | `conventions/social-protection.md` |
 | Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for the tax laws) | `conventions/tax.md` |
 | State law on free zones (MH-2242, 99/09) | `conventions/tax.md` |
