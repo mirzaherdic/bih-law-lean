@@ -24,6 +24,7 @@ amendment regression is left to MH-3023 and MH-3024. Earlier leads stand: `mh-15
 
 BIH-4269 to 4276 have one legal question: whether a commission of exactly three must meet the 40 %. It is that of BIH-4045 and 4046; decide them
 alike. The commissions of three in the school laws of the other cantons were not looked at here.
+BIH-4045 and 4046 were proved once in MH-3545, and BIH-4269 to 4272 in MH-3695 with the same answers; all wait for a cross-check.
 
 ## Joint compliance: what was asked
 
