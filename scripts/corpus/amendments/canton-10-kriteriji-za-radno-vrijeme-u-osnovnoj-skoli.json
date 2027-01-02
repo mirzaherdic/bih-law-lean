@@ -1,0 +1,32 @@
+[
+ {
+  "op": "replace_article",
+  "by": "10/24 čl. 1",
+  "article": "čl. 3",
+  "expect": "(2) Produženi boravak",
+  "paragraphs": [
+   "Produženi boravak je posebni oblik odgojno obrazovnog rada koji se provodi prije ili neposredno nakon redovne nastave, a namijenjen je učenicima razredne nastave (od 1. do 5. razreda)."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/24 čl. 2",
+  "article": "čl. 5",
+  "paragraph": 2,
+  "expect": "(2) Poziv",
+  "new": "Poziv iz stavka (1) ovog članka mora sadržavati informacije o: a) vremenskom trajanju produženog boravka, b) organizaciji produženog boravka i c) cijeni produženog boravka.",
+  "text": "(2) Poziv iz stavka (1) ovog članka mora sadržavati informacije o: a) vremenskom trajanju produženog boravka, b) organizaciji produženog boravka i c) cijeni produženog boravka."
+ },
+ {
+  "op": "replace_article",
+  "by": "10/24 čl. 3",
+  "article": "čl. 6",
+  "expect": "(1) Zahtjev",
+  "paragraphs": [
+   "(1) Zahtjev za provođenjem produženog boravka škole dostavljaju Ministarstvu najkasnije do kraja srpnja tekuće godine za narednu školsku godinu uz kojeg se prilažu:\na) Podaci o broju učenika prijavljenih za produženi boravak,\nb) podaci o broju postojećeg učiteljskog kadra za provođenje produženog boravka - ime, prezime, stručna sprema, vrsta radnog odnosa (rad na neodređeno radno vrijeme, učitelji bez pune norme ili pripravnici koji odrađuju vježbenički staž u školi određeni broj sati, volonteri.)\nc) podaci o broju planiranih odgojno — obrazovnih skupina produženog boravka,\nd) podaci o osiguranom broju učionica za provođenje produženog boravka, odnosno obrazloženje kako organiziranje produženog boravka u istim neće utjecati na izvođenje redovne nastave.\ne) podaci o cijeni planiranog produženog boravka.",
+   "(2) Na temelju zahtjeva iz stavka (1) ovog članka Ministarstvo utvrđuje:\na) usklađenost podataka o broju učenika prijavljenih za produženi boravak s propisima o broju učenika u osnovnoj školi,\nb) usklađenost podataka o broju planiranih odgojno-obrazovnih skupina s propisima o broju učenika u osnovnoj školi,\nc) jesu li učionice osigurane na način da obavljanje produženog boravka u istim ne ometa izvođenje redovne nastave.",
+   "(3) Na temelju utvrđenog iz stavka (2) ovog članka Ministarstvo donosi Odluku o uključivanju škole u produženi boravak.",
+   "(4) U iznimnim slučajevima, ako je broj prijavljenih učenika u osnovnoj školi u kojoj se organizira produženi boravak povećan na način kako nije moguće organizirati odgojno - obrazovne skupine u odnosnu na broj učiteljskog kadra iz stavka (1) točke b) ovog članka, koji može obavljati rad u produženom boravku, osnovna škola ima pravo zasnivanja rada s novim učiteljskim kadrom sukladno članku 68. stavku (3) Zakona 0 osnovnom školstvu (Narodne novine Hercegbosanske (u daljnjem tekstu: Zakon) (zapošljavanje do 90 dana) , kao i sukladno članku 79. Zakona, tražiti suglasnost Ministarstva za raspisivanje javnog natječaja (za zapošljavanje dulje od 90 dana)."
+  ]
+ }
+]

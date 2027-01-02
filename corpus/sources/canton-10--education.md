@@ -111,7 +111,7 @@ Ministry (primary čl. 32, secondary čl. 37), and yearly decisions list them. T
 | Broj učenika u razrednom odjelu, osnovna and srednja | 7/06, repealed by 5/21 | 5/21 in `corpus/` (MH-3194) |
 | Stručna sprema, osnovna | 1/12, 3/12, 1/14, 6/19, 2/20 | in `corpus/` (MH-3510) |
 | Stručna sprema, srednja | 1/12, 1/14, 6/19, 5/20 | in `corpus/` (MH-3510); two Ministry files with different names have the same text |
-| Radno vrijeme osnovnih škola | 9/22, 10/24 (3/25 not confirmed, MH-3194) | |
+| Radno vrijeme osnovnih škola | 9/22, 10/24 (not 3/25, MH-3511) | in `corpus/` (MH-3511) |
 | Vrednovanje učenika | 6/11, am. 9/21 (the Ministry's page says 9/22) | also pedagogical measures |
 | Učenici s poteškoćama u razvoju | 8/17, am. 3/22, 1/24, 3/24 | earlier 7/05 |
 | Stručno-pedagoški nadzor; ocjenjivanje i napredovanje učitelja | 7/18; 4/18 | |
@@ -123,7 +123,7 @@ Ministry (primary čl. 32, secondary čl. 37), and yearly decisions list them. T
 | Naputak o podršci; prevencija diskriminacije | 7/21; 7/24 | the first is in issue 7 of 2021 (21. 10. 2021), filed in the archive under 2022/05 |
 | Obrazovanje odraslih (five rulebooks) | 3/22, 4/22 | ingested (MH-3196) |
 | Akreditacija; diploma; naknada za nostrifikaciju | 2/13; 1/10; 5/09, 4/21 | ingested (MH-3196) |
-| Naputak o zapošljavanju u školama | December 2026 | Ministry, scan, 4 pages |
+| Naputak o zapošljavanju u školama | December 2026 | Ministry, scan, 4 pages; in `corpus/` (MH-3511) |
 
 Not found: a rulebook on disciplinary measures. Hiring: the general decree already in `corpus/` (MH-974).
 
@@ -219,3 +219,24 @@ the file of 6/19, so the gazette was used throughout.
 **Amendment check.** The 140 files of the archive for 1/12 to 10/25 were searched by text for the titles and for '1/12': nothing beyond the issues above, and no
 repeal. The numbers on the title pages run without a gap in every year but 2021, where 10/21 and 11/21 are not in the archive. Not searched: the announcement
 supplements, image pages inside other issues (the contents lists have text), and 2026 (subscription).
+
+### Kanton 10: working time and extended stay in primary schools, hiring in schools (MH-3511)
+
+Recipe: `scripts/corpus/hbz_school_standards.py` (edit list `scripts/corpus/amendments/canton-10-kriteriji-za-radno-vrijeme-u-osnovnoj-skoli.json`). Read on 2027-01-02.
+
+| Act | Source | Status |
+|---|---|---|
+| Kriteriji za radno vrijeme u osnovnoj školi | Narodne novine Hercegbosanske županije 9/22 of 8. 9. 2022 (item 370), 10/24 of 27. 12. 2024 (item 588), archive files with a text layer: **not an official consolidated text**; 3 edits | **Ingested**, 9 articles |
+| Program rada produženog boravka u osnovnoj školi | 9/22 (pp. 855–860); the contents list does not name it, čl. 4 and 8 of the criteria rest on it | **Ingested**, 13 chapters |
+| Naputak o obvezi provođenja postupaka zapošljavanja u osnovnim i srednjim školama | `vladahbz.com/sadrzaj/slike/objave/2026/12/NAPUTAK.pdf`, a scan; published on the Ministry's website only (its point V) | **Ingested**, transcribed by hand, 5 points and the explanation |
+| Zaključak Skupštine 01-02-63/26 of 30. 11. 2026, which the instruction answers | `skupstinahbz.com/2026/12/02/zakljucak/`, a scan (`20261202104017-1.pdf`; `g4.py --place` draws it) | **Ingested**, transcribed by hand, 5 points; not compared with the gazette |
+
+**No amendment in 3/25.** The 72 files the archive lists for 5/22 to 10/25, announcement supplements included, all have a text layer and were searched for 'radno
+vrijeme' of primary schools and 'produženi boravak': only 9/22 and 10/24 regulate it (1/24 and 6/25 only pay for equipment or list an institution). The Ministry's page
+links 10/24 alone. The '3/25' of MH-3012 is a mistake.
+
+**The Assembly's site** (`skupstinahbz.com`, WordPress with an open API) posts conclusions, agendas and session papers as scans, without a subscription: a source for the
+Assembly's acts of 2026. Its second session (30. 12. 2026) adopted a decision on the Conclusion. **Not found**: the adopted text; only the draft is posted, as the last
+page of `2026/12/Odluka-o-davanju-suglasnosti.pdf` (consents for posts in four bodies, none a school; not ingested, as a draft).
+
+**Not searched**: the gazette issues of 2026, which are for subscribers, and those of 2025 after 10/25, which the archive does not list.

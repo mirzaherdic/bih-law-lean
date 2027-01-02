@@ -56571,7 +56571,7 @@ Found in MH-3494 by reading, not formalized. The twin of BIH-0537 (Unsko-sanski 
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **9** · broken internal reference: **273** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **102**
+Total: broken reference to another act: **9** · broken internal reference: **273** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **103**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -56691,6 +56691,12 @@ broken reference to another act: 4
 - LINT-00625 (probable, broken reference to another act) čl. 16: “člankom 3. stavkom (1) točkama b) i c) Zakona o osnovnom školstvu” → canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 tač. c. canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point c. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.Canton10NaputakONacinuIOblikuProvodjenjaOdgojnoObrazovnePodr.lint_00625`
 - LINT-00626 (probable, broken reference to another act) čl. 26: “člankom 3., stavkom (1) točkama b) i c) Zakona o osnovnom školstvu” → canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 tač. b. canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.Canton10NaputakONacinuIOblikuProvodjenjaOdgojnoObrazovnePodr.lint_00626`
 - LINT-00627 (probable, broken reference to another act) čl. 26: “člankom 3., stavkom (1) točkama b) i c) Zakona o osnovnom školstvu” → canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 tač. c. canton-10/zakon-o-osnovnom-skolstvu čl. 3 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point c. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.Canton10NaputakONacinuIOblikuProvodjenjaOdgojnoObrazovnePodr.lint_00627`
+
+### corpus/canton-10/naputak-o-obvezi-provodjenja-postupaka-zaposljavanja-u-osnovnim-i-srednjim-skolama
+
+repeated word: 1
+
+- LINT-00689 (probable, repeated word) Obrazloženje: “je je”. 'je je' in Obrazloženje st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.Canton10NaputakOObveziProvodjenjaPostupakaZaposljavanjaUOsno.lint_00689`
 
 ### corpus/canton-10/pravilnik-o-nacinima-postupcima-i-elementima-vrednovanja-ucenika-u-osnovnoj-i-srednjoj-skoli
 

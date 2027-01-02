@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3511 · Kanton 10: ingested the working-time criteria of primary schools (9/22 with 10/24 applied), the programme of extended stay (9/22), the minister's instruction on hiring in schools (2. 12. 2026) and the Assembly's conclusion 01-02-63/26 it answers: 4 acts, 34 entries, 1 lint entry. No amendment in 3/25. Norms: MH-3848.
 - 2027-01-02 · MH-3514 · Extract norms: Srednjobosanski kanton higher education standards (11/13, 255 norms) and rulebook on the founding commission (9/13, 47 norms), every paragraph and item covered; leads in `documentation/leads/mh-3514-sbk-higher-education-standards.md`; search filed as MH-3846.
 - 2027-01-02 · MH-3512 · Kanton 10 base of the maintenance aid: the decision in force is 8/25 (160 KM), later than the 3/25 (145 KM) of the issue; it replaces 10/23 (130 KM) in the corpus with its 5 norms; BIH-4422 moved to the new text; the other nine acts of MH-3053 checked against the issues of 2024 and 2025, no further change
 - 2027-01-02 · MH-3428 · Extracted the norms of the FBiH Banking Agency's decisions on ICAAP and ILAAP, SREP, systemic buffers, systemically important banks and banking groups: 455 norms (102, 160, 53, 32, 108), every paragraph and list item read; leads for the search MH-3429 in corpus/notes/fbih--bank-risks.md

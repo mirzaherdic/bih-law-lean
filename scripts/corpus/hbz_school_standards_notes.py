@@ -11,6 +11,9 @@ STAFF_CHECK = ("Amendment check (2027-01-02, MH-3510): the text of the 140 files
                "for the rulebook's title and its number 1/12; no amendment beyond those applied and no repeal was found. Not searched: 10/21 and "
                "11/21 (not on the archive's page), the announcement supplements, pages printed as images inside other issues (their contents "
                "lists have text and were searched) and the issues of 2026 (subscription).")
+CARE_CHECK = ("Amendment check (2027-01-02, MH-3511): the text layers of all 72 files of the gazette archive (vladahbz.com) posted for 5/22 to 10/25, the "
+              "announcement supplements included, were searched for 'radno vrijeme' of primary schools and 'produženi boravak': {found} Not searched: the "
+              "issues of 2026 (for subscribers) and of 2025 after 10/25, which the archive does not list.")
 
 NOTES = {
     "odluka-o-pedagoskim-standardima-osnovnog-skolstva": [
@@ -119,4 +122,53 @@ NOTES = {
         "(čl. 4), 'kibemetika', 'specijalisa' (čl. 6), 'primaIje', 'ginekološkoopstretičkog', 'Fizikaina', 'Instrumentaine' (čl. 7), "
         "'modul ima' (čl. 8, 10), 'Konstrukcijajakne', 'informatikate' (čl. 9), 'zahtjeva' (čl. 14), and items printed in one line without a dash "
         "between them. A space inside one word was closed: 'diplom irani' (čl. 3), 'automatizacij a' (čl. 4), 'j ezika' (1/14)."],
+    "kriteriji-za-radno-vrijeme-u-osnovnoj-skoli": [
+        "Narodne novine Hercegbosanske županije 9/22 (8 September 2022, item 370, pp. 854 and 855), issued by the Ministry of education on 29. 6. "
+        "2022, Broj 06-01-34-3153/21, under čl. 33 of the primary school law 12/04, 12/08; in force on the day of adoption (čl. 9), before its "
+        "publication.",
+        "Not an official consolidated text. Applied: 10/24 (27 December 2024, item 588, pp. 1305 and 1306; Broj 06-01-34-3153/24 of 22. 10. 2024; in "
+        "force on the day of adoption, čl. 4), which replaces čl. 3, čl. 5 st. 2 and čl. 6. Compared with the scan of these pages that the Ministry posts.",
+        CARE_CHECK.format(found="only 10/24 amends the criteria. '3/25', which an earlier source table gave as a second amendment, has nothing on them: "
+                                "no such amendment was found in any issue of 2025 to 10/25."),
+        "10/24 čl. 1 gives čl. 3 without a paragraph number (9/22 printed a lone '(2)') and drops the pupils who had priority; čl. 2 gives the new čl. 5 st. 2 "
+        "without its number: '(2)' is kept from 9/22, as the amending act names the paragraph.",
+        "Despite the title, the criteria say nothing on working time beyond čl. 2, which refers back to čl. 33 of the law; the rest is on extended stay "
+        "(produženi boravak). The programme čl. 4 and 8 refer to is printed after them: canton-10/program-rada-produzenog-boravka-u-osnovnoj-skoli.",
+        "Printed as in the gazette (not corrected), among others: 'bez obzir' (čl. 1), 'uređenje' for 'uređena', 'Programa iz stavka' (čl. 4), in čl. 6 st. 4 "
+        "'u odnosnu', 'Zakona 0 osnovnom školstvu' (a zero) and the law's gazette without numbers, čl. 7 with its dashes lost but one."],
+    "program-rada-produzenog-boravka-u-osnovnoj-skoli": [
+        "Narodne novine Hercegbosanske županije 9/22 (8 September 2022, pp. 855 to 860, after the criteria, item 370; the contents list does not name it), "
+        "issued by the Ministry of education on 29. 6. 2022, Broj 06-01-34-3153/21 (the number of the criteria), under čl. 25, 51 and 54 of the "
+        "administration law 4/98; in force on the day of adoption (XIII). It is the programme of čl. 4 of the criteria for working time.",
+        CARE_CHECK.format(found="nothing amends the programme; 10/24 amends only the criteria."),
+        "The act has chapters I to XIII and no articles: each is an entry (čl. I …), the introduction is 'Uvod'. " + POSITION + " In chapters III, IV and "
+        "VIII each titled list opens a paragraph. The table of activities in VIII is given row by row, cells divided by ' | '.",
+        "Left out: the three footnotes, which name the Croatian text the programme draws on (azoo.hr, 'Rad u produženom boravku').",
+        "X has the extended stay take place directly after regular classes and no later than 17:00, while čl. 3 of the criteria and the introduction let it "
+        "take place before or after them.",
+        "Printed as in the gazette (not corrected), among others: two points 5 in II, no point 4 in the list of V, 'specifirano', 'rekretivno' (III), 'crtani "
+        "fdmovi', 'pogodi staje ovo' (IV), 'evalucija' (VII), 'vremene' (X), 'vježbenici staž' (XII). Spaces lost or added inside words were mended: "
+        "'produženogboravka', 'slobodnihaktivnosti', 'kulturno-umj etnički'."],
+    "naputak-o-obvezi-provodjenja-postupaka-zaposljavanja-u-osnovnim-i-srednjim-skolama": [
+        "Instruction of the minister of education of 2. 12. 2026, Broj 06-01-30-2725/26, under čl. 10, 13, 15 and 24 of the FBiH law on the organisation of "
+        "administrative bodies 35/05, čl. 94 of the primary and čl. 111 of the secondary school law and čl. 4 and 14 of the education inspection law "
+        "9/14, 10/26; in force on the day of adoption and published on the Ministry's website (V), not in the gazette.",
+        "It answers the Assembly's Conclusion 01-02-63/26 of 30. 11. 2026 (canton-10/zakljucak-skupstine-o-suglasnosti-za-popunu-radnih-mjesta), which orders "
+        "public bodies to annul running competitions and to ask the Assembly's consent for every post; the instruction forbids schools to do so.",
+        "The act has points I to V: each is an entry (čl. I …). The explanation printed after them is the entry 'Obrazloženje'; it is not normative. " + POSITION,
+        "It cites the secondary school law by its numbers of 12/04; since 12/08 čl. 16 to 119 are 15 to 118, so its čl. 62, 63, 66 and 67 are čl. 61, 62, "
+        "65 and 66 of the text in corpus/ (dissolving the board; competition on the head's proposal; the head's duties; dismissing the head).",
+        "Amendment check (2027-01-02, MH-3511): the Ministry's page of regulations and the Assembly's news to 30. 12. 2026 name no later act on it. The general "
+        "decree on hiring in the public sector (MH-974) does not apply to schools (its čl. 1 st. 2).",
+        "Printed as published: 'kako je je predmetni' and 'članku 7. I 8.' (Obrazloženje)."],
+    "zakljucak-skupstine-o-suglasnosti-za-popunu-radnih-mjesta": [
+        "Conclusion of the canton's Assembly, Broj 01-02-63/26, adopted at its first extraordinary session on 30. 11. 2026 under čl. 98 and 101 of its rules of "
+        "procedure; in force on the day of adoption (V). The act is titled only 'Zaključak': the title here is ours. Ingested with the instruction of the "
+        "minister of education that answers it (MH-3511).",
+        "I and IV apply until the new Government is confirmed, II and III name no end. It was to be published in the gazette; the issue was not found (the "
+        "issues of 2026 are for subscribers), so the scan was not compared with a gazette text.",
+        "On 30. 12. 2026 the Assembly adopted a decision on this Conclusion. Only its draft was found (last page of 'Odluka-o-davanju-suglasnosti.pdf', agenda of "
+        "the second session, skupstinahbz.com): consents for posts in four bodies, none a school, and the legislative committee to interpret the "
+        "Conclusion. The draft does not repeal or change it.",
+        "The act has points I to V: each is an entry (čl. I …). " + POSITION + " III and IV cite point I as 'točka 1.'."],
 }

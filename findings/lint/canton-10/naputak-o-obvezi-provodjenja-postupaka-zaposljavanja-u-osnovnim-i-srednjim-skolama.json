@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00689",
+  "category": "repeated_word",
+  "act": "canton-10/naputak-o-obvezi-provodjenja-postupaka-zaposljavanja-u-osnovnim-i-srednjim-skolama",
+  "article": "Obrazloženje",
+  "quote": "je je",
+  "target": "'je' twice",
+  "word": "je",
+  "paragraph": 2,
+  "offset": 208,
+  "evidence": "'je je' in Obrazloženje st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10NaputakOObveziProvodjenjaPostupakaZaposljavanjaUOsno.lint_00689",
+  "found_in": "MH-3511"
+ }
+]
