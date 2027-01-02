@@ -189,3 +189,4 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | BPK Goražde: rulebooks on adult education, the fifth degree and higher education (MH-3208) | canton-bosansko-podrinjski--education |
 | Student standard, pupils' homes and school staff (MH-3209) | canton-unsko-sanski--education |
 | Rulebooks on pupils, financing, higher and adult education (MH-3210) | canton-unsko-sanski--education |
+| Tuzlanski kanton: bylaws on social protection and veterans not yet in the corpus (MH-3282) | canton-tuzlanski--social-protection |

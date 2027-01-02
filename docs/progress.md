@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3282 · Surveyed Tuzla Canton's bylaws on social protection and veterans' supplementary rights: state and gazette of each, gaps recorded; ingest filed as MH-3593 to MH-3597
 - 2027-01-02 · MH-3252 · Extracted the norms of the RS law on child protection (114/17 to 45/25): 254 norms, every paragraph and item linked; conventions for child protection laws and leads for the candidate search (MH-3254)
 - 2027-01-02 · MH-3286 · Norms of the social protection law of BPK Goražde (8/22 to 7/26) read whole: 446 norms on 141 articles, every paragraph and item linked; notes and conventions added. The candidate search is MH-3288.
 - 2027-01-02 · MH-3210 · Ingested 26 bylaws of Unsko-sanski kanton on pupils, workbooks, school financing, higher and adult education (scripts/corpus/usk_education_bylaws.py); 12 lint entries; norms filed as MH-3582, 3584, 3586, 3588, 3590, 3591, one more rulebook as MH-3592
