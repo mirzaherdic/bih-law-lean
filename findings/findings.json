@@ -161920,10 +161920,14 @@
         "quote": "po stopi koja predstavlja zbir 40% stope rasta, odnosno smanjenja indeksa potrošačkih cijena i 60% stope rasta, odnosno smanjenja bruto plaće ako je stopa promjene indeksa potrošačkih cijena manja od stope promjene bruto plaće"
       }
     ],
-    "explanation": "Who: the Federal pension institute, which adjusts the pensions. Witness: prices grew by 2 % and gross wages by 10 % in the period measured. Čl. 16a orders the adjustment of the pension insurance law, 0,4 × 2 + 0,6 × 10 = 6,8 %; čl. 16 st. 7 forbids a yearly increase above the inflation of the previous year, 2 %. Priority: one act, its amendments included, so date gives no order (čl. 16 st. 7 is of 41/13, čl. 16a of 29/22, čl. 79 of 6/26); both provisions cover the yearly increase of every pension under this law, so neither is narrower; no clause orders them. History: čl. 16a of 90/17 adjusted by the prices of the previous year, which agreed with st. 7; 29/22 replaced it and left st. 7 as it was. Doubts: (1) čl. 16a may be read as having displaced the ceiling without saying so; (2) st. 7 may be read as addressed to the planning of the budget (it speaks of the budget and of coefficients), not to the single adjustment; (3) st. 7 measures a calendar year and čl. 79 half-years, so a proof states a year in which both adjustments together pass the inflation of the year before. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "explanation": "Who: the Federal pension institute, which adjusts the pensions. Witness: a pension under this law, well above the lowest one and obtained before 2026; in 2025 prices grew by 2 % and gross wages by 10 %. Čl. 16a orders the adjustment of the pension insurance law, on 1 January 2026 0,4 × 2 + 0,6 × 10 = 6,8 %; čl. 16 st. 7 forbids a yearly increase above the inflation of the previous year, 2 %. The adjustment of 1 January 2026 is measured on the whole previous year (pension insurance law čl. 79 st. 4), so both figures are on one base; whenever wages grew more than prices the two collide (collide_of_wages). Priority: one act, its amendments included, so date gives no order (čl. 16 st. 7 is of 41/13, čl. 16a of 29/22, čl. 79 of 6/26); both provisions cover the yearly increase of every pension under this law, so neither is narrower; no clause orders them. Pensions lifted to the lowest one (st. 7) and pensions first obtained in the year (čl. 79 st. 6) are left out as exceptions. History: čl. 16a of 90/17 adjusted by the prices of the previous year, which agreed with st. 7; 29/22 replaced it and left st. 7 as it was. Doubts, each proved as a control: (1) čl. 16a may bring in the pension insurance law only within the ceiling (no_collision_if_within_ceiling); for it speaks čl. 22, which applies that law where it is not contrary to this one, against it that čl. 22 is about matters this law does not regulate; (2) st. 7 may be addressed to the planning of the budget, since it speaks of the budget and of coefficients (no_collision_if_plan_only); against it, it names the yearly increase of individual pensions; (3) were the amendment ordered against the older text by date, čl. 16a would prevail (settled_if_amendment_later). No words decide (1) and (2). Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
     "found_in": "MH-1682",
     "found_at": "2026-12-25",
-    "id": "BIH-2973"
+    "id": "BIH-2973",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2973",
+      "theorem": "BihLaw.Findings.Bih2973.conflict"
+    }
   },
   {
     "title": "Budget share of an early pension of a veteran with 30 years of pensionable service who does not yet meet the general conditions: 50 % of the pension (FBiH law on early retirement of veterans čl. 16 st. 1, 3) vs only the part for the years missing to 40 (čl. 16 st. 2, 5)",
@@ -161960,16 +161964,20 @@
         "quote": "obavezan vršiti mjesečni obračun sredstava za svakog korisnika prava na penziju koja se osiguravaju u budžetu Federacije BiH na način utvrđen stavom (2) ovog člana"
       }
     ],
-    "explanation": "Who: the Federal pension institute, which calculates each month what the budget owes for each beneficiary, and the ministry that pays it. Witness: 30 years of service, not yet entitled under the general law. St. 1 charges the budget with 50 % of the pension. St. 2 and 5 have the sum the budget owes calculated, for the same beneficiary, only from the difference between the years of service and 40: 10 of 40 years, 25 %. Only at 20 years do the two agree. The pensioner receives the same pension either way; the clash is on who pays. Priority: one act, so no order by date; both provisions cover every beneficiary for whom the budget pays, st. 2 also those of st. 6 and 8, st. 1 only until the general conditions are met, so st. 1 may be argued to be the narrower rule: a certify issue decides that first. Doubts: (1) 'iskazivati samo razliku' may ask only for a separate display beside the 50 %; against it, st. 5 has the money paid on that calculation; (2) how years are turned into 'procenti' is not said; any proportional method gives 25 % here. The sub-account of čl. 126 belongs to the pension insurance law of 1998, repealed in 2018 and not in the corpus; the clash is on the budget's half and does not need it. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "explanation": "Who: the Federal pension institute, which calculates each month what the budget owes for each beneficiary, and the ministry that pays it. Witness: 24 years of insurance and 6 years of war service (three years counted twice), 30 in all, not yet entitled under the general law. St. 1 charges the budget with 50 % of the pension. St. 2 and 5 have the sum the budget owes calculated, for the same beneficiary, only from the difference between the years of service and 40: 10 of 40 years, 25 %; if the war service, for which nobody paid contributions, is left to the budget, 16 of 40, 40 %. Never 50 % (conflict_on proves both). The pensioner receives the same pension either way; the clash is on who pays. Priority: one act, so no order by date. St. 1 taken as the whole rule (half until the general conditions are met, then the difference between the two pensions) covers every beneficiary, as st. 2 does; st. 6 and 8 are exceptions. Doubts, each proved as a control: (1) the first limb of st. 1 taken alone is the narrower rule and would prevail (settled_if_first_limb_alone); against it, st. 2 would then have no case left; (2) 'iskazivati samo razliku' may ask only for a figure to be shown beside the 50 % (no_collision_if_shown_only); against it, st. 5 has the money paid on that calculation. No words decide either. How years are turned into 'procenti' is not said; the proof takes the missing years as a share of 40. The sub-account of čl. 126 belongs to the pension insurance law of 1998, repealed in 2018 and not in the corpus; the clash is on the budget's half and does not need it. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
     "found_in": "MH-1682",
     "found_at": "2026-12-25",
-    "id": "BIH-2974"
+    "id": "BIH-2974",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2974",
+      "theorem": "BihLaw.Findings.Bih2974.conflict"
+    }
   },
   {
     "title": "Veteran who reaches the lowered retirement age only in 2026: payment of the pension is due from 1 January 2014 (FBiH law on early retirement of veterans čl. 14 st. 6) vs the right exists only from the age that item 3 calculates (čl. 4 item 3)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -162003,13 +162011,18 @@
     "explanation": "Who: the Federal pension institute, which fixes the first month paid. Witness: a veteran born in 1964 with three years in the defence and 22 years of pensionable service reaches 65 less 3, that is 62, in 2026 and applies then; čl. 14 st. 3 sets no last day for the persons of items 3 and 4. Čl. 14 st. 6 makes the payment due from 1. 1. 2014, when the applicant was 49, for everyone of st. 1 except item 5. Under čl. 4 item 3 there is no right before the age of 62, so nothing is owed for the years before. Priority: one act, no order by date; čl. 14 st. 6 covers more groups, item 3 also those who applied in 2013, so the conditions cross. Doubts: (1) the date may be read as 'at the earliest', written in 2013 for the first applicants; the words do not say so, while čl. 11 st. 6, added in 90/17, does say 'najranije'; (2) čl. 22 brings in the pension insurance law (čl. 106, 112: from the day the conditions are met) only where this law is silent, so it does not settle the pair. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
     "found_in": "MH-1682",
     "found_at": "2026-12-25",
-    "id": "BIH-2975"
+    "id": "BIH-2975",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2975",
+      "theorem": "BihLaw.Findings.Bih2975.not_genuine"
+    },
+    "rejected_reason": "Čl. 14 st. 6 says from when the pension of persons who have the right is paid ('koja ostvare pravo na penziju u skladu sa ovim zakonom'); it does not say that the right existed on 1 January 2014. For a right that begins later, payment begins with the right, and one first month keeps both provisions. The amount shows it too: čl. 4 item 3 fixes it with the increases up to the day the right is obtained, so for earlier months there is no amount to pay. Proved: BihLaw.Findings.Bih2975.not_genuine. This is an inference, not a clause: čl. 14 st. 6 does not say 'najranije', as čl. 11 st. 6 does, and excepts only item 5. With 1 January 2014 as the first month for everyone the two would collide, and with the conditions compared whole no rule would decide (conflict_if_fixed_day); compared on claimants alone, item 3 would be the narrower rule and prevail (settled_if_fixed_day_among_claimants), with the same result."
   },
   {
     "title": "Member of the HOS in the FBiH law on early retirement of veterans: among the armed forces of the Republic of BiH (čl. 1) vs not among them (čl. 4 item 3)",
     "kind": "definition_defect",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -162044,7 +162057,12 @@
       "why": "A member of the HOS belongs to the armed forces by the list of čl. 1 and does not by the list of čl. 4 item 3; no meaning of the term satisfies both.",
       "reading": "Each bracket is read as the full list of what the term means in this act. On the other reading the bracket of čl. 4 item 3 only picks some of the armed forces for this right, and there is no defect; for the first reading speak the short form 'u daljnjem tekstu: OSRBIH' attached to it and its use for the whole term."
     },
-    "id": "BIH-2976"
+    "id": "BIH-2976",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2976",
+      "theorem": "BihLaw.Findings.Bih2976.earlier_rules_satisfiable"
+    },
+    "rejected_reason": "The brackets in čl. 1 and čl. 4 item 3 are not two definitions of one term. The law has an article on its terms, čl. 2, which takes them from the regulations in force when the right was obtained or the service ended. Čl. 1 names the subject of the law, and čl. 4 item 3 the forces whose members have one right, with a short form for the name; neither says 'u smislu ovog zakona' or 'smatra se'. So the term has a meaning. Proved: BihLaw.Findings.Bih2976.earlier_rules_satisfiable, and selection_satisfiable for the reading that čl. 1 defines and item 3 selects. This is an inference; read as two full lists the term would have no meaning (two_lists_unsatisfiable). Whether a member of the HOS alone has the right of item 3 depends on the earlier regulations, which are not in the corpus: a doubt about the scope of the right, not a defect of a definition."
   },
   {
     "title": "Holder of a war honour whose employment ended and who claims the pension within three months: the right runs from the first day of the month after the claim (FBiH law on holders of war honours čl. 16) vs from the day after the insurance ended (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 106 st. 1)",
@@ -162228,10 +162246,14 @@
         "quote": "Na sva pitanja koja nisu regulirana ovim zakonom primjenjivat će se odredbe Zakona o PIO, ukoliko nisu u suprotnosti sa odredbama ovog zakona."
       }
     ],
-    "explanation": "Who: the misdemeanour court. Witness: the institute refuses the federal ministry of labour and social policy insight into its decisions on pensions under the early retirement law. Both laws describe this act in nearly the same words. A fine of 8.000 KM is allowed by the pension insurance law and above the ceiling of the other; 1.000 KM is allowed by the early retirement law and below the floor of the pension insurance law. The same holds for not following the ministry's instruction (item 8 vs item c), the administrative inspection (item 6 vs item a) and the responsible person (500–1.500 vs 500–2.000 KM). Both laws are of one body and the breached rule, giving the supervising ministry insight, is one, so this is one misdemeanour (docs/method/conflicts.md, 'Two fine ranges for one act'); if they are two, nothing collides. Priority: the early retirement law is special and its čl. 22 makes the pension insurance law subsidiary; the pension insurance law is later (2018 against 2013). The rules point opposite ways, as in BIH-1600. Main doubt: čl. 22 is written for exactly these two laws, so the pair may well be settled for the early retirement law; čl. 22 of an earlier law may, on the other side, be held not to bind the later one. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "explanation": "Who: the misdemeanour court. Witness: the institute refuses the federal ministry of labour and social policy insight into its decisions on pensions under the early retirement law. Both laws describe this act in nearly the same words. A fine of 8.000 KM is allowed by the pension insurance law and above the ceiling of the other. The same holds for not following the ministry's instruction (item 8 vs item c), the administrative inspection (item 6 vs item a) and the responsible person (500–1.500 vs 500–2.000 KM). Both laws are of one body and the offender, the refusal and the ministry are the same; the pension insurance law puts the ministry's supervision over the whole work of the institute (čl. 137 st. 1). So this is read as one misdemeanour (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act'). Priority: čl. 22 of the early retirement law makes the pension insurance law subsidiary; the pension insurance law is later (2018 against 2013). The rules point opposite ways, as in BIH-1600. On the institute and the ministry alone the early retirement law is also the special one, and the conflict stays without čl. 22 (conflict_on_shared_case). Doubts, each proved as a control: (1) item b may be about cases under the pension insurance law only, while insight into cases under the early retirement law is owed under its own čl. 19 st. 3: two misdemeanours, no collision (no_collision_if_two_rules); (2) čl. 22 is written for exactly these two laws and may decide whatever their dates: then the lower range applies (settled_if_clause_decides); (3) čl. 22 of an earlier law may not bind the later one: then, with the two items compared whole, the higher range applies (settled_if_clause_does_not_bind). No words decide. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
     "found_in": "MH-1682",
     "found_at": "2026-12-25",
-    "id": "BIH-2980"
+    "id": "BIH-2980",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2980",
+      "theorem": "BihLaw.Findings.Bih2980.conflict"
+    }
   },
   {
     "title": "Old-age pension of a holder of a war honour at 35 years of service or at 55 with 15 years (FBiH law on holders of war honours čl. 13 st. 1) vs only at 65, or with 40 years of insurance (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 40, 4 st. 2)",

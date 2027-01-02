@@ -2,7 +2,7 @@
   "title": "Veteran who reaches the lowered retirement age only in 2026: payment of the pension is due from 1 January 2014 (FBiH law on early retirement of veterans čl. 14 st. 6) vs the right exists only from the age that item 3 calculates (čl. 4 item 3)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   "explanation": "Who: the Federal pension institute, which fixes the first month paid. Witness: a veteran born in 1964 with three years in the defence and 22 years of pensionable service reaches 65 less 3, that is 62, in 2026 and applies then; čl. 14 st. 3 sets no last day for the persons of items 3 and 4. Čl. 14 st. 6 makes the payment due from 1. 1. 2014, when the applicant was 49, for everyone of st. 1 except item 5. Under čl. 4 item 3 there is no right before the age of 62, so nothing is owed for the years before. Priority: one act, no order by date; čl. 14 st. 6 covers more groups, item 3 also those who applied in 2013, so the conditions cross. Doubts: (1) the date may be read as 'at the earliest', written in 2013 for the first applicants; the words do not say so, while čl. 11 st. 6, added in 90/17, does say 'najranije'; (2) čl. 22 brings in the pension insurance law (čl. 106, 112: from the day the conditions are met) only where this law is silent, so it does not settle the pair. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
   "found_in": "MH-1682",
   "found_at": "2026-12-25",
-  "id": "BIH-2975"
+  "id": "BIH-2975",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2975",
+    "theorem": "BihLaw.Findings.Bih2975.not_genuine"
+  },
+  "rejected_reason": "Čl. 14 st. 6 says from when the pension of persons who have the right is paid ('koja ostvare pravo na penziju u skladu sa ovim zakonom'); it does not say that the right existed on 1 January 2014. For a right that begins later, payment begins with the right, and one first month keeps both provisions. The amount shows it too: čl. 4 item 3 fixes it with the increases up to the day the right is obtained, so for earlier months there is no amount to pay. Proved: BihLaw.Findings.Bih2975.not_genuine. This is an inference, not a clause: čl. 14 st. 6 does not say 'najranije', as čl. 11 st. 6 does, and excepts only item 5. With 1 January 2014 as the first month for everyone the two would collide, and with the conditions compared whole no rule would decide (conflict_if_fixed_day); compared on claimants alone, item 3 would be the narrower rule and prevail (settled_if_fixed_day_among_claimants), with the same result."
 }

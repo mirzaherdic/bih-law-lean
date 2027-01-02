@@ -20,6 +20,9 @@ The law on administrative disputes was read in čl. 5, 8, 9: ZDP čl. 12 st. 2 o
 
 Certify: MH-2061 (ZPP: BIH-2973 to 2976, 2980), MH-2062 (ZDP: BIH-2977 to 2979).
 
+**MH-3082** (took over MH-2061): BIH-2973, 2974 and 2980 proved once (still candidates, a blind cross-check follows); BIH-2975 and 2976 rejected with a proof. Payment from 1. 1. 2014 presupposes the right,
+and the brackets in ZPP čl. 1 and 4 define nothing (čl. 2 takes the terms from earlier regulations).
+
 ## The leads of MH-1655: early retirement
 
 - **Čl. 16 st. 7 vs 16a**: BIH-2973. **Čl. 21 vs PIO čl. 139**: BIH-2980.

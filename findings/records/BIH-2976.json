@@ -2,7 +2,7 @@
   "title": "Member of the HOS in the FBiH law on early retirement of veterans: among the armed forces of the Republic of BiH (čl. 1) vs not among them (čl. 4 item 3)",
   "kind": "definition_defect",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -37,5 +37,10 @@
     "why": "A member of the HOS belongs to the armed forces by the list of čl. 1 and does not by the list of čl. 4 item 3; no meaning of the term satisfies both.",
     "reading": "Each bracket is read as the full list of what the term means in this act. On the other reading the bracket of čl. 4 item 3 only picks some of the armed forces for this right, and there is no defect; for the first reading speak the short form 'u daljnjem tekstu: OSRBIH' attached to it and its use for the whole term."
   },
-  "id": "BIH-2976"
+  "id": "BIH-2976",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2976",
+    "theorem": "BihLaw.Findings.Bih2976.earlier_rules_satisfiable"
+  },
+  "rejected_reason": "The brackets in čl. 1 and čl. 4 item 3 are not two definitions of one term. The law has an article on its terms, čl. 2, which takes them from the regulations in force when the right was obtained or the service ended. Čl. 1 names the subject of the law, and čl. 4 item 3 the forces whose members have one right, with a short form for the name; neither says 'u smislu ovog zakona' or 'smatra se'. So the term has a meaning. Proved: BihLaw.Findings.Bih2976.earlier_rules_satisfiable, and selection_satisfiable for the reading that čl. 1 defines and item 3 selects. This is an inference; read as two full lists the term would have no meaning (two_lists_unsatisfiable). Whether a member of the HOS alone has the right of item 3 depends on the earlier regulations, which are not in the corpus: a doubt about the scope of the right, not a defect of a definition."
 }

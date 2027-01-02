@@ -3,6 +3,7 @@
  "source": {
   "title": "a1294edbebab7563",
   "explanation": "9d11f2cd3f666796",
+  "rejected_reason": "7004c5fc9df32d26",
   "defect.failure.0": "c5792ba9c0a0ebcf",
   "defect.why.0": "0bed78a39da03475",
   "defect.reading.0": "5c48d6d41109a9eb"
@@ -10,6 +11,7 @@
  "text": {
   "title": "Pripadnik HOS-a u zakonu FBiH o prijevremenom penzionisanju branilaca: među oružanim snagama Republike BiH (čl. 1) naspram nije među njima (čl. 4 tač. 3)",
   "explanation": "Ko: branilac čije priznate tri godine odbrane obuhvataju službu u HOS-u. Čl. 1 navodi HOS među oružanim snagama na čije se bivše pripadnike zakon odnosi; čl. 4 tač. 3, u tekstu koji je ponovljen u 6/26, navodi iste oružane snage bez njega i daje prijevremenu penziju njihovim pripadnicima. Praktični učinak je mali: većina jedinica HOS-a prešla je u Armiju ili HVO 1992. Tekst: projekt ga je prečistio na osnovu objavljenih zakona i izmjena; to nije službeni prečišćeni tekst. Zapis: documentation/leads/mh-1682-early-retirement-honours.md.",
+  "rejected_reason": "Zagrade u čl. 1 i čl. 4 tač. 3 nisu dvije definicije jednog pojma. Zakon ima član o svojim pojmovima, čl. 2, koji ih preuzima iz propisa koji su bili na snazi kada je pravo stečeno ili kada je služba prestala. Čl. 1 imenuje predmet zakona, a čl. 4 tač. 3 snage čiji pripadnici imaju jedno pravo, uz skraćeni oblik naziva; nijedan od njih ne kaže 'u smislu ovog zakona' niti 'smatra se'. Dakle, pojam ima značenje. Dokazano: BihLaw.Findings.Bih2976.earlier_rules_satisfiable, te selection_satisfiable za tumačenje prema kojem čl. 1 definira, a tačka 3 vrši izbor. Ovo je zaključak izveden posredno; ako se čitaju kao dva potpuna popisa, pojam ne bi imao značenje (two_lists_unsatisfiable). Da li pripadnik HOS-a sam ima pravo iz tačke 3 zavisi od ranijih propisa, kojih nema u korpusu: to je dvojba o obimu prava, a ne nedostatak definicije.",
   "defect.failure.0": "neispunjivo",
   "defect.why.0": "Pripadnik HOS-a pripada oružanim snagama prema popisu iz čl. 1, a ne pripada im prema popisu iz čl. 4 tač. 3; nijedno značenje pojma ne zadovoljava oba popisa.",
   "defect.reading.0": "Svaka zagrada tumači se kao potpun popis onoga što pojam znači u ovom aktu. Prema drugom tumačenju, zagrada u čl. 4 tač. 3 samo izdvaja neke od oružanih snaga za ovo pravo i tada nema nedostatka; u prilog prvom tumačenju govore skraćeni oblik 'u daljnjem tekstu: OSRBIH' koji je uz nju naveden i njegova upotreba za cijeli pojam."
