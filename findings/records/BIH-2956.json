@@ -1,7 +1,7 @@
 {
   "id": "BIH-2956",
   "title": "Semi-automatic firearms for civilian use that resemble automatic weapons in Kanton 10: category A, prohibited (Zakon o oružju i streljivu čl. 6 tač. a item 11, čl. 7 st. 1) vs category B, approval to be issued (čl. 6 tač. b item 9, čl. 9 st. 1)",
-  "kind": "duty_conflict",
+  "kind": "permission_conflict",
   "scope": "intra_act",
   "status": "candidate",
   "severity": "high",
@@ -43,7 +43,31 @@
       "quote": "Nadležna policijska postaja izdat će fizičkoj osobi odobrenje za nabavljanje vatrenog oružja i bitnih dijelova kategorije B, ukoliko ispunjava opće i posebne uvjete."
     }
   ],
-  "explanation": "Who: the police station and a person who asks for an approval for a semi-automatic rifle built to look like an automatic one, with a small magazine and a fixed stock (so none of category A items 6, 7 and 8). Item 11 of category A and item 9 of category B describe that rifle in the same words with the same exceptions. If all the conditions of čl. 9 are met the approval 'izdat će se'; čl. 7 st. 1 prohibits acquiring and holding the weapon. The label decides between an ordinary approval and an offence under KZ čl. 371. Specialis cannot order two identical descriptions, and both stand in one act. The same clash as in Tuzlanski kanton (BIH-2783). Doubts: (1) čl. 7 st. 1 ends 'osim ako ovim zakonom nije drugačije propisano', and čl. 9 might be that other provision; then item 11 of category A would have no effect at all; the exception the act does make for category A is čl. 7 st. 2 (sports shooters, item 7); (2) the title of category B ('vatreno oružje za koje je potrebno odobrenje') could be read as an exception for the same reason.",
+  "explanation": "Who: a person who is given an approval for a semi-automatic rifle built to look like an automatic one, with a small magazine and a fixed stock (so none of category A items 6, 7 and 8), and the police who issue it. Item 11 of category A and item 9 of category B describe that rifle in the same words with the same exceptions. If all the conditions of čl. 9 are met the approval 'izdat će' se and the person may acquire the rifle (čl. 3 tač. aa); čl. 7 st. 1 forbids exactly that. The label decides between an ordinary approval and an offence under KZ čl. 371. Formalized and proved once in MH-3880 (BihLaw.Findings.Bih2956.conflict, GenuineConflict), on the shape of BIH-2783 (Tuzlanski kanton), as a permission of the person against a ban on the same conduct (before: two duties). It rests on three determinations (open_terms). Priority: one act; the ban covers all of category A, the approval all of category B, so the conditions cross. Main objection: čl. 7 st. 1 ends 'osim ako ovim zakonom nije drugačije propisano', and čl. 9 may be that other provision; then the approval prevails and the pair is settled (settled_if_proviso_reaches_cl9). Read here as not reaching čl. 9, an inference: the act has provisions that allow weapons of category A as such (čl. 7 st. 2, čl. 18 st. 3 'Izuzetno … kategorije A', čl. 29 st. 7), while čl. 9 speaks of category B alone; and item 12 of category B gives way to the whole of category A, item 9 only to items 6, 7 and 8. That one of the two items is left without effect is true of either reading and decides nothing. Second objection: if the ban is compared through item 11 alone, the approval is the narrower rule, by the person's conditions (settled_if_item_11_alone). The same question in Tuzlanski kanton (BIH-2783) and Županija Posavska (BIH-2881). Text: 7/26 as published.",
   "found_in": "MH-1680",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2956",
+    "theorem": "BihLaw.Findings.Bih2956.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "slično oružju s automatskim mehanizmom",
+      "article": "čl. 6",
+      "decided_by": "the police station that decides on the approval, under court review",
+      "why": "the law gives no test of likeness"
+    },
+    {
+      "term": "opravdani razlog za nabavljanje oružja i bitnih dijelova",
+      "article": "čl. 9 st. 2 tač. c",
+      "decided_by": "the commission of čl. 9 st. 5",
+      "why": "čl. 10 st. 2 to 4 name the purposes; whether the request is justified is assessed by the commission"
+    },
+    {
+      "term": "da ne postoje okolnosti koje negativno utječu na javni red i mir, odnosno interese sigurnosti",
+      "article": "čl. 9 st. 2 tač. f",
+      "decided_by": "the police, by a check on the spot and in the records (čl. 10 st. 7)",
+      "why": "the list of circumstances is open ('i slično')"
+    }
+  ]
 }

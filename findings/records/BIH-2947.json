@@ -3,7 +3,7 @@
   "title": "Craftsman or responsible person in Srednjobosanski kanton who sells ammunition to a buyer without a weapon document: fine of 100–1.000 KM (Zakon o nabavci, držanju i nošenju oružja i municije čl. 71 st. 1 tač. d) vs 100–500 KM (čl. 75 st. 3 with st. 1 tač. u and čl. 58 st. 3)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Who: the misdemeanour court and a craftsman licensed to trade who sells pistol ammunition to a customer without a document. Both points punish that sale, and both name the craftsman and the responsible person. One act, one rule, one offender: one misdemeanour (docs/method/conflicts.md, 'Two fine ranges for one act'). Witness: a fine of 700 KM, allowed by čl. 71 and above the ceiling of čl. 75 st. 3; mitigation (FBiH Zakon o prekršajima čl. 19) never goes above a ceiling. If they were two misdemeanours each range would bound its own fine and nothing would collide (čl. 24; control `no_collision_if_two`). Specialis is the main doubt: tač. d is narrower by the ammunition (category B only), čl. 58 st. 3 narrower by the seller (dealers only, while čl. 71 reaches any natural person); the sets cross, so neither is the special rule. Tač. d cites čl. 29 st. 2 and čl. 58 st. 1 (weapons), not st. 3: a slip in the reference, its words name ammunition.",
   "found_in": "MH-1680",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2947",
+    "theorem": "BihLaw.Findings.Bih2947.not_genuine"
+  },
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-3880): BihLaw.Findings.Bih2947.not_genuine (settled, more_specific). Both points punish the dealer's sale to a buyer without a document, one prohibition stated in čl. 29 st. 2 and čl. 58 st. 3, and a fine of 700 KM collides (collide). But selling, giving away and handing over are different facts, and the offenders different persons; such alternatives are compared one by one (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act', MH-1247; for acts BIH-1687). Sale against sale, čl. 71 st. 1 tač. d is the narrower rule: only ammunition for category B weapons, while čl. 58 st. 3 covers every ammunition, also that for category C firearms. So čl. 71 prevails: 100 to 1.000 KM. Čl. 75 st. 3 keeps the sale of other ammunition, the missing report and the duties of čl. 58 st. 2. This is an inference, no clause. The reading not taken compares tač. d whole, gifts included; then the conditions cross and the conflict would be genuine (genuine_if_compared_whole). As two misdemeanours nothing collides (no_collision_if_two)."
 }

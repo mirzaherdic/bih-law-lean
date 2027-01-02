@@ -33878,7 +33878,7 @@
         "quote": "Neovisni odbor vodi prvostupanjski disciplinski postupak i donosi rješenje o izricanju disciplinske sankcije."
       }
     ],
-    "explanation": "Found in MH-162 (Posavski internal affairs candidate search). The Posavski counterpart of BIH-0394 (USK ZUP čl. 59 st. 2–3, certified); the Posavski text is the USK model in Croatian. Addressee: the Independent Board (Neovisni odbor), which conducts the first-instance disciplinary procedure against the police director and imposes the sanction (čl. 49 st. 1; where the Board itself initiated the procedure, the special commission of čl. 49 st. 2, under the same sanctions). Čl. 51 st. 1 lists three sanctions for the breaches of čl. 47 (written warning, fine, termination); st. 2 says the written warning 'se izriče' for the breach of čl. 47 tač. h (obstructing, avoiding, hindering or delaying a disciplinary procedure against a police officer, civil servant or employee); st. 3 says termination 'izriče se' where the breaches caused serious consequences for security in the Županija and termination is the only adequate sanction. Witness: the director delays the disciplinary procedure against a police officer suspected of a severe breach until it is time-barred, and the officer, kept on duty, commits a serious offence; the Board finds that the breach caused serious consequences for security and that termination is the only adequate sanction. St. 2 requires a written warning, st. 3 termination; one sanction is imposed for the breach, so no decision honours both. Priority: one act and date; the conditions cross (st. 2 covers every tač. h breach, with or without consequences; st. 3 every breach with serious consequences, of whatever point), so specialis does not order them; no clause says which prevails. The words 'teže posljedice za sigurnost' and 'jedina odgovarajuća disciplinska sankcija' are open terms the Board decides (as in BIH-0394). Reading: 'članka 47. (1) h)' cites a paragraph čl. 47 does not number; its only list is meant (the act cites its own unnumbered articles so elsewhere too, e.g. 'članka 22.(1)b)', noted in the act's meta.json). Doubt: st. 2 may be read as the drafter's choice of the mildest sanction for tač. h in ordinary cases, with st. 3 as the rule for grave cases; the text gives no such hierarchy. Severity low, as BIH-0394: one office, a rare case.",
+    "explanation": "Formalized and proved once in MH-3880 (BihLaw.Findings.Bih0600.conflict, GenuineConflict), on the hypotheses that the two open terms are determined for the witness and for a breach of another point used to show that the conditions cross. Objections proved as controls: st. 2 may only reserve the warning to breach h, and then nothing collides (reserving_no_collision); not taken, because it reads the same 'izriče se' of two neighbouring paragraphs in two ways. St. 3 may be an exception of st. 2 (no_collision_if_exception); no word of st. 3 makes it one. The regulation of čl. 52 is not in the corpus; it cannot change two paragraphs of the law. Found in MH-162 (Posavski internal affairs candidate search). The Posavski counterpart of BIH-0394 (USK ZUP čl. 59 st. 2–3, certified); the Posavski text is the USK model in Croatian. Addressee: the Independent Board (Neovisni odbor), which conducts the first-instance disciplinary procedure against the police director and imposes the sanction (čl. 49 st. 1; where the Board itself initiated the procedure, the special commission of čl. 49 st. 2, under the same sanctions). Čl. 51 st. 1 lists three sanctions for the breaches of čl. 47 (written warning, fine, termination); st. 2 says the written warning 'se izriče' for the breach of čl. 47 tač. h (obstructing, avoiding, hindering or delaying a disciplinary procedure against a police officer, civil servant or employee); st. 3 says termination 'izriče se' where the breaches caused serious consequences for security in the Županija and termination is the only adequate sanction. Witness: the director delays the disciplinary procedure against a police officer suspected of a severe breach until it is time-barred, and the officer, kept on duty, commits a serious offence; the Board finds that the breach caused serious consequences for security and that termination is the only adequate sanction. St. 2 requires a written warning, st. 3 termination; one sanction is imposed for the breach, so no decision honours both. Priority: one act and date; the conditions cross (st. 2 covers every tač. h breach, with or without consequences; st. 3 every breach with serious consequences, of whatever point), so specialis does not order them; no clause says which prevails. The words 'teže posljedice za sigurnost' and 'jedina odgovarajuća disciplinska sankcija' are open terms the Board decides (as in BIH-0394). Reading: 'članka 47. (1) h)' cites a paragraph čl. 47 does not number; its only list is meant (the act cites its own unnumbered articles so elsewhere too, e.g. 'članka 22.(1)b)', noted in the act's meta.json). Doubt: st. 2 may be read as the drafter's choice of the mildest sanction for tač. h in ordinary cases, with st. 3 as the rule for grave cases; the text gives no such hierarchy. Severity low, as BIH-0394: one office, a rare case.",
     "open_terms": [
       {
         "term": "teže posljedice za sigurnost u Županiji",
@@ -33887,14 +33887,18 @@
         "why": "the act gives no criteria"
       },
       {
-        "term": "jedina odgovarajuća disciplinska sankcija",
+        "term": "prestanak radnog odnosa jedina odgovarajuća disciplinska sankcija za nastale posljedice",
         "article": "čl. 51 st. 3",
         "decided_by": "the same bodies",
-        "why": "the act gives no criteria"
+        "why": "an assessment of proportion the act leaves to the disciplinary body"
       }
     ],
     "found_in": "MH-162",
-    "found_at": "2026-12-19"
+    "found_at": "2026-12-19",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0600",
+      "theorem": "BihLaw.Findings.Bih0600.conflict"
+    }
   },
   {
     "id": "BIH-0601",
@@ -159483,9 +159487,13 @@
         "quote": "Ne smije se osposobljavati vatreno oružje koje je onesposobljeno za upotrebu."
       }
     ],
-    "explanation": "Who: the misdemeanour court and a natural person who makes a deactivated pistol fire again. Čl. 27 st. 8 and čl. 29 st. 12 are the same sentence, and the penal chapter punishes the breach of each with its own range. One prohibition is stated in two articles, so its breach is one misdemeanour (docs/method/conflicts.md, 'Two fine ranges for one act') and both ranges bound the one fine. If they were two misdemeanours each range would bound its own fine and nothing would collide (FBiH Zakon o prekršajima čl. 24; control `no_collision_if_two`). Witness: a fine of 60 KM without mitigation, allowed by čl. 74 and below the minimum of čl. 73. The ceilings are the same, so the witness has to be below a minimum: a mitigated fine (Zakon o prekršajima čl. 19) can go there too, and the proof must exclude it. Doubt: čl. 27 is about old and trophy weapons, so its st. 8 may be read as limited to them and be the special rule; its words have no such limit and tač. c repeats them for any firearm.",
+    "explanation": "Formalized and proved once in MH-3880 (BihLaw.Findings.Bih2945.conflict, GenuineConflict). Who: the misdemeanour court and a natural person who makes a deactivated pistol fire again. Čl. 27 st. 8 and čl. 29 st. 12 are the same sentence, and the penal chapter punishes the breach of each with its own range. One prohibition is stated in two articles, so its breach is one misdemeanour (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act') and both ranges bound the one fine. Witness: a fine of 60 KM without mitigating circumstances, allowed by čl. 74 and below the minimum of čl. 73. Main objection: čl. 27 is about old and trophy weapons, and were its st. 8 limited to them, čl. 73 tač. c would be the special rule for them and nothing would collide for others (settled_if_old_weapons_only). Not taken, an inference: st. 7 writes 'Oružje iz stava (1)' where it means them, st. 8 'vatreno oružje' without more, and tač. c repeats that. Second: čl. 74 tač. e names other paragraphs of čl. 29 too; they are different rules, compared one by one; compared whole, tač. c would prevail (settled_if_compared_whole). Third: as two misdemeanours each range bounds its own fine (no_collision_if_two; FBiH Zakon o prekršajima čl. 24). Read as two duties only, the ranges share 100 to 500 KM (shared_range), the doubt weighed in BIH-0096. Mitigation (čl. 19) goes below both floors and is an exception of both. For legal persons čl. 75 st. 1 tač. d and f cite the same two paragraphs under one range, so nothing collides there.",
     "found_in": "MH-1680",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2945",
+      "theorem": "BihLaw.Findings.Bih2945.conflict"
+    }
   },
   {
     "id": "BIH-2946",
@@ -159550,7 +159558,7 @@
     "title": "Craftsman or responsible person in Srednjobosanski kanton who sells ammunition to a buyer without a weapon document: fine of 100–1.000 KM (Zakon o nabavci, držanju i nošenju oružja i municije čl. 71 st. 1 tač. d) vs 100–500 KM (čl. 75 st. 3 with st. 1 tač. u and čl. 58 st. 3)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -159601,7 +159609,12 @@
     ],
     "explanation": "Who: the misdemeanour court and a craftsman licensed to trade who sells pistol ammunition to a customer without a document. Both points punish that sale, and both name the craftsman and the responsible person. One act, one rule, one offender: one misdemeanour (docs/method/conflicts.md, 'Two fine ranges for one act'). Witness: a fine of 700 KM, allowed by čl. 71 and above the ceiling of čl. 75 st. 3; mitigation (FBiH Zakon o prekršajima čl. 19) never goes above a ceiling. If they were two misdemeanours each range would bound its own fine and nothing would collide (čl. 24; control `no_collision_if_two`). Specialis is the main doubt: tač. d is narrower by the ammunition (category B only), čl. 58 st. 3 narrower by the seller (dealers only, while čl. 71 reaches any natural person); the sets cross, so neither is the special rule. Tač. d cites čl. 29 st. 2 and čl. 58 st. 1 (weapons), not st. 3: a slip in the reference, its words name ammunition.",
     "found_in": "MH-1680",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2947",
+      "theorem": "BihLaw.Findings.Bih2947.not_genuine"
+    },
+    "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-3880): BihLaw.Findings.Bih2947.not_genuine (settled, more_specific). Both points punish the dealer's sale to a buyer without a document, one prohibition stated in čl. 29 st. 2 and čl. 58 st. 3, and a fine of 700 KM collides (collide). But selling, giving away and handing over are different facts, and the offenders different persons; such alternatives are compared one by one (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act', MH-1247; for acts BIH-1687). Sale against sale, čl. 71 st. 1 tač. d is the narrower rule: only ammunition for category B weapons, while čl. 58 st. 3 covers every ammunition, also that for category C firearms. So čl. 71 prevails: 100 to 1.000 KM. Čl. 75 st. 3 keeps the sale of other ammunition, the missing report and the duties of čl. 58 st. 2. This is an inference, no clause. The reading not taken compares tač. d whole, gifts included; then the conditions cross and the conflict would be genuine (genuine_if_compared_whole). As two misdemeanours nothing collides (no_collision_if_two)."
   },
   {
     "id": "BIH-2948",
@@ -159679,9 +159692,13 @@
         "quote": "Nabavljati i držati oružje C kategorije smije fizičko lice starije od 18 godina i pravno lice, s tim da su obavezni to prijaviti nadležnoj policijskoj stanici."
       }
     ],
-    "explanation": "Who: a hunter who buys a combination gun (one smooth and one rifled barrel, a common hunting weapon). Item 12 of category B and item 2 of category C describe it in the same words: long, with a combination of smooth and rifled barrels, for single fire. As category B it needs an approval and acquiring it without one is forbidden and an offence (čl. 69 st. 1); as category C any person over 18 may acquire it and has eight days to report it. Specialis cannot order two identical descriptions, and both stand in one article. Witness: a buyer of 30 who has another weapon permit but no approval for this gun; with a permit the last sentence of čl. 7 tač. c is met as well. Doubts: (1) 'jednostrijelno' may be read as a weapon that takes one round only and 'za jedinačnu paljbu' as one that fires single rounds; a combination gun with one round for each barrel fires single rounds and is not repeating, so the readings meet, but the proof should name the reading; (2) the stricter category could be preferred for safety, but the act has no rule that says so. In Hercegovačko-neretvanski kanton and Kanton 10 the weapon is in category B only.",
+    "explanation": "Formalized and proved once in MH-3880 (BihLaw.Findings.Bih2949.conflict, GenuineConflict). Who: a hunter who buys a combination gun (one smooth and one rifled barrel, a common hunting weapon). Item 12 of category B and item 2 of category C both describe it: long, smooth and rifled barrels together, for single fire or single-shot. As category B it needs an approval, and acquiring it without one is forbidden (čl. 8 st. 3) and an offence (čl. 69 st. 1); as category C it may be acquired by any person over 18 and is reported within eight days. Witness: a buyer of 30 who has a licence for another weapon but no approval for this gun; the licence also meets the last sentence of čl. 7 tač. c, so the doubt of BIH-2948 does not matter. Reading: the act defines neither 'jednostrijelno' nor 'za jedinačnu paljbu'. A gun without a magazine, each barrel loaded by hand with one round, is both, whatever else each term reaches; that several barrels can be 'jednostrijelno' follows from item 2 itself and from tač. b item 10. Priority: one act; each rule is written for its category, which has other weapons too, so the conditions cross. Main objection, lex specialis item against item: if 'za jedinačnu paljbu' only means 'not automatic', item 12 also has repeating guns, item 2 is the narrower description, and with the approval read as an exception of the ban the permission prevails (settled_if_item_alone). Against it: 'bez odgovarajuće isprave' is a condition of the ban, and with it the conditions cross also item against item (crosses_even_by_item); and the act writes 'osim onog navedenog u …' where one item gives way (tač. c items 1 and 3), not here. No clause decides, and no provision prefers the stricter category. In Hercegovačko-neretvanski kanton and Kanton 10 the weapon is in category B only. Text: 12/14 with 9/15 and 10/22, which wrote čl. 7 anew.",
     "found_in": "MH-1680",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2949",
+      "theorem": "BihLaw.Findings.Bih2949.conflict"
+    }
   },
   {
     "id": "BIH-2950",
@@ -159976,7 +159993,7 @@
   {
     "id": "BIH-2956",
     "title": "Semi-automatic firearms for civilian use that resemble automatic weapons in Kanton 10: category A, prohibited (Zakon o oružju i streljivu čl. 6 tač. a item 11, čl. 7 st. 1) vs category B, approval to be issued (čl. 6 tač. b item 9, čl. 9 st. 1)",
-    "kind": "duty_conflict",
+    "kind": "permission_conflict",
     "scope": "intra_act",
     "status": "candidate",
     "severity": "high",
@@ -160018,9 +160035,33 @@
         "quote": "Nadležna policijska postaja izdat će fizičkoj osobi odobrenje za nabavljanje vatrenog oružja i bitnih dijelova kategorije B, ukoliko ispunjava opće i posebne uvjete."
       }
     ],
-    "explanation": "Who: the police station and a person who asks for an approval for a semi-automatic rifle built to look like an automatic one, with a small magazine and a fixed stock (so none of category A items 6, 7 and 8). Item 11 of category A and item 9 of category B describe that rifle in the same words with the same exceptions. If all the conditions of čl. 9 are met the approval 'izdat će se'; čl. 7 st. 1 prohibits acquiring and holding the weapon. The label decides between an ordinary approval and an offence under KZ čl. 371. Specialis cannot order two identical descriptions, and both stand in one act. The same clash as in Tuzlanski kanton (BIH-2783). Doubts: (1) čl. 7 st. 1 ends 'osim ako ovim zakonom nije drugačije propisano', and čl. 9 might be that other provision; then item 11 of category A would have no effect at all; the exception the act does make for category A is čl. 7 st. 2 (sports shooters, item 7); (2) the title of category B ('vatreno oružje za koje je potrebno odobrenje') could be read as an exception for the same reason.",
+    "explanation": "Who: a person who is given an approval for a semi-automatic rifle built to look like an automatic one, with a small magazine and a fixed stock (so none of category A items 6, 7 and 8), and the police who issue it. Item 11 of category A and item 9 of category B describe that rifle in the same words with the same exceptions. If all the conditions of čl. 9 are met the approval 'izdat će' se and the person may acquire the rifle (čl. 3 tač. aa); čl. 7 st. 1 forbids exactly that. The label decides between an ordinary approval and an offence under KZ čl. 371. Formalized and proved once in MH-3880 (BihLaw.Findings.Bih2956.conflict, GenuineConflict), on the shape of BIH-2783 (Tuzlanski kanton), as a permission of the person against a ban on the same conduct (before: two duties). It rests on three determinations (open_terms). Priority: one act; the ban covers all of category A, the approval all of category B, so the conditions cross. Main objection: čl. 7 st. 1 ends 'osim ako ovim zakonom nije drugačije propisano', and čl. 9 may be that other provision; then the approval prevails and the pair is settled (settled_if_proviso_reaches_cl9). Read here as not reaching čl. 9, an inference: the act has provisions that allow weapons of category A as such (čl. 7 st. 2, čl. 18 st. 3 'Izuzetno … kategorije A', čl. 29 st. 7), while čl. 9 speaks of category B alone; and item 12 of category B gives way to the whole of category A, item 9 only to items 6, 7 and 8. That one of the two items is left without effect is true of either reading and decides nothing. Second objection: if the ban is compared through item 11 alone, the approval is the narrower rule, by the person's conditions (settled_if_item_11_alone). The same question in Tuzlanski kanton (BIH-2783) and Županija Posavska (BIH-2881). Text: 7/26 as published.",
     "found_in": "MH-1680",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2956",
+      "theorem": "BihLaw.Findings.Bih2956.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "slično oružju s automatskim mehanizmom",
+        "article": "čl. 6",
+        "decided_by": "the police station that decides on the approval, under court review",
+        "why": "the law gives no test of likeness"
+      },
+      {
+        "term": "opravdani razlog za nabavljanje oružja i bitnih dijelova",
+        "article": "čl. 9 st. 2 tač. c",
+        "decided_by": "the commission of čl. 9 st. 5",
+        "why": "čl. 10 st. 2 to 4 name the purposes; whether the request is justified is assessed by the commission"
+      },
+      {
+        "term": "da ne postoje okolnosti koje negativno utječu na javni red i mir, odnosno interese sigurnosti",
+        "article": "čl. 9 st. 2 tač. f",
+        "decided_by": "the police, by a check on the spot and in the records (čl. 10 st. 7)",
+        "why": "the list of circumstances is open ('i slično')"
+      }
+    ]
   },
   {
     "id": "BIH-2957",

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3880 · Police and internal affairs: BIH-2949, 2956 (weapon categories, SBK and Kanton 10), 0600 (Posavski police director) and 2945 (fine for reactivating a firearm, SBK) proved once; BIH-2947 rejected, čl. 71 st. 1 tač. d is the special rule (settled).
 - 2027-01-02 · MH-3793 · ŽZH Naputak on family benefits: BIH-4477, 4479 and 4480 proved once, BIH-4478 rejected; rule on lists of documents in bylaws
 - 2027-01-02 · MH-2644 · Website: the findings register in English and Bosnian (https://mirzaherdic.github.io/bih-law-lean/bs/) from the same data, with a language switch that keeps search, filters and the finding; Bosnian text of all findings in findings/translations/bs/ (machine translated, mechanically checked, not lawyer-reviewed), renewed by scripts/site/translate.py --changed in the delivery skill
 - 2027-01-02 · MH-3791 · West Herzegovina social protection law: BIH-4469 and BIH-4470 proved once (cross-check MH-3970); BIH-4473 left open until the FBiH law on professional rehabilitation is ingested (MH-3969)
