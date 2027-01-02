@@ -3,7 +3,7 @@
   "title": "Person over 65 in Kanton 10 with no insurance of their own, whose child is insured and does not support them: a certificate that no family member is insured is needed (Naputak 10/25 čl. 3 st. 2) vs insured if not insured on another ground (FBiH Zakon o zdravstvenom osiguranju čl. 19 point 13b)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -34,7 +34,8 @@
       "quote": "3. roditelj (otac, majka, očuh, maćeha, usvojitelji osiguranika) ako ih osiguranik izdržava,"
     }
   ],
-  "explanation": "Found in MH-3306. Addressee: the centre that decides. Witness: a widow of 70 in Livno without a pension; her employed daughter is insured but does not support her. She is not insured as a family member, since čl. 20 asks for support, so the law makes her an insured person of point 13b. The institute cannot certify that none of her family members is insured, and her request stays incomplete. Priority: the instruction is a bylaw of a canton. Doubts: (1) 'članovi obitelji' with the reference to čl. 20 may mean only those through whom she would herself be insured; then the daughter does not count; (2) the household list asked for in the same paragraph may limit it to the household. The residence and age conditions are met.",
+  "explanation": "Found in MH-3306. Addressee: the centre that decides. Witness: a widow of 70 in Livno without a pension; her employed daughter is insured but does not support her. She is not insured as a family member, since čl. 20 asks for support, so the law makes her an insured person of point 13b. The institute cannot certify that none of her family members is insured, and her request stays incomplete. Priority: the instruction is a bylaw of a canton. Doubts: (1) 'članovi obitelji' with the reference to čl. 20 may mean only those through whom she would herself be insured; then the daughter does not count; (2) the household list asked for in the same paragraph may limit it to the household. The residence and age conditions are met. Decided in MH-3766: rejected, see the reason.",
   "found_in": "MH-3306",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "The certificate does not ask about the family at large. It takes the bond from čl. 20 of the federal law ('sukladno članku 20.'), and there a parent belongs to the insured child's family only 'ako ih osiguranik izdržava'. An insured daughter who does not support her mother is no such relative, so the institute can certify what the item asks, and the item bars exactly those who are insured through a relative, whom item 13b leaves out too. No situation falls under both norms (BihLaw.Findings.Bih4448.not_genuine, widow_insured). The instruction also states its condition itself, in the law's words: its title and čl. 1 speak of persons 'koje nisu osigurane po drugoj osnovi', and čl. 17 st. 2 ends the right of those who can have it 'po drugoj osnovi'; the item is the proof of that condition (as in BIH-4478), and čl. 16 st. 4 lets the body take other evidence. This is an inference, not a clause: seen from the applicant as if they were the insured, čl. 20 would count any child as family. If every insured relative counted, the conflict would be genuine (conflict_if_any_relative), and a centre that reads the item so would refuse a right the law gives."
 }

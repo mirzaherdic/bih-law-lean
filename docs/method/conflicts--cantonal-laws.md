@@ -157,6 +157,11 @@ Decided in MH-2460 on the labour laws of two cantons:
   behind them as a control. Where the law's own words shut the difference out ('isključivo'), or both fix who pays, the pair is certified (BIH-3972, 3973). Where the law names a range ('od jedan do četiri sata') or a qualification that the standards narrow, it
   may give the whole of it or only a frame (BIH-3974, 3975, proved twice): prove both; without words that decide, the finding stays a `candidate`.
 
+- **A canton's instruction on the health insurance of the uninsured** (Kanton 10 10/25 against FBiH Zakon o zdravstvenom osiguranju; MH-3766). All are inferences: prove the other reading as a control.
+  - The centre rules on the right and registers, the institute 'utvrđuje svojstvo' (čl. 53 st. 2; BIH-4447, rejected): two steps, which the federal law itself has (čl. 54 st. 1, 86 st. 1 item 7a).
+  - A certificate that no family member 'sukladno članku 20.' is insured (BIH-4448, rejected) counts only a relative through whom the applicant would be insured.
+  - The right ends without a yearly life certificate, or starts on the day of the request (BIH-4449, 4450, proved once): the sentence may only hold the payment back, or speak of using the right. No words decide. Prove both; the finding stays a `candidate`.
+
 ### Norms for higher education in Kanton Sarajevo
 
 41/26, decided in MH-3643. No words decide either pair: prove the readings; without words that decide, the finding stays a `candidate`.

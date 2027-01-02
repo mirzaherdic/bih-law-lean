@@ -34,7 +34,11 @@
       "quote": "- za djecu od rođenja do polaska u osnovnu školu koja nisu osigurana po drugom osnovu, a u skladu sa članom 19. tačka 13a. Zakona,"
     }
   ],
-  "explanation": "Found in MH-3306. Addressee: the body that decides, and the canton as payer of the contribution. Witness: a child, a citizen resident in Livno, is born on 1 March and treated in hospital; the uninsured parents apply on 20 March. The law makes children insured persons 'od rođenja' and the canton pays for them from birth; the instruction gives the right from 20 March. Priority: the instruction is a bylaw of a canton. Doubts: 'od rođenja' may only mark the age group and not the day the right begins; the health insurance law asks that the status be established before rights are used (čl. 53 st. 1).",
+  "explanation": "Found in MH-3306, formalized and proved in MH-3766 (BihLaw.Findings.Bih4450.conflict : GenuineConflict). Addressees: the body that decides, and the canton as payer of the contribution. Witness: a child, a citizen of BiH resident in Livno, is born on 1 March and treated in hospital; the uninsured parents apply on 20 March. The law makes children insured persons 'od rođenja' and has the canton pay for them 'od rođenja do polaska u osnovnu školu' (čl. 86 st. 1 item 7a); the instruction gives the right from 20 March. Priority: a cantonal bylaw against a federal law; neither text gives way. Doubts: (1) 'pravo se ostvaruje' may speak of using the right, not of the day the insurance begins; the federal law has the same verb and lets only a person whose status is established use the insurance (čl. 53 st. 1). Then the child is insured from birth, uses the insurance from the request, and nothing collides (apart_if_only_exercise). Against it: the heading of čl. 9 is 'Početak i prestanak prava', and the contribution is paid only for users 'kojima je priznato pravo' (čl. 13 st. 1). (2) 'Od rođenja' may only mark the age group. By itself that changes nothing, since a child belongs to the group on the day of birth; nothing collides only if the law leaves the first day of the insurance open (apart_if_first_day_open). No words decide either doubt. A request on the day of birth is outside the conflict (apart_if_requested_at_birth). Whether the hospital treatment before the request is paid on some other ground was not looked at. Texts: the instruction as published, with its correction 2/26; the federal law with its amendments applied in the corpus, no official consolidated text.",
   "found_in": "MH-3306",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4450",
+    "theorem": "BihLaw.Findings.Bih4450.conflict"
+  }
 }

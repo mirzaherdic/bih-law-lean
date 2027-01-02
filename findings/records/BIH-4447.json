@@ -3,7 +3,7 @@
   "title": "Who establishes that a person over 65 or a child in Kanton 10 is insured for health care: the social work centre, with appeal to the ministry (Naputak 10/25 čl. 2 st. 1, čl. 14 st. 2) vs the cantonal health insurance institute (FBiH Zakon o zdravstvenom osiguranju čl. 53 st. 2; K10 law čl. 47 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -52,7 +52,8 @@
       "quote": "dužni su donijeti rješenje o prestanku prava u roku od 15 dana od dana saznanja tih činjenica"
     }
   ],
-  "explanation": "Found in MH-3306. Addressees: the centre and the institute. Witness: a person of 70 applies and the two bodies judge differently whether another ground of insurance exists. The instruction has the centre decide on the right to compulsory insurance and on its end, with the ministry above it; both laws give the finding of the insured status to the institute. Priority: a minister's instruction stands below the laws. Doubt, and the main one: the centre may decide only whether the canton pays the contribution and then file the registration (čl. 12 st. 1), leaving the status to the institute; then the two decisions have different objects and nothing collides. The instruction's words are 'pravo na obvezno zdravstveno osiguranje'.",
+  "explanation": "Found in MH-3306. Addressees: the centre and the institute. Witness: a person of 70 applies and the two bodies judge differently whether another ground of insurance exists. The instruction has the centre decide on the right to compulsory insurance and on its end, with the ministry above it; both laws give the finding of the insured status to the institute. Priority: a minister's instruction stands below the laws. Doubt, and the main one: the centre may decide only whether the canton pays the contribution and then file the registration (čl. 12 st. 1), leaving the status to the institute; then the two decisions have different objects and nothing collides. The instruction's words are 'pravo na obvezno zdravstveno osiguranje'. Decided in MH-3766: rejected, see the reason.",
   "found_in": "MH-3306",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "The laws and the instruction describe two steps, and one course honours both: the centre decides on the right and files the registration, the institute establishes the insured status (BihLaw.Findings.Bih4447.not_genuine_fbih, not_genuine_canton). The federal law itself divides the matter so: the canton's body for social protection owes the contribution for these persons (čl. 86 st. 1 item 7a), whoever owes it files the registration (čl. 54 st. 1), and the institute establishes the status (čl. 53 st. 2). The instruction regulates the first step: its procedure ends in a 'prijava' (čl. 12 st. 1) or an 'odjava osiguranja kod nadležnog tijela' (čl. 17 st. 2), it settles who pays (čl. 13), and it nowhere says that the centre establishes the status or issues the insurance document. A person the centre turns down can ask the institute to establish the status (federal law čl. 54 st. 2, cantonal law čl. 48 st. 2). So the appeal to the ministry also concerns another decision. This is an inference, not a clause: the instruction's words are 'pravo na obvezno zdravstveno osiguranje'. If the centre's ruling were itself the finding of the status, the conflict would be genuine (conflict_if_one_decision, conflict_if_one_decision_canton). It says nothing on whether the instruction may end or date the right as it does (BIH-4449, BIH-4450)."
 }

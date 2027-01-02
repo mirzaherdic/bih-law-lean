@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3766 · Kanton 10 instruction on health insurance of the uninsured: BIH-4445, 4449 and 4450 proved once; BIH-4447 and 4448 rejected (not_genuine).
 - 2027-01-02 · MH-3742 · Posavina social protection law: BIH-4311 rejected (two upper limits, 'najviše'); BIH-4305, 4312 and 4324 proved once, each with the readings on which nothing collides
 - 2027-01-02 · MH-3741 · BIH-4306, 4307, 4308, 4309 and 4310 (Posavina Canton: who is refused maintenance help, and which income counts) proved once; BIH-4308 rests on one of two readings of 'u skladu sa propisima o radu' and stays a candidate
 - 2027-01-02 · MH-3739 · Certify (Unsko-sanski kanton, benefits for mothers and veterans): BIH-4294, 4295, 4296, 4302 and 4304 proved once in Lean, each with its open readings as controls; all stay candidates for a cross-check

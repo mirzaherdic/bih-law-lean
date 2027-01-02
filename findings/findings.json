@@ -244949,9 +244949,13 @@
         "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the social work centre or municipal service and the applicant. Witness: a person of 70 who holds none of the certificates applies. Čl. 4 to 8 ask the other categories for the same kinds of documents. Čl. 16 st. 4 lets the body obtain 'i druge dokaze', so beside, not in place of, those listed. Priority: the procedure law gives way only to a special federal law (čl. 2); a cantonal bylaw is none, so its own clause or silence on the procedure does not settle the pair. Same family as BIH-1575 and BIH-1191 (certified) and BIH-4018. Doubts: an applicant who already holds the document obtains nothing new; the list can be read as what the file must hold, completed by the body itself. The ban was written by 61/22.",
+    "explanation": "Found in MH-3306, formalized and proved in MH-3766 (BihLaw.Findings.Bih4445.conflict : GenuineConflict). Addressees: the centre for social work or municipal service and the applicant. Witness: a person of 70 in Livno; the birth is in the municipality's register, no extract is enclosed and the person has none. The instruction has the extract enclosed with the request; the procedure law forbids the body to require it and has it obtain the data. The same holds for the certificates of residence, of no craft business and of the family's insurance wherever a public body keeps the record (collide); for these the record was kept as a condition. Čl. 4 to 8 ask the other categories for the same kinds of documents. Official records: the registers are 'osnovne službene evidencije' (Zakon o matičnim knjigama čl. 2, 7), and čl. 6 st. 3 of that law has whoever decides on a citizen's right obtain the proof ex officio. Doubts: (1) the list may name what the file must hold, which the body may complete itself; then nothing collides (apart_if_anyone_may_supply). Not taken: the papers are enclosures of the applicant's own request, čl. 16 st. 4 speaks of 'i druge dokaze', so of others than those listed, and čl. 17 st. 1 says 'po službenoj dužnosti' where the body itself completes the file (the review of earlier users). No words decide this. (2) Čl. 2 st. 2 applies the procedure law 'ako ovim naputkom nije drukčije određeno'. A cantonal bylaw cannot make the law step back: it gives way only to a special federal law (čl. 2). If it did, the pair would be settled for the instruction (settled_if_zup_steps_back). (3) Who already holds the document obtains nothing new (apart_if_held). Same family as BIH-1575, BIH-1191, BIH-4444 and BIH-4479 (certified). The ban was written by 61/22. Texts: the instruction as published, with its correction 2/26; the procedure law in a municipality's consolidated text, whose 2/98 base was not compared with an official copy.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4445",
+      "theorem": "BihLaw.Findings.Bih4445.conflict"
+    }
   },
   {
     "id": "BIH-4446",
@@ -244989,7 +244993,7 @@
     "title": "Who establishes that a person over 65 or a child in Kanton 10 is insured for health care: the social work centre, with appeal to the ministry (Naputak 10/25 čl. 2 st. 1, čl. 14 st. 2) vs the cantonal health insurance institute (FBiH Zakon o zdravstvenom osiguranju čl. 53 st. 2; K10 law čl. 47 st. 2)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -245038,16 +245042,17 @@
         "quote": "dužni su donijeti rješenje o prestanku prava u roku od 15 dana od dana saznanja tih činjenica"
       }
     ],
-    "explanation": "Found in MH-3306. Addressees: the centre and the institute. Witness: a person of 70 applies and the two bodies judge differently whether another ground of insurance exists. The instruction has the centre decide on the right to compulsory insurance and on its end, with the ministry above it; both laws give the finding of the insured status to the institute. Priority: a minister's instruction stands below the laws. Doubt, and the main one: the centre may decide only whether the canton pays the contribution and then file the registration (čl. 12 st. 1), leaving the status to the institute; then the two decisions have different objects and nothing collides. The instruction's words are 'pravo na obvezno zdravstveno osiguranje'.",
+    "explanation": "Found in MH-3306. Addressees: the centre and the institute. Witness: a person of 70 applies and the two bodies judge differently whether another ground of insurance exists. The instruction has the centre decide on the right to compulsory insurance and on its end, with the ministry above it; both laws give the finding of the insured status to the institute. Priority: a minister's instruction stands below the laws. Doubt, and the main one: the centre may decide only whether the canton pays the contribution and then file the registration (čl. 12 st. 1), leaving the status to the institute; then the two decisions have different objects and nothing collides. The instruction's words are 'pravo na obvezno zdravstveno osiguranje'. Decided in MH-3766: rejected, see the reason.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "rejected_reason": "The laws and the instruction describe two steps, and one course honours both: the centre decides on the right and files the registration, the institute establishes the insured status (BihLaw.Findings.Bih4447.not_genuine_fbih, not_genuine_canton). The federal law itself divides the matter so: the canton's body for social protection owes the contribution for these persons (čl. 86 st. 1 item 7a), whoever owes it files the registration (čl. 54 st. 1), and the institute establishes the status (čl. 53 st. 2). The instruction regulates the first step: its procedure ends in a 'prijava' (čl. 12 st. 1) or an 'odjava osiguranja kod nadležnog tijela' (čl. 17 st. 2), it settles who pays (čl. 13), and it nowhere says that the centre establishes the status or issues the insurance document. A person the centre turns down can ask the institute to establish the status (federal law čl. 54 st. 2, cantonal law čl. 48 st. 2). So the appeal to the ministry also concerns another decision. This is an inference, not a clause: the instruction's words are 'pravo na obvezno zdravstveno osiguranje'. If the centre's ruling were itself the finding of the status, the conflict would be genuine (conflict_if_one_decision, conflict_if_one_decision_canton). It says nothing on whether the instruction may end or date the right as it does (BIH-4449, BIH-4450)."
   },
   {
     "id": "BIH-4448",
     "title": "Person over 65 in Kanton 10 with no insurance of their own, whose child is insured and does not support them: a certificate that no family member is insured is needed (Naputak 10/25 čl. 3 st. 2) vs insured if not insured on another ground (FBiH Zakon o zdravstvenom osiguranju čl. 19 point 13b)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -245078,9 +245083,10 @@
         "quote": "3. roditelj (otac, majka, očuh, maćeha, usvojitelji osiguranika) ako ih osiguranik izdržava,"
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the centre that decides. Witness: a widow of 70 in Livno without a pension; her employed daughter is insured but does not support her. She is not insured as a family member, since čl. 20 asks for support, so the law makes her an insured person of point 13b. The institute cannot certify that none of her family members is insured, and her request stays incomplete. Priority: the instruction is a bylaw of a canton. Doubts: (1) 'članovi obitelji' with the reference to čl. 20 may mean only those through whom she would herself be insured; then the daughter does not count; (2) the household list asked for in the same paragraph may limit it to the household. The residence and age conditions are met.",
+    "explanation": "Found in MH-3306. Addressee: the centre that decides. Witness: a widow of 70 in Livno without a pension; her employed daughter is insured but does not support her. She is not insured as a family member, since čl. 20 asks for support, so the law makes her an insured person of point 13b. The institute cannot certify that none of her family members is insured, and her request stays incomplete. Priority: the instruction is a bylaw of a canton. Doubts: (1) 'članovi obitelji' with the reference to čl. 20 may mean only those through whom she would herself be insured; then the daughter does not count; (2) the household list asked for in the same paragraph may limit it to the household. The residence and age conditions are met. Decided in MH-3766: rejected, see the reason.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "rejected_reason": "The certificate does not ask about the family at large. It takes the bond from čl. 20 of the federal law ('sukladno članku 20.'), and there a parent belongs to the insured child's family only 'ako ih osiguranik izdržava'. An insured daughter who does not support her mother is no such relative, so the institute can certify what the item asks, and the item bars exactly those who are insured through a relative, whom item 13b leaves out too. No situation falls under both norms (BihLaw.Findings.Bih4448.not_genuine, widow_insured). The instruction also states its condition itself, in the law's words: its title and čl. 1 speak of persons 'koje nisu osigurane po drugoj osnovi', and čl. 17 st. 2 ends the right of those who can have it 'po drugoj osnovi'; the item is the proof of that condition (as in BIH-4478), and čl. 16 st. 4 lets the body take other evidence. This is an inference, not a clause: seen from the applicant as if they were the insured, čl. 20 would count any child as family. If every insured relative counted, the conflict would be genuine (conflict_if_any_relative), and a centre that reads the item so would refuse a right the law gives."
   },
   {
     "id": "BIH-4449",
@@ -245125,11 +245131,24 @@
         "article": "čl. 12 st. 3",
         "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf",
         "quote": "Korisnici iz članka 3. ovog Naputka obvezni su na kraju kalendarske godine centru/službi dostaviti potvrdu o životu na Obrascu PŽ"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenom osiguranju",
+        "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+        "article": "čl. 86 st. 1",
+        "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+        "quote": "za lica nakon navršenih 65 godina života, koja nisu zdravstveno osigurana po drugom osnovu, a u skladu sa članom 19. tačka 13b. Zakona."
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the centre and the insurance institute. Witness: a person of 80 is ill at the end of the year and sends no certificate; they are alive, live in Livno and have no other insurance. The instruction ends the right; the law ties it to age, residence and the lack of another ground, and ends the status only when those circumstances end. Priority: a minister's instruction cannot add a ground of loss to a federal law. Doubts: the sentence may mean only that the canton stops paying until the certificate comes; a law may leave the proof of the circumstances to lower rules.",
+    "explanation": "Found in MH-3306, formalized and proved in MH-3766 (BihLaw.Findings.Bih4449.conflict : GenuineConflict). Addressees: the centre, the canton as payer and the insurance institute. Witness: a person of 80 in Livno is ill at home at the end of the year and sends no certificate; they are alive, still live there and have no other insurance. The instruction ends the right. The law ties it to age, residence and the lack of another ground, ends the status only when those circumstances end (čl. 54 st. 6), and has the canton's body pay the contribution meanwhile (čl. 86 st. 1 item 7a, added to the norms in MH-3766). It makes no difference whether the centre's ruling concerns the insurance itself or only the payment and registration (BIH-4447, rejected): the instruction ends either, and the law orders both (conflict_on_payment_alone). Priority: a cantonal bylaw against a federal law; neither text gives way. Doubts: (1) the sentence may mean only that the canton holds the payment back until the certificate comes and then makes it good; then nothing collides (apart_if_only_withheld). Against it: 'prestaje pravo', and a new request gives the right only from its own day (čl. 9 st. 1). (2) The law may leave it to lower rules how the circumstances are shown, and protect only who shows them (apart_if_circumstances_must_be_shown). Against it: čl. 54 st. 6 looks at the circumstances, not at their proof, and a death is in an official record the body can look up itself (Zakon o upravnom postupku čl. 14, 158 st. 4). No words decide either doubt. Texts: the instruction as published, with its correction 2/26; the federal law with its amendments applied in the corpus, no official consolidated text.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4449",
+      "theorem": "BihLaw.Findings.Bih4449.conflict"
+    }
   },
   {
     "id": "BIH-4450",
@@ -245167,9 +245186,13 @@
         "quote": "- za djecu od rođenja do polaska u osnovnu školu koja nisu osigurana po drugom osnovu, a u skladu sa članom 19. tačka 13a. Zakona,"
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the body that decides, and the canton as payer of the contribution. Witness: a child, a citizen resident in Livno, is born on 1 March and treated in hospital; the uninsured parents apply on 20 March. The law makes children insured persons 'od rođenja' and the canton pays for them from birth; the instruction gives the right from 20 March. Priority: the instruction is a bylaw of a canton. Doubts: 'od rođenja' may only mark the age group and not the day the right begins; the health insurance law asks that the status be established before rights are used (čl. 53 st. 1).",
+    "explanation": "Found in MH-3306, formalized and proved in MH-3766 (BihLaw.Findings.Bih4450.conflict : GenuineConflict). Addressees: the body that decides, and the canton as payer of the contribution. Witness: a child, a citizen of BiH resident in Livno, is born on 1 March and treated in hospital; the uninsured parents apply on 20 March. The law makes children insured persons 'od rođenja' and has the canton pay for them 'od rođenja do polaska u osnovnu školu' (čl. 86 st. 1 item 7a); the instruction gives the right from 20 March. Priority: a cantonal bylaw against a federal law; neither text gives way. Doubts: (1) 'pravo se ostvaruje' may speak of using the right, not of the day the insurance begins; the federal law has the same verb and lets only a person whose status is established use the insurance (čl. 53 st. 1). Then the child is insured from birth, uses the insurance from the request, and nothing collides (apart_if_only_exercise). Against it: the heading of čl. 9 is 'Početak i prestanak prava', and the contribution is paid only for users 'kojima je priznato pravo' (čl. 13 st. 1). (2) 'Od rođenja' may only mark the age group. By itself that changes nothing, since a child belongs to the group on the day of birth; nothing collides only if the law leaves the first day of the insurance open (apart_if_first_day_open). No words decide either doubt. A request on the day of birth is outside the conflict (apart_if_requested_at_birth). Whether the hospital treatment before the request is paid on some other ground was not looked at. Texts: the instruction as published, with its correction 2/26; the federal law with its amendments applied in the corpus, no official consolidated text.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4450",
+      "theorem": "BihLaw.Findings.Bih4450.conflict"
+    }
   },
   {
     "id": "BIH-4451",
