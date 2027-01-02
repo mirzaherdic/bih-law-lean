@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Ingests the RS law on child protection, its rulebooks and the RS law on support for the unemployed parent of four or more children
-(MH-3039).
+"""Ingests the RS law on child protection, its rulebooks, the RS law on support for the unemployed parent of four or more children
+(MH-3039) and the RS law on temporary maintenance of children (MH-3255).
 
   python3 scripts/corpus/rs_child_protection.py [--offline] [SLUG ...]
 
@@ -64,6 +64,12 @@ ACTS = {
         "base": {"act": "132/22", "url": "https://rzs.rs.ba/static/uploads/pravni_akti/o_zavodu/SluzbeniGlasnik_132_22.pdf"},
         "amendments": [{"act": "1/26", "transcribed": "rs-zakon-o-podrsci-nezaposlenom-roditelju-cetvoro-i-vise-djece-1-26.txt", "ext": "zip",
                         "url": "https://www.vijecenarodars.net/images/" + quote("Акти_усвојени_на_17._редовној_сједници_НСРС_одржаној_24.12.2025._године_ћирилица.zip")}],
+    },
+    "zakon-o-privremenom-izdrzavanju-djece-republike-srpske": {
+        "title": "Закон о привременом издржавању дјеце Републике Српске", "head": "ЗАКОН", "start": "О ПРИВРЕМЕНОМ ИЗДРЖАВАЊУ ДЈЕЦЕ",
+        "end": "Број: 02/1-021-355/26", "gazette": "29/26", "articles": 23, "rank": "law", "evidence": "show no amending act on it",
+        "published": {"issue": "29/26", "date": "2026-04-07", "source": MASTHEAD},
+        "base": {"act": "29/26", "url": ZS + "2026/07/Zakon-o-privremenom-izdrzavanju-djece-Republike-Srpske-Sluzbeni-glasnik-Republike-Srpske-broj-2926.pdf"},
     },
 }
 MEDICAL = ZS + "2024/04/{}-ovlascenog-doktora-medicine-Sluzbeni-glasnik-Republike-Srpske-70-2018.pdf"

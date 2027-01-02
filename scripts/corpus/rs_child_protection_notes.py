@@ -72,4 +72,13 @@ NOTES = {
         "(corpus/rs/zakon-o-djecjoj-zastiti), 14/20 of 24 February 2020 (the date of the contents list), in force on the eighth day (čl. 11).",
         LAW + FORMS, "Corrected: 'родитељањеговатеља' (a compound cut at a line end).", LISTS.format("2020", "amending", "113/20, 3/21, 116/22, 74/24, 104/24"),
     ],
+    "zakon-o-privremenom-izdrzavanju-djece-republike-srpske": [
+        "Text: gazette pages 11 and 12 of 29/26 (7 April 2026), posted by the RS Institute for Social Protection (source_urls), read from their text layer. The "
+        "copy of the same pages on the site of the Public Fund for Child Protection (jfdz.org, page 53) has the same words.",
+        "In force on the 90th day after publication (čl. 23): 6 July 2026, the day the Fund also gives as the first day for claims (jfdz.org, page 52).",
+        "Kept as published: čl. 9 st. 6 names the minister of health and social protection, čl. 20 'Министарство' without having defined it; the Fund is "
+        "'Јавна установа Јавни фонд за дјечију заштиту' (čl. 2 st. 2).",
+        "Amendment check: the contents lists of Službeni glasnik Republike Srpske of 2026 to 126/26 (gazette_toc.py, MH-3255) show no amending act on it. An act of "
+        "another title that changes it would not show.",
+    ],
 }

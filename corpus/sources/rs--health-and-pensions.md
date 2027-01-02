@@ -205,7 +205,7 @@ Six folders of `corpus/rs/`, built by `scripts/corpus/rs_child_protection.py`: `
 - **Not ingested**: the Government's yearly decisions on the base for rights and income limits (čl. 21: 127/22, 5/24 with the correction 11/24, 114/24, 115/25, 36/26, 56/26) and on the monthly amount for the parent of
   four or more children (7/23, 64/26); the Assembly's decision on the retroactive effect of 45/25 (45/25); the Fund's instruction on internal supervision, 54/18 (its basis, čl. 56, is deleted); the rulebook
   14/03, under the law of 15/96, which 114/17 repealed; the rulebook on the degree of bodily damage, 14/20 (a scan on the same page of the Institute; under the social protection law čl. 35в, so MH-3041); the law on
-  temporary maintenance of children, 29/26 (text layer, same page). 29/26 and the Government's decisions: MH-3255.
+  temporary maintenance of children, 29/26 (text layer, same page). 29/26 and the Government's decisions: MH-3255, below.
 
 ## Laws on veterans, civilian war victims and victims of war torture (MH-3040)
 
@@ -224,3 +224,20 @@ Six folders of `corpus/rs/`, built by `scripts/corpus/rs_child_protection.py`: `
 - **Act lists**: several parallel scans of online.slglasnik.org make it refuse connections; run one.
 - **Bylaws**: the Ministry's page 'Ресор борачко-инвалидске заштите и заштите цивилних жртава рата' links the gazette pages of the decree on the veterans' supplement and the rulebooks (52/13, 53/14, 6/19, 26/19, 77/20, 17/06, 62/06, 72/06, 45/07, 100/12, 116/12, 32/14, 103/16, 46/12, 66/12, 1/17, 81/12, 48/24, 86/21, 118/20). Not ingested, not read.
 - **Lead**: BiH Constitutional Court U-6/20 (Službeni glasnik BiH 25/21) on čl. 128 st. 4 of the veterans law; the paragraph still stands beside the new st. 4 of 31/25.
+
+## Temporary maintenance of children; Government decisions on child benefit amounts (MH-3255)
+
+`corpus/rs/zakon-o-privremenom-izdrzavanju-djece-republike-srpske`, built by `scripts/corpus/rs_child_protection.py`. Read on 2027-01-02.
+
+- **29/26**: gazette pages 11 and 12, text layer, posted by the Institute for Social Protection (URL in `meta.json`). A second copy with the same words: the Public Fund for Child Protection,
+  `jfdz.org/upload/media/file/O3Surzw9c7qfEot3B1AgBTuZMMoI6H.pdf`. Contents lists of 2026 to 126/26: no amending act.
+- **jfdz.org answers over plain http** (`http://www.jfdz.org/sr`); its pages need the whole address, slug included. It posts the laws and rulebooks, not the Government's decisions.
+- **Not found: the text of the Government's decisions.** Base for rights and income limits: 127/22, 5/24 (corrected by 11/24), 114/24, 115/25 with 36/26 and 56/26, and the one for 2027, 126/26 (30. 12. 2026). Monthly
+  amount for the parent of four or more children: 7/23, 64/26. Searched: the gazette (contents lists free, an issue's PDF asks for a login); jfdz.org (rights, regulations, news titles); zszrs.org; rzs.rs.ba
+  (`SluzbeniGlasnik_<n>_<year>.pdf`, which holds 132/22: 404 for these issues); by file name, the Wayback Machine's lists of vladars.rs and vladars.net (the two Ministries; PDFs with these issue numbers), archive.jfdz.org and
+  dobojski.info; the web by title. vladars.rs and vladars.net time out.
+- **115/25, first 20 pages only**: `https://www.dobojski.info/images/dobojNEWS/drustvo/00001-Servisna/2026/01/14/Broj-115.pdf` (a news site's copy, text layer) ends in item 2728, before the decision. It holds the
+  decision on the lowest pay for 2026 (item 2725).
+- **Second-hand, not to be cited as the decisions' text**: jfdz.org page 42: the decision of 23. 4. 2026 (36/26) sets the base for the income limits at 105,83 % of the lowest pay of 2025, 952,47 KM, from 7. 5. to 31. 12.
+  2026. The RS audit office's report RV027-26 (gsr-rs.org), for 2025 (114/24): 406 KM for the maternity allowance, 651 KM for the child allowance and the parent-caregiver. The press: 750 KM (7/23), 800 KM from 1. 8. 2026
+  (64/26) for the parent of four or more children.
