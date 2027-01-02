@@ -210,6 +210,7 @@ Acts: `canton-sarajevo/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imo
   - Law čl. 4 h) and čl. 14 st. (3): gifts up to 200 KM are outside the law, but čl. 14 st. (4) adds up gifts of one person in a year. Čl. 14 st. (6) forbids money 'bez obzira na iznos', which čl. 4 h) leaves outside when it is up to 200 KM.
   - 'Protokolarni poklon' has two definitions: čl. 4 i) since 12/22 (also domestic organisations, institutions and companies), čl. 15 st. (1), unchanged (foreign countries and international organisations only).
   - Decree čl. 29 and 31 repeat the FBiH Zakon o prekršajima on the misdemeanour order (content, eight days, delivery by post after five working days): compare each with its čl. 55 and 56.
+- **Searched** (MH-2997, both versions of both acts): BIH-4250 to 4258; what became of each lead above: `documentation/leads/mh-2997-sarajevo-officials-property.md`.
 
 ## Zakon o pružanju besplatne pravne pomoći (MH-2945)
 

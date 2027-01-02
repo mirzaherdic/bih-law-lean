@@ -1,0 +1,228 @@
+{
+ "issue": "MH-2997",
+ "kind": "sweep",
+ "title": "Kanton Sarajevo law and decree on the register of officials' property, two versions each: alone, against each other, and against the FBiH misdemeanour and criminal laws, the FBiH and cantonal constitutions and the state data protection law",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-i-postupku-provjere-imovine-nosioca-javnih-funkcija-u-kantonu-sarajevo",
+   "fingerprint": "7c52dce2d57e9443d9ea4936129621bd60102c066221bc0979f2aff517bd3f1c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-i-postupku-provjere-imovine-nosioca-javnih-funkcija-u-kantonu-sarajevo-25-19",
+   "fingerprint": "643945ca81005a82b29063a2cfb8f220171813fa719f677e3b21905248dadf70",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-kantonu-sarajevo",
+   "fingerprint": "19a825bc4e91aa5b43b8a49a5e636c90fa90f0725a9a1f041b84a74e42f49ac1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-kantonu-sarajevo-18-19",
+   "fingerprint": "bc73c39ab604f863eba0468d72f777f652b3cb5d38c5e7d09d82e63a52ed6dc8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "law 18/19, 12/22 (all)",
+     "law 18/19 (all)",
+     "decree 25/19, 19/22 (all)",
+     "decree 25/19 (all)"
+    ],
+    "note": "Every provision read and compared within the acts, law with decree of the same period, and with the acts named in the leads file; dropped pairs with reasons are there.",
+    "evidence": [
+     "documentation/leads/mh-2997-sarajevo-officials-property.md"
+    ],
+    "findings": [
+     "BIH-4250",
+     "BIH-4251",
+     "BIH-4252",
+     "BIH-4253",
+     "BIH-4256",
+     "BIH-4257"
+    ],
+    "related": [
+     "BIH-1778",
+     "BIH-4040"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "law čl. 4, 21 (both versions)",
+     "decree čl. 28"
+    ],
+    "note": "Who must declare and who is fined turn on overlapping descriptions of offices, not on a closed set of features; compared by reading.",
+    "evidence": [
+     "documentation/leads/mh-2997-sarajevo-officials-property.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 14 st. 3, 5 (both versions)"
+    ],
+    "note": "Gift up to and above 200 KM: Lean search for each version, no overlap, no gap.",
+    "evidence": [
+     "documentation/leads/mh-2997-sarajevo-officials-property.md",
+     "scripts/discovery/schedules/ks-imovina-14.json",
+     "scripts/discovery/schedules/ks-imovina-14-18-19.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only ks-imovina-14 ks-imovina-14-18-19"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "law čl. 4 tač. b, e, 5, 8–12, 21, 22 (both versions)",
+     "decree čl. 8, 11, 12, 18, 19 (both versions)"
+    ],
+    "note": "Percentages of different things, fine ranges, single amounts in lists and time limits met by those of another act: no two constant thresholds of one act sort one case. Compared by reading.",
+    "evidence": [
+     "documentation/leads/mh-2997-sarajevo-officials-property.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law 18/19, 12/22 (all)",
+     "law 18/19 (all)",
+     "decree 25/19, 19/22 (all)",
+     "decree 25/19 (all)"
+    ],
+    "note": "Conditions of every rule read: none joins conditions that exclude each other.",
+    "evidence": [
+     "documentation/leads/mh-2997-sarajevo-officials-property.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law 18/19, 12/22 (all)",
+     "law 18/19 (all)",
+     "decree 25/19, 19/22 (all)",
+     "decree 25/19 (all)"
+    ],
+    "note": "Duties with a time limit or a document read with their starting event; the statement after leaving office and the yearly number of checks are in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2997-sarajevo-officials-property.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "law 18/19, 12/22 (all)",
+     "law 18/19 (all)",
+     "decree 25/19, 19/22 (all)",
+     "decree 25/19 (all)"
+    ],
+    "note": "definitions.py: 8 definitions, no circle, no pair within one version; all items of čl. 4 compared by reading with the definitions of čl. 1, 14 and 15.",
+    "evidence": [
+     "documentation/leads/mh-2997-sarajevo-officials-property.md"
+    ],
+    "findings": [
+     "BIH-4254",
+     "BIH-4255"
+    ],
+    "related": [
+     "BIH-4039"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-i-postupku-provjere-imovine-nosioca-javnih-funkcija-u-kantonu-sarajevo corpus/canton-sarajevo/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-i-postupku-provjere-imovine-nosioca-javnih-funkcija-u-kantonu-sarajevo-25-19 corpus/canton-sarajevo/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-kantonu-sarajevo corpus/canton-sarajevo/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-kantonu-sarajevo-18-19"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "law 18/19, 12/22 (all)",
+     "law 18/19 (all)",
+     "decree 25/19, 19/22 (all)",
+     "decree 25/19 (all)"
+    ],
+    "note": "The domains the acts name (čl. 1 of each, law 18/19 čl. 21 st. 1) read against their rules.",
+    "evidence": [
+     "documentation/leads/mh-2997-sarajevo-officials-property.md"
+    ],
+    "findings": [
+     "BIH-4258"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "law 18/19, 12/22 (all)",
+     "law 18/19 (all)",
+     "decree 25/19, 19/22 (all)",
+     "decree 25/19 (all)"
+    ],
+    "note": "Law of 18/19 until 31. 3. 2022, decree of 25/19 until 19. 5. 2022; each finding says which wording it concerns and since when the other law stands (19/25, 12/25). The weeks of the new law with the old decree were read too.",
+    "evidence": [
+     "documentation/leads/mh-2997-sarajevo-officials-property.md"
+    ],
+    "related": [
+     "BIH-4250",
+     "BIH-4252"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "law 18/19, 12/22 (all)",
+     "law 18/19 (all)",
+     "decree 25/19, 19/22 (all)",
+     "decree 25/19 (all)"
+    ],
+    "note": "No quotas, shares of one whole or composition rules; law čl. 5 st. 2 is a single floor for the Office's budget.",
+    "evidence": [
+     "documentation/leads/mh-2997-sarajevo-officials-property.md"
+    ]
+   }
+  ]
+ }
+}

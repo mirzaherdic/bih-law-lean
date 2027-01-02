@@ -1,0 +1,57 @@
+{
+  "id": "BIH-4256",
+  "title": "Web publication of the declared data on the property of officials' close relatives, with their names (Kanton Sarajevo law on officials' property čl. 20 st. 4 with 8 and 17) vs personal data limited to what is necessary for the purpose (state Zakon o zaštiti ličnih podataka čl. 7 st. 1 tač. c)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 18/19, 12/22",
+      "article": "čl. 20 st. 4",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakona_o_prijavljivanju_i_postupku_provjere_podataka_o_imovini_nosioca_javnih_funkcija_u_kantonu_sarajevo.pdf",
+      "quote": "Podaci iz člana 8. i 17. ovog zakona će biti dostupni i objavljeni na web stranici."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 18/19, 12/22",
+      "article": "čl. 8 st. 2",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakona_o_prijavljivanju_i_postupku_provjere_podataka_o_imovini_nosioca_javnih_funkcija_u_kantonu_sarajevo.pdf",
+      "quote": "Kada je imovina bliskih srodnika odvojena, prijavljivanje se obavlja posebno za svakog člana sa registrovanom imovinom na njegovo ime i prilaže se prijavi lica koje ima obavezu za prijavljivanje."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 18/19, 12/22",
+      "article": "čl. 17 st. 1 tač. b",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakona_o_prijavljivanju_i_postupku_provjere_podataka_o_imovini_nosioca_javnih_funkcija_u_kantonu_sarajevo.pdf",
+      "quote": "ime i prezime bliskih srodnika koji podnose prijavu,"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 7 st. 1 tač. c",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "podaci moraju biti primjereni, relevantni i ograničeni na ono što je neophodno u odnosu na svrhe za koje se obrađuju"
+    }
+  ],
+  "explanation": "The Office publishes the data of čl. 8 and 17, and those include the name of each close relative (also a child or a parent, čl. 4 tač. d) with the relative's savings, debts and property. Only the personal number is kept back (čl. 17 st. 1 tač. c). Under the state law only what the purpose needs may be published (čl. 3 of the cantonal law: transparency, integrity of the office, prevention of corruption and unlawful enrichment). Where publishing a parent's name beside his or her savings is not necessary for that, because the Office can check the data without it, publishing breaks the state law and holding back breaks the cantonal one. Necessity is an open term, decided by the controller and on supervision by the Agency under court review: if publication is found necessary, nothing collides. Doubts: (1) the legislature may have judged the publication necessary; but a special law may restrict čl. 7 only as far as that is necessary and proportionate (čl. 25 st. 1), so the same question returns; (2) čl. 20 st. 3 speaks of publishing where the official's property is; it says how those data are shown, and a court may read it as the whole of what is published; (3) čl. 19 st. 2 has the Office process data in accordance with the data protection law, 'isključivo u svrhu provjere'; it concerns checks, but a court may read it as making čl. 20 st. 4 give way. Dates: čl. 116 st. 2 gives controllers until 8. 3. 2027 for processing already begun, so the witness is a declaration of an official who took office after the state law began to apply in October 2025 (čl. 120). Čl. 116 st. 1 tells lawmakers to align other laws and does not suspend čl. 7. Same question as BIH-4040 (Tuzla): decide them alike. Found in MH-2997 (documentation/leads/mh-2997-sarajevo-officials-property.md).",
+  "found_in": "MH-2997",
+  "found_at": "2027-01-02",
+  "open_terms": [
+    {
+      "term": "neophodno u odnosu na svrhe",
+      "article": "čl. 7 st. 1 tač. c",
+      "decided_by": "the controller, and the Agency for Personal Data Protection on supervision, under court review",
+      "why": "the law gives no test for what a purpose makes necessary"
+    }
+  ]
+}

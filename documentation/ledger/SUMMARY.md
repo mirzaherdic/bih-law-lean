@@ -12,15 +12,15 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 23 | 686 | 389 | 312 | 4 | 0 | 2 | 533 | 1410 |
-| finite_case | 16 | 686 | 452 | 235 | 34 | 146 | 342 | 38 | 1389 |
-| threshold_grid | 29 | 686 | 459 | 244 | 62 | 203 | 242 | 24 | 1418 |
-| dead_rule | 21 | 686 | 348 | 281 | 0 | 0 | 10 | 603 | 1336 |
-| impossible_duty | 22 | 686 | 342 | 297 | 0 | 0 | 12 | 590 | 1347 |
-| definition_defect | 19 | 0 | 1036 | 107 | 0 | 0 | 115 | 672 | 1162 |
-| gap | 22 | 686 | 351 | 378 | 0 | 0 | 19 | 493 | 1437 |
-| temporal_scope | 23 | 686 | 346 | 445 | 3 | 0 | 41 | 405 | 1500 |
-| joint_compliance | 14 | 686 | 457 | 94 | 9 | 52 | 628 | 9 | 1251 |
+| semantic | 23 | 686 | 385 | 312 | 4 | 0 | 2 | 537 | 1406 |
+| finite_case | 16 | 686 | 448 | 239 | 34 | 146 | 342 | 38 | 1389 |
+| threshold_grid | 29 | 686 | 455 | 248 | 62 | 203 | 242 | 24 | 1418 |
+| dead_rule | 21 | 686 | 344 | 281 | 0 | 0 | 10 | 607 | 1332 |
+| impossible_duty | 22 | 686 | 338 | 297 | 0 | 0 | 12 | 594 | 1343 |
+| definition_defect | 19 | 0 | 1032 | 111 | 0 | 0 | 115 | 672 | 1162 |
+| gap | 22 | 686 | 347 | 382 | 0 | 0 | 19 | 493 | 1437 |
+| temporal_scope | 23 | 686 | 342 | 449 | 3 | 0 | 41 | 405 | 1500 |
+| joint_compliance | 14 | 686 | 453 | 94 | 9 | 52 | 632 | 9 | 1247 |
 | amendment_regression | 3 | 0 | 588 | 5 | 0 | 172 | 1120 | 61 | 596 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | health | 17 | 904 | 324 | 125 | 7 | 35 | 180 | 218 | 1370 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 40 | 98 | 74 | 0 | 8 | 40 | 52 | 220 |
-| other | 111 | 2392 | 2800 | 1103 | 52 | 258 | 1431 | 1993 | 6406 |
+| other | 111 | 2392 | 2764 | 1123 | 52 | 258 | 1435 | 2005 | 6390 |
 | pensions | 0 | 144 | 84 | 42 | 0 | 20 | 16 | 14 | 270 |
 | procurement | 0 | 24 | 73 | 140 | 0 | 15 | 37 | 71 | 237 |
 | property | 15 | 8 | 77 | 119 | 4 | 23 | 61 | 93 | 219 |
@@ -52,7 +52,7 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | canton-bosansko-podrinjski | 3 | 376 | 131 | 55 | 10 | 11 | 87 | 87 | 565 |
 | canton-hercegovacko-neretvanski | 9 | 48 | 120 | 35 | 2 | 18 | 64 | 74 | 212 |
 | canton-posavski | 0 | 376 | 127 | 57 | 6 | 13 | 104 | 147 | 560 |
-| canton-sarajevo | 0 | 240 | 209 | 70 | 8 | 37 | 96 | 140 | 519 |
+| canton-sarajevo | 0 | 240 | 173 | 90 | 8 | 37 | 100 | 152 | 503 |
 | canton-srednjobosanski | 3 | 240 | 135 | 104 | 5 | 16 | 115 | 132 | 482 |
 | canton-tuzlanski | 0 | 336 | 103 | 42 | 11 | 17 | 86 | 155 | 481 |
 | canton-unsko-sanski | 0 | 376 | 101 | 101 | 5 | 19 | 120 | 138 | 578 |
@@ -232,6 +232,8 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | `canton-sarajevo/program-sufinansiranja-boravka-djece-predskolske-dobi-u-privatnim-predskolskim-ustanovama-na-podrucju-kantona-sarajevo-u-skolskoj-2026-27-godini` | partial | partial | partial | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
+| `canton-sarajevo/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-i-postupku-provjere-imovine-nosioca-javnih-funkcija-u-kantonu-sarajevo` | searched | partial | partial | searched | searched | partial | partial | partial | not_applicable | pending |
+| `canton-sarajevo/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-i-postupku-provjere-imovine-nosioca-javnih-funkcija-u-kantonu-sarajevo-25-19` | searched | partial | partial | searched | searched | partial | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/ustav-kantona-sarajevo` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | limited | searched |
 | `canton-sarajevo/zakon-o-arhivskoj-djelatnosti` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo` | partial | unsupported | unsupported | searched | searched | not_applicable | partial | partial | not_applicable | pending |
@@ -247,6 +249,8 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | `canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06` | partial | unsupported | unsupported | partial | partial | not_applicable | partial | partial | not_applicable | pending |
 | `canton-sarajevo/zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo` | searched | not_applicable | limited | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira` | searched | limited | limited | searched | searched | searched | searched | not_applicable | not_applicable | searched |
+| `canton-sarajevo/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-kantonu-sarajevo` | searched | partial | partial | searched | searched | partial | partial | partial | not_applicable | pending |
+| `canton-sarajevo/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-kantonu-sarajevo-18-19` | searched | partial | partial | searched | searched | partial | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/zakon-o-privremenom-preuzimanju-sufinansiranja-institucija-kulture-i-obrazovanja-ciji-je-osnivac-bosna-i-hercegovina` | searched | not_applicable | limited | searched | searched | searched | partial | partial | unsupported | not_applicable |
 | `canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
 | `canton-sarajevo/zakon-o-pruzanju-besplatne-pravne-pomoci` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -1309,6 +1313,7 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 - `documentation/screening/mh-2953.json (MH-2953)`
 - `documentation/screening/mh-2960.json (MH-2960)`
 - `documentation/screening/mh-2964.json (MH-2964)`
+- `documentation/screening/mh-2997.json (MH-2997)`
 - `documentation/screening/mh-2998.json (MH-2998)`
 - `documentation/screening/mh-2999.json (MH-2999)`
 - `documentation/screening/mh-3014.json (MH-3014)`
@@ -1432,4 +1437,4 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3608.
+Findings named by `searched` entries (new or related): 3617.

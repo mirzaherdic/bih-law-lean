@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2997 · Kanton Sarajevo law and decree on officials' property, two versions each, searched: nine candidates BIH-4250 to 4258 (fines, limitation, presumed delivery, electronic form, two definitions, relatives' data, personal number, a gap); certify MH-3687, MH-3688
 - 2027-01-02 · MH-3123 · BIH-3825 (FBiH mental health law: extension proposed 15 days before the end, fine still at 30 days) rejected with a proof: the fine only sanctions the duty. BIH-3826 and BIH-3827 (extension due before a placement shorter than 15 or 7 days was ordered; FBiH, Brčko) proved once as impossible duties; cross-check filed.
 - 2027-01-02 · MH-3030 · Formalized BIH-3098, 3099, 3100 and 3107 (Srednjobosanski kanton, pupil assessment): four conflicts proved once, all stay candidates with the open reading named; blind cross-check filed as MH-3698.
 - 2027-01-02 · MH-3031 · Srednjobosanski kanton, assessment of primary school pupils: BIH-3102 (numerical vs descriptive grade), 3103 (no number for some pupils with difficulties) and 3104 (objection to a descriptive grade) proved once; BIH-3105 (conduct grade) and 3106 (governing board and councils) rejected with a theorem.

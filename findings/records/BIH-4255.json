@@ -1,0 +1,41 @@
+{
+  "id": "BIH-4255",
+  "title": "'Protokolarni poklon' defined twice in the Kanton Sarajevo law on officials' property since 12/22: also gifts of domestic organisations, institutions and companies at official visits (čl. 4 tač. i), and only those of representatives of foreign countries and international organisations (čl. 15 st. 1)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 18/19, 12/22",
+      "article": "čl. 4 tač. i",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakona_o_prijavljivanju_i_postupku_provjere_podataka_o_imovini_nosioca_javnih_funkcija_u_kantonu_sarajevo.pdf",
+      "quote": "\"protokolarnim poklonom\" smatra se poklon koji nosilac javne funkcije primi od predstavnika druge države, domaće ili međunarodne vladine ili nevladine organizacije, institucije ili privrednog društva koji se daje prilikom službenih posjeta;"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 18/19, 12/22",
+      "article": "čl. 15 st. 1",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakona_o_prijavljivanju_i_postupku_provjere_podataka_o_imovini_nosioca_javnih_funkcija_u_kantonu_sarajevo.pdf",
+      "quote": "Protokolarnim poklonima smatraju se pokloni darovani od predstavnika stranih zemalja i međunarodnih organizacija prilikom službenih posjeta."
+    }
+  ],
+  "explanation": "12/22 widened čl. 4 and left čl. 15 as it was; until then both named foreign countries and international organisations only. It matters because čl. 14 st. 1 forbids officials to take gifts for performing their duties or that may influence them, 'osim protokolarnih poklona': by čl. 4 tač. i the gift of a local company at an official visit escapes the ban, by čl. 15 st. 1 it does not. The same for čl. 15 st. 2 and 3 (notice to the institution, which becomes the owner). Doubts: (1) čl. 15 st. 1 does not say 'u smislu ovog zakona', so it may define the term for čl. 15 only; then čl. 14 st. 1 takes the wide meaning and čl. 15 the narrow one, and no defect is left: the finding rests on reading it for the whole law; (2) a later and wider definition may be read as replacing the older one; 12/22 did not touch čl. 15 and says nothing of it. Found in MH-2997 (documentation/leads/mh-2997-sarajevo-officials-property.md).",
+  "found_in": "MH-2997",
+  "found_at": "2027-01-02",
+  "defect": {
+    "term": "protokolarnim poklonom",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "Witness: a pen set worth 300 KM given to a cantonal minister by the director of a company from Sarajevo during an official visit to it. By čl. 4 tač. i it is a protocol gift ('privrednog društva'); by čl. 15 st. 1 it is not, since the giver represents neither a foreign country nor an international organisation. No meaning of the term agrees with both.",
+    "reading": "Both are read as full definitions of the same term for the whole law: čl. 4 opens 'Izrazi korišteni u ovom zakonu', and čl. 15 st. 1 ('smatraju se') names no narrower scope. If čl. 15 st. 1 spoke for čl. 15 only, or only gave the main case, one meaning would remain; neither is said."
+  }
+}

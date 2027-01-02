@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4253",
+  "title": "Declaration of officials' property in Kanton Sarajevo on paper only: allowed, the electronic form is an option ('mogu podnositi', law čl. 18b st. 1) vs the declaration is filed on the paper form and on the electronic form (decree on the Register čl. 10 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 18/19, 12/22",
+      "article": "čl. 18b st. 1",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakona_o_prijavljivanju_i_postupku_provjere_podataka_o_imovini_nosioca_javnih_funkcija_u_kantonu_sarajevo.pdf",
+      "quote": "Nosioci javne funkcije, osim na Obrascu prijave imovine iz člana 18a. ovog zakona, prijavu podataka o imovini mogu podnositi i na elektronskom obrascu koji je dostupan na internetskoj stranici Ureda (www.anticorrupiks.com)."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 18/19, 12/22",
+      "article": "čl. 18a",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakona_o_prijavljivanju_i_postupku_provjere_podataka_o_imovini_nosioca_javnih_funkcija_u_kantonu_sarajevo.pdf",
+      "quote": "Obrazac prijave imovine iz čl. 8. i 17. stav (1) ovog zakona, sastavni je dio i prilog ovog zakona."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o uspostavljanju i vođenju Registra ličnih podataka o imovini i postupku provjere imovine nosioca javnih funkcija u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 25/19, 19/22",
+      "article": "čl. 10 st. 1",
+      "url": "https://web.archive.org/web/20241110090057id_/https://propisi.ks.gov.ba/sites/propisi.ks.gov.ba/files/19-22_1.pdf",
+      "quote": "Nosilac javne funkcije prijavu podataka o imovini podnosi Uredu na Obrascu prijave imovine i elektronskom obrascu iz člana 18b. Zakona."
+    }
+  ],
+  "explanation": "Who: an official who declares property on the paper form annexed to the law and does not use the electronic one. The law lets officials use the electronic form too ('mogu podnositi i'); it orders it nowhere, and čl. 18b st. 2 and 3 speak of the official 'koji prijavljuje imovinu na elektronskom obrascu', so of some and not all. The decree, as amended by 19/22 (in force 20. 5. 2022), has the declaration filed on both; čl. 10 st. 2 says 'Oba obrasca', st. 4 has the official start the electronic declaration by a request. What is entered there is published at once (čl. 10 st. 6), before any check, so the option matters. The permission used is the one to file on paper alone, which follows from 'mogu': a reading. Priority: a decree against the law it carries out (čl. 24); rank names the norm to apply and does not settle. Doubts: (1) 'osim na Obrascu …, mogu podnositi i' could mean a second filing beside the first, and the decree then only makes use of the word; still, the law leaves that second filing to the official; (2) 'na Obrascu prijave imovine i elektronskom obrascu' could list two ways open to the official; against that stand 'podnosi', 'Oba obrasca' and čl. 4 st. 3, which records both; prove that reading as a control; (3) the paper print of the electronic form is signed and filed too (law čl. 18b st. 3), so the electronic way alone is not refused by the law; this finding is about the paper way alone. In čl. 21 no fine is tied to the electronic form. Found in MH-2997 (documentation/leads/mh-2997-sarajevo-officials-property.md).",
+  "found_in": "MH-2997",
+  "found_at": "2027-01-02"
+}

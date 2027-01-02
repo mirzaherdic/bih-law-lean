@@ -1,0 +1,53 @@
+{
+  "id": "BIH-4258",
+  "title": "Undeclared gift, Kanton Sarajevo, before 1 April 2022: the law on officials' property 18/19 says the official who does not declare it 'kaznit će se' (čl. 21 st. 1), but items a to d set fines only for late or missing declarations of property, so no penalty is laid down",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Kantonu Sarajevo (18/19)",
+      "gazette": "Službene novine Kantona Sarajevo 18/19",
+      "article": "čl. 21 st. 1",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakona_o_prijavljivanju_i_postupku_provjere_podataka_o_imovini_nosioca_javnih_funkcija_u_kantonu_sarajevo.pdf",
+      "quote": "Nosilac javne funkcije koji ne prijavi imovinu ili poklon Uredu ili daje lažne podatke o imovini ili poklonu, u namjeri da prikrije podatke o imovini i poklonu"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Kantonu Sarajevo (18/19)",
+      "gazette": "Službene novine Kantona Sarajevo 18/19",
+      "article": "čl. 14 st. 5",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakona_o_prijavljivanju_i_postupku_provjere_podataka_o_imovini_nosioca_javnih_funkcija_u_kantonu_sarajevo.pdf",
+      "quote": "Poklone iznad vrijednosti iz stava (3) ovog člana nosioci javne funkcije ne smiju zadržati, već su ih obavezni prijaviti i predati organu vlasti u čije ime vrše povjerenu javnu dužnost."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Niko ne može biti kažnjen za prekršaj, niti se prema njemu mogu primijeniti prekršajne sankcije ako radnja koja mu se stavlja na teret prije nego što je bila izvršena nije bila zakonom, ili na zakonu osnovanom propisu određena kao prekršaj i za koju zakonom ili drugom na zakonu osnovanom propisu nije propisana vrsta i visina sankcije za učinitelja."
+    }
+  ],
+  "explanation": "An official who hid a gift worth 2.000 KM between 11. 5. 2019 and 31. 3. 2022 is named by the opening words of čl. 21 st. 1 among those who are fined, and none of the four items gives an amount. The federal law lets no one be fined where the kind and amount of the sanction was not laid down. The same holds for false data on property given with intent. 12/22 (1. 4. 2022) rewrote the article: the opening words no longer name gifts, and false data on property and income became the offence of čl. 20a; so the gap is closed for the present wording, where a silent law on undeclared gifts is no gap of this kind. Doubts: (1) čl. 16 st. 2 applies the rules on the procedure, declaration and time limits of property to gifts; read widely, items a to d would cover gifts too, but a penalty is hardly extended so; (2) it concerns only breaches of that time, whose limitation ends at the latest in March 2028. Found in MH-2997 (documentation/leads/mh-2997-sarajevo-officials-property.md).",
+  "found_in": "MH-2997",
+  "found_at": "2027-01-02",
+  "defect": {
+    "domain": "fining the holder of public office who does not declare property or a gift, or gives false data on them ('Nosilac javne funkcije koji ne prijavi imovinu ili poklon Uredu … kaznit će se:')",
+    "domain_norm": 1,
+    "situation": "An official received in 2020 a gift worth 2.000 KM, above the 200 KM of čl. 14 st. 3, and with intent did not declare it; all property was declared in time and the act is no criminal offence.",
+    "searched": [
+      "Law 18/19 čl. 14 to 16",
+      "Law 18/19 čl. 21 st. 1 tač. a to d, st. 2 to 4",
+      "Law 18/19 čl. 22, 23",
+      "Decree 25/19 čl. 18, 26 to 32",
+      "FBiH Zakon o prekršajima čl. 4, 12, 21, 22"
+    ],
+    "not_discretion": "The act says itself that this conduct is punished and lists the punishments, so it is not silent on a matter it never claimed; no body may choose a fine the law does not lay down (Zakon o prekršajima čl. 4, 12 st. 4), and no general fine covers breaches without an item."
+  }
+}

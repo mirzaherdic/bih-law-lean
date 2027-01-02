@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4257",
+  "title": "Personal number of officials in the log (djelovodnik) of the Kanton Sarajevo anti-corruption Office: entered for every declaration (decree on the Register čl. 4 st. 4) vs entered in records only where a law expressly prescribes it (state Zakon o jedinstvenom matičnom broju čl. 18 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o uspostavljanju i vođenju Registra ličnih podataka o imovini i postupku provjere imovine nosioca javnih funkcija u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 25/19, 19/22",
+      "article": "čl. 4 st. 4",
+      "url": "https://web.archive.org/web/20241110090057id_/https://propisi.ks.gov.ba/sites/propisi.ks.gov.ba/files/19-22_1.pdf",
+      "quote": "U djelovodnik se unose broj i datum prijema Obrasca prijave imovine i elektronskog obrasca i lični podaci o nosiocu javne funkcije, i to: ime i prezime, matični broj, prebivalište i/ili boravište."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 18/19, 12/22",
+      "article": "čl. 17 st. 1 tač. c",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakona_o_prijavljivanju_i_postupku_provjere_podataka_o_imovini_nosioca_javnih_funkcija_u_kantonu_sarajevo.pdf",
+      "quote": "matični broj, koji se ne objavljuje javno,"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o jedinstvenom matičnom broju",
+      "gazette": "Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15",
+      "article": "čl. 18 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs",
+      "quote": "Samo ako je to zakonom izričito propisano, JMB se upisuje u ličnu kartu, izvod iz matične knjige rođenih, vjenčanih i umrlih, radnu knjižicu, zdravstvenu legitimaciju, putnu ispravu, vozačku dozvolu, oružani list, evidenciju o državljanstvu, kao i druge evidencije i javne isprave građana."
+    }
+  ],
+  "explanation": "Who: the clerk who logs a declaration received by the Office. The decree orders the official's personal number entered in the djelovodnik; the state law lets it be entered in records only where a law expressly prescribes it. The cantonal law prescribes the number in the declaration form (čl. 17 st. 1 tač. c), which goes into the Register and the file (čl. 6 st. 3, 4); of a log it says nothing, and čl. 24 leaves the Government the form, content and keeping of the Register. The model is BIH-2348 (certified), where no law named the number at all. Doubts, which are stronger here: (1) a court may find it enough that the law orders the number for the same declaration, or count the log as part of keeping the Register ('druga pitanja od značaja za vođenje Registra'): prove that reading as a control; (2) whether a log of documents is one of the 'evidencije … građana': it is kept by document, but čl. 4 st. 4 has it list persons with number and residence. The wording of 25/19 was the same on this point. The residence, which the law's form does not ask for either, raises the question of a legal ground under čl. 8 st. 2 of the state data protection law; it was not made a claim of its own. Found in MH-2997 (documentation/leads/mh-2997-sarajevo-officials-property.md).",
+  "found_in": "MH-2997",
+  "found_at": "2027-01-02"
+}

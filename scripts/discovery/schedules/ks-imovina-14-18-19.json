@@ -1,0 +1,90 @@
+{
+  "act_dir": "canton-sarajevo/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-kantonu-sarajevo-18-19",
+  "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Kantonu Sarajevo (18/19)",
+  "jurisdiction": "canton-sarajevo",
+  "canton_name": "Sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 18/19",
+  "version": "18/19, before 12/22 (corpus/, MH-2921)",
+  "id": "ks-imovina-14-18-19",
+  "module": "KsImovina14V2019",
+  "title": "KS law on officials' property čl. 14: what an official does with a gift, by its value (wording of 18/19)",
+  "situation": {
+    "name": "GiftValue",
+    "doc": "One gift an official received, other than money, a cheque or a security (čl. 14 st. 6) and other than a protocol gift (čl. 15), by its market value (čl. 14 st. 8); gifts of one giver within a year count as one (st. 4)."
+  },
+  "measures": [
+    {
+      "field": "value",
+      "name": "vrijednost poklona",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 14 st. 3",
+        "quote": "Poklon u vrijednosti do 200,00 KM nosioci javne funkcije mogu zadržati i ne trebaju ga prijaviti."
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "GiftDuty",
+    "doc": "what čl. 14 lets or makes the official do with the gift",
+    "values": [
+      {
+        "ctor": "keep",
+        "label": "mogu zadržati"
+      },
+      {
+        "ctor": "handOver",
+        "label": "ne smiju zadržati"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every gift the official received that čl. 14 st. 3 and 5 sort by value",
+    "evidence": {
+      "article": "čl. 14 st. 3",
+      "quote": "Poklon u vrijednosti do 200,00 KM nosioci javne funkcije mogu zadržati i ne trebaju ga prijaviti."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 14 st. 3",
+      "norm": "canton-sarajevo/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-kantonu-sarajevo-18-19#cl-14-3",
+      "when": [
+        [
+          "le",
+          "value",
+          200
+        ]
+      ],
+      "out": "keep",
+      "evidence": "Poklon u vrijednosti do 200,00 KM nosioci javne funkcije mogu zadržati i ne trebaju ga prijaviti."
+    },
+    {
+      "cite": "čl. 14 st. 5",
+      "norm": "canton-sarajevo/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-kantonu-sarajevo-18-19#cl-14-5",
+      "when": [
+        [
+          "gt",
+          "value",
+          200,
+          {
+            "ref": "čl. 14 st. 3",
+            "quote": "Poklon u vrijednosti do 200,00 KM nosioci javne funkcije mogu zadržati i ne trebaju ga prijaviti.",
+            "words": "iznad vrijednosti iz stava (3)"
+          }
+        ]
+      ],
+      "out": "handOver",
+      "evidence": "Poklone iznad vrijednosti iz stava (3) ovog člana nosioci javne funkcije ne smiju zadržati, već su ih obavezni prijaviti i predati organu vlasti u čije ime vrše povjerenu javnu dužnost."
+    }
+  ],
+  "readings": [
+    "'do 200,00 KM' is at most 200 KM (le), as čl. 4 tač. i ('ne prelazi 200,00 KM') says for the same gifts; 'iznad vrijednosti iz stava (3)' is above 200 KM (gt).",
+    "Money, cheques and securities are left out of the situation: čl. 14 st. 6 forbids them 'bez obzira na iznos' and so prevails over st. 3 by its own words.",
+    "Which benefits are gifts at all (čl. 4 tač. i and čl. 14 st. 2 differ) is not a question of value; it is a separate candidate."
+  ],
+  "outside": [],
+  "known": []
+}

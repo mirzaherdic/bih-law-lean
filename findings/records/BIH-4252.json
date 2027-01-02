@@ -1,0 +1,67 @@
+{
+  "id": "BIH-4252",
+  "title": "Misdemeanour order of the Kanton Sarajevo anti-corruption Office sent by post and received later than five working days after posting: deemed delivered after five working days (decree on the Register of officials' property čl. 31 st. 3) vs delivered when it is handed over, with the day of receipt written on the receipt (FBiH Zakon o prekršajima čl. 18 st. 2 with Zakon o krivičnom postupku čl. 184, 186)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o uspostavljanju i vođenju Registra ličnih podataka o imovini i postupku provjere imovine nosioca javnih funkcija u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 25/19, 19/22",
+      "article": "čl. 31 st. 3",
+      "url": "https://web.archive.org/web/20241110085920id_/https://propisi.ks.gov.ba/sites/propisi.ks.gov.ba/files/25-19.pdf",
+      "quote": "Kada je prekršajni nalog uručen putem pošte, smatrat će se da je dostavljanje izvršeno po isteku pet radnih dana nakon što ga je Ured predao na poštu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 18 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Glava XIV. pod nazivom \"Dostavljanje pismena\""
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 55 st. 1 tač. 12",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "uputstvo da se novčana kazna, šteta i troškovi trebaju platiti, ili da okrivljeni mora zatražiti sudsko odlučivanje o prekršajnom nalogu u roku osam dana od dana uručenja;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 184 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Pismena za koja u ovom zakonu nije određeno da se moraju osobno dostaviti dostavljaju se također osobno"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 186 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Potvrdu o izvršenom dostavljanju (dostavnicu) potpisuju primatelj i dostavljač. Primatelj će na dostavnici sam naznačiti dan prijema."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the official to whom the Office posts a misdemeanour order, and the Office that counts the eight days. Witness: an order posted on a Monday in 2026 and handed over by the postman three weeks later. By the decree it was delivered after five working days, so the eight days for asking for a court decision had run out before the official held it, and the order is final (Zakon o prekršajima čl. 58 st. 1). By the federal laws it is delivered when handed over, and the eight days start then. The same presumption stood in čl. 56 st. 3 of the federal law (63/14); the decree of 2019 copied it. The Constitutional Court of BiH found it not in conformity (U-18/22, 68/22), and 19/25 removed it and added the chapter on service of the criminal procedure law to čl. 18 st. 2; the decree was last amended in May 2022 and kept it. So the conflict exists since 19/25 entered into force (the eighth day after 14. 3. 2025): date the federal norm so. The federal law was read in the corpus with its note on the judgment; the judgment itself was not read here. Priority: a decree of a canton against a federal law; čl. 113 st. 2 speaks of laws, and a lower act does not cure the clash. Doubts: (1) čl. 26 of the decree has the Office follow the Zakon o prekršajima when it starts proceedings, which a court may read as making čl. 31 st. 3 give way; but čl. 31 is the decree's own rule on delivery, and the reference would leave st. 3 without a case: prove that reading as a control; (2) the criminal procedure law has presumptions of its own (čl. 184, 185 st. 3, 187: refusal, the notice board): choose a witness where the letter is simply late and none of them applies; (3) 'mutatis mutandis' in čl. 18 st. 2 leaves the court room, but no rule of that chapter counts days from posting. Related: BIH-1780, 1781. Found in MH-2997 (documentation/leads/mh-2997-sarajevo-officials-property.md).",
+  "found_in": "MH-2997",
+  "found_at": "2027-01-02"
+}
