@@ -1,0 +1,563 @@
+# Norms of six Zeničko-dobojski kanton rulebooks on matura, modular assessment and recognition of certificates, written by hand after reading each
+# article (MH-3567). Format: ks_higher_education_rulebooks_norms.py; codes: zdk_school_examinations_norms.py.
+@ canton-zenicko-dobojski/pravilnik-o-sadrzaju-i-nacinu-polaganja-mature-u-gimnaziji
+1 | d | RB | regulates the aim, content, time, manner and procedure of taking the matura in the gymnasium, the work of examination boards and examination committees, and other questions of the matura
+2 | d | RB | grammatical expressions marking the male or female gender cover both genders
+3 | d | MAT | its aim is to check and grade the knowledge and abilities the pupil acquired during education in the gymnasium
+4.1 | d | MAT | consists of the written matura thesis, the written examination in LANG, and the oral defence of the thesis | v: parts=3
+4.2 | p | P | takes the matura | c: after successfully completing the fourth grade of the gymnasium | q: Učenik pristupa polaganju mature nakon uspješno okončanog četvrtog razreda gimnazije
+4.2 | d | MAT | is taken at the earliest 15 days after the end of the fourth grade | v: waiting_days_min=15, deadline_from=the end of the fourth grade | q: a polaže se najranije 15 dana nakon okončanja istog
+5.1 | p | P | takes the matura, or parts of it, in three consecutive examination periods: June, August-September (15 August to 10 September) and January | v: periods_max=3, period_from=15 August, period_until=10 September | q: Matura, odnosno dijelovi mature...i januarskom
+5.1 | d | P | the first period is counted from the period in which the pupil successfully completed the final grade | q: pri čemu se učeniku prvi rok računa...završni razred
+5.2 | p | P | takes the matura in the August-September or January period | c: was sent to a make-up examination at the end of the fourth grade;has passed the make-up examination
+5.3 | o | P | repeats the whole matura, starting in the June period and under this Rulebook: writing a thesis on a new topic, the written examination in LANG and the defence of the thesis | c: did not pass all parts of the matura in three consecutive periods, or did not pass the matura | v: periods_max=3
+5.4 | o | P | chooses the topic of the matura thesis by 20 February of the current school year | c: was sent to repeat the whole matura | v: deadline_annual=20 February | r: čl. 5 st. 3
+5.5 | x | SCH | issue a diploma of completed secondary school to a pupil who does not pass the matura | c: PASSIVE
+6.1 | o | P | does the matura thesis, which is compulsory for all pupils under this Rulebook
+6.2 | o | P | does the matura thesis | c: achieved excellent general success in all grades of secondary education;has exemplary conduct | q: Učenik koji u toku srednjeg...uraditi maturski rad
+6.2 | p | P | is exempt from the written examination in LANG and from the defence of the thesis | c: achieved excellent general success in all grades of secondary education;has exemplary conduct | q: ali se oslobađa polaganja...odbrane maturskog rada
+6.3 | x | P | continue taking parts of the matura in another school after starting the matura in one school
+6.4 | o | P | takes the whole matura in one school
+7.1 | o | P | registers for the matura at the latest five days before the day set for its start | v: deadline_days_before=5, deadline_from=counted back from the day set for the start of the matura
+7.2 | d | registration for the matura (prijava) | contains general data on the pupil and the parts of the matura the pupil takes
+7.3 | o | pupil or parent (učenik ili roditelj/staratelj) | fills in the registration | r: čl. 7 st. 2
+7.4 | c | DIR | approves the taking of the matura | c: after establishing that the pupil meets the conditions under the Law and this Rulebook | r: LAWS
+8.1 | c | TC | sets the start of the matura | c: on the director's proposal | q: Početak polaganja mature utvrđuje nastavničko vijeće škole na prijedlog direktora
+8.1 | o | TC | publishes the start of the matura on the school's notice board at least 10 days before it | v: deadline_days_before=10, deadline_from=counted back from the start of the matura | q: i objavljuje ga...početka mature
+8.2 | o | SCH | makes the list of pupils entitled to take the matura a part of the notice | c: PASSIVE | r: čl. 8 st. 1
+8.3 | o | SCH | sends the schedule of the matura to the Ministry five days before its start | v: deadline_days_before=5, deadline_from=counted back from the start of the matura
+9.1 | o | P | takes the written examination in LANG and defends the thesis | c: after the thesis was successfully done and accepted
+9.2 | d | written examination in LANG | is eliminatory
+9.3 | o | P | is sent to a make-up examination and does the matura thesis on a new topic | c: received a negative grade for the thesis
+9.4 | p | P | registers for the remaining parts of the matura in the next examination period, at the latest five days before the matura starts | c: first received a negative grade for the thesis;received a positive grade for the new thesis | v: deadline_days_before=5, deadline_from=counted back from the start of the matura | r: čl. 9 st. 3
+9.5 | c | TC | determines which date of the matura is the pupil's first next one | r: čl. 9 st. 4
+9.6 | o | P | is sent to a make-up examination in the defence of the thesis | c: received a negative grade for the defence
+9.7 | d | make-up examination (popravni ispit; matura) | is taken in the next examination period
+9.8 | o | SCH | holds the matura in the school's premises or in other premises the teachers' council determines | c: PASSIVE
+9.9 | x | EX | work in a room where another examination committee works | v: committees_per_room_max=1
+9.10 | x | EX | have more than 15 pupils in one day at the defence of the thesis | v: pupils_per_day_max=15
+9.11 | o | EXP | checks the pupil's identity before the examination starts | q: Prije početka ispita predsjednik ispitne komisije provjerava identitet učenika
+9.11 | o | EXM | enters the data in the record of the examination | q: a član unosi podatke u zapisnik o ispitu
+9.12 | o | P | takes first the written examination in LANG and then the defence of the thesis | c: the thesis was accepted, or graded positively
+9.13 | x | P | take more than one part of the matura in one day | v: count_per_day_max=1
+9.14 | d | defence of the matura thesis (odbrana maturskog rada) | lasts at most 30 minutes | v: duration_minutes_max=30
+9.15 | d | written examination in LANG | lasts three school lessons | v: duration_lessons=3
+9.16 | p | P | takes a five-minute break for personal needs, individually | c: with the approval of the teachers present at the examination | v: duration_minutes=5
+9.17 | d | defence of the matura thesis (odbrana maturskog rada) | consists of the pupil's oral explanation of the thesis and oral answers to three questions defined beforehand and put by the subject teacher as examiner | v: questions=3
+9.18 | o | EXI | defines the questions from the content of the matura thesis | r: čl. 9 st. 17
+9.19 | p | P | prepares the oral answer for 10 minutes | v: preparation_minutes=10
+10.1 | p | TC | postpones a part of the matura and approves a new date in the same or in a new examination period | c: in justified cases
+10.2 | d | P | is considered not to have passed the matura | c: does not come to a part of the matura or gives up a part already started;for unjustified reasons
+11.1 | o | P | does the matura thesis on a topic from one subject important for the elective field the pupil chose during education, in line with the curriculum of the third and fourth grade | v: count_subjects=1
+11.2 | o | ST | gives the teachers' council, for adoption, the list of topics for the matura thesis by 20 November of the current year | v: deadline_annual=20 November
+11.3 | o | P | chooses a topic from one subject and reports it to the subject teacher by 20 December | c: after the teachers' council approved the list of topics | v: deadline_annual=20 December
+11.4 | o | TC | considers and adopts the proposed topics by the end of the first half-year | v: deadline_event=the end of the first half-year
+11.5 | p | P | chooses the topic independently | c: in consultation with the subject teacher
+11.6 | p | TC | adopts a proposed topic outside this time limit | c: in justified cases | r: čl. 11 st. 4 | q: U opravdanim slučajevima...izvan ovog roka
+11.6 | d | matura thesis (maturski rad) | the time for doing it cannot be shorter than 30 days | c: the topic was adopted outside the time limit | v: period_days_min=30 | q: s tim da rok...od 30 dana
+11.7 | o | P | does the matura thesis under the supervision of the subject teacher
+11.8 | o | ST | holds consultations with the pupil continuously, by the schedule the director determines
+11.9 | o | P | completes and hands in the matura thesis at the latest 30 days before the matura starts | c: PASSIVE | v: deadline_days_before=30, deadline_from=counted back from the start of the matura
+11.10 | p | TC | extends this time limit for each individual case | c: in justified cases | r: čl. 11 st. 9
+11.11 | o | SCH | organises the defence of the thesis at the latest four days after the written examination in LANG | c: PASSIVE | v: deadline_days=4, deadline_from=the written examination
+11.12 | o | EX | grades the thesis with a numerical grade and an explanation, and the defence of the thesis with a numerical grade only | c: PASSIVE
+11.13 | o | SCH | enters every numerical grade separately in the diploma of completed secondary school | c: PASSIVE
+11.14 | p | EXM | gives a separate opinion, which is entered in the record of the matura | c: does not agree with the proposed grade
+11.15 | c | EB | determines the final grade | c: a member of the examination committee gave a separate opinion | r: čl. 11 st. 14
+12.1 | o | EX | proposes six topics for the written examination in LANG to the examination board | v: count=6 | q: Ispitna komisija za polaganje...šest tema
+12.1 | o | EB | chooses three of the six topics, at the earliest half an hour before the examination starts | v: count=3, hours_before_max=0.5 | q: od kojih ispitni odbor bira...početka ispita
+12.2 | o | SCH | puts the approved topics in envelopes certified with the school's seal | c: PASSIVE
+12.3 | o | P | writes the written work on one of the approved topics | v: count=1
+12.4 | o | SCH | announces the topics of the written examination immediately before it starts | c: PASSIVE
+12.5 | o | EX | has at least two of its members present at the written examination | v: count_min=2
+12.6 | o | SCH | gives every pupil at the start of the written examination the necessary number of blank sheets certified with the school's seal, for the draft and the written work | c: PASSIVE
+12.7 | o | EXI | grades the written work with a numerical grade and an explanation | c: with the agreement of the other members of the examination committee
+12.8 | p | EXM | gives a separate opinion | c: does not agree with the proposed grade
+12.9 | c | EB | determines the final grade of the written work | c: a member of the committee gave a separate opinion | r: čl. 12 st. 8
+12.10 | o | EX | hands the reviewed and graded written works to the president of the examination board at the latest two days before the next part of the examination starts | v: deadline_days_before=2, deadline_from=counted back from the start of the next part of the examination
+13.1 | o | EB | is responsible for the lawful conduct of the matura and the work of the examination committees | q: Za zakonito provođenje...odbor škole
+13.1 | c | TC | appoints the examination board | q: kojeg imenuje nastavničko vijeće škole
+13.2 | o | TC | appoints the examination board and determines the composition of the examination committees for every examination period
+13.3 | d | EB | consists of the president, the deputy president, the secretary and the examiners who are members of the examination committees
+13.4 | d | EBP | is the director of the school | q: Predsjednik ispitnog odbora je direktor škole
+13.4 | o | TC | the deputy president and the secretary of the examination board are chosen from the members of the teachers' council | c: on the director's proposal;PASSIVE | q: a zamjenik i sekretar...prijedlog direktora
+13.5 | o | EBP | directs and chairs the sessions | q: Predsjednik ispitnog odbora rukovodi i predsjedava sjednicama
+13.5 | o | EBD | replaces the president | c: in the president's absence | q: a u slučaju njegove...zamjenik
+13.6 | o | EBS | keeps the record of the sessions of the examination board
+13.7 | o | EB | draws up the schedule of the examination for every pupil by examination committees
+13.8 | o | SCH | publishes the schedule on the school's notice board | c: PASSIVE | r: čl. 13 st. 7
+14.1 | d | EX | consists of the president, a teacher as examiner and a member | v: count=3
+14.2 | o | EXM | is an expert teacher with the same, a corresponding or a related professional qualification for the part of the matura examined
+14.3 | o | EXP | is responsible for the work of the committee
+14.4 | d | EXI | is the subject teacher
+14.5 | o | EX | works in full composition
+14.6 | o | EXM | keeps the record for every pupil
+14.7 | o | EX | has two members who are teachers of the school | v: count=2
+14.8 | p | SCH | engages the examiner from another school | c: exceptionally;the school has no expert person for the member who is the examiner
+15.1 | p | P | objects to the grade determined
+15.2 | p | P | asks in the objection for the exclusion of a member of the examination committee | c: PASSIVE
+15.3 | o | P | files the objection with the teachers' council within two days of the announcement of the grade | c: PASSIVE | v: deadline_days=2, deadline_from=the announcement of the grade
+15.4 | o | TC | decides on the objection within two days of receiving it | v: deadline_days=2, deadline_from=receipt of the objection
+15.5 | o | TC | forms an examination committee that checks the pupil's knowledge within two days of the decision | c: the teachers' council upholds the objection | v: deadline_days=2, deadline_from=the decision on the objection | r: čl. 15 st. 4
+15.6 | d | EX | its grade is final | c: formed after an upheld objection | r: čl. 15 st. 5
+16.1 | o | EX | keeps the record of the matura
+16.2 | d | record of the matura (zapisnik o polaganju mature) | contains general data on the pupil, the subjects, the examination questions, the date, the grades and signatures of the committee members, a separate opinion of a member, the pupil's general success and data on the make-up part of the examination
+17.1 | o | SCH | prints the form of the registration and record of the matura in the gymnasium on both sides of form SŠ 24, which is part of the rulebook on documentation and records in the secondary school and the pupils' residence | c: PASSIVE | r: DOC
+17.2 | o | SCH | keeps the records of the matura examinations, the theses and the works of the written examination for at least four years | v: retention_years_min=4
+17.3 | o | SCH | transfers the grades of the parts of the matura and the general grade from the record to the register of pupils (matična knjiga) | c: PASSIVE
+18.1 | o | EB | holds sessions and keeps records of the course of the matura, which are entered in the minutes
+18.2 | o* | EB | enters in the minutes of its first session: a) the composition of the examination board and committees; b) the list of pupils registered for the matura; c) the list of pupils whose thesis did not get a pass grade; d) the topics of the theses; e) the schedule of the parts of the matura | c: PASSIVE
+18.3 | o | EB | enters in the minutes of its second session the topics chosen for the written examination in LANG | c: PASSIVE
+18.4 | o* | EB | enters in the minutes of its third session: a) the results of the eliminatory examination; b) the separate opinions of committee members on the proposed grade and the board's decision on them; c) the names of pupils who cannot continue the matura | c: PASSIVE
+18.5 | o* | EB | enters in the minutes of its fourth session: a) the names of pupils who passed the matura; b) the grades of its parts; c) the final grade as the result of all parts; d) the separate opinions of committee members on the proposed grade and the board's decision on them; e) the names of pupils who cannot take the matura and the reason; f) the names of pupils who did not pass, or the parts they did not pass, and who are sent to a make-up examination | c: PASSIVE
+18.6 | o | EB | holds sessions to consider the separate opinions of committee members on the proposed grade | c: as needed
+18.7 | o | examination board (president, deputy president and secretary; ispitni odbor) | sign the minutes of the examination board
+18.8 | o | EB | keeps the book of minutes in a hard-bound volume; it is of permanent value | c: PASSIVE | v: retention=permanent
+19.1 | o | SCH | issues a diploma of completed secondary school to pupils who passed the matura | c: PASSIVE
+19.2 | o | SCH | issues the diploma on the prescribed form | c: PASSIVE
+19.3 | o | SCH | enters three grades on the second page of the diploma of completed gymnasium: of the thesis, of its defence and of the written examination in LANG, from which the pupil's general success at the matura is derived | c: PASSIVE | v: grades=3
+19.4 | o | SCH | issues to the exempt pupils a diploma with the general grade excellent (5) and a note that the pupil was exempt from the matura | c: pupils of čl. 6 st. (2);PASSIVE | v: grade=5 | r: čl. 6 st. 2
+20.1 | d | RB | on its entry into force the Rulebook on the content, manner and procedure of taking the matura in the gymnasium (20/07) ceases to apply | r: Pravilnik o sadržaju, načinu i postupku polaganja mature u gimnaziji (20/07)
+20.2 | d | RB | enters into force on the day after its publication in Službene novine Zeničko-dobojskog kantona | v: in_force_days_after_publication=1
+
+@ canton-zenicko-dobojski/pravilnik-o-sadrzaju-i-nacinu-polaganja-mature-u-srednjoj-skoli-po-modularnom-nastavnom-planu-i-programu
+1 | d | RB | prescribes the manner, content and other questions of the matura for pupils who successfully completed the fourth grade in secondary technical and related schools and mixed secondary schools working by a modular curriculum
+2..a | d | MAT | consists in part of doing the written matura thesis
+2..b | d | MAT | consists in part of the written examination in LANG
+2..c | d | MAT | consists in part of the written and oral examination in one vocational subject determined by the modular curriculum for each family of occupations | v: count_subjects=1
+3.1 | o | EB | is responsible for the lawful conduct of the matura and the work of the examination committees
+3.2 | o | TC | appoints the examination board every school year, during April | v: deadline_annual=30 April | q: Nastavničko vijeće škole...mjeseca aprila
+3.2 | o | TC | appoints the necessary number of examination committees for the matura | q: i imenuje potreban broj...mature
+3.3 | d | EB | consists of the president, the deputy president, the secretary and the examiners of the examination committees
+3.4 | d | EBP | is the director of the school | q: Predsjednik ispitnog odbora je direktor škole
+3.4 | o | TC | the deputy president and the secretary of the examination board are chosen from its members at its first session | c: PASSIVE | q: zamjenik i sekretar...vijeća škole
+3.5 | o | EBP | directs and chairs the sessions | q: Predsjednik ispitnog odbora rukovodi i predsjedava sjednicama
+3.5 | o | EBD | replaces the president | c: in the president's absence | q: a u slučaju njegove...zamjenik
+3.6 | o | EBS | keeps the record of the sessions of the examination board
+3.7 | o | EB | determines the schedule of examinations for every pupil by examination committees, publishes it on the school's notice board and sends it to the Ministry
+3.8 | o | EB | verifies the questions for every subject taken at the matura
+3.9 | o | EB | holds sessions to settle the separate opinions of committee members on the proposed grade, pupils' objections to the grade received and other matters | c: as needed
+4.1 | o | EB | keeps records of the course of the whole matura, which are entered in the record of the matura
+4.2 | o* | EB | enters in the minutes of its sessions: the members of the board and committees; the list of pupils with the topics or tasks of their theses; the schedule of the examinations; the grades of the eliminatory examination; the separate opinions of committee members on the proposed grade and the board's decision on them; the names of pupils who cannot continue the matura; the choice of topics in LANG; the names of pupils who passed and their general success; the names of pupils sent to a make-up examination and the subject; the names of pupils who did not pass and are sent to repeat the matura | c: PASSIVE
+4.3 | o | EBALL | sign the minutes of the examination board | q: Zapisnik ispitnog odbora...članovi ispitnog odbora
+4.3 | o | EB | keeps the book of minutes in a hard-bound volume with numbered pages; it is of permanent value | c: PASSIVE;stated in the unnumbered sentence after paragraph (3) | v: retention=permanent | q: Knjiga zapisnika je...stranicama
+5.1 | c | EB | appoints the examination committee for the matura | c: čl. 3 st. (2) has the teachers' council appoint the necessary number of committees | r: čl. 3 st. 2 | q: Ispitnu komisiju za polaganje mature imenuje ispitni odbor
+5.1 | d | EX | consists of the president, a teacher as examiner and a permanent member | v: count=3 | q: a sačinjavaju je...stalni član
+5.2 | o | EXP | is responsible for the work of the examination committee | q: Predsjednik ispitne komisije...ispitne komisije
+5.2 | o | EXP | has (treba da ima) the same, a corresponding or a related professional qualification for the subject examined | q: a treba da ima...polaže ispit
+5.3 | d | EXI | is the subject teacher
+5.4 | d | EXS | is the teacher who keeps the record of the matura
+5.5 | x | EX | as a committee or a single member, take part in more than 25 oral examinations in one day | v: count_per_day_max=25
+6.1 | p | P | objects to the grade determined by the examination committee within two days of its announcement | v: deadline_days=2, deadline_from=the announcement of the grade
+6.1 | p | PAR | objects to the grade determined by the examination committee within two days of its announcement | v: deadline_days=2, deadline_from=the announcement of the grade
+6.2 | o | EB | decides on the objection, filed with it, within one day of receiving it | v: deadline_days=1, deadline_from=receipt of the objection
+6.3 | o | EB | forms an examination committee that checks the pupil's knowledge within two days of the decision | c: the examination board upholds the objection | v: deadline_days=2, deadline_from=the decision on the objection | r: čl. 6 st. 2
+6.4 | d | EX | its grade is final | c: formed after an upheld objection;printed 'iz stava (4) ovog člana', its own paragraph: it seems to mean paragraph (3) | r: čl. 6 st. 3
+6.5 | o | SCH | transfers the grades of the subjects of the matura and the general grade from the record to the register of pupils (matična knjiga) | c: PASSIVE
+6.6 | o | SCH | issues a diploma of completed school to pupils who passed the matura | c: PASSIVE
+7.1 | o | EX | keeps a record of the matura examination as prescribed by the rulebook on documentation and records in the secondary school and the pupils' residence | r: DOC
+7.2 | o | EX | enters in the record the data on the pupil, the subject, the date, the questions, the grades and the signatures of the committee members | c: PASSIVE
+7.3 | o | SCH | keeps the records of the matura examinations, the theses and the written works for at least four years | v: retention_years_min=4
+8.1 | o | P | does the written matura thesis on a topic from one subject determined by the curriculum and studied during education | v: count_subjects=1
+8.2 | o | P | does the thesis under the supervision of the subject teacher
+8.3 | o | ST | holds consultations with the pupil every week | c: from the approval of the pupil's thesis | v: count_per_week_min=1
+8.4 | o | P | does and hands in the thesis at the latest fifteen days before the end of the teaching year | v: deadline_days_before=15, deadline_from=counted back from the end of the teaching year
+8.5 | o | P | explains the thesis orally before the members of the examination committee for 15 to 30 minutes | v: duration_minutes_min=15, duration_minutes_max=30
+8.6 | o* | P | explains: a) the concept of the topic and the method of work; b) the topic; c) the justification of its analysis; d) the results of the analysis; e) the connection of the field (integration); f) the conclusion from the analysis and the information processed
+9.1 | o | ST | the topics of the thesis should (treba) cover the integration of vocational-theoretical subjects and practical teaching | c: PASSIVE
+9.2 | o | ST | gives the list of topics to the subject-teachers' group by 20 November of the current year | v: deadline_annual=20 November
+9.3 | o | TG | considers the topics proposed by the subject teachers and determines their scope and content for every educational profile
+9.4 | o | TC | determines for every educational profile five topics more than the number of pupils | v: count_above_pupils=5
+9.5 | o | P | chooses a topic from a vocational subject and reports it to the teacher by 20 December | v: deadline_annual=20 December
+9.6 | o | TC | adopts the proposed topics by the end of the first half-year | v: deadline_event=the end of the first half-year
+10.1 | o | EX | the examiner, the president and the permanent member grade the thesis and its oral explanation with a numerical grade and an explanation
+10.2 | p | EXM | gives a separate opinion, which is entered in the record of the examination | c: does not agree with the proposed grade | q: Ukoliko se jedan član...maturskom ispitu
+10.2 | c | EB | determines the final grade | c: a member of the examination committee gave a separate opinion | q: a konačnu ocjenu utvrđuje ispitni odbor
+11.1 | o | EX | proposes six topics for the written examination in LANG to the examination board | v: count=6 | q: Ispitna komisija za polaganje...za pismeni ispit
+11.1 | o | EB | chooses three of the six topics and answers for their secrecy | v: count=3 | q: od kojih ispitni odbor bira...odgovara ispitni odbor
+11.2 | o | EX | the topics are chosen and worded so that the pupil can show literacy, culture of expression, general culture and education, reasoning and the other abilities foreseen by the aim and task of technical, related and mixed schools | c: PASSIVE
+11.3 | o | EX | has at least two of its members present at the written examination | v: count_min=2
+11.4 | o | P | writes the written work on one of the topics determined | v: count=1
+11.5 | o | SCH | announces the topics to the pupils immediately before the writing starts | c: PASSIVE
+11.6 | o | SCH | gives every pupil at the start of the written examination the necessary number of blank sheets certified with the school's seal, for the draft | c: PASSIVE
+12.1 | o | EXI | grades in the written work literacy and homogeneity, gradualness, concreteness and method in the written exposition, documented positions and suitable language | c: PASSIVE
+12.2 | o | EXI | grades the written works with a numerical grade and an explanation
+12.3 | o | EXM | confirms the proposed grade by signature | c: the members other than the examiner
+12.4 | p | EXM | gives a separate opinion | c: does not agree with the proposed grade | q: Ukoliko se jedan...svoje mišljenje
+12.4 | c | EB | determines the final grade | c: a member of the examination committee gave a separate opinion | q: a konačnu ocjenu utvrđuje ispitni odbor
+12.5 | o | EX | hands the reviewed and graded written works to the president of the examination board at the latest two days before the next examination starts | v: deadline_days_before=2, deadline_from=counted back from the start of the next examination
+12.6 | o | SCH | tells pupils with a negative grade in the eliminatory examination the grade before the next examination starts | c: PASSIVE
+13.1 | d | MAT | is taken at the earliest 15 days after the completed fourth grade | v: waiting_days_min=15, deadline_from=the completion of the fourth grade
+13.2 | d | MAT | has three examination periods: June (1 to 15 June), August-September (25 August to 20 September) and January-February (20 January to 15 February) | v: periods=3, june_from=1 June, june_until=15 June, august_from=25 August, august_until=20 September, january_from=20 January, january_until=15 February
+13.3 | c | TC | sets the day of the matura and publishes it on the school's notice board | c: on the director's proposal
+13.4 | p | P | takes the matura in the August-September period | c: was sent to a make-up examination in the fourth grade;has passed the make-up examination
+13.5 | p | TC | postpones the examination and approves a new examination period | c: in exceptionally justified cases
+14.1 | d | form of the registration for and of the record of the matura (prijava i zapisnik; modular education) | are prescribed by the rulebook on documentation and records in the secondary school and the pupils' residence | r: DOC
+14.2 | o | P | registers for the matura at the latest 5 days before the day set for its start | v: deadline_days_before=5, deadline_from=counted back from the day set for the start of the matura
+14.3 | o | P | attaches to the registration the original certificate of the completed fourth grade and an extract from the register of births
+14.4 | c | DIR | approves the taking of the matura | c: after establishing that the pupil meets the conditions under the Law and this Rulebook | r: LAWS
+15.1 | o | SCH | holds the examinations in the school's premises | c: PASSIVE | q: Ispiti se održavaju u prostorijama škole
+15.1 | x | EX | work in a room where another examination committee works | v: committees_per_room_max=1 | q: u jednoj prostoriji može raditi samo jedna ispitna komisija
+15.2 | o | members of the examination committee and pupils | behave at the matura examination in line with the rulebook on house rules with the code of ethics | r: Pravilnik o kućnom redu sa etičkim kodeksom
+15.3 | o | EXP | checks the pupil's identity before the examination starts and enters it in the record
+15.4 | o | SCH | has the examination slips, with three questions each, certified with the school's seal | c: PASSIVE | v: questions_per_slip=3
+15.5 | o | SCH | has at least 5 examination slips more than the pupils who came to the oral part | c: PASSIVE | v: count_above_pupils=5
+15.6 | o | P | draws one examination slip at the oral part | v: count=1
+15.7 | p | P | changes the examination slip at the latest five minutes after drawing it | v: duration_minutes_max=5, deadline_from=the drawing of the slip | q: Učenik ima pravo promijeniti...ispitnog listića
+15.7 | o | EX | enters the change of the slip in the record and takes it into account when concluding the grades | c: PASSIVE | q: što se unosi...ocjena
+15.8 | d | oral part of the examination (usmeni dio ispita) | lasts at most 20 minutes | v: duration_minutes_max=20
+15.9 | p | P | prepares the oral answer for at least 10 minutes | v: preparation_minutes_min=10
+15.10 | d | written work at the examination (pismeni rad) | lasts three teaching lessons | v: duration_lessons=3
+15.11 | x | P | take in one day more than two written examinations, or two oral ones, or one written and one oral | v: count_per_day_max=2
+15.12 | d | P | is considered not to have passed the examination | c: gives up an examination already started;for unjustified reasons
+15.13 | x | P | take the matura more than three times in the same school | v: attempts_max=3
+15.14 | x | P | continue the matura in another school after starting it in one school
+15.15 | d | P | cannot acquire the diploma of completed secondary school | c: does not pass the matura
+16.1 | o | P | takes the matura in the next examination period | c: pupil of a secondary technical school;received at the matura a negative grade in the written examination in LANG (eliminatory), or in two other subjects, the thesis counted as a subject | v: negative_grades_other_subjects=2
+16.2 | o | P | takes the matura in the next examination period | c: pupil of a secondary technical school;received at the matura a negative grade for the thesis (eliminatory), or in two other subjects, the written examination in LANG counted as a subject | v: negative_grades_other_subjects=2
+16.3 | o | P | is sent to a make-up examination in the next regular examination period | c: received a negative grade in one subject that is not eliminatory | v: negative_grades=1
+17.1 | x | SCH | interrupt the matura | c: except where natural disasters, epidemics or other specially justified reasons are declared;PASSIVE | q: Polaganje mature se ne smije...opravdanih razloga
+17.1 | c | MIN | decides on the interruption of the matura | c: natural disasters, epidemics or other specially justified reasons | q: o čemu odluku donosi Ministarstvo
+17.2 | o | MIN | issues special instructions | c: in the exceptional cases of paragraph (1) | r: čl. 17 st. 1
+18 | d | RB | enters into force on the day of its publication in Službene novine Zeničko-dobojskog kantona | v: in_force_days_after_publication=0
+
+@ canton-zenicko-dobojski/pravilnik-o-pracenju-vrednovanju-i-ocjenjivanju-ucenika-po-modularnim-nastavnim-planovima-i-programima
++ made under the earlier Zakon o srednjoj školi (5/04 with amendments); applied under čl. 173 st. (3) of Zakon o srednjoj školi 9/17 until a new rulebook is made
+1 | d | RB | determines the manner and procedure of following, evaluating and grading pupils of secondary technical and related schools and vocational schools working by modular curricula
+2.1 | d | GRA | following, evaluation and grading of achievements, knowledge, skills and competences are done to see the level of the pupils' knowledge, skills and competences
+2.2 | d | GRA | is a part of the educational process by which pupils are continuously encouraged to acquire knowledge, skills and habits conscientiously and actively
+2.3 | d | grade (ocjena) | is one of the indicators of knowledge in mastering the programme and acquiring certain skills and habits
+2.4 | o | TN | grades pupils on the basis of the recommended grading techniques determined by the curriculum | c: PASSIVE
+2.5 | d | GRA | is a continuous and dynamic pedagogical process
+2.6 | o | TN | gives grades, which are public, in class with an explanation, and enters in the class register the date and, next to the grade, the letter of the grading technique
+3.1 | d | grading techniques (tehnike ocjenjivanja) | are prescribed by the curriculum and comprise various procedures of giving value to the results of learning
+3.2 | o | TN | grades pupils three times in every module, with at least two grading techniques | v: grades_per_module=3, techniques_min=2
+3.3 | o | TN | grades only with the grading techniques defined in the teaching programme and the module | c: PASSIVE
+3.4.a | d | oral check of knowledge (usmena provjera znanja) | consists of the teacher's questions and the pupil's oral answer, and suits subjects where verbal expression matters
+3.4.b | o | TN | makes written checks of knowledge in the subjects for which the curriculum provides them | c: PASSIVE | q: Pismena provjera znanja vrši se iz predmeta za koje je to predviđeno nastavnim planom i programom.
+3.4.b | o | TN | turns the points won on a knowledge test into numerical grades by the scale of items 1 to 5 | c: PASSIVE | q: Kod ocjenjivanja znanja učenika testovima...obrascu:
+3.4.b | d | knowledge test (test znanja) | (item 1) 0 to 40% is insufficient (1) | v: percent_min=0, percent_max=40, grade=1 | q: 0 – 40% nedovoljan (1)
+3.4.b | d | knowledge test (test znanja) | (item 2) 41 to 55% is sufficient (2) | v: percent_min=41, percent_max=55, grade=2 | q: 41 – 55% dovoljan (2)
+3.4.b | d | knowledge test (test znanja) | (item 3) 56 to 70% is good (3) | v: percent_min=56, percent_max=70, grade=3 | q: 56 – 70% dobar (3)
+3.4.b | d | knowledge test (test znanja) | (item 4) 71 to 85% is very good (4) | v: percent_min=71, percent_max=85, grade=4 | q: 71 – 85% vrlo dobar (4)
+3.4.b | d | knowledge test (test znanja) | (item 5) 86 to 100% is excellent (5) | v: percent_min=86, percent_max=100, grade=5 | q: 86 – 100% odličan (5)
+3.4.c | o | TN | repeats the written check for all pupils | c: more than half of the pupils received a negative grade in it;PASSIVE | v: fraction_above=1/2
+3.4.d | o | TN | repeats the written check after additional revision and consolidation of the content of the previous check | c: PASSIVE | r: čl. 3 st. 4 tač. c
+3.4.e | o | TN | enters in the pupils' list the result of the previous or the repeated written check, whichever is more favourable to the pupil | c: PASSIVE
+3.4.f | d | grading of group work (ocjenjivanje grupnog rada) | is used to grade either the whole group or an individual within it
+3.4.g | d* | portfolio | is a collection of works the pupil made over a period under the teacher's supervision, and includes: 1. documentation of achievements; 2. self-evaluations; 3. the process of making the works; 4. analyses of the learning experience | q: Portfolio je zbirka...iskustva učenja
+3.4.h | d | portfolio | presents examples of work showing progress or lack of progress in certain fields
+3.4.i | d | test | knowledge tests are used most often | q: Test – najčešće se koriste testovi znanja.
+3.4.i | p | TN | makes knowledge tests | c: teachers who know the methodology of making tests, or the subject-teachers' group | q: Njih mogu sastavljati...stručni aktiv
+3.4.j | d | test of practical skills (test praktičnih vještina) | its grade is proof that the pupil understands and can demonstrate certain skills
+3.4.k | d | work diary (dnevnik rada) | consists of individual notes in which pupils describe their learning experience by modules, and is used for recording the practical teaching of pupils of vocational and technical and related schools
+3.4.l | d* | assignment (zadatak) | checks knowledge acquired in teaching against what pupils can do without the teacher's help, develops thinking and shows the degree of independence, in order to establish: 1. accuracy; 2. an analytical approach (procedure); 3. creativity; 4. keeping to the time; 5. neatness and clarity; 6. the ability to present | q: Zadatkom se vrši...prezentacije
+3.4.m | d | project assignment (projektni zadatak) | is a method by which a pupil or a group solves a problem, which introduces pupils to research and discovery and to written or verbal reporting on it
+4.1 | o | TN | grades achievements, knowledge, skills and competences numerically | c: PASSIVE
+4.2.a | d | grade (ocjena) | excellent is 5 | v: grade=5
+4.2.b | d | grade (ocjena) | very good is 4 | v: grade=4
+4.2.c | d | grade (ocjena) | good is 3 | v: grade=3
+4.2.d | d | grade (ocjena) | sufficient is 2 | v: grade=2
+4.2.e | d | grade (ocjena) | insufficient is 1 | v: grade=1
+4.3 | d | grade (ocjena) | insufficient (1) is not a pass grade | v: grade=1
+4.4 | x | TN | give a pupil a negative grade in a subject or module because of indiscipline or unjustified absence from teaching | c: PASSIVE
+5.1 | p | P | may get the grade excellent (5) | c: mastered the whole content graded;can use the acquired knowledge, skills and competences at the level of a creative relation to what was learnt | v: grade=5
+5.2 | p | P | may get the grade very good (4) | c: mastered the programme to the level of a critical relation and independent application of the acquired knowledge | v: grade=4
+5.3 | p | P | may get the grade good (3) | c: mastered the programme to the level of understanding | v: grade=3
+5.4 | p | P | may get the grade sufficient (2) | c: mastered the programme to the level of recognition and reproduction;manages to reproduce the acquired knowledge with the teacher's help | v: grade=2
+5.5 | p | P | may get the grade insufficient (1) | c: did not meet the criteria and requirements for the grade sufficient (2) | v: grade=1 | r: čl. 5 st. 4
+6.1 | x | TN | grade a pupil by oral checks in more than two subjects in one teaching day | c: PASSIVE | v: count_per_day_max=2
+6.2 | x | TN | have a pupil do more than two written checks provided by the curriculum in one teaching day | c: the text says what the pupil may do | v: count_per_day_max=2
+6.3 | x | TN | have a pupil do more than four written checks provided by the curriculum in one teaching week | c: the text says what the pupil may do | v: count_per_week_max=4
+7.1 | d | P | is graded positively in a subject | c: all its modules are graded positively
+7.2 | o | TN | determines the final grade in a subject from the average of the concluded positive grades of its modules | c: PASSIVE
+7.3.a | o | SCH | determines for regular pupils the final grades of all completed modules and all subjects at the end of the first half-year | c: PASSIVE | v: times_per_year=2
+7.3.b | o | SCH | determines for regular pupils the final grades of all completed modules and all subjects at the end of the teaching or school year | c: PASSIVE | v: times_per_year=2
+7.4 | o | TN | determines the grade in a subject at the half-year from the average of the grades of the completed modules only | c: PASSIVE
+7.5 | o | TN | determines the final grade of a module by the percentage weight of the recommended grading techniques determined by the curriculum | c: PASSIVE
+7.6 | o | TN | determines the grade of the subject at the half-year from the grading techniques carried out in that module | c: the subject has one module;PASSIVE | v: modules=1
+7.7 | o | TN | determines the final grade of the subject at the half-year from the average of the positive grades of the modules completed before | c: the subject has an odd number of modules, three or more;PASSIVE | v: modules_min=3
+7.8 | c | CC | determines the final grade in a subject | c: on the proposal of the subject teacher
+7.9 | o | TN | makes it possible at least twice, during the following modules of the subject in the current school year, to grade again the module graded negatively, with the technique by which the pupil was graded or the one with the greatest weight in that module | c: the pupil was graded negatively in the module | v: attempts_min=2
+7.10 | o | TN | should not (ne treba) lower the criteria of grading in a module, but should (treba) adapt the grading technique to the pupil's abilities
+7.11 | o | TN | makes it possible, during the following modules of the subject in the current school year, to grade the module again, with the technique by which the pupil was graded or the one with the greatest weight in that module | c: the pupil was graded positively in the module;the pupil wishes to improve the grade
+7.12 | o | SCH | organises supplementary teaching, whose time and manner are regulated by the school rules, the yearly work programme and a decision of the teachers' council | c: for pupils who lag behind in mastering the programme and have a negative grade;PASSIVE
+8.1.a | d | GS | an average of 2.00 to 2.49 is sufficient (2) | v: average_min=2.00, average_max=2.49, grade=2
+8.1.b | d | GS | an average of 2.50 to 3.49 is good (3) | v: average_min=2.50, average_max=3.49, grade=3
+8.1.c | d | GS | an average of 3.50 to 4.49 is very good (4) | v: average_min=3.50, average_max=4.49, grade=4
+8.1.d | d | GS | an average of 4.50 to 5.00 is excellent (5) | c: printed 'd0' for 'do' | v: average_min=4.50, average_max=5.00, grade=5
+8.2 | d | GS | is insufficient (1) whatever the average | c: the pupil has one or more negative grades in a subject | v: grade=1, negative_subjects_min=1
+8.3 | o | P | is sent to a make-up examination in the module or modules, held with the technique that has the greatest weight in the module | c: has at the end of the teaching year a negative grade in one or more modules within one or two subjects | v: negative_subjects_min=1, negative_subjects_max=2
+8.4 | o | P | takes at the make-up examination the modules in which the pupil has a negative grade
+8.5 | o | P | is sent to repeat the grade | c: did not get a positive grade at the make-up examination
+8.6 | o | P | is sent to a make-up examination | c: has at the end of the teaching year the grade insufficient (1) in one or two subjects | v: negative_subjects_min=1, negative_subjects_max=2, grade=1
+8.7 | o | P | is sent to repeat the grade | c: has at the end of the teaching year the grade insufficient (1) in three or more subjects | v: negative_subjects_min=3, grade=1
+9.1 | p | pupil or parent (učenik ili roditelj/staratelj) | objects to the final grade
+9.2 | o | pupil or parent (učenik ili roditelj/staratelj) | files the objection with the teachers' council within three days of the announcement of the grade to the pupil | c: PASSIVE | v: deadline_days=3, deadline_from=the announcement of the grade to the pupil
+9.3 | o | TC | decides within three days of the filing of the objection | v: deadline_days=3, deadline_from=the filing of the objection
+9.4 | o | TC | forms a committee that checks the pupil's knowledge within two days | c: the teachers' council upholds the objection;the text does not say from when the two days run | v: deadline_days=2
+9.6 | x | TN | be a member of the examination committee | c: the objection is against that teacher's grade
+9.7 | d | EX | its grade is final | c: the committee formed after an upheld objection | r: čl. 9 st. 4
+10.1 | x | TN | determine a grade in the subject | c: the pupil was not graded in one or more of its modules;PASSIVE
+10.2 | x | SCH | determine general success, the pupil being shown as not graded | c: the pupil was not graded in one or more subjects;PASSIVE
+10.3 | o | P | is sent to take a grade examination in the modules and subjects not graded | c: not graded at the end of the teaching year;for justified reasons (illness, accident and the like)
+10.4 | c | TC | determines the organisation, time limits and manner of the later taking of modules and subjects
+11.1 | p | P | takes the final examination | c: completes all grades successfully
+11.2 | p | P | gets a certificate of a passed module after the completed grade
+12.1 | o | CT | follows and analyses, with the subject teachers, the results achieved in the pupils' progress and the causes of poor success in subjects, and informs the parent or guardian and the professional bodies of the school of it in good time | c: during the teaching year
+12.2 | o | CT | reports in writing to the class council on the modules not passed in the class | c: when the grades of all completed modules and all subjects are concluded
+13.1.a | d | COND | the first grade is exemplary (primjerno) | v: priority_rank=1
+13.1.b | d | COND | the second grade is very good (vrlo dobro) | v: priority_rank=2
+13.1.c | d | COND | the third grade is good (dobro) | v: priority_rank=3
+13.1.d | d | COND | the fourth grade is satisfactory (zadovoljava) | v: priority_rank=4
+13.1.e | d | COND | the fifth grade is bad (loše) | v: priority_rank=5
+13.2.a | o | SCH | determines the conduct grade on the basis of regular attendance and the fulfilment of duties | c: PASSIVE
+13.2.b | o | SCH | determines the conduct grade on the basis of the pupil's behaviour in school | c: PASSIVE
+13.2.c | o | SCH | determines the conduct grade on the basis of behaviour towards school employees | c: PASSIVE
+13.2.d | o | SCH | determines the conduct grade on the basis of behaviour towards property and the surroundings in which the curriculum is carried out | c: PASSIVE
+14.1.a | p | SCH | imposes a reprimand of the class teacher | c: DISC;PASSIVE
+14.1.b | p | SCH | imposes a reprimand of the class council | c: DISC;PASSIVE
+14.1.c | p | SCH | imposes a reprimand of the director | c: DISC;PASSIVE
+14.1.d | p | SCH | imposes a reprimand of the teachers' council | c: DISC;PASSIVE
+14.1.e | p | SCH | imposes expulsion from the school | c: DISC;PASSIVE
+14.2 | d | educational-disciplinary measure (odgojno-disciplinska mjera) | entails a lower conduct grade
+14.3 | d | educational-disciplinary measure (odgojno-disciplinska mjera) | is valid for the school year in which it was imposed | q: Odgojno-disciplinska mjera...izrečena
+14.3 | p | SCH | eases or lifts the measure during the school year | c: PASSIVE | q: a u toku školske godine može se ublažiti ili ukinuti
+15 | d | school rules (pravila škole) | regulate breaches of discipline, the procedure for establishing pupils' disciplinary responsibility, the duration of a measure, its effect on the conduct grade and compensation of material damage
+16 | d | RB | on its entry into force the Rulebook on grading pupils of secondary vocational schools working by modular curricula (10/10, 5/11) ceases to be valid | r: Pravilnik o ocjenjivanju učenika srednjih stručnih škola koje rade po modularnim nastavnim planovima i programima (10/10, 5/11)
+17 | d | RB | enters into force on the day it is adopted, and will be published in Službene novine Zeničko-dobojskog kantona
+
+@ canton-zenicko-dobojski/pravilnik-o-nostrifikaciji-i-ekvivalentnom-prevodjenju
+1 | d | RB | regulates the conditions, manner, procedure and subjects of the nostrification and equivalent translation of certificates, diplomas, attestations, pupils' booklets and other public documents of primary schools issued by competent educational institutions and acquired outside Bosnia and Herzegovina (foreign educational documents)
+2 | d | RB | grammatical expressions marking the male or female gender cover both genders
+3.1 | d | NOS | recognises a document on primary education completed abroad as equal to the corresponding document acquired in the Canton, for continuing education or employment
+3.2 | d | EKV | is the recognition of a document on primary education begun abroad as equal to the corresponding document on completed grades of primary school in the Canton, for continuing education
+3.3 | d | FD | is a certificate, diploma, attestation, pupil's booklet or other public document issued by a competent body that confirms a successfully completed educational programme or part of one
+3.4 | d | equivalent (ekvivalent) | expresses equal value, assessment, force or meaning
+3.5 | d | supplementary examination (dopunski ispit) | is taken by a pupil in subjects not studied or studied to a considerably smaller extent
+3.6 | d | subject and grade examinations (predmetni i razredni ispiti) | are taken by pupils who for illness or other justified reasons did not attend teaching regularly or were not graded in some or all subjects at the end of the teaching year
+4.1 | c | MIN | carries out the nostrification and equivalence of foreign documents on completed primary education or on completed single grades of primary school
+4.2 | p | P | continues a begun grade of primary school on the basis of a confirmation, attestation or other public document on attending the grade abroad | c: with the consent of the Ministry
+5.1 | p | APP | applies for the nostrification or equivalence of foreign educational documents | c: a citizen of Bosnia and Herzegovina, a foreign citizen or a stateless person;has a legal interest;has a registered residence in the Canton (read for all three groups; the text can also be read as asking it only of foreign citizens and stateless persons)
+5.2 | d | legal interest (pravni interes) | is the applicant's intention to work or to continue education | r: čl. 5 st. 1
+6 | o | APP | starts the procedure by an application to the Ministry on form OŠN/E 1 | c: PASSIVE;printed 'iz člana (1) ovog Pravilnika' for čl. 1 | r: čl. 1;Obrazac OŠN/E 1
+7.1 | o | KOM | carries out the nostrification and equivalence of foreign educational documents | q: Nostrifikaciju/ekvivalenciju inostranih obrazovnih isprava obavlja stručna Komisija
+7.1 | c | MR | appoints the commission by a special decision (rješenje) | q: koju imenuje ministar Ministarstva posebnim Rješenjem
+7.2 | o | MR | appoints the commission from the employees of the Ministry for two years | c: PASSIVE | v: period_years=2
+7.3 | d | KOM | consists of a president and two members | v: count=3
+7.4 | o | KOP | convenes the commission and directs its work
+7.5 | p | KOM | works validly | c: the president and at least one member are present | v: count_min=2
+7.6 | o | KOM | keeps minutes at every session
+7.7 | p | KOM | receives a fee for its work | q: Komisiji iz stava (1) ovog člana pripada naknada za rad | r: čl. 7 st. 1
+7.7 | c | MR | determines the fee by a special decision (rješenje) | q: koju utvrđuje ministar posebnim Rješenjem
+8.1.a | o | APP | attaches the original of the educational document
+8.1.b | o | APP | attaches two copies of the translation of the document into one of the official languages of Bosnia and Herzegovina, certified by the signature and seal of an authorised court interpreter | v: count=2
+8.1.c | o | APP | attaches an extract from the register of births
+8.1.d | o | APP | attaches a confirmation of permanent or temporary residence in the Canton
+8.1.e | o | APP | attaches the original payment slip for the costs of the nostrification or equivalence
+8.2 | p | MIN | asks the applicant for the document on the grade or education completed before, documents and data on the content and course of the education abroad and other relevant evidence | c: if it finds it necessary
+9.1 | o | KOM | carries out the procedure within 30 days of receiving a proper application | v: deadline_days=30, deadline_from=receipt of a proper application
+9.2 | p | KOM | applies comparative international grading scales
+9.3 | d | equivalents for subjects (grades V to IX of primary school) | accord with čl. 50 of the primary school law and are part of the decision on nostrification and equivalent translation | r: LAWP čl. 50 | q: Ekvivalenti za nastavne predmete...inostranih obrazovnih isprava
+9.3 | c | MIN | adopts the decision on nostrification and equivalent translation | c: čl. 9 st. (6) says that the minister adopts it | r: čl. 9 st. 6 | q: koje donosi Ministarstvo
+9.4 | o | KOM | takes into account as the equivalent of a grade the success expressed in words, letters, numbers or percentages | c: PASSIVE
+9.5.a | o | KOM | establishes the conditions under which the document was acquired
+9.5.b | o | KOM | establishes a proposal for recognising the period of education
+9.5.c | o | KOM | establishes the proposal of the decision on nostrification or equivalence
+9.5.d | o | KOM | draws up the minutes on the nostrification or equivalence
+9.5.e | o | KOM | sends the proposal of the decision to the minister
+9.6 | c | MR | adopts the decision on the nostrification or equivalence of foreign educational documents
+9.7 | d | DEC | is final in the administrative procedure | q: Rješenje je konačno u upravnom postupku
+9.7 | x | APP | appeal against the decision | c: PASSIVE | q: protiv njega nije dopuštena žalba
+9.7 | p | APP | starts an administrative dispute by an action to the Kantonalni sud u Zenici within 15 days of receiving the decision | c: PASSIVE | v: deadline_days=15, deadline_from=receipt of the decision | q: ali se može pokrenuti upravni spor...ovog Rješenja
+10.1 | o | KOM | answers directly to the minister for its work
+10.2 | o | KOM | is responsible for the accuracy and objectivity of the facts established
+10.3 | o | KOP | is responsible for the timeliness and lawfulness of the commission's work
+10.4 | o | KOP | informs the minister in writing of every failure and irregularity noticed in the work of the commission's members
+11.1 | d | document acquired in an educational institution in Bosnia and Herzegovina | has the same legal force as the corresponding document of the Canton and is not subject to nostrification and equivalence
+11.2 | d | document issued in the former SFRY until 6 April 1992 | has the same legal force as documents of the Canton and is not subject to nostrification or equivalence | c: issued by competent educational institutions | v: issued_until=1992-04-06
+12 | o | MIN | makes the nostrification or equivalence conditional on passing certain supplementary, subject and grade examinations | c: the conditions under which the document was acquired differ from those set for educational institutions in the Canton;PASSIVE | q: Ako se u postupku...razrednih ispita
+12 | c | TC | determines the supplementary, subject and grade examinations | q: koje utvrđuje nastavničko vijeće škole
+13 | o | KOM | takes into account the educational system of the state where the document was acquired, the duration and other conditions of the education, the rights the document gives there and other facts important for the nostrification or equivalence | c: PASSIVE
+14.1 | o | MIN | keeps records and documentation of the procedures of nostrification and equivalence
+14.2 | d | register of decisions (knjiga evidencije Rješenja) | is 28 x 40 cm, hard-bound with numbered pages, kept on form OŠN/E 2 | v: format_cm=28 x 40 | r: Obrazac OŠN/E 2
+15.1 | d | fee for the costs of the procedure (naknada za troškove) | accords with the law on administrative fees and the tariff of the cantonal administrative fees | r: TAX
+15.2 | o | APP | pays into the single account of the cantonal Treasury | c: PASSIVE
+16 | d | RB | enters into force on the day of its publication in Službene novine Zeničko-dobojskog kantona | v: in_force_days_after_publication=0
+
+@ canton-zenicko-dobojski/pravilnik-o-nostrifikaciji-i-ekvivalentnom-prevodjenju-svjedodzbi-i-diploma-srednjih-skola
+1 | d | RB | regulates the conditions, manner, procedure and subjects of the nostrification and equivalent translation of certificates, diplomas, attestations, pupils' booklets and other public documents of secondary schools issued by competent educational institutions and acquired outside Bosnia and Herzegovina (foreign educational documents)
+2 | d | RB | grammatical expressions marking the male or female gender cover both genders
+3.1 | d | NOS | recognises a document on secondary education completed abroad as equal to the corresponding document acquired in the Federation of Bosnia and Herzegovina, for continuing education or employment | q: Nostrifikacijom inostranih obrazovnih isprava o završenom srednjem obrazovanju u inostranstvu … priznaje se ravnopravnost...zaposlenja
+3.1 | c | FMIN | carries out the nostrification of foreign documents on completed secondary education | q: koju obavlja Federalno ministarstvo obrazovanja i nauke
+3.2 | d | EKV | is the recognition of a document on secondary education begun abroad as equal to the corresponding document on completed grades of secondary school in the Canton, for continuing education
+3.3 | d | FD | is a certificate, diploma, attestation, pupil's booklet or other public document issued by a competent body that confirms a successfully completed educational programme or part of one
+3.4 | d | equivalent (ekvivalent) | expresses equal value, assessment, force or meaning
+3.5 | d | supplementary examination (dopunski ispit) | is taken by a pupil in subjects not studied or studied to a considerably smaller extent
+3.6 | d | subject and grade examinations (predmetni i razredni ispiti) | are taken by pupils who for illness or other justified reasons did not attend teaching regularly or were not graded in some or all subjects at the end of the teaching year
+4.1 | c | MIN | carries out the equivalence of foreign documents on completed single grades of secondary school
+4.2 | p | P | continues a begun grade of secondary school on the basis of a confirmation, attestation or other public document on attending the grade abroad | c: with the consent of the Ministry
+5.1 | p | APP | applies for the equivalence of foreign educational documents | c: a citizen of Bosnia and Herzegovina, a foreign citizen or a stateless person;has a legal interest;has a registered residence in the Canton (read for all three groups; the text can also be read as asking it only of foreign citizens and stateless persons)
+5.2 | d | legal interest (pravni interes) | is the applicant's intention to work or to continue education | r: čl. 5 st. 1
+6 | o | APP | starts the procedure by an application to the Ministry on form SŠN/E 1 | c: PASSIVE;printed 'iz člana (1) ovog Pravilnika' for čl. 1 | r: čl. 1;Obrazac SŠN/E 1
+7.1 | o | KOM | carries out the equivalence of foreign educational documents | q: Ekvivalenciju inostranih obrazovnih isprava obavlja stručna Komisija
+7.1 | c | MR | appoints the commission by a special decision (rješenje) | q: koju imenuje ministar Ministarstva posebnim Rješenjem
+7.2 | o | MR | appoints the commission from the employees of the Ministry for two years | c: PASSIVE | v: period_years=2
+7.3 | d | KOM | consists of a president and two members | v: count=3
+7.4 | o | KOP | convenes the commission and directs its work
+7.5 | p | KOM | works validly | c: the president and at least one member are present | v: count_min=2
+7.6 | o | KOM | keeps minutes at every session
+7.7 | p | KOM | receives a fee for its work | q: Komisiji iz stava (1) ovog člana pripada naknada za rad | r: čl. 7 st. 1
+7.7 | c | MR | determines the fee by a special decision (rješenje) | q: koju utvrđuje ministar posebnim Rješenjem
+8.1.a | o | APP | attaches the original of the educational document
+8.1.b | o | APP | attaches two copies of the translation of the document into one of the official languages of Bosnia and Herzegovina, certified by the signature and seal of an authorised court interpreter | v: count=2
+8.1.c | o | APP | attaches an extract from the register of births
+8.1.d | o | APP | attaches a confirmation of permanent or temporary residence in the Canton
+8.1.e | o | APP | attaches the original payment slip for the costs of the equivalence
+8.2 | p | MIN | asks the applicant for the document on the grade or education completed before, documents and data on the content and course of the education abroad and other relevant evidence | c: if it finds it necessary
+9.1 | o | KOM | carries out the procedure within 30 days of receiving a proper application | v: deadline_days=30, deadline_from=receipt of a proper application
+9.2 | p | KOM | applies comparative international grading scales
+9.3 | d | equivalents for subjects of the secondary school | accord with čl. 93 of the secondary school law and are part of the decision on the equivalent translation | r: LAWS čl. 93 | q: Ekvivalenti za nastavne predmete...inostranih obrazovnih isprava
+9.3 | c | MR | adopts the decision on the equivalent translation of foreign educational documents | q: koje donosi ministar Ministarstva
+9.4 | o | KOM | takes into account as the equivalent of a grade the success expressed in words, letters, numbers or percentages | c: PASSIVE
+9.5.a | o | KOM | establishes the conditions under which the document was acquired
+9.5.b | o | KOM | establishes a proposal for recognising the period of education
+9.5.c | o | KOM | establishes the proposal of the decision on equivalence
+9.5.d | o | KOM | draws up the minutes on the equivalence
+9.5.e | o | KOM | sends the proposal of the decision to the minister
+9.6 | c | MR | adopts the decision on the equivalence of foreign educational documents
+9.7 | d | DEC | is final in the administrative procedure | q: Rješenje je konačno u upravnom postupku
+9.7 | x | APP | appeal against the decision | c: PASSIVE | q: protiv njega nije dopuštena žalba
+9.7 | p | APP | starts an administrative dispute by an action to the Kantonalni sud u Zenici within 15 days of receiving the decision | c: PASSIVE | v: deadline_days=15, deadline_from=receipt of the decision | q: ali se može pokrenuti upravni spor...ovog Rješenja
+10.1 | o | KOM | answers directly to the minister for its work
+10.2 | o | KOM | is responsible for the accuracy and objectivity of the facts established
+10.3 | o | KOP | is responsible for the timeliness and lawfulness of the commission's work
+10.4 | o | KOP | informs the minister in writing of every failure and irregularity noticed in the work of the commission's members
+11.1 | d | document acquired in an educational institution in Bosnia and Herzegovina | has the same legal force as the corresponding document of the Canton and is not subject to equivalence
+11.2 | d | document issued in the former SFRY until 6 April 1992 | has the same legal force as documents of the Canton and is not subject to equivalence | c: issued by competent educational institutions | v: issued_until=1992-04-06
+12 | o | MIN | makes the equivalence conditional on passing certain supplementary, subject and grade examinations | c: the conditions under which the document was acquired differ from those set for educational institutions in the Canton;PASSIVE | q: Ako se u postupku...razrednih ispita
+12 | c | TC | determines the supplementary, subject and grade examinations | q: koje utvrđuje nastavničko vijeće škole
+13 | o | KOM | takes into account the educational system of the state where the document was acquired, the duration and other conditions of the education, the rights the document gives there and other facts important for the equivalence | c: PASSIVE
+14.1 | o | MIN | keeps records and documentation of the procedures of equivalence
+14.2 | d | register of decisions (knjiga evidencije izdatih rješenja) | is 28 x 40 cm, hard-bound with numbered pages, kept on form SŠN/E 2 | v: format_cm=28 x 40 | r: Obrazac SŠN/E 2
+15.1 | d | fee for the costs of the procedure (naknada za troškove) | accords with the law on administrative fees and the tariff of the cantonal administrative fees | r: TAX
+15.2 | o | APP | pays into the single account of the cantonal Treasury | c: PASSIVE
+16 | d | RB | enters into force on the day of its publication in Službene novine Zeničko-dobojskog kantona | v: in_force_days_after_publication=0
+
+@ canton-zenicko-dobojski/pravilnik-o-priznavanju-inostranih-obrazovnih-kvalifikacija
++ made under Zakon o visokom obrazovanju 6/09 (repealed); applied under čl. 158 st. (1) of Zakon o visokom obrazovanju 12/22 until the minister's new rulebook is made
+1.1 | d | RB | regulates the conditions, manners, procedure, minimum criteria and bodies for recognising foreign higher education qualifications and periods of study, and all other kinds of education, including prior learning
+1.2 | o | higher education institution (accredited; akreditovana visokoškolska ustanova) | applies this Rulebook | c: in the Canton
+2..a | d | educational document (obrazovna isprava) | is every degree, diploma or other certificate issued by a competent authority that confirms that its holder completed the education in full or in part, or acquired a qualification under the rules of the issuing country
+2..b | d | recognition of a foreign higher education qualification (priznavanje) | is the formal confirmation of the value of a foreign qualification by the competent ministry or an educational institution, for continuing education or access to the labour market
+2..c | d | ACR | is the formal confirmation of the level of education, knowledge, skills and competences of the applicant for access to further studies, which may include recognition of non-formal and informal learning and of short periods of education for mobility
+2..d | d | PRR | is the confirmation of the level of education, knowledge, skills and competences of the holder of a higher education qualification for access to the labour market, that is for employment
+2..e | d | recognition of periods of education (priznavanje perioda obrazovanja) | is the recognition of periods of education abroad with the aim of continuing education in Bosnia and Herzegovina
+2..f | d | evaluation (vrednovanje) | is the part of the recognition procedure that establishes all essential facts on the education acquired abroad, on which the decision on recognition is based
+2..g | d | formal learning (formalno učenje) | is learning in an organised and structured context, in educational institutions and by verified programmes, ending with a public document on the degree or the generally recognised qualification
+2..h | d | non-formal learning (neformalno učenje) | is learning outside the official educational system in a flexibly structured context, aimed at training for work, other social activities and personal development; it leads to no generally recognised public document but may end with a formal check of learning outcomes and a corresponding document
+2..i | d | informal learning (informalno učenje) | is learning that results from everyday activities of work, family and leisure; it is not structured and does not end with a document
+3.1 | d | RB | its aim is to ease international mobility and to improve and ease the recognition of various kinds of education
+3.2.a | p | APP | asks for the recognition in Bosnia and Herzegovina or the Canton of a form of education, or for access to further education | c: PRIN
+3.2.b | x | RA | discriminate in the recognition procedure, which is equal for all, on any real or assumed ground: sex, race, sexual orientation, physical or other disability, marital status, skin colour, language, religion, political or other opinion, national, ethnic or social origin, link with a national community, property, birth, age or other status, or any circumstance not connected with the value of the qualification | c: PRIN;PASSIVE
+3.2.c | o | RA | applies evaluation criteria that are transparent and consistent, securing equal recognition for every applicant | c: PRIN;PASSIVE
+3.2.d | o | RA | makes information on the recognition procedure available to the applicant | c: PRIN;PASSIVE
+3.2.e | o | RA | follows similar procedures and makes a final decision that is always rational and easy to explain to the applicant, although evaluation is individual | c: PRIN;PASSIVE
+3.2.f | o | RA | recognises to the applicant all the rights as in the country where the qualification was acquired | c: PRIN;PASSIVE;compare st. (3): comparable rights, so far as they exist in Bosnia and Herzegovina | r: čl. 3 st. 3
+3.2.g | p | APP | appeals against the decision on recognition | c: PRIN
+3.3 | o | RA | should (treba) evaluate and recognise so that the holder gets comparable formal rights in Bosnia and Herzegovina, so far as they exist and follow from the competences the foreign education confirms | c: formal rights are attached to the qualification or education in the country of origin;PASSIVE
+3.4 | o | RA | applies other principles and rules in line with the recommendations of the CIP, the Council of Europe/UNESCO Convention on the recognition of qualifications concerning higher education in the European region and its accompanying documents, the UNESCO Recommendation of 13 November 1993, the UNESCO Guidelines on non-formal and informal learning and other education regulations | c: PASSIVE | r: Konvencija Vijeća Evrope/UNESCO-a o priznavanju kvalifikacija u visokom obrazovanju u evropskoj regiji (Službeni glasnik BiH – Međunarodni ugovori 16/03)
+4.1 | d | FQ | on education begun or completed abroad, with all other kinds of education that give their holders access to evaluation of the level or competences achieved, is the subject of recognition for further education, employment or use of the qualification
+4.2 | d | qualification exempt from recognition | is a higher education qualification acquired in the former republics of the SFRY before 6 April 1992, or one whose automatic recognition is regulated by special agreements of Bosnia and Herzegovina, the Federation or the Canton with other countries | v: acquired_before=1992-04-06
+4.3 | d | qualification exempt from recognition | its public documents are valid in legal transactions in the whole of Bosnia and Herzegovina under the law on the validity of public documents | r: čl. 4 st. 2;Zakon o važnosti javnih isprava u BiH (Službeni glasnik BiH 23/04)
+5.1 | p | citizens of Bosnia and Herzegovina, foreign citizens, stateless persons, asylum holders (azilanti), persons with refugee status and persons with subsidiary protection | have a foreign qualification recognised
+5.2 | p | person who cannot document the qualification | has the higher education qualification claimed recognised | c: cannot document it for justified reasons and despite persistent efforts
+6 | o | HQ | starts the recognition procedure by a request | c: PASSIVE
+7.1 | o | RA | checks the authenticity of the foreign higher education qualification
+7.2 | o | RA | checks the authenticity directly or through the CIP | c: PASSIVE | r: čl. 7 st. 1
+7.3 | o | APP | pays the money needed for checking the authenticity | c: money is needed for the check
+8.1 | p | MR | decides on the automatic recognition of certain foreign higher education qualifications | c: a justified reason exists
+8.2 | d | justified reason for automatic recognition | may be a bilateral or multilateral international agreement on mutual automatic recognition of higher education qualifications | r: čl. 8 st. 1
+8.3 | o | MR | states in the decision the original name of the qualification, the rights it gives in the country where it was acquired, and all other relevant information on that country's educational and qualification system | r: čl. 8 st. 1
+8.4 | x | RA | conduct the recognition procedure for the qualification | c: after the decision on automatic recognition enters into force;PASSIVE | r: čl. 8 st. 1
+9.1 | c | HEI | conducts the procedure of professional recognition | c: in the Canton | q: Nadležni organi za provođenje...kantona
+9.1 | o | HEI | obtains the recommendation of the CIP beforehand | q: uz obavezu prethodnog...visokog obrazovanja
+9.2 | c | HEI | prescribes by its acts the part of the procedure of professional recognition not prescribed by this Rulebook | c: in line with the principles of this Rulebook
+9.3 | o | HEI | applies the FBiH law on administrative procedure to the procedures of recognition | c: PASSIVE | r: ZUP;čl. 9 st. 1
+9.4 | d | PRR | its procedure also covers qualifications under Directives 2005/36/EC and 2013/55/EU on the recognition of professional qualifications | c: until laws in Bosnia and Herzegovina regulate this field in more detail
+10.1.a | o | APP | attaches the educational document on the foreign higher education, or another document that fully replaces the original or shows the education or title acquired under the rules of the issuing country, in the original or a certified copy | c: DOCR;PASSIVE
+10.1.b | o | APP | attaches a translation of the document into an official language of Bosnia and Herzegovina certified by a court interpreter, or a certified photocopy where the document is in one of those languages | c: DOCR;PASSIVE
+10.1.c | o | APP | attaches the diploma supplement or another document of the institution showing the learning results, the curriculum, or another document describing the content and course of the education | c: DOCR;PASSIVE
+10.1.d | o | APP | attaches a certified copy of the identity card or passport | c: DOCR;PASSIVE
+10.1.e | o | APP | attaches a certified copy of the document showing a change of name or surname | c: DOCR;PASSIVE
+10.1.f | o | APP | attaches consent to the checking of data | c: DOCR;PASSIVE
+10.1.g | o | APP | attaches proof of payment of all costs of the procedure | c: DOCR;PASSIVE;čl. 21 st. (3) frees holders of asylum, refugee status or subsidiary protection from the costs | r: čl. 21 st. 3
+10.2.a | p | APP | attaches other documents showing the learning results, the curriculum, and the content and course of the education | c: DOCR;PASSIVE
+10.2.b | p | APP | attaches a copy of the document on the education completed before | c: DOCR;PASSIVE
+10.3 | p | HEI | asks for documentation not named in paragraphs (1) and (2) | c: the documents will make the procedure faster and more efficient | r: čl. 10 st. 1;čl. 10 st. 2
+10.4 | o | HEI | returns to the applicant the educational document or the document that fully replaces the original | c: after the recognition procedure ends;PASSIVE
+11.1 | d | PRR | its procedure comprises an administrative check, an expert check and a check of authenticity
+11.2 | d | administrative check (administrativna provjera) | establishes whether the request contains all necessary and valid documentation and was filed by an authorised person
+11.3.a | d | expert check (stručna provjera) | establishes information on the educational and qualification system of the country and on the status of the issuing institution, including a national qualifications framework and, where applicable, its link with EQF-LLL and QF-EHEA, the status of the institution and programme, and all other information essential for the evaluation
+11.3.b | d | expert check (stručna provjera) | establishes information on the qualification: its level by its place in the issuing country's qualification system or framework, where applicable its link with the European frameworks, the level by ISCED, the rights it gives where acquired, and whether it can be acquired by evaluating non-formal and informal learning or, in part or whole, at a distance
+11.3.c | d | expert check (stručna provjera) | establishes other information necessary for the evaluation
+11.4 | d | check of authenticity (provjera vjerodostojnosti) | checks whether the public educational document attached was issued by an authorised educational institution to the holder who filed the request
+11.5 | p | HEI | makes the checks by e-mail to one or more official addresses of the issuing institution or by regular post to its official address | c: PASSIVE | r: čl. 11 st. 3;čl. 11 st. 4
+11.6 | o | HEI | asks for the prior recommendation of the CIP in the recognition procedure
+12.1 | o | HEI | should (treba) base the evaluation and recognition on what the applicant knows, understands and can apply | c: PASSIVE
+12.2.a | o | HEI | takes into account the status of the institution where the qualification was acquired | c: PASSIVE
+12.2.b | o | HEI | takes into account the learning results | c: PASSIVE
+12.2.c | o | HEI | takes into account the content of the study programme | c: PASSIVE
+12.2.d | o | HEI | takes into account the quality or accreditation of the study programme | c: PASSIVE
+12.2.e | o | HEI | takes into account the formal rights in the country where the document was acquired | c: PASSIVE
+12.2.f | o | HEI | takes into account the level of the qualification in the country's qualifications framework, if one exists, or the national level descriptors | c: PASSIVE
+12.2.g | o | HEI | takes into account the workload of the study programme | c: PASSIVE
+12.2.h | o | HEI | takes into account the nominal duration of the study | c: PASSIVE
+12.2.i | o | HEI | takes into account the conditions of access to the study programme | c: PASSIVE
+12.2.j | o | HEI | takes into account other information on the education or competences acquired | c: PASSIVE
+12.2.k | o | HEI | takes into account other criteria it finds necessary | c: PASSIVE
+13.1 | o | HEI | recognises the foreign higher education qualification until an essential difference is established that may be an obstacle to its successful evaluation and recognition | c: PASSIVE
+13.2.a | d | DIF | may be that the qualification was issued only for use in the issuing country
+13.2.b | d | DIF | may be that the conditions of access to the study programme differ essentially from those of a study programme in Bosnia and Herzegovina
+13.2.c | d | DIF | may be that the nominal duration of the study programme is essentially shorter, by more than one semester, than that for the same or the most similar qualification in Bosnia and Herzegovina | v: semesters_above=1
+13.2.d | d | DIF | may be that the study programme lacks key elements of the study programme in Bosnia and Herzegovina
+13.2.e | d | DIF | may be another difference the higher education institution finds essential and that may be an obstacle in the evaluation and recognition
+14.1 | o | HEI | decides on the request urgently, at the latest within 60 days of the filing of a proper request | c: PASSIVE | v: deadline_days=60, deadline_from=the filing of a proper request
+14.2 | c | REC | decides on the request by a decision (rješenje)
+14.3 | o | REC | states in the operative part the purpose of the recognition, the original name of the qualification or title, transliterated where it is not written in the Latin alphabet ('alfabet pismo'), and the name of the institution and state where the document was acquired | c: PASSIVE
+14.4 | o | REC | states next to the original name the name in English or one of the official languages of Bosnia and Herzegovina | c: where it serves a purpose;PASSIVE
+14.5 | o | REC | states in the reasoning, besides the content prescribed by the law on administrative procedure, all relevant information on which the decision is based | c: PASSIVE | r: ZUP
+14.6 | p | APP | appeals against the first-instance decision to the senate of the higher education institution as the second-instance body
+15 | o | HQ | uses the title acquired in its original form
+16.1 | c | HEI | conducts the procedure of academic recognition, itself or by its organisational unit where the applicant wishes to continue education, within its enrolment procedure
+16.2 | c | educational institution where the applicant wishes to continue education | recognises a period of higher education abroad that did not lead to a qualification | c: in line with this Rulebook, the education laws and its own acts
+16.3 | c | HEI | prescribes by its acts the part of the procedure of academic recognition not prescribed by this Rulebook | c: in line with the principles of this Rulebook
+16.4 | o | HEI | should (trebaju) make information on the procedure and criteria of recognition publicly available | c: PASSIVE
+16.5 | d | recognition procedures (postupci priznavanja) | are part of the internal quality assurance system of higher education institutions and are subject to external evaluation under the regulations in force
+16.6 | o | HEI | asks for the prior recommendation of the CIP in recognising a foreign higher education qualification, acquired education or competences
+16.7 | o | HEI | grants full recognition of the foreign higher education qualification | c: finds no essential differences
+16.8 | o | HEI | considers alternative forms of recognition: conditional, partial and alternative, in line with the principles of the documents of čl. 3 st. (4) | c: full recognition cannot be granted because of essential differences | r: čl. 3 st. 4
+16.9 | o | RA | applies the principles and positions of the documents of čl. 3 st. (4) in all cases of recognition, especially of education that is not formal learning | c: PASSIVE | r: čl. 3 st. 4
+16.10 | d | DIF | the differences of čl. 13 apply in academic recognition too | r: čl. 13
+16.11 | o | HEI | decides on the request for academic recognition by a decision (rješenje) | c: PASSIVE
+17.1 | o | HEI | keeps electronic records of all procedures of professional and academic recognition carried out and of all decisions on automatic recognition
+17.2 | o | HEI | sends the Ministry once a year a statistical report on the procedures of professional and academic recognition | v: count_per_year=1
+17.3 | o* | HEI | has in the records: a) data on the person given the decision (name and surname, year of birth, sex, citizenship); b) the date and number of the decision on recognition; c) data on the foreign document (original name, name of the institution and country, years of education) | r: čl. 17 st. 1
+17.4 | p | HEI | has other additional elements in the records | r: čl. 17 st. 3
+17.5 | o* | HEI | has in the report: a) data on the foreign document (original name, name of the institution and country); b) data on the person given the decision (name and surname, year of birth, sex, citizenship); c) the date and number of the decision on recognition; d) data on the qualification (title) recognised, or the year of study and the cycle in which the holder was allowed to enrol | r: čl. 17 st. 2
+18..a | o | MIN | keeps the official records of foreign higher education qualifications for which a decision on recognition, continuing education or automatic recognition was made
+18..b | o | MIN | publishes and updates on its website the regulations on the recognition of foreign higher education qualifications
+18..c | o | MIN | coordinates the work of all competent recognition bodies and encourages their cooperation and exchange of information, to improve the procedures
+18..d | o | MIN | cooperates with the CIP and other competent bodies, especially to improve the system of recognition
+18..e | o | MIN | follows international policies in the recognition of foreign higher education qualifications and cooperates with international institutions
+19.1 | p | APP | appeals to the senate of the higher education institution within 15 days of receiving the first-instance decision | c: in professional and academic recognition | v: deadline_days=15, deadline_from=receipt of the decision
+19.2 | o | SEN | decides within 30 days of the filing of the appeal | v: deadline_days=30, deadline_from=the filing of the appeal
+19.3 | x | APP | appeal against the decision of the senate | c: PASSIVE | r: čl. 19 st. 2 | q: Protiv odluke senata...žalba
+19.3 | p | APP | starts an administrative dispute before the competent court in Zenica within 30 days of receiving the decision | c: PASSIVE | v: deadline_days=30, deadline_from=receipt of the decision | q: ali se može pokrenuti...prijema odluke
+20 | c | MIN | supervises the application of this Rulebook
+21.1 | c | HEI | decides on the fee for the costs of academic and professional recognition by a special decision on the price of the procedure
+21.2 | x | HEI | set a fee higher than the real costs of the recognition procedure | r: čl. 21 st. 1
+21.3 | p | APP | is free of the costs of the recognition procedure | c: has the status of an asylum holder, refugee status or subsidiary protection
+22 | o | HEI | completes the cases not finally settled before this Rulebook entered into force under the regulation in force 'at the time of adoption' (u vrijeme donošenja) | c: the text does not say the adoption of what;PASSIVE
+23 | o | HEI | aligns its acts on recognition with this Rulebook or adopts new ones within 60 days of its entry into force | v: deadline_days=60, deadline_from=the entry into force of this Rulebook
+24 | d | RB | enters into force on the eighth day after its publication in Službene novine Zeničko-dobojskog kantona | v: in_force_days_after_publication=8

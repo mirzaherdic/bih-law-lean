@@ -171,6 +171,15 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   `years_less_than_regular`, `days_per_year_min`, `count_per_year_kitchen`, `education_level_min` (a string, 'VI'),
   `deadline_months_before_term_end`, `service_years_above`, `first_day` / `last_day` (the pedagogical year). Two-letter
   items (preschool čl. 3 aa) to an)) are further norms on the article, the item named at the start of `action`.
+- Zeničko-dobojski kanton rulebooks on matura, modular assessment and recognition (MH-3567: 11/26; 9/20; 6/17; two of 5/21; 7/19; text in
+  `scripts/corpus/zdk_school_examinations_norms.txt`) use the MH-175 bodies and the MH-3521 rules for examinations: `examination board (ispitni odbor)` with
+  `(president; …)`, `(deputy president; …)`, `(secretary; …)`, `examination committee (ispitna komisija)` with `(examiner; …)`, `(permanent member; …)`. A limit on
+  a day's checks or examinations is a `prohibition` of more. Nostrification: `recognition commission (Komisija za nostrifikaciju/ekvivalenciju)`, `applicant for
+  recognition (…)`, `decision on recognition (Rješenje)`; higher education (7/19): `recognition authority (…)` for a passive that leaves open who acts, `higher
+  education institution (…)` where the act names it, `essential difference (bitna razlika)`. The act's own principles ('treba da se bazira') carry a condition
+  saying so. Every norm of 6/17 and 7/19 has a last condition naming the repealed law it was made under and the provision that keeps it. Value keys:
+  `periods_max`, `waiting_days_min`, `june_from` / `june_until` (and so on), `deadline_event`, `techniques_min`, `grades_per_module`, `attempts_max`,
+  `negative_subjects_min` / `_max`, `retention_years_min`, `semesters_above`, `issued_until`, `acquired_before`. Leads: `documentation/leads/mh-3567-zdk-matura-recognition.md`.
 - The Zeničko-dobojski kanton University law (MH-745: Zakon o Javnoj ustanovi Univerzitet u Zenici, 1/18 – prečišćeni tekst
   with 10/18, 13/21 and 12/26; Bosnian, Latin) follows the MH-422 and MH-701 University forms with the canton's bodies:
   `University (Univerzitet u Zenici)` and its organs `University (governing board; Upravni odbor)`, `(senate; Senat)`,

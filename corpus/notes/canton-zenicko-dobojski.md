@@ -4,7 +4,7 @@ Notes on single acts (or a few acts) of this legal order. The general rules are 
 for kinds of act in `corpus/conventions/` (health care laws: `corpus/conventions/health.md`; the canton's education laws: `corpus/conventions/education.md`, MH-175; its internal affairs laws: `corpus/conventions/internal-affairs.md`, MH-179). Each section names its
 acts' directories under `corpus/`.
 
-Parts of this file: the social protection law and the law on supplementary rights of veterans: `corpus/notes/canton-zenicko-dobojski--social-protection.md`.
+Parts of this file: the social protection law and the law on supplementary rights of veterans: `corpus/notes/canton-zenicko-dobojski--social-protection.md`; rulebooks on education: `corpus/notes/canton-zenicko-dobojski--education.md`.
 
 ## Health care laws (MH-177)
 

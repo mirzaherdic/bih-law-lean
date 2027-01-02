@@ -68,7 +68,7 @@ Amendment regression: MH-3022 (done, no candidate). Rest of the searches: MH-302
 | `canton-zenicko-dobojski/zakon-o-srednjoj-skoli` | 9/17 | 959 | 4 / 1 / 1 | `semantic` |
 | `canton-zenicko-dobojski/zakon-o-visokom-obrazovanju` | 12/22, 15/24 – autentično tumačenje, 5/25, 12/26, 19/26 | 894 | 9 / 0 / 3 | `joint_compliance` |
 
-Amendment regression: MH-3022 (done, no candidate). Rest of the searches: MH-3025. Surveyed in MH-3011: no cantonal law on recognition, education inspection or textbooks found, recognition by rulebooks; ingest MH-3204 (standards, staff: done; norms MH-3571, MH-3572), MH-3205 (19 rulebooks on pupils and recognition ingested; norms MH-3566 to MH-3570), MH-3206 (21 bylaws on adult, higher and preschool education ingested; norms MH-3718 to MH-3722).
+Amendment regression: MH-3022 (done, no candidate). Rest of the searches: MH-3025. Surveyed in MH-3011: no cantonal law on recognition, education inspection or textbooks found, recognition by rulebooks; ingest MH-3204 (standards, staff: done; norms MH-3571, MH-3572), MH-3205 (19 rulebooks on pupils and recognition ingested; norms MH-3566, MH-3567 (done; candidates MH-3871), MH-3568 to MH-3570), MH-3206 (21 bylaws on adult, higher and preschool education ingested; norms MH-3718 to MH-3722).
 
 ### Bosansko-podrinjski kanton
 

@@ -172,7 +172,7 @@ ACTS = {
 CHECK = (
     "Amendment check (2027-01-01): the text of every issue of Službene novine ZDK from 2014 to 29/2026 on zdk.ba (each has a text "
     "layer but for some pages) was searched for amendments, repeals and successors by the words of the title; found: {found}.")
-LAWS = ("The implementing rules made before the law in force apply where they do not conflict with it until new ones are made: "
+LAWS = ("The rules in force before are applied until the new implementing rules are made: "
         "Zakon o srednjoj školi 9/17, čl. 173 st. (3).")
 # per act: (what the amendment check found beyond the act itself, the notes)
 NOTES = {

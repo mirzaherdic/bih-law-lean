@@ -1,0 +1,18 @@
+# Notes on single acts: Zeničko-dobojski kanton: rulebooks on education
+
+Part of `corpus/notes/canton-zenicko-dobojski.md`, which names the other parts.
+
+## Matura, modular assessment and recognition of certificates: norms (MH-3567)
+
+Six rulebooks: matura in the gymnasium (11/26) and by modular curricula (9/20), modular assessment (6/17), nostrification of primary and of secondary
+school documents (both 5/21), recognition of higher education qualifications (7/19). `scripts/corpus/zdk_school_examinations_norms.py` writes the norms
+from its `.txt` file; run it again after a rebuild. The forms (OŠN/E, SŠN/E) are not in the corpus.
+
+- **Kept from earlier laws.** 6/17 was made under the law of 5/04 and is applied under čl. 173 st. (3) of 9/17, which sets no condition that it agree with
+  the law. 7/19 was made under 6/09 and is applied under čl. 158 st. (1) of 12/22.
+- **References as printed.** Čl. 6 st. (4) of 9/20 refers to its own paragraph (read as st. (3)); čl. 6 of both 5/21 rulebooks says 'iz člana (1)' for čl. 1.
+- **Empty paragraph.** Čl. 9 of 6/17 prints '(5)' without text: a `no_norm` record.
+- **Read two ways.** Čl. 5 st. (1) of both 5/21 rulebooks: 'ako imaju pravni interes i prijavljeno mjesto boravka' may qualify all three groups or only the
+  foreign citizens and stateless persons. The norm takes the first reading and says so.
+- **Secondary school documents.** Čl. 3 st. (1) gives the nostrification of completed secondary education to the Federal Ministry; the canton's Ministry only
+  does the equivalence of single grades (čl. 4).
