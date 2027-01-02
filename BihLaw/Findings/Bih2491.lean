@@ -55,12 +55,12 @@ structure Payment where
   reservePurpose : Bool
 
 /-- SBK čl. 13 st. 3 (quoted above). Conditions: the fiscal year 2026; a purpose of the reserve; within 150.950 KM. Allows: approval by the
-minister alone. -/
+minister alone. The amount is that of 9/26, in force on 30. 7. 2026; from 6. 1. 2026 it was 297.000,00 KM (1/26). Date corrected in MH-2294. -/
 def sbk : Norm Payment Approver :=
   { source := { jurisdiction := .canton "Srednjobosanski", rank := .law,
                 act := "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
                 gazette := "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26", article := "čl. 13 st. 3" }
-    enacted := 20260106
+    enacted := 20260730
     scope := fun p => p.fiscalYear = 2026 ∧ p.reservePurpose = true ∧ p.approvedBefore + p.amount ≤ 150950
     deontic := .permission fun _ a => a = .ministerOfFinance }
 

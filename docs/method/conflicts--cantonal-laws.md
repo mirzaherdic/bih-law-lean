@@ -12,6 +12,11 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A cantonal law on the execution of the budget against the FBiH Zakon o radu** (MH-2704, BIH-2495, proved twice, left a `candidate`): čl. 1 gives way to a 'drugi zakon'. BIH-1320 keeps a cantonal *general labour law* out of it, not
   a cantonal special law. Whether a budget law that withholds the calculation of a salary 'drugačije određuje' its payment is open: prove the pair as settled if it does, as a control.
 
+- **Yearly cantonal laws on the execution of the budget against the FBiH laws on budgets and debt** (MH-2294, each proved twice, left `candidate`s). No words decide any of the three; prove both readings:
+  - a list of offices applied 'shodno' (budgets law čl. 61, 66) in a canton without one of them (BIH-2491: no deputy prime ministers): the list shrinks, or the canton fills the place. Where the canton has all of them the list stands (BIH-1588, certified);
+  - a cantonal permission 'u okvirima ukupnih ograničenja' of the very federal law it would break (BIH-2493): one of its ceilings, or all;
+  - a paragraph that opens with 'Izuzetno', speaks of the economic codes and is silent on the 10% of st. 1 (BIH-2494): it lifts the ceiling too, or only the limits on codes. That 'obim' (čl. 59 st. 2) does not lift the ceiling is read as in BIH-2479.
+
 - **A special cantonal law that waives the public notice for hiring** (Kanton Sarajevo school law čl. 99 st. 9 against Zakon o radu čl. 20a; MH-3828, BIH-4555, proved twice): the same question of čl. 1, and here the cantonal law plainly
   determines otherwise. Prove both; the finding stays a `candidate`. A decree that waives it is no 'drugi zakon' (BIH-0050, 1470).
 

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2294 · Cross-check of BIH-2491, 2493 and 2494: each proved twice, all three stay candidates (open readings of 'shodno', 'ukupna ograničenja' and čl. 15 st. 5)
 - 2027-01-02 · MH-2288 · BIH-2475 (Srednjobosanski kanton police pay base of 500 KM from 1 July 2026 above the 90% cap of 486 KM) proved once, on the open term of BIH-2412; cross-check MH-4012
 - 2027-01-02 · MH-2862 · BIH-3027, 3029, 3030, 3034 (registers of the Agency for identification documents) proved once, still candidates; BIH-3028 rejected (two acts can stand together)
 - 2027-01-02 · MH-2297 · Cross-check certifies BIH-2499 (carry-over of appropriations below 500.000 KM in Bosansko-podrinjski kanton), BIH-2501 and BIH-2503 (first operational plans due before the law was in force)
