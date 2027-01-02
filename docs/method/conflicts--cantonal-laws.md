@@ -120,6 +120,10 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A canton stricter than a framework law's exception** (police in a university to prevent an offence, state law čl. 23 st. 3 against Unsko-sanski kanton čl. 9; MH-3215, BIH-3985, proved once): 'mogu se preduzeti' may give a power or only end the framework's own ban.
   Prove both. For a witness in which no offence is 'u toku', take one punished with less than three years of prison: FBiH Krivični zakon čl. 339 and 28 punish the preparation and attempt of the others.
 
+- **Brčko against the state framework law on higher education** (MH-3552, BIH-4087 to 4090, proved once): framework čl. 63 does not name the District; the duty to conform is Statut čl. 1 st. 4, which settles no pair. Three questions no words decide, so prove both
+  readings: a law that adds a condition to 'može biti izabran' (čl. 18 st. 2); an approval added where the senate adopts general acts 'u skladu sa zakonom' (čl. 16 st. 2; look for an item without these words, as the one on curricula); the programme of
+  a subject against the 'nastavni planovi i programi' of a study. A founding commission's first acts (District čl. 27 st. 2) are an `Exception`.
+
 - **An item in a list of a board's powers against a federal ban on the act** ('odlučuje o korištenju zajmova i kredita', Zenica Institute čl. 20 tač. p, FBiH debt law 45/25 čl. 14 st. 1; MH-3124, BIH-2008, proved twice): the item may allow the act, or only say which
   body decides where the law allows it. No words decide. Prove both; the finding stays a `candidate`. A federal clause on collisions (čl. 14 st. 3) names the law to apply and does not settle a pair with a cantonal law.
 
