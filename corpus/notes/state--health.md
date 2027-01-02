@@ -23,3 +23,19 @@ Part of `corpus/notes/state.md`, which names the other parts.
   - decisions that widen the List, and so the crimes, in force months before they were published (6/26, 56/26, 58/26): BiH Constitution and ECHR art. 7, and the rules on publication of regulations;
   - law čl. 79 st. 2 (table I substances may be handed over) and st. 5 (which paragraphs need the decision); law čl. 80 st. 2 (committee of five named bodies) with 28/12 čl. 11 to 17;
   - 28/12 čl. 3 names the places of storage by court order, law čl. 81 leaves the place to the rulebook.
+
+## The biomedicine convention with the protocols on research and cloning (MH-3314)
+
+`state/konvencija-o-ljudskim-pravima-i-biomedicini` (the Convention), `state/dodatni-protokol-uz-konvenciju-o-ljudskim-pravima-i-biomedicini-koji-se-odnosi-na-biomedicinska-istrazivanja` (the research protocol), `state/dodatni-protokol-uz-konvenciju-o-ljudskim-pravima-i-biomedicini-o-zabrani-kloniranja-ljudskih-bica` (the cloning protocol). Norm conventions: `corpus/conventions/human-rights.md`.
+
+- **Extracted**: Convention čl. 1-28 (46 norms), research protocol čl. 1-34 and the Dodatak (119), cloning protocol čl. 1-3 (4). The final clauses and dealings with the Council of Europe have no norms (`norms_partial`).
+- **In force for BiH**: the Convention since 1. 9. 2007; the cloning protocol since 1. 10. 2015 by reckoning; **the day of the research protocol was not found**: settle it before a finding rests on it. The norms do not repeat this as a condition.
+- **The Bosnian print of the research protocol departs from the English text** (compared in MH-3314 with the copies of the University of Oslo, jus.uio.no, and the University of Minnesota, hrlibrary.umn.edu; rm.coe.int refuses automated requests). The authentic texts are the English and French ones. Never build a finding on one of these:
+  - čl. 18 st. 1 ii drops the 'not': research of comparable effectiveness cannot be carried out on women who are *not* pregnant;
+  - čl. 15 st. 2 leaves out condition v (the person does not object), which the English lists and Convention čl. 17 st. 2 requires;
+  - čl. 17 'u najboljem slučaju' (at best) stands for 'at the most';
+  - čl. 6 st. 2 cites 'članu 15, paragraf 22, stav ii' for Article 15 paragraph 2, sub-paragraph ii;
+  - čl. 9 st. 2 'će dovesti do' stands for 'shall draw on'; čl. 12 'članove porodice koji ovise o nekome' for 'dependent persons'; čl. 13 st. 2 vii leaves out the research results;
+  - Dodatak iv 'na bilo kojem jeziku' stands for 'in lay language', xii 'pribavljanje' for 'provision'.
+- The English text of the Convention and of the cloning protocol was not read.
+- The search for candidates is MH-3315. The domestic laws to compare that had no norms when this was written: FBiH laws on transplantation and on patients' rights, RS law on transplantation of organs.
