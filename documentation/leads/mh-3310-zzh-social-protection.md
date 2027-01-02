@@ -99,3 +99,10 @@ a cross-check of these findings). For the other pairs with 60/23, also of other 
   Not checked against the gazette, nor for amendments; a new law was before the Parliament in 2025.
 - The ingest is MH-3969. **The same question** for an adult in BIH-4415 (Kanton 10), and, since čl. 3 names no age, for the children of BIH-2132 and BIH-4328, whose witnesses have no other ground by assumption.
 - **BIH-4415** was proved a second time in MH-3972 and waits for that law too (the adult and the child).
+
+## Certifying (MH-3790)
+
+- **BIH-4467**: rejected. Čl. 161 and 164 st. 2 part the month for which an amount is due from the day it is paid, so a beneficiary who moved abroad in between is a case of čl. 156 st. 2.
+- **BIH-4468**: proved once, for a place in an institution (the permanent cash support needs residence in both laws).
+- **BIH-4471**: proved once, on the readings of BIH-4411 and BIH-4305; the three get one answer.
+- **Seen, not recorded**: Posavina Zakon o socijalnoj zaštiti čl. 11 st. 2 has the words of čl. 7 st. 4, and Kanton 10 čl. 15 st. 2 and 88 st. 2 speak of foreigners outright. Neither was compared with 36/99 čl. 7 st. 4 here.

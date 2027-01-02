@@ -75,6 +75,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     MH-1988, BIH-2788, rejected). An inference where no transitional rule speaks: prove the rule with new documents only as a control.
   - **Two words for money in one act** ('prihod' in a definition, 'finansijska korist' in the rule; Kanton Sarajevo law on public gatherings čl. 32, 34; MH-3664, BIH-4158, rejected): a saving is a benefit without income, so the rule has cases, where the
     definition itself leaves room for economic interests. An inference: prove the two words as one as a control.
+  - **Two conditions on one fact that belong to two times** ('korisnicima sa prebivalištem u inozemstvu' where the beneficiary is by definition resident in the canton; MH-3790, BIH-4467, rejected): look whether the act parts the
+    times (amounts paid in arrears, or withheld and paid later). Then the rule has cases. An inference: prove both conditions on one day as a control.
   - **A rule that takes over another article's conditions and adds its own** ('ispunjava uvjete propisane članom 6. …, a koji je zaključio ugovor o radu'; MH-2677, BIH-2749, 2750; MH-2047, BIH-2930; rejected): a general condition taken
     over ('da nije u radnom odnosu') is read beside the special one of the same sentence, as meant for other cases, where the act elsewhere assumes the special one is met. An inference: say so, and prove the literal reading as a control.
   - **'Korisnik prava' in a rule on someone who has lost the right** (13/25 čl. 22, 23 st. 1; MH-3067, BIH-2583, rejected): whoever was given the right by a decision, where the rule itself says that the right does not belong to this

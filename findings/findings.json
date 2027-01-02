@@ -246162,7 +246162,7 @@
     "title": "Payments to civilian war victims' beneficiaries 'resident abroad', West Herzegovina Canton: made by the Ministry (Zakon o socijalnoj zaštiti čl. 156 st. 2), but a beneficiary is by definition resident in the canton (čl. 132 st. 1)",
     "kind": "dead_rule",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -246191,7 +246191,12 @@
       "rule_norm": 1,
       "condition": "korisnicima sa prebivalištem u inozemstvu",
       "why_unsatisfiable": "'Korisnik' is a person with residence in the canton (čl. 132 st. 1), and a person has one residence; residence abroad excludes it."
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4467",
+      "theorem": "BihLaw.Findings.Bih4467.live"
+    },
+    "rejected_reason": "Proved in Lean (MH-3790): BihLaw.Findings.Bih4467.live (¬ DeadRule): the rule has cases. The two conditions of residence belong to two times. Čl. 132 st. 1 says who has the right, for the month for which an amount is due; čl. 156 st. 2 says who pays, by where the person lives when it is paid. The law itself parts the two: the amounts are paid monthly in arrears (čl. 161), and the half withheld during custody is paid to the beneficiary after the proceedings (čl. 164 st. 2). So a victim of war who lived in the canton in March, moved abroad and is paid in April is a beneficiary with residence abroad, and the Ministry pays. This is an inference, no clause says it. On the other reading, both conditions on the day of payment and the proviso of čl. 132 st. 1 ('ako ovim Zakonom nije drukčije uređeno') left out, the rule would be dead (dead_if_same_day); if čl. 156 st. 2 is itself such a different provision it has cases even then (live_if_proviso). What remains is poor drafting: the law does not say whether a beneficiary who moves abroad keeps the right for the months after."
   },
   {
     "id": "BIH-4468",
@@ -246229,9 +246234,21 @@
         "quote": "Propisima kantona može se proširiti krug korisnika socijalne zaštite iz stava 1. ovog člana"
       }
     ],
-    "explanation": "Who: a foreigner passing through who is stranded without means and asks the centre for the permanent cash support or a place in an institution, rights both laws name (čl. 19 of each). The cantonal law lets everyone outside st. 1 and 2 exercise them for a time; the federal law denies its rights to everyone who is not a citizen. Cantonal st. 2 (refugees registered in the canton) and st. 3 (foreigners with permanent residence) meet the same federal ban; treaties and the state laws on foreigners and asylum may give refugees and some foreigners more, so the witness is none of them. Main doubt: federal čl. 12 st. 2 lets cantons widen the circle of beneficiaries and čl. 19 st. 3 add rights; if that covers foreigners, nothing collides. Against it: čl. 12 st. 2 speaks of the groups of st. 1 (kinds of need), and čl. 7 st. 4, written by a later amendment, has no reservation for the cantons. The one-off cash support is a cantonal item and is left out of the witness. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (čl. 8). That names the norm to apply but does not settle a pair across legal orders. Texts: 36/99 as amended by the project (the 1999 register page has no diacritics; they were restored); the cantonal law consolidated by the project from the gazette.",
+    "explanation": "Who: a foreigner passing through who is stranded, old and unable to care for themselves, and for whom a place in an institution is asked, a right both laws name (čl. 19 of each) and describe alike (cantonal čl. 70 st. 1, federal čl. 41). The cantonal law lets everyone outside st. 1 and 2 exercise them for a time; the federal law denies its rights to everyone who is not a citizen. Cantonal st. 2 (refugees registered in the canton) and st. 3 (foreigners with permanent residence) meet the same federal ban; treaties and the state laws on foreigners and asylum may give refugees and some foreigners more, so the witness is none of them. Main doubt: federal čl. 12 st. 2 lets cantons widen the circle of beneficiaries and čl. 19 st. 3 add rights; if that covers foreigners, nothing collides. Against it: čl. 12 st. 2 speaks of the groups of st. 1 (kinds of need), and čl. 7 st. 4, written by a later amendment, has no reservation for the cantons. The one-off cash support is a cantonal item and is left out of the witness. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (čl. 8). That names the norm to apply but does not settle a pair across legal orders. Texts: 36/99 as amended by the project (the 1999 register page has no diacritics; they were restored); the cantonal law consolidated by the project from the gazette. Proved once in MH-3790 (Bih4468.conflict), if the centre finds that the life circumstances require it (an open term of the cantonal čl. 7 st. 4). The right is the place in an institution: the permanent cash support is tied to residence in both laws (čl. 22 st. 2 of each), which the witness does not have. The cantonal conditions of čl. 70 st. 2 with čl. 23 (over 65) and the bar of čl. 8 st. 1 are in the norm; the centre where the person happens to be decides (čl. 119 st. 3). Three readings carry the proof, all inferences, each with its opposite as a control: (1) the place is one right, established by the federal law and regulated more closely by the canton (no_collision_if_separate_right); (2) federal čl. 12 st. 2 adds kinds of need and does not lift the ban of čl. 7 st. 4 (no_collision_if_circle_may_be_widened); (3) the cantonal čl. 7 st. 4 reaches foreigners, since it leaves out only the persons of st. 1 and 2; its st. 3, which gives settled foreigners the rights set by this law, the federal law and treaties, is a sign that foreigners were thought of apart (no_collision_if_only_citizens). No clause decides any of them. The state laws on foreigners and on asylum and the treaties were not compared; the witness is assumed to have no such right from them.",
     "found_in": "MH-3310",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4468",
+      "theorem": "BihLaw.Findings.Bih4468.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "ako to zahtjevaju životne okolnosti u kojima se našla",
+        "article": "čl. 7 st. 4",
+        "decided_by": "the centre for social work, on appeal the Ministry, under court review",
+        "why": "the law gives no criteria for which circumstances require it"
+      }
+    ]
   },
   {
     "id": "BIH-4469",
@@ -246407,9 +246424,13 @@
         "quote": "uvjeti i postupak za sticanje tih prava i njihovo korištenje, ukoliko to nije uređeno ovim zakonom"
       }
     ],
-    "explanation": "Who: an institution in the canton that must discharge a resident because their condition has changed. The cantonal law wants the centre told no later than three months before the discharge, the federal law not earlier than two months before: no day meets both. Main doubt: 'najviše' in the federal text may be a slip for 'najmanje' (the purpose, time to find another place, asks for a minimum). Read so, a notice three months ahead honours both and nothing collides; the published words say 'najviše', and the 1999 text comes from the Government's register page, not from a gazette page. Two notices, one early and one within the two months, would honour both only if the duty is to notify at some time rather than at the time named; prove that reading as a control. Discharge contrary to these articles is fined in both laws (čl. 195 st. 1; 36/99 čl. 98 st. 1). Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (čl. 8). That names the norm to apply but does not settle a pair across legal orders. Texts: 36/99 as amended by the project (the 1999 register page has no diacritics; they were restored); the cantonal law consolidated by the project from the gazette. A retyped Croatian copy of the 1999 law (the PDF of the municipality Centar Sarajevo, read in MH-3742) has 'najviše dva mjeseca' too, so the word is no error of the one page the corpus text comes from; whether the law itself has a slip it does not say, and no page of the gazette 36/99 was found.",
+    "explanation": "Who: an institution in the canton that must discharge a resident because their condition has changed. The cantonal law wants the centre told no later than three months before the discharge, the federal law not earlier than two months before: no day meets both. Main doubt: 'najviše' in the federal text may be a slip for 'najmanje' (the purpose, time to find another place, asks for a minimum). Read so, a notice three months ahead honours both and nothing collides; the published words say 'najviše', and the 1999 text comes from the Government's register page, not from a gazette page. Two notices, one early and one within the two months, would honour both only if the duty is to notify at some time rather than at the time named; prove that reading as a control. Discharge contrary to these articles is fined in both laws (čl. 195 st. 1; 36/99 čl. 98 st. 1). Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (čl. 8). That names the norm to apply but does not settle a pair across legal orders. Texts: 36/99 as amended by the project (the 1999 register page has no diacritics; they were restored); the cantonal law consolidated by the project from the gazette. A retyped Croatian copy of the 1999 law (the PDF of the municipality Centar Sarajevo, read in MH-3742) has 'najviše dva mjeseca' too, so the word is no error of the one page the corpus text comes from; whether the law itself has a slip it does not say, and no page of the gazette 36/99 was found. Proved once in MH-3790 (Bih4471.conflict), on the two readings taken for BIH-4411 and BIH-4305: 'najviše' as printed, and one notice with one date. No words decide either. Nothing collides if 'najviše' is a slip for 'najmanje' or only limits how early the institution can be required to give notice (no_collision_if_at_least), or if any letter within the window is enough (no_collision_if_any_letter_counts). The cantonal article asks for a changed condition and ('i') missing conditions for treatment, the federal one for either ('ili'); the witness has both. Stays a candidate, also after a cross-check, with one answer for BIH-4305, 4411 and 4471.",
     "found_in": "MH-3310",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4471",
+      "theorem": "BihLaw.Findings.Bih4471.conflict"
+    }
   },
   {
     "id": "BIH-4472",
