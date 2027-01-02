@@ -25,6 +25,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | School rulebooks: assessment, special needs, matura, enrolment (MH-3195) | `notes/canton-10.md` |
 | Adult education rulebooks (MH-3526) | `notes/canton-10.md` |
 | Health insurance law and pharmacy rulebooks (MH-3388) | `notes/canton-10.md` |
+| Accreditation, diplomas, recognition fee and professional exams (MH-3527) | `notes/canton-10.md` |
 | Social protection and maternity acts (MH-3053) | `notes/canton-10--social-protection.md` |
 | Employment mediation, child and maternity allowances, health insurance of the uninsured (MH-3302) | `notes/canton-10--social-protection.md` |
 | Bylaws under the social protection law: training, centres, homes, fees, public call (MH-3304) | `notes/canton-10--social-protection.md` |

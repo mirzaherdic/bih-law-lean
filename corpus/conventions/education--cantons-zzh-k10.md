@@ -227,3 +227,10 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   `examination committee (ispitno povjerenstvo)` with `(examiner; ispitivač)` and `(president; …)`; at the matura `examination board (ispitni odbor)` and `examination committee (ispitna komisija)`. A composition the council
   must appoint is its `obligation`. Addressees added: `teacher (mentor; nastavnik mentor)`, `pupil (secondary school athlete; učenik športaš)`, `matura examination (matura)`, `final examination (završni ispit)`. Value keys:
   `count_per_half_year_min`, `deadline_teaching_days_before`, `attempts_min`, `fee_hours`, `grade_reduction`, `questions_per_slip`, `minutes_above`, `minutes_max_short`. Leads: `documentation/leads/mh-3521-k10-school-examinations.md`.
+- The Kanton 10 rulebooks on accreditation, diplomas, the recognition fee and professional exams (MH-3527: 2/13, 1/10, 5/09 with 4/21, 5/10 (two), 2/09; text in
+  `scripts/corpus/hbz_education_bylaws_norms.txt`) use the MH-229 and MH-827 addressees, the MH-3513 forms for accreditation (`accreditation commission (povjerenstvo stručnjaka)`) and:
+  `trainee (vježbenik)`, `mentor (mentor)`, `examination committee (stručno ispitno povjerenstvo)` with `; president`, `; examiner in methodology`, `; ministry's representative, …` and `; administrative
+  secretary`, `candidate for the professional examination (kandidat)`, `professional examination (stručni ispit)`. The two exam rulebooks share their wording, so their norms have the same words where the texts agree. A
+  document to enclose, an item of a diploma or a topic of the preparation is named in one norm with a `covered` record. Where a rulebook has another number than the law, a condition says what the law has. Value keys:
+  `count_academic` / `_international` / `_business` / `_students` (a commission's members), `count_min_per_group`, `period_teaching_years_min`, `service_years`, `hours`, `deadline_year`, `in_force_days_after_adoption`.
+  Leads: `documentation/leads/mh-3527-k10-education-rulebooks.md`.

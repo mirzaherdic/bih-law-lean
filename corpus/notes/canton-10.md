@@ -344,3 +344,19 @@ Value keys and addressees: `corpus/conventions/health.md`, MH-3388.
   rulebook allows more than two shifts in čl. 2 and one or two in čl. 5 st. 3; čl. 4 asks for availability on all days of the week, čl. 5 st. 1 for work from Monday to Saturday.
 - **Federal rulebook.** The 'federalni Pravilnik' of čl. 9 and 10 st. 3 of the pharmacy rulebook is in the corpus under its Bosnian title ('apotekarske djelatnosti').
 - **Form of the register (Prilog 1).** It has no norms of its own: it repeats the data of čl. 2 st. 1 as fields, and the norm on čl. 2 st. 2 names it.
+
+## Accreditation, diplomas, recognition fee and professional exams (MH-3527)
+
+Acts: `canton-10/pravilnik-o-postupku-akreditacije-visokoskolskih-ustanova-i-studijskih-programa` (2/13),
+`canton-10/pravilnik-o-formi-i-sadrzaju-diplome-i-dodatka-diplomi` (1/10),
+`canton-10/pravilnik-o-visini-naknade-za-troskove-postupka-nostrifikacije-i-ekvivalencije-stranih-obrazovnih-isprava` (5/09, 4/21),
+`canton-10/pravilnik-o-nacinu-i-uvjetima-polaganja-strucnog-ispita-odgojitelja-i-strucnih-suradnika-u-djecjem-vrticu` (5/10),
+`canton-10/pravilnik-o-polaganju-ispita-za-stjecanje-dopunskog-pedagosko-psiholoskog-obrazovanja` (5/10),
+`canton-10/pravilnik-o-polaganju-strucnog-ispita-nastavnika-i-strucnih-suradnika-u-skolama` (2/09)
+
+- **Norms**: 78, 30, 11, 68, 7 and 100, every paragraph and item read; change them in `scripts/corpus/hbz_education_bylaws_norms.txt`.
+- **Citing accreditation čl. 4.** Its paragraphs are printed (1), (1), (2), (1): the second and third '(1)' have no `st.` form, their norms sit on `čl. 4` with a condition. Čl. 19 starts at st. (2).
+- **Preschool exam.** Čl. 8, 13 and 15 speak of a school and čl. 22 of teachers, words of the school rulebook 2/09; conditions say so. Čl. 15 does not say which school's director presides.
+- **School exam čl. 16** cites itself; čl. 15 is read.
+- **In force on adoption**, before publication: 5/10 (21. 5. 2010, published 18. 6.) and 2/09 (5. 2. 2009, published 20. 2.); 5/09 was adopted and published on the same day, 4/21 on 2. 3. and 20. 5. 2021.
+- **Forms SI-1 to SI-5** of both exam rulebooks are not in the text.

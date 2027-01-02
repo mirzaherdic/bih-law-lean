@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3527 · Extracted the norms of six Kanton 10 rulebooks on accreditation, diplomas, the recognition fee and professional exams (294 norms, full coverage); search filed as MH-3861
 - 2027-01-02 · MH-3563 · Norms of the Unsko-sanski kanton law on student standard (8/18, 19/25; 453) and rulebook on pupils' homes (3/18; 53), every paragraph and item read; leads in `documentation/leads/mh-3563-usk-student-standard.md` (first: 20 against 15 years of insurance, čl. 59 c vs FBiH labour law čl. 94 c); search MH-3867
 - 2027-01-02 · MH-3561 · Extracted the norms of the six Tuzlanski kanton acts on school directors and school boards (criteria 11/14, early dismissal 2/21, decrees 6/21; primary and secondary): 520 norms, coverage complete; the candidate search is filed as MH-3864.
 - 2027-01-02 · MH-3526 · Extracted the norms of five Kanton 10 rulebooks on adult education (3/22: standards, records, duration, public documents; 4/22: public documents): 239 norms, every paragraph and item read; leads in documentation/leads/mh-3526-k10-adult-education.md; candidate search MH-3857.

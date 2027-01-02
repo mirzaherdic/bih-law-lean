@@ -175,3 +175,5 @@ Since MH-3009 (2026-12-29) the corpus also holds the norms for higher education 
 | `canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti` | 5/99 | 132 | 0 / 2 / 2 | none |
 
 Amendment regression: MH-3024 (done, BIH-4279 to 4282). Rest of the searches: MH-3026. No law on textbooks was found (MH-3012); the minister's rules: MH-3194 (standards, workload, class size ingested; norms **extracted** (MH-3509), search MH-3648, candidates BIH-4114 to 4118; staff qualifications MH-3510, norms MH-3656; extended stay and hiring ingested in MH-3511, norms MH-3848), MH-3195 (fourteen ingested; norms of assessment, matura and make-up examinations **extracted** (MH-3521), search MH-3855; of enrolment, gifted pupils and art schools **extracted** (MH-3524), search MH-3859; norms of the others MH-3522, MH-3523), MH-3196 (adult and higher education, exams ingested; norms MH-3526, MH-3527). Candidates: MH-3027, MH-3028, MH-3029.
+
+Of these, MH-3527 is done (accreditation, diplomas, recognition fee, professional exams: 78, 30, 11, 68, 7 and 100 norms); search MH-3861.
