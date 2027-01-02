@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2146 · Cross-check of five findings on the office-work rulebooks of the FBiH and Zapadnohercegovački kanton: BIH-2300, 2301 and 2302 certified (size of a form in the article against the mark on the form); BIH-2303 and 2304 proved twice, stay candidates (whether 'ako taj broj postoji' is a condition or a limit decides lex specialis, and no words settle it)
 - 2027-01-02 · MH-2131 · Certify: BIH-3090, 3091, 3092 and 3093 (Srednjobosanski kanton decree on allowances against the pay law 12/25) proved once, stay candidates until the cross-check; the death case taken out of BIH-3092
 - 2027-01-02 · MH-2145 · BIH-2305 proved once (receipt stamp of Zapadnohercegovački kanton: field for values vs form 12), stays a candidate; the situation is the making of the one stamp, the reading by document is a control
 - 2027-01-02 · MH-2121 · State rulebook on the entry and stay of foreigners against the aliens law: BIH-3058 (where a pupil's first residence is applied for) and BIH-3062 (late application saved by the law) proved once and stay candidates, each with an open reading as a control; BIH-3063 (representative at a mission) rejected
