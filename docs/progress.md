@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3542 · BIH-4039, 4040 and 4041 (Tuzla law on officials' property: gifts defined twice, relatives' data on the web, relatives' tax data) proved once; cross-check filed
 - 2027-01-02 · MH-3530 · Proved BIH-4004 to 4008 (weapon papers and approvals after a conviction in KS, BPK, SBK, ŽZH, Posavina) once; the question of the legal consequence answered as for BIH-3999 to 4003; cross-check filed
 - 2027-01-02 · MH-3541 · Cross-check: BIH-2897, 2899 and 2962 certified; BIH-2896 proved twice, stays a candidate (no words decide whether songs that disturb only by loudness fall under čl. 8 st. 3 tač. l)
 - 2027-01-02 · MH-3538 · Free legal aid in three cantons: BIH-4025, 4031 and 4032 proved once (cross-check MH-4034); BIH-4026 and 4027 rejected with theorems.
