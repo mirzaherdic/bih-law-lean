@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2269 · Cross-check certifies BIH-2419, 2422, 2423, 2424 and 2432 (police pay decree of Bosansko-podrinjski kanton against the cantonal and federal law, and within itself)
 - 2027-01-02 · MH-2267 · Cross-check: BIH-2416 certified; BIH-2412, 2413 and 2415 proved twice, stay candidates (open readings of 45/10 čl. 31, 33 and of USK police law čl. 97 st. 2)
 - 2027-01-02 · MH-2239 · Srednjobosanski kanton police collective agreement against the police pay law: BIH-3238, 3240, 3244 and 3245 proved once in Lean (3240 if the late extension counts as a new agreement); cross-check filed
 - 2027-01-02 · MH-2240 · Srednjobosanski kanton police collective agreement: BIH-3246 (surplus for a security obstacle), BIH-3247 (probation prolonged by absence) and BIH-3248 (leave bands) proved once; BIH-3251 (points for three grades) reread, stays a candidate (gap, no proof predicate)
