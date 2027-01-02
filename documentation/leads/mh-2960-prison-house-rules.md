@@ -43,6 +43,18 @@ item 19) and the 'visina' of the annual rest (79 st. 3). A rule inside that room
 Certify: MH-3682 (BIH-4228 to 4232, all proved once), MH-3683 (4233 to 4236), MH-3684 (4237 to 4241), MH-3685 (4243 to 4246), MH-3686 (4247 to 4249). BIH-4242 is a gap,
 which stays a candidate.
 
+## Decided in MH-3684
+
+All are inferences; the other readings are proved as controls in the modules.
+
+- **Separation (BIH-4237, 4238, proved once).** L 15 st. 2 names the only cases of serving apart, and 'zakonom' there is a law, not house rules (L 16 tells the two
+  apart; L 100 st. 1 provides no separation). Both house rules use the one norm and lemma of `BihLaw/Findings/Bih4237.lean` (not to be opened in their cross-check).
+- **Shaving on admission (BIH-4239, proved once)**, for the beard only and if it is 'normalna'. S 39 st. 1 may mean that beards are spared: open.
+- **Prescribed medicine (BIH-4240, rejected).** The patients' law has the same duty for every patient (čl. 49 st. 2) beside the right to refuse (čl. 19, 50), so the duty means a
+  therapy the patient has accepted. The same holds for such a rule in the house rules of another prison.
+- **Two periods for one case (BIH-4241, proved once).** Whether the items are compared whole or by their last sentence, and whether 'će se razmatrati' orders or only ends a ban,
+  decides the result. No words choose: the finding stays a candidate, also after a cross-check.
+
 ## Dropped: Sarajevo
 
 | Rule | Reason |

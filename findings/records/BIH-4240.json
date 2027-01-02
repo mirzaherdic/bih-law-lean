@@ -3,7 +3,7 @@
   "title": "Prisoner who refuses a prescribed medicine: must take it (House rules of the prison in Sarajevo čl. 31 st. 1) vs no medical intervention without consent (FBiH law on the execution of sanctions čl. 50; FBiH law on patients' rights čl. 19 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Who: a sick prisoner. Witness: the prison doctor prescribes tablets for a chronic, not infectious and not life-threatening condition; the prisoner is of sound mind and declines them. The house rules make taking the therapy a duty, and a breach of the house rules is a disciplinary offence (law čl. 93 st. 1, 2). The law on execution forbids medical treatment without the prisoner's consent, and the patients' law gives every patient the right to refuse a proposed measure save two cases, neither of which is present. Inference: a duty to take the medicine leaves no room for the refusal these laws allow. Doubts: (1) čl. 50 speaks to the medical staff, not the prisoner; the patients' law speaks to the patient, so the claim does not rest on čl. 50 alone; (2) 'propisanu terapiju' may mean a therapy the prisoner has accepted, a duty to follow it properly; then nothing collides. Prove it as a control. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
   "found_in": "MH-2960",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4240",
+    "theorem": "BihLaw.Findings.Bih4240.not_genuine"
+  },
+  "rejected_reason": "No conflict, proved in Lean (MH-3684): BihLaw.Findings.Bih4240.not_genuine. The patients' law puts the same duty on every patient in nearly the same words: 'Pacijent je obavezan … pridržavati se uputstava i preduzetih mjera propisane terapije' (čl. 49 st. 2), beside the right to refuse a measure (čl. 19 st. 1) and to stop the treatment (čl. 50). Within that law the duty can only mean a therapy the patient has accepted and not stopped; read on the letter the law would contradict itself (same_reading_would_break_the_law). House rules čl. 31 st. 1 repeats that duty for prisoners and is read with the same limit; it keeps its field, a therapy the prisoner has accepted (duty_keeps_a_field). Law on execution čl. 50 speaks to the medical staff and is kept in any case, as the house rule orders nobody to treat by force (consent_rule_is_kept). This is an inference, not an express clause: on the letter alone the pair would be a genuine conflict (conflict_on_the_letter). A prison that punished a prisoner for declining a medicine would apply the rule against the patients' law."
 }
