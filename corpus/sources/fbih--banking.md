@@ -1,4 +1,4 @@
-# Sources: Federation of BiH: the Banking Agency's acts on credit, customers, risks and supervision; factoring; the Development Bank
+# Sources: Federation of BiH: the Banking Agency's acts on credit, customers, risks and supervision; factoring; the Development Bank; payment accounts
 
 Part of `corpus/sources/fbih.md`, which names the other parts. Earlier banking acts: `corpus/sources/fbih--business.md`.
 
@@ -27,11 +27,11 @@ All are acts of the Upravni odbor of the Agencija za bankarstvo FBiH. Text: the 
 
 - **Searched**: the act lists of Službene novine FBiH 2014 to 2026 up to 100/26 (`gazette_toc.py --gazette fbih`, issuing body Agencija za bankarstvo FBiH, 302 acts, read 2027-01-01) for amendments, repeals and corrections. Not conclusive: 2018/090, 2019/059, 2019/061, 2022/004, 2022/005.
 - **Sale of placements**: the consolidated text was compared word by word with the PDF of 81/17 and read against 86/20 and 35/25; every difference follows from them, except spelling and spacing.
-- **Financial inclusion**: 85/23 is ingested too, because it is the text that applies until 28. 2. 2027. The Ispravka (broj 01-7893/26, 14. 12. 2026) has no line in the act list of 100/26; that issue number comes from the Agency's page as read for `documentation/tier2/mh-2793.md`.
+- **Financial inclusion**: 85/23 is ingested too, because it is the text that applies until 28. 2. 2027. The Ispravka (broj 01-7893/26, 14. 12. 2026) had no line in the act list of 100/26 as read on 2027-01-01; the number came from the Agency's page. The list read on 2027-01-02 (MH-3419) has it.
 - **Added to the issue's list**: the decision on general and special terms of business 62/14, still in force and linked on the same page.
 - **Not ingested**: the forms that are tables or fields to be filled in (sale of placements Prilog 1 and 2; effective interest rate Obrazac 1 and 2; ombudsman's rules PR1 and PR2).
 - **Not found**: Odluka o uključivanju posebnih uslova za ugovaranje dugoročnih nenamjenskih i zamjenskih kredita fizičkim licima, 81/17. The Agency's page does not link it. It no longer applies: the decision on systemic buffers 98/23 čl. 9 st. 2 repealed it from its entry into force, 28. 12. 2023 (`corpus/fbih/odluka-o-utvrdjivanju-dodatnih-kapitalnih-zahtjeva-i-mjera-za-ogranicavanje-sistemskih-rizika`, MH-3128); the limits of its successor, čl. 3 there, were deleted by 100/25, and the framework decision 100/25 čl. 10 now regulates the same loans.
-- **Gap in the inventory**: the Zakon o računima za plaćanje 59/26 and the Agency's decisions on fees 96/26 belong to no earlier issue: MH-3419. Norms: MH-3416, MH-3417; search: MH-3418.
+- **Gap in the inventory**: the Zakon o računima za plaćanje 59/26 and the Agency's decisions on fees 96/26 belong to no earlier issue: MH-3419 (below). Norms: MH-3416, MH-3417; search: MH-3418.
 
 ## The Banking Agency's decisions on recovery plans, audit, disclosure, outsourcing, ICT and temporary limits (MH-3131)
 
@@ -122,3 +122,26 @@ Read on 2027-01-01. Recipe: `scripts/corpus/fbih_factoring_development_bank.py` 
 - **Not ingested here**: the Agency's decisions under the factoring law, 70/16 (nine, 7. 9. 2016), 104/16, 90/17, 46/18, 69/19, 22/20, 25/20, 92/25 (MH-3160); the reporting forms the decree names in čl. 214, which the gazette does not print with it.
 - **Lint**: LINT-00576, LINT-00577 (Development Bank law čl. 10 st. 4 cites points of st. 1; the list is in st. 3), LINT-00579, LINT-00580 (a word printed twice, decree čl. 42, 170): read, as printed.
 - **Next**: norms in MH-3459 (the laws) and MH-3460 (the decree), then the candidate search in MH-3461.
+
+## Payment accounts and fees (MH-3419)
+
+Recipe: `scripts/corpus/fbih_payment_accounts.py` (`--compare` compares the law with the gazette pages). Sites read 2027-01-02.
+
+| Act (folder in `corpus/fbih/`) | Gazette | File | SHA-256 | Status |
+|---|---|---|---|---|
+| `zakon-o-racunima-za-placanje` | 59/26 (5. 8. 2026) | fmf.gov.ba, `/Content/Open/102949?n=Zakon_o_računima_za_plaćanje.docx` (answers only with the page `Content/Read/zakoni` as `Referer`) | `9e45f2ed6788d79a9bab714417353055ee91de971d9a0c7482a0271bc24c49b7` | **Ingested** (69 articles and čl. 9a) |
+| `pravilnik-o-primjeni-pojedinih-odredbi-zakona-o-racunima-za-placanje` | 99/26 (18. 12. 2026) | feb.ba, `/wp-content/uploads/2026/12/Pravilnik-o-primjeni-pojedinih-odredbi-Zakona-o-racunima-za-placanje.pdf` | `afcb947ad18c9a8d25504d6c08e31042316740f141e4ff30d117c555e3737bd9` | **Ingested** (52 and Prilog I) |
+| `odluka-o-sadrzaju-rokovima-i-nacinu-dostavljanja-podataka-za-uporedni-prikaz-naknada-usluga-za-poslovne-subjekte-u-unutrasnjem-platnom-prometu` | 31/21 (21. 4. 2021) | fba.ba, `/upload/docs/1_odluka_uporedni_prikaz_naknada_poslovni_subjekti_usvojeno_uo_15_04_21_bos_XDU.pdf` | `4f1e9bb7ea77ee413dc9b3e3d0bb818e313d3ce99bb61dce6c7f3dd059d89967` | **Ingested** (9), until its successor in 96/26 |
+| Five decisions of the Banking Agency, below | 96/26 (9. 12. 2026) | none | | **Unavailable** |
+
+- **The law**: the Ministry's file is a retyped text. Compared word by word (14,366 words) with the gazette pages of 59/26 that feb.ba holds (`/wp-content/uploads/2026/08/Zakon-o-racunima-za-placanje.pdf`): no difference. feb.ba is a private site; its two PDFs are the gazette's own pages with a text layer. The Agency's copy (`/upload/docs/zakon_o_racunima_za_placanje_yre.pdf`) has no text layer and was not used.
+- **What the two acts ended**: the law ended 48/15 on 13. 8. 2026 (čl. 68, 69), the rulebook the instruction on the structure of accounts 52/00 on 1. 1. 2027 (čl. 51, 52). Both have a `repealed_by` record now (`scripts/corpus/fbih_internal_payments.py`; `corpus/sources/fbih--internal-payments.md`).
+- **The five decisions of 96/26**, titles from the act list: on the report on fees; on data for the comparative overview of fees (natural persons); on the information document on fees; on the list of the most representative services; on data for the comparative overview of fees for business users and interbank fees. Their texts are in none of these places:
+  - fba.ba and its host srv1.fba.ba: `podzakonski-akti`, `-banke` (Bosnian, Croatian, English), `-mko`, `-fba`, `-ombudsmen`, `-restrukturiranje-banaka`, `propisi-u-pripremi`, `ostali-akti-i-informacije`, `zakoni` and its parts, `regulatorni-i-izvjestajni-okvir-za-banke`, `odluke-uputstva-smjernice-i-izvjestaji`, `informacije-za-korisnike-finansijskih-usluga`, `novosti`, the likely file addresses, and upn.fba.ba;
+  - feb.ba (posts and files since 25. 11. 2026), akta.ba (titles only, the text needs a subscription), ubbih.ba, fmf.gov.ba, and web searches for each title. The Internet Archive refused the query (429), so it was not searched. The gazette text needs a subscription.
+  - Press reports exist (adopted 1. 12. 2026; twelve services on the list; dates of application in 2027 and 2028). They are not a source of law and nothing in the corpus rests on them.
+- **31/21** was not in the issue: it is the earlier decision on the subject of the fifth one. Čl. 67 st. 4 of the law keeps it until the new act. Since the text of 96/26 was not found, its `validity.ends` is `unknown`. No amendment in the act lists 2021 to 101/26 (2022/004 and 005 not conclusive; 69/23 and 13/24 have an entry 'ISPRAVKA' that does not name the act corrected).
+- **Seen, not ingested**: the Director's two instructions of 7. 5. 2021 under 31/21 (01-1869/21, 01-1870/21); the instruction 01-6844/26 of 2. 12. 2026 on reports on exchange offices, payment transactions, accounts and tariffs, applied from 31. 1. 2027 (`/upload/docs/uputstvo_za_popunjavanje_izvj_banke_o_omp_i_pt_01_6844_26_napomena_primjena_od_3112027_EK9.pdf`).
+- **Acts the law orders that are in no act list up to 101/26**: the Government's decrees (čl. 10 st. 5, 36 st. 8), the FIA's acts (čl. 27, 28, 30, 35).
+- **Lint**: no entry. The law's references that seem to miss their target exist as provisions; they are in the act's notes and, as leads, in the search issue.
+- **Next**: norms MH-3634 (looks for 96/26 once more first), then the candidate search MH-3635.

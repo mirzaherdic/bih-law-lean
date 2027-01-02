@@ -1,0 +1,45 @@
+{
+  "title": "Pravilnik o primjeni pojedinih odredbi Zakona o računima za plaćanje",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 99/26",
+  "source_urls": [
+    "https://feb.ba/wp-content/uploads/2026/12/Pravilnik-o-primjeni-pojedinih-odredbi-Zakona-o-racunima-za-placanje.pdf"
+  ],
+  "fetched_at": "2027-01-02T01:49:44Z",
+  "consolidated": false,
+  "articles": 52,
+  "notes": [
+    "Text: the gazette pages of 99/26 (PDF with a text layer on feb.ba, a private site, used because it holds a copy of the gazette's pages; the Ministry's own list does not have it), Bosnian text.",
+    "Of the Federal Minister of Finance (broj 04-02-2-9425/26, 9. 12. 2026), under čl. 6 st. 9, 7 st. 9, 22 st. 5 and 41 st. 6 of the Zakon o računima za plaćanje 59/26.",
+    "In force on 26. 12. 2026, applied from 1. 1. 2027 (čl. 52). With its application the Instrukcija o strukturi računa za obavljanje platnih transakcija 52/00 ended (čl. 51); Prilog I takes over its text. The three instructions of 83/15 on accounts, records and forced collection were ended by instructions of 100/26.",
+    "Act lists of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2027-01-02 up to issue 101/26): no amendment and no correction.",
+    "The gazette sets many words of čl. 35 to 48 with Cyrillic letters that look like Latin ones; they are written in Latin letters.",
+    "The Prilog I is the entry 'Prilog I': the steps of the calculation and the two worked examples are list items of their paragraphs.",
+    "Kept as printed: čl. 30 'transakcijskog računa', the earlier law's term; čl. 31 st. 2 tač. b podtač. 8 has no comma at its end; čl. 34 st. 1 'evidenciju o obavljenim transakcijama na pismeni zahtjev' (a word is missing); čl. 33 st. 1 'u skladu sa Zakonom'; Prilog I, second example, step 4, '6000123458600' lacks a zero of step 1's number."
+  ],
+  "published": {
+    "issue": "99/26",
+    "date": "2026-12-18",
+    "source": "act list of Službene novine FBiH 99/26 on sluzbenilist.ba (gazette_toc.py, MH-3419)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2026-12-26",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 52",
+      "words": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u"
+    },
+    "applies_from": {
+      "date": "2027-01-01",
+      "evidence": "text",
+      "article": "čl. 52",
+      "words": "a primjenjivat će se od 1.1.2027. godine"
+    },
+    "ends": {
+      "unrepealed": "act lists of Službene novine FBiH (gazette_toc.py --gazette fbih, read 2027-01-02 up to issue 101/26): no repealing act"
+    },
+    "issue": "MH-3419"
+  }
+}

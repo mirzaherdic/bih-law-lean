@@ -24,7 +24,8 @@ def act (S : Type) : Validity S :=
       (.reckoned "from_in_force: the act names no other day of application, so it is applied from its entry into force" "čl. 44"
         "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u"),
     ends := .known (⟨2026, 8, 13⟩ : Date)
-      (.gazette "" "Zakon o računima za plaćanje, Službene novine Federacije BiH 59/26 (published 5. 8. 2026), čl. 68 'Stupanjem na snagu ovog zakona prestaje da važi Zakon o unutrašnjem platnom prometu', in force on the eighth day after publication (čl. 69); read in the Ministry of Finance's DOCX, https://www.fmf.gov.ba/Content/Open/102949 (its ingest: MH-3419)") }
+      (.reckoned "published_plus_8: the publication day plus eight, the day of publication not counted" "čl. 69 of 59/26 (fbih/zakon-o-racunima-za-placanje)"
+        "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u") }
 
 /-- The known dates of `act` are calendar days. -/
 theorem act_dates_valid : (⟨2015, 6, 24⟩ : Date).Valid ∧ (⟨2015, 7, 2⟩ : Date).Valid ∧ (⟨2026, 8, 13⟩ : Date).Valid := by decide

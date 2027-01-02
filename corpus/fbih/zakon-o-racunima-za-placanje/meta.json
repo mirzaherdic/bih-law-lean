@@ -1,0 +1,46 @@
+{
+  "title": "Zakon o računima za plaćanje",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 59/26",
+  "source_urls": [
+    "https://www.fmf.gov.ba/Content/Open/102949?n=Zakon_o_računima_za_plaćanje.docx",
+    "https://feb.ba/wp-content/uploads/2026/08/Zakon-o-racunima-za-placanje.pdf"
+  ],
+  "fetched_at": "2027-01-02T01:49:44Z",
+  "consolidated": false,
+  "articles": 70,
+  "notes": [
+    "Text: the Federal Ministry of Finance's DOCX file (fmf.gov.ba, 'Zakoni'), a retyped text. Compared word by word with the Bosnian text on the gazette pages of 59/26 (PDF with a text layer on feb.ba, a private site, used because it holds a copy of the gazette's pages): no word differs (--compare).",
+    "Act lists of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2027-01-02 up to issue 101/26): no amendment and no correction.",
+    "69 numbered articles and čl. 9a (the postal payment account), which the law as first published already has.",
+    "In force on the eighth day after publication (13. 8. 2026); on that day it ended the Zakon o unutrašnjem platnom prometu 48/15, 79/15, 4/21 (čl. 68). Čl. 65 gives providers five months from then to align their business.",
+    "Earlier bylaws apply until new ones are made, where they do not contradict the law (čl. 66 st. 3, 67 st. 4). Made since: the Ministry's Pravilnik o primjeni pojedinih odredbi Zakona o računima za plaćanje 99/26 (under čl. 6, 7, 22, 41) and the five decisions of 96/26 (9. 12. 2026), made under čl. 47, 48, 50 and 52 of the law, whose texts were not found (corpus/sources/fbih--banking.md). Not in the act lists: the Government's decrees (čl. 10 st. 5, 36 st. 8) and the FIA's acts (čl. 27, 28, 30, 35).",
+    "Kept as printed: čl. 9a st. 1 ends with an unnumbered sentence and its st. 2 has sentences as items a) to c); čl. 28 st. 1 has no item d); čl. 36 st. 7 cites 'stava (5) ovog zakona'; čl. 41 st. 1 cites čl. 38 st. 5 for the orders; čl. 59 st. 1 tač. p cites čl. 42 st. 4 for the exempt funds, which čl. 41 st. 4 names; čl. 59 st. 3 tač. e and f cite čl. 47 st. 6 and 7 for duties that stand in st. 5 and 6; čl. 60 st. 1 tač. gg fines a breach of čl. 66 (the making of bylaws), where the providers' duty is in čl. 65; čl. 61 st. 1 tač. b cites čl. 29 st. 2 for a duty of st. 1; čl. 62 st. 3 tač. b 'ovlaštenu organizaciju', the term of the earlier law."
+  ],
+  "published": {
+    "issue": "59/26",
+    "date": "2026-08-05",
+    "source": "act list of Službene novine FBiH 59/26 on sluzbenilist.ba (gazette_toc.py, MH-3419)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2026-08-13",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 69",
+      "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u"
+    },
+    "applies_from": {
+      "date": "2026-08-13",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 69",
+      "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u"
+    },
+    "ends": {
+      "unrepealed": "act lists of Službene novine FBiH (gazette_toc.py --gazette fbih, read 2027-01-02 up to issue 101/26): no repealing act"
+    },
+    "issue": "MH-3419"
+  }
+}

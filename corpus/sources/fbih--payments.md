@@ -24,8 +24,8 @@ Acts seen in those lists that concern the same subject and belong to other issue
 
 | Issue | Act | Left to |
 |---|---|---|
-| 59/26 | Zakon o računima za plaćanje (`https://www.fmf.gov.ba/`, id 102949, sha256 `9e45f2ed…`) | MH-3419 |
+| 59/26 | Zakon o računima za plaćanje (`https://www.fmf.gov.ba/`, id 102949, sha256 `9e45f2ed…`) | MH-3419: ingested |
 | 62/26 | Central Bank decision on the instant payment system | MH-3134 |
-| 96/26 | Banking Agency decisions on fees on payment accounts, among them the comparative overview of fees for business users and interbank fees on card payments | MH-3419 |
-| 99/26 | Pravilnik o primjeni pojedinih odredbi Zakona o računima za plaćanje (Ministry of Finance) | MH-3419 (its text does not name this act) |
+| 96/26 | Banking Agency decisions on fees on payment accounts, among them the comparative overview of fees for business users and interbank fees on card payments | MH-3419: text not found |
+| 99/26 | Pravilnik o primjeni pojedinih odredbi Zakona o računima za plaćanje (Ministry of Finance) | MH-3419: ingested |
 | 100/26 | Three instructions that end the instructions on accounts, on records of business accounts and on forced collection under the law on internal payments | MH-3146 |

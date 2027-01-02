@@ -12,7 +12,7 @@ Text: the Federal Ministry of Finance's Word files, linked from `https://www.fmf
 | `uredba-o-uslovima-i-nacinu-placanja-gotovim-novcem` | 72/15, 82/15 | 100980 | **Ingested**, unofficial consolidation. Applied until a new decree under 59/26 čl. 36 st. 8 |
 | `zakon-o-platnim-transakcijama` | 32/00, 28/03 | 101015 | **Ingested**, unofficial consolidation. Ends when the Zakon o platnim uslugama 59/26 starts to apply (February 2027) |
 | `instrukcija-o-strukturi-i-upotrebi-medjunarodnog-broja-bankovnog-racuna-iban` | 4/07 | 101016 | **Ingested** |
-| `instrukcija-o-strukturi-racuna-za-obavljanje-platnih-transakcija` | 52/00 | 101018 | **Ingested** |
+| `instrukcija-o-strukturi-racuna-za-obavljanje-platnih-transakcija` | 52/00 | 101018 | **Ingested**. **Ended on 1. 1. 2027** by the rulebook 99/26 (čl. 51, 52) |
 | `uputstvo-o-uspostavljanju-jedinstvenog-registra-imaoca-racuna-u-komercijalnim-bankama` | 14/01 | 101019 | **Ingested** |
 | `uputstvo-o-obavezi-banke-prilikom-otvaranja-bankovnog-racuna-za-obavljanje-unutrasnjih-platnih-transakcija` | 56/00, 46/03 (also 9/01, 28/01) | 101020 | **Ingested**, unofficial consolidation whose heading leaves out 9/01 and 28/01 |
 | `uputstvo-o-formi-i-sadrzaju-naloga-za-placanje-i-procedurama-za-izvrsenje-platnih-transakcija` | 55/00, 2/01, 45/02, 7/04, 11/04, 30/19 | 101021 | **Ingested**, unofficial consolidation; pictures of the forms left out |
@@ -20,8 +20,8 @@ Text: the Federal Ministry of Finance's Word files, linked from `https://www.fmf
 | Uputstvo on the records of accounts of business entities | 83/15 | 100982 | Not ingested: ended by an instruction in 100/26 |
 | Uputstvo on the execution of orders of forced collection | 83/15 | pufbih.ba (PDF) | Not ingested: ended by an instruction in 100/26 |
 | Uredba on the passive sub-balance | 63/06 | 100983 | Not ingested: privatisation, not payments |
-| Zakon o računima za plaćanje | 59/26 | 102949 | Ingest: MH-3419 |
-| Pravilnik o primjeni pojedinih odredbi Zakona o računima za plaćanje | 99/26 (18. 12. 2026) | not found | Applied from 1. 1. 2027 according to paragraf.ba; part of the work on MH-3419 |
+| `zakon-o-racunima-za-placanje` | 59/26 | 102949 | **Ingested** by MH-3419: `corpus/sources/fbih--banking.md` |
+| `pravilnik-o-primjeni-pojedinih-odredbi-zakona-o-racunima-za-placanje` | 99/26 (18. 12. 2026) | feb.ba (PDF) | **Ingested** by MH-3419: same record |
 | Decree on the protection and transport of cash, securities and valuables | 76/15, 73/21 | below | Ingest: MH-3439 |
 
 - **The end of 48/15**: the Zakon o računima za plaćanje 59/26 (5. 8. 2026), čl. 68 and 69, read in the Ministry's file. Its čl. 66 st. 3 and 67 st. 4 keep the older bylaws until new ones are made, where they do not contradict it. The issue that asked for this ingest took 48/15 for the law in force.

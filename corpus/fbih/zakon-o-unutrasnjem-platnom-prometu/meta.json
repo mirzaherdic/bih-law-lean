@@ -6,7 +6,7 @@
   "source_urls": [
     "https://www.fmf.gov.ba/Content/Open/100979?n=Zakon_o_unutrašnjem_platnom_prometu.docx"
   ],
-  "fetched_at": "2027-01-01T16:29:09Z",
+  "fetched_at": "2027-01-02T01:49:41Z",
   "consolidated": true,
   "consolidation": {
     "status": "unofficial",
@@ -19,7 +19,7 @@
   "notes": [
     "Text: the Federal Ministry of Finance's DOCX file (fmf.gov.ba, 'Zakoni'), headed 'prečišćena neslužbena verzija'; the project did not apply the amendments. The gazette pages need a subscription and were not read.",
     "Act lists of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih --from 2000 --to 2026, read 2027-01-01 up to issue 101/26): no amendment but those named here. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004 and 005 were not conclusive.",
-    "No longer in force: the Zakon o računima za plaćanje 59/26 (čl. 68, 69) ended it on 13. 8. 2026. That law (ingest: MH-3419) keeps the older bylaws until new ones are made, where they do not contradict it (čl. 66 st. 3, 67 st. 4).",
+    "No longer in force: the Zakon o računima za plaćanje 59/26 (čl. 68, 69) ended it on 13. 8. 2026. That law (corpus/fbih/zakon-o-racunima-za-placanje) keeps the older bylaws until new ones are made, where they do not contradict it (čl. 66 st. 3, 67 st. 4).",
     "4/21 (19. 1. 2021) inserted čl. 4a, 8a, 8b, 8c, 9a, 12a, 12b, 38a, 38b and 41a and changed čl. 7 st. 2, 9 st. 1 and 38; 79/15 (14. 10. 2015) corrects čl. 40 st. 5 of the Bosnian text.",
     "Checked: compared word by word with 48/15 as published (the Tax Administration's PDF on pufbih.ba), every difference is a change that 79/15 or 4/21 orders, letter case aside. 4/21 was read in its Croatian text, so its inserted articles are compared by meaning.",
     "Čl. 42 gives this law precedence over other laws on payments, čl. 39 of the Zakon o platnim transakcijama 32/00 gives it to that law.",
@@ -47,8 +47,20 @@
     },
     "ends": {
       "date": "2026-08-13",
-      "evidence": "gazette",
-      "source": "Zakon o računima za plaćanje, Službene novine Federacije BiH 59/26 (published 5. 8. 2026), čl. 68 'Stupanjem na snagu ovog zakona prestaje da važi Zakon o unutrašnjem platnom prometu', in force on the eighth day after publication (čl. 69); read in the Ministry of Finance's DOCX, https://www.fmf.gov.ba/Content/Open/102949 (its ingest: MH-3419)"
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 69",
+      "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u",
+      "repealed_by": {
+        "act": "fbih/zakon-o-racunima-za-placanje",
+        "article": "čl. 68",
+        "words": "Stupanjem na snagu ovog zakona prestaje da važi Zakon o unutrašnjem platnom prometu",
+        "published": {
+          "issue": "59/26",
+          "date": "2026-08-05",
+          "source": "act list of Službene novine FBiH 59/26 on sluzbenilist.ba (gazette_toc.py, MH-3419)"
+        }
+      }
     },
     "issue": "MH-3146",
     "note": "The dates are those of the law as first published; the wording of 4/21 is in force from 27 January 2021, čl. 4a st. 3 applied six months later (4/21, final article). The amending acts are not in the corpus."

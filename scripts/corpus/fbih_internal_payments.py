@@ -33,8 +33,9 @@ CONSOLIDATED = ("Text: the Federal Ministry of Finance's DOCX file (fmf.gov.ba, 
 RETYPED = "Text: the Federal Ministry of Finance's DOCX file (fmf.gov.ba, 'Zakoni'), retyped, not the gazette page. The gazette pages need a subscription and were not read."
 CONSOLIDATION = {"status": "unofficial", "by": "Federal Ministry of Finance", "by_bs": "Federalno ministarstvo finansija", "label": "prečišćena neslužbena verzija",
                  "evidence": "headed 'prečišćena neslužbena verzija'"}
-BASE = ("Federal Ministry of Finance, under čl. 38 of the Zakon o platnim transakcijama 32/00, 28/03. The Zakon o platnim uslugama 59/26 ends that law on the day its application starts (its čl. 138, 139: six months "
-        "after 13. 8. 2026); čl. 136 st. 1 orders a new act on payment orders in three months. None is in the act lists to 101/26, and no act names the end of this one.")
+UNDER = ("Federal Ministry of Finance, under čl. 38 of the Zakon o platnim transakcijama 32/00, 28/03. The Zakon o platnim uslugama 59/26 ends that law on the day its application starts (its čl. 138, 139: six months "
+        "after 13. 8. 2026); čl. 136 st. 1 orders a new act on payment orders in three months. None is in the act lists to 101/26")
+BASE = UNDER + ", and no act names the end of this one."
 POINTS = "Divided into points '1.', '2.' …, cited 'tačka 3. ovog uputstva'; kept as 'čl. 1' …, the number not repeated in the text."
 
 
@@ -42,16 +43,13 @@ def listed(issue: str, date: str) -> dict:
     return {"issue": issue, "date": date, "source": f"act list of Službene novine FBiH {issue} on sluzbenilist.ba (gazette_toc.py, {ISSUE})"}
 
 
-PAYMENT_ACCOUNTS = ("Zakon o računima za plaćanje, Službene novine Federacije BiH 59/26 (published 5. 8. 2026), čl. 68 'Stupanjem na snagu ovog zakona prestaje da važi Zakon o unutrašnjem platnom prometu', in force on the "
-                    "eighth day after publication (čl. 69); read in the Ministry of Finance's DOCX, https://www.fmf.gov.ba/Content/Open/102949 (its ingest: MH-3419)")
-
 ACTS = [
     {
         "slug": "zakon-o-unutrasnjem-platnom-prometu", "title": "Zakon o unutrašnjem platnom prometu", "rank": "law", "layout": "act",
         "file": "100979?n=Zakon_o_unutrašnjem_platnom_prometu.docx", "sha": "d6abad730ffb9952e995d72d17efa93d2074dbe29c48c4ee83d1ae9fe12a9f77",
         "gazette": "48/15, 79/15 (ispravka), 4/21", "published": listed("48/15", "2015-06-24"), "articles": 54, "start": "I. OSNOVNE ODREDBE", "consolidated": True,
         "notes": [
-            "No longer in force: the Zakon o računima za plaćanje 59/26 (čl. 68, 69) ended it on 13. 8. 2026. That law (ingest: MH-3419) keeps the older bylaws until new ones are made, where they do not contradict it (čl. 66 st. 3, 67 st. 4).",
+            "No longer in force: the Zakon o računima za plaćanje 59/26 (čl. 68, 69) ended it on 13. 8. 2026. That law (corpus/fbih/zakon-o-racunima-za-placanje) keeps the older bylaws until new ones are made, where they do not contradict it (čl. 66 st. 3, 67 st. 4).",
             "4/21 (19. 1. 2021) inserted čl. 4a, 8a, 8b, 8c, 9a, 12a, 12b, 38a, 38b and 41a and changed čl. 7 st. 2, 9 st. 1 and 38; 79/15 (14. 10. 2015) corrects čl. 40 st. 5 of the Bosnian text.",
             "Checked: compared word by word with 48/15 as published (the Tax Administration's PDF on pufbih.ba), every difference is a change that 79/15 or 4/21 orders, letter case aside. 4/21 was read in its Croatian text, so its "
             "inserted articles are compared by meaning.",
@@ -62,7 +60,11 @@ ACTS = [
         "validity": {
             "in_force": {"date": "2015-07-02", "evidence": "reckoned", "rule": "published_plus_8", "article": "čl. 44", "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u"},
             "applies_from": {"date": "2015-07-02", "evidence": "reckoned", "rule": "from_in_force", "article": "čl. 44", "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u"},
-            "ends": {"date": "2026-08-13", "evidence": "gazette", "source": PAYMENT_ACCOUNTS}, "issue": ISSUE,
+            "ends": {
+                "date": "2026-08-13", "evidence": "reckoned", "rule": "published_plus_8", "article": "čl. 69", "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u",
+                "repealed_by": {"act": "fbih/zakon-o-racunima-za-placanje", "article": "čl. 68", "words": "Stupanjem na snagu ovog zakona prestaje da važi Zakon o unutrašnjem platnom prometu",
+                                "published": {**listed("59/26", "2026-08-05"), "source": "act list of Službene novine FBiH 59/26 on sluzbenilist.ba (gazette_toc.py, MH-3419)"}}},
+            "issue": ISSUE,
             "note": "The dates are those of the law as first published; the wording of 4/21 is in force from 27 January 2021, čl. 4a st. 3 applied six months later (4/21, final article). The amending acts are not in the corpus.",
         },
     },
@@ -123,9 +125,22 @@ ACTS = [
         "articles": 5, "start": "Član 1.",
         "items": r"(XXX YYY|\d+\. korak:|\d+\) slučaj|transakcijski račun broj)",
         "notes": [
-            BASE, "Paragraphs are printed without numbers and cited by position; the steps of the calculation and the two worked examples are list items of čl. 2.",
+            UNDER + ".",
+            "No longer in force: the Ministry's Pravilnik o primjeni pojedinih odredbi Zakona o računima za plaćanje 99/26 (corpus/fbih/pravilnik-o-primjeni-pojedinih-odredbi-zakona-o-racunima-za-placanje, čl. 51, 52) ended it on 1. 1. 2027; "
+            "its Prilog I sets the structure of the account anew.",
+            "Paragraphs are printed without numbers and cited by position; the steps of the calculation and the two worked examples are list items of čl. 2.",
             "Kept as printed: in the second example of čl. 2, step 4, '6000123458600' lacks a zero of step 1's number.",
         ],
+        "validity": {
+            "in_force": {"date": "2000-12-13", "evidence": "text", "article": "čl. 5", "words": "Ova instrukcija stupa na snagu narednog dana od dana objave", "note": "the day after the publication of 52/00 (2000-12-12)"},
+            "applies_from": {"date": "2000-12-13", "evidence": "reckoned", "rule": "from_in_force", "article": "čl. 5", "words": "Ova instrukcija stupa na snagu narednog dana od dana objave"},
+            "ends": {
+                "date": "2027-01-01", "evidence": "text", "article": "čl. 52", "words": "a primjenjivat će se od 1.1.2027. godine",
+                "repealed_by": {"act": "fbih/pravilnik-o-primjeni-pojedinih-odredbi-zakona-o-racunima-za-placanje", "article": "čl. 51",
+                                "words": "Početkom primjene ovog pravilnika prestaje da važi Instrukcija o strukturi računa za obavljanje platnih transakcija",
+                                "published": {**listed("99/26", "2026-12-18"), "source": "act list of Službene novine FBiH 99/26 on sluzbenilist.ba (gazette_toc.py, MH-3419)"}}},
+            "issue": "MH-3419",
+        },
     },
     {
         "slug": "uputstvo-o-obavezi-banke-prilikom-otvaranja-bankovnog-racuna-za-obavljanje-unutrasnjih-platnih-transakcija",
