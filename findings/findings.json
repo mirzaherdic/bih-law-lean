@@ -244329,9 +244329,13 @@
         "quote": "Sredstva za naknadu plaće po osnovu porodiljskog odsustva, osigurat će se u budžetu kantona i isplaćivat će se u ivisini i način koji odredi zakonodavno tijelo kantona."
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the cantonal health insurance institute, which decides on the claim. Witness: both parents work and live in Livno; from the third month the father takes the leave by agreement, the mother is well and back at work. The labour law gives the worker on leave the compensation; the decision names three cases for the father and his is none of them. Priority: the decision is a bylaw. The labour law refers to 'poseban zakon'; the FBiH health insurance law leaves the canton's legislature the amount and the manner of payment (čl. 125 st. 4), not the circle of persons. Doubts: (1) 'sukladno posebnom zakonu' may leave the conditions of the right to that law; the decision is no law, but no other act was found; (2) the decision's list for the father can be read as not exclusive. The FBiH Zakon o radu has the same čl. 62 st. 4 and 68 st. 1.",
+    "explanation": "Addressee: the cantonal health insurance institute, which decides on the claim. Witness: a father from Livno, employed by a private company, takes the leave by agreement when the child is two months old; the mother is well and back at work. The canton's labour law gives him the leave (čl. 62 st. 4) and every worker on it the compensation (čl. 68 st. 1); the decision lets a father have it in three cases, which are those of čl. 62 st. 5, and his is none of them. Proved once in MH-3762 (Bih4432.conflict : GenuineConflict) on readings no words decide. (a) Main doubt: 'sukladno posebnom zakonu' leaves amount, payer and procedure to other rules, not who has the compensation. If it let the decision choose the workers, the labour law would give way and the pair be settled (settled_if_decision_counts). Against that: the decision of the Assembly is no law, and the FBiH health insurance law čl. 125 st. 4 leaves the canton's legislature the amount and manner of payment only. The decision rests on the federal laws on families with children, 36/99 čl. 90 st. 2 (1/13) and 52/22 čl. 46 (10/26; the preambles, read in the gazette pages, are not in the corpus text). Čl. 46 kept the cantonal rules on the mother's compensation for three years at most, to July 2025, until a special rule made under the labour law; none was found. Labour law čl. 176 st. 2 keeps older rules for carrying out the labour law in use until new ones are made; if it covered the decision with its limits, the result would be the same. (b) The three cases are a closed list: točka VI st. 4 asks a father for the proof of one of them and has none for an agreement. If they were examples, nothing collides (no_collision_if_list_open). (c) The compensation is the one the institute pays from the canton's budget (točka V); if the employer could owe it, both can be kept (no_collision_if_other_payer). (d) A mother who agrees to return to work is not prevented from using the right (no_collision_if_agreement_prevents). Left outside: directors (labour law čl. 27 st. 4) and whoever is paid under the canton's pay laws, which give the compensation 'prema propisima kojima se uređuje ova oblast u Županiji' (8/22 čl. 32), so under the decision itself. Priority: a law and a bylaw of one canton; the law is the norm to apply (law_higher), which does not settle the pair, since the decision is unlawful where it collides. The same question in other cantons: BIH-4331, BIH-4376, both proved twice and left candidates; there the limit stands in a cantonal law, here in a bylaw, which weakens the main doubt. The FBiH Zakon o radu has the same čl. 62 st. 4 and 68 st. 1. Found in MH-3306. Texts: labour law 10/22 as published; the decision with 6/15 and 10/26 applied in the corpus, no official consolidation.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4432",
+      "theorem": "BihLaw.Findings.Bih4432.conflict"
+    }
   },
   {
     "id": "BIH-4433",
@@ -244369,16 +244373,20 @@
         "quote": "Za vrijeme korištenja porodiljnog dopusta radnik ima pravo na naknadu plaće, sukladno posebnom zakonu."
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the cantonal health insurance institute. Witness: the leave began on 1 March; the child dies on 20 February of the next year. The leave is extended to 6 April at least, with all rights of maternity leave, among them the compensation (čl. 68 st. 1); the decision ends the compensation after one year, at the end of February. Priority: the decision is a bylaw; the rule of čl. 66 on the loss of a child is also the special one. Doubts: 'najduže jednu godinu' may speak only of the ordinary leave, and 'sva prava' may be met by the rights the decision gives. The FBiH Zakon o radu čl. 66 is the same.",
+    "explanation": "Addressee: the cantonal health insurance institute. Witness: a saleswoman in Livno began the leave on 5 January 2026; the child dies on 20 December. The labour law extends the leave to 3 February 2027 at least, with all rights of maternity leave, among them the compensation (čl. 66, čl. 68 st. 1); the decision ends the compensation after one year, on 4 January. Proved once in MH-3762 (Bih4433.conflict : GenuineConflict); the two collide exactly where the extension, 45 days or what the doctor finds necessary, goes past the first year (collide_iff). Readings no words decide: (a) 'najduže jednu godinu' covers every leave, since the sentence speaks of the whole time she uses it and the decision has no rule on the loss of a child; if it limited only the ordinary leave, nothing collides (no_collision_if_ordinary_leave_only). (b) 'Sva prava po osnovi porodiljnog dopusta' takes in the compensation, and 'sukladno posebnom zakonu' does not let a decision, which is no law, end it while the leave lasts; if it did, the labour law would give way and the pair be settled (settled_if_decision_counts). The decision rests on the federal laws on families with children, 36/99 čl. 90 st. 2 (1/13) and 52/22 čl. 46 (10/26; the preambles, read in the gazette pages, are not in the corpus text). Čl. 46 kept the cantonal rules on the mother's compensation for three years at most, to July 2025, until a special rule made under the labour law; none was found. (c) The compensation is the one the institute pays from the canton's budget; if the employer could owe it for the later days, both can be kept (no_collision_if_other_payer). Left outside: directors (labour law čl. 27 st. 4) and whoever is paid under the canton's pay laws, which give the compensation 'prema propisima kojima se uređuje ova oblast u Županiji' (8/22 čl. 32), so under the decision itself. Priority: a law and a bylaw of one canton; the law is the norm to apply (law_higher), which does not settle the pair, since the decision is unlawful where it collides. One year is counted as 365 days. The FBiH Zakon o radu čl. 66 is the same; similar caps in cantonal laws: BIH-4316, BIH-4474. Found in MH-3306. Texts: labour law 10/22 as published; the decision with 6/15 and 10/26 applied in the corpus, no official consolidation.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4433",
+      "theorem": "BihLaw.Findings.Bih4433.conflict"
+    }
   },
   {
     "id": "BIH-4434",
     "title": "Claim for pay compensation during maternity leave in Kanton 10: filed within 90 days of the birth, with a doctor's certificate for every month up to the end of the leave enclosed (maternity decision točka VI st. 3 item e, st. 5)",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -244425,7 +244433,12 @@
       "duty_norm": 1,
       "situation": "a mother who uses the whole year of leave and files the claim in time, within 90 days of the birth",
       "why_impossible": "the claim must enclose a doctor's certificate for each month until the end of the leave, and the certificates for months still to come do not exist when the claim is due"
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4434",
+      "theorem": "BihLaw.Findings.Bih4434.not_defect"
+    },
+    "rejected_reason": "The duty can be met in every case, proved in Lean (MH-3762): BihLaw.Findings.Bih4434.not_defect (¬ ImpossibleDuty), on the reading that item e describes a series of certificates, one a month, that runs as long as the leave: those of the months begun are enclosed with the claim, the others follow month by month. This is an inference, no clause: st. 3 says 'uz zahtjev se prilaže' and nothing speaks of later delivery. Grounds: 'pojedinačno za svaki mjesec … pa sve dok porodiljni dopust traje' has no use for one bundle; the institute is given the money for the month past (točka VII st. 1) and pays in proportion to the leave used (točka IV st. 2); the mother may end the leave after 42 days from the birth (Zakon o radu čl. 62 st. 3), so its last month is not known on the day of the claim; and the letter would keep every mother with an ordinary leave of a year from claiming in time. Read to the letter, all certificates at once, the duty is impossible only if no certificate is issued before its month begins (control impossible_if_all_at_once). No provision read in the corpus says so; if the coming months may be certified, the letter can be kept too (met_if_issued_ahead)."
   },
   {
     "id": "BIH-4435",
@@ -244965,9 +244978,13 @@
         "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the cantonal health insurance institute and the applicant. Witness: a mother who holds none of the three documents claims. The list is older (1/13, as replaced by 6/15) than the ban. Priority: the procedure law gives way only to a special federal law (čl. 2); a cantonal bylaw is none, so its own clause or silence on the procedure does not settle the pair. Same family as BIH-1575 and BIH-1191 (certified) and BIH-4018. Doubts: an applicant who already holds the document obtains nothing new; the list can be read as what the file must hold, completed by the body itself. The ban was written by 61/22.",
+    "explanation": "Addressee: the cantonal health insurance institute, which decides in the first instance with an appeal to the Ministry (točka VI st. 1), and the applicant. Witness: an employed mother in Livno; the birth is in the municipality's register, she encloses no extract and has none. The decision has the extract enclosed with her claim; the procedure law forbids the body to require it of her and has it obtain the data. Proved once in MH-3762 (Bih4443.conflict : GenuineConflict); a second theorem (conflict_widower) proves the same for a father whose wife died and the extract from the register of deaths (st. 4 a, which the decision asks for besides). Official records: the registers are 'osnovne službene evidencije' of the municipality (Zakon o matičnim knjigama čl. 2, 7), and čl. 6 st. 3 of that law itself has whoever decides on a citizen's right obtain the proof ex officio. For citizenship and residence the record is a condition of the model. Doubts: (1) the list may name what the file must hold, which the institute may complete itself; then nothing collides (apart_if_anyone_may_supply). Not taken: the documents are enclosures of the applicant's own claim and no clause has the institute obtain them. (2) Who already holds the document obtains nothing new (apart_if_held). Items d to f are not formalized. Unlike the decision of BIH-4444, this one has no clause that applies the procedure law. Priority: two legal orders; the procedure law gives way only to a special federal law (čl. 2), and a cantonal bylaw is none. The list is of 6/15, the ban of 61/22. Same family as BIH-1575, BIH-1191 and BIH-4444 (certified), BIH-4018, 4442, 4445. Found in MH-3306. Texts: the decision with 6/15 and 10/26 applied in the corpus, no official consolidation; the procedure law in a municipality's consolidated text, whose 2/98 base was not compared with an official copy.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4443",
+      "theorem": "BihLaw.Findings.Bih4443.conflict"
+    }
   },
   {
     "id": "BIH-4444",

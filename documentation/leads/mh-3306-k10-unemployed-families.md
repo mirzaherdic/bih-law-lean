@@ -16,6 +16,7 @@ Zakon o izvršnom postupku (čl. 6, 7, 117, 137, 138), Zakon o prekršajima (čl
 | Child allowance | BIH-4441 special school outside the canton, 4442 documents, 4446 entry into force of 3/18 |
 | Instruction 10/25 | BIH-4445 documents, 4447 who establishes the status, 4448 insured family members, 4449 life certificate, 4450 newborns |
 
+BIH-4432, 4433 and 4443 were proved once in MH-3762, which rejected BIH-4434 (certificates follow month by month).
 BIH-4435, 4436, 4437 and 4444 were proved once in MH-3763. BIH-4436 now covers permanent residents only: refugees fall under the state rulebook 43/17.
 
 ## Read and not added

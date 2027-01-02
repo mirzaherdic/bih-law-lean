@@ -52,6 +52,9 @@ Decided in MH-2460 on the labour laws of two cantons:
   clause such as čl. 6 st. 2 there, no right for who 'može koristiti' it under other rules, speaks against a further right), BIH-4331 and 4332 left candidates. Date the witness after 9 July 2025, when 52/22 čl. 46 stopped sending the compensation to the cantons' rules.
   So is whether the cantonal law is a 'drugi zakon' of its čl. 1, and, where the canton's article names only one group ('žena-majka', the time of the leave), whether its silence on the others refuses them or leaves a right
   not carried out (MH-3777, MH-3964, BIH-4376, 4377, proved twice, candidates): two more controls.
+- **The same questions where the limit stands in a cantonal bylaw against the canton's own labour law** (Kanton 10, decision 1/13 to 10/26; MH-3762, BIH-4432 father by agreement, 4433 one year of pay although the leave is extended after the child's
+  death; proved once): the bylaw is no 'poseban zakon', which weakens the reference but does not decide it. Prove as controls that it counts, another payer, and the limit read as an open list or for the ordinary leave only. Leave out whoever is paid under the canton's pay
+  laws: these send to 'propisi kojima se uređuje ova oblast u Županiji', so to the bylaw itself. Read the preamble for what the bylaw rests on.
 - **A cantonal chapter with the rights of 60/23 on civilian victims of war under the same names** (West Herzegovina, MH-3787 and MH-3965, BIH-4452 to 4454, certified; Kanton Sarajevo BIH-2592, 2593): read as the federal rights, which
   the canton regulates and may only widen (60/23 čl. 3, 4, 6, 56). An inference, no clause decides: prove a separate cantonal right as a control. Items f) to m) are left to cantonal rules (čl. 11 st. 3): how they are carried
   out, not who has them; the same control. Choosing and dating the witness: `documentation/leads/mh-3310-zzh-social-protection.md`.

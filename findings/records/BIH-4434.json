@@ -3,7 +3,7 @@
   "title": "Claim for pay compensation during maternity leave in Kanton 10: filed within 90 days of the birth, with a doctor's certificate for every month up to the end of the leave enclosed (maternity decision točka VI st. 3 item e, st. 5)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -50,5 +50,10 @@
     "duty_norm": 1,
     "situation": "a mother who uses the whole year of leave and files the claim in time, within 90 days of the birth",
     "why_impossible": "the claim must enclose a doctor's certificate for each month until the end of the leave, and the certificates for months still to come do not exist when the claim is due"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih4434",
+    "theorem": "BihLaw.Findings.Bih4434.not_defect"
+  },
+  "rejected_reason": "The duty can be met in every case, proved in Lean (MH-3762): BihLaw.Findings.Bih4434.not_defect (¬ ImpossibleDuty), on the reading that item e describes a series of certificates, one a month, that runs as long as the leave: those of the months begun are enclosed with the claim, the others follow month by month. This is an inference, no clause: st. 3 says 'uz zahtjev se prilaže' and nothing speaks of later delivery. Grounds: 'pojedinačno za svaki mjesec … pa sve dok porodiljni dopust traje' has no use for one bundle; the institute is given the money for the month past (točka VII st. 1) and pays in proportion to the leave used (točka IV st. 2); the mother may end the leave after 42 days from the birth (Zakon o radu čl. 62 st. 3), so its last month is not known on the day of the claim; and the letter would keep every mother with an ordinary leave of a year from claiming in time. Read to the letter, all certificates at once, the duty is impossible only if no certificate is issued before its month begins (control impossible_if_all_at_once). No provision read in the corpus says so; if the coming months may be certified, the letter can be kept too (met_if_issued_ahead)."
 }
