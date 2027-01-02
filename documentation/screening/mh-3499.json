@@ -1,0 +1,860 @@
+{
+ "issue": "MH-3499",
+ "kind": "retrospective",
+ "title": "ŽZH primary and secondary school laws after the correction 13/24 and the amendment 17/24: changed provisions searched again",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+   "fingerprint": "99c55d9cd970d9c9e7ccb72a1fceecf77ad80c0e8536373ad4d99edfe0834799",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli",
+   "fingerprint": "3ac187654a5f7db782a27042b8b54443f6cdbe50480cfd5ec80ebda6972e0dee",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "primary čl. 23 st. 1 (17/24)",
+     "secondary čl. 88 and 88a (11/24 čl. 15 as corrected by 13/24)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3499-zzh-school-laws.md"
+    ],
+    "note": "The changed provisions read against the rest of both acts and the framework law 18/03 čl. 42 and 43: table in the leads file. BIH-4283, found on the misprinted text, is rejected by proof."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "Zakon o odgoju i obrazovanju u osnovnoj školi čl. 1–106 with the articles 11/24 inserted (all entries, 11/24 applied)",
+     "Zakon o odgoju i obrazovanju u srednjoj školi čl. 1–115 with the articles 11/24 inserted (all entries, 11/24 applied)",
+     "Zakon o visokom obrazovanju čl. 1–166 (all)",
+     "against the state Okvirni zakon o osnovnom i srednjem obrazovanju (18/03) čl. 1–61, Okvirni zakon o srednjem stručnom obrazovanju i obuci (63/08) and Okvirni zakon o visokom obrazovanju (59/07, 59/09) čl. 1–66"
+    ],
+    "note": "Restated from MH-212, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md",
+     "documentation/leads/mh-211-zzh-education.md"
+    ],
+    "related": [
+     "BIH-0781",
+     "BIH-0782",
+     "BIH-0783",
+     "BIH-0784",
+     "BIH-0785",
+     "BIH-0786",
+     "BIH-0787",
+     "BIH-0788",
+     "BIH-0789",
+     "BIH-0790",
+     "BIH-0791",
+     "BIH-0792",
+     "BIH-0793",
+     "BIH-0794",
+     "BIH-0795",
+     "BIH-0796",
+     "BIH-0797"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "ZKP čl. 19, 2 st. 2",
+     "the provisions listed in the leads file"
+    ],
+    "note": "Restated from MH-2336, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-2336-bars-on-indictment.md"
+    ],
+    "related": [
+     "BIH-3424",
+     "BIH-3425",
+     "BIH-3426",
+     "BIH-3427",
+     "BIH-3428",
+     "BIH-3429",
+     "BIH-3430",
+     "BIH-3431",
+     "BIH-3432",
+     "BIH-3433",
+     "BIH-3434",
+     "BIH-3435",
+     "BIH-3436",
+     "BIH-3437",
+     "BIH-3438",
+     "BIH-3439",
+     "BIH-3440",
+     "BIH-3441",
+     "BIH-3442",
+     "BIH-3443",
+     "BIH-3444",
+     "BIH-3445",
+     "BIH-3446",
+     "BIH-3447",
+     "BIH-3448",
+     "BIH-3449",
+     "BIH-3450",
+     "BIH-3451",
+     "BIH-3452",
+     "BIH-3453",
+     "BIH-3454",
+     "BIH-3455",
+     "BIH-3456",
+     "BIH-3457",
+     "BIH-3458",
+     "BIH-3459",
+     "BIH-3460"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "ŽZH school laws čl. 77 st. 9 and čl. 86 st. 9 against Krivični zakon čl. 117 st. 2, čl. 118 st. 1 tač. b"
+    ],
+    "note": "Restated from MH-2833, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-2833-weapons-permits-after-conviction.md"
+    ],
+    "related": [
+     "BIH-4009"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "K10 primary čl. 42, 44, 84, 95",
+     "K10 secondary čl. 60",
+     "ŽZH primary čl. 79",
+     "ŽZH secondary čl. 86–88"
+    ],
+    "note": "Restated from MH-3024, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-3024-amendment-regression.md"
+    ],
+    "related": [
+     "BIH-0785",
+     "BIH-0787",
+     "BIH-4279",
+     "BIH-4280",
+     "BIH-4281",
+     "BIH-4283"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "K10 primary čl. 85, secondary čl. 61",
+     "HNK primary čl. 104b, secondary čl. 62a",
+     "P primary čl. 84, secondary čl. 45",
+     "ŽZH primary čl. 94, secondary čl. 103",
+     "ZRS čl. 20 st. 1–3"
+    ],
+    "note": "Restated from MH-3026, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-3026-five-cantons-education.md",
+     "BihLaw/Collective/CantonalEducation.lean"
+    ],
+    "related": [
+     "BIH-4045",
+     "BIH-4046",
+     "BIH-4269",
+     "BIH-4270",
+     "BIH-4271",
+     "BIH-4272",
+     "BIH-4273",
+     "BIH-4274",
+     "BIH-4275",
+     "BIH-4276"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "ZKP čl. 19 against bars on appointment because of an indictment"
+    ],
+    "note": "Restated from MH-3026, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-1947-bars-on-indictment.md",
+     "documentation/leads/mh-2336-bars-on-indictment.md",
+     "documentation/leads/mh-3026-five-cantons-education.md"
+    ],
+    "related": [
+     "BIH-3458"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "primary čl. 23 st. 1 (17/24)",
+     "secondary čl. 88 and 88a (11/24 čl. 15 as corrected by 13/24)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3499-zzh-school-laws.md"
+    ],
+    "note": "The changed provisions have no categories: one rule on the curriculum, one on moving to another school, one on moving between posts."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "primary čl. 34 st. 1–2, čl. 68 st. 1, 5, čl. 69 (grade band × failing grades × exam × difficulties × request)",
+     "secondary čl. 76 st. 1, 5 (failing grades × exam)"
+    ],
+    "note": "Restated from MH-212, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "the other closed lists: school kinds, pedagogical measures with imposing and appeal bodies, qualifications by post, who leads the school, board compositions, teaching days (primary čl. 30, 71, 76, 91, 93; secondary čl. 16, 18, 79–81, 86, 100, 102); kinds of institution, titles, election periods, minimum conditions, grounds of dismissal, student status, accreditation outcomes, grades (higher čl. 10, 30, 49, 55, 69–70, 77–80, 101, 134–135); triage's finite leads"
+    ],
+    "note": "Restated from MH-212, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "ZKP čl. 19, 2 st. 2",
+     "the suspension provisions of the cantonal acts listed in the leads file"
+    ],
+    "note": "Restated from MH-1592, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-1592-suspension-on-indictment.md"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "ZKP čl. 19, 2 st. 2",
+     "the provisions listed in the leads file"
+    ],
+    "note": "Restated from MH-2336, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-2336-bars-on-indictment.md"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125",
+     "the ten weapons laws: the condition of no conviction, the withdrawal of the approval, the taking of weapon and papers, the refusal",
+     "KS Zakon o socijalnoj zaštiti čl. 113–116",
+     "ŽZH school laws čl. 77 st. 9 and čl. 86 st. 9"
+    ],
+    "note": "Restated from MH-2833, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-2833-weapons-permits-after-conviction.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "primary čl. 23 st. 1 (17/24)",
+     "secondary čl. 88 and 88a (11/24 čl. 15 as corrected by 13/24)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3499-zzh-school-laws.md"
+    ],
+    "note": "Secondary čl. 88 has one date (30 June) and one count (once), each measured by no other rule of the act; the other changed provisions have none."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "primary čl. 68 st. 1, 5 tač. a and secondary čl. 76 st. 1, 5 tač. a (failing grades)",
+     "primary čl. 91 st. 7 and secondary čl. 100 st. 7 (acting director: a term of at most six months, renewal of at most six; competition three months before the end)",
+     "primary čl. 32 st. 1 with čl. 31 st. 2; secondary čl. 41 st. 1, 3 with čl. 40 st. 2 (weekly and daily hours)",
+     "higher čl. 135 st. 2, 6, 7, 8–10 (points and percentages), čl. 23 st. 2 / čl. 32 st. 2 (remedy periods)",
+     "primary čl. 64 st. 4, 6 and secondary čl. 72 st. 4 (general success by average)"
+    ],
+    "note": "Restated from MH-212, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "the other provisions with ages, counts, periods, dates, amounts and percentages of the three acts (leads files, section 5): triage's remaining groups (primary čl. 12, 32, 53, 70, 76; secondary čl. 14, 52, 61, 79, 100 st. 1 tač. b; higher čl. 23, 32, 57, 73, 74, 116), single thresholds, ages and mandates of different persons, fine ranges by addressee"
+    ],
+    "note": "Restated from MH-212, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "ZKP čl. 19, 2 st. 2",
+     "the suspension provisions of the cantonal acts listed in the leads file"
+    ],
+    "note": "Restated from MH-1592, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-1592-suspension-on-indictment.md"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "ZKP čl. 19, 2 st. 2",
+     "the provisions listed in the leads file"
+    ],
+    "note": "Restated from MH-2336, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-2336-bars-on-indictment.md"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125",
+     "the ten weapons laws: the condition of no conviction, the withdrawal of the approval, the taking of weapon and papers, the refusal",
+     "KS Zakon o socijalnoj zaštiti čl. 113–116",
+     "ŽZH school laws čl. 77 st. 9 and čl. 86 st. 9"
+    ],
+    "note": "Restated from MH-2833, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-2833-weapons-permits-after-conviction.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "primary čl. 23 st. 1 (17/24)",
+     "secondary čl. 88 and 88a (11/24 čl. 15 as corrected by 13/24)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3499-zzh-school-laws.md"
+    ],
+    "note": "Read: secondary čl. 88 and 88a and čl. 87 st. 4 and 5, which cite čl. 88, each have a case; so has primary čl. 102 st. 1 and 2 tač. b with čl. 23."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "conjunctions and cross-references of every article; in particular primary čl. 15 st. 8, 10, 11, 54, 58 st. 4, 72 st. 9, 79 st. 2, 83 st. 6, 91 st. 1, 92 st. 1, 93 st. 8, 102 tač. f; secondary čl. 62, 81 st. 9, 86 st. 4 tač. d, 87 st. 4–5, 103 st. 2, 111 tač. f, 114 st. 6; higher čl. 10 st. 2–4, 19 st. 4–5, 20 st. 4, 70 st. 1 tač. b, 87, 99, 128 st. 1, 151 st. 1 tač. b, 152 st. 1 tač. b–c"
+    ],
+    "note": "Restated from MH-212, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli corpus/canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "ZKP čl. 19, 2 st. 2",
+     "the suspension provisions of the cantonal acts listed in the leads file"
+    ],
+    "note": "Restated from MH-1592, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-1592-suspension-on-indictment.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "ZKP čl. 19, 2 st. 2",
+     "the provisions listed in the leads file"
+    ],
+    "note": "Restated from MH-2336, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-2336-bars-on-indictment.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125",
+     "the ten weapons laws: the condition of no conviction, the withdrawal of the approval, the taking of weapon and papers, the refusal",
+     "KS Zakon o socijalnoj zaštiti čl. 113–116",
+     "ŽZH school laws čl. 77 st. 9 and čl. 86 st. 9"
+    ],
+    "note": "Restated from MH-2833, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-2833-weapons-permits-after-conviction.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "K10 primary čl. 85, secondary čl. 61",
+     "HNK primary čl. 104b, secondary čl. 62a",
+     "P primary čl. 84, secondary čl. 45",
+     "ŽZH primary čl. 94, secondary čl. 103",
+     "P primary čl. 50–53"
+    ],
+    "note": "Restated from MH-3026, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-3026-five-cantons-education.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "primary čl. 23 st. 1 (17/24)",
+     "secondary čl. 88 and 88a (11/24 čl. 15 as corrected by 13/24)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3499-zzh-school-laws.md"
+    ],
+    "note": "Read: request by 30 June, decision by the end of the school year, a request earlier when a post falls vacant; each can be kept."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "primary event deadlines and transitional periods (čl. 15, 20, 21, 29, 30, 45, 47, 60, 68, 72, 78, 79, 81, 91 st. 7, 93 st. 4, 17, 103–105)",
+     "secondary (čl. 21 st. 3, 6, 8, 28, 38, 39, 53, 68, 76, 81, 84, 86, 87, 90, 94, 100 st. 7, 10, 102 st. 4, 17, 103, 112–114)",
+     "higher (čl. 16, 19, 20 st. 5, 25, 30, 98, 111, 116, 154–163; the founding, licensing and accreditation sequence)"
+    ],
+    "note": "Restated from MH-212, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli corpus/canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "ZKP čl. 19, 2 st. 2",
+     "the suspension provisions of the cantonal acts listed in the leads file"
+    ],
+    "note": "Restated from MH-1592, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-1592-suspension-on-indictment.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "ZKP čl. 19, 2 st. 2",
+     "the provisions listed in the leads file"
+    ],
+    "note": "Restated from MH-2336, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-2336-bars-on-indictment.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125",
+     "the ten weapons laws: the condition of no conviction, the withdrawal of the approval, the taking of weapon and papers, the refusal",
+     "KS Zakon o socijalnoj zaštiti čl. 113–116",
+     "ŽZH school laws čl. 77 st. 9 and čl. 86 st. 9"
+    ],
+    "note": "Restated from MH-2833, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-2833-weapons-permits-after-conviction.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "K10 primary čl. 85, secondary čl. 61",
+     "HNK primary čl. 104b, secondary čl. 62a",
+     "P primary čl. 84, secondary čl. 45",
+     "ŽZH primary čl. 94, secondary čl. 103",
+     "P primary čl. 50–53"
+    ],
+    "note": "Restated from MH-3026, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-3026-five-cantons-education.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "primary čl. 23 st. 1 (17/24)",
+     "secondary čl. 88 and 88a (11/24 čl. 15 as corrected by 13/24)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3499-zzh-school-laws.md"
+    ],
+    "note": "definitions.py run on the texts as they are now: two definitions (Ocjena rada ravnatelja, primary čl. 91 st. 10, secondary čl. 100 st. 10), the pair MH-212 reviewed; the changed provisions define nothing.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "K10 primary čl. 85, secondary čl. 61",
+     "HNK primary čl. 104b, secondary čl. 62a",
+     "P primary čl. 84, secondary čl. 45",
+     "ŽZH primary čl. 94, secondary čl. 103",
+     "P primary čl. 50–53"
+    ],
+    "note": "Restated from MH-3026, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-3026-five-cantons-education.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "primary čl. 23 st. 1 (17/24)",
+     "secondary čl. 88 and 88a (11/24 čl. 15 as corrected by 13/24)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3499-zzh-school-laws.md"
+    ],
+    "note": "Read: staff who want to move to another school, and those who want another post in their school, each have a rule; the minister adopts the primary curriculum. The gap of MH-211 (no rule on moves between schools) came from the misprint."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "primary čl. 1 st. 1 (express domain, items a–k) with čl. 34, 45, 68, 71, 79, 91, 94",
+     "secondary čl. 1 st. 1 (express domain) with čl. 73, 76–77, 79, 86–88, 100, 102–103",
+     "higher čl. 1 (express domain) with čl. 15, 47–58, 89–118"
+    ],
+    "note": "Restated from MH-212, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli corpus/canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "ZKP čl. 19, 2 st. 2",
+     "the suspension provisions of the cantonal acts listed in the leads file"
+    ],
+    "note": "Restated from MH-1592, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-1592-suspension-on-indictment.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "ZKP čl. 19, 2 st. 2",
+     "the provisions listed in the leads file"
+    ],
+    "note": "Restated from MH-2336, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-2336-bars-on-indictment.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125",
+     "the ten weapons laws: the condition of no conviction, the withdrawal of the approval, the taking of weapon and papers, the refusal",
+     "KS Zakon o socijalnoj zaštiti čl. 113–116",
+     "ŽZH school laws čl. 77 st. 9 and čl. 86 st. 9"
+    ],
+    "note": "Restated from MH-2833, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-2833-weapons-permits-after-conviction.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "primary čl. 23 st. 1 (17/24)",
+     "secondary čl. 88 and 88a (11/24 čl. 15 as corrected by 13/24)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3499-zzh-school-laws.md"
+    ],
+    "note": "Read: čl. 88a from 5. 6. 2024 (a correction does not move the date), čl. 88 without a break since 24. 11. 2017, primary čl. 23 st. 1 as 17/24 wrote it from 8. 8. 2024. No transitional clause in 13/24 or 17/24."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "primary čl. 103–106 and the 11/24 edits",
+     "secondary čl. 112–115 and the 11/24 edits",
+     "higher čl. 154–166"
+    ],
+    "note": "Restated from MH-212, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "ZKP čl. 19, 2 st. 2",
+     "the suspension provisions of the cantonal acts listed in the leads file"
+    ],
+    "note": "Restated from MH-1592, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-1592-suspension-on-indictment.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "ZKP čl. 19, 2 st. 2",
+     "the provisions listed in the leads file"
+    ],
+    "note": "Restated from MH-2336, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-2336-bars-on-indictment.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125",
+     "the ten weapons laws: the condition of no conviction, the withdrawal of the approval, the taking of weapon and papers, the refusal",
+     "KS Zakon o socijalnoj zaštiti čl. 113–116",
+     "ŽZH school laws čl. 77 st. 9 and čl. 86 st. 9"
+    ],
+    "note": "Restated from MH-2833, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "evidence": [
+     "documentation/leads/mh-2833-weapons-permits-after-conviction.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "primary čl. 23 st. 1 (17/24)",
+     "secondary čl. 88 and 88a (11/24 čl. 15 as corrected by 13/24)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3499-zzh-school-laws.md"
+    ],
+    "note": "No duties on parts of one whole in the changed provisions."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "the act"
+    ],
+    "note": "Restated from MH-2833, not searched again: of the two acts only primary čl. 23 st. 1 and secondary čl. 88 and 88a changed since (both articles.jsonl compared word for word), and those are read in the first entry.",
+    "whole_act": true
+   }
+  ],
+  "amendment_regression": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "every edit of the two edit lists, and the references of both acts"
+    ],
+    "replaces": [
+     "MH-3024"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3499-zzh-school-laws.md"
+    ],
+    "command": [
+     "python3 scripts/lint/constitution_base.py zzh-primary OUT/zzh-primary",
+     "python3 scripts/lint/amendment.py --base OUT/zzh-primary/base.jsonl --meta corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli/meta.json --edits OUT/zzh-primary/edits.json --rel canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "python3 scripts/lint/constitution_base.py zzh-secondary OUT/zzh-secondary",
+     "python3 scripts/lint/amendment.py --base OUT/zzh-secondary/base.jsonl --meta corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli/meta.json --edits OUT/zzh-secondary/edits.json --rel canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "note": "Forward from the first text of the ingest recipe: primary 57 edits, 0 defects before, 0 after; secondary 59 edits (čl. 15 of 11/24 as corrected by 13/24), 1 before, 0 after (čl. 40, put right by 11/24). The edits that changed since MH-3024 were read against the rest of both acts; čl. 86 st. 4 tač. d still cites čl. 16 for čl. 88a, a wrong number."
+   }
+  ]
+ }
+}

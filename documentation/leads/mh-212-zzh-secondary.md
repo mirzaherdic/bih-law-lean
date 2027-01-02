@@ -3,6 +3,10 @@
 Reader's notes for one act of the MH-212 stage. The parent session rereads every candidate and decides; nothing here
 is in `findings/findings.json`.
 
+> **Corrected in MH-3499.** This file reads čl. 88 as 11/24 printed it, a rule on moves inside one school. The correction 13/24 makes that text čl. 88a;
+> čl. 88 of 20/17 (moving to another school) stands, so čl. 87 st. 4 and 5 cite a live rule, and "čl. 88" below for moves in one school means čl. 88a.
+> Reread with the right text: `mh-3499-zzh-school-laws.md`. No disposition changes.
+
 ## 1. Read in full
 
 - `corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli/` (Zakon o odgoju i obrazovanju

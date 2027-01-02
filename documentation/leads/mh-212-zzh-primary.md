@@ -48,7 +48,7 @@ schedule was written.
   'canton:Zapadnohercegovački'.
 - **Where the act meets the ŽZH secondary law** (`zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli`), I read čl. 52
   (enrolment after primary school, age 17/18), čl. 87 (the same register of unassigned staff of primary and secondary
-  schools, word for word as primary čl. 78) and čl. 88 (since 11/24, moves inside one school). I also read its table of
+  schools, word for word as primary čl. 78) and čl. 88 (read then as moves inside one school; that text is čl. 88a, 13/24, MH-3499). I also read its table of
   contents.
 - **FBiH Zakon o radu** (Službene novine Federacije BiH 26/16, 89/18, 23/20, 44/22, 39/24), cited by the act as 'općim
   propisima o radu' and 'važećim zakonom o radu' (čl. 75 st. 1, čl. 77 st. 8, čl. 78 st. 5). I read čl. 1 (other laws
@@ -457,7 +457,8 @@ Doubts:
 
 One note from the secondary-law side: the secondary lead says moves between schools 'now have no rule' after 11/24 replaced
 secondary čl. 88. Primary čl. 79 st. 1 governs 'Zaposlenici primljeni na neodređeno vrijeme u osnovnim i srednjim školama
-Županije', so secondary-school staff move under the primary law. For the secondary reader.
+Županije', so secondary-school staff move under the primary law. For the secondary reader. (MH-3499: secondary čl. 88 was never replaced; the
+correction 13/24 makes the new text čl. 88a.)
 
 ## 4. Considered and dropped
 

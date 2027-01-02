@@ -119,8 +119,8 @@ Amendment regression: MH-3024 (done, no candidate). Rest of the searches: MH-302
 | Act | Gazettes in the text | Norms | Findings: certified / open / rejected | Techniques still open in the ledger |
 |---|---|---:|---|---|
 | `canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih` | 17/15 | 206 | 4 / 0 / 0 | `joint_compliance` |
-| `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli` | 20/17, 11/24 | 688 | 9 / 1 / 1 | `semantic`, `amendment_regression` |
-| `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli` | 20/17, 11/24 | 743 | 5 / 1 / 2 | `semantic`, `amendment_regression` |
+| `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli` | 20/17, 11/24, 17/24 | 689 | 9 / 1 / 1 | `semantic`, `amendment_regression` |
+| `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli` | 20/17, 11/24, 13/24 | 751 | 5 / 1 / 2 | `semantic`, `amendment_regression` |
 | `canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi` | 7/98 | 188 | 9 / 0 / 1 | `joint_compliance` |
 | `canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija` | 17/18 | 81 | 1 / 0 / 1 | none |
 | `canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji` | 7/14 | 205 | 2 / 1 / 0 | none |
@@ -129,7 +129,7 @@ Amendment regression: MH-3024 (done, no candidate). Rest of the searches: MH-302
 | `canton-zapadnohercegovacki/zakon-o-ustanovama` | 7/98, 21/12, 2/21 | 196 | 2 / 0 / 2 | `gap`, `amendment_regression` |
 | `canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju` | 10/09 | 796 | 7 / 0 / 1 | `joint_compliance` |
 
-Amendment regression: MH-3024 (done, BIH-4283). Rest of the searches: MH-3026. Law on research 7/98 and its rulebooks: ingested by MH-3186; norms: MH-3496 (done: 132, 51 and 65 norms; search MH-3644). Bylaws: MH-3187, MH-3188 (done: 3 acts; norms MH-3497), MH-3498 (done: 8 acts; norms MH-3652 to 3654, rest MH-3655), MH-3189 (norms MH-3503 to MH-3505). Both school laws lack an act of 2024 (13/24, 17/24): MH-3499.
+Amendment regression: MH-3024 (done, BIH-4283; rejected in MH-3499). Rest of the searches: MH-3026. Law on research 7/98 and its rulebooks: ingested by MH-3186; norms: MH-3496 (done: 132, 51 and 65 norms; search MH-3644). Bylaws: MH-3187, MH-3188 (done: 3 acts; norms MH-3497), MH-3498 (done: 8 acts; norms MH-3652 to 3654, rest MH-3655), MH-3189 (norms MH-3503 to MH-3505). The acts of 2024 the school laws lacked (13/24, 17/24) are applied: MH-3499 (done; changed provisions searched again).
 
 ### Kanton Sarajevo
 

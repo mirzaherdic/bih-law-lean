@@ -460,23 +460,18 @@
   "text": "(11) Za vrijeme suspenzije zaposlenik prima 80% svoje plaće do donošenja pravomoćne presude."
  },
  {
-  "op": "replace_article",
+  "op": "insert_article",
   "by": "11/24 čl. 15",
-  "article": "čl. 88",
-  "expect": "(1)",
-  "paragraphs": [
-   "(1) Zaposlenik škole koji je zasnovao radni odnos na neodređeno vrijeme može prijeći s jednog radnog mjesta na drugo radno mjesto ukoliko ispunjava uvijete za to radno mjesto.",
-   "(2) Kriteriji i način prelaska iz stavka (1) ovog članka utvrđuju se Pravilnikom o radu škole."
-  ]
- },
- {
-  "op": "replace",
-  "by": "11/24 čl. 15",
-  "article": "čl. 88",
-  "field": "heading",
-  "old": "(Prelazak zaposlenika iz jedne škole u drugu)",
-  "new": "(Prelazak zaposlenika s jednog radnog mjesta na drugo u istoj školi)",
-  "count": 1
+  "after": "čl. 88",
+  "article": {
+   "article": "čl. 88a",
+   "heading": "(Prelazak zaposlenika s jednog radnog mjesta na drugo u istoj školi)",
+   "paragraphs": [
+    "(1) Zaposlenik škole koji je zasnovao radni odnos na neodređeno vrijeme može prijeći s jednog radnog mjesta na drugo radno mjesto ukoliko ispunjava uvijete za to radno mjesto.",
+    "(2) Kriteriji i način prelaska iz stavka (1) ovog članka utvrđuju se Pravilnikom o radu škole."
+   ]
+  },
+  "note": "as corrected by the Ispravka 13/24 (item 457): 'Iza članka 88. dodaje se novi članak 88a. koji glasi: „Članak 88a.“' in place of 'Članak 88. mijenja se i glasi: „Članak 88.“'"
  },
  {
   "op": "insert_paragraph",

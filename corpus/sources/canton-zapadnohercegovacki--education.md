@@ -12,8 +12,8 @@ on 2026-12-20.
 
 | Act | Gazette | Status |
 |---|---|---|
-| Zakon o odgoju i obrazovanju u osnovnoj školi | Narodne novine Županije Zapadnohercegovačke 20/17 of 16. 11. 2017 (item 459, pp. 726–746; Assembly, 15. 11. 2017, Broj: 01-02-1-XXVII-1158/17), Zakon o izmjenama i dopunama 11/24 of 28. 5. 2024 (item 367, Broj: 01-02-1-XV-679/24) | **Ingested**, 11/24 applied by amend.py; 110 articles, 688 norms |
-| Zakon o odgoju i obrazovanju u srednjoj školi | 20/17 (item 460, pp. 746–768), Zakon o izmjenama i dopunama 11/24 (item 368, Broj: 01-02-1-XV-680/24) | **Ingested**, 11/24 applied; 118 articles, 743 norms |
+| Zakon o odgoju i obrazovanju u osnovnoj školi | Narodne novine Županije Zapadnohercegovačke 20/17 of 16. 11. 2017 (item 459, pp. 726–746; Assembly, 15. 11. 2017, Broj: 01-02-1-XXVII-1158/17), Zakon o izmjenama i dopunama 11/24 of 28. 5. 2024 (item 367, Broj: 01-02-1-XV-679/24) | **Ingested**, 11/24 applied by amend.py; 110 articles; 17/24 added by MH-3499 (own section below) |
+| Zakon o odgoju i obrazovanju u srednjoj školi | 20/17 (item 460, pp. 746–768), Zakon o izmjenama i dopunama 11/24 (item 368, Broj: 01-02-1-XV-680/24) | **Ingested**, 11/24 applied; corrected by 13/24 in MH-3499 (own section below) |
 | Zakon o visokom obrazovanju | 10/09 of 6. 7. 2009 (item 309, pp. 906–931; Assembly, 6. 7. 2009) | **Ingested**, as published (no amending act found); 166 articles, 796 norms |
 | Zakon o srednjem strukovnom obrazovanju i obuci u Županiji Zapadnohercegovačkoj | 2/25 of 23. 1. 2025 | Ingested by MH-794 (its own section below) |
 | Zakon o predškolskom odgoju i naobrazbi, Zakon o obrazovanju odraslih, Zakon o priznavanju inozemnih obrazovnih kvalifikacija, Zakon o prosvjetnoj inspekciji, Zakon o udžbenicima (with its 2024 amendment) | on the Ministry's media library | Outside "primary, secondary and higher education"; MH-795: the first four ingested; MH-865: the textbook law (own sections below) |
@@ -272,8 +272,7 @@ clause; `render_outlines.py --text` draws the pages. The Ministry also posts 15/
 in the lists of contents of the issues of 2023 to 2025 (all but 1/23), read in MH-3188; for 2020 to 2022 this rests on the sweep of MH-3012, which lists none.
 Issues of 2026 need a subscription.
 
-**Found on the way: two acts of 2024 missing from the school laws** (MH-3499). 13/24 (item 457) corrects 11/24 čl. 15: the new text is čl. 88a of
-the secondary school law, not čl. 88. 17/24 (Zakon o dopuni) adds words to čl. 23 st. (1) of the primary school law.
+**Found on the way: two acts of 2024 missing from the school laws** (MH-3499). Both are applied since; section "correction 13/24 and amendment 17/24" below.
 
 ### ŽZH: rulebooks on school workload, registers, textbooks, adult, higher and vocational education (MH-3189)
 
@@ -309,7 +308,7 @@ PDFs of 4/20 (both rulebooks) and 25/25 repeat the gazette pages and were not us
 - **Amendment check** (titles of rulebooks, and repeal clauses in the full texts of 2017 to 2025): the yearly indexes 2009 to 2015 (that of 2012 is partly garbled), the contents of every issue from 1/16 to 27/25, and the Ministry's media list
   to December 2026. Only 12/26 amends one of these acts. Not seen: the issues of 2026, but for the pages the Ministry posts.
 - Fees for the adult-education procedures (1/18 čl. 20 st. (9), (11)) are to be set by a special act; no such act is in these lists.
-- The amendments 13/24 (a correction) and 17/24 of the school laws, cited by the acts of 2026, are not applied in the corpus: MH-3499.
+- The amendments 13/24 (a correction) and 17/24 of the school laws, cited by the acts of 2026, are applied since MH-3499.
 
 ### ŽZH: rulebooks on exams, staff qualifications, gifted pupils and pupils with difficulties (MH-3498)
 
@@ -338,3 +337,17 @@ Ministry's file list to December 2026 shows none. Issues of 2026 need a subscrip
 - Pravilnik o uvjetima i načinu polaganja popravnih ispita u osnovnim školama, 6/09 (yearly index, item 10).
 - Pravilnik o završavanju osnovnog školovanja odraslih polaganjem ispita, 18/09, p. 1268; Poslovnik o radu ispitnog povjerenstva (preschool staff), index of 2008.
 - Pravilnik o polaganju predmetnih i razrednih ispita u osnovnoj školi, 18/09, p. 1270: same subject as 17/13, which repeals only 6/98.
+
+### ŽZH: correction 13/24 and amendment 17/24 of the school laws (MH-3499)
+
+Recipe: `scripts/corpus/zzh_education.py`. Read on 2027-01-02. Whole issues from the Assembly's guest archive (`zzh_pay_base.archive`), text layer.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Ispravka Zakona o izmjenama i dopunama Zakona o odgoju i obrazovanju u srednjoj školi | 13/24 of 25. 6. 2024 (item 457, PDF page 32; Broj: 01-02-5-840/24; the Assembly's secretary, under čl. 144 of its rules of procedure) | **Applied**: 11/24 čl. 15 adds čl. 88a, čl. 88 stands |
+| Zakon o dopuni Zakona o odgoju i obrazovanju u osnovnoj školi | 17/24 of 31. 7. 2024 (item 526, PDF page 16; Broj: 01-02-1-XVI-995/24; in force 8. 8. 2024) | **Applied** to čl. 23 st. (1) |
+
+SHA-256: 13/24 `c687dfe5f9f3922077310927371bd3ae9f282809acd8579e5a91e4e2cc98539e`, 17/24 `f52c68017894482d692191342f755834ed7e02db2ab624565b80b3d3bf8b78c3`.
+
+**Amendment check.** 17/24 cites its base as 20/17 and 11/24. The rulebook amendment 24/26 of 23. 11. 2026 cites these two acts beside 11/24 (MH-3188) and no later
+one. The contents of the issues after 17/24 were not searched again here. Issues of 2026 need a subscription and were not searched for the two laws. The Ministry's posted files of 11/24 do not mention the correction.

@@ -7,16 +7,18 @@ The canton's laws on primary, secondary and higher education, each in its curren
 (corpus/sources/canton-zapadnohercegovacki.md, "ŽZH: education laws (MH-211)"):
 
   * Zakon o odgoju i obrazovanju u osnovnoj školi, Narodne novine Županije Zapadnohercegovačke 20/17 (item 459), with
-    the Zakon o izmjenama i dopunama 11/24 (item 367) applied by amend.py;
+    the Zakon o izmjenama i dopunama 11/24 (item 367) and the Zakon o dopuni 17/24 (item 526; MH-3499) applied by amend.py;
   * Zakon o odgoju i obrazovanju u srednjoj školi, 20/17 (item 460), with the Zakon o izmjenama i dopunama 11/24
-    (item 368) applied by amend.py;
+    (item 368) applied by amend.py as the Ispravka 13/24 (item 457; MH-3499) corrects it: the text of its čl. 15 is a new
+    čl. 88a, and čl. 88 stands;
   * Zakon o visokom obrazovanju, 10/09 (item 309), no amending act found.
 
 Source: the canton's Ministry of Education, Science, Culture and Sport (mozkszzh.gov.ba) posts each law as the gazette
 pages of its issue. The base laws are 'Microsoft: Print To PDF' copies of scanned pages traced to filled paths, with
 no text layer and no font; they are read glyph by glyph by zzh_reader.py with the shapes labelled once in
 scripts/corpus/outline_glyphs/zzh-narodne-novine-education.json. The amending laws of 11/24 are gazette pages with a
-text layer (pdf_text.py). The recipe
+text layer (pdf_text.py); 13/24 and 17/24 are whole issues from the Assembly's archive, entered as a guest
+(zzh_pay_base.archive), with a text layer (zzh_gazette.py). The recipe
 
   1. reads the base law's pages into logical lines (zzh_reader.logical_lines) and joins the printed lines of each.
      A hyphen at a line end is kept where the act prints the same compound with its hyphen inside a line, dropped
@@ -46,6 +48,8 @@ sys.path.insert(0, str(HERE))
 import amend  # noqa: E402
 import pdf_text  # noqa: E402
 import usk_education as usk  # noqa: E402
+import zzh_gazette  # noqa: E402
+import zzh_pay_base  # noqa: E402
 import zzh_reader  # noqa: E402
 from fetch_act import USER_AGENT, check_sequence, count_articles, split_articles  # noqa: E402
 
@@ -73,6 +77,13 @@ FILES = {
         "url": MINISTRY + "/wp-content/uploads/2024/08/"
                           "Zakon-o-izmjenama-i-dopunama-Zakona-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
         "sha256": "869c59ee6a3a8f807f3a971923694c2c427c279bb0a6b54bd1e8afc343f9d350"},
+    # whole issues from the Assembly's archive (2027-01-02, MH-3499): `archive` is (year, number)
+    "zzh-2024-13.pdf": {
+        "url": zzh_pay_base.ARCHIVE, "archive": ("2024", "13"),
+        "sha256": "c687dfe5f9f3922077310927371bd3ae9f282809acd8579e5a91e4e2cc98539e"},
+    "zzh-2024-17.pdf": {
+        "url": zzh_pay_base.ARCHIVE, "archive": ("2024", "17"),
+        "sha256": "f52c68017894482d692191342f755834ed7e02db2ab624565b80b3d3bf8b78c3"},
 }
 
 ACTS = {
@@ -84,7 +95,11 @@ ACTS = {
         "title_lines": ("ZAKON", "O ODGOJU I OBRAZOVANJU", "U OSNOVNOJ ŠKOLI"),
         "amendments": [{"issue": "11/24", "item": "367", "file": "nn-zzh-11-2024-osnovna-skola.pdf",
                         "title": "ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ ŠKOLI",
-                        "signature": "Broj: 01-02-1-XV-679/24"}],
+                        "signature": "Broj: 01-02-1-XV-679/24"},
+                       {"issue": "17/24", "item": "526", "file": "zzh-2024-17.pdf", "pages": (16,),
+                        "kind": "the Zakon o dopuni",
+                        "title": "ZAKON O DOPUNI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ ŠKOLI",
+                        "signature": "Broj: 01-02-1-XVI-995/24"}],
         "compounds": [], "divided": [],
     },
     "zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli": {
@@ -95,7 +110,15 @@ ACTS = {
         "title_lines": ("ZAKON", "O ODGOJU I OBRAZOVANJU", "U SREDNJOJ ŠKOLI"),
         "amendments": [{"issue": "11/24", "item": "368", "file": "nn-zzh-11-2024-srednja-skola.pdf",
                         "title": "ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O ODGOJU I OBRAZOVANJU U SREDNJOJ ŠKOLI",
-                        "signature": "Broj: 01-02-1-XV-680/24"}],
+                        "signature": "Broj: 01-02-1-XV-680/24"},
+                       # no edit of its own: it says how čl. 15 of 11/24 reads, and the edit list applies čl. 15 so
+                       {"issue": "13/24", "item": "457", "file": "zzh-2024-13.pdf", "pages": (32,),
+                        "kind": "the Ispravka", "correction": True,
+                        "title": "ISPRAVKU ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O ODGOJU I OBRAZOVANJU U SREDNJOJ ŠKOLI",
+                        "signature": "Broj: 01-02-5-840/24",
+                        "words": ["u članku 15. umjesto riječi: „Članak 88. mijenja se i glasi: „Članak 88.“",
+                                  "trebaju stajati riječi: „Iza članka 88. dodaje se novi članak 88a. koji glasi: "
+                                  "„Članak 88a.“"]}],
         "compounds": ["pedagoško-psihološko"], "divided": [],
     },
     "zakon-o-visokom-obrazovanju": {
@@ -127,9 +150,12 @@ FIXES = {
 def fetch(name: str, folder: Path, offline: bool) -> bytes:
     path = folder / name
     if not offline or not path.exists():
-        req = urllib.request.Request(FILES[name]["url"], headers={"User-Agent": USER_AGENT})
-        with urllib.request.urlopen(req, timeout=120) as r:
-            data = r.read()
+        if "archive" in FILES[name]:
+            data = zzh_pay_base.archive(*FILES[name]["archive"])
+        else:
+            req = urllib.request.Request(FILES[name]["url"], headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                data = r.read()
         folder.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
     data = path.read_bytes()
@@ -215,7 +241,10 @@ def fixed(lines: list[str], fixes: list[tuple[str, str, int]]) -> list[str]:
 
 def amending_text(raw: bytes, amendment: dict) -> str:
     """The amending act in its issue, from its title to its signature, as one string."""
-    lines = pdf_text.paragraphs(pdf_text.drop_running(pdf_text.page_lines(raw)))
+    if "pages" in amendment:   # a whole issue from the archive
+        lines = [row.text for row in zzh_gazette.rows(raw) if row.page in amendment["pages"]]
+    else:
+        lines = pdf_text.paragraphs(pdf_text.drop_running(pdf_text.page_lines(raw)))
     text = "\n".join(lines)
     title = re.sub(r"\s+", " ", text)
     start = title.find(amendment["title"])
@@ -224,7 +253,11 @@ def amending_text(raw: bytes, amendment: dict) -> str:
     end = title.find(amendment["signature"], start)
     if end < 0:
         raise SystemExit(f"{amendment['issue']}: signature not found")
-    return title[start:end]
+    found = title[start:end]
+    for words in amendment.get("words", ()):
+        if bare(words) not in bare(found):
+            raise SystemExit(f"{amendment['issue']}: not on the page: {words!r}")
+    return found
 
 
 def squeeze(text: str) -> str:
@@ -304,7 +337,7 @@ SOURCE_NOTE = (
     "Source: the gazette pages of the act's issue as the Ministry of Education, Science, Culture and Sport of Županija "
     "Zapadnohercegovačka (Ministarstvo obrazovanja, znanosti, kulture i športa) posts them in its WordPress media "
     "library (mozkszzh.gov.ba, /wp-content/uploads/…; listed by /wp-json/wp/v2/media?search=zakon). The gazette's own "
-    "archive (skupstina-zzh.ba, NarodneNovineApp) needs a subscriber's login. The base law's file is a 'Microsoft: Print "
+    "archive (skupstina-zzh.ba, NarodneNovineApp) is open to guests for issues older than 365 days. The base law's file is a 'Microsoft: Print "
     "To PDF' copy of the scanned pages traced to filled paths, with no text layer and no font: read glyph by glyph "
     "(scripts/corpus/zzh_reader.py) with each shape labelled once from drawings of it "
     "(scripts/corpus/outline_glyphs/zzh-narodne-novine-education.json, tied to the files' SHA-256). Every word of "
@@ -326,6 +359,9 @@ NOTES = {
         "adds 'novi stavci (9), (10), (11)' after the former st. (7), which becomes st. (8), and quotes them as '(8)', "
         "'(9)', '(10)': numbered (9) to (11) here. 11/24 čl. 20 to 24 are its own transitional and final provisions "
         "(not applied to the text).",
+        "17/24 of 31. 7. 2024 (MH-3499; in force on the eighth day after publication, 8. 8. 2024) adds 'koje donosi "
+        "ministar.' after 'kurikula' in čl. 23 st. (1); its quoted full stop is the one that already ends the sentence. "
+        "From 5. 6. to 7. 8. 2024 the paragraph, as 11/24 wrote it, named no body.",
     ],
     "zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli": [
         "Printed as published: čl. 4 prints its item 'd) d) djelatnosti odgoja i obrazovanja u srednjoj školi …'; čl. 90 "
@@ -341,6 +377,12 @@ NOTES = {
         "programa', the Framework Law's term). 11/24 čl. 14 st. 2 quotes the new čl. 86 st. (4) tač. d) as '(d) na "
         "temelju …' and cites 'člankom 16.' (written 'd)', the citation as printed). 11/24 čl. 22 to 26 are its own "
         "transitional and final provisions (not applied to the text).",
+        "11/24 čl. 15 is applied as the Assembly's secretary corrected it in 13/24 of 25. 6. 2024 (MH-3499). 11/24 "
+        "printed 'Članak 88. mijenja se i glasi: „Članak 88.“'; the correction, made after comparison with the original "
+        "text and the amendment, reads 'Iza članka 88. dodaje se novi članak 88a. koji glasi: „Članak 88a.“'. So čl. 88 of "
+        "20/17 (moving to another school) stands and the new text (moving between posts in one school) is čl. 88a. Until "
+        "MH-3499 this corpus had the new text under čl. 88. Čl. 88 st. (1) prints 'potrebna isti smjer'. Later acts that "
+        "cite this law with 17/24 mean 13/24: 17/24 amends the primary school law only.",
     ],
     "zakon-o-visokom-obrazovanju": [
         "Printed as published: čl. 61 numbers its paragraphs (1), (3), (4), (5), (6); čl. 113 (1) to (6), (8), (9); čl. "
@@ -368,9 +410,11 @@ def write(slug: str, act: dict, articles: list[dict], raws: dict, hyphens: dict,
         raise SystemExit(f"{slug}: an edit list for an act with no amending act")
     check_sequence(articles)
     folder = ROOT / "corpus" / JURISDICTION / slug
-    numbers = [act["issue"]] + [a["issue"] for a in act["amendments"]]
+    numbers = [act["issue"]] + [a["issue"] + (" (ispravka)" if a.get("correction") else "") for a in act["amendments"]]
     kept, dropped = sorted(set(hyphens["kept"])), sorted(set(hyphens["dropped"]))
     sources = [FILES[act["file"]]["url"]] + [FILES[a["file"]]["url"] for a in act["amendments"]]
+    applied = "; ".join(f"{a.get('kind', 'the Zakon o izmjenama i dopunama')} {a['issue']} (item {a['item']}, {a['signature']})"
+                        for a in act["amendments"]) + (" was" if len(act["amendments"]) == 1 else " were")
     print(f"{slug}: {count_articles(articles)} articles; {len(log)} edits")
     meta = {
         "title": act["title"],
@@ -384,9 +428,7 @@ def write(slug: str, act: dict, articles: list[dict], raws: dict, hyphens: dict,
         "notes": [
             (f"No consolidated text: the base is the law as the Assembly of Županija Zapadnohercegovačka adopted it and "
              f"published it in {act['issue']} (pages {act['pages']}, item {act['item']}; masthead '{act['masthead']}'); "
-             + "; ".join(f"the Zakon o izmjenama i dopunama {a['issue']} (item {a['item']}, {a['signature']})"
-                         for a in act["amendments"])
-             + f" was applied by scripts/corpus/amend.py from scripts/corpus/amendments/{JURISDICTION}-{slug}.json, "
+             + applied + f" applied by scripts/corpus/amend.py from scripts/corpus/amendments/{JURISDICTION}-{slug}.json, "
              "each inserted text checked against the amending act's text layer (quotation marks and whitespace aside; "
              "edits marked 'unquoted' write a case form or a paragraph number the amending act states but does not "
              "quote)."

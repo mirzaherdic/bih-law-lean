@@ -36,7 +36,8 @@ cross-reference linter does not catch (it found no entry in these acts: 251 chai
 
 - čl. 86 st. 4 tač. d as 11/24 wrote it cites 'člankom 16.' (the kinds of schools); čl. 88 seems meant. čl. 87 st. 4–5 still
   send moves to another school to čl. 88, which 11/24 replaced by moves between posts in the same school: moves between
-  schools now have no rule.
+  schools now have no rule. (MH-3499: wrong; the
+  correction 13/24 makes the new text čl. 88a and čl. 88 stands.)
 - čl. 40 st. 2 (the director may extend daily and weekly teaching, with the minister's consent) against čl. 41 st. 1 as
   replaced by 11/24 ('ne može iznositi više od 35 sati tjedno, odnosno 7 sati dnevno').
 - čl. 21 st. 3, 6 and 8: an elaborate filed by the 31 January deadline may be decided within 60 days, after the 31 March

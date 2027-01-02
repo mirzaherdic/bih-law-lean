@@ -57,3 +57,15 @@ Acts: `canton-zapadnohercegovacki/zakon-o-znanstvenoistrazivackoj-djelatnosti`, 
 - Register rulebook: passive clauses are addressed to the Ministry (čl. 4) or the person keeping the Register (čl. 10), with a condition. The form repeats
   čl. 8 row by row and has no norms of its own; čl. 9 st. (4) describes it. Čl. 7 does not say from when the 15 days run.
 - Classification: čl. 3 is cited by area (`st. 1` to `st. 8`); fields 8.1 to 8.3 and 8.5 list sciences without marks, 8.4 nothing.
+
+## Primary and secondary school laws: the correction 13/24 and the amendment 17/24 (MH-3499)
+
+Acts: `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli`, `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli`
+
+- **Secondary law čl. 88 and 88a.** 11/24 čl. 15 was printed as replacing čl. 88; the correction 13/24 says that it adds čl. 88a. Čl. 88 is the move to
+  another school (the same words as primary čl. 79), čl. 88a the move between posts in one school (as primary čl. 79a). The Ministry's file of 11/24 has
+  the misprint and no trace of the correction. Čl. 86 st. (4) tač. d) cites 'člankom 16.'; čl. 88a is meant.
+- Čl. 86 st. (4) no longer lists the move to another school among the cases without a competition; čl. 88 is read as the special rule (BIH-4283, rejected).
+- **Primary law čl. 23 st. (1)** names the minister again since 8. 8. 2024 (17/24); from 5. 6. 2024 until then it named no body, while čl. 102 fined a curriculum
+  the minister had not adopted throughout.
+- Later acts cite the secondary law with '17/24' (the Ministry's notice of July 2026): 13/24 is meant. 17/24 amends the primary law only.

@@ -41,7 +41,7 @@ references of the acts were read for these by hand.
 | BIH-4280 | K10 secondary čl. 60 | the same |
 | BIH-4281 | K10 primary čl. 42, 44, 95 | the new school must enrol, may not without the former school's certificate, and that is issued after notice of the enrolment |
 | BIH-4282 | K10 primary čl. 45, 47 | the first grade is graded descriptively, its general success is still a mean of marks |
-| BIH-4283 | ŽZH primary čl. 79, secondary čl. 86–88 | moves between schools: ended in the secondary law, kept for its staff in the primary law |
+| BIH-4283 | ŽZH primary čl. 79, secondary čl. 86–88 | moves between schools: ended in the secondary law, kept for its staff in the primary law. **Rejected in MH-3499**: the correction 13/24 leaves secondary čl. 88 in force |
 
 ## Wrong numbers
 
@@ -58,8 +58,8 @@ references of the acts were read for these by hand.
 | K10 inspection čl. 24 st. 1 | the 'zaključak' that opened the inspection | čl. 10 knows only a 'nalog' |
 | ŽZH primary čl. 83 st. 6 | čl. 79 st. 1, 3 (hiring) | čl. 77; the same in 20/17 |
 | ŽZH primary čl. 15 st. 3, 8, 10, 11 | its own paragraphs, one too high | older |
-| ŽZH primary čl. 102 | čl. 23 (plan adopted by the minister) | 11/24 took 'koji donosi ministar' out of čl. 23 st. 1; see below |
-| ŽZH secondary čl. 86 st. 4 tač. d | čl. 16 | čl. 88 |
+| ŽZH primary čl. 102 | čl. 23 (plan adopted by the minister) | 11/24 took 'koji donosi ministar' out of čl. 23 st. 1; put back by 17/24 (MH-3499) |
+| ŽZH secondary čl. 86 st. 4 tač. d | čl. 16 | čl. 88a (13/24, MH-3499) |
 | ŽZH textbooks čl. 14 st. 7 | st. 2 (kinship) | st. 6; older |
 
 ## Read and dropped
@@ -80,7 +80,7 @@ references of the acts were read for these by hand.
 | SBK primary čl. 72, secondary čl. 99 (17/04) | the founder's appointment is not repeated for secondary schools; a bylaw sets the procedure |
 | SBK primary čl. 4a, secondary čl. 9a; adults čl. 47a | BIH-1067, 1075, 1087 |
 | SBK preschool čl. 27, 32a | the consent of čl. 25 is still given, now by the Ministry; the playroom is BIH-1085, rejected |
-| ŽZH primary čl. 23: no article names who adopts the general curriculum since 11/24 | čl. 102 st. 1 and 2 still treat it as the minister's: a leftover, not a case without an outcome |
+| ŽZH primary čl. 23: no article names who adopts the general curriculum since 11/24 | čl. 102 st. 1 and 2 still treat it as the minister's: a leftover, not a case without an outcome. 17/24 named the minister again (MH-3499) |
 | ŽZH textbooks čl. 9 st. 5 (the Council reviews manuscripts) / čl. 14 (an expert commission, no Council member since the amendment) | both can be done; the decision rests on the commission (čl. 15) |
 | ŽZH textbooks čl. 8 st. 5 / čl. 29 st. 2 (the Council proposes acts) | čl. 29 is transitional |
 | ŽZH institutions čl. 30 / čl. 68 st. 1 tač. 4 | BIH-1872, rejected |
