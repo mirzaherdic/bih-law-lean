@@ -319,6 +319,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakoni o mikrokreditnim organizacijama, lizingu, faktoringu, štedno-kreditnim organizacijama i Investiciono-razvojnoj banci (MH-3151) | `notes/rs--finance.md` |
 | Banking Agency's decisions on bank restructuring: norms (MH-3414) | `notes/rs--finance.md` |
 | Banking Agency's acts on reports, interbank fees, the register, the statement of assets and the Investment-Development Bank: norms (MH-3424) | `notes/rs--finance.md` |
+| Banking Agency's decision on information systems and ICT risks: norms (MH-3425) | `notes/rs--finance.md` |
 | Zakon o zaštiti mentalnog zdravlja (MH-2783) | `notes/rs--health.md` |
 | Pharmacy, health documentation and health chambers (MH-3097) | `notes/rs--health.md` |
 | Law on health documentation and records: norms (MH-3363) | `notes/rs--health.md` |

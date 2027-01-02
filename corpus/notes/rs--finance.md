@@ -219,3 +219,20 @@ Leads seen while reading, none examined (candidate search: MH-3426):
 - Supervision decision čl. 5 st. 1: minutes of off-site supervision 'only when' irregularities are established; the law on banks čl. 193 st. 2 excepts irregularities the bank itself reported.
 - Supervision decision čl. 10: no act is prescribed when the objection is unfounded (law on banks čl. 194 st. 3: a conclusion); čl. 10 st. 2 counts from the delivery of the objection, the law from its receipt.
 - Supervision decision čl. 14 st. 3 to 5: a bylaw limits the administrative dispute (no delay of enforcement, no full jurisdiction, compensation only); compare the law on administrative disputes.
+
+## Banking Agency's decision on information systems and ICT risks: norms (MH-3425)
+
+All 54 articles of the decision 42/25 are extracted, 365 norms; conventions: `corpus/conventions/banking.md`. It applies from 1 April 2026 and replaced 116/17, which is not in the corpus.
+
+- References as printed that miss: čl. 32 st. 4 cites st. 2 tač. 7 for the incident response procedure, which is tač. 6; čl. 50 st. 3 cites st. 1 for the protocol, which st. 2 sets up.
+- Čl. 25 st. 3 prints 'неадекватног и непрекидног обезбјеђивања' ("inadequate and continuous provision"), kept as printed with a condition.
+- Its references to the outsourcing decision (`rs/odluka-o-upravljanju-eksternalizacijom` čl. 8, 9, 10, 12 to 17) and to Zakon o bankama čl. 2 tač. 34 and 35 were read there and fit. That decision has no norms yet.
+
+Leads seen while reading, none examined (candidate search: MH-3426):
+
+- Čl. 8 st. 7: the bank submits the ICT audit report by 30 April; the decision on external audit in banks čl. 12 st. 1 gives five months for the report on the audit of the information system.
+- The decision on external audit in banks still refers to the replaced decision 116/17, also for the conditions of consent to the auditor of the information system (čl. 3 st. 2); 42/25 only bars an auditor whose last report the Agency did not accept (čl. 8 st. 3). The governance decision čl. 39 st. 8 cites 116/17 too.
+- Čl. 54 st. 3 aligns contracts concluded before the entry into force; contracts concluded between that day and 1 April 2026 are not mentioned.
+- Čl. 2 tač. 52 defines 'општи подаци' as personal or sensitive data; čl. 25 st. 1 tač. 2 sets them against 'личним или другим осјетљивим подацима'.
+- Čl. 2 tač. 36 defines 'озбиљна сајбер пријетња', a term the other articles do not use; they say 'значајна сајбер пријетња' (čl. 32 to 34), for which čl. 33 st. 2 has its own criteria.
+- Čl. 37 st. 10 has 'надлежна тијела' issue certificates on TLPT without naming them.
