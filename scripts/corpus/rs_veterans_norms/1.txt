@@ -1,0 +1,317 @@
+# Norms of the RS law on the rights of veterans, war invalids and families of fallen veterans, čl. 1 to 78 (MH-3256).
+# Written by hand after reading each article. Format and codes: scripts/corpus/rs_veterans_norms.py.
+1 | d | LAW | regulates the conditions, manner and procedure for establishing the status and rights of veterans, military invalids, members of the families of fallen veterans and of deceased military invalids, and members of the families of persons who perished in military service or in activities connected with it; the securing of the money; and other questions relevant to these rights
+2.1 | d | VET | a person who took part in armed actions or armed combat on the territory of the former SFRY in the armed forces and state security forces of the SFRY and military formations under their command, for the defence of the SFRY or Republika Srpska | c: in the period from 17 August 1990 to 18 May 1992 | v: period_from=1990-08-17, period_until=1992-05-18 | q: @1
+2.1 | d | VET | a person who, as a member of the armed forces of Republika Srpska, performed military and other duties for the defence of Republika Srpska in the war in the former SFRY or Bosnia and Herzegovina | c: in the period from 19 May 1992 to 19 June 1996 | v: period_from=1992-05-19, period_until=1996-06-19 | q: @2
+2.1 | d | VET | a person who, on the territory of the former SFRY, performed military and other duties for the defence of Republika Srpska in the armed forces of čl. 5 st. 2 tač. b (Republika Srpska Krajina) | c: in the period from 19 May 1992 to 19 June 1996 | v: period_from=1992-05-19, period_until=1996-06-19 | r: čl. 5 st. 2 | q: @3
+2.2 | d | VET | also a person who as a volunteer was a member of the armed forces of Republika Srpska and performed military and other duties for its defence | c: after 18 May 1992 | v: period_after=1992-05-18
+2.3 | d | VET | also a person who performed military and other duties in connection with an armed action undertaken in peacetime for the defence of Republika Srpska
+2.4 | d | VET | also a person who took part in the anti-fascist and liberation struggle during the 20th century as a member of the Serbian, Montenegrin or Yugoslav army or as a fighter of the National Liberation War
+3 | p | veteran taken prisoner (borac – logoraš) and members of the veteran's family | exercise the status and rights under this Law | c: the veteran was taken prisoner in the circumstances of čl. 2 st. 1 and 2; in accordance with this Law | r: čl. 2 st. 1;čl. 2 st. 2
+4.1 | d | VI | a person who, as a member of the armed forces of the SFRY and of Republika Srpska, in performing military and other duties in war (war military invalid) or peace (peacetime military invalid) suffered a wound, injury, harm or illness that caused damage to the organism | c: without the person's own fault
+4.2 | d | fault (krivica) | negligence (nehat) is not regarded as fault in the sense of st. 1 | r: čl. 4 st. 1
+5.1 | d | RVI | a person of čl. 2 st. 1 to 3 who suffered a wound, injury or harm in armed combat or armed action in war or peace for the defence of the SFRY or Republika Srpska | c: it caused military disability of at least 20% | v: disability_percent_min=20 | r: čl. 2 st. 1;čl. 2 st. 2;čl. 2 st. 3 | q: Ратни војни инвалид је...најмање 20%
+5.1 | d | RVI | a person of čl. 2 st. 1 to 3 who contracted an illness in the same circumstances | c: it caused military disability of at least 40% | v: disability_percent_min=40 | r: čl. 2 st. 1;čl. 2 st. 2;čl. 2 st. 3 | q: односно које је под истим...најмање 40%
+5.2 | d | RVI | also a person of čl. 2 st. 1 to 3 whose military disability is a consequence of captivity into which the person fell as a veteran | r: čl. 2 st. 1;čl. 2 st. 2;čl. 2 st. 3 | q: @1
+5.2 | d | RVI | also a person who acquired military disability in the sense of st. 1 as a member of the armed forces of Republika Srpska Krajina, for the defence of Republika Srpska | r: čl. 5 st. 1 | q: @2
+6.1 | p | RVI | keep the status and use the rights in accordance with this Law | c: the status was acquired under the regulations of the former SFRY
+6.2 | p | RVI | keep the status of war military invalid | c: the person later meets the conditions for the status of peacetime military invalid | q: Ратни војни инвалид који...статус ратног војног инвалида
+6.2 | o | FI | establish the disability by the total damage to the organism on both grounds | c: a war military invalid later meets the conditions for the status of peacetime military invalid; PASSIVE | q: инвалидност му се утврђује...по оба основа
+7.1 | d | MVI | a person who in peacetime, as a soldier doing military service, student of the military academy, pupil of a secondary military school, attendant of a school for reserve officers, person in the reserve or volunteer on military duty in the Army of Republika Srpska, suffered a wound, injury or harm in military service or a duty connected with it | c: it caused military disability of at least 20% | v: disability_percent_min=20
+7.2 | d | MVI | also a person of st. 1 who contracted an illness causally connected with military service or a duty connected with it | c: it caused military disability of at least 60%; the text says 'stava 1. ovog zakona', read as st. 1 of this article | v: disability_percent_min=60 | r: čl. 7 st. 1
+8.1 | p | MVI | keep the status and use the rights in accordance with this Law | c: the status was acquired under the regulations of the former SFRY
+8.2 | p | MVI | acquire the status of war military invalid | c: the person later meets the conditions for that status | q: Мирнодопски војни инвалид који...стиче статус ратног војног инвалида
+8.2 | o | FI | establish the disability by the total damage to the organism on both grounds | c: a peacetime military invalid later meets the conditions for the status of war military invalid; PASSIVE | q: инвалидитет му се утврђује...по оба основа
+9 | d | performance of service or of a duty connected with service in the army | the duties that the laws and other regulations on service in the army regard as such, including going to the unit, to the combat position and an approved return from the unit
+10.1 | d | FAMILY | the family of a person who was killed, died or went missing in the circumstances of čl. 2 st. 1 to 3 | r: čl. 2 st. 1;čl. 2 st. 2;čl. 2 st. 3 | q: Породица погинулог борца...овог закона
+10.1 | d | FAMILY | the family of a person who died of the consequences of a wound, injury, harm or illness suffered in the circumstances of čl. 2 st. 1 to 3 | c: within one year of the day the damage to the organism occurred | v: death_within_years_max=1 | r: čl. 2 st. 1;čl. 2 st. 2;čl. 2 st. 3 | q: или је умрло...оштећења организма
+10.2 | d | FAMILY | also the family of a person of čl. 5 st. 2 tač. b who was killed, died or went missing in the circumstances of čl. 2 st. 1 and 2 | r: čl. 5 st. 2;čl. 2 st. 1;čl. 2 st. 2 | q: Породица погинулог борца...или нестало под околностима из члана 2. ст. 1. и 2. овог закона
+10.2 | d | FAMILY | also the family of a person of čl. 5 st. 2 tač. b who died of the consequences of a wound, injury, harm or illness suffered in those circumstances | c: within one year of the day the damage to the organism occurred | v: death_within_years_max=1 | r: čl. 5 st. 2;čl. 2 st. 1;čl. 2 st. 2 | q: или је умрло...оштећења организма
+11.1 | p | member of civil protection, worker of the Ministry of the Interior, member of the work obligation or of a unit of the work obligation | exercise the rights to monthly benefits and the right to health protection of this Law | c: took part, on duty and by order of the competent body, in activities connected with an armed action or combat; a wound, injury or harm suffered in them caused disability of at least 20% | v: disability_percent_min=20 | q: Права на мјесечна примања...најмање 20%
+11.1 | p | member of civil protection, worker of the Ministry of the Interior, member of the work obligation or of a unit of the work obligation | exercise the rights to monthly benefits and the right to health protection of this Law | c: took part, on duty and by order of the competent body, in activities connected with an armed action or combat; an illness contracted in the same circumstances caused disability of at least 40% | v: disability_percent_min=40 | q: Права на мјесечна примања...учествовало у активностима … односно које је под истим околностима...најмање 40%
+11.2 | p | member of the family of a person of čl. 11 st. 1 | exercise the rights to monthly benefits and the right to health protection of this Law | c: the person was killed, died or went missing in those circumstances, or died of the consequences of a wound, injury, harm or illness suffered in them within one year of the day the damage occurred | v: death_within_years_max=1 | r: čl. 11 st. 1
+11.3 | x | persons of čl. 11 st. 1 and 2 | acquire the status of veteran, military invalid or member of the family of a fallen veteran | r: čl. 11 st. 1;čl. 11 st. 2
+12.1 | p | parents and members of the immediate family of a veteran who died or was killed during approved leave from the unit | receive the special monthly benefit (posebno mjesečno primanje) of 30% of the base for each family separately | c: on request; the veteran died or was killed without own fault; the base is that of čl. 16, the text does not name the paragraph | v: benefit_percent_of_base=30 | r: čl. 16
+12.2 | p | parents and members of the immediate family of a veteran who committed suicide | be granted the right of st. 1 | c: the right may be granted ('može se priznati'); they cannot acquire the status of family of a fallen veteran and the rights based on it | r: čl. 12 st. 1
+12.3 | p | persons of čl. 12 st. 1 and 2 | be granted the right to health insurance or health protection in the scope provided for an insured worker | c: the right may be granted ('može se priznati'); NOINS | r: čl. 12 st. 1;čl. 12 st. 2
+13.1 | p | spouse and children (born in or out of wedlock or adopted) of the fallen or deceased person: the immediate family (uža porodica) | exercise the status and rights of this Law | q: Статус, односно права...умрлог лица … @1
+13.1 | p | parents, or adoptive parents, of the fallen or deceased person | exercise the status and rights of this Law | c: for adoptive parents: the adoption is full | q: @2
+13.1 | p | stepfather and stepmother of the fallen or deceased person | exercise the status and rights of this Law | c: there is no parent or adoptive parent, or parental right was taken from the parent or adoptive parent | q: @3
+13.1 | p | brother and sister of the fallen or deceased person | exercise the status and rights of this Law | c: there is no beneficiary of the disability benefit of tač. a to v; there are no other persons bound by law to maintain them | q: @4
+13.1 | p | paternal or maternal grandfather and grandmother of the fallen or deceased person | exercise the status and rights of this Law | c: there are no family members of tač. a to g | q: @5
+= 13.1 | one norm for each of the five groups of family members
+13.2 | d | member of the immediate family (član uže porodice) | also a person from an extramarital union with the fallen or deceased person | c: they had children together | q: Чланом уже породице...имало дјеце
+13.2 | d | member of the immediate family (član uže porodice) | also a stepchild | c: the fallen or deceased person maintained the stepchild for at least three years immediately before death; the other biological parent is not alive or has no duty of maintenance | v: support_years_min=3 | q: пасторче уколико...обавезу издржавања
+13.3 | p | persons of čl. 13 st. 1 tač. a | be granted the status of member of the family of a fallen veteran | c: whether or not they use the right to the family disability benefit; the status may be granted ('može se priznati') | r: čl. 13 st. 1
+14.1 | x | person who went over to the enemy or collaborated with the enemy | acquire the status and rights of this Law | q: Статус и права...не могу остварити … @1
+14.1 | x | person who deserted from the army or from military duty | acquire the status and rights of this Law | c: did not return to the armed forces by the end of the war | q: @2
+14.1 | x | person who wounded or injured themselves to avoid military duty | acquire the status and rights of this Law | q: @3
+14.1 | x | person finally convicted for taking part in the war on the side of the enemy and against the Serbian people | acquire the status and rights of this Law | q: @4
+14.1 | x | person who evaded the military obligation | acquire the status and rights of this Law | q: @5
+= 14.1 | one norm for each of the five excluded groups
+14.2 | x | family member of a person of čl. 14 st. 1 | acquire the status and rights of this Law | r: čl. 14 st. 1 | q: Статус и права...става 1. овог члана
+14.2 | x | family member convicted of the acts of čl. 14 st. 1 tač. g | acquire the status and rights of this Law | r: čl. 14 st. 1 | q: као и чланови породице...овог члана
+15.1 | p | citizen of Republika Srpska or Bosnia and Herzegovina | acquire the status and rights of this Law | q: Статус и права...Босне и Херцеговине
+15.1 | p | foreign national or stateless person | acquire the status and rights of this Law | c: only if the person does not exercise them in the state of nationality or in the state of residence | q: страни држављани...пребивалиште
+15.2 | x | citizen of Republika Srpska | acquire the status and rights of this Law | c: the person exercises them in one of the states formed from the former SFRY
+15.3 | p | person of čl. 2 st. 1 tač. v (armed forces of Republika Srpska Krajina) | acquire the status and rights of this Law | c: registered residence on the territory of Republika Srpska or the Brčko District for at least five years before the entry into force of this Law; 'this Law' may mean 134/11 or the amending law 49/26 | v: residence_years_min=5 | r: čl. 2 st. 1
+15.4 | p | person without residence in Republika Srpska | exercise the rights to cash benefits and compensations of this Law | q: Лица која немају...предвиђене овим законом
+15.4 | p | person without residence in Republika Srpska | exercise the right to health protection | c: in accordance with the health regulations | q: Лица која немају пребивалиште у Републици Српској … право на здравствену заштиту...здравства
+16.1 | d | monthly benefits under this Law (mjesečna primanja) | are the veteran's allowance, special cash compensation, personal disability benefit, orthopaedic allowance, allowance for care and assistance, supplementary material security, family disability benefit, raised (povećana) family disability benefit as an acquired right, increased (uvećana) family disability benefit and special monthly benefit
+16.2 | d | yearly benefits under this Law (godišnja primanja) | are the compensation for a decoration and the yearly cash benefit of children of fallen veterans
+16.3 | d | base for the benefits of čl. 16 st. 1 and 2 (osnovica), except the veteran's allowance and the special cash compensation | is 72% of the average net pay in Republika Srpska in the previous year, as published by the Statistics Institute | v: percent_of_average_pay=72 | r: čl. 16 st. 1;čl. 16 st. 2
+16.4 | d | base for the veteran's allowance and the special cash compensation (osnovica) | is 0.327% of the average net pay in Republika Srpska in the previous year, as published by the Statistics Institute | v: percent_of_average_pay=0.327
+16.5 | o | MR | set the base of st. 3 and 4 in a nominal amount by a decision (rješenje) | c: at the beginning of each year, for that year | r: čl. 16 st. 3;čl. 16 st. 4
+17 | o | FI | classify veterans into seven categories by the time of joining the armed forces, the length of participation and the conditions of engagement | c: VET12; the engagement from 17 August 1990 to demobilisation, and at the latest to 19 June 1996, counts; PASSIVE | v: categories_count=7, period_from=1990-08-17, period_until=1996-06-19 | r: čl. 2 st. 1;čl. 2 st. 2;čl. 27
+18.1 | d | veteran of the first category | a person of čl. 2 st. 1 and 2 engaged for 42 months or longer | c: at least 32 months of it in the zone of combat operations | v: category=1, engagement_months_min=42, combat_zone_months_min=32 | r: čl. 2 st. 1;čl. 2 st. 2
+18.2 | d | veteran of the first category | also a veteran decorated for personal bravery shown in the war | c: regardless of the length and conditions of engagement | v: category=1 | r: čl. 18 st. 3
+18.3 | d | decorations in the sense of čl. 18 st. 2 | are the Orden Nemanjića, Orden Karađorđeva zvijezda, Orden Miloša Obilića, Medalja majora Milana Tepića, Medalja zasluga za narod, Zlatna medalja za hrabrost and Srebrna medalja za hrabrost | r: čl. 18 st. 2
+19 | d | veteran of the second category | a person of čl. 2 st. 1 and 2 engaged for 38 months or longer | c: at least 28 months of it in the zone of combat operations | v: category=2, engagement_months_min=38, combat_zone_months_min=28 | r: čl. 2 st. 1;čl. 2 st. 2
+20 | d | veteran of the third category | a person of čl. 2 st. 1 and 2 engaged for 32 months or longer | c: at least 26 months of it in the zone of combat operations | v: category=3, engagement_months_min=32, combat_zone_months_min=26 | r: čl. 2 st. 1;čl. 2 st. 2
+21 | d | veteran of the fourth category | a person of čl. 2 st. 1 and 2 engaged for 24 months or longer | c: at least 18 months of it in the zone of combat operations | v: category=4, engagement_months_min=24, combat_zone_months_min=18 | r: čl. 2 st. 1;čl. 2 st. 2
+22 | d | veteran of the fifth category | a person of čl. 2 st. 1 and 2 engaged for 18 months or longer | c: at least 14 months of it in the zone of combat operations | v: category=5, engagement_months_min=18, combat_zone_months_min=14 | r: čl. 2 st. 1;čl. 2 st. 2
+23 | d | veteran of the sixth category | a person of čl. 2 st. 1 and 2 engaged for 12 months or longer | c: at least eight months of it in the zone of combat operations | v: category=6, engagement_months_min=12, combat_zone_months_min=8 | r: čl. 2 st. 1;čl. 2 st. 2
+24 | d | veteran of the seventh category | a person of čl. 2 st. 1 and 2 engaged in the zone of combat operations for less than eight months | v: category=7, combat_zone_months_under=8 | r: čl. 2 st. 1;čl. 2 st. 2 | q: Борац седме категорије...осам мјесеци
+24 | d | veteran of the seventh category | a person of čl. 2 st. 1 and 2 engaged outside the zone of combat operations | c: regardless of the length of engagement | v: category=7 | r: čl. 2 st. 1;čl. 2 st. 2 | q: односно ван зоне...ангажовања
+25.1 | d | zone of combat operations (zona borbenih dejstava) | the space on land, water or in the air where combat took place, bounded along the front by the line of contact and in depth by the far limit of the range of the enemy's tactical weapons, in the zone of responsibility of the veteran's unit
+25.2 | x | FI | recognise time of engagement in the zone of combat operations later than 21 November 1995 | c: PASSIVE | v: period_until=1995-11-21
+26.1 | d | time of engagement in the armed forces (vrijeme angažovanja u oružanim snagama) | includes absence for sick leave or temporary unfitness for military service, and time in captivity into which the veteran fell in performing military service | c: for sick leave and temporary unfitness: approved on the finding and opinion of the competent military medical commissions
+26.2 | p | RVI | have sick leave that is a consequence of a wound, injury or harm suffered in military service recognised as time of engagement | c: exception to st. 1: there is no finding and opinion of the competent military medical commission; there is relevant medical documentation of the treatment; the time may be recognised ('može se priznati') | r: čl. 26 st. 1
+26.3 | d | sick leave, temporary unfitness or captivity that is a consequence of military service | is engagement in the zone of combat operations up to 21 November 1995 at the latest, and engagement outside the zone after that day | v: period_until=1995-11-21 | r: čl. 25 st. 2
+26.4 | d | absence after demobilisation because of permanent unfitness for military service | st. 1 and 3 apply to it accordingly | r: čl. 26 st. 1;čl. 26 st. 3
+27.1 | c | FI | establish the status of veteran and classify the veteran into a category | c: on the party's request; after the opinion of the Veterans' Organisation; on a certificate of the competent body on the length of engagement in the armed forces
+27.2 | p | persons of čl. 13 | file the request for establishing the status of veteran and the category | c: the veteran has died; they have a direct legal interest | r: čl. 13
+27.3 | o | BO | give an opinion on the length of engagement in the armed forces and on the time and conditions of engagement in the zone of combat operations | q: Борачка организација даје...зони борбених дејстава
+27.3 | o | BO | state its view also on other duties relevant to the defence | c: the member of the armed forces performed such duties | q: ако је припадник...о тој чињеници
+27.4 | o | FI | decide without the opinion, on the other evidence available | c: the Veterans' Organisation does not deliver the opinion within 30 days of receipt of the request; the text says 'the competent body' | v: deadline_days=30, deadline_from=receipt of the request by the Veterans' Organisation | r: čl. 27 st. 1
+27.5 | o | FI | start the procedure of revision of the certificate under čl. 127 | c: the opinion of the Veterans' Organisation disagrees in part or in full with the certificate of st. 1, or the competent body finds that it cannot decide without revision of the certificate; PASSIVE | r: čl. 27 st. 1;čl. 127
+28 | d | čl. 17 to 27 | do not apply to fallen veterans | r: čl. 17;čl. 27
+29.1 | p | veteran of čl. 2 st. 4 | keep the status of veteran established by the final decision of the pension and disability insurance body | c: special service counted double was recognised under the pension and disability insurance regulations of the former SFRY | r: čl. 2 st. 4
+29.2 | p | person whose status of veteran was not recognised in the sense of st. 1 | file a request for recognition of the status of veteran | r: čl. 29 st. 1
+29.3 | c | FI | decide on the request of st. 2 | c: under the rules of administrative procedure | r: čl. 29 st. 2
+29.4 | x | FI | use statements of the party and/or witnesses as the only evidence in the procedure of st. 3 | c: PASSIVE | r: čl. 29 st. 3
+30 | d | LAW | rights of veterans are: the veteran's allowance | q: Права бораца су … @1 | r: čl. 31
+30 | d | LAW | rights of veterans: special cash compensation | q: @2 | r: čl. 31a;čl. 31b
+30 | d | LAW | rights of veterans: compensation for decorated veterans | q: @3 | r: čl. 33
+30 | d | LAW | rights of veterans: health protection and other rights connected with it | q: @4 | r: čl. 34
+30 | d | LAW | rights of veterans: spa and climatic treatment | q: @5 | r: čl. 34a
+30 | d | LAW | rights of veterans: support for the employment and self-employment of demobilised veterans | q: @6 | r: čl. 32
+30 | d | LAW | rights of veterans: special service counted double | q: @7 | r: čl. 35
+30 | d | LAW | rights of veterans: priority in employment | q: @8 | r: čl. 36
+30 | d | LAW | rights of veterans: priority in housing | q: @9 | r: čl. 37
+30 | d | LAW | rights of veterans: an identity card of the status (legitimacija) | q: @10
+30 | d | LAW | rights of veterans: priority in using the services of republic bodies, public institutions and other legal entities when settling their rights and interests | q: @11 | r: čl. 37a
+30 | d | LAW | rights of veterans: other rights under special regulations | q: @12 | r: čl. 38
+= 30 | one norm for each of the twelve rights
+31.1 | p | VET | receive the veteran's allowance, a monthly cash benefit | c: VET12; engagement in the war in the zone of combat operations | r: čl. 2 st. 1;čl. 2 st. 2
+31.2 | d | VA | is the number of months spent in the zone of combat operations multiplied by the base for the veteran's allowance | v: multiple_of_base_per_month=1 | r: čl. 16 st. 4
+31.3 | o | FI | establish the number of months in the zone of combat operations from the final decision on the status and category of the veteran | c: PASSIVE
+31a.1 | p | VET | receive the special cash compensation, a monthly cash benefit | c: VET12; engagement in the war in the zone of combat operations; at the moment of filing the request: (a) 65 completed years of age; (b) no cash income on any other ground, not counting income from social protection rights, the veteran's allowance and the personal disability benefits of military invalids of the seventh to tenth category under this Law | v: age_years_min=65 | r: čl. 2 st. 1;čl. 2 st. 2
+= 31a.1 | the two cumulative conditions are both in the conditions of the norm
+31a.2 | d | SC | equals the veteran's allowance the veteran receives under the final decision on it | r: čl. 31
+31a.3 | o | FI | check every six months whether the conditions of st. 1 tač. b have changed in a way that affects the right to the special cash compensation, and establish the end of the right | v: interval_months=6 | r: čl. 31a st. 1
+31b.1 | p | veteran taken prisoner (borac – logoraš) | exercise the right to the special cash compensation for the time spent in captivity | c: veteran of čl. 3; time in captivity counts up to 19 June 1996 at the latest | v: period_until=1996-06-19 | r: čl. 3
+31b.2 | d | SC | for captivity: is the number of months spent in captivity multiplied by the base for the veteran's allowance of čl. 16 st. 4 | v: multiple_of_base_per_month=1 | r: čl. 16 st. 4
+31b.3 | p | FI | establish the number of months in captivity from a final decision on categorisation, a certificate on the circumstances of capture, a certificate of exchange or other evidence that can prove the fact | c: PASSIVE
+31b.4 | x | veteran taken prisoner (borac – logoraš) | exercise the right to the special cash compensation for the time in captivity | c: that right was exercised under čl. 31a | r: čl. 31b st. 1;čl. 31a
+31b.5 | p | veteran taken prisoner (borac – logoraš) | file a request for the special cash compensation | c: the conditions of čl. 31a are met; it is more favourable for the veteran | r: čl. 31b st. 1;čl. 31a
+32.1 | p | unemployed veteran | receive support for employment and self-employment under a special action plan | c: VET12 | r: čl. 2 st. 1;čl. 2 st. 2 | q: Незапослени борци...акционом плану
+32.1 | o | GOV | adopt the action plan on the employment and self-employment of veterans for each year | c: after the opinion of the Veterans' Organisation | q: посебном акционом плану...Републике Српске
+32.2 | d | action plan of čl. 32 st. 1 | is carried out in accordance with the employment regulations | c: within the means available | r: čl. 32 st. 1
+33.1 | p | VET | receive a cash compensation for the decoration | c: VET124; decorated with the highest decorations for military merit in war | r: čl. 2 st. 1;čl. 2 st. 2;čl. 2 st. 4
+33.2 | d | decorations in the sense of čl. 33 st. 1 | are, of Republika Srpska: Orden Nemanjića, Orden Karađorđeva zvijezda Republike Srpske I, II and III, Orden Miloša Obilića, Orden Njegoša I, II and III, Orden Krst milosrđa, Medalja Petra Mrkonjića, Medalja majora Milana Tepića, Medalja zasluga za narod, Zlatna medalja za hrabrost, Srebrna medalja za hrabrost, Medalja za vojne zasluge and Medalja za vojničke vrline; and of the former SFRY: Orden Karađorđeva zvijezda sa mačevima, Orden bijelog orla sa mačevima, Orden narodnog heroja, Zlatna medalja Obilića and Partizanska spomenica 1941 | r: čl. 33 st. 1
+33.3 | d | cash compensation for a decoration | for an order (orden) or the Partizanska spomenica is 70% of the base | c: REGBASE | v: benefit_percent_of_base=70 | q: Новчана накнада за орден...70% од основице | r: čl. 16 st. 3
+33.3 | d | cash compensation for a decoration | for a medal (medalja) is 50% of the base | c: REGBASE | v: benefit_percent_of_base=50 | q: новчана накнада за медаљу...основице | r: čl. 16 st. 3
+33.4 | x | VET | receive the cash compensation for more than one decoration | c: the veteran has several decorations of st. 2 | v: count_max=1 | r: čl. 33 st. 2 | q: У случају да је...само за једно одликовање
+33.4 | o | body paying the benefits of this Law | pay the compensation for the previous year by 28 February of the current year at the latest | c: PASSIVE | v: deadline_month_day=02-28 | q: исплаћује најкасније...претходну годину
+34.1 | p | VET | have health insurance in accordance with the health insurance regulations for insured workers | c: veteran of čl. 2; NOINS | r: čl. 2
+34.2 | d | right to health insurance of čl. 34 st. 1 | is exercised in the manner and procedure of the health insurance regulations | r: čl. 34 st. 1
+34a.1 | p | VET | have spa and climatic treatment | c: VET124; HEALTHREG | r: čl. 2 st. 1;čl. 2 st. 2;čl. 2 st. 4
+34a.2 | p | MIN | organise spa rehabilitation of veterans of čl. 2 st. 1 and 2 and čl. 3 | c: with the consent of the Government | r: čl. 2 st. 1;čl. 2 st. 2;čl. 3
+35 | p | VET | have special service counted double (poseban staž u dvostrukom trajanju) | c: VET124; in accordance with the pension and disability insurance regulations | v: multiplier=2 | r: čl. 2 st. 1;čl. 2 st. 2;čl. 2 st. 4
+36.1 | o | HIRE | secure for a veteran, when taking on new workers, priority in employment over other persons who are not beneficiaries of rights under this Law | c: under equal conditions; LABREG
+36.2 | d | priority in employment among veterans | belongs to the veteran of the higher category | c: veterans of several categories apply to the same advertisement or competition | q: Ако се на оглас...борац више категорије
+36.2 | d | priority in employment among veterans | belongs to the veteran with the longer engagement in the armed forces | c: the veterans are of the same category | q: у оквиру исте...снагама
+36.3 | d | priority of čl. 36 st. 1 | does not apply to elected and appointed persons | r: čl. 36 st. 1
+37 | p | VET | have priority in housing over persons without that status | c: veteran of čl. 2; in accordance with the Government's decree | r: čl. 2
+37a | o | SERVE | secure that veterans have priority over other persons | c: except over persons with the status of war military invalid and of member of the family of a fallen veteran | q: Републички органи...погинулог борца
+37a | o | SERVE | secure priority starting from the highest category of veteran | c: veterans of different categories use the services at the same time | q: уколико услуге...категорије борца
+38 | p | VET | exercise also other rights set by law or other regulations on particular fields
+39 | d | LAW | rights of military invalids are: the personal disability benefit | q: Права војних инвалида су … @1 | r: čl. 42
+39 | d | LAW | rights of military invalids: allowance for care and assistance | q: @2 | r: čl. 44
+39 | d | LAW | rights of military invalids: orthopaedic allowance | q: @3 | r: čl. 48
+39 | d | LAW | rights of military invalids: supplementary material security | q: @4 | r: čl. 50
+39 | d | LAW | rights of military invalids: health protection and other rights connected with it | q: @5 | r: čl. 51
+39 | d | LAW | rights of military invalids: orthopaedic and other aids | q: @6 | r: čl. 52
+39 | d | LAW | rights of military invalids: spa and climatic treatment | q: @7 | r: čl. 53
+39 | d | LAW | rights of military invalids: priority in employment | q: @8 | r: čl. 54
+39 | d | LAW | rights of military invalids: priority in housing | q: @9 | r: čl. 55
+39 | d | LAW | rights of military invalids: tax and customs reliefs | q: @10 | r: čl. 56
+39 | d | LAW | rights of military invalids: removal of architectural barriers | q: @11 | r: čl. 57
+39 | d | LAW | rights of military invalids: securing of parking space | q: @12 | r: čl. 57 st. 3
+39 | d | LAW | rights of military invalids: priority in using the services of republic bodies, public institutions and other legal entities when settling their rights and interests | q: @13 | r: čl. 58
+39 | d | LAW | rights of military invalids: priority in enrolling children in educational institutions, in scholarships and in places in student dormitories | q: @14 | r: čl. 59
+39 | d | LAW | rights of military invalids: an identity card of the status (legitimacija) and/or an electronic identification card | q: @15
+= 39 | one norm for each of the fifteen rights
+40.1 | o | FI | classify military invalids into categories by the degree of military disability expressed as a percentage | c: for the exercise of rights under this Law; PASSIVE | r: čl. 41
+40.2 | o | FI | set the percentage of military disability in proportion to the damage to the organism that is a consequence of a wound, injury, harm or illness suffered in the circumstances of this Law | c: PASSIVE
+40.3 | o | FI | take a corresponding percentage of the whole damage to the organism, having regard to the nature, development and duration of the illness, the weight of the war efforts, age and other circumstances that could have influenced it | c: the military disability is established for an aggravated illness or an illness of unknown or multifactorial aetiology; PASSIVE
+40.4 | o | MR | issue a rulebook on the manner of establishing the percentage of military disability, with the list of percentages and other questions relevant to it | c: after the opinion of the minister of health
+41 | d | military invalid of the first category | 100% disability and needs the care and assistance of another person for life | v: category=1, disability_percent=100 | q: Према проценту...десет категорија … @1
+41 | d | military invalid of the second category | 100% disability | v: category=2, disability_percent=100 | q: @2
+41 | d | military invalid of the third category | 90% disability | v: category=3, disability_percent=90 | q: @3
+41 | d | military invalid of the fourth category | 80% disability | v: category=4, disability_percent=80 | q: @4
+41 | d | military invalid of the fifth category | 70% disability | v: category=5, disability_percent=70 | q: @5
+41 | d | military invalid of the sixth category | 60% disability | v: category=6, disability_percent=60 | q: @6
+41 | d | military invalid of the seventh category | 50% disability | v: category=7, disability_percent=50 | q: @7
+41 | d | military invalid of the eighth category | 40% disability | v: category=8, disability_percent=40 | q: @8
+41 | d | military invalid of the ninth category | 30% disability | v: category=9, disability_percent=30 | q: @9
+41 | d | military invalid of the tenth category | 20% disability | v: category=10, disability_percent=20 | q: @10
+= 41 | one norm for each of the ten categories
+42.1 | d | PI | a cash compensation of military invalids for damage to their organism that arose in the circumstances of this Law
+42.2 | p | VI | receive the personal disability benefit | c: of the first to the tenth category | v: category_min=1, category_max=10 | r: čl. 41
+43.1 | o | FI | set the personal disability benefit by the category of military disability | c: PASSIVE
+43.2 | d | PI | monthly amount for the first category: 130% of the base | c: REGBASE | v: category=1, benefit_percent_of_base=130 | q: Мјесечни износ...износи за … @1 | r: čl. 16 st. 3
+43.2 | d | PI | monthly amount for the second category: 100% of the base | c: REGBASE | v: category=2, benefit_percent_of_base=100 | q: @2 | r: čl. 16 st. 3
+43.2 | d | PI | monthly amount for the third category: 55% of the base | c: REGBASE | v: category=3, benefit_percent_of_base=55 | q: @3 | r: čl. 16 st. 3
+43.2 | d | PI | monthly amount for the fourth category: 41% of the base | c: REGBASE | v: category=4, benefit_percent_of_base=41 | q: @4 | r: čl. 16 st. 3
+43.2 | d | PI | monthly amount for the fifth category: 36% of the base | c: REGBASE | v: category=5, benefit_percent_of_base=36 | q: @5 | r: čl. 16 st. 3
+43.2 | d | PI | monthly amount for the sixth category: 24% of the base | c: REGBASE | v: category=6, benefit_percent_of_base=24 | q: @6 | r: čl. 16 st. 3
+43.2 | d | PI | monthly amount for the seventh category: 18% of the base | c: REGBASE | v: category=7, benefit_percent_of_base=18 | q: @7 | r: čl. 16 st. 3
+43.2 | d | PI | monthly amount for the eighth category: 9% of the base | c: REGBASE | v: category=8, benefit_percent_of_base=9 | q: @8 | r: čl. 16 st. 3
+43.2 | d | PI | monthly amount for the ninth category: 6% of the base | c: REGBASE | v: category=9, benefit_percent_of_base=6 | q: @9 | r: čl. 16 st. 3
+43.2 | d | PI | monthly amount for the tenth category: 5% of the base | c: REGBASE | v: category=10, benefit_percent_of_base=5 | q: @10 | r: čl. 16 st. 3
+= 43.2 | one norm for each of the ten categories
+44 | p | VI | receive the allowance for care and assistance | c: of the first category | v: category=1 | q: Право на додатак...помоћ има … @1 | r: čl. 41
+44 | p | VI | receive the allowance for care and assistance | c: of the second, third or fourth category; damage to the organism that arose independently of the military disability and together with it equals the damage of a military invalid of the first category | v: category_min=2, category_max=4 | q: @2 | r: čl. 41
+45.1 | d | CARE | of the first degree: 86% of the base | c: REGBASE; exception for a war military invalid of the first category: čl. 46 | v: degree=1, benefit_percent_of_base=86 | q: Додатак за његу...износи за … @1 | r: čl. 16 st. 3;čl. 46
+45.1 | d | CARE | of the second degree: 66% of the base | c: REGBASE | v: degree=2, benefit_percent_of_base=66 | q: @2 | r: čl. 16 st. 3
+45.1 | d | CARE | of the third degree: 46% of the base | c: REGBASE | v: degree=3, benefit_percent_of_base=46 | q: @3 | r: čl. 16 st. 3
+= 45.1 | one norm for each of the three degrees
+45.2 | x | VI | receive the allowance for care and assistance for the time over six months spent in a health or other institution that provides care and assistance | c: a beneficiary of the allowance placed in such an institution; except where the invalid bears the costs of accommodation and food | v: period_months_over=6
+46.1 | p | RVI | receive the allowance for care and assistance of 100% of the base | c: of the first category; REGBASE | v: category=1, benefit_percent_of_base=100 | r: čl. 16 st. 3
+46.2 | p | RVI | receive the allowance for care and assistance of 120% of the base | c: of the first category; exception to st. 1: damage to the organism that results in immobility or total blindness; REGBASE | v: category=1, benefit_percent_of_base=120 | r: čl. 46 st. 1;čl. 16 st. 3
+47 | o | MR | issue a rulebook on the damage to the organism that gives the right to the allowance for care and assistance, its degrees and the conditions for it | c: after the opinion of the minister of health
+48.1 | p | VI | receive the orthopaedic allowance | c: of the first to the sixth category; the military disability was established for damage that is a direct consequence of a wound, injury, harm or illness that caused the amputation of a limb or severe damage to the function of a limb, or for total loss of sight in both eyes | v: category_min=1, category_max=6 | r: čl. 41
+48.2 | d | ORT | is set in four degrees by the cause, kind and severity of the damage to the organism | v: degrees_count=4
+49.1 | d | ORT | of the first degree: 29% of the base | c: REGBASE; exception: čl. 49 st. 2 | v: degree=1, benefit_percent_of_base=29 | q: Ортопедски додатак...износи за … @1 | r: čl. 16 st. 3;čl. 49 st. 2
+49.1 | d | ORT | of the second degree: 22% of the base | c: REGBASE | v: degree=2, benefit_percent_of_base=22 | q: @2 | r: čl. 16 st. 3
+49.1 | d | ORT | of the third degree: 14% of the base | c: REGBASE | v: degree=3, benefit_percent_of_base=14 | q: @3 | r: čl. 16 st. 3
+49.1 | d | ORT | of the fourth degree: 7% of the base | c: REGBASE | v: degree=4, benefit_percent_of_base=7 | q: @4 | r: čl. 16 st. 3
+= 49.1 | one norm for each of the four degrees
+49.2 | d | ORT | of the first degree: 35% of the base | c: the military invalid has several damages of the first degree; REGBASE | v: degree=1, benefit_percent_of_base=35 | r: čl. 49 st. 1;čl. 16 st. 3
+49.3 | o | MR | issue a rulebook on the damage to the organism that gives the right to the orthopaedic allowance, its degrees and the conditions for it | c: with the opinion of the minister of health obtained
+50.1 | p | VI | receive supplementary material security (dopunsko materijalno obezbjeđenje) of 81% of the base | c: of the first category; has the right to the allowance for care and assistance; REGBASE; exception for a war military invalid: st. 2 | v: category=1, benefit_percent_of_base=81 | q: Војни инвалид од прве...обезбјеђење … @1 | r: čl. 16 st. 3;čl. 50 st. 2
+50.1 | p | VI | receive supplementary material security of 50% of the base | c: of the second category; has the right to the allowance for care and assistance; REGBASE | v: category=2, benefit_percent_of_base=50 | q: @2 | r: čl. 16 st. 3
+50.1 | p | VI | receive supplementary material security of 48% of the base | c: of the third category; has the right to the allowance for care and assistance; REGBASE | v: category=3, benefit_percent_of_base=48 | q: @3 | r: čl. 16 st. 3
+50.1 | p | VI | receive supplementary material security of 33% of the base | c: of the fourth category; has the right to the allowance for care and assistance; REGBASE | v: category=4, benefit_percent_of_base=33 | q: @4 | r: čl. 16 st. 3
+= 50.1 | one norm for each of the four categories
+50.2 | p | RVI | receive supplementary material security of 100% of the base | c: of the first category; exception to st. 1 tač. a; REGBASE | v: category=1, benefit_percent_of_base=100 | r: čl. 50 st. 1;čl. 16 st. 3
+50.3 | p | VI | receive supplementary material security of 40% of the base | c: of the second category; has no right to the allowance for care and assistance; REGBASE | v: category=2, benefit_percent_of_base=40 | q: Војни инвалид од друге...обезбјеђење … @1 | r: čl. 16 st. 3
+50.3 | p | VI | receive supplementary material security of 30% of the base | c: of the third category; has no right to the allowance for care and assistance; REGBASE | v: category=3, benefit_percent_of_base=30 | q: @2 | r: čl. 16 st. 3
+50.3 | p | VI | receive supplementary material security of 20% of the base | c: of the fourth category; has no right to the allowance for care and assistance; REGBASE | v: category=4, benefit_percent_of_base=20 | q: @3 | r: čl. 16 st. 3
+= 50.3 | one norm for each of the three categories
+51.1 | p | BPI | have health insurance in the scope provided for an insured worker | c: NOINS
+51.2 | d | right to health insurance of čl. 51 st. 1 | is exercised in accordance with the regulations on health protection and health insurance | r: čl. 51 st. 1
+51.3 | p | BPI | be exempt from the costs of personal participation in the costs of health protection under this Law | c: the text adds 'osim ako ne ispunjava uslove za to pravo' under the regulations on health protection and health insurance (literally: unless the person does not meet the conditions for that right under them)
+52 | p | BPI | have orthopaedic and other aids | c: HEALTHREG
+53.1 | p | VI | have spa and climatic treatment | c: HEALTHREG
+53.2 | p | MIN | organise spa rehabilitation of war military invalids | c: with the consent of the Government
+54.1 | o | HIRE | secure for a war military invalid, when taking on new workers, priority in employment over other persons | c: under equal conditions; except over members of the family of a fallen veteran; LABREG; the text names 'organi lokalne uprave', not 'organi jedinica lokalne samouprave' as čl. 36 and 73
+54.2 | d | priority in employment among war military invalids | belongs to the one of the higher category of disability | c: war military invalids of different categories apply to the same advertisement or competition | q: Ако се на оглас...више категорије инвалидности
+54.2 | d | priority in employment among war military invalids | belongs to the one with the longer engagement in the armed forces | c: they are of the same category of disability | q: ако се ради о случају...снагама
+54.3 | d | priority of čl. 54 st. 1 | does not apply to elected and appointed persons | r: čl. 54 st. 1
+55 | p | RVI | have priority in housing over veterans | c: in accordance with the Government's decree | r: čl. 37
+56 | p | VI | exercise the right to tax and customs reliefs | c: in accordance with the regulations on taxes and customs
+57.1 | o | local self-government units and public institutions | secure suitable architectural solutions adapted for the entry of military invalids who use orthopaedic and other aids | c: in accordance with the standard rules
+57.2 | o | body securing housing | take care that housing units for persons of st. 1 are adapted for unhindered access to the flat | c: PASSIVE | r: čl. 57 st. 1
+57.3 | o | local self-government units and public institutions | secure specially marked parking space for vehicles | r: čl. 57 st. 1
+58 | o | SERVE | secure that war military invalids have priority
+59 | p | child of a war military invalid | have priority over other persons in enrolment in secondary schools and faculties, in scholarships and in places in pupils' and students' dormitories | c: the invalid is of the first to the sixth category; under equal conditions; except over children of a fallen veteran; in accordance with the education regulations | v: category_min=1, category_max=6
+60 | p | FAM | have the right to: the family disability benefit | q: Члан породице погинулог...на … @1 | r: čl. 63
+60 | p | FAM | have the right to: the increased family disability benefit (uvećana porodična invalidnina) | q: @2 | r: čl. 66
+60 | p | FAM | have the right to: the raised family disability benefit (povećana porodična invalidnina) | c: as an acquired right | q: @3 | r: čl. 67
+60 | p | FAM | have the right to: the yearly cash benefit of children of fallen veterans | q: @4 | r: čl. 67a
+60 | p | FAM | have the right to: health protection and other rights connected with it | q: @5 | r: čl. 68
+60 | p | FAM | have the right to: compensation of the costs of building a tombstone for the fallen veteran | q: @6 | r: čl. 69
+60 | p | FAM | have the right to: the compensation to the family of a decorated veteran | q: @7 | r: čl. 70
+60 | p | FAM | have the right to: compensation of the funeral costs of an exhumed veteran | q: @8 | r: čl. 71
+60 | p | FAM | have the right to: spa and climatic treatment | q: @9 | r: čl. 72
+60 | p | FAM | have the right to: priority in employment | q: @10 | r: čl. 73
+60 | p | FAM | have the right to: support for the employment and self-employment of children of fallen veterans | q: @11 | r: čl. 74
+60 | p | FAM | have the right to: priority in housing | q: @12 | r: čl. 75
+60 | p | FAM | have the right to: tax and customs reliefs | q: @13 | r: čl. 76
+60 | p | FAM | have the right to: priority in enrolment in educational institutions, in scholarships and in places in student dormitories | q: @14 | r: čl. 77
+60 | p | FAM | have the right to: priority in using the services of republic bodies, institutions and other legal entities when settling their rights and interests | q: @15 | r: čl. 78
+60 | p | FAM | have the right to: an identity card of the status (legitimacija) and/or an identification card | q: @16
+= 60 | one norm for each of the sixteen rights
+61 | p | member of the family of a person of čl. 11 st. 1, of a soldier doing military service or of a person in the reserve | have the right to the family disability benefit | c: for the soldier and the person in the reserve: killed, missing or deceased during military service in peacetime, or deceased of the consequences of a wound, injury or illness suffered in connection with it | q: Члан породице лица...има право на … @1 | r: čl. 11 st. 1;čl. 63
+61 | p | member of the family of a person of čl. 11 st. 1, of a soldier doing military service or of a person in the reserve | have the right to health protection | c: for the soldier and the person in the reserve: killed, missing or deceased during military service in peacetime, or deceased of the consequences of a wound, injury or illness suffered in connection with it | q: @2 | r: čl. 11 st. 1;čl. 68
+62.1 | p | FDI | have the right to the family disability benefit | c: the military invalid was of the first to the fourth category | v: category_min=1, category_max=4 | q: Члан породице умрлог...има право на … @1 | r: čl. 63
+62.1 | p | FDI | have the right to health protection | c: the military invalid was of the first to the fourth category | v: category_min=1, category_max=4 | q: @2 | r: čl. 68
+62.2 | p | FDI | have the rights of st. 1 | c: the military invalid was of the fifth or sixth category and died of the consequences of the wound, injury, harm or illness for which the military disability was established | v: category_min=5, category_max=6 | r: čl. 62 st. 1
+62.3 | p | FDI | exercise the rights of st. 1 | c: after the revision of the decision recognising the status and rights of the military invalid, if no revision was made before the entry into force of this Law; 'this Law' may mean 134/11 or the amending law 49/26 | r: čl. 62 st. 1
+62.4 | o | body conducting the revision or the appeal procedure | complete the procedure regardless of the death of the military invalid | c: the revision or appeal procedure was not completed by the day of the invalid's death; PASSIVE
+63.1 | d | FI_B | a cash compensation of family members based on a person killed, deceased or missing in the circumstances of this Law, or on the death of a military invalid
+63.2 | p | widow (udovica) | receive the family disability benefit | c: family member of čl. 60, 61 or 62, in accordance with čl. 13; 45 completed years of age, or earlier if unfit for work | v: age_years_min=45 | q: Чланови породице из чл. 60...под условима … удовица кад...45 година … као и прије навршених...неспособни за рад | r: čl. 60;čl. 61;čl. 62;čl. 13
+63.2 | p | widower (udovac) | receive the family disability benefit | c: family member of čl. 60, 61 or 62, in accordance with čl. 13; 55 completed years of age, or earlier if unfit for work | v: age_years_min=55 | q: удовац 55 година, као и прије навршених...неспособни за рад | r: čl. 60;čl. 61;čl. 62;čl. 13
+63.2 | p | person from an extramarital union with the fallen person | receive the family disability benefit | c: under the same conditions as the widow or widower; the fallen person has no spouse, or parental right was taken from the spouse | q: лице из ванбрачне...родитељско право | r: čl. 13 st. 2
+63.2 | p | child or stepchild of the person | receive the family disability benefit | c: up to 18 completed years of age; if in schooling, until the end of regular schooling and at the latest up to 26 completed years | v: age_max=18, age_max_schooling=26 | q: дјеца и пасторчад...до навршених 26 година живота
+63.2 | p | child or stepchild of the person | receive the family disability benefit as long as unfitness for work lasts | c: unfit for work; the unfitness arose before 26 completed years of age | v: incapacity_before_age=26 | q: дјеца и пасторчад … ако су неспособни за рад – за вријеме...26 година живота
+63.2 | p | parents, or adoptive parents | receive the family disability benefit | c: they fulfilled parental duties toward the fallen veteran | q: @3
+63.2 | p | stepfather and stepmother | receive the family disability benefit | c: the persons of tač. v do not receive it; they maintained the fallen veteran, or the veteran maintained them, for at least three years immediately before death | v: support_years_min=3 | q: @4
+63.2 | p | brother and sister | receive the family disability benefit | c: minor, or unfit for work where the unfitness arose before 15 completed years of age; the fallen veteran maintained them for at least three years immediately before death; they are not placed in an institution at the expense of the budget | v: support_years_min=3, incapacity_before_age=15 | q: @5
+63.2 | p | grandfather and grandmother | receive the family disability benefit | c: the fallen veteran maintained them for at least three years immediately before death | v: support_years_min=3 | q: @6
+= 63.2 | tač. a has three norms, tač. b two, tač. v, g, d and đ one each
+63.3 | p | spouse | receive the family disability benefit regardless of the age of st. 2 tač. a | c: the immediate family consists of the spouse and one or more children | r: čl. 63 st. 2
+63.4 | p | adoptive parents of a full adoption | have precedence (preče pravo) over the parents
+64.1 | d | FI_B | of čl. 60 and 61 for one beneficiary: 60% of the base | c: REGBASE | v: beneficiaries_count=1, benefit_percent_of_base=60 | q: Породична инвалиднина...износи за … @1 | r: čl. 60;čl. 61;čl. 16 st. 3
+64.1 | d | FI_B | of čl. 60 and 61 for two beneficiaries: 80% of the base | c: REGBASE | v: beneficiaries_count=2, benefit_percent_of_base=80 | q: @2 | r: čl. 60;čl. 61;čl. 16 st. 3
+64.1 | d | FI_B | of čl. 60 and 61 for three beneficiaries: 100% of the base | c: REGBASE | v: beneficiaries_count=3, benefit_percent_of_base=100 | q: @3 | r: čl. 60;čl. 61;čl. 16 st. 3
+64.1 | d | FI_B | of čl. 60 and 61 for four or more beneficiaries: 120% of the base | c: REGBASE | v: beneficiaries_count_min=4, benefit_percent_of_base=120 | q: @4 | r: čl. 60;čl. 61;čl. 16 st. 3
+= 64.1 | one norm for each number of beneficiaries
+64.2 | d | FI_B | of čl. 62 after the death of a military invalid of the first or second category: 45% of the base | c: regardless of the number of beneficiaries; REGBASE | v: category_min=1, category_max=2, benefit_percent_of_base=45 | q: Породична инвалиднина...износи … @1 | r: čl. 62;čl. 16 st. 3
+64.2 | d | FI_B | of čl. 62 after the death of a military invalid of the third or fourth category: 35% of the base | c: regardless of the number of beneficiaries; REGBASE | v: category_min=3, category_max=4, benefit_percent_of_base=35 | q: @2 | r: čl. 62;čl. 16 st. 3
+64.2 | d | FI_B | of čl. 62 after the death of a military invalid of the fifth or sixth category: 30% of the base | c: regardless of the number of beneficiaries; REGBASE | v: category_min=5, category_max=6, benefit_percent_of_base=30 | q: послије смрти војног инвалида пете...30% од основице | r: čl. 62;čl. 16 st. 3
+64.2 | d | FI_B | after the death of a military invalid of the seventh category: 30% of the base | c: as an acquired right; regardless of the number of beneficiaries; REGBASE | v: category=7, benefit_percent_of_base=30 | q: 30% од основице, колико износи...стечено право | r: čl. 16 st. 3
+= 64.2 | one norm for each of tač. a and b, two for tač. v
+64.3 | p | parents and members of the immediate family | receive the family disability benefit independently of each other
+64.4 | d | FI_B | received by several beneficiaries: an equal part of the total amount belongs to each of them
+65.1 | p | FML | receive the family disability benefit in an unreduced amount for each of several persons | c: the conditions are met on the basis of several persons
+65.2 | p | child, beneficiary of the family disability benefit | keep the same amount of the benefit that the child received together with a parent | c: the parent's right to the benefit ended by death
+66.1 | p | parents, or adoptive parents, of a fallen veteran | receive the increased family disability benefit (uvećana porodična invalidnina) | c: they have no more children | q: Право на увећану...имају … @1
+66.1 | p | spouse of a fallen veteran, beneficiary of the family disability benefit | receive the increased family disability benefit | c: has no children, or the children are unfit for work | q: @2
+66.1 | p | child of a fallen veteran without both parents, beneficiary of the family disability benefit | receive the increased family disability benefit | q: @3
+= 66.1 | one norm for each of the three groups
+66.2 | d | conditions for the increased family disability benefit | should be met at the moment of death of the veteran on whose ground the persons of st. 1 receive the family disability benefit | r: čl. 66 st. 1
+66.3 | d | increased family disability benefit (uvećana porodična invalidnina) | is 35% of the base | c: REGBASE | v: benefit_percent_of_base=35 | q: Увећана породична инвалиднина износи 35% од основице | r: čl. 16 st. 3
+66.3 | x | persons of čl. 66 st. 1 | exercise the right to the increased family disability benefit on the ground of the death of more than one person | v: count_max=1 | q: право на увећану...смрти једног лица | r: čl. 66 st. 1
+66.4 | p | persons of čl. 66 st. 1 | receive each the increased family disability benefit in the amount of st. 3 | c: several of them meet the conditions for the family disability benefit | r: čl. 66 st. 1;čl. 66 st. 3
+67 | d | raised family disability benefit (povećana porodična invalidnina) | is used as an acquired right and is 50% of the family disability benefit the beneficiary receives under this Law | v: percent_of_family_disability_benefit=50 | r: čl. 64
+67a.1 | p | CHF | receive the yearly cash benefit (godišnje novčano primanje) | c: acquired the status of member of the family of a fallen veteran by the death of one parent; was a minor on the day of death of the other parent, who perished as a veteran or as a civilian victim of war in the period of the war events
+67a.2 | d | yearly cash benefit of children of fallen veterans (godišnje novčano primanje) | is two bases of čl. 16 st. 3 | v: multiple_of_base=2 | r: čl. 16 st. 3 | q: Износ годишњег...овог закона
+67a.2 | o | body paying the benefits of this Law | pay the yearly cash benefit for the previous year by 28 February of the current year at the latest | c: PASSIVE | v: deadline_month_day=02-28 | q: исплаћује се најкасније...претходну годину
+68.1 | p | BFI | have health insurance in the scope provided for an insured worker | c: NOINS
+68.2 | d | right to health insurance of čl. 68 st. 1 | is exercised in accordance with the regulations on health protection and health insurance | r: čl. 68 st. 1
+68.3 | p | BFI | be exempt from the costs of personal participation in the costs of health protection under this Law | c: the text adds 'osim ako ne ispunjava uslove za to pravo' under the regulations on health protection and health insurance (literally: unless the person does not meet the conditions for that right under them)
+69.1 | p | FAMILY | be compensated for the costs of building a tombstone for the fallen veteran, in the amount of the base multiplied by 3.20 | c: REGBASE | v: multiple_of_base=3.20 | r: čl. 16 st. 3
+69.2 | x | FAMILY | receive the compensation of st. 1 | c: a municipality, company, institution or military unit built the monument, or the family received money as aid for it in the amount of st. 1 or more | r: čl. 69 st. 1
+69.3 | o | MR | issue a rulebook on the procedure for the compensation of the costs of building a tombstone
+70.1 | p | FAMILY | receive a cash compensation for the decoration of the fallen veteran | c: the veteran was decorated with a decoration of čl. 33 st. 2; the family uses the family disability benefit | r: čl. 33 st. 2
+70.2 | d | compensation of čl. 70 st. 1 | is paid in the amount and manner of čl. 33 st. 3 | r: čl. 70 st. 1;čl. 33 st. 3
+70.3 | d | compensation of čl. 70 st. 1 | is 35% of the base each for an order (orden) or the Partizanska spomenica | c: both the parents and members of the immediate family receive the family disability benefit; REGBASE | v: benefit_percent_of_base=35 | q: Ако су право...Партизанску споменицу | r: čl. 16 st. 3
+70.3 | d | compensation of čl. 70 st. 1 | is 25% of the base each for a medal (medalja) | c: both the parents and members of the immediate family receive the family disability benefit; REGBASE | v: benefit_percent_of_base=25 | q: Ако су право...погинулог борца … 25% од основице за медаљу | r: čl. 16 st. 3
+70.4 | d | compensation of čl. 70 st. 1 to 3 received by several family members | an equal part of the total amount belongs to each of them | r: čl. 70 st. 1;čl. 70 st. 3
+71.1 | p | FAMILY | be compensated for the funeral costs | c: the fallen veteran was exhumed and identified
+71.2 | o | MR | issue a rulebook on the procedure for the compensation of the funeral costs of an exhumed veteran
+72.1 | p | FAM | have spa and climatic treatment | c: HEALTHREG
+72.2 | p | MIN | organise spa rehabilitation of members of the family of a fallen veteran | c: with the consent of the Government
+73.1 | o | HIRE | secure for a member of the family of a fallen veteran, when taking on new workers, priority in employment over other persons, including war military invalids and veterans | c: under equal conditions; LABREG
+73.2 | d | priority of čl. 73 st. 1 | does not apply to elected and appointed persons | c: the text says 'stava 1. ovog zakona', read as st. 1 of this article | r: čl. 73 st. 1
+74.1 | p | CHF | receive support for employment and self-employment under a special action plan | q: Дјеца погинулих...акционом плану
+74.1 | o | GOV | adopt the action plan on the employment and self-employment of children of fallen veterans for each year | q: посебном акционом плану...сваку годину
+74.2 | d | action plan of čl. 74 st. 1 | is carried out in accordance with the employment regulations | r: čl. 74 st. 1
+75 | p | FAM | have priority in housing over other persons without that status | c: in accordance with the Government's decree
+76 | p | FAM | exercise tax and customs reliefs | c: in accordance with the regulations on taxes and customs
+77 | p | CHF | have priority over persons without the status of member of the family of a fallen veteran in enrolment in secondary schools and faculties, in scholarships and in places in pupils' and students' dormitories | c: beneficiary of the family disability benefit; under equal conditions; in accordance with the education regulations
+78 | o | SERVE | secure that members of the families of fallen veterans have priority

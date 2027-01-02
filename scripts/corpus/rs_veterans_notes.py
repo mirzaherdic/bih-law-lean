@@ -15,6 +15,8 @@ META = {
         "gazette": "Službeni glasnik Republike Srpske 134/11, 9/12, 40/12, 18/15, 13/24, 31/25, 49/26, 67/26",
         "published": {"issue": "134/11", "date": "2011-12-31", "source": LISTS.format("134/11")},
         "consolidated": False,
+        "norms_partial": "MH-3256: norms extracted for čl. 1 to 78 (with 31a, 31b, 34a, 37a and 67a), every "
+                         "paragraph and item; čl. 79 to 134 follow in MH-3257.",
         "notes": [
             "Not an official consolidated text: none was found. The text is the law of 134/11 (31 December 2011, in force the next day, čl. 134) "
             "with the correction 9/12, the amending laws 40/12 (10 May 2012), 31/25 (4 April 2025), 49/26 (2 June 2026) and 67/26 (21 July 2026), "

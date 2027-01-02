@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3256 · Extracted the norms of the RS law on the rights of veterans, čl. 1 to 78 (299 norms, every paragraph and item read); leads for MH-3260 in corpus/notes/rs--social-protection.md
 - 2027-01-02 · MH-3245 · Ingested the 17 FBiH rulebooks on voluntary pension funds (97/17, 304 articles) from the Securities Commission's own texts; no amendment found to 101/26. Norms: MH-3729 to MH-3732; search: MH-3733.
 - 2027-01-02 · MH-3253 · Norms of the RS law on support for the unemployed parent of four or more children (63) and of four child protection rulebooks (91) extracted; every paragraph and item read; search is MH-3254
 - 2027-01-02 · MH-3206 · Ingested 21 bylaws of Zeničko-dobojski kanton on adult, higher and preschool education (norms: MH-3718 to MH-3722).

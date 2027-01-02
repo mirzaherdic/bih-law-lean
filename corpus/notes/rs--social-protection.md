@@ -92,3 +92,28 @@ Leads seen while reading, not searched and not findings:
 - Month without pay: the lowest pay in the Republic in čl. 47 st. 2, that of the previous year, only for full-time work, in čl. 2 st. 4 of the rulebook.
 - Pending procedures: čl. 67 st. 2 applies this Law always, čl. 67a only if it is more favourable.
 - The forms give seven days from the request for missing documents and cite čl. 56 of the administrative procedure law, whose time limit is set in the authority's notice.
+
+## Veterans, war invalids and families of fallen veterans, čl. 1 to 78 (MH-3256)
+
+Act: `rs/zakon-o-pravima-boraca-vojnih-invalida-i-porodica-poginulih-boraca-odbrambeno-otadzbinskog-rata-republike-srpske` (134/11 to 67/26); 299 norms on čl. 1 to 78 with 31a, 31b, 34a, 37a and 67a.
+Written by `scripts/corpus/rs_veterans_norms.py` from `rs_veterans_norms/1.txt`; čl. 79 to 134 are MH-3257. Every paragraph and item of the range has a norm.
+
+- **Text.** Consolidated here, not by an authority; the correction 9/12 was not read, and 31/25, 49/26 and 67/26 were read in the Assembly's adopted text (67/26 transliterated from Latin). Look at `meta.json` before certifying a finding.
+- **The body is often not named** ('utvrđuje se', 'razvrstavaju se'). The norm then binds the first-instance authority of čl. 27, and a condition says "the text names no actor (passive)". Such an addressee is our reading: do not rest a conflict on it alone.
+- **'Stava 1. ovog zakona'** (čl. 7 st. 2, 73 st. 2) is read as st. 1 of the same article. **'This Law'** in čl. 15 st. 3 and 62 st. 3 may be 134/11 or 49/26; a condition says so.
+- **Povećana and uvećana** family disability benefit are two rights: the first (čl. 67, an acquired right) is 50% of the benefit, here "raised"; the second (čl. 66) is 35% of the base, here "increased".
+- **Čl. 51 st. 3 and 68 st. 3** exempt from participation in the costs 'osim ako ne ispunjava uslove za to pravo' under the health regulations. The literal negation turns the sense round; the condition keeps the words.
+- **Čl. 12** names the base of čl. 16 without the paragraph; čl. 16 st. 3 covers every benefit but the two of st. 4, so it is that one.
+
+Leads seen while reading, not searched and not findings:
+
+- **Categories of veterans**: 8 to under 12 months of engagement with 8 months or more in the zone of combat operations fit no category. Čl. 23 needs 12 months of engagement, čl. 24 covers under eight months in the zone, or engagement outside it.
+- **Widow 45, widower 55** (čl. 63 st. 2 tač. a): different ages by sex, against the state law on gender equality and the constitutional bans on discrimination.
+- **Evidence**: čl. 29 st. 4 bars statements of the party or witnesses as the only evidence; the Constitutional Court of BiH found the like rule of the old čl. 128 st. 4 incompatible with the Constitution (U-6/20, `meta.json` notes). Compare the two wordings and the free assessment of evidence in `rs/zakon-o-opstem-upravnom-postupku`.
+- **Priority in services**: čl. 58 gives it to war military invalids and čl. 78 to families of fallen veterans, each with no order between them; čl. 37a puts both before veterans. In employment čl. 54 and 73 do set the order.
+- **Priority in employment** (čl. 36, 54, 73) against the rules on equal access and selection in the RS laws on civil servants, labour and local self-government, and against the order of priority other laws give to other groups.
+- **Special cash compensation**: čl. 31b st. 4 bars the prisoner who exercised the right under čl. 31a, st. 5 lets the prisoner who meets the conditions of čl. 31a choose the more favourable one.
+- **Illness**: 40% for the war invalid, 60% for the peacetime one (čl. 5 and 7). Percentages between the tens have no category in čl. 41 and no amount in čl. 43.
+- **Extramarital partner**: čl. 13 st. 2 asks for children together, čl. 63 st. 2 tač. a for no spouse or a spouse without parental right; čl. 13 st. 1 tač. a names only the spouse.
+- **Child of a fallen veteran**: čl. 77 gives priority only to a beneficiary of the family disability benefit, čl. 60 tač. lj to every family member.
+- **Health insurance**: čl. 34, 51 and 68 against the insured persons and the exemptions from participation in `rs/zakon-o-obaveznom-zdravstvenom-osiguranju`; čl. 35 (double service) against `rs/zakon-o-penzijskom-i-invalidskom-osiguranju`.
