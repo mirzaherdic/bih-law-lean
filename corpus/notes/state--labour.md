@@ -42,3 +42,17 @@ Part of `corpus/notes/state.md`, which names the other parts.
   member needs consent.
 - Where a sentence in the passive names no actor, the addressee or a condition says "the text names none".
 - The day of entry into force (1 November 2001) comes only from the Croatian notice; no norm carries it as a value.
+
+## Social security agreement with Montenegro and its administrative agreement (MH-3221)
+
+- Acts: `state/sporazum-izmedju-bosne-i-hercegovine-i-crne-gore-o-socijalnom-osiguranju` (143 norms) and
+  `state/administrativni-sporazum-za-provodjenje-sporazuma-izmedju-bosne-i-hercegovine-i-crne-gore-o-socijalnom-osiguranju` (58), with the addressees and wording of the
+  BiH–FRY agreement (MH-438, MH-441). In the administrative agreement `Sporazum čl. N` is the main one; `čl. N` alone is its own article. The ratification decision (`odluka`) has no norms.
+- **Against the BiH–FRY agreement**, which it replaces between BiH and Montenegro (čl. 42 st. 4), the article numbers are shifted by one (its čl. 6 to 26 are čl. 7 to 27 here). Points of substance: leave to go abroad for treatment (čl. 12 st. 1 item 4)
+  is new; a third state's periods count when that one contracting state has an agreement with it (čl. 17 st. 3; there both, and only for nationals); military service of 1973 to 1992 follows nationality, or for dual
+  nationals residence, on the day of entry into force (čl. 40 st. 5; there the day the pension is claimed); consent to aids is due above EUR 500 (administrative čl. 5 st. 5; there 150);
+  costs without the certificate *may* be refunded (administrative čl. 8 st. 1; there they are). It has no rules on recomputing earlier pensions.
+- **Read as printed**, with a condition or note in the norm: čl. 12 st. 1 item 2 gives health care during a stay 'po osnovu člana 9' (diplomatic and consular staff), while st. 2 speaks of family members of persons staying
+  under čl. 8 st. 1 and 2 (posted workers, self-employed persons), whom st. 1 names nowhere. The BiH–FRY agreement has the same slip (its čl. 11 and 7).
+- The administrative agreement names no liaison body for pension insurance in the Brčko District (čl. 2 st. 1, BiH item 2).
+- Where a sentence in the passive names no actor, a condition or the addressee says so. The day of entry into force is not a value of any norm (`meta.json`: it comes from a liaison body's page only).
