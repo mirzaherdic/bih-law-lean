@@ -127,6 +127,11 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **An item in a list of a board's powers against a federal ban on the act** ('odlučuje o korištenju zajmova i kredita', Zenica Institute čl. 20 tač. p, FBiH debt law 45/25 čl. 14 st. 1; MH-3124, BIH-2008, proved twice): the item may allow the act, or only say which
   body decides where the law allows it. No words decide. Prove both; the finding stays a `candidate`. A federal clause on collisions (čl. 14 st. 3) names the law to apply and does not settle a pair with a cantonal law.
 
+- **A patient's data for the chamber, without consent or proceedings** (health laws of West Herzegovina čl. 116 st. 5 and Posavina čl. 72a st. 4, against FBiH 37/12 čl. 63 st. 5; MH-3544, BIH-4047, 4048, proved once): three readings are open, and
+  no clause decides them. 'Sukladno posebnim propisima' may cover the whole list; the chamber may be a 'drugi organ' of 40/10 čl. 35 st. 1; and the federal twin (46/10 čl. 138 st. 5, BIH-4171) may still stand as the special rule, which
+  would make federal law agree with the canton. Prove each as a control; give the three findings one answer. 40/10 čl. 28 st. 4 is no second norm: the later 46/10 prevails over it.
+- **'U pisanoj i elektronskoj formi' against 'ručno ili elektronski'** (37/12 čl. 6 st. 2, pharmacy law of West Herzegovina čl. 47 st. 3; MH-3544, BIH-4049, proved once): read as both forms. An inference: prove either form as a control. 'Po
+  pravilu' in čl. 74 does not remove the collision.
 - **A cantonal law under which a school 'може имати' something, and a Government decree under it that says 'dužne su'** (protection of schools, Tuzlanski kanton čl. 31a, 34a; MH-3543, BIH-4042, 4043, proved once): the words may leave the school the choice, only allow
   the thing, or leave also the whether to the 'ближи пропис' of the next paragraph. No words decide. Prove all three; the finding stays a `candidate`. Where the decree itself also says 'može', compare its other articles: beside an express duty and
   'isključivo' the word names the partner of the contract, not whether there is one.
