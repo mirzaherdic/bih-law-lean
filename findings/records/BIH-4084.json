@@ -3,7 +3,7 @@
   "title": "Learner aged 17 in adult training at a secondary vocational school in Brčko: may not bear the cost of the programme (Zakon o obrazovanju odraslih čl. 57 st. 4) vs trainees are charged a fee for the training (state Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 21 st. 2)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -52,7 +52,12 @@
       "quote": "Zakoni i odluke svih vlasti Distrikta moraju biti u skladu s važećim zakonima i odlukama institucija Bosne i Hercegovine."
     }
   ],
-  "explanation": "Candidate only, not formalized. Found in MH-3014. Addressee: a secondary vocational school that organises adult training. An adult under the District law is also a person over 17 who is being educated (čl. 2 tač. p). Witness: a person aged seventeen and a half enrols in a welding course for adults at a secondary school in Brčko. The framework law has the trainee charged a fee; the District law forbids the trainee to bear the cost, and no provision of the act names an exception for such a case. Priority: two legal orders; no clause of either act yields. Binding force: framework čl. 24 and Statut čl. 1 st. 4. Doubts: (1) 'polaznicima … naplaćuje se' may be met when a parent, an employer or the employment service pays for the trainee, which čl. 57 st. 3 of the District law foresees; then both can be followed, and this is the main doubt; (2) the framework law does not say from what age a trainee is an adult; (3) the State's power in education is an open constitutional question. Earlier work: the pair inside the District law (čl. 57 st. 3 and 4) was rejected as BIH-0378; this pair is another one. Text: 50/18 as adopted.",
+  "explanation": "Rejected in MH-3553 with a theorem (BihLaw.Findings.Bih4084.not_genuine); the reason is in rejected_reason. Candidate's analysis: Found in MH-3014. Addressee: a secondary vocational school that organises adult training. An adult under the District law is also a person over 17 who is being educated (čl. 2 tač. p). Witness: a person aged seventeen and a half enrols in a welding course for adults at a secondary school in Brčko. The framework law has the trainee charged a fee; the District law forbids the trainee to bear the cost, and no provision of the act names an exception for such a case. Priority: two legal orders; no clause of either act yields. Binding force: framework čl. 24 and Statut čl. 1 st. 4. Doubts: (1) 'polaznicima … naplaćuje se' may be met when a parent, an employer or the employment service pays for the trainee, which čl. 57 st. 3 of the District law foresees; then both can be followed, and this is the main doubt; (2) the framework law does not say from what age a trainee is an adult; (3) the State's power in education is an open constitutional question. Earlier work: the pair inside the District law (čl. 57 st. 3 and 4) was rejected as BIH-0378; this pair is another one. Text: 50/18 as adopted.",
   "found_in": "MH-3014",
-  "found_at": "2027-01-01"
+  "found_at": "2027-01-01",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4084",
+    "theorem": "BihLaw.Findings.Bih4084.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-3553): BihLaw.Findings.Bih4084.not_genuine; honours_both shows that nothing collides in any situation. Framework čl. 21 st. 2 has the school charge a fee for the training and its board fix the amount; it does not say that the trainee must bear it out of their own means, and it forbids nobody to bear it for them. District čl. 57 st. 4 says who may not bear the cost, and st. 3 names others who may: employers, the employment service and other interested persons. A fee charged for the place of a 17-year-old and borne by a parent, an employer or the employment service honours both laws. That another may meet a debt is also the general rule (Zakon o obligacionim odnosima čl. 296 st. 1: 'Obavezu može ispuniti ne samo dužnik nego i treće lice'). This is an inference from the words, not a clause. If 'polaznicima … naplaćuje se' were a duty to have the trainee bear the fee, the conflict would be genuine (genuine_if_trainee_must_bear). The pair inside the District law was rejected on the same ground (BIH-0378)."
 }
