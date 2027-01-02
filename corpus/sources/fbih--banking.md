@@ -83,7 +83,7 @@ Read on 2027-01-01 on fba.ba ('Podzakonski akti - Banke'), PDFs with a text laye
 - **Tables and formulas** were read on pdf.js renderings of their pages. The rating tables of the SREP decision keep each criterion on a line of its own after the row of its rating.
 - **Checked**: every line of the decisions as adopted is in `articles.jsonl` but the titles, the signatures and the forms OKS 1–3; every inserted text was found in the amending decision's PDF; the changed articles were compared with the amending decisions one by one.
 - **Not ingested**: the Director's instructions and guidelines the decisions refer to (LCR and NSFR, standardised approach for interest rate risk, currency risk, Smjernice on ICAAP and ILAAP), which are acts of their own; the forms OKS 1–3 of the decision on groups, empty tables; the yearly list of systemically important banks; the SREP Metodologija, internal and not published.
-- **Next**: norms in MH-3427 (done: liquidity, interest rate and currency risk) and MH-3428, then the candidate search in MH-3429.
+- **Next**: norms in MH-3427 (liquidity, interest rate and currency risk) and MH-3428 (capital assessment, SREP, buffers, groups), both done, then the candidate search in MH-3429.
 
 ## Laws on microcredit organisations, leasing and users of financial services (MH-3149)
 

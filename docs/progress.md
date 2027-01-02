@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3428 · Extracted the norms of the FBiH Banking Agency's decisions on ICAAP and ILAAP, SREP, systemic buffers, systemically important banks and banking groups: 455 norms (102, 160, 53, 32, 108), every paragraph and list item read; leads for the search MH-3429 in corpus/notes/fbih--bank-risks.md
 - 2027-01-02 · MH-3499 · ŽZH school laws corrected: secondary čl. 88 (moving to another school) restored and the 2024 text made čl. 88a (correction 13/24), primary čl. 23 st. 1 with 17/24; norms 689 and 751; BIH-4283 rejected by proof; changed provisions searched again
 - 2027-01-02 · MH-3502 · Extracted the 88 norms of the ŽZH rulebook on preschool pedagogical standards (8/07), every paragraph and item read; leads in documentation/leads/mh-3502-zzh-preschool-standards.md, candidate search filed.
 - 2027-01-02 · MH-3412 · Extracted the norms of eight Central Bank decisions (oversight, settlement finality, instant payments, gross settlement, giro clearing, foreign cash, KM): 766 norms, every paragraph and list item linked; leads for MH-3413 in corpus/notes/state--banking.md

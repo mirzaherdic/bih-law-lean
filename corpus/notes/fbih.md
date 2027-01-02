@@ -6,7 +6,7 @@ Each section names its acts' directories under `corpus/`.
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/notes/fbih--constitution.md`: the Constitution of the Federation and the High Representative's decisions on it.
-`corpus/notes/fbih--bank-risks.md`: the Banking Agency's decisions on liquidity, interest rate and currency risk.
+`corpus/notes/fbih--bank-risks.md`: the Banking Agency's decisions on liquidity, interest rate and currency risk, capital assessment, supervisory review, capital buffers and banking groups.
 `corpus/notes/fbih--state-aid.md`: the decrees on state aid under the state law.
 `corpus/notes/fbih--finance.md`: taxes, contributions, revenue, budget, debt, accounting, banking.
 `corpus/notes/fbih--banking.md`: the Banking Agency's acts on complaints, the ombudsman, guarantors, interest, customers' information, credit, the sale of placements, support measures, financial inclusion, banks' organs, recovery plans, external audit, disclosure, temporary limits, outsourcing and ICT risk.
