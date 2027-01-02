@@ -95,3 +95,12 @@ BIH-4423 to 4426 are proved once. The other readings are proved as controls in t
   reading too. An exam sat without the right of 186(1) would give it a case.
 - **Enforcement at once or review (BIH-4426).** Z 174a stands in the same act, so its later date does not count: compared whole the conflict is genuine, compared on decisions under review
   Z 174 is special and prevails. No words decide: it stays a candidate, also after a cross-check. An emergency placement needs no decision first (Z 89(1), (2)), so the witness is home care.
+
+## Decided in MH-3758
+
+BIH-4416 is rejected, BIH-4417 to 4420 are proved once. The other readings are proved as controls in the modules.
+
+- **Limit on the price of a place (BIH-4416).** F 45(1) says who sets the price, not how high; Z 211 repeats it and Z 212 limits it. As BIH-4456. BIH-4292 (USK) is another question: who sets it.
+- **Takeover without compensation (BIH-4417).** Rests on 'u skladu sa zakonom' not leaving open whether there is compensation. If it does, the cantonal law prevails.
+- **Convicted and charged persons (BIH-4418, 4419).** As the siblings. The main witness of 4419 has a confirmed indictment; the investigation alone is a second case.
+- **Dismissal of the director (BIH-4420).** 'Razrješuje' is read as a duty; as a power nothing collides. The question of BIH-2656, left open.

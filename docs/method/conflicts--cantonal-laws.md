@@ -68,6 +68,10 @@ Decided in MH-2460 on the labour laws of two cantons:
   **The same the other way round** (a federal law has the municipal body set the working hours of restaurants, a cantonal law lets it add two hours to 24.00; MH-2077, BIH-2990, rejected): who decides is the federal rule, how far the
   cantonal one, and a decision within the limit keeps both. An inference: prove the free choice as a control. Look whether the limit leaves the body something to decide, and for words on a free choice ('samostalno', 'slobodno').
 
+- **So too a cantonal limit on a price that the federal law has the founder set** (36/99 čl. 45 st. 1, Kanton 10 čl. 212; MH-3758, BIH-4416, rejected): who sets it, not how high. An inference: the same control. It does not reach a cantonal rule
+  that gives the setting to somebody else (BIH-4292).
+- **A cantonal takeover 'bez naknade' against 'uz naknadu, u skladu sa zakonom'** (FBiH Zakon o stvarnim pravima čl. 20; MH-3758, BIH-4417, proved once): whether a law may leave the compensation out is open. Look at čl. 8 st. 4 and 5. Prove both.
+
 - **A cantonal rule on a federal right that is milder than the federal bar** (West Herzegovina, 60/23 čl. 4, 14 st. 1; MH-3967, BIH-4463, proved twice): whether leaving the right is one of the widenings čl. 4 leaves to the cantons is open, and no clause
   decides. Prove both; the finding stays a `candidate`. It does not reach a rule that gives less (BIH-4455) or only names another payer or recipient (BIH-4459, 4460, certified). Read a federal amount as a floor there: cantons may give more.
 

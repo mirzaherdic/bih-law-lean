@@ -57,6 +57,10 @@ inductive Function where
   | secondaryTeacher
   /-- Any other employee of a primary or secondary school. -/
   | otherSchoolEmployee
+  /-- Head ('ravnatelj') of a centre for social care (BIH-4420). -/
+  | socialCareCentreHead
+  /-- Who provides social care independently, with an approval (BIH-4418). -/
+  | independentSocialCare
   deriving Repr, DecidableEq
 
 /-- The offences the provisions of the group name, and every other one. -/
@@ -83,6 +87,18 @@ inductive Offence where
   | childNeglectOrAbuse
   /-- 'neko drugo kazneno djelo protiv tjelesne zlouporabe djeteta ili maloljetne osobe'. -/
   | otherPhysicalAbuseOfChild
+  /-- 'protiv slobode i prava čovjeka i građanina' (BIH-4418, 4420). -/
+  | freedomsAndRights
+  /-- 'protiv dostojanstva osobe i morala' (BIH-4418, 4420). -/
+  | dignityAndMorals
+  /-- 'protiv službene dužnosti i javnih ovlasti' (BIH-4420). -/
+  | officialDuty
+  /-- 'protiv Federacije BiH' (BIH-4420). -/
+  | againstFederation
+  /-- 'protiv imovine', apart from theft (BIH-4418). -/
+  | otherProperty
+  /-- 'protiv Županije' (BIH-4418). -/
+  | againstCanton
   | other
   deriving Repr, DecidableEq
 

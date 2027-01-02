@@ -48,6 +48,12 @@ inductive OffenceGroup where
   | dignityAndMorals
   /-- 'zapuštanja i zlostavljanja djeteta ili maloljetne osobe', 'protiv tjelesne zlouporabe djeteta ili maloljetne osobe'. -/
   | abuseOfChild
+  /-- 'protiv slobode i prava čovjeka i građanina' (BIH-4418). -/
+  | freedomsAndRights
+  /-- 'protiv imovine' (BIH-4418). -/
+  | property
+  /-- 'protiv Županije' (BIH-4418). -/
+  | againstCanton
   /-- Any other offence. -/
   | other
   deriving Repr, DecidableEq
