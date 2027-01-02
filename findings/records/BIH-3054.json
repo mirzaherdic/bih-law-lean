@@ -1,6 +1,6 @@
 {
   "id": "BIH-3054",
-  "title": "Child under 14 applying for temporary residence without criminal-record certificates: a condition whose lack means refusal (state Zakon o strancima čl. 49 st. 1 tač. g, 84 st. 1 tač. a) vs not submitted (rulebook čl. 27 st. 11)",
+  "title": "Child under 14 applying for temporary residence without criminal-record certificates: a condition whose lack means refusal (state Zakon o strancima čl. 49 st. 1 tač. g, st. 3, 84 st. 1 tač. a) vs not submitted (rulebook čl. 27 st. 11)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
@@ -14,6 +14,15 @@
       "article": "čl. 49 st. 1 tač. g",
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
       "quote": "potvrdu koju je izdao nadležni organ države porijekla da se protiv njega ne vodi krivični postupak i da nije kažnjavan za krivično djelo"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 49 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "dužan je dostaviti dokaz da se protiv njega ne vodi krivični postupak i da nije kažnjavan za krivično djelo, izdat od nadležnog organa u BiH"
     },
     {
       "jurisdiction": "state",
@@ -34,7 +43,11 @@
       "quote": "Dokazi iz stava (1) tačke i) i stava (10) ovog člana ne dostavljaju se za maloljetnike do 14 godina života."
     }
   ],
-  "explanation": "A ten-year-old child applies for a first temporary residence and submits everything but the certificate of the state of origin. The law makes the certificate a condition for every foreigner, without an exception for age, and orders refusal when the general conditions are not met; under the rulebook it is not submitted for children under 14. Doubts: the Ministry may prescribe the evidence to be filed with the application (čl. 104 st. 1), which some will read as covering this; and a child below the age of criminal responsibility cannot have such a record, so the condition may be taken as met by law. The law itself lists the certificate, and exempts from it only on an extension (čl. 49 st. 3).",
+  "explanation": "Who: foreign children under 14 who apply for temporary residence. Witness: a ten-year-old applies for a first residence to live with the mother, a citizen of BiH, with everything but the certificate of the state of origin. The law lets residence be approved 'ako dostavi' the certificate, makes no exception for age, and orders refusal when the general conditions of čl. 49 are not met; under the rulebook the certificate is not submitted for children under 14, so the application is complete and may be approved. PROVED in MH-2120 (conflict); also for an extension and the certificate of the body in BiH, which čl. 49 st. 3 requires and lets nobody waive (conflict_extension; on an extension the Service may waive the certificate of the state of origin, so that one is not claimed there). Priority: a bylaw against its law, so nothing settles the pair and the law is the norm to apply (law_prevails). Exceptions of the law, none of them the witness's case: humanitarian grounds (čl. 58 st. 2, 3), the newborn child of foreigners with residence (čl. 81), approval by the Council of Ministers (čl. 84 st. 9). Doubts settled from the text: (1) the Ministry prescribes the evidence filed with the application (čl. 104 st. 1). Not taken as a power to drop a document the law itself makes the condition: where the law wants an exemption from a proof of čl. 49 it writes it itself (st. 3, 4, čl. 58). On the other reading nothing collides (no_collision_if_delegated). (2) A child cannot have a record: true for BiH (state Krivični zakon čl. 1 st. 13), but the certificate is of the state of origin, whose law sets its own lowest age (Konvencija o pravima djeteta čl. 40 st. 3 a leaves it to each state); and the condition is the document. Where age matters the aliens law says so (čl. 122 st. 2 to 4 on fingerprints, čl. 79 st. 6). (3) That the exemption also lets the Service approve is an inference: otherwise it would exempt nobody. If it concerned only the filing, nothing would collide (no_collision_if_filing_only). Low severity: the rulebook's rule favours the child and is the one the Service applies. Found in MH-1729.",
   "found_in": "MH-1729",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3054",
+    "theorem": "BihLaw.Findings.Bih3054.conflict"
+  }
 }

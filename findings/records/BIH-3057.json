@@ -1,6 +1,6 @@
 {
   "id": "BIH-3057",
-  "title": "Extension of family residence for an unmarried adult child of BiH citizens, neither at school nor incapable of work: not a member of the close family (state Zakon o strancima čl. 50 st. 4 tač. b, 5) vs may be approved (rulebook čl. 28 st. 16)",
+  "title": "Extension of family residence for an unmarried adult child of BiH citizens, neither at school nor incapable of work: not a member of the close family (state Zakon o strancima čl. 50 st. 4 tač. b, 5, 84 st. 1 tač. a) vs may be approved (rulebook čl. 28 st. 16)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
@@ -26,6 +26,15 @@
     },
     {
       "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 84 st. 1 tač. a",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "i posebne uslove propisane ovim zakonom za svaki osnov privremenog boravka"
+    },
+    {
+      "jurisdiction": "state",
       "rank": "bylaw",
       "act": "Pravilnik o ulasku i boravku stranaca",
       "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
@@ -34,7 +43,11 @@
       "quote": "Produženje prethodno odobrenog privremenog boravka može se odobriti punoljetnom djetetu čija su oba roditelja državljani BiH ako punoljetno dijete nije u braku, a živi u zajedničkom domaćinstvu sa roditeljima i nema vlastitih izvora prihoda"
     }
   ],
-  "explanation": "A healthy unmarried 22-year-old child of two BiH citizens, living with them without income and not at school, asks to extend the residence approved for family reunification. The law counts an adult child as close family only while in regular schooling up to 26 or when incapable, lets the residence be extended under the same conditions as it was approved, and orders refusal when the special conditions are not met (čl. 84 st. 1 tač. a); the rulebook lets it be extended. Doubt: 'pod istim uslovima' may be read as the conditions at the time of approval, when the child was a minor; but the condition that the applicant is close family is not met at the extension.",
+  "explanation": "Who: adult children of two citizens of BiH who hold residence for family reunification. Witness: a healthy, unmarried 22-year-old, approved as a minor, who has finished school and lives without income with the parents, asks for an extension. The law counts an adult child as close family only in regular schooling up to 26 or when incapable, lets the residence be extended under the same conditions as it was approved, and orders refusal of an extension when the special conditions of the ground are not met; the rulebook lets it be approved and asks for neither schooling nor incapacity. PROVED in MH-2120 (conflict). Priority: a bylaw against its law, so nothing settles the pair and the law is the norm to apply (law_prevails). Main doubt: 'pod istim uslovima pod kojim je boravak odobren' may mean the conditions as they were at the approval, when the child was a minor; then nothing collides (no_collision_if_conditions_at_approval). Settled from the law's own words: čl. 84 st. 1 tač. a has the special conditions tested for the extension too, in the present tense, and čl. 96 st. 1 tač. l cancels even a running residence when the foreigner 'više ne ispunjava opće ili posebne uslove za odobrenje ili produženje privremenog boravka'. The extension is on the same ground (čl. 48 st. 5), and the rulebook's paragraph stands in the article on family reunification; that the adult may apply on another ground after three years (čl. 50 st. 7) is another application. The only exception of the refusal is approval by the Council of Ministers (čl. 84 st. 9). Found in MH-1729.",
   "found_in": "MH-1729",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3057",
+    "theorem": "BihLaw.Findings.Bih3057.conflict"
+  }
 }

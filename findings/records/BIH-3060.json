@@ -1,6 +1,6 @@
 {
   "id": "BIH-3060",
-  "title": "Absences of a foreigner especially useful to BiH, present under 90 days in one of the residences: not counted against continuity (state Zakon o strancima čl. 79 st. 3 tač. b) vs counted (rulebook čl. 73 st. 9)",
+  "title": "Absences of a foreigner especially useful to BiH, present under 90 days in one of the residences: not counted against continuity (state Zakon o strancima čl. 79 st. 3 tač. b) vs counted (rulebook čl. 73 st. 5, 7, 9)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
@@ -29,12 +29,42 @@
       "rank": "bylaw",
       "act": "Pravilnik o ulasku i boravku stranaca",
       "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+      "article": "čl. 73 st. 5",
+      "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
+      "quote": "Smatra se da postoji kontinuitet boravka ako je stranac, u toku odobrenih privremenih boravaka u posljednjih pet godina, boravio izvan BiH višekratno do 10 mjeseci ukupno ili jednokratno do šest mjeseci."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o ulasku i boravku stranaca",
+      "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+      "article": "čl. 73 st. 7",
+      "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
+      "quote": "Stranac može izbivati iz BiH u posljednjih pet godina u smislu st. (5) i (6) ovog člana ukupno do 10 mjeseci višekratno ili jednokratno do šest mjeseci."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o ulasku i boravku stranaca",
+      "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
       "article": "čl. 73 st. 9",
       "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
       "quote": "pod uslovom da stranac tokom svakog odobrenog privremenog boravka boravi najmanje 90 dana na teritoriji BiH."
     }
   ],
-  "explanation": "A foreigner recommended by an entity government as especially useful was in BiH only 80 days during one of the five yearly residences, away for special reasons. The law does not count such absences and sets the 90-day condition only for the spouse or family of a BiH citizen (tač. a); the rulebook repeats that condition for the especially useful foreigner. With the absences counted, continuity over five years is lost (more than 10 months in all) and permanent residence is refused. Doubt: the law's condition stands at the end of tač. a, before 'ili', and could be thought to belong to both; the structure of the list speaks against it. Čl. 73 of the rulebook is in the text of 57/24.",
+  "explanation": "Who: foreigners whom an institution of BiH, an entity government or the Brčko District recommends as especially useful and who apply for permanent residence. Witness: in one of five yearly residences two stays for treatment abroad (140 and 145 days) left 80 days in BiH; in the other years 100 days were spent abroad. The law does not count absences for special or exceptional reasons for such a foreigner; it sets the condition of 90 days of presence in each residence only for the family of a citizen of BiH (tač. a). The rulebook repeats that condition for the especially useful foreigner (st. 9), so without the 90 days its exception fails and st. 5 and 7 count the absence. By the law 100 days count, by the rulebook 385: over ten months, so continuity is lost (outcome_differs) and permanent residence is refused. PROVED in MH-2120 (conflict), on one hypothesis: treatment abroad is a 'special or exceptional reason', as the rulebook's own examples for the same words have it (st. 8). Priority: a bylaw against its law, so nothing settles the pair and the law is the norm to apply (law_prevails). Main doubt: the law's condition of 90 days stands at the end of tač. a, before 'ili', and could be thought to belong to both items; then law and rulebook agree (no_collision_if_condition_for_both). Not taken: it stands inside tač. a, tač. b has a condition of its own (the recommendation), and a condition for both would stand before or after the list. That the rulebook counts the absence follows from its st. 5 and 7 once the exception of st. 9 fails. Čl. 96 st. 1 tač. p of the law lets a residence be cancelled for one unreported absence of over 180 days; the witness's are shorter. Čl. 73 of the rulebook is in the text of 57/24. Found in MH-1729.",
   "found_in": "MH-1729",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "open_terms": [
+    {
+      "term": "privremenih posebnih ili iznimnih razloga",
+      "article": "čl. 79 st. 3",
+      "decided_by": "the Service for Foreigners' Affairs, on appeal the Ministry of Security, then the Court of BiH",
+      "why": "the law gives no examples; those of the rulebook (čl. 73 st. 8: work, treatment, illness, a death in the family) are not exhaustive; the theorem assumes that the witness's treatment abroad is such a reason"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3060",
+    "theorem": "BihLaw.Findings.Bih3060.conflict"
+  }
 }
