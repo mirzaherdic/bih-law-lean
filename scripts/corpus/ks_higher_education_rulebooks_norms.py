@@ -81,7 +81,7 @@ def main(source: Path = Path(__file__).with_suffix(".txt"), issue: str = ISSUE) 
         norms[act].append({
             "id": ident, "article": article, "modality": writer.MODALITY[mod[0]], "addressee": WHO.get(who, expand(who)), "action": expand(action),
             "conditions": listed(extra.get("c", "")) + ([always] if always else []),
-            "values": {k: writer.value(v) for k, v in (x.split("=", 1) for x in re.split(r", (?=[a-z_]+=)", extra.get("v", "")) if x)},
+            "values": {k: writer.value(v) for k, v in (x.split("=", 1) for x in re.split(r", (?=[a-z_0-9]+=)", extra.get("v", "")) if x)},
             "refs": listed(extra.get("r", "")), "quote": quote(entries[article.split(" st. ")[0].split(" tač. ")[0]], article, choice)})
         if mod.endswith("*"):
             records[act].append({"provision": article, "status": "covered", "norms": [ident],

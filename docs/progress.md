@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3516 · Extracted the norms of the SBK adult education standards 2/19 (101) and of the rulebook on the organiser's procedure 2/25 (36); every paragraph and item read; leads recorded; candidate search filed as MH-3850
 - 2027-01-02 · MH-3518 · Norms of two Srednjobosanski kanton rulebooks: professional exam (3/14 to 12/26; 109) and subject and grade exams (10/03; 34), every paragraph and item read; leads in `documentation/leads/mh-3518-sbk-exam-rulebooks.md`; candidate search MH-3851.
 - 2027-01-02 · MH-3525 · Extracted 775 norms from five Županija Posavska education acts (inspection 5/01: 160, recognition 8/17: 114, textbooks 1/10 with 7/24: 130, textbook standard 9/24: 96, research 17/25: 275), every paragraph and item read; leads in documentation/leads/mh-3525-zp-education-laws.md; search filed as MH-3860
 - 2027-01-02 · MH-3521 · Norms of three Kanton 10 rulebooks on assessment, matura and make-up examinations (271 norms, every unit covered); leads recorded; search MH-3855

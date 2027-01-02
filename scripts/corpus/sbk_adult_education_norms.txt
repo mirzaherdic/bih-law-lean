@@ -1,0 +1,141 @@
+# Norms of the SBK adult education standards (2/19) and of the rulebook on the organiser's procedure (2/25), by hand after reading each article (MH-3516).
+# Format and codes: scripts/corpus/sbk_adult_education_norms.py.
+@ canton-srednjobosanski/standardi-i-normativi-za-obrazovanje-odraslih-osoba
+1.1 | d | ST | prescribe the manner and procedure of establishing the conditions a provider must meet to carry out formal adult education programmes | r: LAW čl. 8 st. 2
+1.2 | d | ST | set the minimum premises, staff, general material, technical and hygienic conditions necessary for carrying out adult education programmes
+2 | d | ST | the terms used imply the equality of both genders
+3..a | o | P | organises and carries out theoretical and practical teaching in accordance with the adult education programme
+3..b | o | P | has suitable premises and material and technical resources, appropriate to the nature of the programme
+3..c | o | P | has suitable human resources (teaching and non-teaching staff)
+3..d | o | P | ensures that work with learners accords with the curricula, the set volume of activity being carried out by regular teaching, consultative-instructive teaching, correspondence-consultative teaching, practical work, distance teaching and other forms of work | c: within the lessons the formal adult education programme provides
+4 | o | P | applies the Zakon o građenju (Službene novine SBK 10/14) as regards premises and obtaining a use permit (upotrebna dozvola) | c: a provider being founded or up for renewed verification (ponovna verifikacija) | r: Zakon o građenju (SBK, 10/14)
+5..a | o | P | every room in which teaching takes place has natural light
+5..b | o | P | artificial lighting suits the room and allows light to spread evenly
+5..c | o | P | the space for work and stay has the technical conditions for natural ventilation
+5..d | o | P | the premises have suitable sound insulation and are at the same time acoustic, so that speech is clear
+5..e | o | P | the premises have suitable heating and cooling
+5..f | o | P | all installations (electrical, fire protection, water and other), equipment and devices have certificates (atesti) in accordance with the relevant regulations
+6.1.a | o | P | has at least one general-purpose classroom of 25 m², suitable for group teaching of at least 10 learners, which secures a working space of at least a further 2,5 m² for each learner | c: whether the 2,5 m² are added to the 25 m² or already counted in them for the first 10 learners is not plain ('dodatno po najmanje 2,5 m2') | v: classrooms_min=1, area_m2_min=25, count_min=10, area_m2_per_learner_min=2.5
+6.1.b | o | P | has specialised classrooms for particular forms, methods and contents of teaching, of at least 3 m² per learner | c: as set by the education programme for particular contents | v: area_m2_per_learner_min=3
+6.1.c | o | P | has workshops, laboratories and rooms for practical teaching in the trades for which learners are educated, with a working space of at least 5 m² per learner | v: area_m2_per_learner_min=5
+6.1.d | o | P | has rooms for administrative and technical staff, for the director and for teachers, an archive room and the other space the education programme it carries out requires
+6.1.e | o | P | has at least one sanitary unit with a toilet and an anteroom with washbasins, made up of a women's and a men's part with separate anterooms | v: sanitary_units_min=1 | q: najmanje jedan sanitarni čvor...sa odvojenim pretprostorima
+6.1.e | o | P | secures a separate toilet for persons with physical disabilities | q: Za osobe s tjelesnim invaliditetom potrebno je osigurati posebni toalet
+6.2 | o | P | owns or leases the premises of st. 1 | r: čl. 6 st. 1
+6.3 | o | P | secures for persons with disabilities unhindered entry to the institution and unhindered access and movement inside it
+7.1.a | o | P | the classroom has suitable work tables with a chair for every learner
+7.1.b | o | P | specialised classrooms have classroom furniture and equipment that meet the requirements for carrying out the programme
+7.1.c | o | P | workshops, laboratories and rooms for practical teaching have equipped workplaces for learners, in accordance with the education programme
+7.1.d | o | P | the specialised classroom for computing has at least one networked computer per learner and one for the teacher, with suitable licensed software owned by the institution | v: computers_per_learner_min=1, computers_teacher=1
+7.2 | o | P | the classroom is equipped with audio and video means, a fixed or portable board, a screen or wall for projection and, as needed, other teaching aids | c: in accordance with the material conditions the education programme sets for the subjects and contents
+8.1 | p | P | carries out professional practice, practical teaching and exercises in the premises of another legal person | c: it lacks the conditions for them itself;it concludes a special cooperation contract with that person, certified by the competent body | q: Organizator koji nema uvjete...pravnog lica | r: LAW čl. 17 st. 1
+8.1 | o* | P | concludes with the other legal person a special cooperation contract, certified by the competent body (ovjeren od nadležnog organa), which contains: a) data on the parties; b) data on the business premises, workshop or laboratory; c) the name of the activity or training to be carried out there; d) provisions on the use of devices, machines, equipment and rooms; e) the name and qualifications of the person giving practical teaching; f) the price of the lease or services, manner of payment and deadlines; g) the period of the contract; h) provisions on its termination, in particular notice and notice periods; i) place and time of conclusion | c: professional practice, practical teaching or exercises are carried out in the premises of another legal person;the text does not name the certifying body | q: mora sklopiti poseban ugovor o saradnji, koji mora biti ovjeren od nadležnog organa … Ugovor obavezno sadrži | r: LAW čl. 17 st. 2
+8.2 | o | HOST | has for work with learners and practical teaching a person with the profile and qualification the education programme sets and five years of work experience in the trade after acquiring that qualification | c: practical teaching is organised at that legal person under st. 1 | v: work_experience_years_min=5 | r: čl. 8 st. 1
+8.3 | o | HOST | has workshops, laboratories or rooms for practical teaching equipped with the necessary means in accordance with the adult education programme of the occupation | c: professional practice, practical teaching and exercises are carried out at that legal person
+8.4 | o | P | carries out practical work in the full number of hours provided, for all learners | c: PASSIVE | v: percent_min=100 | r: čl. 17 st. 2;LAW čl. 17 st. 3
+9.1 | d | PD | an institution that engages in adult education beside regular education is run by the director appointed in accordance with the Zakon o osnovnoj školi or the Zakon o srednjoj školi | c: institution that engages in adult education beside regular education | r: Zakon o osnovnoj školi (SBK, 11/01, 17/04);Zakon o srednjoj školi (SBK, 11/01, 17/04, 15/12)
+9.2 | o | APB | appoints the director of the institution by public competition | c: the candidate meets the conditions of the cantonal Zakon o osnovnoj školi or Zakon o srednjoj školi;PASSIVE;st. 2 says 'ustanova' without the limit of st. 1 to institutions of regular education | r: Zakon o osnovnoj školi (SBK);Zakon o srednjoj školi (SBK)
+9.3 | p | P | has also a professional leader of adult education (stručni voditelj) | q: Organizator može imati i stručnog voditelja obrazovanja odraslih osoba
+9.3 | c | PD | appoints the professional leader of adult education from among the employees, on the proposal of the professional body (teachers' or andragogical council) | q: kojeg imenuje direktor...andragoškog vijeća)
+10.1 | o | AW | meets the conditions: the level of education set by the curriculum in force for primary and secondary schools in the canton; at least two years of relevant work experience in education; fitness of health for andragogical work; proof of andragogical training | v: work_experience_years_min=2 | r: LAW čl. 26 st. 1
+10.2 | o | AW | undergoes andragogical training and further training by the programme the Ministry adopts, as do other teaching staff | r: LAW čl. 25 st. 4;LAW čl. 39 st. 1 | q: Andragoški radnici se andragoški osposobljavaju i usavršavaju prema programu
+10.2 | c | MIN | adopts the programme of andragogical training and further training | r: LAW čl. 38 st. 2 tač. e | q: programu koji donosi Ministarstvo obrazovanja, nauke, kulture i sporta
+10.3 | d | AC | is the professional body in adult education, made up of the programme deliverers (andragogical staff), the pedagogue and the director of the institution | q: Stručno tijelo...direktor ustanove
+10.3 | c | PD | leads the andragogical council | q: Andragoškim vijećem rukovodi direktor ustanove
+10.4 | d | AC | the provisions on the teachers' council of the cantonal Zakon o osnovnoj školi and Zakon o srednjoj školi apply accordingly to its competence | r: Zakon o osnovnoj školi (SBK);Zakon o srednjoj školi (SBK)
+11 | d | ST | govern the employment of a provider's workers; where that is not possible, the FBiH Zakon o radu (26/16, 89/18) and the Zakon o obrazovanju odraslih osoba apply | c: the Standards place themselves before the two laws | r: Zakon o radu (FBiH, 26/16, 89/18);LAW;LAW čl. 27
+12.1 | o | P | employs a suitable number of teachers, full-time or part-time, needed for carrying out the education of learners | q: Organizator mora...polaznika
+12.1 | d | P | the necessary number of staff is set by the needs of the programme concerned | c: the text gives no figure | q: Potrebni broj izvršilaca...programa
+12.2 | o | P | also employs non-teaching staff (secretary, administrative and financial worker, caretaker and stoker, cleaner and others), full-time or part-time as needed, in accordance with the pedagogical standards for primary or secondary schools of the canton | c: unless it has a contract with a service provider covering these tasks (hygiene and technical, administrative and financial, auxiliary)
+12.3 | d | T | the teaching norm is that of the rulebooks in force on pedagogical standards for primary and secondary schools | q: Na nastavnu normu...srednje škole | r: Pravilnik o pedagoškim mjerilima za osnovne škole (SBK, 8/05);Pedagoški standardi za srednje škole (SBK, 15/02)
+12.3 | p | T | may be engaged for up to 10 further hours beyond that norm | c: the text does not say per what period;the addressee could also be read as the provider | v: hours_max=10 | q: uz mogućnost dodatnog angažovanja do 10 sati
+12.4 | o | T | the same employees, teachers or andragogical staff, teach adults in schools whose basic activity is educating regular pupils | c: they also meet the special conditions 'iz člana 10. Zakona';ART10 | q: U okviru obrazovanja...člana 10. Zakona | r: LAW čl. 10;čl. 10 st. 1;LAW čl. 26 st. 1
+12.4 | p | T | has a right to special remuneration for teaching adults in a school whose basic activity is educating regular pupils | c: in accordance with the regulations in force;they also meet the special conditions 'iz člana 10. Zakona';ART10 | q: uz pravo na posebnu naknadu u skladu s važećim propisima | r: LAW čl. 10
+12.5 | d | T | other tasks comprise: work in the andragogical council, keeping the prescribed documentation and records, instructive-consultative teaching, professional training and others | q: Ostali poslovi...stručno usavršavanje i dr.
+12.5 | o | P | sets the teacher's other tasks by the decision on the 40-hour working time | c: PASSIVE | v: hours_per_week=40 | q: što se utvrđuje rješenjem o 40-satnom radnom vremenu
+13.1 | o | P | enrols learners in a formal adult education programme by public competition (konkurs) | c: except under st. 5 | r: čl. 13 st. 5;LAW čl. 20 st. 2
+13.2 | o | P | sets the conditions and manner of enrolment in the competition, in accordance with čl. 20 of the law | r: čl. 13 st. 1;LAW čl. 20
+13.3 | o | P | publishes the competition in a daily newspaper and on its official website | c: PASSIVE
+13.4 | o | P | publishes the competition twice a year, as needed and as the provider judges | c: PASSIVE;'prema potrebi i ocjeni organizatora' leaves open whether two a year are compulsory | v: count_per_year=2
+13.5 | p | P | enrols learners in formal programmes without advertising | c: only by way of exception;the programme is organised at the request and for the needs of another legal person;LAW čl. 20 st. 2, which has enrolment in formal programmes on the basis of a public competition, names no exception | r: čl. 13 st. 1;LAW čl. 20 st. 2
+13.6 | o | P | concludes with the learner on enrolment in a formal programme a contract setting the rights and duties of both | r: LAW čl. 21
+14.1 | o | P | forms the educational group in primary adult education from learners of the same educational period (grades I/II/III, IV/V, VI/VII, VIII/IX) | c: except where a group of two periods is formed as needed;PASSIVE | q: U osnovnom obrazovanju...IX. razred)
+14.1 | p | P | forms an educational group in primary adult education from learners of two educational periods | c: as needed;PASSIVE | v: educational_periods_max=2 | q: prema potrebi obrazovna grupa...obrazovnih razdoblja
+14.2 | p | P | forms an educational group of a secondary education programme, for a given occupation and title, with at least five and at most 30 learners | v: count_min=5, count_max=30
+14.3 | o | P | forms the educational group in secondary adult education from learners of the same grade or level | c: except where learners of several related occupations are grouped;PASSIVE | q: U srednjoškolskom obrazovanju...istog nivoa
+14.3 | p | P | has in one educational group learners of programmes of several related occupations of the same grade or level (levels III and IV or lower qualification) | c: by way of exception;enrolled in that school year | q: iznimno u obrazovnoj grupi...školskoj godini
+15 | d | PROG | formal adult education programmes are defined by čl. 14 st. (2), (4) and (5) and čl. 15 of the law | c: as printed, written before 10/21: the former st. (4) and (5) of čl. 14 are now st. (6) and (7), while the present st. (4) and (5) deal with the publication of programmes and with non-formal programmes | r: LAW čl. 14 st. 2;LAW čl. 14 st. 6;LAW čl. 14 st. 7;LAW čl. 15 | q: Programi formalnog...člana 15. Zakona
+15 | d | PROG | the procedure of approving the delivery of programmes is regulated more closely under čl. 18 st. (6) of the law | c: čl. 18 st. (6) gives the Ministry the power to adopt the regulation, it does not itself set the procedure | r: LAW čl. 18 st. 6 | q: postupak odobravanja...člana 18. Zakona
+16.1 | o | P | carries out a formal programme for the duration set by the adult education curriculum in accordance with čl. 24 of the law | c: PASSIVE | r: LAW čl. 24
+16.2 | d | LES | a lesson of theoretical teaching in secondary education lasts 45 minutes | v: lesson_minutes=45 | q: Nastavni čas teorijske nastave...45 minuta
+16.2 | d | LES | a lesson of practical teaching lasts 60 minutes | c: as a rule (u pravilu);except in art schools | v: lesson_minutes_practical=60 | q: nastavni čas praktične nastave...umjetničkim školama
+16.3 | x | L | has more than four lessons of theoretical teaching in a day | c: worded 'može imati najviše' | v: lessons_per_day_max=4 | q: Polaznik tokom dana...teorijske nastave
+16.3 | x | L | has more than eight lessons of practical work in a day | c: worded 'može imati najviše' | v: lessons_per_day_max_practical=8 | q: Polaznik tokom dana može imati … praktičnog rada najviše osam časova
+17.1 | o | P | the number of lessons of each subject of a programme for primary education, secondary or lower qualification is at least 50 % of the lessons the curriculum for regular education prescribes, whatever the form of teaching | v: percent_min=50 | r: LAW čl. 14 st. 2
+17.2 | o | P | carries out practical work in the full number of lessons the curriculum for regular education prescribes | c: PASSIVE | v: percent_min=100 | r: čl. 8 st. 4;LAW čl. 17 st. 3
+18.1 | o | P | organises and carries out adult education in regular teaching on the basis of the curriculum prescribed for regular education | c: PASSIVE
+18.2 | o | P | regular teaching makes up at least 50 % of the total delivery of the subject contents the programmes provide | v: percent_min=50
+18.3 | o | L | attends regular teaching in the manner set by čl. 16 of the law | r: LAW čl. 16 st. 2;LAW čl. 16 st. 3
+19.1 | o | P | carries out consultative-instructive teaching in group and individual consultations, of which a record is kept | c: PASSIVE | q: Obrazovanje u konsultativno-instruktivnoj...vodi evidencija
+19.1 | x | P | consultative-instructive teaching makes up more than 40 % of the total duration of teaching provided | c: worded 'može biti zastupljena s najviše' | v: percent_max=40 | q: može biti zastupljena...trajanja nastave | r: LAW čl. 16 st. 3
+19.1 | x | P | individual consultations are carried out beyond 10 % | c: worded 'najviše do 10%';the text does not say of what: the total duration of teaching, or the consultations | v: percent_max_individual=10 | q: individualne konsultacije izvode najviše do 10%
+19.2 | o | P | organises consultations according to the learner's needs and secures the teaching material necessary for the learner's independent work
+20.1 | o | P | carries out correspondence-consultative teaching (e-learning) in group and individual correspondence consultations | c: PASSIVE
+20.2 | x | P | correspondence-consultative teaching exceeds 10 % of the total number of lessons the curriculum prescribes | c: worded 'može biti najviše do' | v: percent_max=10
+20.3 | o | P | secures the special didactic sources of learning with which the consultations are carried out: platforms, software and applications | r: čl. 20 st. 1;čl. 20 st. 2 | q: Konsultacije iz stavova (1) i (2)...osigurati organizator
+20.3 | o | P | carries out the consultations in accordance with the worked-out methodology of work with learners that is part of the programme of čl. 16 st. (4) of the law | c: PASSIVE;LAW čl. 16 st. (4) places the worked-out methods in the 'rulebook of čl. 14', not in a programme | q: u skladu s razrađenom metodologijom...Zakona | r: LAW čl. 16 st. 4
+21.1 | o | P | checks learning outcomes and knowledge by examinations and confirms them by a final grade | c: PASSIVE
+21.2 | o | P | holds examinations in three regular examination periods and one extraordinary one, which it sets by its statute | v: exam_periods_regular=3, exam_periods_extraordinary=1 | q: Ispiti se provode...utvrđuje organizator
+21.2 | x | P | the time between examination periods is shorter than 30 days | v: interval_days_min=30 | q: vrijeme između ispitnih rokova ne može biti kraće od 30 dana
+21.3 | o | P | publishes the set examination periods on its website and notice board
+21.4 | o | L | registers for the examination at least 15 days before the examination period | v: deadline_days_before=15, deadline_from=counted back from the examination period | q: Polaznik je dužan...ispitnoga roka
+21.4 | o | P | informs the learner of the examination schedule at least eight days before the examination | v: deadline_days_before=8, deadline_from=counted back from the examination | q: organizator je dužan polaznika...dana prije polaganja ispita
+21.5 | o | L | takes subject examinations before a committee of three, made up of the examiner and two members | v: count_members=3 | q: Predmetni ispiti...dva člana
+21.5 | d | EX | the examiner is the subject teacher; the members are chosen from the same or related subjects | q: Ispitivač je predmetni nastavnik...nastavnih predmeta
+21.5 | c | PD | appoints the examination committee on the proposal of the andragogical council | q: Komisiju imenuje...vijeća
+21.6 | p | L | takes in one examination period the examinations of one grade | v: grades_max=1
+21.7 | x | L | takes the examination of a higher grade | c: has not successfully completed the examinations of the previous grade
+21.8 | x | L | takes the examination in the same subject before the examination committee more than three times | c: worded 'može … najviše tri puta';čl. 22 gives a learner who fails the third time a further examination before a new committee | v: attempts_max=3 | r: čl. 22
+21.9 | x | L | retakes the examination in the same subject before 15 days have passed from the previous one | v: interval_days_min=15
+21.10 | o | P | keeps a record of all examinations | c: PASSIVE
+22 | p | L | asks to take the next examination before a new examination committee and other examiners | c: has failed the examination a third time under čl. 21;the title calls it a right of appeal on the examination grade, the text gives no appeal | v: attempts_failed=3 | r: čl. 21 st. 8 | q: Polaznik koji treći put...drugim ispitivačima
+22 | c | PD | appoints the new examination committee and the other examiners | c: a learner who failed the third time asks for it | q: novom ispitnom komisijom i drugim ispitivačima, koje imenuje direktor
+23 | d | ST | to everything they do not define apply the Pedagoška mjerila za osnovne škole (8/05), the Pravilnik o pedagoškim mjerilima za srednje škole (15/02) and the Principi i standardi u području obrazovanja odraslih (12/14) | c: the Principi i standardi (12/14) are not in the corpus | r: Pravilnik o pedagoškim mjerilima za osnovne škole (SBK, 8/05);Pedagoški standardi za srednje škole (SBK, 15/02);Principi i standardi u području obrazovanja odraslih (SBK, 12/14)
+24 | d | ST | enter into force on the day of adoption and are to be published in the Službene novine SBK | c: adopted 2. 11. 2018, published 28. 2. 2019 (meta.json) | v: in_force_days_after_adoption=0
+@ canton-srednjobosanski/pravilnik-o-postupku-utvrdjivanja-zadovoljenosti-uslova-za-rad-organizatora-obrazovanja-odraslih-osoba
+1 | d | RB | prescribes the procedure of establishing that the conditions for work of an adult education provider are met, the founding of the commission, its manner of work and the issue of the decision | r: LAW čl. 9 st. 8
+2.1 | o | MIN2 | carries out the procedure of establishing that the conditions for work are met before the provider starts work | c: st. 2 names the Ministry | q: Postupak utvrđivanja...početka rada organizatora obrazovanja odraslih osoba
+2.1 | o | MIN2 | carries out the procedure when the registration is changed or supplemented | c: st. 2 names the Ministry | q: Postupak utvrđivanja...provodi se … u slučaju izmjene ili dopune registracije
+2.1 | o | MIN2 | carries out the procedure every following four years in accordance with čl. 11 of the law | c: st. 2 names the Ministry;LAW čl. 11 st. 1 speaks of the check of an institution (ustanova) | v: period_years=4 | q: Postupak utvrđivanja...provodi se … svake sljedeće četiri godine...5/17 i 10/21) | r: LAW čl. 11 st. 1
+2.2 | c | MIN2 | carries out the procedure of establishing that the conditions for work of an adult education provider are met
+3.1 | d | PROC | starts with the filing of an application
+3.2 | o | AP | files the application with the Ministry | c: the provider or its founder
+3.3.a | o | AP | encloses the founding act with the application | r: LAW čl. 9 st. 2 tač. a
+3.3.b | o | AP | encloses a study on the justification of founding with the application | r: LAW čl. 9 st. 2 tač. b
+3.3.c | o | AP | encloses the data on the person authorised to represent with the application | r: LAW čl. 9 st. 2 tač. c
+3.3.d | o | AP | encloses proof of secured conditions and funds for work with the application | r: LAW čl. 9 st. 2 tač. d
+3.3.e | o | AP | encloses proof of payment of the costs of the procedure with the application | r: LAW čl. 9 st. 7
+3.3.f | o | AP | encloses the decision on entry in the court register with the application | c: the founder is a legal person
+4 | d | CRIT | the criteria for establishing that the conditions are met are those of the Standardi i normativi za obrazovanje odraslih osoba (2/19), and concern human, premises and material and technical resources | r: STD
+5.1 | o | MIN2 | assesses whether the application is complete | c: after receiving it
+5.2 | o | MIN2 | informs the applicant in writing of the shortcomings and sets a time limit for supplementing or correcting the application | c: the documents enclosed are not complete
+5.3 | x | MIN2 | sets a time limit for supplementing or correcting the application longer than 30 days | v: deadline_days_max=30 | r: čl. 5 st. 2
+5.4 | o | MIN2 | rejects the application by a conclusion (odbacuje zaključkom) | c: the applicant does not remove the shortcomings within the time limit set | r: čl. 5 st. 3
+5.5 | c | KOM | establishes whether the conditions for work are met | c: the application meets the formal conditions | r: LAW čl. 9 st. 5 | q: zadovoljenost uslova...utvrđuje komisija
+5.5 | c | MR | founds the commission that establishes whether the conditions are met | c: the application meets the formal conditions | q: komisija koju osniva ministar obrazovanja, nauke, mladih, kulture i sporta
+6.1 | o | MR | founds the commission that carries out the procedure | c: after an orderly application is received and processed | r: LAW čl. 9 st. 5
+6.2 | o | KOM | has three or five members, one of whom is in charge of administrative tasks | c: worded 'može imati' | v: count_members_options=3 or 5 | r: čl. 6 st. 1
+7 | o | KM | is impartial towards the provider | q: Tokom rada svaki član komisije mora biti nepristrasan u odnosu na organizatora obrazovanja odraslih osoba
+7 | x | KM | discloses information contained in the documents under consideration to any person not officially included in the procedure | c: under any conditions (ni pod kojim uslovima) | q: sve informacije...utvrđivanja zadovoljenosti uslova
+8.1 | o | KOM | works in full composition | q: Komisija radi u punom sastavu
+8.1 | o | KOM | draws up a record of all actions taken and of what it observed | q: o svim poduzetim radnjama i uočenom sastavlja zapisnik
+8.2 | o | KOM | establishes whether the conditions are met by inspecting the documents submitted and by an on-site inspection of the provider's business premises
+8.3 | o | KOM | orders the applicant by the record to remove the irregularities observed and sets a time limit | c: it finds certain irregularities and that the prescribed conditions are not fully met | q: Ako u postupku...određuje mu rok
+8.3 | x | KOM | sets a time limit for removing the irregularities longer than 30 days | c: LAW čl. 11 st. 2 allows up to three months where the irregularities are found in the check of a working provider | v: deadline_days_max=30 | q: rok koji ne može biti duži od 30 dana | r: LAW čl. 11 st. 2
+8.4 | o | KOM | draws up a record on the basis of the state finally established and submits it to the minister for further action
+8.5 | p | KM | has a right to remuneration for the tasks arising from the Rulebook | c: worded 'mogu imati pravo';under a special decision of the Government of the canton;on the proposal of the minister
+8.5 | c | GOV | decides by a special decision on the remuneration of the members of the commission | c: on the proposal of the minister | q: pravo na naknadu prema posebnoj odluci Vlade Srednjobosanskog kantona, a na prijedlog ministra
+9 | o | KOM | establishes at the on-site inspection whether the conditions as to premises, equipment, teaching aids and other material and technical conditions are met in accordance with the Standards | r: STD
+10.1 | o | MR | issues a decision establishing whether or not the conditions for work of the provider are met | c: on the basis of the state the commission established;LAW čl. 9 st. 6 says that the Ministry issues the decision | r: LAW čl. 9 st. 6
+10.2 | d | MR | the decision of st. 1 is a final administrative act | r: čl. 10 st. 1;LAW čl. 9 st. 6;LAW čl. 44
+11 | d | RB | enters into force on the day of adoption and is to be published in the Službene novine SBK | c: signed 22. 11. 2024, published 31. 1. 2025, the Government's consent cited in the preamble is of 12. 12. 2024 (meta.json) | v: in_force_days_after_adoption=0
