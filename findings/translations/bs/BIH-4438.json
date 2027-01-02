@@ -1,11 +1,15 @@
 {
  "id": "BIH-4438",
  "source": {
-  "title": "b4fca6c168a89b00",
-  "explanation": "ecf64ab289c618cf"
+  "title": "bde1156ad898585d",
+  "explanation": "b90be2273b2e83de",
+  "open_terms.0.decided_by": "fd0b9deec867adf6",
+  "open_terms.0.why": "cfba48e2618dab56"
  },
  "text": {
-  "title": "Zahtjev za podršku od 1.200 KM u prvoj godini života djeteta, Kanton 10: odobrava se ili odbija bez rješenja (Uredba 5/26 čl. 6 st. 12) naspram toga da organ o upravnoj stvari odlučuje rješenjem protiv kojeg se može izjaviti žalba (FBiH Zakon o upravnom postupku čl. 200 st. 1, čl. 221 st. 1)",
-  "explanation": "Pronađeno u MH-3306. Adresat: kantonalno ministarstvo. Primjer: zahtjev majke odbijen je jer se podatak o prijavi prebivališta nije mogao provjeriti; ona dobija e-mail i može e-mailom uložiti prigovor (st. 8, 9), a zatim bude odbijena 'konačno' (st. 10), bez rješenja protiv kojeg bi mogla izjaviti žalbu ili koje bi mogla osporiti pred sudom. Zakon o postupku obavezuje kantonalne organe koji neposrednom primjenom propisa odlučuju o pravima i interesima građana; uredba propisuje ko ima pravo, a provjereni zahtjev 'se odobrava' (st. 7). Prednost: od zakona o postupku može odstupiti samo poseban federalni zakon (čl. 2). Dvojbe: da li je podrška 'upravna stvar' ili dar iz budžeta; uredba govori 'može ostvariti', 'može se odobriti', ali dodjelu veže za utvrđene uslove."
+  "title": "Zahtjev za podršku od 1.200 KM u prvoj godini života djeteta, Kanton 10: odobrava se ili odbija bez formalnog rješenja (Uredba 5/26 čl. 6 st. 12) naspram toga da organ o upravnoj stvari odlučuje rješenjem (FBiH Zakon o upravnom postupku čl. 200 st. 1)",
+  "explanation": "Pronađeno u MH-3306, dokazano jednom u MH-3764. Adresat: kantonalno ministarstvo. Primjer: majčin zahtjev je odbijen jer njenu godinu prebivališta nije bilo moguće provjeriti; ona dobija e-mail, može prigovoriti e-mailom (čl. 6 st. 8, 9) i potom biva odbijena 'konačno' (st. 10), bez rješenja protiv kojeg bi mogla izjaviti žalbu (čl. 221 st. 1) ili koje bi mogla osporiti pred sudom (Zakon o upravnim sporovima čl. 8, 9). Zakon o postupku obavezuje kantonalne organe uprave koji u upravnim stvarima, neposredno primjenjujući propise, odlučuju o pravima, obavezama ili pravnim interesima građana (čl. 1) i nalaže donošenje rješenja (čl. 200 st. 1); uredba ga zabranjuje u svakoj fazi. Prednost: dva pravna poretka i dva ranga; samo poseban federalni zakon može odstupiti od zakona o postupku (čl. 2, 3), a kantonalni dopunski propisi moraju biti u skladu s njim (čl. 1 st. 2). Otvoreni pojam: da li je zahtjev 'upravna stvar'. Za: uredba utvrđuje određene uslove, a provjereni zahtjev 'se odobrava' (čl. 6 st. 7); zakon o postupku važi i za slobodnu ocjenu (čl. 4 st. 3). Protiv: 'može ostvariti', 'može se odobriti', a članovi uredbe ne navode nijedan zakon na kojem se isplata zasniva. Ako to nije upravna stvar, ništa nije u sukobu (no_collision_if_no_administrative_matter). Čl. 200 st. 3 ('organ izvršne vlasti' s posebnim propisima) je izuzetak koji ne obuhvata ministarstvo: zakon o organizaciji uprave (35/05) razlikuje organe uprave od izvršnih (čl. 1, 57, 90); to je izvedeni zaključak (no_collision_if_excepted). Ako st. 12 samo kaže da rješenje nije potrebno, sukob ostaje (conflict_if_only_not_needed). Čl. 204 st. 1 dozvoljava da posebni propisi rješenju daju drugi naziv, ali st. 12 isključuje samo rješenje, a ne njegov naziv.",
+  "open_terms.0.decided_by": "organ koji odlučuje o zahtjevu, uz kontrolu suda u upravnom sporu",
+  "open_terms.0.why": "zakon o postupku ne definira upravnu stvar; da li je isplata iz budžeta na osnovu uredbe Vlade upravna stvar, pitanje je za sud"
  }
 }

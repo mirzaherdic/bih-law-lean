@@ -1,11 +1,15 @@
 {
  "id": "BIH-4440",
  "source": {
-  "title": "27d95e22c0a9e1f4",
-  "explanation": "151d26101aff687e"
+  "title": "e4611e71fdd02fcf",
+  "explanation": "9a41201fe7b792a1",
+  "open_terms.0.decided_by": "4a3bfad5a9212596",
+  "open_terms.0.why": "10296c0dc7c44960"
  },
  "text": {
-  "title": "Potpora od 1.200 KM za roditelje u Kantonu 10 kao predmet izvršenja: nikada (Uredba 5/26 čl. 10 st. 2) naspram toga da nije među potraživanjima koja Zakon o izvršnom postupku FBiH izuzima od izvršenja ili na kojima ga ograničava (čl. 137, 138)",
-  "explanation": "Pronađeno u MH-3306. Adresat: sud i banka koji provode izvršenje. Primjer: povjerilac s pravosnažnom presudom na 1.000 KM traži izvršenje na bankovnom računu majke, na koji je potpora uplaćena. Zakon o izvršnom postupku propisuje koja su potraživanja izvršenika izuzeta od izvršenja (čl. 137) ili na kojima je izvršenje ograničeno (čl. 138); kantonalna potpora nije ni u jednoj od tih grupa, a nijedna odredba ne dopušta da uredba vlade dodaje izuzeća. Prednost: dva pravna poretka; uredba je niža od zakona. Dvojbe: (1) da su ta dva člana zatvorena lista jeste izveden zaključak; (2) 'prema zakonu' u čl. 6 st. 2 može obuhvatiti i druga pravila koja štite neku isplatu; (3) novac na računu više nije sama potpora."
+  "title": "Potpora od 1.200 KM za roditelje u Kantonu 10, uplaćena na bankovni račun: ne može biti predmet izvršenja (Uredba 5/26 čl. 10 st. 2) naspram izvršenje se može provesti na svim sredstvima na računima izvršenika ako zakonom nije drukčije određeno (FBiH Zakon o izvršnom postupku čl. 166 st. 1)",
+  "explanation": "Pronađeno u MH-3306, dokazano jednom u MH-3764. Adresat: sud i banka koji provode izvršenje. Primjer: tražilac izvršenja s pravomoćnom presudom na 1.000 KM traži izvršenje na bankovnom računu majke s dobro plaćenim poslom, na koji je potpora uplaćena. Zakon o izvršnom postupku dozvoljava ga na svim sredstvima na računu 'osim ako zakonom nije drukčije određeno' (čl. 166 st. 1); uredba kaže da isplaćena potpora ne može biti njegov predmet. Sukob postoji samo ako sud utvrdi da potpora NIJE 'socijalna pomoć': čl. 138a (dodan sa 19/25), koji pretraga nije vidjela, izuzima socijalnu pomoć, dječiji doplatak te stipendije i pomoći učenicima i studentima. Za socijalnu pomoć: potpora se finansira kao 'Beneficije za socijalnu zaštitu' (čl. 10 st. 1). Protiv: isplaćuje se bez obzira na to koliko roditelji zarađuju, dok je kantonalni zakon o socijalnoj zaštiti (čl. 3, 14) namijenjen osobama bez dovoljno sredstava. Ako je riječ o socijalnoj pomoći, oba teksta je izuzimaju i ništa nije u sukobu (no_collision_if_social_aid). Nije riječ o dječijem doplatku, koji je zasebno pravo. Čl. 137 i 138 je ne navode. Prednost: dva pravna poretka i ranga. Uzima se da 'Zakonom' ne obuhvata uredbu kantonalne Vlade; kad bi je obuhvatao, uredba bi imala prednost i sukob ovog para bio bi riješen (settled_if_decree_counts_as_law).",
+  "open_terms.0.decided_by": "sud koji odlučuje o izvršenju, po prigovoru izvršenika (čl. 47)",
+  "open_terms.0.why": "zakon ne definira socijalnu pomoć: ova potpora finansira se kao 'Beneficije za socijalnu zaštitu' (Uredba čl. 10 st. 1), ali se isplaćuje bez obzira na to koliko roditelji zarađuju"
  }
 }
