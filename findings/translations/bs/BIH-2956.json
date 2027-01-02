@@ -2,10 +2,22 @@
  "id": "BIH-2956",
  "source": {
   "title": "1a5f0f2488ae4ef5",
-  "explanation": "8c2482f4635e6439"
+  "explanation": "fa668b2a302feb61",
+  "open_terms.0.decided_by": "7e44717deaa8c579",
+  "open_terms.0.why": "ab7ec806b6f36214",
+  "open_terms.1.decided_by": "2706a074a2ee1b80",
+  "open_terms.1.why": "8a8c020ff7169002",
+  "open_terms.2.decided_by": "97954382317237fd",
+  "open_terms.2.why": "620b284b7d6c839a"
  },
  "text": {
   "title": "Poluautomatsko vatreno oružje za civilnu upotrebu koje nalikuje automatskom oružju u Kantonu 10: kategorija A, zabranjeno (Zakon o oružju i streljivu čl. 6 tač. a item 11, čl. 7 st. 1) naspram kategorije B, odobrenje se izdaje (čl. 6 tač. b item 9, čl. 9 st. 1)",
-  "explanation": "Ko: policijska stanica i osoba koja traži odobrenje za poluautomatsku pušku izrađenu tako da izgleda kao automatska, s malim spremnikom i fiksnim kundakom (dakle bez ijednog od obilježja iz kategorije A, items 6, 7 i 8). Item 11 kategorije A i item 9 kategorije B opisuju tu pušku istim riječima i s istim izuzecima. Ako su ispunjeni svi uslovi iz čl. 9, odobrenje 'izdat će se'; čl. 7 st. 1 zabranjuje nabavljanje i držanje tog oružja. Od toga pod koju se oznaku oružje svrsta zavisi da li je riječ o običnom odobrenju ili o krivičnom djelu iz KZ čl. 371. Pravilo specialis ne može utvrditi redoslijed između dva istovjetna opisa, a oba se nalaze u istom aktu. Isti sukob kao u Tuzlanskom kantonu (BIH-2783). Dvojbe: (1) čl. 7 st. 1 završava riječima 'osim ako ovim zakonom nije drugačije propisano', a čl. 9 bi mogao biti ta druga odredba; tada item 11 kategorije A uopće ne bi imao dejstvo; izuzetak koji akt zaista predviđa za kategoriju A je čl. 7 st. 2 (sportski strijelci, item 7); (2) naslov kategorije B ('vatreno oružje za koje je potrebno odobrenje') mogao bi se iz istog razloga tumačiti kao izuzetak."
+  "explanation": "Ko: osoba kojoj se izda odobrenje za poluautomatsku pušku izrađenu tako da izgleda kao automatska, s malim spremnikom i fiksnim kundakom (dakle, nijedna od tač. 6, 7 i 8 kategorije A), te policija koja ga izdaje. Tačka 11 kategorije A i tačka 9 kategorije B opisuju tu pušku istim riječima i s istim izuzecima. Ako su ispunjeni svi uslovi iz čl. 9, odobrenje se 'izdat će' i osoba može nabaviti pušku (čl. 3 tač. aa); čl. 7 st. 1 zabranjuje upravo to. Od te kvalifikacije zavisi da li je riječ o redovnom odobrenju ili o krivičnom djelu iz KZ čl. 371. Formalizirano i dokazano jednom u MH-3880 (BihLaw.Findings.Bih2956.conflict, GenuineConflict), po obrascu BIH-2783 (Tuzlanski kanton), kao dozvola osobi naspram zabrane istog postupanja (ranije: dvije obaveze). Zasniva se na tri ocjene (open_terms). Prednost: jedan akt; zabrana obuhvata cijelu kategoriju A, a odobrenje cijelu kategoriju B, pa se uslovi ukrštaju. Glavni prigovor: čl. 7 st. 1 završava riječima 'osim ako ovim zakonom nije drugačije propisano', a čl. 9 može biti ta druga odredba; tada odobrenje ima prednost i sukob ovog para odredbi je riješen (settled_if_proviso_reaches_cl9). Ovdje se tumači tako da ta ograda ne doseže čl. 9, što je zaključak izveden posredno: akt ima odredbe koje dopuštaju oružje kategorije A kao takvo (čl. 7 st. 2, čl. 18 st. 3 'Izuzetno … kategorije A', čl. 29 st. 7), dok čl. 9 govori samo o kategoriji B; osim toga, tačka 12 kategorije B ustupa cijeloj kategoriji A, a tačka 9 samo tač. 6, 7 i 8. To što jedna od dvije tačke ostaje bez učinka tačno je pri oba tumačenja i ništa ne odlučuje. Drugi prigovor: ako se zabrana poredi samo preko tačke 11, odobrenje je uže pravilo, zbog uslova koje mora ispuniti osoba (settled_if_item_11_alone). Isto pitanje postoji u Tuzlanskom kantonu (BIH-2783) i Županiji Posavskoj (BIH-2881). Tekst: 7/26 kako je objavljen.",
+  "open_terms.0.decided_by": "policijska stanica koja odlučuje o odobrenju, uz sudsku kontrolu",
+  "open_terms.0.why": "zakon ne daje mjerilo sličnosti",
+  "open_terms.1.decided_by": "komisija iz čl. 9 st. 5",
+  "open_terms.1.why": "čl. 10 st. 2 do 4 navode svrhe; da li je zahtjev opravdan, ocjenjuje komisija",
+  "open_terms.2.decided_by": "policija, provjerom na licu mjesta i u evidencijama (čl. 10 st. 7)",
+  "open_terms.2.why": "spisak okolnosti je otvoren ('i slično')"
  }
 }

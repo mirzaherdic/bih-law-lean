@@ -1,11 +1,11 @@
 {
  "id": "BIH-4548",
  "source": {
-  "title": "9c983eb3712562e0",
-  "explanation": "380ae314b088737b"
+  "title": "be839eaa3e22816f",
+  "explanation": "af50808147b1a375"
  },
  "text": {
-  "title": "Drugi konkurs za prvi razred srednjih škola u Kantonu Sarajevo: objavljuje se do 15 dana pred početak školske godine (Odluka 11/25 čl. 4 st. 4, 5) naspram upisa učenika na konkurs objavljen najmanje dva mjeseca prije početka školske godine (Zakon 27/24 čl. 66 st. 1)",
-  "explanation": "Nađeno u MH-3483. Adresat: Ministarstvo, koje objavljuje konkurs, i škole koje po njemu vrše upis. Primjer: nakon prvog kruga ostaju slobodna mjesta i drugi konkurs se objavljuje 10. augusta za školsku godinu koja počinje 1. septembra. Odluka to dozvoljava, a zakon dozvoljava upis učenika samo na konkurs objavljen do 1. jula. Prednost: zakon naspram odluke Vlade. Dvojbe: (1) zakon možda govori samo o prvom konkursu, iako spominje jedan konkurs, a da to ne kaže; (2) čl. 67 st. 3 zakona predviđa drugi način popunjavanja slobodnih mjesta, za one koji nisu konkurisali. Trag: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md."
+  "title": "Drugi konkurs za prvi razred srednjih škola u Kantonu Sarajevo: Ministarstvo ga mora raspisati za mjesta koja su ostala slobodna nakon prvog, a objavljuje se najkasnije 15 dana prije početka školske godine (Odluka 11/25 čl. 4 st. 4, 5) naspram upisa učenika na osnovu konkursa objavljenog najmanje dva mjeseca prije početka školske godine (Zakon 27/24 čl. 66 st. 1)",
+  "explanation": "Nađeno u MH-3483, dokazano u MH-3827. Adresat: Ministarstvo, koje objavljuje konkurs, i škole koje po njemu vrše upis. Primjer: prvi konkurs objavljen je 1. jula, posljednjeg dana koji oba akta dozvoljavaju za školsku godinu koja počinje 1. septembra, i otvoren je pet radnih dana; u jednoj javnoj školi ostalo je slobodnih mjesta. Odluka obavezuje Ministarstvo da raspiše drugi konkurs, koji može uslijediti tek nakon zatvaranja prvog; prema zakonu učenici se upisuju na osnovu konkursa objavljenog do 1. jula. Nijedan dan za objavu drugog konkursa ne omogućava da se ispoštuje oboje, pa je vrsta sada duty_conflict. Sama dva roka ne bi bila u sukobu: nakon rano objavljenog prvog konkursa i drugi bi se mogao objaviti dva mjeseca unaprijed (no_collision_if_first_early). Ako se čl. 4 st. 5 tumači kao dozvola za kasno objavljivanje, ove dvije odredbe su i tada u sukobu (conflict_as_permission). Prednost: zakon naspram odluke Vlade, što ne rješava sukob ove dvije odredbe. Dvojba: zakon možda govori samo o redovnom, prvom konkursu; tada ništa nije u sukobu (no_collision_if_first_only). U prilog usvojenom tumačenju: čl. 66 navodi jedan konkurs i nijedan drugi, dok čl. 65 st. 5 i 10 navode kasniji rok za osnovne škole, a čl. 67 st. 3 predviđa popunjavanje slobodnih mjesta bez konkursa, i to samo za one koji se nisu prijavili. U prilog drugom tumačenju: srednje obrazovanje je obavezno (čl. 63 st. 7), a drugi upisni krug služi učenicima koji nisu primljeni. Nijedna odredba ne daje odlučujući odgovor. Trag: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md."
  }
 }
