@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3467 · Extracted 697 norms from the three RS standards for accreditation in higher education (73/26): initial and joint 162, institutions 247, programmes 288; every guideline and standard statement has a norm; leads in corpus/notes/rs--education.md; search filed as MH-3813.
 - 2027-01-02 · MH-3393 · Sarajevo Canton acts on health insurance searched whole: 14 candidates, BIH-4492 to 4505 (sick pay refunds, medical devices, equal treatment by sex and age); schedule ks-ums-54; certify MH-3808 to MH-3810
 - 2027-01-02 · MH-3367 · Extract norms: RS laws on transplantation of human organs (157 norms) and of human tissues and cells (229), both 14/10, every paragraph and list item linked; leads for the search MH-3371 in corpus/notes/rs--health.md.
 - 2027-01-02 · MH-3453 · Norms of the state law on deposit insurance (330), the Agency's statute (102) and its four decisions on coverage, premium and membership fee (16) extracted, every paragraph and item linked; notes name eight places to compare in the candidate search MH-3454

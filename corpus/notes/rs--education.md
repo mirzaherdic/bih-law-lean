@@ -54,6 +54,29 @@ Acts: `rs/zakon-o-agenciji-za-visoko-obrazovanje-republike-srpske` (42/24, 258 n
   - 42/24 čl. 24 st. 3 and 4 tie the RS standards to the state criteria; the composition of the expert commission (19/26 čl. 19) and the expert lists (42/24 čl. 10 st. 1 tač. 12) compare with the state framework law čl. 48, 49.
   - State framework law čl. 49 has the accreditation decision issued by the ministry of Republika Srpska (sixth indent), and the list of experts set by a state commission and adopted by all the education ministries (second and third indents); 42/24 čl. 41 st. 1 gives the decision to the director of the RS Agency, čl. 10 st. 1 tač. 12 the List of Experts to its governing board.
 
+## Standards for accreditation in higher education (MH-3467)
+
+Acts (all Službeni glasnik RS 73/26, in force 14. 8. 2026): `rs/odluka-o-usvajanju-standarda-za-pocetnu-akreditaciju-visokoskolskih-ustanova-i-studijskih-programa` (162 norms; "initial", `Prilog I`, and "joint", `Prilog II`), `rs/odluka-o-usvajanju-standarda-za-akreditaciju-visokoskolskih-ustanova-republike-srpske` (247; "institutions"), `rs/odluka-o-usvajanju-standarda-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija` (288; "programmes"). Every guideline and every statement of a standard or requirement has a norm.
+
+- **Force of a guideline.** The norms are requirements assessed by level: under 19/26 čl. 31 and 32 a requirement may be met partly (level II) and a letter of expectation follows. Two guidelines with different numbers conflict only for an institution assessed under both: the institution's and the programmes' standards apply together (42/24 čl. 34), the initial ones before the work permit (čl. 27).
+- **Load of teachers** ('180 časova / 240 časova u oblasti umjetnosti'): one norm outside the arts, one for the arts. The text names no period for the 180 and 240 lessons.
+- **Shared text.** Guidelines worded alike in the three acts have the same norm (`=` lines of the text file); `--compare` of the script prints where their words differ.
+- **Leads seen while reading, not findings.** Between the sets:
+  - Size of groups: institutions 3.12 allows 30 students at exercises in social sciences and humanities, programmes 3.15 up to 50 (general education courses), with a tolerance of 10% and at most 80 at lectures in professional courses. Institutions 3.12 allows 30% more only where no new group can be set up. Programmes 3.18 has collective teaching in the arts for up to 100, institutions 3.12 at most 15 at lectures. Programmes 3.14 to 3.16 lower the groups in the second cycle; initial 8.4 and institutions 3.12 make no difference by cycle.
+  - Persons with a scientific title: institutions 5.1.11 lets them teach in the first and second cycle, programmes 5.1.9 in the second and third.
+  - Full-time staff: institutions 5.1.6 adds to the 70% (arts 50%) minimum numbers of teachers (9, 12, 15; arts 8, 10), programmes 5.1.4 none, and there 'number of teachers' includes associates. Initial 6.3 has no lower share for the arts.
+  - English: programmes 8.3 asks 50% of the information in English or another world language, the state criteria for programmes 8.1 in English; institutions 8.2 all of it in an official language and in English.
+- **Within one act:**
+  - Programmes 5.1.18: 50% of the staff full-time and 'preostalih 20%' held by foreign teachers leave 30% unnamed; 5.1.19 asks 70% for programmes of several institutions.
+  - Initial 9.8 counts electronic textbooks only as additional literature, 10.6 (and institutions 6.3.7) includes electronic editions in the coverage of courses; institutions 6.2.9 left the limit out.
+  - Programmes 2.3.13 sets 600 to 750 lessons a year, but gives the shares of lectures only 'of 600 lessons'.
+- **With the Zakon o visokom obrazovanju (67/20, 107/24) and 42/24:**
+  - Institutions 5.1.15 lets a professor emeritus teach until 75; čl. 105 st. 2 has no age, čl. 104 st. 4 sets 75 for retired full professors as members of commissions.
+  - Čl. 18 st. 5 leaves the conditions of distance learning to the standards for *initial* accreditation, which have only the equipment (9.12); the limits (an accredited classical programme, 40% of the students) are in the programmes' standards 2.1.6 and 4.1.5.
+  - Programmes 4.2.9 has distance students examined at the seat or in buildings named in the permit; čl. 74 st. 7 and 8 name the seat and the departments, and allow other places where the course needs it.
+  - Same numbers as the law: 30 hours per credit (čl. 15 st. 2), credits per cycle (čl. 16), 20 to 25 lessons a week (čl. 20 st. 4), the 50% bank guarantee (čl. 35 st. 4), the application a year before expiry (42/24 čl. 37; its st. 2 asks 18 months after a letter of expectation, which institutions 10.2 does not repeat).
+  - Joint 3.3 gives the second cycle 90 to 120 credits 'as a rule', čl. 16 st. 5 from 60.
+
 ## Bylaws on primary schools and adult education (MH-3465)
 
 Eight rulebooks, 503 norms, every article, paragraph and item read: choice of the director (70/23, 32), school board (72/23, 81), hiring (74/23, 124) and excursions (83/24, 121) under the Zakon o osnovnom vaspitanju i obrazovanju ('the law'); choice of the organiser (50/23, 17), examinations (50/23, 36), Register (51/23, 33) and public documents (51/23, 59) under the Zakon o obrazovanju odraslih ('the adult law').

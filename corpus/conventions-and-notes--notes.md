@@ -307,6 +307,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o kulturnim dobrima: norms (MH-2901) | `notes/rs--criminal-law.md` |
 | Laws on scientific research and on innovation (MH-3126) | `notes/rs--education.md` |
 | Quality assurance in higher education, the Agency and titles (MH-3163) | `notes/rs--education.md` |
+| Standards for accreditation in higher education (MH-3467) | `notes/rs--education.md` |
 | Bylaws on primary schools and adult education (MH-3465) | `notes/rs--education.md` |
 | Statute and bylaws of the Agency for Higher Education, and the List of titles (MH-3468) | `notes/rs--education.md` |
 | Zakon o zaštiti prirode: norms (MH-2902) | `notes/rs--environment.md` |
