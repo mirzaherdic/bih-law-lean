@@ -3,7 +3,7 @@
   "title": "First report on finances and property of a public office-holder: data as of the day of election or appointment (state Zakon o sprečavanju sukoba interesa čl. 16 st. 1) vs accurate and complete data as of the day of filing (čl. 16 st. 3)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Addressee: a newly elected or appointed public office-holder. Witness: he or she is appointed on 1 March, sells a car on 10 March and files the report on 25 March, within the 30 days. St. 1 wants the state of the day of appointment (with the car), st. 3 accurate and complete data as of the day of filing (without it). False data can bring a fine (čl. 35 st. 6). Priority: one act, one date; st. 3 is worded for every report, st. 1 for the first one, so st. 1 may be the special rule for the first report, which would settle the pair. Doubts: (1) 'na dan podnošenja izvještaja' may belong only to the market value: then the property is that of the day of appointment, valued on the day of filing, and both can be met; (2) a report that gives both states might satisfy both paragraphs. Low: the days between appointment and filing are few. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
   "found_in": "MH-1780",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3158",
+    "theorem": "BihLaw.Findings.Bih3158.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-2178): BihLaw.Findings.Bih3158.not_genuine (no_collision). 'Na dan podnošenja izvještaja' in st. 3 stands next to the market value and dates the price, not the property: the property of the day of appointment (st. 1), priced on the day of filing (st. 3), meets both. The yearly report is 'za prethodnu godinu' (st. 4 tač. a), so the day of filing cannot be the day whose property every report shows. If the words dated all the data, the two would collide for a car sold in between (collide_if_all_data), but st. 1 speaks of the first report only and st. 3 of every report, so st. 1 would prevail as the special rule (settled_if_all_data). This is an inference: the comma before 'na dan' leaves the second reading open. Only if st. 3 dated all the data and were compared for the first report alone would the conflict be genuine (genuine_if_first_report_alone)."
 }

@@ -3,7 +3,7 @@
   "title": "Gift worth between 25 and 300 KM received in connection with the office by a member of the High Judicial and Prosecutorial Council: must be stated in the report on property and interests (Zakon o VSTV čl. 86 st. 1, 2 tač. i, 86k) vs need not be reported (state Zakon o sprečavanju sukoba interesa čl. 15 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Addressee: a member of the Council, for example the one elected by the House of Representatives (čl. 4 st. 1 tač. n of the Council law); the same for a judge of the Court of BiH. Witness: in 2025 the member receives a book worth 100 KM in connection with the office. The Council law has it stated in the yearly report to the Council, and leaving it out is a disciplinary offence (čl. 57a tač. l); the law on conflict of interest says the gift 'ne treba prijaviti'. Whether the law on conflict of interest covers the persons of the Council law is a reading: it names neither judges nor members of the Council, but its čl. 4 tač. a takes every 'izabrano ili imenovano lice' in institutions at the level of BiH, and tač. m every institution founded by a law of BiH; no provision exempts the judiciary. Priority: same order and rank. The law on conflict of interest is later (18/24, applied since September 2024; čl. 86 comes from 63/23, applied from 28. 2. 2025). The Council law is the special one for the judiciary, but the conditions also cross (gifts over 300 KM fall only under it), so on the bare conditions lex posterior may point to the later law; the certify session has to settle that. Further doubt: 'ne treba ga prijaviti' may speak only of the report to the institution under čl. 15 st. 4, not of reports other laws ask for; then nothing collides. Text of the Council law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
   "found_in": "MH-1780",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3159",
+    "theorem": "BihLaw.Findings.Bih3159.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-2178): BihLaw.Findings.Bih3159.not_genuine (no_collision). The law on conflict of interest covers the members of the Council and the judges and prosecutors of the state level on its words (čl. 4 tač. a, m); čl. 35 st. 8 with čl. 4 tač. k is a sign against it for the judiciary, and if they are outside nothing collides (no_collision_if_outside). If they are covered, 'ne treba ga prijaviti' (čl. 15 st. 2) answers 'obavezan ga je … prijaviti i predati instituciji' (st. 4): it frees from the report to the institution within three days, not from the yearly report to the Council under čl. 86 of the Council law, and čl. 5 st. 3 leaves the duties of other laws standing. This is an inference, since st. 2 does not name st. 4. If it freed from every report, the two would collide for a book worth 100 KM (collide_if_any_report), but the conditions cross (crossing: a gift of 500 KM, a minister) and the later law prevails: 18/24 by entry into force (settled_if_any_report), čl. 86 if the day of application counted (settled_if_dated_by_application). A genuine conflict needs čl. 86 cut down to the cases both laws share (genuine_if_common_cases_alone)."
 }

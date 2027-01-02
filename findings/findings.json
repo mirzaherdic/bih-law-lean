@@ -169574,7 +169574,7 @@
     "title": "Gift worth up to 300 KM given to a public office-holder for performing the office: may be kept and need not be reported (state Zakon o sprečavanju sukoba interesa čl. 15 st. 2) vs may not be received at all (čl. 14 tač. a)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -169607,14 +169607,19 @@
     ],
     "explanation": "Addressee: a public office-holder in an institution at the level of BiH. Witness: a visitor gives the office-holder a pen worth 100 KM for handling the visitor's case. Čl. 4 tač. h defines a gift as a benefit given in connection with performing the office; čl. 15 st. 2 lets such a gift worth up to 300 KM be kept without a report. Čl. 14 tač. a forbids receiving a gift 'radi obavljanja javne funkcije', whatever its value. Priority: one act, one date, no clause; the conditions cross (čl. 14 has no value but a purpose, čl. 15 a value but only 'u vezi'), so specialis does not order them. Doubts: (1) 'radi obavljanja' may mean only a gift meant to bring about an official act, as tač. c and d do; then tač. a is an exception for bribes and the usual courtesy gift stays under čl. 15; (2) čl. 15 is the article on gifts and may be read as the whole rule on them. Money is left out: čl. 15 st. 6 bans it in any amount. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
     "found_in": "MH-1780",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3156",
+      "theorem": "BihLaw.Findings.Bih3156.not_genuine"
+    },
+    "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-2178): BihLaw.Findings.Bih3156.not_genuine (settled, more_specific). On the words the two collide for a pen worth 100 KM given for handling a case (collide). But the act uses two phrases: a gift is what is given 'u vezi s obavljanjem javne funkcije' (čl. 4 tač. h), and čl. 14 tač. a forbids what is given 'radi obavljanja', as tač. c does 'radi glasanja'. If both meant the same, čl. 15 st. 2 would allow nothing. So čl. 15 is the rule on every connected gift, divided by value and kind, and čl. 14 tač. a the special rule for the gift that is the price of the official's work; it prevails also below 300 KM, and the courtesy gift stays under čl. 15 (courtesy_gift_allowed). If 'radi obavljanja' did reach every connected gift, čl. 15 st. 2 would be the narrower rule and prevail, so the pair is settled then too (settled_if_every_connected_gift). This is an inference, no clause. The reading not taken compares čl. 14 tač. a with st. 2 alone; then the conditions cross and the conflict is genuine (genuine_if_paragraph_alone)."
   },
   {
     "id": "BIH-3157",
     "title": "Public office-holder who votes on a question of personal interest, keeps a gift over 300 KM or does not file the report: fined exactly 1.000 KM (state Zakon o sprečavanju sukoba interesa čl. 35 st. 3) vs 5.000 to 15.000 KM (čl. 35 st. 5)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "high",
     "norms": [
       {
@@ -169638,14 +169643,19 @@
     ],
     "explanation": "Addressee: the Commission for deciding on conflicts of interest. Witness: a public office-holder votes on a contract of a relative's firm, against čl. 9 st. 2. St. 3 names that paragraph and fixes the fine at 1.000 KM; st. 5 fines a breach of 'čl. 9' with at least 5.000 KM. The same holds for čl. 15 st. 4 and 7 and čl. 16 st. 1, 4 and 5, which both paragraphs name. No single fine meets both. Both provisions punish the breach of the same rule by the same person, so there is one breach described twice, not two. Priority: one act, one date, no clause such as 'osim' in either paragraph. Main doubt: st. 3 names single paragraphs and st. 5 whole articles, so for čl. 9, 15 and 16 st. 3 may be the special rule and st. 5 the rule for their other paragraphs; then lex specialis settles the pair and each has its own cases (čl. 9 st. 1, čl. 15 st. 6, čl. 16 st. 3). Against it: st. 5 lists the three articles whole beside articles it alone covers, st. 7 and 9 attach dismissal to a breach of čl. 16 as a whole 'osim izrečene novčane kazne', and on that reading voting in one's own interest costs less than not telling the Commission of it. The certify session decides. The fines are measures of the Commission, not misdemeanours, so the state Zakon o prekršajima is not applied. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
     "found_in": "MH-1780",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3157",
+      "theorem": "BihLaw.Findings.Bih3157.not_genuine"
+    },
+    "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-2178): BihLaw.Findings.Bih3157.not_genuine (settled, more_specific) for čl. 9, 15 and 16. No fine meets both paragraphs (collide). But st. 3 names single paragraphs of these articles and st. 5 the articles whole. The provision breached is a different fact each time, so the items are compared one by one, and an article cited whole is a class (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act'; BIH-2888). Each article has duties st. 3 does not name (čl. 9 st. 1, čl. 15 st. 6, čl. 16 st. 3), so st. 3 is the narrower rule and its 1.000 KM prevail, also against the undivided list of st. 5 (settled_against_whole_list). Were st. 5 to prevail, naming those paragraphs in st. 3 would have no effect; st. 4 raises the fine after 'sankcije iz stava (3)', so st. 3 is the first step of a scale. This is an inference, no clause; that voting in one's own interest then costs less than not telling the Commission is odd, not contradictory. The reading not taken compares st. 3 as a whole, with čl. 8 st. 1, which st. 5 does not name: then the conditions cross and the conflict is genuine (genuine_if_lists_compared_whole)."
   },
   {
     "id": "BIH-3158",
     "title": "First report on finances and property of a public office-holder: data as of the day of election or appointment (state Zakon o sprečavanju sukoba interesa čl. 16 st. 1) vs accurate and complete data as of the day of filing (čl. 16 st. 3)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -169669,14 +169679,19 @@
     ],
     "explanation": "Addressee: a newly elected or appointed public office-holder. Witness: he or she is appointed on 1 March, sells a car on 10 March and files the report on 25 March, within the 30 days. St. 1 wants the state of the day of appointment (with the car), st. 3 accurate and complete data as of the day of filing (without it). False data can bring a fine (čl. 35 st. 6). Priority: one act, one date; st. 3 is worded for every report, st. 1 for the first one, so st. 1 may be the special rule for the first report, which would settle the pair. Doubts: (1) 'na dan podnošenja izvještaja' may belong only to the market value: then the property is that of the day of appointment, valued on the day of filing, and both can be met; (2) a report that gives both states might satisfy both paragraphs. Low: the days between appointment and filing are few. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
     "found_in": "MH-1780",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3158",
+      "theorem": "BihLaw.Findings.Bih3158.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-2178): BihLaw.Findings.Bih3158.not_genuine (no_collision). 'Na dan podnošenja izvještaja' in st. 3 stands next to the market value and dates the price, not the property: the property of the day of appointment (st. 1), priced on the day of filing (st. 3), meets both. The yearly report is 'za prethodnu godinu' (st. 4 tač. a), so the day of filing cannot be the day whose property every report shows. If the words dated all the data, the two would collide for a car sold in between (collide_if_all_data), but st. 1 speaks of the first report only and st. 3 of every report, so st. 1 would prevail as the special rule (settled_if_all_data). This is an inference: the comma before 'na dan' leaves the second reading open. Only if st. 3 dated all the data and were compared for the first report alone would the conflict be genuine (genuine_if_first_report_alone)."
   },
   {
     "id": "BIH-3159",
     "title": "Gift worth between 25 and 300 KM received in connection with the office by a member of the High Judicial and Prosecutorial Council: must be stated in the report on property and interests (Zakon o VSTV čl. 86 st. 1, 2 tač. i, 86k) vs need not be reported (state Zakon o sprečavanju sukoba interesa čl. 15 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -169709,14 +169724,19 @@
     ],
     "explanation": "Addressee: a member of the Council, for example the one elected by the House of Representatives (čl. 4 st. 1 tač. n of the Council law); the same for a judge of the Court of BiH. Witness: in 2025 the member receives a book worth 100 KM in connection with the office. The Council law has it stated in the yearly report to the Council, and leaving it out is a disciplinary offence (čl. 57a tač. l); the law on conflict of interest says the gift 'ne treba prijaviti'. Whether the law on conflict of interest covers the persons of the Council law is a reading: it names neither judges nor members of the Council, but its čl. 4 tač. a takes every 'izabrano ili imenovano lice' in institutions at the level of BiH, and tač. m every institution founded by a law of BiH; no provision exempts the judiciary. Priority: same order and rank. The law on conflict of interest is later (18/24, applied since September 2024; čl. 86 comes from 63/23, applied from 28. 2. 2025). The Council law is the special one for the judiciary, but the conditions also cross (gifts over 300 KM fall only under it), so on the bare conditions lex posterior may point to the later law; the certify session has to settle that. Further doubt: 'ne treba ga prijaviti' may speak only of the report to the institution under čl. 15 st. 4, not of reports other laws ask for; then nothing collides. Text of the Council law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
     "found_in": "MH-1780",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3159",
+      "theorem": "BihLaw.Findings.Bih3159.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-2178): BihLaw.Findings.Bih3159.not_genuine (no_collision). The law on conflict of interest covers the members of the Council and the judges and prosecutors of the state level on its words (čl. 4 tač. a, m); čl. 35 st. 8 with čl. 4 tač. k is a sign against it for the judiciary, and if they are outside nothing collides (no_collision_if_outside). If they are covered, 'ne treba ga prijaviti' (čl. 15 st. 2) answers 'obavezan ga je … prijaviti i predati instituciji' (st. 4): it frees from the report to the institution within three days, not from the yearly report to the Council under čl. 86 of the Council law, and čl. 5 st. 3 leaves the duties of other laws standing. This is an inference, since st. 2 does not name st. 4. If it freed from every report, the two would collide for a book worth 100 KM (collide_if_any_report), but the conditions cross (crossing: a gift of 500 KM, a minister) and the later law prevails: 18/24 by entry into force (settled_if_any_report), čl. 86 if the day of application counted (settled_if_dated_by_application). A genuine conflict needs čl. 86 cut down to the cases both laws share (genuine_if_common_cases_alone)."
   },
   {
     "id": "BIH-3160",
     "title": "Judge of the Court of BiH or prosecutor of the Prosecutor's Office of BiH on the management board of an association not financed from a budget: allowed (state Zakon o sprečavanju sukoba interesa čl. 11 st. 2) vs forbidden (Zakon o VSTV čl. 82 st. 4)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -169740,7 +169760,12 @@
     ],
     "explanation": "Addressee: a judge of the Court of BiH or a prosecutor of the Prosecutor's Office of BiH, appointed persons in institutions at the level of BiH. Witness: such a judge sits on the management board of a mountaineering association that gets no budget money. Čl. 11 st. 2 lets a public office-holder hold an executive office in it; čl. 82 st. 4 forbids a judge to be a member of the management board of 'drugih pravnih lica', and an association is a legal person. Whether the law on conflict of interest covers the persons of the Council law is a reading: it names neither judges nor members of the Council, but its čl. 4 tač. a takes every 'izabrano ili imenovano lice' in institutions at the level of BiH, and tač. m every institution founded by a law of BiH; no provision exempts the judiciary. Priority: same order and rank; the law on conflict of interest is later (18/24 against 63/23), the Council law is the special one for judges. The conditions also cross (the ban covers all legal persons and the judges of all courts), so on the bare conditions lex posterior may point to the later law; the certify session has to settle that. Doubts: (1) čl. 11 st. 2 is an exception from st. 1 ('Izuzetno od stava (1)') and may lift only the ban of its own act; (2) 'izvršna funkcija' may be an office other than membership of the board; (3) the 'preduzeća ili drugih pravnih lica' of čl. 82 may be read as business entities only. A professional association of judges is not used as witness, since čl. 83 st. 2 tač. d lets a judge work in its bodies. Text of the Council law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
     "found_in": "MH-1780",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3160",
+      "theorem": "BihLaw.Findings.Bih3160.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-2178): BihLaw.Findings.Bih3160.not_genuine (no_collision). The law on conflict of interest covers the judges and prosecutors of the state level on its words (see BIH-3159); if they are outside, nothing collides (no_collision_if_outside). If they are covered, čl. 11 st. 2 opens with 'Izuzetno od stava (1) ovog člana': it lifts the ban of its own article and gives no right against the ban of čl. 82 st. 4 of the Council law, and čl. 5 st. 3 leaves the duties of other laws standing. This is an inference: an association without budget money is outside st. 1 anyway, so 'može obavljati' could be read as a right of its own. Then the two would collide (collide_if_right_of_its_own), but the conditions cross (a judge of an entity court or the board of a company; a minister) and the later law, 18/24, prevails, so the pair is settled too (settled_if_right_of_its_own). A genuine conflict needs čl. 82 cut down to the cases both laws share (genuine_if_common_cases_alone)."
   },
   {
     "id": "BIH-3161",

@@ -22,6 +22,8 @@ Not here: the rest of PV (MH-1805), the rulebook on reports on property (MH-1800
 | BIH-3163 | permission_conflict | 'Minimal' conflict of interest: the Council may ask the member to go on (PV čl. 32u st. 4) vs no part in the decision (ZSSI čl. 9 st. 2) |
 | BIH-3164 | duty_conflict | Action against a general act: the Court rules on it (ZUS čl. 1, 19 st. 2) vs rejects it (čl. 25 st. 1 tač. 2, čl. 8) |
 
+BIH-3156 to 3160 were rejected in MH-2178 (no collision, or settled, on each reading taken; the reasons are in the records).
+
 **Coverage of ZSSI (BIH-3159, 3160, 3163).** ZSSI names neither judges nor members of the Council. Čl. 4 tač. a takes every 'izabrano ili imenovano lice' in institutions at the level of BiH, tač. m every
 institution founded by a law of BiH, so on the words the members of the Council, the judges of the Court of BiH and the prosecutors of the Prosecutor's Office of BiH are in; judges of entity courts are not.
 The three findings rest on that reading.

@@ -338,6 +338,15 @@ Decided in MH-2777 on the Brčko land register law (BIH-3960 to 3962, rejected).
 - **Count the books each law names**: a law on entries 'u zemljišnim knjigama' does not reach the book of deposited contracts, so the older rule on both books is not the narrower one.
 - **A day a ruling must name although it runs from delivery** can be written on the copy at delivery, where the law has the court write on that copy later. No `impossible_duty`.
 
+## The state law on conflict of interest
+
+Zakon o sprečavanju sukoba interesa (18/24), within itself and beside the Council law (Zakon o VSTV-u). Decided in MH-2178 (BIH-3156 to 3160, rejected). All are inferences: say so, and prove the other reading as a control.
+
+- **Does it cover judges, prosecutors and members of the Council?** On the words yes (čl. 4 tač. a, m), for the state level only; čl. 35 st. 8 with čl. 4 tač. k ('organ vlasti': legislative and executive) is a sign against. Look first whether the result depends on it.
+- **A freedom the act gives from its own duty or ban** ('ne treba ga prijaviti', 'Izuzetno od stava (1)') is no right against another law's duty; čl. 5 st. 3 has the office-holder keep the other laws. Read as such a right, the conditions cross with the Council law's rule and the later law prevails.
+- **Dates**: 18/24 is in force since 23. 3. 2024 and the Council law's čl. 82 to 86k (63/23) since 23. 9. 2023, but čl. 86 to 86e apply only from 28. 2. 2025.
+- **'U vezi s' and 'radi' obavljanja funkcije**: two conditions; the ban on the gift 'radi' is the special one, also for small gifts.
+
 ## The state animal welfare law and hunting
 
 State Zakon o zaštiti i dobrobiti životinja (25/09) against the FBiH Zakon o lovstvu. Decided in MH-2014 (BIH-2860, 2862, rejected). Both are inferences: say so, and prove the other reading as a control.

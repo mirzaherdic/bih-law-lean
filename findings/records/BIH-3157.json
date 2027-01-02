@@ -3,7 +3,7 @@
   "title": "Public office-holder who votes on a question of personal interest, keeps a gift over 300 KM or does not file the report: fined exactly 1.000 KM (state Zakon o sprečavanju sukoba interesa čl. 35 st. 3) vs 5.000 to 15.000 KM (čl. 35 st. 5)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Addressee: the Commission for deciding on conflicts of interest. Witness: a public office-holder votes on a contract of a relative's firm, against čl. 9 st. 2. St. 3 names that paragraph and fixes the fine at 1.000 KM; st. 5 fines a breach of 'čl. 9' with at least 5.000 KM. The same holds for čl. 15 st. 4 and 7 and čl. 16 st. 1, 4 and 5, which both paragraphs name. No single fine meets both. Both provisions punish the breach of the same rule by the same person, so there is one breach described twice, not two. Priority: one act, one date, no clause such as 'osim' in either paragraph. Main doubt: st. 3 names single paragraphs and st. 5 whole articles, so for čl. 9, 15 and 16 st. 3 may be the special rule and st. 5 the rule for their other paragraphs; then lex specialis settles the pair and each has its own cases (čl. 9 st. 1, čl. 15 st. 6, čl. 16 st. 3). Against it: st. 5 lists the three articles whole beside articles it alone covers, st. 7 and 9 attach dismissal to a breach of čl. 16 as a whole 'osim izrečene novčane kazne', and on that reading voting in one's own interest costs less than not telling the Commission of it. The certify session decides. The fines are measures of the Commission, not misdemeanours, so the state Zakon o prekršajima is not applied. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
   "found_in": "MH-1780",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3157",
+    "theorem": "BihLaw.Findings.Bih3157.not_genuine"
+  },
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-2178): BihLaw.Findings.Bih3157.not_genuine (settled, more_specific) for čl. 9, 15 and 16. No fine meets both paragraphs (collide). But st. 3 names single paragraphs of these articles and st. 5 the articles whole. The provision breached is a different fact each time, so the items are compared one by one, and an article cited whole is a class (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act'; BIH-2888). Each article has duties st. 3 does not name (čl. 9 st. 1, čl. 15 st. 6, čl. 16 st. 3), so st. 3 is the narrower rule and its 1.000 KM prevail, also against the undivided list of st. 5 (settled_against_whole_list). Were st. 5 to prevail, naming those paragraphs in st. 3 would have no effect; st. 4 raises the fine after 'sankcije iz stava (3)', so st. 3 is the first step of a scale. This is an inference, no clause; that voting in one's own interest then costs less than not telling the Commission is odd, not contradictory. The reading not taken compares st. 3 as a whole, with čl. 8 st. 1, which st. 5 does not name: then the conditions cross and the conflict is genuine (genuine_if_lists_compared_whole)."
 }
