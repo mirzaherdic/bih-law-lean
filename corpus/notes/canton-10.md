@@ -4,6 +4,9 @@ Notes on single acts (or a few acts) of this legal order. The general rules are 
 for kinds of act in `corpus/conventions/` (education laws: `corpus/conventions/education.md`, MH-229). Each section
 names its acts' directories under `corpus/`.
 
+Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`corpus/notes/canton-10--social-protection.md`: social protection, employment mediation, child and maternity allowances, and their bylaws.
+
 ## Education laws (MH-229)
 
 Acts: `canton-10/zakon-o-osnovnom-skolstvu`, `canton-10/zakon-o-srednjem-skolstvu`, `canton-10/zakon-o-visokom-obrazovanju`
@@ -300,40 +303,6 @@ Acts: `canton-10/zakon-o-pruzanju-besplatne-pravne-pomoci` (9/16; 189 norms), `c
   - čl. 9 a) asks a citizen for residence (prebivalište) only, čl. 2 st. (4) speaks of residence or temporary residence, and čl. 12 st. (3) opens criminal defence to persons without residence in the canton;
   - čl. 16 st. (2) and čl. 40 (refusal, cancelling) where defence is mandatory, beside čl. 42 st. (2), which ends the duty only by the court; čl. 39 st. (2) against the secrecy rules for defence counsel;
   - čl. 32 st. (1) and 52 st. (1) set the same duty twice; čl. 38 st. (4) (30% pay increase) against the cantonal pay law.
-
-## Social protection and maternity acts (MH-3053)
-
-Acts: `canton-10/zakon-o-socijalnoj-skrbi`, `canton-10/odluka-o-pravu-na-naknadu-umjesto-place-zeni-majci`
-
-- The social protection law (5/98 with 6/23 applied) cites paragraphs by position. In čl. 20, on the base and the amount of the
-  maintenance aid, 6/23 prints the four paragraphs as (3) to (6) while the text cites 'stavka 1.' and 'stavka 2.': they are meant by
-  position, st. 1 to 4. No `st.` form reaches them so (the tools read `čl. 20 st. 3` as the paragraph printed "(3)", the first):
-  the norms cite `čl. 20` alone and name the paragraph in `conditions` (MH-3301), and a finding should too. Čl. 231 st. 1 fines in KM, its st. 2 still in kuna.
-- In the maternity decision, točka III st. 1 holds two sentences on separate lines (10/26): the numbers 10/26 gives the later
-  paragraphs fit only so. Točka VI st. 4 cites 'točke II. stavka 2.' for the father, whose paragraph is now st. 3.
-- **Norms (MH-3301)** of the law, its instruction and the decision on the base come from `scripts/corpus/k10_social_protection_norms/`. Where 6/23 numbers
-  only some paragraphs of an article (čl. 24, 31, 37, 48, 69, 104), one without a printed number is cited as the article, its position in `conditions`.
-- **The base of 130 KM (10/23) is probably not in force**: MH-3194 found a decision in 3/25 that sets 145 KM and repeals it, to be ingested in MH-3512. Every norm of
-  the decision has a condition that says so; MH-3512 replaces them.
-- **For a candidate search** (read, not assessed): čl. 31 st. 1 has the Ministry found the commissions that assess unfitness, čl. 171 st. 3 the Minister
-  the assessment body; čl. 109 (6/23) sets the conditions for a 'ravnatelj podružnice' where čl. 107 and 108 have a 'predstojnik'; čl. 174a st. 5
-  (review delays enforcement) stands beside the urgent decisions of čl. 174; čl. 192 st. 5 counts the 15 days for an objection from the receipt of the
-  objection; čl. 196 gives 15 days for the report and 20 for its delivery; čl. 132 cites čl. 122 for services that are in čl. 125; the instruction asks
-  proof of unfitness of men under 65 and women under 60, the ages of čl. 30.
-
-## Employment mediation, child and maternity allowances, health insurance of the uninsured (MH-3302)
-
-Norms: `scripts/corpus/hbz_employment_maternity_norms.py` writes them for the law 1/13 and the six bylaws of MH-3053; run it again after a rebuild.
-Value keys and addressees: `corpus/conventions/labour.md` and `social-protection.md`, MH-3302.
-
-- **Law 1/13.** Čl. 51 prints the offences of the legal person and of the responsible person as one paragraph: two norms on `čl. 51`. Čl. 29 st. 2
-  cites čl. 28 for the time at work, which is in čl. 27; čl. 17 and 36 cite the cantonal Labour Act 13/98, 7/05, while the one in the corpus is 10/22.
-- **Amount of the child allowance.** 3/18, 4/24 (50 KM) was adopted under 2/18, which 10/26 čl. 15 st. 2 repeals without naming it; 10/26 čl. 6 gives the
-  Government the same power again. Whether it still applies stays open: its norms carry the doubt as a condition.
-- **Cash aid for the unemployed mother.** The pay decision (1/13 to 10/26) čl. II st. 2 takes its amount from 6/23 čl. 4 st. 2: 55 % of the lowest pay in the Federation.
-- **Support in the first year (5/26).** Čl. 3 st. 1 also admits a birth in the calendar year before the payment, while čl. 4 st. 1 b) asks for a birth in the year of
-  payment. Čl. 6 st. 9 and 11 cite st. 7 and 8 where st. 8 and 9 are meant. Čl. 6 st. 12 excludes a formal decision (rješenje).
-- **Instruction 10/25, 2/26.** The forms are not in the corpus; `refs` name them as such.
 
 ## School rulebooks: assessment, special needs, matura, enrolment (MH-3195)
 

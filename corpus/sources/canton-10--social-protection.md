@@ -34,16 +34,11 @@ but 5/98, a scan with poor OCR, transcribed by hand against the page images.
 The acts and their versions are in `corpus/index/canton-10.md` and in each `meta.json`. The ministry's unofficial consolidated text of the
 maternity decision (1/13, 6/15, 10/26) was used to compare the applied amendments, not as a source.
 
-**Not ingested** (Narodne novine HBŽ; the veterans' law: MH-3303, the other acts: MH-3304):
+**Not ingested** (Narodne novine HBŽ; MH-3303). The bylaws that stood here are ingested: next section.
 
 | Act | Gazette | Where |
 |---|---|---|
 | Zakon o dopunskim pravima branitelja | 11/06 of 16. 10. 2006 (item 240, from p. 338; session of 29. 9. 2006) | whole issue in the archive, `NN_11_2006.pdf`, text layer; no amending act found. Bylaws in 5/07, 7/18, 2022–2023 (housing), 7/24 |
-| Pravilnik o uvjetima i načinu ostvarivanja prava na osposobljavanje za samostalan život i rad, o sastavu i načinu rada stručnih povjerenstava … | 2/12 (item 13, p. 48), 8/18 | the ministry's page, the archive |
-| Pravilnik o uvjetima glede prostora, opreme i potrebnih stručnih i drugih djelatnika centra za socijalnu skrb i podružnice | 2/13 (p. 95), 4/24 | the same |
-| Pravilnik on the homes of social protection | 2/19 | the same |
-| Pravilnik o Javnom pozivu, kriterijima i načinu ocjenjivanja projekata udruga građana iz oblasti rada, zdravstva, socijalne skrbi i prognanih … | 5/15 (item 198, p. 527) | the same |
-| Odluka on the fees for opening institutions | 2/19 | the same |
 
 **Not found.** A cantonal family law, a law on families with children (the allowances rest on the federal law 52/22, 58/24 and on
 decisions of the Assembly), a decision on the amount of the child allowance after 10/26, and the forms of the instruction 10/25 as text (images).
@@ -51,3 +46,41 @@ decisions of the Assembly), a decision on the amount of the child allowance afte
 **Amendment check.** The text layers of the free issues to 10/25 were searched for each act's title and number: only 6/23 amends 5/98,
 nothing amends 1/13. Without a text layer, so not searched: 1, 13, 14, 15/1999; 1, 2, 3, 10–13/2001; 7/2002; 15/2003; 5/2005; 2/2006;
 3 and 8/2010. The 'oglasni dio' supplements and the 2026 issues the ministry does not post were not read.
+
+## Kanton 10: bylaws under the social protection law (MH-3304)
+
+Recipe: `scripts/corpus/hbz_social_protection.py` (files, hashes, acts and notes: `hbz_social_protection_bylaws_acts.py`); edit lists
+`scripts/corpus/amendments/canton-10-<slug>.json`; tables and a form printed as images transcribed by eye in `scripts/corpus/transcribed/canton-10-*`.
+Searched and read on 2027-01-02.
+
+Two kinds of file, both with the gazette's text layer: extracts on the ministry's page (address above) and, for 5/24 and 8/25, whole issues from
+the Government's archive, https://www.vladahbz.com/narodne-novine/.
+
+| Gazette | File | SHA-256 |
+|---|---|---|
+| 2/12 | `…/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2018/Pravilnik%20o%20uvjetima%20i%20na%C4%8Dinu%20ostvarivanja%20prava%20na%20osposobljavnje...%20.pdf` | 17e0c6dd2dec… |
+| 8/18 | `…/sadrzaj/slike/objave/2024/10/Izmjena-Pravilnika-osposobljavanje_NN-broj-8-18.pdf` | 1e11080d91c6… |
+| 2/13 | `…/sadrzaj/slike/objave/2024/10/Pravilnik-uvjeti-u-CZSS-NN_2_13.pdf` | 82a39dfcdd25… |
+| 4/24 centri | `…/sadrzaj/slike/objave/2024/10/Izmjena-Pravilnika-o-uvjetima-CZSS_NN-4_24.pdf` | c4f2e6dc1f99… |
+| 5/24 | `…/sadrzaj/slike/objave/2024/07/narodne-novine-5-1_pdftodo_f4zq0iw33q4jlzjwgp4hr2ve_compressed-1.pdf` (whole issue, file pages 159–160) | 116ab2a178e7… |
+| 8/25 | `…/sadrzaj/slike/objave/2025/10/narodne-novine-8-compressed.pdf` (whole issue, file pages 192–193) | 51fd5b87e4a1… |
+| 2/19 domovi | `…/sadrzaj/slike/objave/2024/10/Pravilnik-Domovi-za-starije_NN_2-19.pdf` | be16910343e1… |
+| 2/19 naknade | `…/sadrzaj/slike/objave/2024/10/Odluka-o-visini-naknade-za-otvaranje-ustanova-socijalne-skrbi_NN_-2-19.pdf` | a6ff75cc4f44… |
+| 5/15 | `…/sadrzaj/slike/objave/2024/10/Pravilnik-o-Javnom-pozivu-udruge_NN-broj_5_15.pdf` | e3d5a89164f3… |
+
+**What the issue list missed.** The rulebook on the centres has a second amendment, 8/25 (item 460, pp. 1132–1133: čl. 28a–28e, the procedure
+for establishing that the conditions are met), which the ministry's page does not list. 5/24 (item 296, p. 503) only prints 4/24 again.
+
+**The rulebook on the public call (5/15) was ingested**: it states general rules (who may apply, limits on costs, points) and no single call; decisions
+of 2017 to 2019 apply it (8/17, 5/18, 8/18, 6/19, 8/19), and no act ending it was found. A rulebook of the same title was printed in 12/14
+(item 304, p. 890); it was not ingested.
+
+**Left out.** The forms (obrasci 1 to 12) of the training rulebook: scanned pages after p. 56 of 2/12, to p. 113, and a RAR file on the
+ministry's page. Three pages were looked at (forms 1, 8 and 12: blanks without rules), the others were not read. The single decisions
+that found commissions or apply these acts (5/20, 10/23 and those above) are not general acts.
+
+**Not found.** The ministry's decision 09-01-35-52/09 of 9. 1. 2009, which the fee decision ends; it was not in the searched issues.
+
+**Amendment check.** The text layers of 302 files of the archive (issues and announcement supplements, 1996 to 10/25) were searched for each
+act's title: 8/18 amends the training rulebook; 4/24, 5/24 and 8/25 the one on centres; nothing amends the other three. Not searched: the issues
+without a text layer named above, all older than these acts, and the issues of 2026 (for subscribers).

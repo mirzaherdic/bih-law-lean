@@ -52571,7 +52571,7 @@ Both laws order the competent bodies to have a notice put up in the same places 
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **9** · broken internal reference: **272** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **99**
+Total: broken reference to another act: **9** · broken internal reference: **272** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **100**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -52709,6 +52709,12 @@ broken internal reference: 1
 broken internal reference: 1
 
 - LINT-00630 (probable, broken internal reference) čl. 11: “stavka 3. točke 1. ovoga članka” → čl. 11 st. 3. canton-10/pravilnik-o-upisu-djece-u-osnovnu-skolu čl. 11 has 2 paragraph(s) (not numbered; the act cites its paragraphs by position and they are the entries of articles.jsonl, meta.json 'paragraphs_by_position'). Lean: `BihLaw.Lint.Generated.Canton10PravilnikOUpisuDjeceUOsnovnuSkolu.lint_00630`
+
+### corpus/canton-10/pravilnik-o-uvjetima-i-nacinu-ostvarivanja-prava-na-osposobljavanje-za-samostalan-zivot-i-rad
+
+repeated word: 1
+
+- LINT-00685 (probable, repeated word) čl. 34: “poremećaji poremećaji”. 'poremećaji poremećaji' in čl. 34 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.Canton10PravilnikOUvjetimaINacinuOstvarivanjaPravaNaOsposobl.lint_00685`
 
 ### corpus/canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji
 

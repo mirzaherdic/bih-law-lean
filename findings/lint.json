@@ -7068,5 +7068,20 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiZakonOInspekcijamaUnskoSanskogKantona.lint_00684",
   "found_in": "MH-3211"
+ },
+ {
+  "id": "LINT-00685",
+  "category": "repeated_word",
+  "act": "canton-10/pravilnik-o-uvjetima-i-nacinu-ostvarivanja-prava-na-osposobljavanje-za-samostalan-zivot-i-rad",
+  "article": "čl. 34",
+  "quote": "poremećaji poremećaji",
+  "target": "'poremećaji' twice",
+  "word": "poremećaji",
+  "paragraph": 2,
+  "offset": 309,
+  "evidence": "'poremećaji poremećaji' in čl. 34 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10PravilnikOUvjetimaINacinuOstvarivanjaPravaNaOsposobl.lint_00685",
+  "found_in": "MH-3304"
  }
 ]

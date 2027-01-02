@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3304 · Ingested five Kanton 10 bylaws under the social protection law (training for independent life and its commissions 2/12 with 8/18, centres 2/13 with 4/24 and 8/25, homes 2/19, fees 2/19, public call 5/15; 108 articles, 2 annexes, 1 form); 1 lint entry; norms and search filed
 - 2027-01-02 · MH-3284 · Candidate search in the Zenica-Doboj laws on social protection and on veterans' supplementary rights: 17 candidates (BIH-4325 to 4341), three schedules (one finds BIH-4337), every lead of the issue decided
 - 2027-01-02 · MH-3299 · Ingested Kanton Sarajevo's law on employment mediation and the social security of the unemployed (4/04 with 29/09, 18/13, 23/24 applied; 47 articles, no linter entry). Bylaws, mostly scans, left to MH-3771; norms MH-3769, search MH-3770.
 - 2027-01-02 · MH-3294 · Searched the Herzegovina-Neretva Canton law on the supplementary rights of veterans (6/18 to 11/23) for candidates: 7 added (BIH-4342 to 4348); schedules hnk-branioci-31-sahrana (hit) and hnk-branioci-44-zalba (settled); certification MH-3749, MH-3750; by-laws wait for MH-3607.
