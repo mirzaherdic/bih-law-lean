@@ -16,7 +16,8 @@ when an input is not valid JSON, repeats a finding id, holds a conflict marker o
 
 `--merge` needs a clean tree. A conflict in a derived file is settled by rebuilding the file. A conflict in any other
 file is left for the session, listed, and the merge stays open (only docs/progress.md, when both sides did nothing but add
-session lines to it, keeps the lines of both): settle each by reading both sides, `git add` them, run
+session lines to it, keeps the lines of both, and a website translation in findings/translations/, when both sides renewed
+it, is the one made from the merged finding): settle each by reading both sides, `git add` them, run
 `integrate.py` again, `git add` its output and commit (or `git merge --abort`). A side from before MH-958, which changed
 findings/findings.json itself, has those changes merged into the records first (scripts/findings_store.py adopt); the same
 for lint entries and a side from before MH-1035 (scripts/lint_store.py adopt).
@@ -27,6 +28,8 @@ Exit status: 0 when the derived files are current, else 1.
 """
 import argparse
 import hashlib
+import importlib.util
+import json
 import os
 import re
 import subprocess
@@ -44,6 +47,7 @@ import lint_store  # noqa: E402
 
 AT_ONCE = 2     # generators run together: sessions share their host
 PROGRESS = "docs/progress.md"
+TRANSLATIONS = "findings/translations/*/BIH-*.json"
 SHOWN = 6       # paths printed per list
 
 
@@ -320,6 +324,28 @@ def settle_log(repo: Repo) -> bool:
     return True
 
 
+def settle_translations(repo: Repo, conflicts: list[str]) -> list[str]:
+    """Website translations both sides renewed: keeps the side made from more of the merged finding's English (on a tie
+    the merged branch's). Text made from other English counts as stale on the page, so neither side can mislead. A
+    finding that is itself in conflict is left with its translation."""
+    spec = importlib.util.spec_from_file_location("site_translations", ROOT / "scripts/site/translations.py")
+    tr = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(tr)
+    settled = []
+    for p in (c for c in conflicts if fnmatchcase(c, TRANSLATIONS)):
+        try:
+            finding = json.loads((repo.root / "findings/records" / Path(p).name).read_text(encoding="utf8"))
+            sides = [(s.stdout, json.loads(s.stdout)) for s in (repo.git("show", f":{n}:{p}", ok=(0, 128)) for n in (3, 2))
+                     if not s.returncode]
+        except (OSError, ValueError):
+            continue
+        if sides:
+            (repo.root / p).write_text(max(sides, key=lambda side: len(tr.current(finding, side[1])))[0], encoding="utf8")
+            repo.git("add", "--", p)
+            settled.append(p)
+    return settled
+
+
 def merge(repo: Repo, ref: str) -> int:
     if repo.rev("MERGE_HEAD"):
         print("a merge is already open: settle its conflicts, git add them and run python3 scripts/integrate.py")
@@ -343,6 +369,9 @@ def merge(repo: Repo, ref: str) -> int:
         return 1
     if PROGRESS in conflicts and settle_log(repo):
         conflicts.remove(PROGRESS)
+    if translated := settle_translations(repo, conflicts):
+        print(f"translations both sides renewed, the one that fits the finding kept: {shorten(translated)}")
+        conflicts = repo.unmerged()
     derived = [p for p in conflicts if is_output(p)]
     for p in derived:   # either side will do: the file is rebuilt below
         if repo.git("ls-files", "-u", "--", p).stdout.count(" 3\t"):

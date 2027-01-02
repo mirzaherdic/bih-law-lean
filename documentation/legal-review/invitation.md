@@ -9,6 +9,8 @@ Hercegovine. Automatizovani sistem je pročitao propise, izdvojio parove odredbi
 istovremeno poštovati i svaki sukob dva puta formalno dokazao. Dokaz ne govori da li je sistem odredbe pravilno
 protumačio. To može ocijeniti samo pravnik, a to do sada nije učinio niko.
 
+Svi nalazi su na https://mirzaherdic.github.io/bih-law-lean/bs/ (tekst nalaza je automatski preveden s engleskog).
+
 Molim Vas za ponudu za pisanu ocjenu 20 odabranih nalaza. Za svaki je pripremljen dokument s punim tekstom članova,
 objašnjenjem, pitanjima i obrascem za odgovor. Najvažnije mi je troje:
 

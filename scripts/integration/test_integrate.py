@@ -4,6 +4,7 @@ A small git repository holds this repository's scripts, the fictional act of scr
 canonical files the generators read. Two branches change it independently (an act and its source record; a screening
 record, a finding and its module), each rebuilds its derived files, and `integrate.py --merge` combines them. The result
 must equal a rebuild from nothing of the merged canonical files."""
+import hashlib
 import json
 import os
 import re
@@ -225,6 +226,24 @@ class Integration(Repository):
         self.progress_branches((3, 2, 1), (9, 3, 2, 1), (6, 2, 3, 1))
         self.assertIn("left for you", self.integrate("--merge", "origin/main", code=1))
         self.assertIn(integrate.PROGRESS, self.git("diff", "--name-only", "--diff-filter=U"))
+
+    def test_translation_renewed_on_both_sides_keeps_the_one_of_the_merged_finding(self):
+        """The branch translated the title main changed; the other side's text is of the old title, whichever is merged."""
+        path = self.root / f"findings/translations/bs/{FIRST}.json"
+        path.parent.mkdir(parents=True)
+        mark = lambda text: hashlib.sha256(text.encode("utf8")).hexdigest()[:16]
+        for ref, title, bosnian in (("main", "Old title", "Stari"), ("a", "Old title", "Stari, ponovo"),
+                                    ("main", "New title", "Novi")):
+            self.git("checkout", "-q", *(["-b"] if ref == "a" else []), ref)
+            self.change(FIRST, title=title)
+            write_json(path, {"id": FIRST, "source": {"title": mark(title)}, "text": {"title": bosnian}})
+            self.integrate()
+            self.commit(f"translation on {ref}")
+        for here, other in (("a", "main"), ("main", "a")):
+            self.git("checkout", "-q", "-B", f"merge-{here}", here)
+            self.integrate("--merge", other)
+            self.assertEqual(json.loads(path.read_text(encoding="utf8"))["text"]["title"], "Novi")
+            self.assertEqual(self.git("status", "--porcelain"), "")
 
     def test_id_taken_on_both_sides_is_refused_not_repaired(self):
         self.git("checkout", "-q", "-b", "a")
