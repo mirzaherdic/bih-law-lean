@@ -36,6 +36,12 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   on 2025-04-15, 12/26 on 2026-06-06, 19/26 on 2026-09-12); paragraphs only renumbered carry none. Penal provisions
   follow MH-119; a transitional provision carries its period as a condition.
 
+- Zeničko-dobojski kanton rulebooks on discipline, enrolment and inclusion of pupils (MH-3566: 14/26 (two), 3/19, 7/26, 10/18 (two); text in `scripts/corpus/zdk_pupil_rulebooks_norms.txt`) use the MH-175 bodies and: `school (inclusive
+  team; inkluzivni tim)` with `(inclusive team member; …)`, `school (enrolment commission; školska komisija)` with `(… member; …)`, `school (class council; razredno vijeće)` in secondary schools, `all persons taking part in imposing the measure (…)`,
+  `professional associate (education and/or rehabilitation; …)`, `candidate for enrolment (with difficulties in development; …)`, `ranking list for enrolment (rang lista)`, `subjects of special importance for enrolment (…)`. A breach of discipline is a
+  `definition` of `pupil`, "(lesser breach) …" or "(serious breach) …"; a band of unexcused absences an `obligation` of the body that imposes the measure. 'Nadležnosti' of the team are `competence`, 'poslovi' and 'uloga' of a member `obligation`.
+  Value keys: `absence_hours_min` / `_max` / `_above` (izostanci), `conduct_grade` (as printed), `absence_days_max_half_year` / `_year`, `age_months_min`, `place` with `points`, `multiplier`, `disability_percent_above`, `service_months_min`.
+  Leads: `documentation/leads/mh-3566-zdk-pupils.md`.
 - Cantonal preschool, adult education and research laws of Zeničko-dobojski kanton (MH-744: Zakon o predškolskom
   odgoju i obrazovanju 12/26, Zakon o obrazovanju odraslih 5/14 with 13/18, Zakon o naučnoistraživačkoj djelatnosti 11/17
   with 16/22; Bosnian, Latin) use the MH-175 cantonal bodies (`ministry (Ministarstvo za obrazovanje, nauku, kulturu i

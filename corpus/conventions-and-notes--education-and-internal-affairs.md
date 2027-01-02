@@ -53,6 +53,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | The Tuzlanski kanton acts on recognition, cooperatives, the professional examination and the assessment of staff (MH-3559 …) | `conventions/education--cantons-ks-tk.md` |
 | The Tuzlanski kanton acts on school directors and school boards (MH-3561 …) | `conventions/education--cantons-ks-tk.md` |
 | Cantonal education laws of Zeničko-dobojski kanton (MH-175 …) | `conventions/education--cantons-zdk.md` |
+| Zeničko-dobojski kanton rulebooks on discipline, enrolment and inclusion of pupils (MH-3566: 14/26 (two), 3/19, 7/26, 10/18 (two); text in scripts/corpus/zdk_pupil_rulebooks_norms.txt) | `conventions/education--cantons-zdk.md` |
 | Cantonal preschool, adult education and research laws of Zeničko-dobojski kanton (MH-744 …) | `conventions/education--cantons-zdk.md` |
 | Zeničko-dobojski kanton rulebooks on matura, modular assessment and recognition (MH-3567: 11/26; 9/20; 6/17; two of 5/21; 7/19; text in scripts/corpus/zdk_school_examinations_norms.txt) | `conventions/education--cantons-zdk.md` |
 | Zeničko-dobojski kanton rulebooks on practical work (MH-3570 …) | `conventions/education--cantons-zdk.md` |

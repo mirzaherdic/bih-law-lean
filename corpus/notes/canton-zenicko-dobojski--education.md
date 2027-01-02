@@ -21,6 +21,22 @@ Acts: `canton-zenicko-dobojski/pravilnik-o-organizaciji-izvodjenja-izvanskolskih
 - Primary čl. 37 st. (6) and secondary čl. 36 st. (6) cite the report 'iz stava (2)', which is that of st. (1): kept as printed, the norm says so.
 - In force on 1. 8. 2026, applied from 1. 9. 2026: an earlier activity is outside them.
 
+## Rulebooks on discipline, enrolment and inclusion of pupils (MH-3566)
+
+Acts: `canton-zenicko-dobojski/pravilnik-o-izricanju-odgojno-disciplinskih-mjera-i-ocjenjivanju-vladanja-ucenika-u-osnovnoj-skoli`,
+`canton-zenicko-dobojski/pravilnik-o-izricanju-odgojno-disciplinskih-mjera-u-srednjoj-skoli`,
+`canton-zenicko-dobojski/pravilnik-o-postupku-upisa-djece-u-redovnu-osnovnu-skolu`,
+`canton-zenicko-dobojski/pravilnik-o-upisu-ucenika-u-srednju-skolu`,
+`canton-zenicko-dobojski/pravilnik-o-inkluzivnom-obrazovanju-ucenika-sa-posebnim-obrazovnim-potrebama-u-osnovnoj-skoli`,
+`canton-zenicko-dobojski/pravilnik-o-inkluzivnom-obrazovanju-ucenika-sa-posebnim-obrazovnim-potrebama-u-srednjoj-skoli`
+
+- Discipline, čl. 4 and 11: paragraphs are printed '1)', '2)' and cited `st. N`; čl. 11 st. 1 of the primary rulebook goes from `tač. e` to `tač. g`.
+- Discipline, čl. 11 st. 1 speaks of 'izostanci' without naming the unit or the period counted; the norms read lessons (`absence_hours_…`) and say so.
+- Inclusion, 'iz stava (N) ovog Pravilnika' (primary čl. 7 st. 2 and 3, čl. 8 st. 2; secondary čl. 8 st. 2) means a paragraph of the same article.
+- Inclusion, the duty to take a position on the pupil's results (primary čl. 8 st. 7, secondary čl. 8 st. 6) cites the paragraph before the one on gifted pupils; `refs` has the printed number, a condition the likely one.
+- Enrolment in secondary school, čl. 5 tač. d: its two points '1)' and '2)' stand in the one norm of the item.
+- Secondary inclusion: many norms repeat the primary rulebook word for word and have the same English text.
+
 ## Matura, modular assessment and recognition of certificates: norms (MH-3567)
 
 Six rulebooks: matura in the gymnasium (11/26) and by modular curricula (9/20), modular assessment (6/17), nostrification of primary and of secondary
