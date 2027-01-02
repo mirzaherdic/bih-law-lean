@@ -85,6 +85,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     holds for the person's own data, the duty is impossible; if the right is the special rule, it prevails and can be met. Prove both; without words that decide, the finding stays a `candidate`.
   - **Something to be returned by a day, and 'ne vraća se' on a ground that arises later** (the second-ranked bidder's deposit, RS rulebook 91/20 čl. 55; MH-3676, BIH-4202, rejected): in one article the second paragraph is an
     exception, and where its cases come after the day it also covers the time until the ground is known. No impossible duty. An inference: prove the paragraphs side by side as a control.
+  - **A list 'čuva se do isteka' a time, and a later duty to take someone from it** (reserve list, state civil service law čl. 28 st. 5, 29 st. 5; MH-2290, BIH-2485, proved twice): the end of the list, or the least time of keeping it. With
+    'najduže' it is an upper limit (BIH-1426, 1446, certified). Prove both; without words that decide, the finding stays a `candidate`.
   - `BihLaw/DefectsDemo.lean` proves the fixtures BIH-9002 (under 18 and at least 65) and BIH-9003 (a certificate issued
     only after the entry it must be enclosed for) and their repaired versions not defective;
     `scripts/audit/test_audit.py` shows the defect proofs fail on the repaired norms.
