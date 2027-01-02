@@ -1,0 +1,141 @@
+{
+ "act_dir": "canton-posavski/zakon-o-socijalnoj-zastiti",
+ "act": "Zakon o socijalnoj zaštiti",
+ "jurisdiction": "canton-posavski",
+ "canton_name": "Posavski",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+ "version": "the text in force after 18/25, as read in corpus/",
+ "id": "zup-szz-16-dijete",
+ "module": "ZupSzz16Dijete",
+ "title": "Posavina law on social protection čl. 16 st. 2: the share of the base for a child in a family, by age",
+ "situation": {
+  "name": "ChildAge",
+  "doc": "A child under 18 in a family that claims maintenance help, by age in years."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "age in years",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 16 st. 2",
+    "quote": "dijete od 7 do 15 godina 90 % osnovice"
+   }
+  }
+ ],
+ "features": [],
+ "outcome": {
+  "kind": "enum",
+  "type": "Share16",
+  "doc": "the share of the base",
+  "values": [
+   {
+    "ctor": "p80",
+    "label": "80 % osnovice"
+   },
+   {
+    "ctor": "p90",
+    "label": "90 % osnovice"
+   },
+   {
+    "ctor": "p100",
+    "label": "100 % osnovice"
+   }
+  ]
+ },
+ "domain": {
+  "when": [
+   [
+    "le",
+    "age",
+    18
+   ]
+  ],
+  "doc": "every child up to 18 in a family",
+  "evidence": {
+   "article": "čl. 16 st. 2",
+   "quote": "- dijete od 15 do 18 godina"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 16 st. 2 row 2",
+   "norm": "canton-posavski/zakon-o-socijalnoj-zastiti#cl-16-2.3",
+   "given": [],
+   "when": [
+    [
+     "le",
+     "age",
+     7
+    ]
+   ],
+   "out": "p80",
+   "evidence": "- dijete do 7 godine 80 % osnovice"
+  },
+  {
+   "cite": "čl. 16 st. 2 row 3",
+   "norm": "canton-posavski/zakon-o-socijalnoj-zastiti#cl-16-2.4",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "age",
+     7
+    ],
+    [
+     "le",
+     "age",
+     15
+    ]
+   ],
+   "out": "p90",
+   "evidence": "- dijete od 7 do 15 godina 90 % osnovice"
+  },
+  {
+   "cite": "čl. 16 st. 2 row 4",
+   "norm": "canton-posavski/zakon-o-socijalnoj-zastiti#cl-16-2.5",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "age",
+     15
+    ],
+    [
+     "le",
+     "age",
+     18
+    ]
+   ],
+   "out": "p100",
+   "evidence": "- dijete od 15 do 18 godina, odnosno do navršenih 27 godina ako se redovito školuje, 100 % osnovice"
+  }
+ ],
+ "readings": [
+  "The bands are read with both ends in, as their words 'do' and 'od' say; the grid point 7 (or 15) is the child of exactly that age.",
+  "The share for an adult (row 1) is not an age band and is left out."
+ ],
+ "outside": [
+  {
+   "article": "čl. 16 st. 2",
+   "quote": "odnosno do navršenih 27 godina ako se redovito školuje",
+   "status": "unsupported",
+   "why": "an extension of the last band for pupils and students; it gives the same share as the band and meets no other child's band"
+  }
+ ],
+ "variants": [],
+ "known": [],
+ "table_rows": [
+  {
+   "article": "čl. 16 st. 2",
+   "header": "2. obitelj za:",
+   "rows": [
+    "- odraslu osobu 80 % osnovice",
+    "- dijete do 7 godine 80 % osnovice",
+    "- dijete od 7 do 15 godina 90 % osnovice",
+    "- dijete od 15 do 18 godina, odnosno do navršenih 27 godina ako se redovito školuje, 100 % osnovice"
+   ]
+  }
+ ]
+}

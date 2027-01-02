@@ -1,0 +1,220 @@
+{
+ "issue": "MH-3279",
+ "kind": "sweep",
+ "title": "Find candidates: Posavina Canton laws on social protection, families with children and veterans",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-posavski/zakon-o-socijalnoj-zastiti",
+   "fingerprint": "955aae924fdda51d6782ac13a2ed4fe433320d25f2bb59d8310eb6097f5f2479",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-zastiti-obitelji-s-djecom",
+   "fingerprint": "1d9f7bbd119609b3371618f02efa9af9f30498e6039bb4f0ef654139f71b5fea",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-dopunskim-pravima-branitelja-u-zupaniji-posavskoj",
+   "fingerprint": "69d7b34c7ae04e255a7c49f3c6b8192bb012392056f262cf700eb5f6e8869d02",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "SP čl. 1–173 (all)",
+     "FAM čl. 1–53 (all)",
+     "VET čl. 1–34 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3279-posavina-social-families-veterans.md"
+    ],
+    "note": "Every article read within its act, against the other two and against the federal laws named in the leads file, several of those in part. Other cantons searched by subject only.",
+    "findings": [
+     "BIH-4305",
+     "BIH-4306",
+     "BIH-4307",
+     "BIH-4308",
+     "BIH-4309",
+     "BIH-4310",
+     "BIH-4311",
+     "BIH-4312",
+     "BIH-4313",
+     "BIH-4314",
+     "BIH-4315",
+     "BIH-4316",
+     "BIH-4317",
+     "BIH-4318",
+     "BIH-4319",
+     "BIH-4321",
+     "BIH-4322",
+     "BIH-4323"
+    ],
+    "related": [
+     "BIH-4133",
+     "BIH-2125",
+     "BIH-2126",
+     "BIH-2127",
+     "BIH-2130"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "SP čl. 21, 23, 24",
+     "FAM čl. 32, 36",
+     "VET čl. 5, 14"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3279-posavina-social-families-veterans.md"
+    ],
+    "note": "Cases sorted by status here and by another list in a federal law; a schedule takes one act. Compared by reading (BIH-4306 to 4309, 4313, 4314, 4318, 4321 to 4323)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "SP čl. 16 st. 2"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zup-szz-16-dijete.json",
+     "documentation/leads/mh-3279-posavina-social-families-veterans.md"
+    ],
+    "note": "Ages of a child: overlaps at 7 and 15, no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zup-szz-16-dijete"
+    ],
+    "findings": [
+     "BIH-4324"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "SP čl. 63",
+     "FAM čl. 24, 35, 37",
+     "VET čl. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3279-posavina-social-families-veterans.md"
+    ],
+    "note": "Periods counted from an event or dates, set against a federal act: outside one schedule. Compared by reading (BIH-4305, 4315 to 4317, 4319)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SP čl. 1–173 (all)",
+     "FAM čl. 1–53 (all)",
+     "VET čl. 1–34 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3279-posavina-social-families-veterans.md"
+    ],
+    "note": "Every joined condition and reference read. Wrong references are mechanical. The household condition of VET čl. 5 st. 1 f cannot be met by the family of a killed veteran, but works for the living: recorded as BIH-4323 by reading.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SP čl. 1–173 (all)",
+     "FAM čl. 1–53 (all)",
+     "VET čl. 1–34 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3279-posavina-social-families-veterans.md"
+    ],
+    "note": "Every time limit read with what starts it; each can be met by itself. The pairs that cannot be met together are BIH-4305, 4316 and 4317.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the acts' definitions: SP čl. 2",
+     "FAM čl. 5",
+     "VET čl. 2, 4, 6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3279-posavina-social-families-veterans.md"
+    ],
+    "note": "definitions.py: 4 definitions, 14 aliases, no circle, no term defined twice. SP čl. 2 and VET čl. 2 read by hand, as the tool takes only part of them; the swap with the federal terms is BIH-4319.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-posavski/zakon-o-socijalnoj-zastiti corpus/canton-posavski/zakon-o-zastiti-obitelji-s-djecom corpus/canton-posavski/zakon-o-dopunskim-pravima-branitelja-u-zupaniji-posavskoj"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "VET čl. 19a",
+     "SP čl. 2, 16",
+     "FAM čl. 20, 27"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3279-posavina-social-families-veterans.md"
+    ],
+    "note": "The express domains read against their outcomes.",
+    "findings": [
+     "BIH-4320"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SP 5/04, 7/09, 13/19, 18/25 (in force 7. 1. 2026)",
+     "FAM 9/26 (in force 23. 7. 2026)",
+     "VET 7/09, 8/14, 13/20, 11/22, 14/23"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3279-posavina-social-families-veterans.md"
+    ],
+    "note": "The norms of every candidate are in force together today. SP čl. 18 st. 3 is the later rule and a floor. FAM čl. 51 ends the earlier laws, which are not in the corpus."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SP čl. 1–173 (all)",
+     "FAM čl. 1–53 (all)",
+     "VET čl. 1–34 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3279-posavina-social-families-veterans.md"
+    ],
+    "note": "No quota, share or composition rule on parts of one whole."
+   }
+  ]
+ }
+}

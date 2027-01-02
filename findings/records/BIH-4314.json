@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4314",
+  "title": "Unemployed mother in Posavina Canton who is a foreigner with permanent residence, from a country whose social insurance agreement covers the benefit: no maternity benefit without BiH citizenship (Zakon o zaštiti obitelji s djecom čl. 32) vs the right belongs to her (FBiH law on support to families with children čl. 9 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Posavske 9/26",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 32 st. 1 tač. a",
+      "quote": "a) da ima državljanstvo Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Posavske 9/26",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 32 st. 2",
+      "quote": "(2) Nezaposlena majka koja ne ispunjava uvjete iz stavka (1) ovog članka, pravo na porodiljnu naknadu može ostvariti ukoliko uvjete iz stavka (1) ispunjava otac djeteta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "article": "čl. 9 st. 2",
+      "quote": "(2) Izuzetno od stava (1) ovoga člana, stranom državljaninu kojemu je odobren stalni boravak na teritoriji Federacije, pripadaju prava iz ovog zakona pod uslovima utvrđenim ovim zakonom i ukoliko je isto pravo regulisano sporazumom o socijalnom osiguranju između Bosne i Hercegovine i zemlje porijekla odnosno mjesta prebivališta stranog državljanina."
+    }
+  ],
+  "explanation": "Who: an unemployed foreigner with permanent residence in the canton whose child's father is not a citizen of BiH either, and whose country has an agreement with BiH that regulates the same right. The federal law gives her the benefit; the canton requires citizenship of her or the father. For employed mothers the same cantonal law accepts foreigners after two years (čl. 19 st. 3), for unemployed ones it does not. Main doubt: no such agreement is in the corpus; if none covers this benefit, federal čl. 9 st. 2 has no case. Persons with international protection (čl. 9 st. 4) are a further case, left to a state rulebook. Second doubt: as in the residence case, the cantonal benefit may be an additional right. Text: 9/26, as published; the canton's rulebook under čl. 49 was not seen.",
+  "found_in": "MH-3279",
+  "found_at": "2027-01-02"
+}

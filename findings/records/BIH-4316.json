@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4316",
+  "title": "Employed mother in Posavina Canton whose child dies in the last 45 days of the year after birth: leave and pay end one year after the birth (Zakon o zaštiti obitelji s djecom čl. 24 st. 2) vs at least 45 days from the death (FBiH Zakon o radu čl. 66; also the first half of čl. 24 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Posavske 9/26",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 24 st. 2",
+      "quote": "(2) Pravo iz stavka (1) ovoga članka ne može trajati kraće od 45 dana od dana poroda, odnosno od dana smrti djeteta, niti dulje od jedne godine od dana poroda."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Posavske 9/26",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 24 st. 1",
+      "quote": "ima pravo na porodiljni dopust za period koji je, prema nalazu ovlaštenog liječnika, potreban za oporavak od porođaja i psihičkog stanja prouzrokovanog gubitkom djeteta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 66",
+      "quote": "ima pravo da produži porođajno odsustvo za onoliko vremena koliko je, prema nalazu ovlaštenog ljekara, potrebno da se oporavi od porođaja i psihičkog stanja prouzrokovanog gubitkom djeteta, a najmanje 45 dana od porođaja odnosno od smrti djeteta, za koje vrijeme joj pripadaju sva prava po osnovu porođajnog odsustva."
+    }
+  ],
+  "explanation": "Who: a mother whose child dies on the 340th day after birth, while her maternity leave still runs. The labour law lets her extend the leave by at least 45 days from the death, to day 385, with all rights of maternity leave. The cantonal law caps the leave and the pay at one year from the birth, day 365. The cap also breaks the floor in the same paragraph. A longer recovery found by the doctor meets the same cap in earlier cases. Doubts: (1) the floor may be read to prevail over the cap inside čl. 24 st. 2; the text gives neither priority; (2) leave begins up to 28 days before the birth, so it may have ended before day 365; the witness needs a death before the end of the leave (day 337 in that case), which still leaves less than 45 days to the cap; (3) the labour law leaves pay to a special law (čl. 68 st. 1), but čl. 66 gives 'sva prava po osnovu porođajnog odsustva' for the extension. Text: 9/26, as published; the canton's rulebook under čl. 49 was not seen.",
+  "found_in": "MH-3279",
+  "found_at": "2027-01-02"
+}

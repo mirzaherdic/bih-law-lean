@@ -1,0 +1,52 @@
+{
+  "id": "BIH-4313",
+  "title": "Unemployed mother in Posavina Canton who moved there less than two years ago, as did the father: no maternity benefit (Zakon o zaštiti obitelji s djecom čl. 32) vs a right of every citizen with residence in the Federation who is not employed (FBiH law on support to families with children čl. 9 st. 1, 17 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Posavske 9/26",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 32 st. 1 tač. b",
+      "quote": "b) da ima neprekidno prebivalište na području Županije najmanje dvije godine prije podnošenja zahtjeva za priznavanje prava."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "article": "čl. 9 st. 1",
+      "quote": "(1) Prava iz ovog zakona pod uslovima utvrđenim ovim zakonom ostvaruje lice koje je državljanin Bosne i Hercegovine i koje ima prebivalište na teritoriji Federacije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "article": "čl. 17 st. 1",
+      "quote": "ostvaruje porodilja koja nije u radnom odnosu, a radi porođaja i njege svakog rođenog djeteta pod uslovima propisanim ovim zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "article": "čl. 10 st. 2",
+      "quote": "(2) Prava iz stava (1) ovoga člana ostvaruju se pod uslovima, na način i po postupku utvrđenim ovim zakonom."
+    }
+  ],
+  "explanation": "Who: an unemployed mother, a citizen registered with the employment service, who moved with the child's father from another canton a year before the birth. The federal law gives the benefit on citizenship and residence in the Federation (čl. 9), unemployment (čl. 18) and nothing more, 'pod uslovima … utvrđenim ovim zakonom' (čl. 10 st. 2). The cantonal law asks for two years of unbroken residence in the canton of the mother or, by st. 2, of the father. It is the same benefit: same amount (55 % of the lowest pay, FBiH čl. 19, FAM čl. 34), and the federal law has it paid from the cantonal budgets (čl. 29 st. 2), so a refusal leaves no other payer. Doubt: the cantonal benefit may be read as an additional right (čl. 10 st. 3) beside the federal one; the cantonal law says nowhere that the federal right can also be claimed, and has no rules for paying it. Text: 9/26, as published; the canton's rulebook under čl. 49 was not seen.",
+  "found_in": "MH-3279",
+  "found_at": "2027-01-02",
+  "related": [
+    "BIH-2125"
+  ]
+}

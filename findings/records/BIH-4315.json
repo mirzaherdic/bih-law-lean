@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4315",
+  "title": "Unemployed mother in Posavina Canton who claims the maternity benefit within 60 days of the birth but in a later month: 12 months from the month of the claim (Zakon o zaštiti obitelji s djecom čl. 35 st. 1) vs from the day of birth and at most 12 months from it (FBiH law on support to families with children čl. 20 st. 1, 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Posavske 9/26",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 35 st. 1",
+      "quote": "(1) Nezaposlena majka ima pravo na porodiljnu naknadu u trajanju 12 mjeseci, a pravo se ostvaruje od mjeseca podnošenja zahtjeva."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Posavske 9/26",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 35 st. 2",
+      "quote": "(2) Zahtjev za priznavanje prava na porodiljnu naknadu nezaposlenoj majci podnosi se Centru u roku od 60 dana od dana rođenja djeteta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "article": "čl. 20 st. 1",
+      "quote": "pravo na novčanu pomoć će se priznati od dana rođenja djeteta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "article": "čl. 20 st. 4",
+      "quote": "(4) Novčana pomoć nezaposlenoj porodilji traje dok postoje uslovi za ostvarivanje prava, a najduže 12 mjeseci od dana rođenja djeteta."
+    }
+  ],
+  "explanation": "Who: a mother whose child is born on 20 January and who claims on 10 March, on the 49th day. The federal law recognises the right from 20 January and ends it on 20 January of the next year at the latest. The canton recognises it from March, so January and February are lost, and pays for 12 months, to the end of February of the next year. Both the first month and the last one differ. Doubts: (1) the cantonal benefit may be an additional right (federal čl. 10 st. 3), see the residence case; (2) 'od mjeseca podnošenja zahtjeva' may be meant only to fix when payment begins, with the earlier months paid in arrears; čl. 35 st. 3 uses the same start for a late claim, where it clearly cuts the earlier months. Text: 9/26, as published; the canton's rulebook under čl. 49 was not seen.",
+  "found_in": "MH-3279",
+  "found_at": "2027-01-02"
+}

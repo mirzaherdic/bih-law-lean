@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4324",
+  "title": "Maintenance help in Posavina Canton for a family with a child of exactly seven (or 15) years: 80 % of the base 'do 7 godine' vs 90 % 'od 7 do 15 godina', and 90 % vs 100 % 'od 15 do 18 godina' (Zakon o socijalnoj zaštiti čl. 16 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 16 st. 2",
+      "quote": "- dijete do 7 godine 80 % osnovice"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 16 st. 2",
+      "quote": "- dijete od 7 do 15 godina 90 % osnovice"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 16 st. 2",
+      "quote": "- dijete od 15 do 18 godina"
+    }
+  ],
+  "explanation": "Found by the grid search of the schedule zup-szz-16-dijete (overlaps at 7 and 15 years, no gap) and reread. Who: the body that sets the help of a family whose child is seven years old on the day that counts. The first band gives 80 % of the base, the second 90 %. Priority: one paragraph, one date; neither band contains the other. Doubts: (1) 'od 7' may be read as opening where 'do 7' ends, so that the higher share applies; the text does not say, while the last band says 'do navršenih 27 godina'; (2) 'do 7 godine' may mean to the end of the seventh year of life, which is the seventh birthday as well, or until the child has completed seven years, which would leave no overlap. If age is counted to the day, the point is met on one day; if in completed years, for a whole year. Text: 5/04 with 7/09, 13/19 and 18/25 applied by the project; the federal law as amended by the project; neither is an official consolidated text.",
+  "found_in": "MH-3279",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "BIH-4310",
+  "title": "Income counted for maintenance help in Posavina Canton: compensation for bodily damage that arose after the age of 18, and the receipts of war victims (Zakon o socijalnoj zaštiti čl. 19) vs compensation for damage to the body is never counted (FBiH Zakon o osnovama socijalne zaštite čl. 27 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 19 st. 1 tač. 3",
+      "quote": "3. prihoda ostvarenih od prava vojnih i civilnih stradalnika rata"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 19 st. 3",
+      "quote": "novčana naknada za tjelesno oštećenje, pod uvjetom da je tjelesno oštećenje pod kojem su stekli navedenu naknadu nastalo prije njihove osamnaeste godine života"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "article": "čl. 27 st. 3",
+      "quote": "Kod utvrđivanja prihoda domaćinstva, u smislu stava 1. ovog člana, ne uzimaju se u obzir prihodi ostvareni na ime novčane naknade, odnosno invalidnine za oštećenje organizma"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "article": "čl. 27 st. 1",
+      "quote": "Propisom kantona utvrđuju se iznosi stalne novčane pomoći i novčane naknade za pomoć i njegu, kao i prihodi koji se uzimaju u obzir"
+    }
+  ],
+  "explanation": "Who: a person who was injured at 30 and receives compensation for bodily damage, or a war invalid with a personal disability benefit. The canton's list of income left out covers bodily damage only if it arose before the age of 18, and st. 1 tač. 3 counts the receipts of military and civilian war victims; the federal law forbids counting compensation for damage to the body, without an age. Doubts: (1) a compensation under pension or labour rules may not be a listed kind of income in st. 1 at all, but st. 3 presupposes that it is; the war victims' case does not depend on this; (2) federal čl. 27 st. 1 lets the canton say which income counts, but st. 3 limits exactly that. Text: 5/04 with 7/09, 13/19 and 18/25 applied by the project; the federal law as amended by the project; neither is an official consolidated text.",
+  "found_in": "MH-3279",
+  "found_at": "2027-01-02",
+  "related": [
+    "BIH-2130"
+  ]
+}

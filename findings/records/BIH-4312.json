@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4312",
+  "title": "Appeal in Posavina Canton against a municipal decision on a right the municipality created by its own act: decided by the cantonal ministry (Zakon o socijalnoj zaštiti čl. 127 st. 2) vs by the municipal body named in its statute or regulation (FBiH Zakon o upravnom postupku čl. 223 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 7 st. 2",
+      "quote": "(2) Jedinice lokalne samouprave mogu utvrđivati pojedine vrste pomoći iz socijalne zaštite, pod uvjetima i na način utvrđen svojim općim aktom."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 108 st. 1",
+      "quote": "(1) O pravima iz socijalne zaštite koja se ostvaruju na osnovi članka 7. ovoga Zakona rješava u prvom stupnju upravno tijelo jedinice lokalne samouprave."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 127 st. 2",
+      "quote": "(2) O žalbi protiv rješenja općinskog upravnog tijela odlučuje ministarstvo nadležno za poslove socijalne zaštite."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "article": "čl. 223 st. 1",
+      "quote": "(1) Ako je u prvostepenom upravnom postupku rješavano na osnovu statuta ili propisa općinskog vijeća, u okviru isključivih prava i dužnosti općine, o žalbi protiv tih rješenja u drugom stupnju rješava općinski organ određen statutom općine, odnosno organ određen propisom općinskog vijeća."
+    }
+  ],
+  "explanation": "Who: a resident refused a kind of help that only the municipal council's act provides and the municipality pays (čl. 7). The municipal body decides at first instance. The cantonal law sends the appeal to the ministry, the federal procedure law to a municipal body; only one can decide it. ZUP čl. 2 lets only a federal law depart from the procedure. Main doubt: whether voluntary municipal help is within the 'isključiva prava i dužnosti općine'; if it is a right under the cantonal law, čl. 223 st. 3 gives the appeal to the cantonal body and nothing collides. For the reading that it is: the law on the principles of local self-government counts a power given by law as the municipality's own unless the law says it is delegated (čl. 8 st. 4), and has the municipality regulate supervision of its own powers in its statute (čl. 48 st. 1). Text: 5/04 with 7/09, 13/19 and 18/25 applied by the project; the federal law as amended by the project; neither is an official consolidated text.",
+  "found_in": "MH-3279",
+  "found_at": "2027-01-02"
+}

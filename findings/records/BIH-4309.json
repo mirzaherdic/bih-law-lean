@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4309",
+  "title": "Person who nurses a disabled or gravely ill family member and refuses an offered job in Posavina Canton: counted as able to maintain themselves, so no maintenance help (Zakon o socijalnoj zaštiti čl. 21, 23, 24) vs counted as prevented from work (FBiH Zakon o osnovama socijalne zaštite čl. 22 st. 1, 23)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 21",
+      "quote": "- može sam sebe uzdržavati"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 23",
+      "quote": "osoba može sama sebe uzdržavati ako je uredno prijavljena službi za upošljavanje te odbije ponuđeno zaposlenje neovisno o stručnoj spremi"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 24",
+      "quote": "Odredbe iz članka 23. ovog Zakona ne odnosi se na:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "article": "čl. 22 st. 1",
+      "quote": "Pravo na stalnu novčanu i drugu materijalnu pomoć imaju lica i porodice, pod sljedećim uvjetima: 1) da su nesposobni za rad, odnosno spriječeni u ostvarivanju prava na rad, 2) da nemaju dovoljno prihoda za izdržavanje, 3) da nemaju članova porodice koji su po zakonu obavezni da ih izdržavaju ili ako ih imaju, da ta lica nisu u mogućnosti da izvršavaju obavezu izdržavanja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "article": "čl. 23 tač. 7",
+      "quote": "7) lice koje u porodici njeguje lice sa invaliditetom ili teško oboljelo lice, ukoliko je utvrđeno da je tom licu prijeko potrebna pomoć i njega od strane drugog lica."
+    }
+  ],
+  "explanation": "Who: a daughter aged 40, fit for work and registered as unemployed, who nurses her gravely ill father (the need for care is established) and refuses an offered job for that reason; neither has enough income. Federal čl. 23 tač. 7 counts her as prevented from work. The list of čl. 24 of the cantonal law exempts persons unfit for work, pupils, pregnant women, new mothers and some parents, and among those who nurse only the parent of a severely disabled child. The canton calls the benefit 'pomoć za uzdržavanje'; its čl. 167 turns the former 'stalna novčana pomoć' into it, so it is the allowance of federal čl. 22. Main doubt: federal čl. 19 st. 2 leaves the conditions to the canton, but only 'ukoliko to nije uređeno ovim zakonom'; the reading used for BIH-2125 to 2127 is that čl. 22 regulates them, the other that it is only a minimum. Second doubt: the employment service may hold that the refusal was justified; čl. 23 knows no such exception. Text: 5/04 with 7/09, 13/19 and 18/25 applied by the project; the federal law as amended by the project; neither is an official consolidated text.",
+  "found_in": "MH-3279",
+  "found_at": "2027-01-02"
+}

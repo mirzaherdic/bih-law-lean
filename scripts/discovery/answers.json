@@ -281310,6 +281310,144 @@
       ]
     }
   },
+  "zup-szz-16-dijete": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                7
+              ],
+              "čl. 16 st. 2 row 2",
+              "čl. 16 st. 2 row 3"
+            ],
+            [
+              [
+                7
+              ],
+              "čl. 16 st. 2 row 3",
+              "čl. 16 st. 2 row 2"
+            ],
+            [
+              [
+                15
+              ],
+              "čl. 16 st. 2 row 3",
+              "čl. 16 st. 2 row 4"
+            ],
+            [
+              [
+                15
+              ],
+              "čl. 16 st. 2 row 4",
+              "čl. 16 st. 2 row 3"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c16_2_r2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c16_2_r3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                7
+              ]
+            ]
+          }
+        ],
+        "c16_2_r4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                15
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c16_2_r2 c16_2_r3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c16_2_r2 c16_2_r4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c16_2_r3 c16_2_r2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                8
+              ]
+            ]
+          }
+        ],
+        "c16_2_r3 c16_2_r4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                7
+              ]
+            ]
+          }
+        ],
+        "c16_2_r4 c16_2_r2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                15
+              ]
+            ]
+          }
+        ],
+        "c16_2_r4 c16_2_r3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
   "zp-mo-17-rok": {
     "text": {
       "overlaps": [

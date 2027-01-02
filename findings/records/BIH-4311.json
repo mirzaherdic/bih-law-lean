@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4311",
+  "title": "Foster family in Posavina Canton with a fourth or fifth unrelated child, or adult, in ordinary foster care: allowed up to five persons (Zakon o socijalnoj zaštiti čl. 100 st. 2) vs at most three children, or three adults (FBiH Zakon o hraniteljstvu čl. 21 st. 1, 22 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 100 st. 2",
+      "quote": "(2) U jednoj udomiteljskoj obitelji može biti smješteno najviše 5 osoba."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "article": "čl. 21 st. 1",
+      "quote": "(1) U hraniteljskoj porodici može biti smješteno najviše troje djece, s tim da ukupan broj djece koja žive u hraniteljskoj porodici, računajući i djecu hranitelja, ne može biti veći od petero."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "article": "čl. 22 st. 1",
+      "quote": "(1) U hraniteljskoj porodici mogu biti smještena najviše tri odrasla hranjenika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "article": "čl. 60",
+      "quote": "Do dana početka primjene ovog zakona kantoni su dužni uskladiti svoje propise sa ovim zakonom."
+    }
+  ],
+  "explanation": "Who: a foster family with three unrelated children in lasting foster care, asked to take a fourth. The cantonal law allows it, the federal law forbids it; the exceptions of čl. 21 st. 2 (siblings, emergency or occasional care, a parent with a baby) and 22 st. 2 do not apply. The federal law told the cantons to align their rules, and 13/19 changed this chapter without touching čl. 100. Doubts: (1) čl. 103a of the cantonal law (13/19) gives the right to foster care 'pod uvjetima i na način utvrđenim' by the federal law, which may take in its limits; (2) 'najviše 5' may be read only as an upper limit, which the stricter federal limit also keeps, and not as a permission. Text: 5/04 with 7/09, 13/19 and 18/25 applied by the project; the federal law as amended by the project; neither is an official consolidated text.",
+  "found_in": "MH-3279",
+  "found_at": "2027-01-02"
+}

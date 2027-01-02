@@ -48195,6 +48195,124 @@
       }
     },
     {
+      "schedule": "zup-szz-16-dijete",
+      "pair": [
+        "čl. 16 st. 2 row 2",
+        "čl. 16 st. 2 row 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          7
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZupSzz16Dijete",
+        "theorem": "BihLaw.Discovery.ZupSzz16Dijete.genuine_c16_2_r2_c16_2_r3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4324",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Posavina law on social protection čl. 16 st. 2: čl. 16 st. 2 row 2 and čl. 16 st. 2 row 3 both apply at age in years = 7 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o socijalnoj zaštiti",
+            "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+            "article": "čl. 16 st. 2 row 2",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "- dijete do 7 godine 80 % osnovice"
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o socijalnoj zaštiti",
+            "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+            "article": "čl. 16 st. 2 row 3",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "- dijete od 7 do 15 godina 90 % osnovice"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zup-szz-16-dijete: at age in years = 7 godina both čl. 16 st. 2 row 2 and čl. 16 st. 2 row 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The bands are read with both ends in, as their words 'do' and 'od' say; the grid point 7 (or 15) is the child of exactly that age. The share for an adult (row 1) is not an age band and is left out. Not modelled: čl. 16 st. 2 (an extension of the last band for pupils and students; it gives the same share as the band and meets no other child's band).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zup-szz-16-dijete",
+      "pair": [
+        "čl. 16 st. 2 row 3",
+        "čl. 16 st. 2 row 4"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          15
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZupSzz16Dijete",
+        "theorem": "BihLaw.Discovery.ZupSzz16Dijete.genuine_c16_2_r3_c16_2_r4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4324",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Posavina law on social protection čl. 16 st. 2: čl. 16 st. 2 row 3 and čl. 16 st. 2 row 4 both apply at age in years = 15 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o socijalnoj zaštiti",
+            "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+            "article": "čl. 16 st. 2 row 3",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "- dijete od 7 do 15 godina 90 % osnovice"
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o socijalnoj zaštiti",
+            "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+            "article": "čl. 16 st. 2 row 4",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "- dijete od 15 do 18 godina, odnosno do navršenih 27 godina ako se redovito školuje, 100 % osnovice"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zup-szz-16-dijete: at age in years = 15 godina both čl. 16 st. 2 row 3 and čl. 16 st. 2 row 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The bands are read with both ends in, as their words 'do' and 'od' say; the grid point 7 (or 15) is the child of exactly that age. The share for an adult (row 1) is not an age band and is left out. Not modelled: čl. 16 st. 2 (an extension of the last band for pupils and students; it gives the same share as the band and meets no other child's band).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "zzh-jrm-21",
       "pair": [
         "čl. 21 st. 1",

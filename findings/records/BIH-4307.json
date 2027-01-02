@@ -1,0 +1,61 @@
+{
+  "id": "BIH-4307",
+  "title": "Maintenance help in Posavina Canton for the owner or co-owner of a second flat or house, or for a household that gave its property away: refused (Zakon o socijalnoj zaštiti čl. 21, 27) vs a right under three conditions, none about property (FBiH Zakon o osnovama socijalne zaštite čl. 22 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 21",
+      "quote": "Pravo na pomoć za uzdržavanje nema samac niti član obitelji koji:"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 21",
+      "quote": "ima u vlasništvu ili suvlasništvu stan, kuću ili drugi objekt koji ne služi njemu ili članu obitelji za podmirenje osnovnih stambenih potreba."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 27",
+      "quote": "Samac ili obitelj koji su ostvarili sredstva prodajom imovine ili su darovali svoju imovinu nemaju pravo na pomoć za uzdržavanje za razdoblje za koje iznos pomoći odgovara visini osnovice za plaćanje poreza na promet nekretnina."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "article": "čl. 22 st. 1",
+      "quote": "Pravo na stalnu novčanu i drugu materijalnu pomoć imaju lica i porodice, pod sljedećim uvjetima: 1) da su nesposobni za rad, odnosno spriječeni u ostvarivanju prava na rad, 2) da nemaju dovoljno prihoda za izdržavanje, 3) da nemaju članova porodice koji su po zakonu obavezni da ih izdržavaju ili ako ih imaju, da ta lica nisu u mogućnosti da izvršavaju obavezu izdržavanja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "article": "čl. 19 st. 2",
+      "quote": "Propisom kantona utvrđuju se iznosi novčanih i drugih davanja, iz stava 1. ovog člana, uvjeti i postupak za sticanje tih prava i njihovo korištenje, ukoliko to nije uređeno ovim zakonom."
+    }
+  ],
+  "explanation": "Who: (a) a person unfit for work without income who owns a share in an inherited house that brings nothing; (b) one who gave their property away before they fell into need. Both meet the three federal conditions; the canton refuses, in case (b) for a time. The canton calls the benefit 'pomoć za uzdržavanje'; its čl. 167 turns the former 'stalna novčana pomoć' into it, so it is the allowance of federal čl. 22. Main doubt: federal čl. 19 st. 2 leaves the conditions to the canton, but only 'ukoliko to nije uređeno ovim zakonom'; the reading used for BIH-2125 to 2127 is that čl. 22 regulates them, the other that it is only a minimum. Second doubt: property that could be sold or let bears on 'nemaju dovoljno prihoda' (item 2); against that, čl. 22 of the cantonal law already treats such property, and the bar of čl. 21 applies even where it cannot bring income. Same question as BIH-2126 (Kanton Sarajevo). Text: 5/04 with 7/09, 13/19 and 18/25 applied by the project; the federal law as amended by the project; neither is an official consolidated text.",
+  "found_in": "MH-3279",
+  "found_at": "2027-01-02",
+  "related": [
+    "BIH-2126"
+  ]
+}

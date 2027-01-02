@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4305",
+  "title": "Home for social care in Posavina Canton that can no longer keep a resident: must tell the competent body at least three months before discharge (Zakon o socijalnoj zaštiti čl. 63) vs at most two months before discharge (FBiH Zakon o osnovama socijalne zaštite čl. 44)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 63",
+      "quote": "ustanova je obvezna najmanje tri mjeseca prije otpuštanja korisnika obavijestiti nadležno tijelo socijalne zaštite"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "article": "čl. 44",
+      "quote": "ustanova je dužna, najviše dva mjeseca prije otpuštanja tog lica, obavijestiti centar za socijalni rad koji je donio odluku o njegovom smještaju"
+    }
+  ],
+  "explanation": "Who: a home in the canton whose resident can no longer stay because their condition changed. The cause, the addressee (the body that decided on the placement) and the purpose are the same. No day is both at least three and at most two months before the discharge. Federal čl. 98 st. 1 fines a discharge contrary to čl. 44. Main doubt: 'najviše' in the federal law may be a slip for 'najmanje' (a notice protects the resident by being early); the corpus text prints 'najviše', and Kanton 10 čl. 96 and Zapadnohercegovački čl. 73 also say at least three months, Srednjobosanski čl. 49 'najkraće dva mjeseca'. Second doubt: two notices, one early and one within two months, could satisfy both if each duty is read as 'a notice in this window' rather than as the time of the notice. Text: 5/04 with 7/09, 13/19 and 18/25 applied by the project; the federal law as amended by the project; neither is an official consolidated text.",
+  "found_in": "MH-3279",
+  "found_at": "2027-01-02"
+}
