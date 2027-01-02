@@ -176,9 +176,10 @@ the reasoning of BIH-1190):
 
 Decided in MH-3537 for Kanton 10 and Županija Posavska, and in MH-3538 for Unsko-sanski, Bosansko-podrinjski and Hercegovačko-neretvanski kanton; other cantons have the same model text (BIH-4178, 4182; BIH-4174). Compare each law's own words first:
 
-- **Poor means defined by need in the glossary and by a fixed limit in its own article** (MH-3540, BIH-4028 to 4030; the same pair in BIH-4173): the limit may be the measure of the test of need ('Utvrđivanje lošeg imovinskog stanja', 'kada to
+- **Poor means defined by need in the glossary and by a fixed limit in its own article** (MH-3540, BIH-4028 to 4030; the same pair in BIH-4173, MH-3671): the limit may be the measure of the test of need ('Utvrđivanje lošeg imovinskog stanja', 'kada to
   utvrdi nadležni organ'), which would leave one meaning, but no words say so. The test of need is an open term and the only thing in which the two differ, so `BihLaw/Definitions.lean` cannot take the pair. The findings stay `candidate`s without `lean`.
-  It does not reach a glossary with an alternative that is a plain fact ('nema prihoda', BIH-4177).
+  It does not reach a glossary with an alternative that is a plain fact ('nema prihoda ili …', Zeničko-dobojski kanton; MH-3671, BIH-4177, proved once): take a witness without income who owns something open to enforcement, and write each open term
+  as an arbitrary function the theorem holds for. Prove as controls the limit as the measure, the limit only for who gets the aid, and 'nema prihoda' as an example of need; without words that decide, the finding stays a `candidate`.
 - **Means of a household member who is the opponent** (Kanton 10 and Unsko-sanski kanton čl. 14 st. 3, 4; BIH-4021, 4027, rejected): the paragraph that leaves them out limits the bar for members of means too, since only the bar counts a member's property. An inference. If
   it reached only the income test, the bar would stand beside it and nothing would collide either. Prove both, and the two side by side as a control.
 - **Repayment from improved means against no repayment after a lost case** (BIH-4023, 4024, 4031, 4032, proved once): losing may only give no duty by itself, or free the loser from every duty. The words point to neither for certain. Prove both as controls.

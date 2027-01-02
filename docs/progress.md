@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3671 · BIH-4177 (two definitions of poor means, legal aid law of Zeničko-dobojski kanton) proved once, cross-check MH-4061; BIH-4173 (Kanton Sarajevo) stays a candidate without a formalization, as BIH-4028 to 4030
 - 2027-01-02 · MH-3670 · BIH-4176, 4180 and 4183 proved once (proof for free legal aid in Kanton Sarajevo, Zeničko-dobojski and Tuzlanski kanton against ZUP čl. 158 st. 4); controls show that nothing collides if the Institute may complete the file itself
 - 2027-01-02 · MH-3667 · Rejected BIH-4159, BIH-4166 and BIH-4167 with Lean proofs of no genuine conflict (ages at the offence and at the trial in juvenile criminal law; the other readings proved as controls).
 - 2027-01-02 · MH-3665 · BIH-4160 to 4163 (FBiH foster care register against the state data protection and personal number laws) proved once, stay candidates; the three on special categories rest on open terms; cross-check MH-4054
