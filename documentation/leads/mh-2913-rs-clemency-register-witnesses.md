@@ -60,6 +60,12 @@ Cross-checked in MH-3940: BIH-4189 and 4190 certified, BIH-4191 proved twice and
 Each proved once in MH-3673; the reasons and the case law read are in the findings. BIH-4189 and 4190 rest on necessity as an open term, BIH-4191 on reading čl. 80 as the President's own power.
 Left aside: the retroactive reach of R (čl. 3 st. 2, 4) after U-50/20, which a report on the Court's session describes (paragraf.ba, 28 May 2021); it is the open point below.
 
+## Certification of BIH-4185 to 4188 (MH-3672)
+
+Each proved once; the readings that remove it are proved as controls in its module. BIH-4185, 4186 and 4187 rest on the Register reaching juveniles (R čl. 3 to 5 name no age) and on J čl. 11 holding against a later law; BIH-4185 also on
+the Register being part of the criminal record (KZ čl. 92 st. 2), BIH-4187 on čl. 60 giving the rights back against all that follows from the conviction. BIH-4188 holds on the letter of R čl. 13 st. 1; Ustav RS čl. 110 speaks for the
+reading that leaves earlier releases out.
+
 ## Not decided for want of a text
 
 - **Pravilnik o vođenju kaznene evidencije** (KZ čl. 92 st. 1, 414). Web search of 2 January 2027: only the state and FBiH rulebooks. Act lists of Službeni glasnik RS: 2017 to 2026 (`gazette_toc.py --gazette rs --match 'KAZNEN.*EVIDENCIJ'`) name no such rulebook; issues not conclusive: 2018/055,

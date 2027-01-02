@@ -34,3 +34,12 @@ does not reach. A list of offences is no defect (čl. 117 st. 1); the missing li
 The Brčko code (in force 1 July 2003) čl. 117 to 121: the same rules, ten years at most. An older Brčko law with such a bar (BIH-4119, BIH-4120) is treated alike. Date the bar in the original act: consolidated texts do not show which amendment wrote it. Both were proved once in MH-3657 and
 stay candidates, also after a cross-check. Where the original act cannot be found, look for signs of its age (a plain article number, chapter names of an older code, the same sentence in an older law), call the date an inference, and prove
 as a control that a bar written after the code prevails (`settled_if_written_later`).
+
+## Juveniles and the RS Register of sexual offenders against children
+
+RS juvenile justice law (13/10, čl. 11 as written by 68/20) čl. 57, 59, 60 against the Register law (28/23) čl. 7, 10, 14, 15; MH-3672, BIH-4185 to 4187, proved once:
+
+- **The clause** 'други прописи примјењују се ако овим законом није другачије прописано' (čl. 11) is an earlier clause against a later law without one: with the later date it points the opposite way (`conflicts.md`, "Two laws that each claim priority").
+  Prove as a control that the later law prevails if the clause does not reach it.
+- **Whether the Register reaches juveniles**: čl. 3 to 5 name persons convicted, without an age; 'kazna zatvora' in čl. 6, 8, 16 is a sign against. Prove the adults-only reading as a control.
+- **'U okviru kaznene evidencije'** (Krivični zakonik čl. 92 st. 2): deletion from the record reaches a register that is part of it. An inference: prove two separate records as a control.
