@@ -64061,6 +64061,56 @@
       "known": []
     },
     {
+      "id": "zzh-branitelji-41-dob",
+      "title": "ŽZH veterans law čl. 36 st. 1, 41 st. 1 g): the subsistence allowance by the age of the demobilised defender",
+      "module": "BihLaw.Discovery.ZzhBranitelji41Dob",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 36 st. 1",
+                "čl. 41 st. 1 tač. g"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  57
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 41 st. 1 tač. g",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  53
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zzh-insp-152",
       "title": "ŽZH Zakon o inspekcijama čl. 152 st. 3, čl. 141 st. 7 tač. a–c and čl. 141a st. 4: whether an appeal suspends a temporary ban on work, by the ground of the ban",
       "module": "BihLaw.Discovery.ZzhInsp152",
@@ -65000,6 +65050,93 @@
           "gap_points": [],
           "unreachable": [],
           "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "zzh-obitelj-39-promjena",
+      "title": "ŽZH families law čl. 20 st. 2, 26 st. 2, 39 st. 2: from when a change that ends a right counts",
+      "module": "BihLaw.Discovery.ZzhObitelj39Promjena",
+      "rules": 3,
+      "features": [
+        {
+          "field": "pravo",
+          "kind": "enum",
+          "values": [
+            "naknada",
+            "dodatak",
+            "drugo"
+          ],
+          "article": "čl. 39 st. 2"
+        }
+      ],
+      "assignments": 3,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 39 st. 2",
+                "čl. 26 st. 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "pravo": "naknada"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 26 st. 2",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "pravo": "dodatak"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 39 st. 2",
+                "čl. 20 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "pravo": "dodatak"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 20 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "pravo": "naknada"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
         }
       ],
       "removed_by_exceptions": [],

@@ -48482,6 +48482,58 @@
       }
     },
     {
+      "schedule": "zzh-branitelji-41-dob",
+      "pair": [
+        "čl. 36 st. 1",
+        "čl. 41 st. 1 tač. g"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          57
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhBranitelji41Dob",
+        "theorem": "BihLaw.Discovery.ZzhBranitelji41Dob.settled_c36_1_c41_1_g"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "ŽZH veterans law čl. 36 st. 1, 41 st. 1 g): čl. 36 st. 1 and čl. 41 st. 1 tač. g both apply at godine života = 57 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o dopunskim pravima branitelja i članova njihovih obitelji",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 3/20, 17/20, 9/22, 22/22",
+            "article": "čl. 36 st. 1",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "Pravo na novčanu egzistencijalnu naknadu može ostvariti razvojačeni branitelj sa navršenih 53 godina života"
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o dopunskim pravima branitelja i članova njihovih obitelji",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 3/20, 17/20, 9/22, 22/22",
+            "article": "čl. 41 st. 1 tač. g",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "sa navršenih 57 godina života,"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-branitelji-41-dob: at godine života = 57 godina both čl. 36 st. 1 and čl. 41 st. 1 tač. g apply and fix different outcomes. Priority: settled by lex specialis (čl. 41 st. 1 tač. g is strictly narrower): not a candidate. Readings taken as input: Čl. 36 st. 1 speaks of entry and names no upper age; čl. 41 st. 1 g) speaks of the end. Read together the allowance runs from 53 to 57. An overlap from 57 on is expected and has to be reread. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "zzh-jrm-21",
       "pair": [
         "čl. 21 st. 1",
@@ -48801,6 +48853,110 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-mo-13: at  (spont = true, org = false, interes = true, mjere = true) both čl. 13 st. 1 tač. a and čl. 13 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 13 st. 1 tač. b unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 13 st. 1 tač. c unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zzh-obitelj-39-promjena",
+      "pair": [
+        "čl. 39 st. 2",
+        "čl. 26 st. 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "pravo": "naknada"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhObitelj39Promjena",
+        "theorem": "BihLaw.Discovery.ZzhObitelj39Promjena.settled_c39_2_c26_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "ŽZH families law čl. 20 st. 2, 26 st. 2, 39 st. 2: čl. 39 st. 2 and čl. 26 st. 2 both apply at  (pravo = naknada)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o zaštiti obitelji s djecom",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 22/22, 14/23, 2/25",
+            "article": "čl. 39 st. 2",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "Sve promjene koje su od utjecaja na ostvarivanje prava po ovom Zakonu uzimaju se u obzir od prvog dana narednog mjeseca po njihovom nastupanju."
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o zaštiti obitelji s djecom",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 22/22, 14/23, 2/25",
+            "article": "čl. 26 st. 2",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "nadležno tijelo donosi rješenje o prestanku prava na naknadu plaće s danom nastupanja novih okolnosti"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-obitelj-39-promjena: at  (pravo = naknada) both čl. 39 st. 2 and čl. 26 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 26 st. 2 is strictly narrower): not a candidate. Readings taken as input: Čl. 20 st. 2 and 26 st. 2 each govern one right, čl. 39 st. 2 every right: both pairs are settled by specialis. The end of the last day of a month and the first day of the next are in fact the same moment. One right at a time: 'naknada plaće' and 'dodatak' are two rights (čl. 9 tač. b, c), and a person who loses both has each ended by its own rule. 'drugo' is any other right under the law. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zzh-obitelj-39-promjena",
+      "pair": [
+        "čl. 39 st. 2",
+        "čl. 20 st. 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "pravo": "dodatak"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhObitelj39Promjena",
+        "theorem": "BihLaw.Discovery.ZzhObitelj39Promjena.settled_c39_2_c20_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "ŽZH families law čl. 20 st. 2, 26 st. 2, 39 st. 2: čl. 39 st. 2 and čl. 20 st. 2 both apply at  (pravo = dodatak)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o zaštiti obitelji s djecom",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 22/22, 14/23, 2/25",
+            "article": "čl. 39 st. 2",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "Sve promjene koje su od utjecaja na ostvarivanje prava po ovom Zakonu uzimaju se u obzir od prvog dana narednog mjeseca po njihovom nastupanju."
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o zaštiti obitelji s djecom",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 22/22, 14/23, 2/25",
+            "article": "čl. 20 st. 2",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "Korisniku prava na dodatak za treće i svako sljedeće dijete u obitelji pravo prestaje na zadnji dan mjeseca u kojem je nastupila okolnost"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-obitelj-39-promjena: at  (pravo = dodatak) both čl. 39 st. 2 and čl. 20 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 20 st. 2 is strictly narrower): not a candidate. Readings taken as input: Čl. 20 st. 2 and 26 st. 2 each govern one right, čl. 39 st. 2 every right: both pairs are settled by specialis. The end of the last day of a month and the first day of the next are in fact the same moment. One right at a time: 'naknada plaće' and 'dodatak' are two rights (čl. 9 tač. b, c), and a person who loses both has each ended by its own rule. 'drugo' is any other right under the law. Not modelled: .",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }

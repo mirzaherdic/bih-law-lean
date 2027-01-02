@@ -1,0 +1,80 @@
+{
+ "act_dir": "canton-zapadnohercegovacki/zakon-o-dopunskim-pravima-branitelja-i-clanova-njihovih-obitelji",
+ "act": "Zakon o dopunskim pravima branitelja i članova njihovih obitelji",
+ "jurisdiction": "canton-zapadnohercegovacki",
+ "canton_name": "Zapadnohercegovački",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Zapadnohercegovačke 3/20, 17/20, 9/22, 22/22",
+ "version": "Narodne novine Županije Zapadnohercegovačke 3/20, 17/20, 9/22, 22/22, as read in corpus/",
+ "id": "zzh-branitelji-41-dob",
+ "module": "ZzhBranitelji41Dob",
+ "title": "ŽZH veterans law čl. 36 st. 1, 41 st. 1 g): the subsistence allowance by the age of the demobilised defender",
+ "situation": {
+  "name": "Case",
+  "doc": "A demobilised defender who meets every condition of čl. 36 st. 1 other than age, by age."
+ },
+ "measures": [
+  {
+   "field": "godine",
+   "name": "godine života",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 36 st. 1",
+    "quote": "sa navršenih 53 godina života"
+   }
+  }
+ ],
+ "features": [],
+ "outcome": {
+  "kind": "enum",
+  "type": "Allowance",
+  "doc": "whether the allowance can be had or ends",
+  "values": [
+   {
+    "ctor": "ostvaruje",
+    "label": "može ostvariti"
+   },
+   {
+    "ctor": "prestaje",
+    "label": "prestaje"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "cite": "čl. 36 st. 1",
+   "norm": "canton-zapadnohercegovacki/zakon-o-dopunskim-pravima-branitelja-i-clanova-njihovih-obitelji#cl-36-1",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "godine",
+     53
+    ]
+   ],
+   "out": "ostvaruje",
+   "evidence": "Pravo na novčanu egzistencijalnu naknadu može ostvariti razvojačeni branitelj sa navršenih 53 godina života"
+  },
+  {
+   "cite": "čl. 41 st. 1 tač. g",
+   "norm": "canton-zapadnohercegovacki/zakon-o-dopunskim-pravima-branitelja-i-clanova-njihovih-obitelji#cl-41-1-tg",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "godine",
+     57
+    ]
+   ],
+   "out": "prestaje",
+   "evidence": "sa navršenih 57 godina života,"
+  }
+ ],
+ "readings": [
+  "Čl. 36 st. 1 speaks of entry and names no upper age; čl. 41 st. 1 g) speaks of the end. Read together the allowance runs from 53 to 57. An overlap from 57 on is expected and has to be reread."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": [],
+ "no_domain_why": "the law states no domain of ages; under 53 the law plainly gives nothing"
+}

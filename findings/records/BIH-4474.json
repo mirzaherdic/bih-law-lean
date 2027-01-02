@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4474",
+  "title": "Paid maternity leave after a stillbirth or the death of the child, Zapadnohercegovački kanton: at most 45 days (Zakon o zaštiti obitelji s djecom čl. 24) vs as long as the doctor finds necessary and at least 45 days (FBiH Zakon o radu čl. 66)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 22/22, 14/23, 2/25",
+      "article": "čl. 24",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "quote": "ima pravo produžiti porodiljni dopust za onoliko vremena koliko je, prema nalazu ovlaštenog liječnika, potrebno … a najviše 45 dana od poroda odnosno od smrti djeteta, za koje vrijeme ostvaruje naknadu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 66",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "ima pravo da produži porođajno odsustvo za onoliko vremena koliko je, prema nalazu ovlaštenog ljekara, potrebno … a najmanje 45 dana od porođaja odnosno od smrti djeteta, za koje vrijeme joj pripadaju sva prava po osnovu porođajnog odsustva."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Naputak o postupku ostvarivanja prava iz Zakona o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 24/22, 16/23",
+      "article": "čl. 14 st. 2",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "quote": "pravo prestaje sukladno nalazu ovlaštenog liječnika, a najviše 45 dana od dana poroda, odnosno smrti djeteta."
+    }
+  ],
+  "explanation": "Who: an employed mother whose child is stillborn or dies during the leave, her employer and the centre for social work. The two articles are worded alike but for one word: the federal law sets 45 days as the least, the cantonal law as the most. Witness: the doctor finds that she needs 70 days. Under the federal law the leave, with every right that goes with it, lasts 70 days; under the cantonal law leave and pay compensation end on day 45. The other way round, a finding of 30 days gives 45 under the federal law and 30 under the cantonal. Exactly 45 days keeps both. Doubts: (1) čl. 1 of the federal law gives way where 'drugim zakonom' says otherwise; whether a cantonal special law is such a law is open (docs/method/conflicts.md, 'Cantonal laws beside a federal law'); (2) čl. 68 st. 1 leaves the compensation to a 'posebni zakon', which may save the cantonal limit as to money, but not as to the leave, which čl. 24 limits too. The canton's own labour law (čl. 66) has 'najmanje' as well, but gives way to other laws by its čl. 1. The word 'najviše' may be a slip; the Naputak repeats it in čl. 11, 13 and 14. Text: the cantonal law of 22/22 with 14/23 and 2/25 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md).",
+  "found_in": "MH-3311",
+  "found_at": "2027-01-02"
+}

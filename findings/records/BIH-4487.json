@@ -1,0 +1,67 @@
+{
+  "id": "BIH-4487",
+  "title": "Municipality that does not give veterans priority in hiring or the fee subsidies, Zapadnohercegovački kanton: the legal person is fined 500–5.000 KM (Zakon o dopunskim pravima branitelja čl. 53) vs a municipality or canton cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branitelja i članova njihovih obitelji",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/20, 17/20, 9/22, 22/22",
+      "article": "čl. 53",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "quote": "Novčanom kaznom u iznosu od 500,00 do 5000,00 KM kaznit će se za prekršaj pravna osoba ako na način propisan ovim Zakonom ne osigura prava:"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branitelja i članova njihovih obitelji",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/20, 17/20, 9/22, 22/22",
+      "article": "čl. 32 st. 2",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "quote": "jedinice lokalne samouprave kao i sve pravne osobe čiji je utemeljitelj Županija, jedinica lokalne samouprave"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branitelja i članova njihovih obitelji",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/20, 17/20, 9/22, 22/22",
+      "article": "čl. 32 st. 5",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "quote": "Pravne osobe iz stavka (2) ovog članka imaju kontinuiranu obvezu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "article": "čl. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "quote": "Jedinica lokalne samouprave ima svojstvo pravnog lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Čl. 53 fines the legal person that does not secure the rights of the law, among them the other rights of čl. 30 with priority in employment (item e). Witness: a municipality culpably hires without the priority that čl. 32 st. 2 orders it to secure. A municipality is a legal person (Zakon o principima lokalne samouprave čl. 6): the cantonal law says it shall be fined, the federal law that it cannot be liable. The counterpart of BIH-4343; shape of BIH-2823. Priority: two legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Main doubt, as in BIH-2823: 'pravna osoba' is a general word and may leave out those who cannot be liable, as the law has other addressees. For the conflict: čl. 32 st. 5 calls all those listed in st. 2, the municipalities among them, 'pravne osobe'. The amounts of čl. 53 and 54 lie within čl. 22 st. 4 and 5 of the federal law; the fine of the responsible person is not affected. Text: the cantonal law of 3/20 with 17/20, 9/22 and 22/22 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md).",
+  "found_in": "MH-3311",
+  "found_at": "2027-01-02"
+}

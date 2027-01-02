@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4475",
+  "title": "Unemployed mother who, like the child's father, has lived in Zapadnohercegovački kanton for less than a year at the birth: no monthly support (Zakon o zaštiti obitelji s djecom čl. 30 st. 4) vs a right of every mother without employment who has residence in the Federation (FBiH law on support to families with children čl. 9, 17, 18)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 22/22, 14/23, 2/25",
+      "article": "čl. 30 st. 4",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "quote": "Novčanu potporu iz stavka (1) ovoga članka može ostvariti žena-majka ako ona i otac djeteta imaju prebivalište u Županiji najmanje godinu dana prije rođenja djeteta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 17 st. 1",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Pravo na novčanu pomoć nezaposlenoj porodilji, u smislu ovoga zakona, ostvaruje porodilja koja nije u radnom odnosu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 18",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "može ostvariti pravo na novčanu pomoć ukoliko je prijavljen na evidenciji nadležne službe za zapošljavanje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 9 st. 1",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Prava iz ovog zakona pod uslovima utvrđenim ovim zakonom ostvaruje lice koje je državljanin Bosne i Hercegovine i koje ima prebivalište na teritoriji Federacije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 10 st. 2",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Prava iz stava (1) ovoga člana ostvaruju se pod uslovima, na način i po postupku utvrđenim ovim zakonom."
+    }
+  ],
+  "explanation": "Who: a citizen registered as unemployed who moved with the father to the canton from another canton six months before the birth. The federal law gives her the aid, paid from the cantonal budget (čl. 29 st. 2), under its own conditions, none about the length of residence; the centre where she lives decides (čl. 22 st. 2). The cantonal law refuses the support, which is the same right under another name: the amount is tied to the same 55 % of the lowest wage (cantonal čl. 31 st. 2, federal čl. 19), and čl. 4 st. 5 rules out having it twice. The exceptions do not help her: čl. 30 st. 5 is for single mothers and frees only from proof of the father's residence, st. 6 asks a year of the father. Čl. 1 st. 2 sends to the federal law only for what the cantonal law does not regulate. The canton may add rights (federal čl. 10 st. 3), not conditions: čl. 10 st. 2 has the two federal rights exercised under the federal law's conditions, and čl. 45 orders the cantons to align. Shape of BIH-2125. Doubts: čl. 22 st. 2 has the body decide 'u skladu s ovim zakonom i kantonalnim propisima', which could be read to let in cantonal conditions; and a centre could grant the federal aid beside the cantonal refusal if the two were separate rights. Text: the cantonal law of 22/22 with 14/23 and 2/25 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md).",
+  "found_in": "MH-3311",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,250 @@
+{
+ "issue": "MH-3311",
+ "kind": "sweep",
+ "title": "West Herzegovina Canton acts on families with children and its veterans' law, within themselves, against each other and against the federal laws they meet",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-zastiti-obitelji-s-djecom",
+   "fingerprint": "ef02ae71bf2f79fd5ca08777aa24208731c73a1d4d3aaf9db530f08f085be8e3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/naputak-o-postupku-ostvarivanja-prava-iz-zakona-o-zastiti-obitelji-s-djecom",
+   "fingerprint": "8fa3aa8328e09f2fec24656b8c391aa46be5286a6bc58ecbd67f28c6e8ae56e1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-dopunskim-pravima-branitelja-i-clanova-njihovih-obitelji",
+   "fingerprint": "51b629b8152abdd0b78fc0894e653675f0af776ce7f518c5a8f9c36b62889c42",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-visine-dodatka-za-trece-i-svako-sljedece-dijete-u-obitelji-3-25",
+   "fingerprint": "5927f96667f9a130a27f2b1492a7b279259a3a355c9e2392094965b2b391af84",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-visine-novcane-potpore-zeni-majci-koja-nije-u-radnom-odnosu-3-25",
+   "fingerprint": "10cfbc244936df184f79544ee01125aeea6707a6a2a50042e827492c7d3b3059",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-visine-jednokratne-novcane-potpore-za-opremu-novorodjenog-djeteta-12-23",
+   "fingerprint": "8307b27aa26798cdf28061debe84cfd0b3ed1ce97532c9816dbf461afe6141d4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "all articles of the six acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3311-zzh-families-veterans.md"
+    ],
+    "note": "The six acts read whole, each alone, the law against its Naputak and decisions, and all against the federal articles listed in the leads file; dropped pairs with reasons are there. The floor of čl. 16 st. 2 against the decision for January 2025 could not be decided: the wage decision and the earlier wording are not in the corpus.",
+    "findings": [
+     "BIH-4474",
+     "BIH-4475",
+     "BIH-4476",
+     "BIH-4477",
+     "BIH-4478",
+     "BIH-4479",
+     "BIH-4480",
+     "BIH-4481",
+     "BIH-4482",
+     "BIH-4483",
+     "BIH-4484",
+     "BIH-4485",
+     "BIH-4486",
+     "BIH-4487"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "families law čl. 20 st. 2, 26 st. 2, 39 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3311-zzh-families-veterans.md",
+     "scripts/discovery/schedules/zzh-obitelj-39-promjena.json",
+     "BihLaw/Discovery/ZzhObitelj39Promjena.lean"
+    ],
+    "note": "The right a change ends against the day it counts from: fresh Lean search, two overlaps with the general rule, both settled by the narrower one; no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zzh-obitelj-39-promjena"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-zastiti-obitelji-s-djecom"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "families law čl. 9, 15, 17, 20 st. 1; Naputak čl. 5, 6, 13, 16, 20; veterans' law čl. 3, 5, 8, 18, 22, 32, 41"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3311-zzh-families-veterans.md"
+    ],
+    "note": "The other lists give documents, conditions that all have to be met or an order of precedence; compared with the federal lists by reading."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "veterans' law čl. 36 st. 1, 41 st. 1 g"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3311-zzh-families-veterans.md",
+     "scripts/discovery/schedules/zzh-branitelji-41-dob.json",
+     "BihLaw/Discovery/ZzhBranitelji41Dob.lean"
+    ],
+    "note": "Ages 53 and 57: fresh Lean search, an overlap from 57 on, settled by the narrower rule and dropped on rereading: čl. 36 is entry and čl. 41 the end of the allowance.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zzh-branitelji-41-dob"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-dopunskim-pravima-branitelja-i-clanova-njihovih-obitelji"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "families law čl. 16 st. 2, 22, 31 st. 2; decisions of 3/25 čl. 2; veterans' law čl. 36, 41 st. 1 f"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3311-zzh-families-veterans.md"
+    ],
+    "note": "Shares of the lowest wage, the average pay and the lowest pension are computed thresholds that no schedule holds; compared by reading."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "families law čl. 13, 15, 18, 25, 28, 30, 33, 39, 50 to 52; Naputak čl. 13, 16, 20; veterans' law čl. 22, 40, 51 to 54; decision of 12/23"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3311-zzh-families-veterans.md"
+    ],
+    "note": "The other numbers are single deadlines, fines or periods of residence without a second band in the same act."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "all articles of the six acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3311-zzh-families-veterans.md"
+    ],
+    "note": "Every joined condition and reference read; the wrong references (Naputak čl. 6 st. 5, 8 st. 1 c) are mechanical and leave the rules with cases.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "all articles of the six acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3311-zzh-families-veterans.md"
+    ],
+    "note": "Every duty read with its time limit and the document it asks for, among them the death-register extract for a stillborn child, which exists. The proof of a year of residence is recorded as a conflict of the Naputak with the law.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "all articles of the six acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3311-zzh-families-veterans.md"
+    ],
+    "note": "definitions.py finds one definition (veterans' law čl. 35), no circle and no second definition; the definitions it does not recognise (families law čl. 2, 6 to 8; veterans' law čl. 2 to 11) were read.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-zastiti-obitelji-s-djecom corpus/canton-zapadnohercegovacki/naputak-o-postupku-ostvarivanja-prava-iz-zakona-o-zastiti-obitelji-s-djecom corpus/canton-zapadnohercegovacki/zakon-o-dopunskim-pravima-branitelja-i-clanova-njihovih-obitelji corpus/canton-zapadnohercegovacki/odluka-o-utvrdjivanju-visine-dodatka-za-trece-i-svako-sljedece-dijete-u-obitelji-3-25 corpus/canton-zapadnohercegovacki/odluka-o-utvrdjivanju-visine-novcane-potpore-zeni-majci-koja-nije-u-radnom-odnosu-3-25 corpus/canton-zapadnohercegovacki/odluka-o-utvrdjivanju-visine-jednokratne-novcane-potpore-za-opremu-novorodjenog-djeteta-12-23"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "all articles of the six acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3311-zzh-families-veterans.md"
+    ],
+    "note": "Domains the laws state read for a case without a rule: late requests, a father whose right arises later, the spouse's income, a veteran of 57 without a year of registration. Each has a rule, a federal one by čl. 1 st. 2 of the families law, or is left to the canton's choice.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "all articles of the six acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3311-zzh-families-veterans.md"
+    ],
+    "note": "Entry into force, dates of application and transitional articles read: the replaced decisions of 24/22 and the earlier Naputak end when the new ones apply. The one overlap, January 2025, is under semantic.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "all articles of the six acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3311-zzh-families-veterans.md"
+    ],
+    "note": "No set of three or more duties on one addressee that could fail only together.",
+    "whole_act": true
+   }
+  ]
+ }
+}

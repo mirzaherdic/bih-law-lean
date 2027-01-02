@@ -1,0 +1,127 @@
+{
+ "act_dir": "canton-zapadnohercegovacki/zakon-o-zastiti-obitelji-s-djecom",
+ "act": "Zakon o zaštiti obitelji s djecom",
+ "jurisdiction": "canton-zapadnohercegovacki",
+ "canton_name": "Zapadnohercegovački",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Zapadnohercegovačke 22/22, 14/23, 2/25",
+ "version": "Narodne novine Županije Zapadnohercegovačke 22/22, 14/23, 2/25, as read in corpus/",
+ "id": "zzh-obitelj-39-promjena",
+ "module": "ZzhObitelj39Promjena",
+ "title": "ŽZH families law čl. 20 st. 2, 26 st. 2, 39 st. 2: from when a change that ends a right counts",
+ "situation": {
+  "name": "Case",
+  "doc": "A change that ends a right under the law, by the right it ends."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "pravo",
+   "kind": "enum",
+   "type": "Right",
+   "name": "pravo",
+   "evidence": {
+    "article": "čl. 39 st. 2",
+    "quote": "Sve promjene koje su od utjecaja na ostvarivanje prava po ovom Zakonu"
+   },
+   "values": [
+    {
+     "ctor": "naknada",
+     "label": "prava na naknadu plaće",
+     "evidence": {
+      "article": "čl. 26 st. 2",
+      "quote": "nadležno tijelo donosi rješenje o prestanku prava na naknadu plaće s danom nastupanja novih okolnosti"
+     }
+    },
+    {
+     "ctor": "dodatak",
+     "label": "prava na dodatak za treće i svako sljedeće dijete u obitelji",
+     "evidence": {
+      "article": "čl. 20 st. 2",
+      "quote": "Korisniku prava na dodatak za treće i svako sljedeće dijete u obitelji pravo prestaje na zadnji dan mjeseca u kojem je nastupila okolnost"
+     }
+    },
+    {
+     "ctor": "drugo",
+     "label": "prava po ovom Zakonu",
+     "evidence": {
+      "article": "čl. 39 st. 2",
+      "quote": "na ostvarivanje prava po ovom Zakonu"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "FromWhen",
+  "doc": "the day from which the change counts",
+  "values": [
+   {
+    "ctor": "dan",
+    "label": "s danom nastupanja novih okolnosti"
+   },
+   {
+    "ctor": "zadnji",
+    "label": "zadnji dan mjeseca"
+   },
+   {
+    "ctor": "naredni",
+    "label": "od prvog dana narednog mjeseca"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every change that affects a right under the law",
+  "evidence": {
+   "article": "čl. 39 st. 2",
+   "quote": "Sve promjene koje su od utjecaja na ostvarivanje prava po ovom Zakonu"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 39 st. 2",
+   "norm": "canton-zapadnohercegovacki/zakon-o-zastiti-obitelji-s-djecom#cl-39-2",
+   "given": [],
+   "when": [],
+   "out": "naredni",
+   "evidence": "Sve promjene koje su od utjecaja na ostvarivanje prava po ovom Zakonu uzimaju se u obzir od prvog dana narednog mjeseca po njihovom nastupanju."
+  },
+  {
+   "cite": "čl. 26 st. 2",
+   "norm": "canton-zapadnohercegovacki/zakon-o-zastiti-obitelji-s-djecom#cl-26-2",
+   "given": [
+    [
+     "pravo",
+     "naknada",
+     "prava na naknadu plaće"
+    ]
+   ],
+   "when": [],
+   "out": "dan",
+   "evidence": "nadležno tijelo donosi rješenje o prestanku prava na naknadu plaće s danom nastupanja novih okolnosti"
+  },
+  {
+   "cite": "čl. 20 st. 2",
+   "norm": "canton-zapadnohercegovacki/zakon-o-zastiti-obitelji-s-djecom#cl-20-2",
+   "given": [
+    [
+     "pravo",
+     "dodatak",
+     "prava na dodatak za treće i svako sljedeće dijete u obitelji"
+    ]
+   ],
+   "when": [],
+   "out": "zadnji",
+   "evidence": "Korisniku prava na dodatak za treće i svako sljedeće dijete u obitelji pravo prestaje na zadnji dan mjeseca u kojem je nastupila okolnost"
+  }
+ ],
+ "readings": [
+  "Čl. 20 st. 2 and 26 st. 2 each govern one right, čl. 39 st. 2 every right: both pairs are settled by specialis. The end of the last day of a month and the first day of the next are in fact the same moment.",
+  "One right at a time: 'naknada plaće' and 'dodatak' are two rights (čl. 9 tač. b, c), and a person who loses both has each ended by its own rule. 'drugo' is any other right under the law."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

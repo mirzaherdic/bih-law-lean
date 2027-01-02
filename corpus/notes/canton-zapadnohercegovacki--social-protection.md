@@ -33,7 +33,7 @@ Acts: `canton-zapadnohercegovacki/zakon-o-zastiti-obitelji-s-djecom` (the law),
 - **References wrong as printed**, named in the norms' conditions or action: Naputak čl. 6 st. (5) cites 'stavka (1) točke c)' (meant: st. (2) c));
   Naputak čl. 8 st. (1) c) cites the exceptions of čl. 5 'stavak (3) ili (4)', which 16/23 moved to st. (4) and (5) when it inserted st. (3);
   veterans' law čl. 3 a) and čl. 6 st. (1) cite st. (1) of čl. 3, which numbers no paragraph.
-- **The Naputak and the law differ** (leads for the search MH-3311, not judged here): Naputak čl. 13 st. (3) f) asks an employed mother for proof of
+- **The Naputak and the law differ** (searched in MH-3311: BIH-4477, 4478; the third was dropped, `documentation/leads/mh-3311-zzh-families-veterans.md`): Naputak čl. 13 st. (3) f) asks an employed mother for proof of
   one year of residence of hers or of the father, and the law's čl. 21 sets only nine months of service (čl. 4 st. (1) asks for residence, without a
   period); Naputak čl. 16 st. (2) b) counts the year of residence back from the opening of the maternity leave, the law's čl. 30 st. (4) from the birth;
   Naputak čl. 18 st. (3) ends the support of a mother not employed when the child is placed in care, a ground the law does not have.

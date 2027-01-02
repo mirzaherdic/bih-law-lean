@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4476",
+  "title": "Month from which an unemployed mother in Zapadnohercegovački kanton who applies in the second month after the birth has the support: the month of the request (Zakon o zaštiti obitelji s djecom čl. 30 st. 2) vs the day of birth when the request is made within 60 days (FBiH law on support to families with children čl. 20 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 22/22, 14/23, 2/25",
+      "article": "čl. 30 st. 2",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "quote": "Pravo na isplatu novčane potpore iz stavka (1) ovoga članka teče od prvoga u tekućem mjesecu u kojem je podnesen zahtjev."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 20 st. 1",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "pravo na novčanu pomoć će se priznati od dana rođenja djeteta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 20 st. 3",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Ukoliko se zahtjev iz stava (1) ovoga člana podnese po isteku roka od 60 dana od dana rođenja djeteta, pravo na novčanu pomoć će se priznati od prvog dana u mjesecu u kojemu je zahtjev podnesen."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 20 st. 4",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Novčana pomoć nezaposlenoj porodilji traje dok postoje uslovi za ostvarivanje prava, a najduže 12 mjeseci od dana rođenja djeteta."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 22/22, 14/23, 2/25",
+      "article": "čl. 30 st. 1",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "quote": "pripada novčana potpora u trajanju od 12 mjeseci"
+    }
+  ],
+  "explanation": "Who: the centre for social work. Witness: a child born on 10 March, the request on 5 May, within the 60 days of both laws. The federal law recognises the right from 10 March and for 12 months from the birth at most; the cantonal law starts it on 1 May. The federal law knows the start with the month of the request only for late requests (čl. 20 st. 3). If the mother finds work in the meantime, the months before the request are lost for good; if she does not, the 12 months of the cantonal law (čl. 30 st. 1) run past the federal end. Both norms are about one right (see the candidate on the year of residence, same issue). The Naputak repeats the cantonal rule (čl. 21 st. 7). Nothing collides when the request is made in the month of birth, apart from the days before the birth. Doubts: čl. 22 st. 2 of the federal law mentions 'kantonalnim propisima', and the cantonal rule may be read as one on payment ('pravo na isplatu') of a supplementary right, čl. 10 st. 3. Text: the cantonal law of 22/22 with 14/23 and 2/25 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md).",
+  "found_in": "MH-3311",
+  "found_at": "2027-01-02"
+}

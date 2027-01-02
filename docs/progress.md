@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3311 · Searched the West Herzegovina acts on families with children and its veterans' law: 14 candidates (BIH-4474 to 4487), two discovery schedules, four certify batches filed; the supplement for January 2025 left open for want of texts.
 - 2027-01-02 · MH-3303 · Kanton 10: ingested the law on supplementary rights of veterans (11/06), the decree on the existential allowance (5/21 with 6/23 and 9/24) and three rulebooks of the veterans' administration in force (housing with the 2026 amendment, aid in case of death, one-off aid); five acts, 185 articles.
 - 2027-01-02 · MH-3365 · Extracted čl. 1 to 38 of the RS law on infectious diseases (90/17 to 63/22): 385 norms, every paragraph and list item covered, `norms_partial` set; čl. 39 to 67 stay with MH-3369, the candidate search with MH-3370.
 - 2027-01-02 · MH-3342 · Ingested four FBiH bylaws on blood: quality and safety (78/11, 75 articles), special technical requirements (78/11 with 79/14, 23), tracking and adverse events (78/11, 18), education of nurses (29/11, 16; its amendment 99/21 was not found). Annexes transcribed from pictures. Lint: 0 errors.

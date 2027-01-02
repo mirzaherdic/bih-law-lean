@@ -1,0 +1,85 @@
+{
+  "id": "BIH-4479",
+  "title": "Requests for family benefits in Zapadnohercegovački kanton: the applicant must enclose birth certificates and certificates of residence, insurance and paid contributions (Naputak čl. 5 st. 2, 6 st. 2, 13 st. 3, 16 st. 2) vs parties may not be required to obtain public documents on facts in official records, which the body obtains ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, Zakon o matičnim knjigama čl. 6 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Naputak o postupku ostvarivanja prava iz Zakona o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 24/22, 16/23",
+      "article": "čl. 5 st. 2 tač. a",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "quote": "izvod iz matične knjige rođenih za dijete za koje se podnosi zahtjev"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Naputak o postupku ostvarivanja prava iz Zakona o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 24/22, 16/23",
+      "article": "čl. 5 st. 2 tač. c",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "quote": "dokaz o prebivalištu na području Županije najmanje tri godine za roditelje djeteta … (uvjerenja o kretanju iz MUP-a)"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Naputak o postupku ostvarivanja prava iz Zakona o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 24/22, 16/23",
+      "article": "čl. 6 st. 2 tač. a",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "quote": "potvrde o prebivalištu na istoj adresi za sve članove obitelji iz MUP-a"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Naputak o postupku ostvarivanja prava iz Zakona o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 24/22, 16/23",
+      "article": "čl. 13 st. 3 tač. d",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "quote": "uvjerenje porezne uprave o uplaćenim doprinosima za razdoblje devet mjeseci prije otvaranja porodiljnog dopusta,"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Naputak o postupku ostvarivanja prava iz Zakona o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 24/22, 16/23",
+      "article": "čl. 16 st. 2 tač. c",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "quote": "izvod iz matične knjige rođenih za dijete,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14, 96/16 (presuda Ustavnog suda FBiH U-8/16)",
+      "article": "čl. 6 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "dužni su dokaz o tim činjenicama i podacima pribaviti po službenoj dužnosti"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o zaštiti obitelji s djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 22/22, 14/23, 2/25",
+      "article": "čl. 38",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "quote": "U postupku za ostvarivanje prava po ovom Zakonu primjenjuju se odredbe Zakona koji uređuje upravni postupak u Federaciji Bosne i Hercegovine."
+    }
+  ],
+  "explanation": "Who: the centre for social work, which decides in administrative matters as an institution with public powers (Zakon o upravnom postupku čl. 1 st. 3), and every applicant. The Naputak lists what 'se prilaže' to the request or what the beneficiary 'je dužan dostaviti': extracts from the register of births, certificates of residence of the Ministry of the Interior, a certificate of the tax authority, in the original or a certified copy (čl. 3 st. 1). Each concerns facts of which an administrative body keeps an official record. The federal procedure law, which the cantonal law itself applies (čl. 38), forbids asking the party for them and has the body obtain them. The rule is of 61/22 (2022). Shape of BIH-1191, 1941, 2315, certified. Priority: the Naputak is a cantonal bylaw and the procedure law a federal law; no clause settles the pair. Items that are no public document on a recorded fact (bank certificate, employment contract, employer's certificate) are not affected, nor the certificates the centre issues itself. Doubt: a party who encloses such a document of their own accord breaks nothing; the conflict is in the duty to do so. Text: law 22/22 (14/23, 2/25) and Naputak 24/22 (16/23), amendments applied in the corpus, no official consolidated texts. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md).",
+  "found_in": "MH-3311",
+  "found_at": "2027-01-02"
+}

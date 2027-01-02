@@ -281824,6 +281824,256 @@
       ]
     }
   },
+  "zzh-obitelj-39-promjena": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [],
+              "čl. 39 st. 2",
+              "čl. 26 st. 2"
+            ],
+            [
+              [],
+              "čl. 26 st. 2",
+              "čl. 39 st. 2"
+            ]
+          ]
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [],
+              "čl. 39 st. 2",
+              "čl. 20 st. 2"
+            ],
+            [
+              [],
+              "čl. 20 st. 2",
+              "čl. 39 st. 2"
+            ]
+          ]
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c39_2": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          }
+        ],
+        "c26_2": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c20_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ]
+      },
+      "incl": {
+        "c39_2 c26_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          }
+        ],
+        "c39_2 c20_2": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          }
+        ],
+        "c26_2 c39_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c26_2 c20_2": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c20_2 c39_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c20_2 c26_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "zzh-branitelji-41-dob": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                57
+              ],
+              "čl. 36 st. 1",
+              "čl. 41 st. 1 tač. g"
+            ],
+            [
+              [
+                57
+              ],
+              "čl. 41 st. 1 tač. g",
+              "čl. 36 st. 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c36_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                53
+              ]
+            ]
+          }
+        ],
+        "c41_1_g": [
+          {
+            "result": "found",
+            "points": [
+              [
+                57
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c36_1 c41_1_g": [
+          {
+            "result": "found",
+            "points": [
+              [
+                53
+              ]
+            ]
+          }
+        ],
+        "c41_1_g c36_1": [
+          {
+            "result": "none"
+          }
+        ]
+      }
+    }
+  },
   "zzh-mo-12-rok": {
     "text": {
       "overlaps": [
