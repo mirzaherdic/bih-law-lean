@@ -71,6 +71,9 @@ Decided in MH-2460 on the labour laws of two cantons:
   **The same the other way round** (a federal law has the municipal body set the working hours of restaurants, a cantonal law lets it add two hours to 24.00; MH-2077, BIH-2990, rejected): who decides is the federal rule, how far the
   cantonal one, and a decision within the limit keeps both. An inference: prove the free choice as a control. Look whether the limit leaves the body something to decide, and for words on a free choice ('samostalno', 'slobodno').
 
+- **So too a cantonal limit on a price that the federal law has the founder set** (36/99 čl. 45 st. 1, Kanton 10 čl. 212; MH-3758, BIH-4416, rejected): who sets it, not how high. An inference: the same control. It does not reach a cantonal rule
+  that gives the setting to somebody else (BIH-4292).
+- **A cantonal takeover 'bez naknade' against 'uz naknadu, u skladu sa zakonom'** (FBiH Zakon o stvarnim pravima čl. 20; MH-3758, BIH-4417, proved once): whether a law may leave the compensation out is open. Look at čl. 8 st. 4 and 5. Prove both.
 - **Who sets the price of an institution** (36/99 čl. 45 st. 1 'osnivač', against a canton's 'sama ustanova' for day care; MH-3738, BIH-4292, proved once; the same article in BIH-4416): whether the price is part of the 'rad' that čl. 49 st. 1 leaves to
   the canton, and whether čl. 45 covers institutions without placement, is open. Prove each as a control; the finding stays a `candidate`.
 - **Articles an amendment puts into a range another article names ('100. do 103.')** (Unsko-sanski kanton čl. 101b, 107; MH-3738, BIH-4289, proved once): one act, so the later date does not decide. The old range, the inserted article as a complete rule of its

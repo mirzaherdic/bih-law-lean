@@ -3,7 +3,7 @@
   "title": "Price of a place in a home not founded by Kanton 10 for a resident placed by the centre: not above the price set for the canton's own homes (Zakon o socijalnoj skrbi čl. 212) vs set by the founder of the institution (FBiH Zakon o osnovama socijalne zaštite čl. 45 st. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,6 @@
   ],
   "explanation": "Witness: an association runs a home with a price of 1.500 KM; the ministry's price for the canton's homes is 1.200 KM; the centre places a person by decision, and the home may not refuse while it has room (čl. 95 st. 2, 3). Under the federal law the founder fixes the price, with no limit named; under čl. 212 the home may not charge more than 1.200 KM for this resident. Čl. 211 repeats the founder's power for other residents. Doubts: (1) federal čl. 45 st. 1 may only say who sets the price, not that it is free of limits, and čl. 49 st. 1 leaves the work of institutions to the canton; then nothing collides; (2) where the canton has no home of its own there is no price of čl. 210 and the limit has no content; whether it has one was not checked. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e), čl. III.4 j)) and the canton regulates 'u skladu sa ustavom i ovim zakonom' (federal law čl. 8), which names the norm to apply but does not settle a pair of two legal orders. Cantonal čl. 243 promises alignment with the federal law of 1999; 6/23 did not change this rule. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
   "found_in": "MH-3305",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "No collision, proved in Lean (MH-3758): BihLaw.Findings.Bih4416.not_genuine. Federal čl. 45 st. 1 says who sets the price of an institution's service (the founder) and nothing on its height; cantonal čl. 212 limits the height for one group of residents, those placed by the centre's decision, and leaves the setting to the founder. A founder who sets the ministry's price of čl. 210, or a lower one, honours both (compatible). The cantonal law itself uses the verb so: čl. 211 repeats the founder's power in the words of the federal law, and čl. 212 stands beside it as a limit. This is an inference: 'utvrđuje' carries no words on a free choice, and a power is used within the laws; BIH-4456 was decided alike. Control, the reading not taken: if čl. 45 st. 1 let the founder set any price, the canton would forbid what the federal law allows (conflict_if_free_choice). Without a price of čl. 210 the limit has no content (no_limit_without_price)."
 }

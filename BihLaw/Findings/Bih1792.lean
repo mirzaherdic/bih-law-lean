@@ -137,6 +137,8 @@ inductive Post where
   | socialCareBoard
   /-- No post sought: supplementary rights of a war invalid (BIH-4399). -/
   | veteransRights
+  /-- Counselling, help and care provided independently as a profession, with a ministry's approval (BIH-4418). -/
+  | independentSocialCare
   deriving Repr, DecidableEq
 
 /-- A person once convicted, by a final judgment under the criminal law of the Federation, who seeks a post. -/

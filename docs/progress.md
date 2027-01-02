@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3758 · BIH-4417 to 4420 (Kanton 10 social protection law: takeover of a closed home, convicted and charged providers of care, dismissal of a centre's director) proved once, other readings as controls; BIH-4416 (limit on the price of a place) rejected: who sets a price, not how high
 - 2027-01-02 · MH-3790 · West Herzegovina social protection law: BIH-4468 (foreigners in need) and BIH-4471 (notice before discharge) proved once, with controls; BIH-4467 (payments abroad) rejected with a proof that the rule has cases.
 - 2027-01-02 · MH-3737 · BIH-4285, 4286, 4287 and 4288 (Unsko-sanski kanton, who is excluded from social protection) proved once; BIH-4293 (fine for a full institution) rejected as BIH-3994
 - 2027-01-02 · MH-3774 · Civilian victims of war, Srednjobosanski kanton: BIH-4357, 4358, 4361 and 4363 proved once, BIH-4362 rejected (the cantonal law lets in federal funds)
