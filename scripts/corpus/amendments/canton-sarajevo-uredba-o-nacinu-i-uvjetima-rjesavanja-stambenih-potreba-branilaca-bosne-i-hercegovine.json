@@ -1,0 +1,99 @@
+[
+ {
+  "op": "replace",
+  "by": "13/26 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "old": "broj 31/22)",
+  "new": "broj 31/22, 8/24 i 13/25)",
+  "added": "broj 31/22, 8/24 i 13/25"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 2",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "stana u vlasništvo ili na korištenje i",
+  "new": "stana u vlasništvo i"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 3",
+  "article": "čl. 12",
+  "paragraph": 1,
+  "old": "a) Teška bolest podnosioca zahtjeva ili člana porodičnog domaćinstva.\nPod teškim bolestima u smislu ove uredbe smatraju se:\n1) akutna tuberkuloza,\n2) maligna oboljenja,\n3) endemska nefropatija,\n4) stanje poslije hirurškog zahvata srca,\n5) sva degenerativna oboljenja centralnog nervnog sistema,\n6) infarkt (srčani, moždani),\n7) oboljenje mišićnog sistema i paralize.\nSve ove bolesti boduju se pojedinačno sa 5 bodova.\n",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 4",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": "teško oboljeli branioci od oboljenja definisanih u članu 12. stav (1) tačka a) ove uredbe",
+  "new": "branioci"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 5",
+  "article": "čl. 18",
+  "field": "heading",
+  "old": "(Način dodjele sredstava)",
+  "new": "(Obrada zahtjeva i način dodjele sredstava)"
+ },
+ {
+  "op": "replace_article",
+  "by": "13/26 čl. 5",
+  "article": "čl. 18",
+  "expect": "(1) O dodjeli",
+  "paragraphs": [
+   "(1) Zahtjeve korisnika prava iz člana 4. i lica iz člana 22. ove uredbe obrađuje Komisija za obradu zahtjeva za dodjelu sredstava za rješavanje stambenih potreba (u daljnjem tekstu: Komisija za obradu zahtjeva).",
+   "(2) O dodjeli sredstava odlučuje Komisija za obradu zahtjeva, uzimajući u obzir broj bodova po kriterijima bodovanja i nalaz i mišljenje Komisije za procjenu oštećenja individualnih stambenih jedinica i kontrolu ugradnje građevinskog materijala (u daljnjem tekstu: Komisija za procjenu oštećenja stambenih jedinica).",
+   "(3) Dodjelu sredstava u vidu jednokratnih bespovratnih sredstava u građevinskom materijalu i jednokratnih bespovratnih sredstava za izvođenje građevinskih radova i pružanje građevinskih usluga, Komisija za obradu zahtjeva odobrava na osnovu prijedloga Komisije za procjenu oštećenja stambenih jedinica, a u skladu sa propisima i normativima za određenu vrstu građevinsko-zanatskih radova i građevinskog materijala, te projektnom dokumentacijom stambenog objekta koji je predmet saniranja.",
+   "(4) Ministar za boračka pitanja Kantona Sarajevo (u daljnjem tekstu: ministar) na prijedlog Komisije za obradu zahtjeva cijeneći opravdanost, hitnost i objektivnu potrebu za prioritetno rješavanje stambenog pitanja svakog pojedinačnog podnosioca zahtjeva, nalaza, mišljenja i prijedloga Komisije za procjenu oštećenja stambenih jedinica, za tešku egzistencijalnu, stambenu situaciju ili na drugi način ugrožene korisnike, može donijeti posebnu odluku za prioritetno rješavanje, bez obzira na broj bodova po kriterijima bodovanja."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "13/26 čl. 6",
+  "after": "čl. 18",
+  "article": {
+   "article": "čl. 18a",
+   "heading": "(Komisija za obradu zahtjeva)",
+   "paragraphs": [
+    "(1) Komisiju za obradu zahtjeva iz člana 18. stav (1) ove uredbe imenuje ministar.",
+    "(2) Komisija za obradu zahtjeva se sastoji od predsjednika, dva člana i sekretara i imenuje se za tekuću budžetsku godinu.",
+    "(3) Komisija za obradu zahtjeva obrađuje zaprimljene zahtjeve za dodjelu sredstava u vidu jednokratnih bespovratnih sredstava u građevinskom materijalu i jednokratnih bespovratnih sredstava za izvođenje građevinskih radova i pružanje građevinskih usluga i putem udruživanja sredstava za kupovinu stambene jedinice i utvrđuje ispunjavanje ili neispunjavanje uvjeta podnosioca zahtjeva za ostvarivanje ovog prava, boduje zahtjeve podnosioca koji ispunjavaju uvjete, te utvrđuje ispunjavanje uvjeta iz čl. 5., 7. i 8. ove uredbe.",
+    "(4) Komisija za obradu zahtjeva donosi poslovnik o radu kojim se uređuje administrativno tehnički način rada, način odlučivanja, kvorum i druga pitanja od značaja za rad."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "13/26 čl. 7",
+  "article": "čl. 19",
+  "expect": "(1) Komisiju iz",
+  "paragraphs": [
+   "(1) Komisiju za procjenu oštećenja stambenih jedinica imenuje ministar.",
+   "(2) Komisija za procjenu oštećenja stambenih jedinica se sastoji od predsjednika, tri člana od kojih jedan član obavezno mora biti stručno lice građevinske odnosno arhitektonske struke, a jedan član stručno lice geodetske struke te sekretara i imenuje se za tekuću budžetsku godinu.",
+   "(3) Komisija za procjenu oštećenja stambenih jedinica vrši posao procjene oštećenja stambenih objekata i utvrđuje potrebe za građevinskim materijalom u skladu sa propisima i normativima za određenu vrstu građevinsko-zanatskih radova i građevinskog materijala, te projektnom dokumentacijom stambenog objekta koji je predmet saniranja, a u cilju ostvarivanja funkcionalnog stanja stambenog objekta.",
+   "(4) U slučaju potrebe utvrđivanja potpunog činjeničnog stanja po zahtjevu za dodjelu stana u vlasništvo u smislu utvrđivanja ispunjavanja uvjeta rješavanja prvi put stambenog pitanja podnosioca zahtjeva, odnosno postojanja i uslovnosti objekta, na zahtjev službe koja obrađuje zahtjeve Komisija za procjenu oštećenja stambenih jedinica vrši obilazak predmetnih objekata o čemu sačinjava zapisnik sa eventualnim prilozima - fotografijama.",
+   "(5) Komisija za procjenu oštećenja stambenih jedinica donosi poslovnik o radu kojim se uređuje način rada, utvrđuje obim, vrstu i količinu građevinsko-zanatskih radova i vrstu i količinu građevinskog materijala u svrhu dovođenja stambene jedinice u funkcionalno stanje korisniku prava i druga pitanja od značaja za rad."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "13/26 čl. 8",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "expect": "(1) Za svaki vid",
+  "text": "(1) Komisija za obradu zahtjeva za svaki vid dodjele sredstava formira liste lica koja ispunjavaju uvjete sa zbirom bodova dobivenih po osnovu općih, posebnih i dopunskih kriterija i liste lica koja ne ispunjavaju uvjete za dodjelu sredstava."
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 9",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "pravilnikom iz člana 18. stav (2) ove uredbe",
+  "new": "propisima i normativima za određenu vrstu građevinsko-zanatskih radova i građevinskog materijala, te projektnom dokumentacijom stambenog objekta koji je predmet saniranja"
+ }
+]

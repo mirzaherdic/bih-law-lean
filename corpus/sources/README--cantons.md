@@ -193,3 +193,4 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Tuzlanski kanton: bylaws on social protection and veterans not yet in the corpus (MH-3282) | canton-tuzlanski--social-protection |
 | Zeničko-dobojski kanton: bylaws on veterans' rights, maternity pay, health insurance, funeral costs (MH-3285) | canton-zenicko-dobojski--social-protection |
 | By-laws on veterans of Hercegovačko-neretvanski kanton, part 1 (MH-3292) | canton-hercegovacko-neretvanski--social-protection |
+| Kanton Sarajevo: bylaws under the veterans' law (MH-3297) | canton-sarajevo--social-protection |

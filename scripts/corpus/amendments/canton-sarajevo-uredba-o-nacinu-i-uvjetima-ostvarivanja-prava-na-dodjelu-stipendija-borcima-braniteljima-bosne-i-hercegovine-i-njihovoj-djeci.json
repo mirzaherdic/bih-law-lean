@@ -1,0 +1,118 @@
+[
+ {
+  "op": "replace",
+  "by": "37/24 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 1,
+  "old": "broj 31/22)",
+  "new": "broj 31/22 i 8/24)",
+  "added": "8/24"
+ },
+ {
+  "op": "replace",
+  "by": "37/24 čl. 2 st. (1)",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "old": "c) za redovno školovanje na III ciklusu",
+  "new": "d) za redovno školovanje na III ciklusu"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "37/24 čl. 2 st. (2)",
+  "article": "čl. 6",
+  "paragraph": 2,
+  "expect": "(2) Raspodjela",
+  "text": "(2) Ukupan broj stipendija, kao i raspodjela sredstava za stipendije iz tač. a), b), c) i d) stava (1) ovog člana, u okviru ukupno predviđenih sredstava za stipendiranje u određenoj školskoj godini, može po potrebi biti i drugačija, u zavisnosti od broja prijavljenih kandidata za dodjelu stipendija za pojedine vrste školovanja, a o čemu, po prijedlogu Fonda \"IKRE\", konačnu odluku donosi ministar."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "37/24 čl. 2 st. (3)",
+  "article": "čl. 6",
+  "after": 2,
+  "text": "(3) Izuzetno u slučaju nemogućnosti osiguravanja dovoljno sredstava za stipendiranje predviđenog broja učenika i studenata iz stava (1) ovog člana sa iznosima propisanim u članu 11. ove uredbe za određenu školsku godinu, Vlada Kantona Sarajevo na prijedlog Ministarstva utvrđuje preliminarni manji broj stipendija po vrstama školovanja za tu školsku godinu."
+ },
+ {
+  "op": "replace",
+  "by": "37/24 čl. 3",
+  "article": "čl. 11",
+  "paragraph": 1,
+  "old": "100,00",
+  "new": "150,00"
+ },
+ {
+  "op": "replace",
+  "by": "37/24 čl. 4",
+  "article": "čl. 12",
+  "paragraph": 1,
+  "old": "c) apsolventima,",
+  "new": "c) apsolventima koji produžuju apsolventski staž još jednu godinu,"
+ },
+ {
+  "op": "replace",
+  "by": "38/25 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 1,
+  "old": "broj 31/22 i 8/24",
+  "new": "broj 31/22, 8/24 i 13/25",
+  "added": "broj 31/22, 8/24 i 13/25"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "38/25 čl. 2",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "expect": "(1) Prava po ovoj",
+  "text": "(1) Prava po ovoj uredbi mogu ostvariti lica iz člana 1. ove uredbe i njihova djeca pod uvjetom da se nalaze na redovnom školovanju i studiju u srednjoškolskim i visokoškolskim obrazovnim ustanovama u Kantonu Sarajevo (u daljnjem tekstu: Kanton) i da imaju prijavljeno prebivalište, odnosno boravište na području Kantona najmanje deset godina neprekidno do 01.01. one godine u kojoj se predaje zahtjev za ostvarivanje ovog prava i dalje neprekidno."
+ },
+ {
+  "op": "replace",
+  "by": "27/26 čl. 1 st. (1)",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "old": "d) za redovno školovanje na III ciklusu Bolonjskog sistema studiranja - 30 stipendija.",
+  "new": "d) za redovno školovanje na III ciklusu Bolonjskog sistema studija za svaku godinu studija po 10 stipendija."
+ },
+ {
+  "op": "replace",
+  "by": "27/26 čl. 1 st. (2)",
+  "article": "čl. 6",
+  "paragraph": 2,
+  "old": "pojedine vrste školovanja,",
+  "new": "pojedine vrste školovanja ili unutar njih,",
+  "added": "ili unutar njih"
+ },
+ {
+  "op": "replace",
+  "by": "27/26 čl. 2 st. (1)",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "old": "završne godine studija II ciklusa.",
+  "new": "završne godine studija II ciklusa, a za drugu i treću godinu III ciklusa dostavlja se potvrda o upisu na redovan studij tog ciklusa i vrši se bodovanje prema stavu (2) tač. b), c), d), e) i f) i stavom (3) ovog člana.",
+  "added": "a za drugu i treću godinu III ciklusa dostavlja se potvrda o upisu na redovan studij tog ciklusa i vrši se bodovanje prema stavu (2) tač. b), c), d), e) i f) i stavom (3) ovog člana."
+ },
+ {
+  "op": "replace",
+  "by": "27/26 čl. 2 st. (2)",
+  "article": "čl. 16",
+  "paragraph": 2,
+  "old": "\n8) za studente druge i treće godine III ciklusa Bolonjskog sistema studija prosječna ocjena prethodne godine studija III ciklusa zaokružena na jednu decimalu i pomnožena sa 10.",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "27/26 čl. 2 st. (3)",
+  "article": "čl. 16",
+  "paragraph": 2,
+  "old": "po alineji 13. tačka b) stav (2) ovog člana - 5 bodova",
+  "new": "po alineji 13. tačka b) stav (2) ovog člana - 10 bodova"
+ },
+ {
+  "op": "replace",
+  "by": "27/26 čl. 2 st. (4) i (5)",
+  "article": "čl. 16",
+  "paragraph": 2,
+  "old": "\ne) bodovi po ostalim osnovama:",
+  "new": "\ne) bodovi po osnovu plaćanja školarine za studente III ciklusa Bolonjskog sistema studija:\n1) student III ciklusa Bolonjskog sistema studija koji je oslobođen plaćanja školarine - 0 bodova;\n2) student III ciklusa Bolonjskog sistema studija koji je oslobođen plaćanja školarine 71-99% - 5 bodova;\n3) student III ciklusa Bolonjskog sistema studija koji je oslobođen plaćanja školarine 51-70% - 10 bodova;\n4) student III ciklusa Bolonjskog sistema studija koji je oslobođen plaćanja školarine 31-50% - 15 bodova;\n5) student III ciklusa Bolonjskog sistema studija koji je oslobođen plaćanja školarine do 30% - 20 bodova.\nf) bodovi po ostalim osnovama:",
+  "added": "e) bodovi po osnovu plaćanja školarine za studente III ciklusa Bolonjskog sistema studija: 1) student III ciklusa Bolonjskog sistema studija koji je oslobođen plaćanja školarine - 0 bodova; 2) student III ciklusa Bolonjskog sistema studija koji je oslobođen plaćanja školarine 71-99% - 5 bodova; 3) student III ciklusa Bolonjskog sistema studija koji je oslobođen plaćanja školarine 51-70% - 10 bodova; 4) student III ciklusa Bolonjskog sistema studija koji je oslobođen plaćanja školarine 31-50% - 15 bodova; 5) student III ciklusa Bolonjskog sistema studija koji je oslobođen plaćanja školarine do 30% - 20 bodova."
+ }
+]

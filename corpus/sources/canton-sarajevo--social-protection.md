@@ -22,6 +22,38 @@ Recipe: `scripts/corpus/ks_veterans.py`; edit lists `scripts/corpus/amendments/c
 
 **Found and left to follow-up issues** (MH-3297, MH-3298, MH-3299, in this order)
 
-- *Under the veterans' law* (`https://mbp.ks.gov.ba/propisi?page=0` to `2`): decrees on scholarships (41/22, 37/24, 38/25, 27/26), housing needs (43/22, 13/26), building land (51/22), sustainable return (2023, 2025); rulebooks on one-off aid (11/26 and its correction), spa treatment (11/26), flats in ownership, flats let (47/22), Aleja veterana (48/22), remaining working capacity; instructions on the subsistence allowance and personal assistance (33/22, 12/24), rent for land (45/22, 49/24), free transport (50/22), funerals (2022, 2024, 2025), employment (38/20, 28/21).
+- *Under the veterans' law*: see the section on MH-3297 below.
 - *Under the social protection law* (`https://mrsri.ks.gov.ba/propisi?page=2`, `5`, `6`, `7`): decrees on funeral costs (31/17, 1/22, 21/23, 28/23, 13/24, 16/26), heating (4/05 to 50/20; amounts 44/26), hot meals (10/17, 22/19, 19/22, 5/26), pocket money (29/14, 31/21), rent (9/20); rulebooks on supervision (31/24), founding institutions (24/10, 46/15, 9/16, 9/22), their directors (49/18, 22/19), relatives' contributions (22/13, 34/14, 8/15), personal documents (4/17), classification of children (26/08, 5/12, 4/15, 4/18, 36/22), medical assessment (1/03, 26/03); instructions 12/22, 34/05, 27/26. Also the law on pay in social protection institutions (17/15, 18/22).
 - *The unemployed*: the canton has a **law on employment mediation and the social security of the unemployed** (4/04, 29/09, 18/13, 23/24; files on `szks.ba/zakoni/`), which the inventory of MH-2790 missed.
+
+## Kanton Sarajevo: bylaws under the veterans' law (MH-3297)
+
+Recipe: `scripts/corpus/ks_veterans_bylaws.py`, with each act's issues, files, SHA-256 and notes in `ks_veterans_bylaws.json`; edit lists `scripts/corpus/amendments/canton-sarajevo-<act>.json`. Read on 2027-01-02. All from the gazette pages on the Ministry for Veterans' list (`https://mbp.ks.gov.ba/propisi?page=0` to `2`).
+
+| Act | Gazette (Službene novine KS) | Ingested |
+|---|---|---|
+| Uredba o načinu i uvjetima ostvarivanja prava na dodjelu stipendija borcima - braniteljima Bosne i Hercegovine i njihovoj djeci | 41/22 (13. 10. 2022), 37/24, 38/25, 27/26 | 14 edits, 20 articles |
+| Uredba o načinu i uvjetima rješavanja stambenih potreba branilaca Bosne i Hercegovine | 43/22 (27. 10. 2022), 13/26 | 10 edits, 31 articles |
+| Uredba o dodjeli sredstava za održivi povratak | 26/23 (15. 6. 2023), 3/25 | 2 edits, 16 articles |
+| Pravilnik za utvrđivanje prava na dodjelu jednokratne novčane pomoći | 11/26 (19. 3. 2026), 13/26 (correction) | 1 edit, 33 articles |
+| Pravilnik za utvrđivanje prava na banjsko i klimatsko liječenje (medicinska rehabilitacija) | 11/26 (19. 3. 2026) | As published, 20 articles |
+| Pravilnik za dodjelu stana u vlasništvo | 38/22 (22. 9. 2022) | As published, 34 articles |
+| Pravilnik za dodjelu stana pod zakup | 47/22 (24. 11. 2022) | As published, 15 articles |
+| Pravilnik za utvrđivanje prava na ukopno mjesto u "Aleji veterana" u groblju Vlakovo | 48/22 (1. 12. 2022) | As published, 30 articles |
+| Pravilnik o načinu ostvarivanja prava po osnovu preostale radne sposobnosti | 13/23 (23. 3. 2023) | As published, 18 articles |
+| Instrukcija o načinu izvršenja upravnih i stručnih poslova u postupku odlučivanja o pravu na novčanu egzistencijalnu naknadu demobiliziranih branilaca | 33/22 (18. 8. 2022), 12/24 | 17 edits, 13 articles |
+| Instrukcija o načinu izvršenja upravnih poslova u postupku odlučivanja o pravu na mjesečna novčana primanja za personalnu asistenciju ratnih vojnih invalida paraplegičara i ratnih vojnih invalida kojima je priznato pravo na dodatak za njegu i pomoć od drugog lica | 33/22 (18. 8. 2022), 12/24 | 3 edits, 12 articles |
+| Instrukcija o načinu izvršenja upravnih i stručnih poslova u postupku odlučivanja o pravu na naknadu troškova dženaze-sahrane | 39/22 (29. 9. 2022), 12/24, 15/25 | 7 edits, 12 articles |
+
+- **Later amendments**: act lists of every issue 2020 to 17. 12. 2026 (`gazette_toc.py --gazette ks`; 'BRANIL', 'BORAC', 'BORACA', 'BRANITELJ', 'STIPENDIJ', 'ODRŽIVI POVRATAK', 'ALEJ', 'STANA (U|POD)', 'BANJSK', 'PREOSTALE RADNE', 'JEDNOKRATNE NOVČANE', 'DŽENAZ', 'PERSONALNU ASIST', 'EGZISTENCIJALN', 'ISPRAVK'), 3/21 unread (no act listed): none but those applied. They agree with the Ministry's list of its acts of 23. 11. 2026. A correction is printed under 'Ispravke' and does not name its act in the list: 13/26 corrects the one-off aid rulebook.
+- 18/24, 23/24 and 48/25 amend the decree 'o načinu ostvarivanja pomoći za održivi povratak', a different act from 26/23.
+- **Left out**: the application forms of the subsistence allowance instruction.
+
+**Left to the follow-up (MH-3608)**, files on the same list, with what stands in the way:
+
+- building land 51/22: a scanned image, three pages;
+- employment: decree 37/20 (text layer lacks letters) with 27/21 (clean); instruction 38/20 (poor OCR) with 28/21 (clean);
+- rent for land: instruction 45/22 (garbled glyphs; try `render_outlines.py --text`) with 49/24 (clean);
+- free transport: instruction 50/22 (OCR, readable with errors);
+- the Government's decisions on amounts of 12/26 (OCR copies), as far as they contain rules;
+- older items of the list, whose force is unchecked: decrees 31/06, 20/09, 20/11, 16/14 on jobs, instructions 4/04, 16/07, the instruction on non-governmental organisations 12/23, 3/24, 9/24, and three unidentified scans.
