@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3795 · ŽZH veterans' law: BIH-4485, 4486 and 4487 proved once, as their counterparts in Hercegovačko-neretvanski kanton (BIH-4346, 4345, 4343); cross-check filed.
 - 2027-01-02 · MH-3760 · BIH-4422 (Kanton 10 decision on the base of the maintenance aid, in force on adoption) proved once, if the decision is one of the 'propisi' of the canton's Constitution čl. 29 (open term); cross-check filed
 - 2027-01-02 · MH-3753 · Proved once BIH-4392, 4393, 4395 and 4400 (Tuzlanski kanton: documents and proof of status against ZUP, void or annulled decisions, regulations that depart from ZUP); all stay candidates
 - 2027-01-02 · MH-3738 · BIH-4289, 4291, 4292 and 4297 proved once (Unsko-sanski kanton: third-child allowance, training for life and work, price of day care, veterans' leave at exactly 18 months); BIH-4290 rejected: the commissions of čl. 9 are read as the Institute's

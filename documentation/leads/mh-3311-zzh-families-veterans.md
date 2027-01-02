@@ -25,9 +25,9 @@ support to families with children; DL = FBiH law on demobilised veterans; VL = F
 | BIH-4482 | Z čl. 3 a vs VL čl. 2 st. 1, 5 | Members of the Army of the Republic of BiH left out | MH-3794 |
 | BIH-4483 | Z čl. 8 vs HL čl. 2, 3 | War honours left out | MH-3794 |
 | BIH-4484 | Z čl. 32 st. 3 vs DL čl. 14, VL čl. 28a | Priority in employment only once | MH-3794 |
-| BIH-4485 | Z čl. 41 st. 1 e vs HL čl. 11 st. 2 | Honour supplement ends the allowance (as BIH-4346) | MH-3795 |
-| BIH-4486 | Z čl. 22 c, d vs VL čl. 29 st. 2, HL čl. 3 st. 2 | Housing: decorated veteran before an invalid (as BIH-4345) | MH-3795 |
-| BIH-4487 | Z čl. 53 vs ZP čl. 10 | Fine on a municipality (as BIH-4343) | MH-3795 |
+| BIH-4485 | Z čl. 41 st. 1 e vs HL čl. 11 st. 2 | Honour supplement ends the allowance (as BIH-4346) | MH-3795: proved once |
+| BIH-4486 | Z čl. 22 c, d vs VL čl. 29 st. 2, HL čl. 3 st. 2 | Housing: decorated veteran before an invalid (as BIH-4345) | MH-3795: proved once |
+| BIH-4487 | Z čl. 53 vs ZP čl. 10 | Fine on a municipality (as BIH-4343) | MH-3795: proved once |
 
 MH-3792 proved BIH-4474, 4475, 4476 and 4481 once; each rests on readings, with the others proved as controls (the findings' explanations). MH-3973 proved them again: 4475, 4476 and 4481 certified, 4474 a candidate (whether a cantonal special law is a 'drugi zakon' of Zakon o radu čl. 1).
 
@@ -90,3 +90,11 @@ MH-3974 (cross-check): BIH-4479 certified; BIH-4477 and 4480 proved twice, stay 
 
 - **BIH-4482, certified.** Both modules prove it for a rule-maker under Z, so on the narrow reading of VL čl. 2 st. 5 too.
 - **BIH-4483, proved twice, stays a candidate**: whether HL čl. 3 st. 1 ('sva prava') makes every holder a person entitled under Z is open; items 1 and 4 of the same paragraph speak against it.
+
+## 7. Decided in MH-3795
+
+Decided as the counterparts of Hercegovačko-neretvanski kanton (MH-3749, MH-3750); each rests on a reading no clause decides, with the others proved as controls.
+
+- **BIH-4485, proved once** (as BIH-4346). Own to this law: the income condition is printed after item f; the clash stands on either place.
+- **BIH-4486, proved once** (as BIH-4345). The rulebook on housing aid, 14/20 čl. 2 and 12, keeps the order of čl. 22. The bylaws under Z now in the corpus were read for this (section 1 says none was there).
+- **BIH-4487, proved once** (as BIH-4343). Two items of čl. 53, housing and the rights after death, would have no offender left if 'pravna osoba' left out the canton and the municipalities.
