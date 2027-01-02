@@ -182,6 +182,12 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
   `count_academic`, `count_business`, `count_students` (composition), `ects_credits_total`, `semesters_min`, `extension_days_max`, `report_age_years_max`;
   a deadline before an event has `deadline_from` "counted back from …". What a rulebook is to prescribe is one norm per paragraph.
 
+- RS bylaws on higher education (MH-3469: 64/21, 71/21, 88/21, 102/21; text in `scripts/corpus/rs_higher_education_bylaws_norms.txt`) use the forms of MH-144 and MH-3163 and `ministry (Ministarstvo za naučnotehnološki razvoj, visoko obrazovanje
+  i informaciono društvo RS)`, `ministry (person authorised to keep the Register; …)`, `higher education institution (founding a private university)`, `(private)`, `(public)`, `Register of higher education institutions (…)`, `student register (matična
+  knjiga studenata)`. Documents to enclose are one norm per indent, "(Standard 6) …" at the start of `action`; the contents of a register or permit one norm with a `covered` record. The nomenclature (64/21 Prilog 1) has one norm per field, its
+  disciplines with their codes in `action`, since the area and field decide how many areas an institution covers. An annex form has one norm per section and footnote; request forms with numbered rows (71/21) are described in a condition of
+  the article that prescribes them, as citing them would ask for a norm on each row. Keys: `disciplines_count`, `matching_programmes_min`, `reference_period_years`, `references_max`, `data_count`, `form_data_count`, `format_cm`.
+
 - Treaties on the recognition of qualifications (MH-3169, the Lisbon and the Global Convention). A duty worded 'svaka članica / država potpisnica' is an `obligation` of `state party (država članica)`; a rule on how
   applications are decided that names the deciding body, or is passive ('odluke o priznavanju donose se …'), one of `competent recognition authority (nadležno tijelo za priznavanje)`. Others: `applicant for recognition (podnosilac
   zahtjeva)`, `holder of a foreign qualification (nosilac kvalifikacije)`, `national information centre (…)`, `ENIC Network (…)`, `depositary (depozitar)`, `competent authorities of the components of a state party (…)`. Duties to recognise carry

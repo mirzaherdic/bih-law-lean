@@ -77,6 +77,18 @@ Acts (all Službeni glasnik RS 73/26, in force 14. 8. 2026): `rs/odluka-o-usvaja
   - Same numbers as the law: 30 hours per credit (čl. 15 st. 2), credits per cycle (čl. 16), 20 to 25 lessons a week (čl. 20 st. 4), the 50% bank guarantee (čl. 35 st. 4), the application a year before expiry (42/24 čl. 37; its st. 2 asks 18 months after a letter of expectation, which institutions 10.2 does not repeat).
   - Joint 3.3 gives the second cycle 90 to 120 credits 'as a rule', čl. 16 st. 5 from 60.
 
+## Bylaws on higher education (MH-3469)
+
+Four rulebooks under the Zakon o visokom obrazovanju 67/20 ('the law'), 252 norms, every article, paragraph and item read: areas of education (64/21, 34), work permit (102/21, 130), Register of institutions (71/21, 42) and student records (88/21, 46).
+
+- **Register, forms.** Prilog 1 to 4 (the request forms) have no norms of their own; what they ask, and where that departs from čl. 5 and 10, is a condition of the norms of čl. 12 st. 2 and 3.
+- **Work permit, čl. 5 st. 2 and 6 st. 4** are passive and name no body: addressee `authority`.
+- **Student records, čl. 9**: grades 'sedam dana nakon polaganja ispita' is read with 'najkasnije' of the first part as a time limit.
+- **Leads seen while reading, not findings.**
+  - Register: čl. 14 st. 1 deletes the institution when the permit for a study programme is withdrawn; the law čl. 129 st. 5 knows the withdrawal of single programmes' permits apart from the work permit, and no provision of the rulebook deletes only a programme. Čl. 14 st. 1 does not name the law's ground of čl. 40 st. 2 (no request for accreditation in time). Čl. 7 st. 2 and 11 st. 2 speak of teachers and associates and their Register, which the rulebook does not govern; čl. 11 st. 2 cites čl. 11 and 12 as articles with data. Čl. 8 st. 2 forbids corrections, st. 3 to 5 regulate them. Čl. 10 names certificates of accreditation (uvjerenje), the form a decision (rješenje).
+  - Work permit: čl. 2 st. 2 tač. 3 asks the private founder for one generation from seven programmes and four areas, as the law čl. 34 st. 4. Standard 9 asks a private institution for ownership, the law čl. 35 st. 3 one not financed from the budget. The guarantee and the agreement also cover the end of a study programme, the law čl. 35 st. 4 only the end of work. The standards and the Agency's rulebook are those of the time; compare čl. 2 and 6 with the Agency's rulebook 56/25 and the Zakon o Agenciji 42/24. Prilog 2 footnote 11 and čl. 6 apply the guarantee to new programmes of an institution already working.
+  - Student records: čl. 1 covers three of the seven records of the law čl. 112 st. 1 (not the register beside the student register, the student file, the records of examinations and of equivalences), and čl. 4 st. 2 keeps two of them permanently where the law čl. 112 st. 5 keeps all. Prilog 3 prints a cover without 'Bosna i Hercegovina', against čl. 8 st. 2, and lacks fields for čl. 8 st. 5 tač. 9, 21 and 22; Prilog 2 lacks the commission of čl. 7 st. 5 tač. 19; Prilog 5 has 'Bosna i Hercegovina', čl. 11 st. 4 tač. 1 only 'Republika Srpska'.
+
 ## Bylaws on primary schools and adult education (MH-3465)
 
 Eight rulebooks, 503 norms, every article, paragraph and item read: choice of the director (70/23, 32), school board (72/23, 81), hiring (74/23, 124) and excursions (83/24, 121) under the Zakon o osnovnom vaspitanju i obrazovanju ('the law'); choice of the organiser (50/23, 17), examinations (50/23, 36), Register (51/23, 33) and public documents (51/23, 59) under the Zakon o obrazovanju odraslih ('the adult law').

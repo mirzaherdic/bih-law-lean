@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3469 · Norms of four RS bylaws on higher education (64/21, 71/21, 88/21, 102/21): 252 norms, every article, paragraph and item read; leads in corpus/notes/rs--education.md
 - 2027-01-02 · MH-3483 · Searched the Kanton Sarajevo bylaws on admission of school workers, enrolment and recognition of certificates: 20 candidates (BIH-4543 to 4562), one schedule (ks-okus-17, no defect); certify batches MH-3826 to 3829.
 - 2027-01-02 · MH-3427 · Extracted the norms of the FBiH Banking Agency's decisions on liquidity, interest rate and currency risk: 523 norms (327, 177, 19), every paragraph and list item read; leads for the search MH-3429 in corpus/notes/fbih--bank-risks.md
 - 2027-01-02 · MH-3476 · Searched the two CEFTA agreements on professional qualifications against the laws on recognition, health care, pharmacy, veterinary practice and building: seven candidates (BIH-4536 to 4542, private practice only for citizens of BiH); appeal, time limits, specialisations and architects dismissed; certify MH-3824 and the batch on BIH-4540 to 4542

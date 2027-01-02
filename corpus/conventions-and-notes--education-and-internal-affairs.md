@@ -11,6 +11,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | State bylaws on experts for accreditation and minimum standards (MH-3173: Službeni glasnik BiH 22/23 (three acts); 100/11, 26/19, 36/26) | `conventions/education.md` |
 | RS laws on scientific research and on innovation (MH-3126 …) | `conventions/education.md` |
 | RS laws and bylaws on quality assurance and the Agency for Higher Education, and on titles (MH-3163 …) | `conventions/education.md` |
+| RS bylaws on higher education (MH-3469: 64/21, 71/21, 88/21, 102/21; text in scripts/corpus/rs_higher_education_bylaws_norms.txt) | `conventions/education.md` |
 | Treaties on the recognition of qualifications (MH-3169, the Lisbon and the Global Convention) | `conventions/education.md` |
 | Regional agreements on higher education (MH-3170: the Western Balkans agreements of 2022 and 2024; text in scripts/corpus/western_balkans_education_norms.txt) | `conventions/education.md` |
 | Agreements on professional qualifications (MH-3171: the two CEFTA agreements; text in scripts/corpus/cefta_qualifications_norms.txt, one block for the articles both have) | `conventions/education.md` |
