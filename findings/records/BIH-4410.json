@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4410",
+  "title": "Child allowance in Kanton Sarajevo for a family that has three or more children and also a ground independent of number: 92.40 KM for each child (Instrukcija o iznosima čl. 4 st. 1 item d) vs the allowance raised by 50 % and by 10 % of its amount, 89.60 KM (Zakon o socijalnoj zaštiti čl. 136 st. 4, 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "found_in": "MH-3300",
+  "found_at": "2027-01-02",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Instrukcija o iznosima novčanih davanja po Zakonu o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 20/26",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/20_26.pdf",
+      "article": "čl. 4 st. 1 tač. d",
+      "quote": "Iznos uvećanog dodatka na djecu (član 136. st. (4) i (5) Zakona) 92,40 KM"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+      "article": "čl. 136 st. 4",
+      "quote": "Iznos dodatka na djecu, za djecu, odnosno porodicu iz stava 1. ovog člana se uvećava za 50% iznosa dodatka na djecu za svako dijete."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+      "article": "čl. 136 st. 5",
+      "quote": "Iznos dodatka na djecu, za djecu, odnosno porodicu iz stava 2. ovog člana se uvećava za 10% iznosa dodatka na djecu za svako dijete"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Instrukcija o iznosima novčanih davanja po Zakonu o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 20/26",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/20_26.pdf",
+      "article": "čl. 4 st. 1 tač. a",
+      "quote": "Iznos dodatka na djecu (7% od prosječne neto plaće, član 136. stav (3) Zakona) 56,00 KM"
+    }
+  ],
+  "explanation": "Who: the body that pays the child allowance. Witness: a family with three children, one of them with an established disability of 90 %. The basic amount in 2026 is 56 KM (7 % of 800 KM). St. 4 and st. 5 each add a share of 'iznosa dodatka na djecu': 28 KM and 5.60 KM, together 89.60 KM. The instruction gives 92.40 KM, which is 56 × 1.5 × 1.1: it takes the 10 % on the amount already raised. The difference is 2.80 KM a child each month, in the family's favour. Priority: the law stands over the instruction. Doubts: (1) 'iznos dodatka' in st. 5 may be the amount the family has after st. 4, and then 92.40 KM is right. (2) st. 3 lets the Ministry set the basic amount and gives only a minimum, so a higher payment may be within its power; but the instruction sets the basic amount at 56 KM and cites st. 4 and 5 for this item. Text: the instruction as published; the law as consolidated by the project, not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+}

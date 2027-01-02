@@ -1,0 +1,67 @@
+{
+  "id": "BIH-4402",
+  "title": "Demobilised veteran who builds in Kanton Sarajevo: is exempted from the rent and, for business premises, from the development fee (Zakon o dopunskim pravima boraca – branitelja BiH čl. 31 st. 1, 32) vs nobody may be exempted from a fee set by the federal law on building land (čl. 63 st. 6)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "found_in": "MH-3300",
+  "found_at": "2027-01-02",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+      "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+      "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+      "article": "čl. 32",
+      "quote": "Lica iz člana 1. ovog zakona i djeca šehida i poginulih branioca oslobađaju se obaveze plaćanja naknade za pogodnosti i naknade za uređenje građevinskog zemljišta za izgradnju poslovnog prostora netto građevinske površine do 100 m2."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "article": "čl. 63 st. 6",
+      "quote": "Niko se ne može osloboditi obaveze plaćanja naknade utvrđene ovim zakonom, osim u slučajevima predviđenim čl. 90. i 91. ovog zakona"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+      "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+      "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+      "article": "čl. 31 st. 1",
+      "quote": "Lica iz člana 1. ovog zakona i djeca šehida i poginulih branioca oslobađaju se obaveze plaćanja naknade za pogodnosti za izgradnju porodične stambene zgrade za vlastite potrebe netto građevinske površine do 200 m2 kada prvi put rješavaju svoje stambeno pitanje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "article": "čl. 64 st. 1 tač. 2",
+      "quote": "naknada iz osnova prirodnih pogodnosti gradskog građevinskog zemljišta i pogodnosti već izgrađene komunalne infrastrukture koje mogu nastati prilikom korištenja tog zemljišta, a koje nisu rezultat ulaganja sredstava vlasnika ili korisnika nekretnina - renta"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "article": "čl. 71",
+      "quote": "Naknadu za uređenje gradskog građevinskog zemljišta plaćaju investitori građevine koja se gradi na tom zemljištu, prema jedinici površine objekta za čiju izgradnju se izdaje urbanistička saglasnost."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+      "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+      "article": "čl. 36",
+      "quote": "može u jednom slučaju ostvariti pravo na subvencioniranje troškova naknade za pogodnosti i naknade za uređenje građevinskog zemljišta za izgradnju poslovnog prostora netto građevinske površine do 100 m2"
+    }
+  ],
+  "explanation": "Who: the municipal service that sets the fees on town building land. Witness: a demobilised veteran without a war honour, resident in the Canton for more than ten years, builds business premises of 80 m2 on town building land. By čl. 32 of the cantonal law the veteran is exempted from the rent and the development fee; by the federal law the investor pays the development fee (čl. 71), the rent is part of the fee for allotted land (čl. 64), and nobody may be exempted except under čl. 90 and 91, which concern the revision of old allotments. Both fees still stand in the federal law: the judgment U-64/17 (94/18) took out only the fee for use. Priority: across the two legal orders the federal law is the one to apply; that names a norm without settling the conflict (docs/method/conflicts.md). Doubts: (1) čl. 33 of the cantonal law has the Ministry and the municipalities bear 'dio troškova' of the same obligations as the budget allows: if čl. 31 and 32 only mean that, the fee is paid by another and nobody is freed of it; but the words of čl. 31 and 32 and their headings are exemption, and čl. 33 leaves a part that nobody bears. (2) The federal law on demobilised veterans (54/19, čl. 35 and 36) gives for the same buildings and areas only a subsidy of the costs, which fits čl. 63 st. 6; it supports the reading that the canton went further, and does not permit an exemption. (3) The federal law on holders of war honours (70/05, čl. 3 st. 1 item 12), published fifteen days after 67/05, itself gives its holders this exemption; for them the federal order may be settled by date or by speciality, so the witness has no honour. (4) The clause of čl. 63 st. 6 that puts contrary regulations out of force does not reach a law of 2022. Compare BIH-2433, BIH-2434 and BIH-2435 (the same prohibition and the former fee for use). Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+}

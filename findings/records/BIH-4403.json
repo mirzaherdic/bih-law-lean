@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4403",
+  "title": "Holder of a war honour who moved to Kanton Sarajevo three years ago: must have ten unbroken years of residence for the exemption from building-land fees (Zakon o dopunskim pravima boraca – branitelja BiH čl. 4 st. 2) vs has the right to it, with no length of residence (FBiH law on holders of war honours čl. 3 st. 1 item 12, čl. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-3300",
+  "found_at": "2027-01-02",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+      "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+      "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+      "article": "čl. 4 st. 2",
+      "quote": "da imaju prijavljeno prebivalište, odnosno boravište na području Kantona, najmanje deset godina neprekidno do 01.01. one godine u kojoj se predaje zahtjev za ostvarivanje dopunskog prava i odnosi se na prava iz čl. 27., 31., 32., 33., 34., 36., 51."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+      "article": "čl. 3 st. 1 tač. 12",
+      "quote": "oslobađanje od plaćanja naknade za pogodnosti i naknade za uređenje građevinskog zemljišta i obaveze naknade za dodijeljeno gradsko-građevinsko zemljište"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+      "article": "čl. 4",
+      "quote": "Prava iz člana 3. tač. od 1. do 13. ovog Zakona propisat će kantoni prema posljednjem mjestu prebivališta korisnika prava prema ovom Zakonu"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+      "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+      "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+      "article": "čl. 32",
+      "quote": "Lica iz člana 1. ovog zakona i djeca šehida i poginulih branioca oslobađaju se obaveze plaćanja naknade za pogodnosti i naknade za uređenje građevinskog zemljišta za izgradnju poslovnog prostora netto građevinske površine do 100 m2."
+    }
+  ],
+  "explanation": "Who: the body that decides on the exemption in the Canton. Witness: the holder of a war honour (čl. 2 of the federal law) moved from Zenica to the Canton three years ago and builds business premises of 80 m2 there. The federal law gives the exemption and sends the holder to the canton of the last residence, which is now Sarajevo; the cantonal law refuses it for seven more years. The former canton need not give it either, because it is no longer the last residence, so the holder has the federal right nowhere. Priority: the federal law is the one to apply across the two legal orders; that does not settle the conflict. Doubts: (1) čl. 4 says that the cantons shall prescribe the rights ('propisat će kantoni'), and a condition may be part of prescribing them; against it, čl. 4 itself names the criterion of residence, the last one, and other items of čl. 3 name their conditions ('pod uvjetima propisanim', 'pod jednakim uvjetima', 'u skladu sa važećim propisima') while item 12 has none. (2) Whether the exemption may be given at all is BIH-2433's and the sibling candidate's question (building-land law čl. 63 st. 6). Compare BIH-2125 (a year of residence for the permanent allowance). Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+}

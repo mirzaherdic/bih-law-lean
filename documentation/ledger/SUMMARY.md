@@ -12,15 +12,15 @@ Acts: 2056 (1283 with extracted norms). Techniques: 10. Pairs: 20560.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 23 | 773 | 391 | 314 | 4 | 0 | 2 | 549 | 1501 |
-| finite_case | 16 | 773 | 453 | 241 | 46 | 149 | 340 | 38 | 1483 |
-| threshold_grid | 29 | 773 | 463 | 249 | 63 | 215 | 241 | 23 | 1514 |
-| dead_rule | 21 | 773 | 352 | 291 | 0 | 0 | 10 | 609 | 1437 |
-| impossible_duty | 22 | 773 | 346 | 308 | 0 | 0 | 11 | 596 | 1449 |
-| definition_defect | 19 | 0 | 1127 | 118 | 0 | 0 | 120 | 672 | 1264 |
-| gap | 22 | 773 | 355 | 387 | 0 | 0 | 19 | 500 | 1537 |
-| temporal_scope | 23 | 773 | 348 | 456 | 3 | 0 | 52 | 401 | 1600 |
-| joint_compliance | 14 | 773 | 458 | 84 | 24 | 48 | 646 | 9 | 1329 |
+| semantic | 23 | 773 | 388 | 314 | 4 | 0 | 2 | 552 | 1498 |
+| finite_case | 16 | 773 | 450 | 241 | 46 | 149 | 340 | 41 | 1480 |
+| threshold_grid | 29 | 773 | 460 | 249 | 63 | 218 | 241 | 23 | 1511 |
+| dead_rule | 21 | 773 | 349 | 291 | 0 | 0 | 10 | 612 | 1434 |
+| impossible_duty | 22 | 773 | 343 | 308 | 0 | 0 | 11 | 599 | 1446 |
+| definition_defect | 19 | 0 | 1124 | 118 | 0 | 0 | 120 | 675 | 1261 |
+| gap | 22 | 773 | 352 | 390 | 0 | 0 | 19 | 500 | 1537 |
+| temporal_scope | 23 | 773 | 345 | 459 | 3 | 0 | 52 | 401 | 1600 |
+| joint_compliance | 14 | 773 | 455 | 84 | 24 | 51 | 646 | 9 | 1326 |
 | amendment_regression | 3 | 0 | 573 | 2 | 0 | 173 | 1200 | 105 | 578 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 2056 (1283 with extracted norms). Techniques: 10. Pairs: 20560.
 | health | 17 | 912 | 321 | 126 | 7 | 35 | 183 | 219 | 1376 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 40 | 108 | 74 | 0 | 8 | 40 | 52 | 230 |
-| other | 111 | 2568 | 2756 | 1096 | 71 | 283 | 1472 | 2103 | 6531 |
+| other | 111 | 2568 | 2729 | 1102 | 71 | 289 | 1472 | 2118 | 6510 |
 | pensions | 0 | 232 | 148 | 41 | 0 | 20 | 34 | 15 | 421 |
 | procurement | 0 | 24 | 73 | 140 | 0 | 15 | 37 | 71 | 237 |
 | property | 15 | 8 | 77 | 119 | 4 | 23 | 61 | 93 | 219 |
@@ -52,7 +52,7 @@ Acts: 2056 (1283 with extracted norms). Techniques: 10. Pairs: 20560.
 | canton-bosansko-podrinjski | 3 | 376 | 141 | 51 | 11 | 12 | 87 | 89 | 571 |
 | canton-hercegovacko-neretvanski | 9 | 104 | 118 | 42 | 6 | 19 | 64 | 78 | 273 |
 | canton-posavski | 0 | 544 | 114 | 51 | 13 | 17 | 131 | 170 | 709 |
-| canton-sarajevo | 0 | 248 | 173 | 86 | 9 | 38 | 101 | 155 | 507 |
+| canton-sarajevo | 0 | 248 | 146 | 92 | 9 | 44 | 101 | 170 | 486 |
 | canton-srednjobosanski | 3 | 240 | 112 | 139 | 8 | 17 | 111 | 120 | 494 |
 | canton-tuzlanski | 0 | 584 | 127 | 35 | 9 | 15 | 112 | 178 | 746 |
 | canton-unsko-sanski | 0 | 384 | 102 | 97 | 7 | 21 | 121 | 138 | 583 |
@@ -228,6 +228,7 @@ Acts: 2056 (1283 with extracted norms). Techniques: 10. Pairs: 20560.
 | `canton-posavski/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | limited | pending |
 | `canton-posavski/zakon-o-zastiti-obitelji-s-djecom` | searched | partial | partial | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `canton-posavski/zakon-o-zdravstvenoj-zastiti` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | unsupported |
+| `canton-sarajevo/instrukcija-o-iznosima-novcanih-davanja-po-zakonu-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` | searched | searched | unsupported | searched | searched | searched | partial | partial | unsupported | not_applicable |
 | `canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo` | partial | not_applicable | partial | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-obrazovanja-na-podrucju-kantona-sarajevo` | searched | not_applicable | limited | searched | searched | searched | partial | partial | unsupported | not_applicable |
 | `canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
@@ -235,12 +236,14 @@ Acts: 2056 (1283 with extracted norms). Techniques: 10. Pairs: 20560.
 | `canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata` | searched | not_applicable | not_applicable | searched | searched | searched | searched | not_applicable | not_applicable | not_applicable |
 | `canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/program-sufinansiranja-boravka-djece-predskolske-dobi-u-privatnim-predskolskim-ustanovama-na-podrucju-kantona-sarajevo-u-skolskoj-2026-27-godini` | partial | partial | partial | searched | searched | searched | partial | partial | not_applicable | not_applicable |
+| `canton-sarajevo/uredba-o-realizaciji-dnevne-radno-okupacione-radionice-i-pruzanja-podrske-osobama-sa-invaliditetom` | searched | searched | unsupported | searched | searched | searched | partial | partial | unsupported | pending |
 | `canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo` | searched | not_applicable | unsupported | searched | searched | searched | searched | not_applicable | not_applicable | searched |
 | `canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
 | `canton-sarajevo/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-i-postupku-provjere-imovine-nosioca-javnih-funkcija-u-kantonu-sarajevo` | searched | partial | partial | searched | searched | partial | partial | partial | not_applicable | pending |
 | `canton-sarajevo/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-i-postupku-provjere-imovine-nosioca-javnih-funkcija-u-kantonu-sarajevo-25-19` | searched | partial | partial | searched | searched | partial | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/ustav-kantona-sarajevo` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | limited | searched |
 | `canton-sarajevo/zakon-o-arhivskoj-djelatnosti` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
+| `canton-sarajevo/zakon-o-dopunskim-pravima-boraca-branitelja-bosne-i-hercegovine` | searched | searched | unsupported | searched | searched | searched | partial | partial | unsupported | pending |
 | `canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo` | partial | unsupported | unsupported | searched | searched | not_applicable | partial | partial | not_applicable | pending |
 | `canton-sarajevo/zakon-o-javnom-okupljanju` | searched | limited | unsupported | searched | searched | searched | searched | searched | not_applicable | searched |
 | `canton-sarajevo/zakon-o-lokalnoj-samoupravi` | searched | searched | unsupported | searched | searched | searched | partial | partial | not_applicable | unsupported |
@@ -1350,6 +1353,7 @@ Acts: 2056 (1283 with extracted norms). Techniques: 10. Pairs: 20560.
 - `documentation/screening/mh-3284.json (MH-3284)`
 - `documentation/screening/mh-3290.json (MH-3290)`
 - `documentation/screening/mh-3294.json (MH-3294)`
+- `documentation/screening/mh-3300.json (MH-3300)`
 - `documentation/screening/mh-3310.json (MH-3310)`
 - `documentation/screening/mh-3480.json (MH-3480)`
 - `documentation/screening/mh-3481.json (MH-3481)`
@@ -1463,4 +1467,4 @@ Acts: 2056 (1283 with extracted norms). Techniques: 10. Pairs: 20560.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3778.
+Findings named by `searched` entries (new or related): 3788.

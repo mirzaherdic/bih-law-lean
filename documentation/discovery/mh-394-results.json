@@ -32877,6 +32877,139 @@
       "known": []
     },
     {
+      "id": "ks-dpb-37",
+      "title": "Kanton Sarajevo Zakon o dopunskim pravima boraca – branitelja čl. 37 st. 2, 3: the highest amount for housing needs, by the recipient and the purpose",
+      "module": "BihLaw.Discovery.KsDpb37",
+      "rules": 2,
+      "features": [
+        {
+          "field": "exc",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 37 st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 37 st. 2",
+          "exception": "čl. 37 st. 3",
+          "when": {
+            "exc": true
+          },
+          "reading": "st. 3 calls itself the exception to st. 2"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 37 st. 2",
+                "čl. 37 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "exc": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 37 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "exc": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 37 st. 2",
+            "čl. 37 st. 3"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "exc": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "ks-dpb-63",
+      "title": "Kanton Sarajevo Zakon o dopunskim pravima boraca – branitelja čl. 63 st. 3: the payment for personal assistance as a share of the base, by degree of care",
+      "module": "BihLaw.Discovery.KsDpb63",
+      "rules": 3,
+      "features": [
+        {
+          "field": "degree",
+          "kind": "enum",
+          "values": [
+            "i",
+            "ii",
+            "iii"
+          ],
+          "article": "čl. 63 st. 1"
+        }
+      ],
+      "assignments": 3,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 63 st. 2",
+          "status": "unsupported",
+          "why": "the Government's coefficient, a value computed from the budget"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "ks-imovina-14-18-19",
       "title": "KS law on officials' property čl. 14: what an official does with a gift, by its value (wording of 18/19)",
       "module": "BihLaw.Discovery.KsImovina14V2019",

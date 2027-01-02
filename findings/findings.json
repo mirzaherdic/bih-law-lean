@@ -236238,6 +236238,515 @@
     "found_at": "2027-01-02"
   },
   {
+    "id": "BIH-4401",
+    "title": "Subsistence allowance of demobilised veterans in Kanton Sarajevo when more users share the same budget line: the lowered amount may not be below last year's (Zakon o dopunskim pravima boraca – branitelja BiH čl. 59 st. 4) vs the coefficient must keep the year's total within the budget line (čl. 61 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "found_in": "MH-3300",
+    "found_at": "2027-01-02",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 59 st. 4",
+        "quote": "Ukoliko dođe do umanjenja iznosa mjesečne novčane egzistencijalne naknade isti ne može biti manji od onog koji je ostvaren u prethodnoj godini."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 61 st. 3",
+        "quote": "Vlada Kantona nakon usvajanja budžeta, po potrebi, a najmanje jednom godišnje donosi odluku kojom se utvrđuje koeficijent za obračun i iznos novčane egzistencijalne naknade, u zavisnosti od broja korisnika na način da ukupan iznos potrebnih sredstava na nivou fiskalne godine ne prelazi iznos u Budžetu Kantona za te namjene."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 61 st. 2",
+        "quote": "Ukoliko iznos pojedinačne naknade iz člana 59. ovog zakona, pomnožen sa brojem korisnika, bude zahtjevao veći iznos sredstava obezbjeđenih za te namjene u Budžetu Kantona, primjenjivaće se koeficijent za obračun."
+      }
+    ],
+    "explanation": "Who: the Government of the Canton, which decides the coefficient and the amount. Witness: last year 100 users of equal service were paid 100 KM a month each, and the budget line of 120,000 KM was used up; this year there are 120 such users and the line is the same. By čl. 59 st. 4 the amount may not be under 100 KM, which needs 144,000 KM; by čl. 61 st. 3 the total may not pass 120,000 KM, which leaves 83.33 KM. No amount does both. (The numbers are invented; the law fixes neither.) Priority: one act and one time of adoption, so rank and date give no order; each rule is written for the case that money is short, so neither is narrower. Doubts: (1) the Assembly can raise the budget line, and čl. 59 st. 4 may be read as addressed to it; but čl. 61 st. 3 binds the Government after the budget is adopted, and it has no power over the line. (2) čl. 59 st. 4 may be read of the amount before the coefficient ('iznos' of st. 1 and 2) and čl. 61 of the payment after it; the word 'umanjenja' speaks against it, since st. 1 to 3 provide only for adjustment and increase, and the coefficient of čl. 61 is the only lowering in the law. Compare BIH-2818 (the same question in the federal law, candidate) and BIH-2983 (rejected: there the floor was on the base and the coefficient on the payment). Čl. 47 st. 2 and čl. 55 st. 4 have a like floor but bind the amount only 'u skladu sa raspoloživim sredstvima', so they are not claimed. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+  },
+  {
+    "id": "BIH-4402",
+    "title": "Demobilised veteran who builds in Kanton Sarajevo: is exempted from the rent and, for business premises, from the development fee (Zakon o dopunskim pravima boraca – branitelja BiH čl. 31 st. 1, 32) vs nobody may be exempted from a fee set by the federal law on building land (čl. 63 st. 6)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "high",
+    "found_in": "MH-3300",
+    "found_at": "2027-01-02",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 32",
+        "quote": "Lica iz člana 1. ovog zakona i djeca šehida i poginulih branioca oslobađaju se obaveze plaćanja naknade za pogodnosti i naknade za uređenje građevinskog zemljišta za izgradnju poslovnog prostora netto građevinske površine do 100 m2."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+        "article": "čl. 63 st. 6",
+        "quote": "Niko se ne može osloboditi obaveze plaćanja naknade utvrđene ovim zakonom, osim u slučajevima predviđenim čl. 90. i 91. ovog zakona"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 31 st. 1",
+        "quote": "Lica iz člana 1. ovog zakona i djeca šehida i poginulih branioca oslobađaju se obaveze plaćanja naknade za pogodnosti za izgradnju porodične stambene zgrade za vlastite potrebe netto građevinske površine do 200 m2 kada prvi put rješavaju svoje stambeno pitanje"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+        "article": "čl. 64 st. 1 tač. 2",
+        "quote": "naknada iz osnova prirodnih pogodnosti gradskog građevinskog zemljišta i pogodnosti već izgrađene komunalne infrastrukture koje mogu nastati prilikom korištenja tog zemljišta, a koje nisu rezultat ulaganja sredstava vlasnika ili korisnika nekretnina - renta"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+        "article": "čl. 71",
+        "quote": "Naknadu za uređenje gradskog građevinskog zemljišta plaćaju investitori građevine koja se gradi na tom zemljištu, prema jedinici površine objekta za čiju izgradnju se izdaje urbanistička saglasnost."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+        "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+        "article": "čl. 36",
+        "quote": "može u jednom slučaju ostvariti pravo na subvencioniranje troškova naknade za pogodnosti i naknade za uređenje građevinskog zemljišta za izgradnju poslovnog prostora netto građevinske površine do 100 m2"
+      }
+    ],
+    "explanation": "Who: the municipal service that sets the fees on town building land. Witness: a demobilised veteran without a war honour, resident in the Canton for more than ten years, builds business premises of 80 m2 on town building land. By čl. 32 of the cantonal law the veteran is exempted from the rent and the development fee; by the federal law the investor pays the development fee (čl. 71), the rent is part of the fee for allotted land (čl. 64), and nobody may be exempted except under čl. 90 and 91, which concern the revision of old allotments. Both fees still stand in the federal law: the judgment U-64/17 (94/18) took out only the fee for use. Priority: across the two legal orders the federal law is the one to apply; that names a norm without settling the conflict (docs/method/conflicts.md). Doubts: (1) čl. 33 of the cantonal law has the Ministry and the municipalities bear 'dio troškova' of the same obligations as the budget allows: if čl. 31 and 32 only mean that, the fee is paid by another and nobody is freed of it; but the words of čl. 31 and 32 and their headings are exemption, and čl. 33 leaves a part that nobody bears. (2) The federal law on demobilised veterans (54/19, čl. 35 and 36) gives for the same buildings and areas only a subsidy of the costs, which fits čl. 63 st. 6; it supports the reading that the canton went further, and does not permit an exemption. (3) The federal law on holders of war honours (70/05, čl. 3 st. 1 item 12), published fifteen days after 67/05, itself gives its holders this exemption; for them the federal order may be settled by date or by speciality, so the witness has no honour. (4) The clause of čl. 63 st. 6 that puts contrary regulations out of force does not reach a law of 2022. Compare BIH-2433, BIH-2434 and BIH-2435 (the same prohibition and the former fee for use). Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+  },
+  {
+    "id": "BIH-4403",
+    "title": "Holder of a war honour who moved to Kanton Sarajevo three years ago: must have ten unbroken years of residence for the exemption from building-land fees (Zakon o dopunskim pravima boraca – branitelja BiH čl. 4 st. 2) vs has the right to it, with no length of residence (FBiH law on holders of war honours čl. 3 st. 1 item 12, čl. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "found_in": "MH-3300",
+    "found_at": "2027-01-02",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 4 st. 2",
+        "quote": "da imaju prijavljeno prebivalište, odnosno boravište na području Kantona, najmanje deset godina neprekidno do 01.01. one godine u kojoj se predaje zahtjev za ostvarivanje dopunskog prava i odnosi se na prava iz čl. 27., 31., 32., 33., 34., 36., 51."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "article": "čl. 3 st. 1 tač. 12",
+        "quote": "oslobađanje od plaćanja naknade za pogodnosti i naknade za uređenje građevinskog zemljišta i obaveze naknade za dodijeljeno gradsko-građevinsko zemljište"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "article": "čl. 4",
+        "quote": "Prava iz člana 3. tač. od 1. do 13. ovog Zakona propisat će kantoni prema posljednjem mjestu prebivališta korisnika prava prema ovom Zakonu"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 32",
+        "quote": "Lica iz člana 1. ovog zakona i djeca šehida i poginulih branioca oslobađaju se obaveze plaćanja naknade za pogodnosti i naknade za uređenje građevinskog zemljišta za izgradnju poslovnog prostora netto građevinske površine do 100 m2."
+      }
+    ],
+    "explanation": "Who: the body that decides on the exemption in the Canton. Witness: the holder of a war honour (čl. 2 of the federal law) moved from Zenica to the Canton three years ago and builds business premises of 80 m2 there. The federal law gives the exemption and sends the holder to the canton of the last residence, which is now Sarajevo; the cantonal law refuses it for seven more years. The former canton need not give it either, because it is no longer the last residence, so the holder has the federal right nowhere. Priority: the federal law is the one to apply across the two legal orders; that does not settle the conflict. Doubts: (1) čl. 4 says that the cantons shall prescribe the rights ('propisat će kantoni'), and a condition may be part of prescribing them; against it, čl. 4 itself names the criterion of residence, the last one, and other items of čl. 3 name their conditions ('pod uvjetima propisanim', 'pod jednakim uvjetima', 'u skladu sa važećim propisima') while item 12 has none. (2) Whether the exemption may be given at all is BIH-2433's and the sibling candidate's question (building-land law čl. 63 st. 6). Compare BIH-2125 (a year of residence for the permanent allowance). Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+  },
+  {
+    "id": "BIH-4404",
+    "title": "Demobilised veteran under 57 in Kanton Sarajevo with an allowance for care by another person: it is not counted in the income for the subsistence allowance (Zakon o dopunskim pravima boraca – branitelja BiH čl. 57 st. 4) vs a monthly benefit under a federal rule that brings the income over 50 % of the lowest pension ends the right (čl. 60 st. 2 item b)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "found_in": "MH-3300",
+    "found_at": "2027-01-02",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 57 st. 4",
+        "quote": "U prihode u smislu stava (2) ovog člana ne uračunava se naknada za tuđu njegu i pomoć ostvarena u skladu sa odredbama Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 60 st. 2 tač. b",
+        "quote": "ostvarivanjem prava na mjesečnu naknadu po federalnom propisu … ukoliko po navedenom demobilizirani branioc ili supruga umrlog demobiliziranog branioca ostvaruje mjesečne prihode u većem iznosu od 50% minimalne penzije isplaćene u Federaciji Bosne i Hercegovine za mjesec decembar prethodne godine"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 57 st. 2",
+        "quote": "ako ostvaruje mjesečne prihode u iznosu manjem od 50% minimalne penzije isplaćene u Federaciji Bosne i Hercegovine za mjesec decembar prethodne godine"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 60 st. 7",
+        "quote": "prvostepeni organ će po službenoj dužnosti na osnovu prijave korisnika ili saznanja na drugi način o razlozima za prestanak prava, donijeti rješenje o prestanku prava"
+      }
+    ],
+    "explanation": "Who: the municipal service that decides on the subsistence allowance and on its end. Witness: an unemployed demobilised veteran of 55 lets a room for a rent below the limit and still has the allowance for care by another person by a decision under the federal social protection law; rent and care allowance together pass 50 % of the lowest pension. By čl. 57 st. 4 the care allowance is not income, so the right is granted; by čl. 60 st. 2 item b it ends, because the veteran has a monthly benefit under a federal rule and the income from these sources is over the limit, and st. 7 has the service decide that of its own motion. Priority: one act, so rank gives no order; neither rule is narrower, since čl. 57 st. 4 covers also those who have no right yet and čl. 60 also other benefits. Doubts: (1) čl. 57 st. 4 speaks of income 'u smislu stava (2) ovog člana', that is on entry; then the right is granted and must be ended on the same facts. (2) A court may read 'mjesečne prihode' in čl. 60 as the income of čl. 57, and nothing collides. (3) The law named in čl. 57 st. 4 gives this allowance now to persons over 65, and the veterans here are under 57; the witness has it from before the change, and how many such decisions are still in force is not known. For others the federal law on persons with disabilities (13/25) governs, which čl. 57 st. 4 does not name. The amount of the lowest pension is not in the corpus, so the witness is stated by its income, not in KM. The federal law has the same pair: BIH-4284. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+  },
+  {
+    "id": "BIH-4405",
+    "title": "Unemployed demobilised veteran with a war honour in Kanton Sarajevo: the monthly supplement for the honour does not affect other rights (FBiH law on holders of war honours čl. 11 st. 2) vs a monthly benefit under a federal rule that brings the income over 50 % of the lowest pension ends the cantonal subsistence allowance (Zakon o dopunskim pravima boraca – branitelja BiH čl. 60 st. 2 item b)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "found_in": "MH-3300",
+    "found_at": "2027-01-02",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "article": "čl. 11 st. 2",
+        "quote": "Mjesečni novčani dodatak iz čl. 5. i 6. ovog Zakona ne utječe na korištenje prava na novčanu naknadu za vrijeme nezaposlenosti … kao ni na ostala prava koja lica iz člana 2. ovog Zakona ostvaruju po drugim propisima."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 60 st. 2 tač. b",
+        "quote": "ostvarivanjem prava na mjesečnu naknadu po federalnom propisu … ukoliko po navedenom demobilizirani branioc ili supruga umrlog demobiliziranog branioca ostvaruje mjesečne prihode u većem iznosu od 50% minimalne penzije isplaćene u Federaciji Bosne i Hercegovine za mjesec decembar prethodne godine"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 57 st. 2",
+        "quote": "ako ostvaruje mjesečne prihode u iznosu manjem od 50% minimalne penzije isplaćene u Federaciji Bosne i Hercegovine za mjesec decembar prethodne godine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "article": "čl. 5 st. 2",
+        "quote": "Osnovica za utvrđivanje mjesečnog novčanog dodatka, prema ovom zakonu, iznosi 730,00 KM"
+      }
+    ],
+    "explanation": "Who: the municipal service that decides on the end of the subsistence allowance. Witness: an unemployed demobilised veteran of 50 receives the allowance and has a small other income below the limit; the supplement for a war honour (50 % of the base of 730 KM for most honours, čl. 5 st. 6) is awarded, and the two together pass 50 % of the lowest pension. The cantonal law ends the allowance, because the supplement is a monthly benefit under a federal rule and čl. 57 st. 4 leaves only a care allowance out of the income. The federal law says that the supplement does not affect the other rights its holder has under other rules. The same clash arises on entry (čl. 57 st. 2). Priority: the federal law is the one to apply across the two legal orders; that does not settle the conflict, and the cantonal law of 2022 is later. Doubts: (1) 'ne utječe na … prava' may be read as addressed to rights already held in 2005; the words have no such limit. (2) It may mean that the supplement does not take a right away as such, while income tests go on counting it; then nothing collides. (3) The federal law on demobilised veterans (54/19, čl. 20) leaves the conditions of this allowance for those outside its čl. 19 to the cantons, without mention of the supplement; the canton may rest on that. The amount of the lowest pension is not in the corpus, so the witness is stated by its income. The paragraphs of the federal law are cited by position. The federal subsistence allowance has the same pair: BIH-2819, to be decided first and alike. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+  },
+  {
+    "id": "BIH-4406",
+    "title": "Household of a holder of a war honour in Kanton Sarajevo whose only income is the monthly supplement: it does not affect other rights (FBiH law on holders of war honours čl. 11 st. 2) vs receipts under the rules on veterans' protection count in the household's income for every right of the cantonal law (KS Zakon o socijalnoj zaštiti čl. 9 st. 1 tač. 4)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "found_in": "MH-3300",
+    "found_at": "2027-01-02",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "article": "čl. 11 st. 2",
+        "quote": "Mjesečni novčani dodatak iz čl. 5. i 6. ovog Zakona ne utječe na korištenje prava na novčanu naknadu za vrijeme nezaposlenosti … kao ni na ostala prava koja lica iz člana 2. ovog Zakona ostvaruju po drugim propisima."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+        "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+        "article": "čl. 9 st. 1 tač. 4",
+        "quote": "primanja po propisima iz invalidsko-boračke zaštite i zaštite civilnih žrtava rata"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+        "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+        "article": "čl. 19 st. 1",
+        "quote": "Stalna novčana pomoć utvrđuje se u mjesečnom iznosu u visini razlike ukupnih prihoda članova domaćinstva i iznosa najnižeg primanja domaćinstva koji se smatra dovoljnim za izdržavanje u smislu člana 18. ovog zakona."
+      }
+    ],
+    "explanation": "Who: the Cantonal centre for social work, which decides on the permanent allowance. Witness: a holder of a war honour living alone, unable to work and without property, has no income but the supplement of 365 KM a month (50 % of 730 KM). In 2026 the amount held sufficient for one person is 240 KM. With the supplement counted there is no difference to pay and the allowance is refused; without it the allowance is due. The federal law says that the supplement does not affect the rights its holder has under other rules. That the honours law belongs to the rules on veterans' protection follows from its čl. 3 ('drugim propisima iz oblasti boračko-invalidske zaštite'). Priority: the federal law is the one to apply across the two legal orders; that does not settle the conflict. Doubts: (1) the permanent allowance is for those without enough income to live on, and counting all income is its nature; 'ne utječe' may then mean only that the supplement does not take a right away as such. (2) The federal social protection law leaves it to the cantons which income counts, and may be the later and special rule. (3) čl. 11 st. 2 may speak of rights already held. Compare BIH-2979 (child allowance), BIH-2819 and BIH-2130. Text: both laws as consolidated by the project, not official consolidated texts. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+  },
+  {
+    "id": "BIH-4407",
+    "title": "Demobilised veteran in Kanton Sarajevo who dies while the claim to the subsistence allowance is being decided: the close family go on using the right whose procedure the deceased began (Zakon o dopunskim pravima boraca – branitelja BiH čl. 73 st. 2) vs the right ends by death and cannot pass to another person (čl. 60 st. 2 item a, st. 6)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "found_in": "MH-3300",
+    "found_at": "2027-01-02",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 73 st. 2",
+        "quote": "U slučaju smrti borca - branitelja BiH i ratnog vojnog invalida, po ovom zakonu, nastavljaju koristiti dopunska prava za koja je umrli započeo proceduru ostvarivanja za života njegovi članovi uže porodice"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 60 st. 6",
+        "quote": "Pravo na novčanu egzistencijalnu naknadu ne može se prenijeti na drugo lice."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 60 st. 2 tač. a",
+        "quote": "smrću korisnika"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 73 st. 1",
+        "quote": "ne mogu se nasljeđivati, niti prenositi na druga lica"
+      }
+    ],
+    "explanation": "Who: the municipal service that decides on the allowance. Witness: a demobilised veteran claims the allowance and dies before the ruling, leaving a child of 16. By čl. 73 st. 2 the child goes on using the right for which the procedure was begun; by čl. 60 the right ends with the user's death and cannot be transferred. The allowance is a 'dopunsko pravo' of this law (chapter II, section G). Priority: one act; čl. 73 st. 2 is special in that it needs a procedure begun in life, čl. 60 st. 6 in that it concerns one right; the conditions cross and neither is the exception of the other. Doubts: (1) a court may hold čl. 60 the special rule for this allowance and apply čl. 73 st. 2 to one-off rights (housing, building-land fees, scholarships), for which its last words, 'do realizacije ostarivanja započetog prava', are written. (2) čl. 60 st. 2 item a speaks of a user ('korisnik'), and the witness had not yet a ruling; st. 6 has no such limit. (3) The family may be given only the payments due up to the death, which would agree with both. (4) čl. 57 st. 3 gives the widow a right of her own, so the witness is a child. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+  },
+  {
+    "id": "BIH-4408",
+    "title": "'Demobilised veteran' in the Kanton Sarajevo law on supplementary rights: as defined by the federal law on veterans' rights, to 23 December 1996 and without a length of service (čl. 2 st. 1 item e) vs as defined by the federal law on demobilised veterans, at least a year up to 22 April 1996 (čl. 2 st. 5)",
+    "kind": "definition_defect",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "found_in": "MH-3300",
+    "found_at": "2027-01-02",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 2 st. 1",
+        "quote": "e) demobilizirani branioc, … smatraju se lica koja su definirana čl. 2, 3. i 4. Zakona o pravima branilaca i članova njihovih porodica."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 2 st. 5",
+        "quote": "Pod pojmom demobilizirani branioc i članovi porodice demobiliziranog branioca smatraju se lica definirana čl. 2. i 3. Zakona o pravima demobiliziranih branilaca i članova njihovih porodica."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o pravima branilaca i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+        "article": "čl. 2 st. 1",
+        "quote": "od 18.09.1991. do 23.12.1996. godine, odnosno do prestanka neposredne ratne opasnosti i koji su demobilizirani rješenjem nadležnog vojnog organa"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+        "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+        "article": "čl. 2 st. 1",
+        "quote": "koji je učestvovao u pripremama za odbranu ili u odbrani Bosne i Hercegovine u periodu od 18.09.1991. do 22.04.1996. godine minimalno godinu dana"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 57 st. 2",
+        "quote": "pod uvjetom da je bio pripadnik Oružanih snaga najmanje godinu dana"
+      }
+    ],
+    "explanation": "Who: the body that decides whether a claimant is a demobilised veteran. Witness: a person who entered the armed forces on 1 November 1995 and was demobilised by ruling in the middle of December 1996 has more than thirteen months of service, so the year of čl. 4 st. 1 and čl. 57 st. 2 is there. By čl. 2 st. 1 item e the person is a demobilised veteran (service to 23. 12. 1996); by čl. 2 st. 5 not, because only the months up to 22. 4. 1996 count and they are fewer than twelve. The subsistence allowance turns on it. Compare BIH-2976 (a defect of the same form). Doubts: the law of 33/04 has no definition named 'demobilizirani branilac'; its čl. 2 st. 1 defines 'branilac' and names demobilisation by ruling as a mark of it, so item e may be read as an empty reference that st. 5 fills; or as the category for the rights that are not in the law of 2019. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md.",
+    "defect": {
+      "term": "demobilizirani branioc",
+      "definition_norms": [
+        1,
+        2
+      ],
+      "failure": "unsatisfiable",
+      "why": "A person whose service reaches a year only with months after 22 April 1996 is a demobilised veteran by the law named in st. 1 and is not by the law named in st. 5; no meaning of the term satisfies both.",
+      "reading": "Both paragraphs are read as full definitions of the term for the whole act. On the other reading st. 1 item e only names the category and st. 5 alone defines it, and there is no defect; for the first reading speak the same words 'Pod pojmom … smatraju se' in both paragraphs."
+    }
+  },
+  {
+    "id": "BIH-4409",
+    "title": "Permanent allowance in Kanton Sarajevo for a person living alone with an income of 100 KM: is 240 KM (Instrukcija o iznosima čl. 2 st. 1 item c) vs is the difference between the income and the sufficient amount, 140 KM (Zakon o socijalnoj zaštiti čl. 19 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "found_in": "MH-3300",
+    "found_at": "2027-01-02",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Instrukcija o iznosima novčanih davanja po Zakonu o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Kantona Sarajevo 20/26",
+        "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/20_26.pdf",
+        "article": "čl. 2 st. 1 tač. c",
+        "quote": "Iznos stalne novčane pomoći za jednog člana domaćinstva iznosi 240,00 KM, a za svakog narednog člana domaćinstva se uvećava za 48,00 KM."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+        "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+        "article": "čl. 19 st. 1",
+        "quote": "Stalna novčana pomoć utvrđuje se u mjesečnom iznosu u visini razlike ukupnih prihoda članova domaćinstva i iznosa najnižeg primanja domaćinstva koji se smatra dovoljnim za izdržavanje u smislu člana 18. ovog zakona."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Instrukcija o iznosima novčanih davanja po Zakonu o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Kantona Sarajevo 20/26",
+        "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/20_26.pdf",
+        "article": "čl. 2 st. 1 tač. a",
+        "quote": "Iznos najnižeg primanja domaćinstva koji se smatra dovoljnim za izdržavanje jednočlanog domaćinstva je 30% prosječne neto plaće - 240,00 KM"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "article": "čl. 25",
+        "quote": "Stalna novčana pomoć utvrđuje se u mjesečnom iznosu u visini razlike svih prihoda članova domaćinstva i iznosa najnižeg primanja domaćinstva koji se smatra dovoljnim za izdržavanje, u smislu člana 27. ovog zakona."
+      }
+    ],
+    "explanation": "Who: the Cantonal centre for social work, which sets the allowance. Witness: a person living alone who meets the conditions for the allowance has an income of 100 KM a month in 2026. The sufficient amount is 240 KM (30 % of 800 KM). The law gives the difference, 140 KM; the instruction says the amount of the allowance is 240 KM. Priority: the law stands over the instruction, and the federal law says the same as the cantonal one; the instruction cannot change the amount. Doubt: item c may be meant as the amount for a household with no income, the highest the allowance can be; its figures are those of item a. The words say 'iznosi', not 'do visine', which the same article uses for the one-off and the exceptional aid (st. 3), and name no such case. Whoever reads item c as the amount without income has no conflict. Text: the instruction as published; the law as consolidated by the project, not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+  },
+  {
+    "id": "BIH-4410",
+    "title": "Child allowance in Kanton Sarajevo for a family that has three or more children and also a ground independent of number: 92.40 KM for each child (Instrukcija o iznosima čl. 4 st. 1 item d) vs the allowance raised by 50 % and by 10 % of its amount, 89.60 KM (Zakon o socijalnoj zaštiti čl. 136 st. 4, 5)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "found_in": "MH-3300",
+    "found_at": "2027-01-02",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Instrukcija o iznosima novčanih davanja po Zakonu o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Kantona Sarajevo 20/26",
+        "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/20_26.pdf",
+        "article": "čl. 4 st. 1 tač. d",
+        "quote": "Iznos uvećanog dodatka na djecu (član 136. st. (4) i (5) Zakona) 92,40 KM"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+        "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+        "article": "čl. 136 st. 4",
+        "quote": "Iznos dodatka na djecu, za djecu, odnosno porodicu iz stava 1. ovog člana se uvećava za 50% iznosa dodatka na djecu za svako dijete."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+        "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+        "article": "čl. 136 st. 5",
+        "quote": "Iznos dodatka na djecu, za djecu, odnosno porodicu iz stava 2. ovog člana se uvećava za 10% iznosa dodatka na djecu za svako dijete"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Instrukcija o iznosima novčanih davanja po Zakonu o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Kantona Sarajevo 20/26",
+        "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/20_26.pdf",
+        "article": "čl. 4 st. 1 tač. a",
+        "quote": "Iznos dodatka na djecu (7% od prosječne neto plaće, član 136. stav (3) Zakona) 56,00 KM"
+      }
+    ],
+    "explanation": "Who: the body that pays the child allowance. Witness: a family with three children, one of them with an established disability of 90 %. The basic amount in 2026 is 56 KM (7 % of 800 KM). St. 4 and st. 5 each add a share of 'iznosa dodatka na djecu': 28 KM and 5.60 KM, together 89.60 KM. The instruction gives 92.40 KM, which is 56 × 1.5 × 1.1: it takes the 10 % on the amount already raised. The difference is 2.80 KM a child each month, in the family's favour. Priority: the law stands over the instruction. Doubts: (1) 'iznos dodatka' in st. 5 may be the amount the family has after st. 4, and then 92.40 KM is right. (2) st. 3 lets the Ministry set the basic amount and gives only a minimum, so a higher payment may be within its power; but the instruction sets the basic amount at 56 KM and cites st. 4 and 5 for this item. Text: the instruction as published; the law as consolidated by the project, not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+  },
+  {
     "id": "BIH-4451",
     "title": "Civilian with 30 % bodily damage from the war, West Herzegovina Canton: no civilian victim of war below 40 % (Zakon o socijalnoj zaštiti čl. 128 st. 1) vs the status from 20 % and priority in employment with it (FBiH Zakon o zaštiti civilnih žrtava rata čl. 10 st. 1, 11 st. 1)",
     "kind": "permission_conflict",

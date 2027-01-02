@@ -247,6 +247,8 @@ import BihLaw.Discovery.K10Zpnps27
 import BihLaw.Discovery.K10Zps101
 import BihLaw.Discovery.K10Zup22
 import BihLaw.Discovery.K10Zup36
+import BihLaw.Discovery.KsDpb37
+import BihLaw.Discovery.KsDpb63
 import BihLaw.Discovery.KsImovina14V2019
 import BihLaw.Discovery.KsImovina14
 import BihLaw.Discovery.KsJrm10

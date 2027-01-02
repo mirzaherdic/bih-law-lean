@@ -1,0 +1,89 @@
+{
+ "act_dir": "canton-sarajevo/zakon-o-dopunskim-pravima-boraca-branitelja-bosne-i-hercegovine",
+ "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+ "jurisdiction": "canton-sarajevo",
+ "canton_name": "Sarajevo",
+ "rank": "law",
+ "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+ "version": "31/22 with 8/24 and 13/25 applied (not an official consolidated text)",
+ "id": "ks-dpb-37",
+ "module": "KsDpb37",
+ "title": "Kanton Sarajevo Zakon o dopunskim pravima boraca – branitelja čl. 37 st. 2, 3: the highest amount for housing needs, by the recipient and the purpose",
+ "situation": {
+  "name": "HousingGrant",
+  "doc": "A grant for housing needs, by whether it is one of st. 3 (recipient and purpose together)."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "exc",
+   "kind": "bool",
+   "name": "a grant of st. 3: to a holder of a war honour or a family member, for pooling funds to buy a flat",
+   "evidence": {
+    "article": "čl. 37 st. 3",
+    "quote": "prilikom ostvarivanja prava na udruživanje sredstava za kupovinu stana"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Ceiling",
+  "doc": "the highest amount that can be granted",
+  "values": [
+   {
+    "ctor": "k15",
+    "label": "15.000 KM"
+   },
+   {
+    "ctor": "k30",
+    "label": "30.000 KM"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every grant of čl. 37 st. 1",
+  "evidence": {
+   "article": "čl. 37 st. 1",
+   "quote": "Za rješavanje stambenih potreba dodjeljuju se jednokratna bespovratna sredstva"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 37 st. 2",
+   "norm": "canton-sarajevo/zakon-o-dopunskim-pravima-boraca-branitelja-bosne-i-hercegovine#cl-37-2",
+   "when": [],
+   "out": "k15",
+   "evidence": "Sredstva iz stava (1) ovog člana mogu se dodijeliti do visine iznosa 15.000 KM.",
+   "unless": [
+    {
+     "field": "exc",
+     "is": true,
+     "cite": "čl. 37 st. 3",
+     "words": "Izuzetno od stava (2) ovog člana",
+     "reading": "st. 3 calls itself the exception to st. 2"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 37 st. 3",
+   "norm": "canton-sarajevo/zakon-o-dopunskim-pravima-boraca-branitelja-bosne-i-hercegovine#cl-37-3",
+   "given": [
+    [
+     "exc",
+     true,
+     "prilikom ostvarivanja prava na udruživanje sredstava za kupovinu stana"
+    ]
+   ],
+   "when": [],
+   "out": "k30",
+   "evidence": "Izuzetno od stava (2) ovog člana dobitnicima ratnih priznanja i odlikovanja i članova porodica poginulih, umrlih i nestalih dobitnika ratnih priznanja i odlikovanja prilikom ostvarivanja prava na udruživanje sredstava za kupovinu stana mogu se dodijeliti sredstva do visine iznosa 30.000 KM."
+  }
+ ],
+ "readings": [
+  "The two ceilings are compared as the highest amount that applies to a grant, so 15.000 KM and 30.000 KM for one grant would clash.",
+  "Recipient and purpose of st. 3 are one feature: the exception needs both, and a holder of an honour who asks for building material stays under st. 2."
+ ],
+ "outside": [],
+ "known": []
+}

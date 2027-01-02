@@ -235,7 +235,7 @@ Act: `canton-sarajevo/zakon-o-pruzanju-besplatne-pravne-pomoci` (1/12 with 26/14
 ## Veterans' law, day workshops decree and instruction on amounts: norms (MH-3296)
 
 Acts: `canton-sarajevo/zakon-o-dopunskim-pravima-boraca-branitelja-bosne-i-hercegovine` (31/22, 8/24, 13/25; 258 norms), `canton-sarajevo/uredba-o-realizaciji-dnevne-radno-okupacione-radionice-i-pruzanja-podrske-osobama-sa-invaliditetom` (39/24, 41/25; 7),
-`canton-sarajevo/instrukcija-o-iznosima-novcanih-davanja-po-zakonu-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` (20/26; 56). Every paragraph and item is linked or reviewed; conventions: `corpus/conventions/social-protection.md` (MH-3296). Leads read in the text, not searched or decided (the search is MH-3300):
+`canton-sarajevo/instrukcija-o-iznosima-novcanih-davanja-po-zakonu-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` (20/26; 56). Every paragraph and item is linked or reviewed; conventions: `corpus/conventions/social-protection.md` (MH-3296). Leads read in the text; searched in MH-3300, with the outcome of each in `documentation/leads/mh-3300-ks-veterans-law.md`:
 
 - **The decree ran out.** It carries the services only to 31. 12. 2026 (čl. 2 st. 1), and every norm but the final provision says so. No issue of 2027 was listed on 2027-01-02: check for an extension before using it as current law.
 - **Floor and ceiling of the subsistence allowance**: čl. 59 st. 4 forbids an amount below the previous year's; čl. 61 st. 3 keeps the total within the budget line by a coefficient that depends on the number of beneficiaries. More beneficiaries with the same budget cannot satisfy both.

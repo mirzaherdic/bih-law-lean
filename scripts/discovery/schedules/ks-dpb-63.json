@@ -1,0 +1,139 @@
+{
+ "act_dir": "canton-sarajevo/zakon-o-dopunskim-pravima-boraca-branitelja-bosne-i-hercegovine",
+ "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+ "jurisdiction": "canton-sarajevo",
+ "canton_name": "Sarajevo",
+ "rank": "law",
+ "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+ "version": "31/22 with 8/24 and 13/25 applied (not an official consolidated text)",
+ "id": "ks-dpb-63",
+ "module": "KsDpb63",
+ "title": "Kanton Sarajevo Zakon o dopunskim pravima boraca – branitelja čl. 63 st. 3: the payment for personal assistance as a share of the base, by degree of care",
+ "situation": {
+  "name": "AssistanceCase",
+  "doc": "A war military invalid with the right to the allowance for care by another person, by the degree of care."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "degree",
+   "kind": "enum",
+   "type": "CareDegree",
+   "name": "stepen tuđe njege",
+   "evidence": {
+    "article": "čl. 63 st. 1",
+    "quote": "ratni vojni invalidi kojima je priznato pravo na dodatak za njegu i pomoć od drugog lica"
+   },
+   "values": [
+    {
+     "ctor": "i",
+     "label": "I stepenom tuđe njege",
+     "evidence": {
+      "article": "čl. 63 st. 3",
+      "quote": "sa I stepenom tuđe njege"
+     }
+    },
+    {
+     "ctor": "ii",
+     "label": "II stepenom tuđe njege",
+     "evidence": {
+      "article": "čl. 63 st. 3",
+      "quote": "sa II stepenom tuđe njege"
+     }
+    },
+    {
+     "ctor": "iii",
+     "label": "III stepenom tuđe njege",
+     "evidence": {
+      "article": "čl. 63 st. 3",
+      "quote": "sa III stepenom tuđe njege"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Share",
+  "doc": "the payment as a share of the base of st. 2",
+  "values": [
+   {
+    "ctor": "p40",
+    "label": "40% od osnovice"
+   },
+   {
+    "ctor": "p28",
+    "label": "28% od osnovice"
+   },
+   {
+    "ctor": "p20",
+    "label": "20% od osnovice"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every war military invalid of one of the three degrees of care",
+  "evidence": {
+   "article": "čl. 63 st. 1",
+   "quote": "ostvaruju pravo na mjesečna novčana primanja za personalnu asistenciju"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 63 st. 3 sentence 1",
+   "norm": "canton-sarajevo/zakon-o-dopunskim-pravima-boraca-branitelja-bosne-i-hercegovine#cl-63-3",
+   "given": [
+    [
+     "degree",
+     "i",
+     "sa I stepenom tuđe njege"
+    ]
+   ],
+   "when": [],
+   "out": "p40",
+   "evidence": "Za ratne vojne invalide sa I stepenom tuđe njege mjesečna novčana primanja ostvaruju se u iznosu 40% od osnovice iz stava (2) ovog člana, zaokružen na cijeli broj."
+  },
+  {
+   "cite": "čl. 63 st. 3 sentence 2",
+   "norm": "canton-sarajevo/zakon-o-dopunskim-pravima-boraca-branitelja-bosne-i-hercegovine#cl-63-3.2",
+   "given": [
+    [
+     "degree",
+     "ii",
+     "sa II stepenom tuđe njege"
+    ]
+   ],
+   "when": [],
+   "out": "p28",
+   "evidence": "Za ratne vojne invalide sa II stepenom tuđe njege mjesečna novčana primanja ostvaruju se u iznosu 28% od osnovice iz stava (2) ovog člana, zaokružen na cijeli broj."
+  },
+  {
+   "cite": "čl. 63 st. 3 sentence 3",
+   "norm": "canton-sarajevo/zakon-o-dopunskim-pravima-boraca-branitelja-bosne-i-hercegovine#cl-63-3.3",
+   "given": [
+    [
+     "degree",
+     "iii",
+     "sa III stepenom tuđe njege"
+    ]
+   ],
+   "when": [],
+   "out": "p20",
+   "evidence": "Za ratne vojne invalide sa III stepenom tuđe njege mjesečna novčana primanja ostvaruju se u iznosu 20% od osnovice iz stava (2) ovog člana, zaokružen na cijeli broj."
+  }
+ ],
+ "readings": [
+  "The three degrees are those of the federal law on the rights of veterans; a paraplegic (st. 1) is taken by his degree of care, since st. 3 names no other share.",
+  "Rounding to a whole number is left out: it is the same for the three degrees."
+ ],
+ "outside": [
+  {
+   "article": "čl. 63 st. 2",
+   "quote": "uz primjenu koeficijenta za obračun",
+   "status": "unsupported",
+   "why": "the Government's coefficient, a value computed from the budget"
+  }
+ ],
+ "known": []
+}

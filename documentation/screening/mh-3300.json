@@ -1,0 +1,234 @@
+{
+ "issue": "MH-3300",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton Sarajevo veterans' law, decree on day workshops and instruction on social protection amounts, within themselves and against the FBiH and cantonal acts they meet",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/zakon-o-dopunskim-pravima-boraca-branitelja-bosne-i-hercegovine",
+   "fingerprint": "4bb4f962e14203f3324556aeaa1b2f4ef86433357bd1173676f13fc341266392",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/uredba-o-realizaciji-dnevne-radno-okupacione-radionice-i-pruzanja-podrske-osobama-sa-invaliditetom",
+   "fingerprint": "c81d89f5ac09a9705ea63f73b3f104d0b5036c461afc75b3b22f256f9f3dbcaa",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/instrukcija-o-iznosima-novcanih-davanja-po-zakonu-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+   "fingerprint": "5a8ec721708fd5a38e5e59922564e0d83dc2437af88b626765c8b3c8f248865e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Veterans' law (all)",
+     "decree 39/24 (all)",
+     "instruction 20/26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3300-ks-veterans-law.md"
+    ],
+    "note": "Every article read and compared within the acts and with the acts named in the leads file; dropped pairs and reasons are there. The bylaws under the veterans' law have no norms yet and are searched in MH-3611.",
+    "findings": [
+     "BIH-4401",
+     "BIH-4402",
+     "BIH-4403",
+     "BIH-4404",
+     "BIH-4405",
+     "BIH-4406",
+     "BIH-4407",
+     "BIH-4409",
+     "BIH-4410"
+    ],
+    "related": [
+     "BIH-2818",
+     "BIH-2819",
+     "BIH-2979",
+     "BIH-4284",
+     "BIH-2624",
+     "BIH-2433"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Veterans' law čl. 37 st. 2, 3",
+     "Veterans' law čl. 63 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3300-ks-veterans-law.md",
+     "scripts/discovery/schedules/ks-dpb-37.json",
+     "scripts/discovery/schedules/ks-dpb-63.json",
+     "BihLaw/Discovery/KsDpb37.lean",
+     "BihLaw/Discovery/KsDpb63.lean"
+    ],
+    "note": "Highest amount for housing needs by recipient and purpose, and share for personal assistance by degree of care: fresh Lean search, no overlap; the two paragraphs of čl. 37 are apart only by 'Izuzetno'.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only ks-dpb-37 ks-dpb-63"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "decree 39/24 (all)",
+     "instruction 20/26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3300-ks-veterans-law.md"
+    ],
+    "note": "No second rule sorts the same categories to another outcome; each amount has one row."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Veterans' law čl. 57 st. 2, 3, 59, 60 st. 2, 61",
+     "instruction čl. 1, 2, 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3300-ks-veterans-law.md"
+    ],
+    "note": "Limits as a share of the lowest pension, a coefficient computed from the budget and the number of users, and amounts computed from averages: no tool takes them. Read by hand; the instruction's amounts recomputed (leads file)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Veterans' law čl. 4, 31–34, 54",
+     "decree 39/24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3300-ks-veterans-law.md"
+    ],
+    "note": "Single limits of time, area or age with one outcome."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Veterans' law (all)",
+     "decree 39/24 (all)",
+     "instruction 20/26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3300-ks-veterans-law.md"
+    ],
+    "note": "Joined conditions and in-text references read. The wrong references of čl. 26 st. 5 and čl. 80 leave their rules alive.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Veterans' law (all)",
+     "decree 39/24 (all)",
+     "instruction 20/26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3300-ks-veterans-law.md"
+    ],
+    "note": "Every duty read with what it needs. The duties of the Government in čl. 59 st. 4 and čl. 61 st. 3 can each be met alone; that they cannot be met together is BIH-4401 (semantic).",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "Veterans' law (all)",
+     "decree 39/24 (all)",
+     "instruction 20/26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3300-ks-veterans-law.md"
+    ],
+    "note": "definitions.py: 5 definitions, no circle, no pair; it does not take the list of čl. 2 st. 1, read by hand: 'demobilizirani branioc' is defined twice by reference to two federal laws.",
+    "findings": [
+     "BIH-4408"
+    ],
+    "related": [
+     "BIH-2976"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/zakon-o-dopunskim-pravima-boraca-branitelja-bosne-i-hercegovine corpus/canton-sarajevo/uredba-o-realizaciji-dnevne-radno-okupacione-radionice-i-pruzanja-podrske-osobama-sa-invaliditetom corpus/canton-sarajevo/instrukcija-o-iznosima-novcanih-davanja-po-zakonu-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Veterans' law čl. 1, 2, 4, 57–63, 69–73",
+     "decree čl. 1, 2",
+     "instruction čl. 1, 2, 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3300-ks-veterans-law.md"
+    ],
+    "note": "The express domains read against the provisions. A first-instance body not named for some rights follows from ZUP čl. 19; the instruction's omission of čl. 150a st. 5 leaves the law to apply."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Veterans' law čl. 81–83",
+     "decree čl. 2 st. 1 and final provisions",
+     "instruction čl. 5, 6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3300-ks-veterans-law.md"
+    ],
+    "note": "The norms of every candidate govern together in 2026, those of the veterans' law also today. The decree ran to 31. 12. 2026; no issue of 2027 was available on 2027-01-02. The instruction's effect from 1. 3. 2026: no rule against it found (leads file)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Veterans' law čl. 59, 61"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3300-ks-veterans-law.md"
+    ],
+    "note": "A floor for each payment under a ceiling for the year's total, with a number of users the act does not fix: no tool takes it. Read by hand: BIH-4401 (semantic)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "decree 39/24 (all)",
+     "instruction 20/26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3300-ks-veterans-law.md"
+    ],
+    "note": "No shares of one whole and no composition rules."
+   }
+  ]
+ }
+}

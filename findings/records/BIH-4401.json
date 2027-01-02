@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4401",
+  "title": "Subsistence allowance of demobilised veterans in Kanton Sarajevo when more users share the same budget line: the lowered amount may not be below last year's (Zakon o dopunskim pravima boraca – branitelja BiH čl. 59 st. 4) vs the coefficient must keep the year's total within the budget line (čl. 61 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-3300",
+  "found_at": "2027-01-02",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+      "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+      "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+      "article": "čl. 59 st. 4",
+      "quote": "Ukoliko dođe do umanjenja iznosa mjesečne novčane egzistencijalne naknade isti ne može biti manji od onog koji je ostvaren u prethodnoj godini."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+      "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+      "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+      "article": "čl. 61 st. 3",
+      "quote": "Vlada Kantona nakon usvajanja budžeta, po potrebi, a najmanje jednom godišnje donosi odluku kojom se utvrđuje koeficijent za obračun i iznos novčane egzistencijalne naknade, u zavisnosti od broja korisnika na način da ukupan iznos potrebnih sredstava na nivou fiskalne godine ne prelazi iznos u Budžetu Kantona za te namjene."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+      "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+      "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+      "article": "čl. 61 st. 2",
+      "quote": "Ukoliko iznos pojedinačne naknade iz člana 59. ovog zakona, pomnožen sa brojem korisnika, bude zahtjevao veći iznos sredstava obezbjeđenih za te namjene u Budžetu Kantona, primjenjivaće se koeficijent za obračun."
+    }
+  ],
+  "explanation": "Who: the Government of the Canton, which decides the coefficient and the amount. Witness: last year 100 users of equal service were paid 100 KM a month each, and the budget line of 120,000 KM was used up; this year there are 120 such users and the line is the same. By čl. 59 st. 4 the amount may not be under 100 KM, which needs 144,000 KM; by čl. 61 st. 3 the total may not pass 120,000 KM, which leaves 83.33 KM. No amount does both. (The numbers are invented; the law fixes neither.) Priority: one act and one time of adoption, so rank and date give no order; each rule is written for the case that money is short, so neither is narrower. Doubts: (1) the Assembly can raise the budget line, and čl. 59 st. 4 may be read as addressed to it; but čl. 61 st. 3 binds the Government after the budget is adopted, and it has no power over the line. (2) čl. 59 st. 4 may be read of the amount before the coefficient ('iznos' of st. 1 and 2) and čl. 61 of the payment after it; the word 'umanjenja' speaks against it, since st. 1 to 3 provide only for adjustment and increase, and the coefficient of čl. 61 is the only lowering in the law. Compare BIH-2818 (the same question in the federal law, candidate) and BIH-2983 (rejected: there the floor was on the base and the coefficient on the payment). Čl. 47 st. 2 and čl. 55 st. 4 have a like floor but bind the amount only 'u skladu sa raspoloživim sredstvima', so they are not claimed. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+}

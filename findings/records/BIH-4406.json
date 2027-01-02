@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4406",
+  "title": "Household of a holder of a war honour in Kanton Sarajevo whose only income is the monthly supplement: it does not affect other rights (FBiH law on holders of war honours čl. 11 st. 2) vs receipts under the rules on veterans' protection count in the household's income for every right of the cantonal law (KS Zakon o socijalnoj zaštiti čl. 9 st. 1 tač. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-3300",
+  "found_at": "2027-01-02",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+      "article": "čl. 11 st. 2",
+      "quote": "Mjesečni novčani dodatak iz čl. 5. i 6. ovog Zakona ne utječe na korištenje prava na novčanu naknadu za vrijeme nezaposlenosti … kao ni na ostala prava koja lica iz člana 2. ovog Zakona ostvaruju po drugim propisima."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+      "article": "čl. 9 st. 1 tač. 4",
+      "quote": "primanja po propisima iz invalidsko-boračke zaštite i zaštite civilnih žrtava rata"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+      "article": "čl. 19 st. 1",
+      "quote": "Stalna novčana pomoć utvrđuje se u mjesečnom iznosu u visini razlike ukupnih prihoda članova domaćinstva i iznosa najnižeg primanja domaćinstva koji se smatra dovoljnim za izdržavanje u smislu člana 18. ovog zakona."
+    }
+  ],
+  "explanation": "Who: the Cantonal centre for social work, which decides on the permanent allowance. Witness: a holder of a war honour living alone, unable to work and without property, has no income but the supplement of 365 KM a month (50 % of 730 KM). In 2026 the amount held sufficient for one person is 240 KM. With the supplement counted there is no difference to pay and the allowance is refused; without it the allowance is due. The federal law says that the supplement does not affect the rights its holder has under other rules. That the honours law belongs to the rules on veterans' protection follows from its čl. 3 ('drugim propisima iz oblasti boračko-invalidske zaštite'). Priority: the federal law is the one to apply across the two legal orders; that does not settle the conflict. Doubts: (1) the permanent allowance is for those without enough income to live on, and counting all income is its nature; 'ne utječe' may then mean only that the supplement does not take a right away as such. (2) The federal social protection law leaves it to the cantons which income counts, and may be the later and special rule. (3) čl. 11 st. 2 may speak of rights already held. Compare BIH-2979 (child allowance), BIH-2819 and BIH-2130. Text: both laws as consolidated by the project, not official consolidated texts. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+}

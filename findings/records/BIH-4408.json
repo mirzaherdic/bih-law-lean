@@ -1,0 +1,68 @@
+{
+  "id": "BIH-4408",
+  "title": "'Demobilised veteran' in the Kanton Sarajevo law on supplementary rights: as defined by the federal law on veterans' rights, to 23 December 1996 and without a length of service (čl. 2 st. 1 item e) vs as defined by the federal law on demobilised veterans, at least a year up to 22 April 1996 (čl. 2 st. 5)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-3300",
+  "found_at": "2027-01-02",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+      "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+      "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+      "article": "čl. 2 st. 1",
+      "quote": "e) demobilizirani branioc, … smatraju se lica koja su definirana čl. 2, 3. i 4. Zakona o pravima branilaca i članova njihovih porodica."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+      "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+      "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+      "article": "čl. 2 st. 5",
+      "quote": "Pod pojmom demobilizirani branioc i članovi porodice demobiliziranog branioca smatraju se lica definirana čl. 2. i 3. Zakona o pravima demobiliziranih branilaca i članova njihovih porodica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+      "article": "čl. 2 st. 1",
+      "quote": "od 18.09.1991. do 23.12.1996. godine, odnosno do prestanka neposredne ratne opasnosti i koji su demobilizirani rješenjem nadležnog vojnog organa"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+      "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+      "article": "čl. 2 st. 1",
+      "quote": "koji je učestvovao u pripremama za odbranu ili u odbrani Bosne i Hercegovine u periodu od 18.09.1991. do 22.04.1996. godine minimalno godinu dana"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+      "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+      "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+      "article": "čl. 57 st. 2",
+      "quote": "pod uvjetom da je bio pripadnik Oružanih snaga najmanje godinu dana"
+    }
+  ],
+  "explanation": "Who: the body that decides whether a claimant is a demobilised veteran. Witness: a person who entered the armed forces on 1 November 1995 and was demobilised by ruling in the middle of December 1996 has more than thirteen months of service, so the year of čl. 4 st. 1 and čl. 57 st. 2 is there. By čl. 2 st. 1 item e the person is a demobilised veteran (service to 23. 12. 1996); by čl. 2 st. 5 not, because only the months up to 22. 4. 1996 count and they are fewer than twelve. The subsistence allowance turns on it. Compare BIH-2976 (a defect of the same form). Doubts: the law of 33/04 has no definition named 'demobilizirani branilac'; its čl. 2 st. 1 defines 'branilac' and names demobilisation by ruling as a mark of it, so item e may be read as an empty reference that st. 5 fills; or as the category for the rights that are not in the law of 2019. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md.",
+  "defect": {
+    "term": "demobilizirani branioc",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "A person whose service reaches a year only with months after 22 April 1996 is a demobilised veteran by the law named in st. 1 and is not by the law named in st. 5; no meaning of the term satisfies both.",
+    "reading": "Both paragraphs are read as full definitions of the term for the whole act. On the other reading st. 1 item e only names the category and st. 5 alone defines it, and there is no defect; for the first reading speak the same words 'Pod pojmom … smatraju se' in both paragraphs."
+  }
+}
