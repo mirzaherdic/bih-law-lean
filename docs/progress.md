@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2289 · Cross-check of the state civil service law: BIH-2483 (refused oath) certified; BIH-2482 (new advertisement after an annulled one) proved twice, stays a candidate
 - 2027-01-02 · MH-2290 · Cross-check: BIH-2484 and BIH-2487 certified; BIH-2485 proved twice, stays a candidate (whether the reserve list may be used after the probation is left open by the text)
 - 2027-01-02 · MH-2287 · Cross-check of BIH-2470 to 2474 (ZDK and SBK police salary bases 2024 to 2026 against the federal 90% cap): all proved twice, stay candidates, since the text leaves open whether the cap of čl. 33 st. 1 reaches an act that sets only the base
 - 2027-01-02 · MH-2278 · Cross-check of BIH-2454 (USK police salary base 2024 against the federal 90% cap): proved twice, stays a candidate, since the text leaves open whether the cap of čl. 33 st. 1 reaches an agreement on the base
