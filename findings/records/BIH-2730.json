@@ -3,7 +3,7 @@
   "title": "Additional training for 2026: five modules listed (FBiH training programme for 2026, point 13.1) vs the pair of educators carries out three (point 20.4)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the pair of educators engaged for a group, the Ministry that approves their plan and pays by the teaching unit (points 4.4, 22.3), and the trainees, whose 70 % attendance (point 24.1) is counted on three or on five modules. Point 13.1 has the additional training held through the modules it lists, a) to e), five of them; point 20.4 has the pair carry out three. A pair that holds all five exceeds point 20.4; one that holds three leaves out two of point 13.1, and nothing says which. Doubts for the certify session: (1) point 13.1 itself says 'tri' above a list of five, so the number was most likely left over when modules were added; read as a slip in both places, five modules are due and nothing collides; (2) 'tri modula' in point 20.4 may be a least number, met by holding five; (3) the list may be a stock from which three are chosen. Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words in point 20.4, but its point 13.1 lists three modules, so there the numbers agree; that for 2027 was not posted on 2026-12-25.",
   "found_in": "MH-1619",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2730",
+    "theorem": "BihLaw.Findings.Bih2730.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-3070): BihLaw.Findings.Bih2730.not_genuine. Points 13.1 and 20.4 both say three ('sljedeća tri modula', 'tri modula dodatnih edukacija utvrđenih ovim Programom edukacija'). The list of five disagrees with the number above it inside point 13.1, not with point 20.4, which refers back to the modules the programme lays down. If the number counts, both ask for three; if the list counts and the number was left over from 2025 (that programme lists three), both ask for five. They differ only if the same word is a slip in one point and binds in the other (collision_if_read_apart), for which the text gives no ground. This is an inference. What remains is a drafting slip in point 13.1, recorded in the act's notes in the corpus."
 }

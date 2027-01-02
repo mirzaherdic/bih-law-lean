@@ -142993,7 +142993,7 @@
   },
   {
     "id": "BIH-2621",
-    "title": "Foster carer whose negative decision is under appeal: deleted from the register within three days of the centre's notice (FBiH Zakon o hraniteljstvu čl. 29) vs still a carer until that decision is final, and the register must hold all carers (čl. 27 st. 2, 51 st. 1)",
+    "title": "Foster carer whose negative decision is not yet final, a lawsuit against it pending: deleted from the register within three days of the centre's notice (FBiH Zakon o hraniteljstvu čl. 29) vs still a carer until that decision is final, and the register must hold all carers (čl. 27 st. 2, 51 st. 1)",
     "kind": "duty_conflict",
     "scope": "intra_act",
     "status": "candidate",
@@ -143036,9 +143036,13 @@
         "quote": "može se izjaviti žalba kantonalnom ministarstvu nadležnom za oblast socijalne zaštite (u daljnjem tekstu: kantonalno ministarstvo) u roku osam dana od dana prijema rješenja"
       }
     ],
-    "explanation": "Who: a foster carer about whom the centre, after a revision, has made a decision that the conditions are no longer met, who has appealed; the Federal Ministry, which keeps the register. Čl. 29 ties the deletion to the making of the negative decision ('donošenja') and gives the ministries three days from the notice. By čl. 27 st. 2 the earlier, positive decision ends only when the negative one is final; until then the person is still a carer (or potential carer), whom the central register of čl. 51 st. 1 has to hold. The appeal period alone is eight days, so a deletion on the third day can come before finality. On that day the entry must be gone and must be there. Doubts: (1) 'donošenja' may be read as the making of a final decision, or the centre may send its notice only once the decision is final (čl. 29 gives the centre no time limit), and then nothing collides; (2) čl. 29 may be the special rule on deletion against the general duty to keep the register; but its cases (also final decisions) and those of čl. 51 st. 1 (all carers) only cross, neither contains the other; (3) whether čl. 25 st. 6 covers a decision made in a revision (čl. 26 st. 5) is not said; the general rules of administrative procedure would give an appeal too. The cessation decisions of čl. 27 st. 3 are a different case and are not used. The register rulebook 35/18 čl. 4 repeats čl. 29 and belongs to MH-1574. Text: 19/17 as published; no amending act found.",
+    "explanation": "Who: a foster carer about whom the centre, after a revision, has decided that the conditions are no longer met, whose appeal was rejected and who has brought an administrative lawsuit in time; the Federal Ministry, which keeps the register. Čl. 29 ties the deletion to the making of the negative decision ('donošenja') and gives the ministries three days from the notice. By čl. 27 st. 2 the earlier, positive decision ends only when the negative one is final ('pravomoćno': neither an appeal nor a lawsuit possible, Zakon o upravnom postupku čl. 13); until then the person is still a carer, whom the central register of čl. 51 st. 1 has to hold. On the third day the entry must be gone and must be there. Proved in MH-3070, with the witness moved from the appeal to the lawsuit: čl. 228 st. 1 of the Zakon o upravnom postupku bars carrying a decision out while the appeal period runs or an appeal is undecided, and čl. 29 is silent on it, so the deletion is taken to wait for that long (an inference; no_collision_during_appeal). A lawsuit as a rule does not stop execution (Zakon o upravnim sporovima čl. 17 st. 1). The conditions of čl. 29 (also final decisions) and čl. 51 st. 1 (all carers) cross, so neither is the special rule. Doubts, each proved as a control: (1) 'donošenja' may mean a decision that has become final, or the centre may send its notice only then (no_collision_if_final_meant); (2) čl. 51 st. 1 may only say who keeps the register, on the centre's data (st. 2), and leave every deletion to čl. 29 (no_collision_if_deletion_left). (3) Whether čl. 25 st. 6 covers a decision made in a revision (čl. 26 st. 5) is not said; the general rules would give an appeal too, and the result does not depend on it. The cessation decisions of čl. 27 st. 3 are not used. The register rulebook 35/18 čl. 4 repeats čl. 29. Text: 19/17 as published; no amending act found but 52/22 čl. 49 (čl. 53).",
     "found_in": "MH-1567",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2621",
+      "theorem": "BihLaw.Findings.Bih2621.conflict"
+    }
   },
   {
     "id": "BIH-2622",
@@ -143094,9 +143098,21 @@
         "quote": "Za rješavanje o priznavanju prava i upućivanju na smještaj u hraniteljsku porodicu, kao i zaključivanje ugovora o hraniteljstvu mjesno je nadležan centar prebivališta hranjenika."
       }
     ],
-    "explanation": "Who: a child of two without parental care whose residence (prebivalište) was moved to Kanton Sarajevo six months ago, and the Sarajevo centre for social work. The federal law has a child under three placed in a foster family (čl. 38 st. 2), promises care in a family to children and adults without it (čl. 1 st. 2) and makes the centre of the person's residence competent (čl. 30 st. 2), with no minimum length of residence. The canton regulates foster care in its own law (čl. 45 to 48, among the forms it pays for in čl. 170) and lets only persons with a year of residence exercise the rights of that law. The exception of čl. 7 st. 2 (residence on 30. 4. 1992 and returnee status) does not reach the child; čl. 38 st. 4 of the federal law (an institution, for justified reasons and in the child's best interest) is left out of the witness. Main doubt: čl. 45 gives foster care 'u skladu sa Zakonom o hraniteljstvu', which can be read as another rule 'ovim zakonom' within the closing words of čl. 7 st. 1, or as saying that the right rests on the federal law and is no right 'po osnovu ovog zakona'; on either reading there is no conflict. Against it: čl. 46 has the right recognised under the cantonal law and names no exception to čl. 7, while the articles that depart from the year say so ('Izuzetno od člana 7. ovog zakona', čl. 25, 58b, 148a). Čl. 67 helps persons from another canton and persons without a known residence, not this child. Related: BIH-2125, the same bar for the permanent allowance. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and binds the cantons to align their rules with it (čl. 60), which names the norm to apply but does not settle a cross-order pair. Texts: 19/17 as published (no amending act found), the canton's official consolidated text 38/14 with the later amendments applied by the project.",
+    "explanation": "Who: a child of two without parental care whose residence (prebivalište) was moved to Kanton Sarajevo six months ago, and the Sarajevo centre for social work. The federal law has a child under three placed in a foster family (čl. 38 st. 2), promises care in a family to children and adults without it (čl. 1 st. 2) and makes the centre of the person's residence competent (čl. 30 st. 2), with no minimum length of residence. The canton regulates foster care in its own law (čl. 45 to 48, among the forms it pays for in čl. 170) and lets only persons with a year of residence exercise the rights of that law. The exception of čl. 7 st. 2 (residence on 30. 4. 1992 and returnee status) does not reach the child; čl. 38 st. 4 of the federal law (an institution, for justified reasons and in the child's best interest) is left out of the witness. Main doubt: čl. 45 gives foster care 'u skladu sa Zakonom o hraniteljstvu', which can be read as another rule 'ovim zakonom' within the closing words of čl. 7 st. 1, or as saying that the right rests on the federal law and is no right 'po osnovu ovog zakona'; on either reading there is no conflict. Against it: čl. 46 has the right recognised under the cantonal law and names no exception to čl. 7, while the articles that depart from the year say so ('Izuzetno od člana 7. ovog zakona', čl. 25, 58b, 148a). Čl. 67 helps persons from another canton and persons without a known residence, not this child. Related: BIH-2125, the same bar for the permanent allowance. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and binds the cantons to align their rules with it (čl. 60), which names the norm to apply but does not settle a cross-order pair. Texts: 19/17 as published (no amending act found), the canton's official consolidated text 38/14 with the later amendments applied by the project. Proved in MH-3070, if no reasons for an institution (čl. 38 st. 4 of the federal law) are found for the child. One reading decides BIH-2622 and BIH-2623: whether foster care is a right of the cantonal law to which čl. 7 applies. No clause decides it, so both answers are proved: the conflict on the reading above, no collision if čl. 45 brings in the conditions of the federal law (no_collision_if_reference), and a placement that honours both if the right may rest on the federal law alone (honoured_if_federal_right). The Minister's instruction 20/26 takes the amounts for foster care from the federal law (BIH-2624, rejected), which speaks for the reference as to payments but says nothing on residence or citizenship. Until a judgment or a lawyer's reading decides, the finding stays a candidate, also after a cross-check.",
     "found_in": "MH-1567",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2622",
+      "theorem": "BihLaw.Findings.Bih2622.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "uz postojanje opravdanih razloga i ako je to u najboljem interesu djeteta",
+        "article": "čl. 38 st. 4",
+        "decided_by": "the centre for social work, under review by the cantonal ministry and the court",
+        "why": "the law does not say which reasons justify an institution; the child's best interest is assessed case by case. The theorem supposes that there are none for the witness"
+      }
+    ]
   },
   {
     "id": "BIH-2623",
@@ -143143,16 +143159,28 @@
         "quote": "Djeci i odraslim licima koja su privremeno ili trajno bez roditeljskog, odnosno porodičnog staranja omogućit će se zaštita u porodičnom okruženju."
       }
     ],
-    "explanation": "Who: a foreign or stateless child of two without parental care, with residence in Kanton Sarajevo. The federal law speaks of 'dijete' and 'djeca' without a condition of citizenship; where it wants one, for the carer, it says so (čl. 17 st. 1 a) and st. 2). The canton bars persons who are not citizens from the rights of its law, which regulates foster care in čl. 45 to 48. Doubts: (1) as for residence (čl. 7 st. 1), the words 'u skladu sa Zakonom o hraniteljstvu' in čl. 45 may be another rule 'ovim zakonom', or foster care may be a right of the federal law only; then nothing collides, though the articles that depart from the bar say so ('Izuzetno od člana 6. ovog zakona', čl. 132 st. 3, 148a, 156 st. 2); (2) the bar on non-citizens in the federal law on the basics of social protection (36/99 čl. 7 st. 4) covers only the rights 'utvrđena ovim Zakonom', which placement in another family left with 19/17 čl. 59, so it does not support the canton; (3) čl. 30 st. 2 ties competence to 'prebivalište', which not every foreign child has; the witness has it. The state law on foreigners and the asylum law, which may give such a child care on their own, were not compared. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and binds the cantons to align their rules with it (čl. 60), which names the norm to apply but does not settle a cross-order pair. Texts: 19/17 as published (no amending act found), the canton's official consolidated text 38/14 with the later amendments applied by the project.",
+    "explanation": "Who: a foreign or stateless child of two without parental care, with residence in Kanton Sarajevo. The federal law speaks of 'dijete' and 'djeca' without a condition of citizenship; where it wants one, for the carer, it says so (čl. 17 st. 1 a) and st. 2). The canton bars persons who are not citizens from the rights of its law, which regulates foster care in čl. 45 to 48. Doubts: (1) as for residence (čl. 7 st. 1), the words 'u skladu sa Zakonom o hraniteljstvu' in čl. 45 may be another rule 'ovim zakonom', or foster care may be a right of the federal law only; then nothing collides, though the articles that depart from the bar say so ('Izuzetno od člana 6. ovog zakona', čl. 132 st. 3, 148a, 156 st. 2); (2) the bar on non-citizens in the federal law on the basics of social protection (36/99 čl. 7 st. 4) covers only the rights 'utvrđena ovim Zakonom', which placement in another family left with 19/17 čl. 59, so it does not support the canton; (3) čl. 30 st. 2 ties competence to 'prebivalište', which not every foreign child has; the witness has it. The state law on foreigners and the asylum law, which may give such a child care on their own, were not compared. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and binds the cantons to align their rules with it (čl. 60), which names the norm to apply but does not settle a cross-order pair. Texts: 19/17 as published (no amending act found), the canton's official consolidated text 38/14 with the later amendments applied by the project. Proved in MH-3070, if no reasons for an institution (čl. 38 st. 4 of the federal law) are found for the child. One reading decides BIH-2622 and BIH-2623: whether foster care is a right of the cantonal law to which čl. 6 applies. No clause decides it, so both answers are proved: the conflict on the reading above, no collision if čl. 45 brings in the conditions of the federal law (no_collision_if_reference), and a placement that honours both if the right may rest on the federal law alone (honoured_if_federal_right). The Minister's instruction 20/26 takes the amounts for foster care from the federal law (BIH-2624, rejected), which speaks for the reference as to payments but says nothing on residence or citizenship. Until a judgment or a lawyer's reading decides, the finding stays a candidate, also after a cross-check.",
     "found_in": "MH-1567",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2623",
+      "theorem": "BihLaw.Findings.Bih2623.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "uz postojanje opravdanih razloga i ako je to u najboljem interesu djeteta",
+        "article": "čl. 38 st. 4",
+        "decided_by": "the centre for social work, under review by the cantonal ministry and the court",
+        "why": "the law does not say which reasons justify an institution; the child's best interest is assessed case by case. The theorem supposes that there are none for the witness"
+      }
+    ]
   },
   {
     "id": "BIH-2624",
     "title": "Base of the foster carer's fee and of the maintenance payment in Kanton Sarajevo: the average net pay of the canton times a coefficient set by its Government (KS Zakon o socijalnoj zaštiti čl. 13 st. 1, 48) vs the average net pay of the Federation (FBiH Zakon o hraniteljstvu čl. 32 st. 2, 34 st. 2)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "high",
     "norms": [
       {
@@ -143201,9 +143229,14 @@
         "quote": "Mjesečna naknada hranitelju po jednom hranjeniku iznosi najmanje 15% od osnovice iz stava (2) ovog člana"
       }
     ],
-    "explanation": "Who: every foster carer and person in foster care whose payments are fixed in Kanton Sarajevo. The federal law fixes the base of both payments, the average net pay in the Federation of the previous year. The canton has the minister set the amounts for foster care in the instruction of čl. 13 st. 3, which fixes amounts from the base of čl. 13: the average net pay in the canton times a coefficient of the cantonal Government. One amount cannot be reckoned from both bases, and with a low enough coefficient it falls below the federal least shares (15 % and 30 % of the fee, 30 % and 50 % for maintenance). Doubts: (1) čl. 48 names the instruction and not the base, so the minister may set the foster care amounts in it on the federal base; then both are honoured. Against it: čl. 13 st. 1 gives the base for 'novčanih i drugih materijalnih davanja' without exception, and st. 3 has the instruction made after the coefficient; (2) the federal shares are minimums, so the canton may give more; but čl. 32 st. 2 and 34 st. 2 fix the base itself and not only a floor. If only the amount counts, the pair collides only where the cantonal base is lower than the federal one. The instruction and the coefficient are not in the corpus, so no actual amount is claimed. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and binds the cantons to align their rules with it (čl. 60), which names the norm to apply but does not settle a cross-order pair. Texts: 19/17 as published (no amending act found), the canton's official consolidated text 38/14 with the later amendments applied by the project.",
+    "explanation": "Who: every foster carer and person in foster care whose payments are fixed in Kanton Sarajevo. The federal law fixes the base of both payments, the average net pay in the Federation of the previous year. The canton has the minister set the amounts for foster care in the instruction of čl. 13 st. 3, which fixes amounts from the base of čl. 13: the average net pay in the canton times a coefficient of the cantonal Government. One amount cannot be reckoned from both bases, and with a low enough coefficient it falls below the federal least shares (15 % and 30 % of the fee, 30 % and 50 % for maintenance). Doubts: (1) čl. 48 names the instruction and not the base, so the minister may set the foster care amounts in it on the federal base; then both are honoured. Against it: čl. 13 st. 1 gives the base for 'novčanih i drugih materijalnih davanja' without exception, and st. 3 has the instruction made after the coefficient; (2) the federal shares are minimums, so the canton may give more; but čl. 32 st. 2 and 34 st. 2 fix the base itself and not only a floor. If only the amount counts, the pair collides only where the cantonal base is lower than the federal one. The instruction was not in the corpus when this was written; it is since MH-3054 (20/26) and takes the federal base for both payments: see the reason for the rejection. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and binds the cantons to align their rules with it (čl. 60), which names the norm to apply but does not settle a cross-order pair. Texts: 19/17 as published (no amending act found), the canton's official consolidated text 38/14 with the later amendments applied by the project.",
     "found_in": "MH-1567",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2624",
+      "theorem": "BihLaw.Findings.Bih2624.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-3070): BihLaw.Findings.Bih2624.not_genuine. Čl. 48 of the cantonal law has the Minister fix the amounts for foster care in the instruction of čl. 13 st. 3; it takes over the form and not the base of čl. 13 st. 1. Čl. 45 has foster care secured 'u skladu sa Zakonom o hraniteljstvu', whose rules on the two payments include their base (čl. 32 st. 2, 34 st. 2). So čl. 13 st. 1 keeps every other payment and does not reach these two. This is an inference, no clause; without it the two bases would collide (conflict_without_reference). The Minister reads the law so: the instruction on the amounts for 2026 (Službene novine Kantona Sarajevo 20/26), in the corpus since MH-3054, is made also under čl. 32 and 34 of the federal law and sets the average net pay in the Federation as the base of both payments (čl. 1 st. 2, čl. 2 st. 5), beside the cantonal base for the rest (čl. 1 st. 1)."
   },
   {
     "id": "BIH-2625",
@@ -148431,7 +148464,7 @@
     "title": "Additional training for 2026: five modules listed (FBiH training programme for 2026, point 13.1) vs the pair of educators carries out three (point 20.4)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -148455,7 +148488,12 @@
     ],
     "explanation": "Who: the pair of educators engaged for a group, the Ministry that approves their plan and pays by the teaching unit (points 4.4, 22.3), and the trainees, whose 70 % attendance (point 24.1) is counted on three or on five modules. Point 13.1 has the additional training held through the modules it lists, a) to e), five of them; point 20.4 has the pair carry out three. A pair that holds all five exceeds point 20.4; one that holds three leaves out two of point 13.1, and nothing says which. Doubts for the certify session: (1) point 13.1 itself says 'tri' above a list of five, so the number was most likely left over when modules were added; read as a slip in both places, five modules are due and nothing collides; (2) 'tri modula' in point 20.4 may be a least number, met by holding five; (3) the list may be a stock from which three are chosen. Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words in point 20.4, but its point 13.1 lists three modules, so there the numbers agree; that for 2027 was not posted on 2026-12-25.",
     "found_in": "MH-1619",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2730",
+      "theorem": "BihLaw.Findings.Bih2730.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-3070): BihLaw.Findings.Bih2730.not_genuine. Points 13.1 and 20.4 both say three ('sljedeća tri modula', 'tri modula dodatnih edukacija utvrđenih ovim Programom edukacija'). The list of five disagrees with the number above it inside point 13.1, not with point 20.4, which refers back to the modules the programme lays down. If the number counts, both ask for three; if the list counts and the number was left over from 2025 (that programme lists three), both ask for five. They differ only if the same word is a slip in one point and binds in the other (collision_if_read_apart), for which the text gives no ground. This is an inference. What remains is a drafting slip in point 13.1, recorded in the act's notes in the corpus."
   },
   {
     "id": "BIH-2731",

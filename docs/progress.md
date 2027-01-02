@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3070 · Foster care (FBiH law, Kanton Sarajevo, training programme 2026): BIH-2621, BIH-2622 and BIH-2623 proved once, BIH-2624 and BIH-2730 rejected; blind cross-check filed.
 - 2027-01-02 · MH-3068 · Certify, civilian victims of war in Kanton Sarajevo against 60/23: BIH-2591, 2592, 2593 proved once; BIH-2596 rejected (no collision); BIH-2594 stays open, amendment 7/25 of the rulebook 27/24 not found
 - 2027-01-02 · MH-2045 · Weapons laws of Kanton Sarajevo and Bosansko-podrinjski kanton, two fine ranges for one act: BIH-2920 and 2921 (craftsman, entrepreneur) proved once; BIH-2922 rejected (lex specialis), BIH-2923 rejected (two misdemeanours).
 - 2027-01-02 · MH-2178 · Rejected BIH-3156 to BIH-3160 (state law on conflict of interest, within itself and against the law on the High Judicial and Prosecutorial Council), each with a theorem and the other readings as controls; no cross-check issue needed.

@@ -188,6 +188,9 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A cantonal law on the execution of the budget against the FBiH Zakon o radu** (MH-2704, BIH-2495, proved twice, left a `candidate`): čl. 1 gives way to a 'drugi zakon'. BIH-1320 keeps a cantonal *general labour law* out of it, not
   a cantonal special law. Whether a budget law that withholds the calculation of a salary 'drugačije određuje' its payment is open: prove the pair as settled if it does, as a control.
 
+- **A cantonal law that gives a right 'u skladu sa Zakonom o …' of the Federation, beside its own general bars** (Kanton Sarajevo social protection law čl. 6, 7, 45; MH-3070, BIH-2622, 2623, proved once): the words may bring in the federal
+  conditions or not, and no clause decides. Prove both; the finding stays a `candidate`. Look for the canton's own bylaw first: where it applies the federal rule (the base of payments, BIH-2624, rejected), that supports the reference.
+
 ### A cantonal law that bars criminal proceedings
 
 Decided in MH-1985 on weapons handed in voluntarily (BIH-2776, 2777, 2778, proved once):
