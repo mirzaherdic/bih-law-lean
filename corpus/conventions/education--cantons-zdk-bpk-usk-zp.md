@@ -249,3 +249,13 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   operator and EMIS officer; …)`, `school employee (caretaker-stoker; …)`, `(cleaner; …)`, `(cook; …)`, `(driver; …)`, `(porter; …)`. Value keys: `count_opt`,
   `classes_min` / `_opt` / `_max`, `<post>_count_per_class` (0.03), `preparation_hours_per_lesson`, `lessons_per_week_per_pupil_above_max`, `lesson_minutes_<grades>`,
   `hours_per_week_total` (the whole week on the last part of a split table), `corridor_width_cm_min_<case>`; decimals are JSON numbers.
+- Županija Posavska rulebooks on school staff (MH-3557: qualifications in primary and in secondary schools, assessment and promotion, internship and professional examination, norm of work,
+  pedagogical supervision; text in `scripts/corpus/zp_school_staff_norms.txt` and `zp_school_staff_qualifications_norms.txt`) follow the MH-3013 rule for lists of qualifications: one norm per numbered
+  point, the subject in English and as printed, every qualification as printed in `action`, the point's number and the field of work in the conditions, and a `covered` record. A point whose
+  qualifications go by modules is one norm per group, the modules in a condition. 'Mora imati' is an `obligation` of the teacher; 'može biti izabrana osoba' a `definition` with the addressee
+  `candidate for appointment (teacher; nastavnik)`, `(vocational teacher; stručni učitelj)` or `(teaching associate; suradnik u nastavi)`, as in the law's čl. 75. A qualification below the lead-in's level
+  has a condition saying so. Where a later amendment renumbered articles and left the citations, the condition gives the cited number and `refs` the present one. A mark and its points are a
+  `definition` (`points_min`, `points_min_outside_teaching`, `points_below`). Addressees added: `assessment commission (Povjerenstvo za praćenje i ocjenjivanje rada)`, `trainee (pripravnik)`, `trainee volunteer (…)`, `mentor`,
+  `traineeship commission (povjerenstvo za stažiranje)`, `examination board (ispitno povjerenstvo)`, `examiner in methods (…)`, `educational institution (odgojno-obrazovna ustanova)`,
+  `pedagogical institute (adviser; prosvjetni savjetnik)`, `specially authorised person (posebno ovlaštena osoba)`, `leader (voditelj)`, `head of the school practicum (…)`. Value keys: `consecutive_marks_min`,
+  `count_total_min`, `service_years_above`, `age_years_above`, `hours_teaching` / `_preparation` / `_other`, `classes_above`, `hours_per_class`. A 40-hour table with one column per group of teachers is one norm per column.

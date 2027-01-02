@@ -82,6 +82,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Social protection, families with children, veterans (MH-3046) | `notes/canton-posavski.md` |
 | Bylaws on families with children, veterans and social protection (MH-3277) | `notes/canton-posavski.md` |
 | Health insurance bylaws (MH-3397) | `notes/canton-posavski.md` |
+| Rulebooks on school staff (MH-3557) | `notes/canton-posavski--education.md` |
 | The KS Zakon o državnoj službi u Kantonu Sarajevo (MH-822; 31/16 with 45/19 and 6/25, canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo) | `notes/canton-sarajevo.md` |
 | The KS Zakon o plaćama i naknadama u organima vlasti and the kept police pay provisions (MH-881 …) | `notes/canton-sarajevo.md` |
 | The KS collective agreement for the police (MH-1053; 13/26, canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo) | `notes/canton-sarajevo.md` |

@@ -58,6 +58,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | Standards of Bosansko-podrinjski kanton for secondary and higher education (MH-3183 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Pedagogical standards for preschool education of Bosansko-podrinjski kanton (MH-3184: 9/10 with 12/14, 4/18, 1/22; text in scripts/corpus/bpk_preschool_standards_norms.txt) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Pedagogical standards for primary education of Bosansko-podrinjski kanton Goražde (MH-3182: 10/23 with 7/24 to 10/26; text in scripts/corpus/bpk_primary_standards_norms.txt) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
+| Županija Posavska rulebooks on school staff (MH-3557 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal education laws of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-211 …) | `conventions/education--cantons-zzh-k10.md` |
 | Cantonal preschool, adult education, recognition and education inspection laws of Zapadnohercegovački kanton (MH-795 …) | `conventions/education--cantons-zzh-k10.md` |
 | The pedagogical standard of primary schools of Zapadnohercegovački kanton (MH-3500: 1/09; text in scripts/corpus/zzh_primary_standard_norms.txt) | `conventions/education--cantons-zzh-k10.md` |
