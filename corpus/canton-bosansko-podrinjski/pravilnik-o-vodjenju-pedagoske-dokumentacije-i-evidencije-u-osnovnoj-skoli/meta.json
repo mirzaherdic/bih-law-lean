@@ -1,0 +1,30 @@
+{
+  "title": "Pravilnik o vođenju pedagoške dokumentacije i evidencije u osnovnoj školi",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/24, 12/24, 8/25, 8/26",
+  "published": {
+    "issue": "8/24",
+    "date": "2024-09-11",
+    "source": "the issue's first page (Godina XXVII–Broj 8, 11. septembar/rujan 2024.)"
+  },
+  "source_urls": [
+    "https://bpkg.gov.ba/media/images/2024/09/novine-08-24.pdf",
+    "https://bpkg.gov.ba/media/images/2025/01/Broj-12-2.pdf",
+    "https://bpkg.gov.ba/media/images/2011/07/Broj-8-1.pdf",
+    "https://bpkg.gov.ba/media/images/2026/07/novine-8-26.pdf"
+  ],
+  "fetched_at": "2027-01-01T23:52:29Z",
+  "consolidated": false,
+  "articles": 63,
+  "notes": [
+    "Službene novine Bosansko-podrinjskog kantona Goražde 8/24 (11 September 2024, item 986, PDF p. 329). Issued by the cantonal ministry of education on 30. 8. 2024, Broj 10-34-2944/24; in force on the day it was adopted, before publication (čl. 63). It ends the rulebook 2/17, 3/18, 13/20, with exceptions for pupils already enrolled (čl. 62).",
+    "Amended by 12/24 (27 December 2024, item 1414; 18. 12. 2024), 8/25 (31 July 2025, item 857; 2. 6. 2025) and 8/26 (6 July 2026, item 780; 1. 7. 2026), all in force on the day they were adopted, all applied.",
+    "Amendment check (2027-01-01, MH-3207): the text layers of the gazette's issues on the Government's page, 2016 to 16/26, were searched in both scripts for acts whose title names this one; 12/24, 8/25 and 8/26 are the only ones. 4/16 and 7/16 are mostly scans and were not read.",
+    "The forms printed after the signature (OŠ and OMŠ, 8/24, 12/24, 8/25 and 8/26) are pictures without a text layer and are not ingested.",
+    "12/24 and 8/26 are Croatian ('stavak', 'članak'): the paragraphs they write keep their words.",
+    "Printed as in the gazette (not corrected): čl. 57 starts st. (2) in the middle of a sentence ('… godišnjeg programa rada' / '(2) na osnovu Metodologije'), so st. (1) and (2) are one sentence; čl. 61 st. (2) lacks its first word 'O'; čl. 9 has an item 'o) m)'; 'individulane' (čl. 9).",
+    "Source: the whole issues on the Government's page (https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/): 8/24 of 2024-09-11 (SHA-256 222292e806c8…); 12/24 of 2024-12-27 (SHA-256 a0ca3f88bd0c…); 8/25 of 2025-07-31 (SHA-256 d1e6e9db49b0…); 8/26 of 2026-07-06 (SHA-256 c0eef1d1260c…); the act stands on PDF pages 329-350 of 8/24. Recipe: scripts/corpus/bpk_school_rulebooks.py; every letter and digit compared with the text layer. 492 words divided at line ends joined; hyphens kept at a line end: Bosansko-podrinjskog.",
+    "Edits applied (11): 12/24 čl. 1: replace čl. 15; 12/24 čl. 2: replace čl. 16; 12/24 čl. 3: replace čl. 48; 12/24 čl. 4: insert_paragraph čl. 48; 12/24 čl. 5: insert_paragraph čl. 59; 12/24 čl. 5: replace čl. 59; 12/24 čl. 6: replace_paragraph čl. 62; 8/25 čl. 1: replace_paragraph čl. 48; 8/25 čl. 2: replace_paragraph čl. 49; 8/25 čl. 3: replace_paragraph čl. 50; 8/26 čl. 1: replace_paragraph čl. 48."
+  ]
+}

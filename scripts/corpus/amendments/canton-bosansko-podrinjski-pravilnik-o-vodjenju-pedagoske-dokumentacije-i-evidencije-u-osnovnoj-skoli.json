@@ -1,0 +1,90 @@
+[
+ {
+  "op": "replace",
+  "by": "12/24 čl. 1",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": "10 godina",
+  "new": "trajno"
+ },
+ {
+  "op": "replace",
+  "by": "12/24 čl. 2",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "old": "10 godina",
+  "new": "trajno"
+ },
+ {
+  "op": "replace",
+  "by": "12/24 čl. 3",
+  "article": "čl. 48",
+  "paragraph": 3,
+  "old": "g) ocjenu iz vladanja upisanu slovima, za učenike redovne škole i centra od IV razreda, a učenike paralelne škole od I razreda u skladu sa zakonskim propisima",
+  "new": "g) ocjenu iz vladanja upisanu slovima, za učenike redovne škole, a za učenike paralelne škole od I razreda sukladno zakonskim propisima"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/24 čl. 4",
+  "article": "čl. 48",
+  "after": 5,
+  "text": "(6) Za uvjerenje iz stavka (2) ovog članka (Izdavanje uvjerenja o završenom razredu osnovne škole) koristit će se obrazac OŠ 4a za učenike koji se ne nalaze u EMIS bazi bez upisivanja OID broja, a do momenta sticanja uvjeta za postupanje po odredbama iz stavka (4) ovog članka."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/24 čl. 5",
+  "article": "čl. 59",
+  "after": 6,
+  "text": "(7) U slučaju kada je izvornik svjedodžbe o završenoj osnovnoj školi na obrascu čija je važnost prestala i škola više ne posjeduje izvornik obrasca ili se podnositelj zahtjeva ne nalazi u informacijskom sustavu EMIS, škola umjesto duplikata svjedodžbe o završenoj osnovnoj školi podnositelju zahtjeva izdaje prepis svjedodžbe o završenoj osnovnoj školi na običnom bijelom papiru A4 formata, s podacima iz matične knjige učenika, ovjeren od strane direktora i pečatom škole, na obrascu OŠ12 za prepis svjedočanstva o završenoj osnovnoj školi",
+  "renumber": "Dosadašnji stavak (7) postaje stavak (8)."
+ },
+ {
+  "op": "replace",
+  "by": "12/24 čl. 5",
+  "article": "čl. 59",
+  "paragraph": 8,
+  "old": "(7) ",
+  "new": "(8) ",
+  "inflected": true
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/24 čl. 6",
+  "article": "čl. 62",
+  "paragraph": 1,
+  "expect": "Stupanjem na snagu",
+  "text": "Stupanjem na snagu ovog Pravilnika prestaje primjena odredbi Pravilnika o sadržaju i načinu vođenja dokumentacije i evidencije u osnovnoj školi („Službene novine Bosansko-podrinjskog kantona Goražde”, broj:02/17, 03/18, 13/20) izuzev matične knjige i učeničke knjižice za učenike upisane prije stupanja na snagu ovog Pravilnika, a koji nisu završili osnovno obrazovanje ili se nisu ispisali iz škole, sve do završetka njihovog osnovnog obrazovanja ili ispisa učenika iz škole"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/25 čl. 1",
+  "article": "čl. 48",
+  "paragraph": 5,
+  "expect": "(5) Izgled",
+  "text": "(5) Izgled uvjerenja iz stavova (1) i (2) ovog člana utvrđen je na obrascu OŠ3 (za učenike prvog razreda na kraju prvog polugodišta), obrascu OŠ4 (za učenike od drugog do devetog razreda na kraju prvog polugodišta), OŠ3a (za učenike prvog razreda na kraju školske godine) i OŠ4a (za učenike od drugog do devetog razreda na kraju školske godine) i uvjerenja o završenom razredu osnovne muzičke škole na obrascu OMŠ4, te uvjerenje za specijalno odjeljenje osnovne škole na obrascu OŠ4s, koji se nalaze u prilogu i čine sastavni dio ovog Pravilnika."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/25 čl. 2",
+  "article": "čl. 49",
+  "paragraph": 1,
+  "expect": "(1) Uvjerenje",
+  "text": "(1) Uvjerenje o položenom razredu osnovne škole se izdaje licima koja su sa uspjehom položila razredni ili predmetni ispit i vodi se na obrascu OŠ10."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/25 čl. 3",
+  "article": "čl. 50",
+  "paragraph": 4,
+  "expect": "(4) Izgled",
+  "text": "(4) Izgled svjedodžbe o završenoj osnovnoj školi utvrđen je na obrascu OŠ6, a svjedodžbe o završenoj osnovnoj muzičkoj školi na obrascu OMŠ5, koji se nalaze u prilogu i čine sastavni dio ovog Pravilnika."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/26 čl. 1",
+  "article": "čl. 48",
+  "paragraph": 5,
+  "expect": "(5) Izgled",
+  "text": "(5) Izgled uvjerenja iz stavaka (1) i (2) ovog članka utvrđen je na obrascu OŠ3 (za učenike prvog razreda na kraju prvog polugodišta), obrascu OŠ4 (za učenike od drugog do devetog razreda na kraju prvog polugodišta), OŠ3a (za učenike prvog razreda na kraju školske godine) i OŠ4a (za učenike od drugog do devetog razreda na kraju školske godine) i uvjerenja o završenom razredu osnovne muzičke škole na obrascu OM Š4, te uvjerenje za specijalno odjeljenje osnovne škole na obrascu OŠ4s, koji se nalaze u prilogu i čine sastavni dio ovog Pravilnika"
+ }
+]

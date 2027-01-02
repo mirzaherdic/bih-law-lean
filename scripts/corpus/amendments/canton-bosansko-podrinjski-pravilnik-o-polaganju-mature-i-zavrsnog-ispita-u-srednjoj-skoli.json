@@ -1,0 +1,82 @@
+[
+ {
+  "op": "replace",
+  "by": "12/21 t. 1",
+  "article": "čl. 26",
+  "paragraph": 7,
+  "old": "дужности ментора конкертног",
+  "new": "дужности ментора kod poslovnog subjekta конкертног"
+ },
+ {
+  "op": "replace",
+  "by": "12/21 t. 1",
+  "article": "čl. 25",
+  "paragraph": 2,
+  "old": "за по-",
+  "new": "за полагање завршног испита спада у редовне послове и радне задатке у оквиру четрдесетчасовне радне седмице према педагошким стандардима и нормативима.",
+  "inflected": true
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "12/21 t. 1",
+  "article": "čl. 25",
+  "paragraph": 3,
+  "expect": "(3) лагање",
+  "renumber": "Dosadašnji stavovi (4), (5), (6), (7) postaju stavovi (3), (4), (5), (6)."
+ },
+ {
+  "op": "replace",
+  "by": "12/21 t. 1",
+  "article": "čl. 25",
+  "paragraph": 3,
+  "old": "(4) ",
+  "new": "(3) ",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "12/21 t. 1",
+  "article": "čl. 25",
+  "paragraph": 4,
+  "old": "(5) ",
+  "new": "(4) ",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "12/21 t. 1",
+  "article": "čl. 25",
+  "paragraph": 5,
+  "old": "(6) ",
+  "new": "(5) ",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "12/21 t. 1",
+  "article": "čl. 25",
+  "paragraph": 6,
+  "old": "(7) ",
+  "new": "(6) ",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "12/21 t. 1",
+  "article": "čl. 54",
+  "paragraph": 1,
+  "old": "члана 25. став (4)",
+  "new": "члана 25. став (2)",
+  "inflected": true
+ },
+ {
+  "op": "replace_article",
+  "by": "7/25 čl. 1",
+  "article": "čl. 45",
+  "expect": "(1) Оцјена општег",
+  "paragraphs": [
+   "(1) Оцјена општег успјеха из завршног испита представља аритметичку средину свих дијелова завршног испита.",
+   "(2) Да би ученик могао добити пролазну оцјену општег успјеха из завршног испита, сви дијелови завршног испита морају бити оцијењени пролазном оцјеном."
+  ]
+ }
+]

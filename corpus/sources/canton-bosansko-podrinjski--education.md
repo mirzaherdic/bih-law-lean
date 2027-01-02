@@ -87,13 +87,13 @@ Norms: MH-3577 (organisers, programmes, primary education), MH-3578 (records, pu
 
 ## Education laws and bylaws not yet in the corpus (MH-3011)
 
-Searched on 2026-12-29. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses; the acts below are **not in the corpus** and may not be cited until ingested.
+Searched on 2026-12-29. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses; the acts below are **not in the corpus** and may not be cited until ingested, except those ingested since (MH-3207, next section).
 
 **Basis.** The text of the gazette's issues 2009 to 15/26 (address: `corpus/SOURCES.md`), searched for law titles and enacting clauses; for 1997 to 2004 only a few scanned issues a year are online, so laws of those years are known only from later citations. Pedagogical standards: ingested in MH-3010 (above).
 
 | Subject | Act | Gazette | State |
 |---|---|---|---|
-| Recognition | Zakon o priznavanju inostranih (inozemnih) visokoškolskih obrazovnih kvalifikacija | 4/21, item 280, p. 721 (`novine-4-21.pdf`) | **Exists**, readable; no amendment found |
+| Recognition | Zakon o priznavanju inostranih (inozemnih) visokoškolskih obrazovnih kvalifikacija | 4/21, item 280, p. 721 (`novine-4-21.pdf`) | **Ingested** (MH-3207) |
 | Inspection, education | Zakon o inspekciji za obrazovanje | 17/99 | **Unavailable**: named as legal basis in 5/21 (inspector's identity card); the issue is neither among the gazette's PDFs nor in the site's scans for 1997 to 2004 |
 | Inspection, general | Zakon o inspekcijama u Bosansko-podrinjskom kantonu Goražde | 13/15 (item 688, p. 2143), 5/22, 1/25 | in force |
 | Research | none | – | no title in any issue from 2009 |
@@ -102,6 +102,38 @@ Searched on 2026-12-29. A survey: titles and numbers come from the gazettes' con
 
 Main bylaws in the latest state found:
 
-- **Staff**: assessment and titles 15/11, 4/15, 2/17, 10/23, 6/25; professional exam 10/16; workers' discipline in secondary schools 8/24; directors 2/17; supervision 2/17, 3/24; engaging teachers 2/14; code of ethics 10/16.
-- **Pupils**: assessment, primary 10/16, secondary 5/21, 2/25; matura and final exam 5/21, 7/25; admission to secondary schools 6/25; part-time pupils 10/23, 10/25; discrimination 6/22; documentation, primary and secondary 8/24, 12/24, 7/25, 8/25, 11/25, 8/26.
+- **Staff**: ingested in MH-3207 (next section): assessment and titles, professional exam, workers' discipline, supervision. Not: engaging teachers 2/14; code of ethics 10/16.
+- **Pupils**: ingested in MH-3207: assessment, matura and final exam, admission, part-time pupils, school records. Not: discrimination 6/22.
 - **Adult education, fifth degree, higher education**: ingested in MH-3208 (above); higher education standards in MH-3010.
+
+## Recognition law and rulebooks on school staff, pupils and records (MH-3207)
+
+Read on 2027-01-01 from the whole issues on the Government's page. Recipe: `scripts/corpus/bpk_school_rulebooks.py` (addresses, dates and
+SHA-256 in `bpk_school_rulebooks_acts.py`, notes in `bpk_school_rulebooks_notes.py`); edit lists
+`scripts/corpus/amendments/canton-bosansko-podrinjski-<slug>.json`. 13 acts, 459 articles. Norms: MH-3573 to MH-3576.
+
+| Subject | In `corpus/` (articles) | Applied |
+|---|---|---|
+| Recognition of foreign higher education qualifications (law) | 4/21 (25) | – |
+| Assessment and titles of staff | 2/17 (25) | 10/23, 6/25 |
+| General supervision; pedagogical supervision | 2/17 (10; 11) | –; 3/24 |
+| Professional exam | 10/16 (18) | – |
+| Workers' discipline, secondary schools | 8/24 (29) | – |
+| Assessment of pupils: primary; secondary | 10/16 (45); 5/21 (49) | –; 2/25 |
+| Matura and final exam | 5/21 (59) | correction 12/21, 7/25 |
+| Admission to secondary schools | 6/25 (21) | – |
+| Part-time pupils | 10/23 (46) | 10/25 |
+| School records: primary; secondary | 8/24 (63; 58) | 12/24, 8/25, 8/26; 12/24, 4/25, 7/25, 11/25 |
+
+- **Replaced, not ingested.** Assessment and titles 15/11, 4/15: repealed by 2/17 čl. 24. The rulebook on choosing directors of primary
+  schools and the criteria for it, 2/17 (items 104, 105): the law 8/23 (item 587) čl. 10 ended both when it began to apply (school year
+  2023/24); the director is now appointed under čl. 90 of the primary education law. No rulebook after them was found.
+- **Missed by the survey (MH-3011)**: 4/25 (item 402) also amends the rulebook on secondary school records; 12/21
+  (p. 2712, among the corrections, no item number) corrects the matura rulebook.
+- **Amendments.** The text of the 151 issues of 2016 to 16/26 on the page was searched in both scripts for acts and corrections that
+  name these acts; nothing else amends them. 4/16 and 7/16 are scans and were not read; the act's issue and every later one were.
+- **Seen, not ingested.** The minister's decision on the fee for the professional exam, 10/17 (item 817): 180 KM, 90 KM for a repeat.
+- **Forms** (PZ, OŠ, OMŠ, SŠ) stand after the signatures as pictures without a text layer and are not ingested.
+- **Scripts.** 5/21, 4/25, 7/25 and 10/25 print these acts in Cyrillic, 2/25 in Latin: an amendment's words keep the script of its act.
+- **Numbers the gazette misprints** (an article or paragraph number left out, a paragraph that begins inside a word, a new st. (3)
+  numbered '(7)') are in the acts' `meta.json` notes.

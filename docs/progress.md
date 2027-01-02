@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3207 · Ingested the recognition law of Bosansko-podrinjski kanton Goražde (4/21) and 12 rulebooks on school staff, pupils and school records (459 articles; seven amended, 70 edits applied); the director rulebook and criteria 2/17 were ended by the law 8/23 and are recorded only; norms: MH-3573 to MH-3576
 - 2027-01-01 · MH-3219 · Extract norms: the social security agreement with Slovenia (38 articles, 171 norms) and its implementing agreement (18 articles, 49 norms), coverage complete by paragraph and item. Čl. 5 st. 3 and 4 in the wording of the 2010 amendment, applied provisionally. Notes: corpus/notes/state--labour.md. Search: MH-3220 (already filed).
 - 2027-01-01 · MH-3204 · Ingested eleven education bylaws of Zeničko-dobojski kanton: the pedagogical standards of primary and secondary schools (18/24 with 22/24, its printing corrections and 22/26 applied), criteria for hiring (8/25), discipline (3/20), professional exam (7/24), directors (10/21), supervision and assessment (20/24); forms left out and recorded. Norms: MH-3571, MH-3572.
 - 2027-01-02 · MH-3250 · Norms of the RS law on employment mediation and unemployment rights (272) and its rulebook 6/26 with three forms (66); every paragraph and item read. The 30/10 gazette text still could not be compared.

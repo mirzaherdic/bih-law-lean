@@ -1,0 +1,130 @@
+[
+ {
+  "op": "replace",
+  "by": "12/24 čl. 1",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": "10 godina",
+  "new": "trajno"
+ },
+ {
+  "op": "replace",
+  "by": "12/24 čl. 2",
+  "article": "čl. 19",
+  "paragraph": 1,
+  "old": "10 godina",
+  "new": "trajno"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/24 čl. 3",
+  "article": "čl. 52",
+  "paragraph": 7,
+  "expect": "(7) U slučaju",
+  "text": "(7) U slučaju kada je izvornik svjedodžbe/diplome na obrascu čija je važnost prestala i škola više ne posjeduje izvornik obrasca ili se podnositelj zahtjeva ne nalazi u informacijskom sustavu EMIS, škola umjesto duplikata svjedodžbe/diplome podnositelju zahtjeva izdaje prijepis svjedodžbe o završenom razrednu srednje škole, na običnom bijelom papiru A4 formata, s podacima iz matične knjige učenika, ovjeren od strane direktora i pečatom škole, na obrascu SŠ28, za učenike po modularnom nastavnom planu i programu izdaje se prijepis svjedodžbe o završenom razredu srednje škole na običnom bijelom papiru A4 formata, s podacima iz matične knjige učenika, ovjeren od strane direktora i pečatom škole, na obrascu SŠ28a, a za prijepis diplome na običnom bijelom papiru A4 formata, s podacima iz matične knjige učenika, ovjeren od strane direktora i pečatom škole, na obrascu SŠ29 propisanim ovim Pravilnikom"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/24 čl. 4",
+  "article": "čl. 57",
+  "paragraph": 1,
+  "expect": "Stupanjem na snagu",
+  "text": "Stupanjem na snagu ovog Pravilnika prestaje primjena odredbi Pravilnika o sadržaju i načinu vođenja dokumentacije i evidencije u srednjoj školi („Službene novine Bosansko-podrinjskog kantona Goražde”, broj:15/11, 06/13, 03/18, 05/20 i 03/21), izuzev matične knjige i učeničke knjižice za učenike upisane prije stupanja na snagu ovog Pravilnika, a koji nisu završili srednje obrazovanje ili se nisu ispisali iz škole, sve do završetka njihovog srednjeg obrazovanja ili ispisa učenika iz škole"
+ },
+ {
+  "op": "replace",
+  "by": "4/25 čl. 1",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "\nr) ",
+  "new": "\ns) ",
+  "inflected": true,
+  "renumber": "Досадашње тачке л), м), н), о), п), р) постају тачке м), н), о), п), р), с)."
+ },
+ {
+  "op": "replace",
+  "by": "4/25 čl. 1",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "\np) ",
+  "new": "\nr) ",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "4/25 čl. 1",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "\no) ",
+  "new": "\np) ",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "4/25 čl. 1",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "\nn) ",
+  "new": "\no) ",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "4/25 čl. 1",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "\nm) ",
+  "new": "\nn) ",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "4/25 čl. 1",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "\nl) ",
+  "new": "\nm) ",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "4/25 čl. 1",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "razredu gimnazije;",
+  "new": "razredu gimnazije;\nл) диплома о завршеној средњој школи;",
+  "words": "л) диплома о завршеној средњој школи;"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "4/25 čl. 2",
+  "article": "čl. 47",
+  "paragraph": 3,
+  "expect": "(3) Obrazac",
+  "text": "(3) Образац дипломе о завршеном средњем образовању је саставни дио овог Правилника и означава се за гимназије са СШ18, за средње техничке школе са СШ18а, за средње стручне школе са СШ18б, те за завршену средњу школу са СШ18ц."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "4/25 čl. 3",
+  "article": "čl. 57",
+  "paragraph": 1,
+  "expect": "Stupanjem na snagu",
+  "text": "Ступањем на снагу овог Правилника престаје примјена одредби Правилника о садржају и начину вођења документације и евиденције у средњој школи („Службене новине Босанско-подрињског кантона Горажде”, број: 15/11, 06/13, 03/18, 05/20 и 03/21) изузев матичне књиге и ученичке књижице за ученике уписане прије ступања на снагу овог Правилника, а који нису завршили средње образовање или се нису исписали из школе, као и документација која се води за ванредне ученике/полазнике који ванредно похађају средње образовање, све до завршетка њиховог средњег образовања или исписа ученика/полазника из школе."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "7/25 čl. 1",
+  "article": "čl. 52",
+  "paragraph": 7,
+  "expect": "(7) U slučaju",
+  "text": "(7) У случају када је оригинал свједоџбе/дипломе на обрасцу чија је важност престала и школа више не посједује оригинал обрасца или се подносилац захтјева не налази у информационом систему ЕМИС, школа умјесто дупликата свједоџбе/дипломе подносиоцу захтјева издаје препис свједоџбе о завршеном разредну средње школе, на обичном бијелом папиру А4 формата, с подацима из матичне књиге ученика, овјерен од стране директора и печатом школе, на обрасцу СШ28, за ученике по модуларном наставном плану и програму издаје се препис свједоџбе о завршеном разреду средње школе на обичном бијелом папиру А4 формата, с подацима из матичне књиге ученика, овјерен од стране директора и печатом школе, на обрасцу СШ 28а, а за препис дипломе на обичном бијелом папиру А4 формата, с подацима из матичне књиге ученика, овјерен од стране директора и печатом школе, на обрасцу СШ29 прописаним овим Правилником"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "11/25 čl. 1",
+  "article": "čl. 31",
+  "paragraph": 3,
+  "expect": "(3) Obrazac",
+  "text": "(3) Obrazac prijave za upis u srednju školu je formata A4, sastavni je dio ovog Pravilnika i označava se sa SŠ12."
+ }
+]
