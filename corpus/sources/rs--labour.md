@@ -49,6 +49,7 @@ Built by `scripts/corpus/labour_rs_brcko.py` (all addresses in its `ACTS` and in
 
 - **Gazette page of 30/10, not read**: it exists as `vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon-Posredovanje-Zaposljavanje.pdf` (seen in a web search), but vladars.net and vladars.rs did not answer, and the Wayback Machine refused this
   runner's requests (429, "suspected abusive bot traffic"). The provisions no amendment touched should be compared with it when either answers.
+  Tried again on 2027-01-02 (MH-3250): vladars.net, www.vladars.net and vladars.rs gave no answer; the Wayback Machine has a copy of 12 April 2024 (`web.archive.org/web/20240412235622/…`, named by its availability API) but again refused it with 429. Not compared.
 - **National Assembly** (narodnaskupstinars.net): refused connections, so the adopted texts were not compared. **Constitutional Court of RS**: not checked.
 - **zzzrs.net** stops answering for some minutes after several downloads at once: one file at a time.
 - **Act lists** 2010–2026 (`gazette_toc.py`): no other amendment; not conclusive 45, 48, 51, 130/10, 50, 80, 108/12, 39, 105/14, 75, 99/16, 55, 110/18, 113/20, 3/21, 116/22, 74, 104/24.

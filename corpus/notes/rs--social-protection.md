@@ -22,3 +22,25 @@ Leads seen while reading, not searched and not findings:
 - Čl. 27 st. 3: the centre concludes the contract, while the property goes to the local self-government unit. Čl. 28 measures the bar by the base of the tax on transfer of immovables, čl. 38 st. 9 by market value.
 - Čl. 57 tač. d counts a father, guardian or adoptive parent of a child up to one year as unfit for work; the mother only under tač. g, for the time the labour regulations give.
 - Čl. 133 st. 1 tač. a cites čl. 23 and 24 for the Republic's half, čl. 134 st. 1 only čl. 24 for the local half.
+
+## Employment mediation and unemployment rights (MH-3250)
+
+Acts: `rs/zakon-o-posredovanju-u-zaposljavanju-i-pravima-za-vrijeme-nezaposlenosti` (30/10 to 114/25, 272 norms) and the rulebook on the benefit and pension insurance (6/26, 66 norms, its three forms included).
+
+Norms written by `scripts/corpus/rs_employment_norms.py`. Every paragraph and item has a norm; čl. 35 st. 2, 46 and 55 are deleted.
+
+- **Text.** The base of 30/10 was not compared with the gazette (`meta.json` notes): do that before certifying a finding on a provision no amendment touched.
+- **čl. 43 and čl. 54** are two lists: čl. 43 ends the rights and strikes a beneficiary off, čl. 54 ends the keeping of any unemployed person in the records. čl. 43 is a `definition` per ground, čl. 54 an `obligation` of the Institute.
+- **The actor is often not named** ('isplaćuje se', 'donosi se rješenje'): the norm binds the Institute and a condition says so. Do not rest a conflict on that addressee alone.
+
+Leads seen while reading, not searched and not findings:
+
+- Re-registration after refusing public works: čl. 43 st. 2 gives the right after six months, čl. 54 st. 1 lj) with st. 3 bars it for 12 months.
+- A job offered: čl. 43 st. 1 đ) has no distance since 114/25, čl. 54 st. 1 m) still has 50 km, and čl. 4 st. 4 counts the distance among the objective reasons for refusing.
+- čl. 44 st. 2 strikes a person off in the cases of čl. 40 and 41, which only suspend the payment; čl. 41 st. 3 continues it after a new registration.
+- Reporting of changes: eight days in čl. 44 st. 1, 15 days in čl. 52.
+- čl. 39 st. 1: 'preko 12 mjeseci' has no upper limit beside the row that starts at two years, and neighbouring rows meet in the same year.
+- One-off payment: 'za cijelo vrijeme' in čl. 48 st. 1, 'za preostalo vrijeme' from the registration of the activity in čl. 9 st. 3 of the rulebook.
+- Month without pay: the lowest pay in the Republic in čl. 47 st. 2, that of the previous year, only for full-time work, in čl. 2 st. 4 of the rulebook.
+- Pending procedures: čl. 67 st. 2 applies this Law always, čl. 67a only if it is more favourable.
+- The forms give seven days from the request for missing documents and cite čl. 56 of the administrative procedure law, whose time limit is set in the authority's notice.

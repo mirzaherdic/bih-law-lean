@@ -311,6 +311,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske (MH-2619, MH-2622) | `notes/rs--prisons.md` |
 | House rules for prison sentences and for the correctional home for juveniles (MH-2910) | `notes/rs--prisons.md` |
 | Zakon o socijalnoj zaštiti (MH-3056) | `notes/rs--social-protection.md` |
+| Employment mediation and unemployment rights (MH-3250) | `notes/rs--social-protection.md` |
 | Laws on student standard, student organising and pupil standard, with six rulebooks (MH-3168) | `notes/rs--student-and-pupil-standard.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
 | Law on obligations applied in the District (MH-2320) | `notes/brcko.md` |
