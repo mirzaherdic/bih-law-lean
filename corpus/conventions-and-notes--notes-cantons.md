@@ -195,6 +195,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Rulebooks on assessment, supervision and school boards (MH-3188) | `notes/canton-zapadnohercegovacki--education.md` |
 | Research law and its rulebooks (MH-3496) | `notes/canton-zapadnohercegovacki--education.md` |
 | Primary and secondary school laws: the correction 13/24 and the amendment 17/24 (MH-3499) | `notes/canton-zapadnohercegovacki--education.md` |
+| Pedagogical standard of secondary schools (MH-3501) | `notes/canton-zapadnohercegovacki--education-bylaws.md` |
 | Pedagogical standard of primary schools (MH-3500) | `notes/canton-zapadnohercegovacki--education-bylaws.md` |
 | Rulebooks on school workload, registers, textbooks, adult, higher and vocational education (MH-3189) | `notes/canton-zapadnohercegovacki--education-bylaws.md` |
 | Rulebooks on school workload, registers and textbooks: how they were read (MH-3503) | `notes/canton-zapadnohercegovacki--education-bylaws.md` |

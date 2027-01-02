@@ -2,6 +2,14 @@
 
 Part of `corpus/notes/canton-zapadnohercegovacki.md`, which names the other parts.
 
+## Pedagogical standard of secondary schools (MH-3501)
+
+Act: `canton-zapadnohercegovacki/pedagoski-standard-srednjoskolskog-sustava-odgoja-i-obrazovanja` (1/09). Leads: `documentation/leads/mh-3501-zzh-secondary-standard.md`.
+
+- Two sets of dates: čl. 66 (entry into force: čl. 45 in 2010, čl. 13 st. 1 in 2015, čl. 4 st. 1, 18 to 41 and 54 to 58 in 2017) and the annex (coefficient Ki, the time limit to reach each standard). They do not always agree; the norms carry both.
+- Čl. 20 is for gymnasium, čl. 21 for vocational and čl. 22 for art programmes (the titles of the sections); čl. 23 to 39 are for all. Space and equipment bind new buildings (čl. 61 st. 1), existing ones as the Government decides.
+- Čl. 46 to 60 are on pupils' residences. Čl. 56 st. (5) only names a space and has no norm.
+
 ## Pedagogical standard of primary schools (MH-3500)
 
 Act: `canton-zapadnohercegovacki/pedagoski-standard-osnovnoskolskog-sustava-odgoja-i-obrazovanja` (1/09). Every paragraph has a norm.

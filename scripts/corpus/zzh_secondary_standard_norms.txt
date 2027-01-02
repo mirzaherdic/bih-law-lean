@@ -1,0 +1,380 @@
+# Norms of the ŽZH pedagogical standard of secondary schools (Narodne novine ŽZH 1/09), by hand after reading each article (MH-3501).
+# Format and codes: zzh_secondary_standard_norms.py.
+1.1 | d | ST | sets uniform conditions for good educational work and for reaching the aims and tasks of secondary school institutions
+1.2 | d | ST | is, together with laws and by-laws, the basis for determining the funds needed to finance secondary school institutions
+2.1 | d | ST | sets the criteria for the material, financial, staff and other conditions of educational work and for an even development of secondary schooling in the whole Canton
+2.2 | d* | ST | sets: a) criteria for the size of an institution by the number of classes and pupils in a school, of pupils in a class and an educational group, and of employees; b) criteria for the conditions of the educational process by pupils' load, space and technical conditions, equipment, pupils' residences and the purchase of books, and pupils' health care; c) criteria for working conditions for special needs in secondary schooling | q: ALL
+3.1 | d | S | has 16 to 20 classes, or 400 to 500 pupils, when of optimal size | v: classes_opt_min=16, classes_opt_max=20, pupils_opt_min=400, pupils_opt_max=500
+3.2 | x | S | have more than 32 classes, or more than 800 pupils | v: classes_max=32, pupils_max=800
+3.3 | p | S | may be organised with a smaller number of classes | c: a school for rare occupations, an art school, a school for pupils with difficulties or a private school with public status
+4.1 | d | S | the optimal number of pupils in a class is 24 | c: K4 | v: count_opt=24 | q: Optimalan je broj učenika u razrednom odjelu 24.
+4.1 | p | S | may form a class with 20 pupils | v: count_min=20 | q: Razredni odjel može se ustrojiti i s 20 učenika
+4.1 | x | S | form a class with more than 28 pupils | c: annex: Ki = 0 (from the adoption), beginning with the first grades, while čl. 66 brings the paragraph into force on 1. 1. 2017 | v: count_max=28 | q: Razredni odjel može se ustrojiti...a ne s više od 28 učenika. | r: Prilog
+4.2 | p | S | may educate in one class pupils for at most three related occupations | v: occupations_max=3 | q: U jednom razrednom odjelu...najviše tri srodna zanimanja
+4.2 | o | S | has at least six pupils of the same occupation in the class | c: pupils for several related occupations are educated in one class | v: pupils_per_occupation_min=6 | q: s time da je...istog zanimanja.
+4.3 | p | S | may form classes with a smaller number of pupils | c: an art school, a school with programmes for rare occupations, a school for pupils with difficulties or a private school with public status
+4.4 | x | S | include in a class more than three pupils with difficulties of čl. 44 st. 1 a) | v: pupils_with_difficulties_max=3 | q: U razredni odjel mogu...ovoga Standarda. | r: čl. 44 st. 1 tač. a
+4.4 | x | S | have more than 26 pupils in the class | c: one pupil with difficulties is included in the class | v: pupils_with_difficulties=1, count_max=26 | q: Ako je u razredni odjel uključen jedan...od 26 učenika
+4.4 | x | S | have more than 23 pupils in the class | c: two pupils with difficulties are included in the class | v: pupils_with_difficulties=2, count_max=23 | q: s dva uključena učenika...od 23 učenika
+4.4 | x | S | have more than 20 pupils in the class | c: three pupils with difficulties are included in the class | v: pupils_with_difficulties=3, count_max=20 | q: a s tri uključena učenika...od 20 učenika.
+5.1 | o | S | has in an educational group fewer pupils than čl. 4 st. 1 sets for a class, and not fewer than 10 | c: unless special regulations provide otherwise | v: count_min=10 | r: čl. 4 st. 1
+5.2 | p* | S | may form an educational group for the quality of direct work in: the common part of the programme, the elective part, optional teaching, extracurricular activities, additional teaching, remedial teaching | q: ALL
+6 | o | S | must have the number of suitably qualified employees needed for teaching and other work | c: in accordance with the implementing regulations of the minister
+6 | c | MR | issues implementing regulations on the number and qualifications of employees | q: sukladno provedbenim propisima...(u daljnjem tekstu: ministar).
+7.1 | o | S | the number of teachers is determined from the hours of direct educational work in the curriculum | c: in accordance with the Ministry's implementing regulation; PASSIVE
+7.2 | d | T | direct educational work covers the common part of the programme, remedial, additional, optional and elective teaching, work with the class and extracurricular activities
+7.3 | o | T | the weekly load of educational work is determined under the rulebook on the teaching norm | c: PASSIVE | r: pravilnik o normi
+7.4 | x | S | have a total weekly number of hours of additional and remedial teaching greater than the number of its classes | v: hours_per_week_per_class_max=1
+7.5 | o | S | sets the number of hours of extracurricular activities in its annual plan and programme
+8.1 | o | S | employs a director, a secretary, an employee for accounting and an administrative employee for the common tasks | c: a school of optimal size | v: director_count=1, secretary_count=1, accountant_count=1, administrative_employee_count=1 | q: Srednja škola optimalne veličine...administrativnog djelatnika. | r: čl. 3 st. 1
+8.1 | c | MR | sets by an implementing regulation the list of tasks they do, the number of post holders and the working time | q: Popis poslova...donosi ministar.
+8.2 | o | S | has an expert who maintains all computers and other IT equipment, software and school networks, enters official data, updates web pages and links the school networks to the other networks needed | v: it_expert_count=1
+9.1 | c | MR | sets by an implementing regulation the kind and number of employees needed for special tasks
+9.2 | o | SV | employs staff who maintain and arrange the laboratories, workshops, training grounds and farms and their devices, work the land needed for teaching and do other auxiliary tasks needed for teaching | c: a school with laboratories, workshops, training grounds and farms for practical teaching and exercises; in accordance with the plans and programmes of the occupations
+9.3 | o | S | employs for each vocational field a teacher who follows the carrying out of the practical teaching programme at businesses | c: working time under the minister's implementing regulation | v: count_per_vocational_field=1
+9.4 | o | S | employs for each vocational field a head of the school workshops, laboratories and practice rooms and of practical teaching in the open | c: working time under the implementing regulation | v: count_per_vocational_field=1
+9.5 | o | S | has a head of technology centres
+9.6 | o | S | employs a head of the school sports hall | c: it has a divisible sports hall with stands used by two or more schools | v: schools_min=2
+10.1 | o | S | the number of employees for auxiliary and technical tasks is determined by the size and way of use of the school's space | c: PASSIVE | q: Broj djelatnika na pomoćno-tehničkim...upotrebe školskog prostora
+10.1.a | o | S | has one cleaner for every 600 m² of closed school space with central heating, or for 500 m² of classroom space (or other closed space used for teaching) heated in each room by wood or fuel oil | v: cleaner_count=1, area_m2_per_cleaner_central_heating=600, area_m2_per_cleaner_room_heating=500 | q: Jedan djelatnik na poslovima čišćenja...u svakoj prostoriji.
+10.1.a | p | S | has the right to another 20 hours of cleaning work a week for every 600 m² | c: the school works in two shifts | v: hours_per_week=20, area_m2=600 | q: Ukoliko škola radi u dvije smjene...poslovima čišćenja.
+10.1.b | o | S | has one caretaker and boiler operator, who also does the handyman's work | c: a school with its own central heating and at least 400 pupils | v: caretaker_count=1, pupils_min=400 | q: Jedan djelatnik na poslovima domara i kotlovničara...kućnog majstora.
+10.1.b | o | S | has one more caretaker/boiler operator | c: the school works in two shifts | v: caretaker_count=2 | q: Ukoliko škola radi u dvije smjene...domara/kotlovničara.
+10.1.b | o | S | has one caretaker, who also does the handyman's work | c: the school has no central heating | v: caretaker_count=1 | q: Ukoliko škola nema centralno grijanje...kućnog majstora.
+10.1.c | o | S | has one porter and janitor in each shift | v: porter_count_per_shift=1 | q: Jedan djelatnik na poslovima vratara i pazikuće u smjeni.
+10.1.c | p | S | may engage an authorised security company for the porter's tasks | c: the founder decides to bear the costs | q: Škola za takve poslove...snositi troškove.
+10.2 | o | S | has a caretaker of the hall | c: a divisible school sports hall with stands | v: hall_caretaker_count=1
+10.3 | o | S | must see to safety at work under the law on safety at work and the collective agreement | r: Zakon o zaštiti na radu
+11.1 | d | S | professional associates in a secondary school are the pedagogue, the psychologist, the librarian and the expert in education and rehabilitation
+11.2 | o | S | employs 2 professional associates, one of whom must be a pedagogue | c: up to 180 pupils | v: pupils_max=180, professional_associate_count=2, pedagogue_count_min=1
+11.3 | o | S | employs 3 professional associates, by the kinds and extent of its programmes | c: more than 180 and fewer than 500 pupils | v: pupils_above=180, pupils_below=500, professional_associate_count=3 | q: Škola s više od 180...programa koje izvodi.
+11.3 | o | S | employs 4 professional associates, chosen by the same criterion | c: more than 500 pupils | v: pupils_above=500, professional_associate_count=4 | q: Škola s više od 500...stručnog suradnika.
+11.4 | o | S | should (treba) employ also professional associates of the specific profile the educational process needs | c: more than 20 pupils with difficulties schooled under special programmes, and pupils with behavioural disorders, are included in its work | v: pupils_with_difficulties_above=20
+11.5 | p | S | may employ professional associates of other profiles or more of those named | c: as needed; the local community or another legal person permanently takes over the financing
+12.1 | x | S | load pupils with more than 6 hours of theoretical teaching a day, or 30 hours a week | v: lessons_per_day_max=6, lessons_per_week_max=30
+12.2 | x | S | load pupils with more than 8 hours of practical teaching a day, or 40 hours a week, in and outside the school | v: lessons_per_day_max=8, lessons_per_week_max=40
+12.3 | d | S | a lesson lasts 45 minutes | c: RULE | v: lesson_minutes=45 | q: Nastavni sat u pravilu traje 45 minuta.
+12.3 | o | S | must give pupils a break of 5 minutes between lessons | v: break_minutes=5 | q: Učenicima se mora osigurati odmor...traje 5 minuta).
+12.4 | d | SM | a lesson of choir or orchestra lasts 90 minutes, of all other subjects as a rule 45 minutes | v: lesson_minutes_choir_orchestra=90, lesson_minutes=45
+12.5 | p | S | the load of pupils taught in the language and script of a national minority may be two to five hours above the prescribed one | v: lessons_above_min=2, lessons_above_max=5
+13.1 | d | S | it is optimal that the school works in one shift, with the possibility of all-day educational work in additional and remedial teaching and extracurricular activities, and of lifelong learning activities for the whole local community | v: shifts_opt=1
+13.2 | x | S | work in more than two shifts | v: shifts_max=2
+14.1 | o | S | gives pupils who for objective reasons come early or wait for transport a place to stay in the school
+14.2 | p | S | may have its own vehicle for transporting pupils | c: to make the transport more rational; the founder, the local community or a donor provides the funds for insuring the vehicle
+15.1 | d | ST | the approval and purchase of textbooks are governed by a special regulation
+15.2 | o | S | uniform textbooks in Braille are to be provided at the level of the state for pupils with impaired sight | c: 'potrebno je osigurati'; PASSIVE
+15.3 | d | ST | audiovisual aids for blind pupils and pupils with impaired sight are part of the normative
+16.1 | o | S | the forms and way of pupils' health care follow the health regulations | c: PASSIVE
+16.2 | o | MIN | financial relief is provided by an agreement between the competent ministries to pupils for whom an assessment of health fitness is prescribed | c: PASSIVE
+16.3 | o | S | insures pupils against the consequences of an accident | c: under a special regulation
+17.1 | p | S | research to improve teaching and other work of the school may be carried out in it by research institutions, individual researchers or competent state institutions
+17.2 | o | RES | obtains the approval of the ministry competent for education | c: to carry out research in a secondary school | q: Za provođenje istraživanja...dužni ishoditi: … =- odobrenje ministarstva
+17.2 | o | RES | obtains the approval of the director of the secondary school institution | c: to carry out research in a secondary school | q: Za provođenje istraživanja...dužni ishoditi: … =- odobrenje ravnatelja
+17.2 | o | RES | obtains the written consent of the parents or guardians of the pupils covered by the research | c: to carry out research in a secondary school | q: Za provođenje istraživanja...dužni ishoditi: … =- pisanu suglasnost
+17.3 | p | S | has the right to be paid the costs of the research by the researcher | c: the school takes part in the research
+18 | o | S | buildings of secondary schools are built and equipped under the Standard, the normatives for building and equipping them and other special regulations in construction and other fields relevant to work and stay in school space | c: PASSIVE
+19 | o | S | the land for the school building, hall, square, exercise ground, recreation space, park and green areas is 30 m² per pupil | v: land_area_m2_per_pupil=30 | q: Površina potrebnog zemljišta...iznosi 30 m2.
+19 | p | S | the land may be 20 m² per pupil | c: exceptionally, because of a greater number of storeys of the building or dense building of the settlement | v: land_area_m2_per_pupil=20 | q: Iznimno...po učeniku.
+20.1.a | o* | SG | space for teaching languages and arts: a classroom and a cabinet each for Croatian and for a foreign language; a classroom, a cabinet and a store each for music and for visual arts | c: gymnasium programmes | q: ALL
+20.1.b | o* | SG | space for teaching natural sciences and mathematics: a classroom and a cabinet for mathematics; an informatics classroom and cabinet; a classroom, a practice room and a cabinet each for physics, chemistry (with a store) and biology | c: gymnasium programmes | q: ALL
+20.1.c | o* | SG | space for teaching social sciences: a classroom and a cabinet each for history and geography; a general-purpose classroom (philosophy, sociology, logic, ethics, psychology, politics and economy, religious education); a cabinet for teachers | c: gymnasium programmes | q: ALL
+20.2 | o* | SG | space for physical and health education: a hall (in two or three parts), a hall for corrective gymnastics, an equipment store, a group changing room, a group washroom with toilets, a cabinet, teachers' changing rooms with sanitary facilities, an infirmary, a room for air conditioning, a room for cleaning and maintenance equipment, an entrance for outside users with a club space, sanitary facilities at that entrance, space for spectators, a control room, a store for outdoor equipment, a gym and fitness hall | c: gymnasium programmes | q: ALL
+20.3 | o* | SG | social space: a multipurpose space, a school library, a space for the pupils' club | c: gymnasium programmes | q: ALL
+20.4 | o* | SG | space for administration, organisation and coordination: a staff room, rooms of the director and the secretary, rooms of the professional and development service (pedagogue, psychologist, expert in education and rehabilitation, programme leader, IT expert, timetabler), administration and accounting rooms, a room for receiving parents, an archive, a tea kitchen | c: gymnasium programmes | q: ALL
+20.5.a | o* | SG | economic space, the energy and technical block: a boiler room for central heating, the handyman's workshop, a wardrobe and sanitary facilities for technical staff, a general store, a wardrobe and sanitary facilities for cleaners, a place for waste, a store and archive | c: gymnasium programmes | q: ALL
+20.6.a | o* | SG | the entrance: a porch, a windbreak, an entrance space, a porter's lodge, a pupils' wardrobe (lockers in the communication space) | c: gymnasium programmes | q: ALL
+20.6.b | o* | SG | communications: corridors, stairs | c: gymnasium programmes | q: ALL
+20.6.c | o* | SG | sanitary facilities: for pupils, for teachers | c: gymnasium programmes | q: ALL
+20.6.d | o | SG | a space for the central information and communication equipment | c: gymnasium programmes
+20.7.a | o* | SG | general outdoor space: a pedestrian access path, a car park, a service yard | c: gymnasium programmes | q: ALL
+20.7.b | o* | SG | outdoor space of the teaching fields: a didactic space, a school yard, an exercise ground for physical and health education, other park areas as the location allows | c: gymnasium programmes | q: ALL
+21.1.a | o* | SV | space for the common part of the programme: a classroom and a cabinet each for Croatian, a foreign language and mathematics; an informatics classroom and cabinet; other classrooms (history, geography, economy, ethics and others) | c: vocational programmes | q: ALL
+21.1.b | o* | SV | specialised classrooms for vocational teaching: a classroom, a practice room/laboratory, a cabinet | c: vocational programmes | q: ALL
+21.1.c | o* | SV | workshops for practical teaching in the school: space for preparing exercises, for doing them, for storage (tools, devices, raw materials, finished products) and for waste and dangerous materials, teachers' cabinets, the head's cabinet, pupils' wardrobe, a sanitary unit | c: vocational programmes | q: ALL
+21.2 | o* | SV | space for physical and health education: a hall (in one, two or three parts), a hall for corrective gymnastics, an indoor swimming pool, an equipment store, a group changing room, an infirmary, a group washroom with toilets and showers, a cabinet, teachers' changing rooms with sanitary facilities, a room for air conditioning, a room for cleaning and maintenance equipment, an entrance for outside users with a club space, sanitary facilities at that entrance, space for spectators, a control room, a store for outdoor equipment, a gym and fitness hall | c: vocational programmes | q: ALL
+21.3 | o* | SV | social space: a multipurpose space, a school library, a space for the pupils' club | c: vocational programmes | q: ALL
+21.4 | o* | SV | space for administration, organisation and coordination: a staff room, rooms of the director and the secretary, rooms for professional and other associates (pedagogue, psychologist, expert in education and rehabilitation, programme leader, leader of the programme in the language and script of a national minority, IT expert, timetabler), administration and accounting rooms, a room for receiving parents, an archive, a tea kitchen | c: vocational programmes | q: ALL
+21.5 | o* | SV | economic space: the energy and technical block, a boiler room for central heating, the handyman's workshop, a wardrobe and sanitary facilities for technical staff, a general store, a wardrobe and sanitary facilities for cleaners, a place for waste, a store and archive | c: vocational programmes | q: ALL
+21.6.a | o* | SV | the entrance: a porch, a windbreak, an entrance space, a porter's lodge, a pupils' wardrobe (lockers in the communication space) | c: vocational programmes | q: ALL
+21.6.b | o* | SV | communications: corridors, stairs | c: vocational programmes | q: ALL
+21.6.c | o* | SV | sanitary facilities: for pupils, for teachers | c: vocational programmes | q: ALL
+21.6.d | o | SV | a space for the central information and communication equipment | c: vocational programmes
+21.7.a | o* | SV | general outdoor space: a pedestrian access path, a school square, a car park, a service yard | c: vocational programmes | q: ALL
+21.7.b | o* | SV | outdoor space of the teaching fields: a didactic space, a school yard, an exercise ground for physical and health education, other park areas as the location allows | c: vocational programmes | q: ALL
+22.1.a | o* | SA | space for general subjects: a classroom and a cabinet each for Croatian, a foreign language and mathematics; an informatics classroom and cabinet; other classrooms (history, geography, economy, ethics and others); the general programme may as a rule be attended in a gymnasium or another four-year school | c: art programmes; by the teaching programme | q: ALL
+22.1.b | o* | SA | specialised classrooms: for individual teaching, for group teaching (2 to 8 pupils), for collective teaching (a class of 10 to 20 pupils), a teacher's cabinet | c: art programmes | v: pupils_per_group_min=2, pupils_per_group_max=8, pupils_per_class_min=10, pupils_per_class_max=20 | q: ALL
+22.1.c | o* | SA | halls for collective teaching: a hall for pupils' concerts, a teacher's cabinet, a store for instruments, a dance hall, a shower space with toilets, a teacher's cabinet with a sanitary unit | c: art programmes | q: ALL
+22.2 | o* | SA | space for physical and health education: a hall (in one, two or three parts), an equipment store, a group changing room, a shower space with toilets, a cabinet, an infirmary, teachers' changing rooms with sanitary facilities, a room for air conditioning, a room for cleaning and maintenance equipment, an entrance for outside users with a club space, sanitary facilities at that entrance, a store for outdoor equipment | c: art programmes | q: ALL
+22.3 | o* | SA | social space: a multipurpose space, a school library, a space for the pupils' club | c: art programmes | q: ALL
+22.4 | o* | SA | space for administration, organisation and coordination: a staff room, rooms of the director and the secretary, rooms for professional and other associates (pedagogue, psychologist, expert in education and rehabilitation, programme leader, leader of the programme in the language and script of a national minority, IT expert, timetabler), administration and accounting rooms, a room for receiving parents, an archive, a tea kitchen | c: art programmes | q: ALL
+22.5.a | o* | SA | economic space, the energy and technical block: a boiler room for central heating, the handyman's workshop, a wardrobe and sanitary facilities for technical staff, a general store, a wardrobe and sanitary facilities for cleaners, a place for waste, a store and archive | c: art programmes | q: ALL
+22.6.a | o* | SA | the entrance: a porch, a windbreak, an entrance space, a porter's lodge, a pupils' wardrobe (lockers in the communication space) | c: art programmes | q: ALL
+22.6.b | o* | SA | communications: corridors, stairs | c: art programmes | q: ALL
+22.6.c | o* | SA | sanitary facilities: for pupils, for teachers | c: art programmes | q: ALL
+22.6.d | o | SA | a space for the central information and communication equipment | c: art programmes
+22.7.a | o* | SA | general outdoor space: a pedestrian access path, a school square, a car park, a service yard | c: art programmes | q: ALL
+22.7.b | o* | SA | outdoor space of the teaching fields: a didactic space, a school yard, an exercise ground for physical and health education, other park areas as the location allows | c: art programmes | q: ALL
+23.1 | o | S | general-purpose classrooms with their cabinets must have suitable equipment by teaching field | q: Učionice opće namjene...nastavnim područjima.
+23.1 | o | S | classroom space is 2,5 m² per pupil and amounts to 60 m², 3,0 to 3,2 m high | c: classrooms for the common part of the programme | v: area_m2_per_pupil=2.5, area_m2=60, height_m_min=3.0, height_m_max=3.2 | q: Površina učioničkog prostora...3,0–3,2m.
+23.2 | o | S | specialised classrooms for biology, chemistry and physics with their cabinets have a demonstration table and its equipment and 3,0 m² per pupil | v: area_m2_per_pupil=3.0 | q: Specijalizirane učionice za biologiju...3,0 m² po učeniku.
+23.2 | o | S | a specialised informatics classroom with its cabinet has 3,5 m² per pupil, for half a class | v: area_m2_per_pupil=3.5 | q: Specijalizirana učionica za informatiku...po učeniku.
+23.3 | o | S | practice rooms for biology, chemistry and physics allow pupils' exercises and experiments for half a class, with 3,5 m² per pupil | v: area_m2_per_pupil=3.5
+24.1 | d | S | specialised classrooms for vocational teaching are those in which theoretical and practical teaching is carried out
+24.2 | o | S | classrooms for theoretical vocational teaching have a demonstration table and its equipment and 2,5 to 3,0 m² per pupil | v: area_m2_per_pupil_min=2.5, area_m2_per_pupil_max=3.0
+24.3 | o | S | practice rooms and laboratories are sized by the number of pupils at the teaching of the subject, set in the curriculum of each occupation
+24.4 | o | S | specialised classrooms for vocational teaching are accompanied by suitable cabinets and the stores needed
+25.1 | o | S | workshops for practical teaching consist of space for preparing and for doing exercises, storage (raw materials and finished products), space for tools, machines and devices, space for waste and dangerous materials, teachers' and the head's cabinets, pupils' wardrobe and a sanitary unit
+25.2 | o | S | workshops are sized under the plan and programme, adopted by the minister, of the occupation the workshop is meant for
+25.3 | o | S | workshop space for pupils with difficulties is larger than the dimensioned space, so that they can work and move freely
+25.4 | d | S | part of practical teaching is held in the open, in space whose purpose and area depend on the requirements of the occupation's programme (agriculture, forestry, veterinary medicine and others) | q: Dio praktične nastave...veterina itd.)
+25.4 | c | MR | sets by special regulations the minimum conditions for practical teaching in the open | q: a utvrđuje minimalne uvjete...donosi ministar.
+26.1 | d | S | space for physical and health education consists of closed and open space of the school exercise grounds
+26.2 | o | S | space for physical and health education is determined, organised and equipped under the curriculum of the subject and the standards in schooling and sport | q: Prostor za tjelesnu...školstvu i športu.
+26.2 | o | S | has secured the use of a hall for physical and health education suited to the number of pupils | q: Srednja škola ima osigurano...broju učenika.
+26.3 | o | S | has secured the use of a two-part hall of 30 x 20 x 7 m with all accompanying space | c: up to 16 classes | v: classes_max=16, length_m=30, width_m=20, height_m=7 | q: Srednja škola do 16...pratećim prostorima.
+26.3 | o | S | has secured the use of a three-part sports hall of 45 x 27 x 8 m with all accompanying space | c: more than 16 classes | v: classes_above=16, length_m=45, width_m=27, height_m=8 | q: Srednja škola s više od 16...pratećim prostorima.
+27.1 | d | S | the multipurpose space serves pupils' stay and rest, possibly meals, and at times performances, lectures, projections, presentations and other extracurricular activities | q: Višenamjenski prostor koristi se...izvannastavne aktivnosti.
+27.1 | o | S | the multipurpose space has 0,50 m² per pupil, and not less than 90 m² | v: area_m2_per_pupil=0.50, area_m2_min=90 | q: Dimenzionira se...od 90 m2.
+27.1 | p | S | the multipurpose space may be a separate hall or a widening of the communication space | q: Prostor se može realizirati...proširenje komunikacije.
+27.2 | d | S | the pupils' club serves pupils' company, the work of the pupils' council, the stay of pupils who travel and the like
+28.1 | d | S | the school library is part of the educational system, directly included in teaching and free activities, and at the disposal of pupils, teaching staff and other users | q: Školska knjižnica sastavni...drugim korisnicima.
+28.1 | o | S | the library space should (treba) be adaptable to changes in the educational programme and to new technologies | q: Prostor knjižnice treba...novim tehnologijama.
+28.2 | d | S | the size of the library depends on the number of pupils or classes | q: Veličina prostora knjižnice...razrednih odjela.
+28.2 | o | S | the library is sized for 5 % of the school's pupils in the reading room at the same time, with 2 m² of work space per user | c: TREBA | v: percent=5, area_m2_per_user=2 | q: Prilikom dimenzioniranja...iznosi 2m².
+28.2 | x | S | have a library smaller than 60 m² | v: area_m2_min=60 | q: Knjižnica ne može biti manja od 60m².
+28.3 | o | S | the library consists of the librarian's work space (work with users and processing, 15 m²), space for the holdings in open access (5,5 m² per 1000 books, at 15 books per user), computer places for individual work (3 to 5 places, 15 m²), a reading room for individual and group work, an exhibition space and a store for the holdings | v: area_m2_librarian=15, area_m2_per_1000_books=5.5, books_per_user=15, computer_places_min=3, computer_places_max=5, area_m2_computer_places=15 | q: Knjižnica se sastoji...knjižničnu građu.
+28.3 | o | S | a multimedia classroom within the library is sized for 20 users at 3 m² each, 60 m² | c: a school of optimal size | v: users=20, area_m2_per_user=3, area_m2=60 | q: U sklopu knjižnice, u školi...=60m².
+28.3 | o | S | the librarian's cabinet (15 m²) is within the library | v: area_m2=15 | q: U sklopu knjižnice nalazi se...(15m²).
+29.1 | d | S | space for administration, organisation and coordination unites the school's pedagogical and administrative service | q: Prostori za upravu...službu škole.
+29.1 | p | S | it is desirable that this space has a simple and clear connection with the school's entrance space | c: a recommendation ('poželjno je') | q: Poželjno je...prostorom škole.
+29.2 | d | S | the staff room is used by all teachers for meeting, exchanging experience and results and for rest between lessons, for teachers' councils and for teaching and other administration | q: Zbornica je prostor...ostala administracija.
+29.2 | o | S | the staff room should (treba) have 30 seats, as a rule around joined tables, and an area of 60 to 80 m² | c: a school with 16 to 20 classes | v: classes_min=16, classes_max=20, seats=30, area_m2_min=60, area_m2_max=80 | q: U školi sa 16 do 20...do 80 m².
+29.2 | p | S | the staff room may be extended with a space for rest and conversation | q: Zbornica može biti proširena...razgovor.
+29.3 | d | S | the rooms of professional associates are used for contacts with teachers, pupils and parents
+29.4 | d | S | the archive is a space for keeping the school's documentation
+30.1 | o | S | economic space is sized and equipped by the kind of school, the capacity of the building, the way of supply and the energy needs
+30.2 | o | S | the total width of the outer entrance doors is sized by the number of pupils | q: Ukupna širina...broju učenika.
+30.2 | o | S | a single-leaf entrance door is at least 110 cm wide, a double-leaf one 180 cm, and they must open outwards | v: door_width_cm_min_single=110, door_width_cm_min_double=180 | q: Najmanja širina jednokrilnih...prema van.
+30.2 | o | S | the windbreak is at least 240 cm deep | v: windbreak_depth_cm_min=240 | q: Dubina vjetrobrana...240cm.
+30.3 | o | S | corridors are sized by the number of pupils or classrooms | q: Hodnici se dimenzioniraju...učionica.
+30.3 | o | S | a corridor with classrooms on one side is at least 180 cm wide for two classrooms and 240 cm for four; with classrooms on both sides at least 300 cm | v: corridor_width_cm_min_two_classrooms=180, corridor_width_cm_min_four_classrooms=240, corridor_width_cm_min_both_sides=300 | q: Najmanja širina hodnika...iznosi 300cm.
+30.3 | o | S | a greater width of the corridor must be secured | c: the wardrobe is in the corridors | q: Ukoliko se garderoba...širina hodnika.
+30.4 | o | S | a flight of stairs is at least 120 cm wide for two classrooms, 30 cm wider for the next two classrooms | v: stair_width_cm_min_two_classrooms=120, stair_width_cm_added_per_two_classrooms=30 | q: Širina stubišnog kraka...povećava za 30cm.
+30.4 | o | S | a step is not higher than 15 cm and its tread at least 33 cm wide | v: step_height_cm_max=15, step_tread_cm_min=33 | q: Visina stube...najmanje 33cm.
+30.5 | o | S | the entrance to the school must have a covered porch and a ramp | q: Ulaz u školu...rampu.
+30.5 | o | S | the ramp is a firm, rough surface with a slope of at most 1:20 (5 %), at least 130 cm wide, its unprotected sides fenced 90 cm high under special regulations | v: slope_percent_max=5, ramp_width_cm_min=130, fence_height_cm=90 | q: Rampa je čvrsta...posebnim propisima.
+30.6 | o | S | the pedestrian access path must be lit and comply with the road safety regulations
+30.7 | p | S | the pupils' wardrobe may be a central one in the entrance space or lockers in the corridors
+30.8 | o | S | pupils' sanitary facilities are a space with toilet cubicles and an anteroom with washbasins; each sanitary unit has a female and a male part with separate anterooms
+30.9 | o | S | (indent 1) two toilet cubicles for 30 female pupils | v: pupils=30, toilet_cubicles_count=2 | q: ^ … =- za 30 učenica
+30.9 | o | S | (indent 2) one toilet cubicle and 1,5 urinals for 30 male pupils | v: pupils=30, toilet_cubicles_count=1, urinals_count=1.5 | q: ^ … =- za 30 učenika
+30.9 | o | S | (indent 3) one washbasin in the anteroom for the same number of pupils | v: pupils=30, washbasins_count=1 | q: ^ … =- za isti broj
+30.9 | o | S | (indent 4) one toilet cubicle for persons with disabilities | v: toilet_cubicles_count=1 | q: ^ … =- potrebno je osigurati jednu WC-kabinu za osobe
+31.1 | o | S | hygienic and technical requirements are to be met on lighting, sunlight, ventilation, thermal protection, noise protection and acoustics, heating and cooling, water supply, waste water, electrical and IT installations, fire protection and burglary protection | c: 'potrebno je'; PASSIVE | q: Za stvaranje primjerenih uvjeta...zaštitu od provale.
+31.1 | o | SV | attention should (treba) be paid to the delivery, storage, disposal and removal of dangerous substances | q: Za strukovne škole...opasnih tvari.
+31.2 | o | S | lighting of suitable quality and strength is necessary, depending on the form of teaching | c: 'nužno'; PASSIVE
+31.3 | d | S | the quality of natural light in a classroom is determined by its orientation, technical means of dispersing daylight and control of the glare of inner surfaces | q: Kvaliteta prirodnog osvjetljenja...unutarnjih površina.
+31.3 | o | S | dimming is provided in all work space of the school | q: U svim radnim prostorima...zamračenje.
+31.4 | o | S | classrooms should (trebaju) be optimally lit, depending on the content and form of teaching | q: Učionice trebaju...obliku nastave.
+31.4 | o | S | protection from direct sun, which prevents glare and overheating, must not reduce the real window area | q: Zaštita od izravnog prodiranja...površinu prozora.
+31.5 | o | S | all space for work and stay should (trebaju) be naturally ventilated | q: Svi prostori...prirodno prozračivati.
+31.5 | o | S | teaching rooms should (treba) have four changes of air an hour, with an air speed of at most 0,2 m/s, or 25 to 30 m³ of air an hour per pupil | v: air_changes_per_hour=4, air_speed_m_per_s_max=0.2, air_m3_per_hour_per_pupil_min=25, air_m3_per_hour_per_pupil_max=30 | q: U nastavnim prostorijama...po učeniku.
+31.6 | o | S | classrooms should (treba) have a relative humidity of 45 to 55 % | v: humidity_percent_min=45, humidity_percent_max=55
+31.7 | o | S | thermal and noise protection and the acoustics of walls and ceilings of common space and classrooms must follow the regulations and standards in force | q: Toplinska zaštita...propisima i standardima.
+31.7 | o | S | noise protection and acoustics should (trebaju) allow good audibility and clear speech and an optimal echo for music | q: Zaštita od buke i akustika trebaju...slušanju glazbe.
+31.8 | p | S | all kinds of central systems may be used for heating, cooling and hot water
+31.9 | o | S | (indent 1) the air in classrooms must be evenly heated to 20 °C | v: temperature_c=20 | q: ^ … =- u učionicama
+31.9 | o | S | (indent 2) the air in workshops must be evenly heated to 18 to 20 °C | v: temperature_c_min=18, temperature_c_max=20 | q: ^ … =- u radionicama
+31.9 | o | S | (indent 3) the air must be evenly heated to 16 to 18 °C in the hall for physical education and to 20 to 22 °C in changing rooms and washrooms | v: temperature_c_min_hall=16, temperature_c_max_hall=18, temperature_c_min_changing_rooms=20, temperature_c_max_changing_rooms=22 | q: ^ … =- u dvorani
+31.9 | o | S | (indent 4) the air in corridors and stairways must be evenly heated to 18 °C | v: temperature_c=18 | q: ^ … =- u hodnicima
+31.10 | o | S | an optimal temperature, 5 °C below the outside one, should (treba) be secured in the school's space | c: in a period of high outside temperatures | v: temperature_c_below_outside=5
+32.1 | o | S | water is supplied by a water network with drinking water safe for health
+32.2 | o | S | waste water goes through the house sewer, connected to the municipal sewerage or otherwise under the regulations and standards in force
+32.3 | o | S | the electrical installation must be protected and secured | q: Električna instalacija...osigurana.
+32.3 | o | S | installations for TV reception and the internet should (treba) be provided for | q: Treba predvidjeti...interneta.
+32.4 | o | S | fire protection is carried out by suitable building materials, defined evacuation routes and exits, and fire-fighting equipment and signs
+32.5 | o | S | burglary protection is carried out by alarms and video surveillance
+33.1 | o | S | the equipment of a space must suit its purpose and allow educational work with pupils
+33.2 | o | S | equipment and furniture must be functional, safe, movable, stable, of good and if possible natural material, easy to maintain, colour-fast and of aesthetic appearance | q: Oprema i namještaj...estetskog izgleda.
+33.2 | o | S | all furniture should (treba) meet ergonomic requirements | q: Sav namještaj...zahtjeve.
+33.3 | o | S | teaching means and aids must meet all tasks carried out in the school
+34 | d | S | the equipment of school space covers equipment at the level of the school, of classrooms and of specialised classrooms, by groups of teaching fields, kinds of programmes, special purposes and other
+35 | o* | S | equipment at the level of the school: telephone installation, internet, intranet; public address system with school bell; school clock; alarm system; video surveillance; digital video camera; digital photo camera; photocopier; interactive board; notice board; display cases and tables; equipment under the school's plan and programme; equipment for a video link | q: ALL
+36.1 | o* | S | equipment of a classroom: pupils' desks for two and for one; pupils' chairs with a back; teacher's desk with a computer; teacher's chair with a back; three-part board; ceiling LCD projector with a screen; audio line; wall surface for displays (soft and magnetic board); cupboards, display cases and shelves for teaching means, aids and manuals; first aid kit | q: ALL
+36.2 | o* | S | installations of a classroom: a washbasin, 220 V sockets, a connection to the aerial, a connection to the internet and intranet | q: ALL
+36.3 | o* | S | a teacher's cabinet has: desks and chairs for teachers; cupboards, display cases and shelves for teaching means and aids; a teacher's desk with a computer; a table for work with pupils | q: ALL
+37.1 | o* | S | additional equipment of classrooms for biology, chemistry and physics: a demonstration table with a chair, an electrical panel and a water connection; a mobile demonstration table; work surfaces at least 4 m long and 60 cm deep with three built-in sinks; laboratory chairs of adjustable height; a fire extinguisher; hanging display cases; the periodic table | v: work_surface_length_m_min=4, work_surface_depth_cm=60, sinks_count=3 | q: ALL
+37.2 | o* | S | the teacher's cabinet for biology, chemistry and physics has: a fume cupboard, a fireproof cupboard for chemicals, a table for preparing demonstrations, a mobile demonstration table, a refrigerator, a table with six chairs for group work of pupils | v: chairs_count=6 | q: ALL
+37.3 | o* | S | installations of classrooms for biology, chemistry and physics: a washbasin and a sink, 220 V sockets, a connection to the aerial, a connection to the internet and intranet | q: ALL
+38.1 | o* | S | equipment of specialised classrooms for vocational content: of classrooms, of practice rooms and laboratories, of cabinets, of workshops for practical teaching, of storage space, and for the disposal of waste and dangerous materials | q: ALL
+38.2 | o | S | equipment, installations, devices, machines and furniture of each space are set by the plan and programme of the vocational occupation
+39.1 | o* | SA | equipment of specialised classrooms for art programmes: of classrooms for individual teaching, for group teaching (2 to 8 pupils) and for collective teaching (a class of 10 to 20 pupils) | v: pupils_per_group_min=2, pupils_per_group_max=8, pupils_per_class_min=10, pupils_per_class_max=20 | q: ALL
+39.2 | o | SA | equipment, furniture, devices, instruments and installations of each space are set by the plan and programme of the art occupation
+39.3 | o* | SA | equipment of halls for collective teaching: of halls for pupils' concerts, of the store for instruments, of the dance hall | q: ALL
+40.1 | o | S | the greater part of the hours of practical teaching is held outside the school, in workshops and companies | c: three-year programmes for craft occupations; PASSIVE
+40.2 | d | WF | the space conditions for the regular activity of an economic field are prescribed by the laws and regulations on the economy
+40.3 | o | WF | must meet the basic criteria for the right to carry out an educational programme, set in the plan and programme for the occupation or qualification | c: pupils do practical teaching there as part of the educational process for an occupation or qualification
+41 | o* | S | the minimum conditions for practical teaching in the open are: space for preparing exercises; storage (tools, devices, raw materials, finished products); other closed space for practical teaching (stables, wine cellars, greenhouses and others); space for waste and dangerous materials; space for the teacher; pupils' wardrobe; a sanitary unit | q: ALL
+42.1 | p | SA | may be founded with fewer classes than this Standard provides for other schools | c: a music or dance school or a school of visual art and design; decided on the basis of special regulations
+42.2 | o | SA | the number of pupils in a class and an educational group is set by the specific features of the teaching | c: PASSIVE
+42.3 | o | SM | (indent 1) teaches instruments, solo singing and accompaniment individually | v: count=1 | q: ^ … =- pojedinačno
+42.3 | o | SM | (indent 2) teaches score reading, conducting and the basics of vocal technique with 2 to 4 pupils | v: count_min=2, count_max=4 | q: ^ … =- s 2 do 4
+42.3 | o | SM | (indent 3) teaches harmony, polyphony, musical folklore, methods of music teaching and work with children's instruments with 4 to 6 pupils | v: count_min=4, count_max=6 | q: ^ … =- s 4 do 6
+42.3 | o | SM | (indent 4) teaches chamber music with 2 to 8 pupils | v: count_min=2, count_max=8 | q: ^ … =- s 2 do 8
+42.3 | o | SM | (indent 5) teaches solfeggio, music theory, history of music, musical forms and knowledge of instruments in a class of 10 to 15 pupils | v: count_min=10, count_max=15 | q: ^ … =- u razrednom odjelu
+42.3 | o | SM | (indent 6) teaches orchestra collectively with at least 12 to 15 pupils and choir with at least 20 pupils | c: 'najmanje 12 do 15' as printed | v: count_min_orchestra=12, count_min_orchestra_upper=15, count_min_choir=20 | q: ^ … =- skupno
+42.4 | o | SB | (indent 1) teaches instruments individually | v: count=1 | q: ^ … =- pojedinačno
+42.4 | o | SB | (indent 2) teaches the subjects set in the plan and programme in a class of 3 to 10 pupils | v: count_min=3, count_max=10 | q: ^ … =- u razrednom odjelu
+42.5 | o | SD | (indent 1) teaches instruments individually | v: count=1 | q: ^ … =- pojedinačno
+42.5 | o | SD | (indent 2) teaches the methods of dance teaching and the basics of choreography in groups of 3 to 5 pupils | v: count_min=3, count_max=5 | q: ^ … =- grupno
+42.5 | o | SD | (indent 3) teaches the subjects of the curriculum in a class of 8 to 12 pupils | v: count_min=8, count_max=12 | q: ^ … =- u razrednom odjelu
+42.6 | d | SA | a lesson lasts 45 minutes | c: RULE; except for specific subjects | v: lesson_minutes=45 | q: Trajanje nastavnog sata...nastavnih predmeta.
+42.6 | d | SM | a lesson of solfeggio, analysis of musical forms and conducting lasts 60 minutes | c: under the curriculum of Functional Music Pedagogy (Funkcionalna muzička pedagogija) | v: lesson_minutes=60 | q: Prema nastavnom planu...traje 60 minuta.
+42.7 | o | SA | needs classrooms suited to individual and group teaching, teaching in a class and making music together
+42.8 | o | SM | has a hall with about 80 seats for pupils' concerts | c: 'oko' (about) | v: seats=80
+42.9 | o | SD | a dance school has a dance hall of about 100 m² with a sprung floor and other equipment | c: every dance school ('plesne škole'), also of classical ballet; 'oko' (about) | v: area_m2=100
+43.1 | o | S | works with gifted pupils through programmes of different difficulty and complexity in the class or interest groups, creative and research workshops, elective programmes (group or individual), special extracurricular activities, parallel programmes, or access to sources of specific knowledge | c: PASSIVE
+43.2 | o | S | the number of pupils in a class with a gifted pupil is set by applying čl. 4 st. 4 accordingly | c: PASSIVE; čl. 4 st. 4: 26, 23 and 20 pupils with one, two and three pupils with difficulties | r: čl. 4 st. 4
+43.3 | p | S | may allow a gifted pupil a longer absence from teaching than prescribed | c: for the development of giftedness (competitions, preparation, exhibitions, performances) | q: Darovitom učeniku...od propisane.
+43.3 | o | S | adapts the checking of achievement and marking to the gifted pupil | q: Obveza je škole...ocjenjivanje.
+44.1.a | o | S | educates pupils with difficulties under the regular programme with specific teaching methods, means and aids | c: the alternative is letter b); PASSIVE; the programme is adopted by the minister
+44.1.b | o | S | educates pupils with difficulties under an adapted programme with specific teaching means and aids and/or specific methods of work | c: the alternative is letter a); PASSIVE; the school prescribes them
+44.2 | o | S | equipment, didactic means and other aids in teaching must be adapted to the kind of needs of pupils with difficulties | q: Oprema i didaktička...s teškoćama.
+44.2 | d | ST | the criteria for space, equipment and professional staff are part of the plans and programmes under which pupils with difficulties are educated, by the kinds of needs and in accordance with st. 1 | q: Mjerila za prostorne uvjete...ovoga članka. | r: čl. 44 st. 1
+44.3 | p | S | a class of pupils with difficulties may have up to ten pupils, with two or exceptionally three related programmes | c: the pupils are educated under special teaching programmes | v: count_max=10, programmes_max=2, programmes_max_exceptional=3
+44.4 | p | S | may have one worker with secondary education for help, carrying and transport | c: five or more pupils with motor impairments who cannot move by themselves | v: pupils_min=5, helper_count=1
+44.5 | o | S | a sign language interpreter is provided for pupils with impaired language and voice communication | c: PASSIVE
+45.1 | p | HI | may have classes and educational groups with the status of branch classes, whose work is defined under the law | c: it treats children with chronic diseases or conditions that require a stay or accommodation in it
+45.2 | o | S | organises instructional teaching at the pupil's home, or in the health institution where the pupil is in longer treatment | c: the pupil cannot attend school because of greater motor difficulties or a chronic disease; with the Ministry's approval
+45.3 | o | MIN | special professional training, by the needs of the children, is to be provided for teachers who carry out the programme in health institutions | c: 'potrebno je osigurati'; PASSIVE
+45.4 | c | MIN | regulates by special regulations the specific features of work in health institutions that carry out educational work with pupils | c: with the consent of the minister of health
+46.1 | d | D | is a secondary education institution in which, within an educational programme, pupils also have a suitable stay, accommodation and meals while attending secondary school; it is not equal to a school and has a special organisation of work in basic, special and interest (elective) programmes, which start from the humanistic and developmental paradigm and pupils' needs and interests
+46.2 | d | D | the educational programme supports and helps the pupil and the parent in the best possible development and education of the pupil | q: Odgojno-obrazovni program u učeničkome domu...mladog čovjeka.
+46.2 | o | ED | carries out the programme with other experts (pedagogues, psychologists, health workers and others) whom the residence includes in work with pupils as needed | q: Program ostvaruju...učenički dom.
+47.1 | d | ST | sets criteria for a satisfactory level of secondary schooling and pupils' residences, based on scientific knowledge and within the possibilities of the Canton
+47.2 | d* | ST | the features of residences follow from the criteria for: a) the number of educational groups in a residence as an independent institution; b) the number of pupils in a group; c) the number of educators, professional associates and other workers; d) the educational plan and programme; e) space and equipment; f) special needs in residences (gifted pupils and pupils with difficulties); g) pupils' standard (accommodation, meals, health care) | q: ALL
+48 | d | D | has at most 10 educational groups when of optimal size | v: groups_max_opt=10
+49 | o | D | an educational group has at least 15 and at most 20 pupils | v: count_min=15, count_max=20 | q: Odgojno-obrazovna skupina ima najmanje...20 učenika.
+49 | o | D | an educational group has at most 15 pupils | c: pupils with difficulties are integrated in it | v: count_max=15 | q: Odgojno-obrazovna skupina u kojoj...15 učenika.
+50.1 | o | D | the number of educators is determined by the need of direct educational work | c: in accordance with the minister's implementing regulations; PASSIVE
+50.2 | p | ED | a person with a higher education degree (visoka stručna sprema) may do educational work in a residence | c: required degree VSS | v: degree_min=VII
+50.3 | o | D | has a night watchman with at least secondary education, who works only in a team with the night educator | v: night_watchman_count=1
+50.4 | p | D | may employ more educational staff, financed from its own funds | c: to carry out additional, elective programmes
+51.1 | o | D | employs professional associates (pedagogue, psychologist) | c: every residence
+51.2 | o | D | employs one professional associate, a pedagogue or a psychologist | c: up to 80 pupils | v: pupils_max=80, professional_associate_count=1
+51.3 | o | D | employs two professional associates, a pedagogue and a psychologist, one of whom organises the pupils' free time | c: 80 to 250 pupils | v: pupils_min=80, pupils_max=250, professional_associate_count=2
+51.4 | o | D | employs as professional associates a librarian and an IT expert, in a number set by the standards of the school library and the IT equipment
+51.5 | o | D | has a health leader with at least a two-year post-secondary qualification (viša stručna sprema) | c: every residence | v: health_leader_count=1
+51.6 | p | D | special and verified educational programmes may be carried out also by outside associates with suitable education and qualification
+52.1 | o* | D | employs: a director, a secretary, a head of accounting (accountant), an administrative and financial employee | c: as an independent institution | v: director_count=1, secretary_count=1, accountant_count=1, administrative_employee_count=1 | q: ALL
+52.2 | o* | D | employs: an administrative employee, a head | c: as part of a secondary school | v: administrative_employee_count=1, head_count=1 | q: ALL
+52.3 | o | D | the number of employees for auxiliary and technical tasks is determined by the open and closed space, the kind of heating and the specific needs of the round-the-clock programme | c: PASSIVE
+52.4 | o | D | settles its specific needs with the consent of the competent ministry | c: fewer than 80 or more than 300 pupils ('manje od 80 i više od 300') | v: pupils_below=80, pupils_above=300
+52.5 | d | D | the criteria for the number of auxiliary and technical employees rest on the fact that the residence works 24 hours a day, 7 days a week | v: hours_per_day=24, days_per_week=7 | q: Mjerila za utvrđivanje...24 sata x 7 dana tjedno
+52.5.a | o | D | the number of cleaners is determined by the total closed and open space, with a normative of up to 600 m² in each shift | v: area_m2_per_cleaner_max=600
+52.5.b | o | D | employs 2 persons (from 6 to 22 hours), who may be porter, telephone operator and janitor | v: porter_count=2, hour_from=6, hour_to=22
+52.5.c | o | D | employs 2 workers as caretaker, stoker, driver and handyman, for the security of the building and for maintenance and supervision of the boiler room | v: caretaker_count=2
+52.5.d | o | D | the number of cooks is determined by the number of meals prepared, at least 70 meals a day per worker | v: meals_per_day_per_cook_min=70
+52.5.e | o | D | employs a worker for washing, mending and ironing linen: one with 50 to 150 pupils, and 20 hours a week for every 50 pupils above 150 | v: laundry_worker_count=1, pupils_min=50, pupils_max=150, hours_per_week_per_50_pupils_above=20
+52.5.f | o | D | employs a steward (storekeeper) | v: steward_count=1
+52.6 | p | D | may employ more staff, financed from its own funds | c: it has additional activities or gives pupils additional services
+53.1 | c | DB | adopts the educational plan and programme | c: on the proposal of the director
+53.2 | p | D | may organise optional educational programmes paid by the users | c: at the request of pupils and parents
+53.3 | o | D | elective activities offered to pupils must follow programmes verified by the competent ministry, and are organised with the parents' consent | q: Izborne aktivnosti...suglasnost roditelja.
+53.3 | d | D | such programmes are financed by the parents | c: RULE | q: Takve programe...roditelji.
+54.1 | o | D | residences are built and equipped under the Standard, the normatives for building and equipping them and special regulations relevant to work and stay in them | c: PASSIVE
+54.2 | o | D | provides the space conditions for the permanent stay of pupils and for the educational programme | q: Učenički dom osigurava...program.
+54.2 | o | D | all inner and outer space must meet basic ecological and aesthetic criteria | q: Cjelokupan unutarnji...mjerila.
+54.3 | o | D | the land for a residence with a hall, playgrounds, recreation space, garden, green areas and other is 30 m² per pupil | c: an independent residence | v: land_area_m2_per_pupil=30 | q: Površina potrebnog zemljišta...30 m² po učeniku.
+54.3 | o | D | the land is 20 m² per pupil | c: the residence is organised within a school | v: land_area_m2_per_pupil=20 | q: Ukoliko se učenički dom...20 m² po učeniku.
+54.4 | o | D | the outer space of the residence is fenced | c: for pupils' safety and for maintenance and keeping
+55.1 | o* | D | space for living, stay, learning and free time: a pupils' room with sanitary space, a room for daily stay and learning, a library and reading room, an informatics classroom, space for the pupils' club and free activities, a dining room, a hall for sports, recreation and culture with accompanying space | q: ALL
+55.2 | o* | D | space for administration, organisation and coordination: a staff room, rooms of the director and the secretary, an accounting room, an archive, a room for educators (individual work), rooms of the professional associate, of the librarian and IT expert and of the health leader, a room for information and talks with parents | q: ALL
+55.3 | o* | D | economic space: a kitchen with a store, the steward's room, stores, sanitary facilities and a wardrobe for kitchen staff, a laundry and ironing room, a collection place for dirty linen and a store for clean linen, a boiler room for central heating, the handyman's workshop, a wardrobe and sanitary facilities for technical staff, a general store, a wardrobe and sanitary facilities for cleaners, a place for waste | q: ALL
+55.4 | o* | D | other space: an entrance with a windbreak and a porter's lodge, communications (corridors and stairs), sanitary facilities at public space, a tea kitchen for pupils, a space for pupils' washing and ironing | q: ALL
+55.5 | o* | D | outdoor space: a pedestrian access path, a yard and garden, playgrounds for sport and recreation, other park areas as the location allows, a service yard, a car park | q: ALL
+56.1 | o | D | a pupils' room has 5,5 m² per pupil | v: area_m2_per_pupil=5.5 | q: Soba učenika...po učeniku.
+56.1 | o | D | the sanitary space, with a shower, toilet and washbasin, is sized separately and connected with the pupils' room | q: Sanitarni prostor...sobom učenika.
+56.2 | o | D | a room for daily stay and learning has 1,5 m² per pupil and may be used for at most two educational groups | v: area_m2_per_pupil=1.5, groups_max=2
+56.3 | o | D | the library and reading room has 2,0 m² per pupil for 10 % of the pupils, at least 60 m², 5,5 m² for shelves with 1 000 books for every 100 pupils, 15 m² for the librarian and the catalogue, and space for IT equipment and the holdings by the size of the residence | v: area_m2_per_pupil=2.0, percent=10, area_m2_min=60, area_m2_per_1000_books=5.5, books_per_100_pupils=1000, area_m2_librarian=15
+56.4 | o | D | an informatics classroom has 3,0 to 3,5 m² per computer place and 10 networked computers with suitable IT equipment | v: area_m2_per_computer_place_min=3.0, area_m2_per_computer_place_max=3.5, computers_count=10
+56.5 | - | Read: names the space for the pupils' club and free activities and says nothing of it; čl. 55 st. 1 requires it.
+56.6 | o | D | the dining room has 1,0 m² per pupil for 50 % of the capacity and the tables and chairs needed | v: area_m2_per_pupil=1.0, percent=50
+56.7 | o | D | a multipurpose hall of 27 x 15 x 6 m with accompanying space by the needs of sports, recreation and cultural activities | v: length_m=27, width_m=15, height_m=6
+56.8 | d | D | space for administration, organisation and coordination unites the residence's pedagogical and administrative service | q: Prostori za upravu...službu doma.
+56.8 | p | D | it is desirable that this space has a simple and clear connection with the entrance space | c: a recommendation ('poželjno je') | q: Poželjno je...prostorom doma.
+56.9 | d | D | the staff room allows educators to prepare for work and to meet
+56.10 | o | D | economic space is sized and equipped by the kind and capacity of the residence, the way of supply and the energy needs
+57.1 | o | D | hygienic and technical requirements are to be met on lighting, sunlight, ventilation, thermal protection, noise protection and acoustics, heating and cooling, water supply, waste water, electrical installations, fire protection, burglary protection and IT installations | c: 'potrebno je'; PASSIVE
+57.2 | d | D | natural light is the most important psychological and physiological factor for stay and work in a residence
+57.3 | o | D | pupils' rooms should (trebaju) be optimally sunlit but protected from overheating
+57.4 | o | D | all space for work, stay and sleep should (trebaju) also be naturally ventilated
+57.5 | o | D | thermal and noise protection and the acoustics of walls and ceilings of common space and classrooms must follow the regulations and standards in force | q: Toplinska zaštita...propisima i standardima.
+57.5 | o | D | noise protection and acoustics should (trebaju) allow good audibility and clear speech and an optimal echo for music | q: Zaštita od buke i akustika trebaju...slušanju glazbe.
+57.6 | p | D | all kinds of central systems may be used for heating, cooling and hot water
+57.7 | o | D | (indent 1) all space for work and stay should (trebaju) be evenly heated to 20 °C | v: temperature_c=20 | q: ^ … =- u svim prostorima
+57.7 | o | D | (indent 2) the hall for physical education should (trebaju) be evenly heated to 16 to 18 °C, changing rooms and washrooms to 20 to 22 °C | v: temperature_c_min_hall=16, temperature_c_max_hall=18, temperature_c_min_changing_rooms=20, temperature_c_max_changing_rooms=22 | q: ^ … =- u dvorani
+57.7 | o | D | (indent 3) corridors and stairways should (trebaju) be evenly heated to 18 °C | v: temperature_c=18 | q: ^ … =- na hodnicima
+57.8 | o | D | an optimal temperature should (treba) be secured in the residence's space | c: in a period of high outside temperatures; no number is given (čl. 31 st. 10 gives one for schools)
+57.9 | o | D | water is supplied by a water network with drinking water safe for health
+57.10 | o | D | waste water goes through the house sewer, connected to the municipal sewerage or otherwise under special regulations and standards
+57.11 | o | D | the electrical installation must be protected and secured | q: Električna instalacija...osigurana.
+57.11 | o | D | installations for TV reception, the internet and a public address system should (treba) be provided | q: Treba osigurati...razglas.
+57.12 | o | D | fire protection is carried out by suitable building materials, defined evacuation routes and exits, and fire-fighting equipment and signs
+57.13 | o | D | burglary protection is carried out by alarms and video surveillance
+58.1 | o | D | the equipment of a space must suit its purpose and allow stay, sleep and educational work with pupils
+58.2 | o | D | equipment must be functional, safe, movable, stable, of good and if possible natural material, easy to maintain, colour-fast, of aesthetic appearance and suited to age and ergonomic requirements
+58.3.a | o* | D | a pupils' room for work, stay and sleep has: a bed, a desk, a chair, a wall shelf and a wardrobe per pupil; a sanitary space with a shower, toilet and washbasin | q: ALL
+58.3.b | o* | D | a room for daily stay and learning for one group has: a seating set, desks, chairs, shelves, panels, TV sets and other multimedia equipment | q: ALL
+59 | o | D | the accommodation of pupils with difficulties is organised and carried out under standards and criteria set by the minister | c: PASSIVE | q: Smještaj učenika...utvrđuje ministar
+59 | c | MR | sets the standards and criteria for the accommodation of pupils with difficulties | c: with the consent of the minister competent for health and social care | q: prema standardima i mjerilima...socijalne skrbi.
+60.1 | c | MR | issues the implementing regulation on the basis of which pupils' health care in a residence is secured
+60.2 | o | DOC | carries out preventive and curative health care of pupils in a residence | q: Preventivnu i kurativnu...školski liječnici
+60.2 | c | MH | appoints the school physicians for residences | c: on the proposal of the competent expert team | q: nadležni školski liječnici koje...stručnog tima. 
+60.3 | o | D | a space with a sanitary unit is secured for health care | c: PASSIVE
+60.4 | o | D | provides meals for its users under a special regulation of the minister | c: every residence
+60.5 | o | D | pupils' meals are at least three a day and cover the total daily energy needs | v: meals_per_day_min=3
+60.6 | c | DC | decides on the composition and kind of meals | c: the competent school physician or a nurse is a member; on the basis of expert positions on the nutrition of school children and of special laws and other regulations | v: count_members=3
+60.7 | o | D | the weekly menu is published on the notice board of the residence | c: PASSIVE
+61.1 | d | ST | its space and technical conditions apply to secondary school institutions built and equipped from the day it enters into force
+61.2 | o | GOV | decides on the pace of carrying out the Standard, by which existing buildings and equipment are aligned with it
+62 | o | FUND | provide the funds for reaching the conditions of the Standard | c: PASSIVE
+63.1 | d | ST | is carried out gradually
+63.2 | o | GOV | sets once a year, in the action plan of measures for the current year, the pace of carrying out the Standard | c: by the funds available; in accordance with the coefficient of feasibility in the annex, which is part of the Standard | v: count_per_year=1 | r: Prilog
+63.3 | c | MIN | supervises the carrying out of the Standard's measures and prepares the annual report
+63.4 | o | MIN | submits the annual report on the carrying out of the Standard to the Government | v: count_per_year=1
+64 | o | MR | issues the implementing regulations the Standard empowers them to issue | v: deadline_years=1, deadline_from=entry into force of the Standard
+65 | d | ST | puts out of force, on its entry into force, the Standard of the same name of 15/08
+66 | d | ST | enters into force on the eighth day after its publication, except for the provisions with a later day | c: published on 21. 1. 2009, in force on 29. 1. 2009 | v: in_force_days_after_publication=8, in_force=2009-01-29 | q: Ovaj Standard stupa na snagu...Zapadnohercegovačke«
+66 | d | ST | čl. 45 enters into force on 1 January 2010 | c: the annex gives čl. 45 Ki = 0, from the adoption | v: in_force=2010-01-01 | q: osim odredaba članka 45...2010. godine | r: čl. 45
+66 | d | ST | čl. 13 st. 1 enters into force on 1 January 2015 | c: the annex gives čl. 13 st. 1 Ki = 3, the end of 2015 | v: in_force=2015-01-01 | q: te odredbe članka 13...2015. godine | r: čl. 13 st. 1
+66 | d | ST | čl. 4 st. 1, čl. 18 to 41 and čl. 54 to 58 enter into force on 1 January 2017 | c: the annex gives the limit of 28 pupils, and the criteria for new schools and residences, Ki = 0, from the adoption | v: in_force=2017-01-01 | q: odredaba članka 4. stavka 1...2017. godine. | r: čl. 4 st. 1; čl. 18; čl. 41; čl. 54; čl. 58
+A | d | ST | the coefficient of feasibility marks the gradual time limits, up to 2017, in which each standard is to be reached | v: deadline_date=2017-12-31 | q: =(1) Koeficijent
+A | d | ST | standards marked 0 take effect at once on the adoption of the Standard | v: ki=0 | q: =Ki = 0 =
+A | o | ST | standards marked 1 must be reached by the end of 2010 | v: ki=1, deadline_date=2010-12-31 | q: =Ki = 1 =
+A | o | ST | standards marked 2 must be reached by the end of 2012 | c: no row of the table has this coefficient | v: ki=2, deadline_date=2012-12-31 | q: =Ki = 2 =
+A | o | ST | standards marked 3 must be reached by the end of 2015 | v: ki=3, deadline_date=2015-12-31 | q: =Ki = 3 =
+A | o | ST | standards marked 4 must be reached within fifteen years of the adoption, or by the end of 2017 | c: the two limits differ as printed, fifteen years from 14. 1. 2009 end in 2024 | v: ki=4, deadline_years=15, deadline_date=2017-12-31 | q: =Ki = 4 =
+A | o | ST | standards marked with a coefficient and * are reached in the same time limits, but must first be set in the school network together with local self-government | c: no row of the table has a * | q: =Ki = 0*
+A | d | ST | the standards are carried out by the coefficients of the table | q: =Standardi utvrđeni mjerilima
+A | o | S | at most 28 pupils in a regular class, beginning with the first grades | c: čl. 66 brings čl. 4 st. 1 into force on 1. 1. 2017 | v: ki=0, count_max=28 | q: =Najviše 28 učenika | r: čl. 4 st. 1
+A | o | S | the optimal school with 24 pupils in a class, working in one shift, by the end of 2017 | c: the row on čl. 13 st. 1 gives work in one shift the end of 2015 | v: ki=4, count_opt=24, deadline_date=2017-12-31 | q: =Optimalna škola | r: čl. 4 st. 1
+A | o | S | work in one shift by the end of 2015 | c: the row on čl. 4 st. 1 names one shift with the end of 2017 | v: ki=3, deadline_date=2015-12-31 | q: =Rad srednje škole | r: čl. 13 st. 1
+A | o | S | the greatest number of pupils with difficulties in a regular class, from the adoption | v: ki=0 | q: =Najveći broj | r: čl. 4 st. 4
+A | o | D | the number of pupils in educational groups of a residence, from the adoption | v: ki=0 | q: =Broj učenika u odgojno-obrazovnim skupinama u učeničkome | r: čl. 48; čl. 49
+A | o | S | the number of pupils in educational groups, from the adoption | v: ki=0 | q: =Broj učenika u odgojno-obrazovnim skupinama (članak 5.) | r: čl. 5
+A | o | D | the professional and development service of a residence, from the adoption | v: ki=0 | q: =Stručno-razvojna služba u | r: čl. 51
+A | o | S | the professional and development service of a school, from the adoption | v: ki=0 | q: =Stručno-razvojna služba škole | r: čl. 11
+A | o | S | the expert maintaining computers and IT equipment, from the adoption | v: ki=0 | q: =Stručnjak | r: čl. 8 st. 2
+A | o | S | the criteria for space and equipment of a secondary school, from the adoption | c: new schools; čl. 66 brings čl. 18 to 41 into force on 1. 1. 2017 | v: ki=0 | q: =Mjerila za prostor i opremu u srednjoj školi (članci od 18. do 41.) – za nove | r: čl. 18; čl. 41
+A | o | S | the criteria for space and equipment of a secondary school, by the end of 2017 | c: extending and rebuilding existing schools | v: ki=4, deadline_date=2017-12-31 | q: =Mjerila za prostor i opremu u srednjoj školi (članci od 18. do 41.) – za dogradnju | r: čl. 18; čl. 41
+A | o | D | the criteria for space and equipment of a residence, from the adoption | c: new residences; čl. 66 brings čl. 54 to 58 into force on 1. 1. 2017 | v: ki=0 | q: =Mjerila za prostor i opremu učeničkog doma (članci od 54. do 58.) – za nove | r: čl. 54; čl. 58
+A | o | D | the criteria for space and equipment of a residence, by the end of 2017 | c: extending and rebuilding existing residences | v: ki=4, deadline_date=2017-12-31 | q: =Mjerila za prostor i opremu učeničkog doma (članci od 54. do 58.) – za dogradnju | r: čl. 54; čl. 58
+A | o | S | the criteria for schools with harder working conditions, from the adoption | c: the row cites čl. 4 st. 3 (smaller classes in art schools, rare occupations, pupils with difficulties, private schools) | v: ki=0 | q: =Mjerila za škole | r: čl. 4 st. 3
+A | o | SA | education in art schools, by the end of 2010 | v: ki=1, deadline_date=2010-12-31 | q: =Odgoj i obrazovanje učenika u umjetničkim | r: čl. 42
+A | o | S | education of gifted pupils, from the adoption | v: ki=0 | q: =Odgoj i obrazovanje darovitih | r: čl. 43
+A | o | S | education of pupils with difficulties, from the adoption | v: ki=0 | q: =Odgoj i obrazovanje učenika s teškoćama | r: čl. 44
+A | o | S | education of pupils with chronic diseases, from the adoption | c: čl. 66 brings čl. 45 into force on 1. 1. 2010 | v: ki=0 | q: =Odgoj i obrazovanje učenika koji boluju | r: čl. 45
+A | o | S | textbooks, from the adoption | v: ki=0 | q: =Udžbenici | r: čl. 15
+A | o | S | scientific and other research in the school, from the adoption | v: ki=0 | q: =Znanstvena | r: čl. 17
+A | d | ST | the last time limit for aligning secondary schooling with the Standard is 2017, the optimal one 2015 | v: deadline_year=2017, deadline_year_opt=2015 | q: =(3) Krajnji

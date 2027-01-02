@@ -177,6 +177,12 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   Addressees added: `teacher (eMatica coordinator; …)`, `(timetabler; satničar)`, `school (head of a branch school; …)`, `(head of practical teaching; …)`, `educator
   (pupils' residence; odgajatelj)`. Value keys: `grades_count`, `pupils_min` / `_max` / `_above`, `pupils_with_difficulties`, `hours_per_week_teaching`, `_preparation`,
   `area_m2_per_employee`, `land_m2_per_pupil_min`, `per_classes`, `per_pupils`, `lessons_per_week_increase`.
+- The secondary school standard of Zapadnohercegovački kanton (MH-3501: 1/09; text in `scripts/corpus/zzh_secondary_standard_norms.txt`) uses the MH-211 addressees and the MH-3182 rules for lists of rooms and equipment (an
+  `obligation` per letter or paragraph, every item in `action`). An optimal size is a `definition`, 'poželjno je' a `permission`, 'treba' an `obligation` with the word in `action` or a condition. Every norm says on what basis the
+  Standard applies (law 20/17 čl. 112 st. 3), and where čl. 66 or the annex names it, the later day of entry into force and the coefficient; norms on space also say what čl. 61 says of existing buildings. The
+  annex is cited whole (`Prilog`), one norm per row, its quote the row. Addressees added: `school (gymnasium; gimnazija)`, `(art; …)`, `(music; …)`, `(classical ballet; …)`, `(contemporary dance; …)`, `pupils' residence (učenički
+  dom)` with `(board; domski odbor)`, `educator (pupils' residence; nastavnik-odgajatelj)`, `researcher (istraživač)`, `workshop or company giving practical training (…)`. Value keys: `ki`, `classes_opt_min` / `_max`, `pupils_opt_min` / `_max`,
+  `pupils_above` / `_below`, `professional_associate_count`, `temperature_c_min` / `_max`, `stair_width_cm_min_<case>`, `land_area_m2_per_pupil`, `length_m`, `width_m`, `height_m`, `meals_per_day_min`.
 - The research law of Zapadnohercegovački kanton and its rulebooks on the register and on the classification of sciences (MH-3496; 7/98, 22/15, 14/17) use the MH-827
   research addressees with `ministry (Ministarstvo prosvjete, znanosti, kulture i športa Županije Zapadnohercegovačke)` in the law and the MH-211 name in the rulebooks.
   'Područje' is area, 'polje' field, 'grana' branch. Register: `research organisation (znanstvena organizacija)`, `applicant for entry in the Register (…)`, `expert commission (stručno

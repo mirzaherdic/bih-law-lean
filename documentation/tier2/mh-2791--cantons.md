@@ -118,6 +118,8 @@ Amendment regression: MH-3024 (done, no candidate). Rest of the searches: MH-302
 
 ### Županija Zapadnohercegovačka
 
+Secondary school standard 1/09: norms MH-3501 (done, 377), search MH-3842.
+
 | Act | Gazettes in the text | Norms | Findings: certified / open / rejected | Techniques still open in the ledger |
 |---|---|---:|---|---|
 | `canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih` | 17/15 | 206 | 4 / 0 / 0 | `joint_compliance` |
