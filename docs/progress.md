@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3938 · Cross-check of BIH-3996 and BIH-3997 (Kanton Sarajevo social protection law): both proved a second time, both stay candidates on readings the text leaves open
 - 2027-01-02 · MH-3794 · Proved BIH-4482 (members of the Army of the Republic of BiH left out of the ŽZH veterans' law) and BIH-4483 (war honours left out) once; rejected BIH-4484 (priority in employment only once) as BIH-4396: the canton closes only its own priority.
 - 2027-01-02 · MH-3827 · Proved BIH-4548 to 4551 once (Kanton Sarajevo, enrolment in secondary school: second competition, change of the plan by the founder, the founder's criteria under an open term, pupils from outside the canton without a matura).
 - 2027-01-02 · MH-3789 · West Herzegovina Canton social protection law against FBiH 60/23: BIH-4457, 4458, 4461, 4462 proved once (4458 for a decision of 2024, before the rulebook's amendment 7/25), BIH-4465 rejected as BIH-2596.

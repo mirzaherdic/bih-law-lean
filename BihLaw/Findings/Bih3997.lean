@@ -37,6 +37,8 @@ structure Case where
   parentsAbsentOrPrevented : Bool
   /-- the parents have entrusted the child to a person who meets the conditions for a guardian (PZ čl. 147 st. 2) -/
   entrusted : Bool
+  /-- a minor in the parents' care, which no court has taken or limited (PZ čl. 153, 154); added after the cross-check (MH-3938) -/
+  inParentalCare : Bool
 
 /-- What the guardianship body does. -/
 inductive Act where
@@ -80,19 +82,20 @@ def WithoutConsentCase (s : Case) : Prop :=
 /-- PZ čl. 147 st. 2 with čl. 131 st. 1, as a limit: without consent the body may not place the child. Exception: the case of st. 2. -/
 def consentNeeded : Norm Case Act :=
   { source := familyLaw "čl. 147 st. 1, 2, čl. 131 st. 1"
-    scope := fun s => s.parentsConsent = false
+    scope := fun s => s.inParentalCare = true ∧ s.parentsConsent = false
     exceptions := [{ source := familyLaw "čl. 147 st. 2", holds := WithoutConsentCase }]
     deontic := .duty fun _ a => a = .dontPlace }
 
 /-- A child of fourteen who keeps running away from school with an older group. The parents live with the child, can care for the child and refuse the placement the expert team
 proposes. -/
 def witness : Case :=
-  { childAtRisk := true, teamProposes := true, parentsConsent := false, parentsAbsentOrPrevented := false, entrusted := false }
+  { childAtRisk := true, teamProposes := true, parentsConsent := false, parentsAbsentOrPrevented := false, entrusted := false,
+    inParentalCare := true }
 
 /-- If the body finds that the best interest asks for the placement and the parents are not incapable, the cantonal law lets it place the child against their will; the family law
 leaves that to the court. -/
 theorem conflict (hb : bestInterest.Holds witness) (hi : ¬ incapable.Holds witness) : GenuineConflict placement consentNeeded := by
-  refine ⟨witness, ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, hb⟩, ⟨rfl, ?_⟩, .place, rfl, fun h => Act.noConfusion h⟩,
+  refine ⟨witness, ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, hb⟩, ⟨⟨rfl, rfl⟩, ?_⟩, .place, rfl, fun h => Act.noConfusion h⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
   intro e he h
   cases List.mem_singleton.1 he

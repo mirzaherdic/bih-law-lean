@@ -42,6 +42,8 @@ structure Parent where
   newbornHalfTime : Bool
   /-- works half time -/
   worksHalfTime : Bool
+  /-- a citizen of BiH (KS čl. 6) with a year's residence in the canton (KS čl. 7 st. 1); added after the cross-check (MH-3938) -/
+  citizenAndResident : Bool
 
 /-- Who pays compensation for the half not worked. -/
 structure Payment where
@@ -68,7 +70,7 @@ def compensation : Norm Parent Payment :=
 
 /-- KS čl. 153 st. 3 with st. 1: for a mother with a half-time right `halfTime`, working so, no compensation from the third birthday on. -/
 def limitWith (halfTime : Parent → Prop) : Norm Parent Payment :=
-  { source := cantonal "čl. 153 st. 1, 3", scope := fun s => s.isMother = true ∧ halfTime s ∧ s.worksHalfTime = true
+  { source := cantonal "čl. 153 st. 1, 3", scope := fun s => s.isMother = true ∧ halfTime s ∧ s.worksHalfTime = true ∧ s.citizenAndResident = true
     deontic := .duty fun s p => 3 ≤ s.childYears → p.byCanton = false }
 
 /-- The reading taken: every half-time right of the labour rules. -/
@@ -77,13 +79,13 @@ def limit : Norm Parent Payment := limitWith fun s => s.newbornHalfTime = true �
 /-- A single mother of a child of six with severe developmental difficulties who lives at home; she works half time at a private company in Sarajevo. -/
 def mother : Parent :=
   { isMother := true, childYears := 6, severeDifficulties := true, singleOrBothEmployed := true, childInInstitution := false
-    newbornHalfTime := false, worksHalfTime := true }
+    newbornHalfTime := false, worksHalfTime := true, citizenAndResident := true }
 
 /-- The labour law gives her the compensation while she works half time under čl. 69; the cantonal law, which covers her because she has a half-time right under the labour rules, ended it
 when the child turned three. -/
 theorem conflict : GenuineConflict compensation limit :=
   ⟨mother,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨⟨rfl, rfl, rfl⟩, rfl⟩, Norm.applies_of_no_exceptions rfl ⟨rfl, Or.inr ⟨rfl, rfl, rfl⟩, rfl⟩,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨⟨rfl, rfl, rfl⟩, rfl⟩, Norm.applies_of_no_exceptions rfl ⟨rfl, Or.inr ⟨rfl, rfl, rfl⟩, rfl, rfl⟩,
       ⟨true, false⟩, rfl, fun h => Bool.noConfusion (h (by decide))⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
 
