@@ -44719,6 +44719,175 @@
       }
     },
     {
+      "schedule": "usk-dpb-41",
+      "pair": [
+        "čl. 41 st. 2 tač. a",
+        "čl. 41 st. 2 tač. b"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "invalid": false
+        },
+        "point": [
+          18
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.UskDpb41",
+        "theorem": "BihLaw.Discovery.UskDpb41.genuine_c41_2_a_c41_2_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4297",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Una-Sana law on veterans' supplementary rights čl. 41 st. 2: čl. 41 st. 2 tač. a and čl. 41 st. 2 tač. b both apply at učešće u odbrambeno-oslobodilačkom ratu (mjeseci) = 18 mjesec (invalid = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 31/20, 9/23, 27/23, 15/25, 13/26",
+            "article": "čl. 41 st. 2 tač. a",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=526",
+            "quote": "učešće u odbrambeno-oslobodilačkom ratu 12-18 mjeseci – iznosi 1 dan"
+          },
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 31/20, 9/23, 27/23, 15/25, 13/26",
+            "article": "čl. 41 st. 2 tač. b",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=526",
+            "quote": "učešće u odbrambeno-oslobodilačkom ratu 18-30 mjeseci – iznosi 2 dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on usk-dpb-41: at učešće u odbrambeno-oslobodilačkom ratu (mjeseci) = 18 mjesec (invalid = false) both čl. 41 st. 2 tač. a and čl. 41 st. 2 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: A band with a dash ('12-18 mjeseci') holds both its ends. Item c begins above 30 ('više od 30'), so the drafter counts 30 in item b: the upper end belongs to the band, and by the same reading 18 belongs to item a; 18 is also the first number of item b. The grid counts whole months. A service of 18 months and some days lies above 18 and falls in item b only. 'Iznosi' fixes the increase: each item is read as a duty of the employer to grant that number of days, within the maximum of st. 4. Item d gives three days 'bez obzira na period'. It is not written as an exception of items a and b, so the grid keeps it as a rule beside them: its collisions with them are raw hits for the reader (the special rule for the disabled and decorated). Not modelled: čl. 41 st. 3 (a ceiling on the whole leave, set by another act; it limits every item alike).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "usk-dpb-41",
+      "pair": [
+        "čl. 41 st. 2 tač. a",
+        "čl. 41 st. 2 tač. d"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "invalid": true
+        },
+        "point": [
+          12
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.UskDpb41",
+        "theorem": "BihLaw.Discovery.UskDpb41.genuine_c41_2_a_c41_2_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Una-Sana law on veterans' supplementary rights čl. 41 st. 2: čl. 41 st. 2 tač. a and čl. 41 st. 2 tač. d both apply at učešće u odbrambeno-oslobodilačkom ratu (mjeseci) = 12 mjesec (invalid = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 31/20, 9/23, 27/23, 15/25, 13/26",
+            "article": "čl. 41 st. 2 tač. a",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=526",
+            "quote": "učešće u odbrambeno-oslobodilačkom ratu 12-18 mjeseci – iznosi 1 dan"
+          },
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 31/20, 9/23, 27/23, 15/25, 13/26",
+            "article": "čl. 41 st. 2 tač. d",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=526",
+            "quote": "ratni vojni invalidi i dobitnici ratnih priznanja i odlikovanja imaju pravo na 3 dana godišnjeg odmora bez obzira na period"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on usk-dpb-41: at učešće u odbrambeno-oslobodilačkom ratu (mjeseci) = 12 mjesec (invalid = true) both čl. 41 st. 2 tač. a and čl. 41 st. 2 tač. d apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: A band with a dash ('12-18 mjeseci') holds both its ends. Item c begins above 30 ('više od 30'), so the drafter counts 30 in item b: the upper end belongs to the band, and by the same reading 18 belongs to item a; 18 is also the first number of item b. The grid counts whole months. A service of 18 months and some days lies above 18 and falls in item b only. 'Iznosi' fixes the increase: each item is read as a duty of the employer to grant that number of days, within the maximum of st. 4. Item d gives three days 'bez obzira na period'. It is not written as an exception of items a and b, so the grid keeps it as a rule beside them: its collisions with them are raw hits for the reader (the special rule for the disabled and decorated). Not modelled: čl. 41 st. 3 (a ceiling on the whole leave, set by another act; it limits every item alike).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "usk-dpb-41",
+      "pair": [
+        "čl. 41 st. 2 tač. b",
+        "čl. 41 st. 2 tač. d"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "invalid": true
+        },
+        "point": [
+          19
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.UskDpb41",
+        "theorem": "BihLaw.Discovery.UskDpb41.genuine_c41_2_b_c41_2_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Una-Sana law on veterans' supplementary rights čl. 41 st. 2: čl. 41 st. 2 tač. b and čl. 41 st. 2 tač. d both apply at učešće u odbrambeno-oslobodilačkom ratu (mjeseci) = 19 mjesec (invalid = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 31/20, 9/23, 27/23, 15/25, 13/26",
+            "article": "čl. 41 st. 2 tač. b",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=526",
+            "quote": "učešće u odbrambeno-oslobodilačkom ratu 18-30 mjeseci – iznosi 2 dana"
+          },
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 31/20, 9/23, 27/23, 15/25, 13/26",
+            "article": "čl. 41 st. 2 tač. d",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=526",
+            "quote": "ratni vojni invalidi i dobitnici ratnih priznanja i odlikovanja imaju pravo na 3 dana godišnjeg odmora bez obzira na period"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on usk-dpb-41: at učešće u odbrambeno-oslobodilačkom ratu (mjeseci) = 19 mjesec (invalid = true) both čl. 41 st. 2 tač. b and čl. 41 st. 2 tač. d apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: A band with a dash ('12-18 mjeseci') holds both its ends. Item c begins above 30 ('više od 30'), so the drafter counts 30 in item b: the upper end belongs to the band, and by the same reading 18 belongs to item a; 18 is also the first number of item b. The grid counts whole months. A service of 18 months and some days lies above 18 and falls in item b only. 'Iznosi' fixes the increase: each item is read as a duty of the employer to grant that number of days, within the maximum of st. 4. Item d gives three days 'bez obzira na period'. It is not written as an exception of items a and b, so the grid keeps it as a rule beside them: its collisions with them are raw hits for the reader (the special rule for the disabled and decorated). Not modelled: čl. 41 st. 3 (a ceiling on the whole leave, set by another act; it limits every item alike).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "usk-jrm-14",
       "pair": [
         "čl. 14 st. 2",

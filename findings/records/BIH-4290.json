@@ -1,0 +1,36 @@
+{
+  "id": "BIH-4290",
+  "title": "Review of first-instance decisions in Unsko-sanski kanton: the ministry must ask the opinion of 'the commissions of čl. 9' (Zakon o socijalnoj zaštiti čl. 115), which no longer names any commission",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 9/26 – prečišćeni tekst, 13/26",
+      "article": "čl. 115",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=719",
+      "quote": "U postupku provođenja revizije prvostepenih rješenja nadležno ministarstvo po službenoj dužnosti traži nalaz i mišljenje od komisija iz člana 9. ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 9/26 – prečišćeni tekst, 13/26",
+      "article": "čl. 9",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=723",
+      "quote": "Nalaz i mišljenje o nesposobnosti za rad lica iz člana 23. tačka 1. federalnog zakona u prvom i drugom stepenu daje Institut za medicinsko vještačenje zdravstvenog stanja."
+    }
+  ],
+  "explanation": "The duty is owed on every review, by the ministry's own motion. The text 9/26 still had in čl. 9 st. 2 the expert commission for children with difficulties in development, in two instances; čl. 2 of 13/26 deleted that paragraph and left čl. 115. Since then čl. 9 names the Institute alone. Doubts: (1) 'komisije iz člana 9.' may be read as whoever gives the opinion under čl. 9, today the Institute, which meets the purpose; the Institute is not a commission and there is one body, not several; (2) a commission for children may exist under another regulation (federal čl. 24 st. 2), but then it is not one 'iz člana 9.'; a search of the canton's rulebook on the assessment found none. Related: čl. 25 st. 1, a separate finding. Text: the official consolidated text 9/26 with the amendments of 13/26 applied in the corpus. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
+  "found_in": "MH-3276",
+  "found_at": "2027-01-02",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "on 1 December 2026 the ministry reviews a first-instance decision on the permanent allowance",
+    "why_impossible": "čl. 115 orders it to obtain the opinion of the commissions of čl. 9; čl. 9 as amended by 13/26 sets up no commission and names only the Institute for medical expertise, so there is no addressee of the request"
+  }
+}

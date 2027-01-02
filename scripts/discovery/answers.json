@@ -521859,5 +521859,376 @@
         ]
       }
     }
+  },
+  "usk-dpb-41": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                18
+              ],
+              "čl. 41 st. 2 tač. a",
+              "čl. 41 st. 2 tač. b"
+            ],
+            [
+              [
+                18
+              ],
+              "čl. 41 st. 2 tač. b",
+              "čl. 41 st. 2 tač. a"
+            ]
+          ]
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                12
+              ],
+              "čl. 41 st. 2 tač. a",
+              "čl. 41 st. 2 tač. d"
+            ],
+            [
+              [
+                12
+              ],
+              "čl. 41 st. 2 tač. d",
+              "čl. 41 st. 2 tač. a"
+            ],
+            [
+              [
+                19
+              ],
+              "čl. 41 st. 2 tač. b",
+              "čl. 41 st. 2 tač. d"
+            ],
+            [
+              [
+                19
+              ],
+              "čl. 41 st. 2 tač. d",
+              "čl. 41 st. 2 tač. b"
+            ],
+            [
+              [
+                18
+              ],
+              "čl. 41 st. 2 tač. a",
+              "čl. 41 st. 2 tač. b"
+            ],
+            [
+              [
+                18
+              ],
+              "čl. 41 st. 2 tač. a",
+              "čl. 41 st. 2 tač. d"
+            ],
+            [
+              [
+                18
+              ],
+              "čl. 41 st. 2 tač. b",
+              "čl. 41 st. 2 tač. a"
+            ],
+            [
+              [
+                18
+              ],
+              "čl. 41 st. 2 tač. b",
+              "čl. 41 st. 2 tač. d"
+            ],
+            [
+              [
+                18
+              ],
+              "čl. 41 st. 2 tač. d",
+              "čl. 41 st. 2 tač. a"
+            ],
+            [
+              [
+                18
+              ],
+              "čl. 41 st. 2 tač. d",
+              "čl. 41 st. 2 tač. b"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c41_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                12
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                12
+              ]
+            ]
+          }
+        ],
+        "c41_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                18
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                18
+              ]
+            ]
+          }
+        ],
+        "c41_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                31
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                31
+              ]
+            ]
+          }
+        ],
+        "c41_2_d": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c41_2_a c41_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                12
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                12
+              ]
+            ]
+          }
+        ],
+        "c41_2_a c41_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                12
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                12
+              ]
+            ]
+          }
+        ],
+        "c41_2_a c41_2_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                12
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c41_2_b c41_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                19
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                19
+              ]
+            ]
+          }
+        ],
+        "c41_2_b c41_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                18
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                18
+              ]
+            ]
+          }
+        ],
+        "c41_2_b c41_2_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                18
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c41_2_c c41_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                31
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                31
+              ]
+            ]
+          }
+        ],
+        "c41_2_c c41_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                31
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                31
+              ]
+            ]
+          }
+        ],
+        "c41_2_c c41_2_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                31
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c41_2_d c41_2_a": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ],
+              [
+                19
+              ]
+            ]
+          }
+        ],
+        "c41_2_d c41_2_b": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ],
+              [
+                31
+              ]
+            ]
+          }
+        ],
+        "c41_2_d c41_2_c": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

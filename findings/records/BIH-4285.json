@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4285",
+  "title": "Person who has lived in Unsko-sanski kanton for less than six months: no permanent allowance (USK Zakon o socijalnoj zaštiti čl. 111) vs a right under three conditions, claimed in the municipality of residence, with no minimum period (FBiH Zakon o osnovama socijalne zaštite čl. 22)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 9/26 – prečišćeni tekst, 13/26",
+      "article": "čl. 111",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=719",
+      "quote": "Prava iz ovog Zakona, izuzev prava utvrđenih po osnovu propisa o radu mogu ostvariti lica koja imaju prebivalište, odnosno boravište u Kantonu, najkraće šest mjeseci."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 22 st. 1",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Pravo na stalnu novčanu i drugu materijalnu pomoć imaju lica i porodice, pod sljedećim uvjetima:\n1) da su nesposobni za rad, odnosno spriječeni u ostvarivanju prava na rad,\n2) da nemaju dovoljno prihoda za izdržavanje,\n3) da nemaju članova porodice koji su po zakonu obavezni da ih izdržavaju ili ako ih imaju, da ta lica nisu u mogućnosti da izvršavaju obavezu izdržavanja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 22 st. 2",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Pravo na pomoć iz stava 1. ovog člana ostvaruje se kod nadležnog organa općine na čijem području lice i porodica imaju prebivalište."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 19 st. 2",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Propisom kantona utvrđuju se iznosi novčanih i drugih davanja, iz stava 1. ovog člana, uvjeti i postupak za sticanje tih prava i njihovo korištenje, ukoliko to nije uređeno ovim zakonom."
+    }
+  ],
+  "explanation": "Who: a person unfit for work, without income and without relatives who could maintain them, who moved their residence from another canton to Bihać three months ago. Federal čl. 22 gives the permanent allowance and names the body of the municipality of residence; čl. 111 excludes them until six months have passed. The same shape as the certified BIH-2125 (Kanton Sarajevo, one year). Main doubt: federal čl. 19 st. 2 leaves the conditions of the rights to the canton, but only 'ukoliko to nije uređeno ovim zakonom'. The reading taken for the certified BIH-2125 to 2127 is that where the federal article itself says under which conditions the right belongs to a person, the canton cannot add one that takes it away; if čl. 22 were only a minimum, nothing would collide. Further doubts: (1) 'najkraće šest mjeseci' may be read as belonging to 'boravište' only, so that residence would suffice at once; the witness would then be a person with a stay and no residence, who has no right under čl. 22 st. 2 either, and nothing would collide; (2) čl. 10 st. 1 gives the allowance under the conditions of both laws, so the canton itself refers to the federal ones. For rights only the canton gives (čl. 19 st. 3) nothing collides. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a cross-order pair. Text: the official consolidated text 9/26 with the amendments of 13/26 applied in the corpus. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
+  "found_in": "MH-3276",
+  "found_at": "2027-01-02"
+}

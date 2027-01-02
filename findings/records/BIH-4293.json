@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4293",
+  "title": "Full social-care institution in Unsko-sanski kanton that turns away a person the Centre referred: fined 1.000–5.000 KM, no exception (USK Zakon o socijalnoj zaštiti čl. 127 st. 1 tač. 3) vs the institution may refuse when its capacity is full or its activity does not allow suitable services (FBiH Zakon o osnovama socijalne zaštite čl. 43 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 9/26 – prečišćeni tekst, 13/26",
+      "article": "čl. 127 st. 1 tač. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=719",
+      "quote": "Novčanom kaznom od 1.000,00 KM do 5.000,00 KM kaznit će se za prekršaj ustanova kao pravna osoba ako: … ne primi osobu koju uputi centar za socijalni rad, odnosno nadležna služba za upravu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 43 st. 2",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Ustanova je dužna primiti na smještaj lice koje uputi centar za socijalni rad."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 43 st. 3",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Izuzetno od odredbe stava 2. ovog člana, ustanova može uskratiti prijem upućenog lica u slučaju popunjenosti kapaciteta, kao i u slučaju da, s obzirom na svoju djelatnost, nije u mogućnosti pružiti odgovarajuće usluge korisnika."
+    }
+  ],
+  "explanation": "Who: an institution whose places are all taken and a person the Centre refers to it. The federal law lets it refuse; the cantonal law fines it for not admitting the person and names no exception. The same shape as BIH-3994 (Kanton Sarajevo čl. 173). Main doubt: the exception may come in all the same, because an act that the federal law allows is not unlawful; then nothing collides. Against it: item 1 of the same paragraph is limited by 'protivno odredbama ovog Zakona', item 3 is not. The fine ranges of the two laws are not the point here (dropped as in BIH-0887). Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a cross-order pair. Text: the official consolidated text 9/26 with the amendments of 13/26 applied in the corpus. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
+  "found_in": "MH-3276",
+  "found_at": "2027-01-02"
+}

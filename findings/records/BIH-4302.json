@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4302",
+  "title": "Decorated veteran in Unsko-sanski kanton: the monthly supplement for a war honour counts towards the income limit and bars the canton's monthly allowance (USK Zakon o dopunskim pravima branilaca čl. 40 st. 2, st. 10 tač. b) vs the supplement does not affect other rights (FBiH law on holders of war honours čl. 11 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 31/20, 9/23, 27/23, 15/25, 13/26",
+      "article": "čl. 40 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=526",
+      "quote": "ako ostvaruje mjesečne prihode u iznosu manjem od 50% minimalne penzije isplaćene u Federaciji Bosne i Hercegovine za mjesec decembar prethodne godine, s tim da se u prihode ne uračunava naknada za tuđu njegu i pomoć"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 31/20, 9/23, 27/23, 15/25, 13/26",
+      "article": "čl. 40 st. 10 tač. b",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=526",
+      "quote": "ostvarivanjem prava na mjesečnu novčanu naknadu po federalnim, kantonalnim i općinskim propisima … ukoliko po navedenom demobilizirani branilac ostvaruje mjesečne prihode u iznosu većem od 50 % minimalne penzije isplaćene u Federaciji za mjesec decembar prethodne godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "article": "čl. 11 st. 2",
+      "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+      "quote": "Mjesečni novčani dodatak iz čl. 5. i 6. ovog Zakona ne utječe na korištenje prava na novčanu naknadu za vrijeme nezaposlenosti … kao ni na ostala prava koja lica iz člana 2. ovog Zakona ostvaruju po drugim propisima."
+    }
+  ],
+  "explanation": "Who: the municipal office that decides on the allowance of an unemployed demobilised veteran of 50 with a war honour, whose supplement (50 % of the base for most honours, honours law čl. 5) with a small other income passes half of the lowest pension. Čl. 40 leaves only the care allowance out of the income; the honours law says that the supplement does not affect the other rights its holder has under other rules. The same shape as BIH-2819 (the federal allowance). Doubts: (1) the list of what is not counted speaks for counting the rest; (2) 'mjesečna novčana naknada' in st. 10 may not include a 'mjesečni novčani dodatak', but st. 2 counts all income on entry; (3) 'ne utječe na … prava' may be read as addressed to rights already held; the words have no such limit. The amount of the lowest pension is not in the corpus, so the witness is stated by its income. Priority: the honours law is federal and special for this supplement, which names the norm to apply but does not settle a cross-order pair. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
+  "found_in": "MH-3276",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,297 @@
+{
+ "issue": "MH-3276",
+ "kind": "sweep",
+ "title": "Una-Sana social protection law and veterans' supplementary-rights law: each within itself, against each other and against the FBiH laws they carry out",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+   "fingerprint": "23f5b018d888772fa8f64749e48a347c477419fe4294abb6ef248d3a230c4f3e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica",
+   "fingerprint": "8cbda210cf3bcc3493bd650d5fea91632e474777d85f272aec04fec4f1035be2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "SS čl. 1–136 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3276-usk-social-and-veterans.md"
+    ],
+    "note": "Read whole within itself and against the FBiH laws named in the leads file (SS = social protection law); dropped pairs with reasons there.",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-4285",
+     "BIH-4286",
+     "BIH-4287",
+     "BIH-4288",
+     "BIH-4289",
+     "BIH-4292",
+     "BIH-4293",
+     "BIH-4294",
+     "BIH-4295",
+     "BIH-4296"
+    ],
+    "related": [
+     "BIH-2125",
+     "BIH-2126",
+     "BIH-2127",
+     "BIH-2139",
+     "BIH-3994"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "VB čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3276-usk-social-and-veterans.md"
+    ],
+    "note": "Read whole within itself, against SS and against the FBiH laws on veterans, demobilised veterans and honours (VB = veterans' law).",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-4297",
+     "BIH-4298",
+     "BIH-4299",
+     "BIH-4300",
+     "BIH-4301",
+     "BIH-4302",
+     "BIH-4303",
+     "BIH-4304"
+    ],
+    "related": [
+     "BIH-2816",
+     "BIH-2819",
+     "BIH-4127"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "VB čl. 41 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3276-usk-social-and-veterans.md",
+     "scripts/discovery/schedules/usk-dpb-41.json"
+    ],
+    "note": "Status (invalid or holder of an honour) is a feature of the grid of čl. 41; items a and b meet at 18 months, item d against them is the express special rule.",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only usk-dpb-41"
+    ],
+    "findings": [
+     "BIH-4297"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "VB čl. 22, 34–36"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3276-usk-social-and-veterans.md"
+    ],
+    "note": "Order of priority with points added by status: computed sums, compared by reading only.",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SS, all articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3276-usk-social-and-veterans.md"
+    ],
+    "note": "Lists of beneficiaries and rights, no list of cases with one outcome each.",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "VB čl. 41 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3276-usk-social-and-veterans.md",
+     "scripts/discovery/schedules/usk-dpb-41.json"
+    ],
+    "note": "Months of service: fresh Lean search, overlap of items a and b at 18, no gap from 12 months up.",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only usk-dpb-41"
+    ],
+    "findings": [
+     "BIH-4297"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "VB čl. 22, 40 st. 2, 40 st. 10, 31 st. 2, 33 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3276-usk-social-and-veterans.md"
+    ],
+    "note": "Shares of the lowest pension and of points are computed; the areas of čl. 31 and 33 are limits of two different measures joined by 'ili'. Read by hand (BIH-4300 comes from the reading).",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "SS čl. 12, 18, 21, 22, 26, 74 st. 4, 93, 100, 101c"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3276-usk-social-and-veterans.md"
+    ],
+    "note": "Shares of the average pay or of a base: computed amounts. Read by hand; no gap seen in the bands of čl. 12 and 26.",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SS čl. 1–136 (all)",
+     "VB čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3276-usk-social-and-veterans.md"
+    ],
+    "note": "Every condition and in-text reference read. Wrong references with one evident reading are listed in the leads file as mechanical.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "SS čl. 1–136 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3276-usk-social-and-veterans.md"
+    ],
+    "note": "Every duty and period read; two duties name the commissions of čl. 9 that 13/26 deleted.",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-4290",
+     "BIH-4291"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "VB čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3276-usk-social-and-veterans.md"
+    ],
+    "note": "Every duty and period read; each can be met.",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SS čl. 1–136 (all)",
+     "VB čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3276-usk-social-and-veterans.md"
+    ],
+    "note": "definitions.py on both acts: 3 definitions (VB čl. 4 st. 5, 32 st. 1, 38 st. 2), no circle, no term twice. SS čl. 3 st. 4 and VB čl. 1 st. 4 are put as conflicts (BIH-4288, 4304).",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom corpus/canton-unsko-sanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SS čl. 1–136 (all)",
+     "VB čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3276-usk-social-and-veterans.md"
+    ],
+    "note": "Scope articles compared with the chapters by reading. Missing bylaws and periods are silence, no gap in a promised regulation.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SS čl. 1–136 (all)",
+     "VB čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3276-usk-social-and-veterans.md"
+    ],
+    "note": "Current text of each act with the date of each amended provision read: SS čl. 9 and 101a–101d by 13/26 (applied from 1. 9. 2026), VB čl. 3, 31, 33, 46 by 27/23. Earlier versions were not searched. BIH-4289 to 4291 arise from 13/26 and are recorded under their own techniques.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SS čl. 1–136 (all)",
+     "VB čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3276-usk-social-and-veterans.md"
+    ],
+    "note": "No composition rule and no duties that share one limited quantity.",
+    "whole_act": true
+   }
+  ]
+ }
+}

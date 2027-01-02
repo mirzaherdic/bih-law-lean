@@ -55954,6 +55954,174 @@
       "known": []
     },
     {
+      "id": "usk-dpb-41",
+      "title": "Una-Sana law on veterans' supplementary rights čl. 41 st. 2: extra annual leave by months of war service and by status",
+      "module": "BihLaw.Discovery.UskDpb41",
+      "rules": 4,
+      "features": [
+        {
+          "field": "invalid",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 41 st. 2 tač. d"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 41 st. 3",
+          "status": "unsupported",
+          "why": "a ceiling on the whole leave, set by another act; it limits every item alike"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 41 st. 2 tač. a",
+                "čl. 41 st. 2 tač. b"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "invalid": false
+                },
+                "point": [
+                  18
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "invalid": false
+                },
+                "point": [
+                  12
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "invalid": false
+                },
+                "point": [
+                  19
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4297",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 41 st. 2 tač. a",
+                "čl. 41 st. 2 tač. d"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "invalid": true
+                },
+                "point": [
+                  12
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "invalid": false
+                },
+                "point": [
+                  12
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "invalid": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 41 st. 2 tač. b",
+                "čl. 41 st. 2 tač. d"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "invalid": true
+                },
+                "point": [
+                  19
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "invalid": false
+                },
+                "point": [
+                  18
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "invalid": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": [
+        {
+          "finding": "BIH-4297",
+          "role": "found by reading in the same issue (MH-3276)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
+    },
+    {
       "id": "usk-imov-13",
       "title": "Una-Sana law on declaring officials' property čl. 13 st. 2, 4: keeping a gift, by its value",
       "module": "BihLaw.Discovery.UskImov13",
