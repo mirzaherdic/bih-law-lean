@@ -167,6 +167,10 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   'Područje' is area, 'polje' field, 'grana' branch. Register: `research organisation (znanstvena organizacija)`, `applicant for entry in the Register (…)`, `expert commission (stručno
   povjerenstvo)`, `person keeping the Register (čl. 10)`. Classification: one `definition` norm per area (čl. 2) and per field (čl. 3, area N is `st. N`), the branches as
   printed in `action`, `count_branches`. Fines in DEM: `fine_min_dm` / `fine_max_dm`.
+- The preschool pedagogical standards of Zapadnohercegovački kanton (MH-3502: 8/07; text in `scripts/corpus/zzh_preschool_standards_norms.txt`) follow the SBK preschool standards (MH-3506), whose text is nearly the same:
+  one `obligation` per row of group sizes and staff. Lists of means without a verb (čl. 4) are one `definition` per list with a `covered` record; those under 'trebaju imati' one `obligation` per row. A 40-hour week is
+  one norm for the fixed hours, one for the schedule of the rest (every task in `action`) and one for the total. Addressees: `nursery (jaslice)`, `kindergarten (vrtić)`, `playroom (igraonica)`, `preschool institution (director as employer; poslodavac)`, `carer
+  (njegovatelj)`. Value keys: `illuminance_lux_min`, `humidity_percent_min` / `_max`, `sanitary_unit_count`, `count_special_needs_max`, `reduction_count`.
 - The Zapadnohercegovački kanton rulebooks on assessment, supervision and school boards (MH-3497; 15/18 with 24/26, 15/18, 12/18 with 13/18; text in
   `scripts/corpus/zzh_school_rulebooks_norms.txt`) use the MH-211 bodies, with `teacher (učitelj/nastavnik)` and `school (teachers' council; učiteljsko/nastavničko vijeće)` where the text
   names both schools' terms. A reason for a pedagogical measure is an `obligation` of the body that imposes it, which a condition takes from the school laws; each row of the tables of absences is one

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3502 · Extracted the 88 norms of the ŽZH rulebook on preschool pedagogical standards (8/07), every paragraph and item read; leads in documentation/leads/mh-3502-zzh-preschool-standards.md, candidate search filed.
 - 2027-01-02 · MH-3412 · Extracted the norms of eight Central Bank decisions (oversight, settlement finality, instant payments, gross settlement, giro clearing, foreign cash, KM): 766 norms, every paragraph and list item linked; leads for MH-3413 in corpus/notes/state--banking.md
 - 2027-01-02 · MH-3484 · Extracted the norms of the Kanton Sarajevo preschool standards (46/16 with four amendments): 242 norms, all 82 paragraphs and 162 items read; candidate search filed as MH-3830.
 - 2027-01-02 · MH-3494 · Candidate search in the Bosansko-podrinjski kanton pedagogical standards for preschool education, within the act and against the preschool law and the state framework law: 12 candidates, BIH-4580 to 4591; certify MH-3836 to MH-3838

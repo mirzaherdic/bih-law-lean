@@ -38,3 +38,13 @@ Acts: `canton-zapadnohercegovacki/pravilnik-o-polaganju-predmetnih-i-razrednih-i
 - Gifted pupils (5/25): čl. 9 st. (2) tests pupils of classes 1 to 3, st. (3) has classes 4 to 9 take class exams; čl. 10 st. (1) lets a class teacher ask, st. (3) needs the parent's consent.
 - Pupils with difficulties (21/26): time limits in čl. 10, 12 and 17; čl. 12 st. (4) runs to the end of the school year in which the pupil turns 21, law 20/17 čl. 53 st. (1) 'do 21. godine života';
   čl. 17 st. (10) to (13): 15 days, 45 days before the school year, 8 days, 30 days.
+
+## Preschool pedagogical standards (MH-3502)
+
+Act: `canton-zapadnohercegovacki/pravilnik-o-pedagoskim-standardima-predskolskog-odgoja-i-naobrazbe` (8/07).
+
+- Paragraphs by position; čl. 4 has 16, of which st. 3, 7, 8, 10, 11, 13 and 15 are headings. The items of čl. 2, 5, 6, 7 and 11, 'a)' with dashes under them, have no `tač.` form and stand on the article.
+- Čl. 4 st. 4: 'pokretni,' is printed as an item and read with the flannel board before it.
+- Čl. 5 f) (at most one child with difficulties per group) is read as not meant for the special groups of d), which consist of such children.
+- Čl. 8 st. 1: exactly ten groups fall under both a) (half a pedagogue) and b) (one).
+- Čl. 11 has no step above 200 children and none for larger premises than 1,000 m².

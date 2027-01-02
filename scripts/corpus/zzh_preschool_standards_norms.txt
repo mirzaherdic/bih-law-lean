@@ -1,0 +1,101 @@
+# Norms of the ŽZH rulebook on preschool pedagogical standards (8/07), by hand after reading each article (MH-3502).
+# Format and codes: zzh_preschool_standards_norms.py.
+@ canton-zapadnohercegovacki/pravilnik-o-pedagoskim-standardima-predskolskog-odgoja-i-naobrazbe
+1 | d* | RB | sets: 1. the organisational forms of preschool institutions; 2. the programmes of upbringing and education of preschool children; 3. the premises of preschool institutions; 4. the number of children in groups; 5. the number of educators, professional associates and associates; 6. the number of managing, administrative and auxiliary staff; 7. the structure and volume of work within the 40-hour working week | q: ALL | r: ZPO
+2 | d | NUR | organisational form of a preschool institution for children aged 1 to 3 | c: ZPO čl. 3 st. 1 has preschool education from the completed 6th month of life | v: age_years_min=1, age_years_max=3 | q: =- jaslice | r: ZPO
+2 | d | KIN | organisational form of a preschool institution for children from age 3 to school | v: age_years_min=3 | q: =- vrtić
+2 | d | PLA | organisational form for work with children from age 3 to school | v: age_years_min=3 | q: =- igraonica
+2 | d | combined preschool institution (kombinirana predškolska ustanova) | organisational form for children of nursery and kindergarten age | q: =- kombinirane
+2 | p* | PI | keep children for: a full-day stay; a half-day stay; a flexible stay, depending on the parents' need | q: b) Boravak djece...potrebi roditelja.
+3.1 | o | PI | carry out primary, special, shorter and specialised programmes of educational work | c: PASSIVE
+3.2 | d | programme of educational work (program odgojno-obrazovnog rada) | sets the aims and tasks, content and kind, scope, forms and duration of the work and the profile and qualifications of the staff who carry it out | r: čl. 3 st. 1
+3.3 | p* | special institution giving primary education to children with developmental difficulties (posebna ustanova) | carry out preschool programmes for children with special needs (developmental difficulties) | c: the competent Ministry has consented to organising the programme, at the request of the institution and of the local self-government unit; there is at least one group of children with rulings of the first-instance commission on the kind and degree of difficulty; the competent Ministry has stated that the prescribed conditions for the programme for that kind and degree of difficulty are met; funds for the programme are secured in the cantonal budget; the text lists the four conditions without saying expressly that they are cumulative | v: groups_min=1 | q: ALL
+4.1 | o | PI | the inner premises of kindergartens meet first of all the needs of the children and the conditions of family life | q: Unutarnji prostori...u obitelji.
+4.1 | o | PI | rooms where children stay are dry and airy | q: Prostorije za boravak moraju biti suhe i prozračne.
+4.1 | o | PI | artificial light is even and at least 150 lux at the floor | c: rooms where children stay | v: illuminance_lux_min=150 | q: Umjetna svjetlost...kod poda.
+4.1 | o | PI | the temperature is 20 to 22 °C, measured 70 cm above the floor, with air humidity of 40 to 60 % | c: rooms where children stay | v: temperature_c_min=20, temperature_c_max=22, height_cm=70, humidity_percent_min=40, humidity_percent_max=60 | q: Temperatura...40 – 60 %.
+4.1 | o | PI | the equipment and furniture of kindergartens are simple, functional, harmless, stable, easily movable and sized to the children's height | q: Oprema i namještaj...visini djece.
+4.2.a | o | PI | secure a built area of at least 3 m2 and 8 m3 per child of nursery age (1 to 3 years) | v: area_m2_per_child_min=3, volume_m3_per_child_min=8, age_years_min=1, age_years_max=3
+4.2.b | o | PI | secure a built area of at least 2.2 m2 and 6 m3 per child of kindergarten age (3 to 6 years) | v: area_m2_per_child_min=2.2, volume_m3_per_child_min=6, age_years_min=3, age_years_max=6
+4.2.c | o | PI | have one sanitary unit (mokri čvor) with separate cubicles for boys and girls for every two groups of children older than 3 | v: sanitary_unit_count=1, groups=2, age_years_above=3
+4.2.d | o | FO | secure a sanitary room, kitchen, service rooms, common room, cloakroom, auxiliary rooms and other rooms important for the work | c: suited to the number of children; the text says 'odgojno-obrazovne ustanove'
+4.2.e | o* | PI | a group's room (odgojna soba) has: a chair for every child; 5 tables; 5 toy cupboards; a floor covering (carpet) | v: chairs_per_child=1, tables_count=5, toy_cupboards_count=5 | q: ALL
+4.3 | - | only a heading ('a) Sredstva za odgojni rad (didaktička sredstva)').
+4.4 | o | PI | have a television set for every two groups | c: 'trebaju imati' | v: count=1, groups=2 | q: =- TV
+4.4 | o | PI | have a cassette player for every two groups | c: 'trebaju imati' | v: count=1, groups=2 | q: =- kasetofon
+4.4 | o | PI | have a video recorder for every two groups | c: 'trebaju imati' | v: count=1, groups=2 | q: =- videorekorder
+4.4 | o | PI | have a flannel board with appliqués and for children's works, mobile | c: 'trebaju imati'; 'pokretni,' is printed as an item of its own and read with the line before it | q: - flanelograf...pokretni,
+4.4 | o | PI | have magnetic school boards for every group | c: 'trebaju imati' | v: groups=1 | q: =- magnetne
+4.4 | o | PI | have a video camera | c: 'trebaju imati'; as far as possible (prema mogućnostima) | q: =- videokameru
+4.4 | o | PI | have computers | c: 'trebaju imati'; as far as possible (prema mogućnostima) | q: =- računala
+4.4 | o | PI | have a stage (space for performances and similar activities) | c: 'trebaju imati' | q: =- pozornica
+4.4 | + | Read: nine printed items; 'pokretni,' is carried by the norm on the flannel board, each other item has its own norm.
+4.5 | d | didactic means (sredstva za odgojni rad) | for preparatory groups they are the means and equipment necessary for the programme of the older kindergarten group | q: Sredstva za odgojni rad...u vrtiću.
+4.5 | d | didactic means (sredstva za odgojni rad) | the general means for preparatory classes are those that exist in the kindergarten or primary school, depending on where their work is organised | q: Opća sredstva...njihov rad.
+4.6 | o | organiser of a shorter programme (nositelj organizacije kraćeg programa) | draw up a specification of didactic means for every shorter programme | c: depending on where the work is organised and which means and equipment the organiser has; PASSIVE
+4.7 | - | only a heading ('b) Stručna knjižnica:').
+4.8 | - | only a heading ('Literatura:').
+4.9 | d* | professional library of a preschool institution (stručna knjižnica) | its literature comprises: 1. pedagogical-psychological literature for educators and pedagogues; 2. literature as a source of knowledge in work with children; 3. professional and popular literature on upbringing; 4. professional literature on help to children with special needs; 5. books; 6. encyclopaedias; 7. picture books; 8. periodicals; 9. picture books the children made ('pravila djeca') | q: ALL
+4.10 | - | only a heading ('c) Opća sredstva za rad u odgojnim grupama od 1 do 3 godine').
+4.11 | - | only the title of the list that is st. 12 ('Odgojna grupa djece u drugoj godini života:').
+4.12 | d* | didactic means (sredstva za odgojni rad) | general means for a group of children in the second year of life: toys with human and animal figures; dolls; a ball; objects and toys to pull and push; toys for motor activities; objects for exploring; means for symbolic games; objects to stack and combine; means for the first symbolic games (objects adults use: dishes, clothes, hygiene accessories, equipment for musical games and so on) | v: year_of_life=2 | q: ALL
+4.13 | - | only the title of the list that is st. 14 ('Odgojna grupa djece u trećoj godini života:').
+4.14 | d* | didactic means (sredstva za odgojni rad) | general means for a group of children in the third year of life: means for motor activities; props for physical activities; construction toys; musical instruments (castanets, sticks, music box); means for visual expression; means for puppet theatre; various materials, means and accessories; consumables | v: year_of_life=3 | q: ALL
+4.15 | - | only the title of the lists that are st. 16 ('Opća sredstva i prostori za rad s djecom starijom od 3 godine').
+4.16 | d | didactic means (sredstva za odgojni rad) | general means for work with children older than 3: props for physical activities (wall bars, beams, mats, bicycles, skittles and the like); models of means of transport; toys for movement and skill; toys for building and constructing; toys for social games; accessories for exploring; toys for role play; means for visual expression; musical instruments; picture books; consumables and accessories; equipment for engaging children in work | v: age_years_above=3 | q: a) razni rekviziti...radno angažiranje djece.
+4.16 | o | PI | open areas and playgrounds for children have at least 3 m2 per child | c: for work with children older than 3, by the title of the list | v: area_m2_per_child_outdoor_min=3, age_years_above=3 | q: b) otvorene površine-igrališta za djecu - najmanje 3m2 po djetetu
+4.16 | d | open areas of a preschool institution (otvorene površine – igrališta) | further open areas for work with children older than 3: areas for practical work (vegetable garden, flower garden, lawn); a ground with apparatus; traffic training grounds | v: age_years_above=3 | q: - površine za praktični rad...prometni poligoni.
+4.16 | + | Read: the action of the first norm names the twelve items of a), the second and third those of b).
+5 | o | NUR | group of children aged 1 to 2: 8 to 10 children | v: age_years_min=1, age_years_max=2, count_min=8, count_max=10 | q: =- od 8 do 10
+5 | o | NUR | group of children aged 2 to 3: 12 to 16 children | v: age_years_min=2, age_years_max=3, count_min=12, count_max=16 | q: =- od 12 do 16
+5 | o | NUR | mixed group: 10 to 14 children | v: count_min=10, count_max=14 | q: =- od 10 do 14
+5 | o | KIN | group of children in the 4th year of life: 16 to 20 children | v: year_of_life=4, count_min=16, count_max=20 | q: =- od 16 do20
+5 | o | KIN | group of children in the 5th year of life: 20 to 25 children | v: year_of_life=5, count_min=20, count_max=25 | q: =- od 20 do 25
+5 | o | KIN | group of children in the 6th year of life: 25 to 30 children | v: year_of_life=6, count_min=25, count_max=30 | q: =- od 25 do 30
+5 | o | KIN | mixed group from age 3 to school (three year groups): 22 to 28 children | v: age_years_min=3, count_min=22, count_max=28 | q: =- od 22 do 28 –
+5 | o | PLA | 22 to 28 children | v: count_min=22, count_max=28 | q: c) u igraonici - od 22 do 28
+5 | o | KSP | special group of children with developmental impairments: 6 to 8 children | v: count_min=6, count_max=8 | q: =- od 6 do 8
+5 | o | KSP | special group of children with combined developmental impairments: 4 to 6 children | v: count_min=4, count_max=6 | q: =- od 4 do 6
+5 | o | PI | the number of children is reduced by 3 in every group that includes a child with developmental difficulties | c: PASSIVE | v: reduction_count=3 | q: =e) za svaku
+5 | o | PI | at most 1 child with developmental difficulties per group | c: read as not meant for the special groups of item d), which consist of such children | v: count_special_needs_max=1 | q: maksimalni broj djece...skupini je 1
+5 | c | PA | assess how long a child with developmental difficulties stays each day | q: s dužinom dnevnog boravka po procjeni stručnih suradnika.
+6 | o | PI | shorter programmes or groups of programmes for children of the same age (compensatory, rehabilitation): 25 to 32 children | v: count_min=25, count_max=32 | q: =a) od 25 do 32
+6 | o | PI | shorter programmes for children of different ages (whole developmental programme, intervention): 20 to 25 children | v: count_min=20, count_max=25 | q: =b) od 20 do 25
+7 | o | NUR | full-day stay, group of the same age or mixed (1 to 3 years): 2 workers, 1 carer and 1 educator | v: staff_count=2, carer_count=1, educator_count=1, groups=1 | q: =- 2 djelatnika (1, njegovatelj
+7 | o | NUR | half-day stay, group of the same or mixed age: 1 worker, half a carer and half an educator | v: staff_count=1, carer_count=0.5, educator_count=0.5, groups=1 | q: =- 1 djelatnik (0,5
+7 | o | KIN | group in a full-day stay: 2 workers (educators) | v: educator_count=2, groups=1 | q: =- 2 djelatnika (odgojitelja)
+7 | o | KIN | group in a half-day stay: 0.5 workers | v: staff_count=0.5, groups=1 | q: =- 0,5 djelatnika po
+7 | o | PLA | group staying up to 5 hours: 1 worker | v: staff_count=1, groups=1, hours_per_day_max=5 | q: =- 1 djelatnik po
+7 | o | KSP | full-day stay of children of kindergarten age with developmental impairments: 1 worker (defectologist) | v: defectologist_count=1, groups=1 | q: =- 1 djelatnik (defektolog)
+7 | o | KSP | half-day stay of children with developmental impairments: 0.5 workers (defectologist) | v: defectologist_count=0.5, groups=1 | q: =- 0,5 djelatnika (defektolog)
+8.1.a | o | PI | have 0.5 of a pedagogue (pedagogue-psychologist, pedagogue) for up to 10 groups | c: exactly 10 groups fall under item b) too | v: pedagogue_count=0.5, groups_max=10
+8.1.b | o | PI | have 1 pedagogue (pedagogue-psychologist, pedagogue) for 10 groups and more | c: exactly 10 groups fall under item a) too | v: pedagogue_count=1, groups_min=10
+8.2 | d* | PA | in a preschool institution can be: a paediatrician; a nurse; a speech therapist; a psychologist; teachers of foreign languages; teachers of visual art, music and physical and health education; teachers of other educational fields | q: ALL
+8.3 | o | PI | regulate the conditions and norms of work of professional associates by a separate contract | c: with the founder's consent; PASSIVE
+9 | p | PI | have other professional associates and associates (librarian, administrative-financial worker, dentist and the like) | c: in accordance with a contract with the founder
+10 | o | PI | have a director | v: director_count=1
+11 | o | PI | have 1 worker for stewardship, purchase and storage of food | v: economist_count=1 | q: =a) Za poslove
+11 | o | PI | have for up to 50 children 1 cook | v: children_max=50, staff_count=1 | q: =- do 50
+11 | o | PI | have for up to 100 children 2 workers: a cook and a servery worker | v: children_max=100, staff_count=2 | q: =- do 100
+11 | o | PI | have for up to 200 children 3 workers: a cook, an assistant cook and a servery worker | v: children_max=200, staff_count=3 | q: =- do 200
+11 | o | PI | have 1 cleaner for 250 m2 | v: cleaner_count=1, area_m2=250 | q: =c) Za prostor
+11 | o | PI | have 1 caretaker-stoker for up to 1,000 m2 | v: caretaker_stoker_count=1, area_m2_max=1000 | q: =d) Za prostor
+12.1 | d | PD | the director is the employer
+12.2 | o | PD | manage the institution's work and care for the carrying out of the programme, its general interest and the conditions in which children stay and employees work | q: ^
+12.2 | o | PD | respect and carry out the laws and regulations on the institution's activity | q: =- poštivanje
+12.2 | o | PD | organise and coordinate the institution's work | q: =- organiziranje
+12.2 | o | PD | answer for the lawfulness of the institution's work | q: =- odgovornost
+12.2 | o | PD | cooperate with state bodies, the local community, schools and the like | q: =- suradnja
+12.2 | + | Read: the first norm is the sentence before the list, the others its four tasks; 'Osim navedenog …' is the lead-in, printed with a dash.
+13.1 | o | PED | plan and programme activities for 25 hours a week | v: hours_per_week=25
+13.2 | o* | EMP | set the schedule of the pedagogue's remaining working time, for: work with groups; work with educators, professional associates and associates, cooperation with parents; drawing up the institution's annual plan and programme; cooperation with the director; drawing up the plans of work with children with developmental difficulties and with gifted children; drawing up the plan of children's health protection and social care; drawing up the plan of the institution's cultural and public activity; keeping pedagogical documentation in order; drawing up the plan of employees' professional training and of educational lectures for parents; other tasks | c: in accordance with the rulebook on internal organisation and job classification; the employer is the director (čl. 12 st. 1) | r: čl. 12 st. 1 | q: ALL
+13.3 | o | PED | work 40 hours a week in total | v: hours_per_week_total=40
+14.1 | o | CAR | care for the children for 35 hours a week | v: hours_per_week=35
+14.2 | o* | EMP | set the schedule of the carer's remaining working time up to 40 hours a week, for: cooperation with parents; cooperation with doctors; work with professional bodies and professional training; preparing and keeping documentation; other tasks | c: in accordance with the rulebook on internal organisation and job classification; the employer is the director (čl. 12 st. 1) | v: hours_per_week_total=40 | r: čl. 12 st. 1 | q: ALL
+14.3 | o | CAR | work 40 hours a week in total | v: hours_per_week_total=40
+15.1 | o | EDU | do direct educational work for 30 hours a week | v: hours_per_week_direct_work=30
+15.2 | o* | EMP | set the schedule of the educator's remaining working time up to 40 hours a week, for: preparation for direct educational work; work with professional bodies and professional training; cooperation with parents; cooperation with doctors; preparing and keeping documentation; making didactic means and innovating work; social and cultural activity; other tasks | c: in accordance with the rulebook on internal organisation and job classification; the employer is the director (čl. 12 st. 1) | v: hours_per_week_total=40 | r: čl. 12 st. 1 | q: ALL
+15.3 | o | EDU | work 40 hours a week in total | v: hours_per_week_total=40
+16 | o | FO | secure the funds for the work of preschool institutions in accordance with the cantonal preschool law | c: PASSIVE; ZPO čl. 44 st. 1 puts the duty on the founder, čl. 45 st. 1 the programmes of public need on the cantonal budget | r: ZPO
+17 | d | RB | all earlier rules on the pedagogical standards of preschool education applied in the canton cease to apply on the day the Rulebook enters into force
+18 | d | RB | enters into force on the eighth day after its publication in the canton's official gazette | v: entry_into_force_days=8
