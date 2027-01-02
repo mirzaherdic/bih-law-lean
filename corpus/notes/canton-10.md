@@ -290,10 +290,20 @@ Acts: `canton-10/zakon-o-pruzanju-besplatne-pravne-pomoci` (9/16; 189 norms), `c
 Acts: `canton-10/zakon-o-socijalnoj-skrbi`, `canton-10/odluka-o-pravu-na-naknadu-umjesto-place-zeni-majci`
 
 - The social protection law (5/98 with 6/23 applied) cites paragraphs by position. In čl. 20, on the base and the amount of the
-  maintenance aid, 6/23 prints the four paragraphs as (3) to (6) while the text cites 'stavka 1.' and 'stavka 2.': cite them by
-  position, st. 1 to 4. Čl. 231 st. 1 fines in KM, its st. 2 still in kuna.
+  maintenance aid, 6/23 prints the four paragraphs as (3) to (6) while the text cites 'stavka 1.' and 'stavka 2.': they are meant by
+  position, st. 1 to 4. No `st.` form reaches them so (the tools read `čl. 20 st. 3` as the paragraph printed "(3)", the first):
+  the norms cite `čl. 20` alone and name the paragraph in `conditions` (MH-3301), and a finding should too. Čl. 231 st. 1 fines in KM, its st. 2 still in kuna.
 - In the maternity decision, točka III st. 1 holds two sentences on separate lines (10/26): the numbers 10/26 gives the later
   paragraphs fit only so. Točka VI st. 4 cites 'točke II. stavka 2.' for the father, whose paragraph is now st. 3.
+- **Norms (MH-3301)** of the law, its instruction and the decision on the base come from `scripts/corpus/k10_social_protection_norms/`. Where 6/23 numbers
+  only some paragraphs of an article (čl. 24, 31, 37, 48, 69, 104), one without a printed number is cited as the article, its position in `conditions`.
+- **The base of 130 KM (10/23) is probably not in force**: MH-3194 found a decision in 3/25 that sets 145 KM and repeals it, to be ingested in MH-3512. Every norm of
+  the decision has a condition that says so; MH-3512 replaces them.
+- **For a candidate search** (read, not assessed): čl. 31 st. 1 has the Ministry found the commissions that assess unfitness, čl. 171 st. 3 the Minister
+  the assessment body; čl. 109 (6/23) sets the conditions for a 'ravnatelj podružnice' where čl. 107 and 108 have a 'predstojnik'; čl. 174a st. 5
+  (review delays enforcement) stands beside the urgent decisions of čl. 174; čl. 192 st. 5 counts the 15 days for an objection from the receipt of the
+  objection; čl. 196 gives 15 days for the report and 20 for its delivery; čl. 132 cites čl. 122 for services that are in čl. 125; the instruction asks
+  proof of unfitness of men under 65 and women under 60, the ages of čl. 30.
 
 ## Employment mediation, child and maternity allowances, health insurance of the uninsured (MH-3302)
 

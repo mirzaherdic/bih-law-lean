@@ -219,6 +219,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Public procurement and concession laws (MH-112) | `conventions/public-procurement.md` |
 | Public procurement bylaws (MH-113) | `conventions/public-procurement.md` |
 | Social protection laws (MH-1545, the FBiH law on the basics of social protection 36/99) | `conventions/social-protection.md` |
+| The Kanton 10 law on social protection with its instruction (MH-3301, 5/98 with 6/23; 3/21) | `conventions/social-protection.md` |
 | Cantonal social protection laws (MH-1535, the Kanton Sarajevo law) | `conventions/social-protection.md` |
 | Two child benefits, two names (MH-1535) | `conventions/social-protection.md` |
 | An amount is a share of a named base, and the key says which (MH-1535) | `conventions/social-protection.md` |

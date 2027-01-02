@@ -1,0 +1,43 @@
+# Naputak za primjenu Zakona o socijalnoj skrbi, Kanton 10 (3/21 with 8/21 applied)
+1 | d | INS_ | lays down the manner of proving the residence of beneficiaries of the rights of the law on social protection and the documents needed for maintenance aid, one-off aid and exceptional aid | the Law is cited as 5/98; the instruction was written before its amendment 6/23 | | | &LAW
+2.1 | o | APP | prove the residence of čl. 15 of the Law by a copy of the confirmation of registered residence or a certificate of movement (uvjerenje o kretanju) of the competent police administration | &PAS | | | &LAW čl. 15
+2.¶2 | o | APP | prove the income of čl. 24 of the Law by a confirmation or certificate of the competent body or of an economic or other subject not older than 6 months | the second paragraph of the article, printed '(1)' like the first; &PAS | document_age_months_max=6 | | &LAW čl. 24
+3.1 | o | APP | attach the documents listed in items 1) to 16) to the request for maintenance aid | &PAS | | ^ | &LAW čl. 19
+3.1.1 | o | APP | attach the request | &MA
+3.1.2 | o | APP | attach the confirmation of registered residence | &MA
+3.1.3 | o | APP | attach the employment service's certificate of being kept in the records of unemployed persons | &MA; the applicant and the household members are unemployed
+3.1.4 | o | APP | attach the household list certified by the competent body | &MA
+3.1.5 | o | APP | attach the number of the applicant's bank account (a copy of the card or a confirmation of the bank) | &MA
+3.1.6 | o | APP | attach an extract from the register of births | &MA
+3.1.7 | o | APP | attach proof of unfitness for work (the decision, finding and opinion of the competent commission) | &MA; for persons younger than 65 (man) or 60 (woman) | age_under_men=65; age_under_women=60 | | &LAW čl. 30; &LAW čl. 31
+3.1.8 | o | APP | attach the confirmation of regular schooling | &MA
+3.1.9 | o | APP | attach proof of the income of all household members (pension slip or certificate of the pension fund, certificate of tax liability, confirmation of pay and others) | &MA; 8/21 deleted words of this item | | | &LAW čl. 24
+3.1.10 | o | APP | attach a confirmation or certificate of ownership of the house or flat (cadastre, land registers, local community, municipal body where a request for legalisation was made), with establishing on the spot and witnesses | &MA
+3.1.11 | o | APP | attach proof of the size of the housing, that it does not exceed the needs of the household so that selling or leasing it could bring the means of maintenance, or a contract on lifelong maintenance could be concluded on it | &MA | | dokaz o veličini...doživotnom uzdržavanju | &LAW čl. 26
+3.1.11 | c | CSW (expert team; stručni tim) | draws the conclusion on the size of the housing | &MA | | o čemu zaključak...skrb.
+3.1.12 | o | APP | attach proof of ownership or co-ownership of land (land registers, cadastre), with establishing on the spot and witnesses | &MA
+3.1.13 | o | APP | attach proof of ownership or co-ownership of business premises (land registers, cadastre), with establishing on the spot and witnesses | &MA
+3.1.14 | o | APP | attach proof of ownership or co-ownership of valuable movables (vessels, works of art and the like): sale or gift contract, decision on inheritance, invoice and certified statement, with establishing on the spot and witnesses | &MA
+3.1.15 | o | APP | attach a statement on (not) owning movable or immovable property in BiH, certified by the competent body | &MA
+3.1.16 | o | APP | attach the social history (socijalna anamneza) signed by the social worker, with the social worker's conclusion that the person meets the conditions for maintenance aid | &MA
+3.2 | o | APP | submit the request for maintenance aid to the competent centre for social work, or to the service competent for social protection in the local self-government unit without a centre founded under the Law | | | | &LAW čl. 161; &LAW čl. 239
+4.1 | o | APP | attach the documents listed in items 1) to 10) to the request for one-off aid (from the cantonal budget) or exceptional aid | &PAS | | ^ | &LAW čl. 46; &LAW čl. 49
+4.1.1 | o | APP | attach the request | &OA
+4.1.2 | o | APP | attach the confirmation of registered residence | &OA
+4.1.3 | o | APP | attach the household list certified by the competent body | &OA
+4.1.4 | o | APP | attach the number of the applicant's bank account (a copy of the card or a confirmation of the bank) | &OA
+4.1.5 | o | APP | attach proof that the applicant or the family is in a state of exceptional social need in the current year (severe illness, treatment abroad, natural disaster and the like) | &OA | | dokaz da...i to:
+4.1.5 | o | APP | attach the discharge letter of the competent hospital and suitable specialist and other findings with the diagnosis, not older than 6 months | &OA; item a) of the proof of exceptional social need | document_age_months_max=6 | a) otpusno
+4.1.5 | o | APP | attach the referral of the commission of the health insurance institute for treatment abroad | &OA; item b) of the proof of exceptional social need; for material costs of treatment for needs not set by the health insurance regulations or only partly met under them | | b) uputnica
+4.1.5 | o | APP | attach the assessment of the competent commission of the damage caused by a natural disaster | &OA; item c) of the proof of exceptional social need | | c) procjena
+4.1.6 | o | APP | attach proof that the applicant or the household members are in a state of social need because of present circumstances (illness, death of a family member, fire and the like) | &OA
+4.1.7 | o | APP | attach proof of the income of the applicant and the household members (confirmation of income from work, pension slip or certificate of the pension fund, certificate of rights under the protection of war veterans and invalids, of civilian victims of war and of persons with disability, certificate of tax liability) | &OA
+4.1.8 | o | APP | attach the employment service's certificate of being kept in the records of unemployed persons | &OA; the applicant and the household members are unemployed
+4.1.9 | o | APP | attach a copy of the request submitted to the centre for social work for an opinion on the existence of social need | &OA
+4.1.10 | o | APP | attach the social history (socijalna anamneza) with the social worker's conclusion that the person meets the conditions for one-off or exceptional aid | &OA
+4.2 | d | severe illness (teška bolest) | is acute tuberculosis, malignant diseases, endemic nephropathy, heart and brain surgery, all kinds of degenerative diseases of the central nervous system, infarction (heart, brain), disease of the muscular system, paralysis, and other severe illnesses and severe bodily injuries set by the general act of the Federal Ministry of Health (30/05) | for item 5) of the article | | | čl. 4 st. 1 tač. 5
+4.3 | o | APP | submit the request for one-off aid to the competent centre for social work, or to the service competent for social protection in the local self-government unit without a centre founded under the Law | | | | &LAW čl. 161; &LAW čl. 239
+4.4 | o | APP | submit the request for exceptional aid to the competent centre for social work or the service competent for social protection | | | Zahtjev za...poslove socijalne skrbi | &LAW čl. 49
+4.4 | o | CSW | deliver the file to the Ministry for consent after completing the case and making the social history | the request is for exceptional aid; or the service competent for social protection | | koji po kompletiranju...suglasnost. | &LAW čl. 49
+5 | c | authorised civil servants of the Ministry (ovlašteni službenici Ministarstva) | supervise the application of this Instruction
+6 | d | INS_ | enters into force on the eighth day after publication in the official gazette of the canton | | days_after_publication=8

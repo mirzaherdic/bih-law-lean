@@ -16,6 +16,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   must not read it as current law without checking that.
 - Other value keys: `age_max` ('do 18 godina'), `age_over` ('starije od', 'iznad'), `age_under` ('manje od'), `child_age_max`, `period_years_min`,
   `notice_months_max`, `days_after_publication`, `fine_min_km`, `fine_max_km`.
+- The Kanton 10 law on social protection with its instruction (MH-3301, 5/98 with 6/23; 3/21) uses `centre for social work (centar za socijalnu skrb)`, `social protection institution (ustanova socijalne skrbi)`, `social protection home (dom socijalne skrbi)`, `centre for help and care (centar za pomoć i njegu)`,
+  `Ministry (…)`, `Minister (…)`, `Government of the Canton (…)`, `expert workers (stručni djelatnici)`, `person independently performing social protection work (…)`, `applicant (podnositelj zahtjeva)`. A duty the text states passively has the body the context gives and the condition `the text names no actor (passive)`.
+  The **base** here is the base of maintenance aid that the Government sets by a decision of its own: `percent_of_base`, `multiple_of_base_max` / `_over`, `income_percent_of_base_max` (`_max_single_person`, `_under`, `_over`); its floor is `percent_of_federation_average_pay_min`; the cap of the aid of a family
+  `percent_of_lowest_federal_pay_max`. A share of the aid itself is `income_percent_of_aid_under`. Other keys: `percent_of_municipal_revenue_min`, `percent_of_placement_price`, `users_max`, `internship_months`, `document_age_months_max`, `age_over_men` / `_women`, `fine_min_kuna` / `fine_max_kuna` (a fine still in kuna).
+  Each document a request needs is an `obligation` of the applicant, the right sought in `conditions`.
 - Cantonal social protection laws (MH-1535, the Kanton Sarajevo law) use the words above for the centre, institutions and beneficiaries, and further `social protection
   service (Služba)`, `Ministry (Kantonalno ministarstvo)`, `Minister (ministar)`, `Government of the Canton (Vlada Kantona)`, `municipal mayor (općinski načelnik)`,
   `employed mother (žena-majka u radnom odnosu)`, `unemployed mother after childbirth (nezaposlena porodilja)`, `civilian victim of war (civilna žrtva rata)`.

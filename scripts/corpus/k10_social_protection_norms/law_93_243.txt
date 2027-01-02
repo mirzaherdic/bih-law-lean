@@ -1,0 +1,408 @@
+# Zakon o socijalnoj skrbi, Kanton 10 (5/98 with 6/23 applied), čl. 93-243
+93.1 | d | INST | are founded to take care of certain categories of beneficiaries and to do expert and other work of social protection
+93.2 | d | INST | are the centre for social work (centar za socijalnu skrb) | | | 1. Centar | čl. 98
+93.2 | d | INST | are the social protection home (dom socijalne skrbi) | | | 2. Dom | čl. 112
+93.2 | d | INST | are the centre for help and care (centar za pomoć i njegu) | | | 3. Centar | čl. 125
+94.1 | o | INST | be entered in the court register and in the register of social protection institutions | &PAS | | Ustanove socijalne skrbi upisuju...registar ustanova socijalne skrbi
+94.1 | c | MRY | keeps the register of social protection institutions | | | registar ustanova socijalne skrbi koji...skrbi.
+94.2 | c | MIN | lays down the content of the register of social protection institutions
+94.3 | d | LAW | the law on institutions (Zakon o ustanovama) applies to social protection institutions | this Law or the federal law does not set otherwise | | | &ZUS; &FED
+95.1 | o | INST | admit and discharge beneficiaries in the manner laid down in its rulebook or other act | &PAS
+95.2 | o | INST | admit a beneficiary referred by the centre for social work | except in the cases of st. 3 | | | čl. 95 st. 3
+95.3 | p | INST | refuse to admit a beneficiary | its capacity is full, or given its activity it cannot give the beneficiary suitable services; exception from st. 2 | | | čl. 95 st. 2
+96 | o | INST | notify the centre for social work that decided on the placement at least 3 months before discharging the beneficiary, for placement in another institution or a change of the form of social protection | the beneficiary's further stay has become impossible because of changes in mental and bodily characteristics and lack of conditions for suitable treatment | notice_months_min=3
+97 | o | INST | give beneficiaries placed in social protection institutions monthly, in money, 6% of the price of placement for personal needs | their regular monthly income is not over the price of placement increased by 6%; &PAS | percent_of_placement_price=6; income_percent_of_placement_price_max=106
+98.1 | d | CSW | is a public institution (javna ustanova)
+98.2 | c | MUN | founds the centre for social work for its area | | | | čl. 239 st. 1
+98.3 | p | MUN | found a centre for social work for the area of one or more municipalities in the canton | &PAS
+98.4 | p | CSW | have one or more branches (podružnice)
+98.5 | o | FND | determine in the founding act also the number of branches
+98.6 | o | FND | obtain beforehand the opinion of the Minister on founding the centre for social work
+99.1 | o | FND | secure the funds for the activity of the centre for social work
+99.2 | o | MUN | secure together the funds for the activity of a centre founded for two or more municipalities and set the amount of participation by agreement | the centre is founded for two or more municipalities
+100.1 | c | CSW | decides at first instance, on the basis of public powers, on rights from social protection, family-law and criminal-law protection, and other rights in line with a special law | | | #1 | čl. 161; čl. 179 st. 1
+100.1 | c | CSW | enforces its own decisions, on the basis of public powers | | | #2 | čl. 176 st. 1
+100.1 | c | CSW | keeps the prescribed records, on the basis of public powers | | | #3
+100.1 | c | CSW | issues certificates and other confirmations, on the basis of public powers | | | #4
+100.1 | c | CSW | gives data on family circumstances, and opinions and proposals, in court proceedings on family-law and criminal-law protection, on the basis of public powers | | | #5
+100.1 | c | CSW | takes part as a party or intervener before a court or other state body, on the basis of public powers | the matter is the protection of personal interests of children and other family members who cannot care for themselves or for their rights and interests | | #6
+100.1 | c | CSW | supervises foster families, on the basis of public powers | | | #7
+100.2 | p | CSW | take care of children who ran away from the family or an institution, carry out educational measures for children with behavioural disorders outside their own family or while in it, and give help and care at home | on the basis of public powers
+100.3 | c | CSW | encourages, organises and carries out activities to prevent and suppress social, family and personal problems | besides the public powers of st. 1 and 2 | | #1 | čl. 100 st. 1; čl. 100 st. 2
+100.3 | c | CSW | does expert and analytical work | | | #2
+100.3 | c | CSW | encourages and develops self-help, good-neighbourly help, voluntary work, charitable and other activities | | | #3
+100.3 | c | CSW | gives counselling on problems of marriage and family, upbringing of children and adoption, and takes part in suppressing addiction to alcohol, drugs or other intoxicants | | | #4
+100.3 | c | CSW | proposes measures to advance social protection policy | | | #5
+100.3 | c | CSW | proposes, encourages and coordinates other social protection activities at local level | | | #6
+100.3 | c | CSW | does other work determined by law and the statute of the centre | | | #7
+100.3 | c | CSW | does other work provided for in this and the federal law | | | #8 | &FED
+102 | o | CSW | begin work when it is entered in the court register and the register of social protection institutions on the basis of the act of čl. 98 | | | | čl. 98; čl. 231 st. 1
+103 | c | MIN | lays down the conditions on premises, equipment and the number of expert and other workers needed in the centre for social work and its branch
+104.¶1 | c | DCS | manages and directs the centre for social work | &P1
+104.¶2 | d | DCS | has the powers set by law, the founding act and the statute of the centre | &P2
+104.¶3 | c | FND | appoints the director of the centre for social work on the basis of a public competition | &P3
+104.4 | o | DCS | meet the conditions of appointment: citizen of BiH; level VII qualification, or higher education of the first, second or third Bologna cycle in social work, social pedagogy, economics, law or psychology; at least five years of work experience in social protection; passed professional exam (stručni ispit) | | experience_years_min=5 | | čl. 104
+104.¶5 | d | DCS | has a term of office of 4 years | &P5 | mandate_years=4 | Mandat ravnatelja...4 godine
+104.¶5 | p | DCS | be appointed again | &P5; the text sets no limit on the number of terms | | a ista...ravnatelja.
+104.¶6 | o | FND | dismiss the director of the centre in the manner set by the law on institutions | &P6 | | Ravnatelja centra...Zakonom o ustanovama | &ZUS
+104.¶6 | o | FND | dismiss the director of the centre | the director has been finally convicted of a criminal offence against life and limb, the freedom and rights of man and citizen, personal dignity and morals, marriage, family and youth, official duty and public powers, or against the Federation of BiH; &P6 | | #1
+104.¶6 | o | FND | dismiss the director of the centre | the director in any way prevented the exercise of rights within the scope of the centre; &P6 | | #2
+104.7 | o | FND | appoint an acting director until a director is appointed in a repeated competition, for at most 6 months | the director was dismissed before the end of the term, nobody applied in the competition or no candidate was chosen; &PAS | period_months_max=6 | U slučaju...6 mjeseci.
+104.7 | o | acting director of the centre for social work (vršitelj dužnosti ravnatelja) | meet the conditions for a director of st. 4, having all the rights and duties of the director | | | Osoba imenovana...ravnatelj. | čl. 104 st. 4
+105.1 | o | CSW | have an expert council (stručno vijeće)
+105.2 | d | expert council of the centre for social work (stručno vijeće) | consists of all expert workers of the centre
+105.3 | c | expert council of the centre for social work (stručno vijeće) | discusses and gives the director opinions and proposals on expert questions of the activity within the competences set by law and other regulations | | | #1
+105.3 | c | expert council of the centre for social work (stručno vijeće) | discusses and gives the director opinions and proposals on the organisation of the centre and its branch | | | #2
+105.3 | c | expert council of the centre for social work (stručno vijeće) | discusses and gives the director opinions and proposals on the most complex expert questions of exercising rights and other activities of the centre in particular cases | | | #3
+105.3 | c | expert council of the centre for social work (stručno vijeće) | discusses and gives the director opinions and proposals on the need for further professional training | | | #4
+105.3 | c | expert council of the centre for social work (stručno vijeće) | discusses and gives the director opinions and proposals on other questions set by the statute | | | #5
+106.1 | o | CSW | have a statute that regulates its organisation, bodies, their competence and manner of deciding and other questions of importance for its activity
+106.2 | c | DCS | adopts the statute of the centre for social work | prior consent of the founder
+107.1 | c | head of the branch of the centre for social work (predstojnik podružnice) | runs the branch
+107.2 | d | head of the branch of the centre for social work (predstojnik podružnice) | has powers in line with the activity of the branch, set by the founding act and the statute of the centre
+108 | c | DCS | appoints and dismisses the head of the branch | prior consent of the founder
+109 | o | director of the branch of the centre for social work (ravnatelj podružnice) | meet the conditions of appointment: citizen of BiH; level VII qualification, or higher education of the first, second or third Bologna cycle in social work, social pedagogy, economics, law or psychology; at least five years of work experience in social protection; passed professional exam (stručni ispit) | 6/23 writes 'ravnatelj podružnice' where čl. 107 and 108 have the head of the branch (predstojnik) | experience_years_min=5 | | čl. 107; čl. 108
+110 | o | CSW | cooperate, with its branch, with religious communities, humanitarian organisations, associations and other domestic and foreign legal and natural persons that perform social protection | in performing the activity of čl. 100 | | | čl. 100
+111.1 | o | CSW | keep, with its branch, records and documents on the beneficiary and on the activity of čl. 100 in the prescribed manner, and deliver reports on it to the Ministry and the founder | | | | čl. 100; čl. 231 st. 1
+111.2 | c | MIN | lays down the content and manner of keeping the records and documents and the manner and time limits for delivering the reports of st. 1 | | | | čl. 111 st. 1
+112.1 | d | HOME | is a public institution founded to perform care outside one's own family | | | Dom socijalne skrbi je...kao: | čl. 75
+112.1 | d | HOME | is founded as a home for children (without parents, neglected or abused by parents, or where another reason in the child's interest requires it; with behavioural disorders, with bodily, mental or multiple damage, mentally ill, or addicted to drugs or other intoxicants) | | | #1
+112.1 | d | HOME | is founded as a home for adults (with bodily, mental or multiple damage, mentally ill, addicted to alcohol, drugs or other intoxicants, older and infirm) | | | #2
+112.2 | c | MIN | lays down the kinds of home for children and for adults, their activity, and the conditions on premises, equipment and expert and other workers
+113 | c | MRY | determines the needs of an area in line with which social protection homes are founded
+114.1 | p | CAN | found a social protection home by an act of the Ministry
+114.2 | o | MRY | determine in the act founding the home of st. 1 the content of its work and its activity | &PAS | | | čl. 114 st. 1
+115.1 | p | &FOU | found a social protection home | under the conditions and in the manner of this Law, the federal law and the law on institutions | | | &FED; &ZUS
+115.2 | o | &FOU | ask for the approval of the Ministry before founding a social protection home | | | | čl. 115 st. 1; čl. 116
+115.3 | p | MRY | give the persons of st. 1, on the basis of a public competition, a concession to perform the activity in a building owned by the canton | | | | čl. 115 st. 1
+116.1 | c | MRY | establishes by decision that the founding decision and other general acts of the home comply with this Law and special regulations, and especially that the prescribed conditions on premises, equipment, expert and other workers and the health and ecological conditions are met | at the request of the persons of čl. 115 st. 1 | | | čl. 115 st. 1
+116.2 | o | MRY | issue the decision of st. 1 on the basis of the finding of a commission appointed for the purpose by the Minister | &PAS | | | čl. 116 st. 1
+116.3 | o | MIN | issue the decision of st. 1 within 30 days of the submission of the request | | deadline_days=30; deadline_from=submission of the request | | čl. 116 st. 1
+116.4 | x | party | appeal against the decision of st. 1 | &PAS | | Protiv rješenja...žalba | čl. 116 st. 1
+116.4 | p | party | start an administrative dispute against the decision of st. 1 | &PAS | | ali se može...spor. | čl. 116 st. 1
+116.5 | p | HOME | begin work | after obtaining the final decision of st. 1; after entry in the court register and the register of social protection institutions | | | čl. 116 st. 1; čl. 231 st. 1
+117.1 | o | &FOU | inform the Ministry and the beneficiaries or their legal representatives at least 6 months before deciding to close the home | they founded the home | notice_months_min=6 | | čl. 115
+117.2 | o | FND | secure, within the time of st. 1, other suitable placement for the beneficiary in agreement with them or their legal representative | the beneficiary is placed on the basis of a contract | | | čl. 117 st. 1
+117.3 | o | FND | secure, within the time of st. 1, other suitable placement for the beneficiary in cooperation with the centre for social work and the beneficiary or their legal representative | the beneficiary is placed on the basis of a decision of the centre for social work | | | čl. 117 st. 1
+117.4 | o | MRY | take over the building and equipment without compensation to the founder and care for the beneficiaries until their placement is settled otherwise, for at most 6 months | more than 10 beneficiaries are still placed in the home after the time of st. 1 has passed | users_over=10; period_months_max=6 | | čl. 117 st. 1
+117.5 | p | MRY | decide that a suitable social protection institution founded by the canton takes care of the beneficiaries of st. 4 | | | | čl. 117 st. 4
+118.1 | c | &GBH | manages the home
+118.2 | d | &GBH | consists of three representatives of the founder, one expert worker employed in the home and one beneficiary of the home or their parent or guardian | | members_founder=3; members_expert_workers=1; members_beneficiaries=1
+118.3 | o | FND | set the manner of appointing or electing the members, the term of office and the competence of the governing board by the founding act or the statute of the home | &PAS
+118.4 | c | MIN | sets the remuneration of the members of the governing board of a home founded by the canton
+119.1 | c | DHO | runs the home
+119.2 | c | &GBH | appoints the director of the home on the basis of a public competition
+119.3 | c | &GBH | appoints, on the basis of a public competition, a citizen of BiH as director of a home founded by the canton or a municipality | prior consent of the founder
+119.4 | d | DHO | has a term of office of four years | | mandate_years=4 | Mandat ravnatelja...godine
+119.4 | p | DHO | be appointed again | the text sets no limit on the number of terms | | a ista...ravnatelja.
+119.5 | c | &GBH | dismisses the director of st. 2, and the director of st. 3 with the prior consent of the founder | under the conditions and in the manner set by law, the founding act or the statute of the home | | | čl. 119 st. 2; čl. 119 st. 3
+119.6 | o | FND | determine the powers of the director of the home by the founding act or the statute | &PAS
+120.1 | o | DHO | meet the conditions of appointment: higher professional qualification (visoka stručna sprema); at least three years of work experience in social protection or another social activity | | experience_years_min=3
+120.2 | p | DHO | be appointed with a post-secondary qualification (viša stručna sprema) | at least five years of work experience in social protection; at least three years of experience in managing work; by way of exception from st. 1 | experience_years_min=5; experience_managing_years_min=3 | | čl. 120 st. 1
+121.1 | o | HOME | have an expert council (stručno vijeće)
+121.2 | d | expert council of the home (stručno vijeće) | consists of all expert social protection workers
+121.3 | c | expert council of the home (stručno vijeće) | takes part in setting the plan and programme of work of the home, follows its fulfilment, discusses and decides on expert questions of work, encourages and promotes expert work, and does other expert work set by law, the founding act and the statute | the text prints 'člana i programa rada', read as 'plana'
+122.1 | o | HOME | have a statute that regulates its organisation, bodies, their competence and manner of deciding and other questions of importance for its activity and business
+122.2 | c | &GBH | adopts the statute of the home | consent of the founder
+123.1 | o | HOME | keep records and documents on the beneficiary, the kinds of services and other questions of importance for its work in the prescribed manner, and deliver a report on it to the Ministry and the founder | | | | čl. 231 st. 1
+123.2 | c | MIN | issues the regulation on keeping records and documents and on the manner and time limits for delivering the reports of st. 1 | | | | čl. 123 st. 1
+124.1 | p | municipality, religious community, humanitarian organisation, company, association and other domestic and foreign legal person | perform the care outside one's own family of čl. 77 without founding a home | for at most 20 beneficiaries; under the conditions and in the manner of this Law and the Minister's regulation | users_max=20 | | čl. 77
+124.2 | c | MRY | gives the approval for the care of st. 1 | | | | čl. 124 st. 1
+125 | d | CARE | is an institution founded to give all or some of the services of čl. 59 | | | | čl. 59
+126 | p | &FOU | found a centre for help and care
+127.1 | p | &FOU | found a centre for help and care | the conditions on premises, equipment, expert and other workers and the other conditions set by law are met; &PAS
+127.2 | c | MIN | lays down the conditions on premises, equipment and expert and other workers of the centre for help and care
+128.1 | c | MRY | establishes by decision that the prescribed conditions on premises, equipment and expert and other workers for founding a centre for help and care are met
+128.2 | o | MRY | issue the decision of st. 1 within 30 days of the submission of the request | | deadline_days=30; deadline_from=submission of the request | | čl. 128 st. 1
+128.3 | x | party | appeal against the decision of st. 1 | &PAS | | Protiv rješenja...žalba | čl. 128 st. 1
+128.3 | p | party | start an administrative dispute against the decision of st. 1 | &PAS | | ali se može...spor. | čl. 128 st. 1
+128.4 | p | CARE | begin work | after obtaining the final decision of st. 1; after entry in the court register and the register of social protection institutions | | | čl. 128 st. 1; čl. 231 st. 1
+129.1 | c | &DCA | manages and directs the centre for help and care
+129.2 | c | FND | appoints, on the basis of a public competition, a citizen of BiH as director of a centre for help and care founded by the canton or a municipality
+129.3 | o | FND | determine the powers of the director of the centre for help and care by the founding act and the statute | &PAS
+130.1 | o | CARE | have a statute that regulates its organisation, bodies, their competence and manner of deciding and other questions of importance for its activity and business
+130.2 | c | &DCA | adopts the statute of the centre for help and care | consent of the founder
+131.1 | o | CARE | keep records and documents on the beneficiary, the kinds of services and other questions of importance for its work in the prescribed manner, and deliver reports on it to the Ministry and the founder | | | | čl. 231 st. 1
+131.2 | c | MIN | issues the regulation on keeping records and documents and on the manner and time limits for delivering the reports of st. 1 | | | | čl. 131 st. 1
+132.1 | p | municipality, religious community, company, association and other domestic and foreign legal and natural person | provide the care of a centre for help and care without founding one | for at most 30 beneficiaries; under the conditions and in the manner of this Law and the Minister's regulation; the text cites čl. 122, which is on the statute of the home (the services are in čl. 125) | users_max=30 | | čl. 122; čl. 125
+132.2 | c | MRY | gives the approval for the care of st. 1 | | | | čl. 132 st. 1
+133.1 | d | foster care (udomiteljstvo) | is a form of care outside one's own family that secures a child or adult placement and care in a family setting
+133.2 | p | person of the federal law on foster care | obtain the right to placement in a foster family | in the manner and under the conditions of the federal law on foster care | | | &FOS
+133.3 | d | foster care (udomiteljstvo) | its closer conditions of use, concept and kinds, conditions of performance and other questions are laid down in the federal law on foster care | | | | &FOS
+142 | d | independent performance of social protection (samostalno obavljanje socijalne skrbi kao profesionalne djelatnosti) | covers counselling work (savjetovalište) and giving help and care
+*143.1 | p | natural person | do the work of čl. 142 | has the suitable professional qualification; has legal capacity; has the health fitness for the activity; is not in an employment relationship; has suitable premises and equipment | | | čl. 142
+143.2 | x | natural person | do the work of čl. 142 | investigative or criminal proceedings are pending against them, or they have been finally convicted of a criminal offence against life and limb, the freedom and rights of man and citizen, personal dignity and morals, marriage, family and youth, or property, or of a criminal offence against the canton | | | čl. 142
+144.1 | o | natural person | submit the request for doing the work of čl. 142 to the Ministry | &PAS | | Zahtjev za...socijalne skrbi, | čl. 142
+144.1 | c | MRY | issues by decision the approval to begin work | establishes that the conditions for work of this Law and the implementing regulations are met | | koje rješenjem...propisima.
+144.2 | d | LAW | st. 1 applies where the scope of work is extended | | | | čl. 144 st. 1
+145.1 | o | IND | inform the centre for social work in whose area they act of the beginning, manner and scope of their work | | | | čl. 233
+145.2 | o | IND | show in their name the first name and surname, the address of the holder of the activity and the mark of the activity | | | | čl. 145 st. 1; čl. 233
+146.1 | o | MRY | keep records of the natural persons who independently perform the professional activity of čl. 142 and whose work it approved | | | | čl. 142
+146.2 | c | MIN | lays down the content and manner of keeping the records of st. 1 | | | | čl. 146 st. 1
+147.1 | p | worker with a higher professional qualification of social orientation | do expert work in a counselling office (savjetovalište) | at least three years of work experience in the same or similar work | experience_years_min=3
+147.2 | p | several persons who meet the conditions of st. 1 | found a joint counselling office | | | | čl. 147 st. 1
+148 | p | natural person with at least a secondary qualification | do the work of help and care | | | Poslove pomoći...stručnu spremu
+148 | p | natural person with at least a secondary qualification | employ up to three workers | does the work of help and care | workers_max=3 | a može...djelatnika.
+149 | o | IND | give services in line with the decision of the centre for social work | | | #1 | čl. 233
+149 | o | IND | apply the methods of expert work, respect the beneficiary's personality, dignity and the inviolability of personal and family life, and keep professional secrecy | in the work of čl. 142 | | #2 | čl. 142; čl. 233
+149 | o | IND | keep records of the services given | | | #3 | čl. 233
+149 | o | IND | give data on their work at the request of the Ministry | | | #4 | čl. 233
+150 | d | &APP | ends by deregistration (odjava) | | | #1
+150 | d | &APP | ends by force of law | | | #2 | čl. 151 st. 1
+150 | d | &APP | ends by decision of the Ministry | | | #3 | čl. 152
+151.1 | d | &APP | ends by force of law if the person who has it dies | | | #1
+151.1 | d | &APP | ends by force of law if the person loses legal capacity in full or in part | | | #2
+151.1 | d | &APP | ends by force of law if the person enters an employment relationship with full working time | | | #3 | čl. 143 st. 1
+151.1 | d | &APP | ends by force of law if the person is convicted by a final court judgment of a criminal offence that is a bar to the independent performance of social protection, or of one committed in or in connection with that activity | | | #4 | čl. 143 st. 2
+151.1 | d | &APP | ends by force of law if the person loses the general or special health fitness for the work | | | #5
+151.1 | d | &APP | ends by force of law if the person has not paid due compulsory contributions laid down by special laws for more than three months | | arrears_months_over=3 | #6
+151.2 | c | MRY | establishes by decision the end of the approval | | | | čl. 151 st. 1
+152.1 | o | MRY | issue a decision ending the approval | the defects in the work found by inspection are not removed in the time set
+152.2 | p | MRY | issue a decision ending the approval | the person with the approval does not do the work in person, or uses the work of others contrary to the approval | | #1
+152.2 | p | MRY | issue a decision ending the approval | the person with the approval stops work without the permission of the Ministry | | #2
+152.2 | p | MRY | issue a decision ending the approval | the person, even after a warning of the inspecting body, does not act in line with čl. 149 | | #3 | čl. 149
+153.1 | p | IND | suspend business temporarily | because of illness, military duty or another justified reason
+153.2 | o | IND | inform the Ministry and the centre for social work in whose area the work is done of the temporary suspension | | | | čl. 153 st. 1; čl. 233
+154.1 | p | MRY | entrust a person independently performing social protection with the work of čl. 17 and 18 for the area of a particular centre for social work | | | Osobi koja...ovoga Zakona | čl. 17; čl. 18
+154.1 | p | CSW | entrust a person independently performing social protection with other work | in line with a special law | | a centar...zakonom.
+154.2 | o | MRY | conclude a contract with the person independently performing social protection for the work of st. 1 | | | | čl. 154 st. 1
+154.3 | p | MRY | authorise the centre for social work to conclude the contract of st. 2 | | | | čl. 154 st. 2
+155.1 | p | IND | obtain income directly by charging the beneficiary | | | #1
+155.1 | p | IND | obtain income on the basis of a contract with the Ministry or the centre for social work | | | #2 | čl. 154 st. 2
+155.1 | p | IND | obtain income from endowments, foundations and gifts | | | #3
+155.2 | c | MRY | sets the price of services for the contracted work of st. 1 | the text cites 'točka 2.', the second of three bullets | | | čl. 155 st. 1
+156 | d | INST and persons independently performing social protection work | are made equal with households as to the conditions of use of communal services and electricity | in the premises in which they perform the activity
+157.1 | p | persons with disability | have associations of persons with disability (invalidske udruge) founded | to secure a suitable level of protection, conditions of life the same as or close to those of a healthy person, and to meet specific needs; &PAS
+157.2 | d | &ASS | are founded for the area of one municipality, several municipalities or the canton | | | Invalidske udruge osnivaju...Županije
+157.2 | p | &ASS | join in unions of associations at cantonal and federal level | | | a mogu...nivou.
+158 | o | &ASS | be founded as citizens' associations in line with this Law, the federal law and the law on associations of citizens | | | | čl. 157; &FED; Zakon o udruženjima građana
+159 | o | administrative bodies and social protection institutions authorised to implement social protection regulations | cooperate with associations of persons with disability in setting the policy and the funds for social protection programmes
+160 | o | CSW | apply the law on administrative procedure in deciding on rights from social protection within its competence | a law does not set otherwise; &PAS | | | &ZUP; čl. 13
+161 | c | CSW | decides at first instance on all rights from social protection under this Law | it is the centre of the municipality | | | čl. 100 st. 1
+162 | o | CSW and the other person that determines and secures the rights | settle their mutual rights, duties and responsibility by contract | the centre decides on rights that a person other than its founder determines and secures; prior consent of the founder of the centre
+163.1 | c | CSW | has territorial jurisdiction to decide on rights from social protection | it is founded in the area where the party has residence (prebivalište)
+163.2 | d | territorial jurisdiction of the centre for social work (mjesna nadležnost) | is determined by the party's place of habitual stay (uobičajeno boravište) | the party has no established residence in the canton
+163.3 | c | CSW | conducts the procedure for rights from social protection | the party has no place of habitual stay; the centre is founded for the area where the party has temporary residence or is found
+164.1 | d | territorial jurisdiction of the centre for social work (mjesna nadležnost) | does not change by placing a person outside their own family
+164.2 | o | CSW | continue the procedure where the circumstances on which jurisdiction was determined have changed | it is the centre competent in view of the changed circumstances
+165.1 | d | territorial jurisdiction of the centre for social work (mjesna nadležnost) | is determined by the residence or stay of the parents | for a child: the paragraph does not say so, the ones after it do
+165.2 | d | territorial jurisdiction of the centre for social work (mjesna nadležnost) | is determined for a child by the residence or stay of the parent with whom the child is placed by a decision of the centre for social work or a court | the parents live apart
+165.3 | c | CSW | has territorial jurisdiction by the residence or stay of the parent with whom the child lives | until the decision of st. 2 | | | čl. 165 st. 2
+165.4 | c | CSW | has territorial jurisdiction for the child by the residence or stay of the parent who alone or to a greater extent carries out the other contents of parental care | the parents living apart have been deprived of the right to keep and bring up the child, or the child is entrusted to another person or a social protection home
+165.5 | d | territorial jurisdiction of the centre for social work (mjesna nadležnost) | does not change for the child where the parents are deprived of parental rights | except in the case of adoption
+166.1 | c | CSW | has territorial jurisdiction to decide on social protection of a person who because of natural disasters or similar reasons is outside their place of residence | the person is found in its area; until the conditions for their return are met
+166.2 | c | CSW | has territorial jurisdiction also for a child found without supervision of parents or other adults outside its place of residence, and for other persons who cannot care for themselves found outside their residence | it is the centre of st. 1 | | | čl. 166 st. 1; čl. 88 st. 1
+167.1 | o | CSW | notify the Ministry that it cannot act | because of the exemption (izuzeće) of expert workers or the director | | Ako nadležni...socijalne skrbi,
+167.1 | o | MRY | order that another centre for social work acts in the case | the competent centre cannot act because of exemption | | koje će...skrb.
+167.2 | c | MRY | decides on the exemption of the director of the centre for social work, and on a simultaneous exemption of the director and expert workers in the same procedure
+168.1 | c | MRY | decides on a conflict of territorial jurisdiction between centres for social work
+168.2 | o | CSW | carry out the procedural actions that cannot be delayed | a conflict of territorial jurisdiction has arisen; it began the procedure
+169.1 | p | party, their spouse, adult child, parent, guardian or foster parent | open the procedure for rights from social protection by a request
+169.2 | o | CSW | open the procedure ex officio | establishes or learns that, given the facts, the procedure for recognising a right must be opened to protect the party
+169.3 | o | CSW | take into account notices of other family members and society and warnings of state and other bodies | when opening the procedure ex officio
+170.1 | o | CSW | make a plan, set the purpose to be achieved by it, and take certain actions so that the person in an unfavourable state is enabled to care for themselves and their family members | during the procedure for rights from social protection
+170.2 | o | CSW | cooperate with the person who asked for help and the members of their family | when adopting the plan | | | čl. 170 st. 1
+170.3 | o | CSW | take into account also relations in the family, seeking to strengthen and develop them in a positive sense | when choosing the right from social protection
+171.1 | o | CSW | ask for the finding and opinion of the assessment body (tijelo vještačenja) | the procedure requires assessing working ability, permanent or temporary changes in health, or the kind and degree of bodily and mental damage | | | čl. 31
+171.2 | o | MRY | obtain the finding and opinion of the second-instance assessment body before deciding on the appeal | the appeal contests the first-instance decision in connection with the finding and opinion of the first-instance assessment body
+171.3 | c | MIN | founds the assessment body of st. 1 and 2 | čl. 31 st. 1, as rewritten by 6/23, has the Ministry found the expert commissions | | | čl. 171 st. 1; čl. 171 st. 2; čl. 31 (st. 1)
+171.4 | c | MIN | lays down the composition and manner of work of the assessment body, the content of the medical documents needed, the content of the finding and opinion and the forms | consent of the minister of health | | | čl. 171 st. 3
+171.5 | o | CSW | decide on the basis of the finding and opinion of other assessment bodies | the assessment bodies of health, pension and disability insurance, education or other competent ones under special regulations have already established the working ability, changes in health or damage; &PAS
+172.1 | o | CSW | take into account the party's health and bodily abilities, obtain the needed documents directly where necessary, take the party's statement or hold the oral hearing in the party's home, and otherwise make their participation easier | in the examination procedure (ispitni postupak); &PAS
+172.2 | o | CSW | cooperate with other centres and deliver data on family circumstances and rights exercised by the single person or family members and on other essential facts and circumstances | the nature of the case requires it
+173.1 | d | procedure for rights from social protection (postupak za ostvarivanje prava) | is urgent
+173.2 | o | CSW | issue the decision on the request and deliver it to the party within 15 days | no special examination procedure is needed | deadline_days=15 | Centar za...15 dana.
+173.2 | o | CSW | issue the decision within one month of receiving an orderly request or of opening the procedure ex officio | a special examination procedure must be conducted | deadline_months=1; deadline_from=receipt of an orderly request or opening of the procedure ex officio | Ako je...dužnosti.
+174.1 | p | CSW | issue a decision orally and order its enforcement without delay | in extremely urgent cases, such as measures to remove an immediate danger to life and health, to meet the basic needs of life of a single person or family, or to secure public peace and security
+174.2 | o | CSW | issue the oral decision in writing within 8 days of the submission of the request | the case of st. 1; &PAS | deadline_days=8; deadline_from=submission of the request | | čl. 174 st. 1
+174a.1 | o | second-instance authority (revising authority) | review (revizija) every first-instance decision that recognises a right under this Law | except the right to one-off aid; &PAS
+174a.2 | c | MRY or the body of local self-government | carries out the review ex officio | each for the rights it finances under this Law
+174a.3 | o | second-instance authority (revising authority) | decide on the review and the appeal by the same decision | an appeal has been lodged against the first-instance decision; &PAS
+174a.4 | o | first-instance authority | deliver the decision with the case file to the body competent for the review within eight days of the end of the time limit for appeal | no appeal has been lodged against the decision of st. 1 | deadline_days=8; deadline_from=end of the time limit for appeal | | čl. 174a st. 1
+174a.5 | d | review of first-instance decisions (revizija) | delays the enforcement of the decision | | | | čl. 180 st. 3
+174a.6 | p | second-instance authority (revising authority) | give consent to the first-instance decision, or change, annul or repeal it | in the review procedure
+174a.7 | o | second-instance authority (revising authority) | annul or repeal the first-instance decision and return the case for a new procedure, or decide the matter itself | finds that the facts were established incompletely or wrongly, that rules of procedure that would affect the decision were disregarded, that the evidence was wrongly assessed, that a wrong conclusion on the facts was drawn, or that the regulation was wrongly applied
+174a.8 | o | first-instance authority | issue a new decision | its decision was annulled or repealed in the review and the case returned for a new procedure
+174a.9 | p | party | appeal against the decision of st. 8 | &PAS | | Protiv rješenja...žalba | čl. 174a st. 8
+174a.9 | p | second-instance authority (revising authority) | conduct the review procedure for the decision of st. 8 | &PAS | | Protiv rješenja...može se … voditi revizijski postupak | čl. 174a st. 8
+175 | o | CSW | bear the costs of the procedure for rights from social protection whose funds are secured in the cantonal budget | it is the competent centre
+176.1 | c | CSW | enforces its own decisions issued on the basis of this Law | | | | čl. 100 st. 1
+176.2 | p | CSW | delay the enforcement of a decision on placement until a free place is secured | &PAS
+177 | o | HOME | set the order of admission of beneficiaries in its statute | &PAS
+178 | o | CSW | re-examine from time to time, at least once a year, the facts and circumstances that were decisive for the decision on social protection, and issue a new decision where changed circumstances require it | | times_per_year_min=1
+179.1 | c | CSW | decides at first instance in the field of family-law and criminal-law protection and in other fields | on the basis of a special law | | | čl. 100 st. 1
+179.2 | o | CSW | apply čl. 163 to 175 of this Law and the law on administrative procedure in the procedure of st. 1 | a law does not set otherwise | | | čl. 179 st. 1; čl. 163-175; &ZUP
+180.1 | c | MRY | decides on the appeal against a decision of the centre for social work
+180.2 | c | MRY | decides on the appeal against a decision of the municipal administrative body | | | | čl. 239 st. 2
+180.3 | d | appeal (žalba) | delays the enforcement of the first-instance decision | a law does not set otherwise
+181.1 | d | expert work in the centre for social work (stručni poslovi) | is done by a social worker, a lawyer and a psychologist with a passed professional exam
+181.2 | d | expert work in the centre for social work (stručni poslovi) | is done also by other expert workers of suitable orientation and level of qualification | according to the activities of the centre
+181.3 | o | EXP | have an identity card that proves their official capacity, identity and powers | they work in the centre for social work
+181.4 | c | MIN | lays down the content and form of the card of st. 3 | | | | čl. 181 st. 3
+182.1 | d | expert work in the home (stručni poslovi) | is done by a social worker, psychologist, defectologist, pedagogue, nurse, physiotherapist, occupational therapist and educator with a post-secondary or higher qualification and a passed professional exam
+182.2 | d | expert work in the home (stručni poslovi) | is done also by other expert workers of suitable orientation and qualification | according to the activities of the home
+183.1 | o | EXP | work in line with the rules of the profession and respect the beneficiary's personality, dignity and the inviolability of their personal and family life
+183.2 | o | EXP | keep as a professional secret everything they learn about the beneficiary's personal and family life
+183.3 | o | other workers of social protection institutions | keep professional secrecy
+183.4 | d | breach of professional secrecy (povreda čuvanja profesionalne tajne) | is a serious breach of duties from the employment relationship
+184.1 | o | EXP | complete an internship (vježbenički staž) after finishing education
+184.2 | d | internship (vježbenički staž) | is work under the supervision of an expert leader (mentor) by which the expert worker is trained for independent work
+184.3 | d | internship (vježbenički staž) | is completed in social help institutions (ustanove socijalne pomoći)
+184.4 | p | trainee (vježbenik) | complete a part of the internship also in state bodies, legal persons of health, upbringing, education and justice and other legal persons that do social protection work | &PAS
+185.1 | d | internship (vježbenički staž) | lasts 12 months for workers with a higher or post-secondary qualification | | internship_months=12 | Vježbenički staž...12 mjeseci
+185.1 | d | internship (vježbenički staž) | lasts 6 months for workers with a secondary qualification | | internship_months=6 | a za djelatnike...6 mjeseci.
+185.2 | p | trainee (vježbenik) | have the internship extended beyond the time of st. 1 | for health or other especially justified reasons; &PAS | | | čl. 185 st. 1
+186.1 | p | EXP | take the professional exam before the examination commission of the Ministry | after a year of completed internship | internship_years_min=1 | | čl. 185 st. 1
+186.2 | p | trainee (vježbenik) | stay in the capacity of trainee until the end of the time of st. 1 | passes the professional exam before that time ends | | | čl. 186 st. 1
+186.3 | c | examination commission of the Ministry (ispitno povjerenstvo) | issues the certificate of the passed professional exam | the exam was passed before it
+187 | c | MIN | lays down the content and manner of carrying out the internship | | | #1
+187 | c | MIN | lays down the conditions for social protection institutions in which a trainee completes the internship | | | #2
+187 | c | MIN | lays down the conditions for the expert leader (mentor) | | | #3
+187 | c | MIN | lays down the content and manner of taking the professional exam | | | #4
+187 | c | MIN | lays down the content and appearance of the certificate of the passed professional exam | | | #5
+188.1 | o | INST | conclude the employment contract with a trainee for a fixed time | &PAS
+188.2 | p | trainee (vježbenik) | complete the internship also as volunteering | &PAS
+188.3 | o | INST | accept expert workers for internship by the criteria set by the Minister | | | | čl. 232 st. 1
+188.4 | p | EXP | take the professional exam | completed the internship with a legal or natural person that does social protection work
+189 | p | INST | employ an expert worker without the duty to take the professional exam, or with the duty to take a special part of it | the worker passed a professional exam at the suitable qualification in another activity; the Minister decides on it; &PAS
+190.1 | d | LAW | its provisions on internship do not apply to an expert worker whose work experience in the suitable profession on entering employment is longer than the time set for the internship | | | Na stručnog...vježbenički staž, | čl. 185 st. 1
+190.1 | o | EXP | pass the professional exam within a year of entering employment | on entering employment in a social protection institution has work experience in the suitable profession longer than the time set for the internship | deadline_years=1; deadline_from=entry into employment | ali mora...ispit.
+190.2 | o | MIN | release from the duty to take the professional exam an expert worker with the scientific title of master or doctor of science, a passed bar exam or the exam of a civil servant | the text names no body
+190.3 | p | MIN | release an expert worker from the duty to take the professional exam | at least 10 years of work experience in the suitable profession; a special law does not set otherwise | experience_years_min=10
+191.1 | p | EXP | receive professional training to maintain and improve the activity | | | | čl. 232 st. 1
+191.1 | o | EXP | take professional training to maintain and improve the activity
+191.2 | x | EXP | take the professional training of st. 1 without the approval of the Ministry | except for a postgraduate scientific or professional study; &PAS | | | čl. 191 st. 1
+192.1 | o | INST | assess the work of the expert workers of čl. 181 and 182 | &PAS | | | čl. 181; čl. 182
+192.2 | p | EXP | advance in the profession and obtain the position titles of mentor and adviser (savjetnik) | | | | čl. 192 st. 1
+192.3 | o | INST (director; ravnatelj) | give the assessment of st. 1 every year by 30 November at the latest for the preceding 12 months | | deadline_date=30 November; times_per_year=1 | | čl. 192 st. 1
+*192.4 | o | INST (director; ravnatelj) | base the assessment on success in carrying out public powers and other expert work, professional training, participation in an expert meeting with a written contribution, and publication of expert papers | &PAS
+192.5 | d | assessment of the work of expert workers (ocjena) | is 'not satisfactory', 'satisfactory', 'successful' or 'especially successful' | | | Ocjene su...uspješan".
+192.5 | o | INST (director; ravnatelj) | issue a decision on the assessment | | | O ocjeni...donosi rješenje
+192.5 | p | EXP | object to the expert council of the institution against the decision on the assessment within 15 days | the text counts the days from the receipt of the objection ('primitka prigovora') | deadline_days=15 | stručni djalatnik...prigovora.
+192.6 | p | MIN | promote an expert worker to the title of mentor | on the proposal of the director; at least 6 years of work experience in social protection; assessed 'successful' or 'especially successful' for 3 years in a row | experience_years_min=6; count_consecutive_assessments_min=3
+192.7 | p | MIN | promote an expert worker to the title of adviser | on the proposal of the director; at least 3 years, in which time assessed 'especially successful' | experience_years_min=3
+193.1 | o | INST | carry out internal supervision of the work of their organisational units and workers | | | | čl. 232 st. 1
+193.2 | o | INST | carry out the internal supervision in the manner laid down in the general act of the institution | &PAS
+194 | c | MUN and MRY | carry out administrative supervision of the work of the centre for social work
+195 | p | &SUP | suspend the enforcement of the statute or another general act of the centre for social work | &ADS | | #1
+195 | p | &SUP | annul, repeal or change a decision of the centre for social work | &ADS | | #2
+195 | p | &SUP | discuss the state of the centre for social work and set measures the centre must take to do the work of social protection | &ADS | | #3
+195 | p | &SUP | propose to the director measures to improve the purposefulness, efficiency, economy and timeliness of the centre's activity and to remove other defects | &ADS | | #4
+195 | p | &SUP | issue a decision directly or take a measure needed to carry out a law or other regulation or to protect the beneficiary | &ADS; the competent centre failed to do so in time | | #5
+195 | p | &SUP | open the procedure to establish the responsibility of workers of the centre, of its director, of the head of a branch and of the leaders of other units, and the procedure for their dismissal | &ADS | | #6
+195 | p | &SUP | report to the competent body for establishing the criminal or misdemeanour responsibility of a worker of the centre | &ADS | | #7
+196.1 | o | supervision commission or civil servant who carried out the administrative supervision | write within 15 days a report with the state established, the measures to be taken in a set time to remove defects, a proposal to report a criminal offence or misdemeanour, a proposal to open the procedure on the responsibility of the director or another worker, and proposals for other measures | | deadline_days=15 | | čl. 231 st. 1
+196.2 | o | supervision commission or civil servant who carried out the administrative supervision | deliver the report on the administrative supervision to the centre for social work and the founder within 20 days of the supervision | &PAS | deadline_days=20; deadline_from=day of the supervision
+197.1 | c | MRY | carries out inspection of the application and carrying out of laws and other regulations and of general and individual acts in social protection, and supervision of the expert work of the home, the centre for help and care and other legal and natural persons that do social protection work
+197.2 | c | health and sanitary inspection (zdravstvena i sanitarna inspekcija) | carries out health and sanitary inspection of the work of the home in the part on health care and food of the beneficiaries
+198 | c | inspectors, senior inspectors and other civil servants of the Ministry authorised to inspect | carry out the inspection
+199.1 | o | INS | meet the conditions of appointment, besides those the law sets for entry to the civil service: higher professional qualification; passed professional exam; at least five years of work experience after passing the state professional exam | | experience_years_min=5
+199.2 | o | senior inspector (viši inspektor) | meet the conditions of appointment, besides those the law sets for entry to the civil service: higher professional qualification; passed state professional exam; at least ten years of work experience after passing it | | experience_years_min=10
+199.3 | c | MIN | appoints the inspectors
+200.1 | o | INS | have an identity card that proves their official capacity, identity and powers
+200.2 | c | MIN | lays down the content and form of the inspector's card
+201.1 | p | INS | enter at any time, without prior notice and without the permission of the director or another responsible person, the premises of a social protection institution and of another legal or natural person that does social protection work | carries out the inspection
+201.2 | o | INS | inform the director or another responsible person of entering the social protection institution | | | | čl. 201 st. 1
+202.1 | p | INS | inspect buildings and other business premises, documents, business books and registers, hear beneficiaries, workers and other persons, inspect documents that show the identity of persons, and carry out other actions provided by law | during the inspection
+202.2 | o | director or other responsible person of the legal person | secure the inspector the undisturbed performance of the inspection and put at their disposal all means and the needed documents | | | | čl. 231 st. 1
+203.1 | o | INS | draw up a record of the inspection carried out, the state established and the measures and actions taken or ordered
+203.2 | p | INS | order by decision the removal of the defects and irregularities found in a set time | in the inspection | | #1
+203.2 | p | INS | report to the competent state body because of a criminal offence, or impose the misdemeanour penalty set by law or another regulation | in the inspection; the paragraph lists it among the measures ordered by decision | | #2
+203.2 | p | INS | order by decision the further professional training of a worker and a later check of their competence before an examination commission | finds that the worker lacks expertise | | #3
+203.3 | o | INS | set in the decision that orders a measure or action also the time for carrying it out | &PAS
+203.4 | o | INS | issue an oral decision and order its enforcement at once | there is an immediate danger to the health or life of people | | U slučaju...izvršenje.
+203.4 | o | INS | enter the oral decision in the record | &PAS | | Usmeno se...zapisnik.
+204.1 | p | party | appeal to the Minister against the decision of čl. 203 within eight days of its delivery | &PAS | deadline_days=8; deadline_from=delivery of the decision | | čl. 203
+204.2 | d | appeal against the inspector's decision (žalba) | does not delay the enforcement of the decision | | | | čl. 204 st. 1
+205 | o | INS | forbid a home, a centre for help and care or another legal or natural person that performs social protection to carry out measures and actions contrary to the law and implementing regulations | the provision calls it a right and a duty | | #1
+205 | o | INS | submit a request to open misdemeanour proceedings | judges that a law or other regulation on social protection was broken and that the breach entails misdemeanour liability of a natural, legal or responsible person; the provision calls it a right and a duty | | #2
+205 | o | INS | report to the competent prosecutor's office | judges that a law or other regulation on social protection was broken and that the breach entails criminal liability; the provision calls it a right and a duty | | #3
+206.1 | o | INS | submit to the Minister a report on their work, on problems seen in securing social protection with the persons they supervise, and proposals of measures to improve protection
+206.2 | o | INS | inform the Minister in writing without delay | finds that a home, a centre for help and care or another person that does social protection work does not meet the prescribed conditions for work, grossly acts contrary to a law or other regulation, or seriously endangers the rights of beneficiaries
+206.3 | o | INS | inform the Minister in writing without delay | finds that a home, a centre for help and care or another person that does social protection work did not remove in time the defects as ordered by the decision of čl. 203 | | | čl. 203
+207.1 | p | MIN | forbid by decision the work of a home, a centre for help and care or another legal or natural person that does social protection work | on the basis of the inspector's report of čl. 206; the person did not obtain the approval of čl. 115 and 116, or no longer meets the conditions of this Law on premises, equipment and expert workers | | #1 | čl. 206; čl. 115; čl. 116
+207.1 | p | MIN | decide on other measures for which they are authorised by this Law and other regulations | on the basis of the inspector's report of čl. 206 | | #2 | čl. 206
+207.2 | x | party | appeal against the decision of st. 1 | &PAS | | Protiv rješenja...žalba | čl. 207 st. 1
+207.2 | p | party | start an administrative dispute against the decision of st. 1 | &PAS | | ali se može...spor. | čl. 207 st. 1
+208.1 | d | home for adults and its branch | are classified by the kind, extent and quality of the services, the number and expertise of workers, and the number, size, purpose and quality of premises, devices and equipment
+208.2 | c | MIN | adopts the criteria for classifying the home of st. 1 | | | | čl. 208 st. 1
+209.1 | c | MRY | issues the decision on classifying the home and its branch | on the proposal of an expert commission appointed by the Minister | | | čl. 208
+209.2 | x | party | appeal against the decision of st. 1 | &PAS | | Protiv rješenja...žalba | čl. 209 st. 1
+209.2 | p | party | start an administrative dispute against the decision of st. 1 | &PAS | | ali se može...spor. | čl. 209 st. 1
+210 | c | MRY | sets the price of services of a home founded by the canton | according to the kind of placement, the services given and the category of the home
+211 | c | owner or founder of the home | sets the price of services of care outside one's own family in a home whose founder is not the canton
+212 | x | owner or founder of the home | charge for care outside one's own family, for a beneficiary placed by a decision of the centre for social work in a home whose founder is not the canton, more than the price of čl. 210 | &PAS | | | čl. 210; čl. 89 st. 4
+213 | c | MIN | sets the price of each kind of service of help and care at home of čl. 59 | the funds for the purpose are secured from the state budget (državni proračun) | | | čl. 59
+214.1 | o | adult placed by a decision of the centre for social work | pay the price of placement with all their income and money
+214.2 | p | adult placed by a decision of the centre for social work | keep the difference between their income, with the adjudicated amount of maintenance, and the price of placement | the income is higher than the price of placement | | | čl. 214 st. 1
+214.3 | o | adult placed by a decision of the centre for social work | dispose of their property in order to pay the price of placement | their income and money are not enough; the property does not serve the members of their family for basic housing and other basic needs of life | | | čl. 214 st. 1; čl. 221 st. 1
+214.4 | o | CSW | bear the difference between the price of placement and the beneficiary's means | the means of the beneficiary of st. 1 and 3 are not enough | | | čl. 214 st. 1; čl. 214 st. 3
+214.5 | o | CSW | reduce the income by the beneficiary's duty to maintain a family member and by the amount intended for the personal needs of a beneficiary in permanent placement | when determining the income of st. 1 and 3; &PAS | | | čl. 214 st. 1; čl. 214 st. 3; čl. 97
+214.6 | d | contract on placement (ugovor o smještaju) | sets, between the beneficiary and a home whose founder is not the canton, the manner of paying for adults not placed by a decision of the centre for social work | | | | čl. 89 st. 3
+215.1 | o | persons bound to give maintenance (obveznici uzdržavanja) | set the amount of the maintenance contribution by an agreement among themselves and with the centre for social work | the amount of the contribution of čl. 214 st. 2 has not been determined under the regulations on family relations | | | čl. 214 st. 2
+215.2 | o | CSW | open court proceedings for compensation of the costs on the basis of the regulations on family relations | the persons bound to give maintenance do not agree, or one does not keep to the agreement or fulfil the adjudicated obligation | | | čl. 215 st. 1
+216 | d | person bound to maintain an adult unfit for work | need not share in the price of placement | their income or that of their family is lower than 150% of the income for a single person or family determined in čl. 20 st. 2 and 3; by way of exception from čl. 215 | income_percent_of_aid_under=150 | | čl. 215; čl. 20 (st. 2); čl. 20 (st. 3)
+217.1 | o | child in permanent placement | share in paying the price of placement up to 65% of its regular monthly income | has regular monthly income | percent_of_income_max=65
+217.2 | d | child in permanent placement | does not share in paying for permanent placement with its property
+218.1 | o | parents of a child in permanent placement | pay or share in paying the price of placement in the amount of the maintenance contribution adjudicated under the regulations on family relations
+218.2 | o | parents or other persons bound to maintain the child, and the centre for social work | set the payment or share in the price of placement by agreement | the amount of the contribution has not been determined under the regulations on family relations | | Ako iznos...cijene smještaja
+218.2 | o | CSW | open court proceedings to determine the maintenance contribution | the persons do not agree | | a ako se o tome...uzdržavanje.
+219 | c | MIN | lays down the share and manner of payment of the beneficiary and other persons bound to give maintenance in the price of care outside one's own family
+220 | o | BEN | compensate the damage | obtained a benefit by a decision of the centre for social work; on the basis of untrue or inaccurate data that they knew or had to know to be such, or in another unlawful way, obtained a benefit to which they had no right or in a greater extent than due | | #1 | čl. 235
+220 | o | BEN | compensate the damage | obtained a benefit by a decision of the centre for social work; obtained it because they did not report a change that affects the loss or extent of the right, which they knew or had to know | | #2 | čl. 37 (st. 1)
+221.1 | p | &CoM | recover the amounts paid as maintenance aid and for permanent placement | the beneficiary disposes of their property
+221.2 | p | &CoM | recover the amounts paid from the heirs of the beneficiary of st. 1 | the beneficiary has died | | | čl. 221 st. 1
+221.3 | x | &CoM | sue for recovery of the amount of st. 2 | the recovery would leave the heirs and members of the beneficiary's family without the property or income needed for basic housing and other basic needs of life | | | čl. 221 st. 2
+222 | d | claim for damages of čl. 220 and 221 (tražbina) | covers only claims that are due, in their total sum | | | Tražbina s...svoti. | čl. 220; čl. 221
+222 | o | &CoM | calculate the sum from the day it is due by the tables of actuarial mathematics | &PAS | | Ta se svota...matematike
+222 | c | MRY | determines the tables of actuarial mathematics | | | tablicama aktuarske matematike koju...skrbi.
+223.1 | d | limitation of the claim (zastara tražbine) | occurs by the end of the general limitation period of the law on obligations | | | | Zakon o obveznim odnosima
+223.2 | d | limitation of the claim (zastara tražbine) | begins, in the cases of čl. 220, on the day the decision became final that established that the right was recognised on untrue or inaccurate data, in another unlawful way, or because a change was not reported | | | #1 | čl. 220
+223.2 | d | limitation of the claim (zastara tražbine) | begins, in the cases of čl. 221 st. 1, when a final decision establishes that by disposing of property the beneficiary obtained means sufficient for maintenance, for maintenance over a certain period, or for bearing the costs of permanent placement in full or in part | | | #2 | čl. 221 st. 1
+223.2 | d | limitation of the claim (zastara tražbine) | begins, in the cases of čl. 221 st. 2, on the day the probate proceedings are opened | | | #3 | čl. 221 st. 2
+224 | p | &CoM | have the claim noted in the land registers on real property owned by the beneficiary | on the basis of a decision on maintenance aid and permanent placement
+225 | o | CSW | deliver to the Ministry the data decisive for an action for damages | in connection with damages under čl. 220 to 224 | | | čl. 220-224
+226.1 | o | CSW | call on the beneficiary or their heirs, stating the evidence, to compensate the damage in a set time | it is established that damage has arisen
+226.2 | o | &CoM | open proceedings for damages through the public attorney (Državni pravobranitelj) | the damage is not compensated in the time set | | | čl. 226 st. 1
+227 | d | funds for social protection of the canton (sredstva za financiranje) | come from the budget of the Federation | | | #1 | čl. 228
+227 | d | funds for social protection of the canton (sredstva za financiranje) | come from the budget of the canton | | | #2 | čl. 229
+227 | d | funds for social protection of the canton (sredstva za financiranje) | come from the budget of the municipality | | | #3 | čl. 230
+227 | d | funds for social protection of the canton (sredstva za financiranje) | come from investments of the founders of social protection institutions | | | #4
+227 | d | funds for social protection of the canton (sredstva za financiranje) | come from the personal share of the beneficiary or the person bound by law to maintain them | | | #5
+227 | d | funds for social protection of the canton (sredstva za financiranje) | come from gifts, endowments and foundations | | | #6
+227 | d | funds for social protection of the canton (sredstva za financiranje) | come from other sources in line with the law and other regulations | | | #7
+228.1 | o | Federation of BiH | finance from its budget the social protection rights that cannot be financed from the budget of the canton or municipality | by agreement between the Government of the Federation and the Government of the canton; &PAS
+228.2 | o | Government of the Federation of BiH and GOV | set the manner of securing funds for the costs of protecting the persons of st. 1 as part of the agreement on social protection that they conclude | &PAS | | | čl. 228 st. 1
+229.1 | o | CAN | secure from its budget the funds for the regular activity of the institutions and organisations it founded, and the funds for direct social protection (maintenance aid, one-off aid, allowance for help and care, personal disability benefit) | the funds are not secured from other sources; &PAS
+229.2 | o | CAN | finance from its budget also the work of other social protection institutions through the set price of services for each beneficiary | under the conditions of this Law; &PAS
+230 | o | MUN | finance from its budget the regular activity of the institutions and organisations it founded, and other rights (counselling, help in overcoming special difficulties, help and care at home, training for independent life and work and other help, placement outside one's own family) | &PAS
+231.1 | x | LN | begin work before a decision of the competent body establishes that all prescribed conditions are met | | &F1 | #1 | čl. 102; čl. 116; čl. 128
+231.1 | x | LN | fail to keep in the prescribed manner records and documents on the beneficiary, kinds of services and other questions, or to deliver reports on it | | &F1 | #2 | čl. 111 st. 1; čl. 123 st. 1; čl. 131 st. 1
+231.1 | x | LN | deny information or data to the commission of administrative supervision or to the inspector, or prevent the inspection and other actions of supervision | | &F1 | #3 | čl. 201; čl. 202
+231.1 | x | LN | fail without ground to carry out a decision recognising a right of a beneficiary | | &F1 | #4 | čl. 16-92; čl. 160-178; čl. 214-219
+231.1 | x | LN | settle the care or placement of a beneficiary otherwise, temporarily or permanently, without a decision of the centre for social work | | &F1 | #5 | čl. 89
+231.1 | x | LN | charge the beneficiary or another person the costs of placement in a home | the Ministry bears the costs on the basis of a decision of the centre for social work | &F1 | #6 | čl. 219
+231.1 | x | LN | fail to take in the set time the measures proposed in the report on administrative supervision or the record of the inspection | the text cites 'članak 303. do 206.'; the Law has 243 articles, and the record of the inspection is in čl. 203 | &F1 | #7 | čl. 196; čl. 303; čl. 203-206
+231.2 | x | RP | commit the misdemeanour of st. 1 | the fine is printed in kuna: 6/23 changed st. 1 to KM and left this paragraph | fine_min_kuna=1000; fine_max_kuna=10000 | | čl. 231 st. 1
+231.3 | o | misdemeanour authority | impose the protective measure of seizure of material gain | a legal or natural person is punished for the misdemeanour of st. 1 'točka 6.', read as the sixth of its bullets (charging the costs of placement); &PAS | | | čl. 231 st. 1
+232.1 | x | legal person | fail to accept an expert worker for internship | | fine_min_km=500; fine_max_km=1000 | #1 | čl. 188
+232.1 | x | legal person | prevent a worker's professional training | | fine_min_km=500; fine_max_km=1000 | #2 | čl. 191
+232.1 | x | legal person | fail to carry out internal supervision | | fine_min_km=500; fine_max_km=1000 | #3 | čl. 193
+232.2 | x | RP | commit the misdemeanour of st. 1 | | fine_min_km=100; fine_max_km=300 | | čl. 232 st. 1
+233 | x | natural person | fail to inform the centre for social work of the beginning, manner and scope of their work, or to show in their name the first name and surname, the address of the holder and the mark of the activity | | &F3 | #1 | čl. 145
+233 | x | natural person | continue work after deregistering it or after the approval for social protection work has ceased to be valid | the text cites 'točka 1.' of čl. 150, read as its first bullet | &F3 | #2 | čl. 150; čl. 151; čl. 152
+233 | x | natural person | perform social protection contrary to čl. 149 | | &F3 | #3 | čl. 149
+233 | x | natural person | suspend business temporarily for unjustified reasons, or fail to notify the competent bodies of the temporary suspension | | &F3 | #4 | čl. 153
+235 | x | BEN | give untrue data on the basis of which they obtained a right under this Law | | fine_min_km=100; fine_max_km=300 | | čl. 36
+236 | p | beneficiary with rights obtained under earlier regulations and the HZ H-B decree on social protection (4/93) | keep those rights after this Law enters into force | until the centre for social work with territorial jurisdiction establishes whether they meet the conditions for a right of this Law | | Korisnicima prava...ovim Zakonom
+236 | o | CSW | establish whether the beneficiary meets the conditions for a right of this Law within three months of the entry of this Law into force | | deadline_months=3; deadline_from=entry of the Law into force | s tim da...ovoga Zakona.
+237 | o | CSW | finish by the earlier regulations the procedures begun before the application of this Law | the right is not settled more favourably for the beneficiary by this Law; &PAS; 6/23 has its own rule for procedures begun before it (its čl. 49)
+238 | o | public institutions that perform social protection | align their statute and other general acts with this Law within three months of the beginning of its application | | deadline_months=3; deadline_from=beginning of the application of the Law
+239.1 | o | MUN | found centres for social work in line with this Law within 6 months of its entry into force | the article was rewritten by 6/23, which does not say whether the time runs from the Law of 1998 or from 6/23 | deadline_months=6; deadline_from=entry of the Law into force | | čl. 98 st. 2
+239.2 | o | municipal services competent for social protection (općinske službe) | perform the activity of social protection | until centres for social work are founded in municipalities where they are not | | | čl. 239 st. 1; čl. 180 st. 2
+240.1 | o | MIN and MRY | issue the regulations of their competence provided for in this Law within three months | the text does not say from when the time runs | deadline_months=3
+240.2 | d | existing regulations (postojeći propisi) | apply until the regulations of st. 1 are issued | they are not contrary to this Law | | | čl. 240 st. 1
+241 | d | LAW | on its entry into force all earlier regulations on social protection whose matter this Law covers cease to be valid (the SRBiH law 39/84, the RBiH law 16/92 and 13/94, the HZ H-B decree 4/93) | | | | Zakon o socijalnoj zaštiti (SRBiH); Zakon o socijalnoj i dječijoj zaštiti (RBiH)
+242 | d | LAW | enters into force on the eighth day after publication in the official gazette of the canton | | days_after_publication=8 | Ovaj Zakon...Županije
+242 | d | LAW | applies from 1 June 1998 | | applies_from=1998-06-01 | a primjenjivat će...godine.
+243 | o | CAN | align this Law with the federal law at once after the federal law enters into force, at the latest within three months | &PAS | deadline_months=3; deadline_from=entry of the federal law into force | | &FED

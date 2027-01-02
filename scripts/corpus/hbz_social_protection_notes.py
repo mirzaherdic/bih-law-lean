@@ -13,7 +13,7 @@ NOTES = {
     "zakon-o-socijalnoj-skrbi": [
         "Original text: Narodne novine Hercegbosanske županije 5/98 of 28. 3. 1998 (item 59, pp. 130-158; proclaimed by the act of item "
         "58, p. 129; Assembly session of 11. 3. 1998, 'Broj 01-4-18/98'); in force on the eighth day after publication, applied from "
-        "1. 6. 1998 (čl. 243). Amended by the Zakon o izmjenama i dopunama 6/23 of 25. 7. 2023 (pp. 479-485; Assembly session of 12. 6. "
+        "1. 6. 1998 (čl. 242). Amended by the Zakon o izmjenama i dopunama 6/23 of 25. 7. 2023 (pp. 479-485; Assembly session of 12. 6. "
         "2023, 'Broj: 01-02-9.4/23'; in force on the eighth day after publication, its čl. 51). No official consolidated text: 6/23 is "
         "applied here (scripts/corpus/amend.py, edit list scripts/corpus/amendments/canton-10-zakon-o-socijalnoj-skrbi.json).",
         "How 6/23 was applied: 'iza riječi „samac“' (its čl. 2, for čl. 14 st. 1) is applied at both places where the paragraph has the "
