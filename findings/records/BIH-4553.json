@@ -1,0 +1,59 @@
+{
+  "id": "BIH-4553",
+  "title": "Request to recognise a foreign school certificate in Kanton Sarajevo: the applicant encloses an extract from the birth register (Pravilnik 10/25 čl. 7 st. 1 tač. d) vs a party may not be required to obtain public documents on facts in official records (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o nostrifikaciji i ekvivalenciji inostranih svjedodžbi/obrazovnih isprava u osnovnoj i srednjoj školi",
+      "gazette": "Službene novine Kantona Sarajevo 10/25, 29/26",
+      "article": "čl. 7 st. 1",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Pravilnik%20o%20nostrifikaciji%20i%20ekvivalenciji%20inostranih%20svjedo%C4%91bi%20obrazovnih%20isprava%20SN%20KS%2010%2025.pdf",
+      "quote": "Podnosilac zahtjeva uz zahtjev za nostrifikaciju odnosno ekvivalenciju inostrane svjedodžbe, prilaže:"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o nostrifikaciji i ekvivalenciji inostranih svjedodžbi/obrazovnih isprava u osnovnoj i srednjoj školi",
+      "gazette": "Službene novine Kantona Sarajevo 10/25, 29/26",
+      "article": "čl. 7 st. 1 tač. d",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Pravilnik%20o%20nostrifikaciji%20i%20ekvivalenciji%20inostranih%20svjedo%C4%91bi%20obrazovnih%20isprava%20SN%20KS%2010%2025.pdf",
+      "quote": "izvod iz matične knjige rođenih;"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o nostrifikaciji i ekvivalenciji inostranih svjedodžbi/obrazovnih isprava u osnovnoj i srednjoj školi",
+      "gazette": "Službene novine Kantona Sarajevo 10/25, 29/26",
+      "article": "čl. 7 st. 4",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Pravilnik%20o%20nostrifikaciji%20i%20ekvivalenciji%20inostranih%20svjedo%C4%91bi%20obrazovnih%20isprava%20SN%20KS%2010%2025.pdf",
+      "quote": "U postupku nostrifikacije odnosno ekvivalencije inostrane svjedodžbe primjenjuju se odredbe Zakona o upravnom postupku"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 14",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    }
+  ],
+  "explanation": "Found in MH-3483. Addressee: the Ministry, which decides, and the applicant. Witness: a citizen born in Sarajevo finished the eighth grade in Vienna; the birth is in a register kept by a municipality in the Federation. The rulebook orders the applicant to enclose the extract, the procedure law forbids the Ministry to require it. Priority: the federal law over the rulebook, which itself applies that law (st. 4). Same family as BIH-1191, 1247 and 1979 (certified). Doubts: an applicant born abroad is outside the claim; someone who already holds the extract obtains nothing. The ban was written by 61/22. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Pravilnik traži izvod iz matične knjige rođenih, a po Zakonu o upravnom postupku organ ga pribavlja po službenoj dužnosti.",
+  "found_in": "MH-3483",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "BIH-4546",
+  "title": "Candidate of 18 or more for the first grade of secondary school in Kanton Sarajevo, with a recommendation of the social service or a specialist: no right to enrol (Odluka 11/25 čl. 1 st. 1) vs right to enrol as an exception (Zakon 27/24 čl. 63 st. 9)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 11/25, 37/25",
+      "article": "čl. 1 st. 1",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf",
+      "quote": "Pravo upisa u prvi razred srednje škole u statusu redovnog učenika imaju kandidati sa završenom osnovnom školom, koji nisu stariji od 18 godina, odnosno koji do kraja tekuće godine ne navršavaju 18 godina života."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 63 st. 9",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "Izuzetno, pravo upisa u prvi razred srednje škole imaju i kandidati koji navršavaju ili imaju navršenih 18 godina života do kraja tekuće godine, uz preporuku nadležne službe socijalne zaštite ili ljekara specijaliste."
+    }
+  ],
+  "explanation": "Found in MH-3483. Addressee: the secondary school that enrols. Witness: a candidate finished primary school late after a long illness, turns 18 in October of the year of enrolment and has a specialist's recommendation. The law gives the right to enrol, the decision gives it only to those under 18 and has no exception. Priority: law over the Government's decision. Doubts: (1) the decision may be read as silent on the exception, which then applies directly from the law; its list of who has the right is closed in form, as is st. 2 for pupils with difficulties; (2) enrolment \"u statusu redovnog učenika\" could leave the others another status, which the law does not do in čl. 63 st. 9. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Zakon izuzetno dopušta upis kandidatima od 18 i više godina uz preporuku, a odluka pravo upisa daje samo mlađima.",
+  "found_in": "MH-3483",
+  "found_at": "2027-01-02"
+}

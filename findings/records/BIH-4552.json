@@ -1,0 +1,41 @@
+{
+  "id": "BIH-4552",
+  "title": "Decision of the Ministry on recognising a foreign school certificate in Kanton Sarajevo: no appeal (Pravilnik 10/25 čl. 8 st. 3) vs a party may appeal and only a law may exclude it (FBiH Zakon o upravnom postupku čl. 11 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o nostrifikaciji i ekvivalenciji inostranih svjedodžbi/obrazovnih isprava u osnovnoj i srednjoj školi",
+      "gazette": "Službene novine Kantona Sarajevo 10/25, 29/26",
+      "article": "čl. 8 st. 3",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Pravilnik%20o%20nostrifikaciji%20i%20ekvivalenciji%20inostranih%20svjedo%C4%91bi%20obrazovnih%20isprava%20SN%20KS%2010%2025.pdf",
+      "quote": "Rješenje je konačno u upravnom postupku i protiv njega nije dopuštena žalba, ali se može pokrenuti upravni spor"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o nostrifikaciji i ekvivalenciji inostranih svjedodžbi/obrazovnih isprava u osnovnoj i srednjoj školi",
+      "gazette": "Službene novine Kantona Sarajevo 10/25, 29/26",
+      "article": "čl. 7 st. 4",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Pravilnik%20o%20nostrifikaciji%20i%20ekvivalenciji%20inostranih%20svjedo%C4%91bi%20obrazovnih%20isprava%20SN%20KS%2010%2025.pdf",
+      "quote": "U postupku nostrifikacije odnosno ekvivalencije inostrane svjedodžbe primjenjuju se odredbe Zakona o upravnom postupku"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 11 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Protiv rješenja donesenog u prvom stupnju stranka ima pravo žalbe. Samo zakonom može se propisati da u pojedinim upravnim stvarima žalba nije dopuštena, i to ako se na drugi način osigura zaštita prava i zakonitosti."
+    }
+  ],
+  "explanation": "Found in MH-3483. Addressee: the applicant and the Ministry. Witness: the Ministry refuses to recognise a certificate. The rulebook excludes the appeal; the procedure law, which the rulebook itself applies, lets only a law do so. The school law 27/24 čl. 9 gives the Ministry the recognition and the minister the rulebook, and excludes the appeal only against the Ministry's decision on enrolment (st. 8), not on recognition. Priority: federal law over a cantonal rulebook. Doubt: ZUP čl. 11 st. 2 lets an appeal be made where there is no body of second instance only if a law provides it; whether a decision of a cantonal ministry has such a body depends on ZUP čl. 221 and 222. BIH-1246 was rejected because there a law excluded the appeal. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Pravilnik isključuje žalbu protiv rješenja o nostrifikaciji, a po Zakonu o upravnom postupku to može samo zakon.",
+  "found_in": "MH-3483",
+  "found_at": "2027-01-02"
+}

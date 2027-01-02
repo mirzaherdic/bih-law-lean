@@ -35285,6 +35285,61 @@
       "known": []
     },
     {
+      "id": "ks-okus-17",
+      "title": "KS Odluka o kriterijima za upis u srednje škole čl. 17 st. 4 to 11: the least number of points, by school",
+      "module": "BihLaw.Discovery.KsOkus17",
+      "rules": 8,
+      "features": [
+        {
+          "field": "school",
+          "kind": "enum",
+          "values": [
+            "publicGym",
+            "sportsGym",
+            "health",
+            "electrical",
+            "economics",
+            "economicTechnician",
+            "privateGym",
+            "catholicGym",
+            "catholicMedical",
+            "emc",
+            "mehmedHandzic",
+            "otherFourYear",
+            "threeYear"
+          ],
+          "article": "čl. 17 st. 4"
+        }
+      ],
+      "assignments": 13,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 17 st. 7 tač. a",
+          "status": "unsupported",
+          "why": "the parts of the total (st. 5, 7, 8, 9 tač. a and b) are sums over čl. 12 to 15 and an examination, computed values; read by hand, each pair adds up to its total"
+        },
+        {
+          "article": "čl. 17 st. 2",
+          "status": "unsupported",
+          "why": "compares the number of candidates with the free places, a measure against a measure"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "ks-pou-69",
       "title": "KS Zakon o predškolskom odgoju i obrazovanju čl. 69 st. 1–2: how long an educator with secondary or post-secondary education found in the post may stay, by years of service",
       "module": "BihLaw.Discovery.KsPou69",

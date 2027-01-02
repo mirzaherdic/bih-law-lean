@@ -1,0 +1,41 @@
+{
+  "id": "BIH-4555",
+  "title": "Public school in Kanton Sarajevo hiring without a competition under collective agreements (Pravilnik 8/25 čl. 7 st. 1; Zakon 27/24 čl. 99 st. 9) vs hiring in a cantonal public institution only after the mandatory public notice (FBiH Zakon o radu čl. 20a st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 8/25, 37/25, 16/26",
+      "article": "čl. 7 st. 1",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF",
+      "quote": "Radni odnos na određeno i neodređeno vrijeme se može zasnovati i bez objavljivanja konkursa na način i pod uslovima definisanim važećim kolektivnim ugovorima"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 99 st. 9",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "Izuzetno, radni odnos može se zasnovati ugovorom o radu na određeno ili na neodređeno vrijeme i bez javnog konkursa u skladu sa kolektivnim ugovorom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 20a st. 2",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "kao i u javnim ustanovama i javnim preduzećima čiji je osnivač Federacija, kanton, grad ili općina, te u privrednim društvima u kojima Federacija, kanton, grad ili općina učestvuje sa više od 50% ukupnog kapitala, prijem u radni odnos vrši se nakon provedene procedure obaveznog javnog oglašavanja za prijem u radni odnos."
+    }
+  ],
+  "explanation": "Found in MH-3483. Addressee: a primary or secondary school that is a public institution of the Canton. Witness: a school employs a teacher, until then without a job, for an indefinite time without a notice, in a case the collective agreement names. The cantonal rules allow it, the federal law forbids it and has no exception. Priority: federal law over cantonal rules (Ustav FBiH); the federal labour law's čl. 20a leaves the cantons the procedure (st. 4), not whether there is a notice. Same question as BIH-0050 (federal decree) and BIH-1470 (Kanton 10), both certified. Doubts: (1) the collective agreements are not in corpus/, so which cases they name is not known; the clash needs at least one new admission among them; (2) a transfer of a redundant worker (čl. 99 st. 3) may be no new admission and is not claimed. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Kantonalni propisi dopuštaju zapošljavanje u javnoj školi bez konkursa, a federalni Zakon o radu traži obavezno javno oglašavanje.",
+  "found_in": "MH-3483",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "BIH-4557",
+  "title": "Person once convicted and a job in the public schools of Kanton Sarajevo: must declare no conviction for an offence punishable by six months or more, without a limit of time, or the application is rejected (Pravilnik 8/25 Obrazac 2, čl. 15 st. 1 tač. e, čl. 14 st. 9) vs bars only by law, at most ten years after the punishment, never after a fine or suspended sentence (FBiH Krivični zakon čl. 117 st. 2, 3, čl. 119 st. 2, čl. 121 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 8/25, 37/25, 16/26",
+      "article": "Obrazac 2",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf",
+      "quote": "- Nisam lice protiv kog je potvrđena optužnica ili izrečena pravosnažna presuda ili mjera zbog počinjenog jednog ili više krivičnih djela za krivična djela za koja se shodno odredbama Krivičnog zakona Federacije Bosne i Hercegovine … može izreći kazna zatvora u trajanju od šest mjeseci i više"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 8/25, 37/25, 16/26",
+      "article": "čl. 15 st. 1 tač. e",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF",
+      "quote": "potpisanu izjavu na Obrascu 2. koji je sastavni dio ovog pravilnika, ovjerenu kod nadležnog općinskog organa;"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 8/25, 37/25, 16/26",
+      "article": "čl. 14 st. 9",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf",
+      "quote": "Prijava aplikanta/kandidata se odbacuje ako aplikant/kandidat nije priložio obaveznu dokumentaciju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude mogu se propisati samo zakonom i nastupaju po sili zakona kojim su propisane."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 119 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude koje se sastoje u zabrani sticanja određenih prava traju najduže deset godina od dana izdržane, oproštene ili zastarjele kazne"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 121 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "osuđene osobe uživaju sva prava utvrđena ustavom, zakonom i drugim propisima i mogu sticati sva prava, osim onih koja su im ograničena sigurnosnom mjerom ili nastupanjem pravne posljedice osude."
+    }
+  ],
+  "explanation": "Found in MH-3483. Addressee: the school that hires and the applicant. Witness: a teacher fined two years ago for an offence punishable by up to a year of prison applies for a post. The applicant cannot truthfully sign the form and the application without it is rejected; under the criminal code no legal consequence follows a fine. The same holds for a suspended sentence and for a prison sentence served eleven years ago and not yet deleted. This bar on being hired stands in the form of a rulebook. The school law 27/24 bars convicted heads (čl. 109 st. 10, BIH-2190) and ends the employment of workers convicted of such offences (čl. 105 st. 4, BIH-2657), both certified against the criminal code; neither speaks of a worker who is yet to be hired. Priority: federal law over a cantonal rulebook. Doubts: (1) the form asks for a statement and no article says that one who cannot give it is ineligible; the effect comes from čl. 14 st. 9 and 15 st. 1; (2) a deleted conviction need not be declared. Not claimed: convictions for sexual offences against children (second item of the form), which special laws may cover. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Obrazac izjave traži da kandidat nije osuđivan za djelo za koje je zaprijećeno šest mjeseci ili više, bez roka i samo pravilnikom, a Krivični zakon takve posljedice dopušta samo zakonom i vremenski ih ograničava.",
+  "found_in": "MH-3483",
+  "found_at": "2027-01-02"
+}

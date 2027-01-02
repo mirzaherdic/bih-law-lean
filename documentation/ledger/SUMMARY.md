@@ -12,15 +12,15 @@ Acts: 2111 (1346 with extracted norms). Techniques: 10. Pairs: 21110.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 765 | 419 | 316 | 4 | 0 | 2 | 584 | 1521 |
-| finite_case | 14 | 765 | 483 | 250 | 47 | 154 | 354 | 44 | 1512 |
-| threshold_grid | 27 | 765 | 493 | 258 | 67 | 232 | 246 | 23 | 1543 |
-| dead_rule | 19 | 765 | 380 | 293 | 0 | 0 | 7 | 647 | 1457 |
-| impossible_duty | 20 | 765 | 374 | 310 | 0 | 0 | 8 | 634 | 1469 |
-| definition_defect | 17 | 0 | 1149 | 118 | 0 | 0 | 120 | 707 | 1284 |
-| gap | 20 | 765 | 383 | 392 | 0 | 0 | 16 | 535 | 1560 |
-| temporal_scope | 21 | 765 | 376 | 471 | 3 | 0 | 47 | 428 | 1633 |
-| joint_compliance | 12 | 765 | 488 | 84 | 24 | 51 | 678 | 9 | 1349 |
+| semantic | 21 | 765 | 415 | 316 | 4 | 0 | 2 | 588 | 1517 |
+| finite_case | 14 | 765 | 479 | 254 | 47 | 154 | 354 | 44 | 1512 |
+| threshold_grid | 27 | 765 | 489 | 261 | 67 | 233 | 246 | 23 | 1542 |
+| dead_rule | 19 | 765 | 376 | 293 | 0 | 0 | 7 | 651 | 1453 |
+| impossible_duty | 20 | 765 | 370 | 310 | 0 | 0 | 8 | 638 | 1465 |
+| definition_defect | 17 | 0 | 1145 | 118 | 0 | 0 | 120 | 711 | 1280 |
+| gap | 20 | 765 | 379 | 392 | 0 | 0 | 16 | 539 | 1556 |
+| temporal_scope | 21 | 765 | 372 | 471 | 3 | 0 | 47 | 432 | 1629 |
+| joint_compliance | 12 | 765 | 484 | 86 | 24 | 51 | 680 | 9 | 1347 |
 | amendment_regression | 3 | 0 | 589 | 2 | 0 | 174 | 1238 | 105 | 594 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,11 +31,11 @@ Acts: 2111 (1346 with extracted norms). Techniques: 10. Pairs: 21110.
 | banking | 0 | 288 | 425 | 110 | 0 | 11 | 77 | 39 | 823 |
 | company | 0 | 0 | 9 | 9 | 1 | 6 | 20 | 45 | 18 |
 | constitutions | 13 | 24 | 176 | 17 | 8 | 40 | 60 | 142 | 230 |
-| education | 0 | 1832 | 835 | 258 | 33 | 82 | 430 | 530 | 2925 |
+| education | 0 | 1832 | 808 | 264 | 33 | 83 | 432 | 548 | 2904 |
 | elections | 4 | 0 | 48 | 1 | 0 | 1 | 1 | 5 | 53 |
 | health | 17 | 880 | 327 | 131 | 8 | 42 | 202 | 273 | 1355 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
-| labour | 8 | 40 | 108 | 74 | 0 | 8 | 40 | 52 | 230 |
+| labour | 8 | 40 | 99 | 77 | 0 | 8 | 40 | 58 | 224 |
 | other | 93 | 2792 | 2804 | 1115 | 75 | 300 | 1529 | 2232 | 6804 |
 | pensions | 0 | 232 | 148 | 41 | 0 | 20 | 34 | 15 | 421 |
 | procurement | 0 | 24 | 73 | 140 | 0 | 15 | 37 | 71 | 237 |
@@ -52,7 +52,7 @@ Acts: 2111 (1346 with extracted norms). Techniques: 10. Pairs: 21110.
 | canton-bosansko-podrinjski | 3 | 376 | 141 | 51 | 11 | 12 | 87 | 89 | 571 |
 | canton-hercegovacko-neretvanski | 9 | 104 | 118 | 42 | 6 | 19 | 64 | 78 | 273 |
 | canton-posavski | 0 | 544 | 114 | 51 | 13 | 17 | 131 | 170 | 709 |
-| canton-sarajevo | 0 | 296 | 189 | 92 | 10 | 50 | 121 | 212 | 577 |
+| canton-sarajevo | 0 | 296 | 153 | 101 | 10 | 51 | 123 | 236 | 550 |
 | canton-srednjobosanski | 3 | 240 | 112 | 139 | 8 | 17 | 107 | 124 | 494 |
 | canton-tuzlanski | 0 | 584 | 127 | 35 | 9 | 15 | 111 | 179 | 746 |
 | canton-unsko-sanski | 0 | 384 | 93 | 92 | 7 | 21 | 123 | 150 | 569 |
@@ -240,16 +240,20 @@ Acts: 2111 (1346 with extracted norms). Techniques: 10. Pairs: 21110.
 | `canton-sarajevo/instrukcija-o-iznosima-novcanih-davanja-po-zakonu-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` | searched | searched | unsupported | searched | searched | searched | partial | partial | unsupported | not_applicable |
 | `canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo` | partial | not_applicable | partial | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-obrazovanja-na-podrucju-kantona-sarajevo` | searched | not_applicable | limited | searched | searched | searched | partial | partial | unsupported | not_applicable |
+| `canton-sarajevo/odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/odluka-o-nacinu-i-postupku-koristenja-zdravstvene-zastite-osiguranih-osoba-na-teritoriji-drugog-entiteta-odnosno-distrikta-brcko` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava` | searched | unsupported | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | unsupported |
 | `canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja-25-20` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `canton-sarajevo/pravilnik-o-nostrifikaciji-i-ekvivalenciji-inostranih-svjedodzbi-obrazovnih-isprava-u-osnovnoj-i-srednjoj-skoli` | searched | partial | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata` | searched | not_applicable | not_applicable | searched | searched | searched | searched | not_applicable | not_applicable | not_applicable |
 | `canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/pravilnik-o-utvrdjivanju-prava-osiguranih-osoba-na-medicinsku-rehabilitaciju-uslovima-i-postupku-za-ostvarivanje-tog-prava` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `canton-sarajevo/pravilnik-o-uvjetima-za-upis-ucenika-u-prvi-razred-osnovne-skole` | searched | partial | partial | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-sarajevo/pravilnik-o-zdravstvenim-uslugama-za-koje-se-ne-moze-formirati-lista-cekanja-na-podrucju-kantona-sarajevo` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-sarajevo/pravilnik-za-prijem-radnika-u-radni-odnos-u-osnovnim-i-srednjim-skolama-kao-javnim-ustanovama-na-podrucju-kantona-sarajevo` | searched | partial | partial | searched | searched | searched | searched | searched | partial | pending |
 | `canton-sarajevo/program-sufinansiranja-boravka-djece-predskolske-dobi-u-privatnim-predskolskim-ustanovama-na-podrucju-kantona-sarajevo-u-skolskoj-2026-27-godini` | partial | partial | partial | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva` | searched | limited | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/uredba-o-realizaciji-dnevne-radno-okupacione-radionice-i-pruzanja-podrske-osobama-sa-invaliditetom` | searched | searched | unsupported | searched | searched | searched | partial | partial | unsupported | pending |
@@ -1398,6 +1402,7 @@ Acts: 2111 (1346 with extracted norms). Techniques: 10. Pairs: 21110.
 - `documentation/screening/mh-3476.json (MH-3476)`
 - `documentation/screening/mh-3480.json (MH-3480)`
 - `documentation/screening/mh-3481.json (MH-3481)`
+- `documentation/screening/mh-3483.json (MH-3483)`
 - `documentation/screening/mh-3509.json (MH-3509)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
@@ -1508,4 +1513,4 @@ Acts: 2111 (1346 with extracted norms). Techniques: 10. Pairs: 21110.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3917.
+Findings named by `searched` entries (new or related): 3937.

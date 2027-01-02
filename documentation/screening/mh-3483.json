@@ -1,0 +1,263 @@
+{
+ "issue": "MH-3483",
+ "kind": "sweep",
+ "title": "Kanton Sarajevo bylaws on admission of school workers, enrolment and recognition of certificates: candidate search",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/pravilnik-za-prijem-radnika-u-radni-odnos-u-osnovnim-i-srednjim-skolama-kao-javnim-ustanovama-na-podrucju-kantona-sarajevo",
+   "fingerprint": "18589e4193a2767548254c009dfd43d18575f7c37e967433708d9e0a34277a91",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/pravilnik-o-uvjetima-za-upis-ucenika-u-prvi-razred-osnovne-skole",
+   "fingerprint": "d0bd43cf12b48381ff434bb787a4885c614bca996c52ab35a19b20d9e98a6170",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo",
+   "fingerprint": "2876ae8c47df17badd84754c8b79643aa7874f27a2952959a6f29a2fac981788",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/pravilnik-o-nostrifikaciji-i-ekvivalenciji-inostranih-svjedodzbi-obrazovnih-isprava-u-osnovnoj-i-srednjoj-skoli",
+   "fingerprint": "1eebf2f75f1fe6afb283bb0e07d682a7e1e08069aeae8e8b5066c2bac82ef515",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pravilnik 8/25 čl. 1 to the end, Obrazac 1, 1a, 2",
+     "Pravilnik 19/25, all articles",
+     "Odluka 11/25, all articles",
+     "Pravilnik 10/25, all articles and forms"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md"
+    ],
+    "note": "All four acts read whole against each other and the laws the lead file lists. Pairs read and not added, with reasons, are there.",
+    "findings": [
+     "BIH-4543",
+     "BIH-4544",
+     "BIH-4545",
+     "BIH-4546",
+     "BIH-4547",
+     "BIH-4548",
+     "BIH-4549",
+     "BIH-4550",
+     "BIH-4551",
+     "BIH-4552",
+     "BIH-4553",
+     "BIH-4554",
+     "BIH-4555",
+     "BIH-4556",
+     "BIH-4557",
+     "BIH-4558",
+     "BIH-4559",
+     "BIH-4560",
+     "BIH-4561"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo"
+    ],
+    "provisions": [
+     "Odluka 11/25 čl. 17 st. 4 to 11"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/ks-okus-17.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only ks-okus-17"
+    ],
+    "note": "The least number of points by school: every school has one, and where two paragraphs take the same school they give the same number."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Pravilnik 8/25 čl. 8 to 11, 15",
+     "Pravilnik 19/25 čl. 9",
+     "Odluka 11/25 čl. 1, 2, 7, 18",
+     "Pravilnik 10/25 čl. 7 to 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md"
+    ],
+    "note": "Classes of persons are there, but the collisions are with other acts, mostly of another rank or legal order, and the schedules take one act. Read by hand under semantic and gap; no tool searched them."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Pravilnik 8/25 čl. 10, 15, 20",
+     "Pravilnik 19/25 čl. 9",
+     "Odluka 11/25 čl. 4, 10, 12, 18"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md"
+    ],
+    "note": "Points per month up to a cap, sums and coefficients are computed values; the age on postponement is a birthday measured against the end of the school year; the other groups are single time limits with no second band. Read by hand."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pravilnik 10/25, all articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md"
+    ],
+    "note": "No bands of amounts, ages or points; the only limits are single periods.",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-nostrifikaciji-i-ekvivalenciji-inostranih-svjedodzbi-obrazovnih-isprava-u-osnovnoj-i-srednjoj-skoli"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 8/25 čl. 1 to the end, Obrazac 1, 1a, 2",
+     "Pravilnik 19/25, all articles",
+     "Odluka 11/25, all articles",
+     "Pravilnik 10/25, all articles and forms"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md"
+    ],
+    "note": "Every condition read for parts that exclude each other. The postponement of Pravilnik 19/25 čl. 9 st. 1, 2 and 6 is nearly emptied by st. 3, not wholly (a child born on 1 September; the release inside the year), so it is recorded as a conflict (BIH-4543).",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 8/25 čl. 1 to the end, Obrazac 1, 1a, 2",
+     "Pravilnik 19/25, all articles",
+     "Odluka 11/25, all articles",
+     "Pravilnik 10/25, all articles and forms"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md"
+    ],
+    "note": "Documents and time limits read for what can exist when due. The certificate of citizenship a foreigner cannot have is a condition of the application, recorded as a conflict (BIH-4561).",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 8/25 čl. 1 to the end, Obrazac 1, 1a, 2",
+     "Pravilnik 19/25, all articles",
+     "Odluka 11/25, all articles",
+     "Pravilnik 10/25, all articles and forms"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md"
+    ],
+    "note": "Four definitions, no circle and no term defined twice. The terms the acts use without defining them were read with the law: the associate of Pravilnik 8/25 is under gap, pupils with difficulties or disabilities under BIH-4547.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/pravilnik-za-prijem-radnika-u-radni-odnos-u-osnovnim-i-srednjim-skolama-kao-javnim-ustanovama-na-podrucju-kantona-sarajevo corpus/canton-sarajevo/pravilnik-o-uvjetima-za-upis-ucenika-u-prvi-razred-osnovne-skole corpus/canton-sarajevo/odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo corpus/canton-sarajevo/pravilnik-o-nostrifikaciji-i-ekvivalenciji-inostranih-svjedodzbi-obrazovnih-isprava-u-osnovnoj-i-srednjoj-skoli"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pravilnik 8/25 čl. 1 to the end, Obrazac 1, 1a, 2",
+     "Pravilnik 19/25, all articles",
+     "Odluka 11/25, all articles",
+     "Pravilnik 10/25, all articles and forms"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md"
+    ],
+    "note": "The stated domain of each act and of each scoring rule against the outcomes given. Pupils from outside the canton without a matura have an outcome, a worse one, and are a conflict (BIH-4551).",
+    "findings": [
+     "BIH-4562"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 8/25 čl. 1 to the end, Obrazac 1, 1a, 2",
+     "Pravilnik 19/25, all articles",
+     "Odluka 11/25, all articles",
+     "Pravilnik 10/25, all articles and forms"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md"
+    ],
+    "note": "One consolidated version of each act. Entry into force, the first day of application (8/25: 1 May 2025; 19/25: 1 September 2025), pending procedures and the rule for 2025/26 in Odluka 11/25 čl. 7 st. 3 read: no two regimes meet.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Pravilnik 8/25 čl. 16",
+     "Pravilnik 19/25 čl. 7"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md"
+    ],
+    "note": "The make-up of the commissions: members by profession and function with no quota or share of a whole, so no proof shape here. Read by hand: each can be met.",
+    "acts": [
+     "canton-sarajevo/pravilnik-za-prijem-radnika-u-radni-odnos-u-osnovnim-i-srednjim-skolama-kao-javnim-ustanovama-na-podrucju-kantona-sarajevo",
+     "canton-sarajevo/pravilnik-o-uvjetima-za-upis-ucenika-u-prvi-razred-osnovne-skole"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Odluka 11/25, all articles",
+     "Pravilnik 10/25, all articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md"
+    ],
+    "note": "No quotas, shares of one whole or composition rules.",
+    "acts": [
+     "canton-sarajevo/odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo",
+     "canton-sarajevo/pravilnik-o-nostrifikaciji-i-ekvivalenciji-inostranih-svjedodzbi-obrazovnih-isprava-u-osnovnoj-i-srednjoj-skoli"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "BIH-4547",
+  "title": "Pupil with a disability aged 18 to 21 and the first grade of secondary school in Kanton Sarajevo: the age limit of 22 is only for pupils with developmental difficulties (Odluka 11/25 čl. 1 st. 2) vs also for pupils with disabilities (Zakon 27/24 čl. 63 st. 8)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 11/25, 37/25",
+      "article": "čl. 1 st. 2",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf",
+      "quote": "Pravo upisa u prvi razred srednje škole za učenike s teškoćama u razvoju imaju kandidati koji pored ostalih uslova, ispunjavaju uslov da do kraja tekuće godine ne navršavaju 22 godine života."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 11/25, 37/25",
+      "article": "čl. 1 st. 1",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf",
+      "quote": "koji nisu stariji od 18 godina, odnosno koji do kraja tekuće godine ne navršavaju 18 godina života"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 63 st. 8",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "odnosno učenici s teškoćama u razvoju i učenici s invaliditetom uz uvjet da do kraja tekuće godine ne navršavaju 22 godine života."
+    }
+  ],
+  "explanation": "Found in MH-3483. Addressee: the secondary school that enrols. Witness: a candidate of 19 who uses a wheelchair and has no developmental difficulty. The law gives the right until 22, the decision applies the general limit of 18. The law names the two groups side by side, here and in čl. 63 st. 7, so the one does not contain the other. Priority: law over the Government's decision. Doubt: the decision may use \"učenici s teškoćama u razvoju\" for both groups; it has no definition. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Zakon granicu od 22 godine daje i učenicima s invaliditetom, a odluka samo učenicima s teškoćama u razvoju.",
+  "found_in": "MH-3483",
+  "found_at": "2027-01-02"
+}

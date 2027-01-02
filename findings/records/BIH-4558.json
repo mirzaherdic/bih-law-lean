@@ -1,0 +1,50 @@
+{
+  "id": "BIH-4558",
+  "title": "Person charged with an offence punishable by six months to five years and a job in the public schools of Kanton Sarajevo: must declare no confirmed indictment or the application is rejected (Pravilnik 8/25 Obrazac 2, čl. 15 st. 1 tač. e, čl. 14 st. 9) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 8/25, 37/25, 16/26",
+      "article": "Obrazac 2",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf",
+      "quote": "- Nisam lice protiv kog je potvrđena optužnica ili izrečena pravosnažna presuda ili mjera zbog počinjenog jednog ili više krivičnih djela za krivična djela za koja se shodno odredbama Krivičnog zakona Federacije Bosne i Hercegovine … može izreći kazna zatvora u trajanju od šest mjeseci i više"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 8/25, 37/25, 16/26",
+      "article": "čl. 15 st. 1 tač. e",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF",
+      "quote": "potpisanu izjavu na Obrascu 2. koji je sastavni dio ovog pravilnika, ovjerenu kod nadležnog općinskog organa;"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 8/25, 37/25, 16/26",
+      "article": "čl. 14 st. 9",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf",
+      "quote": "Prijava aplikanta/kandidata se odbacuje ako aplikant/kandidat nije priložio obaveznu dokumentaciju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+    }
+  ],
+  "explanation": "Found in MH-3483. Addressee: the school that hires. Witness: an indictment for an offence punishable by six months to five years is confirmed against an applicant for a teaching post; there is no judgment. The applicant cannot sign the form, so the application is rejected; the procedure law lets a limitation of rights because of the proceedings begin only on the day of the convicting judgment. Priority: federal law over a cantonal rulebook. Same family as BIH-3301 (heads of the same schools) and BIH-2676 (workers already employed, čl. 105 st. 3), both certified. Doubts: as in BIH-3301, whether not being admitted to a post is a \"ograničenje određenih prava\"; and the bar comes only from a statement required with the application. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Obrazac izjave isključuje kandidata već potvrđivanjem optužnice, a za djela do pet godina posljedice nastupaju tek osuđujućom presudom.",
+  "found_in": "MH-3483",
+  "found_at": "2027-01-02"
+}

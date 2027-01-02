@@ -1,0 +1,41 @@
+{
+  "id": "BIH-4560",
+  "title": "Teacher with a professional title earned elsewhere in BiH applying to a public school in Kanton Sarajevo: points only for a title decided under the canton's own regulation (Pravilnik 8/25 čl. 11 st. 3) vs public documents on teachers' professional qualifications are equally valid throughout BiH (Okvirni zakon čl. 14)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 8/25, 37/25, 16/26",
+      "article": "čl. 11 st. 3",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF",
+      "quote": "Primjena bodovanja po osnovu stava (1) tač. a), b) i c) ovog člana vrši se na osnovu rješenja o sticanju posebnog stručnog zvanja relevantnog za obavljanje posla na koji aplikant/kandidat konkuriše, a koje izdaje poslodavac u skladu sa podzakonskim propisom kojim se reguliše ocjenjivanje, napredovanje i stjecanje stručnih zvanja odgajatelja, nastavnika i stručnih saradnika u predškolskim ustanovama, osnovnim i srednjim školama i domovima učenika u Kantonu Sarajevo."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 8/25, 37/25, 16/26",
+      "article": "čl. 11 st. 1 tač. b",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF",
+      "quote": "savjetnik, viši stručni saradnik, konsultant, referent 7 bodova i"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 14",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Javne isprave o obrazovnim i profesionalnim kvalifikacijama nastavnika imaju jednaku važnost u Bosni i Hercegovini."
+    }
+  ],
+  "explanation": "Found in MH-3483. Addressee: the school and its commission, which score the applicants. Witness: a teacher holds the title of adviser (savjetnik) by a decision of a school in Zenica. In Kanton Sarajevo the title brings nothing, the same title decided there seven points. Priority: state law over a cantonal rulebook; the framework law sets the equal validity. Doubts: (1) a decision on a title may be no \"javna isprava o profesionalnim kvalifikacijama\" but a step in a career with one employer; the decision is a school's, under public rules; (2) čl. 14 goes on to let qualifications be recognised under set standards. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Bodovi se daju samo za stručno zvanje stečeno po propisu Kantona Sarajevo, iako isprave o kvalifikacijama nastavnika jednako vrijede u cijeloj BiH.",
+  "found_in": "MH-3483",
+  "found_at": "2027-01-02"
+}

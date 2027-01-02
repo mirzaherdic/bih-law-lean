@@ -1,0 +1,418 @@
+{
+  "act_dir": "canton-sarajevo/odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo",
+  "act": "Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "canton_name": "Sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 11/25, 37/25",
+  "version": "11/25 with 37/25 applied",
+  "id": "ks-okus-17",
+  "module": "KsOkus17",
+  "title": "KS Odluka o kriterijima za upis u srednje škole čl. 17 st. 4 to 11: the least number of points, by school",
+  "situation": {
+    "name": "Application",
+    "doc": "An application to the first grade of a secondary school, by the kind of school čl. 17 names."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "school",
+      "kind": "enum",
+      "type": "School",
+      "name": "škola",
+      "evidence": {
+        "article": "čl. 17 st. 4",
+        "quote": "Za upis u gimnaziju"
+      },
+      "values": [
+        {
+          "ctor": "publicGym",
+          "label": "gimnaziju",
+          "evidence": {
+            "article": "čl. 17 st. 4",
+            "quote": "gimnaziju"
+          }
+        },
+        {
+          "ctor": "sportsGym",
+          "label": "gimnaziju - sportsko izborno područje",
+          "evidence": {
+            "article": "čl. 17 st. 5",
+            "quote": "gimnaziju - sportsko izborno područje"
+          }
+        },
+        {
+          "ctor": "health",
+          "label": "škole zdravstvene struke",
+          "evidence": {
+            "article": "čl. 17 st. 6",
+            "quote": "škole zdravstvene struke"
+          }
+        },
+        {
+          "ctor": "electrical",
+          "label": "Srednja elektrotehnička škola",
+          "evidence": {
+            "article": "čl. 17 st. 6",
+            "quote": "Srednja elektrotehnička škola"
+          }
+        },
+        {
+          "ctor": "economics",
+          "label": "Srednja ekonomska škola",
+          "evidence": {
+            "article": "čl. 17 st. 6",
+            "quote": "Srednja ekonomska škola"
+          }
+        },
+        {
+          "ctor": "economicTechnician",
+          "label": "zanimanje ekonomski tehničar u srednjoškolskim centrima",
+          "evidence": {
+            "article": "čl. 17 st. 6",
+            "quote": "zanimanje ekonomski tehničar u srednjoškolskim centrima"
+          }
+        },
+        {
+          "ctor": "privateGym",
+          "label": "privatne srednje škole - gimnazije",
+          "evidence": {
+            "article": "čl. 17 st. 7",
+            "quote": "privatne srednje škole - gimnazije"
+          }
+        },
+        {
+          "ctor": "catholicGym",
+          "label": "Katolički školski centar - Opća-realna gimnazija",
+          "evidence": {
+            "article": "čl. 17 st. 7",
+            "quote": "Katolički školski centar - Opća-realna gimnazija"
+          }
+        },
+        {
+          "ctor": "catholicMedical",
+          "label": "Katolički školski centar - Srednja medicinska škola",
+          "evidence": {
+            "article": "čl. 17 st. 8",
+            "quote": "Katolički školski centar - Srednja medicinska škola"
+          }
+        },
+        {
+          "ctor": "emc",
+          "label": "Srednjoškolski medicinski centar \"European Medical College\"",
+          "evidence": {
+            "article": "čl. 17 st. 8",
+            "quote": "Srednjoškolski medicinski centar \"European Medical College\""
+          }
+        },
+        {
+          "ctor": "mehmedHandzic",
+          "label": "Školski centar \"Mehmed Handžić\"",
+          "evidence": {
+            "article": "čl. 17 st. 9",
+            "quote": "Školski centar \"Mehmed Handžić\""
+          }
+        },
+        {
+          "ctor": "otherFourYear",
+          "label": "ostale škole za zanimanja u četverogodišnjem trajanju",
+          "evidence": {
+            "article": "čl. 17 st. 10",
+            "quote": "ostale škole za zanimanja u četverogodišnjem trajanju"
+          }
+        },
+        {
+          "ctor": "threeYear",
+          "label": "trogodišnju školu",
+          "evidence": {
+            "article": "čl. 17 st. 11",
+            "quote": "trogodišnju školu"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Minimum",
+    "doc": "the least number of points on all grounds",
+    "values": [
+      {
+        "ctor": "m78",
+        "label": "minimalno 78 bodova"
+      },
+      {
+        "ctor": "m71",
+        "label": "minimalno 71 bod"
+      },
+      {
+        "ctor": "m63",
+        "label": "minimalno 63 boda"
+      },
+      {
+        "ctor": "none_",
+        "label": "ne utvrđuje potreban minimalan broj bodova"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every kind of school čl. 17 st. 4 to 11 names; \"ostale škole\" (st. 10) takes the other four-year schools, st. 11 the three-year ones",
+    "evidence": {
+      "article": "čl. 17 st. 10",
+      "quote": "Za upis u ostale škole za zanimanja u četverogodišnjem trajanju obrazovanja"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 17 st. 4",
+      "norm": "canton-sarajevo/odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo#cl-17-4",
+      "given": [
+        [
+          "school",
+          "publicGym",
+          "gimnaziju"
+        ]
+      ],
+      "when": [],
+      "out": "m78",
+      "evidence": "Za upis u gimnaziju kandidat po svim osnovama mora imati minimalno 78 bodova.",
+      "or": [
+        {
+          "given": [
+            [
+              "school",
+              "sportsGym",
+              "gimnaziju"
+            ]
+          ],
+          "when": [],
+          "evidence": "Za upis u gimnaziju kandidat po svim osnovama mora imati minimalno 78 bodova."
+        },
+        {
+          "given": [
+            [
+              "school",
+              "privateGym",
+              "gimnaziju"
+            ]
+          ],
+          "when": [],
+          "evidence": "Za upis u gimnaziju kandidat po svim osnovama mora imati minimalno 78 bodova."
+        },
+        {
+          "given": [
+            [
+              "school",
+              "catholicGym",
+              "gimnaziju"
+            ]
+          ],
+          "when": [],
+          "evidence": "Za upis u gimnaziju kandidat po svim osnovama mora imati minimalno 78 bodova."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 17 st. 5",
+      "norm": "canton-sarajevo/odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo#cl-17-5",
+      "given": [
+        [
+          "school",
+          "sportsGym",
+          "gimnaziju - sportsko izborno područje"
+        ]
+      ],
+      "when": [],
+      "out": "m78",
+      "evidence": "Za upis u gimnaziju - sportsko izborno područje, kandidat po svim osnovama mora imati minimalno 78 bodova"
+    },
+    {
+      "cite": "čl. 17 st. 6",
+      "norm": "canton-sarajevo/odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo#cl-17-6",
+      "given": [
+        [
+          "school",
+          "health",
+          "škole zdravstvene struke"
+        ]
+      ],
+      "when": [],
+      "out": "m71",
+      "evidence": "Za upis u škole zdravstvene struke, Javnu ustanovu Srednja elektrotehnička škola, Javnu ustanovu Srednja ekonomska škola i zanimanje ekonomski tehničar u srednjoškolskim centrima, kandidat mora imati minimalno 71 bod.",
+      "or": [
+        {
+          "given": [
+            [
+              "school",
+              "electrical",
+              "Srednja elektrotehnička škola"
+            ]
+          ],
+          "when": [],
+          "evidence": "Za upis u škole zdravstvene struke, Javnu ustanovu Srednja elektrotehnička škola, Javnu ustanovu Srednja ekonomska škola i zanimanje ekonomski tehničar u srednjoškolskim centrima, kandidat mora imati minimalno 71 bod."
+        },
+        {
+          "given": [
+            [
+              "school",
+              "economics",
+              "Srednja ekonomska škola"
+            ]
+          ],
+          "when": [],
+          "evidence": "Za upis u škole zdravstvene struke, Javnu ustanovu Srednja elektrotehnička škola, Javnu ustanovu Srednja ekonomska škola i zanimanje ekonomski tehničar u srednjoškolskim centrima, kandidat mora imati minimalno 71 bod."
+        },
+        {
+          "given": [
+            [
+              "school",
+              "economicTechnician",
+              "zanimanje ekonomski tehničar u srednjoškolskim centrima"
+            ]
+          ],
+          "when": [],
+          "evidence": "Za upis u škole zdravstvene struke, Javnu ustanovu Srednja elektrotehnička škola, Javnu ustanovu Srednja ekonomska škola i zanimanje ekonomski tehničar u srednjoškolskim centrima, kandidat mora imati minimalno 71 bod."
+        },
+        {
+          "given": [
+            [
+              "school",
+              "catholicMedical",
+              "škole zdravstvene struke"
+            ]
+          ],
+          "when": [],
+          "evidence": "Za upis u škole zdravstvene struke, Javnu ustanovu Srednja elektrotehnička škola, Javnu ustanovu Srednja ekonomska škola i zanimanje ekonomski tehničar u srednjoškolskim centrima, kandidat mora imati minimalno 71 bod."
+        },
+        {
+          "given": [
+            [
+              "school",
+              "emc",
+              "škole zdravstvene struke"
+            ]
+          ],
+          "when": [],
+          "evidence": "Za upis u škole zdravstvene struke, Javnu ustanovu Srednja elektrotehnička škola, Javnu ustanovu Srednja ekonomska škola i zanimanje ekonomski tehničar u srednjoškolskim centrima, kandidat mora imati minimalno 71 bod."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 17 st. 7",
+      "norm": "canton-sarajevo/odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo#cl-17-7",
+      "given": [
+        [
+          "school",
+          "privateGym",
+          "privatne srednje škole - gimnazije"
+        ]
+      ],
+      "when": [],
+      "out": "m78",
+      "evidence": "Za upis u privatne srednje škole - gimnazije i Katolički školski centar - Opća-realna gimnazija, kandidat po svim osnovama mora imati minimalno 78 bodova",
+      "or": [
+        {
+          "given": [
+            [
+              "school",
+              "catholicGym",
+              "Katolički školski centar - Opća-realna gimnazija"
+            ]
+          ],
+          "when": [],
+          "evidence": "Za upis u privatne srednje škole - gimnazije i Katolički školski centar - Opća-realna gimnazija, kandidat po svim osnovama mora imati minimalno 78 bodova"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 17 st. 8",
+      "norm": "canton-sarajevo/odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo#cl-17-8",
+      "given": [
+        [
+          "school",
+          "catholicMedical",
+          "Katolički školski centar - Srednja medicinska škola"
+        ]
+      ],
+      "when": [],
+      "out": "m71",
+      "evidence": "Za upis u Katolički školski centar - Srednja medicinska škola i Srednjoškolski medicinski centar \"European Medical College\" (\"Evropski medicinski koledž\") učenik po svim osnovama mora imati minimalno 71 bod",
+      "or": [
+        {
+          "given": [
+            [
+              "school",
+              "emc",
+              "Srednjoškolski medicinski centar \"European Medical College\""
+            ]
+          ],
+          "when": [],
+          "evidence": "Za upis u Katolički školski centar - Srednja medicinska škola i Srednjoškolski medicinski centar \"European Medical College\" (\"Evropski medicinski koledž\") učenik po svim osnovama mora imati minimalno 71 bod"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 17 st. 9",
+      "norm": "canton-sarajevo/odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo#cl-17-9",
+      "given": [
+        [
+          "school",
+          "mehmedHandzic",
+          "Školski centar \"Mehmed Handžić\""
+        ]
+      ],
+      "when": [],
+      "out": "m71",
+      "evidence": "Za upis u Školski centar \"Mehmed Handžić\", učenik po svim osnovama mora imati minimalno 71 bod"
+    },
+    {
+      "cite": "čl. 17 st. 10",
+      "norm": "canton-sarajevo/odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo#cl-17-10",
+      "given": [
+        [
+          "school",
+          "otherFourYear",
+          "ostale škole za zanimanja u četverogodišnjem trajanju"
+        ]
+      ],
+      "when": [],
+      "out": "m63",
+      "evidence": "Za upis u ostale škole za zanimanja u četverogodišnjem trajanju obrazovanja kandidat po svim osnovama mora ostvariti minimalno 63 boda."
+    },
+    {
+      "cite": "čl. 17 st. 11",
+      "norm": "canton-sarajevo/odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo#cl-17-11",
+      "given": [
+        [
+          "school",
+          "threeYear",
+          "trogodišnju školu"
+        ]
+      ],
+      "when": [],
+      "out": "none_",
+      "evidence": "Za upis u trogodišnju školu se ne utvrđuje potreban minimalan broj bodova."
+    }
+  ],
+  "readings": [
+    "Schools that two paragraphs can take are entered under both: every gymnasium under st. 4, the two medical schools of st. 8 also as \"škole zdravstvene struke\" (st. 6). The paragraphs then agree on the total.",
+    "\"Ostale škole\" (st. 10) is read as four-year schools for occupations not named in st. 5 to 9. The programmes of Školski centar \"Mehmed Handžić\" are not stated in the act; st. 9 names the school and is taken as the rule for all of them."
+  ],
+  "outside": [
+    {
+      "article": "čl. 17 st. 7 tač. a",
+      "quote": "ostvari minimalno 71 bod",
+      "status": "unsupported",
+      "why": "the parts of the total (st. 5, 7, 8, 9 tač. a and b) are sums over čl. 12 to 15 and an examination, computed values; read by hand, each pair adds up to its total"
+    },
+    {
+      "article": "čl. 17 st. 2",
+      "quote": "primaju se svi kandidati, do popunjavanja maksimalnog broja učenika po odjeljenju",
+      "status": "unsupported",
+      "why": "compares the number of candidates with the free places, a measure against a measure"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

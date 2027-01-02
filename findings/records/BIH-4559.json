@@ -1,0 +1,68 @@
+{
+  "id": "BIH-4559",
+  "title": "Applicant for any post in the public schools of Kanton Sarajevo must declare having no infectious or mental illness (Pravilnik 8/25 Obrazac 2, čl. 15 st. 1 tač. e) vs an employer may not ask for data without a direct link to the employment, health status above all (FBiH Zakon o radu čl. 29, čl. 8 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 8/25, 37/25, 16/26",
+      "article": "Obrazac 2",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf",
+      "quote": "- Nisam lice koje je alkoholičar ili ovisnik o opijatima, te lice koje boluje od zarazne ili duševne bolesti."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 8/25, 37/25, 16/26",
+      "article": "čl. 15 st. 1 tač. e",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF",
+      "quote": "potpisanu izjavu na Obrascu 2. koji je sastavni dio ovog pravilnika, ovjerenu kod nadležnog općinskog organa;"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 8/25, 37/25, 16/26",
+      "article": "čl. 14 st. 9",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf",
+      "quote": "Prijava aplikanta/kandidata se odbacuje ako aplikant/kandidat nije priložio obaveznu dokumentaciju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 29",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Prilikom postupka odabira kandidata za radno mjesto (razgovor, testiranje, anketiranje i sl.) i zaključivanja ugovora o radu poslodavac ne može tražiti od radnika podatke koji nisu u neposrednoj vezi sa radnim odnosom, a naročito u vezi sa odredbom člana 8. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 8 st. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "zdravstveni status"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 96 st. 2",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "licu za koje se odgovarajućom medicinskom procedurom utvrdi da nije sposoban za rad, da je alkoholičar, ovisnik o narkoticima, kao i lice koje boluje od zarazne ili duševne bolesti."
+    }
+  ],
+  "explanation": "Found in MH-3483. Addressee: the school as employer. Witness: an applicant for the post of accountant is treated for a mild depression that does not affect the work. The form, obligatory for every post, makes the applicant deny any mental illness, or the application is rejected; the federal law forbids asking for health data without a direct link to the employment. Priority: federal law over a cantonal rulebook. Doubts: (1) \"neposredna veza\" is an open term and a contagious illness can matter at any post in a school; the claim is strongest for a mental illness with no effect on the work; (2) the school law čl. 96 st. 2 keeps people with such illnesses out of work in a school, so the link may be said to come from that law; it asks for a medical procedure, not for a statement to the employer, and is itself a cantonal law. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Obrazac od svakog kandidata traži izjavu da nema duševnu ili zaraznu bolest, a Zakon o radu zabranjuje traženje podataka bez neposredne veze s radnim odnosom.",
+  "found_in": "MH-3483",
+  "found_at": "2027-01-02"
+}

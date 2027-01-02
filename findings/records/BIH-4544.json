@@ -1,0 +1,41 @@
+{
+  "id": "BIH-4544",
+  "title": "Appeal against the head's decision on postponing enrolment in the first grade in Kanton Sarajevo: five days (Pravilnik 19/25 čl. 9 st. 7) vs 15 days unless a law sets another time (FBiH Zakon o upravnom postupku čl. 227 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za upis učenika u prvi razred osnovne škole",
+      "gazette": "Službene novine Kantona Sarajevo 19/25",
+      "article": "čl. 9 st. 7",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-05/Pravilnik%20o%20%20uvjetima%20za%20upis%20u%C4%8Denika%20u%20prvi%20razred%20osnovne%20%C5%A1kole%20SN%20KS%2019%2025.pdf",
+      "quote": "mogućnosti žalbe školskom odboru na odluku direktora iz stava (4) ovog člana u roku od pet dana od dana dostavljanja odluke roditelju."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za upis učenika u prvi razred osnovne škole",
+      "gazette": "Službene novine Kantona Sarajevo 19/25",
+      "article": "čl. 9 st. 8",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-05/Pravilnik%20o%20%20uvjetima%20za%20upis%20u%C4%8Denika%20u%20prvi%20razred%20osnovne%20%C5%A1kole%20SN%20KS%2019%2025.pdf",
+      "quote": "Odluka školskog odbora je konačna i protiv iste nije dopuštena žalba, ali se može pokrenuti upravni spor"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 227 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+    }
+  ],
+  "explanation": "Found in MH-3483. Addressee: the school board, which decides on the appeal. Witness: a parent receives the decision on 1 June and appeals on 10 June. Under the rulebook the appeal is late, under the procedure law it is in time and must be decided. Priority: the federal law yields only to a time limit in a law; the school law 27/24 sets none for this decision and a rulebook is no law. Same question as BIH-0381 and BIH-0827, there with a limit in a law. Doubt: whether the head's decision is an administrative act of a body with public powers (ZUP čl. 1); the rulebook itself opens the administrative dispute against the final decision (st. 8). Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Pravilnik daje pet dana za žalbu, a Zakon o upravnom postupku petnaest, osim ako drugi rok odredi zakon.",
+  "found_in": "MH-3483",
+  "found_at": "2027-01-02"
+}

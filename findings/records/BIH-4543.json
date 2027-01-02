@@ -1,0 +1,59 @@
+{
+  "id": "BIH-4543",
+  "title": "Child who turns seven during the school year in Kanton Sarajevo: enrolment in the first grade cannot be postponed (Pravilnik 19/25 čl. 9 st. 3) vs a child of school age may be released from enrolment until seven completed years (Zakon 27/24 čl. 63 st. 6)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za upis učenika u prvi razred osnovne škole",
+      "gazette": "Službene novine Kantona Sarajevo 19/25",
+      "article": "čl. 9 st. 3",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-05/Pravilnik%20o%20%20uvjetima%20za%20upis%20u%C4%8Denika%20u%20prvi%20razred%20osnovne%20%C5%A1kole%20SN%20KS%2019%2025.pdf",
+      "quote": "Upis djeteta u prvi razred osnovne škole ne može se odgoditi ukoliko će dijete u toku školske godine napuniti sedam godina života."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 63 st. 6",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "Na osnovu mišljenja komisije iz člana 64. stav (1) ovog zakona, školski obveznik može se privremeno osloboditi upisa u redovnu školu, najdalje do navršenih sedam godina života."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 63 st. 3",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "Školskim obveznikom redovne osnovne škole smatra se dijete koje do 1. marta tekuće godine navrši pet i po godina života."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 44 st. 4",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "Školska godina u pravilu počinje 1. septembra, a završava se 31. augusta naredne godine."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za upis učenika u prvi razred osnovne škole",
+      "gazette": "Službene novine Kantona Sarajevo 19/25",
+      "article": "čl. 9 st. 2",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-05/Pravilnik%20o%20%20uvjetima%20za%20upis%20u%C4%8Denika%20u%20prvi%20razred%20osnovne%20%C5%A1kole%20SN%20KS%2019%2025.pdf",
+      "quote": "Na osnovu mišljenja iz stava (1) ovog člana dijete se može privremeno osloboditi upisa u redovnu školu najdalje do navršenih sedam godina života."
+    }
+  ],
+  "explanation": "Found in MH-3483. Addressee: the head of the school, who decides on the postponement (rulebook čl. 9 st. 4). Witness: a child born on 15 January 2020 is due to enrol for 2026/27 and turns seven on 15 January 2027; the commission finds the child not mature. The law lets the school release the child until that day, the rulebook forbids any postponement. The bar takes nearly everything the law gives: a child who was five and a half by 1 March was born by about 1 September six years before, so turns seven between 2 September and 1 September of the next year, inside the school year except at its last day. Priority: law over the minister's rulebook. Doubts: (1) st. 3 may be meant to carry out the limit \"najdalje do navršenih sedam godina\", since a postponement lasts a whole school year (st. 6) and would end after the seventh birthday; then the law's release could hardly ever be given; (2) a release to the birthday means enrolment in the middle of the year. St. 2 of the rulebook repeats the law, so the same clash stands inside čl. 9. Related: BIH-0819 to 0821 on the same articles of the law. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Zakon dopušta oslobađanje od upisa do navršenih sedam godina, a pravilnik zabranjuje odgodu ako dijete sedam godina puni tokom školske godine, što je gotovo svaki školski obveznik.",
+  "found_in": "MH-3483",
+  "found_at": "2027-01-02"
+}

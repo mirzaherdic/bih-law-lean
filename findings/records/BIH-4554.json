@@ -1,0 +1,32 @@
+{
+  "id": "BIH-4554",
+  "title": "Pupil of Kanton Sarajevo back from an international exchange whose foreign curriculum differs considerably: exams are ordered when the certificate is recognised (Pravilnik 10/25 čl. 9 st. 1) vs no duty to sit exams in the differences (Zakon 27/24 čl. 9 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o nostrifikaciji i ekvivalenciji inostranih svjedodžbi/obrazovnih isprava u osnovnoj i srednjoj školi",
+      "gazette": "Službene novine Kantona Sarajevo 10/25, 29/26",
+      "article": "čl. 9 st. 1",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Pravilnik%20o%20nostrifikaciji%20i%20ekvivalenciji%20inostranih%20svjedo%C4%91bi%20obrazovnih%20isprava%20SN%20KS%2010%2025.pdf",
+      "quote": "utvrđuje se obaveza polaganja razrednih odnosno predmetnih ispita ako se u postupku nostrifikacije odnosno ekvivalencije inostrane svjedodžbe utvrdi da se nastavni plan i program po kojim je inostrana svjedodžba stečena znatno razlikuju od nastavnog plana i programa u Kantonu Sarajevo."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 9 st. 4",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "nemaju obavezu pohađanja posebnog programa iz stava (2) ovog člana, niti imaju obavezu polaganja razlike predmeta."
+    }
+  ],
+  "explanation": "Found in MH-3483. Addressee: the Ministry, which decides on recognition, and the pupil. Witness: a pupil spends the third grade of a gymnasium in the United States on an international exchange programme and brings back its certificate of completion; the curriculum there differs considerably. The rulebook orders class or subject exams, the law says the pupil has no duty to sit the differences. The rulebook has no exception for exchange pupils. Priority: law over rulebook. Doubt: recognition may not be needed for an exchange year at all; the rulebook covers every foreign certificate of a completed grade and čl. 9 of the law puts st. 4 among the rules on recognition. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Zakon učenike s međunarodne razmjene oslobađa polaganja razlike predmeta, a pravilnik nalaže ispite svima kojima se program znatno razlikuje.",
+  "found_in": "MH-3483",
+  "found_at": "2027-01-02"
+}

@@ -70,7 +70,7 @@ Acts: `canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-o
 
 ## Admission of school workers, enrolment, recognition of certificates: norms (MH-3178)
 
-The four acts of MH-3008 named in that title: 234, 65, 214 and 63 norms, every paragraph and list item linked, the nine printed forms included (`#obrazac-1a`, `#obrazac-N-E-1`). Search: MH-3483. Further leads, not findings; "the law" is the law on schools 27/24:
+The four acts of MH-3008 named in that title: 234, 65, 214 and 63 norms, every paragraph and list item linked, the nine printed forms included (`#obrazac-1a`, `#obrazac-N-E-1`). Search: MH-3483 (done: BIH-4543 to 4562; every lead below is answered in `documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md`). Leads as noted then; "the law" is the law on schools 27/24:
 
 - **Postponed enrolment**: 19/25 čl. 9 st. (3) forbids postponement when the child turns seven during the school year. By the law, čl. 63 st. (3), a child is of school age when five and a half by 1 March, so turns six by 1 September and seven by the
   next one; the school year ends on 31 August (čl. 44 st. (4)). Almost no child of school age is then left whose start st. (1), (2), (4) and (6) could postpone, nor for the law, čl. 63 st. (6).

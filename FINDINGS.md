@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1766** (cross-checked: **1766**) · Candidates: **1614** · Rejected: **887**
+Certified: **1766** (cross-checked: **1766**) · Candidates: **1634** · Rejected: **887**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -31523,6 +31523,38 @@ Who: the canton's ministry for veterans and the municipal services, and a demobi
 - **Canton Zapadnohercegovački**, Zakon o dopunskim pravima branitelja i članova njihovih obitelji, čl. 9 st. 1 (Narodne novine Županije Zapadnohercegovačke 3/20, 17/20, 9/22, 22/22) [source](https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx)
   > Razvojačenim braniteljem smatra se pripadnik Oružanih snaga
 
+### BIH-4551 · Pupil from another canton or entity without an external matura and secondary school in Kanton Sarajevo: may be enrolled only behind the last ranked pupil, with no points in place of the matura (Odluka 11/25 čl. 18 st. 3) vs enrolled under the same conditions as pupils of the Canton (Zakon 27/24 čl. 68 st. 1)
+
+Severity: high · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-3483. Addressee: the secondary school that enrols. Witness: two pupils with top marks; the matura was not held where the first went to school, in another canton, and the second, of Kanton Sarajevo, missed it for a good reason. The second gets an equivalent of up to 30 points (čl. 18 st. 4), as do pupils from abroad and from schools with foreign programmes (st. 2); the first gets none, is compared with the last admitted pupil without them and even then only "may" be enrolled. The law orders the same conditions. Priority: law over the Government's decision; the decision repeats the rule in čl. 22 st. 1, so the clash is also inside it, and the state framework law asks for equal competition. Doubts: (1) "iste uvjete" may mean the same formula for all, with zero for an exam not taken; the equivalent for others speaks against it; (2) st. 3 may be an extra way in after the lists are closed, beside an ordinary application. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo, čl. 18 st. 3 (Službene novine Kantona Sarajevo 11/25, 37/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf)
+  > Učeniku koji je završio osnovnu školu u Bosni i Hercegovini izvan Kantona Sarajevo, a nije polagao maturu ili nema položenu maturu, može se omogućiti upis u školu za koju ispunjava kriterije iz člana 17. ove odluke i uz uslov da ima jednak ili veći broj bodova od učenika koji je bio posljednji na rang listi, a koji je ostvario pravo na upis u toj školi.
+- **Canton Sarajevo**, Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo, čl. 18 st. 4 (Službene novine Kantona Sarajevo 11/25, 37/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf)
+  > Ukoliko kandidat sa područja Kantona Sarajevo iz opravdanih razloga ne pristupi polaganju ispita ili ukoliko se ne organizuje eksterna matura u Kantonu Sarajevo, određuje se ekvivalent bodova za eksternu maturu
+- **Canton Sarajevo**, Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo, čl. 18 st. 2 (Službene novine Kantona Sarajevo 11/25, 37/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf)
+  > upisuje ekvivalent bodova koji se dobije tako što se zbir općeg uspjeha u posljednja četiri razreda osnovne škole pomnoži s koeficijentom 1,50.
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 68 st. 1 (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > Učenici državljani BiH koji su završili osnovnu školu u BiH izvan Kantona upisuju se pod istim uvjetima kao i učenici s područja Kantona.
+- **Canton Sarajevo**, Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo, čl. 22 st. 1 (Službene novine Kantona Sarajevo 11/25, 37/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf)
+  > upisuju se pod istim uslovima kao i učenici s područja Kantona Sarajevo.
+- **BiH (state)**, Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini, čl. 12 (Službeni glasnik BiH 18/03) [source](https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf)
+  > Učenici po završetku osnovnog obrazovanja imaju pravo konkurirati za prijem u bilo koju srednju školu u Bosni i Hercegovini. Upis u ove škole zasnivat će se na uslovima jednakopravnog natjecanja.
+
+### BIH-4555 · Public school in Kanton Sarajevo hiring without a competition under collective agreements (Pravilnik 8/25 čl. 7 st. 1; Zakon 27/24 čl. 99 st. 9) vs hiring in a cantonal public institution only after the mandatory public notice (FBiH Zakon o radu čl. 20a st. 2)
+
+Severity: high · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-3483. Addressee: a primary or secondary school that is a public institution of the Canton. Witness: a school employs a teacher, until then without a job, for an indefinite time without a notice, in a case the collective agreement names. The cantonal rules allow it, the federal law forbids it and has no exception. Priority: federal law over cantonal rules (Ustav FBiH); the federal labour law's čl. 20a leaves the cantons the procedure (st. 4), not whether there is a notice. Same question as BIH-0050 (federal decree) and BIH-1470 (Kanton 10), both certified. Doubts: (1) the collective agreements are not in corpus/, so which cases they name is not known; the clash needs at least one new admission among them; (2) a transfer of a redundant worker (čl. 99 st. 3) may be no new admission and is not claimed. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 7 st. 1 (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF)
+  > Radni odnos na određeno i neodređeno vrijeme se može zasnovati i bez objavljivanja konkursa na način i pod uslovima definisanim važećim kolektivnim ugovorima
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 99 st. 9 (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > Izuzetno, radni odnos može se zasnovati ugovorom o radu na određeno ili na neodređeno vrijeme i bez javnog konkursa u skladu sa kolektivnim ugovorom.
+- **Federation of BiH**, Zakon o radu, čl. 20a st. 2 (Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24) [source](https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf)
+  > kao i u javnim ustanovama i javnim preduzećima čiji je osnivač Federacija, kanton, grad ili općina, te u privrednim društvima u kojima Federacija, kanton, grad ili općina učestvuje sa više od 50% ukupnog kapitala, prijem u radni odnos vrši se nakon provedene procedure obaveznog javnog oglašavanja za prijem u radni odnos.
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -47864,6 +47896,235 @@ Who: a veterinarian from Serbia, a citizen of Serbia only, with three years of w
 - **Federation of BiH**, Ustav Federacije Bosne i Hercegovine, čl. VII.3 (Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts) [source](https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf)
   > U slučaju nesaglasnosti međunarodnog ugovora, odnosno sporazuma i zakonodavstva, preovladava međunarodni ugovor, odnosno sporazum.
 
+### BIH-4543 · Child who turns seven during the school year in Kanton Sarajevo: enrolment in the first grade cannot be postponed (Pravilnik 19/25 čl. 9 st. 3) vs a child of school age may be released from enrolment until seven completed years (Zakon 27/24 čl. 63 st. 6)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-3483. Addressee: the head of the school, who decides on the postponement (rulebook čl. 9 st. 4). Witness: a child born on 15 January 2020 is due to enrol for 2026/27 and turns seven on 15 January 2027; the commission finds the child not mature. The law lets the school release the child until that day, the rulebook forbids any postponement. The bar takes nearly everything the law gives: a child who was five and a half by 1 March was born by about 1 September six years before, so turns seven between 2 September and 1 September of the next year, inside the school year except at its last day. Priority: law over the minister's rulebook. Doubts: (1) st. 3 may be meant to carry out the limit "najdalje do navršenih sedam godina", since a postponement lasts a whole school year (st. 6) and would end after the seventh birthday; then the law's release could hardly ever be given; (2) a release to the birthday means enrolment in the middle of the year. St. 2 of the rulebook repeats the law, so the same clash stands inside čl. 9. Related: BIH-0819 to 0821 on the same articles of the law. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Pravilnik o uvjetima za upis učenika u prvi razred osnovne škole, čl. 9 st. 3 (Službene novine Kantona Sarajevo 19/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-05/Pravilnik%20o%20%20uvjetima%20za%20upis%20u%C4%8Denika%20u%20prvi%20razred%20osnovne%20%C5%A1kole%20SN%20KS%2019%2025.pdf)
+  > Upis djeteta u prvi razred osnovne škole ne može se odgoditi ukoliko će dijete u toku školske godine napuniti sedam godina života.
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 63 st. 6 (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > Na osnovu mišljenja komisije iz člana 64. stav (1) ovog zakona, školski obveznik može se privremeno osloboditi upisa u redovnu školu, najdalje do navršenih sedam godina života.
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 63 st. 3 (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > Školskim obveznikom redovne osnovne škole smatra se dijete koje do 1. marta tekuće godine navrši pet i po godina života.
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 44 st. 4 (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > Školska godina u pravilu počinje 1. septembra, a završava se 31. augusta naredne godine.
+- **Canton Sarajevo**, Pravilnik o uvjetima za upis učenika u prvi razred osnovne škole, čl. 9 st. 2 (Službene novine Kantona Sarajevo 19/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-05/Pravilnik%20o%20%20uvjetima%20za%20upis%20u%C4%8Denika%20u%20prvi%20razred%20osnovne%20%C5%A1kole%20SN%20KS%2019%2025.pdf)
+  > Na osnovu mišljenja iz stava (1) ovog člana dijete se može privremeno osloboditi upisa u redovnu školu najdalje do navršenih sedam godina života.
+
+### BIH-4544 · Appeal against the head's decision on postponing enrolment in the first grade in Kanton Sarajevo: five days (Pravilnik 19/25 čl. 9 st. 7) vs 15 days unless a law sets another time (FBiH Zakon o upravnom postupku čl. 227 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3483. Addressee: the school board, which decides on the appeal. Witness: a parent receives the decision on 1 June and appeals on 10 June. Under the rulebook the appeal is late, under the procedure law it is in time and must be decided. Priority: the federal law yields only to a time limit in a law; the school law 27/24 sets none for this decision and a rulebook is no law. Same question as BIH-0381 and BIH-0827, there with a limit in a law. Doubt: whether the head's decision is an administrative act of a body with public powers (ZUP čl. 1); the rulebook itself opens the administrative dispute against the final decision (st. 8). Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Pravilnik o uvjetima za upis učenika u prvi razred osnovne škole, čl. 9 st. 7 (Službene novine Kantona Sarajevo 19/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-05/Pravilnik%20o%20%20uvjetima%20za%20upis%20u%C4%8Denika%20u%20prvi%20razred%20osnovne%20%C5%A1kole%20SN%20KS%2019%2025.pdf)
+  > mogućnosti žalbe školskom odboru na odluku direktora iz stava (4) ovog člana u roku od pet dana od dana dostavljanja odluke roditelju.
+- **Canton Sarajevo**, Pravilnik o uvjetima za upis učenika u prvi razred osnovne škole, čl. 9 st. 8 (Službene novine Kantona Sarajevo 19/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-05/Pravilnik%20o%20%20uvjetima%20za%20upis%20u%C4%8Denika%20u%20prvi%20razred%20osnovne%20%C5%A1kole%20SN%20KS%2019%2025.pdf)
+  > Odluka školskog odbora je konačna i protiv iste nije dopuštena žalba, ali se može pokrenuti upravni spor
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 227 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno.
+
+### BIH-4545 · Forming first-grade classes in Kanton Sarajevo: only the members of the enrolment commission take part (Pravilnik 19/25 čl. 10 st. 2) vs the teachers' council assigns pupils to classes (Zakon 27/24 čl. 115 st. 3 tač. l)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-3483. Addressee: the teachers' council (nastavničko vijeće) of a primary school. Witness: a school enrols 60 pupils in two first-grade classes. The law makes their assignment to classes a task of the council; the rulebook shuts everyone but the members of the commission out of it ("isključivo"). Priority: law over rulebook. Doubt: the commission may be read to form the classes and the council to adopt the result; but taking part in a decision is what the rulebook reserves, and the council is made up of all teachers. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Pravilnik o uvjetima za upis učenika u prvi razred osnovne škole, čl. 10 st. 2 (Službene novine Kantona Sarajevo 19/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-05/Pravilnik%20o%20%20uvjetima%20za%20upis%20u%C4%8Denika%20u%20prvi%20razred%20osnovne%20%C5%A1kole%20SN%20KS%2019%2025.pdf)
+  > U formiranju odjeljenja učestvuju isključivo imenovani članovi Komisije.
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 115 st. 3 tač. l (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > vrši raspored učenika u odjeljenja
+
+### BIH-4546 · Candidate of 18 or more for the first grade of secondary school in Kanton Sarajevo, with a recommendation of the social service or a specialist: no right to enrol (Odluka 11/25 čl. 1 st. 1) vs right to enrol as an exception (Zakon 27/24 čl. 63 st. 9)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-3483. Addressee: the secondary school that enrols. Witness: a candidate finished primary school late after a long illness, turns 18 in October of the year of enrolment and has a specialist's recommendation. The law gives the right to enrol, the decision gives it only to those under 18 and has no exception. Priority: law over the Government's decision. Doubts: (1) the decision may be read as silent on the exception, which then applies directly from the law; its list of who has the right is closed in form, as is st. 2 for pupils with difficulties; (2) enrolment "u statusu redovnog učenika" could leave the others another status, which the law does not do in čl. 63 st. 9. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo, čl. 1 st. 1 (Službene novine Kantona Sarajevo 11/25, 37/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf)
+  > Pravo upisa u prvi razred srednje škole u statusu redovnog učenika imaju kandidati sa završenom osnovnom školom, koji nisu stariji od 18 godina, odnosno koji do kraja tekuće godine ne navršavaju 18 godina života.
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 63 st. 9 (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > Izuzetno, pravo upisa u prvi razred srednje škole imaju i kandidati koji navršavaju ili imaju navršenih 18 godina života do kraja tekuće godine, uz preporuku nadležne službe socijalne zaštite ili ljekara specijaliste.
+
+### BIH-4547 · Pupil with a disability aged 18 to 21 and the first grade of secondary school in Kanton Sarajevo: the age limit of 22 is only for pupils with developmental difficulties (Odluka 11/25 čl. 1 st. 2) vs also for pupils with disabilities (Zakon 27/24 čl. 63 st. 8)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-3483. Addressee: the secondary school that enrols. Witness: a candidate of 19 who uses a wheelchair and has no developmental difficulty. The law gives the right until 22, the decision applies the general limit of 18. The law names the two groups side by side, here and in čl. 63 st. 7, so the one does not contain the other. Priority: law over the Government's decision. Doubt: the decision may use "učenici s teškoćama u razvoju" for both groups; it has no definition. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo, čl. 1 st. 2 (Službene novine Kantona Sarajevo 11/25, 37/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf)
+  > Pravo upisa u prvi razred srednje škole za učenike s teškoćama u razvoju imaju kandidati koji pored ostalih uslova, ispunjavaju uslov da do kraja tekuće godine ne navršavaju 22 godine života.
+- **Canton Sarajevo**, Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo, čl. 1 st. 1 (Službene novine Kantona Sarajevo 11/25, 37/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf)
+  > koji nisu stariji od 18 godina, odnosno koji do kraja tekuće godine ne navršavaju 18 godina života
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 63 st. 8 (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > odnosno učenici s teškoćama u razvoju i učenici s invaliditetom uz uvjet da do kraja tekuće godine ne navršavaju 22 godine života.
+
+### BIH-4549 · Changing the enrolment plan of private secondary schools, the Gazi Husrev-begova medresa and the Catholic school centre in Kanton Sarajevo: decided by the founder (Odluka 11/25 čl. 2 st. 3) vs only with the Government's consent (Zakon 27/24 čl. 66 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-3483. Addressee: the founder of a private secondary school. Witness: in June the founder adds one class of 24 pupils to the plan without asking the Government. The decision lets the founder decide, the law allows a change only with the Government's consent. Priority: law over the Government's decision. Doubts: (1) the plan of čl. 2 st. 1 is the plan for public schools, so private schools may not be in it at all, but the exception of st. 3 would then except nothing, and the law speaks of "broj kandidata po školama" without limiting it to public ones; (2) the Government adopted the decision and might be said to have consented in advance, without knowing the change. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo, čl. 2 st. 3 (Službene novine Kantona Sarajevo 11/25, 37/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf)
+  > Izmjene i dopune, odnosno proširenje Plana upisa iz stava (1) i (2) ovog člana može odobriti samo Vlada, osim za privatne srednje škole, Javnu ustanovu Gazi Husrev-begova medresa i Katolički školski centar (Opća-realna gimnazija i Srednja medicinska škola), čiju odluku donosi osnivač
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 66 st. 3 (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > Elemente iz stava (2) ovog člana utvrđuje Vlada, na prijedlog Ministarstva najkasnije do 30. marta tekuće godine i isti se može mijenjati samo uz saglasnost Vlade.
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 66 st. 2 tač. a (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > plan upisa u prvi razred srednje škole (broj kandidata po školama i zanimanjima)
+
+### BIH-4550 · Enrolment in the Catholic school centre and the Gazi Husrev-begova medresa in Kanton Sarajevo: by special criteria the founder adopts (Odluka 11/25 čl. 2 st. 5, čl. 7 st. 1) vs the criteria for the first grade of secondary school are set by the Government (Zakon 27/24 čl. 66 st. 2 tač. b, st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-3483. Addressee: the school that enrols. Witness: a pupil of the Catholic primary school applies to the Catholic gymnasium; the founder's criteria, seen by the Ministry but adopted by no public body, decide alone ("isključivo"). Under the law criteria the Government has set decide, and the right to enrol comes from the ranking list after applications in EMIS. Priority: law over the Government's decision. Doubts: (1) the Government set the criteria by referring to those of the founder; the law gives it the power to set them and no power to pass it on; (2) čl. 66 may concern public schools only, but it speaks of the secondary school without a limit and the decision itself claims to cover public and private schools (čl. 4 st. 1); (3) agreements with the churches may give the founder this right; the text of the law names none here. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo, čl. 7 st. 1 (Službene novine Kantona Sarajevo 11/25, 37/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf)
+  > upisuju se isključivo prema posebnim kriterijima koje donosi osnivač škole i iste dostavlja Ministarstvu na uvid.
+- **Canton Sarajevo**, Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo, čl. 2 st. 5 (Službene novine Kantona Sarajevo 11/25, 37/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf)
+  > dio putem Informacionog sistema EMIS, a dio po posebnim kriterijima koje donosi osnivač škole.
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 66 st. 2 tač. b (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > kriterije za upis učenika u prvi razred.
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 66 st. 3 (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > Elemente iz stava (2) ovog člana utvrđuje Vlada, na prijedlog Ministarstva najkasnije do 30. marta tekuće godine i isti se može mijenjati samo uz saglasnost Vlade.
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 67 st. 1 (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > Pravo upisa u prvi razred srednje škole imaju učenici koji se nalaze na rang listi primljenih učenika škole nakon realizacije prijava za upis u prvi razred srednje škole putem informacionog sistema EMIS.
+
+### BIH-4552 · Decision of the Ministry on recognising a foreign school certificate in Kanton Sarajevo: no appeal (Pravilnik 10/25 čl. 8 st. 3) vs a party may appeal and only a law may exclude it (FBiH Zakon o upravnom postupku čl. 11 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-3483. Addressee: the applicant and the Ministry. Witness: the Ministry refuses to recognise a certificate. The rulebook excludes the appeal; the procedure law, which the rulebook itself applies, lets only a law do so. The school law 27/24 čl. 9 gives the Ministry the recognition and the minister the rulebook, and excludes the appeal only against the Ministry's decision on enrolment (st. 8), not on recognition. Priority: federal law over a cantonal rulebook. Doubt: ZUP čl. 11 st. 2 lets an appeal be made where there is no body of second instance only if a law provides it; whether a decision of a cantonal ministry has such a body depends on ZUP čl. 221 and 222. BIH-1246 was rejected because there a law excluded the appeal. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Pravilnik o nostrifikaciji i ekvivalenciji inostranih svjedodžbi/obrazovnih isprava u osnovnoj i srednjoj školi, čl. 8 st. 3 (Službene novine Kantona Sarajevo 10/25, 29/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Pravilnik%20o%20nostrifikaciji%20i%20ekvivalenciji%20inostranih%20svjedo%C4%91bi%20obrazovnih%20isprava%20SN%20KS%2010%2025.pdf)
+  > Rješenje je konačno u upravnom postupku i protiv njega nije dopuštena žalba, ali se može pokrenuti upravni spor
+- **Canton Sarajevo**, Pravilnik o nostrifikaciji i ekvivalenciji inostranih svjedodžbi/obrazovnih isprava u osnovnoj i srednjoj školi, čl. 7 st. 4 (Službene novine Kantona Sarajevo 10/25, 29/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Pravilnik%20o%20nostrifikaciji%20i%20ekvivalenciji%20inostranih%20svjedo%C4%91bi%20obrazovnih%20isprava%20SN%20KS%2010%2025.pdf)
+  > U postupku nostrifikacije odnosno ekvivalencije inostrane svjedodžbe primjenjuju se odredbe Zakona o upravnom postupku
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 11 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Protiv rješenja donesenog u prvom stupnju stranka ima pravo žalbe. Samo zakonom može se propisati da u pojedinim upravnim stvarima žalba nije dopuštena, i to ako se na drugi način osigura zaštita prava i zakonitosti.
+
+### BIH-4554 · Pupil of Kanton Sarajevo back from an international exchange whose foreign curriculum differs considerably: exams are ordered when the certificate is recognised (Pravilnik 10/25 čl. 9 st. 1) vs no duty to sit exams in the differences (Zakon 27/24 čl. 9 st. 4)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-3483. Addressee: the Ministry, which decides on recognition, and the pupil. Witness: a pupil spends the third grade of a gymnasium in the United States on an international exchange programme and brings back its certificate of completion; the curriculum there differs considerably. The rulebook orders class or subject exams, the law says the pupil has no duty to sit the differences. The rulebook has no exception for exchange pupils. Priority: law over rulebook. Doubt: recognition may not be needed for an exchange year at all; the rulebook covers every foreign certificate of a completed grade and čl. 9 of the law puts st. 4 among the rules on recognition. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Pravilnik o nostrifikaciji i ekvivalenciji inostranih svjedodžbi/obrazovnih isprava u osnovnoj i srednjoj školi, čl. 9 st. 1 (Službene novine Kantona Sarajevo 10/25, 29/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Pravilnik%20o%20nostrifikaciji%20i%20ekvivalenciji%20inostranih%20svjedo%C4%91bi%20obrazovnih%20isprava%20SN%20KS%2010%2025.pdf)
+  > utvrđuje se obaveza polaganja razrednih odnosno predmetnih ispita ako se u postupku nostrifikacije odnosno ekvivalencije inostrane svjedodžbe utvrdi da se nastavni plan i program po kojim je inostrana svjedodžba stečena znatno razlikuju od nastavnog plana i programa u Kantonu Sarajevo.
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 9 st. 4 (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > nemaju obavezu pohađanja posebnog programa iz stava (2) ovog člana, niti imaju obavezu polaganja razlike predmeta.
+
+### BIH-4557 · Person once convicted and a job in the public schools of Kanton Sarajevo: must declare no conviction for an offence punishable by six months or more, without a limit of time, or the application is rejected (Pravilnik 8/25 Obrazac 2, čl. 15 st. 1 tač. e, čl. 14 st. 9) vs bars only by law, at most ten years after the punishment, never after a fine or suspended sentence (FBiH Krivični zakon čl. 117 st. 2, 3, čl. 119 st. 2, čl. 121 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-3483. Addressee: the school that hires and the applicant. Witness: a teacher fined two years ago for an offence punishable by up to a year of prison applies for a post. The applicant cannot truthfully sign the form and the application without it is rejected; under the criminal code no legal consequence follows a fine. The same holds for a suspended sentence and for a prison sentence served eleven years ago and not yet deleted. This bar on being hired stands in the form of a rulebook. The school law 27/24 bars convicted heads (čl. 109 st. 10, BIH-2190) and ends the employment of workers convicted of such offences (čl. 105 st. 4, BIH-2657), both certified against the criminal code; neither speaks of a worker who is yet to be hired. Priority: federal law over a cantonal rulebook. Doubts: (1) the form asks for a statement and no article says that one who cannot give it is ineligible; the effect comes from čl. 14 st. 9 and 15 st. 1; (2) a deleted conviction need not be declared. Not claimed: convictions for sexual offences against children (second item of the form), which special laws may cover. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, Obrazac 2 (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf)
+  > - Nisam lice protiv kog je potvrđena optužnica ili izrečena pravosnažna presuda ili mjera zbog počinjenog jednog ili više krivičnih djela za krivična djela za koja se shodno odredbama Krivičnog zakona Federacije Bosne i Hercegovine … može izreći kazna zatvora u trajanju od šest mjeseci i više
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 15 st. 1 tač. e (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF)
+  > potpisanu izjavu na Obrascu 2. koji je sastavni dio ovog pravilnika, ovjerenu kod nadležnog općinskog organa;
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 14 st. 9 (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf)
+  > Prijava aplikanta/kandidata se odbacuje ako aplikant/kandidat nije priložio obaveznu dokumentaciju
+- **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 117 st. 2 (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm)
+  > Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne.
+- **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 117 st. 3 (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm)
+  > Pravne posljedice osude mogu se propisati samo zakonom i nastupaju po sili zakona kojim su propisane.
+- **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 119 st. 2 (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm)
+  > Pravne posljedice osude koje se sastoje u zabrani sticanja određenih prava traju najduže deset godina od dana izdržane, oproštene ili zastarjele kazne
+- **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 121 st. 1 (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm)
+  > osuđene osobe uživaju sva prava utvrđena ustavom, zakonom i drugim propisima i mogu sticati sva prava, osim onih koja su im ograničena sigurnosnom mjerom ili nastupanjem pravne posljedice osude.
+
+### BIH-4558 · Person charged with an offence punishable by six months to five years and a job in the public schools of Kanton Sarajevo: must declare no confirmed indictment or the application is rejected (Pravilnik 8/25 Obrazac 2, čl. 15 st. 1 tač. e, čl. 14 st. 9) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3483. Addressee: the school that hires. Witness: an indictment for an offence punishable by six months to five years is confirmed against an applicant for a teaching post; there is no judgment. The applicant cannot sign the form, so the application is rejected; the procedure law lets a limitation of rights because of the proceedings begin only on the day of the convicting judgment. Priority: federal law over a cantonal rulebook. Same family as BIH-3301 (heads of the same schools) and BIH-2676 (workers already employed, čl. 105 st. 3), both certified. Doubts: as in BIH-3301, whether not being admitted to a post is a "ograničenje određenih prava"; and the bar comes only from a statement required with the application. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, Obrazac 2 (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf)
+  > - Nisam lice protiv kog je potvrđena optužnica ili izrečena pravosnažna presuda ili mjera zbog počinjenog jednog ili više krivičnih djela za krivična djela za koja se shodno odredbama Krivičnog zakona Federacije Bosne i Hercegovine … može izreći kazna zatvora u trajanju od šest mjeseci i više
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 15 st. 1 tač. e (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF)
+  > potpisanu izjavu na Obrascu 2. koji je sastavni dio ovog pravilnika, ovjerenu kod nadležnog općinskog organa;
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 14 st. 9 (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf)
+  > Prijava aplikanta/kandidata se odbacuje ako aplikant/kandidat nije priložio obaveznu dokumentaciju
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 19 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna.
+
+### BIH-4559 · Applicant for any post in the public schools of Kanton Sarajevo must declare having no infectious or mental illness (Pravilnik 8/25 Obrazac 2, čl. 15 st. 1 tač. e) vs an employer may not ask for data without a direct link to the employment, health status above all (FBiH Zakon o radu čl. 29, čl. 8 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3483. Addressee: the school as employer. Witness: an applicant for the post of accountant is treated for a mild depression that does not affect the work. The form, obligatory for every post, makes the applicant deny any mental illness, or the application is rejected; the federal law forbids asking for health data without a direct link to the employment. Priority: federal law over a cantonal rulebook. Doubts: (1) "neposredna veza" is an open term and a contagious illness can matter at any post in a school; the claim is strongest for a mental illness with no effect on the work; (2) the school law čl. 96 st. 2 keeps people with such illnesses out of work in a school, so the link may be said to come from that law; it asks for a medical procedure, not for a statement to the employer, and is itself a cantonal law. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, Obrazac 2 (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf)
+  > - Nisam lice koje je alkoholičar ili ovisnik o opijatima, te lice koje boluje od zarazne ili duševne bolesti.
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 15 st. 1 tač. e (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF)
+  > potpisanu izjavu na Obrascu 2. koji je sastavni dio ovog pravilnika, ovjerenu kod nadležnog općinskog organa;
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 14 st. 9 (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf)
+  > Prijava aplikanta/kandidata se odbacuje ako aplikant/kandidat nije priložio obaveznu dokumentaciju
+- **Federation of BiH**, Zakon o radu, čl. 29 (Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24) [source](https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf)
+  > Prilikom postupka odabira kandidata za radno mjesto (razgovor, testiranje, anketiranje i sl.) i zaključivanja ugovora o radu poslodavac ne može tražiti od radnika podatke koji nisu u neposrednoj vezi sa radnim odnosom, a naročito u vezi sa odredbom člana 8. ovog zakona.
+- **Federation of BiH**, Zakon o radu, čl. 8 st. 1 (Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24) [source](https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf)
+  > zdravstveni status
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 96 st. 2 (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > licu za koje se odgovarajućom medicinskom procedurom utvrdi da nije sposoban za rad, da je alkoholičar, ovisnik o narkoticima, kao i lice koje boluje od zarazne ili duševne bolesti.
+
+### BIH-4560 · Teacher with a professional title earned elsewhere in BiH applying to a public school in Kanton Sarajevo: points only for a title decided under the canton's own regulation (Pravilnik 8/25 čl. 11 st. 3) vs public documents on teachers' professional qualifications are equally valid throughout BiH (Okvirni zakon čl. 14)
+
+Severity: medium · Kind: duty conflict · Scope: entity vs state
+
+Found in MH-3483. Addressee: the school and its commission, which score the applicants. Witness: a teacher holds the title of adviser (savjetnik) by a decision of a school in Zenica. In Kanton Sarajevo the title brings nothing, the same title decided there seven points. Priority: state law over a cantonal rulebook; the framework law sets the equal validity. Doubts: (1) a decision on a title may be no "javna isprava o profesionalnim kvalifikacijama" but a step in a career with one employer; the decision is a school's, under public rules; (2) čl. 14 goes on to let qualifications be recognised under set standards. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 11 st. 3 (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF)
+  > Primjena bodovanja po osnovu stava (1) tač. a), b) i c) ovog člana vrši se na osnovu rješenja o sticanju posebnog stručnog zvanja relevantnog za obavljanje posla na koji aplikant/kandidat konkuriše, a koje izdaje poslodavac u skladu sa podzakonskim propisom kojim se reguliše ocjenjivanje, napredovanje i stjecanje stručnih zvanja odgajatelja, nastavnika i stručnih saradnika u predškolskim ustanovama, osnovnim i srednjim školama i domovima učenika u Kantonu Sarajevo.
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 11 st. 1 tač. b (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF)
+  > savjetnik, viši stručni saradnik, konsultant, referent 7 bodova i
+- **BiH (state)**, Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini, čl. 14 (Službeni glasnik BiH 18/03) [source](https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf)
+  > Javne isprave o obrazovnim i profesionalnim kvalifikacijama nastavnika imaju jednaku važnost u Bosni i Hercegovini.
+
+### BIH-4561 · Foreigner with permanent residence or refugee status applying for a job in the public schools of Kanton Sarajevo: the application without a certificate of BiH citizenship is rejected (Pravilnik 8/25 čl. 15 st. 1 tač. d, čl. 14 st. 9) vs right to work without a work permit (Zakon o strancima čl. 78)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Found in MH-3483. Addressee: the school that hires. Witness: a native speaker of German with permanent residence in Sarajevo and a recognised teacher's degree applies for a post of German teacher. The rulebook makes the certificate of citizenship obligatory for every post, which the applicant cannot have, and the application is rejected; the state law gives the applicant the right to work. Priority: state law over a cantonal rulebook. Doubts: (1) čl. 78 may only waive the work permit and leave the conditions of each post to other rules; (2) a law might reserve posts for citizens, but the school law 27/24 has no condition of citizenship for workers (all its articles searched). Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 15 st. 1 tač. d (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF)
+  > uvjerenje o državljanstvu Bosne i Hercegovine (ne starije od šest mjeseci);
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 15 st. 1 (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF)
+  > Prilikom prijave na konkurs aplikant/kandidat je obavezan dodati sljedeću obaveznu dokumentaciju:
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 14 st. 9 (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf)
+  > Prijava aplikanta/kandidata se odbacuje ako aplikant/kandidat nije priložio obaveznu dokumentaciju
+- **BiH (state)**, Zakon o strancima, čl. 78 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Pravo na rad u BiH bez obaveze pribavljanja radne dozvole omogućeno je strancima koji u BiH imaju: … a) odobren stalni boravak
+
+### BIH-4562 · Years of service of an applicant for the post of associate (saradnik) in the public schools of Kanton Sarajevo: scored under Pravilnik 8/25 čl. 8 tač. b, but čl. 10 gives points only to teachers, professional associates and support staff
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Found in MH-3483. Who: an applicant for the post of administrative worker and the commission that scores. The rulebook names the associate beside the professional associate in čl. 9 and 11, and the canton's standards have the post as a class of its own (Prilog I.6, II.6), apart from the support staff (I.12, II.12). The rules on years of service, which carry most of the points (up to 111), name the other three classes only. Doubts: (1) the associate may be meant to fall under the support staff of čl. 10 st. 3; standards I.7 no. 21 speak of "administrativnog radnika i ostalog osoblja za podršku", which puts the administrative worker among them; (2) the commission may then apply st. 3 and nothing is missing. The kind has no proof predicate, so this stays a candidate. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- Intended domain: all applicants scored in a competition for a job in a public school (čl. 8)
+- declared in: Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 8
+- Situation with no applicable outcome: An applicant with ten years of service applies for the post of administrative worker (saradnik). Čl. 10 st. 1 to 3 give points for teachers, professional associates and support staff; no paragraph names the associate.
+- Provisions read: Pravilnik 8/25 čl. 1-25 and Obrazac 1, 1a, 2 (all articles); Zakon 27/24 čl. 97, 99; Odluka o pedagoškim standardima Prilog I.6, I.7, I.12, II.6, II.7, II.12
+- Why not silence or a discretion: Čl. 8 orders the scoring by years of service and čl. 10 sets fixed points for each class; nothing leaves the number of points to the commission.
+
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 8 (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf)
+  > aplikanti/kandidati se boduju po sljedećim kriterijima:
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 8 tač. b (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf)
+  > radni staž;
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 10 st. 1 (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF)
+  > Aplikant/kandidat koji konkuriše za posao nastavnika po osnovu radnog staža, za svaki navršeni mjesec, dobija sljedeći broj bodova:
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 10 st. 2 (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF)
+  > Aplikant/kandidat koji konkuriše za posao stručnog saradnika po osnovu radnog staža, za svaki navršeni mjesec, dobija sljedeći broj bodova:
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 10 st. 3 (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF)
+  > Aplikant/kandidat koji konkuriše za posao osoblja za podršku i funkcioniranje rada škole u ustanovi, po osnovu radnog staža, za svaki navršeni mjesec, dobija sljedeći broj bodova:
+- **Canton Sarajevo**, Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo, čl. 9 st. 1 (Službene novine Kantona Sarajevo 8/25, 37/25, 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf)
+  > na radno mjesto nastavnika, stručnog saradnika ili saradnika
+- **Canton Sarajevo**, Odluka o pedagoškim standardima i normativima za odgoj i obrazovanje u osnovnoj i srednjoj školi, Prilog I.6 (Službene novine Kantona Sarajevo 3/25, 29/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-01/Pedago%C5%A1ki%20standardi%20i%20normativi%20za%20%20odgoj%20i%20obrazovanje%20u%20O%C5%A0%20i%20S%C5%A0%20%20%20SNKS%203%2025.pdf)
+  > Za provođenje pomoćnih poslova administracije i tehničkih poslova škola ima saradnika:
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -55152,6 +55413,47 @@ a) individulano prema uputstvu ovlaštenog ljekara medicine ili ljekara dentalne
   > Nije potrebno označiti medicinska sredstva koja su: … izrađena po narudžbi za pojedinačnog pacijenta ili korisnika.
 - **BiH (state)**, Pravilnik o medicinskim sredstvima, čl. 39 tač. b (Službeni glasnik BiH 4/10, 21/22) [source](https://www.sluzbenilist.ba/page/akt/G6iS6vOUz88=)
   > Nepotrebno je označiti medicinska sredstva: … izrađen po narudžbi za pojedinog pacijenta ili korisnika.
+
+### BIH-4548 · Second competition for the first grade of secondary schools in Kanton Sarajevo: published up to 15 days before the school year (Odluka 11/25 čl. 4 st. 4, 5) vs pupils enrol on a competition published at least two months before the school year (Zakon 27/24 čl. 66 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-3483. Addressee: the Ministry, which publishes the competition, and the schools that enrol on it. Witness: places stay free after the first round and the second competition is published on 10 August for the school year that begins on 1 September. The decision allows it, the law lets pupils enrol only on a competition published by 1 July. Priority: law over the Government's decision. Doubts: (1) the law may speak only of the first competition, though it names one competition without saying so; (2) čl. 67 st. 3 of the law provides another way to fill free places, for those who did not compete. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo, čl. 4 st. 4 (Službene novine Kantona Sarajevo 11/25, 37/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf)
+  > Ministarstvo raspisuje drugi konkurs za upis učenika u prvi razred za srednje škole kao javne ustanove koje ne popune planirana mjesta u prvom konkursnom roku
+- **Canton Sarajevo**, Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo, čl. 4 st. 5 (Službene novine Kantona Sarajevo 11/25, 37/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf)
+  > najkasnije 15 dana prije početka školske godine i otvoren je tri radna dana.
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 66 st. 1 (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > Učenici se upisuju u prvi razred srednje škole na osnovu javnog konkursa koji se objavljuje najkasnije dva mjeseca prije početka školske godine.
+
+### BIH-4553 · Request to recognise a foreign school certificate in Kanton Sarajevo: the applicant encloses an extract from the birth register (Pravilnik 10/25 čl. 7 st. 1 tač. d) vs a party may not be required to obtain public documents on facts in official records (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3483. Addressee: the Ministry, which decides, and the applicant. Witness: a citizen born in Sarajevo finished the eighth grade in Vienna; the birth is in a register kept by a municipality in the Federation. The rulebook orders the applicant to enclose the extract, the procedure law forbids the Ministry to require it. Priority: the federal law over the rulebook, which itself applies that law (st. 4). Same family as BIH-1191, 1247 and 1979 (certified). Doubts: an applicant born abroad is outside the claim; someone who already holds the extract obtains nothing. The ban was written by 61/22. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Pravilnik o nostrifikaciji i ekvivalenciji inostranih svjedodžbi/obrazovnih isprava u osnovnoj i srednjoj školi, čl. 7 st. 1 (Službene novine Kantona Sarajevo 10/25, 29/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Pravilnik%20o%20nostrifikaciji%20i%20ekvivalenciji%20inostranih%20svjedo%C4%91bi%20obrazovnih%20isprava%20SN%20KS%2010%2025.pdf)
+  > Podnosilac zahtjeva uz zahtjev za nostrifikaciju odnosno ekvivalenciju inostrane svjedodžbe, prilaže:
+- **Canton Sarajevo**, Pravilnik o nostrifikaciji i ekvivalenciji inostranih svjedodžbi/obrazovnih isprava u osnovnoj i srednjoj školi, čl. 7 st. 1 tač. d (Službene novine Kantona Sarajevo 10/25, 29/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Pravilnik%20o%20nostrifikaciji%20i%20ekvivalenciji%20inostranih%20svjedo%C4%91bi%20obrazovnih%20isprava%20SN%20KS%2010%2025.pdf)
+  > izvod iz matične knjige rođenih;
+- **Canton Sarajevo**, Pravilnik o nostrifikaciji i ekvivalenciji inostranih svjedodžbi/obrazovnih isprava u osnovnoj i srednjoj školi, čl. 7 st. 4 (Službene novine Kantona Sarajevo 10/25, 29/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Pravilnik%20o%20nostrifikaciji%20i%20ekvivalenciji%20inostranih%20svjedo%C4%91bi%20obrazovnih%20isprava%20SN%20KS%2010%2025.pdf)
+  > U postupku nostrifikacije odnosno ekvivalencije inostrane svjedodžbe primjenjuju se odredbe Zakona o upravnom postupku
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 158 st. 4 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 14 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija.
+
+### BIH-4556 · Procedure for hiring in the public schools of Kanton Sarajevo: prescribed by the minister with the Government's consent (Zakon 27/24 čl. 99 st. 8) vs by the Government of the canton (FBiH Zakon o radu čl. 20a st. 4)
+
+Severity: low · Kind: competence · Scope: cross jurisdiction
+
+Found in MH-3483. The federal law gives the regulation on hiring in cantonal public institutions to the cantonal governments; the school law gives the one for schools to the minister, and Pravilnik 8/25 was adopted on that ground. Doubts: the Government's consent may be enough, and the Canton also has a Government decree on hiring in the public sector (37/20), which is not in corpus/. A question of who may regulate: no conduct collides, so this stays a candidate. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.
+
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 99 st. 8 (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > Javni konkurs iz stava (6) ovog člana provodi se u skladu sa pravilnikom za prijem radnika koji, uz konsultacije sa sindikatom i uz saglasnost Vlade, donosi ministar.
+- **Federation of BiH**, Zakon o radu, čl. 20a st. 4 (Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24) [source](https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf)
+  > Vlade kantona će u roku od 90 dana od dana stupanja na snagu ovog zakona, donijeti propis kojim će propisati postupak prijema u radni odnos iz stava (2) ovog člana
 
 ## Rejected candidates
 

@@ -1,0 +1,41 @@
+{
+  "id": "BIH-4549",
+  "title": "Changing the enrolment plan of private secondary schools, the Gazi Husrev-begova medresa and the Catholic school centre in Kanton Sarajevo: decided by the founder (Odluka 11/25 čl. 2 st. 3) vs only with the Government's consent (Zakon 27/24 čl. 66 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 11/25, 37/25",
+      "article": "čl. 2 st. 3",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf",
+      "quote": "Izmjene i dopune, odnosno proširenje Plana upisa iz stava (1) i (2) ovog člana može odobriti samo Vlada, osim za privatne srednje škole, Javnu ustanovu Gazi Husrev-begova medresa i Katolički školski centar (Opća-realna gimnazija i Srednja medicinska škola), čiju odluku donosi osnivač"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 66 st. 3",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "Elemente iz stava (2) ovog člana utvrđuje Vlada, na prijedlog Ministarstva najkasnije do 30. marta tekuće godine i isti se može mijenjati samo uz saglasnost Vlade."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 66 st. 2 tač. a",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "plan upisa u prvi razred srednje škole (broj kandidata po školama i zanimanjima)"
+    }
+  ],
+  "explanation": "Found in MH-3483. Addressee: the founder of a private secondary school. Witness: in June the founder adds one class of 24 pupils to the plan without asking the Government. The decision lets the founder decide, the law allows a change only with the Government's consent. Priority: law over the Government's decision. Doubts: (1) the plan of čl. 2 st. 1 is the plan for public schools, so private schools may not be in it at all, but the exception of st. 3 would then except nothing, and the law speaks of \"broj kandidata po školama\" without limiting it to public ones; (2) the Government adopted the decision and might be said to have consented in advance, without knowing the change. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Zakon izmjenu plana upisa dopušta samo uz saglasnost Vlade, a odluka je za privatne i vjerske škole prepušta osnivaču.",
+  "found_in": "MH-3483",
+  "found_at": "2027-01-02"
+}
