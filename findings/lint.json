@@ -7019,5 +7019,20 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.CantonTuzlanskiPravilnikOPostupkuAkreditacijeVisokoskolskihU.lint_00681",
   "found_in": "MH-3203"
+ },
+ {
+  "id": "LINT-00682",
+  "category": "repeated_word",
+  "act": "canton-zenicko-dobojski/pravilnik-o-standardima-i-normativima-za-obrazovanje-odraslih",
+  "article": "čl. 12",
+  "quote": "prostora prostora",
+  "target": "'prostora' twice",
+  "word": "prostora",
+  "paragraph": 1,
+  "offset": 58,
+  "evidence": "'prostora prostora' in čl. 12, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonZenickoDobojskiPravilnikOStandardimaINormativimaZaObra.lint_00682",
+  "found_in": "MH-3206"
  }
 ]

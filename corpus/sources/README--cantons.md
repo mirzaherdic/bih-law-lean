@@ -188,6 +188,7 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Tuzlanski kanton: bylaws on higher and adult education (MH-3203) | canton-tuzlanski--education |
 | Pedagogical standards and bylaws on school staff (MH-3204) | canton-zenicko-dobojski--education |
 | Pupils and recognition of foreign certificates: 19 rulebooks (MH-3205) | canton-zenicko-dobojski--education |
+| Adult, higher and preschool education: 21 bylaws (MH-3206) | canton-zenicko-dobojski--education |
 | Recognition law and rulebooks on school staff, pupils and records (MH-3207) | canton-bosansko-podrinjski--education |
 | BPK Goražde: rulebooks on adult education, the fifth degree and higher education (MH-3208) | canton-bosansko-podrinjski--education |
 | Student standard, pupils' homes and school staff (MH-3209) | canton-unsko-sanski--education |

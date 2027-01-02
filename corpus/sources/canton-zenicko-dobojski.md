@@ -4,7 +4,7 @@ Records of the sources of particular acts of Zeničko-dobojski kanton (`canton-z
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/canton-zenicko-dobojski--police-and-pay.md`: internal affairs, police and pay.
-`corpus/sources/canton-zenicko-dobojski--education.md`: education bylaws found by survey, to ingest.
+`corpus/sources/canton-zenicko-dobojski--education.md`: education bylaws found by survey (MH-3011) and ingested (MH-3204 to MH-3206).
 `corpus/sources/canton-zenicko-dobojski--health.md`: health insurance bylaws found by survey, to ingest.
 `corpus/sources/canton-zenicko-dobojski--social-protection.md`: social protection, veterans' supplementary rights and their bylaws.
 

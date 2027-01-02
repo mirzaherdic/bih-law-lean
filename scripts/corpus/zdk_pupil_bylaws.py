@@ -12,8 +12,10 @@ signature, since ministries print titles and signatures in many forms. An act's 
 line breaks, spaces, hyphens, cell separators " | " or the order of a table's cells (check_edit).
 Further settings: "first" and "end" (where the act begins and ends, if not at the usual lines), "drop" (lines that are not
 its text), "gaps" (an article number the gazette leaves out), "moves" (a text box the text layer gives in the wrong place),
-"item_lines" and "table" (lists and a table whose rows are run together), "amendments" (issues whose edits in amendments/
-are applied), "printed" (the gazette's page numbers) and "expected" (the count of articles).
+"titles" (an article's title read as its first paragraph, for a full stop after the bracket), "item_lines" and "table"
+(lists and a table whose rows are run together), "amendments" (issues whose edits in amendments/ are applied; there
+"divided" lists the words broken at a line end and "translate" asks for the old fonts' letters), "printed" (the gazette's
+page numbers) and "expected" (the count of articles).
 The forms printed after the signatures are left out. --dump prints the articles; --offline uses the issues in raw/.
 """
 import argparse
@@ -54,6 +56,7 @@ def sequence_check(act: dict):
 
 # split_articles has its own sequence check, which knows no gap; the one above runs after it on every act
 zdk.split_articles = lambda lines, **options: fetch_act.split_articles(lines, allow_irregular=True, **options)
+RECIPE = Path(__file__).name   # zdk_other_education_bylaws.py reads its acts with this module
 FIRST = re.compile(r"^(Član 1\.|DIO |POGLAVLJE |I(?:\.| |-)+[A-ZČĆŽŠĐ]{3})")
 
 
@@ -133,6 +136,10 @@ def lay_out(articles: list[dict], act: dict) -> None:
         if len(found) != 1 or of[name][found[0]].count(f"\n{start}") != 1:
             raise SystemExit(f"{act['title']}: {name}: no single line {start!r}")
         return found[0]
+    for name, title in act.get("titles", ()):
+        if of[name][0] != title:
+            raise SystemExit(f"{act['title']}: {name}: {title!r} is not its first line")
+        next(a for a in articles if a["article"] == name)["heading"] = of[name].pop(0)
     for name, start, to in act.get("moves", ()):
         k = find(name, start)
         of[name][k], moved = of[name][k].split(f"\n{start}")
@@ -170,9 +177,13 @@ def build(slug: str, offline: bool, dump: bool) -> None:
     texts = {}
     for number, spec in act.get("amendments", {}).items():
         raw = pages_of(fetch(number, folder, offline), spec["pages"])
-        translate = zdk_health.TRANSLATE if int(number.split("/")[1]) < 20 else None
+        translate = zdk_health.TRANSLATE if int(number.split("/")[1]) < 20 or spec.get("translate") else None
         lines, hyphens = usk.joined_lines(zdk.page_lines(raw, None, translate))
         texts[number] = " ".join(" ".join(usk.rejoin(cut(lines, spec), hyphens)[0]).split())
+        for word in spec.get("divided", ()):   # a word of the amending act broken at a line end, after a hyphen or a slash
+            if word not in texts[number]:
+                raise SystemExit(f"{slug}: {number}: {word!r} is not in the amending act")
+            texts[number] = texts[number].replace(word, re.sub(r"-|(?<=/) ", "", word))
     log = []
     if texts:
         edits = json.loads((HERE / "amendments" / f"{zdk.JURISDICTION}-{slug}.json").read_text(encoding="utf8"))
@@ -197,7 +208,7 @@ def build(slug: str, offline: bool, dump: bool) -> None:
             "Source: the whole issues, Bosnian edition, on zdk.ba: " + "; ".join(
                 f"{n} (SHA-256 {ISSUES[n]['sha256'][:12]}…)" for n in numbers) + ". Text layer as extracted, every word compared with "
             f"the pages; enacting clause and signature left out; {divided} words divided at line ends joined, compounds kept: "
-            f"{', '.join(kept) or 'none'}. Recipe: scripts/corpus/zdk_pupil_bylaws.py.",
+            f"{', '.join(kept) or 'none'}. Recipe: scripts/corpus/{RECIPE}.",
             *([f"Edits applied ({len(log)}): " + "; ".join(log) + "."] if log else [])],
     }
     path = folder / "meta.json"
