@@ -40,6 +40,8 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A cantonal chapter with the rights of 60/23 on civilian victims of war under the same names** (West Herzegovina, MH-3787 and MH-3965, BIH-4452 to 4454, certified; Kanton Sarajevo BIH-2592, 2593): read as the federal rights, which
   the canton regulates and may only widen (60/23 čl. 3, 4, 6, 56). An inference, no clause decides: prove a separate cantonal right as a control. Items f) to m) are left to cantonal rules (čl. 11 st. 3): how they are carried
   out, not who has them; the same control. Choosing and dating the witness: `documentation/leads/mh-3310-zzh-social-protection.md`.
+  In a cross-check (MH-3968) look at the words of the cantonal article. One on decisions 'o pravima civilnih žrtava rata' (čl. 148, 151; BIH-4457, certified) reaches the federal rights as it stands. One on 'prava utvrđena ovim Zakonom' (čl. 132;
+  BIH-4461, 4462, proved twice) does not say which it means: the finding stays a `candidate`. So does a pair on who gives the medical finding while the canton's 'nadležna' commission may be the Institut itself (BIH-4458, proved twice).
   Look for a clause that the cantonal right falls away for whoever meets the conditions of the same right elsewhere (Srednjobosanski kanton čl. 122 st. 1; MH-3964, BIH-4372, certified): by its words it ends the cantonal right in every case 60/23 covers,
   so take a victim only the cantonal law covers (a terrorist attack after the war, čl. 103 st. 1 tač. 4).
   A clause that reaches only who already uses the right ('koriste po drugim propisima', West Herzegovina čl. 8 st. 1) does not end it for a first request.
