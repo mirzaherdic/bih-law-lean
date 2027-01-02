@@ -104,6 +104,11 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   A ground on which a treaty asks for no disclosure is a `definition` ('is not obliged by the protocol'), not a permission to withhold. Keys: `offence_prison_max_years_min` (the maximum penalty is at least this), `offence_prison_max_years_below` (less than this),
   `deadline_date`. Addressees: `requested state party (Strana kojoj je zahtjev podnesen)`, `requesting state party (Strana koja je podnijela zahtjev)`, `central authority (centralno tijelo)`, `Meeting of the Parties (Sastanak strana)`, `public authority (organ vlasti)`.
 
+- State rulebooks on the authorisation and classification of medicines (MH-3321, 75/11 and 50/25) use the addressees of the medicines law 58/08: `Agency (…)`, `applicant for a marketing authorisation (predlagač)` ('podnositelj zahtjeva'), `marketing authorisation holder
+  (nosilac dozvole …)` (also as applicant for a variation, renewal or withdrawal), `Commission for Medicinal Products (…)`, `director of the Agency`; they add `applicant for the transfer of a marketing authorisation (…)` and `applicant for the categorisation of a product (…)`. Definitions have `any person`.
+  A list of contents of a document is one norm with a `covered` record; requirements with an age, time limit or condition of their own, kinds of variation and criteria for dispensing have one norm per item. The criteria for dispensing without prescription are duties on the product (`any person`). 'The Agency may ask' is a `permission`;
+  a time limit that stops or a silence that counts as approval is a `definition`. Value keys: `document_age_days_max`, `document_age_months_max`, `document_age_years_max`, `use_years_min`, `market_years_min`, `interval_years_max`, `days_after_publication`.
+
 - The cantonal health care law of Kanton 10 / Hercegbosanska županija (MH-231; `canton-10/zakon-o-zdravstvenoj-zastiti`,
   Narodne novine HBŽ 11/05 with 10/22 applied; Croatian text, 'članak', 'stavak', 'točka'; paragraphs not numbered and
   cited by position, `paragraphs_by_position`) uses the MH-125 addressees and names the canton's bodies with the Croatian

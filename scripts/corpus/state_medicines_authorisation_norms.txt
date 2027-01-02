@@ -1,0 +1,346 @@
+# Norms of the state rulebooks on the marketing authorisation of medicines (75/11) and on their classification (50/25), written by hand
+# after reading each article (MH-3321). Format and codes: scripts/corpus/state_medicines_authorisation_norms.py.
+@ pravilnik-o-postupku-i-nacinu-davanja-dozvole-za-stavljanje-lijeka-u-promet MH-3321
+1 | d | AP | the rulebook lays down the procedure, conditions and documentation for granting, renewing, withdrawing and varying a marketing authorisation in BiH, and the content of the summary of product characteristics and of the patient leaflet
+2//a | d | AP | the Common Technical Document (CTD) is the internationally agreed format of the documentation on a medicinal product in the authorisation procedure
+2//b | d | AP | the electronic CTD (e-CTD) is the electronic format of the documentation of item a | | | | 2//a
+2//c | d | AP | a reference medicinal product (referentni lijek) is a product authorised in BiH, in the EU or in a state with the same standards of quality, efficacy and safety on the basis of complete documentation under the requirements in force
+2//d | d | AP | a product with a well-known use of the active substance is one whose active substance is well known, of proven efficacy and acceptable safety, and used as a medicine for at least ten years in BiH, the EU or other states with the same standards | | use_years_min=10
+2//e | d | AP | a product with a fixed combination of active substances is one whose combination was not used for therapy as a medicine before the authorisation, while each single active substance is part of a product authorised in BiH, the EU or a state with the same standards
+2//f | d | AP | an informed consent product (lijek s informacijom o pristanku) has the same qualitative and quantitative composition of active substances and the same form as a product authorised in BiH, whose documentation on quality, safety and efficacy it uses | the holder of that product's authorisation consents in writing
+2//g | d | AP | a generic (essentially similar) product has the same qualitative and quantitative composition of active substances and the same form as the reference product, with bioequivalence proven by bioavailability studies | different salts, esters, ethers, isomers, mixtures of isomers, complexes or derivatives count as the same active substance unless they differ significantly in safety or efficacy; different immediate-release oral forms count as the same form
+2//h | d | AP | a generic hybrid product (generički hibridni lijek) is one that does not fully meet the definition of a generic | bioequivalence cannot be proven by bioavailability studies, or one or more active substances, the therapeutic indications, strength, form or manner of administration differ from the reference product
+2//i | d | AP | a biosimilar (biološki sličan lijek) is a product of biological origin similar to a reference product of biological origin that does not meet the conditions for a generic because of differences in raw materials and manufacturing processes
+2//j | d | AP | the centralised procedure in the EU is the procedure of obtaining an authorisation from the European Medicines Agency (EMA)
+2//k | d | AP | the decentralised procedure is one that begins at the same time in the reference state and the other EU member states taking part; it is obligatory for products not under the centralised procedure, not yet authorised in the EU and to be marketed in more than one member state | | | | Uredba 726/04/EU; Direktiva 2001/83/EU
+2//l | d | AP | the mutual recognition procedure is one that begins in other EU member states after authorisation in the reference member state; it is obligatory for products not under the centralised or decentralised procedure and to be marketed in more than one member state | | | | Uredba 726/04/EU; Direktiva 2001/83/EU
+2//m | d | AP | the reference state (referentna država) is the state that in the mutual recognition or decentralised procedure writes the assessment report on which the participating states decide | | | | Direktiva 2001/83/EU
+2//n | d | AP | the PSUR is the periodic safety update report on a medicinal product
+2//o | d | AP | the 'Sunset Clause' is the period in which a product authorised in BiH has not been placed on the market in BiH, counted from the day the authorisation was issued
+2//p | d | AP | 'referral procedures' are the arbitration procedure of the EMA, which assesses a product or group of products to settle disagreements among EU member states and adopts a decision all member states implement
+2//r | d | AP | the 'standard technical document' (EU dossier) is the format of registration documentation formerly recognised in the EU
+2//s | d | AP | the 'design space' is the multidimensional combination of input variables and parameters that secure the required quality; work inside it is not a variation, every move outside it is one and needs the regulator's approval
+2//t | d | AP | the 'assessment report' is the report on the quality, efficacy and safety documentation issued by the EU state that ran the national procedure or was the reference state in the mutual recognition or decentralised procedure
+3/1 | d* | AP | the rulebook applies correspondingly to all products for which a marketing authorisation in BiH is sought, with particular rules for high-risk products and products from human blood or plasma (a), radiopharmaceuticals (b), homeopathic products (c), herbal products (d), products for severe and rare diseases (e) and advanced therapy products (f)
+3/2 | d | APP | the application form and the content of the documentation for the groups of st. 1 are given in Dodatak II | the annex is not ingested | | | 3/1; Dodatak II
+3/3 | d | AP | the procedure for authorising a traditional medicinal product (tradicionalni lijek) is laid down in a separate bylaw
+4/1 | d | APP | the authorisation procedure begins with the filing of a completed application form with the supporting documentation with the Agency | | | | L
+4/2 | o | APP | files the completed application form with the documentation and must be a legal person seated in BiH | | | | 4/1
+4/3 | d* | APP | the applicant may be a manufacturer seated in BiH (a), a legal person seated in BiH that represents a manufacturer seated in BiH (b) or a legal person seated in BiH that represents a foreign manufacturer (c) | | | | 4/2
+5/1 | o | APP | is responsible, as the future holder of the authorisation, for placing the product on the market in BiH
+5/2 | o | APP | must appoint a person responsible for placing the product on the market and a person responsible for pharmacovigilance | | | | 5/1; L32
+5/3 | d | responsible person of the applicant | the person responsible for placing on the market is in charge of the documentation on the product in the procedures of authorisation, variation, supplement and renewal
+5/4 | o | APP | must attach all the documentation required by čl. 32 of the law | the applicant files an application with the Agency for the first time | | Podnositelj zahtjeva koji...32. Zakona. | L32
+5/4 | o | APP | attaches a specification of the documents filed earlier and a statement that they are still valid | the applicant has filed an application before; the documents are in fact still valid | | U suprotnom...ukoliko to i jesu. | 5/4
+6/1 | o | APP | must complete and file the application form in one of the languages in official use in BiH
+6/2 | o | APP | attaches the documentation on the product in CTD format with the completed application form
+7 | p | APP | may attach the documentation as an EU dossier instead of in CTD format | the product cannot be presented in CTD format; the Agency finds the product important for the protection of health | | | 6/2
+8/1 | d* | APP | the CTD consists of Module 1, administrative data and information on the product (a), Module 2, summaries of Modules 3, 4 and 5 (b), Module 3, quality of the active substance and finished product (c), Module 4, reports on preclinical testing (d) and Module 5, reports on clinical trials (e)
+8/2 | d | APP | the content of the CTD documentation and the principles and requirements for its preparation are in Dodatak I | the annex is not ingested | | | Dodatak I
+8/3 | d | APP | the content of the EU dossier is in Dodatak III | the annex is not ingested | | | Dodatak III
+8/4 | o | APP | must attach Module 1 of the CTD in place of the corresponding part of the EU dossier | the documentation is filed as an EU dossier
+9/1 | o | APP | files the documentation as a copy or certified copy | this rulebook does not prescribe the original document
+9/2 | p | AG | may ask the applicant to show the original
+9/3 | o | APP | must file Module 1 of the CTD in written and electronic form and Modules 2, 3, 4 and 5 in electronic form | until the director's decision under čl. 75 provides otherwise | | | 75
+9/4 | p | AG | may ask for parts or all of Modules 2, 3, 4 and 5 also in written form
+9/5 | c | AG | sets the number of copies of the parts of the documentation | | | Agencija određuje...o lijeku.
+9/5 | o | APP | files the prescribed documentation in one of the languages in official use in BiH or in English | | | Propisanu dokumentaciju...engleskom jeziku.
+9/6 | o | APP | must file Part I of the EU dossier in written form | the documentation is filed as an EU dossier | | dijelovi dokumentacije u "EU"-dosjeu (Dio I) dostavljaju se obavezno, u pisanom obliku | 8
+9/6 | p | APP | may file Parts II, III and IV of the EU dossier in electronic form | the documentation is filed as an EU dossier | | dio dokumentacije u "EU"-dosjeu (Dio II, III i IV) mogu se dostaviti u elektronskom obliku | 8
+9/7 | p | AG | may ask for parts or all of Parts II, III and IV of the EU dossier also in written form
+10/1 | d* | APP | a formally and legally complete application consists of a covering letter (a), the completed application form (b), the documentation on the product (c), proof of payment of the costs of the procedure (d) and proof of payment of the state fee (e)
+10/2 | o | AG | considers only formally and legally complete applications | | | | 10/1
+11/1 | d | APP | the application form for a marketing authorisation is in the annex, Obrazac 2, part of the rulebook | the form is not ingested | | | Obrazac 2
+11/2 | o | APP | files a separate application form for each name, composition, form, dose, and kind and size of pack of the product | | | | 11/1
+11/3/a | o | APP | attaches to the application form: proof of payment of the costs of the procedure
+11/3/b | o | APP | attaches to the application form: proof of payment of the state fee
+11/3/c | o | APP | attaches to the application form: proof of the applicant's entry in the court register, original or certified copy | subject to čl. 5 st. 4 (documents filed earlier) | document_age_months_max=6, deadline_from=filing of the application | | 5/4
+11/3/d | o | APP | attaches to the application form: the decision of the Ministry of Foreign Trade and Economic Relations of BiH verifying the representation contract for obtaining the authorisation, original or certified copy | subject to čl. 5 st. 4 (documents filed earlier) | | | 5/4
+11/3/e | o | APP | attaches to the application form: the part of the contract on representing the manufacturer in the procedures of authorisation, renewal or variation, original or certified copy, certified and translated by a sworn court interpreter where the contract is not in an official language of BiH | | | | L32
+11/3/f | o | APP | attaches to the application form: proof of the manufacturer's liability insurance for possible harm to users, valid in BiH
+11/3/g | o | APP | attaches to the application form: the appointment and CV of the person responsible for the documentation on the product in the procedures of authorisation, variation, supplement and renewal
+11/3/h | o | APP | attaches to the application form: the appointment and CV of the person responsible for pharmacovigilance
+11/3/i | o | APP | attaches to the application form: copies of valid manufacturing licences for all notified manufacturing sites | | document_age_years_max=5
+11/3/j | o | APP | attaches to the application form: a certificate of good manufacturing practice for all manufacturing sites | | document_age_years_max=3
+11/3/k | o | APP | attaches to the application form: an overview of all manufacturers of the finished product and active substance and the part of production each carries out
+11/3/l | o | APP | attaches to the application form: a copy of the European Pharmacopoeia certificate for the active substance (CEP), or a letter of access to the active substance master file, or a statement of the manufacturer of the active substance or finished product that it will send that file directly to the Agency on request
+11/3/m | o | APP | attaches to the application form: a statement of the manufacturer of the finished product that it will secure information on every change in the production or quality of the active substance
+11/3/n | o | APP | attaches to the application form: the European Pharmacopoeia certificate on transmissible spongiform encephalopathies (TSE) | where applicable
+11/3/o | o | APP | attaches to the application form: a list of the states where the product is authorised, where the procedure is running, and where the application was refused or the authorisation taken away
+11/3/p | o | APP | attaches to the application form: the certificate of pharmaceutical product (CPP)
+11/4 | d | APP | the data and documents of st. 3 are part of Module 1 | | | | 11/3
+11/5 | o | AG | gives instructions for preparing Module 1 and completing the application
+12/1 | o* | APP | must prepare Module 1 in this order: covering letter with the list of products applied for (a), the completed application form of čl. 11 (b), the contents of the documentation (c), and the data on the product (d): proposed summary of product characteristics (1) and patient leaflet (2) for BiH in an official language, signed by the person of čl. 5 st. 3; draft packaging, a picture or proposed text (3); the last summary approved by an EU member state if the product is authorised in one (4); proposed packaging with Braille (5); data on the experts who assessed the chemical-pharmaceutical-biological, preclinical and clinical documentation (6); for products authorised in EU states by the centralised, mutual recognition or decentralised procedure, documents that confirm it (7) | | | | 5/3; 11
+13/1 | d | APP | the data and content of the summary of product characteristics are in Dodatak IV | the annex is not ingested | | | Dodatak IV
+13/2 | o | APP | the summary of product characteristics should fully agree with that of the innovator or reference product the applicant relies on
+13/3 | p | APP | the summary of product characteristics may depart from that of the innovator or reference product | the indications are under patent protection, or in another case the applicant gives reasons | | | 13/2
+14/1 | o | APP | the patient leaflet must agree with the data in the summary of product characteristics
+14/2 | d | APP | the data and content of the patient leaflet are in Dodatak V | the annex is not ingested | | | Dodatak V
+14/3 | o | APP | the patient leaflet must be clear and understandable and enable the user to act properly
+14/4 | o | APP | the data in the patient leaflet must be printed legibly and so that they cannot be erased
+14/5 | o | APP | excipients and other data that differ between forms or doses must be stated separately for each form and dose
+14/6 | o | APP | must state on the outer packaging too the excipients that can affect the efficacy and safety of use listed in Dodatak VI | the annex is not ingested | | | Dodatak VI
+14/7 | o | APP | the patient leaflet should fully agree with that of the innovator or reference product the applicant relies on
+14/8 | p | APP | the patient leaflet may depart from that of the innovator or reference product | the indications are under patent protection, or in another case the applicant gives reasons | | | 14/7
+15 | o | APP | the draft packaging should comply with the rulebook on the content and manner of labelling outer and inner packaging | | | | Pravilnik o sadržaju i načinu označavanja vanjskog i unutrašnjeg pakovanja lijeka
+16/1 | o | manufacturer of medicinal products | the name of the finished product in Braille is stated on the outer packaging | binding from five years after the entry into force of the rulebook (čl. 17) | | Naziv gotovog lijeka na "Brailleovom" pismu navodi se na vanjskom pakovanju lijeka | 17
+16/1 | p | manufacturer of medicinal products | the name in Braille need not be printed on the inner packaging (e.g. blister, ampoule or vial) | | | ali ne mora biti odštampan na unutrašnjem pakovanju
+16/2 | p | manufacturer of medicinal products | may also state the name in Braille on the inner packaging | the name in Braille is on the outer packaging
+16/3 | p | manufacturer of medicinal products | may put the name in Braille on the inner packaging | the product has no outer packaging
+16/4 | p | manufacturer of medicinal products | the Braille dots may be embossed anywhere on the outer or inner packaging | the basic text stays easily legible
+17 | d | manufacturer of medicinal products | the provisions of čl. 16 (name in Braille) become binding five years after the entry into force of the rulebook | | deadline_years=5, deadline_from=entry into force of the rulebook | | 16
+18/1 | o | APP | attaches a list of the states where the product is authorised (name, date and number of the authorisation), where the procedure is running (name and date of application), and where the application was refused or the authorisation taken away | the product is authorised in other states
+18/2 | o | APP | must supply a copy of the authorisation or the authorisation of st. 1 | the Agency asks for it | | | 18/1
+19/1 | o | APP | the data on the experts who assess the pharmaceutical, preclinical and clinical documentation contain a short CV (name, education, further training and occupation)
+19/2 | o | expert who assesses the documentation | must be a professional with appropriate qualifications and experience in the field assessed | | | | 19/1
+20/1 | o | APP | the description of the pharmacovigilance system, the risk management plan and the manner and frequency of the PSUR follow the regulations on pharmacovigilance
+20/2 | p | APP | may file the document of st. 1 once and refer to it by a statement in later applications | | | | 20/1
+20/3 | o | APP | files the last available PSUR in Module 5, point 5.3.6, with the application | the product is on the market in any state
+21/1 | d* | APP | the documentation of čl. 6 st. 2 is an application with complete documentation (own documentation (a), bibliographic documentation, 'well-established medicinal use' (b), or mixed data (c)), an application with abridged documentation (generic product (a), or reference to the documentation of the reference product (b)), an application for a biosimilar that does not fully meet the notion of a generic, or an application for a fixed combination of active substances | | | | 6/2
+21/2 | o | APP | the documentation must contain the data both for and against the quality, safety and efficacy of the product, and all data needed to assess the benefit-risk balance
+22 | o* | APP | an application with own complete documentation contains the applicant's own data on pharmaceutical-chemical-biological testing (quality) (a), preclinical (pharmacological-toxicological) testing (b) and clinical testing (c)
+23/1 | o* | APP | an application with bibliographic data contains own data on quality (a), bibliographic data on preclinical testing (b) and bibliographic data on clinical testing (c)
+23/2 | p | APP | may use bibliographic data | only with proof that the active substance is well known, of acceptable safety and proven efficacy and used as a medicine for at least ten years in BiH, the EU or other states with the same standards | use_years_min=10
+23/3 | o | APP | the documentation must contain all data that allow safety and efficacy to be assessed and include or refer to a review of the literature, taking into account testing before and after placing on the market and published epidemiological, in particular comparative, studies | | | | 23/1
+23/4 | o | APP | attaches a written explanation by an expert that the missing data will not affect the assessment of the benefit-risk balance | data on safety or efficacy are missing and not available in the literature
+23/5 | o | APP | must take into account the post-marketing experience with other finished products with the same active substance
+24 | o* | APP | an application with mixed data contains own data on quality (a), mixed, partly bibliographic, data on preclinical testing that show the safety profile (b) and mixed, partly own and partly bibliographic, data on clinical testing that show efficacy (c)
+25/1/a | o | APP | an application for a generic with abridged documentation contains: own data on pharmaceutical-chemical-biological testing (quality)
+25/1/b | o | APP | an application for a generic with abridged documentation contains: a reference to the preclinical data of the reference product
+25/1/c | o | APP | an application for a generic with abridged documentation contains: a reference to the clinical data of the reference product
+25/1/d | o | APP | an application for a generic with abridged documentation contains: proof of essential similarity with the reference product
+25/1/e | o | APP | an application for a generic with abridged documentation contains: proof that the reference product has been on the market for at least eight years in the EU, BiH or other states with the same standards | | market_years_min=8
+25/2 | o | APP | must name the EU state in which the reference product is authorised and the year of its first authorisation | the reference product is not authorised in BiH | | | L34 st. 1 tač. c
+25/3 | o | APP | must attach the documentation prescribed for Modules 1, 2 and 3 and point 5.3.1 of Module 5, and data on the solubility and permeability of the active substance | the application is for a generic | | | 25/1
+25/4 | o | APP | must also supply the reasons for the choice of the reference product | the application is for a generic | | | 12
+25/5 | o | APP | the experts' preclinical and clinical reports in Module 2 must be directed in particular at whether the claim of essential similarity is founded | the application is for a generic
+25/6 | o | APP | a generic product must have the manufacturer's name in its own name
+25/7 | o | APP | must also supply the results of toxicological or pharmacological testing and/or clinical trials that support the differences from the reference product | the product is a generic hybrid, or is for a different therapeutic use, or differs in form, route of administration, dose or manner of dosing from the reference product
+26//a | o | APP | an application relying on the documentation of the reference product contains: a reference to its documentation on pharmaceutical-chemical-biological, preclinical and/or clinical testing
+26//b | o | APP | an application relying on the documentation of the reference product contains: proof that the holder of its authorisation agrees with the reference to its documentation | | | dokaz da je nositelj dozvole...ispitivanju lijeka
+26//b | p | APP | no consent is needed; the applicant attaches a statement confirming that the legal person is the same | the applicant and the holder of the reference product's authorisation are the same legal person | | saglasnost nije potrebna...ovog Pravilnika. | 5/4
+27/1 | o* | APP | an application for a biosimilar that does not fully meet the notion of a generic contains own data on quality (a), a reference to the preclinical data of the reference product with the results of testing on the differences (b) and a reference to its clinical data with the results of clinical trials on the differences (c)
+27/2 | o | APP | the documentation should contain additional data on the preclinical and clinical testing carried out to prove the similarity of the two biological products | | | | 27/1
+28/1 | o* | APP | an application for a fixed combination of active substances contains own data on quality (a), data on preclinical testing (b) and data on clinical testing (c)
+28/2 | p | APP | need supply data only on the fixed combination and not on each active substance | each active substance is already part of products authorised in BiH or other states with the same standards
+29 | o | APP | files documentation prepared under Dodatak I and II | the product belongs to a group with particular rules; the annexes are not ingested; reference as printed: 'iz člana 2.' (the groups are listed in čl. 3 st. 1) | | | 2; Dodatak I; Dodatak II
+30/1 | o | APP | the documentation must also contain data on the source material, human plasma, in Module 3 of the CTD, in part II C of the EU dossier or in a separate plasma master file (PMF) | the product is made from human blood or plasma
+30/2 | d | APP | the separate plasma master file contains the data on the characteristics of human plasma used as source or raw material for active substances, excipients or products
+30/3 | o | MAH | must send the plasma master file to the Agency for assessment once a year after the authorisation | the product is made from human blood or plasma; the text names no body that sends it | count_per_year=1
+30/4 | o | APP | the documentation for vaccines must contain data on the vaccine antigen in Module 3 of the CTD, in part II C of the EU dossier or in a separate vaccine antigen master file (VAMF) | except the influenza vaccine
+30/5 | d | APP | the separate vaccine antigen documentation contains the data on the biological, pharmaceutical and chemical nature of the antigen
+31 | o | APP | attaches documentation that confirms the quality, safety and efficacy of the medical device, or a valid CE mark | the finished product combines a medicinal product with a medical device that enables its administration and forms one product with it
+32/1 | o | APP | must supply the assessment report with the documentation | the product was authorised in the EU by the centralised (CP), decentralised (DP) or mutual recognition (MRP) procedure
+32/2 | o | APP | attaches a statement that the documentation is identical to that filed with the EMA (CP) or the reference state (DP, MRP) and a statement that the product placed on the BiH market is identical to, and made at the same site as, that on the EU market | the product was authorised in the EU by the CP, DP or MRP | | | 32/1
+32/3 | o | APP | must supply the authorisation of the European Commission (CP) or of the reference state (DP, MRP) | the product was authorised in the EU by the CP, DP or MRP | | | 32/1
+33/1 | o | AG | the authorisation procedure lasts 210 days | the product has not passed the CP, MRP or DP | deadline_days=210 | Kod lijekova...članom 37. Zakona | L37
+33/1 | c | COM | assesses the documentation | the product has not passed the CP, MRP or DP | | Komisija za lijekove će ocjenjivati dokumentaciju
+33/2 | o | AG | the authorisation procedure lasts 150 days | the product has passed the CP, MRP or DP; the additional documentation of čl. 32 is filed | deadline_days=150 | Kod lijekova...150 dana | 32
+33/2 | c | COM | assesses the quality, safety and efficacy of the product through the assessment report | the product has passed the CP, MRP or DP; the additional documentation of čl. 32 is filed | | Komisija za lijekove će ocjenjivati...report" | 32
+33/3 | c | AG | establishes whether the application is correct and complete and assesses the documentation | | | | L
+33/4 | o | AG | asks the applicant to complete the application within a time limit the Agency sets | the application is not formally and legally complete
+33/5 | o | AG | rejects the application by a conclusion (zaključak) not open to appeal but to an administrative dispute | the applicant does not complete or correct the application, or supply the additional documentation or reasons, in time; reference as printed: 'u roku iz stava (2)' (the time limits are set in st. 4 and 6) | | | 33/2
+33/6 | p | AG | may ask the applicant in writing during the procedure for additional documentation or reasons and set a time limit for it
+33/7 | o | APP | must supply samples of the product and/or reference standards within the time limit the Agency sets | the Agency asks for them
+34/1 | d* | AG | the marketing authorisation contains the holder's name and address (a), the name of the product (b), the manufacturer's name and address (administrative seat) (c), the name and address of the manufacturing site of the finished product (d), the INN in Latin or an official language (e), the ATC code (f), the form (g), the qualitative and quantitative composition of active substances (h), the dose per unit (i), the kind and size of pack (j), the period of validity (k), the dispensing regime (l), special marks (m) and the EAN code (n)
+34/2 | d | AG | the approved summary of product characteristics, the patient leaflet and the approved proposed or finished packaging in an official language of BiH are part of the authorisation | | | | 34/1
+35/1 | o | MAH | must inform the Agency of any restriction or ban on the product adopted in any state where it is authorised, and of any refusal of its application for a marketing authorisation
+35/2 | o | MAH | must send the Agency every notice that affects the assessment of the risk-benefit balance of the product used as prescribed
+36/1 | o | MAH | must place the product on the market within three years of the authorisation | | deadline_years=3, deadline_from=issue of the marketing authorisation | | L40 st. 3
+36/2 | p | AG | may depart from the 'Sunset Clause' | the holder gives reasons; in the interest of public health | | | 2//o
+36/3 | o | AG | withdraws the marketing authorisation by a decision | the holder has not placed the product on the market within three years of the authorisation | | | 36/1
+36/4 | x | MAH | the product must not be placed on the market without the analysis of its first batch | | | | L79 st. 1 tač. b
+36/5 | d | AG | a product counts as placed on the market if at least one form, dose or pack size authorised by the Agency has been placed on it
+37 | o | MAH | must notify the Agency of every variation of the documentation on which the authorisation was issued | | | | L44
+38/1 | d* | AP | variations are minor or simpler, Type I (a), major or more complex, Type II (b), and variations that need a new application for authorisation (c)
+38/2 | d | AP | minor variations are of Type IAin, Type IA and Type IB | | | | 38/1/a
+39 | d | AP | the list of variations of Types IA, IAin, IB and II and extensions, the conditions of notification and the documentation are in Dodatak VII | the annex is not ingested | | | Dodatak VII
+40/1 | d | AP | a Type IA variation has only a minimal effect or none on the quality, safety or efficacy of the product
+40/2/a | d* | AP | Type IA variations are: purely administrative variations of the identity and contact data of the marketing authorisation holder (1) or of the manufacturer or supplier of a starting material, reagent, intermediate or active substance used in production or in the finished product (2)
+40/2/b | d | AP | Type IA variations are: the deletion of any manufacturing site, including sites for the active substance, intermediate or finished product, packaging, the manufacturer responsible for batch release, and batch control
+40/2/c | d | AP | Type IA variations are: minor changes of an approved physico-chemical test procedure | validation and results show the new procedure to be at least equivalent to the former
+40/2/d | d | AP | Type IA variations are: changes of the specifications of the active substance or an excipient to agree with the European Pharmacopoeia or a member state's national pharmacopoeia | made exclusively for that purpose; the specifications of the product stay unchanged
+40/2/e | d | AP | Type IA variations are: changes of packaging material not in contact with the product | the material does not affect delivery, use, safety or stability of the product
+40/2/f | d | AP | Type IA variations are: tighter specification limits | not the result of an obligation from an earlier assessment of specification limits; not the result of unexpected events in production
+40/3 | o | MAH | must notify Type IA variations within 12 months of their implementation, in an annual report ('Do and tell' procedure) | | deadline_months=12, deadline_from=implementation of the variation
+40/4 | o | MAH | a variation of st. 2 that needs quick notification, immediately after implementation, is a Type IAin variation | | | | 40/2
+40/5 | p | MAH | may notify a Type IA variation with a Type IAin variation or with another variation still to be implemented, without waiting for the annual report | reference as printed: 'godišnji izvještaj iz stava (2)' (the annual report is in st. 3) | | | 40/2
+41/1 | d | AP | a Type IB variation is one that is neither a minor Type IA, nor a major Type II, nor one that needs a new application for authorisation
+41/2 | o | MAH | must notify Type IB variations before applying them and needs prior approval ('Tell, Wait and Do' procedure)
+42/1 | d | AP | a major Type II variation is one that may significantly affect the quality, safety or efficacy of the product
+42/2/a | d | AP | Type II variations are: new therapeutic indications or changes of existing ones
+42/2/b | d | AP | Type II variations are: significant changes of the summary of product characteristics following new knowledge on quality, preclinical or clinical knowledge or pharmacovigilance
+42/2/c | d | AP | Type II variations are: a change of the classification of the product, that is of its dispensing regime
+42/2/d | d | AP | Type II variations are: changes outside the approved specifications, limits or acceptance criteria
+42/2/e | d | AP | Type II variations are: significant changes of the production process, formulation, specifications or impurity profile of the active substance or product that may significantly affect quality, safety or efficacy
+42/2/f | d | AP | Type II variations are: changes of the production process or sites of the active substance for biological products
+42/2/g | d | AP | Type II variations are: a new 'design space' or the extension of an approved one | the 'design space' was developed under the relevant European and international scientific guidelines
+42/2/h | d | AP | Type II variations are: a change of the timing of the PSUR, which may lead to more or less frequent submission | | | | Pravilnik o načinu prijavljivanja, prikupljanja i praćenja neželjenih dejstava na lijekove
+42/2/i | d | AP | Type II variations are: a change of the active substance of a seasonal, pre-pandemic or pandemic vaccine against human influenza
+43/1 | d | AP | variations due to urgent safety measures are those due to new knowledge on the use of the product that requires its use to be restricted without delay to protect public health (e.g. fewer indications, other dosage, narrower population, more contraindications or warnings)
+43/2 | o | MAH | must inform the Agency in writing without delay | the holder has taken an urgent safety measure
+43/3 | d | AG | the urgent safety measure is accepted if the Agency does not ask for additional safety measures within 24 hours of receiving the written notice | | deadline_hours=24, deadline_from=receipt of the written notice | | 43/1
+43/4 | o | MAH | must apply to the Agency for approval of the variation, with documentation, within 15 days of applying the urgent safety measure | | deadline_days=15, deadline_from=application of the urgent safety measure | | 43/1; 43/2
+43/5 | o | MAH | must take the measures without delay and apply for approval of the variation, with documentation, within the time limit the Agency sets | the Agency orders the holder to take urgent safety measures
+44/1 | d | AP | a change of the frequency of the PSUR is a major (Type II) variation
+44/2 | p | AG; MAH | the frequency of the PSUR may be changed at the request of the Agency or of the holder
+44/3 | d | MAH | a change of the frequency may lead to more or less frequent PSURs, under the regulation on pharmacovigilance
+44/4 | x | MAH | the interval between PSURs must not exceed three years | | interval_years_max=3
+44/5 | p | APP | may propose a change of the frequency of the PSUR also during the authorisation or renewal procedure | must supply reasons for it
+44/6 | o | AG | accepts the PSUR frequency under the adopted schedule (the PSUR 'birthday') | the product is authorised in EU member states
+45/1 | d | AP | a change of the information in the description of the pharmacovigilance system is a major (Type II) variation | except a change of the person responsible for pharmacovigilance or the deputy, or of their CV or contact data, which is a minor (Type IA) variation
+45/2 | o | MAH | should file a change of the risk management plan together with the PSUR, or in the cases of items a to c | | | ^
+45/2/a | o | MAH | files a change of the risk management plan as soon as possible | the Agency asks for it
+45/2/b | o | MAH | files a change of the risk management plan as soon as possible | new safety information affects the plan
+45/2/c | o | MAH | files a change of the risk management plan within 60 days of learning of important pharmacovigilance information or of the results of safety testing becoming available | | deadline_days=60, deadline_from=knowledge of the important pharmacovigilance information or availability of the results
+45/3 | o | MAH | must briefly describe the changes against the risk management plan accepted earlier | the holder applies for approval of a change of the plan
+45/4 | o | MAH | must inform the Agency in writing that the risk management plan has not changed | there are no changes of the plan when the PSUR is filed
+46/1/a | o* | MAH | must file a new application for authorisation for these variations of the active substance: another physico-chemical form (salt, ester, ether, complex, derivative) with the same therapeutic part of the molecule (1), another stereochemical form (2), replacement of an active substance of biological or biotechnological origin by one of slightly different molecular structure, or modification of the vector (3), a new ligand or binding mechanism for a radiopharmaceutical (4), another extraction solvent or ratio of the herbal substance in a herbal preparation (5) | in items 1, 2, 3 and 5 the properties as to efficacy and safety do not change significantly
+46/1/b | o* | MAH | must file a new application for authorisation for these variations of strength or dose, form or manner of administration: of the bioavailability of the active substance (1), of pharmacokinetic properties such as the release rate (2), a changed or added dose or strength (3), form (4) or manner of administration (5)
+46/2 | o | MAH | must supply the documentation required by the law and its rulebooks and refer to the parts of the earlier documentation applicable to the new application | | | | 46/1; L
+47/1 | d | MAH | the notification of a variation begins with a written application of the authorisation holder in BiH to the Agency
+47/2 | o* | MAH | attaches to the written application the completed form for notifying a variation (a), the documentation on the variation (b), proof that the variation is approved in the EU, for a product authorised in EU states (c), proof of payment of the costs of the procedure (d) and proof of payment of the state fee (e)
+47/3 | d | MAH | the form for notifying a variation is part of the rulebook, printed as Obrazac 1 | the form is not ingested | | | Obrazac 1
+47/4 | o | MAH | files the application and the completed form in one of the languages in official use in BiH
+47/5 | o | MAH | attaches the completed application form for a marketing authorisation (Obrazac 2) | the variation requires a new authorisation procedure | | | Obrazac 2
+47/6 | o | AG | gives instructions for completing the form and preparing the documentation on a variation
+48 | o | MAH | files a separate notification for each single variation | except in the cases of čl. 49 | | | 49
+49/1/a | p | MAH | one notification may contain several variations: the same Type IA variation made at the same time to several authorisations of the same holder
+49/1/b | p* | MAH | one notification may contain several different variations of the same authorisation where: one is an application for a new authorisation (extension) (1); one is of Type II and all others follow from it (2); one is of Type IB and all others follow from it (3); all are administrative variations of the summary of product characteristics, patient leaflet and packaging (4); all concern the active substance, plasma or vaccine antigen master file (5); all affect the quality of a human pandemic influenza vaccine (6); all concern the pharmacovigilance system (7); all follow from urgent safety measures (8); all implement harmonised information within a pharmacotherapeutic group (9); all follow from the assessment of the PSUR (10); or all follow from a post-marketing study carried out under the holder's supervision (11)
+49/2 | o | AG | a group with different types of variations is notified and assessed by the 'highest' type in it
+50/1 | p | MAH | may file one notification that names all the consequential variations and explains in writing how they are connected | there are several variations (Type I or Type II) that follow from one variation
+50/2 | d | AP | a consequential variation is one that cannot be avoided and follows directly from another variation
+51/1 | c | AG | establishes whether the application and documentation are formally and legally complete | | | | L
+51/2 | p | AG | may ask the applicant in writing for additional documentation or reasons within a time limit the Agency sets | during the procedure of approving a variation
+51/3 | o | AG | rejects the application by a conclusion (zaključak) not open to appeal but to an administrative dispute | the applicant does not complete or correct the application, or supply the additional documentation or reasons, in time | | | 51/2
+52 | o | MAH | completes a separate form for notifying a variation for each form, strength, and kind and size of pack | except in the cases of čl. 49 | | | 49
+53/1 | o | MAH | attaches the documentation on the variation in CTD format to the application and completed form
+53/2 | p | MAH | may attach the documentation as an EU dossier | exceptionally; reference as printed: 'u skladu sa članom 6. stav (2)' (the exception for the EU dossier is in čl. 7) | | | 53/1; 6/2
+53/3 | d | MAH | the content of the documentation depends on the proposed variation
+53/4 | d | MAH | the documentation needed to notify variations is listed in Dodatak VII | the annex is not ingested | | | Dodatak VII
+53/5 | o | MAH | files the documentation on the variation in one of the languages in official use in BiH or in English | parts for which an official language of BiH is prescribed must be in one
+53/6 | c | AG | sets the number of copies of the documentation on a variation
+54/1 | o | MAH | attaches the proposed summary of product characteristics, patient leaflet and labelling in an official language of BiH, with the changes marked and signed by the person of čl. 5 st. 3 | the variation changes the approved summary of product characteristics, patient leaflet or labelling | | | 5/3
+54/2 | c | AG | sets the number of copies of the documents of st. 1 | | | | 54/1
+55//a | o | MAH | for a Type II variation from prescription to non-prescription dispensing attaches: the completed form for notifying a variation
+55//b | o | MAH | for a Type II variation from prescription to non-prescription dispensing attaches: a clinical opinion that critically reviews dispensing without prescription and shows that the product has a wide therapeutic margin and is no direct or indirect danger without medical supervision if used correctly, that its efficacy and adverse effects are well known and need no further study, that it is not for parenteral use, and that non-prescription dispensing is possible given pack size, form, highest single or daily dose or other conditions of use
+55//c | o | MAH | for a Type II variation from prescription to non-prescription dispensing attaches: an opinion on tolerability based on literature or testing that shows low toxicity, with comments on interactions and on the possible consequences of incorrect, longer or higher use than prescribed
+55//d | o | MAH | for a Type II variation from prescription to non-prescription dispensing attaches: the PSUR
+55//e | o | MAH | for a Type II variation from prescription to non-prescription dispensing attaches: data on the consumption of the product and on experience in other states where it is dispensed without prescription
+56/1 | o | AG | informs the holder of the approval of a minor variation (Types IAin and IB) within 30 days of receiving the formally and legally complete application | | deadline_days=30, deadline_from=receipt of the formally and legally complete application
+56/1 | o | AG | informs the holder of the approval of a major variation (Type II) within 60 days of receiving the formally and legally complete application | | deadline_days=60, deadline_from=receipt of the formally and legally complete application
+56/2 | o | AG | gives the approval by a written notice (Obrazac 3) | the variation does not require the decision on the marketing authorisation or its parts to be changed | | | 56/1; Obrazac 3
+56/3 | o | AG | must grant or refuse approval of a minor variation (Types IAin and IB) by a decision within 30 days of receiving the formally and legally complete application | the variation requires the decision on the marketing authorisation or its parts to be changed | deadline_days=30, deadline_from=receipt of the formally and legally complete application
+56/4 | o | AG | decides on a Type II variation within 60 days of receiving the formally and legally complete application, by a decision final in administrative proceedings, not open to appeal but to an administrative dispute | | deadline_days=60, deadline_from=receipt of the formally and legally complete application
+56/5 | d | AG | the time limits stop running when the Agency asks the applicant for additional data or explanations, until the request is met | | | | 56/3; 56/4
+56/6 | o | AG | informs the holder after assessment which variations are accepted and which cannot be | several minor Type IA variations are filed in one notification
+56/7 | o | AG | confirms by a certificate (potvrda) the receipt and recording of the annual report on variations accepted under the 'Do and tell' procedure
+56/8 | o | MAH | must supply additional documentation without delay at the Agency's request, otherwise the variation is not accepted | the documentation for a Type IA variation is incomplete
+56/9 | o | MAH | must stop applying the variations without delay | the variations were not accepted
+57 | d | AG | a minor variation (Types IA and IB) counts as accepted if the Agency does not inform the applicant of its approval within 30 days of receiving the complete application | | deadline_days=30, deadline_from=receipt of the complete application
+58 | p | AG | may ask for samples of the product and reference standards with their certificates | during the procedure of approving a variation
+59/1 | p | MAH | a product made and placed on the market in BiH under the earlier authorisation may stay on the market until the authorisation expires | a variation of the documentation has been approved
+59/2 | d | MAH | st. 1 applies if the variations are due to urgent safety measures under čl. 43 | as printed: 'se primjenjuju ukoliko se radi'; the sense suggests an exception ('ne primjenjuju'), which the text does not state | | | 59/1; 43
+60 | p | MAH | may apply to the Agency for renewal of the marketing authorisation at least six months before it expires | | deadline_months=6, deadline_from=expiry of the marketing authorisation (before) | | L41
+61/1 | o | MAH | must attach the documentation on the product to the application for renewal | | | | L
+61/2 | o | MAH | must attach proof of payment of the costs of the renewal procedure for the application to be formally and legally complete
+62/1 | p | MAH | may apply at the same time for renewal of the authorisations of other forms, doses or kinds and sizes of pack, whatever their expiry | to align all data and information on the same product
+62/2 | o | AG | decides on the applications at the same time and renews the authorisations whatever their expiry | the holder applied for them together | | | 62/1; L
+63 | o* | MAH | must prepare for renewal a Module 1 in this order: covering letter with the list of products (1), copy of the valid authorisation (2), contents of the documentation (3), renewal form with its annexes (4), the summary of product characteristics, patient leaflet and packaging approved in BiH (5), the valid summary and leaflet approved in another state (6), the last summary approved by an EU member state, if the product is authorised in one (7), the documents of čl. 32 for products authorised in EU states by the centralised, mutual recognition or decentralised procedure (8) and data on the experts who assessed the documentation (9) | | | ^ | 32
+63//4 | o* | MAH | the renewal form has as annexes proof of payment of the costs (a) and state fee (b), lists of the states where the product is on the market (c) and where it is authorised or in procedure (d), a chronological list of all notified and approved variations and urgent safety measures in BiH since the authorisation or last renewal (e), copies of valid manufacturing licences for all notified sites (f), original certificates of good manufacturing practice (g) and the certificate of pharmaceutical product (CPP) (h)
+63//4 | o | MAH | the copies of valid manufacturing licences attached to the renewal form must not be older than five years (item f) | | document_age_years_max=5 | @f)
+63//4 | o | MAH | the original certificates of good manufacturing practice attached to the renewal form must not be older than three years (item g) | | document_age_years_max=3, deadline_from=filing of the application | @g)
+64/1 | o | MAH | files a completed renewal form for each name, composition, form, dose, and kind and size of pack
+64/2 | o | MAH | files the renewal form in one of the languages in official use in BiH
+65/1/a | p | MAH | may exceptionally notify with the application for renewal changes of the summary of product characteristics, patient leaflet and labelling | on the basis of the conclusion in the attached PSUR
+65/1/b | p | MAH | may exceptionally notify with the application for renewal changes of the summary of product characteristics, patient leaflet and labelling | to align the names of the form and with the pharmacopoeia in force in BiH
+65/2 | o | MAH | must file a separate application for a variation of the documentation | any other variation than those of st. 1 | | | 65/1
+66 | p | AG | may ask the holder for copies of the authorisations obtained in other states and the reasons of a decision by which an application was refused or an authorisation withdrawn in a state
+67/1 | o | MAH | supplies with the application for renewal Module 2 and part 5.3.6 of Module 5, besides the documentation prescribed for Module 1
+67/2 | o | MAH | Module 2 should contain supplements to the expert reports on what is new since the previous authorisation, or a statement that there is nothing new
+67/3 | o* | MAH | part 5.3.6 contains data on the post-marketing experience, if any (a), and a summary of the PSUR covering the period from the authorisation to the application for renewal (b) | | | | 67/1
+67/4 | p | MAH | may supply an additional PSUR for the time since the close of the previous PSUR instead of the linked PSUR | exceptionally; with written reasons
+67/5 | x | MAH | the additional PSUR must not cover more than 12 months | | period_months_max=12 | Dodatni "PSUR" ne može obuhvatiti period duži od 12 mjeseci | 67/4
+67/5 | x | MAH | the data lock date of the additional PSUR must not be older than 60 days on the day of the application for renewal | | document_age_days_max=60, deadline_from=filing of the application for renewal | datum zaključnih podataka...obnovu dozvole | 67/4
+68/1 | o | MAH | must supply the whole documentation on quality as Module 3 or Part II of the EU dossier | the Agency asks for it in the renewal procedure; it was not supplied in the previous authorisation or renewal procedure
+68/2 | o | AG | asks for the documentation and statement of st. 1 and 2 | essential data on the quality of the product are missing; reference as printed: 'iz stava (1) i (2)' (st. 2 is this paragraph, and no statement is named in the article) | | | 68/1; 68/2
+69/1 | p | MAH | may supply renewed documentation on quality as Module 3 besides the documentation of čl. 67 | in the renewal procedure | | | 67
+69/2 | o | MAH | the renewed documentation on quality must include all variations carried out and approved since the authorisation | | | | 69/1
+69/3 | o | MAH | must attach a statement of the manufacturer's responsible person that the documentation contains no other data than the documentation accepted earlier | the holder supplies renewed documentation on quality | | | 69/1
+70/1 | o | MAH | must inform the Agency in writing six months before ending production or withdrawing the product from the market | except an urgent withdrawal | deadline_months=6, deadline_from=end of production or withdrawal from the market (before)
+70/2 | o | MAH | files a separate written application for withdrawal of the authorisation for each name, composition, form, dose, and kind and size of pack
+70/3 | o* | MAH | must attach to the application for withdrawal a copy of the valid authorisation (a), the reasons (b) and proof of payment of the state fee (c)
+71 | o | AG | must grant or refuse the withdrawal of the authorisation by a decision within 30 days of receiving the formally and legally complete application | the applicant has not asked for another time limit | deadline_days=30, deadline_from=receipt of the formally and legally complete application
+72/1 | o | TRA | files with the Agency a written application for transfer of the authorisation to another legal person seated in BiH, for each name, composition, form, dose, and kind and size of pack | the text names no applicant
+72/2/a | o | TRA | attaches: the data on the finished product (name, composition, form, dose, kind and size of pack)
+72/2/b | o | TRA | attaches: proof of entry in the court register of the legal person seated in BiH to which the authorisation is transferred, original or certified copy | | document_age_months_max=6, deadline_from=filing of the application
+72/2/c | o | TRA | attaches: the decision of the Ministry of Foreign Trade and Economic Relations of BiH verifying the representation contract for obtaining the authorisation
+72/2/d | o | TRA | attaches: the original statement of the responsible person of the legal person taking over that it accepts the transfer, the rights, duties and responsibility for the product and the whole documentation with all approved variations
+72/2/e | o | TRA | attaches: proof of the right of representation, the representation contract, original or certified copy, certified and translated by a sworn court interpreter where it is not in an official language of BiH
+72/2/f | o | TRA | attaches: a statement of the responsible person of the legal person taking over that it has a person responsible for pharmacovigilance constantly at its disposal, and the description of the pharmacovigilance system and, where needed, of the risk management plan
+72/2/g | o | TRA | attaches: the proposed summary of product characteristics, patient leaflet and labelling with the data of the legal person taking over
+72/2/h | o | TRA | attaches: proof of payment of the state fee and the costs of the procedure
+72/3 | d | AG | the decision on the transfer to the new holder is given for the remaining validity of the authorisation transferred
+73/1 | o | AG | must grant or refuse the transfer of the authorisation by a decision within 30 days of receiving a proper application | | deadline_days=30, deadline_from=receipt of the proper application (uredan zahtjev)
+73/2 | d | AG | the decision that grants or refuses the transfer is not open to appeal but to an administrative dispute
+74 | o | legal person | must align its business and organisation with the rulebook within 180 days of its entry into force | | deadline_days=180, deadline_from=entry into force of the rulebook
+75 | c | DIR | sets by a separate decision the time limits, format and other conditions for applications in the electronic CTD format (e-CTD) | | | | 9
+76 | d | AP | the masculine grammatical gender in the rulebook includes both sexes
+77 | d | Minister of Civil Affairs of BiH (ministar civilnih poslova BiH) | the rulebook is amended in the manner and by the procedure of its adoption
+78 | d | AP | Dodaci I to VII and Prilozi 1 to 3 are part of the rulebook | the annexes are not ingested | | | Dodaci I–VII; Prilozi 1–3
+79/1 | d | AP | the rulebook enters into force on the eighth day after publication in the Službeni glasnik BiH | | days_after_publication=8
+79/2 | d | AP | the rulebook of the same title 15/10 ceases to have effect when this rulebook enters into force | | | | Pravilnik o postupku i načinu davanja dozvole za stavljanje lijeka u promet (Službeni glasnik BiH 15/10)
+@ pravilnik-o-nacinu-i-postupku-razvrstavanja-lijekova MH-3321
+1 | d | AP | the rulebook lays down how medicinal products are classified in the marketing authorisation procedure and how products are categorised to establish whether the Agency is competent for them
+2/1 | o* | AG | sets for each medicinal product in the authorisation procedure the place of dispensing (a), the manner of dispensing (b) and special marks (c)
+2/2 | o* | AG | sets the place and manner of dispensing and special marks by the composition of the active substances (a), their dose (b), the manner of dosing (c), the pack size (d), the form (e), the approved indications (f) and the safety profile (g)
+2/3 | o | AG | publishes the place and manner of dispensing on its official website in the list of approved products
+3/1 | d* | AP | the place of dispensing may be a pharmacy (a) or the health care institution in which the product is administered (b)
+3/2 | d | AP | a pharmacy (apoteka) is a public or private institution that trades in medicinal products by retail on the basis of a decision of the competent institution
+3/3 | d | AP | a health care institution (zdravstvena ustanova) is a public or private institution that provides people with health services of doctors of medicine and dentistry on the basis of a decision of the competent institution
+4/1 | d* | AP | a product is dispensed on the prescription of a doctor of medicine or dentistry (a) or without prescription (b)
+4/2 | o | AG | a product dispensed on prescription is marked Rp and must meet at least one of the criteria of items a to d | | count_min=1 | ^
+4/2/a | d | AP | criterion for dispensing on prescription (Rp): the product is likely to be a direct or indirect risk to the patient without medical supervision, even when used correctly | one criterion of st. 2 is enough
+4/2/b | d | AP | criterion for dispensing on prescription (Rp): the product is often used incorrectly and very likely to be a direct or indirect threat to human health | one criterion of st. 2 is enough
+4/2/c | d | AP | criterion for dispensing on prescription (Rp): the product contains substances whose activity and adverse reactions require further study and/or supervision | one criterion of st. 2 is enough
+4/2/d | d | AP | criterion for dispensing on prescription (Rp): the product is in a form intended for parenteral use | one criterion of st. 2 is enough
+4/3 | o | AG | a product dispensed without prescription is marked BRp and meets none of the criteria of st. 2 | | | | 4/2
+4/4/a | o | AP | criterion for dispensing without prescription (BRp): the product must have low general toxicity, no genotoxic or carcinogenic properties and no significant effect on reproduction
+4/4/b | o | AP | criterion for dispensing without prescription (BRp): the product must have a low risk of serious adverse reactions
+4/4/c | o | AP | criterion for dispensing without prescription (BRp): the product must have a low risk of unexpected serious adverse reactions, acceptable if high-risk groups are excluded preventively and without medical supervision
+4/4/d | x | AP | criterion for dispensing without prescription (BRp): the product must have no interactions with the most used products that would lead to serious adverse reactions
+4/4/e | o | AP | criterion for dispensing without prescription (BRp): contraindications, interactions, warnings and precautions should be understandable to the patient
+4/4/f | o | AP | criterion for dispensing without prescription (BRp): the product is for self-medication limited to preventing, relieving and removing symptoms and health problems that usually need no doctor and that the patient can judge; the likelihood of a wrong diagnosis and late treatment must be as small as possible
+4/4/g | x | AP | criterion for dispensing without prescription (BRp): the product must not be intended to suppress symptoms that can be connected with various diseases
+4/4/h | o* | AP | criterion for dispensing without prescription (BRp): the danger to health must be small if the product is used though not indicated (1), longer than recommended (2), above the recommended dose (3) or contrary to the warnings and contraindications (4)
+4/4/i | x | AP | criterion for dispensing without prescription (BRp): use of the product must not lead to dependence
+4/4/j | x | AP | criterion for dispensing without prescription (BRp): use of the product must not, through wide use, be a risk of resistance to the product
+4/4/k | o | AP | criterion for dispensing without prescription (BRp): there must be enough information on safe use in the general population, and certain groups of patients must not be excluded | unless special warnings are given
+4/4/l | o | AP | criterion for dispensing without prescription (BRp): the product must have a patient leaflet and labelling that secure safe self-medication, the leaflet being informative and clear enough to replace a doctor's advice
+5/1 | o | AG | a product dispensed on prescription and administered only in a health care institution by a health worker providing health services, on the basis of the summary of product characteristics, is marked ZU
+5/2 | o | AG | a product of st. 1 is marked ZU/Rp | it is administered in a health care institution by a health worker only at the beginning of treatment and may then be administered by the user or the user's carer or guardian | | | 5/1
+6 | o | AG | a new assessment of safety and of the benefit-risk balance is needed to establish whether the approved manner of dispensing is appropriate or must be changed | a new strength, manner of use, indication, use in another age group or combination of active substances is proposed for a product dispensed without prescription; the text names no body
+7/1 | p | AG | a product dispensed on prescription may be classified as dispensed without prescription | the highest single dose, highest daily dose, strength, form, pack or other circumstances meet the criteria for products dispensed without prescription | | | 4/4
+7/2 | o | MAH | the product must have an appropriate pack size and it must be proven that its efficacy is preserved at the reduced dose | the product meets the conditions of st. 1; the text names no body that proves it | | | 7/1
+8/1 | d | AP | special marks for products that affect psychophysical abilities are regulated by the rulebook on labelling outer and inner packaging | the rulebook named (40/10, 36/13) has been replaced by 52/26 | | | Pravilnik o sadržaju i načinu označavanja spoljašnjeg i unutrašnjeg pakovanja lijeka
+8/2 | o | AG | narcotic drugs and psychotropic substances are marked with the paragraph sign (§) | except the psychotropic substances listed in the annex; reference as printed: 'u prilogu 1' (the annex is titled Aneks I) | | | Aneks I
+8/3 | o | AG | products for which additional information on the benefit-risk balance must be collected for lack of experience in treatment, and which are therefore under special monitoring, are marked with an inverted black triangle
+8/4 | o | AG | radiopharmaceuticals are marked with a special sign (the radiation symbol)
+8/5 | o | AG | a product that may affect psychophysical abilities is marked with an empty triangle in the colour of the text (warning when driving motor vehicles and operating machines)
+8/6 | o | AG | a product that strongly affects psychophysical abilities is marked with a full red triangle (ban on driving motor vehicles and operating machines)
+9/1 | p | AG | may review its earlier decision on the classification of a product | new knowledge on the product; the Agency considers a change of the manner and/or place of dispensing necessary to protect public health | | Agencija može...izdavanja lijeka
+9/1 | o | AG | informs the marketing authorisation holder in good time | the Agency reviews its earlier decision on classification | | te će o tome blagovremeno obavijestiti nosioca dozvole za stavljanje lijeka u promet
+9/2 | o | MAH | must begin the procedure to implement the decision within 30 days of delivery of the notice | the Agency has reviewed the classification under st. 1 | deadline_days=30, deadline_from=delivery of the Agency's notice | | 9/1
+10/1 | c | AG | categorises a product by the data supplied on its active substance, strength, pack and composition and establishes whether it is within the Agency's competence
+11/1 | o* | CAT | supplies on the prescribed form published on the Agency's website the name, address and seat of the manufacturer (a), the representative for BiH (b), the name, form, strength and pack size (c), the declared quantitative composition (d), the registration status in the country of manufacture (e) and other data important for the product (f)
+11/2 | o* | CAT | supplies besides the data of st. 1 proof of payment of the administrative fee (a) and of the costs of handling the application and issuing the conclusion (b), data on the product (c), its instructions for use (d), the proposed primary and secondary packaging (e), the certificate of analysis of the finished product (f), data on its registration status in neighbouring countries (g), other important data on the product (h) and data on the manufacturer (i) | | | | 11/1
+12/1 | o | AG | issues the conclusion on categorisation within 30 days of the filing of the application | the application is formally complete | deadline_days=30, deadline_from=filing of the application
+12/2 | o | AG | asks the applicant to complete the documentation within at most 7 days | the application for categorisation is incomplete | deadline_days_max=7 | #1
+12/2 | o | AG | rejects the application as incomplete by a conclusion (zaključak) | the applicant does not complete the application within the time limit set | | #2
+13/1 | o | AG | issues a conclusion on the categorisation of the product after handling and evaluating the formally complete application
+13/2 | d* | AG | a product may be categorised as within the Agency's competence (a) or outside it (b), by the data supplied
+13/3 | o | manufacturer of medicinal products | the manufacturer (representative) must file with the Agency the documentation required by the legal framework for approving medicinal products in BiH | the product is within the Agency's competence; the manufacturer wishes to place it on the BiH market
+14 | d | AP | the rulebook on classification 69/14 ceases to have effect when this rulebook enters into force | the article does not name the amendment 38/24 | | | Pravilnik o načinu i postupku razvrstavanja lijekova (Službeni glasnik BiH 69/14)
+15 | o | MAH | must align existing valid authorisations with this rulebook within 180 days of its entry into force | | deadline_days=180, deadline_from=entry into force of the rulebook
+16 | d | AP | the rulebook enters into force on the eighth day after publication in the Službeni glasnik BiH | | days_after_publication=8
+Aneks I | d | AP | the 35 psychotropic substances not marked with the paragraph sign (§) are alprazolam, bromazepam, brotizolam, delorazepam, diazepam, estazolam, ethyl loflazepate, fludiazepam, flurazepam, halazepam, haloxazolam, camazepam, ketazolam, clobazam, cloxazolam, clonazepam, clorazepate, chlordiazepoxide, clotiazepam, loprazolam, lorazepam, lormetazepam, medazepam, midazolam, nimetazepam, nitrazepam, nordazepam, oxazepam, oxazolam, pinazepam, prazepam, temazepam, tetrazepam, triazolam and zolpidem | | count=35 | | 8/2

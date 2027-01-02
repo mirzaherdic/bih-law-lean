@@ -73,3 +73,21 @@ Acts: `state/protokol-o-uklanjanju-nezakonite-trgovine-duhanskim-proizvodima`, `
   - Dodatak iv 'na bilo kojem jeziku' stands for 'in lay language', xii 'pribavljanje' for 'provision'.
 - The English text of the Convention and of the cloning protocol was not read.
 - The search for candidates is MH-3315. The domestic laws to compare that had no norms when this was written: FBiH laws on transplantation and on patients' rights, RS law on transplantation of organs.
+
+## Rulebooks on the authorisation and classification of medicines (MH-3321)
+
+`state/pravilnik-o-postupku-i-nacinu-davanja-dozvole-za-stavljanje-lijeka-u-promet` (75/11, by the Minister of Civil Affairs), `state/pravilnik-o-nacinu-i-postupku-razvrstavanja-lijekova` (50/25, by the Agency's Expert Council). Both under the medicines law 58/08; sources: `corpus/sources/state--medicines.md`.
+
+- **Norms** (289 and 53, complete): written by hand in `scripts/corpus/state_medicines_authorisation_norms.txt` (change them there and run the `.py` of the same name).
+- **Not in the corpus, never cite**: Dodaci I to VII and Prilozi 1 to 3 (with Obrasci 1 to 3) of 75/11: documentation, groups with particular rules, EU dossier, summary, leaflet, excipients, list of variations, forms. Norms that point to them have the condition "the annex is not ingested" or "the form is not ingested". Aneks I of 50/25 is ingested and cited whole (`#aneks-I`).
+- **References that miss their target** (75/11; the norms say so): čl. 29 ('člana 2.', the groups are in čl. 3 st. 1), 33 st. 5 ('stava (2)', the time limits are in st. 4 and 6), 40 st. 5 ('stava (2)', the annual report is in st. 3), 53 st. 2 (čl. 6 st. 2, the exception is čl. 7), 68 st. 2 ('stava (1) i (2)', and a statement the article does not name). 50/25 čl. 8 st. 2 cites Aneks I as 'prilog 1'; its st. 1 cites the labelling rulebook since replaced by 52/26.
+- **Doubtful wording**: 75/11 čl. 59 st. 2 applies the sell-off of st. 1 *if* the variation is an urgent safety measure; the sense suggests 'ne primjenjuju'. Čl. 21 st. 1 prints two lists a), b): their items have no citation of their own.
+- **Leads for MH-3324, not findings** (read against the law at extraction, not searched):
+  - Type IA variations: law čl. 44 st. 2 lets the holder introduce I.A and I.B only if the Agency gives no negative opinion within 30 days of the notification; 75/11 čl. 40 st. 3 and 4 have IA and IAin notified after implementation, IA within 12 months;
+  - who categorises variations: law čl. 44 st. 6 the Expert Council on the director's proposal, 75/11 čl. 38 to 46 the Minister (check the preamble: on the Expert Council's proposal);
+  - renewal: law čl. 41 st. 1 'dužan je' apply six months before expiry, 75/11 čl. 60 'može';
+  - 75/11 čl. 59 st. 2 as printed: products under the old authorisation stay on the market after an urgent safety measure;
+  - Type IB: 75/11 čl. 41 st. 2 needs prior approval, čl. 57 counts silence of 30 days as acceptance; čl. 57 names Types IA and IB, čl. 56 st. 1 and 3 Types IAin and IB;
+  - categorisation of products (50/25 čl. 10 to 13): law čl. 28 st. 2, the basis named, covers only the classification of medicines;
+  - law čl. 28 st. 1 has three classes; 50/25 čl. 5 st. 2 adds a mixed one, ZU/Rp.
+- **No conflict by itself**: 150 days in 75/11 čl. 33 st. 2 is within the 210 days of law čl. 37 st. 1.
