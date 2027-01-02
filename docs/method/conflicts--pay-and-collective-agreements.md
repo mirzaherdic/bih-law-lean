@@ -138,3 +138,12 @@ FBiH police pay law 45/10 čl. 33 st. 1 (MH-2278, BIH-2454, proved twice). Witho
 
 - **An order to adopt a decree on a subject is no exception of the reservation** where it would leave the words 'posebnim zakonom' without any case. An inference: prove the power of the Government, and 'zakonom' as any regulation, as controls.
 - **Look whether a federal law gives the matter to the cantonal government** (45/10 čl. 34, supplements and allowances of police officers). Then the decree may have its basis there: leave that matter out of what is certified.
+
+## A budget law that lets the Government set an allowance another law fixes
+
+'Visinu regresa za sve korisnike Budžeta, utvrđuje Vlada Kantona' in a yearly budget execution law against 50% of the average net pay in the police pay law (Zeničko-dobojski and Srednjobosanski kanton; MH-2295, BIH-2496, 2497, proved twice):
+
+- **Whether 'utvrđuje' is a choice of the amount or only names the figure the other laws give** decides the result. Prove both; without words that decide, the finding stays a `candidate`. Look for the Government's own decision: its legal basis and amount show how it
+  reads the power (zdk.ba, decisions of 2025 and 2026: both laws as the basis, 50%). Such a practice settles nothing by itself.
+- **The budget year is the law's time of application**, not a condition: as a condition it would make the scopes cross and the later law prevail. Prove that as a control.
+- **A maximum of overtime in the same law reaches police officers** whom their own law lets be ordered to work longer (BIH-2498, certified): the earlier law is special, the later general, whatever the clauses on priority.
