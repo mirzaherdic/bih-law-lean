@@ -1,0 +1,28 @@
+{
+  "title": "Uredba o novčanoj egzistencijalnoj naknadi razvojačenim braniteljima Domovinskog rata",
+  "jurisdiction": "canton-10",
+  "rank": "bylaw",
+  "gazette": "Narodne novine Hercegbosanske županije 5/21, 6/23, 9/24",
+  "published": {
+    "issue": "5/21",
+    "date": "2021-07-26",
+    "source": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/05/Narodne-novine-broj-5.pdf (the issue's title page, 'BROJ 5 LIVNO, 26. srpanj 2021. godine'; the running headers misprint 'Broj 4')"
+  },
+  "source_urls": [
+    "https://www.vladahbz.com/sadrzaj/slike/objave/2022/05/Narodne-novine-broj-5.pdf",
+    "https://www.vladahbz.com/sadrzaj/slike/objave/2023/07/narodne-novine-6.pdf",
+    "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/narodne-novine-9_compressed.pdf"
+  ],
+  "fetched_at": "2027-01-02T05:14:52Z",
+  "consolidated": false,
+  "articles": 12,
+  "notes": [
+    "Original text: Narodne novine Hercegbosanske županije 5/21 of 26. 7. 2021 (item 131, pp. 270-272; Government session of 23. 6. 2021, 'Broj: 01-02-155-1/21'); in force on the day after publication (čl. 12). The issue's title page and the amending decrees give number 5; its running headers misprint 'Broj 4'.",
+    "Amended by 6/23 of 25. 7. 2023 (item 233, pp. 492-493; session of 24. 5. 2023, 'Broj: 01-02-152-1/23'), which replaces čl. 3, and by 9/24 of 24. 10. 2024 (item 467, p. 924; session of 19. 9. 2024, 'Broj: 01-02-316-1/24'), which replaces čl. 4 st. 1; each in force on the day after publication. No official consolidated text: both are applied here (edit list scripts/corpus/amendments/canton-10-<slug>.json). 9/24 prints the article's number and title before the new st. 1.",
+    "Issued on čl. 20 of the Zakon o pravima razvojačenih branitelja i članova njihovih obitelji (Službene novine FBiH 54/19); čl. 3 takes the armed forces from čl. 2 of the canton's law of 11/06.",
+    "Left standing by 6/23: čl. 1 and 2 still give the allowance only to demobilised veterans, while čl. 3 st. 2 adds the spouse of a deceased veteran. Printed as published: 'egzistencijalne' for 'egzistencijalna' (čl. 4 st. 2). One word the layer splits by spaces is joined ('prvostupanjskom', čl. 7).",
+    "Amendment check (MH-3303, 2027-01-02): the text layers of the free issues of 2002 to 10/25 in the Government's gazette archive and the page of the Uprava za pitanja branitelja (read on the same day) were searched for acts amending, correcting or repealing this one: only 6/23 and 9/24 amend it (3/23 printed a conclusion asking for the first change). Issues of these years without a text layer were not searched (7/2002; 15/2003; 5/2005; 2/2006; 3 and 8/2010), nor the scanned pages inside 10/24, 1/25 and 2/25, nor the issues of 2026 (subscription). Decisions of the Constitutional Court of the Federation were not searched.",
+    "Source: the whole issues in the Government's gazette archive (https://www.vladahbz.com/narodne-novine/), with a text layer: 5/21 of 2021-07-26 (SHA-256 ed4b8bc70543…); 6/23 of 2023-07-25 (SHA-256 1b3056746aa9…); 9/24 of 2024-10-24 (SHA-256 73100c0429cf…). Text of 5/21 as extracted, every letter and digit compared with the pages; 0 words divided at line ends joined, compounds kept: braniteljsko-invalidsku. Recipe: scripts/corpus/hbz_veterans.py.",
+    "Edits applied (2): 6/23 čl. 1: replace_article čl. 3; 9/24 čl. 1: replace_paragraph čl. 4."
+  ]
+}

@@ -34,11 +34,7 @@ but 5/98, a scan with poor OCR, transcribed by hand against the page images.
 The acts and their versions are in `corpus/index/canton-10.md` and in each `meta.json`. The ministry's unofficial consolidated text of the
 maternity decision (1/13, 6/15, 10/26) was used to compare the applied amendments, not as a source.
 
-**Not ingested** (Narodne novine HBŽ; MH-3303). The bylaws that stood here are ingested: next section.
-
-| Act | Gazette | Where |
-|---|---|---|
-| Zakon o dopunskim pravima branitelja | 11/06 of 16. 10. 2006 (item 240, from p. 338; session of 29. 9. 2006) | whole issue in the archive, `NN_11_2006.pdf`, text layer; no amending act found. Bylaws in 5/07, 7/18, 2022–2023 (housing), 7/24 |
+The veterans' law and its bylaws (MH-3303) and the bylaws under the social protection law (MH-3304) are ingested: the next two sections.
 
 **Not found.** A cantonal family law, a law on families with children (the allowances rest on the federal law 52/22, 58/24 and on
 decisions of the Assembly), a decision on the amount of the child allowance after 10/26, and the forms of the instruction 10/25 as text (images).
@@ -46,6 +42,38 @@ decisions of the Assembly), a decision on the amount of the child allowance afte
 **Amendment check.** The text layers of the free issues to 10/25 were searched for each act's title and number: only 6/23 amends 5/98,
 nothing amends 1/13. Without a text layer, so not searched: 1, 13, 14, 15/1999; 1, 2, 3, 10–13/2001; 7/2002; 15/2003; 5/2005; 2/2006;
 3 and 8/2010. The 'oglasni dio' supplements and the 2026 issues the ministry does not post were not read.
+
+## Kanton 10: supplementary rights of veterans (MH-3303)
+
+Two places, read on 2. 1. 2027. Whole issues of the gazette with a text layer: the Government's archive
+(https://www.vladahbz.com/narodne-novine/). Bylaws in force as signed scans without a text layer: the page of the Uprava za pitanja
+branitelja i stradalnika Domovinskog rata HVO-a (https://www.vladahbz.com/uprava-za-pitanja-branitelja/dokumenti/). Recipe:
+`scripts/corpus/hbz_veterans.py` (sources and full SHA-256 in `hbz_veterans_acts.py`; transcriptions in `scripts/corpus/transcribed/`).
+
+| Act | Issue or number | File under `https://www.vladahbz.com/sadrzaj` |
+|---|---|---|
+| Zakon o dopunskim pravima branitelja | 11/06 of 16. 10. 2006, item 240 | `/dokumenti/narodne-novine/2006/NN_11_2006.pdf` |
+| Uredba o novčanoj egzistencijalnoj naknadi razvojačenim braniteljima | 5/21, item 131 | `/slike/objave/2022/05/Narodne-novine-broj-5.pdf` (running headers misprint 'Broj 4') |
+| its amendments | 6/23, item 233; 9/24, item 467 | `/slike/objave/2023/07/narodne-novine-6.pdf`, `/slike/objave/2024/10/narodne-novine-9_compressed.pdf` |
+| Pravilnik o stambenom zbrinjavanju branitelja … | 10-01-37-100.6/24 of 18. 11. 2024; consent in 10/24, item 569 | `/slike/objave/2025/07/Pravilnik-o-stambenom-zbrinjavanju.pdf` (scan) |
+| its amendments | 10-01-02-7.6/26 of 2. 4. 2026 | `/slike/objave/2026/04/Pravilnik-stambeno.pdf` (scan) |
+| Pravilnik … za pomoć u slučaju smrti … | 10-01-02-6.6/26 of 2. 4. 2026 | `/slike/objave/2026/04/Pravilnik-sahrane-sa-obrascem.pdf` (scan) |
+| Pravilnik … na jednokratnu novčanu pomoć … | 10-01-02-3.5/26 of 3. 2. 2026 | `/slike/objave/2026/02/Pravilnik-jednokratne.pdf` (scan) |
+
+**Not in force, not ingested.** The two rulebooks of 5/07 (one-off aid, item 99; aid in case of death, item 100), repealed by those of
+2026; the housing rulebook 7/18 (item 277), repealed by that of 2024; the decree on housing criteria before it (amended in 1/06).
+
+**Not ingested, individual or yearly.** The public call in 1/22 (pp. 190–195) and its annulment in 7/24 (p. 763); the decisions consenting to
+yearly spending programmes (5/15, 4/18, 4/24, 7/24, 10/24, 2/25, 4/25, 10/25); the conclusion in 3/23 asking for the change of the decree;
+the programmes, three-year plans and calls on the Uprava's page.
+
+**Not found.** The gazette issues of 2026 that printed the three rulebooks of that year (subscription); the text of the housing rulebook in
+10/24, whose contents list only the consent; the bylaws čl. 14, 17, 22, 30 and 31 of the law announce (orthopaedic aids, spa treatment, rehabilitation,
+enrolment fees, scholarships), neither in the issues searched nor on the Uprava's page; the forms of the housing rulebook.
+
+**Amendment check.** The text layers of the issues of 2002 to 10/25 were searched for the law's title, '11/06' and the bylaws' titles: nothing amends the
+law, only 6/23 and 9/24 amend the decree. Without a text layer: 7/2002, 15/2003, 5/2005, 2/2006, 3 and 8/2010; 10/24, 1/25 and 2/25 have scanned
+pages inside.
 
 ## Kanton 10: bylaws under the social protection law (MH-3304)
 

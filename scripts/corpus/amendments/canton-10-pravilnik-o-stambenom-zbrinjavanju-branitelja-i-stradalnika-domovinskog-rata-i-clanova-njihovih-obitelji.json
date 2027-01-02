@@ -1,0 +1,527 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "10-01-02-7.6/26 čl. 2 st. 1",
+  "article": "čl. 21",
+  "paragraph": 2,
+  "expect": "(2) Ukupna visina",
+  "text": "(2) Visina pomoći za ratne vojne invalide s 20%, 30% i 40% invaliditeta i razvojačene branitelje utvrđuje se u ukupnom iznosu do 10.000,00 KM."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10-01-02-7.6/26 čl. 2 st. 2",
+  "article": "čl. 21",
+  "after": 2,
+  "text": "(3) Za ostale ratne vojne invalide koji su ranjeni ili zatočeni ukupna visina pomoći u stambenom zbrinjavanju ne može prelaziti visinu vrijednosti stana utvrđenu u članku 12. stavak (1) točka a) ovog Pravilnika"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10-01-02-7.6/26 čl. 2 st. 3",
+  "article": "čl. 21",
+  "after": 3,
+  "text": "(4) Visina pomoći za ratne vojne invalide sa 50%, 60%, 70%, 80% i 90% invaliditeta koji svoj status nisu ostvarili temeljem ranjavanja ili zatočeništva utvrđuje se u ukupnom iznosu do 10.000,00 KM"
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 3",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "old": "stavka (2) ",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 4 st. 1",
+  "article": "čl. 25",
+  "paragraph": 1,
+  "old": "za stambeno zbrinjavanje",
+  "new": "za pomoć u stambenom zbrinjavanju",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 4 st. 2",
+  "article": "čl. 25",
+  "paragraph": 5,
+  "old": "pisarnicu Vlade",
+  "new": "pisarnicu Skupštine",
+  "count": 1
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10-01-02-7.6/26 čl. 5 st. 1",
+  "article": "čl. 27",
+  "after": 1,
+  "text": "(2) Ako se utvrdi da su podatci o ostvarenoj pomoći u stambenom zbrinjavanju navedeni u prijavi netočni ili nejasni, prijava će se odbaciti Rješenjem",
+  "renumber": {
+   "clause": "Dosadašnji stavak (2) postaje stavak (3)",
+   "unit": "paragraph",
+   "from": [
+    2
+   ],
+   "to": [
+    3
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 5 st. 2",
+  "article": "čl. 27",
+  "paragraph": 3,
+  "old": "(2) Na Rješenje iz stavka (1)",
+  "new": "(3) Na Rješenje iz stavka (1) i stavka (2)",
+  "count": 1,
+  "added": "i stavka (2)"
+ },
+ {
+  "op": "insert_article",
+  "by": "10-01-02-7.6/26 čl. 6",
+  "after": "čl. 27",
+  "article": {
+   "article": "čl. 27a",
+   "paragraphs": [
+    "(1) Podnositelj prijave može povući prijavu do zaključivanja Javnog poziva, a zahtjev za povlačenje prijave mora biti podnesen u pisanom obliku.",
+    "(2) O povlačenju prijave donosi se Zaključak kojim će se definirati obustava postupka.",
+    "(3) Dokumentacija priložena uz prijavu zadržava se u spisu predmeta i ne vraća se podnositelju."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "10-01-02-7.6/26 čl. 6",
+  "after": "čl. 27a",
+  "article": {
+   "article": "čl. 27b",
+   "paragraphs": [
+    "(1) Podnositelji prijava koje su podnesene po Javnom pozivu za prethodnu godinu, a koje su bile potpune i blagovremene, mogu uz popunjen prijavni obrazac i ovjerenu izjavu ostati pri svom ranijem zahtjevu i za aktualni Javni poziv, pod uvjetom da se nisu promijenile bitne činjenice koje bi utjecale na ispunjavanje uvjeta iz Javnog poziva.",
+    "(2) U slučaju da su se promijenile bitne činjenice koje bi utjecale na ispunjavanje uvjeta iz aktualnog Javnog poziva, podnositelj je dužan dostaviti novu/dodatnu dokumentaciju.",
+    "(3) Obrazac izjave iz stavka (1) ovog članka utvrdit će Uprava."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 7 st. 1",
+  "article": "čl. 29",
+  "paragraph": 1,
+  "old": "d) po osnovu ratnih odlikovanja i priznanja",
+  "new": "d) po osnovu sudjelovanja u Oružanim snagama",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 7 st. 2",
+  "article": "čl. 29",
+  "paragraph": 1,
+  "old": "e) po osnovu sudjelovanja u Oružanim snagama",
+  "new": "e) po osnovu ratnih odlikovanja i priznanja",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 8 st. 1",
+  "article": "čl. 32",
+  "paragraph": 1,
+  "old": "nastalo isključivo kao",
+  "new": "nastalo kao",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 8 st. 2",
+  "article": "čl. 32",
+  "paragraph": 1,
+  "old": "\nb) ratni vojni invalidi kojima je u ukupno tjelesno oštećenje uračunat i postotak po osnovu ranjavanja na prvoj crti obrane, prema postotku invalidnosti ostvaruju isto toliko dodatnih bodova, (npr. RVI-100% po osnovu ranjavanja, povrede i bolesti, ako se od toga na ranjavanje odnosi 70% ostvaruje se isto toliko dodatnih bodova)",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 8 st. 3",
+  "article": "čl. 32",
+  "paragraph": 1,
+  "old": "kao i razvojačeni branitelji koji iz istog razloga nisu ostvarili status RVI ostvaruju dodatnih 10 bodova,\nd)",
+  "new": "kao i razvojačeni branitelji i zatočenici koji iz istog razloga nisu ostvarili status RVI bodovat će se kao RVI sa 20% invaliditeta koji iz istog razloga nisu ostvarili status RVI,\nd)",
+  "count": 1,
+  "added": "i zatočenici koji iz istog razloga nisu ostvarili status RVI bodovat će se kao RVI sa 20% invaliditeta"
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 8 st. 4",
+  "article": "čl. 32",
+  "paragraph": 1,
+  "old": "do jednog mjeseca dodatnih 20 bodova",
+  "new": "do jednog mjeseca dodatnih 60 bodova",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 8 st. 4",
+  "article": "čl. 32",
+  "paragraph": 1,
+  "old": "do dva mjeseca dodatnih 30 bodova",
+  "new": "do dva mjeseca dodatnih 90 bodova",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 8 st. 4",
+  "article": "čl. 32",
+  "paragraph": 1,
+  "old": "do tri mjeseca dodatnih 40 bodova",
+  "new": "do tri mjeseca dodatnih 120 bodova",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 8 st. 4",
+  "article": "čl. 32",
+  "paragraph": 1,
+  "old": "ostvaruje se dodatnih 10 bodova",
+  "new": "ostvaruje se dodatnih 30 bodova",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 8 st. 5",
+  "article": "čl. 32",
+  "paragraph": 1,
+  "old": ", kao i razvojačeni branitelji koji iz istog razloga nisu ostvarili status RVI ostvaruju dodatnih 10 bodova.",
+  "new": " ostvaruju dodatne bodove kao u točki c) članka 32. Pravilnika.",
+  "count": 1,
+  "added": "ostvaruju dodatne bodove kao u točki c) članka 32. Pravilnika"
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 8 st. 6",
+  "article": "čl. 32",
+  "paragraph": 1,
+  "old": "\nc) ",
+  "new": "\nb) ",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 8 st. 6",
+  "article": "čl. 32",
+  "paragraph": 1,
+  "old": "\nd) ",
+  "new": "\nc) ",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 8 st. 6",
+  "article": "čl. 32",
+  "paragraph": 1,
+  "old": "\ne) ",
+  "new": "\nd) ",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 9",
+  "article": "čl. 33",
+  "paragraph": 1,
+  "old": "a) za točku a) i b)",
+  "new": "a) za točku a)",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 9",
+  "article": "čl. 33",
+  "paragraph": 1,
+  "old": "b) za točku c)",
+  "new": "b) za točku b)",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 9",
+  "article": "čl. 33",
+  "paragraph": 1,
+  "old": "c) za točku d)",
+  "new": "c) za točku c)",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 9",
+  "article": "čl. 33",
+  "paragraph": 1,
+  "old": "d) za točku e)",
+  "new": "d) za točku d)",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 10 st. 1",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "old": "trolista ostvaruje 70 bodova",
+  "new": "trolista ostvaruje 40 bodova",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 10 st. 2",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "old": "Jelačića ostvaruje 60 bodova",
+  "new": "Jelačića ostvaruje 30 bodova",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 10 st. 3",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "old": "Zrinjskog ostvaruje 50 bodova",
+  "new": "Zrinjskog ostvaruje 30 bodova",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 10 st. 4",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "old": "ogrlicom ostvaruje 40 bodova",
+  "new": "ogrlicom ostvaruje 30 bodova",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 11 st. 1",
+  "article": "čl. 35",
+  "paragraph": 2,
+  "old": "60 bodova",
+  "new": "90 bodova",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 11 st. 2",
+  "article": "čl. 35",
+  "paragraph": 3,
+  "old": "90 bodova",
+  "new": "60 bodova",
+  "count": 1
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10-01-02-7.6/26 čl. 11 st. 3",
+  "article": "čl. 35",
+  "after": 7,
+  "text": "(8) Sudionici Domovinskog rata koji su bili pripadnici OS u razdoblju od 18. 9. 1991. godine do 22. 4. 1996. godine, i koji unutar tog razdoblja imaju sudjelovanje u trajanju najmanje od 50 mjeseci smatrat će se kao da su proveli neprekidno cijeli rat."
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 12 st. 1",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "za dijete s posebnim potrebama",
+  "new": "za dijete s poteškoćama u razvoju",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 12 st. 1",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "samostalan život - 20 bodova",
+  "new": "samostalan život - 30 bodova",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 12 st. 2",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "za nezaposlenog supružnika",
+  "new": "za nezaposlenog supružnika i supružnika invalida",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 12 st. 2",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "supružnika invalida -10 bodova",
+  "new": "supružnika invalida -20 bodova",
+  "count": 1,
+  "added": "20 bodova"
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 12 st. 4",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "brinuti o sebi - 20 bodova",
+  "new": "brinuti o sebi - 30 bodova",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 13",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "old": "Federalnog zavoda za zapošljavanje,",
+  "new": "Federalnog zavoda za zapošljavanje i Rješenje o invalidnosti,",
+  "count": 1,
+  "added": "i Rješenje o invalidnosti"
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 14 st. 1",
+  "article": "čl. 38",
+  "paragraph": 1,
+  "old": "u omjeru 30% od ukupno utvrđenog broja bodova za svakog srodnika",
+  "new": "zbrajanjem njihovih pojedinačno ostvarenih bodova",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 14 st. 2",
+  "article": "čl. 38",
+  "paragraph": 2,
+  "old": ", najmanje pet godina do zaključivanja Javnog poziva",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 14 st. 3",
+  "article": "čl. 38",
+  "paragraph": 3,
+  "old": " i uvjerenje o kretanju za razdoblje od pet godina prije zaključivanja javnog poziva",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10-01-02-7.6/26 čl. 14 st. 4",
+  "article": "čl. 38",
+  "after": 3,
+  "text": "(4) Bodovi koje srodnici iz zajedničkog kućanstva ostvaruju po drugim kriterijima ovog Pravilnika ne mogu se duplirati."
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 15",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "old": "utvrđuje se bodovna",
+  "new": "utvrđuje se preliminarna bodovna",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 16",
+  "article": "čl. 42",
+  "paragraph": 1,
+  "old": "Bodovnu listu",
+  "new": "Preliminarnu bodovnu listu",
+  "count": 1,
+  "added": "preliminarnu"
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 17",
+  "article": "čl. 43",
+  "paragraph": 1,
+  "old": "mjesto na bodovnoj",
+  "new": "mjesto na preliminarnoj bodovnoj",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 18",
+  "article": "čl. 44",
+  "paragraph": 1,
+  "old": "Bodovna lista",
+  "new": "Preliminarna bodovna lista",
+  "count": 1,
+  "added": "preliminarna"
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 19",
+  "article": "čl. 45",
+  "paragraph": 1,
+  "old": "Bodovna lista",
+  "new": "Preliminarna bodovna lista",
+  "count": 1,
+  "added": "preliminarna"
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 19",
+  "article": "čl. 45",
+  "paragraph": 1,
+  "old": ", na oglasnim pločama općina i gradova Hercegbosanske županije",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 20 st. 1",
+  "article": "čl. 46",
+  "paragraph": 1,
+  "old": "prigovora na bodovnu",
+  "new": "prigovora na preliminarnu bodovnu",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 20 st. 2",
+  "article": "čl. 46",
+  "paragraph": 2,
+  "old": "Prigovor na bodovnu",
+  "new": "Prigovor na preliminarnu bodovnu",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "10-01-02-7.6/26 čl. 20 st. 3",
+  "article": "čl. 46",
+  "paragraph": 3,
+  "old": "pisarnicu Vlade",
+  "new": "pisarnicu Skupštine",
+  "count": 1
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10-01-02-7.6/26 čl. 20 st. 4",
+  "article": "čl. 46",
+  "after": 4,
+  "text": "(5) Zaključak stupa na snagu danom donošenja i protiv njega nije dopuštena žalba."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10-01-02-7.6/26 čl. 21",
+  "article": "čl. 49",
+  "after": 1,
+  "text": "(2) Sredstva odobrena Rješenjem iz stavka (1) ovog članka pravdat će se Izjavom."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10-01-02-7.6/26 čl. 21",
+  "article": "čl. 49",
+  "after": 2,
+  "text": "(3) Korisnik sredstava odobrenih Rješenjem iz stavka (1) ovog članka dužan je u roku od jedne godine od dana primitka Rješenja dostaviti dokaz o namjenskom utrošku sredstava, koji ostaje u spisu predmeta."
+ },
+ {
+  "op": "insert_article",
+  "by": "10-01-02-7.6/26 čl. 22",
+  "after": "čl. 53",
+  "article": {
+   "article": "čl. 53a",
+   "paragraphs": [
+    "(1) Poslovni prostori u vlasništvu Uprave mogu se dati na korištenje ili u zakup.",
+    "(2) O korištenju ili zakupu iz stavka (1) ovog članka direktor donosi Rješenje."
+   ]
+  }
+ }
+]

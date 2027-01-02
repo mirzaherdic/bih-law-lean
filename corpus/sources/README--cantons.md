@@ -206,6 +206,7 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Kanton Sarajevo: bylaws under the veterans' law (MH-3297) | canton-sarajevo--social-protection |
 | Kanton Sarajevo: bylaws under the social protection law, and pay in its institutions (MH-3298) | canton-sarajevo--social-protection |
 | Kanton Sarajevo: law on employment mediation and the unemployed (MH-3299) | canton-sarajevo--social-protection |
+| Kanton 10: supplementary rights of veterans (MH-3303) | canton-10--social-protection |
 | Kanton 10: bylaws under the social protection law (MH-3304) | canton-10--social-protection |
 | ŽZH: bylaws on social protection and on veterans (MH-3309) | canton-zapadnohercegovacki--social-protection |
 | SBK: health insurance law and bylaws ingested (MH-3394) | canton-srednjobosanski--health |
