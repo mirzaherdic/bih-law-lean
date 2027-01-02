@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3225 · Extracted the norms of the social security agreement with Austria (148 norms, 38 articles) and its implementing protocol (57 norms, 18 articles); coverage complete (122 paragraphs, 15 items linked); the disputed day of entry into force is no value
 - 2027-01-02 · MH-3264 · Norms of the Brčko law on employment and rights during unemployment (1/23 to 38/26): 353 norms, every paragraph and list item linked or reviewed.
 - 2027-01-02 · MH-3255 · RS law on temporary maintenance of children (29/26, 23 articles) ingested and linted, no lint entry; the Government's decisions on child benefit bases and on the amount for the parent of four or more children found nowhere, searches recorded; norms MH-3735
 - 2027-01-02 · MH-3256 · Extracted the norms of the RS law on the rights of veterans, čl. 1 to 78 (299 norms, every paragraph and item read); leads for MH-3260 in corpus/notes/rs--social-protection.md

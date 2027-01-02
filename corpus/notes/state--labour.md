@@ -43,6 +43,16 @@ Part of `corpus/notes/state.md`, which names the other parts.
 - Where a sentence in the passive names no actor, the addressee or a condition says "the text names none".
 - The day of entry into force (1 November 2001) comes only from the Croatian notice; no norm carries it as a value.
 
+## Social security agreement with Austria and its implementing protocol (MH-3225)
+
+- Acts: `state/sporazum-izmedju-republike-austrije-i-bosne-i-hercegovine-o-socijalnom-osiguranju` (148 norms) and `state/protokol-o-provodjenju-sporazuma-o-socijalnom-osiguranju-izmedju-bosne-i-hercegovine-i-republike-austrije` (57), with the addressees of the BiH–FRY agreement (MH-438). The protocol cites the agreement as `Sporazum čl. N`.
+- **Dates**: no norm carries the day of entry into force (1 October or 1 November 2001, `meta.json`); čl. 37 st. 2 says so in a condition. 1 October 1996 is a value only where the text prints it: čl. 35 st. 1 and 4, čl. 37 st. 3 (persons under the earlier agreement) and the protocol's čl. 18.
+- **Scope by chapter**: čl. 10 aggregates periods for sickness and maternity only, čl. 20 for pensions, čl. 24 for unemployment. The protocol's čl. 8, 11 and 14 order direct payment for the same three branches, not three times for one case.
+- **Posting** (čl. 7 st. 1): to the end of the 24th calendar month after it, with no extension in the article; only an exception agreed under čl. 9 goes further.
+- **Read as printed**, with a condition or note in the norm: čl. 1 st. 1 item 2 'savezni ministri ili ministarstva' also for BiH; item 7 'prebivalište' of an institution; čl. 11 st. 1, whose closing words (the right itself) are printed after tač. c but belong to a to c; čl. 17 st. 1 'nosilac te države ugovornice', read as the state where the work is to start; čl. 30 st. 1 'mogu' beside st. 2 'trebaju' on the currency.
+- **Bodies of 1999**: the protocol's čl. 2 names liaison bodies of the FBiH and the RS only, several under old names, and none for the Brčko District.
+- The protocol's čl. 6 st. 4 item 13 has its limit in schillings for Austria and in KM for BiH (`amount_ats_above`, `amount_km_above`).
+
 ## Social security agreement with Montenegro and its administrative agreement (MH-3221)
 
 - Acts: `state/sporazum-izmedju-bosne-i-hercegovine-i-crne-gore-o-socijalnom-osiguranju` (143 norms) and
