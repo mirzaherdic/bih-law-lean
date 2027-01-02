@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Writes norms.jsonl and coverage.jsonl of eight acts of the RS Banking Agency on bank customers and the ombudsman (rs_banking_customers.py; MH-3423)
-and of six on reports, interbank fees, the register, the statement of assets and the Investment-Development Bank (MH-3424).
+and of six on reports, interbank fees, the register, the statement of assets and the Investment-Development Bank (MH-3424);
+also those of the law on payment services (MH-3440).
 
   python3 scripts/corpus/rs_banking_customers_norms.py
 
-The norms are written by hand, after reading each article, in rs_banking_customers_norms.txt and rs_banking_reports_norms.txt: '@ <slug> <issue>' starts an act, then one line
+The norms are written by hand, after reading each article, in rs_banking_customers_norms.txt, rs_banking_reports_norms.txt and rs_payment_services_norms.txt: '@ <slug> <issue>' starts an act, then one line
 per norm: cite | modality | addressee | action | conditions | values | quote | refs, as in recognition_treaties_norms.py ('4/2' is čl. 4 st. 2,
 '5//1' čl. 5 tač. 1); 'P1/3' is row 3 of Prilog 1, 'O' the entry Obrazac. A `*` after the modality also writes a `covered` record: the norm
 names every item of the list. `cite* | - | note | id-suffixes` writes a `covered` record for a list that several norms carry. The quote: empty,
@@ -22,7 +23,7 @@ from human_rights_treaties_norms import MODALITY  # noqa: E402
 from recognition_treaties_norms import SENTENCE, split  # noqa: E402
 from recognition_treaties_norms import cite as article_cite  # noqa: E402
 
-SOURCES = [Path(__file__).with_name(f"rs_banking_{part}_norms.txt") for part in ("customers", "reports")]
+SOURCES = [Path(__file__).with_name(f"rs_{part}_norms.txt") for part in ("banking_customers", "banking_reports", "payment_services")]
 RS = Path(__file__).resolve().parents[2] / "corpus" / "rs"
 WHO = {
     "BK": "bank (banka)", "AG": "banking agency (Agencija za bankarstvo RS)", "AB": "Agency's management board (Upravni odbor Agencije)",
@@ -31,6 +32,24 @@ WHO = {
     "ORG": "organisational unit in RS of a bank seated in the FBiH or Brčko District (organizacioni dio)",
     "MEM": "member of a bank's organ (član uprave / nadzornog odbora)", "DIR": "Agency's director (direktor Agencije)",
     "EMP": "Agency employee (ovlašćena lica Agencije)", "IRB": "Investment-Development Bank of RS (Investiciono-razvojna banka)",
+    "LAW": "this Law (ovaj zakon)", "PSP": "payment service provider (pružalac platnih usluga)",
+    "PSU": "payment service user (korisnik platnih usluga)", "PSPR": "payment service provider (of the payer; platioca)",
+    "PSPE": "payment service provider (of the payee; primaoca plaćanja)", "PR": "payer (platilac)", "PE": "payee (primalac plaćanja)",
+    "CON": "consumer (potrošač)", "PI": "payment institution (platna institucija)", "HPI": "hybrid payment institution (hibridna platna institucija)",
+    "ASP": "account servicing payment service provider (pružalac platnih usluga koji vodi račun)",
+    "PISP": "payment initiation service provider (pružalac usluge iniciranja plaćanja)",
+    "AISP": "account information service provider (pružalac usluge pružanja informacija o računu)",
+    "CIP": "payment service provider (issuing card-based payment instruments)", "ISS": "payment service provider (issuing the payment instrument)",
+    "NPSP": "payment service provider (new, in account switching; novi)",
+    "PPSP": "payment service provider (previous, in account switching; prethodni)",
+    "EMI": "electronic money company (društvo za izdavanje elektronskog novca)", "POST": "public postal operator (javni poštanski operater)",
+    "MPI": "member of a payment institution's management organ (član organa upravljanja)", "MGR": "manager of a payment institution (rukovodilac)",
+    "ACQ": "acquirer (sticalac kvalifikovanog učešća)", "QH": "qualifying holder (lice sa kvalifikovanim učešćem)",
+    "AGT": "agent of a payment institution (zastupnik)", "AUD": "external auditor (privredno društvo za reviziju)",
+    "MIN": "minister of finance (ministar finansija)", "SEC": "person bound by business secrecy (obveznik čuvanja poslovne tajne)",
+    "SUP": "supervised entity (subjekt nadzora)", "OP": "payment system operator (upravljač platnog sistema)",
+    "PART": "payment system participant (učesnik u platnom sistemu)", "SA": "settlement agent (agent za poravnanje)",
+    "CLR": "clearing organisation (obračunska organizacija)",
 }
 LABEL = re.compile(r"^(\(\d+\)|\d+[.)])\s+")
 

@@ -339,6 +339,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o ostvarivanju prava na besplatnu pravnu pomoć: norms (MH-2943) | `notes/rs--legal-aid.md` |
 | Pardon, register of sexual offenders against children, amnesty, witness protection: norms (MH-2912) | `notes/rs--pardon-amnesty-and-witnesses.md` |
 | Закон о платним услугама, Закон о електронском новцу, Закон о унутрашњем платном промету, Закон о међубанкарским накнадама (MH-3143) | `notes/rs--payments.md` |
+| Закон о платним услугама: norms (MH-3440) | `notes/rs--payments.md` |
 | Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske (MH-2619, MH-2622) | `notes/rs--prisons.md` |
 | House rules for prison sentences and for the correctional home for juveniles (MH-2910) | `notes/rs--prisons.md` |
 | Zakon o dječjoj zaštiti (MH-3252) | `notes/rs--social-protection.md` |
