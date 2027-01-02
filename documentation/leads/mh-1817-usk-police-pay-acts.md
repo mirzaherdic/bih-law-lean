@@ -75,7 +75,7 @@ the Sarajevo candidates BIH-1543, 1544 and 1546 have no twin here. The clause do
 
 - **BIH-2409** (MH-1485; certify batch MH-1819): KU čl. 24 a, 27 st. 2 and 28 st. 1 tie pay to the officer's own rank and say nothing of a post of a higher rank. Coefficients now in `corpus/`: viši inspektor 4,30, inspektor 4,00.
 - BIH-1759, BIH-2049: notes added.
-- **Sarajevo**: KU of Kanton Sarajevo čl. 26 st. 3–4 has the same 70% floor against federal čl. 33 st. 1 and no finding names it (MH-1053 compared it with čl. 6 only). Added in MH-1826 as **BIH-3281**.
+- **Sarajevo**: KU of Kanton Sarajevo čl. 26 st. 3–4 has the same 70% floor against federal čl. 33 st. 1 and no finding names it (MH-1053 compared it with čl. 6 only). Added in MH-1826 as **BIH-3281**; proved once in MH-2268, on the open term of BIH-2412.
 
 ## Not found, not ingested
 
