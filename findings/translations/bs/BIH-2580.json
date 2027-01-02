@@ -2,10 +2,10 @@
  "id": "BIH-2580",
  "source": {
   "title": "cfb684f25c2b9bde",
-  "explanation": "c4f33981ae175131"
+  "explanation": "066c592ca24da534"
  },
  "text": {
   "title": "Službeno putovanje od tačno 12 sati u institucijama BiH: puna dnevnica ('12 i duže sati') naspram pola dnevnice ('od 8 do 12 sati') u jednom stavu (odluka Vijeća ministara o službenim putovanjima čl. 5 st. 2)",
-  "explanation": "Nađeno u MH-1890. Adresat: institucija koja obračunava dnevnicu. Primjer: namještenik polazi automobilom u 7.00 i vraća se u 19.00. Prva polovina stava daje jednu dnevnicu za putovanje od 12 sati i duže, a druga polovina pola dnevnice za putovanje od 8 do 12 sati. Do 10/18 tekst je za punu dnevnicu glasio 'duže od 12 sati' i preklapanja nije bilo; 10/18 je izmijenio prvu polovinu, a drugu ostavio. Nijedno pravilo nije posebnije, a oba imaju isti datum. Dvojba: 'do 12' može se tumačiti kao manje od 12; iste riječi obuhvatale su tačno 12 sati prije izmjene. Tekst: stranice službenog glasila s aktima iz 6/12 i 10/18."
+  "explanation": "Pronađeno u MH-1890. Adresat: institucija koja obračunava dnevnicu. Primjer: namještenik polazi automobilom u 7.00 i vraća se u 19.00. Prva polovina rečenice daje jednu dnevnicu za putovanje od 12 sati i više, a druga polovina dnevnicu za putovanje od 8 do 12 sati: u BiH 40,00 ili 20,00 KM. Do 10/18 tekst je za punu dnevnicu glasio 'duže od 12 sati' i nije bilo preklapanja; 10/18 je ponovo napisao stav s '12 i duže sati' i zadržao riječi druge polovine. Dokazano u Lean (MH-1904; sukob, bez otvorenog pojma). Tačno 12 sati je jedini slučaj (overlap_only_at_12). Prednost: jedan akt i jedna rečenica, nema klauzule, a nijedan raspon ne sadrži drugi, pa nijedno pravilo nije ni posebnije ni kasnije. Dvojba: 'do 12' može se tumačiti kao manje od 12, i tada ništa nije u sukobu (no_collision_if_below_12). Protiv toga: to nije uobičajeno značenje, a prije 10/18 iste riječi morale su obuhvatati tačno 12 sati, inače za takvo putovanje nije bilo pravila (before_2018). U prilog tome: ko god je 2018. izmijenio prvu polovinu, htio je punu dnevnicu za 12 sati. Putovanje duže od 24 sata izostavljeno je: st. 1 računa pune dane, a akt ne kaže da li se st. 2 primjenjuje na ostatak. Umanjenje od 70 % za besplatne obroke (st. 7) primjenjuje se na bilo koji od ta dva rezultata. Tekst: stranice akta u službenom glasilu 6/12 i 10/18."
  }
 }

@@ -25,7 +25,11 @@
       "quote": "za službeno putovanje koje traje od 8 do 12 sati pola dnevnice"
     }
   ],
-  "explanation": "Found in MH-1890. Addressee: the institution that calculates the per diem. Witness: an employee leaves by car at 7.00 and returns at 19.00. The first half of the paragraph gives one per diem for travel of 12 hours and more, the second half a per diem for travel of 8 to 12 hours. Until 10/18 the text said 'duže od 12 sati' for the full per diem and there was no overlap; 10/18 changed the first half and left the second. Neither rule is more special, and both have the same date. Doubt: 'do 12' may be read as less than 12; the same words covered exactly 12 hours before the amendment. Text: the gazette's act pages of 6/12 and 10/18.",
+  "explanation": "Found in MH-1890. Addressee: the institution that calculates the per diem. Witness: an employee leaves by car at 7.00 and returns at 19.00. The first half of the sentence gives one per diem for travel of 12 hours and more, the second half a per diem for travel of 8 to 12 hours: in BiH 40,00 or 20,00 KM. Until 10/18 the text said 'duže od 12 sati' for the full per diem and there was no overlap; 10/18 wrote the paragraph again with '12 i duže sati' and kept the words of the second half. Proved in Lean (MH-1904; conflict, without an open term). Exactly 12 hours is the only case (overlap_only_at_12). Priority: one act and one sentence, no clause, and neither band contains the other, so neither rule is more special or later. Doubt: 'do 12' may be read as less than 12, and then nothing collides (no_collision_if_below_12). Against that: it is not the ordinary sense, and before 10/18 the same words had to cover exactly 12 hours, or such travel had no rule (before_2018). For it: whoever changed the first half in 2018 wanted the full per diem at 12 hours. Travel of more than 24 hours is left out: st. 1 counts the full days, and the act does not say whether st. 2 is used for the rest. The cut of 70 % for free meals (st. 7) applies to either result. Text: the gazette's act pages of 6/12 and 10/18.",
   "found_in": "MH-1890",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2580",
+    "theorem": "BihLaw.Findings.Bih2580.conflict"
+  }
 }

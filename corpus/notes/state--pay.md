@@ -39,6 +39,7 @@ Acts: `state/odluka-o-visini-novcane-naknade-zaposlenim-u-institucijama-bosne-i-
 - **Read for BIH-2574 to 2578** (MH-1903): The collective agreement 14/25 čl. 27 gives shares of the *basic* net salary. The labour law's čl. 50 st. 2 and 6 (amounts set by
   an act of the Council of Ministers) were left alone by 60/10, which added items to st. 4, among them sick pay, overtime and accommodation.
 - **Travel** (6/12, 10/18, 75/18): the per diem amounts are in another decision (next section). 10/18 made čl. 10 st. 3 and 4 into st. 5 and 6; čl. 7 st. 6 and čl. 10 st. 2 still cite 'stav (3)', meaning st. 5.
+- **Decided in MH-1904**: BIH-2579, 2580, 2581 proved once; BIH-2582 rejected: the 1/6 a month of the holiday allowance ends at the whole after six months, the waiting time of the labour law čl. 26 st. 1 for the same group.
 - **Consolidated by the project** (edits in `scripts/corpus/amendments/`): holiday allowance, travel, accommodation, rewards. The ministry's unofficial text of the first agrees word for word.
 - **Rewards** (31/10): the five criteria of čl. 2 are printed '(1)' to '(5)' after a lead-in and are cited as st. 1 to 5.
 - **Searched**: `documentation/leads/mh-1890-state-allowance-bylaws.md`.

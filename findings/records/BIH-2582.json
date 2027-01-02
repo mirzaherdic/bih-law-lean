@@ -3,7 +3,7 @@
   "title": "Holiday allowance of an employee of the institutions of BiH employed for the first time: 1/6 of the yearly amount for each full month of the fiscal year, so above the full amount from the seventh month (Council of Ministers' decision on the holiday allowance čl. 2 st. 3) vs at most one pay base (state Zakon o plaćama i naknadama u institucijama BiH čl. 33 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Found in MH-1890. Addressee: the institution that calculates the holiday allowance. Witness: a person employed for the first time on 1 February 2026 has ten full months by the end of November. 10/6 of 690,86 KM is 1.151,43 KM, while the law stops the allowance at the base of the year, 690,86 KM; the yearly amount for 2025, 2026 and 2027 equals the base. The paragraph covers everyone employed for the first time, in whatever month, and sets no upper limit. Priority: the law ranks above the decision made to carry it out. Doubts: (1) the natural reading stops at the full amount: six months give the right to all of it, as six months of work do for annual leave; (2) the text does not say when the months are counted, and a payment before the seventh month raises no question. If the reading with a limit is held, the defect is only one of drafting. Text: the ministry's copies of 38/09 and 70/09, the gazette's act page of 87/15; the law as in the other candidates of MH-1890.",
   "found_in": "MH-1890",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2582",
+    "theorem": "BihLaw.Findings.Bih2582.not_genuine"
+  },
+  "rejected_reason": "No conflict: the sixths are shares of the yearly allowance, and six of them are the whole. Proved in Lean (MH-1904): BihLaw.Findings.Bih2582.not_genuine (no_collision, for every number of months). Čl. 2 st. 3 gives 1/6 of the allowance set under čl. 33 of the pay law 'za svaki navršeni puni mjesec' to whoever is employed for the first time or after a break of more than five days. Zakon o radu u institucijama BiH čl. 26 st. 1 names the same group in the same words and gives it the whole annual leave after six months of work; the denominator is those six months. So the whole allowance is due from the sixth month (whole_from_sixth_month), and it is set within the law's limit (in 2025 to 2027 it equals the base). Čl. 1 of the decision also says that it regulates the exercise of the right 'u skladu sa članom 33.', which holds the limit. This is an inference: no words say 'najviše'. The reading not taken, a further sixth for each later month, would collide with čl. 33 st. 1 (conflict_if_no_limit: ten months in 2026 give 1.151,43 KM against 690,86 KM), but would give a beginner up to twice the allowance of a colleague with the whole year (double_if_no_limit). What remains is a slip of drafting."
 }

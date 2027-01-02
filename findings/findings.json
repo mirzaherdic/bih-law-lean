@@ -141043,9 +141043,13 @@
         "quote": "kada to zahtijevaju specifični uslovi vezani za osiguranje pojedinih izabranih i imenovanih lica, visina naknade za zakup objekata utvrđuje se posebnim ugovorom sa zakupodavcem"
       }
     ],
-    "explanation": "Found in MH-1890. Addressee: the director of the Directorate. Witness: the protected person stays in a building where a room costs 1.200 KM a month. The decision lets the director grant the officer that amount; the law stops an accommodation allowance at the pay base, 690,86 KM in 2026. The decision sets no upper limit of its own. Priority: the law ranks above the decision made to carry it out. Doubts: (1) čl. 37 st. 3 of the law excepts the lease of buildings where the protection of elected and appointed persons requires it; if it covers the guard's room too there is no clash, though its words and st. 4 (a list of the persons who use the right) point to the protected persons themselves; (2) the permission may be read as reaching only up to the law's limit. Text: the law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project; the decision is the gazette's act page, with its amending acts applied by the project.",
+    "explanation": "Found in MH-1890. Addressee: the director of the Directorate. Witness: in 2026 the protected person is housed in a building where accommodation costs 1.200,00 KM a month and the officer, whose home is 200 km away, lives there too. The decision lets the director grant the officer that amount; the law stops an accommodation allowance at the pay base, 690,86 KM in 2026 (785,50 KM in 2027, which changes nothing: collide_2027). The decision sets no upper limit of its own; its st. 3 only asks the director to keep the costs down. Priority: the law ranks above the decision made to carry it out. Proved in Lean (MH-1904; conflict, without an open term), for every month under čl. 16 st. 2 in which the officer's accommodation costs more than the base (collide_of_rule); up to the base nothing collides (no_collision_up_to_base). Readings and doubts: (1) the main one: čl. 37 st. 3 of the law lifts the limit for the lease of buildings when 'specifični uslovi vezani za osiguranje' of elected and appointed persons require it, and names the reason, not the person housed. It is read here as covering only the protected persons' own accommodation: the decision 10/10, which carries st. 3 out, covers only them, čl. 11 of the accommodation decision sends to 10/10 for them, and the preamble of the accommodation decision cites čl. 37 st. 1 and not st. 3. An inference. If st. 3 covers a guard too, nothing collides where the security conditions require the officer's stay (no_collision_where_required), but čl. 16 st. 2 does not ask for that: a dearer building is enough, so the other cases collide still (conflict_also_if_guards_covered); (2) the power may be read as ending at the law's limit, and then nothing collides (no_collision_if_within_law), though its words name no limit. The accommodation part alone is compared with the base; its sum with the 300,00 KM for separate life is the question of BIH-2578. Text: the law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project; the decision is the gazette's act page, with its amending acts applied by the project.",
     "found_in": "MH-1890",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2579",
+      "theorem": "BihLaw.Findings.Bih2579.conflict"
+    }
   },
   {
     "id": "BIH-2580",
@@ -141074,9 +141078,13 @@
         "quote": "za službeno putovanje koje traje od 8 do 12 sati pola dnevnice"
       }
     ],
-    "explanation": "Found in MH-1890. Addressee: the institution that calculates the per diem. Witness: an employee leaves by car at 7.00 and returns at 19.00. The first half of the paragraph gives one per diem for travel of 12 hours and more, the second half a per diem for travel of 8 to 12 hours. Until 10/18 the text said 'duže od 12 sati' for the full per diem and there was no overlap; 10/18 changed the first half and left the second. Neither rule is more special, and both have the same date. Doubt: 'do 12' may be read as less than 12; the same words covered exactly 12 hours before the amendment. Text: the gazette's act pages of 6/12 and 10/18.",
+    "explanation": "Found in MH-1890. Addressee: the institution that calculates the per diem. Witness: an employee leaves by car at 7.00 and returns at 19.00. The first half of the sentence gives one per diem for travel of 12 hours and more, the second half a per diem for travel of 8 to 12 hours: in BiH 40,00 or 20,00 KM. Until 10/18 the text said 'duže od 12 sati' for the full per diem and there was no overlap; 10/18 wrote the paragraph again with '12 i duže sati' and kept the words of the second half. Proved in Lean (MH-1904; conflict, without an open term). Exactly 12 hours is the only case (overlap_only_at_12). Priority: one act and one sentence, no clause, and neither band contains the other, so neither rule is more special or later. Doubt: 'do 12' may be read as less than 12, and then nothing collides (no_collision_if_below_12). Against that: it is not the ordinary sense, and before 10/18 the same words had to cover exactly 12 hours, or such travel had no rule (before_2018). For it: whoever changed the first half in 2018 wanted the full per diem at 12 hours. Travel of more than 24 hours is left out: st. 1 counts the full days, and the act does not say whether st. 2 is used for the rest. The cut of 70 % for free meals (st. 7) applies to either result. Text: the gazette's act pages of 6/12 and 10/18.",
     "found_in": "MH-1890",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2580",
+      "theorem": "BihLaw.Findings.Bih2580.conflict"
+    }
   },
   {
     "id": "BIH-2581",
@@ -141103,18 +141111,31 @@
         "url": "https://www.parlament.ba/law/LawDetails?lawId=1230",
         "article": "čl. 40 st. 1",
         "quote": "smatra se putovanje na teritoriji Bosne i Hercegovine, kao i putovanje u inozemstvo na koje se zaposleni upućuje da izvrši službeni zadatak"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o radu u institucijama Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23",
+        "url": "https://www.parlament.ba/law/LawDetails?lawId=1229",
+        "article": "čl. 50 st. 5",
+        "quote": "Zaposlenik ima pravo na naknadu troškova u vezi sa službenim putovanjem, kao što su: dnevnice, troškovi prijevoza, i slično."
       }
     ],
-    "explanation": "Found in MH-1890. Addressee: the institution that decides on the travel allowance. Witness: an employee is sent to a town 40 km away for a ten-hour inspection and goes in their own car. The law counts every travel in BiH for an official task as official travel, and the allowance for it is one of the allowances of čl. 30 st. 1 j; Zakon o radu u institucijama BiH čl. 50 st. 5 gives the right to the costs of official travel. Under the decision the travel is not official travel, so its rules on the per diem and on the costs of transport do not apply. The decision's own čl. 2 st. 1 repeats the law's definition without the distance. Priority: the law ranks above the decision made to carry it out. Doubts: (1) čl. 40 st. 2 leaves the approval, the allowance and 'drugo' to the Council of Ministers, which may include a condition for the allowance; but the decision narrows the term, which the law itself defines; (2) the costs may be paid on another ground, and the meal allowance stays due. Text: the law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project; the decision is the gazette's act page, with its amending acts applied by the project.",
+    "explanation": "Found in MH-1890. Addressee: the institution that decides on the travel allowance. Witness: an employee is sent to a town 40 km away for a ten-hour inspection and goes in their own car. The law counts every travel in BiH for an official task as official travel, and the allowance for it is one of the allowances of čl. 30 st. 1 j; Zakon o radu u institucijama BiH čl. 50 st. 5 gives the right to the costs of official travel. Under the decision the travel is not official travel, so its rules on the per diem and on the costs of transport do not apply. The decision's own čl. 2 st. 1 repeats the law's definition without the distance. Priority: the law ranks above the decision made to carry it out. Proved in Lean (MH-1904; conflict, without an open term), for every travel in BiH for an official task to a place up to 50 km away (collide_of_rule); to another place more than 50 km away nothing collides (no_collision_over_50). What is compared is whether the travel is treated as official, with the right to its costs, not the amount. The decision's condition is taken in its weaker sense, that the institution may treat the travel as not official; read as an order it collides too (conflict_if_order). Readings and doubts: (1) the main one: čl. 40 st. 2 leaves the approval, the allowance and 'drugo' to the Council of Ministers, and the labour law čl. 50 st. 6 the amount. If that includes saying for which travel an allowance is due, nothing collides (no_collision_if_delegated). Against that: st. 2 speaks of the allowance for official travel, a term st. 1 has just defined, and čl. 30 st. 2 leaves only 'način i postupak'; an inference; (2) the costs may be paid on another ground, and the meal allowance stays due; neither makes the travel official. Text: the law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project; the decision is the gazette's act page, with its amending acts applied by the project.",
     "found_in": "MH-1890",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2581",
+      "theorem": "BihLaw.Findings.Bih2581.conflict"
+    }
   },
   {
     "id": "BIH-2582",
     "title": "Holiday allowance of an employee of the institutions of BiH employed for the first time: 1/6 of the yearly amount for each full month of the fiscal year, so above the full amount from the seventh month (Council of Ministers' decision on the holiday allowance čl. 2 st. 3) vs at most one pay base (state Zakon o plaćama i naknadama u institucijama BiH čl. 33 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -141138,7 +141159,12 @@
     ],
     "explanation": "Found in MH-1890. Addressee: the institution that calculates the holiday allowance. Witness: a person employed for the first time on 1 February 2026 has ten full months by the end of November. 10/6 of 690,86 KM is 1.151,43 KM, while the law stops the allowance at the base of the year, 690,86 KM; the yearly amount for 2025, 2026 and 2027 equals the base. The paragraph covers everyone employed for the first time, in whatever month, and sets no upper limit. Priority: the law ranks above the decision made to carry it out. Doubts: (1) the natural reading stops at the full amount: six months give the right to all of it, as six months of work do for annual leave; (2) the text does not say when the months are counted, and a payment before the seventh month raises no question. If the reading with a limit is held, the defect is only one of drafting. Text: the ministry's copies of 38/09 and 70/09, the gazette's act page of 87/15; the law as in the other candidates of MH-1890.",
     "found_in": "MH-1890",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2582",
+      "theorem": "BihLaw.Findings.Bih2582.not_genuine"
+    },
+    "rejected_reason": "No conflict: the sixths are shares of the yearly allowance, and six of them are the whole. Proved in Lean (MH-1904): BihLaw.Findings.Bih2582.not_genuine (no_collision, for every number of months). Čl. 2 st. 3 gives 1/6 of the allowance set under čl. 33 of the pay law 'za svaki navršeni puni mjesec' to whoever is employed for the first time or after a break of more than five days. Zakon o radu u institucijama BiH čl. 26 st. 1 names the same group in the same words and gives it the whole annual leave after six months of work; the denominator is those six months. So the whole allowance is due from the sixth month (whole_from_sixth_month), and it is set within the law's limit (in 2025 to 2027 it equals the base). Čl. 1 of the decision also says that it regulates the exercise of the right 'u skladu sa članom 33.', which holds the limit. This is an inference: no words say 'najviše'. The reading not taken, a further sixth for each later month, would collide with čl. 33 st. 1 (conflict_if_no_limit: ten months in 2026 give 1.151,43 KM against 690,86 KM), but would give a beginner up to twice the allowance of a colleague with the whole year (double_if_no_limit). What remains is a slip of drafting."
   },
   {
     "id": "BIH-2583",

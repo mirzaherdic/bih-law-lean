@@ -20,6 +20,9 @@ Decided in MH-3884 (BIH-2541 to 2544, 2606; certified in MH-3979) and MH-3885 (B
   and show that the conflict stays under any fixed rule on the month (BIH-2540).
 - **Čl. 30 st. 2 and 36 st. 3 leave the Council 'način i postupak', 'obračun i isplata'**, not the amount or the right. Labour law čl. 50 st. 6 is read as covering only what the pay law leaves open (as in BIH-2575).
   For an allowance that st. 4 named before the pay law (retirement, tač. g) the pay law is also the later one; sick pay (tač. j) came in with 60/10.
+- **Shares of an allowance for each month** (1/6 a month, holiday allowance; MH-1904, BIH-2582, rejected): the shares end at the whole, above all where the denominator is the waiting time of the labour law for the same group (čl. 26). Prove the reading without an end as a control.
+- **'Naknada … i drugo' left to the Council** (čl. 40 st. 2; MH-1904, BIH-2581, proved once) is not read as letting a decision narrow a term the law itself defines.
+- **An exception of the law that names a reason and not a person** (security of protected persons, čl. 37 st. 3; MH-1904, BIH-2579, proved once): prove the collision also with the exception at its widest, and the cases it then takes away.
 - **Two rates that may meet in one hour** (čl. 36 st. 1): ask of the law only what the sum and the highest rate share, at least each item's own rate.
 
 ## A collective agreement against a law

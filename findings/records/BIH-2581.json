@@ -23,9 +23,22 @@
       "url": "https://www.parlament.ba/law/LawDetails?lawId=1230",
       "article": "čl. 40 st. 1",
       "quote": "smatra se putovanje na teritoriji Bosne i Hercegovine, kao i putovanje u inozemstvo na koje se zaposleni upućuje da izvrši službeni zadatak"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o radu u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1229",
+      "article": "čl. 50 st. 5",
+      "quote": "Zaposlenik ima pravo na naknadu troškova u vezi sa službenim putovanjem, kao što su: dnevnice, troškovi prijevoza, i slično."
     }
   ],
-  "explanation": "Found in MH-1890. Addressee: the institution that decides on the travel allowance. Witness: an employee is sent to a town 40 km away for a ten-hour inspection and goes in their own car. The law counts every travel in BiH for an official task as official travel, and the allowance for it is one of the allowances of čl. 30 st. 1 j; Zakon o radu u institucijama BiH čl. 50 st. 5 gives the right to the costs of official travel. Under the decision the travel is not official travel, so its rules on the per diem and on the costs of transport do not apply. The decision's own čl. 2 st. 1 repeats the law's definition without the distance. Priority: the law ranks above the decision made to carry it out. Doubts: (1) čl. 40 st. 2 leaves the approval, the allowance and 'drugo' to the Council of Ministers, which may include a condition for the allowance; but the decision narrows the term, which the law itself defines; (2) the costs may be paid on another ground, and the meal allowance stays due. Text: the law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project; the decision is the gazette's act page, with its amending acts applied by the project.",
+  "explanation": "Found in MH-1890. Addressee: the institution that decides on the travel allowance. Witness: an employee is sent to a town 40 km away for a ten-hour inspection and goes in their own car. The law counts every travel in BiH for an official task as official travel, and the allowance for it is one of the allowances of čl. 30 st. 1 j; Zakon o radu u institucijama BiH čl. 50 st. 5 gives the right to the costs of official travel. Under the decision the travel is not official travel, so its rules on the per diem and on the costs of transport do not apply. The decision's own čl. 2 st. 1 repeats the law's definition without the distance. Priority: the law ranks above the decision made to carry it out. Proved in Lean (MH-1904; conflict, without an open term), for every travel in BiH for an official task to a place up to 50 km away (collide_of_rule); to another place more than 50 km away nothing collides (no_collision_over_50). What is compared is whether the travel is treated as official, with the right to its costs, not the amount. The decision's condition is taken in its weaker sense, that the institution may treat the travel as not official; read as an order it collides too (conflict_if_order). Readings and doubts: (1) the main one: čl. 40 st. 2 leaves the approval, the allowance and 'drugo' to the Council of Ministers, and the labour law čl. 50 st. 6 the amount. If that includes saying for which travel an allowance is due, nothing collides (no_collision_if_delegated). Against that: st. 2 speaks of the allowance for official travel, a term st. 1 has just defined, and čl. 30 st. 2 leaves only 'način i postupak'; an inference; (2) the costs may be paid on another ground, and the meal allowance stays due; neither makes the travel official. Text: the law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project; the decision is the gazette's act page, with its amending acts applied by the project.",
   "found_in": "MH-1890",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2581",
+    "theorem": "BihLaw.Findings.Bih2581.conflict"
+  }
 }
