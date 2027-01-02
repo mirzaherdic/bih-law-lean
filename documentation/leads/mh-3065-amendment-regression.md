@@ -34,7 +34,7 @@ Institute čl. 11; disabilities čl. 11, 36 'stava (1) ovog zakona'; early retir
 ## The new candidate
 
 **BIH-4284 (certify: MH-3704), demobilised veterans čl. 21 st. 2 / čl. 26 st. 1 item b.** 81/23 took the allowance for care by another person out of the income when the right to the subsistence allowance is proved, and left the list of reasons that end the
-right as it was: any monthly benefit under federal, cantonal or municipal rules that brings the income over the limit. The same facts grant the right and end it. The strongest doubt: the exception says 'u smislu stava (1) ovog člana'. Twin: BIH-2819.
+right as it was: any monthly benefit under federal, cantonal or municipal rules that brings the income over the limit. The same facts grant the right and end it. The strongest doubt: the exception says 'u smislu stava (1) ovog člana'. Twin: BIH-2819. Proved once in MH-3704; the readings are in the finding.
 
 ## Pairs judged and dropped
 

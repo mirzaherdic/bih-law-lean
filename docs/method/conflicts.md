@@ -17,7 +17,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `docs/method/conflicts--treaties.md`: treaties against laws: a treaty that binds only the state, a fixed ban against a treaty freedom with limits ('necessary in a democratic society').
 `docs/method/conflicts--obligations-and-property.md`: bankruptcy, obligations and pledges, real rights and land registers.
 `docs/method/conflicts--judicial-council.md`: the law on the High Judicial and Prosecutorial Council and its rules of procedure, and the state law on conflict of interest: read it too when a norm is of one of these.
-`docs/method/conflicts--veterans.md`: FBiH laws on veterans: the supplement for a war honour and income limits, a floor beside a coefficient, final payments, the day of payment, who pays.
+`docs/method/conflicts--veterans.md`: FBiH laws on veterans: the supplement for a war honour and income limits, a floor beside a coefficient, final payments, the day of payment, who pays, income not counted on entry.
 `docs/method/conflicts--hunting-and-animals.md`: hunting, animal welfare and the means of catching game, with the weapons law beside the hunting law.
 `docs/method/conflicts--criminal-procedure.md`: criminal procedure, witness protection and amnesty: expert costs, periods of a seizure, the presumption of innocence, data kept from the defence or from the public.
 `docs/method/conflicts--house-rules.md`: house rules of prisons and of the correctional home, and waiting times and limits in the laws on the execution of sanctions.

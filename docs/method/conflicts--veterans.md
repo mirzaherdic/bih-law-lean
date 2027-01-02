@@ -19,3 +19,9 @@ FBiH law on the early retirement of veterans (MH-3082). All are inferences: say 
 - **A ceiling on yearly increases beside a later article that adjusts them by another law** (čl. 16 st. 7, 16a; BIH-2973, proved once): prove the reference within the ceiling and the ceiling as a rule for the budget plan.
 - **A rule in two limbs (half until a day, the difference after) beside one rule for all** (čl. 16 st. 1, 2; BIH-2974, proved once): compared whole the conditions are equal; the first limb alone is the narrower rule, but the
   other rule would then have no case left. Without words that decide, both findings stay a `candidate`.
+
+## Income not counted on entry, and the income that ends the right
+
+FBiH law on demobilised veterans čl. 21 st. 2, 26 st. 1 tač. b (a care allowance and the income limit; MH-3704, BIH-4284, proved once): prove as controls the exception for the proof on entry only, with and without a change after the
+recognition, one notion of income in both articles, and the shared cases alone. The exception keeps cases čl. 26 does not reach, so the rule of BIH-2694 does not settle the pair. Without words that decide, the finding stays a `candidate`.
+The law of Kanton Sarajevo has the same pair (BIH-4404): read which income and whose its article on the end names.
