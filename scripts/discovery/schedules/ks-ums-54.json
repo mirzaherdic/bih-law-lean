@@ -1,0 +1,69 @@
+{
+ "act_dir": "canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva",
+ "act": "Uredba o obimu, uslovima i načinu ostvarivanja prava osiguranih lica Kantona Sarajevo na medicinska sredstva",
+ "jurisdiction": "canton-sarajevo",
+ "canton_name": "Sarajevo",
+ "rank": "bylaw",
+ "gazette": "Službene novine Kantona Sarajevo 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26",
+ "version": "22/20 with the six amendments to 39/26 applied (corpus/)",
+ "id": "ks-ums-54",
+ "module": "KsUms54",
+ "title": "Kanton Sarajevo decree on medical devices čl. 54 st. 2 a and 57 st. 1, 2: means of measuring blood sugar for an insured person on insulin, by age, therapy and type",
+ "situation": {
+  "name": "InsulinPatient",
+  "doc": "An insured person with diabetes who takes insulin, by whether they are over 18, on intensified therapy, and have type 1."
+ },
+ "measures": [],
+ "features": [
+  {"field": "adult", "kind": "bool", "name": "u dobi iznad 18 godina", "evidence": {"article": "čl. 54 st. 2 tač. a", "quote": "osigurano lice u dobi iznad 18 godina koje prima insulin"}},
+  {"field": "intensified", "kind": "bool", "name": "na intenziviranoj terapiji insulinom", "evidence": {"article": "čl. 57 st. 1", "quote": "na intenziviranoj terapiji insulinom"}},
+  {"field": "type1", "kind": "bool", "name": "šećerna bolest tip 1", "evidence": {"article": "čl. 57 st. 2", "quote": "oboljelom od šećerne bolesti tip 1"}}
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Means",
+  "doc": "what the insured person gets to measure blood sugar",
+  "values": [
+   {"ctor": "strips", "label": "dijagnostičke trake", "spellings": ["trake", "traku", "traka"]},
+   {"ctor": "sensor", "label": "aparat za kontinuirano mjerenje", "spellings": ["aparat za kontinuirano mjerenje šećera u krvi"]}
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every insured person with diabetes on insulin",
+  "evidence": {"article": "čl. 54 st. 1", "quote": "Osiguranom licu oboljelom od šećerne bolesti na terapiji insulinom"}
+ },
+ "rules": [
+  {
+   "cite": "čl. 54 st. 2 tač. a",
+   "norm": "canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva#cl-54-2-ta",
+   "given": [["adult", true, "iznad 18 godina"]],
+   "when": [],
+   "out": "strips",
+   "evidence": "osigurano lice u dobi iznad 18 godina koje prima insulin jednom dnevno ostvaruje pravo na jednu traku dnevno"
+  },
+  {
+   "cite": "čl. 57 st. 1",
+   "norm": "canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva#cl-57-1",
+   "given": [["adult", false, "u dobi do 18 godina"], ["intensified", true, "na intenziviranoj terapiji insulinom"]],
+   "when": [],
+   "out": "sensor",
+   "evidence": "Osiguranom licu oboljelom od šećerne bolesti na intenziviranoj terapiji insulinom u dobi do 18 godina odobrava se aparat za kontinuirano mjerenje šećera u krvi"
+  },
+  {
+   "cite": "čl. 57 st. 2",
+   "norm": "canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva#cl-57-2",
+   "given": [["adult", true, "u dobi iznad 18 godina"], ["intensified", true, "na intenziviranoj terapiji insulinom"], ["type1", true, "tip 1"]],
+   "when": [],
+   "out": "sensor",
+   "evidence": "Osiguranom licu oboljelom od šećerne bolesti tip 1 na intenziviranoj terapiji insulinom u dobi iznad 18 godina, odobrava se aparat za kontinuirano mjerenje šećera u krvi"
+  }
+ ],
+ "readings": [
+  "Tač. a names one, two, three and more insulin doses a day; every number of doses gives strips, so the number is left out.",
+  "Čl. 54 st. 1 grants strips 'u skladu sa Listom' and is the domain, not a rule: the List (E 5 row 4) has them only for persons over 18."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

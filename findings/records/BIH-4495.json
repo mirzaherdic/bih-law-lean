@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4495",
+  "title": "Sick pay on the account of the Kanton Sarajevo institute for an illness caused by pregnancy or childbirth or after the donation of tissue or an organ, cases begun before 1 November 2024: 80 % of the base (Pravilnik 25/20 čl. 5) vs 100 % (FBiH Zakon o zdravstvenom osiguranju čl. 47 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o naknadi plaće za vrijeme privremene spriječenosti za rad na teret sredstava Zavoda zdravstvenog osiguranja Kantona Sarajevo (25/20)",
+      "gazette": "Službene novine Kantona Sarajevo 25/20",
+      "article": "čl. 5",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2023/08/Pravilnik_o_naknadi_place_za_vrijeme_privremene_sprijecenosti_za_rad_na_teret_ZZOKS.pdf",
+      "quote": "Naknada plaće obračunava se u visini od 80% od osnovice u slučajevima privremene spriječenosti za rad kada ta naknada tereti sredstva obaveznog zdravstvenog osiguranja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 47 st. 2",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Naknada plaće iznosi 100% od osnovice za naknadu: … za vrijeme privremene spriječenosti za rad zbog bolesti i komplikacija prouzrokovanih trudnoćom i porođajem, … za vrijeme privremene spriječenosti za rad zbog transplantacije živog tkiva i organa u korist druge osobe."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 47 st. 3",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Visinu naknade plaće i najviši iznos naknade plaće koja se isplaćuje na teret kantonalnog zavoda osiguranja utvrđuje upravni odbor kantonalnog zavoda osiguranja."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o naknadi plaće za vrijeme privremene spriječenosti za rad na teret sredstava Zavoda zdravstvenog osiguranja Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 42/24, 45/24",
+      "article": "čl. 13",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2024/11/Pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-ZZOKS-11-2024.pdf",
+      "quote": "završit će se po odredbama propisa koji je bio na snazi do stupanja na snagu ovog Pravlinka."
+    }
+  ],
+  "explanation": "Who: the employer, who works out and pays the compensation, and the institute, which bears it after 42 days. Witness: a worker ill from a complication of pregnancy from August 2024 for three months: on day 60 the bylaw has the compensation worked out at 80 % of the base, the law at 100 %. For other illnesses 80 % meets the law's minimum and nothing collides; an injury at work is borne by the employer (law čl. 58), so it is left out. The rulebook was repealed on 1 November 2024, but it still governs illnesses that began before (42/24 čl. 13); the new rulebook states the 100 % cases (čl. 5 st. 3). Priority: the law is above the bylaw. Doubts: (1) čl. 47 st. 3 lets the institute's board set 'visinu naknade plaće i najviši iznos' charged to the institute, which may be read as letting it go below 100 %; st. 2 names a fixed share without an exception. (2) Čl. 5 may be read as fixing only what the institute bears. Compare BIH-1526, BIH-1540 (certified, cantonal pay laws against the same čl. 47 st. 2). Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+  "found_in": "MH-3393",
+  "found_at": "2027-01-02"
+}

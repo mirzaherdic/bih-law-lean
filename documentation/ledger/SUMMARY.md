@@ -12,15 +12,15 @@ Acts: 2111 (1329 with extracted norms). Techniques: 10. Pairs: 21110.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 782 | 419 | 313 | 4 | 0 | 2 | 570 | 1535 |
-| finite_case | 14 | 782 | 481 | 246 | 46 | 152 | 346 | 44 | 1523 |
-| threshold_grid | 27 | 782 | 491 | 257 | 64 | 226 | 241 | 23 | 1557 |
-| dead_rule | 19 | 782 | 380 | 290 | 0 | 0 | 10 | 630 | 1471 |
-| impossible_duty | 20 | 782 | 374 | 307 | 0 | 0 | 11 | 617 | 1483 |
-| definition_defect | 17 | 0 | 1164 | 117 | 0 | 0 | 120 | 693 | 1298 |
-| gap | 20 | 782 | 383 | 389 | 0 | 0 | 19 | 518 | 1574 |
-| temporal_scope | 21 | 782 | 376 | 465 | 3 | 0 | 52 | 412 | 1644 |
-| joint_compliance | 12 | 782 | 486 | 84 | 24 | 51 | 663 | 9 | 1364 |
+| semantic | 21 | 782 | 412 | 313 | 4 | 0 | 2 | 577 | 1528 |
+| finite_case | 14 | 782 | 474 | 246 | 47 | 154 | 350 | 44 | 1516 |
+| threshold_grid | 27 | 782 | 484 | 257 | 64 | 230 | 244 | 23 | 1550 |
+| dead_rule | 19 | 782 | 373 | 290 | 0 | 0 | 10 | 637 | 1464 |
+| impossible_duty | 20 | 782 | 367 | 307 | 0 | 0 | 11 | 624 | 1476 |
+| definition_defect | 17 | 0 | 1157 | 117 | 0 | 0 | 120 | 700 | 1291 |
+| gap | 20 | 782 | 376 | 389 | 0 | 0 | 19 | 525 | 1567 |
+| temporal_scope | 21 | 782 | 369 | 465 | 3 | 0 | 52 | 419 | 1637 |
+| joint_compliance | 12 | 782 | 479 | 84 | 24 | 51 | 670 | 9 | 1357 |
 | amendment_regression | 3 | 0 | 589 | 2 | 0 | 174 | 1238 | 105 | 594 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -33,7 +33,7 @@ Acts: 2111 (1329 with extracted norms). Techniques: 10. Pairs: 21110.
 | constitutions | 13 | 24 | 176 | 17 | 8 | 40 | 60 | 142 | 230 |
 | education | 0 | 1864 | 854 | 238 | 33 | 80 | 419 | 512 | 2956 |
 | elections | 4 | 0 | 48 | 1 | 0 | 1 | 1 | 5 | 53 |
-| health | 17 | 880 | 399 | 129 | 7 | 36 | 188 | 224 | 1425 |
+| health | 17 | 880 | 336 | 129 | 8 | 42 | 202 | 266 | 1362 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 40 | 108 | 74 | 0 | 8 | 40 | 52 | 230 |
 | other | 93 | 2832 | 2786 | 1113 | 72 | 300 | 1527 | 2217 | 6824 |
@@ -52,7 +52,7 @@ Acts: 2111 (1329 with extracted norms). Techniques: 10. Pairs: 21110.
 | canton-bosansko-podrinjski | 3 | 376 | 141 | 51 | 11 | 12 | 87 | 89 | 571 |
 | canton-hercegovacko-neretvanski | 9 | 104 | 118 | 42 | 6 | 19 | 64 | 78 | 273 |
 | canton-posavski | 0 | 544 | 114 | 51 | 13 | 17 | 131 | 170 | 709 |
-| canton-sarajevo | 0 | 328 | 220 | 92 | 9 | 44 | 107 | 170 | 640 |
+| canton-sarajevo | 0 | 328 | 157 | 92 | 10 | 50 | 121 | 212 | 577 |
 | canton-srednjobosanski | 3 | 240 | 112 | 139 | 8 | 17 | 111 | 120 | 494 |
 | canton-tuzlanski | 0 | 584 | 127 | 35 | 9 | 15 | 112 | 178 | 746 |
 | canton-unsko-sanski | 0 | 384 | 93 | 92 | 7 | 21 | 123 | 150 | 569 |
@@ -238,11 +238,18 @@ Acts: 2111 (1329 with extracted norms). Techniques: 10. Pairs: 21110.
 | `canton-sarajevo/instrukcija-o-iznosima-novcanih-davanja-po-zakonu-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` | searched | searched | unsupported | searched | searched | searched | partial | partial | unsupported | not_applicable |
 | `canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo` | partial | not_applicable | partial | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-obrazovanja-na-podrucju-kantona-sarajevo` | searched | not_applicable | limited | searched | searched | searched | partial | partial | unsupported | not_applicable |
+| `canton-sarajevo/odluka-o-nacinu-i-postupku-koristenja-zdravstvene-zastite-osiguranih-osoba-na-teritoriji-drugog-entiteta-odnosno-distrikta-brcko` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
+| `canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava` | searched | unsupported | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | unsupported |
+| `canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja-25-20` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata` | searched | not_applicable | not_applicable | searched | searched | searched | searched | not_applicable | not_applicable | not_applicable |
 | `canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-sarajevo/pravilnik-o-utvrdjivanju-prava-osiguranih-osoba-na-medicinsku-rehabilitaciju-uslovima-i-postupku-za-ostvarivanje-tog-prava` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `canton-sarajevo/pravilnik-o-zdravstvenim-uslugama-za-koje-se-ne-moze-formirati-lista-cekanja-na-podrucju-kantona-sarajevo` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/program-sufinansiranja-boravka-djece-predskolske-dobi-u-privatnim-predskolskim-ustanovama-na-podrucju-kantona-sarajevo-u-skolskoj-2026-27-godini` | partial | partial | partial | searched | searched | searched | partial | partial | not_applicable | not_applicable |
+| `canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva` | searched | limited | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/uredba-o-realizaciji-dnevne-radno-okupacione-radionice-i-pruzanja-podrske-osobama-sa-invaliditetom` | searched | searched | unsupported | searched | searched | searched | partial | partial | unsupported | pending |
 | `canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo` | searched | not_applicable | unsupported | searched | searched | searched | searched | not_applicable | not_applicable | searched |
 | `canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
@@ -1373,6 +1380,7 @@ Acts: 2111 (1329 with extracted norms). Techniques: 10. Pairs: 21110.
 - `documentation/screening/mh-3306.json (MH-3306)`
 - `documentation/screening/mh-3310.json (MH-3310)`
 - `documentation/screening/mh-3311.json (MH-3311)`
+- `documentation/screening/mh-3393.json (MH-3393)`
 - `documentation/screening/mh-3404.json (MH-3404)`
 - `documentation/screening/mh-3480.json (MH-3480)`
 - `documentation/screening/mh-3481.json (MH-3481)`
@@ -1486,4 +1494,4 @@ Acts: 2111 (1329 with extracted norms). Techniques: 10. Pairs: 21110.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3850.
+Findings named by `searched` entries (new or related): 3864.

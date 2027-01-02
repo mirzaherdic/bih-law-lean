@@ -26965,6 +26965,60 @@
       }
     },
     {
+      "schedule": "ks-ums-54",
+      "pair": [
+        "čl. 54 st. 2 tač. a",
+        "čl. 57 st. 2"
+      ],
+      "witness": {
+        "assignment": 7,
+        "features": {
+          "adult": true,
+          "intensified": true,
+          "type1": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.KsUms54",
+        "theorem": "BihLaw.Discovery.KsUms54.settled_c54_2_a_c57_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton Sarajevo decree on medical devices čl. 54 st. 2 a and 57 st. 1, 2: čl. 54 st. 2 tač. a and čl. 57 st. 2 both apply at  (adult = true, intensified = true, type1 = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "bylaw",
+            "act": "Uredba o obimu, uslovima i načinu ostvarivanja prava osiguranih lica Kantona Sarajevo na medicinska sredstva",
+            "gazette": "Službene novine Kantona Sarajevo 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26",
+            "article": "čl. 54 st. 2 tač. a",
+            "url": "https://www.kzzosa.ba/wp-content/uploads/2023/11/UREDBA-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-Kantona-Sarajevo-na-medicins-2020.pdf",
+            "quote": "osigurano lice u dobi iznad 18 godina koje prima insulin jednom dnevno ostvaruje pravo na jednu traku dnevno"
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "bylaw",
+            "act": "Uredba o obimu, uslovima i načinu ostvarivanja prava osiguranih lica Kantona Sarajevo na medicinska sredstva",
+            "gazette": "Službene novine Kantona Sarajevo 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26",
+            "article": "čl. 57 st. 2",
+            "url": "https://www.kzzosa.ba/wp-content/uploads/2023/11/UREDBA-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-Kantona-Sarajevo-na-medicins-2020.pdf",
+            "quote": "Osiguranom licu oboljelom od šećerne bolesti tip 1 na intenziviranoj terapiji insulinom u dobi iznad 18 godina, odobrava se aparat za kontinuirano mjerenje šećera u krvi"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-ums-54: at  (adult = true, intensified = true, type1 = true) both čl. 54 st. 2 tač. a and čl. 57 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 57 st. 2 is strictly narrower): not a candidate. Readings taken as input: Tač. a names one, two, three and more insulin doses a day; every number of doses gives strips, so the number is left out. Čl. 54 st. 1 grants strips 'u skladu sa Listom' and is the domain, not a rule: the List (E 5 row 4) has them only for persons over 18. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "ks-zbpp-21",
       "pair": [
         "čl. 21 st. 1",

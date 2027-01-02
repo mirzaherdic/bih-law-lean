@@ -57,7 +57,7 @@ decrees, decisions on shares, code books (scans) and tables of codes and names.
 `https://www.kzzosa.ba/wp-content/uploads/2026/11/Odluka-o-izmjenama-i-dopunama-odluke-o-visini-ucesca-ZZOKS-u-cijeni-medicinskih-sredstava-2026-a.pdf`
 (SHA-256 `3086fa9f6d4a2fc4c71e376f13153086845103994a15d28f4bca83bb301923d4`). **Not ingested**: MH-3613.
 
-**Next**: norms of the decree's articles extracted in MH-3391 (`corpus/notes/canton-sarajevo--health.md`); those of the rulebooks and the decision in MH-3392; then MH-3612 (its List), then the search MH-3393.
+**Next**: norms of the decree's articles extracted in MH-3391 (`corpus/notes/canton-sarajevo--health.md`); those of the rulebooks and the decision in MH-3392; the search was MH-3393; open: MH-3612 (norms of its List).
 
 **Amendment check.** The gazette's act lists for 2018 to 2026 (`scripts/corpus/gazette_toc.py --gazette ks`) were read by title. Not listed
 there: 2018 nos. 28 and 43, 2019 no. 8, 2021 no. 3. The only later acts on these are those named above.

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4492",
+  "title": "Refund of sick pay to an employer whose worker earned less than 1.25 times the lowest net pay, Kanton Sarajevo: at most 80 % of the previous month's pay (Pravilnik 42/24 čl. 6 st. 1) vs at least the lowest net pay, up to the whole pay (čl. 7 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o naknadi plaće za vrijeme privremene spriječenosti za rad na teret sredstava Zavoda zdravstvenog osiguranja Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 42/24, 45/24",
+      "article": "čl. 6 st. 1",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2024/11/Pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-ZZOKS-11-2024.pdf",
+      "quote": "Najviši iznos naknade plaće za vrijeme privremene spriječenosti za rad na teret sredstava Zavoda koji se refundira obvezniku uplate doprinosa, odnosno poslodavcu je 80% od plaće koja je isplaćena osiguraniku u mjesecu koji je prethodio mjesecu u kojem je nastupila privremena spriječenost za rad."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o naknadi plaće za vrijeme privremene spriječenosti za rad na teret sredstava Zavoda zdravstvenog osiguranja Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 42/24, 45/24",
+      "article": "čl. 7 st. 1",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2024/11/Pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-ZZOKS-11-2024.pdf",
+      "quote": "Najniži iznos naknade plaće za vrijeme privremene spriječenosti za rad na teret sredstava Zavoda koji Zavod refundira obvezniku uplate doprinosa, odnosno poslodavcu je najniža neto plaća utvrđena Odlukom o iznosu najniže plaće koji donosi Vlada Federacije Bosne i Hercegovine, a ne više od iznosa koji je poslodavac isplatio osiguraniku u mjesecu koji prethodi mjesecu kada je nastupila privremena spriječenost za rad."
+    }
+  ],
+  "explanation": "Who: the cantonal health insurance institute, working out the refund for a worker ill for longer than 42 days. Witness: the worker was paid exactly the lowest net pay L in the month before the illness. Čl. 6 st. 1 lets the institute refund at most 0.8 L; čl. 7 st. 1 makes the lowest refund L (it is not above what the employer paid). The two collide for every pay below 1.25 L and for no higher one. Priority: same act, same rank and date. Doubts: (1) čl. 7 may be read as the exception to čl. 6 for low pay, which is probably what was meant and agrees with the floor of the minimum pay in FBiH Zakon o zdravstvenom osiguranju čl. 47 st. 1; neither article says so, and čl. 6 calls its amount 'najviši'. (2) The self-employed whose base is below the lowest pay are outside čl. 7 (st. 2). Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+  "found_in": "MH-3393",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,496 @@
+{
+ "issue": "MH-3393",
+ "kind": "sweep",
+ "title": "Sarajevo Canton acts on health insurance: medical devices, sick pay, rehabilitation, waiting lists, treatment in the other entity, control of devices",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva",
+   "fingerprint": "085341d29843251e6bd00968abe20203fcca73246be30fcee63f0e06ceb2cb36",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja",
+   "fingerprint": "e0da826783c3d996b2de9afc596535670a6cd85fc9e705b30cdc5088c23c79c4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja-25-20",
+   "fingerprint": "d26ac6cbebeb8e6eafd8a4c02bc8c6d0115c119b1a1564185723596b72c533fe",
+   "coverage": {
+    "paragraphs_unread": 13,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Norms are partial by design (MH-3392: only what differs from 42/24). The search read articles.jsonl, every article, so nothing was left unsearched."
+  },
+  {
+   "dir": "canton-sarajevo/pravilnik-o-utvrdjivanju-prava-osiguranih-osoba-na-medicinsku-rehabilitaciju-uslovima-i-postupku-za-ostvarivanje-tog-prava",
+   "fingerprint": "a5a63fc3d32f3960bbc013059900b2075e12e767eabee40a3fb4aa06a66ad455",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/pravilnik-o-zdravstvenim-uslugama-za-koje-se-ne-moze-formirati-lista-cekanja-na-podrucju-kantona-sarajevo",
+   "fingerprint": "681fa2dfbf26118dc7c41eca6d4c8d872703ee8de98982ff3c074404bd404d20",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/odluka-o-nacinu-i-postupku-koristenja-zdravstvene-zastite-osiguranih-osoba-na-teritoriji-drugog-entiteta-odnosno-distrikta-brcko",
+   "fingerprint": "0ab570db16a45503038da96b82e23e498558657d3baf6bf16a379d8ad09865b4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava",
+   "fingerprint": "8cc34aa4d98f351d7ac12ee13a8f0776efff601d77f33afc25a885aa35adedaf",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva"
+    ],
+    "provisions": [
+     "U: every article and Lists A to F"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "Read whole with the List, against the FBiH health insurance law and the articles of the state and federal laws that meet it. Dropped pairs are in the leads file.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4499",
+     "BIH-4500",
+     "BIH-4501",
+     "BIH-4502",
+     "BIH-4503",
+     "BIH-4504"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja"
+    ],
+    "provisions": [
+     "P: every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "Read whole against the FBiH health insurance law čl. 42 to 63.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4492",
+     "BIH-4493",
+     "BIH-4494"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja-25-20"
+    ],
+    "provisions": [
+     "P20: every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "Repealed on 1 November 2024; still governs illnesses begun before. Read whole against the same law and the administrative procedure law.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4494",
+     "BIH-4495",
+     "BIH-4496",
+     "BIH-4497"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-utvrdjivanju-prava-osiguranih-osoba-na-medicinsku-rehabilitaciju-uslovima-i-postupku-za-ostvarivanje-tog-prava",
+     "canton-sarajevo/pravilnik-o-zdravstvenim-uslugama-za-koje-se-ne-moze-formirati-lista-cekanja-na-podrucju-kantona-sarajevo",
+     "canton-sarajevo/odluka-o-nacinu-i-postupku-koristenja-zdravstvene-zastite-osiguranih-osoba-na-teritoriji-drugog-entiteta-odnosno-distrikta-brcko"
+    ],
+    "provisions": [
+     "R: every article",
+     "W: every article and Prilog 1",
+     "O: every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "Read whole against the FBiH health insurance law, its rulebook on exercising rights and the patients' rights law. Dropped pairs are in the leads file.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava"
+    ],
+    "provisions": [
+     "K: every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "Read whole, but the text is that of 2018: 41/19 amends it and is unavailable, so the differences seen inside it and against the decree are leads, not candidates.",
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva"
+    ],
+    "provisions": [
+     "U čl. 54 st. 2 a, 57 st. 1 and 2"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/ks-ums-54.json",
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "Means of measuring blood sugar by age, therapy and type: a gap for persons not over 18 and not on intensified therapy; one overlap, settled by čl. 57 st. 2.",
+    "findings": [
+     "BIH-4505"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only ks-ums-54"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva"
+    ],
+    "provisions": [
+     "U: every article and Lists A to F"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "The rest: indications and materials are open medical terms, one row for each device. Not searched by the tool; read by hand.",
+    "whole_act": true
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-zdravstvenim-uslugama-za-koje-se-ne-moze-formirati-lista-cekanja-na-podrucju-kantona-sarajevo",
+     "canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava"
+    ],
+    "provisions": [
+     "W: every article and Prilog 1",
+     "K: every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "The categories (services, devices, measures after an irregularity) have open medical or discretionary conditions. Not searched by the tool; read by hand.",
+    "whole_act": true
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja",
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja-25-20",
+     "canton-sarajevo/pravilnik-o-utvrdjivanju-prava-osiguranih-osoba-na-medicinsku-rehabilitaciju-uslovima-i-postupku-za-ostvarivanje-tog-prava",
+     "canton-sarajevo/odluka-o-nacinu-i-postupku-koristenja-zdravstvene-zastite-osiguranih-osoba-na-teritoriji-drugog-entiteta-odnosno-distrikta-brcko"
+    ],
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "No outcome that several provisions fix by kind or category.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva"
+    ],
+    "provisions": [
+     "U: every article and Lists A to F"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "triage.py: čl. 9 compares shares of different things; čl. 58 and 63a have one age limit each, met by open terms; the List has one row for each device and no amounts. Not searched by the tool; read by hand.",
+    "whole_act": true
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja",
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja-25-20"
+    ],
+    "provisions": [
+     "P: every article",
+     "P20: every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "The limits are shares of the pay and the lowest pay or pension of the month, values outside the act. Not searched by the tool; BIH-4492 was found by reading.",
+    "whole_act": true
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-zdravstvenim-uslugama-za-koje-se-ne-moze-formirati-lista-cekanja-na-podrucju-kantona-sarajevo"
+    ],
+    "provisions": [
+     "W: every article and Prilog 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "30 and 45 days stand in the rule and its special row; hours depend on the service. Not searched by the tool; read by hand.",
+    "whole_act": true
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-utvrdjivanju-prava-osiguranih-osoba-na-medicinsku-rehabilitaciju-uslovima-i-postupku-za-ostvarivanje-tog-prava",
+     "canton-sarajevo/odluka-o-nacinu-i-postupku-koristenja-zdravstvene-zastite-osiguranih-osoba-na-teritoriji-drugog-entiteta-odnosno-distrikta-brcko",
+     "canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava"
+    ],
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "No two provisions with limits on one measure.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva",
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja",
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja-25-20",
+     "canton-sarajevo/pravilnik-o-utvrdjivanju-prava-osiguranih-osoba-na-medicinsku-rehabilitaciju-uslovima-i-postupku-za-ostvarivanje-tog-prava",
+     "canton-sarajevo/pravilnik-o-zdravstvenim-uslugama-za-koje-se-ne-moze-formirati-lista-cekanja-na-podrucju-kantona-sarajevo",
+     "canton-sarajevo/odluka-o-nacinu-i-postupku-koristenja-zdravstvene-zastite-osiguranih-osoba-na-teritoriji-drugog-entiteta-odnosno-distrikta-brcko",
+     "canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava"
+    ],
+    "provisions": [
+     "U: every article and Lists A to F",
+     "P: every article",
+     "P20: every article",
+     "R: every article",
+     "W: every article and Prilog 1",
+     "O: every article",
+     "K: every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "Every condition and internal reference read: each can hold. Self-references (P20 čl. 8 st. 3 and 13, R čl. 3 st. 3) and the reference of O to a paragraph number are mechanical.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva"
+    ],
+    "provisions": [
+     "U: every article and Lists A to F"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "Every duty read with its time and what it needs; one cannot be met for a stay shorter than seven days.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4498"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja",
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja-25-20",
+     "canton-sarajevo/pravilnik-o-utvrdjivanju-prava-osiguranih-osoba-na-medicinsku-rehabilitaciju-uslovima-i-postupku-za-ostvarivanje-tog-prava",
+     "canton-sarajevo/pravilnik-o-zdravstvenim-uslugama-za-koje-se-ne-moze-formirati-lista-cekanja-na-podrucju-kantona-sarajevo",
+     "canton-sarajevo/odluka-o-nacinu-i-postupku-koristenja-zdravstvene-zastite-osiguranih-osoba-na-teritoriji-drugog-entiteta-odnosno-distrikta-brcko",
+     "canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava"
+    ],
+    "provisions": [
+     "P: every article",
+     "P20: every article",
+     "R: every article",
+     "W: every article and Prilog 1",
+     "O: every article",
+     "K: every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "Every duty read with its time and what it needs: each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva",
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja",
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja-25-20",
+     "canton-sarajevo/pravilnik-o-utvrdjivanju-prava-osiguranih-osoba-na-medicinsku-rehabilitaciju-uslovima-i-postupku-za-ostvarivanje-tog-prava",
+     "canton-sarajevo/pravilnik-o-zdravstvenim-uslugama-za-koje-se-ne-moze-formirati-lista-cekanja-na-podrucju-kantona-sarajevo",
+     "canton-sarajevo/odluka-o-nacinu-i-postupku-koristenja-zdravstvene-zastite-osiguranih-osoba-na-teritoriji-drugog-entiteta-odnosno-distrikta-brcko",
+     "canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava"
+    ],
+    "provisions": [
+     "U: every article and Lists A to F",
+     "P: every article",
+     "P20: every article",
+     "R: every article",
+     "W: every article and Prilog 1",
+     "O: every article",
+     "K: every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "definitions.py: six definitions (five in P20, one in W), no circle, no pair of one term. The other acts define only short names.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva corpus/canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja corpus/canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja-25-20 corpus/canton-sarajevo/pravilnik-o-utvrdjivanju-prava-osiguranih-osoba-na-medicinsku-rehabilitaciju-uslovima-i-postupku-za-ostvarivanje-tog-prava corpus/canton-sarajevo/pravilnik-o-zdravstvenim-uslugama-za-koje-se-ne-moze-formirati-lista-cekanja-na-podrucju-kantona-sarajevo corpus/canton-sarajevo/odluka-o-nacinu-i-postupku-koristenja-zdravstvene-zastite-osiguranih-osoba-na-teritoriji-drugog-entiteta-odnosno-distrikta-brcko corpus/canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva"
+    ],
+    "provisions": [
+     "U: every article and Lists A to F"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "Read against čl. 1. The gap was seen by reading and confirmed by the schedule. Čl. 28 st. 3 is a slip whose silence means no refund (leads file).",
+    "whole_act": true,
+    "findings": [
+     "BIH-4505"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja",
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja-25-20",
+     "canton-sarajevo/pravilnik-o-utvrdjivanju-prava-osiguranih-osoba-na-medicinsku-rehabilitaciju-uslovima-i-postupku-za-ostvarivanje-tog-prava",
+     "canton-sarajevo/pravilnik-o-zdravstvenim-uslugama-za-koje-se-ne-moze-formirati-lista-cekanja-na-podrucju-kantona-sarajevo",
+     "canton-sarajevo/odluka-o-nacinu-i-postupku-koristenja-zdravstvene-zastite-osiguranih-osoba-na-teritoriji-drugog-entiteta-odnosno-distrikta-brcko",
+     "canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava"
+    ],
+    "provisions": [
+     "P: every article",
+     "P20: every article",
+     "R: every article",
+     "W: every article and Prilog 1",
+     "O: every article",
+     "K: every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "Read against the opening article of each: each matter it names is regulated, and P čl. 12 sends the rest to the administrative procedure law.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva",
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja",
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja-25-20",
+     "canton-sarajevo/pravilnik-o-utvrdjivanju-prava-osiguranih-osoba-na-medicinsku-rehabilitaciju-uslovima-i-postupku-za-ostvarivanje-tog-prava",
+     "canton-sarajevo/pravilnik-o-zdravstvenim-uslugama-za-koje-se-ne-moze-formirati-lista-cekanja-na-podrucju-kantona-sarajevo",
+     "canton-sarajevo/odluka-o-nacinu-i-postupku-koristenja-zdravstvene-zastite-osiguranih-osoba-na-teritoriji-drugog-entiteta-odnosno-distrikta-brcko",
+     "canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava"
+    ],
+    "provisions": [
+     "U: every article and Lists A to F",
+     "P: every article",
+     "P20: every article",
+     "R: every article",
+     "W: every article and Prilog 1",
+     "O: every article",
+     "K: every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "Final and transitional provisions read: P čl. 13 to 15 and P20 čl. 16 divide the cases by the day the illness began. R čl. 9 and P20 čl. 16 enter into force from adoption, not publication; no rule in the corpus forbids it for an act of this institute (leads file).",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-sarajevo/uredba-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-kantona-sarajevo-na-medicinska-sredstva",
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja",
+     "canton-sarajevo/pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-zavoda-zdravstvenog-osiguranja-25-20",
+     "canton-sarajevo/pravilnik-o-utvrdjivanju-prava-osiguranih-osoba-na-medicinsku-rehabilitaciju-uslovima-i-postupku-za-ostvarivanje-tog-prava",
+     "canton-sarajevo/pravilnik-o-zdravstvenim-uslugama-za-koje-se-ne-moze-formirati-lista-cekanja-na-podrucju-kantona-sarajevo",
+     "canton-sarajevo/odluka-o-nacinu-i-postupku-koristenja-zdravstvene-zastite-osiguranih-osoba-na-teritoriji-drugog-entiteta-odnosno-distrikta-brcko",
+     "canton-sarajevo/pravilnik-o-kontroli-propisivanja-izrade-isporuke-preuzimanja-i-koristenja-medicinskih-sredstava"
+    ],
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-3393-ks-health-insurance.md"
+    ],
+    "note": "No quotas or shares that several duties set for parts of one body; the panels (U čl. 58, K čl. 3) have one composition each.",
+    "whole_act": true
+   }
+  ]
+ }
+}

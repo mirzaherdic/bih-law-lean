@@ -268,6 +268,7 @@ import BihLaw.Discovery.KsPou69
 import BihLaw.Discovery.KsSzz131
 import BihLaw.Discovery.KsSzz149
 import BihLaw.Discovery.KsSzz38
+import BihLaw.Discovery.KsUms54
 import BihLaw.Discovery.KsVo97
 import BihLaw.Discovery.KsZbpp21
 import BihLaw.Discovery.KsZds50

@@ -1,0 +1,70 @@
+{
+  "id": "BIH-4505",
+  "title": "Child on insulin once or twice a day, not on intensified therapy, Kanton Sarajevo: the decree grants strips for measuring blood sugar 'in accordance with the List' (Uredba 22/20 čl. 54 st. 1), but sets numbers only for persons over 18 (čl. 54 st. 2 a, Lista E 5 row 4), and the sensor is only for intensified therapy (čl. 57 st. 1)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o obimu, uslovima i načinu ostvarivanja prava osiguranih lica Kantona Sarajevo na medicinska sredstva",
+      "gazette": "Službene novine Kantona Sarajevo 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26",
+      "article": "čl. 54 st. 1",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2023/11/UREDBA-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-Kantona-Sarajevo-na-medicins-2020.pdf",
+      "quote": "Osiguranom licu oboljelom od šećerne bolesti na terapiji insulinom odobravaju se dijagnostičke trake za aparat za samokontrolu šećera u krvi u skladu sa Listom."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o obimu, uslovima i načinu ostvarivanja prava osiguranih lica Kantona Sarajevo na medicinska sredstva",
+      "gazette": "Službene novine Kantona Sarajevo 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26",
+      "article": "čl. 54 st. 2 tač. a",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2024/02/Uredba-o-izmjenama-i-dopunama-uredbe-_-medicinska-sredstva-Sluzbene-novine-Kantona-Sarajevo-broj-21_23.pdf",
+      "quote": "osigurano lice u dobi iznad 18 godina koje prima insulin jednom dnevno ostvaruje pravo na jednu traku dnevno"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o obimu, uslovima i načinu ostvarivanja prava osiguranih lica Kantona Sarajevo na medicinska sredstva",
+      "gazette": "Službene novine Kantona Sarajevo 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26",
+      "article": "Lista E",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2023/11/UREDBA-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-Kantona-Sarajevo-na-medicins-2020.pdf",
+      "quote": "4 | Dijagnostičke trake za aparat | Osigurano lice starije od 18 godina oboljelo od šećerne bolesti, na terapiji insulinom, u skladu s članom 54. ove Uredbe."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o obimu, uslovima i načinu ostvarivanja prava osiguranih lica Kantona Sarajevo na medicinska sredstva",
+      "gazette": "Službene novine Kantona Sarajevo 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26",
+      "article": "čl. 57 st. 1",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2024/02/Uredba-o-izmjenama-i-dopunama-uredbe-_-medicinska-sredstva-Sluzbene-novine-Kantona-Sarajevo-broj-21_23.pdf",
+      "quote": "Osiguranom licu oboljelom od šećerne bolesti na intenziviranoj terapiji insulinom u dobi do 18 godina odobrava se aparat za kontinuirano mjerenje šećera u krvi"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o obimu, uslovima i načinu ostvarivanja prava osiguranih lica Kantona Sarajevo na medicinska sredstva",
+      "gazette": "Službene novine Kantona Sarajevo 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26",
+      "article": "čl. 1 st. 1",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2023/11/UREDBA-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-Kantona-Sarajevo-na-medicins-2020.pdf",
+      "quote": "Ovom uredbom utvrđuje se obim, uslovi i način ostvarivanja prava osiguranih lica Zavoda zdravstvenog osiguranja Kantona Sarajevo (u daljem tekstu: Zavod) na korištenje medicinskih sredstava koja se osiguravaju na teret sredstava obaveznog zdravstvenog osiguranja"
+    }
+  ],
+  "explanation": "The List gives the same child the meter itself (E 5 row 3 has a period of use for the age groups under 18) but no strips for it. The List has limited the strips to persons over 18 since 2020, and čl. 54 st. 2 has given numbers only for them since 48/22 and 21/23. The schedule ks-ums-54 (BihLaw.Discovery.KsUms54) finds the gap for every insured person not over 18 and not on intensified therapy, of either type, and no other; where strips and sensor meet, čl. 57 st. 2 is the special rule. Doubts: (1) čl. 54 st. 1 may be read as a right of every insured person on insulin, the List then being silent only on the number, which the doctor fills in; (2) in practice children with type 1 diabetes are on intensified therapy and get the sensor, so the case may be rare; (3) read strictly, the List refuses strips to children, and the case is then a conflict of čl. 54 st. 1 with the List. Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+  "found_in": "MH-3393",
+  "found_at": "2027-01-02",
+  "defect": {
+    "domain": "the scope, conditions and manner in which insured persons of the canton exercise their rights to medical devices on the account of compulsory health insurance",
+    "domain_norm": 5,
+    "situation": "a child of ten with diabetes who takes insulin once a day, not on intensified therapy, and has the meter: nothing says how many strips the child gets or that the child gets none",
+    "searched": [
+      "Uredba 22/20 čl. 1 to 7 and 53 to 58, as amended to 39/26",
+      "Lista E group 5, every row and the notes (row 4: over 18 only, no period in the columns for children)",
+      "FBiH Zakon o zdravstvenom osiguranju čl. 33 (the scope is set by cantonal regulations)",
+      "FBiH decision on the basic package of health rights (its annex with the devices is not in the corpus)"
+    ],
+    "not_discretion": "Čl. 54 st. 1 speaks of a right that is approved, and leaves the amount to the List, which is silent for children. Čl. 7 allows the director to approve, within available funds, devices the decree does not provide for; strips are provided for. No residual rule gives a number."
+  }
+}

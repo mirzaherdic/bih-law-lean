@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4497",
+  "title": "Appeal of an employer against the refusal of a sick pay refund, Kanton Sarajevo, cases begun before 1 November 2024: 30 days (Pravilnik 25/20 čl. 9 st. 3) vs 15 days unless a law says otherwise (FBiH Zakon o upravnom postupku čl. 227 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o naknadi plaće za vrijeme privremene spriječenosti za rad na teret sredstava Zavoda zdravstvenog osiguranja Kantona Sarajevo (25/20)",
+      "gazette": "Službene novine Kantona Sarajevo 25/20",
+      "article": "čl. 9 st. 3",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2023/08/Pravilnik_o_naknadi_place_za_vrijeme_privremene_sprijecenosti_za_rad_na_teret_ZZOKS.pdf",
+      "quote": "Na rješenje iz stava 2) ovog člana podnosilac zahtjeva ima pravo ulaganje žalbe u roku od 30 dana od dana prijema rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 227 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 63",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "U postupku rješavanja o pravima iz zdravstvenog osiguranja, primjenjuje se Zakon o općem upravnom postupku, ako ovim zakonom nije drugačije uređeno."
+    }
+  ],
+  "explanation": "Witness: the employer files the appeal on the 20th day after receiving the ruling. Under the rulebook it is in time; under the procedure law it is late, since only a law may set another period and the health insurance law sets none for this appeal. Priority: the law is above the bylaw. Today's rulebook has no period and refers to the procedure law (42/24 čl. 12), but cases begun before 1 November 2024 end under the old one (čl. 13). Doubts: (1) the refund to an employer may be thought not to be a 'right from health insurance' in the sense of čl. 63; the institute decides on it by a ruling (rješenje) with an appeal all the same. (2) The party was told 30 days in the ruling: the procedure law protects one who relied on a wrong instruction, which softens the effect without making the period lawful. Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+  "found_in": "MH-3393",
+  "found_at": "2027-01-02"
+}

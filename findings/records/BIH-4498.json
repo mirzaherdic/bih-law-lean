@@ -1,0 +1,27 @@
+{
+  "id": "BIH-4498",
+  "title": "Devices a Kanton Sarajevo patient will need after leaving hospital: the doctor must propose them at least seven days before discharge (Uredba 22/20 čl. 10 st. 8), which a stay shorter than seven days never allows",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o obimu, uslovima i načinu ostvarivanja prava osiguranih lica Kantona Sarajevo na medicinska sredstva",
+      "gazette": "Službene novine Kantona Sarajevo 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26",
+      "article": "čl. 10 st. 8",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2023/11/UREDBA-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-Kantona-Sarajevo-na-medicins-2020.pdf",
+      "quote": "Ovlašteni ljekar odgovarajuće specijalnosti u nadležnoj bolničkoj zdravstvenoj ustanovi obavezan je najmanje sedam dana prije otpusta sa bolničkog liječenja osiguranom licu prema medicinskim indikacijama utvrđenim ovom uredbom, predložiti propisivanje svih potrebnih medicinskih sredstava koja će koristiti po izlasku iz bolničke zdravstvene ustanove."
+    }
+  ],
+  "explanation": "The duty has no exception for short stays. Čl. 10 st. 3 separately asks for the devices needed during the treatment 'u najkraćem mogućem roku', so the decree knew a flexible time limit and did not use it here. Doubts: (1) the duty may be read as covering only stays in which a seventh day before discharge exists, or planned discharges; the text does not say so; (2) for a planned admission the doctor might propose before admission, but the duty falls on the doctor of the hospital for a person 'na bolničkom liječenju'; an emergency admission closes that way too. Same shape as BIH-3826. Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+  "found_in": "MH-3393",
+  "found_at": "2027-01-02",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a person admitted as an emergency with a broken leg is operated on and discharged on the fourth day, and needs crutches at home",
+    "why_impossible": "the seventh day before a discharge on the fourth day of the stay lies before the admission, when the hospital's doctor had no patient to propose devices for"
+  }
+}

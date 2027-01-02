@@ -35338,6 +35338,107 @@
       "known": []
     },
     {
+      "id": "ks-ums-54",
+      "title": "Kanton Sarajevo decree on medical devices čl. 54 st. 2 a and 57 st. 1, 2: means of measuring blood sugar for an insured person on insulin, by age, therapy and type",
+      "module": "BihLaw.Discovery.KsUms54",
+      "rules": 3,
+      "features": [
+        {
+          "field": "adult",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 54 st. 2 tač. a"
+        },
+        {
+          "field": "intensified",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 57 st. 1"
+        },
+        {
+          "field": "type1",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 57 st. 2"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {
+                "adult": false,
+                "intensified": false,
+                "type1": false
+              },
+              "point": []
+            },
+            {
+              "assignment": 1,
+              "features": {
+                "adult": false,
+                "intensified": false,
+                "type1": true
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 54 st. 2 tač. a",
+                "čl. 57 st. 2"
+              ],
+              "witness": {
+                "assignment": 7,
+                "features": {
+                  "adult": true,
+                  "intensified": true,
+                  "type1": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 57 st. 2",
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "adult": true,
+                  "intensified": false,
+                  "type1": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "ks-vo-97",
       "title": "KS Zakon o visokom obrazovanju čl. 97 st. 8: the period for publishing the results of a final written exam, by the number of students who sit it",
       "module": "BihLaw.Discovery.KsVo97",

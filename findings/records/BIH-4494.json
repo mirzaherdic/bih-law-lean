@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4494",
+  "title": "Refund of sick pay to an employer with unpaid health contributions, Kanton Sarajevo: no right to it without an instalment agreement (Pravilnik 42/24 čl. 8 st. 1–2) vs the institute must refund the sick pay within 45 days (FBiH Zakon o zdravstvenom osiguranju čl. 56 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o naknadi plaće za vrijeme privremene spriječenosti za rad na teret sredstava Zavoda zdravstvenog osiguranja Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 42/24, 45/24",
+      "article": "čl. 8 st. 1",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2024/11/Pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-ZZOKS-11-2024.pdf",
+      "quote": "Pravno odnosno fizičko lice stiče pravo na refundaciju naknade plaće na teret sredstava Zavoda po osnovu privremene spriječenosti za rad, pod uslovom da nema dospjelih a neuplaćenih doprinosa za obavezno zdravstveno osiguranje za period za koji podnosi zahtjev."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o naknadi plaće za vrijeme privremene spriječenosti za rad na teret sredstava Zavoda zdravstvenog osiguranja Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 42/24, 45/24",
+      "article": "čl. 8 st. 2",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2024/11/Pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-ZZOKS-11-2024.pdf",
+      "quote": "u tom slučaju ostvaruje pravo na refundaciju naknade plaće."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o naknadi plaće za vrijeme privremene spriječenosti za rad na teret sredstava Zavoda zdravstvenog osiguranja Kantona Sarajevo (25/20)",
+      "gazette": "Službene novine Kantona Sarajevo 25/20",
+      "article": "čl. 6 st. 3",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2023/08/Pravilnik_o_naknadi_place_za_vrijeme_privremene_sprijecenosti_za_rad_na_teret_ZZOKS.pdf",
+      "quote": "Povrat isplaćene naknade plaće vrši se, pod uslovom da poslodavac koji podnosi zahtjev za povrat nema dospjelih, a neuplaćenih doprinosa za obavezno zdravstveno osiguranje za period na koji se odnosi povrat."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 56 st. 3",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Pravna i fizička lica iz stava 1. ovog člana obračunavaju i isplaćuju osiguraniku naknadu plaće i istekom 42 odnosno sedam dana bolovanja na teret sredstava kantonalnog zavoda osiguranja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 56 st. 4",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Kantonalni zavod osiguranja obavezan je vratiti isplaćenu naknadu plaće iz stava 3. ovog člana u roku do 45 dana od dana prijema zahtjeva za povrat."
+    }
+  ],
+  "explanation": "Who: the cantonal health insurance institute. Witness: an employer pays a worker sick pay from the 43rd day, files the request for its refund, and owes one month's health contribution for that period, without an agreement with the tax administration. The law obliges the institute to refund within 45 days of receiving the request and sets no further condition; the bylaw refuses the right. The earlier rulebook 25/20 had the same condition and still governs illnesses begun before 1 November 2024 (42/24 čl. 13). Priority: the law is above the bylaw. Doubts: (1) the law lets the institute suspend the use of health care for unpaid contributions (čl. 87 st. 2), which may be thought to carry over; it does not name sick pay refunds. (2) The bylaw may be read as postponing the refund until payment, not refusing it; the 45 days pass all the same. (3) The institute could set off its claim if the contributions were owed to it, but it would then be paying, not refusing. Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+  "found_in": "MH-3393",
+  "found_at": "2027-01-02"
+}

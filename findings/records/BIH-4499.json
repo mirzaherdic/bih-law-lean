@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4499",
+  "title": "Doctor who without fault prescribed a device against the Kanton Sarajevo decree: must make good the institute's loss (Uredba 22/20 čl. 12 st. 3, čl. 30 st. 1) vs owes nothing if the damage arose without fault (FBiH Zakon o obligacionim odnosima čl. 154)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o obimu, uslovima i načinu ostvarivanja prava osiguranih lica Kantona Sarajevo na medicinska sredstva",
+      "gazette": "Službene novine Kantona Sarajevo 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26",
+      "article": "čl. 12 st. 3",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2023/11/UREDBA-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-Kantona-Sarajevo-na-medicins-2020.pdf",
+      "quote": "U slučaju da je došlo do realizacije obrasca, ovlašteni ljekar je dužan nadoknaditi finansijsku štetu nastalu po Zavod."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o obimu, uslovima i načinu ostvarivanja prava osiguranih lica Kantona Sarajevo na medicinska sredstva",
+      "gazette": "Službene novine Kantona Sarajevo 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26",
+      "article": "čl. 30 st. 1",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2023/11/UREDBA-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-Kantona-Sarajevo-na-medicins-2020.pdf",
+      "quote": "U slučaju da je došlo do realizacije obrasca, ovlašteni ljekar je dužan nadoknaditi finansijsku štetu nastalu po Zavod."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "article": "čl. 154 st. 1",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Ko drugome prouzrokuje štetu dužan je naknaditi je, ukoliko ne dokaže da je šteta nastala bez njegove krivice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "article": "čl. 154 st. 3",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Za štetu bez obzira na krivicu odgovara se i u drugim slučajevima predviđenim zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 74",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Pri utvrđivanju prava na naknadu štete prouzrokovane kantonalnom zavodu osiguranja primjenjuju se odgovarajuće odredbe Zakona o obligacionim odnosima, kao i posebni propisi o naknadi štete."
+    }
+  ],
+  "explanation": "Who: the authorised doctor. Witness: the doctor prescribes a second device within its period of use because the information system, which the institute runs, shows none issued; the form is carried out and the institute pays. The prescription is against the decree, and the doctor proves that they are not at fault. The decree obliges them to pay; the law frees them, and lets only a law impose liability without fault (čl. 154 st. 3). Where the doctor is at fault nothing collides. For the insured person the same decree asks for fault (čl. 30 st. 3 'skrivljenim ponašanjem'). Priority: the law is above the decree. Doubts: (1) the decree may be read with the general rule on fault, as čl. 74 of the health insurance law sends there; its words have no condition but the breach. (2) 'Posebni propisi o naknadi štete' in čl. 74 may be thought to take in the decree, though čl. 154 st. 3 asks for a law. (3) A doctor employed by an institution is liable to the employer only for intent or gross negligence (FBiH Zakon o radu čl. 89, 91), a second ground; the articles on the employer's liability to third persons (čl. 170, 171) are not in the corpus text of the law and are not relied on. Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+  "found_in": "MH-3393",
+  "found_at": "2027-01-02"
+}

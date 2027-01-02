@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4504",
+  "title": "Medical device made to order for one patient, Kanton Sarajevo: must carry the CE mark or certificate (Uredba 22/20 čl. 4 st. 2) vs need not be marked (state Zakon o lijekovima i medicinskim sredstvima čl. 103 tač. b)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o obimu, uslovima i načinu ostvarivanja prava osiguranih lica Kantona Sarajevo na medicinska sredstva",
+      "gazette": "Službene novine Kantona Sarajevo 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26",
+      "article": "čl. 4 st. 2",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2023/11/UREDBA-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-Kantona-Sarajevo-na-medicins-2020.pdf",
+      "quote": "Projektovanje i proizvodnja medicinskih sredstava mora se provoditi uz obezbjeđenje primjene tehničkih propisa o bezbjednosti proizvoda na tržištu … te ista moraju nositi oznaku ili potvrdu o usklađenosti (CE) sa zahtjevima i direktivama Evropske unije"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o obimu, uslovima i načinu ostvarivanja prava osiguranih lica Kantona Sarajevo na medicinska sredstva",
+      "gazette": "Službene novine Kantona Sarajevo 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26",
+      "article": "čl. 2 st. 3",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2023/11/UREDBA-o-obimu-uslovima-i-nacinu-ostvarivanja-prava-osiguranih-lica-Kantona-Sarajevo-na-medicins-2020.pdf",
+      "quote": "Medicinska sredstva koja se osiguranim licima Zavoda propisuju na teret sredstava obaveznog osiguranja smatraju se medicinskim sredstvima u skladu sa Zakonom o lijekovima i medicinskim sredstvima BiH (\"Službeni glasnik BiH\", broj 58/08), a proizvode se:\na) individulano prema uputstvu ovlaštenog ljekara medicine ili ljekara dentalne medicine, a namijenjeni određenom osiguranom licu;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "article": "čl. 103 tač. b",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "quote": "Nije potrebno označiti medicinska sredstva koja su: … izrađena po narudžbi za pojedinačnog pacijenta ili korisnika."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 4/10, 21/22",
+      "article": "čl. 39 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/G6iS6vOUz88=",
+      "quote": "Nepotrebno je označiti medicinska sredstva: … izrađen po narudžbi za pojedinog pacijenta ili korisnika."
+    }
+  ],
+  "explanation": "Who: the maker and supplier of an individually made leg prosthesis, and the institute that contracts it. The decree covers devices made individually for one insured person (čl. 2 st. 3 a) and asks every device to carry the CE mark or a certificate of conformity; the state law and its rulebook free exactly those devices from marking. Mass-produced devices do not collide. Priority: the state law regulates the marking of devices, and the decree calls on that law and rulebook. Doubts: (1) the decree says 'oznaku ili potvrdu', and a maker's certificate for a made-to-order device may satisfy it, though it speaks of conformity '(CE)' with EU directives; (2) the decree may be read as a condition for payment from insurance, which may be stricter than the condition for the market; st. 1 c yields to higher law only for the register, not for the mark. Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+  "found_in": "MH-3393",
+  "found_at": "2027-01-02"
+}

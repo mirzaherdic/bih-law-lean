@@ -1,0 +1,67 @@
+{
+  "id": "BIH-4501",
+  "title": "Insured person over 26 with an implanted heart valve, Kanton Sarajevo: the device and strips for measuring prothrombin time only as funds allow, while a younger one has a right to them (Uredba 22/20 čl. 63a st. 1–2) vs no different treatment by age in health care (state Zakon o zabrani diskriminacije čl. 2, 6)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o obimu, uslovima i načinu ostvarivanja prava osiguranih lica Kantona Sarajevo na medicinska sredstva",
+      "gazette": "Službene novine Kantona Sarajevo 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26",
+      "article": "čl. 63a st. 1",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2023/11/Uredba_o_izmjenama_i_dopunama_uredbe___medicinska_sredstva_Sluzbene_novine_Kantona_Sarajevo_broj-2022.pdf",
+      "quote": "Osiguranim licima u dobi do 26 godina, kojima je izvršena ugradnja srčanih zalistaka odobrava se aparat za mjerenje protrombinskog vremena i trake za aparat za mjerenje protrombinskog vremena"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o obimu, uslovima i načinu ostvarivanja prava osiguranih lica Kantona Sarajevo na medicinska sredstva",
+      "gazette": "Službene novine Kantona Sarajevo 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26",
+      "article": "čl. 63a st. 2",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2023/11/Uredba_o_izmjenama_i_dopunama_uredbe___medicinska_sredstva_Sluzbene_novine_Kantona_Sarajevo_broj-2022.pdf",
+      "quote": "Osiguranim licima preko 26 godina pomagala iz stava (1) ovog člana se obezbjeđuju u skladu sa Listom, a konačnu odluku donosi Komisija iz člana 7. stav (2) Uredbe u zavisnosti od raspoloživih finansijskih sredstava."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 2 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "svako različito postupanje uključujući svako isključivanje, ograničavanje ili davanje prednosti utemeljeno na stvarnim ili pretpostavljenim osnovama prema bilo kojem licu ili grupi lica … starosna dob … spola"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "Zabrana diskriminacije primjenjuje se na sve javne organe"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 6 tač. d",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "zdravstvene zaštite, uključujući dostupnost zaštite i liječenja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 5",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
+    }
+  ],
+  "explanation": "Who: the institute and its commission, deciding on two people with the same operation and the same therapy, aged 25 and 27. The first 'odobrava se' the device; the second gets it only if the commission so decides and money is left. The indication is the same in both paragraphs; only age divides them. Every insured person has an equal position in exercising the rights (FBiH Zakon o zdravstvenom osiguranju čl. 11). The FBiH health care law (čl. 19) forbids discrimination by age too. Priority: a state law against a cantonal decree. Doubts: (1) čl. 5 of the state law: a legitimate aim (limited funds, a longer life with the valve) with a proportionate means, and item a) for measures in favour of children and youth; the decree gives no reason, and 26 is the age at which family insurance as a student ends, not a medical limit; (2) even those under 26 depend on the year's planned funds (čl. 2 st. 2), so the difference is smaller than the words suggest; (3) a court would have to weigh the justification. Same question as BIH-3048 (certified, age in access to employment). Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+  "found_in": "MH-3393",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4493",
+  "title": "Base of sick pay, Kanton Sarajevo, when pay is paid in the following month: the pay paid in the month before the illness (Pravilnik 42/24 čl. 3 st. 1) vs the pay paid for the month before the illness (FBiH Zakon o zdravstvenom osiguranju čl. 46 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o naknadi plaće za vrijeme privremene spriječenosti za rad na teret sredstava Zavoda zdravstvenog osiguranja Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 42/24, 45/24",
+      "article": "čl. 3 st. 1",
+      "url": "https://www.kzzosa.ba/wp-content/uploads/2024/11/Pravilnik-o-naknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad-na-teret-sredstava-ZZOKS-11-2024.pdf",
+      "quote": "Osnovicu za naknadu plaće čini plaća isplaćena osiguraniku, umanjena za zakonom propisane doprinose iz osnovice, a koja je isplaćena osiguraniku u mjesecu koji je prethodio mjesecu u kojem je nastupila privremena spriječenost za rad."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 46 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Naknada plaće utvrđuje se od osnovice za naknadu koju čini plaća isplaćena osiguraniku za mjesec koji prethodi mjesecu u kojem nastupi slučaj na osnovu kojeg se stiče pravo na naknadu."
+    }
+  ],
+  "explanation": "Who: the employer and the institute, working out the base. Witness: the employer pays each month's pay in the next month, and the worker falls ill in May after a raise from 1 April. The pay paid IN April is March's (old) pay; the pay paid FOR April is the new one. The bylaw takes the first as the base, the law the second. With the same pay in both months nothing collides. Priority: the law is above the bylaw made under it. Doubts: (1) the law itself speaks in čl. 46 st. 2 of a person who had no pay 'u mjesecu koji prethodi', so its st. 1 may have been meant the same way; (2) the bylaw's words may be a loose repetition of the law; čl. 6 and 7 and the forms of čl. 10 repeat them or name 'neto plaća za mjesec koji je prethodio', so the act is not consistent. Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+  "found_in": "MH-3393",
+  "found_at": "2027-01-02"
+}

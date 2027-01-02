@@ -20,7 +20,7 @@ Part of `corpus/notes/canton-sarajevo.md`. Sources: `corpus/sources/canton-saraj
   'iznad' and 'preko' are `age_years_above`. Whether a person aged exactly 18 or 26 falls under 'do' is not settled by the text.
 - **Who acts.** Where a passive sentence names no body, a condition says so.
 
-Leads for the candidate search (MH-3393), not findings:
+Leads, searched in MH-3393 with the outcome in `documentation/leads/mh-3393-ks-health-insurance.md`; not findings:
 
 - čl. 7 st. (2) gives the final decision to the director on the Commission's proposal; čl. 63a st. (2) (42/22) gives it to 'Komisija iz
   člana 7. stav (2)'.
@@ -58,7 +58,7 @@ Written by `scripts/corpus/ks_health_rulebooks_norms.py` from `ks_health_ruleboo
 - **Waiting lists 36/22.** Čl. 4 st. (5), čl. 5 and čl. 8 st. (5) are the wording of 40/22, from 7. 10. 2022. `Prilog 1` is cited by point (`Prilog 1 tač. 1.1`), its
   point 4 as `Prilog 1`. In tač. 1.4 the limit 'MR dijagnostika do 24 sata' is printed inside the first item under 'odmah' and is read as the heading of the next items.
 
-Leads for the candidate search (MH-3393), not findings. 'The Law' is the FBiH Zakon o zdravstvenom osiguranju (`fbih/zakon-o-zdravstvenom-osiguranju`):
+Leads, searched in MH-3393 with the outcome in `documentation/leads/mh-3393-ks-health-insurance.md`; not findings. 'The Law' is the FBiH Zakon o zdravstvenom osiguranju (`fbih/zakon-o-zdravstvenom-osiguranju`):
 
 - Waiting lists, Prilog 1 tač. 3.1 allows nuclear medicine 'najduže do 45 dana'; čl. 1, čl. 3 st. (1) and the annex's title set 30 days.
 - Waiting lists, čl. 4 st. (3) and čl. 5 refund services of an institution without a contract; the Law čl. 40 lets the institute pay such institutions only for emergencies.
