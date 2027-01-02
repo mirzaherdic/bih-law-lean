@@ -33,6 +33,9 @@ import BihLaw.Discovery.BihZtp38
 import BihLaw.Discovery.BihZuio62
 import BihLaw.Discovery.BihZus19
 import BihLaw.Discovery.BihZzlp10
+import BihLaw.Discovery.BpkJrm7Prosjacenje
+import BihLaw.Discovery.BpkJrm7Roditelj
+import BihLaw.Discovery.BpkJrm9
 import BihLaw.Discovery.BpkKup22
 import BihLaw.Discovery.BpkKup52
 import BihLaw.Discovery.BpkUpns28
@@ -202,12 +205,15 @@ import BihLaw.Discovery.FbihZvp18
 import BihLaw.Discovery.FbihZzpv151
 import BihLaw.Discovery.Fpio140
 import BihLaw.Discovery.Fpio81
+import BihLaw.Discovery.HnkJrm11
 import BihLaw.Discovery.HnkOs62
 import BihLaw.Discovery.HnkZg17
 import BihLaw.Discovery.HnkZps101
 import BihLaw.Discovery.HnkZpu20
 import BihLaw.Discovery.HnkZpu53
 import BihLaw.Discovery.Iz59
+import BihLaw.Discovery.K10Jrm33
+import BihLaw.Discovery.K10Jrm8
 import BihLaw.Discovery.K10Ls18
 import BihLaw.Discovery.K10Os50
 import BihLaw.Discovery.K10Ss83
@@ -222,6 +228,10 @@ import BihLaw.Discovery.K10Zpnps27
 import BihLaw.Discovery.K10Zps101
 import BihLaw.Discovery.K10Zup22
 import BihLaw.Discovery.K10Zup36
+import BihLaw.Discovery.KsJrm10
+import BihLaw.Discovery.KsJrm8Nadzor
+import BihLaw.Discovery.KsJrm8Prosjacenje
+import BihLaw.Discovery.KsJrm8Roditelj
 import BihLaw.Discovery.KsKup12
 import BihLaw.Discovery.KsKup36
 import BihLaw.Discovery.KsKup68
@@ -346,6 +356,7 @@ import BihLaw.Discovery.TkZzz161
 import BihLaw.Discovery.TkZzz193
 import BihLaw.Discovery.UskImov13
 import BihLaw.Discovery.UskImov4
+import BihLaw.Discovery.UskJrm14
 import BihLaw.Discovery.UskKup16
 import BihLaw.Discovery.UskKup35
 import BihLaw.Discovery.UskPson11
@@ -380,6 +391,8 @@ import BihLaw.Discovery.Zjn93
 import BihLaw.Discovery.Zkonc30j
 import BihLaw.Discovery.Zlms66
 import BihLaw.Discovery.Zlms79
+import BihLaw.Discovery.ZpJrm8Prosjacenje
+import BihLaw.Discovery.ZpJrm8Roditelj
 import BihLaw.Discovery.ZpKup23
 import BihLaw.Discovery.ZpPou92
 import BihLaw.Discovery.ZpRizv2
@@ -396,6 +409,7 @@ import BihLaw.Discovery.Zpio1153
 import BihLaw.Discovery.Zpio1163
 import BihLaw.Discovery.Zpio1173
 import BihLaw.Discovery.ZzhInsp152
+import BihLaw.Discovery.ZzhJrm21
 import BihLaw.Discovery.ZzhPup98
 import BihLaw.Discovery.ZzhZds65
 import BihLaw.Discovery.ZzhZds78

@@ -1,0 +1,99 @@
+{
+ "act_dir": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+ "act": "Zakon o prekršajima protiv javnog reda i mira",
+ "jurisdiction": "canton-sarajevo",
+ "canton_name": "Sarajevo",
+ "rank": "law",
+ "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+ "version": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20, as read in corpus/",
+ "id": "ks-jrm-8-nadzor",
+ "module": "KsJrm8Nadzor",
+ "title": "KS public order law čl. 8 st. 2 tač. f and st. 3 tač. l: the fine of a parent whose child is found outside at night, by the age of the child",
+ "situation": {
+  "name": "NightFine",
+  "doc": "A minor found by the police in a public place between 23.00 and 05.00 without a parent, by age in completed years."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "dob maloljetnika (navršene godine života)",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 8 st. 3 tač. l",
+    "quote": "maloljetnika mlađeg od 16 godina starosti"
+   }
+  }
+ ],
+ "features": [],
+ "outcome": {
+  "kind": "enum",
+  "type": "NightRange",
+  "doc": "the fine range",
+  "values": [
+   {
+    "ctor": "f200",
+    "label": "od 200,00 do 600,00 KM"
+   },
+   {
+    "ctor": "f300",
+    "label": "od 300,00 do 900,00 KM"
+   }
+  ]
+ },
+ "domain": {
+  "when": [
+   [
+    "le",
+    "age",
+    18
+   ]
+  ],
+  "doc": "every minor found outside at night without a parent",
+  "evidence": {
+   "article": "čl. 8 st. 2 tač. f",
+   "quote": "starijeg maloljetnika (od 16 do 18 godina starosti)"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 8 st. 2 tač. f",
+   "norm": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira#cl-8-2-tf",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "age",
+     16
+    ],
+    [
+     "le",
+     "age",
+     18
+    ]
+   ],
+   "out": "f200",
+   "evidence": "roditelj, usvojilac, odnosno staralac starijeg maloljetnika (od 16 do 18 godina starosti) koji je od strane policijskog službenika zatečen na javnom mjestu u periodu od 23,00 do 05,00 sati bez nadzora roditelja"
+  },
+  {
+   "cite": "čl. 8 st. 3 tač. l",
+   "norm": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira#cl-8-3-tl",
+   "given": [],
+   "when": [
+    [
+     "lt",
+     "age",
+     16
+    ]
+   ],
+   "out": "f300",
+   "evidence": "roditelj, usvojilac, odnosno staralac maloljetnika mlađeg od 16 godina starosti koji je od strane policijskog službenika zatečen na javnom mjestu u periodu od 23,00 do 05,00 sati bez nadzora roditelja"
+  }
+ ],
+ "readings": [
+  "The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both.",
+  "'Od 16 do 18 godina' is taken inclusively as printed; whoever is 18 is no minor, so the upper end reaches nobody else."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

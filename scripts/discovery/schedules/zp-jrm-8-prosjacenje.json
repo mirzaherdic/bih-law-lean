@@ -1,0 +1,82 @@
+{
+ "act_dir": "canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+ "act": "Zakon o prekršajima protiv javnog reda i mira",
+ "jurisdiction": "canton-posavski",
+ "canton_name": "Posavski",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Posavske 2/16, 18/21",
+ "version": "Narodne novine Županije Posavske 2/16, 18/21, as read in corpus/",
+ "id": "zp-jrm-8-prosjacenje",
+ "module": "ZpJrm8Prosjacenje",
+ "title": "ŽP public order law čl. 8 st. 4 tač. b and čl. 8 st. 5 tač. b: inducing someone to beg, by the person induced",
+ "situation": {
+  "name": "Inducing",
+  "doc": "Someone induces another to beg, by whether the person induced is a minor or mentally ill or impaired."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "weak",
+   "kind": "bool",
+   "name": "maloljetna ili duševno bolesna osoba",
+   "evidence": {
+    "article": "čl. 8 st. 5 tač. b",
+    "quote": "dijete, maloljetnu osobu ili duševno bolesnu osobu ili osobu zaostalog duševnog razvoja"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "BegRange",
+  "doc": "the fine range",
+  "values": [
+   {
+    "ctor": "f250",
+    "label": "od 250,00 do 750,00 KM"
+   },
+   {
+    "ctor": "f300",
+    "label": "od 300,00 do 900,00"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "everyone who induces another to beg",
+  "evidence": {
+   "article": "čl. 8 st. 4 tač. b",
+   "quote": "tko drugog navodi na prosjačenje"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 8 st. 4 tač. b",
+   "norm": "canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira#cl-8-4-tb",
+   "given": [],
+   "when": [],
+   "out": "f250",
+   "evidence": "tko drugog navodi na prosjačenje"
+  },
+  {
+   "cite": "čl. 8 st. 5 tač. b",
+   "norm": "canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira#cl-8-5-tb",
+   "given": [
+    [
+     "weak",
+     true,
+     "dijete, maloljetnu osobu ili duševno bolesnu osobu ili osobu zaostalog duševnog razvoja"
+    ]
+   ],
+   "when": [],
+   "out": "f300",
+   "evidence": "tko organizira prosjačenje ili tko navodi na prosjačenje dijete, maloljetnu osobu ili duševno bolesnu osobu ili osobu zaostalog duševnog razvoja"
+  }
+ ],
+ "readings": [
+  "The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both.",
+  "Organising begging, the other act of the second item, is left out: the situations are those of one person inducing another."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

@@ -1,0 +1,83 @@
+{
+ "act_dir": "canton-zapadnohercegovacki/zakon-o-javnom-redu-i-miru",
+ "act": "Zakon o javnom redu i miru",
+ "jurisdiction": "canton-zapadnohercegovacki",
+ "canton_name": "Zapadnohercegovački",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09",
+ "version": "Narodne novine Županije Zapadnohercegovačke 4/09, as read in corpus/",
+ "id": "zzh-jrm-21",
+ "module": "ZzhJrm21",
+ "title": "ŽZH public order law čl. 21 st. 1 and 2: a ban on the activity, by an earlier punishment within two years",
+ "situation": {
+  "name": "Ban",
+  "doc": "A person running a business is punished for an offence that both paragraphs list, by whether they were finally punished for one of them in the last two years."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "again",
+   "kind": "bool",
+   "name": "kažnjen u posljednje dvije godine",
+   "evidence": {
+    "article": "čl. 21 st. 2",
+    "quote": "u tijeku posljednje dvije godine bila kažnjena pravomoćnom odlukom"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "BanRule",
+  "doc": "whether the ban is left to the court or ordered",
+  "values": [
+   {
+    "ctor": "may",
+    "label": "može se izreći"
+   },
+   {
+    "ctor": "must",
+    "label": "obvezno izreći"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every such punishment of a person running a business",
+  "evidence": {
+   "article": "čl. 21 st. 1",
+   "quote": "(1) Gospodarskom društvu ili drugoj pravnoj osobi osoba, odgovornoj osobi u pravnoj osobi, osobi koja obavlja samostalnu poslovnu djelatnost i osobi kojoj je povjereno vođenje radnje za prekršaje iz članka 10. stavka (1) točke h). članka 11. stavka (1) točke a), b), članka 12. stavka (1) točke a), f), članka 14. i članka 18. ovog Zakona može se izreći zaštitna mjera zabrane vršenja poziva, djelatnosti ili dužnosti u razdoblju do šest mjeseci."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 21 st. 1",
+   "norm": "canton-zapadnohercegovacki/zakon-o-javnom-redu-i-miru#cl-21-1",
+   "given": [],
+   "when": [],
+   "out": "may",
+   "evidence": "(1) Gospodarskom društvu ili drugoj pravnoj osobi osoba, odgovornoj osobi u pravnoj osobi, osobi koja obavlja samostalnu poslovnu djelatnost i osobi kojoj je povjereno vođenje radnje za prekršaje iz članka 10. stavka (1) točke h). članka 11. stavka (1) točke a), b), članka 12. stavka (1) točke a), f), članka 14. i članka 18. ovog Zakona može se izreći zaštitna mjera zabrane vršenja poziva, djelatnosti ili dužnosti u razdoblju do šest mjeseci."
+  },
+  {
+   "cite": "čl. 21 st. 2",
+   "norm": "canton-zapadnohercegovacki/zakon-o-javnom-redu-i-miru#cl-21-2",
+   "given": [
+    [
+     "again",
+     true,
+     "u tijeku posljednje dvije godine bila kažnjena pravomoćnom odlukom"
+    ]
+   ],
+   "when": [],
+   "out": "must",
+   "evidence": "(2) Ako se prilikom izricanja kazni za prekršaje iz članka 10. stavka (1) točke h). članka 11. stavka (1) točke a), b), članka 12. stavka (1) točke a), f), članka 14. i članka 18. ovog Zakona utvrdi da je osoba iz stavka (1) ovog članka u tijeku posljednje dvije godine bila kažnjena pravomoćnom odlukom za neki od prekršaja predviđenih u navedenim člancima, toj osobi će se obvezno izreći zaštitna mjera iz stavka (1) ovog članka."
+  }
+ ],
+ "readings": [
+  "The outcome is whether the ban may or must be imposed. A raw collision is the written rule for repeated offences beside the general one, both of one article.",
+  "The two lists of offences are the same.",
+  "The same ban against čl. 32 of the FBiH misdemeanour law is another legal order: no part of the schedule."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

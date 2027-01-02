@@ -1,0 +1,82 @@
+{
+ "act_dir": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+ "act": "Zakon o prekršajima protiv javnog reda i mira",
+ "jurisdiction": "canton-sarajevo",
+ "canton_name": "Sarajevo",
+ "rank": "law",
+ "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+ "version": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20, as read in corpus/",
+ "id": "ks-jrm-8-prosjacenje",
+ "module": "KsJrm8Prosjacenje",
+ "title": "KS public order law čl. 8 st. 4 tač. b and čl. 8 st. 5 tač. b: inducing someone to beg, by the person induced",
+ "situation": {
+  "name": "Inducing",
+  "doc": "Someone induces another to beg, by whether the person induced is a minor or mentally ill or impaired."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "weak",
+   "kind": "bool",
+   "name": "maloljetna ili duševno bolesna osoba",
+   "evidence": {
+    "article": "čl. 8 st. 5 tač. b",
+    "quote": "maloljetno lice ili duševno bolesno lice ili lice zaostalog duševnog razvoja"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "BegRange",
+  "doc": "the fine range",
+  "values": [
+   {
+    "ctor": "f400",
+    "label": "od 400,00 do 1.200,00 KM"
+   },
+   {
+    "ctor": "f500",
+    "label": "od 500,00 do 1.500,00"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "everyone who induces another to beg",
+  "evidence": {
+   "article": "čl. 8 st. 4 tač. b",
+   "quote": "ko drugog navodi na prosjačenje"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 8 st. 4 tač. b",
+   "norm": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira#cl-8-4-tb",
+   "given": [],
+   "when": [],
+   "out": "f400",
+   "evidence": "ko drugog navodi na prosjačenje"
+  },
+  {
+   "cite": "čl. 8 st. 5 tač. b",
+   "norm": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira#cl-8-5-tb.2",
+   "given": [
+    [
+     "weak",
+     true,
+     "maloljetno lice ili duševno bolesno lice ili lice zaostalog duševnog razvoja"
+    ]
+   ],
+   "when": [],
+   "out": "f500",
+   "evidence": "ko navodi na prosjačenje maloljetno lice ili duševno bolesno lice ili lice zaostalog duševnog razvoja"
+  }
+ ],
+ "readings": [
+  "The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both.",
+  "Organising begging, the other act of the second item, is left out: the situations are those of one person inducing another."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

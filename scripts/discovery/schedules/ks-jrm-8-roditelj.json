@@ -1,0 +1,99 @@
+{
+ "act_dir": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+ "act": "Zakon o prekršajima protiv javnog reda i mira",
+ "jurisdiction": "canton-sarajevo",
+ "canton_name": "Sarajevo",
+ "rank": "law",
+ "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+ "version": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20, as read in corpus/",
+ "id": "ks-jrm-8-roditelj",
+ "module": "KsJrm8Roditelj",
+ "title": "KS public order law čl. 8 st. 4 tač. f and st. 5 tač. l: the fine of a parent whose child committed an offence, by the age of the child and the hour",
+ "situation": {
+  "name": "ParentFine",
+  "doc": "A parent whose want of supervision led to an offence of their child, by the age of the child in completed years and whether the offence was committed between 23.00 and 06.00."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "dob maloljetnika (navršene godine života)",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 8 st. 5 tač. l",
+    "quote": "maloljetnika, mlađeg od 16 godina"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "night",
+   "kind": "bool",
+   "name": "prekršaj učinjen od 23,00 do 06,00 sati",
+   "evidence": {
+    "article": "čl. 8 st. 5 tač. l",
+    "quote": "u periodu od 23,00 do 06,00 sati"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "ParentRange",
+  "doc": "the fine range",
+  "values": [
+   {
+    "ctor": "f400",
+    "label": "od 400,00 do 1.200,00 KM"
+   },
+   {
+    "ctor": "f500",
+    "label": "od 500,00 do 1.500,00"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every offence of a minor that follows from want of supervision",
+  "evidence": {
+   "article": "čl. 8 st. 4 tač. f",
+   "quote": "roditelj, usvojilac, odnosno staralac maloljetnika koji je učinio prekršaj protiv javnog reda i mira propisan ovim zakonom"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 8 st. 4 tač. f",
+   "norm": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira#cl-8-4-tf",
+   "given": [],
+   "when": [],
+   "out": "f400",
+   "evidence": "roditelj, usvojilac, odnosno staralac maloljetnika koji je učinio prekršaj protiv javnog reda i mira propisan ovim zakonom"
+  },
+  {
+   "cite": "čl. 8 st. 5 tač. l",
+   "norm": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira#cl-8-5-tl",
+   "given": [
+    [
+     "night",
+     true,
+     "u periodu od 23,00 do 06,00 sati"
+    ]
+   ],
+   "when": [
+    [
+     "lt",
+     "age",
+     16
+    ]
+   ],
+   "out": "f500",
+   "evidence": "roditelj, usvojilac i staralac maloljetnika, mlađeg od 16 godina, koji je u periodu od 23,00 do 06,00 sati učinio prekršaj protiv javnog reda i mira propisan ovim zakonom"
+  }
+ ],
+ "readings": [
+  "The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both.",
+  "The hours are a yes/no feature (inside or outside the printed hours), not a threshold: clock times are no count the grid takes.",
+  "The situations are those of minors."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

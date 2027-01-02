@@ -1,0 +1,593 @@
+{
+ "issue": "MH-2844",
+ "kind": "sweep",
+ "title": "Finite cases and thresholds in the rest of the public order laws of the ten cantons",
+ "date": "2027-01-01",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "2760355a25eaf2e42f6eed1d55bf5a50adbf23bfa4aaf8d56bfdc10081d49e26",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+   "fingerprint": "2c681bbb0cca68d77e9a2b16bf3ad594595f19fe1705e99e208ce3255a494711",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "7dc833e59ac5c8db8e096fb04bd36925aa521dfdb5cbdb126598269f290ae210",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "dd91cdf140911a872d534f6ebc6a5f8e71962c57ec4534694627ef97525baf2f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+   "fingerprint": "4f69a58ae3460a6f4afb8ea42b1df48180b2ea0064fe59e1344153c57dd9e28e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+   "fingerprint": "a453d51d7c2b45e32adbd290b498659398ab5859ca5ce922314e4765057a436b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "732831a008763af2475232589d793a933e81df2fe0d3c25fbf89849f5ce15852",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "97a961ed27d241858e4a05c952274907052693f5ea30d68c89a1e57bd5cff237",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+   "fingerprint": "dc9da7ef24ba4c62b8955fd678dc286d621a99bc2f2dceba5be254f06ca913d1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "7f509a668eb65bf587b922292d1fe35d50bce6300ae2e24d610b0c52ef96332a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK čl. 3, 7 st. 1 tač. 1, 21, 31, čl. 12",
+     "TK čl. 2, 3 st. 1 tač. 1, 22, čl. 7",
+     "HNK čl. 11 st. 3"
+    ],
+    "note": "Found while the rest was read: the balcony in two more cantons, and the ban after the breach of a ban against the federal misdemeanour law.",
+    "evidence": [
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "findings": [
+     "BIH-4056",
+     "BIH-4057",
+     "BIH-4058",
+     "BIH-4060"
+    ],
+    "related": [
+     "BIH-2900",
+     "BIH-2960",
+     "BIH-2963",
+     "BIH-2964",
+     "BIH-2968",
+     "BIH-2969"
+    ],
+    "acts": [
+     "canton-unsko-sanski/zakon-o-javnom-redu-i-miru",
+     "canton-tuzlanski/zakon-o-javnom-redu-i-miru",
+     "canton-hercegovacko-neretvanski/zakon-o-javnom-redu-i-miru"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the items on noise, orders and bans, compared with the pairs recorded in the other cantons"
+    ],
+    "note": "Beside the whole readings of MH-1651, 1669, 1674 and 1681, which stay as they are.",
+    "evidence": [
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "acts": [
+     "canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+     "canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru",
+     "canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+     "canton-srednjobosanski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+     "canton-zapadnohercegovacki/zakon-o-javnom-redu-i-miru",
+     "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+     "canton-10/zakon-o-javnom-redu-i-miru"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "K10 čl. 33 st. 2, 3, 5"
+    ],
+    "note": "Kind of order, epidemic, group or mask as yes/no features. St. 3 and st. 5 collide, neither narrower; st. 2 yields to st. 5.",
+    "evidence": [
+     "scripts/discovery/schedules/k10-jrm-33.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-javnom-redu-i-miru"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only k10-jrm-33"
+    ],
+    "findings": [
+     "BIH-4059"
+    ],
+    "related": [
+     "BIH-2799",
+     "BIH-2800"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "K10 čl. 8 st. 1, 4, 6"
+    ],
+    "note": "Noise in a flat by the hour and by a group: each rule is narrower than the one before; no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/k10-jrm-8.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-javnom-redu-i-miru"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only k10-jrm-8"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 14 st. 2, 3"
+    ],
+    "note": "Ban: may, or must after an earlier punishment. Settled; no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/usk-jrm-14.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "acts": [
+     "canton-unsko-sanski/zakon-o-javnom-redu-i-miru"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only usk-jrm-14"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK čl. 9 st. 2, 3",
+     "BPK čl. 7 st. 4 tač. c, st. 5 tač. b"
+    ],
+    "note": "Ban after an earlier punishment; inducing to beg by the person induced. Settled; no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/bpk-jrm-9.json",
+     "scripts/discovery/schedules/bpk-jrm-7-prosjacenje.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bpk-jrm-9 bpk-jrm-7-prosjacenje"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS čl. 10 st. 2, 3",
+     "KS čl. 8 st. 4 tač. b, st. 5 tač. b"
+    ],
+    "note": "The same two questions. Settled; no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/ks-jrm-10.json",
+     "scripts/discovery/schedules/ks-jrm-8-prosjacenje.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only ks-jrm-10 ks-jrm-8-prosjacenje"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP čl. 8 st. 4 tač. b, st. 5 tač. b"
+    ],
+    "note": "Inducing to beg by the person induced. Settled; no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/zp-jrm-8-prosjacenje.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "acts": [
+     "canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zp-jrm-8-prosjacenje"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH čl. 21 st. 1, 2"
+    ],
+    "note": "Ban after an earlier punishment. Settled; no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/zzh-jrm-21.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-javnom-redu-i-miru"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zzh-jrm-21"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK čl. 11 st. 1, 2, 3"
+    ],
+    "note": "Ban after a repeated offence or the breach of a ban. Settled; no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/hnk-jrm-11.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-javnom-redu-i-miru"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only hnk-jrm-11"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK čl. 1–20 (the rest)",
+     "ŽP čl. 1–16 (the rest)",
+     "TK čl. 1–16 (the rest)",
+     "ZDK čl. 1–13 (the rest)",
+     "BPK čl. 1–15 (the rest)",
+     "SBK čl. 1–20 (the rest)",
+     "HNK čl. 1–19 (the rest)",
+     "ŽZH čl. 1–28 (the rest)",
+     "KS čl. 1–16 (the rest)",
+     "K10 čl. 1–49 (the rest)"
+    ],
+    "note": "The other closed lists: the item and its fine stand in two articles (USK, TK, ZDK, SBK: every item in exactly one fine rule, by script), lists of items for legal persons, group and mask forms. Pairs on the balcony turn on facts. Articles without a closed list that sorts cases (definitions, powers, seizure, final provisions) have no material. Not searched by the tool; each article read by hand, reasons in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-1651",
+     "MH-1669",
+     "MH-1674",
+     "MH-1681"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP čl. 8 st. 4 tač. e, st. 5 tač. k"
+    ],
+    "note": "Parent's fine by the child's age and the hour. Settled; no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/zp-jrm-8-roditelj.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "acts": [
+     "canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zp-jrm-8-roditelj"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK čl. 7 st. 4 tač. g, st. 5 tač. k"
+    ],
+    "note": "The same. Settled; no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/bpk-jrm-7-roditelj.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bpk-jrm-7-roditelj"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS čl. 8 st. 2 tač. f, st. 3 tač. l",
+     "KS čl. 8 st. 4 tač. f, st. 5 tač. l"
+    ],
+    "note": "A child out at night (under 16, 16 to 18): no overlap, no gap. A child's offence by age and hour: settled; no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/ks-jrm-8-nadzor.json",
+     "scripts/discovery/schedules/ks-jrm-8-roditelj.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only ks-jrm-8-nadzor ks-jrm-8-roditelj"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK čl. 1–20 (the rest)",
+     "ŽP čl. 1–16 (the rest)",
+     "TK čl. 1–16 (the rest)",
+     "ZDK čl. 1–13 (the rest)",
+     "BPK čl. 1–15 (the rest)",
+     "SBK čl. 1–20 (the rest)",
+     "HNK čl. 1–19 (the rest)",
+     "ŽZH čl. 1–28 (the rest)",
+     "KS čl. 1–16 (the rest)",
+     "K10 čl. 1–49 (the rest)"
+    ],
+    "note": "Ages whose fines stand in another article (USK čl. 7 tač. 35, 36) or whose first number has no unit word (HNK čl. 2 st. 3, 4); two seasons and clock hours (ZDK čl. 3 tač. 26 and the hours of rest); ranges of fines, lengths of bans and deadlines, which are outcomes and not conditions. The fine ranges of K10 (6/23) and of the law of 2007 that MH-2059 compared by reading belong to two laws, and a schedule takes one; BIH-2989 rests on them. Not searched by the tool; read by hand: no overlap and no hole. Articles without numbers have no material.",
+    "evidence": [
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-1651",
+     "MH-1669",
+     "MH-1674",
+     "MH-1681",
+     "MH-2059"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 1–20",
+     "ŽP čl. 1–16",
+     "TK čl. 1–16",
+     "ZDK čl. 1–13",
+     "BPK čl. 1–15",
+     "SBK čl. 1–20",
+     "HNK čl. 1–19",
+     "ŽZH čl. 1–28",
+     "KS čl. 1–16",
+     "K10 čl. 1–49"
+    ],
+    "note": "Conditions and references looked at again while the rest was read, beside the whole readings of the four earlier issues: every fine rule names items that exist (by script for USK, TK, ZDK, SBK).",
+    "evidence": [
+     "documentation/leads/mh-1651-public-order.md",
+     "documentation/leads/mh-1669-public-order-zp-zzh.md",
+     "documentation/leads/mh-1674-public-order-ks-bpk.md",
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md",
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 1–20",
+     "ŽP čl. 1–16",
+     "TK čl. 1–16",
+     "ZDK čl. 1–13",
+     "BPK čl. 1–15",
+     "SBK čl. 1–20",
+     "HNK čl. 1–19",
+     "ŽZH čl. 1–28",
+     "KS čl. 1–16",
+     "K10 čl. 1–49"
+    ],
+    "note": "The duties with time limits were read again; nothing beside what the four earlier records say.",
+    "evidence": [
+     "documentation/leads/mh-1651-public-order.md",
+     "documentation/leads/mh-1669-public-order-zp-zzh.md",
+     "documentation/leads/mh-1674-public-order-ks-bpk.md",
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md",
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 2, 3, 6",
+     "ŽP čl. 4, 5, 14",
+     "TK čl. 2",
+     "ZDK čl. 2, 3a",
+     "BPK čl. 3, 4, 13",
+     "SBK čl. 3, 4",
+     "HNK čl. 3, 17",
+     "ŽZH čl. 2",
+     "KS čl. 4, 5, 14",
+     "K10 čl. 2"
+    ],
+    "note": "Run again: 62 definitions, no term defined twice in one act, four circles, all words inside their own list (oružje in ŽP, BPK and KS; službeno lice in HNK), judged harmless in the earlier readings. TK has none the script finds; read by hand.",
+    "evidence": [
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-javnom-redu-i-miru",
+     "python3 scripts/corpus/definitions.py corpus/canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-javnom-redu-i-miru",
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru",
+     "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+     "python3 scripts/corpus/definitions.py corpus/canton-hercegovacko-neretvanski/zakon-o-javnom-redu-i-miru",
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-javnom-redu-i-miru",
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-javnom-redu-i-miru"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 1–20 (all)",
+     "ŽP čl. 1–16 (all)",
+     "TK čl. 1–16 (all)",
+     "ZDK čl. 1–13 (all)",
+     "BPK čl. 1–15 (all)",
+     "SBK čl. 1–20 (all)",
+     "HNK čl. 1–19 (all)",
+     "ŽZH čl. 1–28 (all)",
+     "KS čl. 1–16 (all)",
+     "K10 čl. 1–49 (all)"
+    ],
+    "note": "The earlier readings covered every article but ZDK čl. 1, KS čl. 6 st. 3, 7, 8 and SBK čl. 5; MH-1999, MH-2042 and MH-2058 settled these three (another law, a residual rule, a commission). The age bands and seasons were read again for holes: none. Table in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-1651-public-order.md",
+     "documentation/leads/mh-1669-public-order-zp-zzh.md",
+     "documentation/leads/mh-1674-public-order-ks-bpk.md",
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md",
+     "documentation/leads/mh-1999-public-gatherings.md",
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-1651",
+     "MH-1669",
+     "MH-1674",
+     "MH-1681",
+     "MH-1999"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 17, 19, 20",
+     "ŽP čl. 13, 15, 16",
+     "TK čl. 15, 16",
+     "ZDK čl. 13",
+     "BPK čl. 12, 14, 15",
+     "SBK čl. 19, 20",
+     "HNK čl. 18, 19",
+     "ŽZH čl. 26–28",
+     "KS čl. 13, 15, 16",
+     "K10 čl. 47–49"
+    ],
+    "note": "One set of dates each, as the four earlier records say; the new pairs stand in one version each. HNK čl. 11 is of 2009 and ZP of 2014: both govern today.",
+    "evidence": [
+     "documentation/leads/mh-1651-public-order.md",
+     "documentation/leads/mh-1669-public-order-zp-zzh.md",
+     "documentation/leads/mh-1674-public-order-ks-bpk.md",
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md",
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK čl. 1–20",
+     "ŽP čl. 1–16",
+     "TK čl. 1–16",
+     "ZDK čl. 1–13",
+     "BPK čl. 1–15",
+     "SBK čl. 1–20",
+     "HNK čl. 1–19",
+     "ŽZH čl. 1–28",
+     "KS čl. 1–16",
+     "K10 čl. 1–49"
+    ],
+    "note": "No duties on parts of one whole (quotas, shares, composition).",
+    "evidence": [
+     "documentation/leads/mh-2844-finite-cases-public-order.md"
+    ]
+   }
+  ]
+ }
+}

@@ -3268,6 +3268,197 @@
       "known": []
     },
     {
+      "id": "bpk-jrm-7-prosjacenje",
+      "title": "BPK public order law čl. 7 st. 4 tač. c and čl. 7 st. 5 tač. b: inducing someone to beg, by the person induced",
+      "module": "BihLaw.Discovery.BpkJrm7Prosjacenje",
+      "rules": 2,
+      "features": [
+        {
+          "field": "weak",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 7 st. 5 tač. b"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 7 st. 4 tač. c",
+                "čl. 7 st. 5 tač. b"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "weak": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 7 st. 5 tač. b",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "weak": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bpk-jrm-7-roditelj",
+      "title": "BPK public order law čl. 7 st. 4 tač. g and st. 5 tač. k: the fine of a parent whose child committed an offence, by the age of the child and the hour",
+      "module": "BihLaw.Discovery.BpkJrm7Roditelj",
+      "rules": 2,
+      "features": [
+        {
+          "field": "night",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 7 st. 5 tač. k"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 7 st. 4 tač. g",
+                "čl. 7 st. 5 tač. k"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "night": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 7 st. 5 tač. k",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "night": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bpk-jrm-9",
+      "title": "BPK public order law čl. 9 st. 2 and 3: a ban on the activity, by an earlier punishment within two years",
+      "module": "BihLaw.Discovery.BpkJrm9",
+      "rules": 2,
+      "features": [
+        {
+          "field": "again",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 9 st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 9 st. 2",
+                "čl. 9 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "again": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 9 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "again": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": [
+                {
+                  "id": "BIH-2911",
+                  "status": "certified",
+                  "kind": "permission_conflict",
+                  "scope": "cross_jurisdiction"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bpk-kup-22",
       "title": "BPK police collective agreement 2/26 čl. 22 st. 1 tač. e–l: the increase of a police officer's annual leave by years of service",
       "module": "BihLaw.Discovery.BpkKup22",
@@ -26498,6 +26689,105 @@
       "known": []
     },
     {
+      "id": "hnk-jrm-11",
+      "title": "HNK public order law čl. 11 st. 1 to 3: a ban on the activity, by a repeated offence and by the breach of an earlier ban",
+      "module": "BihLaw.Discovery.HnkJrm11",
+      "rules": 3,
+      "features": [
+        {
+          "field": "again",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 11 st. 2"
+        },
+        {
+          "field": "broke",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 11 st. 3"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 11 st. 1",
+                "čl. 11 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "again": false,
+                  "broke": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 11 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "again": false,
+                  "broke": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 11 st. 1",
+                "čl. 11 st. 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "again": true,
+                  "broke": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 11 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "again": false,
+                  "broke": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "hnk-os-62",
       "title": "HNK Zakon o osnovnom odgoju i obrazovanju čl. 62 st. 1 and čl. 65 st. 1: moving up with a failing grade or the make-up exam, by the grade band and the number of failed subjects",
       "module": "BihLaw.Discovery.HnkOs62",
@@ -27198,6 +27488,280 @@
           ],
           "unreachable": [],
           "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "k10-jrm-33",
+      "title": "Kanton 10 public order law čl. 33 st. 2, 3 and 5: the fine for breaking an order of an authority, by the kind of order and by a group or mask",
+      "module": "BihLaw.Discovery.K10Jrm33",
+      "rules": 3,
+      "features": [
+        {
+          "field": "place",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 33 st. 2"
+        },
+        {
+          "field": "epidemic",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 33 st. 3"
+        },
+        {
+          "field": "group",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 33 st. 5"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 33 st. 2",
+                "čl. 33 st. 5"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "place": true,
+                  "epidemic": false,
+                  "group": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 33 st. 5",
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "place": true,
+                  "epidemic": false,
+                  "group": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4059",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 33 st. 3",
+                "čl. 33 st. 5"
+              ],
+              "witness": {
+                "assignment": 7,
+                "features": {
+                  "place": true,
+                  "epidemic": true,
+                  "group": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "place": false,
+                  "epidemic": true,
+                  "group": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 5,
+                "features": {
+                  "place": true,
+                  "epidemic": false,
+                  "group": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4059",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "k10-jrm-8",
+      "title": "Kanton 10 public order law čl. 8 st. 1, 4 and 6: the fine for noise in a flat, by the hour and by a group or mask",
+      "module": "BihLaw.Discovery.K10Jrm8",
+      "rules": 3,
+      "features": [
+        {
+          "field": "rest",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 8 st. 4"
+        },
+        {
+          "field": "group",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 8 st. 6"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 8 st. 2",
+          "status": "unsupported",
+          "why": "the meeting with st. 3 and with st. 1 turns on facts and definitions; recorded as BIH-2967, 2968 and 2969"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 8 st. 1",
+                "čl. 8 st. 4"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "rest": true,
+                  "group": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 8 st. 4",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "rest": false,
+                  "group": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2969",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 8 st. 1",
+                "čl. 8 st. 6"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "rest": true,
+                  "group": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 8 st. 6",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "rest": false,
+                  "group": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 8 st. 4",
+                "čl. 8 st. 6"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "rest": true,
+                  "group": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 8 st. 6",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "rest": true,
+                  "group": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
         }
       ],
       "removed_by_exceptions": [],
@@ -28908,6 +29472,220 @@
           "verdict_without": "genuine"
         }
       ],
+      "known": []
+    },
+    {
+      "id": "ks-jrm-10",
+      "title": "KS public order law čl. 10 st. 2 and 3: a ban on the activity, by an earlier punishment within two years",
+      "module": "BihLaw.Discovery.KsJrm10",
+      "rules": 2,
+      "features": [
+        {
+          "field": "again",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 10 st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 10 st. 2",
+                "čl. 10 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "again": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 10 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "again": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": [
+                {
+                  "id": "BIH-2910",
+                  "status": "certified",
+                  "kind": "permission_conflict",
+                  "scope": "cross_jurisdiction"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "ks-jrm-8-nadzor",
+      "title": "KS public order law čl. 8 st. 2 tač. f and st. 3 tač. l: the fine of a parent whose child is found outside at night, by the age of the child",
+      "module": "BihLaw.Discovery.KsJrm8Nadzor",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "ks-jrm-8-prosjacenje",
+      "title": "KS public order law čl. 8 st. 4 tač. b and čl. 8 st. 5 tač. b: inducing someone to beg, by the person induced",
+      "module": "BihLaw.Discovery.KsJrm8Prosjacenje",
+      "rules": 2,
+      "features": [
+        {
+          "field": "weak",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 8 st. 5 tač. b"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 8 st. 4 tač. b",
+                "čl. 8 st. 5 tač. b"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "weak": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 8 st. 5 tač. b",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "weak": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "ks-jrm-8-roditelj",
+      "title": "KS public order law čl. 8 st. 4 tač. f and st. 5 tač. l: the fine of a parent whose child committed an offence, by the age of the child and the hour",
+      "module": "BihLaw.Discovery.KsJrm8Roditelj",
+      "rules": 2,
+      "features": [
+        {
+          "field": "night",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 8 st. 5 tač. l"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 8 st. 4 tač. f",
+                "čl. 8 st. 5 tač. l"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "night": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 8 st. 5 tač. l",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "night": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
       "known": []
     },
     {
@@ -44848,6 +45626,66 @@
       "known": []
     },
     {
+      "id": "usk-jrm-14",
+      "title": "USK public order law čl. 14 st. 2 and 3: a ban on the activity, by an earlier punishment within two years",
+      "module": "BihLaw.Discovery.UskJrm14",
+      "rules": 2,
+      "features": [
+        {
+          "field": "again",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 14 st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 14 st. 2",
+                "čl. 14 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "again": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 14 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "again": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "usk-kup-16",
       "title": "USK collective agreement for the police čl. 16 st. 2: working days of annual leave by completed years of insurance",
       "module": "BihLaw.Discovery.UskKup16",
@@ -48975,6 +49813,137 @@
       "known": []
     },
     {
+      "id": "zp-jrm-8-prosjacenje",
+      "title": "ŽP public order law čl. 8 st. 4 tač. b and čl. 8 st. 5 tač. b: inducing someone to beg, by the person induced",
+      "module": "BihLaw.Discovery.ZpJrm8Prosjacenje",
+      "rules": 2,
+      "features": [
+        {
+          "field": "weak",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 8 st. 5 tač. b"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 8 st. 4 tač. b",
+                "čl. 8 st. 5 tač. b"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "weak": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 8 st. 5 tač. b",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "weak": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "zp-jrm-8-roditelj",
+      "title": "ŽP public order law čl. 8 st. 4 tač. e and st. 5 tač. k: the fine of a parent whose child committed an offence, by the age of the child and the hour",
+      "module": "BihLaw.Discovery.ZpJrm8Roditelj",
+      "rules": 2,
+      "features": [
+        {
+          "field": "night",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 8 st. 5 tač. k"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 8 st. 4 tač. e",
+                "čl. 8 st. 5 tač. k"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "night": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 8 st. 5 tač. k",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "night": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": [
+                {
+                  "id": "BIH-2891",
+                  "status": "certified",
+                  "kind": "duty_conflict",
+                  "scope": "cross_jurisdiction"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zp-kup-23",
       "title": "Županija Posavska collective agreement for the police (7/25) čl. 23 st. 1: the increase of annual leave by years of work experience",
       "module": "BihLaw.Discovery.ZpKup23",
@@ -50519,6 +51488,73 @@
           "verdict_without": "settled"
         }
       ],
+      "known": []
+    },
+    {
+      "id": "zzh-jrm-21",
+      "title": "ŽZH public order law čl. 21 st. 1 and 2: a ban on the activity, by an earlier punishment within two years",
+      "module": "BihLaw.Discovery.ZzhJrm21",
+      "rules": 2,
+      "features": [
+        {
+          "field": "again",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 21 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 21 st. 1",
+                "čl. 21 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "again": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 21 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "again": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": [
+                {
+                  "id": "BIH-2893",
+                  "status": "certified",
+                  "kind": "permission_conflict",
+                  "scope": "cross_jurisdiction"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
       "known": []
     },
     {

@@ -1,0 +1,109 @@
+{
+ "act_dir": "canton-hercegovacko-neretvanski/zakon-o-javnom-redu-i-miru",
+ "act": "Zakon o javnom redu i miru",
+ "jurisdiction": "canton-hercegovacko-neretvanski",
+ "canton_name": "Hercegovačko-neretvanski",
+ "rank": "law",
+ "gazette": "Službene novine Hercegovačko-neretvanskog kantona 9/09",
+ "version": "Službene novine Hercegovačko-neretvanskog kantona 9/09, as read in corpus/",
+ "id": "hnk-jrm-11",
+ "module": "HnkJrm11",
+ "title": "HNK public order law čl. 11 st. 1 to 3: a ban on the activity, by a repeated offence and by the breach of an earlier ban",
+ "situation": {
+  "name": "Ban",
+  "doc": "The owner of a shop is judged for an offence of čl. 11 st. 1, by whether it is a repetition within a year and whether the owner acted against an earlier ban."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "again",
+   "kind": "bool",
+   "name": "ponovljen prekršaj u roku od godine",
+   "evidence": {
+    "article": "čl. 11 st. 2",
+    "quote": "U slučaju ponovljenog prekršaja"
+   }
+  },
+  {
+   "field": "broke",
+   "kind": "bool",
+   "name": "postupanje suprotno izrečenoj zabrani",
+   "evidence": {
+    "article": "čl. 11 st. 3",
+    "quote": "postupi suprotno izrečenoj zaštitnoj mjeri"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "BanRule",
+  "doc": "whether the ban is left to the court or ordered",
+  "values": [
+   {
+    "ctor": "may",
+    "label": "može se izreći"
+   },
+   {
+    "ctor": "must",
+    "label": "obavezno će se izreći",
+    "spellings": [
+     "Ista mjera će se izreći"
+    ]
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every offence of st. 1 by the owner of a shop",
+  "evidence": {
+   "article": "čl. 11 st. 1",
+   "quote": "(1) Za prekršaje iz člana 5. stav (4) tačka d), g) i h); člana 7. i člana 8. ovog Zakona, privrednom društvu, drugom pravnom licu i posjedniku radnje može se izreći i zaštitna mjera zabrane obavljanja djelatnosti u trajanju do 6 (šest) mjeseci."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 11 st. 1",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-javnom-redu-i-miru#cl-11-1",
+   "given": [],
+   "when": [],
+   "out": "may",
+   "evidence": "(1) Za prekršaje iz člana 5. stav (4) tačka d), g) i h); člana 7. i člana 8. ovog Zakona, privrednom društvu, drugom pravnom licu i posjedniku radnje može se izreći i zaštitna mjera zabrane obavljanja djelatnosti u trajanju do 6 (šest) mjeseci."
+  },
+  {
+   "cite": "čl. 11 st. 2",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-javnom-redu-i-miru#cl-11-2",
+   "given": [
+    [
+     "again",
+     true,
+     "U slučaju ponovljenog prekršaja iz stava (1), u roku od 1 godine"
+    ]
+   ],
+   "when": [],
+   "out": "must",
+   "evidence": "(2) U slučaju ponovljenog prekršaja iz stava (1), u roku od 1 godine, odgovornom licu ili posjedniku radnje, obavezno će se izreći zaštitna mjera zabrane obavljanja djelatnosti od 3 (tri) mjeseca do 6 (šest) mjeseci."
+  },
+  {
+   "cite": "čl. 11 st. 3",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-javnom-redu-i-miru#cl-11-3",
+   "given": [
+    [
+     "broke",
+     true,
+     "postupi suprotno izrečenoj zaštitnoj mjeri"
+    ]
+   ],
+   "when": [],
+   "out": "must",
+   "evidence": "(3) Ista mjera će se izreći i ako lice iz stava (1) ovog člana postupi suprotno izrečenoj zaštitnoj mjeri."
+  }
+ ],
+ "readings": [
+  "The outcome is whether the ban may or must be imposed.",
+  "Only the owner of a shop is in all three paragraphs; companies are left out of st. 2 and the responsible person out of st. 1 and 3.",
+  "St. 3 is taken where the breach comes together with an offence of st. 1; a breach alone falls under st. 3 only."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

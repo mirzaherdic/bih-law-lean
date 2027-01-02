@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4059",
+  "title": "Group that stays together in a park closed by an epidemic order: at most 600 KM each for breaking a measure against infectious diseases (Kanton 10 Zakon o javnom redu i miru čl. 33 st. 3) vs at least 800 KM each for breaking, in a group, an order that bars people from a place (čl. 33 st. 5 with st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+      "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+      "article": "čl. 33 st. 3",
+      "quote": "Tko ne postupi po naredbi, odluci ili rješenju nadležnog tijela u svezi sa propisanim mjerama zaštite stanovništva od zaraznih bolesti kaznit će se novčanom kaznom u iznosu od 400,00 KM do 600,00 KM."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+      "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+      "article": "čl. 33 st. 5",
+      "quote": "Tko prekršaj iz stavka (2) ovog članka počini u sastavu grupe ili se počinitelj uporabom maske ili drugog predmeta maskirao radi prikrivanja identiteta, kaznit će se novčanom kaznom u iznosu od 800,00 do 1.200,00 KM."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+      "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+      "article": "čl. 33 st. 2",
+      "quote": "Tko ne postupi po naredbi ili rješenju nadležnog tijela u svezi sa ograničenjem ili zabranom kretanja ili zadržavanja osoba na određenim javnim mjestima ili područjima, ili tko se ne udalji iz skupine koju je ovlaštena službena osoba upozorila da se raziđe, kaznit će se novčanom kaznom u iznosu od 400,00 KM do 600,00 KM."
+    }
+  ],
+  "explanation": "Who: people who break an order of the authorities together. Witness: the crisis staff closes the city park because of an epidemic, and four friends meet and stay there. Three or more people who commit an offence together are a group (čl. 2 tač. l), so st. 5 asks for at least 800 KM each; st. 3 punishes the breach of the same epidemic order with at most 600 KM and has no group form. No amount satisfies both. Neither paragraph is narrower: st. 3 also covers orders that bar nobody from a place (masks, distance) and a person alone, st. 5 also orders made for other reasons, so lex specialis does not decide. One act, so lex posterior is not used. Main objection: two misdemeanours, each with its own fine (FBiH Zakon o prekršajima čl. 24), and then nothing collides. The conflict rests on reading the breach of one order as one misdemeanour described twice (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act'). Second objection: st. 3 may be meant to take every epidemic order out of st. 2, and with it out of st. 5; the text does not say so, and st. 8 names the orders of both paragraphs side by side. Without a group or a mask nothing collides, since st. 2 and 3 have the same range. Mitigation (čl. 19) could lower a minimum, so the witnesses have no mitigating circumstances. Found by the Lean search (schedule k10-jrm-33). Shape of BIH-2799 and BIH-2800, proved in MH-2848 on the same reading. Found in MH-2844 (documentation/leads/mh-2844-finite-cases-public-order.md).",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-2844",
+  "found_at": "2027-01-01"
+}

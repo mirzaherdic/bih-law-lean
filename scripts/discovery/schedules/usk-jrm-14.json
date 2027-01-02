@@ -1,0 +1,83 @@
+{
+ "act_dir": "canton-unsko-sanski/zakon-o-javnom-redu-i-miru",
+ "act": "Zakon o javnom redu i miru",
+ "jurisdiction": "canton-unsko-sanski",
+ "canton_name": "Unsko-sanski",
+ "rank": "law",
+ "gazette": "Službeni glasnik Unsko-sanskog kantona 15/10",
+ "version": "Službeni glasnik Unsko-sanskog kantona 15/10, as read in corpus/",
+ "id": "usk-jrm-14",
+ "module": "UskJrm14",
+ "title": "USK public order law čl. 14 st. 2 and 3: a ban on the activity, by an earlier punishment within two years",
+ "situation": {
+  "name": "Ban",
+  "doc": "A person running a business is punished for an offence that both paragraphs list, by whether they were finally punished for one of them in the last two years."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "again",
+   "kind": "bool",
+   "name": "kažnjen u posljednje dvije godine",
+   "evidence": {
+    "article": "čl. 14 st. 3",
+    "quote": "u toku posljednje dvije godine pravosnažno kažnjeni"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "BanRule",
+  "doc": "whether the ban is left to the court or ordered",
+  "values": [
+   {
+    "ctor": "may",
+    "label": "može se izreći"
+   },
+   {
+    "ctor": "must",
+    "label": "obavezno izreći"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every such punishment of a person running a business",
+  "evidence": {
+   "article": "čl. 14 st. 2",
+   "quote": "(2) Privrednom društvu ili drugom pravnom licu, ili licu koje samostalno obavlja djelatnost, odgovornom licu ili licu kome je povjereno vođenje radnje, za prekršaj iz člana 7. stav (1) tačka 12, 16, 17, 19, 20. i 21. i člana 7. stav (2) ovog zakona može se izreći zaštitna mjera zabrane obavljanja djelatnosti u trajanju do šest mjeseci."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 14 st. 2",
+   "norm": "canton-unsko-sanski/zakon-o-javnom-redu-i-miru#cl-14-2",
+   "given": [],
+   "when": [],
+   "out": "may",
+   "evidence": "(2) Privrednom društvu ili drugom pravnom licu, ili licu koje samostalno obavlja djelatnost, odgovornom licu ili licu kome je povjereno vođenje radnje, za prekršaj iz člana 7. stav (1) tačka 12, 16, 17, 19, 20. i 21. i člana 7. stav (2) ovog zakona može se izreći zaštitna mjera zabrane obavljanja djelatnosti u trajanju do šest mjeseci."
+  },
+  {
+   "cite": "čl. 14 st. 3",
+   "norm": "canton-unsko-sanski/zakon-o-javnom-redu-i-miru#cl-14-3",
+   "given": [
+    [
+     "again",
+     true,
+     "u toku posljednje dvije godine pravosnažno kažnjeni"
+    ]
+   ],
+   "when": [],
+   "out": "must",
+   "evidence": "(3) Ako se prilikom izricanja kazni za prekršaje iz člana 7. stav (1) tačka 12, 16, 17, 19, 20. i 21. i člana 7. stav (2) utvrdi da su lica iz stava (2) ovog člana u toku posljednje dvije godine pravosnažno kažnjeni za neki od ovih prekršaja, tom licu će se obavezno izreći zaštitna mjera zabrane obavljanja djelatnosti u trajanju do šest mjeseci."
+  }
+ ],
+ "readings": [
+  "The outcome is whether the ban may or must be imposed. A raw collision is the written rule for repeated offences beside the general one, both of one article.",
+  "The two lists of offences are the same.",
+  "The same ban against čl. 32 of the FBiH misdemeanour law is another legal order: no part of the schedule."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

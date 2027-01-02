@@ -1,0 +1,123 @@
+{
+ "act_dir": "canton-10/zakon-o-javnom-redu-i-miru",
+ "act": "Zakon o javnom redu i miru",
+ "jurisdiction": "canton-10",
+ "canton_name": "10",
+ "rank": "law",
+ "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+ "version": "Narodne novine Hercegbosanske županije 6/23, 7/23, as read in corpus/",
+ "id": "k10-jrm-8",
+ "module": "K10Jrm8",
+ "title": "Kanton 10 public order law čl. 8 st. 1, 4 and 6: the fine for noise in a flat, by the hour and by a group or mask",
+ "situation": {
+  "name": "FlatNoise",
+  "doc": "Noise in a flat that disturbs the tenants, by whether it falls in the hours of rest (15 to 17, 22 to 06) and whether it is made in a group or masked."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "rest",
+   "kind": "bool",
+   "name": "vrijeme od 15 do 17 i od 22 do 06 sati",
+   "evidence": {
+    "article": "čl. 8 st. 4",
+    "quote": "u vremenu od 15.00 do 17.00 i od 22.00 do 06.00 sati"
+   }
+  },
+  {
+   "field": "group",
+   "kind": "bool",
+   "name": "grupa ili maska",
+   "evidence": {
+    "article": "čl. 8 st. 6",
+    "quote": "u sastavu grupe ili se počinitelj uporabom maske ili drugog predmeta maskirao radi prikrivanja identiteta"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "NoiseRange",
+  "doc": "the fine range",
+  "values": [
+   {
+    "ctor": "f100",
+    "label": "od 100,00 KM do 300,00 KM"
+   },
+   {
+    "ctor": "f200",
+    "label": "od 200,00 KM do 400,00 KM"
+   },
+   {
+    "ctor": "f400",
+    "label": "od 400,00 do 800,00 KM"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every noise of st. 1",
+  "evidence": {
+   "article": "čl. 8 st. 1",
+   "quote": "Tko u stanu ili zajedničkim prostorijama stvara ili izaziva buku"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 8 st. 1",
+   "norm": "canton-10/zakon-o-javnom-redu-i-miru#cl-8-1",
+   "given": [],
+   "when": [],
+   "out": "f100",
+   "evidence": "(1) Tko u stanu ili zajedničkim prostorijama stvara ili izaziva buku galamom, lupanjem ili puštanjem preglasne glazbe ili na drugi način, uslijed čega dolazi do negodovanja i uznemirenja građana ili stanara u stambenoj zgradi, kaznit će se novčanom kaznom od 100,00 KM do 300,00 KM."
+  },
+  {
+   "cite": "čl. 8 st. 4",
+   "norm": "canton-10/zakon-o-javnom-redu-i-miru#cl-8-4",
+   "given": [
+    [
+     "rest",
+     true,
+     "u vremenu od 15.00 do 17.00 i od 22.00 do 06.00 sati"
+    ]
+   ],
+   "when": [],
+   "out": "f200",
+   "evidence": "(4) Tko prekršaj iz stavka (1) ovog članka počini u vremenu od 15.00 do 17.00 i od 22.00 do 06.00 sati, kaznit će se novčanom kaznom od 200,00 KM do 400,00 KM."
+  },
+  {
+   "cite": "čl. 8 st. 6",
+   "norm": "canton-10/zakon-o-javnom-redu-i-miru#cl-8-6",
+   "given": [
+    [
+     "rest",
+     true,
+     "prekršaj iz stavka (4)"
+    ],
+    [
+     "group",
+     true,
+     "u sastavu grupe ili se počinitelj uporabom maske ili drugog predmeta maskirao radi prikrivanja identiteta"
+    ]
+   ],
+   "when": [],
+   "out": "f400",
+   "evidence": "(6) Tko prekršaj iz stavka (4) ovog članka počini u sastavu grupe ili se počinitelj uporabom maske ili drugog predmeta maskirao radi prikrivanja identiteta, kaznit će se novčanom kaznom u iznosu od 400,00 do 800,00 KM."
+  }
+ ],
+ "readings": [
+  "The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both.",
+  "The hours are a yes/no feature (inside or outside the printed hours), not a threshold: clock times are no count the grid takes.",
+  "St. 4 and 6 name the offence of the paragraph before as their own condition, so each is its graver and narrower form.",
+  "St. 6 takes over the hours of st. 4 by reference."
+ ],
+ "outside": [
+  {
+   "article": "čl. 8 st. 2",
+   "quote": "škripom guma ili bukom vozila ili iz vozila",
+   "status": "unsupported",
+   "why": "the meeting with st. 3 and with st. 1 turns on facts and definitions; recorded as BIH-2967, 2968 and 2969"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

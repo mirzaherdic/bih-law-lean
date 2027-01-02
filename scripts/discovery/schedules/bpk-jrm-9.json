@@ -1,0 +1,83 @@
+{
+ "act_dir": "canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+ "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+ "jurisdiction": "canton-bosansko-podrinjski",
+ "canton_name": "Bosansko-podrinjski",
+ "rank": "law",
+ "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+ "version": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14, as read in corpus/",
+ "id": "bpk-jrm-9",
+ "module": "BpkJrm9",
+ "title": "BPK public order law čl. 9 st. 2 and 3: a ban on the activity, by an earlier punishment within two years",
+ "situation": {
+  "name": "Ban",
+  "doc": "A person running a business is punished for an offence that both paragraphs list, by whether they were finally punished for one of them in the last two years."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "again",
+   "kind": "bool",
+   "name": "kažnjen u posljednje dvije godine",
+   "evidence": {
+    "article": "čl. 9 st. 3",
+    "quote": "у току посљедње двије године било кажњено правоснажном одлуком"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "BanRule",
+  "doc": "whether the ban is left to the court or ordered",
+  "values": [
+   {
+    "ctor": "may",
+    "label": "може се изрећи"
+   },
+   {
+    "ctor": "must",
+    "label": "обавезно изрећи"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every such punishment of a person running a business",
+  "evidence": {
+   "article": "čl. 9 st. 2",
+   "quote": "(2) Предузећу или другом правном лицу или имаоцу радње која се бави угоститељском дјелатношћу, њиховом одговорном лицу или лицу коме је повјерено вођење радње, за прекршаје из члана 7. став (3) тачка х), став (4) тачке а) и ц) и члана 8. став (4) овог Закона може се изрећи заштитна мјера забране вршења угоститељске дјелатности у периоду до шест мјесеци."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 9 st. 2",
+   "norm": "canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira#cl-9-2",
+   "given": [],
+   "when": [],
+   "out": "may",
+   "evidence": "(2) Предузећу или другом правном лицу или имаоцу радње која се бави угоститељском дјелатношћу, њиховом одговорном лицу или лицу коме је повјерено вођење радње, за прекршаје из члана 7. став (3) тачка х), став (4) тачке а) и ц) и члана 8. став (4) овог Закона може се изрећи заштитна мјера забране вршења угоститељске дјелатности у периоду до шест мјесеци."
+  },
+  {
+   "cite": "čl. 9 st. 3",
+   "norm": "canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira#cl-9-3",
+   "given": [
+    [
+     "again",
+     true,
+     "у току посљедње двије године било кажњено правоснажном одлуком"
+    ]
+   ],
+   "when": [],
+   "out": "must",
+   "evidence": "(3) Ако се приликом изрицања казни за прекршаје из члана 7. став (3) тачка х), став (4) тачке а) и ц) и члана 8. став (4) овог Закона утврди да је лице из става (2) овог члана у току посљедње двије године било кажњено правоснажном одлуком за неки од прекршаја предвиђен у наведеним члановима, том лицу ће се обавезно изрећи заштитна мјера из става (2) овог члана."
+  }
+ ],
+ "readings": [
+  "The outcome is whether the ban may or must be imposed. A raw collision is the written rule for repeated offences beside the general one, both of one article.",
+  "The two lists of offences are the same.",
+  "The same ban against čl. 32 of the FBiH misdemeanour law is another legal order: no part of the schedule."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

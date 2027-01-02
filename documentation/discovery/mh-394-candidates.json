@@ -2572,6 +2572,164 @@
       }
     },
     {
+      "schedule": "bpk-jrm-7-prosjacenje",
+      "pair": [
+        "čl. 7 st. 4 tač. c",
+        "čl. 7 st. 5 tač. b"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "weak": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkJrm7Prosjacenje",
+        "theorem": "BihLaw.Discovery.BpkJrm7Prosjacenje.settled_c7_4_c_c7_5_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "BPK public order law čl. 7 st. 4 tač. c and čl. 7 st. 5 tač. b: čl. 7 st. 4 tač. c and čl. 7 st. 5 tač. b both apply at  (weak = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+            "article": "čl. 7 st. 4 tač. c",
+            "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+            "quote": "ко другог наводи на просјачење"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+            "article": "čl. 7 st. 5 tač. b",
+            "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+            "quote": "ко наводи на просјачење малољетно лице или душевно болесно лице или лице заосталог душевног развоја"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-jrm-7-prosjacenje: at  (weak = true) both čl. 7 st. 4 tač. c and čl. 7 st. 5 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 7 st. 5 tač. b is strictly narrower): not a candidate. Readings taken as input: The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both. Organising begging, the other act of the second item, is left out: the situations are those of one person inducing another. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-jrm-7-roditelj",
+      "pair": [
+        "čl. 7 st. 4 tač. g",
+        "čl. 7 st. 5 tač. k"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "night": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkJrm7Roditelj",
+        "theorem": "BihLaw.Discovery.BpkJrm7Roditelj.settled_c7_4_g_c7_5_k"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "BPK public order law čl. 7 st. 4 tač. g and st. 5 tač. k: čl. 7 st. 4 tač. g and čl. 7 st. 5 tač. k both apply at dob maloljetnika (navršene godine života) = 0 godina (night = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+            "article": "čl. 7 st. 4 tač. g",
+            "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+            "quote": "родитељ, усвојилац, односно старалац малољетника који у вријеме извршења прекршаја није навршио 16 година живота (млађи малољетник), који је учинио прекршај против јавног реда и мира прописан овим Законом"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+            "article": "čl. 7 st. 5 tač. k",
+            "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+            "quote": "родитељ, усвојилац и старалац малољетника млађег од 16 година, који је у периоду од 23,00 до 06,00 сати учинио прекршај против јавног реда и мира прописан овим Законом"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-jrm-7-roditelj: at dob maloljetnika (navršene godine života) = 0 godina (night = true) both čl. 7 st. 4 tač. g and čl. 7 st. 5 tač. k apply and fix different outcomes. Priority: settled by lex specialis (čl. 7 st. 5 tač. k is strictly narrower): not a candidate. Readings taken as input: The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both. The hours are a yes/no feature (inside or outside the printed hours), not a threshold: clock times are no count the grid takes. The domain is the offences of minors under 16. For a minor of 16 or 17 the law fines no parent: that is silence, and FBiH Zakon o prekršajima čl. 40 st. 7, 8 have the outcome. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-jrm-9",
+      "pair": [
+        "čl. 9 st. 2",
+        "čl. 9 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "again": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkJrm9",
+        "theorem": "BihLaw.Discovery.BpkJrm9.settled_c9_2_c9_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "BPK public order law čl. 9 st. 2 and 3: čl. 9 st. 2 and čl. 9 st. 3 both apply at  (again = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+            "article": "čl. 9 st. 2",
+            "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+            "quote": "(2) Предузећу или другом правном лицу или имаоцу радње која се бави угоститељском дјелатношћу, њиховом одговорном лицу или лицу коме је повјерено вођење радње, за прекршаје из члана 7. став (3) тачка х), став (4) тачке а) и ц) и члана 8. став (4) овог Закона може се изрећи заштитна мјера забране вршења угоститељске дјелатности у периоду до шест мјесеци."
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+            "article": "čl. 9 st. 3",
+            "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+            "quote": "(3) Ако се приликом изрицања казни за прекршаје из члана 7. став (3) тачка х), став (4) тачке а) и ц) и члана 8. став (4) овог Закона утврди да је лице из става (2) овог члана у току посљедње двије године било кажњено правоснажном одлуком за неки од прекршаја предвиђен у наведеним члановима, том лицу ће се обавезно изрећи заштитна мјера из става (2) овог члана."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-jrm-9: at  (again = true) both čl. 9 st. 2 and čl. 9 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 9 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is whether the ban may or must be imposed. A raw collision is the written rule for repeated offences beside the general one, both of one article. The two lists of offences are the same. The same ban against čl. 32 of the FBiH misdemeanour law is another legal order: no part of the schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "bpk-kup-22",
       "pair": [
         "čl. 22 st. 1 tač. e",
@@ -19809,6 +19967,112 @@
       }
     },
     {
+      "schedule": "hnk-jrm-11",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 11 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "again": false,
+          "broke": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkJrm11",
+        "theorem": "BihLaw.Discovery.HnkJrm11.settled_c11_1_c11_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "HNK public order law čl. 11 st. 1 to 3: čl. 11 st. 1 and čl. 11 st. 3 both apply at  (again = false, broke = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 9/09",
+            "article": "čl. 11 st. 1",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_31-asset-639113311140395051.pdf",
+            "quote": "(1) Za prekršaje iz člana 5. stav (4) tačka d), g) i h); člana 7. i člana 8. ovog Zakona, privrednom društvu, drugom pravnom licu i posjedniku radnje može se izreći i zaštitna mjera zabrane obavljanja djelatnosti u trajanju do 6 (šest) mjeseci."
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 9/09",
+            "article": "čl. 11 st. 3",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_31-asset-639113311140395051.pdf",
+            "quote": "(3) Ista mjera će se izreći i ako lice iz stava (1) ovog člana postupi suprotno izrečenoj zaštitnoj mjeri."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-jrm-11: at  (again = false, broke = true) both čl. 11 st. 1 and čl. 11 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 11 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is whether the ban may or must be imposed. Only the owner of a shop is in all three paragraphs; companies are left out of st. 2 and the responsible person out of st. 1 and 3. St. 3 is taken where the breach comes together with an offence of st. 1; a breach alone falls under st. 3 only. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "hnk-jrm-11",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 11 st. 2"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "again": true,
+          "broke": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkJrm11",
+        "theorem": "BihLaw.Discovery.HnkJrm11.settled_c11_1_c11_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "HNK public order law čl. 11 st. 1 to 3: čl. 11 st. 1 and čl. 11 st. 2 both apply at  (again = true, broke = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 9/09",
+            "article": "čl. 11 st. 1",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_31-asset-639113311140395051.pdf",
+            "quote": "(1) Za prekršaje iz člana 5. stav (4) tačka d), g) i h); člana 7. i člana 8. ovog Zakona, privrednom društvu, drugom pravnom licu i posjedniku radnje može se izreći i zaštitna mjera zabrane obavljanja djelatnosti u trajanju do 6 (šest) mjeseci."
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 9/09",
+            "article": "čl. 11 st. 2",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_31-asset-639113311140395051.pdf",
+            "quote": "(2) U slučaju ponovljenog prekršaja iz stava (1), u roku od 1 godine, odgovornom licu ili posjedniku radnje, obavezno će se izreći zaštitna mjera zabrane obavljanja djelatnosti od 3 (tri) mjeseca do 6 (šest) mjeseci."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-jrm-11: at  (again = true, broke = false) both čl. 11 st. 1 and čl. 11 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 11 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is whether the ban may or must be imposed. Only the owner of a shop is in all three paragraphs; companies are left out of st. 2 and the responsible person out of st. 1 and 3. St. 3 is taken where the breach comes together with an offence of st. 1; a breach alone falls under st. 3 only. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "hnk-zg-17",
       "pair": [
         "čl. 17 st. 2",
@@ -20336,6 +20600,294 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zpu-20: at  (podrucje = naselje, posebna = true) both čl. 20 st. 3 and čl. 20 st. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The references 'alineja 5.' and 'alineja 6.' of čl. 20 are counted as čl. 20 counts them: the printed indent 'prostorni planovi općina' of čl. 9 is the end of the indent before it (corpus/notes/canton-hercegovacko-neretvanski.md, meta.json), so alineja 5 is the urban area with the canton's seat and alineja 6 the settlements. The urban area with the canton's seat and the settlements of alineja 6 are kept apart (one enum): the seat is a settlement of urban type too, but čl. 9 gives it an indent of its own, read as the special one against alineja 6. Whether the spatial plan of a special-features area sets the obligation (čl. 20 st. 4) crosses the area: such a plan 'po potrebi, utvrđuje obvezu izrade urbanističkih i detaljnih planova uređenja prostora za uža područja' (čl. 14 st. 3), and a narrower area within it may be a settlement of alineja 6, whose third case is a settlement 'čija je izgradnja predviđena dokumentom prostornog uređenja šireg područja'. The outcomes exclude each other for one plan (Outcomes.exact): each paragraph names the one body that adopts it ('donosi'). st. 4 does not say it is an exception from st. 3, and st. 3 names none; for the detailed plans čl. 21 st. 4 and čl. 22 st. 5 do write the exception ('osim u slučajevim utvrđenim člankom 14.'). Whether st. 4 is meant as the special rule is left to the reader. Not modelled: čl. 21 st. 4 (a regulation plan, another document than the urban plan of the situation type; its exception for the special-features area is written in its own sentence, so nothing collides (read by hand; čl. 22 st. 5 likewise for the urban project)); čl. 20 st. 5 (the budget that pays, which follows the paragraph that applies; another outcome than the adopting body).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-jrm-33",
+      "pair": [
+        "čl. 33 st. 2",
+        "čl. 33 st. 5"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "place": true,
+          "epidemic": false,
+          "group": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Jrm33",
+        "theorem": "BihLaw.Discovery.K10Jrm33.settled_c33_2_c33_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4059",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton 10 public order law čl. 33 st. 2, 3 and 5: čl. 33 st. 2 and čl. 33 st. 5 both apply at  (place = true, epidemic = false, group = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+            "article": "čl. 33 st. 2",
+            "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+            "quote": "(2) Tko ne postupi po naredbi ili rješenju nadležnog tijela u svezi sa ograničenjem ili zabranom kretanja ili zadržavanja osoba na određenim javnim mjestima ili područjima, ili tko se ne udalji iz skupine koju je ovlaštena službena osoba upozorila da se raziđe, kaznit će se novčanom kaznom u iznosu od 400,00 KM do 600,00 KM."
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+            "article": "čl. 33 st. 5",
+            "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+            "quote": "(5) Tko prekršaj iz stavka (2) ovog članka počini u sastavu grupe ili se počinitelj uporabom maske ili drugog predmeta maskirao radi prikrivanja identiteta, kaznit će se novčanom kaznom u iznosu od 800,00 do 1.200,00 KM."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-jrm-33: at  (place = true, epidemic = false, group = true) both čl. 33 st. 2 and čl. 33 st. 5 apply and fix different outcomes. Priority: settled by lex specialis (čl. 33 st. 5 is strictly narrower): not a candidate. Readings taken as input: The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both. One order may both close a place and be a measure against an epidemic. St. 5 takes over the order of st. 2 by reference. St. 3 has no graver form for a group. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-jrm-33",
+      "pair": [
+        "čl. 33 st. 3",
+        "čl. 33 st. 5"
+      ],
+      "witness": {
+        "assignment": 7,
+        "features": {
+          "place": true,
+          "epidemic": true,
+          "group": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Jrm33",
+        "theorem": "BihLaw.Discovery.K10Jrm33.genuine_c33_3_c33_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4059",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton 10 public order law čl. 33 st. 2, 3 and 5: čl. 33 st. 3 and čl. 33 st. 5 both apply at  (place = true, epidemic = true, group = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+            "article": "čl. 33 st. 3",
+            "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+            "quote": "(3) Tko ne postupi po naredbi, odluci ili rješenju nadležnog tijela u svezi sa propisanim mjerama zaštite stanovništva od zaraznih bolesti kaznit će se novčanom kaznom u iznosu od 400,00 KM do 600,00 KM."
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+            "article": "čl. 33 st. 5",
+            "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+            "quote": "(5) Tko prekršaj iz stavka (2) ovog članka počini u sastavu grupe ili se počinitelj uporabom maske ili drugog predmeta maskirao radi prikrivanja identiteta, kaznit će se novčanom kaznom u iznosu od 800,00 do 1.200,00 KM."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-jrm-33: at  (place = true, epidemic = true, group = true) both čl. 33 st. 3 and čl. 33 st. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both. One order may both close a place and be a measure against an epidemic. St. 5 takes over the order of st. 2 by reference. St. 3 has no graver form for a group. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-jrm-8",
+      "pair": [
+        "čl. 8 st. 1",
+        "čl. 8 st. 4"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "rest": true,
+          "group": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Jrm8",
+        "theorem": "BihLaw.Discovery.K10Jrm8.settled_c8_1_c8_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2969",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton 10 public order law čl. 8 st. 1, 4 and 6: čl. 8 st. 1 and čl. 8 st. 4 both apply at  (rest = true, group = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+            "article": "čl. 8 st. 1",
+            "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+            "quote": "(1) Tko u stanu ili zajedničkim prostorijama stvara ili izaziva buku galamom, lupanjem ili puštanjem preglasne glazbe ili na drugi način, uslijed čega dolazi do negodovanja i uznemirenja građana ili stanara u stambenoj zgradi, kaznit će se novčanom kaznom od 100,00 KM do 300,00 KM."
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+            "article": "čl. 8 st. 4",
+            "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+            "quote": "(4) Tko prekršaj iz stavka (1) ovog članka počini u vremenu od 15.00 do 17.00 i od 22.00 do 06.00 sati, kaznit će se novčanom kaznom od 200,00 KM do 400,00 KM."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-jrm-8: at  (rest = true, group = false) both čl. 8 st. 1 and čl. 8 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 8 st. 4 is strictly narrower): not a candidate. Readings taken as input: The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both. The hours are a yes/no feature (inside or outside the printed hours), not a threshold: clock times are no count the grid takes. St. 4 and 6 name the offence of the paragraph before as their own condition, so each is its graver and narrower form. St. 6 takes over the hours of st. 4 by reference. Not modelled: čl. 8 st. 2 (the meeting with st. 3 and with st. 1 turns on facts and definitions; recorded as BIH-2967, 2968 and 2969).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-jrm-8",
+      "pair": [
+        "čl. 8 st. 1",
+        "čl. 8 st. 6"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "rest": true,
+          "group": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Jrm8",
+        "theorem": "BihLaw.Discovery.K10Jrm8.settled_c8_1_c8_6"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton 10 public order law čl. 8 st. 1, 4 and 6: čl. 8 st. 1 and čl. 8 st. 6 both apply at  (rest = true, group = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+            "article": "čl. 8 st. 1",
+            "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+            "quote": "(1) Tko u stanu ili zajedničkim prostorijama stvara ili izaziva buku galamom, lupanjem ili puštanjem preglasne glazbe ili na drugi način, uslijed čega dolazi do negodovanja i uznemirenja građana ili stanara u stambenoj zgradi, kaznit će se novčanom kaznom od 100,00 KM do 300,00 KM."
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+            "article": "čl. 8 st. 6",
+            "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+            "quote": "(6) Tko prekršaj iz stavka (4) ovog članka počini u sastavu grupe ili se počinitelj uporabom maske ili drugog predmeta maskirao radi prikrivanja identiteta, kaznit će se novčanom kaznom u iznosu od 400,00 do 800,00 KM."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-jrm-8: at  (rest = true, group = true) both čl. 8 st. 1 and čl. 8 st. 6 apply and fix different outcomes. Priority: settled by lex specialis (čl. 8 st. 6 is strictly narrower): not a candidate. Readings taken as input: The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both. The hours are a yes/no feature (inside or outside the printed hours), not a threshold: clock times are no count the grid takes. St. 4 and 6 name the offence of the paragraph before as their own condition, so each is its graver and narrower form. St. 6 takes over the hours of st. 4 by reference. Not modelled: čl. 8 st. 2 (the meeting with st. 3 and with st. 1 turns on facts and definitions; recorded as BIH-2967, 2968 and 2969).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-jrm-8",
+      "pair": [
+        "čl. 8 st. 4",
+        "čl. 8 st. 6"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "rest": true,
+          "group": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Jrm8",
+        "theorem": "BihLaw.Discovery.K10Jrm8.settled_c8_4_c8_6"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton 10 public order law čl. 8 st. 1, 4 and 6: čl. 8 st. 4 and čl. 8 st. 6 both apply at  (rest = true, group = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+            "article": "čl. 8 st. 4",
+            "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+            "quote": "(4) Tko prekršaj iz stavka (1) ovog članka počini u vremenu od 15.00 do 17.00 i od 22.00 do 06.00 sati, kaznit će se novčanom kaznom od 200,00 KM do 400,00 KM."
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+            "article": "čl. 8 st. 6",
+            "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+            "quote": "(6) Tko prekršaj iz stavka (4) ovog članka počini u sastavu grupe ili se počinitelj uporabom maske ili drugog predmeta maskirao radi prikrivanja identiteta, kaznit će se novčanom kaznom u iznosu od 400,00 do 800,00 KM."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-jrm-8: at  (rest = true, group = true) both čl. 8 st. 4 and čl. 8 st. 6 apply and fix different outcomes. Priority: settled by lex specialis (čl. 8 st. 6 is strictly narrower): not a candidate. Readings taken as input: The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both. The hours are a yes/no feature (inside or outside the printed hours), not a threshold: clock times are no count the grid takes. St. 4 and 6 name the offence of the paragraph before as their own condition, so each is its graver and narrower form. St. 6 takes over the hours of st. 4 by reference. Not modelled: čl. 8 st. 2 (the meeting with st. 3 and with st. 1 turns on facts and definitions; recorded as BIH-2967, 2968 and 2969).",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }
@@ -21628,6 +22180,164 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-zps-101: at godine radnog staža = 23 godina both čl. 101 st. 2 row 10 and čl. 101 st. 2 row 11 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Length of service (godine radnog staža) in completed years. 'od 2 do 4 godine' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (4, 6, 8, 10, 12, 15, 18, 20 and 23 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means. 'preko 25 godina' is above 25 (gt, MH-508); 'od 23 do 25 godina' ends at 25 inclusive, so 25 years falls in that row only. The outcome is the number of working days of leave the table fixes for the officer; two different numbers for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one row). St. 1 ('najmanje 20, a najviše 36 dana') bounds the table and agrees with every row. The text layer gives the table as one run of cells (meta.json: 'come out of the text layer as one run of cells and are kept so'); the rows are declared in `table_rows` (header 'Godine radnog staža Radni dani', then each row's years and days), which run.py checks make up the run exactly (MH-234), and cited 'čl. 101 st. 2 row N'; a finding cites the paragraph 'čl. 101 st. 2' and quotes the row. Not modelled: čl. 101 st. 2 row 1 (the row counts its lower end in months and its upper end in years; the grid never converts units, so the row cannot be put on the measure 'godina'. Read: on the inclusive reading of 'do 2 godine' and 'od 2', exactly two years falls in this row (20 days) and in the next (22 days), the same question as the shared ends the grid searches; named in the same finding, not apart); čl. 101 st. 1 (a floor and a ceiling on the leave; every row of st. 2 lies between 20 and 36, so st. 1 and the table agree (read); the grid takes no bound on the outcome here).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-jrm-10",
+      "pair": [
+        "čl. 10 st. 2",
+        "čl. 10 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "again": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.KsJrm10",
+        "theorem": "BihLaw.Discovery.KsJrm10.settled_c10_2_c10_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "KS public order law čl. 10 st. 2 and 3: čl. 10 st. 2 and čl. 10 st. 3 both apply at  (again = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prekršajima protiv javnog reda i mira",
+            "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+            "article": "čl. 10 st. 2",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520jrm.pdf",
+            "quote": "(2) Preduzeću ili drugom pravnom licu ili imaocu radnje koja se bavi ugostiteljskom djelatnošću, njihovom odgovornom licu ili licu kome je povjereno vođenje radnje, za prekršaje iz člana 8. stav (3) tačka h), stav (4) tač. a) i c), stav (5) tač. a), d), i) i m) i člana 9. stav (4) ovog zakona može se izreći zaštitna mjera zabrane vršenja ugostiteljske djelatnosti u periodu do šest mjeseci."
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prekršajima protiv javnog reda i mira",
+            "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+            "article": "čl. 10 st. 3",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520jrm.pdf",
+            "quote": "(3) Ako se prilikom izricanja kazni za prekršaje iz čl. 8. stav (3) tačka h), stav (4) tač. a) i c), stav (5) tačka d) i i) i člana 9. stav (4) ovog zakona utvrdi da je lice iz stava (2) ovog člana u toku posljednje dvije godine bilo kažnjeno pravosnažnom odlukom za neki od prekršaja predviđen u navedenim članovima, tom licu će se obavezno izreći zaštitna mjera iz stava (2) ovog člana."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-jrm-10: at  (again = true) both čl. 10 st. 2 and čl. 10 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 10 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is whether the ban may or must be imposed. A raw collision is the written rule for repeated offences beside the general one, both of one article. St. 3 leaves out čl. 8 st. 5 tač. a and m, which st. 2 names: those offences are outside the situations, and for them the ban stays a choice. The same ban against čl. 32 of the FBiH misdemeanour law is another legal order: no part of the schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-jrm-8-prosjacenje",
+      "pair": [
+        "čl. 8 st. 4 tač. b",
+        "čl. 8 st. 5 tač. b"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "weak": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.KsJrm8Prosjacenje",
+        "theorem": "BihLaw.Discovery.KsJrm8Prosjacenje.settled_c8_4_b_c8_5_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "KS public order law čl. 8 st. 4 tač. b and čl. 8 st. 5 tač. b: čl. 8 st. 4 tač. b and čl. 8 st. 5 tač. b both apply at  (weak = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prekršajima protiv javnog reda i mira",
+            "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+            "article": "čl. 8 st. 4 tač. b",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520jrm.pdf",
+            "quote": "ko drugog navodi na prosjačenje"
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prekršajima protiv javnog reda i mira",
+            "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+            "article": "čl. 8 st. 5 tač. b",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520jrm.pdf",
+            "quote": "ko navodi na prosjačenje maloljetno lice ili duševno bolesno lice ili lice zaostalog duševnog razvoja"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-jrm-8-prosjacenje: at  (weak = true) both čl. 8 st. 4 tač. b and čl. 8 st. 5 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 8 st. 5 tač. b is strictly narrower): not a candidate. Readings taken as input: The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both. Organising begging, the other act of the second item, is left out: the situations are those of one person inducing another. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-jrm-8-roditelj",
+      "pair": [
+        "čl. 8 st. 4 tač. f",
+        "čl. 8 st. 5 tač. l"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "night": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.KsJrm8Roditelj",
+        "theorem": "BihLaw.Discovery.KsJrm8Roditelj.settled_c8_4_f_c8_5_l"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "KS public order law čl. 8 st. 4 tač. f and st. 5 tač. l: čl. 8 st. 4 tač. f and čl. 8 st. 5 tač. l both apply at dob maloljetnika (navršene godine života) = 0 godina (night = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prekršajima protiv javnog reda i mira",
+            "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+            "article": "čl. 8 st. 4 tač. f",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520jrm.pdf",
+            "quote": "roditelj, usvojilac, odnosno staralac maloljetnika koji je učinio prekršaj protiv javnog reda i mira propisan ovim zakonom"
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prekršajima protiv javnog reda i mira",
+            "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+            "article": "čl. 8 st. 5 tač. l",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520jrm.pdf",
+            "quote": "roditelj, usvojilac i staralac maloljetnika, mlađeg od 16 godina, koji je u periodu od 23,00 do 06,00 sati učinio prekršaj protiv javnog reda i mira propisan ovim zakonom"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-jrm-8-roditelj: at dob maloljetnika (navršene godine života) = 0 godina (night = true) both čl. 8 st. 4 tač. f and čl. 8 st. 5 tač. l apply and fix different outcomes. Priority: settled by lex specialis (čl. 8 st. 5 tač. l is strictly narrower): not a candidate. Readings taken as input: The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both. The hours are a yes/no feature (inside or outside the printed hours), not a threshold: clock times are no count the grid takes. The situations are those of minors. Not modelled: .",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }
@@ -31726,6 +32436,58 @@
       }
     },
     {
+      "schedule": "usk-jrm-14",
+      "pair": [
+        "čl. 14 st. 2",
+        "čl. 14 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "again": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.UskJrm14",
+        "theorem": "BihLaw.Discovery.UskJrm14.settled_c14_2_c14_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "USK public order law čl. 14 st. 2 and 3: čl. 14 st. 2 and čl. 14 st. 3 both apply at  (again = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 15/10",
+            "article": "čl. 14 st. 2",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=153",
+            "quote": "(2) Privrednom društvu ili drugom pravnom licu, ili licu koje samostalno obavlja djelatnost, odgovornom licu ili licu kome je povjereno vođenje radnje, za prekršaj iz člana 7. stav (1) tačka 12, 16, 17, 19, 20. i 21. i člana 7. stav (2) ovog zakona može se izreći zaštitna mjera zabrane obavljanja djelatnosti u trajanju do šest mjeseci."
+          },
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 15/10",
+            "article": "čl. 14 st. 3",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=153",
+            "quote": "(3) Ako se prilikom izricanja kazni za prekršaje iz člana 7. stav (1) tačka 12, 16, 17, 19, 20. i 21. i člana 7. stav (2) utvrdi da su lica iz stava (2) ovog člana u toku posljednje dvije godine pravosnažno kažnjeni za neki od ovih prekršaja, tom licu će se obavezno izreći zaštitna mjera zabrane obavljanja djelatnosti u trajanju do šest mjeseci."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on usk-jrm-14: at  (again = true) both čl. 14 st. 2 and čl. 14 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 14 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is whether the ban may or must be imposed. A raw collision is the written rule for repeated offences beside the general one, both of one article. The two lists of offences are the same. The same ban against čl. 32 of the FBiH misdemeanour law is another legal order: no part of the schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "usk-pson-40",
       "pair": [
         "čl. 40 st. 5 tač. a",
@@ -33198,6 +33960,112 @@
       }
     },
     {
+      "schedule": "zp-jrm-8-prosjacenje",
+      "pair": [
+        "čl. 8 st. 4 tač. b",
+        "čl. 8 st. 5 tač. b"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "weak": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpJrm8Prosjacenje",
+        "theorem": "BihLaw.Discovery.ZpJrm8Prosjacenje.settled_c8_4_b_c8_5_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "ŽP public order law čl. 8 st. 4 tač. b and čl. 8 st. 5 tač. b: čl. 8 st. 4 tač. b and čl. 8 st. 5 tač. b both apply at  (weak = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o prekršajima protiv javnog reda i mira",
+            "gazette": "Narodne novine Županije Posavske 2/16, 18/21",
+            "article": "čl. 8 st. 4 tač. b",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "tko drugog navodi na prosjačenje"
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o prekršajima protiv javnog reda i mira",
+            "gazette": "Narodne novine Županije Posavske 2/16, 18/21",
+            "article": "čl. 8 st. 5 tač. b",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "tko organizira prosjačenje ili tko navodi na prosjačenje dijete, maloljetnu osobu ili duševno bolesnu osobu ili osobu zaostalog duševnog razvoja"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-jrm-8-prosjacenje: at  (weak = true) both čl. 8 st. 4 tač. b and čl. 8 st. 5 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 8 st. 5 tač. b is strictly narrower): not a candidate. Readings taken as input: The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both. Organising begging, the other act of the second item, is left out: the situations are those of one person inducing another. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zp-jrm-8-roditelj",
+      "pair": [
+        "čl. 8 st. 4 tač. e",
+        "čl. 8 st. 5 tač. k"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "night": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpJrm8Roditelj",
+        "theorem": "BihLaw.Discovery.ZpJrm8Roditelj.settled_c8_4_e_c8_5_k"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "ŽP public order law čl. 8 st. 4 tač. e and st. 5 tač. k: čl. 8 st. 4 tač. e and čl. 8 st. 5 tač. k both apply at dob maloljetnika (navršene godine života) = 0 godina (night = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o prekršajima protiv javnog reda i mira",
+            "gazette": "Narodne novine Županije Posavske 2/16, 18/21",
+            "article": "čl. 8 st. 4 tač. e",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "roditelj, usvojitelj, odnosno staratelj maloljetnika koji je učinio prekršaj protiv javnog reda i mira propisan ovim zakonom, ako je izvršenje prekršaja posljedica njegovog propuštanja dužnog staranja o maloljetniku"
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o prekršajima protiv javnog reda i mira",
+            "gazette": "Narodne novine Županije Posavske 2/16, 18/21",
+            "article": "čl. 8 st. 5 tač. k",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "roditelj, usvojitelj i staratelj djeteta koje nije navršilo 14 godina, koje je u periodu od 23,00 do 06,00 sati učinilo prekršaj protiv javnog reda i mira propisan ovim zakonom"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-jrm-8-roditelj: at dob maloljetnika (navršene godine života) = 0 godina (night = true) both čl. 8 st. 4 tač. e and čl. 8 st. 5 tač. k apply and fix different outcomes. Priority: settled by lex specialis (čl. 8 st. 5 tač. k is strictly narrower): not a candidate. Readings taken as input: The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both. The hours are a yes/no feature (inside or outside the printed hours), not a threshold: clock times are no count the grid takes. 'Maloljetnik' in st. 4 is read as anyone under 18, the children of st. 5 included; the situations are those of minors. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "zp-kup-23",
       "pair": [
         "čl. 23 st. 1 row 1",
@@ -33940,6 +34808,58 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-zpug-175: at  (zupanijski = true, uklanjanje = true) both čl. 175 st. 5 and čl. 157 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The situation is a first decision of an inspector, the decision čl. 175 st. 2 allows an appeal against ('Na rješenje županijskog ili gradskog/općinskog inspektora može se izjaviti žalba'); the Ministry's own decisions, which st. 5 also names, are not in the situation type (outside). čl. 175 st. 4 is one sentence with two rules joined by ' a ' without a comma, so it is cited once, for its second rule (the cantonal inspector's decisions go to the Ministry, norm #cl-175-4.2); the first rule (a city/municipal inspector's decisions go to the cantonal inspector) is in `outside` and read by hand. čl. 175 st. 5 is read as written: 'Na rješenje koje je donio županijski inspektor' names every decision of the cantonal inspector, with no 'u drugom stupnju' (the USK twin, USK čl. 162 st. 6, has 'doneseno u drugom stepenu'). The other reading, that st. 5 means the cantonal inspector's decisions on appeal from a city/municipal inspector (st. 4 first clause), is not written into the schedule: it would add words the paragraph lacks. The collision it would remove is recorded as a candidate with both readings. čl. 157 st. 3's 'rješenja iz prethodnog stavka' is read as the removal decision of st. 1 (st. 2 holds no decision, only the procedure; the reference is printed as in the gazette). 'Nadležni urbanističko-građevinski inspektor' (st. 1) is cantonal or city/municipal, so the rule tests only whether the decision is one of removal. The outcomes exclude each other for one decision (Outcomes.exact): an appeal to one body, to another, or none. Priority: the grid compares the rules' conditions. Where čl. 157 st. 3 meets čl. 175 st. 5 (a removal decision of the cantonal inspector) neither condition is inside the other, so the verdict is 'genuine'; the record rereads it with the st. 4 / st. 5 candidate. The first rule of st. 4 (outside) against čl. 157 st. 3 is read by hand: čl. 175 gives the general appeal route for every decision taken 'u postupku inspekcijskog nadzora' (st. 1) and čl. 157 a route of its own for one kind of decision in an urgent procedure ('Ovaj postupak ima karakter hitnosti', st. 2), lex specialis at the level of the decisions they govern. Not modelled: čl. 175 st. 4 (the first of the two rules of st. 4's one sentence (joined by ' a ' without a comma, so it cannot be cited as a clause, and a schedule takes one rule per citation); the second, for the cantonal inspector's decisions, is the rule cited. Read by hand: for a removal decision of a city/municipal inspector it names the cantonal inspector where čl. 157 st. 3 names the Ministry, a pair the record rereads (čl. 157 st. 3 is the special route for removal decisions).); čl. 175 st. 5 (the second subject, decisions of the Ministry (on appeal), is not an inspector's first decision; only the cantonal inspector's part is a rule of this schedule); čl. 175 st. 2 (allows an appeal against every decision of either inspector without naming the body; it is the source of the situation type (the cantonal inspector's part of it is weighed against st. 5 in the candidate), not a value of the outcome).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zzh-jrm-21",
+      "pair": [
+        "čl. 21 st. 1",
+        "čl. 21 st. 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "again": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhJrm21",
+        "theorem": "BihLaw.Discovery.ZzhJrm21.settled_c21_1_c21_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "ŽZH public order law čl. 21 st. 1 and 2: čl. 21 st. 1 and čl. 21 st. 2 both apply at  (again = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09",
+            "article": "čl. 21 st. 1",
+            "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+            "quote": "(1) Gospodarskom društvu ili drugoj pravnoj osobi osoba, odgovornoj osobi u pravnoj osobi, osobi koja obavlja samostalnu poslovnu djelatnost i osobi kojoj je povjereno vođenje radnje za prekršaje iz članka 10. stavka (1) točke h). članka 11. stavka (1) točke a), b), članka 12. stavka (1) točke a), f), članka 14. i članka 18. ovog Zakona može se izreći zaštitna mjera zabrane vršenja poziva, djelatnosti ili dužnosti u razdoblju do šest mjeseci."
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o javnom redu i miru",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09",
+            "article": "čl. 21 st. 2",
+            "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+            "quote": "(2) Ako se prilikom izricanja kazni za prekršaje iz članka 10. stavka (1) točke h). članka 11. stavka (1) točke a), b), članka 12. stavka (1) točke a), f), članka 14. i članka 18. ovog Zakona utvrdi da je osoba iz stavka (1) ovog članka u tijeku posljednje dvije godine bila kažnjena pravomoćnom odlukom za neki od prekršaja predviđenih u navedenim člancima, toj osobi će se obvezno izreći zaštitna mjera iz stavka (1) ovog članka."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-jrm-21: at  (again = true) both čl. 21 st. 1 and čl. 21 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 21 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is whether the ban may or must be imposed. A raw collision is the written rule for repeated offences beside the general one, both of one article. The two lists of offences are the same. The same ban against čl. 32 of the FBiH misdemeanour law is another legal order: no part of the schedule. Not modelled: .",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }

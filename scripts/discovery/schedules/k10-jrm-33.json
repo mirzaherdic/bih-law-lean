@@ -1,0 +1,119 @@
+{
+ "act_dir": "canton-10/zakon-o-javnom-redu-i-miru",
+ "act": "Zakon o javnom redu i miru",
+ "jurisdiction": "canton-10",
+ "canton_name": "10",
+ "rank": "law",
+ "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+ "version": "Narodne novine Hercegbosanske županije 6/23, 7/23, as read in corpus/",
+ "id": "k10-jrm-33",
+ "module": "K10Jrm33",
+ "title": "Kanton 10 public order law čl. 33 st. 2, 3 and 5: the fine for breaking an order of an authority, by the kind of order and by a group or mask",
+ "situation": {
+  "name": "OrderBreach",
+  "doc": "Someone breaks an order of an authority, by whether the order limits movement or staying in a place, whether it is a measure against infectious diseases, and whether it is broken in a group or masked."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "place",
+   "kind": "bool",
+   "name": "naredba o kretanju ili zadržavanju",
+   "evidence": {
+    "article": "čl. 33 st. 2",
+    "quote": "ograničenjem ili zabranom kretanja ili zadržavanja osoba"
+   }
+  },
+  {
+   "field": "epidemic",
+   "kind": "bool",
+   "name": "mjera zaštite od zaraznih bolesti",
+   "evidence": {
+    "article": "čl. 33 st. 3",
+    "quote": "mjerama zaštite stanovništva od zaraznih bolesti"
+   }
+  },
+  {
+   "field": "group",
+   "kind": "bool",
+   "name": "grupa ili maska",
+   "evidence": {
+    "article": "čl. 33 st. 5",
+    "quote": "u sastavu grupe ili se počinitelj uporabom maske ili drugog predmeta maskirao radi prikrivanja identiteta"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "OrderRange",
+  "doc": "the fine range",
+  "values": [
+   {
+    "ctor": "f400",
+    "label": "od 400,00 KM do 600,00 KM"
+   },
+   {
+    "ctor": "f800",
+    "label": "od 800,00 do 1.200,00 KM"
+   }
+  ]
+ },
+ "no_domain_why": "The rules compare fines; the law lays down no outcome for every case of this kind, and an act it does not fine is no misdemeanour (FBiH Zakon o prekršajima čl. 4).",
+ "rules": [
+  {
+   "cite": "čl. 33 st. 2",
+   "norm": "canton-10/zakon-o-javnom-redu-i-miru#cl-33-2",
+   "given": [
+    [
+     "place",
+     true,
+     "u svezi sa ograničenjem ili zabranom kretanja ili zadržavanja osoba na određenim javnim mjestima ili područjima"
+    ]
+   ],
+   "when": [],
+   "out": "f400",
+   "evidence": "(2) Tko ne postupi po naredbi ili rješenju nadležnog tijela u svezi sa ograničenjem ili zabranom kretanja ili zadržavanja osoba na određenim javnim mjestima ili područjima, ili tko se ne udalji iz skupine koju je ovlaštena službena osoba upozorila da se raziđe, kaznit će se novčanom kaznom u iznosu od 400,00 KM do 600,00 KM."
+  },
+  {
+   "cite": "čl. 33 st. 3",
+   "norm": "canton-10/zakon-o-javnom-redu-i-miru#cl-33-3",
+   "given": [
+    [
+     "epidemic",
+     true,
+     "u svezi sa propisanim mjerama zaštite stanovništva od zaraznih bolesti"
+    ]
+   ],
+   "when": [],
+   "out": "f400",
+   "evidence": "(3) Tko ne postupi po naredbi, odluci ili rješenju nadležnog tijela u svezi sa propisanim mjerama zaštite stanovništva od zaraznih bolesti kaznit će se novčanom kaznom u iznosu od 400,00 KM do 600,00 KM."
+  },
+  {
+   "cite": "čl. 33 st. 5",
+   "norm": "canton-10/zakon-o-javnom-redu-i-miru#cl-33-5",
+   "given": [
+    [
+     "place",
+     true,
+     "prekršaj iz stavka (2)"
+    ],
+    [
+     "group",
+     true,
+     "u sastavu grupe ili se počinitelj uporabom maske ili drugog predmeta maskirao radi prikrivanja identiteta"
+    ]
+   ],
+   "when": [],
+   "out": "f800",
+   "evidence": "(5) Tko prekršaj iz stavka (2) ovog članka počini u sastavu grupe ili se počinitelj uporabom maske ili drugog predmeta maskirao radi prikrivanja identiteta, kaznit će se novčanom kaznom u iznosu od 800,00 do 1.200,00 KM."
+  }
+ ],
+ "readings": [
+  "The outcome is the fine range as printed. Two different ranges may overlap: a raw collision means that some fine is allowed by one and forbidden by the other, not that no fine meets both.",
+  "One order may both close a place and be a measure against an epidemic.",
+  "St. 5 takes over the order of st. 2 by reference. St. 3 has no graver form for a group."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

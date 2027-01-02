@@ -1,0 +1,83 @@
+{
+ "act_dir": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+ "act": "Zakon o prekršajima protiv javnog reda i mira",
+ "jurisdiction": "canton-sarajevo",
+ "canton_name": "Sarajevo",
+ "rank": "law",
+ "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+ "version": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20, as read in corpus/",
+ "id": "ks-jrm-10",
+ "module": "KsJrm10",
+ "title": "KS public order law čl. 10 st. 2 and 3: a ban on the activity, by an earlier punishment within two years",
+ "situation": {
+  "name": "Ban",
+  "doc": "A person running a business is punished for an offence that both paragraphs list, by whether they were finally punished for one of them in the last two years."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "again",
+   "kind": "bool",
+   "name": "kažnjen u posljednje dvije godine",
+   "evidence": {
+    "article": "čl. 10 st. 3",
+    "quote": "u toku posljednje dvije godine bilo kažnjeno pravosnažnom odlukom"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "BanRule",
+  "doc": "whether the ban is left to the court or ordered",
+  "values": [
+   {
+    "ctor": "may",
+    "label": "može se izreći"
+   },
+   {
+    "ctor": "must",
+    "label": "obavezno izreći"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every such punishment of a person running a business",
+  "evidence": {
+   "article": "čl. 10 st. 2",
+   "quote": "(2) Preduzeću ili drugom pravnom licu ili imaocu radnje koja se bavi ugostiteljskom djelatnošću, njihovom odgovornom licu ili licu kome je povjereno vođenje radnje, za prekršaje iz člana 8. stav (3) tačka h), stav (4) tač. a) i c), stav (5) tač. a), d), i) i m) i člana 9. stav (4) ovog zakona može se izreći zaštitna mjera zabrane vršenja ugostiteljske djelatnosti u periodu do šest mjeseci."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 10 st. 2",
+   "norm": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira#cl-10-2",
+   "given": [],
+   "when": [],
+   "out": "may",
+   "evidence": "(2) Preduzeću ili drugom pravnom licu ili imaocu radnje koja se bavi ugostiteljskom djelatnošću, njihovom odgovornom licu ili licu kome je povjereno vođenje radnje, za prekršaje iz člana 8. stav (3) tačka h), stav (4) tač. a) i c), stav (5) tač. a), d), i) i m) i člana 9. stav (4) ovog zakona može se izreći zaštitna mjera zabrane vršenja ugostiteljske djelatnosti u periodu do šest mjeseci."
+  },
+  {
+   "cite": "čl. 10 st. 3",
+   "norm": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira#cl-10-3",
+   "given": [
+    [
+     "again",
+     true,
+     "u toku posljednje dvije godine bilo kažnjeno pravosnažnom odlukom"
+    ]
+   ],
+   "when": [],
+   "out": "must",
+   "evidence": "(3) Ako se prilikom izricanja kazni za prekršaje iz čl. 8. stav (3) tačka h), stav (4) tač. a) i c), stav (5) tačka d) i i) i člana 9. stav (4) ovog zakona utvrdi da je lice iz stava (2) ovog člana u toku posljednje dvije godine bilo kažnjeno pravosnažnom odlukom za neki od prekršaja predviđen u navedenim članovima, tom licu će se obavezno izreći zaštitna mjera iz stava (2) ovog člana."
+  }
+ ],
+ "readings": [
+  "The outcome is whether the ban may or must be imposed. A raw collision is the written rule for repeated offences beside the general one, both of one article.",
+  "St. 3 leaves out čl. 8 st. 5 tač. a and m, which st. 2 names: those offences are outside the situations, and for them the ban stays a choice.",
+  "The same ban against čl. 32 of the FBiH misdemeanour law is another legal order: no part of the schedule."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}
