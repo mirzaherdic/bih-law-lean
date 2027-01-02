@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3411 · Ingested two Central Bank decisions published only on its site: the methodology of payment system oversight (12 articles, Prilog 1 by principle, Prilog 2) and the data payment systems report (9 articles). Neither is in the three official gazettes that čl. 70 of the Central Bank law names. No lint errors. Next: MH-3804 (norms), MH-3805 (search).
 - 2027-01-02 · MH-3320 · International Health Regulations (2005) ingested from Međunarodni ugovori 8/09 (66 articles, nine annexes transcribed from images); in force for BiH since 15 June 2007, but the corpus has the 2005 wording: the amendments of 2014, 2022 and 2024 bind BiH and were not printed in its gazette; norms MH-3800, search MH-3801
 - 2027-01-02 · MH-3392 · Extracted 317 norms of six Sarajevo Canton health insurance bylaws (sick pay 42/24 and, in part, the repealed 25/20; rehabilitation 32/21; waiting lists 36/22 with Prilog 1; treatment in the other entity 52/24; control of devices 53/18, not the current text). Leads for MH-3393 are in the notes.
 - 2027-01-02 · MH-3311 · Searched the West Herzegovina acts on families with children and its veterans' law: 14 candidates (BIH-4474 to 4487), two discovery schedules, four certify batches filed; the supplement for January 2025 left open for want of texts.

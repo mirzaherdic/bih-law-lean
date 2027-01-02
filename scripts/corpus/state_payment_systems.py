@@ -44,7 +44,7 @@ ACTS = {
             "banci. In force the eighth day after publication, 26. 11. 2022, and applied from 1. 1. 2023 (čl. 22 st. 1).",
             "Čl. 6 st. 2 and čl. 21 announce a decision on the methodology of oversight. It and the decision on the data that operators "
             "report (14. 8. 2024) are published only on the Bank's site (cbbh.ba/Content/Read/1240), not in Službeni glasnik BiH; "
-            "they are not ingested here (corpus/sources/state--banking.md).",
+            "they are acts of their own (state_payment_oversight.py, MH-3411).",
             "Kept as printed: 'operator' beside 'operater' (čl. 9, 17); čl. 7 st. 3 takes over principles 1 to 5, 7 to 9, 12, 13, 15 to 19 and "
             "21 to 23 of the 'Principi za infrastrukturu finansijskog tržišta', not all of them."],
     },

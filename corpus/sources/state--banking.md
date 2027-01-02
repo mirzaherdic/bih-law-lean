@@ -54,11 +54,7 @@ PDF; the corrections are in the `meta.json` notes.
   duties, time limits or consequences for banks.
 - **Repealed, not ingested.** Odluka o utvrđivanju operativnih pravila za žirokliring sistem 31/16 (`/page/akt/t1yft9PEqc0=`) with 9/17
   (`/page/akt/HR7e7VGvzyk=`), by 37/19 čl. 24. Free: ingest them when a finding needs their period.
-- **On the Bank's site only, not ingested yet.** Odluka o metodologiji nadgledanja platnih sistema (12 articles, Prilog 1 and 2) and Odluka o
-  dostavljanju podataka o funkcionisanju platnog sistema (14. 8. 2024, UV-122-02-1-1505-4/24, 9 articles), both under 76/22. Listed at
-  `https://www.cbbh.ba/Content/Read/1240?lang=bs`; DOCX at `/content/DownloadAttachment/?id=<guid>&langTag=bs` with
-  `9810b1e2-e83a-4b42-b315-1a326e95bbf8` and `4433de72-1f00-4da4-98a5-78f12056a23b`. The act lists of Službeni glasnik BiH do not have them.
-  Their list labels are Word numbering, not text. Left to MH-3411.
+- **On the Bank's site only.** The methodology of oversight and the decision on payment system data, both under 76/22: MH-3411, below.
 - **Operational, not ingested.** The Governor's decision on the daily schedule of žirokliring (10. 6. 2019, 122-17-2-1537-2/19) and the minimum
   configurations (`/Content/Read/1241`); clearing of international payments 42/07; the instruction on reserve accounts 61/23, 50/26; the
   tariff decisions; the single register of accounts 26/23, 40/24; handling of cash 17/17, 25/26; the reserve requirement (14/26 and earlier).
@@ -71,3 +67,33 @@ PDF; the corrections are in the `meta.json` notes.
   34, 36, 48, 52, 58, 61, 63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
 
 Norm extraction: MH-3412. Candidate search: MH-3413.
+
+## Methodology of payment system oversight, data of payment systems (MH-3411)
+
+Recipe: `scripts/corpus/state_payment_oversight.py` (`--offline` re-splits `raw/`). Read on 2027-01-02.
+
+| Legal order | Act | Number | Source (cbbh.ba) | Status |
+|---|---|---|---|---|
+| state | Odluka o metodologiji nadgledanja platnih sistema | UV-122-01-1-1909-10/22, 27. 10. 2022 | `/content/DownloadAttachment/?id=9810b1e2-e83a-4b42-b315-1a326e95bbf8&langTag=bs` | **Ingested** (12 articles, Prilog 1 in 18 entries, Prilog 2) |
+| state | Odluka o dostavljanju podataka o funkcionisanju platnog sistema | UV-122-02-1-1505-4/24, 14. 8. 2024 | `/content/DownloadAttachment/?id=4433de72-1f00-4da4-98a5-78f12056a23b&langTag=bs` | **Ingested** (9 articles) |
+
+- **Published on the Bank's site only.** Both are DOCX files on `https://www.cbbh.ba/Content/Read/1240?lang=bs`. The Bank's register
+  (`/RegistryRegulations?lang=bs`) lists them without a gazette number, with a second copy of each (`/content/DownloadDocument?id=…`,
+  `48324b98-6c55-410f-95e5-638171b6caa0` and `5bcce864-82ae-451e-8407-60b79802d6d7`): the same text, spaces apart. The act lists of
+  Službeni glasnik BiH 2022 to 2026 no. 90 (`gazette_toc.py --gazette bih --match . --body 'CENTRALNA BANKA'`) have neither; the issues
+  that could not be checked are listed in the section above.
+- **Entry into force.** The methodology: the eighth day after publication on the public site (čl. 12), applied from 1. 1. 2023. The data
+  decision: the eighth day after publication on the *intranet* page (čl. 9 st. 1), then also on the public site (st. 2); the Serbian
+  edition says the same. Neither day of publication was found. The public page shows 11. 1. 2024 and 5. 8. 2025, days of (later) uploads. The
+  Internet Archive refused the query for older copies of the page (HTTP 429).
+- **Other editions.** Croatian (methodology only) and Serbian with `langTag=hr`, `sr`; not compared word by word.
+- **Left out.** 'Principi za infrastrukture finansijskog tržišta' on the same page (`16f83bcb-ce2a-4448-ae01-bb18c736aa12`): the international
+  standard of CPSS and IOSCO, not an act of the Bank. What binds of it is in 76/22 čl. 7 and Prilog 1.
+
+**For the search.** Čl. 70 of the Zakon o Centralnoj banci has the Bank's regulations that concern more than one institution published in the
+official gazettes of BiH, the FBiH and RS; these two name the Bank's site (čl. 12) and its intranet page (čl. 9) instead. The act lists of
+Službene novine FBiH and Službeni glasnik RS 2022 to 2026 (`gazette_toc.py --gazette fbih` and `rs`, titles on 'nadgledanje', 'metodologija', 'podataka o funkcionisanju',
+'konačnost poravnanja'; read 2027-01-02; not conclusive: FBiH 4/22, 5/22, RS 116/22, 74/24, 104/24) have neither, but do have the decisions beside them:
+76/22 on oversight in FBiH 3/23 and RS 113/22, 39/25 on finality in FBiH 55/25 and RS 63/25.
+
+Norm extraction: MH-3804. Candidate search: MH-3805.

@@ -1,0 +1,21 @@
+{
+  "title": "Odluka o metodologiji nadgledanja platnih sistema",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "not in Službeni glasnik BiH; published on the Central Bank's site (no. UV-122-01-1-1909-10/22, 27. 10. 2022)",
+  "source_urls": [
+    "https://www.cbbh.ba/content/DownloadAttachment/?id=9810b1e2-e83a-4b42-b315-1a326e95bbf8&langTag=bs",
+    "https://www.cbbh.ba/content/DownloadDocument?id=48324b98-6c55-410f-95e5-638171b6caa0"
+  ],
+  "fetched_at": "2027-01-02T06:00:28Z",
+  "consolidated": false,
+  "articles": 12,
+  "notes": [
+    "Decision UV-122-01-1-1909-10/22 of 27. 10. 2022 under čl. 2 st. 3 tač. c, čl. 7 tač. b, čl. 58 and 70 of the Zakon o Centralnoj banci and čl. 6 and 21 of the decision on oversight 76/22. In force the eighth day after publication on the Bank's site, and applied from 1. 1. 2023 (čl. 12). The day it was put on the site is not known: the page shows 11. 1. 2024 for this file and for the decision 76/22 alike, and the file was saved on 15. 12. 2023, so both are days of a later upload.",
+    "Source: the DOCX on the Bank's page 'Nadgledanje platnih sistema' (https://www.cbbh.ba/Content/Read/1240?lang=bs), https://www.cbbh.ba/content/DownloadAttachment/?id=9810b1e2-e83a-4b42-b315-1a326e95bbf8&langTag=bs; its list labels are Word numbering, written into the text. The Bank's register of regulations has the same text (https://www.cbbh.ba/content/DownloadDocument?id=48324b98-6c55-410f-95e5-638171b6caa0), compared character by character, spaces apart.",
+    "Prilog 1 is printed as 18 tables, one per principle. Each is an entry 'Prilog 1.<number of the principle>' here (the numbers are those of the principles; 6, 10, 11, 14, 20 and 24 are not taken over, as in 76/22 čl. 7 st. 3). First paragraph: the principle. Then one paragraph per cell: a key consideration ('Ključno razmatranje N'), and after it the questions 'P.<principle>.<consideration>.<n>' that stand beside it, with their sub-titles.",
+    "Prilog 2 is one table: a row 'Ključno razmatranje N | SZPS | ZPS | OPS' says with X to which class of system the consideration applies; an empty cell stays empty between the bars.",
+    "Kept as printed: the questions of Princip 4, Ključno razmatranje 4 are numbered P.4.7.1 and P.4.7.2; 'revelantnih' (Prilog 1.2), 'aranžamani' (1.1), 'odgovorajuće' (1.17), 'redosljed' beside 'redoslijed' (1.13), 'obveze' beside 'obaveze' (1.12), 'preuzeti aktivnosti' (1.19); paragraphs without a full stop in Prilog 1.19. The preamble cites čl. 2 'stav 3.'.",
+    "Amendment check (2027-01-02, MH-3411): the Bank's page on oversight (https://www.cbbh.ba/Content/Read/1240?lang=bs) and its register of regulations (https://www.cbbh.ba/RegistryRegulations?lang=bs) show one version and no amendment. The acts of the Central Bank in the act lists of Službeni glasnik BiH 2022-2026 (gazette_toc.py --gazette bih --match . --body 'CENTRALNA BANKA', 2026 to its 90th issue) have neither the decision nor an amendment of it; nor do those of Službene novine FBiH and Službeni glasnik RS 2022-2026. Issues listing no act whose PDF was not conclusive are named in corpus/sources/state--banking.md."
+  ]
+}

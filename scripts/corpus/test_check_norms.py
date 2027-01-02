@@ -256,7 +256,8 @@ class CheckNorms(unittest.TestCase):
         self.assertEqual(check_norms.annex_id(check_norms.ANNEX.fullmatch("Prilog I.4")), "prilog-I-4")
         row = check_norms.ANNEX.fullmatch("Prilog II.12 tač. 3")
         self.assertEqual((row["name"], row["key"], check_norms.annex_id(row)), ("Prilog II.12", "3", "prilog-II-12-t3"))
-        for article in ("Prilog 1.4", "Prilog I.", "Prilog I.4.2"):
+        self.assertEqual(check_norms.annex_id(check_norms.ANNEX.fullmatch("Prilog 1.4")), "prilog-1-4")   # MH-3411
+        for article in ("Prilog 1.", "Prilog I.", "Prilog I.4.2", "Prilog 1.4.2"):
             self.assertIsNone(check_norms.ANNEX.fullmatch(article))
 
     def test_annex_called_a_list(self):   # MH-1024: "Lista A" of the state Pravilnik o izdavanju diplomatskih pasoša
