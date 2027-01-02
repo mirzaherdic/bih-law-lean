@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3570 · Extracted the norms of three Zeničko-dobojski kanton rulebooks on practical work (holiday practice and practical teaching outside the school 3/19, verification of employers for adult learners 18/19): 269 norms, every paragraph and list item covered. Leads in documentation/leads/mh-3570-zdk-practical-work.md; candidate search filed as MH-3906.
 - 2027-01-02 · MH-2119 · Certify, state rulebook on the entry and stay of foreigners against the aliens law, batch 1: BIH-3049 to 3053 proved once (group leader, new ground of residence, certificate of work, change of post, refused visa), each with the readings not taken as controls; BIH-3049 rests on the open term 'u izuzetnim slučajevima'. None rejected; cross-check filed.
 - 2027-01-02 · MH-2046 · Weapons law of Kanton Sarajevo within itself: BIH-2932 (collector's permit from nine pieces or from more than ten) proved once; BIH-2925 (hand in or register), 2933 (trophy sabre) and 2934 (empty cases) rejected with theorems and the readings not taken as controls; method notes added
 - 2027-01-02 · MH-2038 · Weapons law of Županija Posavska within itself: BIH-2881 (one weapon in two categories), 2882, 2883, 2884 (two fine ranges) and 2890 (lending a sports pistol) proved once, with the readings that would settle them as controls.

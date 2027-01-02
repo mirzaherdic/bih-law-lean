@@ -79,6 +79,11 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   `periods_max`, `waiting_days_min`, `june_from` / `june_until` (and so on), `deadline_event`, `techniques_min`, `grades_per_module`, `attempts_max`,
   `negative_subjects_min` / `_max`, `retention_years_min`, `semesters_above`, `issued_until`, `acquired_before`. Leads: `documentation/leads/mh-3567-zdk-matura-recognition.md`.
 
+- Zeničko-dobojski kanton rulebooks on practical work (MH-3570: holiday practice and practical teaching outside the school 3/19, verification of employers 18/19; text in `scripts/corpus/zdk_practical_work_norms.txt`) use the MH-175 and MH-744 bodies and
+  `business entity (privredni subjekt)`, `mentor (at the business entity)`, `practical training coordinator (koordinator praktične nastave)`, `coordinator of holiday practice (…)` with `… at the business entity (koordinator PS)`, `Chamber of Commerce (Privredna komora
+  Zeničko-dobojskog kantona)`, `contracting party (<contract>; ugovorna strana)`. A list headed 'ovlaštenja i obaveze' has one norm per item, an `obligation` unless the item is a power. The contents of a contract or register are one norm with a `covered` record; each ground for
+  termination is a `permission`, the additional period of 15 days a condition of it. 'Treba' stands as "(treba)" in the action. Value keys: `working_days_min` / `_max`, `hours_per_day_max`, `break_minutes_min` with `hours_per_day_above` ('više od') or `hours_per_day_min` ('ili više'),
+  `hour_from` / `hour_until`, `work_experience_years_min_alt` and `education_level_min_alt` (the second of two alternatives).
 - The Zeničko-dobojski kanton University law (MH-745: Zakon o Javnoj ustanovi Univerzitet u Zenici, 1/18 – prečišćeni tekst
   with 10/18, 13/21 and 12/26; Bosnian, Latin) follows the MH-422 and MH-701 University forms with the canton's bodies:
   `University (Univerzitet u Zenici)` and its organs `University (governing board; Upravni odbor)`, `(senate; Senat)`,

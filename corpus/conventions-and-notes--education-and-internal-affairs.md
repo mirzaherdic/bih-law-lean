@@ -55,6 +55,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | Cantonal education laws of Zeničko-dobojski kanton (MH-175 …) | `conventions/education--cantons-zdk.md` |
 | Cantonal preschool, adult education and research laws of Zeničko-dobojski kanton (MH-744 …) | `conventions/education--cantons-zdk.md` |
 | Zeničko-dobojski kanton rulebooks on matura, modular assessment and recognition (MH-3567: 11/26; 9/20; 6/17; two of 5/21; 7/19; text in scripts/corpus/zdk_school_examinations_norms.txt) | `conventions/education--cantons-zdk.md` |
+| Zeničko-dobojski kanton rulebooks on practical work (MH-3570 …) | `conventions/education--cantons-zdk.md` |
 | The Zeničko-dobojski kanton University law (MH-745: Zakon o Javnoj ustanovi Univerzitet u Zenici, 1/18 – prečišćeni tekst with 10/18, 13/21 and 12/26; Bosnian, Latin) | `conventions/education--cantons-zdk.md` |
 | Zeničko-dobojski kanton rulebooks on excursions and activities outside school, primary and secondary (MH-3569: both 16/26; text in scripts/corpus/zdk_excursions_norms.txt) | `conventions/education--cantons-zdk.md` |
 | Zeničko-dobojski kanton rulebooks on school documentation and records (MH-3568: 11/18; 5/19 with 15/19, 15/20; text in scripts/corpus/zdk_school_documentation_norms.txt) | `conventions/education--cantons-zdk.md` |

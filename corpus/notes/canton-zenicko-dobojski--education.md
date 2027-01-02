@@ -2,6 +2,16 @@
 
 Part of `corpus/notes/canton-zenicko-dobojski.md`, which names the other parts.
 
+## Rulebooks on practical work of pupils and adult learners (MH-3570)
+
+Acts: `canton-zenicko-dobojski/pravilnik-o-izvodjenju-ferijalne-prakse-u-tehnickim-i-srodnim-skolama-i-strucnim-skolama` (3/19), `canton-zenicko-dobojski/pravilnik-o-utvrdjivanju-uslova-za-izvodjenje-prakticne-nastave-izvan-skole` (3/19), `canton-zenicko-dobojski/pravilnik-o-nacinu-provjere-i-verifikacije-poslodavaca-kod-kojih-se-obavlja-praktican-rad` (18/19).
+Sources: `corpus/sources/canton-zenicko-dobojski--education.md` (MH-3205). Leads, not findings: `documentation/leads/mh-3570-zdk-practical-work.md`. The forms and model contracts after the signatures are not in the corpus text.
+
+- **Numbering as printed**: 18/19 numbers the paragraphs of čl. 6 '(3)' and '(4)', of čl. 9 '(3)' and of čl. 16 '(4)' and '(5)'; the norms cite them so. Its references to čl. 6 st. (1) and (2) are read as the printed (3) and (4), with a condition. The first
+  paragraph of čl. 17 of the practical teaching rulebook has no number: its items are `čl. 17 tač. a` to `k`. Čl. 24 st. (2) begins at c) and is cited `tač. c` to `g`.
+- **Dates**: both rulebooks of 3/19 apply from the school year printed '2019/2000', read as 2019/2020.
+- **Two contracts**: the practical teaching rulebook has the Cooperation Contract (school and business entity, čl. 21) and the Practical Teaching Contract (with the pupil or parent, čl. 22). Čl. 23 st. (3) calls the second 'Ugovor o praktičnom obrazovanju'.
+
 ## Excursions and activities outside school, primary and secondary (MH-3569)
 
 Acts: `canton-zenicko-dobojski/pravilnik-o-organizaciji-izvodjenja-izvanskolskih-aktivnosti` (174 norms) and

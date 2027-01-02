@@ -227,6 +227,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o radu (MH-2326) | `notes/canton-zenicko-dobojski.md` |
 | Law on declaring officials' property (MH-2924) | `notes/canton-zenicko-dobojski.md` |
 | Free legal aid (MH-2945) | `notes/canton-zenicko-dobojski.md` |
+| Rulebooks on practical work of pupils and adult learners (MH-3570) | `notes/canton-zenicko-dobojski--education.md` |
 | Excursions and activities outside school, primary and secondary (MH-3569) | `notes/canton-zenicko-dobojski--education.md` |
 | Matura, modular assessment and recognition of certificates: norms (MH-3567) | `notes/canton-zenicko-dobojski--education.md` |
 | Documentation and records of schools and pupils' residences (MH-3568) | `notes/canton-zenicko-dobojski--education.md` |

@@ -1,0 +1,285 @@
+# Norms of three Zeničko-dobojski kanton rulebooks on practical work, by hand after reading each article (MH-3570).
+# Format: bpk_standards_norms.py; codes: zdk_practical_work_norms.py.
+@ canton-zenicko-dobojski/pravilnik-o-izvodjenju-ferijalne-prakse-u-tehnickim-i-srodnim-skolama-i-strucnim-skolama
+1.1 | d | RB | lays down the conditions, the manner of organisation and the manner of monitoring of holiday practice for pupils of secondary technical and related schools and secondary vocational schools | r: LSS čl. 61 st. 2; LSS čl. 70 st. 2
+1.2 | d | RB | defines the rights and duties of pupils, parents or guardians, business entities and the school
+2..a | d | HP | supplements practical teaching and is organised during the school holidays, to deepen and widen the knowledge, skills, experience and attitudes gained in practical teaching and to form the pupil's personality through the attitude to work and acquaintance with the real business world | r: LSS čl. 61 st. 1; LSS čl. 70 st. 1
+2..b | d | BE | are companies, institutions and independent entrepreneurs in which holiday practice is carried out | c: have suitable equipment, technical and technological means and other suitable conditions under the curriculum for the given occupations
+2..c | d | CH | is a teacher of the school, appointed by the director on the proposal of the subject-teachers' group (stručni aktiv), in charge of monitoring the holiday practice within the regular duties of the 40-hour working week | v: hours_per_week=40
+2..d | d | CB | is appointed on behalf of the business entity to monitor the pupils' activities during the holiday practice
+3..a | d | HP | has the basic aim of developing practical skills and competences by the interaction of theoretical knowledge and the experience gained
+3..b | d | HP | has the basic aim of training pupils to work with suitable equipment and technical and technological means | c: depending on the kind of occupation
+3..c | d | HP | has the basic aim of following technical and technological changes within the profession
+3..d | d | HP | has the basic aim of carrying out work tasks that cannot be realised in school workshops or laboratories | c: tasks tied to a certain season, open space or special plants or equipment
+4.1 | d | HP | is practice that pupils choose by themselves and is not obligatory for all pupils during the education for an occupation | c: LSS čl. 61 st. 1 and čl. 70 st. 1 allow the curriculum to lay down an obligation of holiday practice | r: LSS čl. 61 st. 1; LSS čl. 70 st. 1
+4.2 | o | S | provide for the organisation of holiday practice in the annual work programme of the school | c: PASSIVE
+4.3 | p | S | carry out holiday practice in cooperation with business entities, scientific institutes, institutions (zavodi) and faculties, and on the school's own estate | c: depending on the programme that has to be realised; PASSIVE
+4.4 | o | S | organise holiday practice for pupils of grades II to IV during the winter, spring or summer holidays | c: PASSIVE | v: grade_min=2, grade_max=4 | r: LSS čl. 39
+4.5.a | o | S | (treba) have the holiday practice last at least ten working days, with at most 6 working hours a day | c: pupils of grade II; PASSIVE | v: grade=2, working_days_min=10, hours_per_day_max=6
+4.5.b | o | S | (treba) have the holiday practice last at least fifteen working days, with at most 6 working hours a day | c: pupils of grades III and IV; PASSIVE | v: grade_min=3, grade_max=4, working_days_min=15, hours_per_day_max=6
+4.6 | o | S | have the holiday practice last at most 20 working days | c: PASSIVE | v: working_days_max=20
+4.7 | p | P | take a daily break of at least 30 minutes | c: the holiday practice lasts continuously for more than four hours a day | v: break_minutes_min=30, hours_per_day_above=4
+4.8 | o | P | (treba) do the holiday practice during one school year at the business entity with which the school has signed a contract on holiday practice | r: čl. 10
+5.1 | p | PS | do holiday practice | c: on the request of the parent or guardian
+5.2 | o | S | (treba) adapt the work tasks during holiday practice to the possibilities and abilities of the pupil | c: pupils with special educational needs; PASSIVE
+6.1 | p | P | choose a possible topic for the matura or final examination from the field of the subject or group of related subjects in which the pupil worked at the holiday practice and gained knowledge, skills and personal competences
+6.2 | p | P | apply the experience, knowledge and skills gained at holiday practice in preparing the matura or final examination
+7.1 | p | P | propose the business entity at which to do the holiday practice
+7.2 | o | P | attend the holiday practice regularly and fulfil the duties that follow from the contract
+7.3 | o | P | (treba) act on the instructions of the coordinator at the business entity and of the school's coordinator | q: Učenik treba postupati shodno uputama koordinatora PS i koordinatora
+7.3 | o | P | (treba) guard the property and the business secrets of the business entity | q: čuvati imovinu i poslovne tajne privrednog subjekta
+7.4 | o | P | act in accordance with the regulations on safety at work
+7.5 | o | P | keep the work diary (Dnevnik rada) regularly during the holiday practice | r: čl. 13
+7.6 | o | PP | address the school | c: any difficulty during the holiday practice
+7.7 | p | PAR | terminate the contract concluded with the business entity, through the school | c: the business entity does not fulfil its contractual duties, or there are justified circumstances (illness) that prevent or hinder the pupil's ability to do the tasks
+8.1.a | o | BE | provide and carry out the prescribed measures of protection at work
+8.1.b | o | BE | provide the pupil with the conditions needed for the aims of this Rulebook | r: čl. 3
+8.1.c | o | BE | appoint the coordinator at the business entity to monitor the pupils' activities and keep the record of their attendance | r: čl. 2 tač. d
+8.1.d | o | BE | allow the school's coordinator to monitor the holiday practice by direct inspection and by inspection of the record | r: čl. 2 tač. c
+8.1.e | o | BE | fulfil the other duties agreed by the contract
+8.2 | o | BE | address the school | c: any difficulty during the holiday practice
+8.3.a | p | BE | terminate the contract | c: the contract was concluded on the basis of false documents
+8.3.b | p | BE | terminate the contract | c: the pupil is often absent from the holiday practice without justified reasons
+8.3.c | p | BE | terminate the contract | c: the pupil's state of health has changed and in a doctor's opinion the pupil cannot continue the holiday practice
+8.3.d | p | BE | terminate the contract | c: the pupil breaches the duties laid down by this Rulebook and the contract
+8.3.e | p | BE | terminate the contract | c: the pupil's status of regular pupil ends for any reason
+8.4 | o | BE | give the school written reasons for its decision to terminate the contract | r: čl. 8 st. 3
+9.1 | o | S | (treba) cover in the contract with the business entity the organisation, programme, time and duration of the holiday practice and other details important for its quality | c: the contract is concluded with the consent of the parent or guardian; under čl. 10 st. 1 the parent or guardian is a party to the contract | r: čl. 10 st. 1
+9.2 | o | S | appoint a coordinator from the school to monitor the holiday practice | r: čl. 2 tač. c
+9.3 | p | S | terminate the contract with the business entity | c: the business entity does not fulfil its contractual duties
+10.1 | o | school, business entity and parent or guardian (škola, privredni subjekt i roditelj/staratelj) | conclude a contract that lays down the rights and duties of the pupil and of the signatories in carrying out the holiday practice | r: LSS čl. 61 st. 3; LSS čl. 70 st. 3
+10.2 | d | contract on holiday practice (Ugovor o izvođenju ferijalne prakse) | defines the more detailed conditions of the holiday practice
+10.3 | o | contracting parties (škola, privredni subjekt i roditelj/staratelj) | (treba) define in the contract the kind and amount of the remuneration, or the manner of providing a hot meal instead of it | q: Ugovorom treba da se definišu...toplog obroka
+10.3 | o | BE | provide the pupil with the remuneration or, instead of it, the hot meal, which the pupil must receive | c: depending on the time spent and the work done at the holiday practice | q: koju učenik mora dobiti...obezbjeđuje privredni subjekt
+10.4 | o | contracting parties (škola, privredni subjekt i roditelj/staratelj) | (obavezno treba) put into the contract provisions that oblige to respect the safety measures at work | r: čl. 10 st. 1; čl. 10 st. 2
+11.1.a | o | CH | monitor the holiday practice, solve current problems and inform the director of the school of it
+11.1.b | o | CH | organise meetings of the interested parties during the holiday practice to remove doubts and obstacles | c: on the request of the pupil or the coordinator at the business entity
+11.1.c | o | CH | report to the professional bodies of the school on the holiday practice
+11.1.d | o | CH | do the administrative work connected with the holiday practice and other work in accordance with this Rulebook
+12.1 | o | CB | (treba) take into account in evaluating the pupil's achievement: regular attendance; the quality of the practice; the difficulty and the breadth of the field; the neatness of the work diary; clarity, content and technique of writing; style and grammatical mistakes; the integration of knowledge and skills | c: PASSIVE; čl. 12 st. 2 names the coordinator at the business entity as evaluator | r: čl. 12 st. 2
+12.2 | o | CB | evaluate the pupil's achievement descriptively in the work diary
+12.3 | o | CB | (treba) evaluate the pupil's attitude to work and the progress in doing the given tasks | c: pupils with difficulties in development; PASSIVE | r: čl. 12 st. 2
+13.1 | o | P | (treba) keep the work diary in a notebook of A4 format | c: PASSIVE; čl. 7 st. 5 names the pupil | v: format=A4 | r: čl. 7 st. 5
+13.2 | o | P | (treba) describe in the work diary the daily activities: a short description and the purpose of means and materials (raw materials), certain calculations, schemes and a description of the technological process of production, production conditions, technical drawings and sketches, and economic calculations | c: PASSIVE; čl. 7 st. 5 names the pupil | r: čl. 7 st. 5
+14.1 | d | RB | includes the forms for holiday practice as its integral part
+14.2 | d* | RB | has five forms: a) OBFP1 work diary, b) OBFP2 inquiry of the school, c) OBFP3 contract on holiday practice, d) OBFP4 certificate of the school, e) OBFP5 certificate of the business entity | v: count=5
+15.1 | o | S | keep the contract and the forms on the holiday practice for the duration of the pupil's education
+15.2 | o | S | issue to the pupil the school's certificate and the business entity's certificate of the holiday practice done | c: at the end of the education
+15.3 | o | S | keep a Register of issued certificates of holiday practice
+16.1 | p | school (secondary; of another type; ostali tipovi srednjih škola) | apply this Rulebook | c: with the prior approval of the Ministry; the text does not name the Ministry in full
+16.2 | d | RB | enters into force on the eighth day after its publication in Službene novine Zeničko-dobojskog kantona | c: published in 3/19 on 28. 3. 2019 | v: in_force_days_after_publication=8 | q: Pravilnik stupa na snagu...kantona“
+16.2 | d | RB | applies from the school year printed as '2019/2000' | c: read as 2019/2020, the school year after the publication (28. 3. 2019) | q: primjenjivat će se od školske 2019/2000. godine
+@ canton-zenicko-dobojski/pravilnik-o-utvrdjivanju-uslova-za-izvodjenje-prakticne-nastave-izvan-skole
+1.1 | d | RB | governs the manner and conditions of practical teaching carried out outside secondary vocational schools in the Canton, that is at business entities: its aims, duration and number of hours; the role and duties of the school, the business entity and the other actors; the conditions for organising it; the assessment of pupils; the content and forms of the Cooperation Contract and the Practical Teaching Contract; the forms for termination; and other questions important for it | r: LSS čl. 38 st. 2
+1.2 | d | RB | terms in the masculine and feminine gender include both sexes
+2..a | d | CO | is a person employed at the school who coordinates the practical teaching carried out at business entities
+2..b | d | TP | is a person employed at the school who is qualified for practical teaching of the given occupation
+2..c | d | BE | is a company, institution or craftsman that fulfils the prescribed conditions for practical teaching | r: čl. 5 st. 1
+2..d | d | M | is a person employed at the business entity, or a person who independently performs an activity, responsible for organising, leading and monitoring the practical teaching there
+2..e | d | PL | is a written document adopted in cooperation of the school and the business entity, which lays down the content and the timetable of the practical teaching at the business entity | r: čl. 7
+2..f | d | PT | is the form of teaching carried out at business entities that have suitable modern equipment, technical and technological means and other suitable conditions under the curriculum of the occupation and the Plan of practical teaching, for acquiring the knowledge and skills needed for level III or IV of qualification | v: education_level_min=III, education_level_max=IV
+2..g | d | AC | is a written contract that regulates the mutual relations, rights and duties of the school and the business entity on the organisation and carrying out of practical teaching | r: čl. 21
+2..h | d | AP | is a written contract between the business entity, the school and the pupil, or the pupil's parent or guardian, that regulates their mutual relations, rights and duties on the practical teaching | r: čl. 22
+2..i | d | SV | is a secondary technical, vocational or mixed school, or another kind of school, that fulfils the conditions for educational activity under the laws and bylaws and in which practical teaching is carried out under the curriculum
+3 | d | RB | has the basic aim of regulating the manner and conditions of organising and carrying out practical teaching outside schools in the Canton, that is at business entities
+4..a | d | RB | has the special aim of providing conditions for gaining, improving and developing professional knowledge and skills | c: in accordance with the needs and movements of the labour market
+4..b | d | RB | has the special aim of contributing to the competitiveness of the economy of the Canton and of Bosnia and Herzegovina
+4..c | d | RB | has the special aim of contributing to conditions for employment after secondary vocational education, further education and lifelong learning
+4..d | d | RB | has the special aim of promoting and developing entrepreneurship and the professional and career development of young people
+4..e | d | RB | has the special aim of harmonising the needs of secondary vocational education and training and of the labour market in the Canton
+5.1.a | d | BE | practical teaching may be carried out there only if it performs an activity that allows the professional knowledge and skills of the curriculum and the Plan of practical teaching to be passed on to pupils | c: with the other conditions of čl. 5 st. 1
+5.1.b | d | BE | practical teaching may be carried out there only if it has the premises, equipment and suitable means for the educational profile under the curriculum | c: with the other conditions of čl. 5 st. 1
+5.1.c | d | BE | practical teaching may be carried out there only if it appoints a mentor who fulfils the conditions of this Rulebook | c: with the other conditions of čl. 5 st. 1 | r: čl. 13 st. 1
+5.1.d | d | BE | practical teaching may be carried out there only if it provides the measures of protection at work under the regulations on protection at work | c: with the other conditions of čl. 5 st. 1
+5.2 | c | ST | establish whether the conditions of st. 1 are met | c: before the Cooperation Contract and the Practical Teaching Contract are concluded | r: čl. 5 st. 1
+6 | o | school and business entity (škola i privredni subjekt) | carry out practical teaching in accordance with the Zakon o srednjoj školi, this Rulebook, the curriculum for the educational profile, the Plan of practical teaching, the Cooperation Contract and the Practical Teaching Contract | c: at a business entity; PASSIVE | r: LSS
+7.1 | d | PL | defines the practical programme contents that the business entity is able to realise in its premises | c: having regard to its equipment and capability
+7.2 | d | PL | defines the content and the timetable of the practical teaching, the manner of realisation by place and the record of it | q: Planom izvođenja praktične nastave definiše se...evidencija realizacije izvođenja
+7.2 | o | school and business entity (škola i privredni subjekt) | adopt the Plan of practical teaching in cooperation | q: a isti se donosi u saradnji škole i privrednog subjekta
+7.3 | d | PL | is based on the contents or learning outcomes of the curriculum for practical teaching of the occupation
+7.4 | c | PLT | establish the Plan of practical teaching
+7.5 | d | PL | is an integral part of the Cooperation Contract
+7.6 | o | BE | realise the Plan of practical teaching, with the help of and in cooperation with the coordinator | c: by signing the Cooperation Contract
+8.1 | d | teaching lesson (nastavni sat) | lasts 45 minutes in general, professional-theoretical and practical teaching | c: LSS čl. 38 st. 1 has 40 minutes in a secondary school for pupils with difficulties in development | v: lesson_minutes=45 | r: LSS čl. 38 st. 1
+8.2 | o | SV | ensure that the pupil's total load of teaching and other direct educational work is not more than 35 lessons a week | v: lessons_per_week_max=35 | q: Škola je dužna osigurati...35 nastavnih sati sedmično | r: LSS čl. 37 st. 4
+8.2 | o | SV | ensure that the pupil does not have more than seven lessons of practical teaching in a day | v: lessons_per_day_max=7 | q: Škola je dužna osigurati … da u toku dana...praktične nastave | r: LSS čl. 37 st. 4
+8.3 | p | school and business entity (škola i privredni subjekt) | carry out practical teaching at the business entity between 07 and 19 hours in a five-day working week | c: 'se može realizirati'; PASSIVE | v: hour_from=7, hour_until=19, days_per_week=5
+8.4 | o | BE | provide pupils with at least 30 minutes of daily break | c: the practical teaching lasts continuously for four or more hours a day; PASSIVE | v: break_minutes_min=30, hours_per_day_min=4
+9.1 | x | PM | do practical teaching in especially heavy physical work, work under ground or under water, or other work that could harmfully and with increased risk affect life, health, development and morals | c: having regard to the pupil's psychophysical characteristics, in accordance with the laws and bylaws in force
+9.2 | p | PA | do practical teaching at certain posts with special working conditions | c: specific measures of protection at work are carried out; the pupil undergoes the prescribed medical examinations under the regulations on protection at work
+9.3 | o | P | acquire the contents on the basics of protection at work prescribed by the curriculum, or by the internal acts of the business entity | c: before the practical teaching starts; the internal acts where the practical teaching or a part of it is carried out at the business entity
+9.4 | o | P | be acquainted with the sources of danger, adopt safe working procedures and use protective means in accordance with the regulations on safety and protection at work | c: in each single activity during the practical teaching
+10 | o | M | supervise the practical teaching at the business entity | c: unless the Cooperation Contract lays down otherwise; PASSIVE
+11.1 | p | BE | pay the pupil a financial reward | c: during the practical teaching at the business entity; in accordance with the time spent there ('može dobiti')
+11.2 | o | BE | set the amount of the reward by its internal acts | r: čl. 11 st. 1
+12.1.a | o | BE | put at the pupil's disposal suitable working clothes and protective equipment | c: the regulations on protection at work or the internal acts of the business entity provide for this duty
+12.1.b | o | BE | put at the pupil's disposal the material, machines, tools and other means necessary for the practical teaching
+12.2 | p | BE | take on the duty to pay pupils the costs of transport, to insure the pupil additionally against the consequences of an accident during the practical teaching, or to take on the duty of insuring the pupil | c: in accordance with its internal acts, the Cooperation Contract and the Practical Teaching Contract | r: čl. 18 st. 1 tač. c
+13.1 | d | M | is a person with at least level III or IV of education and at least five years of work experience in the profession, or at least level V and at least three years | v: education_level_min=III, work_experience_years_min=5, education_level_min_alt=V, work_experience_years_min_alt=3
++ in cooperation with the coordinator and the practical teaching teacher
+13.2.a | o | M | plan the reception of pupils for practical teaching at the business entity
+13.2.b | o | M | organise the learning process at the business entity and assign pupils to the necessary work activities, for gaining professional knowledge and skills
+13.2.c | o | M | acquaint the pupil with protection at work under the internal acts of the business entity and the regulations
+13.2.d | o | M | take part in drawing up the Plan of practical teaching and monitor its realisation | r: čl. 7 st. 4
+13.2.e | o | M | supervise and organise the pupil's work at the business entity
+13.2.f | o | M | keep the necessary record of the pupils' practical teaching at the business entity
+13.2.g | o | M | take part in the assessment of pupils
++
+14.1.a | o | CT | be employed at the school in practical or professional-theoretical teaching | c: with the other conditions of čl. 14 st. 1
+14.1.b | o | CT | have at least five years of work experience in the profession | c: with the other conditions of čl. 14 st. 1 | v: work_experience_years_min=5 | r: LSS čl. 111 st. 7
+14.1.c | o | CT | have passed the pedagogical-psychological-didactic-methodical group of subjects | c: with the other conditions of čl. 14 st. 1 | r: LSS čl. 111 st. 7
+14.2 | d | CT | have the scope of work laid down by the Zakon o srednjoj školi, the curriculum and the Pedagogical standards | r: LSS
+15..a | c | MIN | adopt curricula for occupations in secondary vocational education and training
+15..b | o | MIN | keep a record of the practical teaching at business entities
+15..c | c | MIN | decide all questions on the organisation and carrying out of practical teaching at a business entity that are not regulated by this Rulebook or other regulations
+16.1 | o | KO | give support, to the greatest possible extent, in organising, carrying out, monitoring and improving practical teaching at business entities | q: Privredna komora...ovlaštenjima Komore
+16.1.a | c | KO | encourage and inform business entities about taking part in practical teaching
+16.1.b | c | KO | give support and help to business entities in carrying out practical teaching
+16.1.c | c | KO | carry out surveys and research on the needs of business entities and on requests and measures for improving practical teaching
+16.1.d | c | KO | give recommendations to the Ministry on ways of improving practical teaching at business entities
+17..a | o | BE | organise the implementation of the Plan of practical teaching and provide the conditions for achieving the aims of practical teaching in the set time
+17..b | o | BE | appoint a mentor | r: čl. 13 st. 1
+17..c | o | BE | put at the pupils' disposal the means necessary for practical teaching | r: čl. 12 st. 1
+17..d | o | BE | provide the necessary measures of pupils' protection at work under the regulations
+17..e | o | BE | take part in the assessment of pupils in accordance with the Zakon o srednjoj školi and the bylaws | c: in cases where that possibility is prescribed
+17..f | o | BE | provide pupils with free meals or pay a suitable allowance for meals in accordance with its internal acts | c: the duty is regulated in each case by the Cooperation Contract and the Practical Teaching Contract
+17..g | o | BE | cooperate with the coordinator and allow access to the place of practical teaching and inspection of its record | c: on the request of the school
+17..h | o | BE | keep a written record of the practical teaching
+17..i | o | BE | give information on the practical teaching | c: on the request of the Chamber or the Ministry
+17..j | o | BE | take part in solving conflict situations
+17..k | o | BE | ensure the confidentiality of pupils' personal data under the regulations on personal data protection | q: osiguranje povjerljivosti...ličnih podataka;
+17.2 | x | BE | give the pupil work other than that which ensures the gaining of knowledge and skills for the educational profile under the curriculum and the Plan of practical teaching | c: 'može dati učeniku samo one poslove'
+17.3 | d | AC | defines, together with the Practical Teaching Contract, the detailed powers and duties of the business entity on practical teaching
+18.1.a | o | SV | realise the programme contents prescribed by the curriculum
+18.1.b | o | SV | appoint a coordinator of the practical teaching carried out at business entities | r: čl. 14 st. 1
+18.1.c | o | SV | ensure that an insurance contract against accident during practical teaching is concluded for the benefit of the pupils who do it at business entities
+18.1.d | o | SV | keep a record of the Cooperation Contracts and Practical Teaching Contracts concluded | r: čl. 21 st. 3; čl. 22 st. 2
+18.1.e | o | SV | cooperate with the business entity and inform it of the pupils who attend practical teaching there
+18.1.f | o | SV | assess pupils in accordance with the Zakon o srednjoj školi and the bylaws | r: LSS
+18.1.g | o | SV | cooperate with the mentor, visit the place of practical teaching at the business entity and inspect its record
+18.1.h | o | SV | give information on the organisation and carrying out of practical teaching | c: on the request of the Chamber or the Ministry
+18.1.i | o | SV | take part in solving conflict situations
+18.1.j | o | SV | ensure the confidentiality of pupils' personal data under the regulations on personal data protection
+18.1.k | o | SV | ensure the confidentiality of the business secrets of the business entity
+18.1.l | o | SV | provide the pupils' practical teaching in school workshops | c: it cannot be carried out in the premises of the business entity
+18.1.m | o | SV | keep the work diary of the practical teaching carried out at the business entity
+18.1.n | o | SV | has the other powers and duties laid down by the Zakon o srednjoj školi or the bylaws | r: LSS
+18.2 | x | P | attend practical teaching at the business entity | c: the school has not fulfilled the insurance duty of st. 1 item c; except in the cases provided for by this Rulebook, which names none expressly; čl. 12 st. 2 lets the business entity take on the insurance | r: čl. 18 st. 1 tač. c; čl. 12 st. 2
+18.3 | d | AC | defines, together with the Practical Teaching Contract, the detailed powers and duties of the school on practical teaching at the business entity
+19..a | o | P | attend practical teaching regularly and do the assigned work activities conscientiously and responsibly
+19..b | o | P | act on the instructions and orders of the mentor or other persons authorised to give them | c: for other persons, the pupil has been told that they are authorised
+19..c | o | P | behave in accordance with the instructions of the business entity and the regulations on protection and safety at work and health protection, fire safety, and sanitary, technical and hygienic requirements
+19..d | o | P | wear the working and protective clothes that the business entity provides
+19..e | o | P | handle tools, machines and other equipment conscientiously and use them only for the entrusted tasks
+19..f | o | P | respect the internal acts of the business entity at which the practical teaching is carried out and this Rulebook
+19..g | o | P | guard the property and business secrets of the business entity | c: during the practical teaching and after it ends
+19..h | o | P | inform the business entity of the absence without delay, and the mentor of its reasons | c: absence from practical teaching at the business entity
+19..i | d | P | has the other rights and duties laid down by the Zakon o srednjoj školi and the bylaws | r: LSS
+20 | o* | contracting parties (ugovorne strane) | conclude two kinds of contract for practical teaching at a business entity: a) the Cooperation Contract, b) the Practical Teaching Contract | c: PASSIVE | v: count=2 | r: čl. 21; čl. 22
+21.1 | o* | ACP | put into the Cooperation Contract: a) data on the parties; b) the educational profile; c) the duties of the business entity in the practical teaching and that it carries them out at its own cost and responsibility; d) the duties of the school; e) the Plan of practical teaching; f) the start and duration of the practical teaching; g) the largest number of pupils the business entity can receive; h) the number of mentors it provides; i) the place and time; j) the duties to provide material, machines, tools and other conditions; k) the duties and rights of the mentor; l) provisions on the pupil's disciplinary liability and liability for damage; m) the term of the contract; n) the reasons for its end and termination; o) the manner of settling disputes; p) the date and signatures; r) other mutual rights and duties | q: Ugovor o saradnji sadrži sljedeće:
+21.2 | o | SV | be guided by the best interest of the pupil | c: when choosing the business entity
+21.3 | o | SV | keep the record of the Cooperation Contracts concluded | r: čl. 18 st. 1 tač. d
+21.4 | d | RB | includes the form of the Cooperation Contract between the school and the business entity as its integral part
+22.1 | o* | APP | put into the Practical Teaching Contract: a) data on the parties; b) identification data of the school; c) the pupil's educational profile; d) proof of general health fitness and of the prescribed health conditions for starting practical teaching (a medical certificate, and a sanitary booklet if it is necessary for the practical teaching); e) the duties and responsibilities of the business entity of čl. 17; f) the Plan of practical teaching; g) the start and duration; h) the rights and duties of the pupil; i) the place and time; j) data on the mentor; k) the time of the pupil's practical teaching at the business entity; l) the means for the pupil's work and other allowances 'under čl. 13'; m) a provision on the pupil's insurance in case of an accident at work; n) a provision on the pupil's disciplinary liability and liability for damage; o) the term of the contract; p) the reasons for its end and termination; q) the duties of the pupil and the business entity on termination; r) the manner of settling disputes; s) the date and signatures; t) other mutual rights and duties | c: item l) cites čl. 13, which is on the mentor, while the means for work and the allowances are in čl. 12 | q: Ugovor o izvođenju praktične nastave sadrži sljedeće: | r: čl. 17; čl. 13; čl. 12
+22.2 | o | SV | keep a record of the Practical Teaching Contracts, 'concluded between the business entity and the pupil' | c: under čl. 2 item h the school is a party to the contract too | r: čl. 2 tač. h; čl. 18 st. 1 tač. d
+22.3 | d | RB | includes the form of the Practical Teaching Contract as its integral part
+23.1 | p | APP | terminate the Practical Teaching Contract by agreement, or on the request of the pupil or the pupil's parent or guardian, the school or the business entity
++ the 15 days of čl. 23 st. 8 are left to the other party first
+23.2.a | p | PP | terminate the Practical Teaching Contract | c: the business entity does not fulfil its contractual duties | r: čl. 23 st. 8
+23.2.b | p | PP | terminate the Practical Teaching Contract | c: the business entity ceases to fulfil the conditions for the practical teaching or the relevant part of it | r: čl. 5 st. 1; čl. 23 st. 8
+23.2.c | p | PP | terminate the Practical Teaching Contract | c: the status of regular pupil of the school ends under the Zakon o srednjoj školi | r: čl. 23 st. 8
+23.2.d | p | PP | terminate the Practical Teaching Contract | c: the pupil's state of health has changed and in the opinion of the competent health institution the pupil cannot continue the education for the profile | r: čl. 23 st. 8
++
+23.3 | d | AP | is considered terminated | c: the business entity does not enable the pupil to do the practical teaching or a part of it in the agreed time; the text calls the contract 'Ugovor o praktičnom obrazovanju', a name the Rulebook does not define
++ the 15 days of čl. 23 st. 8 are left to the other party first
+23.4.a | p | BE | terminate the Practical Teaching Contract | c: the contract was concluded on the basis of false data and documents | r: čl. 23 st. 8
+23.4.b | p | BE | terminate the Practical Teaching Contract | c: the pupil is often absent from practical teaching without justified reasons, under the Zakon o srednjoj školi or the school's Rules | r: čl. 23 st. 8
+23.4.c | p | BE | terminate the Practical Teaching Contract | c: the pupil's state of health has changed and in the opinion of the competent health institution the pupil cannot continue the education for the profile | r: čl. 23 st. 8
+23.4.d | p | BE | terminate the Practical Teaching Contract | c: the pupil breaches the duties laid down by the Zakon o srednjoj školi and other regulations, the contract and the internal acts of the business entity | r: čl. 23 st. 8
+23.4.e | p | BE | terminate the Practical Teaching Contract | c: the status of regular pupil ends under the Zakon o srednjoj školi | r: čl. 23 st. 8
+23.5.a | p | SV | terminate the Practical Teaching Contract | c: the business entity does not fulfil its contractual duties | r: čl. 23 st. 8
+23.5.b | p | SV | terminate the Practical Teaching Contract | c: the business entity ceases to fulfil the conditions for the practical teaching or a part of it laid down by this Rulebook and the Zakon o srednjoj školi | r: čl. 5 st. 1; čl. 23 st. 8
++
+23.6 | o | SV | enable the pupil to conclude a new contract with another business entity | c: the Practical Teaching Contract was terminated because the business entity could not fulfil its contractual duties
+23.7 | p | P | continue the practical teaching in the school workshops | c: the school does not enable practical teaching at another business entity | r: čl. 23 st. 6
+23.8 | o | APP | leave the other party an additional 15 days to fulfil the contractual duties | c: the party terminates the Practical Teaching Contract, in every case of termination except that of st. 3 | v: deadline_days=15 | r: čl. 23 st. 3
+23.9 | d | AP | has the effects of termination | c: the other party does not fulfil its duties by the end of the additional period of st. 8 | r: čl. 23 st. 8
+23.10 | d | RB | includes the form for terminating the Practical Teaching Contract as its integral part
+24.1 | p | ACP | terminate the Cooperation Contract by agreement of the parties, or on the request of the school or the business entity
++ the 15 days of čl. 24 st. 5 are left to the other party first
+24.2.c | p | SV | terminate the Cooperation Contract | c: the business entity does not fulfil its contractual duties or is late with them; the first item of the list is printed 'c)' | r: čl. 24 st. 5
+24.2.d | p | SV | terminate the Cooperation Contract | c: the business entity ceases to fulfil the conditions for the practical teaching or a part of it laid down by this Rulebook and the Zakon o srednjoj školi | r: čl. 5 st. 1; čl. 24 st. 5
+24.2.e | p | SV | terminate the Cooperation Contract | c: bankruptcy or liquidation proceedings, or proceedings aimed at ending the existence of the business entity, are opened against it | r: čl. 24 st. 5
+24.2.f | p | SV | terminate the Cooperation Contract | c: changed circumstances: circumstances arising after its conclusion hinder a party's performance or prevent the purpose of the contract, so much that it plainly no longer meets the parties' expectations and it would by general opinion be unjust to keep it in force | r: čl. 24 st. 5
+24.2.g | p | SV | terminate the Cooperation Contract | c: other cases provided for by the FBiH Zakon o obligacionim odnosima | r: čl. 24 st. 5; Zakon o obligacionim odnosima
++
+24.3 | d | AC | is considered terminated | c: the business entity does not enable pupils to do the practical teaching or a part of it in the agreed time
++ the 15 days of čl. 24 st. 5 are left to the other party first
+24.4.a | p | BE | terminate the Cooperation Contract | c: the school does not fulfil its contractual duties or is late with them | r: čl. 24 st. 5
+24.4.b | p | BE | terminate the Cooperation Contract | c: changed circumstances: circumstances arising after its conclusion hinder a party's performance or prevent the purpose of the contract, so much that it plainly no longer meets the parties' expectations and it would by general opinion be unjust to keep it in force | r: čl. 24 st. 5
+24.4.c | p | BE | terminate the Cooperation Contract | c: other cases provided for by the FBiH Zakon o obligacionim odnosima | r: čl. 24 st. 5; Zakon o obligacionim odnosima
++
+24.5 | o | ACP | leave the other party an additional 15 days to fulfil the contractual duties | c: the party terminates the Cooperation Contract, in every case of termination except that of st. 3 | v: deadline_days=15 | r: čl. 24 st. 3
+24.6 | d | AC | has the effects of termination | c: the other party does not fulfil its duties by the end of the additional period of st. 5 | r: čl. 24 st. 5
+24.7 | d | AP | ends | c: the Cooperation Contract is terminated
+25.1 | o | M | monitor continuously the pupil's progress during practical teaching at the business entity | c: in cooperation with the coordinator and the practical teaching teacher
+25.2 | o | SV | assess pupils by the procedure and in the manner of the curriculum for the educational profile, the Zakon o srednjoj školi and the bylaws | c: PASSIVE; čl. 18 st. 1 item f names the school | r: LSS; čl. 18 st. 1 tač. f
+26 | d | RB | the Zakon o srednjoj školi and the bylaws in force apply to the conditions, content, organisation and other questions of the final examination and the matura | r: LSS
+27 | d | RB | enters into force on the eighth day after its publication in Službene novine Zeničko-dobojskog kantona | c: published in 3/19 on 28. 3. 2019 | v: in_force_days_after_publication=8 | q: Pravilnik stupa na snagu...kantona“
+27 | d | RB | applies from the school year printed as '2019/2000' | c: read as 2019/2020, the school year after the publication (28. 3. 2019) | q: primjenjivat će se od školske 2019/2000. godine
+@ canton-zenicko-dobojski/pravilnik-o-nacinu-provjere-i-verifikacije-poslodavaca-kod-kojih-se-obavlja-praktican-rad
+1 | d | RB | governs the manner of checking and verifying employers at which practical work or practical teaching is done within adult education programmes, and the content and manner of keeping the Single Register of those employers | r: LAO čl. 18 st. 3
+2 | d | RB | expressions in the masculine or feminine gender cover both genders
+3..a | d | adult (odrasli) | is a person over 15 who has not completed primary education, a person over 18 who completed primary education in regular schooling, or another person in education, without the status of pupil or student | v: age_years_above=15, age_years_above_primary_completed=18 | r: LAO čl. 2 tač. a
+3..b | d | PT | is the form of teaching carried out at business entities that have suitable modern equipment, technical and technological means and other suitable conditions under the curriculum of the occupation | c: čl. 4 and LAO čl. 19 st. 1 also allow it at an adult education provider | r: čl. 4; LAO čl. 19 st. 1
+3..c | d | skills (vještine) | are the ability to apply knowledge and use 'know-how' principles to carry out a task and solve a problem
+3..d | d | contract (ugovor) | is a legally binding relation between two or more parties for achieving certain legal effects
+3..e | d | KO | is an independent, non-governmental, non-profit association under public law of legal and natural persons who perform an economic activity in the Canton
+3..f | d | register (registar) | is a list or inventory
+4 | p | OR | have the practical teaching of adult learners carried out at an adult education provider or at an employer | c: PASSIVE; for an employer: the employer performs the activity for which the learners are educated and is entered in the Single Register | r: LAO čl. 18 st. 2 tač. e; LAO čl. 19 st. 1
+5 | o | MO | inform the Chamber of Commerce, the Chamber of Crafts and the representative employers' associations of the Canton of the possibilities of practical teaching at employers | c: after an adult education programme in the field is adopted or approved
+6.3 | o | E | submit the request for approval of practical work or practical teaching to the Chamber of Commerce on form no. 1 | c: the paragraph is the first of the article, printed '(3)'
+6.4.a | o | E | enclose the certificate of registration with the tax authorities (tax identification number) | c: with the request for approval; the text cites 'zahtjev iz stava (1)', printed as st. (3) | r: čl. 6 st. 3
+6.4.b | o | E | enclose the notice of the legal person's classification by activity | c: with the request for approval | r: čl. 6 st. 3
+6.4.c | o | E | enclose proof of the qualifications of the employees who train the learners | c: with the request for approval | r: čl. 6 st. 3; čl. 8 st. 4
+6.4.d | o | E | enclose a statement of the authorised person at the adult education provider that the employer fulfils the material and technical conditions for training learners under the approved programme | c: with the request for approval | r: čl. 6 st. 3; čl. 8 st. 1
+7.1 | o | KO | establish whether the employer has enclosed all the proof and make a decision (rješenje) on it | c: on the basis of the documents of čl. 6 'stav (2)', printed as st. (4) | r: čl. 6 st. 4
+7.2 | o | KO | give the employer an additional period of at most 30 days to complete or correct the request | c: the request does not contain all the proof of čl. 6 | v: deadline_days_max=30 | r: čl. 6 st. 4
+7.3 | o | KO | reject the request by a conclusion (zaključak); it is considered not submitted | c: the request is not corrected or completed in the period; PASSIVE | r: čl. 7 st. 2
+7.4 | o | E | submit to the Chamber of Commerce the request for entry in the Single Register on form no. 2 | c: after the decision of st. 1 is made | r: čl. 7 st. 1
+8.1 | o | E | fulfil the technical and/or staff conditions laid down by the adult education programme for practical work or practical teaching in the employer's premises
+8.2 | o | E | keep the learner's practical education to at most eight hours a day | c: PASSIVE | v: hours_per_day_max=8
+8.3 | o | E | provide the learner with a break of at least 30 minutes | c: the practical teaching lasts continuously for four or more hours a day; PASSIVE | v: break_minutes_min=30, hours_per_day_min=4
+8.4 | o | EE | fulfil the conditions of qualification laid down by the adult education programme | q: Zaposleni kod Poslodavca...programom obrazovanja odraslih i
+8.4 | o | EE | attend the training organised by the Chamber of Commerce, the Chamber of Crafts and the representative employers' associations of the Canton | q: prisustvovati usavršavanju...Zeničko-dobojskog kantona.
+9.3 | o | OE | regulate their mutual rights and duties by a contract that contains: a) the kind and name of the programme and the skills, knowledge and abilities gained; b) the names and total number of the learners who are practically educated at the employer; c) the duration of the practical training at the employer; d) the duty to check the learners' practical knowledge, skills and abilities; e) the manner of the practical education; f) the manner of paying for it | c: the only paragraph of the article, printed '(3)' | q: Međusobna prava...ugovorom koji sadrži: | r: LAO čl. 19 st. 2
+= 9 | the action of the norm on st. (3), the article's only paragraph, names every item of the list.
+10.1 | o* | LE | regulate their mutual rights and duties by a practical work contract (ugovor o praktičnom radu) that contains general data on the parties: a) the learner's name; b) date and place of birth; c) residence; d) the employer's name, seat and address; e) the kind of the employer's activity | q: Međusobna prava...ugovornim stranama: | r: LAO čl. 19 st. 2
+10.2 | o* | LE | have in the practical work contract as mutual rights and duties: a) the occupation, knowledge, skills and abilities for which the learner is educated or trained; b) the start and duration of the education or training; c) the name of the employee with suitable professional education who is responsible for the learner's practical education; d) the extent of practical training and knowledge that the employer must provide | c: the lead-in has no verb; read with čl. 10 st. 1 as contents of the contract | q: Međusobna prava i obaveze ugovornih strana: | r: čl. 10 st. 1
+10.3.a | o | E | acquaint the learner with the regulations on protection at work and provide all the necessary measures of protection at work for the learner
+10.3.b | x | E | engage the learner in work not connected with the learner's practical education
+10.3.c | o | L | fulfil the learner's teaching duties
+10.3.d | o | L | attend practical teaching regularly and keep the diary of practical teaching
+10.3.e | o | L | behave during the practical education in accordance with the rules and instructions of the employer and the adult education provider
+10.3.f | o | L | keep the employer's business secrets
+10.3.g | o | L | behave in accordance with the regulations on protection at work
+10.3.h | o | LE | respect the conditions for termination of the contract and the agreed court jurisdiction | c: termination of the contract; a dispute
+11.1 | c | KO | keep the Single Register in written and electronic form, in cooperation with the Chamber of Crafts and the representative employers' associations of the Canton | c: LAO čl. 18 st. 2 tač. e says that the two chambers and the representative employers' associations keep registers of employers | r: LAO čl. 18 st. 2 tač. e
+11.2 | o | KO | keep the written form of the Single Register as a book of A-3 format, hard bound, with dark blue covers | c: PASSIVE | v: format=A-3
+11.3 | o | KO | have on the covers of the Single Register, in the upper middle part, in black capital letters 'Bosna i Hercegovina, Federacija Bosne i Hercegovine, Zeničko-dobojski kanton, Privredna komora Zeničko-dobojskog kantona', and in the middle 'Jedinstveni registar poslodavaca kod kojih se obavlja praktični rad/praktična nastava' | c: the sentence is printed without its first word ('gornjem srednjem dijelu'); PASSIVE
+11.4 | o | KO | have the sheets of the Single Register made of white paper with numbered pages | c: PASSIVE
+11.5 | o* | KO | keep in the Single Register: a) the number of the entry and its page; b) the employer's name, seat and address; c) the tax identification number; d) the employer's activity; e) the name and kind of the adult education programme for which the employer has the premises, material, technical and/or staff conditions; f) the names and kind of qualification of the employees who do the practical training; g) the column 'verification of the employer' with the sub-columns body that made the decision, and number and date of the decision; h) the column 'change of data on the conditions' with the same sub-columns; i) the column 'deletion from the register' with the same sub-columns; j) the name of the person authorised to keep the Single Register; k) the number and date of the entry | q: Registar iz stava (1) ovog člana sadrži: | r: čl. 11 st. 1
+11.6 | d | REG | has the layout, in written and electronic form, shown on form no. 3, which is an integral part of this Rulebook
+12.1 | o | E | report to the Chamber of Commerce within eight days the changes that concern the conditions for practical education | c: the employer is entered in the Single Register; such changes occur | v: deadline_days=8, deadline_from=occurrence of the change (the text names no start)
+12.2 | o | KO | change the data in the Single Register | c: in the case of st. 1 | r: čl. 12 st. 1
+13.1 | o | KO | delete the employer from the Single Register | c: the employer does not fulfil the conditions for practical work or practical teaching; PASSIVE | r: čl. 8 st. 1; čl. 13 st. 3
+13.2 | o | KO | enter the deletion of the employer in the column 'izmjena podataka', with the number and date of the act on the deletion | c: PASSIVE; čl. 11 st. 5 item i has a separate column 'brisanje iz registra' | r: čl. 11 st. 5 tač. i; čl. 11 st. 5 tač. h
+13.3 | c | KO | make the decision (rješenje) on the deletion of the employer from the Single Register
+14.1 | o | KOR | cross out smaller mistakes in the register with a horizontal red line and enter the correct text above | c: PASSIVE; čl. 14 st. 2 names the person | r: čl. 14 st. 2
+14.2 | o | KOR | make and sign the correction
+14.3 | o | KOR | sign next to the corrected text in the written form and put a note in the text in the electronic form | c: PASSIVE; čl. 14 st. 2 names the person | r: čl. 14 st. 2
+14.4 | o | KOR | annul the whole entry in the written form by crossing out the register page with a slanting red line and make the entry on the first free page; in the electronic form delete the text, leaving a note on the deleted text | c: bigger mistakes; PASSIVE; čl. 14 st. 2 names the person | r: čl. 14 st. 2
+15 | o | E | pay a fee to the Chamber of Commerce under the Decision on the fee for entry in the Single Register | c: when submitting the request of čl. 6 | q: Poslodavac prilikom...praktična nastava | r: čl. 6 st. 3
+15 | c | KO | adopt the Decision on the amount of the fee for entry in the Single Register | q: Odlukom o visini naknade...kantona.
+16.4 | d | RB | repeals the rulebook of the same title, Službene novine Zeničko-dobojskog kantona 5/16 | c: on its entry into force
+16.5 | d | RB | enters into force on the eighth day after its publication in Službene novine Zeničko-dobojskog kantona | c: published in 18/19 on 7. 10. 2019 | v: in_force_days_after_publication=8
