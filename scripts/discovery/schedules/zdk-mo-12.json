@@ -1,0 +1,197 @@
+{
+ "act_dir": "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+ "act": "Zakon o mirnom okupljanju",
+ "jurisdiction": "canton-zenicko-dobojski",
+ "canton_name": "Zeničko-dobojski",
+ "rank": "law",
+ "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+ "version": "Službene novine Zeničko-dobojskog kantona 18/23, as read in corpus/",
+ "id": "zdk-mo-12",
+ "module": "ZdkMo12",
+ "title": "Zeničko-dobojski law on peaceful assembly čl. 11 st. 1 and čl. 12: whether the police are given notice",
+ "situation": {
+  "name": "Assembly",
+  "doc": "A peaceful assembly, by whether it is spontaneous, a meeting of an organisation in a closed room, a gathering for an interest without income in a closed room, and whether the organiser finds extra security measures needed."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "spont",
+   "kind": "bool",
+   "name": "spontano okupljanje",
+   "evidence": {
+    "article": "čl. 12 st. 1 tač. a",
+    "quote": "spontanog mirnog okupljanja"
+   }
+  },
+  {
+   "field": "org",
+   "kind": "bool",
+   "name": "sastanak ili okupljanje organizacije u zatvorenom prostoru",
+   "evidence": {
+    "article": "čl. 12 st. 1 tač. b",
+    "quote": "koji se održavaju u zatvorenom prostoru"
+   }
+  },
+  {
+   "field": "interes",
+   "kind": "bool",
+   "name": "okupljanje radi privrednih, vjerskih i drugih interesa bez prihoda, u zatvorenom prostoru",
+   "evidence": {
+    "article": "čl. 12 st. 1 tač. c",
+    "quote": "kojem je svrha ostvarivanje"
+   }
+  },
+  {
+   "field": "mjere",
+   "kind": "bool",
+   "name": "organizator smatra da su potrebne dodatne sigurnosne mjere",
+   "evidence": {
+    "article": "čl. 12",
+    "quote": "potrebno preduzeti dodatne sigurnosne mjere"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Notice",
+  "doc": "whether notice is given",
+  "values": [
+   {
+    "ctor": "da",
+    "label": "dostavlja",
+    "spellings": [
+     "dostavlja",
+     "obavještava"
+    ]
+   },
+   {
+    "ctor": "ne",
+    "label": "se ne dostavlja"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every peaceful assembly",
+  "evidence": {
+   "article": "čl. 11 st. 1",
+   "quote": "Organizator mirnog okupljanja dostavlja"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 11 st. 1",
+   "norm": "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju#cl-11-1",
+   "given": [],
+   "when": [],
+   "out": "da",
+   "evidence": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj policijskoj stanici (u daljnjem tekstu: policijska stanica), obavještenje o održavanju mirnog okupljanja (u daljnjem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+  },
+  {
+   "cite": "čl. 12 st. 1 tač. a",
+   "norm": "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju#cl-12-1-ta",
+   "given": [
+    [
+     "spont",
+     true,
+     "spontanog mirnog okupljanja"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "a) radi održavanja spontanog mirnog okupljanja;"
+  },
+  {
+   "cite": "čl. 12 st. 1 tač. b",
+   "norm": "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju#cl-12-1-tb",
+   "given": [
+    [
+     "org",
+     true,
+     "koji se održavaju u zatvorenom prostoru"
+    ]
+   ],
+   "when": [],
+   "unless": [
+    {
+     "field": "mjere",
+     "is": true,
+     "cite": "čl. 12",
+     "words": "Izuzetno od stava",
+     "reading": "The paragraph names the items as the rule it is an exception to."
+    }
+   ],
+   "out": "ne",
+   "evidence": "b) radi održavanja sastanaka, tribina, okruglih stolova ili okupljanja registrovanih političkih stranaka, sindikalnih i drugih organizacija ili udruženja koji se održavaju u zatvorenom prostoru;"
+  },
+  {
+   "cite": "čl. 12 st. 1 tač. c",
+   "norm": "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju#cl-12-1-tc",
+   "given": [
+    [
+     "interes",
+     true,
+     "kojem je svrha ostvarivanje"
+    ]
+   ],
+   "when": [],
+   "unless": [
+    {
+     "field": "mjere",
+     "is": true,
+     "cite": "čl. 12",
+     "words": "Izuzetno od stava",
+     "reading": "The paragraph names the items as the rule it is an exception to."
+    }
+   ],
+   "out": "ne",
+   "evidence": "c) kojem je svrha ostvarivanje privrednih, vjerskih, kulturnih, tradicionalnih, humanitarnih, sportskih, zabavnih i drugih interesa, a koje nema za cilj ostvarivanje prihoda i ako se održava u zatvorenom prostoru."
+  },
+  {
+   "cite": "čl. 12",
+   "norm": "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju#cl-12",
+   "given": [
+    [
+     "org",
+     true,
+     "tački b) i c)"
+    ],
+    [
+     "mjere",
+     true,
+     "potrebno preduzeti dodatne sigurnosne mjere"
+    ]
+   ],
+   "when": [],
+   "out": "da",
+   "evidence": "(1) Izuzetno od stava (1) tački b) i c) ovog člana organizator mirnog okupljanja obavještava Policijsku stanicu o održavanju mirnog okupljanja kada smatra da je s obzirom na broj učesnika ili prirodu okupljanja potrebno preduzeti dodatne sigurnosne mjere za osiguranje mirnog okupljanja.",
+   "or": [
+    {
+     "given": [
+      [
+       "interes",
+       true,
+       "tački b) i c)"
+      ],
+      [
+       "mjere",
+       true,
+       "potrebno preduzeti dodatne sigurnosne mjere"
+      ]
+     ],
+     "when": [],
+     "evidence": "(1) Izuzetno od stava (1) tački b) i c) ovog člana organizator mirnog okupljanja obavještava Policijsku stanicu o održavanju mirnog okupljanja kada smatra da je s obzirom na broj učesnika ili prirodu okupljanja potrebno preduzeti dodatne sigurnosne mjere za osiguranje mirnog okupljanja."
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back.",
+  "The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right.",
+  "St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

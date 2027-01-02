@@ -1,0 +1,81 @@
+{
+ "act_dir": "canton-sarajevo/zakon-o-javnom-okupljanju",
+ "act": "Zakon o javnom okupljanju",
+ "jurisdiction": "canton-sarajevo",
+ "canton_name": "Sarajevo",
+ "rank": "law",
+ "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+ "version": "Službene novine Kantona Sarajevo 32/09, 11/11, as read in corpus/",
+ "id": "ks-zjo-10-rok",
+ "module": "KsZjo10Rok",
+ "title": "Sarajevo law on gatherings čl. 10: how long before a peaceful assembly it is notified",
+ "situation": {
+  "name": "Notice",
+  "doc": "A peaceful assembly that is notified, by whether specially justified reasons kept the organiser from the ordinary period."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "razlozi",
+   "kind": "bool",
+   "name": "naročito opravdani razlozi",
+   "evidence": {
+    "article": "čl. 10 st. 4",
+    "quote": "iz naročito opravdanih razloga"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Period",
+  "doc": "the last moment of the notice",
+  "values": [
+   {
+    "ctor": "redovni",
+    "label": "pet dana"
+   },
+   {
+    "ctor": "kraci",
+    "label": "48 sati"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every assembly that is notified",
+  "evidence": {
+   "article": "čl. 10 st. 2",
+   "quote": "pet dana"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 10 st. 2",
+   "norm": "canton-sarajevo/zakon-o-javnom-okupljanju#cl-10-2",
+   "given": [],
+   "when": [],
+   "out": "redovni",
+   "evidence": "(2) Prijava iz stava (1) ovog člana podnosi se najkasnije pet dana prije početka održavanja mirnog okupljanja."
+  },
+  {
+   "cite": "čl. 10 st. 4",
+   "norm": "canton-sarajevo/zakon-o-javnom-okupljanju#cl-10-4",
+   "given": [
+    [
+     "razlozi",
+     true,
+     "iz naročito opravdanih razloga"
+    ]
+   ],
+   "when": [],
+   "out": "kraci",
+   "evidence": "(4) Izuzetno od stava (2) ovog člana, iz naročito opravdanih razloga, prijava se može podnijeti najkasnije 48 sati prije početka održavanja mirnog okupljanja, uz obrazloženje neprijavljivanja u roku iz stava (2) ovog člana."
+  }
+ ],
+ "readings": [
+  "The number is the outcome, not a threshold: the grid asks which period holds in which case. The shorter period is written as the exception to the ordinary one. What a specially justified reason is, is an open term in the laws that do not define it."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

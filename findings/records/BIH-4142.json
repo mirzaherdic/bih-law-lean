@@ -1,0 +1,63 @@
+{
+  "id": "BIH-4142",
+  "title": "Peaceful assembly in Bosansko-podrinjski kanton reported less than 48 hours before it begins: the police must ban it as reported late, by a decision made at least 48 hours before (Zakon o javnom okupljanju čl. 16 st. 1 tač. j with čl. 16 st. 2)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о јавном окупљању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+      "article": "čl. 16 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+      "quote": "(1) Полицијска управа рјешењем ће забранити одржавање мирног окупљања ако:"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о јавном окупљању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+      "article": "čl. 16 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+      "quote": "ј) мирно окупљање није благовремено и уредно пријављено."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о јавном окупљању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+      "article": "čl. 16 st. 2",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+      "quote": "(2) Рјешење из става (1) овог члана мора се донијети најкасније 48 сати прије пријављеног почетка одржавања мирног окупљања."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о јавном окупљању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+      "article": "čl. 12 st. 2",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+      "quote": "(2) Пријава из става (1) овог члана подноси се Полицијској управи Горажде (у даљем тексту: Полицијска управа), најкасније пет дана прије почетка одржавања мирног окупљања."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о јавном окупљању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+      "article": "čl. 12 st. 3",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+      "quote": "(3) Изузетно од става (2) овог члана, а из нарочито оправданих разлога, пријава се може поднијети најкасније 72 сата прије почетка одржавања мирног окупљања, уз образложење непријављивања у року из става (2) овог члана."
+    }
+  ],
+  "explanation": "Who: the police body that receives the report. Witness: an organiser reports a protest twelve hours before it begins; the police had not heard of it. The report is late (due five days before, or 72 hours for specially justified reasons), so čl. 16 st. 1 tač. j orders the ban ('ће забранити'); čl. 16 st. 2 sets the last hour for that decision, 48 hours before the beginning, and it had passed when the report arrived. BIH-3380, the same order against the freedom of assembly, leaves these reports out of its model. Čl. 22 tač. e does not close the hole: it lets officers stop an assembly that is not reported or is banned, and this one is reported and not banned. Čl. 25 applies čl. 14 to 23 and the ordinary period of čl. 12 to public events, which are treated alike. The doubt is that of BIH-3801, which was proved twice and stays a candidate for it: is the hour the last moment of a duty that remains, or the limit of the power to ban, after which the order of st. 1 asks nothing? On the second reading the duty can always be met. For the first: both sentences are orders, the law does not say what follows once the hour has passed, and the ground is lateness itself, so the ban would never reach the latest reports. For the second: the hour protects the organiser, who must be able to appeal and call the event off. Whoever decides BIH-3801 decides this one; a proof of its own would repeat the doubt, so no certify session is asked for. The ground of security measures not carried out has the same shape in part: the order under čl. 14 st. 2 has no last hour, so a refusal can become known after the last hour; it is named here and not claimed. Searched in MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md); the schedules of the search do not take the pair, since the hour is the outcome and not a condition.",
+  "found_in": "MH-2845",
+  "found_at": "2027-01-02",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "an assembly is reported twelve hours before its beginning, so it is not reported in time",
+    "why_impossible": "the decision that bans it must be made at least 48 hours before the beginning, and that moment had passed when the report arrived"
+  }
+}

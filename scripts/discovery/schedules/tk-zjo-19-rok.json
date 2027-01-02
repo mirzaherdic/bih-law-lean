@@ -1,0 +1,81 @@
+{
+ "act_dir": "canton-tuzlanski/zakon-o-javnom-okupljanju",
+ "act": "Zakon o javnom okupljanju",
+ "jurisdiction": "canton-tuzlanski",
+ "canton_name": "Tuzlanski",
+ "rank": "law",
+ "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+ "version": "Službene novine Tuzlanskog kantona 1/12, 11/15, as read in corpus/",
+ "id": "tk-zjo-19-rok",
+ "module": "TkZjo19Rok",
+ "title": "Tuzlanski law on gatherings čl. 19: the period for the decision on the appeal, by the period of the notice",
+ "situation": {
+  "name": "Case",
+  "doc": "A peaceful assembly whose decision on the appeal is in question, by whether it was notified in the shorter period for specially justified reasons."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "kasna",
+   "kind": "bool",
+   "name": "obavijest u kraćem roku iz opravdanih razloga",
+   "evidence": {
+    "article": "čl. 19 st. 4",
+    "quote": "u slučajevima iz članka 10. stavak (5)"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Period",
+  "doc": "the period for the decision on the appeal",
+  "values": [
+   {
+    "ctor": "redovni",
+    "label": "24 sata"
+   },
+   {
+    "ctor": "kraci",
+    "label": "12 sati"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every such decision",
+  "evidence": {
+   "article": "čl. 19 st. 4",
+   "quote": "24 sata"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 19 st. 4 clause 2",
+   "norm": "canton-tuzlanski/zakon-o-javnom-okupljanju#cl-19-4",
+   "given": [],
+   "when": [],
+   "out": "redovni",
+   "evidence": "rješenje po žalbi se mora donijeti i dostaviti podnosiocu žalbe najkasnije u roku od 24 sata od prijema žalbe"
+  },
+  {
+   "cite": "čl. 19 st. 4 clause 3",
+   "norm": "canton-tuzlanski/zakon-o-javnom-okupljanju#cl-19-4.2",
+   "given": [
+    [
+     "kasna",
+     true,
+     "u slučajevima iz članka 10. stavak (5)"
+    ]
+   ],
+   "when": [],
+   "out": "kraci",
+   "evidence": "izuzetno u slučajevima iz članka 10. stavak (5) mora se završiti najkasnije u roku od 12 sati od prijema žalbe."
+  }
+ ],
+ "readings": [
+  "The number is the outcome, not a threshold: the grid asks which period holds in which case. The second clause is the narrower case."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

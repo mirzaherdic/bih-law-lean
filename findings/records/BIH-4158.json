@@ -1,0 +1,36 @@
+{
+  "id": "BIH-4158",
+  "title": "Kanton Sarajevo Zakon o javnom okupljanju čl. 34: rules for other forms of public gathering 'ako im je cilj ostvarivanje finansijske koristi', while čl. 32 st. 1 defines those forms as gatherings that do not aim at income",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+      "article": "čl. 34",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+      "quote": "Odredbe od člana 17. od člana 24. ovog Zakona, shodno se primjenjuju i na druge oblike javnih okupljanja ako im je cilj ostvarivanje finansijske koristi."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+      "article": "čl. 32 st. 1",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+      "quote": "(1) Pod drugim oblicima okupljanja podrazumijevaju se okupljanja kojima je svrha ostvarivanje privrednih, vjerskih, kulturnih, humanitarnih, sportskih, zabavnih i drugih interesa koja nemaju za cilj ostvarivanje prihoda."
+    }
+  ],
+  "explanation": "Who: the police and the organiser of another form of gathering. Čl. 34 applies the articles on appeal, foreigners, the organiser, the leader, stewards, measures and stopping to other forms of public gathering on one condition, that they aim at financial benefit. Čl. 32 st. 1 defines the other forms as gatherings for economic, religious, cultural and other interests 'koja nemaju za cilj ostvarivanje prihoda'. If a gathering that aims at financial benefit aims at income, no gathering meets both, and čl. 34 never applies; a gathering for income within a registered activity is a public event (čl. 25) with its own rules. Doubts: (1) 'finansijska korist' may be wider than 'prihod': a saving, or a collection for someone else, could be a benefit without income; then the rule has cases. (2) čl. 32 st. 1 names 'privredni' interests, which suggests that some material benefit is meant to be possible. (3) 'drugi oblici javnih okupljanja' of čl. 34 may be read as every gathering that is neither an assembly nor an event, also one for income outside a registered activity; the definition does not take it in. The text of čl. 34 is that of 32/09: 11/11 changed čl. 30 and 33 only. The misprinted range ('od člana 17. od člana 24.') was noted in MH-2036 and plays no part. The Tuzlanski law applies the like articles to other forms of gathering without such a condition (čl. 37), and so does the Bosansko-podrinjski (čl. 29). Found in MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md).",
+  "found_in": "MH-2845",
+  "found_at": "2027-01-02",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "ako im je cilj ostvarivanje finansijske koristi",
+    "why_unsatisfiable": "the rule speaks of other forms of gathering, which čl. 32 st. 1 defines as gatherings that do not aim at income; a gathering that aims at financial benefit aims at income"
+  }
+}

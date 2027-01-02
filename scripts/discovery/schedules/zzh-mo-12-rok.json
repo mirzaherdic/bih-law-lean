@@ -1,0 +1,81 @@
+{
+ "act_dir": "canton-zapadnohercegovacki/zakon-o-mirnom-okupljanju",
+ "act": "Zakon o mirnom okupljanju",
+ "jurisdiction": "canton-zapadnohercegovacki",
+ "canton_name": "Zapadnohercegovački",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Zapadnohercegovačke 17/24",
+ "version": "Narodne novine Županije Zapadnohercegovačke 17/24, as read in corpus/",
+ "id": "zzh-mo-12-rok",
+ "module": "ZzhMo12Rok",
+ "title": "Zapadnohercegovački law on gatherings čl. 12: how long before a peaceful assembly it is notified",
+ "situation": {
+  "name": "Notice",
+  "doc": "A peaceful assembly that is notified, by whether specially justified reasons kept the organiser from the ordinary period."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "razlozi",
+   "kind": "bool",
+   "name": "naročito opravdani razlozi",
+   "evidence": {
+    "article": "čl. 12 st. 3",
+    "quote": "iz naročito opravdanih razloga"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Period",
+  "doc": "the last moment of the notice",
+  "values": [
+   {
+    "ctor": "redovni",
+    "label": "pet dana"
+   },
+   {
+    "ctor": "kraci",
+    "label": "48 sati"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every assembly that is notified",
+  "evidence": {
+   "article": "čl. 12 st. 1",
+   "quote": "pet dana"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 12 st. 1",
+   "norm": "canton-zapadnohercegovacki/zakon-o-mirnom-okupljanju#cl-12-1",
+   "given": [],
+   "when": [],
+   "out": "redovni",
+   "evidence": "(1) Organizator mirnog okupljanja dostavlja obavijest o održavanju mirnog okupljanja (u daljnjem tekstu: obavijest), mjesno nadležnoj Policijskoj upravi, a ako se održava na području dvije ili više policijskih uprava, onda Upravi policije najkasnije pet dana prije održavanja mirnog okupljanja."
+  },
+  {
+   "cite": "čl. 12 st. 3",
+   "norm": "canton-zapadnohercegovacki/zakon-o-mirnom-okupljanju#cl-12-3",
+   "given": [
+    [
+     "razlozi",
+     true,
+     "iz naročito opravdanih razloga"
+    ]
+   ],
+   "when": [],
+   "out": "kraci",
+   "evidence": "(3) Izuzetno od stavka (2) ovog članka obavijest se dostavlja najkasnije 48 sati prije održavanja mirnog okupljanja kada organizator mirnog okupljanja iz naročito opravdanih razloga obavijest nije mogao dostaviti u roku iz stavka (1) ovog članka."
+  }
+ ],
+ "readings": [
+  "The number is the outcome, not a threshold: the grid asks which period holds in which case. The shorter period is written as the exception to the ordinary one. What a specially justified reason is, is an open term in the laws that do not define it."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

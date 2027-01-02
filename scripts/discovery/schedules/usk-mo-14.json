@@ -1,0 +1,197 @@
+{
+ "act_dir": "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja",
+ "act": "Zakon o slobodi mirnog okupljanja",
+ "jurisdiction": "canton-unsko-sanski",
+ "canton_name": "Unsko-sanski",
+ "rank": "law",
+ "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+ "version": "Službeni glasnik Unsko-sanskog kantona 4/24, as read in corpus/",
+ "id": "usk-mo-14",
+ "module": "UskMo14",
+ "title": "Unsko-sanski law on peaceful assembly čl. 13 st. 1 and čl. 14: whether the police are given notice",
+ "situation": {
+  "name": "Assembly",
+  "doc": "A peaceful assembly, by whether it is spontaneous, a meeting of an organisation in a closed room, a gathering for an interest without income in a closed room, and whether the organiser finds extra security measures needed."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "spont",
+   "kind": "bool",
+   "name": "spontano okupljanje",
+   "evidence": {
+    "article": "čl. 14 st. 1 tač. a",
+    "quote": "spontanog mirnog okupljanja"
+   }
+  },
+  {
+   "field": "org",
+   "kind": "bool",
+   "name": "sastanak ili okupljanje organizacije u zatvorenom prostoru",
+   "evidence": {
+    "article": "čl. 14 st. 1 tač. b",
+    "quote": "koji se održavaju u zatvorenom prostoru"
+   }
+  },
+  {
+   "field": "interes",
+   "kind": "bool",
+   "name": "okupljanje radi privrednih, vjerskih i drugih interesa bez prihoda, u zatvorenom prostoru",
+   "evidence": {
+    "article": "čl. 14 st. 1 tač. c",
+    "quote": "kojem je svrha ostvarivanje"
+   }
+  },
+  {
+   "field": "mjere",
+   "kind": "bool",
+   "name": "organizator smatra da su potrebne dodatne sigurnosne mjere",
+   "evidence": {
+    "article": "čl. 14 st. 2",
+    "quote": "potrebno preduzeti dodatne sigurnosne mjere"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Notice",
+  "doc": "whether notice is given",
+  "values": [
+   {
+    "ctor": "da",
+    "label": "dostavlja",
+    "spellings": [
+     "dostavlja",
+     "obavještava"
+    ]
+   },
+   {
+    "ctor": "ne",
+    "label": "se ne dostavlja"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every peaceful assembly",
+  "evidence": {
+   "article": "čl. 13 st. 1",
+   "quote": "Organizator mirnog okupljanja dostavlja"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 13 st. 1",
+   "norm": "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja#cl-13-1",
+   "given": [],
+   "when": [],
+   "out": "da",
+   "evidence": "(1) Organizator mirnog okupljanja dostavlja nadležnom organu obavještenje o održavanju mirnog okupljanja (u daljem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+  },
+  {
+   "cite": "čl. 14 st. 1 tač. a",
+   "norm": "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja#cl-14-1-ta",
+   "given": [
+    [
+     "spont",
+     true,
+     "spontanog mirnog okupljanja"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "a) radi održavanja spontanog mirnog okupljanja;"
+  },
+  {
+   "cite": "čl. 14 st. 1 tač. b",
+   "norm": "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja#cl-14-1-tb",
+   "given": [
+    [
+     "org",
+     true,
+     "koji se održavaju u zatvorenom prostoru"
+    ]
+   ],
+   "when": [],
+   "unless": [
+    {
+     "field": "mjere",
+     "is": true,
+     "cite": "čl. 14 st. 2",
+     "words": "Izuzetno od stava",
+     "reading": "The paragraph names the items as the rule it is an exception to."
+    }
+   ],
+   "out": "ne",
+   "evidence": "b) radi održavanja sastanaka, tribina, okruglih stolova ili okupljanja registrovanih političkih stranaka, sindikalnih i drugih organizacija ili udruženja koji se održavaju u zatvorenom prostoru;"
+  },
+  {
+   "cite": "čl. 14 st. 1 tač. c",
+   "norm": "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja#cl-14-1-tc",
+   "given": [
+    [
+     "interes",
+     true,
+     "kojem je svrha ostvarivanje"
+    ]
+   ],
+   "when": [],
+   "unless": [
+    {
+     "field": "mjere",
+     "is": true,
+     "cite": "čl. 14 st. 2",
+     "words": "Izuzetno od stava",
+     "reading": "The paragraph names the items as the rule it is an exception to."
+    }
+   ],
+   "out": "ne",
+   "evidence": "c) kojem je svrha ostvarivanje privrednih, vjerskih, kulturnih, tradicionalnih, humanitarnih, sportskih, zabavnih i drugih interesa, a koje nema za cilj ostvarivanje prihoda i ako se održava u zatvorenom prostoru."
+  },
+  {
+   "cite": "čl. 14 st. 2",
+   "norm": "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja#cl-14-2",
+   "given": [
+    [
+     "org",
+     true,
+     "tačke b) i c)"
+    ],
+    [
+     "mjere",
+     true,
+     "potrebno preduzeti dodatne sigurnosne mjere"
+    ]
+   ],
+   "when": [],
+   "out": "da",
+   "evidence": "(2) Izuzetno od stava (1) tačke b) i c) ovog člana organizator mirnog okupljanja obavještava nadležni organ o održavanju mirnog okupljanja kada smatra da je s obzirom na broj učesnika ili prirodu okupljanja potrebno preduzeti dodatne sigurnosne mjere za osiguranje mirnog okupljanja.",
+   "or": [
+    {
+     "given": [
+      [
+       "interes",
+       true,
+       "tačke b) i c)"
+      ],
+      [
+       "mjere",
+       true,
+       "potrebno preduzeti dodatne sigurnosne mjere"
+      ]
+     ],
+     "when": [],
+     "evidence": "(2) Izuzetno od stava (1) tačke b) i c) ovog člana organizator mirnog okupljanja obavještava nadležni organ o održavanju mirnog okupljanja kada smatra da je s obzirom na broj učesnika ili prirodu okupljanja potrebno preduzeti dodatne sigurnosne mjere za osiguranje mirnog okupljanja."
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back.",
+  "The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right.",
+  "St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

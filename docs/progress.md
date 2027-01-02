@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2845 · Finite cases, thresholds, gaps and treaties in the sixteen cantonal laws on gatherings and public events: 30 schedules, 27 candidates (BIH-4134 to BIH-4158, BIH-4164, BIH-4165), certify MH-3663, MH-3664, MH-3666
 - 2027-01-02 · MH-3122 · Proved once in Lean: BIH-0165 (Brčko insurance fines; main doubt: čl. 88 may be the special rule) and BIH-0798, 0799, 0801, 0802 (ŽZH health care law against the federal one); lead on rulebook 70/12 čl. 5 against the federal law čl. 146 passed to MH-3358
 - 2027-01-02 · MH-2838 · Finite cases and thresholds in the rest of the four criminal codes and the FBiH law on children in criminal proceedings: 25 schedules, three low candidates (BIH-4159, BIH-4166, BIH-4167), the open ledger entries closed (documentation/leads/mh-2838-finite-cases-criminal-codes.md)
 - 2027-01-02 · MH-3022 · Amendment regression searched in 14 education acts of Tuzlanski and Zeničko-dobojski kanton (749 edits): no candidate; the references left behind are wrong numbers (documentation/leads/mh-3022-amendment-regression.md)

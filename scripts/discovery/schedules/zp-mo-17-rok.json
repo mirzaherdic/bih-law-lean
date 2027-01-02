@@ -1,0 +1,87 @@
+{
+ "act_dir": "canton-posavski/zakon-o-mirnom-okupljanju",
+ "act": "Zakon o mirnom okupljanju",
+ "jurisdiction": "canton-posavski",
+ "canton_name": "Posavski",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Posavske 13/24",
+ "version": "Narodne novine Županije Posavske 13/24, as read in corpus/",
+ "id": "zp-mo-17-rok",
+ "module": "ZpMo17Rok",
+ "title": "Posavski law on gatherings čl. 17: the period for the decision on the appeal, by the period of the notice",
+ "situation": {
+  "name": "Case",
+  "doc": "A peaceful assembly whose decision on the appeal is in question, by whether it was notified in the shorter period for specially justified reasons."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "kasna",
+   "kind": "bool",
+   "name": "obavijest u kraćem roku iz opravdanih razloga",
+   "evidence": {
+    "article": "čl. 17 st. 5",
+    "quote": "ukoliko je mirno okupljanje prijavljeno sukladno članku 12. stavak (3)"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Period",
+  "doc": "the period for the decision on the appeal",
+  "values": [
+   {
+    "ctor": "redovni",
+    "label": "24 sata"
+   },
+   {
+    "ctor": "kraci",
+    "label": "12 sati"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every such decision",
+  "evidence": {
+   "article": "čl. 17 st. 4",
+   "quote": "24 sata"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 17 st. 4",
+   "norm": "canton-posavski/zakon-o-mirnom-okupljanju#cl-17-4",
+   "given": [
+    [
+     "kasna",
+     false,
+     "ukoliko je mirno okupljanje prijavljeno sukladno članku 12. stavak (1)"
+    ]
+   ],
+   "when": [],
+   "out": "redovni",
+   "evidence": "(4) Rješenje po žalbi donosi se i dostavlja organizatoru mirnog okupljanja najkasnije u roku od 24 sata od prijama žalbe, ukoliko je mirno okupljanje prijavljeno sukladno članku 12. stavak (1)."
+  },
+  {
+   "cite": "čl. 17 st. 5",
+   "norm": "canton-posavski/zakon-o-mirnom-okupljanju#cl-17-5",
+   "given": [
+    [
+     "kasna",
+     true,
+     "ukoliko je mirno okupljanje prijavljeno sukladno članku 12. stavak (3)"
+    ]
+   ],
+   "when": [],
+   "out": "kraci",
+   "evidence": "(5) Rješenje po žalbi donosi se po načelu žurnosti i dostavlja organizatoru mirnog okupljanja u roku od 12 sati od prijama žalbe, ukoliko je mirno okupljanje prijavljeno sukladno članku 12. stavak (3)."
+  }
+ ],
+ "readings": [
+  "The number is the outcome, not a threshold: the grid asks which period holds in which case. Each paragraph names its own kind of notice. A notice given in neither period is a case of its own: the law does not name it, and it is not one of the two values."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

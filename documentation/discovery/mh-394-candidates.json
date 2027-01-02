@@ -3169,6 +3169,171 @@
       }
     },
     {
+      "schedule": "bpk-zjo-12-rok",
+      "pair": [
+        "čl. 12 st. 2",
+        "čl. 12 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "razlozi": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZjo12Rok",
+        "theorem": "BihLaw.Discovery.BpkZjo12Rok.settled_c12_2_c12_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4142",
+          "status": "candidate",
+          "kind": "impossible_duty",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Bosansko-podrinjski law on gatherings čl. 12: čl. 12 st. 2 and čl. 12 st. 3 both apply at  (razlozi = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о јавном окупљању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+            "article": "čl. 12 st. 2",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+            "quote": "(2) Пријава из става (1) овог члана подноси се Полицијској управи Горажде (у даљем тексту: Полицијска управа), најкасније пет дана прије почетка одржавања мирног окупљања."
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о јавном окупљању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+            "article": "čl. 12 st. 3",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+            "quote": "(3) Изузетно од става (2) овог члана, а из нарочито оправданих разлога, пријава се може поднијети најкасније 72 сата прије почетка одржавања мирног окупљања, уз образложење непријављивања у року из става (2) овог члана."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zjo-12-rok: at  (razlozi = true) both čl. 12 st. 2 and čl. 12 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 3 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold: the grid asks which period holds in which case. The shorter period is written as the exception to the ordinary one. What a specially justified reason is, is an open term in the laws that do not define it. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-zjo-13",
+      "pair": [
+        "čl. 12 st. 1",
+        "čl. 13 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "org": false,
+          "sam": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZjo13",
+        "theorem": "BihLaw.Discovery.BpkZjo13.settled_c12_1_c13_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Bosansko-podrinjski law on gatherings čl. 12 st. 1 and 13: čl. 12 st. 1 and čl. 13 st. 3 both apply at  (org = false, sam = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о јавном окупљању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+            "article": "čl. 12 st. 1",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+            "quote": "(1) Организатор је дужан поднијети пријаву за одржавање мирног окупљања или на то обавезати представника, како је то овим Законом одређено."
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о јавном окупљању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+            "article": "čl. 13 st. 3",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+            "quote": "(3) Не пријављују се протести појединаца."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zjo-13: at  (org = false, sam = true) both čl. 12 st. 1 and čl. 13 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 13 st. 3 is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each freed kind is a narrower case. Assemblies in elections (st. 2) follow the Izborni zakon BiH, another act. St. 4 orders the organiser to tell the police when special security measures are needed: another duty, with its own fine, not the report of this schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-zjo-13",
+      "pair": [
+        "čl. 12 st. 1",
+        "čl. 13 st. 1"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "org": true,
+          "sam": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZjo13",
+        "theorem": "BihLaw.Discovery.BpkZjo13.settled_c12_1_c13_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Bosansko-podrinjski law on gatherings čl. 12 st. 1 and 13: čl. 12 st. 1 and čl. 13 st. 1 both apply at  (org = true, sam = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о јавном окупљању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+            "article": "čl. 12 st. 1",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+            "quote": "(1) Организатор је дужан поднијети пријаву за одржавање мирног окупљања или на то обавезати представника, како је то овим Законом одређено."
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о јавном окупљању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+            "article": "čl. 13 st. 1",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+            "quote": "(1) Изузетно од одредби члана 12. став (1) овог Закона, не пријављују се: састанци, трибине, округли столови или окупљања политичких странака, синдикалних и других организација или удружења који се одржавају у затвореним просторијама прикладним за те сврхе, осим у случајевима када организатор сматра то за потребним."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zjo-13: at  (org = true, sam = false) both čl. 12 st. 1 and čl. 13 st. 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 13 st. 1 is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each freed kind is a narrower case. Assemblies in elections (st. 2) follow the Izborni zakon BiH, another act. St. 4 orders the organiser to tell the police when special security measures are needed: another duty, with its own fine, not the report of this schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "bpk-zoo-28",
       "pair": [
         "čl. 28 st. 3",
@@ -23472,6 +23637,370 @@
       }
     },
     {
+      "schedule": "hnk-zjo-3",
+      "pair": [
+        "čl. 3 st. 1",
+        "čl. 3 st. 2 tač. 1"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "vrsta": "obred"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkZjo3",
+        "theorem": "BihLaw.Discovery.HnkZjo3.settled_c3_1_c3_2_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Hercegovačko-neretvanski law on gatherings čl. 3: čl. 3 st. 1 and čl. 3 st. 2 tač. 1 both apply at  (vrsta = obred)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+            "article": "čl. 3 st. 1",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+            "quote": "Javno okupljanje mora se prijaviti, a prijava mora stići nadležnoj policijskoj upravi (u daljem tekstu: policijska uprava), najkasnije 72 sata prije početka njegovog održavanja."
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+            "article": "čl. 3 st. 2 tač. 1",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+            "quote": "1) vjerski obredi koji se održavaju u prostorijama ili prostoru koji služi u vjerske svrhe i vjerski obredi koji se na zahtjev vjernika obavljaju u vezi sa porodičnim ili drugim sličnim vjerskim obredima i običajima;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zjo-3: at  (vrsta = obred) both čl. 3 st. 1 and čl. 3 st. 2 tač. 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 3 st. 2 tač. 1 is strictly narrower): not a candidate. Readings taken as input: St. 1 is the general rule; each item is a narrower case, and the items overlap with the same result. The seven kinds are written as one list with a residual value, one kind per gathering: a gathering of two freed kinds is freed by both, so nothing is lost. The approval for foreigners of čl. 12 is another step than the report and no part of the schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "hnk-zjo-3",
+      "pair": [
+        "čl. 3 st. 1",
+        "čl. 3 st. 2 tač. 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "vrsta": "svecanost"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkZjo3",
+        "theorem": "BihLaw.Discovery.HnkZjo3.settled_c3_1_c3_2_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Hercegovačko-neretvanski law on gatherings čl. 3: čl. 3 st. 1 and čl. 3 st. 2 tač. 2 both apply at  (vrsta = svecanost)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+            "article": "čl. 3 st. 1",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+            "quote": "Javno okupljanje mora se prijaviti, a prijava mora stići nadležnoj policijskoj upravi (u daljem tekstu: policijska uprava), najkasnije 72 sata prije početka njegovog održavanja."
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+            "article": "čl. 3 st. 2 tač. 2",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+            "quote": "2) uobičajene narodne svečanosti;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zjo-3: at  (vrsta = svecanost) both čl. 3 st. 1 and čl. 3 st. 2 tač. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 3 st. 2 tač. 2 is strictly narrower): not a candidate. Readings taken as input: St. 1 is the general rule; each item is a narrower case, and the items overlap with the same result. The seven kinds are written as one list with a residual value, one kind per gathering: a gathering of two freed kinds is freed by both, so nothing is lost. The approval for foreigners of čl. 12 is another step than the report and no part of the schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "hnk-zjo-3",
+      "pair": [
+        "čl. 3 st. 1",
+        "čl. 3 st. 2 tač. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "vrsta": "pogreb"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkZjo3",
+        "theorem": "BihLaw.Discovery.HnkZjo3.settled_c3_1_c3_2_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Hercegovačko-neretvanski law on gatherings čl. 3: čl. 3 st. 1 and čl. 3 st. 2 tač. 3 both apply at  (vrsta = pogreb)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+            "article": "čl. 3 st. 1",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+            "quote": "Javno okupljanje mora se prijaviti, a prijava mora stići nadležnoj policijskoj upravi (u daljem tekstu: policijska uprava), najkasnije 72 sata prije početka njegovog održavanja."
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+            "article": "čl. 3 st. 2 tač. 3",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+            "quote": "3) uobičajene pogrebne povorke;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zjo-3: at  (vrsta = pogreb) both čl. 3 st. 1 and čl. 3 st. 2 tač. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 3 st. 2 tač. 3 is strictly narrower): not a candidate. Readings taken as input: St. 1 is the general rule; each item is a narrower case, and the items overlap with the same result. The seven kinds are written as one list with a residual value, one kind per gathering: a gathering of two freed kinds is freed by both, so nothing is lost. The approval for foreigners of čl. 12 is another step than the report and no part of the schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "hnk-zjo-3",
+      "pair": [
+        "čl. 3 st. 1",
+        "čl. 3 st. 2 tač. 4"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "vrsta": "sastanak"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkZjo3",
+        "theorem": "BihLaw.Discovery.HnkZjo3.settled_c3_1_c3_2_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Hercegovačko-neretvanski law on gatherings čl. 3: čl. 3 st. 1 and čl. 3 st. 2 tač. 4 both apply at  (vrsta = sastanak)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+            "article": "čl. 3 st. 1",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+            "quote": "Javno okupljanje mora se prijaviti, a prijava mora stići nadležnoj policijskoj upravi (u daljem tekstu: policijska uprava), najkasnije 72 sata prije početka njegovog održavanja."
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+            "article": "čl. 3 st. 2 tač. 4",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+            "quote": "4) uobičajeni sastanci i seminari i druga slična okupljanja koja se održavaju u zatvorenom prostoru i na kojima pristup nije svakome dopušten;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zjo-3: at  (vrsta = sastanak) both čl. 3 st. 1 and čl. 3 st. 2 tač. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 3 st. 2 tač. 4 is strictly narrower): not a candidate. Readings taken as input: St. 1 is the general rule; each item is a narrower case, and the items overlap with the same result. The seven kinds are written as one list with a residual value, one kind per gathering: a gathering of two freed kinds is freed by both, so nothing is lost. The approval for foreigners of čl. 12 is another step than the report and no part of the schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "hnk-zjo-3",
+      "pair": [
+        "čl. 3 st. 1",
+        "čl. 3 st. 2 tač. 5"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "vrsta": "sindikat"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkZjo3",
+        "theorem": "BihLaw.Discovery.HnkZjo3.settled_c3_1_c3_2_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Hercegovačko-neretvanski law on gatherings čl. 3: čl. 3 st. 1 and čl. 3 st. 2 tač. 5 both apply at  (vrsta = sindikat)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+            "article": "čl. 3 st. 1",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+            "quote": "Javno okupljanje mora se prijaviti, a prijava mora stići nadležnoj policijskoj upravi (u daljem tekstu: policijska uprava), najkasnije 72 sata prije početka njegovog održavanja."
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+            "article": "čl. 3 st. 2 tač. 5",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+            "quote": "5) okupljanja koja se održavaju u prostorijama koje nisu otvorene za javnost ako se na njima razmatraju pitanja sindikalnog organizovanja, odnosno pitanja zaštite privrednih i socijalnih interesa članova sindikalnih organizacija;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zjo-3: at  (vrsta = sindikat) both čl. 3 st. 1 and čl. 3 st. 2 tač. 5 apply and fix different outcomes. Priority: settled by lex specialis (čl. 3 st. 2 tač. 5 is strictly narrower): not a candidate. Readings taken as input: St. 1 is the general rule; each item is a narrower case, and the items overlap with the same result. The seven kinds are written as one list with a residual value, one kind per gathering: a gathering of two freed kinds is freed by both, so nothing is lost. The approval for foreigners of čl. 12 is another step than the report and no part of the schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "hnk-zjo-3",
+      "pair": [
+        "čl. 3 st. 1",
+        "čl. 3 st. 2 tač. 6"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "vrsta": "kultura"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkZjo3",
+        "theorem": "BihLaw.Discovery.HnkZjo3.settled_c3_1_c3_2_6"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Hercegovačko-neretvanski law on gatherings čl. 3: čl. 3 st. 1 and čl. 3 st. 2 tač. 6 both apply at  (vrsta = kultura)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+            "article": "čl. 3 st. 1",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+            "quote": "Javno okupljanje mora se prijaviti, a prijava mora stići nadležnoj policijskoj upravi (u daljem tekstu: policijska uprava), najkasnije 72 sata prije početka njegovog održavanja."
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+            "article": "čl. 3 st. 2 tač. 6",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+            "quote": "6) uobičajena okupljanja kulturno-zabavnog i sportskog karaktera koje organizator u okviru svoje redovne djelatnosti priređuje u zatvorenim prostorima koji su namijenjeni u te svrhe;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zjo-3: at  (vrsta = kultura) both čl. 3 st. 1 and čl. 3 st. 2 tač. 6 apply and fix different outcomes. Priority: settled by lex specialis (čl. 3 st. 2 tač. 6 is strictly narrower): not a candidate. Readings taken as input: St. 1 is the general rule; each item is a narrower case, and the items overlap with the same result. The seven kinds are written as one list with a residual value, one kind per gathering: a gathering of two freed kinds is freed by both, so nothing is lost. The approval for foreigners of čl. 12 is another step than the report and no part of the schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "hnk-zjo-3",
+      "pair": [
+        "čl. 3 st. 1",
+        "čl. 3 st. 2 tač. 7"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "vrsta": "stranka"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkZjo3",
+        "theorem": "BihLaw.Discovery.HnkZjo3.settled_c3_1_c3_2_7"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Hercegovačko-neretvanski law on gatherings čl. 3: čl. 3 st. 1 and čl. 3 st. 2 tač. 7 both apply at  (vrsta = stranka)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+            "article": "čl. 3 st. 1",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+            "quote": "Javno okupljanje mora se prijaviti, a prijava mora stići nadležnoj policijskoj upravi (u daljem tekstu: policijska uprava), najkasnije 72 sata prije početka njegovog održavanja."
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+            "article": "čl. 3 st. 2 tač. 7",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+            "quote": "7) uobičajeni sastanci i okrugli stolovi registrovanih političkih stranaka i udruženja građana, koji se održavaju u zatvorenom prostoru."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zjo-3: at  (vrsta = stranka) both čl. 3 st. 1 and čl. 3 st. 2 tač. 7 apply and fix different outcomes. Priority: settled by lex specialis (čl. 3 st. 2 tač. 7 is strictly narrower): not a candidate. Readings taken as input: St. 1 is the general rule; each item is a narrower case, and the items overlap with the same result. The seven kinds are written as one list with a residual value, one kind per gathering: a gathering of two freed kinds is freed by both, so nothing is lost. The approval for foreigners of čl. 12 is another step than the report and no part of the schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "hnk-zps-101",
       "pair": [
         "čl. 101 st. 2 row 2",
@@ -24273,6 +24802,278 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-ls-18: at  (decision = electMayor) both čl. 18 st. 1 and čl. 21 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 21 st. 2 is strictly narrower): not a candidate. Readings taken as input: čl. 18 st. 1 is written without a condition, so it collides with the two-thirds rules; čl. 18 st. 2 and čl. 21 st. 2 are narrower and lex specialis decides. A decision adopted by two thirds also has a simple majority; the two majorities are read as the least majority the decision needs, of which there is one. The text is read as printed. Čl. 58 st. 4 of the FBiH law 49/06 ended čl. 18 st. 2 for the budget on 7. 9. 2006 (49/06 čl. 18 st. 1: a majority of all councillors). Čl. 21 st. 2 against the Constitution of the Federation is a finding of its own (MH-1690). Not modelled: čl. 18 st. 3 (leaves the majority for other matters to the council's rules of procedure); čl. 21 st. 5 (the dismissal of the mayor needs two thirds of the councillors, not said to be the elected ones; read by hand, special to čl. 18 st. 1).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-mo-11-rok",
+      "pair": [
+        "čl. 11 st. 2",
+        "čl. 11 st. 4"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "razlozi": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Mo11Rok",
+        "theorem": "BihLaw.Discovery.K10Mo11Rok.settled_c11_2_c11_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "10 law on gatherings čl. 11: čl. 11 st. 2 and čl. 11 st. 4 both apply at  (razlozi = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Hercegbosanske županije 5/24",
+            "article": "čl. 11 st. 2",
+            "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+            "quote": "(2) Obavijest (Prilog 1 ) se podnosi najkasnije pet dana prije održavanja javnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Hercegbosanske županije 5/24",
+            "article": "čl. 11 st. 4",
+            "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+            "quote": "(4) Izuzetno od stavka 1. ovog člana obavijest se dostavlja najkasnije 48 sati prije održavanja javnog okupljanja kada organizator javnog okupljanja iz naročito opravdanih razloga prijavu nije mogao dostaviti u roku iz stavka 1. ovog članka."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-mo-11-rok: at  (razlozi = true) both čl. 11 st. 2 and čl. 11 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 11 st. 4 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold: the grid asks which period holds in which case. The shorter period is written as the exception to the ordinary one. What a specially justified reason is, is an open term in the laws that do not define it. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-mo-12",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 12 st. 1 tač. c"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "spont": false,
+          "org": false,
+          "interes": true,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Mo12",
+        "theorem": "BihLaw.Discovery.K10Mo12.settled_c11_1_c12_1_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "10 law on peaceful assembly čl. 11 st. 1 and čl. 12: čl. 11 st. 1 and čl. 12 st. 1 tač. c both apply at  (spont = false, org = false, interes = true, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Hercegbosanske županije 5/24",
+            "article": "čl. 11 st. 1",
+            "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja Obavijest o održavanju mirnog okupljanja (u daljnjem tekstu: obavijest), mjesno nadležnoj Policijskoj upravi, a ako se održava na području dvije ili više Policijskih uprava, onda Upravi policije Ministarstva unutarnjih poslova Kantona 10."
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Hercegbosanske županije 5/24",
+            "article": "čl. 12 st. 1 tač. c",
+            "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+            "quote": "c) kojem je svrha ostvarivanje privrednih, vjerskih, kulturnih, tradicionalnih, humanitarnih, sportskih, zabavnih i drugih interesa, a koje nema za cilj ostvarivanje prihoda i ako se održava u zatvorenom prostoru."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-mo-12: at  (spont = false, org = false, interes = true, mjere = false) both čl. 11 st. 1 and čl. 12 st. 1 tač. c apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 1 tač. c is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 12 st. 1 tač. b unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 12 st. 1 tač. c unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-mo-12",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 12 st. 1 tač. b"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "spont": false,
+          "org": true,
+          "interes": false,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Mo12",
+        "theorem": "BihLaw.Discovery.K10Mo12.settled_c11_1_c12_1_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "10 law on peaceful assembly čl. 11 st. 1 and čl. 12: čl. 11 st. 1 and čl. 12 st. 1 tač. b both apply at  (spont = false, org = true, interes = false, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Hercegbosanske županije 5/24",
+            "article": "čl. 11 st. 1",
+            "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja Obavijest o održavanju mirnog okupljanja (u daljnjem tekstu: obavijest), mjesno nadležnoj Policijskoj upravi, a ako se održava na području dvije ili više Policijskih uprava, onda Upravi policije Ministarstva unutarnjih poslova Kantona 10."
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Hercegbosanske županije 5/24",
+            "article": "čl. 12 st. 1 tač. b",
+            "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+            "quote": "b) radi održavanja sastanaka, tribina, okruglih stolova ili okupljanja registriranih političkih stranaka, sindikalnih i drugih organizacija ili udruženja koji se održavaju u zatvorenom prostoru;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-mo-12: at  (spont = false, org = true, interes = false, mjere = false) both čl. 11 st. 1 and čl. 12 st. 1 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 1 tač. b is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 12 st. 1 tač. b unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 12 st. 1 tač. c unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-mo-12",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 12 st. 1 tač. a"
+      ],
+      "witness": {
+        "assignment": 8,
+        "features": {
+          "spont": true,
+          "org": false,
+          "interes": false,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Mo12",
+        "theorem": "BihLaw.Discovery.K10Mo12.settled_c11_1_c12_1_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "10 law on peaceful assembly čl. 11 st. 1 and čl. 12: čl. 11 st. 1 and čl. 12 st. 1 tač. a both apply at  (spont = true, org = false, interes = false, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Hercegbosanske županije 5/24",
+            "article": "čl. 11 st. 1",
+            "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja Obavijest o održavanju mirnog okupljanja (u daljnjem tekstu: obavijest), mjesno nadležnoj Policijskoj upravi, a ako se održava na području dvije ili više Policijskih uprava, onda Upravi policije Ministarstva unutarnjih poslova Kantona 10."
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Hercegbosanske županije 5/24",
+            "article": "čl. 12 st. 1 tač. a",
+            "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+            "quote": "a) radi održavanja spontanog mirnog okupljanja;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-mo-12: at  (spont = true, org = false, interes = false, mjere = false) both čl. 11 st. 1 and čl. 12 st. 1 tač. a apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 1 tač. a is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 12 st. 1 tač. b unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 12 st. 1 tač. c unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-mo-12",
+      "pair": [
+        "čl. 12 st. 1 tač. a",
+        "čl. 12 st. 2"
+      ],
+      "witness": {
+        "assignment": 11,
+        "features": {
+          "spont": true,
+          "org": false,
+          "interes": true,
+          "mjere": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Mo12",
+        "theorem": "BihLaw.Discovery.K10Mo12.genuine_c12_1_a_c12_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "10 law on peaceful assembly čl. 11 st. 1 and čl. 12: čl. 12 st. 1 tač. a and čl. 12 st. 2 both apply at  (spont = true, org = false, interes = true, mjere = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Hercegbosanske županije 5/24",
+            "article": "čl. 12 st. 1 tač. a",
+            "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+            "quote": "a) radi održavanja spontanog mirnog okupljanja;"
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Hercegbosanske županije 5/24",
+            "article": "čl. 12 st. 2",
+            "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+            "quote": "(2) Izuzetno od stavka 1. točki b) i c) ovog člana organizator javnog okupljanja izvješćuje policijsko tijelo o održavanju javnog okupljanja kada smatra da je s obzirom na broj sudionika ili prirodu okupljanja potrebno poduzeti dodatne sigurnosne mjere za osiguranje javnog okupljanja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-mo-12: at  (spont = true, org = false, interes = true, mjere = true) both čl. 12 st. 1 tač. a and čl. 12 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 12 st. 1 tač. b unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 12 st. 1 tač. c unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }
@@ -25836,6 +26637,223 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zbpp-21: at  (lost = true, changed = true, won = false) both čl. 21 st. 1 and čl. 23 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Izgubi spor' is losing it wholly; who succeeds in part has succeeded 'djelimično' and falls under the article on success. 'Troškove pravne pomoći' (čl. 23) and 'sredstva utrošena na pružanje pravne pomoći' (čl. 21) are the same money: both are what the aid cost the canton. Not modelled: čl. 21 st. 2 (a reference to the article on decisions, no outcome of its own).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zjo-10-rok",
+      "pair": [
+        "čl. 10 st. 2",
+        "čl. 10 st. 4"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "razlozi": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZjo10Rok",
+        "theorem": "BihLaw.Discovery.KsZjo10Rok.settled_c10_2_c10_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4141",
+          "status": "candidate",
+          "kind": "impossible_duty",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Sarajevo law on gatherings čl. 10: čl. 10 st. 2 and čl. 10 st. 4 both apply at  (razlozi = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+            "article": "čl. 10 st. 2",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+            "quote": "(2) Prijava iz stava (1) ovog člana podnosi se najkasnije pet dana prije početka održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+            "article": "čl. 10 st. 4",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+            "quote": "(4) Izuzetno od stava (2) ovog člana, iz naročito opravdanih razloga, prijava se može podnijeti najkasnije 48 sati prije početka održavanja mirnog okupljanja, uz obrazloženje neprijavljivanja u roku iz stava (2) ovog člana."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zjo-10-rok: at  (razlozi = true) both čl. 10 st. 2 and čl. 10 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 10 st. 4 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold: the grid asks which period holds in which case. The shorter period is written as the exception to the ordinary one. What a specially justified reason is, is an open term in the laws that do not define it. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zjo-12",
+      "pair": [
+        "čl. 10 st. 1",
+        "čl. 12 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "org": false,
+          "sam": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZjo12",
+        "theorem": "BihLaw.Discovery.KsZjo12.settled_c10_1_c12_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Sarajevo law on gatherings čl. 10 st. 1 and 12: čl. 10 st. 1 and čl. 12 st. 3 both apply at  (org = false, sam = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+            "article": "čl. 10 st. 1",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+            "quote": "(1) Organizator, odnosno njegov zastupnik, dužan je podnijeti prijavu za održavanje mirnog okupljanja kako je to ovim Zakonom određeno."
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+            "article": "čl. 12 st. 3",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+            "quote": "(3) Ne prijavljuju se protesti pojedinaca."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zjo-12: at  (org = false, sam = true) both čl. 10 st. 1 and čl. 12 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 3 is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each freed kind is a narrower case. Assemblies in elections (st. 2) follow the Izborni zakon BiH, another act. St. 4 orders the organiser to tell the police when special security measures are needed: another duty, with its own fine, not the report of this schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zjo-12",
+      "pair": [
+        "čl. 10 st. 1",
+        "čl. 12 st. 1"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "org": true,
+          "sam": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZjo12",
+        "theorem": "BihLaw.Discovery.KsZjo12.settled_c10_1_c12_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Sarajevo law on gatherings čl. 10 st. 1 and 12: čl. 10 st. 1 and čl. 12 st. 1 both apply at  (org = true, sam = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+            "article": "čl. 10 st. 1",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+            "quote": "(1) Organizator, odnosno njegov zastupnik, dužan je podnijeti prijavu za održavanje mirnog okupljanja kako je to ovim Zakonom određeno."
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+            "article": "čl. 12 st. 1",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+            "quote": "(1) Izuzetno od odredbi člana 10. stav (1) ovog Zakona, ne prijavljuju se: sastanci, tribine, okrugli stolovi ili okupljanja registrovanih političkih stranaka, sindikalnih i drugih organizacija ili udruženja koji se održavaju u zatvorenim prostorijama prikladnim za te svrhe, osim u slučajevima kada organizator smatra to za potrebnim."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zjo-12: at  (org = true, sam = false) both čl. 10 st. 1 and čl. 12 st. 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 1 is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each freed kind is a narrower case. Assemblies in elections (st. 2) follow the Izborni zakon BiH, another act. St. 4 orders the organiser to tell the police when special security measures are needed: another duty, with its own fine, not the report of this schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zjo-16-rok",
+      "pair": [
+        "čl. 16 st. 2 clause 1",
+        "čl. 16 st. 2 clause 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "kasna": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZjo16Rok",
+        "theorem": "BihLaw.Discovery.KsZjo16Rok.settled_c16_2_k1_c16_2_k2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Sarajevo law on gatherings čl. 16: čl. 16 st. 2 clause 1 and čl. 16 st. 2 clause 2 both apply at  (kasna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+            "article": "čl. 16 st. 2 clause 1",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+            "quote": "(2) Rješenje iz stava (1) ovog člana mora se donijeti najkasnije 48 sati"
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+            "article": "čl. 16 st. 2 clause 2",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+            "quote": "ukoliko se radi o slučaju iz člana 10. stav (4) ovog Zakona najkasnije 24 sata prije prijavljenog početka održavanja mirnog okupljanja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zjo-16-rok: at  (kasna = true) both čl. 16 st. 2 clause 1 and čl. 16 st. 2 clause 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 16 st. 2 clause 2 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold: the grid asks which period holds in which case. The second clause is the narrower case. Not modelled: .",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }
@@ -38639,6 +39657,394 @@
       }
     },
     {
+      "schedule": "sbk-mo-11-rok",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 11 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "razlozi": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.SbkMo11Rok",
+        "theorem": "BihLaw.Discovery.SbkMo11Rok.settled_c11_1_c11_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Srednjobosanski law on gatherings čl. 11: čl. 11 st. 1 and čl. 11 st. 3 both apply at  (razlozi = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+            "article": "čl. 11 st. 1",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj policijskoj stanici (u daljnjem tekstu: policijska stanica), obavještenje o održavanju mirnog okupljanja (u daljnjem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+            "article": "čl. 11 st. 3",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+            "quote": "(3) Izuzetno od stava (1) ovog člana obavještenje se dostavlja najkasnije 48 sati prije održavanja mirnog okupljanja, kada organizator mirnog okupljanja iz naročito opravdanih razloga obavještenje nije mogao dostaviti u roku iz stava (1) ovog člana."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on sbk-mo-11-rok: at  (razlozi = true) both čl. 11 st. 1 and čl. 11 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 11 st. 3 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold: the grid asks which period holds in which case. The shorter period is written as the exception to the ordinary one. What a specially justified reason is, is an open term in the laws that do not define it. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "sbk-mo-12",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 12 st. 1 tač. c"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "spont": false,
+          "org": false,
+          "interes": false,
+          "pogreb": true,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.SbkMo12",
+        "theorem": "BihLaw.Discovery.SbkMo12.settled_c11_1_c12_1_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Srednjobosanski law on peaceful assembly čl. 11 st. 1 and čl. 12: čl. 11 st. 1 and čl. 12 st. 1 tač. c both apply at  (spont = false, org = false, interes = false, pogreb = true, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+            "article": "čl. 11 st. 1",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj policijskoj stanici (u daljnjem tekstu: policijska stanica), obavještenje o održavanju mirnog okupljanja (u daljnjem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+            "article": "čl. 12 st. 1 tač. c",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+            "quote": "c) uobičajene pogrebne povorke;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on sbk-mo-12: at  (spont = false, org = false, interes = false, pogreb = true, mjere = false) both čl. 11 st. 1 and čl. 12 st. 1 tač. c apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 1 tač. c is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. St. 2 takes back items b) and c). In this law c) is the funeral procession; the gathering for an interest, which the sister laws print as c), is d). The reference is taken as printed. Exceptions read: čl. 12 st. 1 tač. b unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 12 st. 1 tač. c unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "sbk-mo-12",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 12 st. 1 tač. d"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "spont": false,
+          "org": false,
+          "interes": true,
+          "pogreb": false,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.SbkMo12",
+        "theorem": "BihLaw.Discovery.SbkMo12.settled_c11_1_c12_1_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Srednjobosanski law on peaceful assembly čl. 11 st. 1 and čl. 12: čl. 11 st. 1 and čl. 12 st. 1 tač. d both apply at  (spont = false, org = false, interes = true, pogreb = false, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+            "article": "čl. 11 st. 1",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj policijskoj stanici (u daljnjem tekstu: policijska stanica), obavještenje o održavanju mirnog okupljanja (u daljnjem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+            "article": "čl. 12 st. 1 tač. d",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+            "quote": "d) kojem je svrha ostvarivanje privrednih, vjerskih, kulturnih, tradicionalnih, humanitarnih, sportskih, zabavnih i drugih interesa, a koje nemaju za cilj ostvarivanje prihoda i ako se održavaju u zatvorenom prostoru."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on sbk-mo-12: at  (spont = false, org = false, interes = true, pogreb = false, mjere = false) both čl. 11 st. 1 and čl. 12 st. 1 tač. d apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 1 tač. d is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. St. 2 takes back items b) and c). In this law c) is the funeral procession; the gathering for an interest, which the sister laws print as c), is d). The reference is taken as printed. Exceptions read: čl. 12 st. 1 tač. b unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 12 st. 1 tač. c unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "sbk-mo-12",
+      "pair": [
+        "čl. 12 st. 1 tač. d",
+        "čl. 12 st. 2"
+      ],
+      "witness": {
+        "assignment": 7,
+        "features": {
+          "spont": false,
+          "org": false,
+          "interes": true,
+          "pogreb": true,
+          "mjere": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.SbkMo12",
+        "theorem": "BihLaw.Discovery.SbkMo12.genuine_c12_1_d_c12_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Srednjobosanski law on peaceful assembly čl. 11 st. 1 and čl. 12: čl. 12 st. 1 tač. d and čl. 12 st. 2 both apply at  (spont = false, org = false, interes = true, pogreb = true, mjere = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+            "article": "čl. 12 st. 1 tač. d",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+            "quote": "d) kojem je svrha ostvarivanje privrednih, vjerskih, kulturnih, tradicionalnih, humanitarnih, sportskih, zabavnih i drugih interesa, a koje nemaju za cilj ostvarivanje prihoda i ako se održavaju u zatvorenom prostoru."
+          },
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+            "article": "čl. 12 st. 2",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+            "quote": "(2) Izuzetno od tačaka b) i c) stava (1) ovog člana, organizator mirnog okupljanja obavještava policiju o održavanju mirnog okupljanja kada smatra da je, s obzirom na broj učesnika ili prirodu okupljanja, potrebno poduzeti dodatne sigurnosne mjere za osiguranje mirnog okupljanja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on sbk-mo-12: at  (spont = false, org = false, interes = true, pogreb = true, mjere = true) both čl. 12 st. 1 tač. d and čl. 12 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. St. 2 takes back items b) and c). In this law c) is the funeral procession; the gathering for an interest, which the sister laws print as c), is d). The reference is taken as printed. Exceptions read: čl. 12 st. 1 tač. b unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 12 st. 1 tač. c unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "sbk-mo-12",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 12 st. 1 tač. b"
+      ],
+      "witness": {
+        "assignment": 8,
+        "features": {
+          "spont": false,
+          "org": true,
+          "interes": false,
+          "pogreb": false,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.SbkMo12",
+        "theorem": "BihLaw.Discovery.SbkMo12.settled_c11_1_c12_1_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Srednjobosanski law on peaceful assembly čl. 11 st. 1 and čl. 12: čl. 11 st. 1 and čl. 12 st. 1 tač. b both apply at  (spont = false, org = true, interes = false, pogreb = false, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+            "article": "čl. 11 st. 1",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj policijskoj stanici (u daljnjem tekstu: policijska stanica), obavještenje o održavanju mirnog okupljanja (u daljnjem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+            "article": "čl. 12 st. 1 tač. b",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+            "quote": "b) radi održavanja sastanaka, tribina, seminara, okruglih stolova ili okupljanja registrovanih političkih stranaka, sindikalnih i drugih organizacija ili udruženja koji se održavaju u zatvorenom prostoru;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on sbk-mo-12: at  (spont = false, org = true, interes = false, pogreb = false, mjere = false) both čl. 11 st. 1 and čl. 12 st. 1 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 1 tač. b is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. St. 2 takes back items b) and c). In this law c) is the funeral procession; the gathering for an interest, which the sister laws print as c), is d). The reference is taken as printed. Exceptions read: čl. 12 st. 1 tač. b unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 12 st. 1 tač. c unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "sbk-mo-12",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 12 st. 1 tač. a"
+      ],
+      "witness": {
+        "assignment": 16,
+        "features": {
+          "spont": true,
+          "org": false,
+          "interes": false,
+          "pogreb": false,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.SbkMo12",
+        "theorem": "BihLaw.Discovery.SbkMo12.settled_c11_1_c12_1_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Srednjobosanski law on peaceful assembly čl. 11 st. 1 and čl. 12: čl. 11 st. 1 and čl. 12 st. 1 tač. a both apply at  (spont = true, org = false, interes = false, pogreb = false, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+            "article": "čl. 11 st. 1",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj policijskoj stanici (u daljnjem tekstu: policijska stanica), obavještenje o održavanju mirnog okupljanja (u daljnjem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+            "article": "čl. 12 st. 1 tač. a",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+            "quote": "a) radi održavanja spontanog mirnog okupljanja;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on sbk-mo-12: at  (spont = true, org = false, interes = false, pogreb = false, mjere = false) both čl. 11 st. 1 and čl. 12 st. 1 tač. a apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 1 tač. a is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. St. 2 takes back items b) and c). In this law c) is the funeral procession; the gathering for an interest, which the sister laws print as c), is d). The reference is taken as printed. Exceptions read: čl. 12 st. 1 tač. b unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 12 st. 1 tač. c unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "sbk-mo-12",
+      "pair": [
+        "čl. 12 st. 1 tač. a",
+        "čl. 12 st. 2"
+      ],
+      "witness": {
+        "assignment": 19,
+        "features": {
+          "spont": true,
+          "org": false,
+          "interes": false,
+          "pogreb": true,
+          "mjere": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.SbkMo12",
+        "theorem": "BihLaw.Discovery.SbkMo12.genuine_c12_1_a_c12_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Srednjobosanski law on peaceful assembly čl. 11 st. 1 and čl. 12: čl. 12 st. 1 tač. a and čl. 12 st. 2 both apply at  (spont = true, org = false, interes = false, pogreb = true, mjere = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+            "article": "čl. 12 st. 1 tač. a",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+            "quote": "a) radi održavanja spontanog mirnog okupljanja;"
+          },
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+            "article": "čl. 12 st. 2",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+            "quote": "(2) Izuzetno od tačaka b) i c) stava (1) ovog člana, organizator mirnog okupljanja obavještava policiju o održavanju mirnog okupljanja kada smatra da je, s obzirom na broj učesnika ili prirodu okupljanja, potrebno poduzeti dodatne sigurnosne mjere za osiguranje mirnog okupljanja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on sbk-mo-12: at  (spont = true, org = false, interes = false, pogreb = true, mjere = true) both čl. 12 st. 1 tač. a and čl. 12 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. St. 2 takes back items b) and c). In this law c) is the funeral procession; the gathering for an interest, which the sister laws print as c), is d). The reference is taken as printed. Exceptions read: čl. 12 st. 1 tač. b unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 12 st. 1 tač. c unless čl. 12 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "sbk-org-5",
       "pair": [
         "čl. 5",
@@ -41795,6 +43201,441 @@
       }
     },
     {
+      "schedule": "tk-zjo-10-rok",
+      "pair": [
+        "čl. 10 st. 4",
+        "čl. 10 st. 5"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "razlozi": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZjo10Rok",
+        "theorem": "BihLaw.Discovery.TkZjo10Rok.settled_c10_4_c10_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4140",
+          "status": "candidate",
+          "kind": "impossible_duty",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Tuzlanski law on gatherings čl. 10: čl. 10 st. 4 and čl. 10 st. 5 both apply at  (razlozi = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 10 st. 4",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "(4) Prijava iz stavka (1) i stavka (2) ovog članka, podnosi se najkasnije sedam dana prije početka održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 10 st. 5",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "(5) Izuzetno od stavka (4) ovog članka, iz naročito opravdanih razloga, prijava se može podnijeti najkasnije 48 sati prije početka održavanja mirnog okupljanja, uz obrazloženje neprijavljivanja u propisanom roku."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zjo-10-rok: at  (razlozi = true) both čl. 10 st. 4 and čl. 10 st. 5 apply and fix different outcomes. Priority: settled by lex specialis (čl. 10 st. 5 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold: the grid asks which period holds in which case. The shorter period is written as the exception to the ordinary one. What a specially justified reason is, is an open term in the laws that do not define it. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "tk-zjo-12",
+      "pair": [
+        "čl. 10 st. 1",
+        "čl. 8 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "poziv": false,
+          "org": false,
+          "sam": false,
+          "neorg": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZjo12",
+        "theorem": "BihLaw.Discovery.TkZjo12.settled_c10_1_c8_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Tuzlanski law on gatherings čl. 10 st. 1 and 12: čl. 10 st. 1 and čl. 8 st. 3 both apply at  (poziv = false, org = false, sam = false, neorg = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 10 st. 1",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "(1) Organizator ili njegov zastupnik dužan je prijaviti održavanje mirnog okupljanja, sukladno ovom zakonu. Prijava za mirno okupljanje podnosi se policijskoj stanici Ministarstva unutarnjih poslova Tuzlanskog kantona (u daljem tekstu: policijska stanica), u općini na čijem se području mirno okupljanje namjerava održati."
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 8 st. 3",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "(3) Mirna okupljanja iz stavka (2) ovog članka, ne prijavljuju se."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zjo-12: at  (poziv = false, org = false, sam = false, neorg = true) both čl. 10 st. 1 and čl. 8 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 8 st. 3 is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each freed kind is a narrower case. Assemblies in elections (st. 2) follow the Izborni zakon BiH, another act. St. 4 orders the organiser to tell the police when special security measures are needed: another duty, with its own fine, not the report of this schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "tk-zjo-12",
+      "pair": [
+        "čl. 10 st. 1",
+        "čl. 12 st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "poziv": false,
+          "org": false,
+          "sam": true,
+          "neorg": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZjo12",
+        "theorem": "BihLaw.Discovery.TkZjo12.settled_c10_1_c12_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Tuzlanski law on gatherings čl. 10 st. 1 and 12: čl. 10 st. 1 and čl. 12 st. 3 both apply at  (poziv = false, org = false, sam = true, neorg = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 10 st. 1",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "(1) Organizator ili njegov zastupnik dužan je prijaviti održavanje mirnog okupljanja, sukladno ovom zakonu. Prijava za mirno okupljanje podnosi se policijskoj stanici Ministarstva unutarnjih poslova Tuzlanskog kantona (u daljem tekstu: policijska stanica), u općini na čijem se području mirno okupljanje namjerava održati."
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 12 st. 3",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "(3) Ne prijavljuju se protesti pojedinaca."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zjo-12: at  (poziv = false, org = false, sam = true, neorg = false) both čl. 10 st. 1 and čl. 12 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 3 is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each freed kind is a narrower case. Assemblies in elections (st. 2) follow the Izborni zakon BiH, another act. St. 4 orders the organiser to tell the police when special security measures are needed: another duty, with its own fine, not the report of this schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "tk-zjo-12",
+      "pair": [
+        "čl. 10 st. 1",
+        "čl. 12 st. 1 tač. b"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "poziv": false,
+          "org": true,
+          "sam": false,
+          "neorg": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZjo12",
+        "theorem": "BihLaw.Discovery.TkZjo12.settled_c10_1_c12_1_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Tuzlanski law on gatherings čl. 10 st. 1 and 12: čl. 10 st. 1 and čl. 12 st. 1 tač. b both apply at  (poziv = false, org = true, sam = false, neorg = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 10 st. 1",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "(1) Organizator ili njegov zastupnik dužan je prijaviti održavanje mirnog okupljanja, sukladno ovom zakonu. Prijava za mirno okupljanje podnosi se policijskoj stanici Ministarstva unutarnjih poslova Tuzlanskog kantona (u daljem tekstu: policijska stanica), u općini na čijem se području mirno okupljanje namjerava održati."
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 12 st. 1 tač. b",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "b) uobičajena okupljanja, sastanci, tribine, okrugli stolovi ili okupljanja registriranih političkih stranaka, sindikalna okupljanja, koja se održavaju u zatvorenom prostoru."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zjo-12: at  (poziv = false, org = true, sam = false, neorg = false) both čl. 10 st. 1 and čl. 12 st. 1 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 1 tač. b is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each freed kind is a narrower case. Assemblies in elections (st. 2) follow the Izborni zakon BiH, another act. St. 4 orders the organiser to tell the police when special security measures are needed: another duty, with its own fine, not the report of this schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "tk-zjo-12",
+      "pair": [
+        "čl. 10 st. 1",
+        "čl. 12 st. 1 tač. a"
+      ],
+      "witness": {
+        "assignment": 8,
+        "features": {
+          "poziv": true,
+          "org": false,
+          "sam": false,
+          "neorg": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZjo12",
+        "theorem": "BihLaw.Discovery.TkZjo12.settled_c10_1_c12_1_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Tuzlanski law on gatherings čl. 10 st. 1 and 12: čl. 10 st. 1 and čl. 12 st. 1 tač. a both apply at  (poziv = true, org = false, sam = false, neorg = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 10 st. 1",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "(1) Organizator ili njegov zastupnik dužan je prijaviti održavanje mirnog okupljanja, sukladno ovom zakonu. Prijava za mirno okupljanje podnosi se policijskoj stanici Ministarstva unutarnjih poslova Tuzlanskog kantona (u daljem tekstu: policijska stanica), u općini na čijem se području mirno okupljanje namjerava održati."
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 12 st. 1 tač. a",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "a) uobičajeni sastanci ili seminari ili druga slična okupljanja, koja se održavaju u zatvorenom prostoru, na kojima pristup imaju osobe po pozivu;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zjo-12: at  (poziv = true, org = false, sam = false, neorg = false) both čl. 10 st. 1 and čl. 12 st. 1 tač. a apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 1 tač. a is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each freed kind is a narrower case. Assemblies in elections (st. 2) follow the Izborni zakon BiH, another act. St. 4 orders the organiser to tell the police when special security measures are needed: another duty, with its own fine, not the report of this schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "tk-zjo-18-rok",
+      "pair": [
+        "čl. 18 st. 2 clause 1",
+        "čl. 18 st. 2 clause 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "kasna": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZjo18Rok",
+        "theorem": "BihLaw.Discovery.TkZjo18Rok.settled_c18_2_k1_c18_2_k2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Tuzlanski law on gatherings čl. 18: čl. 18 st. 2 clause 1 and čl. 18 st. 2 clause 2 both apply at  (kasna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 18 st. 2 clause 1",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "(2) Rješenje iz stavka (1) ovog članka mora se donijeti najkasnije 48 sati prije prijavljenog početka održavanja mirnog okupljanja"
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 18 st. 2 clause 2",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "24 sata ako se radi o izuzetku iz članka 10. stavak (5)."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zjo-18-rok: at  (kasna = true) both čl. 18 st. 2 clause 1 and čl. 18 st. 2 clause 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 18 st. 2 clause 2 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold: the grid asks which period holds in which case. The second clause is the narrower case. That the hour can have passed when a late report arrives is a question of impossible duty, searched by hand in MH-2845. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "tk-zjo-19-rok",
+      "pair": [
+        "čl. 19 st. 4 clause 2",
+        "čl. 19 st. 4 clause 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "kasna": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZjo19Rok",
+        "theorem": "BihLaw.Discovery.TkZjo19Rok.settled_c19_4_k2_c19_4_k3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Tuzlanski law on gatherings čl. 19: čl. 19 st. 4 clause 2 and čl. 19 st. 4 clause 3 both apply at  (kasna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 19 st. 4 clause 2",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "rješenje po žalbi se mora donijeti i dostaviti podnosiocu žalbe najkasnije u roku od 24 sata od prijema žalbe"
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 19 st. 4 clause 3",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "izuzetno u slučajevima iz članka 10. stavak (5) mora se završiti najkasnije u roku od 12 sati od prijema žalbe."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zjo-19-rok: at  (kasna = true) both čl. 19 st. 4 clause 2 and čl. 19 st. 4 clause 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 19 st. 4 clause 3 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold: the grid asks which period holds in which case. The second clause is the narrower case. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "tk-zjo-19-zalba",
+      "pair": [
+        "čl. 19 st. 1 clause 2",
+        "čl. 19 st. 1 clause 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "kasna": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZjo19Zalba",
+        "theorem": "BihLaw.Discovery.TkZjo19Zalba.settled_c19_1_k2_c19_1_k3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Tuzlanski law on gatherings čl. 19: čl. 19 st. 1 clause 2 and čl. 19 st. 1 clause 3 both apply at  (kasna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 19 st. 1 clause 2",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "zajednički zastupnik, može izjaviti žalbu, najkasnije u roku od 24 sata po prijemu rješenja"
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 19 st. 1 clause 3",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "izuzetno u slučajevima iz članka 10. stavak (5), u roku od 12 sati po prijemu rješenja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zjo-19-zalba: at  (kasna = true) both čl. 19 st. 1 clause 2 and čl. 19 st. 1 clause 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 19 st. 1 clause 3 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold: the grid asks which period holds in which case. The second clause is the narrower case. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "tk-zjo-35",
       "pair": [
         "čl. 10 st. 1",
@@ -42813,6 +44654,278 @@
       }
     },
     {
+      "schedule": "usk-mo-13-rok",
+      "pair": [
+        "čl. 13 st. 1",
+        "čl. 13 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "razlozi": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.UskMo13Rok",
+        "theorem": "BihLaw.Discovery.UskMo13Rok.settled_c13_1_c13_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Unsko-sanski law on gatherings čl. 13: čl. 13 st. 1 and čl. 13 st. 3 both apply at  (razlozi = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o slobodi mirnog okupljanja",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+            "article": "čl. 13 st. 1",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja nadležnom organu obavještenje o održavanju mirnog okupljanja (u daljem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o slobodi mirnog okupljanja",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+            "article": "čl. 13 st. 3",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+            "quote": "(3) Izuzetno od stava (1) ovog člana obavještenje se dostavlja najkasnije 48 sati prije održavanja mirnog okupljanja kada organizator mirnog okupljanja iz naročito opravdanih razloga obavještenje nije mogao dostaviti u roku iz stava (1) ovog člana."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on usk-mo-13-rok: at  (razlozi = true) both čl. 13 st. 1 and čl. 13 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 13 st. 3 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold: the grid asks which period holds in which case. The shorter period is written as the exception to the ordinary one. What a specially justified reason is, is an open term in the laws that do not define it. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "usk-mo-14",
+      "pair": [
+        "čl. 13 st. 1",
+        "čl. 14 st. 1 tač. c"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "spont": false,
+          "org": false,
+          "interes": true,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.UskMo14",
+        "theorem": "BihLaw.Discovery.UskMo14.settled_c13_1_c14_1_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Unsko-sanski law on peaceful assembly čl. 13 st. 1 and čl. 14: čl. 13 st. 1 and čl. 14 st. 1 tač. c both apply at  (spont = false, org = false, interes = true, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o slobodi mirnog okupljanja",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+            "article": "čl. 13 st. 1",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja nadležnom organu obavještenje o održavanju mirnog okupljanja (u daljem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o slobodi mirnog okupljanja",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+            "article": "čl. 14 st. 1 tač. c",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+            "quote": "c) kojem je svrha ostvarivanje privrednih, vjerskih, kulturnih, tradicionalnih, humanitarnih, sportskih, zabavnih i drugih interesa, a koje nema za cilj ostvarivanje prihoda i ako se održava u zatvorenom prostoru."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on usk-mo-14: at  (spont = false, org = false, interes = true, mjere = false) both čl. 13 st. 1 and čl. 14 st. 1 tač. c apply and fix different outcomes. Priority: settled by lex specialis (čl. 14 st. 1 tač. c is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 14 st. 1 tač. b unless čl. 14 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 14 st. 1 tač. c unless čl. 14 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "usk-mo-14",
+      "pair": [
+        "čl. 13 st. 1",
+        "čl. 14 st. 1 tač. b"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "spont": false,
+          "org": true,
+          "interes": false,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.UskMo14",
+        "theorem": "BihLaw.Discovery.UskMo14.settled_c13_1_c14_1_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Unsko-sanski law on peaceful assembly čl. 13 st. 1 and čl. 14: čl. 13 st. 1 and čl. 14 st. 1 tač. b both apply at  (spont = false, org = true, interes = false, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o slobodi mirnog okupljanja",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+            "article": "čl. 13 st. 1",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja nadležnom organu obavještenje o održavanju mirnog okupljanja (u daljem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o slobodi mirnog okupljanja",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+            "article": "čl. 14 st. 1 tač. b",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+            "quote": "b) radi održavanja sastanaka, tribina, okruglih stolova ili okupljanja registrovanih političkih stranaka, sindikalnih i drugih organizacija ili udruženja koji se održavaju u zatvorenom prostoru;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on usk-mo-14: at  (spont = false, org = true, interes = false, mjere = false) both čl. 13 st. 1 and čl. 14 st. 1 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 14 st. 1 tač. b is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 14 st. 1 tač. b unless čl. 14 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 14 st. 1 tač. c unless čl. 14 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "usk-mo-14",
+      "pair": [
+        "čl. 13 st. 1",
+        "čl. 14 st. 1 tač. a"
+      ],
+      "witness": {
+        "assignment": 8,
+        "features": {
+          "spont": true,
+          "org": false,
+          "interes": false,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.UskMo14",
+        "theorem": "BihLaw.Discovery.UskMo14.settled_c13_1_c14_1_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Unsko-sanski law on peaceful assembly čl. 13 st. 1 and čl. 14: čl. 13 st. 1 and čl. 14 st. 1 tač. a both apply at  (spont = true, org = false, interes = false, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o slobodi mirnog okupljanja",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+            "article": "čl. 13 st. 1",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja nadležnom organu obavještenje o održavanju mirnog okupljanja (u daljem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o slobodi mirnog okupljanja",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+            "article": "čl. 14 st. 1 tač. a",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+            "quote": "a) radi održavanja spontanog mirnog okupljanja;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on usk-mo-14: at  (spont = true, org = false, interes = false, mjere = false) both čl. 13 st. 1 and čl. 14 st. 1 tač. a apply and fix different outcomes. Priority: settled by lex specialis (čl. 14 st. 1 tač. a is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 14 st. 1 tač. b unless čl. 14 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 14 st. 1 tač. c unless čl. 14 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "usk-mo-14",
+      "pair": [
+        "čl. 14 st. 1 tač. a",
+        "čl. 14 st. 2"
+      ],
+      "witness": {
+        "assignment": 11,
+        "features": {
+          "spont": true,
+          "org": false,
+          "interes": true,
+          "mjere": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.UskMo14",
+        "theorem": "BihLaw.Discovery.UskMo14.genuine_c14_1_a_c14_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Unsko-sanski law on peaceful assembly čl. 13 st. 1 and čl. 14: čl. 14 st. 1 tač. a and čl. 14 st. 2 both apply at  (spont = true, org = false, interes = true, mjere = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o slobodi mirnog okupljanja",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+            "article": "čl. 14 st. 1 tač. a",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+            "quote": "a) radi održavanja spontanog mirnog okupljanja;"
+          },
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o slobodi mirnog okupljanja",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+            "article": "čl. 14 st. 2",
+            "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+            "quote": "(2) Izuzetno od stava (1) tačke b) i c) ovog člana organizator mirnog okupljanja obavještava nadležni organ o održavanju mirnog okupljanja kada smatra da je s obzirom na broj učesnika ili prirodu okupljanja potrebno preduzeti dodatne sigurnosne mjere za osiguranje mirnog okupljanja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on usk-mo-14: at  (spont = true, org = false, interes = true, mjere = true) both čl. 14 st. 1 tač. a and čl. 14 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 14 st. 1 tač. b unless čl. 14 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 14 st. 1 tač. c unless čl. 14 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "usk-pson-40",
       "pair": [
         "čl. 40 st. 5 tač. a",
@@ -43385,6 +45498,330 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-ls-18: at  (decision = statute) both čl. 18 st. 1 and čl. 18 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 18 st. 2 is strictly narrower): not a candidate. Readings taken as input: čl. 18 st. 1 is written without a condition, so it collides with čl. 18 st. 2; st. 2 is narrower and lex specialis decides. The two majorities are read as the least majority the decision needs, of which there is one. Whether the majority of st. 1 is counted from all elected councillors or from those present is left open by the text and does not matter here. The text is read as printed. If st. 1 meant only those present, čl. 18 st. 1 of the FBiH law 49/06 (a majority of all councillors for the budget) ended it for the budget on 7. 9. 2006 (49/06 čl. 58 st. 4). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zdk-mo-11-rok",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 11 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "razlozi": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkMo11Rok",
+        "theorem": "BihLaw.Discovery.ZdkMo11Rok.settled_c11_1_c11_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Zeničko-dobojski law on gatherings čl. 11: čl. 11 st. 1 and čl. 11 st. 3 both apply at  (razlozi = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+            "article": "čl. 11 st. 1",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj policijskoj stanici (u daljnjem tekstu: policijska stanica), obavještenje o održavanju mirnog okupljanja (u daljnjem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+            "article": "čl. 11 st. 3",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+            "quote": "(3) Izuzetno od stava (1) ovog člana obavještenje se dostavlja najkasnije 48 sati prije održavanja mirnog okupljanja kada organizator mirnog okupljanja iz naročito opravdanih razloga obavještenje nije mogao dostaviti u roku iz stava (1) ovog člana."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-mo-11-rok: at  (razlozi = true) both čl. 11 st. 1 and čl. 11 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 11 st. 3 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold: the grid asks which period holds in which case. The shorter period is written as the exception to the ordinary one. What a specially justified reason is, is an open term in the laws that do not define it. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zdk-mo-12",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 12 st. 1 tač. c"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "spont": false,
+          "org": false,
+          "interes": true,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkMo12",
+        "theorem": "BihLaw.Discovery.ZdkMo12.settled_c11_1_c12_1_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Zeničko-dobojski law on peaceful assembly čl. 11 st. 1 and čl. 12: čl. 11 st. 1 and čl. 12 st. 1 tač. c both apply at  (spont = false, org = false, interes = true, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+            "article": "čl. 11 st. 1",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj policijskoj stanici (u daljnjem tekstu: policijska stanica), obavještenje o održavanju mirnog okupljanja (u daljnjem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+            "article": "čl. 12 st. 1 tač. c",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+            "quote": "c) kojem je svrha ostvarivanje privrednih, vjerskih, kulturnih, tradicionalnih, humanitarnih, sportskih, zabavnih i drugih interesa, a koje nema za cilj ostvarivanje prihoda i ako se održava u zatvorenom prostoru."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-mo-12: at  (spont = false, org = false, interes = true, mjere = false) both čl. 11 st. 1 and čl. 12 st. 1 tač. c apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 1 tač. c is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 12 st. 1 tač. b unless čl. 12 (The paragraph names the items as the rule it is an exception to.); čl. 12 st. 1 tač. c unless čl. 12 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zdk-mo-12",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 12 st. 1 tač. b"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "spont": false,
+          "org": true,
+          "interes": false,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkMo12",
+        "theorem": "BihLaw.Discovery.ZdkMo12.settled_c11_1_c12_1_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Zeničko-dobojski law on peaceful assembly čl. 11 st. 1 and čl. 12: čl. 11 st. 1 and čl. 12 st. 1 tač. b both apply at  (spont = false, org = true, interes = false, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+            "article": "čl. 11 st. 1",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj policijskoj stanici (u daljnjem tekstu: policijska stanica), obavještenje o održavanju mirnog okupljanja (u daljnjem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+            "article": "čl. 12 st. 1 tač. b",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+            "quote": "b) radi održavanja sastanaka, tribina, okruglih stolova ili okupljanja registrovanih političkih stranaka, sindikalnih i drugih organizacija ili udruženja koji se održavaju u zatvorenom prostoru;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-mo-12: at  (spont = false, org = true, interes = false, mjere = false) both čl. 11 st. 1 and čl. 12 st. 1 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 1 tač. b is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 12 st. 1 tač. b unless čl. 12 (The paragraph names the items as the rule it is an exception to.); čl. 12 st. 1 tač. c unless čl. 12 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zdk-mo-12",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 12 st. 1 tač. a"
+      ],
+      "witness": {
+        "assignment": 8,
+        "features": {
+          "spont": true,
+          "org": false,
+          "interes": false,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkMo12",
+        "theorem": "BihLaw.Discovery.ZdkMo12.settled_c11_1_c12_1_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Zeničko-dobojski law on peaceful assembly čl. 11 st. 1 and čl. 12: čl. 11 st. 1 and čl. 12 st. 1 tač. a both apply at  (spont = true, org = false, interes = false, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+            "article": "čl. 11 st. 1",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj policijskoj stanici (u daljnjem tekstu: policijska stanica), obavještenje o održavanju mirnog okupljanja (u daljnjem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+            "article": "čl. 12 st. 1 tač. a",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+            "quote": "a) radi održavanja spontanog mirnog okupljanja;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-mo-12: at  (spont = true, org = false, interes = false, mjere = false) both čl. 11 st. 1 and čl. 12 st. 1 tač. a apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 1 tač. a is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 12 st. 1 tač. b unless čl. 12 (The paragraph names the items as the rule it is an exception to.); čl. 12 st. 1 tač. c unless čl. 12 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zdk-mo-12",
+      "pair": [
+        "čl. 12 st. 1 tač. a",
+        "čl. 12"
+      ],
+      "witness": {
+        "assignment": 11,
+        "features": {
+          "spont": true,
+          "org": false,
+          "interes": true,
+          "mjere": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkMo12",
+        "theorem": "BihLaw.Discovery.ZdkMo12.genuine_c12_1_a_c12"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Zeničko-dobojski law on peaceful assembly čl. 11 st. 1 and čl. 12: čl. 12 st. 1 tač. a and čl. 12 both apply at  (spont = true, org = false, interes = true, mjere = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+            "article": "čl. 12 st. 1 tač. a",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+            "quote": "a) radi održavanja spontanog mirnog okupljanja;"
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+            "article": "čl. 12",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+            "quote": "(1) Izuzetno od stava (1) tački b) i c) ovog člana organizator mirnog okupljanja obavještava Policijsku stanicu o održavanju mirnog okupljanja kada smatra da je s obzirom na broj učesnika ili prirodu okupljanja potrebno preduzeti dodatne sigurnosne mjere za osiguranje mirnog okupljanja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-mo-12: at  (spont = true, org = false, interes = true, mjere = true) both čl. 12 st. 1 tač. a and čl. 12 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 12 st. 1 tač. b unless čl. 12 (The paragraph names the items as the rule it is an exception to.); čl. 12 st. 1 tač. c unless čl. 12 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zdk-mo-15-rok",
+      "pair": [
+        "čl. 15 st. 3",
+        "čl. 15 st. 4"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "kasna": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkMo15Rok",
+        "theorem": "BihLaw.Discovery.ZdkMo15Rok.settled_c15_3_c15_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Zeničko-dobojski law on gatherings čl. 15: čl. 15 st. 3 and čl. 15 st. 4 both apply at  (kasna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+            "article": "čl. 15 st. 3",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+            "quote": "(3) Rješenje iz stava (1) ovog člana donosi se i dostavlja najkasnije 48 sati prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+            "article": "čl. 15 st. 4",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+            "quote": "ukoliko je obavještenje dostavljeno u roku iz člana 11. stav (3) ovog zakona, rješenje iz stava (1) ovog člana dostavlja se najkasnije 24 sata prije prijavljenog termina održavanja mirnog okupljanja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-mo-15-rok: at  (kasna = true) both čl. 15 st. 3 and čl. 15 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 15 st. 4 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold: the grid asks which period holds in which case. St. 3 gives 48 hours for every ban and st. 4 gives 24 hours after the shorter notice; st. 4 is the narrower rule. Its first clause repeats the 48 hours for the ordinary notice. Not modelled: .",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }
@@ -44746,6 +47183,330 @@
       }
     },
     {
+      "schedule": "zp-mo-12-rok",
+      "pair": [
+        "čl. 12 st. 1",
+        "čl. 12 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "razlozi": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpMo12Rok",
+        "theorem": "BihLaw.Discovery.ZpMo12Rok.settled_c12_1_c12_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Posavski law on gatherings čl. 12: čl. 12 st. 1 and čl. 12 st. 3 both apply at  (razlozi = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Posavske 13/24",
+            "article": "čl. 12 st. 1",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj Policijskoj stanici obavijest o održavanju mirnog okupljanja (u daljnjem tekstu: obavijest) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Posavske 13/24",
+            "article": "čl. 12 st. 3",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "(3) Iznimno od stavka (1) ovog članka obavijest se dostavlja najkasnije 48 sati prije održavanja mirnog okupljanja kada organizator mirnog okupljanja iz osobito opravdanih razloga obavijest nije mogao dostaviti u roku iz stavka (1) ovog članka."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-mo-12-rok: at  (razlozi = true) both čl. 12 st. 1 and čl. 12 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 3 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold: the grid asks which period holds in which case. The shorter period is written as the exception to the ordinary one. What a specially justified reason is, is an open term in the laws that do not define it. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zp-mo-13",
+      "pair": [
+        "čl. 12 st. 1",
+        "čl. 13 st. 1 tač. c"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "spont": false,
+          "org": false,
+          "interes": true,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpMo13",
+        "theorem": "BihLaw.Discovery.ZpMo13.settled_c12_1_c13_1_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Posavski law on peaceful assembly čl. 12 st. 1 and čl. 13: čl. 12 st. 1 and čl. 13 st. 1 tač. c both apply at  (spont = false, org = false, interes = true, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Posavske 13/24",
+            "article": "čl. 12 st. 1",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj Policijskoj stanici obavijest o održavanju mirnog okupljanja (u daljnjem tekstu: obavijest) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Posavske 13/24",
+            "article": "čl. 13 st. 1 tač. c",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "c) kojem je svrha ostvarivanje gospodarskih, vjerskih, kulturnih, tradicijskih, humanitarnih, športskih, zabavnih i drugih interesa, a koje nema za cilj ostvarivanje prihoda i ako se održava u zatvorenom prostoru."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-mo-13: at  (spont = false, org = false, interes = true, mjere = false) both čl. 12 st. 1 and čl. 13 st. 1 tač. c apply and fix different outcomes. Priority: settled by lex specialis (čl. 13 st. 1 tač. c is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 13 st. 1 tač. b unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 13 st. 1 tač. c unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zp-mo-13",
+      "pair": [
+        "čl. 12 st. 1",
+        "čl. 13 st. 1 tač. b"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "spont": false,
+          "org": true,
+          "interes": false,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpMo13",
+        "theorem": "BihLaw.Discovery.ZpMo13.settled_c12_1_c13_1_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Posavski law on peaceful assembly čl. 12 st. 1 and čl. 13: čl. 12 st. 1 and čl. 13 st. 1 tač. b both apply at  (spont = false, org = true, interes = false, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Posavske 13/24",
+            "article": "čl. 12 st. 1",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj Policijskoj stanici obavijest o održavanju mirnog okupljanja (u daljnjem tekstu: obavijest) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Posavske 13/24",
+            "article": "čl. 13 st. 1 tač. b",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "b) radi održavanja sastanaka, tribina, okruglih stolova ili okupljanja registriranih političkih stranaka, sindikalnih i drugih organizacija ili udruga, koji se održavaju u zatvorenom prostoru;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-mo-13: at  (spont = false, org = true, interes = false, mjere = false) both čl. 12 st. 1 and čl. 13 st. 1 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 13 st. 1 tač. b is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 13 st. 1 tač. b unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 13 st. 1 tač. c unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zp-mo-13",
+      "pair": [
+        "čl. 12 st. 1",
+        "čl. 13 st. 1 tač. a"
+      ],
+      "witness": {
+        "assignment": 8,
+        "features": {
+          "spont": true,
+          "org": false,
+          "interes": false,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpMo13",
+        "theorem": "BihLaw.Discovery.ZpMo13.settled_c12_1_c13_1_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Posavski law on peaceful assembly čl. 12 st. 1 and čl. 13: čl. 12 st. 1 and čl. 13 st. 1 tač. a both apply at  (spont = true, org = false, interes = false, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Posavske 13/24",
+            "article": "čl. 12 st. 1",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj Policijskoj stanici obavijest o održavanju mirnog okupljanja (u daljnjem tekstu: obavijest) najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Posavske 13/24",
+            "article": "čl. 13 st. 1 tač. a",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "a) radi održavanja spontanog mirnog okupljanja;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-mo-13: at  (spont = true, org = false, interes = false, mjere = false) both čl. 12 st. 1 and čl. 13 st. 1 tač. a apply and fix different outcomes. Priority: settled by lex specialis (čl. 13 st. 1 tač. a is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 13 st. 1 tač. b unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 13 st. 1 tač. c unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zp-mo-13",
+      "pair": [
+        "čl. 13 st. 1 tač. a",
+        "čl. 13 st. 2"
+      ],
+      "witness": {
+        "assignment": 11,
+        "features": {
+          "spont": true,
+          "org": false,
+          "interes": true,
+          "mjere": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpMo13",
+        "theorem": "BihLaw.Discovery.ZpMo13.genuine_c13_1_a_c13_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Posavski law on peaceful assembly čl. 12 st. 1 and čl. 13: čl. 13 st. 1 tač. a and čl. 13 st. 2 both apply at  (spont = true, org = false, interes = true, mjere = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Posavske 13/24",
+            "article": "čl. 13 st. 1 tač. a",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "a) radi održavanja spontanog mirnog okupljanja;"
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Posavske 13/24",
+            "article": "čl. 13 st. 2",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "(2) Iznimno od stavka (1) točke b) i c) ovog članka organizator mirnog okupljanja obavješćuje Policijsku stanicu o održavanju mirnog okupljanja kada smatra da je s obzirom na broj sudionika ili prirodu okupljanja potrebito poduzeti dodatne sigurnosne mjere za osiguranje mirnog okupljanja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-mo-13: at  (spont = true, org = false, interes = true, mjere = true) both čl. 13 st. 1 tač. a and čl. 13 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 13 st. 1 tač. b unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 13 st. 1 tač. c unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zp-mo-16-rok",
+      "pair": [
+        "čl. 16 st. 3",
+        "čl. 16 st. 4"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "kasna": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpMo16Rok",
+        "theorem": "BihLaw.Discovery.ZpMo16Rok.settled_c16_3_c16_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Posavski law on gatherings čl. 16: čl. 16 st. 3 and čl. 16 st. 4 both apply at  (kasna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Posavske 13/24",
+            "article": "čl. 16 st. 3",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "(3) Rješenje iz stavka (1) ovog članka donosi se i dostavlja čim se utvrdi postojanje uvjerljivih razloga za zabranu održavanja mirnog okupljanja, a najkasnije 48 sati prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Posavske 13/24",
+            "article": "čl. 16 st. 4",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "(4) Rješenje iz stavka (1) ovog članka donosi se i dostavlja u roku od 24 sata prije održavanja mirnog okupljanja ukoliko je obavijest o održavanju mirnog okupljanja dostavljena u roku iz članka 12. stavak (3) ovog Zakona."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-mo-16-rok: at  (kasna = true) both čl. 16 st. 3 and čl. 16 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 16 st. 4 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold: the grid asks which period holds in which case. St. 3 speaks of every ban, st. 4 of the one after the shorter notice, which is the narrower case. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "zp-zop-16",
       "pair": [
         "čl. 16 st. 2",
@@ -45304,6 +48065,278 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-jrm-21: at  (again = true) both čl. 21 st. 1 and čl. 21 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 21 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is whether the ban may or must be imposed. A raw collision is the written rule for repeated offences beside the general one, both of one article. The two lists of offences are the same. The same ban against čl. 32 of the FBiH misdemeanour law is another legal order: no part of the schedule. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zzh-mo-12-rok",
+      "pair": [
+        "čl. 12 st. 1",
+        "čl. 12 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "razlozi": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhMo12Rok",
+        "theorem": "BihLaw.Discovery.ZzhMo12Rok.settled_c12_1_c12_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Zapadnohercegovački law on gatherings čl. 12: čl. 12 st. 1 and čl. 12 st. 3 both apply at  (razlozi = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 17/24",
+            "article": "čl. 12 st. 1",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja obavijest o održavanju mirnog okupljanja (u daljnjem tekstu: obavijest), mjesno nadležnoj Policijskoj upravi, a ako se održava na području dvije ili više policijskih uprava, onda Upravi policije najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 17/24",
+            "article": "čl. 12 st. 3",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "(3) Izuzetno od stavka (2) ovog članka obavijest se dostavlja najkasnije 48 sati prije održavanja mirnog okupljanja kada organizator mirnog okupljanja iz naročito opravdanih razloga obavijest nije mogao dostaviti u roku iz stavka (1) ovog članka."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-mo-12-rok: at  (razlozi = true) both čl. 12 st. 1 and čl. 12 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 3 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold: the grid asks which period holds in which case. The shorter period is written as the exception to the ordinary one. What a specially justified reason is, is an open term in the laws that do not define it. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zzh-mo-13",
+      "pair": [
+        "čl. 12 st. 1",
+        "čl. 13 st. 1 tač. c"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "spont": false,
+          "org": false,
+          "interes": true,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhMo13",
+        "theorem": "BihLaw.Discovery.ZzhMo13.settled_c12_1_c13_1_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Zapadnohercegovački law on peaceful assembly čl. 12 st. 1 and čl. 13: čl. 12 st. 1 and čl. 13 st. 1 tač. c both apply at  (spont = false, org = false, interes = true, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 17/24",
+            "article": "čl. 12 st. 1",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja obavijest o održavanju mirnog okupljanja (u daljnjem tekstu: obavijest), mjesno nadležnoj Policijskoj upravi, a ako se održava na području dvije ili više policijskih uprava, onda Upravi policije najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 17/24",
+            "article": "čl. 13 st. 1 tač. c",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "c) kojem je svrha ostvarivanje gospodarskih, vjerskih, kulturnih, tradicionalnih, humanitarnih, sportskih, zabavnih i drugih interesa, a koje nema za cilj ostvarivanje prihoda i ako se održava u zatvorenom prostoru."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-mo-13: at  (spont = false, org = false, interes = true, mjere = false) both čl. 12 st. 1 and čl. 13 st. 1 tač. c apply and fix different outcomes. Priority: settled by lex specialis (čl. 13 st. 1 tač. c is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 13 st. 1 tač. b unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 13 st. 1 tač. c unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zzh-mo-13",
+      "pair": [
+        "čl. 12 st. 1",
+        "čl. 13 st. 1 tač. b"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "spont": false,
+          "org": true,
+          "interes": false,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhMo13",
+        "theorem": "BihLaw.Discovery.ZzhMo13.settled_c12_1_c13_1_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Zapadnohercegovački law on peaceful assembly čl. 12 st. 1 and čl. 13: čl. 12 st. 1 and čl. 13 st. 1 tač. b both apply at  (spont = false, org = true, interes = false, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 17/24",
+            "article": "čl. 12 st. 1",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja obavijest o održavanju mirnog okupljanja (u daljnjem tekstu: obavijest), mjesno nadležnoj Policijskoj upravi, a ako se održava na području dvije ili više policijskih uprava, onda Upravi policije najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 17/24",
+            "article": "čl. 13 st. 1 tač. b",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "b) kod održavanja sastanaka, tribina, okruglih stolova ili okupljanja registriranih političkih stranaka, sindikalnih i drugih organizacija ili udruga koji se održavaju u zatvorenom prostoru;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-mo-13: at  (spont = false, org = true, interes = false, mjere = false) both čl. 12 st. 1 and čl. 13 st. 1 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 13 st. 1 tač. b is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 13 st. 1 tač. b unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 13 st. 1 tač. c unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zzh-mo-13",
+      "pair": [
+        "čl. 12 st. 1",
+        "čl. 13 st. 1 tač. a"
+      ],
+      "witness": {
+        "assignment": 8,
+        "features": {
+          "spont": true,
+          "org": false,
+          "interes": false,
+          "mjere": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhMo13",
+        "theorem": "BihLaw.Discovery.ZzhMo13.settled_c12_1_c13_1_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Zapadnohercegovački law on peaceful assembly čl. 12 st. 1 and čl. 13: čl. 12 st. 1 and čl. 13 st. 1 tač. a both apply at  (spont = true, org = false, interes = false, mjere = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 17/24",
+            "article": "čl. 12 st. 1",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "(1) Organizator mirnog okupljanja dostavlja obavijest o održavanju mirnog okupljanja (u daljnjem tekstu: obavijest), mjesno nadležnoj Policijskoj upravi, a ako se održava na području dvije ili više policijskih uprava, onda Upravi policije najkasnije pet dana prije održavanja mirnog okupljanja."
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 17/24",
+            "article": "čl. 13 st. 1 tač. a",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "a) kod održavanja spontanog mirnog okupljanja;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-mo-13: at  (spont = true, org = false, interes = false, mjere = false) both čl. 12 st. 1 and čl. 13 st. 1 tač. a apply and fix different outcomes. Priority: settled by lex specialis (čl. 13 st. 1 tač. a is strictly narrower): not a candidate. Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 13 st. 1 tač. b unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 13 st. 1 tač. c unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zzh-mo-13",
+      "pair": [
+        "čl. 13 st. 1 tač. a",
+        "čl. 13 st. 2"
+      ],
+      "witness": {
+        "assignment": 11,
+        "features": {
+          "spont": true,
+          "org": false,
+          "interes": true,
+          "mjere": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhMo13",
+        "theorem": "BihLaw.Discovery.ZzhMo13.genuine_c13_1_a_c13_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Zapadnohercegovački law on peaceful assembly čl. 12 st. 1 and čl. 13: čl. 13 st. 1 tač. a and čl. 13 st. 2 both apply at  (spont = true, org = false, interes = true, mjere = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 17/24",
+            "article": "čl. 13 st. 1 tač. a",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "a) kod održavanja spontanog mirnog okupljanja;"
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 17/24",
+            "article": "čl. 13 st. 2",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "(2) Izuzetno od stavka (1) točke b) i c) ovog članka organizator mirnog okupljanja obavještava policijsko tijelo o održavanju mirnog okupljanja kada smatra da je s obzirom na broj sudionika ili prirodu okupljanja potrebno poduzeti dodatne sigurnosne mjere za osiguranje mirnog okupljanja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-mo-13: at  (spont = true, org = false, interes = true, mjere = true) both čl. 13 st. 1 tač. a and čl. 13 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The general duty is the rule of every assembly; each item is a narrower case, and the exception names the items it takes back. The organiser's own view ('smatra') is taken as a yes/no fact: the grid does not judge whether the view is right. St. 2 takes back items b) and c) only; the item on spontaneous assemblies stands apart from it, so a spontaneous assembly stays free of notice also when it is a meeting of another freed kind. The crossing of the two is read so in the leads file. Exceptions read: čl. 13 st. 1 tač. b unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.); čl. 13 st. 1 tač. c unless čl. 13 st. 2 (The paragraph names the items as the rule it is an exception to.). Not modelled: .",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }

@@ -1,0 +1,81 @@
+{
+ "act_dir": "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju",
+ "act": "Закон о јавном окупљању",
+ "jurisdiction": "canton-bosansko-podrinjski",
+ "canton_name": "Bosansko-podrinjski",
+ "rank": "law",
+ "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+ "version": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15, as read in corpus/",
+ "id": "bpk-zjo-12-rok",
+ "module": "BpkZjo12Rok",
+ "title": "Bosansko-podrinjski law on gatherings čl. 12: how long before a peaceful assembly it is notified",
+ "situation": {
+  "name": "Notice",
+  "doc": "A peaceful assembly that is notified, by whether specially justified reasons kept the organiser from the ordinary period."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "razlozi",
+   "kind": "bool",
+   "name": "naročito opravdani razlozi",
+   "evidence": {
+    "article": "čl. 12 st. 3",
+    "quote": "из нарочито оправданих разлога"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Period",
+  "doc": "the last moment of the notice",
+  "values": [
+   {
+    "ctor": "redovni",
+    "label": "пет дана"
+   },
+   {
+    "ctor": "kraci",
+    "label": "72 сата"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every assembly that is notified",
+  "evidence": {
+   "article": "čl. 12 st. 2",
+   "quote": "пет дана"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 12 st. 2",
+   "norm": "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju#cl-12-2",
+   "given": [],
+   "when": [],
+   "out": "redovni",
+   "evidence": "(2) Пријава из става (1) овог члана подноси се Полицијској управи Горажде (у даљем тексту: Полицијска управа), најкасније пет дана прије почетка одржавања мирног окупљања."
+  },
+  {
+   "cite": "čl. 12 st. 3",
+   "norm": "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju#cl-12-3",
+   "given": [
+    [
+     "razlozi",
+     true,
+     "из нарочито оправданих разлога"
+    ]
+   ],
+   "when": [],
+   "out": "kraci",
+   "evidence": "(3) Изузетно од става (2) овог члана, а из нарочито оправданих разлога, пријава се може поднијети најкасније 72 сата прије почетка одржавања мирног окупљања, уз образложење непријављивања у року из става (2) овог члана."
+  }
+ ],
+ "readings": [
+  "The number is the outcome, not a threshold: the grid asks which period holds in which case. The shorter period is written as the exception to the ordinary one. What a specially justified reason is, is an open term in the laws that do not define it."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

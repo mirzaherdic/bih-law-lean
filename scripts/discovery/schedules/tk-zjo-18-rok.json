@@ -1,0 +1,81 @@
+{
+ "act_dir": "canton-tuzlanski/zakon-o-javnom-okupljanju",
+ "act": "Zakon o javnom okupljanju",
+ "jurisdiction": "canton-tuzlanski",
+ "canton_name": "Tuzlanski",
+ "rank": "law",
+ "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+ "version": "Službene novine Tuzlanskog kantona 1/12, 11/15, as read in corpus/",
+ "id": "tk-zjo-18-rok",
+ "module": "TkZjo18Rok",
+ "title": "Tuzlanski law on gatherings čl. 18: the period for the ban, by the period of the notice",
+ "situation": {
+  "name": "Case",
+  "doc": "A peaceful assembly whose ban is in question, by whether it was notified in the shorter period for specially justified reasons."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "kasna",
+   "kind": "bool",
+   "name": "obavijest u kraćem roku iz opravdanih razloga",
+   "evidence": {
+    "article": "čl. 18 st. 2",
+    "quote": "ako se radi o izuzetku iz članka 10. stavak (5)"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Period",
+  "doc": "the period for the ban",
+  "values": [
+   {
+    "ctor": "redovni",
+    "label": "48 sati"
+   },
+   {
+    "ctor": "kraci",
+    "label": "24 sata"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every such decision",
+  "evidence": {
+   "article": "čl. 18 st. 2",
+   "quote": "48 sati"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 18 st. 2 clause 1",
+   "norm": "canton-tuzlanski/zakon-o-javnom-okupljanju#cl-18-2",
+   "given": [],
+   "when": [],
+   "out": "redovni",
+   "evidence": "(2) Rješenje iz stavka (1) ovog članka mora se donijeti najkasnije 48 sati prije prijavljenog početka održavanja mirnog okupljanja"
+  },
+  {
+   "cite": "čl. 18 st. 2 clause 2",
+   "norm": "canton-tuzlanski/zakon-o-javnom-okupljanju#cl-18-2.2",
+   "given": [
+    [
+     "kasna",
+     true,
+     "ako se radi o izuzetku iz članka 10. stavak (5)"
+    ]
+   ],
+   "when": [],
+   "out": "kraci",
+   "evidence": "24 sata ako se radi o izuzetku iz članka 10. stavak (5)."
+  }
+ ],
+ "readings": [
+  "The number is the outcome, not a threshold: the grid asks which period holds in which case. The second clause is the narrower case. That the hour can have passed when a late report arrives is a question of impossible duty, searched by hand in MH-2845."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

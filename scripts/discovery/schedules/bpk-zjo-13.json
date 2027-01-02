@@ -1,0 +1,109 @@
+{
+ "act_dir": "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju",
+ "act": "Закон о јавном окупљању",
+ "jurisdiction": "canton-bosansko-podrinjski",
+ "canton_name": "Bosansko-podrinjski",
+ "rank": "law",
+ "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+ "version": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15, as read in corpus/",
+ "id": "bpk-zjo-13",
+ "module": "BpkZjo13",
+ "title": "Bosansko-podrinjski law on gatherings čl. 12 st. 1 and 13: whether a peaceful assembly is reported",
+ "situation": {
+  "name": "Assembly",
+  "doc": "A peaceful assembly outside elections, by the kinds freed from the report."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "org",
+   "kind": "bool",
+   "name": "sastanak ili okupljanje organizacije u zatvorenoj prostoriji",
+   "evidence": {
+    "article": "čl. 13 st. 1",
+    "quote": "који се одржавају у затвореним просторијама"
+   }
+  },
+  {
+   "field": "sam",
+   "kind": "bool",
+   "name": "protest pojedinca",
+   "evidence": {
+    "article": "čl. 13 st. 3",
+    "quote": "протести појединаца"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Report",
+  "doc": "whether it is reported",
+  "values": [
+   {
+    "ctor": "da",
+    "label": "је дужан поднијети пријаву"
+   },
+   {
+    "ctor": "ne",
+    "label": "не пријављују се",
+    "spellings": [
+     "не пријављују се",
+     "Не пријављују се"
+    ]
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every peaceful assembly outside elections",
+  "evidence": {
+   "article": "čl. 12 st. 1",
+   "quote": "је дужан поднијети пријаву"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 12 st. 1",
+   "norm": "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju#cl-12-1",
+   "given": [],
+   "when": [],
+   "out": "da",
+   "evidence": "(1) Организатор је дужан поднијети пријаву за одржавање мирног окупљања или на то обавезати представника, како је то овим Законом одређено."
+  },
+  {
+   "cite": "čl. 13 st. 1",
+   "norm": "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju#cl-13-1",
+   "given": [
+    [
+     "org",
+     true,
+     "који се одржавају у затвореним просторијама"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "(1) Изузетно од одредби члана 12. став (1) овог Закона, не пријављују се: састанци, трибине, округли столови или окупљања политичких странака, синдикалних и других организација или удружења који се одржавају у затвореним просторијама прикладним за те сврхе, осим у случајевима када организатор сматра то за потребним."
+  },
+  {
+   "cite": "čl. 13 st. 3",
+   "norm": "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju#cl-13-3",
+   "given": [
+    [
+     "sam",
+     true,
+     "протести појединаца"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "(3) Не пријављују се протести појединаца."
+  }
+ ],
+ "readings": [
+  "The general duty is the rule of every assembly; each freed kind is a narrower case.",
+  "Assemblies in elections (st. 2) follow the Izborni zakon BiH, another act. St. 4 orders the organiser to tell the police when special security measures are needed: another duty, with its own fine, not the report of this schedule."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

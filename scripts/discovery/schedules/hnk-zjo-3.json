@@ -1,0 +1,234 @@
+{
+ "act_dir": "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju",
+ "act": "Zakon o javnom okupljanju",
+ "jurisdiction": "canton-hercegovacko-neretvanski",
+ "canton_name": "Hercegovačko-neretvanski",
+ "rank": "law",
+ "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+ "version": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08, as read in corpus/",
+ "id": "hnk-zjo-3",
+ "module": "HnkZjo3",
+ "title": "Hercegovačko-neretvanski law on gatherings čl. 3: whether a gathering is reported",
+ "situation": {
+  "name": "Gathering",
+  "doc": "A public gathering, by whether it is one of the seven kinds that are not reported."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "vrsta",
+   "kind": "enum",
+   "type": "GatheringKind",
+   "name": "vrsta okupljanja",
+   "evidence": {
+    "article": "čl. 3 st. 2",
+    "quote": "Ne prijavljuju se slijedeća javna okupljanja"
+   },
+   "values": [
+    {
+     "ctor": "obred",
+     "label": "vjerski obredi",
+     "evidence": {
+      "article": "čl. 3 st. 2 tač. 1",
+      "quote": "vjerski obredi"
+     }
+    },
+    {
+     "ctor": "svecanost",
+     "label": "uobičajene narodne svečanosti",
+     "evidence": {
+      "article": "čl. 3 st. 2 tač. 2",
+      "quote": "uobičajene narodne svečanosti"
+     }
+    },
+    {
+     "ctor": "pogreb",
+     "label": "uobičajene pogrebne povorke",
+     "evidence": {
+      "article": "čl. 3 st. 2 tač. 3",
+      "quote": "uobičajene pogrebne povorke"
+     }
+    },
+    {
+     "ctor": "sastanak",
+     "label": "na kojima pristup nije svakome dopušten",
+     "evidence": {
+      "article": "čl. 3 st. 2 tač. 4",
+      "quote": "na kojima pristup nije svakome dopušten"
+     }
+    },
+    {
+     "ctor": "sindikat",
+     "label": "pitanja sindikalnog organizovanja",
+     "evidence": {
+      "article": "čl. 3 st. 2 tač. 5",
+      "quote": "pitanja sindikalnog organizovanja"
+     }
+    },
+    {
+     "ctor": "kultura",
+     "label": "uobičajena okupljanja kulturno-zabavnog i sportskog karaktera",
+     "evidence": {
+      "article": "čl. 3 st. 2 tač. 6",
+      "quote": "uobičajena okupljanja kulturno-zabavnog i sportskog karaktera"
+     }
+    },
+    {
+     "ctor": "stranka",
+     "label": "registrovanih političkih stranaka i udruženja građana",
+     "evidence": {
+      "article": "čl. 3 st. 2 tač. 7",
+      "quote": "registrovanih političkih stranaka i udruženja građana"
+     }
+    },
+    {
+     "ctor": "drugo",
+     "label": "Javno okupljanje",
+     "evidence": {
+      "article": "čl. 3 st. 1",
+      "quote": "Javno okupljanje mora se prijaviti"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Report",
+  "doc": "whether it is reported",
+  "values": [
+   {
+    "ctor": "da",
+    "label": "mora se prijaviti"
+   },
+   {
+    "ctor": "ne",
+    "label": "Ne prijavljuju se"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every public gathering",
+  "evidence": {
+   "article": "čl. 3 st. 1",
+   "quote": "Javno okupljanje mora se prijaviti"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 3 st. 1",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju#cl-3-1",
+   "given": [],
+   "when": [],
+   "out": "da",
+   "evidence": "Javno okupljanje mora se prijaviti, a prijava mora stići nadležnoj policijskoj upravi (u daljem tekstu: policijska uprava), najkasnije 72 sata prije početka njegovog održavanja."
+  },
+  {
+   "cite": "čl. 3 st. 2 tač. 1",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju#cl-3-2-t1",
+   "given": [
+    [
+     "vrsta",
+     "obred",
+     "vjerski obredi"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "1) vjerski obredi koji se održavaju u prostorijama ili prostoru koji služi u vjerske svrhe i vjerski obredi koji se na zahtjev vjernika obavljaju u vezi sa porodičnim ili drugim sličnim vjerskim obredima i običajima;"
+  },
+  {
+   "cite": "čl. 3 st. 2 tač. 2",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju#cl-3-2-t2",
+   "given": [
+    [
+     "vrsta",
+     "svecanost",
+     "uobičajene narodne svečanosti"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "2) uobičajene narodne svečanosti;"
+  },
+  {
+   "cite": "čl. 3 st. 2 tač. 3",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju#cl-3-2-t3",
+   "given": [
+    [
+     "vrsta",
+     "pogreb",
+     "uobičajene pogrebne povorke"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "3) uobičajene pogrebne povorke;"
+  },
+  {
+   "cite": "čl. 3 st. 2 tač. 4",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju#cl-3-2-t4",
+   "given": [
+    [
+     "vrsta",
+     "sastanak",
+     "na kojima pristup nije svakome dopušten"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "4) uobičajeni sastanci i seminari i druga slična okupljanja koja se održavaju u zatvorenom prostoru i na kojima pristup nije svakome dopušten;"
+  },
+  {
+   "cite": "čl. 3 st. 2 tač. 5",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju#cl-3-2-t5",
+   "given": [
+    [
+     "vrsta",
+     "sindikat",
+     "pitanja sindikalnog organizovanja"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "5) okupljanja koja se održavaju u prostorijama koje nisu otvorene za javnost ako se na njima razmatraju pitanja sindikalnog organizovanja, odnosno pitanja zaštite privrednih i socijalnih interesa članova sindikalnih organizacija;"
+  },
+  {
+   "cite": "čl. 3 st. 2 tač. 6",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju#cl-3-2-t6",
+   "given": [
+    [
+     "vrsta",
+     "kultura",
+     "uobičajena okupljanja kulturno-zabavnog i sportskog karaktera"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "6) uobičajena okupljanja kulturno-zabavnog i sportskog karaktera koje organizator u okviru svoje redovne djelatnosti priređuje u zatvorenim prostorima koji su namijenjeni u te svrhe;"
+  },
+  {
+   "cite": "čl. 3 st. 2 tač. 7",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju#cl-3-2-t7",
+   "given": [
+    [
+     "vrsta",
+     "stranka",
+     "registrovanih političkih stranaka i udruženja građana"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "7) uobičajeni sastanci i okrugli stolovi registrovanih političkih stranaka i udruženja građana, koji se održavaju u zatvorenom prostoru."
+  }
+ ],
+ "readings": [
+  "St. 1 is the general rule; each item is a narrower case, and the items overlap with the same result.",
+  "The seven kinds are written as one list with a residual value, one kind per gathering: a gathering of two freed kinds is freed by both, so nothing is lost.",
+  "The approval for foreigners of čl. 12 is another step than the report and no part of the schedule."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

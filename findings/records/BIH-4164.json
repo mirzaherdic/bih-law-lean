@@ -1,0 +1,50 @@
+{
+  "id": "BIH-4164",
+  "title": "'Javna priredba' in the Unsko-sanski law on public events: an event organised in accordance with the law (čl. 2 tač. a) vs a gathering for income that needs security measures (čl. 5 st. 1)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o javnim priredbama Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+      "article": "čl. 2 tač. a",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+      "quote": "“javna priredba“ je priredba organizirana u skladu sa ovim Zakonom"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o javnim priredbama Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+      "quote": "(1) Javna priredba je okupljanje lica radi ostvarivanja prihoda u okviru registrovane djelatnosti koje, s obzirom na očekivan broj učesnika ili karakter održavanja, zahtijeva poduzimanje dodatnih mjera osiguranja."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o javnim priredbama Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+      "article": "čl. 21 st. 1 tač. a",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+      "quote": "a) održi javnu priredbu bez prethodno podnesene prijave (član 7. stav (1) i član 20.)"
+    }
+  ],
+  "explanation": "Who: the organiser of a concert for profit held without a report. By čl. 5 st. 1 the concert is a 'javna priredba'; by čl. 2 tač. a it is not, because it was not organised in accordance with the law. The fine of čl. 21 st. 1 tač. a is for a 'javna priredba' held without a report: under the first definition no such event exists and the fine reaches nobody. Neither definition is limited to an article. The twin of BIH-3346 to BIH-3348, the same two definitions in three other cantons; MH-1999 had read only the circle with 'dodatne mjere osiguranja' in this law. Doubt: 'u skladu s ovim zakonom' may only mean 'to which this law applies'; then the first definition says nothing of its own and there is no defect. Found by scripts/corpus/definitions.py (same_scope) and read in MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md).",
+  "found_in": "MH-2845",
+  "found_at": "2027-01-02",
+  "defect": {
+    "term": "avna priredba",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "A concert for profit that needs security measures and is held without a report is a 'javna priredba' by the second definition and is not one by the first; no meaning of the term satisfies both.",
+    "reading": "'Organised in accordance with this law' is read by its words: the organiser kept the duties of the law. On the loose reading, an event the law regulates, there is no defect; for the first speaks the plain meaning of the words, for the second that the fines would otherwise be empty."
+  }
+}

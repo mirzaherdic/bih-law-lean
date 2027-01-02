@@ -1,0 +1,90 @@
+{
+ "act_dir": "canton-sarajevo/zakon-o-javnom-okupljanju",
+ "act": "Zakon o javnom okupljanju",
+ "jurisdiction": "canton-sarajevo",
+ "canton_name": "Sarajevo",
+ "rank": "law",
+ "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+ "version": "Službene novine Kantona Sarajevo 32/09, 11/11, as read in corpus/",
+ "id": "ks-zjo-33",
+ "module": "KsZjo33",
+ "title": "Sarajevo law čl. 32 and 33: whether another form of gathering is reported",
+ "situation": {
+  "name": "Gathering",
+  "doc": "Another form of gathering (for an interest, without income), by whether its character or the number of participants calls for security measures."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "mjere",
+   "kind": "bool",
+   "name": "potrebne su mjere osiguranja",
+   "evidence": {
+    "article": "čl. 33 st. 1",
+    "quote": "nalaže preduzimanje osiguranja"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Report",
+  "doc": "whether it is reported",
+  "values": [
+   {
+    "ctor": "ne",
+    "label": "ne prijavljuju se"
+   },
+   {
+    "ctor": "da",
+    "label": "dužan da prijavi"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every other form of gathering",
+  "evidence": {
+   "article": "čl. 32 st. 2",
+   "quote": "ne prijavljuju se"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 32 st. 2",
+   "norm": "canton-sarajevo/zakon-o-javnom-okupljanju#cl-32-2",
+   "given": [],
+   "when": [],
+   "unless": [
+    {
+     "field": "mjere",
+     "is": true,
+     "cite": "čl. 33 st. 1",
+     "words": "Izuzetno od odredbi",
+     "reading": "The paragraph names the rule it is an exception to."
+    }
+   ],
+   "out": "ne",
+   "evidence": "(2) Drugi oblici okupljanja iz stava (1) ovog člana ne prijavljuju se."
+  },
+  {
+   "cite": "čl. 33 st. 1",
+   "norm": "canton-sarajevo/zakon-o-javnom-okupljanju#cl-33-1",
+   "given": [
+    [
+     "mjere",
+     true,
+     "nalaže preduzimanje osiguranja"
+    ]
+   ],
+   "when": [],
+   "out": "da",
+   "evidence": "(1) Izuzetno od odredbi člana 32. stav (2) ovog Zakona, organizator je dužan da prijavi i druge oblike okupljanja, ako karakter ili očekivani broj učesnika drugog oblika okupljanja nalaže preduzimanje osiguranja."
+  }
+ ],
+ "readings": [
+  "Whether a gathering is a peaceful assembly or another form is decided before this schedule: 'drugi' leaves out the kinds named before (the reading by which BIH-3323 was rejected)."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

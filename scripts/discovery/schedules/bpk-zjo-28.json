@@ -1,0 +1,90 @@
+{
+ "act_dir": "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju",
+ "act": "Закон о јавном окупљању",
+ "jurisdiction": "canton-bosansko-podrinjski",
+ "canton_name": "Bosansko-podrinjski",
+ "rank": "law",
+ "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+ "version": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15, as read in corpus/",
+ "id": "bpk-zjo-28",
+ "module": "BpkZjo28",
+ "title": "Bosansko-podrinjski law čl. 27 and 28: whether another form of gathering is reported",
+ "situation": {
+  "name": "Gathering",
+  "doc": "Another form of gathering (for an interest, without income), by whether its character or the number of participants calls for security measures."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "mjere",
+   "kind": "bool",
+   "name": "potrebne su mjere osiguranja",
+   "evidence": {
+    "article": "čl. 28 st. 1",
+    "quote": "налаже предузимање посебних мјера осигурања"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Report",
+  "doc": "whether it is reported",
+  "values": [
+   {
+    "ctor": "ne",
+    "label": "се не пријављују"
+   },
+   {
+    "ctor": "da",
+    "label": "дужан да пријави"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every other form of gathering",
+  "evidence": {
+   "article": "čl. 27 st. 2",
+   "quote": "се не пријављују"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 27 st. 2",
+   "norm": "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju#cl-27-2",
+   "given": [],
+   "when": [],
+   "unless": [
+    {
+     "field": "mjere",
+     "is": true,
+     "cite": "čl. 28 st. 1",
+     "words": "Изузетно од одредби",
+     "reading": "The paragraph names the rule it is an exception to."
+    }
+   ],
+   "out": "ne",
+   "evidence": "(2) Други облици окупљања из става (1) овог члана се не пријављују."
+  },
+  {
+   "cite": "čl. 28 st. 1",
+   "norm": "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju#cl-28-1",
+   "given": [
+    [
+     "mjere",
+     true,
+     "налаже предузимање посебних мјера осигурања"
+    ]
+   ],
+   "when": [],
+   "out": "da",
+   "evidence": "(1) Изузетно од одредби члана 27. став (2) овог Закона, организатор је дужан да пријави и друге облике окупљања, ако природа окупљања или очекивани број учесника другог облика окупљања налаже предузимање посебних мјера осигурања."
+  }
+ ],
+ "readings": [
+  "Whether a gathering is a peaceful assembly or another form is decided before this schedule: 'drugi' leaves out the kinds named before (the reading by which BIH-3323 was rejected)."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

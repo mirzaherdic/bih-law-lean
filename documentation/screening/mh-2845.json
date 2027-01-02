@@ -1,0 +1,855 @@
+{
+  "issue": "MH-2845",
+  "kind": "sweep",
+  "title": "Finite cases and thresholds in the rest of the sixteen cantonal laws on public gatherings and public events",
+  "date": "2027-01-02",
+  "acts": [
+    {
+      "dir": "canton-10/zakon-o-mirnom-okupljanju",
+      "fingerprint": "071586576e266e29ac867894760cbb6e571f3b23d9d0c3d50b1aad5188513ccc",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-10/zakon-o-javnim-priredbama",
+      "fingerprint": "dccc6f9358a2733bbf19ab99ee6736e827c61b8cdc6dd2fbf74cbcde27d490a0",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-srednjobosanski/zakon-o-mirnom-okupljanju",
+      "fingerprint": "970d9752df37103744e6fc15bcb0e76d8c88ce55251960d87e30cbfe9ad3c4a8",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-srednjobosanski/zakon-o-javnim-priredbama",
+      "fingerprint": "d99c522ddebd79f16c55f10ede6b8eaf5b047adab1b104cc5525a7dd6ab3927b",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-posavski/zakon-o-mirnom-okupljanju",
+      "fingerprint": "da48a738bf3c882ef826bbda15735639d86604f1439b5a1416f6425b4bbb0cac",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-posavski/zakon-o-javnim-priredbama",
+      "fingerprint": "e99d76b20286804a515e094266e83970d090bebfe4c13e59567938281ce3dd02",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-zapadnohercegovacki/zakon-o-mirnom-okupljanju",
+      "fingerprint": "d0bc10d91575c6999028c24930a6856117504a07e4fcb9ec7e172efa4bdc3ab0",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-zapadnohercegovacki/zakon-o-javnim-priredbama",
+      "fingerprint": "e2885da1851e045808d7e7696061c41054ceb8e3f4c11aea008b9e60702dec4b",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+      "fingerprint": "3c429621043d5fd8ca3fb020194315a2af0fedfa9c03558d72b1b6414e2daa31",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-zenicko-dobojski/zakon-o-javnim-priredbama",
+      "fingerprint": "f7ce77616278b7b079d284e3fd8853b37a9af769a433c75ba422cf9c0f20e630",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja",
+      "fingerprint": "cab758d04e51ba4627cdad3d803a61dcbf4ef9440d85e0488a8eeeb046cc92af",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+      "fingerprint": "1c70d82357d5b4ade280b1ae7cf2e61d8ad4249bacce543d629b835dbea1fde4",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-tuzlanski/zakon-o-javnom-okupljanju",
+      "fingerprint": "ff6d219804850c9f865b8a33d835721907a5a41345256bd75b87e1cd22d4ef58",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-sarajevo/zakon-o-javnom-okupljanju",
+      "fingerprint": "9091b204d6ca7d34ce0007b7264b738d371f1c3fe0a3349eea86a551fc3190ee",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju",
+      "fingerprint": "ece4f88e3cf973721add52e3b27f8c85d5621768c17915e7a44ed79234eb0dae",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju",
+      "fingerprint": "907782c1fb5d2f687ad1c5fca4364e62ac99896616aee8b4e988f16eb5364e57",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    }
+  ],
+  "techniques": {
+    "semantic": [
+      {
+        "state": "found",
+        "provisions": [
+          "K10 assembly čl. 16",
+          "SBK assembly čl. 16",
+          "ŽP assembly čl. 16, 17",
+          "ŽZH assembly čl. 17",
+          "KS čl. 17",
+          "BPK čl. 17"
+        ],
+        "note": "The period for appeal against a ban, set against FBiH ZUP čl. 227; MH-1999 had asked it of three cantons only. One open question with BIH-0381 and BIH-3327 to BIH-3329.",
+        "evidence": [
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-10/zakon-o-mirnom-okupljanju",
+          "canton-srednjobosanski/zakon-o-mirnom-okupljanju",
+          "canton-posavski/zakon-o-mirnom-okupljanju",
+          "canton-zapadnohercegovacki/zakon-o-mirnom-okupljanju",
+          "canton-sarajevo/zakon-o-javnom-okupljanju",
+          "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju"
+        ],
+        "findings": [
+          "BIH-4143",
+          "BIH-4144",
+          "BIH-4145",
+          "BIH-4146",
+          "BIH-4147",
+          "BIH-4148"
+        ],
+        "related": [
+          "BIH-3326",
+          "BIH-3327",
+          "BIH-3328",
+          "BIH-3329"
+        ]
+      },
+      {
+        "state": "found",
+        "provisions": [
+          "K10 events čl. 6, 8",
+          "SBK events čl. 7, 9",
+          "ŽP events čl. 6, 8",
+          "ŽZH events čl. 6, 8",
+          "ZDK events čl. 6, 8",
+          "USK events čl. 6, 7, 9",
+          "TK čl. 31, 33",
+          "KS čl. 27, 29"
+        ],
+        "note": "Public events against European Convention čl. 10, 14 and Covenant čl. 19: the mandatory ban for a late report, and the ban by the aim of the event in nature parks (USK). MH-2085 had compared the assembly laws only. Each rests on an open term.",
+        "evidence": [
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-10/zakon-o-javnim-priredbama",
+          "canton-srednjobosanski/zakon-o-javnim-priredbama",
+          "canton-posavski/zakon-o-javnim-priredbama",
+          "canton-zapadnohercegovacki/zakon-o-javnim-priredbama",
+          "canton-zenicko-dobojski/zakon-o-javnim-priredbama",
+          "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+          "canton-tuzlanski/zakon-o-javnom-okupljanju",
+          "canton-sarajevo/zakon-o-javnom-okupljanju"
+        ],
+        "findings": [
+          "BIH-4149",
+          "BIH-4150",
+          "BIH-4151",
+          "BIH-4152",
+          "BIH-4153",
+          "BIH-4154",
+          "BIH-4155",
+          "BIH-4156",
+          "BIH-4157"
+        ],
+        "related": [
+          "BIH-3331",
+          "BIH-3378",
+          "BIH-3380",
+          "BIH-3381",
+          "BIH-3382",
+          "BIH-3383"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "K10 assembly čl. 1–34, Prilog 1 (all)",
+          "K10 events čl. 1–22, Prilog 1 (all)",
+          "SBK assembly čl. 1–34 (all)",
+          "SBK events čl. 1–25 (all)",
+          "ŽP assembly čl. 1–36 (all)",
+          "ŽP events čl. 1–24 (all)",
+          "ŽZH assembly čl. 1–35, Prilog (all)",
+          "ŽZH events čl. 1–22, Prilog (all)",
+          "KS čl. 1–41 (all)",
+          "BPK čl. 1–36 (all)",
+          "HNK čl. 1–21 (all)"
+        ],
+        "note": "Settles the comparison with the Convention and the Covenant that MH-2036 left to MH-2085. MH-2085 searched the laws on assemblies of these seven cantons (BIH-3377, 3378, 3380, 3381, 3383, 3385; the four laws of K10, ŽP, SBK and ŽZH without a defect). This issue searched what was left: their four laws on public events, whose candidates stand above. Nothing of the deferral is left.",
+        "evidence": [
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md",
+          "documentation/leads/mh-2036-public-gatherings.md",
+          "documentation/leads/mh-2085-treaties-foreigners-associations-gatherings.md"
+        ],
+        "acts": [
+          "canton-10/zakon-o-mirnom-okupljanju",
+          "canton-10/zakon-o-javnim-priredbama",
+          "canton-srednjobosanski/zakon-o-mirnom-okupljanju",
+          "canton-srednjobosanski/zakon-o-javnim-priredbama",
+          "canton-posavski/zakon-o-mirnom-okupljanju",
+          "canton-posavski/zakon-o-javnim-priredbama",
+          "canton-zapadnohercegovacki/zakon-o-mirnom-okupljanju",
+          "canton-zapadnohercegovacki/zakon-o-javnim-priredbama",
+          "canton-sarajevo/zakon-o-javnom-okupljanju",
+          "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju",
+          "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju"
+        ],
+        "whole_act": true,
+        "replaces": [
+          "MH-2036"
+        ]
+      }
+    ],
+    "finite_case": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "K10 assembly čl. 11, 12"
+        ],
+        "note": "Schedules: whether notice is given, by the kinds freed from it and the organiser's view on security; the period for notice. General rule and narrower cases; no gap. The two kinds of crossing left are read in the leads file: the item on spontaneous assemblies is not among those st. 2 takes back.",
+        "evidence": [
+          "scripts/discovery/schedules/k10-mo-12.json",
+          "scripts/discovery/schedules/k10-mo-11-rok.json",
+          "documentation/discovery/mh-394-results.json",
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-10/zakon-o-mirnom-okupljanju"
+        ],
+        "command": [
+          "python3 scripts/discovery/run.py --search --only k10-mo-12 k10-mo-11-rok"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "SBK assembly čl. 11, 12"
+        ],
+        "note": "Schedules: whether notice is given, by the kinds freed from it and the organiser's view on security; the period for notice. General rule and narrower cases; no gap. St. 2 names item c), funeral processions, where the sister laws name gatherings for an interest: a reference not moved, noted there. The two kinds of crossing left are read in the leads file: the item on spontaneous assemblies is not among those st. 2 takes back.",
+        "evidence": [
+          "scripts/discovery/schedules/sbk-mo-12.json",
+          "scripts/discovery/schedules/sbk-mo-11-rok.json",
+          "documentation/discovery/mh-394-results.json",
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-srednjobosanski/zakon-o-mirnom-okupljanju"
+        ],
+        "command": [
+          "python3 scripts/discovery/run.py --search --only sbk-mo-12 sbk-mo-11-rok"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "ŽP assembly čl. 12, 13",
+          "ŽP assembly čl. 16 st. 3, 4, čl. 17 st. 4, 5"
+        ],
+        "note": "Schedules: whether notice is given, by the kinds freed from it and the organiser's view on security; the period for notice. General rule and narrower cases; no gap. The two kinds of crossing left are read in the leads file: the item on spontaneous assemblies is not among those st. 2 takes back. The hours of the ban and of the decision on the appeal: narrower or separate cases.",
+        "evidence": [
+          "scripts/discovery/schedules/zp-mo-13.json",
+          "scripts/discovery/schedules/zp-mo-12-rok.json",
+          "scripts/discovery/schedules/zp-mo-16-rok.json",
+          "scripts/discovery/schedules/zp-mo-17-rok.json",
+          "documentation/discovery/mh-394-results.json",
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-posavski/zakon-o-mirnom-okupljanju"
+        ],
+        "command": [
+          "python3 scripts/discovery/run.py --search --only zp-mo-13 zp-mo-12-rok zp-mo-16-rok zp-mo-17-rok"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "ŽZH assembly čl. 12, 13",
+          "ŽZH assembly čl. 16 st. 3"
+        ],
+        "note": "Schedules: whether notice is given, by the kinds freed from it and the organiser's view on security; the period for notice. General rule and narrower cases; no gap. The two kinds of crossing left are read in the leads file: the item on spontaneous assemblies is not among those st. 2 takes back. The hour of the ban: two separate cases.",
+        "evidence": [
+          "scripts/discovery/schedules/zzh-mo-13.json",
+          "scripts/discovery/schedules/zzh-mo-12-rok.json",
+          "scripts/discovery/schedules/zzh-mo-16-rok.json",
+          "documentation/discovery/mh-394-results.json",
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-zapadnohercegovacki/zakon-o-mirnom-okupljanju"
+        ],
+        "command": [
+          "python3 scripts/discovery/run.py --search --only zzh-mo-13 zzh-mo-12-rok zzh-mo-16-rok"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "ZDK assembly čl. 11, 12",
+          "ZDK assembly čl. 15 st. 3, 4"
+        ],
+        "note": "Schedules: whether notice is given, by the kinds freed from it and the organiser's view on security; the period for notice. General rule and narrower cases; no gap. The two kinds of crossing left are read in the leads file: the item on spontaneous assemblies is not among those st. 2 takes back. The hour of the ban after the shorter notice is the narrower rule.",
+        "evidence": [
+          "scripts/discovery/schedules/zdk-mo-12.json",
+          "scripts/discovery/schedules/zdk-mo-11-rok.json",
+          "scripts/discovery/schedules/zdk-mo-15-rok.json",
+          "documentation/discovery/mh-394-results.json",
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju"
+        ],
+        "command": [
+          "python3 scripts/discovery/run.py --search --only zdk-mo-12 zdk-mo-11-rok zdk-mo-15-rok"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "USK assembly čl. 13, 14"
+        ],
+        "note": "Schedules: whether notice is given, by the kinds freed from it and the organiser's view on security; the period for notice. General rule and narrower cases; no gap. The two kinds of crossing left are read in the leads file: the item on spontaneous assemblies is not among those st. 2 takes back.",
+        "evidence": [
+          "scripts/discovery/schedules/usk-mo-14.json",
+          "scripts/discovery/schedules/usk-mo-13-rok.json",
+          "documentation/discovery/mh-394-results.json",
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja"
+        ],
+        "command": [
+          "python3 scripts/discovery/run.py --search --only usk-mo-14 usk-mo-13-rok"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "TK čl. 8 st. 3, čl. 10, 12, čl. 18 st. 2, čl. 19 st. 1, 4"
+        ],
+        "note": "Whether an assembly is reported; the periods for report, ban, appeal and decision. General rule and narrower cases; no gap. Other forms of gathering: schedule tk-zjo-35 (MH-1999).",
+        "evidence": [
+          "scripts/discovery/schedules/tk-zjo-12.json",
+          "scripts/discovery/schedules/tk-zjo-10-rok.json",
+          "scripts/discovery/schedules/tk-zjo-18-rok.json",
+          "scripts/discovery/schedules/tk-zjo-19-zalba.json",
+          "scripts/discovery/schedules/tk-zjo-19-rok.json",
+          "documentation/discovery/mh-394-results.json",
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-tuzlanski/zakon-o-javnom-okupljanju"
+        ],
+        "command": [
+          "python3 scripts/discovery/run.py --search --only tk-zjo-12 tk-zjo-10-rok tk-zjo-18-rok tk-zjo-19-zalba tk-zjo-19-rok"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "KS čl. 10, 12, čl. 16 st. 2, čl. 32, 33"
+        ],
+        "note": "Whether an assembly and another form of gathering is reported; the periods for report and ban. General rule and narrower cases; no gap.",
+        "evidence": [
+          "scripts/discovery/schedules/ks-zjo-12.json",
+          "scripts/discovery/schedules/ks-zjo-10-rok.json",
+          "scripts/discovery/schedules/ks-zjo-16-rok.json",
+          "scripts/discovery/schedules/ks-zjo-33.json",
+          "documentation/discovery/mh-394-results.json",
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-sarajevo/zakon-o-javnom-okupljanju"
+        ],
+        "command": [
+          "python3 scripts/discovery/run.py --search --only ks-zjo-12 ks-zjo-10-rok ks-zjo-16-rok ks-zjo-33"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "BPK čl. 12, 13, 27, 28"
+        ],
+        "note": "The same questions. General rule and narrower cases; no gap.",
+        "evidence": [
+          "scripts/discovery/schedules/bpk-zjo-13.json",
+          "scripts/discovery/schedules/bpk-zjo-12-rok.json",
+          "scripts/discovery/schedules/bpk-zjo-28.json",
+          "documentation/discovery/mh-394-results.json",
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju"
+        ],
+        "command": [
+          "python3 scripts/discovery/run.py --search --only bpk-zjo-13 bpk-zjo-12-rok bpk-zjo-28"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "HNK čl. 3 st. 1, 2"
+        ],
+        "note": "Whether a gathering is reported, by the seven kinds freed from it. General rule and narrower cases; no gap.",
+        "evidence": [
+          "scripts/discovery/schedules/hnk-zjo-3.json",
+          "documentation/discovery/mh-394-results.json",
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju"
+        ],
+        "command": [
+          "python3 scripts/discovery/run.py --search --only hnk-zjo-3"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "USK events čl. 19 st. 1, 2"
+        ],
+        "note": "Whether another form of gathering is reported. The exception is narrower; no gap.",
+        "evidence": [
+          "scripts/discovery/schedules/usk-zjp-19.json",
+          "documentation/discovery/mh-394-results.json",
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona"
+        ],
+        "command": [
+          "python3 scripts/discovery/run.py --search --only usk-zjp-19"
+        ]
+      },
+      {
+        "state": "unsupported",
+        "provisions": [
+          "K10 assembly čl. 1–34, Prilog 1 (the rest)",
+          "K10 events čl. 1–22, Prilog 1 (the rest)",
+          "SBK assembly čl. 1–34 (the rest)",
+          "SBK events čl. 1–25 (the rest)",
+          "ŽP assembly čl. 1–36 (the rest)",
+          "ŽP events čl. 1–24 (the rest)",
+          "ŽZH assembly čl. 1–35, Prilog (the rest)",
+          "ŽZH events čl. 1–22, Prilog (the rest)",
+          "ZDK assembly čl. 1–34 (the rest)",
+          "ZDK events čl. 1–22 (the rest)",
+          "USK assembly čl. 1–35 (the rest)",
+          "USK events čl. 1–27 (the rest)",
+          "TK čl. 1–45 (the rest)",
+          "KS čl. 1–41 (the rest)",
+          "BPK čl. 1–36 (the rest)",
+          "HNK čl. 1–21 (the rest)"
+        ],
+        "note": "The other closed lists: fines by kind of offender, whose act stands in one article and whose range in another; grounds for a ban and for stopping, which turn on facts; places ruled out, tied to disturbance. Articles without a closed list that sorts cases (definitions, subjects, cost, liability, final provisions) have no material. Not searched by the tool; each article read by hand, reasons by article in the leads file.",
+        "evidence": [
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "whole_act": true,
+        "replaces": [
+          "MH-1999",
+          "MH-2036",
+          "MH-2085"
+        ]
+      }
+    ],
+    "threshold_grid": [
+      {
+        "state": "unsupported",
+        "provisions": [
+          "K10 assembly čl. 1–34, Prilog 1 (the rest)",
+          "K10 events čl. 1–22, Prilog 1 (the rest)",
+          "SBK assembly čl. 1–34 (the rest)",
+          "SBK events čl. 1–25 (the rest)",
+          "ŽP assembly čl. 1–36 (the rest)",
+          "ŽP events čl. 1–24 (the rest)",
+          "ŽZH assembly čl. 1–35, Prilog (the rest)",
+          "ŽZH events čl. 1–22, Prilog (the rest)",
+          "ZDK assembly čl. 1–34 (the rest)",
+          "ZDK events čl. 1–22 (the rest)",
+          "USK assembly čl. 1–35 (the rest)",
+          "USK events čl. 1–27 (the rest)",
+          "TK čl. 1–45 (the rest)",
+          "KS čl. 1–41 (the rest)",
+          "BPK čl. 1–36 (the rest)",
+          "HNK čl. 1–21 (the rest)"
+        ],
+        "note": "Days and hours of notice, ban, appeal, decision and contract, ranges of fines: outcomes and single limits, not bands of one measure; where two such values depend on a yes/no case they were searched as finite cases. Hours of the day (TK čl. 13a, BPK čl. 10 st. 2), 20 m (SBK, BPK), 50 m (K10 events čl. 2), 6 % of alcohol (K10, ŽZH events čl. 15) and three hours around an event (KS čl. 28, BPK čl. 26) are one limit each, with no second rule on the same measure. Not searched by the tool; read by hand: no overlap and no hole. The other articles hold no number. Table in the leads file.",
+        "evidence": [
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "whole_act": true,
+        "replaces": [
+          "MH-1999",
+          "MH-2036",
+          "MH-2085"
+        ]
+      }
+    ],
+    "dead_rule": [
+      {
+        "state": "found",
+        "provisions": [
+          "KS čl. 32, 34"
+        ],
+        "note": "A rule for other forms of gathering that aim at financial benefit, though these are defined as not aiming at income.",
+        "evidence": [
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-sarajevo/zakon-o-javnom-okupljanju"
+        ],
+        "findings": [
+          "BIH-4158"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "K10 assembly čl. 1–34, Prilog 1 (all)",
+          "K10 events čl. 1–22, Prilog 1 (all)",
+          "SBK assembly čl. 1–34 (all)",
+          "SBK events čl. 1–25 (all)",
+          "ŽP assembly čl. 1–36 (all)",
+          "ŽP events čl. 1–24 (all)",
+          "ŽZH assembly čl. 1–35, Prilog (all)",
+          "ŽZH events čl. 1–22, Prilog (all)",
+          "ZDK assembly čl. 1–34 (all)",
+          "ZDK events čl. 1–22 (all)",
+          "USK assembly čl. 1–35 (all)",
+          "USK events čl. 1–27 (all)",
+          "TK čl. 1–45 (all)",
+          "BPK čl. 1–36 (all)",
+          "HNK čl. 1–21 (all)"
+        ],
+        "note": "Every condition and reference read again beside the whole readings of MH-1999 and MH-2036: none besides the wrong references named there. ŽP assembly čl. 17 st. 5 is not dead: the ban may come before the last hour.",
+        "evidence": [
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-10/zakon-o-mirnom-okupljanju",
+          "canton-10/zakon-o-javnim-priredbama",
+          "canton-srednjobosanski/zakon-o-mirnom-okupljanju",
+          "canton-srednjobosanski/zakon-o-javnim-priredbama",
+          "canton-posavski/zakon-o-mirnom-okupljanju",
+          "canton-posavski/zakon-o-javnim-priredbama",
+          "canton-zapadnohercegovacki/zakon-o-mirnom-okupljanju",
+          "canton-zapadnohercegovacki/zakon-o-javnim-priredbama",
+          "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+          "canton-zenicko-dobojski/zakon-o-javnim-priredbama",
+          "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja",
+          "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+          "canton-tuzlanski/zakon-o-javnom-okupljanju",
+          "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju",
+          "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju"
+        ]
+      }
+    ],
+    "impossible_duty": [
+      {
+        "state": "found",
+        "provisions": [
+          "K10 events čl. 6, 8",
+          "SBK events čl. 7, 9",
+          "ŽP events čl. 6, 8",
+          "ZDK events čl. 6, 8",
+          "ŽZH events čl. 6, 8",
+          "USK events čl. 7, 9",
+          "TK čl. 10, 17, 18",
+          "KS čl. 10, 16",
+          "BPK čl. 12, 16"
+        ],
+        "note": "The ban for a late report must be made before an hour that can have passed when the report arrives: the shape of BIH-3801, with its doubt. MH-1999 had read the hour as the limit of the power; the candidates state both readings.",
+        "evidence": [
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-10/zakon-o-javnim-priredbama",
+          "canton-srednjobosanski/zakon-o-javnim-priredbama",
+          "canton-posavski/zakon-o-javnim-priredbama",
+          "canton-zenicko-dobojski/zakon-o-javnim-priredbama",
+          "canton-zapadnohercegovacki/zakon-o-javnim-priredbama",
+          "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+          "canton-tuzlanski/zakon-o-javnom-okupljanju",
+          "canton-sarajevo/zakon-o-javnom-okupljanju",
+          "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju"
+        ],
+        "findings": [
+          "BIH-4134",
+          "BIH-4135",
+          "BIH-4136",
+          "BIH-4137",
+          "BIH-4138",
+          "BIH-4139",
+          "BIH-4140",
+          "BIH-4141",
+          "BIH-4142"
+        ],
+        "related": [
+          "BIH-3801",
+          "BIH-3344",
+          "BIH-3345"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "K10 assembly čl. 1–34, Prilog 1 (all)",
+          "SBK assembly čl. 1–34 (all)",
+          "ŽP assembly čl. 1–36 (all)",
+          "ŽZH assembly čl. 1–35, Prilog (all)",
+          "ZDK assembly čl. 1–34 (all)",
+          "USK assembly čl. 1–35 (all)",
+          "HNK čl. 1–21 (all)"
+        ],
+        "note": "The hours of notice, ban, appeal and decision added up again. In the laws on peaceful assembly lateness is no ground for a ban, and the police may prevent or stop an assembly on the same grounds without one; HNK decides 48 hours after a report due 72 hours before.",
+        "evidence": [
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-10/zakon-o-mirnom-okupljanju",
+          "canton-srednjobosanski/zakon-o-mirnom-okupljanju",
+          "canton-posavski/zakon-o-mirnom-okupljanju",
+          "canton-zapadnohercegovacki/zakon-o-mirnom-okupljanju",
+          "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+          "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja",
+          "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju"
+        ]
+      }
+    ],
+    "definition_defect": [
+      {
+        "state": "found",
+        "provisions": [
+          "USK events čl. 2 tač. a, čl. 5 st. 1",
+          "ZDK events čl. 2 tač. a, čl. 4 st. 1"
+        ],
+        "note": "'Javna priredba' defined twice, as in BIH-3346 to BIH-3348; MH-1999 had read only the circle.",
+        "evidence": [
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "acts": [
+          "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+          "canton-zenicko-dobojski/zakon-o-javnim-priredbama"
+        ],
+        "findings": [
+          "BIH-4164",
+          "BIH-4165"
+        ],
+        "related": [
+          "BIH-3346",
+          "BIH-3347",
+          "BIH-3348"
+        ],
+        "command": [
+          "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona corpus/canton-zenicko-dobojski/zakon-o-javnim-priredbama"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "K10 assembly (the definitions)",
+          "K10 events (the definitions)",
+          "SBK assembly (the definitions)",
+          "SBK events (the definitions)",
+          "ŽP assembly (the definitions)",
+          "ŽP events (the definitions)",
+          "ŽZH assembly (the definitions)",
+          "ŽZH events (the definitions)",
+          "ZDK assembly (the definitions)",
+          "ZDK events (the definitions)",
+          "USK assembly (the definitions)",
+          "USK events (the definitions)",
+          "TK (the definitions)",
+          "KS (the definitions)",
+          "BPK (the definitions)",
+          "HNK (the definitions)"
+        ],
+        "note": "Run again over all sixteen: 136 definitions, circles of the kinds MH-1999 and MH-2036 read, one meaning each; the terms defined twice are BIH-3346 to BIH-3350, already recorded. HNK has none the script finds; read by hand.",
+        "evidence": [
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "command": [
+          "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-mirnom-okupljanju corpus/canton-10/zakon-o-javnim-priredbama corpus/canton-srednjobosanski/zakon-o-mirnom-okupljanju corpus/canton-srednjobosanski/zakon-o-javnim-priredbama corpus/canton-posavski/zakon-o-mirnom-okupljanju corpus/canton-posavski/zakon-o-javnim-priredbama corpus/canton-zapadnohercegovacki/zakon-o-mirnom-okupljanju corpus/canton-zapadnohercegovacki/zakon-o-javnim-priredbama corpus/canton-zenicko-dobojski/zakon-o-mirnom-okupljanju corpus/canton-zenicko-dobojski/zakon-o-javnim-priredbama corpus/canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja corpus/canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona corpus/canton-tuzlanski/zakon-o-javnom-okupljanju corpus/canton-sarajevo/zakon-o-javnom-okupljanju corpus/canton-bosansko-podrinjski/zakon-o-javnom-okupljanju corpus/canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju"
+        ]
+      }
+    ],
+    "gap": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "K10 assembly čl. 1–34, Prilog 1 (all)",
+          "K10 events čl. 1–22, Prilog 1 (all)",
+          "SBK assembly čl. 1–34 (all)",
+          "SBK events čl. 1–25 (all)",
+          "ŽP assembly čl. 1–36 (all)",
+          "ŽP events čl. 1–24 (all)",
+          "ŽZH assembly čl. 1–35, Prilog (all)",
+          "ŽZH events čl. 1–22, Prilog (all)",
+          "ZDK assembly čl. 1–34 (all)",
+          "ZDK events čl. 1–22 (all)",
+          "USK assembly čl. 1–35 (all)",
+          "USK events čl. 1–27 (all)",
+          "TK čl. 1–45 (all)",
+          "KS čl. 1–41 (all)",
+          "BPK čl. 1–36 (all)",
+          "HNK čl. 1–21 (all)"
+        ],
+        "note": "Each law read whole for a case its own domain takes in and no rule decides. What is left out (who decides and by when, where a report comes late; service; appeal periods in the laws on events) is supplied by the FBiH law on administrative procedure; a missing fine is silence. Schedules: no case without a rule. Cases read one by one in the leads file.",
+        "evidence": [
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ],
+        "whole_act": true,
+        "replaces": [
+          "MH-1999",
+          "MH-2036",
+          "MH-2085"
+        ]
+      }
+    ],
+    "temporal_scope": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "USK assembly čl. 34, 35",
+          "USK events čl. 25–27",
+          "ZDK assembly čl. 32–34",
+          "ZDK events čl. 21, 22",
+          "TK čl. 44, 45",
+          "K10 assembly čl. 32–34",
+          "K10 events čl. 21, 22",
+          "BPK čl. 34–36",
+          "HNK čl. 19–21",
+          "ŽP assembly čl. 34–36",
+          "ŽP events čl. 22–24",
+          "KS čl. 39–41",
+          "SBK assembly čl. 32–34",
+          "SBK events čl. 23–25",
+          "ŽZH assembly čl. 33–35",
+          "ŽZH events čl. 20–22"
+        ],
+        "note": "One set of dates each, as MH-1999 and MH-2036 say. KS čl. 34 is the text of 32/09; 11/11 changed čl. 30 and 33. The earlier laws that govern open cases are not in the corpus.",
+        "evidence": [
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ]
+      }
+    ],
+    "joint_compliance": [
+      {
+        "state": "not_applicable",
+        "provisions": [
+          "K10 assembly čl. 1–34, Prilog 1 (all)",
+          "K10 events čl. 1–22, Prilog 1 (all)",
+          "SBK assembly čl. 1–34 (all)",
+          "SBK events čl. 1–25 (all)",
+          "ŽP assembly čl. 1–36 (all)",
+          "ŽP events čl. 1–24 (all)",
+          "ŽZH assembly čl. 1–35, Prilog (all)",
+          "ŽZH events čl. 1–22, Prilog (all)",
+          "ZDK assembly čl. 1–34 (all)",
+          "ZDK events čl. 1–22 (all)",
+          "USK assembly čl. 1–35 (all)",
+          "USK events čl. 1–27 (all)",
+          "TK čl. 1–45 (all)",
+          "KS čl. 1–41 (all)",
+          "BPK čl. 1–36 (all)",
+          "HNK čl. 1–21 (all)"
+        ],
+        "note": "No duties on parts of one whole (quotas, shares, composition).",
+        "evidence": [
+          "documentation/leads/mh-2845-finite-cases-gatherings-events.md"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+ "act_dir": "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+ "act": "Zakon o javnim priredbama Unsko-sanskog kantona",
+ "jurisdiction": "canton-unsko-sanski",
+ "canton_name": "Unsko-sanski",
+ "rank": "law",
+ "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+ "version": "Službeni glasnik Unsko-sanskog kantona 4/24, as read in corpus/",
+ "id": "usk-zjp-19",
+ "module": "UskZjp19",
+ "title": "Unsko-sanski law čl. 19 and 19: whether another form of gathering is reported",
+ "situation": {
+  "name": "Gathering",
+  "doc": "Another form of gathering (for an interest, without income), by whether its character or the number of participants calls for security measures."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "mjere",
+   "kind": "bool",
+   "name": "potrebne su mjere osiguranja",
+   "evidence": {
+    "article": "čl. 19 st. 2",
+    "quote": "zahtjeva poduzimanje mjera sigurnosti iz nadležnosti policije"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Report",
+  "doc": "whether it is reported",
+  "values": [
+   {
+    "ctor": "ne",
+    "label": "se ne prijavljuje"
+   },
+   {
+    "ctor": "da",
+    "label": "dužan prijaviti"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every other form of gathering",
+  "evidence": {
+   "article": "čl. 19 st. 1",
+   "quote": "se ne prijavljuje"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 19 st. 1",
+   "norm": "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona#cl-19-1",
+   "given": [],
+   "when": [],
+   "unless": [
+    {
+     "field": "mjere",
+     "is": true,
+     "cite": "čl. 19 st. 2",
+     "words": "Izuzetno od odredbe",
+     "reading": "The paragraph names the rule it is an exception to."
+    }
+   ],
+   "out": "ne",
+   "evidence": "(1) Drugi oblik okupljanja se ne prijavljuje."
+  },
+  {
+   "cite": "čl. 19 st. 2",
+   "norm": "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona#cl-19-2",
+   "given": [
+    [
+     "mjere",
+     true,
+     "zahtjeva poduzimanje mjera sigurnosti iz nadležnosti policije"
+    ]
+   ],
+   "when": [],
+   "out": "da",
+   "evidence": "(2) Izuzetno od odredbe stava (1) ovog člana, organizator je dužan prijaviti i drugi oblik okupljanja ako karakter ili očekivani broj učesnika drugog oblika okupljanja zahtjeva poduzimanje mjera sigurnosti iz nadležnosti policije."
+  }
+ ],
+ "readings": [
+  "Whether a gathering is a peaceful assembly or another form is decided before this schedule: 'drugi' leaves out the kinds named before (the reading by which BIH-3323 was rejected)."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

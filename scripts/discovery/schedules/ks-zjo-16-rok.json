@@ -1,0 +1,81 @@
+{
+ "act_dir": "canton-sarajevo/zakon-o-javnom-okupljanju",
+ "act": "Zakon o javnom okupljanju",
+ "jurisdiction": "canton-sarajevo",
+ "canton_name": "Sarajevo",
+ "rank": "law",
+ "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+ "version": "Službene novine Kantona Sarajevo 32/09, 11/11, as read in corpus/",
+ "id": "ks-zjo-16-rok",
+ "module": "KsZjo16Rok",
+ "title": "Sarajevo law on gatherings čl. 16: the period for the ban, by the period of the notice",
+ "situation": {
+  "name": "Case",
+  "doc": "A peaceful assembly whose ban is in question, by whether it was notified in the shorter period for specially justified reasons."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "kasna",
+   "kind": "bool",
+   "name": "obavijest u kraćem roku iz opravdanih razloga",
+   "evidence": {
+    "article": "čl. 16 st. 2",
+    "quote": "ukoliko se radi o slučaju iz člana 10. stav (4)"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Period",
+  "doc": "the period for the ban",
+  "values": [
+   {
+    "ctor": "redovni",
+    "label": "48 sati"
+   },
+   {
+    "ctor": "kraci",
+    "label": "24 sata"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every such decision",
+  "evidence": {
+   "article": "čl. 16 st. 2",
+   "quote": "48 sati"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 16 st. 2 clause 1",
+   "norm": "canton-sarajevo/zakon-o-javnom-okupljanju#cl-16-2",
+   "given": [],
+   "when": [],
+   "out": "redovni",
+   "evidence": "(2) Rješenje iz stava (1) ovog člana mora se donijeti najkasnije 48 sati"
+  },
+  {
+   "cite": "čl. 16 st. 2 clause 2",
+   "norm": "canton-sarajevo/zakon-o-javnom-okupljanju#cl-16-2.2",
+   "given": [
+    [
+     "kasna",
+     true,
+     "ukoliko se radi o slučaju iz člana 10. stav (4)"
+    ]
+   ],
+   "when": [],
+   "out": "kraci",
+   "evidence": "ukoliko se radi o slučaju iz člana 10. stav (4) ovog Zakona najkasnije 24 sata prije prijavljenog početka održavanja mirnog okupljanja."
+  }
+ ],
+ "readings": [
+  "The number is the outcome, not a threshold: the grid asks which period holds in which case. The second clause is the narrower case."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

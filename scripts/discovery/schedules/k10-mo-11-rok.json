@@ -1,0 +1,81 @@
+{
+ "act_dir": "canton-10/zakon-o-mirnom-okupljanju",
+ "act": "Zakon o mirnom okupljanju",
+ "jurisdiction": "canton-10",
+ "canton_name": "10",
+ "rank": "law",
+ "gazette": "Narodne novine Hercegbosanske županije 5/24",
+ "version": "Narodne novine Hercegbosanske županije 5/24, as read in corpus/",
+ "id": "k10-mo-11-rok",
+ "module": "K10Mo11Rok",
+ "title": "10 law on gatherings čl. 11: how long before a peaceful assembly it is notified",
+ "situation": {
+  "name": "Notice",
+  "doc": "A peaceful assembly that is notified, by whether specially justified reasons kept the organiser from the ordinary period."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "razlozi",
+   "kind": "bool",
+   "name": "naročito opravdani razlozi",
+   "evidence": {
+    "article": "čl. 11 st. 4",
+    "quote": "iz naročito opravdanih razloga"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Period",
+  "doc": "the last moment of the notice",
+  "values": [
+   {
+    "ctor": "redovni",
+    "label": "pet dana"
+   },
+   {
+    "ctor": "kraci",
+    "label": "48 sati"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every assembly that is notified",
+  "evidence": {
+   "article": "čl. 11 st. 2",
+   "quote": "pet dana"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 11 st. 2",
+   "norm": "canton-10/zakon-o-mirnom-okupljanju#cl-11-2",
+   "given": [],
+   "when": [],
+   "out": "redovni",
+   "evidence": "(2) Obavijest (Prilog 1 ) se podnosi najkasnije pet dana prije održavanja javnog okupljanja."
+  },
+  {
+   "cite": "čl. 11 st. 4",
+   "norm": "canton-10/zakon-o-mirnom-okupljanju#cl-11-4",
+   "given": [
+    [
+     "razlozi",
+     true,
+     "iz naročito opravdanih razloga"
+    ]
+   ],
+   "when": [],
+   "out": "kraci",
+   "evidence": "(4) Izuzetno od stavka 1. ovog člana obavijest se dostavlja najkasnije 48 sati prije održavanja javnog okupljanja kada organizator javnog okupljanja iz naročito opravdanih razloga prijavu nije mogao dostaviti u roku iz stavka 1. ovog članka."
+  }
+ ],
+ "readings": [
+  "The number is the outcome, not a threshold: the grid asks which period holds in which case. The shorter period is written as the exception to the ordinary one. What a specially justified reason is, is an open term in the laws that do not define it."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

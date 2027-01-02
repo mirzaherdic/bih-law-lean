@@ -1,0 +1,81 @@
+{
+ "act_dir": "canton-srednjobosanski/zakon-o-mirnom-okupljanju",
+ "act": "Zakon o mirnom okupljanju",
+ "jurisdiction": "canton-srednjobosanski",
+ "canton_name": "Srednjobosanski",
+ "rank": "law",
+ "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+ "version": "Službene novine Srednjobosanskog kantona 10/24, as read in corpus/",
+ "id": "sbk-mo-11-rok",
+ "module": "SbkMo11Rok",
+ "title": "Srednjobosanski law on gatherings čl. 11: how long before a peaceful assembly it is notified",
+ "situation": {
+  "name": "Notice",
+  "doc": "A peaceful assembly that is notified, by whether specially justified reasons kept the organiser from the ordinary period."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "razlozi",
+   "kind": "bool",
+   "name": "naročito opravdani razlozi",
+   "evidence": {
+    "article": "čl. 11 st. 3",
+    "quote": "iz naročito opravdanih razloga"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Period",
+  "doc": "the last moment of the notice",
+  "values": [
+   {
+    "ctor": "redovni",
+    "label": "pet dana"
+   },
+   {
+    "ctor": "kraci",
+    "label": "48 sati"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every assembly that is notified",
+  "evidence": {
+   "article": "čl. 11 st. 1",
+   "quote": "pet dana"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 11 st. 1",
+   "norm": "canton-srednjobosanski/zakon-o-mirnom-okupljanju#cl-11-1",
+   "given": [],
+   "when": [],
+   "out": "redovni",
+   "evidence": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj policijskoj stanici (u daljnjem tekstu: policijska stanica), obavještenje o održavanju mirnog okupljanja (u daljnjem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+  },
+  {
+   "cite": "čl. 11 st. 3",
+   "norm": "canton-srednjobosanski/zakon-o-mirnom-okupljanju#cl-11-3",
+   "given": [
+    [
+     "razlozi",
+     true,
+     "iz naročito opravdanih razloga"
+    ]
+   ],
+   "when": [],
+   "out": "kraci",
+   "evidence": "(3) Izuzetno od stava (1) ovog člana obavještenje se dostavlja najkasnije 48 sati prije održavanja mirnog okupljanja, kada organizator mirnog okupljanja iz naročito opravdanih razloga obavještenje nije mogao dostaviti u roku iz stava (1) ovog člana."
+  }
+ ],
+ "readings": [
+  "The number is the outcome, not a threshold: the grid asks which period holds in which case. The shorter period is written as the exception to the ordinary one. What a specially justified reason is, is an open term in the laws that do not define it."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

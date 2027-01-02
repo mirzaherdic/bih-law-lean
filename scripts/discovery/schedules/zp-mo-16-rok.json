@@ -1,0 +1,81 @@
+{
+ "act_dir": "canton-posavski/zakon-o-mirnom-okupljanju",
+ "act": "Zakon o mirnom okupljanju",
+ "jurisdiction": "canton-posavski",
+ "canton_name": "Posavski",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Posavske 13/24",
+ "version": "Narodne novine Županije Posavske 13/24, as read in corpus/",
+ "id": "zp-mo-16-rok",
+ "module": "ZpMo16Rok",
+ "title": "Posavski law on gatherings čl. 16: the period for the ban, by the period of the notice",
+ "situation": {
+  "name": "Case",
+  "doc": "A peaceful assembly whose ban is in question, by whether it was notified in the shorter period for specially justified reasons."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "kasna",
+   "kind": "bool",
+   "name": "obavijest u kraćem roku iz opravdanih razloga",
+   "evidence": {
+    "article": "čl. 16 st. 4",
+    "quote": "ukoliko je obavijest o održavanju mirnog okupljanja dostavljena u roku iz članka 12. stavak (3)"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Period",
+  "doc": "the period for the ban",
+  "values": [
+   {
+    "ctor": "redovni",
+    "label": "48 sati"
+   },
+   {
+    "ctor": "kraci",
+    "label": "24 sata"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every such decision",
+  "evidence": {
+   "article": "čl. 16 st. 3",
+   "quote": "48 sati"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 16 st. 3",
+   "norm": "canton-posavski/zakon-o-mirnom-okupljanju#cl-16-3",
+   "given": [],
+   "when": [],
+   "out": "redovni",
+   "evidence": "(3) Rješenje iz stavka (1) ovog članka donosi se i dostavlja čim se utvrdi postojanje uvjerljivih razloga za zabranu održavanja mirnog okupljanja, a najkasnije 48 sati prije održavanja mirnog okupljanja."
+  },
+  {
+   "cite": "čl. 16 st. 4",
+   "norm": "canton-posavski/zakon-o-mirnom-okupljanju#cl-16-4",
+   "given": [
+    [
+     "kasna",
+     true,
+     "ukoliko je obavijest o održavanju mirnog okupljanja dostavljena u roku iz članka 12. stavak (3)"
+    ]
+   ],
+   "when": [],
+   "out": "kraci",
+   "evidence": "(4) Rješenje iz stavka (1) ovog članka donosi se i dostavlja u roku od 24 sata prije održavanja mirnog okupljanja ukoliko je obavijest o održavanju mirnog okupljanja dostavljena u roku iz članka 12. stavak (3) ovog Zakona."
+  }
+ ],
+ "readings": [
+  "The number is the outcome, not a threshold: the grid asks which period holds in which case. St. 3 speaks of every ban, st. 4 of the one after the shorter notice, which is the narrower case."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

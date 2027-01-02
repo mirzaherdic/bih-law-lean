@@ -1,0 +1,156 @@
+{
+ "act_dir": "canton-tuzlanski/zakon-o-javnom-okupljanju",
+ "act": "Zakon o javnom okupljanju",
+ "jurisdiction": "canton-tuzlanski",
+ "canton_name": "Tuzlanski",
+ "rank": "law",
+ "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+ "version": "Službene novine Tuzlanskog kantona 1/12, 11/15, as read in corpus/",
+ "id": "tk-zjo-12",
+ "module": "TkZjo12",
+ "title": "Tuzlanski law on gatherings čl. 10 st. 1 and 12: whether a peaceful assembly is reported",
+ "situation": {
+  "name": "Assembly",
+  "doc": "A peaceful assembly outside elections, by the kinds freed from the report."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "poziv",
+   "kind": "bool",
+   "name": "uobičajeni sastanak u zatvorenom prostoru po pozivu",
+   "evidence": {
+    "article": "čl. 12 st. 1 tač. a",
+    "quote": "na kojima pristup imaju osobe po pozivu"
+   }
+  },
+  {
+   "field": "org",
+   "kind": "bool",
+   "name": "okupljanje stranke ili sindikata u zatvorenom prostoru",
+   "evidence": {
+    "article": "čl. 12 st. 1 tač. b",
+    "quote": "koja se održavaju u zatvorenom prostoru"
+   }
+  },
+  {
+   "field": "sam",
+   "kind": "bool",
+   "name": "protest pojedinca",
+   "evidence": {
+    "article": "čl. 12 st. 3",
+    "quote": "protesti pojedinaca"
+   }
+  },
+  {
+   "field": "neorg",
+   "kind": "bool",
+   "name": "neorganizirano okupljanje",
+   "evidence": {
+    "article": "čl. 8 st. 3",
+    "quote": "Mirna okupljanja iz stavka (2)"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Report",
+  "doc": "whether it is reported",
+  "values": [
+   {
+    "ctor": "da",
+    "label": "dužan je prijaviti"
+   },
+   {
+    "ctor": "ne",
+    "label": "oslobođene su",
+    "spellings": [
+     "oslobođene su",
+     "ne prijavljuju se",
+     "Ne prijavljuju se"
+    ]
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every peaceful assembly outside elections",
+  "evidence": {
+   "article": "čl. 10 st. 1",
+   "quote": "dužan je prijaviti"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 10 st. 1",
+   "norm": "canton-tuzlanski/zakon-o-javnom-okupljanju#cl-10-1",
+   "given": [],
+   "when": [],
+   "out": "da",
+   "evidence": "(1) Organizator ili njegov zastupnik dužan je prijaviti održavanje mirnog okupljanja, sukladno ovom zakonu. Prijava za mirno okupljanje podnosi se policijskoj stanici Ministarstva unutarnjih poslova Tuzlanskog kantona (u daljem tekstu: policijska stanica), u općini na čijem se području mirno okupljanje namjerava održati."
+  },
+  {
+   "cite": "čl. 12 st. 1 tač. a",
+   "norm": "canton-tuzlanski/zakon-o-javnom-okupljanju#cl-12-1-ta",
+   "given": [
+    [
+     "poziv",
+     true,
+     "na kojima pristup imaju osobe po pozivu"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "a) uobičajeni sastanci ili seminari ili druga slična okupljanja, koja se održavaju u zatvorenom prostoru, na kojima pristup imaju osobe po pozivu;"
+  },
+  {
+   "cite": "čl. 12 st. 1 tač. b",
+   "norm": "canton-tuzlanski/zakon-o-javnom-okupljanju#cl-12-1-tb",
+   "given": [
+    [
+     "org",
+     true,
+     "koja se održavaju u zatvorenom prostoru"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "b) uobičajena okupljanja, sastanci, tribine, okrugli stolovi ili okupljanja registriranih političkih stranaka, sindikalna okupljanja, koja se održavaju u zatvorenom prostoru."
+  },
+  {
+   "cite": "čl. 12 st. 3",
+   "norm": "canton-tuzlanski/zakon-o-javnom-okupljanju#cl-12-3",
+   "given": [
+    [
+     "sam",
+     true,
+     "protesti pojedinaca"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "(3) Ne prijavljuju se protesti pojedinaca."
+  },
+  {
+   "cite": "čl. 8 st. 3",
+   "norm": "canton-tuzlanski/zakon-o-javnom-okupljanju#cl-8-3",
+   "given": [
+    [
+     "neorg",
+     true,
+     "Mirna okupljanja iz stavka (2)"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "(3) Mirna okupljanja iz stavka (2) ovog članka, ne prijavljuju se."
+  }
+ ],
+ "readings": [
+  "The general duty is the rule of every assembly; each freed kind is a narrower case.",
+  "Assemblies in elections (st. 2) follow the Izborni zakon BiH, another act. St. 4 orders the organiser to tell the police when special security measures are needed: another duty, with its own fine, not the report of this schedule."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

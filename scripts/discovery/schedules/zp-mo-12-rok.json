@@ -1,0 +1,81 @@
+{
+ "act_dir": "canton-posavski/zakon-o-mirnom-okupljanju",
+ "act": "Zakon o mirnom okupljanju",
+ "jurisdiction": "canton-posavski",
+ "canton_name": "Posavski",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Posavske 13/24",
+ "version": "Narodne novine Županije Posavske 13/24, as read in corpus/",
+ "id": "zp-mo-12-rok",
+ "module": "ZpMo12Rok",
+ "title": "Posavski law on gatherings čl. 12: how long before a peaceful assembly it is notified",
+ "situation": {
+  "name": "Notice",
+  "doc": "A peaceful assembly that is notified, by whether specially justified reasons kept the organiser from the ordinary period."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "razlozi",
+   "kind": "bool",
+   "name": "naročito opravdani razlozi",
+   "evidence": {
+    "article": "čl. 12 st. 3",
+    "quote": "iz osobito opravdanih razloga"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Period",
+  "doc": "the last moment of the notice",
+  "values": [
+   {
+    "ctor": "redovni",
+    "label": "pet dana"
+   },
+   {
+    "ctor": "kraci",
+    "label": "48 sati"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every assembly that is notified",
+  "evidence": {
+   "article": "čl. 12 st. 1",
+   "quote": "pet dana"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 12 st. 1",
+   "norm": "canton-posavski/zakon-o-mirnom-okupljanju#cl-12-1",
+   "given": [],
+   "when": [],
+   "out": "redovni",
+   "evidence": "(1) Organizator mirnog okupljanja dostavlja mjesno nadležnoj Policijskoj stanici obavijest o održavanju mirnog okupljanja (u daljnjem tekstu: obavijest) najkasnije pet dana prije održavanja mirnog okupljanja."
+  },
+  {
+   "cite": "čl. 12 st. 3",
+   "norm": "canton-posavski/zakon-o-mirnom-okupljanju#cl-12-3",
+   "given": [
+    [
+     "razlozi",
+     true,
+     "iz osobito opravdanih razloga"
+    ]
+   ],
+   "when": [],
+   "out": "kraci",
+   "evidence": "(3) Iznimno od stavka (1) ovog članka obavijest se dostavlja najkasnije 48 sati prije održavanja mirnog okupljanja kada organizator mirnog okupljanja iz osobito opravdanih razloga obavijest nije mogao dostaviti u roku iz stavka (1) ovog članka."
+  }
+ ],
+ "readings": [
+  "The number is the outcome, not a threshold: the grid asks which period holds in which case. The shorter period is written as the exception to the ordinary one. What a specially justified reason is, is an open term in the laws that do not define it."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

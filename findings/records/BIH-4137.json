@@ -1,0 +1,54 @@
+{
+  "id": "BIH-4137",
+  "title": "Public event in Zeničko-dobojski kanton reported less than 48 hours before it begins: the police must ban it as reported late, by a decision made at least 48 hours before (Zakon o javnim priredbama čl. 8 st. 1 tač. a with čl. 8 st. 2)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o javnim priredbama",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+      "article": "čl. 8 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+      "quote": "(1) Nadležna policijska stanica će rješenjem zabraniti održavanje javne priredbe, ako:"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o javnim priredbama",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+      "article": "čl. 8 st. 1 tač. a",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+      "quote": "a) nije blagovremeno i uredno prijavljena;"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o javnim priredbama",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+      "article": "čl. 8 st. 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+      "quote": "(2) Rješenje iz stava (1) ovog člana donosi se i dostavlja najkasnije 48 sati prije održavanja javne priredbe."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o javnim priredbama",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+      "article": "čl. 6 st. 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+      "quote": "(2) Prijava javne priredbe podnosi se nadležnoj policijskoj stanici najkasnije sedam dana prije početka održavanja."
+    }
+  ],
+  "explanation": "Who: the police body that receives the report. Witness: on the evening before, an organiser reports a ticketed concert that begins twelve hours later; the police had not heard of it. The report is late (due seven days before), so čl. 8 st. 1 tač. a orders the ban ('će rješenjem zabraniti'); čl. 8 st. 2 sets the last hour for that decision, 48 hours before the beginning, and it had passed when the report arrived. Čl. 14 st. 1 tač. e empowers officers to stop an event that was not reported in time, so a way to act remains; that is a power of officers on the spot, not the decision st. 1 orders. The decision must also be served by that hour ('donosi se i dostavlja'). The doubt is that of BIH-3801, which was proved twice and stays a candidate for it: is the hour the last moment of a duty that remains, or the limit of the power to ban, after which the order of st. 1 asks nothing? On the second reading the duty can always be met. For the first: both sentences are orders, the law does not say what follows once the hour has passed, and the ground is lateness itself, so the ban would never reach the latest reports. For the second: the hour protects the organiser, who must be able to appeal and call the event off. MH-1999 read the hour of this law as such a limit. Whoever decides BIH-3801 decides this one; a proof of its own would repeat the doubt, so no certify session is asked for. The ground of security measures not carried out has the same shape in part: the order leaves at least 24 hours for them (čl. 7 st. 2), so a refusal can become known after the last hour; it is named here and not claimed. Searched in MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md); the schedules of the search do not take the pair, since the hour is the outcome and not a condition.",
+  "found_in": "MH-2845",
+  "found_at": "2027-01-02",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a public event is reported twelve hours before its beginning, so it is not reported in time",
+    "why_impossible": "the decision that bans it must be made at least 48 hours before the beginning, and that moment had passed when the report arrived"
+  }
+}

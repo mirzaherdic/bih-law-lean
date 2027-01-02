@@ -1,0 +1,109 @@
+{
+ "act_dir": "canton-sarajevo/zakon-o-javnom-okupljanju",
+ "act": "Zakon o javnom okupljanju",
+ "jurisdiction": "canton-sarajevo",
+ "canton_name": "Sarajevo",
+ "rank": "law",
+ "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+ "version": "Službene novine Kantona Sarajevo 32/09, 11/11, as read in corpus/",
+ "id": "ks-zjo-12",
+ "module": "KsZjo12",
+ "title": "Sarajevo law on gatherings čl. 10 st. 1 and 12: whether a peaceful assembly is reported",
+ "situation": {
+  "name": "Assembly",
+  "doc": "A peaceful assembly outside elections, by the kinds freed from the report."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "org",
+   "kind": "bool",
+   "name": "sastanak ili okupljanje organizacije u zatvorenoj prostoriji",
+   "evidence": {
+    "article": "čl. 12 st. 1",
+    "quote": "koji se održavaju u zatvorenim prostorijama"
+   }
+  },
+  {
+   "field": "sam",
+   "kind": "bool",
+   "name": "protest pojedinca",
+   "evidence": {
+    "article": "čl. 12 st. 3",
+    "quote": "protesti pojedinaca"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Report",
+  "doc": "whether it is reported",
+  "values": [
+   {
+    "ctor": "da",
+    "label": "dužan je podnijeti prijavu"
+   },
+   {
+    "ctor": "ne",
+    "label": "ne prijavljuju se",
+    "spellings": [
+     "ne prijavljuju se",
+     "Ne prijavljuju se"
+    ]
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every peaceful assembly outside elections",
+  "evidence": {
+   "article": "čl. 10 st. 1",
+   "quote": "dužan je podnijeti prijavu"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 10 st. 1",
+   "norm": "canton-sarajevo/zakon-o-javnom-okupljanju#cl-10-1",
+   "given": [],
+   "when": [],
+   "out": "da",
+   "evidence": "(1) Organizator, odnosno njegov zastupnik, dužan je podnijeti prijavu za održavanje mirnog okupljanja kako je to ovim Zakonom određeno."
+  },
+  {
+   "cite": "čl. 12 st. 1",
+   "norm": "canton-sarajevo/zakon-o-javnom-okupljanju#cl-12-1",
+   "given": [
+    [
+     "org",
+     true,
+     "koji se održavaju u zatvorenim prostorijama"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "(1) Izuzetno od odredbi člana 10. stav (1) ovog Zakona, ne prijavljuju se: sastanci, tribine, okrugli stolovi ili okupljanja registrovanih političkih stranaka, sindikalnih i drugih organizacija ili udruženja koji se održavaju u zatvorenim prostorijama prikladnim za te svrhe, osim u slučajevima kada organizator smatra to za potrebnim."
+  },
+  {
+   "cite": "čl. 12 st. 3",
+   "norm": "canton-sarajevo/zakon-o-javnom-okupljanju#cl-12-3",
+   "given": [
+    [
+     "sam",
+     true,
+     "protesti pojedinaca"
+    ]
+   ],
+   "when": [],
+   "out": "ne",
+   "evidence": "(3) Ne prijavljuju se protesti pojedinaca."
+  }
+ ],
+ "readings": [
+  "The general duty is the rule of every assembly; each freed kind is a narrower case.",
+  "Assemblies in elections (st. 2) follow the Izborni zakon BiH, another act. St. 4 orders the organiser to tell the police when special security measures are needed: another duty, with its own fine, not the report of this schedule."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}
