@@ -1,6 +1,6 @@
 # MH-2890: RS laws on confiscated property and on the suppression of corruption and organised crime
 
-**Result: six candidates**, BIH-4050 to BIH-4055. Record: `documentation/screening/mh-2890.json`. Certification: BIH-4052ERT (BIH-4051 to BIH-4055; BIH-4050 has no proof predicate).
+**Result: six candidates**, BIH-4050 to BIH-4055. Record: `documentation/screening/mh-2890.json`. Certification: MH-3546 (BIH-4051, 4052, 4054, 4055 proved once, cross-check MH-3937; BIH-4053 rejected; BIH-4050 has no proof predicate).
 
 Short names: **C** the law on the confiscation of property derived from crime (65/18), **S** the law on the suppression of corruption (39/16, 91/17), **KZ** the criminal code, **KP** the procedure law, **ZS** the courts law, **ZSt** the bankruptcy law,
 **U** the Constitution of RS, **T** the state law on secret data. Numbers are articles, paragraphs in brackets.

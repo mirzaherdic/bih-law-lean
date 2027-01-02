@@ -50,9 +50,31 @@
       "article": "čl. 2",
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
       "quote": "dužni su ih se pridržavati državni i entitetski organi, vršioci javnih dužnosti, organi lokalne uprave, organi uprave na svim drugim nivoima vlasti"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti tajnih podataka",
+      "gazette": "Službeni glasnik BiH 54/05, 12/09",
+      "article": "čl. 64 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+      "quote": "Pravo pristupa tajnim podacima stepena tajnosti određenog u dozvoli pri obavljanju dužnosti ili u okviru radnih zadataka imaju samo osobe koje su dobile dozvolu od osoba nadležnih za izdavanje dozvola."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti tajnih podataka",
+      "gazette": "Službeni glasnik BiH 54/05, 12/09",
+      "article": "čl. 65",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+      "quote": "staviti na raspolaganje samo na osnovu pismene saglasnosti rukovodioca organa koji je odredio tajnost"
     }
   ],
-  "explanation": "Who: a ministry, company or other body in Republika Srpska that holds a document an authorised person has marked POVJERLJIVO, TAJNO or VRLO TAJNO under the state law, for instance a contract for police equipment that shows payments to the owner under investigation. The Unit of the Ministry of the Interior asks for it; its officer has no clearance for that degree. Čl. 13 st. 3 of the RS law obliges the body to give insight and hand the document over, and st. 4 says that this cannot be refused by relying on a duty to keep a business, official, state or military secret. The state law binds entity bodies, companies and their staff (čl. 2); access is possible only on its conditions (čl. 10), and for these degrees that is a clearance (čl. 34 st. 1). The persons who need none are listed in čl. 5 and 6: judges and prosecutors are, police officers of the Unit are not (čl. 33 only says who checks the police). So the body must hand over and may not. Nothing collides for data marked INTERNO requested by staff of the body itself, for an officer with the clearance, or where the prosecutor takes the document in person (čl. 5 st. 1 tač. h). Doubts: (1) st. 4 excludes reliance on the duty of secrecy; whether it also excludes the objection that this officer lacks a clearance is a question of reading; if not, the body can ask for a cleared officer and both laws are kept; (2) čl. 10 st. 2 of the RS law treats the data of the investigation as secret under the law on secrecy of data, which shows that it reckons with that law; (3) the state law's čl. 87 st. 2 prefers its rules over the regulations in force in 2005, not over a law of 2018 (as in BIH-1753). Different legal orders; the priority rules of one order do not settle the pair. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
+  "explanation": "Formalized and proved in MH-3546 (BihLaw.Findings.Bih4054.conflict : GenuineConflict). Who: a ministry, company or other body in Republika Srpska that holds a document marked secret under the state law. Witness: a company holds a contract for police equipment marked TAJNO that shows payments to the person under financial investigation; the Unit of the Ministry of the Interior asks for it; nobody in the Unit has a clearance for that degree. Čl. 13 st. 3 of the RS law obliges the company to give insight and hand the document over, and st. 4 says that this cannot be refused by relying on a duty to keep a business, official, state or military secret. The state law binds entity bodies, companies and their staff (čl. 2); access is possible only on its conditions (čl. 10), which for this degree is a clearance (čl. 34 st. 1, 64 st. 1, 66 tač. b). Čl. 5 frees judges and prosecutors from it, čl. 6 and 7 some others for the lower degrees, none of them an officer of the Unit for TAJNO. The same collision exists with a cleared officer if the head of the body that set the secrecy refuses the written consent of čl. 65 (conflict_without_consent). Nothing collides where the Unit has a cleared officer and the consent is given (no_collision_if_conditions_met); data marked to hide an offence have no secrecy (čl. 9, an exception). Doubts and how they were decided. (1) The main one: whether st. 4 also takes away the objection that this recipient has no clearance. If it does not, the holder can wait for a cleared officer and nothing collides (no_collision_if_clearance_objection_stays). Čl. 10 st. 2 of the RS law, which treats the data of the investigation as secret under the law on secrecy, speaks for that reading: the act reckons with that law. Taken is the other: the clearance and the consent are the content of the duty to keep such a document secret, so relying on them is relying on that duty. No clause decides, and the finding rests on it. (2) St. 4 uses the older names of secrets; documents marked under the state law are read as covered, as its čl. 86 matches the older names to its degrees. (3) Čl. 87 st. 2 of the state law prefers its rules over the regulations in force in 2005, not over a law of 2018 (as in BIH-1753). Priority: different legal orders, and no rule of one order settles the pair. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
   "found_in": "MH-2890",
-  "found_at": "2027-01-01"
+  "found_at": "2027-01-01",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4054",
+    "theorem": "BihLaw.Findings.Bih4054.conflict"
+  }
 }

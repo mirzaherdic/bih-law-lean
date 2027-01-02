@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3546 · Certify the RS confiscation and anti-corruption batch: BIH-4051, 4052, 4054, 4055 proved once (cross-check MH-3937), BIH-4053 rejected
 - 2027-01-02 · MH-3075 · FBiH veterans' law: BIH-2691 and BIH-2700 proved once; BIH-2698, BIH-2699 and BIH-2706 rejected with theorems
 - 2027-01-02 · MH-3313 · Certify BIH-3994 to 3997: 3994 and 3995 rejected with theorems (the federal exception reaches the cantonal fine; refugees' social aid is a state-funded right of its own), 3996 and 3997 proved once; state rulebook 43/17 ingested (30 articles)
 - 2027-01-02 · MH-3566 · Extracted 611 norms of six Zeničko-dobojski kanton rulebooks on discipline (14/26, two), enrolment (3/19, 7/26) and inclusion (10/18, two) of pupils; every paragraph and list item covered; leads in documentation/leads/mh-3566-zdk-pupils.md; candidate search filed as MH-3872.

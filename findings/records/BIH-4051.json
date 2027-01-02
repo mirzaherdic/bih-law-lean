@@ -26,6 +26,15 @@
     },
     {
       "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o suzbijanju korupcije, organizovanog i najtežih oblika privrednog kriminala",
+      "gazette": "Službeni glasnik Republike Srpske 39/16, 91/17",
+      "article": "čl. 31 tač. 3",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/41330",
+      "quote": "Правилник о коришћењу средстава за посебне оперативне послове (члан 17)"
+    },
+    {
+      "jurisdiction": "rs",
       "rank": "constitution",
       "act": "Ustav Republike Srpske",
       "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
@@ -43,7 +52,19 @@
       "quote": "Javno tužilaštvo je samostalan državni organ"
     }
   ],
-  "explanation": "Who: the chief public prosecutor of Republika Srpska, who issues the rulebook on the use of the cash fund for special operations. Čl. 17 st. 2 of the law makes the whole rulebook an official secret, so its text may not be made public (giving out an official secret is an offence, Krivični zakonik čl. 323). Čl. 109 st. 2 of the Constitution has the general acts of state bodies published in the official gazette before they enter into force, with no exception for secret ones; the exception in st. 1 concerns only the eight days. The public prosecutor's office is a state body (čl. 128). No conduct keeps the rulebook secret and publishes it before it applies. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not cure the law. Doubts: (1) whether the rulebook is an 'opšti akt' in the sense of čl. 109 or an internal instruction that concerns only the department; it is called a pravilnik, is based on a law and sets general rules, but binds only staff; (2) whether publishing its title or the fact of its adoption would be enough; the text says the acts themselves are published; (3) nothing would collide if the rulebook never entered into force, but čl. 31 tač. 3 orders it within 90 days. The rulebook itself was not read and was not found. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
+  "explanation": "Formalized and proved in MH-3546 (BihLaw.Findings.Bih4051.conflict : GenuineConflict). Who: the chief public prosecutor of Republika Srpska, who issues the rulebook on the use of the cash fund for special operations. Čl. 17 and čl. 31 tač. 3 have the rulebook issued and applied; čl. 17 st. 2 makes the whole of it an official secret, so its text may not be made public (Krivični zakonik čl. 323). Čl. 109 st. 2 of the Constitution has the general acts of state bodies published in the official gazette before they enter into force. It has no exception for secret ones; the exception in st. 1 concerns only the eight days. The public prosecutor's office is a state body (čl. 128 st. 1). Doubts and how they were decided. (1) The main one: whether the rulebook is an 'opšti akt' of čl. 109. It is called a pravilnik, rests on a law and sets rules for an unlimited number of cases, but binds only the staff who use the fund. The texts do not define the words, so this is an open term and a hypothesis of the theorem; if it is no general act, nothing collides (no_collision_if_no_general_act). (2) If publishing a notice of its adoption were enough, both could be kept (no_collision_if_notice_is_enough). Not taken: the Constitution has the acts themselves published. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. The rulebook was not found, so whether and how it was issued is not known; the finding is about the two provisions. Text of the law: 39/16 with 91/17 applied in this project. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
   "found_in": "MH-2890",
-  "found_at": "2027-01-01"
+  "found_at": "2027-01-01",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4051",
+    "theorem": "BihLaw.Findings.Bih4051.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "opšti akti državnih organa",
+      "article": "čl. 109 st. 2",
+      "decided_by": "the Constitutional Court of Republika Srpska (Constitution čl. 115)",
+      "why": "neither the Constitution nor the law says whether a rulebook that binds only the staff of one department is a general act"
+    }
+  ]
 }

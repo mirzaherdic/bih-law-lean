@@ -90,6 +90,11 @@ Decided in MH-2635 on the transfer of prisoners (BIH-3942, rejected):
 - **'Nije dozvoljena žalba' with no administrative dispute, against čl. 16 st. 2 and 113 st. 2**: look for the remedies left before claiming there is none. Zakon o upravnim sporovima (109/05) čl. 53 and 54 give a request to the district court against a
   final act that breaches a right of the Constitution, 'ako nije osigurana druga pravna zaštita'; a complaint the special law gives counts as 'drugo pravno sredstvo'. The second is an inference: prove the reading without it as a control.
 
+Decided in MH-3546 on the confiscation of property (BIH-4053, rejected):
+
+- **A law that moves ownership and is silent on compensation, against čl. 56 st. 1**: silence excludes nothing. The transfer with fair compensation keeps both, and the claim can rest on the Constitution itself (čl. 49 st. 1) and on the law on real rights (124/08) čl. 20. An
+  inference: prove as a control that the two collide if the silence excludes compensation. It does not reach a law that says 'bez naknade'.
+
 ## The head of a civil service body in a city or municipality
 
 Decided in MH-2092 on the civil service law of Kanton Sarajevo (BIH-3015, rejected):
