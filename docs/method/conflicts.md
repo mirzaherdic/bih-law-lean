@@ -358,3 +358,8 @@ Decided in MH-1975 on the FBiH Zakon o vodama. All are inferences: say so, and p
 - **A general rule against several special ones that together cover all its cases** (čl. 68 st. 1 against st. 2 to 5; BIH-2742, proved once): one at a time each special rule prevails, compared as one division of the task the scopes are
   equal and the conflict genuine. Prove both; without words that decide, the finding stays a `candidate`.
 - **'Ako ovim Zakonom nije drugačije određeno' after a list**: look whether the act has another rule on the last item alone. If it has none, the clause covers the list (BIH-2747, rejected).
+
+## A duty to issue, and a limit on the documents it may be issued on
+
+One article has an authority issue a mark for every thing, another lets it be issued only on certain documents (FBiH veterinary medicines law čl. 39, 40a; MH-1992, BIH-2804, rejected): first look for a power of the same authority that brings
+the document about (čl. 32 st. 2, 'koje odredi Ministarstvo'). If using it keeps both, nothing collides. An inference: prove the duty without that power as a control.

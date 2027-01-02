@@ -152661,7 +152661,7 @@
     "title": "Import of a veterinary medicine with a permit of the state Veterinary Office but without the federal Ministry's consent: allowed (FBiH law on veterinary medicines čl. 44) vs fined 5,000 to 15,000 KM (čl. 58 st. 1 item 8)",
     "kind": "permission_conflict",
     "scope": "amendment",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -152685,14 +152685,19 @@
     ],
     "explanation": "A company imports a veterinary medicine with the permit of the state Veterinary Office and without asking the Federal Ministry of Agriculture. Čl. 44, as replaced by 70/08 čl. 16, lets legal persons import on the basis of that permit and names no other consent. Čl. 58 st. 1 item 8 still fines a legal person that imports a medicine without the consent of the 'Ministarstvo', which čl. 2 st. 2 item 9 defines as the Federal Ministry of Agriculture, Water Management and Forestry. 70/08 čl. 19 rewrote the opening words and other items of čl. 58 and left item 8. Doubts for the certifying session: (1) 'samo na osnovu dozvole' may state only a necessary condition; the reading that the permit is enough rests on 70/08 having replaced the old st. 1 and deleted st. 2, and on čl. 45 leaving the Ministry only the right to propose permits; (2) the fine cites čl. 44 st. 1, which no longer asks for the consent, so there may be no breach to punish (FBiH Zakon o prekršajima čl. 2), and the later čl. 44 may prevail over the older item 8; (3) 'Ministarstva' could be meant for the state ministry, against the definition. Text: 15/98 with 70/08 applied in corpus/; no official consolidated text.",
     "found_in": "MH-1658",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2803",
+      "theorem": "BihLaw.Findings.Bih2803.not_genuine"
+    },
+    "rejected_reason": "Proved in Lean (MH-1992): BihLaw.Findings.Bih2803.not_genuine (¬ GenuineConflict). Item 8 of čl. 58 st. 1 is the sanction of čl. 44 st. 1, which it names in brackets: it punishes a breach of that paragraph, and a company that imports on the basis of the state permit has committed none. That is an inference from the bracket, as in BIH-3825; no clause says it. The item keeps a case, an import with neither the permit nor the consent (still_punishes), so it is no dead rule either. The reading not taken: item 8 as a ban of its own beside a free permission of čl. 44. Even then the conflict is genuine only if the item leaves out devices and the permit is a condition of the permission (genuine_if_own_ban); if čl. 1 st. 2 carries the item over to devices, čl. 44 is the narrower rule and prevails (settled_if_devices_too); if the permit belongs to the conduct allowed, item 8 is the narrower rule and prevails (settled_if_permit_in_conduct). What remains is a slip of drafting: 70/08 left in item 8 the consent that čl. 44 no longer asks for."
   },
   {
     "id": "BIH-2804",
     "title": "Stamp for a domestic veterinary medicine that is not subject to special control: the Ministry issues it before the medicine is placed on the market (FBiH law on veterinary medicines čl. 39 st. 1) vs it may be issued only on an import permit or a special-control report (čl. 40a st. 1)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -152716,7 +152721,12 @@
     ],
     "explanation": "A manufacturer in the Federation has an approval for a medicine without antibiotics, hormones, narcoanalgesics, sera or vaccines, and makes its second batch. Čl. 39 st. 1 has the Ministry issue a stamp before a medicine is placed on the market and requires it on every package. Čl. 40a st. 1 allows the stamp, or the other marking of čl. 39 st. 3, only on the basis of an import permit and a report on a special control. There is no import permit, because the medicine is domestic, and no special control, because čl. 32 st. 2 and 3 require one only for the first batch of a new medicine, for the listed groups and for imports. So the Ministry must issue the stamp and may not. This holds whether the two documents of čl. 40a are read as alternatives or as both needed (the text has no 'i' or 'ili'); if both are needed, no domestic medicine can get a stamp. Both articles come from 70/08 (čl. 13, 14), so neither is later. Doubts: čl. 40a may be read as a condition limiting the duty of čl. 39, or čl. 39 as meant only for medicines under special control (čl. 38 st. 2 item 4 speaks of stamps 'izdatih nakon ispitivanja lijekova koji podliježu posebnoj kontroli'), but čl. 39 says 'na svakom pakovanju' without that limit; and the witness must be a medicine that the Ministry has not itself put under special control (čl. 32 st. 2, 'druge proizvode koje odredi Ministarstvo'). Text: 15/98 with 70/08 applied in corpus/; no official consolidated text.",
     "found_in": "MH-1658",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2804",
+      "theorem": "BihLaw.Findings.Bih2804.not_genuine"
+    },
+    "rejected_reason": "Proved in Lean (MH-1992): BihLaw.Findings.Bih2804.not_genuine (¬ GenuineConflict). Both articles bind the Ministry, and čl. 32 st. 2 gives it the power to put other products under special control ('druge proizvode koje odredi Ministarstvo'). Neither article sets a time except 'prije stavljanja lijeka u promet'. So for a domestic medicine that the law itself does not put under special control the Ministry can do so, have the control done and issue the stamp on its report: that keeps both (both_kept). A second ground: the first batch of every new medicine has had a special control, and čl. 40a asks for a report on the control 'lijeka', not 'serije'; read so, later batches have their document already (kept_by_first_report). Inferences, which no clause states, each with the other reading proved as a control: the two documents of čl. 40a are not both needed for a medicine that is not imported (genuine_if_both_always: otherwise no domestic medicine could have a stamp); the stamp is for controlled medicines (čl. 39 st. 2, čl. 59 st. 1 item 8), so not for a magistral one, which čl. 32 st. 4 leaves out (genuine_if_magistral_too); using the power of čl. 32 st. 2 counts as a way to keep čl. 39 (genuine_without_designation: without it, and if only a report on the same batch counts, the conflict would be genuine). What remains is a gap in the drafting: until the Ministry has used that power, a batch outside special control has no clear document for its stamp."
   },
   {
     "id": "BIH-2805",
@@ -152887,13 +152897,17 @@
         "quote": "Ministarstvo prije stavljanja lijeka u promet izdaje markicu, koja mora biti na svakom pakovanju."
       }
     ],
-    "explanation": "Čl. 59 st. 1 item 8 fines a legal person that does not issue the stamp of čl. 39. Before 70/08 čl. 39 was addressed to the legal person that did the control. 70/08 čl. 13 replaced it: the Ministry issues the stamp. The offence needs a legal person that owes the stamp under čl. 39, and the only one who owes it is now the Ministry, an administrative body and not a legal person; the Federation cannot be liable for a misdemeanour either (FBiH Zakon o prekršajima čl. 10). So nobody can commit it. 70/08 čl. 20 amended čl. 59 and left item 8. The result rests on reading '(član 39.)' as a condition (only whoever has the duty of čl. 39 can fail in it). Read by its bare words the item would punish every legal person that issues no stamp, which is absurd but not dead. Whether a federal ministry can be a legal person for the law on misdemeanours was checked only in the FBiH law on the organisation of administration (čl. 34 st. 4 gives that quality to administrative organisations by their founding act and says nothing of ministries). Text: 15/98 with 70/08 applied in corpus/; no official consolidated text.",
+    "explanation": "Formalized and proved in MH-1992 (BihLaw.Findings.Bih2809.defect : DeadRule). Čl. 59 st. 1 item 8 fines a legal person that does not issue the stamp of čl. 39. Before 70/08 čl. 39 was addressed to the legal person that did the control. 70/08 čl. 13 replaced it: the Ministry issues the stamp. The offence needs a legal person that owes the stamp under čl. 39, and the only one who owes it is now the Ministry, an administrative body and not a legal person; the Federation cannot be liable for a misdemeanour either (FBiH Zakon o prekršajima čl. 10). So nobody can commit it. 70/08 čl. 20 amended čl. 59 and left item 8. The result rests on reading a fined omission as the breach of the duty in the article the item cites, as in BIH-1632 and BIH-1702 (FBiH Zakon o prekršajima čl. 2 st. 2, čl. 13). Read by its bare words the item would punish every legal person that issues no stamp, which is absurd but not dead (live_on_words_alone). Read as a fine for selling without the stamp it has cases too (live_if_about_marketing); not taken, because the item says 'ne izda'. With the old čl. 39, which began 'Pravno lice koje vrši', the item was live (live_if_controller_owes). Whether a federal ministry can be a legal person for the law on misdemeanours was checked only in the FBiH law on the organisation of administration (čl. 34 st. 4 gives that quality to administrative organisations by their founding act and says nothing of ministries); with the Ministry as a legal person the item has cases (live_if_ministry_is_legal_person). Text: 15/98 with 70/08 applied in corpus/; no official consolidated text.",
     "found_in": "MH-1658",
     "found_at": "2026-12-25",
     "defect": {
       "rule_norm": 1,
       "condition": "ne izda markicu koju kontrolisani lijek mora nostiti (član 39.)",
       "why_unsatisfiable": "The offender must be a legal person that owes the stamp under čl. 39; since 70/08 čl. 13 the only one who owes it is the Federal Ministry, which is not a legal person that can be fined."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih2809",
+      "theorem": "BihLaw.Findings.Bih2809.defect"
     }
   },
   {

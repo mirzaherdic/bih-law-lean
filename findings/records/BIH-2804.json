@@ -3,7 +3,7 @@
   "title": "Stamp for a domestic veterinary medicine that is not subject to special control: the Ministry issues it before the medicine is placed on the market (FBiH law on veterinary medicines čl. 39 st. 1) vs it may be issued only on an import permit or a special-control report (čl. 40a st. 1)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "A manufacturer in the Federation has an approval for a medicine without antibiotics, hormones, narcoanalgesics, sera or vaccines, and makes its second batch. Čl. 39 st. 1 has the Ministry issue a stamp before a medicine is placed on the market and requires it on every package. Čl. 40a st. 1 allows the stamp, or the other marking of čl. 39 st. 3, only on the basis of an import permit and a report on a special control. There is no import permit, because the medicine is domestic, and no special control, because čl. 32 st. 2 and 3 require one only for the first batch of a new medicine, for the listed groups and for imports. So the Ministry must issue the stamp and may not. This holds whether the two documents of čl. 40a are read as alternatives or as both needed (the text has no 'i' or 'ili'); if both are needed, no domestic medicine can get a stamp. Both articles come from 70/08 (čl. 13, 14), so neither is later. Doubts: čl. 40a may be read as a condition limiting the duty of čl. 39, or čl. 39 as meant only for medicines under special control (čl. 38 st. 2 item 4 speaks of stamps 'izdatih nakon ispitivanja lijekova koji podliježu posebnoj kontroli'), but čl. 39 says 'na svakom pakovanju' without that limit; and the witness must be a medicine that the Ministry has not itself put under special control (čl. 32 st. 2, 'druge proizvode koje odredi Ministarstvo'). Text: 15/98 with 70/08 applied in corpus/; no official consolidated text.",
   "found_in": "MH-1658",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2804",
+    "theorem": "BihLaw.Findings.Bih2804.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-1992): BihLaw.Findings.Bih2804.not_genuine (¬ GenuineConflict). Both articles bind the Ministry, and čl. 32 st. 2 gives it the power to put other products under special control ('druge proizvode koje odredi Ministarstvo'). Neither article sets a time except 'prije stavljanja lijeka u promet'. So for a domestic medicine that the law itself does not put under special control the Ministry can do so, have the control done and issue the stamp on its report: that keeps both (both_kept). A second ground: the first batch of every new medicine has had a special control, and čl. 40a asks for a report on the control 'lijeka', not 'serije'; read so, later batches have their document already (kept_by_first_report). Inferences, which no clause states, each with the other reading proved as a control: the two documents of čl. 40a are not both needed for a medicine that is not imported (genuine_if_both_always: otherwise no domestic medicine could have a stamp); the stamp is for controlled medicines (čl. 39 st. 2, čl. 59 st. 1 item 8), so not for a magistral one, which čl. 32 st. 4 leaves out (genuine_if_magistral_too); using the power of čl. 32 st. 2 counts as a way to keep čl. 39 (genuine_without_designation: without it, and if only a report on the same batch counts, the conflict would be genuine). What remains is a gap in the drafting: until the Ministry has used that power, a batch outside special control has no clear document for its stamp."
 }

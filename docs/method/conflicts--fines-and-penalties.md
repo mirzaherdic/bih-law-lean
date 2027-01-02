@@ -43,6 +43,9 @@ zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon
 An amendment changes the time in the duty and leaves the old one in the penal item, which names the duty in brackets ('u roku od 30 dana prije isteka … (član 34. stav 1.)'; MH-3123, BIH-3825, rejected): the item
 punishes the breach of that duty, so who keeps the duty's new time has committed none. An inference: say so, and prove the item as a duty of its own as a control.
 
+So too an item that still names a consent the cited paragraph no longer asks for ('uvozi lijek bez saglasnosti Ministarstva (član 44. stav 1.)', now a state permit; FBiH veterinary medicines law; MH-1992, BIH-2803, rejected): who keeps the cited
+paragraph has committed no breach. Show that the item keeps a case, or it is a `dead_rule`.
+
 ## A fine for a body of a municipality
 
 FBiH Zakon o prekršajima čl. 10 ('ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice') against a law that fines whoever denies a right. Applied in MH-2771:

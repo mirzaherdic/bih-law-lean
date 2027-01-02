@@ -25,12 +25,16 @@
       "quote": "Ministarstvo prije stavljanja lijeka u promet izdaje markicu, koja mora biti na svakom pakovanju."
     }
   ],
-  "explanation": "Čl. 59 st. 1 item 8 fines a legal person that does not issue the stamp of čl. 39. Before 70/08 čl. 39 was addressed to the legal person that did the control. 70/08 čl. 13 replaced it: the Ministry issues the stamp. The offence needs a legal person that owes the stamp under čl. 39, and the only one who owes it is now the Ministry, an administrative body and not a legal person; the Federation cannot be liable for a misdemeanour either (FBiH Zakon o prekršajima čl. 10). So nobody can commit it. 70/08 čl. 20 amended čl. 59 and left item 8. The result rests on reading '(član 39.)' as a condition (only whoever has the duty of čl. 39 can fail in it). Read by its bare words the item would punish every legal person that issues no stamp, which is absurd but not dead. Whether a federal ministry can be a legal person for the law on misdemeanours was checked only in the FBiH law on the organisation of administration (čl. 34 st. 4 gives that quality to administrative organisations by their founding act and says nothing of ministries). Text: 15/98 with 70/08 applied in corpus/; no official consolidated text.",
+  "explanation": "Formalized and proved in MH-1992 (BihLaw.Findings.Bih2809.defect : DeadRule). Čl. 59 st. 1 item 8 fines a legal person that does not issue the stamp of čl. 39. Before 70/08 čl. 39 was addressed to the legal person that did the control. 70/08 čl. 13 replaced it: the Ministry issues the stamp. The offence needs a legal person that owes the stamp under čl. 39, and the only one who owes it is now the Ministry, an administrative body and not a legal person; the Federation cannot be liable for a misdemeanour either (FBiH Zakon o prekršajima čl. 10). So nobody can commit it. 70/08 čl. 20 amended čl. 59 and left item 8. The result rests on reading a fined omission as the breach of the duty in the article the item cites, as in BIH-1632 and BIH-1702 (FBiH Zakon o prekršajima čl. 2 st. 2, čl. 13). Read by its bare words the item would punish every legal person that issues no stamp, which is absurd but not dead (live_on_words_alone). Read as a fine for selling without the stamp it has cases too (live_if_about_marketing); not taken, because the item says 'ne izda'. With the old čl. 39, which began 'Pravno lice koje vrši', the item was live (live_if_controller_owes). Whether a federal ministry can be a legal person for the law on misdemeanours was checked only in the FBiH law on the organisation of administration (čl. 34 st. 4 gives that quality to administrative organisations by their founding act and says nothing of ministries); with the Ministry as a legal person the item has cases (live_if_ministry_is_legal_person). Text: 15/98 with 70/08 applied in corpus/; no official consolidated text.",
   "found_in": "MH-1658",
   "found_at": "2026-12-25",
   "defect": {
     "rule_norm": 1,
     "condition": "ne izda markicu koju kontrolisani lijek mora nostiti (član 39.)",
     "why_unsatisfiable": "The offender must be a legal person that owes the stamp under čl. 39; since 70/08 čl. 13 the only one who owes it is the Federal Ministry, which is not a legal person that can be fined."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2809",
+    "theorem": "BihLaw.Findings.Bih2809.defect"
   }
 }

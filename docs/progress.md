@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-1992 · FBiH law on veterinary medicines: BIH-2809 (fine for a stamp only the Ministry issues) proved once as a dead rule; BIH-2803 (import without the federal consent) and BIH-2804 (stamp outside special control) rejected with theorems
 - 2027-01-02 · MH-1978 · BIH-2751, BIH-2752 and BIH-2753 rejected (no collision, proved): trainee standing in for the lawyer, deletion of a legal associate, trainee after the conditions for the bar exam are met (FBiH Zakon o advokaturi 1/25); no cross-check needed
 - 2027-01-02 · MH-1904 · Allowances in the institutions of BiH: BIH-2579, 2580, 2581 proved once; BIH-2582 rejected (six sixths of the holiday allowance are the whole)
 - 2027-01-02 · MH-3979 · Cross-check certifies BIH-2541, 2542, 2543, 2544 and 2606 (Council of Ministers' decisions against the state pay law: allowances for boards, pay base after a late budget, overtime).
