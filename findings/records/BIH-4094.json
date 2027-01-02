@@ -52,7 +52,19 @@
       "quote": "Zakoni i odluke svih vlasti Distrikta moraju biti u skladu s važećim zakonima i odlukama institucija Bosne i Hercegovine."
     }
   ],
-  "explanation": "Candidate only, not formalized. Found in MH-3014. Addressee: a school founded by the District. The District law forbids the display of any religious symbol in such a school, and the school must see to the ban. The framework law forbids the school any measure that limits the freedom to express one's own religious beliefs. Witness: a pupil comes to a District secondary school wearing a visible cross or a headscarf worn for religious reasons. To carry out čl. 6 tač. c the school must have it taken off; that is a measure limiting the expression of a religious belief, which čl. 9 st. 3 forbids. Priority: two legal orders; no clause of either act yields. Binding force: framework čl. 1 (every authority and school must respect its norms; its principles may not be reduced), čl. 59 st. 3, and Statut čl. 1 st. 4. Doubts: (1) 'isticanje' may mean only the display of symbols on the building and in the classrooms by the school itself, not what a pupil wears; on that reading the school's neutrality limits nobody's expression and both laws can be followed; this is the main doubt and the finding rests on the wider reading, which the words 'bilo kakvih' support; (2) the framework norm may guard beliefs and not their symbols; (3) the limits of religious freedom in the Constitution and the European Convention are not weighed here; the corpus has no state law on religious freedom; (4) the State's power in education is an open constitutional question. Text: 21/24 consolidated with 27/26 and 35/26 applied.",
+  "explanation": "Proved once (MH-3554), only if a symbol that a pupil wears counts as displayed. Who: a school founded or co-founded by the District. Witness: a pupil of a District secondary school wears a visible cross, or a headscarf with a religious meaning, out of belief and does not want to take it off. The District law forbids the display of any religious symbol in such a school except those of the Statute (čl. 6 tač. c), so the school has to end it; the framework law forbids the school any measure that limits the freedom to express one's own religious beliefs (čl. 9 st. 3), and writes no exception. The school either has the sign taken off or does not. MAIN DOUBT, an open term: 'isticanje' may mean only what is put up on walls and buildings. 'Bilo kakvih' widens the symbols, not the displaying, and no article speaks of symbols on persons. Then the school's neutrality limits nobody's expression and nothing collides (no_collision_if_not_display). OTHER DOUBTS: (1) that the ban makes the school act is an inference from its place in the act ('U osnovnim i srednjim školama zabranjena je'); if it bound the pupil alone, the school could do nothing and keep both (no_collision_if_pupil_only); (2) wearing a sign out of belief is read as expressing the belief; čl. 9 st. 3 speaks of beliefs, not of symbols; (3) the limits that the Constitution and the European Convention allow for religious freedom are not weighed; the corpus has no state law on religious freedom; (4) the State's power in education is an open constitutional question. PRIORITY: two legal orders, and no clause of either act gives way. Framework law čl. 1 and čl. 59 st. 3 and Statut čl. 1 st. 4 make the District's rule unlawful where it collides and do not reconcile the two. Found in MH-3014. Text: 21/24 consolidated with 27/26 and 35/26 applied; the framework law is the copy published by the state agency APOSO.",
   "found_in": "MH-3014",
-  "found_at": "2027-01-01"
+  "found_at": "2027-01-01",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4094",
+    "theorem": "BihLaw.Findings.Bih4094.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "isticanje",
+      "article": "Zakon o obrazovanju u osnovnim i srednjim školama čl. 6 tač. c",
+      "decided_by": "the school and the education inspection that apply the ban, under court review",
+      "why": "the act does not say whether displaying is only what is put up in the school or also what a person wears"
+    }
+  ]
 }

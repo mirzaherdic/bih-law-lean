@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3554 · BIH-4091 to 4094 proved once (bans on work for a mental illness, religious symbols in Brčko schools), resting on open terms; BIH-4095 (change of school) rejected: the two articles are two limits on one step
 - 2027-01-02 · MH-3659 · Cross-check: BIH-2972 (threat with a gun in Srednjobosanski kanton) and BIH-3352 (weapon at a public event in Kanton 10) certified
 - 2027-01-02 · MH-3658 · Cross-checked BIH-2894, 2895, 2912, 2961 and 2966 (a fight with brass knuckles under the items on fights and on insolent behaviour, five cantons): all proved twice, all stay candidates, since no words decide which item is the special one.
 - 2027-01-02 · MH-3540 · BIH-4028, 4029 and 4030 (two definitions of poor means, legal aid laws of three cantons) stay candidates without a formalization: whether the fixed limit is the measure of the test of need is open, and that test is an open term

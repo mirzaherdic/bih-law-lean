@@ -106,6 +106,7 @@ The deliver skill's step 2 says which modules each issue type reads; a tooling i
 | `docs/method/conflicts--treaties.md` | Its part on treaties against laws: read it too when a norm is of a treaty or convention |
 | `docs/method/conflicts--taxes-and-contributions.md` | Its part on taxes and contributions: read it too when a norm is of a tax law or a law on contributions |
 | `docs/method/conflicts--cantonal-laws.md` | Its part on cantonal laws beside a federal law, and free legal aid in the cantons: read it too when a norm is of a cantonal law |
+| `docs/method/conflicts--hunting-and-animals.md` | Its part on hunting, animal welfare and the means of catching game: read it too when a norm is of such a law |
 | `docs/method/conflicts--two-decisions.md` | Its part on two laws that give a decision, consent or form to two bodies |
 | `docs/method/conflicts--lists-of-documents.md` | Its part on a bylaw's list of papers to enclose: read it too when a norm says what is enclosed with a request |
 | `docs/method/conflicts--judicial-council.md` | Its part on the Judicial Council (its law and rules of procedure) and the state law on conflict of interest: read it too when a norm is of one of these |

@@ -224970,9 +224970,39 @@
         "quote": "Zakoni i odluke svih vlasti Distrikta moraju biti u skladu s važećim zakonima i odlukama institucija Bosne i Hercegovine."
       }
     ],
-    "explanation": "Candidate only, not formalized. Found in MH-3014. Addressee: a higher education institution as employer. The District law bars a person found to suffer from a mental illness from any engagement in teaching, and removes an employee from work at once (st. 4). The state law forbids every exclusion in employment on the ground of disability or another personal circumstance (čl. 2, 3, 6 tač. a) and wants a justification for a difference in treatment (čl. 5). Witness: a professor with a depressive illness that is treated and under control, whose doctors find no limit on the ability to teach, is removed from teaching after the yearly medical check. The District law orders the exclusion for the illness alone, without asking whether the person can do the work; the state law forbids an exclusion on that ground that has no objective and reasonable justification in the case. The statute of the institution settles the later status of the employee (st. 5), not the removal. Priority: two legal orders. čl. 24 st. 1 of the state law makes it prevail 'u postupcima po ovom zakonu': a court hearing a claim of discrimination applies the state law, but the employer deciding on the post is outside such a procedure, so the clause does not settle the duties for that addressee; a certify session must decide this first. Binding force: Statut čl. 1 st. 4. Doubts: (1) open term 'invaliditet': whether a mental illness is one; the state Konvencija o pravima osoba s invaliditetom (Službeni glasnik BiH – Međunarodni ugovori 11/09, čl. 1) counts long-term mental impairments, and the open list of čl. 2 ('svaka druga okolnost') may reach an illness anyway; (2) open term 'objektivna i razumna opravdanost' (čl. 5): the protection of pupils and students may justify the ban in some cases; the finding holds only for an illness that does not impair the work; (3) čl. 5 speaks of 'zakonske mjere', so the legislator may itself have weighed the justification. Infectious diseases and addiction are left out of the finding. Found by a search for the same rule in the three District education laws; it is filed once for each law, because the addressees and the words differ. Text: 21/24 consolidated with 4/26 applied; čl. 138 unchanged by 4/26.",
+    "explanation": "Proved once (MH-3554), only if a court decides the open terms as said below. Who: a higher education institution as employer. Witness: the yearly check finds that a professor has a mental illness; it is treated, and the doctors see no limit on the ability to teach. The District law bars the person from any engagement in teaching for the illness alone (čl. 138 st. 2) and has an employee removed from the work at once (st. 4); the statute of the institution settles only the later status (st. 5). The state law forbids to exclude a person from work on a ground of čl. 2 (čl. 2 st. 1 and 2, čl. 3 st. 1, čl. 6 tač. a) and binds public bodies and every employer. The employer either keeps the person at the work or does not, and breaks one of the two laws. OPEN TERMS: the result holds only if a court (1) counts the illness as a disability or as another circumstance of čl. 2, and (2) finds neither an objective and reasonable justification nor a proportionate measure of the list in čl. 5. On (1): the state law defines neither term; the Convention on the rights of persons with disabilities čl. 1 counts long-term mental impairments, and not every mental illness is one; the open list may reach an illness anyway. On (2): that the ban is itself a law does not justify it, because čl. 5 excepts 'zakonske mjere' only if they rest on a justification; the protection of those taught or cared for speaks for the ban, and that it never asks whether the illness affects the work speaks against it. If any of these goes the other way, nothing collides (no_collision_if_no_ground, no_collision_if_justified, no_collision_if_proportionate). PRIORITY: two legal orders. Čl. 24 st. 1 of the state law puts it first only 'u postupcima po ovom zakonu': there it decides for the court (settled_in_proceedings), but the employer acts before any such proceeding, so the clause does not settle its duties. Statut čl. 1 st. 4 makes the District's rule unlawful where it collides and does not say that it gives way. The District's own law on persons with mental disorders (čl. 4 st. 3 and 6) also forbids to place them in an unequal position; it is not part of this finding. Infectious diseases and addictions are left out. Decided alike for BIH-4091, 4092 and 4093, filed once for each law because the words and the addressees differ. No judgment was searched for. Found in MH-3014. Text: 21/24 consolidated with 4/26 applied; čl. 138 unchanged by 4/26.",
     "found_in": "MH-3014",
-    "found_at": "2027-01-01"
+    "found_at": "2027-01-01",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4091",
+      "theorem": "BihLaw.Findings.Bih4091.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "invaliditet",
+        "article": "Zakon o zabrani diskriminacije čl. 2 st. 1",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the law does not define disability, nor say from what duration or weight a mental illness is one; either this term or the next is enough"
+      },
+      {
+        "term": "svaka druga okolnost koja ima za svrhu ili posljedicu da bilo kojem licu onemogući ili ugrožava",
+        "article": "Zakon o zabrani diskriminacije čl. 2 st. 1",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the list of grounds is open and the law does not say whether an illness belongs to it"
+      },
+      {
+        "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the law gives no measure of what is objective and reasonable, and the education law states no reason for the ban; the conflict holds only if the exception does not"
+      },
+      {
+        "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "a weighing of the protection of those taught or cared for against the exclusion; the conflict holds only if the exception does not"
+      }
+    ]
   },
   {
     "id": "BIH-4092",
@@ -225046,9 +225076,39 @@
         "quote": "Zakoni i odluke svih vlasti Distrikta moraju biti u skladu s važećim zakonima i odlukama institucija Bosne i Hercegovine."
       }
     ],
-    "explanation": "Candidate only, not formalized. Found in MH-3014. Addressee: the school as employer and the education department. The District law bars a person suffering from a mental illness from working in a school in any post. The state law forbids every exclusion in employment on the ground of disability or another personal circumstance (čl. 2, 3, 6 tač. a) and wants a justification for a difference in treatment (čl. 5). Witness: a school librarian with a treated depressive illness that does not limit the ability to work discloses it at the medical check. The District law orders the exclusion for the illness alone, without asking whether the person can do the work; the state law forbids an exclusion on that ground that has no objective and reasonable justification in the case. St. 4 and 6 of čl. 97 have a commission look at whether the illness 'bitno smanjuje … radnu sposobnost' and let the Department decide 'u skladu sa Zakonom'; they can be read as softening the ban, but st. 3 is written without that condition (doubt). Priority: two legal orders. čl. 24 st. 1 of the state law makes it prevail 'u postupcima po ovom zakonu': a court hearing a claim of discrimination applies the state law, but the employer deciding on the post is outside such a procedure, so the clause does not settle the duties for that addressee; a certify session must decide this first. Binding force: Statut čl. 1 st. 4. Doubts: (1) open term 'invaliditet': whether a mental illness is one; the state Konvencija o pravima osoba s invaliditetom (Službeni glasnik BiH – Međunarodni ugovori 11/09, čl. 1) counts long-term mental impairments, and the open list of čl. 2 ('svaka druga okolnost') may reach an illness anyway; (2) open term 'objektivna i razumna opravdanost' (čl. 5): the protection of pupils and students may justify the ban in some cases; the finding holds only for an illness that does not impair the work; (3) čl. 5 speaks of 'zakonske mjere', so the legislator may itself have weighed the justification. Infectious diseases and addiction are left out of the finding. Found by a search for the same rule in the three District education laws; it is filed once for each law, because the addressees and the words differ. Text: 21/24 consolidated with 27/26 and 35/26 applied.",
+    "explanation": "Proved once (MH-3554), only if a court decides the open terms as said below. Who: the school as employer and the education department. Witness: a school librarian has a mental illness that is treated and does not limit the work; it is found at the medical check. The District law says that a person with a mental illness may not work in a school, in any post (čl. 97 st. 3). The state law forbids to exclude a person from work on a ground of čl. 2 (čl. 2 st. 1 and 2, čl. 3 st. 1, čl. 6 tač. a) and binds public bodies and every employer. The employer either keeps the person at the work or does not, and breaks one of the two laws. OPEN TERMS: the result holds only if a court (1) counts the illness as a disability or as another circumstance of čl. 2, and (2) finds neither an objective and reasonable justification nor a proportionate measure of the list in čl. 5. On (1): the state law defines neither term; the Convention on the rights of persons with disabilities čl. 1 counts long-term mental impairments, and not every mental illness is one; the open list may reach an illness anyway. On (2): that the ban is itself a law does not justify it, because čl. 5 excepts 'zakonske mjere' only if they rest on a justification; the protection of those taught or cared for speaks for the ban, and that it never asks whether the illness affects the work speaks against it. If any of these goes the other way, nothing collides (no_collision_if_no_ground, no_collision_if_justified, no_collision_if_proportionate). PRIORITY: two legal orders. Čl. 24 st. 1 of the state law puts it first only 'u postupcima po ovom zakonu': there it decides for the court (settled_in_proceedings), but the employer acts before any such proceeding, so the clause does not settle its duties. Statut čl. 1 st. 4 makes the District's rule unlawful where it collides and does not say that it gives way. The District's own law on persons with mental disorders (čl. 4 st. 3 and 6) also forbids to place them in an unequal position; it is not part of this finding. Infectious diseases and addictions are left out. Decided alike for BIH-4091, 4092 and 4093, filed once for each law because the words and the addressees differ. No judgment was searched for. Found in MH-3014. ST. 4 AND 6: a commission sends an employee whose health is impaired so that it 'bitno smanjuje … radnu sposobnost' to an extraordinary check, and the Department then decides 'u skladu sa zakonom'. St. 3 has no such condition and is read as it stands, an inference; if it reached only those with substantially reduced ability, nothing would collide in the witness (no_collision_if_only_reduced_capacity). Text: 21/24 consolidated with 27/26 and 35/26 applied.",
     "found_in": "MH-3014",
-    "found_at": "2027-01-01"
+    "found_at": "2027-01-01",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4092",
+      "theorem": "BihLaw.Findings.Bih4092.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "invaliditet",
+        "article": "Zakon o zabrani diskriminacije čl. 2 st. 1",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the law does not define disability, nor say from what duration or weight a mental illness is one; either this term or the next is enough"
+      },
+      {
+        "term": "svaka druga okolnost koja ima za svrhu ili posljedicu da bilo kojem licu onemogući ili ugrožava",
+        "article": "Zakon o zabrani diskriminacije čl. 2 st. 1",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the list of grounds is open and the law does not say whether an illness belongs to it"
+      },
+      {
+        "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the law gives no measure of what is objective and reasonable, and the education law states no reason for the ban; the conflict holds only if the exception does not"
+      },
+      {
+        "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "a weighing of the protection of those taught or cared for against the exclusion; the conflict holds only if the exception does not"
+      }
+    ]
   },
   {
     "id": "BIH-4093",
@@ -225122,9 +225182,39 @@
         "quote": "Zakoni i odluke svih vlasti Distrikta moraju biti u skladu s važećim zakonima i odlukama institucija Bosne i Hercegovine."
       }
     ],
-    "explanation": "Candidate only, not formalized. Found in MH-3014. Addressee: the preschool institution as employer and the education department. The District law bars a person suffering from a mental illness from working in a preschool institution in any post. The state law forbids every exclusion in employment on the ground of disability or another personal circumstance (čl. 2, 3, 6 tač. a) and wants a justification for a difference in treatment (čl. 5). Witness: the bookkeeper of a kindergarten has a treated depressive illness that does not limit the ability to work, and it is found at the yearly medical check. The District law orders the exclusion for the illness alone, without asking whether the person can do the work; the state law forbids an exclusion on that ground that has no objective and reasonable justification in the case. St. 4 and 6 of čl. 31 have a commission look at whether the illness 'bitno smanjuje … radnu sposobnost' and let the Department decide 'u skladu sa zakonom'; they can be read as softening the ban, but st. 3 is written without that condition (doubt). Priority: two legal orders. čl. 24 st. 1 of the state law makes it prevail 'u postupcima po ovom zakonu': a court hearing a claim of discrimination applies the state law, but the employer deciding on the post is outside such a procedure, so the clause does not settle the duties for that addressee; a certify session must decide this first. Binding force: Statut čl. 1 st. 4. Doubts: (1) open term 'invaliditet': whether a mental illness is one; the state Konvencija o pravima osoba s invaliditetom (Službeni glasnik BiH – Međunarodni ugovori 11/09, čl. 1) counts long-term mental impairments, and the open list of čl. 2 ('svaka druga okolnost') may reach an illness anyway; (2) open term 'objektivna i razumna opravdanost' (čl. 5): the protection of pupils and students may justify the ban in some cases; the finding holds only for an illness that does not impair the work; (3) čl. 5 speaks of 'zakonske mjere', so the legislator may itself have weighed the justification. Infectious diseases and addiction are left out of the finding. Found by a search for the same rule in the three District education laws; it is filed once for each law, because the addressees and the words differ. Text: the working consolidation of the corpus (13/07 to 31/25), not an official one.",
+    "explanation": "Proved once (MH-3554), only if a court decides the open terms as said below. Who: the preschool institution as employer and the education department. Witness: the bookkeeper of a kindergarten has a mental illness that is treated and does not limit the work; it is found at the yearly medical check. The District law says that a person with a mental illness may not work in a preschool institution, in any post (čl. 31 st. 3). The state law forbids to exclude a person from work on a ground of čl. 2 (čl. 2 st. 1 and 2, čl. 3 st. 1, čl. 6 tač. a) and binds public bodies and every employer. The employer either keeps the person at the work or does not, and breaks one of the two laws. OPEN TERMS: the result holds only if a court (1) counts the illness as a disability or as another circumstance of čl. 2, and (2) finds neither an objective and reasonable justification nor a proportionate measure of the list in čl. 5. On (1): the state law defines neither term; the Convention on the rights of persons with disabilities čl. 1 counts long-term mental impairments, and not every mental illness is one; the open list may reach an illness anyway. On (2): that the ban is itself a law does not justify it, because čl. 5 excepts 'zakonske mjere' only if they rest on a justification; the protection of those taught or cared for speaks for the ban, and that it never asks whether the illness affects the work speaks against it. If any of these goes the other way, nothing collides (no_collision_if_no_ground, no_collision_if_justified, no_collision_if_proportionate). PRIORITY: two legal orders. Čl. 24 st. 1 of the state law puts it first only 'u postupcima po ovom zakonu': there it decides for the court (settled_in_proceedings), but the employer acts before any such proceeding, so the clause does not settle its duties. Statut čl. 1 st. 4 makes the District's rule unlawful where it collides and does not say that it gives way. The District's own law on persons with mental disorders (čl. 4 st. 3 and 6) also forbids to place them in an unequal position; it is not part of this finding. Infectious diseases and addictions are left out. Decided alike for BIH-4091, 4092 and 4093, filed once for each law because the words and the addressees differ. No judgment was searched for. Found in MH-3014. ST. 4 AND 6: a commission sends an employee whose health is impaired so that it 'bitno smanjuje … radnu sposobnost' to an extraordinary check, and the Department then decides 'u skladu sa zakonom'. St. 3 has no such condition and is read as it stands, an inference; if it reached only those with substantially reduced ability, nothing would collide in the witness (no_collision_if_only_reduced_capacity). Text: the working consolidation of the corpus (13/07 to 31/25), not an official one.",
     "found_in": "MH-3014",
-    "found_at": "2027-01-01"
+    "found_at": "2027-01-01",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4093",
+      "theorem": "BihLaw.Findings.Bih4093.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "invaliditet",
+        "article": "Zakon o zabrani diskriminacije čl. 2 st. 1",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the law does not define disability, nor say from what duration or weight a mental illness is one; either this term or the next is enough"
+      },
+      {
+        "term": "svaka druga okolnost koja ima za svrhu ili posljedicu da bilo kojem licu onemogući ili ugrožava",
+        "article": "Zakon o zabrani diskriminacije čl. 2 st. 1",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the list of grounds is open and the law does not say whether an illness belongs to it"
+      },
+      {
+        "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the law gives no measure of what is objective and reasonable, and the education law states no reason for the ban; the conflict holds only if the exception does not"
+      },
+      {
+        "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "a weighing of the protection of those taught or cared for against the exclusion; the conflict holds only if the exception does not"
+      }
+    ]
   },
   {
     "id": "BIH-4094",
@@ -225180,16 +225270,28 @@
         "quote": "Zakoni i odluke svih vlasti Distrikta moraju biti u skladu s važećim zakonima i odlukama institucija Bosne i Hercegovine."
       }
     ],
-    "explanation": "Candidate only, not formalized. Found in MH-3014. Addressee: a school founded by the District. The District law forbids the display of any religious symbol in such a school, and the school must see to the ban. The framework law forbids the school any measure that limits the freedom to express one's own religious beliefs. Witness: a pupil comes to a District secondary school wearing a visible cross or a headscarf worn for religious reasons. To carry out čl. 6 tač. c the school must have it taken off; that is a measure limiting the expression of a religious belief, which čl. 9 st. 3 forbids. Priority: two legal orders; no clause of either act yields. Binding force: framework čl. 1 (every authority and school must respect its norms; its principles may not be reduced), čl. 59 st. 3, and Statut čl. 1 st. 4. Doubts: (1) 'isticanje' may mean only the display of symbols on the building and in the classrooms by the school itself, not what a pupil wears; on that reading the school's neutrality limits nobody's expression and both laws can be followed; this is the main doubt and the finding rests on the wider reading, which the words 'bilo kakvih' support; (2) the framework norm may guard beliefs and not their symbols; (3) the limits of religious freedom in the Constitution and the European Convention are not weighed here; the corpus has no state law on religious freedom; (4) the State's power in education is an open constitutional question. Text: 21/24 consolidated with 27/26 and 35/26 applied.",
+    "explanation": "Proved once (MH-3554), only if a symbol that a pupil wears counts as displayed. Who: a school founded or co-founded by the District. Witness: a pupil of a District secondary school wears a visible cross, or a headscarf with a religious meaning, out of belief and does not want to take it off. The District law forbids the display of any religious symbol in such a school except those of the Statute (čl. 6 tač. c), so the school has to end it; the framework law forbids the school any measure that limits the freedom to express one's own religious beliefs (čl. 9 st. 3), and writes no exception. The school either has the sign taken off or does not. MAIN DOUBT, an open term: 'isticanje' may mean only what is put up on walls and buildings. 'Bilo kakvih' widens the symbols, not the displaying, and no article speaks of symbols on persons. Then the school's neutrality limits nobody's expression and nothing collides (no_collision_if_not_display). OTHER DOUBTS: (1) that the ban makes the school act is an inference from its place in the act ('U osnovnim i srednjim školama zabranjena je'); if it bound the pupil alone, the school could do nothing and keep both (no_collision_if_pupil_only); (2) wearing a sign out of belief is read as expressing the belief; čl. 9 st. 3 speaks of beliefs, not of symbols; (3) the limits that the Constitution and the European Convention allow for religious freedom are not weighed; the corpus has no state law on religious freedom; (4) the State's power in education is an open constitutional question. PRIORITY: two legal orders, and no clause of either act gives way. Framework law čl. 1 and čl. 59 st. 3 and Statut čl. 1 st. 4 make the District's rule unlawful where it collides and do not reconcile the two. Found in MH-3014. Text: 21/24 consolidated with 27/26 and 35/26 applied; the framework law is the copy published by the state agency APOSO.",
     "found_in": "MH-3014",
-    "found_at": "2027-01-01"
+    "found_at": "2027-01-01",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4094",
+      "theorem": "BihLaw.Findings.Bih4094.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "isticanje",
+        "article": "Zakon o obrazovanju u osnovnim i srednjim školama čl. 6 tač. c",
+        "decided_by": "the school and the education inspection that apply the ban, under court review",
+        "why": "the act does not say whether displaying is only what is put up in the school or also what a person wears"
+      }
+    ]
   },
   {
     "id": "BIH-4095",
     "title": "Secondary pupil who withdraws in March and wants to go on in another school: may change school only until the end of the first half-year (Brčko school law čl. 64 st. 4) vs may enrol in another school within seven days of the withdrawal certificate (čl. 67 st. 4, with withdrawal allowed up to two months before the end of teaching, st. 3)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -225229,9 +225331,10 @@
         "quote": "Učenik iz stava 2 ovog člana, koji se ne upiše u propisanom roku, ima pravo da naredne školske godine izvrši ponovni upis u isti razred."
       }
     ],
-    "explanation": "Candidate only, not formalized. Found in MH-3014. Addressees: a secondary pupil and the school that is asked to enrol the pupil. čl. 67 st. 2 and 3 let a pupil withdraw for 'other reasons' until two months before the end of teaching, so also in the second half-year, and st. 4 lets a pupil who has withdrawn enrol in another school within seven days; st. 5 treats the pupil who misses those days as one who must wait for the next year, which implies that the enrolment of st. 4 is in the running year. čl. 64 st. 4 allows a move to another secondary school only until the end of the first half-year. Witness: an adult pupil withdraws in March at the pupil's own wish and applies to another secondary school three days later. čl. 67 st. 4 allows the enrolment, čl. 64 st. 4 does not. Priority: one act, both articles in the consolidated text, no posterior; no express clause. Doubts: (1) čl. 64 may be the special rule on changing school and čl. 67 st. 4 only a deadline that presupposes an allowed move; then a pupil who withdraws in March may enrol elsewhere only if the move is otherwise allowed, and čl. 64 st. 4 decides; MH-146 dropped the pair on this ground and noted that st. 5 speaks for the other reading; (2) a withdrawal and a new enrolment may not be a 'prelazak' at all; then čl. 64 st. 4 does not govern the case and nothing collides. Text: 21/24 consolidated with 27/26 and 35/26 applied.",
+    "explanation": "Rejected in MH-3554 (see the reason). Addressees: a secondary pupil and the school that is asked to enrol the pupil. Witness of the claim: an adult pupil withdraws in March at the pupil's own wish and applies to another secondary school three days later. Čl. 67 st. 4 lets a pupil who has withdrawn enrol in another school within seven days; čl. 64 st. 4 allows a change of secondary school only until the end of the first half-year. One act, and no clause orders the two articles. Text: 21/24 consolidated with 27/26 and 35/26 applied. Found in MH-3014.",
     "found_in": "MH-3014",
-    "found_at": "2027-01-01"
+    "found_at": "2027-01-01",
+    "rejected_reason": "Read together, the two articles do not collide (BihLaw.Findings.Bih4095.not_genuine, MH-3554). This is an inference from the act's words, not a clause. A change of school goes through a withdrawal (čl. 67 st. 1 tač. b: 'kada prelazi u drugu školu'), and čl. 67 st. 4 gives seven days for the enrolment that follows. If it allowed that enrolment at any time of the year, čl. 64 st. 4, the only rule on when a secondary pupil may change school, would stop no change through a withdrawal that the seven days do not already stop (limit_would_add_nothing). Read as two limits, both work: a pupil may enrol elsewhere within seven days of the certificate and not after the first half-year; one who withdraws later for other reasons (st. 2 and 3) has the right to enrol again in the same grade next year (st. 5). If enrolling elsewhere after such a withdrawal is no 'prelazak' at all, čl. 64 st. 4 does not govern it and nothing collides either (no_collision_if_no_change). Only side by side, neither limiting the other, do they collide (conflict_side_by_side, the reading not taken); st. 5 can be read as a sign for it, but does not say that the enrolment is open after the first half-year. MH-146 had dropped the pair on the same ground."
   },
   {
     "id": "BIH-4096",

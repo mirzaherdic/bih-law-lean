@@ -70,7 +70,37 @@
       "quote": "Zakoni i odluke svih vlasti Distrikta moraju biti u skladu s važećim zakonima i odlukama institucija Bosne i Hercegovine."
     }
   ],
-  "explanation": "Candidate only, not formalized. Found in MH-3014. Addressee: the preschool institution as employer and the education department. The District law bars a person suffering from a mental illness from working in a preschool institution in any post. The state law forbids every exclusion in employment on the ground of disability or another personal circumstance (čl. 2, 3, 6 tač. a) and wants a justification for a difference in treatment (čl. 5). Witness: the bookkeeper of a kindergarten has a treated depressive illness that does not limit the ability to work, and it is found at the yearly medical check. The District law orders the exclusion for the illness alone, without asking whether the person can do the work; the state law forbids an exclusion on that ground that has no objective and reasonable justification in the case. St. 4 and 6 of čl. 31 have a commission look at whether the illness 'bitno smanjuje … radnu sposobnost' and let the Department decide 'u skladu sa zakonom'; they can be read as softening the ban, but st. 3 is written without that condition (doubt). Priority: two legal orders. čl. 24 st. 1 of the state law makes it prevail 'u postupcima po ovom zakonu': a court hearing a claim of discrimination applies the state law, but the employer deciding on the post is outside such a procedure, so the clause does not settle the duties for that addressee; a certify session must decide this first. Binding force: Statut čl. 1 st. 4. Doubts: (1) open term 'invaliditet': whether a mental illness is one; the state Konvencija o pravima osoba s invaliditetom (Službeni glasnik BiH – Međunarodni ugovori 11/09, čl. 1) counts long-term mental impairments, and the open list of čl. 2 ('svaka druga okolnost') may reach an illness anyway; (2) open term 'objektivna i razumna opravdanost' (čl. 5): the protection of pupils and students may justify the ban in some cases; the finding holds only for an illness that does not impair the work; (3) čl. 5 speaks of 'zakonske mjere', so the legislator may itself have weighed the justification. Infectious diseases and addiction are left out of the finding. Found by a search for the same rule in the three District education laws; it is filed once for each law, because the addressees and the words differ. Text: the working consolidation of the corpus (13/07 to 31/25), not an official one.",
+  "explanation": "Proved once (MH-3554), only if a court decides the open terms as said below. Who: the preschool institution as employer and the education department. Witness: the bookkeeper of a kindergarten has a mental illness that is treated and does not limit the work; it is found at the yearly medical check. The District law says that a person with a mental illness may not work in a preschool institution, in any post (čl. 31 st. 3). The state law forbids to exclude a person from work on a ground of čl. 2 (čl. 2 st. 1 and 2, čl. 3 st. 1, čl. 6 tač. a) and binds public bodies and every employer. The employer either keeps the person at the work or does not, and breaks one of the two laws. OPEN TERMS: the result holds only if a court (1) counts the illness as a disability or as another circumstance of čl. 2, and (2) finds neither an objective and reasonable justification nor a proportionate measure of the list in čl. 5. On (1): the state law defines neither term; the Convention on the rights of persons with disabilities čl. 1 counts long-term mental impairments, and not every mental illness is one; the open list may reach an illness anyway. On (2): that the ban is itself a law does not justify it, because čl. 5 excepts 'zakonske mjere' only if they rest on a justification; the protection of those taught or cared for speaks for the ban, and that it never asks whether the illness affects the work speaks against it. If any of these goes the other way, nothing collides (no_collision_if_no_ground, no_collision_if_justified, no_collision_if_proportionate). PRIORITY: two legal orders. Čl. 24 st. 1 of the state law puts it first only 'u postupcima po ovom zakonu': there it decides for the court (settled_in_proceedings), but the employer acts before any such proceeding, so the clause does not settle its duties. Statut čl. 1 st. 4 makes the District's rule unlawful where it collides and does not say that it gives way. The District's own law on persons with mental disorders (čl. 4 st. 3 and 6) also forbids to place them in an unequal position; it is not part of this finding. Infectious diseases and addictions are left out. Decided alike for BIH-4091, 4092 and 4093, filed once for each law because the words and the addressees differ. No judgment was searched for. Found in MH-3014. ST. 4 AND 6: a commission sends an employee whose health is impaired so that it 'bitno smanjuje … radnu sposobnost' to an extraordinary check, and the Department then decides 'u skladu sa zakonom'. St. 3 has no such condition and is read as it stands, an inference; if it reached only those with substantially reduced ability, nothing would collide in the witness (no_collision_if_only_reduced_capacity). Text: the working consolidation of the corpus (13/07 to 31/25), not an official one.",
   "found_in": "MH-3014",
-  "found_at": "2027-01-01"
+  "found_at": "2027-01-01",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4093",
+    "theorem": "BihLaw.Findings.Bih4093.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "invaliditet",
+      "article": "Zakon o zabrani diskriminacije čl. 2 st. 1",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "the law does not define disability, nor say from what duration or weight a mental illness is one; either this term or the next is enough"
+    },
+    {
+      "term": "svaka druga okolnost koja ima za svrhu ili posljedicu da bilo kojem licu onemogući ili ugrožava",
+      "article": "Zakon o zabrani diskriminacije čl. 2 st. 1",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "the list of grounds is open and the law does not say whether an illness belongs to it"
+    },
+    {
+      "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "the law gives no measure of what is objective and reasonable, and the education law states no reason for the ban; the conflict holds only if the exception does not"
+    },
+    {
+      "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "a weighing of the protection of those taught or cared for against the exclusion; the conflict holds only if the exception does not"
+    }
+  ]
 }

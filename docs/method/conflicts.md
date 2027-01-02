@@ -18,6 +18,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `docs/method/conflicts--obligations-and-property.md`: bankruptcy, obligations and pledges, real rights and land registers.
 `docs/method/conflicts--judicial-council.md`: the law on the High Judicial and Prosecutorial Council and its rules of procedure, and the state law on conflict of interest: read it too when a norm is of one of these.
 `docs/method/conflicts--veterans.md`: FBiH laws on veterans: the supplement for a war honour and income limits, a floor beside a coefficient, final payments, the day of payment, who pays.
+`docs/method/conflicts--hunting-and-animals.md`: hunting, animal welfare and the means of catching game, with the weapons law beside the hunting law.
 
 ## What counts as a conflict
 
@@ -162,14 +163,6 @@ One article of a law says that a matter is laid down by another law ('Odredbama 
 - **Special laws 'koji nisu u suprotnosti sa ovim zakonom nastavljaju se primjenjivati'** (FBiH Zakon o zaštiti okoliša 15/21 čl. 147; MH-1976, BIH-2745, rejected): an earlier special law on environmental matters, the water law among them (čl. 14 st. 5),
   gives way where it is contrary, as under the state pay law's čl. 58. Write it as an `Exception`. An inference: prove the pair without it as a control. It does not reach a later law.
 
-## 'Dozvoljen je samo' in a law on an activity against a ban in a weapons law
-
-FBiH Zakon o lovstvu čl. 54 against a canton's list of prohibited weapons. Decided in MH-2044 (BIH-2919, rejected):
-
-- **A rule on the means of an activity ('odstrjel … dozvoljen je samo lovačkom puškom') is a limit, no right to hold the thing**, where the act punishes the use of other means, does not regulate holding the thing and speaks of the permit for it as given elsewhere.
-  Both laws then limit the person side by side. An inference: prove the rule as a free permission as a control.
-- **Show that some conduct within the activity keeps both**, not only that the person can stay away; if none does, say so and look again.
-
 ## 'Do X' beside 'X i više'
 
 - **Certify a collision at exactly X only where the act shows that its 'do' includes the end**: classes that would otherwise leave a hole (BIH-0075), a last class 'preko' or 'više od' the same number (BIH-0270, 1308, 4431), other bands of
@@ -275,6 +268,11 @@ Decided in MH-2640 on the RS Zakon o parničnom postupku:
   receipt. An inference: prove receipt as handing in as a control.
 - **A bar on a remedy against a judgment 'kojom je brak … razveden'** (čl. 433m; BIH-3950, rejected) reaches the part on the marriage where the family law cuts the judgment into parts. An inference: prove the whole judgment as a control.
 
+## Two limits on one step: a time of the year and days from a paper
+
+'Može preći … najkasnije do kraja prvog polugodišta' and 'može da se upiše … u roku od sedam dana' from the withdrawal certificate (Brčko school law čl. 64 st. 4, 67 st. 4; MH-3554, BIH-4095, rejected): where the step always goes through that paper, the days are a
+second limit and no leave at any time of the year, or the first limit would stop nothing. An inference: prove the two side by side as a control.
+
 ## Nothing paid to the accused, half paid to the family
 
 'Osobi … ne isplaćuju se novčana primanja' while proceedings for a war crime last, against half of the benefits paid to the family during custody (FBiH law on civilian victims of war čl. 13 st. 4, 14 st. 2; MH-3068, BIH-2596, rejected): two recipients, so one
@@ -313,15 +311,6 @@ FBiH environmental law (15/21; MH-1973, BIH-2731 to 2733, proved once). Each tur
 Decided in MH-3550 (BIH-4079, rejected): 'Pacijent ima pravo da odbije …, izuzev lica oboljelih od mentalnih bolesti' gives these persons no right there; it is no ban and no licence to treat them. Look for the act's general rule that still covers them (consent of every patient)
 and the special law that governs them. An inference: prove the a contrario reading as a control.
 
-## The state animal welfare law and hunting
-
-State Zakon o zaštiti i dobrobiti životinja (25/09) against the FBiH Zakon o lovstvu. Decided in MH-2014 (BIH-2860, 2862, rejected). Both are inferences: say so, and prove the other reading as a control.
-
-- **A hunt according to the hunting law** is an exception from the general bans of čl. 4: čl. 13 tač. a names that law for killing game, čl. 22 leaves the manner of hunting to special rules. Not from a ban that says 'u lovu' (tač. j).
-- **'Ukloniti' a dog or cat** names a result, not killing: it is met through the hygiene service. So too 'neškodljivo uklanjanje … lutalica' in the FBiH veterinary law (MH-2015, BIH-2859, rejected).
-- **Against the older state laws on animals and plants** (MH-2013): 25/09 is the later law and looks general, but compare the scopes before counting on *specialis*. A rule on all sick animals sent to slaughter crosses with the ban on carrying
-  those suspected of infection, so the later ban prevails (BIH-2855, rejected). Čl. 14 st. 1 (euthanasia) can be one rule for every animal or a ban for those in no listed case; that decides *specialis*. Prove both; the finding stays a `candidate` (BIH-2856).
-
 ## A waiver of the act's own duty
 
 'Oglašavanje … iz stava (2) ovog člana, nije potrebno' (FBiH private practice rulebook čl. 57 st. 3; MH-3121, BIH-3289, rejected): a waiver that names the paragraph it lifts is an exception of that duty alone. It does not allow
@@ -330,17 +319,6 @@ Nor 'Izuzetno od stava (1) … može izvršiti' where the article regulates the 
 An inference: prove the bare waiver as a control.
 So too 'bez obzira na zakon države' in a procedure law beside a code that lifts the same condition only for some cases (Brčko, offences abroad, čl. 210 st. 3 against čl. 13 st. 5, 6; MH-3528, BIH-3998, proved once): the power may lift only its own law's
 condition, and *specialis* points either way with what is compared. Prove each; without words that decide, the finding stays a `candidate`.
-
-## The ban on means of catching in the FBiH nature law
-
-Zakon o zaštiti prirode čl. 119 st. 2 against the older hunting and fishing laws (MH-2007). 'Svih sredstava …, a posebno' can mean every means, the listed ones, or only those with the effect named: prove each. Without words that decide, an approval the older law
-grants ('može odobriti', 'može se obavljati'; BIH-2836, 2837, 2842, proved once) stays a `candidate`. 'Odredbe stava 3. … ne odnose se na' only lifts the act's own ban (BIH-2838, rejected).
-
-## 'U kom slučaju nema odgovornosti'
-
-RS Zakon o lovstvu čl. 66 (MH-3547): a paragraph that names a case and says that in it a named person is not liable is an exception of the paragraphs of the same article that make this person liable (the driver, BIH-4062; the motorway manager, BIH-4063,
-rejected). An inference: prove the two side by side as a control. It does not reach paragraphs that only name different payers (st. 4, 8; BIH-4061, proved once): prove the one for cases where nobody failed, and the one left with the careful driver; without words
-that decide, the finding stays a `candidate`.
 
 ## Public data beside a ban on passing them on
 
