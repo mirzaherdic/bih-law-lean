@@ -73,6 +73,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     with it the result fits the scale and the limit the act uses, read it so. An inference: prove the formula without that word as a control.
   - **Before a dead rule on a document no longer issued, read the text before the last amendment**: documents issued under it may still be held (certificates of report for weak air weapons, weapons law of Zeničko-dobojski kanton čl. 11a st. 2;
     MH-1988, BIH-2788, rejected). An inference where no transitional rule speaks: prove the rule with new documents only as a control.
+  - **Two words for money in one act** ('prihod' in a definition, 'finansijska korist' in the rule; Kanton Sarajevo law on public gatherings čl. 32, 34; MH-3664, BIH-4158, rejected): a saving is a benefit without income, so the rule has cases, where the
+    definition itself leaves room for economic interests. An inference: prove the two words as one as a control.
   - **A rule that takes over another article's conditions and adds its own** ('ispunjava uvjete propisane članom 6. …, a koji je zaključio ugovor o radu'; MH-2677, BIH-2749, 2750; MH-2047, BIH-2930; rejected): a general condition taken
     over ('da nije u radnom odnosu') is read beside the special one of the same sentence, as meant for other cases, where the act elsewhere assumes the special one is met. An inference: say so, and prove the literal reading as a control.
   - **'Korisnik prava' in a rule on someone who has lost the right** (13/25 čl. 22, 23 st. 1; MH-3067, BIH-2583, rejected): whoever was given the right by a decision, where the rule itself says that the right does not belong to this

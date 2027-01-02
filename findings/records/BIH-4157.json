@@ -43,6 +43,15 @@
       "quote": "c) je prijavljena na prostoru na kojem se u skladu sa ovim Zakonom ne može održavati;"
     },
     {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o javnim priredbama Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+      "quote": "(1) Javna priredba je okupljanje lica radi ostvarivanja prihoda u okviru registrovane djelatnosti koje, s obzirom na očekivan broj učesnika ili karakter održavanja, zahtijeva poduzimanje dodatnih mjera osiguranja."
+    },
+    {
       "jurisdiction": "state",
       "rank": "law",
       "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
@@ -106,7 +115,7 @@
       "quote": "Bosna i Hercegovina, i svi sudovi, ustanove, organi vlasti, te organi kojima posredno rukovode entiteti ili koji djeluju unutar entiteta podvrgnuti su, odnosno primjenjuju ljudska prava i osnovne slobode na koje je ukazano u stavu 2."
     }
   ],
-  "explanation": "Who: the police administration deciding on a reported event. Witness: a theatre company reports, in time, a play with sold tickets on the car park of a village inside a national park; the park's manager agrees. A concert of the same size at the same place that promotes nature protection, or marks an important historic date, may be held; the play must be banned, although its effect on nature is the same. The twin of BIH-3381 to BIH-3383 (certified), which are on assemblies; the canton's law on assemblies was compared in MH-2085, its law on events was not. The collision is claimed if the ban is not necessary in the case (open term), and separately against čl. 14, if the difference by the aim of the event is discrimination. Doubts: (1) the legislator may draw a clear line, and people harm sensitive nature; but the effect on nature does not turn on the aim. (2) Nature protection is not among the aims čl. 10 st. 2 lists; it would have to be drawn from public safety, health or the rights of others. (3) The event may be held outside the park. (4) Tač. e ends 'i uz saglasnost upravitelja': the manager's consent is a further condition for the two permitted aims, not another way in. (5) The case supposes a settlement inside a national park or a protected nature park in the canton; no list of parks was read. The Bosansko-podrinjski law applies its like rule to events through čl. 25; that is the provision of BIH-3383 and is not recorded again. Found in MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md).",
+  "explanation": "Formalized and proved in MH-3664 (BihLaw.Findings.Bih4157.conflict : GenuineConflict), if the ban is not 'neophodno u demokratskom društvu' in the case or if it discriminates by the aim of the event (open terms; each alone is enough: conflict_necessity, conflict_discrimination); separately against the Covenant čl. 19 (conflict_covenant). A ban that is necessary and does not discriminate collides with nothing (no_collision_if_justified). By its definition (čl. 5 st. 1) an event needs extra security, so the witness is no tiny gathering; this speaks for the ban. Two readings not taken remove the collision: that the manager's consent lets in an event with any aim (no_collision_if_consent_is_enough), and that the freedom gives no say in the place (no_collision_if_place_not_protected). Ulusoy and Others v. Turkey (34797/03, French text, read 2 January 2027), §§ 42, 44, 53, asks for the closest scrutiny of prior restraints on a play; no judgment on events in nature parks was found. Who: the police administration deciding on a reported event. Witness: a theatre company reports, in time, a play with sold tickets on the car park of a village inside a national park; the park's manager agrees. A concert of the same size at the same place that promotes nature protection, or marks an important historic date, may be held; the play must be banned, although its effect on nature is the same. The twin of BIH-3381 to BIH-3383 (certified), which are on assemblies; the canton's law on assemblies was compared in MH-2085, its law on events was not. The collision is claimed if the ban is not necessary in the case (open term), and separately against čl. 14, if the difference by the aim of the event is discrimination. Doubts: (1) the legislator may draw a clear line, and people harm sensitive nature; but the effect on nature does not turn on the aim. (2) Nature protection is not among the aims čl. 10 st. 2 lists; it would have to be drawn from public safety, health or the rights of others. (3) The event may be held outside the park. (4) Tač. e ends 'i uz saglasnost upravitelja': the manager's consent is a further condition for the two permitted aims, not another way in. (5) The case supposes a settlement inside a national park or a protected nature park in the canton; no list of parks was read. The Bosansko-podrinjski law applies its like rule to events through čl. 25; that is the provision of BIH-3383 and is not recorded again. Found in MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md).",
   "found_in": "MH-2845",
   "found_at": "2027-01-02",
   "open_terms": [
@@ -121,6 +130,16 @@
       "article": "čl. 14 (European Convention)",
       "decided_by": "the courts, in the end the Constitutional Court of BiH and the European Court of Human Rights",
       "why": "the text names grounds and does not say when a difference has a sufficient reason"
+    },
+    {
+      "term": "potrebna su iz razloga",
+      "article": "čl. 19 st. 3 (Covenant)",
+      "decided_by": "the police and the courts of BiH; the Human Rights Committee gives its views",
+      "why": "the article lists the aims and leaves the weighing of the restriction against them to whoever applies it; only the theorem conflict_covenant rests on it"
     }
-  ]
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih4157",
+    "theorem": "BihLaw.Findings.Bih4157.conflict"
+  }
 }

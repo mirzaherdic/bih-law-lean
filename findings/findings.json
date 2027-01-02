@@ -229040,6 +229040,15 @@
         "quote": "(2) Prijava se podnosi nadležnoj policijskoj stanici na čijem području se održava javna priredba, odnosno Upravi policije ukoliko se javna priredba održava na području više policijskih stanica, najkasnije sedam dana prije početka održavanja."
       },
       {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o javnim priredbama Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+        "article": "čl. 5 st. 1",
+        "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+        "quote": "(1) Javna priredba je okupljanje lica radi ostvarivanja prihoda u okviru registrovane djelatnosti koje, s obzirom na očekivan broj učesnika ili karakter održavanja, zahtijeva poduzimanje dodatnih mjera osiguranja."
+      },
+      {
         "jurisdiction": "state",
         "rank": "law",
         "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
@@ -229094,7 +229103,7 @@
         "quote": "Bosna i Hercegovina, i svi sudovi, ustanove, organi vlasti, te organi kojima posredno rukovode entiteti ili koji djeluju unutar entiteta podvrgnuti su, odnosno primjenjuju ljudska prava i osnovne slobode na koje je ukazano u stavu 2."
       }
     ],
-    "explanation": "Who: the police body deciding on a reported event. Witness: a theatre company whose registered business is performing reports an evening of political satire with sold tickets six days before it instead of seven; the report is complete and nothing suggests a danger. čl. 9 st. 1 tač. a orders the ban for the late report alone, beside separate grounds for danger, place and health, and gives no room to weigh. A performance is an expression of ideas, and the Covenant names the artistic form; stopping it is a restriction that must be necessary. The collision is claimed if the ban is not necessary in the case (open term). The laws on assemblies were compared with the treaties in MH-2085 (twin: BIH-3378, certified, on the freedom of assembly); the rule on events was not. Priority: Ustav BiH čl. II st. 2 puts the Convention above all other law and st. 6 binds every authority within the entities to apply it; that names the norm to apply and does not cure the order of the cantonal law. The Covenant has no such clause. Doubts: (1) the legislator may draw a clear line, and a duty to report a large event in time serves safety; the same answer as for BIH-3378, and weaker here, since an event for income is planned and the company could have been in time. (2) Čl. 10 st. 2 allows 'formalnosti', which the report is; the finding is about the automatic ban, not about the duty to report or the fine. (3) An event without any content that expresses something (a fair of goods) is outside the finding. The ban must be served 24 hours before (čl. 9 st. 2), which leaves five days. The canton's law on assemblies does not ban for a late notice. No judgment was looked for in MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md).",
+    "explanation": "Formalized and proved in MH-3664 (BihLaw.Findings.Bih4154.conflict : GenuineConflict), if forbidding the event is not 'neophodno u demokratskom društvu' in the case (open term); separately against the Covenant čl. 19 on its own term (conflict_covenant). Nothing collides if the ban is necessary, if a clear line were enough by itself, if the report was complete and in time, or if the event expresses nothing (controls in Bih4154). By its definition an event here is one that needs extra security; the witness is one too, which the candidate did not say, and this speaks for the seven days. Čl. 15 st. 1 lets officers prevent only events banned under b) and d); the ban under a) is still an order to the police administration. Judgments read (the European Court's site, 2 January 2027): Ulusoy and Others v. Turkey (34797/03, French text), §§ 42, 44, 53, 54: performing a play is expression, prior restraints call for the closest scrutiny, and refusing a hall for a play was not necessary where nothing showed a harm (the refusal rested on alleged danger, not on a time limit); Tatár and Fáber v. Hungary (26005/08, 26160/08), §§ 40, 41: a notice may be justified since it lets the authorities coordinate, but a fine for a missing notice of an artistic and political performance with nothing to coordinate was a breach. Who: the police body deciding on a reported event. Witness: a theatre company whose registered business is performing reports an evening of political satire with sold tickets six days before it instead of seven; the report is complete and nothing suggests a danger. čl. 9 st. 1 tač. a orders the ban for the late report alone, beside separate grounds for danger, place and health, and gives no room to weigh. A performance is an expression of ideas, and the Covenant names the artistic form; stopping it is a restriction that must be necessary. The collision is claimed if the ban is not necessary in the case (open term). The laws on assemblies were compared with the treaties in MH-2085 (twin: BIH-3378, certified, on the freedom of assembly); the rule on events was not. Priority: Ustav BiH čl. II st. 2 puts the Convention above all other law and st. 6 binds every authority within the entities to apply it; that names the norm to apply and does not cure the order of the cantonal law. The Covenant has no such clause. Doubts: (1) the legislator may draw a clear line, and a duty to report a large event in time serves safety; the same answer as for BIH-3378, and weaker here, since an event for income is planned and the company could have been in time. (2) Čl. 10 st. 2 allows 'formalnosti', which the report is; the finding is about the automatic ban, not about the duty to report or the fine. (3) An event without any content that expresses something (a fair of goods) is outside the finding. The ban must be served 24 hours before (čl. 9 st. 2), which leaves five days. The canton's law on assemblies does not ban for a late notice. Found in MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md).",
     "found_in": "MH-2845",
     "found_at": "2027-01-02",
     "open_terms": [
@@ -229103,8 +229112,18 @@
         "article": "čl. 10 st. 2 (European Convention)",
         "decided_by": "the police and the courts, in the end the Constitutional Court of BiH and the European Court of Human Rights",
         "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+      },
+      {
+        "term": "potrebna su iz razloga",
+        "article": "čl. 19 st. 3 (Covenant)",
+        "decided_by": "the police and the courts of BiH; the Human Rights Committee gives its views",
+        "why": "the article lists the aims and leaves the weighing of the restriction against them to whoever applies it; only the theorem conflict_covenant rests on it"
       }
-    ]
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih4154",
+      "theorem": "BihLaw.Findings.Bih4154.conflict"
+    }
   },
   {
     "id": "BIH-4155",
@@ -229142,6 +229161,15 @@
         "quote": "(2) Javna priredba se prijavljuje najkasnije sedam dana prije početka njenog održavanja."
       },
       {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 29 st. 1",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "(1) Pod javnim priredbama podrazumijevaju se okupljanja organizirana radi ostvarivanja prihoda u okviru registrirane djelatnosti."
+      },
+      {
         "jurisdiction": "state",
         "rank": "law",
         "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
@@ -229196,7 +229224,7 @@
         "quote": "Bosna i Hercegovina, i svi sudovi, ustanove, organi vlasti, te organi kojima posredno rukovode entiteti ili koji djeluju unutar entiteta podvrgnuti su, odnosno primjenjuju ljudska prava i osnovne slobode na koje je ukazano u stavu 2."
       }
     ],
-    "explanation": "Who: the police body deciding on a reported event. Witness: a theatre company whose registered business is performing reports an evening of political satire with sold tickets six days before it instead of seven; the report is complete and nothing suggests a danger. čl. 33 tač. a orders the ban for the late report alone, beside separate grounds for danger, place and health, and gives no room to weigh. A performance is an expression of ideas, and the Covenant names the artistic form; stopping it is a restriction that must be necessary. The collision is claimed if the ban is not necessary in the case (open term). The laws on assemblies were compared with the treaties in MH-2085 (twin: BIH-3331, certified, on the freedom of assembly); the rule on events was not. Priority: Ustav BiH čl. II st. 2 puts the Convention above all other law and st. 6 binds every authority within the entities to apply it; that names the norm to apply and does not cure the order of the cantonal law. The Covenant has no such clause. Doubts: (1) the legislator may draw a clear line, and a duty to report a large event in time serves safety; the same answer as for BIH-3331, and weaker here, since an event for income is planned and the company could have been in time. (2) Čl. 10 st. 2 allows 'formalnosti', which the report is; the finding is about the automatic ban, not about the duty to report or the fine. (3) An event without any content that expresses something (a fair of goods) is outside the finding. The last hour of čl. 18 st. 2, 48 hours, applies through čl. 34. The ground is another provision than čl. 17 tač. d of BIH-3331. No judgment was looked for in MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md).",
+    "explanation": "Formalized and proved in MH-3664 (BihLaw.Findings.Bih4155.conflict : GenuineConflict), if forbidding the event is not 'neophodno u demokratskom društvu' in the case (open term); separately against the Covenant čl. 19 on its own term (conflict_covenant). Nothing collides if the ban is necessary, if a clear line were enough by itself, if the report was complete and in time, or if the event expresses nothing (controls in Bih4154). This law's definition does not ask that the event need extra security, so the ban also reaches an evening before forty people that needs none; there nothing is left to coordinate and the case is the strongest of the three cantons (conflict_small). Čl. 5 st. 1 speaks of limits necessary in a democratic society; read as a condition of every ban it would remove the collision (Bih4154.no_collision_if_art5_is_a_condition); it is taken, as in BIH-3331, as a statement about the law's limits that gives the police no test. Judgments read (the European Court's site, 2 January 2027): Ulusoy and Others v. Turkey (34797/03, French text), §§ 42, 44, 53, 54: performing a play is expression, prior restraints call for the closest scrutiny, and refusing a hall for a play was not necessary where nothing showed a harm (the refusal rested on alleged danger, not on a time limit); Tatár and Fáber v. Hungary (26005/08, 26160/08), §§ 40, 41: a notice may be justified since it lets the authorities coordinate, but a fine for a missing notice of an artistic and political performance with nothing to coordinate was a breach. Who: the police body deciding on a reported event. Witness: a theatre company whose registered business is performing reports an evening of political satire with sold tickets six days before it instead of seven; the report is complete and nothing suggests a danger. čl. 33 tač. a orders the ban for the late report alone, beside separate grounds for danger, place and health, and gives no room to weigh. A performance is an expression of ideas, and the Covenant names the artistic form; stopping it is a restriction that must be necessary. The collision is claimed if the ban is not necessary in the case (open term). The laws on assemblies were compared with the treaties in MH-2085 (twin: BIH-3331, certified, on the freedom of assembly); the rule on events was not. Priority: Ustav BiH čl. II st. 2 puts the Convention above all other law and st. 6 binds every authority within the entities to apply it; that names the norm to apply and does not cure the order of the cantonal law. The Covenant has no such clause. Doubts: (1) the legislator may draw a clear line, and a duty to report a large event in time serves safety; the same answer as for BIH-3331, and weaker here, since an event for income is planned and the company could have been in time. (2) Čl. 10 st. 2 allows 'formalnosti', which the report is; the finding is about the automatic ban, not about the duty to report or the fine. (3) An event without any content that expresses something (a fair of goods) is outside the finding. The last hour of čl. 18 st. 2, 48 hours, applies through čl. 34. The ground is another provision than čl. 17 tač. d of BIH-3331. Found in MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md).",
     "found_in": "MH-2845",
     "found_at": "2027-01-02",
     "open_terms": [
@@ -229205,8 +229233,18 @@
         "article": "čl. 10 st. 2 (European Convention)",
         "decided_by": "the police and the courts, in the end the Constitutional Court of BiH and the European Court of Human Rights",
         "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+      },
+      {
+        "term": "potrebna su iz razloga",
+        "article": "čl. 19 st. 3 (Covenant)",
+        "decided_by": "the police and the courts of BiH; the Human Rights Committee gives its views",
+        "why": "the article lists the aims and leaves the weighing of the restriction against them to whoever applies it; only the theorem conflict_covenant rests on it"
       }
-    ]
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih4155",
+      "theorem": "BihLaw.Findings.Bih4155.conflict"
+    }
   },
   {
     "id": "BIH-4156",
@@ -229244,6 +229282,15 @@
         "quote": "(2) Javna priredba se prijavljuje najkasnije sedam dana prije početka njenog održavanja."
       },
       {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "article": "čl. 25 st. 1",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+        "quote": "(1) Pod javnim priredbama podrazumijevaju se okupljanja organizovana radi ostvarivanja prihoda u okviru registrovane djelatnosti koja, s obzirom na očekivani broj učesnika i prirodu priredbe zahtijevaju preduzimanje posebnih mjera sigurnosti."
+      },
+      {
         "jurisdiction": "state",
         "rank": "law",
         "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
@@ -229298,7 +229345,7 @@
         "quote": "Bosna i Hercegovina, i svi sudovi, ustanove, organi vlasti, te organi kojima posredno rukovode entiteti ili koji djeluju unutar entiteta podvrgnuti su, odnosno primjenjuju ljudska prava i osnovne slobode na koje je ukazano u stavu 2."
       }
     ],
-    "explanation": "Who: the police body deciding on a reported event. Witness: a theatre company whose registered business is performing reports an evening of political satire with sold tickets six days before it instead of seven; the report is complete and nothing suggests a danger. čl. 29 st. 1 tač. a orders the ban for the late report alone, beside separate grounds for danger, place and health, and gives no room to weigh. A performance is an expression of ideas, and the Covenant names the artistic form; stopping it is a restriction that must be necessary. The collision is claimed if the ban is not necessary in the case (open term). The laws on assemblies were compared with the treaties in MH-2085 (twin: BIH-3378, certified, on the freedom of assembly); the rule on events was not. Priority: Ustav BiH čl. II st. 2 puts the Convention above all other law and st. 6 binds every authority within the entities to apply it; that names the norm to apply and does not cure the order of the cantonal law. The Covenant has no such clause. Doubts: (1) the legislator may draw a clear line, and a duty to report a large event in time serves safety; the same answer as for BIH-3378, and weaker here, since an event for income is planned and the company could have been in time. (2) Čl. 10 st. 2 allows 'formalnosti', which the report is; the finding is about the automatic ban, not about the duty to report or the fine. (3) An event without any content that expresses something (a fair of goods) is outside the finding. The ban must be made 48 hours before (čl. 29 st. 2), which leaves four days. The ground is another provision than čl. 16 st. 1 tač. c of BIH-3378. No judgment was looked for in MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md).",
+    "explanation": "Formalized and proved in MH-3664 (BihLaw.Findings.Bih4156.conflict : GenuineConflict), if forbidding the event is not 'neophodno u demokratskom društvu' in the case (open term); separately against the Covenant čl. 19 on its own term (conflict_covenant). Nothing collides if the ban is necessary, if a clear line were enough by itself, if the report was complete and in time, or if the event expresses nothing (controls in Bih4154). By its definition an event here is one that needs extra security; the witness is one too, which the candidate did not say, and this speaks for the seven days. Čl. 5 st. 1 speaks of limits necessary in a democratic society; read as a condition of every ban it would remove the collision (Bih4154.no_collision_if_art5_is_a_condition); it is taken, as in BIH-3378, as a statement about the law's limits that gives the police no test. The shorter time for special reasons (čl. 10 st. 4) is for assemblies only (čl. 31). Judgments read (the European Court's site, 2 January 2027): Ulusoy and Others v. Turkey (34797/03, French text), §§ 42, 44, 53, 54: performing a play is expression, prior restraints call for the closest scrutiny, and refusing a hall for a play was not necessary where nothing showed a harm (the refusal rested on alleged danger, not on a time limit); Tatár and Fáber v. Hungary (26005/08, 26160/08), §§ 40, 41: a notice may be justified since it lets the authorities coordinate, but a fine for a missing notice of an artistic and political performance with nothing to coordinate was a breach. Who: the police body deciding on a reported event. Witness: a theatre company whose registered business is performing reports an evening of political satire with sold tickets six days before it instead of seven; the report is complete and nothing suggests a danger. čl. 29 st. 1 tač. a orders the ban for the late report alone, beside separate grounds for danger, place and health, and gives no room to weigh. A performance is an expression of ideas, and the Covenant names the artistic form; stopping it is a restriction that must be necessary. The collision is claimed if the ban is not necessary in the case (open term). The laws on assemblies were compared with the treaties in MH-2085 (twin: BIH-3378, certified, on the freedom of assembly); the rule on events was not. Priority: Ustav BiH čl. II st. 2 puts the Convention above all other law and st. 6 binds every authority within the entities to apply it; that names the norm to apply and does not cure the order of the cantonal law. The Covenant has no such clause. Doubts: (1) the legislator may draw a clear line, and a duty to report a large event in time serves safety; the same answer as for BIH-3378, and weaker here, since an event for income is planned and the company could have been in time. (2) Čl. 10 st. 2 allows 'formalnosti', which the report is; the finding is about the automatic ban, not about the duty to report or the fine. (3) An event without any content that expresses something (a fair of goods) is outside the finding. The ban must be made 48 hours before (čl. 29 st. 2), which leaves four days. The ground is another provision than čl. 16 st. 1 tač. c of BIH-3378. Found in MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md).",
     "found_in": "MH-2845",
     "found_at": "2027-01-02",
     "open_terms": [
@@ -229307,8 +229354,18 @@
         "article": "čl. 10 st. 2 (European Convention)",
         "decided_by": "the police and the courts, in the end the Constitutional Court of BiH and the European Court of Human Rights",
         "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+      },
+      {
+        "term": "potrebna su iz razloga",
+        "article": "čl. 19 st. 3 (Covenant)",
+        "decided_by": "the police and the courts of BiH; the Human Rights Committee gives its views",
+        "why": "the article lists the aims and leaves the weighing of the restriction against them to whoever applies it; only the theorem conflict_covenant rests on it"
       }
-    ]
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih4156",
+      "theorem": "BihLaw.Findings.Bih4156.conflict"
+    }
   },
   {
     "id": "BIH-4157",
@@ -229353,6 +229410,15 @@
         "article": "čl. 9 st. 1 tač. c",
         "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
         "quote": "c) je prijavljena na prostoru na kojem se u skladu sa ovim Zakonom ne može održavati;"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o javnim priredbama Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+        "article": "čl. 5 st. 1",
+        "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+        "quote": "(1) Javna priredba je okupljanje lica radi ostvarivanja prihoda u okviru registrovane djelatnosti koje, s obzirom na očekivan broj učesnika ili karakter održavanja, zahtijeva poduzimanje dodatnih mjera osiguranja."
       },
       {
         "jurisdiction": "state",
@@ -229418,7 +229484,7 @@
         "quote": "Bosna i Hercegovina, i svi sudovi, ustanove, organi vlasti, te organi kojima posredno rukovode entiteti ili koji djeluju unutar entiteta podvrgnuti su, odnosno primjenjuju ljudska prava i osnovne slobode na koje je ukazano u stavu 2."
       }
     ],
-    "explanation": "Who: the police administration deciding on a reported event. Witness: a theatre company reports, in time, a play with sold tickets on the car park of a village inside a national park; the park's manager agrees. A concert of the same size at the same place that promotes nature protection, or marks an important historic date, may be held; the play must be banned, although its effect on nature is the same. The twin of BIH-3381 to BIH-3383 (certified), which are on assemblies; the canton's law on assemblies was compared in MH-2085, its law on events was not. The collision is claimed if the ban is not necessary in the case (open term), and separately against čl. 14, if the difference by the aim of the event is discrimination. Doubts: (1) the legislator may draw a clear line, and people harm sensitive nature; but the effect on nature does not turn on the aim. (2) Nature protection is not among the aims čl. 10 st. 2 lists; it would have to be drawn from public safety, health or the rights of others. (3) The event may be held outside the park. (4) Tač. e ends 'i uz saglasnost upravitelja': the manager's consent is a further condition for the two permitted aims, not another way in. (5) The case supposes a settlement inside a national park or a protected nature park in the canton; no list of parks was read. The Bosansko-podrinjski law applies its like rule to events through čl. 25; that is the provision of BIH-3383 and is not recorded again. Found in MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md).",
+    "explanation": "Formalized and proved in MH-3664 (BihLaw.Findings.Bih4157.conflict : GenuineConflict), if the ban is not 'neophodno u demokratskom društvu' in the case or if it discriminates by the aim of the event (open terms; each alone is enough: conflict_necessity, conflict_discrimination); separately against the Covenant čl. 19 (conflict_covenant). A ban that is necessary and does not discriminate collides with nothing (no_collision_if_justified). By its definition (čl. 5 st. 1) an event needs extra security, so the witness is no tiny gathering; this speaks for the ban. Two readings not taken remove the collision: that the manager's consent lets in an event with any aim (no_collision_if_consent_is_enough), and that the freedom gives no say in the place (no_collision_if_place_not_protected). Ulusoy and Others v. Turkey (34797/03, French text, read 2 January 2027), §§ 42, 44, 53, asks for the closest scrutiny of prior restraints on a play; no judgment on events in nature parks was found. Who: the police administration deciding on a reported event. Witness: a theatre company reports, in time, a play with sold tickets on the car park of a village inside a national park; the park's manager agrees. A concert of the same size at the same place that promotes nature protection, or marks an important historic date, may be held; the play must be banned, although its effect on nature is the same. The twin of BIH-3381 to BIH-3383 (certified), which are on assemblies; the canton's law on assemblies was compared in MH-2085, its law on events was not. The collision is claimed if the ban is not necessary in the case (open term), and separately against čl. 14, if the difference by the aim of the event is discrimination. Doubts: (1) the legislator may draw a clear line, and people harm sensitive nature; but the effect on nature does not turn on the aim. (2) Nature protection is not among the aims čl. 10 st. 2 lists; it would have to be drawn from public safety, health or the rights of others. (3) The event may be held outside the park. (4) Tač. e ends 'i uz saglasnost upravitelja': the manager's consent is a further condition for the two permitted aims, not another way in. (5) The case supposes a settlement inside a national park or a protected nature park in the canton; no list of parks was read. The Bosansko-podrinjski law applies its like rule to events through čl. 25; that is the provision of BIH-3383 and is not recorded again. Found in MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md).",
     "found_in": "MH-2845",
     "found_at": "2027-01-02",
     "open_terms": [
@@ -229433,15 +229499,25 @@
         "article": "čl. 14 (European Convention)",
         "decided_by": "the courts, in the end the Constitutional Court of BiH and the European Court of Human Rights",
         "why": "the text names grounds and does not say when a difference has a sufficient reason"
+      },
+      {
+        "term": "potrebna su iz razloga",
+        "article": "čl. 19 st. 3 (Covenant)",
+        "decided_by": "the police and the courts of BiH; the Human Rights Committee gives its views",
+        "why": "the article lists the aims and leaves the weighing of the restriction against them to whoever applies it; only the theorem conflict_covenant rests on it"
       }
-    ]
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih4157",
+      "theorem": "BihLaw.Findings.Bih4157.conflict"
+    }
   },
   {
     "id": "BIH-4158",
     "title": "Kanton Sarajevo Zakon o javnom okupljanju čl. 34: rules for other forms of public gathering 'ako im je cilj ostvarivanje finansijske koristi', while čl. 32 st. 1 defines those forms as gatherings that do not aim at income",
     "kind": "dead_rule",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -229470,6 +229546,11 @@
       "rule_norm": 1,
       "condition": "ako im je cilj ostvarivanje finansijske koristi",
       "why_unsatisfiable": "the rule speaks of other forms of gathering, which čl. 32 st. 1 defines as gatherings that do not aim at income; a gathering that aims at financial benefit aims at income"
+    },
+    "rejected_reason": "No dead rule: BihLaw.Findings.Bih4158.not_dead (¬ DeadRule). Čl. 34 is dead only if every 'finansijska korist' is 'prihod'. The act does not say so and its words speak against it: it writes 'prihod' in čl. 25 and 32 and another word in čl. 34, and čl. 32 st. 1 itself counts 'privredni' interests among those pursued without aiming at income. A saving is a financial benefit and no income: fruit growers who meet to order their boxes together at a lower price, with no entry fee and no sale, are another form of gathering (čl. 32 st. 1) that aims at financial benefit, and čl. 34 applies to them. The state customs law uses the word so too (čl. 239 st. 4: interest against 'nezakonitog sticanja finansijske koristi' from a later day of the customs debt). This is an inference from the words, not a definition; if 'finansijska korist' were only another word for 'prihod', the rule would be dead (dead_if_benefit_is_income). That few gatherings fall under čl. 34, and the misprinted range of articles, are drafting matters and no finding. Decided in MH-3664.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4158",
+      "theorem": "BihLaw.Findings.Bih4158.not_dead"
     }
   },
   {

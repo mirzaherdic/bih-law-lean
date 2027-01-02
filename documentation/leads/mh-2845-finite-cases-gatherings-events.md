@@ -17,6 +17,8 @@ All sixteen were read whole again. A pair recorded in one canton was looked for 
 | BIH-4158 | KS čl. 34: rules for other forms of gathering that aim at financial benefit; čl. 32 defines them as not aiming at income | dead rule |
 | BIH-4164, 4165 | 'javna priredba' defined twice in the events laws of USK (čl. 2, 5) and ZDK (čl. 2, 4) | definition defect |
 
+Result of MH-3664: BIH-4154 to 4157 proved once; BIH-4158 rejected (a saving is a financial benefit without income).
+
 Batches: MH-3663 (BIH-4149 to 4153), MH-3664 (BIH-4154 to 4158), MH-3666 (BIH-4164, 4165).
 No batch for the other two groups, as `documentation/tier2/mh-2788.md` decided for their twins:
 

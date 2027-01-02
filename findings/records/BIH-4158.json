@@ -3,7 +3,7 @@
   "title": "Kanton Sarajevo Zakon o javnom okupljanju čl. 34: rules for other forms of public gathering 'ako im je cilj ostvarivanje finansijske koristi', while čl. 32 st. 1 defines those forms as gatherings that do not aim at income",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -32,5 +32,10 @@
     "rule_norm": 1,
     "condition": "ako im je cilj ostvarivanje finansijske koristi",
     "why_unsatisfiable": "the rule speaks of other forms of gathering, which čl. 32 st. 1 defines as gatherings that do not aim at income; a gathering that aims at financial benefit aims at income"
+  },
+  "rejected_reason": "No dead rule: BihLaw.Findings.Bih4158.not_dead (¬ DeadRule). Čl. 34 is dead only if every 'finansijska korist' is 'prihod'. The act does not say so and its words speak against it: it writes 'prihod' in čl. 25 and 32 and another word in čl. 34, and čl. 32 st. 1 itself counts 'privredni' interests among those pursued without aiming at income. A saving is a financial benefit and no income: fruit growers who meet to order their boxes together at a lower price, with no entry fee and no sale, are another form of gathering (čl. 32 st. 1) that aims at financial benefit, and čl. 34 applies to them. The state customs law uses the word so too (čl. 239 st. 4: interest against 'nezakonitog sticanja finansijske koristi' from a later day of the customs debt). This is an inference from the words, not a definition; if 'finansijska korist' were only another word for 'prihod', the rule would be dead (dead_if_benefit_is_income). That few gatherings fall under čl. 34, and the misprinted range of articles, are drafting matters and no finding. Decided in MH-3664.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4158",
+    "theorem": "BihLaw.Findings.Bih4158.not_dead"
   }
 }
