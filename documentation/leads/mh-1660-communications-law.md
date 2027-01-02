@@ -22,6 +22,8 @@ Commission on conflicts of interest as not misdemeanours. If the answer is no, a
 
 **Answer (MH-2681): all three rejected.** The Constitutional Court of BiH (AP 4275/11, 26 February 2015) dismissed this very objection of a fined broadcaster and applied the ZKom as *lex specialis* (§§ 38, 39, 53). `BihLaw/Findings/Bih2811.lean` has the reading, its limits and the control.
 
+**BIH-2814 and BIH-2815 (MH-2001): both proved once** as impossible duties on the act's own reading of 'ovog zakona'. The decision of čl. 4 st. 3 appears in the act list as 104/06 (29 December 2006).
+
 ## Points the issue named
 
 - **Čl. 39 st. 2 and čl. 42** (Council): appointed and removed by the Parliamentary Assembly. No clash.
