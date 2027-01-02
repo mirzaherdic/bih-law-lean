@@ -26,6 +26,8 @@ The seven acts: whole, with the forms. The federal laws by article, not whole: Z
 | BIH-4183 | TK 15(2), 18(1) / ZUP 158(4): certificate of a former displaced person | MH-3670: proved once |
 | BIH-4184 | ŽL 8a(2) / ZUP 227(1): appeal in eight or 15 days | none: open question of BIH-0381 |
 
+Decided in MH-3669: BIH-4174 and 4181 proved once (cross-check MH-4059), BIH-4178 and 4182 rejected.
+
 Decided in MH-3671: BIH-4177 proved once (cross-check MH-4061); BIH-4173 stays a candidate without a formalization, for the reasons of BIH-4028 to 4030 (MH-3540): no words say whether the fixed limit is the measure of the test of need, and that test
 is an open term.
 
