@@ -1,0 +1,345 @@
+# Norms of four Zapadnohercegovački kanton rulebooks (professional teams, advisory councils, practical teaching, mentors), by hand after reading each article (MH-3505).
+# Format and codes: hbz_school_standards_norms.py, zzh_practical_teaching_norms.py.
+@ canton-zapadnohercegovacki/pravilnik-o-zupanijskim-strucnim-aktivima
+1.1 | d | RB | governs the scope of work, the manner of formation and the description of the tasks of the cantonal professional teams in the Canton | r: LOS čl. 95a st. 2; LSS čl. 104a st. 2
+1.2 | d | RB | expressions with a gender meaning cover the male and the female gender equally
+2.1 | o | CT | are formed at the level of the Canton for primary and secondary schools | c: PASSIVE; čl. 3 st. 7 has the Ministry start the process
+2.2 | o | CT | are founded for each subject or educational area, separately for primary and for secondary schools | c: PASSIVE
+2.3 | o | MIN | monitor the work of the cantonal professional teams
+3.1 | o | S | found professional teams (stručni aktivi) by subject or educational area | c: every school
+3.2 | d | SA | consists of all teachers who teach the subject or within the educational area in one school | r: LOS čl. 95 st. 7; LSS čl. 104 st. 7
+3.3 | o | SA | its representatives elect a president and a deputy president of the team | c: for every professional team of st. 1 | v: count_president=1, count_deputies=1 | r: čl. 3 st. 1
+3.4 | d | CT | the team for a subject or educational area consists of the presidents of the schools' professional teams for it, or their deputies | c: LOS čl. 95a st. 1 and LSS čl. 104a st. 1 say that the cantonal teams consist of the teachers of the same or related subjects in all schools, or of the professional associates of the same or a similar profession | r: LOS čl. 95a st. 1; LSS čl. 104a st. 1
+3.5 | o | CT | are founded separately for primary schools and for secondary schools, by subject or educational area | c: PASSIVE
+3.6 | o | S | inform the Ministry of the change within 5 days of its occurrence and propose a new representative in the cantonal professional team | c: the president of the school's professional team or the deputy of st. 3 changes | v: deadline_days=5, deadline_from=occurrence of the change | r: čl. 3 st. 3
+3.7 | o | MIN | start the process of founding the cantonal professional teams | q: Ministarstvo pokreće proces osnivanja županijskih stručnih aktiva
+3.7 | c | MIN | appoint a representative in each cantonal professional team | v: count=1 | q: imenuje predstavnika u svaki županijski stručni aktiv
+3.7 | o | MIN | monitor the teams' work, keep the minutes and give opinions and proposals for improving the work | q: prati njihov rad...unaprjeđenje rada
+4.1 | d | CT | have the role of professional advisory bodies | c: under LUD čl. 25 st. 1 the recommendation on textbooks given by their members is binding | r: LUD čl. 25 st. 1
+4.2 | o | CT | work by the principles of agreement, fairness, honesty, equality, respect and professionalism
+4.3 | o | CT | hold meetings at least three times in a school year | c: more often if the need arises | v: count_per_year_min=3
+4.4 | o | CTH | draw up a report and deliver it to the Ministry | c: after the meetings held | v: deadline_from=meeting held
+4.5.a | o | CT | give professional and advisory help to the members of the professional teams of all educational institutions
+4.5.b | o | CT | organise or propose the organisation of professional development for teachers
+4.5.c | o | CT | organise or propose the organisation of professional gatherings that aim to raise the competences of teachers
+4.5.d | o | CT | start initiatives for innovating the curricula | c: in accordance with the requirements of the profession
+4.5.e | o | CT | give a recommendation on the textbooks that will be used in the schools of the Canton | c: under LUD čl. 25 st. 1 the recommendation is binding | r: LUD čl. 25 st. 1
+4.5.f | o | CT | give proposals for improving the educational system
+4.5.g | o | CT | organise competitions at school, cantonal and state level | c: in cooperation with the Ministry
+4.5.h | o | CT | give proposals for the drafting of laws and bylaws on the teaching process
+4.6 | o | CT | adopt opinions in performing the tasks of st. 5, and a recommendation (Preporuka) for the task of st. 5 item e) | r: čl. 4 st. 5; čl. 4 st. 5 tač. e
+4.7 | o | CT | the recommendation of st. 5 item e) must express the individual statements of all teachers | q: Preporuka iz stavka...učitelja i nastavnika | r: čl. 4 st. 5 tač. e
+4.7 | o | CT | draw up a separate report on the individual statements and deliver it to the Ministry with the recommendation | c: PASSIVE | q: o čemu se sačinjava...Preporukom | r: čl. 4 st. 5 tač. e
+4.8 | x | TE | state a view on the same question in more than one school | c: teaches the same subject in several schools; 'može se … izjasniti samo u jednoj školi' | v: count_max=1
+5.1 | d | CT | each has a head (voditelj) | v: count=1
+5.2 | o | CTM | elect the head of the team at the first meeting
+5.3 | d | CTH | is elected for a term of two years and may be re-elected | v: period_years=2
+5.4 | o | CTM | elect the head by more than half of the total number of all representatives of the team | v: fraction_above=1/2
+5.5 | o | CTH | (treba) give a signed and certified statement of not being the author, co-author or reviewer of any textbook or other material for a publisher, and of not having received and not receiving any financial benefit on any ground from a publisher | c: before taking up the function
+5.6 | c | MR | confirm the head of the cantonal professional team by a decision (rješenje) | c: after the election, proved by the report on the election and the statement of st. 5 | r: čl. 5 st. 5
+5.7 | o | MR | deliver the decision of st. 6 to the cantonal professional team whose head is confirmed and to the school where the head is president of the professional team | c: PASSIVE; the minister makes the decision | r: čl. 5 st. 6
+6.1.a | o | CTH | is dismissed from the function when no longer president of the school's professional team, on which membership of the cantonal team rests | c: PASSIVE; st. 3 speaks of the cantonal team, st. 4 of the minister
+6.1.b | o | CTH | is dismissed from the function on the head's own request | c: PASSIVE; st. 3 speaks of the cantonal team, st. 4 of the minister
+6.1.c | o | CTH | is dismissed from the function when the other members of the cantonal professional team vote no confidence | c: PASSIVE; st. 3 speaks of the cantonal team, st. 4 of the minister
+6.2.a | p | MR | dismiss the head who does not treat the other representatives of the team by the principles of čl. 4 st. 2 | c: on a written submission received from a representative of the team | r: čl. 4 st. 2
+6.2.b | p | MR | dismiss the head who works contrary to this Rulebook
+6.2.c | p | MR | dismiss the head who is proved to be the author, co-author or reviewer of a textbook or other material for a publisher and to have received or receive financial benefit on any ground from a publisher | c: both facts ('i kako je ostvario ili ostvaruje financijsku korist')
+6.3 | p | MR | dismiss the head of the cantonal professional team | c: one of the cases of st. 1 is met; the cantonal professional team does not do it | r: čl. 6 st. 1
+6.4 | c | MR | make the decision on the dismissal of the head on the basis of st. 1 and 2 | r: čl. 6 st. 1; čl. 6 st. 2
+6.5 | o | MR | deliver the decision to the cantonal professional team whose head is dismissed and to the school where the head is president of the professional team | c: PASSIVE; the text cites 'Rješenje iz stavka (3)', while the decision is regulated in st. 4 | r: čl. 6 st. 3
+7.1 | p | CTM | request a meeting | c: all representatives of the teams and the head of the team
+7.2 | o | CTM | address the head of the team and the appointed representative of the Ministry in writing | c: a representative of the team requests a meeting
+7.3 | o | CTH | organise the meeting within 15 days of receiving the request | c: request of st. 2 received | v: deadline_days=15, deadline_from=receipt of the request | r: čl. 7 st. 2
+7.4 | o | MREP | organise the meeting of the cantonal professional team and inform the Ministry in writing of it and of the head's conduct | c: the head does not organise the meeting under st. 3 | r: čl. 7 st. 3
+7.5 | p | CT | hold a meeting, perform tasks and decide under čl. 4 st. 5 | c: only if more than half of the representatives who make up the team are present | v: fraction_above=1/2 | r: čl. 4 st. 5
+7.6 | o | CTH | deliver the adopted opinions and recommendation to the Ministry and to all primary or secondary schools in the Canton | c: in the case of st. 4 the appointed representative of the Ministry delivers them | r: čl. 7 st. 4
+8 | c | MIN | supervise the implementation of this Rulebook
+9 | d | RB | enters into force on the day of its publication in Narodne novine Županije Zapadnohercegovačke | c: published in 15/24 on 8. 7. 2024 (meta.json) | v: applies_from=2024-07-08
+@ canton-zapadnohercegovacki/pravilnik-o-savjetodavnom-vijecu-za-srednje-strukovno-obrazovanje-i-obuku
+1 | d | RB | governs the scope of work and the tasks of the municipal/city advisory council for secondary vocational education and training (Vijeće) | r: LSV čl. 16 st. 10
+2.1 | o | ACM | are bound by this Rulebook and contribute by active participation to the general quality of vocational education and training | c: also other persons, for taking part in the council's work
+2.2 | o | ACM | work in good faith, with their expertise and experience, on strengthening vocational education and training
+3.1 | d* | RB | lays down: a) the composition, appointment and dismissal of members of the council, b) the appointment and dismissal of its president, c) its scope of work, d) the rights and duties of members, e) the manner of work, decision-making and voting, f) reporting on its work
+3.2 | o | V | regulate the composition of the council and the procedures for appointing its members in its statute | c: respecting the provisions of this Rulebook, a condition LSV čl. 16 st. 3 does not state | r: LSV čl. 16 st. 3
+5.1 | o | AC | has at least six members, who are nominated representatives | c: LSV čl. 16 st. 2 names representatives of the school, of the city or municipality and of the local labour market as permanent members | v: count_min=6 | q: ^ | r: LSV čl. 16 st. 2
+5.1.a | d | AC | includes a representative of the municipality or city in whose area the school is | c: the number of these representatives is not stated
+5.1.b | d | AC | includes three representatives of employers | v: count=3
+5.1.c | d | AC | includes a representative of the employment service | c: the number of these representatives is not stated
+5.1.d | d | AC | includes a representative of the school | v: count=1
+5.2 | o | AC | adopt rules of procedure (Poslovnik o radu), which govern its manner of work, within 30 days of the first meeting | v: deadline_days=30, deadline_from=first meeting of the council
+5.3 | c | AC | propose to the founder, by a majority decision, an increase or decrease in the number of its members | c: in accordance with requests of members or other circumstances relevant to its work
+7 | o | V | issue the public call on the basis of which the representatives of employers are chosen
+8.1 | o | interested party (zainteresirana strana) | submit the application for member of the council to the school on the application form annexed to this Rulebook
+8.2 | o | VD | carry out the procedure of receiving and processing applications and uniting the proposals | c: in the municipality or city where the council is founded
+8.3 | c | VD | propose the nomination of the school's representative | q: Nominaciju predstavnika...navedene ustanove
+8.3 | c | VB | confirm the nomination of the school's representative | q: potvrđuje školski odbor
+8.4 | c | MAY | confirm the nomination of the representative of the city or municipality | c: the city or municipality in whose area the school is
+9.1 | o | ACM | elect the president of the council at the constituent session
+9.2 | c | ACP | represent the council | c: in the president's absence or inability, a person the president authorises
+9.3.a | d | ACM | membership ends on the proposal of the majority of the council's members | c: the member does not perform the duties or is not able to perform them | v: fraction_above=1/2
+9.3.b | d | ACM | membership ends on the member's own request handed to the president of the council
+9.4 | o | ACM | perform conscientiously the work and tasks entrusted, and answer to the founder for the work
+9.5 | o | ACM | perform the duties on a voluntary basis and without compensation | c: LSV čl. 16 st. 8 allows the costs of travel to and from sessions to be compensated | r: LSV čl. 16 st. 8
+10..a | x | person against whom criminal proceedings are conducted or who has a judicial record | be elected a member of the council | c: the judicial record makes the person unfit for membership and work in the council
+10..b | x | holder of a function that may lead to a conflict of interest | be elected a member of the council | c: conflict of interest within the meaning of the Zakon o ministarskim, vladinim i drugim imenovanjima | r: Zakon o ministarskim, vladinim i drugim imenovanjima u Županiji Zapadnohercegovačkoj (21/12, 17/20)
+11.1 | o | AC | start an initiative towards the founder for the appointment of new members at least 90 days before the members' term expires | c: this Rulebook sets no term of office; LSV čl. 16 st. 9 leaves it to the founding decision made by the school | v: deadline_days=90, deadline_from=counted back from the expiry of the members' term | r: LSV čl. 16 st. 9
+11.2 | o | appointing body (not named) | complete the appointment of the members at least 15 days before the members' term expires | c: in the procedure of re-election; PASSIVE; 'u roku od najmanje petnaest (15) dana prije isteka mandata' | v: deadline_days=15, deadline_from=counted back from the expiry of the members' term
+12 | d | AC | its basic role is to secure an effective and efficient link between the labour market and vocational education | q: Osnovna uloga Vijeća...strukovnog obrazovanja | r: LSV čl. 16 st. 1
+12..a | o | AC | give proposals to the school for aligning the enrolment policy with the demands and needs of the local labour market | r: LSV čl. 16 st. 3
+12..b | o | AC | submit a proposal for improving the curriculum carried out at the school | c: its content does not exceed 30 % of the whole curriculum; in accordance with the needs of the local labour market | v: percent_max=30
+12..c | o | AC | advise the school on all questions of dual education, work-based learning and practical training at a business entity, including the holiday practice | r: LSV čl. 16 st. 3
+12..d | o | AC | start initiatives with the competent ministry for the adoption of new curricula or the amendment of existing ones
+12..e | o | AC | start initiatives for the introduction of new occupations
+12..f | o | AC | propose measures and activities in adult education
+12..g | o | AC | take part in activities of support to pupils in choosing an occupation and integrating into society | c: together with the competent institutions
+12..h | o | AC | work on the promotion of lifelong learning
+12..i | o | AC | work on the preservation and promotion of traditional crafts
+12..j | o | AC | work on improving the quality of vocational education and training in accordance with best practices
+12..k | o | AC | cooperate actively with the business community in defining the qualifications and competences needed for particular occupational profiles
+12..l | c | AC | appoint and dismiss the president of the council | c: čl. 9 st. 1 has the members elect the president at the constituent session | r: čl. 9 st. 1
+12 | c | AC | (item lj) adopt the rules of procedure of the council | q: donosi Poslovnik o radu Vijeća | r: čl. 5 st. 2
+12..m | o | AC | adopt a programme of work that follows the calendar of the school year
+12..n | o | AC | monitor the realisation of work-based learning and propose measures for improving it and aligning it with technical and technological development
+12..o | o | AC | give recommendations to the school board and the director for improving vocational education | c: in accordance with the needs of the economy
+12..p | o | AC | work actively on promoting work-based learning and the readiness of the business community to carry it out
+12..r | o | AC | propose to the school additional activities that may bring in revenue | c: they do not disturb market competition
+12..s | o | AC | submit a report on its work to the founder and to the Ministry | c: čl. 19 has the report on the programme of work delivered to the school board and the Ministry | r: čl. 19
+12..t | o | AC | deal with other questions important for the local community and vocational education that are not expressly named in this Rulebook
+13.1 | o | AC | make all its decisions at its meetings
+13.2 | p | AC | make a decision only if the majority of its members are present at the meeting | v: fraction_above=1/2 | q: Vijeće može...na sastanku
+13.2 | o | AC | make decisions by a majority of votes of the total number of its members | v: fraction_above=1/2 | q: odluke se donose...članova Vijeća
+13.3 | x | ACM | act otherwise than as a collective body, or make decisions outside the meetings of the council
+13.4 | o | AC | hold its discussions and make its decisions in public | c: unless the council decides otherwise
+14.1 | o | VD | convene the first meeting of the council
+14.2 | o | ACP | convene the other meetings of the council | c: when the president is absent, the member the president has authorised convenes them
+14.3 | o* | ACP | convene a meeting also at the request of one of these: a) at least one third of the members, b) the director of the school, c) the business community, d) the Ministry | v: fraction_min=1/3
+15.1 | c | ACP | propose the agenda of the meeting | q: Predsjednik Vijeća predlaže dnevni red za sastanak Vijeća
+15.1 | c | AC | set the final agenda | q: konačan dnevni red utvrđuje Vijeće
+15.2 | o | ACP | inform the members, in electronic or written form, of the proposed agenda, date, time and place of the meeting at least five days before the meeting | v: deadline_days=5, deadline_from=counted back from the day of the meeting
+15.3 | p | ACP | convene the meeting by telephone or in another suitable way | c: urgent cases; PASSIVE
+15.4 | o | ACP | deliver to the members the written materials on the question to be discussed at least two days before the meeting | c: PASSIVE | v: deadline_days=2, deadline_from=counted back from the meeting
+15.5 | o | ACP | inform the members of the date and agenda of the meeting in writing or electronically | c: PASSIVE
+15.6 | p | AC | hold the meeting online | c: special cases; PASSIVE
+16 | p | ACM | invite experts whose presence at the meeting the council requires | c: their expert opinion is sought or a further explanation of a question is necessary
+17.1 | o | AC | keep minutes at every meeting | c: PASSIVE
+17.2 | o | ACK | keep the minutes of the council's meetings
+17.3 | o | ACK | enter in the minutes the names of the members and other persons present, the questions discussed, and all decisions and recommendations of the council | r: čl. 17 st. 2
+17.4 | o | ACP | sign the minutes, together with the person who keeps them
+17.5 | o | AC | deliver the minutes to all members of the council | c: PASSIVE | q: Zapisnici sa sastanaka...članovima Vijeća.
+17.5 | o | AC | deliver the adopted minutes to the school board for information | c: PASSIVE | q: Usvojeni zapisnik...školskom odboru.
+18 | p | ACM | attend training on the regulatory framework and regulations of vocational education and training and on the related administrative and financial management
+19 | o | AC | deliver the report on the execution of the programme of work and the council's proposals to the school board and the Ministry | c: PASSIVE; čl. 12 item s) has the report on the council's work submitted to the founder and the Ministry | r: čl. 12 tač. s
+20.1 | p | AC | regulate in its rules of procedure other questions of its activities that this Rulebook does not regulate | c: respecting the provisions of LSV and of this Rulebook | r: LSV
+20.2 | o | V | align its general acts with this Rulebook within 60 days of its entry into force | v: deadline_days=60, deadline_from=entry into force of this Rulebook
+21 | d | RB | enters into force on the day after its publication in Narodne novine Županije Zapadnohercegovačke | c: published in 25/25 on 28. 11. 2025 (meta.json) | v: applies_from=2025-11-29
+@ canton-zapadnohercegovacki/pravilnik-o-provedbi-prakticne-nastave
+1.1 | d | RB | lays down the manner of organising and carrying out practical training in vocational schools and at business entities: the conditions at business entities, the content of the register of business entities, the duties of the teacher of practical training in monitoring the curriculum, the basic provisions of the contracts on practical training, exercises and holiday practice and their termination, the calculation and payment of the pupil's compensation and of the insurance against injury at work, and other questions | r: LSV čl. 23 st. 10; LSV čl. 25 st. 2; LSV čl. 29 st. 7; LSV čl. 31 st. 4; LSV čl. 31 st. 6
+1.2 | o | V | organise practical training at the school and/or at a business entity by this Rulebook, the curriculum for the educational profile and the Plan of practical training | c: PASSIVE
+1.3 | d | PT | is carried out to acquire the vocational competences needed for the III or IV degree of qualification, as laid down by the occupational and qualification standard
+2..a | d | TP | is an employee of the school who carries out the curriculum for practical training held at the school | c: practical training is held at the school | q: Nastavnik praktične...strukovno obrazovanje i obuku, a
+2..a | o | TP | visit the pupils during practical training and monitor, together with the mentor, the fulfilment of the curriculum | c: practical training is held at the school and at a business entity, or wholly at a business entity | q: ukoliko se praktična nastava provodi...strukovnog kurikula. | r: LSV čl. 25 st. 1
+2..b | d | CO | is a person employed at the school who coordinates work-based learning at business entities and monitors practical training in school workshops and cabinets | r: LSV čl. 3 st. 1 tač. n
+2..c | d | M | is a person employed at the business entity or a self-employed person, responsible for organising, leading and monitoring practical training at the business entity in accordance with the plan of realisation | c: čl. 16 st. 1 names only a person employed at the business entity | r: čl. 16 st. 1; LSV čl. 3 st. 1 tač. m
+3 | d | RB | expressions with a gender meaning cover the male and the female gender equally
+4.1 | d | RB | its basic aim is to regulate the manner and procedure of organising and carrying out practical training in vocational schools of the Canton, and practical training or a part of it at business entities
+4.2.a | d | RB | aims to secure the conditions for acquiring, improving and developing vocational competences in accordance with the needs and trends of the labour market
+4.2.b | d | RB | aims to contribute to the competitiveness of the economy of the Canton and of the local self-government units
+4.2.c | d | RB | aims to provide the conditions for employment after secondary vocational education, for further education and for lifelong learning
+4.2.d | d | RB | aims to promote and develop entrepreneurship and the professional and career development of young people
+5.1 | p | PD | attend practical training at the school and/or at a business entity
+5.2 | o | school (vocational; ustanova za srednje strukovno obrazovanje i obuku) and/or business entity (poslovni subjekt) | adapt the workplace to the pupil's abilities and kind of difficulty | c: pupil with difficulties in development | r: LSV čl. 24 st. 2
+6.1 | d | vocational curriculum (strukovni kurikul) | sets the ratio of general, vocational-theoretical and practical content, depending on the kind of educational profile
+6.2 | d | vocational curriculum (strukovni kurikul) | sets the share and the carrying out of the practical content in the whole educational cycle
+6.3 | o | school (vocational; ustanova za srednje strukovno obrazovanje i obuku) and business entity (poslovni subjekt) | divide the practical content of the curriculum between them by the contract on the implementation of practical training and the plan of practical training, for each educational profile | c: with the aim that as large a part as possible of practical training is held at the business entity; PASSIVE; LSV čl. 23 st. 5 asks for at least 25 % at the business entity | r: LSV čl. 23 st. 5
+7.1 | o | V | carry out the general and vocational-theoretical content on its premises, linked as closely as possible with the practical content | c: PASSIVE
+7.2 | o | school (vocational; ustanova za srednje strukovno obrazovanje i obuku) and business entity (poslovni subjekt) | carry out the practical content in school workshops, laboratories, cabinets and other teaching facilities that meet the norms, and at a business entity that meets the conditions of čl. 18 | c: PASSIVE | r: čl. 18
+7.3 | o | BE | the practical content at the business entity is organised in the manner and under the conditions of the plan of practical training, the contract on the implementation of practical training and the contract on carrying out practical training | c: PASSIVE
+8.1 | d | plan of practical training (Plan izvođenja praktične nastave) | defines the practical content the business entity is able to realise on its premises, in view of its equipment and capacity
+8.2 | d | plan of practical training (Plan izvođenja praktične nastave) | defines the content and time schedule of practical training, the manner of realisation by place and the records of realisation | q: Planom izvođenja...realiziranja izvođenja | r: LSV čl. 3 st. 1 tač. o
+8.2 | o | school (vocational; ustanova za srednje strukovno obrazovanje i obuku) and business entity (poslovni subjekt) | adopt the plan of practical training in cooperation | c: PASSIVE | q: isti se donosi...poslovnog subjekta | r: LSV čl. 3 st. 1 tač. o
+8.3 | d | plan of practical training (Plan izvođenja praktične nastave) | rests on the vocational competences of the occupational standard or the learning outcomes of the curriculum
+8.4 | o | BE | realise the plan of practical training, with the help of and in cooperation with the coordinator and the teacher of practical training | c: has signed the contract on the implementation of practical training
+8.5 | p | BE | set up cooperation with another business entity so that the whole practical content can be carried out | c: does not meet, or at some moment stops meeting, the conditions for the whole curriculum of the educational profile
+8.6 | o | BE | inform the coordinator and the teacher of practical training within 15 days at the latest | c: cannot or does not want to cooperate further in practical training; čl. 21 st. 1 gives eight days to inform the school of circumstances that prevent practical training | v: deadline_days=15 | r: čl. 21 st. 1
+8.7.a | d | PT | ends at the business entity at the pupil's request | c: the pupil is dissatisfied with the conditions and submits a reasoned request to the school; with the consent of the teacher of practical training
+8.7.b | d | PT | ends at the business entity at the request of the business entity | c: the business entity withdraws for objective reasons, or the pupil seriously breaches work discipline, ethical norms or contractual duties, including negligent conduct, disturbing the work atmosphere or disrespect of the business entity's rules
+8.8 | o | V | organise practical training by this Rulebook, the curriculum for the educational profile and the Plan of practical training annexed to this Rulebook | c: PASSIVE | r: čl. 1 st. 2
+9.1 | d | holiday practice (ferijalna praksa) | is a form of practical training carried out at a business entity after the end of the teaching year | r: LSV čl. 3 st. 1 tač. k
+9.2 | d | P | the teaching year is extended for the duration of the holiday practice | c: pupil who goes to holiday practice; except the final grades, which do the holiday practice during the teaching year, an exception LSV čl. 3 st. 1 tač. k does not have | r: LSV čl. 3 st. 1 tač. k
+9.3 | d | RB | its provisions on practical training apply also to holiday practice as a special form of practical training
+10.1 | d | contract on carrying out practical training (ugovor o izvođenju praktične nastave) | defines the rights and duties of the school, pupil, parent and business entity in practical training and exercises at the business entity | r: LSV čl. 29 st. 5
+10.2 | o | V | keep the records of the contracts of st. 1 | r: čl. 10 st. 1; LSV čl. 29 st. 4
+10.3 | o | V | deliver the contract of st. 1 to the Ministry within 15 days of its conclusion, for entry in the records of contracts | v: deadline_days=15, deadline_from=conclusion of the contract | r: čl. 10 st. 1; LSV čl. 29 st. 4
+10.4 | o | parties to the contract on carrying out practical training | (treba) take care that the regulations on labour relations and on safety and protection at work are applied in practical training and exercises at the business entity | c: when concluding the contract of st. 1; PASSIVE | r: čl. 10 st. 1; LSV čl. 28 st. 6
+11.1 | d | P | keeps the status defined by the regulations on secondary education | c: attends practical training at a business entity
+11.2 | d | P | does not have the status of a worker or of a person engaged for any form of work for the business entity under the regulations on labour relations | c: attends practical training at a business entity | r: čl. 11 st. 1
+12.1 | x | P | do practical training on especially heavy physical work, work underground or under water, or other work that could harm, with increased risk, the pupil's life, health, development and morals | c: in view of the pupil's psychophysical characteristics; in accordance with the laws and bylaws in force
+12.2 | o | P | master the content on the basics of protection at work laid down by the curriculum, and by the internal acts of the business entity where practical training or a part of it is held there | c: before practical training starts | r: LSV čl. 23 st. 8
+12.3 | o | P | be acquainted with the sources of danger, adopt safe working procedures and use protective equipment under the regulations on safety and protection at work | c: in every single activity of practical training
+13.1 | o | CO | organise and monitor practical training at the school and/or the business entity, and set up the cooperation of the teacher of practical training, the mentor, professional associates and all others involved | r: LSV čl. 26 st. 3
+13.2 | o | TP | carry out the practical part of the curriculum at the school | q: Nastavnik praktične nastave provodi...obrazovanje i obuku
+13.2 | o | TP | monitor the progress of the pupil and of practical training and propose measures for improving it | c: the pupil is at practical training at a business entity | q: kada se učenik...unaprjeđenje.
+13.3 | o | M | carry out the plan of work-based learning and give an opinion on the work and progress of the pupil | c: for each pupil assigned to practical training
+14.1 | p | P | receive compensation, paid by the business entity, according to the time spent in practical training, exercises and holiday practice | c: during practical training, exercises and holiday practice at a business entity | r: LSV čl. 31 st. 1
+14.2 | d | pupil's compensation (naknada) | its amount is set monthly by the average net wage realised in the Federation of Bosnia and Herzegovina in the previous year | q: ^ | r: LSV čl. 31 st. 2
+14.2.a | o | BE | pay the pupil compensation of 10 % of the average net wage in the Federation in the previous year, monthly | c: first year of education; according to the time spent (st. 1) | v: percent=10, study_years=1 | r: LSV čl. 31 st. 2 tač. a
+14.2.b | o | BE | pay the pupil compensation of 20 % of the average net wage in the Federation in the previous year, monthly | c: second year of education; according to the time spent (st. 1) | v: percent=20, study_years=2 | r: LSV čl. 31 st. 2 tač. b
+14.2.c | o | BE | pay the pupil compensation of 25 % of the average net wage in the Federation in the previous year, monthly | c: third year of education; according to the time spent (st. 1) | v: percent=25, study_years=3 | r: LSV čl. 31 st. 2 tač. c
+14.2.d | o | BE | pay the pupil compensation of 30 % of the average net wage in the Federation in the previous year, monthly | c: fourth year of education; according to the time spent (st. 1) | v: percent=30, study_years=4 | r: LSV čl. 31 st. 2 tač. d
+14.3 | p | BE | pay the pupil compensation higher than that of st. 2 | r: čl. 14 st. 2; LSV čl. 31 st. 3
+14.4 | o | V | register and deregister the pupil for insurance in the single system of the tax administration | c: for the period in which the pupil does practical training
+14.5 | o | V | calculate and pay the insurance of st. 4 on the basis of the recorded registrations of pupils, under the laws and bylaws on the payment, calculation and registration of insurance | c: LSV čl. 31 st. 5 obliges the Ministry to pay the insurance against injury at work for every pupil | r: čl. 14 st. 4; LSV čl. 31 st. 5; LSV čl. 31 st. 6
+14.6 | p | BE | take over the duty of paying the pupils' travel costs, insure the pupil additionally against accidents during practical training, or take over the duty of insuring the pupil | c: in accordance with its internal acts and the two contracts
+15..a | o | BE | put suitable work clothes and protective equipment at the disposal of the pupil who does practical training with it | c: the duty is laid down by the regulations on protection at work and/or its internal acts
+15..b | o | BE | put the material, machines, tools and other means needed for practical training at the disposal of the pupil who does practical training with it
+16.1 | d | M | is a person employed at the business entity and in charge of carrying out practical training with pupils in accordance with the curriculum | c: čl. 2 tač. c also names a self-employed person | r: čl. 2 tač. c; LSV čl. 27 st. 1
+16.2 | p | person seeking to work as a mentor | perform the work of a mentor only after completing the training programme for mentors laid down by the minister | c: except a person who has passed the master craftsman's exam (majstorski ispit) under the FBiH law on crafts 75/21 and the rulebook 104/24, an exception LSV čl. 27 st. 2 does not state | r: LSV čl. 27 st. 2; Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine (75/21); Pravilnik o polaganju majstorskog ispita i sadržaju i obliku diplome o majstorskom zvanju (104/24)
+16.3 | x | person finally convicted of a criminal offence against sexual freedom or of sexual abuse of children | be a mentor | c: also a person finally convicted of another criminal offence for which work with children is prohibited to that person
+16.4.a | o | M | plan the reception of pupils to practical training at the business entity | c: in cooperation with the coordinator and the teacher of practical training
+16.4.b | o | M | organise the learning process at the business entity and assign pupils to the necessary work activities, so that they acquire vocational competences | c: in cooperation with the coordinator and the teacher of practical training
+16.4.c | o | M | acquaint the pupil with protection at work under the internal rules of the business entity and the regulations | c: in cooperation with the coordinator and the teacher of practical training
+16.4.d | o | M | take part in drawing up the Plan of practical training and monitor its realisation | c: in cooperation with the coordinator and the teacher of practical training
+16.4.e | o | M | monitor the progress of the pupil at practical training at the business entity | c: in cooperation with the coordinator and the teacher of practical training
+16.4.f | o | M | keep the necessary documentation and the records of the pupils' attendance at practical training at the business entity | c: in cooperation with the coordinator and the teacher of practical training | r: LSV čl. 34 st. 1
+16.4.g | o | M | give an opinion on the work and progress of the pupil | c: in cooperation with the coordinator and the teacher of practical training
+16.4.h | o | M | cooperate with the coordinator and the teacher of practical training on improving vocational education and training
+16.5 | c | V | set the number of pupils one mentor is responsible for | c: in cooperation with the business entity; in each case by the scope of the mentor's work, the kind of educational profile, the specific features of the Plan of practical training and the structure and possibilities of the business entity
+16.6 | o | BE | secure a replacement by appointing another qualified person who meets the conditions for mentoring | c: the mentor is prevented from performing the duty; LSV čl. 27 st. 4 has the teacher of practical training act where the business entity cannot secure a mentor | r: LSV čl. 27 st. 4
+17.1 | o | MIN | issue a public call for expressions of interest in the training of mentors in business entities and set the conditions of their training | r: LSV čl. 27 st. 2
+17.2 | o* | MIN | state in the public call: a) the methodology and manner of the training, b) its programme and scope, c) the framework in which it is carried out, on the basis of the programmes adopted by the Ministry
+17.3 | c | ministry (Ministarstvo obrazovanja, znanosti, kulture i športa Županije Zapadnohercegovačke) or person authorised by it | carry out the training of mentors | c: an educational institution, business entity or other natural person needs the Ministry's authorisation
+17.4 | x | TR | carry out the training of mentors | c: does not pay taxes and criminal proceedings are conducted against it ('koji ne plaća poreze i protiv kojeg se vodi kazneni postupak'); an educational institution, business entity or other provider; čl. 18 st. 6 has 'ili' between the two grounds | r: čl. 18 st. 6
+18.1.a | o | BE | have working premises, equipment and suitable means for the education of the educational profile in accordance with the curriculum | c: condition for practical training, exercises and holiday practice at the business entity | r: LSV čl. 30 st. 1 tač. a
+18.1.b | o | BE | have a mentor who meets the conditions of training laid down by LSV and this Rulebook | c: condition for practical training, exercises and holiday practice at the business entity | r: LSV čl. 30 st. 1 tač. b; LSV čl. 27
+18.1.c | o | BE | meet the other conditions set by the vocational curriculum and the pedagogical standard of secondary vocational education | c: condition for practical training, exercises and holiday practice at the business entity | r: LSV čl. 30 st. 1 tač. c
+18.1.d | o | BE | secure the measures of protection at work under the regulations on protection at work | c: condition for practical training, exercises and holiday practice at the business entity; not among the conditions of LSV čl. 30 st. 1 | r: LSV čl. 23 st. 7
+18.2 | o | MIN | enter the business entities found to meet the conditions of st. 1 in the Register of business entities, which the Ministry keeps | r: čl. 18 st. 1; LSV čl. 30 st. 3; LSV čl. 23 st. 9
+18.3 | o | MIN | check every three years whether the business entities entered in the Register meet the conditions | c: as a rule (u pravilu); PASSIVE | v: interval_years=3 | r: čl. 18 st. 2; LSV čl. 30 st. 4
+18.4 | p | V | entrust practical training to several business entities joined in a consortium, each carrying out a part or parts of it, so that the consortium covers the whole practical content | c: one business entity cannot secure the whole practical content of the curriculum; the consortium meets the conditions of st. 1; PASSIVE | r: čl. 18 st. 1
+18.5 | o | BE | meet the conditions of st. 1 individually, only for organising and carrying out its part of practical training | c: joined in a consortium; except the condition of st. 1 item c) | r: čl. 18 st. 1; čl. 18 st. 1 tač. c
+18.6 | x | BE | hold practical training | c: has not settled its tax obligations or criminal proceedings are conducted against it; PASSIVE; not among the conditions of LSV čl. 30 st. 1
+19.1 | o | V | submit a documented request for the decision that the conditions for practical training are met
+19.2 | o | MIN | start the procedure of checking the conditions for practical training | c: on the documented request
+19.3 | o | V | submit the request of st. 1 in written or electronic form | c: PASSIVE | r: čl. 19 st. 1
+19.4 | o | V | (treba) state in the request the basic data on the business entity, the number of free places for practical training of the educational profile and other information important for practical training, and enclose evidence that the conditions of this Rulebook are met
+19.5 | o | MIN | carry out the procedure of establishing whether the business entity meets the conditions for the educational profile within 30 days of receiving the request | v: deadline_days=30, deadline_from=receipt of the request
+19.6 | p | MIN | form special bodies for checking whether the conditions are met
+20.1 | o | MIN | establish whether the conditions are met by examining the enclosed documentation | c: if needed, also by an on-site inspection
+20.2 | o | MIN | draw up minutes (zapisnik) on whether the conditions are met | c: PASSIVE
+20.3 | p | MIN | include in the minutes recommendations on the maximum number of pupils who may attend practical training at the business entity at the same time
+20.4 | c | MIN | issue to the business entity the decision (Rješenje) for carrying out practical training | c: on the basis of the minutes, the inspection and other evidence that the conditions are met
+20.5 | p | BE | start practical training only after receiving the Ministry's decision | c: except in the cases provided for by this Rulebook
+20.6 | o | MIN | keep the Register | r: LSV čl. 23 st. 9; LSV čl. 30 st. 3
+20.7 | d | Register of business entities (Registar poslovnih subjekata) | its data are public
+20.8 | o | MIN | issue an opinion with reservation, with a recommendation for removing the defects stated in the minutes | c: the business entity does not meet the conditions in full; PASSIVE
+20.9 | d | BE | has the status of a licensed business entity for practical training for the educational profile | c: by the issued decision
+20.10 | o | MIN | issue the licence of st. 9 for a period of three years | c: PASSIVE | v: period_years=3 | r: čl. 20 st. 9
+21.1 | o | BE | inform the school of the new circumstances within eight days of the day it became unable to fulfil its obligations | c: circumstances at the business entity prevent further practical training of good quality; čl. 8 st. 6 gives 15 days where it cannot or does not want to cooperate further | v: deadline_days=8, deadline_from=day the inability to fulfil the obligations arose | r: čl. 8 st. 6
+21.2 | o | V | inform the Ministry of the circumstances within eight days, so that the business entity is deleted from the register | v: deadline_days=8
+22.1 | o | school (vocational; ustanova za srednje strukovno obrazovanje i obuku), business entity (poslovni subjekt) and pupil or parent | conclude contracts in accordance with LSV | c: practical training is done at a business entity; PASSIVE | r: LSV čl. 29
+22.2 | o | BE | conclude the contracts of st. 1 individually | c: practical training is carried out at several business entities | r: čl. 22 st. 1; LSV čl. 29 st. 6
+23.1 | o* | school (vocational; ustanova za srednje strukovno obrazovanje i obuku) and business entity (poslovni subjekt) | include in the contract on the implementation of practical training: a) the rights and duties of the parties, b) the conditions under which the business entity may carry out practical training, exercises and holiday practice for the educational profile, c) the forms, methods, procedures and supervision of practical training | r: LSV čl. 29 st. 3
+23.2 | p | V | conclude a contract with one or more business entities | c: they have the Ministry's decision of čl. 20 st. 4 | r: čl. 20 st. 4
+23.3 | p | BE | conclude a contract with one or more vocational schools | c: meets the conditions of čl. 18 | r: čl. 18
+23.4 | o | V | be guided by the best interest of the pupil in choosing the business entity
+23.5 | o | V | inform the Ministry of the concluded contract of st. 1 within 15 days of its conclusion | v: deadline_days=15, deadline_from=conclusion of the contract | r: čl. 23 st. 1; LSV čl. 29 st. 4
+23.6 | o | V | keep the records of the concluded contracts on the implementation of practical training | r: LSV čl. 29 st. 4
+23.7 | d | form of the contract on the implementation of practical training | is annexed to this Rulebook and is its integral part | c: concluded between the school and the business entity
+24.1 | p | parties to the contract on the implementation of practical training | terminate the contract by agreement or at the request of one of them
+24.2.a | p | V | terminate the contract on the implementation of practical training | c: the business entity does not fulfil its contractual obligations or is late in fulfilling them
+24.2.b | p | V | terminate the contract on the implementation of practical training | c: the business entity stops meeting the conditions of this Rulebook for practical training or a part of it
+24.2.c | p | V | terminate the contract on the implementation of practical training | c: bankruptcy or liquidation proceedings, or another procedure aimed at ending the business entity, are opened against it
+24.2.d | p | V | terminate the contract on the implementation of practical training | c: other cases provided for by the law on obligations
+24.3 | d | contract on the implementation of practical training (ugovor o provedbi praktične nastave) | is considered terminated | c: the business entity does not enable the pupils to carry out practical training, or a part of it, in the agreed time
+24.4.a | p | BE | terminate the contract on the implementation of practical training | c: the school does not fulfil its contractual obligations or is late in fulfilling them
+24.4.b | p | BE | terminate the contract on the implementation of practical training | c: after the conclusion circumstances arise that make one party's performance harder or prevent the purpose of the contract; to such a degree that the contract plainly no longer meets the parties' expectations and, by general opinion, it would be unfair to keep it in force (changed circumstances)
+24.4.c | p | BE | terminate the contract on the implementation of practical training | c: other cases provided for by the law on obligations
+25.1 | o | parties to the contract on carrying out practical training | include in the contract provisions on the rights and duties of the parties | r: LSV čl. 29 st. 5
+25.2 | o | V | inform the Ministry of the concluded contract of st. 1 within fifteen days of its conclusion | c: čl. 10 st. 3 has the contract itself delivered within 15 days | v: deadline_days=15, deadline_from=conclusion of the contract | r: čl. 25 st. 1; čl. 10 st. 3
+25.3 | o | V | keep the records of the concluded contracts on carrying out practical training | r: čl. 10 st. 2
+25.4 | d | form of the contract on carrying out practical training | is annexed to this Rulebook and is its integral part
+26.1 | p | parties to the contract on carrying out practical training | terminate the contract by agreement, at the request of the pupil or parent, or at the request of the business entity
+26.2.a | p | PP | terminate the contract on carrying out practical training | c: the business entity does not fulfil its contractual obligations
+26.2.b | p | PP | terminate the contract on carrying out practical training | c: the business entity stops meeting the conditions for practical training or the relevant part of it
+26.2.c | p | PP | terminate the contract on carrying out practical training | c: the pupil's status of a regular pupil of the school ends under LSV
+26.2.d | p | PP | terminate the contract on carrying out practical training | c: the pupil's health has changed and, in the opinion of the competent health institution, the pupil cannot continue education for the educational profile
+26.2.e | p | PP | terminate the contract on carrying out practical training | c: the business entity does not enable practical training, or a part of it, in the agreed time
+26.2.f | p | PP | terminate the contract on carrying out practical training | c: other cases provided for by the law on obligations
+26.3.a | p | BE | terminate the contract on carrying out practical training | c: the pupil is absent from practical training without justified reasons
+26.3.b | p | BE | terminate the contract on carrying out practical training | c: the pupil's health has changed and, in the opinion of the competent health institution, the pupil cannot continue education for the educational profile
+26.3.c | p | BE | terminate the contract on carrying out practical training | c: the pupil breaches the duties set by LSV and other regulations, the contract and the internal rules of the business entity
+26.3.d | p | BE | terminate the contract on carrying out practical training | c: the pupil's status of a regular pupil ends under LSV
+26.3.e | p | BE | terminate the contract on carrying out practical training | c: other cases provided for by the law on obligations
+26.4 | o | V | enable the pupil to conclude a new contract with other business entities | c: the contract was terminated because the business entity could not fulfil its contractual obligations | q: U slučaju da...poslovnim subjektima.
+26.4 | p | P | continue practical training at the school | c: the school does not enable the pupil to do practical training at another business entity | q: Ako ustanova...u školi.
+26.5 | d | form of the termination of the contract on carrying out practical training | is annexed to this Rulebook and is its integral part
+27.1 | o | mentor (at the business entity) and teacher (practical training; nastavnik praktične nastave) | monitor continuously the pupil's progress during practical training at business entities
+27.2 | o | V | assess pupils in accordance with the curriculum of the educational profile and the regulations on secondary vocational education | c: PASSIVE
+28 | c | MIN | supervise the implementation of this Rulebook
+29 | d | RB | enters into force on the day after its publication in Narodne novine Županije Zapadnohercegovačke | c: published in 12/26 on 28. 5. 2026 (meta.json) | v: applies_from=2026-05-29
+@ canton-zapadnohercegovacki/pravilnik-o-programu-obuke-mentora
+1.1 | d | RB | prescribes the aim, content, duration, conditions and manner of organising and carrying out the basic training of mentors of pupils at practical training or work-based learning at a business entity, the conditions for trainees and providers, the final task, assessment, certificates, records and the monitoring of quality | r: LSV čl. 27 st. 2
+1.2 | d | basic training of mentors (osnovna obuka mentora) | is carried out to qualify persons who organise, lead, monitor and assess pupils' practical training or work-based learning at the business entity in a real working environment
+1.3 | d | 'practical training at a business entity' and 'work-based learning' | mean the organised acquisition of knowledge, skills and competences by pupils in a real working environment, under LSV, the curriculum, the Plan of practical training and other regulations | r: LSV čl. 3 st. 1 tač. j
+2.1 | d | basic training of mentors (osnovna obuka mentora) | its aim is to acquire the competences needed for planning, organising, leading, monitoring and assessing pupils' practical training at the business entity with quality
+2.2 | o | TR | carry out the training by the principles of legality, safety and protection of pupils' health, equal access, pedagogical and andragogical suitability, practical applicability, cooperation of school and business entity, individualised approach to the pupil and quality assurance | c: PASSIVE
+3.1 | o | TR | carry out the basic training of mentors by the Programme of basic training for mentors | c: PASSIVE
+3.2 | d | PRG | covers four compulsory modules and a final task, directed at the legal framework, the organisation and carrying out of practical training, the pedagogical bases of work with pupils, monitoring and assessment, documentation and practical application | v: count_modules=4
+4.1 | p | employee of a business entity or self-employed person in charge of practical training | be a trainee of the basic training of mentors | c: is or will be responsible for organising, leading, monitoring and assessing pupils' practical training at the business entity | r: LSV čl. 3 st. 1 tač. m
+4.2 | o | TC | have at least the III degree of qualification and at least three years of work experience in the profession | c: LSV čl. 27 sets no such condition | v: qualification_degree_min=III, work_experience_years_min=3 | r: LSV čl. 27; LSV čl. 30 st. 1 tač. b
+4.3 | o | BE | take care that the person sent to the training has professional knowledge, work experience, communication abilities and the possibility of working directly with pupils in a real working environment | c: when nominating a trainee
+5.1 | d | MIN | is the holder of the Programme
+5.2 | p | legal or natural person | carry out the Programme | c: with the prior consent of the Ministry
+5.3 | o* | applicant for the consent to carry out the Programme (podnositelj zahtjeva) | include in the request: a) data on the applicant, b) evidence of the professional conditions for training providers, c) a proposed plan of the training with a daily schedule by module, d) teaching and working materials, e) the manner of carrying out the final task, the assessment criteria and the evaluation form | r: čl. 5 st. 2; čl. 6
+5.4 | p | MIN | ask for additional documentation, examine the prepared materials and set further conditions for the training | c: to secure conformity with the Programme and this Rulebook
+6 | o | TR | have the VII degree of qualification, that is at least a completed first cycle of higher education of four years, or at least 240 ECTS credits, and a certificate of completed training for master trainers | v: study_years_min=4, ects_credits_min=240
+7.1 | o | MIN | publish a public call for taking part in the Programme | c: except where the training is organised for a group of trainees set in advance, under a special decision of the Ministry or an agreement with relevant partners; practical teaching rulebook 12/26 čl. 17 st. 1 states no exception | r: Pravilnik o provedbi praktične nastave čl. 17 st. 1
+7.2 | p | business entity, craft business, other self-employed person or the trainee | submit the trainee's application | c: in accordance with the conditions of the public call
+8.1 | p | TR | carry out the training directly, by distance teaching or in combination | c: the achievement of the aims and outcomes of the Programme is secured; PASSIVE
+8.2 | o | TR | carry out the training through interactive lectures, practical exercises, guided discussions, analyses of cases from business entities, simulations of problem situations, making practical plans and forms, individual or group work and the final task | c: PASSIVE
+8.3 | o | TO | secure the technical and organisational conditions for identifying trainees, monitoring attendance, active participation, exercises and the final task | c: the training is carried out at a distance
+9.1 | x | TR | carry out a training shorter than 30 hours | c: one hour lasts 60 minutes | v: hours_min=30, lesson_minutes=60 | r: LSV čl. 27 st. 3
+9.2 | d | basic training of mentors (osnovna obuka mentora) | consists of four compulsory modules and a final task | c: the durations of items a) to e) add up to 30 hours | v: count_modules=4, hours_total=30 | q: ^
+9.2.a | o | TR | carry out module one, on the legal framework of organising practical training at the business entity, in three hours | v: hours=3
+9.2.b | o | TR | carry out module two, on the system of organising practical training (organisation, preparation, carrying out), in 7.5 hours | v: hours=7.5
+9.2.c | o | TR | carry out module three, on the pedagogical bases of the education of pupils, in 7.5 hours | v: hours=7.5
+9.2.d | o | TR | carry out module four, on monitoring, assessment, keeping documentation and grading pupils, in 7.5 hours | v: hours=7.5
+9.2.e | o | TR | carry out the final task in 4.5 hours | v: hours=4.5
+10.1 | d | PRG | module one covers the legal and institutional framework of secondary vocational education, protection at work and of pupils' health, the relevant bylaws and the roles, rights, duties and responsibilities of the school, coordinator, teacher of practical training, mentor, business entity, Ministry, pupil and parent
+10.2 | d | PRG | the key outcome of module one is that the trainee recognises the purpose of work-based learning, applies the basic regulations and distinguishes the responsibilities of the key actors
+10.3 | d | PRG | module two covers the organisation, planning and carrying out of practical training, the didactic shaping of learning in the work process, business processes and safety at work, work discipline and responsibility, cooperation of school and business entity, and work with pupils with special educational needs
+10.4 | d | PRG | the key outcome of module two is that the trainee makes a plan of practical training, structures content in the working environment and recognises risks and protective measures
+10.5 | d | PRG | module three covers the pedagogical bases of work with pupils, the acquisition of knowledge and skills, learning and teaching styles and strategies, the qualities of a successful mentor, motives and obstacles in learning, interactive methods, the individualised approach, adolescence and communication
+10.6 | d | PRG | the key outcome of module three is that the trainee creates tasks for pupils, respects individual differences, motivates pupils and uses suitable methods of communication
+10.7 | d | PRG | module four covers the monitoring and assessment of pupils' achievement at practical training at the business entity, support and supervision of the practical work, forming an opinion on the pupil's achievement and progress, and keeping documentation and records
+10.8 | d | PRG | the key outcome of module four is that the trainee applies methods of monitoring and assessment, forms an opinion on the pupil's progress and keeps the necessary documentation
+10.9 | d | PRG | the final task is the practical application of the acquired knowledge through an individual or group task; its key outcome is that the trainee makes a practical tool or solution usable in the work of a mentor at the business entity
+11.1 | o | TR | prepare teaching and working materials aligned with the Programme, including presentations, exercises, case studies, forms, checklists, instructions, examples of plans and tools for monitoring and assessing pupils | c: PASSIVE
+11.2 | o | TR | (treba) adapt the materials of st. 1 to the legal framework and practice of the Canton and to the real needs of the business entities and schools that take part in practical training | c: PASSIVE | r: čl. 11 st. 1
+12.1 | o | TC | attend the training regularly and take an active part in the exercises, group work and practical tasks
+12.2 | p | ministry (Ministarstvo obrazovanja, znanosti, kulture i športa Županije Zapadnohercegovačke) or training organiser (organizator obuke) | allow a part of the training to be made up or an additional task to be done | c: exceptionally, in justified cases; the organiser with the consent of the Ministry; the achievement of the outcomes of the Programme is secured
+13.1 | d | final task (završni zadatak) | is the practical application of the knowledge and skills acquired during the training
+13.2 | p | TC | do the final task individually or in a group | c: in accordance with the instructions of the training provider and organiser; PASSIVE
+13.3 | p | TC | make as the final task one or more practical tools for the work of a mentor: a plan of practical training at the business entity, an example of a work task, a plan for monitoring and assessing the pupil, a feedback form, an analysis of a problem situation from the working environment, or another task aligned with the outcomes of the Programme | c: PASSIVE
+13.4 | o | TR | give the trainees during the training the instructions for the final task, the expected structure, time limits, manner of presentation and assessment criteria | c: the text says that the trainees receive them
+14.1 | d | exam (ispit) | consists of two parts: an oral part with answers to questions from each area covered by the training, and a professional interview (stručni razgovor) | c: the article is headed 'Vrednovanje završnog zadatka' (assessment of the final task) | v: count_parts=2
+14.2 | d | exam (ispit) | the professional interview rests on all areas covered by the training for mentors, with a look at the candidate's own proposal of the relation of mentor and pupil
+14.3 | o | TR | express the result of the exam by one descriptive grade: 'passed' (položio) or 'not passed' (nije položio) | c: PASSIVE
+14.4 | d | TC | has passed the exam with at least 60 % of the total possible number of points | c: candidate at the exam; st. 5 gives at most 50 points in all | v: percent_min=60 | r: čl. 14 st. 5
+14.5 | d | exam (ispit) | the oral part is marked with at most 40 points, each area with at most 10 | v: points_max=40, points_max_per_area=10 | q: Ispit iz usmenog...po 10 bodova)
+14.5 | d | exam (ispit) | the professional interview is marked with at most 10 points | v: points_max=10 | q: stručni razgovor boduje s maksimalno 10 bodova
+14.6 | o | TC | give notice of being prevented from taking the exam | c: prevented for justified reasons; the text does not say whom to inform nor by when
+14.7 | p | TC | take the exam in the next examination period | c: candidate of st. 6 | r: čl. 14 st. 6
+15.1 | o | MIN | issue a certificate of the completed Programme of basic training of mentors at business entities, on the form annexed to this Rulebook | c: the candidate has passed the exam
+15.2 | p | MIN | issue the certificate on the basis of the delivered records of attendance, the results of the final task and the report on the training | c: another legal or natural person carried out the training with the Ministry's consent
+16.1 | o | TO | keep records of the training with: the list of trainees, the business entities they come from, attendance, the daily schedule, the training providers, the materials used, the results of the final task, the evaluation of the training and the certificates issued | c: PASSIVE
+16.2 | o | TO | deliver to the Ministry a report on the training with the number of trainees, the manner of the training, the results, a review of the evaluation, the challenges noticed and recommendations for the next cycles | c: after the end of the training
+16.3 | o | MIN | keep the records of the certificates issued
+17.1 | o | trainee mentor (polaznik obuke) and training provider (izvođač obuke) | evaluate the training | c: after the end of the training
+17.2 | o | trainee mentor (polaznik obuke) and training provider (izvođač obuke) | cover in the evaluation at least the relevance of the content, the applicability of the knowledge and skills, the quality of the training, the usefulness of the materials, the organisation and proposals for improvement
+17.3 | o | TO | use the results of the evaluation to improve the Programme, the teaching materials, the methods and the organisation of the next trainings | c: PASSIVE
+17.4 | p | MIN | monitor and professionally supervise the training, including examining documentation, attending a part of the training and giving recommendations for improvement
+18.1 | p | MIN | deny or revoke the consent for carrying out the Programme | c: finds that the legal or natural person does not carry out the training in accordance with this Rulebook, the Programme, the consent or the Ministry's instructions
+18.2 | p | MIN | ask for a statement and the removal of the irregularities found in an appropriate time | c: before the decision of st. 1; except where the irregularities directly endanger legality, the quality of the training or the rights and safety of trainees | r: čl. 18 st. 1
+19 | d | RB | the provisions of LSV apply to questions this Rulebook does not regulate | r: LSV
+20 | d | RB | enters into force on the day of its adoption and is to be published in Narodne novine Županije Zapadnohercegovačke | c: adopted on 9. 6. 2026, published in 15/26 on 1. 7. 2026 (meta.json) | v: applies_from=2026-06-09

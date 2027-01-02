@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3505 · Norms of four Zapadnohercegovački kanton rulebooks (professional teams 15/24, advisory councils 25/25, practical teaching 12/26, mentors 15/26): 54, 76, 144 and 65 norms, every paragraph and item read; search filed as MH-3845
 - 2027-01-02 · MH-3503 · Extracted 442 norms from seven Zapadnohercegovački kanton rulebooks (school staff workload, secretaries and auxiliary staff, school registers, compulsory textbooks; 116 articles, every paragraph and item read); leads in documentation/leads/mh-3503-zzh-school-staff.md; filed the candidate search
 - 2027-01-02 · MH-3490 · Searched the Bosansko-podrinjski kanton standards for secondary (10/23) and higher education (13/26): nine candidates, BIH-4571 to BIH-4579; certify MH-3834, MH-3835
 - 2027-01-02 · MH-3511 · Kanton 10: ingested the working-time criteria of primary schools (9/22 with 10/24 applied), the programme of extended stay (9/22), the minister's instruction on hiring in schools (2. 12. 2026) and the Assembly's conclusion 01-02-63/26 it answers: 4 acts, 34 entries, 1 lint entry. No amendment in 3/25. Norms: MH-3848.

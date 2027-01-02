@@ -129,7 +129,7 @@ Amendment regression: MH-3024 (done, no candidate). Rest of the searches: MH-302
 | `canton-zapadnohercegovacki/zakon-o-ustanovama` | 7/98, 21/12, 2/21 | 196 | 2 / 0 / 2 | `gap`, `amendment_regression` |
 | `canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju` | 10/09 | 796 | 7 / 0 / 1 | `joint_compliance` |
 
-Amendment regression: MH-3024 (done, BIH-4283; rejected in MH-3499). Rest of the searches: MH-3026. Law on research 7/98 and its rulebooks: ingested by MH-3186; norms: MH-3496 (done: 132, 51 and 65 norms; search MH-3644). Bylaws: MH-3187, MH-3188 (done: 3 acts; norms MH-3497), MH-3498 (done: 8 acts; norms MH-3652 to 3654, rest MH-3655), MH-3189 (norms MH-3503 to MH-3505). The acts of 2024 the school laws lacked (13/24, 17/24) are applied: MH-3499 (done; changed provisions searched again).
+Amendment regression: MH-3024 (done, BIH-4283; rejected in MH-3499). Rest of the searches: MH-3026. Law on research 7/98 and its rulebooks: ingested by MH-3186; norms: MH-3496 (done: 132, 51 and 65 norms; search MH-3644). Bylaws: MH-3187, MH-3188 (done: 3 acts; norms MH-3497), MH-3498 (done: 8 acts; norms MH-3652 to 3654, rest MH-3655), MH-3189 (norms MH-3503, MH-3504, MH-3505 (done: 54, 76, 144 and 65 norms; search MH-3845)). The acts of 2024 the school laws lacked (13/24, 17/24) are applied: MH-3499 (done; changed provisions searched again).
 
 ### Kanton Sarajevo
 

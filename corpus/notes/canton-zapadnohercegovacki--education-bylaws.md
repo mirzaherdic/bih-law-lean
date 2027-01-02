@@ -48,6 +48,20 @@ Acts: `canton-zapadnohercegovacki/pravilnik-o-polaganju-predmetnih-i-razrednih-i
 - Pupils with difficulties (21/26): time limits in čl. 10, 12 and 17; čl. 12 st. (4) runs to the end of the school year in which the pupil turns 21, law 20/17 čl. 53 st. (1) 'do 21. godine života';
   čl. 17 st. (10) to (13): 15 days, 45 days before the school year, 8 days, 30 days.
 
+## Rulebooks on professional teams, advisory councils, practical teaching and mentors: leads from the extraction (MH-3505)
+
+Noticed while reading 15/24, 25/25, 12/26 and 15/26 with the laws; each stands as a condition on its norm. Leads for the search, not findings:
+
+- Professional teams (15/24): čl. 3 st. (4) makes up the cantonal team of the presidents of the schools' teams, laws 20/17 čl. 95a and 104a st. (1) of the teachers of all schools, or of professional
+  associates, whom the rulebook leaves out. Čl. 4 st. (1) calls the teams advisory, the textbook law (3/09) čl. 25 st. (1) makes their recommendation binding.
+- Advisory council (25/25): čl. 12 l) has the council appoint its president, čl. 9 st. (1) the members elect the president; čl. 12 s) sends the report to the founder and the Ministry, čl. 19 to the school board and the Ministry.
+  Law 2/25 čl. 16 st. (9) leaves the term of office to the school's founding decision. Čl. 9 st. (5) is 'bez naknade', law st. (8) allows travel costs.
+- Practical teaching (12/26): the pupil's pay in čl. 14 st. (2) repeats law čl. 31 st. (2). Insurance: čl. 14 st. (4), (5) has the school register the pupil and pay, law čl. 31 st. (5) the Ministry.
+  Notice by the business entity: 15 days in čl. 8 st. (6), eight in čl. 21 st. (1). Čl. 16 st. (2) exempts a master craftsman from the training law čl. 27 st. (2) asks of every mentor. Mentor: čl. 2 c) also a
+  self-employed person, čl. 16 st. (1) only an employee (the law has the same two texts, čl. 3 and 27). Čl. 17 st. (4) joins unpaid taxes and criminal proceedings by 'i', čl. 18 st. (6) by 'ili'.
+  Čl. 9 st. (2) exempts the final grades from the longer teaching year, law čl. 3 k) does not. Čl. 1 st. (2) and čl. 8 st. (8) say the same.
+- Mentors (15/26): čl. 4 st. (2) asks for three years of work experience, which law čl. 27 does not. Čl. 13 describes a final task, čl. 14 only an exam; no provision says how the final task is marked, though čl. 15 st. (2) and 16 st. (1) use its results.
+
 ## Preschool pedagogical standards (MH-3502)
 
 Act: `canton-zapadnohercegovacki/pravilnik-o-pedagoskim-standardima-predskolskog-odgoja-i-naobrazbe` (8/07).

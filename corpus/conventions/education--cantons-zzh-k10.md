@@ -175,6 +175,12 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   'Područje' is area, 'polje' field, 'grana' branch. Register: `research organisation (znanstvena organizacija)`, `applicant for entry in the Register (…)`, `expert commission (stručno
   povjerenstvo)`, `person keeping the Register (čl. 10)`. Classification: one `definition` norm per area (čl. 2) and per field (čl. 3, area N is `st. N`), the branches as
   printed in `action`, `count_branches`. Fines in DEM: `fine_min_dm` / `fine_max_dm`.
+- The Zapadnohercegovački kanton rulebooks on professional teams, advisory councils, practical teaching and mentors (MH-3505: 15/24, 25/25, 12/26, 15/26; text in
+  `scripts/corpus/zzh_practical_teaching_norms.txt`) use the MH-211 and MH-794 addressees and the textbook law's `cantonal professional teams of teachers (Županijski stručni
+  aktivi učitelja i nastavnika)` with `(…; head; voditelj)` and `(…; member; predstavnik)`; `municipal/city advisory council (…)` with `; president; predsjednik)` and `; member;
+  član)`; `trainee mentor (polaznik obuke)`, `training provider (izvođač obuke)`, `training organiser (organizator obuke)`. A ground for termination, a case of dismissal and a condition
+  for practical training are one norm per item. Where a rulebook departs from the law it implements, a condition says what the law has and `refs` name its article. Item lj) has no `tač.`
+  form: "(item lj) …" on the article. Value keys: `fraction_above`, `hours`, `hours_total`, `count_modules`, `qualification_degree_min` (a Roman numeral), `points_max_per_area`, `interval_years`.
 - The preschool pedagogical standards of Zapadnohercegovački kanton (MH-3502: 8/07; text in `scripts/corpus/zzh_preschool_standards_norms.txt`) follow the SBK preschool standards (MH-3506), whose text is nearly the same:
   one `obligation` per row of group sizes and staff. Lists of means without a verb (čl. 4) are one `definition` per list with a `covered` record; those under 'trebaju imati' one `obligation` per row. A 40-hour week is
   one norm for the fixed hours, one for the schedule of the rest (every task in `action`) and one for the total. Addressees: `nursery (jaslice)`, `kindergarten (vrtić)`, `playroom (igraonica)`, `preschool institution (director as employer; poslodavac)`, `carer

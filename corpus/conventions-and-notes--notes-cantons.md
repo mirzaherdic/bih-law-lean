@@ -197,6 +197,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Rulebooks on school workload, registers, textbooks, adult, higher and vocational education (MH-3189) | `notes/canton-zapadnohercegovacki--education-bylaws.md` |
 | Rulebooks on school workload, registers and textbooks: how they were read (MH-3503) | `notes/canton-zapadnohercegovacki--education-bylaws.md` |
 | Rulebooks on exams, staff qualifications, gifted pupils and pupils with difficulties (MH-3498) | `notes/canton-zapadnohercegovacki--education-bylaws.md` |
+| Rulebooks on professional teams, advisory councils, practical teaching and mentors: leads from the extraction (MH-3505) | `notes/canton-zapadnohercegovacki--education-bylaws.md` |
 | Preschool pedagogical standards (MH-3502) | `notes/canton-zapadnohercegovacki--education-bylaws.md` |
 | Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji sa djecom (MH-3307) | `notes/canton-zapadnohercegovacki--social-protection.md` |
 | Families with children; supplementary rights of veterans (MH-3308) | `notes/canton-zapadnohercegovacki--social-protection.md` |
