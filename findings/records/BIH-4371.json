@@ -37,6 +37,15 @@
       "rank": "law",
       "act": "Zakon o zabrani diskriminacije",
       "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "article": "čl. 2 st. 2",
+      "quote": "Zabrana diskriminacije primjenjuje se na sve javne organe"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
       "article": "čl. 6 tač. c",
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
       "quote": "socijalne zaštite, uključujući socijalno osiguranje, socijalne naknade, socijalnu pomoć"
@@ -51,8 +60,26 @@
       "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
     }
   ],
-  "explanation": "Who: a man and a woman, both 62, healthy, without income or relatives who can help, who ask the same centre for the permanent allowance. The woman counts as unable to work by her age, the man does not, and no other point of čl. 27 covers him. The shape of the certified BIH-2707. The federal law 36/99 čl. 23 item 2 has one age, 65, for both, so the difference is the canton's own; the same ages stand in SBK čl. 19 and federal čl. 16 for 'staro lice'. Open terms decide it, as there: whether the difference has an objective and reasonable justification (čl. 5), for example an earlier pension age for women, and whether it is a temporary special measure. The state law on gender equality (čl. 2, 16) has the same rule and the same justification clause and adds no separate pair. Priority: the state law is of the higher order; that does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "explanation": "Who: a man and a woman, both 62, healthy, without income or relatives who can help, who ask the same centre for the permanent allowance. The woman counts as unable to work by her age, the man does not, and no other point of čl. 27 covers him. The shape of the certified BIH-2707. The federal law 36/99 čl. 23 item 2 has one age, 65, for both, so the difference is the canton's own; the same ages stand in SBK čl. 19 and federal čl. 16 for 'staro lice'. Open terms decide it, as there: whether the difference has an objective and reasonable justification (čl. 5), for example an earlier pension age for women, and whether it is a temporary special measure. The state law on gender equality (čl. 2, 16) has the same rule and the same justification clause and adds no separate pair. Priority: the state law is of the higher order; that does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Proved once in MH-3777 (Bih4371.conflict : GenuineConflict), only if a court finds the difference neither justified nor proportionate under čl. 5 of the state law (open terms), like BIH-2707. The clash is limited to the ages 60 to 64 without another point of čl. 27 (no_collision_outside_band); with one age for both, as in the federal law, nothing collides (no_collision_with_one_age). Duty, not only a right: the allowance is given 'pod sljedećim uvjetima' (čl. 26), lasts while the conditions last (čl. 170), and the centre decides 'na osnovu zakona i drugih propisa' (Zakon o upravnom postupku čl. 4 st. 1, applied by čl. 11), so it must refuse the man. This is an inference: if the article ordered no refusal, granting both would honour both laws (no_collision_if_only_a_right). Left out of the situation: pregnancy and childbirth (čl. 27 tač. 3). Exceptions the same for both sexes: convictions (čl. 8), another form of social protection (čl. 26 st. 3), property (čl. 173). The cantonal law has no clause giving way to another law; čl. 24 st. 1 of the state law puts it first only in proceedings under that law.",
   "status": "candidate",
   "found_in": "MH-3290",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4371",
+    "theorem": "BihLaw.Findings.Bih4371.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "the law gives no measure of what is objective and reasonable"
+    },
+    {
+      "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "a weighing of means and aim for the measures of the list"
+    }
+  ]
 }

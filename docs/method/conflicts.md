@@ -203,6 +203,8 @@ Decided in MH-2460 on the labour laws of two cantons:
   norm's `scope`, and ask only whether one of them replaces the need the federal law itself names. An inference: prove as a control that nothing collides if any condition may be added; the finding stays a `candidate`.
 - **A cantonal social protection law against a federal right** (MH-3746): a cantonal condition on a right whose conditions the federal law fixes itself collides (BIH-4329, as BIH-2125), unless the canton's payment is a further right of its own. Where the
   federal law gives the right 'u skladu sa posebnim zakonom' (Zakon o radu čl. 68; BIH-3996, 4331, 4332), whether that law may leave a worker with nothing, and whether another payer may owe it, is open: prove each as a control. Each proved once.
+  So is whether the cantonal law is a 'drugi zakon' of its čl. 1, and, where the canton's article names only one group ('žena-majka', the time of the leave), whether its silence on the others refuses them or leaves a right
+  not carried out (MH-3777, BIH-4376, 4377, proved once): two more controls.
 - **A cantonal list of rights that leaves one out** (BIH-4334, rejected) refuses nothing where it has no 'samo' and the canton's law has the rights carried out under the federal law too. An inference: prove the closed list as a control.
 
 - **A condition that may belong to one place or to two** ('prebivalište odnosno boravište u posljednjih šest mjeseci', TK; MH-3751, BIH-4383, rejected): read the amending law that wrote the words. What it put in as one group

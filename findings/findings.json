@@ -237169,6 +237169,15 @@
         "rank": "law",
         "act": "Zakon o zabrani diskriminacije",
         "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 2",
+        "quote": "Zabrana diskriminacije primjenjuje se na sve javne organe"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
         "article": "čl. 6 tač. c",
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
         "quote": "socijalne zaštite, uključujući socijalno osiguranje, socijalne naknade, socijalnu pomoć"
@@ -237183,10 +237192,28 @@
         "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
       }
     ],
-    "explanation": "Who: a man and a woman, both 62, healthy, without income or relatives who can help, who ask the same centre for the permanent allowance. The woman counts as unable to work by her age, the man does not, and no other point of čl. 27 covers him. The shape of the certified BIH-2707. The federal law 36/99 čl. 23 item 2 has one age, 65, for both, so the difference is the canton's own; the same ages stand in SBK čl. 19 and federal čl. 16 for 'staro lice'. Open terms decide it, as there: whether the difference has an objective and reasonable justification (čl. 5), for example an earlier pension age for women, and whether it is a temporary special measure. The state law on gender equality (čl. 2, 16) has the same rule and the same justification clause and adds no separate pair. Priority: the state law is of the higher order; that does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+    "explanation": "Who: a man and a woman, both 62, healthy, without income or relatives who can help, who ask the same centre for the permanent allowance. The woman counts as unable to work by her age, the man does not, and no other point of čl. 27 covers him. The shape of the certified BIH-2707. The federal law 36/99 čl. 23 item 2 has one age, 65, for both, so the difference is the canton's own; the same ages stand in SBK čl. 19 and federal čl. 16 for 'staro lice'. Open terms decide it, as there: whether the difference has an objective and reasonable justification (čl. 5), for example an earlier pension age for women, and whether it is a temporary special measure. The state law on gender equality (čl. 2, 16) has the same rule and the same justification clause and adds no separate pair. Priority: the state law is of the higher order; that does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Proved once in MH-3777 (Bih4371.conflict : GenuineConflict), only if a court finds the difference neither justified nor proportionate under čl. 5 of the state law (open terms), like BIH-2707. The clash is limited to the ages 60 to 64 without another point of čl. 27 (no_collision_outside_band); with one age for both, as in the federal law, nothing collides (no_collision_with_one_age). Duty, not only a right: the allowance is given 'pod sljedećim uvjetima' (čl. 26), lasts while the conditions last (čl. 170), and the centre decides 'na osnovu zakona i drugih propisa' (Zakon o upravnom postupku čl. 4 st. 1, applied by čl. 11), so it must refuse the man. This is an inference: if the article ordered no refusal, granting both would honour both laws (no_collision_if_only_a_right). Left out of the situation: pregnancy and childbirth (čl. 27 tač. 3). Exceptions the same for both sexes: convictions (čl. 8), another form of social protection (čl. 26 st. 3), property (čl. 173). The cantonal law has no clause giving way to another law; čl. 24 st. 1 of the state law puts it first only in proceedings under that law.",
     "status": "candidate",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4371",
+      "theorem": "BihLaw.Findings.Bih4371.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the law gives no measure of what is objective and reasonable"
+      },
+      {
+        "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "a weighing of means and aim for the measures of the list"
+      }
+    ]
   },
   {
     "id": "BIH-4372",
@@ -237218,6 +237245,15 @@
         "rank": "law",
         "act": "Zakon o zabrani diskriminacije",
         "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 2",
+        "quote": "Zabrana diskriminacije primjenjuje se na sve javne organe"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
         "article": "čl. 6 tač. c",
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
         "quote": "socijalne zaštite, uključujući socijalno osiguranje, socijalne naknade, socijalnu pomoć"
@@ -237232,10 +237268,28 @@
         "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
       }
     ],
-    "explanation": "Who: the centre deciding on two surviving spouses of killed civilians, both 57, able to earn, without children who have the benefit, who differ only by sex. The widow has the benefit, the widower not. The same case as the certified BIH-2707 on veterans' widowers, with the same open terms of čl. 5 (objective and reasonable justification, proportion). The federal law 60/23 čl. 34 a) keeps a ten-year difference too, at 50 and 60, which speaks for a wider scheme. The other way out, inability to earn, is the same for both sexes. Separate from the candidate on the ages themselves (55/65 against 50/60). Priority: the state law is of the higher order; that does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+    "explanation": "Who: the centre deciding on two surviving spouses of killed civilians, both 57, able to earn, without children who have the benefit, who differ only by sex. The widow has the benefit, the widower not. The same case as the certified BIH-2707 on veterans' widowers, with the same open terms of čl. 5 (objective and reasonable justification, proportion). The federal law 60/23 čl. 34 a) keeps a ten-year difference too, at 50 and 60, which speaks for a wider scheme. The other way out, inability to earn, is the same for both sexes. Separate from the candidate on the ages themselves (55/65 against 50/60). Priority: the state law is of the higher order; that does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Proved once in MH-3777 (Bih4372.conflict : GenuineConflict), only if a court finds the difference neither justified nor proportionate under čl. 5 of the state law (open terms), like BIH-2707. The clash is limited to the ages 55 to 64 without a ground that is the same for both sexes: inability to earn, a child who has the right (čl. 112 st. 3), the spouse of an invalid who had the care supplement (st. 4) (no_collision_outside_band). Duty, not only a right: the benefit is given 'uz uvjete propisane ovim zakonom' (čl. 111), and the centre (čl. 130) decides 'na osnovu zakona i drugih propisa' (Zakon o upravnom postupku čl. 4 st. 1, applied by čl. 11), so it must refuse the widower. This is an inference: if the article ordered no refusal, granting both would honour both laws (no_collision_if_only_a_right). Item a) of čl. 5 names civilian victims of war among the groups that special measures may favour, but the widower is of that group as much as the widow. The cantonal law has no clause giving way to another law; čl. 24 st. 1 of the state law puts it first only in proceedings under that law.",
     "status": "candidate",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4372",
+      "theorem": "BihLaw.Findings.Bih4372.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the law gives no measure of what is objective and reasonable"
+      },
+      {
+        "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "a weighing of means and aim for the measures of the list"
+      }
+    ]
   },
   {
     "id": "BIH-4373",
@@ -237387,12 +237441,25 @@
         "article": "čl. 68 st. 1",
         "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
         "quote": "Za vrijeme korištenja porođajnog odsustva, radnik ima pravo na naknadu plaće, u skladu sa posebnim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+        "article": "čl. 1",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+        "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drugačije određeno"
       }
     ],
-    "explanation": "Who: an employed father who takes over the leave on the 43rd day by agreement with the mother, or because she died (čl. 62 st. 5). The labour law gives the worker who uses the leave, father or mother, a right to compensation under a special law. In this canton that law is the social protection law, and every paragraph of its čl. 150 speaks of the woman, mother or 'porodilja'; the request is due 40 days after the birth, before the father's right can begin. The centre must refuse him. Adopters are left out too (čl. 70). Doubts: (1) 'u skladu sa posebnim zakonom' leaves the amount and conditions to the special law, and one may say also the persons; against that, čl. 68 itself names the worker as the holder of the right. (2) The federal law 52/22 čl. 46 kept cantonal compensation alive only as 'naknada plate porodilji' and for at most three years; no law replacing it is in the corpus. The state law on discrimination (čl. 2, 6) points the same way. Priority: labour and social policy are shared competences; the federal law is of the higher order, which does not settle a pair across legal orders. Text: st. 1 is read in a later amending law, so the missing 2/06 does not touch it; st. 7 no later law replaced, and 2/06 may have changed it.",
+    "explanation": "Who: an employed father who takes over the leave on the 43rd day by agreement with the mother, or because she died (čl. 62 st. 5). The labour law gives the worker who uses the leave, father or mother, a right to compensation under a special law. In this canton that law is the social protection law, and every paragraph of its čl. 150 speaks of the woman, mother or 'porodilja'; the request is due 40 days after the birth, before the father's right can begin. The centre must refuse him. Adopters are left out too (čl. 70). Doubts: (1) 'u skladu sa posebnim zakonom' leaves the amount and conditions to the special law, and one may say also the persons; against that, čl. 68 itself names the worker as the holder of the right. (2) The federal law 52/22 čl. 46 kept cantonal compensation alive only as 'naknada plate porodilji' and for at most three years; no law replacing it is in the corpus. The state law on discrimination (čl. 2, 6) points the same way. Priority: labour and social policy are shared competences; the federal law is of the higher order, which does not settle a pair across legal orders. Text: st. 1 is read in a later amending law, so the missing 2/06 does not touch it; st. 7 no later law replaced, and 2/06 may have changed it. Proved once in MH-3777 (Bih4376.conflict : GenuineConflict), with a second case, the father whose wife died (conflict_widower), on readings no words decide. (a) 'U skladu sa posebnim zakonom' leaves amount, payer and procedure to the special law, not whether a worker on the leave has the compensation (no_collision_if_law_may_limit), as in BIH-3996 and BIH-4331. (b) The compensation is the one the canton pays (no_collision_if_other_payer). (c) The silence on fathers is a refusal: the centre decides 'na osnovu zakona i drugih propisa' (Zakon o upravnom postupku čl. 4 st. 1, applied by čl. 11), and the budget pays what is in accordance with this law (čl. 162 st. 1). Čl. 150 has no 'samo'; if it only gave mothers a right, the father's right would be one not carried out, no conflict (no_collision_if_silent). BIH-4331, its twin in Zeničko-dobojski kanton, lacks this doubt, since that canton lists its fathers. (d) Priority within the labour law: if the cantonal social protection law is a 'drugi zakon' of labour law čl. 1, it prevails and the pair is settled (settled_if_other_law). Read here as not: čl. 68 has a reference of its own for the compensation, and the law names 'propis kantona' where it gives way to a canton (čl. 63 st. 1); BIH-1320 decided this for a cantonal general labour law only and left special laws open (see BIH-2495).",
     "status": "candidate",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4376",
+      "theorem": "BihLaw.Findings.Bih4376.conflict"
+    }
   },
   {
     "id": "BIH-4377",
@@ -237436,12 +237503,25 @@
         "article": "čl. 68 st. 3",
         "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
         "quote": "Za vrijeme rada sa polovinom punog radnog vremena iz čl. 63. i 64. ovog zakona, radnik ima za polovinu punog radnog vremena za koje ne radi, pravo na naknadu plaće, u skladu sa posebnim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+        "article": "čl. 1",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+        "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drugačije određeno"
       }
     ],
-    "explanation": "Who: a mother of twins who returns after the year of leave and works half time in months 13 to 24. The labour law gives her compensation for the other half; the cantonal law, the special law here, pays for at most 12 months and, for short time, 'u trajanju od jedne godine'. The same for a third child, and until the age of three for a child who needs more care (čl. 64). The analogue for Kanton Sarajevo is BIH-3996. Doubts: (1) the special law may set the length; but čl. 68 st. 3 ties the right to the whole time of half-time work. (2) The year of st. 5 may be read as running from the start of half-time work; st. 1 then still ends the payment after 12 months. (3) The transitional federal rule 52/22 čl. 46, as in the candidate on fathers. Priority: the federal law is of the higher order, which does not settle a pair across legal orders. Text: st. 1 is read in a later amending law; st. 5 no later law replaced, and 2/06, not found, may have changed it.",
+    "explanation": "Who: a mother of twins who returns after the year of leave and works half time in months 13 to 24. The labour law gives her compensation for the other half; the cantonal law, the special law here, pays for at most 12 months and, for short time, 'u trajanju od jedne godine'. The same for a third child, and until the age of three for a child who needs more care (čl. 64). The analogue for Kanton Sarajevo is BIH-3996. Doubts: (1) the special law may set the length; but čl. 68 st. 3 ties the right to the whole time of half-time work. (2) The year of st. 5 may be read as running from the start of half-time work; st. 1 then still ends the payment after 12 months. (3) The transitional federal rule 52/22 čl. 46, as in the candidate on fathers. Priority: the federal law is of the higher order, which does not settle a pair across legal orders. Text: st. 1 is read in a later amending law; st. 5 no later law replaced, and 2/06, not found, may have changed it. Proved once in MH-3777 (Bih4377.conflict : GenuineConflict), with the child up to three who needs more care (čl. 64) as a second case (conflict_more_care), on readings of which several are left open by the words. (a) 'U skladu sa posebnim zakonom' leaves amount, payer and procedure to the special law, not for how long (no_collision_if_law_may_limit). (b) The compensation is the one the canton pays (no_collision_if_other_payer); the canton's own civil servants and employees have full pay for this half time from their employer (Zakon o platama i naknadama u organima vlasti čl. 30 st. 3) and police officers too (their pay law čl. 15 st. 3), so the witness works for a private company. (c) The twelve months of st. 1 end every compensation of čl. 150. St. 5 speaks of half time 'u vrijeme porodiljskoga bolovanja', so the article may deal with the year of the leave alone; then the canton has no rule for the second year, a right not carried out, no conflict (no_collision_if_leave_only). (d) If the year of st. 5 ran from the start of half-time work, the conflict would shrink to the last days before the second birthday where the leave began before the birth (conflict_if_new_year), and vanish for twins where it began with the birth (no_collision_if_new_year_from_birth). (e) Priority within the labour law: if the cantonal social protection law is a 'drugi zakon' of labour law čl. 1, it prevails and the pair is settled (settled_if_other_law). Read here as not: čl. 68 has a reference of its own for the compensation, and the law names 'propis kantona' where it gives way to a canton (čl. 63 st. 1); BIH-1320 decided this for a cantonal general labour law only and left special laws open (see BIH-2495).",
     "status": "candidate",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4377",
+      "theorem": "BihLaw.Findings.Bih4377.conflict"
+    }
   },
   {
     "id": "BIH-4378",

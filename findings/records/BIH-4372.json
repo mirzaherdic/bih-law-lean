@@ -28,6 +28,15 @@
       "rank": "law",
       "act": "Zakon o zabrani diskriminacije",
       "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "article": "čl. 2 st. 2",
+      "quote": "Zabrana diskriminacije primjenjuje se na sve javne organe"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
       "article": "čl. 6 tač. c",
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
       "quote": "socijalne zaštite, uključujući socijalno osiguranje, socijalne naknade, socijalnu pomoć"
@@ -42,8 +51,26 @@
       "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
     }
   ],
-  "explanation": "Who: the centre deciding on two surviving spouses of killed civilians, both 57, able to earn, without children who have the benefit, who differ only by sex. The widow has the benefit, the widower not. The same case as the certified BIH-2707 on veterans' widowers, with the same open terms of čl. 5 (objective and reasonable justification, proportion). The federal law 60/23 čl. 34 a) keeps a ten-year difference too, at 50 and 60, which speaks for a wider scheme. The other way out, inability to earn, is the same for both sexes. Separate from the candidate on the ages themselves (55/65 against 50/60). Priority: the state law is of the higher order; that does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "explanation": "Who: the centre deciding on two surviving spouses of killed civilians, both 57, able to earn, without children who have the benefit, who differ only by sex. The widow has the benefit, the widower not. The same case as the certified BIH-2707 on veterans' widowers, with the same open terms of čl. 5 (objective and reasonable justification, proportion). The federal law 60/23 čl. 34 a) keeps a ten-year difference too, at 50 and 60, which speaks for a wider scheme. The other way out, inability to earn, is the same for both sexes. Separate from the candidate on the ages themselves (55/65 against 50/60). Priority: the state law is of the higher order; that does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Proved once in MH-3777 (Bih4372.conflict : GenuineConflict), only if a court finds the difference neither justified nor proportionate under čl. 5 of the state law (open terms), like BIH-2707. The clash is limited to the ages 55 to 64 without a ground that is the same for both sexes: inability to earn, a child who has the right (čl. 112 st. 3), the spouse of an invalid who had the care supplement (st. 4) (no_collision_outside_band). Duty, not only a right: the benefit is given 'uz uvjete propisane ovim zakonom' (čl. 111), and the centre (čl. 130) decides 'na osnovu zakona i drugih propisa' (Zakon o upravnom postupku čl. 4 st. 1, applied by čl. 11), so it must refuse the widower. This is an inference: if the article ordered no refusal, granting both would honour both laws (no_collision_if_only_a_right). Item a) of čl. 5 names civilian victims of war among the groups that special measures may favour, but the widower is of that group as much as the widow. The cantonal law has no clause giving way to another law; čl. 24 st. 1 of the state law puts it first only in proceedings under that law.",
   "status": "candidate",
   "found_in": "MH-3290",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4372",
+    "theorem": "BihLaw.Findings.Bih4372.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "the law gives no measure of what is objective and reasonable"
+    },
+    {
+      "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "a weighing of means and aim for the measures of the list"
+    }
+  ]
 }

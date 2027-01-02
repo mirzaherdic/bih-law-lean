@@ -40,10 +40,23 @@
       "article": "čl. 68 st. 1",
       "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
       "quote": "Za vrijeme korištenja porođajnog odsustva, radnik ima pravo na naknadu plaće, u skladu sa posebnim zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drugačije određeno"
     }
   ],
-  "explanation": "Who: an employed father who takes over the leave on the 43rd day by agreement with the mother, or because she died (čl. 62 st. 5). The labour law gives the worker who uses the leave, father or mother, a right to compensation under a special law. In this canton that law is the social protection law, and every paragraph of its čl. 150 speaks of the woman, mother or 'porodilja'; the request is due 40 days after the birth, before the father's right can begin. The centre must refuse him. Adopters are left out too (čl. 70). Doubts: (1) 'u skladu sa posebnim zakonom' leaves the amount and conditions to the special law, and one may say also the persons; against that, čl. 68 itself names the worker as the holder of the right. (2) The federal law 52/22 čl. 46 kept cantonal compensation alive only as 'naknada plate porodilji' and for at most three years; no law replacing it is in the corpus. The state law on discrimination (čl. 2, 6) points the same way. Priority: labour and social policy are shared competences; the federal law is of the higher order, which does not settle a pair across legal orders. Text: st. 1 is read in a later amending law, so the missing 2/06 does not touch it; st. 7 no later law replaced, and 2/06 may have changed it.",
+  "explanation": "Who: an employed father who takes over the leave on the 43rd day by agreement with the mother, or because she died (čl. 62 st. 5). The labour law gives the worker who uses the leave, father or mother, a right to compensation under a special law. In this canton that law is the social protection law, and every paragraph of its čl. 150 speaks of the woman, mother or 'porodilja'; the request is due 40 days after the birth, before the father's right can begin. The centre must refuse him. Adopters are left out too (čl. 70). Doubts: (1) 'u skladu sa posebnim zakonom' leaves the amount and conditions to the special law, and one may say also the persons; against that, čl. 68 itself names the worker as the holder of the right. (2) The federal law 52/22 čl. 46 kept cantonal compensation alive only as 'naknada plate porodilji' and for at most three years; no law replacing it is in the corpus. The state law on discrimination (čl. 2, 6) points the same way. Priority: labour and social policy are shared competences; the federal law is of the higher order, which does not settle a pair across legal orders. Text: st. 1 is read in a later amending law, so the missing 2/06 does not touch it; st. 7 no later law replaced, and 2/06 may have changed it. Proved once in MH-3777 (Bih4376.conflict : GenuineConflict), with a second case, the father whose wife died (conflict_widower), on readings no words decide. (a) 'U skladu sa posebnim zakonom' leaves amount, payer and procedure to the special law, not whether a worker on the leave has the compensation (no_collision_if_law_may_limit), as in BIH-3996 and BIH-4331. (b) The compensation is the one the canton pays (no_collision_if_other_payer). (c) The silence on fathers is a refusal: the centre decides 'na osnovu zakona i drugih propisa' (Zakon o upravnom postupku čl. 4 st. 1, applied by čl. 11), and the budget pays what is in accordance with this law (čl. 162 st. 1). Čl. 150 has no 'samo'; if it only gave mothers a right, the father's right would be one not carried out, no conflict (no_collision_if_silent). BIH-4331, its twin in Zeničko-dobojski kanton, lacks this doubt, since that canton lists its fathers. (d) Priority within the labour law: if the cantonal social protection law is a 'drugi zakon' of labour law čl. 1, it prevails and the pair is settled (settled_if_other_law). Read here as not: čl. 68 has a reference of its own for the compensation, and the law names 'propis kantona' where it gives way to a canton (čl. 63 st. 1); BIH-1320 decided this for a cantonal general labour law only and left special laws open (see BIH-2495).",
   "status": "candidate",
   "found_in": "MH-3290",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4376",
+    "theorem": "BihLaw.Findings.Bih4376.conflict"
+  }
 }
