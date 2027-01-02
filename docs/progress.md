@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2204 · Cross-check of BIH-0603 (Posavski) and BIH-3208 (Unsko-sanski), a firearm against a fleeing vessel: both proved twice; they stay candidates, because the ban on firing only to prevent an escape can be read as a rule for certain cases (conflict) or as a limit on every use (settled), and no words of the acts decide
 - 2027-01-02 · MH-2238 · Certify: BIH-3239, 3241, 3242 and 3243 (Srednjobosanski kanton decree on police allowances against the police pay law) proved once, stay candidates until the cross-check
 - 2027-01-02 · MH-2218 · Cross-check certifies BIH-2410 (Posavina police floor of 70 % against the federal cap of 90 %) and BIH-3236 for the pay coefficients (BPK decree against čl. 107 of the police law); the travel allowance was taken out of BIH-3236 because federal law 45/10 čl. 34 gives its amount to the cantonal government.
 - 2027-01-02 · MH-2132 · Certify BIH-3094 and BIH-3095 (Srednjobosanski kanton, officials' travel and fees of the Kolegij): both proved once, left candidates with the open reading named; the Assembly's rules of procedure ingested (237 articles)
