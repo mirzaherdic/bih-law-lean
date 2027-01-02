@@ -1,5 +1,10 @@
 {
  "issues": {
+  "14/26": {
+   "file": "2026/Sluzbene_novine_TK_BR_14-2026.pdf",
+   "sha256": "a11da2e9c7d267f3098008cb1fc19f6be59a5d243d99ce1965eeab982a30c98d",
+   "date": "2026-10-14"
+  },
   "8/19": {
    "file": "2019/SluzbeneNovineTK%20BR.8-2019.pdf",
    "sha256": "57ae57ff5ac1ff7a94de4dd9af470df4fcf2bb38463ddf983430e6d3508c6e81",
@@ -587,6 +592,14 @@
       15
      ],
      "start": "измјенама и допунама Стандарда"
+    },
+    {
+     "issue": "14/26",
+     "pages": [
+      11,
+      12
+     ],
+     "start": "o izmjenama i dopuni Standarda"
     }
    ],
    "other": [
@@ -635,7 +648,7 @@
     "Фармацеут-ском"
    ],
    "notes": [
-    "No official consolidated text. Base: 8/15, item 474, p. 1127 (Cyrillic), signed 23.6.2015; amendments applied: 4/16 (item 274, p. 332), 12/16 (item 877, p. 1062), 9/17 (item 347, p. 761), 12/22 (item 546, p. 1388, applied from the academic year 2022/23). The amendment 4/16 has one provision and was transcribed from the page's image.",
+    "No official consolidated text. Base: 8/15, item 474, p. 1127 (Cyrillic), signed 23.6.2015; amendments applied: 4/16 (item 274, p. 332), 12/16 (item 877, p. 1062), 9/17 (item 347, p. 761), 12/22 (item 546, p. 1388, applied from the academic year 2022/23), 14/26 (item 981, p. 1596, signed 22.9.2026, applied from the academic year 2026/2027; added in MH-3203, 2027-01-02; its list of amendments omits 12/16). The amendment 4/16 has one provision and was transcribed from the page's image.",
     "Authentic interpretation, 6/19 (item 356, p. 650), of 28.5.2019, in force with the Standards themselves: the exception in čl. 8 st. (2) for laboratories and computer rooms in the first cycle and the integrated study of medicine and pharmacy means that a further group may be formed there once the number of students passes that of st. (1), without reaching the 50% more. It interprets the wording of 9/17; 12/22 later changed st. (1) and (2).",
     "8/15 draws its letters in fonts without a map to characters; they were read by glyph (scripts/corpus/tk_education.py). It prints 'нј' and 'лј' for 'њ' and 'љ' and some Latin letters ('a)', 'примjeњиват', 'wеb'): kept as printed.",
     "Edits that needed a reading: 9/17 čl. 1 adds 'првог циклуса студија' after 'програми' in čl. 6 st. (3), whose text (12/16) has 'studijskom programu': added after its first occurrence; 12/22 čl. 2 quotes 'научно наставни' where čl. 5 prints 'Научно-наставни'; 12/22 čl. 12 announces st. (7) and (8) of čl. 23 but prints the second without '(8)', and čl. 14a (12/22 čl. 6) has no '(1)': kept so. 12/22 čl. 9 deletes st. (5) of čl. 18 and čl. 3 deletes st. (8) and (9) of čl. 6, on consultative teaching."

@@ -1,0 +1,32 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "4/26 čl. 1",
+  "article": "čl. 6",
+  "paragraph": 2,
+  "expect": "(2) Dodatak diplomi sadrži",
+  "text": "(2) Dodatak diplomi sadrži minimalno sljedeće podatke:\na) informacije o identifikaciji vlasnika kvalifikacije: prezime, ime, datum rođenja (dan, mjesec i godina), identifikacijski broj ili šifra vlasnika kvalifikacije za vrijeme studija, sukladno službenim evidencijama visokoškolske ustanove;\nb) informacije o identifikaciji kvalifikacije: naziv kvalifikacije i dodijeljena titula (na izvornom jeziku), glavno područje naobrazbe/polje studija/disciplina, naziv i status visokoškolske ustanove koja dodjeljuje kvalifikaciju (na izvornom jeziku), jezik odnosno jezici na kojima se odvijala nastava;\nc) informacije o razini i trajanju kvalifikacije: razina kvalifikacije (prvi, drugi ili treći ciklus), službeno trajanje studija u godinama i ukupan broj ECTS bodova, uvjeti za pristup;\nd) informacije o završenom programu i postignutim rezultatima: način studiranja, ishodi studijskog programa, detalji studijskog programa, ostvareni pojedinačni krediti i postignuti rezultati (ocjene), sustav ocjenjivanja i tabela raspodjele ocjena, ukupna kvalifikacija (na izvornom jeziku);\ne) informacije o funkciji kvalifikacije: pristup nastavku studiranja i pristup reguliranoj profesiji, ukoliko je primjenjivo;\nf) dodatne informacije: dodatne informacije relevantne za kvalifikaciju i drugi izvori informacija;\ng) ovjera dodatka diplomi: datum, ime i prezime, potpis i funkcija osobe koja ovjerava dodatak diplomi, te službeni pečat ili žig visokoškolske ustanove koja osigurava autentičnost dodatka diplomi;\nh) informacije o visokoj naobrazbi u Bosni i Hercegovini: pristup visokoj naobrazbi, stupanj i kvalifikacije, bodovni sustav i sustav ocjenjivanja."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "4/26 čl. 1",
+  "article": "čl. 6",
+  "after": 2,
+  "text": "(3) Dodatak diplomi se izdaje sukladno Uputi o formi i sadržaju diplome i dodatka diplomi koju izdaju akreditirane visokoškolske ustanove („Službeni glasnik Bosne i Hercegovine“, br. 86/09 i 39/23)(u daljnjem tekstu: Uputa)."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "4/26 čl. 2",
+  "article": "čl. 7",
+  "paragraph": 2,
+  "expect": "(2) Visokoškolske ustanove svojim",
+  "text": "(2) Visokoškolske ustanove svojim općim aktima, sukladno članku 6. ovog pravilnika i Uputi, mogu predvidjeti i druge elemente u sadržaju dodatka diplome."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "4/26 čl. 2",
+  "article": "čl. 7",
+  "after": 2,
+  "text": "(3) Informacije o visokoj naobrazbi u Bosni i Hercegovini iz članka 6. stavak (2) točka h) ovog pravilnika preuzimaju se sa zvanične web stranice Centra za informiranje i priznavanje dokumenata iz oblasti visoke naobrazbe Bosne i Hercegovine."
+ }
+]

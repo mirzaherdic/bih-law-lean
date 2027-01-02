@@ -51971,7 +51971,7 @@ Who: the teachers' council of a primary school of the Posavski kanton and the pu
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **9** · broken internal reference: **269** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **98**
+Total: broken reference to another act: **9** · broken internal reference: **270** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **98**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -52533,6 +52533,12 @@ repeated word: 3
 - LINT-00638 (certain, repeated word) čl. 19: “заједницом заједницом”. 'заједницом заједницом' in čl. 19, the same word twice in a row. Checked: the gazette page of Službene novine Tuzlanskog kantona 12/22 (p. 1413) prints 'локалном заједницом заједницом,' on one line (text layer of the issue on skupstinatk.gov.ba, read in MH-3201). Lean: `BihLaw.Lint.Generated.CantonTuzlanskiPedagoskiStandardiIOpstiNormativiZaOsnovniOdg.lint_00638`
 - LINT-00639 (certain, repeated word) čl. 23: “школе школе”. 'школе школе' in čl. 23 st. 6, the same word twice in a row. Checked: the gazette page of Službene novine Tuzlanskog kantona 12/22 (p. 1414) prints 'редовне основне и средње школе школе,' on one line (text layer of the issue on skupstinatk.gov.ba, read in MH-3201). Lean: `BihLaw.Lint.Generated.CantonTuzlanskiPedagoskiStandardiIOpstiNormativiZaOsnovniOdg.lint_00639`
 - LINT-00640 (certain, repeated word) čl. 40a: “стручне стручне”. 'стручне стручне' in čl. 40a st. 2, the same word twice in a row. Checked: the gazette page of Službene novine Tuzlanskog kantona 11/24 (p. 1542) prints 'Профил и ниво стручне стручне спреме' on one line (text layer of the issue on skupstinatk.gov.ba, read in MH-3201). Lean: `BihLaw.Lint.Generated.CantonTuzlanskiPedagoskiStandardiIOpstiNormativiZaOsnovniOdg.lint_00640`
+
+### corpus/canton-tuzlanski/pravilnik-o-postupku-akreditacije-visokoskolskih-ustanova-i-studijskih-programa
+
+broken internal reference: 1
+
+- LINT-00681 (certain, broken internal reference) čl. 31: “članka 25. stavak (3) ovog pravilnika” → čl. 25 st. 3. canton-tuzlanski/pravilnik-o-postupku-akreditacije-visokoskolskih-ustanova-i-studijskih-programa čl. 25 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.CantonTuzlanskiPravilnikOPostupkuAkreditacijeVisokoskolskihU.lint_00681`
 
 ### corpus/canton-tuzlanski/pravilnik-o-prijevremenom-razrjesenju-i-postupku-utvrdjivanja-odgovornosti-ravnatelja-osnovne-skole
 

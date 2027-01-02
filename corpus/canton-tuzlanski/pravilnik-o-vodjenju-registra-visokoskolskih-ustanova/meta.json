@@ -1,0 +1,28 @@
+{
+  "title": "Pravilnik o vođenju Registra visokoškolskih ustanova u Tuzlanskom kantonu",
+  "jurisdiction": "canton-tuzlanski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Tuzlanskog kantona 11/16, 9/26",
+  "published": {
+    "issue": "11/16",
+    "date": "2016-10-14",
+    "source": "the masthead of the issue, https://skupstinatk.gov.ba/Dokumenti/sl_novine/2016/SluzbeneNovineTK_11_2016.pdf"
+  },
+  "source_urls": [
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2016/SluzbeneNovineTK_11_2016.pdf",
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_9-2026.pdf"
+  ],
+  "fetched_at": "2027-01-02T03:58:47Z",
+  "consolidated": false,
+  "articles": 14,
+  "notes": [
+    "No official consolidated text. Base: 11/16 (Bosnian), item 867, signed 2.9.2016 by the Minister; amendment applied: 9/26 (Serbian, Cyrillic), item 686, signed 26.5.2026, which extends the register to the dislocated departments of institutions seated outside the canton. The annexes (pages of the register) are not transcribed.",
+    "Not applied: 9/26 čl. 9, transitional (entry of the data already held). Readings: 9/26 čl. 7 inserts words before 'odnosno' in čl. 10 st. (1), taken as its first occurrence; the insertions of čl. 4 and 5 are made without adding commas that the amendment does not print.",
+    "11/16 draws its letters in fonts without a map to characters; they were read by glyph (scripts/corpus/tk_education.py).",
+    "Language and script: the gazette prints each act in one of the canton's languages in turn (Serbian in Cyrillic, Bosnian and Croatian in Latin). Article ids are Latin; list letters and misprints stay as printed. An article changed by an act of another edition therefore mixes languages and scripts; inserted text keeps the amendment's wording.",
+    "Amendment check (2027-01-02): the Assembly's chronological registers of 2016 to 2025 and the text of 1/26 to 14/26 were searched in Latin and Cyrillic for acts naming this one; nothing found besides 9/26. 15/26 to 26/26 return 404: not checked.",
+    "Source: the whole issues of Službene novine Tuzlanskog kantona on the Assembly's site (skupstinatk.gov.ba, 'Službene novine TK'): 11/16 of 2016-10-14, SHA-256 0267d6ca5d427b1a13a53c28ab4473fb12513cf3d63946bfeb49d0267e478918; 9/26 of 2026-06-15, SHA-256 0296c06b0440a0458ff97052621d23ae1f579efd750489a385d8c39ec6813cee. Read 2027-01-02. (MH-3203)",
+    "Text as extracted (scripts/corpus/tk_adult_higher_education.py): running headers dropped, the enacting clause and title above the articles, the signature and the forms after it left out. Words divided at a line end, joined: none; line-end hyphens kept as a compound's: dozvole-licence. Lines rejoined where the layout step broke a paragraph: 'kantonu (u daljem tekstu:' / 'Kanton), izdavanje uvjere'; 'Tuzlanskog kantona“ broj:' / '12/00) kao i Pravilnik o '.",
+    "Edits applied: 9/26 čl. 1: set_title čl. 1; 9/26 čl. 1: replace_article čl. 1; 9/26 čl. 2: replace čl. 2; 9/26 čl. 2: replace čl. 4; 9/26 čl. 3: replace_paragraph čl. 3; 9/26 čl. 4: replace čl. 4; 9/26 čl. 4: replace_paragraph čl. 4; 9/26 čl. 4: delete_paragraph čl. 4; 9/26 čl. 5: replace čl. 5; 9/26 čl. 5: replace čl. 5; 9/26 čl. 6: replace čl. 7; 9/26 čl. 7: replace čl. 9; 9/26 čl. 7: replace čl. 9; 9/26 čl. 7: replace čl. 10; 9/26 čl. 8: replace čl. 10; 9/26 čl. 8: replace čl. 10."
+  ]
+}

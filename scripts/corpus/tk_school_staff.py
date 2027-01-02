@@ -150,13 +150,13 @@ def build(slug: str, act: dict, offline: bool, annexes=None) -> None:
     for article in articles:   # a Cyrillic first division after a Roman numeral without a stop is not read as a title
         if "first_part" in act and "part" not in article:
             article.update({"part": act["first_part"], "paragraphs": article.pop("paragraphs")})
-    for article in articles:   # "starts": unnumbered paragraphs that follow another; "divisions": a title that holds two levels (MH-3401)
+    for article in articles:   # "starts": unnumbered paragraphs that follow another; "divisions": title -> [part, section or null] (MH-3401)
         for start in act.get("starts", []):
             article["paragraphs"] = [part for paragraph in article["paragraphs"] for part in re.split(rf"\n(?={start})", paragraph)]
         if article.get("part") in act.get("divisions", {}):
             part, section = act["divisions"][article["part"]]
             rest = {key: article.pop(key) for key in ("heading", "paragraphs") if key in article}
-            article.update({"part": part, "section": section, **rest})
+            article.update({"part": part, **({"section": section} if section else {}), **rest})
     if check_sequence(articles) or count_articles(articles) != act["expected"]:
         raise SystemExit(f"{slug}: {count_articles(articles)} articles, {check_sequence(articles)}")
     written = re.sub(r"\s", "", json.dumps(articles, ensure_ascii=False).replace("\\n", "").replace('\\"', '"'))

@@ -175,8 +175,7 @@ Main bylaws (issue/page from the registers; the Ministry posts most at `https://
 - **Standards**: preschool, primary, secondary, adult and higher education: **ingested in MH-3201** (section below).
 - **Staff** (all ingested, see the MH-3200 section): employment in schools 17/17 (p. 1453), amended 2022, 2023, 5/24 (p. 834), 2024, 1/25 (p. 119), 17/25 (p. 2170), 11/26; professional exam 15/18 (p. 1463), amended 2020, 2021, 2024; non-teaching staff 16/18 (p. 1595), 2023; breaches of duty in secondary schools 9/14 (p. 375); criteria for directors 2014, amended 15/21 (pp. 2096, 2097), 2022, 9/26; dismissal of directors 2/21 (pp. 483, 485), 9/26; school boards 6/21 (pp. 787, 800), 2021, 2022; assessment of teachers' work, on the Ministry's site.
 - **Pupils**: assessment, primary 16/15 (p. 1783), 2020, 2024; modular 15/13 (p. 1710), 2020, 2024; secondary, on the Ministry's site, amended 5/20 (p. 310), 15/24 (p. 1905); discipline, primary 2023, secondary 4/24 (p. 738); external matura 2/24 (p. 243), 2024; matura 2/24 (p. 250), 2024, 2025; enrolment in secondary schools 6/24 (p. 944), 2024; special needs, primary 7/19 (p. 693), secondary 17/24 (p. 2313); extra and repeat exams 2011, 8/26; practical teaching 4/24 (p. 742); supervision 2012; house rules 16/23 (pp. 2230, 2244); documentation in primary schools, amended to 7/26.
-- **Higher education**: accreditation 2/26 (older 2/22, p. 170); licensing of programmes 9/22 (p. 1116), of institutions 7/14 (p. 275); titles 10/24 (p. 1326); public documents, amended 4/26; register of institutions 2016, 9/26.
-- **Adult education**: conditions and register 14/15 (pp. 1666, 1674), records 7/17 (p. 608), public documents 12/24 (p. 1628), 2025 (two).
+- **Higher education** and **adult education**: **ingested in MH-3203** (section below). The survey's 7/14 for the licensing of institutions was replaced in 2017.
 
 A year alone means that the register's line was read but its issue number was not legible there.
 
@@ -191,7 +190,7 @@ edit lists `scripts/corpus/amendments/canton-tuzlanski-<slug>.json`.
 | Primary schools | 12/22 (572), 15/22 (841), 11/23 (715), 11/24 (690), 5/25 (352), 15/25 (947), 3/26 (282), 10/26 (722) | **Ingested**, 107 edits, with the annex of equipment norms; one unpublished decision not applied |
 | Secondary schools | 12/22 (573), 15/22 (842), 11/23 (716), 9/24 (570), 3/26, 10/26 (723) | **Ingested**, 33 edits |
 | Adult education | 15/15 (749), 1/23 (143) | **Ingested**, 1 edit |
-| Higher education | 8/15 (474), 4/16 (274), 12/16 (877), 9/17 (347), 6/19 (356, authentic interpretation), 12/22 (546) | **Ingested**, 47 edits; the interpretation is in the act's notes |
+| Higher education | 8/15 (474), 4/16 (274), 12/16 (877), 9/17 (347), 6/19 (356, authentic interpretation), 12/22 (546), 14/26 (981) | **Ingested**, 50 edits (14/26, missed here, was applied in MH-3203); the interpretation is in the act's notes |
 
 How the versions were found: the registers of 2015 to 2025 and the text of 1/26 to 14/26 searched for 'standard' and
 'normativ' in both scripts (15/26 to 24/26 return 404), and the lists of corrections in the registers.
@@ -241,3 +240,39 @@ Ministry's list names a breaches rulebook in '2/11'; the registers show only 9/1
 **Found, not ingested** (the school bylaws are filed for ingestion; the publishing law and the public-sector decree are parked): the cooperatives bylaw 15/02 (item 247); publishing law 3/02 (item 53); criteria for the assessment of foreign
 qualifications 2011 (item 534, under čl. 6 of the recognition law); criteria for redundancy in schools 5/19 (pp. 454, 457); criteria for assessing directors of primary
 schools 11/16 (p. 1053); yearly instructions on hiring for tutoring (18/21 to 2026); decree on hiring in the cantonal public sector 4/19.
+
+## Tuzlanski kanton: bylaws on higher and adult education (MH-3203)
+
+Recipe: `scripts/corpus/tk_adult_higher_education.py` (data: `tk_adult_higher_education_acts.json`; edit lists `scripts/corpus/amendments/canton-tuzlanski-<slug>.json`).
+Read on 2027-01-02 from the whole issues on the Assembly's site; URL, date and SHA-256 of each are in the data file and in each `meta.json`.
+
+| Act | Gazette (Službene novine TK; item) | Status |
+|---|---|---|
+| Accreditation of institutions and programmes | 2/26 (251) | **Ingested**, 47 articles; replaces 2/22 |
+| Costs of accreditation (decision) | 9/26 (680) | **Ingested**, 10 articles; replaces 11/22 |
+| Licensing of institutions | 8/17 (329) | **Ingested**, 8 articles; replaces 7/14 |
+| Licensing of study programmes | 9/22 (431) | **Ingested**, 27 articles; replaces 7/17 |
+| Commission that examines the conditions for starting work | 6/17 (245) | **Ingested**, 8 articles; replaces 7/14 |
+| Commission of matičari | 9/17 (378) | **Ingested**, 12 articles; replaces 1/10 |
+| Use of academic titles | 10/24 (624) | **Ingested**, 13 articles; replaces 14/17 and its amendments |
+| Public documents of higher education | 2/18 (208), 7/23 (519, form 1 only), 4/26 (351) | **Ingested**, 4 edits; 14 articles |
+| Declaring public documents void | 2/18 (209) | **Ingested**, 9 articles |
+| Registers of students and of diplomas | 13/17 (542) | **Ingested**, 17 articles; replaces 17/00 and 9/13 |
+| Register of higher education institutions | 11/16 (867), 9/26 (686) | **Ingested**, 16 edits; 14 articles |
+| Register of organisers of adult education | 14/15 (718) | **Ingested**, 16 articles |
+| Conditions for the work of an organiser | 14/15 (719) | **Ingested**, 11 articles |
+| Approval of adult education programmes | 2/17 (133) | **Ingested**, 15 articles |
+| Records on adult education | 7/17 (270) | **Ingested**, 8 articles |
+| Training of adults for urgent labour market needs | 8/17 (328) | **Ingested**, 11 articles |
+| Public documents of adult education | 12/24 (795), 1/25 (155), 15/25 (949) | **Ingested**, 13 edits; 21 articles; replaces 13/17 and 1/23 |
+
+**How the versions were found.** The chronological registers 2007 to 2025 and the text of 1/26 to 14/26 were searched in both scripts for 'visok', 'akadem', 'matičar', 'odrasl' and each act's
+title. 15/26 to 26/26 return 404. The Ministry's site was not used: texts are taken from the gazette only.
+
+**Quirks.** 11/16 and 2/17 have fonts without a character map and are read by glyph. Forms and annexes after a signature (registers' pages, diploma forms, the list of academic titles of 10/24) are
+not transcribed. Transitional duties of an amending act (4/26 čl. 3, 9/26 čl. 9) are named in the notes, not applied.
+
+**Seen, not ingested**: groups of jobs and pay coefficients in public higher education institutions 9/15 (item 517), 12/16, 18/18, 2/19, 6/20, 2/22, 4/23 (filed as MH-3708); the curriculum of basic adult education
+amended 2/18; the students' scholarship and stipend acts.
+
+Extraction of the norms: MH-3705, MH-3706, MH-3707.

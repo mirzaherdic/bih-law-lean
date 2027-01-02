@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00681",
+  "category": "broken_internal_ref",
+  "act": "canton-tuzlanski/pravilnik-o-postupku-akreditacije-visokoskolskih-ustanova-i-studijskih-programa",
+  "article": "čl. 31",
+  "quote": "članka 25. stavak (3) ovog pravilnika",
+  "target": "čl. 25 st. 3",
+  "target_act": "canton-tuzlanski/pravilnik-o-postupku-akreditacije-visokoskolskih-ustanova-i-studijskih-programa",
+  "target_article": "čl. 25",
+  "target_paragraph": 3,
+  "evidence": "canton-tuzlanski/pravilnik-o-postupku-akreditacije-visokoskolskih-ustanova-i-studijskih-programa čl. 25 has 2 paragraph(s) (numbered 1 to 2).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonTuzlanskiPravilnikOPostupkuAkreditacijeVisokoskolskihU.lint_00681",
+  "found_in": "MH-3203"
+ }
+]
