@@ -25,6 +25,14 @@ Decided in MH-3884 (BIH-2541 to 2544, 2606; certified in MH-3979) and MH-3885 (B
 - **An exception of the law that names a reason and not a person** (security of protected persons, čl. 37 st. 3; MH-1904, BIH-2579, proved once): prove the collision also with the exception at its widest, and the cases it then takes away.
 - **Two rates that may meet in one hour** (čl. 36 st. 1): ask of the law only what the sum and the highest rate share, at least each item's own rate.
 
+## Sick pay of officials against the health insurance law; fees for commissions
+
+Decided in MH-2090 on Srednjobosanski kanton (BIH-3010 to 3012, proved once; twins BIH-1520, 1527). All are inferences: say so, and prove the other reading as a control.
+
+- **Look for the canton's rulebook on sick pay** (FBiH 30/97 čl. 47 st. 3). Its maximum may lower what the insured person is due or only say what the fund bears. Take the first in the main theorem and choose a salary whose cantonal share is below the maximum.
+- **A cantonal percentage or time limit is the whole compensation** where the same law, for other staff, says that the body pays a difference beside the fund and here does not.
+- **A monthly maximum on fees for commissions reaches a fee per case** where the article calls it a limit on the fees and lists what is outside it.
+
 ## A collective agreement against a law
 
 An agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1): it stands below the law (`rank` `bylaw`).

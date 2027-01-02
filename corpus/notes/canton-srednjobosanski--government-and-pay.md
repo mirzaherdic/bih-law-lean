@@ -44,7 +44,7 @@ Act: `canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-sredn
 - **Commission fees, čl. 38**: at most 1.5 × the base a month (st. 1); how commissions are set up and the fee is realised goes to a regulation of the Government (the decree 4/26), the exact amount for each commission to an act of the Government or the head (st. 2). St. 2 divides powers; it does not say which text prevails.
 - **The base is not in the law** (čl. 5): the budget execution law sets it each year. For 2026: 500 KM from 1 July, 480 KM before.
 - **Fees paid by persons** (st. 3) are outside the maximum, except the two groups of st. 4, for which it applies again.
-- **Officials' sick pay** (čl. 10) is 70 % after 42 days, to 12 months: BIH-3011, 3012. Civil servants' and employees' rules are elsewhere in the act.
+- **Officials' sick pay** (čl. 10) is 70 % after 42 days, to 12 months: BIH-3011, 3012. Civil servants and employees (čl. 29) get the compensation of the canton's own rules (the health fund's rulebook, `canton-srednjobosanski--health.md`) and the difference to full pay; čl. 10 has no such words.
 - **It is not bound by the FBiH pay law 45/10** in coefficients, percentages and amounts: `fbih--labour-and-civil-service.md`, "What binds cantons".
 - **Norms**: tables of čl. 9, 20 and 21 have one norm for each grade or post. The earlier law (2/12 to 5/24) is not in the corpus.
 - **Compared** with the decree, the decision on the commission for appeals and the FBiH laws: `documentation/leads/mh-2078-sbk-pay-law.md`.

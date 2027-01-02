@@ -22,6 +22,8 @@ commission for appeals 7/26 (`mh-2073-sbk-working-bodies-fees.md`). It also does
 ## The law and the decree against the FBiH laws
 
 - **Officials' sick pay** (law čl. 10 st. 2): 70 % after 42 days against at least 80 % (**BIH-3011**, twin of BIH-1520); at most 12 months against 14 (**BIH-3012**, twin of BIH-1527).
+  MH-2090 read two texts this search had left out: the health fund's rulebook on sick pay (80 %, čl. 5; at most 80 % of twice the average net pay, čl. 6; no limit of 12 months, čl. 8 and 10) and the canton's own health
+  insurance law (čl. 42, 46, 59 repeat the federal rules). No finding against the second: the pay law is later and narrower, and the current text of the insurance law is not established.
 - **Objection to the body that decided, within eight days** (decree čl. 10 st. 8) against the appeal to the Appeals Board within 15 days (FBiH Zakon o namještenicima čl. 16 st. 1; for civil servants ZDS čl. 21 st. 4, taken over by the canton).
   Dropped. The decree gives a 'prigovor' to the issuer and does not exclude the appeal; the federal law gives the 'žalba' to another body. Both can be used, each in its time. BIH-1167 and BIH-1484 were rejected on this same distinction in the canton's
   interior law. The certified pairs BIH-1354 and 1355 are different: there both texts give the same appeal to the same board. Decisions of the Government itself have no appeal (ZUP čl. 222 st. 5).
@@ -54,3 +56,7 @@ commission for appeals 7/26 (`mh-2073-sbk-working-bodies-fees.md`). It also does
 ## Dates
 
 The law governs from 4. 12. 2025, the decree from 19. 3. 2026, the decision from 21. 5. 2026: BIH-3010 has a common period from 21. 5. 2026.
+
+## Certification (MH-2090)
+
+BIH-3010, 3011 and 3012 are each proved once. Čl. 38 st. 1 is read as reaching a fee per case (st. 3 calls its maximum a limit on 'naknade za rad u komisijama'): an inference, with the other readings proved as controls in the module.
