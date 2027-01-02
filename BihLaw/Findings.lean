@@ -5158,6 +5158,8 @@ import BihLaw.Findings.Bih4438
 import BihLaw.Findings.Bih4439
 import BihLaw.Findings.Bih4440
 import BihLaw.Findings.Bih4444
+import BihLaw.Findings.Bih4469
+import BihLaw.Findings.Bih4470
 
 /-!
 # BihLaw.Findings

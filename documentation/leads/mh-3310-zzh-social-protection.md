@@ -70,3 +70,13 @@ All pairs with 60/23 share one doubt: are 'prava utvrđena ovim Zakonom' the fed
 - The cantonal bylaws under the Law (base of čl. 26 and 136, commissions of čl. 24, costs of burial): not in the corpus.
 - 7/25, which amends the rulebook 27/24.
 - The federal law on protection from domestic violence, against čl. 18a st. 2 (part of the costs of a safe house): not in the corpus.
+
+## Certifying (MH-3791)
+
+- **BIH-4469, BIH-4470**: proved once, on the reading of čl. 19 st. 2 taken for BIH-2125 to 2127 and 2132.
+- **BIH-4473**: left open. 36/99 čl. 29 st. 1 steps back where the person has the training 'po nekom drugom osnovu'. The FBiH Zakon o profesionalnoj rehabilitaciji,
+  osposobljavanju i zapošljavanju osoba s invaliditetom (Službene novine FBiH 9/10) is not in the corpus. An unofficial copy was read
+  (https://www.udas.rs.ba/wp-content/uploads/2023/09/zakon-o-profesionalnoj-rehabilitaciji-osposobljavanju-i-uposljavanju-osoba-sa-invaliditetom.pdf): in it čl. 3 and 4 define the person with a
+  disability (an impairment of at least 12 months; item 5: over 21 and without the right elsewhere), čl. 8 gives that person the right, čl. 10 counts retraining in, čl. 16 st. 2 ends retraining at 55.
+  Not checked against the gazette, nor for amendments; a new law was before the Parliament in 2025.
+- The ingest is MH-3969. **The same question** for an adult in BIH-4415 (Kanton 10), and, since čl. 3 names no age, for the children of BIH-2132 and BIH-4328, whose witnesses have no other ground by assumption.
