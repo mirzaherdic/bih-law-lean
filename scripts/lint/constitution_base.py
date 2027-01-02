@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""The text of an act before its amendments, for the forward form of amendment.py: six cantonal constitutions (MH-2878) and the
-FBiH (MH-2835), state, RS and Brčko (MH-2836) criminal codes, criminal procedure, juvenile and execution of sanctions laws:
+"""The text of an act before its amendments, for the forward form of amendment.py: six cantonal constitutions (MH-2878), the
+FBiH (MH-2835), state, RS and Brčko (MH-2836) criminal codes, criminal procedure, juvenile and execution of sanctions laws, and the
+misdemeanour laws of the FBiH, RS and Brčko with three cantonal laws on public order and assembly (MH-2842):
 
   python3 scripts/lint/constitution_base.py k10|bpk|zdk|usk|tk|ks|fbih-kz|fbih-zkp|fbih-zdm|fbih-ziks|state-kz|rs-kz|rs-zkp|rs-zdm|
-                                            rs-ziks|brcko-kz|brcko-zkp OUT_DIR
+                                            rs-ziks|brcko-kz|brcko-zkp|fbih-zop|rs-zop|brcko-zop|k10-zjrm|tk-zjrm|hnk-zjo OUT_DIR
 
 amendment.py ACT_PATH rebuilds the text before by undoing the edits, which these acts do not allow: some edits do not record the
 text they replaced. Their ingest recipes hold the first text anyway, so this runs the recipe up to the point where it applies the
@@ -11,6 +12,8 @@ edits and writes OUT_DIR/base.jsonl (the first text) and OUT_DIR/edits.json, aft
 give corpus/ word for word. It changes nothing in corpus/ but raw/ (not in git), where the recipe keeps the files it fetches. Then:
 
   python3 scripts/lint/amendment.py --base OUT_DIR/base.jsonl --meta corpus/ACT/meta.json --edits OUT_DIR/edits.json --rel ACT
+
+An act path (canton-sarajevo/…) in place of a key takes an act whose edits can all be undone (amend.invert); it needs no recipe.
 
 For the laws it also writes OUT_DIR/<n>-<amending act>/ with base.jsonl, edits.json and meta.json of each amending act alone, on
 the text as it stood when that act came: a shift of paragraphs is found word for word, so it is seen best one amendment at a time.
@@ -50,6 +53,12 @@ LAWS = {
     "rs-ziks": ("criminal_procedure_laws", "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske"),
     "brcko-kz": ("brcko_criminal", "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"),
     "brcko-zkp": ("criminal_procedure_laws", "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine"),
+    "fbih-zop": ("fbih_misdemeanours", "fbih/zakon-o-prekrsajima"),
+    "rs-zop": ("rs_misdemeanours", "rs/zakon-o-prekrsajima-republike-srpske"),
+    "brcko-zop": ("brcko_misdemeanours", "brcko/zakon-o-prekrsajima-brcko-distrikta-bih"),
+    "k10-zjrm": ("cantonal_weapons_order_2", "canton-10/zakon-o-javnom-redu-i-miru"),
+    "tk-zjrm": ("cantonal_weapons_order", "canton-tuzlanski/zakon-o-javnom-redu-i-miru"),
+    "hnk-zjo": ("cantonal_gatherings_2", "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju"),
 }
 BUILD = {   # how the recipe builds the act, where it is not procurement.build_act(recipe.ACT)
     "rs-kz": lambda recipe: recipe.rs_education.build(recipe.ACTS[0], False, False),
@@ -57,6 +66,10 @@ BUILD = {   # how the recipe builds the act, where it is not procurement.build_a
     "rs-ziks": lambda recipe: recipe.build("rs-ziks", False),
     "brcko-kz": lambda recipe: recipe.procurement.build_act(recipe.ACT_CODE, False),
     "brcko-zkp": lambda recipe: recipe.build("brcko-zkp", False),
+    "rs-zop": lambda recipe: recipe.rs_education.build(recipe.ACTS[0], False, False),
+    "k10-zjrm": lambda recipe: recipe.build("ho", False, None),
+    "tk-zjrm": lambda recipe: recipe.build("to", False, False),
+    "hnk-zjo": lambda recipe: recipe.build("no", False, False),
 }
 RECIPES.update(LAWS)
 
@@ -136,21 +149,27 @@ def before_and_edits(key: str) -> tuple[list[dict], list[dict]]:
 
 
 def main() -> int:
-    if len(sys.argv) != 3 or sys.argv[1] not in RECIPES:
+    if len(sys.argv) != 3 or (sys.argv[1] not in RECIPES and not (ROOT / "corpus" / sys.argv[1] / "articles.jsonl").is_file()):
         raise SystemExit(__doc__)
     logging.getLogger("pypdf").setLevel(logging.CRITICAL)      # it warns of every CFF font; only the text is used
     key, out = sys.argv[1], Path(sys.argv[2])
-    base, edits = before_and_edits(key)
+    rel = RECIPES[key][1] if key in RECIPES else key
+    stored = [json.loads(t) for t in (ROOT / "corpus" / rel / "articles.jsonl").read_text(encoding="utf8").splitlines()]
+    if key in RECIPES:
+        base, edits = before_and_edits(key)
+    else:
+        base = copy.deepcopy(stored)
+        edits = json.loads((ROOT / "scripts" / "corpus" / "amendments" / (rel.replace("/", "-") + ".json")).read_text(encoding="utf8"))
+        amend.invert(base, edits)
     after = copy.deepcopy(base)
     amend.apply(after, edits)
-    stored = [json.loads(t) for t in (ROOT / "corpus" / RECIPES[key][1] / "articles.jsonl").read_text(encoding="utf8").splitlines()]
     words = [[(a["article"], a["paragraphs"]) for a in side] for side in (after, stored)]
     if words[0] != words[1]:
         raise SystemExit(f"{key}: the edits applied to the first text do not give corpus/")
     write(out, base, edits)
-    if key in LAWS:
-        write_steps(out, RECIPES[key][1], base, edits)
-    print(f"{RECIPES[key][1]}: {len(base)} entries before, {len(edits)} edits; applied they give corpus/ word for word")
+    if key in LAWS or key == rel:
+        write_steps(out, rel, base, edits)
+    print(f"{rel}: {len(base)} entries before, {len(edits)} edits; applied they give corpus/ word for word")
     return 0
 
 

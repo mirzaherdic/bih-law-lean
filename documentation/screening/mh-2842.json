@@ -1,0 +1,503 @@
+{
+ "issue": "MH-2842",
+ "kind": "sweep",
+ "title": "Misdemeanour laws of the FBiH, RS and Brčko and eight cantonal public order and assembly laws: amendment regression",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-prekrsajima",
+   "fingerprint": "f74a87f3b53a727c244b137208e28d7d61372cbd73c25f7489efd3f6e3ef50f7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-prekrsajima-republike-srpske",
+   "fingerprint": "b3ac629f70613d954d927c54d3da677cf3ccffc6ed9a95af1c7f59f73c57a34f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-prekrsajima-brcko-distrikta-bih",
+   "fingerprint": "6c987642a7ce09c98d4cef8963fd91ae48e189c6f7612741df1a356609f7edf6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "7f509a668eb65bf587b922292d1fe35d50bce6300ae2e24d610b0c52ef96332a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju",
+   "fingerprint": "907782c1fb5d2f687ad1c5fca4364e62ac99896616aee8b4e988f16eb5364e57",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-javnom-okupljanju",
+   "fingerprint": "9091b204d6ca7d34ce0007b7264b738d371f1c3fe0a3349eea86a551fc3190ee",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+   "fingerprint": "dc9da7ef24ba4c62b8955fd678dc286d621a99bc2f2dceba5be254f06ca913d1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-javnom-okupljanju",
+   "fingerprint": "ff6d219804850c9f865b8a33d835721907a5a41345256bd75b87e1cd22d4ef58",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "7dc833e59ac5c8db8e096fb04bd36925aa521dfdb5cbdb126598269f290ae210",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+   "fingerprint": "2c681bbb0cca68d77e9a2b16bf3ad594595f19fe1705e99e208ce3255a494711",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "dd91cdf140911a872d534f6ebc6a5f8e71962c57ec4534694627ef97525baf2f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-prekrsajima",
+     "rs/zakon-o-prekrsajima-republike-srpske",
+     "brcko/zakon-o-prekrsajima-brcko-distrikta-bih",
+     "canton-10/zakon-o-javnom-redu-i-miru",
+     "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju",
+     "canton-sarajevo/zakon-o-javnom-okupljanju",
+     "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+     "canton-tuzlanski/zakon-o-javnom-okupljanju",
+     "canton-tuzlanski/zakon-o-javnom-redu-i-miru",
+     "canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+     "canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru"
+    ],
+    "provisions": [
+     "FBiH čl. 18, 55, 56, 58, 75, 96, 97",
+     "RS čl. 42, 44, 60, 148, 151, 156, 187–191, 229, 235",
+     "Brčko čl. 35–40, 86",
+     "Kanton 10 čl. 40",
+     "HNK čl. 7, 17, 20, 21",
+     "KS gatherings čl. 30–35; order čl. 8–10, 12, 13a",
+     "TK gatherings čl. 10–17, 26, 38; order čl. 3, 7–11, 13a",
+     "ŽP čl. 4, 8",
+     "ZDK čl. 3, 5a, 6, 7a, 10, 11a"
+    ],
+    "note": "Only provisions an amendment touched or that cite them; each pair and its reason is in the leads. Nothing else was searched here.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "rs/zakon-o-prekrsajima-republike-srpske",
+     "brcko/zakon-o-prekrsajima-brcko-distrikta-bih"
+    ],
+    "provisions": [
+     "RS čl. 187, 188",
+     "Brčko čl. 36"
+    ],
+    "note": "The cases an amendment left (who was summoned, how an order was delivered) were sorted by reading; no schedule was run. The other acts have no broken rule that sorts cases.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-tuzlanski/zakon-o-javnom-redu-i-miru",
+     "canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru",
+     "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira"
+    ],
+    "provisions": [
+     "TK čl. 7, 8a",
+     "ZDK čl. 6, 7a",
+     "KS čl. 8"
+    ],
+    "note": "The fines amendments put in were compared by reading, by who is fined and for what; no schedule was run.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-prekrsajima",
+     "canton-tuzlanski/zakon-o-javnom-redu-i-miru"
+    ],
+    "provisions": [
+     "FBiH čl. 58 st. 3, čl. 96 tač. 5",
+     "TK čl. 10"
+    ],
+    "note": "Only rules whose reference or conditions an amendment changed. FBiH čl. 58 st. 3 is BIH-1780, recorded before; the other two keep cases. Nothing else was searched here.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-prekrsajima"
+    ],
+    "provisions": [
+     "čl. 55 st. 1 tač. 5"
+    ],
+    "note": "Only the duty whose reference 19/25 broke: judged in BIH-1781 (rejected). Nothing else was searched here.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira"
+    ],
+    "provisions": [
+     "čl. 4"
+    ],
+    "note": "Only the definition of a public place, which 18/21 widened to internet platforms: one definition, no second meaning. Nothing else was searched here.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "rs/zakon-o-prekrsajima-republike-srpske",
+     "brcko/zakon-o-prekrsajima-brcko-distrikta-bih"
+    ],
+    "provisions": [
+     "RS čl. 156 st. 4",
+     "Brčko čl. 36"
+    ],
+    "note": "Only the rules an amendment left shorter: RS čl. 151 st. 3 covers the case; in Brčko an order that is neither received nor refused is not delivered, which is an outcome. Nothing else was searched here.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-prekrsajima",
+     "rs/zakon-o-prekrsajima-republike-srpske",
+     "brcko/zakon-o-prekrsajima-brcko-distrikta-bih",
+     "canton-10/zakon-o-javnom-redu-i-miru",
+     "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju",
+     "canton-sarajevo/zakon-o-javnom-okupljanju",
+     "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+     "canton-tuzlanski/zakon-o-javnom-okupljanju",
+     "canton-tuzlanski/zakon-o-javnom-redu-i-miru",
+     "canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+     "canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru"
+    ],
+    "provisions": [
+     "transitional provisions of the amending acts"
+    ],
+    "note": "The edit lists carry no reference to a date or a transitional rule that an amendment left stale.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-prekrsajima",
+     "rs/zakon-o-prekrsajima-republike-srpske",
+     "brcko/zakon-o-prekrsajima-brcko-distrikta-bih",
+     "canton-10/zakon-o-javnom-redu-i-miru",
+     "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju",
+     "canton-sarajevo/zakon-o-javnom-okupljanju",
+     "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+     "canton-tuzlanski/zakon-o-javnom-okupljanju",
+     "canton-tuzlanski/zakon-o-javnom-redu-i-miru",
+     "canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+     "canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru"
+    ],
+    "provisions": [
+     "the provisions named under semantic"
+    ],
+    "note": "The provisions the amendments changed put no several demands on one body or text that could fail together.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   }
+  ],
+  "amendment_regression": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-prekrsajima"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list, with the provisions that cite them"
+    ],
+    "command": [
+     "python3 scripts/lint/constitution_base.py fbih-zop corpus/fbih/zakon-o-prekrsajima/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/fbih/zakon-o-prekrsajima/raw/before/base.jsonl --meta corpus/fbih/zakon-o-prekrsajima/meta.json --edits corpus/fbih/zakon-o-prekrsajima/raw/before/edits.json --rel fbih/zakon-o-prekrsajima"
+    ],
+    "note": "Forward, 4 edits. Two new stale references by 19/25 (čl. 55, 58 to čl. 56; LINT-00163, LINT-00164), both judged before in BIH-1780 and BIH-1781. Nothing further.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "rs/zakon-o-prekrsajima-republike-srpske"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list, with the provisions that cite them"
+    ],
+    "command": [
+     "python3 scripts/lint/constitution_base.py rs-zop corpus/rs/zakon-o-prekrsajima-republike-srpske/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/rs/zakon-o-prekrsajima-republike-srpske/raw/before/base.jsonl --meta corpus/rs/zakon-o-prekrsajima-republike-srpske/meta.json --edits corpus/rs/zakon-o-prekrsajima-republike-srpske/raw/before/edits.json --rel rs/zakon-o-prekrsajima-republike-srpske"
+    ],
+    "note": "Forward, 71 edits, whole and for 110/16, 100/17, 90/23 alone: no new or stale reference. What the amendments broke in meaning is BIH-3867 and BIH-3868. Nothing further.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-prekrsajima-brcko-distrikta-bih"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list, with the provisions that cite them"
+    ],
+    "command": [
+     "python3 scripts/lint/constitution_base.py brcko-zop corpus/brcko/zakon-o-prekrsajima-brcko-distrikta-bih/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/brcko/zakon-o-prekrsajima-brcko-distrikta-bih/raw/before/base.jsonl --meta corpus/brcko/zakon-o-prekrsajima-brcko-distrikta-bih/meta.json --edits corpus/brcko/zakon-o-prekrsajima-brcko-distrikta-bih/raw/before/edits.json --rel brcko/zakon-o-prekrsajima-brcko-distrikta-bih"
+    ],
+    "note": "Forward, 37 edits, whole and for 29/16 and 6/22 alone: no new or stale reference. The delivery rule 29/16 removed leaves an outcome (leads).",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-10/zakon-o-javnom-redu-i-miru"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list, with the provisions that cite them"
+    ],
+    "command": [
+     "python3 scripts/lint/constitution_base.py k10-zjrm corpus/canton-10/zakon-o-javnom-redu-i-miru/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/canton-10/zakon-o-javnom-redu-i-miru/raw/before/base.jsonl --meta corpus/canton-10/zakon-o-javnom-redu-i-miru/meta.json --edits corpus/canton-10/zakon-o-javnom-redu-i-miru/raw/before/edits.json --rel canton-10/zakon-o-javnom-redu-i-miru"
+    ],
+    "note": "Forward, 3 edits. Two shifted references in čl. 40 st. 5 are a false alarm: the correction 7/23 printed the article whole and the numbers fit it.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list, with the provisions that cite them"
+    ],
+    "command": [
+     "python3 scripts/lint/constitution_base.py hnk-zjo corpus/canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju/raw/before/base.jsonl --meta corpus/canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju/meta.json --edits corpus/canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju/raw/before/edits.json --rel canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju"
+    ],
+    "note": "Forward, 8 edits. Nothing new; two wrong numbers (čl. 7, 17) are of 4/00.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/zakon-o-javnom-okupljanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list, with the provisions that cite them"
+    ],
+    "command": [
+     "python3 scripts/lint/amendment.py canton-sarajevo/zakon-o-javnom-okupljanju"
+    ],
+    "note": "2 edits undone. Nothing new; the doubled word in čl. 29 was there before.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list, with the provisions that cite them"
+    ],
+    "command": [
+     "python3 scripts/lint/constitution_base.py canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira corpus/canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira/raw/before/base.jsonl --meta corpus/canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira/meta.json --edits corpus/canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira/raw/before/edits.json --rel canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira"
+    ],
+    "note": "7 edits, whole and for 7/08 and 34/20 alone. Nothing new; the doubled word in čl. 10 was there before.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-javnom-okupljanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list, with the provisions that cite them"
+    ],
+    "command": [
+     "python3 scripts/lint/amendment.py canton-tuzlanski/zakon-o-javnom-okupljanju"
+    ],
+    "note": "9 edits undone. Nothing new; the new reference chains of čl. 26 and 38 were read and are right.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-javnom-redu-i-miru"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list, with the provisions that cite them"
+    ],
+    "command": [
+     "python3 scripts/lint/constitution_base.py tk-zjrm corpus/canton-tuzlanski/zakon-o-javnom-redu-i-miru/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/canton-tuzlanski/zakon-o-javnom-redu-i-miru/raw/before/base.jsonl --meta corpus/canton-tuzlanski/zakon-o-javnom-redu-i-miru/meta.json --edits corpus/canton-tuzlanski/zakon-o-javnom-redu-i-miru/raw/before/edits.json --rel canton-tuzlanski/zakon-o-javnom-redu-i-miru"
+    ],
+    "note": "Forward, 30 edits, whole and for 11/01, 11/07, 14/11, 5/21 alone: nothing new. The overlap of čl. 3 tač. 5 and 34 is BIH-2800.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list, with the provisions that cite them"
+    ],
+    "command": [
+     "python3 scripts/lint/amendment.py canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira"
+    ],
+    "note": "1 edit undone (18/21, internet platforms as a public place). Nothing new.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list, with the provisions that cite them"
+    ],
+    "command": [
+     "python3 scripts/lint/constitution_base.py canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru corpus/canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru/raw/before/base.jsonl --meta corpus/canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru/meta.json --edits corpus/canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru/raw/before/edits.json --rel canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru"
+    ],
+    "note": "9 edits, whole and for 6/17 and 10/21 alone: nothing new. The overlap of čl. 3 tač. 5 and 29 is BIH-2799.",
+    "evidence": [
+     "documentation/leads/mh-2842-amendment-regression.md"
+    ]
+   }
+  ]
+ }
+}
