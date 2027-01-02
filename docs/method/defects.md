@@ -102,6 +102,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     way to comply. An inference: prove the duty for unknown changes as a control. It does not reach a form that must hold a finding not yet made (BIH-1993, certified).
   - **A threshold printed wrong in a paragraph that names what the duty is for** ('rashodi prelaze 10% … prihoda', a plan to cover 'višak rashoda nad prihodima'; MH-3069, BIH-2603, rejected): the duty is owed where there is such an
     excess, when the paragraphs around it are about nothing else. An inference: prove the printed threshold alone as a control.
+  - **A paper to be issued by the body it is filed with, which establishes no such fact** ('ispravama izdanim od Zavoda kojima je utvrđen status', free legal aid law of Županija Posavska čl. 12; MH-3536, BIH-4022, rejected): compare the
+    same sentence in the sister laws and the act's own form. Where they name the competent body and the letter would leave the right with no proof at all, the name is a slip for that body. An inference: prove the letter as a control.
   - **Something to be returned by a day, and 'ne vraća se' on a ground that arises later** (the second-ranked bidder's deposit, RS rulebook 91/20 čl. 55; MH-3676, BIH-4202, rejected): in one article the second paragraph is an
     exception, and where its cases come after the day it also covers the time until the ground is known. No impossible duty. An inference: prove the paragraphs side by side as a control.
   - **A table whose rows add up to more than the total it prints** (45 hours of tasks in a week of 40, Kanton 10 rulebook 7/06 čl. 11; MH-3651, BIH-4118, proved once): work out which single rows could be misprinted. Where two or more

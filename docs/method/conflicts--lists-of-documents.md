@@ -13,6 +13,9 @@ prove the other reading as a control.
 - **A rule on proof that another article of the bylaw makes an exception from the end of the right** ('osim iznimki iz članka 6. stavak (3)') has effect on the
   right itself. If it is wider than the law's exception, they collide, unless it is cut down to the law's, or the law's ground reaches only the persons its
   own conditions name. Prove both as controls; the finding stays a `candidate` (BIH-4480, proved twice).
+- **A form of the applicant that lists the employment service's certificate** (Obrazac 2 for free legal aid in Županija Posavska and Kanton 10, against ZUP čl. 158 st. 4; MH-3536,
+  BIH-4017, 4018, proved once): the law has the proofs enclosed ('uz priložene dokaze'), so the form asks them of the applicant, as in BIH-1575. Prove as controls the form as a list of
+  what the file may hold, and the law's words that the decision is made under the ZUP as a clause that gives way.
 - **Papers on facts in official records** (ZUP čl. 158 st. 4; BIH-1191, certified; BIH-4479, certified): see whether the list marks the papers the body
   issues or takes over itself. If it does, the others are asked of the party. Take as the witness a paper whose record the corpus shows (the registers
   of births); for the others keep the record as a condition.

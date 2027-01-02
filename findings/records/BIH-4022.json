@@ -3,7 +3,7 @@
   "title": "Proof of status for free legal aid in Županija Posavska: only by documents issued by the legal aid institute itself (čl. 12), enclosed with the application to it (čl. 15 st. 1), though other bodies establish those statuses",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -68,5 +68,10 @@
     "duty_norm": 1,
     "situation": "An unemployed person registered with the employment service applies for free legal aid on the ground of that status (čl. 11 st. 1 tač. e).",
     "why_impossible": "The proof has to be a document of the legal aid institute by which the status was established, enclosed with the application; the institute establishes no such status and the act gives it no power to, so at the time of the application no such document exists."
+  },
+  "rejected_reason": "Rejected in MH-3536 (BihLaw.Findings.Bih4022.not_defect : ¬ ImpossibleDuty). 'Od Zavoda' in čl. 12 stands for the competent body, so a registered unemployed person encloses the employment service's certificate and the duty can be met. Signs: (1) the paper is one 'kojima je utvrđen status', while the act has the institute establish only poor means (čl. 11 st. 2); to the letter nobody could prove a status and the right of čl. 11 st. 1 would be empty; čl. 15 st. 4 has others prove theirs by papers 'nadležnog tijela'. (2) The minister's form for these persons (rulebook 1/22, Obrazac 1) asks for a certificate of the 'nadležno tijelo'. (3) The same sentence in the other laws on free legal aid has 'izdatim od nadležnog organa' (Kanton Sarajevo and Hercegovačko-neretvanski kanton čl. 12, Zeničko-dobojski kanton čl. 14, Tuzlanski kanton čl. 15 st. 1; with other words Kanton 10 čl. 13 and the state law čl. 16): čl. 12 is that sentence with the competent body replaced by the name of the body competent for legal aid. This is an inference, no clause: the word is a slip that stays in the text. To the letter the duty would be impossible (impossible_to_the_letter), which also rests on the act naming no power of the institute to issue such a paper, not on an express ban.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4022",
+    "theorem": "BihLaw.Findings.Bih4022.not_defect"
   }
 }

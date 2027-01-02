@@ -86,9 +86,31 @@
       "article": "čl. 16",
       "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf",
       "quote": "Na zahtjev nadležnih tijela Federacije odnosno kantona, služba za zapošljavanje dostavlja podatke o kojima vodi evidencije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba",
+      "gazette": "Službene novine Federacije BiH 41/01, 22/05, 9/08",
+      "article": "čl. 35",
+      "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf",
+      "quote": "O primljenom zahtjevu za ostvarivanje prava za vrijeme nezaposlenosti rješenjem odlučuje služba za zapošljavanje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 169 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pod službenom evidencijom podrazumijevaju se evidencije koje su ustanovljene zakonom ili drugim propisom"
     }
   ],
-  "explanation": "Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md). Same family as BIH-1575 and BIH-1191. Addressees: the cantonal legal aid institute, which decides by a ruling under the ZUP (čl. 19 st. 1), and the applicant. The law has the application filed with the proofs enclosed, on the prescribed form; the form for persons of poor means lists the employment service's certificate that the applicant is unemployed. The ZUP forbids the body to require a party to obtain such certificates and has it obtain the data itself. Witness: an unemployed person on the service's records, who holds no certificate, applies. Official records: the services keep records of the unemployed (employment law čl. 14), called official in čl. 11, and give cantonal bodies the data on request (čl. 16). Priority: two legal orders; the ZUP gives way only to a special federal law (čl. 2), and cantonal rules must conform to it (čl. 1 st. 2). Doubts: (1) the form can be read as a list of what the file may hold, which the institute completes itself: čl. 18 st. 2 lets it ask other bodies for data, but to check the statement on property, not in place of the proofs; then nothing collides; (2) an applicant who already holds the certificate obtains nothing new; (3) the employment service must be an institution with public powers (ZUP čl. 1 st. 3). The same form also asks for the household list certified by the municipality and the certificates for unemployed members of the household; not formalized separately. The ZUP text is an unofficial consolidation; the ban was written by 61/22, after the cantonal law.",
+  "explanation": "Who: the cantonal legal aid institute, which decides on the application by a ruling under the federal administrative procedure law (ZUP; cantonal law čl. 19 st. 1), and the applicant. The cantonal law has the application filed with the proofs enclosed, on the minister's form (čl. 17 st. 1); the form for persons of poor means (Obrazac 2, item 5) names the employment service's certificate that the applicant is out of work. The ZUP forbids the body to require a party to obtain such certificates and has it obtain the data itself (čl. 158 st. 4, 14). Formalized and proved in MH-3536 (BihLaw.Findings.Bih4018.conflict : GenuineConflict), in the shape of BIH-1191 and BIH-1575. Witness: a person of poor means registered as unemployed applies, encloses no certificate and has none. The institute cannot both require it of the applicant and refrain from requiring it. Official record: the employment services keep records of the unemployed (employment law čl. 14), called official in čl. 11, give cantonal bodies the data on request (čl. 16) and decide on rights by a ruling under the ZUP (čl. 35), so they are institutions with public powers (ZUP čl. 1 st. 3); a record laid down by a law is an official one (ZUP čl. 169 st. 4). The canton's own employment law (1/13) has the same records and the same duty to give the data (čl. 13, 14). Main doubt: whether the form only lists what the file may hold, which the institute completes itself; then nothing collides (apart_if_anyone_may_supply). That reading was not taken, because the law itself has the proofs enclosed with the application, the form is the applicant's own letter ('U prilogu ovog zahtjeva dostavljam …'), and no clause has the institute obtain the certificate: čl. 18 st. 2 lets it ask other bodies for data only to check the statement on property. This is an inference; no clause says what follows when the certificate is missing. A sign for the other reading: čl. 6 of the rulebook speaks of papers sent to the institute by state bodies and institutions which establish the facts the party relies on. Second doubt: čl. 19 st. 1 has the decision made under the ZUP; if that made the form give way to the ZUP, the ZUP would prevail by an express clause and the pair be settled (settled_if_reference_yields). It was read as a reminder that the ZUP applies. Outside the conflict: an applicant who already holds the certificate (apart_if_held), a person out of work but not registered (apart_without_record), and a fact certified before that has probably changed since (ZUP čl. 164 st. 2; apart_if_changed). Priority: two legal orders; the ZUP gives way only to a special federal law (čl. 2), and cantonal rules of procedure must conform to it (čl. 1 st. 2). The same form also asks for the household list certified by the municipality and the certificates for unemployed members of the household; not formalized. Text: the cantonal acts as published, no amendment found; the ZUP and the employment law in unofficial consolidations. The ban is of 61/22, after the cantonal law and its rulebook. Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md).",
   "found_in": "MH-2951",
-  "found_at": "2027-01-01"
+  "found_at": "2027-01-01",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4018",
+    "theorem": "BihLaw.Findings.Bih4018.conflict"
+  }
 }
