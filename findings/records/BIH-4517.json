@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4517",
+  "title": "Time limit for recognising a secondary school qualification from another Western Balkans party in Srednjobosanski kanton: up to 60 days (čl. 28) vs 30 days at most (Western Balkans agreement on access to higher education čl. 7 st. 8)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o priznavanju inostranih obrazovnih isprava",
+      "gazette": "Službene novine Srednjobosanskog kantona 8/26",
+      "article": "čl. 28",
+      "url": "https://www.sbk-ksb.gov.ba/images/NOVINE/NOVINE%208-26.pdf",
+      "quote": "Postupak za priznavanje inostrane obrazovne isprave okončava se u roku od 60 dana od dana podnošenja zahtjeva."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o priznavanju inostranih obrazovnih isprava",
+      "gazette": "Službene novine Srednjobosanskog kantona 8/26",
+      "article": "čl. 20",
+      "url": "https://www.sbk-ksb.gov.ba/images/NOVINE/NOVINE%208-26.pdf",
+      "quote": "Priznavanje obrazovnih isprava za osnovnu i srednju školu obavlja Ministarstvo."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Sporazum o pristupu visokom obrazovanju i prijemu na studije na Zapadnom Balkanu",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 6/25",
+      "article": "čl. 7 st. 8",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=6&NivoIzdavanja_FK=7&GodinaIzdanja=2025",
+      "quote": "Postupak priznavanja kvalifikacija srednjeg obrazovanja u svim Stranama, uključujući rezultate završnog ispita srednjeg obrazovanja i/ili mature, sprovodi se u roku od najviše 30 (trideset) dana."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Sporazum o pristupu visokom obrazovanju i prijemu na studije na Zapadnom Balkanu",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 6/25",
+      "article": "čl. 7 st. 9",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=6&NivoIzdavanja_FK=7&GodinaIzdanja=2025",
+      "quote": "U slučaju da postupak priznavanja ne može biti završen u roku od 30 dana, student može podnijeti zahtjev za upis na visokoškolsku ustanovu uz potvrdu nadležnog organa da je postupak priznavanja kvalifikacije srednjeg obrazovanja u toku."
+    }
+  ],
+  "explanation": "Found in MH-3474. Who: the cantonal Ministry that decides on a secondary school certificate from Albania, Kosovo, Montenegro, North Macedonia or Serbia, for access to a public higher education institution. Witness: a complete request filed on 1 June 2026 and decided on 20 July (day 49): in time under čl. 28, late under the agreement. Two ceilings do not clash as duties, and deciding within 30 days keeps both; the 60 days are read as permission to decide until then, as in BIH-1150. The cantonal limit covers every level and purpose, so this case too. Priority: Ustav FBiH čl. VII.3 lets a treaty prevail over the legislation; that names the norm to apply and does not remove the cantonal rule. The cantonal act has no clause that gives way to a treaty on this matter. FBiH Zakon o upravnom postupku čl. 216 st. 2 (60 days) yields to a shorter period in a special regulation and does not help the longer one. Whom it binds: this provision speaks of the procedure or the student itself and not of what the law of a party shall say, and the agreement has no clause like the one in the Dodatak of the European Social Charter that leaves it to international supervision (docs/method/conflicts.md, 'A treaty that binds only the state'). That it binds the deciding body directly is a reading; if it only obliges BiH, nothing collides. Further doubts: (1) čl. 7 st. 9 reckons with a procedure that takes longer, so st. 8 may be a rule of order; but st. 9 gives the student a way out and no longer time to the authority; (2) st. 8 does not say what starts the 30 days; the witness takes the complete request, and every later start the text could mean (the end of the authenticity check) needs another date; (3) it concerns access to higher education only (heading of chapter II), not work or a lower class. Time: the agreement binds BiH by inference only, since a day before 16 October 2025 that was not found (meta.json; looked for again in MH-3474); take a case of 2026.",
+  "found_in": "MH-3474",
+  "found_at": "2027-01-02"
+}

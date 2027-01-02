@@ -17,7 +17,8 @@ Part of `corpus/notes/state.md`, which names the other parts.
 - **More favourable rules**: the first čl. 1 st. 5 and the second čl. 2 st. 2 speak only of earlier or further arrangements *between parties*, not of domestic law.
 - **Slips**: čl. 13 of the first refers to the Commission 'uspostavljene u skladu sa članom 8', which čl. 6 establishes. Čl. 7 st. 5 and 6 of the second overlap: the same case, st. 6 with attendance of classes but no examinations.
 - **Norms**: all articles (44 and 42), by hand in `scripts/corpus/western_balkans_education_norms.txt`; the preambles and ratification decisions have none.
-- **Next**: candidate search MH-3474.
+- **Searched** in MH-3474 (`documentation/leads/mh-3474-western-balkans-agreements.md`): BIH-4515 to 4529 and 4531 to 4535. The USK recognition law (čl. 1) and the RS Agency acts give way to treaties by their own words. The day the second
+  agreement entered into force for BiH was looked for again and not found.
 
 ## CEFTA agreements on professional qualifications (MH-3171)
 

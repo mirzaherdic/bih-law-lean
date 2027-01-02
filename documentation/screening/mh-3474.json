@@ -1,0 +1,190 @@
+{
+ "issue": "MH-3474",
+ "kind": "sweep",
+ "title": "The Western Balkans agreements on higher education against the laws on recognition and admission",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "state/sporazum-o-priznavanju-visokoskolskih-kvalifikacija-na-zapadnom-balkanu",
+   "fingerprint": "2925cda9207fd4f8dabab80116567352cd4edeeca53b9b157f8e9d5456ae0683",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/sporazum-o-pristupu-visokom-obrazovanju-i-prijemu-na-studije-na-zapadnom-balkanu",
+   "fingerprint": "15276ae37c70dbfa5ad51dbd52b305a8ec65a1032f20b4c0d49fabf9694590e9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "agreement on recognition (MU 1/24) čl. 1–17 (all)",
+     "agreement on access (MU 6/25) čl. 1–11 (all)"
+    ],
+    "note": "Both agreements read against each other and against the domestic rules on recognition and admission named in the leads file, section 1. Dropped pairs with reasons in section 4. Not compared: the recognition acts of TK, ZDK, BPK, Posavina and Kanton Sarajevo, whose own searches take the agreements in.",
+    "evidence": [
+     "documentation/leads/mh-3474-western-balkans-agreements.md"
+    ],
+    "findings": [
+     "BIH-4515",
+     "BIH-4516",
+     "BIH-4517",
+     "BIH-4518",
+     "BIH-4519",
+     "BIH-4520",
+     "BIH-4521",
+     "BIH-4522",
+     "BIH-4523",
+     "BIH-4524",
+     "BIH-4525",
+     "BIH-4526",
+     "BIH-4527",
+     "BIH-4528",
+     "BIH-4529",
+     "BIH-4531",
+     "BIH-4532",
+     "BIH-4533",
+     "BIH-4534",
+     "BIH-4535"
+    ],
+    "related": [
+     "BIH-1150"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "agreement on recognition (MU 1/24) čl. 1–17 (all)",
+     "agreement on access (MU 6/25) čl. 1–11 (all)"
+    ],
+    "note": "No list of cases with an outcome each: principles, duties of the parties, a commission and final clauses. The entry covers the agreements only.",
+    "evidence": [
+     "documentation/leads/mh-3474-western-balkans-agreements.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "agreement on recognition čl. 2 st. 2, čl. 5 st. 2 (7 and 14 days)",
+     "agreement on access čl. 7 st. 8, 9 (30 days)"
+    ],
+    "note": "Time limits that are the conduct judged, one constant each, against limits in acts of other legal orders: a schedule takes one act of one legal order. Compared by reading, not by the tool (BIH-4515 to 4519).",
+    "evidence": [
+     "documentation/leads/mh-3474-western-balkans-agreements.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "all other articles of both agreements"
+    ],
+    "note": "The other numbers are notice periods, sessions and members of the commissions, one rule each."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "agreement on recognition (MU 1/24) čl. 1–17 (all)",
+     "agreement on access (MU 6/25) čl. 1–11 (all)"
+    ],
+    "note": "Every joined condition read; each can hold. Čl. 7 st. 5 and 6 of the agreement on access overlap and are both permissions.",
+    "evidence": [
+     "documentation/leads/mh-3474-western-balkans-agreements.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "agreement on recognition (MU 1/24) čl. 1–17 (all)",
+     "agreement on access (MU 6/25) čl. 1–11 (all)"
+    ],
+    "note": "The duty to hand in the decision on the day of enrolment (access, čl. 7 st. 9) cannot be met while recognition runs, but it is a condition of enrolment, which the student may put off; the 30 days of čl. 7 st. 8 can be met. The lists of institutions (recognition, čl. 8) are due three months after entry into force.",
+    "evidence": [
+     "documentation/leads/mh-3474-western-balkans-agreements.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "agreement on recognition (MU 1/24) čl. 1–17 (all)",
+     "agreement on access (MU 6/25) čl. 1–11 (all)"
+    ],
+    "note": "Four definitions found by the tool and two more read in čl. 3 of the agreement on access; one (čl. 2 st. 1) in the agreement on recognition. No circle and no term defined twice.",
+    "evidence": [
+     "documentation/leads/mh-3474-western-balkans-agreements.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/sporazum-o-priznavanju-visokoskolskih-kvalifikacija-na-zapadnom-balkanu corpus/state/sporazum-o-pristupu-visokom-obrazovanju-i-prijemu-na-studije-na-zapadnom-balkanu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "agreement on recognition (MU 1/24) čl. 1–17 (all)",
+     "agreement on access (MU 6/25) čl. 1–11 (all)"
+    ],
+    "note": "The agreement on access does not say when the 30 days of čl. 7 st. 8 begin, and the one on recognition sets no time for the recognition itself: silence on a detail left to the parties, not a case of an express domain without an outcome.",
+    "evidence": [
+     "documentation/leads/mh-3474-western-balkans-agreements.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "agreement on recognition (MU 1/24) čl. 1–17 (all)",
+     "agreement on access (MU 6/25) čl. 1–11 (all)"
+    ],
+    "note": "One version each. The agreement on recognition binds BiH since 21 February 2024 (notice of CIP). The day of the agreement on access was looked for again and not found; it is an inference that it binds BiH, and every finding on it says so. The domestic provisions cited are in force in 2026.",
+    "evidence": [
+     "documentation/leads/mh-3474-western-balkans-agreements.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "agreement on recognition (MU 1/24) čl. 1–17 (all)",
+     "agreement on access (MU 6/25) čl. 1–11 (all)"
+    ],
+    "note": "No shares or quotas of one whole; the quotas of the cantonal laws are fixed by other bodies and carry no figure.",
+    "evidence": [
+     "documentation/leads/mh-3474-western-balkans-agreements.md"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}

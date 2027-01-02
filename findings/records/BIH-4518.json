@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4518",
+  "title": "Certificate that recognition of a secondary school qualification is under way, in Zapadnohercegovački kanton: serves for continuing education until the final decision (čl. 12 st. 2, čl. 12 st. 3) vs valid for 30 days only, with the recognition decision due on the day of enrolment (Western Balkans agreement on access to higher education čl. 7 st. 9)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o priznavanju inozemnih obrazovnih kvalifikacija",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 17/18",
+      "article": "čl. 12 st. 2",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija.pdf",
+      "quote": "podnositelju zahtjeva se izdaje potvrda kao dokaz da je postupak priznavanja u tijeku i ista vrijedi do donošenja konačnog rješenja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o priznavanju inozemnih obrazovnih kvalifikacija",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 17/18",
+      "article": "čl. 12 st. 3",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija.pdf",
+      "quote": "služi samo kao pravna osnova za nastavak obrazovanja do okončanja započetog postupka priznavanja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Sporazum o pristupu visokom obrazovanju i prijemu na studije na Zapadnom Balkanu",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 6/25",
+      "article": "čl. 7 st. 9",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=6&NivoIzdavanja_FK=7&GodinaIzdanja=2025",
+      "quote": "Ova potvrda važi isključivo 30 dana. Na dan upisa student je dužan dostaviti odluku nadležnog organa o priznavanju kvalifikacije srednjeg obrazovanja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Sporazum o pristupu visokom obrazovanju i prijemu na studije na Zapadnom Balkanu",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 6/25",
+      "article": "čl. 7 st. 9",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=6&NivoIzdavanja_FK=7&GodinaIzdanja=2025",
+      "quote": "U slučaju da postupak priznavanja ne može biti završen u roku od 30 dana, student može podnijeti zahtjev za upis na visokoškolsku ustanovu uz potvrdu nadležnog organa da je postupak priznavanja kvalifikacije srednjeg obrazovanja u toku."
+    }
+  ],
+  "explanation": "Found in MH-3474. Who: a holder of a secondary school certificate from another Western Balkans party who wants to study at a public higher education institution while recognition runs. Witness: the certificate is issued on 1 October 2026 and the applicant asks to be enrolled on 10 November, with no decision yet. The cantonal law lets the certificate carry the education until the procedure ends; under the agreement it has lapsed after 30 days, and the decision itself is due on the day of enrolment. Priority: Ustav FBiH čl. VII.3 lets a treaty prevail over the legislation; that names the norm to apply and does not remove the cantonal rule. The cantonal act has no clause that gives way to a treaty on this matter. Whom it binds: this provision speaks of the procedure or the student itself and not of what the law of a party shall say, and the agreement has no clause like the one in the Dodatak of the European Social Charter that leaves it to international supervision (docs/method/conflicts.md, 'A treaty that binds only the state'). That it binds the deciding body directly is a reading; if it only obliges BiH, nothing collides. Further doubts: (1) the agreement may mean only the certificate it provides for, used with an application, and leave a more generous national one alone; its čl. 2 st. 2 keeps more favourable arrangements only between parties; (2) 'nastavak obrazovanja' may not cover a first enrolment in higher education; the laws speak of the academic year too; (3) 'na dan upisa' reads 'na dan prijema' in the Serbian translation. (4) Čl. 18 of the cantonal law fines whoever enrols a person without a recognised qualification; čl. 12 is read as the exception. Time: the agreement binds BiH by inference only, since a day before 16 October 2025 that was not found (meta.json; looked for again in MH-3474); take a case of 2026.",
+  "found_in": "MH-3474",
+  "found_at": "2027-01-02"
+}

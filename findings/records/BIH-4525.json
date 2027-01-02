@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4525",
+  "title": "Right to enrol in higher education in Hercegovačko-neretvanski kanton after secondary school abroad: only after a four-year school (Zakon o visokom obrazovanju čl. 81 st. 1) vs recognition of every qualification that gives access in the other Western Balkans party, unless a substantial difference is shown (Western Balkans agreement on access to higher education čl. 7 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/12",
+      "article": "čl. 81 st. 1",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01K94P1CS5A2KEBAWQG0D9Z0SC.pdf",
+      "quote": "Pravo na status studenta i upis na visokoškolsku ustanovu imaju … lica koja su završila četverogodišnju srednju školu u inostranstvu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Sporazum o pristupu visokom obrazovanju i prijemu na studije na Zapadnom Balkanu",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 6/25",
+      "article": "čl. 7 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=6&NivoIzdavanja_FK=7&GodinaIzdanja=2025",
+      "quote": "Svaka Strana će priznati kvalifikacije izdane od drugih Strana koje zadovoljavaju opće zahtjeve za pristup visokom obrazovanju u tim Stranama, u svrhu pristupa programima koji pripadaju njenom sistemu visokog obrazovanja, osim ako se ne može dokazati suštinska razlika između općih zahtjeva za pristup."
+    }
+  ],
+  "explanation": "Found in MH-3474. Who: the public higher education institution and an applicant whose secondary school in another party lasted three years and gives general access to higher education there. Čl. 81 st. 1 gives the right only to those who finished a four-year school abroad (a contrario nobody else may be enrolled); the agreement has the qualification recognised for access unless a substantial difference between the general requirements is shown and explained in the decision. The fixed length lets no case be weighed. The other laws on higher education ask of foreign applicants only a secondary school (Sarajevo čl. 13 and USK čl. 10: one that gives access where it was acquired). Priority: Ustav FBiH čl. VII.3 lets a treaty prevail over the legislation; that names the norm to apply and does not remove the cantonal rule. The cantonal act has no clause that gives way to a treaty on this matter. Main doubt: the words address the party ('Svaka Strana će', 'strane će'). A party recognises only through the authority that decides, and the agreement leaves its application to no international supervision alone, so the authority is read as bound; if the words only oblige BiH to shape its law, nothing collides (docs/method/conflicts.md, 'A treaty that binds only the state'). Further doubts: (1) one year less may itself be the substantial difference, a question for the authority (open term); the witness is a case where it is not, for instance after nine years of primary school; (2) the a contrario reading; (3) that such schools exist in a party was not checked in an official text, only the legal situation is claimed; (4) čl. 13 of the canton's recognition law (5/05) binds the Ministry and the institutions to agreements on recognition, but it governs recognition and not the right to enrol in the later law 4/12. Time: the agreement binds BiH by inference only, since a day before 16 October 2025 that was not found (meta.json; looked for again in MH-3474); take a case of 2026.",
+  "found_in": "MH-3474",
+  "found_at": "2027-01-02"
+}

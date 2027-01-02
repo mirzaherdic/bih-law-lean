@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4524",
+  "title": "Application to study in Zapadnohercegovački kanton with a secondary school certificate from another Western Balkans party whose recognition is still under way: the document handed in must already be recognised (Zakon o visokom obrazovanju čl. 9 st. 1) vs the student may apply with a certificate that recognition is under way (Western Balkans agreement on access to higher education čl. 7 st. 9)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+      "article": "čl. 9 st. 1",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf",
+      "quote": "Učenici koji su srednju školu završili u inozemstvu dokaz o završenoj školi, svjedodžbu ili diplomu podnose visokoškolskoj ustanovi, a koja je prethodno nostrificirana u nadležnoj instituciji."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Sporazum o pristupu visokom obrazovanju i prijemu na studije na Zapadnom Balkanu",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 6/25",
+      "article": "čl. 7 st. 9",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=6&NivoIzdavanja_FK=7&GodinaIzdanja=2025",
+      "quote": "U slučaju da postupak priznavanja ne može biti završen u roku od 30 dana, student može podnijeti zahtjev za upis na visokoškolsku ustanovu uz potvrdu nadležnog organa da je postupak priznavanja kvalifikacije srednjeg obrazovanja u toku."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Sporazum o pristupu visokom obrazovanju i prijemu na studije na Zapadnom Balkanu",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 6/25",
+      "article": "čl. 7 st. 9",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=6&NivoIzdavanja_FK=7&GodinaIzdanja=2025",
+      "quote": "Ova potvrda važi isključivo 30 dana. Na dan upisa student je dužan dostaviti odluku nadležnog organa o priznavanju kvalifikacije srednjeg obrazovanja."
+    }
+  ],
+  "explanation": "Found in MH-3474. Who: an applicant with a secondary school certificate from Albania, Kosovo, Montenegro, North Macedonia or Serbia, and the public higher education institution. Witness: recognition has run for 40 days when the call for enrolment closes; the applicant hands in the certificate that it is under way. The agreement allows the application; čl. 9 st. 1 requires that the document handed in be recognised before. The canton's recognition law (čl. 12 st. 2) gives a certificate, but only once the academic year has begun, so not at the time of the application. Priority: Ustav FBiH čl. VII.3 lets a treaty prevail over the legislation; that names the norm to apply and does not remove the cantonal rule. The cantonal act has no clause that gives way to a treaty on this matter. Whom it binds: this provision speaks of the procedure or the student itself and not of what the law of a party shall say, and the agreement has no clause like the one in the Dodatak of the European Social Charter that leaves it to international supervision (docs/method/conflicts.md, 'A treaty that binds only the state'). That it binds the deciding body directly is a reading; if it only obliges BiH, nothing collides. Further doubts: (1) the law does not say that the recognised document is due with the application and not on enrolment; if on enrolment, both agree, since čl. 7 st. 9 asks for the decision then; (2) the institution may let the document follow in its own call. Time: the agreement binds BiH by inference only, since a day before 16 October 2025 that was not found (meta.json; looked for again in MH-3474); take a case of 2026.",
+  "found_in": "MH-3474",
+  "found_at": "2027-01-02"
+}

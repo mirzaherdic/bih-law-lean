@@ -12,15 +12,15 @@ Acts: 2111 (1342 with extracted norms). Techniques: 10. Pairs: 21110.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 769 | 421 | 317 | 4 | 0 | 2 | 577 | 1528 |
-| finite_case | 14 | 769 | 485 | 246 | 47 | 154 | 352 | 44 | 1514 |
-| threshold_grid | 27 | 769 | 495 | 257 | 64 | 230 | 246 | 23 | 1548 |
-| dead_rule | 19 | 769 | 384 | 292 | 0 | 0 | 10 | 637 | 1464 |
-| impossible_duty | 20 | 769 | 378 | 309 | 0 | 0 | 11 | 624 | 1476 |
-| definition_defect | 17 | 0 | 1155 | 119 | 0 | 0 | 120 | 700 | 1291 |
-| gap | 20 | 769 | 387 | 391 | 0 | 0 | 19 | 525 | 1567 |
-| temporal_scope | 21 | 769 | 380 | 467 | 3 | 0 | 52 | 419 | 1637 |
-| joint_compliance | 12 | 769 | 490 | 84 | 24 | 51 | 672 | 9 | 1355 |
+| semantic | 21 | 769 | 419 | 317 | 4 | 0 | 2 | 579 | 1526 |
+| finite_case | 14 | 769 | 483 | 246 | 47 | 154 | 354 | 44 | 1512 |
+| threshold_grid | 27 | 769 | 493 | 257 | 64 | 232 | 246 | 23 | 1546 |
+| dead_rule | 19 | 769 | 382 | 292 | 0 | 0 | 10 | 639 | 1462 |
+| impossible_duty | 20 | 769 | 376 | 309 | 0 | 0 | 11 | 626 | 1474 |
+| definition_defect | 17 | 0 | 1153 | 119 | 0 | 0 | 120 | 702 | 1289 |
+| gap | 20 | 769 | 385 | 391 | 0 | 0 | 19 | 527 | 1565 |
+| temporal_scope | 21 | 769 | 378 | 467 | 3 | 0 | 52 | 421 | 1635 |
+| joint_compliance | 12 | 769 | 488 | 84 | 24 | 51 | 674 | 9 | 1353 |
 | amendment_regression | 3 | 0 | 589 | 2 | 0 | 174 | 1238 | 105 | 594 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,7 +31,7 @@ Acts: 2111 (1342 with extracted norms). Techniques: 10. Pairs: 21110.
 | banking | 0 | 312 | 401 | 110 | 0 | 11 | 77 | 39 | 823 |
 | company | 0 | 0 | 9 | 9 | 1 | 6 | 20 | 45 | 18 |
 | constitutions | 13 | 24 | 176 | 17 | 8 | 40 | 60 | 142 | 230 |
-| education | 0 | 1832 | 866 | 252 | 33 | 80 | 425 | 512 | 2950 |
+| education | 0 | 1832 | 848 | 252 | 33 | 82 | 429 | 524 | 2932 |
 | elections | 4 | 0 | 48 | 1 | 0 | 1 | 1 | 5 | 53 |
 | health | 17 | 880 | 336 | 129 | 8 | 42 | 202 | 266 | 1362 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
@@ -60,7 +60,7 @@ Acts: 2111 (1342 with extracted norms). Techniques: 10. Pairs: 21110.
 | canton-zenicko-dobojski | 3 | 616 | 100 | 50 | 10 | 21 | 130 | 160 | 769 |
 | fbih | 60 | 952 | 1007 | 573 | 19 | 132 | 555 | 792 | 2592 |
 | rs | 14 | 752 | 1165 | 538 | 11 | 77 | 308 | 375 | 2469 |
-| state | 53 | 392 | 1393 | 521 | 8 | 132 | 589 | 772 | 2359 |
+| state | 53 | 392 | 1375 | 521 | 8 | 134 | 593 | 784 | 2341 |
 
 ## Acts with recorded analysis
 
@@ -958,6 +958,8 @@ Acts: 2111 (1342 with extracted norms). Techniques: 10. Pairs: 21110.
 | `state/protokol-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda` | searched | unsupported | partial | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `state/sporazum-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/sporazum-o-dvojnom-drzavljanstvu-izmedju-kraljevine-svedske-i-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
+| `state/sporazum-o-pristupu-visokom-obrazovanju-i-prijemu-na-studije-na-zapadnom-balkanu` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/sporazum-o-priznavanju-visokoskolskih-kvalifikacija-na-zapadnom-balkanu` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/ugovor-izmedju-bosne-i-hercegovine-i-republike-hrvatske-o-dvojnom-drzavljanstvu` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom` | searched | not_applicable | not_applicable | searched | searched | searched | searched | not_applicable | not_applicable | not_applicable |
@@ -1387,6 +1389,7 @@ Acts: 2111 (1342 with extracted norms). Techniques: 10. Pairs: 21110.
 - `documentation/screening/mh-3393.json (MH-3393)`
 - `documentation/screening/mh-3404.json (MH-3404)`
 - `documentation/screening/mh-3473.json (MH-3473)`
+- `documentation/screening/mh-3474.json (MH-3474)`
 - `documentation/screening/mh-3480.json (MH-3480)`
 - `documentation/screening/mh-3481.json (MH-3481)`
 - `documentation/screening/mh-3509.json (MH-3509)`
@@ -1499,4 +1502,4 @@ Acts: 2111 (1342 with extracted norms). Techniques: 10. Pairs: 21110.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3874.
+Findings named by `searched` entries (new or related): 3894.
