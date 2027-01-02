@@ -292,7 +292,7 @@ ACTS = {
             "publication. Its text was transcribed from the Ministry's scan of a printout of the gazette's web page.",
             "The forms (Obrazac 1 to 15.1, 37 pages of images) are not entries here; the articles give the size of each document and the number of its form.",
             "Kept as printed: 'istaknutnog' (čl. 6), 'prizanavanja' (čl. 12), 'cerifikatu' (čl. 13), 'predbolonjskom', an unclosed bracket in čl. 18, 'a štampa Obrascu 7.2.' (čl. 4); "
-            "čl. 3 st. (8) prints the diploma of the dual study at 21 cm x 29,7 cm on the form 'iz stava (3)', which is 25 cm x 35 cm; čl. 5 st. (5) to (7) "
+            "čl. 5 st. (5) to (7) "
             "give one size for the second, integrated and third cycle.",
             "Amendment check (2027-01-01, MH-3176): " + LISTS.format("46/23") + ", titles with 'JAVNIH ISPRAVA': 3/24 and no repeal."],
     },

@@ -55,9 +55,9 @@ def quote(entry: dict, article: str, choice: str) -> str:
     return re.sub(r"^(\(\d+\)|[a-z]\)|\d+\)) ", "", text.split("\n")[0])
 
 
-def main() -> int:
+def main(source: Path = Path(__file__).with_suffix(".txt"), issue: str = ISSUE) -> int:
     norms, records, entries, seen, act, always = {}, {}, {}, {}, "", ""
-    for line in Path(__file__).with_suffix(".txt").read_text(encoding="utf-8").splitlines():
+    for line in source.read_text(encoding="utf-8").splitlines():
         if not line or line.startswith("#"):
             continue
         if line.startswith("@ "):
@@ -79,13 +79,13 @@ def main() -> int:
         ident = f"{act}#{writer.ident(key)}" + (f".{count}" if count > 1 else "")
         choice = extra.get("q", "^" if mod.endswith("*") else "")
         norms[act].append({
-            "id": ident, "article": article, "modality": writer.MODALITY[mod[0]], "addressee": WHO.get(who, who), "action": expand(action),
+            "id": ident, "article": article, "modality": writer.MODALITY[mod[0]], "addressee": WHO.get(who, expand(who)), "action": expand(action),
             "conditions": listed(extra.get("c", "")) + ([always] if always else []),
             "values": {k: writer.value(v) for k, v in (x.split("=", 1) for x in re.split(r", (?=[a-z_]+=)", extra.get("v", "")) if x)},
             "refs": listed(extra.get("r", "")), "quote": quote(entries[article.split(" st. ")[0].split(" tač. ")[0]], article, choice)})
         if mod.endswith("*"):
             records[act].append({"provision": article, "status": "covered", "norms": [ident],
-                                 "note": "Read: the action names every item of the list.", "issue": ISSUE})
+                                 "note": "Read: the action names every item of the list.", "issue": issue})
     for name, lines in norms.items():
         for file, rows in (("norms", lines), ("coverage", records[name])):
             if not rows:

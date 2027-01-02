@@ -333,7 +333,7 @@ class CheckNorms(unittest.TestCase):
         self.assertEqual(self.run_check(lines), [])
 
     def test_printed_form_named_by_letters_and_a_number(self):   # MH-3508: "Obrazac UVUR-1" of the HNK register of higher education institutions
-        forms = [{"article": n, "heading": "", "paragraphs": ["Naziv | ___"]} for n in ("Obrazac", "Obrazac UVUR-1", "Obrazac UPPVUR-2")]
+        forms = [{"article": n, "heading": "", "paragraphs": ["Naziv | ___"]} for n in ("Obrazac", "Obrazac R-SO", "Obrazac UVUR-1", "Obrazac UPPVUR-2")]   # R-SO: MH-3482
         (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + forms))
         rel = f"{self.tmp.name}/probni-zakon"
         lines = self.good() + [norm(f["article"], f["article"].replace("Obrazac", "obrazac").replace(" ", "-"), "Naziv") for f in forms]

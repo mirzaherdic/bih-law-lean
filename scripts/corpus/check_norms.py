@@ -31,7 +31,7 @@ Prints one line per problem and exits 1 if there is any. Checks (corpus/README.m
   `Dodatak`, `#dodatak` (MH-1970); the method annexed to a decision is `Metodologija`, `#metodologija` (MH-3135); the instructions for filling in a form are `Uputa`, `#uputa` (MH-3177); a form annexed as 'Aneks I' is `Aneks I`, `#aneks-I` (MH-2228);
   an amendment to a constitution kept as an entry is `Amandman CX`, `#amandman-CX`, and the operative text of a decision without articles
   `odluka`, `#odluka` (MH-2327);
-  a printed form of a rulebook is `Obrazac broj 3`, `#obrazac-broj-3` (MH-1739), or `Obrazac 1`, `#obrazac-1` (MH-1791), `Obrazac 5a`, `#obrazac-5a` (MH-2945), or `Obrazac N/E 1`, `#obrazac-N-E-1` (MH-3178), or `Obrazac ZOPP-I`, `#obrazac-ZOPP-I` (MH-2884), or `Obrazac UVUR-1`, `#obrazac-UVUR-1` (MH-3508), or `Obrazac`, `#obrazac`, the only form of an act (MH-2923). A table annex any norm cites needs a norm on each
+  a printed form of a rulebook is `Obrazac broj 3`, `#obrazac-broj-3` (MH-1739), or `Obrazac 1`, `#obrazac-1` (MH-1791), `Obrazac 5a`, `#obrazac-5a` (MH-2945), or `Obrazac N/E 1`, `#obrazac-N-E-1` (MH-3178), or `Obrazac ZOPP-I`, `#obrazac-ZOPP-I` (MH-2884), or `Obrazac UVUR-1`, `#obrazac-UVUR-1` (MH-3508), or `Obrazac R-SO`, `#obrazac-R-SO` (MH-3482), or `Obrazac`, `#obrazac`, the only form of an act (MH-2923). A table annex any norm cites needs a norm on each
   row and note, in the annex's order.
 """
 import argparse
@@ -54,9 +54,9 @@ ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?(?:dž|lj|nj|(?P<dbl>[a-z])(?P
 # Annex entries after the articles (MH-462): "Prilog 1", "Prilog 1 tač. 5.2.3", "Prilog 1 napomena 1.1.2"; an annex the act
 # calls a list: "Lista A" (diplomatic passports, MH-1024), "Lista" (state-capital companies, MH-80); the only annex, without a number: "Prilog", "Prilog tač. 1.3.1"
 # (its printed point: Kanton Sarajevo accessibility decree 5/00, MH-1211); an amendment to a constitution kept as an entry, "Amandman CX", and the
-# operative text of the decision that enacts it, "odluka" (MH-2327); a printed form of a rulebook: "Obrazac broj 3" (MH-1739), "Obrazac 1" (MH-1791), "Obrazac ZOPP-I" (MH-2884), "Obrazac UVUR-1" (MH-3508), "Obrazac 5a" (MH-2945), "Obrazac N/E 1" (MH-3178);
+# operative text of the decision that enacts it, "odluka" (MH-2327); a printed form of a rulebook: "Obrazac broj 3" (MH-1739), "Obrazac 1" (MH-1791), "Obrazac ZOPP-I" (MH-2884), "Obrazac UVUR-1" (MH-3508), "Obrazac R-SO" (MH-3482), "Obrazac 5a" (MH-2945), "Obrazac N/E 1" (MH-3178);
 # chapter 4 of part I of an annex: "Prilog I.4" (school standards of Kanton Sarajevo, MH-3179); principle 7 of annex 1: "Prilog 1.7" (oversight of payment systems, MH-3411).
-ANNEX = re.compile(r"(?P<name>(?:Prilog|Aneks)(?: (?:\d+|[IVX]+)(?:\.\d+)?)?|Lista(?: [A-Z])?|Tabela [IVX]+(?:\.\d+)?|Program|Metodologija|Uputa|Kriterij(?:i|umi)|Dodatak|Obrazac(?:(?: broj)? \d+[a-z]?| N/E \d+| [A-Z]+(?:-(?:[IVX]+|\d+))?)?|Amandman [IVXLC]+|odluka)(?: (?P<kind>tač\.(?= )|napomena)(?: (?P<key>\d+(?:\.\d+)*(?:@\d+)?)|(?<=napomena)(?P<again>@\d+)?))?")
+ANNEX = re.compile(r"(?P<name>(?:Prilog|Aneks)(?: (?:\d+|[IVX]+)(?:\.\d+)?)?|Lista(?: [A-Z])?|Tabela [IVX]+(?:\.\d+)?|Program|Metodologija|Uputa|Kriterij(?:i|umi)|Dodatak|Obrazac(?:(?: broj)? \d+[a-z]?| N/E \d+| [A-Z]+(?:-(?:[IVX]+|\d+|SO))?)?|Amandman [IVXLC]+|odluka)(?: (?P<kind>tač\.(?= )|napomena)(?: (?P<key>\d+(?:\.\d+)*(?:@\d+)?)|(?<=napomena)(?P<again>@\d+)?))?")
 ANNEX_ROW = re.compile(r"(\d+)\.")                                     # first cell of a table row: "3."
 ANNEX_TITLE = re.compile(r"(\d+(?:\.\d+)*)\.?\s*[^\W\d_]")             # "5.2. Ортодонски апарат", "1.4.1 Орт…", "1.3.2.1.1.Орт…"
 ANNEX_POINT = re.compile(r"(\d+(?:\.\d+)+)\.?\s")                      # a point of an annex printed as text: "1.3.1. Rampom …"

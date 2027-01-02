@@ -40,6 +40,8 @@ def expand(text: str) -> str:
 def cite(text: str) -> str:
     if text[0] == "F":
         return f"Obrazac broj {text[1:]}"
+    if text.startswith("Obrazac "):   # the entry's own name: "Obrazac UPISA" (MH-3482)
+        return text
     art, st, item = (text.split(".") + ["", ""])[:3]
     return f"čl. {art}" + (f" st. {st}" if st else "") + (f" tač. {item}" if item else "")
 
@@ -47,6 +49,8 @@ def cite(text: str) -> str:
 def ident(text: str) -> str:
     if text[0] == "F":
         return f"obrazac-broj-{text[1:]}"
+    if text.startswith("Obrazac "):
+        return text.replace("Obrazac ", "obrazac-")
     art, st, item = (text.split(".") + ["", ""])[:3]
     return f"cl-{art}" + (f"-{st}" if st else "") + (f"-t{item}" if item else "")
 

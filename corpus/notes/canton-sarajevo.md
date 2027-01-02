@@ -159,12 +159,21 @@ Act: `canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sa
 Acts: `canton-sarajevo/pravilnik-o-sadrzaju-i-izgledu-nacinu-vodjenja-maticnih-knjiga-i-evidencije-o-izdatim-diplomama`, `canton-sarajevo/pravilnik-o-sadrzaju-javnih-isprava`, `canton-sarajevo/pravilnik-o-registru-studentskih-organizacija-na-podrucju-kantona-sarajevo`, `canton-sarajevo/pravilnik-o-internim-procedurama-sufinansiranja-institucija-iz-oblasti-kulture-i-obrazovanja-ciji-je-osnivac-bosna-i-hercegovina`. For the extraction and the search; leads, not findings:
 
 - Recognition of foreign qualifications: the rulebook 51/17, 20/20 is repealed (law 36/22 čl. 179 st. (1) c)) and not in the corpus; do not cite it.
-- Public documents: compare the kinds in čl. 2 with čl. 76 st. (2) of the law; čl. 3 st. (8) gives the dual-study diploma 21 x 29,7 cm on a form that st. (4) makes 25 x 35 cm; čl. 15 st. (1) prints all documents in English too, st. (3)
+- Public documents: compare the kinds in čl. 2 with čl. 76 st. (2) of the law; čl. 15 st. (1) prints all documents in English too, st. (3)
   those of čl. 11 to 13 only at the student's request; who signs the decision on recognition: čl. 12 st. (5) to (7) against čl. 82 of the law.
 - Records: čl. 25 makes the dean and the head of the student service answerable for the data, čl. 22 st. (2) the student service; čl. 38 (dual study) names the first cycle; čl. 52 and 26 begin with 2024/2025.
 - Student organisations: time limits of čl. 5 against čl. 12 st. (5) of the law on student organisation (30 days from the application); čl. 3 st. (2) (legal personality through two registers) against čl. 8 st. (4) of that law; the rulebook entered into
-  force before its publication (čl. 12). Entry names of the forms: `Obrazac UPISA`, `Obrazac PROMJENE`, `Obrazac R-SO` (the last has no id form in `check_norms.py`).
+  force before its publication (čl. 12). Entry names of the forms: `Obrazac UPISA`, `Obrazac PROMJENE`, `Obrazac R-SO` (ids `#obrazac-UPISA`, `#obrazac-PROMJENE`, `#obrazac-R-SO`).
 - Co-financing: čl. 7 st. (1) pays wages at the lowest wage of the culture collective agreement; compare čl. 5 and 6 of the law 17/24. Not a gazette act: čl. 10 counts from posting on the website.
+- Norms (MH-3482): every paragraph and item of the four acts. More leads from the extraction:
+  - **Dual study, no lead** (MH-3176 had one): čl. 3 st. (8) of public documents cites the form of st. (3), the first cycle (Obrazac 2, 21 x 29,7 cm), so size and form agree.
+  - Public documents čl. 2 e) has decisions on recognition of any kind, čl. 76 st. (2) of the law only on academic recognition. Čl. 15 st. (3) gives English on request for čl. 11 to 13; čl. 76 st. (4) of the law issues every document but the
+    record book in a world language too, 'na način' the rulebook defines. Čl. 12 st. (5) has the head of the member unit sign an academic recognition; čl. 82 st. (3) of the law lets the institution make it as well, and an institution without members has no such head.
+  - Records: printing within 40 days of the start of teaching (čl. 22 st. (5)) and closing within ten days of printing (čl. 23 st. (5)) come before the facts that čl. 3 to 17 want entered (examinations, completion); čl. 25 st. (1) certifies only after the
+    cycle. Čl. 29 st. (2) has the register 'ovjereni' in line with čl. 28 st. (1), which has no certification. Čl. 31 j) records the loss of the title 'specijalist' for the professional study, as čl. 41 j) does for the specialist one.
+    Čl. 30 i) lists registry books of incoming students among the records of issued documents, with no form or content for them.
+  - Student organisations: a students' council or parliament (čl. 2 st. (2)) is a body of the institution, yet čl. 4 st. (4) a) asks each for an entry as an association. Čl. 5 st. (3) dismisses ('odbacuje') an application that fails on the merits.
+    Čl. 10 st. (1) b) ends an organisation 'po sili zakona' without naming who establishes it. Copies must be at most six months old (čl. 4 st. (4)), which the founding decision and statute of an older organisation meet only by a new certification.
 
 ## Zakon o arhivskoj djelatnosti (MH-2115)
 

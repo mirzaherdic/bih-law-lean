@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3482 · Norms of four Kanton Sarajevo rulebooks extracted: student records 46/23 (104), public documents 46/23 with 3/24 (93), register of student organisations 47/14 (66), co-financing 2026 (12); coverage complete; a wrong lead of MH-3176 (dual-study diploma) withdrawn; candidate search filed as MH-3819
 - 2027-01-02 · MH-3432 · Norms of six acts of the FBiH Banking Agency on the restructuring of banks extracted (296: MREL Metodologija 56, MREL 38, reorganisation plans 52, data for restructuring plans 32, resolvability 39, supervision 79); every paragraph and item linked or reviewed; the candidate search is MH-3434, after MH-3433
 - 2027-01-02 · MH-3467 · Extracted 697 norms from the three RS standards for accreditation in higher education (73/26): initial and joint 162, institutions 247, programmes 288; every guideline and standard statement has a norm; leads in corpus/notes/rs--education.md; search filed as MH-3813.
 - 2027-01-02 · MH-3393 · Sarajevo Canton acts on health insurance searched whole: 14 candidates, BIH-4492 to 4505 (sick pay refunds, medical devices, equal treatment by sex and age); schedule ks-ums-54; certify MH-3808 to MH-3810

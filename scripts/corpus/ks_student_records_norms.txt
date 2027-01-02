@@ -1,0 +1,281 @@
+# Norms of four Kanton Sarajevo rulebooks (student records, public documents, student organisations, co-financing), written by hand after
+# reading each article (MH-3482). Format: scripts/corpus/ks_higher_education_rulebooks_norms.py; codes: ks_student_records_norms.py.
+@ canton-sarajevo/pravilnik-o-sadrzaju-i-izgledu-nacinu-vodjenja-maticnih-knjiga-i-evidencije-o-izdatim-diplomama
+1.1 | d | RB | prescribes at higher education institutions the content, appearance and way of keeping registry books (matične knjige) and books of records of issued diplomas for students of the professional study, first, integrated, dual, second, specialist and third cycle, the registry books of students in mobility and of lifelong and non-cyclic education, and the content of the register kept with the registry books
+1.2 | o | HEI | keeps the registry books and the records of issued diplomas in the way the rulebook prescribes, on the forms that are part of it
+2.1.a | o | HEI | keeps registry books for the professional study (stručni studij)
+2.1.b | o | HEI | keeps registry books for the first cycle
+2.1.c | o | HEI | keeps registry books for the integrated study
+2.1.d | o | HEI | keeps registry books for the dual study
+2.1.e | o | HEI | keeps registry books for the second cycle
+2.1.f | o | HEI | keeps registry books for the specialist study
+2.1.g | o | HEI | keeps registry books for the third cycle
+2.1.h | o | HEI | keeps registry books of incoming students in mobility
+2.1.i | o | HEI | keeps registry books for the programme of lifelong and non-cyclic education
+2.2 | o | HEI | keeps an alphabetical register with the registry book | c: PASSIVE
+2.3 | o | HEI | keeps books of records of issued diplomas for every cycle of study of st. 1 | r: čl. 2 st. 1
+3 | d* | BOOK | for the professional study that gives access to the first cycle, contains: SERIAL; data on the candidate (PERSONAL, and also the municipality of birth); STATUS; PRIOR (name, place, school or academic year, number of the diploma or certificate); TRANSFER; data on the recognition of public documents; points achieved under the conditions of enrolment; date of enrolment in the professional study; commendations and awards; date of withdrawal from it; changes of department, study programme or stream during the study and measures imposed for breaches of academic discipline; date of defence of the professional thesis; date of completion of the professional study; participation in mobility or exchange; SEMESTER; SUBJECTS; notes
+4 | o | HEI | keeps the registry books for the professional study on form VŠO-ST (annex 1) | c: PASSIVE
+5 | d* | BOOK | for the first cycle, contains: SERIAL; data on the student (PERSONAL); STATUS; PRIOR (name, place, academic year, number of the diploma or certificate and general success); TRANSFER; data on the recognition of public documents; points achieved under the conditions of enrolment; date of enrolment; commendations and awards; date of withdrawal; changes of department, study programme or stream during the study and measures imposed for breaches of academic discipline; date of the final examination; date of completion of the first cycle; participation in mobility or exchange; SEMESTER; SUBJECTS; notes
+6.1 | o | HEI | keeps the registry books for the first cycle on form VŠO-I (annex 2) | c: PASSIVE
+6.2 | o | HEI | enters the data on one student on two pages of the prescribed form | c: PASSIVE | v: page_count=2
+7 | d* | BOOK | for the integrated study, contains: SERIAL; data on the student (PERSONAL); STATUS; PRIOR (name, place, academic year, number of the diploma or certificate); TRANSFER; data on the recognition of public documents; points achieved under the conditions of enrolment; date of enrolment; commendations and awards; date of withdrawal; changes of department, study programme or stream during the study and measures imposed for breaches of academic discipline; date of defence of the final thesis; date of completion of the integrated study; participation in mobility or exchange; SEMESTER; SUBJECTS; notes
+8.1 | o | HEI | keeps the registry books for the integrated study on form VŠO-II-i (annex 3) | c: PASSIVE
+8.2 | o | HEI | enters the data on one student on two pages of the prescribed form | c: PASSIVE | v: page_count=2
+9 | d* | BOOK | for the dual study, contains: SERIAL; data on the student (PERSONAL); STATUS; PRIOR (name, place, academic year, number of the diploma or certificate and general success); TRANSFER; data on the recognition of public documents; points achieved under the conditions of enrolment; date of enrolment; commendations and awards; date of withdrawal; changes of department, study programme or stream during the study and measures imposed for breaches of academic discipline; date of completion of the study; participation in mobility or exchange; SEMESTER; SUBJECTS; notes
+10.1 | o | HEI | keeps the registry books for the dual study on form VŠO-DS (annex 4), with the prescribed content, analogously to the format kept for regular forms of education | c: PASSIVE
+10.2 | o | HEI | enters the data on one student on two pages of the prescribed form | c: PASSIVE | v: page_count=2
+11 | d* | BOOK | for the second cycle, contains: SERIAL; data on the student (PERSONAL); STATUS; data on the higher education institution completed (name, place, academic year and number of the diploma); TRANSFER; data on the recognition of public documents; points achieved under the conditions of enrolment; date of enrolment; commendations and awards and measures imposed for breaches of academic discipline; date of withdrawal; changes of department, study programme or stream during the study; date of completion of the second cycle; participation in mobility or exchange; SEMESTER; SUBJECTS; notes
+12.1 | o | HEI | keeps the registry books for the second cycle on form VŠO-II (annex 5) | c: PASSIVE
+12.2 | o | HEI | enters the data on one student on two pages of the prescribed form | c: PASSIVE | v: page_count=2
+13 | d* | BOOK | for the specialist study that gives access to the third cycle, contains: SERIAL; data on the student (PERSONAL); STATUS; data on the higher education institution completed (name, place, academic year and number of the diploma); TRANSFER; data on the recognition of public documents; points achieved under the conditions of enrolment; date of enrolment; commendations and awards; date of withdrawal; changes of department, study programme or stream during the study; measures imposed for breaches of academic discipline; date of completion of the specialist study; participation in mobility or exchange; SEMESTER; SUBJECTS; notes
+14 | o | HEI | keeps the registry books for the specialist study on form VŠO-SP (annex 6) | c: PASSIVE
+15 | d* | BOOK | for the third cycle, contains: SERIAL; data on the student (PERSONAL); STATUS; data on the higher education institution completed (name, place, academic year, number of the diploma); TRANSFER; recognition of a foreign diploma (number and date of the decision, name of the body that recognised it); date of enrolment in the doctoral study; commendations and awards; date of withdrawal from it; changes during the study (department, study programme or stream) and measures imposed for breaches of academic discipline; date of defence of the doctoral dissertation; date of completion of the third cycle; participation in mobility or exchange; notes
+16.1 | o | HEI | keeps the registry books for the third cycle on form VŠO-III (annex 7) | c: PASSIVE
+16.2 | o | HEI | enters the data on one student on two pages of the prescribed form | c: PASSIVE | v: page_count=2
+17 | d* | BOOK | for the programme of lifelong and non-cyclic education, contains: name of the programme; kinds of programme (micro-qualifications, summer or winter schools, free modules); SERIAL; data on the student or candidate (PERSONAL); PRIOR (name, place, school year, number of the diploma or certificate and general success); data on the recognition of public documents; date of enrolment in the programme; date of withdrawal from it; date of the final examination (if provided for); date of completion of the programme; SUBJECTS; notes
+18.1 | o | HEI | keeps the registry books for the programme of lifelong and non-cyclic education on form VŠO-NO (annex 8), with the prescribed content, analogously to the format kept for regular forms of education | c: PASSIVE
+18.2 | o | HEI | enters the data on one student on two pages of the prescribed form | c: PASSIVE | v: page_count=2
+19 | d* | BOOK | for incoming students in mobility, contains: file number; data on the student (surname, one parent's name and name, passport number or personal identification number, date, place and state of birth, place and state of residence); home institution of study (in the original language); its place and state; field of study; mobility programme; type of mobility; period of mobility; semester of enrolment; department; notes
+20.1 | o | HEI | keeps the registry books for incoming students in mobility on form VŠO-M (annex 9) | c: PASSIVE
+20.2 | o | HEI | enters the data on one student on two pages of the prescribed form | c: PASSIVE | v: page_count=2
+20.3 | p | HEI | keeps the registry books of incoming students in mobility separately for each cycle or in one book for all cycles | c: PASSIVE
+21.1 | o | HEI | keeps the registry books for the first, integrated and third cycle in books of format A3 (landscape, hard binding, sewn, single-colour print 1/1) | c: PASSIVE | v: format=A3 | q: Matične knjige za prvi...jednobojna 1/1)
+21.1 | o | HEI | prints or enters the registry books for the total number of students enrolling in a cycle of the institution in one study year | c: first, integrated and third cycle;the prescribed technical way of printing and binding allows it;PASSIVE | q: a štampaju odnosno...štampanja i uvezivanja
+21.1 | p | HEI | leaves 20 blank pages for students transferring from other institutions | c: first, integrated and third cycle | v: page_count=20 | q: s mogućnosti ostavljanja...visokoškolskih ustanova
+21.2 | o | HEI | keeps the registry books of the second cycle, the professional, dual and specialist study, the programme of lifelong and non-cyclic education and incoming students in mobility in books of format A4 (portrait, hard binding, sewn, single-colour print 1/1) | c: PASSIVE | v: format=A4 | q: Matične knjige drugog...jednobojna 1/1)
+21.2 | o | HEI | prints or enters the registry books for the total number of students enrolling in a cycle of the institution in one study year | c: the books of st. 2;the prescribed technical way of printing and binding allows it;PASSIVE | q: a štampaju odnosno...štampanja i uvezivanja
+21.2 | p | HEI | leaves 20 blank pages for students transferring from other institutions | c: the books of st. 2 | v: page_count=20 | q: s mogućnosti ostavljanja...visokoškolskih ustanova
+21.3 | o | HEI | enters in the registry books of st. 1 and 2 the data on students enrolling in the study for the first time in one study year | c: PASSIVE | r: čl. 21 st. 1;čl. 21 st. 2
+21.4 | d | BOOK | of st. 1 and 2 begins with serial number one and ends with the number that marks the total of students enrolled in the first year in one study year | r: čl. 21 st. 1;čl. 21 st. 2
+21.5 | o | HEI | uses the same forms and keeps the registry books as one for all students: full-time, part-time, full-time self-financing and distance learning (DL) | c: PASSIVE
+21.6 | o | HEI | keeps the registry books permanently | c: PASSIVE | v: retention=permanent
+22.1 | o | HEI | enters all data of the registry books in its single information system | c: PASSIVE
+22.2 | o | SERV | is responsible for the entry or check of the registry data on students in the single information system and answers for the accuracy of the data entered
+22.3 | o | SERV | enters the general (registry) data of čl. 3, 5, 7, 9, 11, 13, 15 and 19 in the single information system at the latest 30 days after the start of teaching | c: registry books of the cycles, the professional, integrated, dual and specialist study and incoming students in mobility;PASSIVE, st. 2 makes the student service responsible for the entry | v: deadline_days=30, deadline_from=start of teaching | r: čl. 3;čl. 5;čl. 7;čl. 9;čl. 11;čl. 13;čl. 15;čl. 19
+22.4 | o | SERV | enters the general (registry) data of čl. 17 in the single information system at the latest 15 days after the start of teaching | c: programmes of lifelong and non-cyclic education (micro-qualifications, summer or winter schools, free modules);PASSIVE, st. 2 makes the student service responsible for the entry | v: deadline_days=15, deadline_from=start of teaching | r: čl. 17
+22.5 | o | HEI | prints the registry books of st. 3 at the latest 40 days after the start of teaching | c: PASSIVE | v: deadline_days=40, deadline_from=start of teaching | r: čl. 22 st. 3;čl. 22 st. 2
+22.6 | o | HEI | prints the registry books of st. 4 at the latest 30 days after the start of teaching | c: PASSIVE | v: deadline_days=30, deadline_from=start of teaching | r: čl. 22 st. 4;čl. 22 st. 2
+23.1 | o | HEI | updates the registry books in line with changes, at the latest 15 days after the change is recorded | c: PASSIVE | v: deadline_days=15, deadline_from=recording of the change
+23.2 | o | HEI | enters all changes in the registry book in ink or ballpoint pen | c: PASSIVE
+23.3 | o | HEI | corrects a wrong entry by crossing it out with a red ballpoint pen so that it stays legible and writing the right text above it with a blue one | c: PASSIVE
+23.4 | o | HEI | changes data by crossing out the entry with a red pen so that it stays legible, writing the new text below it and the reason in the column 'Napomena', with the seal and signature of the authorised person | c: PASSIVE
+23.5 | o | HEI | closes and certifies the registry books at the latest ten days from the day they were printed under čl. 22 | c: PASSIVE | v: deadline_days=10, deadline_from=printing of the registry books | r: čl. 22
+24.1 | o | HEI | keeps electronic registry books through the single information system | c: for students enrolling under the Bologna system | q: Za studente...informacionog sistema
+24.1 | o | SERV | enters and processes the data of the electronic registry books | c: for students enrolling under the Bologna system | q: unos i obradu podataka vrši studentska služba visokoškolske ustanove
+24.2 | o | HEI | is responsible, itself or through its competent services under its general acts, for the protection and keeping of the data in its single information system
+25.1 | o | HSERV | certifies by signature the accuracy of the data in the registry book | c: after the cycle of education is completed, interrupted, or the student withdraws from the institution
+25.2 | o | dean and head of the student service (dekan i rukovodilac studentske službe) | answer for the accuracy of the data entered in the registry books
+26 | o | HEI | marks the registry books with Roman numerals, from the students' first study year of enrolment | c: PASSIVE | q: Matične knjige označavaju se rimskim brojevima, počev od prve upisne studijske godine studenata
+26..a | o | HEI | begins with the Roman numeral I in the study year 2024/2025 | c: PASSIVE | v: academic_year=2024/2025
+26..b | o | HEI | goes on with Roman numerals in order in the following study years | c: PASSIVE
+26..c | p | HEI | keeps the registry books also by department | c: besides the study year of enrolment and the Roman numeral of the book, the full name of the department is entered
+27 | o* | SERV | keeps, with the registry books, a register (alphabetical register) of enrolled students that contains: serial number; student's surname and name; file number; number of the registry book and number in it; notes
+28.1 | o | HEI | keeps the register of enrolled students in books of format A4 (portrait, hard binding, sewn, single-colour print 1/1), printed for one study year | c: PASSIVE | v: format=A4
+28.2 | d | register of enrolled students (registar upisanih studenata) | its content is prescribed by form VŠO-R (annex 10)
+28.3 | o | HEI | keeps the register permanently | c: PASSIVE | v: retention=permanent
+29.1 | o | HEI | enters data in the register of enrolled students electronically through its single information system | c: PASSIVE
+29.2 | o | HEI | prints the entered data from the electronic database in the form of čl. 28 st. 2, and has them bound and certified in line with čl. 28 st. 1 | c: PASSIVE;čl. 28 st. 1 prescribes the binding but no certification | r: čl. 28 st. 1;čl. 28 st. 2
+30 | o* | HEI | keeps through the student service books of records of issued diplomas, certificates, attestations, decisions and diploma supplements for: professional study; first cycle; integrated study; dual study; second cycle; specialist study; third cycle; programme of lifelong and non-cyclic education; registry books of incoming students in mobility
+31 | d* | DBOOK | for the professional study that gives access to the first cycle, contains: RECORD; date of defence of the professional thesis or of completion of the study; title acquired (stečeno zvanje); date of issue; issue of duplicates; taking away of the title of specialist; handwritten signature of the responsible person; notes | c: item j) names the title of specialist (zvanje specijaliste), though the book is of the professional study
+32 | d | DBOOK | for the professional study, its content is prescribed by form VŠO-ST-D (annex 11)
+33 | d* | DBOOK | for the first cycle, contains: RECORD; date of defence of the final thesis; academic title and professional title acquired; date of issue; issue of a duplicate; data on the annulment of the diploma; handwritten signature of the responsible person; notes
+34 | d | DBOOK | for the first cycle, its content is prescribed by form VŠO-I-D (annex 12)
+35 | d* | DBOOK | for the integrated study, contains: RECORD; date of defence of the final thesis or of the tezarij; academic title and professional title acquired; date of issue; issue of a duplicate; data on the taking away of the professional title; handwritten signature of the responsible person; notes
+36 | d | DBOOK | for the integrated study, its content is prescribed by form VŠO-II-i-D (annex 13)
+37 | d* | DBOOK | for the dual study, contains: RECORD; name of the entity with which the dual study is organised; date of defence of the final thesis; academic title and professional title acquired; date of issue; issue of a duplicate; data on the annulment of the diploma; handwritten signature of the responsible person; notes
+38 | d | DBOOK | its content is prescribed by form VŠO-DS-D (annex 14), with the prescribed content, analogously to the format kept for regular forms of education | c: the text says 'for the first cycle'; the article's title, the form's mark and čl. 37 show that the dual study is meant
+39 | d* | DBOOK | for the second cycle, contains: RECORD; date of defence of the final thesis; academic title and professional title acquired; date of issue; issue of a duplicate; data on the taking away of the professional title; handwritten signature of the responsible person; notes
+40 | d | DBOOK | for the second cycle, its content is prescribed by form VŠO-II-D (annex 15)
+41 | d* | DBOOK | for the specialist study, contains: RECORD; date of defence of the specialist thesis or of completion of the specialist study; title acquired (stečeno zvanje); date of issue; issue of a duplicate; taking away of the title of specialist; handwritten signature of the responsible person; notes
+42 | d | DBOOK | for the specialist study, its content is prescribed by form VŠO-SP-D (annex 16)
+43 | d* | DBOOK | for the third cycle, contains: RECORD; date of defence of the doctoral thesis; academic title and scientific title acquired; date of issue; issue of a duplicate; taking away of the scientific title of doctor; handwritten signature of the responsible person; notes
+44 | d | DBOOK | for the third cycle, its content is prescribed by form VŠO-III-D (annex 17)
+45 | d* | book of records of issued certificates (knjiga evidencija izdatih certifikata) | for the programme of lifelong and non-cyclic education, contains: name of the programme; kinds of programme; serial number (number of the certificate); file number; surname, one parent's name and name; programme; average grade during the study; date of defence of the final thesis (if provided for) or of completion of the programme; title acquired (if awarded); date of issue of the diploma or certificate; issue of a duplicate; data on the annulment of the certificate or qualification; handwritten signature of the responsible person; notes
+46 | d | book of records of issued certificates (knjiga evidencija izdatih certifikata) | its content is prescribed by form VŠO-NO-D (annex 18), with the prescribed content, analogously to the format kept for regular forms of education
+47.1 | d* | book of records of decisions on professional or academic recognition of qualifications (knjiga evidencija izdatih rješenja) | contains: serial number; name and surname; date of birth; place; state of birth; name of the higher education qualification to be recognised; number of the diploma; date it was acquired; name of the institution and faculty where the qualification was acquired; name of the state where the diploma was acquired; reason for the application or legal interest in recognition
+47.2 | o | HEI | keeps the books of records of st. 1 separately for professional and for academic recognition | r: čl. 47 st. 1
+48 | d* | book of records of issued attestations of equivalence of an earlier academic title (knjiga evidencija izdatih uvjerenja o ekvivalenciji) | contains: serial number; name and surname of the applicant; date of birth; place; municipality; state; kinds of study; name of the higher education institution and member unit; date of issue of the diploma
+49.1 | o | HEI | keeps the books of records of issued diplomas on the prescribed forms, with the data on one student or candidate on one page | c: PASSIVE | v: page_count=1 | q: Knjige evidencija...studenta/kandidata
+49.1 | o | HEI | prints a book of records for at most 500 students who complete a cycle or graduate in one study year | c: the prescribed technical way of printing and binding allows it;PASSIVE | v: count_max=500 | q: štampa se za najviše...štampanja i uvezivanja
+49.2 | p | HEI | keeps the books of records of issued diplomas for several study years | c: the study years are marked on the title pages of the books;PASSIVE | r: čl. 49 st. 1
+49.3 | o | HEI | keeps the books of records of issued diplomas in volumes of format A4 (portrait, hard binding, sewn, single-colour print 1/1) | c: PASSIVE | v: format=A4 | r: čl. 49 st. 1
+49.4 | o | HEI | enters the data in the books of records in ink or ballpoint pen | c: PASSIVE | r: čl. 49 st. 1
+49.5 | o | HEI | keeps the books of records of issued diplomas permanently | c: PASSIVE | v: retention=permanent
+50 | o | HEI | marks the books of records of issued diplomas for all cycles and programmes with Roman numerals from I, beginning with the study year 2024/2025 | c: PASSIVE | v: academic_year=2024/2025
+51 | d | BOOK | for students of the pre-Bologna system, its appearance and content are prescribed by the rulebook on registry books and records of issued diplomas at higher education institutions and universities (Službeni list SR BiH 26/91, Službeni list R BiH 17/93) | r: Pravilnik o načinu vođenja matičnih knjiga i evidencija o izdatim diplomama u visokoškolskim ustanovama i univerzitetima (SR BiH 26/91, R BiH 17/93)
+52 | d | RB | enters into force the day after its publication in the Službene novine Kantona Sarajevo and applies from the academic year 2024/2025 | v: entry_into_force_days=1, academic_year=2024/2025
+@ canton-sarajevo/pravilnik-o-sadrzaju-javnih-isprava
+1 | d | RB | prescribes the kinds and content of the public documents that higher education institutions in the territory of Kanton Sarajevo issue on the basis of official records
+2..a | d | PD | diploma of the title acquired after completing a professional study, first, second, integrated, specialist, third cycle or interdisciplinary study
+2..b | d | PD | diploma supplement (dodatak diplomi)
+2..c | d | PD | attestation (uvjerenje) of a completed study, of a title acquired, of examinations passed, of the equivalence of an earlier title with the new one
+2..d | d | PD | student record book (indeks) or a corresponding identification document
+2..e | d | PD | decision on the recognition of qualifications | c: the decision is not limited to academic recognition
+2..f | d | PD | certificate (certifikat)
+2..g | d | PD | other public documents in line with the law | r: HEL
+3.1 | d | DIP | is the public document that proves that a qualification is the result of a successfully completed cycle of study; it contains the name of the institution, faculty, academy or institute that issues it, and the academic title and title (zvanje) its holder acquired
+3.2 | d | DIP | of the professional study: 21 cm x 29,7 cm, printed on Obrazac 1 | v: format_mm=210 x 297
+3.3 | d | DIP | of the first cycle: 21 cm x 29,7 cm, printed on Obrazac 2 | v: format_mm=210 x 297
+3.4 | d | DIP | of the second cycle: 25 cm x 35 cm, printed on Obrazac 3 | v: format_mm=250 x 350
+3.5 | d | DIP | of the integrated study: 25 cm x 35 cm, printed on Obrazac 4 | v: format_mm=250 x 350
+3.6 | d | DIP | of the specialist study: 25 cm x 35 cm, printed on Obrazac 5 | v: format_mm=250 x 350
+3.7 | d | DIP | of the third cycle: 29,7 cm x 42 cm, printed on Obrazac 6 | v: format_mm=297 x 420
+3.8 | d | DIP | of the dual study: 21 cm x 29,7 cm, printed in line with the form of st. 3 (Obrazac 2, first cycle), naming also the entity with which the dual study is organised | v: format_mm=210 x 297 | r: čl. 3 st. 3
+4.1 | d | DIP | of the first cycle of an interdisciplinary study: 21 cm x 29,7 cm, printed on Obrazac 7 | c: UNITS | v: format_mm=210 x 297
+4.2 | d | DIP | of the second cycle of an interdisciplinary study: 25 cm x 35 cm, printed on Obrazac 7.1 | c: UNITS | v: format_mm=250 x 350
+4.3 | d | DIP | of an integrated interdisciplinary study: 25 cm x 35 cm, printed on Obrazac 7.2 | c: UNITS | v: format_mm=250 x 350
+4.4 | d | DIP | of the third cycle of an interdisciplinary study: 29,7 cm x 42 cm, printed on Obrazac 7.3 | c: UNITS | v: format_mm=297 x 420
+4.5 | d | DIP | of the second cycle: 25 cm x 35 cm, printed on Obrazac 7.4 | c: CENTRE organises the study | v: format_mm=250 x 350
+4.6 | d | DIP | of the third cycle: 29,7 cm x 42 cm, printed on Obrazac 7.5 | c: CENTRE organises the study | v: format_mm=297 x 420
+5.1 | d | DIP | of the first cycle at FIN: 21 cm x 29,7 cm, printed on Obrazac 8 | v: format_mm=210 x 297
+5.2 | d | DIP | of the second cycle at FIN: 25 cm x 35 cm, printed on Obrazac 8.1 | v: format_mm=250 x 350
+5.3 | d | DIP | of the third cycle at FIN: 29,7 cm x 42 cm, printed on Obrazac 8.2 | v: format_mm=297 x 420
+5.4 | d | DIP | of the first cycle at KBF: 21 cm x 29,7 cm, printed on Obrazac 9 | v: format_mm=210 x 297
+5.5 | d | DIP | of the second cycle at KBF: 29,7 cm x 42 cm, printed on Obrazac 9.1 | v: format_mm=297 x 420
+5.6 | d | DIP | of the integrated study at KBF: 29,7 cm x 42 cm, printed on Obrazac 9.2 | v: format_mm=297 x 420
+5.7 | d | DIP | of the third cycle at KBF: 29,7 cm x 42 cm, printed on Obrazac 9.3 | v: format_mm=297 x 420
+5.8 | d | DIP | every diploma of KBF bears the ornament of the Croatian wattle (hrvatski pleter)
+5.9 | d | DIP | joint, of the second cycle carried out by FIN, KBF and the Orthodox Theological Faculty Sv. Vasilije Ostroški in Foča: 29,7 cm x 42 cm, printed on Obrazac 10 | v: format_mm=297 x 420
+6.1.a | o | HEI | issues a joint diploma (zajednička diploma) | c: it organises a joint or double study
+6.1.b | o | HEI | issues a double diploma (dvojna diploma) | c: it organises a joint or double study
+6.2 | d | DIP | joint, of the first cycle: 21 cm x 29,7 cm, printed on Obrazac 11 | c: two or more higher education institutions organise the study | v: format_mm=210 x 297
+6.3 | d | DIP | joint, of the second cycle: 25 cm x 35 cm, printed on Obrazac 11.1 | c: two or more higher education institutions organise the study | v: format_mm=250 x 350
+6.4 | d | DIP | joint, of the integrated study programme: 25 cm x 35 cm, printed on Obrazac 11.2 | c: two or more higher education institutions organise the study | v: format_mm=250 x 350
+6.5 | d | DIP | joint, of the third cycle: 29,7 cm x 42 cm, printed on Obrazac 11.3 | c: two or more higher education institutions organise the study | v: format_mm=297 x 420
+6.6 | o | HEI | uses the form of the joint diploma of st. 2, 3, 4 and 5 | c: an institution of Kanton Sarajevo organises the joint study with one from outside it;the holder of the joint study programme is the institution of Kanton Sarajevo;PASSIVE | r: čl. 6 st. 2;čl. 6 st. 3;čl. 6 st. 4;čl. 6 st. 5
+6.7 | o | HEI | defines the form of the joint diploma by the institutions' agreement on carrying out the joint study programme | c: an institution of Kanton Sarajevo organises the joint study with one from outside it;no holder of the programme is named, or both institutions hold it equally;PASSIVE
+6.8 | o | HEI | issues a double diploma after a completed combined study programme of two higher education institutions, in line with their signed agreement | c: PASSIVE
+7 | o | HEI | puts a note in the diploma supplement that the study was completed under an individualised or individual programme | c: the study was completed under such a programme;PASSIVE
+8.1 | o | HEI | certifies original diplomas with its dry seal | c: THEO;PASSIVE
+8.2 | o | HEI | certifies the diploma supplement with its stamp | c: THEO;PASSIVE
+9.1 | o | HHEI and HMU | sign the diploma and the diploma supplement | c: THEO
+9.2 | o | HHEI (each institution of the joint programme) | sign the joint diploma and its supplement
+9.3 | o | HEI | has the double diploma and its supplement signed in line with the institutions' agreement on the combined study programme | c: PASSIVE
+9.4 | o | HHEI and HMU (each member unit of the study) | sign the diploma of an interdisciplinary study and its supplement
+9.5 | o | University of Sarajevo (rector; rektor) and director of the Centre | sign the diploma and supplement of the interdisciplinary studies organised by CENTRE
+10.1 | o | HEI | issues the diploma supplement with the diploma, for a more detailed insight into the level, nature, content, system and rules of study and the student's results | c: PASSIVE
+10.2 | d* | SUP | contains: identification of the holder of the qualification; name of the qualification; name of the study programme and level of the cycle; results achieved during the study; mode of study; system and rules of study; academic and professional possibilities the qualification gives; professional status of the holder; possibilities of enrolment at the next level; additional information; certification
+10.3 | d | SUP | 21 cm x 29,7 cm, printed on Obrazac 12 | v: format_mm=210 x 297
+10.4 | d | SUP | issued by KBF: 21 cm x 29,7 cm, printed on Obrazac 12.1 | v: format_mm=210 x 297 | q: Dodatak diplomi koji izdaje...Obrascu 12.1
+10.4 | p | KBF | adapts the part of the supplement's table on the final thesis and final examination (Tezarij) in a given cycle | q: uz mogućnost prilagodbe...ciklusu studija
+11.1 | o | HEI | issues an attestation of completed study, until the diploma is issued | c: to a student who has successfully met all obligations of the study programme
+11.2 | d | ATT | of completed study: 21 cm x 29,7 cm, printed on Obrazac 13 | v: format_mm=210 x 297
+11.3 | d | ATT | of examinations passed: 21 cm x 29,7 cm, printed on Obrazac 13.1 | v: format_mm=210 x 297
+11.4 | d | ATT | of a title acquired: 21 cm x 29,7 cm, printed on Obrazac 13.2 | v: format_mm=210 x 297
+11.5 | d | ATT | of the equivalence of an earlier title with the new one: 21 cm x 29,7 cm, printed on Obrazac 13.3 | v: format_mm=210 x 297
+11.6 | o | HMU | signs the attestations of čl. 11, which are certified with the appropriate stamp
+12.1 | o* | HEM | the decision on recognition contains at least: name of the member unit or institution that recognises; number and date of the decision; personal data of the applicant or holder of the qualification; reason for the application or legal interest in recognition; data on the foreign institution where the qualification was acquired; name of the qualification to be recognised; the academic, professional or scientific/artistic title recognised, in line with the rulebook and the list of titles of Kanton Sarajevo | r: Pravilnik o sticanju i korištenju akademskih titula, stručnih i naučnih/umjetničkih zvanja na visokoškolskim ustanovama na području Kantona Sarajevo
+12.2 | o | HEM | states in the decision only the original name or title acquired at the foreign institution | c: the title is not recognised under the regulations of st. 1 tač. g;PASSIVE | r: čl. 12 st. 1 tač. g
+12.3 | o | HEM | states in the decision also the recognised level and kind of study and the rights to join the next level or go on with the education begun | c: decision on academic recognition of a study that was begun;PASSIVE
+12.4 | d | decision on recognition of qualifications (rješenje o priznavanju kvalifikacija) | 21 cm x 29,7 cm, printed on Obrazac 14 | v: format_mm=210 x 297
+12.5 | o | HMU | signs the decision on academic recognition, which is certified with the member unit's stamp
+12.6 | o | HHEI | signs the decision on academic recognition, which is certified with the institution's stamp | c: the qualification comes from an interdisciplinary or multidisciplinary study programme
+12.7 | o | HHEI | signs the decision on professional recognition, which is certified with the institution's stamp
+13.1 | d | CERT | is a public document that confirms a 'micro-qualification' after non-cyclic forms of education; it is not equivalent to a diploma
+13.2 | o | HEM | keeps the records of certificates
+13.3 | d* | CERT | contains at least: name of the institution or member unit that issues it; name and surname of the holder; name of the micro-qualification and description of the programme; learning outcomes and competences; number of ECTS credits awarded, if the programme provides for it; protocol number and date; certification
+13.4 | d | CERT | 21 cm x 29,7 cm, printed on Obrazac 15 | v: format_mm=210 x 297
+13.5 | o | HMU and leader of the programme (voditelj programa) | sign the certificate, which is certified with the appropriate stamp
+13.6 | p | HEM | issues a certificate supplement to the participant with the certificate, for a more detailed insight into the level, nature and content of the programme | c: PASSIVE
+13.7 | d | certificate supplement (dodatak certifikatu) | 21 cm x 29,7 cm, printed on Obrazac 15.1 | v: format_mm=210 x 297
+14.1 | o | HEM | issues a record book (indeks) to a person who acquires the status of student
+14.2 | d | INDEX | a book with a block of 105 mm x 172 mm and covers of 110 mm x 177 mm, hard, dark blue, with the institution's logo pressed in; its pages are on 80-gram paper, lightly tinted, with the institution's coat of arms behind the text of each right-hand page | v: format_mm=105 x 172, cover_format_mm=110 x 177, paper_weight_g_per_m2=80
+14.3 | d | INDEX | contains general data on the institution or member unit, data on the student and on the study, the names of the subjects under the study programme and teaching plan, the signature of the head of the member unit and the certification
+14.4 | c | KBF | prescribes by a general act the form, shape and content of the record book
+15.1 | o | HEM | prints the public documents of the rulebook in one of the official languages of BiH and in English | c: except the record book of čl. 14;PASSIVE | r: čl. 14 | q: Javne isprave...na engleskom jeziku
+15.1 | o | KBF | prints public documents also in Latin | q: uz izuzetak Univerziteta...latinskom jeziku
+15.2 | o | HEM | prints the public documents also in the other foreign language of the programme | c: the study programme is carried out partly or wholly in a foreign language other than English;the student asks for it;PASSIVE
+15.3 | o | HEM | prints the public documents of čl. 11, 12 and 13 in English | c: the student asks for it;PASSIVE | r: čl. 11;čl. 12;čl. 13
+15.4 | o | member unit (članica) | makes the translation of the public documents of the rulebook and answers for its accuracy in the foreign language
+15.5 | p | HEM | prints public documents in two languages as one document adapted to that, in the format the rulebook prescribes | c: except the record book;AMEND;PASSIVE | q: Javne isprave, izuzev...propisanim ovim pravilnikom
+15.5 | d | DIP | of the first cycle, when printed in two languages as one document: 25 cm x 35 cm | c: AMEND | v: format_mm=250 x 350 | q: uz izuzetak diplome...25 cm x 35 cm | r: čl. 3 st. 3
+15.6 | o | HEM | uses one of the official languages of BiH in a public document printed in two languages | c: AMEND;PASSIVE
+16.1 | o | HEI | states academic titles and professional and scientific/artistic titles on public documents in the masculine as well as the feminine grammatical gender | c: PASSIVE
+16.2 | o | student | submits to the member unit, when enrolling in the first year, a request or statement in which gender the titles are to be stated on the student's public documents
+16.3 | o | student | submits the request of st. 2 when enrolling in a higher year | c: the student enrols in a higher year after the rulebook enters into force | r: čl. 16 st. 2
+16.4 | d | RB | the use of the masculine or feminine gender in it includes both genders
+17 | d | form (obrazac) | the forms named in čl. 3, 4, 5, 6, 10, 11, 12 and 13 are part of the rulebook | r: čl. 3;čl. 4;čl. 5;čl. 6;čl. 10;čl. 11;čl. 12;čl. 13
+18 | d | RB | the earlier rulebook on the content of public documents (Službeni list SRBiH 26/91, Službeni list RBiH 17/93) applies instead to students of the pre-Bologna system | r: Pravilnik o sadržaju javnih isprava koje izdaju univerziteti i visokoškolske ustanove (SRBiH 26/91, RBiH 17/93)
+19 | d | RB | ends the rulebook on the content of public documents of 49/19 on the day it enters into force | r: Pravilnik o sadržaju javnih isprava koje izdaju visokoškolske ustanove na području Kantona Sarajevo (49/19)
+20 | d | RB | enters into force the day after its publication in the Službene novine Kantona Sarajevo | v: entry_into_force_days=1
+@ canton-sarajevo/pravilnik-o-registru-studentskih-organizacija-na-podrucju-kantona-sarajevo
+1 | d | RB | prescribes the content and way of keeping the Register of student organisations in Kanton Sarajevo, the procedure of application, the conditions of entry in it and deletion from it, and other questions of entry
+2.1 | d | student association (udruženje studenata) | is an association of citizens founded voluntarily and entered in the prescribed records under the FBiH law on associations and foundations and the cantonal law on student organisation, whose members are in the majority students and whose activity serves a common or general interest or aim, first of all students' needs in higher education, science, culture, sport, health, ecology and other fields of interest to its members | r: Zakon o udruženjima i fondacijama (FBiH, 45/02);LSO
+2.2.a | d | SOF | the Students' Union of Kanton Sarajevo (Unija studenata)
+2.2.b | d | SOF | the students' parliament of higher education institutions (studentski parlament)
+2.2.c | d | SOF | the students' council of an organisational unit of a higher education institution (studentsko vijeće)
+2.3 | d | Students' Union (Unija studenata Kantona Sarajevo) | is the association of the students' parliaments organised at licensed and accredited higher education institutions in Kanton Sarajevo; it aligns their work in joint programmes, discusses questions of common interest to students and leads activities in international cooperation
+2.4 | d | students' parliament (studentski parlament) | is the elected representative body of students that represents the interests of students organised at the higher education institutions of Kanton Sarajevo, and of other student organisations of those institutions
+2.5 | d | COUNCIL | is set up at an organisational unit (faculty or academy) of a higher education institution and acts at its level, in line with the general acts of the institution and the unit and its own general act
+3.1 | p | SO | is founded at a licensed and accredited higher education institution entered in the Register of accredited higher education institutions kept by the Ministry, and at its organisational units | c: PASSIVE
+3.2 | d | SO | acquires legal personality by entry in the register at the Ministry of Justice and Administration of Kanton Sarajevo and in the Register of čl. 1 | c: after meeting the conditions in line with the law | r: čl. 1;LSO
+4.1 | c | MIN14 | carries out the procedure of entry of student organisations in the Register
+4.2 | o | REP | submits to the Ministry the application for entry in the Register, in two copies, on the form of entry (Obrazac upisa) | v: copies=2
+4.3 | o | REP | the data in the form of entry are in line with the general act of the student organisation or the decisions of its competent bodies | c: PASSIVE
+4.4.a | o | REP | encloses with the application the decision on entry in the Register of associations and foundations issued by the Ministry of Justice and Administration of Kanton Sarajevo | c: COPY
+4.4.b | o | REP | encloses with the application the statute of the organisation | c: COPY
+4.4.c | o | REP | encloses with the application the aims of founding from the general act of the student organisation | c: COPY;the form of entry (Obrazac upisa) does not list this annex
+4.4.d | o | REP | encloses with the application the decision of the association's competent body appointing the person or persons who represent it in legal transactions | c: COPY
+4.4.e | o | REP | encloses with the application a copy of the identity card of the person or persons authorised to represent it | c: COPY
+5.1 | o | MIN14 | makes the decision on entry in the Register within 30 days from receipt of the student organisation's complete application | v: deadline_days=30, deadline_from=receipt of the complete application
+5.2 | o | MIN14 | asks in writing that the student organisation remedy the defects | c: the organisation does not meet a condition of entry, or the aims of its founding are contrary to the law | q: Ukoliko Ministarstvo utvrdi...otkloni nedostatke
+5.2 | o | SO | remedies the defects within 15 days from receipt of the notice | c: the organisation does not meet a condition of entry, or the aims of its founding are contrary to the law | v: deadline_days=15, deadline_from=receipt of the notice | q: studentska organizacija otkloni...prijema obavještenja
+5.3 | o | MIN14 | makes a decision dismissing (odbacuje) the application for entry | c: the organisation does not remedy the defects found within the period set
+5.4 | x | SO | appeals against the decision of st. 1 or st. 3 | q: Protiv rješenja iz st. (1) i (3) nije dopuštena žalba | r: čl. 5 st. 1;čl. 5 st. 3
+5.4 | p | SO | starts a dispute before the Cantonal Court in Sarajevo against the decision of st. 1 or st. 3 | q: se može pokrenuti spor pred Kantonalnim sudom u Sarajevu | r: čl. 5 st. 1;čl. 5 st. 3
+5.5 | o | MIN14 | enters the student organisation in the Register on the basis of the decision on entry | c: PASSIVE
+6.1 | d* | REGSO | is a hard-bound book with dark blue covers, format A-3, of 250 white leaves (500 numbered pages), with columns for: serial number and date of entry; register number; name, short name and address of the seat; number and date of the decision on entry; aims and activity; data on the person authorised to represent; changes of status; end of work, number and date of the act on it; number and date of the decision on deletion; notes | v: format=A3, count_leaves=250, count_pages=500
+6.2 | d | REGSO | its front cover bears in white Latin capitals, Times New Roman bold, in the upper left corner (size 16) the names of the state, entity, canton and Ministry, and in the middle (size 18) the title of the Register | v: font_size_header=16, font_size_title=18
+6.3 | d | REGSO | the inside of its front cover bears in black Times New Roman bold the title of the instruction for keeping the Register (capitals, size 14) and below it the text of st. 5 to 8 (size 12) | v: font_size_title=14, font_size_text=12 | r: čl. 6 st. 5;čl. 6 st. 6;čl. 6 st. 7;čl. 6 st. 8
+6.4 | d | REGSO | its first page bears the title in black capitals, Times New Roman 18 bold; the columns of st. 1 run from the second page to the end | v: font_size_title=18 | r: čl. 6 st. 1
+6.5 | o | MIN14 | enters data in the Register in blue ink or with a blue ballpoint pen | c: PASSIVE
+6.6 | o | MIN14 | corrects a wrong entry by crossing it out with a red ballpoint pen so that it stays legible and writing the right text above it with a blue one | c: PASSIVE
+6.7 | o | MIN14 | changes data by crossing out the entry with a red ballpoint pen so that it stays legible, writing the new text below it with a blue one and the reason in the column 'Napomene' | c: PASSIVE;the text speaks of a 'wrongly entered' text here too
+6.8 | o | MIN14 | deletes a student organisation by circling the serial number and crossing out columns a) to g) in red, writing in columns h) and i) in blue the number and date of the act on the end of work or of the Ministry's decision on deletion, and the reason in column j) | c: PASSIVE | r: čl. 6 st. 1
+6.9 | o | MIN14 | makes of its own motion a separate decision on the deletion of a student organisation from the Register | q: O brisanju...posebno rješenje
+6.9 | x | SO | appeals against the decision on deletion | q: protiv kojeg se ne može izjaviti žalba
+6.9 | p | SO | starts an administrative dispute against the decision on deletion | q: se može pokrenuti upravni spor
+7.1 | o | MIN14 | gives every student organisation a register number on entry in the Register | c: PASSIVE
+7.2 | d | register number (registarski broj) | is set by the order of entry and a four-digit mark of the year of entry | v: year_digits=4 | r: čl. 7 st. 1
+7.3 | x | MIN14 | gives a student organisation more than one register number, changes it, or gives it to another student organisation after the first has ceased to exist | c: PASSIVE | v: count_max=1
+8.1.a | o | REP | reports without delay every change of the statute of the student organisation
+8.1.b | o | REP | reports without delay every change of the name of the student organisation
+8.1.c | o | REP | reports without delay every change of the short name of the student organisation
+8.1.d | o | REP | reports without delay every change of the address of the seat of the student organisation
+8.1.e | o | REP | reports without delay every change of the person authorised to represent and of the members of the management bodies of the student organisation
+8.1.f | o | REP | reports without delay every merger, division and other change of status of the student organisation
+8.1.g | o | REP | delivers without delay the competent body's decision on the end of work or the ban of the student organisation
+8.2 | o | REP | submits the application for entry of changes on the form of change (Obrazac promjene), with evidence depending on the change | c: PASSIVE
+8.3 | o | MIN14 | makes a decision on the entry of a change of the data of st. 1 in the Register | q: O upisu promjene...donosi rješenje | r: čl. 8 st. 1
+8.3 | x | SO | appeals against the decision on the entry of a change | q: protiv kojeg nije dopuštena žalba
+8.3 | p | SO | starts an administrative dispute against the decision on the entry of a change | q: se može pokrenuti upravni spor
+9.1 | c | MIN14 | supervises the lawfulness of the work of a student organisation in line with the law | r: LSO
+10.1.a | d | SO | may cease to work on the basis of a decision of its competent body
+10.1.b | d | SO | may cease to work by force of law | c: it acts contrary to the law on associations and foundations of FBiH | r: Zakon o udruženjima i fondacijama (FBiH, 45/02)
+10.1.c | d | SO | may cease to work when it does not carry out its activity towards its aims for at least two full calendar years | c: without justified reasons | v: period_years_min=2
+10.2 | o | MIN14 | makes a decision on deleting the student organisation from the Register | c: the cases of st. 1 | r: čl. 10 st. 1
+10.3 | x | SO | appeals against the decision of st. 2 | q: nije dopuštena žalba | r: čl. 10 st. 2
+10.3 | p | SO | starts an administrative dispute against the decision of st. 2 | q: se može pokrenuti upravni spor | r: čl. 10 st. 2
+11.1 | d | REGSO | its content is public
+11.2 | o | MIN14 | publishes the list of student organisations entered in the Register at least once a year, on its website or in another public way | v: count_per_year_min=1
+12 | d | RB | enters into force on the day it is made and is published in the Službene novine Kantona Sarajevo | c: the rulebook of 18. 11. 2014 was published on 27. 11. 2014
+Obrazac UPISA | d | form (Obrazac upisa) | has fields for the name, short name, seat (town or municipality, street, telephone), form of the organisation (students' council, students' parliament, students' union), activities and aims, and the persons authorised to represent it (name, surname, home address and function) | q: #1-6
+Obrazac UPISA | o | REP | encloses with the form of entry: the decision on entry in the Register of associations and foundations; the statute; the decision appointing the persons who represent the organisation; a copy of their identity card | c: čl. 4 st. 4 c) also asks for the aims of founding, which the form leaves out | q: #7 | r: čl. 4 st. 4
+Obrazac PROMJENE | d | form (Obrazac promjene) | has fields for the present and the new name, short name, seat, activities and aims, and persons authorised to represent the student organisation | q: #1-10
+Obrazac PROMJENE | o | REP | submits the application for entry of changes on the form of change, with evidence depending on the change | c: PASSIVE | q: #11 | r: čl. 8 st. 2
+Obrazac PROMJENE | o | REP | encloses with the form of change: the decision of the competent body on the change; the minutes of the session that made it; a copy of the identity card of the persons authorised to represent; other relevant documents | q: #12
+Obrazac R-SO | d | REGSO | its page has columns for the serial number and date of entry, register number, name, short name and address, number and date of the decision on entry, aims and activity, person authorised to represent, changes of status, number and date of the act on the end of work and of the decision on deletion, and notes | q: #1-12 | r: čl. 6 st. 1
+@ canton-sarajevo/pravilnik-o-internim-procedurama-sufinansiranja-institucija-iz-oblasti-kulture-i-obrazovanja-ciji-je-osnivac-bosna-i-hercegovina
+1 | d | RB | lays down the internal procedures for giving funds to the National and University Library, founded by Bosnia and Herzegovina, the criteria of co-financing and the procedure of reporting on work, business and the use of the funds given
+2 | d | RB | its purpose is to secure lawful, transparent and economical use of public funds also through internal procedures in the Ministry
+3 | d | RB | words of the masculine or feminine gender in it are used neutrally and refer equally to both
+4 | d* | beneficiary of the Ministry's funds (korisnik sredstava Ministarstva) | is, under čl. 2 st. 1 b) of the law 17/24, the National and University Library of Bosnia and Herzegovina | r: L17
+5 | o | LIB | submits to the Ministry, at the latest by 31 January of the current year, the request for funds, with the number of employees and the amount needed to pay the allowances and costs of čl. 5 st. 3 of the law | v: deadline_day=01-31 | r: čl. 4;L17
+6 | o | MIN | co-finances the institution of čl. 4 according to the funds approved and available in the Budget of Kanton Sarajevo from the Ministry's item | c: PASSIVE | r: čl. 4
+7.1 | o | MIN | co-finances the wages with contributions of the employees of the institution of čl. 4 in the amount of the lowest wage set by the collective agreement in force for culture in Kanton Sarajevo | c: in line with the funds available in the Budget | r: čl. 4;Kolektivni ugovor za djelatnost kulture u Kantonu Sarajevo
+7.2 | o | MIN | co-finances the other allowances and costs of čl. 5 st. 3 of the law from the funds available in the Budget for the current year, as the separate contract of čl. 6 st. 3 of the law defines more closely | r: L17
+8.1 | o | LIB | spends the funds given for the purposes of čl. 5 st. 3 of the law, in line with čl. 7 and the contract | r: čl. 4;čl. 7;L17
+8.2 | o | LIB | delivers to the Ministry information on the payment of wages with the relevant documents within 7 days from the payment | c: after the wages have been paid to the employees | v: deadline_days=7, deadline_from=payment of the wages | r: čl. 4
+9 | o | MR | signs with the institution of čl. 4, under čl. 6 st. 3 of the law, a contract that defines the parties' rights and duties and specifies the reporting to the Ministry on the use of the funds for their purpose | r: čl. 4;L17
+10 | d | RB | enters into force the day after its publication on the Ministry's website | v: entry_into_force_days=1
