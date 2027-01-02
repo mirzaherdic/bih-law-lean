@@ -18,7 +18,7 @@ Recipe: `scripts/corpus/zp_education_other.py` (edits in `scripts/corpus/amendme
 - **Amendment check**: the yearly registers in the share (1998–2010, 2015, 2018–2025) and the text of 18/25, 19/25 and 1/26 to 15/26 searched for the titles; for 2011–2014, 2016 and 2017 the search of every issue in MH-3011 is relied on. Nothing else found. Two decisions of 2026 (9/26, 10/26) cite the textbook law as '11/10, 7/24', a misprint of 1/10.
 - **Not compared**: page images; the text rests on the PDFs' text layer and the Word file.
 - **Rulebooks the research law orders** (čl. 20 st. 8, 31 st. 1, 39): not in the issues to 15/26 under its title; the term is two years from 28. 12. 2025.
-- **Norms**: MH-3525.
+- **Norms**: extracted in MH-3525, every paragraph and list item read.
 - **Not read**: the general Zakon o inspekcijama 9/13 and the bylaws in the survey below.
 
 ## Županija Posavska: rulebooks on school staff (MH-3198)

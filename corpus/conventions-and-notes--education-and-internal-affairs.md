@@ -47,6 +47,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | Cantonal education laws (MH-148, the Unsko-sanski kanton laws on primary, secondary and higher education) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal pedagogical standards (MH-435, the USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal education laws of Županija Posavska (MH-157 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
+| Županija Posavska laws on education inspection, recognition, textbooks and research, and the textbook standard (MH-3525 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal education laws of Zeničko-dobojski kanton (MH-175 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal preschool, adult education and research laws of Zeničko-dobojski kanton (MH-744 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | The Zeničko-dobojski kanton University law (MH-745: Zakon o Javnoj ustanovi Univerzitet u Zenici, 1/18 – prečišćeni tekst with 10/18, 13/21 and 12/26; Bosnian, Latin) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |

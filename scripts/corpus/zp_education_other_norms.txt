@@ -1,0 +1,782 @@
+# Norms of five education acts of Županija Posavska (inspection, recognition, textbooks, textbook standard, research), by hand after reading each article (MH-3525).
+# Format and codes: hbz_school_standards_norms.py, zp_education_other_norms.py.
+@ canton-posavski/zakon-o-prosvjetnoj-inspekciji
+1 | d | LAW | governs the tasks, rights, duties, powers and manner of work of the Educational Inspection of the Ministry of education of the Canton
+2.1 | o | EI | carry out supervision under this Law at least twice in one school year | c: an official with the title of educational inspector, working within the Ministry | v: count_per_year_min=2
+2.2 | p | cantons (županije) | have a joint educational inspector | c: two or more cantons | v: cantons_min=2 | q: Dvije ili više županija mogu imati zajedničkog prosvjetnog inspektora
+2.2 | c | ministries of the interested cantons (Ministarstva zainteresiranih županija) | sign the agreement on a joint inspection | c: with the consent of their governments | q: O ovakvom ustroju...suglasnost svojih Vlada
+3 | o | CE | have a university degree (visoka stručna sprema), at least five years of service on educational tasks, or on legal and administrative tasks connected with education, and the passed professional examination for work in administrative bodies | c: to be admitted and appointed; čl. 4 allows admission without the examination | v: work_experience_years_min=5 | r: čl. 4
+4 | p | CE | be admitted and appointed without the passed professional examination for work in administrative bodies | q: Za obavljanje poslova...u tijelima uprave
+4 | o | EI | pass the professional examination within six months of admission to service | c: admitted without the examination | v: deadline_months=6, deadline_from=admission to service | q: ali ga mora položiti...prijama u službu
+4 | d | EI | the service ends at the end of the last day of the time limit for the examination | c: the examination was not passed in time | q: U protivnom...polaganje ispita
+5.1 | o | EI | have a special identity card that proves the official capacity, identity and powers
+5.2 | c | MR | prescribe the form of the identity card, the manner of issuing and replacing it and of keeping the record of issued cards
+6.1 | o | EI | keep a register (očevidnik) of inspections carried out
+6.2 | c | MR | prescribe the form of the register and the manner of keeping it
+7.1 | c | EI | supervise by direct insight the general and individual acts and the conditions and manner of work of preschool institutions, primary and secondary schools and other legal persons carrying out education | c: higher education institutions (visoka učilišta) are excepted
+7.2 | o | EI | carry out the supervision especially by inspecting school buildings, rooms, equipment and official documentation
+8..1 | o | EI | establish whether the activity and business are carried out in accordance with the founding act, the entry in the court register of institutions or other register, and the consent or approval for starting work and carrying out the activity
+8..2 | o | EI | establish whether the statute was adopted with the founder's consent, for secondary schools also the Ministry's, and whether the founding act, the statute and other general acts governing the public service were made available to the public
+8..3 | o | EI | establish whether the general acts are aligned with the law, other regulations and the statute
+8..4 | o | EI | establish whether individual acts are adopted in accordance with the law, other regulations and general acts
+8..5 | o | EI | establish whether the daily, weekly and yearly organisation of work accords with the law, other regulation and general act
+8..6 | o | EI | establish whether the yearly planning of the institution's and its employees' work accords with the law, other regulation and general act, and whether the work follows the plan
+8..7 | o | EI | establish whether the number of classes and educational groups and of children, pupils and other learners accords with the law, other regulations and norms (normativi)
+8..8 | o | EI | establish whether the load of pupils and other learners with teaching and other direct work accords with the law, other regulation and norm
+8..9 | o | EI | establish whether the pedagogical standard or other prescribed standards and norms on the educational activity, the number of employees or the extent of their work duties are applied
+8..10 | o | EI | establish whether enrolment and withdrawal of pupils and other learners accord with the law, other regulation, general act, competition and the competent body's approval, and whether their rights and duties are realised in it
+8..11 | o | EI | establish whether educational and other measures for breach of duty and failure to fulfil duties by pupils and other learners are applied in accordance with the law, other regulation and general act
+8..12 | o | EI | establish whether employees treat children, pupils, other learners and their parents in accordance with their duties and responsibilities
+8..13 | o | EI | establish whether the duties towards parents to cooperate and to report on the pupil's success, progress and conduct are fulfilled
+8..14 | o | EI | establish whether money is collected from children, pupils, other learners and their parents for prescribed purposes and spent for its purpose, in accordance with the law, other regulation, general act and the yearly plan and programme
+8..15 | o | EI | establish whether pupils' associations and clubs are founded in accordance with the law, other regulation and general act
+8..16 | o | EI | establish whether pupils' meals, transport, excursions, trips and other prescribed activities are carried out in accordance with the law, other regulation, general act and the yearly plan and programme
+8..17 | o | EI | establish whether certificates, pupils' record booklets, confirmations and other public documents on education, development, training and retraining are issued in accordance with the law and other regulation
+8..18 | o | EI | establish whether these are done on the basis of the prescribed standards and norms, in accordance with the law, other regulation and general act: establishing the need for an employee, obtaining consent, advertising, choosing candidates, employing, assigning and charging with duties (indent 1), establishing that the need for an employee's work has ended, securing the employee's rights and ending the employment (indent 2), employing without an advertisement or competition (indent 3), assigning to another post or other tasks (indent 4)
+8..19 | o | EI | establish whether the rights, duties and responsibility from employment are realised in accordance with the law and other regulation
+8..20 | o | EI | establish whether the director was appointed in the prescribed manner and procedure and fulfils the duties
+8..21 | o | EI | establish whether the composition, appointment or election of members and term of the governing council or other collegial body managing the institution ('školski odbor' in this Law), and its manner of work and decision-making, accord with the law or the founding act and the statute
+8..22 | o | EI | establish whether the work of the professional bodies accords with the law, the founding act and the statute
+8..23 | o | EI | establish whether other conditions and the manner of work are aligned with the law and other regulation governing the educational activity
+9.1 | o | IN | start the inspection procedure ex officio | q: Prosvjetna inspekcija pokreće inspekcijski postupak po službenoj dužnosti
+9.1 | c | HU | decide on starting the procedure | c: the authorised person decides in the head's absence | q: O pokretanju postupka...koju ovlasti
+9.2 | d | IN | the inspection procedure is started by carrying out any act undertaken to conduct it | r: čl. 9 st. 1
+9.3 | o | IN | consider submissions of citizens, administrative bodies, bodies of local self-government or legal persons on matters within its scope and inform those who submitted them of the measures taken | q: Prosvjetna inspekcija dužna je...poduzetim mjerama
+9.3 | o | IN | take into account the submissions of citizens and other legal subjects when starting an administrative procedure ex officio | c: PASSIVE | q: pri pokretanju upravnog...pravnih subjekata
+10 | p | EI | inspect pedagogical and other documentation and records, business premises and files, equipment and teaching aids | q: Inspektor ima pravo pregledati...nastavna sredstva
+10 | p | EI | inspect documents that establish the identity of persons employed in the supervised institution | q: pregledati isprave...nadziranoj ustanovi
+10 | p | EI | hear individual persons employed in the supervised institution | c: in the administrative procedure | q: te u upravnom postupku...nadziranoj ustanovi
+11.1 | o | SID | secure the conditions for the supervision and give the inspector the necessary data and information
+11.2 | o | SIC | secure the conditions for the supervision and give the necessary data and information | c: the director for any reason does not do so | r: čl. 11 st. 1
+11.3 | o | SIE | secure the conditions for the supervision in the employee's own area of work and give the inspector the necessary data and information
+12.1 | o | EI | take preventive measures or carry out the acts for which a law or other regulation empowers the inspector | c: the inspector finds that a law or other regulation was breached; 'ima pravo i dužnost'
+12.2 | o | EI | warn the managing bodies of the supervised institution of the duties arising from laws, other regulations, norms, standards and general acts and of the harmful consequences that may follow from acting otherwise | c: preventive measures are taken
+12.3 | o | EI | propose measures to remove the harmful consequences and inform the founder and the competent Ministry | c: harmful consequences have occurred
+12.4 | o | EI | discontinue the inspection procedure by a conclusion (zaključak) | c: no breach of a law or other regulation is found
+13.1 | o | EI | order that shortcomings or irregularities be removed within a set time limit, in particular in the cases of indents 1 to 21 | q: ^
+13.1 | o | EI | (indent 1) order removal where the institution works without a statute or other general act, or it was not adopted in the prescribed manner or procedure, is not aligned with the law or other regulation, was not delivered to the Ministry or other competent body, or was not made available to the public | q: =- ako nadzirana ustanova radi bez statuta
+13.1 | o | EI | (indent 2) order removal where the institution did not adopt or deliver an individual act it had to adopt or deliver | q: =- ako nadzirana ustanova nije donijela
+13.1 | o | EI | (indent 3) order removal where the institution works before entry in the court register of institutions or before obtaining the final ruling that the prescribed conditions are met, or carries out an activity not entered in the register that does not serve the registered one | q: =- ako nadzirana ustanova obavlja djelatnost prije
+13.1 | o | EI | (indent 4) order removal where the conditions prescribed for the activity are no longer met | q: =- ako više nisu ispunjeni
+13.1 | o | EI | (indent 5) order removal where the organisation of work or manner of performing tasks breaches a law or other regulation, departs from the yearly plan and programme, or prevents the prescribed curriculum from being carried out | q: =- ako je dnevnom, tjednom
+13.1 | o | EI | (indent 6) order removal where the institution or an employee did not plan the work, or the planning departs from the law, other regulation or curriculum, or is incomplete | q: =- ako nadzirana ustanova ili zaposlenik
+13.1 | o | EI | (indent 7) order removal where the pedagogical or other prescribed standard or norm was not applied, especially in establishing the number of classes, groups, children, pupils or learners, the number of employees needed, or in assigning tasks | q: =- ako nadzirana ustanova nije primijenila
+13.1 | o | EI | (indent 8) order removal where the daily load of pupils or other learners does not accord with the regulation, or the weekly load departs from the curriculum | q: =- ako dnevno opterećenje
+13.1 | o | EI | (indent 9) order removal where enrolment or withdrawal departs from the law, other regulation, competition or the competent body's approval, or the rights or duties of pupils or other learners are not realised in it | q: =- ako se upis ili ispis
+13.1 | o | EI | (indent 10) order removal where educational and other measures for breach of duty by pupils or other learners are not applied | q: =- ako se ne primjenjuju
+13.1 | o | EI | (indent 11) order removal where teachers, professional associates or other persons in education do not report to parents or guardians on the pupil's success, progress and conduct, or do not fulfil other duties towards pupils, learners, parents or guardians | q: =- ako učitelji, nastavnici
+13.1 | o | EI | (indent 12) order removal where a pupils' association or club was not founded in accordance with the regulation or does not serve the prescribed purpose | q: =- ako u nadziranoj ustanovi učenička
+13.1 | o | EI | (indent 13) order removal where pupils' meals, transport and other prescribed activities are not carried out, or not in accordance with regulations or the competent body's instructions | q: =- ako se ne provodi učenička
+13.1 | o | EI | (indent 14) order removal where pupils' trips or excursions are not planned or organised in accordance with regulations or the competent body's instructions, or are organised without the prior consent of parents or guardians | q: =- ako se učenički izleti
+13.1 | o | EI | (indent 15) order removal where rights, duties and responsibilities from employment are not realised or are realised contrary to the law or other regulation | q: =- ako se ne ostvaruju prava, obveze
+13.1 | o | EI | (indent 16) order removal where rights or duties arising from promotion and the acquisition of titles are not realised | q: =- ako se ne ostvaruju prava ili
+13.1 | o | EI | (indent 17) order removal where the director was not appointed by the prescribed procedure | q: =- ako imenovanje ravnatelja
+13.1 | o | EI | (indent 18) order removal where the director does not fulfil the duties | q: =- ako ravnatelj ne ispunjava
+13.1 | o | EI | (indent 19) order removal where the composition, appointment or election, term, manner of work or decision-making of the school board departs from the law, the founding act or the statute | q: =- ako sastav i način
+13.1 | o | EI | (indent 20) order removal where the work of the professional bodies departs from the law, the founding act or the statute | q: =- ako rad stručnih organa
+13.1 | o | EI | (indent 21) order removal in other cases prescribed by a law or other regulation, or where no other measure is prescribed | q: =- u drugim slučajevima
+13.2 | o | EI | prohibit the educational activity | c: the shortcomings of indent 3 or 4 of st. 1 (work before registration or approval, or conditions no longer met) were not removed within the time limit | r: čl. 13 st. 1
+13.3 | o | EI | prohibit the pupils' trip or excursion | c: the shortcomings of indent 14 of st. 1 were not removed within the time limit | r: čl. 13 st. 1
+14.1 | o | EI | (indent 1) order the annulment of a grade | c: regulations were breached in the procedure, or the final grade does not rest on the data on monitoring and assessment during teaching, or the person authorised for professional-pedagogical supervision proposes it | q: =- poništenje ocjene
+14.1 | o | EI | (indent 2) order the annulment of a certificate or other public document | c: it was acquired unlawfully or on the basis of unlawful examinations, or from a person without approval for the activity, or was not issued in the prescribed form | q: =- poništenje svjedodžbe
+14.1 | o | EI | (indent 3) order that an administrative or other individual act be annulled, revoked or declared void | c: the conditions prescribed by law for it are met | q: =- poništenje, ukidanje
+14.2 | o | EI | carry out the annulment, revocation or declaration of nullity | c: the order of st. 1 is not carried out within the time limit | r: čl. 14 st. 1
+14.3 | o | EI | apply the Zakon o općem upravnom postupku to the annulment, revocation or declaration of nullity of an act | c: unless a special law provides otherwise | r: Zakon o općem upravnom postupku
+15..1 | o | EI | prohibit the institution from starting or ending an employment | c: the need for the employee's work, or its end, was established contrary to a standard or norm, or the law or other regulation was breached in the procedure
+15..2 | o | EI | prohibit work in the institution by a person employed contrary to the law, other regulation, norm or standard, not employed at all, assigned to tasks contrary to the law or a regulation based on it, or engaged by a contract for work (ugovor o djelu) for tasks for which it may not be concluded or that was concluded unlawfully
+15..3 | o | EI | prohibit an employee from performing in the institution tasks for which the employee does not meet the conditions of the law or other regulation
+15..4 | o | EI | prohibit a teacher, professional associate or other person in education from direct work with pupils above the prescribed norm or from working longer than full working time | c: that work was not introduced in accordance with regulations, or it prevents the employment of unemployed persons
+15..5 | o | EI | prohibit educational work by a teacher, professional associate or other educational employee who did not within the set time acquire the prescribed qualification, pass the professional examination or acquire pedagogical-psychological and methodical education, or whose capacity for educational work is by a medical finding substantially reduced
+15..6 | o | EI | prohibit a teacher, professional associate or other person in education from using an unapproved textbook in work with pupils or other learners
+15..7 | o | EI | prohibit the enrolment or withdrawal of a pupil or other learner | c: it was not carried out in accordance with the law, other regulation, general act, competition or the competent body's approval
+16.1 | p | EI | take the measures prescribed by a special law | c: on the basis of the finding of a professional institution or other legal person entrusted with professional supervision by an act of the minister
+16.2 | p | EI | (indent 1) order a teacher, professional associate or other person in education to remove established omissions, shortcomings or irregularities in work within a set time | c: on the basis of the finding of the person authorised for professional-pedagogical supervision | q: =- narediti učitelju
+16.2 | p | EI | (indent 2) prohibit a teacher, professional associate or other person in education from performing educational work | c: on the basis of the finding of the person authorised for professional-pedagogical supervision | q: =- zabraniti obavljanje
+16.3 | p | EI | adopt the ruling with the order or prohibition of st. 2 | c: only if the person authorised for professional-pedagogical supervision established omissions, shortcomings or irregularities and proposed the order or prohibition | r: čl. 16 st. 2
+16.4 | o | PS | deliver the finding with the proposed measures to the Educational Inspection within 15 days of the end of the professional-pedagogical supervision | c: PASSIVE | v: deadline_days=15, deadline_from=end of the professional-pedagogical supervision
+17.1 | o | EI | request professional-pedagogical or other suitable professional supervision within 15 days | c: professional omissions, shortcomings or irregularities are noticed, or professional knowledge is needed to establish or assess facts important for the matter | v: deadline_days=15
+17.2 | o | PS | deliver the finding on the professional-pedagogical or other professional supervision to the Educational Inspection within 15 days of its end | c: PASSIVE | v: deadline_days=15, deadline_from=end of the supervision
+18 | o | EI | propose the dismissal of a director who gravely breached a law or other regulation or committed the misdemeanour of čl. 32 st. 1 point 1, 2 or 3 | r: čl. 32 st. 1 tač. 1; čl. 32 st. 1 tač. 2; čl. 32 st. 1 tač. 3
+19 | o | EI | file a report (prijava) for starting misdemeanour proceedings with the competent misdemeanour court | c: a breach of regulations constitutes a misdemeanour
+20.1 | p | EI | impose a penalty on the spot in the cases prescribed by this Law | q: Inspektor je ovlašten...ovim Zakonom | r: čl. 34
+20.1 | o | EI | issue a receipt for the penalty collected on the spot | c: PASSIVE | q: O naplaćenoj kazni...potvrda
+20.2 | p | OFF | pay the penalty within eight days of the day the misdemeanour was committed | c: the offender for any reason does not pay on the spot | v: deadline_days=8, deadline_from=day the misdemeanour was committed
+20.3 | x | OFF | appeal against the collection of a penalty on the spot
+20.4 | o | EI | file a report for starting misdemeanour proceedings with the competent misdemeanour court | c: the penalty is not collected on the spot, or the person who committed the misdemeanour refuses to pay it in time
+21.1 | o | EI | propose to the employer's responsible person a written warning that points to the possibility of a regular dismissal | c: duties from employment were breached | q: Ako utvrdi kršenje...redovitoga otkaza
+21.1 | o | EI | propose a regular or extraordinary dismissal | c: such a warning was already given, or an especially grave breach of a work duty was committed | q: ako se takvo upozorenje...izvanredni otkaz
+21.2 | o | EI | file a report with the competent public prosecutor's office | c: a breach of regulations constitutes an economic offence (privredni prijestup) or a criminal offence
+21.3 | o | EI | file the proposal and report of st. 1 and 2 within 15 days of the end of the supervision | v: deadline_days=15, deadline_from=end of the supervision | r: čl. 21 st. 1; čl. 21 st. 2
+22 | o | EI | inform the competent inspection or administrative body within 15 days of the end of the supervision | c: a breach of a law, other regulation or general act supervised by another inspection or administrative body is established | v: deadline_days=15, deadline_from=end of the supervision
+23.1 | o | EI | draw up a record (zapisnik) of the supervision carried out and the state of affairs established
+23.2 | o | EI | impose the measures of čl. 13, 14, 15, 16 and 28 by a ruling (rješenje) | r: čl. 13; čl. 14; čl. 15; čl. 16; čl. 28
+23.3 | o | EI | set in the operative part of the ruling the time limit for the act ordered | c: the ruling orders an act
+23.4 | o | EI | compel the enforcement debtor to fulfil the duty by monetary penalties or direct compulsion | c: the act ordered is not performed in time, or the duty is acted against | q: Ako se naređena...neposrednom prisilom
+23.4 | p | EI | carry out direct compulsion without first applying a monetary penalty | q: Neposredna se prisila...novčane kazne
+23.5 | x | EI | impose for the first time a compelling monetary penalty higher than 50 KM | c: penalty under st. 4, not a misdemeanour fine | v: amount_km_max=50 | q: Prisilna novčana kazna...50,00 KM | r: čl. 23 st. 4
+23.5 | p | EI | impose each further compelling monetary penalty in the same amount | v: amount_km_max=50 | q: Svaka daljnja...istoj svoti | r: čl. 23 st. 4
+23.6 | o | EI | apply ZUP to adopting and enforcing the ruling | c: unless this Law provides otherwise | r: ZUP
+24 | o | EI | deliver the record and the ruling to the municipal administrative body competent for schooling, the director, the chair of the school board and the employee who is ordered to act, prohibited from working or given another duty | q: Zapisnik i rješenje inspektor...druga obveza
+24 | o | EI | deliver the record and the ruling within 15 days of the conclusion of the record | c: except in the cases of čl. 27 st. 4 and čl. 28 | v: deadline_days=15, deadline_from=conclusion of the record | q: Zapisnik i rješenje dostavljaju...ovoga Zakona | r: čl. 27 st. 4; čl. 28
+25 | o | supervised institution (director or employee on whom the duty was imposed) | answer for the fulfilment of the duty from the ruling
+26.1 | o | SID | inform the inspector of the fulfilment of the duties from the ruling within eight days of the expiry of the time limit for fulfilment | v: deadline_days=8, deadline_from=expiry of the time limit for fulfilling the duty
+26.2 | o | SIC | inform the inspector of the fulfilment of the duties within a further three days | c: the director for any reason does not do so | v: deadline_days=3, deadline_from=expiry of the director's eight days | r: čl. 26 st. 1
+27.1 | p | supervised institution (director or employee; čl. 27 st. 2) | lodge an appeal against the ruling with the Ministry | c: no time limit is stated | r: čl. 27 st. 2
+27.2 | p | supervised institution (director, or employee who is ordered to act, prohibited from working or given another duty) | lodge the appeal of st. 1 | r: čl. 27 st. 1
+27.3 | d | supervised institution (director or employee; čl. 27 st. 2) | the appeal postpones the enforcement of the ruling | c: except under st. 4 | r: čl. 27 st. 4
+27.4 | p | EI | order in the ruling that the appeal does not postpone enforcement | c: exceptionally, for urgent measures that cannot be postponed | q: Iznimno rješenjem...ne mogu odgađati | r: čl. 28 st. 1
+27.4 | o | EI | deliver such a ruling within eight days of the conclusion of the record | c: PASSIVE | v: deadline_days=8, deadline_from=conclusion of the record | q: Takvo se rješenje...zapisnika
+28.1 | d* | EI | urgent measures (čl. 27 st. 4) are orders and prohibitions on: the conduct of regular education (indent 1), the right to schooling (2), status questions of pupils or other learners (3), the educational activity where the prescribed conditions are not met or there is no approval (4), prolonging teaching to reach the prescribed number of teaching days and lessons (5), the use of unapproved textbooks (6), education under an unapproved curriculum (7), the enrolment of pupils or other learners (8), examinations, assessment and passing to the next year (9), educational measures against pupils or other learners for breach of duty (10), educational work of an employee who does not meet the prescribed conditions, was employed or assigned unlawfully, did not pass the professional examination or acquire the qualification or pedagogical education in time, or is barred on the basis of professional-pedagogical supervision or a medical finding (11) | r: čl. 27 st. 4
+28.2 | p | EI | adopt the ruling with an order or prohibition of st. 1 already during the supervision | c: as soon as the facts on which it rests are established or made probable | q: Rješenje s naredbom...učinjene vjerojatnim | r: čl. 28 st. 1
+28.2 | o | EI | enter the orders and prohibitions from the ruling in the record too | c: PASSIVE | q: Naredbe i zabrane...zapisnik
+28.3 | p | EI | adopt the ruling of st. 2 orally | c: in exceptionally urgent cases, to secure public peace and safety or remove an immediate danger to life and health or to property | q: U iznimno hitnim...i usmeno | r: čl. 28 st. 2
+28.3 | o | EI | enter the oral ruling in the record | c: PASSIVE | q: Usmeno se rješenje...zapisnik
+28.4 | o | EI | issue the oral ruling in writing within eight days of the request | c: on the party's request | v: deadline_days=8, deadline_from=submission of the request | q: Na zahtjev stranke...podnošenja zahtjeva
+28.4 | p | party | request the oral ruling in writing within two months of its adoption | v: deadline_months=2, deadline_from=adoption of the oral ruling | q: Taj se zahtjev...usmenog rješenja
+29.1 | d | EI | the person authorised to start the inspection procedure is independent in deciding on it, and the inspector in conducting the procedure, performing acts and taking the measures for which the inspector is authorised
+29.2 | x | AP | order, prevent or hinder the person authorised to start the inspection procedure in starting it, or the inspector in carrying out the supervision and taking measures and acts | c: by using an official position or in another way
+30.1.1 | d | EI | is responsible for failing to take or order measures or acts which the law or other regulations required
+30.1.2 | d | EI | is responsible for exceeding the powers set by a law or other regulation
+30.1.3 | d | EI | is responsible for not filing a request or report, or not informing the competent bodies of established irregularities and shortcomings
+30.2 | d | EI | the omissions and excesses of st. 1 are grave breaches of official duty | r: čl. 30 st. 1
+31.1 | d | EI | the service ends in the cases prescribed by law
+31.2 | o | MIN | apply the regulations on officials in administrative bodies to the end of service and dismissal of the inspector | c: PASSIVE
+32.1.1 | x | SI | fail to secure the conditions for the supervision or to give the inspector the necessary data and information | c: misdemeanour of the legal person | v: fine_min_km=500, fine_max_km=3000 | r: čl. 11
+32.1.2 | x | SI | fail to act on the ruling | c: misdemeanour of the legal person | v: fine_min_km=500, fine_max_km=3000 | r: čl. 25
+32.1.3 | x | SI | fail to inform the Educational Inspection in time of the fulfilment of the duties from the ruling | c: misdemeanour of the legal person | v: fine_min_km=500, fine_max_km=3000 | r: čl. 26
+32.1.4 | x | SI | prevent or hinder the inspector in any way in the supervision or in taking measures and acts | c: misdemeanour of the legal person | v: fine_min_km=500, fine_max_km=3000 | r: čl. 29 st. 2
+32.2 | x | SID | commit the misdemeanours of st. 1 | c: the director is fined as well as the legal person | v: fine_min_km=300, fine_max_km=1000 | r: čl. 32 st. 1
+32.3 | x | SIC | commit the misdemeanour of st. 1 point 3 (not informing of the fulfilment of duties in time) | c: the chair is fined as well | v: fine_min_km=200, fine_max_km=500 | r: čl. 32 st. 1 tač. 3; čl. 26 st. 2
+33..1 | x | SIE | fail to secure the conditions for the supervision in the employee's own area of work or to give the necessary data and information | c: misdemeanour of a natural person employed by the legal person | v: fine_min_km=100, fine_max_km=500 | r: čl. 11 st. 3
+33..2 | x | SIE | fail to act on the ruling | c: misdemeanour of a natural person employed by the legal person | v: fine_min_km=100, fine_max_km=500 | r: čl. 25
+33..3 | x | SIE | prevent or hinder the inspector in any way in the supervision or in taking measures and acts | c: misdemeanour of a natural person employed by the legal person | v: fine_min_km=100, fine_max_km=500 | r: čl. 29 st. 2
+34.1 | p | EI | impose on the spot a fine of 100 KM on a person employed in the supervised institution in the cases of points 1 to 4 | c: on the basis of the power of čl. 20 st. 1 | v: fine_km=100 | q: ^ | r: čl. 20 st. 1
+34.1.1 | x | SIE | perform work contrary to a prohibition imposed under čl. 13 st. 2, čl. 15 point 1, 2, 3 or 4, čl. 16 st. 2 indent 2, čl. 28 st. 1 indent 11 or čl. 28 st. 2 or 3 | c: found doing it; fined on the spot | v: fine_km=100 | r: čl. 13 st. 2; čl. 15 tač. 1; čl. 15 tač. 2; čl. 15 tač. 3; čl. 15 tač. 4; čl. 16 st. 2; čl. 28 st. 1; čl. 28 st. 2; čl. 28 st. 3
+34.1.2 | x | SIE | use an unapproved textbook contrary to a prohibition imposed under čl. 15 point 6, čl. 28 st. 1 indent 6 or čl. 28 st. 2 or 3 | c: found doing it; fined on the spot | v: fine_km=100 | r: čl. 15 tač. 6; čl. 28 st. 1; čl. 28 st. 2; čl. 28 st. 3
+34.1.3 | x | SIE | fail to secure the conditions for the supervision in the employee's own area of work or to give the inspector the necessary data and information | c: fined on the spot; čl. 33 point 1 fines the same conduct with 100 to 500 KM | v: fine_km=100 | r: čl. 11 st. 3; čl. 33 tač. 1
+34.1.4 | x | SIE | prevent or hinder the inspector in any way in the supervision or in taking measures and acts | c: fined on the spot; čl. 33 point 3 fines the same conduct with 100 to 500 KM | v: fine_km=100 | r: čl. 29 st. 2; čl. 33 tač. 3
+34.2 | x | SID | commit the misdemeanour of st. 1 point 1 or 2 | c: the director is fined on the spot as well | v: fine_km=100 | r: čl. 34 st. 1 tač. 1; čl. 34 st. 1 tač. 2
+35 | o | MIN | align the organisation and scope of the Educational Inspection with this Law within two months of its entry into force | c: PASSIVE | v: deadline_months=2, deadline_from=entry into force of this Law
+36 | o | MR | adopt the implementing regulations of čl. 5 and 6 within two months of the entry into force of this Law | v: deadline_months=2, deadline_from=entry into force of this Law | r: čl. 5; čl. 6
+37 | p | EI | continue to perform the tasks of an inspector | c: under earlier regulations the person passed the professional examination for work in administrative bodies, was exempt from it, or did not pass it but could perform the tasks of an educational inspector
+38 | d | LAW | ends the application of the Uredba o prosvjetnoj inspekciji na području Hrvatske zajednice Herceg-Bosna za vrijeme rata ili neposredne ratne opasnosti (Narodni list HZ HB 13/93) in preschool institutions, primary and secondary schools and other legal persons in education | c: from the entry into force of this Law
+39 | d | LAW | enters into force on the eighth day after its publication in Narodne novine Županije Posavske | c: published in 5/01 on 6. 6. 2001 (meta.json) | v: in_force_days_after_publication=8
+@ canton-posavski/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija
+1 | d | LAW | governs the conditions, manner, procedure and subjects of evaluating and recognising foreign qualifications: completed primary or secondary education, a grade of primary or secondary school, a supplementary qualification of training or development, a professional examination passed in an educational institution, a higher education qualification or a completed period of study | c: unless an international treaty signed by BiH provides otherwise
+2..a | d | FQ | the formal name of a certain level of acquired knowledge, skills and competences proved by a foreign school or higher education document
+2..b | d | foreign educational document (inozemna obrazovna isprava) | a certificate, diploma, joint diploma, attestation, confirmation or other public document issued by a competent institution, formally confirming that the holder completed an educational programme in full or in part under the regulations of the issuing state
+2..c | d | formal education (formalno obrazovanje) | education in educational institutions under a curriculum approved by the competent education authorities, ending with a public document on the level of education and the qualification acquired
+2..d | d | non-formal education (neformalno obrazovanje) | education outside the official system under special programmes of schools, training centres, companies, agencies and other organisers, aimed at training, development, specialisation and supplementing knowledge, which does not lead to a public document but may end with a formalised check of learning outcomes and a suitable document
+2..e | d | informal learning (informalno učenje) | unplanned learning and acquiring of knowledge through everyday activity
+2..f | d | period of study (razdoblje studija) | any component of a higher education programme that is recorded and documented and, though not a complete programme, represents a significant acquisition of knowledge or skills
+2..g | d | joint programme (zajednički program) | a programme established, coordinated and jointly offered by at least two higher education institutions | v: institutions_min=2 | q: program koji ustanovljavaju...zajednički program
+2 | d | cross-border education (prekogranično obrazovanje) | (item printed 'a.' after g)) all kinds and ways of delivering higher education programmes, periods of study or educational services, distance learning included, where the students are not in the state of the institution that awards the qualification | q: prekogranično obrazovanje (međunacionalno obrazovanje)...visokoškolsku kvalifikaciju
+2..h | d | evaluation of a qualification (vrjednovanje kvalifikacije) | the competent institution's assessment of the level of a foreign qualification, an opinion on the rights and values arising from it without comparing the curriculum
+2..i | d | evaluation of non-formal education and informal learning | a form of recognising the whole range of an individual's knowledge, skills and competences, whether acquired within formal education or outside it
+2..j | d | recognition of a qualification (priznavanje kvalifikacije) | formal confirmation of the value of a foreign qualification or document by an administrative act of the competent body, for access to and continuation of education (academic recognition) or for employment in BiH (professional recognition)
+2..k | d | recognition of a grade (priznavanje razreda) | recognition of a grade of a foreign primary or secondary school for continuing education in BiH
+2..l | d | recognition of a period of study (priznavanje razdoblja studija) | recognition of the time spent studying at a foreign higher education institution for continuing education in BiH
+2..m | d | recognition of a supplementary qualification (priznavanje dopunske kvalifikacije) | recognition of a foreign qualification acquired after a foreign programme of training or development for an area of work, for employment in BiH
+2..n | d | recognition of a professional examination (priznavanje stručnog ispita) | recognition of a foreign examination for independent educational work, for employment in BiH
+2..o | d | recognition of non-formal education and informal learning | the process by which an institution confirms that learning outcomes achieved and assessed in another context satisfied some or all criteria of a programme, its parts or a qualification
+2..p | d | regulated profession (regulirana profesija) | a professional activity to which access and whose manner of performance are governed by a special regulation
+2..q | d | study programme (studijski program) | a set of study areas or subjects with framework content, whose completion secures the knowledge, competences and skills for a higher education qualification of a certain kind and level
+2..r | d | accreditation of a programme or institution (akreditacija programa ili ustanove) | recognition of the study programme and/or institution that issued the foreign higher education qualification by the competent accreditation body of the state where it was acquired, as part of that state's education system
+3.1 | o | RA | conduct the recognition procedure by the principles of transparency, efficiency and economy, under consistent and clear criteria directed at assessing the foreign qualification | c: PASSIVE
+3.2 | x | RA | discriminate on any ground, such as sex, race, colour, disability, language, religion, political or other belief, nationality, ethnic or social origin, link with a national minority, property, birth or any other circumstance not connected with the value of the qualification itself | c: in the procedure of st. 1 | r: čl. 3 st. 1
+4 | p | ministry (Ministarstvo prosvjete, znanosti, kulture i sporta Županije Posavske) and recognition centre (CIP) | process the personal data of the holder of the qualification in a period of 60 days from the submission of the request | c: with the holder's written consent; in accordance with the law on personal data protection (49/06, 76/11, 89/11) | v: period_days=60, deadline_from=submission of the request | r: Zakon o zaštiti osobnih podataka (Službeni glasnik BiH 49/06, 76/11, 89/11)
+5.1 | d | FQ | is the subject of recognition where it is proved by a foreign educational document on education begun or completed
+5.2 | d | FQ | a higher education qualification proved by an attestation or confirmation of completed study is the subject of recognition | c: only if the regulations of the issuing state provide for no certificate, diploma or other educational document
+5.3 | d | FQ | a qualification acquired by pre-Bologna study in a state that arose from the break-up of the SFRJ is exceptionally the subject of recognition | c: a confirmation or attestation of the issuing state later recognised the holder's right to the academic title and professional name of čl. 21 | r: čl. 21
+6.1 | c | MIN | carry out the recognition of a foreign educational qualification | q: Priznavanje inozemne obrazovne kvalifikacije provodi Ministarstvo
+6.1 | o | MIN | obtain the opinion of CIP | c: the text makes no exception for school qualifications, while čl. 20 speaks of CIP's opinion on higher education qualifications | q: uz obvezno pribavljanje mišljenja CIP-a | r: čl. 20
+6.2 | o | MIN | ask for the opinion of the higher education institution | c: recognition of a foreign higher education qualification or period of study for continuing education at a higher education institution in BiH
+7.1 | p | HQ | have a foreign educational qualification recognised | c: a citizen of BiH, foreign citizen, refugee, displaced person or stateless person with residence (prebivalište or boravište) in the Canton
+7.2 | p | HQ | have a foreign educational qualification recognised without residence in the Canton | c: only with a legal interest in its recognition in the Canton | r: čl. 8
+8.1.a | d | HQ | has a legal interest in recognition in the Canton for continuing education at an educational institution in its territory
+8.1.b | d | HQ | has a legal interest in recognition in the Canton for taking up employment in its territory
+8.2 | o | HQ | prove the legal interest of st. 1 item a) by a confirmation of the application for enrolment or of conditional enrolment | r: čl. 8 st. 1 tač. a
+8.3 | o | HQ | prove the legal interest of st. 1 item b) by a confirmation of a natural or legal person of the need to employ the holder | r: čl. 8 st. 1 tač. b
+9.1 | d | HQ | the recognition procedure is started at the request of the holder of the qualification | c: for a minor the parent or guardian files the request
+9.2 | o | HQ | submit the request to the Ministry on the prescribed form with the prescribed documentation
+9.3 | p | HQ | have formally acquired qualifications recognised in a procedure different from that for persons with full documentation | c: persons with insufficient or no documentation (refugees, displaced persons, persons in a refugee-like situation and others who cannot document the qualifications they claim)
+9.4 | c | MR | prescribe by a special rulebook the procedures of recognition of st. 1 and 3, with the form of the request and the list of necessary documentation | r: čl. 9 st. 1; čl. 9 st. 3
+10 | o | RA | apply ZUP (Službene novine FBiH 2/98, 48/99) and the principles of the Lisbon Convention on the recognition of higher education qualifications in the recognition procedure | c: PASSIVE | r: ZUP (Službene novine Federacije BiH 2/98, 48/99); Konvencija o priznavanju kvalifikacija u visokom obrazovanju u europskoj regiji (Službeni glasnik BiH – Međunarodni ugovori 16/03)
+11.1 | o | RA | recognise a foreign qualification on the basis of the holder's foreign educational document issued by the competent foreign institution | c: PASSIVE
+11.2 | d | FQ | recognition may be academic and professional | r: čl. 11 st. 1
+11.3 | d | FQ | academic recognition is formal confirmation of the assessed level of a foreign qualification or period of study for continuing education in BiH
+11.4 | d | FQ | professional recognition is formal confirmation of the assessed level of a foreign qualification for employment in BiH
+11.5 | d | LAW | governs professional recognition for general access to the labour market | c: recognition for regulated activities is governed by special regulations | r: čl. 11 st. 4
+12.1 | o | RA | evaluate a foreign qualification solely on the basis of the knowledge, skills and competences achieved, to establish the kind and level of education in BiH that corresponds to it | c: PASSIVE
+12.2 | o | RA | evaluate a foreign higher education qualification or period of study in accordance with the Recommendations on criteria for evaluating foreign higher education qualifications (Službeni glasnik BiH 10/13) | c: PASSIVE | r: Preporuke o kriterijima za vrjednovanje inozemnih visokoškolskih kvalifikacija u postupku priznavanja u svrhu zapošljavanja i nastavka obrazovanja (Službeni glasnik BiH 10/13)
+12.3 | o | RA | evaluate the higher education qualification of a person with incomplete or no documentation on the basis of the documentation submitted and a previously drawn up biographical document with the earlier qualification, description of the programme and work experience | c: PASSIVE | r: Preporuke o priznavanju inozemnih visokoškolskih kvalifikacija u Bosni i Hercegovini osobama s nedovoljnom dokumentacijom ili bez dokumentacije (Službeni glasnik BiH 81/14)
+12.4 | o | RA | include in the procedure a check of knowledge, an interview with academic staff of a suitable higher education institution in the field of the qualification, and statements under oath before the competent body | c: the qualification of st. 3 cannot be evaluated on the basis of the documentation; PASSIVE | r: čl. 12 st. 3
+13.1 | c | MIN | evaluate foreign qualifications of all levels for employment in BiH and foreign school qualifications for continuing education, and decide on the party's request for recognition
+13.2 | o | MR | authorise an official of the Ministry for the tasks of st. 1 by a special ruling | r: čl. 13 st. 1
+13.3 | c | MR | prescribe by a special rulebook the criteria for the evaluation of st. 1 | r: čl. 13 st. 1
+13.4 | c | EB | evaluate a foreign higher education qualification or period of study for continuing education in BiH | c: at the higher education institution where the holder wishes to continue education
+13.5 | c | HEI | prescribe by a general act how the body of st. 4 is formed and the criteria for evaluating a foreign higher education qualification | r: čl. 13 st. 4
+14.1 | o | RA | assess the qualification so that the holder is given comparable formal rights in BiH, to the extent that they exist and arise from the competences the qualification confirms | c: formal rights are attached to the qualification in the state where it was acquired; PASSIVE
+14.2 | o | RA | analyse the comparability of elements, modules or subjects of programmes solely for the comparability of knowledge, access to employment, continuation of education or other rights arising from the qualification | c: PASSIVE
+15 | p | RA | additionally equate the academic title or professional name acquired abroad with the title or name acquired in BiH | c: in the recognition procedure; at the request of the holder; PASSIVE
+16 | o | RA | recognise in full, in the appropriate way, a foreign document on completed primary or lower secondary education, or a part or grade of it | c: PASSIVE
+17.1 | d | FQ | academic recognition establishes the holder's right to continue education in a certain programme or institution in BiH, or sets the conditions under which that right can be realised
+17.2 | o | MIN | make recognition conditional on first passing supplementary examinations | c: academic recognition of a foreign secondary school qualification; the curriculum completed abroad departs significantly from that of the Canton (programme difference above 30 %); PASSIVE | v: percent_above=30
+17.3 | c | MIN | establish the duty and time limits of the supplementary examinations by a ruling on conditional recognition | c: on the proposal of the teachers' council of the secondary school where the holder wishes to continue education | r: čl. 17 st. 2
+17.4 | o | HEI | evaluate the qualification before it is recognised | c: recognition of a foreign higher education qualification for access to further education in BiH
+18 | o | RA | apply this Law to the recognition of a period of study | c: unless there is a prior agreement between the higher education institutions or bodies responsible for the period of study and for the recognition sought, and the institution where the period was completed issued an educational document or transcript of grades confirming that its requirements were met; PASSIVE
+19.1 | d | FQ | professional recognition establishes the holder's right of access to the labour market and employment in BiH
+19.2 | o | MIN | recognise the corresponding level of education within the branch the qualification belongs to and/or the professional name of a related occupation, or the profile of supplementary training | c: the occupation acquired by the foreign qualification does not exist in the Canton; PASSIVE
+20.1 | d | CIP | its opinion on a foreign higher education qualification binds neither the higher education institution in the evaluation nor the Ministry in the final decision on recognition | r: čl. 6 st. 1
+20.2 | d | FQ | once positively evaluated and recognised, a higher education qualification is not evaluated and recognised again, and the recognition holds for all later cases of the same qualification under equal conditions and has full mobility in the whole territory of BiH
+20.3 | d* | FQ | the conditions under which one positive recognition holds for later cases are assessed by: a) the institution that awarded the qualification, b) the educational document that proves it, c) the study programme, d) the level of education and the professional and academic name, e) other elements important for employment or continuing education | r: čl. 20 st. 2
+21.1 | p | RA | recognise the study preceding a foreign higher education qualification as one of the cycles of items a) to c) | c: PASSIVE | q: ^ | r: Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini čl. 5; ZVO čl. 122
+21.1.a | d | first cycle (prvi ciklus) | leads to the academic title of completed undergraduate study (Bachelor, prvostupnik) or equivalent, after three to four years of regular study following secondary school, valued at 180 or 240 ECTS credits | v: study_years_min=3, study_years_max=4, ects_credits_min=180, ects_credits_max=240
+21.1.b | d | second cycle (drugi ciklus) | leads to the academic title of master or equivalent, after one to two years of regular study following undergraduate study, valued at 60 or 120 ECTS credits, so that with the first cycle it carries 300 | v: study_years_min=1, study_years_max=2, ects_credits_min=60, ects_credits_max=120, ects_credits_total=300
+21.1.c | d | third cycle (treći ciklus) | leads to the academic title of doctor of science (PhD) or equivalent, lasts three years and is valued at 180 ECTS credits | v: study_years=3, ects_credits=180
+21.2 | d | semester of study (semestar studija) | carries 30 credits in each cycle of higher education | v: ects_credits=30
+21.3 | d | FQ | integrated study of the first and second cycle valued at 300 ECTS credits, and study of the medical group of sciences valued at up to 360, are excepted from st. 1 | v: ects_credits_integrated=300, ects_credits_max_medical=360 | r: čl. 21 st. 1
+21.4 | o | MIN | be guided by the regulations of BiH on the length of study, ECTS credits and conditions for the qualification | c: evaluating a foreign higher education qualification in medical sciences
+22.1 | o | RA | evaluate only the cycle of higher education, with the branch of that education stated | c: the foreign qualification contains an academic name not defined in čl. 21 st. 1; PASSIVE | r: čl. 21 st. 1
+22.2 | o | RA | determine the reference level of the qualification under the Decision on the Bases of the Qualifications Framework in BiH, not by the equivalent of the academic name in the foreign document | c: PASSIVE | r: Odluka o usvajanju Osnova kvalifikacijskog okvira u Bosni i Hercegovini (Službeni glasnik BiH 31/11)
+23.1 | o | MIN | decide on a request for academic or professional recognition by a ruling | c: PASSIVE, st. 2 names the minister | r: čl. 23 st. 2
+23.2 | o | MR | adopt the ruling within 30 days of the submission of the request | c: after the evaluation by the Ministry and the opinion of CIP | v: deadline_days=30, deadline_from=submission of the request | r: čl. 23 st. 1
+23.3 | o | MR | adopt the ruling within 60 days of the submission of the request | c: a special examination procedure is needed | v: deadline_days=60, deadline_from=submission of the request | r: čl. 23 st. 2
+23.4 | o | MIN | issue a confirmation that the recognition procedure is under way | c: at the holder's request; PASSIVE
+24.1 | o | MR | state in the operative part the name of the foreign qualification or document, the academic title and the professional name in the language of the original document, with the full name of the institution | c: PASSIVE | r: čl. 23 st. 1
+24.2 | o | MR | not state the professional name in the language of the original document | c: recognition of a foreign higher education qualification without recognition of the academic name; PASSIVE | r: čl. 24 st. 1
+24.3 | o | MR | state in the reasons those important for the decision, especially in the case of partial or conditional recognition or refusal | c: PASSIVE
+24.4 | p | MR | include in the reasons instructions on measures the holder may take to remove obstacles to recognition, such as supplementary examinations or papers | c: the circumstances of the case allow it; PASSIVE
+25 | d | LAW | the ruling recognising or refusing to recognise a foreign qualification is final in the administrative procedure and no appeal is allowed against it | q: Rješenje o priznavanju...dopuštena žalba
+25 | p | HQ | bring an administrative dispute before the Kantonalni sud in Odžak within 30 days of receiving the ruling | v: deadline_days=30, deadline_from=receipt of the ruling | q: može pokrenuti...primitka rješenja
+26.1 | p | HQ | request conditional recognition from the Ministry until the foreign educational document is issued | c: the holder did not at once receive the foreign higher education document after completing the education but a confirmation or attestation of it
+26.2 | o | HQ | have residence (prebivalište or boravište) in the Canton to obtain conditional recognition of the confirmation or attestation | c: 'može ostvariti samo' | r: čl. 26 st. 1
+26.3 | c | MIN | grant conditional recognition by a temporary ruling | c: it holds only until the foreign educational document is issued
+27 | o | HQ | request the Ministry to complete the recognition procedure within 30 days of the issue of the foreign educational document | c: the qualification was conditionally recognised under čl. 26 | v: deadline_days=30, deadline_from=issue of the foreign educational document | r: čl. 26
+28 | o | RA | (treba) document the differences and on their basis propose partial recognition | c: the evaluation shows a significant difference in the quality of learning outcomes or the programme and/or the institution compared with the similar qualification under whose conditions recognition is sought; the Ministry or the expert body of čl. 13 st. 4, whichever conducts the procedure | r: čl. 13 st. 4
+29 | o | RA | recognise a qualification acquired by cross-border education only if the institution and study programme are recognised and/or accredited in the state where the qualification was acquired and in the state where the programme is delivered | c: PASSIVE
+30 | o | MIN | (treba) take into account the matters of items a) to d) | c: recognition of a qualification acquired through a joint programme of two or more domestic or foreign institutions and proved by a joint foreign document | q: ^
+30..a | o | MIN | (treba) take into account whether the participating institutions are recognised and/or accredited in their own systems for the study in question
+30..b | o | MIN | (treba) take into account the regulations in force of the states involved in the joint programme
+30..c | o | MIN | (treba) take into account the degree to which they were carried out | c: 'stupanj njihove realizacije', read with item b)
+30..d | o | MIN | (treba) take into account whether the programme was signed by all institutions that took part in the acquisition of the qualification
+31.1 | o | RA | refuse recognition of a foreign qualification | c: substantial differences from the corresponding qualification in BiH are established; PASSIVE
+31.2.a | d | FQ | substantial difference: the qualification was issued solely for use in the issuing state | r: čl. 31 st. 1
+31.2.b | d | FQ | substantial difference: the conditions of access to the level of education at which it was acquired are substantially different from those in BiH | r: čl. 31 st. 1
+31.2.c | d | FQ | substantial difference: the conditions of access to further education in the state where it was acquired are substantially different from those in BiH | r: čl. 31 st. 1
+31.2.d | d | FQ | substantial difference: the programme lacks key elements, modules or subjects of the programme in BiH that leads to the same or a similar qualification | r: čl. 31 st. 1
+31.2.e | d | FQ | substantial difference: other differences which the Ministry or the higher education institution finds so significant that the qualification cannot be recognised | r: čl. 31 st. 1
+32.1 | o | HQ | bear the costs of the recognition procedure, charged under the cantonal law on administrative fees | r: Zakon o upravnim pristojbama (Narodne novine Županije Posavske 1/97, 1/98, 4/01, 8/01, 2/03, 2/13, 10/16)
+32.2 | d | HQ | is exempt from the costs of recognition for continuing education | c: recognition of a document on completed primary or lower secondary education or a grade of it
+33 | o | ministry (Ministarstvo prosvjete, znanosti, kulture i sporta Županije Posavske) and higher education institution | keep records and permanently keep the documentation on the evaluation and/or recognition procedure | v: retention=permanent
+34 | c | MIN | supervise the application of this Law
+35 | d | LAW | ends the Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava (Narodne novine Županije Posavske 7/98, 2/08) | c: from the entry into force of this Law
+36 | o | RA | complete a recognition procedure started before this Law applied under the regulations in force when the request was submitted | c: PASSIVE
+37 | d | FQ | is not subject to recognition: a qualification acquired in the former republics of the SFRJ before 6. 4. 1992, and one whose automatic recognition is governed by a special agreement or treaty between BiH, the entities, cantons or higher education institutions and another state | v: acquired_until=1992-04-06
+38 | o | MR | adopt the rulebook of čl. 9 st. 4 and čl. 13 st. 2 within 30 days of the entry into force of this Law | c: the text cites čl. 13 st. 2, while čl. 13 st. 3 orders the rulebook | v: deadline_days=30, deadline_from=entry into force of this Law | r: čl. 9 st. 4; čl. 13 st. 2
+39 | o | HEI | align its acts with this Law within six months of its entry into force | v: deadline_months=6, deadline_from=entry into force of this Law
+40 | d | LAW | enters into force on the eighth day after its publication in Narodne novine Županije Posavske | c: published in 8/17 on 4. 10. 2017 (meta.json) | v: in_force_days_after_publication=8
+@ canton-posavski/zakon-o-udzbenicima-i-drugim-nastavnim-sredstvima-za-osnovne-i-srednje-skole-u-zupaniji-posavskoj
+1 | d | LAW | defines textbook and other teaching aids and governs the conditions and procedure of their approval and use, the rights and duties of publishers and the choice of textbooks and other teaching aids in primary and secondary schools in the Canton
+2.1 | d | TB | is the basic and compulsory teaching aid, a source of knowledge and a didactically shaped multimedia teaching aid whose use makes it possible to achieve the educational aims, standards of knowledge and learning outcomes of the curriculum | c: A724
+2.2 | p | TB | (indent 1) be complete (independent), with one workbook and/or one collection of exercises, for primary school | c: in accordance with the curriculum and this Law; A724 | q: =- cjelovit (samostalan)
+2.2 | p | TB | (indent 2) be complete or branched (in several parts, with one workbook, one collection of exercises or other teaching aids, for secondary school), accompanied where possible by a methodical manual for teachers and the electronic part of the textbook | c: in accordance with the curriculum and this Law; A724 | q: =- cjelovit ili razgranat
+2.2 | p | TB | (indent 3) be a working textbook (radni), which besides texts and graphics has a part for writing, drawing or solving exercises meant for achieving learning outcomes | c: in accordance with the curriculum and this Law; I724 | q: =- radni, koji
+2.3 | d | MAN | is a publication with methodical instructions to teachers for teaching the contents as successfully as possible and using the textbook well
+2.4 | d | publications without text (izdanja bez teksta) | are notebooks, drawing books, music notebooks, art portfolios and these teaching aids: geographical maps and atlases, transparencies, blank maps and other teaching aids meant for use in school
+2.5 | p | teacher (učitelj or nastavnik) | use the teachers' manual, which is not compulsory, by free will and decision
+3.1 | o | TB | meet the scientific, pedagogical, psychological, didactic-methodical, ethical, language, visual-graphic and technical requirements of this Law, the Instruction for the professional assessment of manuscripts and the textbook standard | r: čl. 16 st. 2
+3.2 | x | TA | receive a positive assessment or approval for use in schools in the Canton | c: it has contents contrary to the Constitution of the Canton or of the Federation of BiH, especially on national, religious, human and minority rights, fundamental freedoms, relations between the sexes and education for democratic law; regardless of its professional and other qualities | r: Ustav Županije Posavske; Ustav Federacije Bosne i Hercegovine
+3.3 | x | TA | contain advertising messages and advertisements
+3.4 | o | MIN | adopt the textbook standard of st. 1 within three months of the entry into force of this Law | c: I724; 'ovoga Zakona' is read as the amending law 7/24 | v: deadline_months=3, deadline_from=entry into force of 7/24 | r: čl. 3 st. 1
+4 | x | S | use textbooks and other teaching aids without approval for use in schools in the Canton | c: the approval is given by the minister under this Law, 'mogu se koristiti samo oni … koja imaju odobrenje'; čl. 15 st. 1 has the Ministry adopt the decision | r: čl. 15 st. 1
+5 | d | AU | is responsible for the content and the didactic-methodical shaping of the textbook and other teaching aids | c: the author or group of authors
+6.1 | o | textbook author (autor) and publisher (nakladnik) | design the textbook so that no drawing or writing in it is foreseen, a workbook serving that purpose | c: because the textbook will be used for at least four years; except under st. 2 | v: period_years_min=4 | r: čl. 6 st. 2
+6.2 | d | TB | a working textbook (radni udžbenik) is excepted from st. 1 and may be used in certain grades for one teaching year only, under the textbook standard in force | c: I724 | v: teaching_years_max=1
+7.1 | o | PUB | be registered in Bosnia and Herzegovina | c: publisher of basic and compulsory school textbooks and other teaching aids for primary and secondary schools
+7.2 | o | AU | be a citizen of Bosnia and Herzegovina | c: the author, or at least one of the authors, of a textbook of st. 1 | v: count_min=1 | r: čl. 7 st. 1
+7.3 | p | MIN | approve the use of a textbook whose authors are foreign citizens | c: exceptionally and only for foreign languages; the textbook matches the curriculum and accords with this Law; A724
+7.4 | p | MIN | approve the use of a translation or adaptation of a foreign textbook | c: under the condition of st. 2; there is no textbook for the subject and grade in secondary schools; A724 | r: čl. 7 st. 2
+7.5 | o | PUB | present the written consent of the foreign publisher | c: textbooks of st. 3 and 4 | r: čl. 7 st. 3; čl. 7 st. 4
+7.6 | x | AU | be an employee of the pedagogical institute (Zavod za školstvo) or of the Ministry | c: author or co-author of a textbook
+8.1 | d | CO | is founded for the making of textbooks, the monitoring of the textbook standard and the ordering of textbook policy in the Canton
+8.2 | p | cantons (županije) | found a joint Council | c: two or more cantons; by a contract signed by the competent ministers of education | v: cantons_min=2
+8.3 | o | CO | have between five and eleven members | v: count_min=5, count_max=11 | q: Vijeće ima između pet i 11 članova
+8.3 | c | MR | appoint the members of the Council | c: together with the competent ministers of education where two or more cantons have a contract on a joint Council | q: koje imenuje ministar...zajedničkog Vijeća
+8.3 | o | MR | see to it that the Council has experts for various teaching areas and textbook questions, teachers and university professors | q: vodeći računa...sveučilišni profesori
+8.4 | d | CO | the president and members are appointed for four years and may be appointed again | v: period_years=4
+8.5 | c | MR | prescribe the textbook standard | c: R724 | q: Ministar propisuje udžbenički standard
+8.5 | c | CO | adopt the Elements and instruments for assessing how textbooks and manuals match the textbook standard, the teaching contents and the aims of educational work | c: R724 | q: Elemente i instrumentarij...donosi Vijeće
+8.6 | c | MR | prescribe by a special rulebook the procedure of choosing and appointing the president and members, the Council's manner of decision-making and other questions of its scope
+8.7 | o | ministers of education of the cantons that found a joint Council | lay down the matters of st. 6 for the joint Council in the contract of st. 2 | c: PASSIVE | r: čl. 8 st. 2
+8.8 | c | pedagogical institute (Zavod za školstvo) or institutes for education authorised by the Ministry | perform the prescribed tasks of the Council | c: the Council is not founded; institutes authorised by the Ministry on the basis of an agreement; I724
+8.9 | p | MIN | authorise the institutes of st. 8 also for the tasks of čl. 13 and čl. 14 st. 4 and 8 | c: I724; čl. 14 st. 4 and 8 give those tasks to the minister | r: čl. 8 st. 8; čl. 13; čl. 14 st. 4; čl. 14 st. 8
+9.1 | o | CO | establish the plan of needs for new textbooks or for aligning existing ones at the same time as new or amended curricula are adopted | c: PASSIVE, st. 3 names the Council; A724 | r: čl. 9 st. 3
+9.2 | d | plan of needs for textbooks (Plan potreba) | contains the time limits for submitting manuscripts of textbooks and other teaching aids for approval and for the start of their use in teaching | r: čl. 9 st. 1
+9.3 | c | CO | establish the plan of needs for new textbooks or for aligning existing ones on the proposal of the Ministry
+9.4 | o | PUB | deliver manuscripts for review to the Council by 31 December of the current year for the next school year | v: deadline_annual=12-31
+9.5 | o | CO | review the manuscripts by January/February of the next year | c: under čl. 14 the expert commission, whose members are called reviewers, establishes the match with the standard | q: Vijeće za usklađivanje...naredne godine | r: čl. 14 st. 1; čl. 14 st. 2
+9.5 | o | CO | inform the Ministry of the completed review by the end of February at the latest | v: deadline_annual=02-28 | q: najkasnije do kraja...recenziji
+9.6 | o | PUB | deliver a copy of the approved textbooks to primary and secondary schools by the end of April at the latest | v: deadline_annual=04-30
+9.7 | o | CO | publish the plan of needs for textbooks and other teaching aids by the end of June of the current year | c: PASSIVE, st. 3 has the Council establish the plan | v: deadline_annual=06-30 | q: Plan potreba za udžbenicima i drugim nastavnim sredstvima objavljuje se do kraja lipnja tekuće godine | r: čl. 9 st. 3
+9.7 | d | plan of needs for textbooks (Plan potreba) | stays open for at least six months | v: period_months_min=6 | q: ostaje otvoren najmanje šest mjeseci
+10.1 | d | PUB | is the legal person responsible for preparing and printing the textbook in time, for its price and its availability to the bookshop network
+10.2 | p | RC | publish by itself a textbook and other teaching aid that serves teaching in religious schools and religious education
+11.1 | o | PUB | have an editor for each textbook and teaching aid | q: Nakladnik ima urednika...nastavno sredstvo
+11.1 | p | PE | be the editor of several textbooks and teaching aids | q: Ista osoba...nastavnih sredstva
+11.2 | o | PUB | have an editor-in-chief as well
+11.3 | d | PE | is responsible for publishing the textbooks and teaching aids | c: the editor-in-chief is responsible as well, 'ako nakladnik ima glavnog urednika', whom st. 2 requires | r: čl. 11 st. 2
+11.4 | o | PUB | have a professional language editor who is a teacher of Croatian, a proofreader and a visual-graphic editor
+12.1 | p | PUB | submit the application for approval of a textbook and teaching aids
+12.2 | o | PUB | submit the application for approval to the Council during the year for use in the next school year | c: A724; čl. 9 st. 4 sets 31 December for manuscripts | r: čl. 9 st. 4
+12.3.a | o | PUB | enclose the textbook and manual in full extent, visually shaped and language-edited, in three copies, under a code | v: copies=3
+12.3.b | o | PUB | enclose proof of the copyright
+12.3.c | o | PUB | enclose the language editor's statement that the text is in order as to language
+12.3.d | o | PUB | enclose proof that the publishing company is registered in Bosnia and Herzegovina and duly pays its taxes and contributions | r: čl. 7 st. 1
+12.3.e | o | PUB | enclose proof that the conditions of čl. 7 st. 2, or st. 3 and 4, are met | r: čl. 7 st. 2; čl. 7 st. 3; čl. 7 st. 4
+12.4 | o | MIN | apply ZUP when deciding on the application for approval | c: unless this Law provides otherwise; PASSIVE | r: ZUP
+13.1 | p | MIN | obtain the manuscript of a textbook and manual by a public competition and co-finance its publication | c: there is neither a textbook for the subject or teaching area nor a publisher's application for approval of one
+14.1 | c | EC | establish whether textbooks and teaching aids match the textbook standard, the curriculum, the learning outcomes and the aims of educational work | c: A724
+14.2 | o | EC | have at least three members (reviewers) | v: count_min=3 | q: Stručno povjerenstvo ima najmanje tri člana
+14.2.a | o | EC | include a scientist or expert for the content of the subject or teaching area for which the textbook is meant
+14.2.b | o | EC | include two practising experts for the subject or area in primary or secondary school, one of whom must be a methodologist for it | v: count=2
+14.3 | o | MR | set the composition of the expert commission according to the kind and purpose of the textbook | c: PASSIVE | q: Sastav stručnog...namijeni udžbenika
+14.3 | c | MR | appoint the members of the expert commission | q: njegove članove imenuje ministar
+14.4 | p | MR | appoint an expert commission together with the competent ministers of one or more other cantons, as set by a mutual contract
+14.5 | x | ECM | be an employee of the Ministry, the pedagogical institute (Zavod za školstvo) or an institute for education authorised by the Ministry | c: A724 | q: Član stručnog povjerenstva ne može biti uposlenik...Ministarstva, kao
+14.5 | x | ECM | be an author on the list of approved textbooks | q: ni autor koji je na spisku odobrenih udžbenika
+14.5 | x | ECM | be related by kinship to the author, or by kinship or business to any textbook publisher | q: ni osoba koja je rodbinski...udžbenika | r: čl. 14 st. 6; čl. 14 st. 7
+14.6 | d | ECM | is related by kinship to the author or publisher if they are in a marital or extramarital union, blood relatives in the direct line, adopter and adoptee, or relatives in the collateral line or by affinity to the second degree | v: kinship_degree_max=2 | r: čl. 14 st. 5
+14.7 | d | ECM | is related by business to the publisher if the member or a person related by kinship holds shares or a business share of the publisher, is employed by it, or is in any relation of business dependence on it | c: cites 'stavka 2.' for the kinship, which st. 6 defines | r: čl. 14 st. 2; čl. 14 st. 5; čl. 14 st. 6
+14.8 | c | MR | prescribe the procedure of choosing and appointing the members of the expert commission, the manner of decision-making and the questions of its scope
+14.9 | o | ministers of education of the cantons that form a joint expert commission | govern the matters of st. 8 in the contract of st. 4 | c: PASSIVE | r: čl. 14 st. 4
+15.1 | o | MIN | adopt the decision approving the use of textbooks and teaching aids in schools in the Canton | c: on the basis of the opinions and assessments of the expert commission; čl. 4 names the minister | r: čl. 4
+15.2 | p | CO | request the opinion of super-reviewers and on their recommendation require the publisher to correct the errors within 30 days | c: serious material errors are noticed during use, whether by the fault of reviewers, authors or publisher | v: deadline_days=30 | q: Međutim, ukoliko...roku od 30 dana
+15.2 | o | PUB | act on the order of the super-reviewers at its own expense | c: the errors are the publisher's fault | q: Ako su greške propust nakladnika...superrecenzenata
+15.2 | o | MIN | bear the costs | c: the errors are the reviewers' fault | q: Ako su greške propust recenzenata Ministarstvo snosi troškove
+15 | x | REV | be engaged again in reviewing | c: made omissions in reviewing; second paragraph printed '(2)' of the article | q: Recenzent koji je napravio...tim poslovima
+16.1 | p | MIN | approve for the same grade and the same subject at most three textbooks and three teaching aids | v: count_max=3
+16.2 | o | CO | set in the Instruction for reviewing and assessing manuscripts the lower limit of quality that all requirements of čl. 3 must meet | c: two or only one textbook or teaching aid may therefore be approved for a subject; A724 (the Council adopts the Instruction, before 7/24 the minister) | r: čl. 3
+16.3 | d | TA | the approval for use is valid for at least four school years | v: period_school_years_min=4
+17.1 | p | MIN | approve the experimental use of a textbook or other teaching aid in certain schools for at most two years | c: its contents promote an alternative approach to teaching and learning; PASSIVE | v: period_years_max=2
+18.1.a | o | MIN | state in the decision on approval the title of the textbook
+18.1.b | o | MIN | state in the decision on approval the name of the author or authors
+18.1.c | o | MIN | state in the decision on approval the subject, grade and kind of school for which the textbook is meant
+18.1.d | o | MIN | state in the decision on approval the full name of the publisher
+18.1.e | o | MIN | state in the decision on approval the year of publication
+18.2 | o | MIN | deliver the expert commission's assessment to the applicant with the decision | c: the decision refuses the application or does not approve the use; PASSIVE
+18.3 | d | LAW | the decisions of st. 1 and 2 are final and no appeal is allowed against them | q: Rješenja iz stavka (1)...nije dopuštena | r: čl. 18 st. 1; čl. 18 st. 2
+18.3 | p | PUB | bring an administrative dispute before the competent court within 30 days of receiving the decision | c: PASSIVE | v: deadline_days=30, deadline_from=receipt of the decision | q: može pokrenuti upravni spor...ovog rješenja
+19.1 | p | EC | ask the publisher to correct established omissions and revise the textbook or manual within 15 days | c: before the assessment is adopted | v: deadline_days=15
+19.2 | o | EC | deliver the reasoned assessment to the publisher | c: PASSIVE | q: Ocjena stručnog povjerenstva s obrazloženjem obvezno se dostavlja nakladniku
+19.2 | o | EC | state clear reasons for the assessment, especially where approval is not proposed | q: Obrazloženje mora...priručnika
+20.1 | o | TA | be published and printed in Croatian | q: Školski udžbenici...na hrvatskom jeziku
+20.1 | p | TA | be printed also in one of the other two languages of the constituent peoples in BiH and in the languages of national minorities | c: according to needs | q: mogu biti tiskani...sukladno potrebama
+20.2 | o | TB | be marked with a protective stamp issued by the competent body
+21.1 | p | PUB | lodge an objection against the assessment of the expert commission
+21.2 | o | PUB | lodge the objection with the minister within eight days of the delivery of the assessment | v: deadline_days=8, deadline_from=delivery of the assessment | r: čl. 21 st. 1
+21.3 | o | MR | decide on the objection within 15 days of its submission | c: PASSIVE, st. 2 names the minister | v: deadline_days=15, deadline_from=submission of the objection | r: čl. 21 st. 2
+22..a | o | PUB | inform the Ministry of the price of the textbook and teaching aid after receiving the decision on approval
+22..b | o | PUB | publish the textbook and teaching aid according to the approved template
+22..c | o | PUB | state in the textbook and teaching aid the names of the authors, editor, visual-graphic editor, expert commission of reviewers and language editor, the year and number of the edition, the name and place of the printing house, the classification mark and the number and date of the decision on approval
+22..d | o | PUB | print the approved textbook and teaching aid and make it available to the bookshop network at least one month before the start of the school year | v: deadline_months=1, deadline_from=counted back from the start of the school year
+22..e | o | PUB | keep to the established price of the textbook and teaching aid
+22..f | o | PUB | deliver two copies of each edition to the Ministry | v: copies=2
+23.1 | o | MIN | adopt the decision on approval only after the end of a dispute on copyright | c: the dispute arises during the approval procedure; PASSIVE
+23.2 | o | PUB | submit the manuscript for a new review to obtain approval for the changes | c: the publisher changes the textbook or its parts before the end of the period for which it was approved; except under st. 4 | r: čl. 23 st. 4
+23.3 | d | LAW | the same procedure applies when the author transfers the textbook or teaching aid from one publishing house to another | r: čl. 23 st. 2
+23.4 | p | PUB | change or supplement up to 20 % of the contents of an approved textbook without a new review | c: with the consent of the Ministry | v: percent_max=20
+24.1 | o | pedagogical institute (Zavod za školstvo) or institutes for education authorised by the Ministry | propose the List of approved textbooks and other teaching aids, with the title, author, manual, kind of school, subject, grade and publisher, and deliver it to the Ministry | c: R724
+24.2 | o | MIN | adopt the Decision on the list of approved textbooks and manuals that may be used in the next school year and publish it in Narodne novine Županije Posavske by the end of June of the current school year | c: on the basis of the List of st. 1; R724 | v: deadline_annual=06-30 | r: čl. 24 st. 1
+24.3 | p | MIN | supplement the Decision on the list until the end of September | c: PASSIVE; R724 | v: deadline_annual=09-30 | r: čl. 24 st. 2
+25.1 | c | TG | decide on the choice of the textbook to be used in the next school year from the list of approved textbooks | c: by subject areas
+25.2 | o | S | inform the parents of the choice by the end of July of the current year at the latest, on the school's notice board or in another suitable way | v: deadline_annual=07-31
+25.3 | x | S | change the decision on the choice of textbooks during the school year | c: PASSIVE
+26.1.a | o | MR | withdraw a textbook from use where the publisher requests it | c: PASSIVE, st. 2 names the minister | r: čl. 26 st. 2
+26.1.b | o | MR | withdraw a textbook from use where čl. 15 st. 2 is not applied | c: PASSIVE, st. 2 names the minister; the errors were not corrected | r: čl. 15 st. 2; čl. 26 st. 2
+26.1.c | o | MR | withdraw a textbook from use where it was not approved under this Law | c: PASSIVE, st. 2 names the minister | r: čl. 26 st. 2
+26.2 | c | MR | adopt the decision withdrawing a textbook or other teaching aid from use on the proposal of the Council
+27.1 | x | S | have in use a textbook or teaching aid contrary to čl. 15 st. 1 and čl. 25 | c: misdemeanour of the school; 'sa čl. 15. stavak 1. i čl. 25.' | v: fine_min_km=5000, fine_max_km=10000 | r: čl. 15 st. 1; čl. 25
+27.2 | x | SR | commit the misdemeanour of st. 1 | c: the responsible person of the school is fined as well | v: fine_min_km=1000, fine_max_km=3000 | r: čl. 27 st. 1
+28.1 | x | PUB | act contrary to čl. 22 | c: misdemeanour of the publisher | v: fine_min_km=10000, fine_max_km=15000 | r: čl. 22
+28.2 | x | PR | commit the misdemeanour of st. 1 | c: the responsible person of the publisher is fined as well | v: fine_min_km=1000, fine_max_km=3000 | r: čl. 28 st. 1
+29.1 | o | MR | adopt the rulebook on the choice and appointment of the president and members, the decision-making and the scope of the Council within six months of the entry into force of this Law | c: A724 (the Instruction for reviewing and assessing manuscripts deleted) | v: deadline_months=6, deadline_from=entry into force of this Law (1/10) | r: čl. 8 st. 6
+29.2 | o | MR | found the Council and appoint its members within six months of the entry into force of this Law at the latest | c: the ministers of several cantons where they found it jointly | v: deadline_months=6, deadline_from=entry into force of this Law (1/10) | r: čl. 8 st. 1; čl. 8 st. 2
+29.3 | o | CO | propose the acts of its scope within 90 days of the adoption of the act founding it | v: deadline_days=90, deadline_from=adoption of the act founding the Council
+30 | o | MIN | complete procedures of approval started before the entry into force of this Law under this Law | c: PASSIVE
+31 | p | TB | stay in use in primary and secondary schools until the end of the school year 2010/2011 at the latest | c: approved before the entry into force of this Law | v: applies_until_school_year=2010/2011
+32 | d | LAW | ends the application of all regulations applied in the Canton on preparing and approving textbooks, manuals and other teaching aids for primary and secondary schools | c: from the entry into force of this Law
+33 | d | LAW | enters into force on the eighth day after its publication in Narodne novine Županije Posavske | c: published in 1/10 on 18. 2. 2010 (meta.json); 7/24 is in force since 1. 6. 2024 | v: in_force_days_after_publication=8
+@ canton-posavski/udzbenicki-standard
+1.1 | d | ST | is the implementing regulation that lays down the standards for a textbook | r: STDLAW čl. 8 st. 5
+1.2 | d | ST | lays down the legal and other bases, the scientific, pedagogical and psychological, didactic-methodical, ethical, language and visual-graphic requirements, the electronic textbook and technical requirements, the special requirements for textbooks for national minorities and the requirements for making and adapting textbooks for pupils with special needs (with difficulties and gifted)
+2 | d | ST | rests on cantonal regulations, declarations and conventions and on the curriculum
+3.1 | o | TB | rest on scientifically verified and generally accepted theories, facts and interpretations of laws, phenomena and processes
+3.2 | o | TB | clearly and suitably say so where unproven assumptions are presented
+3.3 | o | TB | rest on scientific theories which the pupil can fully understand and whose practical application suits the pupil's psychophysical development
+3.4 | o | TB | rest on scientific theories that accord with ethical principles
+4.1 | o | TB | suit the developmental possibilities, cognitive abilities and prior knowledge of pupils and stimulate their interests
+4.2 | o | TB | be aligned with the aims and learning outcomes of the curriculum of the subject and related programme documents and be directed at basic competences for lifelong learning
+4.3 | o | TB | contribute to functional knowledge and the skills of solving problems and making decisions, and stimulate creativity, innovation, critical thinking and metacognition
+4.4 | o | TB | stimulate independent learning and train for research
+5.1 | o | TB | contribute to the competences and outcomes defined in the curriculum of the subject and enable links between subjects and with cross-curricular topics
+5.2 | o | TB | be structured in accordance with the methodology of the parent science, contemporary pedagogical, psychological and didactic knowledge and the methodics of the educational area or subject
+5.3 | o | TB | cover all educational outcomes of the subject in the grade
+5.4 | o | TB | clearly point out the educational outcomes and the expectations of cross-curricular topics to which the contents, activities or methods contribute
+5.5 | o | TB | contain activities of assessment as learning, for learning and of what was learnt that cover all levels of attainment defined in the outcomes and contribute to generic competences and higher cognitive processes
+5.6 | o | TB | stimulate active learning and varied teaching strategies, refer to further sources and stimulate the widening and deepening of knowledge
+6.1 | d | TB | its ethical requirements rest on truthfulness, verifiability and objectivity, general human rights, democracy, the rule of law and patriotism, under the principles of the Constitutions of BiH and of the Canton, EU law and international law, including the European Convention on Human Rights, the European Social Charter and the Convention on the Rights of the Child | r: Ustav Bosne i Hercegovine; Ustav Županije Posavske
+6.2.a | o | TB | point to the moral sides, achievements and consequences of scientific and technological development
+6.2.b | o | TB | support, cultivate and promote sustainable development
+6.2.c | o | TB | cultivate national identity
+6.2.d | o | TB | reflect the diversity of the society of BiH, enable learning about the equality of individuals and social groups and promote the right to be different
+6.2.e | o | TB | support the equality of the sexes suitably by using nouns of both genders, especially for titles and occupations, without harming communication and the naturalness of Croatian, and prepare both sexes for active and equal participation in all areas of life
+6.2.f | o | TB | present cultures, religions and civilisations and ethnic and religious groups objectively and credibly
+6.2.g | o | TB | promote knowledge of and respect for the values of national minorities in BiH and of other peoples and cultures in Europe and the world
+6.2.h | o | TB | be aligned with these requirements, all textbooks alike, whether the requirements appear in them directly (social and humanistic subjects) or indirectly (natural sciences, technical and other subjects)
+7.1 | o | TB | be written and printed in the Croatian standard language | c: except under st. 6 and 7 | q: Udžbenik je pisan i tiskan hrvatskim standardnim jezikom | r: čl. 7 st. 6; čl. 7 st. 7
+7.1 | o | TB | keep consistently to the language variants chosen | c: where there are variants; 'treba' | q: U slučaju jezičnih...odabranih
+7.2 | o | TB | be written in accordance with Croatian orthography | c: except under st. 7 | r: čl. 7 st. 7
+7.3 | o | TB | use abbreviations, symbols and signs normed in standard Croatian and the prescribed units of measure and their abbreviations
+7.4 | o | TB | take over names without a Croatian variant or language norm in the form accepted in the profession | q: Nazivi za koje...prihvaćen u struci
+7.4 | o | TB | find a new name agreed between the subject expert and the linguist, in accordance with the recommendations of Filozofski fakultet Sveučilišta u Mostaru | c: the name accepted in the profession is not acceptable as to language | q: Ako on nije...u Mostaru
+7.5 | o | TB | contain texts that enable pupils to master Croatian, especially its standard form
+7.6 | p | TB | be written and printed also in Bosnian or Serbian and in the languages of national minorities | c: according to needs | r: STDLAW čl. 20 st. 1
+7.7 | d | TB | depart from standard Croatian: textbooks in Bosnian or Serbian, in languages of national minorities, of foreign languages, and those with examples of original texts
+7.8 | o | TB | contain texts, especially examples, suited to the prior knowledge, cognitive abilities, age and world of the pupils, clear and easy to survey
+7.9 | o | TB | use language in accordance with general psycholinguistic laws on semantic, syntactic and morphological complexity and their relation
+7.10 | o | TB | contain texts that systematically enrich the pupil's vocabulary by new words without harming comprehension
+7.11 | o | TB | avoid unnecessary foreign words
+7.12 | o | TB | avoid negative definitions and negatively worded questions
+7.13 | x | TB | let illustrations and graphic-technical design harm the legibility of the text
+8.1 | o | TB | have visual design that stimulates further use and learning, with a quantity and kind of static and multimedia elements that help understanding and do not distract, made to the standards of the profession and suited to the pupils' age
+8.2 | o | TB | have static and dynamic elements of high quality (at least 300 dpi), clear, linked in content, named and, where needed, explained by text | v: dpi_min=300 | q: Statični...popratnim tekstom
+8.2 | o | TB | have clear sound and sound recordings of good quality that are correct in language and pronunciation | q: Zvuk koji prati...pravilni
+8.3 | o | ET | have multimedia content optimised for the web (shortest loading time) or the user's device (highest quality with the least disk space)
+8.4 | o | ET | have a visual interface that is structurally consistent, gives stimulating content and a good user experience and is used intuitively and with ease
+8.5 | o | ET | secure a description of pictures (alternative text for a screen reader or sound description) for pupils with impaired sight | c: ASRULE
+8.6 | o | ET | have text and tables adaptable for pupils with dyslexia and other difficulties (font, free right margin, line spacing, contrast, shorter paragraphs) | c: ASRULE
+8.7 | o | ET | show the content of sound recordings as text (transcript) and give video material subtitles | c: for pupils with difficulties; ASRULE
+9.1 | p | TB | be printed and/or electronic, and consist of a printed and an electronic part
+9.2 | o | ET | contain at least one of the features of items a) to c) | v: functions_min=1 | q: ^
+9.2.a | d | ET | feature: dynamic presentation (sound recordings, animations, video, animations with sound and similar)
+9.2.b | d | ET | feature: simulation (virtual experiment, simulations with entry of parameters, interactive video and similar)
+9.2.c | d | ET | feature: interaction pupil – pupil/teacher and pupil – content | q: interakciju na relaciji...učenik – sadržaj.
+9.2.c | o | ET | have the interaction pupil – content serve assessment (interactive quizzes with feedback) and learning (didactic games, interactive maps, augmented reality and similar) | q: Interakcija na relaciji učenik – sadržaj mora...i dr.)
+9.3 | p | ET | be changed without the established or prescribed procedures | c: for technical and methodical improvement; after the end of the teaching year in which it is in use and before the start of the new school year; STDLAW čl. 23 st. 2 and 4 require a new review of changes, or the Ministry's consent up to 20 % of the contents | r: STDLAW čl. 23 st. 2; STDLAW čl. 23 st. 4
+9.4 | o | ET | be available in an accepted standard format, in the versions and specifications in force when it is made, so that it can be used on different platforms or reading applications | c: an electronic book meant for download to the user's device
+9.5 | o | ET | be displayed well on different devices, with visible, clear text of suitable size, type and colour that adapts to the display and can be marked and searched, and content that adapts to the size of the screen without overlap
+9.6 | o | ET | be made in accordance with the W3C standard, for proper display in most modern web browsers | c: content served on the web
+9.7 | o | ET | be prepared in HTML format for easier access by screen readers and other assistive technologies | c: ASRULE
+9.8 | o | ET | have a secure transfer channel | c: it is used by communication with the producer's infrastructure | q: Ako se elektronički...prijenosni kanal
+9.8 | o | ET | secure the protection of the user's personal data under the regulations in force | c: personal data are used | q: ako se koriste osobni podaci...pravnoj regulativi
+9.9 | o | PT | be made in standard A4 or B5 format or within their range | q: Tiskani dio...navedenih formata
+9.9 | p | atlas (historical or geographical) | be made in other formats | q: Ostali formati...atlase
+9.10 | o | TB | have a letter size and line spacing suited to optimal legibility for the pupils' age or phase of education
+9.11 | o | PT | have a soft, glued or sewn binding, good and consistent, that allows use over several years, at least four | v: period_years_min=4
+9.12 | p | workbook (radna bilježnica) | be only glued, stapled or spiral-bound | c: for one-year use | v: period_years=1
+9.13 | o | textbook or workbook (udžbenik i radna bilježnica kao dopunsko nastavno sredstvo) | be printed on matt paper of at least 60 g/m2 | v: paper_weight_g_per_m2_min=60 | q: Udžbenici i radne bilježnice...najmanje gramature 60
+9.13 | p | TB | be printed on coated paper of at most 115 g/m2 | c: exceptionally, for special reasons (Art, Geography) | v: paper_weight_g_per_m2_max=115 | q: Iznimno...geografija)
+9.14 | o | atlas as a supplementary teaching aid (atlas) | have paper of the same quality as the textbook, of at least 115 and at most 135 g/m2 | v: paper_weight_g_per_m2_min=115, paper_weight_g_per_m2_max=135
+10.1 | c | MIN | approve textbooks for Music (Glazbena kultura/umjetnost) and Religious Education (Vjeronauk) for all grades of primary and secondary school | c: PASSIVE
+10.2 | c | MIN | approve textbooks for Art (Likovna kultura) for grades 6 to 9 of primary school and all grades of secondary school | c: PASSIVE | v: grade_level_min=6, grade_level_max=9
+10.3 | x | MIN | approve textbooks for Physical and Health Education (Tjelesna i zdravstvena kultura) in any grade of primary and secondary school | c: PASSIVE
+11.1 | d | TB | a working textbook (radni udžbenik) is foreseen in grades 1, 2 and 3 of primary school for the mother tongue, Mathematics and Nature and Society (Priroda i društvo), and in all grades for foreign languages in primary and secondary school | c: A326 | v: grade_level_min=1, grade_level_max=3 | r: STDLAW čl. 6 st. 2
+11.2 | p | TB | cover the contents of two teaching years | c: higher grades of primary school and secondary school | v: teaching_years=2
+11.3 | o | TB | contain enough exercises for achieving all foreseen learning outcomes | c: Mathematics in subject teaching in primary school
+11.4 | o | TB | contain language and literature, integrated in one volume or separately in two | c: mother tongue in subject teaching in primary school | v: volumes_max=2
+12 | o | TB | include contents needed for understanding the national and cultural values of the constituent peoples of the Canton | c: textbooks of national minorities that promote their national and cultural values
+13.1 | o | TB | pay attention to the differences of items a) to d) | c: textbooks for pupils with developmental difficulties; PASSIVE | q: ^
+13.1.a | o | TB | pay attention to differences in the level of content for each specific area | c: textbooks for pupils with developmental difficulties
+13.1.b | o | TB | pay attention to differences in psycholinguistic-pedagogical features (developmental, motivational-emotional, psycholinguistic) | c: textbooks for pupils with developmental difficulties
+13.1.c | o | TB | pay attention to differences in visual-graphic standards | c: textbooks for pupils with developmental difficulties
+13.1.d | o | TB | pay attention to differences in technical standards | c: textbooks for pupils with developmental difficulties
+13.2 | d | TB | the requirements and standards for textbooks for pupils with developmental difficulties rest also on the methods of the educational-rehabilitation disciplines
+13.3 | p | TB | is recommended to include a certain number of contents and requirements for gifted pupils | c: 'poželjno je'; all textbooks
+14.1 | d | ET | the price of the electronic part may be at most 10 % of the whole price of the textbook | c: one of the features of čl. 9 st. 2 is applied in a didactically and methodically purposeful way | v: functions=1, percent_max=10 | q: Cijena elektroničkog...cijene udžbenika | r: čl. 9 st. 2
+14.1 | o | ET | apply the feature consistently and continuously through all organisational units of the electronic part | c: 'treba' | q: Pritom značajka...dijela udžbenika
+14.2 | d | ET | the price of the electronic part may be at most 20 % of the whole price of the textbook | c: two of the features of čl. 9 st. 2 are applied in a didactically and methodically purposeful way | v: functions=2, percent_max=20 | q: Cijena elektroničkog...cijene udžbenika | r: čl. 9 st. 2
+14.2 | o | ET | apply the features consistently and continuously through all organisational units of the electronic part | c: 'trebaju' | q: Pritom značajke...dijela udžbenika
+14.3 | d | ET | the price of the electronic part may be at most 30 % of the whole price of the textbook | c: all three features of čl. 9 st. 2 are applied in a didactically and methodically purposeful way | v: functions=3, percent_max=30 | q: Cijena elektroničkog...cijene udžbenika | r: čl. 9 st. 2
+14.3 | o | ET | apply the features consistently and continuously through all organisational units of the electronic part | c: 'trebaju' | q: Pritom značajke...dijela udžbenika
+15.1 | o | TB | not exceed in primary school the mass (weekly hours of the subject / total weekly hours) x m, where m, the greatest allowed mass of all compulsory textbooks, is 3 kg for grades 1 to 4, 5 kg for grades 5, 6 and 7 and 6 kg for grades 8 and 9 | v: mass_kg_max_grades_1_4=3, mass_kg_max_grades_5_7=5, mass_kg_max_grades_8_9=6
+15.2 | d | total weekly hours (ukupna satnica) | are the total hours of the compulsory subjects in the grade of primary school | r: čl. 15 st. 1
+15.3 | d | TB | the greatest allowed mass does not apply to textbooks adapted for pupils with difficulties | r: čl. 15 st. 1
+15.4 | d | TB | the greatest allowed mass does not apply to textbooks for teaching in the language and script of national minorities | r: čl. 15 st. 1
+16 | d | ST | enters into force on the day after its publication in Narodne novine Županije Posavske | c: published in 9/24 on 10. 7. 2024 (meta.json) | v: in_force_days_after_publication=1
+@ canton-posavski/zakon-o-znanstvenoistrazivackoj-djelatnosti
+1 | d | LAW | establishes the special interest of the Canton in science and technology and governs the principles of scientific research, international and domestic cooperation, its financing, the founding of the Council for Science, the research information system and records, general questions of founding a research institute as an institution or as an organisational or suborganisational unit of a higher education institution, the rights and duties of competent bodies, supervision and other questions of scientific research in the Canton
+2 | d | LAW | expressions with a gender meaning are used neutrally and refer equally to the male and female gender
+3.1 | d | RW | is systematic creative work on acquiring new knowledge to raise the general level of civilisation of society and the use of that knowledge in all areas of social and economic development, including the development of technology and its application
+3.2 | d | RW | scientific and technological development has priority for the development of the Canton and is part of the international, especially European, research area
+4.1 | d | RW | is of special social interest for the Canton
+4.2.a | d | RW | the special interest is realised by creating possibilities for intensive and coordinated development of science and technology
+4.2.b | d | RW | the special interest is realised by creating conditions that stimulate research serving technological, innovative and overall social and economic development
+4.2.c | d | RW | the special interest is realised by laying down basic principles of coordinating scientific research
+4.2.d | d | RW | the special interest is realised by aligning development plans, research work and research programmes with the Development Strategy of the Canton in force
+4.2.e | d | RW | the special interest is realised by international scientific cooperation
+4.2.f | d | RW | the special interest is realised by educating and training new generations of scientists at higher education institutions in the Canton, BiH or abroad
+4.2.g | d | RW | the special interest is realised by cooperation of research and higher education institutions with educational and cultural institutions
+4.2.h | d | RW | the special interest is realised by improving the system of scientific and technological information
+4.2.i | d | RW | the special interest is realised by developing research infrastructure to international standards
+4.2.j | d | RW | the special interest is realised by stimulating industrial research
+4.2.k | d | RW | the special interest is realised by activities that popularise science and research
+5..a | d | RW | rests on freedom and autonomy of creation
+5..b | d | RW | rests on the competitiveness of scientific programmes and projects
+5..c | d | RW | rests on the application of international standards and measures of quality in science
+5..d | d | RW | rests on a decentralised order and polycentric organisation in science
+5..e | d | RW | rests on the publicity of work and its results, which are open to scientific and professional criticism
+5..f | d | RW | rests on the ethics of scientists and researchers
+5..g | d | RW | rests on cooperation with domestic and international institutions of science and research
+5..h | d | RW | rests on the link with the system of higher education and with educational institutions at all levels
+5..i | d | RW | rests on the protection of intellectual property, human rights and personal and general safety
+5..j | d | RW | rests on care for sustainable development and environmental protection
+5..k | d | RW | rests on the needs of economic and social development
+5..l | d | RW | rests on stimulating and respecting specific contents important for the Canton and BiH
+6.1 | d | RW | comprises and is realised by linking basic, applied and development research and by training people for scientific research
+6.2 | d | basic research (temeljno istraživanje) | is theoretical and experimental work directed at new insights to obtain scientifically applicable research with long-term aims of application
+6.3 | d | applied research (primijenjeno istraživanje) | is creative work directed at obtaining scientifically applicable results
+6.4 | d | development research (razvojno istraživanje) | is creative work based on the results of basic and applied research and directed at creating new or improving existing technologies, products and processes
+6.5 | d | training for scientific research (osposobljavanje ljudskih potencijala) | means support and the creation of conditions for acquiring academic and research titles or for acquiring new and widening existing knowledge
+6.6 | d | research infrastructure (znanstvenoistraživačka infrastruktura) | comprises all technical, organisational and human potentials that make research possible, including equipment, institutions, information systems and human and financial mechanisms
+7 | c | SC | propose the part 'Znanost i istraživanje' of the Development Strategy of the Canton, with the guidelines and priorities of scientific and technological development
+8 | d | scientific work (znanstveni rad) | is subject to no restrictions or formal requirements except those arising from standards and ethics in research, the protection of human rights, personal and general safety at work and the protection of the environment
+9.1 | d* | result of scientific research (rezultat znanstvenoistraživačkog rada) | may be: a) a scientific and professional paper, b) a scientific book or monograph, c) an original scientific or review article in a scientific journal, d) a scientific study, e) a paper in a scientific journal available to the domestic and international public, f) a communication or paper in the proceedings of a scientific meeting, g) an introductory lecture at a scientific meeting, h) a published scientific critique or polemic, i) a lexicographic or encyclopaedic entry, j) a cartographic publication, k) a master's and doctoral thesis, l) a new variety, patent, technical solutions, new methods, new materials and a new technological procedure
+9.2 | o | result of scientific research (rezultat znanstvenoistraživačkog rada) | contain elements of originality and novelty: new insights, new knowledge, new scientific rules or new applications
+10.1 | o | MIN | establish the research information system of the Canton, linked and aligned with the research information system in BiH | c: PASSIVE, st. 2 places it at the Ministry | r: čl. 10 st. 2
+10.2 | d | research information system of the Canton (znanstvenoistraživački informacijski sustav) | contains research databases, records and statistical indicators in accordance with international and especially European standards and is established at the Ministry
+10.3 | o | legal person registered for scientific activities in the Canton | keep records in accordance with the research information system of the Canton
+11.1 | o | CAN | secure funds for scientific research in the Budget of the Canton for each fiscal year | c: except the financing of research at higher education institutions; PASSIVE
+11.2 | o | CAN | spend the funds of st. 1 on supporting projects of special interest for the Canton | c: on the proposal of the Council for Science and in accordance with the Development Strategy; PASSIVE | r: čl. 11 st. 1
+11.3 | d | additional funds for scientific research (dodatna sredstva) | are secured from donations of legal and natural persons, also in the form of equipment, and from co-financing by contracts with other levels of government in the country and abroad and with international organisations
+12.1 | d | SC | is founded as a professional and advisory body of the Government of the Canton to monitor and improve the state of science and technology
+12.2 | p | GOV | ask the Council for Science for information or views with proposed measures for improving research or higher education
+12.3 | o | SC | submit to the Government a report on its work and the state of scientific research in the Canton at least once a year | v: count_per_year_min=1
+13.1 | o | SC | consist of five members | v: count_members=5 | q: Vijeće za znanost sastoji se od pet članova
+13.1.a | d | SC | includes one member from distinguished scientific workers of universities operating in the Canton | v: count=1
+13.1.b | d | SC | includes one member from distinguished scientists with a doctorate from the Canton | v: count=1
+13.1.c | d | SC | includes two members from the staff of ministries | v: count=2
+13.1.d | d | SC | includes one representative of business people from the Canton | v: count=1
+13.2 | o | GOV | appoint the president and members of the Council for Science within one year of the entry into force of this Law | v: deadline_years=1, deadline_from=entry into force of this Law
+13.3 | o | GOV | lay down more precisely in the decision on appointment the composition, term, rights, duties, remuneration and other questions of the Council's work
+13.4 | d | SC | is appointed for four years, with the possibility of reappointment for one more term | v: period_years=4, reelections_max=1
+13.5 | c | SC | adopt rules of procedure (Poslovnik o radu) | q: Vijeće za znanost donosi Poslovnik o radu
+13.5 | c | GOV | give consent to the Council's rules of procedure | q: na koji suglasnost daje Vlada
+13.6 | d | rules of procedure of the Council for Science (Poslovnik o radu) | govern the manner of work, convening of sessions, decision-making and other questions of the Council's work
+13.7 | p | SCM | receive remuneration for the work, set by the Government
+14..a | c | SC | give recommendations and opinions for developing, financing and improving science and technology in the Canton
+14..b | c | SC | take part in drafting the proposal of the Development Strategy of the Canton
+14..c | c | SC | monitor the part of the Development Strategy on science and research and give recommendations and opinions to the Government and Ministry on implementing acts
+14..d | c | SC | give an opinion on the link between the areas of science and research and of higher education in the Strategy and the need to align them
+14..e | c | SC | assess the state of scientific research and higher education and recommend measures and activities to the Government
+14..f | c | SC | give an opinion on the strategic directions of the work of higher education institutions in research and higher education
+14..g | c | SC | draft strategic documents and bylaws on science and research
+14..h | c | SC | prepare and propose instruments for the statistical monitoring of science and technology in the Canton
+14..i | c | SC | give recommendations on the Canton's participation in European Union programmes in science and technology
+14..j | c | SC | give recommendations on support for science and technology projects of special interest for the Canton
+14..k | c | SC | give an opinion on international cooperation in science and technology
+14..l | c | SC | give recommendations on defining the research information system in accordance with international standards
+14..m | c | SC | perform other tasks set by the Government
+15.1 | c | GOV | dismiss the president and members of the Council for Science after the period for which they were appointed
+15.2.a | p | GOV | dismiss a member of the Council for Science before the end of the term for loss of working capacity | c: PASSIVE
+15.2.b | p | GOV | dismiss a member of the Council for Science before the end of the term who does not duly and conscientiously fulfil the duties of a member | c: PASSIVE
+15.2.c | p | GOV | dismiss a member of the Council for Science before the end of the term who by acts and conduct harms the Council's reputation | c: PASSIVE
+15.2.d | p | GOV | dismiss a member of the Council for Science before the end of the term at the member's own request | c: PASSIVE
+15.3 | p | SCM | submit to the Government a reasoned proposal to establish the grounds for dismissing the president or a member before the end of the term | c: the president, or two members | v: count_members_min=2
+16..a | d | RW | is carried out in the Canton by a higher education institution with organisational or suborganisational units founded or co-founded by the Canton
+16..b | d | RW | is carried out in the Canton by a research institute as an institution registered in the Canton
+16..c | d | RW | is carried out in the Canton by academic and research staff entered in the Register of čl. 20 st. 7 | c: čl. 20 st. 7 provides for entering institutes in the Register | r: čl. 20 st. 7
+17.1 | o | RF | found a research institute as an institution in the manner prescribed by the Zakon o ustanovama | c: PASSIVE | r: Zakon o ustanovama (Narodne novine Županije Posavske 5/98)
+17.2 | o | RF | submit to the Ministry a request for founding with an elaborate on the justification, a proposed statute and proof of payment of the amount set by a decision of the Government for the costs of the procedure
+17.3 | o | RF | state in the elaborate the data on the founder, seat and name, aims, a description and precise elaboration of the activity, a detailed description of the scope of work, human potential, infrastructure and the manner of securing funds for the start and further work of the institute | r: čl. 17 st. 2
+17.4 | o | MIN | appoint an expert commission to consider the request and adopt a recommendation with a positive or negative professional opinion on whether the elaborate accords with the law | c: after the request is submitted; cites st. 3 for the request, which st. 2 regulates | r: čl. 17 st. 2; čl. 17 st. 3
+17.5 | o | MIN | state in the act of appointment the description of the tasks, the manner of work, the time limit for the tasks and other relevant questions | r: čl. 17 st. 4
+17.6 | o | HEI | found a research institute as an organisational or suborganisational unit in the manner and procedure of ZVO and the institution's statute | c: PASSIVE | r: ZVO
+18.1 | o | MIN | appoint the expert commission of at least five members from distinguished scientific workers and experts of the scientific area and representatives of the Ministry | c: ASRULE, for the choice of members; after obtaining the opinion of the Council for Science on the members' competence | v: count_min=5 | r: čl. 17 st. 4; čl. 17 st. 5
+18.2 | o | MIN | deliver the expert commission's recommendation with the founder's proper request to the Government | q: Preporuku iz članka 17...dostavlja Vladi | r: čl. 17 st. 4
+18.2 | o | GOV | refer the founder's request to the Assembly for consideration and adoption | c: the Government accepts the recommendation and consents to the elaborate | q: u slučaju prihvaćanja...i usvajanje
+18.3 | o | GOV | adopt the decision of st. 2 within 60 days of the delivery of the expert commission's recommendation to the Ministry | c: čl. 19 st. 1 gives the Assembly 60 days from the submission of the proper request to the Ministry | v: deadline_days=60, deadline_from=delivery of the expert commission's recommendation to the Ministry | r: čl. 18 st. 2; čl. 19 st. 1
+18.4 | p | RF | request the appointment of a special expert commission that will reconsider the elaborate and the reasons for refusing a positive opinion | c: the Government refuses consent to the elaborate because of the expert commission's negative opinion
+18.5 | o | RF | pay additional funds for the work of the special expert commission in the amount of the remuneration set for the expert commission | c: a special expert commission is requested
+18.6 | o | MIN | state in the act appointing the special expert commission the tasks of reconsidering the elaborate and the reasons for refusal by the expert commission and the Government, and the time limit for the tasks | c: PASSIVE | r: čl. 18 st. 4
+18.7 | o | MIN | deliver the recommendation with the opinion of the special expert commission, with that of the expert commission, to the Government for consideration and decision
+18.8 | x | RF | appeal against the decision of the Government | q: Protiv odluke Vlade nije dozvoljena žalba
+18.8 | p | RF | bring an administrative dispute before the Kantonalni sud in Odžak within 30 days of receiving the decision | v: deadline_days=30, deadline_from=receipt of the decision | q: može pokrenuti...prijema odluke
+19.1 | o | ASM | adopt the decision on the founder's request within 60 days of the submission of the proper request of čl. 18 to the Ministry | c: čl. 18 st. 3 gives the Government alone 60 days from the recommendation of the expert commission | v: deadline_days=60, deadline_from=submission of the proper request to the Ministry | r: čl. 18; čl. 18 st. 3
+19.2 | d | ASM | the decision of st. 1 is final | q: Odluka Skupštine iz stavka (1) ovoga članka je konačna | r: čl. 19 st. 1
+19.2 | o | MIN | deliver the decision of the Assembly to the founder | q: dostavlja se osnivaču putem Ministarstva | r: čl. 19 st. 1
+19.3 | o | RF | appoint a registrar commission of at least three members, at least two of them doctors of science | c: after the Assembly consents to the founding of the institute as an institution | v: count_min=3, count_min_doctors=2 | q: ^
+19.3.a | c | MC | establish the proposal of the statute
+19.3.b | c | MC | announce the competition and carry out the election to scientific and research titles in accordance with the law
+19.3.c | c | MC | announce the competition for the election and appointment of the director
+19.3.d | c | MC | appoint the members of the temporary governing board for up to 90 days or until the institute starts its work | c: with the founder's consent | v: period_days_max=90
+19.3.e | c | MC | take other activities needed to meet the conditions for the start and further work of the institute
+19.3.f | o | MC | deliver to the founder a report on the conditions needed for the start and further work of the institute, with a reasoned plan of activities and the date of starting work
+19.4 | o | RF | adopt the act founding the research institute as an institution | c: after the registrar commission delivers the report of st. 3 item f) | r: čl. 19 st. 3 tač. f
+20.1 | o | RF | submit to the Ministry, with the request for checking the conditions for starting or continuing work, the documents of items a) to h) | q: ^
+20.1.a | o | RF | submit the decision of the Government and the Assembly giving consent to the elaborate
+20.1.b | o | RF | submit the founder's decision on founding the institute
+20.1.c | o | RF | submit the adopted statute
+20.1.d | o | RF | submit proof of at least eight employees of the research staff, at least three with a doctorate and election to a title in the scientific area and at least three with a master's degree and election to a title in it | v: count_min=8, count_min_doctors=3, count_min_masters=3
+20.1.e | o | RF | submit proof of the appointment of the institute's council of at least five members | v: count_min=5 | r: čl. 23 st. 2
+20.1.f | o | RF | submit proof of the election to scientific and research titles in accordance with this Law and the statute (employment contracts, registration with the Federal Pension and Disability Insurance Institute)
+20.1.g | o | RF | submit proof that a person with a doctorate and the title of full professor ('u redovnom zvanju profesora') was appointed director | c: čl. 25 st. 1 lets a scientific adviser, senior research associate or the equivalent academic title be elected | r: čl. 25 st. 1
+20.1.h | o | RF | submit proof of the premises, equipment and funds secured in accordance with the elaborate
+20.2 | o | MIN | check the conditions of st. 1 when research institutes are founded as organisational and suborganisational units of a higher education institution and as institutions | c: PASSIVE | r: čl. 20 st. 1
+20.3 | o | MIN | appoint a professional commission for checking the conditions for the start of work of the institute as an institution | c: on the request of st. 1 | r: čl. 20 st. 1
+20.4 | o | MIN | appoint the professional commission of at least three members from distinguished scientific workers and experts of the area and representatives of the Ministry | c: ASRULE, for the choice of members | v: count_min=3 | r: čl. 20 st. 3
+20.5 | o | PC | consider the request, assess the evidence and check by direct insight the conditions prescribed by this Law and the rulebook of st. 8 | r: čl. 20 st. 8
+20.6 | o | PC | submit to the Ministry a report with an opinion on whether the conditions for the start and further work are met and a proposal on the ruling that allows the institute to start work
+20.7 | o | MIN | enter the newly founded institute in the Register of research subjects in the territory of the Canton | c: on the basis of the ruling that the conditions for starting work are met; PASSIVE
+20.8 | c | MIN | prescribe by a rulebook the form and content of the Register, the procedure of entry, correction and deletion, and other questions of founding and further work of the institute | r: čl. 39 st. 2
+20.9 | o | MIN | keep the Register | r: čl. 20 st. 8
+20.10 | o | RF | govern the mutual relations, rights, duties and responsibilities by a written contract and submit it with the request of st. 1 | c: two or more founders | v: count_min=2 | r: čl. 20 st. 1
+20.11 | o | MIN | check every five years whether existing and newly founded research institutes meet the conditions of this article | c: by the procedure of this Law | v: interval_years=5
+21.1 | d | RI | has as its bodies the governing board, the council of the institute and the director
+21.2 | p | RJ | have other professional, managing or supervisory bodies, whose founding, composition and competence are governed by the founding act and the statute
+21.3 | d | RI | the competence, composition, term, election and dismissal, work and decision-making of its bodies are governed by this Law and the statute
+22.1 | d | RG | is the highest managing body in the business of the institute
+22.2 | o | RF | appoint the members of the governing board after a public competition, in accordance with the law, the founding act and the statute
+23.1 | d | RC2 | consists of all employees with at least 50 % of working time in the institute who have a doctorate or a master's degree | v: work_time_percent_min=50
+23.2 | o | RC2 | have at least five members, at least two with a doctorate and suitable election to a title and two with a master's degree and suitable election to a title | v: count_min=5, count_min_doctors=2, count_masters=2
+24.1 | c | RD | manage the research institute
+24.2 | c | RC2 | elect the director by secret ballot after a public competition | q: Ravnatelja znanstvenoistraživačkog instituta bira...javnog natječaja | r: čl. 25 st. 11
+24.2 | c | GOV | give consent to the appointment of the director | c: the text does not say who appoints | q: te se imenuje uz suglasnost Vlade | r: čl. 25 st. 14
+24.3 | d | RD | is appointed after a public competition for four years with the possibility of reappointment, and is relieved of duty at the end of the term | c: no number of reappointments is stated here, čl. 26 st. 5 speaks of the second term | v: period_years=4 | r: čl. 26 st. 5
+25.1 | o | CD | have a doctorate and election to the title of scientific adviser or senior research associate or the suitable equivalent academic title | c: čl. 20 st. 1 item g) asks for proof of the title of full professor | r: čl. 20 st. 1 tač. g
+25.2 | o | RC2 | start the election procedure by its decision at least six months before the end of the term of the director in office | v: deadline_months=6, deadline_from=counted back from the end of the director's term | q: Postupak izbora...na dužnosti
+25.2 | o | RC2 | appoint at the same session a commission of three members with a doctorate to conduct the election procedure | v: count=3 | q: Na istoj sjednici...doktora znanosti
+25.2 | x | CD | be a member of the commission | q: Prijavljeni kandidat...povjerenstva
+25.3 | o | RI | publish the competition in at least one official gazette, on the founder's website and on the institute's website | c: PASSIVE | v: count_min=1 | q: Natječaj za izbor...kao ustanove
+25.3 | o | CD | apply within 15 days of the publication of the competition | v: deadline_days=15, deadline_from=publication of the competition | q: Rok za prijavu...natječaja
+25.4 | p | CD | apply to the competition | c: employed in the research institute at the time of applying
+25.5 | x | RD | during the term be a member of the governing board of a higher education institution or research institute as an institution, or be politically engaged in a party leadership or in the legislative, executive or judicial power at any level
+25.6 | o | CD | enclose with the application, besides the documents proving the conditions, a curriculum vitae, a description of scientific, artistic or professional work and a vision of the programme of work and development of the institute for the next term
+25.7 | o | RK | submit to the council of the institute a report on the candidates who applied and those who meet the conditions within seven days | v: deadline_days=7, deadline_from=expiry of the time limit for applications
+25.8 | o | RD | convene within seven days of the commission's report a session of the council of the institute, to which the candidates who meet the conditions are invited and publicly present their vision | c: except under st. 9 | v: deadline_days=7, deadline_from=submission of the commission's report | r: čl. 25 st. 9
+25.9 | o | research institute as an institution (governing board; president; predsjednik upravnog odbora) | convene and chair the session of st. 8 | c: the director is a candidate | r: čl. 25 st. 8
+25.10 | o | RC2 | elect the director at the same session | c: after the candidates' public presentation
+25.11 | o | RC2 | elect the director by secret ballot | q: Vijeće instituta bira ravnatelja tajnim glasovanjem
+25.11 | d | CD | is elected director with more than half of the votes of all members of the council of the institute | v: fraction_above=1/2 | q: Za ravnatelja je izabran...Vijeća instituta
+25.12 | o | RC2 | repeat the vote once | c: one candidate applied and did not get the necessary majority
+25.13 | o | RC2 | repeat the whole election procedure | c: the single candidate does not get the necessary majority in the repeated vote | q: Ukoliko u ponovljenom glasovanju kandidat...postupak se ponavlja
+25.13 | o | RC2 | repeat the vote | c: several candidates applied and none got the necessary majority | q: Kada se u postupku...glasovanje se ponavlja
+25.13 | o | RC2 | choose in the repeated vote between the two candidates with the most votes, or among more if they got an equal number, the one with the necessary majority being elected | q: U ponovljenom glasovanju izbor...potrebnu većinu glasova
+25.13 | o | RC2 | repeat the vote once more, and the whole election procedure if again no candidate gets the necessary majority | c: two or more candidates get an equal number of votes in the repeated vote; unnumbered sentence printed under st. 13 | q: Ukoliko u ponovljenom glasovanju dva...se ponavlja.
+25.14 | o | RC2 | deliver the decision on the election with the whole documentation of the competition to the Government for its prior consent to the appointment
+25.15 | o | GOV | adopt the decision of st. 14 within 30 days of receiving the request of the council of the institute | v: deadline_days=30, deadline_from=receipt of the request | r: čl. 25 st. 14
+26.1 | o | RC2 | appoint without a competition an acting director from its members with a research title employed full time at the institute, for at most six months from the appointment | c: the director is not elected | v: period_months_max=6
+26.2 | p | research institute as an institution (council; member; član Vijeća instituta) | propose an acting director | q: Prijedlog za vršitelja...Vijeća instituta
+26.2 | o | RC2 | elect the acting director by a majority of all its members | v: fraction_above=1/2 | q: izbor vrši glasovanjem...njegovih članova
+26.3 | d | RAD | has all rights and duties of the director
+26.4 | o | RC2 | decide on announcing the competition for the director again at the same time as it appoints the acting director
+26.5 | x | RD | be appointed acting director | c: the director's second term has ended
+27..a | d | RD | the term ends with the expiry of the period for which the director was elected
+27..b | d | RD | the term ends with the decision accepting the resignation
+27..c | d | RD | the term ends with early dismissal | r: čl. 28
+27..d | d | RD | the term ends on the day of election to another function incompatible with that of director
+28.1 | p | RC2 | dismiss the director before the end of the term in the cases of items a) to f) | q: ^
+28.1.a | p | RC2 | dismiss the director who achieves bad business results
+28.1.b | p | RC2 | dismiss the director on whom a security measure of more than three months was imposed | v: months_above=3
+28.1.c | p | RC2 | dismiss the director who does not perform the tasks prescribed by this Law or performs them contrary to it
+28.1.d | p | RC2 | dismiss the director who exceeds the powers and thereby harms the institute
+28.1.e | p | RC2 | dismiss the director for absence or inability to perform the duty for an uninterrupted period of more than three months | v: months_above=3
+28.1.f | p | RC2 | dismiss the director who by conduct harms the reputation of the function
+28.2.a | p | RF | submit to the council of the institute a reasoned proposal to dismiss the director | c: for one or more reasons of st. 1 | r: čl. 28 st. 1
+28.2.b | p | RG | submit to the council of the institute a reasoned proposal to dismiss the director | c: one third of the members; for one or more reasons of st. 1 | v: fraction_min=1/3 | r: čl. 28 st. 1
+28.2.c | p | RC2 | submit a reasoned proposal to dismiss the director | c: one third of the members; for one or more reasons of st. 1 | v: fraction_min=1/3 | r: čl. 28 st. 1
+28.3 | o | RD | convene a session of the council of the institute within 15 days of receiving the proposal of st. 2 and inform the Ministry | v: deadline_days=15, deadline_from=receipt of the proposal | r: čl. 28 st. 2
+28.4 | o | RC2 | decide on the early dismissal by secret ballot with more than half of the votes of all members | v: fraction_above=1/2
+28.5 | x | persons entitled to propose the dismissal (čl. 28 st. 2) | submit a new initiative on the same ground within six months of the previous one | c: the council of the institute refused the initiative | v: waiting_months=6, deadline_from=submission of the previous initiative | r: čl. 28 st. 2
+29.1 | d* | scientific titles (znanstvena zvanja) | are: a) research associate (znanstveni suradnik), b) senior research associate (viši znanstveni suradnik), c) scientific adviser (znanstveni savjetnik)
+29.2 | d* | research titles (istraživačka zvanja) | are: a) professional associate (stručni suradnik), b) senior professional associate (viši stručni suradnik), c) professional adviser (stručni savjetnik)
+29.3 | o | HEI | recognise to research staff who take part in teaching or commissions only the rights of academic staff connected with that work, for its duration and without recognising the research title as an academic one, as in items a) to f) | c: the higher education institution needs their participation; PASSIVE | q: ^ | r: ZVO
+29.3.a | d | research staff member (professional associate; stručni suradnik) | has the rights of an assistant | c: participation in teaching or commissions under st. 3
+29.3.b | d | research staff member (senior professional associate; viši stručni suradnik) | has the rights of a senior assistant | c: participation in teaching or commissions under st. 3
+29.3.c | d | research staff member (professional adviser; stručni savjetnik) | has the rights of a senior assistant in the second election period | c: participation in teaching or commissions under st. 3; holds a doctorate, which čl. 32 st. 1 item c) requires for the title anyway | r: čl. 32 st. 1 tač. c
+29.3.d | d | research staff member (research associate; znanstveni suradnik) | has the rights of a docent | c: participation in teaching or commissions under st. 3
+29.3.e | d | research staff member (senior research associate; viši znanstveni suradnik) | has the rights of an associate professor (izvanredni profesor) | c: participation in teaching or commissions under st. 3
+29.3.f | d | research staff member (scientific adviser; znanstveni savjetnik) | has the rights of a full professor | c: participation in teaching or commissions under st. 3
+29.4 | o | RJ | apply the equivalence of academic and scientific titles of st. 3 | c: the institute needs the participation of academic staff elected under ZVO; PASSIVE | r: čl. 29 st. 3; ZVO
+29.5 | d | RS | does not acquire an academic title during the engagement in teaching
+30 | o | HEI | carry out the election to scientific and research titles by a public competition, in accordance with ZVO and its statute | c: PASSIVE | r: ZVO
+31.1 | o | RI | carry out the election to scientific and research titles in all cases by a public competition, by the criteria of this Law, the statute and the rulebook on generally accepted standards in the area | c: PASSIVE | q: Izbor u znanstvena...danom području
+31.1 | c | GOV | adopt the rulebook on the generally accepted standards in the area | q: pravilnikom kojim...donosi Vlada | r: čl. 39 st. 3
+31.2 | o | RI | announce the public competition on the proposal of the council of the institute in at least one daily newspaper and on its website | v: newspapers_min=1
+31.3 | o | RI | prescribe the procedure of election to scientific and research titles in the statute | c: PASSIVE
+31.4 | o | RC2 | establish the proposal of the decision on election by a majority of all its members | v: fraction_above=1/2
+31.5 | d | RC2 | the decision is final where no positive proposal is established | q: U slučaju kada...odluka je konačna | r: čl. 31 st. 4
+31.5 | p | candidate for a scientific or research title | bring an administrative dispute before the competent court within 30 days of receiving the decision | c: no positive proposal was established; PASSIVE | v: deadline_days=30, deadline_from=receipt of the decision | q: protiv nje se može...prijema odluke
+31.6 | o | RD | adopt and sign the decision on election to the title, which is delivered to the elected candidate and the other applicants | c: after the decision of st. 4 is delivered | r: čl. 31 st. 4
+31.7 | d | RC2 | its decision is final | c: st. 6 has the director adopt the decision on election | q: Odluka Vijeća instituta je konačna | r: čl. 31 st. 6
+31.7 | p | candidate for a scientific or research title | bring an administrative dispute before the competent court within 30 days of receiving the decision | c: PASSIVE | v: deadline_days=30, deadline_from=receipt of the decision | q: protiv nje se može...prijema odluke
+32.1.a | o | candidate for professional associate (stručni suradnik) | have a suitable university degree in the area with an average grade of at least 8.5 (scale 5 to 10) or 3.5 (scale 1 to 5), and shown research abilities | v: grade_average_min=8.5, grade_average_min_scale_5=3.5
+32.1.b | o | candidate for senior professional associate (viši stručni suradnik) | have a master's degree in the area with an average of at least 8.5 in postgraduate study, or the second cycle in the area with an average of at least 8.5 or 3.5 in both the first and second cycle, and shown research abilities | v: grade_average_min=8.5, grade_average_min_scale_5=3.5
+32.1.c | o | candidate for professional adviser (stručni savjetnik) | have a doctorate in the area, or the third cycle in the area with an average of at least 8.5 or 3.5 in the first, second and third cycle, and shown research abilities | v: grade_average_min=8.5, grade_average_min_scale_5=3.5
+32.1.d | o | candidate for research associate (znanstveni suradnik) | have a doctorate in the area, or the third cycle in the area with an average of at least 8.5 or 3.5 in the first, second and third cycle, at least three scientific papers in the area in recognised publications, and shown research abilities | v: grade_average_min=8.5, grade_average_min_scale_5=3.5, papers_min=3
+32.1.e | o | candidate for senior research associate (viši znanstveni suradnik) | have spent at least one election period as research associate and since that election have at least five scientific papers in the area in recognised publications, a published scientific book and an original scientific achievement such as a scientific project, patent or original method | v: election_periods_min=1, papers_min=5, count_min_books=1
+32.1.f | o | candidate for scientific adviser (znanstveni savjetnik) | have spent at least one election period as senior research associate and since that election have at least eight scientific papers in the area in recognised publications, at least two published scientific books and an original scientific achievement such as a scientific project, patent or original method | v: election_periods_min=1, papers_min=8, count_min_books=2
+32.2 | o | GOV | define by a decision the special status of language, literature, history, culture and art and other areas of special importance for the Canton and BiH and set additional criteria for election to scientific and research titles | c: on the proposal of the Council for Science
+32.3 | d | RS | participation in a research project of special interest for the Canton counts as a scientific project, patent or original method in the election to the same or a higher title | q: Sudjelovanje znanstvenoistraživačkog...originalna metoda
+32.3 | p | RS | have at most two research projects counted in an election period | v: projects_max=2 | q: član znanstvenoistraživačkog osoblja može...projekta
+32.4 | c | MIN | recognise or verify by a special act the evaluation of participation in a research project of special interest for the Canton, the act serving as proof in the election | r: čl. 32 st. 3
+33.1.a | d | research staff member (professional associate; stručni suradnik) | is elected for four years without the possibility of re-election | v: period_years=4, reelections_max=0
+33.1.b | d | research staff member (senior professional associate; viši stručni suradnik) | is elected for five years with the possibility of one re-election | v: period_years=5, reelections_max=1
+33.1.c | d | research staff member (professional adviser; stručni savjetnik) | is elected for five years with the possibility of one re-election | v: period_years=5, reelections_max=1
+33.1.d | d | research staff member (research associate; znanstveni suradnik) | is elected for five years with the possibility of one re-election | v: period_years=5, reelections_max=1
+33.1.e | d | research staff member (senior research associate; viši znanstveni suradnik) | is elected for six years with the possibility of one re-election | v: period_years=6, reelections_max=1
+33.1.f | d | research staff member (scientific adviser; znanstveni savjetnik) | is elected permanently | v: retention=permanent
+33.2 | p | research staff member (research associate or senior research associate) | be elected to a higher title before the end of the election period | c: meets the conditions for the higher scientific title and has spent at least three years in the present title since the last election | v: period_years_min=3
+33.3 | o | RS | conclude an employment contract for the period of election | c: a scientific adviser concludes one for an indefinite time
+33.4 | o | RI | conclude a new employment contract with each member of the research staff elected to the same or a higher scientific or research title | c: after the end of the election period
+33.5 | o | RI | extend the time limits for election to the same or a higher title by the time of maternity leave, sick leave of more than six months, public office or other justified reasons | c: in accordance with the law; set more precisely in the statute; PASSIVE | v: sick_leave_months_above=6
+33.6 | o | RI | adopt within 90 days of its founding a programme of measures for the advancement of research staff and a plan of staffing needs for the next five years | v: deadline_days=90, deadline_from=founding of the institute, plan_years=5
+33.7 | o | RI | deliver the plan of st. 6 to the Government at once after it is made and the report on the programme at the start of each calendar year | r: čl. 33 st. 6
+33.8 | x | RS | be elected to the same or a higher title on the basis of a competition | c: has turned 65 and meets the conditions for the end of employment | v: age_years_min=65
+33.9 | p | RS | stay in employment at the research institute until the age of 70 | c: the member of st. 8; after a competition under čl. 31 and 32 no other member was elected to the post; the decision on election to the title makes it possible | v: age_years_max=70 | q: Član znanstvenoistraživačkog osoblja iz stavka (8)...izboru u zvanje | r: čl. 33 st. 8; čl. 31; čl. 32
+33.9 | o | RS | inform the director in writing of the intention to stay in employment until 70, six months before turning 65 | v: deadline_months=6, deadline_from=counted back from the 65th birthday | q: uz obvezu...65 godina života
+33.10 | d | RS | the possibility of employment at the research institute ends at the age of 70 | v: age_years=70
+34 | p | RI | offer a new employment contract for work that needs no election to a research title before it terminates the contract | c: the member of the research staff was not elected to the same or a higher title after the election period; there is a possibility and need; defined more precisely in the statute
+35.1 | p | RC2 | withdraw a research title | c: it is proved that one of the conditions for election was stated falsely or on the basis of forgeries; PASSIVE, st. 2 names the council of the institute | r: čl. 35 st. 2
+35.2 | c | RC2 | decide on the withdrawal of a research title
+35.3 | p | director, council of the institute, or participant in the competition for the title | propose the start of the procedure for the withdrawal of a research title
+35.4 | o | RC2 | appoint a commission of three members with the same or a higher title than that of the person concerned | c: after receiving the proposal | v: count=3
+35.5 | x | WC | have as a member a person who was a member of the commission in the procedure in which the person concerned acquired the title | r: čl. 35 st. 4
+35.6 | o | WC | check the grounds of the claims in the proposal and deliver a written report to the director | q: Povjerenstvo iz stavka...dostavlja ravnatelju | r: čl. 35 st. 4
+35.6 | o | RD | deliver the commission's report within seven days to the proposer and the person concerned for a statement | v: deadline_days=7 | q: Ravnatelj u roku od sedam dana...na izjašnjenje
+35.6 | p | proposer and person concerned | give a statement within seven days of receiving the report | v: deadline_days=7, deadline_from=receipt of the report | q: na izjašnjenje...prijema izvješća
+35.7 | o | RD | convene a session of the council of the institute within 30 days of the delivery of the answers of the proposer and the person concerned, to establish the proposal for the withdrawal | c: after the time limit of st. 6 | v: deadline_days=30, deadline_from=delivery of the answers | r: čl. 35 st. 6
+35.8 | o | RD | invite the proposer and the person concerned to the session of the council of the institute | c: PASSIVE
+35.9 | o | RC2 | consider all evidence proposed and decide whether there are grounds for withdrawing the title
+35.10 | p | person whose research title is withdrawn | appeal to the Second-instance Administrative Commission of the Government (Drugostupanjska upravna komisija Vlade) within 15 days | v: deadline_days=15 | r: čl. 35 st. 9
+35.11 | d | person whose research title is withdrawn | loses all rights acquired by the contested election to the title
+36 | c | MIN | supervise the implementation of this Law and regulations adopted on its basis
+37.1 | c | INSP | carry out inspection supervision of this Law, implementing regulations and the acts and decisions of the bodies of a research institute adopted to fulfil duties under this Law
+37.2 | o | INSP | set a suitable time limit for removing the irregularities and shortcomings and inform the founder or the Ministry | c: the research institute does not meet the conditions for work or acts contrary to this Law
+37.3 | o | INSP | inform the Ministry so that it may adopt a ruling prohibiting further work and delete the institute from the Register | c: the institute did not remove the shortcomings and irregularities within the time limit of st. 2 | r: čl. 37 st. 2; čl. 20 st. 7
+37.4 | o | MIN | adopt a ruling prohibiting further work and delete the research institute from the Register ex officio | r: čl. 37 st. 3
+37.5 | o | INSP | order the suitable administrative measures of items a) to g) | c: shortcomings and irregularities do not prevent the institute's further work, or it does not act in accordance with this Law or fulfils its duties irregularly or incompletely | q: ^
+37.5.a | o | INSP | order that the shortcomings and irregularities be removed in the manner and time set by this Law, or within a suitable time where none is set, and order suitable administrative acts and measures
+37.5.b | o | INSP | order suitable administrative measures for the full and correct application of this Law, other regulations and acts adopted on its basis
+37.5.c | o | INSP | prohibit acts found contrary to this Law, implementing regulations and acts adopted to implement it
+37.5.d | o | INSP | issue a misdemeanour order (prekršajni nalog)
+37.5.e | o | INSP | file a request for starting misdemeanour proceedings
+37.5.f | o | INSP | submit a report on a criminal offence to the competent body
+37.5.g | o | INSP | take other measures and acts for which a law and other regulations authorise it
+37.6 | o | INSP | order the administrative measures by a ruling | q: Nadležna inspekcija upravne mjere nalaže rješenjem
+37.6 | p | addressee of the inspection ruling | appeal to the Ministry within 15 days of receiving the ruling | c: PASSIVE | v: deadline_days=15, deadline_from=receipt of the ruling | q: Protiv rješenja...prijema rješenja
+37.7 | d | addressee of the inspection ruling | the appeal does not postpone the enforcement of the ruling | r: čl. 37 st. 6
+38.1.a | x | RJ | carry out the activity contrary to this Law | c: misdemeanour | v: fine_min_km=1000, fine_max_km=5000
+38.1.b | x | RJ | make changes of status contrary to this Law, or to the law on higher education for organisational units of a higher education institution | c: misdemeanour | v: fine_min_km=1000, fine_max_km=5000 | r: ZVO
+38.1.c | x | RJ | award scientific and research titles to, or elect, research staff who do not meet the conditions of this Law and implementing regulations | c: misdemeanour | v: fine_min_km=1000, fine_max_km=5000 | r: čl. 32
+38.1.d | x | RJ | conclude an employment contract with a member of the research staff contrary to this Law | c: misdemeanour | v: fine_min_km=1000, fine_max_km=5000 | r: čl. 33
+38.1.e | x | RJ | perform activities for which it is not authorised by law | c: misdemeanour | v: fine_min_km=1000, fine_max_km=5000
+38.1.f | x | RJ | elect the director contrary to the conditions or procedure of this Law | c: misdemeanour | v: fine_min_km=1000, fine_max_km=5000 | r: čl. 25
+38.1.g | x | RJ | fail to carry out an ordered administrative measure in the time and manner set by the ruling of the Ministry or the competent inspection | c: misdemeanour | v: fine_min_km=1000, fine_max_km=5000 | r: čl. 37 st. 5
+38.2.a | x | RR | appoint the commission for preparing the proposal of election contrary to this Law | c: misdemeanour | v: fine_min_km=500, fine_max_km=3000
+38.2.b | x | RR | fail to secure the prescribed acts in the procedure of election of research staff within the time limits of this Law | c: misdemeanour | v: fine_min_km=500, fine_max_km=3000
+38.3 | x | research institute (person responsible for representation; odgovorna osoba za zastupanje) | commit the misdemeanours of st. 1 | c: fined as well; the paragraph states no amount | r: čl. 38 st. 1
+39.1 | o | RF | found research institutes as institutions in accordance with this Law and the Development Strategy of the Canton | c: PASSIVE
+39.2 | o | MIN | adopt within two years of the entry into force of this Law the rulebooks on the classification of scientific areas, disciplines and branches, on minimum conditions for election to scientific titles, on minimum conditions for scientific research and engaging in it, and on the form and content of the Register and the procedure of entry, correction and deletion | c: after consultations with higher education institutions or research institutes as institutions active in the Canton | v: deadline_years=2, deadline_from=entry into force of this Law | r: čl. 20 st. 8
+39.3 | o | GOV | adopt the rulebook of čl. 31 st. 1 within two years of the entry into force of this Law | v: deadline_years=2, deadline_from=entry into force of this Law | r: čl. 31 st. 1
+40 | d | LAW | enters into force on the eighth day after its publication in Narodne novine Županije Posavske | c: published in 17/25 on 20. 12. 2025 (meta.json) | v: in_force_days_after_publication=8

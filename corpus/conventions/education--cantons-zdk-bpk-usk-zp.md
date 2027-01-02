@@ -88,6 +88,17 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   `age_years_above`, `work_experience_years_above` / `_below` (exclusive bounds), `level_max` (a level of education).
   Leads: `documentation/leads/mh-528-zp-preschool-adult.md`.
 
+- Županija Posavska laws on education inspection, recognition, textbooks and research, and the textbook standard (MH-3525: 5/01; 8/17; 1/10 with 7/24;
+  17/25; 9/24 with 7/25, 3/26; text in `scripts/corpus/zp_education_other_norms.txt`) use the MH-157 bodies and the forms of MH-795 (inspection), MH-428
+  (recognition, research), MH-865 (textbooks) and MH-3506 (standard). Inspection: `supervised institution (director; ravnatelj)`, `(chair of the school
+  board; …)`, `(employee; zaposlenik)`; points '(1)' are `tač. 1`, dashes norms on the paragraph ('(indent 3) …'); the fixed fine on the spot is `fine_km`,
+  the compelling penalty `amount_km_max`. Recognition: `recognition authority (Ministry, or the expert body …)` for a passive that leaves open who
+  acts, `foreign educational qualification (…)`, `holder of the qualification (nositelj kvalifikacije)`. Research: `research institute (…; as an
+  organisational unit or as an institution)` only where the text means both, else `research institute as an institution (…)`; `expert commission
+  (ekspertno povjerenstvo)`, `special expert commission (…)`, `professional commission (stručno povjerenstvo)`. Second paragraph '(2)' of 1/10 čl. 15
+  is cited on `čl. 15` with a condition. Value keys: `functions_min`, `functions`, `mass_kg_max_grades_1_4` (and so on), `projects_max`, `plan_years`,
+  `count_min_doctors`, `count_min_masters`. Leads: `documentation/leads/mh-3525-zp-education-laws.md`.
+
 - Cantonal education laws of Zeničko-dobojski kanton (MH-175: Zakon o osnovnoj školi 3/18 and Zakon o srednjoj školi
   9/17, each as published, and Zakon o visokom obrazovanju 12/22 with the authentic interpretation 15/24 and the
   amending laws 5/25, 12/26 and 19/26 applied; Bosnian, Latin) use the MH-144 and MH-148 addressees with the canton's
