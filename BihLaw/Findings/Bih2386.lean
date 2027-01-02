@@ -23,7 +23,8 @@ Modelling choices.
   days from receipt. It is not one ground among others:
   - the customer is entitled to reserve supply for up to 90 days (st. 3), and in čl. 107 only st. 5 and 6 end it before;
   - a contract is received on the day reserve supply starts or later, so whenever the law's period has run, the bylaw's has too
-    (`bylaw_period_never_later`). If the bylaw's period sufficed, the law's would never decide anything.
+    (`bylaw_period_never_later`). If the bylaw's period sufficed, the customer would gain nothing from the law's; it could still say from when
+    the operator must cut off, no longer only may (corrected in MH-2194).
 * **The reading not taken**: st. 5 only orders the operator to cut off in its own case, and E čl. 85 st. 1 tač. k ('drugim slučajevima propisanim
   Opštim uslovima') lets the bylaw add this one. Then nothing collides (`no_collision_if_not_limit`). But 'drugi slučajevi' are cases the law has
   not regulated, and this one it has. That st. 4 counts eight days from the start for concluding the contract does not help the bylaw: st. 5
@@ -88,7 +89,7 @@ supply cut off, eight days from the start having passed; under the law the custo
 theorem conflict : GenuineConflict bylaw law :=
   ⟨witness, collide, unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
 
-/-- Whenever the law's period has run, the bylaw's has run too: beside the bylaw's, the law's period would decide no case. -/
+/-- Whenever the law's period has run, the bylaw's has run too: beside the bylaw's, the law's period would give the customer no day more. -/
 theorem bylaw_period_never_later (s : Case) (h : s.received + 8 < s.today) : 8 < s.today := by omega
 
 /-- Control: if the contract arrives on the day reserve supply starts, the periods coincide and nothing collides. -/
