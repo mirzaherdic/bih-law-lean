@@ -2,7 +2,7 @@
   "title": "Ammunition for an air weapon of category D in Zeničko-dobojski kanton: may be acquired on a certificate of report (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 11a st. 2), which the law does not provide for such weapons",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -50,5 +50,10 @@
     "condition": "vazdušno oružje iz kategorije D može se nabavljati na osnovu potvrde o prijavi",
     "why_unsatisfiable": "the certificate of report is issued only for the weapons of čl. 16 st. 1 (category C, stun guns, sprays); category D air weapons are not among them and need no report (čl. 6b st. 1 tač. d)"
   },
-  "id": "BIH-2788"
+  "id": "BIH-2788",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2788",
+    "theorem": "BihLaw.Findings.Bih2788.not_dead"
+  },
+  "rejected_reason": "Proved in Lean (MH-1988): BihLaw.Findings.Bih2788.not_dead (¬ DeadRule). The rule has cases: air weapons of category D that were reported before 13/18. Until that law (published 27. 9. 2018) every air weapon was category D and had to be reported, and the station issued a certificate for it: čl. 16 st. 1, 3 and 6 of the consolidated text in 9/13, read in MH-1988 in the gazette issue itself (sports shooting organizations and their members; 'osim oružja s tetivom'). 13/18 čl. 8 took them out, has no transitional rule, and nothing in the law ends the earlier certificates or gives them a term. So a club member with a weak air rifle reported before has 'potvrda o prijavi' for a category D weapon and may acquire its ammunition on it. That the old certificate still counts in čl. 11a st. 2 is an inference. Control: if only certificates under the present čl. 16 counted and the calibre divided categories C and D, the rule would be dead (dead_if_only_new_certificates); if the two categories overlap (BIH-2787), it has a case even then (not_dead_if_classes_overlap). Not cured: who acquires a weak air rifle today gets no certificate, so čl. 11a st. 2 gives that owner no way to acquire ammunition and no other paragraph names one. This is no dead rule and no other defect kind."
 }

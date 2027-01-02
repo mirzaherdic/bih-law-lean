@@ -146,6 +146,9 @@ allow the banned class by name. An inference: prove the pair settled by the prov
 **Without such a proviso** (a weapon in categories B and C, Srednjobosanski kanton čl. 7; MH-3978, BIH-2949, certified): the rules on the two whole categories cross. See what the wider item would keep if the narrower description took its weapons out: almost
 nothing there, and the act writes 'osim onog navedenog' where one category gives way.
 
+**'Ili' and 'i' in the limits of two classes** (air weapons by energy, speed and calibre, Zeničko-dobojski kanton; MH-1988, BIH-2787, proved once): one grouping makes the classes overlap, the other leaves things in no class. Prove both; the finding stays a `candidate`.
+**'U svim slučajevima predviđenim ovim zakonom' in a general time limit** (the same law čl. 39 st. 9 against čl. 19 st. 4; BIH-2789, rejected) names the field of the rule and does not set it above a special one. An inference: prove the clause as a control.
+
 **A duty to hand a thing to an authority and a duty to apply for its registration** (weapons law of Kanton Sarajevo čl. 85, 86; MH-2046, BIH-2925, rejected) can both be kept unless 'predati' means giving it up for good. See how the act uses the word:
 where it means that, it may add 'na uništenje', 'bez prava na naknadu'. An inference: prove the giving up as a control.
 

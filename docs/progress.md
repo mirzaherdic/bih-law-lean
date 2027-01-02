@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-1988 · Weapons law of Zeničko-dobojski kanton within itself: BIH-2787 (air weapon in two categories) proved once, stays a candidate on the grouping of 'ili' and 'i'; BIH-2788 (certificates from before 13/18 still exist) and BIH-2789 (lex specialis) rejected with theorems
 - 2027-01-02 · MH-1900 · ŽZH interior ministry's agreement 20/24, pay of civil servants and employees: BIH-2564 to 2567 proved once (2567 moved to the civil servants law čl. 48), BIH-2568 stays open (amendment 16/26 not readable); two Government decrees under the pay law 14/26 ingested; new BIH-4597 proved once
 - 2027-01-02 · MH-1991 · FBiH veterinary law: BIH-2773 (who prescribes the animal passport form) and BIH-2774 (emergency slaughter of a sick cow) proved once, stay candidates; BIH-2775 ('ugroženo područje') rejected, the short name of čl. 41 holds only for the text after it.
 - 2027-01-02 · MH-1974 · Certify, Tier 2 environment: BIH-2736 (two fine ranges for one retail sale of ozone-depleting substances) and BIH-2739 (outdoor event after 22 h) proved once, stay candidates with the open readings proved as controls; BIH-2737 ('može oduzeti' beside 'oduzet će se') and BIH-2738 (events above the noise level) rejected in Lean. Short rules in docs/method/conflicts.md and its part on fines. Cross-check MH-3985
