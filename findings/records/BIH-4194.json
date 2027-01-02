@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4194",
+  "title": "Personal data of a witness under threat after the indictment: may be kept from the defence by order of the judge (RS Zakon o zaštiti svjedoka u krivičnom postupku čl. 12 st. 1) vs the accused and defence counsel have the right to inspect all files and evidence (RS Zakon o krivičnom postupku čl. 55 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o zaštiti svjedoka u krivičnom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 48/03",
+      "article": "čl. 12 st. 1",
+      "url": "https://web.archive.org/web/20111027063206id_/http://www.mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ZASTITI%20SVJEDOKA%20U%20KRIVICNOM%20POSTUPKU%20(Sluzbeni%20glasnik%20RS,%20broj:%2048.03).pdf",
+      "quote": "судија за претходни поступак може, на приједлог тужиоца, рјешењем одредити да неки или сви лични подаци свједока остану повјерљиви и након подизања оптужнице."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о кривичном поступку Републике Српске",
+      "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+      "article": "čl. 55 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+      "quote": "Након подизања оптужнице, бранилац, осумњичени, односно оптужени имају право увида у све списе и доказе."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о кривичном поступку Републике Српске",
+      "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+      "article": "čl. 156",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+      "quote": "На положај заштићеног свједока у поступку пред судом примјењују се одредбе посебног закона."
+    }
+  ],
+  "explanation": "Who: the accused and defence counsel, and the judge who answers their request to see the file. Witness: an indictment has been filed; the judge for the preliminary proceedings has ordered that the name and address of a witness whose family is threatened stay confidential; counsel asks to see the whole file. Čl. 55 st. 3 gives the right to 'све списе и доказе' with no exception, where st. 1 has one for the investigation; the order under čl. 12 st. 1, under the heading on limiting the right of the accused and counsel to inspect files, forbids it. Priority: the witness law (48/03, 2003) is the earlier and special rule, the procedure law (53/12, 2012) the later and general one; the two rules point opposite ways. Čl. 156 of the procedure law refers to the special law only for the position of the 'заштићени свједок', and the witness law uses that name for a witness heard under čl. 14 to 23 (čl. 3 st. 4), not for the witness under threat of čl. 12. Doubts: (1) the reference in čl. 156 can be read loosely for every witness the special law protects; then the pair is settled for the witness law. That is a fair reading, since the procedure law defines no such term, so prove it as a control. (2) The procedure law of 2003, in the corpus only through references, had the same structure beside the witness law, which speaks for coexistence. Čl. 12 st. 8 has the data disclosed at the latest when the witness testifies, so the collision ends then. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+  "found_in": "MH-2913",
+  "found_at": "2027-01-02"
+}

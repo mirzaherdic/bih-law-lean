@@ -1,0 +1,306 @@
+{
+ "issue": "MH-2913",
+ "kind": "sweep",
+ "title": "RS laws on pardon, amnesty, the register of sexual offenders against children and witness protection, within themselves and against the criminal code, procedure, execution and juvenile laws and the Constitution",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-pomilovanju",
+   "fingerprint": "591934cb65ef85dfc4dfd5f5a5c66437dde6d1272c67cb07bb31d0151d6250b9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-posebnom-registru-lica-pravosnazno-osudjenih-za-krivicna-djela-seksualne-zloupotrebe-i-iskoristavanja-djece",
+   "fingerprint": "9a7b601818a20d55c3d859d0b931709a294fe350fde47df6aae906703970cabd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-amnestiji",
+   "fingerprint": "a7ce2679628cf083b429d25ced0276b01d157fca4fffc279ed1c4c6afe114d73",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-zastiti-svjedoka-u-krivicnom-postupku",
+   "fingerprint": "415c533617ca3f0ff65a2c93c8f1b770193ac12cdd0d2b729c97d91ed2f7e13b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "pardon law čl. 1 to 23",
+     "register law čl. 1 to 19",
+     "amnesty law čl. 1 to 12",
+     "witness law čl. 1 to 27"
+    ],
+    "note": "All four laws read whole, and against the articles of the criminal code, procedure law, execution law, juvenile law, misdemeanour law, the RS Constitution, the European Convention and Protocol 4 listed in the lead note. Each lead of the issue and of MH-2912 is decided there, with the pairs dropped. BIH-4192 was found by the tool and is listed under finite_case.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4185",
+     "BIH-4186",
+     "BIH-4187",
+     "BIH-4189",
+     "BIH-4190",
+     "BIH-4191",
+     "BIH-4193",
+     "BIH-4194",
+     "BIH-4195"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2913-rs-clemency-register-witnesses.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "amnesty law čl. 2, 3, 4"
+    ],
+    "note": "A single sentence as a yes/no feature, with the age of 70. Čl. 2 and 4: settled, čl. 4 is narrower. Čl. 3 and 4 cross: BIH-4192.",
+    "findings": [
+     "BIH-4192"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-amnestija-2.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2913-rs-clemency-register-witnesses.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-amnestija-2"
+    ],
+    "acts": [
+     "rs/zakon-o-amnestiji"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "pardon law čl. 13"
+    ],
+    "note": "A short sentence and life imprisonment as yes/no features. No overlap once the special cases are read as exceptions, no gap; without the exception readings the raw overlaps are settled.",
+    "evidence": [
+     "scripts/discovery/schedules/rs-pomilovanje-13.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2913-rs-clemency-register-witnesses.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-pomilovanje-13"
+    ],
+    "acts": [
+     "rs/zakon-o-pomilovanju"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "pardon law čl. 4, 6, 11",
+     "register law čl. 3 to 5, 9 to 11",
+     "amnesty law čl. 5",
+     "witness law čl. 3, 10 to 16"
+    ],
+    "note": "Lists of offences and persons, and measures that rest on open terms (opravdana bojazan, očigledna opasnost): each list states one outcome, so there is no second rule for a schedule. Read by hand.",
+    "acts": [
+     "rs/zakon-o-pomilovanju",
+     "rs/zakon-o-posebnom-registru-lica-pravosnazno-osudjenih-za-krivicna-djela-seksualne-zloupotrebe-i-iskoristavanja-djece",
+     "rs/zakon-o-amnestiji",
+     "rs/zakon-o-zastiti-svjedoka-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2913-rs-clemency-register-witnesses.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "amnesty law čl. 2, 3, 4"
+    ],
+    "note": "Age of at least 70 and the shares of 25 and 40 percent: the same schedule as under finite_case.",
+    "findings": [
+     "BIH-4192"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-amnestija-2.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2913-rs-clemency-register-witnesses.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-amnestija-2"
+    ],
+    "acts": [
+     "rs/zakon-o-amnestiji"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "register law čl. 13, 14, 16, 17",
+     "pardon law čl. 8 st. 2, čl. 17 st. 1",
+     "witness law čl. 10 st. 4, čl. 12 st. 4, čl. 13 st. 1, čl. 16 st. 1, čl. 17 st. 2, čl. 20 st. 4"
+    ],
+    "note": "Single time limits and fine ranges for different acts, times reckoned from an event, and a share of an average salary: no second rule on the same measure within the law. Compared by hand with the misdemeanour law čl. 42, 43 and the criminal code čl. 101 st. 2.",
+    "acts": [
+     "rs/zakon-o-pomilovanju",
+     "rs/zakon-o-posebnom-registru-lica-pravosnazno-osudjenih-za-krivicna-djela-seksualne-zloupotrebe-i-iskoristavanja-djece",
+     "rs/zakon-o-zastiti-svjedoka-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2913-rs-clemency-register-witnesses.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "pardon law čl. 1 to 23",
+     "register law čl. 1 to 19",
+     "amnesty law čl. 1 to 12",
+     "witness law čl. 1 to 27"
+    ],
+    "note": "Conditions of every rule read for incompatible ones, except the penal rule of the next entry. Deletion by pardon (pardon law čl. 3 st. 1 tač. 3) stays possible until the sanction is served (čl. 11 st. 1 tač. 4)."
+   },
+   {
+    "note": "'u propisanom roku': the law sets no time, but čl. 7 st. 2 sends to the rules on the criminal record, and that rulebook was not found. Whether the condition can be met depends on it.",
+    "state": "unsupported",
+    "provisions": [
+     "register law čl. 17 st. 1 with čl. 8"
+    ],
+    "acts": [
+     "rs/zakon-o-posebnom-registru-lica-pravosnazno-osudjenih-za-krivicna-djela-seksualne-zloupotrebe-i-iskoristavanja-djece"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2913-rs-clemency-register-witnesses.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "register law čl. 13 st. 1, čl. 4, čl. 16 st. 2"
+    ],
+    "note": "The 15 days from the end of the sentence had passed for persons released before the law.",
+    "findings": [
+     "BIH-4188"
+    ],
+    "acts": [
+     "rs/zakon-o-posebnom-registru-lica-pravosnazno-osudjenih-za-krivicna-djela-seksualne-zloupotrebe-i-iskoristavanja-djece"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2913-rs-clemency-register-witnesses.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the other duties of the four laws"
+    ],
+    "note": "Read: the notice 24 hours before a journey (the journey can be left), the opinion of a prison for a person not in one (owed where there is a prison), the prison's list within 24 hours, the three days of amnesty law čl. 6 st. 2.",
+    "acts": [
+     "rs/zakon-o-pomilovanju",
+     "rs/zakon-o-posebnom-registru-lica-pravosnazno-osudjenih-za-krivicna-djela-seksualne-zloupotrebe-i-iskoristavanja-djece",
+     "rs/zakon-o-amnestiji",
+     "rs/zakon-o-zastiti-svjedoka-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2913-rs-clemency-register-witnesses.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "witness law čl. 2, 3",
+     "the other three laws"
+    ],
+    "note": "definitions.py lists no definition in the four laws. By reading: witness law čl. 3 defines three kinds of witness and the family, each once; the vulnerable witness includes every child.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-pomilovanju corpus/rs/zakon-o-posebnom-registru-lica-pravosnazno-osudjenih-za-krivicna-djela-seksualne-zloupotrebe-i-iskoristavanja-djece corpus/rs/zakon-o-amnestiji corpus/rs/zakon-o-zastiti-svjedoka-u-krivicnom-postupku"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "pardon law čl. 1",
+     "register law čl. 1",
+     "amnesty law čl. 1",
+     "witness law čl. 1"
+    ],
+    "note": "Domains read against the rules. No time limit for deciding a petition for pardon is silence; the duties after a repeated offence go on (register law čl. 16 st. 3); amnesty procedure is filled by the procedure law (čl. 9 st. 2)."
+   },
+   {
+    "note": "What time the courts and prisons have to deliver data: depends on the rulebook on the criminal record, not found.",
+    "state": "unsupported",
+    "provisions": [
+     "register law čl. 17 st. 1 with čl. 8"
+    ],
+    "acts": [
+     "rs/zakon-o-posebnom-registru-lica-pravosnazno-osudjenih-za-krivicna-djela-seksualne-zloupotrebe-i-iskoristavanja-djece"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2913-rs-clemency-register-witnesses.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "pardon law čl. 22, 23",
+     "register law čl. 18, 19",
+     "amnesty law čl. 1, 11, 12",
+     "witness law čl. 26, 27"
+    ],
+    "note": "One version of each law, each replacing an earlier one from its first day. The dates against the code, the juvenile law and the misdemeanour law decide the settled pairs of the lead note. The 15 days that had passed are BIH-4188."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "register law čl. 3, 4, 13 to 15 against the RS Constitution čl. 110"
+    ],
+    "note": "Retroactive effect: the Assembly's decision in 27/23 on the general interest was not found in print, so whether it covers these articles cannot be said.",
+    "acts": [
+     "rs/zakon-o-posebnom-registru-lica-pravosnazno-osudjenih-za-krivicna-djela-seksualne-zloupotrebe-i-iskoristavanja-djece"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2913-rs-clemency-register-witnesses.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No shares or quotas of one whole. The Commission's five members (pardon law čl. 14 st. 2) are one plus four, which adds up."
+   }
+  ]
+ }
+}

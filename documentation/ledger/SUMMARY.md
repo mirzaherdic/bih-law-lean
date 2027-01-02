@@ -12,15 +12,15 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 23 | 686 | 393 | 312 | 4 | 0 | 2 | 529 | 1414 |
-| finite_case | 16 | 686 | 456 | 231 | 34 | 146 | 342 | 38 | 1389 |
-| threshold_grid | 29 | 686 | 463 | 240 | 62 | 203 | 242 | 24 | 1418 |
-| dead_rule | 21 | 686 | 352 | 277 | 0 | 0 | 10 | 603 | 1336 |
-| impossible_duty | 22 | 686 | 346 | 293 | 0 | 0 | 12 | 590 | 1347 |
-| definition_defect | 19 | 0 | 1040 | 103 | 0 | 0 | 115 | 672 | 1162 |
-| gap | 22 | 686 | 355 | 374 | 0 | 0 | 19 | 493 | 1437 |
-| temporal_scope | 23 | 686 | 350 | 441 | 3 | 0 | 41 | 405 | 1500 |
-| joint_compliance | 14 | 686 | 461 | 94 | 9 | 52 | 624 | 9 | 1255 |
+| semantic | 23 | 686 | 389 | 312 | 4 | 0 | 2 | 533 | 1410 |
+| finite_case | 16 | 686 | 452 | 235 | 34 | 146 | 342 | 38 | 1389 |
+| threshold_grid | 29 | 686 | 459 | 244 | 62 | 203 | 242 | 24 | 1418 |
+| dead_rule | 21 | 686 | 348 | 281 | 0 | 0 | 10 | 603 | 1336 |
+| impossible_duty | 22 | 686 | 342 | 297 | 0 | 0 | 12 | 590 | 1347 |
+| definition_defect | 19 | 0 | 1036 | 107 | 0 | 0 | 115 | 672 | 1162 |
+| gap | 22 | 686 | 351 | 378 | 0 | 0 | 19 | 493 | 1437 |
+| temporal_scope | 23 | 686 | 346 | 445 | 3 | 0 | 41 | 405 | 1500 |
+| joint_compliance | 14 | 686 | 457 | 94 | 9 | 52 | 628 | 9 | 1251 |
 | amendment_regression | 3 | 0 | 588 | 5 | 0 | 172 | 1120 | 61 | 596 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | health | 17 | 904 | 324 | 125 | 7 | 35 | 180 | 218 | 1370 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 40 | 98 | 74 | 0 | 8 | 40 | 52 | 220 |
-| other | 111 | 2392 | 2836 | 1075 | 52 | 258 | 1427 | 1989 | 6414 |
+| other | 111 | 2392 | 2800 | 1103 | 52 | 258 | 1431 | 1993 | 6406 |
 | pensions | 0 | 144 | 84 | 42 | 0 | 20 | 16 | 14 | 270 |
 | procurement | 0 | 24 | 73 | 140 | 0 | 15 | 37 | 71 | 237 |
 | property | 15 | 8 | 77 | 119 | 4 | 23 | 61 | 93 | 219 |
@@ -59,7 +59,7 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | canton-zapadnohercegovacki | 19 | 392 | 177 | 90 | 3 | 38 | 153 | 168 | 678 |
 | canton-zenicko-dobojski | 3 | 440 | 106 | 49 | 8 | 19 | 105 | 140 | 598 |
 | fbih | 69 | 896 | 827 | 589 | 19 | 127 | 515 | 768 | 2381 |
-| rs | 14 | 960 | 995 | 510 | 9 | 76 | 303 | 363 | 2479 |
+| rs | 14 | 960 | 959 | 538 | 9 | 76 | 307 | 367 | 2471 |
 | state | 53 | 496 | 1280 | 516 | 6 | 132 | 580 | 767 | 2345 |
 
 ## Acts with recorded analysis
@@ -729,6 +729,7 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | `rs/uredba-o-pedagoskim-normativima-za-srednje-obrazovanje` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/ustav-republike-srpske` | stale | not_applicable | unsupported | searched | stale | stale | stale | stale | unsupported | unsupported |
 | `rs/zakon-o-agenciji-za-bankarstvo-republike-srpske` | searched | unsupported | not_applicable | searched | searched | searched | searched | searched | not_applicable | unsupported |
+| `rs/zakon-o-amnestiji` | searched | partial | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `rs/zakon-o-bankama-republike-srpske` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-doprinosima` | searched | partial | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `rs/zakon-o-drzavljanstvu-republike-srpske` | searched | unsupported | unsupported | searched | searched | searched | searched | partial | not_applicable | not_applicable |
@@ -754,9 +755,11 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | `rs/zakon-o-parnicnom-postupku` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `rs/zakon-o-penzijskom-i-invalidskom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-poljoprivrednom-zemljistu` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | unsupported | unsupported |
+| `rs/zakon-o-pomilovanju` | searched | partial | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `rs/zakon-o-poreskom-postupku-republike-srpske` | searched | pending | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `rs/zakon-o-porezu-na-dobit` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `rs/zakon-o-porezu-na-dohodak` | searched | pending | partial | searched | searched | searched | searched | searched | not_applicable | pending |
+| `rs/zakon-o-posebnom-registru-lica-pravosnazno-osudjenih-za-krivicna-djela-seksualne-zloupotrebe-i-iskoristavanja-djece` | searched | partial | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `rs/zakon-o-predskolskom-vaspitanju-i-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
 | `rs/zakon-o-prekrsajima-republike-srpske` | searched | limited | partial | searched | searched | searched | searched | searched | not_applicable | searched |
 | `rs/zakon-o-premjeru-i-katastru-nepokretnosti` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | unsupported |
@@ -782,6 +785,7 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | `rs/zakon-o-zastiti-od-klevete` | searched | unsupported | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `rs/zakon-o-zastiti-od-nasilja-u-porodici` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `rs/zakon-o-zastiti-prirode` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `rs/zakon-o-zastiti-svjedoka-u-krivicnom-postupku` | searched | partial | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `rs/zakon-o-zdravstvenoj-zastiti` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-zemljisnim-knjigama-republike-srpske` | partial | pending | pending | searched | searched | searched | partial | partial | pending | unsupported |
 | `state/administrativni-sporazum-za-sprovodjenje-sporazuma-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -1298,6 +1302,7 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 - `documentation/screening/mh-2878.json (MH-2878)`
 - `documentation/screening/mh-2890.json (MH-2890)`
 - `documentation/screening/mh-2904.json (MH-2904)`
+- `documentation/screening/mh-2913.json (MH-2913)`
 - `documentation/screening/mh-2946.json (MH-2946)`
 - `documentation/screening/mh-2948.json (MH-2948)`
 - `documentation/screening/mh-2951.json (MH-2951)`
@@ -1427,4 +1432,4 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3597.
+Findings named by `searched` entries (new or related): 3608.

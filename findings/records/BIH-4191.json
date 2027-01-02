@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4191",
+  "title": "Pardon for an offence the pardon law excludes, or by deleting a conviction it protects: may not be given (RS Zakon o pomilovanju čl. 4 st. 1, 2, čl. 6 st. 2, čl. 8 st. 2) vs the President of the Republic grants pardons, with no limit in the Constitution (Ustav Republike Srpske čl. 80 st. 1 tač. 5)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o pomilovanju",
+      "gazette": "Službeni glasnik Republike Srpske 31/25",
+      "article": "čl. 4 st. 1",
+      "url": "https://web.archive.org/web/20250614061851id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/usvojeni_zakoni/zakon_o_pomilovanju.zip",
+      "quote": "Помиловање се не може дати за кривична дјела геноцида, ратног злочина, злочина против човјечности, нити за кривична дјела прописана Кривичним закоником Републике Српске"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o pomilovanju",
+      "gazette": "Službeni glasnik Republike Srpske 31/25",
+      "article": "čl. 6 st. 2",
+      "url": "https://web.archive.org/web/20250614061851id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/usvojeni_zakoni/zakon_o_pomilovanju.zip",
+      "quote": "Помиловањем се не може брисати осуда на казну доживотног затвора и осуда за кривично дјело учињено на штету полног интегритета дјетета."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o pomilovanju",
+      "gazette": "Službeni glasnik Republike Srpske 31/25",
+      "article": "čl. 8 st. 2",
+      "url": "https://web.archive.org/web/20250614061851id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/usvojeni_zakoni/zakon_o_pomilovanju.zip",
+      "quote": "Лицу које је осуђено на казну доживотног затвора помиловање се не може дати прије него што је издржало двадесет пет година затвора."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+      "article": "čl. 80",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "daje pomilovanja;"
+    }
+  ],
+  "explanation": "Who: the President of the Republic. Witness: a person sentenced by a court in Republika Srpska under KZ čl. 175 asks for a pardon ten years after the judgment, and the President wants to grant it. Čl. 80 of the Constitution lists among the President's powers 'daje pomilovanja' and adds nothing; where it means a power to be bounded by law it says so ('odlikovanja i priznanja utvrđena zakonom' in the next item, 'u skladu sa Ustavom i zakonom' in čl. 70). The law takes the power away for whole classes of offences. The Constitution stands above the laws (čl. 108), which names the norm to apply and does not settle the pair. The question is what the constitutional words cover. For a conflict: an unreserved power of one organ, which the legislator cannot reduce. Against: čl. 68 tač. 10 has the Republic regulate the 'organizaciju, nadležnosti i rad državnih organa', and the list of čl. 80 may only say which organ grants pardons, leaving their content to the criminal legislation (KZ čl. 101 st. 2 has the limit for life imprisonment too). No clause and no decision of the Constitutional Court of Republika Srpska that was read decides between them; look for one before certifying. An exclusion for genocide and war crimes may also rest on international law, so the witness is taken from the other offences. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+  "found_in": "MH-2913",
+  "found_at": "2027-01-02"
+}

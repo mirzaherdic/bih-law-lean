@@ -36159,6 +36159,115 @@
       "known": []
     },
     {
+      "id": "rs-amnestija-2",
+      "title": "RS amnesty law čl. 2 to 4: reduction of the prison sentence, by a single sentence for several offences and by age",
+      "module": "BihLaw.Discovery.RsAmnestija2",
+      "rules": 3,
+      "features": [
+        {
+          "field": "single",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 2",
+                "čl. 4"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "single": false
+                },
+                "point": [
+                  70
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 4",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "single": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 3",
+                "čl. 4"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "single": true
+                },
+                "point": [
+                  70
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "single": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "single": false
+                },
+                "point": [
+                  70
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4192",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "rs-kucni-red-52",
       "title": "RS house rules for prison sentences čl. 52 st. 1, 2 and 4: pay of a working prisoner during sick leave, by its cause",
       "module": "BihLaw.Discovery.RsKucniRed52",
@@ -38303,6 +38412,162 @@
         }
       ],
       "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-pomilovanje-13",
+      "title": "RS pardon law čl. 13: when a petition for pardon may be repeated, by the sentence",
+      "module": "BihLaw.Discovery.RsPomilovanje13",
+      "rules": 3,
+      "features": [
+        {
+          "field": "short",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 13 st. 1"
+        },
+        {
+          "field": "life",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 13 st. 2"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [
+        {
+          "rule": "čl. 13 st. 1 clause 1",
+          "exception": "čl. 13 st. 1 clause 2",
+          "when": {
+            "short": true
+          },
+          "reading": "'а ако' opens the special case of the same sentence"
+        },
+        {
+          "rule": "čl. 13 st. 1 clause 1",
+          "exception": "čl. 13 st. 2",
+          "when": {
+            "life": true
+          },
+          "reading": "'тек након' makes the three years the rule for life imprisonment, the special case of the same article"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 13 st. 1 clause 1",
+                "čl. 13 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "short": false,
+                  "life": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 13 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "short": false,
+                  "life": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 13 st. 1 clause 1",
+                "čl. 13 st. 1 clause 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "short": true,
+                  "life": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 13 st. 1 clause 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "short": false,
+                  "life": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 13 st. 1 clause 1",
+            "čl. 13 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "short": false,
+              "life": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 13 st. 1 clause 1",
+            "čl. 13 st. 1 clause 2"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "short": true,
+              "life": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
       "known": []
     },
     {

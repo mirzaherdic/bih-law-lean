@@ -1,0 +1,106 @@
+{
+ "act_dir": "rs/zakon-o-amnestiji",
+ "act": "Zakon o amnestiji",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 61/18",
+ "version": "61/18 as published (no amendment)",
+ "id": "rs-amnestija-2",
+ "module": "RsAmnestija2",
+ "title": "RS amnesty law čl. 2 to 4: reduction of the prison sentence, by a single sentence for several offences and by age",
+ "situation": {
+  "name": "Amnestied",
+  "doc": "A person finally sentenced to prison whose offences are covered by the amnesty, by whether a single sentence was imposed and by age when the law entered into force."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "navršene godine života",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 4",
+    "quote": "у вријеме ступања на снагу овог закона навршила 70 година живота"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "single",
+   "kind": "bool",
+   "name": "jedinstvena kazna zatvora",
+   "evidence": {
+    "article": "čl. 3",
+    "quote": "изречена јединствена казна затвора"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Cut",
+  "doc": "the share by which the sentence is reduced",
+  "values": [
+   {
+    "ctor": "p25",
+    "label": "25%"
+   },
+   {
+    "ctor": "p40",
+    "label": "40%"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every final prison sentence for an offence the amnesty covers",
+  "evidence": {
+   "article": "čl. 2",
+   "quote": "Лицима која су правоснажном пресудом осуђена на казну затвора, изречена казна умањује се за 25% од изречене казне затвора, за кривична дјела обухваћена амнестијом у складу са овим законом."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 2",
+   "norm": "rs/zakon-o-amnestiji#cl-2",
+   "given": [],
+   "when": [],
+   "out": "p25",
+   "evidence": "Лицима која су правоснажном пресудом осуђена на казну затвора, изречена казна умањује се за 25% од изречене казне затвора, за кривична дјела обухваћена амнестијом у складу са овим законом."
+  },
+  {
+   "cite": "čl. 3",
+   "norm": "rs/zakon-o-amnestiji#cl-3",
+   "given": [
+    [
+     "single",
+     true,
+     "изречена јединствена казна затвора"
+    ]
+   ],
+   "when": [],
+   "out": "p25",
+   "evidence": "Лицима којима је правоснажном пресудом изречена јединствена казна затвора, изречена казна умањује се за 25% претходно утврђене казне затвора, за кривична дјела обухваћена амнестијом у складу са овим законом."
+  },
+  {
+   "cite": "čl. 4",
+   "norm": "rs/zakon-o-amnestiji#cl-4",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "age",
+     70
+    ]
+   ],
+   "out": "p40",
+   "evidence": "Лицима која су правоснажном пресудом осуђена на казну затвора, а која су у вријеме ступања на снагу овог закона навршила 70 година живота, изречена казна умањује се за 40% од изречене казне затвора."
+  }
+ ],
+ "readings": [
+  "'навршила 70 година живота' is at least 70 completed years.",
+  "All three rules take a person outside the exclusions of čl. 5, which reaches them alike.",
+  "Čl. 2 and 4 name the sentence imposed, čl. 3 the sentences determined before for the offences covered: the base may differ, the share is compared here."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

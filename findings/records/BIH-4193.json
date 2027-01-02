@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4193",
+  "title": "Prisoner indicted for an offence committed while on leave from prison: no amnesty for whoever 'committed a new offence for which the indictment was confirmed' (RS Zakon o amnestiji čl. 5 st. 1 tač. 4) vs nobody may be considered guilty before a final judgment (Ustav Republike Srpske čl. 20 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o amnestiji",
+      "gazette": "Službeni glasnik Republike Srpske 61/18",
+      "article": "čl. 5 st. 1 tač. 4",
+      "url": "https://web.archive.org/web/20251129094138id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/Zakon%20o%20amnestiji.zip",
+      "quote": "која су за вријеме издржавања казне затвора користила погодности ван казнено-поправне установе у складу са Законом о извршењу кривичних санкција Републике Српске и која су за то вријеме учинила ново кривично дјело за које је потврђена оптужница"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+      "article": "čl. 20 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "Niko ne može biti smatran krivim za krivično djelo dok to ne bude utvrđeno pravosnažnom sudskom odlukom."
+    }
+  ],
+  "explanation": "Who: the court deciding on the amnesty. Witness: a prisoner who used leave outside the prison and against whom an indictment for an offence during that leave has been confirmed, with no judgment yet. Čl. 5 has the court refuse the amnesty to persons who 'учинила ново кривично дјело', committed a new offence, and is content with a confirmed indictment; čl. 20 st. 2 of the Constitution forbids considering the person guilty of it. Inference: to refuse a reduction of the sentence because the person committed the offence is to consider them guilty. Doubts: (1) both conditions of tač. 4 can be taken literally and together, so that the offence must be established by a final judgment; then the court can honour both norms, though the words on the indictment would have little use. (2) The refusal can be read as resting on the confirmed indictment alone, a fact, with no finding of guilt; an amnesty is a favour and nobody has a right to it beyond the law. (3) The case was most frequent in 2018; the law sets no last day for a request (čl. 7 st. 1, čl. 9 st. 1). The rank of the Constitution (čl. 108) names the norm to apply and does not settle the pair. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+  "found_in": "MH-2913",
+  "found_at": "2027-01-02"
+}

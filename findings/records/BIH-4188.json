@@ -1,0 +1,54 @@
+{
+  "id": "BIH-4188",
+  "title": "Convicted person whose prison sentence ended before the RS law on the register of sexual offenders against children entered into force: must report to the police within 15 days of the end of the sentence, a time limit already past (čl. 13 st. 1, with čl. 4 and čl. 16 st. 2)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+      "gazette": "Službeni glasnik Republike Srpske 28/23",
+      "article": "čl. 13 st. 1",
+      "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+      "quote": "Lice koje je pravosnažno osuđeno za krivično djelo iz čl. 3, 4. i 5. ovog zakona, dužno je da se u roku od 15 dana od dana izdržane kazne javi nadležnoj organizacionoj jedinici Ministarstva unutrašnjih poslova po mjestu prebivališta, odnosno boravišta"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+      "gazette": "Službeni glasnik Republike Srpske 28/23",
+      "article": "čl. 4",
+      "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+      "quote": "U Registar iz člana 3. ovog zakona upisuju se i lica koja se vode u kaznenoj evidenciji kod nadležnih organa Republike Srpske, a koja su pravosnažno osuđena za krivična djela protiv polnog integriteta izvršena na štetu djece i maloljetnih lica, prema zakonima koji su prestali da važe."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+      "gazette": "Službeni glasnik Republike Srpske 28/23",
+      "article": "čl. 16 st. 2",
+      "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+      "quote": "Ako se upis lica u Registar vrši na osnovu podataka iz kaznene evidencije, lice ovlašteno za vođenje Registra će u roku od mjesec dana nakon upisa u Registar obavijestiti upisano lice o obavezama iz čl. 13, 14. i 15. ovog zakona."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+      "gazette": "Službeni glasnik Republike Srpske 28/23",
+      "article": "čl. 17 st. 3",
+      "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+      "quote": "kazniće se za prekršaj lice upisano u Registar koje ne izvrši neku od obaveza navedenih u čl. 13, 14. i 15. ovog zakona"
+    }
+  ],
+  "explanation": "Witness: a person convicted under the former criminal code (čl. 4), released in 2015 and entered in the Register from the criminal record after 31 March 2023, the day the law entered into force (čl. 19, published on 23 March 2023). Čl. 13 st. 1 orders everyone convicted of an offence of čl. 3, 4 and 5 to report 'u roku od 15 dana od dana izdržane kazne'. That period ended in 2015, before there was such a law, and čl. 16 st. 2 tells this very person, up to a month after the entry, that čl. 13 binds them. No conduct after 31 March 2023 meets the time limit, and a failure is a misdemeanour with a fine or prison (čl. 17 st. 3). The law has no transitional rule on the first report. A second witness: a person convicted in another legal order who moves to Republika Srpska years after release (čl. 5). Doubts: (1) the duty of the first report may be read as owed only by those released after the law entered into force, the older cases owing only the report every six months; the text makes no such difference, and čl. 16 st. 2 names čl. 13 whole. (2) The former law (31/18, not in the corpus) may already have bound some of these persons; the witness was released before it. (3) The 15 days could be counted from the notice of čl. 16 st. 2, which the text does not say. The six-monthly report 'od dana izdržane kazne' can still be met and is not part of this finding. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+  "found_in": "MH-2913",
+  "found_at": "2027-01-02",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a person convicted under a law no longer in force, released in 2015 and entered in the Register from the criminal record after 31 March 2023",
+    "why_impossible": "the 15 days run from the end of the sentence and had passed years before the law entered into force and before the person could be told of the duty"
+  }
+}

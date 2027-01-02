@@ -1,0 +1,48 @@
+{
+  "id": "BIH-4189",
+  "title": "Data on persons convicted of sexual offences against children, DNA profile included: kept permanently and never deleted (RS law on the register of sexual offenders against children čl. 7 st. 3, čl. 6 st. 1 tač. 13) vs interference with private life only where necessary in a democratic society (European Convention čl. 8)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+      "gazette": "Službeni glasnik Republike Srpske 28/23",
+      "article": "čl. 7 st. 3",
+      "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+      "quote": "Podaci iz Registra vode se trajno i ne brišu se."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+      "gazette": "Službeni glasnik Republike Srpske 28/23",
+      "article": "čl. 6 st. 1 tač. 13",
+      "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+      "quote": "DNK profil osuđenog,"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+      "article": "čl. 8 st. 2",
+      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+      "quote": "Javna vlast se ne miješa u vršenje ovog prava, osim ako je takvo miješanje predviđeno zakonom i ako je to neophodna mjera u demokratskom društvu"
+    }
+  ],
+  "explanation": "Who: the unit of the Ministry of the Interior that keeps the Register. Witness: a person convicted once, as a young adult, of an offence without violence listed in čl. 3 (for example KZ čl. 177, showing pornography to a child), who has committed nothing for fifty years. Čl. 7 st. 3 orders the photographs, address, employment data and DNA profile of čl. 6 kept until and beyond death, whatever the offence, the sentence or the later life, and no article lets the person or a court ask whether that is still needed. Čl. 8 st. 2 of the Convention, which applies directly and has priority over the laws (Ustav BiH čl. II st. 2), forbids interference that is not necessary. Necessity is an open term: the theorem would take as a hypothesis that it is missing in the case. In favour of that: in Gardel the Court found no violation because the twenty or thirty years were maximum periods, the data were deleted automatically at their end, and a court could review the retention; the RS law has none of the three. Against: the aim is the protection of children, the persons who receive data are limited (čl. 9 to 12), and a legislator may draw a clear line (docs/method/conflicts.md, 'A fixed ban against a treaty freedom with limits'). Before certifying, look for later judgments on retention without an end or a review. Case law read for this note, not in corpus/: Gardel v. France (16428/05, 17 December 2009), §§ 67 to 71. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+  "found_in": "MH-2913",
+  "found_at": "2027-01-02",
+  "open_terms": [
+    {
+      "term": "neophodna mjera u demokratskom društvu",
+      "article": "Konvencija čl. 8 st. 2",
+      "decided_by": "the courts applying the Convention, in the last instance the European Court of Human Rights",
+      "why": "the Convention lists the aims but gives no measure of necessity"
+    }
+  ]
+}

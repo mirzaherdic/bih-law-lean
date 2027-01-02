@@ -270,6 +270,7 @@ import BihLaw.Discovery.Pkopip18s3
 import BihLaw.Discovery.PnpMsPrijava
 import BihLaw.Discovery.Pppnip24
 import BihLaw.Discovery.PpvmsUvoz
+import BihLaw.Discovery.RsAmnestija2
 import BihLaw.Discovery.RsKucniRed52
 import BihLaw.Discovery.RsKz225
 import BihLaw.Discovery.RsKz230
@@ -287,6 +288,7 @@ import BihLaw.Discovery.RsOzoi19
 import BihLaw.Discovery.RsPkng13
 import BihLaw.Discovery.RsPkng3
 import BihLaw.Discovery.RsPnss11
+import BihLaw.Discovery.RsPomilovanje13
 import BihLaw.Discovery.RsPosn16
 import BihLaw.Discovery.RsPous26
 import BihLaw.Discovery.RsPpsr7

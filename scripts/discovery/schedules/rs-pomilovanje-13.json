@@ -1,0 +1,129 @@
+{
+ "act_dir": "rs/zakon-o-pomilovanju",
+ "act": "Zakon o pomilovanju",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 31/25",
+ "version": "31/25 as published (no amendment)",
+ "id": "rs-pomilovanje-13",
+ "module": "RsPomilovanje13",
+ "title": "RS pardon law čl. 13: when a petition for pardon may be repeated, by the sentence",
+ "situation": {
+  "name": "Repeated",
+  "doc": "A petition for pardon repeated after a decision, by the sentence imposed."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "short",
+   "kind": "bool",
+   "name": "prison of at most one year or a milder punishment",
+   "evidence": {
+    "article": "čl. 13 st. 1",
+    "quote": "казна затвора која не прелази једну годину или блажа казна"
+   }
+  },
+  {
+   "field": "life",
+   "kind": "bool",
+   "name": "life imprisonment",
+   "evidence": {
+    "article": "čl. 13 st. 2",
+    "quote": "изречена казна доживотног затвора"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Wait",
+  "doc": "the time after the last decision",
+  "values": [
+   {
+    "ctor": "y1",
+    "label": "једне године"
+   },
+   {
+    "ctor": "m6",
+    "label": "шест мјесеци"
+   },
+   {
+    "ctor": "y3",
+    "label": "три године"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every repeated petition",
+  "evidence": {
+   "article": "čl. 13 st. 1",
+   "quote": "Молба се може поновити"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 13 st. 1 clause 1",
+   "norm": "rs/zakon-o-pomilovanju#cl-13-1",
+   "given": [],
+   "when": [],
+   "out": "y1",
+   "evidence": "Молба се може поновити након истека једне године од дана посљедње одлуке о молби",
+   "unless": [
+    {
+     "field": "short",
+     "is": true,
+     "cite": "čl. 13 st. 1 clause 2",
+     "words": "ако је изречена казна затвора која не прелази једну годину или блажа казна",
+     "reading": "'а ако' opens the special case of the same sentence"
+    },
+    {
+     "field": "life",
+     "is": true,
+     "cite": "čl. 13 st. 2",
+     "words": "Када је изречена казна доживотног затвора",
+     "reading": "'тек након' makes the three years the rule for life imprisonment, the special case of the same article"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 13 st. 1 clause 2",
+   "norm": "rs/zakon-o-pomilovanju#cl-13-1.2",
+   "given": [
+    [
+     "short",
+     true,
+     "казна затвора која не прелази једну годину или блажа казна"
+    ],
+    [
+     "life",
+     false,
+     "казна затвора која не прелази једну годину или блажа казна"
+    ]
+   ],
+   "when": [],
+   "out": "m6",
+   "evidence": "ако је изречена казна затвора која не прелази једну годину или блажа казна, молба се може поновити након шест мјесеци од дана посљедње одлуке о молби."
+  },
+  {
+   "cite": "čl. 13 st. 2",
+   "norm": "rs/zakon-o-pomilovanju#cl-13-2",
+   "given": [
+    [
+     "life",
+     true,
+     "изречена казна доживотног затвора"
+    ]
+   ],
+   "when": [],
+   "out": "y3",
+   "evidence": "Када је изречена казна доживотног затвора, нова молба се може поднијети тек након истека три године од дана доношења посљедње одлуке о молби."
+  }
+ ],
+ "readings": [
+  "A sentence of at most one year or milder is never life imprisonment.",
+  "Čl. 13 st. 2 is the special rule for life imprisonment."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4187",
+  "title": "Person who has served juvenile prison for a sexual offence against a child: enjoys every right, limited only by security measures (RS juvenile justice law čl. 60) vs must keep away from places where children gather and report every journey for twenty years (RS law on the register of sexual offenders against children čl. 14, 15, 16 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 13/10, 61/13, 68/20",
+      "article": "čl. 60",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_zastiti_i_postupanju_sa_djecom_i_maloljtnicima_u_kriv._pos..zip",
+      "quote": "Послије издржане, опроштене или застарјеле казне малољетничког затвора, малољетници уживају сва права утврђена уставом, законом и другим прописима, осим ако та права нису ограничена извршењем мјера безбједности из члана 61. т. од а) до ђ) овог закона."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+      "gazette": "Službeni glasnik Republike Srpske 28/23",
+      "article": "čl. 15",
+      "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+      "quote": "počiniocima krivičnih djela iz čl. 3, 4. i 5. ovog zakona utvrđuje se obaveza da se uzdržavaju od posjećivanja mjesta na kojima se okupljaju djeca i objekata u kojima se okupljaju djeca"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+      "gazette": "Službeni glasnik Republike Srpske 28/23",
+      "article": "čl. 14",
+      "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+      "quote": "obavezno je da obavijesti nadležnu organizacionu jedinicu Ministarstva unutrašnjih poslova po mjestu prebivališta, odnosno boravišta o svakom putovanju van mjesta prebivališta, odnosno boravišta"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+      "gazette": "Službeni glasnik Republike Srpske 28/23",
+      "article": "čl. 16 st. 3",
+      "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+      "quote": "Obaveze iz čl. 13, 14. i 15. ovog zakona prestaju nakon proteka 20 godina od dana izdržane kazne"
+    }
+  ],
+  "explanation": "Who: a person sentenced to juvenile prison at 17 for the offence of KZ čl. 172, sentence served, no security measure imposed. Čl. 60 gives back every right, freedom of movement among them (Ustav RS čl. 21), and leaves security measures as the only limit. Čl. 15 of the Register law forbids visits to schools, playgrounds and children's events, and čl. 14 makes every journey depend on a notice 24 hours before, by law and without a court decision. These duties are no security measure: KZ čl. 72 and čl. 61 of the juvenile law list those. Inference: a right to move freely is what the ban takes away, so what čl. 60 allows čl. 15 forbids. The same pair for adults (KZ čl. 89 st. 4) is settled for the Register law, which is later than the code's article and has no clause against it, so it is not recorded. Whether the Register reaches juveniles is the first question. For it: čl. 3, 4 and 5 speak of 'lica pravosnažno osuđena' without an age, and the juvenile law itself calls the sentence an 'осуда' kept in the criminal record (čl. 57, 59). Against it: the Register law speaks only of 'kazna zatvora' (čl. 6, 8, 16), and the code applies to juveniles only 'ako posebnim zakonom nije drugačije propisano' (KZ čl. 15 st. 2). Priority: the juvenile law (13/10) is earlier, the Register law (28/23) later. The conditions cross (the juvenile law covers every offence, the Register law offenders of every age), so by date alone the later law prevails. But čl. 11 of the juvenile law (as written by 68/20) has the code and 'други прописи' apply only where that law does not provide otherwise. That is an earlier clause against a later law without one, which the method keeps as a finding (docs/method/conflicts.md, 'Two laws that each claim priority', last item but one; compare BIH-1600). If the clause is read as not reaching later laws, the pair is settled for the Register law. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+  "found_in": "MH-2913",
+  "found_at": "2027-01-02"
+}

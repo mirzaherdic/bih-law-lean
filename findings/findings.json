@@ -225221,6 +225221,494 @@
     "found_at": "2027-01-02"
   },
   {
+    "id": "BIH-4185",
+    "title": "Conviction of a juvenile for a sexual offence against a child: deleted one year after the sentence (RS juvenile justice law čl. 59 st. 1) vs kept permanently in the Register and never deleted (RS law on the register of sexual offenders against children čl. 7 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službeni glasnik Republike Srpske 13/10, 61/13, 68/20",
+        "article": "čl. 59 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_zastiti_i_postupanju_sa_djecom_i_maloljtnicima_u_kriv._pos..zip",
+        "quote": "Осуда на казну малољетничког затвора брише се из казнене евиденције у року од једне године од дана издржане, застарјеле или опроштене казне, ако за то вријеме осуђени малољетник не учини ново кривично дјело."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 7 st. 3",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "Podaci iz Registra vode se trajno i ne brišu se."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 3 st. 1 tač. 2",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "obljuba sa djetetom mlađim od petnaest godina (član 172)"
+      }
+    ],
+    "explanation": "Who: the unit of the Ministry of the Interior that keeps the criminal record and, within it, the Register. Witness: a person who committed the offence of KZ čl. 172 at 17, was sentenced to juvenile prison, served it and committed nothing for a year; no security measure runs (čl. 59 st. 2) and there is no other sentence (st. 3). Čl. 59 st. 1 orders the conviction deleted; čl. 7 st. 3 orders the data on the same conviction kept for ever. Inference: the Register is part of the criminal record, since KZ čl. 92 st. 2 has it kept 'u okviru kaznene evidencije'. If the Register were a separate record, čl. 59 would not reach it and nothing would collide. KZ čl. 89 st. 5, which exempts offences against a child's sexual integrity from deletion, has the same age question and is not needed here. Whether the Register reaches juveniles is the first question. For it: čl. 3, 4 and 5 speak of 'lica pravosnažno osuđena' without an age, and the juvenile law itself calls the sentence an 'осуда' kept in the criminal record (čl. 57, 59). Against it: the Register law speaks only of 'kazna zatvora' (čl. 6, 8, 16), and the code applies to juveniles only 'ako posebnim zakonom nije drugačije propisano' (KZ čl. 15 st. 2). Priority: the juvenile law (13/10) is earlier, the Register law (28/23) later. The conditions cross (the juvenile law covers every offence, the Register law offenders of every age), so by date alone the later law prevails. But čl. 11 of the juvenile law (as written by 68/20) has the code and 'други прописи' apply only where that law does not provide otherwise. That is an earlier clause against a later law without one, which the method keeps as a finding (docs/method/conflicts.md, 'Two laws that each claim priority', last item but one; compare BIH-1600). If the clause is read as not reaching later laws, the pair is settled for the Register law. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+    "found_in": "MH-2913",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4186",
+    "title": "Data on a juvenile's conviction for a sexual offence against a child: only to court, prosecutor, police and guardianship body in criminal proceedings against that person (RS juvenile justice law čl. 57 st. 1) vs may be given to schools and other bodies in contact with children (RS law on the register of sexual offenders against children čl. 10 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službeni glasnik Republike Srpske 13/10, 61/13, 68/20",
+        "article": "čl. 57 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_zastiti_i_postupanju_sa_djecom_i_maloljtnicima_u_kriv._pos..zip",
+        "quote": "Подаци о осуди на казну малољетничког затвора могу се дати само када то тражи суд, тужилаштво, полицијски орган и орган старатељства, а у вези са кривичним поступком који се води против лица коме је изречена казна малољетничког затвора."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 10 st. 1",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "Podaci iz Registra mogu se dati i organima i organizacijama, ustanovama, institucijama i udruženjima koja u obavljanju poslova iz svoje nadležnosti ostvaruju neposredan kontakt sa djecom ako za to postoji opravdan interes"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 10 st. 2",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "Organi iz stava 1. ovog člana obavezni su da prilikom prijema u radni odnos ili angažovanja određenog lica za obavljanje poslova koji dovode do neposrednog kontakta sa djecom, zatraže od nadležnog organa za vođenje Registra podatak da li je to lice upisano u Registar."
+      }
+    ],
+    "explanation": "Who: the body that keeps the Register. Witness: a person sentenced to juvenile prison at 17 for the offence of KZ čl. 172 applies for work in a kindergarten within a year of the end of the sentence, so the conviction is not yet due for deletion. The kindergarten must ask (čl. 10 st. 2) and the keeper may answer (st. 1). Čl. 57 st. 1 lets the data on a sentence of juvenile prison go out 'само' to four kinds of bodies and only in connection with criminal proceedings against that person. An entry in the Register is such a datum (inference). Whether the Register reaches juveniles is the first question. For it: čl. 3, 4 and 5 speak of 'lica pravosnažno osuđena' without an age, and the juvenile law itself calls the sentence an 'осуда' kept in the criminal record (čl. 57, 59). Against it: the Register law speaks only of 'kazna zatvora' (čl. 6, 8, 16), and the code applies to juveniles only 'ako posebnim zakonom nije drugačije propisano' (KZ čl. 15 st. 2). Priority: the juvenile law (13/10) is earlier, the Register law (28/23) later. The conditions cross (the juvenile law covers every offence, the Register law offenders of every age), so by date alone the later law prevails. But čl. 11 of the juvenile law (as written by 68/20) has the code and 'други прописи' apply only where that law does not provide otherwise. That is an earlier clause against a later law without one, which the method keeps as a finding (docs/method/conflicts.md, 'Two laws that each claim priority', last item but one; compare BIH-1600). If the clause is read as not reaching later laws, the pair is settled for the Register law. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+    "found_in": "MH-2913",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4187",
+    "title": "Person who has served juvenile prison for a sexual offence against a child: enjoys every right, limited only by security measures (RS juvenile justice law čl. 60) vs must keep away from places where children gather and report every journey for twenty years (RS law on the register of sexual offenders against children čl. 14, 15, 16 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službeni glasnik Republike Srpske 13/10, 61/13, 68/20",
+        "article": "čl. 60",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_zastiti_i_postupanju_sa_djecom_i_maloljtnicima_u_kriv._pos..zip",
+        "quote": "Послије издржане, опроштене или застарјеле казне малољетничког затвора, малољетници уживају сва права утврђена уставом, законом и другим прописима, осим ако та права нису ограничена извршењем мјера безбједности из члана 61. т. од а) до ђ) овог закона."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 15",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "počiniocima krivičnih djela iz čl. 3, 4. i 5. ovog zakona utvrđuje se obaveza da se uzdržavaju od posjećivanja mjesta na kojima se okupljaju djeca i objekata u kojima se okupljaju djeca"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 14",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "obavezno je da obavijesti nadležnu organizacionu jedinicu Ministarstva unutrašnjih poslova po mjestu prebivališta, odnosno boravišta o svakom putovanju van mjesta prebivališta, odnosno boravišta"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 16 st. 3",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "Obaveze iz čl. 13, 14. i 15. ovog zakona prestaju nakon proteka 20 godina od dana izdržane kazne"
+      }
+    ],
+    "explanation": "Who: a person sentenced to juvenile prison at 17 for the offence of KZ čl. 172, sentence served, no security measure imposed. Čl. 60 gives back every right, freedom of movement among them (Ustav RS čl. 21), and leaves security measures as the only limit. Čl. 15 of the Register law forbids visits to schools, playgrounds and children's events, and čl. 14 makes every journey depend on a notice 24 hours before, by law and without a court decision. These duties are no security measure: KZ čl. 72 and čl. 61 of the juvenile law list those. Inference: a right to move freely is what the ban takes away, so what čl. 60 allows čl. 15 forbids. The same pair for adults (KZ čl. 89 st. 4) is settled for the Register law, which is later than the code's article and has no clause against it, so it is not recorded. Whether the Register reaches juveniles is the first question. For it: čl. 3, 4 and 5 speak of 'lica pravosnažno osuđena' without an age, and the juvenile law itself calls the sentence an 'осуда' kept in the criminal record (čl. 57, 59). Against it: the Register law speaks only of 'kazna zatvora' (čl. 6, 8, 16), and the code applies to juveniles only 'ako posebnim zakonom nije drugačije propisano' (KZ čl. 15 st. 2). Priority: the juvenile law (13/10) is earlier, the Register law (28/23) later. The conditions cross (the juvenile law covers every offence, the Register law offenders of every age), so by date alone the later law prevails. But čl. 11 of the juvenile law (as written by 68/20) has the code and 'други прописи' apply only where that law does not provide otherwise. That is an earlier clause against a later law without one, which the method keeps as a finding (docs/method/conflicts.md, 'Two laws that each claim priority', last item but one; compare BIH-1600). If the clause is read as not reaching later laws, the pair is settled for the Register law. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+    "found_in": "MH-2913",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4188",
+    "title": "Convicted person whose prison sentence ended before the RS law on the register of sexual offenders against children entered into force: must report to the police within 15 days of the end of the sentence, a time limit already past (čl. 13 st. 1, with čl. 4 and čl. 16 st. 2)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 13 st. 1",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "Lice koje je pravosnažno osuđeno za krivično djelo iz čl. 3, 4. i 5. ovog zakona, dužno je da se u roku od 15 dana od dana izdržane kazne javi nadležnoj organizacionoj jedinici Ministarstva unutrašnjih poslova po mjestu prebivališta, odnosno boravišta"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 4",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "U Registar iz člana 3. ovog zakona upisuju se i lica koja se vode u kaznenoj evidenciji kod nadležnih organa Republike Srpske, a koja su pravosnažno osuđena za krivična djela protiv polnog integriteta izvršena na štetu djece i maloljetnih lica, prema zakonima koji su prestali da važe."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 16 st. 2",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "Ako se upis lica u Registar vrši na osnovu podataka iz kaznene evidencije, lice ovlašteno za vođenje Registra će u roku od mjesec dana nakon upisa u Registar obavijestiti upisano lice o obavezama iz čl. 13, 14. i 15. ovog zakona."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 17 st. 3",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "kazniće se za prekršaj lice upisano u Registar koje ne izvrši neku od obaveza navedenih u čl. 13, 14. i 15. ovog zakona"
+      }
+    ],
+    "explanation": "Witness: a person convicted under the former criminal code (čl. 4), released in 2015 and entered in the Register from the criminal record after 31 March 2023, the day the law entered into force (čl. 19, published on 23 March 2023). Čl. 13 st. 1 orders everyone convicted of an offence of čl. 3, 4 and 5 to report 'u roku od 15 dana od dana izdržane kazne'. That period ended in 2015, before there was such a law, and čl. 16 st. 2 tells this very person, up to a month after the entry, that čl. 13 binds them. No conduct after 31 March 2023 meets the time limit, and a failure is a misdemeanour with a fine or prison (čl. 17 st. 3). The law has no transitional rule on the first report. A second witness: a person convicted in another legal order who moves to Republika Srpska years after release (čl. 5). Doubts: (1) the duty of the first report may be read as owed only by those released after the law entered into force, the older cases owing only the report every six months; the text makes no such difference, and čl. 16 st. 2 names čl. 13 whole. (2) The former law (31/18, not in the corpus) may already have bound some of these persons; the witness was released before it. (3) The 15 days could be counted from the notice of čl. 16 st. 2, which the text does not say. The six-monthly report 'od dana izdržane kazne' can still be met and is not part of this finding. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+    "found_in": "MH-2913",
+    "found_at": "2027-01-02",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a person convicted under a law no longer in force, released in 2015 and entered in the Register from the criminal record after 31 March 2023",
+      "why_impossible": "the 15 days run from the end of the sentence and had passed years before the law entered into force and before the person could be told of the duty"
+    }
+  },
+  {
+    "id": "BIH-4189",
+    "title": "Data on persons convicted of sexual offences against children, DNA profile included: kept permanently and never deleted (RS law on the register of sexual offenders against children čl. 7 st. 3, čl. 6 st. 1 tač. 13) vs interference with private life only where necessary in a democratic society (European Convention čl. 8)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 7 st. 3",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "Podaci iz Registra vode se trajno i ne brišu se."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 6 st. 1 tač. 13",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "DNK profil osuđenog,"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 8 st. 2",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Javna vlast se ne miješa u vršenje ovog prava, osim ako je takvo miješanje predviđeno zakonom i ako je to neophodna mjera u demokratskom društvu"
+      }
+    ],
+    "explanation": "Who: the unit of the Ministry of the Interior that keeps the Register. Witness: a person convicted once, as a young adult, of an offence without violence listed in čl. 3 (for example KZ čl. 177, showing pornography to a child), who has committed nothing for fifty years. Čl. 7 st. 3 orders the photographs, address, employment data and DNA profile of čl. 6 kept until and beyond death, whatever the offence, the sentence or the later life, and no article lets the person or a court ask whether that is still needed. Čl. 8 st. 2 of the Convention, which applies directly and has priority over the laws (Ustav BiH čl. II st. 2), forbids interference that is not necessary. Necessity is an open term: the theorem would take as a hypothesis that it is missing in the case. In favour of that: in Gardel the Court found no violation because the twenty or thirty years were maximum periods, the data were deleted automatically at their end, and a court could review the retention; the RS law has none of the three. Against: the aim is the protection of children, the persons who receive data are limited (čl. 9 to 12), and a legislator may draw a clear line (docs/method/conflicts.md, 'A fixed ban against a treaty freedom with limits'). Before certifying, look for later judgments on retention without an end or a review. Case law read for this note, not in corpus/: Gardel v. France (16428/05, 17 December 2009), §§ 67 to 71. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+    "found_in": "MH-2913",
+    "found_at": "2027-01-02",
+    "open_terms": [
+      {
+        "term": "neophodna mjera u demokratskom društvu",
+        "article": "Konvencija čl. 8 st. 2",
+        "decided_by": "the courts applying the Convention, in the last instance the European Court of Human Rights",
+        "why": "the Convention lists the aims but gives no measure of necessity"
+      }
+    ]
+  },
+  {
+    "id": "BIH-4190",
+    "title": "Everyone convicted of a sexual offence against a child: for twenty years barred from every place where children gather and bound to report each journey a day before, with no exception and no court decision (RS law on the register of sexual offenders against children čl. 14, 15, 16 st. 3) vs freedom of movement limited only where necessary (Protocol 4 to the European Convention čl. 2, Constitution of Republika Srpska čl. 21)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 15",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "počiniocima krivičnih djela iz čl. 3, 4. i 5. ovog zakona utvrđuje se obaveza da se uzdržavaju od posjećivanja mjesta na kojima se okupljaju djeca i objekata u kojima se okupljaju djeca"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 14",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "o svakom putovanju van mjesta prebivališta, odnosno boravišta, odredištu i dužini trajanja putovanja najkasnije 24 časa prije putovanja"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o posebnom registru lica pravosnažno osuđenih za krivična djela seksualne zloupotrebe i iskorištavanja djece",
+        "gazette": "Službeni glasnik Republike Srpske 28/23",
+        "article": "čl. 16 st. 3",
+        "url": "https://web.archive.org/web/2025id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/lat/usvojeni_zakoni/lat%20Zakon%20seksualne%20zloupotrebe...djece_.zip",
+        "quote": "Obaveze iz čl. 13, 14. i 15. ovog zakona prestaju nakon proteka 20 godina od dana izdržane kazne"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Protokol broj 4 uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda, kojim se osiguravaju određena prava i slobode koje nisu uključene u Konvenciju i Prvi protokol uz nju",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 2 st. 1",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Svako ko se zakonito nalazi na teritoriji jedne države ima, na toj teritoriji, pravo na slobodu kretanja i slobodu izbora boravišta."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Protokol broj 4 uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda, kojim se osiguravaju određena prava i slobode koje nisu uključene u Konvenciju i Prvi protokol uz nju",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 2 st. 3",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Nikakva ograničenja ne mogu se postaviti u odnosu na ostvarivanje ovih prava osim onih koja su u skladu sa zakonom i koja su nužna u demokratskom društvu"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+        "article": "čl. 21 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Zakonom se mogu uvesti ograničenja kretanja samo ako je to neophodno radi vođenja krivičnog postupka ili radi zaštite bezbjednosti i zdravlja ljudi."
+      }
+    ],
+    "explanation": "Who: a person who has served the sentence for an offence listed in čl. 3 to 5. Witness: nineteen years after release, without a new offence, the person wants to take their own child to school, or has to travel the same day to a sick parent in another town. Čl. 15 forbids the first and čl. 14 the second, under threat of a fine or 30 to 60 days of prison (čl. 17 st. 3). Protocol 4 čl. 2 and Ustav RS čl. 21 give the freedom to move and allow only necessary limits; the Protocol applies directly and has priority over the laws (Ustav BiH čl. II st. 2). The limits of the Register law follow from the conviction alone: no body looks at the danger, the kind of offence or the time passed, nobody can shorten them, and čl. 15 has no exception, for the person's own child either. Compare the security measures of KZ čl. 79, which a court imposes for up to two years after finding a danger. Necessity is an open term and stays a hypothesis. Against the conflict: the aim is weighty, twenty years is an end, and general measures without weighing can be lawful (docs/method/conflicts.md, 'A fixed ban against a treaty freedom with limits'). Čl. 15 forbids 'posjećivanje', which may not cover passing by, and the notice of čl. 14 burdens a journey without forbidding it if given in time, so čl. 15 is the stronger half. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+    "found_in": "MH-2913",
+    "found_at": "2027-01-02",
+    "open_terms": [
+      {
+        "term": "nužna u demokratskom društvu",
+        "article": "Protokol 4 čl. 2 st. 3",
+        "decided_by": "the courts applying the Convention, in the last instance the European Court of Human Rights",
+        "why": "the Protocol lists the aims but gives no measure of necessity"
+      }
+    ]
+  },
+  {
+    "id": "BIH-4191",
+    "title": "Pardon for an offence the pardon law excludes, or by deleting a conviction it protects: may not be given (RS Zakon o pomilovanju čl. 4 st. 1, 2, čl. 6 st. 2, čl. 8 st. 2) vs the President of the Republic grants pardons, with no limit in the Constitution (Ustav Republike Srpske čl. 80 st. 1 tač. 5)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o pomilovanju",
+        "gazette": "Službeni glasnik Republike Srpske 31/25",
+        "article": "čl. 4 st. 1",
+        "url": "https://web.archive.org/web/20250614061851id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/usvojeni_zakoni/zakon_o_pomilovanju.zip",
+        "quote": "Помиловање се не може дати за кривична дјела геноцида, ратног злочина, злочина против човјечности, нити за кривична дјела прописана Кривичним закоником Републике Српске"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o pomilovanju",
+        "gazette": "Službeni glasnik Republike Srpske 31/25",
+        "article": "čl. 6 st. 2",
+        "url": "https://web.archive.org/web/20250614061851id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/usvojeni_zakoni/zakon_o_pomilovanju.zip",
+        "quote": "Помиловањем се не може брисати осуда на казну доживотног затвора и осуда за кривично дјело учињено на штету полног интегритета дјетета."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o pomilovanju",
+        "gazette": "Službeni glasnik Republike Srpske 31/25",
+        "article": "čl. 8 st. 2",
+        "url": "https://web.archive.org/web/20250614061851id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/usvojeni_zakoni/zakon_o_pomilovanju.zip",
+        "quote": "Лицу које је осуђено на казну доживотног затвора помиловање се не може дати прије него што је издржало двадесет пет година затвора."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+        "article": "čl. 80",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "daje pomilovanja;"
+      }
+    ],
+    "explanation": "Who: the President of the Republic. Witness: a person sentenced by a court in Republika Srpska under KZ čl. 175 asks for a pardon ten years after the judgment, and the President wants to grant it. Čl. 80 of the Constitution lists among the President's powers 'daje pomilovanja' and adds nothing; where it means a power to be bounded by law it says so ('odlikovanja i priznanja utvrđena zakonom' in the next item, 'u skladu sa Ustavom i zakonom' in čl. 70). The law takes the power away for whole classes of offences. The Constitution stands above the laws (čl. 108), which names the norm to apply and does not settle the pair. The question is what the constitutional words cover. For a conflict: an unreserved power of one organ, which the legislator cannot reduce. Against: čl. 68 tač. 10 has the Republic regulate the 'organizaciju, nadležnosti i rad državnih organa', and the list of čl. 80 may only say which organ grants pardons, leaving their content to the criminal legislation (KZ čl. 101 st. 2 has the limit for life imprisonment too). No clause and no decision of the Constitutional Court of Republika Srpska that was read decides between them; look for one before certifying. An exclusion for genocide and war crimes may also rest on international law, so the witness is taken from the other offences. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+    "found_in": "MH-2913",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4192",
+    "title": "Person over 70 with a single prison sentence for several offences: sentence reduced by 25 % (RS Zakon o amnestiji čl. 3) vs by 40 % (čl. 4)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o amnestiji",
+        "gazette": "Službeni glasnik Republike Srpske 61/18",
+        "article": "čl. 3",
+        "url": "https://web.archive.org/web/20251129094138id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/Zakon%20o%20amnestiji.zip",
+        "quote": "Лицима којима је правоснажном пресудом изречена јединствена казна затвора, изречена казна умањује се за 25% претходно утврђене казне затвора, за кривична дјела обухваћена амнестијом у складу са овим законом."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o amnestiji",
+        "gazette": "Službeni glasnik Republike Srpske 61/18",
+        "article": "čl. 4",
+        "url": "https://web.archive.org/web/20251129094138id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/Zakon%20o%20amnestiji.zip",
+        "quote": "Лицима која су правоснажном пресудом осуђена на казну затвора, а која су у вријеме ступања на снагу овог закона навршила 70 година живота, изречена казна умањује се за 40% од изречене казне затвора."
+      }
+    ],
+    "explanation": "Who: the court that gave the first judgment, which fixes the reduced part of the sentence (čl. 7 st. 1, 2). Witness: a person aged 72 on 14 July 2018 (in force on the eighth day after 6 July 2018), with a single sentence of ten years for two offences, for which six years each were determined, both covered by the amnesty. Čl. 3 takes off 25 % of the twelve years determined, which is three years, čl. 4 40 % of the ten years imposed, which is four. Čl. 3 asks for a single sentence and nothing on age, čl. 4 for the age and nothing on a single sentence, so the conditions cross; both are articles of one act, and no clause orders them. The pair of čl. 2 and 4 is different: every case of čl. 4 is a case of čl. 2, so čl. 4 is the special rule (proved as settled in BihLaw/Discovery/RsAmnestija2.lean, which also proves the collision of čl. 3 and 4). Doubts: (1) čl. 2 and 3 can be read as one general rule of 25 % in two cases, and čl. 4 as its exception for the old; compared so, čl. 4 is narrower and prevails. That is the natural purpose, but no words say it. (2) Čl. 3 may only say how the base is counted where some offences are excluded, leaving the share to čl. 2 or 4. The case is rare and concerns judgments final by July 2018. Schedule: scripts/discovery/schedules/rs-amnestija-2.json. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+    "found_in": "MH-2913",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4193",
+    "title": "Prisoner indicted for an offence committed while on leave from prison: no amnesty for whoever 'committed a new offence for which the indictment was confirmed' (RS Zakon o amnestiji čl. 5 st. 1 tač. 4) vs nobody may be considered guilty before a final judgment (Ustav Republike Srpske čl. 20 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o amnestiji",
+        "gazette": "Službeni glasnik Republike Srpske 61/18",
+        "article": "čl. 5 st. 1 tač. 4",
+        "url": "https://web.archive.org/web/20251129094138id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/Zakon%20o%20amnestiji.zip",
+        "quote": "која су за вријеме издржавања казне затвора користила погодности ван казнено-поправне установе у складу са Законом о извршењу кривичних санкција Републике Српске и која су за то вријеме учинила ново кривично дјело за које је потврђена оптужница"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+        "article": "čl. 20 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Niko ne može biti smatran krivim za krivično djelo dok to ne bude utvrđeno pravosnažnom sudskom odlukom."
+      }
+    ],
+    "explanation": "Who: the court deciding on the amnesty. Witness: a prisoner who used leave outside the prison and against whom an indictment for an offence during that leave has been confirmed, with no judgment yet. Čl. 5 has the court refuse the amnesty to persons who 'учинила ново кривично дјело', committed a new offence, and is content with a confirmed indictment; čl. 20 st. 2 of the Constitution forbids considering the person guilty of it. Inference: to refuse a reduction of the sentence because the person committed the offence is to consider them guilty. Doubts: (1) both conditions of tač. 4 can be taken literally and together, so that the offence must be established by a final judgment; then the court can honour both norms, though the words on the indictment would have little use. (2) The refusal can be read as resting on the confirmed indictment alone, a fact, with no finding of guilt; an amnesty is a favour and nobody has a right to it beyond the law. (3) The case was most frequent in 2018; the law sets no last day for a request (čl. 7 st. 1, čl. 9 st. 1). The rank of the Constitution (čl. 108) names the norm to apply and does not settle the pair. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+    "found_in": "MH-2913",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4194",
+    "title": "Personal data of a witness under threat after the indictment: may be kept from the defence by order of the judge (RS Zakon o zaštiti svjedoka u krivičnom postupku čl. 12 st. 1) vs the accused and defence counsel have the right to inspect all files and evidence (RS Zakon o krivičnom postupku čl. 55 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o zaštiti svjedoka u krivičnom postupku",
+        "gazette": "Službeni glasnik Republike Srpske 48/03",
+        "article": "čl. 12 st. 1",
+        "url": "https://web.archive.org/web/20111027063206id_/http://www.mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ZASTITI%20SVJEDOKA%20U%20KRIVICNOM%20POSTUPKU%20(Sluzbeni%20glasnik%20RS,%20broj:%2048.03).pdf",
+        "quote": "судија за претходни поступак може, на приједлог тужиоца, рјешењем одредити да неки или сви лични подаци свједока остану повјерљиви и након подизања оптужнице."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 55 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "Након подизања оптужнице, бранилац, осумњичени, односно оптужени имају право увида у све списе и доказе."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 156",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "На положај заштићеног свједока у поступку пред судом примјењују се одредбе посебног закона."
+      }
+    ],
+    "explanation": "Who: the accused and defence counsel, and the judge who answers their request to see the file. Witness: an indictment has been filed; the judge for the preliminary proceedings has ordered that the name and address of a witness whose family is threatened stay confidential; counsel asks to see the whole file. Čl. 55 st. 3 gives the right to 'све списе и доказе' with no exception, where st. 1 has one for the investigation; the order under čl. 12 st. 1, under the heading on limiting the right of the accused and counsel to inspect files, forbids it. Priority: the witness law (48/03, 2003) is the earlier and special rule, the procedure law (53/12, 2012) the later and general one; the two rules point opposite ways. Čl. 156 of the procedure law refers to the special law only for the position of the 'заштићени свједок', and the witness law uses that name for a witness heard under čl. 14 to 23 (čl. 3 st. 4), not for the witness under threat of čl. 12. Doubts: (1) the reference in čl. 156 can be read loosely for every witness the special law protects; then the pair is settled for the witness law. That is a fair reading, since the procedure law defines no such term, so prove it as a control. (2) The procedure law of 2003, in the corpus only through references, had the same structure beside the witness law, which speaks for coexistence. Čl. 12 st. 8 has the data disclosed at the latest when the witness testifies, so the collision ends then. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+    "found_in": "MH-2913",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4195",
+    "title": "Identity of a witness under threat kept confidential under čl. 12: must be disclosed at the latest when the witness testifies (RS Zakon o zaštiti svjedoka u krivičnom postupku čl. 12 st. 8) vs the court may keep a witness's personal data confidential for up to 30 years after the judgment (čl. 13 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o zaštiti svjedoka u krivičnom postupku",
+        "gazette": "Službeni glasnik Republike Srpske 48/03",
+        "article": "čl. 12 st. 8",
+        "url": "https://web.archive.org/web/20111027063206id_/http://www.mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ZASTITI%20SVJEDOKA%20U%20KRIVICNOM%20POSTUPKU%20(Sluzbeni%20glasnik%20RS,%20broj:%2048.03).pdf",
+        "quote": "Ови подаци морају бити откривени најкасније у вријеме када свједок даје исказ на главном претресу."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o zaštiti svjedoka u krivičnom postupku",
+        "gazette": "Službeni glasnik Republike Srpske 48/03",
+        "article": "čl. 13 st. 1",
+        "url": "https://web.archive.org/web/20111027063206id_/http://www.mup.vladars.net/zakoni/rs_cir/ZAKON%20O%20ZASTITI%20SVJEDOKA%20U%20KRIVICNOM%20POSTUPKU%20(Sluzbeni%20glasnik%20RS,%20broj:%2048.03).pdf",
+        "quote": "суд може, по службеној дужности или на приједлог странака или браниоца, одлучити да лични подаци свједока остану повјерљиви у трајању за које се одреди да је то потребно, а највише 30 година након што одлука постане правоснажна."
+      }
+    ],
+    "explanation": "Who: the court at the main trial. Witness: the personal data of a witness under threat were kept confidential by an order under čl. 12 st. 1; the witness comes to testify, and the danger will last after the testimony, so the conditions of čl. 13 st. 1 are met too. Čl. 12 st. 8 orders the court to disclose the data now; čl. 13 st. 1 allows it to keep them confidential for decades. The conditions cross: čl. 12 asks for an earlier order, čl. 13 for a danger that lasts beyond the testimony, and each can hold without the other. One act, one date, no clause. Doubts, each of which would end the finding: (1) čl. 12 st. 8 protects the defence ('како би се одбрана припремила за испитивање свједока'), and the confidentiality of čl. 13 may be meant towards the public only; then the court discloses to the defence and keeps the data from everyone else, and honours both. Čl. 13 does not say from whom; its heading ('Додатне мјере за обезбјеђење анонимности свједока') and st. 2 (screen, changed voice and image) point to anonymity towards those in the courtroom, the accused included. (2) 'Изузетно' and 'Додатне мјере' may make čl. 13 the exception of čl. 12 st. 8. The protected witness of čl. 14 to 23 is outside this pair. The laws of BiH, the Federation and Brčko on the same subject are searched in their own issues (MH-2883, MH-2897, MH-2881); decide the same words alike. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+    "found_in": "MH-2913",
+    "found_at": "2027-01-02"
+  },
+  {
     "id": "BIH-4196",
     "title": "Cash bail of an accused in Republika Srpska that the Agency for confiscated property takes over: handled like permanently confiscated money and paid into the budget's revenue account (Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom čl. 121 st. 1, čl. 111 st. 2) vs given back when the proceedings end, and budget revenue only if the accused flees (Zakon o krivičnom postupku čl. 194 st. 2, čl. 193 st. 4)",
     "kind": "duty_conflict",

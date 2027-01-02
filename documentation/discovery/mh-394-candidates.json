@@ -26840,6 +26840,121 @@
       }
     },
     {
+      "schedule": "rs-amnestija-2",
+      "pair": [
+        "čl. 2",
+        "čl. 4"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "single": false
+        },
+        "point": [
+          70
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsAmnestija2",
+        "theorem": "BihLaw.Discovery.RsAmnestija2.settled_c2_c4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS amnesty law čl. 2 to 4: čl. 2 and čl. 4 both apply at navršene godine života = 70 godina (single = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Zakon o amnestiji",
+            "gazette": "Službeni glasnik Republike Srpske 61/18",
+            "article": "čl. 2",
+            "url": "https://web.archive.org/web/20251129094138id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/Zakon%20o%20amnestiji.zip",
+            "quote": "Лицима која су правоснажном пресудом осуђена на казну затвора, изречена казна умањује се за 25% од изречене казне затвора, за кривична дјела обухваћена амнестијом у складу са овим законом."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Zakon o amnestiji",
+            "gazette": "Službeni glasnik Republike Srpske 61/18",
+            "article": "čl. 4",
+            "url": "https://web.archive.org/web/20251129094138id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/Zakon%20o%20amnestiji.zip",
+            "quote": "Лицима која су правоснажном пресудом осуђена на казну затвора, а која су у вријеме ступања на снагу овог закона навршила 70 година живота, изречена казна умањује се за 40% од изречене казне затвора."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-amnestija-2: at navršene godine života = 70 godina (single = false) both čl. 2 and čl. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 4 is strictly narrower): not a candidate. Readings taken as input: 'навршила 70 година живота' is at least 70 completed years. All three rules take a person outside the exclusions of čl. 5, which reaches them alike. Čl. 2 and 4 name the sentence imposed, čl. 3 the sentences determined before for the offences covered: the base may differ, the share is compared here. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-amnestija-2",
+      "pair": [
+        "čl. 3",
+        "čl. 4"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "single": true
+        },
+        "point": [
+          70
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.RsAmnestija2",
+        "theorem": "BihLaw.Discovery.RsAmnestija2.genuine_c3_c4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4192",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "RS amnesty law čl. 2 to 4: čl. 3 and čl. 4 both apply at navršene godine života = 70 godina (single = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Zakon o amnestiji",
+            "gazette": "Službeni glasnik Republike Srpske 61/18",
+            "article": "čl. 3",
+            "url": "https://web.archive.org/web/20251129094138id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/Zakon%20o%20amnestiji.zip",
+            "quote": "Лицима којима је правоснажном пресудом изречена јединствена казна затвора, изречена казна умањује се за 25% претходно утврђене казне затвора, за кривична дјела обухваћена амнестијом у складу са овим законом."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Zakon o amnestiji",
+            "gazette": "Službeni glasnik Republike Srpske 61/18",
+            "article": "čl. 4",
+            "url": "https://web.archive.org/web/20251129094138id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/Zakon%20o%20amnestiji.zip",
+            "quote": "Лицима која су правоснажном пресудом осуђена на казну затвора, а која су у вријеме ступања на снагу овог закона навршила 70 година живота, изречена казна умањује се за 40% од изречене казне затвора."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-amnestija-2: at navršene godine života = 70 godina (single = true) both čl. 3 and čl. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'навршила 70 година живота' is at least 70 completed years. All three rules take a person outside the exclusions of čl. 5, which reaches them alike. Čl. 2 and 4 name the sentence imposed, čl. 3 the sentences determined before for the offences covered: the base may differ, the share is compared here. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "rs-kz-225",
       "pair": [
         "čl. 225 st. 1",
