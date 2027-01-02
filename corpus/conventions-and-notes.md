@@ -223,6 +223,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | An amount is a share of a named base, and the key says which (MH-1535) | `conventions/social-protection.md` |
 | Value keys of the cantonal laws besides those above (MH-1535) | `conventions/social-protection.md` |
 | A dashed list of benefits, tasks, sources or grounds in these laws is one norm whose action or conditions hold every item, with a covered record (MH-1535) | `conventions/social-protection.md` |
+| Cantonal social protection and veterans' laws of Srednjobosanski kanton (MH-3289) | `conventions/social-protection.md` |
 | Cantonal laws on social protection, families with children and veterans' supplementary rights (MH-3278, Županija Posavska 5/04, 9/26 and 7/09) | `conventions/social-protection.md` |
 | Disability support laws (MH-1558, FBiH 13/25) | `conventions/social-protection.md` |
 | Law on one legal order's own institutions (MH-1564, the FBiH law on federal institutions of social protection 64/22) | `conventions/social-protection.md` |

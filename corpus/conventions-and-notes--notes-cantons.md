@@ -131,6 +131,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Bylaws under the law on pay and fees (MH-2091) | `notes/canton-srednjobosanski--government-and-pay.md` |
 | Police allowances: the decree and the police collective agreement (MH-2217) | `notes/canton-srednjobosanski--government-and-pay.md` |
 | Social protection; supplementary rights of veterans (MH-3050) | `notes/canton-srednjobosanski--social-protection.md` |
+| Norms of the social protection law and the veterans law (MH-3289) | `notes/canton-srednjobosanski--social-protection.md` |
 | Zakon o zdravstvenoj zaštiti Tuzlanskog kantona (MH-168) | `notes/canton-tuzlanski.md` |
 | Zakon o prostornom uređenju i građenju (MH-172) | `notes/canton-tuzlanski.md` |
 | Health institutions and the health insurance institute (MH-731) | `notes/canton-tuzlanski.md` |

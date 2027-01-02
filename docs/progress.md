@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3289 · Extracted the norms of the Srednjobosanski kanton social protection law (486) and law on supplementary rights of veterans (206); every paragraph and list item covered; leads for the search MH-3290 in the notes.
 - 2027-01-02 · MH-3296 · Extracted the norms of the Sarajevo Canton veterans' law (258), the day workshops decree (7; it ran out on 31. 12. 2026) and the instruction on social protection amounts (56); every paragraph and item linked or reviewed. Leads in corpus/notes/canton-sarajevo.md; the search is MH-3300.
 - 2027-01-02 · MH-3314 · Extracted the norms of the biomedicine convention (46), its research protocol with the Dodatak (119) and its cloning protocol (4), final clauses left out; places where the Bosnian print departs from the English text are in corpus/notes/state--health.md. The search is MH-3315.
 - 2027-01-02 · MH-3292 · Ingested six Hercegovačko-neretvanski kanton bylaws on veterans (120 articles): priority in recruitment 1/24 with 5/25 and 6/26 applied, its instruction 8/26, housing and self-employment 12/25, school fees 14/25, rehabilitation 10/24; no lint hits; norms: MH-3607
