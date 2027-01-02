@@ -1,7 +1,7 @@
 {
   "id": "BIH-2881",
   "title": "Semi-automatic firearms for civilian use that resemble automatic weapons in Županija Posavska: category A, acquiring and possessing prohibited (Zakon o oružju i streljivu čl. 7 tač. a item 1, čl. 8 st. 2) vs category B, approval to be issued (čl. 7 tač. b item 9, čl. 18 st. 1)",
-  "kind": "duty_conflict",
+  "kind": "permission_conflict",
   "scope": "intra_act",
   "status": "candidate",
   "severity": "high",
@@ -41,9 +41,36 @@
       "article": "čl. 18 st. 1",
       "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
       "quote": "Odobrenje za nabavku oružja izdaje se fizičkoj osobi koja ispunjava uvjete iz članka 11. Ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Posavske 4/18, 11/22, 8/25",
+      "article": "čl. 5 tač. c",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "„odobrenje za nabavljanje i posjedovanje vatrenog oružja” je isprava o oružju na osnovu koje fizičke i pravne osobe mogu nabaviti i posjedovati vatreno oružje"
     }
   ],
-  "explanation": "Who: the police commission and a person who asks for an approval for a semi-automatic rifle built to look like an automatic one, with a small magazine and a fixed stock (so none of category A items 8, 9 and 10). Item 1 of category A and item 9 of category B describe that rifle in the same words with the same exceptions. If the applicant meets čl. 11, the approval 'izdaje se'; čl. 8 st. 2 prohibits acquiring and possessing the weapon, without any exception. The label decides between an ordinary approval and an offence under KZ čl. 371. Item 1 was put into category A by 8/25 in the place of mines and explosives, while item 9 of category B stayed; within one consolidated act the later amendment is no lex posterior, and specialis cannot order two identical descriptions. The same question as BIH-2783 (Tuzlanski kanton). Doubts: (1) čl. 6 st. 1 bans category A 'osim ako ovim Zakonom nije drugačije propisano', and category B might be that other provision; but čl. 8 st. 2 has no such words, and item 1 of category A would then have no effect at all; (2) the title of category B ('oružje za koje je potrebno odobrenje') could be read as an exception for the same reason; (3) čl. 18 st. 1 does not name the category: that it speaks of category B follows from čl. 8 st. 1 tač. b. Čl. 6 st. 2 and 10 allow approvals only for category A item 9 and are no part of the claim.",
+  "explanation": "Who: a person who is given an approval for a semi-automatic rifle built to look like an automatic one, with a small magazine and a fixed stock (so none of category A items 8, 9 and 10), and the commission that decides on it. Item 1 of category A and item 9 of category B describe that rifle alike, with the same exceptions. If the applicant meets čl. 11 the approval 'izdaje se', and it is the document on which the person may acquire and possess the weapon (čl. 5 tač. c); čl. 8 st. 2 forbids exactly that. The label decides between an ordinary approval and an offence under KZ čl. 371. Formalized and proved once in MH-2038 (BihLaw.Findings.Bih2881.conflict, GenuineConflict), in the shape of its twin BIH-2783 (Tuzlanski kanton): a permission of the person against a ban on the same conduct (before: two duties). It rests on two determinations (open_terms); the justified reason is a fact here, since čl. 12 st. 3 gives it to a member of a shooting club. Priority: one act; the ban covers all of category A, the approval all of category B, so the conditions cross. Main objection: čl. 6 st. 1, a second ban on category A, ends 'osim ako ovim Zakonom nije drugačije propisano'. Read into čl. 8 st. 2, and taken to reach čl. 18, it would make the approval prevail (settled_if_proviso_read_in). Not taken: čl. 8 st. 2 has no such words, and the provisions that do deal with category A name it (čl. 6 st. 2 and 10 for item 9, čl. 25a st. 7, čl. 65 st. 1; they are exceptions of the ban in the module). In Tuzlanski kanton the proviso stands in the ban itself, so the objection is weaker here. Second objection: compared through item 1 alone, the ban is the wider rule and the approval prevails, by the person's conditions (settled_if_item_1_alone). Čl. 18 st. 1 names no category: that it speaks of category B follows from the title of category B and čl. 8 st. 1 tač. b. Amendments: 11/22 wrote čl. 5, 7 and 8 anew, with item 9 of category B; 8/25 čl. 3 put item 1 into category A in the place of mines and explosives and left item 9, and added čl. 6 st. 10 and čl. 8 st. 5 and 6. Čl. 18 st. 1 is of 4/18. Within one act the later amendment is no lex posterior. The same question in Kanton 10: BIH-2956. Text: 4/18 with 11/22 and 8/25 applied in corpus/; no official consolidated text.",
   "found_in": "MH-1668",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "open_terms": [
+    {
+      "term": "slično oružju s automatskim mehanizmom",
+      "article": "čl. 7 tač. a item 1, tač. b item 9",
+      "decided_by": "the commission that decides on the approval (čl. 18 st. 4), under appeal",
+      "why": "the law gives no test of likeness; the description is the same in both items"
+    },
+    {
+      "term": "da ne postoje druge okolnosti koje ukazuju da bi oružje moglo biti zlorabljeno",
+      "article": "čl. 11 st. 2 tač. e",
+      "decided_by": "the commission of čl. 18 st. 4, on what the police collect (čl. 12 st. 7)",
+      "why": "the circumstances named are only examples ('a osobito')"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih2881",
+    "theorem": "BihLaw.Findings.Bih2881.conflict"
+  }
 }
