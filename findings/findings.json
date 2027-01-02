@@ -164516,9 +164516,21 @@
         "quote": "Vođa grupe ne može napustiti BiH bez grupe, osim u izuzetnim slučajevima i uz saglasnost Službe."
       }
     ],
-    "explanation": "The leader of a group travelling on a joint travel document must leave early in an exceptional case, and the Service consents. The law forbids the leader to leave without the group and gives an exception only to a member of the group ('Izuzetno se članu grupe može dozvoliti pojedinačno napuštanje države'); the rulebook allows it. Doubt: the leader may be read as a member of the group too, so that the law's exception for private reasons covers the leader; but the law states the ban on the leader after that exception and without one.",
+    "explanation": "The leader of a group travelling on a joint travel document must leave early; the Service finds the case exceptional and consents. The rulebook allows it. The law says that the leader 'ne može napustiti BiH bez grupe', with no exception. Formalized in MH-2119; the conflict rests on the Service finding the case exceptional ('u izuzetnim slučajevima', an open term).\n\nDoubt, settled from the structure of the text (an inference, no clause): the law's exception for a member of the group ('Izuzetno se članu grupe može dozvoliti pojedinačno napuštanje države') could cover the leader as a member. Not taken: the law puts the ban on the leader after that exception, in a sentence of its own that would otherwise add nothing, and the rulebook repeats the exception for members and writes another one for the leader. Even on that reading the conflict remains where the case is exceptional but is no private reason of the leader and no competent body ordered the departure (theorem conflict_even_if_member); where the law's conditions are met, nothing collides (no_collision_if_leader_is_member). If the rulebook's sentence were only a narrower ban and no permission, nothing would collide (no_collision_if_only_a_ban), but the consent of the Service would then have no effect.",
     "found_in": "MH-1729",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "open_terms": [
+      {
+        "term": "u izuzetnim slučajevima",
+        "article": "rulebook čl. 7 st. 3",
+        "decided_by": "the Service for Foreigners' Affairs, when it decides on the consent",
+        "why": "neither the rulebook nor the law says which cases are exceptional"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih3049",
+      "theorem": "BihLaw.Findings.Bih3049.conflict"
+    }
   },
   {
     "id": "BIH-3050",
@@ -164556,9 +164568,13 @@
         "quote": "U slučaju da stranac traži odobrenje privremenog boravka po nekom drugom osnovu istekom važnosti privremenog boravka dužan je napustiti teritoriju BiH"
       }
     ],
-    "explanation": "An adult foreigner has lived in BiH for three years on family reunification and, while that residence runs, applies in BiH for residence on another ground (čl. 50 st. 7); it expires before the final decision. The law lets every foreigner who applied on the territory of BiH for approval or extension stay until the final decision (also čl. 83 st. 2: the certificate of the application makes the stay possible); the rulebook orders the foreigner to leave when the residence expires. Doubts: (1) the rulebook may be meant only for a foreigner who has not yet applied; its words 'traži odobrenje' do not say so, and it goes on to send the application to the ordinary places of filing; (2) whether such an application may be filed inside BiH: čl. 82 st. 3 limits only the application for the first residence, and a national of a visa-free state may file even that one in BiH. Čl. 76 st. 5 (research) and čl. 90 (changed application) are further cases of a new ground inside BiH.",
+    "explanation": "An adult national of a visa-free state has lived in BiH for three years on family reunification and, while that residence runs, applies at the Service for residence on another ground (čl. 50 st. 7). The residence expires before the final decision. The law lets every foreigner who applied on the territory of BiH for approval or extension stay until the final decision (čl. 82 st. 7; also čl. 83 st. 2, the certificate of the application); the rulebook orders the foreigner who seeks residence on another ground to leave when the residence expires. Formalized in MH-2119.\n\nDoubt 1: the rulebook could be meant only for a foreigner who has not applied yet ('a zahtjev … podnijeti'). Not taken, by inference and without a clause that decides it: both acts use 'traži odobrenje' of someone who has applied (law čl. 49 st. 1 tač. b, rulebook čl. 32 st. 1); st. 4 makes no exception for a pending application and sends also to st. 1, filing inside BiH; and whoever has no application pending must leave at the expiry anyway. On the other reading nothing collides (theorem no_collision_if_not_yet_applied).\n\nDoubt 2: whether the application may be filed in BiH. Čl. 82 st. 3 limits that only for the first residence, and the witness, a national of a visa-free state, may file even a first application in BiH. Čl. 82 st. 7 asks only that it was filed on the territory of BiH. Čl. 76 st. 5 (research) and čl. 90 (changed application) are further cases of a new ground inside BiH.",
     "found_in": "MH-1729",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3050",
+      "theorem": "BihLaw.Findings.Bih3050.conflict"
+    }
   },
   {
     "id": "BIH-3051",
@@ -164605,9 +164621,13 @@
         "quote": "Stranac iz st. (1) i (5) ovog člana dužan je prije početka rada pribaviti potvrdu o prijavi rada. Stranac ne može početi raditi u BiH prije nego mu je izdata potvrda o prijavi rada."
       }
     ],
-    "explanation": "A foreigner comes to BiH as a lecturer at an organised professional seminar and has no certificate. The law lets the foreigner work (čl. 77 st. 1 tač. h) and takes tač. h, i and l out of the duty to have the certificate first; the rulebook imposes it on every foreigner of čl. 77 st. 1 and forbids starting work without it. Čl. 58 and 59 of the rulebook even list the documents for the certificate of lecturers and exhibitors, citing čl. 77 st. 3 of the law. Doubt: the exception could be read as taking those three groups out of the permission to work, not out of the certificate; st. 1, which permits their work, does not mention a certificate, and that reading would leave their permission in st. 1 without effect. Čl. 50 of the rulebook is in the text of 57/24.",
+    "explanation": "A professor from abroad lectures for two days at a professional seminar in BiH and has no certificate of registration of work. The law lets foreigners in the jobs of čl. 77 st. 1 work without a work permit for up to 90 days a year and asks the certificate first of all of them except items h), i) and l): lecturers, exhibitors at fairs, competitors at sports events. The rulebook asks it of every foreigner of čl. 77 st. 1 and forbids starting work without it. Čl. 58 and 59 of the rulebook even list the documents for the certificate of lecturers and exhibitors. Formalized in MH-2119, for each of the three groups (theorem conflict_each).\n\nDoubt, settled from the text: the words 'izuzev stranaca iz stava (1) tač. h), i) i l)' could take the three groups out of the work without a work permit, not out of the certificate. Not taken: čl. 77 st. 1 itself gives them that work, and st. 3 adds only the certificate; on the other reading items h), i) and l) of st. 1 would be empty (no_collision_if_excluded_from_work). The fine for working without the certificate is likewise only for a breach of čl. 77 st. 3 and 5 (čl. 135 st. 1 tač. g). The Ministry may regulate the look and the issuing of the certificate (čl. 104 st. 1), not who needs it. Čl. 50 of the rulebook is in the text of 57/24.",
     "found_in": "MH-1729",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3051",
+      "theorem": "BihLaw.Findings.Bih3051.conflict"
+    }
   },
   {
     "id": "BIH-3052",
@@ -164645,9 +164665,13 @@
         "quote": "promijeni radno mjesto unutar istog pravnog lica ili promijeni poslodavca, ako u roku od 30 dana od dana prestanka važenja prethodno izdate radne dozvole Službi dostavi novu radnu dozvolu ili dokaz o pokrenutom postupku za izdavanje nove radne dozvole"
       }
     ],
-    "explanation": "A foreigner changes post within the same legal person; within 30 days after the old work permit ends the foreigner has no new permit yet, gives the Service proof that the procedure for one has begun and applies for extension in time. Under the law the residence ends (čl. 67 st. 3, čl. 93 st. 1 tač. g), because for a change of post only a new permit saves it (st. 4); proof of a pending procedure is enough only for a change of employer (st. 5). The rulebook merges the two cases and says the residence does not end. Doubt: a timely application for extension lets the foreigner stay until the decision (čl. 82 st. 7), so the difference is in the residence itself and in the decision on its end (čl. 93 st. 5), not always in the presence in BiH.",
+    "explanation": "A foreigner changes post within the same company and the old work permit ceases 60 days before the residence expires. Within 30 days the foreigner gives the Service proof that a new permit was asked for, and applies for extension in time; there is no new permit yet. Under the law the residence ends 30 days after the permit (čl. 67 st. 3, čl. 93 st. 1 tač. g): for a change of post only a new permit saves it (st. 4), while proof of a pending procedure is enough only for a change of employer (st. 5). The rulebook merges the two cases and says that the residence does not end. The Service, which has to establish the end by a ruling (čl. 93 st. 5), cannot treat it as ended and as in force. Formalized in MH-2119.\n\nNo argument a contrario is needed: the end of the residence is the general rule of st. 3, and no exception covers this case. If the proof counted for a change of post too, the rulebook would only repeat the law (theorem no_collision_if_proof_enough); two paragraphs side by side that differ in just these words speak against it. Doubt: a timely application for extension lets the foreigner stay until the final decision (čl. 82 st. 7). That is leave to remain while the application is pending, not the approved residence, so the conflict is about the residence and the ruling on its end, not always about the presence in BiH. The case needs a permit that ends before its time: after one that ran its full time the residence expires by itself 30 days later.",
     "found_in": "MH-1729",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3052",
+      "theorem": "BihLaw.Findings.Bih3052.conflict"
+    }
   },
   {
     "id": "BIH-3053",
@@ -164694,9 +164718,13 @@
         "quote": "ostavlja se rok u kojem je stranac dužan napustiti teritoriju BiH koji ne može biti duži od tri dana od dana prijema odluke po zahtjevu za produženje vize"
       }
     ],
-    "explanation": "A foreigner applies for an extension 20 days before the visa expires, as the law requires (before expiry), and is refused seven days later, with 13 days of the visa left. The visa still approves the stay in its period, and refusing an extension is not a ground on which the law annuls or revokes a visa (čl. 39); the rulebook has the refusal set a period to leave of at most three days from its receipt. Doubt: the rule may be meant only for a foreigner whose visa has expired by then; its text counts from receipt of the decision and makes no exception.",
+    "explanation": "A foreigner applies for an extension 20 days before the visa expires, as the law requires (before expiry), and receives the refusal seven days later, with 13 days of the visa left. The visa still approves the stay in its period (čl. 26 st. 1, 47 st. 2), and the refusal of an extension is not a ground on which the law annuls or revokes a visa (čl. 39 st. 1); the rulebook has the refusal set a period to leave of at most three days from its receipt. Even a foreigner whose visa is annulled or revoked can be given up to eight days (čl. 39 st. 4), and the fine is only for staying longer than the visa says (čl. 135 st. 1 tač. d). Formalized in MH-2119, for every refusal received with more than three days of the visa left (theorem collide_if_visa_runs).\n\nDoubt: the rule may be meant only for a foreigner whose visa has expired by then and who stays because the application is pending (čl. 36 st. 3). Not taken, by inference and without a clause that decides it: the rule covers every decision that refuses or rejects an extension, counts from its receipt and not from the expiry of the visa, and has no proviso for a visa that still runs. On the other reading nothing collides (no_collision_if_visa_expired).",
     "found_in": "MH-1729",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3053",
+      "theorem": "BihLaw.Findings.Bih3053.conflict"
+    }
   },
   {
     "id": "BIH-3054",

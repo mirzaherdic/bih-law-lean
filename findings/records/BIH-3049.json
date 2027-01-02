@@ -25,7 +25,19 @@
       "quote": "Vođa grupe ne može napustiti BiH bez grupe, osim u izuzetnim slučajevima i uz saglasnost Službe."
     }
   ],
-  "explanation": "The leader of a group travelling on a joint travel document must leave early in an exceptional case, and the Service consents. The law forbids the leader to leave without the group and gives an exception only to a member of the group ('Izuzetno se članu grupe može dozvoliti pojedinačno napuštanje države'); the rulebook allows it. Doubt: the leader may be read as a member of the group too, so that the law's exception for private reasons covers the leader; but the law states the ban on the leader after that exception and without one.",
+  "explanation": "The leader of a group travelling on a joint travel document must leave early; the Service finds the case exceptional and consents. The rulebook allows it. The law says that the leader 'ne može napustiti BiH bez grupe', with no exception. Formalized in MH-2119; the conflict rests on the Service finding the case exceptional ('u izuzetnim slučajevima', an open term).\n\nDoubt, settled from the structure of the text (an inference, no clause): the law's exception for a member of the group ('Izuzetno se članu grupe može dozvoliti pojedinačno napuštanje države') could cover the leader as a member. Not taken: the law puts the ban on the leader after that exception, in a sentence of its own that would otherwise add nothing, and the rulebook repeats the exception for members and writes another one for the leader. Even on that reading the conflict remains where the case is exceptional but is no private reason of the leader and no competent body ordered the departure (theorem conflict_even_if_member); where the law's conditions are met, nothing collides (no_collision_if_leader_is_member). If the rulebook's sentence were only a narrower ban and no permission, nothing would collide (no_collision_if_only_a_ban), but the consent of the Service would then have no effect.",
   "found_in": "MH-1729",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "open_terms": [
+    {
+      "term": "u izuzetnim slučajevima",
+      "article": "rulebook čl. 7 st. 3",
+      "decided_by": "the Service for Foreigners' Affairs, when it decides on the consent",
+      "why": "neither the rulebook nor the law says which cases are exceptional"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3049",
+    "theorem": "BihLaw.Findings.Bih3049.conflict"
+  }
 }

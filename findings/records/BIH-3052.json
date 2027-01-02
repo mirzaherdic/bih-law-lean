@@ -34,7 +34,11 @@
       "quote": "promijeni radno mjesto unutar istog pravnog lica ili promijeni poslodavca, ako u roku od 30 dana od dana prestanka važenja prethodno izdate radne dozvole Službi dostavi novu radnu dozvolu ili dokaz o pokrenutom postupku za izdavanje nove radne dozvole"
     }
   ],
-  "explanation": "A foreigner changes post within the same legal person; within 30 days after the old work permit ends the foreigner has no new permit yet, gives the Service proof that the procedure for one has begun and applies for extension in time. Under the law the residence ends (čl. 67 st. 3, čl. 93 st. 1 tač. g), because for a change of post only a new permit saves it (st. 4); proof of a pending procedure is enough only for a change of employer (st. 5). The rulebook merges the two cases and says the residence does not end. Doubt: a timely application for extension lets the foreigner stay until the decision (čl. 82 st. 7), so the difference is in the residence itself and in the decision on its end (čl. 93 st. 5), not always in the presence in BiH.",
+  "explanation": "A foreigner changes post within the same company and the old work permit ceases 60 days before the residence expires. Within 30 days the foreigner gives the Service proof that a new permit was asked for, and applies for extension in time; there is no new permit yet. Under the law the residence ends 30 days after the permit (čl. 67 st. 3, čl. 93 st. 1 tač. g): for a change of post only a new permit saves it (st. 4), while proof of a pending procedure is enough only for a change of employer (st. 5). The rulebook merges the two cases and says that the residence does not end. The Service, which has to establish the end by a ruling (čl. 93 st. 5), cannot treat it as ended and as in force. Formalized in MH-2119.\n\nNo argument a contrario is needed: the end of the residence is the general rule of st. 3, and no exception covers this case. If the proof counted for a change of post too, the rulebook would only repeat the law (theorem no_collision_if_proof_enough); two paragraphs side by side that differ in just these words speak against it. Doubt: a timely application for extension lets the foreigner stay until the final decision (čl. 82 st. 7). That is leave to remain while the application is pending, not the approved residence, so the conflict is about the residence and the ruling on its end, not always about the presence in BiH. The case needs a permit that ends before its time: after one that ran its full time the residence expires by itself 30 days later.",
   "found_in": "MH-1729",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3052",
+    "theorem": "BihLaw.Findings.Bih3052.conflict"
+  }
 }

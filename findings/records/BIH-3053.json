@@ -43,7 +43,11 @@
       "quote": "ostavlja se rok u kojem je stranac dužan napustiti teritoriju BiH koji ne može biti duži od tri dana od dana prijema odluke po zahtjevu za produženje vize"
     }
   ],
-  "explanation": "A foreigner applies for an extension 20 days before the visa expires, as the law requires (before expiry), and is refused seven days later, with 13 days of the visa left. The visa still approves the stay in its period, and refusing an extension is not a ground on which the law annuls or revokes a visa (čl. 39); the rulebook has the refusal set a period to leave of at most three days from its receipt. Doubt: the rule may be meant only for a foreigner whose visa has expired by then; its text counts from receipt of the decision and makes no exception.",
+  "explanation": "A foreigner applies for an extension 20 days before the visa expires, as the law requires (before expiry), and receives the refusal seven days later, with 13 days of the visa left. The visa still approves the stay in its period (čl. 26 st. 1, 47 st. 2), and the refusal of an extension is not a ground on which the law annuls or revokes a visa (čl. 39 st. 1); the rulebook has the refusal set a period to leave of at most three days from its receipt. Even a foreigner whose visa is annulled or revoked can be given up to eight days (čl. 39 st. 4), and the fine is only for staying longer than the visa says (čl. 135 st. 1 tač. d). Formalized in MH-2119, for every refusal received with more than three days of the visa left (theorem collide_if_visa_runs).\n\nDoubt: the rule may be meant only for a foreigner whose visa has expired by then and who stays because the application is pending (čl. 36 st. 3). Not taken, by inference and without a clause that decides it: the rule covers every decision that refuses or rejects an extension, counts from its receipt and not from the expiry of the visa, and has no proviso for a visa that still runs. On the other reading nothing collides (no_collision_if_visa_expired).",
   "found_in": "MH-1729",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3053",
+    "theorem": "BihLaw.Findings.Bih3053.conflict"
+  }
 }

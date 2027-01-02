@@ -43,7 +43,11 @@
       "quote": "Stranac iz st. (1) i (5) ovog člana dužan je prije početka rada pribaviti potvrdu o prijavi rada. Stranac ne može početi raditi u BiH prije nego mu je izdata potvrda o prijavi rada."
     }
   ],
-  "explanation": "A foreigner comes to BiH as a lecturer at an organised professional seminar and has no certificate. The law lets the foreigner work (čl. 77 st. 1 tač. h) and takes tač. h, i and l out of the duty to have the certificate first; the rulebook imposes it on every foreigner of čl. 77 st. 1 and forbids starting work without it. Čl. 58 and 59 of the rulebook even list the documents for the certificate of lecturers and exhibitors, citing čl. 77 st. 3 of the law. Doubt: the exception could be read as taking those three groups out of the permission to work, not out of the certificate; st. 1, which permits their work, does not mention a certificate, and that reading would leave their permission in st. 1 without effect. Čl. 50 of the rulebook is in the text of 57/24.",
+  "explanation": "A professor from abroad lectures for two days at a professional seminar in BiH and has no certificate of registration of work. The law lets foreigners in the jobs of čl. 77 st. 1 work without a work permit for up to 90 days a year and asks the certificate first of all of them except items h), i) and l): lecturers, exhibitors at fairs, competitors at sports events. The rulebook asks it of every foreigner of čl. 77 st. 1 and forbids starting work without it. Čl. 58 and 59 of the rulebook even list the documents for the certificate of lecturers and exhibitors. Formalized in MH-2119, for each of the three groups (theorem conflict_each).\n\nDoubt, settled from the text: the words 'izuzev stranaca iz stava (1) tač. h), i) i l)' could take the three groups out of the work without a work permit, not out of the certificate. Not taken: čl. 77 st. 1 itself gives them that work, and st. 3 adds only the certificate; on the other reading items h), i) and l) of st. 1 would be empty (no_collision_if_excluded_from_work). The fine for working without the certificate is likewise only for a breach of čl. 77 st. 3 and 5 (čl. 135 st. 1 tač. g). The Ministry may regulate the look and the issuing of the certificate (čl. 104 st. 1), not who needs it. Čl. 50 of the rulebook is in the text of 57/24.",
   "found_in": "MH-1729",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3051",
+    "theorem": "BihLaw.Findings.Bih3051.conflict"
+  }
 }
