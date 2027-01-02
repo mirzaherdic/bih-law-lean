@@ -1,0 +1,86 @@
+{
+ "act_dir": "rs/krivicni-zakonik-republike-srpske",
+ "act": "Krivični zakonik Republike Srpske",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+ "version": "64/17 with every amending act to 78/26 and the court decisions applied here (no official consolidated text)",
+ "id": "rs-kz-64",
+ "module": "RsKz64",
+ "title": "RS Krivični zakonik čl. 64 st. 1 and 2: revoking a suspended sentence, by the new sentence",
+ "situation": {
+  "name": "NewSentence",
+  "doc": "every sentence of imprisonment for an offence committed during the probation period, by its length in whole years"
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "kazna zatvora za novo djelo",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 64 st. 1",
+    "quote": "preko jedne godine"
+   }
+  }
+ ],
+ "features": [],
+ "outcome": {
+  "kind": "enum",
+  "type": "Revocation",
+  "doc": "whether the court must revoke",
+  "values": [
+   {
+    "ctor": "must",
+    "label": "Sud će opozvati uslovnu osudu"
+   },
+   {
+    "ctor": "decides",
+    "label": "odlučiti da li će opozvati uslovnu osudu"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every sentence of imprisonment for an offence committed during the probation period, by its length in whole years",
+  "evidence": {
+   "article": "čl. 64 st. 1",
+   "quote": "Sud će opozvati uslovnu osudu"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 64 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-64-1",
+   "when": [
+    [
+     "gt",
+     "length",
+     1
+    ]
+   ],
+   "given": [],
+   "out": "must",
+   "evidence": "Sud će opozvati uslovnu osudu ako osuđeni u vrijeme provjeravanja učini jedno ili više krivičnih djela za koja je izrečena kazna zatvora preko jedne godine."
+  },
+  {
+   "cite": "čl. 64 st. 2 sentence 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-64-2",
+   "when": [
+    [
+     "le",
+     "length",
+     1
+    ]
+   ],
+   "given": [],
+   "out": "decides",
+   "evidence": "Ako osuđeni u vrijeme provjeravanja učini jedno ili više krivičnih djela za koja je izrečena kazna zatvora do jedne godine ili novčana kazna, sud će, nakon što ocijeni sve okolnosti koje se odnose na učinjena krivična djela i učinioca, a posebno srodnost učinjenih krivičnih djela, njihov značaj i pobude iz kojih su učinjena, odlučiti da li će opozvati uslovnu osudu."
+  }
+ ],
+ "readings": [
+  "The two paragraphs split the sentences at one length; a fine falls under the second by its own words."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

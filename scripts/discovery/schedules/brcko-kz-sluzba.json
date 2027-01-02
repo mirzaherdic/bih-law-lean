@@ -1,0 +1,431 @@
+{
+ "act_dir": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+ "version": "19/20 (consolidated by the Assembly's Legislative Commission) with 3/24 and 14/24 applied here",
+ "id": "brcko-kz-sluzba",
+ "module": "BrckoKzSluzba",
+ "title": "Brčko Krivični zakon čl. 235a, 288, 378, 379 and 389: penalty bands by the gain, value or damage",
+ "situation": {
+  "name": "Offence",
+  "doc": "One offence of these articles, by the amount its paragraphs name."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "iznos koristi, štete, vrijednosti ili obaveze",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 379 st. 2",
+    "quote": "imovinska korist koja prelazi 10.000 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "offence",
+   "kind": "enum",
+   "type": "Kind",
+   "name": "krivično djelo (član)",
+   "evidence": {
+    "article": "čl. 235a st. 1",
+    "quote": "iskorištavanjem svog položaja ili ovlaštenja"
+   },
+   "values": [
+    {
+     "ctor": "polozaj",
+     "name": "čl. 235a",
+     "label": "iskorištavanjem svog položaja ili ovlaštenja",
+     "evidence": {
+      "article": "čl. 235a st. 1",
+      "quote": "iskorištavanjem svog položaja ili ovlaštenja"
+     }
+    },
+    {
+     "ctor": "prevara",
+     "name": "čl. 288",
+     "label": "lažnim prikazivanjem ili prikrivanjem činjenica",
+     "evidence": {
+      "article": "čl. 288 st. 1",
+      "quote": "lažnim prikazivanjem ili prikrivanjem činjenica"
+     }
+    },
+    {
+     "ctor": "pronevjera",
+     "name": "čl. 378",
+     "label": "protivpravno prisvoji novac",
+     "evidence": {
+      "article": "čl. 378 st. 1",
+      "quote": "protivpravno prisvoji novac"
+     }
+    },
+    {
+     "ctor": "isplata",
+     "name": "čl. 379",
+     "label": "podnošenjem lažnih obračuna",
+     "evidence": {
+      "article": "čl. 379 st. 1",
+      "quote": "podnošenjem lažnih obračuna"
+     }
+    },
+    {
+     "ctor": "racunar",
+     "name": "čl. 389",
+     "label": "računarski podatak ili program",
+     "evidence": {
+      "article": "čl. 389 st. 1",
+      "quote": "računarski podatak ili program"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the penalty band",
+  "values": [
+   {
+    "ctor": "m6to3",
+    "label": "kaznom zatvora od šest mjeseci do tri godine"
+   },
+   {
+    "ctor": "y1to5",
+    "label": "kaznom zatvora od jedne do pet godina"
+   },
+   {
+    "ctor": "y2to10",
+    "label": "kaznom zatvora od dvije do deset godina"
+   },
+   {
+    "ctor": "upto3",
+    "label": "kaznom zatvora do tri godine"
+   },
+   {
+    "ctor": "m6to5",
+    "label": "kaznom zatvora od šest mjeseci do pet godina"
+   },
+   {
+    "ctor": "upto1",
+    "label": "zatvorom do jedne godine"
+   },
+   {
+    "ctor": "y1to8",
+    "label": "kaznom zatvora od jedne do osam godina"
+   },
+   {
+    "ctor": "y2to10z",
+    "label": "zatvorom od dvije godine do deset godina"
+   },
+   {
+    "ctor": "y1to10",
+    "label": "kaznom zatvora od jedne do deset godina"
+   },
+   {
+    "ctor": "min3",
+    "label": "kaznom zatvora najmanje tri godine"
+   },
+   {
+    "ctor": "y2to12",
+    "label": "kaznom zatvora od dvije do dvanaest godina"
+   }
+  ]
+ },
+ "domain": null,
+ "no_domain_why": "The schedule compares the paragraphs of single offences, each article only with itself; acts below the first amount fall under the basic paragraph or under no offence of the article.",
+ "rules": [
+  {
+   "cite": "čl. 235a st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-235a-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "polozaj",
+     "iskorištavanjem svog položaja ili ovlaštenja"
+    ]
+   ],
+   "out": "m6to3",
+   "evidence": "Odgovorno lice koje iskorištavanjem svog položaja ili ovlaštenja, prekoračenjem granica svog ovlaštenja ili nevršenjem svoje dužnosti pribavi sebi ili drugom fizičkom ili pravnom licu protivpravnu korist ili drugom nanese imovinsku štetu, ukoliko time nisu ostvarena obilježja nekog drugog krivičnog djela, kaznit će se kaznom zatvora od šest mjeseci do tri godine."
+  },
+  {
+   "cite": "čl. 235a st. 2 clause 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-235a-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "polozaj",
+     "djela iz stava 1 ovog člana"
+    ]
+   ],
+   "out": "y1to5",
+   "evidence": "Ako je izvršenjem djela iz stava 1 ovog člana pribavljena imovinska korist koja prelazi iznos od 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do pet godina i novčanom kaznom"
+  },
+  {
+   "cite": "čl. 235a st. 2 clause 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-235a-2.2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "polozaj",
+     "ako taj iznos prelazi"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "ako taj iznos prelazi 50.000 KM, kaznom zatvora od dvije do deset godina."
+  },
+  {
+   "cite": "čl. 288 st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-288-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "prevara",
+     "lažnim prikazivanjem ili prikrivanjem činjenica"
+    ]
+   ],
+   "out": "upto3",
+   "evidence": "Ko s ciljem da sebi ili drugome pribavi protivpravnu imovinsku korist dovede koga lažnim prikazivanjem ili prikrivanjem činjenica u zabludu ili ga održava u zabludi i time ga navede da na štetu svoje ili tuđe imovine što učini ili ne učini, kaznit će se kaznom zatvora do tri godine."
+  },
+  {
+   "cite": "čl. 288 st. 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-288-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     30000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "prevara",
+     "šteta prelazi"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Ako šteta prelazi 30.000 KM, a učinilac je postupao s ciljem pribavljanja imovinske koristi takve vrijednosti, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 378 st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-378-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "pronevjera",
+     "protivpravno prisvoji novac"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Ko protivpravno prisvoji novac, vrijednosne papire ili druge pokretne stvari koje su mu povjerene u službi ili uopće na radu u institucijama Brčko distrikta BiH ili pravnom licu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 378 st. 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-378-2",
+   "when": [
+    [
+     "le",
+     "amount",
+     500
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "pronevjera",
+     "vrijednost pronevjerenih stvari"
+    ]
+   ],
+   "out": "upto1",
+   "evidence": "Ako vrijednost pronevjerenih stvari iz stava 1 ovog člana ne prelazi iznos od 500 KM, a izvršilac je postupao s ciljem da pribavi malu vrijednost, kaznit će se novčanom kaznom ili zatvorom do jedne godine."
+  },
+  {
+   "cite": "čl. 378 st. 3 clause 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-378-3.2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "pronevjera",
+     "djelom iz stava 1 ovog člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je djelom iz stava 1 ovog člana pribavljena imovinska korist u iznosu koji prelazi iznos od 10.000 KM izvršilac će se kazniti kaznom zatvora od jedne do osam godina"
+  },
+  {
+   "cite": "čl. 378 st. 3 clause 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-378-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "pronevjera",
+     "ako taj iznos prelazi"
+    ]
+   ],
+   "out": "y2to10z",
+   "evidence": "ako taj iznos prelazi 50.000 KM, kaznit će se zatvorom od dvije godine do deset godina."
+  },
+  {
+   "cite": "čl. 379 st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-379-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "isplata",
+     "podnošenjem lažnih obračuna"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Službeno ili odgovorno lice u Brčko distriktu koje s ciljem da sebi ili drugome pribavi protivpravnu imovinsku korist, podnošenjem lažnih obračuna ili na drugi način dovede u zabludu ovlašteno lice da učini nezakonitu isplatu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 379 st. 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-379-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "isplata",
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist koja prelazi 10.000 KM, počinilac će se kazniti kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 379 st. 3",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-379-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "isplata",
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "min3",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist koja prelazi 50.000 KM, počinilac će se kazniti kaznom zatvora najmanje tri godine."
+  },
+  {
+   "cite": "čl. 389 st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-389-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "racunar",
+     "računarski podatak ili program"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Ko neovlašteno unese, ošteti, izmijeni ili prikrije računarski podatak ili program ili na drugi način utiče na ishod elektroničke obrade podataka s ciljem da sebi ili drugome pribavi protivpravnu imovinsku korist i time drugome prouzrokuje imovinsku štetu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 389 st. 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-389-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "racunar",
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist koja prelazi 10.000 KM, počinilac će se kazniti kaznom zatvora od dvije do deset godina."
+  },
+  {
+   "cite": "čl. 389 st. 3",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-389-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "racunar",
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y2to12",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist koja prelazi 50.000 KM, počinilac će se kazniti kaznom zatvora od dvije do dvanaest godina."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed, without a fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead.",
+  "Čl. 378 st. 2 also asks for the aim to obtain a small value; it is left out of the rule and only makes the paragraph narrower."
+ ],
+ "outside": [
+  {
+   "article": "čl. 288 st. 3",
+   "quote": "Ako je šteta male vrijednosti",
+   "status": "unsupported",
+   "why": "'mala vrijednost' has no amount in the act"
+  },
+  {
+   "article": "čl. 389 st. 4",
+   "quote": "samo s ciljem da drugoga ošteti",
+   "status": "unsupported",
+   "why": "another aim, no amount; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

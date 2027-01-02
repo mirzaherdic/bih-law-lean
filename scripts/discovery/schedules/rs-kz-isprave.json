@@ -1,0 +1,333 @@
+{
+ "act_dir": "rs/krivicni-zakonik-republike-srpske",
+ "act": "Krivični zakonik Republike Srpske",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+ "version": "64/17 with every amending act to 78/26 and the court decisions applied here (no official consolidated text)",
+ "id": "rs-kz-isprave",
+ "module": "RsKzIsprave",
+ "title": "RS Krivični zakonik čl. 353, 354, 355 and 395: penalty bands of forgery and dangerous building, by the amount",
+ "situation": {
+  "name": "Offence",
+  "doc": "One offence of these articles, by the amount its paragraphs name."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "iznos koristi, štete, vrijednosti ili obaveze",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 395 st. 5",
+    "quote": "imovinska korist ili je prouzrokovana šteta koja prelazi iznos od 10.000 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "offence",
+   "kind": "enum",
+   "type": "Kind",
+   "name": "krivično djelo (član)",
+   "evidence": {
+    "article": "čl. 353 st. 1",
+    "quote": "lažne hartije od vrijednosti"
+   },
+   "values": [
+    {
+     "ctor": "hartije",
+     "name": "čl. 353",
+     "label": "lažne hartije od vrijednosti",
+     "evidence": {
+      "article": "čl. 353 st. 1",
+      "quote": "lažne hartije od vrijednosti"
+     }
+    },
+    {
+     "ctor": "kartica",
+     "name": "čl. 354",
+     "label": "lažnu kreditnu ili karticu",
+     "evidence": {
+      "article": "čl. 354 st. 1",
+      "quote": "lažnu kreditnu ili karticu"
+     }
+    },
+    {
+     "ctor": "znakovi",
+     "name": "čl. 355",
+     "label": "lažne znakove za vrijednost",
+     "evidence": {
+      "article": "čl. 355 st. 1",
+      "quote": "lažne znakove za vrijednost"
+     }
+    },
+    {
+     "ctor": "gradnja",
+     "name": "čl. 395",
+     "label": "izvođenju građevinskih radova",
+     "evidence": {
+      "article": "čl. 395 st. 1",
+      "quote": "izvođenju građevinskih radova"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the penalty band",
+  "values": [
+   {
+    "ctor": "upto2",
+    "label": "kaznom zatvora do dvije godine"
+   },
+   {
+    "ctor": "y2to10",
+    "label": "kaznom zatvora od dvije do deset godina"
+   },
+   {
+    "ctor": "upto1",
+    "label": "kaznom zatvora do jedne godine"
+   },
+   {
+    "ctor": "y1to8",
+    "label": "kaznom zatvora od jedne do osam godina"
+   },
+   {
+    "ctor": "m6to5",
+    "label": "kaznom zatvora od šest mjeseci do pet godina"
+   },
+   {
+    "ctor": "y3to15",
+    "label": "kaznom zatvora od tri do petnaest godina"
+   }
+  ]
+ },
+ "domain": null,
+ "no_domain_why": "The schedule compares the paragraphs of single offences, each article only with itself; acts below the first amount fall under the basic paragraph or under no offence of the article.",
+ "rules": [
+  {
+   "cite": "čl. 353 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-353-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "hartije",
+     "lažne hartije od vrijednosti"
+    ]
+   ],
+   "out": "upto2",
+   "evidence": "Ko napravi lažne hartije od vrijednosti ili preinači prave hartije od vrijednosti u namjeri da ih upotrijebi kao prave ili da ih drugom da na upotrebu, ili ko takve lažne hartije upotrijebi kao prave ili ih u toj namjeri pribavi, kazniće se novčanom kaznom i kaznom zatvora do dvije godine."
+  },
+  {
+   "cite": "čl. 353 st. 2 clause 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-353-2.2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "hartije",
+     "ako taj iznos prelazi"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od dvije do deset godina."
+  },
+  {
+   "cite": "čl. 354 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-354-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "kartica",
+     "lažnu kreditnu ili karticu"
+    ]
+   ],
+   "out": "upto1",
+   "evidence": "Ko napravi lažnu kreditnu ili karticu za bezgotovinsko plaćanje ili ko preinači takvu pravu karticu u namjeri da je upotrijebi kao pravu ili ko takvu lažnu karticu upotrijebi kao pravu, kazniće se novčanom kaznom ili kaznom zatvora do jedne godine."
+  },
+  {
+   "cite": "čl. 354 st. 3 clause 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-354-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "kartica",
+     "djela iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je učinilac djela iz stava 1. ovog člana pribavio imovinsku korist u iznosu koji prelazi 10.000 KM, kazniće se kaznom zatvora od jedne do osam godina"
+  },
+  {
+   "cite": "čl. 354 st. 3 clause 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-354-3.2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "kartica",
+     "ako taj iznos prelazi"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od dvije do deset godina."
+  },
+  {
+   "cite": "čl. 355 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-355-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "znakovi",
+     "lažne znakove za vrijednost"
+    ]
+   ],
+   "out": "upto2",
+   "evidence": "Ko napravi lažne znakove za vrijednost ili ko preinači neki od pravih znakova u namjeri da ih upotrijebi kao prave ili da ih drugome da na upotrebu ili ko takve lažne znakove upotrijebi kao prave, ili ih u toj namjeri pribavi, kazniće se novčanom kaznom ili kaznom zatvora do dvije godine."
+  },
+  {
+   "cite": "čl. 355 st. 2 clause 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-355-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "znakovi",
+     "ukupna vrijednost znakova iz stava 1."
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Ako ukupna vrijednost znakova iz stava 1. ovog člana prelazi iznos od 10.000 KM, učinilac će se kazniti kaznom zatvora od šest mjeseci do pet godina"
+  },
+  {
+   "cite": "čl. 355 st. 2 clause 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-355-2.2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "znakovi",
+     "ako taj iznos prelazi"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od jedne do osam godina."
+  },
+  {
+   "cite": "čl. 395 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-395-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "gradnja",
+     "izvođenju građevinskih radova"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Odgovorno lice koje pri projektovanju, rukovođenju, nadzoru ili izvođenju građevinskih radova, gradnji mostova ili puteva ili kakvoj drugoj gradnji, postupi suprotno propisima ili opštepriznatim tehničkim pravilima i time izazove opasnost za život ili tijelo ljudi ili za imovinu većeg obima, kazniće se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 395 st. 5 clause 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-395-5",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "gradnja",
+     "djela iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je izvršenjem djela iz stava 1. ovog člana pribavljena protivpravna imovinska korist ili je prouzrokovana šteta koja prelazi iznos od 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do osam godina"
+  },
+  {
+   "cite": "čl. 395 st. 5 clause 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-395-5.2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "gradnja",
+     "ako taj iznos prelazi"
+    ]
+   ],
+   "out": "y3to15",
+   "evidence": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od tri do petnaest godina."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed, without a fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead."
+ ],
+ "outside": [
+  {
+   "article": "čl. 353 st. 2",
+   "quote": "prelaze 10.000 KM",
+   "status": "unsupported",
+   "why": "the plural 'prelaze' before the amount is no endpoint word of the tool; read by hand: wider than the step above 50.000 KM, narrower than st. 1"
+  },
+  {
+   "article": "čl. 354 st. 2",
+   "quote": "pribavio imovinsku korist",
+   "status": "unsupported",
+   "why": "any gain, no amount; read by hand: wider than st. 3"
+  },
+  {
+   "article": "čl. 395 st. 3",
+   "quote": "nastupila teška tjelesna povreda",
+   "status": "unsupported",
+   "why": "a consequence, no amount; read by hand beside st. 5"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

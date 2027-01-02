@@ -223974,6 +223974,37 @@
     "found_at": "2027-01-02"
   },
   {
+    "id": "BIH-4159",
+    "title": "Adult of 20 tried for an offence committed at 17: juvenile imprisonment possible (state criminal code čl. 100 st. 3) vs only an institutional educational measure (čl. 100 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Krivični zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+        "article": "čl. 100 st. 3",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+        "quote": "Punoljetnoj osobi može se za krivično djelo koje je učinila kao stariji maloljetnik izreći odgovarajuća zavodska odgojna mjera, a pod uvjetima iz člana 96. (Kazna maloljetničkog zatvora) ovog zakona i kazna maloljetničkog zatvora."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Krivični zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+        "article": "čl. 100 st. 2",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+        "quote": "Ako punoljetna osoba u vrijeme suđenja nije navršila dvadeset i jednu godinu života, može joj se suditi samo za krivična djela s propisanom kaznom zatvora težom od pet godina. Takvoj osobi sud može izreći samo odgovarajuću zavodsku odgojnu mjeru, s tim da će pri ocjeni hoće li izreći ovu mjeru sud uzeti u obzir sve okolnosti slučaja, a naročito težinu učinjenog djela, vrijeme koje je proteklo od njegovog učinjenja, vladanje učinioca, kao i svrhu te odgojne mjere."
+      }
+    ],
+    "explanation": "Who: the court that tries an adult for an offence committed as a minor. Witness: a person of 20 is tried for an offence committed at 17, with more than five years of prison prescribed and the conditions of juvenile imprisonment met. St. 3 allows juvenile imprisonment for what an adult did as an older minor; st. 2 says that an adult who has not turned 21 at the trial may be given only ('samo') an institutional educational measure. With an offence of at most five years the clash is wider: st. 2 forbids the trial, st. 3 still allows an institutional measure. Conditions: st. 2 asks for the age at the trial and does not say when or at what age the offence was committed; st. 3 asks for an offence as an older minor and does not limit the age at the trial. Each holds without the other, so they cross. St. 4 shows that st. 3 is not only for those over 21: it is an exception to st. 3 for those who have turned 21. Doubts: (1) the main one: st. 2 can be read as the continuation of st. 1, which is on offences committed as a younger minor ('mlađi maloljetnik', 14 to 16) and on adults who have turned 21; st. 2 would then be on the same offences where the adult has not turned 21, and st. 3 on older minors, and nothing would collide. The order of the paragraphs and the sanction (a younger minor gets only educational measures, čl. 80 st. 2) speak for it, but st. 2 does not say so, and taken by its words it would limit even the trial of an adult of 19 for an offence committed as an adult, which nobody can have meant. (2) If st. 2 is read for both kinds of minor, st. 3 can be called the special rule by the age at the offence. Found by reading the age limits; two features of a person beside each other, no schedule. Text: 37/03 with the amendments to 47/23 applied here; no official consolidated text. Lead: documentation/leads/mh-2838-finite-cases-criminal-codes.md.",
+    "found_in": "MH-2838",
+    "found_at": "2027-01-02"
+  },
+  {
     "id": "BIH-4160",
     "title": "Nationality of a potential foster carer and a foster carer: entered in the central register (FBiH Pravilnik 35/18 čl. 5 tač. 2 g, čl. 6) vs processing of personal data that reveal ethnic origin is forbidden outside the listed exceptions (state Zakon o zaštiti ličnih podataka čl. 11 st. 1)",
     "kind": "duty_conflict",
@@ -224353,6 +224384,68 @@
       }
     ],
     "found_in": "MH-2859",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4166",
+    "title": "Adult of 22 tried for an offence committed at 15: an educational measure may be imposed (FBiH law on children in criminal proceedings čl. 69 st. 1) vs no trial allowed (čl. 68)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 69 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Punoljetnoj osobi koja je krivično djelo učinila kao maloljetnik a u vrijeme suđenja nije imala navršene 23 godine života, može se izreći odgovarajuća odgojna mjera (posebna obaveza, mjera pojačanog nadzora nadležnog organa socijalnog staranja i zavodska mjera upućivanja u odgojno-popravni dom) a iz razloga predviđenih članom 50. ovog zakona i kazna maloljetničkog zatvora."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 68",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Punoljetnoj osobi koja je navršila 21 godinu života ne može se suditi za krivično djelo koje je učinila kao mlađi maloljetnik."
+      }
+    ],
+    "explanation": "Who: the court that tries an adult for an offence committed as a minor. Witness: a person who has turned 22 is brought to trial for an offence committed at 15. Čl. 68 forbids the trial: they have turned 21 and acted as a younger minor. Čl. 69 st. 1 allows a suitable educational measure for an adult who acted as a minor and had not turned 23 at the time of the trial. Conditions: čl. 68 asks for an offence as a younger minor and an age from 21 up; čl. 69 st. 1 asks for an offence as a minor of either kind and an age under 23. An older minor of 20 is only under čl. 69, a younger minor of 24 only under čl. 68, so they cross in the ages 21 and 22. Inference: a measure is imposed at the end of a trial, so who may not be tried may not be given one. Doubts: (1) čl. 2 st. 3 of this law defines 'maloljetnik' as 16 to 18 at the time of the offence (BIH-2154). By those words čl. 69 st. 1 never reaches a younger minor and nothing collides; but by the same words čl. 3 st. 1 and čl. 68 have no case at all, since a younger minor is there 'maloljetnik' from 14 to 16. The pair collides on the reading under which čl. 3, 30 and 68 work. (2) čl. 69 can be taken to presuppose a trial that the law allows, so that čl. 68, an absolute ban, goes first; čl. 69 does not say so and has no reservation for čl. 68. Juvenile imprisonment in st. 1 is only for older minors (čl. 50), so the overlap is the educational measures alone. The RS law has 'stariji maloljetnik' in its čl. 69 st. 1 and so no overlap, which suggests that a word is missing here. Not run through a schedule: the tool does not read the endpoint 'nije imala navršene 23 godine'. Found by reading the age limits. Twin in the Brčko law, filed beside it. Text: 7/14 with 74/20 applied here; no official consolidated text. Lead: documentation/leads/mh-2838-finite-cases-criminal-codes.md.",
+    "found_in": "MH-2838",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4167",
+    "title": "Adult of 22 tried for an offence committed at 15: an educational measure may be imposed (Brčko law on children in criminal proceedings čl. 69 st. 1) vs no trial allowed (čl. 68)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 44/11",
+        "article": "čl. 69 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zas--titi%20i%20postupanju%20sa%20djecom%20i%20maloljetnicima%20u%20krivic--nom%20postupku/000%2044-11%20Zakon%20o%20zas--titi%20i%20postupanju%20sa%20djecom%20i%20maloljetnicima%20u%20krivic--nom%20postupku.pdf",
+        "quote": "Punoljetnom licu koje je krivično djelo učinilo kao maloljetnik, a u vrijeme suđenja nije navršilo 23 godine života, može se izreći odgovarajuća vaspitna mjera (posebna obaveza, mjera pojačanog nadzora nadležnog organa starateljstva i zavodska mjera upućivanja u vaspitno-popravni dom), a iz razloga predviđenih članom 50 ovog zakona i kazna maloljetničkog zatvora."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 44/11",
+        "article": "čl. 68",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zas--titi%20i%20postupanju%20sa%20djecom%20i%20maloljetnicima%20u%20krivic--nom%20postupku/000%2044-11%20Zakon%20o%20zas--titi%20i%20postupanju%20sa%20djecom%20i%20maloljetnicima%20u%20krivic--nom%20postupku.pdf",
+        "quote": "Punoljetnom licu koje je navršilo 21 godinu života ne može se suditi za krivično djelo koje je učinilo kao mlađi maloljetnik."
+      }
+    ],
+    "explanation": "Who: the court that tries an adult for an offence committed as a minor. Witness: a person who has turned 22 is brought to trial for an offence committed at 15. Čl. 68 forbids the trial: they have turned 21 and acted as a younger minor. Čl. 69 st. 1 allows a suitable educational measure for an adult who acted as a minor and had not turned 23 at the time of the trial. Conditions: čl. 68 asks for an offence as a younger minor and an age from 21 up; čl. 69 st. 1 asks for an offence as a minor of either kind and an age under 23. An older minor of 20 is only under čl. 69, a younger minor of 24 only under čl. 68, so they cross in the ages 21 and 22. Inference: a measure is imposed at the end of a trial, so who may not be tried may not be given one. 'Maloljetnik' is here a child of 14 to 18 at the time of the offence (čl. 2 st. 3), so čl. 69 st. 1 takes in the younger minor by definition. Doubts: (1) čl. 69 can be taken to presuppose a trial that the law allows, so that čl. 68, an absolute ban, goes first; čl. 69 does not say so and has no reservation for čl. 68. Juvenile imprisonment in st. 1 is only for older minors (čl. 50), so the overlap is the educational measures alone. The RS law has 'stariji maloljetnik' in its čl. 69 st. 1 and so no overlap, which suggests that a word is missing here. (2) The headings (čl. 68 'kao mlađi maloljetnici', čl. 69 'kao maloljetnici') can suggest that čl. 68 is the special rule by the kind of minor; by the age at the trial čl. 69 st. 1 is the narrower one, so neither contains the other. Found while comparing the FBiH law, its twin. Text: 44/11. Lead: documentation/leads/mh-2838-finite-cases-criminal-codes.md.",
+    "found_in": "MH-2838",
     "found_at": "2027-01-02"
   },
   {

@@ -1,0 +1,246 @@
+{
+ "act_dir": "rs/krivicni-zakonik-republike-srpske",
+ "act": "Krivični zakonik Republike Srpske",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+ "version": "64/17 with every amending act to 78/26 and the court decisions applied here (no official consolidated text)",
+ "id": "rs-kz-dijete",
+ "module": "RsKzDijete",
+ "title": "RS Krivični zakonik čl. 165, 172, 173 and 193: imprisonment for sexual intercourse with a child, by age, force and relation",
+ "situation": {
+  "name": "ChildVictim",
+  "doc": "A completed sexual intercourse with a child as victim, by the age of the child, the use of force and the relation of the perpetrator."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "dob djeteta",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 172 st. 1",
+    "quote": "sa djetetom mlađim od petnaest godina"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "force",
+   "kind": "bool",
+   "name": "sila ili prijetnja",
+   "evidence": {
+    "article": "čl. 165 st. 1",
+    "quote": "upotrebom sile ili prijetnje"
+   }
+  },
+  {
+   "field": "trusted",
+   "kind": "bool",
+   "name": "srodnik ili lice kojem je dijete povjereno",
+   "evidence": {
+    "article": "čl. 172 st. 2",
+    "quote": "srodnik po krvi u pravoj liniji"
+   }
+  },
+  {
+   "field": "incest",
+   "kind": "bool",
+   "name": "krvni srodnik u pravoj liniji, brat ili sestra",
+   "evidence": {
+    "article": "čl. 193",
+    "quote": "sa srodnikom po krvi u pravoj liniji ili sa bratom, odnosno sestrom"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the range of imprisonment laid down",
+  "values": [
+   {
+    "ctor": "y3to10",
+    "label": "kaznom zatvora od tri do deset godina"
+   },
+   {
+    "ctor": "y5to15",
+    "label": "kaznom zatvora od pet do petnaest godina"
+   },
+   {
+    "ctor": "y2to10",
+    "label": "kaznom zatvora od dvije do deset godina"
+   },
+   {
+    "ctor": "min8",
+    "label": "kaznom zatvorom najmanje osam godina"
+   },
+   {
+    "ctor": "y2to8",
+    "label": "kaznom zatvora od dvije do osam godina"
+   },
+   {
+    "ctor": "y1to5",
+    "label": "kaznom zatvora od jedne do pet godina"
+   }
+  ]
+ },
+ "domain": null,
+ "no_domain_why": "The chapter on sexual offences against children has other acts (čl. 173 st. 2–4, 174–178) outside the situation type.",
+ "rules": [
+  {
+   "cite": "čl. 165 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-165-1",
+   "when": [],
+   "given": [
+    [
+     "force",
+     true,
+     "upotrebom sile ili prijetnje"
+    ]
+   ],
+   "out": "y3to10",
+   "evidence": "Ko drugog prinudi na obljubu ili s njom izjednačenu polnu radnju upotrebom sile ili prijetnje da će neposredno napasti na život ili tijelo tog ili njemu bliskog lica, kazniće se kaznom zatvora od tri do deset godina."
+  },
+  {
+   "cite": "čl. 165 st. 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-165-2",
+   "when": [
+    [
+     "gt",
+     "age",
+     15
+    ]
+   ],
+   "given": [
+    [
+     "force",
+     true,
+     "djelo iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y5to15",
+   "evidence": "Ako je djelo iz stava 1. ovog člana izvršeno prema djetetu starijem od petnaest godina, ili na naročito svirep ili naročito ponižavajući način, ili od strane više lica, ili iz mržnje, ili je usljed djela nastupila teška tjelesna povreda, teško narušenje zdravlja ili trudnoća silovanog ženskog lica, učinilac će se kazniti kaznom zatvora od pet do petnaest godina."
+  },
+  {
+   "cite": "čl. 172 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-172-1",
+   "when": [
+    [
+     "lt",
+     "age",
+     15
+    ]
+   ],
+   "given": [],
+   "out": "y2to10",
+   "evidence": "Ko izvrši obljubu ili s njom izjednačenu polnu radnju sa djetetom mlađim od petnaest godina, kazniće se kaznom zatvora od dvije do deset godina."
+  },
+  {
+   "cite": "čl. 172 st. 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-172-2",
+   "when": [
+    [
+     "lt",
+     "age",
+     15,
+     {
+      "ref": "čl. 172",
+      "quote": "sa djetetom mlađim od petnaest godina",
+      "words": "djelo iz stava 1. ovog člana",
+      "inherit": true
+     }
+    ]
+   ],
+   "given": [
+    [
+     "trusted",
+     true,
+     "srodnik po krvi u pravoj liniji"
+    ]
+   ],
+   "out": "y5to15",
+   "evidence": "Ako djelo iz stava 1. ovog člana izvrši srodnik po krvi u pravoj liniji do bilo kojeg stepena, a u pobočnoj liniji zaključno sa četvrtim stepenom, očuh, maćeha, usvojilac, staralac, nastavnik, vaspitač, ljekar, vjerski službenik ili drugo lice kojem je dijete povjereno radi učenja, vaspitanja, čuvanja, staranja ili njege, učinilac će se kazniti kaznom zatvora od pet do petnaest godina."
+  },
+  {
+   "cite": "čl. 172 st. 3",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-172-3",
+   "when": [
+    [
+     "lt",
+     "age",
+     15,
+     {
+      "ref": "čl. 172",
+      "quote": "sa djetetom mlađim od petnaest godina",
+      "words": "djelo iz stava 1. ovog člana",
+      "inherit": true
+     }
+    ]
+   ],
+   "given": [
+    [
+     "force",
+     true,
+     "upotrebom sile ili prijetnje"
+    ]
+   ],
+   "out": "min8",
+   "evidence": "Ako je djelo iz stava 1. ovog člana izvršeno upotrebom sile ili prijetnje, ili iskorištavanjem duševne poremećenosti ili nemoćnog stanja djeteta, ili na naročito svirep ili ponižavajući način, ili od strane više lica, ili postoji velika nesrazmjera u zrelosti i uzrastu između učinioca i žrtve, ili je usljed djela nastupila teška tjelesna povreda, teško narušavanje zdravlja ili trudnoća lica prema kojem je djelo izvršeno, učinilac će se kazniti kaznom zatvorom najmanje osam godina."
+  },
+  {
+   "cite": "čl. 173 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-173-1",
+   "when": [
+    [
+     "ge",
+     "age",
+     15
+    ]
+   ],
+   "given": [
+    [
+     "trusted",
+     true,
+     "Srodnik po krvi u pravoj liniji"
+    ]
+   ],
+   "out": "y2to8",
+   "evidence": "Srodnik po krvi u pravoj liniji do bilo kojeg stepena, a u pobočnoj liniji zaključno sa četvrtim stepenom, očuh, maćeha, usvojilac, staralac, nastavnik, vaspitač, ljekar, vjerski službenik ili drugo lice koje izvrši obljubu ili sa njom izjednačenu polnu radnju sa djetetom koje je navršilo petnaest godina koje mu je povjereno radi učenja, vaspitanja, čuvanja, staranja ili njege, kazniće se kaznom zatvora od dvije do osam godina."
+  },
+  {
+   "cite": "čl. 193",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-193",
+   "when": [],
+   "given": [
+    [
+     "incest",
+     true,
+     "sa srodnikom po krvi u pravoj liniji ili sa bratom, odnosno sestrom"
+    ]
+   ],
+   "out": "y1to5",
+   "evidence": "Ko izvrši obljubu sa srodnikom po krvi u pravoj liniji ili sa bratom, odnosno sestrom, kazniće se kaznom zatvora od jedne do pet godina."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed, without a fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "The victim is a child; the grid value 15 is the 15th birthday and every later age sorts as above 15 ('starijem od petnaest godina').",
+  "'Prijetnja' in čl. 172 st. 3 is wider than the threat to life or body of čl. 165 st. 1; the feature is the force both name.",
+  "Čl. 173 st. 3 (abuse of position, weakness) and the other circumstances of čl. 165 st. 2 and 172 st. 3 are read by hand."
+ ],
+ "outside": [
+  {
+   "article": "čl. 178 st. 1",
+   "quote": "sa djetetom starijim od petnaest godina",
+   "status": "unsupported",
+   "why": "another act (arranging a meeting), split at the age of fifteen; read by hand"
+  },
+  {
+   "article": "čl. 178 st. 2",
+   "quote": "prema djetetu mlađem od petnaest godina",
+   "status": "unsupported",
+   "why": "another act (arranging a meeting), split at the age of fifteen; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

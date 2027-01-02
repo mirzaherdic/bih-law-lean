@@ -1,0 +1,374 @@
+{
+ "act_dir": "rs/krivicni-zakonik-republike-srpske",
+ "act": "Krivični zakonik Republike Srpske",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+ "version": "64/17 with every amending act to 78/26 and the court decisions applied here (no official consolidated text)",
+ "id": "rs-kz-sluzba",
+ "module": "RsKzSluzba",
+ "title": "RS Krivični zakonik čl. 315, 316, 317 and 346: penalty bands of offences in office, by the gain or value",
+ "situation": {
+  "name": "Offence",
+  "doc": "One offence of these articles, by the amount its paragraphs name."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "iznos koristi, štete, vrijednosti ili obaveze",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 317 st. 2",
+    "quote": "imovinska korist u iznosu koji prelazi 10.000 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "offence",
+   "kind": "enum",
+   "type": "Kind",
+   "name": "krivično djelo (član)",
+   "evidence": {
+    "article": "čl. 315 st. 1",
+    "quote": "iskorištavanjem svog službenog položaja"
+   },
+   "values": [
+    {
+     "ctor": "polozaj",
+     "name": "čl. 315",
+     "label": "iskorištavanjem svog službenog položaja",
+     "evidence": {
+      "article": "čl. 315 st. 1",
+      "quote": "iskorištavanjem svog službenog položaja"
+     }
+    },
+    {
+     "ctor": "pronevjera",
+     "name": "čl. 316",
+     "label": "protivpravno prisvoji novac",
+     "evidence": {
+      "article": "čl. 316 st. 1",
+      "quote": "protivpravno prisvoji novac"
+     }
+    },
+    {
+     "ctor": "isplata",
+     "name": "čl. 317",
+     "label": "podnošenjem lažnih obračuna",
+     "evidence": {
+      "article": "čl. 317 st. 1",
+      "quote": "podnošenjem lažnih obračuna"
+     }
+    },
+    {
+     "ctor": "sudija",
+     "name": "čl. 346",
+     "label": "donese nezakonitu odluku",
+     "evidence": {
+      "article": "čl. 346 st. 1",
+      "quote": "donese nezakonitu odluku"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the penalty band",
+  "values": [
+   {
+    "ctor": "y1to5",
+    "label": "kaznom zatvora od jedne do pet godine"
+   },
+   {
+    "ctor": "y1to10",
+    "label": "kaznom zatvora od jedne do deset godina"
+   },
+   {
+    "ctor": "y2to12",
+    "label": "kaznom zatvora od dvije do dvanaest godina"
+   },
+   {
+    "ctor": "m6to5",
+    "label": "kaznom zatvora od šest mjeseci do pet godina"
+   },
+   {
+    "ctor": "upto1",
+    "label": "kaznom zatvora do jedne godine"
+   },
+   {
+    "ctor": "y1to8",
+    "label": "kaznom zatvora od jedne do osam godina"
+   },
+   {
+    "ctor": "y2to10",
+    "label": "kaznom zatvora od dvije do deset godina"
+   },
+   {
+    "ctor": "y1to8z",
+    "label": "kaznom zatvora u trajanju od jedne do osam godina"
+   },
+   {
+    "ctor": "y2to12z",
+    "label": "kaznom zatvora u trajanju od dvije do dvanaest godina"
+   }
+  ]
+ },
+ "domain": null,
+ "no_domain_why": "The schedule compares the paragraphs of single offences, each article only with itself; acts below the first amount fall under the basic paragraph or under no offence of the article.",
+ "rules": [
+  {
+   "cite": "čl. 315 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-315-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "polozaj",
+     "iskorištavanjem svog službenog položaja"
+    ]
+   ],
+   "out": "y1to5",
+   "evidence": "Službeno ili odgovorno lice koje iskorištavanjem svog službenog položaja ili ovlaštenja, prekoračenjem granice svog službenog ovlaštenja ili neizvršenjem svoje službene dužnosti pribavi sebi ili drugom neku korist, drugom nanese štetu ili teže povrijedi prava drugog, kazniće se kaznom zatvora od jedne do pet godine."
+  },
+  {
+   "cite": "čl. 315 st. 2 clause 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-315-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "polozaj",
+     "djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ako je djelom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do deset godina"
+  },
+  {
+   "cite": "čl. 315 st. 2 clause 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-315-2.2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "polozaj",
+     "ako taj iznos prelazi"
+    ]
+   ],
+   "out": "y2to12",
+   "evidence": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od dvije do dvanaest godina."
+  },
+  {
+   "cite": "čl. 316 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-316-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "pronevjera",
+     "protivpravno prisvoji novac"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Ko protivpravno prisvoji novac, vrijednosne papire ili druge pokretne stvari koje su mu povjerene na radu, kazniće se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 316 st. 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-316-2",
+   "when": [
+    [
+     "le",
+     "amount",
+     300
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "pronevjera",
+     "vrijednost pronevjerenih stvari"
+    ]
+   ],
+   "out": "upto1",
+   "evidence": "Ako vrijednost pronevjerenih stvari iz stava 1. ovog člana ne prelazi iznos od 300 KM, a učinilac je imao namjeru da pribavi malu vrijednost, kazniće se novčanom kaznom ili kaznom zatvora do jedne godine."
+  },
+  {
+   "cite": "čl. 316 st. 3 clause 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-316-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "pronevjera",
+     "djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je djelom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do osam godina"
+  },
+  {
+   "cite": "čl. 316 st. 3 clause 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-316-3.2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "pronevjera",
+     "ako taj iznos prelazi"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od dvije do deset godina."
+  },
+  {
+   "cite": "čl. 317 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-317-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "isplata",
+     "podnošenjem lažnih obračuna"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Službeno ili odgovorno lice koje u namjeri da sebi ili drugom pribavi protivpravnu imovinsku korist podnošenjem lažnih obračuna ili na drugi način dovede u zabludu ovlašteno lice da izvrši nezakonitu isplatu, kazniće se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 317 st. 2 clause 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-317-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "isplata",
+     "djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je djelom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do osam godina"
+  },
+  {
+   "cite": "čl. 317 st. 2 clause 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-317-2.2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "isplata",
+     "ako taj iznos prelazi"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od dvije do deset godina."
+  },
+  {
+   "cite": "čl. 346 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-346-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "sudija",
+     "donese nezakonitu odluku"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Sudija ili javni tužilac koji u vršenju svoje službene dužnosti u namjeri da pribavi sebi ili drugom korist ili da drugom nanese štetu, donese nezakonitu odluku ili na drugi način prekrši zakon, kazniće se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 346 st. 3 clause 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-346-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "sudija",
+     "djelom iz st. 1. ili 2. ovog člana"
+    ]
+   ],
+   "out": "y1to8z",
+   "evidence": "Ako je djelom iz st. 1. ili 2. ovog člana pribavljena korist ili nanesena šteta u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora u trajanju od jedne do osam godina"
+  },
+  {
+   "cite": "čl. 346 st. 3 clause 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-346-3.2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "sudija",
+     "ako taj iznos prelazi"
+    ]
+   ],
+   "out": "y2to12z",
+   "evidence": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora u trajanju od dvije do dvanaest godina."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed, without a fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead.",
+  "Čl. 316 st. 2 also asks for the intention to obtain a small value; it is left out of the rule and only makes the paragraph narrower."
+ ],
+ "outside": [
+  {
+   "article": "čl. 315 st. 4",
+   "quote": "pri vršenju javnih nabavki ili na štetu sredstava budžeta",
+   "status": "unsupported",
+   "why": "a fact, no amount; read by hand: narrower than st. 1–3"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

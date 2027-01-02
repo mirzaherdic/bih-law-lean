@@ -1,0 +1,676 @@
+{
+ "issue": "MH-2838",
+ "kind": "sweep",
+ "title": "Finite cases and thresholds in the rest of the four criminal codes and the FBiH law on children in criminal proceedings",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "state/krivicni-zakon-bosne-i-hercegovine",
+   "fingerprint": "50b1861f7dcdf2849f283f7cc97c0d52351cd0a14a5a711863f334088f09b735",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+   "fingerprint": "a8e6bbf688d7b8b3fc2c55cd82adb61c2b94e84311e88d0d8d4a8b29a96d507b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/krivicni-zakonik-republike-srpske",
+   "fingerprint": "33c177496e327519b90719509a6aecdbf7416ea7ed0894b4f9dfa5b638c1aa95",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "040ba36f6619e42a913e3da0201f46b6113a6473a8c5da555bf17b3b9efa7cf9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+   "fingerprint": "2387499b65212e495e95bbb756edd69197c2cbfd50df0b37c4d79874961cb491",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "S čl. 100 st. 2, 3",
+     "J čl. 68, 69 st. 1"
+    ],
+    "note": "The age at the offence beside the age at the trial. BIH-4167 is the twin of BIH-4166 in the Brčko law on children in criminal proceedings (44/11), which is not an act of this record; only its articles named in the leads file were read.",
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine",
+     "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "findings": [
+     "BIH-4159",
+     "BIH-4166",
+     "BIH-4167"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "pairs of norms within each code with one addressee and nearly one action, and another value or a ban beside a permission; exception clauses"
+    ],
+    "note": "Listed from norms.jsonl and articles.jsonl and read, beside the earlier readings of the offences, which stay as they are.",
+    "acts": [
+     "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+     "rs/krivicni-zakonik-republike-srpske",
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "R čl. 165 st. 1, 2",
+     "R čl. 172 st. 1–3",
+     "R čl. 173 st. 1",
+     "R čl. 193",
+     "R čl. 142 st. 1, 4",
+     "R čl. 143 st. 1, 3, 4",
+     "R čl. 224 st. 1, 2",
+     "R čl. 226 st. 2, 4"
+    ],
+    "note": "Force, trust, kinship, purpose, death and breaking in as yes/no features. The crossings that no narrower paragraph takes are BIH-3527 and BIH-3545; the others were reread and dropped.",
+    "acts": [
+     "rs/krivicni-zakonik-republike-srpske"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-kz-dijete.json",
+     "scripts/discovery/schedules/rs-kz-sloboda.json",
+     "scripts/discovery/schedules/rs-kz-224.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-kz-dijete rs-kz-sloboda rs-kz-224"
+    ],
+    "related": [
+     "BIH-3527",
+     "BIH-3545"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S čl. 147",
+     "S čl. 224"
+    ],
+    "note": "Death and the violated right as yes/no features: the graver result is the narrower rule.",
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/state-kz-147.json",
+     "scripts/discovery/schedules/state-kz-224.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only state-kz-147 state-kz-224"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "the offences and the general part outside the schedules"
+    ],
+    "note": "The cases are told apart by open descriptions of the act, by intent and guilt or by circumstances the court weighs: no closed set of features. Compared by reading in the earlier records and, for exceptions, categories and norm pairs, here.",
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine",
+     "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+     "rs/krivicni-zakonik-republike-srpske",
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 32, 36, 40, 48 and the other lists of measures, bodies and stages"
+    ],
+    "note": "Sets of measures imposed together, or single rules with a written exception; read by hand.",
+    "acts": [
+     "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S čl. 14",
+     "S čl. 16",
+     "S čl. 45 st. 1, 2",
+     "S čl. 61 st. 1, 2",
+     "S čl. 99",
+     "S čl. 147",
+     "S čl. 220–222",
+     "S čl. 224"
+    ],
+    "note": "Years of imprisonment, days of detention and amounts in KM: no gap in the limitation periods, and every overlap is a higher step inside a lower one or the graver result.",
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/state-kz-14.json",
+     "scripts/discovery/schedules/state-kz-16.json",
+     "scripts/discovery/schedules/state-kz-45.json",
+     "scripts/discovery/schedules/state-kz-61.json",
+     "scripts/discovery/schedules/state-kz-99.json",
+     "scripts/discovery/schedules/state-kz-147.json",
+     "scripts/discovery/schedules/state-kz-220.json",
+     "scripts/discovery/schedules/state-kz-224.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only state-kz-14 state-kz-16 state-kz-45 state-kz-61 state-kz-99 state-kz-147 state-kz-220 state-kz-224"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "F čl. 15 st. 1",
+     "F čl. 17"
+    ],
+    "note": "Limitation by years of imprisonment: nested steps, no gap.",
+    "acts": [
+     "fbih/krivicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-kz-15.json",
+     "scripts/discovery/schedules/fbih-kz-17.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-kz-15 fbih-kz-17"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "B čl. 15 st. 1",
+     "B čl. 17",
+     "B čl. 242, 244, 249, 251, 263, 267",
+     "B čl. 235a, 288, 378, 379, 389"
+    ],
+    "note": "Limitation: nested steps, no gap. Amounts: the higher amount is the narrower rule.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/brcko-kz-15.json",
+     "scripts/discovery/schedules/brcko-kz-17.json",
+     "scripts/discovery/schedules/brcko-kz-bands.json",
+     "scripts/discovery/schedules/brcko-kz-sluzba.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only brcko-kz-15 brcko-kz-17 brcko-kz-bands brcko-kz-sluzba"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "R čl. 48 st. 1, 2",
+     "R čl. 64 st. 1, 2",
+     "R čl. 90 st. 2, 91 st. 1",
+     "R čl. 95 st. 1",
+     "R čl. 97",
+     "R čl. 142, 143",
+     "R čl. 165, 172, 173, 193",
+     "R čl. 224, 226",
+     "R čl. 239, 249, 250, 263, 264, 266, 273, 277",
+     "R čl. 315, 316, 317, 346",
+     "R čl. 353, 354, 355, 395"
+    ],
+    "note": "No gap where one could be searched. The steps of one article are nested; the overlaps by the age of fifteen are BIH-3527 and BIH-3545 or were reread and dropped.",
+    "acts": [
+     "rs/krivicni-zakonik-republike-srpske"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-kz-48.json",
+     "scripts/discovery/schedules/rs-kz-64.json",
+     "scripts/discovery/schedules/rs-kz-90.json",
+     "scripts/discovery/schedules/rs-kz-95.json",
+     "scripts/discovery/schedules/rs-kz-97.json",
+     "scripts/discovery/schedules/rs-kz-224.json",
+     "scripts/discovery/schedules/rs-kz-bands.json",
+     "scripts/discovery/schedules/rs-kz-sluzba.json",
+     "scripts/discovery/schedules/rs-kz-isprave.json",
+     "scripts/discovery/schedules/rs-kz-dijete.json",
+     "scripts/discovery/schedules/rs-kz-sloboda.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-kz-48 rs-kz-64 rs-kz-90 rs-kz-95 rs-kz-97 rs-kz-224 rs-kz-bands rs-kz-sluzba rs-kz-isprave rs-kz-dijete rs-kz-sloboda"
+    ],
+    "related": [
+     "BIH-3527",
+     "BIH-3545"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "amounts that are one alternative beside a fact",
+     "amounts printed without a point or with four decimals",
+     "fractions of a sentence, multiples of damage, sums of sentences",
+     "ranges taken from another paragraph",
+     "F, B čl. 64",
+     "the other numbers of the code"
+    ],
+    "note": "Values the tool cannot read or compute, or single limits whose number is the outcome. Read by hand, listed in the leads file: each is a graver form, a split without overlap, or one range for one conduct.",
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine",
+     "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+     "rs/krivicni-zakonik-republike-srpske",
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 2, 3",
+     "čl. 47 st. 2, 3",
+     "čl. 68, 69",
+     "the lengths of measures and detention and the other numbers of the law"
+    ],
+    "note": "Endpoints the tool does not read, one measure against another, or single limits. Read by hand; the one overlap is BIH-4166 (semantic).",
+    "acts": [
+     "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–252"
+    ],
+    "note": "The reading of MH-2345 covered every article: no conditions that never hold together.",
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2345-state-criminal-code.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–421"
+    ],
+    "note": "The readings of MH-1305, 1306, 1594, 1311, 1312 and 1313 covered every article: čl. 61 st. 5.",
+    "acts": [
+     "fbih/krivicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1305-criminal-law-general-part.md",
+     "documentation/leads/mh-1306-listed-convictions.md",
+     "documentation/leads/mh-1311-criminal-code-149-224.md",
+     "documentation/leads/mh-1312-criminal-law-health-economy-property.md",
+     "documentation/leads/mh-1313-criminal-code-303-398.md",
+     "documentation/leads/mh-1594-loss-after-conviction.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "related": [
+     "BIH-2169"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–416"
+    ],
+    "note": "The reading of MH-2341 covered every article: none.",
+    "acts": [
+     "rs/krivicni-zakonik-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–395"
+    ],
+    "note": "The reading of MH-2347 covered every article; nothing more found here.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–202"
+    ],
+    "note": "The reading of MH-1301 covered every article: the younger juvenile of čl. 3 and 30.",
+    "acts": [
+     "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1301-juvenile-law.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "related": [
+     "BIH-2154"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–252"
+    ],
+    "note": "The reading of MH-2345 covered every article: the single sentence of čl. 53 st. 2 at its upper limits.",
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2345-state-criminal-code.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "related": [
+     "BIH-3560",
+     "BIH-3561"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–421"
+    ],
+    "note": "The readings named under dead_rule covered every article: the single sentence of čl. 54 st. 2 at its upper limits.",
+    "acts": [
+     "fbih/krivicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1305-criminal-law-general-part.md",
+     "documentation/leads/mh-1306-listed-convictions.md",
+     "documentation/leads/mh-1311-criminal-code-149-224.md",
+     "documentation/leads/mh-1312-criminal-law-health-economy-property.md",
+     "documentation/leads/mh-1313-criminal-code-303-398.md",
+     "documentation/leads/mh-1594-loss-after-conviction.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "related": [
+     "BIH-2166",
+     "BIH-2167"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–416"
+    ],
+    "note": "The reading of MH-2341 covered every article: the single sentence of čl. 56 st. 2.",
+    "acts": [
+     "rs/krivicni-zakonik-republike-srpske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "related": [
+     "BIH-3524"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–202"
+    ],
+    "note": "The reading of MH-1301 covered every article: the periods run from events that have happened.",
+    "acts": [
+     "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1301-juvenile-law.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "all definitions of the four codes"
+    ],
+    "note": "No term is defined twice in one code. The circles are names that repeat themselves: harmless.",
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine",
+     "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+     "rs/krivicni-zakonik-republike-srpske",
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/krivicni-zakon-bosne-i-hercegovine corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine corpus/rs/krivicni-zakonik-republike-srpske corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine corpus/fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 2, 3, 12"
+    ],
+    "note": "The tool finds no term defined twice and one circle of two names for one body. 'Dijete' of čl. 2 was found by reading in MH-1301.",
+    "acts": [
+     "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1301-juvenile-law.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/krivicni-zakon-bosne-i-hercegovine corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine corpus/rs/krivicni-zakonik-republike-srpske corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine corpus/fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "related": [
+     "BIH-2155"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–252"
+    ],
+    "note": "The reading of MH-2345: limitation of obligatory treatment for addiction (čl. 17). Elsewhere silence is no gap: what no offence covers is not punished (čl. 3). Čl. 14, 16 and 99 have a period for every length (schedules).",
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2345-state-criminal-code.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "related": [
+     "BIH-3563"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–421"
+    ],
+    "note": "The readings named under dead_rule: limitation of two security measures (čl. 18). Čl. 15 and 17 have a period for every length (schedules).",
+    "acts": [
+     "fbih/krivicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1305-criminal-law-general-part.md",
+     "documentation/leads/mh-1306-listed-convictions.md",
+     "documentation/leads/mh-1311-criminal-code-149-224.md",
+     "documentation/leads/mh-1312-criminal-law-health-economy-property.md",
+     "documentation/leads/mh-1313-criminal-code-303-398.md",
+     "documentation/leads/mh-1594-loss-after-conviction.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "related": [
+     "BIH-2173"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–202"
+    ],
+    "note": "The reading of MH-1301: the missing outcome for ages 14 and 15 is the defect of BIH-2154 and not recorded twice.",
+    "acts": [
+     "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1301-juvenile-law.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–252"
+    ],
+    "note": "Čl. 251 and 252 read again here beside the list of reading_leads.py; čl. 4 settles a change of the law after the act. One rule for each.",
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2345-state-criminal-code.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–421"
+    ],
+    "note": "Čl. 419–421 read again here beside the same list; čl. 5 settles a change of the law. One rule for each final sentence and for the old code.",
+    "acts": [
+     "fbih/krivicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1305-criminal-law-general-part.md",
+     "documentation/leads/mh-1306-listed-convictions.md",
+     "documentation/leads/mh-1311-criminal-code-149-224.md",
+     "documentation/leads/mh-1312-criminal-law-health-economy-property.md",
+     "documentation/leads/mh-1313-criminal-code-303-398.md",
+     "documentation/leads/mh-1594-loss-after-conviction.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–202"
+    ],
+    "note": "Čl. 192–202 read again here beside the same list: one rule each for running measures, sentences, limitation, proceedings and deadlines.",
+    "acts": [
+     "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1301-juvenile-law.md",
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No quotas or shares of one whole. The category screen gives no composition leads.",
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine",
+     "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+     "rs/krivicni-zakonik-republike-srpske",
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2838-finite-cases-criminal-codes.md"
+    ]
+   }
+  ]
+ }
+}

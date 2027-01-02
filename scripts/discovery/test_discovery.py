@@ -1100,6 +1100,16 @@ class Answers(unittest.TestCase):
         ("brcko-kz-dijete", "čl. 200 st. 1", "čl. 207d st. 3"): "MH-2347: a child under 15 cannot validly consent and čl. 207d asks for no refusal, so čl. 207d is the special rule by age",
         ("brcko-zzo-33", "čl. 33 st. 1 clause 1", "čl. 48 st. 1"): "MH-3115: čl. 48 st. 1 is the special rule for its grounds and starts \"od prvog dana\", so it displaces the employer's first 30 days",
         ("brcko-zzz-153", "čl. 153 st. 3 tač. a", "čl. 153 st. 3 tač. c"): "MH-3115: the same overlap of the ten cases as BIH-4075, in its explanation, not one by one",
+        ("rs-kz-dijete", "čl. 172 st. 1", "čl. 193"): "MH-2838: čl. 172 st. 2 and 3 displace st. 1 for a blood relative; recorded against them as BIH-3527",
+        ("rs-kz-dijete", "čl. 165 st. 1", "čl. 172 st. 1"): "MH-2838: čl. 172 st. 3 has force against a child under 15 and is the narrower rule",
+        ("rs-kz-dijete", "čl. 165 st. 1", "čl. 193"): "MH-2838: force and the blood tie are two harms, each left out by the other article: two offences, each with its own range (čl. 56)",
+        ("rs-kz-dijete", "čl. 165 st. 2", "čl. 193"): "MH-2838: force and the blood tie are two harms, each left out by the other article: two offences, each with its own range (čl. 56)",
+        ("rs-kz-dijete", "čl. 165 st. 1", "čl. 172 st. 2"): "MH-2838: čl. 172 st. 3 has force against a child under 15 and is the narrower rule",
+        ("rs-kz-sloboda", "čl. 143 st. 3", "čl. 143 st. 4"): "MH-2838: the death of the victim is the graver result and st. 4 is written over st. 1, 2 and 3",
+        ("rs-kz-sloboda", "čl. 142 st. 1", "čl. 143 st. 3"): "MH-2838: čl. 142 st. 3 has the kidnapping of over fifteen days and is the narrower rule",
+        ("rs-kz-sloboda", "čl. 142 st. 1", "čl. 143 st. 4"): "MH-2838: čl. 142 st. 4 has the kidnapping that ends in death and is the narrower rule",
+        ("rs-kz-sloboda", "čl. 142 st. 4", "čl. 143 st. 3"): "MH-2838: čl. 142 st. 4 is written over its st. 3 (over fifteen days) and adds the purpose and the death",
+        ("state-kz-147", "čl. 147 st. 2", "čl. 147 st. 3"): "MH-2838: the death of the victim is the graver result and takes the case from the length of the detention",
         ("brcko-zzz-153", "čl. 153 st. 3 tač. b", "čl. 153 st. 3 tač. c"): "MH-3115: the same overlap of the ten cases as BIH-4075, in its explanation, not one by one",
     }
 

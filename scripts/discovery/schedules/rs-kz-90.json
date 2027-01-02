@@ -1,0 +1,156 @@
+{
+ "act_dir": "rs/krivicni-zakonik-republike-srpske",
+ "act": "Krivični zakonik Republike Srpske",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+ "version": "64/17 with every amending act to 78/26 and the court decisions applied here (no official consolidated text)",
+ "id": "rs-kz-90",
+ "module": "RsKz90",
+ "title": "RS Krivični zakonik čl. 90 st. 2 tač. 3–6 and čl. 91 st. 1: deleting a conviction from the criminal records, by the sentence",
+ "situation": {
+  "name": "Conviction",
+  "doc": "A conviction to imprisonment, by its length in whole years."
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "izrečena kazna zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 91 st. 1",
+    "quote": "preko deset godina"
+   }
+  }
+ ],
+ "features": [],
+ "outcome": {
+  "kind": "enum",
+  "type": "Deletion",
+  "doc": "when and by whom the conviction is deleted",
+  "values": [
+   {
+    "ctor": "i3",
+    "label": "proteknu tri godine"
+   },
+   {
+    "ctor": "i4",
+    "label": "protekne pet godina"
+   },
+   {
+    "ctor": "i5",
+    "label": "protekne deset godina"
+   },
+   {
+    "ctor": "i6",
+    "label": "protekne petnaest godina"
+   },
+   {
+    "ctor": "court",
+    "label": "proteklo dvadeset godina"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every conviction to imprisonment for a term",
+  "evidence": {
+   "article": "čl. 90 st. 4",
+   "quote": "Osuda će se smatrati brisanom u momentu kada su ispunjeni uslovi propisani ovim članom"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 90 st. 2 tač. 3",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-90-2-t3",
+   "when": [
+    [
+     "le",
+     "length",
+     1
+    ]
+   ],
+   "given": [],
+   "out": "i3",
+   "evidence": "osuda na novčanu kaznu, kaznu oduzimanja vozačke dozvole ili kaznu zatvora do jedne godine brišu se iz kaznene evidencije kad proteknu tri godine od dana izvršene, izdržane, oproštene ili zastarjele kazne – pod uslovom da osuđeni za to vrijeme ne učini novo krivično djelo"
+  },
+  {
+   "cite": "čl. 90 st. 2 tač. 4",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-90-2-t4",
+   "when": [
+    [
+     "gt",
+     "length",
+     1
+    ],
+    [
+     "le",
+     "length",
+     3
+    ]
+   ],
+   "given": [],
+   "out": "i4",
+   "evidence": "osude na kaznu zatvora preko jedne do tri godine brišu se iz kaznene evidencije kad protekne pet godina od dana izvršene, izdržane, oproštene ili zastarjele kazne – pod uslovom da osuđeni za to vrijeme ne učini novo krivično djelo"
+  },
+  {
+   "cite": "čl. 90 st. 2 tač. 5",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-90-2-t5",
+   "when": [
+    [
+     "gt",
+     "length",
+     3
+    ],
+    [
+     "le",
+     "length",
+     5
+    ]
+   ],
+   "given": [],
+   "out": "i5",
+   "evidence": "osude na kaznu zatvora preko tri do pet godina brišu se iz kaznene evidencije kad protekne deset godina od dana izvršene, izdržane, oproštene ili zastarjele kazne – pod uslovom da osuđeni za to vrijeme ne učini novo krivično djelo"
+  },
+  {
+   "cite": "čl. 90 st. 2 tač. 6",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-90-2-t6",
+   "when": [
+    [
+     "gt",
+     "length",
+     5
+    ],
+    [
+     "le",
+     "length",
+     10
+    ]
+   ],
+   "given": [],
+   "out": "i6",
+   "evidence": "osuda na kaznu zatvora preko pet do deset godina briše se iz kaznene evidencije kad protekne petnaest godina od dana izdržane, oproštene ili zastarjele kazne – pod uslovom da osuđeni za to vrijeme ne izvrši novo krivično djelo."
+  },
+  {
+   "cite": "čl. 91 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-91-1",
+   "when": [
+    [
+     "gt",
+     "length",
+     10
+    ]
+   ],
+   "given": [],
+   "out": "court",
+   "evidence": "Sud može, na molbu osuđenog, odrediti da se iz kaznene evidencije briše osuda na kaznu zatvora preko deset godina, ako je proteklo dvadeset godina od dana izdržane, oproštene ili zastarjele kazne, a u tom vremenu osuđeni nije izvršio novo krivično djelo."
+  }
+ ],
+ "readings": [
+  "No new offence in the period is assumed in every item.",
+  "Life imprisonment is no length of this grid; čl. 91 says only 'preko deset godina'."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

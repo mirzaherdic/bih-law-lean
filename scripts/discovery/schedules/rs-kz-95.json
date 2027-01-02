@@ -1,0 +1,178 @@
+{
+ "act_dir": "rs/krivicni-zakonik-republike-srpske",
+ "act": "Krivični zakonik Republike Srpske",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+ "version": "64/17 with every amending act to 78/26 and the court decisions applied here (no official consolidated text)",
+ "id": "rs-kz-95",
+ "module": "RsKz95",
+ "title": "RS Krivični zakonik čl. 95: limitation of criminal prosecution, by the imprisonment that can be imposed",
+ "situation": {
+  "name": "Prescribed",
+  "doc": "every offence with imprisonment prescribed, by the heaviest prescribed length in whole years"
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "najteža propisana kazna zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 95 st. 1",
+    "quote": "preko dvadeset godina"
+   }
+  }
+ ],
+ "features": [],
+ "outcome": {
+  "kind": "enum",
+  "type": "Limitation",
+  "doc": "the years after which prosecution may not be taken up",
+  "values": [
+   {
+    "ctor": "y40",
+    "label": "četrdeset godina"
+   },
+   {
+    "ctor": "y30",
+    "label": "trideset godina"
+   },
+   {
+    "ctor": "y25",
+    "label": "dvadeset pet godina"
+   },
+   {
+    "ctor": "y20",
+    "label": "dvadeset godina"
+   },
+   {
+    "ctor": "y15",
+    "label": "petnaest godina"
+   },
+   {
+    "ctor": "y10",
+    "label": "deset godina"
+   },
+   {
+    "ctor": "y5",
+    "label": "pet godina"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every offence with imprisonment prescribed, by the heaviest prescribed length in whole years",
+  "evidence": {
+   "article": "čl. 95 st. 1",
+   "quote": "Krivično gonjenje se ne može preduzeti kad protekne:"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 95 st. 1 tač. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-95-1-t1",
+   "when": [
+    [
+     "gt",
+     "length",
+     20
+    ]
+   ],
+   "given": [],
+   "out": "y40",
+   "evidence": "četrdeset godina od izvršenja krivičnog djela za koje se po zakonu može izreći kazna preko dvadeset godina"
+  },
+  {
+   "cite": "čl. 95 st. 1 tač. 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-95-1-t2",
+   "when": [
+    [
+     "gt",
+     "length",
+     15
+    ]
+   ],
+   "given": [],
+   "out": "y30",
+   "evidence": "trideset godina od izvršenja krivičnog djela za koje se po zakonu može izreći kazna zatvora preko petnaest godina"
+  },
+  {
+   "cite": "čl. 95 st. 1 tač. 3",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-95-1-t3",
+   "when": [
+    [
+     "gt",
+     "length",
+     10
+    ]
+   ],
+   "given": [],
+   "out": "y25",
+   "evidence": "dvadeset pet godina od izvršenja krivičnog djela za koje se po zakonu može izreći kazna zatvora preko deset godina"
+  },
+  {
+   "cite": "čl. 95 st. 1 tač. 4",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-95-1-t4",
+   "when": [
+    [
+     "gt",
+     "length",
+     5
+    ]
+   ],
+   "given": [],
+   "out": "y20",
+   "evidence": "dvadeset godina od izvršenja krivičnog djela za koje se po zakonu može izreći kazna zatvora preko pet godina"
+  },
+  {
+   "cite": "čl. 95 st. 1 tač. 5",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-95-1-t5",
+   "when": [
+    [
+     "gt",
+     "length",
+     3
+    ]
+   ],
+   "given": [],
+   "out": "y15",
+   "evidence": "petnaest godina od izvršenja krivičnog djela za koje se po zakonu može izreći kazna zatvora preko tri godine"
+  },
+  {
+   "cite": "čl. 95 st. 1 tač. 6",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-95-1-t6",
+   "when": [
+    [
+     "gt",
+     "length",
+     1
+    ]
+   ],
+   "given": [],
+   "out": "y10",
+   "evidence": "deset godina od izvršenja krivičnog djela za koje se po zakonu može izreći kazna zatvora preko jedne godine"
+  },
+  {
+   "cite": "čl. 95 st. 1 tač. 7",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-95-1-t7",
+   "when": [
+    [
+     "le",
+     "length",
+     1
+    ]
+   ],
+   "given": [],
+   "out": "y5",
+   "evidence": "pet godina od izvršenja krivičnog djela za koje se po zakonu može izreći kazna zatvora do jedne godine ili novčana kazna."
+  }
+ ],
+ "readings": [
+  "The items say 'preko …' and name no upper end; read as printed each higher item lies inside the lower ones. That each length has the period of the highest item it passes is the evident reading (nested steps of one list): a raw collision of two steps is not a lead.",
+  "Long-term or life imprisonment and a fine are not lengths of this grid: they have items of their own or are named beside the lowest step.",
+  "With several penalties the heaviest counts (st. 2)."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

@@ -1,0 +1,259 @@
+{
+ "act_dir": "state/krivicni-zakon-bosne-i-hercegovine",
+ "act": "Krivični zakon Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+ "version": "37/03 with every amending act to 47/23 applied here (no official consolidated text)",
+ "id": "state-kz-220",
+ "module": "StateKz220",
+ "title": "State Krivični zakon čl. 220, 221 and 222: penalty bands of offences in office, by the gain",
+ "situation": {
+  "name": "Offence",
+  "doc": "One offence of these articles, by the amount its paragraphs name."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "iznos koristi, štete, vrijednosti ili obaveze",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 220 st. 2",
+    "quote": "imovinska korist u iznosu koji prelazi 10.000 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "offence",
+   "kind": "enum",
+   "type": "Kind",
+   "name": "krivično djelo (član)",
+   "evidence": {
+    "article": "čl. 220 st. 1",
+    "quote": "svog službenog položaja"
+   },
+   "values": [
+    {
+     "ctor": "polozaj",
+     "name": "čl. 220",
+     "label": "svog službenog položaja",
+     "evidence": {
+      "article": "čl. 220 st. 1",
+      "quote": "svog službenog položaja"
+     }
+    },
+    {
+     "ctor": "pronevjera",
+     "name": "čl. 221",
+     "label": "prisvoji novac, vrijednosne papire",
+     "evidence": {
+      "article": "čl. 221 st. 1",
+      "quote": "prisvoji novac, vrijednosne papire"
+     }
+    },
+    {
+     "ctor": "prevara",
+     "name": "čl. 222",
+     "label": "podnošenjem lažnih obračuna",
+     "evidence": {
+      "article": "čl. 222 st. 1",
+      "quote": "podnošenjem lažnih obračuna"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the penalty band",
+  "values": [
+   {
+    "ctor": "m6to5",
+    "label": "kaznom zatvora od šest mjeseci do pet godina"
+   },
+   {
+    "ctor": "y1to10",
+    "label": "kaznom zatvora od jedne do deset godina"
+   },
+   {
+    "ctor": "min3",
+    "label": "kaznom zatvora najmanje tri godine"
+   }
+  ]
+ },
+ "domain": null,
+ "no_domain_why": "The schedule compares the paragraphs of single offences, each article only with itself; acts below the first amount fall under the basic paragraph or under no offence of the article.",
+ "rules": [
+  {
+   "cite": "čl. 220 st. 1",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-220-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "polozaj",
+     "svog službenog položaja"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Službena ili odgovorna osoba u institucijama Bosne i Hercegovine, koja iskorištavanjem svog službenog položaja ili ovlaštenja, prekoračivši granice svog službenog ovlaštenja ili ne izvršivši svoje službene dužnosti, pribavi sebi ili drugom kakvu korist, drugom nanese kakvu štetu ili teže povrijedi prava drugog, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 220 st. 2",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-220-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "polozaj",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 220 st. 3",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-220-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "polozaj",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "min3",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi 50.000 KM, učinilac će se kazniti kaznom zatvora najmanje tri godine."
+  },
+  {
+   "cite": "čl. 221 st. 1",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-221-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "pronevjera",
+     "prisvoji novac, vrijednosne papire"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Ko s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist prisvoji novac, vrijednosne papire ili druge pokretne stvari koje su mu povjerene u službi ili uopće na položaju u institucijama Bosne i Hercegovine, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 221 st. 2",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-221-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "pronevjera",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 221 st. 3",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-221-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "pronevjera",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "min3",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi 50.000 KM, učinilac će se kazniti kaznom zatvora najmanje tri godine."
+  },
+  {
+   "cite": "čl. 222 st. 1",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-222-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "prevara",
+     "podnošenjem lažnih obračuna"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Službena ili odgovorna osoba u institucijama Bosne i Hercegovine koja s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist, podnošenjem lažnih obračuna ili na drugi način dovede u zabludu ovlaštenu osobu da izvrši nezakonitu isplatu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 222 st. 2",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-222-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "prevara",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 222 st. 3",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-222-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "prevara",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "min3",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi 50.000 KM, učinilac će se kazniti kaznom zatvora najmanje tri godine."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed, without a fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

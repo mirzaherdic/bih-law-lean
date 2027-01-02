@@ -1,0 +1,142 @@
+{
+ "act_dir": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+ "version": "19/20 (consolidated by the Assembly's Legislative Commission) with 3/24 and 14/24 applied here",
+ "id": "brcko-kz-15",
+ "module": "BrckoKz15",
+ "title": "Brčko Krivični zakon čl. 15: limitation of criminal prosecution, by the prescribed imprisonment",
+ "situation": {
+  "name": "Prescribed",
+  "doc": "every offence with imprisonment prescribed, by the heaviest prescribed length in whole years"
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "najteža propisana kazna zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 15 st. 1",
+    "quote": "preko deset godina"
+   }
+  }
+ ],
+ "features": [],
+ "outcome": {
+  "kind": "enum",
+  "type": "Limitation",
+  "doc": "the years after which prosecution may not be taken up",
+  "values": [
+   {
+    "ctor": "y20",
+    "label": "dvadeset godina"
+   },
+   {
+    "ctor": "y15",
+    "label": "petnaest godina"
+   },
+   {
+    "ctor": "y10",
+    "label": "deset godina"
+   },
+   {
+    "ctor": "y5",
+    "label": "pet godina"
+   },
+   {
+    "ctor": "y3",
+    "label": "tri godine"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every offence with imprisonment prescribed, by the heaviest prescribed length in whole years",
+  "evidence": {
+   "article": "čl. 15 st. 1",
+   "quote": "Ako u ovom zakonu nije drukčije propisano, krivični se progon ne može preduzeti kad od učinjenja krivičnog djela protekne:"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 15 st. 1 tač. b",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-15-1-tb",
+   "when": [
+    [
+     "gt",
+     "length",
+     10
+    ]
+   ],
+   "given": [],
+   "out": "y20",
+   "evidence": "dvadeset godina za krivično djelo s propisanom kaznom zatvora preko deset godina"
+  },
+  {
+   "cite": "čl. 15 st. 1 tač. c",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-15-1-tc",
+   "when": [
+    [
+     "gt",
+     "length",
+     5
+    ]
+   ],
+   "given": [],
+   "out": "y15",
+   "evidence": "petnaest godina za krivično djelo s propisanom kaznom zatvora preko pet godina"
+  },
+  {
+   "cite": "čl. 15 st. 1 tač. d",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-15-1-td",
+   "when": [
+    [
+     "gt",
+     "length",
+     3
+    ]
+   ],
+   "given": [],
+   "out": "y10",
+   "evidence": "deset godina za krivično djelo s propisanom kaznom zatvora preko tri godine"
+  },
+  {
+   "cite": "čl. 15 st. 1 tač. e",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-15-1-te",
+   "when": [
+    [
+     "gt",
+     "length",
+     1
+    ]
+   ],
+   "given": [],
+   "out": "y5",
+   "evidence": "pet godina za krivično djelo s propisanom kaznom zatvora preko jedne godine"
+  },
+  {
+   "cite": "čl. 15 st. 1 tač. f",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-15-1-tf",
+   "when": [
+    [
+     "le",
+     "length",
+     1
+    ]
+   ],
+   "given": [],
+   "out": "y3",
+   "evidence": "tri godine za krivično djelo s propisanom kaznom zatvora do jedne godine ili novčanom kaznom."
+  }
+ ],
+ "readings": [
+  "The items say 'preko …' and name no upper end; read as printed each higher item lies inside the lower ones. That each length has the period of the highest item it passes is the evident reading (nested steps of one list): a raw collision of two steps is not a lead.",
+  "Long-term or life imprisonment and a fine are not lengths of this grid: they have items of their own or are named beside the lowest step.",
+  "With several penalties the heaviest counts (st. 2)."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

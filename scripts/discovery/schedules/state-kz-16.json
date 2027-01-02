@@ -1,0 +1,141 @@
+{
+ "act_dir": "state/krivicni-zakon-bosne-i-hercegovine",
+ "act": "Krivični zakon Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+ "version": "37/03 with every amending act to 47/23 applied here (no official consolidated text)",
+ "id": "state-kz-16",
+ "module": "StateKz16",
+ "title": "State Krivični zakon čl. 16: limitation of the execution of a penalty, by the imprisonment imposed",
+ "situation": {
+  "name": "Imposed",
+  "doc": "every sentence of imprisonment imposed, by its length in whole years"
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "izrečena kazna zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 16",
+    "quote": "preko deset godina"
+   }
+  }
+ ],
+ "features": [],
+ "outcome": {
+  "kind": "enum",
+  "type": "Limitation",
+  "doc": "the years after which the penalty is no longer carried out",
+  "values": [
+   {
+    "ctor": "y20",
+    "label": "dvadeset godina"
+   },
+   {
+    "ctor": "y15",
+    "label": "petnaest godina"
+   },
+   {
+    "ctor": "y10",
+    "label": "deset godina"
+   },
+   {
+    "ctor": "y5",
+    "label": "pet godina"
+   },
+   {
+    "ctor": "y3",
+    "label": "tri godine"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every sentence of imprisonment imposed, by its length in whole years",
+  "evidence": {
+   "article": "čl. 16",
+   "quote": "Ako u ovom zakonu nije drukčije propisano, izrečena kazna neće se izvršiti kad od dana pravosnažnosti presude kojom je kazna izrečena protekne:"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 16 tač. b",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-16-tb",
+   "when": [
+    [
+     "gt",
+     "length",
+     10
+    ]
+   ],
+   "given": [],
+   "out": "y20",
+   "evidence": "dvadeset godina ako je izrečena kazna zatvora preko deset godina"
+  },
+  {
+   "cite": "čl. 16 tač. c",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-16-tc",
+   "when": [
+    [
+     "gt",
+     "length",
+     5
+    ]
+   ],
+   "given": [],
+   "out": "y15",
+   "evidence": "petnaest godina ako je izrečena kazna zatvora preko pet godina"
+  },
+  {
+   "cite": "čl. 16 tač. d",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-16-td",
+   "when": [
+    [
+     "gt",
+     "length",
+     3
+    ]
+   ],
+   "given": [],
+   "out": "y10",
+   "evidence": "deset godina ako je izrečena kazna zatvora preko tri godine"
+  },
+  {
+   "cite": "čl. 16 tač. e",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-16-te",
+   "when": [
+    [
+     "gt",
+     "length",
+     1
+    ]
+   ],
+   "given": [],
+   "out": "y5",
+   "evidence": "pet godina ako je izrečena kazna zatvora preko jedne godine"
+  },
+  {
+   "cite": "čl. 16 tač. f",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-16-tf",
+   "when": [
+    [
+     "le",
+     "length",
+     1
+    ]
+   ],
+   "given": [],
+   "out": "y3",
+   "evidence": "tri godine ako je izrečena kazna zatvora do jedne godine ili novčana kazna."
+  }
+ ],
+ "readings": [
+  "The items say 'preko …' and name no upper end; read as printed each higher item lies inside the lower ones. That each length has the period of the highest item it passes is the evident reading (nested steps of one list): a raw collision of two steps is not a lead.",
+  "Long-term or life imprisonment and a fine are not lengths of this grid: they have items of their own or are named beside the lowest step."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

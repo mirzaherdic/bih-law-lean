@@ -1,0 +1,86 @@
+{
+ "act_dir": "rs/krivicni-zakonik-republike-srpske",
+ "act": "Krivični zakonik Republike Srpske",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+ "version": "64/17 with every amending act to 78/26 and the court decisions applied here (no official consolidated text)",
+ "id": "rs-kz-48",
+ "module": "RsKz48",
+ "title": "RS Krivični zakonik čl. 48 st. 1 and 2: revoking conditional release, by the new sentence",
+ "situation": {
+  "name": "NewSentence",
+  "doc": "every sentence of imprisonment for an offence committed during conditional release, by its length in whole years"
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "kazna zatvora za novo djelo",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 48 st. 1",
+    "quote": "preko jedne godine"
+   }
+  }
+ ],
+ "features": [],
+ "outcome": {
+  "kind": "enum",
+  "type": "Revocation",
+  "doc": "whether the court must revoke",
+  "values": [
+   {
+    "ctor": "must",
+    "label": "Sud će opozvati uslovni otpust"
+   },
+   {
+    "ctor": "decides",
+    "label": "Sud može opozvati uslovni otpust"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every sentence of imprisonment for an offence committed during conditional release, by its length in whole years",
+  "evidence": {
+   "article": "čl. 48 st. 1",
+   "quote": "Sud će opozvati uslovni otpust"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 48 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-48-1",
+   "when": [
+    [
+     "gt",
+     "length",
+     1
+    ]
+   ],
+   "given": [],
+   "out": "must",
+   "evidence": "Sud će opozvati uslovni otpust ako osuđeni dok je na uslovnom otpustu učini jedno ili više krivičnih djela za koje je izrečena kazna zatvora preko jedne godine."
+  },
+  {
+   "cite": "čl. 48 st. 2 sentence 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-48-2",
+   "when": [
+    [
+     "le",
+     "length",
+     1
+    ]
+   ],
+   "given": [],
+   "out": "decides",
+   "evidence": "Sud može opozvati uslovni otpust ako uslovno otpušteni učini jedno ili više krivičnih djela za koje je izrečena kazna zatvora do jedne godine."
+  }
+ ],
+ "readings": [
+  "The two paragraphs split the sentences at one length; a fine falls under the second by its own words."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

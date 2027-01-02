@@ -1,0 +1,110 @@
+{
+ "act_dir": "state/krivicni-zakon-bosne-i-hercegovine",
+ "act": "Krivični zakon Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+ "version": "37/03 with every amending act to 47/23 applied here (no official consolidated text)",
+ "id": "state-kz-147",
+ "module": "StateKz147",
+ "title": "State Krivični zakon čl. 147: imprisonment for unlawful deprivation of liberty, by length and outcome",
+ "situation": {
+  "name": "Deprivation",
+  "doc": "An unlawful deprivation of liberty by an official or responsible person of a state institution, by its length in days and whether the victim died of it."
+ },
+ "measures": [
+  {
+   "field": "days",
+   "name": "trajanje lišenja slobode",
+   "unit": "dan",
+   "evidence": {
+    "article": "čl. 147 st. 2",
+    "quote": "trajalo duže od trideset dana"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "death",
+   "kind": "bool",
+   "name": "smrt osobe",
+   "evidence": {
+    "article": "čl. 147 st. 3",
+    "quote": "izgubila život"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the range of imprisonment laid down",
+  "values": [
+   {
+    "ctor": "upto3",
+    "label": "kaznom zatvora do tri godine"
+   },
+   {
+    "ctor": "y2to8",
+    "label": "kaznom zatvora od dvije do osam godina"
+   },
+   {
+    "ctor": "min5",
+    "label": "kaznom zatvora najmanje pet godina"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every unlawful deprivation of liberty by such a person",
+  "evidence": {
+   "article": "čl. 147 st. 1",
+   "quote": "drugog protupravno zatvori, drži zatvorenog ili mu na drugi način oduzme slobodu kretanja"
+  }
+ },
+ "no_domain_why": null,
+ "rules": [
+  {
+   "cite": "čl. 147 st. 1",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-147-1",
+   "when": [],
+   "given": [],
+   "out": "upto3",
+   "evidence": "Službena ili odgovorna osoba u institucijama Bosne i Hercegovine koja drugog protupravno zatvori, drži zatvorenog ili mu na drugi način oduzme slobodu kretanja, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+  },
+  {
+   "cite": "čl. 147 st. 2",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-147-2",
+   "when": [
+    [
+     "gt",
+     "days",
+     30
+    ]
+   ],
+   "given": [],
+   "out": "y2to8",
+   "evidence": "Ako je protupravno lišenje slobode trajalo duže od trideset dana ili je učinjeno na svirep način ili je osobi koja je protupravno lišena slobode usljed toga teško narušeno zdravlje ili su nastupile druge teške posljedice, učinilac će se kazniti kaznom zatvora od dvije do osam godina."
+  },
+  {
+   "cite": "čl. 147 st. 3",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-147-3",
+   "when": [],
+   "given": [
+    [
+     "death",
+     true,
+     "izgubila život"
+    ]
+   ],
+   "out": "min5",
+   "evidence": "Ako je osoba koja je protupravno lišena slobode usljed toga izgubila život, učinilac će se kazniti kaznom zatvora najmanje pet godina."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed, without a fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "St. 2 and st. 3 are the aggravated forms of st. 1; the graver result (st. 3) takes the case from st. 2."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

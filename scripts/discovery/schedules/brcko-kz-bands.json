@@ -1,0 +1,515 @@
+{
+ "act_dir": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+ "version": "19/20 (consolidated by the Assembly's Legislative Commission) with 3/24 and 14/24 applied here",
+ "id": "brcko-kz-bands",
+ "module": "BrckoKzBands",
+ "title": "Brčko Krivični zakon čl. 242, 244, 249, 251, 263 and 267: penalty bands by the gain, damage or tax evaded",
+ "situation": {
+  "name": "Offence",
+  "doc": "One offence of these articles, by the amount its paragraphs name."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "iznos koristi, štete, vrijednosti ili obaveze",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 244 st. 2",
+    "quote": "imovinska korist ili prouzrokovana šteta koja prelazi 10.000 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "offence",
+   "kind": "enum",
+   "type": "Kind",
+   "name": "krivično djelo (član)",
+   "evidence": {
+    "article": "čl. 242 st. 1",
+    "quote": "u postupku privatizacije"
+   },
+   "values": [
+    {
+     "ctor": "privatizacija",
+     "name": "čl. 242",
+     "label": "u postupku privatizacije",
+     "evidence": {
+      "article": "čl. 242 st. 1",
+      "quote": "u postupku privatizacije"
+     }
+    },
+    {
+     "ctor": "procjena",
+     "name": "čl. 244",
+     "label": "prilikom procjene imovine pravnog lica",
+     "evidence": {
+      "article": "čl. 244 st. 1",
+      "quote": "prilikom procjene imovine pravnog lica"
+     }
+    },
+    {
+     "ctor": "berza",
+     "name": "čl. 249",
+     "label": "poslovne podatke berze",
+     "evidence": {
+      "article": "čl. 249 st. 1",
+      "quote": "poslovne podatke berze"
+     }
+    },
+    {
+     "ctor": "kartica",
+     "name": "čl. 251",
+     "label": "lažnu kreditnu karticu",
+     "evidence": {
+      "article": "čl. 251 st. 1",
+      "quote": "lažnu kreditnu karticu"
+     }
+    },
+    {
+     "ctor": "banka",
+     "name": "čl. 263",
+     "label": "bavi bankarskom djelatnošću",
+     "evidence": {
+      "article": "čl. 263 st. 1",
+      "quote": "bavi bankarskom djelatnošću"
+     }
+    },
+    {
+     "ctor": "porez",
+     "name": "čl. 267",
+     "label": "izbjegne plaćanje davanja",
+     "evidence": {
+      "article": "čl. 267 st. 1",
+      "quote": "izbjegne plaćanje davanja"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the penalty band",
+  "values": [
+   {
+    "ctor": "upto5",
+    "label": "kaznom zatvora do pet godina"
+   },
+   {
+    "ctor": "y1to10",
+    "label": "kaznom zatvora od jedne do deset godina"
+   },
+   {
+    "ctor": "y1to12",
+    "label": "kaznom zatvora od jedne do dvanaest godina"
+   },
+   {
+    "ctor": "y1to5",
+    "label": "kaznom zatvora od jedne do pet godina"
+   },
+   {
+    "ctor": "y1to8",
+    "label": "kaznom zatvora od jedne do osam godina"
+   },
+   {
+    "ctor": "m3to5",
+    "label": "kaznom zatvora od tri mjeseca do pet godina"
+   },
+   {
+    "ctor": "y2to10",
+    "label": "kaznom zatvora od dvije do deset godina"
+   },
+   {
+    "ctor": "upto3",
+    "label": "kaznom zatvora do tri godine"
+   },
+   {
+    "ctor": "min5",
+    "label": "kaznom zatvora najmanje pet godina"
+   },
+   {
+    "ctor": "min3",
+    "label": "kaznom zatvora najmanje tri godine"
+   }
+  ]
+ },
+ "domain": null,
+ "no_domain_why": "The schedule compares the paragraphs of single offences, each article only with itself; acts below the first amount fall under the basic paragraph or under no offence of the article.",
+ "rules": [
+  {
+   "cite": "čl. 242 st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-242-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "privatizacija",
+     "u postupku privatizacije"
+    ]
+   ],
+   "out": "upto5",
+   "evidence": "Ko u postupku privatizacije, s ciljem da sebi ili drugom licu pribavi kakvu korist, drugome nanese kakvu štetu ili teže povrijedi prava drugoga, smanji kupoprodajnu cijenu ili omogući kupnju znatno ispod cijene pravnog lica u privatizaciji, dajući netačne podatke ili skrivajući podatke o imovini, prihodima, teretima, rashodima i drugim pravima ili činjenicama od uticaja na utvrđivanje stvarne cijene, kaznit će se kaznom zatvora do pet godina."
+  },
+  {
+   "cite": "čl. 242 st. 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-242-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     300000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "privatizacija",
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 300.000 KM, učinilac će se kazniti kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 242 st. 3",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-242-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     800000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "privatizacija",
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y1to12",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 800.000 KM, učinilac će se kazniti kaznom zatvora od jedne do dvanaest godina."
+  },
+  {
+   "cite": "čl. 244 st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-244-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "procjena",
+     "prilikom procjene imovine pravnog lica"
+    ]
+   ],
+   "out": "y1to5",
+   "evidence": "Ovlašteni procjenitelj koji prilikom procjene imovine pravnog lica zloupotrijebi svoju ovlast, pa time sebi ili drugome pribavi kakvu korist ili drugome nanese kakvu štetu, kaznit će se kaznom zatvora od jedne do pet godina."
+  },
+  {
+   "cite": "čl. 244 st. 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-244-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "procjena",
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do osam godina."
+  },
+  {
+   "cite": "čl. 244 st. 3",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-244-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "procjena",
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 50.000 KM, učinilac će se kazniti kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 249 st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-249-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "berza",
+     "poslovne podatke berze"
+    ]
+   ],
+   "out": "m3to5",
+   "evidence": "Ko poslovne podatke berze koji nisu pristupačni svim učesnicima berze priopšti nepozvanom licu, ili ko dođe do takvih podataka, pa njihovim korištenjem na berzi ostvari protivpravnu imovinsku korist, kaznit će se kaznom zatvora od tri mjeseca do pet godina."
+  },
+  {
+   "cite": "čl. 249 st. 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-249-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "berza",
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist koja prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do osam godina."
+  },
+  {
+   "cite": "čl. 249 st. 3",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-249-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "berza",
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist koja prelazi 50.000 KM, učinilac će se kazniti kaznom zatvora od dvije do deset godina."
+  },
+  {
+   "cite": "čl. 251 st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-251-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "kartica",
+     "lažnu kreditnu karticu"
+    ]
+   ],
+   "out": "upto3",
+   "evidence": "Ko s ciljem da je upotrijebi kao pravu izradi lažnu kreditnu karticu ili drugu karticu bezgotovinskog plaćanja, ili ko preinači takvu pravu karticu, ili ko takvu lažnu karticu upotrijebi kao pravu, kaznit će se kaznom zatvora do tri godine."
+  },
+  {
+   "cite": "čl. 251 st. 3",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-251-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "kartica",
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist koja prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do osam godina."
+  },
+  {
+   "cite": "čl. 251 st. 4",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-251-4",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "kartica",
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist koja prelazi 50.000 KM, učinilac će se kazniti kaznom zatvora od dvije do deset godina."
+  },
+  {
+   "cite": "čl. 263 st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-263-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "banka",
+     "bavi bankarskom djelatnošću"
+    ]
+   ],
+   "out": "m3to5",
+   "evidence": "Ko se bez odobrenja ili protivno uslovima pod kojima je odobrenje dato bavi bankarskom djelatnošću, kaznit će se kaznom zatvora od tri mjeseca do pet godina."
+  },
+  {
+   "cite": "čl. 263 st. 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-263-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "banka",
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist koja prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do osam godina."
+  },
+  {
+   "cite": "čl. 263 st. 3",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-263-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "banka",
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist koja prelazi 50.000 KM, učinilac će se kazniti kaznom zatvora od dvije do deset godina."
+  },
+  {
+   "cite": "čl. 263 st. 4",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-263-4",
+   "when": [
+    [
+     "gt",
+     "amount",
+     200000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "banka",
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "min5",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist koja prelazi 200.000 KM, učinilac će se kazniti kaznom zatvora najmanje pet godina."
+  },
+  {
+   "cite": "čl. 267 st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-267-1",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "porez",
+     "izbjegne plaćanje davanja"
+    ]
+   ],
+   "out": "upto3",
+   "evidence": "Ko za sebe ili drugoga izbjegne plaćanje davanja propisanih poreznim zakonodavstvom u Brčko distriktu ili doprinosa socijalnog osiguranja propisanih u Brčko distriktu, ne dajući zahtijevane podatke ili dajući lažne podatke o svom stečenom oporezivom prihodu ili o drugim činjenicama koje su od uticaja na utvrđivanje iznosa takvih obaveza, a iznos obaveze čije se plaćanje izbjegava prelazi 10.000 KM, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+  },
+  {
+   "cite": "čl. 267 st. 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-267-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "porez",
+     "krivično djelo iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ko učini krivično djelo iz stava 1 ovoga člana, a iznos obaveze čije se plaćanje izbjegava prelazi 50.000 KM, kaznit će se kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 267 st. 3",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-267-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     200000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "porez",
+     "krivično djelo iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "min3",
+   "evidence": "Ko učini krivično djelo iz stava 1 ovoga člana, a iznos obaveze čije se plaćanje izbjegava prelazi 200.000 KM, kaznit će se kaznom zatvora najmanje tri godine."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed, without a fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead."
+ ],
+ "outside": [
+  {
+   "article": "čl. 251 st. 2",
+   "quote": "pribavljena imovinska korist",
+   "status": "unsupported",
+   "why": "any gain, no amount; read by hand: wider than st. 3 and 4"
+  },
+  {
+   "article": "čl. 242 st. 4",
+   "quote": "Službeno ili odgovorno lice",
+   "status": "unsupported",
+   "why": "another perpetrator, no amount; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

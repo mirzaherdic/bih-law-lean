@@ -1,0 +1,167 @@
+{
+ "act_dir": "rs/krivicni-zakonik-republike-srpske",
+ "act": "Krivični zakonik Republike Srpske",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+ "version": "64/17 with every amending act to 78/26 and the court decisions applied here (no official consolidated text)",
+ "id": "rs-kz-sloboda",
+ "module": "RsKzSloboda",
+ "title": "RS Krivični zakonik čl. 142 and 143: imprisonment for kidnapping and unlawful deprivation of liberty, by length, purpose and outcome",
+ "situation": {
+  "name": "Deprivation",
+  "doc": "An unlawful deprivation of liberty of an adult by one private person, by its length in days, its purpose and whether the victim died of it."
+ },
+ "measures": [
+  {
+   "field": "days",
+   "name": "trajanje lišenja slobode",
+   "unit": "dan",
+   "evidence": {
+    "article": "čl. 143 st. 3",
+    "quote": "trajalo duže od petnaest dana"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "coerce",
+   "kind": "bool",
+   "name": "namjera iznude ili prinude",
+   "evidence": {
+    "article": "čl. 142 st. 1",
+    "quote": "u namjeri da od njega ili drugog lica iznudi novac"
+   }
+  },
+  {
+   "field": "death",
+   "kind": "bool",
+   "name": "smrt lica",
+   "evidence": {
+    "article": "čl. 143 st. 4",
+    "quote": "nastupila smrt lica"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the range of imprisonment laid down",
+  "values": [
+   {
+    "ctor": "y1to8",
+    "label": "kaznom zatvora od jedne do osam godina"
+   },
+   {
+    "ctor": "y2to15",
+    "label": "kaznom zatvora od dvije do petnaest godina"
+   },
+   {
+    "ctor": "upto1",
+    "label": "kaznom zatvora do jedne godine"
+   },
+   {
+    "ctor": "y1to5",
+    "label": "kaznom zatvora od jedne do pet godina"
+   },
+   {
+    "ctor": "y2to12",
+    "label": "kaznom zatvora od dvije do dvanaest godina"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every unlawful deprivation of liberty",
+  "evidence": {
+   "article": "čl. 143 st. 1",
+   "quote": "Ko drugog protivpravno zatvori, drži zatvorenog ili mu na drugi način protivpravno oduzme ili ograniči slobodu kretanja"
+  }
+ },
+ "no_domain_why": null,
+ "rules": [
+  {
+   "cite": "čl. 142 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-142-1",
+   "when": [],
+   "given": [
+    [
+     "coerce",
+     true,
+     "u namjeri da od njega ili drugog lica iznudi novac"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ko silom, prijetnjom, obmanom ili na drugi način odvede ili zadrži neko lice u namjeri da od njega ili drugog lica iznudi novac ili neku drugu imovinsku korist ili da njega ili koga drugog prinudi da nešto učini, ne učini ili trpi, kazniće se kaznom zatvora od jedne do osam godina."
+  },
+  {
+   "cite": "čl. 142 st. 4",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-142-4",
+   "when": [],
+   "given": [
+    [
+     "coerce",
+     true,
+     "djela iz st. 1, 2. i 3. ovog člana"
+    ],
+    [
+     "death",
+     true,
+     "nastupila smrt"
+    ]
+   ],
+   "out": "y2to15",
+   "evidence": "Ako je usljed djela iz st. 1, 2. i 3. ovog člana nastupila smrt otetog lica, učinilac će se kazniti kaznom zatvora od dvije do petnaest godina."
+  },
+  {
+   "cite": "čl. 143 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-143-1",
+   "when": [],
+   "given": [],
+   "out": "upto1",
+   "evidence": "Ko drugog protivpravno zatvori, drži zatvorenog ili mu na drugi način protivpravno oduzme ili ograniči slobodu kretanja, kazniće se novčanom kaznom ili kaznom zatvora do jedne godine."
+  },
+  {
+   "cite": "čl. 143 st. 3",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-143-3",
+   "when": [
+    [
+     "gt",
+     "days",
+     15
+    ]
+   ],
+   "given": [],
+   "out": "y1to5",
+   "evidence": "Ako je protivpravno lišenje slobode iz st. 1. i 2. ovog člana učinjeno prema djetetu, ili je trajalo duže od petnaest dana, ili je izvršeno na svirep način, ili je licu koje je protivpravno lišeno slobode usljed toga teško narušeno zdravlje ili su nastupile druge teške posljedice, učinilac će se kazniti kaznom zatvora od jedne do pet godina."
+  },
+  {
+   "cite": "čl. 143 st. 4",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-143-4",
+   "when": [],
+   "given": [
+    [
+     "death",
+     true,
+     "nastupila smrt"
+    ]
+   ],
+   "out": "y2to12",
+   "evidence": "Ako je usljed djela iz st. 1, 2. i 3. ovog člana nastupila smrt lica koje je bilo protivpravno lišeno slobode, učinilac će se kazniti kaznom zatvora od dvije do dvanaest godina."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed, without a fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "Kidnapping (čl. 142) adds the purpose of extortion or coercion to the deprivation of liberty of čl. 143."
+ ],
+ "outside": [
+  {
+   "article": "čl. 142 st. 3",
+   "quote": "zadržano duže od petnaest dana",
+   "status": "unsupported",
+   "why": "its range is printed in st. 2 only (one to ten years); read by hand beside čl. 143 st. 3"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

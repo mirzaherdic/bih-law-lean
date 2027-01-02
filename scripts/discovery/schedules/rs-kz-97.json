@@ -1,0 +1,177 @@
+{
+ "act_dir": "rs/krivicni-zakonik-republike-srpske",
+ "act": "Krivični zakonik Republike Srpske",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+ "version": "64/17 with every amending act to 78/26 and the court decisions applied here (no official consolidated text)",
+ "id": "rs-kz-97",
+ "module": "RsKz97",
+ "title": "RS Krivični zakonik čl. 97: limitation of the execution of a penalty, by the imprisonment imposed",
+ "situation": {
+  "name": "Imposed",
+  "doc": "every sentence of imprisonment imposed, by its length in whole years"
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "izrečena kazna zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 97",
+    "quote": "preko dvadeset godina"
+   }
+  }
+ ],
+ "features": [],
+ "outcome": {
+  "kind": "enum",
+  "type": "Limitation",
+  "doc": "the years after which the penalty is no longer carried out",
+  "values": [
+   {
+    "ctor": "y40",
+    "label": "četrdeset godina"
+   },
+   {
+    "ctor": "y30",
+    "label": "trideset godina"
+   },
+   {
+    "ctor": "y25",
+    "label": "dvadeset pet godina"
+   },
+   {
+    "ctor": "y20",
+    "label": "dvadeset godina"
+   },
+   {
+    "ctor": "y15",
+    "label": "petnaest godina"
+   },
+   {
+    "ctor": "y10",
+    "label": "deset godina"
+   },
+   {
+    "ctor": "y5",
+    "label": "pet godina"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every sentence of imprisonment imposed, by its length in whole years",
+  "evidence": {
+   "article": "čl. 97",
+   "quote": "Izrečena kazna ne može se izvršiti kad protekne:"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 97 tač. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-97-t1",
+   "when": [
+    [
+     "gt",
+     "length",
+     20
+    ]
+   ],
+   "given": [],
+   "out": "y40",
+   "evidence": "četrdeset godina ako je izrečena kazna zatvora preko dvadeset godina"
+  },
+  {
+   "cite": "čl. 97 tač. 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-97-t2",
+   "when": [
+    [
+     "gt",
+     "length",
+     15
+    ]
+   ],
+   "given": [],
+   "out": "y30",
+   "evidence": "trideset godina ako je izrečena kazna zatvora preko petnaest godina"
+  },
+  {
+   "cite": "čl. 97 tač. 3",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-97-t3",
+   "when": [
+    [
+     "gt",
+     "length",
+     10
+    ]
+   ],
+   "given": [],
+   "out": "y25",
+   "evidence": "dvadeset pet godina ako je izrečena kazna zatvora preko deset godina"
+  },
+  {
+   "cite": "čl. 97 tač. 4",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-97-t4",
+   "when": [
+    [
+     "gt",
+     "length",
+     5
+    ]
+   ],
+   "given": [],
+   "out": "y20",
+   "evidence": "dvadeset godina ako je izrečena kazna zatvora preko pet godina"
+  },
+  {
+   "cite": "čl. 97 tač. 5",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-97-t5",
+   "when": [
+    [
+     "gt",
+     "length",
+     3
+    ]
+   ],
+   "given": [],
+   "out": "y15",
+   "evidence": "petnaest godina ako je izrečena kazna zatvora preko tri godine"
+  },
+  {
+   "cite": "čl. 97 tač. 6",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-97-t6",
+   "when": [
+    [
+     "gt",
+     "length",
+     1
+    ]
+   ],
+   "given": [],
+   "out": "y10",
+   "evidence": "deset godina ako je izrečena kazna zatvora preko jedne godine"
+  },
+  {
+   "cite": "čl. 97 tač. 7",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-97-t7",
+   "when": [
+    [
+     "le",
+     "length",
+     1
+    ]
+   ],
+   "given": [],
+   "out": "y5",
+   "evidence": "pet godina ako je izrečena kazna zatvora do jedne godine ili novčana kazna"
+  }
+ ],
+ "readings": [
+  "The items say 'preko …' and name no upper end; read as printed each higher item lies inside the lower ones. That each length has the period of the highest item it passes is the evident reading (nested steps of one list): a raw collision of two steps is not a lead.",
+  "Long-term or life imprisonment and a fine are not lengths of this grid: they have items of their own or are named beside the lowest step."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

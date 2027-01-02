@@ -1,0 +1,142 @@
+{
+ "act_dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+ "act": "Krivični zakon Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+ "version": "36/03 with every amending act to 58/25 applied here (no official consolidated text)",
+ "id": "fbih-kz-15",
+ "module": "FbihKz15",
+ "title": "FBiH Krivični zakon čl. 15: limitation of criminal prosecution, by the prescribed imprisonment",
+ "situation": {
+  "name": "Prescribed",
+  "doc": "every offence with imprisonment prescribed, by the heaviest prescribed length in whole years"
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "najteža propisana kazna zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 15 st. 1",
+    "quote": "preko deset godina"
+   }
+  }
+ ],
+ "features": [],
+ "outcome": {
+  "kind": "enum",
+  "type": "Limitation",
+  "doc": "the years after which prosecution may not be taken up",
+  "values": [
+   {
+    "ctor": "y20",
+    "label": "dvadeset godina"
+   },
+   {
+    "ctor": "y15",
+    "label": "petnaest godina"
+   },
+   {
+    "ctor": "y10",
+    "label": "deset godina"
+   },
+   {
+    "ctor": "y5",
+    "label": "pet godine"
+   },
+   {
+    "ctor": "y3",
+    "label": "tri godine"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every offence with imprisonment prescribed, by the heaviest prescribed length in whole years",
+  "evidence": {
+   "article": "čl. 15 st. 1",
+   "quote": "Ako u ovom zakonu nije drukčije propisano, krivično se gonjenje ne može poduzeti kad od učinjenja krivičnog djela protekne:"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 15 st. 1 tač. b",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-15-1-tb",
+   "when": [
+    [
+     "gt",
+     "length",
+     10
+    ]
+   ],
+   "given": [],
+   "out": "y20",
+   "evidence": "dvadeset godina za krivično djelo s propisanom kaznom zatvora preko deset godina"
+  },
+  {
+   "cite": "čl. 15 st. 1 tač. c",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-15-1-tc",
+   "when": [
+    [
+     "gt",
+     "length",
+     5
+    ]
+   ],
+   "given": [],
+   "out": "y15",
+   "evidence": "petnaest godina za krivično djelo s propisanom kaznom zatvora preko pet godina"
+  },
+  {
+   "cite": "čl. 15 st. 1 tač. d",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-15-1-td",
+   "when": [
+    [
+     "gt",
+     "length",
+     3
+    ]
+   ],
+   "given": [],
+   "out": "y10",
+   "evidence": "deset godina za krivično djelo s propisanom kaznom zatvora preko tri godine"
+  },
+  {
+   "cite": "čl. 15 st. 1 tač. e",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-15-1-te",
+   "when": [
+    [
+     "gt",
+     "length",
+     1
+    ]
+   ],
+   "given": [],
+   "out": "y5",
+   "evidence": "pet godine za krivično djelo s propisanom kaznom zatvora preko jedne godine"
+  },
+  {
+   "cite": "čl. 15 st. 1 tač. f",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-15-1-tf",
+   "when": [
+    [
+     "le",
+     "length",
+     1
+    ]
+   ],
+   "given": [],
+   "out": "y3",
+   "evidence": "tri godine za krivično djelo s propisanom kaznom zatvora do jedne godine ili novčanom kaznom."
+  }
+ ],
+ "readings": [
+  "The items say 'preko …' and name no upper end; read as printed each higher item lies inside the lower ones. That each length has the period of the highest item it passes is the evident reading (nested steps of one list): a raw collision of two steps is not a lead.",
+  "Long-term or life imprisonment and a fine are not lengths of this grid: they have items of their own or are named beside the lowest step.",
+  "With several penalties the heaviest counts (st. 2)."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

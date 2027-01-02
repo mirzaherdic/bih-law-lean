@@ -1,0 +1,589 @@
+{
+ "act_dir": "rs/krivicni-zakonik-republike-srpske",
+ "act": "Krivični zakonik Republike Srpske",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+ "version": "64/17 with every amending act to 78/26 and the court decisions applied here (no official consolidated text)",
+ "id": "rs-kz-bands",
+ "module": "RsKzBands",
+ "title": "RS Krivični zakonik čl. 239, 249, 250, 263, 264, 266, 273 and 277: penalty bands by the gain, value, damage or tax",
+ "situation": {
+  "name": "Offence",
+  "doc": "One offence of these articles, by the amount its paragraphs name."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "iznos koristi, štete, vrijednosti ili obaveze",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 266 st. 2",
+    "quote": "imovinska korist ili prouzrokovana šteta koja prelazi 10.000 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "offence",
+   "kind": "enum",
+   "type": "Kind",
+   "name": "krivično djelo (član)",
+   "evidence": {
+    "article": "čl. 239 st. 1",
+    "quote": "dogovori ishod sportskog ili drugog takmičenja"
+   },
+   "values": [
+    {
+     "ctor": "takmicenje",
+     "name": "čl. 239",
+     "label": "dogovori ishod sportskog ili drugog takmičenja",
+     "evidence": {
+      "article": "čl. 239 st. 1",
+      "quote": "dogovori ishod sportskog ili drugog takmičenja"
+     }
+    },
+    {
+     "ctor": "odgovorno",
+     "name": "čl. 249",
+     "label": "iskorištavanjem svog položaja ili ovlaštenja",
+     "evidence": {
+      "article": "čl. 249 st. 1",
+      "quote": "iskorištavanjem svog položaja ili ovlaštenja"
+     }
+    },
+    {
+     "ctor": "nabavka",
+     "name": "čl. 250",
+     "label": "u postupku javne nabavke",
+     "evidence": {
+      "article": "čl. 250 st. 1",
+      "quote": "u postupku javne nabavke"
+     }
+    },
+    {
+     "ctor": "novac",
+     "name": "čl. 263",
+     "label": "primi, zamijeni, drži",
+     "evidence": {
+      "article": "čl. 263 st. 1",
+      "quote": "primi, zamijeni, drži"
+     }
+    },
+    {
+     "ctor": "porez",
+     "name": "čl. 264",
+     "label": "izbjegne plaćanje poreza",
+     "evidence": {
+      "article": "čl. 264 st. 1",
+      "quote": "izbjegne plaćanje poreza"
+     }
+    },
+    {
+     "ctor": "procjena",
+     "name": "čl. 266",
+     "label": "prilikom procjene imovine",
+     "evidence": {
+      "article": "čl. 266 st. 1",
+      "quote": "prilikom procjene imovine"
+     }
+    },
+    {
+     "ctor": "osiguranje",
+     "name": "čl. 273",
+     "label": "naplati osiguranu sumu",
+     "evidence": {
+      "article": "čl. 273 st. 1",
+      "quote": "naplati osiguranu sumu"
+     }
+    },
+    {
+     "ctor": "cek",
+     "name": "čl. 277",
+     "label": "stavi u promet ček",
+     "evidence": {
+      "article": "čl. 277 st. 1",
+      "quote": "stavi u promet ček"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the penalty band",
+  "values": [
+   {
+    "ctor": "m6to3",
+    "label": "kaznom zatvora od šest mjeseci do tri godine"
+   },
+   {
+    "ctor": "m6to5",
+    "label": "kaznom zatvora od šest mjeseci do pet godina"
+   },
+   {
+    "ctor": "y1to10",
+    "label": "kaznom zatvora od jedne do deset godina"
+   },
+   {
+    "ctor": "y1to5",
+    "label": "kaznom zatvora od jedne do pet godina"
+   },
+   {
+    "ctor": "y2to10",
+    "label": "kaznom zatvora od dvije do deset godina"
+   },
+   {
+    "ctor": "y3to20",
+    "label": "kaznom zatvora od tri do dvadeset godina"
+   },
+   {
+    "ctor": "y3to12",
+    "label": "kaznom zatvora od tri do dvanaest godina"
+   },
+   {
+    "ctor": "upto3",
+    "label": "kaznom zatvora do tri godine"
+   },
+   {
+    "ctor": "y1to8",
+    "label": "kaznom zatvora od jedne do osam godina"
+   }
+  ]
+ },
+ "domain": null,
+ "no_domain_why": "The schedule compares the paragraphs of single offences, each article only with itself; acts below the first amount fall under the basic paragraph or under no offence of the article.",
+ "rules": [
+  {
+   "cite": "čl. 239 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-239-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "takmicenje",
+     "dogovori ishod sportskog ili drugog takmičenja"
+    ]
+   ],
+   "out": "m6to3",
+   "evidence": "Ko dogovori ishod sportskog ili drugog takmičenja u namjeri da sebi ili drugom pribavi protivpravnu imovinsku korist, kazniće se kaznom zatvora od šest mjeseci do tri godine i novčanom kaznom."
+  },
+  {
+   "cite": "čl. 239 st. 2 clause 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-239-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "takmicenje",
+     "djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Ako je djelom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od šest mjeseci do pet godina i novčanom kaznom"
+  },
+  {
+   "cite": "čl. 239 st. 2 clause 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-239-2.2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "takmicenje",
+     "ako taj iznos prelazi"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od jedne do deset godina i novčanom kaznom."
+  },
+  {
+   "cite": "čl. 249 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-249-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "odgovorno",
+     "iskorištavanjem svog položaja ili ovlaštenja"
+    ]
+   ],
+   "out": "m6to3",
+   "evidence": "Odgovorno lice koje iskorištavanjem svog položaja ili ovlaštenja, prekoračenjem granica svog ovlaštenja ili nevršenjem svoje dužnosti pribavi sebi ili drugom fizičkom ili pravnom licu protivpravnu imovinsku korist ili drugom nanese imovinsku štetu, ukoliko time nisu ostvarena obilježja nekog drugog krivičnog djela, kazniće se kaznom zatvora od šest mjeseci do tri godine i novčanom kaznom."
+  },
+  {
+   "cite": "čl. 249 st. 2 clause 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-249-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "odgovorno",
+     "djela iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to5",
+   "evidence": "Ako je izvršenjem djela iz stava 1. ovog člana pribavljena imovinska korist koja prelazi iznos od 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do pet godina i novčanom kaznom"
+  },
+  {
+   "cite": "čl. 249 st. 2 clause 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-249-2.2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "odgovorno",
+     "ako taj iznos prelazi"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "ako taj iznos prelazi 50.000 KM, kaznom zatvora od dvije do deset godina i novčanom kaznom."
+  },
+  {
+   "cite": "čl. 250 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-250-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "nabavka",
+     "u postupku javne nabavke"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Odgovorno lice u privrednom društvu ili drugom subjektu privrednog poslovanja koje ima svojstvo pravnog lica ili preduzetnik koji u postupku javne nabavke podnese ponudu zasnovanu na lažnim podacima, ili se na nedozvoljen način dogovara sa ostalim ponuđačima, ili preduzme druge protivpravne radnje u namjeri da time utiče na donošenje odluka naručioca u bilo kojoj fazi postupka javne nabavke, kazniće se kaznom zatvora od šest mjeseci do pet godina i novčanom kaznom."
+  },
+  {
+   "cite": "čl. 250 st. 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-250-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     1000000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "nabavka",
+     "u postupku javne nabavke"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ukoliko je djelo iz stava 1. ovog člana učinjeno u postupku javne nabavke čija je vrijednost veća od 1.000.000 KM, učinilac će se kazniti kaznom zatvora od jedne do deset godina i novčanom kaznom."
+  },
+  {
+   "cite": "čl. 263 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-263-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "novac",
+     "primi, zamijeni, drži"
+    ]
+   ],
+   "out": "y1to5",
+   "evidence": "Ko novac ili drugu imovinu za koje zna da su pribavljeni izvršenjem krivičnog djela propisanog zakonima Republike Srpske primi, zamijeni, drži, raspolaže njima, koristi u privrednom ili drugom poslovanju, vrši konverziju ili njihov prijenos ili na drugi način prikrije ili pokuša prikriti njihovu prirodu, izvor, lokaciju, raspolaganje, kretanje, vlasništvo ili drugo pravo, kazniće se kaznom zatvora od jedne do pet godina i novčanom kaznom."
+  },
+  {
+   "cite": "čl. 263 st. 3",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-263-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     200000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "novac",
+     "vrijednost novca ili imovinske koristi"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "Ako vrijednost novca ili imovinske koristi iz st. 1. i 2. ovoga člana prelazi iznos od 200.000 KM, učinilac će se kazniti kaznom zatvora od dvije do deset godina i novčanom kaznom."
+  },
+  {
+   "cite": "čl. 264 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-264-1",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "porez",
+     "izbjegne plaćanje poreza"
+    ]
+   ],
+   "out": "y1to5",
+   "evidence": "Ko u namjeri da on ili neko drugo lice potpuno ili djelimično izbjegne plaćanje poreza propisanih aktima kojima se uređuje oblast poreza Republike Srpske, ili doprinosa zdravstvenog ili penzijskog osiguranja, daje netačne ili nepotpune podatke o dohotku, predmetima ili drugim činjenicama koje su od uticaja na utvrđivanje iznosa poreske obaveze ili doprinosa zdravstvenog ili penzijskog osiguranja ili ko u slučaju obavezne prijave ne prijavi prihod, predmet ili druge činjenice koje su od uticaja na utvrđivanje poreske obaveze ili doprinosa zdravstvenog ili penzijskog osiguranja, pa zbog toga dođe do smanjenja ili neutvrđivanja poreske obaveze ili doprinosa zdravstvenog ili penzijskog osiguranja u iznosu koji prelazi 10.000 KM, kazniće se kaznom zatvora od jedne do pet godina i novčanom kaznom."
+  },
+  {
+   "cite": "čl. 264 st. 3 clause 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-264-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "porez",
+     "iznos obaveze čije se plaćanje izbjegava prelazi"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "iznos obaveze čije se plaćanje izbjegava prelazi 50.000 KM, kazniće se kaznom zatvora od dvije do deset godina i novčanom kaznom"
+  },
+  {
+   "cite": "čl. 264 st. 3 clause 3",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-264-3.2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     200000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "porez",
+     "ako taj iznos prelazi"
+    ]
+   ],
+   "out": "y3to20",
+   "evidence": "ako taj iznos prelazi 200.000 KM, kazniće se kaznom zatvora od tri do dvadeset godina i novčanom kaznom."
+  },
+  {
+   "cite": "čl. 266 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-266-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "procjena",
+     "prilikom procjene imovine"
+    ]
+   ],
+   "out": "y1to5",
+   "evidence": "Ovlašteni procjenitelj koji prilikom procjene imovine zloupotrijebi svoje ovlaštenje, pa time sebi ili drugome pribavi korist ili drugome nanese neku štetu, kazniće se kaznom zatvora od jedne do pet godina i novčanom kaznom."
+  },
+  {
+   "cite": "čl. 266 st. 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-266-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "procjena",
+     "krivičnim djelom iz stava 1. ovoga člana"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovoga člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od dvije do deset godina i novčanom kaznom."
+  },
+  {
+   "cite": "čl. 266 st. 3",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-266-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "procjena",
+     "krivičnim djelom iz stava 1. ovoga člana"
+    ]
+   ],
+   "out": "y3to12",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovoga člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 50.000 KM, učinilac će se kazniti kaznom zatvora od tri do dvanaest godina i novčanom kaznom."
+  },
+  {
+   "cite": "čl. 273 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-273-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "osiguranje",
+     "naplati osiguranu sumu"
+    ]
+   ],
+   "out": "upto3",
+   "evidence": "Ko u namjeri da od osiguravajućeg društva naplati osiguranu sumu, ošteti ili sakrije stvar koja je osigurana od navedenih rizika, pa zatim prijavi štetu, kazniće se novčanom kaznom ili kaznom zatvora do tri godine."
+  },
+  {
+   "cite": "čl. 273 st. 3 clause 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-273-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "osiguranje",
+     "djelima iz st. 1. i 2. ovog člana"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Ako je djelima iz st. 1. i 2. ovog člana pribavljena imovinska korist u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od šest mjeseci do pet godina"
+  },
+  {
+   "cite": "čl. 273 st. 3 clause 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-273-3.2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "osiguranje",
+     "ako taj iznos prelazi"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 277 st. 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-277-1",
+   "when": [
+    [
+     "gt",
+     "amount",
+     1000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "cek",
+     "stavi u promet ček"
+    ]
+   ],
+   "out": "upto3",
+   "evidence": "Ko u namjeri da sebi ili drugom pribavi protivpravnu imovinsku korist izda ili stavi u promet ček za koji zna da nema pokriće, pa time pribavi imovinsku korist u iznosu koji prelazi 1.000 KM, kazniće se novčanom kaznom i kaznom zatvora do tri godine."
+  },
+  {
+   "cite": "čl. 277 st. 3 clause 1",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-277-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "cek",
+     "djelima iz st. 1. i 2. ovog člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je djelima iz st. 1. i 2. ovog člana pribavljena imovinska korist u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do osam godina"
+  },
+  {
+   "cite": "čl. 277 st. 3 clause 2",
+   "norm": "rs/krivicni-zakonik-republike-srpske#cl-277-3.2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "cek",
+     "ako taj iznos prelazi"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od dvije do deset godina."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed, without a fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead."
+ ],
+ "outside": [
+  {
+   "article": "čl. 264 st. 2",
+   "quote": "poresku olakšicu u iznosu većem od 10.000 KM",
+   "status": "unsupported",
+   "why": "the penalty of st. 1 by reference, for a tax relief; read by hand"
+  },
+  {
+   "article": "čl. 277 st. 2",
+   "quote": "u iznosu koji prelazi 1.000 KM",
+   "status": "unsupported",
+   "why": "the penalty of st. 1 by reference, for other means of payment; read by hand"
+  },
+  {
+   "article": "čl. 263 st. 2",
+   "quote": "istovremeno i izvršilac ili saučesnik",
+   "status": "unsupported",
+   "why": "another perpetrator, no amount; st. 3 covers it above 200.000 KM; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

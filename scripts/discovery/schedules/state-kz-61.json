@@ -1,0 +1,86 @@
+{
+ "act_dir": "state/krivicni-zakon-bosne-i-hercegovine",
+ "act": "Krivični zakon Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+ "version": "37/03 with every amending act to 47/23 applied here (no official consolidated text)",
+ "id": "state-kz-61",
+ "module": "StateKz61",
+ "title": "State Krivični zakon čl. 61 st. 1 and 2: revoking a suspended sentence, by the new sentence",
+ "situation": {
+  "name": "NewSentence",
+  "doc": "every sentence of imprisonment for an offence committed during the probation period, by its length in whole years"
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "kazna zatvora za novo djelo",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 61 st. 1",
+    "quote": "zatvora od dvije godine"
+   }
+  }
+ ],
+ "features": [],
+ "outcome": {
+  "kind": "enum",
+  "type": "Revocation",
+  "doc": "whether the court must revoke",
+  "values": [
+   {
+    "ctor": "must",
+    "label": "Sud će opozvati uvjetnu osudu"
+   },
+   {
+    "ctor": "decides",
+    "label": "odlučiti hoće li opozvati uvjetnu osudu"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every sentence of imprisonment for an offence committed during the probation period, by its length in whole years",
+  "evidence": {
+   "article": "čl. 61 st. 1",
+   "quote": "Sud će opozvati uvjetnu osudu"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 61 st. 1",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-61-1",
+   "when": [
+    [
+     "ge",
+     "length",
+     2
+    ]
+   ],
+   "given": [],
+   "out": "must",
+   "evidence": "Sud će opozvati uvjetnu osudu ako osuđeni u toku vremena provjeravanja učini jedno ili više krivičnih djela za koja je izrečena kazna zatvora od dvije godine ili teža kazna."
+  },
+  {
+   "cite": "čl. 61 st. 2 sentence 1",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-61-2",
+   "when": [
+    [
+     "lt",
+     "length",
+     2
+    ]
+   ],
+   "given": [],
+   "out": "decides",
+   "evidence": "Ako osuđeni u vrijeme provjeravanja učini jedno ili više krivičnih djela za koja je izrečena kazna zatvora u trajanju kraćem od dvije godine ili novčana kazna, sud će, pošto ocijeni sve okolnosti koje se odnose na učinjena krivična djela i učinioca, a posebno srodnost učinjenih krivičnih djela, njihov značaj i pobude iz kojih su učinjena, odlučiti hoće li opozvati uvjetnu osudu."
+  }
+ ],
+ "readings": [
+  "The two paragraphs split the sentences at one length; a fine falls under the second by its own words."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}
