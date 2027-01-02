@@ -3,7 +3,7 @@
   "title": "Semi-automatic long weapon that both fires more than 11 rounds and holds at most three: category B item 6 of the Kanton Sarajevo weapons law describes no weapon (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 6 st. 1 tač. c item 6, tač. b item 2)",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -32,5 +32,10 @@
     "rule_norm": 1,
     "condition": "poluautomatsko dugocijevno vatreno oružje navedeno u stavu (1) tačka b) alineja 2) ovog člana, kod kojeg spremnik i ležište metka ne mogu zajedno primiti više od tri metka",
     "why_unsatisfiable": "The weapon must be one of tač. b item 2 (more than 11 rounds without reloading, a magazine of more than 10) and at the same time hold at most three rounds in magazine and chamber together."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2929",
+    "theorem": "BihLaw.Findings.Bih2929.not_dead"
+  },
+  "rejected_reason": "Not a dead rule, proved in Lean (MH-2047): BihLaw.Findings.Bih2929.not_dead. Category A1 item 2 lists a weapon also by a removable magazine that is put into it ('se u njega umeće odvojivi spremnik'), and category B item 6 is about a weapon whose magazine 'se može odvojiti'. A semi-automatic hunting rifle that takes a magazine for 20 rounds and one for two is listed in item 2 by the first and holds three rounds with the second, so it meets both conditions. An inference: no words say which magazine counts. For it: the removable magazine and the possible conversion, which item 6 names itself, matter only for a weapon that could hold more, and the other reading leaves the item without any object. The item also has cases if 'navedeno u' takes over only the kind of weapon (not_dead_if_kind_only), though items 5 and 10 use the word for the whole description. Control: if both numbers are about the magazine in the weapon at one moment, no weapon meets the item (dead_if_same_magazine). The laws of Unsko-sanski (čl. 6 tač. b item 6), Tuzlanski, Posavski and Srednjobosanski kanton and of Kanton 10 have the same item with the same reference; the same answer, so no finding was added for them."
 }

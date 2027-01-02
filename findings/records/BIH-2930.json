@@ -3,7 +3,7 @@
   "title": "Approval only to hold for an heir without a justified reason in Kanton Sarajevo: every heir has a justified reason (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 29 st. 4, čl. 12 st. 5 tač. b, čl. 11 st. 4 tač. a)",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -50,5 +50,10 @@
     "rule_norm": 1,
     "condition": "a koje ne ispunjava uslove iz člana 11. stav (4) tačka a)",
     "why_unsatisfiable": "The rule is about a weapon that was inherited, and čl. 12 st. 5 tač. b makes the inheritance itself the justified reason that čl. 11 st. 4 tač. a asks for."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2930",
+    "theorem": "BihLaw.Findings.Bih2930.not_dead"
+  },
+  "rejected_reason": "Not a dead rule, proved in Lean (MH-2047): BihLaw.Findings.Bih2930.not_dead. Čl. 29 st. 4 is about an heir to whom the approval to acquire was issued. That approval needs a justified reason (čl. 11 st. 4 tač. a, čl. 19 st. 1), and for this heir the inheritance is that reason (čl. 12 st. 5 tač. b). When the same sentence then asks that čl. 11 st. 4 tač. a is not met, it is read as a reason beside the inheritance: it names čl. 12 st. 3 and 6 (hunting, sport) and leaves st. 5 out. So the rule covers the heir who neither hunts nor shoots, who keeps the weapon without a licence to carry it. The act gives the same approval to those who left a hunting or shooting organization (čl. 12 st. 4, 7). An inference: no clause says it; a general condition taken over is read beside the special one of the same sentence, as in BIH-2749. Controls: if the inheritance counted here too, no heir would fall under the rule (dead_if_inheritance_counts); if one missing condition is enough, the rule has cases even then (not_dead_if_one_missing)."
 }

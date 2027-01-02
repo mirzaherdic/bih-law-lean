@@ -64,9 +64,11 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     meets the conditions) or `¬ ImpossibleDuty n` (`not_impossibleDuty_of_meetable`).
   - **Before a dead rule, read the act's definitions of the terms its conditions use**: they may separate two articles whose words run together (MH-2447, BIH-3690, 3694 and MH-2478, BIH-3795, rejected: 'organizacioni dio' for the
     centre of business in one article and for a unit in the next).
+  - **'Navedeno u' another item, with a number that item seems to exclude** (a weapon listed by a magazine for more than 10 rounds that holds at most three; weapons law of Kanton Sarajevo čl. 6, the same item in five other cantons; MH-2047,
+    BIH-2929, rejected): see whether the two numbers can be about two states or parts of one thing (two removable magazines). An inference: prove both measured at one moment as a control.
   - **Before a dead rule on a document no longer issued, read the text before the last amendment**: documents issued under it may still be held (certificates of report for weak air weapons, weapons law of Zeničko-dobojski kanton čl. 11a st. 2;
     MH-1988, BIH-2788, rejected). An inference where no transitional rule speaks: prove the rule with new documents only as a control.
-  - **A rule that takes over another article's conditions and adds its own** ('ispunjava uvjete propisane članom 6. …, a koji je zaključio ugovor o radu'; MH-2677, BIH-2749, 2750, rejected): a general condition taken
+  - **A rule that takes over another article's conditions and adds its own** ('ispunjava uvjete propisane članom 6. …, a koji je zaključio ugovor o radu'; MH-2677, BIH-2749, 2750; MH-2047, BIH-2930; rejected): a general condition taken
     over ('da nije u radnom odnosu') is read beside the special one of the same sentence, as meant for other cases, where the act elsewhere assumes the special one is met. An inference: say so, and prove the literal reading as a control.
   - **A certificate 'o izmirenim obavezama'** is no impossible duty for a debtor that owes: read first who issues it and from what. Where the law has it issued on request from the official record, with no
     condition that nothing is owed, it can always be filed. An inference: prove the strict reading as a control (MH-2447, BIH-3699; MH-2461, BIH-3711, both rejected).

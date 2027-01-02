@@ -3,7 +3,7 @@
   "title": "Weapon of a minor heir kept by the police in Bosansko-podrinjski kanton: kept until the heir is 18 (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 49 st. 2) vs property of the Ministry after three years (čl. 49 st. 6)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the police and a child who inherits a hunting rifle. Witness: the owner dies when his daughter, the only heir, is 10; the family hands the rifle over within 60 days (čl. 48 st. 1). St. 2 orders it kept for her until she is 18, eight years. St. 6 makes it the Ministry's property three years after the hand-over, because no heir took it over; she could not, since she is a minor. In the fourth year the police cannot both keep it for her and treat it as the Ministry's. Specialis is the doubt: st. 2 is about one kind of heir and st. 6 about all, which would settle the pair; against that, st. 2 is worded as an exception to st. 1 only, and st. 6 does not except minors. The same question as BIH-2789 (Zeničko-dobojski kanton). In the Sarajevo law nothing collides: čl. 49 st. 7 speaks of cases without probate proceedings.",
   "found_in": "MH-1673",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2926",
+    "theorem": "BihLaw.Findings.Bih2926.settled"
+  },
+  "rejected_reason": "Settled by lex specialis, proved in Lean (MH-2047): BihLaw.Findings.Bih2926.settled. Side by side the two paragraphs collide for an heir under 15 (collide: an heir of 10, eight years against three). But both say how long the police hold an inherited weapon for the heirs, čl. 49 st. 6 for every heir, st. 2 for a minor only; they stand in one article, so the narrower prevails and the weapon is kept until the heir is 18. St. 3 supports it: it supposes that at 18 the weapon is still there and the heir's to sell or register. So does st. 6, which speaks of heirs who 'ne preuzmu' the weapon, while st. 2 keeps it from the minor. An inference on one point: the three years are read as the length st. 6 sets, not as a condition met day by day; read so, the conditions would cross and the conflict would be genuine (genuine_if_read_day_by_day). That st. 2 is worded as an exception to st. 1 alone gives st. 6 no priority. The minor is taken as the only heir. The same answer as BIH-2789 (Zeničko-dobojski kanton)."
 }

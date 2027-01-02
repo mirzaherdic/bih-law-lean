@@ -32,7 +32,8 @@ The leads come from `mh-1647-weapons-public-order-ks-bpk.md`, `mh-1670-ks-weapon
 | BIH-2933 | Trophy cold weapon in Kanton Sarajevo: the owner must enclose a certificate that it was disabled, which no authorised workshop may give (čl. 34 st. 3, čl. 59 st. 1, čl. 5 st. 1 tač. a item 14) | impossible_duty |
 | BIH-2934 | Are empty cases and bullets ammunition in Kanton Sarajevo? Named as ammunition (čl. 5 st. 1 tač. b item 1) and excluded as non-explosive components (čl. 5 st. 2 tač. i) | definition_defect |
 
-Later decided: BIH-2919 rejected in MH-2044 (čl. 54 of the hunting law limits the means and gives no right to hold a weapon).
+Later decided: BIH-2919 rejected in MH-2044 (čl. 54 of the hunting law limits the means and gives no right to hold a weapon). In MH-2047: BIH-2924 and BIH-2931 proved once; BIH-2926, 2929 and 2930 rejected, and with BIH-2929 the same item of the
+USK law (čl. 6 tač. b item 6) and of the TK, Posavina, SBK and Kanton 10 laws.
 
 ## Dropped, against federal law
 

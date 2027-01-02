@@ -3,12 +3,14 @@
  "source": {
   "title": "8e642f32d9282e3b",
   "explanation": "943ced2ddb5fa495",
+  "rejected_reason": "09ace9415ff13146",
   "defect.condition.0": "ec8fe4d340119316",
   "defect.why_unsatisfiable.0": "908f5e19330ec0d9"
  },
  "text": {
   "title": "Odobrenje samo za držanje za nasljednika bez opravdanog razloga u Kantonu Sarajevo: svaki nasljednik ima opravdan razlog (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 29 st. 4, čl. 12 st. 5 tač. b, čl. 11 st. 4 tač. a)",
   "explanation": "Ko: policijska uprava i osoba koja naslijedi lovačku pušku, a nije lovac. Čl. 29 st. 4 daje odobrenje samo za držanje, bez nošenja, nasljedniku koji je naslijedio oružje i ne ispunjava čl. 11 st. 4 tač. a, to jest opravdan razlog. Međutim, čl. 12 st. 5 tač. b kaže da osoba ima opravdan razlog kada je oružje naslijeđeno. Dakle, svaki nasljednik ispunjava taj uslov i st. 4 nema nijedan slučaj primjene; nasljednik dobija puni oružni list prema st. 3. Pravilo također traži da je izdato odobrenje za nabavljanje, za koje je i samo potreban opravdan razlog (čl. 11 st. 3, 19 st. 1). Dvojba: st. 4 može se odnositi na nasljednika koji nema drugog razloga osim nasljeđivanja (nema članstvo u lovačkom ili streljačkom društvu); to se vjerovatno i htjelo reći, ali tada tač. a nema vlastito značenje pored čl. 12 st. 3 i 6. Uslovi su povezani veznikom 'i'; ako bi sam nedostatak članstva u društvu bio dovoljan, pravilo bi funkcionisalo: to dokazati kao kontrolu.",
+  "rejected_reason": "Nije mrtvo pravilo, dokazano u Leanu (MH-2047): BihLaw.Findings.Bih2930.not_dead. Čl. 29 st. 4 odnosi se na nasljednika kojem je izdato odobrenje za nabavku. Za to odobrenje potreban je opravdan razlog (čl. 11 st. 4 tač. a, čl. 19 st. 1), a za ovog nasljednika taj razlog je nasljeđivanje (čl. 12 st. 5 tač. b). Kada ista rečenica zatim traži da uslov iz čl. 11 st. 4 tač. a nije ispunjen, to se tumači kao razlog pored nasljeđivanja: time se upućuje na čl. 12 st. 3 i 6 (lov, sport), a st. 5 se izostavlja. Dakle, pravilo obuhvata nasljednika koji se ne bavi ni lovom ni streljaštvom, koji drži oružje bez dozvole za njegovo nošenje. Akt daje isto odobrenje onima koji su napustili lovačku ili streljačku organizaciju (čl. 12 st. 4, 7). Ovo je zaključak: nijedna odredba to ne kaže; opći uslov koji je preuzet tumači se pored posebnog uslova iz iste rečenice, kao u BIH-2749. Kontrole: kada bi se nasljeđivanje računalo i ovdje, nijedan nasljednik ne bi potpadao pod pravilo (dead_if_inheritance_counts); ako je dovoljno da jedan uslov nije ispunjen, pravilo ima slučajeve čak i tada (not_dead_if_one_missing).",
   "defect.condition.0": "a koje ne ispunjava uslove iz člana 11. stav (4) tačka a)",
   "defect.why_unsatisfiable.0": "Pravilo se odnosi na oružje koje je naslijeđeno, a čl. 12 st. 5 tač. b samo nasljeđivanje čini opravdanim razlogom koji traži čl. 11 st. 4 tač. a."
  }

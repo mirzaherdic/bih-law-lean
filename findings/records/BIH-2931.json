@@ -52,12 +52,16 @@
       "quote": "Овлаштени трговац оружја може продавати муницију само лицу која има важећу исправу о оружју, а у року од пет дана од дана продаје дужан је о томе обавијестити полицијску управу која је издала важећу исправу о оружју."
     }
   ],
-  "explanation": "Who: an owner who buys ammunition, and the police. The second half of tač. e in čl. 74 and 76 fines the buyer who 'u propisanom roku ne prijavi nabavku municije' and cites čl. 24. Čl. 24 sets no duty to report and no time; the only report is the dealer's (čl. 60 st. 2), with its own fine (čl. 76 st. 1 tač. aa). So nobody can miss the prescribed time. The claim is limited to that half; the first half (ammunition without a document) works. Doubts: a bylaw might set such a time (čl. 70 st. 1 keeps a register 'prijavi nabavke municije'), though none of the bylaws čl. 78 calls for is about it, and a duty backed by a fine needs a legal basis; the point may be a leftover of an earlier text with that duty. The Sarajevo law has the duty and eight days (čl. 25 st. 2).",
+  "explanation": "Who: an owner who buys ammunition, and the police. The second half of tač. e in čl. 74 and 76 fines the buyer who 'u propisanom roku ne prijavi nabavku municije' and cites čl. 24. Čl. 24 sets no duty to report and no time. So nobody can miss the prescribed time. The claim is limited to that half; the first half (ammunition without a document) works. Formalized and proved once in MH-2047 (BihLaw.Findings.Bih2931.defect, DeadRule): the item needs a purchase not reported and a time prescribed for reporting it that has passed. Checked: a word search of the whole act for time limits and for duties to report or notify; the limits for a report to the police are listed in the module, and none is for a purchase of ammunition. The dealer's five days for a sale (čl. 60 st. 2) bind the dealer and have their own fine (čl. 76 st. 1 tač. aa). The item just before shows what the words suppose: čl. 74 st. 1 tač. d fines a late report of weapon parts and cites čl. 23, which has the duty and eight days. Controls: the rule lives with a time in čl. 24 (repaired_live), if the dealer's time counted for the buyer (live_if_dealers_time_counts), or if a bylaw set a time (live_if_bylaw_sets_time). Main doubt, the last one: the police keep a record of 'prijavi nabavke municije' (čl. 70 st. 1), whose content and keeping the minister prescribes (st. 3), and bylaws under the earlier law still apply until replaced (čl. 90 st. 2). None of these bylaws is in the corpus; a web search in MH-2047 found none and the ministry's site refused the request. Against it: the item cites čl. 24 of the law, which leaves nothing to a bylaw, and no item of čl. 78 is about such a report. The point may be a leftover of an earlier text. The Sarajevo law has the duty and eight days (čl. 25 st. 2).",
   "found_in": "MH-1673",
   "found_at": "2026-12-25",
   "defect": {
     "rule_norm": 1,
     "condition": "у прописаном року не пријави набавку муниције",
     "why_unsatisfiable": "The cited čl. 24 and the rest of the act prescribe no time within which a buyer must report a purchase of ammunition, so no purchase is reported outside it."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2931",
+    "theorem": "BihLaw.Findings.Bih2931.defect"
   }
 }
