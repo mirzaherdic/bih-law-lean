@@ -26,6 +26,9 @@ other reading as a control.
 - **One law names two acts of two kinds on one matter**, a decision of the Council that defines the rules of exchange and a rulebook of the director on it with the Council's consent (law on the Agency for identification documents čl. 21, 23 st. 2; MH-2862,
   BIH-3028, rejected): both can be adopted. An inference: prove one act only as a control. It does not reach two articles that give all questions of one subject, in the same words, to one author each (čl. 5 st. 4, 23 st. 3; BIH-3027, proved once).
 
+- **An earlier law on one institution against a later law on all of them, for one decision in the same words** (tuition at the University of Bihać; MH-3215, BIH-3988, proved once): special and earlier against general and later, so genuine. An order in the later law
+  to align the named earlier one does not settle it. Prove as controls that nothing collides if that order ends the earlier rule or if each body may decide, and look whether the earlier rule covers more than the later one: then the later law prevails.
+
 ## Two inspectorates over one place
 
 One act gives the inspection of a place to one body by what the place is, and to another by who holds it (FBiH fire protection law čl. 151 st. 1 tač. 9 and st. 2 tač. 3, 4; čl. 157 and 151; MH-2118, BIH-3046, 3047, proved once):

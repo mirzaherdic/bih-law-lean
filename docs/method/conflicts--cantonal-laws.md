@@ -117,6 +117,9 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **Another canton's resident placed by the centre of the home and by the centre of the place** (Kanton Sarajevo čl. 58b st. 2; BIH-2129, proved once): the second decision may be the placement or only a consent to the admission. Prove both; the finding stays a `candidate`.
 - **'Novčana naknada za pomoć i njegu' in 36/99 čl. 27 st. 3** (BIH-2130, proved once): the name of one allowance, or every benefit for care, also the 'dodatak' of war invalids. No words decide. Prove both; the finding stays a `candidate`.
 
+- **A canton stricter than a framework law's exception** (police in a university to prevent an offence, state law čl. 23 st. 3 against Unsko-sanski kanton čl. 9; MH-3215, BIH-3985, proved once): 'mogu se preduzeti' may give a power or only end the framework's own ban.
+  Prove both. For a witness in which no offence is 'u toku', take one punished with less than three years of prison: FBiH Krivični zakon čl. 339 and 28 punish the preparation and attempt of the others.
+
 - **An item in a list of a board's powers against a federal ban on the act** ('odlučuje o korištenju zajmova i kredita', Zenica Institute čl. 20 tač. p, FBiH debt law 45/25 čl. 14 st. 1; MH-3124, BIH-2008, proved twice): the item may allow the act, or only say which
   body decides where the law allows it. No words decide. Prove both; the finding stays a `candidate`. A federal clause on collisions (čl. 14 st. 3) names the law to apply and does not settle a pair with a cantonal law.
 

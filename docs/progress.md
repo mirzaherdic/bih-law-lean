@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3215 · Proved BIH-3984, 3985 and 3988 once (Unsko-sanski kanton: police entry into higher education institutions, tuition at the University of Bihać), with the readings not taken as controls; cross-check filed as MH-4027
 - 2027-01-02 · MH-3533 · Cross-check: BIH-2799 and BIH-2800 certified (an epidemic closure under two fine ranges, ZDK and TK); BIH-2801 and BIH-2913 (a drunk person's quarrel, TK and BPK) proved twice, stay candidates: one misdemeanour or two is open
 - 2027-01-02 · MH-3081 · BIH-2816 (exactly 18 months of war service: 1 or 2 more days of leave) proved once, stays a candidate until its cross-check. BIH-2818 (two quantities), BIH-2819 and BIH-2820 (the later federal law prevails) rejected, each with a theorem and the other reading as a control. Rule for the twins in docs/method/conflicts.md.
 - 2027-01-02 · MH-3074 · Certify: FBiH Lista invaliditeta (63/21), values on the border of two ranges: BIH-2649 to BIH-2653 proved once in Lean, each resting on the shared number being in both ranges; blind cross-check filed.
