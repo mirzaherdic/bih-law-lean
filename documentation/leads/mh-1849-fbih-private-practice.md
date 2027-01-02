@@ -60,3 +60,9 @@ Not in `corpus/`, so not compared: the law on dentistry (37/12), the state radia
 - **gap.** Domain čl. 1. Closest miss: two holders of approvals joined by one worker without (R 4 st. 2 tač. b speaks of 'jedan od' them): outside the exception st. 1 governs, so the answer is no, not silence.
 - **temporal_scope.** Insertions of 2015 and 2026 govern together with the rest; čl. 66 and 67 and 66/15 čl. 4 are spent.
 - **joint_compliance.** No quota or share.
+
+## Outcome of BIH-3287 to BIH-3290 (MH-3121)
+
+- **BIH-3287, 3288, 3290: proved once**, each with the readings that would remove the conflict as controls (when the applicant must have left the job; whether čl. 63 st. 2 reaches only the cases of Z 175; whether čl. 30 st. 3 of
+  the law on dentistry counts per working time). No clause decides these readings.
+- **BIH-3289: rejected.** R 57 st. 3 waives only the announcement of its own st. 2; the procurement notice stays due.

@@ -11,6 +11,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `docs/method/conflicts--two-decisions.md`: two laws that each ask for the decision, consent or form of another body.
 `docs/method/conflicts--pay-and-collective-agreements.md`: collective agreements against laws and decrees, and the state pay law's clause on earlier pay laws.
 `docs/method/conflicts--convictions.md`: what a criminal code lets follow from a conviction (state, RS, FBiH): bars on rights and posts.
+`docs/method/conflicts--taxes-and-contributions.md`: taxes and contributions: the priority clause of the indirect tax procedure law, the RS laws on contributions and on profit tax.
 
 ## What counts as a conflict
 
@@ -246,15 +247,6 @@ Two laws of one legal order and rank, each with a clause that it applies where o
   without one stays a finding (BIH-1600).
 - Applied in MH-1770 to the budget law (102/13 čl. 105) against the courts law (38/05): BIH-1987 settled for the budget law, BIH-1988 certified (the courts law's norm is the narrower).
 
-## The priority clause of the indirect tax procedure law
-
-State Zakon o postupku indirektnog oporezivanja (89/05, 100/13) čl. 2 st. 2: 'U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se odredbe ovog zakona.' Decided in MH-2216 (BIH-0501, rejected):
-
-- **An earlier state law gives way, also one special for its tax** (the VAT law's text of 9/05), as an earlier law does to čl. 113 (`conflicts--fines-and-penalties.md`). That is an inference: say so and prove the other reading as a control. Date the
-  tax law's provision: one that a law after 89/05 wrote is the later one, a candidate as in BIH-1600.
-- **First read what the procedure law leaves to the tax laws**: čl. 14 st. 1 and 2 leave them the refund and its time limit, not the interest of st. 3 and 4; čl. 136 the appeal.
-- **A rulebook against a tax law so displaced**: write the clause as an `Exception` of the tax law's norm. If the rulebook says what the procedure law says, nothing collides. Always read this law before certifying a rulebook on refunds, interest or control against a tax law.
-
 ## The priority clause of the state discrimination law
 
 State Zakon o zabrani diskriminacije (59/09, 66/16) čl. 24 st. 1: 'U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon.' Used in MH-2190:
@@ -266,15 +258,6 @@ State Zakon o zabrani diskriminacije (59/09, 66/16) čl. 24 st. 1: 'U slučaju n
 - **The gender equality law** (32/10; MH-2482): its fines (čl. 30) are of 16/03 and give way to čl. 19 (BIH-3821, rejected); its čl. 20 and 29 are of 102/09, so later. 'Jedan od spolova … 40%' (čl. 20 st. 2) means the less represented
   sex, an inference (BIH-3811, rejected). For election commissions and polling boards of three read Izborni zakon čl. 2.14 and 2.19 (BIH-3812, rejected).
 
-## Special bases, floors and exemptions in the RS law on contributions
-
-RS Zakon o doprinosima. Decided in MH-2441 (BIH-3591, 3594 to 3596, rejected). All are inferences from the act's structure: say so, and prove the other reading as a control.
-
-- **A floor under a base another article gives** ('ne može biti niža od', čl. 10a) goes where that base goes: a special base that displaces the general one displaces its floor. Look for a list of all bases (čl. 24) that leaves the floor out.
-- **'Ne plaćaju se' under a heading on exemption** (čl. 21) is an exception of every duty to pay, not a permission beside it, above all where the general rule already leaves the exempt case out.
-- **One item names a class, a later item of the same list groups inside it** (čl. 11 tač. 1 and 3): the later item is the special rule for all its groups.
-- **'Uvećava se' without a figure** (pension law čl. 155) adds to the rate another law sets; see whether the act speaks of a second payment 'pored' the first.
-
 ## The principles clause of the administrative procedure laws
 
 'Pojedina pitanja postupka … mogu se samo izuzetno, posebnim zakonom, urediti drugačije …, s tim da ne mogu biti suprotna načelima ovog zakona' (čl. 2 of the FBiH and Brčko laws; the state law has 'protivna'). Decided in MH-2431 for Brčko
@@ -284,15 +267,6 @@ RS Zakon o doprinosima. Decided in MH-2441 (BIH-3591, 3594 to 3596, rejected). A
 - **An earlier special law**: *specialis* and *posterior* point opposite ways whatever čl. 2 does (BIH-1695, certified).
 - **Which bodies a law on administrative disputes covers** ('Pod organom … podrazumijevaju se'): before reading the list as closed, look for bodies the same law treats as covered though the list leaves them out (FBiH čl. 11: BIH-1854;
   Brčko čl. 7 and 19, the Appeals Commission: BIH-3522). Then it is read by function: whoever rules in an administrative matter in the exercise of public powers.
-
-## Profit tax: income with its own treatment, and two statuses of one company
-
-Decided in MH-2583:
-
-- **A base that takes all revenue 'osim prihoda koji u skladu sa ovim zakonom imaju drugačiji tretman'** (RS Zakon o porezu na dobit čl. 6) leaves out income another article taxes finally (čl. 47 st. 2): write it as an `Exception` of the duty to
-  include (BIH-3841, rejected). An inference: prove the conflict without it as a control.
-- **'Obveznik je i …'** adds a liability; it is no permission to leave out what another paragraph taxes. A company that is resident and non-resident by the act's words can honour both (BIH-3843, rejected). Prove the reading as a limit as a control.
-- **'Ulaze u prihode koji se oporezuju u skladu sa ovim zakonom'** (čl. 22 st. 4) against income čl. 7 leaves out (MH-2585, BIH-3840, proved twice): the last words may bring in čl. 7, and no clause decides. Prove both; the finding stays a `candidate`.
 
 ## Expert costs in the criminal procedure laws
 
@@ -351,3 +325,8 @@ Decided in MH-3537 for Kanton 10 and Županija Posavska; other cantons have the 
 - **Means of a household member who is the opponent** (Kanton 10 čl. 14 st. 3, 4; BIH-4021, rejected): the paragraph that leaves them out limits the bar for members of means too, since only the bar counts a member's property. An inference. If
   it reached only the income test, the bar would stand beside it and nothing would collide either. Prove both, and the two side by side as a control.
 - **Repayment from improved means against no repayment after a lost case** (BIH-4023, 4024, proved once): losing may only give no duty by itself, or free the loser from every duty. The words point to neither for certain. Prove both as controls.
+
+## A waiver of the act's own duty
+
+'Oglašavanje … iz stava (2) ovog člana, nije potrebno' (FBiH private practice rulebook čl. 57 st. 3; MH-3121, BIH-3289, rejected): a waiver that names the paragraph it lifts is an exception of that duty alone. It does not allow
+what another act (here the procurement law) forbids. An inference: prove the free permission as a control. It does not reach a provision that itself lets the other act's procedure be left out (BIH-0725).
