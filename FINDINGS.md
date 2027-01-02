@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1766** (cross-checked: **1766**) · Candidates: **1185** · Rejected: **877**
+Certified: **1766** (cross-checked: **1766**) · Candidates: **1187** · Rejected: **877**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -42344,6 +42344,34 @@ Who: the body that fines under the Brčko law on banks. Witness: a natural perso
   > Za prekršaj propisan zakonom novčana kazna se može propisati, za fizičko lice do 10.000,00 KM, za odgovorno lice u pravnom licu i preduzetnika do 20.000,00 KM, a za pravno lice do 200.000,00 KM
 - **Brčko District**, Zakon o prekršajima Brčko distrikta BiH, čl. 12 st. 7 (Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf)
   > Za prekršaje iz oblasti poreza i carina, novčane kazne mogu se propisati u višestrukom iznosu porezne ili carinske obaveze koja je trebalo da bude plaćena ili kao procent ili višestruki iznos vrijednosti robe koja je predmet prekršaja, ali ne u iznosu većem od 200.000,00 KM
+
+### BIH-4102 · Exercises in the social sciences taught by one teacher in Kanton Sarajevo: groups of 50 students allowed (Normativi i standardi 41/26 čl. 7 st. 5) vs no more students than the table sets for one group, 25 (čl. 7 st. 6)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: a faculty of social sciences that holds auditory exercises. Čl. 7 st. 5 lets it form teaching groups of 50 students, departing from the table of st. 1, which has 25. Čl. 7 st. 6, third sentence, says that where one teacher or associate holds the exercises, the total number of students may not exceed the number the table of st. 1 sets for one group, so 25; it has no exception for st. 5. A group of 50 led by one associate is allowed by the first and forbidden by the second. Priority: one act and one date. Neither norm is clearly the narrower: st. 5 covers only the social sciences but groups with any number of teachers, st. 6 covers every field but only exercises held by one person. Doubts, which is why this is a candidate: (1) st. 6 begins with exercises held for several groups at the same time or in the same room, and its third sentence can be read as a rule for that case only (one person may not join several groups); then a single group of 50 is outside it; (2) st. 5 opens 'u odnosu na broj studenata u grupama koji su definisani u tabeli' and can be read as replacing the table's number for the social sciences also where st. 6 refers to it; (3) a group of 50 with two members of staff honours both, so the collision is only about the permission with one. The same question arises with st. 3, which orders a new group only when the table's number is exceeded by more than 50%: a group of 30 with one associate needs no new group under st. 3 and is over the limit of st. 6. The Norms were adopted on 1. 10. 2026 and published in 41/26.
+
+- **Canton Sarajevo**, Normativi i standardi za obavljanje djelatnosti visokog obrazovanja na području Kantona Sarajevo, čl. 7 st. 5 (Službene novine Kantona Sarajevo 41/26) [source](https://unsa.ba/sites/default/files/dodatak/2026-10/Normativi%20i%20standardi%20-%2015.%2010.%202026..pdf)
+  > visokoškolske ustanove za grupaciju društvenih nauka mogu formirati nastavne grupe i sa 50 studenata
+- **Canton Sarajevo**, Normativi i standardi za obavljanje djelatnosti visokog obrazovanja na području Kantona Sarajevo, čl. 7 st. 6 (Službene novine Kantona Sarajevo 41/26) [source](https://unsa.ba/sites/default/files/dodatak/2026-10/Normativi%20i%20standardi%20-%2015.%2010.%202026..pdf)
+  > Ukoliko vježbe realizuje jedan nastavnik, saradnik ili drugo stručno-nastavno osoblje, ukupan broj studenata ne može prelaziti broj studenata propisan za jednu nastavnu grupu iz tabele iz stava (1) ovog člana.
+- **Canton Sarajevo**, Normativi i standardi za obavljanje djelatnosti visokog obrazovanja na području Kantona Sarajevo, čl. 7 st. 1 (Službene novine Kantona Sarajevo 41/26) [source](https://unsa.ba/sites/default/files/dodatak/2026-10/Normativi%20i%20standardi%20-%2015.%2010.%202026..pdf)
+  > 6. | Društvene nauke:
+a) predmeti iz oblasti kinezologije, | 15
+b) auditorne vježbe, računske vježbe i sl., | 25
+
+### BIH-4103 · Budget-financed student moving to distance study in Kanton Sarajevo: may do so without additional conditions (Normativi i standardi 41/26 čl. 8 st. 5) vs distance study is a system for self-financing students (Zakon o visokom obrazovanju čl. 3 tač. lll)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: a student of a public higher education institution whose tuition is paid from the cantonal budget (Zakon o visokom obrazovanju čl. 32 st. 2) and who wants to move to, or enrol in, a distance study programme. The Norms let students move from one form of study to the other without additional conditions (čl. 8 st. 5) and want enrolment in distance study under the same conditions as in traditional programmes (čl. 9 st. 1). The law defines distance study as an education system of self-financing students, so the budget-financed student could be in it only by becoming self-financing, a condition the Norms exclude. The Norms also widen the case: under čl. 8 st. 4 every programme with at least a third of its hours online is distance study. Priority: the Norms carry out the law (čl. 172a) and stand below it, which names the norm to apply and does not cure the bylaw. Doubts, which is why this is a candidate: (1) the law's words stand in a definition, not in a rule on who may enrol or pay, so whether they forbid budget-financed distance students is a reading; (2) 'ako za to postoje uslovi' in čl. 8 st. 5 may leave room for the law's condition; (3) 'uslovi' of enrolment in čl. 9 st. 1 may mean entry qualifications and not who pays, and 'treba' is weaker than a duty; (4) the law leaves details of distance study to the institution's statute, which is not in the corpus.
+
+- **Canton Sarajevo**, Normativi i standardi za obavljanje djelatnosti visokog obrazovanja na području Kantona Sarajevo, čl. 8 st. 5 (Službene novine Kantona Sarajevo 41/26) [source](https://unsa.ba/sites/default/files/dodatak/2026-10/Normativi%20i%20standardi%20-%2015.%2010.%202026..pdf)
+  > studenti bez dodatnih uslovljavanja mogu da prelaze sa jednog na drugi oblik studiranja ako za to postoje uslovi
+- **Canton Sarajevo**, Normativi i standardi za obavljanje djelatnosti visokog obrazovanja na području Kantona Sarajevo, čl. 9 st. 1 (Službene novine Kantona Sarajevo 41/26) [source](https://unsa.ba/sites/default/files/dodatak/2026-10/Normativi%20i%20standardi%20-%2015.%2010.%202026..pdf)
+  > Studentima treba da se omogući upis na studijski program na daljinu pod istim uslovima koji važe za studijske programe koji se realizuju na tradicionalan način studiranja.
+- **Canton Sarajevo**, Zakon o visokom obrazovanju, čl. 3 tač. lll (Službene novine Kantona Sarajevo 36/22, 28/25) [source](https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf)
+  > "studij na daljinu" znači formalizovan sistem edukacije samofinansirajućih studenata
 
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 

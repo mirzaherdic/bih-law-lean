@@ -1,0 +1,142 @@
+{
+  "id": "ks-nvo-21",
+  "module": "KsNvo21",
+  "title": "KS Normativi i standardi 41/26 čl. 21 st. 1: staff of the student office, by the number of students",
+  "act_dir": "canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-obrazovanja-na-podrucju-kantona-sarajevo",
+  "act": "Normativi i standardi za obavljanje djelatnosti visokog obrazovanja na području Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "canton_name": "Sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 41/26",
+  "version": "41/26 as published (no amending act found, MH-3009)",
+  "situation": {
+    "name": "Office",
+    "doc": "The student office of a higher education institution or member, by its number of enrolled students."
+  },
+  "measures": [
+    {
+      "field": "students",
+      "name": "broj studenata",
+      "unit": "student",
+      "evidence": {
+        "article": "čl. 21 st. 1",
+        "quote": "Broj studenata | Broj ostalih zaposlenika u studentskoj službi"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Staff",
+    "doc": "the number of employees of the student office, its head included",
+    "values": [
+      {
+        "ctor": "n1",
+        "label": "1"
+      },
+      {
+        "ctor": "n2",
+        "label": "2"
+      },
+      {
+        "ctor": "n3",
+        "label": "3"
+      },
+      {
+        "ctor": "n4",
+        "label": "4"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every student office: st. 1 sets the number of employees on the basis of the enrolled students",
+    "evidence": {
+      "article": "čl. 21 st. 1",
+      "quote": "Broj zaposlenika u studentskim službama utvrđuje se na bazi upisanih studenata"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 21 st. 1 row 1",
+      "norm": "canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-obrazovanja-na-podrucju-kantona-sarajevo#cl-21-1.2",
+      "when": [
+        [
+          "le",
+          "students",
+          350
+        ]
+      ],
+      "out": "n1",
+      "evidence": "do 350 studenata | 1"
+    },
+    {
+      "cite": "čl. 21 st. 1 row 2",
+      "norm": "canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-obrazovanja-na-podrucju-kantona-sarajevo#cl-21-1.3",
+      "when": [
+        [
+          "ge",
+          "students",
+          351
+        ],
+        [
+          "le",
+          "students",
+          800
+        ]
+      ],
+      "out": "n2",
+      "evidence": "od 351 do 800 studenata | 2"
+    },
+    {
+      "cite": "čl. 21 st. 1 row 3",
+      "norm": "canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-obrazovanja-na-podrucju-kantona-sarajevo#cl-21-1.4",
+      "when": [
+        [
+          "ge",
+          "students",
+          801
+        ],
+        [
+          "le",
+          "students",
+          1300
+        ]
+      ],
+      "out": "n3",
+      "evidence": "od 801 do 1.300 studenata | 3"
+    },
+    {
+      "cite": "čl. 21 st. 1 row 4",
+      "norm": "canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-obrazovanja-na-podrucju-kantona-sarajevo#cl-21-1.5",
+      "when": [
+        [
+          "ge",
+          "students",
+          1301
+        ]
+      ],
+      "out": "n4",
+      "evidence": "od 1.301 i više studenata | 4"
+    }
+  ],
+  "readings": [
+    "Measure: the enrolled students of all the cycles and programmes st. 1 lists, a whole number. 'do 350' includes 350, because the next row starts at 351; both ends of the two middle rows are included.",
+    "The last row gives four employees from 1.301 students; st. 2 adds to that number and is not a second number for the same office."
+  ],
+  "outside": [
+    {
+      "article": "čl. 21 st. 2",
+      "quote": "za svakih narednih 500 studenata vrši prijem jednog zaposlenika",
+      "status": "unsupported",
+      "why": "a computed number: one more employee for each further 500 students"
+    },
+    {
+      "article": "čl. 21 st. 3",
+      "quote": "mogu imati i veći broj zaposlenika naznačenih u tabeli iz stava (1) ovog člana",
+      "status": "unsupported",
+      "why": "a permission to exceed the table for specific needs, no count"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

@@ -1,0 +1,192 @@
+{
+ "issue": "MH-3480",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton Sarajevo norms for higher education 41/26 and the co-financing law 17/24, within themselves and against the cantonal, FBiH and state acts they meet",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-obrazovanja-na-podrucju-kantona-sarajevo",
+   "fingerprint": "cafcb84836d71b7b69c716ca4d110a6714f7a6fc400a73dbcca561e1dccde89c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-privremenom-preuzimanju-sufinansiranja-institucija-kulture-i-obrazovanja-ciji-je-osnivac-bosna-i-hercegovina",
+   "fingerprint": "a2279a24f50ce9ae3bc088bc323063d6ce2d495894de3afe0f7fd2428c5056b1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Norms 41/26 (all)",
+     "law 17/24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3480-ks-higher-education-norms.md"
+    ],
+    "note": "Every article read and compared within the acts and with the acts named in the leads file; dropped pairs are there. Questions that depend on the collective agreements 10/24 and 27/26, not in the corpus, stay open.",
+    "findings": [
+     "BIH-4102",
+     "BIH-4103"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Norms čl. 6, 7, 23 st. 3, 25",
+     "law čl. 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3480-ks-higher-education-norms.md"
+    ],
+    "note": "The groups of sciences and kinds of exercises each have one row with one number; the seven institutions of 17/24 are divided between two channels of payment without overlap. No second norm sorts the same categories to another outcome, except čl. 7 st. 5 and 6 (BIH-4102, semantic)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Norms čl. 21 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3480-ks-higher-education-norms.md",
+     "scripts/discovery/schedules/ks-nvo-21.json",
+     "BihLaw/Discovery/KsNvo21.lean"
+    ],
+    "note": "Student office staff by number of students: fresh Lean search, no overlap, no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only ks-nvo-21"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Norms čl. 6 st. 2, 7 st. 3, 4, 14 st. 7, 16 st. 3, 6–10, 20 st. 2, 21 st. 2, 22 st. 3, 5, 23 st. 1, 3, 25 st. 2, 3, 26 st. 4, 29 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3480-ks-higher-education-norms.md"
+    ],
+    "note": "Percentages over a table's number, computed coefficients, ranges of area, and counts in units the tool does not take (library users, library units, computers, m²). Read by hand only: the bands of čl. 22 st. 3 adjoin; in čl. 23 st. 1 'do 200' and 'do 300' are floors that do not clash."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Norms čl. 5 st. 5, 8 st. 4, 11 st. 3, 13 st. 2, 3",
+     "law 17/24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3480-ks-higher-education-norms.md"
+    ],
+    "note": "Single limits or ranges with one outcome; 17/24 holds no amount."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Norms 41/26 (all)",
+     "law 17/24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3480-ks-higher-education-norms.md"
+    ],
+    "note": "Joined conditions and in-text references read. The wrong references of čl. 22 st. 6 and 23 st. 4 leave their rules alive.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Norms 41/26 (all)",
+     "law 17/24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3480-ks-higher-education-norms.md"
+    ],
+    "note": "Every duty read with what it needs; none requires something the acts make unavailable. Minimum staff and the 35% ceiling can be met together (leads file).",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Norms 41/26 (all)",
+     "law 17/24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3480-ks-higher-education-norms.md"
+    ],
+    "note": "definitions.py: 3 definitions, 2 aliases, no circle, no pair. Read by hand: 'studij na daljinu' (čl. 8 st. 4) beside 'nastava na daljinu' (čl. 5 st. 1 c) are two terms; the law's own definition of distance study is in another act (BIH-4103).",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-obrazovanja-na-podrucju-kantona-sarajevo corpus/canton-sarajevo/zakon-o-privremenom-preuzimanju-sufinansiranja-institucija-kulture-i-obrazovanja-ciji-je-osnivac-bosna-i-hercegovina"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Norms čl. 1, 3, 6, 7, 20–23, 25",
+     "law čl. 1, 2, 5, 6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3480-ks-higher-education-norms.md"
+    ],
+    "note": "The acts' express domains read against their provisions. The dash for part-time lines in art and medicine (čl. 6) and the undated three years of čl. 25 st. 6 are unclear wording, not a case the act promises to settle without an outcome; a commission interprets the Norms (law on higher education čl. 172a st. 2)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Norms čl. 25 st. 6, 36 and the adopting decision čl. 2",
+     "law čl. 2 st. 2, 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3480-ks-higher-education-norms.md"
+    ],
+    "note": "The Norms are in force from 1. 10. 2026, before publication on 15. 10. 2026; no text read forbids that for a decision of the Government (leads file). The norms of both candidates govern together today."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Norms čl. 20 st. 2, 21–23"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3480-ks-higher-education-norms.md"
+    ],
+    "note": "Floors for several kinds of non-teaching staff under one ceiling of 35% of a total that the institution itself can raise: different measures (students, users, computers, m²), no tool takes them. Read by hand: they can be met together."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "law 17/24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3480-ks-higher-education-norms.md"
+    ],
+    "note": "No shares or composition rules."
+   }
+  ]
+ }
+}

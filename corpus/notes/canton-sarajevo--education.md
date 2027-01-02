@@ -66,7 +66,7 @@ Acts: `canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-o
 - **Space**: at least 75% of the optimal area (čl. 25 st. (3)); existing institutions have three years (st. (6)), with no starting day.
 - **17/24**: čl. 4 has two items a) (the norms stand on the article). Čl. 5 st. (2) cites 'člana 2. tač. c) do g)' without the paragraph. Čl. 8 applies the law on institutions (`fbih/uredba-sa-zakonskom-snagom-o-ustanovama`) and the founding acts at the
   level of BiH 'accordingly'. The Ministry's internal rulebook that carries the law out is MH-3176.
-- **Coverage**: all 36 and 9 articles, 342 and 30 norms, no unit unread. Next: candidate search MH-3480.
+- **Coverage**: all 36 and 9 articles, 342 and 30 norms, no unit unread. Searched in MH-3480: BIH-4102 (čl. 7 st. 5 and 6), BIH-4103 (distance study); certification MH-3643; what was dropped and why: `documentation/leads/mh-3480-ks-higher-education-norms.md`.
 
 ## Admission of school workers, enrolment, recognition of certificates: norms (MH-3178)
 

@@ -30194,6 +30194,40 @@
       "known": []
     },
     {
+      "id": "ks-nvo-21",
+      "title": "KS Normativi i standardi 41/26 čl. 21 st. 1: staff of the student office, by the number of students",
+      "module": "BihLaw.Discovery.KsNvo21",
+      "rules": 4,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 21 st. 2",
+          "status": "unsupported",
+          "why": "a computed number: one more employee for each further 500 students"
+        },
+        {
+          "article": "čl. 21 st. 3",
+          "status": "unsupported",
+          "why": "a permission to exceed the table for specific needs, no count"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "ks-pou-69",
       "title": "KS Zakon o predškolskom odgoju i obrazovanju čl. 69 st. 1–2: how long an educator with secondary or post-secondary education found in the post may stay, by years of service",
       "module": "BihLaw.Discovery.KsPou69",
