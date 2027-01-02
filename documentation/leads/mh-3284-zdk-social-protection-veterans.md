@@ -70,3 +70,10 @@ veterans (54/19), on veterans (33/04, the parts on rights and procedure), on war
 ## Schedules
 
 `zdk-szz-50-52` finds BIH-4337. `zdk-szz-116` (start of the cash aid) and `zdk-szz-32` (care allowance): no overlap, no gap. Shares of the average pay (A čl. 25, 27, 48, 50 st. 2) are computed values the grid does not take.
+
+## Cross-check (MH-3951)
+
+- **BIH-4325, BIH-4326, BIH-4327**: certified.
+- **BIH-4328**: proved twice, left a candidate. Whether the child has the training 'po nekom drugom osnovu' (36/99 čl. 29 st. 1) depends on the FBiH law on
+  professional rehabilitation (9/10), which is not in the corpus: the question of BIH-4473 (`mh-3310-zzh-social-protection.md`, "Certifying"). The unofficial copy
+  linked there names no age (čl. 3, 8) and no longest time (čl. 11). MH-3969 ingests it and should then settle BIH-4328, and look again at BIH-2132 (certified, same assumption).

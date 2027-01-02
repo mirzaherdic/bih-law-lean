@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3951 · Cross-check: BIH-4325, 4326 and 4327 certified (Zeničko-dobojski kanton, permanent allowance: amount, property, car or business); BIH-4328 proved twice, stays a candidate until the FBiH law on professional rehabilitation (9/10, MH-3969) shows whether the child has the training on another ground.
 - 2027-01-02 · MH-3956 · Cross-check: BIH-4427 (late claim for unemployment benefit, Kanton 10) and BIH-4431 (exactly five years at work) certified; BIH-4428 (jobless company owner) proved twice, stays a candidate: whom federal čl. 3 st. 2 means is open
 - 2027-01-02 · MH-3954 · Cross-check certifies BIH-4398 (Tuzla lists of veterans' rights with health data) and BIH-4399 (Tuzla bar after a conviction without limit of time)
 - 2027-01-02 · MH-3885 · Labour: BIH-2539, 2540, 2605 and 2607 (institutions of BiH: severance, travel, overtime) proved once; BIH-2526 rejected, no genuine conflict on either reading; cross-check filed.
