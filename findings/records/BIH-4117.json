@@ -27,5 +27,9 @@
       "quote": "od 25 do 30 razrednih odjela | 4 sat"
     }
   ],
-  "explanation": "Two rows of one table share the number 25: an institution with more than two programmes and exactly 25 classes must count 3 hours a week for the timetabler under the one and 4 under the other. Both rows stand in one paragraph, neither is later and the conditions cross, so no priority rule decides. Doubts: a slip for '26' is likely, since the other bands do not overlap ('do 16', 'od 17', 'iznad 30'), and it can be asked whether the plain sense corrects it; the hours may be read as a norm that the school may exceed, in which case 4 hours would honour both rows."
+  "explanation": "Formalized in MH-3651 (BihLaw.Findings.Bih4117.conflict, GenuineConflict). Two rows of one table share the number 25: an institution with more than two programmes and exactly 25 classes must count 3 hours a week for the timetabler under the one and 4 under the other. Witness: a secondary school with three programmes and 25 classes; the rows meet there only (overlap_only_at_25). Priority: one paragraph of one act, the rows cross (20 classes: the first only; 28: the second only), no clause. Reading of 'do': the table itself shows that it includes its end, since 16 classes have a row only if 'do 16' includes 16 (the next row is 'od 17') and 30 only if 'do 30' includes 30 (the next is 'iznad 30'). Read as below 25 the rows never meet (apart_if_exclusive). Reading of the hours: a row fixes them, since they are part of the 40-hour week the director's decision adds up 'sukladno ovom Pravilniku' (čl. 2, 18); read as a least number, 4 hours would honour both (both_met_if_minimum). Doubt that remains: '25' in the second row is probably a slip for '26', since the other rows share no number; then nothing collides (apart_if_slip). The text was not corrected, and the slip could also be in the first row ('24'), so the plain sense does not say whether a school with 25 classes counts 3 hours or 4. Severity low: one hour a week, one number of classes.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4117",
+    "theorem": "BihLaw.Findings.Bih4117.conflict"
+  }
 }

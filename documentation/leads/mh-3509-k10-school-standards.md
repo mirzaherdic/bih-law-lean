@@ -13,6 +13,8 @@ secondary one 7/06, and the class size rulebooks 5/21 (primary, secondary). The 
 | BIH-4117 | Timetabler with exactly 25 classes: 3 and 4 hours (secondary 7/06 čl. 8) |
 | BIH-4118 | Speech therapist: 45 hours of tasks in a 40-hour week (primary 7/06 čl. 11) |
 
+MH-3651: BIH-4114, 4115, 4117 and 4118 proved once; the readings they rest on are in each `explanation`.
+
 ## Dismissed, with the reason
 
 - **Regular class, 25 as a rule and at most 30 (9/02 čl. 4) against 14 to 28 (5/21 čl. 3).** A class of 25 honours both; so does any class up to 28 where there is one class of the grade.

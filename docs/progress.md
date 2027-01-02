@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3651 · BIH-4114, 4115, 4117 and 4118 (Kanton 10 class size and school workload bylaws) proved once; all stay candidates; cross-check filed.
 - 2027-01-02 · MH-3544 · BIH-4047, 4048 and 4049 proved once (patient data for the chamber; form of a pharmacy's medicines record), with a control for each open reading; they stay candidates until the cross-check.
 - 2027-01-02 · MH-3650 · BIH-4108, 4109 and 4113 (Kanton Sarajevo higher education rulebooks) proved once on stated readings, BIH-4111 rejected (not a dead rule); cross-check filed
 - 2027-01-02 · MH-3556 · BIH-4101 proved once (Brčko law on banks: fine up to twenty times the damage vs the highest fines of the misdemeanour law), stays a candidate; BIH-4099 and BIH-4100 rejected (consent of a regulatory body of Brčko District: no impossible duty)

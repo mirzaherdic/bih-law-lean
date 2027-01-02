@@ -2,10 +2,10 @@
  "id": "BIH-4117",
  "source": {
   "title": "720bdd68e2586b8a",
-  "explanation": "cefc99703e510c42"
+  "explanation": "21f013d07c9d6d8a"
  },
  "text": {
   "title": "Sedmični sati satničara u srednjoj školi u Kantonu 10 s tačno 25 odjeljenja i više od dva programa: 3 sata ('od 17 do 25') naspram 4 sata ('od 25 do 30') u istoj tabeli (Pravilnik o normi rada 7/06 čl. 8)",
-  "explanation": "Dva reda jedne tabele dijele broj 25: ustanova s više od dva programa i tačno 25 odjeljenja mora za satničara računati 3 sata sedmično prema jednom redu, a 4 prema drugom. Oba reda nalaze se u istom stavu, nijedan nije kasniji, a uslovi se ukrštaju, tako da nijedno pravilo o prednosti ne rješava pitanje. Dvojbe: vjerovatna je omaška umjesto '26', budući da se ostali rasponi ne preklapaju ('do 16', 'od 17', 'iznad 30'), i može se postaviti pitanje da li je jasan smisao ispravlja; sati se mogu tumačiti kao norma koju škola može premašiti, a u tom slučaju bi se s 4 sata ispoštovala oba reda."
+  "explanation": "Formalizirano u MH-3651 (BihLaw.Findings.Bih4117.conflict, GenuineConflict). Dva reda jedne tabele imaju isti broj 25: ustanova s više od dva programa i tačno 25 odjeljenja mora satničaru računati 3 sata sedmično prema jednom redu, a 4 prema drugom. Primjer: srednja škola s tri programa i 25 odjeljenja; redovi se susreću samo tu (overlap_only_at_25). Prednost: jedan stav jednog akta, redovi se ukrštaju (20 odjeljenja: samo prvi; 28: samo drugi), nema klauzule. Tumačenje riječi 'do': sama tabela pokazuje da ona uključuje svoju krajnju vrijednost, jer 16 odjeljenja ima red samo ako 'do 16' uključuje 16 (sljedeći red je 'od 17'), a 30 samo ako 'do 30' uključuje 30 (sljedeći je 'iznad 30'). Ako se tumači kao manje od 25, redovi se nikada ne susreću (apart_if_exclusive). Tumačenje sati: red ih fiksira, jer su dio 40-satne sedmice koju direktorova odluka zbraja 'sukladno ovom Pravilniku' (čl. 2, 18); ako se tumači kao najmanji broj, 4 sata bi zadovoljila oba reda (both_met_if_minimum). Dvojba koja ostaje: '25' u drugom redu vjerovatno je omaška umjesto '26', budući da ostali redovi nemaju nijedan zajednički broj; tada ništa nije u sukobu (apart_if_slip). Tekst nije ispravljen, a omaška bi mogla biti i u prvom redu ('24'), tako da jasno značenje teksta ne kaže da li škola s 25 odjeljenja računa 3 sata ili 4. Težina niska: jedan sat sedmično, jedan broj odjeljenja."
  }
 }

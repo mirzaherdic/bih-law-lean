@@ -104,6 +104,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     excess, when the paragraphs around it are about nothing else. An inference: prove the printed threshold alone as a control.
   - **Something to be returned by a day, and 'ne vraća se' on a ground that arises later** (the second-ranked bidder's deposit, RS rulebook 91/20 čl. 55; MH-3676, BIH-4202, rejected): in one article the second paragraph is an
     exception, and where its cases come after the day it also covers the time until the ground is known. No impossible duty. An inference: prove the paragraphs side by side as a control.
+  - **A table whose rows add up to more than the total it prints** (45 hours of tasks in a week of 40, Kanton 10 rulebook 7/06 čl. 11; MH-3651, BIH-4118, proved once): work out which single rows could be misprinted. Where two or more
+    could, the plain sense corrects nothing. Prove as controls the rows as upper limits, and an hour of another length where the act uses one. Rows that add up to less than the total can be met.
   - **A list 'čuva se do isteka' a time, and a later duty to take someone from it** (reserve list, state civil service law čl. 28 st. 5, 29 st. 5; MH-2290, BIH-2485, proved twice): the end of the list, or the least time of keeping it. With
     'najduže' it is an upper limit (BIH-1426, 1446, certified). Prove both; without words that decide, the finding stays a `candidate`.
   - **Several acts joined by 'i' under one 'dužno je da'** that exclude each other (keep, sell, give up an inherited weapon; RS weapons law čl. 52 st. 1; MH-3549, BIH-4070, rejected): see whether the act puts 'i' before the last point

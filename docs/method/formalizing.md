@@ -93,6 +93,9 @@ exception of the permission only under the four conditions of `conflicts.md`, "A
   giving way where a law leaves the matter to the single act. Without words that decide, the finding stays a `candidate`, also after a cross-check.
 - Two bylaws of one legal order, **neither issued under the other** (two rulebooks under one law, BIH-0592), stay
   equal: `posterior` and `specialis` apply across their issuers as across any two acts; set no `outranks`.
+- **A minister's rulebook against an earlier Government decision on a matter the law leaves to the Government** (number of pupils in a class, Kanton 10 law čl. 8, 17; MH-3651, BIH-4114, 4115, proved once): the clause says
+  who sets the rule, not which text prevails, so *posterior* alone may or may not decide. Look whether the decision calls itself the basis for further rules. Prove both, the decision with `outranks` and the two as equals; without
+  words that decide, the finding stays a `candidate`, also after a cross-check. Whether the minister could act at all is a `competence` candidate of its own.
 - If the higher bylaw's norm is also strictly narrower than the lower one, or its act later (a new decree that keeps
   an earlier instruction in force), the framework settles the pair for it, unlike a bylaw against its law
   (`unsettled_of_rank_ne`). Do not reject on that `Settled` theorem alone: keep the candidate, write the doubt in its
