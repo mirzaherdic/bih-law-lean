@@ -24,7 +24,7 @@
       "quote": "(brisano)"
     }
   ],
-  "explanation": "The fine is for not charging an amount set in accordance with čl. 160 of this law. The law of 9/22 deleted čl. 140 to 149 and 151 to 160 and left the fine, so no amount is set 'u skladu s članom 160', and no one can commit the offence as described; the fine of the responsible person in st. 2 falls with it. The duty to charge now stands in the federal law 52/22 čl. 33, with its own fine in čl. 44; that one is BIH-2509. Doubt: a court may read the reference as one to the federal rule that took the place of čl. 160; in a penal provision that widens the offence. The deletion is certain (9/22). The wording of čl. 186 comes from the 10/05 text, which 2/06, not found, may have changed.",
+  "explanation": "The fine is for not charging an amount set in accordance with čl. 160 of this law. The law of 9/22 deleted čl. 140 to 149 and 151 to 160 and left the fine, so no amount is set 'u skladu s članom 160', and no one can commit the offence as described; the fine of the responsible person in st. 2 falls with it. The duty to charge now stands in the federal law 52/22 čl. 33, with its own fine in čl. 44; that one is BIH-2509. Doubt: a court may read the reference as one to the federal rule that took the place of čl. 160; in a penal provision that widens the offence. The deletion is certain (9/22). The wording of čl. 186 comes from the 10/05 text, which 2/06, not found, may have changed. Proved once in MH-3778 (BihLaw.Findings.Bih4373.defect, DeadRule): the amount must be set by a decision of the Government and left to it by čl. 160, and a deleted article leaves nothing to anybody; the fine of the responsible person falls with it (defect_st2). The doubt does not save the item by itself: 9/22 čl. 5 has the federal law 52/22 apply to what the cantonal law does not regulate, but its čl. 33 sets the amounts itself and names no decision of the Government, so the item is dead with that article in the place of čl. 160 too (dead_by_federal_article, as BIH-2509). It would have cases only if the amounts of federal čl. 33 were meant and the words on the decision were a slip (live_if_federal_amounts), or if a decision from before the deletion still counted (live_if_old_decision); BIH-2509 records one web search for such a decision, without result. In force as deleted since 18 October 2022; 9/22 čl. 1 and 5 were reread in the gazette.",
   "status": "candidate",
   "found_in": "MH-3290",
   "found_at": "2027-01-02",
@@ -32,5 +32,9 @@
     "rule_norm": 1,
     "condition": "u skladu s članom 160. ovoga zakona",
     "why_unsatisfiable": "čl. 160 has no text since 9/22, so no amount can be set in accordance with it and the conduct that the fine punishes cannot occur"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih4373",
+    "theorem": "BihLaw.Findings.Bih4373.defect"
   }
 }

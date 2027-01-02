@@ -79,6 +79,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     over ('da nije u radnom odnosu') is read beside the special one of the same sentence, as meant for other cases, where the act elsewhere assumes the special one is met. An inference: say so, and prove the literal reading as a control.
   - **'Korisnik prava' in a rule on someone who has lost the right** (13/25 čl. 22, 23 st. 1; MH-3067, BIH-2583, rejected): whoever was given the right by a decision, where the rule itself says that the right does not belong to this
     person. Then it is superfluous, not dead. An inference: prove the holder of a right still valid as a control.
+  - **A fine that cites a deleted article** (Srednjobosanski kanton, social protection law čl. 184, 186; MH-3778, also BIH-0731): dead where the article alone supplies an element ('koja, u smislu člana 40. …, nije podobna', BIH-4374; an amount set under it,
+    BIH-4373, both proved once). Not where the sentence names offender, act and missing consent itself and the reference adds nothing (BIH-4375, rejected). An inference: prove the other reading as a control, and the law that took the article's place read in its stead.
   - **A certificate 'o izmirenim obavezama'** is no impossible duty for a debtor that owes: read first who issues it and from what. Where the law has it issued on request from the official record, with no
     condition that nothing is owed, it can always be filed. An inference: prove the strict reading as a control (MH-2447, BIH-3699; MH-2461, BIH-3711, both rejected).
     Where the one who must file it is not the debtor, also read whether the authority gives it the data.

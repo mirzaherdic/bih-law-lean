@@ -2,13 +2,13 @@
  "id": "BIH-4374",
  "source": {
   "title": "c4dee53e7262f412",
-  "explanation": "8d22518e3c1ed890",
+  "explanation": "dc016e55dfc0a274",
   "defect.condition.0": "b0f9f3d7ebfe277f",
   "defect.why_unsatisfiable.0": "a89cc20d20b9a903"
  },
  "text": {
   "title": "Novčana kazna za direktora centra u Srednjobosanskom kantonu koji smjesti lice u porodicu 'koja, u smislu člana 40. ovoga zakona, nije podobna' (SBK Zakon o socijalnoj zaštiti čl. 184): čl. 40 je brisan",
-  "explanation": "Novčana kazna propisana je za smještaj lica u porodicu koja nije podobna u smislu čl. 40. Taj član je brisan, tako da zakon više ne kaže koja porodica nije podobna i niko ne može počiniti prekršaj onako kako je opisan. Podobnost je sada uređena federalnim Zakonom o hraniteljstvu, čl. 17 do 19, koji propisuje novčanu kaznu za hranitelja (čl. 55) i, za druge radnje, za centar (čl. 56), ali ne i za ovaj smještaj: slučaj ostaje bez novčane kazne. Dvojba: upućivanje se može tumačiti kao upućivanje na federalne uslove; kaznena odredba ne tumači se tako široko. Brisanje je izvjesno. Formulacija čl. 184 potiče iz teksta 10/05, koji je 2/06, koji nije pronađen, mogao izmijeniti.",
+  "explanation": "Novčana kazna propisana je za smještaj lica u porodicu koja nije podobna u smislu člana 40. Taj član je brisan, tako da zakon više ne određuje koja porodica nije podobna i niko ne može počiniti prekršaj onako kako je opisan. Podobnost je sada uređena federalnim Zakonom o hraniteljstvu čl. 17 do 19, koji propisuje novčanu kaznu za hranitelja (čl. 55) i, za druge radnje, za centar (čl. 56), ali ne i za ovaj smještaj: slučaj ostaje bez novčane kazne. Dvojba: upućivanje se može tumačiti kao upućivanje na federalne uslove; kaznena odredba ne tumači se tako široko. Brisanje je izvjesno. Tekst člana 184 potiče iz teksta 10/05, koji je 2/06, koji nije pronađen, možda izmijenio. Dokazano jednom u MH-3778 (BihLaw.Findings.Bih4374.defect, DeadRule): 'u smislu člana 40.' čini taj član mjerilom nepodobnosti, a budući da je brisan, on nema osnova. Tačka bi imala slučajeve primjene ako bi na njihovo mjesto došli osnovi iz federalnog čl. 18 (live_if_federal_grounds), ili ako bi se 'nije podobna' tumačilo u uobičajenom značenju bez upućivanja (live_if_ordinary_meaning). U prilog prvom govori to što 3/18 slijedi federalni zakon o hraniteljstvu, koji poziva kantone da usklade svoje propise (čl. 60); protiv toga govori to što 3/18 ne imenuje taj zakon, što 9/22 čl. 5 upućuje samo na federalni zakon o pomoći porodicama sa djecom, te Zakon o prekršajima čl. 4. Brisan od 25. aprila 2018. (3/18 čl. 1, ponovo pročitan u službenom glasilu; zakon se primjenjuje od 23. marta 2018.).",
   "defect.condition.0": "koja, u smislu člana 40. ovoga zakona, nije podobna primiti ga na smještaj",
   "defect.why_unsatisfiable.0": "čl. 40 nema teksta, tako da nijedna porodica nije nepodobna u smislu tog člana"
  }

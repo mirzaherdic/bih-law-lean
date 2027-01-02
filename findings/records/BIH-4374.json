@@ -24,7 +24,7 @@
       "quote": "(brisano)"
     }
   ],
-  "explanation": "The fine is for placing a person in a family unsuitable within the meaning of čl. 40. That article was deleted, so the law no longer says which family is unsuitable and nobody can commit the offence as described. Suitability is now in the federal Zakon o hraniteljstvu čl. 17 to 19, which fines the foster carer (čl. 55) and, for other acts, the centre (čl. 56), but not this placement: the case is left without a fine. Doubt: the reference may be read as one to the federal conditions; a penal provision is not read so widely. The deletion is certain. The wording of čl. 184 comes from the 10/05 text, which 2/06, not found, may have changed.",
+  "explanation": "The fine is for placing a person in a family unsuitable within the meaning of čl. 40. That article was deleted, so the law no longer says which family is unsuitable and nobody can commit the offence as described. Suitability is now in the federal Zakon o hraniteljstvu čl. 17 to 19, which fines the foster carer (čl. 55) and, for other acts, the centre (čl. 56), but not this placement: the case is left without a fine. Doubt: the reference may be read as one to the federal conditions; a penal provision is not read so widely. The deletion is certain. The wording of čl. 184 comes from the 10/05 text, which 2/06, not found, may have changed. Proved once in MH-3778 (BihLaw.Findings.Bih4374.defect, DeadRule): 'u smislu člana 40.' makes that article the measure of unsuitability, and deleted it has no grounds. The item would have cases if the grounds of federal čl. 18 took its place (live_if_federal_grounds), or if 'nije podobna' were read in its ordinary meaning without the reference (live_if_ordinary_meaning). For the first speaks that 3/18 follows the federal fostering law, which calls on the cantons to align their rules (čl. 60); against it, that 3/18 does not name that law, that 9/22 čl. 5 refers only to the federal law on support to families with children, and Zakon o prekršajima čl. 4. Deleted since 25 April 2018 (3/18 čl. 1, reread in the gazette; the law applies from 23 March 2018).",
   "status": "candidate",
   "found_in": "MH-3290",
   "found_at": "2027-01-02",
@@ -32,5 +32,9 @@
     "rule_norm": 1,
     "condition": "koja, u smislu člana 40. ovoga zakona, nije podobna primiti ga na smještaj",
     "why_unsatisfiable": "čl. 40 has no text, so no family is unsuitable within its meaning"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih4374",
+    "theorem": "BihLaw.Findings.Bih4374.defect"
   }
 }

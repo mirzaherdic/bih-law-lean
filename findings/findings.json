@@ -241120,7 +241120,7 @@
         "quote": "(brisano)"
       }
     ],
-    "explanation": "The fine is for not charging an amount set in accordance with čl. 160 of this law. The law of 9/22 deleted čl. 140 to 149 and 151 to 160 and left the fine, so no amount is set 'u skladu s članom 160', and no one can commit the offence as described; the fine of the responsible person in st. 2 falls with it. The duty to charge now stands in the federal law 52/22 čl. 33, with its own fine in čl. 44; that one is BIH-2509. Doubt: a court may read the reference as one to the federal rule that took the place of čl. 160; in a penal provision that widens the offence. The deletion is certain (9/22). The wording of čl. 186 comes from the 10/05 text, which 2/06, not found, may have changed.",
+    "explanation": "The fine is for not charging an amount set in accordance with čl. 160 of this law. The law of 9/22 deleted čl. 140 to 149 and 151 to 160 and left the fine, so no amount is set 'u skladu s članom 160', and no one can commit the offence as described; the fine of the responsible person in st. 2 falls with it. The duty to charge now stands in the federal law 52/22 čl. 33, with its own fine in čl. 44; that one is BIH-2509. Doubt: a court may read the reference as one to the federal rule that took the place of čl. 160; in a penal provision that widens the offence. The deletion is certain (9/22). The wording of čl. 186 comes from the 10/05 text, which 2/06, not found, may have changed. Proved once in MH-3778 (BihLaw.Findings.Bih4373.defect, DeadRule): the amount must be set by a decision of the Government and left to it by čl. 160, and a deleted article leaves nothing to anybody; the fine of the responsible person falls with it (defect_st2). The doubt does not save the item by itself: 9/22 čl. 5 has the federal law 52/22 apply to what the cantonal law does not regulate, but its čl. 33 sets the amounts itself and names no decision of the Government, so the item is dead with that article in the place of čl. 160 too (dead_by_federal_article, as BIH-2509). It would have cases only if the amounts of federal čl. 33 were meant and the words on the decision were a slip (live_if_federal_amounts), or if a decision from before the deletion still counted (live_if_old_decision); BIH-2509 records one web search for such a decision, without result. In force as deleted since 18 October 2022; 9/22 čl. 1 and 5 were reread in the gazette.",
     "status": "candidate",
     "found_in": "MH-3290",
     "found_at": "2027-01-02",
@@ -241128,6 +241128,10 @@
       "rule_norm": 1,
       "condition": "u skladu s članom 160. ovoga zakona",
       "why_unsatisfiable": "čl. 160 has no text since 9/22, so no amount can be set in accordance with it and the conduct that the fine punishes cannot occur"
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4373",
+      "theorem": "BihLaw.Findings.Bih4373.defect"
     }
   },
   {
@@ -241156,7 +241160,7 @@
         "quote": "(brisano)"
       }
     ],
-    "explanation": "The fine is for placing a person in a family unsuitable within the meaning of čl. 40. That article was deleted, so the law no longer says which family is unsuitable and nobody can commit the offence as described. Suitability is now in the federal Zakon o hraniteljstvu čl. 17 to 19, which fines the foster carer (čl. 55) and, for other acts, the centre (čl. 56), but not this placement: the case is left without a fine. Doubt: the reference may be read as one to the federal conditions; a penal provision is not read so widely. The deletion is certain. The wording of čl. 184 comes from the 10/05 text, which 2/06, not found, may have changed.",
+    "explanation": "The fine is for placing a person in a family unsuitable within the meaning of čl. 40. That article was deleted, so the law no longer says which family is unsuitable and nobody can commit the offence as described. Suitability is now in the federal Zakon o hraniteljstvu čl. 17 to 19, which fines the foster carer (čl. 55) and, for other acts, the centre (čl. 56), but not this placement: the case is left without a fine. Doubt: the reference may be read as one to the federal conditions; a penal provision is not read so widely. The deletion is certain. The wording of čl. 184 comes from the 10/05 text, which 2/06, not found, may have changed. Proved once in MH-3778 (BihLaw.Findings.Bih4374.defect, DeadRule): 'u smislu člana 40.' makes that article the measure of unsuitability, and deleted it has no grounds. The item would have cases if the grounds of federal čl. 18 took its place (live_if_federal_grounds), or if 'nije podobna' were read in its ordinary meaning without the reference (live_if_ordinary_meaning). For the first speaks that 3/18 follows the federal fostering law, which calls on the cantons to align their rules (čl. 60); against it, that 3/18 does not name that law, that 9/22 čl. 5 refers only to the federal law on support to families with children, and Zakon o prekršajima čl. 4. Deleted since 25 April 2018 (3/18 čl. 1, reread in the gazette; the law applies from 23 March 2018).",
     "status": "candidate",
     "found_in": "MH-3290",
     "found_at": "2027-01-02",
@@ -241164,6 +241168,10 @@
       "rule_norm": 1,
       "condition": "koja, u smislu člana 40. ovoga zakona, nije podobna primiti ga na smještaj",
       "why_unsatisfiable": "čl. 40 has no text, so no family is unsuitable within its meaning"
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4374",
+      "theorem": "BihLaw.Findings.Bih4374.defect"
     }
   },
   {
@@ -241193,14 +241201,19 @@
       }
     ],
     "explanation": "The fine for the family names čl. 41 as the rule on consent to important measures. That article was deleted, so the cantonal law no longer has the duty the fine secures. Weaker than the two fines beside it, and the main doubt: the sentence describes the conduct itself (important measures without consent), so a court can apply it without čl. 41; then the rule is alive and only its reference is wrong, which is no finding. The federal Zakon o hraniteljstvu čl. 39 st. 2 now has the duty to settle such questions with the parents or guardian, without naming this breach in its fines (čl. 55). The deletion is certain. The wording of čl. 186 comes from the 10/05 text, which 2/06, not found, may have changed.",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-3290",
     "found_at": "2027-01-02",
     "defect": {
       "rule_norm": 1,
       "condition": "u skladu s članom 41. Zakona",
       "why_unsatisfiable": "čl. 41 has no text, so no consent is required in accordance with it and no measure can breach it"
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4375",
+      "theorem": "BihLaw.Findings.Bih4375.not_dead"
+    },
+    "rejected_reason": "The rule has cases, proved in Lean (MH-3778): BihLaw.Findings.Bih4375.not_dead (¬ DeadRule). The sentence itself names the offender (the family in which the child is placed), the act (important measures on the child's treatment) and what is missing (the consent of a parent, adoptive parent or the guardianship authority). The reference to čl. 41 adds no condition: an offence is not committed 'u skladu s' an article. This is an inference from the words; no clause says it. It is supported by the former text on the page from which the corpus took the 10/05 text (the deleted articles are not in corpus/): the ban on important measures without consent stood in čl. 42, and čl. 41 was on the written consent to the placement, so čl. 41 did not describe the punished act before the deletion either. If the reference is read as describing the consent (only consent given under čl. 41 counts), the item has cases too (live_if_reference_to_consent). Only if the measures must be ones that čl. 41 describes would the rule be dead (dead_if_measures_of_article). It differs from BIH-4374 and BIH-4373, where the cited article alone says which family is unsuitable and who sets the amount. What remains is a wrong reference, a mechanical error and no finding. Not decided: whether 'porodica' can be fined at all (FBiH Zakon o prekršajima čl. 2 st. 6 names natural and legal persons)."
   },
   {
     "id": "BIH-4376",

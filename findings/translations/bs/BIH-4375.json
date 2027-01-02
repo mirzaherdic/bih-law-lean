@@ -3,12 +3,14 @@
  "source": {
   "title": "5180efae2da50361",
   "explanation": "909f572a70112e8a",
+  "rejected_reason": "ab8e7819c476b942",
   "defect.condition.0": "b00a5fa39ea5ca98",
   "defect.why_unsatisfiable.0": "a4b75ac3f94a344e"
  },
  "text": {
   "title": "Novčana kazna za hraniteljsku porodicu u Srednjobosanskom kantonu koja bez saglasnosti poduzima važne mjere prema djetetu, 'u skladu s članom 41. Zakona' (SBK Zakon o socijalnoj zaštiti čl. 186 st. 2): čl. 41 je brisan",
   "explanation": "Novčana kazna za porodicu navodi čl. 41 kao pravilo o saglasnosti za važne mjere. Taj član je brisan, pa kantonalni zakon više ne sadrži obavezu koju novčana kazna osigurava. Nalaz je slabiji od dvije novčane kazne pored njega, a glavna dvojba je sljedeća: rečenica sama opisuje ponašanje (važne mjere bez saglasnosti), pa ga sud može primijeniti bez čl. 41; tada je pravilo i dalje na snazi i samo je njegovo upućivanje pogrešno, što nije nalaz. Federalni Zakon o hraniteljstvu čl. 39 st. 2 sada propisuje obavezu da se takva pitanja rješavaju s roditeljima ili starateljem, a da ovu povredu ne navodi među svojim novčanim kaznama (čl. 55). Brisanje je izvjesno. Tekst čl. 186 potiče iz teksta 10/05, koji je 2/06, koji nije pronađen, mogao izmijeniti.",
+  "rejected_reason": "Pravilo ima slučajeve, dokazane u Leanu (MH-3778): BihLaw.Findings.Bih4375.not_dead (¬ DeadRule). Sama rečenica imenuje počinioca (porodica u koju je dijete smješteno), radnju (važne mjere u pogledu postupanja s djetetom) i ono što nedostaje (saglasnost roditelja, usvojioca ili organa starateljstva). Upućivanje na čl. 41 ne dodaje nikakav uslov: prekršaj se ne čini 'u skladu s' nekim članom. To je zaključak izveden iz riječi; nijedna odredba to ne kaže. U prilog mu govori raniji tekst na stranici s koje je korpus preuzeo tekst 10/05 (brisani članovi nisu u corpus/): zabrana preduzimanja važnih mjera bez saglasnosti nalazila se u čl. 42, a čl. 41 odnosio se na pisanu saglasnost za smještaj, tako da čl. 41 ni prije brisanja nije opisivao kažnjivu radnju. Ako se upućivanje čita kao opis saglasnosti (računa se samo saglasnost data prema čl. 41), tačka također ima slučajeve (live_if_reference_to_consent). Pravilo bi bilo mrtvo samo ako mjere moraju biti one koje opisuje čl. 41 (dead_if_measures_of_article). Razlikuje se od BIH-4374 i BIH-4373, gdje jedino citirani član kaže koja je porodica nepodobna i ko određuje iznos. Ono što preostaje jeste pogrešno upućivanje, mehanička greška, a ne nalaz. Nije odlučeno: može li se 'porodica' uopće novčano kazniti (Zakon o prekršajima FBiH čl. 2 st. 6 imenuje fizička i pravna lica).",
   "defect.condition.0": "u skladu s članom 41. Zakona",
   "defect.why_unsatisfiable.0": "čl. 41 nema teksta, pa se u skladu s njim ne zahtijeva nikakva saglasnost i nijedna mjera ga ne može povrijediti"
  }

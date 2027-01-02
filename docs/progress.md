@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3778 · BIH-4373 and BIH-4374 (Srednjobosanski kanton: fines that cite the deleted čl. 160 and 40) proved once as dead rules; BIH-4375 (čl. 41) rejected: the sentence describes the whole offence without the reference
 - 2027-01-02 · MH-3738 · BIH-4289, 4291, 4292 and 4297 proved once (Unsko-sanski kanton: third-child allowance, training for life and work, price of day care, veterans' leave at exactly 18 months); BIH-4290 rejected: the commissions of čl. 9 are read as the Institute's
 - 2027-01-02 · MH-3689 · Cross-check: BIH-2898, BIH-2901, BIH-2965 and BIH-2971 certified (two fine ranges for one act in the public order laws of ŽZH, HNK and Kanton 10)
 - 2027-01-02 · MH-3749 · BIH-4342, 4343 and 4348 (Herzegovina-Neretva veterans law) each proved once and left candidates, with the other reading proved as a control; cross-check filed
