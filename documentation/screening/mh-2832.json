@@ -1,0 +1,163 @@
+{
+ "issue": "MH-2832",
+ "kind": "sweep",
+ "title": "Brčko Krivični zakon against the penal provisions and the bars on convicted persons in the other Brčko laws",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "040ba36f6619e42a913e3da0201f46b6113a6473a8c5da555bf17b3b9efa7cf9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "2cb13ceaf115ff39c0585671e7d9227ffc98c9e3cb6b816a9e1c3ac318773775",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "K against the penal provisions of other Brčko laws"
+    ],
+    "note": "K against the penal provisions of every other Brčko act in the corpus, P among them. Each act was searched by word for penalties, offences and convictions and the articles found were read; the acts were not read whole. A misdemeanour beside an offence is settled by the Zakon o prekršajima čl. 61 tač. e. Bars later than K prevail as special laws; two earlier ones are candidates. Acts without extracted norms are compared in the leads file and not listed here.",
+    "evidence": [
+     "documentation/leads/mh-2832-brcko-code-other-laws.md"
+    ],
+    "findings": [
+     "BIH-4119",
+     "BIH-4120"
+    ],
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "P čl. 187, 204, 381, 382, 432–436"
+    ],
+    "note": "P against K only: čl. 187 st. 4 is earlier than K and bars after a fine or suspended sentence; the misdemeanours of čl. 432–436 are settled by the Zakon o prekršajima čl. 61 tač. e.",
+    "evidence": [
+     "documentation/leads/mh-2832-brcko-code-other-laws.md"
+    ],
+    "findings": [
+     "BIH-4120"
+    ],
+    "acts": [
+     "brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "K čl. 117–121, 125 and the offences other Brčko laws punish as misdemeanours",
+     "P čl. 187, 204, 381, 382, 432–436"
+    ],
+    "note": "A comparison across two acts; a schedule takes one. Compared by hand. The kind of sentence (fine, suspended, prison) sorts the bars; K čl. 117 st. 2 alone is one exclusion. The cases within K: MH-2347 and MH-2837.",
+    "evidence": [
+     "documentation/leads/mh-2832-brcko-code-other-laws.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "K čl. 117–121, 125 and the offences other Brčko laws punish as misdemeanours",
+     "P čl. 187, 204, 381, 382, 432–436"
+    ],
+    "note": "A comparison across two acts; a schedule takes one. Compared by hand. Five and two years in P čl. 187, ten years in K čl. 119, and the ranges of fines and sentences. The steps of K čl. 125 were searched in MH-2347.",
+    "evidence": [
+     "documentation/leads/mh-2832-brcko-code-other-laws.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "K čl. 117–121, 125 and the offences other Brčko laws punish as misdemeanours",
+     "P čl. 187, 204, 381, 382, 432–436"
+    ],
+    "note": "Read: every bar and penal provision compared keeps a case in which it applies (after a prison sentence at least). Only these provisions were read.",
+    "evidence": [
+     "documentation/leads/mh-2832-brcko-code-other-laws.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "K čl. 117–121, 125 and the offences other Brčko laws punish as misdemeanours",
+     "P čl. 187, 204, 381, 382, 432–436"
+    ],
+    "note": "Read: the duty not to appoint a convicted person (P čl. 187, 433) can be met. Only these provisions were read.",
+    "evidence": [
+     "documentation/leads/mh-2832-brcko-code-other-laws.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "K čl. 117–121, 125 and the offences other Brčko laws punish as misdemeanours",
+     "P čl. 187, 204, 381, 382, 432–436"
+    ],
+    "note": "The provisions compared define no term. The definitions of K were searched in MH-2347, those of P in MH-83."
+   }
+  ],
+  "gap": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "K čl. 117–121, 125 and the offences other Brčko laws punish as misdemeanours",
+     "P čl. 187, 204, 381, 382, 432–436"
+    ],
+    "note": "The pairs compared state no domain to be filled: conduct no offence covers is not punished. The silence of K čl. 207a st. 8 and 207b st. 10 on misdemeanours is a note in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2832-brcko-code-other-laws.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "K čl. 117–121, 125 and the offences other Brčko laws punish as misdemeanours",
+     "P čl. 187, 204, 381, 382, 432–436"
+    ],
+    "note": "Which text governs: K čl. 117 and 119 st. 2 stand since 10/03 and P čl. 187 st. 4 since 11/01, read in the original acts. K 26/16, 13/17 and 50/18 were not read.",
+    "evidence": [
+     "documentation/leads/mh-2832-brcko-code-other-laws.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "K čl. 117–121, 125 and the offences other Brčko laws punish as misdemeanours",
+     "P čl. 187, 204, 381, 382, 432–436"
+    ],
+    "note": "No duties on parts of one whole."
+   }
+  ]
+ }
+}
