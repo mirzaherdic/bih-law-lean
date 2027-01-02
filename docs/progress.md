@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3696 · Proved BIH-4273 to 4276 once (commissions of exactly three in place of a school board, Posavski and Zapadnohercegovački kanton, vs 40 % of each sex), as BIH-4045 and 4046; rejected BIH-4277 (a repeated fail means the grade after the remedial exam); cross-check MH-4075
 - 2027-01-02 · MH-3662 · Proved BIH-4130, 4131, 4132 and 4133 once (an inspector must file a request where a misdemeanour order is possible; FBiH parent caregivers and social protection institutions, Kanton 10 and Posavina social care); 4132 and 4133 stay candidates because the cantonal laws also let the inspector impose the penalty
 - 2027-01-02 · MH-3679 · BIH-4215, 4217 and 4218 proved once (RS prison house rules); BIH-4214 and 4216 rejected
 - 2027-01-02 · MH-3704 · Certify: BIH-4284 (FBiH demobilised veterans čl. 21 st. 2 / čl. 26 st. 1 b) proved once, stays a candidate; entry-only, one-income and shared-cases readings proved as controls; cross-check MH-4076

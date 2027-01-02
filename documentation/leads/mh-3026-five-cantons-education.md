@@ -26,6 +26,8 @@ BIH-4269 to 4276 have one legal question: whether a commission of exactly three 
 alike. The commissions of three in the school laws of the other cantons were not looked at here.
 BIH-4045 and 4046 were proved once in MH-3545, and BIH-4269 to 4272 in MH-3695 with the same answers; all wait for a cross-check.
 
+MH-3696 proved BIH-4273 to 4276 once, like BIH-4045 and 4046, and rejected BIH-4277: čl. 52 st. 2 means the failing grade that still stands after the remedial exam (čl. 38 st. 1, 50).
+
 ## Joint compliance: what was asked
 
 | Body | Provisions | Result |
