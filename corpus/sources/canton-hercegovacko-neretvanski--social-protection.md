@@ -56,3 +56,25 @@ Bosnian editions; each has a Croatian one beside it, not read.
 - Not found: the Minister's first instruction on the regulation (8. 4. 2025, broj 01-02-890/25-10; on neither list, ended by 8/26), and the days on which the Government consented to the two rulebooks
   of 12/25, on which their entry into force depends (they apply from 7. 8. 2025 in any case).
 - Superseded and not ingested: the rulebooks on housing 2/19, 7/21, 2/23, self-employment 7/23, fees 10/22 and rehabilitation 2/19, 6/22. The other by-laws on the lists: MH-3293.
+
+## By-laws on veterans of Hercegovačko-neretvanski kanton, part 2 (MH-3293)
+
+Same recipe; files, SHA-256 and notes in `scripts/corpus/hnk_veterans_bylaws_aid_notes.py`. Read on 2027-01-02 from the list `mbhnz-akti-5`, Bosnian editions.
+
+| Act | Gazette | File |
+|---|---|---|
+| Pravilnik … na jednokratnu novčanu pomoć pri liječenju i … za stanje socijalne potrebe | 7/24, item 316 | layer |
+| Pravilnik … na sufinansiranje troškova smještaja u gerijatrijske centre | 7/23, item 489 | scan |
+| Pravilnik … na doškolovanje, stručno osposobljavanje i prekvalifikaciju | 2/19, item 140 | scan |
+| Pravilnik … na ortopedska i druga pomagala | 1/19, item 80; 6/21, item 412 | scans |
+| Pravilnik … na zdravstveno osiguranje, with Obrazac 1 and 2 | 8/18, item 594 | layer |
+| Pravilnik … za pokrivanje troškova sahrane/dženaze | 8/18, item 593; 12/22, item 838 | scans |
+| Pravilnik … za … podizanje nadgrobnog spomenika/nišana ili spomen obilježja | 9/18, item 653 | scan |
+
+- **Not found: 4/19 on the orthopaedic aids.** 6/21 cites that rulebook as '1/19 i 4/19' in its Bosnian and its Croatian edition; the Ministry's list names only 1/19 and 6/21. Searched: the Ministry's lists
+  (laws, rulebooks, forms), its former address `www.mbhnz-k.ba` (redirects to `mb.hnzk.ba`), three web searches. The Wayback Machine answered 429 (automated traffic refused) on 2027-01-02, so whether it holds
+  captures of the former site is not known: the one place left to try.
+- Still in force as far as the Ministry shows: the rulebooks of 2018 and 2019 are on its list of 26. and 27. 5. 2026 with no later act, and its forms of 14. 9. 2026 still carry the numbers of their forms
+  (orthopaedic aids 1 and 2, health insurance 1 and 2, funeral 1, gravestone 1). No such form is posted for the retraining rulebook, whose applications follow a public call (čl. 7).
+- The Croatian edition (not ingested) settles one clause: 12/22 čl. 1 amends čl. 1 of the funeral rulebook, where the Bosnian edition prints čl. 2 st. (1).
+- The gazette's forms of 1/19, 8/18 (funeral) and 9/18 are not among the pages posted.

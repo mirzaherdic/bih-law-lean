@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ingests by-laws of Hercegovačko-neretvanski kanton under its law on the supplementary rights of veterans (MH-3292).
+"""Ingests by-laws of Hercegovačko-neretvanski kanton under its law on the supplementary rights of veterans (MH-3292, MH-3293).
 
   python3 scripts/corpus/hnk_veterans_bylaws.py [--offline] [--compare]
 
@@ -9,6 +9,9 @@ The Ministry for veterans posts PDFs of the Bosnian gazette pages. 1/24 and 12/2
 others run words together (10/24), lose letters (14/25) or break tables and a turned form (8/26), so their text is set by hand too and
 compared letter by letter with the layer on every run. All under transcribed/: "# ", "## ", "### " divisions, "@ " an annex, a line in
 parentheses after an article's number its title, "(1) " or four spaces a new paragraph, any other line a line of the paragraph above.
+
+The rulebooks on aid, geriatric centres, retraining, orthopaedic aids, health insurance, funerals and gravestones (MH-3293) are described in
+hnk_veterans_bylaws_aid_notes.py; an amending act that is a scan is transcribed too, and "amended_by" names the transcription.
 
 --compare prints the word differences of the regulation from the Ministry's unofficial consolidated text of 26. 5. 2026.
 """
@@ -30,8 +33,10 @@ import amend  # noqa: E402
 import pdf_text  # noqa: E402
 import usk_education as usk  # noqa: E402
 from fetch_act import check_sequence, count_articles  # noqa: E402
+import hnk_veterans_bylaws_aid_notes as aid  # noqa: E402
 from hnk_veterans_bylaws_notes import ACTS, ASSETS, FILES  # noqa: E402
 
+ACTS, FILES = ACTS | aid.ACTS, FILES | aid.FILES
 usk.USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64)"
 JURISDICTION = "canton-hercegovacko-neretvanski"
 HEADER = re.compile(r"\d+\. ?\w+, 20\d\d\.|Broj \d+ ?-? ?Strana +\d+|(?<!„)SLUŽBENE NOVINE|Hercegovačko-neretvanskog kantona(?=\s*$)")
@@ -43,7 +48,7 @@ def fetch(slug: str, name: str, offline: bool) -> bytes:
     path, sha = FILES[name]
     raw = usk.fetch(ASSETS + path, ROOT / "corpus" / JURISDICTION / slug / "raw" / name, offline)
     if hashlib.sha256(raw).hexdigest() != sha:
-        raise SystemExit(f"{name}: not the file read in MH-3292")
+        raise SystemExit(f"{name}: not the file read in MH-3292 or MH-3293")
     return raw
 
 
@@ -110,7 +115,8 @@ def check_layer(name: str, path: Path, text: str, start: str, end: str, last: st
         if theirs.count(block) != 1:
             raise SystemExit(f"{name}: {block!r} not once in the layer")
         theirs = theirs.replace(block, "")
-    theirs = theirs.replace("Prilogbroj1", "Prilog1")   # the form of 8/26 is named as the corpus names annexes
+    # the forms of 8/26 and 8/18 are named as the corpus names annexes
+    theirs = theirs.replace("Prilogbroj1", "Prilog1").replace("OBRAZACBROJ", "Obrazacbroj")
     if ours == theirs:
         return
     cells = [letters(c) for line in lines for c in re.split(r" \| |___", line)]
@@ -123,12 +129,14 @@ def check_layer(name: str, path: Path, text: str, start: str, end: str, last: st
         raise SystemExit(f"{name}: differs from the text layer: {missing} {counts[0] - counts[1]} {counts[1] - counts[0]}")
 
 
-TABLES = {"8-26.pdf"}
+TABLES = {"8-26.pdf", "health-8-18.pdf"}
 # printed inside the act's text by the layer: the heading of the next column (14/25), the signature block between the articles and the form
 ACT_BLOCKS = {
     "14-25.pdf": ["MINISTARSTVO ZA PITANJA BORACA 675"],
     "8-26.pdf": ["Bosna i Hercegovina Federacija Bosne i Hercegovine HERCEGOVAČKO-NERETVANSKI KANTON Ministarstvo za pitanja branitelja/boraca HNŽ/K "
                  "Broj: 01-02-1804/26 Mostar, 20.04.2026. MINISTAR Đuro Prkačin, dipl.oec. s.r."],
+    "health-8-18.pdf": ["Bosna i Hercegovina Federacija Bosne i Hercegovine Hercegovačko-neretvanski kanton Ministarstvo za pitanja branitelja/boraca "
+                        "Broj: 12-01-02-3490/18-4 Mostar; 10.10.2018. godine MINISTAR Oliver Soldo dipl.oec,.s.r."],
 }
 
 
@@ -146,7 +154,8 @@ def main() -> int:
         log = []
         if "amended_by" in act:
             edits = json.loads((HERE / "amendments" / f"{JURISDICTION}-{slug}.json").read_text(encoding="utf8"))
-            texts = {number: layer(raws[name]) for number, name in act["amended_by"].items()}
+            texts = {number: letters((HERE / "transcribed" / f"{JURISDICTION}-{name}").read_text(encoding="utf8")) if name.endswith(".txt")
+                     else layer(raws[name]) for number, name in act["amended_by"].items()}
             for edit in edits:
                 for words in usk.inserted(edit):
                     if any(letters(c) not in texts[edit["by"].split()[0]] for c in re.split(r" \| |\n", words)):
