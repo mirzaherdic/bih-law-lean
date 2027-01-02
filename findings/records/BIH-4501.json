@@ -47,6 +47,15 @@
       "rank": "law",
       "act": "Zakon o zabrani diskriminacije",
       "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 3 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "svako djelovanje ili propuštanje djelovanja kada je neko lice ili grupa lica dovedena ili je bila ili bi mogla biti dovedena u nepovoljniji položaj za razliku od nekog drugog lica ili grupe lica u sličnim situacijama"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
       "article": "čl. 6 tač. d",
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
       "quote": "zdravstvene zaštite, uključujući dostupnost zaštite i liječenja"
@@ -61,7 +70,25 @@
       "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
     }
   ],
-  "explanation": "Who: the institute and its commission, deciding on two people with the same operation and the same therapy, aged 25 and 27. The first 'odobrava se' the device; the second gets it only if the commission so decides and money is left. The indication is the same in both paragraphs; only age divides them. Every insured person has an equal position in exercising the rights (FBiH Zakon o zdravstvenom osiguranju čl. 11). The FBiH health care law (čl. 19) forbids discrimination by age too. Priority: a state law against a cantonal decree. Doubts: (1) čl. 5 of the state law: a legitimate aim (limited funds, a longer life with the valve) with a proportionate means, and item a) for measures in favour of children and youth; the decree gives no reason, and 26 is the age at which family insurance as a student ends, not a medical limit; (2) even those under 26 depend on the year's planned funds (čl. 2 st. 2), so the difference is smaller than the words suggest; (3) a court would have to weigh the justification. Same question as BIH-3048 (certified, age in access to employment). Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+  "explanation": "Who: the institute and its commission, deciding on two people with the same operation and the same therapy, aged 25 and 27. The first 'odobrava se' the device; the second gets it only if the commission so decides and money is left. The indication is the same in both paragraphs; only age divides them. Every insured person has an equal position in exercising the rights (FBiH Zakon o zdravstvenom osiguranju čl. 11). The FBiH health care law (čl. 19) forbids discrimination by age too. Priority: a state law against a cantonal decree. Doubts: (1) čl. 5 of the state law: a legitimate aim (limited funds, a longer life with the valve) with a proportionate means, and item a) for measures in favour of children and youth; the decree gives no reason, and 26 is the age at which family insurance as a student ends, not a medical limit; (2) even those under 26 depend on the year's planned funds (čl. 2 st. 2), so the difference is smaller than the words suggest; (3) a court would have to weigh the justification. Same question as BIH-3048 (certified, age in access to employment). Record: documentation/leads/mh-3393-ks-health-insurance.md. PROVED ONCE in MH-3810 (Bih4501.conflict : GenuineConflict), only if a court finds the difference neither justified nor proportionate under čl. 5 of the state law (open terms). What is compared: the footing on which the two claims are decided. St. 1 has the younger person's claim approved; st. 2 sends the older one's to the Commission, which 'donosi konačnu odluku' by the money there is, so the institute cannot treat it as a right. The state law forbids 'ograničavanje ili davanje prednosti' (čl. 2 st. 1) and is met when a person 'bi mogla biti dovedena u nepovoljniji položaj' (čl. 3 st. 1), so the worse chance is enough. THE OTHER READING compares only the result: then the Commission may approve the older person's claim while there is money, and nothing collides where the money covers both devices or none (no_collision_by_result); only where two claims are decided together and the money covers one does the decree send it to the younger person (collision_by_result_on_last_device). The words of čl. 3 speak for the first reading; a cross-check should weigh it. The List (E 10) has one indication and periods of use for persons up to and over 65, so the need is taken to be the same at every age. Two claimants on the same side of 26 are treated alike (no_collision_same_side). Priority: two legal orders and no clause by which the decree gives way, so no rule settles the pair; čl. 24 st. 1 of the state law puts it first only in proceedings under that law.  Text: the decree is the project's consolidation of 22/20 with six amendments; the state law is the Parliament's unofficial consolidated text.",
   "found_in": "MH-3393",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "open_terms": [
+    {
+      "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "the law gives no measure of what is objective and reasonable, and the decree states no reason for the difference; the conflict holds only if the exception does not"
+    },
+    {
+      "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "a weighing of means and aim for the measures of the list (tač. a: temporary special measures for named groups); the conflict holds only if the exception does not"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih4501",
+    "theorem": "BihLaw.Findings.Bih4501.conflict"
+  }
 }

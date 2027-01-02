@@ -21,7 +21,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `docs/method/conflicts--hunting-and-animals.md`: hunting, animal welfare and the means of catching game, with the weapons law beside the hunting law.
 `docs/method/conflicts--criminal-procedure.md`: criminal procedure, witness protection and amnesty: expert costs, periods of a seizure, the presumption of innocence, data kept from the defence or from the public.
 `docs/method/conflicts--house-rules.md`: house rules of prisons and of the correctional home, and waiting times and limits in the laws on the execution of sanctions.
-`docs/method/conflicts--equality.md`: the state laws on discrimination and on gender equality: the priority clause of the discrimination law, and boards or commissions of exactly three against 40 % of each sex.
+`docs/method/conflicts--equality.md`: the state laws on discrimination and on gender equality: the priority clause of the discrimination law, boards or commissions of exactly three against 40 % of each sex, and a device or benefit for one sex or age group only.
 
 ## What counts as a conflict
 

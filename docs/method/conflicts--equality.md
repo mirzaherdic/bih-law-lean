@@ -23,3 +23,12 @@ MH-3696 for the commissions of three in place of a dissolved school board (BIH-4
 - **Look who is bound** (st. 1: owned, controlled, with public powers) and whether the law fixes the number: 'najmanje tri' leaves room for five.
 - **A clause of the lower law that asks for equal representation in some of its boards only** is no exception from the state law: prove it as a control.
 - **The share is counted in the body itself** ('u tijelima'), also in a temporary one that has the powers of another: prove as controls the share with the head of the institution, and over all the bodies one authority appoints.
+
+## A device or benefit for one sex or age group only
+
+Kanton Sarajevo decree on medical devices (22/20) against the state discrimination law. Formalized in MH-3810 (BIH-4500 to 4502, proved once) in the shape of BIH-2707; both sentences of čl. 5 stay open terms.
+
+- **Look for a power to approve by way of exception** (čl. 7: 'izuzetno … može', devices 'koja nisu predviđena ovom uredbom'): if it is open to the person left out, the authority can treat both alike. Write it into the decree's norm, say why it does
+  not reach the case, and prove the open exception as a control.
+- **A right for one group, 'u zavisnosti od raspoloživih finansijskih sredstava' for the other** (čl. 63a): compare the footing of the two claims (čl. 3 st. 1: 'bi mogla biti dovedena u nepovoljniji položaj'), and prove as a control the reading by the
+  result alone, where the power to approve leaves room.

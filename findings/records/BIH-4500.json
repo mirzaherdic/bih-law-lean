@@ -61,7 +61,25 @@
       "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
     }
   ],
-  "explanation": "Who: the institute deciding on two requests after the same operation, one from a woman and one from a man. The decree grants the external prosthesis only to the insured person 'ženskog pola'; the state law binds public bodies, names access to health care and forbids a difference by sex. Every insured person has an equal position in exercising the rights (FBiH Zakon o zdravstvenom osiguranju čl. 11). The FBiH health care law (čl. 19) forbids discrimination by sex too. The decree itself drops the limit for the implanted prosthesis (čl. 69 st. 1). Priority: a state law against a cantonal decree. Doubts: (1) čl. 5 of the state law: an objective and reasonable justification, such as different anatomy and need; the decree gives none, and a rule 'by medical indication' would do the same work; (2) čl. 7 lets the institute's director approve by exception a device the decree does not provide for, within available funds: a favour, not the same right; (3) a man may not want the special bra; the prosthesis is enough for the difference. Compare BIH-2707 (certified). Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+  "explanation": "Who: the institute deciding on two requests after the same operation, one from a woman and one from a man. The decree grants the external prosthesis only to the insured person 'ženskog pola'; the state law binds public bodies, names access to health care and forbids a difference by sex. Every insured person has an equal position in exercising the rights (FBiH Zakon o zdravstvenom osiguranju čl. 11). The FBiH health care law (čl. 19) forbids discrimination by sex too. The decree itself drops the limit for the implanted prosthesis (čl. 69 st. 1). Priority: a state law against a cantonal decree. Doubts: (1) čl. 5 of the state law: an objective and reasonable justification, such as different anatomy and need; the decree gives none, and a rule 'by medical indication' would do the same work; (2) čl. 7 lets the institute's director approve by exception a device the decree does not provide for, within available funds: a favour, not the same right; (3) a man may not want the special bra; the prosthesis is enough for the difference. Compare BIH-2707 (certified). Record: documentation/leads/mh-3393-ks-health-insurance.md. PROVED ONCE in MH-3810 (Bih4500.conflict : GenuineConflict), only if a court finds the difference neither justified nor proportionate under čl. 5 of the state law (open terms), as in BIH-2707. Duty, not only a right: the right exists 'u skladu s ovom uredbom' (čl. 5 st. 3) and the institute decides 'na osnovu zakona i drugih propisa' (Zakon o upravnom postupku čl. 4 st. 1, applied by Zakon o zdravstvenom osiguranju čl. 63), so it must refuse whoever does not meet the article. This is an inference: if the decree ordered no refusal, granting both would honour both (Bih4500.no_collision_if_only_a_right). ČL. 7 is the second doubt after čl. 5: for 'specifičnih medicinskih indikacija' the director 'izuzetno … može' approve devices 'koja nisu predviđena ovom uredbom', on a proposal of the Commission and as funds allow. On its words it does not reach a device the decree does provide for, and the witness is an ordinary case without such a proposal. If it were open to everyone in this position, the institute could treat both alike and nothing would collide (no_collision_if_exception_open). The List (E 2, rows 1 and 2), part of the decree, gives the indication 'Nakon amputacije dojke' and names no sex. Čl. 48 is the narrower rule on the same device and is read as deciding; if the List decided, nothing would collide (no_collision_if_list_decides). That the List names no sex also speaks against a medical reason for the limit. Priority: two legal orders and no clause by which the decree gives way, so no rule settles the pair; čl. 24 st. 1 of the state law puts it first only in proceedings under that law. When the year's money is spent both wait (čl. 2 st. 2) and nothing collides. Text: the decree is the project's consolidation of 22/20 with six amendments; the state law is the Parliament's unofficial consolidated text.",
   "found_in": "MH-3393",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "open_terms": [
+    {
+      "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "the law gives no measure of what is objective and reasonable, and the decree states no reason for the difference; the conflict holds only if the exception does not"
+    },
+    {
+      "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "a weighing of means and aim for the measures of the list (tač. a: temporary special measures for named groups); the conflict holds only if the exception does not"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih4500",
+    "theorem": "BihLaw.Findings.Bih4500.conflict"
+  }
 }

@@ -248116,9 +248116,27 @@
         "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
       }
     ],
-    "explanation": "Who: the institute deciding on two requests after the same operation, one from a woman and one from a man. The decree grants the external prosthesis only to the insured person 'ženskog pola'; the state law binds public bodies, names access to health care and forbids a difference by sex. Every insured person has an equal position in exercising the rights (FBiH Zakon o zdravstvenom osiguranju čl. 11). The FBiH health care law (čl. 19) forbids discrimination by sex too. The decree itself drops the limit for the implanted prosthesis (čl. 69 st. 1). Priority: a state law against a cantonal decree. Doubts: (1) čl. 5 of the state law: an objective and reasonable justification, such as different anatomy and need; the decree gives none, and a rule 'by medical indication' would do the same work; (2) čl. 7 lets the institute's director approve by exception a device the decree does not provide for, within available funds: a favour, not the same right; (3) a man may not want the special bra; the prosthesis is enough for the difference. Compare BIH-2707 (certified). Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+    "explanation": "Who: the institute deciding on two requests after the same operation, one from a woman and one from a man. The decree grants the external prosthesis only to the insured person 'ženskog pola'; the state law binds public bodies, names access to health care and forbids a difference by sex. Every insured person has an equal position in exercising the rights (FBiH Zakon o zdravstvenom osiguranju čl. 11). The FBiH health care law (čl. 19) forbids discrimination by sex too. The decree itself drops the limit for the implanted prosthesis (čl. 69 st. 1). Priority: a state law against a cantonal decree. Doubts: (1) čl. 5 of the state law: an objective and reasonable justification, such as different anatomy and need; the decree gives none, and a rule 'by medical indication' would do the same work; (2) čl. 7 lets the institute's director approve by exception a device the decree does not provide for, within available funds: a favour, not the same right; (3) a man may not want the special bra; the prosthesis is enough for the difference. Compare BIH-2707 (certified). Record: documentation/leads/mh-3393-ks-health-insurance.md. PROVED ONCE in MH-3810 (Bih4500.conflict : GenuineConflict), only if a court finds the difference neither justified nor proportionate under čl. 5 of the state law (open terms), as in BIH-2707. Duty, not only a right: the right exists 'u skladu s ovom uredbom' (čl. 5 st. 3) and the institute decides 'na osnovu zakona i drugih propisa' (Zakon o upravnom postupku čl. 4 st. 1, applied by Zakon o zdravstvenom osiguranju čl. 63), so it must refuse whoever does not meet the article. This is an inference: if the decree ordered no refusal, granting both would honour both (Bih4500.no_collision_if_only_a_right). ČL. 7 is the second doubt after čl. 5: for 'specifičnih medicinskih indikacija' the director 'izuzetno … može' approve devices 'koja nisu predviđena ovom uredbom', on a proposal of the Commission and as funds allow. On its words it does not reach a device the decree does provide for, and the witness is an ordinary case without such a proposal. If it were open to everyone in this position, the institute could treat both alike and nothing would collide (no_collision_if_exception_open). The List (E 2, rows 1 and 2), part of the decree, gives the indication 'Nakon amputacije dojke' and names no sex. Čl. 48 is the narrower rule on the same device and is read as deciding; if the List decided, nothing would collide (no_collision_if_list_decides). That the List names no sex also speaks against a medical reason for the limit. Priority: two legal orders and no clause by which the decree gives way, so no rule settles the pair; čl. 24 st. 1 of the state law puts it first only in proceedings under that law. When the year's money is spent both wait (čl. 2 st. 2) and nothing collides. Text: the decree is the project's consolidation of 22/20 with six amendments; the state law is the Parliament's unofficial consolidated text.",
     "found_in": "MH-3393",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "open_terms": [
+      {
+        "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the law gives no measure of what is objective and reasonable, and the decree states no reason for the difference; the conflict holds only if the exception does not"
+      },
+      {
+        "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "a weighing of means and aim for the measures of the list (tač. a: temporary special measures for named groups); the conflict holds only if the exception does not"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih4500",
+      "theorem": "BihLaw.Findings.Bih4500.conflict"
+    }
   },
   {
     "id": "BIH-4501",
@@ -248169,6 +248187,15 @@
         "rank": "law",
         "act": "Zakon o zabrani diskriminacije",
         "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "article": "čl. 3 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "quote": "svako djelovanje ili propuštanje djelovanja kada je neko lice ili grupa lica dovedena ili je bila ili bi mogla biti dovedena u nepovoljniji položaj za razliku od nekog drugog lica ili grupe lica u sličnim situacijama"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
         "article": "čl. 6 tač. d",
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
         "quote": "zdravstvene zaštite, uključujući dostupnost zaštite i liječenja"
@@ -248183,9 +248210,27 @@
         "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
       }
     ],
-    "explanation": "Who: the institute and its commission, deciding on two people with the same operation and the same therapy, aged 25 and 27. The first 'odobrava se' the device; the second gets it only if the commission so decides and money is left. The indication is the same in both paragraphs; only age divides them. Every insured person has an equal position in exercising the rights (FBiH Zakon o zdravstvenom osiguranju čl. 11). The FBiH health care law (čl. 19) forbids discrimination by age too. Priority: a state law against a cantonal decree. Doubts: (1) čl. 5 of the state law: a legitimate aim (limited funds, a longer life with the valve) with a proportionate means, and item a) for measures in favour of children and youth; the decree gives no reason, and 26 is the age at which family insurance as a student ends, not a medical limit; (2) even those under 26 depend on the year's planned funds (čl. 2 st. 2), so the difference is smaller than the words suggest; (3) a court would have to weigh the justification. Same question as BIH-3048 (certified, age in access to employment). Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+    "explanation": "Who: the institute and its commission, deciding on two people with the same operation and the same therapy, aged 25 and 27. The first 'odobrava se' the device; the second gets it only if the commission so decides and money is left. The indication is the same in both paragraphs; only age divides them. Every insured person has an equal position in exercising the rights (FBiH Zakon o zdravstvenom osiguranju čl. 11). The FBiH health care law (čl. 19) forbids discrimination by age too. Priority: a state law against a cantonal decree. Doubts: (1) čl. 5 of the state law: a legitimate aim (limited funds, a longer life with the valve) with a proportionate means, and item a) for measures in favour of children and youth; the decree gives no reason, and 26 is the age at which family insurance as a student ends, not a medical limit; (2) even those under 26 depend on the year's planned funds (čl. 2 st. 2), so the difference is smaller than the words suggest; (3) a court would have to weigh the justification. Same question as BIH-3048 (certified, age in access to employment). Record: documentation/leads/mh-3393-ks-health-insurance.md. PROVED ONCE in MH-3810 (Bih4501.conflict : GenuineConflict), only if a court finds the difference neither justified nor proportionate under čl. 5 of the state law (open terms). What is compared: the footing on which the two claims are decided. St. 1 has the younger person's claim approved; st. 2 sends the older one's to the Commission, which 'donosi konačnu odluku' by the money there is, so the institute cannot treat it as a right. The state law forbids 'ograničavanje ili davanje prednosti' (čl. 2 st. 1) and is met when a person 'bi mogla biti dovedena u nepovoljniji položaj' (čl. 3 st. 1), so the worse chance is enough. THE OTHER READING compares only the result: then the Commission may approve the older person's claim while there is money, and nothing collides where the money covers both devices or none (no_collision_by_result); only where two claims are decided together and the money covers one does the decree send it to the younger person (collision_by_result_on_last_device). The words of čl. 3 speak for the first reading; a cross-check should weigh it. The List (E 10) has one indication and periods of use for persons up to and over 65, so the need is taken to be the same at every age. Two claimants on the same side of 26 are treated alike (no_collision_same_side). Priority: two legal orders and no clause by which the decree gives way, so no rule settles the pair; čl. 24 st. 1 of the state law puts it first only in proceedings under that law.  Text: the decree is the project's consolidation of 22/20 with six amendments; the state law is the Parliament's unofficial consolidated text.",
     "found_in": "MH-3393",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "open_terms": [
+      {
+        "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the law gives no measure of what is objective and reasonable, and the decree states no reason for the difference; the conflict holds only if the exception does not"
+      },
+      {
+        "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "a weighing of means and aim for the measures of the list (tač. a: temporary special measures for named groups); the conflict holds only if the exception does not"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih4501",
+      "theorem": "BihLaw.Findings.Bih4501.conflict"
+    }
   },
   {
     "id": "BIH-4502",
@@ -248250,9 +248295,27 @@
         "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
       }
     ],
-    "explanation": "Who: the institute, deciding on two people with the same illness, therapy and repeated hypoglycaemia, aged 25 and 27. The decree grants the pump (čl. 58) and the ketone meter with strips (čl. 55) only up to 26. A person who had the pump before 26 keeps the supplies (čl. 58 st. 8), so the need is taken to last. Every insured person has an equal position in exercising the rights (FBiH Zakon o zdravstvenom osiguranju čl. 11). The FBiH health care law (čl. 19) forbids discrimination by age too. Priority: a state law against a cantonal decree. Doubts: (1) čl. 5 of the state law: young people are a group for which special measures are allowed (item a), and ketoacidosis and growth may justify priority under limited funds; the decree gives no reason; (2) čl. 7 lets the director approve a device by exception; (3) a pump may also come from the federal solidarity fund (čl. 58 st. 9), whose conditions were not compared. The sensor of čl. 57 is given at every age for type 1 and is not part of this. Related: the pump in pregnancy, recorded separately. Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+    "explanation": "Who: the institute, deciding on two people with the same illness, therapy and repeated hypoglycaemia, aged 25 and 27. The decree grants the pump (čl. 58) and the ketone meter with strips (čl. 55) only up to 26. A person who had the pump before 26 keeps the supplies (čl. 58 st. 8), so the need is taken to last. Every insured person has an equal position in exercising the rights (FBiH Zakon o zdravstvenom osiguranju čl. 11). The FBiH health care law (čl. 19) forbids discrimination by age too. Priority: a state law against a cantonal decree. Doubts: (1) čl. 5 of the state law: young people are a group for which special measures are allowed (item a), and ketoacidosis and growth may justify priority under limited funds; the decree gives no reason; (2) čl. 7 lets the director approve a device by exception; (3) a pump may also come from the federal solidarity fund (čl. 58 st. 9), whose conditions were not compared. The sensor of čl. 57 is given at every age for type 1 and is not part of this. Related: the pump in pregnancy, recorded separately. Record: documentation/leads/mh-3393-ks-health-insurance.md. PROVED ONCE in MH-3810 (Bih4502.conflict for the pump, conflict_ketones for the ketone meter and strips : GenuineConflict), only if a court finds the difference neither justified nor proportionate under čl. 5 of the state law (open terms). Witness: 25 and 27 years old, the same therapy and the same values (three HbA1C findings of 8,5 % or more in 12 months, as the List E 5 asks from 15 to 26), no pump before, no pregnancy, nothing from the federal fund. Čl. 58 st. 2 speaks of persons 'preko 18 godina' only to say which doctors propose and does not lift the limit of st. 1. The clash comes from the limit alone: two claimants of 26 or more are treated alike (no_collision_from_26); where the federal fund provides the pump (st. 9) nothing collides about it (no_collision_if_fund_provides). Duty, not only a right: the right exists 'u skladu s ovom uredbom' (čl. 5 st. 3) and the institute decides 'na osnovu zakona i drugih propisa' (Zakon o upravnom postupku čl. 4 st. 1, applied by Zakon o zdravstvenom osiguranju čl. 63), so it must refuse whoever does not meet the article. This is an inference: if the decree ordered no refusal, granting both would honour both (Bih4500.no_collision_if_only_a_right). ČL. 7 is the second doubt after čl. 5: for 'specifičnih medicinskih indikacija' the director 'izuzetno … može' approve devices 'koja nisu predviđena ovom uredbom', on a proposal of the Commission and as funds allow. On its words it does not reach a device the decree does provide for, and the witness is an ordinary case without such a proposal. If it were open to everyone in this position, the institute could treat both alike and nothing would collide (no_collision_if_exception_open). Priority: two legal orders and no clause by which the decree gives way, so no rule settles the pair; čl. 24 st. 1 of the state law puts it first only in proceedings under that law. When the year's money is spent both wait (čl. 2 st. 2) and nothing collides. Text: the decree is the project's consolidation of 22/20 with six amendments; the state law is the Parliament's unofficial consolidated text.",
     "found_in": "MH-3393",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "open_terms": [
+      {
+        "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the law gives no measure of what is objective and reasonable, and the decree states no reason for the difference; the conflict holds only if the exception does not"
+      },
+      {
+        "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "a weighing of means and aim for the measures of the list (tač. a: temporary special measures for named groups); the conflict holds only if the exception does not"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih4502",
+      "theorem": "BihLaw.Findings.Bih4502.conflict"
+    }
   },
   {
     "id": "BIH-4503",

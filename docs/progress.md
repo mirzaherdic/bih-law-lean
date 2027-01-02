@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3810 · BIH-4500, BIH-4501 and BIH-4502 proved once (Kanton Sarajevo medical devices by sex and age against the state discrimination law), each resting on the open terms of čl. 5; cross-check filed
 - 2027-01-02 · MH-3755 · BIH-4401, 4404, 4405, 4407 and 4408 (Kanton Sarajevo veterans' law: subsistence allowance, definitions) proved once, none rejected; the open readings are proved as controls.
 - 2027-01-02 · MH-3762 · BIH-4432, 4433 and 4443 (pay compensation during maternity leave, Kanton 10) proved once and sent to a cross-check; BIH-4434 rejected (the doctor's certificates follow month by month).
 - 2027-01-02 · MH-3740 · Unsko-sanski kanton, veterans' law within itself: BIH-4298, 4299, 4301 proved once (stay candidates); BIH-4300 (settled) and 4303 (no common case) rejected
