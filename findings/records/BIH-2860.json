@@ -3,7 +3,7 @@
   "title": "Dogs and cats loose in a hunting ground: the user must remove them (FBiH Zakon o lovstvu čl. 22 st. 2, čl. 23 st. 3) vs collection by the hygiene service for a shelter and killing only in listed cases (state Zakon o zaštiti i dobrobiti životinja čl. 29 st. 1, čl. 14 st. 1)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a healthy lost dog roams a hunting ground 500 m from the nearest house. The user must remove it, on pain of a fine (čl. 83 st. 1 tač. 1); 'bez nadoknade vlasniku' shows that removal means the loss of the animal. By the state law a lost animal is collected by the staff of a hygiene service and handed to a shelter, and killing a healthy dog fits none of the cases of čl. 14 (nor čl. 15 st. 1, which leaves killing to a veterinarian). Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts: (1) 'ukloniti' can be met by catching the dog and calling the service; then both are honoured; (2) čl. 13 tač. a of the state law allows killing a vertebrate needed for the natural balance in a hunting ground 'u skladu sa Zakonom o lovstvu' and names 4/06; it may be read to cover dogs and cats, though a pet is not kept or shot for natural balance.",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2860",
+    "theorem": "BihLaw.Findings.Bih2860.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-2014): BihLaw.Findings.Bih2860.not_genuine. 'Ukloniti' names a result, a hunting ground without the animal, and no means. A user who has the hygiene service collect the dog or cat and hand it to a shelter honours the hunting law and čl. 29 st. 1 and 14 st. 1 of the state law together. Signs: the FBiH Zakon o veterinarstvu calls the work of the hygiene service itself 'uklanjanje životinja, pasa lutalica' (46/00 čl. 2 tač. 20), and the hunting law writes 'odstrjel' where it means shooting. The 'pravo' of čl. 23 st. 3 stands beside the duty and names no means the state law forbids; 'bez nadoknade vlasniku' settles who bears the loss. This is an inference from the words, no clause. If 'ukloniti' meant to kill, the duty would collide with both state rules for a healthy lost dog (conflict_if_removal_means_killing), unless čl. 13 tač. a of the state law covered dogs."
 }

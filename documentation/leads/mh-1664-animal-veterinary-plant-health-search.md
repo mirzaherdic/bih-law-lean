@@ -26,12 +26,12 @@ ZVS does not repeal ZVF (čl. 102 names three other laws). Čl. 99 names 46/00 a
 
 ## Candidates against FBiH law
 
-- **BIH-2857**: Circus with animals. ZVF čl. 29 against ZDŽ čl. 4 tač. cc.
-- **BIH-2858**: Slaughter without an examination. ZVF čl. 72, 73 against ZDŽ čl. 17 st. 5.
+- **BIH-2857**: Circus with animals. ZVF čl. 29 against ZDŽ čl. 4 tač. cc. Proved once in MH-2014.
+- **BIH-2858**: Slaughter without an examination. ZVF čl. 72, 73 against ZDŽ čl. 17 st. 5. Proved once in MH-2014.
 - **BIH-2859**: Removal of strays in an outbreak. ZVF čl. 40 tač. 16 against ZDŽ čl. 28, 29. Weak.
-- **BIH-2860**: Dogs and cats in a hunting ground. ZL čl. 22, 23 against ZDŽ čl. 14, 29.
-- **BIH-2861**: Raising game. ZL čl. 34a against ZDŽ čl. 23.
-- **BIH-2862**: Falconry and hunting with dogs. ZL čl. 57 st. 6 against ZDŽ čl. 4 tač. f.
+- **BIH-2860**: Dogs and cats in a hunting ground. ZL čl. 22, 23 against ZDŽ čl. 14, 29. Rejected in MH-2014.
+- **BIH-2861**: Raising game. ZL čl. 34a against ZDŽ čl. 23. Proved once in MH-2014.
+- **BIH-2862**: Falconry and hunting with dogs. ZL čl. 57 st. 6 against ZDŽ čl. 4 tač. f. Rejected in MH-2014.
 - **BIH-2863**: New fish species. ZSR čl. 34 st. 3 against ZDŽ čl. 20 tač. c.
 - **BIH-2864**: Amount of compensation. ZVF čl. 46 st. 1 against ZVS čl. 47 st. 1.
 - **BIH-2865**: Cost of vaccination and tests. ZVF čl. 12, 120 against ZVS čl. 45, 49 st. 3.

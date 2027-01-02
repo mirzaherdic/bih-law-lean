@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2014 · State animal welfare law against FBiH veterinary and hunting laws: BIH-2857 (circuses), 2858 (slaughter without examination), 2861 (raising game) proved once; BIH-2860 (dogs in a hunting ground) and 2862 (falconry, hunting dogs) rejected with theorems
 - 2027-01-02 · MH-2044 · BIH-2919 rejected (Kanton Sarajevo weapons law vs FBiH Zakon o lovstvu čl. 54: a limit on the means of hunting, no right to hold a weapon), with both readings of 'do 60 cm' and the free-permission reading proved as controls; rule added to docs/method/conflicts.md. BIH-2927 and BIH-2928 were decided in MH-2684.
 - 2027-01-02 · MH-2016 · FBiH veterinary law (46/00) against the state one (34/02): proved BIH-2864, 2866, 2871, 2872 once; rejected BIH-2865 (the keeper's share gives way to financing from the budget)
 - 2027-01-02 · MH-2039 · ŽZH weapons law within itself: BIH-2887 (lending) and BIH-2889 (carrying) proved once and sent to cross-check; BIH-2888 (record of old weapons) rejected, lex specialis; no new ŽZH weapons law found; method note on two penal items citing one article

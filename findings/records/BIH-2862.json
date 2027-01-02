@@ -3,7 +3,7 @@
   "title": "Hunting with trained birds of prey and with dogs (FBiH Zakon o lovstvu čl. 57 st. 6, čl. 14 st. 1) vs ban on setting one animal on another (state Zakon o zaštiti i dobrobiti životinja čl. 4 tač. f)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a licensed falconer releases a goshawk at a hare. The hunting law allows it; to release a trained predator so that it attacks another animal is, taken by the words, to set one animal on another, which čl. 4 tač. f forbids without an exception, although tač. g of the same article makes one for police and army dogs set on people. Driving boar with dogs (čl. 54 st. 4) is the same case. Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts: (1) čl. 22 of the state law leaves the manner of hunting to special regulations, and čl. 13 tač. a names the hunting law, which may take hunting out of čl. 4; the first is about regulations of a ministry, the second about killing for natural balance only; (2) 'huškati' may be read with the fights named after it.",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2862",
+    "theorem": "BihLaw.Findings.Bih2862.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-2014): BihLaw.Findings.Bih2862.not_genuine. The state law leaves the manner of hunting to the special rules on hunting (čl. 22) and lets game be killed in accordance with the Zakon o lovstvu, which it names with its gazette 4/06 (čl. 13 tač. a). That text already allowed hunting with trained birds of prey (čl. 57 st. 6) and with dogs (čl. 14 st. 1, čl. 54 st. 4), so a hunt according to it is an exception from čl. 4 tač. f. This is an inference, no express exception: čl. 22 speaks of a ministry's regulations and čl. 13 tač. a of killing for the natural balance, which hunting within the plans of the hunting law serves. Where čl. 4 limits a means of hunting it says so ('u lovu', tač. j). Read alone, tač. f would collide with both permissions (conflict_without_reference); outside a lawful hunt it applies as it stands (ban_stands_outside_hunting)."
 }

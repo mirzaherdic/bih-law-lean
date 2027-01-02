@@ -154551,9 +154551,13 @@
         "quote": "držanje životinja u cirkusima, te njihovo korištenje u cirkusnim predstavama s drugim životinjama"
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a circus with animals has the consent of the cantonal ministry. By čl. 29 the show may be held; by čl. 4 tač. cc of the state law ('Posebno je zabranjeno') keeping and using animals in it is forbidden, with a fine up to 200.000 KM (čl. 42 st. 1 tač. b). Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. The state veterinary law has the same permission (34/02 čl. 22), settled within the state order by the later and special ban. Doubts: (1) čl. 29 may be read as one condition among others, not as a permission against other bans; its words are 'može se održavati samo na osnovu', a permission under a condition; (2) 's drugim životinjama' may limit the second half of tač. cc; the first half bans keeping as such.",
+    "explanation": "Found in MH-1664, proved once in MH-2014. Situation: a travelling circus with several animals in its show has the consent of the cantonal ministry. By čl. 29 st. 1 of the FBiH law the show may be held; by čl. 4 tač. cc of the state law keeping animals in a circus and using them in its shows is forbidden, without exception, with a fine of 200 to 200.000 KM for a legal person (čl. 42 st. 1 tač. b). Two legal orders, and neither provision yields to other laws, so no priority rule settles the pair; that the state law is later and the FBiH law was not brought into line says which text should give way, not that they agree. The state veterinary law has a similar rule (34/02 čl. 22), which within the state order gives way to the later and special ban. Reading it rests on (an inference): čl. 29 permits the event once the consent is given; it names circuses, and čl. 144 st. 1 tač. 8 calls the consent a permit too ('saglasnosti i dozvole … za održavanje'). If čl. 29 were only a health condition that says nothing on whether circuses are allowed, a circus without animals would honour both (no_conflict_if_condition_only). 'S drugim životinjama' may limit the use in shows; the keeping is banned without it, and the witness has several animals in one show.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2857",
+      "theorem": "BihLaw.Findings.Bih2857.conflict"
+    }
   },
   {
     "id": "BIH-2858",
@@ -154591,9 +154595,13 @@
         "quote": "Životinja se ne može zaklati ako nije izvršen veterinarski pregled prije klanja i ako nije omamljena na propisan i stručan način."
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a household slaughters a healthy sheep for its own use, or a keeper slaughters an injured cow in an emergency, with no veterinary examination before. The FBiH law exempts both from the examination; čl. 17 st. 5 of the state law forbids slaughter without it, without an exception. Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts: (1) čl. 17 st. 1 speaks of the slaughterhouse, and st. 5 may share that limit, though it does not repeat it; then only emergency slaughter in a slaughterhouse is left (čl. 75 st. 2 allows it outside only when it cannot be done there); (2) 'ako nije … i ako nije' may ban slaughter only when both examination and stunning are missing.",
+    "explanation": "Found in MH-1664, proved once in MH-2014. Situation: a household slaughters a healthy sheep at home for its own use, or an injured cow is slaughtered in an emergency in a slaughterhouse; the animal is stunned but no veterinary examination is made before. The FBiH law frees both from the examination (čl. 73 st. 1; čl. 72 st. 1); čl. 17 st. 5 of the state law says an animal cannot be slaughtered without it, and makes no exception. Two legal orders, and neither provision yields to other laws, so no priority rule settles the pair; that the state law is later and the FBiH law was not brought into line says which text should give way, not that they agree. Readings it rests on (both inferences): (1) 'ako nije izvršen veterinarski pregled … i ako nije omamljena' bars slaughter when either is missing. Stunning is required anyway (čl. 16 st. 1, čl. 17 st. 1 tač. d), so if only slaughter with both missing were barred, st. 5 would ask for an examination only where an exception from stunning applies; but the words allow that reading, and then nothing collides (no_collision_if_only_both_missing). (2) For the household, st. 5 reaches slaughter outside a slaughterhouse: the words 'U klaonici' open st. 1 and st. 5 does not repeat them. If the whole article spoke of slaughterhouses, household slaughter would not meet it (no_collision_household_if_slaughterhouse_only), and emergency slaughter in a slaughterhouse still would (conflict_emergency). In practice the veterinary referral of FBiH čl. 74 st. 2 may come with an examination; the law does not say so.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2858",
+      "theorem": "BihLaw.Findings.Bih2858.conflict"
+    }
   },
   {
     "id": "BIH-2859",
@@ -154640,7 +154648,7 @@
     "title": "Dogs and cats loose in a hunting ground: the user must remove them (FBiH Zakon o lovstvu čl. 22 st. 2, čl. 23 st. 3) vs collection by the hygiene service for a shelter and killing only in listed cases (state Zakon o zaštiti i dobrobiti životinja čl. 29 st. 1, čl. 14 st. 1)",
     "kind": "duty_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -154682,7 +154690,12 @@
     ],
     "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a healthy lost dog roams a hunting ground 500 m from the nearest house. The user must remove it, on pain of a fine (čl. 83 st. 1 tač. 1); 'bez nadoknade vlasniku' shows that removal means the loss of the animal. By the state law a lost animal is collected by the staff of a hygiene service and handed to a shelter, and killing a healthy dog fits none of the cases of čl. 14 (nor čl. 15 st. 1, which leaves killing to a veterinarian). Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts: (1) 'ukloniti' can be met by catching the dog and calling the service; then both are honoured; (2) čl. 13 tač. a of the state law allows killing a vertebrate needed for the natural balance in a hunting ground 'u skladu sa Zakonom o lovstvu' and names 4/06; it may be read to cover dogs and cats, though a pet is not kept or shot for natural balance.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2860",
+      "theorem": "BihLaw.Findings.Bih2860.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-2014): BihLaw.Findings.Bih2860.not_genuine. 'Ukloniti' names a result, a hunting ground without the animal, and no means. A user who has the hygiene service collect the dog or cat and hand it to a shelter honours the hunting law and čl. 29 st. 1 and 14 st. 1 of the state law together. Signs: the FBiH Zakon o veterinarstvu calls the work of the hygiene service itself 'uklanjanje životinja, pasa lutalica' (46/00 čl. 2 tač. 20), and the hunting law writes 'odstrjel' where it means shooting. The 'pravo' of čl. 23 st. 3 stands beside the duty and names no means the state law forbids; 'bez nadoknade vlasniku' settles who bears the loss. This is an inference from the words, no clause. If 'ukloniti' meant to kill, the duty would collide with both state rules for a healthy lost dog (conflict_if_removal_means_killing), unless čl. 13 tač. a of the state law covered dogs."
   },
   {
     "id": "BIH-2861",
@@ -154720,16 +154733,20 @@
         "quote": "Divljač, u pogledu ovoga zakona su određene vrste životinja koje slobodno žive u prirodi"
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: the user of a hunting ground raises pheasants or boar in an uzgajalište for shooting and meat, with the permit čl. 34a asks for. The hunting law allows it; the state law forbids raising wild animals except in zoos and to save a species, and fines it (čl. 42 st. 1 tač. k: up to 200.000 KM). The FBiH Zakon o veterinarstvu čl. 18 st. 1 (46/00) likewise provides for 'farme za uzgoj divljači'. Priority: čl. 34a was put in by 81/14 (čl. 16), after the state law; it is later and special, but a law of another legislator, and an entity law does not repeal a state one. Which yields has to be argued; the two do not agree. Doubts: (1) čl. 22 of the state law leaves hunting and 'druge aktivnosti' to special regulations of the environment ministry, which may be read to cover raising game; (2) animals born in a farm may no longer be 'divlje životinje'; the state law does not define the term.",
+    "explanation": "Found in MH-1664, proved once in MH-2014. Situation: the user of a hunting ground raises wild boar for meat in an uzgajalište established under its hunting plans. Čl. 34a of the FBiH hunting law allows it (also for restocking, reproduction and hunting); čl. 23 of the state law forbids raising wild animals except in zoos and to save a species, with a fine of 200 to 200.000 KM for a legal person (čl. 42 st. 1 tač. k). Čl. 34a was put in by 81/14, after the state law, and is more special, but two legal orders are not ordered by date or speciality, and neither provision yields to other laws. Readings it rests on (both inferences): (1) game raised behind a fence is still a 'divlja životinja'. The state law does not define the term, but čl. 4 tač. c speaks of an 'uzgojenu ili othranjenu divlju životinju', and čl. 23 would forbid nothing if raising made the animal tame. Otherwise nothing collides (no_collision_if_raised_is_not_wild). (2) Čl. 22 of the state law, which leaves hunting and 'druge aktivnosti vezane za zaštitu i dobrobit divljih životinjskih vrsta' to special regulations of a ministry, does not cover raising game for shooting and meat: čl. 23 regulates raising itself, with two exceptions. Otherwise nothing collides (no_collision_if_art22_covers_raising). Čl. 13 tač. a, which names the hunting law, is about killing, not raising.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2861",
+      "theorem": "BihLaw.Findings.Bih2861.conflict"
+    }
   },
   {
     "id": "BIH-2862",
     "title": "Hunting with trained birds of prey and with dogs (FBiH Zakon o lovstvu čl. 57 st. 6, čl. 14 st. 1) vs ban on setting one animal on another (state Zakon o zaštiti i dobrobiti životinja čl. 4 tač. f)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -154762,7 +154779,12 @@
     ],
     "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a licensed falconer releases a goshawk at a hare. The hunting law allows it; to release a trained predator so that it attacks another animal is, taken by the words, to set one animal on another, which čl. 4 tač. f forbids without an exception, although tač. g of the same article makes one for police and army dogs set on people. Driving boar with dogs (čl. 54 st. 4) is the same case. Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts: (1) čl. 22 of the state law leaves the manner of hunting to special regulations, and čl. 13 tač. a names the hunting law, which may take hunting out of čl. 4; the first is about regulations of a ministry, the second about killing for natural balance only; (2) 'huškati' may be read with the fights named after it.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2862",
+      "theorem": "BihLaw.Findings.Bih2862.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-2014): BihLaw.Findings.Bih2862.not_genuine. The state law leaves the manner of hunting to the special rules on hunting (čl. 22) and lets game be killed in accordance with the Zakon o lovstvu, which it names with its gazette 4/06 (čl. 13 tač. a). That text already allowed hunting with trained birds of prey (čl. 57 st. 6) and with dogs (čl. 14 st. 1, čl. 54 st. 4), so a hunt according to it is an exception from čl. 4 tač. f. This is an inference, no express exception: čl. 22 speaks of a ministry's regulations and čl. 13 tač. a of killing for the natural balance, which hunting within the plans of the hunting law serves. Where čl. 4 limits a means of hunting it says so ('u lovu', tač. j). Read alone, tač. f would collide with both permissions (conflict_without_reference); outside a lawful hunt it applies as it stands (ban_stands_outside_hunting)."
   },
   {
     "id": "BIH-2863",

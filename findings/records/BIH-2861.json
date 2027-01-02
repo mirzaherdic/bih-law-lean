@@ -34,7 +34,11 @@
       "quote": "Divljač, u pogledu ovoga zakona su određene vrste životinja koje slobodno žive u prirodi"
     }
   ],
-  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: the user of a hunting ground raises pheasants or boar in an uzgajalište for shooting and meat, with the permit čl. 34a asks for. The hunting law allows it; the state law forbids raising wild animals except in zoos and to save a species, and fines it (čl. 42 st. 1 tač. k: up to 200.000 KM). The FBiH Zakon o veterinarstvu čl. 18 st. 1 (46/00) likewise provides for 'farme za uzgoj divljači'. Priority: čl. 34a was put in by 81/14 (čl. 16), after the state law; it is later and special, but a law of another legislator, and an entity law does not repeal a state one. Which yields has to be argued; the two do not agree. Doubts: (1) čl. 22 of the state law leaves hunting and 'druge aktivnosti' to special regulations of the environment ministry, which may be read to cover raising game; (2) animals born in a farm may no longer be 'divlje životinje'; the state law does not define the term.",
+  "explanation": "Found in MH-1664, proved once in MH-2014. Situation: the user of a hunting ground raises wild boar for meat in an uzgajalište established under its hunting plans. Čl. 34a of the FBiH hunting law allows it (also for restocking, reproduction and hunting); čl. 23 of the state law forbids raising wild animals except in zoos and to save a species, with a fine of 200 to 200.000 KM for a legal person (čl. 42 st. 1 tač. k). Čl. 34a was put in by 81/14, after the state law, and is more special, but two legal orders are not ordered by date or speciality, and neither provision yields to other laws. Readings it rests on (both inferences): (1) game raised behind a fence is still a 'divlja životinja'. The state law does not define the term, but čl. 4 tač. c speaks of an 'uzgojenu ili othranjenu divlju životinju', and čl. 23 would forbid nothing if raising made the animal tame. Otherwise nothing collides (no_collision_if_raised_is_not_wild). (2) Čl. 22 of the state law, which leaves hunting and 'druge aktivnosti vezane za zaštitu i dobrobit divljih životinjskih vrsta' to special regulations of a ministry, does not cover raising game for shooting and meat: čl. 23 regulates raising itself, with two exceptions. Otherwise nothing collides (no_collision_if_art22_covers_raising). Čl. 13 tač. a, which names the hunting law, is about killing, not raising.",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2861",
+    "theorem": "BihLaw.Findings.Bih2861.conflict"
+  }
 }
