@@ -144940,16 +144940,20 @@
         "quote": "Oštrina vida: BOLJE OKO \\ SLABIJE OKO | 0,5 | 0,4 | 0,3 | 0,2 | 0,1 | 0,08 | 0,05 | 0,02 | 0,00 (T.O. u %)"
       }
     ],
-    "explanation": "Who: a person blind in one eye (0,00) whose better eye reaches 0,6 or 0,7 with correction. Point 89 covers every such person: the lost eye is under 0,05 and the other over 0,5, so 30 %. The table printed under point 90 gives 40 % in the row 0,6–0,7 and the column 0,00. A second cell clashes too: the better eye at 0,8–1,0 and the other at 0,02 is 20 % in the table, 30 % by point 89. One damage gets one percentage. Same act and day. Priority is unclear: point 89 is one case inside the table's whole range, each cell of the table is one case inside point 89. Doubts: (1) if the cells are compared one by one, the narrower cell prevails and the pair is settled, but then point 89 keeps only the cells where it says the same as the table; (2) if the table serves only point 90 (damage of both eyes), nothing clashes, yet it has cells for a better eye of 0,8–1,0, and its heading speaks of damage to sight in general. Record: documentation/leads/mh-1587-medical-assessment.md.",
+    "explanation": "Who: a person blind in one eye (0,00) whose better eye reaches 0,6 or 0,7 with correction; both eyes are in place. Point 89 covers every such person: the lost eye is under 0,05 and the other over 0,5, so 30 %. The table printed under point 90 gives 40 % in the row 0,6–0,7 and the column 0,00. A second cell clashes too: the better eye at 0,8–1,0 and the other at 0,02 is 20 % in the table, 30 % by point 89. One damage gets one percentage. Same act and day, no clause on priority. Proved once (MH-3073), on the table as printed: its columns are 0,05, 0,02 and 0,00, so an eye at 0,03 is under point 89 and under no cell, and most cells are outside point 89; the conditions cross and neither rule is special. The doubt is how the table is compared, and each other reading settles the pair, in different directions: (1) if every acuity belongs to some cell, point 89 is one case inside the table and prevails, 30 % (settled_if_table_covers_all); (2) if the one cell is compared, it is the narrower rule and prevails, 40 % (settled_if_cell_alone); (3) if the table serves only point 90, the damage of both eyes, nothing clashes (no_collision_if_only_point_90), though the table has cells for a better eye of 0,8–1,0 and its heading speaks of damage to sight in general. No words of the List decide. Record: documentation/leads/mh-1587-medical-assessment.md.",
     "found_in": "MH-1587",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2645",
+      "theorem": "BihLaw.Findings.Bih2645.conflict"
+    }
   },
   {
     "id": "BIH-2646",
     "title": "Hip whose movement is reduced by more than half in all directions: more than 50 % by the words of the point vs at most 50 % by the range printed beside it (FBiH Lista invaliditeta 63/21, point 49 c)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -144973,7 +144977,8 @@
     ],
     "explanation": "Who: the Institute's physician and a person whose hip moves less than half of the normal range in every direction, without ankylosis. Item c) says in words that a percentage of more than 50 is set, and the column beside it gives 30 to 50 % for the whole item. No figure is both over 50 and at most 50. The words before it fit the range (30 % for a third, 40 % for a half); only the last case leaves it. Ankylosis has items of its own: d) 40 % and e) 50–70 %. Same item, so no rule of priority of time or rank. Doubts: (1) the sentence on the worst case may be the special rule and the range a summary; then it is settled, but the range is the item's own outcome, not a rule for other cases; (2) 'više od 50%' may be a slip for '50%'. Practical weight: 50 or 60 % decides rights such as those of civilian victims of war (law 60/23 čl. 18, from 60 %). Record: documentation/leads/mh-1587-medical-assessment.md.",
     "found_in": "MH-1587",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "Settled by lex specialis, proved in MH-3073: BihLaw.Findings.Bih2646.settled (and not_genuine). The range 30–50 % stands beside the whole of item c); the sentence 'Kod smanjene pokretljivosti … više od jedne polovine utvrđuje se procenat više od 50%' is about one of its three cases, so it is the narrower rule and prevails: more than 50 %. The range keeps the other two cases, whose 30 % and 40 % lie in it (range_keeps_other_cases); if the range prevailed, the sentence would never apply. That the range gives way in the one case is an inference, as no word says 'osim'. If the range were written for that very case, the two would be a genuine conflict (conflict_if_range_for_the_same_case). The printed range is then inexact for the worst case, a drafting slip and no conflict."
   },
   {
     "id": "BIH-2647",
@@ -145002,9 +145007,13 @@
         "quote": "c) Teško oštećenje funkcije jetre (Ciroza jetra kompenzovana Child-Pugh A ili MELD<12) | 60%"
       }
     ],
-    "explanation": "Who: a person with cirrhosis found by biopsy or an equivalent method (METAVIR IV), without clinical manifestations, whose laboratory values give Child-Pugh class A. Item b) names exactly this state, 'ciroza bez kliničkih manifestacija', and gives 30–50 %. Item c) gives 60 % for compensated cirrhosis of class A or a MELD score under 12, with no further condition; varices and other signs lead to item e). Cirrhosis without clinical signs is compensated, so the person fits both, and 60 % is outside 30–50 %. Same act and day. Doubts: (1) b) might be the special case of c); but c) also takes in a compensated cirrhosis by MELD alone, and b) a cirrhosis without signs whose laboratory class is not A, so neither contains the other for certain; if b) is contained in c), the pair is settled; (2) the words 'compensated' and 'Child-Pugh A' are medical terms not defined in the List: that the two states overlap is general medical knowledge, not a text in the corpus, and must be stated as an assumption in the proof. Record: documentation/leads/mh-1587-medical-assessment.md.",
+    "explanation": "Who: a person with cirrhosis found by biopsy or an equivalent method (METAVIR IV), without clinical manifestations, compensated and of Child-Pugh class A. Item b) names this state, 'ciroza bez kliničkih manifestacija ciroze', and gives 30–50 %. Item c) gives 60 % for compensated cirrhosis of class A or a MELD score under 12, with no further condition. Items e) (varices, encephalopathy, ascites, bleeding, earlier decompensation) and f) (class B or C, MELD of 12 and more) take the graver cases out of both. 60 % is outside 30–50 %. Same act and day, no clause on priority. Proved once (MH-3073) on the items as written: b) also covers a transplanted liver and two other diseases, c) also a cirrhosis with manifestations, so the conditions cross. It rests on medical knowledge, not on a text in the corpus: that a cirrhosis without manifestations can be compensated and of class A, and that one of class A can have manifestations item e) does not name. 'Kompenzovana' is not defined in the List. Main doubt: if only the part of b) on cirrhosis is compared, with f) read into it, b) is the narrower rule and prevails, 30–50 %, and c) keeps the cirrhosis with manifestations (settled_if_cirrhosis_alone); but if class A outside e) never has manifestations, both items describe the same persons and the conflict is genuine on that comparison too (conflict_if_same_persons). No words of the List decide. Record: documentation/leads/mh-1587-medical-assessment.md.",
     "found_in": "MH-1587",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2647",
+      "theorem": "BihLaw.Findings.Bih2647.conflict"
+    }
   },
   {
     "id": "BIH-2648",
@@ -145042,9 +145051,13 @@
         "quote": "ocjena na MMSE 21-22 | 40%"
       }
     ],
-    "explanation": "Who: a person with a brain injury, mild neurasthenic complaints and a dementia confirmed by CT or MR, who scores 22 on the MMSE. Point 80 takes injuries of the skull with damage to cognitive functions and sorts them by the score; point 204 takes dementias 'nakon vaskularnih ili drugih oštećenja mozga', also by the score. At 22 the first gives at most 30 %, the second 40 %. The scales part again at the other end: a score of 5 is 70–90 % in point 80 c) and 100 % in point 210. Same act and day; each point has a condition the other lacks (injury and neurasthenic complaints; dementia with atrophy on the scan), so neither is special. Doubts: (1) they may be two damages of one person, joined under čl. 6 (the greater raised by up to 20); but the same cognitive loss would then be counted twice; (2) the physician may choose the point by the leading diagnosis, which the List does not say. A score of 14 has no band in point 80 ('15-21', 'manja od 14'); analogy (čl. 7) can fill it, so no gap is claimed. Record: documentation/leads/mh-1587-medical-assessment.md.",
+    "explanation": "Who: a person with an injury of the skull, mild neurasthenic complaints and a dementia confirmed by CT or MR (atrophy or rare vascular changes), who scores 22 on the MMSE. Point 80 takes injuries of the skull with damage to cognitive functions and sorts them by the score; point 204 takes dementias 'nakon vaskularnih ili drugih oštećenja mozga', also by the score. At 22 the first gives at most 30 %, the second 40 %. The scales part again at the other end: a score of 5 is 70–90 % in point 80 c) and 100 % in point 210. Same act and day; each point has a condition the other lacks (injury and neurasthenic complaints; dementia with changes on the scan), so neither is special. Proved once (MH-3073), with the loss of cognitive function taken as one damage that gets one percentage. Main doubt: it may be a disability 'po više osnova'. Rulebook 63/21 čl. 18 st. 2 wants a percentage for each damage, and List čl. 6 raises the greatest by up to 20 according to what the others add, which may be nothing, so the same loss need not be counted twice: 30 for the injury, 40 for the dementia and 40 in total keep both points (both_kept_if_two_damages). Against it: both points measure the same loss by the same score. Also, the physician may choose the point by the leading diagnosis, which the List does not say. No words decide. A score of 14 has no band in point 80 ('15-21', 'manja od 14'); analogy (čl. 7) can fill it, so no gap is claimed. Record: documentation/leads/mh-1587-medical-assessment.md.",
     "found_in": "MH-1587",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2648",
+      "theorem": "BihLaw.Findings.Bih2648.conflict"
+    }
   },
   {
     "id": "BIH-2649",

@@ -110,6 +110,9 @@ So too emergency slaughter outside a slaughterhouse against sick hoofed animals 
 So too a definition with several grounds against 'samo' on one of them (FBiH veterans' law čl. 3 st. 1, 9 st. 3, illness and wound; MH-3950, BIH-2691, proved twice): prove the one ground alone, the 'samo' confined to its own ground, and the 'samo' as a limit.
 So too a ban on selling fish 48 hours into the closed season beside 'može … ako ima pismeni dokaz' (FBiH freshwater fishing law čl. 44; MH-1990, BIH-2770, proved once): prove the proof as an exception of the ban, the ban as a limit, and the shared case alone.
 
+**A range beside an item and a figure outside it for one of the item's cases** (FBiH Lista invaliditeta point 49 c; MH-3073, BIH-2646, rejected): the figure is the narrower rule and prevails, where the range keeps the other cases. An inference:
+prove the range written for that case as a control.
+
 **One thing in two classes, one banned 'osim ako ovim zakonom nije drugačije propisano'** (a weapon in categories A and B; MH-1987, MH-3978, BIH-2783, proved once, BIH-2956, proved twice): whether the rule on the other class is such a provision decides the pair. Look for provisions that
 allow the banned class by name. An inference: prove the pair settled by the proviso as a control. Without words that decide, the finding stays a `candidate`, also after a cross-check.
 **Without such a proviso** (a weapon in categories B and C, Srednjobosanski kanton čl. 7; MH-3978, BIH-2949, certified): the rules on the two whole categories cross. See what the wider item would keep if the narrower description took its weapons out: almost

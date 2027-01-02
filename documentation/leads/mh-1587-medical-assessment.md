@@ -14,10 +14,10 @@ the veterans' law čl. 3, 11–15, 33, 37, 42–50, 55, 69. The leads came from 
 | BIH-2642 | military rulebook čl. 2 vs List čl. 1 st. 3 | duty_conflict | first applicant veteran; rejected in MH-3072 (settled for the List) |
 | BIH-2643 | ZUP čl. 244 vs 63/21 čl. 27 st. 2 with 13/25 čl. 30 | permission_conflict | 30 days for the appeal, 60 for the finding; shape of BIH-2627; proved in MH-2678, certified in MH-2758 |
 | BIH-2644 | 13/25 čl. 33 st. 1 vs List point 81 | duty_conflict | review of adults with epilepsy; a contrario; rejected in MH-3072 |
-| BIH-2645 | List points 89 vs 90 (table) | duty_conflict | one blind eye, the other 0,6 |
-| BIH-2646 | List point 49 c) | duty_conflict | 'više od 50%' beside 30–50 % |
-| BIH-2647 | List point 183 b) vs c) | duty_conflict | compensated cirrhosis |
-| BIH-2648 | List points 80 vs 204 | duty_conflict | MMSE 22 after a brain injury |
+| BIH-2645 | List points 89 vs 90 (table) | duty_conflict | one blind eye, the other 0,6; proved once in MH-3073 |
+| BIH-2646 | List point 49 c) | duty_conflict | 'više od 50%' beside 30–50 %; rejected in MH-3073 (the sentence is special) |
+| BIH-2647 | List point 183 b) vs c) | duty_conflict | compensated cirrhosis; proved once in MH-3073 |
+| BIH-2648 | List points 80 vs 204 | duty_conflict | MMSE 22 after a brain injury; proved once in MH-3073 |
 | BIH-2649 | List point 47 b) vs c) | duty_conflict | exactly 7 cm |
 | BIH-2650 | List point 39 b) | duty_conflict | exactly 7 cm |
 | BIH-2651 | List, note after point 46 | duty_conflict | exactly 60 degrees |
