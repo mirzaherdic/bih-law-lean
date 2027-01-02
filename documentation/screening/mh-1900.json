@@ -1,0 +1,112 @@
+{
+ "issue": "MH-1900",
+ "kind": "sweep",
+ "title": "Certify MH-1900: čl. 27 of the ŽZH pay law of budget users compared with the two decrees that execute it (16/26 čl. 5, 17/26 čl. 3); the rest of the law and of the decrees not searched here",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke",
+   "fingerprint": "7deea8116c01188f194bee893c14c6b6bf17338f59693f23991ac4759be75ac0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ŽZH pay law čl. 27 (with decree 16/26 čl. 5 and decree 17/26 čl. 3)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "findings": [
+     "BIH-4597"
+    ],
+    "related": [
+     "BIH-2564",
+     "BIH-2565",
+     "BIH-2566"
+    ],
+    "note": "Each paragraph of čl. 27 read against the decrees' articles that execute it. The decree excludes the increases from each other, the law does not (BIH-4597). The fixed sum for standby against the percentage of the law stands or falls with the reading in BIH-2565 and is only noted in the leads file. The decrees have no norms file: read in articles.jsonl."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽZH pay law čl. 27 (with decree 16/26 čl. 5 and decree 17/26 čl. 3)"
+    ],
+    "note": "The grounds (overtime, night, rest days, holidays, standby) are listed alike in both; compared by reading (semantic)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽZH pay law čl. 27 (with decree 16/26 čl. 5 and decree 17/26 čl. 3)"
+    ],
+    "note": "The law states no figure in čl. 27 to compare the decrees' percentages and sums with."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH pay law čl. 27 (with decree 16/26 čl. 5 and decree 17/26 čl. 3)"
+    ],
+    "note": "Read: each ground can occur, and two can meet (overtime at night), so st. (2) has cases. Only these articles were read for it; the other records of this act cover the rest."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH pay law čl. 27 (with decree 16/26 čl. 5 and decree 17/26 čl. 3)"
+    ],
+    "note": "Read: paying on two grounds is possible; the clash with the decree is a conflict, not a duty impossible by itself. Only these articles were read for it; the other records of this act cover the rest."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽZH pay law čl. 27 (with decree 16/26 čl. 5 and decree 17/26 čl. 3)"
+    ],
+    "note": "Čl. 27 defines no term. Night work ends at 6 in the law and at 7 in the decree, each for its own act; noted in the leads file."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH pay law čl. 27 (with decree 16/26 čl. 5 and decree 17/26 čl. 3)"
+    ],
+    "note": "Read: every ground of st. (1) has a rate or sum in one of the two decrees. Only these articles were read for it; the other records of this act cover the rest."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH pay law čl. 27 (with decree 16/26 čl. 5 and decree 17/26 čl. 3)"
+    ],
+    "note": "Read: the law and decree 16/26 apply from 1. 6. 2026, decree 17/26 from 1. 7. 2026; for standby in June 2026 čl. 59 keeps the earlier rules. Only these articles were read for it; the other records of this act cover the rest."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽZH pay law čl. 27 (with decree 16/26 čl. 5 and decree 17/26 čl. 3)"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

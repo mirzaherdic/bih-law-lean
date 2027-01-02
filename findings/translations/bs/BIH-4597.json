@@ -1,0 +1,11 @@
+{
+ "id": "BIH-4597",
+ "source": {
+  "title": "db4321a4dfac9dd3",
+  "explanation": "952a4618134823c3"
+ },
+ "text": {
+  "title": "Prekovremeni rad državnog službenika ili namještenika kantonalnog organa u ŽZH obavljen noću od 1. juna 2026: samo jedno od dva uvećanja, jer se međusobno isključuju (uredba ŽZH o dodacima 16/26 čl. 5 st. 2), naspram oba, jer se naknade međusobno ne isključuju (zakon ŽZH o plaćama budžetskih korisnika čl. 27 st. 2)",
+  "explanation": "Pronađeno u MH-1900, prilikom traženja uredbe koja je bila potrebna za BIH-2564 do 2566. Adresat: svaki kantonalni organ koji obračunava plaću svojih državnih službenika i namještenika. Primjer: državni službenik radi dva sata prekovremeno od 22 do 24 sata na radni dan u oktobru 2026: po zakonu pripada jedna naknada za prekovremeni rad i jedna za noćni rad (uz stope iz same uredbe od 50% i 35%), po uredbi samo jedna. Isto vrijedi za prekovremeni ili noćni rad subotom, nedjeljom ili na praznik. Uredba čak i ne kaže koje se uvećanje tada isplaćuje. Lica: uredba obuhvata i druge koji se plaćaju iz budžeta (čl. 1 st. 1: dužnosnici, školsko osoblje), na koje se čl. 27 zakona ne primjenjuje; nijedan od ova dva akta ne primjenjuje se na policijske službenike. Noćni rad završava u 6 sati po zakonu (čl. 2 st. 1 k), a u 7 sati po uredbi (čl. 2 a); primjer je unutar oba. Prednost: uredba je donesena na osnovu čl. 27 st. 5 zakona, pa je po rangu ispod njega; to što je kasnija ne pomaže joj. Vrijeme: oba se primjenjuju od 1. 6. 2026 (uredba čl. 10, zakon čl. 60), bez roka prestanka. Nije pronađen kasniji broj koji mijenja bilo koji od njih, ali su brojevi službenog glasila iz 2026 dostupni samo pretplatnicima. Dokazano u Leanu (MH-1900, conflict, GenuineConflict): sav prekovremeni rad noću od 1. 6. 2026 je u sukobu (collide_overtime_at_night); rad samo po jednom osnovu nije (no_collision_on_one_ground). Zakon je norma koju treba primijeniti (law_prevails). Dvojba: čl. 27 st. 5 ostavlja Vladi 'visina i način ostvarivanja prava'. Ako bi joj to dopuštalo da odredi da li se naknade međusobno isključuju, uredba bi bila pravilo koje zakon dozvoljava i ništa ne bi bilo u sukobu (not_genuine_if_delegated). Dokaz to tumači drugačije: st. 2 istog člana rješava upravo to pitanje i navodi jedini izuzetak, pripravnost. To je zaključak izveden tumačenjem."
+ }
+}

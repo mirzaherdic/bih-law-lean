@@ -40,6 +40,10 @@ Decided in MH-1070 on the Kanton Sarajevo police agreement (BIH-1543 to 1546):
   Whether a yearly maximum there ('do sedam radnih dana', no ground named) covers the day too decides the result. Prove both; without words that decide, the finding stays a `candidate`.
 - **A right 'neovisno od stavka (1)' against a yearly total 'iz prethodnih stavaka … osim iz slučaja iz stavka (5)'** (ŽZH police agreement čl. 22; MH-3885, BIH-2526, rejected): a total limits the rights it adds up, and it names its only exception. An inference; prove
   the paragraphs side by side as a control: there the right is the narrower rule and prevails, so nothing is genuine either way.
+- **An amendment of the agreement known from the press only** (ŽZH police agreement, 16/26; MH-1900, BIH-2564 to 2566, proved once): prove the pair on the texts that were read, with the amendment as a control that leaves no day both govern, and file
+  no cross-check until it is read. Look first for an older law that the agreement met before the amendment (BIH-2567).
+- **A percentage 'naknada osnovne plaće … uvećanom za postotak' left to a decree** (BIH-2565, 4597, proved once): look for the decree before proving; where it gives a fixed sum or excludes what the law joins, it has the same defect as the agreement or shows another reading. Prove
+  the decree's power ('visina i način ostvarivanja') as a control.
 
 ### The agreement for the institutions of BiH (14/25)
 

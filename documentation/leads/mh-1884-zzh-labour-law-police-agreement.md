@@ -75,3 +75,11 @@ The first part, KU against the police laws: `mh-1871-zzh-police-agreement.md`.
 - Wrong references: čl. 155 st. 1 and 3 (čl. 156 st. 2 for čl. 154 st. 2), čl. 167 st. 1 item 52 (čl. 78 st. 4 for st. 3): `corpus/notes/canton-zapadnohercegovacki.md`; the second is in the linter.
 - ZR-ŽZH within itself and against ZR-FBiH, the strike law and the laws on representativeness and labour disputes was **not** searched: a follow-up issue. First leads: čl. 23 g (45 days; 60 in ZR-FBiH); čl. 78 (lowest hourly wage by the canton's
   Government; the lowest salary by the Federation's); čl. 154 st. 3 (the conciliation 'predviđeno ovim zakonom', deleted in 2025); čl. 137 st. 3 and 137a st. 1 (two rules on who concludes for budget users, one with cities and municipalities in the other's st. 2).
+
+## Result of MH-1900 (2 January 2027)
+
+- **BIH-2564, 2565, 2566**: proved once. **Not to be cross-checked before the amendment of KU (16/26) is read**: by the press it ends KU's provisions on the same matters once the pay laws apply.
+- **BIH-2567**: proved once, moved to ZDS čl. 48 st. 1 (up to 50%), which held until 31. 5. 2026; the amendment does not reach that time.
+- **BIH-2568**: not formalized, as its twin BIH-2531 (the same unread amendment).
+- **The decrees of PL čl. 27 st. 5 were found** and ingested (16/26, 17/26; `corpus/sources/canton-zapadnohercegovacki.md`). New finding BIH-4597, proved once: the decree's increases exclude each other (čl. 5 st. 2), PL čl. 27 st. 2 says they do not.
+- **Leads not followed**: the decree counts night work to 7:00 (čl. 2 a), PL to 6:00; the fixed sum for standby (17/26 čl. 3) against PL čl. 27 st. 1, which stands or falls with the reading in BIH-2565.

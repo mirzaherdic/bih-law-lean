@@ -108,6 +108,7 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Kanton Sarajevo: base for police salaries, not in the gazette's act lists (MH-1862) | canton-sarajevo--police-and-pay |
 | ŽZH: base for police salaries 2023 to May 2026 and the police pay decree (MH-1862) | canton-zapadnohercegovacki--police |
 | ŽZH: Zakon o radu (MH-1884) | canton-zapadnohercegovacki |
+| ŽZH: decrees under the pay law of budget users (MH-1900) | canton-zapadnohercegovacki |
 | Tuzlanski kanton: law on public gatherings (MH-1977) | canton-tuzlanski |
 | Unsko-sanski kanton: laws on public gatherings (MH-1977) | canton-unsko-sanski |
 | Zeničko-dobojski kanton: laws on public gatherings (MH-1977) | canton-zenicko-dobojski |

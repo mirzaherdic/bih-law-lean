@@ -1,0 +1,62 @@
+{
+  "id": "BIH-4597",
+  "title": "Overtime worked at night by a civil servant or employee of a cantonal body in ŽZH from 1 June 2026: only one of the two increases, as they exclude each other (ŽZH decree on allowances 16/26 čl. 5 st. 2) vs both, as the compensations do not exclude each other (ŽZH pay law of budget users čl. 27 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Uredba o naknadama koje nemaju karakter plaće",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/26",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20261109_1123_naknade-16-26.pdf",
+      "article": "čl. 5 st. 2",
+      "quote": "Naknade iz stavka (1) ovoga članka se međusobno isključuju."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Uredba o naknadama koje nemaju karakter plaće",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/26",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20261109_1123_naknade-16-26.pdf",
+      "article": "čl. 5 st. 1",
+      "quote": "Zaposleniku će se osnovna plaća uvećati za:\na) prekovremeni rad 50 %,\nb) rad noću 35 %,"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama korisnika Proračuna Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 14/26",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1411_nas-zakon-o-placama-14-26.pdf",
+      "article": "čl. 27 st. 2",
+      "quote": "Naknade iz stavka (1) ovoga članka se međusobno ne isključuju, osim naknade za pripravnost za rad."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama korisnika Proračuna Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 14/26",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1411_nas-zakon-o-placama-14-26.pdf",
+      "article": "čl. 27 st. 1",
+      "quote": "U slučaju prekovremenog rada, rada u neradne dane, noćnog rada i rada u dane državnih praznika, blagdana i za vrijeme pripravnosti za rad, državni službenik i namještenik ima pravo na naknadu osnovne plaće"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama korisnika Proračuna Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 14/26",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1411_nas-zakon-o-placama-14-26.pdf",
+      "article": "čl. 27 st. 5",
+      "quote": "Visina i način ostvarivanja prava na naknadu iz stavka (1) ovoga članka utvrđuje se Uredbom Vlade."
+    }
+  ],
+  "explanation": "Found in MH-1900, while looking for the decree that BIH-2564 to 2566 needed. Addressee: every cantonal body that calculates the pay of its civil servants and employees. Witness: a civil servant works two hours of overtime from 22 to 24 on a working day in October 2026: by the law one compensation for overtime and one for night work (with the decree's own rates 50% and 35%), by the decree only one. The same holds for overtime or night work on a Saturday, Sunday or holiday. The decree does not even say which increase is then paid. Persons: the decree also covers others paid from the budget (čl. 1 st. 1: officials, school staff), to whom čl. 27 of the law does not apply; neither act applies to police officers. Night work ends at 6 in the law (čl. 2 st. 1 k) and at 7 in the decree (čl. 2 a); the witness lies within both. Priority: the decree is issued under čl. 27 st. 5 of the law, so it stands below it; that it is later does not help it. Time: both apply from 1. 6. 2026 (decree čl. 10, law čl. 60), without an end. No later issue that changes either was found, but the gazette's issues of 2026 are open to subscribers only. Proved in Lean (MH-1900, conflict, GenuineConflict): all overtime at night since 1. 6. 2026 collides (collide_overtime_at_night); work on one ground only does not (no_collision_on_one_ground). The law is the norm to apply (law_prevails). Doubt: čl. 27 st. 5 leaves the Government 'visina i način ostvarivanja prava'. If that let it say whether the compensations exclude each other, the decree would be a rule the law allows and nothing would collide (not_genuine_if_delegated). The proof reads it otherwise: st. 2 of the same article settles that very question and names the one exception, standby. An inference.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4597",
+    "theorem": "BihLaw.Findings.Bih4597.conflict"
+  },
+  "found_in": "MH-1900",
+  "found_at": "2027-01-02"
+}

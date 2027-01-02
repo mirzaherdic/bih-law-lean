@@ -329,4 +329,14 @@ Searched on 2026-12-28 for a change or extension of the Kolektivni ugovor za dje
   matters then cease. Press only: a lead, never a source.
 - **Pp. 847 to 851 of 14/26 (the police pay law)**: still missing. The justice ministry's files of 14/26 (`mpiuzzh.gov.ba/Dokumenti/ZPP/`, `zakon-plac-nakn-14-26.pdf`, `zakon-arh-dj.-14-26.pdf`) hold items 519 and 521, so only
   the first and the last page of the law (item 520), as the inspection authority's files do.
+- **Searched a third time on 2027-01-02 (MH-1900)**, two more web searches: no copy of the agreement's text. The report of 23. 7. 2026 (hercegovina.info) adds that it took effect on its signature, gives the pay law's range (20 to 50%) for a vacant post, keeps
+  the supplements mutually exclusive and ends the agreement's provisions on the same matters once the cantonal pay laws of the ministry's staff apply. Scribd has a copy of 17/26 behind a browser check; not read.
 - **For the findings on this agreement** (BIH-2521 to 2532, 2564 to 2573): the end 'about 10. 12. 2026' holds only without this extension, and those on supplements and vacant posts meet changed articles.
+
+## ŽZH: decrees under the pay law of budget users (MH-1900)
+
+Recipe: `scripts/corpus/zzh_pay_decrees.py` (SHA-256 in it). Found on 2027-01-02 in the list of the canton's inspection administration (`https://uip-zzh.com/zakoni-detaljno?id=6`), which posts single acts of 16/26 and 17/26 as gazette pages with a text layer:
+
+- **Ingested**: Uredba o naknadama koje nemaju karakter plaće (16/26 pp. 1029–1031, `6_20261109_1123_naknade-16-26.pdf`) and the decree on standby (17/26 pp. 1055–1056, `6_20261111_1229_pripravnost-17-26.pdf`). Norms are not extracted.
+- **Seen there, not ingested**: the inspectors' supplement (16/26, `6_20261112_0918_dodatak-16-26.pdf`), official travel (16/26, `6_20261109_1129_sluzbena-putovanja-16-26.pdf`), commissions (17/26, `6_20261109_1127_povjerenstva-17-26.pdf`), one-off aid and awards (17/26).
+- The Ministry of Justice (`https://www.mpiuzzh.gov.ba/Uredbe.aspx`) posts scans of 16/26 (`uredba1_16_26.pdf`, `uredba2_16-26.pdf`, no text layer); the agreement's amendment is not in its list.
