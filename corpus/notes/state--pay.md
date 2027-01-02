@@ -36,6 +36,8 @@ Acts: `state/odluka-o-visini-novcane-naknade-zaposlenim-u-institucijama-bosne-i-
   base of the year (2025 to 2027).
 - **Temporary assignment of police officers** is one allowance of two parts, 300,00 KM and up to 60 % of the base: above the law's limit of one base while the base is below 750,00 KM (BIH-2578).
 - **Sick pay** (6/26): the net salary without the reward, no longer the basic net salary of čl. 34 of the law (BIH-2575, BIH-2576). Adopted on 30. 10. 2025, applied from 1. 10. 2025.
+- **Read for BIH-2574 to 2578** (MH-1903): The collective agreement 14/25 čl. 27 gives shares of the *basic* net salary. The labour law's čl. 50 st. 2 and 6 (amounts set by
+  an act of the Council of Ministers) were left alone by 60/10, which added items to st. 4, among them sick pay, overtime and accommodation.
 - **Travel** (6/12, 10/18, 75/18): the per diem amounts are in another decision (next section). 10/18 made čl. 10 st. 3 and 4 into st. 5 and 6; čl. 7 st. 6 and čl. 10 st. 2 still cite 'stav (3)', meaning st. 5.
 - **Consolidated by the project** (edits in `scripts/corpus/amendments/`): holiday allowance, travel, accommodation, rewards. The ministry's unofficial text of the first agrees word for word.
 - **Rewards** (31/10): the five criteria of čl. 2 are printed '(1)' to '(5)' after a lead-in and are cited as st. 1 to 5.
