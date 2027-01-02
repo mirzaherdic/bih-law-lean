@@ -21,6 +21,7 @@ zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon
 - **A federal law with a priority clause of its own** (MH-1711): `conflicts.md`, "Two laws that each claim priority". An earlier one, as the law on courts (38/05 čl. 80 st. 2), gives way to 63/14 (BIH-2284).
 - **The limits of čl. 22 st. 4 and 5 are worded for the legislator** ('ne može se propisati') but meet the power to fine (MH-1285): st. 2 here tells whoever
   applies the laws to apply this one, and čl. 19 keeps even a mitigated fine at the least statutory amount. Prove the other reading as a control (BIH-1776).
+  Archive laws (MH-3660, BIH-4121, 4122, proved once): take a witness whose duty needs no archive where a transitional article leaves the FBiH law in application until one works (ZDK čl. 55), and prove that article both ways.
 - **A police power without the conditions of čl. 17** (MH-2003, MH-2721, BIH-2796, proved twice): a cantonal law lets the police bring an offender before the judge and names none of the federal conditions for depriving a suspect of liberty. Čl. 17 is a
   limit ('pod sljedećim uvjetima', st. 3 'Svako … samo ako'); whether the power is meant as written or only within it, no words decide. The danger of a new offence and the need for the measure are open terms, one of them denied is
   enough. Prove as a control that nothing collides if the power is limited; the finding stays a `candidate`, also after a cross-check. A cantonal law that names conditions of its own on these points, or refers to the federal law, is read on its words.

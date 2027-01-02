@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3660 · Certify: BIH-4121 and BIH-4122 (lowest fines of 400, 300, 250 and 100 KM for legal persons in the archive laws of ZDK and USK against FBiH Zakon o prekršajima čl. 22 st. 4) and BIH-4127, BIH-4128, BIH-4129 (canton, city, municipality or their bodies fined by the veterans' laws of USK and TK and the FBiH parent caregivers law against čl. 10) proved once as GenuineConflict, with the other readings as controls; they stay candidates. Cross-check filed: MH-4052.
 - 2027-01-02 · MH-3671 · BIH-4177 (two definitions of poor means, legal aid law of Zeničko-dobojski kanton) proved once, cross-check MH-4061; BIH-4173 (Kanton Sarajevo) stays a candidate without a formalization, as BIH-4028 to 4030
 - 2027-01-02 · MH-3670 · BIH-4176, 4180 and 4183 proved once (proof for free legal aid in Kanton Sarajevo, Zeničko-dobojski and Tuzlanski kanton against ZUP čl. 158 st. 4); controls show that nothing collides if the Institute may complete the file itself
 - 2027-01-02 · MH-3667 · Rejected BIH-4159, BIH-4166 and BIH-4167 with Lean proofs of no genuine conflict (ages at the offence and at the trial in juvenile criminal law; the other readings proved as controls).
