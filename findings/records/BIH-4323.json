@@ -1,6 +1,6 @@
 {
   "id": "BIH-4323",
-  "title": "Family of a killed veteran in Posavina Canton: supplementary rights only if they live in one household with the veteran (Zakon o dopunskim pravima branitelja čl. 5 st. 1), though the law covers families of killed veterans (čl. 1) and the children have all its rights under federal law (FBiH Zakon o pravima branilaca čl. 20a)",
+  "title": "Child of a killed veteran in Posavina Canton who never lived in one household with the parent: no supplementary rights for want of a common household (Zakon o dopunskim pravima branitelja čl. 5 st. 1) vs the children of killed veterans have all rights of the cantonal supplementary laws (FBiH Zakon o pravima branilaca čl. 20a)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -34,7 +34,11 @@
       "quote": "imaju status člana porodice poginulog branioca i ostvaruju sva druga prava propisana zakonima o dopunskim pravima branilaca i članova njihovih porodica kantona, propisima općina/gradova ili drugim propisima."
     }
   ],
-  "explanation": "Who: the 12-year-old or the student child of a killed veteran. The general condition, added by 8/14, asks that a family member 'žive' in one household with the veteran; čl. 6 defines the household as a community of life, earning and spending, which cannot exist with a dead person. Read by its words it empties the law for the families čl. 1 names, and takes from the child the rights federal čl. 20a secures. Doubts: (1) the condition is probably meant for the families of living veterans, and a body would read it so; it excepts only what the law itself provides otherwise, and čl. 14 and 19a st. 3 do name children and spouses of the dead; (2) it may be read as 'lived with' at the time of death. Other cantons write that (Unsko-sanski čl. 4 and 5, 'do smrti'). Text: 7/09 with 8/14, 13/20, 11/22 and 14/23 applied by the project; the federal law as consolidated by the project; neither is an official consolidated text.",
+  "explanation": "Who: an adult child without legal capacity of a veteran killed in 1994, who never lived in one household with the parent and asks for help with housing (čl. 17). Every child of a veteran killed by 23. 12. 1996 is over 25 today, so the age limit of čl. 5 st. 1 tač. e (BIH-4322) stops all of them except those of čl. 5 st. 2; for these only the household is left. Tač. f, added by 8/14, asks that a family member 'žive' in one household with the veteran; čl. 6 defines it as a community of life, earning and spending. Three readings of tač. f: (1) its words, a household now, which nobody has with a dead person (conflict); (2) a household until the death (Unsko-sanski kanton writes 'do smrti'), which this child did not have either (conflict_if_until_death); (3) a condition for the families of living veterans only, so that nothing collides (no_collision_if_living_only). For (3): čl. 1 covers the families of killed veterans, whom (1) would leave with almost nothing, and the rulebook on health insurance (14/20, 6/26, čl. 9) keeps data of beneficiaries who are family of a killed veteran. Against it: the condition excepts only what the law provides otherwise. As in BIH-4322, federal čl. 20a may also give only the rights as the canton prescribes them (no_collision_if_as_prescribed). No clause decides, so both are proved. Until a judgment or a lawyer's reading decides, the finding stays a candidate, also after a cross-check. Texts: the cantonal law 7/09 with 8/14, 13/20, 11/22 and 14/23 applied by the project; the federal law as consolidated by the project; neither is an official consolidated text. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e); two legal orders, and no clause by which the federal law yields. Proved in MH-3744.",
   "found_in": "MH-3279",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4323",
+    "theorem": "BihLaw.Findings.Bih4323.conflict"
+  }
 }

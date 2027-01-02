@@ -24,6 +24,8 @@ Federal partners. Read whole: the basics of social protection (36/99 …, **FSP*
 | BIH-4322, 4323 | VET čl. 5 st. 1 e, f: age and common household vs FVET čl. 20a |
 | BIH-4324 | SP čl. 16 st. 2: child of exactly seven or 15 (schedule `zup-szz-16-dijete`) |
 
+Decided in MH-3744: BIH-4318, 4319, 4321, 4322 and 4323 proved once, each with the readings on which nothing collides; 4322 and 4323 stay candidates whatever a cross-check proves. The canton's rulebook 12/26 on the family law and the veterans' rulebooks (14/20, 15/23, 6/26) were read for them.
+
 Already recorded: BIH-4133 (SP čl. 152 tač. 2).
 
 BIH-4313 to 4317 were formalized and proved once in MH-3743; the same benefit as the federal one (reasons: `BihLaw/Findings/Bih4313.lean`).

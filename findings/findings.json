@@ -234543,7 +234543,7 @@
   },
   {
     "id": "BIH-4318",
-    "title": "Unemployed mother in Posavina Canton whose child is placed in a foster family or a home at no cost to a public budget: the maternity benefit ends (Zakon o zaštiti obitelji s djecom čl. 36) vs it ends only if a budget bears the cost of the placement, in whole or in part (FBiH law on support to families with children čl. 21)",
+    "title": "Unemployed mother in Posavina Canton whose child is placed in a home or a foster family at no cost to a public budget: the maternity benefit ends (Zakon o zaštiti obitelji s djecom čl. 36) vs it ends only if a budget bears the cost of the placement, in whole or in part (FBiH law on support to families with children čl. 21)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -234568,9 +234568,13 @@
         "quote": "e) smještajem djeteta u hraniteljsku porodicu ili ustanovu socijalne zaštite, ukoliko se troškovi smještaja djelimično ili u potpunosti obezbjeđuju iz budžetskih sredstava"
       }
     ],
-    "explanation": "Who: an unemployed mother who places her baby for a time in a home and pays the whole cost herself. The federal law lets her keep the benefit, the cantonal law ends it. The rest of the two lists of grounds matches almost word for word. Doubts: (1) a placement without any budget money is rare, and foster care is always paid by the centre, so the case is one of homes; (2) the cantonal benefit may be an additional right (federal čl. 10 st. 3). Text: 9/26, as published; the canton's rulebook under čl. 49 was not seen.",
+    "explanation": "Who: an unemployed mother whose child of four months is in a home for some weeks at her own cost. The federal aid lasts up to twelve months while its conditions last (čl. 20 st. 4) and ends with a placement only if a budget bears some of the cost (čl. 21 tač. e); no other ground of čl. 21 is met. The cantonal law ends the benefit with any placement (čl. 36 tač. e). The case is narrow but real: the canton's social protection law has the parent, among others, pay for care outside the family (čl. 64 st. 3). Main doubt: the cantonal benefit may be a further right (federal čl. 10 st. 3) beside the federal aid; then both can be honoured (no_collision_if_additional). It is read as the federal aid itself, an inference: the same persons, 55 %, 60 days and 12 months, the cantons pay the federal aid (čl. 29 st. 2) and had to align their rules with the law (čl. 45), and the cantonal law provides no other aid for unemployed mothers. Where a budget pays, nothing collides (no_collision_if_budget_pays). The canton's rulebook 12/26 (čl. 3) is silent on placement. Text: 9/26 as published; the federal law with 58/24 applied by the project. Priority: two legal orders, no clause by which the federal law yields. Proved in MH-3744.",
     "found_in": "MH-3279",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4318",
+      "theorem": "BihLaw.Findings.Bih4318.conflict"
+    }
   },
   {
     "id": "BIH-4319",
@@ -234578,7 +234582,7 @@
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
-    "severity": "medium",
+    "severity": "low",
     "norms": [
       {
         "jurisdiction": "canton:Posavski",
@@ -234626,9 +234630,13 @@
         "quote": "Pojmovi i definicije iz ovog člana koriste se i primjenjuju kod regulisanja prava i pogodnosti u svim oblastima i nivoima vlasti koje se tiču branilaca i članova njihovih porodica."
       }
     ],
-    "explanation": "Who: a person liable for military service who joined the HVO in October 1992 and stayed to the end. The cantonal law gives each name the content the federal law gives the other, and moves the early date from 9 April to 19 June 1992. Federal st. 5 requires the federal terms wherever rights of veterans are regulated, at every level. Doubt as to weight: the cantonal law lists dragovoljac, veteran and sudionik rata together and gives all of them the same rights (čl. 1, 14), so the swap changes what is certified and how a bylaw that gives the groups different treatment applies, not a right in this law itself. The names may also be an old cantonal usage. Text: 7/09 with 8/14, 13/20, 11/22 and 14/23 applied by the project; the federal law as consolidated by the project; neither is an official consolidated text.",
+    "explanation": "Who: a person liable for military service who joined the HVO in October 1992 and stayed to the end, and the cantonal ministry that keeps the register of veterans (čl. 27). The cantonal law gives each name the content the federal law gives the other, and moves the early date from 9 April to 19 June 1992. Federal čl. 2 st. 5 has the federal terms used and applied wherever rights of veterans are regulated, at every level. Doubts: (1) st. 5 may speak only to those who make the rules ('kod regulisanja'); then the body that applies the cantonal law has one duty (no_collision_if_for_rulemakers), though the law itself would still be out of line. It is read as binding the body too ('koriste se i primjenjuju'), an inference. (2) 'Dragovoljac' and 'dobrovoljac' are taken as one term in two standards; the clash on 'veteran' stands without that (conflict_on_veteran). Who joined by 9 April 1992 and stayed to the end has both names in both laws (no_collision_for_first_joiners). Severity low: the cantonal law lists the groups together and gives all the same rights (čl. 1, 14), so the swap changes what is certified and how another act that separates the groups applies, not a right in this law. Texts: the cantonal law 7/09 with 8/14, 13/20, 11/22 and 14/23 applied by the project; the federal law as consolidated by the project; neither is an official consolidated text. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e); two legal orders, and no clause by which the federal law yields. Proved in MH-3744.",
     "found_in": "MH-3279",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4319",
+      "theorem": "BihLaw.Findings.Bih4319.conflict"
+    }
   },
   {
     "id": "BIH-4320",
@@ -234682,7 +234690,7 @@
   },
   {
     "id": "BIH-4321",
-    "title": "Hiring in Posavina Canton when the widow of a killed veteran and the child of a living veteran apply: the child goes first and the widow is not in the order at all (Zakon o dopunskim pravima branitelja čl. 14 st. 2) vs priority for the families of killed veterans (FBiH Zakon o pravima branilaca čl. 28a st. 1)",
+    "title": "Hiring in Posavina Canton when the widow of a killed veteran and the child of a living veteran without a priority in federal law apply: the child goes first and the widow is not in the order at all (Zakon o dopunskim pravima branitelja čl. 14 st. 2) vs priority for the families of killed veterans (FBiH Zakon o pravima branilaca čl. 28a st. 1)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -234716,9 +234724,13 @@
         "quote": "Ovim Zakonom uređuju se: uvjeti, način i postupak za ostvarivanje prava ratnih vojnih invalida i članova njihovih porodica, članova porodica šehida, članova porodica poginulih, umrlih i nestalih branilaca"
       }
     ],
-    "explanation": "Who: a cantonal body that fills one post; the widow of a killed veteran and the healthy adult child of a living demobilised veteran, both unemployed, meet the conditions of the notice. Federal čl. 28a has the body give priority to the persons of čl. 1, among them the members of the family of a killed veteran (the spouse, čl. 17). The cantonal order names the child of a living veteran and leaves out the widow and the parents of a killed one. One post cannot go to both. The federal law on demobilised veterans (54/19) čl. 14 st. 2 obliges public bodies to give priority to the demobilised veterans themselves, which is why no collision is claimed between a veteran and the widow: federal law gives both a priority and ranks neither. Doubts: (1) čl. 28a does not say over whom the priority holds, and st. 3 leaves the details to an implementing regulation, so a canton may rank groups; that does not explain the missing widow; (2) 54/19 čl. 14 st. 1 lets family members 'ostvariti pravo na prednost' too, which may cover the veteran's child; then two federal priorities meet. Text: 7/09 with 8/14, 13/20, 11/22 and 14/23 applied by the project; the federal law as consolidated by the project; neither is an official consolidated text.",
+    "explanation": "Who: a cantonal body that fills one post; the widow of a killed veteran, not remarried, and the unemployed child (24, in schooling, living with the parent, so within čl. 5) of a living volunteer whom the competent body released after eight months. Both meet the conditions of the notice and nobody of an earlier group applies. Federal čl. 28a has the body give priority to the persons of čl. 1, among them the family of a killed veteran (the spouse, čl. 17). The cantonal order names the child of a living veteran and leaves out the widow and the parents of a killed one. One post cannot go to both. The parent is a 'branitelj' by cantonal čl. 2 st. 4 but no demobilised veteran by the federal law 54/19 (čl. 2: at least a year), so the child has no federal priority. If the parent served a year and they live together, 54/19 čl. 14 st. 1 gives the child a claim to priority too, federal law ranks neither, and nothing collides (no_collision_if_both_federal): most children of veterans are in that position, so the clash is narrower than first recorded. Doubts: (1) the cantonal order may rank only the persons it names and not exclude others whom federal law prefers (no_collision_if_order_is_internal); against it, the body has to give priority 'slijedećim redoslijedom'; (2) čl. 28a does not say over whom the priority holds, and st. 3 leaves the details to further rules, so the canton may rank its groups (no_collision_if_canton_ranks); against it, those rules must secure the priority of the persons of čl. 1. Both are inferences. Texts: the cantonal law 7/09 with 8/14, 13/20, 11/22 and 14/23 applied by the project; the federal law as consolidated by the project; neither is an official consolidated text. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e); two legal orders, and no clause by which the federal law yields. Proved in MH-3744.",
     "found_in": "MH-3279",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4321",
+      "theorem": "BihLaw.Findings.Bih4321.conflict"
+    }
   },
   {
     "id": "BIH-4322",
@@ -234756,13 +234768,17 @@
         "quote": "do navršene 15. godine života, odnosno ako su na školovanju do kraja trajanja redovnog školovanja, a najkasnije do navršene 25. godine života"
       }
     ],
-    "explanation": "Who: the 32-year-old child of a killed veteran who seeks help with housing under čl. 17 or with the cost of medicines under čl. 9. The family benefit ended at 25 at the latest. Federal čl. 20a was written for exactly this time: the child keeps the status and has all other rights of the cantonal supplementary laws. The cantonal law makes an age below 18 or 25 a general condition of every right. Doubts: (1) 'prava propisana zakonima … kantona' may mean the rights as the canton prescribes them, its age limit included; then čl. 20a would add nothing for children past the limit; (2) the limit yields where the law says otherwise, and čl. 14 (employment) may be such a place, since it speaks of unemployed children. Text: 7/09 with 8/14, 13/20, 11/22 and 14/23 applied by the project; the federal law as consolidated by the project; neither is an official consolidated text.",
+    "explanation": "Who: the 32-year-old child of a killed veteran who seeks help with housing (čl. 17), a right with no rule of its own on age. The family benefit ended at 25 at the latest. Federal čl. 20a was written for exactly this time: the child keeps the status and has all other rights of the cantonal supplementary laws. The cantonal law makes an age of at most 18, or 25 in regular schooling, a general condition of every right. The reading that decides: 'prava propisana zakonima … kantona' are (A) the rights themselves, so that the age that ended the benefit ends none of them (conflict), or (B) the rights as the canton prescribes them, its age limit included (no_collision_if_as_prescribed). For A: čl. 20a speaks of the time after the age limits and of 'sva' rights, and it was added in April 2022 (29/22), when the youngest child of a veteran killed by 23. 12. 1996 was at least 24: a limit at 18 or 25 left it almost no use, and leaves none today but for children without legal capacity (cantonal čl. 5 st. 2). For B: 'propisana zakonima' names the source of the rights and with it their conditions, the article repeals no cantonal condition, and it keeps its use where a canton sets no age. No clause decides, so both are proved. Until a judgment or a lawyer's reading decides, the finding stays a candidate, also after a cross-check. The limit yields where the law says otherwise; čl. 14 (hiring), which speaks of unemployed children, may be such a place and is left out of the witness. Texts: the cantonal law 7/09 with 8/14, 13/20, 11/22 and 14/23 applied by the project; the federal law as consolidated by the project; neither is an official consolidated text. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e); two legal orders, and no clause by which the federal law yields. Proved in MH-3744.",
     "found_in": "MH-3279",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4322",
+      "theorem": "BihLaw.Findings.Bih4322.conflict"
+    }
   },
   {
     "id": "BIH-4323",
-    "title": "Family of a killed veteran in Posavina Canton: supplementary rights only if they live in one household with the veteran (Zakon o dopunskim pravima branitelja čl. 5 st. 1), though the law covers families of killed veterans (čl. 1) and the children have all its rights under federal law (FBiH Zakon o pravima branilaca čl. 20a)",
+    "title": "Child of a killed veteran in Posavina Canton who never lived in one household with the parent: no supplementary rights for want of a common household (Zakon o dopunskim pravima branitelja čl. 5 st. 1) vs the children of killed veterans have all rights of the cantonal supplementary laws (FBiH Zakon o pravima branilaca čl. 20a)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -234796,9 +234812,13 @@
         "quote": "imaju status člana porodice poginulog branioca i ostvaruju sva druga prava propisana zakonima o dopunskim pravima branilaca i članova njihovih porodica kantona, propisima općina/gradova ili drugim propisima."
       }
     ],
-    "explanation": "Who: the 12-year-old or the student child of a killed veteran. The general condition, added by 8/14, asks that a family member 'žive' in one household with the veteran; čl. 6 defines the household as a community of life, earning and spending, which cannot exist with a dead person. Read by its words it empties the law for the families čl. 1 names, and takes from the child the rights federal čl. 20a secures. Doubts: (1) the condition is probably meant for the families of living veterans, and a body would read it so; it excepts only what the law itself provides otherwise, and čl. 14 and 19a st. 3 do name children and spouses of the dead; (2) it may be read as 'lived with' at the time of death. Other cantons write that (Unsko-sanski čl. 4 and 5, 'do smrti'). Text: 7/09 with 8/14, 13/20, 11/22 and 14/23 applied by the project; the federal law as consolidated by the project; neither is an official consolidated text.",
+    "explanation": "Who: an adult child without legal capacity of a veteran killed in 1994, who never lived in one household with the parent and asks for help with housing (čl. 17). Every child of a veteran killed by 23. 12. 1996 is over 25 today, so the age limit of čl. 5 st. 1 tač. e (BIH-4322) stops all of them except those of čl. 5 st. 2; for these only the household is left. Tač. f, added by 8/14, asks that a family member 'žive' in one household with the veteran; čl. 6 defines it as a community of life, earning and spending. Three readings of tač. f: (1) its words, a household now, which nobody has with a dead person (conflict); (2) a household until the death (Unsko-sanski kanton writes 'do smrti'), which this child did not have either (conflict_if_until_death); (3) a condition for the families of living veterans only, so that nothing collides (no_collision_if_living_only). For (3): čl. 1 covers the families of killed veterans, whom (1) would leave with almost nothing, and the rulebook on health insurance (14/20, 6/26, čl. 9) keeps data of beneficiaries who are family of a killed veteran. Against it: the condition excepts only what the law provides otherwise. As in BIH-4322, federal čl. 20a may also give only the rights as the canton prescribes them (no_collision_if_as_prescribed). No clause decides, so both are proved. Until a judgment or a lawyer's reading decides, the finding stays a candidate, also after a cross-check. Texts: the cantonal law 7/09 with 8/14, 13/20, 11/22 and 14/23 applied by the project; the federal law as consolidated by the project; neither is an official consolidated text. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e); two legal orders, and no clause by which the federal law yields. Proved in MH-3744.",
     "found_in": "MH-3279",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4323",
+      "theorem": "BihLaw.Findings.Bih4323.conflict"
+    }
   },
   {
     "id": "BIH-4324",

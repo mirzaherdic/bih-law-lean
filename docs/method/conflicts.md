@@ -193,6 +193,8 @@ Decided in MH-2460 on the labour laws of two cantons:
 
 - **A cantonal law that gives a right 'u skladu sa Zakonom o …' of the Federation, beside its own general bars** (Kanton Sarajevo social protection law čl. 6, 7, 45; MH-3070, BIH-2622, 2623, proved once): the words may bring in the federal
   conditions or not, and no clause decides. Prove both; the finding stays a `candidate`. Look for the canton's own bylaw first: where it applies the federal rule (the base of payments, BIH-2624, rejected), that supports the reference.
+- **A federal law that gives 'sva prava propisana zakonima … kantona'** (FBiH veterans' law čl. 20a; Posavina Canton age limit and household, MH-3744, BIH-4322, 4323, proved once): the rights themselves, or with the canton's conditions.
+  No clause decides. Prove both; the finding stays a `candidate`. Date the witness: a child of a veteran killed by 23. 12. 1996 is over 25 today.
 
 - **A cantonal benefit for unemployed mothers beside the federal one** (52/22; MH-3743, BIH-4313 to 4315, proved once): where conditions, amount, time limit and centre are those of the federal law and the canton mentions no other benefit, it is the federal right (čl. 10 st. 2, 29
   st. 2, 45), not an additional one (čl. 10 st. 3). An inference: prove the other reading as a control. Where the canton gives more, it may be one. The agreements on social insurance that čl. 9 st. 2 asks for are in `corpus/state/`; whether one covers 'isto pravo' is an `OpenTerm`.

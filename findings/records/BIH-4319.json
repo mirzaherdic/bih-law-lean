@@ -4,7 +4,7 @@
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
-  "severity": "medium",
+  "severity": "low",
   "norms": [
     {
       "jurisdiction": "canton:Posavski",
@@ -52,7 +52,11 @@
       "quote": "Pojmovi i definicije iz ovog člana koriste se i primjenjuju kod regulisanja prava i pogodnosti u svim oblastima i nivoima vlasti koje se tiču branilaca i članova njihovih porodica."
     }
   ],
-  "explanation": "Who: a person liable for military service who joined the HVO in October 1992 and stayed to the end. The cantonal law gives each name the content the federal law gives the other, and moves the early date from 9 April to 19 June 1992. Federal st. 5 requires the federal terms wherever rights of veterans are regulated, at every level. Doubt as to weight: the cantonal law lists dragovoljac, veteran and sudionik rata together and gives all of them the same rights (čl. 1, 14), so the swap changes what is certified and how a bylaw that gives the groups different treatment applies, not a right in this law itself. The names may also be an old cantonal usage. Text: 7/09 with 8/14, 13/20, 11/22 and 14/23 applied by the project; the federal law as consolidated by the project; neither is an official consolidated text.",
+  "explanation": "Who: a person liable for military service who joined the HVO in October 1992 and stayed to the end, and the cantonal ministry that keeps the register of veterans (čl. 27). The cantonal law gives each name the content the federal law gives the other, and moves the early date from 9 April to 19 June 1992. Federal čl. 2 st. 5 has the federal terms used and applied wherever rights of veterans are regulated, at every level. Doubts: (1) st. 5 may speak only to those who make the rules ('kod regulisanja'); then the body that applies the cantonal law has one duty (no_collision_if_for_rulemakers), though the law itself would still be out of line. It is read as binding the body too ('koriste se i primjenjuju'), an inference. (2) 'Dragovoljac' and 'dobrovoljac' are taken as one term in two standards; the clash on 'veteran' stands without that (conflict_on_veteran). Who joined by 9 April 1992 and stayed to the end has both names in both laws (no_collision_for_first_joiners). Severity low: the cantonal law lists the groups together and gives all the same rights (čl. 1, 14), so the swap changes what is certified and how another act that separates the groups applies, not a right in this law. Texts: the cantonal law 7/09 with 8/14, 13/20, 11/22 and 14/23 applied by the project; the federal law as consolidated by the project; neither is an official consolidated text. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e); two legal orders, and no clause by which the federal law yields. Proved in MH-3744.",
   "found_in": "MH-3279",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4319",
+    "theorem": "BihLaw.Findings.Bih4319.conflict"
+  }
 }
