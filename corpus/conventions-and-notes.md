@@ -18,6 +18,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | The Banking Agency's decisions on recovery plans, external audit, disclosure and temporary limits (FBiH, MH-3420) | `conventions/banking.md` |
 | The Banking Agency's decisions on credit, the sale of placements, support measures, financial inclusion and banks' organs (FBiH, MH-3417; written in scripts/corpus/fbih_credit_inclusion_norms.txt) | `conventions/banking.md` |
 | The RS Banking Agency's acts on reports, the register, the statement of assets and the Investment-Development Bank (MH-3424) | `conventions/banking.md` |
+| The state law on deposit insurance, the Agency's statute and decisions (MH-3453; written in scripts/corpus/state_deposit_insurance_norms.txt) | `conventions/banking.md` |
 | The RS Banking Agency's decision on information systems and ICT risks (MH-3425) | `conventions/banking.md` |
 | Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj policiji BiH) | `conventions/border-and-residence.md` |
 | Aliens (MH-966, the state Zakon o strancima) | `conventions/border-and-residence.md` |

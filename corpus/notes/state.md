@@ -20,6 +20,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/state--state-aid.md`: state aid: the state law on the state aid system, its bylaws and the decision on de minimis aid.
 `corpus/notes/state--criminal-law-bylaws.md`: bylaws under the criminal procedure and execution laws of BiH: prison and detention, sanctions outside prison, costs, DNA samples, prisoners' complaints.
 `corpus/notes/state--money-laundering.md`: the conventions on money laundering and the financing of terrorism.
+`corpus/notes/state--banking.md`: banking: deposit insurance.
 `corpus/notes/state--asset-freezing.md`: freezing of assets, targeted financial sanctions and restrictive measures.
 `corpus/notes/state--schools-and-diplomas.md`: the Agency for preschool, primary and secondary education, diplomas, the education of refugees.
 

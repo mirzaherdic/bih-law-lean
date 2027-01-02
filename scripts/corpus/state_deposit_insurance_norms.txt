@@ -1,0 +1,469 @@
+# Norms of the state law on deposit insurance, the Agency's statute and decisions (MH-3453); format: state_deposit_insurance_norms.py
+@ zakon-o-osiguranju-depozita-u-bankama-bosne-i-hercegovine
+1.1 | d | LAW | governs the founding, status, activity, management, powers, duties and financing of the Deposit Insurance Agency of BiH
+1.2 | d | LAW | aims to ensure, within the limits it sets, the protection of deposits of natural and legal persons in banks licensed by the Agencija za bankarstvo FBiH (FBA) or the Agencija za bankarstvo RS (RSAB), and so to help preserve overall financial stability
+%2 | d | LAW | {}
++ a | 'banking agency' (agencija za bankarstvo) is the FBA or the RSAB
++ b | the 'Fund' (Fond za osiguranje depozita) is an account of the Agency opened under čl. 13
++ c | the 'target amount of the Fund' (ciljani iznos Fonda) is the amount that by a medium-term risk assessment suffices to ensure that the Agency fulfils its statutory mandate
++ d | a 'depositor' (deponent) is a natural or legal person who has an eligible deposit in a member bank
++ e | an 'eligible deposit' (prikladan depozit) is the total of all funds resulting from deposits, savings accounts or bank certificates that the depositor placed in a member bank, less the exclusions of čl. 6 | | prikladan depozit je...ovog zakona
+2.e | d | LAW | eligible deposits are the base for calculating the insurance premium | | | Prikladni depoziti čine...premije osiguranja | čl. 12 st. 1
++ f | 'entity' (entitet) is the Federation of BiH or Republika Srpska
++ g | a 'government body' (vladin organ) is a domestic or foreign user of government funds at any level of government (state, entity, cantonal or municipal), and every legal person, including pension and health funds, owned or controlled by such users
++ h | a 'group of companies' (grupa društava) is the group made up at most of the legal person's parent company, its subsidiaries and the associated companies of the legal person's companies
++ i | an 'insured event' (slučaj osiguranja) is an event that requires the payout of deposit insurance under this Law
++ j | an 'insured deposit' (osigurani depozit) is the part of the eligible deposit, set by a decision of the Agency's management board, that is covered by insurance through the Fund | | | čl. 5
++ k | a 'legal person' (pravno lice) is every company, enterprise, association, institution or foundation registered in BiH, except government bodies | | | čl. 2 tač. g
++ l | a 'natural person' (fizičko lice) is every individual, whatever the citizenship or nationality
++ m | a 'bank' (banka) is a joint-stock company licensed by the competent banking agency whose activity is to take deposits and funds with a duty to return them and to grant credits for its own account, and which may also do other business under the entity laws on banks
++ n | a 'member bank' (banka članica) is a bank that takes part in the deposit insurance programme of BiH under this Law
++ o | the 'state' (država) is Bosnia and Herzegovina
+3 | d | LAW | terms given in one grammatical gender refer without discrimination to both the male and the female gender
+4.1 | o | A | insures all eligible deposits in member banks in BiH | | | | čl. 2 tač. e; čl. 6
+4.2 | o | A | compensates depositors for the insured part of their eligible deposits, within the limit of čl. 5 and with the deposits of čl. 6 excluded | an insured event occurs
+5.1 | o | A | pays out per depositor per member bank, as the highest insured amount with accrued interest, the eligible deposit less the depositor's statutory or contractual debt to the bank, at most up to the amount set by decision of the management board | an insured event occurs; the lower amount is paid ('ili koji je manji') | | | Odluka o iznosu pokrića osiguranih prikladnih depozita
+5.2 | c | MB | decides on changing the amount of the insured deposit | on the proposal of the Agency's director
+5.2 | o | MB | publishes the decision changing the amount of the insured deposit in the Službeni glasnik BiH | | | objavljuje je...glasniku BiH"
+5.3 | d | LAW | the management board's decision on the amount of the insured deposit is part of the deposit insurance contract
+5.4 | o | A | all of a depositor's funds in foreign currency are converted into convertible marks (KM) at the average exchange rate of the Central Bank on the day of the insured event | for the purpose of the payout; PASS
+5.5 | d | LAW | interest on eligible deposits is calculated only up to the day of the insured event
+5.6 | o | A | the share of each depositor in a joint account is calculated equally among the account holders | the depositor is a holder of a joint account; unless all account holders submit proof to the contrary; PASS | | Ako je deponent...o suprotnom
+5.6 | d | LAW | the total payout on a joint account is limited to the amount defined by this Law per depositor per member bank | | | Ukupna isplata...banci članici | čl. 5 st. 1
+5.7 | p | DEP | may within three months withdraw or transfer to another member bank, without paying a penalty, their eligible deposits with all credited interest and fees | after notice of a completed change of status (statusna promjena) of the bank; the deposits exceed the level of coverage at the time of the operation | deadline_months=3; deadline_from=notice of the completed change of status
+%6 | d | LAW | eligible deposits do not include {}
++ a | deposits that a court decision, no longer open to appeal, found to have been acquired by unlawful acts
++ b | deposits held on accounts whose name is not transparent as to ownership, or non-nominated deposits (nenominirani depoziti)
++ c | deposits kept in bank safes
++ d | deposits kept in a safekeeping arrangement with the bank | except special-purpose deposits (namjenski depoziti)
++ e | deposits of other domestic or foreign banks held in their own name and for their own account
++ f | deposits of domestic or foreign government bodies | | | čl. 2 tač. g
++ g | deposits of domestic and foreign insurance companies
++ h | deposits of domestic and foreign collective investment bodies
++ i | deposits of domestic and foreign pension funds that are not considered government bodies | | | čl. 2 tač. g
++ j | deposits of persons in a special relationship with the bank as defined by the entity laws on banks
++ k | deposits of companies of the same group as the member bank | | | čl. 2 tač. h
++ l | deposits the depositor acquired from the same member bank at rates or other financial concessions that could have contributed to endangering the bank's financial condition
++ m | deposits of enterprises that may be excluded from insurance coverage by a special law or government instruction
++ n | debt securities issued by the member bank and all its other liabilities arising from such acceptance orders and bills of exchange
++ o | deposits of microcredit organisations
+7.1 | o | BK | all banks licensed by the competent banking agency are obligatorily members of the Agency
+7.2 | o | BK | submits to the Agency a copy of its last audited financial statement by an external auditor, done under the international accounting standards, or the opening balance sheet | the opening balance sheet: for newly founded banks
+8.1 | o | A | continuously monitors the business of member banks | for its own information and to prepare for its duties
+8.2 | c | MB | adopts by decision the bylaw that sets how member banks are monitored | based on the quality standards defined by the entity laws on banks and the minimum risk management requirements set by the competent banking agencies
+%9.1 | o | BK | submits to the Agency {} | within the prescribed time limits
++ a | the reports prescribed by the competent banking agencies
++ b | the external audit reports
++ c | the reports prescribed by the Agency
+9.2 | c | A | prescribes how member banks keep records of deposits | for reporting data relevant to the Agency; governed by the membership contract
+9.3 | o | A | monitors how banks fulfil their contractual reporting duties | to check that reports to the Agency are accurate; in line with the deposit insurance contract
+9.4 | o | B | makes data on depositors and their deposits available to the Agency at any moment, in the form and manner the Agency requires
+10.1 | o | B | signs a membership contract with the Agency, prepared when the bank joins the deposit insurance programme
+10.2 | o | A | the membership contract is the same for every member bank and sets out the rights and duties of the Agency and the bank and the publication procedures the Agency must respect in a payout | PASS
+10.3 | o | BK (nova banka) | becomes a member of the deposit insurance programme by paying the one-off fee for the membership certificate and by the Agency's issue of the certificate | a new bank; membership arises when both activities are completed
+10.4 | c | MB | sets by decision the amount of the fee for the membership certificate, published in the Službeni glasnik BiH | on the proposal of the Agency's director
+10.5 | d | LAW | the fee for the membership certificate is the same for all member banks and is used to settle costs arising in the current relationship with member banks
+11.1 | o | B | gives depositors and interested persons the information on deposit insurance set by this Law, in particular on the amount of the insured deposit and how it is paid out
+11.2 | o | B | the information on deposit insurance must be understandable and available in writing | PASS
+11.3 | x | BK | must not use the information on deposit insurance for advertising, nor in a way that endangers the stability of the banking system and depositors' confidence
+11.4 | o | A | provides the promotional material, including the Agency's sign | | | Agencija osigurava promotivni materijal, uključujući i znak Agencije
+11.4 | o | B | displays the Agency's promotional material and sign openly and at every moment | | | koji je svaka...imati izložen
+11.5 | p | B | may itself provide promotional material proving its membership in deposit insurance | the design is compatible with the Agency's official sign
+11.6 | c | A | approves the design, content and use of its promotional material
+11.7 | o | B | informs existing and potential depositors of the applicable exclusions from deposit insurance protection | | | | čl. 6
+11.8 | o | B | gives depositors general information, provided by the Agency | before a deposit contract is concluded; PASS | | Prije sklapanja...osigurava Agencija
+11.8 | o | DEP | confirms receipt of the general information | before a deposit contract is concluded | | Deponenti potvrđuju...informacija
+11.9 | o | B | confirms to depositors on their account statements that the deposit is eligible, with a reference to the information form, which gives the Agency's internet address | PASS | | Potvrda o prikladnosti...adresa Agencije
+11.9 | o | B | delivers the information form to the depositor at least once a year | PASS | count_per_year_min=1 | Informativni obrazac dostavlja...godišnje
+11.10 | o | A | its website contains the information depositors need, in particular on the procedure and conditions of deposit insurance
+12.1 | d | LAW | the base of a member bank's insurance premium is the average eligible deposits at the end of each month increased by accrued interest | after exempting the deposits of čl. 6 tač. m and excluding those of čl. 6 tač. a to l, n and o | | | =čl. 6; čl. 2 tač. e
+12.2 | o | B | pays the insurance premium quarterly in advance, by the first day of each quarter, on the basis of the average eligible deposits in the previous quarter | PASS | payments_per_year=4 | Premija osiguranja uplaćuje...prethodnom tromjesečju
+12.2 | d | LAW | quarters begin on the first day of January, April, July and October | | | Tromjesečja počinju...oktobra
+12.3 | o | A | sends each member bank an invoice for the insurance premium at the latest ten days before the time for payment expires | | notice_days_min=10
+12.4 | d | LAW | the membership contract defines the procedures for calculating the premium a member bank pays
+12.5 | c | MB | sets the insurance premium rate for all member banks at least once a year | on the proposal of the Agency's director | count_per_year_min=1 | | Odluka o visini stope premije
+12.6 | o | A | publishes the premium rate in force and the rate that will apply in the next calendar year | at the beginning of the fourth calendar quarter | | Na početku...kalendarskoj godini
+12.6 | p | A | may change the rate according to its needs | the new rate enters into force in the calendar quarter following the notice to member banks | | Agencija zadržava...banaka članica
+12.7 | o | A | the decision on the premium rate is published in the Službeni glasnik BiH before the changed rate enters into force | PASS
+12.8 | d | LAW | the management board's decision on the premium rate is part of the deposit insurance contract
+12.9 | p | MB | may set up a ranking system to fix the premium rate for individual member banks | | | Upravni odbor Agencije može...tog rangiranja
+12.9 | o | MB | accepts for the same purpose the ranking system of the relevant banking agency | exceptionally (izuzetno) | | Izuzetno...agencije za bankarstvo
+12.10 | o | A | additional funds are secured by collecting an extraordinary insurance premium (vanredna premija osiguranja) | the Fund is not sufficient to pay insured deposits when an insured event occurs; PASS
+12.11 | p | A | is compensated, by an extraordinary insurance premium paid into the Fund, for the loss that arose in the restructuring of a member bank | it contributed to financing the restructuring; it suffered greater losses than it would have had in liquidation or bankruptcy | | | čl. 21 st. 8
+12.12 | c | MB | decides on collecting an extraordinary insurance premium, its amount and the manner of collection, published in the Službeni glasnik BiH
+13.1 | o | A | opens the Fund's account at the Central Bank and deposits the member banks' premiums in it
+13.2 | o | A | uses premium funds exclusively to increase the Fund's capital | PASS
+13.3 | p | FUND | may accept funds obtained through donations | approved by the management board | | Fond može prihvatiti...odbora Agencije
+13.3 | d | LAW | the Fund also consists of funds collected by subrogation from the bank's liquidation or bankruptcy estate, and of the costs of the procedure for paying out insured deposits and for restructuring banks | | | Sredstva Fonda čine...restrukturiranjem banaka
+13.4 | x | ANY | the Fund's assets must not be subject to enforcement | except for the Agency's duty to pay out an insured deposit and its part in the restructuring of member banks; PASS
+13.5 | o | A | invests the Fund's capital in line with the investment policy | | | Agencija investira kapital Fonda u skladu s politikom investiranja
+13.5 | c | MB | adopts the investment policy of the Fund | on the proposal of the Agency's director | | koju donosi...direktora Agencije
+13.6 | o | A | invests the Fund's capital in fixed-income securities issued or guaranteed by EU countries, government agencies of EU countries and the European supranational agency, and in those issued or guaranteed by the government or government agencies of the USA
+13.7 | p | A | may invest the Fund's capital in fixed-income securities or other debt instruments issued by companies of the EU or companies seated in the USA with the highest rating | the companies' rating is at least "A" or "P1" or better, or the equivalent by the ratings of an internationally recognised bond rating agency
+13.8 | o | A | makes all investments of the Fund while protecting its capital and keeping liquidity | in line with the investment policy; PASS
+14.1 | d | LAW | the end of membership in the deposit insurance programme is the result of a measure of the banking agency against the member bank | except in the cases of čl. 17
+14.2 | o | DIR | informs the management board of the loss of a member bank's licence | after official notice of the loss
+14.3 | c | MB | confirms by decision the subsequent loss of membership in the deposit insurance programme | for the reasons defined in čl. 14; on the proposal of the Agency's director
+14.4 | o | A | publishes the decision on the loss of membership in the Službeni glasnik BiH and informs the FBA or the RSAB of it | | | | čl. 14 st. 3
+14.5 | o | B | at once informs all existing depositors, officially and in writing | it has received the notice under st. 2
+14.6 | d | LAW | depositors' rights pass by law to the Agency (cessio legis), limited to the amount of the insurance payout | deposit insurance is paid out
+15.1 | d | LAW | the payout of deposit insurance is limited to the loss of a member bank's licence as a measure of the banking agency
+15.2 | o | A | makes the insured amounts of eligible deposits available to depositors without unjustified delay, at the latest within 20 working days from the day the bank's licence is withdrawn | the member bank lost its licence; in line with čl. 5, 6 and 14 | deadline_working_days=20; deadline_from=day the member bank's licence is withdrawn
+15.3 | p | A | may make provisional payments | a prolonged delay of the payout may arise
+16.1 | o | DEP | submits with the payout request proof of legal ownership of the deposit claimed | in the case of čl. 14 and 15
+16.2 | d | DEP | depositors' payout claims become time-barred five years from the day the member bank lost its licence | whatever the reason for the payout | limitation_years=5; deadline_from=day the member bank lost its licence
+16.3 | o | A | also pays depositors who acquired the right to the payout by a final court judgment
+17.1 | c | MB | decides on the suspension by which membership in the deposit insurance programme ends without payout | on the proposal of the Agency's director; for reasons not connected with čl. 14
+17.2 | o | A | informs the FBA and the RSAB of the decision on suspension
+17.3 | d | A | its decision is final and binding | | | Odluka Agencije je konačna i obavezujuća
+17.3 | p | B | the decision may be contested before the Court of BiH | PASS | | Odluka se može...Hercegovine
+17.4 | o | A | the decision is published in the Službeni glasnik BiH | PASS
+17.5 | o | B | issues a notice by conventional methods of publication and reporting that future deposits will not be insured | on receiving the decision under st. 1
+18.1 | o | A | issues a notice by conventional methods of publication and reporting on the circumstances and reasons for the decision to suspend membership without payout | within 10 days before the decision under čl. 17 enters into force | deadline_days=10; deadline_from=counted back from the entry into force of the decision | U roku od...izvještavanja
+18.1 | o | A | the notice is published in the Službeni glasnik BiH | PASS | | Obavještenje se...glasniku BiH"
+18.2 | d | LAW | existing, paid-in deposits stay insured for three months or until maturity | after the suspension or end of deposit insurance | coverage_after_suspension_months=3; deadline_from=day of suspension or end of deposit insurance | Postojeći...osiguranja depozita
+18.2 | o | A | informs depositors how long their existing deposits stay insured | after the suspension or end of deposit insurance | | o čemu Agencija obavještava deponente
+19.1 | d | LAW | suspension of deposit insurance is limited to cases where the member bank does not pay the membership fee or does not pay the insurance premium for one quarter | | unpaid_quarters=1
+%19.2 | d | LAW | deposits of natural persons stay insured {} | the deposits were received before the day deposit insurance was suspended; whichever of the periods in tač. a and b is longer
++ a | for 90 days after the suspension of deposit insurance | | 90 dana nakon suspenzije osiguranja depozita | | coverage_after_suspension_days=90; deadline_from=suspension of deposit insurance
++ b | until the maturity of the individual deposit
+19.3 | d | LAW | the deposits of st. 2 are insured at the same level from the day the member bank was informed of the suspension of its deposit insurance
+19.4 | d | LAW | new deposits, and funds added to existing eligible deposits, are not insured | received after the day the member bank was informed of the suspension
+19.5 | o | B | continues reporting to the Agency and paying it the premium, which is based only on the deposits that are insured | after the day of suspension; as long as deposit insurance exists because of the maturity of deposits
+19.6 | o | B | returns its original membership certificate to the Agency within five working days | it has received notice of the suspension | deadline_working_days=5; deadline_from=day the bank received the notice of suspension | Banka članica vraća...svojih depozita
+19.6 | o | B | removes all the Agency's signs and promotional material from all its premises within the same five working days | it has received notice of the suspension | deadline_working_days=5; deadline_from=day the bank received the notice of suspension | te u istom roku...promotivni materijal
+19.6 | o | A | returns the original membership certificate to the readmitted bank without a new membership contract or assessment of a new certificate fee | the bank re-establishes its participation before its membership is terminated; PASS | | Ako banka članica ponovo...za certifikat
+20.1 | d | LAW | termination (ukidanje) of deposit insurance is limited to cases where the member bank does not pay the insurance premium for more than one consecutive quarter | | unpaid_quarters_over=1
+20.2 | d | LAW | deposits received before the day of termination are insured under the provisions and limits of čl. 19
+20.3 | o | A | issues a new membership certificate and assesses the certificate fee, the original certificate not being returned | the bank regains its membership after the termination of its participation; PASS
+%21.1 | o | A | secures funds to finance the restructuring of a member bank, {} | the competent banking agency takes restructuring measures; the measures ensure that depositors keep access to their deposits
++ a | in the amount insured depositors would have suffered had their insured deposits been included in the allocation of loss and written down to the same extent as creditors, in the same order of priority | internal restructuring with the bank's own funds (unutrašnje restrukturiranje); in line with the laws governing the work of banks
++ b | in the amount of the losses depositors would have suffered on insured deposits had they shared those losses with other creditors of the same payment rank | another restructuring instrument is applied; in line with the law governing the work of banks
+21.2 | p | A | need not contribute to the recapitalisation of a member bank under restructuring, a bridge bank or an asset management company, but may contribute to absorbing loss
+21.3 | x | A | the amount of the Fund used to finance a member bank's restructuring must not exceed the amount that would have been paid from the Fund had liquidation or bankruptcy been opened over the bank instead | as established by independent assessment under the entity laws on banks; PASS
+21.4 | x | A | the Fund's share in the restructuring of a member bank must not exceed the losses the Fund would have suffered in bankruptcy or liquidation, the loss being the amount paid out less the amount of hypothetical recovery | PASS
+21.5 | d | FUND | joins the financing of a member bank's restructuring only where its total contribution does not exceed 50 % of the Fund's target amount | | percent_max=50 | Fond se uključuje...iznosa Fonda | čl. 2 tač. c
+21.5 | c | MB | confirms by decision the use of the Fund in restructuring | | | Korištenje sredstava...odbor Agencije
+21.6 | d | DEP | has no claim against the Agency for any part of the deposit in the bank under restructuring that was not transferred | insured deposits are transferred to a third legal person by the sale of business instrument or the bridge bank instrument; the amount transferred is equal to or greater than the total insured amount set by decision of the management board
+21.7 | o | B | must be able to ensure the continuity of its basic functions and key business activities | it was restructured or took part in restructuring
+21.8 | p | A | is entitled to compensation of the difference from the extraordinary insurance premium | in restructuring a member bank it suffered greater losses than it would have in liquidation or bankruptcy, as established by independent assessment under the entity laws on banks; as printed: 'do visine gubitka koji bi pretrpjela u likvidacionom ili stečajnom postupku' | | | čl. 12 st. 11
+22.1 | d | A | is founded by this Law
+22.2 | d | A | has its seat in Banja Luka and branches in Sarajevo and Banja Luka | | | Agencija ima sjedište u Banjoj Luci i filijale u Sarajevu i Banjoj Luci
+22.2 | p | A | may open additional units | they are fiscally sustainable from the day of opening | | Agencija može otvoriti...otvaranja
+22.2 | p | A | may allocate its Agency-level functions among the locations of its branches | | | Agencija može svoje...filijala
+22.3 | d | A | its branches and other organisational units have no legal status or powers independent of it | | | Filijale ili druge...od Agencije
+22.3 | c | MB | founds by decision every additional organisational unit of the Agency | | | Svaka dodatna...odbora Agencije
+22.3 | c | MB | appoints the directors of all organisational units of the Agency | | | Upravni odbor Agencije imenuje...jedinica Agencije
+22.4 | d | A | is an independent non-profit legal person with powers under this Law
+22.5 | p | A | may conclude contracts, acquire and dispose of movable and immovable property, and be a party to legal proceedings
+22.6 | o | A | has a seal in line with the Zakon o pečatu institucija Bosne i Hercegovine | | | Agencija ima pečat...62/11) | Zakon o pečatu institucija Bosne i Hercegovine
+22.6 | o | A (branches; filijale) | its branches have a seal that also contains the branch's name and seat | | | Filijale imaju...filijale
+%23.1 | c | A | {}
++ a | insures eligible deposits of natural and legal persons in member banks | in line with this Law
++ b | issues membership certificates to banks
++ c | withdraws membership certificates, by suspension or termination | | | čl. 19; čl. 20
++ d | invests the assets of the Fund | within the limits of the Agency's investment policy; in line with this Law | | čl. 13
++ e | pays out deposit insurance | a member bank ceases to operate; in line with this Law | | čl. 15
++ f | adopts bylaws governing deposit insurance and the Agency's business | in line with this Law
++ g | takes part in the restructuring of banks | | | čl. 21
+23.2 | p | A | may require an audit of the member bank's business and engage an independent auditor to assess the accuracy of the reports the bank submitted | the Agency and the member bank cannot agree on the accuracy of reports required by this Law or a decision of the management board | | U slučaju...dostavila Agenciji
+23.2 | o | A; B | bears the costs of the audit | the audit finds its interpretation wrong | | Troškove ove...kao pogrešno
+%23.3 | p | A | may {} | it finds that a member bank does not fulfil its duty to pay the insurance premium or other financial obligations to the Agency
++ a | officially inform the FBA or the RSAB that it plans to take measures about the bank's activity or a condition that may affect the bank's membership in the Fund
++ b | bring an action before the competent court
++ c | start the process of suspension or termination | | | čl. 19; čl. 20
+23.4 | p | A | may check all or individual eligible deposits in its member banks and ask in writing for data on eligible deposits | | | Agencija ima pravo...pismenim putem
+23.4 | o | B | confirms receipt of the Agency's request within two working days | the Agency asked for data on eligible deposits | deadline_working_days=2; deadline_from=day the request is received | Banka članica dužna je potvrditi...od dana prijema zahtjeva
+23.4 | o | B | complies with the Agency's request for information on deposits within ten working days | the Agency asked for data on eligible deposits | deadline_working_days=10; deadline_from=day the request is received | postupiti po zahtjevu...od dana prijema zahtjeva
+24.1 | d | A | independently manages its business | in line with this Law
+24.2 | x | ANY | the Agency's director, branch directors, their staff and other persons recommended or appointed by the Agency must not be prosecuted in criminal or civil proceedings for acts done in good faith | from the day the Agency was founded; the acts were in line with this Law; done in carrying out tasks within their powers
+24.3 | o | A | bears or reimburses the costs of present and former employees, whatever their position, for all legal disputes brought against them | the acts were done in good faith in carrying out tasks within powers under this Law or other delegated powers; the party that sued the Agency or its staff cannot be made to pay those costs
+%25.1 | d | A | its Statute governs {}
++ a | the Agency's organisation and manner of business
++ b | the Agency's competence and manner of work
++ c | the powers for all representation of the Agency
++ d | the rights, duties and responsibilities of persons who perform work with special powers and responsibilities
++ e | other organisational questions on the Agency's business
+25.2 | o | MB | reviews the Agency's Statute at least once a year, to align it with changes of regulations that directly or indirectly affect this Law | | count_per_year_min=1
+26.1 | c | MB | manages the Agency
+26.2 | d | MB | has five members | | count=5 | Upravni odbor ima pet članova
+26.2 | d | LAW | prescribes the composition and election of the management board | | | Sastav i izbor...ovim zakonom
+26.3 | d | MEM | the Governor of the Central Bank and the minister of finance and treasury of BiH, or persons they authorise, are ex officio members
+26.4 | c | CB (as printed: Upravni odbor Centralne banke) | may appoint one member of the management board | | count=1 | Upravni odbor Centralne...člana Upravnog odbora
+26.4 | c | minister of finance of the FBiH; minister of finance of RS | each appoints one member of the management board | within the limits of the relevant entity laws | count=1 | ministar finansija Federacije...entitetskih zakona
+26.5 | o | MEM | must have acquired a high reputation as a financial and banking expert and have high moral qualities for the duties entrusted | not an ex officio member
+26.6 | c | MB | elects the chair and deputy chair from among its members
+26.7 | o | candidate for member of the management board of the Deposit Insurance Agency | must present a written statement as proof of qualification and a confirmation of acceptance in case of appointment
+26.8 | d | MEM | the term of office is five years | not an ex officio member (st. 9) | period_years=5 | Mandat članova Upravnog odbora je pet godina | čl. 26 st. 9
+26.8 | p | MEM | the term may be renewed at most twice in succession | not an ex officio member (st. 9) | renewals_max=2 | Mandat se može...uzastopno | čl. 26 st. 9; čl. 26 st. 10
+26.9 | d | LAW | the provisions on the length and limits of the term do not apply to persons who hold the office ex officio | | | | čl. 26 st. 8; čl. 26 st. 10
+26.10 | p | any person | may be appointed member of the management board for only two consecutive terms | not an ex officio member | consecutive_terms_max=2 | Svako lice...uzastopna mandata | čl. 26 st. 8
+26.10 | o | appointing authority of a member of the management board | at least two members of the previous board are appointed for the next term | PASS | count_min=2 | tako da prilikom...Upravnog odbora
+26.11 | x | MEM | must not be related to another member, the Agency's director or the director of an organisational unit, in the direct or collateral line up to and including the third degree, or married to them | | kinship_degree_max=3
+26.12 | x | MEM | must not hold an office in the executive, or be a member of the supervisory board or management or an employee of a member bank or any other licensed bank in the state | during the term
+26.13 | x | MEM; relative or spouse of a member of the management board of the Deposit Insurance Agency | must not hold, directly or indirectly, more than five percent of the capital of a member bank | the relative is in the direct or collateral line up to and including the third degree | percent_max=5; kinship_degree_max=3 | Član Upravnog odbora ili...kapitala banke članice
+26.13 | o | MEM | informs the management board in writing of the interests they, or a relative up to and including the third degree or spouse, have in a member bank | | kinship_degree_max=3 | O interesima koje...pisanoj formi
+26.14 | o | MEM | informs the Agency in writing of interests they, or a relative up to and including the third degree or spouse, have in another bank or commercial enterprise | they hold more than five percent of the capital of the bank or enterprise | percent_over=5; kinship_degree_max=3
+27.1 | c | MB | the majority of its members may remove a member in connection with their work in the board | | | Većina članova...Upravnom odboru
+27.1 | o | appointing authority of a member of the management board | a vacant seat is filled under this Law, following the appointment powers for the seat of the removed member | a member was removed; PASS | | Naknadno imenovanje...smijenjenog člana | čl. 26 st. 4
+27.2 | o | MB | informs the Council of Ministers of BiH of criminal or unlawful conduct of any of its members
+27.3 | d | MEM | is automatically suspended from office | they act contrary to čl. 26 st. 11 to 14 | | | =čl. 26 st. 11; čl. 26 st. 12; čl. 26 st. 13; čl. 26 st. 14
+27.4 | o | MEM | informs the management board of their status under čl. 26 st. 11 to 14 | | | | =čl. 26 st. 11; čl. 26 st. 12; čl. 26 st. 13; čl. 26 st. 14
+27.5 | x | ANY | members of the management board must not be prosecuted in criminal or civil proceedings for activities taken in good faith | while they hold the office; the activities were in line with this Law and their duties as members
+27.6 | p | MEM | may be relieved of office before the term expires | at their own request
+27.7 | d | MEM | holds the office until the predecessor's term expires | appointed in place of a removed, suspended or relieved member
+28.1 | o | MB | holds sessions at least once in three months, that is, once in each calendar quarter, and more often ad hoc when needed | PASS | count_per_quarter_min=1
+28.2 | o | MB | holds its sessions alternately at the locations of the Agency's organisational units | PASS
+28.3 | c | CH | convenes the sessions of the management board
+28.4 | p | CH | may convene a special session within 14 days | at the request of the Agency's director or of two members of the management board | deadline_days=14; deadline_from=day the request is received; requesting_members_min=2
+28.5 | c | the applicant for a special session (Agency's director or two members of the management board) | may convene the special session | the chair does not act on the request under st. 4
+28.6 | o | CH | the written invitation to a session states the date, time, place and agenda and is delivered to members at the latest seven days before the session | PASS | notice_days_min=7 | Pismeni poziv...održavanja sjednice.
+28.6 | o | CH | the material for each agenda item is attached to the invitation | PASS | | Materijal za...sjednicu
+28.7 | p | person who is not a member of the management board of the Deposit Insurance Agency | may attend a session | with a written invitation of the chair
+28.8 | d | MB | the quorum for a session is the majority of the total number of members | | | Kvorum za...broja članova
+28.8 | o | MB | takes decisions by a majority of the votes of the total number of members | | | Upravni odbor donosi...broja članova
+28.9 | x | MEM | the chair or a member does not vote on questions that concern them personally
+28.10 | o | DIR; BD | attend all sessions of the management board without a vote | unless the chair decides otherwise | | Direktor Agencije i direktor filijale prisustvuju...prava glasa
+28.10 | c | CH | may decide that the Agency's director and the branch director do not attend a session | | | Predsjedavajući Upravnog odbora može...Upravnog odbora.
+28.10 | o | CH | gives reasons for that decision to the management board, the Agency's director and the branch director | the chair decided that the directors do not attend | | Takva odluka...direktoru filijale
+28.11 | p | donor agency or donor country (agencija donator, zemlja donator) | may appoint an adviser to the management board | | | Svaka agencija...Upravnog odbora
+28.11 | o | A; donor agency or donor country (agencija donator, zemlja donator) | the adviser's rights and duties are governed by an agreement between the Agency and the donor | PASS | | Prava i obaveze...agencije donatora
+28.12 | o | CH | the directors of the banking agencies are invited to sessions of the management board and attend without a vote | PASS
+%29 | c | MB | {}
++ a | appoints the Agency's director and the directors of its branches | | | čl. 31 st. 1
++ b | elects the chair and deputy chair of the management board | | | čl. 26 st. 6
++ c | adopts the Agency's Statute and other general acts | | | čl. 25
++ d | adopts all regulations, policies, instructions and fees for managing the business of the Agency and its Fund | in line with this Law, the laws of the state or the practice of sound management
++ e | reviews this Law every year in relation to the law on banks (Zakon o bankama) | | | | count_per_year=1
++ f | establishes and approves the professional qualification of the Agency's director and the branch directors
++ g | adopts the bylaw on how the business of member banks is monitored | | | čl. 8 st. 2
++ h | approves banks' participation in membership and the ending of member banks' membership | on the proposal of the Agency's director
++ i | adopts the Agency's financial plan | on the proposal of the Agency's director | | čl. 30 st. 2
++ j | adopts the investment policy of the Fund | on the proposal of the Agency's director | | čl. 13 st. 5
++ k | decides on the rate of the insurance premium and the extraordinary insurance premium charged to member banks | on the proposal of the Agency's director | | čl. 12 st. 5; čl. 12 st. 12
++ l | decides on changing the amount of coverage of insured eligible deposits | on the proposal of the Agency's director | | čl. 5 st. 2
++ m | decides on the fee for the membership certificate for member banks | on the proposal of the Agency's director | | čl. 10 st. 4
++ n | approves salaries and benefits for all employees of the Agency | on the proposal of the Agency's director; unless a state law or regulation provides otherwise
++ o | adopts all necessary regulations and instructions on the work of the management board
++ p | approves every year the appointment of the Agency's external auditor | on the proposal of the Agency's director | | | count_per_year=1
++ r | decides on appointing an independent auditor | in a dispute with a member bank on the accuracy of reports under this Law | | čl. 23 st. 2
++ s | adopts the Agency's strategic plan, the contingency plan and the target amount of the Fund | | | čl. 2 tač. c
++ t | decides on using the Fund for the restructuring of a member bank | | | čl. 21 st. 5
+30.1 | d | MB | is responsible for the Agency's activities
+30.2 | o | MB | adopts the yearly report on work and the financial plan for the next year within three months after the end of the previous calendar year; both are published in the Službeni glasnik BiH | | deadline_months=3; deadline_from=end of the previous calendar year
+30.3 | o | MB | submits a copy of the yearly report on work and the financial plan to the Presidency of BiH, as information, within three months from the end of the previous calendar year | | deadline_months=3; deadline_from=end of the previous calendar year
+31.1 | c | MB | appoints the Agency's director and the branch director for a term of five years | | period_years=5 | Upravni odbor imenuje...pet godina
+31.1 | p | MB | may reappoint the Agency's director and the branch directors without limit on the number of appointments | the confirmation procedure is repeated at each appointment | | Direktora Agencije i direktore...svakog imenovanja
+31.2 | o | MB | appoints a new person within 60 days | the post of the Agency's director or a branch director is vacant | deadline_days=60; deadline_from=the post falls vacant
+31.3 | o | CH | appoints the Agency's director or branch director temporarily, until the management board completes the appointment | the management board did not appoint within the time of st. 2
+31.4 | d | temporarily appointed director of the Deposit Insurance Agency or of its branch | has full powers to perform the office | appointed temporarily by the chair under st. 3
+31.5 | x | DIR; BD; blood relative up to the third degree or spouse of the Agency's director or branch director | must not be a member of the supervisory or management board of a member bank or another bank | | kinship_degree_max=3
+31.6 | x | DIR; BD; blood relative up to the third degree or spouse of the Agency's director or branch director | must not hold, directly or indirectly, more than five percent of the capital of a member bank | | percent_max=5; kinship_degree_max=3
+31.7 | o | DIR; BD | inform the Agency in writing of interests they, or a blood relative up to the third degree or spouse, have in a member bank, another bank or a commercial enterprise, or of membership in the supervisory or management board of a commercial enterprise | for a bank: they hold a share in its capital; for an enterprise: they hold more than five percent of its capital | percent_over=5; kinship_degree_max=3
+31.8 | x | DIR; BD | must not accept a position in a member bank within two years after their employment in the Agency ends | without prior written approval of the management board | deadline_years=2; deadline_from=end of employment in the Agency
+32.1 | c | DIR | represents the Agency, manages its work and is responsible for its business
+%32.2 | o | DIR | {}
++ a | proposes to the management board a bank's participation in membership or the end of a member bank's membership
++ b | proposes to the management board all individual acts concerning member banks
++ c | proposes to the management board all general acts, rules and instructions on member banks
++ d | proposes to the management board the Agency's financial plan and the investment policy of the Fund
++ e | represents the Agency in relations with member banks and all other institutions
++ f | carries out all policies and decisions adopted by the management board
++ g | establishes and approves the professional qualification of the Agency's staff below the level of branch directors
++ h | decides on starting and ending the employment of all employees below the level of directors of organisational units | with consultation of the branch directors; in line with state law or regulation
++ i | proposes to the management board salaries and benefits for all employees of the Agency | in line with state law or regulation
++ j | considers the rate of the insurance premium at least once a year and gives the management board a proposal on it | | | čl. 12 st. 5 | count_per_year_min=1
++ k | proposes to the management board a decision on the extraordinary insurance premium | | | čl. 12 st. 12
++ l | proposes to the management board the choice of the Agency's external auditor
++ m | proposes to the management board the choice of an independent auditor | in a dispute with a member bank on the accuracy of reports | | čl. 23 st. 2
++ n | proposes to the management board changes of the amount of coverage of the insured deposit | | | čl. 5 st. 2
++ o | proposes to the management board the bylaw on how the business of member banks is monitored | | | čl. 8 st. 2
++ p | regularly considers the functional sustainability of the payout system
++ r | proposes to the management board the strategic plan, the contingency plan and the target amount of the Fund
++ s | proposes to the management board a decision on using the Fund for the restructuring of a member bank | | | čl. 21 st. 5
+32.3 | o | BD | manages and organises the work of the branch and helps the Agency's director perform the duties of st. 1 | | | Direktor filijale Agencije rukovodi...ovog člana.
+32.3 | c | BD | one of the branch directors performs the office of the Agency's director | the Agency's director is officially absent and transferred that power | | U slučaju službenog...to ovlaštenje
+32.3 | p | DIR | may transfer the duties of st. 2 to a branch director, as an individual power or one shared with the Agency's director | | | Dužnosti direktora Agencije iz...direktorom Agencije
+32.4 | o | DIR | transfers powers to a branch director in writing | | | Direktor Agencije prenosi...pisanoj formi
+32.4 | p | DIR | may withdraw a transferred power at any moment | with a corresponding written notice; PASS | | Dato ovlaštenje...obavještenje
+32.4 | x | DIR | may transfer powers only to a branch director | | | Direktor Agencije može prenijeti...filijale
+32.5 | o | DIR | continuously informs the branch directors of all aspects of the Agency's business, so that they can take over the director's duties under st. 4
+32.6 | o | DIR; BD | take part in the work of the management board without a vote | | | | čl. 28 st. 10
+32.7 | d | DIR; BD | answer to the management board for their work
+32.8 | o | DIR | consults the branch directors and other appropriate staff of the Agency | when taking decisions on the Agency's business or preparing proposals to the management board | | Direktor Agencije konsultira...Upravnom odboru
+32.8 | d | DIR | all decisions and proposals are the final power and responsibility of the Agency's director | | | Sve odluke...direktora Agencije
+33.1 | o | MEM; DIR; BD; STAFF; person engaged by the Deposit Insurance Agency, also short-term | keeps as a business secret all information learned in the course of their work
+33.2 | d | LAW | the duty of secrecy lasts also after the employment, engagement or membership in the management board ends
+33.3 | p | A | may approve the disclosure of a business secret | in criminal proceedings before the competent court; for the persons of st. 1
+34.1 | d | A | its operating costs are financed from fees, the membership fee (članarina) and income from investing the Fund's capital
+34.2 | c | MB | decides on collecting the membership fee, its amount and the manner of collection | | | Odluku o naplati...Upravni odbor | Odluka o visini članarine
+34.2 | o | MB | the decision on the membership fee is published in the Službeni glasnik BiH | PASS | | Odluka se objavljuje...glasniku BiH"
+34.3 | o | A | uses funds of the operating account exclusively for its operating costs, and funds of the Fund's account only for the payout of deposit insurance in an insured event and the restructuring of member banks | PASS | | | čl. 34 st. 7
+34.4 | p | A | may use funds from donations to finance its operating costs | PASS | | Za finansiranje...iz donacija
+34.4 | c | MB | approves all donations and their conditions | they are not included in the Agency's approved financial plan | | Za sve donacije...Upravnog odbora
+34.5 | c | MB | allocates every year by decision the surplus of the Agency's income over expenditure from the sources of st. 1 and 3 to the Fund | on the proposal of the Agency's director | count_per_year=1 | Godišnje...direktora Agencije
+34.5 | p | A | the surplus may also be used to cover possible losses arising in the Agency's work | PASS | | Višak prihoda nad rashodima može...Agencije
+34.6 | o | A | adds all premiums paid by member banks to the Fund | PASS
+34.7 | c | MB | may decide on the temporary use of insurance premium payments to secure the funds needed for operating costs | on the proposal of the Agency's director; the Agency's income under st. 1 and 3 is not sufficient for its operating costs; the Agency has exhausted all practical ways of reducing operating costs | | U slučaju...potrebnih sredstva
+34.7 | o | A | returns the temporarily used funds to the Fund within the period set by the decision, which applies only for that period | premium payments were used temporarily; PASS | | Odluka važi...operativnih troškova
+34.8 | p | A | may obtain credits and guarantees or issue debt securities | the Fund is not sufficient for the Agency's obligations on insured deposits and its contribution to restructuring; all provisions of čl. 34 are exhausted; within the limits of state legislation | | U slučaju kada...potrebnih sredstava
+34.8 | c | MB | may approve the use of future premium claims as a guarantee and of future premium collections as a source for repaying the Agency's debt | on the proposal of the Agency's director; the Agency borrows under čl. 34 st. 8 | | U tom slučaju...duga Agencije
+35.1 | o | A; BA | establish, on the basis of reciprocity, the necessary and timely cooperation on a regular basis and the exchange of information essential for their statutory tasks
+35.2 | o | A; BA | cooperation and exchange of information are regulated in more detail by a cooperation agreement | PASS
+35.3 | o | A | treats confidential information received from the competent banking agency as its own business secret | | | Ako Agencija...ovog zakona
+35.3 | x | A | must not disclose the information | without the prior consent of the banking agency that supplied it; only for the purpose for which that agency consented; PASS | | Informacija se može...dala saglasnost
+35.4 | d | A; BA | neither answers for the other's activities or decisions based on information it supplied
+35.5 | o | BA | informs the Agency of planned restructuring measures for a member bank
+35.6 | o | A | gives an opinion on the assessment of the costs and possibility of paying out insured deposits, or on the possible extent of financing the restructuring from the Fund | at the request of the entity banking agency; funds of the Fund are needed in the restructuring of a member bank | | | čl. 35 st. 7
+35.7 | o | A | delivers the opinion to the competent entity banking agency within 24 hours | the entity banking agency requested it under st. 6 | deadline_hours=24; deadline_from=request of the entity banking agency
+35.8 | o | A | supplies the information needed to calculate the amount of the hypothetical liquidation | at the request of the competent banking agency
+35.9 | o | A | ensures that the funds to finance the member bank's restructuring are provided within 48 hours | the competent banking agency officially informed it of the formal decision on restructuring and of the amount to be provided from the Fund | deadline_hours=48; deadline_from=official notice of the restructuring decision and the amount
+36.1 | o | A | supplies the Central Bank, on the basis of reciprocity, with information obtained in exercising its powers under this Law
+36.2 | d | A | is not responsible for acts the Central Bank takes on the basis of information the Agency supplied
+36.3 | o | CB | supplies the Agency, on the basis of reciprocity, with reports and information it has that the Agency needs to monitor the business of banks
+%37.1 | x | B | must not {} (misdemeanour) | | fine_min_km=40000; fine_max_km=200000
++ a | fail to submit reports to the Agency or submit them late | | | čl. 9 st. 1
++ b | fail to pay insurance premiums when due | | | čl. 12 st. 2
++ c | fail to pay the fee for the certificate issued | | | čl. 10 st. 3
++ d | fail to pay the membership fee | | | čl. 34 st. 2
++ e | fail to display the Agency's sign and promotional material as proof of membership in the deposit insurance programme | | | čl. 11 st. 4
++ f | refuse to enter into the deposit insurance contract | | | čl. 10 st. 1
++ g | submit inaccurate information to the Agency
++ h | use for advertising the information on deposit insurance set by this Law in a way that endangers the stability of the banking system and depositors' confidence | | | čl. 11 st. 3
+37.2 | x | member of a bank's organ (član uprave banke članice) | is fined for the misdemeanours of st. 1 | | fine_min_km=2000; fine_max_km=10000
+37.3 | x | member of a bank's organ (član nadzornog odbora banke članice) | is fined for the misdemeanours of st. 1 | | fine_min_km=2000; fine_max_km=10000
+38.1 | o | competent authority | misdemeanour proceedings are started and conducted under the regulations on misdemeanour proceedings | PASS
+38.2 | d | LAW | establishing responsibility and imposing measures under this Law does not exclude doing so under other laws
+%39.1 | o | A | {} | the Agency ceases to operate for a reason not connected with a duty to pay out insurance; PASS
++ a | all statutory obligations of the Agency are paid first, including unpaid salaries and benefits of employees
++ b | funds are returned to donors up to the principal of their donations, or proportionally if the principal of all donations cannot be returned | up to the amount available
++ c | the remaining funds are returned to member banks in proportion to the premiums they paid
+39.2 | p | MB | may reorganise the Agency's organisational and business arrangement | with a change of this Law in part or in whole | | Upravni odbor može...cjelokupno
+39.2 | o | A | continues to operate as this Law prescribes and sends the changes needed because of its reorganisation into the legislative procedure of the Parliamentary Assembly of BiH within six months | the management board approved the reorganisation | deadline_months=6; deadline_from=day the management board approved the arrangement | U tom slučaju...aranžman Agencije
+40 | d | LAW | the earlier Zakon o osiguranju depozita u bankama Bosne i Hercegovine ceases to be in force on the day this Law enters into force | | | | Zakon o osiguranju depozita u bankama Bosne i Hercegovine (20/02, 18/05, 100/08, 75/09, 58/13)
+41 | d | LAW | enters into force on the eighth day from its publication in the Službeni glasnik BiH | | waiting_days=8; deadline_from=publication
+@ statut-agencije-za-osiguranje-depozita-bosne-i-hercegovine
+1 | d | A | was founded by the Law to ensure, within its limits, the protection of deposits of natural and legal persons in banks licensed by the FBA and the ABRS, and so to help preserve overall financial stability | | | | Zakon o osiguranju depozita u bankama Bosne i Hercegovine čl. 1 st. 2
+%2 | d | STAT | governs {} | | | | Zakon o osiguranju depozita u bankama Bosne i Hercegovine čl. 25 st. 1
++ a | the Agency's organisation and manner of business
++ b | the Agency's competence and manner of work
++ c | the powers to represent the Agency
++ d | the rights, duties and responsibilities of persons who perform work with special powers and responsibilities
++ e | other organisational questions on the Agency's business
+3.1 | d | A | its name is Agencija za osiguranje depozita Bosne i Hercegovine
+3.2 | d | A | has its seat in Banja Luka
+3.3 | d | A | its short name is AOD
+3.4 | d | A | consists of the seat and two branches, one in each entity | | count=2
+3.5 | d | A | its branches are not legal persons and have no powers independent of it
+3.6 | p | A | may open additional units | they are fiscally sustainable
+3.7 | p | A | may allocate its Agency-level functions to the branches
+4.1 | d | A | is a legal person with the rights, duties and responsibilities set by the Law and this Statute
+4.2 | d | A | is an independent non-profit legal person with full powers under the Law
+4.3 | p | A | may conclude contracts, acquire and dispose of movable and immovable property, and be a party to legal proceedings
+5.1 | o | A | has an operating account and the Fund's account
+5.2 | o | A | keeps operating accounts at no fewer than two member banks, respecting the principle of spreading risk across the entities | | count_min=2
+5.3 | o | A | the Fund's account is opened at the Central Bank and used in line with the Law | PASS
+6.1 | o | A | has a round seal of 50 mm diameter that contains in concentric circles the text 'Agencija za osiguranje depozita Bosne i Hercegovine' and in the middle the coat of arms of BiH with the seal's serial number below it | | diameter_mm=50
+6.2 | o | A (branches; filijale) | its branches have a seal of identical content with the branch's name and seat added
+6.3 | c | DIR | sets how the seal is used, kept and protected
+6.4 | d | A | has a sign consisting of a black letter O and a yellow letter D placed one over the other
+7 | d | A | is independent in pursuing its aim and carrying out its tasks
+8.1 | o | A | performs tasks and work in line with the Law
+8.2 | o | A | cooperates within the financial safety net of BiH, in particular professionally with the Central Bank, the Agencija za bankarstvo RS and the Agencija za bankarstvo FBiH | in line with the Law
+8.3 | o | A | the content of the cooperation is regulated in detail by special agreements | PASS | | Sadržaj saradnje...sporazumima
+8.3 | c | MB | adopts the agreements on institutional cooperation | on the proposal of the Agency's director | | Sporazume o institucionalnoj...direktora Agencije
+8.3 | o | A (all bodies; sva tijela); STAFF | take account of the Agency's independence in performing its statutory work | when agreeing such agreements, exchanging information and opinions, and in similar work that needs coordination of institutions | | Pri usaglašavanju...zadataka
+9.1 | d | A | is financed in line with the Law and the financial plan that the Agency's director proposes to the management board
+9.2 | o | DIR | proposes the financial plan for the next year at the latest by 1 November of the current calendar year | | deadline_date=11-01 | Direktor Agencije je dužan...kalendarske godine
+9.2 | o | MB | considers the proposed financial plan at the latest by 1 December | | deadline_date=12-01 | Upravni odbor će...1. decembra
+9.2 | o | MB | the financial plan for the next year is adopted at the latest by 31 December of the current year | PASS | deadline_date=12-31 | kako bi se stigle...sljedeću godinu
+9.3 | o | A | the financial plan clearly sets the sources for financing the Agency's operating costs | PASS
+9.4 | o | DIR | proposes to the management board in good time changes to the Agency's financial plan | projections of income and expenditure show that a significant departure from the adopted plan may occur by the end of the year
+9.5 | d | STAT | the financial plan does not concern the Fund, whose cash flow and projections are set by special reports in line with čl. 13
+10 | d | STAT | the management of the Agency is regulated by the Law, the Statute and other general acts in line with the Law
+11.1 | c | MB | manages the Agency
+11.2 | d | STAT | the composition, removal, suspension and dismissal of members, the sessions and the duties of the management board are regulated by the Law, this Statute and the board's Rules of Procedure (Poslovnik o radu)
+11.3 | o | DIR; BD; secretary of the management board of the Deposit Insurance Agency (sekretar Upravnog odbora) | take part in the work of the management board without a vote | | | Pored članova...sekretar Upravnog odbora
+11.3 | p | rapporteur named by the Agency's director; director of a banking agency; adviser appointed by a donor | may take part in the work of the management board without a vote | in line with the Law | | a mogu učestvovati...skladu sa Zakonom
+11.4 | o | A; donor agency or donor country (donator) | the role of the adviser to the management board is regulated in more detail by agreements between the Agency and donors | PASS | | Uloga savjetnika Upravnog odbora detaljnije se uređuje sporazumima između Agencije i donatora
+11.4 | c | MB | approves the agreements between the Agency and donors | | | koje odobrava Upravni odbor
+11.4 | o | donor agency or donor country (donator) | follows the provisions on professional and moral qualifications and on preventing conflicts of interest that concern members of the management board | when appointing an adviser | | Donatori su...Upravnog odbora
+11.5 | d | STAT | the Rules of Procedure of the management board regulate in more detail what the Law and this Statute do not regulate on the board's manner of work
+12.1 | o | MB | founds by a decision on its composition, scope and manner of work the Investment Committee (Investicioni komitet) as its permanent advisory body on investment
+12.2 | p | MB | may found other advisory bodies ad hoc or temporarily | when needed
+13.1 | o | DIR | presents to the management board the Information on the state of the Fund and the banking system at the latest within three months after the end of each quarter, earlier if possible | | deadline_months=3; deadline_from=end of each quarter; reports_per_year_min=4
+%13.2 | o | DIR | the Information contains at least {} | PASS
++ a | the amount of the Fund (own and other funds available for payout)
++ b | a comparison of available funds and the potential obligation, and an assessment of the trend of their ratio
++ c | an analysis of the trend of the previous item against the target amount of the Fund | | | čl. 13 st. 2 tač. b
++ d | an analysis of the cash flow that explains the difference between the amount of the Fund at the end of the past and of previous quarters
++ e | an analysis of trends and risks in the banking system to which the Fund is exposed | | analizu trendova...izložen
+13.3 | d | STAT | the quarterly information is a business secret
+14 | o | MB | the call to appoint another member of the management board is sent to the body that appointed the member | the conditions for the end of a member's work are met; the management board has decided on it; PASS
+15.1 | p | MEM | is entitled to remuneration for work in the management board and to reimbursement of actual costs of attending a session
+15.2 | p | director of a banking agency (direktor agencije za bankarstvo) | is entitled to remuneration | attends sessions without a vote
+15.3 | c | MB | decides on the amount of remuneration of the persons of st. 1 and 2 | on the proposal of the Agency's director | | | =čl. 15 st. 1; čl. 15 st. 2
+16.1 | c | MB | adopts the Rulebook on internal organisation and systematisation of posts, which regulates the Agency's organisation, internal structure, manner of work, and the number, structure and titles of staff | on the proposal of the Agency's director
+16.2 | c | DIR | assigns employees by decision to the seat of the Agency or one of the branches
+16.3 | p | STAFF | exercises rights and duties from employment under the Zakon o radu u institucijama BiH and the Agency's Labour Rulebook (Pravilnik o radu) | | | | Zakon o radu u institucijama Bosne i Hercegovine
+16.3 | c | MB | adopts the Labour Rulebook | on the proposal of the Agency's director | | koji na prijedlog...Upravni odbor
+16.4 | o | A | the analysis and monitoring of banks is done in the branches, and all other work at the seat of the Agency | PASS
+17.1 | c | DIR | represents the Agency in legal transactions, manages its work and is responsible for the lawfulness of its work
+17.2 | c | DIR | represents the Agency before all institutions, organs and bodies of the legislative, executive and judicial power
+17.3 | p | DIR | may transfer their powers only to one of the branch directors | the director is absent or prevented from performing the duties of čl. 32 of the Law | | U slučaju odsustva...direktora filijala | Zakon o osiguranju depozita u bankama Bosne i Hercegovine čl. 32
+17.3 | o | MB | names the person who performs the office of director during the director's absence | the director is prevented from performing the office for longer than 90 days | absence_days_over=90 | a u slučaju ako...odsustva | Zakon o osiguranju depozita u bankama Bosne i Hercegovine čl. 32
+17.4 | x | BD (person authorised by the director's decision) | must not transfer the given power to other persons
+18.1 | o | MB | the Agency's director and the branch directors are appointed and relieved in line with the Law | PASS
+18.2 | o | MB | the director and the branch directors are appointed for five years, having regard to their education, qualifications, personal reputation and professional experience | PASS | period_years=5
+18.3 | d | DIR; BD | are persons with special powers
+19.1 | o | DIR | performs the duties set by čl. 32 of the Law and all work of managing the Agency's regular business | | | | Zakon o osiguranju depozita u bankama Bosne i Hercegovine čl. 32
+19.2 | o | BD | manages the work of the branch and helps the Agency's director perform the director's duties
+19.3 | o | DIR; BD | see to the lawful work of the Agency | as persons with special powers and responsibilities | | | čl. 18 st. 3
+19.4 | d | DIR; BD | answer to the management board for their work | as persons with special powers | | | čl. 18 st. 3
+20.1 | c | A | adopts general and individual acts
+20.2 | o | A | the Statute is the basic general act, with which all the Agency's other acts must be aligned | | | Statut je temeljni...usklađeni
+20.2 | c | DIR | proposes the general acts | | | Prijedloge za...direktor Agencije
+20.2 | c | MB | adopts the general acts | | | Opće akte usvaja Upravni odbor
+20.2 | o | CH | signs the general acts | | | potpisuje predsjedavajući Upravnog odbora
+20.2 | d | STAT | a general act enters into force in the manner and within the time limits that are in line with the Law | | | a stupa na snagu...sa Zakonom
+20.3 | o | MB | reviews the Agency's Statute at least once a year, to align it with changes of regulations that directly or indirectly affect the Law | | count_per_year_min=1
+20.4 | o | A | general acts are announced on the Agency's notice board, and the Statute and the decisions regulating deposit insurance in the Službeni glasnik BiH | PASS
+21 | o | A | changes of this Statute and of general acts are made in the manner and by the procedure of their adoption | PASS | | | čl. 20 st. 2
+22.1 | o | A | reports to the public on its business through its website and the media | in line with the Law | | Agencija o svom...za Zakonom
+22.1 | o | A | takes account of business secrecy, financial stability and the need for the public to be educated and to understand its decisions | when reporting to the public | | Pri izvještavanju...odluke Agencije
+22.2 | o | A | publishes on its website, in good time and clearly, at least all essential regulations, decisions and content that let depositors understand their rights under the Law and the decisions | PASS
+22.3 | c | DIR; person authorised by the Agency's director | are in charge of informing the public
+22.4 | d | MB | its sessions are not open to the public | | | Sjednice Upravnog odbora nisu otvorene za javnost
+22.4 | o | DIR; person authorised by the Agency's director | prepares a statement and proposes its content to the chair within 12 hours after the end of the session | the management board so concludes | deadline_hours=12; deadline_from=end of the session of the management board | Ako Upravni odbor...sjednice Upravnog odbora
+22.4 | c | CH | approves the statement and states the time by which it is to be published | the management board so concludes | | a predsjedavajući odobrava...objavljeno
+22.5 | p | A | may engage an external public relations adviser | | | Agencija može...s javnošću
+22.5 | o | DIR | informs the management board of engaging an external public relations adviser | | | o čemu je...Upravni odbor
+23.1 | d | STAT | the Agency's business secret is defined by the Law | | | | Zakon o osiguranju depozita u bankama Bosne i Hercegovine čl. 33
+23.2 | d | STAT | all data, information, opinions and conclusions on individual banks and their risks are a business secret | except where publishing the information is necessary to fulfil the Agency's tasks, as when an insured event occurs
+23.3 | o | DIR | ensures, by the Rulebook on organisation and systematisation of posts and the Labour Rulebook, that all employees keep business secrets | | | Direktor Agencije je dužan...poslovne tajne
+23.3 | o | A | internal acts set the procedures in case of suspected disclosure of a business secret | PASS | | Internim aktima...poslovne tajne
+24 | c | MB | gives the interpretation of this Statute
+25.1 | d | STAT | enters into force on the day the management board adopts it | | | Ovaj Statut...Upravnog odbora
+25.1 | o | A | the Statute is published in the Službeni glasnik BiH | PASS | | objavljuje se...glasniku BiH"
+25.2 | o | A | its general acts are aligned with this Statute within ninety days | PASS | deadline_days=90; deadline_from=entry into force of the Statute
+26 | d | STAT | the earlier Statute of the Agency ceases to be in force when this Statute enters into force | as printed: 20/02, 79/09 and 75/13
+@ odluka-o-iznosu-pokrica-osiguranih-prikladnih-depozita
+1 | d | DEC | the coverage of insured eligible deposits is KM 100,000 instead of the former KM 70,000 | per depositor per member bank (Law čl. 5 st. 1); from 1. 11. 2026 (čl. 3) | amount_km_max=100000; amount_km_max_until_2026_10_31=70000; applies_from=2026-11-01 | | čl. 3; Zakon o osiguranju depozita u bankama Bosne i Hercegovine čl. 5
+2 | o | A | the Decision is published in the Službeni glasnik BiH | PASS
+3 | d | DEC | applies from 1 November 2026 | | applies_from=2026-11-01 | Ova odluka...2026. godine
+3 | d | DEC | the earlier decision of 6. 10. 2022 (70/22) ceases to be in force on 1 November 2026 | | | kada prestaje...broj 70/22) | Odluka o iznosu pokrića osiguranih prikladnih depozita (70/22)
+@ odluka-o-iznosu-pokrica-osiguranih-prikladnih-depozita-70-22
+1 | d | DEC | the coverage of insured eligible deposits is KM 70,000 instead of the former KM 50,000 | per depositor per member bank (Law čl. 5 st. 1); from 1. 11. 2022 (čl. 3) to 31. 10. 2026, when the decision 75/26 replaced it | amount_km_max=70000; amount_km_max_until_2022_10_31=50000; applies_from=2022-11-01; applies_until=2026-10-31 | | čl. 3; Zakon o osiguranju depozita u bankama Bosne i Hercegovine čl. 5
+2 | o | A | the Decision is published in the Službeni glasnik BiH | PASS
+3 | d | DEC | applies from 1 November 2022 | until 31. 10. 2026, when the decision 75/26 replaced it | applies_from=2022-11-01; applies_until=2026-10-31 | Ova odluka...2022. godine
+3 | d | DEC | the earlier decision of 27. 11. 2013 (94/13) ceases to be in force on 1 November 2022 | | | kada prestaje...broj 94/13)
+@ odluka-o-visini-stope-premije-za-2027-godinu
+1 | d | DEC | the insurance premium rate for 2027 is 0.26 % a year on the base set by the Law | for 2027 | percent=0.26 | | Zakon o osiguranju depozita u bankama Bosne i Hercegovine čl. 12
+2 | d | DEC | the premium rate applies from 1 January 2027 | | applies_from=2027-01-01
+3 | o | A | the Decision is published in the Službeni glasnik BiH | PASS
+@ odluka-o-visini-clanarine-za-2027-godinu
+1 | d | DEC | the membership fee for 2027 is 0.02 % a year on the average eligible deposits at the end of each month increased by accrued interest | for 2027 | percent=0.02 | | Zakon o osiguranju depozita u bankama Bosne i Hercegovine čl. 34
+2 | o | B | pays the membership fee quarterly in advance from the first day of each quarter, on the basis of the average eligible deposits in the previous quarter | PASS; as printed: 'od prvog dana' | payments_per_year=4 | Uplata članarine...prethodnom tromjesječju
+2 | d | DEC | quarters begin on the first day of January, April, July and October | | | Tromjesječja počinju...oktobra
+3 | o | A | the Decision is published in the Službeni glasnik BiH | PASS
+4 | d | DEC | the membership fee applies from 1 January 2027 | | applies_from=2027-01-01
