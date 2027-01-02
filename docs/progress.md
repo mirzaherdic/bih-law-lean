@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3212 · Unsko-sanski kanton preschool law against the standards it keeps in application: BIH-3972 to BIH-3975 proved once (BIH-3973 narrowed to technical staff; BIH-3974 rests on an open reading of the daily range)
 - 2027-01-02 · MH-3203 · Ingested 17 Tuzlanski kanton bylaws on higher and adult education (accreditation and its costs, licensing, matičari, titles, public documents, registers; conditions, programmes, records and training in adult education), amendments applied to three; applied 14/26 to the higher education standards, missed in MH-3201. LINT-00681. Filed MH-3705 to 3707 (norms) and MH-3708 (pay coefficients).
 - 2027-01-02 · MH-2845 · Finite cases, thresholds, gaps and treaties in the sixteen cantonal laws on gatherings and public events: 30 schedules, 27 candidates (BIH-4134 to BIH-4158, BIH-4164, BIH-4165), certify MH-3663, MH-3664, MH-3666
 - 2027-01-02 · MH-3122 · Proved once in Lean: BIH-0165 (Brčko insurance fines; main doubt: čl. 88 may be the special rule) and BIH-0798, 0799, 0801, 0802 (ŽZH health care law against the federal one); lead on rulebook 70/12 čl. 5 against the federal law čl. 146 passed to MH-3358

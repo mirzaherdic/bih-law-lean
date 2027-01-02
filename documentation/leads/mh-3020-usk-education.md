@@ -13,7 +13,7 @@ without a clause such as 'unless contrary to this law'.
 | Finding | Pair |
 |---|---|
 | BIH-3972 | Preschool law čl. 31 st. 2 vs standards čl. V st. 6, čl. X st. 1: who pays the staff in extended stay |
-| BIH-3973 | Preschool law čl. 13 st. 2 vs standards čl. XI st. 15, čl. XIII st. 13: equal staffing of private institutions |
+| BIH-3973 | Preschool law čl. 13 st. 2 vs standards čl. XIII st. 13: equal staffing of private institutions (čl. XI st. 15 dropped in MH-3212) |
 | BIH-3974 | Preschool law čl. 21 st. 2 vs standards čl. V st. 13: four-hour day of the programme before school |
 | BIH-3975 | Preschool law čl. 41 st. 5 vs standards čl. XII st. 2: coordinator's branch of study |
 | BIH-3976 | Primary standards čl. 9 st. 2, table vs tač. f: other tasks, 6 or 8,5 hours |
