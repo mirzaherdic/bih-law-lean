@@ -20,6 +20,15 @@
       "rank": "law",
       "act": "Zakon o pomilovanju",
       "gazette": "Službeni glasnik Republike Srpske 31/25",
+      "article": "čl. 4 st. 2",
+      "url": "https://web.archive.org/web/20250614061851id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/usvojeni_zakoni/zakon_o_pomilovanju.zip",
+      "quote": "Помиловањем се не може укинути нити изрећи краће трајање мјере безбједности"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o pomilovanju",
+      "gazette": "Službeni glasnik Republike Srpske 31/25",
       "article": "čl. 6 st. 2",
       "url": "https://web.archive.org/web/20250614061851id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/usvojeni_zakoni/zakon_o_pomilovanju.zip",
       "quote": "Помиловањем се не може брисати осуда на казну доживотног затвора и осуда за кривично дјело учињено на штету полног интегритета дјетета."
@@ -43,7 +52,11 @@
       "quote": "daje pomilovanja;"
     }
   ],
-  "explanation": "Who: the President of the Republic. Witness: a person sentenced by a court in Republika Srpska under KZ čl. 175 asks for a pardon ten years after the judgment, and the President wants to grant it. Čl. 80 of the Constitution lists among the President's powers 'daje pomilovanja' and adds nothing; where it means a power to be bounded by law it says so ('odlikovanja i priznanja utvrđena zakonom' in the next item, 'u skladu sa Ustavom i zakonom' in čl. 70). The law takes the power away for whole classes of offences. The Constitution stands above the laws (čl. 108), which names the norm to apply and does not settle the pair. The question is what the constitutional words cover. For a conflict: an unreserved power of one organ, which the legislator cannot reduce. Against: čl. 68 tač. 10 has the Republic regulate the 'organizaciju, nadležnosti i rad državnih organa', and the list of čl. 80 may only say which organ grants pardons, leaving their content to the criminal legislation (KZ čl. 101 st. 2 has the limit for life imprisonment too). No clause and no decision of the Constitutional Court of Republika Srpska that was read decides between them; look for one before certifying. An exclusion for genocide and war crimes may also rest on international law, so the witness is taken from the other offences. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+  "explanation": "Formalized and proved in MH-3673 (BihLaw.Findings.Bih4191.conflict : GenuineConflict) on a reading of the Constitution that is an inference. Who: the President of the Republic. Witness: a person sentenced by a court in Republika Srpska under KZ čl. 175 has fallen gravely ill after four years in prison and asks to be released from the rest; the President wants to grant it. Čl. 4 st. 1 of the law forbids every pardon for this offence; čl. 80 of the Constitution has the President grant pardons and names no case it takes away. The same is proved for the security measures of čl. 4 st. 2 (conflict_measure), the deletion of a conviction (čl. 6 st. 2, conflict_deletion) and a life sentence before twenty-five years (čl. 8 st. 2, conflict_life; also KZ čl. 101 st. 2). The Constitution stands above the laws (čl. 108) and is the norm to apply (constitution_prevails), which does not cure the law. The doubt: what the words 'daje pomilovanja' cover. Reading taken: the decision whom to pardon is the President's own, and a law may order the procedure but not take cases away. Grounds: (a) the next item of čl. 80 refers to a law where that is meant ('odlikovanja i priznanja utvrđena zakonom'), as čl. 70 does; (b) the Assembly has its own means, amnesty (čl. 70 st. 1 tač. 10), under the division of powers (čl. 69); (c) the Constitution of the Federation writes such a limit into the power itself ('osim za ratne zločine, zločine protiv čovječnosti i genocida', čl. IV.B.7), which shows how a constitution does it, though it is another legal order. Reading not taken: čl. 80 only names the organ, and the laws lay down what a pardon is and when it may be given, since the Republic regulates 'organizaciju, nadležnosti i rad državnih organa' (čl. 68 tač. 10); then nothing collides (no_collision_if_office_only). Decisions looked for in MH-3673: the Constitutional Court of Republika Srpska: the keyword search of its decisions (ustavnisud.org, 2 January 2027; 'помиловању' gave none, 'помиловањ' only an instruction on public prosecutors) and four web searches gave no decision on the pardon law or on čl. 80 st. 1 tač. 5. From outside, and binding nobody here: the Constitutional Court of Macedonia, U.br. 19/2016 of 16 March 2016 (Službeni vesnik 58/16), annulled a law that excluded offences, among them sexual offences against children, from pardon: the legislator had entered the President's constitutional power, although that Constitution has pardons given in accordance with a law. The High Representative's amendments of the former RS pardon law (26 November 2004) narrowed what a pardon could do (no release from prosecution) without discussing the Constitution. An exclusion for genocide and war crimes may also rest on international law, so the witness is taken from the other offences. If a cross-check finds that the words leave the reading open, the finding stays a candidate. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
   "found_in": "MH-2913",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4191",
+    "theorem": "BihLaw.Findings.Bih4191.conflict"
+  }
 }

@@ -53,6 +53,11 @@ Record: `documentation/screening/mh-2913.json`.
 | W čl. 24 st. 3 (nobody on duty may be asked for the data) against ZKP čl. 147 st. 1 a | ZKP bars the same testimony until the duty is lifted; no rule orders that it be lifted |
 | W čl. 22 and J čl. 186 st. 2 (child heard at most twice) | Further questions can be put within the second hearing |
 
+## Certification of BIH-4189, 4190 and 4191 (MH-3673)
+
+Each proved once; the reasons and the case law read are in the findings. BIH-4189 and 4190 rest on necessity as an open term, BIH-4191 on reading čl. 80 as the President's own power.
+Left aside: the retroactive reach of R (čl. 3 st. 2, 4) after U-50/20, which a report on the Court's session describes (paragraf.ba, 28 May 2021); it is the open point below.
+
 ## Not decided for want of a text
 
 - **Pravilnik o vođenju kaznene evidencije** (KZ čl. 92 st. 1, 414). Web search of 2 January 2027: only the state and FBiH rulebooks. Act lists of Službeni glasnik RS: 2017 to 2026 (`gazette_toc.py --gazette rs --match 'KAZNEN.*EVIDENCIJ'`) name no such rulebook; issues not conclusive: 2018/055,

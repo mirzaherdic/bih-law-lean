@@ -95,6 +95,14 @@ Decided in MH-3546 on the confiscation of property (BIH-4053, rejected):
 - **A law that moves ownership and is silent on compensation, against čl. 56 st. 1**: silence excludes nothing. The transfer with fair compensation keeps both, and the claim can rest on the Constitution itself (čl. 49 st. 1) and on the law on real rights (124/08) čl. 20. An
   inference: prove as a control that the two collide if the silence excludes compensation. It does not reach a law that says 'bez naknade'.
 
+## A power the Constitution gives an organ without words on its limits
+
+Decided in MH-3673 on pardons (RS čl. 80 st. 1 tač. 5 against the pardon law; BIH-4191, proved once):
+
+- **'Daje pomilovanja'** can give the decision itself or only name the organ. Look at the neighbouring items: where they refer to a law ('utvrđena zakonom', 'u skladu sa Ustavom i zakonom') and this one does not, that is a sign for the first. An
+  inference: prove as a control that nothing collides if only the organ is named. Foreign constitutional courts may be read for the arguments; they bind nobody here.
+- **Searching the decisions of the Constitutional Court of Republika Srpska**: the form on a decision's page of ustavnisud.org has a field for a keyword (Cyrillic, in the case form used in act titles); the site is often down for a moment, so repeat.
+
 ## The head of a civil service body in a city or municipality
 
 Decided in MH-2092 on the civil service law of Kanton Sarajevo (BIH-3015, rejected):
