@@ -3,7 +3,7 @@
   "title": "Decision of the Ministry on recognising a foreign school certificate in Kanton Sarajevo: no appeal (Pravilnik 10/25 čl. 8 st. 3) vs a party may appeal and only a law may exclude it (FBiH Zakon o upravnom postupku čl. 11 st. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -34,8 +34,13 @@
       "quote": "Protiv rješenja donesenog u prvom stupnju stranka ima pravo žalbe. Samo zakonom može se propisati da u pojedinim upravnim stvarima žalba nije dopuštena, i to ako se na drugi način osigura zaštita prava i zakonitosti."
     }
   ],
-  "explanation": "Found in MH-3483. Addressee: the applicant and the Ministry. Witness: the Ministry refuses to recognise a certificate. The rulebook excludes the appeal; the procedure law, which the rulebook itself applies, lets only a law do so. The school law 27/24 čl. 9 gives the Ministry the recognition and the minister the rulebook, and excludes the appeal only against the Ministry's decision on enrolment (st. 8), not on recognition. Priority: federal law over a cantonal rulebook. Doubt: ZUP čl. 11 st. 2 lets an appeal be made where there is no body of second instance only if a law provides it; whether a decision of a cantonal ministry has such a body depends on ZUP čl. 221 and 222. BIH-1246 was rejected because there a law excluded the appeal. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
-  "explanation_bs": "Pravilnik isključuje žalbu protiv rješenja o nostrifikaciji, a po Zakonu o upravnom postupku to može samo zakon.",
+  "explanation": "Found in MH-3483, rejected in MH-3828. Who: an applicant whose foreign certificate the Ministry refuses to recognise. The rulebook says no appeal lies and opens the administrative dispute; the procedure law (ZUP) gives a party an appeal and lets only a law exclude it. The doubt of the candidate holds: see rejected_reason. Searched for a body of second instance or a law that gives the appeal: the school law 27/24 (its appeals are against decisions of the school and the inspector; čl. 9 st. 8 makes the Ministry the second instance only for enrolment), the cantonal laws on the ministries and on the Government; none. What remains: ZUP čl. 222 st. 3 tells the cantonal legislator to provide an appeal as a rule, and the school law is silent on it; that is addressed to the legislator and gives no appeal. If a cantonal law that was not read names a body for appeals against the ministries, the finding should be reopened (genuine_if_law_gives_appeal). BIH-1246 is different: there a law excluded the appeal. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Pravilnik isključuje žalbu protiv rješenja o nostrifikaciji. Sukoba ipak nema: po članu 11. stav (2) Zakona o upravnom postupku, kad nema organa drugog stupnja, žalba postoji samo ako je zakon predviđa, a takav kantonalni zakon nije nađen. Protiv rješenja se može odmah pokrenuti upravni spor.",
   "found_in": "MH-3483",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "No collision, proved in Lean (MH-3828): BihLaw.Findings.Bih4552.not_genuine (compatible). ZUP čl. 11 st. 2: where there is no body of second instance, an appeal lies only when a law provides it, and that law names the body. The decision is a cantonal ministry's under a cantonal law (27/24 čl. 9 st. 3), so the canton's law regulates the appeal and names who decides it (ZUP čl. 222 st. 2 and 4, čl. 224 st. 1); no such law was found. So there is no appeal the rulebook could take away: it states what follows from the ZUP, and the court is open at once (čl. 222 st. 6; Zakon o upravnim sporovima čl. 9 st. 2). The same reasoning as in BIH-1190. It is an inference from the order and words of čl. 11; with its st. 1 read alone the pair would collide (genuine_if_first_paragraph_alone).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4552",
+    "theorem": "BihLaw.Findings.Bih4552.not_genuine"
+  }
 }

@@ -37,5 +37,6 @@ Zakon o radu, Zakon o upravnom postupku, Krivični zakon (čl. 117 to 122) and Z
 - The collective agreements for schools and the canton's decree 37/20 on hiring in the public sector are not in `corpus/`. They bear on BIH-4555 and 4556.
 - MH-3485 (norms of the pedagogical standards 3/25): I.6, I.7 no. 21 and I.12 decide whether an associate is support staff (BIH-4562).
 - Certify batches: MH-3826 (BIH-4543 to 4547), MH-3827 (4548 to 4551), MH-3828 (4552 to 4555), MH-3829 (4557 to 4561). BIH-4556 and 4562 stay candidates: their kinds have no proof predicate.
+- MH-3828 decided the batch 4552 to 4555: BIH-4552 rejected (no body of second instance), 4553 and 4554 proved, 4555 proved on one reading of Zakon o radu čl. 1 and left a candidate. For 4555 the collective agreements of the canton's schools are still to be read.
 - MH-3827 proved BIH-4548 to 4551 once. Law čl. 11 st. 3, 4 (a contract between the Government and the church for questions specific to church schools) bears on 4549 and 4550. Neither that contract nor the rulebook on the
   external matura (25/18, 17/19, 24/19; bears on 4551) is in `corpus/`; a web search on 2 January 2027 found neither text.

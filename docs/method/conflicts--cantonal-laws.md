@@ -12,6 +12,9 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A cantonal law on the execution of the budget against the FBiH Zakon o radu** (MH-2704, BIH-2495, proved twice, left a `candidate`): čl. 1 gives way to a 'drugi zakon'. BIH-1320 keeps a cantonal *general labour law* out of it, not
   a cantonal special law. Whether a budget law that withholds the calculation of a salary 'drugačije određuje' its payment is open: prove the pair as settled if it does, as a control.
 
+- **A special cantonal law that waives the public notice for hiring** (Kanton Sarajevo school law čl. 99 st. 9 against Zakon o radu čl. 20a; MH-3828, BIH-4555, proved once): the same question of čl. 1, and here the cantonal law plainly
+  determines otherwise. Prove both; the finding stays a `candidate`. A decree that waives it is no 'drugi zakon' (BIH-0050, 1470).
+
 - **A cantonal law that gives a right 'u skladu sa Zakonom o …' of the Federation, beside its own general bars** (Kanton Sarajevo social protection law čl. 6, 7, 45; MH-3070, BIH-2622, 2623, proved once): the words may bring in the federal
   conditions or not, and no clause decides. Prove both; the finding stays a `candidate`. Look for the canton's own bylaw first: where it applies the federal rule (the base of payments, BIH-2624, rejected), that supports the reference.
 - **A federal law that gives 'sva prava propisana zakonima … kantona'** (FBiH veterans' law čl. 20a; Posavina Canton age limit and household, MH-3744, BIH-4322, 4323, proved once): the rights themselves, or with the canton's conditions.
@@ -54,6 +57,15 @@ FBiH Zakon o upravnom postupku čl. 227 st. 1: 15 days 'ako zakonom nije drugač
 - **Whether a cantonal law is such a 'zakon' is open**, and it is the whole question of these pairs. Čl. 2 and 3 said 'zakonom' in 2/98; 48/99 made it 'federalnim zakonom' there and left čl. 227 and 222 st. 2 alone. That speaks for both readings.
 - **Leave such a pair a `candidate` without `lean`** until a judgment or a lawyer's reading decides it. If yes, reject by the express clause; if no, the conflict is genuine. It is no `OpenTerm`.
 - **It does not reach** the day the period starts (čl. 227 st. 2: BIH-0934) or a conclusion (čl. 220 st. 2: BIH-0933), which have no such reservation, nor a 'prigovor' (BIH-1190).
+
+### No appeal under a cantonal bylaw
+
+'Protiv rješenja nije dopuštena žalba' in a cantonal rulebook, where the law it executes is silent, against FBiH Zakon o upravnom postupku čl. 11 st. 1 ('Samo zakonom može se propisati …'). Decided in MH-3828 (BIH-4552, rejected;
+the reasoning of BIH-1190):
+
+- **Look first for a body of second instance.** Without one an appeal lies only where a law provides it and names the body (čl. 11 st. 2). For a decision of a cantonal ministry under a cantonal law that is the canton's law (čl. 222 st. 2 and 4, 224 st. 1).
+  If no cantonal law names one, the bylaw takes nothing away, and the court is open at once (čl. 222 st. 6). An inference: prove čl. 11 st. 1 alone as a control.
+- **It does not reach** a decision under a federal law (čl. 224 st. 4), of a body within a ministry (st. 2) or of a municipality (čl. 223): there the ZUP names the body itself, and a bylaw cannot exclude the appeal.
 
 ## Free legal aid in the cantons
 

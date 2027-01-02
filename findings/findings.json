@@ -246758,7 +246758,7 @@
     "title": "Decision of the Ministry on recognising a foreign school certificate in Kanton Sarajevo: no appeal (Pravilnik 10/25 čl. 8 st. 3) vs a party may appeal and only a law may exclude it (FBiH Zakon o upravnom postupku čl. 11 st. 1)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -246789,10 +246789,15 @@
         "quote": "Protiv rješenja donesenog u prvom stupnju stranka ima pravo žalbe. Samo zakonom može se propisati da u pojedinim upravnim stvarima žalba nije dopuštena, i to ako se na drugi način osigura zaštita prava i zakonitosti."
       }
     ],
-    "explanation": "Found in MH-3483. Addressee: the applicant and the Ministry. Witness: the Ministry refuses to recognise a certificate. The rulebook excludes the appeal; the procedure law, which the rulebook itself applies, lets only a law do so. The school law 27/24 čl. 9 gives the Ministry the recognition and the minister the rulebook, and excludes the appeal only against the Ministry's decision on enrolment (st. 8), not on recognition. Priority: federal law over a cantonal rulebook. Doubt: ZUP čl. 11 st. 2 lets an appeal be made where there is no body of second instance only if a law provides it; whether a decision of a cantonal ministry has such a body depends on ZUP čl. 221 and 222. BIH-1246 was rejected because there a law excluded the appeal. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
-    "explanation_bs": "Pravilnik isključuje žalbu protiv rješenja o nostrifikaciji, a po Zakonu o upravnom postupku to može samo zakon.",
+    "explanation": "Found in MH-3483, rejected in MH-3828. Who: an applicant whose foreign certificate the Ministry refuses to recognise. The rulebook says no appeal lies and opens the administrative dispute; the procedure law (ZUP) gives a party an appeal and lets only a law exclude it. The doubt of the candidate holds: see rejected_reason. Searched for a body of second instance or a law that gives the appeal: the school law 27/24 (its appeals are against decisions of the school and the inspector; čl. 9 st. 8 makes the Ministry the second instance only for enrolment), the cantonal laws on the ministries and on the Government; none. What remains: ZUP čl. 222 st. 3 tells the cantonal legislator to provide an appeal as a rule, and the school law is silent on it; that is addressed to the legislator and gives no appeal. If a cantonal law that was not read names a body for appeals against the ministries, the finding should be reopened (genuine_if_law_gives_appeal). BIH-1246 is different: there a law excluded the appeal. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+    "explanation_bs": "Pravilnik isključuje žalbu protiv rješenja o nostrifikaciji. Sukoba ipak nema: po članu 11. stav (2) Zakona o upravnom postupku, kad nema organa drugog stupnja, žalba postoji samo ako je zakon predviđa, a takav kantonalni zakon nije nađen. Protiv rješenja se može odmah pokrenuti upravni spor.",
     "found_in": "MH-3483",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "rejected_reason": "No collision, proved in Lean (MH-3828): BihLaw.Findings.Bih4552.not_genuine (compatible). ZUP čl. 11 st. 2: where there is no body of second instance, an appeal lies only when a law provides it, and that law names the body. The decision is a cantonal ministry's under a cantonal law (27/24 čl. 9 st. 3), so the canton's law regulates the appeal and names who decides it (ZUP čl. 222 st. 2 and 4, čl. 224 st. 1); no such law was found. So there is no appeal the rulebook could take away: it states what follows from the ZUP, and the court is open at once (čl. 222 st. 6; Zakon o upravnim sporovima čl. 9 st. 2). The same reasoning as in BIH-1190. It is an inference from the order and words of čl. 11; with its st. 1 read alone the pair would collide (genuine_if_first_paragraph_alone).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4552",
+      "theorem": "BihLaw.Findings.Bih4552.not_genuine"
+    }
   },
   {
     "id": "BIH-4553",
@@ -246848,10 +246853,14 @@
         "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
       }
     ],
-    "explanation": "Found in MH-3483. Addressee: the Ministry, which decides, and the applicant. Witness: a citizen born in Sarajevo finished the eighth grade in Vienna; the birth is in a register kept by a municipality in the Federation. The rulebook orders the applicant to enclose the extract, the procedure law forbids the Ministry to require it. Priority: the federal law over the rulebook, which itself applies that law (st. 4). Same family as BIH-1191, 1247 and 1979 (certified). Doubts: an applicant born abroad is outside the claim; someone who already holds the extract obtains nothing. The ban was written by 61/22. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+    "explanation": "Found in MH-3483; formalized and proved in MH-3828 (BihLaw.Findings.Bih4553.conflict : GenuineConflict). Same pattern as BIH-1191, 1247 and 1979 (certified). Addressees: the Ministry, which decides, and the applicant. Witness: a citizen whose birth is entered in a municipal register in Sarajevo finished the eighth grade in Vienna, asks for recognition and has no extract. The rulebook has the applicant enclose the extract; ZUP čl. 158 st. 4 forbids requiring a party to obtain public documents on facts in official records and has the Ministry obtain the data itself (also čl. 14). Official records: the registers of births are 'osnovne službene evidencije' kept by municipalities and cities, extracts are public documents, and bodies deciding on a citizen's request obtain the proof themselves (Zakon o matičnim knjigama čl. 2 st. 1, 3 st. 1, 6 st. 3, 7 st. 1). Doubts decided: (1) a birth on record only abroad is outside the federal ban (apart_without_record); (2) so is an applicant who already holds the extract (apart_if_held); (3) the reading that the list only says what the file must hold, whoever supplies it, would remove the clash (apart_if_ministry_may_supply); not taken, because the rulebook has the applicant enclose it, the printed form repeats this, the time to decide runs from a regular request (čl. 8 st. 1), and nothing has the Ministry complete the file; (4) the rulebook's reference to the ZUP (čl. 7 st. 4) does not order the two: the ZUP binds the Ministry of its own force (čl. 1 st. 1). Priority: two legal orders, and the ZUP gives way only to a special federal law (čl. 2), so nothing settles the pair; the federal law is above the rulebook. The ban was written by 61/22. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
     "explanation_bs": "Pravilnik traži izvod iz matične knjige rođenih, a po Zakonu o upravnom postupku organ ga pribavlja po službenoj dužnosti.",
     "found_in": "MH-3483",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4553",
+      "theorem": "BihLaw.Findings.Bih4553.conflict"
+    }
   },
   {
     "id": "BIH-4554",
@@ -246880,10 +246889,14 @@
         "quote": "nemaju obavezu pohađanja posebnog programa iz stava (2) ovog člana, niti imaju obavezu polaganja razlike predmeta."
       }
     ],
-    "explanation": "Found in MH-3483. Addressee: the Ministry, which decides on recognition, and the pupil. Witness: a pupil spends the third grade of a gymnasium in the United States on an international exchange programme and brings back its certificate of completion; the curriculum there differs considerably. The rulebook orders class or subject exams, the law says the pupil has no duty to sit the differences. The rulebook has no exception for exchange pupils. Priority: law over rulebook. Doubt: recognition may not be needed for an exchange year at all; the rulebook covers every foreign certificate of a completed grade and čl. 9 of the law puts st. 4 among the rules on recognition. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+    "explanation": "Found in MH-3483; formalized and proved in MH-3828 (BihLaw.Findings.Bih4554.conflict : GenuineConflict; law_prevails). Addressees: the Ministry, which decides on recognition, and the pupil. Witness: a pupil of a gymnasium in Sarajevo spends the third grade in the United States on an international exchange programme, has the certificate of its completion and asks for recognition of the grade; the curriculum differs considerably. The rulebook makes the decision order class or subject exams; the law says such a pupil has no duty to sit the differences, and the rulebook has no exception. Doubts: (1) are the rulebook's exams the 'razlika predmeta' of the law? Taken as yes: both answer a difference of curricula, čl. 9 of the rulebook is headed 'Polaganje dopunskih ispita', and the law itself speaks of 'dopunske ispite kao razliku predmeta' (čl. 71 st. 7). An inference; if they are other exams, nothing collides (apart_if_other_exams). (2) Does an exchange pupil need recognition at all? The law does not say so. The theorem covers only a pupil whose certificate is in that procedure (apart_without_recognition); st. 4 stands in the article on recognition and waives what may follow from it (st. 2), and the rulebook covers every foreign certificate of a single grade (čl. 1 to 3). Priority: a rulebook against the law it executes (čl. 9 st. 3); the law is to be applied, which does not settle the pair. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
     "explanation_bs": "Zakon učenike s međunarodne razmjene oslobađa polaganja razlike predmeta, a pravilnik nalaže ispite svima kojima se program znatno razlikuje.",
     "found_in": "MH-3483",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4554",
+      "theorem": "BihLaw.Findings.Bih4554.conflict"
+    }
   },
   {
     "id": "BIH-4555",
@@ -246921,10 +246934,14 @@
         "quote": "kao i u javnim ustanovama i javnim preduzećima čiji je osnivač Federacija, kanton, grad ili općina, te u privrednim društvima u kojima Federacija, kanton, grad ili općina učestvuje sa više od 50% ukupnog kapitala, prijem u radni odnos vrši se nakon provedene procedure obaveznog javnog oglašavanja za prijem u radni odnos."
       }
     ],
-    "explanation": "Found in MH-3483. Addressee: a primary or secondary school that is a public institution of the Canton. Witness: a school employs a teacher, until then without a job, for an indefinite time without a notice, in a case the collective agreement names. The cantonal rules allow it, the federal law forbids it and has no exception. Priority: federal law over cantonal rules (Ustav FBiH); the federal labour law's čl. 20a leaves the cantons the procedure (st. 4), not whether there is a notice. Same question as BIH-0050 (federal decree) and BIH-1470 (Kanton 10), both certified. Doubts: (1) the collective agreements are not in corpus/, so which cases they name is not known; the clash needs at least one new admission among them; (2) a transfer of a redundant worker (čl. 99 st. 3) may be no new admission and is not claimed. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
-    "explanation_bs": "Kantonalni propisi dopuštaju zapošljavanje u javnoj školi bez konkursa, a federalni Zakon o radu traži obavezno javno oglašavanje.",
+    "explanation": "Found in MH-3483; formalized in MH-3828 (BihLaw.Findings.Bih4555.conflict and conflict_rulebook : GenuineConflict, on one of two readings). It stays a candidate. Witness: a public primary school of the Canton employs a teacher who had no job, for an indefinite time and without a notice, in a case a collective agreement names. The cantonal law and rulebook allow it; the federal labour law allows admission only after the public notice. Open question: the labour law governs 'ako drugim zakonom … nije drugačije određeno' (čl. 1). BIH-0050 and BIH-1470 are about decrees, which that clause does not cover; here a law waives the notice. (a) If a special cantonal law is a 'drugi zakon', the labour law gives way and nothing collides, the rulebook that repeats the law included (no_collision_if_other_law): čl. 1 does not say 'federalnim zakonom', BIH-1320 keeps only a cantonal general labour law out of the clause, and čl. 99 st. 9 plainly determines otherwise. (b) If not, the conflict is genuine: the labour law names 'propis kantona' beside 'zakon' where it gives way to a canton (čl. 33, 40 st. 1, 53 st. 6, 63 st. 1, 81), čl. 20a names the institutions of the cantons and leaves the cantons only the procedure of the admission (st. 4), and čl. 181 orders them to align their regulations. No clause decides, as in BIH-2495; to certify or reject, a judgment or a lawyer's reading is needed. Second gap: the collective agreements for the canton's schools are not in corpus/, so which cases they name was not read; that one is a new admission is a condition of the theorem (apart_without_admission). The rulebook supposes such cases: čl. 7 st. 2 lets pensioners be engaged under the same terms. The taking over of a redundant worker (čl. 99 st. 2, 3) is not claimed. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+    "explanation_bs": "Kantonalni propisi dopuštaju zapošljavanje u javnoj školi bez konkursa, a federalni Zakon o radu traži obavezno javno oglašavanje. Otvoreno je da li je kantonalni zakon o školama „drugi zakon“ iz člana 1. Zakona o radu: ako jeste, sukoba nema.",
     "found_in": "MH-3483",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4555",
+      "theorem": "BihLaw.Findings.Bih4555.conflict"
+    }
   },
   {
     "id": "BIH-4556",

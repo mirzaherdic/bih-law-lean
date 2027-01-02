@@ -25,8 +25,12 @@
       "quote": "nemaju obavezu pohađanja posebnog programa iz stava (2) ovog člana, niti imaju obavezu polaganja razlike predmeta."
     }
   ],
-  "explanation": "Found in MH-3483. Addressee: the Ministry, which decides on recognition, and the pupil. Witness: a pupil spends the third grade of a gymnasium in the United States on an international exchange programme and brings back its certificate of completion; the curriculum there differs considerably. The rulebook orders class or subject exams, the law says the pupil has no duty to sit the differences. The rulebook has no exception for exchange pupils. Priority: law over rulebook. Doubt: recognition may not be needed for an exchange year at all; the rulebook covers every foreign certificate of a completed grade and čl. 9 of the law puts st. 4 among the rules on recognition. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation": "Found in MH-3483; formalized and proved in MH-3828 (BihLaw.Findings.Bih4554.conflict : GenuineConflict; law_prevails). Addressees: the Ministry, which decides on recognition, and the pupil. Witness: a pupil of a gymnasium in Sarajevo spends the third grade in the United States on an international exchange programme, has the certificate of its completion and asks for recognition of the grade; the curriculum differs considerably. The rulebook makes the decision order class or subject exams; the law says such a pupil has no duty to sit the differences, and the rulebook has no exception. Doubts: (1) are the rulebook's exams the 'razlika predmeta' of the law? Taken as yes: both answer a difference of curricula, čl. 9 of the rulebook is headed 'Polaganje dopunskih ispita', and the law itself speaks of 'dopunske ispite kao razliku predmeta' (čl. 71 st. 7). An inference; if they are other exams, nothing collides (apart_if_other_exams). (2) Does an exchange pupil need recognition at all? The law does not say so. The theorem covers only a pupil whose certificate is in that procedure (apart_without_recognition); st. 4 stands in the article on recognition and waives what may follow from it (st. 2), and the rulebook covers every foreign certificate of a single grade (čl. 1 to 3). Priority: a rulebook against the law it executes (čl. 9 st. 3); the law is to be applied, which does not settle the pair. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
   "explanation_bs": "Zakon učenike s međunarodne razmjene oslobađa polaganja razlike predmeta, a pravilnik nalaže ispite svima kojima se program znatno razlikuje.",
   "found_in": "MH-3483",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4554",
+    "theorem": "BihLaw.Findings.Bih4554.conflict"
+  }
 }
