@@ -25,7 +25,11 @@
       "quote": "2. šest mjeseci-ako je provela na radu od 5 do 10 godina"
     }
   ],
-  "explanation": "Found in MH-3306. Search: schedule k10-zpu-29 (BihLaw.Discovery.K10Zpu29), collisions at 5, 10, 15, 25 and 30 years, no gap from one year. Witness: a person with exactly five completed years of insurance (čl. 27 st. 3) when the employment ends. Read with both ends included, the list gives three and six months; the points are alternatives of one list and no clause decides. The inclusive reading is supported by the last point, 'više 35 godina': exactly 35 years have a point only if 'od 30 do 35' includes 35. Doubt: 'do 5' may mean below five where the next point begins with the same number, which removes every collision. Same shape as BIH-0804 and BIH-1308. The federal law has the same list (čl. 30 st. 2); its collision was read, not recorded here.",
+  "explanation": "Found in MH-3306. Search: schedule k10-zpu-29 (BihLaw.Discovery.K10Zpu29), collisions at 5, 10, 15, 25 and 30 years, no gap from one year. Witness: a person with exactly five completed years of insurance (čl. 27 st. 3) when the employment ends. Read with both ends included, the list gives three and six months; the points are alternatives of one list and no clause decides. The inclusive reading is supported by the last point, 'više 35 godina': exactly 35 years have a point only if 'od 30 do 35' includes 35. Doubt: 'do 5' may mean below five where the next point begins with the same number, which removes every collision. Same shape as BIH-0804 and BIH-1308. The federal law has the same list (čl. 30 st. 2); its collision was read, not recorded here. Formalized in MH-3761 (BihLaw.Findings.Bih4431.conflict, GenuineConflict), on the readings of BIH-0804: a point fixes the whole duration, both ends included. The module counts whole months, so the first point (from eight months) is included; it proves that the two points meet at five years only, the same collision at 10, 15, 25 and 30 years (other_shared_ends), and that nothing collides if 'do 5 godina' means below five (apart_if_exclusive). 'Ako je to za nju povoljnije' stands only in st. 3, on the rest of an interrupted benefit, and does not choose between the points.",
   "found_in": "MH-3306",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4431",
+    "theorem": "BihLaw.Findings.Bih4431.conflict"
+  }
 }

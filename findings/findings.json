@@ -239922,9 +239922,13 @@
         "quote": "Novčana naknada pripada neuposlenoj osobi od prvog dana po prestanku radnog odnosa, ako podnese zahtjev za novčanu naknadu u roku iz st. 1. i 2. ovog članka."
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the cantonal employment institute, which decides on the claim. Witness: a worker with six years at work (six months of benefit) loses the job on 1 March, is well, and claims on 15 May. The cantonal law takes over st. 1 to 4 of the federal article and leaves out st. 5 and 6; by its words the right is gained only on a claim in time, so the claim is refused. Federal law gives the benefit from 15 May to the end of August. Two legal orders; the federal law says it respects the competences of the cantons (čl. 1 st. 1), and the cantonal law is later (2013). Doubts: (1) 'stječe … ako' is read as exclusive; if it only states the ordinary case, federal st. 5 fills the silence and nothing collides; (2) federal st. 1 has the same words beside st. 5, which shows that there they are not exclusive, while the cantonal law has no such rule. The federal text of čl. 33 is an unofficial consolidation.",
+    "explanation": "Found in MH-3306. Addressee: the cantonal employment institute, which decides on the claim. Witness: a worker with six years at work (six months of benefit) loses the job on 1 March, is well, and claims on 15 May. The cantonal law takes over st. 1 to 4 of the federal article and leaves out st. 5 and 6; by its words the right is gained only on a claim in time, so the claim is refused. Federal law gives the benefit from 15 May to the end of August. Two legal orders; the federal law says it respects the competences of the cantons (čl. 1 st. 1), and the cantonal law is later (2013). Doubts: (1) 'stječe … ako' is read as exclusive; if it only states the ordinary case, federal st. 5 fills the silence and nothing collides; (2) federal st. 1 has the same words beside st. 5, which shows that there they are not exclusive, while the cantonal law has no such rule. The federal text of čl. 33 is an unofficial consolidation. Formalized in MH-3761 (BihLaw.Findings.Bih4427.conflict, GenuineConflict; collide_every_late_claim for every late claim made before the time of the benefit has run out). The benefit of the witness would run to 1 September (184 days from the end of the employment). Reading taken: 'stječe … ako' makes the claim in time a condition of the right; cantonal st. 2 supports it, since an extra time limit for the sick would be of little use if everybody could claim later. The other reading is the control no_collision_if_silent. No priority: two legal orders; social policy is shared (Ustav FBiH čl. III.2 e, III.3) without a word on whose rule prevails; federal čl. 1 st. 1 ('poštujući nadležnosti kantona') is no clause that gives way; cantonal čl. 54, which ends in the canton the application of 'drugih propisa i odluka iz oblasti upošljavanja', cannot end a federal law.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4427",
+      "theorem": "BihLaw.Findings.Bih4427.conflict"
+    }
   },
   {
     "id": "BIH-4428",
@@ -239962,9 +239966,13 @@
         "quote": "a) nema registrirano privredno društvo ili drugo pravno lice, odnosno ne ostvaruje dividendu po osnovu udjela u privrednom društvu ili drugom pravnom licu;"
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the cantonal employment institute, which keeps the records and decides on the rights. Witness: a worker who has owned a dormant company for years loses the job, has no income and looks for work. The cantonal law asks that the person has no registered company, without regard to income; the federal law deems the persons of its item a) unemployed up to the income limit. Doubts: (1) federal čl. 3 st. 2 can be read as speaking only of those who draw a dividend; but item a) names the registered company first, and st. 2 refers to the whole item; (2) federal čl. 3b st. 1 d) ends the record of a person who registers a company, so the witness is one who already had it; (3) whether a canton may narrow the circle the federal law draws is a matter of shared competence. Owners of a craft business are outside: both laws leave them out.",
+    "explanation": "Found in MH-3306. Addressee: the cantonal employment institute, which keeps the records and decides on the rights. Witness: a worker who has owned a dormant company for years loses the job, has no income and looks for work. The cantonal law asks that the person has no registered company, without regard to income; the federal law deems the persons of its item a) unemployed up to the income limit. Doubts: (1) federal čl. 3 st. 2 can be read as speaking only of those who draw a dividend; but item a) names the registered company first, and st. 2 refers to the whole item; (2) federal čl. 3b st. 1 d) ends the record of a person who registers a company, so the witness is one who already had it; (3) whether a canton may narrow the circle the federal law draws is a matter of shared competence. Owners of a craft business are outside: both laws leave them out. Formalized in MH-3761 (BihLaw.Findings.Bih4428.conflict, GenuineConflict) on the reading that federal st. 2 takes the owners and receivers of a dividend of item a) back among the unemployed up to the limit ('smatrat će se' deems something that would not follow from st. 1). The other reading: the 'osobe iz tač. a)' are those who meet item a), who have no company, and st. 2 only adds the income limit; then an owner is not unemployed under federal law either and nothing collides (no_collision_if_cap). Federal čl. 3b st. 1 d) speaks for it: the limit stands there beside the dividend, not clearly beside the registration of a company. No words of the law decide, so the finding should stay a candidate also after a cross-check that proves the conflict, unless a text that decides is found.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4428",
+      "theorem": "BihLaw.Findings.Bih4428.conflict"
+    }
   },
   {
     "id": "BIH-4429",
@@ -240002,7 +240010,7 @@
         "quote": "Odredba stava 1. tačka c) primjenjivat će se od dana stupanja na snagu propisa koji reguliraju poljoprivrednu djelatnost."
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the cantonal employment institute. Witness: a person who lives off an unregistered farm, earns below the income limit and looks for work. The cantonal law excludes only registered producers; the federal law excludes whoever does farming. Doubts: (1) federal item c) applies only from the entry into force of the regulations on agricultural activity (st. 3); which regulation that is was not settled here, and without it nothing collides; (2) 'poljoprivredna djelatnost' may itself mean the activity of a registered producer.",
+    "explanation": "Found in MH-3306. Addressee: the cantonal employment institute. Witness: a person who lives off an unregistered farm, earns below the income limit and looks for work. The cantonal law excludes only registered producers; the federal law excludes whoever does farming. Doubts: (1) federal item c) applies only from the entry into force of the regulations on agricultural activity (st. 3); which regulation that is was not settled here, and without it nothing collides; (2) 'poljoprivredna djelatnost' may itself mean the activity of a registered producer. Looked at in MH-3761 and left open, without a proof: both doubts turn on a text that is not in corpus/. Federal item c) applies only from the entry into force of the regulations on agricultural activity (st. 3), and what 'poljoprivredna djelatnost' means there, with or without registration, is for those regulations to say. A search shows a federal law on agriculture published in 2007, with a definition of the term and a register of holdings; it has not been read. Once it is ingested: if it is the regulation of st. 3 and farming does not need registration, the pair can be proved as BIH-4428 is; if only a registered producer carries on the activity, the two laws say the same and the finding is to be rejected.",
     "found_in": "MH-3306",
     "found_at": "2027-01-02"
   },
@@ -240064,9 +240072,13 @@
         "quote": "2. šest mjeseci-ako je provela na radu od 5 do 10 godina"
       }
     ],
-    "explanation": "Found in MH-3306. Search: schedule k10-zpu-29 (BihLaw.Discovery.K10Zpu29), collisions at 5, 10, 15, 25 and 30 years, no gap from one year. Witness: a person with exactly five completed years of insurance (čl. 27 st. 3) when the employment ends. Read with both ends included, the list gives three and six months; the points are alternatives of one list and no clause decides. The inclusive reading is supported by the last point, 'više 35 godina': exactly 35 years have a point only if 'od 30 do 35' includes 35. Doubt: 'do 5' may mean below five where the next point begins with the same number, which removes every collision. Same shape as BIH-0804 and BIH-1308. The federal law has the same list (čl. 30 st. 2); its collision was read, not recorded here.",
+    "explanation": "Found in MH-3306. Search: schedule k10-zpu-29 (BihLaw.Discovery.K10Zpu29), collisions at 5, 10, 15, 25 and 30 years, no gap from one year. Witness: a person with exactly five completed years of insurance (čl. 27 st. 3) when the employment ends. Read with both ends included, the list gives three and six months; the points are alternatives of one list and no clause decides. The inclusive reading is supported by the last point, 'više 35 godina': exactly 35 years have a point only if 'od 30 do 35' includes 35. Doubt: 'do 5' may mean below five where the next point begins with the same number, which removes every collision. Same shape as BIH-0804 and BIH-1308. The federal law has the same list (čl. 30 st. 2); its collision was read, not recorded here. Formalized in MH-3761 (BihLaw.Findings.Bih4431.conflict, GenuineConflict), on the readings of BIH-0804: a point fixes the whole duration, both ends included. The module counts whole months, so the first point (from eight months) is included; it proves that the two points meet at five years only, the same collision at 10, 15, 25 and 30 years (other_shared_ends), and that nothing collides if 'do 5 godina' means below five (apart_if_exclusive). 'Ako je to za nju povoljnije' stands only in st. 3, on the rest of an interrupted benefit, and does not choose between the points.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4431",
+      "theorem": "BihLaw.Findings.Bih4431.conflict"
+    }
   },
   {
     "id": "BIH-4432",
