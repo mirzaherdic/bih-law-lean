@@ -3,7 +3,7 @@
   "title": "Costs of preventive vaccination and diagnostic tests of animals: the keeper shares them (FBiH Zakon o veterinarstvu čl. 120, čl. 12 st. 3), the keeper does not bear them (state Zakon o veterinarstvu u BiH čl. 49 st. 3 with čl. 45)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -14,6 +14,15 @@
       "article": "čl. 120 st. 1",
       "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
       "quote": "Držalac životinja učestvuje u podmirenju troškova preventivnih cijepljenja, dijagnostičkih i drugih ispitivanja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 12 st. 3",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "ukoliko se ti troškovi ne podmiruju iz budžeta Federacije, kantona ili iz drugih izvora"
     },
     {
       "jurisdiction": "state",
@@ -32,9 +41,19 @@
       "article": "čl. 45 st. 1 tač. 1",
       "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
       "quote": "sistematično praćenje stanja zaraznih bolesti (dijagnostička terenska i laboratorijska, kao i patoanatomska ispitivanja) i vakcinisanja životinja, koje svake godine propisuje Ured"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 48 st. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Finansiranje zadataka osigurava se iz budžetskih sredstava"
     }
   ],
-  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a yearly prescribed vaccination of cattle. By the FBiH law the keeper pays a share, unless the minister's order says otherwise; by the state law the work of čl. 45, vaccination and tests in tač. 1 among it, is taken out of what the keeper has to pay. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) čl. 49 st. 3 goes on '(osim propisanih, koje garantira Ured, nadležni organi entiteta i Brčko Distrikta', a bracket never closed; it may bring back prescribed costs, and its sense is unclear; (2) čl. 45 tač. 1 may cover the monitoring of vaccination ('praćenje … vakcinisanja') and not the vaccination itself; (3) the minister can, by the order of čl. 12 st. 2, put the cost on the budget and honour both.",
+  "explanation": "Situation: a diagnostic test or vaccination of cattle prescribed for the year. By the FBiH law the keeper pays a share, unless the yearly act provides otherwise or the cost is paid from a budget or another source; by the state law the work of čl. 45, diagnostic tests in tač. 1 among it, is taken out of what the keeper has to pay and is financed from the budget. Rejected in MH-2016: financing from the budget, which the FBiH law allows for, keeps both (see the reason). It is not said that the practice of charging keepers is lawful: where the cost of čl. 45 work is not put on the budget, the state law may be broken. Open points that do not change the result, since each would only narrow the state rule: the bracket in čl. 49 st. 3 that is never closed ('osim propisanih, koje garantira Ured …'), and whether čl. 45 tač. 1 covers the vaccination or only its monitoring. Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "No conflict: authorities can keep both laws in every case, proved in Lean (MH-2016: BihLaw.Findings.Bih2865.not_genuine for čl. 120, not_genuine_remainder for čl. 12 st. 3). The FBiH share is only for costs not paid otherwise: čl. 12 st. 3 'ukoliko se ti troškovi ne podmiruju iz budžeta Federacije, kantona ili iz drugih izvora', čl. 120 'osim ako je naredbom iz člana 12. stav 2. ovog zakona drugačije određeno', and by čl. 12 st. 2 that yearly act sets how the measures are financed. The state law wants the budget to pay for the work of čl. 45 (čl. 48 st. 1, čl. 49 st. 3). If the yearly act puts the cost on the budget and the budget pays it, both are kept (budget_keeps_all); an authority that does not do so breaks the state law, and the FBiH law did not oblige it to. An inference from the two provisos, with the yearly act read as part of the authorities' conduct. Control: with the financing taken as given and čl. 49 st. 3 read as a ban on charging, they would collide (conflict_if_financing_given); if čl. 49 st. 3 only leaves these costs out of its own duty, not even then (no_collision_if_only_not_owed)."
 }

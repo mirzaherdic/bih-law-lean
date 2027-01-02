@@ -49,6 +49,14 @@ ZVS does not repeal ZVF (čl. 102 names three other laws). Čl. 99 names 46/00 a
 - **BIH-2877**: Fine for cruelty. ZVF čl. 144 tač. 30 against ZDŽ čl. 42 tač. a.
 - **BIH-2878**: Special control of medicines. ZLV čl. 33 st. 2 against ZVS čl. 52 st. 2.
 
+## Decided in MH-2016 (ZVF against ZVS)
+
+- **BIH-2864, 2866, 2871, 2872** proved once; **BIH-2865** rejected.
+- **ZVS čl. 99 is no priority clause**: it orders the entities to bring ZVF into line within a year, so it binds those who make the law. Two legal orders: nothing settles a collision.
+- **A ZVF rule that gives way by its own words** does not collide with ZVS: the keeper's share is due only 'ukoliko se ti troškovi ne podmiruju iz budžeta' (čl. 12 st. 3), and ZVS wants the budget to pay (čl. 48, 49). Look for
+  such a proviso before certifying the other pairs (BIH-2867 to 2870, 2873 to 2878).
+- **'Veterinarski asistent' (ZVS čl. 3 tač. 57)** is read as an exception of čl. 52 st. 4 for work under a veterinarian's control, an inference. ZVF čl. 111 st. 3 asks only for an order, so a conflict remains without control.
+
 ## Already filed
 
 Fines against ZP BiH čl. 19 and its procedure (MH-1478): BIH-2396 (ZVS), BIH-2397 (ZZZB), BIH-2398 (ZFFS), BIH-2399 (ZDŽ), BIH-2405 to 2407 (fines on the spot, start of proceedings). They cover the leads on ZVS čl. 93 st. 2 and on the proceedings of ZZZB čl. 84 and 85.

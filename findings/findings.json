@@ -154822,16 +154822,20 @@
         "quote": "Ako je ubijena, odnosno zaklana životinja ili uništeni, odnosno oštećeni predmet, odnosno sirovina u cijelosti ili djelimično još upotrebljiva, nadoknada se smanjuje za vrijednost još upotrebljivog dijela."
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a cow worth 3.000 KM is slaughtered by order to stop an infectious disease and its meat, worth 1.000 KM, may be used. The keeper has a right to 3.000 KM by the FBiH law and to 2.000 KM by the state law; the body that decides cannot award both. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. The state law leaves only the procedure and papers to the entities (čl. 47 st. 6), not the amount. Doubts: (1) a keeper who keeps the meat may be said to have received its value already, so that the loss is the same under both; the FBiH law ties the amount to the market price of the animal, not to the loss; (2) the state law covers diseases of list A and specially dangerous ones (čl. 46 st. 1), which the case must be.",
+    "explanation": "Proved in MH-2016 (BihLaw.Findings.Bih2864.conflict, GenuineConflict). Who: the keeper of an animal slaughtered on order against an infectious disease, and the entity's body that decides on the amount (FBiH čl. 46 st. 3, state čl. 47 st. 4). Witness: a cow worth 3.000 KM is slaughtered because of a list A disease, the keeper reported it at once and did all that was asked, and meat worth 1.000 KM may be used. The FBiH law gives 3.000 KM, the state law 2.000 KM; the body cannot award both. The amounts differ wherever both laws give the right and something of value is usable (collide_of_usable). Conditions encoded: the grounds on which the right is lost (FBiH čl. 47) and the conditions of state čl. 46 st. 1 and 2 (list A or specially dangerous disease, reporting, vaccination, other measures, no import or quarantine). Main doubt, no words decide it: FBiH čl. 46 st. 1 fixes the amount at the market price and st. 2 has the animal valued, but st. 3 and čl. 47 call the same right 'naknada štete'. If both laws only made good the loss, and meat left with the keeper counted as value received, they would agree (no_collision_if_both_mean_the_loss); if only the FBiH law is read so, they still collide where the meat does not stay with the keeper (conflict_if_only_fbih_means_the_loss). Priority: the state law 34/02 is later but does not repeal 46/00 (čl. 102 names other laws); čl. 98 st. 2 concerns bylaws; čl. 99 orders the entities to bring 46/00 into line within a year, which binds those who make the law and is no clause by which 46/00 gives way (no FBiH law doing so was found). Two legal orders, so no rule settles the pair (unsettled_of_order_ne). Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2864",
+      "theorem": "BihLaw.Findings.Bih2864.conflict"
+    }
   },
   {
     "id": "BIH-2865",
     "title": "Costs of preventive vaccination and diagnostic tests of animals: the keeper shares them (FBiH Zakon o veterinarstvu čl. 120, čl. 12 st. 3), the keeper does not bear them (state Zakon o veterinarstvu u BiH čl. 49 st. 3 with čl. 45)",
     "kind": "duty_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -154842,6 +154846,15 @@
         "article": "čl. 120 st. 1",
         "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
         "quote": "Držalac životinja učestvuje u podmirenju troškova preventivnih cijepljenja, dijagnostičkih i drugih ispitivanja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o veterinarstvu",
+        "gazette": "Službene novine Federacije BiH 46/00",
+        "article": "čl. 12 st. 3",
+        "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+        "quote": "ukoliko se ti troškovi ne podmiruju iz budžeta Federacije, kantona ili iz drugih izvora"
       },
       {
         "jurisdiction": "state",
@@ -154860,11 +154873,21 @@
         "article": "čl. 45 st. 1 tač. 1",
         "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
         "quote": "sistematično praćenje stanja zaraznih bolesti (dijagnostička terenska i laboratorijska, kao i patoanatomska ispitivanja) i vakcinisanja životinja, koje svake godine propisuje Ured"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 34/02",
+        "article": "čl. 48 st. 1",
+        "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+        "quote": "Finansiranje zadataka osigurava se iz budžetskih sredstava"
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a yearly prescribed vaccination of cattle. By the FBiH law the keeper pays a share, unless the minister's order says otherwise; by the state law the work of čl. 45, vaccination and tests in tač. 1 among it, is taken out of what the keeper has to pay. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) čl. 49 st. 3 goes on '(osim propisanih, koje garantira Ured, nadležni organi entiteta i Brčko Distrikta', a bracket never closed; it may bring back prescribed costs, and its sense is unclear; (2) čl. 45 tač. 1 may cover the monitoring of vaccination ('praćenje … vakcinisanja') and not the vaccination itself; (3) the minister can, by the order of čl. 12 st. 2, put the cost on the budget and honour both.",
+    "explanation": "Situation: a diagnostic test or vaccination of cattle prescribed for the year. By the FBiH law the keeper pays a share, unless the yearly act provides otherwise or the cost is paid from a budget or another source; by the state law the work of čl. 45, diagnostic tests in tač. 1 among it, is taken out of what the keeper has to pay and is financed from the budget. Rejected in MH-2016: financing from the budget, which the FBiH law allows for, keeps both (see the reason). It is not said that the practice of charging keepers is lawful: where the cost of čl. 45 work is not put on the budget, the state law may be broken. Open points that do not change the result, since each would only narrow the state rule: the bracket in čl. 49 st. 3 that is never closed ('osim propisanih, koje garantira Ured …'), and whether čl. 45 tač. 1 covers the vaccination or only its monitoring. Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No conflict: authorities can keep both laws in every case, proved in Lean (MH-2016: BihLaw.Findings.Bih2865.not_genuine for čl. 120, not_genuine_remainder for čl. 12 st. 3). The FBiH share is only for costs not paid otherwise: čl. 12 st. 3 'ukoliko se ti troškovi ne podmiruju iz budžeta Federacije, kantona ili iz drugih izvora', čl. 120 'osim ako je naredbom iz člana 12. stav 2. ovog zakona drugačije određeno', and by čl. 12 st. 2 that yearly act sets how the measures are financed. The state law wants the budget to pay for the work of čl. 45 (čl. 48 st. 1, čl. 49 st. 3). If the yearly act puts the cost on the budget and the budget pays it, both are kept (budget_keeps_all); an authority that does not do so breaks the state law, and the FBiH law did not oblige it to. An inference from the two provisos, with the yearly act read as part of the authorities' conduct. Control: with the financing taken as given and čl. 49 st. 3 read as a ban on charging, they would collide (conflict_if_financing_given); if čl. 49 st. 3 only leaves these costs out of its own duty, not even then (no_collision_if_only_not_owed)."
   },
   {
     "id": "BIH-2866",
@@ -154893,9 +154916,13 @@
         "quote": "Protiv odluke službenog veterinara, veterinarskog inspektora i veterinarske komore dozvoljena je žalba nadležnom drugostepenom organu, u roku od osam dana od dana dostavljanja odluke."
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: the Chamber of the Federation takes away a licence, an act within its public powers (state law čl. 58 st. 3 tač. a). The veterinarian appeals on the tenth day. By the FBiH law the appeal is in time and must be decided, by the state law it is late and must be rejected. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) čl. 117 covers the acts under čl. 115 st. 1 tač. 8 and 14 only, čl. 89 all decisions; within that part they meet; (2) a veterinarian can honour both by appealing within eight days; the body that decides on an appeal of the ninth to fifteenth day cannot.",
+    "explanation": "Proved in MH-2016 (BihLaw.Findings.Bih2866.conflict, GenuineConflict). Who: the body that decides on an appeal against the Veterinary Chamber of the Federation, and the veterinarian who appeals. Witness: the Chamber takes away a licence and the veterinarian appeals on the tenth day after receiving the decision. By the FBiH law the appeal is in time and must be decided, by the state law it is late. The laws collide exactly for appeals of the ninth to the fifteenth day against acts on licences or advertising (čl. 115 st. 1 tač. 8 and 14; collide_iff). Licences are among the public powers of the chamber in the state law too (čl. 58 st. 3 tač. a); čl. 58 st. 6 gives the appeal without a time limit of its own. Limits: an appeal within eight days keeps both laws (no_collision_within_eight), so the clash falls on the deciding body; for other acts of the Chamber čl. 117 sets no limit (no_collision_other_acts). Priority: the state law 34/02 is later but does not repeal 46/00 (čl. 102 names other laws); čl. 98 st. 2 concerns bylaws; čl. 99 orders the entities to bring 46/00 into line within a year, which binds those who make the law and is no clause by which 46/00 gives way (no FBiH law doing so was found). Two legal orders, so no rule settles the pair (unsettled_of_order_ne). Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2866",
+      "theorem": "BihLaw.Findings.Bih2866.conflict"
+    }
   },
   {
     "id": "BIH-2867",
@@ -155102,9 +155129,13 @@
         "quote": "izvođenje mjera za sprečavanje i uklanjanje neplodnosti i osjemenjivanje"
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a technician inseminates a cow on a veterinarian's order. The FBiH law gives that work to technicians; the state law lists insemination and disinfection among the activities of čl. 51, which only ('jedino') a veterinarian may perform, emergency help apart. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) the state law knows the 'veterinarski asistent', who does single veterinary tasks under a veterinarian's control (čl. 3 tač. 57); a technician may be one, and 'obavljati djelatnost' may mean carrying on the activity, not each manual step; čl. 52 st. 4 makes no exception for him; (2) čl. 52 st. 3 lets persons with a permit for supplying medicines carry out disinfection, which is another exception st. 4 does not mention.",
+    "explanation": "Proved in MH-2016 (BihLaw.Findings.Bih2871.conflict, GenuineConflict). Who: veterinary technicians and the organisations that employ them. Witness: on a veterinarian's order a technician inseminates a cow alone, by the rules of the profession. The FBiH law gives this work to technicians on an order; the state law lists insemination and disinfection in čl. 51 and lets only ('jedino') a veterinarian perform them. Reading in favour of agreement, taken as an exception of the ban: the state law knows the 'veterinarski asistent', who does single veterinary tasks under a veterinarian's control (čl. 3 tač. 57); a technician under control is treated as one, and then nothing collides (no_collision_under_control). The conflict remains because the FBiH law asks for an order and not for control: čl. 111 st. 4 writes 'pod nadzorom' for the aides and st. 3 does not, and technicians are licensed for independent work (čl. 113 st. 3, čl. 115 st. 4). Without that inference the laws also collide for a technician under control (conflict_without_assistants). The same holds for disinfection by a technician without the permit of state čl. 52 st. 3 (conflict_disinfection). Main doubt: if 'obavljati djelatnost' in čl. 52 st. 4 only meant carrying on the activity, and not each task of an employee, nothing would collide (no_collision_if_only_running_the_activity); against it, čl. 62 st. 4 speaks of the veterinarian who performs the activity inside an organisation, and čl. 52 st. 4 excepts emergency help, a single intervention (čl. 3 tač. 9). Priority: the state law 34/02 is later but does not repeal 46/00 (čl. 102 names other laws); čl. 98 st. 2 concerns bylaws; čl. 99 orders the entities to bring 46/00 into line within a year, which binds those who make the law and is no clause by which 46/00 gives way (no FBiH law doing so was found). Two legal orders, so no rule settles the pair (unsettled_of_order_ne). Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2871",
+      "theorem": "BihLaw.Findings.Bih2871.conflict"
+    }
   },
   {
     "id": "BIH-2872",
@@ -155133,9 +155164,13 @@
         "quote": "Troškove ponovnog pregleda snosi nadležni organ entiteta i Brčko Distrikta, ako je rezultat u korist klijenta. U suprotnom, troškove snosi klijent."
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: an inspector's sample of cheese is found unfit, the producer asks for a second analysis and it shows the cheese is sound. By the FBiH law the producer still pays for it (refusal is an offence, čl. 144 st. 1 tač. 35), by the state law the competent entity body does. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) the 'superanaliza' of a laboratory sample and the 'ponovni pregled (superkontrola)' by a commission may be told apart; both are the party's remedy against a finding that food is unfit, and the state finding rests on 'kontrolnih pregleda i drugih ispitivanja' (čl. 32 st. 3), which includes laboratory tests; (2) čl. 32 st. 4 gives no second examination where pathogens were found.",
+    "explanation": "Proved in MH-2016 (BihLaw.Findings.Bih2872.conflict, GenuineConflict). Who: a producer whose goods a veterinary inspector found unfit, and the entity's competent body. Witness: a sample of cheese shows a residue; the producer asks for a second finding, the commission of state čl. 32 st. 4 has the sample kept for it analysed at the Veterinary Faculty (FBiH čl. 131 st. 2, 132 st. 1), and the cheese is sound. By the FBiH law the producer pays for that superanalysis whatever its result, by the state law the competent body does. If the first finding is confirmed, both laws have the producer pay (no_collision_if_confirmed). Main doubt: the 'superanaliza' of a sample and the 'ponovni pregled (superkontrola)' by a commission are not the same procedure by name or body. They meet only where the second analysis is part of the repeated examination, which the state law allows for, since the finding may rest on 'drugih ispitivanja' (čl. 32 st. 3); kept wholly apart, each would have its own costs and nothing would collide (no_collision_if_separate). Limit: where pathogens were found the state law gives no repeated examination (čl. 32 st. 4). Priority: the state law 34/02 is later but does not repeal 46/00 (čl. 102 names other laws); čl. 98 st. 2 concerns bylaws; čl. 99 orders the entities to bring 46/00 into line within a year, which binds those who make the law and is no clause by which 46/00 gives way (no FBiH law doing so was found). Two legal orders, so no rule settles the pair (unsettled_of_order_ne). Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2872",
+      "theorem": "BihLaw.Findings.Bih2872.conflict"
+    }
   },
   {
     "id": "BIH-2873",
