@@ -1,4 +1,4 @@
-# Sources: Federation of BiH: parent carers, pensions of members of the armed forces, voluntary pension funds and their rulebooks
+# Sources: Federation of BiH: parent carers and their bylaws, pensions of members of the armed forces, voluntary pension funds and their rulebooks
 
 Part of `corpus/sources/fbih.md`, which names the other parts. The law on pension and disability insurance (MH-129) and its bylaws are in `corpus/sources/fbih--health-and-pensions.md`.
 
@@ -17,13 +17,42 @@ Built by `scripts/corpus/fbih_carers_military_pension_funds.py`. Read on 2026-12
 
 **Judgment U-19/22.** The Constitutional Court of the Federation found the whole law 25/22 unconstitutional on 5. 4. 2023, for the procedure of its adoption, not its content. Read in the copy the Parliament posts (`Materijali%20u%20proceduri_2023/Presuda_-US_FBiH-19-22-vanredno-uskladjivanje-penzija(1).pdf`, poor text layer); the start of the operative part in Bosnian is in `documentation/maintenance/mh-1152-judgments.tsv`. The gazette issue that published it was not found: the act lists print only "PRESUDU". The law 81/23 followed; it does not name 25/22.
 
-**Not found.** The gazette page of 75/21: the Government's register of 2021 names the law without a link, and guessed addresses on its old server do not exist.
+**Not found.** The gazette page of 75/21: the Government's register of 2021 names the law without a link, and guessed addresses on its old server do not exist. Found since on the Ministry's site (MH-3246, below).
 
 **Seen, not ingested.** Bylaws under 75/21: instruction on documents, 6/22 (28. 1. 2022), and rulebook on the register, 8/22 (4. 2. 2022). Bylaws under 104/16: 17 rulebooks of the Securities Commission in 97/17 (15. 12. 2017), PDFs `komvp.gov.ba/dokument/147` to `163`, linked from `komvp.gov.ba/legislativa/zakoni-i-propisi/zakon-o-dobrovoljnim-penzijskim-fondovima`. The state law on service in the armed forces (Službeni glasnik BiH 88/05, 53/07, 59/09, 74/10, 42/12, 41/16, 38/18), under which the pensions of 25/22 and 81/23 are earned, is not in the corpus.
 
 **Follow-ups.** Norms: MH-3243, MH-3244; rulebooks 97/17: MH-3245 (done, below); 6/22 and 8/22: MH-3246; the state law: MH-3247.
 
 **Access.** The sites of the Parliament and the Government refused connections for some minutes on the day and answered later: retry before recording a page as missing.
+
+## Bylaws under the law on parent carers (MH-3246)
+
+Searched on 2027-01-02. **Both are found**, and with them the gazette pages of the law, which MH-3036 above records as not found. Nothing was ingested here: MH-3734 does it.
+
+The Federal Ministry of Labour lists them on `https://fmrsp.gov.ba/zakon-o-roditeljima-njegovateljima-u-federaciji-bih--pozakonski-akti` (data: `https://api.fmrsp.gov.ba/api/posts/` and the same name; 'pozakonski' is the site's spelling). Each file is `https://api.fmrsp.gov.ba/files/<id>`.
+
+| Text | File id | SHA-256 | Form |
+|---|---|---|---|
+| Uputstvo … (6/22), Bosnian | `62d35e54-5ad7-44aa-a3c1-e2525704bd50` | `730e9856463815830f323da0bf7bc0401ac6d60ecafd4a95bf573451222a444e` | scan, five pages, with the form RNJ |
+| the same, Croatian | `c7f0af11-e03a-40b6-9cb8-8ce9dccdacb5` | `3541dba1b0236545cf12cc8137b30cb4bbfc3032e7496cc374eddc833600e452` | no text layer; not opened |
+| the same, Serbian | `2a834105-8996-447b-aff0-b5854f974bf1` | `e83ecc530480aa2767ff3ad4320a91252318a4d7cabedc9b3d28956b9d7a8de7` | no text layer; not opened |
+| Form RNJ, Bosnian | `562ebf50-12dc-4190-b1a8-0505ccf9a1cb` | `9742f530aa1d685ee28505c50162670deaf77a5e3e270a6b33d5bd14c58dd5c5` | text layer |
+| Form RNJ, Croatian | `107a0f49-9876-4a46-9b42-4e609a58d458` | `e7677ff7c0e0924e3da1f4a4a7739f473b21df3660a991e367192c76e3930227` | text layer |
+| Form RNJ, Serbian | `0ad4a01e-cf05-43bc-a6ec-5a415eea1d7f` | `d6b498e1647c202ba04f88ae9052db783711561d6f395724ca21a98500c37666` | text layer |
+| Pravilnik … (8/22), Bosnian | `795a201b-4dda-44b2-b6a2-0e39d85cdd5f` | `6e1491055248392119b7778832cc596d6522e8853bb6678cb7f64380f61a77f5` | scan, five pages |
+| the same, Croatian | `b48ef802-1dec-4a25-ae2d-778ffe122151` | `e8205ce4bcc53aaf9b31d462fa9dce08309a1ffa3540385d7148eb5a393ba3dc` | no text layer; not opened |
+| the same, Serbian | `43247ad7-678b-4865-824c-c929b9e3e58d` | `88066c981d34a64e952469b69ed88770a3333cc06b770c95899bc70f55b4026b` | no text layer; not opened |
+| Law 75/21, gazette pages 53 to 64 | `b00804df-4dae-469b-827f-3adc0ca5492b` | `ddb31a570ffe2fc38417fbebcb6b6666fbcf0246094b9009f97e177098c79f01` | text layer, three languages |
+| Uputa za roditelje njegovatelje | `4dceb946-c832-43f5-8d0f-94225b29578f` | `cf2d9c2ba27fd47cd3da0779f5994a9630a54a1f288a3ee96d6c3ab49abce658` | scan; how to ask for a tax card, labelled 'FMF': not a bylaw under 75/21 |
+
+- **Instruction**: full title 'Uputstvo o dokumentaciji kojom se dokazuje status roditelja njegovatelja u Federaciji Bosne i Hercegovine', no. 05-02/3-3442/21 of 30. 12. 2021, under čl. 9 st. 6 and čl. 29 st. 1. Nine numbered points, no articles; the form RNJ is its annex.
+- **Rulebook**: 'Pravilnik o sadržaju i načinu vođenja evidencije o roditeljima njegovateljima u Federaciji Bosne i Hercegovine', no. 05-02/3-3465/21 of 31. 12. 2021. Six articles. It names čl. 21 st. 1 and čl. 29 st. 2 as its basis, while the law gives the power in čl. 21 st. 3.
+- **Not the gazette print.** Both files are scans of the signed and stamped originals. The pages of 6/22 and 8/22 were not found. Both acts say that they enter into force on the day of adoption ('danom donošenja').
+- **Rendering.** `python3 scripts/corpus/g4.py --place FILE.pdf PAGE OUT.png`, pages counted from 0, draws them legibly (page 0 is the cover).
+- **Amendments.** The act lists 2022 to 101/26 (`gazette_toc.py --match NJEGOVATELJ`) name only these two acts. Not conclusive: 4/22, 5/22.
+- **Government's site.** Its search (`https://fbihvlada.gov.ba/bs/search?q=njegovatelj`, four pages) gives news only, neither bylaw.
+- **Wayback Machine.** It lists the Ministry's former addresses of the same texts (`fmrsp.gov.ba/?wpdmpro=uputstvo-o-dokumentaciji-…`, `…pravilnik-o-sadrzaju-…`, snapshots of June 2022) and an 'Uputa za općinske službe i centre za socijalni rad' on the law that the Ministry's page no longer has (`wpdmdl=7299`). They were not read: it answered 429 to several requests at once.
+- **Access.** The Ministry's server leaves out its intermediate certificate: how to open it is in `corpus/sources/fbih--labour-and-civil-service.md`.
 
 ## Rulebooks on voluntary pension funds, 97/17 (MH-3245)
 
