@@ -82,3 +82,16 @@ Not read: the FBiH family law and the cantonal law on civil servants against Z; 
 | N 4(1) items 5, 6 | exceptional need and passing need: read apart, one for the exceptional and one for the one-off aid ('odnosno') |
 | N 2 / Z 20 | certificates up to six months old, income of the last three: the instruction sets only an outer limit |
 | Z 68(1) / 69(1) at 15 | schedule `k10-zss-68`: two rights that meet only if 'do navršenih 15' takes in the birthday |
+
+## Decided in MH-3759
+
+BIH-4423 to 4426 are proved once. The other readings are proved as controls in the modules.
+
+- **Proof of unfitness (BIH-4423).** N 3(1) item 7 is read as asked of every applicant under the age. If it is asked only of who claims as unfit, or if 'nesposobnost'
+  also covers being kept from working, nothing collides.
+- **Consent to the exceptional aid (BIH-4424).** Nothing collides only if Z 49(2) means the consent of whoever pays **and** N 4(4) means only the canton's money. 5/98 asked for the
+  founder's consent alone; 6/23 added the ministry with 'ili'.
+- **Exam before the year is over (BIH-4425).** 5/98 had a traineeship of 20 months, so 'roka iz stavka 1.' may have meant Z 185(1). Since 6/23 (12 and 6 months) the rule is dead on that
+  reading too. An exam sat without the right of 186(1) would give it a case.
+- **Enforcement at once or review (BIH-4426).** Z 174a stands in the same act, so its later date does not count: compared whole the conflict is genuine, compared on decisions under review
+  Z 174 is special and prevails. No words decide: it stays a candidate, also after a cross-check. An emergency placement needs no decision first (Z 89(1), (2)), so the witness is home care.

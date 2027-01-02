@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3759 · Kanton 10 social protection law and instruction: BIH-4423, 4424, 4426 (conflicts) and BIH-4425 (dead rule) proved once, other readings as controls; cross-check filed
 - 2027-01-02 · MH-3550 · Brčko health care law: BIH-4075, 4076, 4077, 4080 proved once (4077 on an open term, 4080 with the reading that settles it as a control); BIH-4079 rejected (an exclusion from a right is no ban)
 - 2027-01-02 · MH-3754 · Certify batch of Tuzlanski kanton: BIH-4398 (health data in published lists) and BIH-4399 (bar after a conviction) proved once; BIH-4394 settled by lex posterior and BIH-4396, BIH-4397 without a collision, rejected with theorems.
 - 2027-01-02 · MH-3751 · Tuzlanski kanton, social protection: BIH-4382, 4384, 4385 proved once; BIH-4383 (six months belong to the stay) and BIH-4391 (the right is referred to the federal law) rejected, after reading the amending laws of 2000 to 2022

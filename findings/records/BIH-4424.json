@@ -25,7 +25,11 @@
       "quote": "koji po kompletiranju predmeta i izradi socijalne anamneze spis dostavlja Ministarstvu na suglasnost"
     }
   ],
-  "explanation": "Witness: a centre founded by a municipality has the municipality's prior consent to an exceptional aid paid from the municipal budget and grants it. The law, in the text of 6/23, allows that; the instruction of 2021 has every such file sent to the ministry for consent. Priority: the law is higher and later, which names it as the norm to apply; the instruction was not adapted to 6/23. Doubts: (1) 'ministarstva ili osnivača' may mean whoever pays, and the instruction may be meant only for aid from the canton's budget, though its čl. 4 st. 1 says so for the one-off aid alone; then nothing collides; (2) the centre can honour both by asking the ministry as well, so the clash is only with the freedom the law gives. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+  "explanation": "Witness: a centre founded by a municipality has the municipality's prior consent to an exceptional aid paid from the municipal budget and grants it. The law, in the text of 6/23, allows that; the instruction of 2021 has every such file sent to the ministry for consent. In 5/98 the founder alone consented (čl. 48); 6/23 added the ministry with 'ili', beside the founder and not in the founder's place. Priority: the law is higher, which names it as the norm to apply; the instruction was not found adapted to 6/23. Doubts, proved as controls: (1) 'ministarstva ili osnivača' may mean whoever pays, and the instruction may be meant only for aid from the canton's budget, though its čl. 4 st. 1 says so for the one-off aid alone. Nothing collides only if both hold; with one of the two the conflict stays; (2) the centre can honour both by asking the ministry as well, so the clash is only with the freedom the law gives. Texts: the law and the instruction with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md); proved in MH-3759.",
   "found_in": "MH-3305",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4424",
+    "theorem": "BihLaw.Findings.Bih4424.conflict"
+  }
 }

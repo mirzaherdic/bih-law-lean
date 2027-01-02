@@ -239716,9 +239716,13 @@
         "quote": "lice koje u porodici njeguje lice sa invaliditetom ili teško oboljelo lice, ukoliko je utvrđeno da je tom licu prijeko potrebna pomoć i njega od strane drugog lica"
       }
     ],
-    "explanation": "Witness: a healthy man of 45 without income cares at home for his gravely ill wife, who needs another person's care; no relative can maintain them. He cannot earn by work, čl. 28 frees him from the rule on refused jobs, and federal čl. 23 item 7 counts him as prevented from working. He has the right; but the instruction makes a commission's finding of his unfitness for work a required document for everyone under 65, and no commission can find him unfit, because čl. 30 and 31 know only health and age. The same meets the parent of a baby and the pregnant woman (federal čl. 23 items 3, 4) and, on the cantonal law alone, a person who seeks work in vain. Priority: the instruction is a bylaw of the minister under the cantonal law; the law prevails, which makes the item unlawful and does not remove the clash. It was written before 6/23, which left čl. 19, 25, 27 and 28 in this point as they were, and no act adapting it was found. Doubts: (1) the list may be read as 'whatever applies to the applicant', as items 3 and 8 must be; item 7 names its own group, all persons under 65 or 60; (2) 'nesposobnost' may be read widely, as the federal law's 'nesposobni …, odnosno spriječeni', but the brackets ask for the commission's finding. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "explanation": "Witness: a healthy man of 45 without income cares at home for his gravely ill wife, who needs another person's care; no relative can maintain them. He cannot earn by work, čl. 28 frees him from the rule on refused jobs, and federal čl. 23 item 7 counts him as kept from working, a ground beside unfitness. He has the right; but the instruction makes a commission's finding of his unfitness for work a required document for everyone under 65, and an honest commission cannot give it (theorem `shut_out`). The law asks for such a finding only where work capacity has to be assessed (čl. 171 st. 1), the federal law only for complete unfitness (čl. 24 st. 1). The same meets the parent of a baby and the pregnant woman (federal čl. 23 items 3, 4; 6/23 took them out of cantonal čl. 28). Priority: the instruction is a bylaw of the minister under the cantonal law; the law prevails, which makes the item unlawful and does not remove the clash. Doubts, proved as controls: (1) the list may mean 'whatever applies to the applicant', as item 8 (schooling) must and as item 3, which expects unemployed applicants, suggests; then nothing collides. Against it: item 7 names its own group, all persons under 65 or 60; (2) 'nesposobnost' may be read widely, as the federal law's 'nesposobni …, odnosno spriječeni', with a proof of that; then nothing collides. Against it: the brackets ask for the commission's finding. No words decide. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md); proved in MH-3759.",
     "found_in": "MH-3305",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4423",
+      "theorem": "BihLaw.Findings.Bih4423.conflict"
+    }
   },
   {
     "id": "BIH-4424",
@@ -239747,9 +239751,13 @@
         "quote": "koji po kompletiranju predmeta i izradi socijalne anamneze spis dostavlja Ministarstvu na suglasnost"
       }
     ],
-    "explanation": "Witness: a centre founded by a municipality has the municipality's prior consent to an exceptional aid paid from the municipal budget and grants it. The law, in the text of 6/23, allows that; the instruction of 2021 has every such file sent to the ministry for consent. Priority: the law is higher and later, which names it as the norm to apply; the instruction was not adapted to 6/23. Doubts: (1) 'ministarstva ili osnivača' may mean whoever pays, and the instruction may be meant only for aid from the canton's budget, though its čl. 4 st. 1 says so for the one-off aid alone; then nothing collides; (2) the centre can honour both by asking the ministry as well, so the clash is only with the freedom the law gives. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "explanation": "Witness: a centre founded by a municipality has the municipality's prior consent to an exceptional aid paid from the municipal budget and grants it. The law, in the text of 6/23, allows that; the instruction of 2021 has every such file sent to the ministry for consent. In 5/98 the founder alone consented (čl. 48); 6/23 added the ministry with 'ili', beside the founder and not in the founder's place. Priority: the law is higher, which names it as the norm to apply; the instruction was not found adapted to 6/23. Doubts, proved as controls: (1) 'ministarstva ili osnivača' may mean whoever pays, and the instruction may be meant only for aid from the canton's budget, though its čl. 4 st. 1 says so for the one-off aid alone. Nothing collides only if both hold; with one of the two the conflict stays; (2) the centre can honour both by asking the ministry as well, so the clash is only with the freedom the law gives. Texts: the law and the instruction with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md); proved in MH-3759.",
     "found_in": "MH-3305",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4424",
+      "theorem": "BihLaw.Findings.Bih4424.conflict"
+    }
   },
   {
     "id": "BIH-4425",
@@ -239787,22 +239795,26 @@
         "quote": "Vježbenički staž za djelatnike s visokom i višom stručnom spremom traje 12 mjeseci, a za djelatnike srednje stručne spreme 6 mjeseci."
       }
     ],
-    "explanation": "St. 2 supposes an exam passed before the year of st. 1 has run; st. 1 lets nobody sit it before. So the condition of st. 2 cannot be met. With čl. 185 st. 1 st. 1 also puts the exam of staff with secondary education, whose traineeship lasts six months, out of reach, unless the traineeship is extended (čl. 185 st. 2): they never complete a year of it. Doubts: (1) a commission might let a trainee sit the exam early although the trainee has no right to it; then st. 2 has a case; (2) 'roka iz stavka 1.' may have been meant for the traineeship of čl. 185 st. 1, and the exam in another field (čl. 189) is another exam. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "explanation": "St. 2 supposes an exam passed before the year of st. 1 has run; st. 1 gives nobody the right to sit it before. So the condition of st. 2 cannot be met. With čl. 185 st. 1 (six months for staff with secondary education since 6/23) st. 1 also puts the exam of that staff after the end of their traineeship. Readings, proved as controls: (1) taken: the exam is one sat with the right of st. 1. If an exam to which a commission admitted the trainee without that right counts too, st. 2 has a case; st. 2 itself supposes an early exam, but no provision lets a commission admit anyone early; (2) 'roka iz stavka 1. ovoga članka' may have been meant for the traineeship of čl. 185 st. 1. That made sense in 5/98 (exam after 12 of 20 months), but since 6/23 shortened the traineeship to 12 and 6 months the rule is dead on that reading too; (3) taken: čl. 188 st. 4 (right to the exam also for who did the traineeship elsewhere) only widens the place. If it gave a right without the year, a worker with secondary education could pass after six months and st. 2 would have a case. The exam in another field (čl. 189) is another exam. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md); proved in MH-3759.",
     "found_in": "MH-3305",
     "found_at": "2027-01-02",
     "defect": {
       "rule_norm": 1,
       "condition": "položi stručni ispit prije isteka roka iz stavka 1. ovoga članka",
       "why_unsatisfiable": "Under st. 1 the right to sit the exam before the ministry's commission arises only after a year of completed traineeship, and that year is the period st. 2 names, so no trainee can have passed the exam before it runs out."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4425",
+      "theorem": "BihLaw.Findings.Bih4425.defect"
     }
   },
   {
     "id": "BIH-4426",
-    "title": "Urgent placement or aid ordered by a centre for social care in Kanton 10 to avert danger to life: may be enforced without delay (Zakon o socijalnoj skrbi čl. 174 st. 1) vs review ex officio of every decision that grants a right, one-off aid aside, postpones enforcement (čl. 174a)",
+    "title": "Urgent home care or other aid ordered by a centre for social care in Kanton 10 to avert danger to life: may be enforced without delay (Zakon o socijalnoj skrbi čl. 174 st. 1) vs review ex officio of every decision that grants a right, one-off aid aside, postpones enforcement (čl. 174a)",
     "kind": "permission_conflict",
     "scope": "amendment",
     "status": "candidate",
-    "severity": "high",
+    "severity": "medium",
     "norms": [
       {
         "jurisdiction": "canton:10",
@@ -239832,9 +239844,13 @@
         "quote": "Rješenje doneseno u prvome stupnju, kojim je priznato pravo na temelju ovoga zakona, podliježe reviziji osim prava na jednokratnu pomoć."
       }
     ],
-    "explanation": "Addressee: the centre. Witness: at night the centre grants a neglected child emergency care outside the family by an oral decision and orders immediate enforcement. The decision grants a right of this law other than the one-off aid, so since 6/23 it is subject to review ex officio, and the review postpones enforcement; čl. 174a names no exception for urgent cases and no time within which the review must end. Main doubt, the priority rule: čl. 174 covers only extremely urgent cases and is special and earlier; čl. 174a is later. Compared whole, the conditions cross (čl. 174 also covers the one-off aid and measures that grant no right), so the later article would prevail and the pair would be settled; compared on decisions that grant a reviewed right, čl. 174 is the narrower rule, and special and later point opposite ways. No words decide. Second doubt: the review may postpone only once it has begun, when the file arrives after the time for appeal (st. 4), and the placement is long carried out by then. An appeal too postpones enforcement only where the law does not say otherwise (čl. 180 st. 3); čl. 174a has no such words. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "explanation": "Addressee: the centre. Witness: on a Friday evening the centre orally grants home care (čl. 58) to an old person who lives alone and after a fall can neither get up nor reach food or medicine, and orders it carried out at once. The decision grants a right of this law other than the one-off aid, so since 6/23 it is subject to review ex officio, and the review postpones enforcement; čl. 174a names no exception for urgent cases and no time within which the review must end, while čl. 180 st. 3 lets an appeal postpone only where the law does not say otherwise. An emergency placement is no witness: čl. 89 st. 1 and 2 let it come before any decision (the reason for medium severity). Main doubt, the priority rule; all four answers are proved. Compared whole, the conditions cross (čl. 174 also covers the one-off aid and measures that grant no right); as provisions of one act are not ordered by date, the conflict is genuine (the theorem). Compared on decisions under review alone, čl. 174 is the narrower rule and prevails, so the pair is settled. If 6/23 counted as a later act, čl. 174a would prevail in the first comparison and the conflict would be genuine in the second. No words decide, so the finding should stay a candidate also after a cross-check. Second doubt, proved as a control: the review may postpone only once it has begun, when the file arrives after the time for appeal (st. 4); then nothing collides at the time of an urgent measure. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md); proved in MH-3759.",
     "found_in": "MH-3305",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4426",
+      "theorem": "BihLaw.Findings.Bih4426.conflict"
+    }
   },
   {
     "id": "BIH-4427",

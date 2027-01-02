@@ -1,10 +1,10 @@
 {
   "id": "BIH-4426",
-  "title": "Urgent placement or aid ordered by a centre for social care in Kanton 10 to avert danger to life: may be enforced without delay (Zakon o socijalnoj skrbi čl. 174 st. 1) vs review ex officio of every decision that grants a right, one-off aid aside, postpones enforcement (čl. 174a)",
+  "title": "Urgent home care or other aid ordered by a centre for social care in Kanton 10 to avert danger to life: may be enforced without delay (Zakon o socijalnoj skrbi čl. 174 st. 1) vs review ex officio of every decision that grants a right, one-off aid aside, postpones enforcement (čl. 174a)",
   "kind": "permission_conflict",
   "scope": "amendment",
   "status": "candidate",
-  "severity": "high",
+  "severity": "medium",
   "norms": [
     {
       "jurisdiction": "canton:10",
@@ -34,7 +34,11 @@
       "quote": "Rješenje doneseno u prvome stupnju, kojim je priznato pravo na temelju ovoga zakona, podliježe reviziji osim prava na jednokratnu pomoć."
     }
   ],
-  "explanation": "Addressee: the centre. Witness: at night the centre grants a neglected child emergency care outside the family by an oral decision and orders immediate enforcement. The decision grants a right of this law other than the one-off aid, so since 6/23 it is subject to review ex officio, and the review postpones enforcement; čl. 174a names no exception for urgent cases and no time within which the review must end. Main doubt, the priority rule: čl. 174 covers only extremely urgent cases and is special and earlier; čl. 174a is later. Compared whole, the conditions cross (čl. 174 also covers the one-off aid and measures that grant no right), so the later article would prevail and the pair would be settled; compared on decisions that grant a reviewed right, čl. 174 is the narrower rule, and special and later point opposite ways. No words decide. Second doubt: the review may postpone only once it has begun, when the file arrives after the time for appeal (st. 4), and the placement is long carried out by then. An appeal too postpones enforcement only where the law does not say otherwise (čl. 180 st. 3); čl. 174a has no such words. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+  "explanation": "Addressee: the centre. Witness: on a Friday evening the centre orally grants home care (čl. 58) to an old person who lives alone and after a fall can neither get up nor reach food or medicine, and orders it carried out at once. The decision grants a right of this law other than the one-off aid, so since 6/23 it is subject to review ex officio, and the review postpones enforcement; čl. 174a names no exception for urgent cases and no time within which the review must end, while čl. 180 st. 3 lets an appeal postpone only where the law does not say otherwise. An emergency placement is no witness: čl. 89 st. 1 and 2 let it come before any decision (the reason for medium severity). Main doubt, the priority rule; all four answers are proved. Compared whole, the conditions cross (čl. 174 also covers the one-off aid and measures that grant no right); as provisions of one act are not ordered by date, the conflict is genuine (the theorem). Compared on decisions under review alone, čl. 174 is the narrower rule and prevails, so the pair is settled. If 6/23 counted as a later act, čl. 174a would prevail in the first comparison and the conflict would be genuine in the second. No words decide, so the finding should stay a candidate also after a cross-check. Second doubt, proved as a control: the review may postpone only once it has begun, when the file arrives after the time for appeal (st. 4); then nothing collides at the time of an urgent measure. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md); proved in MH-3759.",
   "found_in": "MH-3305",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4426",
+    "theorem": "BihLaw.Findings.Bih4426.conflict"
+  }
 }
