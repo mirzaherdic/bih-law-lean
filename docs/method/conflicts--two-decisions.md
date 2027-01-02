@@ -10,6 +10,9 @@ other reading as a control.
   other forbids the act until another body decides, the act is allowed and forbidden at once: a `permission_conflict` (who verifies a veterinary
   organisation, who clears an import: BIH-2867, BIH-2869, proved once). A sign that the decision is enough: the same article names the cases
   that need more ('osim odluke iz stava 1. … i koncesiju'). Encode those as exceptions of the permission.
+- **Two bodies that each give the finding a decision rests on** (the damage of a civilian victim of war, West Herzegovina Canton; MH-3789, BIH-4458, proved once): both findings can be obtained, so the laws collide only where the
+  findings differ. Put the established result into the conduct, and prove as a control that equal findings honour both. Where a law leaves it to a minister to name the body, whom he named on that day is a fact of the situation: date the
+  witness to a day whose text was read.
 - **Who prescribes a form**: first see whether the two laws mean one paper. Compare what it certifies and when it is needed, not its name ('pasoš za
   životinje': a health paper in one law, a part of the identification system in the other: BIH-2870, rejected). One paper with two
   prescribers is a conflict (BIH-1194).

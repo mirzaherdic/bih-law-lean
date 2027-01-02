@@ -3,7 +3,7 @@
   "title": "Beneficiary in custody on a charge of a war crime, with a family to maintain, West Herzegovina Canton: no cash benefits until the criminal proceedings end (Zakon o socijalnoj zaštiti čl. 165 st. 2) vs half of them is paid to the family (čl. 164 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,6 @@
   ],
   "explanation": "Who: the centre that pays the monthly benefits. Čl. 165 st. 2 covers every person under criminal proceedings for the offences of st. 1, in custody or free; čl. 164 st. 2 covers every beneficiary in custody, whatever the charge, who maintains a family. Witness: a beneficiary in custody on a war crimes charge with a dependent spouse. Neither provision refers to the other and neither case contains the other, so specialis does not order them; same law, same date. Main doubt: čl. 165 st. 2 could be read as stopping only what is paid to the accused and leaving the family's half untouched; 'O osobama' (for 'osobama') is less clear than the federal text. Same pattern as BIH-2596 (60/23 čl. 13 st. 4, 14 st. 2): certify alike.",
   "found_in": "MH-3310",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "No collision: one payment honours both articles (theorem BihLaw.Findings.Bih4465.not_genuine, proved in MH-3789), as in the federal twin BIH-2596. Čl. 165 st. 2 stops payment to the persons under criminal proceedings; čl. 164 st. 2 orders half paid to the members of the family the person maintains. Half to the family and nothing to the person meets both. This is an inference from the words, not a clause. For it: 'O osobama … ne isplaćuju se' is a slip for the recipient 'Osobama' (so 60/23 čl. 13 st. 4, 'Osobi … ne isplaćuju se'); čl. 165 st. 1 takes the rights from family members only when they themselves are convicted, so the article follows each person's own charge; čl. 164 st. 2 covers custody whatever the charge; and the FBiH veterans' law (33/04) čl. 37 st. 2 pays half to the family in custody precisely where the charge is for the crimes that exclude the right. That the family of an accused at liberty gets nothing is a difference, not a contradiction. The reading not taken, a stop of the benefits whoever receives them, is the control conflict_if_full_stop."
 }

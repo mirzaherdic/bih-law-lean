@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3789 · West Herzegovina Canton social protection law against FBiH 60/23: BIH-4457, 4458, 4461, 4462 proved once (4458 for a decision of 2024, before the rulebook's amendment 7/25), BIH-4465 rejected as BIH-2596.
 - 2027-01-02 · MH-3779 · Certify: BIH-4378 to 4381 (Srednjobosanski kanton: estate without heirs, foster placement of an owner, war invalid's rehabilitation, 'dobrovoljac') proved once; controls for every competing reading; 4378, 4379 and 4380 stay candidates
 - 2027-01-02 · MH-3773 · Certify, civilian victims of war in Srednjobosanski kanton against FBiH 60/23: BIH-4349, 4354, 4355, 4356, 4364 proved once, with the readings not taken as controls
 - 2027-01-02 · MH-3884 · Certify, Labour: BIH-2541, 2542, 2543, 2544 and 2606 (Council of Ministers' decisions on board allowances, the pay base and overtime against the state pay law) each proved once in Lean with controls for the readings not taken; none rejected; cross-check filed.

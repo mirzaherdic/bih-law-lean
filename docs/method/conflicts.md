@@ -304,7 +304,8 @@ Decided in MH-2640 on the RS Zakon o parničnom postupku:
 ## Nothing paid to the accused, half paid to the family
 
 'Osobi … ne isplaćuju se novčana primanja' while proceedings for a war crime last, against half of the benefits paid to the family during custody (FBiH law on civilian victims of war čl. 13 st. 4, 14 st. 2; MH-3068, BIH-2596, rejected): two recipients, so one
-payment honours both. An inference: prove the full stop, whoever receives, as a control. The same pair stands in BIH-2584, 4360 and 4465: read there whether the words name the recipient.
+payment honours both. An inference: prove the full stop, whoever receives, as a control. Decided alike for West Herzegovina Canton (MH-3789, BIH-4465). The same pair stands in
+BIH-2584 and 4360: read there whether the words name the recipient.
 
 ## Two waiting times, a residual word, and an implied limit
 
