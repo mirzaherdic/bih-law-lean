@@ -1,0 +1,126 @@
+[
+ {
+  "op": "replace",
+  "by": "7/12 čl. 1",
+  "article": "čl. 3",
+  "old": "prosvjete",
+  "new": "obrazovanja"
+ },
+ {
+  "op": "replace_article",
+  "by": "7/12 čl. 2",
+  "article": "čl. 9",
+  "expect": "Nakon početka rada pripravnika",
+  "paragraphs": [
+   "Ustanova je Ministarstvu obvezna dostaviti primjerak rješenja o imenovanju povjerenstva za stažiranje na tiskanici PO-1, ovjerenu presliku diplome pripravnika i plan i program stažiranja pripravnika, najkasnije 15 dana od dana početka obavljanja pripravničkog staža pripravnika."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "7/12 čl. 3",
+  "article": "čl. 16",
+  "old": "prosvjete",
+  "new": "obrazovanja"
+ },
+ {
+  "op": "replace",
+  "by": "7/12 čl. 4",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "prijavljuje pripravnik za",
+  "new": "prijavljuje pripravnika za"
+ },
+ {
+  "op": "replace",
+  "by": "7/12 čl. 4",
+  "article": "čl. 18",
+  "paragraph": 3,
+  "old": "- program stažiranja pripravnika,\n",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "7/12 čl. 5",
+  "article": "čl. 19",
+  "paragraph": 3,
+  "old": "Odluku",
+  "new": "Rješenje"
+ },
+ {
+  "op": "replace_article",
+  "by": "7/12 čl. 6",
+  "article": "čl. 21",
+  "expect": "Stručni ispit za odgojitelja obuhvaća: pisanu",
+  "paragraphs": [
+   "(1) Stručni ispit za odgojitelja obuhvaća: pismeni rad iz hrvatskog jezika, usmeni ispit iz zakonskih i podzakonskih propisa iz članka 10. stavak (1) točka 1. do 5. ovog zakona, pisanu pripremu za praktičan rad s djecom i praktičan rad s djecom.",
+   "(2) Stručni ispit za stručnog suradnika u predškolskoj ustanovi obuhvaća: pismeni rad iz hrvatskog jezika, pisani rad primjeren poslovima koje obavlja i usmeni ispit iz zakonskih i podzakonskih propisa iz članka 10. stavak (1) točka 1. do 5. ovog zakona.",
+   "(3) Stručni ispit polaže se u skladu s Poslovnikom o radu povjerenstva za stažiranje i ispitnog povjerenstva."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "7/12 čl. 7",
+  "article": "čl. 22",
+  "expect": "Pismeni dio ispita",
+  "paragraphs": [
+   "(1) Pismeni dio ispita iz hrvatskog jezika traje 45 minuta.",
+   "(2) Usmeni dio ispita iz zakonskih i podzakonskih propisa iz članka 10. stavak (1) točka 1. do 5. ovog zakona traje do 30 minuta.",
+   "(3) Pisanu pripremu za praktičan rad s djecom pripravnik izrađuje samostalno i dostavlja je članovima ispitnog povjerenstva neposredno prije početka praktičnog rada s djecom.",
+   "(4) Praktičan rad s djecom traje 45 minuta."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "7/12 čl. 8",
+  "after": "čl. 24",
+  "article": {
+   "article": "čl. 24a",
+   "paragraphs": [
+    "Odgajatelji i stručni suradnici koji imaju najmanje tri godine radnog staža u struci, a nisu položili stručni ispit, oslobađaju se od polaganja stručnog ispita, o čemu Ministar donosi rješenje."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "7/12 čl. 9",
+  "article": "čl. 25",
+  "old": "ustanovamau",
+  "new": "ustanovama"
+ },
+ {
+  "op": "replace_article",
+  "by": "11/12 čl. 1",
+  "article": "čl. 17",
+  "expect": "Stručni ispit polaže se",
+  "paragraphs": [
+   "Stručni ispit može se polagati tijekom cijele pedagoške godine."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "11/12 čl. 2",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "word": true,
+  "old": "zakona",
+  "new": "pravilnika"
+ },
+ {
+  "op": "replace",
+  "by": "11/12 čl. 2",
+  "article": "čl. 21",
+  "paragraph": 2,
+  "word": true,
+  "old": "zakona",
+  "new": "pravilnika"
+ },
+ {
+  "op": "replace",
+  "by": "11/12 čl. 3",
+  "article": "čl. 22",
+  "paragraph": 2,
+  "word": true,
+  "old": "zakona",
+  "new": "pravilnika"
+ }
+]

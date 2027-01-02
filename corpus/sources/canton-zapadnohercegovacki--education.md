@@ -171,12 +171,12 @@ cites it as 7/98, 26/22 names it without a number. Ingested by MH-3186, below. I
 | Stručno-pedagoški nadzor | 15/18, p. 959 | |
 | Školski odbori | 12/18, p. 878; am. 13/18, p. 900 | |
 | Registri osnovnih and srednjih škola; obvezni udžbenici | 12/18, pp. 879, 882; 885 | |
-| Stručna sprema, osnovna škola | 15/14, p. 1202 | secondary school: Ministry scan, number not established |
-| Stručni ispit u školama | 4/23 | earlier 11/21, 28/21, 1/22; preschools: am. 7/12, 11/12 |
-| Matura; predmetni i razredni ispiti | 2013 (index, items 10 and 9) | issue numbers to be read in the index |
-| Psihofizičko stanje djece prije upisa | 11/20, item 217, p. 332 | |
-| Daroviti učenici | 5/25, p. 303 | |
-| Učenici s teškoćama u razvoju | 2026 | Ministry, October 2026, scan |
+| Stručna sprema, osnovna škola | 15/14, p. 1202 | **ingested** (MH-3498, below); secondary school: 3/09, item 58 |
+| Stručni ispit u školama | 4/23 | earlier 11/21, 28/21, 1/22; preschools: 4/08, am. 7/12, 11/12; both **ingested** (MH-3498, below) |
+| Matura; predmetni i razredni ispiti | 17/13, items 265 and 264 | **ingested** (MH-3498, below) |
+| Psihofizičko stanje djece prije upisa | 11/20, item 217, p. 332 | not ingested; MH-3655 |
+| Daroviti učenici | 5/25, p. 303 | **ingested** (MH-3498, below) |
+| Učenici s teškoćama u razvoju | 21/26, item 750 | **ingested** (MH-3498, below) |
 | Tjedni poslovi u osnovnoj školi; tajnik | 4/20, items 130, 131 | |
 | Tjedni poslovi u srednjoj školi; tajnik | 23/20, items 393, 394 | the first amended in August 2026, scan |
 | Županijski stručni aktivi | 15/24, item 482, p. 610 | |
@@ -259,7 +259,7 @@ Recipe: `scripts/corpus/zzh_school_rulebooks.py`. Read on 2027-01-01.
 | Pravilnik o načinu praćenja i ocjenjivanja učenika u osnovnoj i srednjoj školi | 15/18 of 21. 8. 2018 (item 321, pp. 947–959); am. 24/26 of 23. 11. 2026 (item 849, pp. 2164–2166; in force 1. 12. 2026) | **Ingested**, 24/26 applied; 57 articles |
 | Pravilnik o stručno-pedagoškom nadzoru | 15/18 (item 322, pp. 959–962) | **Ingested**, as published; 22 articles |
 | Pravilnik o utvrđivanju uvjeta za izbor i imenovanje članova školskih odbora | 12/18 of 18. 6. 2018 (item 239, p. 878); am. 13/18 of 3. 7. 2018 (item 262, p. 900) | **Ingested**, 13/18 applied; 4 articles |
-| Staff qualifications, exams, gifted pupils, pupils with difficulties | see (MH-3012) | not read; MH-3498 |
+| Staff qualifications, exams, gifted pupils, pupils with difficulties | – | MH-3498, below |
 
 **Files** (SHA-256 in the recipe): issues 12/18, 13/18 and 15/18 from the guest archive, text layer. 24/26 is the Ministry's
 `https://mozkszzh.gov.ba/wp-content/uploads/2026/12/Pravilnik-Anamarija.pdf` (the file's own title is 'nn 24 26.pdf'): not a scan but gazette
@@ -310,3 +310,31 @@ PDFs of 4/20 (both rulebooks) and 25/25 repeat the gazette pages and were not us
   to December 2026. Only 12/26 amends one of these acts. Not seen: the issues of 2026, but for the pages the Ministry posts.
 - Fees for the adult-education procedures (1/18 čl. 20 st. (9), (11)) are to be set by a special act; no such act is in these lists.
 - The amendments 13/24 (a correction) and 17/24 of the school laws, cited by the acts of 2026, are not applied in the corpus: MH-3499.
+
+### ŽZH: rulebooks on exams, staff qualifications, gifted pupils and pupils with difficulties (MH-3498)
+
+Recipe: `scripts/corpus/zzh_school_exams.py` (titles, notes and SHA-256 in `zzh_school_exams_notes.py`). Read on 2027-01-02.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Pravilnik o polaganju predmetnih i razrednih ispita u osnovnoj školi | 17/13 of 16. 10. 2013, 506-508 (item 264) | **Ingested**, 23 articles |
+| Pravilnik o polaganju mature i završnog ispita | 17/13 of 16. 10. 2013, 508-510 (item 265) | **Ingested**, 24 articles |
+| Pravilnik o polaganju stručnog ispita učitelja i stručnih suradnika u osnovnoj školi te nastavnika, stručnih suradnika i suradnika u nastavi u srednjoj školi | 4/23 of 1. 2. 2023, 95-122 (item 72) | **Ingested**, 40 articles |
+| Pravilnik o polaganju stručnog ispita i pripravničkom stažu odgojitelja i stručnih suradnika u predškolskim ustanovama | 4/08 of 19. 3. 2008, 80 (item 99); 7/12 of 6. 4. 2012, 115-116; 11/12 of 27. 6. 2012, 234 (item 189) | **Ingested**, 29 articles |
+| Pravilnik o načinu obrazovanja, praćenja i poticanja darovitih učenika u Županiji Zapadnohercegovačkoj | 5/25 of 5. 3. 2025, 303-306 (item 293) | **Ingested**, 24 articles |
+| Pravilnik o osnovnoškolskom i srednjoškolskom odgoju i obrazovanju učenika s teškoćama u razvoju | 21/26 of 13. 10. 2026, 2030-2044 (item 750) | **Ingested**, 23 articles |
+| Pravilnik o stručnoj spremi i pedagoško-psihološkom obrazovanju učitelja i stručnih suradnika u osnovnoj školi | 15/14 of 1. 8. 2014, 1202-1209 (item 222) | **Ingested**, 14 articles |
+| Pravilnik o stručnoj spremi i pedagoško-psihološkom obrazovanju nastavnika i stručnih suradnika u srednjoj školi | 3/09 of 3. 3. 2009, 94-141 (item 58) | **Ingested**, 62 articles |
+
+**Files.** All issues but 21/26 come from the Assembly's guest archive, with a text layer; the letters of every ingested text were compared with it and agree.
+21/26 needs a subscription: the Ministry posts its pages (`https://mozkszzh.gov.ba/wp-content/uploads/2026/10/`, path in the recipe) traced to outlines, in
+three copies of the same act. The Ministry's 48-page file on qualifications in secondary schools names no issue; it holds pp. 94-141 of 3/09.
+
+**Amendment check.** No later act in the yearly indexes of 2008 to 2019 (MH-3012), nor in the full text of the issues 1/13 to 23/13 and 1/16 to 27/25. The
+Ministry's file list to December 2026 shows none. Issues of 2026 need a subscription.
+
+**Named in the indexes or found on the way, not ingested** (MH-3655):
+- Pravilnik o postupku utvrđivanja psihofizičkog stanja djece prije upisa u osnovnu školu, 11/20 (item 217, p. 332); 21/26 čl. 4 relies on this procedure.
+- Pravilnik o uvjetima i načinu polaganja popravnih ispita u osnovnim školama, 6/09 (yearly index, item 10).
+- Pravilnik o završavanju osnovnog školovanja odraslih polaganjem ispita, 18/09, p. 1268; Poslovnik o radu ispitnog povjerenstva (preschool staff), index of 2008.
+- Pravilnik o polaganju predmetnih i razrednih ispita u osnovnoj školi, 18/09, p. 1270: same subject as 17/13, which repeals only 6/98.

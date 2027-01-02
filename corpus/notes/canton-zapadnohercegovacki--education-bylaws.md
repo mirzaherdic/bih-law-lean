@@ -21,3 +21,20 @@ Acts: `canton-zapadnohercegovacki/pravilnik-o-tjednim-poslovima-ucitelja-i-struc
 - County expert groups (15/24): čl. 6 st. (1) against st. (3) (who dismisses the head), st. (4) cites st. (1) and (2), st. (5) cites st. (3).
 - Advisory council (25/25): čl. 11 speaks of the end of the members' term, but no article sets the term; compare law 2/25.
 - Practical teaching (12/26): čl. 14 st. (2) sets the pupil's pay by the average net wage of the FBiH; compare law 2/25. Mentors (15/26): čl. 9 st. (2) adds up to 30 hours; čl. 14 is headed by the final task but rules an oral exam, 50 points at most.
+
+## Rulebooks on exams, staff qualifications, gifted pupils and pupils with difficulties (MH-3498)
+
+Acts: `canton-zapadnohercegovacki/pravilnik-o-polaganju-predmetnih-i-razrednih-ispita-u-osnovnoj-skoli`, `canton-zapadnohercegovacki/pravilnik-o-polaganju-mature-i-zavrsnog-ispita`, `canton-zapadnohercegovacki/pravilnik-o-polaganju-strucnog-ispita-u-osnovnoj-i-srednjoj-skoli`, `canton-zapadnohercegovacki/pravilnik-o-polaganju-strucnog-ispita-i-pripravnickom-stazu-u-predskolskim-ustanovama`, `canton-zapadnohercegovacki/pravilnik-o-nacinu-obrazovanja-pracenja-i-poticanja-darovitih-ucenika`, `canton-zapadnohercegovacki/pravilnik-o-odgoju-i-obrazovanju-ucenika-s-teskocama-u-razvoju`, `canton-zapadnohercegovacki/pravilnik-o-strucnoj-spremi-ucitelja-i-strucnih-suradnika-u-osnovnoj-skoli`, `canton-zapadnohercegovacki/pravilnik-o-strucnoj-spremi-nastavnika-i-strucnih-suradnika-u-srednjoj-skoli`.
+
+- Repeated numbers: the matura rulebook (17/13) prints čl. 17, 18 and 19 twice; the second ones are on marks, supervision and pending procedures. Cite them as `čl. 17@2`.
+- Matura (17/13) against the later law 20/17 čl. 73: the exemption (čl. 14 b) asks pupils of three-year schools also for excellent marks in practical teaching, the law st. (4) only for
+  excellent success throughout; the law st. (5) lets the exam begin 21 days after teaching ends.
+- Primary school exams (17/13): čl. 2 asks only for a justified reason; law 20/17 čl. 70 st. (1) for an absence of more than 20 % or a missing mark.
+- Professional exam (4/23): compare čl. 14 (time to take it, end of employment) with čl. 81 and 90 of the laws of 20/17, and čl. 4 st. (1) (a trainee is a person employed for a fixed term).
+- Preschool professional exam (4/08, 7/12, 11/12): paragraphs by position; compare with the preschool law čl. 26 st. 4 (one year to pass). čl. 21 and 22 cite 'članka 10. stavak (1) točka 1. do 5.'.
+- Qualifications, primary school (15/14): čl. 6 st. (1) asks for the seventh degree or 300 ECTS 'ako zakonom nije drugačije propisano'; law 20/17 čl. 76 st. (2) accepts the sixth degree for
+  class teachers. čl. 9 st. (4) gives five academic years, law čl. 105 st. (2) three, for staff with 180 or 240 ECTS.
+- Qualifications, secondary school (3/09): made before the Bologna degrees, so it lists none of them; compare law 20/17 čl. 85. Items are long lists; norms are in čl. 4, 6, 8 … (practical teaching) and čl. 55 to 59.
+- Gifted pupils (5/25): čl. 9 st. (2) tests pupils of classes 1 to 3, st. (3) has classes 4 to 9 take class exams; čl. 10 st. (1) lets a class teacher ask, st. (3) needs the parent's consent.
+- Pupils with difficulties (21/26): time limits in čl. 10, 12 and 17; čl. 12 st. (4) runs to the end of the school year in which the pupil turns 21, law 20/17 čl. 53 st. (1) 'do 21. godine života';
+  čl. 17 st. (10) to (13): 15 days, 45 days before the school year, 8 days, 30 days.
