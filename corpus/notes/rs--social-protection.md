@@ -25,6 +25,31 @@ Leads seen while reading, not searched and not findings (the search is MH-3254):
 - Čl. 11 st. 2 names the adoptive parent, čl. 36 st. 2 the foster parent instead.
 - Čl. 60 keeps the old bylaws until those of čl. 59 are issued; čl. 59a's rulebook is not named.
 
+## Support for parents of four or more children, and the child protection rulebooks (MH-3253)
+
+Acts: `rs/zakon-o-podrsci-nezaposlenom-roditelju-cetvoro-i-vise-djece-u-republici-srpskoj` (132/22, 1/26; 63 norms) and the rulebooks under the child protection law on increased care up to three years (70/18, 19 norms), increased care of a child
+with developmental difficulties (70/18, 21), records (74/18, 34) and special care by a parent carer (14/20, 17). Norms written by `scripts/corpus/rs_child_support_norms.py`. Every paragraph and item has a norm.
+
+- **Support law čl. 7 st. 1** has two items 7 (1/26 added one and left the old one), so the list has no `tač.` form: ten norms on the paragraph, `#cl-7-1` to `#cl-7-1.10`, in the printed order. `.8` is the new item 7 (Republika Srpska or Brčko District), `.10` the old one (Republika Srpska only).
+- **Čl. 6 st. 1 and 3** are cumulative: one norm each, every item a condition. Čl. 6 st. 1 tač. 3 is quoted as 1/26 left it ('u Republici Srpskoj ili Brčko Distriktu BiH u Republici Srpskoj').
+- **The centres in the rulebooks.** The records rulebook calls the centre the first-instance body. The law gives first-instance decisions to the organisational units of the Fund since 107/19 (čl. 38), the centres acting until the Fund's organisation is aligned (čl. 59a st. 3); each
+  such norm says so in a condition. Whether that alignment took place is not in `corpus/`. Rulebook 14/20 already keeps the centre and the first-instance authority apart (čl. 5 st. 2).
+- **Forms** (Prilog) have no norms: their fields repeat the articles. The notes on them that an article meets are in `conditions` (70/18 čl. 7).
+- **The actor is often not named** ('dostavlja se', 'vodi se'): a condition says so. Do not rest a conflict on that addressee alone.
+
+Leads seen while reading, not searched and not findings (the search is MH-3254):
+
+- Support law čl. 4 st. 2 and 6 st. 2 give the right to an employed single parent; čl. 11 tač. 4 ends the right on entering into employment, with no exception.
+- Čl. 7 st. 1 asks for a school certificate under both items 7; the old one cannot be met by a child at school in the Brčko District, whom čl. 6 st. 1 tač. 3 and the new item 7 admit.
+- Čl. 7 st. 1 tač. 1 has the applicant attach what st. 4 has the Ministry obtain ex officio.
+- Čl. 6 st. 3 sets for a guardian no age of the children and no bar for a conviction; čl. 11 tač. 1 and 10 end the right on those grounds.
+- Čl. 9 recognises the payment for the whole month of the request 'odnosno' from the day the procedure starts.
+- Rulebooks 70/18: the finding of the Commission for Assessment of Needs is attached 'if the assessment was made' for a child up to three, without that reserve for a child with developmental difficulties; the law has the doctor or institution take it into account with no reserve (čl. 31 st. 2, 33 st. 2).
+- Rulebook on a child with developmental difficulties: čl. 4 st. 3 tač. 7 (court decision extending parental right) is missing from the request form in Prilog 1; čl. 2 st. 2 gives the finding to an authorised specialist, čl. 6 st. 1 to the institution.
+- Both rulebooks 70/18, čl. 5 st. 1, cite čl. 3 st. 2 for the documents of čl. 4; the second cites čl. 5 for the finding of čl. 6 (čl. 7).
+- Records rulebook: čl. 4 has no compensation for a parent carer (law čl. 10 tač. 9, added later); Prilog 1 leaves out the identification number of foreign nationals that čl. 5 st. 2 lists. Čl. 2 and 5 record ethnicity and religion: compare with the state data protection law.
+- Rulebook 14/20 čl. 4 st. 1 lets a family member file only where 'the child and the parent' live with them; the law's čl. 36b gives the right to a family member where the parents are dead or do not live with the child.
+
 ## Zakon o socijalnoj zaštiti (MH-3056)
 
 Act: `rs/zakon-o-socijalnoj-zastiti` (37/12 to 59/26); 578 norms on the whole act (26 of them from MH-2526, for BIH-3597). Čl. 30 is deleted. Every paragraph and item has a norm; six long lists

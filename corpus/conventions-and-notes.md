@@ -253,6 +253,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Yearly instruction on amounts (MH-3296, Kanton Sarajevo 20/26) | `conventions/social-protection.md` |
 | The RS law on social protection (MH-3056, 37/12) | `conventions/social-protection.md` |
 | Child protection laws (MH-3252, the RS law 114/17) | `conventions/social-protection.md` |
+| Support for parents of four or more children and the child protection rulebooks (MH-3253, RS 132/22, 70/18, 74/18, 14/20) | `conventions/social-protection.md` |
 | Early retirement of veterans and holders of war honours (MH-1655, 41/13 and 70/05) | `conventions/social-protection.md` |
 | Law on one institution (MH-1954, the FBiH law on the Institute for medical assessment 70/07) | `conventions/social-protection.md` |
 | Brčko laws on civilian war victims and veterans (MH-3261, 24/22, 13/26 and 26/04) | `conventions/social-protection.md` |

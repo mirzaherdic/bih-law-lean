@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3253 · Norms of the RS law on support for the unemployed parent of four or more children (63) and of four child protection rulebooks (91) extracted; every paragraph and item read; search is MH-3254
 - 2027-01-02 · MH-3206 · Ingested 21 bylaws of Zeničko-dobojski kanton on adult, higher and preschool education (norms: MH-3718 to MH-3722).
 - 2027-01-02 · MH-3244 · Extracted the norms of the FBiH law on voluntary pension funds (104/16): 874 norms on all 129 articles, every paragraph and item linked; conventions, notes and leads for the candidate search (MH-3249)
 - 2027-01-02 · MH-3065 · Searched the amendments of fourteen FBiH and Kanton Sarajevo acts on social protection, families, disability and veterans for defects they caused. One new candidate, BIH-4284 (certify: MH-3704): the care allowance of a demobilised veteran is not income when the subsistence allowance is granted, but can end it. The rest is recorded, settled or a wrong number (documentation/leads/mh-3065-amendment-regression.md). The forward lint now takes these acts.
