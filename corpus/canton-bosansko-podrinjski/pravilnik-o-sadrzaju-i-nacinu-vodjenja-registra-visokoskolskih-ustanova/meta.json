@@ -1,0 +1,24 @@
+{
+ "title": "Правилник о садржају и начину вођења регистра високошколских установа на подручју Босанско-подрињског кантона Горажде",
+ "jurisdiction": "canton-bosansko-podrinjski",
+ "rank": "bylaw",
+ "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 12/26",
+ "source_urls": [
+  "https://bpkg.gov.ba/media/images/2011/07/novine-12-26.pdf"
+ ],
+ "fetched_at": "2027-01-01T23:35:29Z",
+ "consolidated": false,
+ "articles": 13,
+ "published": {
+  "issue": "12/26",
+  "date": "2026-10-28",
+  "source": "the issue's masthead ('Година XXIX– Брoj 12, 28. октобар/листопад 2026.')"
+ },
+ "notes": [
+  "As the Ministarstvo za obrazovanje, mlade, nauku, kulturu i sport published it in 12/26 (item 1211, Broj: 10-34-3893/26 of 22. 10. 2026; in force on adoption, čl. 13). In Cyrillic. It ends the rulebook 11/24 (čl. 13).",
+  "Not ingested: the forms of the register (PDF pages 274–280); the forms are pictures without a text layer.",
+  "Source: the whole issues of Službene novine Bosansko-podrinjskog kantona Goražde that the Government of the canton posts on bpkg.gov.ba ('Službene novine BPK Goražde', https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/, one PDF per issue). The recipe scripts/corpus/bpk_education_bylaws.py checks each file's SHA-256.",
+  "Text as extracted: the issue's text layer; masthead, running lines, the enacting clause above the title and the signature are left out; line-end hyphens decided word by word; misprints kept. Letters of the other script that look the same (a Cyrillic 'ј' in a Latin word) are read in the script of the word. All letters and digits of the act as published were compared with the page lines before any joining: none is missing or added. Unnumbered lines under a numbered paragraph stay in it.",
+  "Amendment check (2027-01-01): the gazette's issues of 2015 to 16/26 on bpkg.gov.ba (the last one posted) were searched, in Latin and Cyrillic, for rulebooks and corrections on adult education, the fifth degree and higher education: 52 issues whole, the others by their contents pages. 4/16 and 7/16 are mostly scans without a text layer and could not be searched."
+ ]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00636",
+  "category": "broken_internal_ref",
+  "act": "canton-bosansko-podrinjski/pravilnik-o-postupku-licenciranja-studijskih-programa",
+  "article": "čl. 10",
+  "quote": "става (13) овог члана",
+  "target": "čl. 10 st. 13",
+  "target_act": "canton-bosansko-podrinjski/pravilnik-o-postupku-licenciranja-studijskih-programa",
+  "target_article": "čl. 10",
+  "target_paragraph": 13,
+  "evidence": "canton-bosansko-podrinjski/pravilnik-o-postupku-licenciranja-studijskih-programa čl. 10 has 12 paragraph(s) (numbered 1 to 12).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiPravilnikOPostupkuLicenciranjaStudij.lint_00636",
+  "found_in": "MH-3208"
+ },
+ {
+  "id": "LINT-00637",
+  "category": "broken_internal_ref",
+  "act": "canton-bosansko-podrinjski/pravilnik-o-postupku-licenciranja-studijskih-programa",
+  "article": "čl. 22",
+  "quote": "чланом 1. став (2) овог Правилника",
+  "target": "čl. 1 st. 2",
+  "target_act": "canton-bosansko-podrinjski/pravilnik-o-postupku-licenciranja-studijskih-programa",
+  "target_article": "čl. 1",
+  "target_paragraph": 2,
+  "evidence": "canton-bosansko-podrinjski/pravilnik-o-postupku-licenciranja-studijskih-programa čl. 1 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiPravilnikOPostupkuLicenciranjaStudij.lint_00637",
+  "found_in": "MH-3208"
+ }
+]

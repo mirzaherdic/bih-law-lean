@@ -253,6 +253,14 @@ def squeeze(text: str) -> str:
     return re.sub(r"[\s|\-\u00ad„“”\"‘’,]", "", text)
 
 
+LATIN_LOOK_ALIKE = str.maketrans("аоејсрхуАОЕЈСРХУКМНТВ", "aoejcpxyAOEJCPXYKMHTB")
+
+
+def latin_words(line: str) -> str:
+    """Reads the Cyrillic letters that look like Latin ones as Latin, in a text printed in Latin ('osposobl\u0458avanje')."""
+    return line.translate(LATIN_LOOK_ALIKE)
+
+
 def text_lines(raw: bytes, act: dict) -> list:
     """The act's lines from 'start' to its signature: text (str) and table rows (tuple of one str), hyphens at line ends
     decided."""
@@ -270,7 +278,10 @@ def text_lines(raw: bytes, act: dict) -> list:
         if line and not bpk.MASTHEAD.match(line):
             items.append(line)
     items = [line.translate(SYMBOLS) for line in items]
-    if any(bpk.CYRILLIC.search(line) for line in items):
+    if act.get("latin"):             # a Latin text that types Cyrillic ј and the like inside its words (MH-3208)
+        items = [latin_words(line) for line in items]
+        hyphens = [(latin_words(a), latin_words(b)) for a, b in hyphens]
+    elif any(bpk.CYRILLIC.search(line) for line in items):
         items = [bpk.look_alikes(line)[0] for line in items]
         hyphens = [(bpk.look_alikes(a)[0], bpk.look_alikes(b)[0]) for a, b in hyphens]
     for old, new in act.get("breaks", ()):       # a line break the layout step missed (checked)

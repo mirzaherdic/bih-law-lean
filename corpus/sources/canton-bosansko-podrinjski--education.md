@@ -50,6 +50,41 @@ Source: `https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf` (SHA-256 as in `I
   This does not show two letters of the same width taken for each other (č and ć); rare words were read again.
 - **Unreadable**: one mark in the unit column (Geografija, Štampani materijal, row 15). Misprints kept: the act's `meta.json` notes.
 
+## BPK Goražde: rulebooks on adult education, the fifth degree and higher education (MH-3208)
+
+Tier 2, Education. Recipe: `scripts/corpus/bpk_education_bylaws.py` with `bpk_education_bylaws_acts.py` (URLs, dates and SHA-256 of the
+issues in `ISSUES`; items, pages and notes per act); edit lists `scripts/corpus/amendments/canton-bosansko-podrinjski-pravilnik-o-….json`.
+All are the cantonal Ministry's. Searched on 2027-01-01.
+
+| Act | Gazette (item) | Ended by it |
+|---|---|---|
+| Employers for practical work, check and register | 1/16 (101) | – |
+| Training of adults for urgent needs of the labour market | 1/16 (102) | – |
+| Approval of programmes of adult education | 1/20 (81) | 1/16, 4/18 |
+| Register of organisers of adult education | 1/20 (82) | 1/16, 4/18 |
+| Standards for programmes of adult education | 1/20 (84) | 4/18, before it 1/16 |
+| Andragogic documentation and records | 4/24 (528) | 11/23 (961), before it 1/20 (86), 1/16 |
+| Public documents in adult education | 3/21 (272), 4/24 (527) | 1/16 |
+| Primary education of adults | 5/26 (542), 8/26 (779) | none named |
+| Fifth degree | 11/19 (478), 3/21 (274) | none named |
+| Accreditation of higher education institutions and programmes | 12/26 (1208) | 5/25, before it 4/20, 1/24 |
+| Registers of students and of diplomas | 12/26 (1209) | 9/22 |
+| Public documents of higher education institutions | 12/26 (1210) | 9/22 |
+| Register of higher education institutions | 12/26 (1211) | 11/24 |
+| Commission of matičari | 12/26 (1212) | none named |
+| Licensing of institutions; of study programmes | 12/26 (1213; 1214) | none named |
+
+- **Two acts missing from the MH-3011 list**: 4/24 replaced the documentation rulebook (1/20 is not in force) and amended the one on public
+  documents. The rulebooks of 1/20, 11/23 and earlier that the table names as ended are not ingested.
+- **Completeness.** Issues of 2015 to 16/26 on bpkg.gov.ba: 51 read whole, 103 by their contents pages (4/16 and 7/16 are mostly scans and
+  could not be searched). No act ending the two rulebooks of 1/16 was found.
+- **Not ingested.** The forms, pictures without a text layer: 1/20 (PDF pages 89–94), 3/21 (130–138), 4/24 (260–307), 12/26 (231–251,
+  256–269, 274–280, 294); the forms of the fifth degree rulebook are not printed in 11/19. Curricula: project management (1/20, 83),
+  andragogic training (11/19, 480 and 481), primary education of adults (introduced by 5/26, 541; text only on the Pedagoški zavod's site).
+- **Check.** All letters and digits of each act as published agree with the page lines before any joining; each act was read whole.
+
+Norms: MH-3577 (organisers, programmes, primary education), MH-3578 (records, public documents, fifth degree), MH-3579 (higher education).
+
 ## Education laws and bylaws not yet in the corpus (MH-3011)
 
 Searched on 2026-12-29. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses; the acts below are **not in the corpus** and may not be cited until ingested.
@@ -69,5 +104,4 @@ Main bylaws in the latest state found:
 
 - **Staff**: assessment and titles 15/11, 4/15, 2/17, 10/23, 6/25; professional exam 10/16; workers' discipline in secondary schools 8/24; directors 2/17; supervision 2/17, 3/24; engaging teachers 2/14; code of ethics 10/16.
 - **Pupils**: assessment, primary 10/16, secondary 5/21, 2/25; matura and final exam 5/21, 7/25; admission to secondary schools 6/25; part-time pupils 10/23, 10/25; discrimination 6/22; documentation, primary and secondary 8/24, 12/24, 7/25, 8/25, 11/25, 8/26.
-- **Adult education**: 1/16 (four), 4/18, 1/20, 3/21, 5/26, 8/26. **Fifth degree**: 11/19, 3/21.
-- **Higher education**: accreditation, licensing of institutions and of programmes, public documents, register, matičari 12/26 (accreditation before: 5/25); standards: MH-3010 (above).
+- **Adult education, fifth degree, higher education**: ingested in MH-3208 (above); higher education standards in MH-3010.

@@ -48979,7 +48979,7 @@ Who: the Central Bank. Witness: it buys six-month treasury bills of the governme
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **7** · broken internal reference: **246** · impossible date: **1** · reference to a deleted provision: **52** · repeated word: **86**
+Total: broken reference to another act: **7** · broken internal reference: **248** · impossible date: **1** · reference to a deleted provision: **52** · repeated word: **86**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -49177,6 +49177,13 @@ broken internal reference: 2
 repeated word: 1
 
 - LINT-00504 (probable, repeated word) čl. 10: “za za”. 'za za' in čl. 10 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiPedagoskiStandardiINormativiZaSrednj.lint_00504`
+
+### corpus/canton-bosansko-podrinjski/pravilnik-o-postupku-licenciranja-studijskih-programa
+
+broken internal reference: 2
+
+- LINT-00636 (certain, broken internal reference) čl. 10: “става (13) овог члана” → čl. 10 st. 13. canton-bosansko-podrinjski/pravilnik-o-postupku-licenciranja-studijskih-programa čl. 10 has 12 paragraph(s) (numbered 1 to 12). Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiPravilnikOPostupkuLicenciranjaStudij.lint_00636`
+- LINT-00637 (certain, broken internal reference) čl. 22: “чланом 1. став (2) овог Правилника” → čl. 1 st. 2. canton-bosansko-podrinjski/pravilnik-o-postupku-licenciranja-studijskih-programa čl. 1 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiPravilnikOPostupkuLicenciranjaStudij.lint_00637`
 
 ### corpus/canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu
 

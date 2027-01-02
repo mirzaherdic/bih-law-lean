@@ -1,0 +1,26 @@
+{
+ "title": "Pravilnik o osnovnom obrazovanju odraslih",
+ "jurisdiction": "canton-bosansko-podrinjski",
+ "rank": "bylaw",
+ "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 5/26, 8/26",
+ "source_urls": [
+  "https://bpkg.gov.ba/media/images/2011/07/novine-5-26.pdf",
+  "https://bpkg.gov.ba/media/images/2026/07/novine-8-26.pdf"
+ ],
+ "fetched_at": "2027-01-01T23:35:58Z",
+ "consolidated": false,
+ "articles": 41,
+ "published": {
+  "issue": "5/26",
+  "date": "2026-05-19",
+  "source": "the issue's masthead ('Godina XXIX Broj 5, 19. maj/svibanj 2026.')"
+ },
+ "notes": [
+  "Not an official consolidated text: none was found. The act as the Ministarstvo za obrazovanje, mlade, nauku, kulturu i sport published it in 5/26 (item 542, Broj: 10-34-1906/26 of 8. 5. 2026; in force on adoption, čl. 41) with the rulebook on its amendment 8/26 (item 779, Broj: 10-34-1906-2/26 of 10. 6. 2026) applied (scripts/corpus/amendments/canton-bosansko-podrinjski-pravilnik-o-osnovnom-obrazovanju-odraslih.json): čl. 7 st. (5). The inserted text was checked against the gazette. In Latin (Croatian).",
+  "Kept as printed: čl. 24 st. (1) begins without its first word ('(1) ispitu se vodi zapisnik').",
+  "Not ingested: the curriculum for the primary education of adults; the decision introducing it (5/26, item 541) gives only the address of the Pedagoški zavod's site.",
+  "Source: the whole issues of Službene novine Bosansko-podrinjskog kantona Goražde that the Government of the canton posts on bpkg.gov.ba ('Službene novine BPK Goražde', https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/, one PDF per issue). The recipe scripts/corpus/bpk_education_bylaws.py checks each file's SHA-256.",
+  "Text as extracted: the issue's text layer; masthead, running lines, the enacting clause above the title and the signature are left out; line-end hyphens decided word by word; misprints kept. Letters of the other script that look the same (a Cyrillic 'ј' in a Latin word) are read in the script of the word. All letters and digits of the act as published were compared with the page lines before any joining: none is missing or added. Unnumbered lines under a numbered paragraph stay in it.",
+  "Amendment check (2027-01-01): the gazette's issues of 2015 to 16/26 on bpkg.gov.ba (the last one posted) were searched, in Latin and Cyrillic, for rulebooks and corrections on adult education, the fifth degree and higher education: 52 issues whole, the others by their contents pages. 4/16 and 7/16 are mostly scans without a text layer and could not be searched."
+ ]
+}
