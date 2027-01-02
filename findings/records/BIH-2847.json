@@ -3,7 +3,7 @@
   "title": "Who lays down the conditions for zoos (state Zakon o zaštiti i dobrobiti životinja): the Veterinary Office (čl. 25 st. 4), or the ministry on its proposal (čl. 40 tač. f)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: the conditions a zoo must meet for keeping its animals are to be prescribed. Keeping animals is what a zoo does, so the conditions for its work (čl. 25 st. 4, the Office) and for keeping animals in it (čl. 40 tač. f, the ministry) are the same matter given to two bodies, and čl. 42 st. 1 tač. l fines breach of čl. 25. Doubt: founding and work on the one side and keeping on the other can be told apart, and then both can act; the act does not separate them.",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2847",
+    "theorem": "BihLaw.Findings.Bih2847.not_genuine"
+  },
+  "rejected_reason": "No genuine conflict on either reading, proved in Lean (MH-2011): BihLaw.Findings.Bih2847.not_genuine. (1) Two subjects: the founding and work of the zoo as an institution (čl. 25) and the keeping of its animals (čl. 24, čl. 40 tač. f); both bodies can act (no_collision_apart). (2) One subject, the keeping being part of the work of a zoo: the ministry's rule on keeping is strictly narrower than the Office's on everything about zoos, in the same act, and prevails (settled). Both are inferences, not clauses. Control: compared whole with the pet shops it also names, čl. 40 tač. f crosses with čl. 25 st. 4 and the conflict would be genuine (conflict_if_compared_whole); not taken, since zoos and pet shops are different facilities, regulated apart (čl. 9 st. 7, čl. 40 tač. m), and are compared one by one."
 }

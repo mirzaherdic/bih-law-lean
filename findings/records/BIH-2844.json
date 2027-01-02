@@ -1,6 +1,6 @@
 {
   "id": "BIH-2844",
-  "title": "Ritual slaughter in a slaughterhouse without stunning (state Zakon o zaštiti i dobrobiti životinja): allowed (čl. 16 st. 1), forbidden without exception (čl. 17 st. 1 tač. d, st. 5)",
+  "title": "Ritual slaughter in a slaughterhouse without stunning (state Zakon o zaštiti i dobrobiti životinja): allowed (čl. 16 st. 1) vs every animal in a slaughterhouse must be stunned before slaughter (čl. 17 st. 1 tač. d)",
   "kind": "permission_conflict",
   "scope": "intra_act",
   "status": "candidate",
@@ -20,21 +20,25 @@
       "rank": "law",
       "act": "Zakon o zaštiti i dobrobiti životinja",
       "gazette": "Službeni glasnik BiH 25/09, 9/18",
-      "article": "čl. 17 st. 5",
+      "article": "čl. 17 st. 1 tač. d",
       "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
-      "quote": "Životinja se ne može zaklati ako nije izvršen veterinarski pregled prije klanja i ako nije omamljena na propisan i stručan način."
+      "quote": "životinje moraju biti omamljene odgovarajućim postupcima neposredno prije klanja, kojim se moraju dovesti u stanje neosjetljivosti i u tom stanju usmrtiti"
     },
     {
       "jurisdiction": "state",
       "rank": "law",
       "act": "Zakon o zaštiti i dobrobiti životinja",
       "gazette": "Službeni glasnik BiH 25/09, 9/18",
-      "article": "čl. 17 st. 1 tač. d",
+      "article": "čl. 17 st. 5",
       "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
-      "quote": "životinje moraju biti omamljene odgovarajućim postupcima neposredno prije klanja, kojim se moraju dovesti u stanje neosjetljivosti i u tom stanju usmrtiti"
+      "quote": "Životinja se ne može zaklati ako nije izvršen veterinarski pregled prije klanja i ako nije omamljena na propisan i stručan način."
     }
   ],
-  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a sheep is slaughtered in a slaughterhouse by a prescribed religious rite, without stunning. Čl. 16 st. 1 takes that procedure out of the duty to stun and čl. 16 st. 4 has its conditions prescribed; čl. 17 st. 1 tač. d ('U klaonici') requires stunning of every animal and st. 5 says that an animal that was not stunned may not be slaughtered. A legal person is fined for breach of either article (čl. 42 st. 1 tač. i). Priority: one act, one date. Čl. 16 is special as to the rite, čl. 17 as to the place, so speciality points both ways. Doubts: (1) the exception of čl. 16 may be read into čl. 17, whose st. 5 speaks of stunning 'na propisan i stručan način', that is where stunning is prescribed; the act does not say so; (2) 'ako nije … i ako nije' in st. 5 can be read as banning slaughter only when both the examination and the stunning are missing; čl. 17 st. 1 tač. d stands without that doubt.",
+  "explanation": "Who: a slaughterhouse and the religious community for which it slaughters. Situation: a sheep, examined by the veterinarian, is slaughtered in a slaughterhouse by a prescribed religious rite, without stunning. Čl. 16 st. 1 excepts that procedure from stunning, and st. 4 has its detailed conditions prescribed; čl. 17 st. 1 tač. d ('U klaonici') has every animal stunned and names no exception. Breach of either article is fined (čl. 42 st. 1 tač. i), and the inspector forbids the slaughter of animals that were not stunned (čl. 38 tač. f). Proved once in MH-2011 (BihLaw.Findings.Bih2844.conflict). Priority: one act, one date, no clause. The conditions cross: the rite outside a slaughterhouse, an ordinary slaughter inside one. Čl. 17 st. 5, also cited in the first version of this finding, is no ground for it: it names no place, so the exception of čl. 16 st. 1 is narrower and prevails (settled_st5); and if 'ako nije … i ako nije' asks for both defects, an examined animal is not reached (no_collision_st5_if_both). Doubts, both open on the words: (1) the exception may belong to the duty to stun wherever the chapter repeats it, and then nothing collides (no_conflict_if_exception_extends). For this: the two articles stand in one chapter, st. 5 speaks of stunning 'na propisan … način', and the veterinary law (34/02 čl. 28) allows slaughter outside registered facilities only in exceptional cases, so the rite would have little room if it were barred from slaughterhouses. Against: čl. 17 refers to no exception. (2) Compared whole, rule and exception together, čl. 16 st. 1 is the general rule and tač. d the special one for slaughterhouses, which would prevail (settled_if_article16_whole). Because no words decide, the finding should stay a candidate also if a cross-check proves the conflict. The bylaw on ritual slaughter (čl. 16 st. 4) is not in the corpus. Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2844",
+    "theorem": "BihLaw.Findings.Bih2844.conflict"
+  }
 }

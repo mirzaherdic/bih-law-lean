@@ -3445,6 +3445,10 @@ import BihLaw.Findings.Bih2839
 import BihLaw.Findings.Bih2840
 import BihLaw.Findings.Bih2841
 import BihLaw.Findings.Bih2843
+import BihLaw.Findings.Bih2844
+import BihLaw.Findings.Bih2845
+import BihLaw.Findings.Bih2846
+import BihLaw.Findings.Bih2847
 import BihLaw.Findings.Bih2879
 import BihLaw.Findings.Bih2879CrossCheck
 import BihLaw.Findings.Bih2880

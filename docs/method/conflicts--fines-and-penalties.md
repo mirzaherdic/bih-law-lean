@@ -158,6 +158,8 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
 - **A fight with brass knuckles, under the item on fights and the item on 'naročito drsko ponašanje', whose definition names it** (ŽP, ŽZH, BPK, HNK, Kanton 10; MH-2847, BIH-2894, 2895, 2912, 2961, 2966, proved once): one misdemeanour, since the definition
   has the means used 'u vršenju prekršaja'. Its limb on means of special danger is a class and crosses with fights. If every public fight is insolent, the item on fights is the narrower; if the example 'bokser u tuči' is taken alone, the item on insolence is. No words
   decide. Prove all three; the finding stays a `candidate`, also after a cross-check. ŽP's definition of a fight 'uz pomoć pogodnih predmeta' and the higher range for insolence in Kanton 10 are signs, no clause.
+- **A fine on 'imalac' beside one on 'pravno lice' in the state animal welfare law** (čl. 41, 42; MH-2011, BIH-2845, proved once): the definition puts legal persons under both. Whether čl. 41 still means individuals, no words decide: prove both; the finding stays a
+  `candidate`, also after a cross-check.
 - Čl. 19 lets a fine go below the minimum in mitigating circumstances: use a witness without them, or one above a ceiling.
 - **Fines of state acts** (state Zakon o prekršajima, 41/07 to 65/20; MH-1466): the same tests. Čl. 21 has the rule of čl. 24 and binds the courts of both
   entities and Brčko (čl. 8 st. 2). All state fines come from laws of BiH or decisions of the Council of Ministers (čl. 4), so two state laws are 'two laws of

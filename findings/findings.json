@@ -153880,7 +153880,7 @@
   },
   {
     "id": "BIH-2844",
-    "title": "Ritual slaughter in a slaughterhouse without stunning (state Zakon o zaštiti i dobrobiti životinja): allowed (čl. 16 st. 1), forbidden without exception (čl. 17 st. 1 tač. d, st. 5)",
+    "title": "Ritual slaughter in a slaughterhouse without stunning (state Zakon o zaštiti i dobrobiti životinja): allowed (čl. 16 st. 1) vs every animal in a slaughterhouse must be stunned before slaughter (čl. 17 st. 1 tač. d)",
     "kind": "permission_conflict",
     "scope": "intra_act",
     "status": "candidate",
@@ -153900,23 +153900,27 @@
         "rank": "law",
         "act": "Zakon o zaštiti i dobrobiti životinja",
         "gazette": "Službeni glasnik BiH 25/09, 9/18",
-        "article": "čl. 17 st. 5",
+        "article": "čl. 17 st. 1 tač. d",
         "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
-        "quote": "Životinja se ne može zaklati ako nije izvršen veterinarski pregled prije klanja i ako nije omamljena na propisan i stručan način."
+        "quote": "životinje moraju biti omamljene odgovarajućim postupcima neposredno prije klanja, kojim se moraju dovesti u stanje neosjetljivosti i u tom stanju usmrtiti"
       },
       {
         "jurisdiction": "state",
         "rank": "law",
         "act": "Zakon o zaštiti i dobrobiti životinja",
         "gazette": "Službeni glasnik BiH 25/09, 9/18",
-        "article": "čl. 17 st. 1 tač. d",
+        "article": "čl. 17 st. 5",
         "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
-        "quote": "životinje moraju biti omamljene odgovarajućim postupcima neposredno prije klanja, kojim se moraju dovesti u stanje neosjetljivosti i u tom stanju usmrtiti"
+        "quote": "Životinja se ne može zaklati ako nije izvršen veterinarski pregled prije klanja i ako nije omamljena na propisan i stručan način."
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a sheep is slaughtered in a slaughterhouse by a prescribed religious rite, without stunning. Čl. 16 st. 1 takes that procedure out of the duty to stun and čl. 16 st. 4 has its conditions prescribed; čl. 17 st. 1 tač. d ('U klaonici') requires stunning of every animal and st. 5 says that an animal that was not stunned may not be slaughtered. A legal person is fined for breach of either article (čl. 42 st. 1 tač. i). Priority: one act, one date. Čl. 16 is special as to the rite, čl. 17 as to the place, so speciality points both ways. Doubts: (1) the exception of čl. 16 may be read into čl. 17, whose st. 5 speaks of stunning 'na propisan i stručan način', that is where stunning is prescribed; the act does not say so; (2) 'ako nije … i ako nije' in st. 5 can be read as banning slaughter only when both the examination and the stunning are missing; čl. 17 st. 1 tač. d stands without that doubt.",
+    "explanation": "Who: a slaughterhouse and the religious community for which it slaughters. Situation: a sheep, examined by the veterinarian, is slaughtered in a slaughterhouse by a prescribed religious rite, without stunning. Čl. 16 st. 1 excepts that procedure from stunning, and st. 4 has its detailed conditions prescribed; čl. 17 st. 1 tač. d ('U klaonici') has every animal stunned and names no exception. Breach of either article is fined (čl. 42 st. 1 tač. i), and the inspector forbids the slaughter of animals that were not stunned (čl. 38 tač. f). Proved once in MH-2011 (BihLaw.Findings.Bih2844.conflict). Priority: one act, one date, no clause. The conditions cross: the rite outside a slaughterhouse, an ordinary slaughter inside one. Čl. 17 st. 5, also cited in the first version of this finding, is no ground for it: it names no place, so the exception of čl. 16 st. 1 is narrower and prevails (settled_st5); and if 'ako nije … i ako nije' asks for both defects, an examined animal is not reached (no_collision_st5_if_both). Doubts, both open on the words: (1) the exception may belong to the duty to stun wherever the chapter repeats it, and then nothing collides (no_conflict_if_exception_extends). For this: the two articles stand in one chapter, st. 5 speaks of stunning 'na propisan … način', and the veterinary law (34/02 čl. 28) allows slaughter outside registered facilities only in exceptional cases, so the rite would have little room if it were barred from slaughterhouses. Against: čl. 17 refers to no exception. (2) Compared whole, rule and exception together, čl. 16 st. 1 is the general rule and tač. d the special one for slaughterhouses, which would prevail (settled_if_article16_whole). Because no words decide, the finding should stay a candidate also if a cross-check proves the conflict. The bylaw on ritual slaughter (čl. 16 st. 4) is not in the corpus. Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2844",
+      "theorem": "BihLaw.Findings.Bih2844.conflict"
+    }
   },
   {
     "id": "BIH-2845",
@@ -153954,16 +153958,20 @@
         "quote": "imalac ili vlasnik životinje je fizičko ili pravno lice koje je vlasnik životinje"
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a company that owns dogs stages dog fights with them (čl. 4 tač. f). It is an 'imalac životinje' by čl. 2 st. 1 tač. e and a legal person, so both articles fit. A fine of 50.000 KM is allowed by čl. 42 and barred by čl. 41; 100 KM the other way round. The ranges meet from 200 to 10.000 KM. The same double fine is laid down for čl. 3 (tač. a of both articles) and čl. 7 (čl. 41 tač. n, čl. 42 st. 1 tač. s). Priority: neither article sends to the other. Doubt: čl. 42 may be read as the special rule for legal persons (its heading is 'Prekršaj pravnih i fizičkih lica'), which leaves čl. 41 to individuals; against that stands the definition, which names legal persons, and the points that both articles share. BIH-2399 is about the lowest amounts against the Zakon o prekršajima, a different question.",
+    "explanation": "Who: a legal person that keeps animals, and the court or authorised body that fines it. Situation: a company stages fights with dogs it owns (čl. 4 tač. f). It is an 'imalac životinje' by čl. 2 tač. e, which names legal persons, and a legal person, so both articles fit. A fine of 50.000 KM is allowed by čl. 42 and barred by čl. 41; 100 KM the other way round. The ranges meet from 200 to 10.000 KM. Proved once in MH-2011 (BihLaw.Findings.Bih2845.conflict), in the shape of BIH-0096: čl. 42 as the permission to impose any amount in its range, čl. 41 as the duty to stay within its own. The same double fine is laid down for čl. 3 (tač. a of both) and čl. 7 (čl. 41 tač. n, čl. 42 st. 1 tač. s). One misdemeanour: both points punish the breach of the same article by the same act of the same person, so čl. 21 of the state Zakon o prekršajima has nothing to join; if there were two, nothing would collide (no_collision_if_two). Priority: one act, no clause. The conditions cross: an individual who keeps an animal; a legal person that keeps none. Doubts, open on the words: (1) čl. 41 may mean individuals only, or give way to čl. 42 for legal persons, and then nothing collides (no_conflict_if_individuals_only, no_conflict_if_42_excepts). For this: čl. 42 fines legal persons by name, and the range of čl. 41 is the one that čl. 19 st. 2 and 3 of the Zakon o prekršajima allow for a natural person (30 to 10.000 KM). Against: the definition names legal persons, and only čl. 41 fines breaches of the duties of čl. 5 and 24, which farms and zoos owe. (2) Lex specialis turns on the group compared: among keepers alone čl. 42 is narrower (settled_among_keepers), among legal persons alone čl. 41 is (settled_among_legal_persons). Because no words decide, the finding should stay a candidate also if a cross-check proves the conflict. BIH-2399 is about the lowest amounts against the Zakon o prekršajima, a different question. BIH-2765 (two ranges in the FBiH hunting law) is still unproved; it turns on whom each point addresses, which is not in doubt here in the same way, since the definition answers it. Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2845",
+      "theorem": "BihLaw.Findings.Bih2845.conflict"
+    }
   },
   {
     "id": "BIH-2846",
     "title": "Who lays down the conditions for transport of animals (state Zakon o zaštiti i dobrobiti životinja): the Veterinary Office (čl. 18 st. 5), or the ministry on its proposal (čl. 40 tač. e)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -153987,14 +153995,19 @@
     ],
     "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: the rules on loading and unloading animals for transport are to be adopted. By čl. 18 st. 5 the Office adopts them, by čl. 40 tač. e the ministry does, the Office only proposing. Loading and unloading are part of transport in this act (čl. 18 st. 3, čl. 19 st. 1 tač. a). A carrier cannot tell whose act binds. The same split runs through čl. 5 st. 2 (Office: keeping of animals) and čl. 40 tač. a (ministry: farm animals). Doubt: the two powers can be read as different matters (loading and examination; manner of transport), and then both bodies can act; the act draws no such line. Compare BIH-2769 and BIH-2773.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2846",
+      "theorem": "BihLaw.Findings.Bih2846.not_genuine"
+    },
+    "rejected_reason": "No genuine conflict on either reading, proved in Lean (MH-2011): BihLaw.Findings.Bih2846.not_genuine. (1) Two subjects: the law names loading, transfer and unloading beside the carriage (čl. 18 st. 3, čl. 19 st. 1 tač. a), so the ministry decides on the carriage and the Office prescribes the steps around it; both can act (no_collision_carriage_only). (2) One subject, 'transport' covering every step: čl. 18 st. 5 takes only some of them, is strictly narrower in the same act and prevails, and the carriage is left to the ministry (settled). Both are inferences, not clauses. Control: if transport covered loading but not the examination and čl. 18 st. 5 were compared as one whole, the conflict would be genuine (conflict_if_compared_whole); not taken, since each step can be regulated alone and they are compared one by one."
   },
   {
     "id": "BIH-2847",
     "title": "Who lays down the conditions for zoos (state Zakon o zaštiti i dobrobiti životinja): the Veterinary Office (čl. 25 st. 4), or the ministry on its proposal (čl. 40 tač. f)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -154018,7 +154031,12 @@
     ],
     "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: the conditions a zoo must meet for keeping its animals are to be prescribed. Keeping animals is what a zoo does, so the conditions for its work (čl. 25 st. 4, the Office) and for keeping animals in it (čl. 40 tač. f, the ministry) are the same matter given to two bodies, and čl. 42 st. 1 tač. l fines breach of čl. 25. Doubt: founding and work on the one side and keeping on the other can be told apart, and then both can act; the act does not separate them.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2847",
+      "theorem": "BihLaw.Findings.Bih2847.not_genuine"
+    },
+    "rejected_reason": "No genuine conflict on either reading, proved in Lean (MH-2011): BihLaw.Findings.Bih2847.not_genuine. (1) Two subjects: the founding and work of the zoo as an institution (čl. 25) and the keeping of its animals (čl. 24, čl. 40 tač. f); both bodies can act (no_collision_apart). (2) One subject, the keeping being part of the work of a zoo: the ministry's rule on keeping is strictly narrower than the Office's on everything about zoos, in the same act, and prevails (settled). Both are inferences, not clauses. Control: compared whole with the pet shops it also names, čl. 40 tač. f crosses with čl. 25 st. 4 and the conflict would be genuine (conflict_if_compared_whole); not taken, since zoos and pet shops are different facilities, regulated apart (čl. 9 st. 7, čl. 40 tač. m), and are compared one by one."
   },
   {
     "id": "BIH-2848",
