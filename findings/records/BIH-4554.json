@@ -3,7 +3,7 @@
   "title": "Pupil of Kanton Sarajevo back from an international exchange whose foreign curriculum differs considerably: exams are ordered when the certificate is recognised (Pravilnik 10/25 čl. 9 st. 1) vs no duty to sit exams in the differences (Zakon 27/24 čl. 9 st. 4)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,12 +25,17 @@
       "quote": "nemaju obavezu pohađanja posebnog programa iz stava (2) ovog člana, niti imaju obavezu polaganja razlike predmeta."
     }
   ],
-  "explanation": "Found in MH-3483; formalized and proved in MH-3828 (BihLaw.Findings.Bih4554.conflict : GenuineConflict; law_prevails). Addressees: the Ministry, which decides on recognition, and the pupil. Witness: a pupil of a gymnasium in Sarajevo spends the third grade in the United States on an international exchange programme, has the certificate of its completion and asks for recognition of the grade; the curriculum differs considerably. The rulebook makes the decision order class or subject exams; the law says such a pupil has no duty to sit the differences, and the rulebook has no exception. Doubts: (1) are the rulebook's exams the 'razlika predmeta' of the law? Taken as yes: both answer a difference of curricula, čl. 9 of the rulebook is headed 'Polaganje dopunskih ispita', and the law itself speaks of 'dopunske ispite kao razliku predmeta' (čl. 71 st. 7). An inference; if they are other exams, nothing collides (apart_if_other_exams). (2) Does an exchange pupil need recognition at all? The law does not say so. The theorem covers only a pupil whose certificate is in that procedure (apart_without_recognition); st. 4 stands in the article on recognition and waives what may follow from it (st. 2), and the rulebook covers every foreign certificate of a single grade (čl. 1 to 3). Priority: a rulebook against the law it executes (čl. 9 st. 3); the law is to be applied, which does not settle the pair. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation": "Found in MH-3483; formalized and proved in MH-3828 (BihLaw.Findings.Bih4554.conflict : GenuineConflict; law_prevails). Addressees: the Ministry, which decides on recognition, and the pupil. Witness: a pupil of a gymnasium in Sarajevo spends the third grade in the United States on an international exchange programme, has the certificate of its completion and asks for recognition of the grade; the curriculum differs considerably. The rulebook makes the decision order class or subject exams; the law says such a pupil has no duty to sit the differences, and the rulebook has no exception. Doubts: (1) are the rulebook's exams the 'razlika predmeta' of the law? Taken as yes: both answer a difference of curricula, čl. 9 of the rulebook is headed 'Polaganje dopunskih ispita', and the law itself speaks of 'dopunske ispite kao razliku predmeta' (čl. 71 st. 7). An inference; if they are other exams, nothing collides (apart_if_other_exams). (2) Does an exchange pupil need recognition at all? The law does not say so. The theorem covers only a pupil whose certificate is in that procedure (apart_without_recognition); st. 4 stands in the article on recognition and waives what may follow from it (st. 2), and the rulebook covers every foreign certificate of a single grade (čl. 1 to 3). Priority: a rulebook against the law it executes (čl. 9 st. 3); the law is to be applied, which does not settle the pair. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md. Cross-checked blind in MH-3976 (BihLaw.Findings.Bih4554CrossCheck.conflict : GenuineConflict, law_prevails, built and committed before the first module and this explanation were opened). Both prove the same conflict on the same conditions: a foreign certificate in the recognition procedure, curricula found to differ considerably, a pupil of a school in the Canton, schooling abroad under an international exchange programme and a document on its completion; the witnesses are the same. Both take the rulebook's exams for the 'razlika predmeta' of the law on the words of čl. 71 st. 7, the second also on čl. 67 st. 4 ('položi razliku predmeta u odnosu na nastavni plan i program'), and both prove that nothing collides otherwise. Differences, none of which changes the result: (a) the first also encodes the waiver of the special programme (law čl. 9 st. 2), which the rulebook does not order; (b) rulebook čl. 10 (former SFRJ until 6. 4. 1992) is part of a field in the first and an exception in the second; (c) doubt (2): the second finds a further ground in čl. 9 st. 1, which asks for recognition of whoever acquired part of the education abroad and enrols on that certificate; st. 4 lifts the programme and the exams only, not the recognition; (d) that the curricula differ considerably is in both what the Ministry has found, no open term. The pupil may still sit an exam by choice (rulebook čl. 6 st. 6).",
   "explanation_bs": "Zakon učenike s međunarodne razmjene oslobađa polaganja razlike predmeta, a pravilnik nalaže ispite svima kojima se program znatno razlikuje.",
   "found_in": "MH-3483",
   "found_at": "2027-01-02",
   "lean": {
     "module": "BihLaw.Findings.Bih4554",
-    "theorem": "BihLaw.Findings.Bih4554.conflict"
+    "theorem": "BihLaw.Findings.Bih4554.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih4554CrossCheck",
+      "theorem": "BihLaw.Findings.Bih4554CrossCheck.conflict",
+      "issue": "MH-3976"
+    }
   }
 }
