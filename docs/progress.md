@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3956 · Cross-check: BIH-4427 (late claim for unemployment benefit, Kanton 10) and BIH-4431 (exactly five years at work) certified; BIH-4428 (jobless company owner) proved twice, stays a candidate: whom federal čl. 3 st. 2 means is open
 - 2027-01-02 · MH-3954 · Cross-check certifies BIH-4398 (Tuzla lists of veterans' rights with health data) and BIH-4399 (Tuzla bar after a conviction without limit of time)
 - 2027-01-02 · MH-3885 · Labour: BIH-2539, 2540, 2605 and 2607 (institutions of BiH: severance, travel, overtime) proved once; BIH-2526 rejected, no genuine conflict on either reading; cross-check filed.
 - 2027-01-02 · MH-3941 · Cross-check of BIH-2701: proved a second time (one physician of the Institute against a commission of two specialists); stays a candidate, because no clause says whether the composition of čl. 47 st. 1 binds the engaged Institute.

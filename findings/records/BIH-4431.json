@@ -3,7 +3,7 @@
   "title": "Unemployment benefit in Kanton 10 after exactly five years at work: three months 'od osam mjeseci do 5 godina' vs six months 'od 5 do 10 godina' (K10 law on employment mediation čl. 29 st. 1 points 1 and 2); the points also share 10, 15, 25 and 30 years",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "2. šest mjeseci-ako je provela na radu od 5 do 10 godina"
     }
   ],
-  "explanation": "Found in MH-3306. Search: schedule k10-zpu-29 (BihLaw.Discovery.K10Zpu29), collisions at 5, 10, 15, 25 and 30 years, no gap from one year. Witness: a person with exactly five completed years of insurance (čl. 27 st. 3) when the employment ends. Read with both ends included, the list gives three and six months; the points are alternatives of one list and no clause decides. The inclusive reading is supported by the last point, 'više 35 godina': exactly 35 years have a point only if 'od 30 do 35' includes 35. Doubt: 'do 5' may mean below five where the next point begins with the same number, which removes every collision. Same shape as BIH-0804 and BIH-1308. The federal law has the same list (čl. 30 st. 2); its collision was read, not recorded here. Formalized in MH-3761 (BihLaw.Findings.Bih4431.conflict, GenuineConflict), on the readings of BIH-0804: a point fixes the whole duration, both ends included. The module counts whole months, so the first point (from eight months) is included; it proves that the two points meet at five years only, the same collision at 10, 15, 25 and 30 years (other_shared_ends), and that nothing collides if 'do 5 godina' means below five (apart_if_exclusive). 'Ako je to za nju povoljnije' stands only in st. 3, on the rest of an interrupted benefit, and does not choose between the points.",
+  "explanation": "Found in MH-3306. Search: schedule k10-zpu-29 (BihLaw.Discovery.K10Zpu29), collisions at 5, 10, 15, 25 and 30 years, no gap from one year. Witness: a person with exactly five completed years of insurance (čl. 27 st. 3) when the employment ends. Read with both ends included, the list gives three and six months; the points are alternatives of one list and no clause decides. The inclusive reading is supported by the last point, 'više 35 godina': exactly 35 years have a point only if 'od 30 do 35' includes 35. Doubt: 'do 5' may mean below five where the next point begins with the same number, which removes every collision. Same shape as BIH-0804 and BIH-1308. The federal law has the same list (čl. 30 st. 2); its collision was read, not recorded here. Formalized in MH-3761 (BihLaw.Findings.Bih4431.conflict, GenuineConflict), on the readings of BIH-0804: a point fixes the whole duration, both ends included. The module counts whole months, so the first point (from eight months) is included; it proves that the two points meet at five years only, the same collision at 10, 15, 25 and 30 years (other_shared_ends), and that nothing collides if 'do 5 godina' means below five (apart_if_exclusive). 'Ako je to za nju povoljnije' stands only in st. 3, on the rest of an interrupted benefit, and does not choose between the points. Cross-checked in MH-3956 (BihLaw.Findings.Bih4431CrossCheck.conflict, GenuineConflict), written before the first module was opened. Both read both ends of a class as included and take the same conditions (the right to the benefit, the time at work), with the same witness, exactly five years. Differences without effect: the first counts whole months, the second months and days, so that five years and a day are in the second point only. Both prove that the two points meet at five years alone, the same at 10, 15, 25 and 30 years (the second as genuine conflicts), and that nothing collides if 'do 5 godina' means below five. Both reject that reading because 'više 35 godina' would leave exactly 35 years in no point; the second adds that 'od' is included too, for čl. 27 st. 1 gives the right from 'najmanje osam mjeseci' and the first point starts 'od osam mjeseci'. No condition of either module removes the conflict.",
   "found_in": "MH-3306",
   "found_at": "2027-01-02",
   "lean": {
     "module": "BihLaw.Findings.Bih4431",
-    "theorem": "BihLaw.Findings.Bih4431.conflict"
+    "theorem": "BihLaw.Findings.Bih4431.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih4431CrossCheck",
+      "theorem": "BihLaw.Findings.Bih4431CrossCheck.conflict",
+      "issue": "MH-3956"
+    }
   }
 }
