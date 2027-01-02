@@ -35,7 +35,8 @@ Priority (`docs/method/conflicts.md`, "A collective agreement against a law").
 * ZPS čl. 108: 'Zakon o radu Federacije, ostali zakoni, drug propisi i kolektivni ugovori … primjenjuju se na policijskog službenika ukoliko nije drugačije
   određeno ovim Zakonom.' It names the law's rule as the one to apply and leaves the lower rule in the text as one that collides. Read as an exception that takes the
   case out of the agreement, nothing collides (`not_genuine_if_excluded`).
-* KU čl. 3 st. 2 (the most favourable right) stands in the lower act and settles nothing against a law.
+* KU čl. 3 st. 2 (the most favourable right) stands in the lower act. It settles nothing against a law that gives less; here the law gives more, and the agreement itself gives way
+  (`not_genuine`, added in MH-2274).
 -/
 
 namespace BihLaw.Findings.Bih2447
@@ -109,5 +110,16 @@ def agreementExcluded : Norm Week Nat :=
 
 theorem not_genuine_if_excluded : ¬ GenuineConflict agreementExcluded law :=
   fun ⟨_, h⟩ => not_genuine_of_defeated (Or.inl ⟨_, List.mem_singleton.2 rfl, trivial⟩) h
+
+/-- Added in MH-2274, after the cross-check. KU čl. 3 st. 2: 'Ako je neko pravo iz radnog odnosa različito uređeno drugim propisima … za uposlenike se primjenjuje najpovoljnije
+pravo.' The agreement itself gives way where the law asks for a shorter presence. -/
+def agreementMostFavourable : Norm Week Nat :=
+  { agreement with exceptions := [{ source := kuSource "čl. 3 st. 2", holds := fun w => fortyHours < fortyHours + w.breakMinutes }] }
+
+/-- With a break the law is always the more favourable, and without one the two weeks are the same: no conflict. The finding is rejected on this. -/
+theorem not_genuine : ¬ GenuineConflict agreementMostFavourable law := by
+  intro ⟨w, ⟨⟨_, he⟩, _, hc⟩, _⟩
+  have h : ¬ fortyHours < fortyHours + w.breakMinutes := he _ (List.mem_singleton.2 rfl)
+  exact hc fortyHours ⟨by show fortyHours = fortyHours + w.breakMinutes; omega, rfl⟩
 
 end BihLaw.Findings.Bih2447

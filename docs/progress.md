@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2274 · Cross-check: BIH-2445, 2448, 2451 and 2452 certified; BIH-2447 rejected (the BPK police agreement's most favourable clause gives way where the law gives more)
 - 2027-01-02 · MH-2277 · Certify, who rules on the fee for the use of building land before U-64/17: BIH-2438 (Posavina, permit service) and BIH-2439 (Goražde, Ministry; witness a building on two municipalities) proved once against čl. 73 st. 4 of 67/05; 'prethodno pitanje' for the permit only, two rulings side by side, one body for both jobs and the reference to the federal law proved as controls; cross-check filed
 - 2027-01-02 · MH-2198 · Certify: rules of procedure of the High Judicial and Prosecutorial Council: BIH-3188, 3189 (points at shared limits), 3190 (who suspends for incapacity), 3193 (proof of lost capacity) proved once; BIH-3191 rejected (the decision is published without personal data, so the warning is not made public); cross-check filed; docs/method/conflicts--judicial-council.md split off.
 - 2027-01-02 · MH-2015 · Certify: FBiH veterinary, fishing and medicines laws vs the state laws 25/09 and 34/02: BIH-2863 (foreign fish in an artificial lake), BIH-2873 (emergency slaughter in a case the Council of Ministers has not named) and BIH-2878 (control of veterinary medicines) proved once; BIH-2859 (removal of strays) and BIH-2877 (fines for cruelty: two misdemeanours) rejected with theorems; rulebook 103/12 recorded as a source, its ingest refused while the domain is paused

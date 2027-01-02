@@ -56,6 +56,7 @@ Decided in MH-1070 on the Kanton Sarajevo police agreement (BIH-1543 to 1546):
 - **A clause of the law** that agreements apply 'ukoliko nije drugačije određeno ovim zakonom' names the norm to apply. For an agreement made for the
   very persons that law governs it is read like čl. 113 (`conflicts--fines-and-penalties.md`): the lower rule stays a finding. Prove the other reading (an exception) as a control.
 - **Where the law's figure is a minimum**, or the law gives more than the agreement, nothing collides.
+  Where the law gives more, an agreement with a clause for the most favourable right itself gives way: write the clause as an `Exception` (BPK police agreement čl. 3 st. 2; BIH-2443 and, in MH-2274, BIH-2447, rejected).
 - **Free time in an agreement where the law raises the pay for overtime** (ŽZH police agreement čl. 35 st. (4) against the police law čl. 90; MH-1885, BIH-2524, proved once): prove as controls the officer's choice, both given together, free
   time allowed by the law, and the most favourable clause. Free time is not plainly less than pay, so that clause points to neither for certain.
 - **An extension agreed too late** (FBiH Zakon o radu čl. 140 st. 3, 4; MH-2775, BIH-3249, proved twice): whether it holds as a new agreement with the old text decides the result. For that: Zakon o obligacionim odnosima čl. 106 (conversion);
