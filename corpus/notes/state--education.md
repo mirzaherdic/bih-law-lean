@@ -57,7 +57,8 @@ Acts: `state/konvencija-o-priznavanju-kvalifikacija-koje-se-odnose-na-visoko-obr
   complete file (III.5); reasons and advice on a refusal; an appeal also when no decision is taken (III.5); refugees without documents (VII; Global čl. 7). Global čl. 6 st. 1 only permits the recognition of partial studies, Lisbon čl. V.1 orders it.
 - **No ground for a finding by itself**: 'u razumnom roku' names no number of days, and foreign qualifications here are those issued in another party.
 - **Wording**: where the print departs from the English text the norm follows the print and names the difference (Lisbon čl. III.1 st. 2, III.3 st. 3, IV.8, XI.3 st. 1, and the missing st. 4 of XI.3; Global čl. 1, 4 st. 1, 5 st. 1, 7, 8 st. 2, 10 st. 2, 15 st. 3).
-- **Next**: the candidate search, MH-3473.
+- **Searched**: MH-3473 (`documentation/leads/mh-3473-recognition-conventions.md`): which norms speak to the authority, the candidates BIH-4506 to 4514, the laws that give way to treaties (Unsko-sanski kanton čl. 1, RS Agency law čl. 51 st. 2).
+- **Next**: MH-3818 for the laws of Tuzlanski, Posavski and Bosansko-podrinjski kanton, once they have norms.
 
 ## Minimum standards in higher education (MH-3173)
 

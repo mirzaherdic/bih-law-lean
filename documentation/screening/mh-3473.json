@@ -1,0 +1,359 @@
+{
+ "issue": "MH-3473",
+ "kind": "sweep",
+ "title": "The Lisbon and the Global Convention on recognition of qualifications against the recognition laws of five cantons and the recognition rules of RS, Brčko and the state framework law",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "state/konvencija-o-priznavanju-kvalifikacija-koje-se-odnose-na-visoko-obrazovanje-u-evropskoj-regiji",
+   "fingerprint": "d7275201fe09c38a5efbdca09499b10be3245e79bb1ae196aa3c50202ac66a96",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/globalna-konvencija-o-priznavanju-visokoskolskih-kvalifikacija",
+   "fingerprint": "8c389f6441f6a366ee68547bbc90e269731167f8f2c6cb86d87aad9dcaef83c3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija",
+   "fingerprint": "c09af58e7050ade30b56969e3bf5720b10bdc5f867414d11e16d5c98c1faa3ed",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-priznavanju-inostranih-obrazovnih-isprava",
+   "fingerprint": "22ffe661a0cca04bab480380310c44782a795d8532cbdf68851cc748c3aa589f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava",
+   "fingerprint": "a64f602c0ae3d07887b25dadf2983c7f98096af609c9b3261b2c1a635e06e367",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija",
+   "fingerprint": "95a610cf20eeb656a027cdeafa13b416e64e81c902a8f6ad6118d4eb353854a6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava",
+   "fingerprint": "532b0553c29d2e1f1ccc31353730b4ecc76e8e388849e45a5392a7e5c9cfdb86",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-visokom-obrazovanju",
+   "fingerprint": "e79be180a66d14f1246759877c76e98ae6ea4039f78eb1bfa3c6a7fae81390f7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-agenciji-za-visoko-obrazovanje-republike-srpske",
+   "fingerprint": "33a9da5018f12808751cd4f0626c49940af2b036771ad5921363885983f0050f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/pravilnik-o-postupku-priznavanja-strane-visokoskolske-kvalifikacije",
+   "fingerprint": "d880d8f5fd79d18b6bad2aa7a0e23c7676e9e7f13cfd5297049ac8af5c5ec6c5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine",
+   "fingerprint": "86dcf122fd2a564e281f321cfdf2d1df58ffda774c2edf4e50d04d74f0d17a80",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+   "fingerprint": "b68d0415ca6ec6261f21df757b8a1da2f33533d613260d90e411b336199904b7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Lisbon Convention čl. I–XI.9 (all)",
+     "Global Convention čl. 1–25 (all)",
+     "recognition laws of USK, SBK, HNK, ZZH, K10 (all articles)",
+     "RS Zakon o visokom obrazovanju čl. 8, 27, 70, 109–111, 146",
+     "RS Agency law čl. 1–7, 51–60; rulebook 56/25 čl. 1–15",
+     "Brčko Zakon o visokom obrazovanju čl. 1, 2, 10, 14, 105, 106, 158",
+     "state framework law čl. 1–8, 44–46, 53–55"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3473-recognition-conventions.md"
+    ],
+    "note": "The treaties read against each other and against the domestic rules on recognition. USK and the RS Agency acts give way to treaties by an express clause. Dropped pairs with reasons in the leads file. Not compared: the laws of TK, ZP and BPK (MH-3818), the cantonal higher education laws.",
+    "findings": [
+     "BIH-4506",
+     "BIH-4507",
+     "BIH-4508",
+     "BIH-4509",
+     "BIH-4510",
+     "BIH-4511",
+     "BIH-4512",
+     "BIH-4513",
+     "BIH-4514"
+    ],
+    "related": [
+     "BIH-0331"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "RS Agency law čl. 1–61",
+     "RS recognition rulebook 56/25 čl. 1–15"
+    ],
+    "issue": "MH-3464",
+    "note": "The search of these acts within their own legal order; here they were only compared with the two conventions.",
+    "acts": [
+     "rs/zakon-o-agenciji-za-visoko-obrazovanje-republike-srpske",
+     "rs/pravilnik-o-postupku-priznavanja-strane-visokoskolske-kvalifikacije"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Lisbon Convention čl. I–XI.9 (all)",
+     "Global Convention čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3473-recognition-conventions.md"
+    ],
+    "note": "No list of cases with an outcome each: principles, duties of the states and final clauses. The domestic laws were searched with this technique in their own issues (MH-857, 860, 866, 883, 3021 and the higher education searches); the entry covers the treaties only.",
+    "acts": [
+     "state/konvencija-o-priznavanju-kvalifikacija-koje-se-odnose-na-visoko-obrazovanje-u-evropskoj-regiji",
+     "state/globalna-konvencija-o-priznavanju-visokoskolskih-kvalifikacija"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Lisbon Convention čl. I–XI.9 (all)",
+     "Global Convention čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3473-recognition-conventions.md"
+    ],
+    "note": "The numbers are periods of notice, majorities and quorums of the treaty bodies, one rule each; none sorts cases by one measure. The domestic laws were searched with this technique in their own issues (MH-857, 860, 866, 883, 3021 and the higher education searches); the entry covers the treaties only.",
+    "acts": [
+     "state/konvencija-o-priznavanju-kvalifikacija-koje-se-odnose-na-visoko-obrazovanje-u-evropskoj-regiji",
+     "state/globalna-konvencija-o-priznavanju-visokoskolskih-kvalifikacija"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Lisbon Convention čl. I–XI.9 (all)",
+     "Global Convention čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3473-recognition-conventions.md"
+    ],
+    "note": "Every joined condition read; each can hold. The domestic laws were searched with this technique in their own issues (MH-857, 860, 866, 883, 3021 and the higher education searches); the entry covers the treaties only.",
+    "acts": [
+     "state/konvencija-o-priznavanju-kvalifikacija-koje-se-odnose-na-visoko-obrazovanje-u-evropskoj-regiji",
+     "state/globalna-konvencija-o-priznavanju-visokoskolskih-kvalifikacija"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "RS Agency law čl. 1–61",
+     "RS recognition rulebook 56/25 čl. 1–15"
+    ],
+    "issue": "MH-3464",
+    "note": "The search of these acts within their own legal order; here they were only compared with the two conventions.",
+    "acts": [
+     "rs/zakon-o-agenciji-za-visoko-obrazovanje-republike-srpske",
+     "rs/pravilnik-o-postupku-priznavanja-strane-visokoskolske-kvalifikacije"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Lisbon Convention čl. I–XI.9 (all)",
+     "Global Convention čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3473-recognition-conventions.md"
+    ],
+    "note": "Every duty read; each can be performed by its addressee. The domestic laws were searched with this technique in their own issues (MH-857, 860, 866, 883, 3021 and the higher education searches); the entry covers the treaties only.",
+    "acts": [
+     "state/konvencija-o-priznavanju-kvalifikacija-koje-se-odnose-na-visoko-obrazovanje-u-evropskoj-regiji",
+     "state/globalna-konvencija-o-priznavanju-visokoskolskih-kvalifikacija"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "RS Agency law čl. 1–61",
+     "RS recognition rulebook 56/25 čl. 1–15"
+    ],
+    "issue": "MH-3464",
+    "note": "The search of these acts within their own legal order; here they were only compared with the two conventions.",
+    "acts": [
+     "rs/zakon-o-agenciji-za-visoko-obrazovanje-republike-srpske",
+     "rs/pravilnik-o-postupku-priznavanja-strane-visokoskolske-kvalifikacije"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Lisbon Convention čl. I–XI.9 (all)",
+     "Global Convention čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3473-recognition-conventions.md"
+    ],
+    "note": "The tool reads none of the glossary entries (0 definitions), so čl. I and čl. 1 were read by hand. 'Neformalno učenje' stands twice in Global čl. 1: a slip of the translation for 'informalno', mechanical, no finding. 'Процјена' stands twice in Lisbon čl. I with different objects. The domestic laws were searched with this technique in their own issues (MH-857, 860, 866, 883, 3021 and the higher education searches); the entry covers the treaties only.",
+    "acts": [
+     "state/konvencija-o-priznavanju-kvalifikacija-koje-se-odnose-na-visoko-obrazovanje-u-evropskoj-regiji",
+     "state/globalna-konvencija-o-priznavanju-visokoskolskih-kvalifikacija"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/konvencija-o-priznavanju-kvalifikacija-koje-se-odnose-na-visoko-obrazovanje-u-evropskoj-regiji corpus/state/globalna-konvencija-o-priznavanju-visokoskolskih-kvalifikacija"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Lisbon Convention čl. I–XI.9 (all)",
+     "Global Convention čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3473-recognition-conventions.md"
+    ],
+    "note": "What the conventions leave open they leave to the law of each party (Lisbon II.1, VI.3; Global čl. 3 st. 2, čl. 20): no case of an express domain without an outcome. The domestic laws were searched with this technique in their own issues (MH-857, 860, 866, 883, 3021 and the higher education searches); the entry covers the treaties only. BIH-3993 (a gap in the law of Unsko-sanski kanton) was reread; see the leads file, section 4.",
+    "acts": [
+     "state/konvencija-o-priznavanju-kvalifikacija-koje-se-odnose-na-visoko-obrazovanje-u-evropskoj-regiji",
+     "state/globalna-konvencija-o-priznavanju-visokoskolskih-kvalifikacija"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "RS Agency law čl. 1–61",
+     "RS recognition rulebook 56/25 čl. 1–15"
+    ],
+    "issue": "MH-3464",
+    "note": "The search of these acts within their own legal order; here they were only compared with the two conventions.",
+    "acts": [
+     "rs/zakon-o-agenciji-za-visoko-obrazovanje-republike-srpske",
+     "rs/pravilnik-o-postupku-priznavanja-strane-visokoskolske-kvalifikacije"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Lisbon Convention čl. XI.2, XI.4",
+     "Global Convention čl. 18, 19",
+     "final provisions of the five cantonal laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3473-recognition-conventions.md"
+    ],
+    "note": "Lisbon in force for BiH since 1 March 2004, Global since 18 June 2025; the cantonal laws of the candidates are all later than the first and apply today, so the norms of each candidate govern together. Older conventions give way between parties (XI.4).",
+    "acts": [
+     "state/konvencija-o-priznavanju-kvalifikacija-koje-se-odnose-na-visoko-obrazovanje-u-evropskoj-regiji",
+     "state/globalna-konvencija-o-priznavanju-visokoskolskih-kvalifikacija",
+     "canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija",
+     "canton-srednjobosanski/zakon-o-priznavanju-inostranih-obrazovnih-isprava",
+     "canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava",
+     "canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija",
+     "canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Lisbon Convention čl. I–XI.9 (all)",
+     "Global Convention čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3473-recognition-conventions.md"
+    ],
+    "note": "No duties on parts of one whole. The domestic laws were searched with this technique in their own issues (MH-857, 860, 866, 883, 3021 and the higher education searches); the entry covers the treaties only.",
+    "acts": [
+     "state/konvencija-o-priznavanju-kvalifikacija-koje-se-odnose-na-visoko-obrazovanje-u-evropskoj-regiji",
+     "state/globalna-konvencija-o-priznavanju-visokoskolskih-kvalifikacija"
+    ]
+   }
+  ]
+ }
+}

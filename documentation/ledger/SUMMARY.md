@@ -12,15 +12,15 @@ Acts: 2111 (1342 with extracted norms). Techniques: 10. Pairs: 21110.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 769 | 425 | 313 | 4 | 0 | 2 | 577 | 1528 |
-| finite_case | 14 | 769 | 487 | 246 | 47 | 154 | 350 | 44 | 1516 |
-| threshold_grid | 27 | 769 | 497 | 257 | 64 | 230 | 244 | 23 | 1550 |
-| dead_rule | 19 | 769 | 386 | 290 | 0 | 0 | 10 | 637 | 1464 |
-| impossible_duty | 20 | 769 | 380 | 307 | 0 | 0 | 11 | 624 | 1476 |
-| definition_defect | 17 | 0 | 1157 | 117 | 0 | 0 | 120 | 700 | 1291 |
-| gap | 20 | 769 | 389 | 389 | 0 | 0 | 19 | 525 | 1567 |
-| temporal_scope | 21 | 769 | 382 | 465 | 3 | 0 | 52 | 419 | 1637 |
-| joint_compliance | 12 | 769 | 492 | 84 | 24 | 51 | 670 | 9 | 1357 |
+| semantic | 21 | 769 | 421 | 317 | 4 | 0 | 2 | 577 | 1528 |
+| finite_case | 14 | 769 | 485 | 246 | 47 | 154 | 352 | 44 | 1514 |
+| threshold_grid | 27 | 769 | 495 | 257 | 64 | 230 | 246 | 23 | 1548 |
+| dead_rule | 19 | 769 | 384 | 292 | 0 | 0 | 10 | 637 | 1464 |
+| impossible_duty | 20 | 769 | 378 | 309 | 0 | 0 | 11 | 624 | 1476 |
+| definition_defect | 17 | 0 | 1155 | 119 | 0 | 0 | 120 | 700 | 1291 |
+| gap | 20 | 769 | 387 | 391 | 0 | 0 | 19 | 525 | 1567 |
+| temporal_scope | 21 | 769 | 380 | 467 | 3 | 0 | 52 | 419 | 1637 |
+| joint_compliance | 12 | 769 | 490 | 84 | 24 | 51 | 672 | 9 | 1355 |
 | amendment_regression | 3 | 0 | 589 | 2 | 0 | 174 | 1238 | 105 | 594 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,7 +31,7 @@ Acts: 2111 (1342 with extracted norms). Techniques: 10. Pairs: 21110.
 | banking | 0 | 312 | 401 | 110 | 0 | 11 | 77 | 39 | 823 |
 | company | 0 | 0 | 9 | 9 | 1 | 6 | 20 | 45 | 18 |
 | constitutions | 13 | 24 | 176 | 17 | 8 | 40 | 60 | 142 | 230 |
-| education | 0 | 1832 | 886 | 238 | 33 | 80 | 419 | 512 | 2956 |
+| education | 0 | 1832 | 866 | 252 | 33 | 80 | 425 | 512 | 2950 |
 | elections | 4 | 0 | 48 | 1 | 0 | 1 | 1 | 5 | 53 |
 | health | 17 | 880 | 336 | 129 | 8 | 42 | 202 | 266 | 1362 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
@@ -59,8 +59,8 @@ Acts: 2111 (1342 with extracted norms). Techniques: 10. Pairs: 21110.
 | canton-zapadnohercegovacki | 19 | 552 | 131 | 112 | 7 | 39 | 183 | 197 | 814 |
 | canton-zenicko-dobojski | 3 | 616 | 100 | 50 | 10 | 21 | 130 | 160 | 769 |
 | fbih | 60 | 952 | 1007 | 573 | 19 | 132 | 555 | 792 | 2592 |
-| rs | 14 | 752 | 1167 | 536 | 11 | 77 | 308 | 375 | 2469 |
-| state | 53 | 392 | 1411 | 509 | 8 | 132 | 583 | 772 | 2365 |
+| rs | 14 | 752 | 1165 | 538 | 11 | 77 | 308 | 375 | 2469 |
+| state | 53 | 392 | 1393 | 521 | 8 | 132 | 589 | 772 | 2359 |
 
 ## Acts with recorded analysis
 
@@ -725,6 +725,7 @@ Acts: 2111 (1342 with extracted norms). Techniques: 10. Pairs: 21110.
 | `rs/pravilnik-o-postupku-obavljanja-kontrole-izvrsavanja-zakljucenih-ugovora-i-postupku-zastite-prava-osiguranih-lica` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-postupku-odobravanja-lijecenja-izvan-republike-srpske-i-nacinu-ostvarivanja-zdravstvene-zastite-u-inostranstvu` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-postupku-ostvarivanja-prava-na-zdravstvenu-zastitu-u-republici-srpskoj` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | unsupported |
+| `rs/pravilnik-o-postupku-priznavanja-strane-visokoskolske-kvalifikacije` | partial | pending | pending | pending | pending | pending | pending | pending | pending | not_applicable |
 | `rs/pravilnik-o-postupku-sprovodjenja-strucno-pedagoskog-nadzora-u-srednjoj-skoli` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-postupku-stavljanja-promjeni-statusa-ili-brisanju-lijekova-sa-liste-lijekova-i-programa-lijekova` | partial | not_applicable | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | unsupported |
 | `rs/pravilnik-o-postupku-ustupanja-ugovora-o-koncesiji-i-promjeni-vlasnicke-strukture-koncesionara` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
@@ -771,6 +772,7 @@ Acts: 2111 (1342 with extracted norms). Techniques: 10. Pairs: 21110.
 | `rs/uredba-o-pedagoskim-normativima-za-srednje-obrazovanje` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/ustav-republike-srpske` | stale | not_applicable | unsupported | searched | stale | stale | stale | stale | unsupported | unsupported |
 | `rs/zakon-o-agenciji-za-bankarstvo-republike-srpske` | searched | unsupported | not_applicable | searched | searched | searched | searched | searched | not_applicable | unsupported |
+| `rs/zakon-o-agenciji-za-visoko-obrazovanje-republike-srpske` | partial | pending | pending | pending | pending | pending | pending | pending | pending | not_applicable |
 | `rs/zakon-o-amnestiji` | searched | partial | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `rs/zakon-o-bankama-republike-srpske` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-doprinosima` | searched | partial | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -834,9 +836,11 @@ Acts: 2111 (1342 with extracted norms). Techniques: 10. Pairs: 21110.
 | `state/administrativni-sporazum-za-sprovodjenje-sporazuma-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/drugi-fakultativni-protokol-uz-medjunarodni-pakt-o-gradjanskim-i-politickim-pravima-ciji-je-cilj-ukidanje-smrtne-kazne` | searched | unsupported | partial | searched | searched | searched | searched | searched | unsupported | unsupported |
 | `state/evropska-socijalna-povelja-revidirana` | partial | partial | partial | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
+| `state/globalna-konvencija-o-priznavanju-visokoskolskih-kvalifikacija` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `state/izborni-zakon-bosne-i-hercegovine` | partial | stale | stale | searched | searched | searched | searched | searched | stale | stale |
 | `state/kolektivni-ugovor-za-zaposlene-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/konvencija-mor-broj-183-o-zastiti-materinstva` | partial | partial | partial | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
+| `state/konvencija-o-priznavanju-kvalifikacija-koje-se-odnose-na-visoko-obrazovanje-u-evropskoj-regiji` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `state/konvencija-o-ukidanju-svih-oblika-diskriminacije-zena` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
 | `state/konvencija-za-zastitu-ljudskih-prava-i-osnovnih-sloboda` | searched | unsupported | stale | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/krivicni-zakon-bosne-i-hercegovine` | partial | limited | limited | searched | searched | searched | searched | searched | not_applicable | searched |
@@ -1382,6 +1386,7 @@ Acts: 2111 (1342 with extracted norms). Techniques: 10. Pairs: 21110.
 - `documentation/screening/mh-3311.json (MH-3311)`
 - `documentation/screening/mh-3393.json (MH-3393)`
 - `documentation/screening/mh-3404.json (MH-3404)`
+- `documentation/screening/mh-3473.json (MH-3473)`
 - `documentation/screening/mh-3480.json (MH-3480)`
 - `documentation/screening/mh-3481.json (MH-3481)`
 - `documentation/screening/mh-3509.json (MH-3509)`
@@ -1494,4 +1499,4 @@ Acts: 2111 (1342 with extracted norms). Techniques: 10. Pairs: 21110.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3864.
+Findings named by `searched` entries (new or related): 3874.

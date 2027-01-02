@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4509",
+  "title": "Foreign citizen who asks for recognition of a qualification in Kanton 10: only on making a legal interest in the canton probable, which citizens of BiH need not do (Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava čl. 6) vs access to assessment without distinction by any circumstance unrelated to the merits of the qualification (Lisbon Recognition Convention čl. III.1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava",
+      "gazette": "Narodne novine Hercegbosanske županije 11/06, 5/09",
+      "article": "čl. 6 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20nostrifikaciji%20i%20ekvivalenciji%20obrazovnih%20isprava.pdf",
+      "quote": "Pravo na nostrifikaciju i ekvivalenciju obrazovnih isprava imaju državljani Bosne i Hercegovine, strani državljani i osobe bez državljanstva."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava",
+      "gazette": "Narodne novine Hercegbosanske županije 11/06, 5/09",
+      "article": "čl. 6 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20nostrifikaciji%20i%20ekvivalenciji%20obrazovnih%20isprava.pdf",
+      "quote": "Strani državljani i osobe bez državljanstva imaju pravo na nostrifikaciju i ekvivalenciju obrazovnih isprava ako učine vjerojatnim pravni interes za njihovo priznavanje u Hercegbosanskoj županiji"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija o priznavanju kvalifikacija koje se odnose na visoko obrazovanje u evropskoj regiji",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 16/03",
+      "article": "čl. III.1 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=16&NivoIzdavanja_FK=7&GodinaIzdanja=2003",
+      "quote": "Носиоци квалификација издатих у једној од чланица, на основу захтјева надлежном органу, имају одговарајући приступ процјени својих квалификација."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija o priznavanju kvalifikacija koje se odnose na visoko obrazovanje u evropskoj regiji",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 16/03",
+      "article": "čl. III.1 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=16&NivoIzdavanja_FK=7&GodinaIzdanja=2003",
+      "quote": "Никакав облик дискриминације не чини се у том погледу на било којој основи, као што су … национално, етничко или друштвено поријекло подносиоца захтјева … или неки други статус, као нити на основу било каквих других околности које нису повезане са вриједностима квалификације за коју се тражи признавање."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. VII.3",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "U slučaju nesaglasnosti međunarodnog ugovora, odnosno sporazuma i zakonodavstva, preovladava međunarodni ugovor, odnosno sporazum."
+    }
+  ],
+  "explanation": "Who: a citizen of another state, or a stateless person, with a degree from another party, who cannot show a legal interest in the canton. The authority must refuse to examine the request, while it examines that of a citizen of BiH with the same degree; the Convention gives every holder access on request and forbids distinctions on 'other status' and on any circumstance not related to the merits of the qualification. The law has no clause for treaties. Doubts: (1) 'discrimination' may leave room for a distinction with a sufficient reason (a canton need not examine degrees nobody will use there); the last words of st. 2 speak against it, but then it is an open term. (2) 'Adequate access' may allow a light condition such as a probable interest. (3) Citizens of BiH may have to show a legal interest under the general law on administrative procedure, in which case the difference is small. Whom the treaty binds: most duties of the Lisbon Convention are the state's, and čl. II.1 st. 1 passes them on to authorities of the components that BiH designated; no declaration of BiH was found, so the designation is open. This article, however, speaks of the applicant and the deciding authority themselves and not of 'svaka članica' (docs/method/conflicts.md, 'A treaty that binds only the state'). Priority: the Convention binds BiH since 1 March 2004 and is the earlier rule. Ustav FBiH čl. VII.3 lets a treaty prevail over 'zakonodavstvo'; that this reaches a cantonal law is an inference. It names the norm to apply and does not remove the collision. Record: documentation/leads/mh-3473-recognition-conventions.md.",
+  "found_in": "MH-3473",
+  "found_at": "2027-01-02"
+}

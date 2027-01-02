@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4513",
+  "title": "Foreign doctorate or master's degree in Kanton 10: may be recognised only if the conditions of its award are found to match those of the University of Mostar (Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava čl. 15) vs recognised unless a substantial difference is shown, by the authority (Lisbon Recognition Convention čl. III.3 st. 5, VI.1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava",
+      "gazette": "Narodne novine Hercegbosanske županije 11/06, 5/09",
+      "article": "čl. 15",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20nostrifikaciji%20i%20ekvivalenciji%20obrazovnih%20isprava.pdf",
+      "quote": "Diploma, odnosno svjedodžba o magisteriju i doktoratu znanosti može se nostrificirati ako se u provedbenom postupku utvrdi da uvjeti pod kojim je stečen magisterij ili doktorat znanosti, odgovaraju uvjetima propisanim za stjecanje magisterija ili doktorata znanosti"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija o priznavanju kvalifikacija koje se odnose na visoko obrazovanje u evropskoj regiji",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 16/03",
+      "article": "čl. III.3 st. 5",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=16&NivoIzdavanja_FK=7&GodinaIzdanja=2003",
+      "quote": "Орган који врши процјену надлежан је за доказивање да захтјев не испуњава одговарајуће услове."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija o priznavanju kvalifikacija koje se odnose na visoko obrazovanje u evropskoj regiji",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 16/03",
+      "article": "čl. VI.1",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=16&NivoIzdavanja_FK=7&GodinaIzdanja=2003",
+      "quote": "свака чланица признаје квалификације високог образовања издате у другој чланици, осим ако се не покажу значајне разлике"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. VII.3",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "U slučaju nesaglasnosti međunarodnog ugovora, odnosno sporazuma i zakonodavstva, preovladava međunarodni ugovor, odnosno sporazum."
+    }
+  ],
+  "explanation": "Who: the holder of a doctorate from another party whose conditions of award differ in a small point, with no substantial difference shown. Čl. 15 allows recognition only where the conditions are found to match, so a contrario it must be refused; the Convention has it recognised unless the authority shows a substantial difference. For other documents the law asks for a considerable difference ('znatno razlikuju', čl. 14). The law has no clause for treaties. Doubts: (1) 'odgovaraju' may mean 'match in essence', and then only the burden differs. (2) Čl. VI.1 commands the party, and the decision lies with a body of the University of Mostar (čl. 9 st. 4): čl. II.1 st. 2 has the state only encourage institutions that decide themselves; only čl. III.3 st. 5 speaks to the body that assesses. This is the weakest point. Second doubt: čl. VI.2 lets a party give an assessment instead of recognition, so a refusal may be lawful where the holder gets a written assessment; čl. VI.1 then applies mutatis mutandis, and this law knows no such assessment. Priority: the Convention binds BiH since 1 March 2004 and is the earlier rule. Ustav FBiH čl. VII.3 lets a treaty prevail over 'zakonodavstvo'; that this reaches a cantonal law is an inference. It names the norm to apply and does not remove the collision. Record: documentation/leads/mh-3473-recognition-conventions.md.",
+  "found_in": "MH-3473",
+  "found_at": "2027-01-02"
+}
