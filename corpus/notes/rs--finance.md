@@ -186,3 +186,20 @@ Acts: `rs/zakon-o-mikrokreditnim-organizacijama` (64/06, 116/11, 67/26), `rs/zak
   - Microcredit čl. 25 names the law on companies; čl. 26, 28 and 33 still the law on enterprises.
   - Development bank čl. 9 st. 3 cites the principles of čl. 8 st. 2, which are in st. 3. Čl. 11a allows it to take deposits and make payments since 63/24: compare the law on banks on who may do so. Čl. 23 no longer says who distributes the profit.
   - Savings organisations čl. 71 st. 1 fines conduct in more than twenty items; its amounts are still those of 2006, while 116/11 raised those of microcredit and leasing.
+
+## Banking Agency's decisions on bank restructuring: norms (MH-3414)
+
+All twelve decisions of MH-3133 (`corpus/sources/rs--banking.md`) are extracted, 504 norms; conventions: `corpus/conventions/banking.md`.
+
+- The write-down decision (106/25) and the bridge bank decision repeat much of the law (čl. 229, 243, 249). The valuation decision čl. 18 and 19 repeat čl. 257.
+- Čl. 11 st. 2 of the write-down decision prints the base ('укупних обавеза, укључујући регулаторни капитал …') in item 5 only; it is read with all five percentages. In 2026 only the 8 % applies (`percent_min`).
+- Reorganisation plans čl. 7: points printed "1." inside an item are in that item's norms; a point that forbids, permits or binds someone else has its own.
+- References as printed that miss: asset management company čl. 3 st. 4 (tač. 4 and 5), čl. 4 st. 4 and čl. 5 st. 5; MREL čl. 3 st. 9; counterparties čl. 5 st. 5; sale čl. 7 st. 8 cites st. 5 (equal offers) where st. 6 holds the conditions.
+- The asset management company decision čl. 7 st. 2 puts the duty to translate on 'банка', not on the company.
+
+Leads seen while reading, none examined (candidate search: MH-3415):
+
+- Insolvency decision čl. 3 st. 1: an insolvent bank's licence is withdrawn and bankruptcy requested without exception; Zakon o bankama čl. 272 st. 2 does so only if the conditions for restructuring are not met.
+- Insolvency decision čl. 2 st. 1: a bank whose assets equal its liabilities is neither solvent nor insolvent.
+- Write-down decision čl. 11: st. 1 tač. 6 allows a contribution instead of write-down, st. 3 forbids direct use of the funds for covering losses or recapitalisation.
+- Control decision: čl. 9 st. 14 gives an appeal against conclusions interrupting the control, čl. 10 st. 5 none against the conclusion rejecting remarks.

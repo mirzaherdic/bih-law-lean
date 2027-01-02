@@ -68,6 +68,11 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   (stranka u postupku posredovanja)` and `person heading the ombudsman (ombudsman)`, the person, beside `ombudsman for banking (Ombudsman za bankarski sistem)`, the unit. `provider_answer_days` is the time the provider had to answer
   before the user may turn to the ombudsman. The services of a list annexed as a table (`Prilog 1 tač. 1` to `tač. 10`) are definitions; a day of every year is `deadline_date` `MM-DD`.
 
+- The RS Banking Agency's decisions on bank restructuring (MH-3414) add the addressees `bridge bank (banka za posebne namjene)`, `founder (osnivač) of a bridge bank`, `asset management company (društvo za upravljanje imovinom)`,
+  `bidder (ponuđač)`, `counterparty (druga ugovorna strana)`, `bank or parent bank of a banking group (nadređena banka)` and, for what a plan, valuation or amount must contain or equals, the thing itself (`business reorganisation plan (…)`,
+  `MREL (MREL zahtjev)`). A list of contents, criteria or excluded liabilities is one norm whose `action` names every item and whose `quote` holds the whole list; items that are conditions of eligibility, prohibitions or reporting dates have a norm each. `deadline_working_days`
+  counts working days (radni dani), never converted to `deadline_days`; `document_age_months_max` is how old a submitted document may be. Words of a provision that name the wrong paragraph are a condition "reference as printed: …".
+
 - The Banking Agency's decision on exchange offices (MH-1877) adds the addressees `exchange dealer (mjenjač: bank or authorised exchange office)`, the decision's own term for both, and `authorised exchange office
   (ovlašteni mjenjač)` where the text names it alone. `notice_hours_min` is the notice a buyer gives. Items printed "1." or with dashes are further norms on the paragraph, or one norm listing them with a `coverage.jsonl` record.
 
