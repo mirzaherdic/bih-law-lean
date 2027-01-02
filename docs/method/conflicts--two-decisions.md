@@ -15,7 +15,7 @@ other reading as a control.
   witness to a day whose text was read.
 - **Who prescribes a form**: first see whether the two laws mean one paper. Compare what it certifies and when it is needed, not its name ('pasoš za
   životinje': a health paper in one law, a part of the identification system in the other: BIH-2870, rejected). One paper with two
-  prescribers is a conflict (BIH-1194).
+  prescribers is a conflict (BIH-1194; within one act BIH-2773).
 - **An order to the entities to align a named law** within a time limit (34/02 čl. 99) is no clause on which norm applies: it sets no `yields`.
 
 ## The Ministry and its Minister

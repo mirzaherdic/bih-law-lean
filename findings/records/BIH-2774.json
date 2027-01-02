@@ -25,7 +25,19 @@
       "quote": "Klanje kopitara i papkara oboljelih od bolesti zbog kojih klanje nije zabranjeno, dopušteno je samo u klaonici, bez obzira da li je njihovo meso namijenjeno javnoj potrošnji ili potrošnji u vlastitom domaćinstvu."
     }
   ],
-  "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: a cow falls ill with a disease for which slaughter is not forbidden, is about to die, and cannot be moved to a slaughterhouse in time. St. 2 allows emergency slaughter on the spot; st. 3 allows the slaughter of sick cloven-hoofed animals only in a slaughterhouse. St. 2 is an exception from st. 1 alone ('Iznimno od odredbe stava 1. ovog člana'), so its words do not limit st. 3. Neither rule's cases lie within the other's: st. 2 covers all animals (also injured ones), st. 3 also slaughter that is not urgent. Doubts: st. 3 may be meant as the stricter rule for sick animals, with emergency slaughter left for injuries; or emergency slaughter may be a notion of its own that st. 3 does not think of. The keeper's choice is then between letting the animal die and breaking st. 3.",
+  "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md), proved once in MH-1991 (BihLaw.Findings.Bih2774.conflict), if the case is an emergency. Situation: a cow whose meat is for sale falls ill with a disease for which slaughter is not forbidden, is about to die, and cannot be moved to a slaughterhouse. St. 2 allows emergency slaughter on the spot; st. 3 allows the slaughter of sick hoofed animals only in a slaughterhouse. The keeper's choice is then between letting the animal die and breaking st. 3. St. 2 is an exception from st. 1 alone ('Iznimno od odredbe stava 1. ovog člana'), so its words do not limit st. 3; the 'bez obzira' of st. 3 speaks of where the meat goes, not of the emergency. Priority: one article, no clause; the conditions cross, since st. 2 also covers injured animals and poultry, and st. 3 also slaughter that is not urgent and meat for the household. Doubts, each proved as a control; no word of the act chooses: (1) the exception may be meant to reach st. 3 too, and then the slaughter is allowed (not_genuine_if_exception_reaches_sick); (2) st. 3 may be the stricter rule for sick animals, and then it is forbidden (not_genuine_if_ban_limits_permission); (3) emergency slaughter may mean injured animals only (no_collision_if_injuries_only). Čl. 74 st. 3, which sets the 'bolesna životinja' received for slaughter beside the 'iz nužde zaklana životinja' received for processing, can be read so; čl. 45 st. 1 speaks against it ('klanja iz nužde zaraženih ili na zaraznu bolest sumnjivih životinja'); (4) st. 2 compared for the sick hoofed animals alone would be the special rule (settled_if_sick_hoofed_alone). Same treatment as BIH-2890. The state law's own limit on slaughter outside registered premises is BIH-2873.",
   "found_in": "MH-1641",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2774",
+    "theorem": "BihLaw.Findings.Bih2774.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "klanja iz nužde",
+      "article": "čl. 75 st. 2",
+      "decided_by": "the veterinary inspector who supervises the slaughter, under court review",
+      "why": "the act uses the term in čl. 45, 72, 74 and 75 and defines it nowhere"
+    }
+  ]
 }

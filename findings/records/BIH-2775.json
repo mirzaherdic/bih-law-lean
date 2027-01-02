@@ -3,7 +3,7 @@
   "title": "'Ugroženo područje' defined twice (FBiH Zakon o veterinarstvu): the area to which a disease may spread from an infected area (čl. 10 st. 4), or the infected or threatened territory the minister determines (čl. 41 st. 1)",
   "kind": "definition_defect",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -37,5 +37,10 @@
     "failure": "unsatisfiable",
     "why": "Čl. 10 st. 4 defines the term 'u smislu ovog zakona', čl. 41 st. 1 introduces it 'u daljem tekstu' for the infected territory too. For an infected territory with the minister's act, čl. 41 st. 1 says yes; čl. 10 st. 4 says no, since it is the area the disease comes from and not one it may be carried to. No meaning of the term agrees with both.",
     "reading": "The abbreviation of čl. 41 st. 1 is read as a definition of equal rank for the text after it, and čl. 10 st. 2 and 4 as two separate kinds of area. If an infected area may also count as one the disease can spread to (within itself), or if čl. 41 speaks only for its own chapter, there is no defect."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2775",
+    "theorem": "BihLaw.Findings.Bih2775.short_name_satisfiable"
+  },
+  "rejected_reason": "Proved in Lean (MH-1991): BihLaw.Findings.Bih2775.short_name_satisfiable (and short_name_determined). On the candidate's reading, both texts definitions for the whole act, the term has no meaning (control: unsatisfiable_if_both_whole_act). The act does not read them so. Čl. 41 st. 1 gives a short name 'u daljem tekstu', so for the text after it. Before it the act uses the narrow term of čl. 10 st. 4 and keeps the infected area apart ('na zaraženom, ugroženom ili na zarazu sumnjivom području', čl. 40 st. 1 tač. 23). After it no rule names the infected area beside the threatened one, and the rules on the 'ugroženo područje' need the infected territory: who determines it (čl. 41 st. 2, 3), veterinarians sent there to suppress the disease (čl. 44), help in blocking 'zaraženih mjesta i područja' there (čl. 48), stopping consignments that come from it (čl. 55, 56, 61), paying for its blocking (čl. 123). With the narrow meaning a consignment would be stopped for coming from the neighbourhood of an infected area and not for coming from that area (narrow_empties_later_rules). So each text holds in its own part of the act and the term has one meaning at every place. An inference from 'u daljem tekstu' and the later rules, not a clause. It differs from BIH-4015, where the short name stands in the first article and covers the whole act."
 }
