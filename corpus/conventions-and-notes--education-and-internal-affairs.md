@@ -60,6 +60,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | Zeničko-dobojski kanton rulebooks on excursions and activities outside school, primary and secondary (MH-3569: both 16/26; text in scripts/corpus/zdk_excursions_norms.txt) | `conventions/education--cantons-zdk.md` |
 | Zeničko-dobojski kanton rulebooks on school documentation and records (MH-3568: 11/18; 5/19 with 15/19, 15/20; text in scripts/corpus/zdk_school_documentation_norms.txt) | `conventions/education--cantons-zdk.md` |
 | Pedagogical standards of primary and secondary schools of Zeničko-dobojski kanton and the criteria for hiring school staff (MH-3571 …) | `conventions/education--cantons-zdk.md` |
+| The Zeničko-dobojski kanton rulebooks on school staff (MH-3572 …) | `conventions/education--cantons-zdk.md` |
 | Cantonal education laws (MH-148, the Unsko-sanski kanton laws on primary, secondary and higher education) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | The Unsko-sanski kanton law on student standard and rulebook on pupils' homes (MH-3563: 8/18 with 19/25; 3/18; text in scripts/corpus/usk_student_standard_norms.txt) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal pedagogical standards (MH-435, the USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |

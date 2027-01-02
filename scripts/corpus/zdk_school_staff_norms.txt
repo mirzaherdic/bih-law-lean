@@ -1,0 +1,583 @@
+# Norms of the eight Zeničko-dobojski kanton rulebooks on school staff, written by hand after reading each article of every act (MH-3572).
+# Format, {primary|secondary} and the codes: zdk_school_staff_norms.py.
+@ canton-zenicko-dobojski/pravilnik-o-disciplinskoj-odgovornosti-radnika-u-osnovnim-i-srednjim-skolama-i-djackom-domu
+1.1 | d | RB | regulates the responsibility of school employees for breaches of work duties and of work discipline and for damage, the start and conduct of disciplinary proceedings, the measures, and the limitation periods for starting and conducting the proceedings and for carrying out the measures | c: employees of primary and secondary schools and the pupils' residence | r: ZOS čl. 77 st. 3;ZSS čl. 121 st. 6
+1.2 | d | RB | leaves responsibility from employment that it does not regulate to the Labour Act, the collective agreement for primary or secondary education in the canton (13/18) and the rulebook on work of the canton's public schools, which apply directly | r: LAB
+2.1 | p | E | exercises the rights and duties of employment from the day of taking up the post
+2.2.1 | o | E | does the work conscientiously and responsibly
+2.2.2 | o | E | respects the school's organisation of work and business and the employer's conditions and rules on fulfilling the duties of employment
+2.2.3 | o | E | tells the employer of important circumstances that affect or could affect the work agreed in the employment contract
+2.2.4 | o | E | tells the employer of every kind of potential danger to life and health and of material damage arising
+3.1 | d | E | answers only for a breach of a work duty that, when it was committed, was laid down by the Labour Act, the rulebook on work, the employment contract or this Rulebook | r: LAB
+3.2 | o | E | answers for damage caused to the school at work or in connection with work | c: caused intentionally or by gross negligence (krajnja nepažnja) | r: čl. 18 st. 1
+3.3.a | x | E | acts in a way that puts the employee under an obligation to return a favour to a natural or legal person | c: breach of a work duty (the list does not say whether lighter or serious) | r: čl. 5
+3.3.b | x | E | has a conflict of private interest with the public interest in regular work or in the work of commissions and other working bodies | c: breach of a work duty (the list does not say whether lighter or serious) | r: čl. 5
+3.3.c | x | E | fails to prevent an abuse of office by any employee in regular work | c: breach of a work duty (the list does not say whether lighter or serious) | r: čl. 5
+3.3.d | x | E | fails to report to the management organ and another competent organ cases in which a gain, benefit or payment is taken or given so that an employee does what is not allowed or omits what is a duty | c: breach of a work duty (the list does not say whether lighter or serious) | r: čl. 5
+3.3.e | x | E | asks for or takes from natural or legal persons any gain, benefit, payment, gift or service for himself or herself or others in performing the duty | c: breach of a work duty (the list does not say whether lighter or serious);except a protocol or occasional gift of smaller value (no amount given) | r: čl. 5
+3.3.f | x | E | uses information available officially in private business to gain benefits for himself or herself or for relatives | c: breach of a work duty (the list does not say whether lighter or serious) | r: čl. 5
+3.3.g | x | E | promises employment or another right in exchange for a gift or material gain | c: breach of a work duty (the list does not say whether lighter or serious) | r: čl. 5
+3.3.h | x | E | gives employees privileges because of party or other affiliation, origin, personal or family ties | c: breach of a work duty (the list does not say whether lighter or serious) | r: čl. 5
+3.3.i | x | E | influences the award of jobs or orders for the needs of an organ or institution to gain an unlawful benefit for himself or herself or another | c: breach of a work duty (the list does not say whether lighter or serious) | r: čl. 5
+3.3.j | x | management organ or authorised person of the school (rukovodni organ, odnosno ovlaštene osobe) | fails to propose the start of disciplinary proceedings | c: from what has become known or from a report it can be concluded that facts and circumstances point to a breach of official duty;breach of a work duty (the list does not say whether lighter or serious) | r: čl. 5
+4 | d | property of greater value (imovina veće vrijednosti) | is things whose value by the price list and the stated book value is at least three average wages paid in the Federation by the last published figure of the statistics authority | c: no other provision of the Rulebook uses the term | v: average_wages_min=3
+5 | d | breach of a work duty (povreda radne obaveze) | is either lighter or serious | r: čl. 6;čl. 7
+6.1 | d | RB | sets the lighter breaches of work duties and the measures for them | c: čl. 8 st. 2 does not say which measure goes with which breach | r: čl. 8 st. 2
+6.2.a | x | E | comes to work late without justification, leaves before the end of working hours or is absent without justification when presence is compulsory | c: LIGHT
+6.2.b | x | E | keeps documentation and records late or untidily | c: LIGHT
+6.2.c | x | E | keeps official files and prescribed or entrusted records or data carelessly | c: LIGHT
+6.2.d | x | E | is absent from work without justification for more than one and less than two days in the school year | c: LIGHT;an unjustified absence of exactly two days is in neither list | v: absence_days_above=1, absence_days_below=2 | r: čl. 7 tač. s
+6.2.e | x | E | does not report shortcomings in safety at work | c: LIGHT
+6.2.f | x | E | breaches the regulations on fire protection or safety at work | c: LIGHT;čl. 7 x) lists the same conduct, in the same words, as a serious breach | r: čl. 7 tač. x
+6.2.g | x | E | hides smaller material damage | c: LIGHT
+6.2.h | x | E | does private work in working hours | c: LIGHT
+6.2.i | x | E | fails without justification to tell the director or the school's management that he or she cannot come to work | c: LIGHT
+6.2.j | x | E | behaves improperly towards other employees (quarrel, insult, unsuitable dress and the like) | c: LIGHT
+6.2.k | x | E | refuses to receive a pupil's parents or to let a parent see the marks of the child | c: LIGHT
+6.2.l | x | E | does not respect the rulebook on the progress, evaluation and marking of pupils in primary and secondary schools | c: LIGHT
+6.2.m | x | E | refuses to cooperate with parents, professional associates, teachers and other employees of the school | c: LIGHT
+6.2.n | x | class teacher (razrednik) or other organ of the school | takes educational and disciplinary measures towards pupils carelessly, not up to date or late | c: LIGHT
+6.2.o | x | E | gives inaccurate or unverified information on the work of the school, in or outside it | c: LIGHT;even if no harmful consequences of a standstill or interruption in the school's work are proved
+6.2.p | x | E | handles or maintains carelessly teaching aids, devices, installations and computer and telecommunication equipment needed for teaching | c: LIGHT
+6.2.q | x | E | breaches any other duty by any other act | c: LIGHT;the act has no feature of a serious breach
+7..a | x | E | repeats lighter breaches of čl. 6 three or more times in one school year | c: HEAVYC;close to w), which counts any lighter breaches | v: count_min=3, period_school_years=1 | r: čl. 6
+7..b | x | E | prevents or makes impossible the exercise of a right of a pupil or another employee | c: HEAVYC
+7..c | x | E | commits a criminal offence at work or in connection with work | c: HEAVYC
+7..d | x | E | does not carry out, or carries out carelessly, late or negligently, work or orders of the director, or other work of the employment contract and the annual programme (GPR) | c: HEAVYC
+7..e | x | E | disposes unlawfully of the means, premises, equipment and property of the institution | c: HEAVYC
+7..f | x | E | does not carry out the minimum of the work process during a strike | c: HEAVYC
+7..g | x | E | endangers, insults, belittles, uses violence against or abuses pupils or employees, or behaves in any verbal or non-verbal way that endangers, in fact or potentially, their health, development and dignity | c: HEAVYC
+7..h | x | E | endangers the rights and freedoms based on the equality of the sexes of pupils or employees | c: HEAVYC
+7..i | x | E | degrades the working conditions or professional status of an employee of the school | c: HEAVYC
+7..j | x | E | injures in any other way the physical or mental integrity of pupils and other employees (physical, moral, sexual or other abuse) | c: HEAVYC
+7..k | x | employees and other adults in the school (radnici i druge odrasle osobe u školi) | punishes a pupil physically, behaves in a way that can lead to a real or potential bodily injury of a pupil or employee, or behaves violently towards pupils or other employees | c: HEAVYC
+7..l | x | E | uses social violence, that is, excludes a pupil from the group of peers and from forms of social activity of the school | c: HEAVYC
+7..m | x | E | expresses national or religious intolerance | c: HEAVYC
+7..n | x | E | encourages pupils to use alcoholic drinks, or enables this or gives them such drinks | c: HEAVYC
+7..o | x | E | encourages pupils to use a narcotic, enables this, gives it, or does not report its purchase and use | c: HEAVYC
+7..p | x | E | carries a weapon in the institution, its grounds or the school yard | c: HEAVYC
+7..q | x | E | organises politically or takes part in the work of political parties or their youth wings on school premises | c: HEAVYC
+7..r | x | E | does anything unauthorised in the class book, other records or documentation or a public document the school issues to a pupil (taking out, hiding, damaging or destroying, erasing, altering or adding data) | c: HEAVYC
+7..s | x | E | is absent from work without justification for more than two days in a row in the school year | c: HEAVYC | v: absence_days_above=2 | r: čl. 6 st. 2 tač. d
+7..t | x | E | refuses to receive the person who supervises the work of the school or to show that person the records | c: HEAVYC
+7..u | x | teacher (nastavnik) | charges pupils of the school of employment for private lessons for the sake of marks or examinations, or sells them other services, books, textbooks, goods and equipment for material gain, in or outside the school | c: HEAVYC
+7..v | x | E | abuses the official position or exceeds the powers or tasks entrusted in the school | c: HEAVYC
+7..w | x | E | commits three or more lighter breaches of a work duty in the current school year | c: HEAVYC;close to a), which speaks of breaches that are repeated | v: count_min=3, period_school_years=1 | r: čl. 6
+7..x | x | E | breaches the regulations on fire protection or safety at work | c: HEAVYC;čl. 6 st. 2 f) lists the same conduct, in the same words, as a lighter breach | r: čl. 6 st. 2 tač. f
+7..y | x | E | comes to work tipsy, drunk or under the influence of other intoxicants, uses alcohol or narcotics in working hours, or brings in or consumes them on school premises, in its grounds or immediate vicinity or in official vehicles used by the school | c: HEAVYC
+8.1 | o | DIR | imposes disciplinary measures by a decision that has become final (pravosnažno rješenje) | c: the text names no actor here, čl. 14 st. 2 the director | r: čl. 14 st. 2
+8.2.a | d | disciplinary measure | a reprimand in writing, handed to the employee against a delivery slip
+8.2.b | d | disciplinary measure | a public reprimand in writing, put on the notice board
+8.2.c | d | disciplinary measure | suspension of the employee | c: čl. 17 regulates suspension as a temporary removal during proceedings, not as a measure, and gives no length for the measure | r: čl. 17
+8.2.d | d | disciplinary measure | the end of employment
+9.1 | c | DIR | is a disciplinary organ | q: Disciplinski organi su: direktor škole
+9.1 | c | DC | is a disciplinary organ | q: Disciplinski organi su: … Komisija za utvrđivanje povrede radnih obaveza
+9.1 | c | SB | is the disciplinary organ of second instance | q: Disciplinski organi su: … školski odbor kao drugostepeni organ
+9.2 | c | SB | decides on the disciplinary responsibility of the director of the school and imposes the measures
+9.3 | o | SEC | does all professional and accompanying technical work for the disciplinary committee
+10.1 | o | any person | submits the report for starting disciplinary proceedings in writing to the director of the school | c: the text does not say who may submit it
+10.2 | o* | report for starting disciplinary proceedings (prijava) | contains the name of the employee who committed the breach, the post, the occupation and other needed data, the facts, the time, place and manner, the kind and legal classification of the breach, its consequences, data on the damage, the evidence and other matters | c: 'treba da sadrži' | r: čl. 10 st. 1
+10.3 | o | DIR | consults the representative of the trade union in the procedure for starting disciplinary proceedings
+10.4 | p | E | engages a legal representative in the disciplinary proceedings
+10.5 | o | DC | keeps minutes of the hearing of the employee and of other evidence | c: PASSIVE
+11.1 | o | DIR | submits to the committee the request to conduct disciplinary proceedings so that lighter or serious breaches are established | r: čl. 11 st. 8
+11.2 | c | DC | conducts the disciplinary proceedings | q: Disciplinski postupak vodi Komisija
+11.2 | c | SB | appoints the disciplinary committee by its decision | q: koju svojim rješenjem konačno imenuje školski odbor
+11.3 | d | DC | has four members: two representatives of the teachers' council, the school's trade union trustee, and one member the school board chooses from the school's non-teaching staff | c: an even number of members | v: count=4, count_teachers_council=2, count_trade_union=1, count_non_teaching=1 | q: Komisija ima četiri člana...nenastavnog osoblja škole
+11.3 | d | DC | is appointed for two years | v: period_years=2 | q: imenuje se na period od dvije godine
+11.4 | c | DC | chooses its president and deputy president at its constituent session
+11.5 | o | DC | takes beforehand every necessary measure and procedural step to reach a consensus of all members (also by adjourning the session or part of the hearing and asking for further expert opinions)
+11.6 | o | DC | decides by a majority of the votes of its members | c: no consensus is reached after the measures taken;the text cites those measures as 'iz stava (6)', they stand in st. 5;the text has no rule for a tie of the four members | r: čl. 11 st. 5
+11.7 | o | DC | adopts at the constituent session its rules of procedure, which regulate its work in more detail
+11.8 | c | DIR | starts the proceedings on disciplinary responsibility by a written request | q: Postupak o disciplinskoj odgovornosti pokreće director škole pismenim zahtjevom
+11.8 | o | DIR | states in the request the data on the employee, the breach, its time, place and manner, and all other relevant evidence of a lighter or serious breach | q: pismenim zahtjevom, koji sadrži...povrede radne obaveze
+11.9 | o | DIR | sends the committee the request with the complete case file | c: PASSIVE
+11.10 | o | DC | gives the employee against whom the proceedings are started access to the documentation needed and lets the employee be present at the sessions that discuss his or her disciplinary responsibility
+11.11 | p | E | has all hearings in the proceedings held in the presence of the legal representative or the representative of the trade union of which he or she is a member | c: disciplinary proceedings have been started against the employee
+11.12 | o | DCP | calls the hearing at the earliest eight days after the conclusion (zaključak) was delivered | c: or the authorised deputy;the Rulebook does not say elsewhere what the conclusion is | v: waiting_days_min=8, deadline_from=delivery of the conclusion
+11.13 | o | DCP | sends the employee or the legal representative the summons to the hearing | c: PASSIVE
+11.14 | o | DC | hears the employee | c: PASSIVE | q: Radnik mora biti saslušan
+11.14 | p | E | presents the defence personally or through the legal representative, and may send a written defence for the hearing | q: ima pravo da iznese svoju odbranu...pismenu odbranu za raspravu
+11.15 | p | DC | holds the hearing in the absence of the employee | c: exceptionally;the employee was duly summoned and has not justified the absence;proof of this must be supplied
+11.16 | o | DC | keeps minutes of the hearing, of the hearing of the employee and witnesses, and of the evidence taken | c: PASSIVE
+12.1 | o | disciplinary organ (disciplinski organ) | takes into account, in imposing a measure, above all the gravity of the breach and its consequences (for the school's work, its reputation, relations within the school and the public), the degree of responsibility, the employee's earlier work and conduct, and other circumstances that could affect the kind and extent of the measure | c: PASSIVE
+12.2 | o | DIR | decides on the compensation of damage in accordance with the Labour Act and the collective agreement | c: the breach of a work duty caused material damage | r: LAB;čl. 19
+13.1.a | x | DCM | performs the duties in the case | c: president or member;is in the same case a witness or the one who proposed or requested the proceedings
+13.1.b | x | DCM | performs the duties in the case | c: president or member;relevant or objectively provable circumstances give a justified doubt in his or her objectivity, or he or she is a relative of the employee concerned (no degree given)
+13.1.c | x | DCM | performs the duties in the case | c: president or member;a request has been submitted or disciplinary proceedings started against him or her
+13.2 | o | SB | releases the member from the committee and appoints a deputy from the same group of members | c: in the cases of čl. 13 st. 1;PASSIVE | r: čl. 13 st. 1;čl. 11 st. 3
+13.3 | o | SB | decides urgently, as a rule, on the exclusion of members of the committee | c: PASSIVE
+14.1 | o | DC | makes a decision and sends it to the school board for further action | c: after disciplinary proceedings that establish whether the statements in the request are founded | r: čl. 14 st. 2
+14.2 | o | DIR | makes the decision (rješenje) that finds the employee guilty and imposes a disciplinary measure, or releases the employee from responsibility, or stops the proceedings | c: in accordance with the final decision of the school board;the school board also decides the objection against this decision (čl. 15 st. 1) | r: čl. 15 st. 1
+14.3 | o | DIR | gives reasons in the decision and states the legal remedy
+15.1 | p | E | objects to the school board against the decision imposing a disciplinary measure | v: deadline_days=8, deadline_from=delivery of the decision | r: LAB čl. 114
+15.2 | o | SB | decides on the objection within 15 days | v: deadline_days=15
+15.3 | p | E | turns directly to the competent court | c: is not satisfied with the final decision of the school board;no time limit is given | r: LAB čl. 114
+15.4 | o | DIR | carries out the court's decision | c: the competent court decided otherwise for the employee;after the court's decision has become final;the same duty is on the school board | q: direktor škole i školski odbor dužni su istu provesti po pravosnažnosti sudske odluke
+15.5 | o | SB | dismisses the objection by a conclusion | c: the objection is late, not allowed or made by an unauthorised person
+15.6 | o | SB | refuses the objection by a decision | c: the proceedings were correct and the decision is based on the law, or the objection is unfounded
+15.7 | o | SB | annuls the decision or returns the case for new proceedings | c: decisive facts were established wrongly or incompletely, rules of procedure were breached in a way that affected the decision, the employee could not present the defence and other relevant facts, or the operative part is unclear or contradicts the reasons
+15.8 | p | E | objects against the new decision | c: after the case was returned | r: čl. 15 st. 7
+16.1 | d | limitation (zastarjelost) | the start and conduct of disciplinary proceedings become time-barred six months after the breach was committed | c: the text has one period for starting and for conducting the proceedings | v: limitation_months=6, deadline_from=commission of the breach | r: LAB čl. 100
+16.2 | d | limitation (zastarjelost) | does not run during absence from work because of sick leave, approved paid or unpaid leave or annual leave | r: čl. 16 st. 1
+16.3 | d | limitation (zastarjelost) | the start of disciplinary proceedings becomes time-barred six months after the breach became known, or when the limitation period for prosecuting the offence expires if that period is longer than six months | c: the breach has the features of a criminal offence | v: limitation_months=6, deadline_from=knowledge of the breach
+16.4 | d | limitation (zastarjelost) | of the start and conduct of disciplinary proceedings does not run while they cannot be started or conducted because of the employee's absence or for other justified reasons
+17.1.a | p | DIR | suspends the employee temporarily | c: criminal proceedings have been started against the employee for an offence committed at work or in connection with work;PASSIVE | r: ZOS čl. 77 st. 1;ZSS čl. 121 st. 1;čl. 17 st. 7
+17.1.b | p | DIR | suspends the employee temporarily until the investigation or the disciplinary proceedings end | c: disciplinary proceedings have been started for a serious breach of a work duty;PASSIVE | r: ZOS čl. 77 st. 2;ZSS čl. 121 st. 2
+17.1.c | p | DIR | suspends the employee temporarily | c: a final judgment sentenced the employee to prison for an offence against the constitutional order, humanity and international law, life and body, dignity and morals, marriage and family, official and other responsible duty, or another offence whose nature does not allow work with pupils or in a school;unless rehabilitation under a special law has taken effect;PASSIVE | r: ZOS čl. 76;ZSS čl. 120
+17.2 | o | DIR | removes from work an employee ordered into detention, from the first day and for as long as the detention lasts | c: PASSIVE | q: Radnik kome je određen pritvor...dok pritvor traje
+17.2 | o | disciplinary organ (disciplinski organ) | suspends all disciplinary proceedings started against the employee while the detention lasts | c: PASSIVE | q: za to vrijeme se suspenduju svi pokrenuti disciplinski postupci protiv tog radnika
+17.3 | d | suspension of the employee (suspenzija) | lasts three months, and at the longest until the court proceedings end | c: suspension because of criminal proceedings (čl. 17 st. 1 a));the text gives both limits without saying when the second applies | v: period_months=3 | r: čl. 17 st. 1 tač. a;ZOS čl. 77 st. 1;ZSS čl. 121 st. 1 | q: može trajati tri mjeseca, a najduže do okončanja sudskog postupka
+17.3 | o | employer (poslodavac) | takes the employee back to work, or cancels the employment contract if there are justified reasons under the Labour Act | c: after the suspension because of criminal proceedings has lasted its time | r: čl. 17 st. 1 tač. a;LAB | q: nakon tog perioda poslodavac je dužan...prema Zakonu
+17.4 | d | suspension of the employee (suspenzija) | lasts until the disciplinary proceedings end | c: suspension because of disciplinary proceedings for a serious breach (čl. 17 st. 1 b)) | r: čl. 17 st. 1 tač. b
+17.5 | p | E | receives the full amount of the pay | c: temporarily removed or suspended;the laws give 'an amount of pay under the regulations' and the difference only in listed cases | v: percent=100 | r: ZOS čl. 77 st. 4;ZOS čl. 77 st. 5;ZSS čl. 121 st. 4;ZSS čl. 121 st. 5 | q: svoja prava ostvaruje na način da prima puni iznos plaće
+17.5 | o | DIR | makes of his or her own motion a special decision on the pay of the suspended employee | q: o čemu direktor donosi posebno rješenje po službenoj dužnosti
+17.6 | o | DIR | cancels the employment contract without the prescribed or agreed notice period | c: employee sentenced to prison by a final judgment for an offence of čl. 17 st. 1 c) (no minimum length of the sentence, while the laws require at least three months);PASSIVE | r: čl. 17 st. 1 tač. c;ZOS čl. 76 st. 2;ZSS čl. 120 st. 2
+17.7 | o | DIR | issues the decision on the temporary suspension, which regulates all rights and duties of the employee | r: ZOS čl. 77 st. 3;ZSS čl. 121 st. 3
+17.8 | p | E | appeals to the school board against the decision | c: the text cites the decision 'iz stava (6)', which is the cancellation of the contract, while the decision on suspension stands in st. 7 | v: deadline_days=8, deadline_from=receipt of the decision | r: čl. 17 st. 6;čl. 17 st. 7;LAB čl. 114 | q: radnik ima pravo žalbe...od dana prijema rješenja
+17.8 | d | appeal against the decision (žalba) | does not delay the execution of the decision | r: čl. 17 st. 6;čl. 17 st. 7 | q: žalbe školskom odboru...koja ne odlaže izvršenje rješenja
+17.9 | o | SB | decides on the appeal within 15 days of receiving it | c: the decision of the school board is final | v: deadline_days=15, deadline_from=receipt of the appeal
+18.1 | o | E | answers for material damage caused to the school at work or in connection with work, in accordance with the Labour Act | c: caused intentionally or by gross negligence (krajnja nepažnja) | r: LAB;čl. 3 st. 2
+18.2 | o | E | answers for the part of the damage he or she caused | c: several employees caused the damage
+18.3 | o | E | compensates the damage in equal parts with the other participants, all being held equally responsible | c: several employees caused the damage;the part each caused cannot be established | r: čl. 18 st. 2
+18.4 | o | E | refunds to the school the amount of the damage it paid to a third person | c: the employee caused the damage to the third person at work or in connection with work, intentionally or by gross negligence
+18.5 | o | DIR | carries out all final decisions made in disciplinary proceedings | q: Direktor škole izvršava sva konačna rješenja donesena u disciplinskim postupcima
+18.5 | o | E | pays the compensation of damage into the budget of the canton | c: PASSIVE | q: sredstva od naknade štete uplaćuju se u Budžet Kantona
+18.6 | o | S | compensates the employee for the damage in accordance with the Labour Act | c: the employee was injured or suffered damage at work or in connection with work | r: LAB
+19.1 | c | DIR | establishes the damage and the employee's responsibility for it | c: on the basis of a report of the damage or of his or her own knowledge
+19.2 | o | DIR | makes a reasoned decision on the material responsibility of the employee, which states the legal remedy
+19.3 | p | E | appeals to the school board against the decision on material responsibility | v: deadline_days=8, deadline_from=receipt of the decision
+20.1 | d | amount of the damage (visina štete) | is established by the price list and the book value of the damaged thing | q: Visina počinjene štete se utvrđuje na osnovu cjenovnika i knjigovodstvene vrijednosti oštećene stvari
+20.1 | o | DC | estimates the damage with the help of experts in the field, whom the school board chooses | c: the amount cannot be established by the price list and the book value | q: ako to nije moguće...Školski odbor
+20.2 | o | S | starts court proceedings to claim the compensation | c: the compensation is not obtained
+21 | d | limitation (zastarjelost) | the claim for compensation of damage becomes time-barred in three years from the day the damage became known | v: limitation_years=3, deadline_from=knowledge of the damage | r: LAB čl. 115
+22 | o | S | keeps orderly records of the disciplinary measures imposed on employees, respecting the principles of the law on the protection of personal data
+23.1 | c | MIN | interprets the provisions of the Rulebook
+23.2 | d | decision of the ministry on the interpretation | is final and binding for the further action of the organs and bodies of the school | r: čl. 23 st. 1
+24 | o | S | aligns all its other internal acts with the Rulebook and informs all its employees of it within 30 days of its entry into force | v: deadline_days=30, deadline_from=entry into force of the Rulebook
+25 | d | RB | enters into force on the day after its publication in the canton's gazette | v: in_force_days_after_publication=1
+@ canton-zenicko-dobojski/pravilnik-o-polaganju-strucnog-ispita-i-kontinuiranom-strucnom-usavrsavanju-nastavnika
+1.1 | d | RB | regulates the training of teachers and professional associates for independent work and of associates, the manner and conditions of the professional examination, the examination board, the contents, the certificate and the records of the examination, and the forms of further professional development of teachers, professional associates and associates of primary and secondary schools and educators in pupils' residences | r: ZOS čl. 84 st. 2;ZSS čl. 128 st. 2
+1.2 | o | teacher (nastavnik), professional associate (stručni saradnik) or associate (saradnik) | passes the professional examination | c: enters into employment for the first time in a primary or secondary school or a pupils' residence
+1.3 | d | K | is a person in training, either a trainee (pripravnik) or a person in professional training without employment
+1.4 | d | RB | does not apply to professional staff for health, social and library work, who take the professional examination under the special regulations of their activity
+2.1 | o | EI | keeps the record of how the plan and programme of the candidate's training is carried out on form SI1 | c: the form, 21 x 30 cm, is part of the Rulebook and is not in the corpus | v: format_cm=21 x 30
+2.2 | d | form SI1 (obrazac SI1) | sets the plan and programme of the training for the professional examination | c: the form is not in the corpus
+2.3 | o | M | answers for carrying out the plan and programme of the training | c: together with the director of the educational institution | r: ZOS čl. 84 st. 3;ZSS čl. 128 st. 3
+2.3 | o | educational institution (director; direktor odgojno-obrazovne ustanove) | answers for carrying out the plan and programme of the training | c: together with the mentor | r: ZOS čl. 84 st. 3;ZSS čl. 128 st. 3
+3..a | o | EI | appoints for the candidate in training a mentor who answers for the training | r: čl. 4
+3..b | o | EI | secures for the candidate consultations with the mentor, the director and the pedagogue
+3..c | o | EI | lets the candidate attend the mentor's lessons or activities during the training
+3..d | o | EI | lets the candidate hold at least ten lessons or activities in the mentor's presence | v: count_min=10
+3..e | o | EI | secures for the candidate the conditions for preparing and taking the professional examination
+4.1 | o | M | is a person in educational work with the professional title required by the curriculum or the pedagogical standards, at least the same degree of education as the candidate, and at least five years of service in the profession after the professional examination | v: service_years_min=5 | q: Mentorom za stručno osposobljavanje kandidata imenuje se...položenog stručnog ispita
+4.1 | p | DIR | proposes, with reasons, as mentor an employee of the same profession with a lower degree of education than the candidate | c: the school has no person who meets the conditions;the employee has more than twenty years of service in the profession | v: service_years_above=20 | q: ukoliko škola ne raspolaže...na obrazloženi prijedlog direktora
+4.2 | p | S | engages as mentor a person of the profession from another educational institution | c: the school has no person who meets the conditions of st. 1;on the reasoned proposal of the director | r: čl. 4 st. 1
+4.3 | c | DIR | appoints the mentor by a decision on the basis of a decision of the teachers' council
+4.4 | o | M | sets the schedule of activities by months, trains the candidate for independent work, work with the class community and out-of-class activities, organises the observing and giving of lessons, introduces the candidate to pedagogical documentation, encourages the use of all forms and methods of work and teaching aids, develops a pedagogical approach to pupils, and analyses the aims achieved, on which the mentor gives an opinion at the end of the training | c: training of a teacher or professional associate
+4.5 | o | M | sets the schedule of activities by months and trains the candidate for the work of a teaching assistant | c: mentor of an associate – teaching assistant (asistent u nastavi)
+4.6 | o | M | keeps a record of how the plan and programme of the candidate's training is carried out and reports on it to the teachers' council
+4.7 | c | MIN | decides disputes on the conditions for a mentor | r: čl. 4 st. 1
++ the conditions of the list apply together
+5.1.a | o | K | has the professional title or profile and degree of education laid down by the curriculum or the pedagogical standards for the subject or post | c: condition of taking the professional examination
+5.1.b | o | K | has passed the pedagogical, psychological, didactic and methodological group of subjects at a higher education institution that educates teachers | c: condition of taking the professional examination;not for candidates who finished a teacher training faculty | r: čl. 6
+5.1.c | o | K | has the decision appointing the mentor | c: condition of taking the professional examination | r: čl. 4 st. 3
+5.1.d | o | K | has nine months of direct educational and other professional work in an educational institution | c: condition of taking the professional examination | v: period_months=9 | r: ZOS čl. 84 st. 1;ZSS čl. 128 st. 1
+5.1.e | o | K | has carried out the training activities listed in the record of the plan and programme | c: condition of taking the professional examination | r: čl. 2
+5.1.f | o | K | has proof of the lessons or activities held (ten written preparations) | c: condition of taking the professional examination | v: count=10 | r: čl. 3 tač. d
+5.1.g | o | K | has proof of attending the mentor's lessons or activities (ten observations) | c: condition of taking the professional examination | v: count=10 | r: čl. 3 tač. c
+5.1.h | o | K | has the mentor's report on the candidate's work | c: condition of taking the professional examination | r: čl. 4 st. 6
+5.1.i | o | K | has the decision of the teachers' council adopting the mentor's report | c: condition of taking the professional examination | r: čl. 4 st. 6
+5.1.j | o | K | has an empirical study on an educational subject | c: condition of taking the professional examination;only a pedagogue, social pedagogue or psychologist | r: čl. 11 st. 3
+5.1.k | o | K | has a professional paper on inclusive education | c: condition of taking the professional examination;only an inclusive educator – teaching assistant or a bachelor of special education | r: čl. 12 st. 2
++
+5.2 | o | EI | sends the ministry all the documentation of st. 1 | c: after the training;or the candidate sends it | r: čl. 5 st. 1
+5.3 | c | MIN | decides disputes on the conditions for taking the professional examination | r: čl. 5 st. 1
+6 | o | K | passes the pedagogical, psychological, didactic and methodological group of subjects before the training begins | c: did not pass it during education | r: čl. 5 st. 1 tač. b
+7.1 | o | K | submits the application for the professional examination to the ministry on form SI2 | c: PASSIVE;the form, 21 x 30 cm, is not in the corpus | v: format_cm=21 x 30
+7.2 | p | EI | submits the application for the professional examination | c: or the candidate | q: Zahtjev može podnijeti odgojno-obrazovna ustanova
+7.2 | p | K | submits the application for the professional examination in person | c: or the educational institution | q: Zahtjev može podnijeti … sam kandidat
+7.3 | o | K | encloses with the application proof that the conditions of čl. 5 st. 1 are met | c: the applicant may also be the educational institution | r: čl. 5 st. 1 | q: Uz zahtjev za polaganje stručnog ispita podnose se dokazi...ovog pravilnika
+7.3 | o | DIR | answers for the authenticity of the proof | c: director of the school in which the candidate was trained | q: za čiju vjerodostojnost je odgovoran direktor škole u kojoj je kandidat realizovao stručno osposobljavanje
+8.1 | c | MIN | sets the date of the professional examination
+8.2 | o* | MIN | states in the decision on taking the examination: a) the candidate's name and title, b) the institution of the training, c) the date, institution and place of the examination, d) the class and the starting time, e) the members of the board, f) the subject or field, g) the lesson or topic, h) the duties on the manner and time of handing in the preparation for the practical part and on paying the costs of the examination, which the candidate bears | c: after the date has been set;PASSIVE
+8.2.h | o | K | bears the costs of the professional examination | q: uplate troškova za polaganje stručnog ispita koje snosi sam kandidat
+8.3 | o | MIN | sends the decision to the educational institution of the training at least ten days before the examination | v: deadline_days_min=10, deadline_from=counted back from the time of the examination
+8.4 | o | EI | passes the decision on to the candidate | r: čl. 8 st. 3
+9.1 | d | EB | has three members | v: count=3
+9.2 | c | MR | appoints the president and the members of the board from employees of the ministry and the pedagogical institute, professors of higher education institutions, and teachers and professional associates of educational institutions who have acquired a professional title in their profession
+9.3 | c | MR | appoints by decision the secretary of the examination boards from the employees of the ministry's sector for preschool, primary, secondary and adult education
+9.4 | o | EB | sets the mark of the professional examination unanimously | r: čl. 9 st. 8
+9.5 | p | EB | receives a fee for its work, set by a special decision | c: also the secretary
+9.6 | o | EB | marks the practical and the oral part 'položio-la je' (passed) or 'nije položio-la' (failed) | c: PASSIVE
+9.7 | d | final mark of the professional examination (konačna ocjena) | is 'položio-la je' (passed) or 'nije položio-la' (failed)
+9.8 | c | MR | decides on the final mark on the basis of the written reports of each member of the board | c: in disputed cases | r: čl. 9 st. 4
+10.1 | o | EBS | enters in the minutes of the examination the candidate's name, title, date and place of birth, the date of the examination, the lesson and the mark of the practical part, the questions and the mark of the oral part, the final mark, separate opinions of the members and their signatures | c: PASSIVE
+10.2 | o | EBS | keeps the minutes on form SI3, printed on both sides | c: PASSIVE;the form, 30 x 42 cm, is part of the Rulebook and is not in the corpus | v: format_cm=30 x 42
+10.3 | o | EBS | attaches to the minutes the decision on taking the examination, a certified copy of the diploma, the decision of the teachers' council adopting the mentor's report, the preparation for the practical part and proof that the costs were paid | c: PASSIVE | r: čl. 10 st. 1
+11.1 | d | EX | consists of a practical and an oral part | c: teacher or professional associate
+11.2 | o | K | takes the practical part by giving a lesson in the subject on the basis of a written preparation | c: teacher or professional associate
+11.3.a | o | K | takes the practical part by an empirical study on an educational subject, on the basis of the pedagogical institute's decision assigning the subject | c: pedagogue, social pedagogue or psychologist;together with b)
+11.3.b | o | K | takes the practical part by giving a lesson, carrying out a topic of pedagogy and psychology in the lessons of the class community | c: pedagogue, social pedagogue or psychologist;together with a)
+11.4 | o | K | uses in the empirical study at least one research method or technique (such as tests of ability, personality or knowledge, questionnaires and scales) on a sample of at least two classes | v: methods_min=1, classes_min=2 | r: čl. 11 st. 3 tač. a
+11.5.a | o | K | takes the oral part by explaining orally the lesson given or the empirical study | c: teacher or professional associate
+11.5.b | o | K | takes the oral part by a check of knowledge of the methodology of teaching the subject or field | c: teacher or professional associate
+11.5.c | o | K | takes the oral part by a check of knowledge of how the regulations on education are applied | c: teacher or professional associate
+11.6 | o | K | draws before the board a slip or card with the questions | c: in the oral part;for the checks of st. 5 b) and c) | r: čl. 11 st. 5
+11.7 | o | EB | prepares three more slips or cards than there are candidates before the same board | c: PASSIVE | v: count_above_candidates=3
+11.8 | o | K | carries out an empirical study on an educational subject assigned by a decision of the pedagogical institute and presents the results to the board | c: has passed the examination for a teacher and wishes to take that for a professional associate;'treba' | r: čl. 11 st. 3 tač. a
+11.9 | o | K | takes the methodology of teaching the subject or field | c: has passed the examination for a professional associate and wishes to take that for a teacher;'treba' | r: čl. 11 st. 5 tač. b
+11.10 | o | K | takes the practical part of st. 3 b) | c: social pedagogue who passed the professional examination in a preschool institution, for work in a primary or secondary school | r: čl. 11 st. 3 tač. b
+12.1 | d | EX | consists of a practical and an oral part | c: associate – teaching assistant (asistent u nastavi)
+12.2 | o | K | takes the practical part by presenting a professional topic of inclusive education assigned by a decision of the pedagogical institute | c: associate – teaching assistant (asistent u nastavi)
+12.3.a | o | K | takes the oral part by explaining orally the topic of the practical part | c: associate – teaching assistant (asistent u nastavi)
+12.3.b | o | K | takes the oral part by a check of knowledge of inclusive education | c: associate – teaching assistant (asistent u nastavi)
+12.3.c | o | K | takes the oral part by a check of knowledge of how the regulations on education are applied | c: associate – teaching assistant (asistent u nastavi)
+12.4 | o | K | draws before the board a slip or card with the questions | c: associate – teaching assistant (asistent u nastavi);in the oral part, for the checks of st. 3 b) and c) | r: čl. 12 st. 3
+12.5 | o | EB | prepares three more slips or cards than there are candidates before the same board | c: PASSIVE;examination of associates | v: count_above_candidates=3
+12.6 | o | K | takes the professional examination under čl. 11 | c: teacher or professional associate employed as an associate – teaching assistant | r: čl. 11
+13.1 | o | K | repeats the whole professional examination | c: failed the practical part;PASSIVE
+13.2 | o | K | submits an application for taking the examination again | c: failed the practical part | r: čl. 13 st. 1 | q: Kandidat iz prethodnog stava...ponovno polaganje stručnog ispita
+13.2 | x | MIN | sets the repeated examination before three months have passed | c: failed the practical part;PASSIVE;the text does not say from when the three months run | v: waiting_months_min=3 | r: čl. 13 st. 5 | q: koje ne može biti zakazano prije isteka roka od tri mjeseca
+13.3 | o | K | repeats the oral part | c: failed the oral part;PASSIVE | r: čl. 11 st. 5;čl. 12 st. 3
+13.4 | o | K | submits an application for taking again the part of the oral examination not passed | r: čl. 13 st. 3
+13.5 | p | K | repeats the examination at most once more | c: failed the practical part, the oral part or the whole examination | v: count_max=1 | q: U slučaju da kandidat ne položi...najviše jedan put
+13.5 | c | EB | sets the time of the repetition, not shorter than three months from the day of the previous examination | v: waiting_months_min=3, deadline_from=day of the previous examination | q: u roku koji utvrdi stručna komisija...prethodnog polaganja
+13.6 | o | K | repeats the training to gain the conditions for taking the professional examination | c: was marked 'nije položio-la' twice | v: failures=2 | r: čl. 5
+13.7 | d | EX | is held to have been failed | c: the candidate does not come to it, or declares before the lesson begins that he or she gives it up, or gives up after it has begun
+13.8 | p | MIN | postpones an examination already set | c: the candidate is prevented by illness or other justified reasons;PASSIVE | r: čl. 13 st. 9
+13.9 | c | MIN | decides on postponing the examination for other justified reasons | q: O odlaganju stručnog ispita iz drugih opravdanih razloga odlučuje Ministarstvo
+13.9 | o | MIN | tells the candidate of the postponement through the institution of the training, and the institution where the examination was set | q: o čemu obavještava kandidata...polaganje stručnog ispita
+14.1 | o | MIN | issues a certificate on form SI4 to the teacher or professional associate who has passed the professional examination | c: PASSIVE;the form, 21 x 30 cm, is part of the Rulebook and is not in the corpus | v: format_cm=21 x 30
+14.2 | p | teacher (nastavnik) or professional associate (stručni saradnik) | does educational or other professional work in an educational institution independently | c: after passing the professional examination
+15.1 | o | MIN | issues a certificate on form SI4a to the associate – teaching assistant who has passed the professional examination | c: PASSIVE;the form, 21 x 30 cm, is part of the Rulebook and is not in the corpus | v: format_cm=21 x 30
+15.2 | p | associate (teaching assistant; saradnik – asistent u nastavi) | does educational and other professional work in an educational institution and the work of a teaching assistant | c: after passing the professional examination
+16.1 | o | MIN | keeps the book of records of professional examinations passed by teachers, professional associates and associates
+16.2 | o | MIN | enters the data in permanent ink or with a document ballpoint pen | c: PASSIVE | q: Unos podataka...hemijskom olovkom
+16.2 | d | data in the book of records | are of permanent value | v: retention=permanent | q: oni su trajne vrijednosti
+16.3 | o | MIN | keeps the book on form SI5 | c: PASSIVE;the form, 28 x 40 cm, is part of the Rulebook and is not in the corpus | v: format_cm=28 x 40
+17 | o | TR | develops professionally in order to follow the discipline and pedagogical theory and practice and to deepen, acquire and apply new knowledge
+18.1 | d | further professional development (stručno usavršavanje) | is individual or collective
+18.2 | d | bearers of further professional development (nosioci stručnog usavršavanja) | are primary and secondary schools, pupils' residences, higher education institutions that educate teachers, professional associates, associates and educators, the pedagogical institute and the ministry
+19..a | d | individual professional development | (a) the constant following of professional literature
+19..b | d | individual professional development | (b) consultations with the director, the assistant director and the pedagogue and an exchange of opinions and experience
+19..c | d | individual professional development | (c) a model lesson (ogledni čas) in the school
+19..d | d | individual professional development | (d) publishing
+19..e | d | individual professional development | (e) scientific research
+20 | d | collective professional development | covers the forms of items (1) to (3), for teachers, professional associates and associates of primary and secondary schools and educators in pupils' residences | q: Kolektivno stručno usavršavanje...obuhvata
+20.1 | d | collective professional development | (item 1) attendance at model lessons of teachers, professional associates and associates in primary and secondary schools
+20.2 | d | collective professional development | (item 2) taking part in the work of the professional organs of the educational institution
+20.3 | d | collective professional development | (item 3) taking part in trainings, seminars, courses, scientific excursions, study trips and the like
+21.1 | o | PI | sets the plan and programme of further professional development before the school year begins and sends it to the educational institution | v: deadline_from=counted back from the start of the school year
+21.2 | o | PI | works on individual and collective professional development by organising seminars, trainings, model lessons and other forms for all staff or for teachers of certain subjects or professions | c: independently and together with the teachers' council, the pedagogical council of the pupils' residence and higher education institutions that educate teachers
+21.3 | c | TC | adopts the programme under which professional development is organised and carried out | c: in a pupils' residence its pedagogical council (pedagoško vijeće);as the rules of the school or residence say;the programme is part of the annual programme of the school
+22.1 | o | teacher (nastavnik) | holds a model lesson before teachers, professional associates, associates and the director, who evaluates it | c: has passed the professional examination;in a four-year cycle | v: count=1, period_years=4 | q: Nastavnik koji ima položen stručni ispit obavezan je da održi ogledni čas...koji evaluira ogledni čas … u četverogodišnjem ciklusu
+22.1 | o | teacher (nastavnik) | attends lessons and takes an active part in analysing the model lesson | c: has passed the professional examination;in each year in which he or she holds no model lesson;in a four-year cycle | v: period_years=4 | q: da prisustvuje nastavnim časovima...u četverogodišnjem ciklusu
+22.2 | o | DIR | reports to the teachers' council on the model lessons held | r: čl. 22 st. 1 | q: Direktor škole na Nastavničkom vijeću podnosi izvještaj o realizovanim oglednim časovima
+22.2 | c | TC | confirms the director's report on the model lessons held | q: koje Nastavničko vijeće potvrđuje
+23.1 | o | TR | attends regularly a professional seminar or another suitable form of professional development organised by the pedagogical institute, educational institutions, professional associations, international organisations and others
+23.2 | o | organiser of professional development (organizator stručnog usavršavanja) | issues a confirmation or certificate of participation
+23.3 | o | EI | keeps records of participation in professional development | c: PASSIVE
+24 | p | K | takes the professional examination in the canton under the same conditions of this Rulebook | c: from anywhere in Bosnia and Herzegovina
+25.1 | o | person who passed the professional examination in another state (lice koje je položilo stručni ispit po programu druge države) | takes the part on the regulations on education of the canton | c: has proof of being qualified to work independently in educational institutions
+25.2 | o | person who passed the professional examination in another state (lice koje je položilo stručni ispit po programu druge države) | encloses with the application proof of the professional examination passed and the programme of the examination of that state, in the original and a translation certified by a court interpreter | r: čl. 25 st. 1
+26 | c | MIN | decides disputes under the Rulebook
+27.1 | d | RB | ends the application of the rulebook of the same name of 3/20 | c: from the entry into force of this Rulebook
+27.2 | d | RB | enters into force on the day after its publication in the canton's gazette | v: in_force_days_after_publication=1
+@ canton-zenicko-dobojski/{pravilnik-o-izboru-i-imenovanju-direktora-osnovne|pravilnik-o-izboru-imenovanju-i-razrjesenju-direktora-srednje}-skole
+1 | d | RB | regulates the choice, appointment and dismissal of directors of {primary|secondary} schools and applies in all {primary|secondary} schools in the canton that are public institutions in state ownership | r: LAW čl. {97 st. 3|140 st. 3}
+2 | d | RB | the grammatical forms for the masculine or feminine gender cover both genders
+3..a | d | DIR | is the management organ (organ rukovođenja) of the {primary|secondary} school
+3..b | d | AD | is a teacher or professional associate employed in the school for an indefinite time, chosen on the proposal of the director with the consent of the ministry | r: čl. 16 st. 2
+3..c | d | ACT | is a teacher or professional associate who does the director's work while the director is {temporarily prevented|prevented}, employed for an indefinite time and appointed on the proposal of the school board with the consent of the ministry | c: the definition has only the case of a director who is prevented, čl. 15 also that of a vacancy | r: čl. 15;LAW čl. {103|146}
+3..d | d | {PS|SS} | is {the school a pupil attends as the first school, which gives the basic knowledge, skills, habits and abilities needed for life and work or for further schooling|the institution of secondary education and upbringing of pupils or learners who have finished primary school}
+3..e | d | teacher (nastavnik) | is a person qualified to teach, that is, for educational work with children, young people and adults, who should have a broad general education, {know well the subject taught, |}know the psychological, pedagogical, didactic and methodological basis of teaching and have the human qualities for the profession
+3..f | d | professional associate (stručni saradnik) | is a person qualified for pedagogical, psychological, pedagogical-psychological and other work in the {primary|secondary} school
+3..g | d | SB | is the governing organ (organ upravljanja) of the {primary|secondary} school
+3..h | d | TC | is the professional organ of the school, made up of all teachers and professional associates and led by the director
+3..i | d | TCX | is made up of all employees of the school
+3..j | d | PC | is made up of democratically chosen representatives of the parents of each class, who work together for direct cooperation with the school's organs, the local and wider community and domestic and foreign governmental and non-governmental organisations, to make the school's work more effective
+4.1 | c | DIR | leads the {primary|secondary} school | r: LAW čl. {97|140} st. 1
++ the conditions of the list apply together
+4.2.a | o | CD | meets the conditions on education for a teacher or professional associate in a {primary|secondary} school | r: LAW čl. {97|140} st. 2 tač. a
+4.2.b | o | CD | has at least five years of service in teaching or the educational process, and stands out by his or her work, the ability to organise the school's educational work and in pedagogical theory and practice, shown by measurable indicators or relevant documentation | v: service_years_min=5 | r: LAW čl. {97|140} st. 2 tač. b
+[P] 4.2.c | o | CD | has at least the VI degree of education or a finished Bologna study of at least 180 ECTS credits | v: degree_min=6, ects_credits_min=180 | r: LAW čl. 97 st. 2 tač. c
+[S] 4.2.c | o | CD | has at least the VII degree of education or a finished Bologna study of at least 240 ECTS credits | c: director of a secondary school other than a grammar school | v: degree_min=7, ects_credits_min=240 | r: LAW čl. 140 st. 2 tač. c | q: da ima najmanje VII stepen...najmanje 240 ECTS bodova
+[S] 4.2.c | o | CD | has at least the VII degree of education or a finished Bologna study of at least 300 ECTS credits | c: director of a grammar school (gimnazija) | v: degree_min=7, ects_credits_min=300 | r: LAW čl. 140 st. 2 tač. d | q: da ima najmanje VII stepen stručne spreme...300 ECTS bodova za direktora gimnazije
+5..a | o | CD | gives a certified and signed statement of not being a member of a body or organ of any political party and of not acting politically while in office (by party instructions, work in party bodies, organising or appearing at political meetings, or any public support of party positions) | c: besides the conditions of the Law | r: LAW čl. {98|141} st. 1 tač. a
+5..b | o | CD | gives a certified and signed statement of not holding another position that could lead to a conflict of interest | c: besides the conditions of the Law;the Law does not name this statement | r: LAW čl. {98|141} st. 1
+5..c | o | CD | gives a certified and signed statement of not being related in any way to the members of the school board | c: besides the conditions of the Law;no degree of kinship is given | r: LAW čl. {98|141} st. 1 tač. b
++
+6 | c | GOV | appoints the commission on political activity: five members, one of them the president, two on the proposal of the Assembly's committee for education, science, culture and sport, one on the proposal of each of the two trade unions (of primary, and of secondary and higher education), and one from the ministry on the minister's proposal | v: count=5, count_assembly_committee=2, count_trade_unions=2, count_ministry=1 | r: LAW čl. {98|141} st. 2 | q: Komisiji koju imenuje Vlada...na prijedlog ministra Ministarstva
+6 | o | any person | sends reports or information on political activity of a person who signed the statement to the commission | c: PASSIVE | r: čl. 5 tač. a | q: Sve prijave, odnosno informacije...dostavljaju se Komisiji
+6 | o | POL | considers all statements in the report and sends its opinion to the cantonal inspection for education and science for further action | r: LAW čl. {98|141} st. {2|3} | q: koja će razmotriti sve navode...na daljnje postupanje
+7.1 | o | SB | carries out the choice and appointment of the director by the principles of legality, openness and transparency, quality, representation in employment and independent checking, in accordance with the laws | r: LAW čl. {98 st. 7|141 st. 9}
+7.2 | c | SB | appoints the director of the {primary school|secondary school (the text: of all secondary schools)} | r: LAW čl. {97|140} st. 3
+7.3 | d | SB | appoints the director for four years | v: period_years=4 | r: LAW čl. {98 st. 6|141 st. 7}
+7.4 | p | SB | appoints the same person director of the school for one more{| consecutive} term | c: after the current term has ended | v: reelections_max=1 | r: LAW čl. {98 st. 6|141 st. 7}
+7.5 | x | SB | appoints a person director of the same school for more than two consecutive terms | v: consecutive_terms_max=2 | r: LAW čl. {98 st. 6|141 st. 7}
+7.6.a | x | SB | {finally appoints|appoints} as director or acting director a person found, in the procedure set by law and on medical documentation, to suffer from a mental or infectious disease or to be addicted to alcohol or other opiates | c: to be regulated in more detail by the rules of the school | r: LAW čl. {98 st. 10 tač. a|141 st. 12 tač. a}
+7.6.b | x | SB | {finally appoints|appoints} as director or acting director a person against whom an indictment has been confirmed or a final judgment or measure imposed for OFFENCE | v: prison_months_min=3 | r: LAW čl. {98 st. 10 tač. b|141 st. 12 tač. b}
+7.6.c | x | SB | {finally appoints|appoints} as director or acting director a member of an organ of legislative, executive or judicial power, an adviser under the law on conflict of interest, or a member of an organ or body of a political party | r: {LAW čl. 98 st. 1 tač. a|LAW čl. 141 st. 12 tač. c}
+7.6.d | x | SB | {finally appoints|appoints} as director or acting director a person against whom criminal proceedings have been started | c: any offence | r: LAW čl. {98 st. 10 tač. c|141 st. 12 tač. d}
+7.6.e | x | SB | {finally appoints|appoints} as director or acting director a person who did not get the consent of the Government of the canton | c: the consent for an acting director is the ministry's by čl. 15 st. 1 | r: {LAW čl. 98 st. 10 tač. d|LAW čl. 140 st. 3};čl. 15 st. 1
+8.1 | c | SB | starts the procedure by deciding to publish a competition for director
+8.2 | o | SB | publishes the competition at least three months before the director's term ends and tells the ministry | v: deadline_months_min=3, deadline_from=counted back from the end of the director's term | r: LAW čl. {97 st. 3|141 st. 8} | q: Školski odbor će objaviti konkurs...prije isteka mandata direktora … o čemu obavještava Ministarstvo
+8.2 | o | SB | keeps the competition open for 15 days from its publication | v: deadline_days=15, deadline_from=publication of the competition | q: bit će otvoren petnaest (15) dana od dana objavljivanja
+8.3 | o | SB | tells all participants in writing how the procedure goes on | c: after seeing the applications received
+8.4 | o | CD | presents the programme of work at the session of the parents' council and at that of the teachers' council in extended composition | q: Na sjednici vijeća roditelja...prezentiraju svoj program rada
+8.4 | o | PC | votes after the candidates have presented their programmes | c: PASSIVE;also the teachers' council in extended composition | r: čl. 10 st. 2 | q: nakon čega se pristupa glasanju
+8.5 | o | DIR | signs and certifies the minutes of the sessions{, with their course and the results of the vote| with their course and results}, which go to the school board | c: the text does not except a director who is also a candidate | r: čl. 8 st. 4
+8.6 | o | SB | makes the decision on the choice of the director, which states the time limit for an appeal | c: the time limit itself is not given
+8.7 | o | SB | makes the final decision on the choice of the director | c: after the time limit for an appeal has expired
+8.8 | o | S | sends the ministry the request for the prior consent of the Government of the canton to the chosen candidate, with the documentation of čl. 11 | v: deadline_days=8, deadline_from=the final decision on the choice of the director | r: čl. 11
+8.9 | o | SB | makes the decision on the appointment of the director | c: after the Government of the canton has given its consent | r: LAW čl. {97|140} st. 3
+8.10 | o | S | sends the ministry the decision on the appointment of the director | v: deadline_days=8, deadline_from=appointment of the director
+8.11 | c | MIN | supervises the procedure for the choice and appointment of the director | r: LAW čl. {98 st. 8|141 st. 10}
+9 | o | SB | states in the text of the competition: a) the name and address of the institution, b) the conditions for the choice and appointment, c) the time limit for applications, d) the time for which the appointment is made, e) the documents to be enclosed, f) how and when the candidates are told of the results, g) that applications that are unsigned, incomplete or late will not be considered | c: PASSIVE
+9 | + | Read: the action names every item a) to g).
+10.1 | o | SB | makes the decision on the choice of the director only when a majority of its members is present | v: fraction_above_present=1/2 | q: Školski odbor može donijeti Odluku...prisutna na sastanku
+10.1 | o | SB | declares the decision final only if a majority of its members voted for it | v: fraction_above=1/2 | r: LAW čl. {95|138} st. 2 | q: odluka će biti proglašena konačnom...u korist odluke
+10.2 | o | SBM | obtains in writing and supports at the session of the school board the reasoned proposal of the parents' council or of the school's employees | c: before the procedure for the choice and appointment;the proposal is obtained by a direct and secret vote of {the members present|all interested members} at the session of the parents' council, or of the employees at the session of the teachers' council in extended composition;the Law speaks of {all interested members|all members present} | r: LAW čl. {98 st. 4|141 st. 5}
+10.3 | o | SB | tells all participants in the competition in writing of the decision on the choice | v: deadline_days=8, deadline_from=the decision of the school board
+10.4 | o | SB | sends the ministry the decision on the final choice of the director | c: after the time limit for an appeal has expired
+11..a | o | S | encloses with the reasoned request for the Government's prior consent the decision of the school board on the choice of the director | r: čl. 8 st. 8
+11..b | o | S | encloses the curriculum vitae of the chosen candidate | r: čl. 8 st. 8
+11..c | o | S | encloses the minutes of the session of the teachers' council in extended composition, signed and certified by the school | r: čl. 8 st. 8
+11..d | o | S | encloses the minutes of the session of the parents' council, signed and certified by the school | r: čl. 8 st. 8
+11..e | o | S | encloses proof that before the courts in Bosnia and Herzegovina no indictment has been confirmed and no final judgment or measure imposed for OFFENCE | v: prison_months_min=3 | r: čl. 7 st. 6 tač. b
+11..f | o | S | encloses the candidate's extract from the register of births | r: čl. 8 st. 8
+11..g | o | S | encloses the candidate's certificate of citizenship | r: čl. 8 st. 8
+11..h | o | S | encloses the candidate's certificate of no convictions (uvjerenje o nekažnjavanju) | r: čl. 8 st. 8
+11..i | o | S | encloses a certified copy of the candidate's diploma | r: čl. 8 st. 8
+11..j | o | S | encloses a certified copy of the candidate's certificate of the professional examination | c: čl. 4 does not name the professional examination as a condition | r: čl. 8 st. 8
+11..k | o | S | encloses the statements of čl. 5 | r: čl. 5
+12.1 | d | rights and duties of the director from employment | are governed by the law and the collective agreement for {primary|secondary} education | r: LAW čl. {98 st. 9|141 st. 11}
+12.2 | o | SB | carries out the procedure for choosing a director | c: the director meets one of the conditions for retirement during the term
+12.3 | o | DIR | exercises all rights from employment before meeting one of the conditions for retirement
+12.4 | o | S | completes the whole procedure for the choice and appointment of a director before the director meets one of the conditions for retirement
+13.1.a | d | office of director (dužnost direktora) | ends when the term expires | r: LAW čl. {101|144} st. 1 tač. a
+13.1.b | d | office of director (dužnost direktora) | ends at the director's own request | r: LAW čl. {101|144} st. 1 tač. b
+13.1.c | d | office of director (dužnost direktora) | ends by dismissal | r: LAW čl. {101|144} st. 1 tač. c
+13.1.d | d | office of director (dužnost direktora) | ends if carrying out the director's decision or act breached the rights of employees or harmed the property of the school, or if the director's conduct harmed the pupils, their parents{| or guardians} or the community | r: LAW čl. {101|144} st. 1 tač. d
+13.1.e | d | office of director (dužnost direktora) | ends when {the conditions|one of the conditions} for the end of employment by retirement are met | r: LAW čl. {101|144} st. 1 tač. e
+13.1.f | d | office of director (dužnost direktora) | ends in other cases set by law, implementing acts and the rules of the school | r: LAW čl. {101|144} st. 1 tač. f
+13.2 | c | SB | makes the final decision on the end of the office of director | c: in exceptional cases of not acting by the instructions and guidelines of the ministry also on the reasoned proposal of the minister | r: LAW čl. {101|144} st. 2
+13.3 | o | SB | dismisses the director before the end of the term for clearly stated reasons | c: breach of the law, professional incompetence and negligence | r: LAW čl. {102|145} st. 2
++ before the end of the term
+13.4.a | o | SB | dismisses the director | c: it is established that the director does not fulfil the duties under the Law | r: LAW čl. {102|145} st. 1 tač. a
+13.4.b | o | SB | dismisses the director | c: it is established, in the procedure set by law and on medical documentation, that the director suffers from an infectious or mental disease or is addicted to {alcohol and other opiates|opiates};to be regulated in more detail by the rules of the school | r: LAW čl. {102|145} st. 1 tač. b
+[P] 13.4.c | o | SB | dismisses the director | c: the director is sentenced to serve more than three months of prison;from the day the sentence begins | v: prison_months_above=3 | r: LAW čl. 102 st. 1 tač. c
+[P] 13.4.d | o | SB | dismisses the director | c: a security, educational or protective measure of more than three months is imposed on the director;from the start of the measure | v: measure_months_above=3 | r: LAW čl. 102 st. 1 tač. d
+[S] 13.4.c | o | SB | dismisses the director | c: a final judgment or measure has been imposed for an offence for which the criminal code in force allows prison of three months or more | v: prison_months_min=3 | r: LAW čl. 145 st. 1 tač. c
+13.4.{e|d} | o | SB | dismisses the director | c: it is established that the school or the director is responsible for a {misdemeanour|serious misdemeanour (teži prekršaj)} under the Law | r: LAW čl. {102|145} st. 1 tač. {e|d}
+13.4.{f|e} | o | SB | dismisses the director | c: it is established that the school does not carry out the curriculum, or does so with established and unremedied shortcomings and irregularities | r: LAW čl. {102|145} st. 1 tač. {f|e}
+13.4.{g|f} | o | SB | dismisses the director | c: the director does not act on an order or measure of a court, the ministry or the education inspector to remedy irregularities, or acts against acts of a court{, the ministry|, or instructions, directions or guidelines of the ministry}, the pedagogical institute or the competent education inspection | r: LAW čl. {102|145} st. 1 tač. {g|f}
+13.4.{h|g} | o | SB | dismisses the director | c: the school board or the ministry establishes that the director works carelessly and unprofessionally | r: LAW čl. {102|145} st. 1 tač. {h|g}
+13.4.{i|h} | o | SB | dismisses the director | c: the director, acting against the law and bylaws, makes the work of the school's professional organs and of the school board impossible | r: LAW čl. {102|145} st. 1 tač. {i|h}
+13.4.{j|i} | o | SB | dismisses the director | c: the director sends the ministry inaccurate data on the number of classes, pupils, lessons and employees | r: LAW čl. {102|145} st. 1 tač. {j|i}
+13.4.{k|j} | o | SB | dismisses the director | c: the director punishes physically, belittles or insults pupils, employees or parents, or harms by improper conduct the reputation of the school, of the education worker and of society;regulated in more detail by the ministry's rulebook on house rules with the code of ethics | r: LAW čl. {102|145} st. 1 tač. {k|j}
+13.4.{l|k} | o | SB | dismisses the director | c: during the term the director does not meet the conditions, or it is established that documents or statements handed in for the competition are not authentic | r: LAW čl. {102|145} st. 1 tač. {l|k}
+13.4.{m|l} | o | SB | dismisses the director | c: {in other cases in accordance with the Law|there are irregularities in other cases in accordance with the Law} | r: LAW čl. {102|145} st. 1 tač. {m|l}
++
+13.5 | p | MIN | starts an initiative to dismiss the director of a public school | c: also the teachers' council, the parents' council and any member of the school board | q: Inicijativu za razrješavanje dužnosti direktora javne...članova školskog odbora
+13.5 | p | founder (osnivač) | starts an initiative to dismiss the director of a private school | c: čl. 1 applies the Rulebook only to public schools | r: čl. 1 | q: privatnoj školi inicijativu može pokrenuti i osnivač škole
+13.6 | c | SB | decides on the dismissal of the director | q: Školski odbor donosi Odluku o razrješenju direktora
+13.6 | p | DIR | appeals against the decision on the dismissal within the time limit set by law | c: the text names neither the appellant nor the organ that decides | q: na koju postoji pravo žalbe u zakonski predviđenom roku
+13.7 | o | SB | considers the initiative for dismissal and tells the one who made it, and always the founder or the ministry, of its final decision | r: čl. 13 st. 5
+13.8 | o | SB | suspends the director by urgent procedure until the final decision under the law | c: breach of the law, professional incompetence or negligence | r: LAW čl. {102|145} st. 2
+13.9 | p | DIR | exercises rights in accordance with the law and the collective {agreements|agreement} | c: suspended | r: LAW čl. {102 st. 3|145 st. 2}
+13.10 | o | SB | decides to suspend the director until the criminal proceedings end{|, and tells the ministry in writing} | c: an indictment has been confirmed against the director for an offence for which the criminal code in force allows prison of three months or more;by the Law the school tells the founder, who decides on the suspension | v: prison_months_min=3 | r: LAW čl. {102 st. 4|145 st. 3}
+13.11 | o | SB | suspends the director until the end of the procedure | c: while a procedure for the dismissal of the director is under way | r: LAW čl. {102 st. 5|145 st. 4}
+13.12 | o | SB | authorises the assistant director, or a teacher or professional associate who meets the conditions for director, to do the director's work that cannot be delayed | c: while the director is suspended{;the Law names only a teacher or professional associate|} | r: LAW čl. {102 st. 6|145 st. 5}
+14 | o | S | assigns the director, with priority, to work in the school where he or she was employed before the appointment, on the tasks of the employment contract | c: the director is not chosen again after the term ends;PASSIVE | r: LAW čl. {100|143} st. 4 | q: Direktor škole koji nakon isteka mandata...prema ugovoru o radu
+14 | o | S | assigns the director to another post that matches the degree of education and the occupation | c: the director is not chosen again after the term ends;the assignment to the earlier post is not possible;PASSIVE | q: ako to nije moguće raspoređuje se...zanimanja/zvanja
+15.1 | p | SB | appoints as acting director, for at most six months, a teacher or professional associate employed in the school for an indefinite time | c: with the prior consent of the ministry | v: period_months_max=6 | r: LAW čl. {103|146} st. 4
+15.2 | d | acting director (vršilac dužnosti direktora) | is appointed without a public competition{| (so also the Law)} | r: LAW čl. {103|146} st. 1
+15.3 | p | ACT | has the same rights and duties as a director | r: LAW čl. {103|146} st. 7 | q: Vršilac dužnosti direktora ima ista prava i obaveze kao direktor
+15.3 | o | ACT | meets the same conditions as a candidate for director | r: čl. 4;čl. 5 | q: mora da ispunjava...direktora škole
+15.4.a | o | S | encloses with the request for consent to an acting director the decision of the school board on the choice | c: 'treba da sadrži' | r: čl. 15 st. 1
+15.4.b | o | S | encloses proof that before the courts in Bosnia and Herzegovina no indictment has been confirmed and no final judgment or measure imposed on the candidate for OFFENCE | c: 'treba da sadrži' | v: prison_months_min=3 | r: čl. 7 st. 6 tač. b
+15.4.c | o | S | encloses the statements of čl. 5 | c: 'treba da sadrži' | r: čl. 5
+15.4.d | o | S | encloses a registered and certified statement of the school that the documentation in the personal file of the candidate for acting director exists and is accurate | c: 'treba da sadrži' | r: čl. 15 st. 1
+15.5 | o | MR | appoints the acting director by a special decision | c: the school board, not performing its duties, does not fill the post of director within three months of starting the procedure | v: deadline_months=3, deadline_from=start of the procedure | r: LAW čl. {103|146} st. 2
+16.1 | p | {PS|SS} | appoints an assistant director in accordance with the pedagogical standards for {primary|secondary} schools
+16.2 | c | SB | appoints as assistant director a teacher or professional associate employed in the school for an indefinite time | c: on the proposal of the director;with the consent of the ministry
+16.3.a | o | S | encloses with the request for consent to an assistant director the decision of the school board on the choice | c: 'treba da sadrži' | r: čl. 16 st. 2
+16.3.b | o | S | encloses proof that before the courts in Bosnia and Herzegovina no indictment has been confirmed and no final judgment or measure imposed on the candidate for OFFENCE | c: 'treba da sadrži' | v: prison_months_min=3 | r: čl. 16 st. 2
+16.3.c | o | S | encloses the statements of čl. 5 | c: 'treba da sadrži' | r: čl. 5;LAW čl. {98|141} st. 1
+16.3.d | o | S | encloses a registered and certified statement of the school that the documentation in the personal file of the candidate for assistant director exists and is accurate | c: 'treba da sadrži' | r: čl. 16 st. 2
+16.4 | o | SB | states in the reasons of the decision on the choice of the assistant director the number of classes or educational groups{ in the central and branch schools|}, and the share or hours of an assistant director that the school is entitled to under the pedagogical standards | c: 'treba navesti'
+16.5 | d | rules of the school (Pravila škole) | set the procedure for appointing the assistant director and his or her functions and responsibilities
+17 | d | rules of the school (Pravila škole) | regulate every other question of the choice and appointment of the director, and may not be contrary to the law and this Rulebook
+18.1 | d | RB | ends the rulebook on the appointment of school directors (2/08, 1/12) | c: from the entry into force of this Rulebook
+18.2 | d | RB | enters into force on the day of its adoption | c: adopted on 8. 6. 2021, published on 5. 7. 2021 | v: in_force_days_after_adoption=0 | q: Ovaj Pravilnik će stupiti na snagu danom donošenja
+18.2 | o | MIN | publishes the Rulebook in the canton's gazette | c: PASSIVE | q: objavit će se u „Službenim novinama Zeničko-dobojskog kantona“
+@ canton-zenicko-dobojski/pravilnik-o-pedagosko-strucnom-nadzoru-u-{osnovnoj|srednjoj}-skoli
+1 | d | RB | regulates the contents, manner and time of pedagogical supervision in {primary schools|secondary schools and the pupils' residence} in the canton, its segments, the duties of the school, the structure of the methodologies for following, evaluating and marking the work of the director and the assistant director, how they are evaluated and marked, and the rights and duties of those supervised | r: LAW čl. {90 st. 6|133 st. 6}
+2.1 | x | any person | discriminates on grounds of sex, race, physical or other defect, marital status, colour, language, religion or belief, political or other opinion, national, ethnic or social origin, connection with a national community, property, birth or another status | c: in organising and carrying out the activities the Rulebook governs;PASSIVE
+2.2 | d | RB | terms in the masculine or feminine gender cover both genders
+3..a | d | pedagogical supervision (pedagoško-stručni nadzor) | covers the supervision of planning and programming the work of the {school|school or pupils' residence}, of the organisation and giving of lessons, of the work of teachers, professional associates and {associates|associates or educators in the residence}, and of the director and assistant director, to improve educational work | r: čl. 4 st. 1;LAW čl. {90|133} st. 1
+3..b | d | DIR | is the person who answers for all forms of educational work the Rulebook governs, as the management organ of the {school|school or pupils' residence}, with the rights and duties set by the Law | r: LAW čl. {99|142}
+3..c | d | AD | is a teacher or professional associate employed in the school for an indefinite time, chosen on the proposal of the director with the consent of the ministry
+3..d | d | ACT | is a teacher or professional associate who does the director's work while the director is temporarily prevented, employed for an indefinite time and appointed on the proposal of the school board with the consent of the ministry | r: LAW čl. {103|146}
+3..e | d | {PS|SS} | is {the school a pupil attends as the first school, which gives the basic knowledge, skills, habits and abilities needed for life and work or for further schooling|the institution of secondary education and upbringing of pupils or learners who have finished primary school}
+[S] 3..f | d | pupils' residence (dom učenika) | is an institution that gives pupils accommodation, meals, educational work, care for health, and cultural, entertainment, sports and recreational activities
+3..{f|g} | d | annual programme of the school (godišnji program rada) | is the document with the whole plan and programme of work of the {school|school or pupils' residence} for one school year
+3..{g|h} | d | methodology for the director (Metodologija praćenja, vrednovanja i ocjenjivanja rada direktora) | covers the elements followed and the way of evaluating the work of the director of the {school|school or pupils' residence}, and is the basis for the supervision minutes and the evaluation sheet, which is part of the decision on the mark | r: čl. 7
+3..{h|i} | d | methodology for the assistant director (Metodologija praćenja, vrednovanja i ocjenjivanja rada pomoćnika direktora) | covers the elements followed and the way of evaluating the work of the assistant director, and is the basis for the supervision minutes and the evaluation sheet, which is part of the decision on the mark | r: čl. 7
+3..{i|j} | d | evaluation sheet (evaluativni list) | is the form that is part of the decision on the mark of the director and of the assistant director in the school year
+3..{j|k} | d | decision on the mark (rješenje o ocjeni rada) | is an act deciding an administrative matter, made in writing on the prescribed form | r: čl. 8
+4.1 | d | pedagogical supervision (pedagoško-stručni nadzor) | covers the supervision of planning and programming the work of the {school|school or pupils' residence}, of the organisation and giving of lessons, of the work of teachers, professional associates and {associates|associates or educators in the residence}, and of the director and assistant director, to improve educational work | r: LAW čl. {90|133} st. 1
+4.2 | o | PI | carries out pedagogical supervision at least twice in the school year: at the end of the first half-year and at the end of the school year | v: count_per_year_min=2 | r: LAW čl. {90|133} st. 4
+4.3 | c | PI | carries out pedagogical supervision in the {primary school|secondary school and the pupils' residence} | r: LAW čl. {90|133} st. 2
+5.1.a | o | PI | follows the work of the director and the assistant director | r: LAW čl. {90 st. 3 tač. d|133 st. 3 tač. c}
+5.1.b | o | PI | follows the application and carrying out of the curriculum, its aims, tasks, contents, extent, forms, methods and procedures of educational work | r: LAW čl. {90 st. 3 tač. a|133 st. 3 tač. b}
+5.1.c | o | PI | follows and inspects the material and technical conditions for teaching and other direct educational work under the pedagogical standards and norms
+5.1.d | o | PI | inspects the records and documentation kept in the {school|school or pupils' residence}
+5.1.e | o | PI | inspects the general, staff and material conditions for work during the school year
+5.1.f | o | PI | inspects the personal, work and development documentation of teachers, professional associates and associates, that is, the results of following, evaluating and marking their work
+5.1.g | o | PI | follows and inspects the records of the professional development of teachers, professional associates and associates
+5.1.h | o | PI | follows the use of teaching technology and the organisation of training of teachers, professional associates and associates for new teaching methods and technology | r: LAW čl. {90 st. 3 tač. c|133 st. 3 tač. d}
+5.1.i | o | PI | gives professional help in planning, programming and organising educational work and in marking and advancing all pupils | r: LAW čl. {90 st. 3 tač. e|133 st. 3 tač. a}
+5.1.j | o | PI | follows and studies the educational work in the {school|school or pupils' residence} for an analysis of the canton's education system and proposes measures to improve and develop it | r: LAW čl. {90 st. 3 tač. b|133 st. 3 tač. e}
+5.2 | o | PI | makes minutes during the supervision | c: PASSIVE | r: LAW čl. {90|133} st. 5
+5.3 | o | PI | records in the minutes all elements of following the work of the director or the assistant director set by the methodologies | r: čl. 7
+5.4 | o | PI | submits to the ministry a summary report on the supervision, with a qualitative analysis of the state of the schools and clearly defined proposals to improve educational work | r: LAW čl. {90|133} st. 7;čl. 8 st. 8
+6.1 | o | {PS|SH} | lets the supervision be carried out without hindrance and the documentation and records on the subject of the supervision be inspected
+6.2 | o | PI | carries out the supervision in the presence of the director and the assistant director{| of the school, or of the director of the pupils' residence} | c: PASSIVE
+6.3 | o | PI | carries out the supervision in the presence of the acting director | c: in exceptional cases;PASSIVE | q: U izuzetnim slučajevima...vršioca dužnosti direktora
+6.3 | o | PI | carries out the supervision in the presence of a person authorised by a decision of the director | c: justified absence of the director;there is no assistant director;PASSIVE | q: u slučaju opravdanog odsustva direktora...ovlašteno od strane direktora škole
+6.4 | o | {PS|SH} | files the minutes of the supervision in the archive in the prescribed manner
+7.1 | d | methodology for the director (Metodologija praćenja, vrednovanja i ocjenjivanja rada direktora) | covers the elements followed and the way of evaluating the work of the director of the {school|school or pupils' residence}
+7.2 | d | methodology for the assistant director (Metodologija praćenja, vrednovanja i ocjenjivanja rada pomoćnika direktora) | covers the elements followed and the way of evaluating the work of the assistant director
+7.3 | o | PI | fills in the methodologies, as evaluation sheets, at the end of the school year on the basis of what the supervision minutes record | c: PASSIVE;the methodologies are also the basis for the minutes | r: čl. 7 st. 1;čl. 7 st. 2
+7.4 | o | PI | fills in the evaluation sheets by giving points | c: PASSIVE;the sheets are part of the decision on the mark | r: čl. 8 st. 1
+7.5 | d | methodologies (Obrazac 1 and Obrazac 2) | are part of the Rulebook: form 1 for the director{| of the school or pupils' residence}, form 2 for the assistant director | c: the forms with the points are not in the corpus
++ mark of the director or assistant director after the points of the evaluation sheets
+8.1.a | d | mark 'naročito se ističe' (outstanding) | is given for 143 to 150 points | v: points_min=143, points_max=150 | r: čl. 7 st. 4
+8.1.b | d | mark 'ističe se' (distinguished) | is given for 126 to 142 points | v: points_min=126, points_max=142 | r: čl. 7 st. 4
+8.1.c | d | mark 'dobar' (good) | is given for 101 to 125 points | v: points_min=101, points_max=125 | r: čl. 7 st. 4
+8.1.d | d | mark 'zadovoljava' (satisfactory) | is given for 91 to 100 points | v: points_min=91, points_max=100 | r: čl. 7 st. 4
+8.1.e | d | mark 'ne zadovoljava' (unsatisfactory) | is given for up to 90 points | v: points_max=90 | r: čl. 7 st. 4
++
+8.2 | o | PI | makes the decision on the mark of the director and of the assistant director every school year, at the latest by 15 September of the current year | v: deadline_annual=15 September
+8.3 | o | PI | makes the decision on the mark only for a person who did the work of director or assistant director for at least six months without a break in the teaching year | v: period_months_min=6
+8.4 | o | AD | is subject to marking | c: does not work as assistant director with the full norm, but with at least 50 % of it | v: percent_min=50
+8.5 | o | PI | delivers the decision on the mark officially by post to the address of the school | c: PASSIVE
+8.6 | o | PI | delivers the first copy of the decision to the director or the assistant director | c: PASSIVE | q: Prvi primjerak rješenja...pomoćniku direktora
+8.6 | o | PI | delivers the second copy of the decision to the school board for its information | c: PASSIVE | q: drugi primjerak na uvid Školskom odboru
+8.7 | o | PI | keeps the third copy of the decision in the supervision file of the school year
+8.8 | o | PI | sends the ministry the summary report on the marks of directors and assistant directors at the latest by 30 September of the current school year, with a qualitative analysis of the state of the schools and clearly defined proposals | v: deadline_annual=30 September | r: čl. 5 st. 4
+8.9 | p | DIR | appeals against the decision on the mark to the director of the pedagogical institute | c: also the assistant director;the text does not name who appeals | v: deadline_days=15, deadline_from=receipt of the decision | r: čl. 8 st. 11
+8.10 | o | PID | decides on the appeal by a decision within 15 days | v: deadline_days=15 | r: čl. 8 st. 9
+8.11 | p | DIR | appeals to the ministry, as the second instance, against the decision of the pedagogical institute on the mark | c: also the assistant director;the text does not say whether this is the first decision or the one on the appeal to the director of the institute | v: deadline_days=15, deadline_from=receipt of the decision | r: čl. 8 st. 9;čl. 8 st. 10
+8.12 | o | MIN | forms a commission of an education inspector from the inspection for education and science, a supervisor of another school from the pedagogical institute and an expert adviser from the ministry | c: after receiving the appeal;a member comes from the institute whose decision is appealed | v: count=3
+8.13 | d | decision of the ministry on the appeal | is final and is passed to the pedagogical institute for further action | r: čl. 8 st. 11
+9.1 | d | following of the work of directors and assistant directors begun on 1 September 2024 | is completed under this Rulebook | c: transitional | v: applies_from=2024-09-01
+9.2 | c | MIN | gives decisions, notices and instructions in disputed cases
+10 | d | RB | ends the rulebook on pedagogical supervision in primary and secondary schools and pupils' residences (10/05, 10/06, 11/11, 9/18) | c: from the entry into force of this Rulebook
+11 | d | RB | enters into force on the day after its publication in the canton's gazette | v: in_force_days_after_publication=1
+@ canton-zenicko-dobojski/pravilnik-o-pracenju-vrednovanju-napredovanju-i-sticanju-strucnih-zvanja-u-{osnovnoj|srednjoj}-skoli
+1 | d | RB | regulates the following, evaluation and marking of the work of teachers, professional associates and associates, its conditions and basis, the pedagogical file, the rights and duties of those concerned, and the acquiring of professional titles | r: LAW čl. {86|130} st. 3
+2.1 | x | any person | discriminates on grounds of sex, race, physical or other defect, marital status, colour, language, religion or belief, political or other opinion, national, ethnic or social origin, connection with a national community, property, birth or another status | c: in organising and carrying out the activities the Rulebook governs;PASSIVE
+2.2 | d | RB | terms in the masculine or feminine gender cover both genders
+3..a | d | {PS|SS} | is {the school a pupil attends as the first school, which gives the basic knowledge, skills, habits and abilities needed for life and work or for further schooling|the institution of secondary education and upbringing of pupils or learners who have finished primary school}
+3..b | d | teacher (nastavnik) | is a person qualified to teach, that is, for educational work with children, young people and adults, who should have a broad general education, {know well the subject taught, |}know the psychological, pedagogical, didactic and methodological basis of teaching and have the human qualities for the profession
+3..c | d | professional associate (stručni saradnik) | is a person qualified for pedagogical, psychological, pedagogical-psychological and other work in the {primary|secondary} school
+3..d | d | associate (saradnik) | is a qualified person engaged in educational work under the professional supervision of a teacher
+[S] 3..e | d | curriculum (nastavni plan i program) | is the document on the basis of which educational work in the secondary school is done and which sets its aims and tasks
+3..{e|f} | d | DIR | is the management organ of the {primary school|secondary school and the pupils' residence}
+3..{f|g} | d | SB | is the governing organ of the {primary|secondary} school
+3..{g|h} | d | pedagogical standards and norms (pedagoški standardi i normativi) | are bylaws that set common criteria for the size of the school and its space, the number of pupils in a class and group, the number and structure of staff, the norm of lessons and the work within the 40-hour week, out-of-class activities, the cultural and social activity of the school, the pupils' standard, and norms of space, equipment and teaching aids | v: hours_per_week=40
+3..{h|i} | d | annual programme of the school (godišnji program rada škole) | is the document with the whole plan and programme of work of the school for one school year
+[P] 3..i | d | curriculum and framework programme (nastavni plan i okvirni program) | is the document adopted by the ministry on the basis of which educational work is done, which sets its aims, tasks, contents, forms and procedures and the teaching in the grades, and secures national equality by special programmes for the national group of subjects in primary schools of every form of ownership
+[S] 3..j | d | modular curricula (modularni nastavni planovi i programi) | are curricula developed from the reform programmes of secondary vocational education by the modular methodology
+[S] 3..k | d | module (modul) | is a rounded, independent but coherent set of learning outcomes, within a wider subject or alone, with clearly defined contents and a methodology and standards of marking set in advance
+3..{j|l} | d | teaching (nastava) | is the organised institutional and out-of-institution creative effort to master the prescribed contents and to acquire knowledge, abilities, habits and skills for further permanent work, so that a critical, free, autonomous, creative, humane, educated, multicultural, multi-ethnic and multi-confessional personality of the pupil develops | q: nastava je institucionalno...ličnost učenika
+[P] 3..k | d | out-of-class activities (vannastavne aktivnosti) | are a form of direct educational work, activities of pupils organised to deepen and develop their creative abilities and to acquire positive habits and skills in their free time
+[S] 3 | d | out-of-class activities (vannastavne aktivnosti) | (item 9. lj) are a form of direct educational work, activities of pupils organised to deepen and develop their creative abilities and to acquire positive habits and skills in their free time | q: vannastavne aktivnosti su jedan od...u slobodnom vremenu
+4.1 | o | DIR | follows and evaluates continuously the work and results of teachers, professional associates and associates under the curricula, the pedagogical standards and the annual programme | c: also the pedagogical institute (st. 2);PASSIVE | r: LAW čl. {86|130} st. 1 | q: Na osnovu redovnog praćenja...kontinuirano praćenje i vrednovanje
+4.1 | o | DIR | marks the work of teachers, professional associates and associates once in four years | c: PASSIVE;the director makes the decision on the mark (čl. 10 st. 2) | v: count=1, period_years=4 | r: LAW čl. {86|130} st. 1;čl. 10 st. 2 | q: ocjenjivanje rada nastavnika, stručnih saradnika i saradnika jedanput u četiri godine
+4.2.a | c | DIR | follows and evaluates the work of teachers, professional associates and associates
+4.2.b | c | PI | follows and evaluates the work of teachers, professional associates and associates
++ condition for following, evaluating and marking the work;the conditions of the list apply together;the text adds 'cumulatively with čl. 8 st. (2)', which is about work in several schools, while the three years needed stand in čl. 8 st. 6
+5.1.a | o | T | is in employment, for a definite or an indefinite time | r: čl. 8 st. 6
+5.1.b | o | T | has the education and profile for the subjects taught or the work done | r: čl. 8 st. 6
+5.1.c | o | T | has passed the professional examination and is so qualified for independent educational work | r: čl. 8 st. 6
+5.1.d | o | T | has more than one year of service in the profession since the professional examination, or more than five years until one of the conditions for retirement is met | v: service_years_above=1, years_to_retirement_above=5 | r: čl. 8 st. 6
+5.1.e | o | T | is charged with all duties that are the basis for marking by the methodologies, by agreement of the management organs that define the 40-hour week, in the best interest of pupils, employees and the school | v: hours_per_week=40 | r: čl. 8 st. 6
++
+5.2 | p | PI | follows the work of teachers, professional associates and associates who do not meet the conditions of st. 1 | c: the school, the pedagogical institute or the employee finds it necessary | r: čl. 5 st. 1 | q: Rad nastavnika, stručnih saradnika i saradnika koji ne ispunjavaju uslove...da je to potrebno
+5.2 | x | DIR | marks under this Rulebook on the basis of the evaluation of a person who does not meet the conditions of st. 1 | c: PASSIVE | r: čl. 5 st. 1 | q: vrednovanje ne može biti osnov za ocjenjivanje u skladu s ovim pravilnikom
+5.3 | o | DIR | follows and evaluates regularly the work of the persons of st. 2 and gives recommendations to improve it | r: čl. 5 st. 2
+6 | d | methodologies (metodologije; obrasci {OŠ1Na to OŠ9ANb|SŠ1Na to SŠ8VKb}) | are the basis for evaluating the work, with two forms for each profession: teachers, pedagogues, librarians, {senior library clerks, psychologists, social pedagogues, social workers, special educators (defektolozi) and teaching assistants|psychologists, social pedagogues, social workers, educators in the pupils' residence and senior library clerks} | c: part of the Rulebook;the forms with the points are not in the corpus{|;no form for teaching assistants or special educators, unlike the primary rulebook}
+7.1 | o* | DIR | keeps for each teacher an individual pedagogical file for the cycle of marking with: a) a copy of the diploma, b) a copy of the certificate for independent work, c) the annual plan and programme, d) the monthly plan, both with records of receipt and review, e) records of the periodic review of the {daily log|class book}, the register, the records of out-of-class and supplementary or additional teaching and other documentation, f) certificates of seminars, g) preparations for and minutes of model lessons held, h) records of attending model lessons, i) records of attending sessions of professional organs, j) topics for professional development, k) the annual and the final evaluation sheets of the director, l) the evaluation sheet of the pedagogical institute with the initialled preparation, m) complaints about the teacher's work and official notes, n) other documents and proof important for marking | c: PASSIVE | r: čl. 7 st. 4
+7.2 | o | T | initials all documents put in the pedagogical file | c: also the pedagogue and the director;the text names the teacher and the professional associate, not the associate
+7.3 | o | DIR | opens at the start of the four-year cycle the individual files of those whose work can be followed, evaluated and marked | c: PASSIVE | r: čl. 5 st. 1
+7.4 | o | DIR | answers for keeping the files on time and completely and for the order and accuracy of the data in them
+8.1 | o | DIR | sets at the end of each school year the number of points for all elements of the methodology he or she follows
+8.2 | d | final sum of the director's points for the school year | is the sum of the arithmetic means of the points for each element from all schools in which the employee works | c: the employee works in several schools
+8.3 | d | final sum of the director's points in the cycle | is the arithmetic mean of all points in the cycle
+8.4 | c | DIR | sets the final sum of points of an employee who works in several schools | c: director of the school where the employee's tax card is registered
+8.5 | o | DIR | writes 'konačni' (final) on the evaluation sheets that set the final number of points | c: PASSIVE;'treba'
+8.6 | o | DIR | marks all who in the four-year cycle spend three school years in teaching or as a professional associate or associate and have the director's evaluation sheets for those three years and the sheet of the pedagogical institute | c: PASSIVE | v: school_years_min=3, period_years=4 | r: čl. 5 st. 1
+8.7 | x | DIR | issues an evaluation sheet for a school year in which the employee was absent for more than half of the teaching year without a break | v: fraction_above=1/2
+8.8 | o | S | sends the pedagogical file officially to the school to which the employee has moved | c: the employee moves to another school during the four-year cycle;at the employee's written request
+8.9 | o | DIR | answers for completing the pedagogical file and sending it to the school to which the employee has moved | c: director of the school where the cycle began | r: čl. 8 st. 8
+9.1 | o | PI | gives professional help on visits by advisory and instructive work, so that the aims of education are achieved
+9.2 | o | PI | follows and evaluates the work on the basis of the elements defined in the methodologies, which are part of the Rulebook | c: PASSIVE | r: čl. 6
+9.3.{a|i} | o | PID | defines the plan of visits by towns and municipalities
+9.3.{b|j} | o | PIA | announces the visit to the director of the school at least three days before | c: as a rule (u pravilu) | v: deadline_days_min=3, deadline_from=counted back from the visit
+9.3.{c|k} | p | PIA | visits without announcement | c: in exceptional cases
+9.3.{d|l} | o | PIA | talks with the teacher after the lesson observed, evaluates the work by the points of the evaluation sheet, and gives directions and recommendations to improve it | c: by the elements of the methodology and the regulations on education
+9.3.{e|m} | o | PIA | inspects on a visit to professional associates and associates all segments of their work, evaluates it by the points of the evaluation sheet, and gives directions and recommendations to improve it | c: by the elements of the methodology and the regulations on education
+9.3.{f|n} | o | PIA | enters a comment in the column 'Obrazloženje' for an element of the methodology | c: shortcomings were found in that element and fewer points than the maximum were given for them;PASSIVE
+9.3.{g|o} | o | PIA | signs two evaluation sheets together with the employee whose work was followed and evaluated | c: as a rule (u pravilu);after the advisory and instructive work | v: count=2
+9.3.{h|p} | o | PIA | puts one evaluation sheet in the employee's pedagogical file and the other in the documentation of the pedagogical institute | c: PASSIVE
+[P] 9.4 | o | PIA | follows and evaluates the work only as an expert within the narrower professional field of the employee and the field defined in the curricula and the pedagogical standards | c: 'samo i isključivo'
+[S] 9.4 | o | PIA | follows and evaluates the work only as an expert within the narrower professional field of the employee and the field defined in the curricula and the pedagogical standards (first part of the sentence) | c: 'samo i isključivo';the gazette sets the number (5) in the middle of the sentence, which goes on in st. 5
+[S] 9.5 | o | PIA | follows and evaluates the work only as an expert within the narrower professional field of the employee and the field defined in the curricula and the pedagogical standards | c: 'samo i isključivo';the sentence begins in st. 4
+9.{5|6} | o | PIA | takes a uniform approach in accordance with the methodologies and the regulations on education
+[P] 9.6 | o | PI | submits to the ministry at the end of the four-year cycle a summary report with a qualitative analysis of the state of the schools and proposals to improve educational work | v: period_years=4
+[S] 9.7 | o | PI | submits to the ministry at the end of the four-year cycle a summary report on the following and evaluation of the work (first part of the sentence) | c: the gazette sets the number (8) in the middle of the sentence, which goes on in st. 8
+[S] 9.8 | o | PI | submits to the ministry at the end of the four-year cycle a summary report with a qualitative analysis of the state of the schools and proposals to improve educational work | c: the sentence begins in st. 7 | v: period_years=4
+10.1 | d | number of points for the mark | is the sum of the director's points and the points of the pedagogical institute, on which the mark for the four-year period is given | v: period_years=4 | r: čl. 8 st. 1
+10.2 | o | DIR | makes the decision on the mark at the start of the new cycle for the previous one, by the end of September | v: deadline_annual=30 September | r: čl. 8 st. 3
+10.3.{a|f} | d | mark 'naročito se ističe' (outstanding) | is given for 186 to 200 points | v: points_min=186, points_max=200
+10.3.{b|g} | d | mark 'ističe se' (distinguished) | is given for 161 to 185 points | v: points_min=161, points_max=185
+10.3.{c|h} | d | mark 'dobar' (good) | is given for 121 to 160 points | v: points_min=121, points_max=160
+10.3.{d|i} | d | mark 'zadovoljava' (satisfactory) | is given for 101 to 120 points | v: points_min=101, points_max=120
+10.3.{e|j} | d | mark 'nezadovoljava' (unsatisfactory) | is given for up to 100 points | v: points_max=100
+10.4 | p | T | appeals to the school board against the mark | v: deadline_days=15, deadline_from=receipt of the decision on the mark
+10.5 | o | SB | forms a commission that establishes whether the appeal is justified and gives an opinion | c: before it decides on the appeal
+10.6 | d | AC | has one representative of the teachers' council, one of the pedagogical institute and one of the trade union | c: a member comes from the institute whose points are part of the mark | v: count=3 | q: U sastav komisije imenuje se...predstavnik sindikata
+10.6 | o | AC | decides by more than half of the votes | v: fraction_above=1/2 | q: odluke donose natpolovičnom većinom
+10.7 | o | AC | assesses whether the appeal is founded only by inspecting the pedagogical file | c: 'isključivo';st. 8 allows a further inspection of the school's documentation | r: čl. 10 st. 8
+10.8 | p | AC | inspects also the documentation and records of the school | c: the commission finds it necessary | r: čl. 10 st. 7
+10.9 | o | AC | gives the school board an expert opinion on whether the appeal is justified and a recommendation for further action | r: čl. 10 st. 7;čl. 10 st. 8
+10.10 | o | SB | decides on the appeal by a decision | c: no time limit is given
++ the work was marked 'naročito se ističe' (and twice in a row, čl. 11 st. 2)
+11.1 | d | professional titles of teachers (stručna zvanja) | (item a) are, by level of advancement: 1) nastavnik savjetnik, 2) nastavnik viši savjetnik, 3) nastavnik izvrstan savjetnik, 4) nastavnik mentor | v: levels=4 | r: čl. 11 st. 2 | q: nastavnici 1) Prvi nivo...nastavnik mentor
+11.1 | d | professional titles of professional associates (stručna zvanja) | (item b) are, by level of advancement: 1) stručni saradnik savjetnik, 2) stručni saradnik viši savjetnik, 3) stručni saradnik izvrstan savjetnik, 4) stručni saradnik mentor | v: levels=4 | r: čl. 11 st. 2 | q: stručni saradnici 1) Prvi nivo...stručni saradnik mentor
+11.1 | d | professional titles of associates (stručna zvanja) | (item c) are, by level of advancement: 1) saradnik savjetnik, 2) saradnik viši savjetnik, 3) saradnik izvrstan savjetnik, 4) saradnik mentor | v: levels=4 | r: čl. 11 st. 2 | q: c) saradnici 1) Prvi nivo...saradnik mentor
++
+11.1 | + | Read: the three norms name the four titles of each of the items a), b) and c).
+11.2 | o | T | is marked 'naročito se ističe' twice in a row to acquire a professional title | v: consecutive_marks_min=2
+11.3 | o | T | is marked 'naročito se ističe' twice in a row to acquire the next professional title | c: whether the {title|earlier title} was acquired by years of service or by marks in earlier cycles | v: consecutive_marks_min=2
+11.4 | o | S | recognises professional titles acquired in other administrative units only if the levels of advancement are the same | c: PASSIVE | q: Stručna zvanja stečena u drugim administrativnim jedinicama...isti nivo napredovanja
+11.4 | c | MIN | decides whether professional titles acquired in other administrative units are recognised | q: o čemu odluku donosi Ministarstvo
+11.5 | o | DIR | issues the decision on the acquiring of a professional title
+11.6 | o | T | loses one level of advancement of the professional title acquired | c: is marked lower than 'ističe se' in the four-year cycle | v: levels_lost=1, points_max=160 | r: čl. 10 st. 3
+11.7 | o | DIR | issues a decision on the title acquired or lost | r: čl. 11 st. 1;čl. 11 st. 6
+12.1.a | o | person returning from the work of director or assistant director | was marked 'naročito se ističe' at least twice during one term as director or assistant director | c: acquires professional titles on more favourable terms;returned to the work of teacher or professional associate;together with b);the more favourable terms themselves are not stated | v: count_min=2
+12.1.b | o | person returning from the work of director or assistant director | has 'naročito se ističe' as the first mark as teacher or professional associate after returning | c: acquires professional titles on more favourable terms;returned to the work of teacher or professional associate;together with a)
+13 | p | T | has corresponding rights to personal income for acquiring {|higher }professional titles | c: regulated by the collective agreement
+[S] 14 | d | RB | the provisions on following, evaluation, advancement and professional titles of professional associates also apply to pupils' residences
+{14|15}.1 | p | person who acquired a professional title under earlier acts | keeps the professional title acquired under the rulebook 14/97, the methodologies 1/98, 4/98 and 7/98 or the rulebook 13/08, 6/14 | c: transitional
+{14|15}.2 | p | person who has one mark from earlier four-year cycles | acquires professional titles under this Rulebook | c: transitional
+{15|16}.1 | d | following of the work begun on 1 September 2024 | is completed under this Rulebook | c: transitional | v: applies_from=2024-09-01
+{15|16}.2 | c | MIN | gives decisions, notices and instructions in disputed cases
+{16|17}.1 | d | RB | ends the rulebook on the following and evaluation of work and the acquiring of titles in primary and secondary schools (13/08, 6/14) | c: from the entry into force of this Rulebook
+{16|17}.2 | d | four-year cycle under this Rulebook | begins with the school year 2024/2025 | v: applies_from_school_year=2024/2025, period_years=4
+{17|18} | d | RB | enters into force on the day after its publication in the canton's gazette | v: in_force_days_after_publication=1

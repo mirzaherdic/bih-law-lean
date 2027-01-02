@@ -114,3 +114,9 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   `school (public, primary or secondary; …)`, sub-points '1)' to '5)' inside a letter further norms on it. Addressees added: `school (commission for scoring candidates; Komisija za bodovanje)`, `candidate for employment
   (…)`, `school (secondary, with a school swimming pool; …)`, `professional associate (coordinator of practical teaching; …)`. Value keys: `lessons_per_week`, `preparation_hours_per_week`, `correction_hours_per_week`,
   `classes_above`, `<post>_count_per_class` / `_per_group`, `education_level_min`, `study_years_min`, `points`, `points_per_month`, `points_<ground>`, `percent_increase`, `residence_months_min`.
+
+- The Zeničko-dobojski kanton rulebooks on school staff (MH-3572: disciplinary responsibility 3/20, professional examination 7/24, and for primary and secondary schools each the choice of a director 10/21, supervision and assessment 20/24; text in
+  `scripts/corpus/zdk_school_staff_norms.txt`, one block for two twins) use the MH-175 bodies and the forms of MH-3557 and MH-3561. A breach is one `prohibition` of `school employee (radnik škole)` per item, its class (lighter, serious) a condition. Further addressees: `disciplinary
+  committee (…)` with `(president; …)` and `… member`, `candidate for the professional examination (kandidat)`, `educational institution (odgojno-obrazovna ustanova: …)`, `pedagogical institute (director; …)`, `pedagogical institute (expert adviser …)`, `appeal commission (…)`, `commission
+  on political activity (…)`, `school (teachers' council in extended composition; …)`. A condition for the examination or for marking is an `obligation` of the candidate or teacher. Keys: `limitation_months`, `limitation_years`, `waiting_days_min`, `average_wages_min`, `levels`,
+  `years_to_retirement_above`, `measure_months_above`. Leads: `documentation/leads/mh-3572-zdk-school-staff.md`.
