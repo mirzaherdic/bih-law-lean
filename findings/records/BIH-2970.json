@@ -3,7 +3,7 @@
   "title": "Craftsman or café owner who does not stop or report a disturbance in their shop: 200–400 KM as a person with a licensed occupation (Kanton 10 Zakon o javnom redu i miru čl. 11 st. 1) vs 1.000–2.000 KM as a person with an independent activity (čl. 11 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Who: a natural person who runs their own café, workshop or shop. Witness: a café owner with a registered trade as their main occupation watches a fight in the café and does not call the police, though they could do so safely. St. 1 fines them at most 400 KM, st. 2 at least 1.000 KM for 'the offence of paragraph 1'. No amount satisfies both. The gazette prints '1.000,000'; it is read as 1.000,00 KM. The two descriptions name the same people: the FBiH law on crafts (čl. 2 tač. a) defines a trade ('obrt') as an independent licensed activity 'u osnovnom, dopunskom ili dodatnom zanimanju', the words of st. 1. Since st. 2 punishes the offence of st. 1, there is one misdemeanour, and čl. 24 of the FBiH Zakon o prekršajima has nothing to join. One act, so lex posterior is not used. Main objection: st. 2 may be the narrower rule (a trade, among all licensed occupations, such as the 'related activities' of the crafts law), and then lex specialis settles the pair for the higher fine; the certifying session decides this first. Second objection: st. 1 may be meant for the employee on duty, but its words speak of an own occupation with a licence, not of a job. Mitigation (čl. 19) could lower a minimum, so the witness has no mitigating circumstances. Text: 6/23 with the correction 7/23 applied in corpus/; no official consolidated text; the issues of 2026 were not searched for amendments. Found in MH-1681 (documentation/leads/mh-1681-public-order-sbk-hnk-k10.md).",
   "found_in": "MH-1681",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2970",
+    "theorem": "BihLaw.Findings.Bih2970.not_genuine"
+  },
+  "rejected_reason": "Settled for st. 2, the special rule for the craftsman, proved in Lean (MH-2851): BihLaw.Findings.Bih2970.settled, not_genuine. St. 2 punishes 'prekršaj iz stavka (1)' and adds the person, 'osoba koja obavlja samostalnu poslovnu djelatnost-obrt'. Its two offenders, the legal person and the craftsman, are different facts and are compared one by one; every craftsman under st. 2 has committed the offence of st. 1, so st. 2 is strictly narrower and the fine is 1.000–2.000 KM. St. 1 keeps the natural persons with a licensed activity that is no craft: the FBiH Zakon o obrtu i srodnim djelatnostima (75/21) čl. 2 tač. f and čl. 38 st. 3 know 'srodne djelatnosti', which need an approval and 'se ne smatraju obrtom'. The law builds the same pair elsewhere: a general range, then another for legal persons and craftsmen 'za prekršaj iz stavka (1)' (čl. 14, 15, 16, 25). This is an inference, not a clause, for this reason: no fine meets both ranges, so if st. 1 also bounded the craftsman's fine, the words on crafts in st. 2 could never be applied. The result is the same if st. 2 takes over only the omission of st. 1 and is read as its exception (not_genuine_if_st2_takes_its_persons). Read side by side the two would collide, if st. 2 is compared whole with the legal persons (conflict_if_compared_whole) or also covers a craft as an additional occupation (conflict_if_only_the_omission)."
 }
