@@ -3,6 +3,7 @@
 One line per finished issue, newest first: date, issue, what changed.
 
 - 2027-01-02 · MH-3790 · West Herzegovina social protection law: BIH-4468 (foreigners in need) and BIH-4471 (notice before discharge) proved once, with controls; BIH-4467 (payments abroad) rejected with a proof that the rule has cases.
+- 2027-01-02 · MH-3760 · BIH-4422 (Kanton 10 decision on the base of the maintenance aid, in force on adoption) proved once, if the decision is one of the 'propisi' of the canton's Constitution čl. 29 (open term); cross-check filed
 - 2027-01-02 · MH-3753 · Proved once BIH-4392, 4393, 4395 and 4400 (Tuzlanski kanton: documents and proof of status against ZUP, void or annulled decisions, regulations that depart from ZUP); all stay candidates
 - 2027-01-02 · MH-3738 · BIH-4289, 4291, 4292 and 4297 proved once (Unsko-sanski kanton: third-child allowance, training for life and work, price of day care, veterans' leave at exactly 18 months); BIH-4290 rejected: the commissions of čl. 9 are read as the Institute's
 - 2027-01-02 · MH-3689 · Cross-check: BIH-2898, BIH-2901, BIH-2965 and BIH-2971 certified (two fine ranges for one act in the public order laws of ŽZH, HNK and Kanton 10)
