@@ -33,7 +33,7 @@ the latter refers to a "law regulating this field", which was not found.
 | Act | Gazette | Source | State of the copy |
 |---|---|---|---|
 | Правилник о условима и поступку избора и разрјешења директора основне школе | 70/23 | JU OŠ "Jovan Jovanović Zmaj", `jjzmaj.com/images/dokumenti/pravilnik-izbor-direktora.pdf` (page `/oglasna-tabla/dokumenta-za-preuzimanje`) | Gazette pp. 18–19, scan without text layer, complete (čl. 1–9; repeals 49/18) |
-| Правилник о садржају и начину вођења Регистра средњих школа | 70/23 | Same file, p. 19 | Scan; the page ends in čl. 9, the rest is missing. The Ministry's unsigned copy (MH-420) has the whole text: compare the two and ingest |
+| Правилник о садржају и начину вођења Регистра средњих школа | 70/23 | Same file, p. 19 | Scan; the page ends in čl. 9, the rest is missing. The Ministry's unsigned copy (MH-420) has the whole text but can no longer be read: unavailable (MH-3466, below) |
 | Правилник о раду и поступку избора и разрјешења чланова школског одбора | 72/23 | Same site, `pravilnik-skolski-odbor.pdf` | Gazette pp. 5–6, scan, complete (čl. 1–21; repeals 28/18) |
 | Правилник о процедури пријема, критеријумима за пријем у радни однос и начину бодовања кандидата у основној школи | 74/23 | Same site, `pravilnik-radni-odnos-2023.pdf` | Gazette pp. 2–6, scan turned by 90°, ends with čl. 25 and the signature (repeals 74/18, 26/19); pp. 3–5 not read |
 | Правилник о садржају и начину вођења документације, евиденције и обрасцима јавних исправа у основној школи | 56/23 | Same site, `pravilnik-vodjenje-dokumentacije.pdf` | Gazette pp. 7–13, scan turned by 90°, ends with čl. 53 and the signature (repeals 66/13); the forms were published separately (čl. 51). **Its amendment 114/23 was not found**: not to be ingested as current until it is |
@@ -126,19 +126,37 @@ Ingested on 2027-01-01 from the sources found by MH-3005 (above, "Found"); recip
 | Правилник о начину рада испитних комисија и поступку спровођења испита | 50/23 | 111/21 čl. 38 st. 9 | **Ingested** (11) |
 | Правилник о садржају и начину вођења Регистра организатора образовања одраслих | 51/23 | 111/21 čl. 16 st. 3 | **Ingested** (13); form not ingested |
 | Правилник о форми и садржају јавних исправа у образовању одраслих | 51/23 | 111/21 čl. 37 st. 5 | **Ingested** (25); forms not ingested |
-| Правилник о садржају и начину вођења Регистра средњих школа | 70/23 | 41/18 čl. 23 st. 4 | **Not ingested**: the end of the act is missing (below) |
+| Правилник о садржају и начину вођења Регистра средњих школа | 70/23 | 41/18 čl. 23 st. 4 | **Not ingested**: the end of the act is unavailable (below; MH-3466) |
 
 - **Register of secondary schools.** The scan on jjzmaj.com holds čl. 1 to čl. 9 st. 6, where the page ends; it is transcribed in
   `scripts/corpus/transcribed/rs-pravilnik-registar-srednjih-skola-70-23.txt`. The rest stands only in the Ministry's unsigned copy,
   linked on "Средње образовање" (Wayback capture 20260113115252). On 2027-01-01 the Wayback Machine refused every request from the
   runner (HTTP 429, "suspected abusive bot traffic"; six requests), vladars.rs timed out, and the "Propisi" page of JU
-  Gimnazija Prnjavor and two web searches gave no other copy. Nothing is ingested of it until the end is read (MH-3466).
+  Gimnazija Prnjavor and two web searches gave no other copy. Nothing is ingested of it until the end is read (tried again in MH-3466, below).
 - **Scans.** Each page is one JPEG of 1240 × 1752 pixels (`jpeg_gray.py` decodes it), legible throughout. No second copy was found to
   compare with; the words of the transcriptions that occur in no other RS act of the corpus were listed and are real words.
 - **Act lists.** `gazette_toc.py --gazette rs`, 2023–2026, read again on 2027-01-01 (patterns DIREKTORA OSNOVNE, SKOLSKOG ODBORA, SKOLSKIH
   ODBORA, RADNI ODNOS.*SKOL, EKSKURZIJ, OBRAZOVAN.*ODRASLIH, ISPITNIH KOMISIJA, REGISTRA SREDNJIH): the nine acts and none amending or
   ending them; 2024/074 and 104 list no act.
 - mpoo.org serves the files at `https://www.mpoo.org/?wpdmdl=<id>` without the page's `refresh` value.
+
+## Register of secondary schools 70/23: unavailable (MH-3466)
+
+Tried again on 2027-01-02. **The end of the act (after čl. 9 st. 6) was not obtained; nothing was ingested.** The Ministry's copy could
+not be compared with the transcription, so whether it is a draft stays open.
+
+- **Wayback Machine**: the one request, for the page "Средње образовање" (capture 20260113115252), got HTTP 429, "suspected abusive bot traffic"
+  (code N3). Nothing more was asked and the block was not worked around.
+- **vladars.rs, www.vladars.net**: the page timed out from the runner (both) and from the web tool (vladars.rs).
+- **Web search** (five: title in both scripts, number, words of čl. 9, the neighbouring act of the issue, school document pages): no copy
+  of the rulebook and no file with the gazette page after p. 19.
+- **Electronic register of regulations** (erp.slglasnik.org; its act list with status and gazette numbers is free, JSON at
+  `erp-api.slglasnik.org/kategorija/157/propis?namjenjeno_za=RS&offset=<page>`, 157 = secondary education): entry 10267, 70/2023, status "Aktivan", no later issue
+  listed, not free (`besplatan: false`), so its text was not asked for. Entry 3040, the rulebook of the same title 112/2008, is "Neaktivan".
+- **Act lists** 2023–2026 (`gazette_toc.py --gazette rs`, REGISTRA SREDNJIH): 70/23 and no act amending or ending it; 2024/074 and 104 list no act.
+
+This line of work ends here, without a retry issue, and no extraction is filed. It can be taken up again if vladars.rs answers or the Internet
+Archive lifts its block: compare the copy with the transcription of čl. 1–9 first, and ingest its end only if they agree in substance.
 
 ## Higher education bylaws (MH-3166)
 
