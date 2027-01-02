@@ -156,7 +156,8 @@ def split(act: dict, found: list[Row]) -> tuple[list[dict], list[str], list[str]
         else:
             paragraphs = articles[-1]["paragraphs"]
             numbered = bool(paragraphs) and bool(PARAGRAPH.match(paragraphs[0]))
-            if PARAGRAPH.match(text) and r.x < 4 or not paragraphs:
+            cites = previous is not None and re.search(r"\bstav[a-z]*$", previous.text)   # čl. 92 of 4/25: 'člana 87. stav' / '(1) tačka g)' (MH-3283)
+            if PARAGRAPH.match(text) and r.x < 4 and not cites or not paragraphs:
                 paragraphs.append(text)
             elif re.match(r"^\d\. [A-Z]", text) and r.x > 20 and re.search(r"[:;.]$", previous.text):   # čl. 142 of 4/25
                 paragraphs[-1] += "\n" + text

@@ -196,3 +196,4 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o radu (MH-2326) | `notes/canton-zenicko-dobojski.md` |
 | Law on declaring officials' property (MH-2924) | `notes/canton-zenicko-dobojski.md` |
 | Free legal aid (MH-2945) | `notes/canton-zenicko-dobojski.md` |
+| Social protection; supplementary rights of veterans (MH-3283) | `notes/canton-zenicko-dobojski--social-protection.md` |
