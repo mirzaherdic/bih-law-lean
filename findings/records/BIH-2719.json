@@ -42,7 +42,7 @@
       "quote": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."
     }
   ],
-  "explanation": "Addressee: the ministry that pays the remuneration and the presidents of the boards. The decree entered into force on 11. 7. 2024 (published on 3. 7. 2024). Its transitional čl. 12 orders that all unpaid remuneration be paid under its own provisions, and these make a timely request the basis of payment (čl. 8), timely being within 15 days of the session (čl. 10 st. 1). For a session held before 26. 6. 2024 that time had run out before the decree applied. The boards of 64/22 existed before it, and čl. 50 and 58 of the law give the right to remuneration from the start. Doubts: (1) čl. 12 may be read as taking only the amounts and the way of payment from the decree, not the time limit for the request; (2) a request filed in time under the old decision 82/19 could count as timely; that decision was not read, so whether it had a time limit is not known; (3) čl. 12 names no body that pays. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "explanation": "Addressee: the ministry that pays the remuneration and the presidents of the boards. The decree entered into force on 11. 7. 2024 (published on 3. 7. 2024). Its transitional čl. 12 orders that all unpaid remuneration be paid under its own provisions, and these make a timely request the basis of payment (čl. 8), timely being within 15 days of the session (čl. 10 st. 1). For a session held before 26. 6. 2024 that time had run out before the decree applied. The boards of 64/22 existed before it, and čl. 50 and 58 of the law give the right to remuneration from the start. Proved once (MH-3079), for every session more than 15 days before the decree without a request filed in time. It stays a candidate because no words say whether čl. 12 takes over the time limit: (1) if it takes only the amounts and the way of payment from the decree, a request filed after 11. 7. 2024 will do and nothing is impossible (control). In favour of that reading: čl. 12 orders 'sve' arrears paid and would fail for most of them. Against it: čl. 12 keeps cases with the time limit too, the sessions of the last 15 days and those with an early request (both proved as controls), and čl. 8 makes a timely request the basis of payment; (2) a request filed in time under the old decision 82/19 could count as timely; that decision is not in the corpus, so whether it asked for a request or had a time limit is not known; (3) čl. 12 names no body that pays. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
   "status": "candidate",
   "found_in": "MH-1610",
   "found_at": "2026-12-25",
@@ -50,5 +50,9 @@
     "duty_norm": 1,
     "situation": "A governing board under 64/22 held a session in March 2024 and the remuneration for that month was not paid before 11. 7. 2024; no request in the sense of the decree had been filed.",
     "why_impossible": "Čl. 12 orders the payment 'u skladu s odredbama ove uredbe'. Under čl. 8 the basis of the payment is a request filed in time, and under čl. 10 st. 1 it had to be filed within 15 days of the session, in April 2024 at the latest, three months before the decree entered into force. No request filed after that day is in time, so the payment čl. 12 orders cannot be made in accordance with the decree."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2719",
+    "theorem": "BihLaw.Findings.Bih2719.defect"
   }
 }

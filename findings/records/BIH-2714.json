@@ -1,6 +1,6 @@
 {
   "id": "BIH-2714",
-  "title": "Candidate for the bodies of a federal institution of social protection dismissed from the civil service less than three years before the vacancy was published but more than three years before applying: meets the condition (FBiH Uredba o postupku dokazivanja uslova za imenovanje u ustanovama socijalne zaštite čl. 13 tač. c) vs does not meet it (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 7 st. 1 tač. b)",
+  "title": "Candidate for the bodies of a federal institution of social protection dismissed from the civil service after the vacancy was published but before applying: excluded, the three years being counted back from the application (FBiH Uredba o postupku dokazivanja uslova za imenovanje u ustanovama socijalne zaštite čl. 13 tač. c, čl. 22 st. 2) vs considered among the candidates who meet the conditions, the three years being counted back from the publication (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 7 st. 1 tač. b, čl. 10 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
   "severity": "low",
@@ -19,9 +19,9 @@
       "rank": "bylaw",
       "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
       "gazette": "Službene novine Federacije BiH 95/22",
-      "article": "čl. 24 st. 1",
+      "article": "čl. 22 st. 2",
       "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
-      "quote": "utvrđeno da ispunjavaju opšte i posebne uslove za imenovanje u upravni ili nadzorni odbor, odnosno na poziciju direktora u federalnoj ustanovi socijalne zaštite uvrštavaju se na Listu uspješnih kandidata."
+      "quote": "Komisija će isključiti iz dalje konkursne procedure kandidata za koga se, na osnovu ocjene dostavljenih dokaza, utvrdi da ne ispunjava opšte i posebne uslove za imenovanje"
     },
     {
       "jurisdiction": "fbih",
@@ -37,9 +37,9 @@
       "rank": "law",
       "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
       "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
-      "article": "čl. 10 st. 3",
+      "article": "čl. 10 st. 2",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
-      "quote": "Ni jedan kandidat neće biti stavljen na listu s užim izborom ukoliko nije povoljno ocijenjen prema kriterijima za imenovanje."
+      "quote": "Komisija će na osnovu principa iz člana 3. ovog zakona i kriterija za imenovanje sastaviti listu s užim izborom najboljih kandidata koji ispunjavaju kriterije za imenovanje"
     },
     {
       "jurisdiction": "fbih",
@@ -51,8 +51,20 @@
       "quote": "Svaki kandidat za imenovanje u upravni odbor federalne ustanove socijalne zaštite mora ispunjavati opšte uslove utvrđene federalnim propisom o ministarskim, vladinim i drugim imenovanjima."
     }
   ],
-  "explanation": "Addressee: the commission that selects members of the boards and directors. 64/22 takes the general conditions from the appointments law (čl. 47 st. 1, čl. 55 st. 1, čl. 62 st. 1), which counts the three years back from the publication of the vacancy; the decree counts them back from the day of the application. Witness: dismissed on 10. 1. 2023, vacancy published on 5. 1. 2026, application on 12. 1. 2026. Under the decree the candidate meets the condition and, if the interview goes well, is entered on the list; under the law the candidate does not meet it and may not be listed. The other way round (dismissed after the publication and before the application) the decree excludes someone the law does not. Doubts: (1) čl. 7 st. 2 of the decree itself asks that the conditions be met on the day of publication; with the window of čl. 13 item c counted from the application that does not remove the difference; (2) the days between publication and application are few (15 days at least, čl. 9), so cases are rare; (3) the short list of čl. 10 of the appointments law comes before the interview, the list of čl. 24 of the decree after it, but neither may hold a candidate who does not meet the general conditions. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "explanation": "Addressee: the commission that selects members of the boards and directors. 64/22 takes the general conditions from the appointments law (čl. 47 st. 1, čl. 55 st. 1, čl. 62 st. 1), which bars who was dismissed in the three years before the publication of the vacancy; the decree counts the three years back from the day of the application, and 64/22 lets the Government regulate only the procedure of proof and the documents (čl. 47 st. 3). Witness: vacancy published on 5. 1. 2026, dismissal on 9. 1. 2026, application on 15. 1. 2026. The decree has the commission exclude the candidate; under the law the dismissal is no bar, and a candidate who is among the best is put on the short list. The claim was turned round in MH-3079. As recorded in MH-1610 it was about the opposite case (dismissed less than three years before the publication, more than three years before the application), and there nothing collides: čl. 14 st. 1 of the decree names the general conditions of the appointments law beside its own, so both must be met and the decree does not order the listing of a candidate who fails the law's (no_conflict_before_publication; the reading of čl. 13 as the whole list is proved as a control). Proved once. Doubts, which keep it a candidate: (1) the law lists only the best, so the conflict holds if the commission counts the candidate among them (open term); (2) čl. 7 st. 2 of the decree asks that the conditions be met on the day of publication; if that moves the test of čl. 13 item c to that day, nothing collides (control); (3) nothing collides if the decree's day is a further standard under čl. 7 st. 2 of the law, but that power is the founder's (čl. 2 item 1.6) and serves the choice by quality (control); (4) the days between publication and application are few, so cases are rare. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
   "status": "candidate",
   "found_in": "MH-1610",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "open_terms": [
+    {
+      "term": "najboljih kandidata",
+      "article": "čl. 10 st. 2",
+      "decided_by": "the selection commission",
+      "why": "the law names principles (čl. 3) and no measure or number; the commission weighs the candidates"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih2714",
+    "theorem": "BihLaw.Findings.Bih2714.conflict"
+  }
 }

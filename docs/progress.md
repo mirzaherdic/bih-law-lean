@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3079 · BIH-2714, 2715, 2716, 2718 and 2719 (bodies of the FBiH institutions of social protection) proved once; BIH-2714 turned round to dismissals between publication and application, its recorded direction proved no collision
 - 2027-01-02 · MH-3083 · BIH-2978 proved once (stays a candidate, cross-check filed); BIH-2977 rejected (čl. 13 of the war honours law sends the gaining of the pension to the pension law) and BIH-2979 rejected (the later federal income limit prevails, as BIH-2819)
 - 2027-01-02 · MH-3082 · BIH-2973, 2974 and 2980 (FBiH law on the early retirement of veterans) proved once; BIH-2975 and 2976 rejected with a proof
 - 2027-01-02 · MH-2940 · BIH-3967 to 3970 proved once (war crimes bars of Kanton 10 and Posavina against the election law; founding of the municipal courts of HNK and the cantonal court of ŽZH); cross-check filed as MH-4015

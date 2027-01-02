@@ -13,7 +13,7 @@ framework law on higher education čl. 5. It settles the leads of `mh-1565-fbih-
 | BIH-2711 | 96/23 čl. 48 st. 5 item a / st. 6 item d | three beds for children with behavioural problems in organised housing |
 | BIH-2712 | 96/23 čl. 48 st. 6 item b / st. 4 item b | five beds in 21 m2 at 6 m2 a child (also items a and c) |
 | BIH-2713 | 96/23 čl. 96 st. 2 / čl. 43 st. 4 | night assistant for old people of degree III |
-| BIH-2714 | 95/22 čl. 13 item c / 12/03 čl. 7 st. 1 item b | from which day the three years since a dismissal are counted |
+| BIH-2714 | 95/22 čl. 13 item c / 12/03 čl. 7 st. 1 item b | from which day the three years since a dismissal are counted (turned round in MH-3079: a dismissal between publication and application) |
 | BIH-2715 | 95/22 čl. 13 item a, čl. 22 st. 2 / 12/03 čl. 7, 10 | citizenship as an added general condition |
 | BIH-2716 | 95/22 čl. 26 st. 1 / 12/03 čl. 12 st. 3 | board selects the director; first-ranked must be appointed |
 | BIH-2717 | 95/22 čl. 28 st. 1, čl. 29 st. 2 / ZKP FBiH čl. 227 st. 4 | certificate of no convictions demanded |
