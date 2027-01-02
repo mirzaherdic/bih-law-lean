@@ -52,6 +52,13 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A cantonal law that defines a condition the federal law has itself defined, more narrowly** (the same law čl. 23 item 5, in schooling to 19 instead of 27; MH-3970, BIH-4469, certified): collides, since 36/99 čl. 19 st. 2 leaves the canton only what
   'nije uređeno ovim zakonom'. An inference: prove the delegation as a control.
 
+- **'Najviše dva mjeseca prije otpuštanja' (36/99 čl. 44) against a canton's 'najmanje 3 mjeseca'** (MH-3972, BIH-4411, proved twice; the same pair in BIH-4305, 4471): as printed and for one notice the two collide. Nothing collides if the word
+  is a slip for 'najmanje', only limits what the institution can be required to do, or if two notices count. Prove each as a control; the finding stays a `candidate`.
+- **Words after the last item of a list of income not counted** ('… dodatak za njegu i pomoć druge osobe i ortopedski dodatak osobe s invaliditetom … sukladno … federalnom zakonu', Kanton 10; MH-3972, BIH-4414, proved twice): they may belong to
+  all items or to the last. Prove both; the finding stays a `candidate`, also where the history of the list speaks for one.
+- **A group the canton struck from its own list of exemptions** (the parent of a baby who refuses a job, Kanton 10 čl. 28; MH-3972, BIH-4412, certified): read the list as first adopted. The deletion shows that a general reference to the federal
+  conditions does not bring the group back.
+
 - **A condition that may belong to one place or to two** ('prebivalište odnosno boravište u posljednjih šest mjeseci', TK; MH-3751, BIH-4383, rejected): read the amending law that wrote the words. What it put in as one group
   ('odnosno boravište u posljednjih 6 mjeseci') keeps its condition to itself. An inference: prove the other reading as a control.
 

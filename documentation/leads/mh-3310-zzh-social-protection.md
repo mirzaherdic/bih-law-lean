@@ -97,3 +97,4 @@ a cross-check of these findings). For the other pairs with 60/23, also of other 
   disability (an impairment of at least 12 months; item 5: over 21 and without the right elsewhere), čl. 8 gives that person the right, čl. 10 counts retraining in, čl. 16 st. 2 ends retraining at 55.
   Not checked against the gazette, nor for amendments; a new law was before the Parliament in 2025.
 - The ingest is MH-3969. **The same question** for an adult in BIH-4415 (Kanton 10), and, since čl. 3 names no age, for the children of BIH-2132 and BIH-4328, whose witnesses have no other ground by assumption.
+- **BIH-4415** was proved a second time in MH-3972 and waits for that law too (the adult and the child).
