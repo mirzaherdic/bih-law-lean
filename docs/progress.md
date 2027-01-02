@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3776 · Srednjobosanski kanton, permanent and care allowance: BIH-4367 to BIH-4370 proved once (property given away, social work services, war invalids' benefits as income, help on the way to work); cross-check filed
 - 2027-01-02 · MH-3685 · House rules of the prison in Zenica against the FBiH law on the execution of sanctions: BIH-4243 (teeth), BIH-4244 (telephone ban) and BIH-4246 (riot damage) proved once; BIH-4245 (appeal against isolation) rejected with a theorem; cross-check filed.
 - 2027-01-02 · MH-3764 · BIH-4438 (Kanton 10 support without a formal decision) and BIH-4440 (its exemption from enforcement) proved once, each on an open term; BIH-4439 rejected as settled within the act. Cross-check filed; the federal twin decree parked.
 - 2027-01-02 · MH-3761 · Kanton 10 law on employment mediation: BIH-4427 (late claim for the benefit), 4428 (owner of a company) and 4431 (exactly five years at work) proved once; 4429 (unregistered farmer) waits for the FBiH law on agriculture

@@ -31,10 +31,23 @@
       "article": "čl. 46 st. 1",
       "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
       "quote": "Pravo na usluge socijalnog i drugog rada mogu osvariti pojedinci, porodice i društvene grupe, neovisno od materijalnih mogućnosti i korištenja nekog od oblika socijalne zaštite"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 56 st. 1",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "Pravo na usluge socijalnog rada i drugog stručnog rada ima pojedinac, porodica i društvena grupa radi zaštite svojih prava i interesa"
     }
   ],
-  "explanation": "Who: a recipient of the permanent allowance with a family crisis who asks the centre for counselling. Čl. 23 of the cantonal law lists the services of social work among the rights of social protection, beside the allowance; čl. 26 st. 3 shuts the recipient out of every other form, with two exceptions that do not name services. The federal law gives the services regardless of the use of another form. Main doubt: 'oblik socijalne zaštite' in čl. 26 may mean only material forms; the law uses the word for every right of čl. 23 elsewhere (čl. 24 st. 3, 167 st. 2). The bar also covers training for life and work (point 2), a right under federal čl. 29 on its own conditions. Priority: social policy is a shared competence (Ustav FBiH čl. III.2, III.4); the federal law is of the higher order, which names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "explanation": "Who: a recipient of the permanent allowance who asks the centre for advice in a family crisis. Cantonal čl. 26 st. 3 shuts the recipient out of every other form of social protection under the law except the care allowance and home care; čl. 23 lists the services of social work among the rights. Federal čl. 46 opens the services to everyone, whatever form they use. Main doubt: whether services are a 'form' ('oblik'), which the law does not define. For it: the exception of čl. 26 st. 3 names home care, itself a service (čl. 52), which would be needless if only money were meant; čl. 23 item 7 writes 'drugi oblici usluga'; čl. 173 st. 2 presupposes forms without an income test. Against it: federal čl. 46 sets the services beside the forms, čl. 13 calls 'korisnik' only who is in material need, and čl. 60 has the centre advise individuals and families without exception. An inference; on the other reading nothing collides (no_collision_if_only_benefits). Second point: cantonal čl. 56 gives the services to every individual and does not mention čl. 26. Within the act the bar is the narrower rule and prevails (bar_prevails_in_canton); if čl. 56 lifted it, nothing would collide (no_collision_if_art56_lifts_the_bar). No clause decides either point, so the finding may have to stay a candidate after a cross-check too. The bar on training for life and work (federal čl. 29) is not part of this pair. Proved in MH-3776. Priority: two legal orders and no clause by which either gives way; social policy is a shared competence (Ustav FBiH čl. III.2 e), III.4 j)) and the canton regulates in line with the federal law (čl. 8), which names the norm to apply but does not settle the pair. Texts: 36/99 as amended by the project; for the canton a web copy of the consolidated text 10/05 with the later amendments applied by the project. The amending law 2/06 was not found and may have changed this provision, which no later law replaced: the proof holds for the text as it stands.",
   "status": "candidate",
   "found_in": "MH-3290",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4368",
+    "theorem": "BihLaw.Findings.Bih4368.conflict"
+  }
 }

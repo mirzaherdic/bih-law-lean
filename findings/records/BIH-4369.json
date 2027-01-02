@@ -31,10 +31,28 @@
       "article": "čl. 27 st. 3",
       "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
       "quote": "ne uzimaju se u obzir prihodi ostvareni na ime novčane naknade, odnosno invalidnine za oštećenje organizma"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 27 st. 1",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Propisom kantona utvrđuju se iznosi stalne novčane pomoći i novčane naknade za pomoć i njegu, kao i prihodi koji se uzimaju u obzir, prilikom utvrđivanja te pomoći i naknade."
     }
   ],
-  "explanation": "Who: the centre that computes the income of a household in which a war invalid draws a personal disability benefit. The cantonal law counts it (point 7) and leaves out only benefits for bodily damage 'na osnovu rada', from work. The federal law leaves out every disability benefit for damage of the organism. Counting it can lift the household over 15 % of the average pay (čl. 30) and cost it the allowance. Clearer than BIH-2130 (Kanton Sarajevo), since the cantonal exception itself is narrowed by the words on work. Doubt: čl. 27 st. 1 leaves to the canton which income counts, but st. 3 limits it. Family benefits of killed soldiers and victims are no benefit for bodily damage and are outside the pair. Priority: social policy is a shared competence (Ustav FBiH čl. III.2, III.4); the federal law is of the higher order, which names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "explanation": "Who: the centre that works out the income of a household in which a war invalid or a civilian victim of war draws a personal disability benefit. Cantonal čl. 31 st. 1 item 7 counts it, and st. 3 leaves out only benefits for bodily damage 'na osnovu rada', from work. Federal čl. 27 st. 3 leaves out every such benefit for damage of the organism. Counting it can lift the household over 15 % of the average net pay for each member (čl. 30) and cost it the allowance. Čl. 27 st. 1 lets the canton say which income counts, and st. 3 limits exactly that ('u smislu stava 1. ovog člana'). The benefit is one for damage of the organism by the laws that give it: the veterans' law (čl. 9, 12: by the percentage of 'oštećenje organizma') and the law on civilian victims of war (60/23 čl. 18: 'Po osnovu oštećenja organizma'). So the doubt of BIH-2130, where the federal words are the name of one allowance, does not arise. Remaining doubt: if 'na osnovu rada' limited nothing, the canton would leave the benefit out too (no_collision_if_work_words_idle); the words and item 7 speak against it. Benefits of the families of the killed are not for bodily damage and are outside the pair (no_collision_for_family_benefit). Proved in MH-3776. Priority: two legal orders and no clause by which either gives way; social policy is a shared competence (Ustav FBiH čl. III.2 e), III.4 j)) and the canton regulates in line with the federal law (čl. 8), which names the norm to apply but does not settle the pair. Texts: 36/99 as amended by the project; for the canton a web copy of the consolidated text 10/05 with the later amendments applied by the project. The amending law 2/06 was not found and may have changed this provision, which no later law replaced: the proof holds for the text as it stands.",
   "status": "candidate",
   "found_in": "MH-3290",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4369",
+    "theorem": "BihLaw.Findings.Bih4369.conflict"
+  },
+  "related": [
+    "BIH-2130",
+    "BIH-4310",
+    "BIH-4384"
+  ]
 }
