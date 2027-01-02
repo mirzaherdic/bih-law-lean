@@ -19,6 +19,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `docs/method/conflicts--judicial-council.md`: the law on the High Judicial and Prosecutorial Council and its rules of procedure, and the state law on conflict of interest: read it too when a norm is of one of these.
 `docs/method/conflicts--veterans.md`: FBiH laws on veterans: the supplement for a war honour and income limits, a floor beside a coefficient, final payments, the day of payment, who pays.
 `docs/method/conflicts--hunting-and-animals.md`: hunting, animal welfare and the means of catching game, with the weapons law beside the hunting law.
+`docs/method/conflicts--criminal-procedure.md`: criminal procedure, witness protection and amnesty: expert costs, periods of a seizure, the presumption of innocence, data kept from the defence or from the public.
 `docs/method/conflicts--house-rules.md`: house rules of prisons and of the correctional home, and waiting times and limits in the laws on the execution of sanctions.
 
 ## What counts as a conflict
@@ -176,10 +177,6 @@ One article of a law says that a matter is laid down by another law ('Odredbama 
 - **A body engaged 'za vršenje poslova' of a commission whose composition the law fixes** (FBiH veterans' law čl. 47 st. 1, 8; MH-3941, BIH-2701, proved twice): whether the composition binds it or it replaces the commission decides the
   result. Prove both; without words that decide, the finding stays a `candidate`.
 
-## Six months from a temporary seizure, six months from the final decision
-
-RS weapons law čl. 55 st. 4, 56 (MH-3549, BIH-4069, proved once): prove as controls the first period only until the decision, and as the special rule for legal persons. No words decide; the finding stays a `candidate`, also after a cross-check.
-
 ## Trainees and associates in a law on a profession
 
 FBiH Zakon o advokaturi, within itself. Decided in MH-1978 (BIH-2751 to 2753, rejected). All are inferences: say so, and prove the other reading as a control.
@@ -257,11 +254,6 @@ State Zakon o ravnopravnosti spolova čl. 20 against a law that fixes a board or
 - **An earlier special law**: *specialis* and *posterior* point opposite ways whatever čl. 2 does (BIH-1695, certified).
 - **Which bodies a law on administrative disputes covers** ('Pod organom … podrazumijevaju se'): before reading the list as closed, look for bodies the same law treats as covered though the list leaves them out (FBiH čl. 11: BIH-1854;
   Brčko čl. 7 and 19, the Appeals Commission: BIH-3522). Then it is read by function: whoever rules in an administrative matter in the exercise of public powers.
-
-## Expert costs in the criminal procedure laws
-
-'Troškove vještaka … snosi onaj koji ga je angažovao' against the budget on acquittal (MH-2589, MH-2591, BIH-3857 to 3860, proved twice): prove as controls that nothing collides if the words only say who pays first, and that
-they prevail if the two articles on costs are one rule for every outcome. No clause decides either: the finding stays a `candidate`.
 
 ## Handing in and receipt; one judgment with several parts
 

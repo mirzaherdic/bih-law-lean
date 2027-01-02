@@ -34,7 +34,19 @@
       "quote": "На положај заштићеног свједока у поступку пред судом примјењују се одредбе посебног закона."
     }
   ],
-  "explanation": "Who: the accused and defence counsel, and the judge who answers their request to see the file. Witness: an indictment has been filed; the judge for the preliminary proceedings has ordered that the name and address of a witness whose family is threatened stay confidential; counsel asks to see the whole file. Čl. 55 st. 3 gives the right to 'све списе и доказе' with no exception, where st. 1 has one for the investigation; the order under čl. 12 st. 1, under the heading on limiting the right of the accused and counsel to inspect files, forbids it. Priority: the witness law (48/03, 2003) is the earlier and special rule, the procedure law (53/12, 2012) the later and general one; the two rules point opposite ways. Čl. 156 of the procedure law refers to the special law only for the position of the 'заштићени свједок', and the witness law uses that name for a witness heard under čl. 14 to 23 (čl. 3 st. 4), not for the witness under threat of čl. 12. Doubts: (1) the reference in čl. 156 can be read loosely for every witness the special law protects; then the pair is settled for the witness law. That is a fair reading, since the procedure law defines no such term, so prove it as a control. (2) The procedure law of 2003, in the corpus only through references, had the same structure beside the witness law, which speaks for coexistence. Čl. 12 st. 8 has the data disclosed at the latest when the witness testifies, so the collision ends then. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+  "explanation": "Who: the accused and defence counsel, and the judge who answers their request to see the file. Witness: an indictment has been filed; the judge for the preliminary proceedings has ordered that the name and address of a witness whose family is threatened stay confidential; counsel asks to see the whole file. Čl. 55 st. 3 gives the right to 'све списе и доказе' with no exception, where st. 1 has one for the investigation; the order under čl. 12 st. 1, under the heading on limiting the right of the accused and counsel to inspect files, takes these data out. Priority: the witness law (48/03, 2003) is the earlier and special rule, the procedure law (53/12, 2012) the later and general one; the two rules point opposite ways. Proved once in MH-3674, if the judge finds the danger serious (open term). The open question is čl. 156 of the procedure law ('На положај заштићеног свједока … примјењују се одредбе посебног закона'), and no words decide it: (1) the witness law uses 'заштићени свједок' for a witness heard under čl. 14 to 23 (čl. 3 st. 4), not for the witness under threat of čl. 12; the theorem rests on this; (2) the words can mean every witness the special law protects: the procedure law defines no such term and has no other reference to that law, and its čl. 242 st. 1 has the indictment name witnesses by 'псеудонима заштићених свједока'. Then the witness law applies and nothing collides (control no_collision_if_reference_covers). That is a fair reading. The procedure law of 2003 is not in the corpus, so whether it had the same articles beside the witness law was not checked. Čl. 12 st. 8 has the data disclosed at the latest when the witness testifies, so the collision ends then (control). Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
   "found_in": "MH-2913",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4194",
+    "theorem": "BihLaw.Findings.Bih4194.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "озбиљно довело у опасност",
+      "article": "čl. 12 st. 1",
+      "decided_by": "the judge for the preliminary proceedings; no appeal (čl. 12 st. 4), the court may revoke the ruling (st. 6)",
+      "why": "the law gives no measure of the danger that disclosure must bring"
+    }
+  ]
 }

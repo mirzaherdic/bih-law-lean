@@ -3,7 +3,7 @@
   "title": "Prisoner indicted for an offence committed while on leave from prison: no amnesty for whoever 'committed a new offence for which the indictment was confirmed' (RS Zakon o amnestiji čl. 5 st. 1 tač. 4) vs nobody may be considered guilty before a final judgment (Ustav Republike Srpske čl. 20 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,6 @@
   ],
   "explanation": "Who: the court deciding on the amnesty. Witness: a prisoner who used leave outside the prison and against whom an indictment for an offence during that leave has been confirmed, with no judgment yet. Čl. 5 has the court refuse the amnesty to persons who 'учинила ново кривично дјело', committed a new offence, and is content with a confirmed indictment; čl. 20 st. 2 of the Constitution forbids considering the person guilty of it. Inference: to refuse a reduction of the sentence because the person committed the offence is to consider them guilty. Doubts: (1) both conditions of tač. 4 can be taken literally and together, so that the offence must be established by a final judgment; then the court can honour both norms, though the words on the indictment would have little use. (2) The refusal can be read as resting on the confirmed indictment alone, a fact, with no finding of guilt; an amnesty is a favour and nobody has a right to it beyond the law. (3) The case was most frequent in 2018; the law sets no last day for a request (čl. 7 st. 1, čl. 9 st. 1). The rank of the Constitution (čl. 108) names the norm to apply and does not settle the pair. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
   "found_in": "MH-2913",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "The court can honour both norms on either natural reading of čl. 5 st. 1 tač. 4 (theorem BihLaw.Findings.Bih4193.not_genuine, MH-3674). (1) The point is content with a confirmed indictment ('за које је потврђена оптужница'); 'учинила' says to which offence and time it refers. The court then refuses the amnesty because of the indictment and makes no statement on guilt. (2) If the offence and the indictment are two conditions, the offence is established only by a final judgment, and before it the exclusion does not apply. This is an inference from the words, no clause. Only if the court had to find for itself, before any judgment, that the person committed the offence would the two collide (control conflict_if_own_finding), and tač. 4 does not ask for that. The case law on European Convention čl. 6 st. 2 fits: El Kaada v. Germany (2130/10), §§ 54, 61 to 63, found a breach where the law required that the person 'commits a criminal offence' and the court declared it before a judgment, and keeps apart a statement of suspicion; Béres and Others v. Hungary (59588/12), §§ 29 to 34, found none in the word 'committed' in an amnesty law. A ruling that declares the person guilty would itself breach čl. 20 st. 2; that is a fault of the ruling, not of the law."
 }

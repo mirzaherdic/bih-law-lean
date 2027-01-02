@@ -231868,16 +231868,20 @@
         "quote": "Лицима која су правоснажном пресудом осуђена на казну затвора, а која су у вријеме ступања на снагу овог закона навршила 70 година живота, изречена казна умањује се за 40% од изречене казне затвора."
       }
     ],
-    "explanation": "Who: the court that gave the first judgment, which fixes the reduced part of the sentence (čl. 7 st. 1, 2). Witness: a person aged 72 on 14 July 2018 (in force on the eighth day after 6 July 2018), with a single sentence of ten years for two offences, for which six years each were determined, both covered by the amnesty. Čl. 3 takes off 25 % of the twelve years determined, which is three years, čl. 4 40 % of the ten years imposed, which is four. Čl. 3 asks for a single sentence and nothing on age, čl. 4 for the age and nothing on a single sentence, so the conditions cross; both are articles of one act, and no clause orders them. The pair of čl. 2 and 4 is different: every case of čl. 4 is a case of čl. 2, so čl. 4 is the special rule (proved as settled in BihLaw/Discovery/RsAmnestija2.lean, which also proves the collision of čl. 3 and 4). Doubts: (1) čl. 2 and 3 can be read as one general rule of 25 % in two cases, and čl. 4 as its exception for the old; compared so, čl. 4 is narrower and prevails. That is the natural purpose, but no words say it. (2) Čl. 3 may only say how the base is counted where some offences are excluded, leaving the share to čl. 2 or 4. The case is rare and concerns judgments final by July 2018. Schedule: scripts/discovery/schedules/rs-amnestija-2.json. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+    "explanation": "Who: the court that gave the first judgment, which fixes the reduced part of the sentence (čl. 7 st. 1, 2). Witness: a person aged 72 on 14 July 2018 (the day the law entered into force), with a single sentence of ten years for two offences, for which six years each were determined (Krivični zakonik čl. 56), both covered by the amnesty. Čl. 3 takes off 25 % of the twelve years determined, which is three years, čl. 4 40 % of the ten years imposed, which is four. Čl. 3 asks for a single sentence and nothing on age, čl. 4 for the age and nothing on a single sentence, so the conditions cross; both are articles of one act, and no clause orders them. Proved once in MH-3674 (the exclusions of čl. 5 are an exception of both). The open question is how čl. 3 and 4 relate, and no words decide it: (1) čl. 2 and 3 can be read as one general rule of 25 % in two cases, and čl. 4 as its exception for the old; (2) čl. 3 may only say from what čl. 2 is counted. On either, čl. 4 prevails and nothing collides (control no_collision_if_general_rule). That is the evident purpose, but an inference: čl. 4 writes no 'изузетно' and names neither article. The two amounts can also be equal, since the base of čl. 3 is larger (sixteen years determined, ten imposed: four years either way). The pair of čl. 2 and 4 is settled for čl. 4, the narrower rule (BihLaw/Discovery/RsAmnestija2.lean). The case is rare and concerns judgments final by July 2018. Schedule: scripts/discovery/schedules/rs-amnestija-2.json. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
     "found_in": "MH-2913",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4192",
+      "theorem": "BihLaw.Findings.Bih4192.conflict"
+    }
   },
   {
     "id": "BIH-4193",
     "title": "Prisoner indicted for an offence committed while on leave from prison: no amnesty for whoever 'committed a new offence for which the indictment was confirmed' (RS Zakon o amnestiji čl. 5 st. 1 tač. 4) vs nobody may be considered guilty before a final judgment (Ustav Republike Srpske čl. 20 st. 2)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -231901,7 +231905,8 @@
     ],
     "explanation": "Who: the court deciding on the amnesty. Witness: a prisoner who used leave outside the prison and against whom an indictment for an offence during that leave has been confirmed, with no judgment yet. Čl. 5 has the court refuse the amnesty to persons who 'учинила ново кривично дјело', committed a new offence, and is content with a confirmed indictment; čl. 20 st. 2 of the Constitution forbids considering the person guilty of it. Inference: to refuse a reduction of the sentence because the person committed the offence is to consider them guilty. Doubts: (1) both conditions of tač. 4 can be taken literally and together, so that the offence must be established by a final judgment; then the court can honour both norms, though the words on the indictment would have little use. (2) The refusal can be read as resting on the confirmed indictment alone, a fact, with no finding of guilt; an amnesty is a favour and nobody has a right to it beyond the law. (3) The case was most frequent in 2018; the law sets no last day for a request (čl. 7 st. 1, čl. 9 st. 1). The rank of the Constitution (čl. 108) names the norm to apply and does not settle the pair. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
     "found_in": "MH-2913",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "rejected_reason": "The court can honour both norms on either natural reading of čl. 5 st. 1 tač. 4 (theorem BihLaw.Findings.Bih4193.not_genuine, MH-3674). (1) The point is content with a confirmed indictment ('за које је потврђена оптужница'); 'учинила' says to which offence and time it refers. The court then refuses the amnesty because of the indictment and makes no statement on guilt. (2) If the offence and the indictment are two conditions, the offence is established only by a final judgment, and before it the exclusion does not apply. This is an inference from the words, no clause. Only if the court had to find for itself, before any judgment, that the person committed the offence would the two collide (control conflict_if_own_finding), and tač. 4 does not ask for that. The case law on European Convention čl. 6 st. 2 fits: El Kaada v. Germany (2130/10), §§ 54, 61 to 63, found a breach where the law required that the person 'commits a criminal offence' and the court declared it before a judgment, and keeps apart a statement of suspicion; Béres and Others v. Hungary (59588/12), §§ 29 to 34, found none in the word 'committed' in an amnesty law. A ruling that declares the person guilty would itself breach čl. 20 st. 2; that is a fault of the ruling, not of the law."
   },
   {
     "id": "BIH-4194",
@@ -231939,16 +231944,28 @@
         "quote": "На положај заштићеног свједока у поступку пред судом примјењују се одредбе посебног закона."
       }
     ],
-    "explanation": "Who: the accused and defence counsel, and the judge who answers their request to see the file. Witness: an indictment has been filed; the judge for the preliminary proceedings has ordered that the name and address of a witness whose family is threatened stay confidential; counsel asks to see the whole file. Čl. 55 st. 3 gives the right to 'све списе и доказе' with no exception, where st. 1 has one for the investigation; the order under čl. 12 st. 1, under the heading on limiting the right of the accused and counsel to inspect files, forbids it. Priority: the witness law (48/03, 2003) is the earlier and special rule, the procedure law (53/12, 2012) the later and general one; the two rules point opposite ways. Čl. 156 of the procedure law refers to the special law only for the position of the 'заштићени свједок', and the witness law uses that name for a witness heard under čl. 14 to 23 (čl. 3 st. 4), not for the witness under threat of čl. 12. Doubts: (1) the reference in čl. 156 can be read loosely for every witness the special law protects; then the pair is settled for the witness law. That is a fair reading, since the procedure law defines no such term, so prove it as a control. (2) The procedure law of 2003, in the corpus only through references, had the same structure beside the witness law, which speaks for coexistence. Čl. 12 st. 8 has the data disclosed at the latest when the witness testifies, so the collision ends then. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
+    "explanation": "Who: the accused and defence counsel, and the judge who answers their request to see the file. Witness: an indictment has been filed; the judge for the preliminary proceedings has ordered that the name and address of a witness whose family is threatened stay confidential; counsel asks to see the whole file. Čl. 55 st. 3 gives the right to 'све списе и доказе' with no exception, where st. 1 has one for the investigation; the order under čl. 12 st. 1, under the heading on limiting the right of the accused and counsel to inspect files, takes these data out. Priority: the witness law (48/03, 2003) is the earlier and special rule, the procedure law (53/12, 2012) the later and general one; the two rules point opposite ways. Proved once in MH-3674, if the judge finds the danger serious (open term). The open question is čl. 156 of the procedure law ('На положај заштићеног свједока … примјењују се одредбе посебног закона'), and no words decide it: (1) the witness law uses 'заштићени свједок' for a witness heard under čl. 14 to 23 (čl. 3 st. 4), not for the witness under threat of čl. 12; the theorem rests on this; (2) the words can mean every witness the special law protects: the procedure law defines no such term and has no other reference to that law, and its čl. 242 st. 1 has the indictment name witnesses by 'псеудонима заштићених свједока'. Then the witness law applies and nothing collides (control no_collision_if_reference_covers). That is a fair reading. The procedure law of 2003 is not in the corpus, so whether it had the same articles beside the witness law was not checked. Čl. 12 st. 8 has the data disclosed at the latest when the witness testifies, so the collision ends then (control). Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
     "found_in": "MH-2913",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4194",
+      "theorem": "BihLaw.Findings.Bih4194.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "озбиљно довело у опасност",
+        "article": "čl. 12 st. 1",
+        "decided_by": "the judge for the preliminary proceedings; no appeal (čl. 12 st. 4), the court may revoke the ruling (st. 6)",
+        "why": "the law gives no measure of the danger that disclosure must bring"
+      }
+    ]
   },
   {
     "id": "BIH-4195",
     "title": "Identity of a witness under threat kept confidential under čl. 12: must be disclosed at the latest when the witness testifies (RS Zakon o zaštiti svjedoka u krivičnom postupku čl. 12 st. 8) vs the court may keep a witness's personal data confidential for up to 30 years after the judgment (čl. 13 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -231972,7 +231989,8 @@
     ],
     "explanation": "Who: the court at the main trial. Witness: the personal data of a witness under threat were kept confidential by an order under čl. 12 st. 1; the witness comes to testify, and the danger will last after the testimony, so the conditions of čl. 13 st. 1 are met too. Čl. 12 st. 8 orders the court to disclose the data now; čl. 13 st. 1 allows it to keep them confidential for decades. The conditions cross: čl. 12 asks for an earlier order, čl. 13 for a danger that lasts beyond the testimony, and each can hold without the other. One act, one date, no clause. Doubts, each of which would end the finding: (1) čl. 12 st. 8 protects the defence ('како би се одбрана припремила за испитивање свједока'), and the confidentiality of čl. 13 may be meant towards the public only; then the court discloses to the defence and keeps the data from everyone else, and honours both. Čl. 13 does not say from whom; its heading ('Додатне мјере за обезбјеђење анонимности свједока') and st. 2 (screen, changed voice and image) point to anonymity towards those in the courtroom, the accused included. (2) 'Изузетно' and 'Додатне мјере' may make čl. 13 the exception of čl. 12 st. 8. The protected witness of čl. 14 to 23 is outside this pair. The laws of BiH, the Federation and Brčko on the same subject are searched in their own issues (MH-2883, MH-2897, MH-2881); decide the same words alike. Lead: documentation/leads/mh-2913-rs-clemency-register-witnesses.md.",
     "found_in": "MH-2913",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "rejected_reason": "Čl. 12 st. 8 says what the defence learns, čl. 13 st. 1 what becomes public: the court discloses the data to the defence when the witness testifies and keeps them from everyone else, and honours both (theorem BihLaw.Findings.Bih4195.not_genuine, MH-3674). An inference from the law's words, no clause: (1) čl. 12 speaks of 'откривање', so that the defence can prepare, čl. 13 of data that 'се објелодане', are made public; (2) counsel may propose the measure of čl. 13; (3) a witness whose identity the defence never learns has rules of their own, čl. 14 to 23 (a panel, an appeal, a promise that nobody else learns the identity), and čl. 23, which forbids a judgment on such evidence alone, names čl. 11 and 14 to 22 but not čl. 13; (4) the Court of BiH, on the same words of the state law (čl. 12, 13), made data secret for at most 20 years after finality under čl. 12 and 13, also for witnesses proposed by the defence, who were heard in court while the public was kept from their names (X-KR-07/419, Bundalo and others, first instance). Against it: čl. 13 does not say from whom the data are kept, and its heading and st. 2 (a screen, a changed voice) can also serve against the accused; on that reading the two collide (control conflict_if_also_from_defence). The laws of BiH (čl. 12, 13), the Federation (čl. 13, 14) and Brčko (čl. 12, 13) have nearly the same words; no finding on them exists yet (MH-2883, MH-2897, MH-2881), and the same answer applies there."
   },
   {
     "id": "BIH-4196",

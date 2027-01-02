@@ -66,6 +66,13 @@ Each proved once; the readings that remove it are proved as controls in its modu
 the Register being part of the criminal record (KZ čl. 92 st. 2), BIH-4187 on čl. 60 giving the rights back against all that follows from the conviction. BIH-4188 holds on the letter of R čl. 13 st. 1; Ustav RS čl. 110 speaks for the
 reading that leaves earlier releases out.
 
+## Certification of BIH-4192 to 4195 (MH-3674)
+
+- BIH-4192: proved once. Open: whether čl. 4 is the exception of one general rule in čl. 2 and 3.
+- BIH-4193: rejected. The court refuses because of the confirmed indictment and says nothing on guilt.
+- BIH-4194: proved once. Open: whether 'zaštićeni svjedok' in ZKP čl. 156 covers the witness under threat.
+- BIH-4195: rejected. Čl. 12 st. 8 is about the defence, čl. 13 about the public. The state, FBiH and Brčko laws have nearly the same words; no finding on them existed on 2 January 2027 (MH-2883, 2897, 2881 not begun).
+
 ## Not decided for want of a text
 
 - **Pravilnik o vođenju kaznene evidencije** (KZ čl. 92 st. 1, 414). Web search of 2 January 2027: only the state and FBiH rulebooks. Act lists of Službeni glasnik RS: 2017 to 2026 (`gazette_toc.py --gazette rs --match 'KAZNEN.*EVIDENCIJ'`) name no such rulebook; issues not conclusive: 2018/055,
