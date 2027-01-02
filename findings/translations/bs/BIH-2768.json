@@ -2,16 +2,16 @@
  "id": "BIH-2768",
  "source": {
   "title": "7c0fa16423197e70",
-  "explanation": "51d6c86e28895976",
+  "explanation": "87b68acd4f0cb5d2",
   "defect.failure.0": "c5792ba9c0a0ebcf",
   "defect.why.0": "91f5a1059376db24",
-  "defect.reading.0": "1497a2a35cb78ba2"
+  "defect.reading.0": "8fcf6db6450adf29"
  },
  "text": {
   "title": "'Ribolovne vode' dvaput definirane (FBiH Zakon o slatkovodnom ribarstvu): sve vode u kojima žive ribe (čl. 2) ili sve slatke vode osim zaštićene prirode, ribnjaka i izvorišta vode za piće (čl. 3 st. 1)",
-  "explanation": "Pronađeno u MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Rijeka s ribom u posebno zaštićenom dijelu prirode (ili jezero rezervirano za javno vodosnabdijevanje) jeste ribolovna voda prema čl. 2, a nije prema čl. 3 st. 1. Slatka voda bez ribe jeste ribolovna voda prema čl. 3 st. 1, a nije prema čl. 2. Šta od toga zavisi: zabrane iz čl. 46 st. 1 (eksploziv, otrov, zagađivanje) primjenjuju se 'na ribolovnom području i drugoj ribolovnoj vodi', a tako i dozvola za ribolov u naučnoistraživačke svrhe (čl. 31 st. 1) te odobrenje za nove vrste (čl. 34 st. 3); prema čl. 3 one ne obuhvataju zaštićene vode, a prema čl. 2 ih obuhvataju. Dvojba: čl. 3 st. 1 može se tumačiti kao izuzetak od čl. 2; akt to ne kaže ('osim' ograničava njegov vlastiti izraz 'sve slatke vode'), a sam čl. 2 izričito isključuje ribnjake i kaveze, ali ne i zaštićene vode.",
+  "explanation": "Formalizirano i dokazano u MH-1990 (BihLaw.Findings.Bih2768.defect : DefinitionUnsatisfiable). Na koga se odnosi: na svakoga ko takvu vodu ribari, zagađuje ili poribljava, kao i na inspektore. Primjer: pastrmska rijeka u nacionalnom parku. Prema čl. 2 ona jeste ribolovna voda, jer u njoj žive ribe; prema čl. 3 st. 1 nije, jer se nalazi u posebno zaštićenom dijelu prirode. Nijedno značenje pojma nije u skladu s obje odredbe. Isto vrijedi za jezero s ribom koje je rezervisano za javno vodosnabdijevanje. Šta od toga zavisi: zabrane iz čl. 46 st. 1 (eksplozivi, otrov, zagađivanje) primjenjuju se 'na ribolovnom području i drugoj ribolovnoj vodi', a isto tako i dozvola za ribolov u istraživačke svrhe (čl. 31 st. 1) i odobrenje za nove vrste (čl. 34 st. 3); prema čl. 3 one ne dosežu zaštićene vode, a prema čl. 2 dosežu. Čl. 2 također izuzima ribnjake i kaveze; ta tačka je obuhvaćena skupom definicija i ne dira primjer. Otvorena dvojba: čl. 3 st. 1 može biti izuzetak od čl. 2, i tada pojam ima tačno jedno značenje (exception_satisfiable, exception_determined). Protiv toga: čl. 3 st. 1 formulisan je kao definicija, a njegovo 'osim' ograničava njegovo vlastito 'sve slatke vode'. U prilog tome: njime počinje poglavlje o ribolovnim vodama i možda je zamišljen kao tačno pravilo. Nijedne riječi to ne rješavaju.",
   "defect.failure.0": "nezadovoljivo",
   "defect.why.0": "Obje odredbe kažu šta su ribolovne vode za cijeli zakon (čl. 2 st. 1: 'U ovom zakonu u upotrebi su pojmovi sa slijedećim značenjem'; čl. 3 st. 1: 'Ribolovne vode su'). Za rijeku s ribom u dijelu prirode zaštićenom na osnovu posebnog zakona, čl. 2 kaže da, a čl. 3 st. 1 kaže ne; nijedno značenje pojma nije u skladu s obje odredbe.",
-  "defect.reading.0": "Čl. 3 st. 1 tumači se kao definicija istog ranga kao čl. 2, a ne kao izuzetak od njega. Ako se tumači kao izuzetak (vode s ribom, bez četiri grupe), pojam ima jedno značenje i nedostatka nema. To tumačenje ne objašnjava zašto čl. 3 st. 1 obuhvata 'sve slatke vode', s ribom ili bez nje."
+  "defect.reading.0": "Čl. 3 st. 1 tumači se kao definicija istog ranga kao čl. 2, a ne kao izuzetak od njega; tačka čl. 2 o ribnjacima i kavezima tumači se kao izuzetak od tačke o ribolovnim vodama. Ako je i čl. 3 st. 1 izuzetak (vode s ribom, bez četiri grupe), pojam ima jedno značenje i nedostatka nema. To tumačenje ne objašnjava zašto čl. 3 st. 1 obuhvata 'sve slatke vode', s ribom ili bez nje."
  }
 }

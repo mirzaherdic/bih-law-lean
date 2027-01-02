@@ -17,6 +17,8 @@ other reading as a control.
   životinje': a health paper in one law, a part of the identification system in the other: BIH-2870, rejected). One paper with two
   prescribers is a conflict (BIH-1194; within one act BIH-2773).
 - **An order to the entities to align a named law** within a time limit (34/02 čl. 99) is no clause on which norm applies: it sets no `yields`.
+- **Two paragraphs of one article, one body 'ustanovljava', another 'naređuje' the same thing 'iz stava 1.'** (closed season for fish, FBiH freshwater fishing law čl. 37; MH-1990, BIH-2769, rejected): two steps, both can be taken. An inference: prove one decision
+  for two bodies as a control. It does not reach two articles that use one verb for one named act (BIH-0267).
 
 ## The Ministry and its Minister
 

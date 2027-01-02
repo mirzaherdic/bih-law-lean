@@ -166,6 +166,8 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
   - the same article in the same words: the conditions are equal (BIH-2887, proved once).
   - one item names a paragraph, the other the whole article ('postupi protivno odredbama članka 75.'): the article is a class, compared whole, and the item on the paragraph prevails (BIH-2888, rejected). An inference: prove the paragraph alone as a control.
   - one item joins that article to another one, or to other persons (BIH-2889, proved once): compared one by one the conditions are equal, compared whole the other item prevails. Without words that decide, prove both; the finding stays a `candidate`, also after a cross-check.
+  - one item also uses a word the act defines more narrowly ('poribljavanje' is planned stocking; FBiH freshwater fishing law čl. 52, 53; MH-1990, BIH-2771, proved once): the definition and the division each change the result. Prove all four
+    combinations; the finding stays a `candidate`, also after a cross-check.
 - **Two points that punish breaches of different rules**, though by one act: two misdemeanours, no collision.
   So a missing cabinet, a condition of the approval, and a weapon left within reach (MH-2045, BIH-2923, rejected): each can be broken alone. An inference: prove one misdemeanour as a control.
 - **'I odgovorno lice u pravnom licu i obrtnik' after a paragraph that already fines the craftsman** (MH-2045, BIH-2920, 2921, proved once): the craftsman is one natural person under both ranges, and the persons cross.

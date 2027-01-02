@@ -150734,20 +150734,34 @@
         "url": "https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm",
         "article": "čl. 3 st. 1",
         "quote": "Ribolovne vode su sve slatke vode, osim voda:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o slatkovodnom ribarstvu",
+        "gazette": "Službene novine Federacije BiH 64/04, 27/10, 10/25",
+        "url": "https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm",
+        "article": "čl. 2",
+        "quote": "ribnjaci, ograđeni dijelovi ribolovne vode i kavezi su uređeni prostori na poljoprivrednom ili drugom zemljištu ili ribolovnoj vodi namijenjeni za gajenje i proizvodnju riba, riblje mlađi i oplođene ikre, koji ispunjavaju propisane uslove i ne smatraju se ribolovnom vodom u smislu ovog zakona"
       }
     ],
-    "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). A river with fish in a specially protected part of nature (or a lake reserved for public water supply) is a fishing water by čl. 2 and not by čl. 3 st. 1. A fresh water without fish is one by čl. 3 st. 1 and not by čl. 2. What hangs on it: the bans of čl. 46 st. 1 (explosives, poison, pollution) apply 'na ribolovnom području i drugoj ribolovnoj vodi', and so do the permit for research fishing (čl. 31 st. 1) and the approval for new species (čl. 34 st. 3); by čl. 3 they do not reach the protected waters, by čl. 2 they do. Doubt: čl. 3 st. 1 may be read as an exception to čl. 2; the act does not say so ('osim' limits its own 'sve slatke vode'), and čl. 2 itself takes out ponds and cages expressly but not the protected waters.",
+    "explanation": "Formalized and proved in MH-1990 (BihLaw.Findings.Bih2768.defect : DefinitionUnsatisfiable). Who: anyone who fishes, pollutes or stocks such a water, and the inspectors. Witness: a trout river in a national park. By čl. 2 it is a fishing water, since fish live in it; by čl. 3 st. 1 it is not, since it lies in a specially protected part of nature. No meaning of the term agrees with both. The same holds for a lake with fish that is reserved for public water supply. What hangs on it: the bans of čl. 46 st. 1 (explosives, poison, pollution) apply 'na ribolovnom području i drugoj ribolovnoj vodi', and so do the permit for research fishing (čl. 31 st. 1) and the approval for new species (čl. 34 st. 3); by čl. 3 they do not reach the protected waters, by čl. 2 they do. Čl. 2 also takes out ponds and cages; that item is in the set of definitions and does not touch the witness. Open doubt: čl. 3 st. 1 may be an exception to čl. 2, and then the term has exactly one meaning (exception_satisfiable, exception_determined). Against it: čl. 3 st. 1 is worded as a definition and its 'osim' limits its own 'sve slatke vode'. For it: it opens the chapter on fishing waters and may be meant as the exact rule. No words decide.",
     "found_in": "MH-1641",
     "found_at": "2026-12-25",
     "defect": {
       "term": "ribolovne vode",
       "definition_norms": [
         1,
-        2
+        2,
+        3
       ],
       "failure": "unsatisfiable",
       "why": "Both provisions say what fishing waters are for the whole law (čl. 2 st. 1: 'U ovom zakonu u upotrebi su pojmovi sa slijedećim značenjem'; čl. 3 st. 1: 'Ribolovne vode su'). For a river with fish in a part of nature protected under a special law, čl. 2 says yes and čl. 3 st. 1 says no; no meaning of the term agrees with both.",
-      "reading": "Čl. 3 st. 1 is read as a definition of equal rank with čl. 2, not as an exception to it. Read as an exception (waters with fish, less the four groups), the term has one meaning and there is no defect. That reading does not explain why čl. 3 st. 1 covers 'sve slatke vode', with or without fish."
+      "reading": "Čl. 3 st. 1 is read as a definition of equal rank with čl. 2, not as an exception to it; the item of čl. 2 on ponds and cages is read as an exception to the item on fishing waters. If čl. 3 st. 1 is an exception too (waters with fish, less the four groups), the term has one meaning and there is no defect. That reading does not explain why čl. 3 st. 1 covers 'sve slatke vode', with or without fish."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih2768",
+      "theorem": "BihLaw.Findings.Bih2768.defect"
     }
   },
   {
@@ -150755,7 +150769,7 @@
     "title": "Who sets the closed season for fish (FBiH Zakon o slatkovodnom ribarstvu čl. 37): the cantonal ministry establishes it (st. 1), the Federal Ministry orders it (st. 2)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -150779,7 +150793,12 @@
     ],
     "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: a closed season for trout is to be set on one fishing area of a canton. By st. 1 the cantonal ministry sets it, by st. 2 the Federal Ministry orders that same closed season ('Lovostaj i zabranu iz stava 1.'). Read as giving each the decision, the two name different bodies for one act, and a fisher cannot tell whose order binds: a closed season set by the canton alone, or by the Federation alone, is fined under čl. 52 st. 1 either way. Doubts: (1) the two can be steps of one procedure, the canton deciding on the season and the Ministry putting it in force; the law does not describe such a procedure (no proposal, no consent); (2) 'naređuje' may be an old word for a general order that sets the least closed season, which the canton adds to. On either reading there is no conflict.",
     "found_in": "MH-1641",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No conflict, proved in Lean (MH-1990): BihLaw.Findings.Bih2769.not_genuine. The two paragraphs ask for two acts. St. 1 has the cantonal ministry establish the closed season ('ustanovljava'); st. 2 has the Federal Ministry order that same season ('naređuje'), and its words 'iz stava 1. ovog člana' start from what the canton has established. Both bodies can do their part, so one course of conduct honours both. The act has a like sequence for the fishing plans (čl. 10 st. 7: opinion of the canton, consent of the Federal Ministry). An inference from two verbs and a reference, no clause: čl. 37 does not describe the procedure, nor say what holds when the Ministry has not ordered an established season. Control: if each paragraph gave its body the whole decision, the conflict would be genuine (conflict_if_one_decision). Unlike BIH-0267, where two articles use one verb for one named act, the second paragraph here builds on the first.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2769",
+      "theorem": "BihLaw.Findings.Bih2769.not_genuine"
+    }
   },
   {
     "id": "BIH-2770",
@@ -150808,9 +150827,13 @@
         "quote": "U vrijeme lovostaja fizičko i pravno lice može stavljati u promet ribu na koju se odnosi lovostaj, ako ima pismeni dokaz o:"
       }
     ],
-    "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: a trader sells, on the fifth day of the closed season, trout caught in the Federation a day before it began, and holds written proof of origin, species, quantity, date and place of the catch. St. 1 forbids the sale (48 hours have passed); st. 2 allows it. Both are fined together (čl. 52 st. 1, which cites 'član 44. st. 1. i 2.'). St. 2 names 'datumu i mjestu ulova' as part of the proof, so it is written for caught fish too, not only for imported fish or fish from aquaculture. Doubts: (1) st. 2 may be meant for fish that st. 1 does not cover (imported, bred), and then st. 1 is the special rule for fish caught before the season; its words do not limit it so, and neither rule's cases lie within the other's (st. 1 also covers sellers without proof, st. 2 also imported fish); (2) the definition of the closed season (čl. 2: such fish 'ne mogu loviti i stavljati u promet') speaks for the ban.",
+    "explanation": "Formalized and proved in MH-1990 (BihLaw.Findings.Bih2770.conflict : GenuineConflict). Who: traders in fish and the inspectors. Witness: on the fifth day of the closed season a trader offers trout caught commercially the day before it began, and holds written proof of origin, species, quantity, date and place of the catch. St. 1 forbids the sale (48 hours have passed), st. 2 allows it. The conditions cross: st. 1 also covers fish without proof, st. 2 also fish not caught before the season (imported, caught abroad while it runs) and the first 48 hours; one article, no clause between its paragraphs. St. 2 asks for 'datumu i mjestu ulova', so it is not written for imported fish alone. A sport catch may not be sold at all (čl. 43, an exception of st. 2), and the season does not concern farmed fish (čl. 2). Open doubts, which no words decide: (1) st. 2 may be the exception of st. 1, so that proof allows the sale throughout and its absence for 48 hours only; the fine of čl. 52 st. 1, which joins the 48 hours and the missing proof with 'i', can be read so. Then nothing collides (no_collision_if_proof_excepts); compared for the shared case alone the permission is the narrower rule and prevails (settled_if_shared_case_alone). (2) St. 1 may be the limit of st. 2, which is then left with fish not caught before the season (no_collision_if_ban_limits); the definition of the closed season (čl. 2: such fish 'ne mogu loviti i stavljati u promet') speaks for the ban.",
     "found_in": "MH-1641",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2770",
+      "theorem": "BihLaw.Findings.Bih2770.conflict"
+    }
   },
   {
     "id": "BIH-2771",
@@ -150866,16 +150889,20 @@
         "quote": "Unošenje novih vrsta ribe u ribolovnu vodu, nakon pribavljenog mišljenja naučno-stručne institucije iz člana 48. ovog zakona odobrava federalni ministar."
       }
     ],
-    "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: a company stocks a lake with a species new to it and has no approval of the federal minister. It stocks contrary to čl. 34 st. 3 (čl. 52: 2,000 to 8,000 KM) and brings in a new species without approval (čl. 53: 1,000 to 5,000 KM). A fine of 7,000 KM is allowed by the first and barred by the second, 1,500 KM the other way round. The protective measure of čl. 53 st. 3 (taking the gain) goes with the second only. Doubts: 'poribljavanje' is planned stocking on the basis of the fishing plan (čl. 2), so stocking outside any plan may fall under čl. 53 alone; but čl. 52 cites st. 3, which speaks only of new species, so the lawmaker meant new species there too. (For fishing associations čl. 54 has its own range, a special rule.)",
+    "explanation": "Formalized and proved in MH-1990 (BihLaw.Findings.Bih2771.conflict : GenuineConflict). Who: the misdemeanour court, and a legal person that is no association of sport fishermen (those have their own range, čl. 54). Witness: a company stocks a lake, as its annual programme provides, with healthy fish of a native species new to the lake, without the minister's approval. Its stocking is contrary to čl. 34 st. 3, so čl. 52 allows a fine of 7.000 KM; it brought in a new species without approval, so čl. 53 forbids a fine above 5.000 KM. One act against one rule, so one misdemeanour described twice; if they were two, each with its own fine (FBiH Zakon o prekršajima čl. 24), nothing would collide (no_collision_if_two). Open doubt, lex specialis, which turns on how čl. 52 is read. 'Poribljavanje' is planned stocking (čl. 2), and the item joins the breaches of čl. 34 st. 2 and st. 3: compared whole, the conditions cross (čl. 52 also covers planned stocking with unchecked fish, čl. 53 also a new species brought in outside any plan) and the conflict is genuine. If only its part on st. 3 is compared, čl. 52 is the narrower rule and prevails (settled_if_planned_and_divided). If 'poribljavanje' means any stocking, čl. 53 prevails when the item is compared whole (settled_if_any_and_whole), and the conflict is genuine when it is divided (conflict_if_any_and_divided). The definition speaks for planned stocking; no words decide whether the item is divided. The Federal Ministry's consent to the fishing programme (čl. 10 st. 7) is not read as the minister's approval of a new species, which needs an expert opinion (čl. 34 st. 3). A foreign species would also fall under the nature law's fine (čl. 232, BIH-2841), so the witness is a native one. Ranges that overlap (2.000 to 5.000 KM) can both be kept (shared_range); the finding is that one item allows what the other bars.",
     "found_in": "MH-1641",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2771",
+      "theorem": "BihLaw.Findings.Bih2771.conflict"
+    }
   },
   {
     "id": "BIH-2772",
     "title": "Research fishing in a natural spawning ground (FBiH Zakon o slatkovodnom ribarstvu): allowed with the Federal Ministry's permit on fishing waters (čl. 31 st. 1), while every kind of fishing but 'sanacioni' is forbidden there (čl. 36 st. 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -150899,7 +150926,12 @@
     ],
     "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: an institute holds the Ministry's permit to take samples of spawning fish on a river stretch declared a natural spawning ground. Čl. 31 st. 1 lets it fish there with the permit; čl. 36 st. 2 forbids 'sve vrste ribolova' with one exception, which is not research. Neither rule's cases lie within the other's: the first is limited by purpose and covers all fishing waters, the second by place and covers all purposes. Doubts: (1) the ban may be meant as the stricter rule on the place, and the Ministry would then not name spawning grounds in the permit (čl. 31 st. 2 makes it name the waters); (2) the definition of 'ribolov' in čl. 2 knows only commercial and sport fishing, so research fishing may not be a 'vrsta ribolova' at all, though čl. 31 calls it 'ribolov'.",
     "found_in": "MH-1641",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No conflict, proved in Lean (MH-1990): BihLaw.Findings.Bih2772.not_genuine. The ban of čl. 36 st. 2 is a limit on the power to fish with a permit, on the four conditions of docs/method/conflicts.md, 'A ban on using a power the same act gives': (1) one act, and the ban on 'sve vrste ribolova' names what čl. 31 allows ('ribolov za naučno-istraživačke svrhe'); (2) every kind of fishing needs a permit (čl. 16, 19, 30 to 32), so a ban that gave way to permits would forbid nothing new; (3) it runs for a place and leaves no purpose out; (4) it writes the exception it wants, 'osim sanacionog ribolova', which itself needs a permit of the same Ministry (čl. 30 st. 2), and does not name research beside it. The Ministry names the waters in a research permit (čl. 31 st. 2) and can leave spawning grounds out. An inference, no clause. Controls: side by side, neither limiting the other, the conflict would be genuine (conflict_if_side_by_side); if research fishing were no 'ribolov' at all, since čl. 2 knows only commercial and sport fishing, nothing collides either (no_collision_if_no_fishing).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2772",
+      "theorem": "BihLaw.Findings.Bih2772.not_genuine"
+    }
   },
   {
     "id": "BIH-2773",

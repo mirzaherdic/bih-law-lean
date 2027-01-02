@@ -3,7 +3,7 @@
   "title": "Who sets the closed season for fish (FBiH Zakon o slatkovodnom ribarstvu čl. 37): the cantonal ministry establishes it (st. 1), the Federal Ministry orders it (st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: a closed season for trout is to be set on one fishing area of a canton. By st. 1 the cantonal ministry sets it, by st. 2 the Federal Ministry orders that same closed season ('Lovostaj i zabranu iz stava 1.'). Read as giving each the decision, the two name different bodies for one act, and a fisher cannot tell whose order binds: a closed season set by the canton alone, or by the Federation alone, is fined under čl. 52 st. 1 either way. Doubts: (1) the two can be steps of one procedure, the canton deciding on the season and the Ministry putting it in force; the law does not describe such a procedure (no proposal, no consent); (2) 'naređuje' may be an old word for a general order that sets the least closed season, which the canton adds to. On either reading there is no conflict.",
   "found_in": "MH-1641",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "No conflict, proved in Lean (MH-1990): BihLaw.Findings.Bih2769.not_genuine. The two paragraphs ask for two acts. St. 1 has the cantonal ministry establish the closed season ('ustanovljava'); st. 2 has the Federal Ministry order that same season ('naređuje'), and its words 'iz stava 1. ovog člana' start from what the canton has established. Both bodies can do their part, so one course of conduct honours both. The act has a like sequence for the fishing plans (čl. 10 st. 7: opinion of the canton, consent of the Federal Ministry). An inference from two verbs and a reference, no clause: čl. 37 does not describe the procedure, nor say what holds when the Ministry has not ordered an established season. Control: if each paragraph gave its body the whole decision, the conflict would be genuine (conflict_if_one_decision). Unlike BIH-0267, where two articles use one verb for one named act, the second paragraph here builds on the first.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2769",
+    "theorem": "BihLaw.Findings.Bih2769.not_genuine"
+  }
 }

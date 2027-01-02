@@ -117,6 +117,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     (BIH-0419 read 'u skladu sa odredbama ovog Zakona' so too). An inference: prove the condition as a control.
   - **A term defined in the glossary and again, for fewer persons, at the head of its own article** ('poklon', Una-Sana law on officials' property; MH-3535, BIH-4016, rejected): look whether the next paragraphs give rules on the
     term for persons the second text leaves out. Then it is a short form, no closed definition. An inference: prove the closed reading as a control. Without such a rule the failure stays (BIH-4015, proved once).
+  - **A term defined in the glossary and again, from another class and with its own 'osim', at the head of its chapter** ('ribolovne vode', FBiH freshwater fishing law čl. 2, 3; MH-1990, BIH-2768, proved once): equal definitions fail, exceptions leave one
+    meaning. Prove both; without words that decide, the finding stays a `candidate`, also after a cross-check.
   - **A glossary an amendment wrote again beside an older definition in the term's own article** ('trofej', 'vrhunski trofej', FBiH hunting law čl. 2, 64, 67; MH-1989, BIH-2763, 2764, proved once): that the later paragraphs fit one of them better is a sign,
     no clause. Prove each alone, and both read together, as controls; without words that decide, the finding stays a `candidate`, also after a cross-check.
   - **A defined term that a later article uses as the short name of something wider** ('(u daljem tekstu: ugroženo područje)', FBiH veterinary law čl. 10 st. 4, 41 st. 1; MH-1991, BIH-2775, rejected): 'u daljem tekstu' reaches only the text

@@ -3,7 +3,7 @@
   "title": "Research fishing in a natural spawning ground (FBiH Zakon o slatkovodnom ribarstvu): allowed with the Federal Ministry's permit on fishing waters (čl. 31 st. 1), while every kind of fishing but 'sanacioni' is forbidden there (čl. 36 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: an institute holds the Ministry's permit to take samples of spawning fish on a river stretch declared a natural spawning ground. Čl. 31 st. 1 lets it fish there with the permit; čl. 36 st. 2 forbids 'sve vrste ribolova' with one exception, which is not research. Neither rule's cases lie within the other's: the first is limited by purpose and covers all fishing waters, the second by place and covers all purposes. Doubts: (1) the ban may be meant as the stricter rule on the place, and the Ministry would then not name spawning grounds in the permit (čl. 31 st. 2 makes it name the waters); (2) the definition of 'ribolov' in čl. 2 knows only commercial and sport fishing, so research fishing may not be a 'vrsta ribolova' at all, though čl. 31 calls it 'ribolov'.",
   "found_in": "MH-1641",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "No conflict, proved in Lean (MH-1990): BihLaw.Findings.Bih2772.not_genuine. The ban of čl. 36 st. 2 is a limit on the power to fish with a permit, on the four conditions of docs/method/conflicts.md, 'A ban on using a power the same act gives': (1) one act, and the ban on 'sve vrste ribolova' names what čl. 31 allows ('ribolov za naučno-istraživačke svrhe'); (2) every kind of fishing needs a permit (čl. 16, 19, 30 to 32), so a ban that gave way to permits would forbid nothing new; (3) it runs for a place and leaves no purpose out; (4) it writes the exception it wants, 'osim sanacionog ribolova', which itself needs a permit of the same Ministry (čl. 30 st. 2), and does not name research beside it. The Ministry names the waters in a research permit (čl. 31 st. 2) and can leave spawning grounds out. An inference, no clause. Controls: side by side, neither limiting the other, the conflict would be genuine (conflict_if_side_by_side); if research fishing were no 'ribolov' at all, since čl. 2 knows only commercial and sport fishing, nothing collides either (no_collision_if_no_fishing).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2772",
+    "theorem": "BihLaw.Findings.Bih2772.not_genuine"
+  }
 }

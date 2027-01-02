@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-1990 · FBiH freshwater fishing law: BIH-2768 (two definitions of 'ribolovne vode'), 2770 (sale of fish after 48 hours of the closed season) and 2771 (two fine ranges for a new species) proved once, candidates; BIH-2769 and 2772 rejected with theorems
 - 2027-01-02 · MH-1979 · FBiH Zakon o advokaturi, batch 2: BIH-2754, 2755 and 2756 (dead rule) proved once; BIH-2757 (30 days run to the use of the right) and BIH-2758 (čl. 25 reaches who practises) rejected with theorems. The earlier law on advocates, read outside the corpus, had no permanent disciplinary measure.
 - 2027-01-02 · MH-2146 · Cross-check of five findings on the office-work rulebooks of the FBiH and Zapadnohercegovački kanton: BIH-2300, 2301 and 2302 certified (size of a form in the article against the mark on the form); BIH-2303 and 2304 proved twice, stay candidates (whether 'ako taj broj postoji' is a condition or a limit decides lex specialis, and no words settle it)
 - 2027-01-02 · MH-2131 · Certify: BIH-3090, 3091, 3092 and 3093 (Srednjobosanski kanton decree on allowances against the pay law 12/25) proved once, stay candidates until the cross-check; the death case taken out of BIH-3092
