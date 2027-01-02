@@ -156,6 +156,13 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A certificate issued 'u roku sedam dana od … obavijesti o upisu' against a fine for enrolling without it** (Kanton 10 čl. 42, 44, 95; MH-3703, BIH-4281, rejected): the days are the last ones for issuing it, not the first, where the law owes it to a pupil
   who is moving. An inference: prove the certificate that exists only after the enrolment as a control.
 
+- **A cantonal article that has some of the rights of civilian victims exercised 'под условима, на начин и по поступку' of 60/23** (Tuzlanski kanton čl. 73 st. 2, items 1 to 5; MH-3752, BIH-4387, 4388): for the rights it names, it is an exception of the canton's own general rules on
+  procedure and ending (the effect of the review, a stay abroad). See in which chapter the federal law has its rule ('Postupak ostvarivanja prava', 'osnovni uslovi'). An inference: prove the pair without the reference as a control. Then look at the rights the
+  reference leaves out: there the collision may remain. Take a witness with 20 to 59 % of damage, who has the status and no allowance. The same words without 'postupak' (čl. 79 st. 1) do not plainly reach the return of money (BIH-4389, proved once).
+
+- **A list of cases joined by 'ili' at the end of a ladder of payers** (who pays for a home, Tuzlanski kanton čl. 31; MH-3752, BIH-4386, rejected): if each case alone were enough, the last step would contradict the steps before it. Then it is for whoever none of them
+  reaches. An inference: prove the literal 'ili' as a control.
+
 ### A cantonal law that bars criminal proceedings
 
 Decided in MH-1985 on weapons handed in voluntarily (BIH-2776, 2777, 2778, proved once):

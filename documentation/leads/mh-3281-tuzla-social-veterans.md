@@ -49,3 +49,10 @@ BIH-4382 to BIH-4400, 19 (MH-3751: BIH-4382, 4384, 4385 proved once; BIH-4383, 4
 - BIH-4396, BIH-4397 rejected: the canton closes only its own supplementary right (B čl. 1 st. 5, 12 st. 3, 13 st. 3, 14 st. 2, 49 st. 1).
 - BIH-4398 proved once, on two open terms; BIH-4399 proved once, for a war invalid whose federal rights a pardon opened again.
 - Not decided: enrolment in secondary schools, A čl. 84 st. 1 against B čl. 18 st. 1 (the date of čl. 18 was not looked up).
+
+## Certify (MH-3752)
+
+- BIH-4386 rejected: čl. 31 st. 5 is the last step, for residents without property (read with 11/15 čl. 9, 11 and 4/18 čl. 5, in the gazette issues on the Assembly's site).
+- BIH-4387, BIH-4388 proved once, for narrower claims: čl. 73 st. 2 sends the five allowances to the federal conditions and procedure, so only the other rights of čl. 73 st. 1 are left.
+- BIH-4389, BIH-4390 proved once.
+- Dates of the paragraphs: čl. 93, 100 and čl. 102 st. 3 are from 11/15 (7. 10. 2015); čl. 31 from 4/18; čl. 73 st. 2 in its present words from 7/24. The law of 2000 (12/00) already had such a reference for its items 1 to 5, and the consolidated text 5/12 for all items.

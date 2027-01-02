@@ -1,6 +1,6 @@
 {
   "id": "BIH-4387",
-  "title": "Decision granting rights to a civilian victim of war in Tuzlanski kanton, during the review: the review does not postpone its enforcement (Zakon o socijalnoj zaštiti čl. 100 st. 3) vs it does (FBiH Zakon o zaštiti civilnih žrtava rata čl. 39 st. 7)",
+  "title": "Decision that recognises a person as a civilian victim of war and grants a right other than the five allowances (help with the costs of treatment), Tuzlanski kanton, during the review: the review does not postpone its enforcement (Zakon o socijalnoj zaštiti čl. 100 st. 3) vs it does (FBiH Zakon o zaštiti civilnih žrtava rata čl. 39 st. 2, 7)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -16,15 +16,6 @@
       "quote": "Postupak revizije ne odlaže izvršenje rješenja."
     },
     {
-      "jurisdiction": "canton:Tuzlanski",
-      "rank": "law",
-      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
-      "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
-      "article": "čl. 100 st. 1",
-      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
-      "quote": "Ministarstvo će, na osnovu ukazane potrebe, vršiti reviziju rješenja o priznatim pravima iz ovog zakona."
-    },
-    {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
@@ -32,6 +23,24 @@
       "article": "čl. 39 st. 7",
       "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
       "quote": "Revizija odlaže izvršenje rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 39 st. 2",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "Reviziji podliježe i rješenje kojim je podnosiocu zahtjeva utvrđen status civilne žrtve rata iako mu istim rješenjem nije priznato niti jedno od prava iz člana 11. stav (1) tačka a) do e) ovog zakona."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+      "article": "čl. 100 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+      "quote": "Ministarstvo će, na osnovu ukazane potrebe, vršiti reviziju rješenja o priznatim pravima iz ovog zakona."
     },
     {
       "jurisdiction": "fbih",
@@ -56,12 +65,25 @@
       "rank": "law",
       "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
       "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+      "article": "čl. 73 st. 1 tač. 7",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+      "quote": "помоћ у трошковима лијечење и набавци ортопедских помагала"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
       "article": "čl. 73 st. 2",
       "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
       "quote": "Права из става 1. тачке од 1. до 5. овог члана остварују се под условима, на начин и по поступку утврђеним Законом о заштити цивилних жртава рата"
     }
   ],
-  "explanation": "Who: the bodies that pay the allowances of a civilian victim of war, and the victim. Witness: a request filed in 2025, a first-instance decision granting the personal disability allowance, no appeal, the file under review by the cantonal Ministry. The cantonal law has the decision enforced during the review; the federal law has its enforcement wait. Paying and not paying in that time exclude each other. Shape of BIH-2591 (Kanton Sarajevo). Main doubt: čl. 73 st. 2 of the cantonal law has rights 1 to 5 exercised 'po postupku' of the federal law. Read as taking in the federal review, it makes čl. 100 give way for those rights and nothing collides; but čl. 100 st. 1 names every decision on rights 'iz ovog zakona' without an exception, and 7/24, which wrote čl. 73, left it as it was. Scope: only requests filed after 60/23 entered into force (čl. 39 st. 1). Priority: 60/23 čl. 56 gave the cantons six months to align their rules; that names the norm to apply but does not settle a pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
+  "explanation": "Who: the bodies that carry out the decision, and the victim. Witness: a person hurt by a leftover mine, with 30 % of damage, asks in Tuzla in March 2025. That is enough for the status (60/23 čl. 10 st. 1 a: 20 %), not for an allowance (čl. 18: 60 %). The centre establishes the status and by the same decision grants help with the costs of treatment (cantonal čl. 73 st. 1 item 7). Nobody appeals, and the file is under review by the cantonal Ministry. The cantonal law has the decision enforced during the review (čl. 100 st. 3). The federal law puts a decision that establishes only the status, and none of the allowances, under review too (čl. 39 st. 2), and the review postpones its enforcement (st. 7). Proved once in MH-3752 (Bih4387.conflict : GenuineConflict, as two duties; conflict_as_permission if 'ne odlaže' only allows the enforcement). The claim was narrowed in MH-3752. As recorded in MH-3281 it was about the personal disability allowance; there nothing collides. Čl. 73 st. 2 of the cantonal law has the rights of items 1 to 5 exercised 'по поступку' of 60/23, and čl. 39 stands in the chapter of 60/23 called 'Postupak ostvarivanja prava', so the reference brings in the federal review with its effect (allowances_do_not_collide). That is an inference; the conflict without the reference is a control (conflict_for_allowance_without_reference). For it: 7/24 wrote the reference anew in 2024, after 60/23. Against it: a like reference to the federal law of 1999 stood in the law already when 11/15 wrote čl. 100 in 2015 without an exception. BIH-2591 and BIH-4457 concern cantonal laws for which no such reference was found. Doubts: (1) 60/23 čl. 11 st. 3 leaves the rights of items f) to m) to cantonal rules; if that took the granting of such a right out of čl. 39 st. 7, so that only the status waited, nothing would collide (no_collision_if_only_status_waits). St. 7 speaks of the decision, not of a part of it. (2) The witness needs a cantonal rule that gives help with the costs of treatment to a person with 30 % of damage; the law sets no percentage for it, and the canton's bylaws on it are not in the corpus. (3) A decision only on such a right, for a person whose status was established before, is not claimed: whether čl. 39 st. 1 reaches it is not clear. (4) Requests filed by 17. 8. 2023 are outside čl. 39. Priority: 60/23 čl. 56 gave the cantons six months to align their rules; that names the norm to apply but does not settle a pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
   "found_in": "MH-3281",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4387",
+    "theorem": "BihLaw.Findings.Bih4387.conflict"
+  }
 }

@@ -3,7 +3,7 @@
   "title": "Resident of a social care home in Tuzlanski kanton who owns property and whose relatives earn at most 30 % of the average pay per member: pays from the property (Zakon o socijalnoj zaštiti čl. 31 st. 3) vs the Ministry pays the whole cost (čl. 31 st. 5)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Who: a resident of a home, and the Ministry. Witness: a resident without income who owns a flat worth more than the cost, with one child whose household earns 20 % of the average pay per member. The child's income is not enough (st. 2 charges relatives only above 30 %), and the resident has property, so st. 3 has the resident take part with it. St. 5 has the Ministry bear the cost 'u cijelosti' where the relatives' income is at most 30 %, and that case is joined by 'ili', without the condition that the resident has no property. The resident pays and the Ministry pays everything: not both. If st. 5 is read word by word, 'nema imovinu ili obveznike' also covers an owner who has no relatives, who meets st. 3 too. Main doubt: the systematic reading. St. 3 and 4 settle the case of a resident with property, so st. 5 may be meant only for one without property; its words do not say so. The special rule does not settle it: neither set of cases lies within the other (st. 3 covers owners without relatives on the natural reading, st. 5 covers residents without property). Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
   "found_in": "MH-3281",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4386",
+    "theorem": "BihLaw.Findings.Bih4386.not_genuine"
+  },
+  "rejected_reason": "Decided in MH-3752 (BihLaw.Findings.Bih4386.not_genuine : ¬ GenuineConflict). St. 5 is the last step of čl. 31: the Ministry bears the whole cost for a resident without property whom no relative can maintain. St. 3 and 4 are for residents with property, so no resident falls under both. The word 'ili' in st. 5 cannot make each of its cases enough alone: then the Ministry would also pay everything for a resident without property whose relatives are rich, against st. 2 (literal_empties_relatives_duty), and an owner without relatives, the first case of st. 3, would never take part with the property (literal_covers_owner_without_relatives). The history supports it: the law 11/15 wrote the rule on boarding, where property does not count (now čl. 26 st. 3), with the relatives only, and beside it the rule for foster families, with st. 3 and 4 on property and the words 'nema imovinu' in st. 5; 4/18 took that text over for homes. This is an inference from the article as a whole, not a clause. A second way leads to the same result: with 'ili' taken literally and 'nemaju dovoljno prihoda' as čl. 16 st. 2 defines it (at most 30 % of the average pay), every case of st. 3 is a case of st. 5, which keeps others, so st. 3 is the special rule and prevails (settled_if_literal). The reading not taken is proved as a control: with 'ili' literal and st. 3 reaching also relatives above 30 % whose part does not cover the cost, the conditions cross and the two collide (conflict_if_crossing). The wording of st. 5 is still a drafting fault worth correcting."
 }

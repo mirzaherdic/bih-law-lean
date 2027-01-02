@@ -1,6 +1,6 @@
 {
   "id": "BIH-4388",
-  "title": "Civilian victim of war from Tuzlanski kanton who leaves Bosnia and Herzegovina for more than three months but keeps residence in the Federation: the rights end (Zakon o socijalnoj zaštiti čl. 93 st. 2) vs citizens with residence in the Federation have and use them (FBiH Zakon o zaštiti civilnih žrtava rata čl. 12 st. 1)",
+  "title": "Civilian victim of war from Tuzlanski kanton who was outside Bosnia and Herzegovina for more than three months but kept residence in the Federation, rights other than the five allowances (health protection): the rights end (Zakon o socijalnoj zaštiti čl. 93 st. 2) vs citizens with residence in the Federation have and use them (FBiH Zakon o zaštiti civilnih žrtava rata čl. 12 st. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -29,9 +29,27 @@
       "rank": "law",
       "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
       "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
-      "article": "čl. 73 st. 1 tač. 1",
+      "article": "čl. 73 st. 1 tač. 6",
       "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
-      "quote": "личну инвалиднину"
+      "quote": "здравствену заштиту"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 11 st. 1 tač. f",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "zdravstvenu zaštitu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 11 st. 3",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "Prava iz stava (1) tačke f) do m) ovog člana regulišu se propisima kantona i finansiraju iz kantonalnih budžeta."
     },
     {
       "jurisdiction": "canton:Tuzlanski",
@@ -43,7 +61,11 @@
       "quote": "Права из става 1. тачке од 1. до 5. овог члана остварују се под условима, на начин и по поступку утврђеним Законом о заштити цивилних жртава рата"
     }
   ],
-  "explanation": "Who: a civilian victim of war with residence in Tuzla who draws the personal disability allowance and spends four months with a daughter in Austria, without giving up the residence. Cantonal čl. 93 st. 2 ends the rights 'po ovom zakonu', which include this allowance (čl. 73 st. 1 tač. 1). Federal čl. 12 st. 1 lets citizens with residence in the Federation have and use the rights and sets no limit on a stay abroad. Main doubt: čl. 73 st. 2 has rights 1 to 5 exercised under the conditions of the federal law; if that takes in the grounds on which they end, čl. 93 gives way and nothing collides. Second doubt: 'napuštanje' may mean moving away for good, which would end the residence too; the words 'duže od tri mjeseca' and the right to apply again on return (st. 3) speak for any absence of that length. Third: čl. 12 st. 1 may state only who may be a beneficiary and leave other grounds of ending open. Priority: 60/23 čl. 56 told the cantons to align their rules; no clause settles the pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
+  "explanation": "Who: a recognised civilian victim of war with residence in Tuzla who spent four months with a daughter in Austria without giving up the residence, is back, and wants to use the health protection of a civilian victim before a new request is decided. Cantonal čl. 93 st. 2 ended the rights 'po ovom zakonu', among them health protection (čl. 73 st. 1 item 6), when the three months were over; on return the person may only ask for it again (st. 3). Federal čl. 12 st. 1 lets citizens with residence in the Federation have and use the rights of 60/23, among them health protection (čl. 11 st. 1 f), and sets no limit on a stay abroad. Proved once in MH-3752 (Bih4388.conflict : GenuineConflict). The claim was narrowed in MH-3752. As recorded in MH-3281 it was about the personal disability allowance; there nothing collides. Čl. 73 st. 2 of the cantonal law has the rights of items 1 to 5 exercised under the conditions, in the manner and by the procedure of 60/23. Residence is one of those conditions (čl. 12 stands in the chapter 'Vrste prava i osnovni uslovi za njihovo ostvarivanje'), and the cantonal law itself has čl. 93 in its chapter on the procedure, so čl. 93 gives way (allowances_do_not_collide). That is an inference; the conflict without the reference is a control (conflict_for_allowance_without_reference). Against it: a like reference to the federal law of 1999 stood in the law already when 11/15 wrote čl. 93 st. 2 in 2015 without an exception. Doubts on what is left, none decided by a clause: (1) 60/23 čl. 11 st. 3 leaves the rights of items f) to m) to cantonal rules. If these may also say when the rights end, nothing collides (no_collision_if_canton_may_end). The proof reads it as saying who carries them out and pays, since čl. 12 st. 1 speaks of all rights of the law and čl. 4 of widening them. (2) 'Napuštanje' may mean moving away for good, which ends the residence too; then nothing collides (no_collision_if_moving_away). The count 'duže od tri mjeseca' and the return of st. 3 speak against it. (3) Čl. 12 st. 1 may state only who can be a beneficiary and leave other grounds of ending open. Priority: 60/23 čl. 56 told the cantons to align their rules; no clause settles the pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
   "found_in": "MH-3281",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4388",
+    "theorem": "BihLaw.Findings.Bih4388.conflict"
+  }
 }

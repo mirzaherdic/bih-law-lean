@@ -241514,7 +241514,7 @@
     "title": "Resident of a social care home in Tuzlanski kanton who owns property and whose relatives earn at most 30 % of the average pay per member: pays from the property (Zakon o socijalnoj zaštiti čl. 31 st. 3) vs the Ministry pays the whole cost (čl. 31 st. 5)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -241556,11 +241556,16 @@
     ],
     "explanation": "Who: a resident of a home, and the Ministry. Witness: a resident without income who owns a flat worth more than the cost, with one child whose household earns 20 % of the average pay per member. The child's income is not enough (st. 2 charges relatives only above 30 %), and the resident has property, so st. 3 has the resident take part with it. St. 5 has the Ministry bear the cost 'u cijelosti' where the relatives' income is at most 30 %, and that case is joined by 'ili', without the condition that the resident has no property. The resident pays and the Ministry pays everything: not both. If st. 5 is read word by word, 'nema imovinu ili obveznike' also covers an owner who has no relatives, who meets st. 3 too. Main doubt: the systematic reading. St. 3 and 4 settle the case of a resident with property, so st. 5 may be meant only for one without property; its words do not say so. The special rule does not settle it: neither set of cases lies within the other (st. 3 covers owners without relatives on the natural reading, st. 5 covers residents without property). Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
     "found_in": "MH-3281",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4386",
+      "theorem": "BihLaw.Findings.Bih4386.not_genuine"
+    },
+    "rejected_reason": "Decided in MH-3752 (BihLaw.Findings.Bih4386.not_genuine : ¬ GenuineConflict). St. 5 is the last step of čl. 31: the Ministry bears the whole cost for a resident without property whom no relative can maintain. St. 3 and 4 are for residents with property, so no resident falls under both. The word 'ili' in st. 5 cannot make each of its cases enough alone: then the Ministry would also pay everything for a resident without property whose relatives are rich, against st. 2 (literal_empties_relatives_duty), and an owner without relatives, the first case of st. 3, would never take part with the property (literal_covers_owner_without_relatives). The history supports it: the law 11/15 wrote the rule on boarding, where property does not count (now čl. 26 st. 3), with the relatives only, and beside it the rule for foster families, with st. 3 and 4 on property and the words 'nema imovinu' in st. 5; 4/18 took that text over for homes. This is an inference from the article as a whole, not a clause. A second way leads to the same result: with 'ili' taken literally and 'nemaju dovoljno prihoda' as čl. 16 st. 2 defines it (at most 30 % of the average pay), every case of st. 3 is a case of st. 5, which keeps others, so st. 3 is the special rule and prevails (settled_if_literal). The reading not taken is proved as a control: with 'ili' literal and st. 3 reaching also relatives above 30 % whose part does not cover the cost, the conditions cross and the two collide (conflict_if_crossing). The wording of st. 5 is still a drafting fault worth correcting."
   },
   {
     "id": "BIH-4387",
-    "title": "Decision granting rights to a civilian victim of war in Tuzlanski kanton, during the review: the review does not postpone its enforcement (Zakon o socijalnoj zaštiti čl. 100 st. 3) vs it does (FBiH Zakon o zaštiti civilnih žrtava rata čl. 39 st. 7)",
+    "title": "Decision that recognises a person as a civilian victim of war and grants a right other than the five allowances (help with the costs of treatment), Tuzlanski kanton, during the review: the review does not postpone its enforcement (Zakon o socijalnoj zaštiti čl. 100 st. 3) vs it does (FBiH Zakon o zaštiti civilnih žrtava rata čl. 39 st. 2, 7)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -241576,15 +241581,6 @@
         "quote": "Postupak revizije ne odlaže izvršenje rješenja."
       },
       {
-        "jurisdiction": "canton:Tuzlanski",
-        "rank": "law",
-        "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
-        "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
-        "article": "čl. 100 st. 1",
-        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
-        "quote": "Ministarstvo će, na osnovu ukazane potrebe, vršiti reviziju rješenja o priznatim pravima iz ovog zakona."
-      },
-      {
         "jurisdiction": "fbih",
         "rank": "law",
         "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
@@ -241592,6 +241588,24 @@
         "article": "čl. 39 st. 7",
         "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
         "quote": "Revizija odlaže izvršenje rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 39 st. 2",
+        "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+        "quote": "Reviziji podliježe i rješenje kojim je podnosiocu zahtjeva utvrđen status civilne žrtve rata iako mu istim rješenjem nije priznato niti jedno od prava iz člana 11. stav (1) tačka a) do e) ovog zakona."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+        "article": "čl. 100 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+        "quote": "Ministarstvo će, na osnovu ukazane potrebe, vršiti reviziju rješenja o priznatim pravima iz ovog zakona."
       },
       {
         "jurisdiction": "fbih",
@@ -241616,18 +241630,31 @@
         "rank": "law",
         "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
         "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+        "article": "čl. 73 st. 1 tač. 7",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+        "quote": "помоћ у трошковима лијечење и набавци ортопедских помагала"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
         "article": "čl. 73 st. 2",
         "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
         "quote": "Права из става 1. тачке од 1. до 5. овог члана остварују се под условима, на начин и по поступку утврђеним Законом о заштити цивилних жртава рата"
       }
     ],
-    "explanation": "Who: the bodies that pay the allowances of a civilian victim of war, and the victim. Witness: a request filed in 2025, a first-instance decision granting the personal disability allowance, no appeal, the file under review by the cantonal Ministry. The cantonal law has the decision enforced during the review; the federal law has its enforcement wait. Paying and not paying in that time exclude each other. Shape of BIH-2591 (Kanton Sarajevo). Main doubt: čl. 73 st. 2 of the cantonal law has rights 1 to 5 exercised 'po postupku' of the federal law. Read as taking in the federal review, it makes čl. 100 give way for those rights and nothing collides; but čl. 100 st. 1 names every decision on rights 'iz ovog zakona' without an exception, and 7/24, which wrote čl. 73, left it as it was. Scope: only requests filed after 60/23 entered into force (čl. 39 st. 1). Priority: 60/23 čl. 56 gave the cantons six months to align their rules; that names the norm to apply but does not settle a pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
+    "explanation": "Who: the bodies that carry out the decision, and the victim. Witness: a person hurt by a leftover mine, with 30 % of damage, asks in Tuzla in March 2025. That is enough for the status (60/23 čl. 10 st. 1 a: 20 %), not for an allowance (čl. 18: 60 %). The centre establishes the status and by the same decision grants help with the costs of treatment (cantonal čl. 73 st. 1 item 7). Nobody appeals, and the file is under review by the cantonal Ministry. The cantonal law has the decision enforced during the review (čl. 100 st. 3). The federal law puts a decision that establishes only the status, and none of the allowances, under review too (čl. 39 st. 2), and the review postpones its enforcement (st. 7). Proved once in MH-3752 (Bih4387.conflict : GenuineConflict, as two duties; conflict_as_permission if 'ne odlaže' only allows the enforcement). The claim was narrowed in MH-3752. As recorded in MH-3281 it was about the personal disability allowance; there nothing collides. Čl. 73 st. 2 of the cantonal law has the rights of items 1 to 5 exercised 'по поступку' of 60/23, and čl. 39 stands in the chapter of 60/23 called 'Postupak ostvarivanja prava', so the reference brings in the federal review with its effect (allowances_do_not_collide). That is an inference; the conflict without the reference is a control (conflict_for_allowance_without_reference). For it: 7/24 wrote the reference anew in 2024, after 60/23. Against it: a like reference to the federal law of 1999 stood in the law already when 11/15 wrote čl. 100 in 2015 without an exception. BIH-2591 and BIH-4457 concern cantonal laws for which no such reference was found. Doubts: (1) 60/23 čl. 11 st. 3 leaves the rights of items f) to m) to cantonal rules; if that took the granting of such a right out of čl. 39 st. 7, so that only the status waited, nothing would collide (no_collision_if_only_status_waits). St. 7 speaks of the decision, not of a part of it. (2) The witness needs a cantonal rule that gives help with the costs of treatment to a person with 30 % of damage; the law sets no percentage for it, and the canton's bylaws on it are not in the corpus. (3) A decision only on such a right, for a person whose status was established before, is not claimed: whether čl. 39 st. 1 reaches it is not clear. (4) Requests filed by 17. 8. 2023 are outside čl. 39. Priority: 60/23 čl. 56 gave the cantons six months to align their rules; that names the norm to apply but does not settle a pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
     "found_in": "MH-3281",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4387",
+      "theorem": "BihLaw.Findings.Bih4387.conflict"
+    }
   },
   {
     "id": "BIH-4388",
-    "title": "Civilian victim of war from Tuzlanski kanton who leaves Bosnia and Herzegovina for more than three months but keeps residence in the Federation: the rights end (Zakon o socijalnoj zaštiti čl. 93 st. 2) vs citizens with residence in the Federation have and use them (FBiH Zakon o zaštiti civilnih žrtava rata čl. 12 st. 1)",
+    "title": "Civilian victim of war from Tuzlanski kanton who was outside Bosnia and Herzegovina for more than three months but kept residence in the Federation, rights other than the five allowances (health protection): the rights end (Zakon o socijalnoj zaštiti čl. 93 st. 2) vs citizens with residence in the Federation have and use them (FBiH Zakon o zaštiti civilnih žrtava rata čl. 12 st. 1)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -241656,9 +241683,27 @@
         "rank": "law",
         "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
         "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
-        "article": "čl. 73 st. 1 tač. 1",
+        "article": "čl. 73 st. 1 tač. 6",
         "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
-        "quote": "личну инвалиднину"
+        "quote": "здравствену заштиту"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 11 st. 1 tač. f",
+        "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+        "quote": "zdravstvenu zaštitu"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 11 st. 3",
+        "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+        "quote": "Prava iz stava (1) tačke f) do m) ovog člana regulišu se propisima kantona i finansiraju iz kantonalnih budžeta."
       },
       {
         "jurisdiction": "canton:Tuzlanski",
@@ -241670,9 +241715,13 @@
         "quote": "Права из става 1. тачке од 1. до 5. овог члана остварују се под условима, на начин и по поступку утврђеним Законом о заштити цивилних жртава рата"
       }
     ],
-    "explanation": "Who: a civilian victim of war with residence in Tuzla who draws the personal disability allowance and spends four months with a daughter in Austria, without giving up the residence. Cantonal čl. 93 st. 2 ends the rights 'po ovom zakonu', which include this allowance (čl. 73 st. 1 tač. 1). Federal čl. 12 st. 1 lets citizens with residence in the Federation have and use the rights and sets no limit on a stay abroad. Main doubt: čl. 73 st. 2 has rights 1 to 5 exercised under the conditions of the federal law; if that takes in the grounds on which they end, čl. 93 gives way and nothing collides. Second doubt: 'napuštanje' may mean moving away for good, which would end the residence too; the words 'duže od tri mjeseca' and the right to apply again on return (st. 3) speak for any absence of that length. Third: čl. 12 st. 1 may state only who may be a beneficiary and leave other grounds of ending open. Priority: 60/23 čl. 56 told the cantons to align their rules; no clause settles the pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
+    "explanation": "Who: a recognised civilian victim of war with residence in Tuzla who spent four months with a daughter in Austria without giving up the residence, is back, and wants to use the health protection of a civilian victim before a new request is decided. Cantonal čl. 93 st. 2 ended the rights 'po ovom zakonu', among them health protection (čl. 73 st. 1 item 6), when the three months were over; on return the person may only ask for it again (st. 3). Federal čl. 12 st. 1 lets citizens with residence in the Federation have and use the rights of 60/23, among them health protection (čl. 11 st. 1 f), and sets no limit on a stay abroad. Proved once in MH-3752 (Bih4388.conflict : GenuineConflict). The claim was narrowed in MH-3752. As recorded in MH-3281 it was about the personal disability allowance; there nothing collides. Čl. 73 st. 2 of the cantonal law has the rights of items 1 to 5 exercised under the conditions, in the manner and by the procedure of 60/23. Residence is one of those conditions (čl. 12 stands in the chapter 'Vrste prava i osnovni uslovi za njihovo ostvarivanje'), and the cantonal law itself has čl. 93 in its chapter on the procedure, so čl. 93 gives way (allowances_do_not_collide). That is an inference; the conflict without the reference is a control (conflict_for_allowance_without_reference). Against it: a like reference to the federal law of 1999 stood in the law already when 11/15 wrote čl. 93 st. 2 in 2015 without an exception. Doubts on what is left, none decided by a clause: (1) 60/23 čl. 11 st. 3 leaves the rights of items f) to m) to cantonal rules. If these may also say when the rights end, nothing collides (no_collision_if_canton_may_end). The proof reads it as saying who carries them out and pays, since čl. 12 st. 1 speaks of all rights of the law and čl. 4 of widening them. (2) 'Napuštanje' may mean moving away for good, which ends the residence too; then nothing collides (no_collision_if_moving_away). The count 'duže od tri mjeseca' and the return of st. 3 speak against it. (3) Čl. 12 st. 1 may state only who can be a beneficiary and leave other grounds of ending open. Priority: 60/23 čl. 56 told the cantons to align their rules; no clause settles the pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
     "found_in": "MH-3281",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4388",
+      "theorem": "BihLaw.Findings.Bih4388.conflict"
+    }
   },
   {
     "id": "BIH-4389",
@@ -241719,9 +241768,13 @@
         "quote": "Pravo na novčanu pomoć nezaposlenoj porodilji ostvaruje se na način i pod uslovima utvrđenim Zakonom o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine."
       }
     ],
-    "explanation": "Who: a mother who drew the aid for the unemployed for six months. She gave true data; the centre skipped a prescribed check and granted a right she did not have, and she could not know it. The cantonal law has the centre pay the amount back to the canton's budget; the federal law has the beneficiary return it, without asking about fault. The same amount is owed back once to the same budget (the canton pays this aid, 52/22 čl. 29 st. 2), so either the mother or the centre is the one who returns it. Main doubt: čl. 102 st. 3 does not say in words that the beneficiary is free; that follows from its place after st. 1, whose case it takes out. If both owed the amount, the money would be collected twice. Second doubt: čl. 79 st. 1 refers to the federal law for the manner and conditions of this right; on a wide reading that takes in the return, and čl. 102 gives way. čl. 102 itself speaks of rights 'po ovom zakonu', among them the aid (čl. 74). Priority: no clause settles the pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
+    "explanation": "Who: a mother who drew the aid for the unemployed for six months. She gave true data; the centre skipped a prescribed check and granted a right she did not have, and she could not know it. The cantonal law has the centre pay the amount back to the canton's budget; the federal law has the beneficiary return it, without asking about fault. The same amount is owed back once to the same budget (the canton pays this aid, 52/22 čl. 29 st. 2), so either the mother or the centre is the one who returns it. Main doubt: čl. 102 st. 3 does not say in words that the beneficiary is free; that follows from its place after st. 1, whose case it takes out. If both owed the amount, the money would be collected twice. Second doubt: čl. 79 st. 1 refers to the federal law for the manner and conditions of this right; on a wide reading that takes in the return, and čl. 102 gives way. čl. 102 itself speaks of rights 'po ovom zakonu', among them the aid (čl. 74). Priority: no clause settles the pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position. Proved once in MH-3752 (Bih4389.conflict : GenuineConflict). The proof takes two readings, both inferences. (1) Čl. 102 st. 3 puts the centre in the place of the beneficiary: it repeats the case of st. 1 and adds the beneficiary's good faith, which would mean nothing if the beneficiary owed the money all the same. If it only added a second debtor, both could be obeyed by paying twice (no_collision_if_second_debtor), unless the budget may get the amount only once (conflict_if_returned_once). (2) The reference of čl. 79 st. 1 to the 'način i uslovi' of the federal law does not take in the return of money: the federal law has the return in another chapter (IV, duties of beneficiaries and of the body), and čl. 102 covers every benefit 'po ovom zakonu'. In BIH-4391 the same words were read to bring in the amount and the payment of this aid, so the other answer is possible; then nothing collides (no_collision_if_reference). History: čl. 102 st. 3 is from 11/15 (2015), the reference of čl. 79 st. 1 from 19/22. Federal čl. 22 st. 3 applies cantonal rules in the procedure beside the law on administrative procedure; it does not say that čl. 28 gives way. No words decide reading (2), so it should be looked at first.",
     "found_in": "MH-3281",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4389",
+      "theorem": "BihLaw.Findings.Bih4389.conflict"
+    }
   },
   {
     "id": "BIH-4390",
@@ -241768,9 +241821,13 @@
         "quote": "Propisom kantona utvrđuju se iznosi novčanih i drugih davanja, iz stava 1. ovog člana, uvjeti i postupak za sticanje tih prava i njihovo korištenje, ukoliko to nije uređeno ovim zakonom."
       }
     ],
-    "explanation": "Who: a person in Tuzla who drew the permanent allowance under a decision, in the amount it set, gave true data and reported every change. Later it turns out that a relative able to pay maintenance existed, whom neither the person nor the centre, which followed the procedure, knew of. Cantonal čl. 102 st. 1 makes the person return the money: the only condition is that there was no right. Its st. 3 frees only where the centre's procedure was unlawful. Under 14/09 čl. 25 a duty to return arises 'ako je' one of three cases holds, and none does. Shape of BIH-2139 (Kanton Sarajevo), narrower here because of st. 3. Main doubt, as there: čl. 25 does not say 'samo'; that a faultless person may keep the money follows from the closed list of cases. If čl. 25 only imposes a duty in its cases, nothing collides. Second doubt: whether the benefit is one 'prema ovom Zakonu' (the 1999 law gives the right, the canton sets the amount). Third: unjust enrichment under the general law was not read. Priority: the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (36/99 čl. 8); that names the norm to apply but does not settle a pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
+    "explanation": "Who: a person in Tuzla who drew the permanent allowance under a decision, in the amount it set, gave true data and reported every change. Later it turns out that a relative able to pay maintenance existed, whom neither the person nor the centre, which followed the procedure, knew of. Cantonal čl. 102 st. 1 makes the person return the money: the only condition is that there was no right. Its st. 3 frees only where the centre's procedure was unlawful. Under 14/09 čl. 25 a duty to return arises 'ako je' one of three cases holds, and none does. Shape of BIH-2139 (Kanton Sarajevo), narrower here because of st. 3. Main doubt, as there: čl. 25 does not say 'samo'; that a faultless person may keep the money follows from the closed list of cases. If čl. 25 only imposes a duty in its cases, nothing collides. Second doubt: whether the benefit is one 'prema ovom Zakonu' (the 1999 law gives the right, the canton sets the amount). Third: unjust enrichment under the general law was not read. Priority: the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (36/99 čl. 8); that names the norm to apply but does not settle a pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position. Proved once in MH-3752 (Bih4390.conflict : GenuineConflict), on the reading of čl. 25 as a closed list on which BIH-2139 is certified; if čl. 25 only ordered the return in its three cases, nothing would collide (no_collision_if_not_closed). Čl. 102 st. 3 is written as an exception of st. 1: after an unlawful procedure of the centre a beneficiary in good faith returns nothing under either law (no_collision_after_centres_breach), which is where this finding is narrower than BIH-2139. Cantonal čl. 11 has the allowance exercised 'na način i pod uslovima utvrđenim Federalnim zakonom i ovim zakonom'; it names both laws and so does not choose between them. If it left the return to the federal law, nothing would collide (no_collision_if_reference). As in BIH-2139 the last words of item 1 of čl. 25 are taken as standing alone, so the proof rests on a person to whom nothing belonged. For a right only the canton gives nothing collides (no_collision_for_cantonal_right).",
     "found_in": "MH-3281",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4390",
+      "theorem": "BihLaw.Findings.Bih4390.conflict"
+    }
   },
   {
     "id": "BIH-4391",
