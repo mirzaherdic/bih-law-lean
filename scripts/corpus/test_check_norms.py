@@ -342,6 +342,18 @@ class CheckNorms(unittest.TestCase):
         self.assertEqual(self.run_check(lines), [])
         self.assertIn("must read", "\n".join(self.run_check(lines[:-1] + [dict(lines[-1], article="Obrazac UPPVUR-")])))
 
+    def test_printed_forms_of_adult_education(self):   # MH-3491: OO-1 and OO1 are different forms; seven forms carry no mark
+        ids = {"Obrazac IO-1": "obrazac-IO-1", "Obrazac OOI1": "obrazac-OOI1", "Obrazac OO-1": "obrazac-OO-1", "Obrazac OO1": "obrazac-OO1", "Obrazac OO11": "obrazac-OO11",
+               "Registar polaznika osnovnog obrazovanja odraslih": "registar-polaznika-osnovnog-obrazovanja-odraslih",
+               "Registar polaznika obrazovanja odraslih": "registar-polaznika-obrazovanja-odraslih", "Dnevnik rada obrazovanja odraslih": "dnevnik-rada-obrazovanja-odraslih",
+               "Prijava za upis u program obrazovanja odraslih": "prijava-za-upis-u-program-obrazovanja-odraslih", "Prijava i zapisnik o polaganju ispita": "prijava-i-zapisnik-o-polaganju-ispita",
+               "Prijava i zapisnik o polaganju završnog ispita": "prijava-i-zapisnik-o-polaganju-zavrsnog-ispita",
+               "Prijava i zapisnik o polaganju maturskog ispita": "prijava-i-zapisnik-o-polaganju-maturskog-ispita"}
+        for name, ident in ids.items():
+            self.assertEqual(check_norms.annex_id(check_norms.ANNEX.fullmatch(name)), ident)
+        for name in ("Obrazac OO-", "Obrazac OO1-", "Registar", "Prijava i zapisnik o polaganju"):
+            self.assertIsNone(check_norms.ANNEX.fullmatch(name))
+
     def test_annex_without_a_number(self):   # MH-1093: "Program" of the FBiH rulebooks on the safety examination
         annex = {"article": "Program", "heading": "", "paragraphs": ["1. Ustav Federacije", "2. Zakon o radu"]}
         (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [annex]))

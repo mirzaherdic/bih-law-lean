@@ -109,8 +109,8 @@ contents. Leads noticed while reading; all were searched in MH-3481 (BIH-4104 to
 Acts: `canton-sarajevo/pravilnik-o-formi-i-sadrzaju-javnih-isprava-u-obrazovanju-odraslih`, `canton-sarajevo/pravilnik-o-sadrzaju-i-nacinu-vodjenja-i-cuvanja-andragoske-dokumentacije-i-evidencije` (both 12/26), made under čl. 24 st. (5) of the law on adult education. For the extraction and the search; leads, not findings:
 
 - **Two regimes in each act**: division II holds until the canton's information system is used, division III from then on (čl. 30; čl. 50). No day is named, so norms of both divisions need the condition.
-- **Forms** are entries (`Obrazac IO-1`, `Obrazac OOI1`, `Obrazac OO-1`, `Obrazac OO1` …; `OO-1` and `OO1` are different forms). Unmarked forms are named by their title. The id pattern for annexes in
-  `check_norms.py` takes none of these names yet. The instructions printed in the forms give orders too (who enters data, with what, what is kept).
+- **Forms** are entries (`Obrazac IO-1`, `Obrazac OOI1`, `Obrazac OO-1`, `Obrazac OO1` …; `OO-1` and `OO1` are different forms). Unmarked forms are named by their title; `check_norms.py`
+  takes all of these names since MH-3491. The instructions printed in the forms give orders too (who enters data, with what, what is kept).
 - **Size of the register books**: 200 pages (čl. 4 st. 4, čl. 7 st. 4) against 160 participants in the instruction of the forms and in čl. 24 and 26.
 - **Form marks**: čl. 7 st. (5) names OO-1 for the second book, čl. 50 st. (1) lists OO-1 and OO-2.
 - **Final examinations**: čl. 19 and 37 on the matura speak of programmes of primary education; compare čl. 18, 36 and the law.
@@ -119,4 +119,33 @@ Acts: `canton-sarajevo/pravilnik-o-formi-i-sadrzaju-javnih-isprava-u-obrazovanju
 - **Remedies**: documents čl. 3 st. (6) excludes an appeal and gives 30 days for an administrative dispute, as the law's čl. 21 st. (9) and 27 st. (5) do for other decisions; records čl. 13 st. (4) gives an appeal to the managing body
   within 15 days, though the decision is made by a body of the organiser.
 - **Lost originals** are declared void in Službene novine Federacije BiH (documents čl. 28 st. 2); compare the school rules.
-- **Next**: norms MH-3491; standards 32/16 and 27/21: MH-3492.
+- **Next**: norms MH-3491 (section below); standards 32/16 and 27/21: MH-3492.
+
+## Rulebooks on adult education: norms (MH-3491)
+
+The two acts of MH-3181 above: 151 norms (documents) and 339 (records), every paragraph and list item read, all 34 forms included. Search: MH-3833. How they are read:
+
+- **Regimes**: čl. 30 (documents) and čl. 50 (records) speak only of the use of forms. The norms of division II carry 'until the information system is applied', those of division III 'from its application'. Without that condition stand the provisions that
+  have no counterpart in division III and do not turn on a form: documents čl. 14, 15 and 16 st. (1); records čl. 12 to 15. This is a reading, not a sentence of the text.
+- **'Izdaje se', 'upisuje se'**: the provider is the addressee, with the condition that the text names no actor.
+
+Further leads, not findings:
+
+- **Use of data (records)**: čl. 47 st. (1) allows the use of the records only for monitoring and improving the education system; čl. 44 st. (5) allows 'statističke i druge namjene', čl. 47 st. (2) vocational information.
+- **Access (records)**: čl. 44 st. (1) admits only persons authorised by the provider and its contractor; čl. 22 st. (2) and (3) give the Ministry's administrator insight, authorised by the minister; čl. 48 st. (1) orders data to be delivered to the Ministry.
+- **Writing (records)**: permanent ink or ballpoint pen (čl. 24, 26, 28 st. 8), but a blue document pen in the instructions of OO1, OO2 and OO3; ink only in OO-1 and OO-2.
+- **Size of the books**: 200 pages in čl. 4 and 7 against 160 learners in OO-1 and OO-2. This need not conflict: pages are not learners.
+- **Ending number**: by OO-1 and OO-2 a book holds the learners of two, three or four periods, by the sentence before it 'jednog ili više'.
+- **Retention**: work logs four years (čl. 31 st. 6, čl. 33 st. 5), while čl. 49 sends the keeping of all documentation to the archive law. Čl. 10 (until the system is applied) gives the work log no period.
+- **Deadlines**: the learner's application is entered within 10 days of the start of the programme (čl. 23 st. 2), general data in the register book within 15 days of accepting the application (čl. 24, 26, 28 st. 9).
+- **60 days (documents čl. 25 st. 3, records čl. 23 st. 5)** run from the end of the programme or of the education, although a certificate is issued after each grade level (documents čl. 17 st. 1, čl. 19 st. 1): no time limit for those.
+- **Fields the articles ask for and the forms lack (documents)**: municipality of birth (IO-1, IO-4, IO-5, IO-7, IO-8, IO-9 ask for the country), sex of the learner, date and result of the final check (IO-8, IO-9), the note (IO-2, IO-4, IO-5, IO-7, IO-9), the date of
+  completion (IO-2), the field of study (IO-5, IO-7). Each form is 'an integral part' that lays down the look. The forms OOI1 to OOI7 have all the fields of čl. 17 to 23.
+- **The same in the records**: no act on differences in OO-2 (čl. 8 st. 2 g)), no date or period in the record of the final examination (čl. 18 st. 3 d)), no elective subject in the application for the matura (čl. 19 st. 2 e)). OO4 is titled as the register of
+  primary education, čl. 30 st. (2) gives it another title.
+- **Who approves**: only the forms say that the director approves enrolment and the taking of examinations; čl. 36 to 38 have an authorised person confirm the right to take them. The record of an examination is signed by the director (OO8), that of the others by the
+  president of the committee (OO9 to OO11).
+- **Repeat examination**: čl. 36 and 37 st. (4) give only the contents of its record; the forms OO9 and OO10 refer the learner to it and to a further one. No rule on their number was found in the two rulebooks.
+- **Subjects**: OO-1 lists religious education, art, music and physical education for grades VI to IX, OO1 does not; it adds civic education, entrepreneurship and informatics. Compare with the programme of primary adult education, not in the corpus.
+- **Diplomas**: records čl. 43 st. (1) and čl. 27 st. (2) f) name 'diplome', which the rulebook on documents does not know (see above).
+- **Retraining**: documents čl. 7 and 20 st. (1) leave out additional qualification (dokvalifikacija), which the heading and st. (6) of čl. 7 name.
