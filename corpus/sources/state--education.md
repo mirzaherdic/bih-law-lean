@@ -149,6 +149,9 @@ Third look, for the CEFTA agreement of 2023 (MH-3171, 2027-01-01): CIP's news pa
 English, Bosnian and Macedonian gave none. The European Institute of Peace (January 2025, `eip.org`, "Recognition of Professional Qualifications under the Western Balkans Common Regional Market") says that the joint
 working group of the agreements was not set up, for want of a decision in CEFTA; later news of it was not found.
 
+Fourth look (MH-3476, 2027-01-02): one extended web search, no day for the CEFTA agreement of 2023. Its English text: `berlinprocess.de`. Additional Protocol 6 of CEFTA, unofficial copy: `lawinsider.com/sr/contracts/a59rEhG1JTf`;
+the gazette of its ratification by BiH was not looked for.
+
 Searched without result, so that nobody repeats it: the Council of Europe's treaty office, NATLEX and pjp-eu.coe.int refuse automated requests; a paper of the
 Federal Ministry of Education and Science (2011), which a search result quotes for a deposit of the Lisbon Convention on 9 January 2004, could not be opened
 (its server's certificate names another host). The Dutch treaty database (`https://treatydatabase.overheid.nl/en/Treaty/Details/007848_p`) settled the day

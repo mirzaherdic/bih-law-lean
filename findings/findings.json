@@ -243645,5 +243645,348 @@
     "explanation": "Found in MH-3474. Who: the public higher education institution that selects applicants. Witness: a citizen of Montenegro with a Montenegrin secondary qualification ranks above the last domestic applicant admitted, but the quota for that group of foreigners is full. The law allows enrolment only in accordance with the quota, so the applicant is turned away; under the same rules as the domestic applicants the place would be theirs. Priority: Ustav FBiH čl. VII.3 lets a treaty prevail over the legislation; that names the norm to apply and does not remove the cantonal rule. The cantonal act has no clause that gives way to a treaty on this matter. Main doubts: (1) the second sentence of čl. 6 st. 1 only has the parties 'nastojati' to give equal treatment 'u najvećoj mogućoj mjeri', which may soften the first; (2) čl. 3 tač. f takes 'ekvivalentni kriterijumi' to be all criteria of the host party's legislation, which may let a quota in; (3) a quota is a number of places and perhaps no rule of selection, and the law does not say whether it is taken from the domestic places or added to them; if added, it can favour foreigners; (4) čl. 6 st. 1 and čl. 1 st. 2 may bind only the party and not the institution (docs/method/conflicts.md, 'A treaty that binds only the state'). Fees are outside: čl. 1 st. 1 leaves free education to the law of each party. The agreement covers public institutions only, and that the canton has one on the Commission's list was not checked. Time: the agreement binds BiH by inference only, since a day before 16 October 2025 that was not found (meta.json; looked for again in MH-3474); take a case of 2026.",
     "found_in": "MH-3474",
     "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4536",
+    "title": "Private practice of a doctor or dentist from a CEFTA party: only for citizens of BiH (FBiH Zakon o zdravstvenoj zaštiti čl. 162 st. 1 tač. 2) vs under conditions no less favourable than for the party's own natural persons (CEFTA agreement of 2022 on doctors, dentists and architects, čl. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 162 st. 1 tač. 2",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "2) da je državljanin Bosne i Hercegovine sa prebivalištem na teritoriji Federacije;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Sporazum o priznavanju stručnih kvalifikacija doktora medicine, doktora dentalne medicine i arhitekata u kontekstu Srednjoevropskog sporazuma o slobodnoj trgovini",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 1/24",
+        "article": "čl. 4",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=1&NivoIzdavanja_FK=7&GodinaIzdanja=2024",
+        "quote": "Priznavanje stručnih kvalifikacija od strane primaoca omogućava fizičkim licima da u toj strani dobiju pristup istoj profesiji za koju su kvalifikovani u strani izdavaocu i da je obavljaju u strani primaocu pod ne manje povoljnim uslovima od svojih fizičkih lica."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Sporazum o priznavanju stručnih kvalifikacija doktora medicine, doktora dentalne medicine i arhitekata u kontekstu Srednjoevropskog sporazuma o slobodnoj trgovini",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 1/24",
+        "article": "čl. 2 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=1&NivoIzdavanja_FK=7&GodinaIzdanja=2024",
+        "quote": "bilo na osnovu samozaposlenja ili zaposlenja. Svaka strana će dopustiti stručnjaku stranke izdavaoca"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. VII.3",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "U slučaju nesaglasnosti međunarodnog ugovora, odnosno sporazuma i zakonodavstva, preovladava međunarodni ugovor, odnosno sporazum."
+      }
+    ],
+    "explanation": "Who: a doctor of medicine from Serbia, a citizen of Serbia only, whose diploma and examination were recognised in the Federation, who wants to open a practice of their own. FBiH Zakon o zdravstvenoj zaštiti čl. 162 st. 1 tač. 2 lets only a citizen of BiH with residence in the Federation do so, without an exception and without discretion for the authority. The CEFTA agreement of 2022 on doctors, dentists and architects covers self-employed work too (čl. 2 st. 1) and gives natural persons whose qualification was recognised the profession under conditions no less favourable than those of the receiving party's own (čl. 4). A bar by citizenship is such a less favourable condition: the applicant may practise by the one rule and not by the other. In the Federation a treaty in force is part of its legislation and prevails over it (Ustav FBiH čl. VII.3); that names the norm to apply and does not cure the law. Doubts, why this stays a candidate: (1) Whom the agreement binds. Čl. 2 commands the party and čl. 19 reckons with laws still to be adapted; if čl. 4 too only tells the state what its law must say, no situation falls under both norms and the pair is rejected like BIH-2791 (docs/method/conflicts.md, 'A treaty that binds only the state'). For a direct effect speak the words of čl. 4, which name what the recognised person gets, and čl. VII.3. (2) Čl. 2 st. 1 allows the practice 'in accordance with its rules and relevant legislation'. If that lets in the condition of citizenship, nothing collides; but then čl. 4 would give a foreigner nothing. (3) 'Fizičko lice' is defined by CEFTA's Additional Protocol 6, which is not in corpus/. Its English text, read in an unofficial copy (lawinsider.com), has: a national of a party, and for 'of another Party' also a permanent resident; so the agreement is about foreigners. Čl. 8 st. 2 of that Protocol leaves measures on citizenship, residence and permanent employment outside the Protocol; whether that limit carries over to the agreement is open. (4) The tables of evidence in the annexes are printed empty, so automatic recognition (čl. 6) may not work yet. Čl. 4 speaks of recognition without that limit, and the domestic one is taken here. The agreement binds BiH since 21 February 2024 by a notice of CIP; the 18 months to adapt the laws (čl. 19) ended on 21 August 2025. The like findings of MH-3476 on other laws raise the same questions; decide them together. Record: documentation/leads/mh-3476-cefta-professional-qualifications.md.",
+    "found_in": "MH-3476",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4537",
+    "title": "Private practice of a doctor or dentist from a CEFTA party: only for citizens of BiH (Tuzlanski kanton Zakon o zdravstvenoj zaštiti čl. 148 st. 1) vs under conditions no less favourable than for the party's own natural persons (CEFTA agreement of 2022 on doctors, dentists and architects, čl. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о здравственој заштити Тузланског кантона",
+        "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+        "article": "čl. 148 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+        "quote": "б) држављанин је Босне и Херцеговине са пребивалиштем на територији Федерације;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Sporazum o priznavanju stručnih kvalifikacija doktora medicine, doktora dentalne medicine i arhitekata u kontekstu Srednjoevropskog sporazuma o slobodnoj trgovini",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 1/24",
+        "article": "čl. 4",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=1&NivoIzdavanja_FK=7&GodinaIzdanja=2024",
+        "quote": "Priznavanje stručnih kvalifikacija od strane primaoca omogućava fizičkim licima da u toj strani dobiju pristup istoj profesiji za koju su kvalifikovani u strani izdavaocu i da je obavljaju u strani primaocu pod ne manje povoljnim uslovima od svojih fizičkih lica."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Sporazum o priznavanju stručnih kvalifikacija doktora medicine, doktora dentalne medicine i arhitekata u kontekstu Srednjoevropskog sporazuma o slobodnoj trgovini",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 1/24",
+        "article": "čl. 2 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=1&NivoIzdavanja_FK=7&GodinaIzdanja=2024",
+        "quote": "bilo na osnovu samozaposlenja ili zaposlenja. Svaka strana će dopustiti stručnjaku stranke izdavaoca"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. VII.3",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "U slučaju nesaglasnosti međunarodnog ugovora, odnosno sporazuma i zakonodavstva, preovladava međunarodni ugovor, odnosno sporazum."
+      }
+    ],
+    "explanation": "Who: a doctor of medicine from Serbia, a citizen of Serbia only, whose diploma and examination were recognised, who wants to open a practice of their own. Tuzlanski kanton Zakon o zdravstvenoj zaštiti čl. 148 st. 1 lets only a citizen of BiH with residence in the Federation do so, without an exception and without discretion for the authority. The CEFTA agreement of 2022 on doctors, dentists and architects covers self-employed work too (čl. 2 st. 1) and gives natural persons whose qualification was recognised the profession under conditions no less favourable than those of the receiving party's own (čl. 4). A bar by citizenship is such a less favourable condition: the applicant may practise by the one rule and not by the other. The cantonal law (12/25) is later than the agreement. In the Federation a treaty in force is part of its legislation and prevails over it (Ustav FBiH čl. VII.3); that names the norm to apply and does not cure the law. Doubts, why this stays a candidate: (1) Whom the agreement binds. Čl. 2 commands the party and čl. 19 reckons with laws still to be adapted; if čl. 4 too only tells the state what its law must say, no situation falls under both norms and the pair is rejected like BIH-2791 (docs/method/conflicts.md, 'A treaty that binds only the state'). For a direct effect speak the words of čl. 4, which name what the recognised person gets, and čl. VII.3. (2) Čl. 2 st. 1 allows the practice 'in accordance with its rules and relevant legislation'. If that lets in the condition of citizenship, nothing collides; but then čl. 4 would give a foreigner nothing. (3) 'Fizičko lice' is defined by CEFTA's Additional Protocol 6, which is not in corpus/. Its English text, read in an unofficial copy (lawinsider.com), has: a national of a party, and for 'of another Party' also a permanent resident; so the agreement is about foreigners. Čl. 8 st. 2 of that Protocol leaves measures on citizenship, residence and permanent employment outside the Protocol; whether that limit carries over to the agreement is open. (4) The tables of evidence in the annexes are printed empty, so automatic recognition (čl. 6) may not work yet. Čl. 4 speaks of recognition without that limit, and the domestic one is taken here. The agreement binds BiH since 21 February 2024 by a notice of CIP; the 18 months to adapt the laws (čl. 19) ended on 21 August 2025. The like findings of MH-3476 on other laws raise the same questions; decide them together. Record: documentation/leads/mh-3476-cefta-professional-qualifications.md.",
+    "found_in": "MH-3476",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4538",
+    "title": "Private practice of a doctor or dentist from a CEFTA party: only for citizens of BiH (ŽZH Zakon o zdravstvenoj zaštiti čl. 132 st. 1 tač. b) vs under conditions no less favourable than for the party's own natural persons (CEFTA agreement of 2022 on doctors, dentists and architects, čl. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+        "article": "čl. 132 st. 1 tač. b",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf",
+        "quote": "b) da je državljanin Bosne i Hercegovine s prebivalištem na teritoriju Federacije;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Sporazum o priznavanju stručnih kvalifikacija doktora medicine, doktora dentalne medicine i arhitekata u kontekstu Srednjoevropskog sporazuma o slobodnoj trgovini",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 1/24",
+        "article": "čl. 4",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=1&NivoIzdavanja_FK=7&GodinaIzdanja=2024",
+        "quote": "Priznavanje stručnih kvalifikacija od strane primaoca omogućava fizičkim licima da u toj strani dobiju pristup istoj profesiji za koju su kvalifikovani u strani izdavaocu i da je obavljaju u strani primaocu pod ne manje povoljnim uslovima od svojih fizičkih lica."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Sporazum o priznavanju stručnih kvalifikacija doktora medicine, doktora dentalne medicine i arhitekata u kontekstu Srednjoevropskog sporazuma o slobodnoj trgovini",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 1/24",
+        "article": "čl. 2 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=1&NivoIzdavanja_FK=7&GodinaIzdanja=2024",
+        "quote": "bilo na osnovu samozaposlenja ili zaposlenja. Svaka strana će dopustiti stručnjaku stranke izdavaoca"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. VII.3",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "U slučaju nesaglasnosti međunarodnog ugovora, odnosno sporazuma i zakonodavstva, preovladava međunarodni ugovor, odnosno sporazum."
+      }
+    ],
+    "explanation": "Who: a doctor of medicine from Serbia, a citizen of Serbia only, whose diploma and examination were recognised, who wants to open a practice of their own. ŽZH Zakon o zdravstvenoj zaštiti čl. 132 st. 1 tač. b lets only a citizen of BiH with residence in the Federation do so, without an exception and without discretion for the authority. The CEFTA agreement of 2022 on doctors, dentists and architects covers self-employed work too (čl. 2 st. 1) and gives natural persons whose qualification was recognised the profession under conditions no less favourable than those of the receiving party's own (čl. 4). A bar by citizenship is such a less favourable condition: the applicant may practise by the one rule and not by the other. In the Federation a treaty in force is part of its legislation and prevails over it (Ustav FBiH čl. VII.3); that names the norm to apply and does not cure the law. Doubts, why this stays a candidate: (1) Whom the agreement binds. Čl. 2 commands the party and čl. 19 reckons with laws still to be adapted; if čl. 4 too only tells the state what its law must say, no situation falls under both norms and the pair is rejected like BIH-2791 (docs/method/conflicts.md, 'A treaty that binds only the state'). For a direct effect speak the words of čl. 4, which name what the recognised person gets, and čl. VII.3. (2) Čl. 2 st. 1 allows the practice 'in accordance with its rules and relevant legislation'. If that lets in the condition of citizenship, nothing collides; but then čl. 4 would give a foreigner nothing. (3) 'Fizičko lice' is defined by CEFTA's Additional Protocol 6, which is not in corpus/. Its English text, read in an unofficial copy (lawinsider.com), has: a national of a party, and for 'of another Party' also a permanent resident; so the agreement is about foreigners. Čl. 8 st. 2 of that Protocol leaves measures on citizenship, residence and permanent employment outside the Protocol; whether that limit carries over to the agreement is open. (4) The tables of evidence in the annexes are printed empty, so automatic recognition (čl. 6) may not work yet. Čl. 4 speaks of recognition without that limit, and the domestic one is taken here. The agreement binds BiH since 21 February 2024 by a notice of CIP; the 18 months to adapt the laws (čl. 19) ended on 21 August 2025. The like findings of MH-3476 on other laws raise the same questions; decide them together. Record: documentation/leads/mh-3476-cefta-professional-qualifications.md.",
+    "found_in": "MH-3476",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4539",
+    "title": "Private practice of a doctor or dentist from a CEFTA party: only for citizens of BiH (Županija Posavska Zakon o zdravstvenoj zaštiti čl. 86 st. 1 tač. 2) vs under conditions no less favourable than for the party's own natural persons (CEFTA agreement of 2022 on doctors, dentists and architects, čl. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+        "article": "čl. 86 st. 1 tač. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+        "quote": "2. da je državljanin Bosne i Hercegovine;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Sporazum o priznavanju stručnih kvalifikacija doktora medicine, doktora dentalne medicine i arhitekata u kontekstu Srednjoevropskog sporazuma o slobodnoj trgovini",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 1/24",
+        "article": "čl. 4",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=1&NivoIzdavanja_FK=7&GodinaIzdanja=2024",
+        "quote": "Priznavanje stručnih kvalifikacija od strane primaoca omogućava fizičkim licima da u toj strani dobiju pristup istoj profesiji za koju su kvalifikovani u strani izdavaocu i da je obavljaju u strani primaocu pod ne manje povoljnim uslovima od svojih fizičkih lica."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Sporazum o priznavanju stručnih kvalifikacija doktora medicine, doktora dentalne medicine i arhitekata u kontekstu Srednjoevropskog sporazuma o slobodnoj trgovini",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 1/24",
+        "article": "čl. 2 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=1&NivoIzdavanja_FK=7&GodinaIzdanja=2024",
+        "quote": "bilo na osnovu samozaposlenja ili zaposlenja. Svaka strana će dopustiti stručnjaku stranke izdavaoca"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. VII.3",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "U slučaju nesaglasnosti međunarodnog ugovora, odnosno sporazuma i zakonodavstva, preovladava međunarodni ugovor, odnosno sporazum."
+      }
+    ],
+    "explanation": "Who: a doctor of medicine from Serbia, a citizen of Serbia only, whose diploma and examination were recognised, who wants to open a practice of their own. Županija Posavska Zakon o zdravstvenoj zaštiti čl. 86 st. 1 tač. 2 lets only a citizen of BiH do so, without an exception and without discretion for the authority. The CEFTA agreement of 2022 on doctors, dentists and architects covers self-employed work too (čl. 2 st. 1) and gives natural persons whose qualification was recognised the profession under conditions no less favourable than those of the receiving party's own (čl. 4). A bar by citizenship is such a less favourable condition: the applicant may practise by the one rule and not by the other. Čl. 87 st. 2 extends the condition to health workers with secondary or higher (viša) education, so nurses fall under the agreement of 2023 in the same way. The like law of Kanton 10 has an exception for foreigners (čl. 90 st. 4); this law has none. In the Federation a treaty in force is part of its legislation and prevails over it (Ustav FBiH čl. VII.3); that names the norm to apply and does not cure the law. Doubts, why this stays a candidate: (1) Whom the agreement binds. Čl. 2 commands the party and čl. 19 reckons with laws still to be adapted; if čl. 4 too only tells the state what its law must say, no situation falls under both norms and the pair is rejected like BIH-2791 (docs/method/conflicts.md, 'A treaty that binds only the state'). For a direct effect speak the words of čl. 4, which name what the recognised person gets, and čl. VII.3. (2) Čl. 2 st. 1 allows the practice 'in accordance with its rules and relevant legislation'. If that lets in the condition of citizenship, nothing collides; but then čl. 4 would give a foreigner nothing. (3) 'Fizičko lice' is defined by CEFTA's Additional Protocol 6, which is not in corpus/. Its English text, read in an unofficial copy (lawinsider.com), has: a national of a party, and for 'of another Party' also a permanent resident; so the agreement is about foreigners. Čl. 8 st. 2 of that Protocol leaves measures on citizenship, residence and permanent employment outside the Protocol; whether that limit carries over to the agreement is open. (4) The tables of evidence in the annexes are printed empty, so automatic recognition (čl. 6) may not work yet. Čl. 4 speaks of recognition without that limit, and the domestic one is taken here. The agreement binds BiH since 21 February 2024 by a notice of CIP; the 18 months to adapt the laws (čl. 19) ended on 21 August 2025. The like findings of MH-3476 on other laws raise the same questions; decide them together. Record: documentation/leads/mh-3476-cefta-professional-qualifications.md.",
+    "found_in": "MH-3476",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4540",
+    "title": "Private practice of a pharmacist from a CEFTA party: only for citizens of BiH (FBiH Zakon o apotekarskoj djelatnosti čl. 20 tač. 2) vs under conditions no less favourable than for the party's own natural persons (CEFTA agreement of 2023 on nurses, veterinarians, pharmacists and midwives, čl. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o apotekarskoj djelatnosti",
+        "gazette": "Službene novine Federacije BiH 40/10",
+        "article": "čl. 20 tač. 2",
+        "url": "https://uip-zzh.com/files/zakoni/2305/40-10.pdf",
+        "quote": "2) da je državljanin Bosne i Hercegovine sa prebivalištem na teritoriji Federacije;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Sporazum o priznavanju stručnih kvalifikacija medicinskih sestara, veterinara, farmaceuta i babica u kontekstu Centralnoevropskog sporazuma o slobodnoj trgovini",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 6/24",
+        "article": "čl. 4",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=6&NivoIzdavanja_FK=7&GodinaIzdanja=2024",
+        "quote": "Priznavanje stručnih kvalifikacija koje vrši Strana primalac omogućava fizičkim licima da dobiju pristup istoj profesiji u toj Strani za koju su kvalifikovani u Strani dodjeliocu i da je obavljaju u Strani primaocu pod podjednako povoljnim uvjetima kao njena fizička lica."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Sporazum o priznavanju stručnih kvalifikacija medicinskih sestara, veterinara, farmaceuta i babica u kontekstu Centralnoevropskog sporazuma o slobodnoj trgovini",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 6/24",
+        "article": "čl. 2 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=6&NivoIzdavanja_FK=7&GodinaIzdanja=2024",
+        "quote": "bilo kao samozaposleni ili zaposleni. Svaka Strana će omogućiti profesionalcu Strane dodjelioca"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. VII.3",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "U slučaju nesaglasnosti međunarodnog ugovora, odnosno sporazuma i zakonodavstva, preovladava međunarodni ugovor, odnosno sporazum."
+      }
+    ],
+    "explanation": "Who: a pharmacist from Serbia, a citizen of Serbia only, whose diploma and examination were recognised, who wants to open a practice of their own. FBiH Zakon o apotekarskoj djelatnosti čl. 20 tač. 2 lets only a citizen of BiH with residence in the Federation do so, without an exception and without discretion for the authority. The CEFTA agreement of 2023 on nurses, veterinarians, pharmacists and midwives covers self-employed work too (čl. 2 st. 1) and gives natural persons whose qualification was recognised the profession under conditions no less favourable than those of the receiving party's own (čl. 4). A bar by citizenship is such a less favourable condition: the applicant may practise by the one rule and not by the other. Čl. 33 st. 2 lets foreigners work in pharmacy, but only as an exception to čl. 33 st. 1 alineja 3 and \"u skladu sa ovim zakonom\"; it does not name čl. 20. If it reached private practice too, nothing would collide. In the Federation a treaty in force is part of its legislation and prevails over it (Ustav FBiH čl. VII.3); that names the norm to apply and does not cure the law. Doubts, why this stays a candidate: (1) Whom the agreement binds. Čl. 2 commands the party and čl. 19 reckons with laws still to be adapted; if čl. 4 too only tells the state what its law must say, no situation falls under both norms and the pair is rejected like BIH-2791 (docs/method/conflicts.md, 'A treaty that binds only the state'). For a direct effect speak the words of čl. 4, which name what the recognised person gets, and čl. VII.3. (2) Čl. 2 st. 1 allows the practice 'in accordance with its rules and relevant legislation'. If that lets in the condition of citizenship, nothing collides; but then čl. 4 would give a foreigner nothing. (3) 'Fizičko lice' is defined by CEFTA's Additional Protocol 6, which is not in corpus/. Its English text, read in an unofficial copy (lawinsider.com), has: a national of a party, and for 'of another Party' also a permanent resident; so the agreement is about foreigners. Čl. 8 st. 2 of that Protocol leaves measures on citizenship, residence and permanent employment outside the Protocol; whether that limit carries over to the agreement is open. (4) The tables of evidence in the annexes are printed empty, so automatic recognition (čl. 6) may not work yet. Čl. 4 speaks of recognition without that limit, and the domestic one is taken here. Time: that the agreement is in force for BiH rests on a press report of 16 October 2025; the day was not found (looked for again in MH-3476). The 18 months to adapt the laws (čl. 19) therefore end between 11 May 2026 and 16 April 2027, and before that day the law is no breach of čl. 19. Certifying needs the day. The like findings of MH-3476 on other laws raise the same questions; decide them together. Record: documentation/leads/mh-3476-cefta-professional-qualifications.md.",
+    "found_in": "MH-3476",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4541",
+    "title": "Private practice of a pharmacist from a CEFTA party: only for citizens of BiH (ŽZH Zakon o ljekarničkoj djelatnosti čl. 20 tač. b) vs under conditions no less favourable than for the party's own natural persons (CEFTA agreement of 2023 on nurses, veterinarians, pharmacists and midwives, čl. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o ljekarničkoj djelatnosti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 6/21",
+        "article": "čl. 20 tač. b",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20ljekarni%C4%8Dkoj%20djelatnosti.pdf",
+        "quote": "b) da je državljanin Bosne i Hercegovine s prebivalištem na prostoru Federacije;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Sporazum o priznavanju stručnih kvalifikacija medicinskih sestara, veterinara, farmaceuta i babica u kontekstu Centralnoevropskog sporazuma o slobodnoj trgovini",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 6/24",
+        "article": "čl. 4",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=6&NivoIzdavanja_FK=7&GodinaIzdanja=2024",
+        "quote": "Priznavanje stručnih kvalifikacija koje vrši Strana primalac omogućava fizičkim licima da dobiju pristup istoj profesiji u toj Strani za koju su kvalifikovani u Strani dodjeliocu i da je obavljaju u Strani primaocu pod podjednako povoljnim uvjetima kao njena fizička lica."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Sporazum o priznavanju stručnih kvalifikacija medicinskih sestara, veterinara, farmaceuta i babica u kontekstu Centralnoevropskog sporazuma o slobodnoj trgovini",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 6/24",
+        "article": "čl. 2 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=6&NivoIzdavanja_FK=7&GodinaIzdanja=2024",
+        "quote": "bilo kao samozaposleni ili zaposleni. Svaka Strana će omogućiti profesionalcu Strane dodjelioca"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. VII.3",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "U slučaju nesaglasnosti međunarodnog ugovora, odnosno sporazuma i zakonodavstva, preovladava međunarodni ugovor, odnosno sporazum."
+      }
+    ],
+    "explanation": "Who: a pharmacist from Serbia, a citizen of Serbia only, whose diploma and examination were recognised, who wants to open a practice of their own. ŽZH Zakon o ljekarničkoj djelatnosti čl. 20 tač. b lets only a citizen of BiH with residence in the Federation do so, without an exception and without discretion for the authority. The CEFTA agreement of 2023 on nurses, veterinarians, pharmacists and midwives covers self-employed work too (čl. 2 st. 1) and gives natural persons whose qualification was recognised the profession under conditions no less favourable than those of the receiving party's own (čl. 4). A bar by citizenship is such a less favourable condition: the applicant may practise by the one rule and not by the other. Čl. 32 st. 2 lets foreigners work in pharmacy, but only as an exception to čl. 32 st. 1 tač. c and \"sukladno ovom Zakonu\"; it does not name čl. 20. If it reached private practice too, nothing would collide. In the Federation a treaty in force is part of its legislation and prevails over it (Ustav FBiH čl. VII.3); that names the norm to apply and does not cure the law. Doubts, why this stays a candidate: (1) Whom the agreement binds. Čl. 2 commands the party and čl. 19 reckons with laws still to be adapted; if čl. 4 too only tells the state what its law must say, no situation falls under both norms and the pair is rejected like BIH-2791 (docs/method/conflicts.md, 'A treaty that binds only the state'). For a direct effect speak the words of čl. 4, which name what the recognised person gets, and čl. VII.3. (2) Čl. 2 st. 1 allows the practice 'in accordance with its rules and relevant legislation'. If that lets in the condition of citizenship, nothing collides; but then čl. 4 would give a foreigner nothing. (3) 'Fizičko lice' is defined by CEFTA's Additional Protocol 6, which is not in corpus/. Its English text, read in an unofficial copy (lawinsider.com), has: a national of a party, and for 'of another Party' also a permanent resident; so the agreement is about foreigners. Čl. 8 st. 2 of that Protocol leaves measures on citizenship, residence and permanent employment outside the Protocol; whether that limit carries over to the agreement is open. (4) The tables of evidence in the annexes are printed empty, so automatic recognition (čl. 6) may not work yet. Čl. 4 speaks of recognition without that limit, and the domestic one is taken here. Time: that the agreement is in force for BiH rests on a press report of 16 October 2025; the day was not found (looked for again in MH-3476). The 18 months to adapt the laws (čl. 19) therefore end between 11 May 2026 and 16 April 2027, and before that day the law is no breach of čl. 19. Certifying needs the day. The like findings of MH-3476 on other laws raise the same questions; decide them together. Record: documentation/leads/mh-3476-cefta-professional-qualifications.md.",
+    "found_in": "MH-3476",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4542",
+    "title": "Independent practice of a veterinarian from a CEFTA party: only for citizens of BiH (FBiH Zakon o veterinarstvu čl. 101 st. 1 tač. 1) vs under conditions no less favourable than for the party's own natural persons (CEFTA agreement of 2023 on nurses, veterinarians, pharmacists and midwives, čl. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o veterinarstvu",
+        "gazette": "Službene novine Federacije BiH 46/00",
+        "article": "čl. 101 st. 1 tač. 1",
+        "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+        "quote": "1. da je državljanin Bosne i Hercegovine;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Sporazum o priznavanju stručnih kvalifikacija medicinskih sestara, veterinara, farmaceuta i babica u kontekstu Centralnoevropskog sporazuma o slobodnoj trgovini",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 6/24",
+        "article": "čl. 4",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=6&NivoIzdavanja_FK=7&GodinaIzdanja=2024",
+        "quote": "Priznavanje stručnih kvalifikacija koje vrši Strana primalac omogućava fizičkim licima da dobiju pristup istoj profesiji u toj Strani za koju su kvalifikovani u Strani dodjeliocu i da je obavljaju u Strani primaocu pod podjednako povoljnim uvjetima kao njena fizička lica."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Sporazum o priznavanju stručnih kvalifikacija medicinskih sestara, veterinara, farmaceuta i babica u kontekstu Centralnoevropskog sporazuma o slobodnoj trgovini",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 6/24",
+        "article": "čl. 2 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=6&NivoIzdavanja_FK=7&GodinaIzdanja=2024",
+        "quote": "bilo kao samozaposleni ili zaposleni. Svaka Strana će omogućiti profesionalcu Strane dodjelioca"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. VII.3",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "U slučaju nesaglasnosti međunarodnog ugovora, odnosno sporazuma i zakonodavstva, preovladava međunarodni ugovor, odnosno sporazum."
+      }
+    ],
+    "explanation": "Who: a veterinarian from Serbia, a citizen of Serbia only, with three years of work, whose diploma was recognised and who passed the professional examination, who wants to open a practice of their own. FBiH Zakon o veterinarstvu čl. 101 st. 1 tač. 1 lets only a citizen of BiH do so, without an exception and without discretion for the authority. The CEFTA agreement of 2023 on nurses, veterinarians, pharmacists and midwives covers self-employed work too (čl. 2 st. 1) and gives natural persons whose qualification was recognised the profession under conditions no less favourable than those of the receiving party's own (čl. 4). A bar by citizenship is such a less favourable condition: the applicant may practise by the one rule and not by the other. By čl. 107 st. 1 tač. 4 the practice also ends by law when the citizenship is lost. Čl. 80 lets a foreign natural person found a veterinary organisation; that is another form and does not give the veterinarian a practice of their own. In the Federation a treaty in force is part of its legislation and prevails over it (Ustav FBiH čl. VII.3); that names the norm to apply and does not cure the law. Doubts, why this stays a candidate: (1) Whom the agreement binds. Čl. 2 commands the party and čl. 19 reckons with laws still to be adapted; if čl. 4 too only tells the state what its law must say, no situation falls under both norms and the pair is rejected like BIH-2791 (docs/method/conflicts.md, 'A treaty that binds only the state'). For a direct effect speak the words of čl. 4, which name what the recognised person gets, and čl. VII.3. (2) Čl. 2 st. 1 allows the practice 'in accordance with its rules and relevant legislation'. If that lets in the condition of citizenship, nothing collides; but then čl. 4 would give a foreigner nothing. (3) 'Fizičko lice' is defined by CEFTA's Additional Protocol 6, which is not in corpus/. Its English text, read in an unofficial copy (lawinsider.com), has: a national of a party, and for 'of another Party' also a permanent resident; so the agreement is about foreigners. Čl. 8 st. 2 of that Protocol leaves measures on citizenship, residence and permanent employment outside the Protocol; whether that limit carries over to the agreement is open. (4) The tables of evidence in the annexes are printed empty, so automatic recognition (čl. 6) may not work yet. Čl. 4 speaks of recognition without that limit, and the domestic one is taken here. Time: that the agreement is in force for BiH rests on a press report of 16 October 2025; the day was not found (looked for again in MH-3476). The 18 months to adapt the laws (čl. 19) therefore end between 11 May 2026 and 16 April 2027, and before that day the law is no breach of čl. 19. Certifying needs the day. The like findings of MH-3476 on other laws raise the same questions; decide them together. Record: documentation/leads/mh-3476-cefta-professional-qualifications.md.",
+    "found_in": "MH-3476",
+    "found_at": "2027-01-02"
   }
 ]

@@ -27,7 +27,7 @@ Part of `corpus/notes/state.md`, which names the other parts.
 
 - **Time**: the first binds BiH since 21 February 2024 (notice of CIP), and its 18 months to adapt the laws (čl. 19) ended on 21 August 2025. The second is in force for BiH by 16 October 2025 by a press report only; its day is not before
   11 November 2024, so its 18 months end between 11 May 2026 and 16 April 2027. A conflict within those months is no breach.
-- **Scope**: natural persons ('fizička lica' as Annex I of Additional Protocol 6 of CEFTA defines them, which is not in the corpus: read it before a finding turns on nationality) with qualifications of Albania, BiH, Kosovo, Montenegro, North Macedonia and Serbia, in the seven professions; access to the profession, not further study. Where the evidence does not meet the
+- **Scope**: natural persons ('fizička lica' as Annex I of Additional Protocol 6 of CEFTA defines them, which is not in the corpus; an unofficial copy has 'a national of a Party', `documentation/leads/mh-3476-cefta-professional-qualifications.md`) with qualifications of Albania, BiH, Kosovo, Montenegro, North Macedonia and Serbia, in the seven professions; access to the profession, not further study. Where the evidence does not meet the
   annex, the 'general system of recognition' applies (čl. 2 st. 1), which neither agreement contains: then domestic law governs.
 - **Whom they bind**: most duties are the party's (`docs/method/conflicts.md`, "A treaty that binds only the state"). But čl. 9 st. 1 and 2, čl. 10 and čl. 11 st. 3 speak to the competent authority or the appeal body about a single application, čl. 2 st. 4 to
   higher education institutions, čl. 12 to the applicant and to associations (chambers).
@@ -40,7 +40,8 @@ Part of `corpus/notes/state.md`, which names the other parts.
 - **Aneks I čl. 8 (2022)**: 54 norms for 56 lines, two being printed twice. `Pedijatrija` has 4 years and, between thoracic and vascular surgery, 5 years: the second is probably paediatric surgery, which the print does not say.
 - **Aneks I, II and III (2023)** make 'specialist medical education' depend on 'basic medical education' in annexes on nurses, veterinarians and midwives, and Aneks II čl. 2 calls the evidence of qualifications 'activities': kept as printed.
 - **Norms**: all articles and annexes (211 and 172), by hand; the preambles and ratification decisions have none.
-- **Next**: candidate searches MH-3476 (laws with norms) and MH-3477 (doctors, nurses, RS pharmacy, foreign internships).
+- **Search against the laws with norms** (MH-3476): BIH-4536 to 4542, private practice only for citizens of BiH, against čl. 4; the dismissed pairs are in `documentation/leads/mh-3476-cefta-professional-qualifications.md`.
+- **Next**: candidate search MH-3477 (doctors, nurses, RS pharmacy, foreign internships).
 
 ## The Lisbon and the Global Convention on recognition of qualifications (MH-3169)
 
