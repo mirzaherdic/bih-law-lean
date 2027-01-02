@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1766** (cross-checked: **1766**) · Candidates: **1634** · Rejected: **887**
+Certified: **1766** (cross-checked: **1766**) · Candidates: **1642** · Rejected: **887**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -48125,6 +48125,93 @@ Found in MH-3483. Who: an applicant for the post of administrative worker and th
 - **Canton Sarajevo**, Odluka o pedagoškim standardima i normativima za odgoj i obrazovanje u osnovnoj i srednjoj školi, Prilog I.6 (Službene novine Kantona Sarajevo 3/25, 29/25) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-01/Pedago%C5%A1ki%20standardi%20i%20normativi%20za%20%20odgoj%20i%20obrazovanje%20u%20O%C5%A0%20i%20S%C5%A0%20%20%20SNKS%203%2025.pdf)
   > Za provođenje pomoćnih poslova administracije i tehničkih poslova škola ima saradnika:
 
+### BIH-4563 · Entry into force of the primary education standards of Bosansko-podrinjski kanton Goražde: on the day they are adopted, 5 July 2023, fifty-five days before their publication (10/23 čl. 75) vs cantonal regulations enter into force not before they are published (Constitution of the canton čl. 27 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+The Ministry adopted the standards on 5 July 2023 (Broj: 10-34-2268/23) and čl. 75 puts them into force that day; the issue that publishes them, 10/23, is of 29 August 2023. Under the Constitution of the canton a cantonal regulation is not in force before it is published. Witness: on 1 August 2023 a school asks whether the new standards or those of 2016 (13/16 with amendments), which čl. 74 ends when the new ones enter into force, govern the forming of its classes. The standards are general rules the Ministry adopts under the law on primary education (čl. 12 st. 3), so a cantonal 'propis'. Priority: the Constitution is above the bylaw and names the norm to apply; the clash remains (same shape as BIH-2995, certified). Doubts: čl. 27 stands in the part on the Assembly, so it could be read as binding only the Assembly's regulations, though its words have no such limit; the days concerned are over. The amending acts took effect on adoption too (corpus/notes/canton-bosansko-podrinjski--education.md), but their final articles are not in the corpus and are not cited. Lead: documentation/leads/mh-3493-bpk-primary-standards.md.
+
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za osnovni odgoj i obrazovanje, čl. 75 (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > Ovaj akt stupa na snagu danom donošenja, a naknadno će se objaviti u “Službenim novinama Bosansko-podrinjskog kantona Goražde”.
+- **Canton Bosansko-podrinjski**, Ustav Bosansko-podrinjskog kantona Goražde, čl. 27 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04) [source](https://www.bpkg.gov.ba/media/images/2011/05/ustav_bpk_gorazde.pdf)
+  > Kantonalni propisi stupaju na snagu kako je u njima određeno, ali ne prije nego što budu objavljeni.
+
+### BIH-4564 · Weekly direct teaching work of an extended-stay leader in a primary school in Bosansko-podrinjski kanton Goražde: 30 hours (Pedagoški standardi i normativi za osnovni odgoj i obrazovanje čl. 19) vs at most 25 lessons for a teacher (Закон о основном одгоју и образовању čl. 76 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+The standards fix 30 hours of direct educational work in the 40-hour week of the leader of an extended stay, all year and for the post as such. The law caps direct work of every kind and form at 25 lessons a week for a teacher. Its exception (up to 30) lasts at most one half-year and needs the Ministry's prior consent. Witness: a leader who is a class teacher, in the second half-year, without that consent. Addressee: čl. 19 opens with the profile of 'nastavnika redovne osnovne škole u produženom … boravku', who are teachers of class or subject teaching, so the leader is a teacher; an inference, since the table says only 'voditelj'. Unit: the table counts 'sati', the law 'časova'; a lesson is 45 minutes (law čl. 29 st. 3), so 30 full hours exceed 25 lessons all the more, and 30 lessons exceed them too. Priority: the law is above the standards (čl. 12 st. 3) and names the norm to apply. Doubts: the law leaves the distribution of working time to be made 'u skladu sa Pedagoškim standardima' (čl. 76 st. 1) and the norm of lessons to them (st. 5), but st. 2 is the limit within which they do it; whether minding pupils in an extended stay is 'neposredni odgojno-obrazovni rad' is answered by the table itself, which uses these words. Lead: documentation/leads/mh-3493-bpk-primary-standards.md.
+
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za osnovni odgoj i obrazovanje, čl. 19 (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > Struktura 40-satne radne sedmice za radno mjesto voditelj u produženom boravku: … 1. Neposredni odgojno-obrazovni rad | 30
+- **Canton Bosansko-podrinjski**, Закон о основном одгоју и образовању, čl. 76 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25) [source](https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf)
+  > Наставник у оквиру 40-сатне радне седмице може имати највише 25 часова свих врста и облика непосредног одгојно-образовног рада који се остварују у основној школи.
+- **Canton Bosansko-podrinjski**, Закон о основном одгоју и образовању, čl. 76 st. 3 (Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25) [source](https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf)
+  > Изузетно, наставник може, најдуже за једно полугодиште, под условима утврђеним правилима школе, имати до 30 часова седмично непосредног одгојно-образовног рада са ученицима, уз претходну сагласност Министарства.
+
+### BIH-4565 · Weekly teaching norm for a group in training for work in a special primary school or class in Bosansko-podrinjski kanton Goražde: 30 lessons (Pedagoški standardi i normativi za osnovni odgoj i obrazovanje čl. 20 st. 1) vs at most 25 lessons for a teacher (Закон о основном одгоју и образовању čl. 76 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+The norm is the number of lessons of regular teaching a full post carries (standards čl. 11 st. 3, čl. 13 st. 2), and regular teaching is direct educational work (čl. 12 st. 1 tač. a). For a group of pupils in training for work ('random osposobljavanju', a misprint for 'radnom') it is 30, above the law's cap of 25 for all direct work together. The law's exception lasts at most one half-year and needs the Ministry's prior consent. Witness: a special educator with a full post in such a group, in the second half-year, without consent. Special schools are primary schools under the law (čl. 11 st. 2), and čl. 20 st. 2 of the standards calls the special educator a teacher ('imaju nastavnike kako slijedi: defektolog'). Priority: the law is above the standards and names the norm to apply. Doubts: the law leaves the norm of lessons to the standards (čl. 76 st. 5), and a note to čl. 13 calls it a frame for the number of posts, so a school could fill the norm with more than one person; that reading would remove the clash, but čl. 11 st. 3 engages the teacher 'za izvođenje norme'. The table of čl. 20 st. 4 gives the special educator 24 lessons of regular teaching, the general case beside which the 30 stand. Lead: documentation/leads/mh-3493-bpk-primary-standards.md.
+
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za osnovni odgoj i obrazovanje, čl. 20 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > gdje je nastavna norma prema planu i programu rada sa umjereno i teže mentalno retardiranom djecom i omladinom 24 časa, odnosno za grupu djece na random osposobljavanju 30 časova
+- **Canton Bosansko-podrinjski**, Закон о основном одгоју и образовању, čl. 76 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25) [source](https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf)
+  > Наставник у оквиру 40-сатне радне седмице може имати највише 25 часова свих врста и облика непосредног одгојно-образовног рада који се остварују у основној школи.
+- **Canton Bosansko-podrinjski**, Закон о основном одгоју и образовању, čl. 76 st. 3 (Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25) [source](https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf)
+  > Изузетно, наставник може, најдуже за једно полугодиште, под условима утврђеним правилима школе, имати до 30 часова седмично непосредног одгојно-образовног рада са ученицима, уз претходну сагласност Министарства.
+
+### BIH-4566 · Length of a lesson in grade I of a special primary school in Bosansko-podrinjski kanton Goražde: 35 minutes (Pedagoški standardi i normativi za osnovni odgoj i obrazovanje čl. 58 st. 4) vs 40 minutes (Закон о основном одгоју и образовању čl. 29 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+The law fixes 40 minutes for every lesson in a special school or class and makes no difference by grade. The standards set 35 minutes for grade I and 40 for the others. Čl. 58 st. 4 is read as a rule on special schools from its place (st. 2, 5 and 7 speak of them). Witness: a lesson in grade I of a special school; it cannot last both 35 and 40 minutes. The law names no exception and does not leave the length of a lesson to the standards. Priority: the law is above the standards and names the norm to apply; the narrower scope of the bylaw does not help it against a law. Within the standards, čl. 58 st. 8 gives 40 minutes to every special class, also in grade I. Lead: documentation/leads/mh-3493-bpk-primary-standards.md.
+
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za osnovni odgoj i obrazovanje, čl. 58 st. 4 (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > Nastavni sat traje 35 minuta za prvi razred i 40 minuta za ostale razrede.
+- **Canton Bosansko-podrinjski**, Закон о основном одгоју и образовању, čl. 29 st. 3 (Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25) [source](https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf)
+  > Наставни час у основној школи траје 45 минута, а у специјалној школи или одјељењу 40 минута.
+
+### BIH-4567 · Length of an individual lesson in grades I to III of a primary music school in Bosansko-podrinjski kanton Goražde: 30 minutes (Pedagoški standardi i normativi za osnovni odgoj i obrazovanje čl. 55) vs 45 minutes in a primary school (Закон о основном одгоју и образовању čl. 29 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+The law fixes the lesson in a primary school at 45 minutes, with one other length, 40 minutes, for a special school or class. A music school is a primary school under čl. 11 st. 2 of the law, so its lessons last 45 minutes; the standards give individual lessons in the first three grades 30. Witness: an instrument lesson of a pupil in grade II of the music school. Priority: the law is above the standards and names the norm to apply. Doubt: the law may have only the regular school in mind in čl. 29, whose second part sets daily loads for grades I to IX that do not fit a six-year music school (čl. 26 st. 2), and elsewhere it writes 'u redovnoj i specijalnoj osnovnoj školi' (čl. 28 st. 3) where it leaves the music school out; here it does not. A reading of 'основна школа' as the regular school alone would remove the clash. Lead: documentation/leads/mh-3493-bpk-primary-standards.md.
+
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za osnovni odgoj i obrazovanje, čl. 55 (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > U muzičkoj školi čas individualne nastave traje 30 minuta za prvi ciklus (I-III razred) i 45 minuta za drugi ciklus (IV-VI razred)
+- **Canton Bosansko-podrinjski**, Закон о основном одгоју и образовању, čl. 29 st. 3 (Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25) [source](https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf)
+  > Наставни час у основној школи траје 45 минута, а у специјалној школи или одјељењу 40 минута.
+- **Canton Bosansko-podrinjski**, Закон о основном одгоју и образовању, čl. 11 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25) [source](https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf)
+  > Основна школа може бити: редовна, специјална и паралелна (музичка).
+
+### BIH-4568 · Primary music school with more than 24 classes in Bosansko-podrinjski kanton Goražde: at most 24 classes (Pedagoški standardi i normativi za osnovni odgoj i obrazovanje čl. 6 st. 1) vs up to 30 (čl. 54 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Two articles of one act give the same school, 'osnovna muzička škola', different limits: 6, 12 and 24 classes (least, optimal, most) in čl. 6, and 5, 18 and 30 in čl. 54. Čl. 54 st. 2 is read as allowing a school of up to 30 classes, čl. 6 as forbidding one above 24. Witness: a music school with 28 classes. At the lower end a school of five classes meets čl. 54 and not čl. 6; the law asks for six to found one (čl. 14 st. 1 tač. b), but it and čl. 6 st. 2 and čl. 54 st. 1 let a school be founded with fewer, so the upper end is the clean case. Both articles are of 10/23 and no amendment touched them, neither names the other, and their scopes are the same. Doubts: if both are read only as limits, a school with 6 to 24 classes honours both; the clash needs čl. 54 st. 2 as a permission. Čl. 54 stands in the chapter on special needs in education, which covers music schools, and could be meant as the special rule, but čl. 6 names the music school in a row of its own. Lead: documentation/leads/mh-3493-bpk-primary-standards.md.
+
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za osnovni odgoj i obrazovanje, čl. 6 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > ŠKOLA Min. Opt. Maks. … Osnovna muzička škola 6 12 24
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za osnovni odgoj i obrazovanje, čl. 54 st. 2 tač. c (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > maksimalno 30 odjeljenja
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za osnovni odgoj i obrazovanje, čl. 54 st. 2 tač. a (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > minimalno pet odjeljenja
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za osnovni odgoj i obrazovanje, čl. 54 st. 2 tač. b (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > optimalno 18 odjeljenja
+
+### BIH-4570 · Class of pupils with moderate intellectual disability in a special primary school in Bosansko-podrinjski kanton Goražde: 2 to 5 pupils (Pedagoški standardi i normativi za osnovni odgoj i obrazovanje čl. 8 st. 1) vs 6 to 10 in a class of pupils with the same difficulties (čl. 58 st. 3 tač. a)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+The table gives a class of pupils with moderate mental retardation ('UMR') at least 2 and at most 5 pupils; čl. 58 gives a class whose pupils have the same difficulties 6 to 10. No number honours both. 'UMR' is read as 'umjerena mentalna retardacija' (the act writes out 'umjereno i teže mentalno retardiranom djecom' in čl. 20 st. 1); severe disability and autism have their own item (tač. d, two to four), moderate disability has none. The row for a class of grade I with light retardation (3 to 5) meets tač. a the same way; the rows for combined classes overlap with tač. b and c. Witness: a class of pupils with moderate disability and no other difficulty, for which the Ministry has approved no smaller number. Main doubt, priority: set against this one row, tač. a is the wider rule, so lex specialis would settle the pair for the table; against the table as a whole, which divides special classes by kind just as čl. 58 st. 3 does, the two lists cover the same classes and nothing settles them. Both articles are of 10/23 and neither names the other. Čl. 58 st. 8 (2 to 10 in a 'special class') agrees with the table's row for a special class in a regular school and is no answer for a special school. Lead: documentation/leads/mh-3493-bpk-primary-standards.md.
+
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za osnovni odgoj i obrazovanje, čl. 8 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > OSNOVNA ŠKOLA ZA DJECU SA POSEBNIM OBRAZOVNIM POTREBAMA … Odjeljenje UMR | 2 | 4 | 5
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za osnovni odgoj i obrazovanje, čl. 58 st. 3 tač. a (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > šest do deset učenika u odjeljenju u kojem su učenici sa istim poteškoćama u razvoju i drugim poteškoćama koje utiču na rast i razvoj
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -55454,6 +55541,17 @@ Found in MH-3483. The federal law gives the regulation on hiring in cantonal pub
   > Javni konkurs iz stava (6) ovog člana provodi se u skladu sa pravilnikom za prijem radnika koji, uz konsultacije sa sindikatom i uz saglasnost Vlade, donosi ministar.
 - **Federation of BiH**, Zakon o radu, čl. 20a st. 4 (Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24) [source](https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf)
   > Vlade kantona će u roku od 90 dana od dana stupanja na snagu ovog zakona, donijeti propis kojim će propisati postupak prijema u radni odnos iz stava (2) ovog člana
+
+### BIH-4569 · Choir or orchestra of more than 36 pupils in a primary music school in Bosansko-podrinjski kanton Goražde: at most 36 (Pedagoški standardi i normativi za osnovni odgoj i obrazovanje čl. 8 st. 1) vs up to 50 (čl. 54 st. 4 tač. c)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+The table of class and group sizes gives the choir and the orchestra of a music school 12 to 36 pupils, čl. 54 gives the same groups 20 to 50. Witness: a choir of 45, which čl. 54 allows and čl. 8 forbids. A group of 12 to 19 is the mirror case: inside čl. 8, below čl. 54; the note under the table on approval below the minimum stands with the regular school. The same two articles differ on chamber music: 2 to 11 pupils in čl. 8, two to eight in čl. 54 st. 4 tač. a; for solfeggio (8, 15, 30) and the preparatory class (10 to 30) they agree, which suggests the other differences are slips. Both articles are of 10/23, neither names the other, same scope. Doubt: read only as limits, 20 to 36 pupils honour both; the clash needs čl. 54 as a permission, which 'broj učenika u grupi se određuje prema specifičnostima izvođenja nastave' supports. Lead: documentation/leads/mh-3493-bpk-primary-standards.md.
+
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za osnovni odgoj i obrazovanje, čl. 8 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > OSNOVNA MUZIČKA ŠKOLA … Hor | 12 | 24 | 36 Orkestar | 12 | 24 | 36
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za osnovni odgoj i obrazovanje, čl. 54 st. 4 tač. c (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > u nastavi orkestra i u nastavi hora grupa ima od 20 do 50 učenika
 
 ## Rejected candidates
 

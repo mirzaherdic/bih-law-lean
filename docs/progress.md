@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3493 · Bosansko-podrinjski kanton pedagogical standards for primary education searched within the act and against the primary law, the secondary standards and the framework law: 8 candidates (BIH-4563 to BIH-4570)
 - 2027-01-02 · MH-3421 · Norms of the FBiH Banking Agency's decisions on outsourcing (33 articles, 247 norms) and on ICT systems and ICT risk (57 articles, 396 norms), coverage complete; conventions, notes and leads for the search MH-3422
 - 2027-01-02 · MH-3469 · Norms of four RS bylaws on higher education (64/21, 71/21, 88/21, 102/21): 252 norms, every article, paragraph and item read; leads in corpus/notes/rs--education.md
 - 2027-01-02 · MH-3483 · Searched the Kanton Sarajevo bylaws on admission of school workers, enrolment and recognition of certificates: 20 candidates (BIH-4543 to 4562), one schedule (ks-okus-17, no defect); certify batches MH-3826 to 3829.

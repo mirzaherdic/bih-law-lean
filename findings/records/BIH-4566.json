@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4566",
+  "title": "Length of a lesson in grade I of a special primary school in Bosansko-podrinjski kanton Goražde: 35 minutes (Pedagoški standardi i normativi za osnovni odgoj i obrazovanje čl. 58 st. 4) vs 40 minutes (Закон о основном одгоју и образовању čl. 29 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za osnovni odgoj i obrazovanje",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf",
+      "article": "čl. 58 st. 4",
+      "quote": "Nastavni sat traje 35 minuta za prvi razred i 40 minuta za ostale razrede."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о основном одгоју и образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf",
+      "article": "čl. 29 st. 3",
+      "quote": "Наставни час у основној школи траје 45 минута, а у специјалној школи или одјељењу 40 минута."
+    }
+  ],
+  "explanation": "The law fixes 40 minutes for every lesson in a special school or class and makes no difference by grade. The standards set 35 minutes for grade I and 40 for the others. Čl. 58 st. 4 is read as a rule on special schools from its place (st. 2, 5 and 7 speak of them). Witness: a lesson in grade I of a special school; it cannot last both 35 and 40 minutes. The law names no exception and does not leave the length of a lesson to the standards. Priority: the law is above the standards and names the norm to apply; the narrower scope of the bylaw does not help it against a law. Within the standards, čl. 58 st. 8 gives 40 minutes to every special class, also in grade I. Lead: documentation/leads/mh-3493-bpk-primary-standards.md.",
+  "found_in": "MH-3493",
+  "found_at": "2027-01-02"
+}

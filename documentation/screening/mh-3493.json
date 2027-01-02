@@ -1,0 +1,178 @@
+{
+ "issue": "MH-3493",
+ "kind": "sweep",
+ "title": "Bosansko-podrinjski kanton: pedagogical standards for primary education, within the act and against the primary law, the secondary standards and the framework law",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-osnovni-odgoj-i-obrazovanje",
+   "fingerprint": "61c8fa8fc2f481770758d7b551642e61d79edcf23624a72e9895fab13ad545a3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1 to 75",
+     "the 14 norms of Prilog 1"
+    ],
+    "note": "Čl. 1 to 75 read whole, compared with each other, the canton's primary law, its secondary standards and the framework law. Of Prilog 1 the norms were compared, not every row of the equipment tables. Rules on architectural barriers were not compared. Dropped pairs in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-3493-bpk-primary-standards.md"
+    ],
+    "findings": [
+     "BIH-4563",
+     "BIH-4564",
+     "BIH-4565",
+     "BIH-4566",
+     "BIH-4567",
+     "BIH-4568",
+     "BIH-4569",
+     "BIH-4570"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1 to 75"
+    ],
+    "note": "Categories (kind of school, class, post, grade) each carry a number or a list of their own; no two provisions sort the same cases by yes/no features alone. The kinds of special classes carry sizes and are under threshold_grid.",
+    "evidence": [
+     "documentation/leads/mh-3493-bpk-primary-standards.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 6 st. 1",
+     "čl. 8 st. 1, 5",
+     "čl. 54 st. 2, 4",
+     "čl. 58 st. 2, 3, 8"
+    ],
+    "note": "The outcome is a range of classes or pupils: bound outcomes are amounts in KM only, and the tables print numbers without endpoint words. Compared by reading (BIH-4568, 4569, 4570 under semantic), not searched by the tool.",
+    "evidence": [
+     "documentation/leads/mh-3493-bpk-primary-standards.md"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 8 st. 4, 6"
+    ],
+    "note": "A schedule was tried; run.py refuses it because 'maksimalno' is no endpoint word it reads. By reading, st. 6 is an exception to st. 4.",
+    "evidence": [
+     "documentation/leads/mh-3493-bpk-primary-standards.md"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 35 st. 2, 3"
+    ],
+    "note": "A share of pupils (50%), no unit of the tool. By reading the two paragraphs follow each other: the post is recognised from 50%, below it the worker gets other tasks.",
+    "evidence": [
+     "documentation/leads/mh-3493-bpk-primary-standards.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles of čl. 1 to 75"
+    ],
+    "note": "Each remaining number is one condition or one outcome (30 classes, 4 km, 15 years of service, areas, temperatures), with no second provision sorting the same cases by it.",
+    "evidence": [
+     "documentation/leads/mh-3493-bpk-primary-standards.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1 to 75"
+    ],
+    "note": "Conditions of every article read. The porter's post above 35 classes (čl. 35 st. 9) is nearly empty beside the maximum of čl. 6 but can apply; see the leads file.",
+    "evidence": [
+     "documentation/leads/mh-3493-bpk-primary-standards.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1 to 75"
+    ],
+    "note": "Every duty read; the tables of the 40-hour week were added up and each gives 40. The '31' in čl. 14 is a misprint.",
+    "evidence": [
+     "documentation/leads/mh-3493-bpk-primary-standards.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1 to 75"
+    ],
+    "note": "The run lists no definition, four abbreviations and no circle; by reading, no term is defined twice in one scope.",
+    "evidence": [
+     "documentation/leads/mh-3493-bpk-primary-standards.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-osnovni-odgoj-i-obrazovanje"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1 to 75"
+    ],
+    "note": "Read against the domain of čl. 1, 2 and 4. Čl. 8 st. 6 sets no class size with more than three pupils with difficulties, but the Ministry decides there; nothing else the act says it governs is left without a rule.",
+    "evidence": [
+     "documentation/leads/mh-3493-bpk-primary-standards.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 72, 74, 75"
+    ],
+    "note": "The act was in force 55 days before its publication (BIH-4563). Čl. 74 ends the earlier standards on the same day; čl. 72 applies the new ones in full to new schools and gradually to existing ones. Amended provisions replace the old text and none outlives its date.",
+    "evidence": [
+     "documentation/leads/mh-3493-bpk-primary-standards.md"
+    ],
+    "findings": [
+     "BIH-4563"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1 to 75"
+    ],
+    "note": "No floors, quotas or shares on parts of one whole; the weekly tables fix one number per task and add up.",
+    "evidence": [
+     "documentation/leads/mh-3493-bpk-primary-standards.md"
+    ]
+   }
+  ]
+ }
+}

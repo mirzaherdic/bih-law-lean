@@ -71,7 +71,8 @@ Act: `canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-osnovni-odgo
   teaching and the day stay. The other rows are numbers of aids under čl. 50 st. (1) and (4) and have no norm of their own. Nearly all row numbers start again under each title, so cite the table's name too.
 - **Leads from the annex** (search: MH-3493): computers 15 for informatics, 7 at school level in čl. 51 st. (1) a); picture sequences 1 and 6, dictaphone and vibraphone one per
   cabinet and 2 and 4 (čl. 51 st. (1) b), for special schools; the annex table is for the special educator's cabinet of a regular school). The annex may only be more detailed.
-- **Leads, not findings** (search: MH-3493)**.** Within the act: music school classes čl. 6 st. (1) (6, 12, 24) and čl. 54 st. (2) (5, 18, 30); choir and orchestra čl. 8 (12 to 36) and čl. 54 st. (4) c) (20 to
+- **Searched in MH-3493**: BIH-4563 to 4570; what was dropped and why: `documentation/leads/mh-3493-bpk-primary-standards.md`.
+- **The leads as the extraction left them.** Within the act: music school classes čl. 6 st. (1) (6, 12, 24) and čl. 54 st. (2) (5, 18, 30); choir and orchestra čl. 8 (12 to 36) and čl. 54 st. (4) c) (20 to
   50); chamber music 2 to 11 and 2 to 8; special classes čl. 8 (maxima 4 to 8, or 2 to 10 in a regular school), čl. 58 st. (3) a) (6 to 10) and st. (8) (2 to 10); lesson of grade I in a
   special school 35 minutes (čl. 58 st. (4)) and 40 in a special class (st. (8)); land 15 to 20 m² per pupil (čl. 36 st. (4)), 'exceptionally' up to 15, and 12 m² as the minimum in čl. 39; a vacant post of
   porter only above 35 classes (čl. 35 st. (9)), the maximum of čl. 6; čl. 53 st. (2) describes čl. 9 and 10 as class-size rules; the correction 10/26 removed the number of porters.

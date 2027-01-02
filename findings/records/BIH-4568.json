@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4568",
+  "title": "Primary music school with more than 24 classes in Bosansko-podrinjski kanton Goražde: at most 24 classes (Pedagoški standardi i normativi za osnovni odgoj i obrazovanje čl. 6 st. 1) vs up to 30 (čl. 54 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za osnovni odgoj i obrazovanje",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf",
+      "article": "čl. 6 st. 1",
+      "quote": "ŠKOLA Min. Opt. Maks. … Osnovna muzička škola 6 12 24"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za osnovni odgoj i obrazovanje",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf",
+      "article": "čl. 54 st. 2 tač. c",
+      "quote": "maksimalno 30 odjeljenja"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za osnovni odgoj i obrazovanje",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf",
+      "article": "čl. 54 st. 2 tač. a",
+      "quote": "minimalno pet odjeljenja"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za osnovni odgoj i obrazovanje",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf",
+      "article": "čl. 54 st. 2 tač. b",
+      "quote": "optimalno 18 odjeljenja"
+    }
+  ],
+  "explanation": "Two articles of one act give the same school, 'osnovna muzička škola', different limits: 6, 12 and 24 classes (least, optimal, most) in čl. 6, and 5, 18 and 30 in čl. 54. Čl. 54 st. 2 is read as allowing a school of up to 30 classes, čl. 6 as forbidding one above 24. Witness: a music school with 28 classes. At the lower end a school of five classes meets čl. 54 and not čl. 6; the law asks for six to found one (čl. 14 st. 1 tač. b), but it and čl. 6 st. 2 and čl. 54 st. 1 let a school be founded with fewer, so the upper end is the clean case. Both articles are of 10/23 and no amendment touched them, neither names the other, and their scopes are the same. Doubts: if both are read only as limits, a school with 6 to 24 classes honours both; the clash needs čl. 54 st. 2 as a permission. Čl. 54 stands in the chapter on special needs in education, which covers music schools, and could be meant as the special rule, but čl. 6 names the music school in a row of its own. Lead: documentation/leads/mh-3493-bpk-primary-standards.md.",
+  "found_in": "MH-3493",
+  "found_at": "2027-01-02"
+}
