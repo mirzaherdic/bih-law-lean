@@ -20,6 +20,16 @@ other reading as a control.
 - **Two paragraphs of one article, one body 'ustanovljava', another 'naređuje' the same thing 'iz stava 1.'** (closed season for fish, FBiH freshwater fishing law čl. 37; MH-1990, BIH-2769, rejected): two steps, both can be taken. An inference: prove one decision
   for two bodies as a control. It does not reach two articles that use one verb for one named act (BIH-0267).
 
+## Two inspectorates over one place
+
+One act gives the inspection of a place to one body by what the place is, and to another by who holds it (FBiH fire protection law čl. 151 st. 1 tač. 9 and st. 2 tač. 3, 4; čl. 157 and 151; MH-2118, BIH-3046, 3047, proved once):
+
+- **Two visits add up, two decisions may not.** Nothing stops two inspectors from looking at one place. For the decision that orders a measure, the FBiH administrative procedure law treats a matter as belonging to one body (čl. 20
+  st. 1, 34 st. 1, 2; the first to begin keeps it only under local competence, čl. 22). Put into the conduct who decides, and prove as a control that nothing collides if both may.
+- **That is an inference**: those rules do not say that a law cannot give one matter to two bodies. The finding stays a `candidate`.
+- **First look for words that divide the questions** ('osim u pitanjima koja su … stavljena u nadležnost'): where they do, each question has one body (BIH-1886, rejected).
+- **Place against person**: compared for the one or the other alone, either rule can be made the special one. Compare both whole.
+
 ## The Ministry and its Minister
 
 One act sends an appeal to the Ministry, the act above it to the Minister (house rules of the prison in Zenica čl. 133, law on the execution of sanctions čl. 99; MH-3685, BIH-4245, rejected). In

@@ -3803,6 +3803,10 @@ import BihLaw.Findings.Bih3033
 import BihLaw.Findings.Bih3033CrossCheck
 import BihLaw.Findings.Bih3035
 import BihLaw.Findings.Bih3035CrossCheck
+import BihLaw.Findings.Bih3038
+import BihLaw.Findings.Bih3043
+import BihLaw.Findings.Bih3046
+import BihLaw.Findings.Bih3047
 import BihLaw.Findings.Bih3048
 import BihLaw.Findings.Bih3048CrossCheck
 import BihLaw.Findings.Bih3049

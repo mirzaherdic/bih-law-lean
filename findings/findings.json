@@ -164815,9 +164815,13 @@
         "quote": "propis o uslovima koje moraju ispunjavati fizička i pravna lica koja obavljaju kontrolu ispravnosti, servisiranje i održavanje aparata za gašenje početnog požara i o sadržaju programa i načinu polaganja stručnog ispita za obavljanje tih poslova;"
       }
     ],
-    "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). Two federal ministries are each told to issue the regulation on the same two subjects: the conditions for legal persons that check, service and maintain extinguishers, and the exam for the persons who do the work. If each issues its own, a firm may be authorised under one and not under the other, and čl. 39 st. 5 makes an extinguisher defective only by the regulation of st. 6. One act, so no posterior; the scopes cross only slightly (čl. 164 also names natural persons, čl. 39 st. 6 the cooperation of the civil protection administration), so no clean specialis. Doubt: the duties fall on two bodies and both are met if the texts are the same or are issued jointly; the conflict rests on reading each rule as giving the power to one ministry alone (as in BIH-2773). Whether either regulation was issued was not checked.",
+    "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md), proved once in MH-2118 (BihLaw.Findings.Bih3038.conflict). Who: the two federal ministries, and every firm and worker that services extinguishers. Čl. 39 st. 6 and čl. 161 tač. 19 order the ministry of energy, mining and industry to prescribe the conditions for these firms and the exam of their workers; čl. 164 tač. 2 orders the ministry of the interior to prescribe the same two things, in almost the same words. If each prescribes its own, a firm may be authorised and a worker examined under one regulation and not under the other. PRIORITY: one act, no clause. Compared whole the conditions cross: čl. 164 also has conditions for natural persons, and by čl. 39 st. 5 the regulation of st. 6 also measures the test under pressure. Compared by the two shared subjects alone they are equal (conflict_shared_subjects). DOUBTS: (1) each rule is read as giving the matter to the named ministry alone, an inference: the law writes 'u saradnji sa' where a second body takes part (čl. 39 st. 6, 159, 160, 161), and neither provision names the other ministry. If both may prescribe, or issue one text together, nothing collides (no_collision_if_both_may). (2) If čl. 39 st. 5 adds nothing to the regulation, čl. 39 st. 6 is strictly narrower and the ministry of energy prevails for firms and the exam (settled_if_pressure_test_left_out), as in BIH-0795. The Srednjobosanski kanton law on fire protection reads it so: its čl. 40 st. (6) names only the ministry of energy. That is how a canton understood the federal law, no rule on which provision prevails. Whether either regulation was issued was not checked. Compare BIH-2773. Text: the project's consolidation of 64/09 with 77/25, which replaced only čl. 112 and 114.",
     "found_in": "MH-1727",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3038",
+      "theorem": "BihLaw.Findings.Bih3038.conflict"
+    }
   },
   {
     "id": "BIH-3039",
@@ -165010,6 +165014,15 @@
         "rank": "law",
         "act": "Zakon o zaštiti od požara i vatrogastvu",
         "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+        "article": "čl. 93 st. 2",
+        "url": "https://fucz.gov.ba/download/42100/",
+        "quote": "kada rukovođenje intervencijom preuzima rukovodilac akcije gašenja požara profesionalne vatrogasne jedinice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti od požara i vatrogastvu",
+        "gazette": "Službene novine Federacije BiH 64/09, 77/25",
         "article": "čl. 124 st. 1",
         "url": "https://fucz.gov.ba/download/42100/",
         "quote": "Pravnim licima, državnim organima, drugim institucijama i građanima pripada naknada štete koja nastane na njihovim materijalnim dobrima koja se koriste u gašenju požara na osnovu naredbi koje se donose na osnovu člana 99. stav 1. tač. 5), 7), 8), 9) i 11) ovog zakona."
@@ -165051,9 +165064,13 @@
         "quote": "Stvarnu štetu prema mjesnim prilikama plaća općina, grad ili kanton čiji je rukovodilac akcije gašenja požara naredio korištenje tih sredstava"
       }
     ],
-    "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A unit from municipality B puts out a fire in municipality A under its own leader, who orders the use of a neighbour's water tank. The order is one under čl. 99 st. 1 tač. 7 (water from wells, tanks and reservoirs of others), so by čl. 124 st. 3 municipality A pays, and also a use of the owner's 'zalihe vode' under čl. 101 st. 1 tač. 2, so by čl. 125 st. 2 municipality B pays. The scopes cross: čl. 99 also covers demolition, vehicles and forced entry, čl. 101 also passage over land and use of buildings. Čl. 124 st. 4 moreover takes the right 'iz stava 1.' from an owner whose own property was on fire, while čl. 125 has no such limit. Doubts: (1) čl. 101 may be read as the owner's duty to tolerate and čl. 99 as the leader's power, with čl. 125 left only for what čl. 99 does not name; no words say so; (2) the case needs a leader from another municipality; who leads such an action follows from other provisions of the law.",
+    "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md), proved once in MH-2118 (BihLaw.Findings.Bih3043.conflict). Who: an owner whose well, tank or reservoir is used to put out a fire, and two municipalities (or a municipality and a canton). Witness: a fire in municipality A; its voluntary unit began, the professional unit of municipality B was sent and its leader took over, and ordered the use of a neighbour's water tank; the damage is 800 KM. The order is one of čl. 99 st. 1 tač. 7, so municipality A, where the fire was, pays (čl. 124 st. 3). It is also a use of the owner's 'zalihe vode' under čl. 101 st. 1 tač. 2, so municipality B, whose leader gave the order, pays (čl. 125 st. 2). The owner may be sent from one to the other. WHO LEADS (the question of the issue): čl. 93 gives the lead to the leader whose unit began, without asking where it is from (st. 1), and to the leader of the professional unit once it arrives where a voluntary unit began (st. 2); čl. 96 and 123 st. 1 count on units at work in another municipality or canton. So a leader from elsewhere is a case the law foresees. PRIORITY: one act, no clause, conditions that cross: čl. 124 also covers demolition, vehicles and forced entry, čl. 125 also passage over land and use of buildings. They cross for water alone too (conflict_water_alone): an inspector's order falls only under čl. 124, the owner's own fire only under čl. 125 (čl. 124 st. 4 takes the right away, čl. 125 has no such words). DOUBTS: (1) each article is read as putting the whole of one real damage on its payer; if the owner could collect it from both, nothing collides (no_collision_if_paid_twice). (2) Čl. 125 may be meant only for passage and buildings, with water left to čl. 124 (no_collision_if_water_left_to_124); but it takes in the whole of čl. 101, and water is one of its two items. (3) Where the leader belongs to the municipality of the fire, the usual case, one payment honours both (no_collision_if_same_unit). Text: the project's consolidation of 64/09 with 77/25, which replaced only čl. 112 and 114.",
     "found_in": "MH-1727",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3043",
+      "theorem": "BihLaw.Findings.Bih3043.conflict"
+    }
   },
   {
     "id": "BIH-3044",
@@ -165252,9 +165269,13 @@
         "quote": "Poslove inspekcijskog nadzora iz stava 1. ovog člana, iz oblasti zaštite od požara iz nadležnosti Federalnog ministarstva unutrašnjih poslova vrše federalni inspektori za zaštitu od požara, a iz nadležnosti kantonalnih ministastava unutrašnjih poslova vrše kantonalni inspektori"
       }
     ],
-    "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A company that sells bottled gas keeps 2,000 kg in its store. As a legal person trading in flammable gases it is inspected by the federal ministry (st. 1 tač. 9), and 'promet' includes keeping in stores and shops (čl. 2 tač. 29); its store is under 5,000 kg, so the cantonal ministry inspects it (st. 2 tač. 4). The same holds for liquids up to 1,000 m³ (st. 2 tač. 3) and for stores of explosives for industry (st. 2 tač. 1). St. 1 sorts by the person's business, st. 2 by the size of the store, so the scopes cross. Machine search: schedule fbih-zzpv-151 (BihLaw.Discovery.FbihZzpv151). Doubts: (1) both inspectorates can inspect one store, so there is a conflict only if each competence is read as exclusive, which the split at the same figures (st. 1 tač. 5, 7 and st. 2 tač. 3, 4) and st. 3 suggest; (2) st. 1 tač. 9 may mean the trader's business other than its stores, which are named separately in tač. 5 to 7.",
+    "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md), proved once in MH-2118 (BihLaw.Findings.Bih3046.conflict). Who: a company that deals in fuel or gas, and the federal and cantonal fire inspectors. Witness: a company that sells gas in bottles keeps 2,000 kg in its store, and a measure has to be ordered there. As a legal person dealing in flammable gases it is inspected by the federal ministry (čl. 151 st. 1 tač. 9), and 'promet' includes keeping the goods in stores and shops (čl. 2 tač. 29); its store is under 5,000 kg, so the cantonal ministry inspects it (st. 2 tač. 4). The same holds for liquids up to 1,000 m³ (st. 2 tač. 3; conflict_liquids). PRIORITY: one act, no clause; st. 1 tač. 9 goes by the person's business, st. 2 by the size of the store, so the conditions cross. ARE THE COMPETENCES EXCLUSIVE (the question of the issue)? Not for the visit: no words say so, and two inspectors can look at one store. For the decision that orders a measure they are read as exclusive. The FBiH Zakon o upravnom postupku (Službene novine Federacije BiH 2/98, 48/99, 61/22), by which inspections proceed, gives a matter to one body: none may take over a matter from the competence of another and decide it (čl. 20 st. 1), and where two claim one matter the decision of the one without competence is annulled (čl. 34 st. 1, 2); keeping the case by beginning first exists only for local competence (čl. 22 st. 1). Čl. 151 divides stores at one figure, 'iznad' and 'do', and the appeals go to different bodies (čl. 155 st. 2, 156 st. 1). This is an inference and the MAIN DOUBT: these rules protect one competence against a body that has none, and do not say that a law cannot give it to two. If it may, nothing collides (no_collision_if_both_may). OTHER DOUBTS: (1) tač. 9 may mean the trader's business outside its stores, since tač. 5 to 7 and st. 2 tač. 3 and 4 divide the stores by size, and with tač. 9 those limits would no longer matter for traders (no_collision_if_stores_apart); against it stands the law's own definition of 'promet'. (2) Compared for traders alone, the small store would be the narrower case and the cantonal ministry would prevail (settled_if_compared_for_traders). Machine search: schedule fbih-zzpv-151 (BihLaw.Discovery.FbihZzpv151). Same question of exclusive competence as BIH-3047. Text: the project's consolidation of 64/09 with 77/25, which replaced only čl. 112 and 114.",
     "found_in": "MH-1727",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3046",
+      "theorem": "BihLaw.Findings.Bih3046.conflict"
+    }
   },
   {
     "id": "BIH-3047",
@@ -165292,9 +165313,13 @@
         "quote": "u pravnim licima i državnim organima i drugim institucijama kojima je povjereno na upravljanje područje prirodnog i kulturno-istorijskog naslijeđa od značaja za kanton, općinu i grad;"
       }
     ],
-    "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A public company manages a protected nature park. Čl. 157 st. 1 gives the supervision of fire measures in the park to the inspectors of nature or heritage protection; čl. 151 gives it to the federal or cantonal ministry of the interior, because the company manages the area. The scopes cross: čl. 157 also covers areas nobody manages, čl. 151 also the manager's other premises. The same doubling stands in the Srednjobosanski kanton law (documentation/leads/mh-1726-sbk-fire-protection.md). Doubts: (1) čl. 157 may cover the area and čl. 151 the manager as an institution (its buildings, plan, staff), and then nothing collides; (2) both can inspect unless each competence is read as exclusive; (3) čl. 157 may be the special rule, under its own heading for forests, farmland and environment.",
+    "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md), proved once in MH-2118 (BihLaw.Findings.Bih3047.conflict). Who: a company or body that manages a protected area, and the inspectors of nature or heritage protection and of the interior ministries. Witness: a public company manages a nature park of federal significance; dry waste in the park has to be removed. The measure is carried out in a protected area, so the inspectors of that field have the supervision (čl. 157 st. 1); it is ordered to the company that manages the area, so the federal ministry of the interior has it (čl. 151 st. 1 tač. 10), or the cantonal one for an area of cantonal or local significance (st. 2 tač. 7; conflict_cantonal). PRIORITY: one act, no clause. Čl. 150 st. 1 leaves the questions of čl. 145 and 148 out of the interior ministries' inspection, and not čl. 157. Čl. 157 goes by the place and also covers areas nobody manages, čl. 151 by the person and also covers the manager's premises elsewhere: the conditions cross. Comparing them for managers alone makes čl. 157 the special rule, comparing them for protected areas alone makes čl. 151 the special rule (settled_for_field_if_compared_for_managers, settled_for_interior_if_compared_for_areas), so neither comparison was taken. ARE THE COMPETENCES EXCLUSIVE (the question of the issue)? Not for the visit; for the decision that orders a measure they are read as exclusive. The FBiH Zakon o upravnom postupku (Službene novine Federacije BiH 2/98, 48/99, 61/22), by which inspections proceed, gives a matter to one body: none may take over a matter from the competence of another and decide it (čl. 20 st. 1), and where two claim one matter the decision of the one without competence is annulled (čl. 34 st. 1, 2); keeping the case by beginning first exists only for local competence (čl. 22 st. 1). Čl. 157 moreover names other inspectors than the rest of the chapter for the same supervision. This is an inference and the MAIN DOUBT: if the law may give one matter to two bodies, nothing collides (no_collision_if_both_may). OTHER DOUBT: čl. 151 may mean the manager as an institution (its offices, plan, staff) and čl. 157 the area (no_collision_if_institution_only); against it, čl. 151 names these persons only because of the area they manage. Cantonal twin: BIH-3084 (Srednjobosanski kanton). Same question as BIH-3046. Text: the project's consolidation of 64/09 with 77/25, which replaced only čl. 112 and 114.",
     "found_in": "MH-1727",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3047",
+      "theorem": "BihLaw.Findings.Bih3047.conflict"
+    }
   },
   {
     "id": "BIH-3048",

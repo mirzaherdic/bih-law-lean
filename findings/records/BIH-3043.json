@@ -20,6 +20,15 @@
       "rank": "law",
       "act": "Zakon o zaštiti od požara i vatrogastvu",
       "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 93 st. 2",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "kada rukovođenje intervencijom preuzima rukovodilac akcije gašenja požara profesionalne vatrogasne jedinice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
       "article": "čl. 124 st. 1",
       "url": "https://fucz.gov.ba/download/42100/",
       "quote": "Pravnim licima, državnim organima, drugim institucijama i građanima pripada naknada štete koja nastane na njihovim materijalnim dobrima koja se koriste u gašenju požara na osnovu naredbi koje se donose na osnovu člana 99. stav 1. tač. 5), 7), 8), 9) i 11) ovog zakona."
@@ -61,7 +70,11 @@
       "quote": "Stvarnu štetu prema mjesnim prilikama plaća općina, grad ili kanton čiji je rukovodilac akcije gašenja požara naredio korištenje tih sredstava"
     }
   ],
-  "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A unit from municipality B puts out a fire in municipality A under its own leader, who orders the use of a neighbour's water tank. The order is one under čl. 99 st. 1 tač. 7 (water from wells, tanks and reservoirs of others), so by čl. 124 st. 3 municipality A pays, and also a use of the owner's 'zalihe vode' under čl. 101 st. 1 tač. 2, so by čl. 125 st. 2 municipality B pays. The scopes cross: čl. 99 also covers demolition, vehicles and forced entry, čl. 101 also passage over land and use of buildings. Čl. 124 st. 4 moreover takes the right 'iz stava 1.' from an owner whose own property was on fire, while čl. 125 has no such limit. Doubts: (1) čl. 101 may be read as the owner's duty to tolerate and čl. 99 as the leader's power, with čl. 125 left only for what čl. 99 does not name; no words say so; (2) the case needs a leader from another municipality; who leads such an action follows from other provisions of the law.",
+  "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md), proved once in MH-2118 (BihLaw.Findings.Bih3043.conflict). Who: an owner whose well, tank or reservoir is used to put out a fire, and two municipalities (or a municipality and a canton). Witness: a fire in municipality A; its voluntary unit began, the professional unit of municipality B was sent and its leader took over, and ordered the use of a neighbour's water tank; the damage is 800 KM. The order is one of čl. 99 st. 1 tač. 7, so municipality A, where the fire was, pays (čl. 124 st. 3). It is also a use of the owner's 'zalihe vode' under čl. 101 st. 1 tač. 2, so municipality B, whose leader gave the order, pays (čl. 125 st. 2). The owner may be sent from one to the other. WHO LEADS (the question of the issue): čl. 93 gives the lead to the leader whose unit began, without asking where it is from (st. 1), and to the leader of the professional unit once it arrives where a voluntary unit began (st. 2); čl. 96 and 123 st. 1 count on units at work in another municipality or canton. So a leader from elsewhere is a case the law foresees. PRIORITY: one act, no clause, conditions that cross: čl. 124 also covers demolition, vehicles and forced entry, čl. 125 also passage over land and use of buildings. They cross for water alone too (conflict_water_alone): an inspector's order falls only under čl. 124, the owner's own fire only under čl. 125 (čl. 124 st. 4 takes the right away, čl. 125 has no such words). DOUBTS: (1) each article is read as putting the whole of one real damage on its payer; if the owner could collect it from both, nothing collides (no_collision_if_paid_twice). (2) Čl. 125 may be meant only for passage and buildings, with water left to čl. 124 (no_collision_if_water_left_to_124); but it takes in the whole of čl. 101, and water is one of its two items. (3) Where the leader belongs to the municipality of the fire, the usual case, one payment honours both (no_collision_if_same_unit). Text: the project's consolidation of 64/09 with 77/25, which replaced only čl. 112 and 114.",
   "found_in": "MH-1727",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3043",
+    "theorem": "BihLaw.Findings.Bih3043.conflict"
+  }
 }
