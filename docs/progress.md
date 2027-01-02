@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2195 · Cross-check certifies BIH-2390, 2391, 2392, 2393 (federal temporary electricity connection against the cantonal bans of ZDK, Posavina, TK, USK) and BIH-2394 (inhabited dwelling, BPK against the federal law)
 - 2027-01-02 · MH-2118 · FBiH fire protection law: BIH-3038 (who prescribes for extinguisher firms), BIH-3043 (who pays for an owner's water), BIH-3046 and BIH-3047 (two inspectorates over one place) proved once, stay candidates; rule on two inspectorates in docs/method/conflicts--two-decisions.md; cross-check filed
 - 2027-01-02 · MH-2172 · Cross-check: BIH-2357 (own data from the central record of citizens, two deputies) and BIH-2360 (personal number in that record) proved twice, both stay candidates: the right to one's own data may be the special rule, and čl. 56 of the law on personal numbers may have ended the older item
 - 2027-01-02 · MH-2181 · Cross-check: BIH-2362 proved twice (evidence against a judge made known to them, or secret for all but the Council), stays a candidate: compared by the file, the judge's right is special and prevails, and no words decide

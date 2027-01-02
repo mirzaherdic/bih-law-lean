@@ -295,6 +295,8 @@ State Zakon o zaštiti i dobrobiti životinja (25/09) against the FBiH Zakon o l
 
 'Oglašavanje … iz stava (2) ovog člana, nije potrebno' (FBiH private practice rulebook čl. 57 st. 3; MH-3121, BIH-3289, rejected): a waiver that names the paragraph it lifts is an exception of that duty alone. It does not allow
 what another act (here the procurement law) forbids. An inference: prove the free permission as a control. It does not reach a provision that itself lets the other act's procedure be left out (BIH-0725).
+Nor 'Izuzetno od stava (1) … može izvršiti' where the article regulates the allowed act itself: whose certificate, by what procedure, how long (electricity law čl. 78; MH-2195, BIH-2390 to 2394, certified).
+An inference: prove the bare waiver as a control.
 
 ## The ban on means of catching in the FBiH nature law
 
