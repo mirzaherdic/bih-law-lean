@@ -28,7 +28,7 @@ Recipe: `scripts/corpus/ks_health.py` (notes: `ks_health_notes.py`; files: `ks_h
 
 | Act | Status |
 |---|---|
-| Decree on medical devices 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26 | **Ingested**, all six amendments applied; its List is not (below) |
+| Decree on medical devices 22/20, 30/21, 42/22, 48/22, 21/23, 1/24, 39/26 | **Ingested**, all six amendments applied, with its List (below) |
 | Sick pay 42/24, with the correction 45/24 | **Ingested** |
 | Sick pay 25/20 | **Ingested**, repealed by 42/24 |
 | Medical rehabilitation 32/21 | **Ingested** from the adopted text; the gazette page was not found |
@@ -45,9 +45,19 @@ typed, then compared letter by letter with a second reading made from the glyph 
 52/24 were typed once from page images and have no machine comparison.
 
 **The List of medical devices** (22/20 pp. 13 to 55) is printed as images: codes, amounts, periods of use, indications. Changed by 30/21
-čl. 13, 42/22 čl. 6 and 7, 48/22 čl. 2, 21/23 čl. 3, 1/24 čl. 6 to 9 and 39/26 čl. 5. It is **not ingested**: MH-3390.
+čl. 13, 42/22 čl. 6 and 7, 48/22 čl. 2, 21/23 čl. 3, 1/24 čl. 6 to 9 and 39/26 čl. 5. **Ingested** in MH-3390
+as the entries `Lista A` to `Lista F`: typed once from the page images (`scripts/corpus/ks_health_list.py`), eight pages reread cell by cell. The
+value each amendment replaces was found where the amendment says; the device names were compared with the institute's table for its 2026 public
+call. No consolidated List exists as text: the pages and the media library of kzzosa.ba were searched (2027-01-02). Found there: the amending
+decrees, decisions on shares, code books (scans) and tables of codes and names.
 
-**Next**: norms MH-3391 (decree) and MH-3392 (the rest), then the search MH-3393.
+**The institute's share in prices** (čl. 28), which the List leaves blank, is in the board's decision of 19. 8. 2026 (35/26): 11 scanned pages,
+`https://www.kzzosa.ba/wp-content/uploads/2026/08/Odluka-o-visini-ucesca-ZZOKS-u-cijeni-medicinskih-sredstava-2026.pdf`
+(SHA-256 `518556430031a0bfa4f4afdf285e05de5c32d221c12c8a66319df4444d9954ed`), amended in November 2026: 2 pages,
+`https://www.kzzosa.ba/wp-content/uploads/2026/11/Odluka-o-izmjenama-i-dopunama-odluke-o-visini-ucesca-ZZOKS-u-cijeni-medicinskih-sredstava-2026-a.pdf`
+(SHA-256 `3086fa9f6d4a2fc4c71e376f13153086845103994a15d28f4bca83bb301923d4`). **Not ingested**: MH-3613.
+
+**Next**: norms MH-3391 (decree), MH-3612 (its List) and MH-3392 (the rest), then the search MH-3393.
 
 **Amendment check.** The gazette's act lists for 2018 to 2026 (`scripts/corpus/gazette_toc.py --gazette ks`) were read by title. Not listed
 there: 2018 nos. 28 and 43, 2019 no. 8, 2021 no. 3. The only later acts on these are those named above.
@@ -62,6 +72,5 @@ searches by title and number. sluzbenilist.ba gives the full text of these acts 
 - Contracting: an earlier decision of 30. 9. 2021
   (`https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/odluka_o_osnovama_kriterijima_mjerilima_za_ugovaranje.pdf`). Not ingested: 1/24 is later.
 
-**Seen, not ingested** (titles only, not in the issue): the decision on the costs of medicines outside the lists 17/26 (30. 4. 2026); the
-decision on the institute's share in the price of devices 35/26 (3. 9. 2026), which sets amounts under the decree's čl. 28; veterans' spa
+**Seen, not ingested** (titles only, not in the issue): the decision on the costs of medicines outside the lists 17/26 (30. 4. 2026); veterans' spa
 rehabilitation 9/21, 7/24, 11/26; defibrillators 18/22; the institute's rulebook on supervising contractors (kzzosa.ba, 2024).

@@ -5,8 +5,8 @@
 
 The decree 22/20: gazette pages 1 to 12 with a text layer whose fonts shift the character codes: codes up to 0x61 stand 29
 below the character, the others are in MAP. Paragraphs, items and titles are told apart by the indent from the column's edge;
-every letter and digit is compared with the lines (check_words). The List of medical devices (pp. 13 to 55) is images and is
-not ingested. The six amending decrees are applied by amend.py; every inserted text is searched in the amending decree's own
+every letter and digit is compared with the lines (check_words). The List of medical devices (pp. 13 to 55) is images: ks_health_list.py
+adds it from its transcription (MH-3390). The six amending decrees are applied by amend.py; every inserted text is searched in the amending decree's own
 text layer (30/21, 42/22, 1/24; 21/23 in the institute's Word copy), or was typed from the page images (48/22, 39/26).
 The rulebooks: typed from page images (scripts/corpus/transcribed/, format in `transcribed`). 36/22 and 53/18 draw their
 glyphs as Type 3 fonts: the typed text was compared, letter by letter, with a reading by type3_text.py.
@@ -24,6 +24,7 @@ ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 
 import amend  # noqa: E402
+import ks_health_list  # noqa: E402
 import pdf_text  # noqa: E402
 import usk_education as usk  # noqa: E402
 from fetch_act import count_articles  # noqa: E402
@@ -213,6 +214,10 @@ def build(slug: str, offline: bool, dump: bool) -> None:
         texts = {n: amending_text(n, folder, offline) for n in layered}
         usk.check_inserted([e for e in edits if e["by"].split()[0] in layered], texts)
         log = amend.apply(articles, edits)
+        if slug == DECREE:
+            parts, more = ks_health_list.build(texts)
+            articles += parts
+            log += more
     numbers = [act["base"], *act.get("amendments", [])]
     base = FILES[act["base"]]
     meta = {

@@ -1,4 +1,4 @@
-"""Notes for the meta.json files that ks_health.py writes (MH-3104)."""
+"""Notes for the meta.json files that ks_health.py writes (MH-3104, MH-3390)."""
 
 CHECK = ("Amendment check (2026-12-30, MH-3104): the act lists of Službene novine Kantona Sarajevo on sluzbenilist.ba for 2018 to 2026 were "
          "read by title (not listed there: 2018 nos. 28 and 43, 2019 no. 8, 2021 no. 3); {found}")
@@ -9,12 +9,24 @@ NOTES = {
         "on the eighth day after publication. Čl. 73 ended the decree 31/18 and the earlier 38/07, 29/08 and 40/14.",
         "Amended by 30/21 (29 July 2021), 42/22 (20 October 2022), 48/22 (1 December 2022, Broj 02-04-46633-4/22), 21/23 (11 May 2023, "
         "Broj 02-04-15280-26/23), 1/24 (11 January 2024) and 39/26 (1 October 2026, Broj 02-04-39724-5/26 of 24. 9. 2026). No official "
-        "consolidated text was found: the six are applied here (74 edits).",
+        "consolidated text was found: the six are applied here (74 edits to the articles, 85 to the List).",
         "39/26 is in force on the eighth day after publication and applies from 1. 11. 2026; its transitional čl. 6 (not in this text) pays for "
         "TAVI in 2026 from the budget line for medical devices, with separate tracking.",
-        "The List of medical devices (Lista, 22/20 pp. 13 to 55), which the decree makes its part, is NOT ingested: it is printed as "
-        "images and was changed by 30/21 čl. 13, 42/22 čl. 6 and 7, 48/22 čl. 2, 21/23 čl. 3, 1/24 čl. 6 to 9 and 39/26 čl. 5. "
-        "Amounts, periods of use and indications are in the List, not here.",
+        "The List of medical devices (Lista medicinskih sredstava, 22/20 pp. 13 to 55), which the decree makes its part, is the entries Lista A "
+        "to Lista F (MH-3390). It is printed as images and was typed by hand; no consolidated List was found as text. A row is one paragraph, "
+        "its cells joined by ' | '; the table head stands above the rows, 'Rok korištenja medicinskog sredstva' before its first age group. Row "
+        "numbers start again in every group. Left out: a column with no title and 'Mjesto isporuke' (empty but for a stray comma, p. 21, and an 'A', "
+        "E 5 row 8), and the empty 'Učešće Zavoda' (pp. 13 to 16). The List sets NO amounts in KM: the institute's board decides them (čl. 28), "
+        "last in 35/26, which is not in the corpus.",
+        "The List's edits: 30/21 čl. 13, 42/22 čl. 6 and 7, 48/22 čl. 2, 21/23 čl. 3, 1/24 čl. 6 to 9, 39/26 čl. 5 "
+        "(85 in scripts/corpus/ks_health_list.json). Read so where the amending act does not match the print: 30/21 quotes '4. blaga nestabilnost "
+        "koljena' (A 2.2 row 3, printed 'Blage nestabilnosti'), 'jednokratni kateter' (E 3 row 17, 'jednokratne katetere') and 'gornjoj i donjoj' "
+        "(D row 2, 'gornje i donje'); it calls group B 2 '1.'; 'Umjesto 24 mj, u svim dobnim skupinama' (A 4.2) is read as 12 mj in all three "
+        "columns of rows 1 to 4; its A 3 change is applied to the columns that had a period. Row 2a of B 1 is a sentence, put in the name column. "
+        "A 1.2 row 7 has no quantity and A 1.3 rows 1a to 5a no period in 30/21.",
+        "Printed so in the List (not corrected, among others): 'Medicnsko', 'Specijalsita', 'sresdtva', 'Matal', 'Origalni', 'ludrofilnim'; A 4 row 1 "
+        "'48' and row 4 '36' without a unit; E 4 row 3 'ili ml po Rothwllu' with the number missing; 42/22 prints the ICD codes I34 and I35 as "
+        "'134' and '135' and 'Od 7 od 18 godina'; 1/24 's 81' for G81; 30/21 '36 m.'. The tables of 39/26 čl. 5 are a poor scan.",
         CHECK.format(found="only these six amend it."),
         "Copies: 22/20, 30/21 and 21/23 are gazette pages; 42/22, 48/22, 1/24 and 39/26 are the health insurance institute's copies "
         "(42/22, 1/24 and 39/26 print the gazette's act page). 48/22 and 39/26 are scans typed by hand.",
