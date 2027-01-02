@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4351",
+  "title": "Care supplement of a civilian victim of war of group IV (80 % damage) in Srednjobosanski kanton: 39 KM, 26 % of the group I amount (SBK Zakon o socijalnoj zaštiti čl. 109) vs at least 50 % of the base (FBiH Zakon o zaštiti civilnih žrtava rata čl. 25)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 109",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "I grupa 151,00 KM … IV grupa 39,00 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 25 tač. c",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "dodatak za njegu i pomoć druge osobe III stepen - 50% od osnovice"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 24",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "ostvaruju osobe kod kojih je procenat oštećenja organizma utvrđen u visini od I do IV grupe iz člana 19. ovog zakona"
+    }
+  ],
+  "explanation": "Who: the body that fixes the care supplement of a victim with 80 % damage who cannot meet the basic needs of life alone. Both laws give the supplement to groups I to IV. The canton ties the amount to the group of damage, four amounts from 151 to 39 KM; the federal law ties it to the degree of care, three amounts, the lowest 50 % of the base. For group IV the cantonal amount is 39/151 = 25.8 % of the highest one, so no common index (čl. 138) brings it to the federal minimum. Group III is also below 50 % (69/151 = 45.7 %). A victim of group II who needs care of the first degree gets 65.6 % and not 100 %. The Ministry's power to set amounts from those of war invalids (čl. 138 st. 2) is the main doubt: it could be used to apply the federal scale, though čl. 109 keeps the amount tied to the group. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "status": "candidate",
+  "found_in": "MH-3290",
+  "found_at": "2027-01-02"
+}

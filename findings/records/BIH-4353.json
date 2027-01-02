@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4353",
+  "title": "Family benefit for the only surviving member of the family of a killed civilian in Srednjobosanski kanton: 25 % of the base (SBK Zakon o socijalnoj zaštiti čl. 114 st. 2) vs 43 % (FBiH Zakon o zaštiti civilnih žrtava rata čl. 35)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 114 st. 2",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "Porodična invalidnina za jednoga člana porodice iznosi mjesečno 25% od osnovice iz stava 1. ovoga člana."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 114 st. 1",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "Osnovica za određivanje visine porodične invalidnine je mjesečni iznos lične invalidnine invalida I grupe."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 35 tač. a",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "za jednog člana porodice u visini 43% od osnovice"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 23",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "I grupa - 100 % od osnovice"
+    }
+  ],
+  "explanation": "Who: the body that fixes the benefit of, say, the mother of a killed civilian, the only member with the right. The bases are built alike: the cantonal one is the personal benefit of group I, which under the federal law is 100 % of the federal base. So even if the canton raised group I to the federal amount, one member would get 25 % and not 43 %. With two members 37.5 % (st. 4) against 55 %. A child without both parents gets 80 %, more than the federal law gives, which čl. 4 allows. No use of čl. 138 (indexing) removes the difference, since čl. 114 is written in percentages. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "status": "candidate",
+  "found_in": "MH-3290",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,255 @@
+{
+ "issue": "MH-3290",
+ "kind": "sweep",
+ "title": "Social protection law and law on supplementary rights of veterans of Srednjobosanski kanton, against each other, the FBiH laws on social protection, civilian victims, families, fostering, veterans, labour and inheritance, and the state equality laws",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom",
+   "fingerprint": "446c4351ffb30616ecfad8023fa82612e5d1167a9bf09a7516f9ee45f9238dca",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca",
+   "fingerprint": "75b21b0d68d4142b9903eac127eaea029cf13b0246e0b0cc0955b0edd25f3157",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Social protection law čl. 1–193 (all)",
+     "Veterans law čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3290-sbk-social-protection-veterans.md"
+    ],
+    "note": "Both laws read whole, alone, against each other and against the federal and state laws listed in the leads file; dropped pairs with reasons are there. 2/06, which amended the social protection law, is not in the corpus. The canton's tax law named by veterans law čl. 37 is not either.",
+    "findings": [
+     "BIH-4349",
+     "BIH-4350",
+     "BIH-4351",
+     "BIH-4352",
+     "BIH-4353",
+     "BIH-4354",
+     "BIH-4355",
+     "BIH-4356",
+     "BIH-4357",
+     "BIH-4358",
+     "BIH-4359",
+     "BIH-4360",
+     "BIH-4361",
+     "BIH-4362",
+     "BIH-4363",
+     "BIH-4364",
+     "BIH-4367",
+     "BIH-4368",
+     "BIH-4369",
+     "BIH-4370",
+     "BIH-4371",
+     "BIH-4372",
+     "BIH-4376",
+     "BIH-4377",
+     "BIH-4378",
+     "BIH-4379",
+     "BIH-4380",
+     "BIH-4381"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Veterans law čl. 9a st. 1, 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3290-sbk-social-protection-veterans.md",
+     "scripts/discovery/schedules/sbk-zdpb-9a.json",
+     "BihLaw/Discovery/SbkZdpb9a.lean"
+    ],
+    "note": "Amount of personal assistance by ground and degree of the care supplement: fresh Lean search, no overlap, no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only sbk-zdpb-9a"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Social protection law čl. 27, 105, 108–110, 112, 114",
+     "FBiH civilian victims law čl. 23, 25, 27, 34, 35"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3290-sbk-social-protection-veterans.md"
+    ],
+    "note": "The categories differ between acts of two legal orders, which one schedule cannot hold. Compared by reading; the pairs found are under semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Social protection law čl. 30, 32–35, 50, 51, 150 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3290-sbk-social-protection-veterans.md"
+    ],
+    "note": "Every threshold is a share of an average or lowest pay, a computed value. Compared by reading."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Social protection law čl. 103, 105, 108"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3290-sbk-social-protection-veterans.md"
+    ],
+    "note": "The schedule tool has no percentage unit and refuses six clauses printed in one paragraph. The gap between the percentages was found by reading and is under gap."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Social protection law čl. 112, 113, 126 with FBiH civilian victims law čl. 14, 34"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3290-sbk-social-protection-veterans.md"
+    ],
+    "note": "Ages and periods in acts of two legal orders. Compared by reading; the pairs found are under semantic."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Veterans law čl. 2, 13, 24, 25, 51"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3290-sbk-social-protection-veterans.md"
+    ],
+    "note": "The periods and dates are deadlines or single conditions of different measures. Čl. 24 and 25 were compared by reading, under semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "Social protection law čl. 1–193 (all)",
+     "Veterans law čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3290-sbk-social-protection-veterans.md"
+    ],
+    "note": "Every joined condition and every reference to a deleted article read.",
+    "findings": [
+     "BIH-4373",
+     "BIH-4374",
+     "BIH-4375"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Social protection law čl. 1–193 (all)",
+     "Veterans law čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3290-sbk-social-protection-veterans.md"
+    ],
+    "note": "Every duty read with its time limit and its starting event.",
+    "findings": [
+     "BIH-4365"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Social protection law čl. 1–193 (all)",
+     "Veterans law čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3290-sbk-social-protection-veterans.md"
+    ],
+    "note": "definitions.py: 0 definitions recognised, 25 aliases, no circle, no term defined twice in one legal order. The definitions it does not recognise (social protection law čl. 6, 7, 12–21, 103; veterans law čl. 1–3) were read: none unsatisfiable or circular.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom corpus/canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "Social protection law čl. 103, 105, 108"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3290-sbk-social-protection-veterans.md"
+    ],
+    "note": "By reading: damage between two groups.",
+    "findings": [
+     "BIH-4366"
+    ],
+    "related": [
+     "BIH-2598"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Social protection law čl. 2, 13, 23, 107, 150",
+     "Veterans law čl. 1, 9, 9a, 51"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3290-sbk-social-protection-veterans.md"
+    ],
+    "note": "Each matter and right the scope articles name has rules of its own, or a federal law the canton points to since 9/22."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Social protection law čl. 139, 150, 187–193",
+     "Veterans law čl. 56–62",
+     "FBiH civilian victims law čl. 20, 54–58",
+     "FBiH families law čl. 45–50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3290-sbk-social-protection-veterans.md"
+    ],
+    "note": "One version of each act in force is compared. The pairs with 60/23 need a request after 1. 1. 2024; the missing 2/06 leaves the history of the social protection law incomplete, which each finding says."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Social protection law čl. 1–193 (all)",
+     "Veterans law čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3290-sbk-social-protection-veterans.md"
+    ],
+    "note": "No composition rule and no duties that share one limited quantity.",
+    "whole_act": true
+   }
+  ]
+ }
+}

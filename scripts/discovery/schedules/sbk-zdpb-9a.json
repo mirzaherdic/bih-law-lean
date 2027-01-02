@@ -1,0 +1,158 @@
+{
+ "act_dir": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca",
+ "act": "Zakon o dopunskim pravima branilaca",
+ "jurisdiction": "canton-srednjobosanski",
+ "canton_name": "Srednjobosanski",
+ "rank": "law",
+ "gazette": "Službene novine Srednjobosanskog kantona 7/16 (prečišćeni tekst of 9/14, 12/14 and 4/16), 6/26",
+ "version": "7/16 (consolidated) with 6/26 applied, as read in corpus/",
+ "id": "sbk-zdpb-9a",
+ "module": "SbkZdpb9a",
+ "title": "SBK veterans law čl. 9a: amount for personal assistance, by the ground and degree of the care supplement",
+ "situation": {
+  "name": "Recipient",
+  "doc": "A veteran with a care supplement, by who recognised it and in which degree."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "njega",
+   "kind": "enum",
+   "type": "CareGround",
+   "name": "osnov i stepen dodatka za njegu",
+   "evidence": {
+    "article": "čl. 9a st. 1",
+    "quote": "Ratni vojni invalidi kojima je priznato pravo na dodatak za njegu i pomoć od drugog lica"
+   },
+   "values": [
+    {
+     "ctor": "prvi",
+     "label": "ratne vojne invalide sa I stepenom tuđe njege",
+     "evidence": {
+      "article": "čl. 9a st. 1 tač. a",
+      "quote": "Mjesečna novčana primanja za personalnu asistenciju za ratne vojne invalide sa I stepenom tuđe njege ostvaruju se u iznosu 40 % od osnovice"
+     }
+    },
+    {
+     "ctor": "drugi",
+     "label": "ratne vojne invalide sa II stepenom tuđe njege",
+     "evidence": {
+      "article": "čl. 9a st. 1 tač. b",
+      "quote": "Mjesečna novčana primanja za personalnu asistenciju za ratne vojne invalide sa II stepenom tuđe njege ostvaruju se u iznosu 28 % od osnovice"
+     }
+    },
+    {
+     "ctor": "treci",
+     "label": "ratne vojne invalide sa III stepenom tuđe njege",
+     "evidence": {
+      "article": "čl. 9a st. 1 tač. c",
+      "quote": "Mjesečna novčana primanja za personalnu asistenciju za ratne vojne invalide sa III stepenom tuđe njege ostvaruju se u iznosu 20 % od osnovice"
+     }
+    },
+    {
+     "ctor": "centar",
+     "label": "rješenjem centara za socijalni rad",
+     "evidence": {
+      "article": "čl. 9a st. 2",
+      "quote": "Branioci kojima je rješenjem centara za socijalni rad priznato pravo na dodatak za njegu i pomoć od drugog lica I stepena"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Share",
+  "doc": "the share of the base of čl. 9b",
+  "values": [
+   {
+    "ctor": "p40",
+    "label": "40 %"
+   },
+   {
+    "ctor": "p28",
+    "label": "28 %"
+   },
+   {
+    "ctor": "p20",
+    "label": "20 %"
+   },
+   {
+    "ctor": "p10",
+    "label": "10%"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every veteran with one of the four care supplements named in čl. 9a",
+  "evidence": {
+   "article": "čl. 9a st. 1",
+   "quote": "Ratni vojni invalidi kojima je priznato pravo na dodatak za njegu i pomoć od drugog lica"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 9a st. 1 tač. a",
+   "norm": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca#cl-9a-1-ta",
+   "given": [
+    [
+     "njega",
+     "prvi",
+     "ratne vojne invalide sa I stepenom tuđe njege"
+    ]
+   ],
+   "when": [],
+   "out": "p40",
+   "evidence": "Mjesečna novčana primanja za personalnu asistenciju za ratne vojne invalide sa I stepenom tuđe njege ostvaruju se u iznosu 40 % od osnovice"
+  },
+  {
+   "cite": "čl. 9a st. 1 tač. b",
+   "norm": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca#cl-9a-1-tb",
+   "given": [
+    [
+     "njega",
+     "drugi",
+     "ratne vojne invalide sa II stepenom tuđe njege"
+    ]
+   ],
+   "when": [],
+   "out": "p28",
+   "evidence": "Mjesečna novčana primanja za personalnu asistenciju za ratne vojne invalide sa II stepenom tuđe njege ostvaruju se u iznosu 28 % od osnovice"
+  },
+  {
+   "cite": "čl. 9a st. 1 tač. c",
+   "norm": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca#cl-9a-1-tc",
+   "given": [
+    [
+     "njega",
+     "treci",
+     "ratne vojne invalide sa III stepenom tuđe njege"
+    ]
+   ],
+   "when": [],
+   "out": "p20",
+   "evidence": "Mjesečna novčana primanja za personalnu asistenciju za ratne vojne invalide sa III stepenom tuđe njege ostvaruju se u iznosu 20 % od osnovice"
+  },
+  {
+   "cite": "čl. 9a st. 2",
+   "norm": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca#cl-9a-2",
+   "given": [
+    [
+     "njega",
+     "centar",
+     "rješenjem centara za socijalni rad"
+    ]
+   ],
+   "when": [],
+   "out": "p10",
+   "evidence": "Branioci kojima je rješenjem centara za socijalni rad priznato pravo na dodatak za njegu i pomoć od drugog lica I stepena ostvaruju pravo na mjesečna novčana primanja za personalnu asistenciju u cilju njihovog uključivanja u normalne životne aktivnosti i vraćanje narušenog dostojanstva u iznosu 10% od osnovice"
+  }
+ ],
+ "readings": [
+  "The number is the outcome, not a threshold. One recipient has one care supplement: the federal law on veterans čl. 33 makes an invalid who meets two laws choose one."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

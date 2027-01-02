@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4370",
+  "title": "Retired person over 65 who needs another's care for basic needs in Srednjobosanski kanton: care allowance only if the help is needed 'za odlazak na posao i povratak s posla' (SBK Zakon o socijalnoj zaštiti čl. 34 st. 1) vs for the basic needs of life (FBiH Zakon o osnovama socijalne zaštite čl. 26 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 34 st. 1",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "Novčanu naknadu za njegu i pomoć drugog lica može ostvariti lice pod sljedećim uvjetima: … ako mu je za odlazak na posao i povratak s posla prijeko potrebna stalna pomoć drugog lica"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 26 st. 1",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Novčanu naknadu za pomoć i njegu od drugog lica mogu ostvariti lica iznad 65 godina života, ako su stara i nemoćna lica kojima je zbog trajnih promjena u zdravstvenom stanju prijeko potrebna pomoć i njega od drugog lica za zadovoljavanje njihovih osnovnih životnih potreba."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 26 st. 3",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Uvjeti i postupak u vezi sa ostvarivanjem prava iz stava 1. ovog člana uređuju se propisom kantona."
+    }
+  ],
+  "explanation": "Who: a bedridden person of 80 with a small pension. The federal law gives the allowance to persons over 65 who cannot meet their basic needs alone. The cantonal law lists its conditions together, and one of them is that help is needed to go to work and back; a person who does not work never meets it, so the group for which the federal right exists is left out. Main doubt: čl. 26 st. 3 leaves the conditions to the canton, which is why MH-1551 dropped the income limits of Kanton Sarajevo. This condition differs in kind: it does not narrow the federal group but replaces it, as no person of that group who has stopped working can meet it. Second doubt: the dashes may be read as alternatives; but the list also holds income limits and bars, which only make sense together. Third: in practice the condition may be ignored. Priority: social policy is a shared competence (Ustav FBiH čl. III.2, III.4); the federal law is of the higher order, which names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "status": "candidate",
+  "found_in": "MH-3290",
+  "found_at": "2027-01-02"
+}

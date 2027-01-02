@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4349",
+  "title": "Civilian with war damage of the body between 20 % and 59 % in Srednjobosanski kanton: not a civilian victim of war (SBK Zakon o socijalnoj zaštiti čl. 103 st. 1) vs has the status (FBiH Zakon o zaštiti civilnih žrtava rata čl. 10 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 103 st. 1",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "Civilna žrtva rata, u smislu ovoga zakona, je lice kod kojeg je nastupilo tjelesno oštećenje od najmanje 60%"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 107 tač. 8",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "na prvenstvo pri zapošljavanju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 10 st. 1 tač. a",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "osobi kod koje je nastupilo oštećenje organizma ili značajno narušavanje zdravlja, od minimalno 20% tjelesnog oštećenja usljed ratnih događaja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 11 st. 1 tač. j",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "prioritetno zapošljavanje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 11 st. 3",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "Prava iz stava (1) tačke f) do m) ovog člana regulišu se propisima kantona i finansiraju iz kantonalnih budžeta."
+    }
+  ],
+  "explanation": "Who: a civilian wounded by a shell, with 40 % damage, living in the canton, who asks for the rights that do not need 60 %: priority in employment, health care, help with treatment. The federal law gives the status from 20 % and with it the rights of čl. 11 st. 1 f) to m), which the cantons must regulate and pay; only the cash benefits need 60 % (čl. 18). The cantonal law, which is where those rights are regulated here, knows no victim below 60 %, so the centre must refuse. Survivors of wartime sexual violence, for whom the federal law asks no percentage (čl. 10 st. 1 b), are not in the cantonal definition either. Main doubt: čl. 103 defines 'u smislu ovoga zakona' and need not deny the federal status as such; the clash is then only about the rights regulated in čl. 107 and 118 to 120. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "status": "candidate",
+  "found_in": "MH-3290",
+  "found_at": "2027-01-02"
+}

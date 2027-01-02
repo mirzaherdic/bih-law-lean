@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4359",
+  "title": "Civilian victim of war serving a prison sentence of exactly six months, Srednjobosanski kanton: rights rest only for a sentence longer than six months (SBK Zakon o socijalnoj zaštiti čl. 126 st. 1) vs for six months or more (FBiH Zakon o zaštiti civilnih žrtava rata čl. 14 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 126 st. 1",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "Korisniku prava osuđenom pravosnažnom sudskom presudom na zatvorsku kaznu dulju od šest mjeseci, ne pripadaju ta prava za vrijeme dok se nalazi na izdržavanju kazne."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 170",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "traju dok za to postoje uvjeti prema odredbama ovoga zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 14 st. 1",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "Korisniku prava, osuđenom pravomoćnom sudskom presudom na kaznu zatvora u trajanju od šest mjeseci i duže, ne pripadaju ta prava za vrijeme dok se nalazi na izdržavanju kazne."
+    }
+  ],
+  "explanation": "Who: a beneficiary sentenced to exactly six months, in prison. The federal law stops the rights during the sentence. The cantonal law stops them only for a longer sentence, and its čl. 170 has rights last while their conditions exist, so here they go on. Doubts: (1) the continued payment is drawn from silence (a contrario) and čl. 170; (2) the canton may extend rights (60/23 čl. 4), and paying through the sentence could be read as such an extension. One boundary value, hence low. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "status": "candidate",
+  "found_in": "MH-3290",
+  "found_at": "2027-01-02"
+}

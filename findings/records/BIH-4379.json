@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4379",
+  "title": "Child under three without parental care who owns a house, Srednjobosanski kanton: no placement in a foster family for the owner of property beyond the household's needs (SBK Zakon o socijalnoj zaštiti čl. 173 st. 1) vs every child under three is placed in a foster family (FBiH Zakon o hraniteljstvu čl. 38 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 173 st. 1",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "smještaj u socijalnu ustanovu ili udomiteljsku porodicu … korisnik ne može biti vlasnik pokretne ili nepokretne imovine kojom može steći određenu imovinsku korist ili koja svojom veličinom nadilazi potrebe njegova domaćinstva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 38 st. 2",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "Dijete do treće godine smješta se u hraniteljsku porodicu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 35 st. 4",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "Kantonalno ministarstvo ima pravo na potpunu ili djelimičnu naknadu troškova iz imovine i prihoda smještenog lica"
+    }
+  ],
+  "explanation": "Who: a child of two whose parents died and left a house that can be let. Under the cantonal law the owner of such property cannot have the right to placement in a foster family; under the federal law a child under three is placed in one, and property is a source for the costs, not a bar. The same bar holds for placement in an institution, so the cantonal law leaves the child no form of placement at all. Main doubt: čl. 173 st. 3 of the same law speaks of owners who use placement and lets the centre recover the costs from their property, which suggests that st. 1 is not applied to them; st. 1 names placement expressly all the same. Second: federal čl. 35 st. 5 refers to the cantonal rules for counting property in the costs, not for the right. Related: BIH-2622 and 2623 (Kanton Sarajevo). Priority: the federal law is of the higher order, which does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "status": "candidate",
+  "found_in": "MH-3290",
+  "found_at": "2027-01-02"
+}

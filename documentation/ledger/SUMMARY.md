@@ -12,15 +12,15 @@ Acts: 2056 (1283 with extracted norms). Techniques: 10. Pairs: 20560.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 23 | 773 | 393 | 314 | 4 | 0 | 2 | 547 | 1503 |
-| finite_case | 16 | 773 | 455 | 239 | 46 | 149 | 340 | 38 | 1483 |
-| threshold_grid | 29 | 773 | 465 | 249 | 63 | 213 | 241 | 23 | 1516 |
-| dead_rule | 21 | 773 | 354 | 291 | 0 | 0 | 10 | 607 | 1439 |
-| impossible_duty | 22 | 773 | 348 | 308 | 0 | 0 | 11 | 594 | 1451 |
-| definition_defect | 19 | 0 | 1129 | 118 | 0 | 0 | 120 | 670 | 1266 |
-| gap | 22 | 773 | 357 | 385 | 0 | 0 | 19 | 500 | 1537 |
-| temporal_scope | 23 | 773 | 350 | 454 | 3 | 0 | 52 | 401 | 1600 |
-| joint_compliance | 14 | 773 | 460 | 84 | 24 | 48 | 644 | 9 | 1331 |
+| semantic | 23 | 773 | 391 | 314 | 4 | 0 | 2 | 549 | 1501 |
+| finite_case | 16 | 773 | 453 | 241 | 46 | 149 | 340 | 38 | 1483 |
+| threshold_grid | 29 | 773 | 463 | 249 | 63 | 215 | 241 | 23 | 1514 |
+| dead_rule | 21 | 773 | 352 | 291 | 0 | 0 | 10 | 609 | 1437 |
+| impossible_duty | 22 | 773 | 346 | 308 | 0 | 0 | 11 | 596 | 1449 |
+| definition_defect | 19 | 0 | 1127 | 118 | 0 | 0 | 120 | 672 | 1264 |
+| gap | 22 | 773 | 355 | 387 | 0 | 0 | 19 | 500 | 1537 |
+| temporal_scope | 23 | 773 | 348 | 456 | 3 | 0 | 52 | 401 | 1600 |
+| joint_compliance | 14 | 773 | 458 | 84 | 24 | 48 | 646 | 9 | 1329 |
 | amendment_regression | 3 | 0 | 573 | 2 | 0 | 173 | 1200 | 105 | 578 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 2056 (1283 with extracted norms). Techniques: 10. Pairs: 20560.
 | health | 17 | 912 | 321 | 126 | 7 | 35 | 183 | 219 | 1376 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 40 | 108 | 74 | 0 | 8 | 40 | 52 | 230 |
-| other | 111 | 2568 | 2774 | 1090 | 71 | 281 | 1470 | 2095 | 6543 |
+| other | 111 | 2568 | 2756 | 1096 | 71 | 283 | 1472 | 2103 | 6531 |
 | pensions | 0 | 232 | 148 | 41 | 0 | 20 | 34 | 15 | 421 |
 | procurement | 0 | 24 | 73 | 140 | 0 | 15 | 37 | 71 | 237 |
 | property | 15 | 8 | 77 | 119 | 4 | 23 | 61 | 93 | 219 |
@@ -53,7 +53,7 @@ Acts: 2056 (1283 with extracted norms). Techniques: 10. Pairs: 20560.
 | canton-hercegovacko-neretvanski | 9 | 104 | 118 | 42 | 6 | 19 | 64 | 78 | 273 |
 | canton-posavski | 0 | 544 | 114 | 51 | 13 | 17 | 131 | 170 | 709 |
 | canton-sarajevo | 0 | 248 | 173 | 86 | 9 | 38 | 101 | 155 | 507 |
-| canton-srednjobosanski | 3 | 240 | 130 | 133 | 8 | 15 | 109 | 112 | 506 |
+| canton-srednjobosanski | 3 | 240 | 112 | 139 | 8 | 17 | 111 | 120 | 494 |
 | canton-tuzlanski | 0 | 584 | 127 | 35 | 9 | 15 | 112 | 178 | 746 |
 | canton-unsko-sanski | 0 | 384 | 102 | 97 | 7 | 21 | 121 | 138 | 583 |
 | canton-zapadnohercegovacki | 19 | 392 | 164 | 112 | 6 | 34 | 153 | 160 | 687 |
@@ -280,6 +280,7 @@ Acts: 2056 (1283 with extracted norms). Techniques: 10. Pairs: 20560.
 | `canton-srednjobosanski/uredba-o-naknadama-koje-nemaju-karakter-plate-i-dodatku-na-platu` | searched | partial | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `canton-srednjobosanski/uredba-o-naknadama-troskova-za-sluzbena-putovanja` | searched | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `canton-srednjobosanski/ustav-srednjobosanskog-kantona` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | limited | unsupported |
+| `canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca` | searched | partial | unsupported | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-gradjenju` | searched | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -299,6 +300,7 @@ Acts: 2056 (1283 with extracted norms). Techniques: 10. Pairs: 20560.
 | `canton-srednjobosanski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine` | partial | unsupported | unsupported | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
 | `canton-srednjobosanski/zakon-o-priznavanju-inostranih-obrazovnih-isprava` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-srednjobosanski/zakon-o-prostornom-uredjenju` | searched | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | not_applicable | pending |
+| `canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom` | searched | partial | unsupported | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-srednjoj-skoli` | partial | partial | partial | partial | partial | partial | partial | partial | limited | searched |
 | `canton-srednjobosanski/zakon-o-unutarnjim-poslovima` | partial | unsupported | limited | searched | searched | searched | searched | partial | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-visokom-obrazovanju` | searched | searched | unsupported | searched | searched | searched | searched | searched | limited | not_applicable |
@@ -1346,6 +1348,7 @@ Acts: 2056 (1283 with extracted norms). Techniques: 10. Pairs: 20560.
 - `documentation/screening/mh-3279.json (MH-3279)`
 - `documentation/screening/mh-3281.json (MH-3281)`
 - `documentation/screening/mh-3284.json (MH-3284)`
+- `documentation/screening/mh-3290.json (MH-3290)`
 - `documentation/screening/mh-3294.json (MH-3294)`
 - `documentation/screening/mh-3310.json (MH-3310)`
 - `documentation/screening/mh-3480.json (MH-3480)`
@@ -1460,4 +1463,4 @@ Acts: 2056 (1283 with extracted norms). Techniques: 10. Pairs: 20560.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3745.
+Findings named by `searched` entries (new or related): 3778.

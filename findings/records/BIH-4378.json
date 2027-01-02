@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4378",
+  "title": "Property of a beneficiary who dies without heirs in Srednjobosanski kanton: the centre for social work has a right to all of it (SBK Zakon o socijalnoj zaštiti čl. 178 st. 1) vs it passes to the municipality (FBiH Zakon o nasljeđivanju čl. 7, 21)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 178 st. 1",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "centar ima pravo na cjelokupnu korisnikovu imovinu nakon smrti korisnika koji nema nasljednika"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 178 st. 2",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "Udjel imovine koja pripada centru ravan je visini sredstava uloženih za izdržavanje umrloga korisnika"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o nasljeđivanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 80/14, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 7",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/43.htm",
+      "quote": "Smrću ostavitelja koji nema nasljednika ostavinu stiče općina, odnosno grad određen ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o nasljeđivanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 80/14, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 21 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/43.htm",
+      "quote": "Smrću ostavitelja koji nema nasljednika, nekretnine i s njima izjednačena prava prelaze na općinu, odnosno grad na čijem se području nalaze."
+    }
+  ],
+  "explanation": "Who: a resident of a home, placed at the canton's expense although owning a house, who dies without heirs. The cantonal law gives the centre a right to the whole property; the inheritance law passes it, by the death itself, to the municipality where it lies. The centre is a separate legal person, even when that municipality founded it, and the house may lie in another municipality. Main doubt: čl. 178 st. 2 measures the centre's part by the money spent on the person, so the right may be only a claim against the estate, which the municipality as successor would pay; but st. 1 says 'cjelokupnu' and st. 2 lets the centre sell or let the property. If the certify session reads it as a claim, reject. Priority: inheritance is regulated by the federal law, which is of the higher order; that does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "status": "candidate",
+  "found_in": "MH-3290",
+  "found_at": "2027-01-02"
+}

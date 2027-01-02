@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4360",
+  "title": "Beneficiary in custody on a charge of a war crime, with a family to maintain, Srednjobosanski kanton: half of the benefits is paid to the family (SBK Zakon o socijalnoj zaštiti čl. 126 st. 2) vs no benefits are paid until the proceedings end (čl. 127 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 126 st. 2",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "Ako se korisnik mjesečnih novčanih primanja nalazi u pritvoru, članovima porodice koje korisnik izdržava isplaćuje se polovica tih primanja."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 127 st. 2",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "Licima protiv kojih je pokrenut krivični postupak zbog djela iz stava 1. ovoga člana, ne uplaćuju se novčana primanja za vrijeme do okončanja toga postupka."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 127 st. 1",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "zbog ratnih zločina ili ugrožavanja ustavnoga poretka i sigurnosti Bosne i Hercegovine ili Federacije"
+    }
+  ],
+  "explanation": "Who: the centre that pays the benefits of a victim in custody on a war crimes charge, whose spouse he maintains. Čl. 126 st. 2 covers custody on any charge and has half paid to the family; čl. 127 st. 2 covers the named charges, in custody or free, and stops payment. Neither case contains the other, so specialis does not order them; same law, same date. Main doubt, as in the federal twin BIH-2596: čl. 127 st. 2 may forbid payment only to the accused person and leave the family's half. Against it: the family of an accused who is free would then get nothing. Treat as BIH-2596 is treated. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "status": "candidate",
+  "found_in": "MH-3290",
+  "found_at": "2027-01-02"
+}

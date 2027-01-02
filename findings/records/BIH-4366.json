@@ -1,0 +1,50 @@
+{
+  "id": "BIH-4366",
+  "title": "Civilian victim of war with bodily damage between two groups (for example 65 %) in Srednjobosanski kanton: a victim from 60 % (SBK Zakon o socijalnoj zaštiti čl. 103 st. 1), but čl. 105 and 108 have groups and amounts only for exactly 60, 70, 80, 90 and 100 %",
+  "kind": "gap",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 103 st. 1",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "je lice kod kojeg je nastupilo tjelesno oštećenje od najmanje 60%"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 105 st. 1",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "invalidi sa 70%-tnim tjelesnim oštećenjem … invalidi sa 60%-tnim tjelesnim oštećenjem"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 108",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "Lična invalidnina određuje se u mjesečnom novčanom iznosu prema grupi tjelesnog oštećenja iz člana 105. ovoga zakona"
+    }
+  ],
+  "explanation": "Čl. 103 makes a victim of everyone with damage 'od najmanje 60%'; čl. 105 sorts by five exact percentages and čl. 108 gives an amount per group. A finding of 65 % meets čl. 103 and no group. The twin of BIH-2598 in the federal law, with the same doubts: totals may in practice always be tens, and the natural reading is that a group reaches up to the next. Low: a drafting slip with a ready reading. Candidate only: a gap has no proof predicate. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "status": "candidate",
+  "found_in": "MH-3290",
+  "found_at": "2027-01-02",
+  "defect": {
+    "domain": "persons with bodily damage of at least 60 % from the circumstances of čl. 103",
+    "domain_norm": 1,
+    "situation": "bodily damage found at 65 %",
+    "searched": [
+      "SBK Zakon o socijalnoj zaštiti čl. 103 to 110, 132, 133, 138",
+      "FBiH Zakon o zaštiti civilnih žrtava rata čl. 18, 19, 23"
+    ],
+    "not_discretion": "The percentage is found by the commission, but no provision lets it or the centre choose the group: čl. 105 ties the group to the percentage and čl. 108 the amount to the group."
+  }
+}

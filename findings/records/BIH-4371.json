@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4371",
+  "title": "Man of 60 to 64 without income in Srednjobosanski kanton: not treated as unable to work for the permanent allowance, while a woman of the same age is (SBK Zakon o socijalnoj zaštiti čl. 27 tač. 2) vs no different treatment by sex in social aid (state Zakon o zabrani diskriminacije čl. 2, 6)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 27 tač. 2",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "žena starija od 60 godina i muškarac stariji od 65 godina"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 26 st. 1 tač. 1",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "ako su nesposobni za rad, odnosno spriječeni u ostvarivanju prava na rad"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 2 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "Diskriminacijom će se, u smislu ovog zakona, smatrati svako različito postupanje uključujući svako isključivanje, ograničavanje ili davanje prednosti utemeljeno na stvarnim ili pretpostavljenim osnovama prema bilo kojem licu ili grupi lica … spola"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 6 tač. c",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "socijalne zaštite, uključujući socijalno osiguranje, socijalne naknade, socijalnu pomoć"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 5",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
+    }
+  ],
+  "explanation": "Who: a man and a woman, both 62, healthy, without income or relatives who can help, who ask the same centre for the permanent allowance. The woman counts as unable to work by her age, the man does not, and no other point of čl. 27 covers him. The shape of the certified BIH-2707. The federal law 36/99 čl. 23 item 2 has one age, 65, for both, so the difference is the canton's own; the same ages stand in SBK čl. 19 and federal čl. 16 for 'staro lice'. Open terms decide it, as there: whether the difference has an objective and reasonable justification (čl. 5), for example an earlier pension age for women, and whether it is a temporary special measure. The state law on gender equality (čl. 2, 16) has the same rule and the same justification clause and adds no separate pair. Priority: the state law is of the higher order; that does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "status": "candidate",
+  "found_in": "MH-3290",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4350",
+  "title": "Personal disability benefit of a civilian victim of war with 70 % damage in Srednjobosanski kanton: 43 KM, 28 % of the group I amount (SBK Zakon o socijalnoj zaštiti čl. 108) vs 32 % of the federal base (FBiH Zakon o zaštiti civilnih žrtava rata čl. 23)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 108",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "I grupa 151,00 KM … V grupa 43,00 KM"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 138 st. 1",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "Mjesečni iznos lične invalidnine, doplatka za njegu i pomoć drugog lica, ortopedskog doplatka i porodične invalidnine usklađuje se s kretanjem odgovarajućih vojnih invalidnina"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 23",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "V grupa - 32% od osnovice;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 16",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "iznosi 70% od osnovice utvrđene federalnim propisima o pravima branilaca i članova njihovih porodica"
+    }
+  ],
+  "explanation": "Who: the body that fixes the monthly benefit of a victim with 70 % damage. The federal law gives 32 % of a base, and 100 % of it to group I. The cantonal law gives 43 KM against 151 KM for group I. Čl. 138 lets the cantonal amounts follow those of war invalids, so the printed sums may long be out of use; the proportion is the steady part: 43/151 is 28.5 %, below 32 %, whatever common index is applied. Group IV is also lower (61/151 = 40.4 % against 43 %). Group VI is higher (23 % against 18 %), which the canton may give (čl. 4). On the printed sums every group is far lower: 70 % of the base of 910 KM (FBiH Zakon o pravima branilaca čl. 12 st. 2) is 637 KM, and 32 % of that is 203.84 KM. Doubts: (1) čl. 138 st. 2 has the Ministry set amounts 'na osnovu odgovarajućih podataka' of war invalids' benefits, group by group; it could then reach the federal proportion. (2) Group V here means 70 %, reading the second 'IV. grupa' of čl. 105 as V and its 'V. grupa' as VI; that is a misprint of the web copy, since čl. 108 has six groups. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "status": "candidate",
+  "found_in": "MH-3290",
+  "found_at": "2027-01-02"
+}

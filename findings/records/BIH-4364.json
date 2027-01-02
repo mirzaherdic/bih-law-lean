@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4364",
+  "title": "Victim of leftover war material who already has a disability benefit under another law, Srednjobosanski kanton: no right (SBK Zakon o socijalnoj zaštiti čl. 122 st. 1) vs may choose the more favourable one (FBiH Zakon o zaštiti civilnih žrtava rata čl. 6 st. 2 tač. b)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 122 st. 1",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "Pravo utvrđeno ovim zakonom ne može ostvariti lice koje takvo pravo koristi prema drugim propisima ili zadovoljava kriterije za ostvarenje prava prema nekim drugim propisima."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 6 st. 2",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "Izuzetno od stava (1) ovog člana, pravo izbora povoljnijeg prava ima:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 6 st. 2 tač. b",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "osoba koja će po osnovu tjelesnog oštećenja usljed eksplozije zaostalog ratnog materijala, ispuniti uslove za ostvarivanje povoljnijeg prava po ovom propisu, u odnosu na sva prava koja koristi ili može koristiti po ovom ili drugom propisu"
+    }
+  ],
+  "explanation": "Who: a person hurt by a mine after the war who draws, or could draw, a lower benefit for the same damage under another law. The federal law lets such a person choose the more favourable right; the cantonal law refuses whoever has or could have such a right elsewhere. The cantonal exception (čl. 122 st. 2) covers only the difference in the care supplement, so the personal benefit, the orthopaedic supplement and the rest stay refused. The general bar is the same in both laws (60/23 čl. 6 st. 1). Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "status": "candidate",
+  "found_in": "MH-3290",
+  "found_at": "2027-01-02"
+}

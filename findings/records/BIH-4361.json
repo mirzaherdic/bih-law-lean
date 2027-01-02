@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4361",
+  "title": "Cost of the medical commission for a person who applies as a civilian victim of war in Srednjobosanski kanton: the applicant pays 30 % (SBK Zakon o socijalnoj zaštiti čl. 172 st. 1) vs the body that conducts the procedure bears the costs (FBiH Zakon o zaštiti civilnih žrtava rata čl. 42 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 172 st. 1",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "prava u statusu civilne žrtve rata prema članu 103. Zakona, komisijski obrađuju u prvom ili drugom stepenu, učestvuju u troškovima naknade za rad liječničke komisije u visini od 30% pune cijene troškova rada po jednom predmetu"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 172 st. 2",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "Ako bude pozitivno riješen zahtjev lica, odnosno lice ostvari pravo prema stavu 1. ovoga člana, tome licu vraćaju se uplaćena sredstva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 42 st. 1",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "Troškovi postupka za ostvarivanje prava po ovom zakonu padaju na teret organa koji vodi postupak."
+    }
+  ],
+  "explanation": "Who: a person examined for a first claim to the status whose claim is refused. Under the cantonal law the person pays 30 % of the commission's fee and does not get it back; under the federal law the costs of the procedure fall on the body. The federal exception (čl. 42 st. 2) is a new claim because of a change in health, where the applicant pays all and is refunded after success; outside it the pair stands. Even a successful applicant must advance the money in the canton. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "status": "candidate",
+  "found_in": "MH-3290",
+  "found_at": "2027-01-02"
+}

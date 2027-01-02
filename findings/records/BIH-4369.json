@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4369",
+  "title": "Income counted for the permanent allowance in Srednjobosanski kanton: all receipts for the protection of war invalids and civilian victims of war (SBK Zakon o socijalnoj zaštiti čl. 31 st. 1 tač. 7) vs disability benefits for damage of the body are not counted (FBiH Zakon o osnovama socijalne zaštite čl. 27 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 31 st. 1 tač. 7",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "na osnovu prihoda ostvarenih za zaštitu vojnih invalida i porodica poginulih boraca te civilnih žrtava rata"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 31 st. 3",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "ne smatraju se prihodi ostvareni kao novčane naknade, odnosno invalidnine za tjelesno oštećenje na osnovu rada, novčane naknade za pomoć i njegu drugog lica, dječiji doplatak te učeničke i studentske stipendije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 27 st. 3",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "ne uzimaju se u obzir prihodi ostvareni na ime novčane naknade, odnosno invalidnine za oštećenje organizma"
+    }
+  ],
+  "explanation": "Who: the centre that computes the income of a household in which a war invalid draws a personal disability benefit. The cantonal law counts it (point 7) and leaves out only benefits for bodily damage 'na osnovu rada', from work. The federal law leaves out every disability benefit for damage of the organism. Counting it can lift the household over 15 % of the average pay (čl. 30) and cost it the allowance. Clearer than BIH-2130 (Kanton Sarajevo), since the cantonal exception itself is narrowed by the words on work. Doubt: čl. 27 st. 1 leaves to the canton which income counts, but st. 3 limits it. Family benefits of killed soldiers and victims are no benefit for bodily damage and are outside the pair. Priority: social policy is a shared competence (Ustav FBiH čl. III.2, III.4); the federal law is of the higher order, which names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "status": "candidate",
+  "found_in": "MH-3290",
+  "found_at": "2027-01-02"
+}

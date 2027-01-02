@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3290 · Candidate search in the social protection law and the veterans' rights law of Srednjobosanski kanton: 33 candidates (BIH-4349 to BIH-4381), most against the FBiH law on civilian victims of war; one discovery schedule (sbk-zdpb-9a), screening record and leads file. The missing 2/06 is named in each finding it may touch.
 - 2027-01-02 · MH-3279 · Searched the Posavina laws on social protection, families with children and veterans: 20 candidates (BIH-4305 to 4324), one schedule (zup-szz-16-dijete); certify: MH-3741 to MH-3744.
 - 2027-01-02 · MH-3281 · Tuzlanski kanton, social protection and veterans' supplementary rights searched with the federal laws: 19 candidates (BIH-4382 to 4400), one schedule without a defect (tk-zdpb-54), four certify batches filed.
 - 2027-01-02 · MH-3310 · Searched the West Herzegovina law on social protection and civilian war victims: 23 candidates (BIH-4451 to 4473), most against the FBiH laws 60/23 and 36/99; certify batches MH-3787 to 3791

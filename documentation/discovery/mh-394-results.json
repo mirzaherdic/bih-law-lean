@@ -50180,6 +50180,41 @@
       "known": []
     },
     {
+      "id": "sbk-zdpb-9a",
+      "title": "SBK veterans law čl. 9a: amount for personal assistance, by the ground and degree of the care supplement",
+      "module": "BihLaw.Discovery.SbkZdpb9a",
+      "rules": 4,
+      "features": [
+        {
+          "field": "njega",
+          "kind": "enum",
+          "values": [
+            "prvi",
+            "drugi",
+            "treci",
+            "centar"
+          ],
+          "article": "čl. 9a st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "sbk-zg-59",
       "title": "SBK Zakon o građenju čl. 59 st. 2–4: whether a building for which no use permit was issued may be entered in the land register, by the day it was built and whether it has a building permit",
       "module": "BihLaw.Discovery.SbkZg59",
