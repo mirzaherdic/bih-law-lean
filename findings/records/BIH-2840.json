@@ -3,7 +3,7 @@
   "title": "A legal person that settles a new species of game contrary to the rules: fined 5.000–10.000 KM (Zakon o lovstvu čl. 83 st. 1 tač. 4) vs 10.000–70.000 KM (Zakon o zaštiti prirode čl. 232)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Addressee: the misdemeanour court. Witness: a hunting association releases a foreign species of deer into its hunting ground without a permit. čl. 26 of the hunting law sends the question to the nature law, whose čl. 77 bans the introduction, so both items sanction one rule. The ranges meet at one amount, 10.000 KM: 6.000 KM is allowed by the hunting law and is below the floor of the nature law, 30.000 KM the reverse. Both are federal laws of one legislature. The Zakon o lovstvu (4/06) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. On the order in time: the hunting law's fine is from 8/10 and the nature law's from 10/25; 81/14 reworded čl. 26 of the hunting law, not the amount. Doubt: a court may hold that the hunting law, speaking of game, governs game alone.",
   "found_in": "MH-1653",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2840",
+    "theorem": "BihLaw.Findings.Bih2840.not_genuine"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2008): BihLaw.Findings.Bih2840.not_genuine. Čl. 232 lets the court fine 30.000 KM, čl. 83 no more than 10.000 KM (collide). But the conditions cross, so lex specialis does not order them, and the later fine of the nature law (10/25) prevails over that of the hunting law (8/10; item and čl. 26 reworded by 81/14): čl. 83 tač. 4 fines settling new game 'suprotno odredbama člana 26', which asks for the management plans and the nature law, so a foreign species with the permit of čl. 77 but against the plans falls under the hunting law alone, and one released outside a hunting ground under the nature law alone (conditions_cross). 'Suprotno odredbama' is a class of breaches, compared whole. Inference from the words, no clause. The reading not taken: with the breach of čl. 77 compared alone, the hunting law is special and earlier and the conflict genuine (genuine_if_breaches_divided). Against it: čl. 26 itself sends that question to the nature law; if it does so with its sanction, nothing collides (no_collision_if_referred). As two misdemeanours nothing collides either (no_collision_if_two)."
 }

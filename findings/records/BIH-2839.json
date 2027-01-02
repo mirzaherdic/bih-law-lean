@@ -3,7 +3,7 @@
   "title": "A person who hunts with traps or poison: fined 1.000–1.500 KM (Zakon o lovstvu čl. 84 st. 1 tač. 8) vs 2.000–5.000 KM (Zakon o zaštiti prirode čl. 232), no common amount",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,18 @@
   ],
   "explanation": "Addressee: the misdemeanour court. Witness: a poacher catches deer with snares. Both laws forbid hunting with snares and fine it, and every fine under one is outside the range of the other: at most 1.500 KM against at least 2.000 KM. Until 10/25 the nature law's range was 500 to 1.500 KM and the two could be met together; 10/25 čl. 75 raised it. Both are federal laws of one legislature. The Zakon o lovstvu (4/06) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. It is the same rule (forbidden means of catching animals), so this is not two offences that add up. Doubts: the item of čl. 232 speaks of means used on protected animals and of means that can cause local disappearance or serious disturbance, so the witness needs protected game or snares set in number; and a court may treat the breaches as two misdemeanours committed by one act.",
   "found_in": "MH-1653",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2839",
+    "theorem": "BihLaw.Findings.Bih2839.not_genuine"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2008): BihLaw.Findings.Bih2839.not_genuine. Both laws fine one rule (no snares or poison for catching animals), and for protected game the ranges have no common amount (collide). But the conditions cross, so lex specialis does not order them, and the later fine of the nature law (10/25) prevails over that of the hunting law (8/10). Compared are the rules that fine: čl. 84 fines snares for 'divljač', every kind of game; čl. 232 fines less than čl. 119 st. 2 bans, only means that do not choose when used on 'zaštićenih životinja', and means that can cause local disappearance or serious disturbance. Both laws know game that is not protected (hunting law čl. 15, nature law čl. 119 st. 1), so one snare for a fox falls under the hunting law alone. The theorem takes as hypothesis that some such use cannot seriously disturb a population (open term). Inference from the words, no clause. The reading not taken: if the list of means in čl. 119 st. 2 alone decided, the hunting law would be special and earlier and the conflict genuine (genuine_if_list_decides); the word 'zaštićenih' in čl. 232 would then do nothing for the listed means. As two misdemeanours nothing collides (no_collision_if_two). Not compared: the item of čl. 232 on deliberately catching or killing wild animals (čl. 71 st. 1), which is another rule.",
+  "open_terms": [
+    {
+      "term": "mogu prouzročiti lokalno nestajanje ili ozbiljno uznemiravanje populacije vrsta",
+      "article": "Zakon o zaštiti prirode čl. 232 st. 1",
+      "decided_by": "the misdemeanour court, or the inspector who issues the misdemeanour order",
+      "why": "no measure is given; the rejection needs only one use of snares or poison on unprotected game that has no such effect"
+    }
+  ]
 }

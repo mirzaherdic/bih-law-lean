@@ -32,6 +32,8 @@ ZI: Zakon o inspekcijama (73/14, 19/17). Paragraphs of ZZP are counted by positi
 
 Certify: MH-2005 (BIH-2825, BIH-2826, BIH-2827, BIH-2828, BIH-2829, BIH-2833); MH-2006 (BIH-2830, BIH-2835, BIH-2834, BIH-2831, BIH-2832); MH-2007 (BIH-2836, BIH-2837, BIH-2838, BIH-2842); MH-2008 (BIH-2839, BIH-2840, BIH-2841, BIH-2843).
 
+Decided in MH-2008: BIH-2839, 2840, 2841, 2843 rejected. On the fines the conditions cross (unprotected game or fish, native new species, breach of the plans), so the later ZZP prevails.
+
 Order between the acts: ZL (2006) and ZSR (2004) are earlier and on these points narrower, ZZP (2013) later and broader, so the two priority rules disagree. 10/25 raised ZZP's fines
 (čl. 232 from 500 to 1,500 KM to 2,000 to 5,000 KM for a person), which made the ranges disjoint; ZL's amounts are from 8/10.
 

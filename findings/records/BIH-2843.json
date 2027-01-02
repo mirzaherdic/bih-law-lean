@@ -3,7 +3,7 @@
   "title": "A person who fishes with explosives or poison: fined 200–1.000 KM (Zakon o slatkovodnom ribarstvu čl. 55 st. 1, sixth item) vs 2.000–5.000 KM (Zakon o zaštiti prirode čl. 232), no common amount",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -45,5 +45,18 @@
   ],
   "explanation": "Addressee: the misdemeanour court. Witness: a person fishes with dynamite in a river. Both laws forbid it, explosives being named in each, and fine it; no amount lies in both ranges. Until 10/25 the nature law's range began at 500 KM and the two overlapped. Both are federal laws of one legislature. The Zakon o slatkovodnom ribarstvu (64/04) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. It is the same rule (forbidden means of catching fish). Doubts: the item of čl. 232 speaks of means used on protected animals and of means that can cause local disappearance or serious disturbance of a population, which explosives in a river can; a court may treat the breaches as two misdemeanours committed by one act; and serious cases may be the crime of the Krivični zakon čl. 320.",
   "found_in": "MH-1653",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2843",
+    "theorem": "BihLaw.Findings.Bih2843.not_genuine"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2008): BihLaw.Findings.Bih2843.not_genuine. Both laws fine one rule (no explosives or poison for catching animals), and for a protected fish the ranges have no common amount (collide). But the conditions cross, so lex specialis does not order them, and the later fine of the nature law (10/25) prevails over that of the fishing law (64/04). The fishing law fines explosives 'i drugim rasprskavajućim sredstvima' and poison for every fish in a fishing water; čl. 232 fines means that do not choose when used on 'zaštićenih životinja', and means that can cause local disappearance or serious disturbance. A small charge for unprotected fish in a large lake falls under the fishing law alone, explosives in a water that is no fishing water under čl. 232 alone. The theorem takes as hypothesis that some use on unprotected fish cannot seriously disturb a population (open term). Inference from the words, no clause. The reading not taken: if the list of means in čl. 119 st. 2 alone decided, or every charge had that effect, the fishing law would be special and earlier and the conflict genuine (genuine_if_list_decides). As two misdemeanours nothing collides (no_collision_if_two). Fishing with explosives or poison is also a crime (Krivični zakon FBiH čl. 320 st. 1); a conviction for it ends the misdemeanour proceedings (Zakon o prekršajima čl. 76 tač. 5).",
+  "open_terms": [
+    {
+      "term": "mogu prouzročiti lokalno nestajanje ili ozbiljno uznemiravanje populacije vrsta",
+      "article": "Zakon o zaštiti prirode čl. 232 st. 1",
+      "decided_by": "the misdemeanour court, or the inspector who issues the misdemeanour order",
+      "why": "no measure is given; the rejection needs only one use of explosives or poison on unprotected fish that has no such effect"
+    }
+  ]
 }
