@@ -2,10 +2,18 @@
  "id": "BIH-4097",
  "source": {
   "title": "1bc68f10c6a73700",
-  "explanation": "cc87d1b6a2828bf1"
+  "explanation": "3c7d03a433700402",
+  "open_terms.0.decided_by": "18bfd0ae0538133c",
+  "open_terms.0.why": "ff6a4fc14a4433d5",
+  "open_terms.1.decided_by": "18bfd0ae0538133c",
+  "open_terms.1.why": "ff6a4fc14a4433d5"
  },
  "text": {
   "title": "Rezerve Centralne banke BiH: Upravno vijeće može sticati i držati zlato, stranu gotovinu i depozite kod stranih banaka (Zakon o Centralnoj banci čl. 34 st. 1, čl. 31 st. 2) naspram toga da se devizna aktiva investira samo u likvidne vrijednosne papire vlade ili centralne banke (čl. 50 st. 2)",
-  "explanation": "Ko: Upravni odbor i Centralna banka. Primjer: Odbor dio devizne aktive plasira u zlato ili kao oročeni depozit kod strane komercijalne banke. čl. 34 st. 1 ovlašćuje ga da preduzima sve radnje potrebne za sticanje, držanje i raspolaganje rezervnom aktivom 'kako je određeno u čl. 31 st. 2', što je lista koja počinje zlatom i uključuje potraživanja od stranih finansijskih institucija. čl. 50 st. 2 kaže da se devizna aktiva investira 'samo' u likvidne vrijednosne papire koje izdaje vlada ili centralna banka zemlje valute; zlato i depozit nisu ni jedno ni drugo. Sam čl. 50 st. 1 dopušta da se rezerva sastoji od sve aktive iz čl. 31. Dvojbe za sesiju potvrđivanja: (1) 'investira' može obuhvatati samo plasiranje aktive radi ostvarivanja prinosa i ne zahvatati samo držanje zlata ili gotovine: tada kao primjer koristiti depozit; (2) čl. 50 st. 2 može biti granica unutar koje se koristi ovlaštenje iz čl. 34 (čl. 34 kao ograničenja navodi samo svoje st. 2 i 3); (3) čl. 31 može samo određivati kako se rezerve obračunavaju. Pronađeno u MH-3144 (documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md)."
+  "explanation": "Formalizirano i dokazano u MH-3555 (BihLaw.Findings.Bih4097.conflict, GenuineConflict), ako Upravni odbor ocijeni da je korak potreban, siguran i profitabilan (otvoreni pojmovi; isto se pretpostavlja za držanje gotovine radi obaveze zamjene iz čl. 33, što se koristi samo da se pokaže da čl. 34 seže dalje od investiranja). Ko: Upravni odbor i Centralna banka. Primjer: Odbor plasira rezerve u eurima kao oročeni depozit kod strane komercijalne banke. Čl. 34 st. 1 ovlašćuje ga da preduzme sve potrebne korake za sticanje, držanje i raspolaganje sredstvima rezervi 'as defined in čl. 31 st. 2', a to je lista koja počinje zlatom i obuhvata potraživanja prema stranim finansijskim institucijama (C). Čl. 50 st. 2 kaže da se strana aktiva investira 'samo' u likvidne vrijednosne papire koje je izdala vlada ili centralna banka zemlje te valute; depozit nije vrijednosni papir (čl. 74 b: prenosivi dužnički instrument). Isto važi za obveznicu u eurima koju je izdalo strano društvo, a koju lista sadrži pod (E) (collide_company_bond), i za svako drugo navedeno sredstvo plasirano radi prinosa (every_other_asset). 'Investira' se tumači usko, kao plasiranje radi prinosa, pa se na zlato ili gotovinu koji se samo drže ne oslanja. Prednost: jedan akt, nema klauzule. Uslovi se ukrštaju: čl. 34 obuhvata i sredstva koja se drže a da se ne investiraju; čl. 50 st. 2 govori o 'strana aktiva', dakle i o stranoj aktivi izvan liste, kao što je ona u valuti koja nije slobodno konvertibilna. Dvojbe koje nijedna riječ zakona ne rješava: (1) čl. 50 st. 2 možda je granica unutar koje se koristi ovlaštenje iz čl. 34; tada ništa nije u sukobu (not_genuine_if_limit). Protiv toga: čl. 34 kao granice navodi samo vlastite st. 2 i 3, a čl. 50 st. 1 dopušta da se rezerva sastoji od svih sredstava iz čl. 31 st. 2. Rezultat je isti ako čl. 31 st. 2 samo obračunava rezerve, a čl. 34 ne dozvoljava više od čl. 50; (2) ako 'strana aktiva' znači samo sredstva iz čl. 31 st. 2, pravilo o njihovom investiranju je uže i ima prednost (settled_if_same_assets). Pronađeno u MH-3144 (documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md).",
+  "open_terms.0.decided_by": "Upravni odbor Centralne banke",
+  "open_terms.0.why": "zakon ne daje kriterije",
+  "open_terms.1.decided_by": "Upravni odbor Centralne banke",
+  "open_terms.1.why": "zakon ne daje kriterije"
  }
 }

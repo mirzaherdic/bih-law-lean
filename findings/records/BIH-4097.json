@@ -34,8 +34,26 @@
       "quote": "Centralna banka investira stranu aktivu u skladu sa principima i praksom zdravog ulaganja i samo u likvidnim vrijednosnim papirima koje izdaje Vlada ili centralna banka zemlje u čijoj valuti su izraženi vrijednosni papiri"
     }
   ],
-  "explanation": "Who: the Governing Board and the Central Bank. Witness: the Board places part of the foreign assets in gold, or as a term deposit with a foreign commercial bank. čl. 34 st. 1 empowers it to take all steps needed to acquire, hold and dispose of the reserve assets 'as defined in čl. 31 st. 2', a list that begins with gold and includes claims on foreign financial institutions. čl. 50 st. 2 says foreign assets are invested 'samo' in liquid securities issued by the government or central bank of the country of the currency; gold and a deposit are neither. čl. 50 st. 1 itself lets the reserve consist of all the assets of čl. 31. Doubts for the certify session: (1) 'investira' may cover only the placing of assets for return and leave holding gold or cash alone: then use the deposit as witness; (2) čl. 50 st. 2 may be the limit within which the power of čl. 34 is used (čl. 34 names only its own st. 2 and 3 as limits); (3) čl. 31 may only define how reserves are counted. Found in MH-3144 (documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md).",
-  "explanation_bs": "Primjer: Upravno vijeće dio strane aktive drži u zlatu ili oroči kod strane komercijalne banke. Čl. 34 st. 1 ga ovlašćuje na sticanje i držanje devizne rezervne aktive iz čl. 31 st. 2, koji navodi zlato i potraživanja kod stranih finansijskih institucija; čl. 50 st. 2 kaže da se strana aktiva investira samo u likvidne vrijednosne papire vlade ili centralne banke. Sumnja: čl. 50 može biti granica ovlaštenja iz čl. 34, a 'investirati' možda ne obuhvata držanje.",
+  "explanation": "Formalized and proved in MH-3555 (BihLaw.Findings.Bih4097.conflict, GenuineConflict), if the Board finds the step necessary, safe and profitable (open terms; the same is assumed for keeping cash for the exchange duty of čl. 33, used only to show that čl. 34 reaches beyond investing). Who: the Governing Board and the Central Bank. Witness: the Board places euro reserves as a term deposit with a foreign commercial bank. čl. 34 st. 1 empowers it to take all steps needed to acquire, hold and dispose of the reserve assets 'as defined in čl. 31 st. 2', a list that begins with gold and includes claims on foreign financial institutions (C). čl. 50 st. 2 says foreign assets are invested 'samo' in liquid securities issued by the government or central bank of the country of the currency; a deposit is no security (čl. 74 b: a transferable debt instrument). The same with a euro bond of a foreign company, which the list has under (E) (collide_company_bond), and with every other listed asset placed for a return (every_other_asset). 'Investira' is taken narrowly, as placing for a return, so gold or cash merely held is not relied on. Priority: one act, no clause. The conditions cross: čl. 34 also covers assets held without investing them; čl. 50 st. 2 speaks of 'strana aktiva', so also of foreign assets outside the list, such as those in a currency that is not freely convertible. Doubts that no words of the law decide: (1) čl. 50 st. 2 may be the limit within which the power of čl. 34 is used; then nothing collides (not_genuine_if_limit). Against it: čl. 34 names as limits only its own st. 2 and 3, and čl. 50 st. 1 lets the reserve consist of all the assets of čl. 31 st. 2. The result is the same if čl. 31 st. 2 only counts reserves and čl. 34 allows no more than čl. 50; (2) if 'strana aktiva' means only the assets of čl. 31 st. 2, the rule on investing them is the narrower one and prevails (settled_if_same_assets). Found in MH-3144 (documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md).",
+  "explanation_bs": "Primjer: Upravno vijeće dio deviznih rezervi u eurima oroči kod strane komercijalne banke. Čl. 34 st. 1 ga ovlašćuje na sticanje i držanje devizne rezervne aktive iz čl. 31 st. 2, koji navodi i potraživanja kod stranih finansijskih institucija; čl. 50 st. 2 kaže da se strana aktiva investira samo u likvidne vrijednosne papire vlade ili centralne banke, a depozit nije vrijednosni papir (čl. 74 b). Isto važi za obveznicu strane kompanije. Da li je ulaganje neophodno, sigurno i profitabilno, ocjenjuje Upravno vijeće. Sumnje: čl. 50 st. 2 može biti granica ovlaštenja iz čl. 34; ako „strana aktiva“ znači samo aktivu iz čl. 31 st. 2, pravilo o investiranju je posebno i ima prednost.",
   "found_in": "MH-3144",
-  "found_at": "2027-01-01"
+  "found_at": "2027-01-01",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4097",
+    "theorem": "BihLaw.Findings.Bih4097.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "sve neophodne djelatnosti",
+      "article": "čl. 34 st. 1",
+      "decided_by": "the Governing Board of the Central Bank",
+      "why": "the law gives no criteria"
+    },
+    {
+      "term": "na siguran i profitabilan način",
+      "article": "čl. 34 st. 1",
+      "decided_by": "the Governing Board of the Central Bank",
+      "why": "the law gives no criteria"
+    }
+  ]
 }

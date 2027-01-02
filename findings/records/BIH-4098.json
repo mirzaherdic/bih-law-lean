@@ -3,7 +3,7 @@
   "title": "Short-term foreign government securities: the Central Bank of BiH may engage in no money market operation, including securities of any kind (Zakon o Centralnoj banci čl. 37) vs it invests its foreign assets in liquid government and central bank securities (čl. 50 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -28,5 +28,10 @@
   "explanation": "Who: the Central Bank. Witness: it buys six-month treasury bills of the government in whose currency they are issued. čl. 50 st. 2 tells it to invest foreign assets in just such liquid securities; čl. 37 forbids 'any operations on the money market, including securities of any kind', without an exception or a reference to čl. 50. Treasury bills are traded on the money market. Doubts for the certify session, the first strong: (1) čl. 37 stands among the monetary functions and may mean operations on the domestic market (open market operations), which a currency board does not conduct; the text does not say so; (2) čl. 50 st. 2 may be the special rule for the reserves; (3) the law does not define the money market. That a six-month bill is a money market instrument is a fact outside the law. Found in MH-3144 (documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md).",
   "explanation_bs": "Primjer: Centralna banka kupi šestomjesečne trezorske zapise strane vlade. Čl. 50 st. 2 nalaže ulaganje strane aktive u takve likvidne papire, a čl. 37 zabranjuje sve operacije na tržištu novca, uključujući vrijednosne papire bilo koje vrste. Sumnja: čl. 37 možda misli samo na domaće tržište, a čl. 50 može biti posebno pravilo za rezerve.",
   "found_in": "MH-3144",
-  "found_at": "2027-01-01"
+  "found_at": "2027-01-01",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4098",
+    "theorem": "BihLaw.Findings.Bih4098.not_genuine"
+  },
+  "rejected_reason": "Decided in MH-3555 (BihLaw.Findings.Bih4098.not_genuine : ¬ GenuineConflict). Čl. 50 st. 2 orders foreign assets to be invested in liquid securities of a government or central bank; it asks for no particular maturity. A liquid government bond with years to run is such a security and no money market instrument, so a bank that buys it keeps čl. 37 too (long_bond_keeps_both), without staying out of investing. The pair would collide only if čl. 50 st. 2 also allowed every security of its class, treasury bills included (conflict_if_free_permission), but the sentence limits the means ('samo'). Nor does a permission found elsewhere in the law change this: čl. 31 st. 2 b (E) and (F) with čl. 34 st. 1 has the Bank itself hold foreign bills and conclude repurchase agreements with foreign central banks, so čl. 37, among the monetary functions, is read as leaving operations on the foreign reserves out (not_genuine_if_reserves_outside_ban). If čl. 37 reached every dealing in securities, čl. 50 st. 2 would be the narrower rule and prevail (settled_if_all_securities_banned). This is an inference: čl. 37 refers to none of these articles, and the law does not define the money market. That a long bond is no money market instrument and a six-month bill is one are facts outside the law."
 }
