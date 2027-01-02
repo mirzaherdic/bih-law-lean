@@ -1,0 +1,21 @@
+[
+ {
+  "op": "insert_paragraph",
+  "by": "5/20 čl. 1",
+  "article": "čl. 4",
+  "after": 3,
+  "expect": "Pismeni zadaci svih oblika",
+  "text": "Iznimno, za vrijeme stanja prirodnih ili drugih nesreća i vanrednog stanja ocjenjivanje se može vršiti i online putem, primjenjujući jednu ili više znanstveno verifikovanih oblika, metoda i postupaka.",
+  "note": "Paragraphs are counted by position: the fourth of čl. 4."
+ },
+ {
+  "op": "replace",
+  "by": "15/24 čl. 1",
+  "article": "čl. 4",
+  "paragraph": 4,
+  "old": "vanrednog stanja",
+  "new": "vanrednog stanja, kao i u slučaju hronične bolesti učenika dok su na bolničkom liječenju, a što treba da potvrdi nadležna zdravstvena ustanova,",
+  "added": "kao i u slučaju hronične bolesti učenika dok su na bolničkom liječenju, a što treba da potvrdi nadležna zdravstvena ustanova,",
+  "note": "15/24 quotes 'vanrednog stanja,' with a comma that 5/20 does not print; the comma is added before the words."
+ }
+]

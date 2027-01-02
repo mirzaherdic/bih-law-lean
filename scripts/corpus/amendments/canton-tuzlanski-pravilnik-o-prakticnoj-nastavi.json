@@ -1,0 +1,878 @@
+[
+ {
+  "op": "replace",
+  "by": "13/24 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "(1) Pojmovi",
+  "new": "Pojmovi",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "b) Mentor za praktičnu nastavu (u daljnjem tekstu: mentor) je osoba koja je zaposlena kod poslovnog subjekta ili osoba koja samostalno obavlja djelatnost i koja posjeduje dokaz o završenoj obuci o osnovama znanja i vještina za izvođenje praktične nastave učenicima, sukladno programu koji donosi i provodi Pedagoški zavod Tuzlanskog kantona (u daljnjem tekstu: Pedagoški zavod), a koja je odgovorna za organizaciju, vođenje i praćenje praktične nastave koja se izvodi kod poslovnog subjekta.",
+  "new": "b) Mentor za praktičnu nastavu (u daljem tekstu: mentor) je lice koje je zaposleno kod poslovnog subjekta ili lice koje samostalno obavlja djelatnost (uključujući obrtnika ili njegovog zaposlenika) odgovorno za organizaciju, izvođenje i praćenje praktične nastave koja se izvodi kod poslovnog subjekta koji ispunjava uslove propisane odredbama člana 17. ovog pravilnika."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "c) Master mentor je osoba u zvanju mentora koja je završila javno važeći program obuke za master mentora iz točke g) ovog članka.",
+  "new": "c) Master mentor je lice koje provodi obuku mentora i koja ispunjava uslove propisane odredbama člana 17a. ovog pravilnika."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "g) Javno važeći programi obuke za master mentora su programi koje na prijedlog Pedagoškog zavoda donosi Ministarstvo naobrazbe i znanosti Tuzlanskog kantona (u daljnjem tekstu: Ministarstvo).",
+  "new": "g) Poslovni subjekat je ustanova, privredno društvo, drugo pravno lice ili lice koje samostalno obavlja djelatnost (uključujući obrtnika) koje ispunjava propisane uslove za izvođenje praktične nastave iz člana 10. ovog pravilnika.",
+  "note": "13/24 adds a new item g) after f) and deletes the old one."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/24 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 2,
+  "expect": "(2) Posebnom odlukom"
+ },
+ {
+  "op": "set_title",
+  "by": "13/24 čl. 2",
+  "article": "čl. 3",
+  "through": "čl. 9",
+  "field": "part",
+  "text": "II. OVLAŠTENJA I OBAVEZE U OKVIRU ORGANIZACIJE I IZVOĐENJA PRAKTIČNE NASTAVE"
+ },
+ {
+  "op": "set_title",
+  "by": "13/24 čl. 3",
+  "article": "čl. 4",
+  "field": "heading",
+  "text": "(Plan izvođenja praktične nastave)"
+ },
+ {
+  "op": "replace_article",
+  "by": "13/24 čl. 3",
+  "article": "čl. 4",
+  "expect": "(1) Plan izvođenja",
+  "paragraphs": [
+   "(1) Plan izvođenja praktične nastave je dokument kojim se definišu praktični programski sadržaji koje je poslovni subjekat u mogućnosti da realizuje u svojim prostorijama, sadržajni i vremenski raspored izvođenja praktične nastave kod poslovnog subjekta, te ishodi učenja koje učenici trebaju da postignu tokom praktične nastave kod poslovnog subjekta.",
+   "(2) Potpisivanjem ugovora o saradnji škola i poslovni subjekat se obavezuju na realizaciju plana izvođenja praktične nastave, shodno ovom pravilniku i zaključenom ugovoru.",
+   "(3) Plan izvođenja praktične nastave izrađuje koordinator praktične nastave u saradnji sa mentorom i isti dostavlja mentoru na realizaciju."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "13/24 čl. 4",
+  "after": "čl. 5",
+  "article": {
+   "article": "čl. 5a",
+   "heading": "(Uloga Pedagoškog zavoda Tuzlanskog kantona)",
+   "paragraphs": [
+    "U vezi sa organizacijom, izvođenjem i praćenjem praktične nastave Pedagoški zavod Tuzlanskog kantona (u daljem tekstu: Pedagoški zavod) ima sljedeću ulogu:\na) izrada programa obuke mentora i provođenje obuke mentora u skladu sa članom 17. stav (5) ovog pravilnika;\nb) izrada prijedloga javno-važećeg programa obuke za master mentora iz člana 17a. stav (2) ovog pravilnika;\nc) izrada prijedloga uputstva o evidentiranju planiranja, stručnog nadzora i realizacije praktične nastave;\nd) vršenje stručnog nadzora nad provođenjem praktične nastave u školi u skladu sa Zakonom o srednjem obrazovanju i odgoju i Pravilnikom o vršenju stručnog nadzora u ustanovama srednjeg obrazovanja na području Tuzlanskog kantona."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "13/24 čl. 4",
+  "after": "čl. 5a",
+  "article": {
+   "article": "čl. 5b",
+   "heading": "(Uloga Ministarstva obrazovanja i nauke Tuzlanskog kantona)",
+   "paragraphs": [
+    "U vezi s organizacijom, izvođenjem i praćenjem praktične nastave Ministarstvo obrazovanja i nauke Tuzlanskog kantona (u daljem tekstu: Ministarstvo) ima sljedeću ulogu:\na) donošenje uputstva o evidentiranju planiranja, stručnog nadzora i realizacije praktične nastave na prijedlog Pedagoškog zavoda;\nb) donošenje javno-važećeg programa obuke master mentora u skladu sa članom 17a. stav (2) ovog pravilnika;\nc) vršenje nadzora nad provođenjem ovog pravilnika;\nd) provođenje postupka provjere ispunjenosti uslova za izvođenje praktične nastave u saradnji sa Privrednom komorom;\ne) odlučivanje o svim pitanjima koja nisu regulisana ovim pravilnikom ili drugim propisima, a tiču se organizacije i izvođenja praktične nastave u školi ili kod poslovnog subjekta."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "13/24 čl. 5",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "expect": "(1) Poslovni subjekt, u smislu",
+  "text": "(1) U pogledu organizacije, izvođenja i praćenja praktične nastave poslovni subjekat može:\na) provoditi plan izvođenja praktične nastave;\nb) imenovati mentora;\nc) stavljati alate, opremu, mašine i ostala sredstava za izvođenje praktične nastave učenicima na raspolaganje;\nd) obezbjeđivati mjere zaštite na radu učenika u skladu s važećim propisima iz oblasti zaštite na radu;\ne) učestvovati u procesima praćenja, vrednovanja i ocjenjivanja rezultata rada iz praktične nastave kroz mentora, na način opisan odredbama člana 17. stav (3) tačka g);\nf) sarađivati s koordinatorom i omogućavati koordinatoru pristup mjestu izvođenja praktične nastave, kao i uvid u propisanu dokumentaciju, na zahtjev škole;\ng) isplaćivati naknadu za izvođenje praktične nastave učeniku, ukoliko je ova obaveza predviđena ugovorom o izvođenju praktične nastave;\nh) sprovoditi mjere zdravstvenog nadzora u skladu s propisima koji regulišu oblast zaštite stanovništva od zaraznih bolesti (sanitarni pregledi i sl.);\ni) voditi evidenciju o izvođenju praktične nastave u skladu s uputstvom iz člana 5b. tačka a) ovog pravilnika;\nj) dostavljati informacije o izvođenju praktične nastave na zahtjev Privredne komore, Ministarstva i škole;\nk) obezbijediti povjerljivost ličnih podataka učenika u skladu s važećim propisima o zaštiti ličnih podataka;\nl) prijaviti interes za učešće u izvođenju praktične nastave Privrednoj komori u skladu sa članom 10a. ovog pravilnika;\nm) voditi evidencije o učenicima koji kod poslovnog subjekta obavljaju praktičnu nastavu u skladu s posebnim pravilnikom koji reguliše sadržaj i način vođenja evidencije o radnicima i drugim licima angažovanim na radu."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/24 čl. 5",
+  "article": "čl. 6",
+  "paragraph": 2,
+  "expect": "(2) Obavljanje poslova"
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 5",
+  "article": "čl. 6",
+  "paragraph": 2,
+  "old": "(3) Poslovni",
+  "new": "(2) Poslovni",
+  "inflected": true,
+  "note": "Renumbered by 13/24 čl. 5."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/24 čl. 5",
+  "article": "čl. 6",
+  "after": 2,
+  "expect": "(2) Poslovni subjekat obvezan",
+  "text": "(3) Poslovni subjekat može zadužiti učenika samo na onim poslovima koji obezbjeđuju stjecanje kompetencija za određeni obrazovni profil u skladu s nastavnim planom i programom i planom izvođenja praktične nastave."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "(1) U cilju planiranja, izvođenja i realizacije praktične nastave kod poslovnih subjekata, škola obavlja sljedeće poslove:",
+  "new": "(1) U pogledu planiranja, izvođenja i praćenja praktične nastave škola ima sljedeća ovlaštenja i obaveze:",
+  "note": "13/24 prints only the opening words of st. (1) and then changes its items, so the items stay."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "informiranje Ministarstva",
+  "new": "informiranje Ministarstva i Privredne komore",
+  "added": "i Privredne komore"
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "iz članka 4. stavak (3)",
+  "new": "iz člana 5b. tačka a)",
+  "added": "člana 5b. tačka a)"
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "\nn) ",
+  "new": "\no) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 6."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "\nm) ",
+  "new": "\nn) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 6."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "\nl) ",
+  "new": "\nm) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 6."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "\nk) ",
+  "new": "\nl) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 6."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "\nj) ",
+  "new": "\nk) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 6."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "\ni) ",
+  "new": "\nj) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 6."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "\nh) ",
+  "new": "\ni) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 6."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "\ng) ",
+  "new": "\nh) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 6."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "\nf) ",
+  "new": "\ng) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 6."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "\ne) ",
+  "new": "\nf) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 6."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "\nd) ",
+  "new": "\ne) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 6."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "\nc) ",
+  "new": "\nd) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 6."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "\nb) ",
+  "new": "\nc) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 6."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "\nc) vođenje evidencije o zaključenim",
+  "new": "\nb) imenovanje komisije koja utvrđuje ispunjenost uslova za izvođenje praktične nastave kod poslovnog subjekta;\nc) vođenje evidencije o zaključenim",
+  "added": "b) imenovanje komisije koja utvrđuje ispunjenost uslova za izvođenje praktične nastave kod poslovnog subjekta;"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/24 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 2,
+  "expect": "(2) Poslovi iz"
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 7",
+  "article": "čl. 8",
+  "paragraph": 1,
+  "old": "U pogledu izvođenja",
+  "new": "(1) U pogledu izvođenja",
+  "inflected": true
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/24 čl. 7",
+  "article": "čl. 8",
+  "after": 1,
+  "expect": "(1) U pogledu",
+  "text": "(2) Učenik odgovara za štetu koju učini kod poslovnog subjekta kod kojeg obavlja praktičnu nastavu u skladu s općim pravilima obligacionog prava i Pravilnikom o disciplinskoj odgovornosti učenika u srednjoj školi (,,Službene novine Tuzlanskog kantona”, broj: 4/24) (u daljem tekstu: Pravilnik o disciplinskoj odgovornosti)."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/24 čl. 7",
+  "article": "čl. 8",
+  "after": 2,
+  "expect": "(2) Učenik odgovara",
+  "text": "(3) Za povrede discipline utvrđene Pravilnikom o disciplinskoj odgovornosti učinjene od strane učenika na praktičnoj nastavi prema zaposlenicima i saradnicima poslovnog subjekta učenik odgovara disciplinski."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/24 čl. 7",
+  "article": "čl. 8",
+  "after": 3,
+  "expect": "(3) Za povrede",
+  "text": "(4) Škola je dužna pokrenuti disciplinski postupak u skladu s odredbama pravilnika iz stava (3) ovog člana na inicijativu poslovnog subjekta."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 8",
+  "article": "čl. 9",
+  "field": "heading",
+  "old": "praktične nastave",
+  "new": "praktične nastave kod poslovnog subjekta",
+  "added": "kod poslovnog subjekta"
+ },
+ {
+  "op": "set_title",
+  "by": "13/24 čl. 9",
+  "article": "čl. 10",
+  "field": "heading",
+  "text": "(Uslovi za izvođenje praktične nastave kod poslovnog subjekta)"
+ },
+ {
+  "op": "replace_article",
+  "by": "13/24 čl. 9",
+  "article": "čl. 10",
+  "expect": "(1) Praktična nastava je",
+  "paragraphs": [
+   "(1) Praktična nastava kod poslovnog subjekta ostvaruje se u skladu sa zakonom, nastavnim planovima i programima i ovim pravilnikom.",
+   "(2) Praktična nastava se može izvoditi kod poslovnog subjekta ukoliko ispunjava sljedeće uslove:\na) ukoliko je registrovan za obavljanje djelatnosti iz područja obrazovnog profila za koji se vrši praktična nastava i koji omogućava prenošenje na učenike znanja i stručnih kompetencija čije sticanje je predviđeno nastavnim planom i programom i planom izvođenja praktične nastave;\nb) ukoliko raspolaže prostorom, opremom, sredstvima, alatima i mašinama za obrazovanje određenog obrazovnog profila u skladu s nastavnim planom i programom;\nc) ukoliko poštuje propise o zaštiti na radu, odnosno, obezbjeđuje provođenje mjera zaštite bezbijednosti i zdravlja na radu previđenih važećim propisima;\nd) ukoliko za potrebe izvođenja praktične nastave obezbijedi mentora koji ispunjava uslove predviđene ovim pravilnikom.",
+   "(3) Ukoliko jedan poslovni subjekat nije u mogućnosti obezbijeditii izvođenje cjelokupnog praktičnog programskog sadržaja predviđenog nastavnim planom i programom, izvođenje praktične nastave škola može povjeriti prema više poslovnih subjekata, s kojima je obavezna zaključiti ugovor o saradnji.",
+   "(4) Praktičnu nastavu iz stava (1) provodi mentor pod nadzorom škole."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "13/24 čl. 10",
+  "after": "čl. 10",
+  "article": {
+   "article": "čl. 10a",
+   "heading": "(Postupak provjere ispunjenosti uslova za izvođenje praktične nastave kod poslovnog subjekta)",
+   "paragraphs": [
+    "(1) Škola dostavlja informaciju Privrednoj komori o potrebi izvođenja praktične nastave kod poslovnih subjekata najkasnije do kraja maja tekuće školske godine za novu školsku godinu.",
+    "(2) Informacija iz stava (1) ovog člana se podnosi u pisanom ili elektronskom obliku i treba da sadrži osnovne podatke o broju učenika i obrazovnom profilu za koji postoji potreba za obavljanje praktične nastave kod poslovnih subjekata.",
+    "(3) Privredna komora odmah po prijemu informacija iz stava (1) ovog člana objavljuje javni poziv za prijavu interesa poslovnih subjekata za učešće u izvođenju praktične nastave i obavještava školu o prikupljenim informacijama najkasnije do kraja juna tekuće školske godine za narednu školsku godinu.",
+    "(4) Najkasnije u roku od sedam dana od dana prijema informacija iz stava (3) ovog člana škola imenuje komisiju koja provodi postupak provjere ispunjenosti uslova za izvođenje praktične nastave kod poslovnog subjekta za određeni obrazovni profil (u daljem tekstu: Komisija).",
+    "(5) Komisija iz stava (4) ima tri člana od kojih dva člana imaju isti ili srodan obrazovni profil za koji se vrši provjera ispunjenosti uslova.",
+    "(6) Jednog člana Komisije na pismeni zahtjev škole predlaže Privredna komora.",
+    "(7) Ukoliko se vrši provjera ispunjenosti uslova za dvije ili više škola, Komisiju imenuje ona škola koja ima najveći broj učenika na praksi kod tog poslovnog subjekta.",
+    "(8) Provjeru ispunjenosti uslova za izvođenje praktične nastave kod poslovnog subjekta Komisija vrši uvidom u dokumentaciju poslovnog subjekta i uviđajem na licu mjesta.",
+    "(9) Dokumentacija iz stava (8) ovog člana minimalno sadrži: rješenje o upisu poslovnog subjekta u sudski ili drugi registar, rješenje o ispunjavanju minimalnih tehničkih i drugih uslova za obavljanje djelatnosti (ukoliko je primjenjivo u skladu s važećim propisima), izjavu odgovornog lica kod poslovnog subjekta ovjerenu kod nadležnog organa kojom potvrđuje da poslovni subjekat uredno provodi sve mjere zaštite na radu, u skladu s važećim propisima, i da će te mjere sprovoditi i nad učenicima tokom praktične nastave, dokaz o uspješno savladanoj obuci za mentora za lice koje će kod poslovnog subjekta obavljati poslove mentora.",
+    "(10) Komisija radi u punom sastavu i o svim preduzetim radnjama i o uočenom sačinjava zapisnik o provjeri ispunjenosti uslova za izvođenje praktične nastave (u daljem tekstu: zapisnik).",
+    "(11) Nakon izvršene provjere ispunjenosti uslova, Komisija je dužna da u roku od osam dana od dana izvršene posjete sačini prijedlog u kojem, na osnovu utvrđenih činjenica, konstatuje da:\na) poslovni subjekat ispunjava uslove za izvođenje praktične nastave, ukoliko su ispunjeni svi uslovi u skladu s ovim pravilnikom;\nb) poslovni subjekat ne ispunjava uslove za izvođenje praktične nastave, uz navođenje svih uslova koje poslovni subjekat ne ispunjava i obrazloženje okolnosti na osnovu kojih je utvrđeno da poslovni subjekat ne ispunjava te uslove.",
+    "(12) Prijedlog iz stava (11) ovog člana Komisija utvrđuje većinom glasova.",
+    "(13) Komisija je dužna konstatovati u zapisnik koji je maksimalni broj učenika koji mogu istovremeno pohađati praktičnu nastavu kod poslovnog subjekta.",
+    "(14) Na osnovu prijedloga Komisije iz stava (11) ovog člana, direktor škole donosi rješenje kojim se potvrđuje da poslovni subjekat ispunjava ili ne ispunjava uslove za izvođenje praktične nastave u skladu s ovim pravilnikom, a koje je konačno.",
+    "(15) Škola će rješenje iz stava (14) ovog člana dostaviti Privrednoj komori koja vodi elektronsku evidenciju o poslovnim subjektima koji ispunjavaju uslove za izvođenje praktične nastave.",
+    "(16) Škola će provoditi postupak provjere ispunjenosti uslova poslovnih subjekata za učešće u praktičnoj nastavi za svaku školsku godinu.",
+    "(17) Nezavisno o objavljenom javnom pozivu i roku iz stava (3) ovog člana, Privredna komora može prikupljati informacije o interesu poslovnih subjekata za učešće u izvođenju praktične nastave o čemu će informisati odgovarajuće škole koje imaju potrebu izvođenja praktične nastave kod poslovnih subjekata i koje mogu pristupati dogovorima sa poslovnim subjektima u skladu sa školskim kalendarom."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 11",
+  "article": "čl. 12",
+  "paragraph": 1,
+  "old": "poslodavca",
+  "new": "poslovnog subjekta"
+ },
+ {
+  "op": "replace_article",
+  "by": "13/24 čl. 12",
+  "article": "čl. 13",
+  "expect": "(1) Maloljetni",
+  "paragraphs": [
+   "(1) U toku izvođenja praktične nastave obavezno je poštivanje i primjena mjera zaštite zdravlja i bezbijednosti učenika u skladu s važećim propisima koji regulišu oblast zaštite na radu.",
+   "(2) Učenik ne može obavljati praktičnu nastavu na naročito teškim fizičkim poslovima, radovima pod zemljom ili pod vodom, niti na drugim poslovima koji bi mogli štetno i s povećanim rizikom da utiču na njegov život i zdravlje, razvoj i moral, s obzirom na njegove psihofizičke karakteristike.",
+   "(3) Prije početka izvođenja praktične nastave učenici moraju biti upoznati s osnovama zaštite na radu, utvrđenim internim aktima poslovnog subjekta, u slučajevima kada se praktična nastava ili njen dio izvodi kod poslovnog subjekta.",
+   "(4) Kod izvođenja svake pojedinačne aktivnosti tokom izvođenja praktične nastave, učenik mora biti upoznat s izvorima opasnosti, usvajati postupke rada na bezbijedan način i primijeniti zaštitna sredstva u skladu s važećim propisima kojima se uređuje bezbijednost i zaštita na radu."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "13/24 čl. 13",
+  "article": "čl. 15",
+  "field": "heading",
+  "text": "(Naknada za izvođenje praktične nastave)"
+ },
+ {
+  "op": "replace_article",
+  "by": "13/24 čl. 13",
+  "article": "čl. 15",
+  "expect": "(1) Poslovni subjekt može isplatiti",
+  "paragraphs": [
+   "(1) Poslovni subjekat može isplatiti učeniku naknadu za izvođenje praktične nastave.",
+   "(2) Visina naknade iz stava (1) ovog člana određuje se prema ostvarenoj prosječnoj neto plati u Federaciji Bosne i Hercegovine u prethodnoj godini, proporcionalno broju sati provedenih na praktičnoj nastavi kod poslovnog subjekta, i to:\na) u drugoj godini obrazovanja 15%,\nb) u trećoj i četvrtoj godini obrazovanja 20%.",
+   "(3) Pitanja iz stavova (1) i (2) ovog člana regulisat će se ugovorom o izvođenju praktične nastave."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 14",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "old": " ili koordinatora",
+  "new": ""
+ },
+ {
+  "op": "replace_article",
+  "by": "13/24 čl. 15",
+  "article": "čl. 17",
+  "expect": "(1) Mentor je osoba",
+  "paragraphs": [
+   "(1) Mentor je lice odgovorno za organizaciju, vođenje i praćenje praktične nastave kod poslovnog subjekta, a koje:\na) je u radnom odnosu kod poslovnog subjekta ili samostalno obavlja djelatnost, odnosno obrtnik ili njegov zaposlenik;\nb) ima minimalno isti nivo obrazovanja za obrazovni profil za koji se učenik školuje i radno iskustvo od najmanje tri godine na poslovima obrazovnog profila za koji se učenik školuje;\nc) posjeduje dokaz o uspješno završenoj obuci za mentore iz stava (5) ovog člana;\nd) nije pravosnažnom presudom osuđivano na kaznu zatvora za krivično djelo protiv ustavnog poretka, protiv čovječnosti i međunarodnog prava, protiv života i tijela, protiv spolne slobode i morala, protiv braka i porodice, protiv zdravlja ljudi, protiv javnog reda i pravnog prometa, podmićivanja ili krivično djelo protiv službene ili druge odgovorne funkcije osim ako je nastupila rehabilitacija po posebnom zakonu.",
+   "(2) Uslov iz stava (1) tačke d) ovog člana dokazuje se izjavom potpisanom i ovjerenom kod nadležnog organa.",
+   "(3) Mentor u saradnji s koordinatorom obavlja sljedeće poslove:\na) planira i vrši prijem učenika na praktičnu nastavu kod poslovnog subjekta;\nb) organizuje proces učenja kod poslovnog subjekta i raspoređuje učenike na neophodne radne aktivnosti praktične nastave u cilju sticanja stručnih kompetencija;\nc) upoznaje učenika sa zaštitom na radu u skladu s internim aktima poslovnog subjekta i propisima koji regulišu ovu oblast;\nd) učestvuje u izradi i prati realizaciju plana izvođenja praktične nastave;\ne) nadgleda i organizuje rad učenika kod poslovnog subjekta;\nf) vodi potrebnu dokumentaciju i evidenciju o prisustvu učenika na praktičnoj nastavi i\ng) sarađuje s koordinatorom u procesu praćenja, vrednovanja i ocjenjivanja rezultata rada iz praktične nastave na način da prenese koordinatoru svoja zapažanja o radu učenika tokom praktične nastave i predloži ocjenu.",
+   "(4) Broj učenika za čiji nadzor i praćenje je odgovoran jedan mentor određuje škola u saradnji s poslovnim subjektom u svakom konkretnom slučaju, prema obimu poslova i zadataka radnog mjesta mentora, uzevši u obzir specifičnosti plana izvođenja praktične nastave, kao i unutrašnje strukture poslovanja i mogućnosti poslovnog subjekta, te pedagoške standarde i normative za srednje obrazovanje i odgoj.",
+   "(5) Obuku mentora provodi Pedagoški zavod u saradnji sa Privrednom komorom."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "13/24 čl. 16",
+  "after": "čl. 17",
+  "article": {
+   "article": "čl. 17a",
+   "heading": "(Master mentor)",
+   "paragraphs": [
+    "(1) Master mentor je lice koje provodi obuku mentora, a koje:\na) ima stepen stručne spreme koji se vrednuje s minimalno 240 ECTS bodova (VII stepen stručne spreme),\nb) je uspješno završilo obuku za master mentora iz stava (2) ovog člana,\nc) ima iskustvo u obrazovanju odraslih.",
+    "(2) Obuku master mentora provodi Pedagoški zavod po javno-važećem programu neformalnog obrazovanja odraslih koji donosi Ministarstvo na prijedlog Pedagoškog zavoda.",
+    "(3) Izuzetno od odredbi stava (1) ovog člana, master mentorom smatrat će se i lice koje je prošlo obuku i steklo certifikat za master trenera u organizaciji međunarodne organizacije koja ima potpisan sporazum/memorandum s Ministarstvom."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "13/24 čl. 17",
+  "article": "čl. 18",
+  "expect": "Broj koordinatora",
+  "paragraphs": [
+   "(1) Koordinator uspostavlja i koordinira saradnju između škole i poslovnog subjekta i sarađuje s mentorom tokom izvođenja praktične nastave u skladu s odredbama ovog pravilnika.",
+   "(2) Profil, broj i opis poslova koordinatora praktične nastave utvrđuju se članom 44. Pedagoških standarda za srednje obrazovanje i odgoj."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 18",
+  "article": "*",
+  "field": "part",
+  "old": "UGOVORNO REGULIRANJE",
+  "new": "RASPOREĐIVANJE UČENIKA I UGOVORNO REGULIRANJE",
+  "count": 3,
+  "added": "RASPOREĐIVANJE UČENIKA I"
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 19",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "old": "suradnji sadrži:",
+  "new": "suradnji sadrži minimalno sljedeće elemente:",
+  "added": "minimalno sljedeće elemente"
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 19",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "old": " a posebno da će iste izvoditi o vlastitom trošku i odgovornosti;",
+  "new": "",
+  "note": "13/24 quotes 'da će se iste izvoditi'; the comma before the words stays, as 13/24 does not name it."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 19",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "old": "\ni) obveze stavljanja na raspolaganje materijala, mašina, alata i drugih uvjeta potrebitih za izvođenje praktične nastave;",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 19",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "old": "\nk) visinu nagrade učenika sukladno provedenom vremenu na ostvarivanju praktične nastave kod poslovnog subjekta, ukoliko se ista isplaćuje sukladno ovom pravilniku;",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 19",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "old": "\nr) druga međusobna prava i obveze škole i poslovnog subjekta kao i odredbe koje se tiču sporazumnog raskida ugovora, jednostranog raskida ugovora ukoliko poslovni subjekat ne omogući učenicima izvođenje praktične nastave ili dijela praktične nastave u ugovorenom roku, kao i u slučaju kada poslovni subjekt prestane da ispunjava uvjete za izvođenje praktične nastave ili jednostranog raskida ugovora ukoliko škola ne ispunjava ili zakasni sa ispunjenjem ugovornih obveza kao i u drugim slučajevima predviđenim Zakonom o obligacionim odnosima Federaciji BiH.",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 19",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "old": "\nj) ",
+  "new": "\ni) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 19."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 19",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "old": "\nl) ",
+  "new": "\nj) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 19."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 19",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "old": "\nm) ",
+  "new": "\nk) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 19."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 19",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "old": "\nn) ",
+  "new": "\nl) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 19."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 19",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "old": "\no) ",
+  "new": "\nm) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 19."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 19",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "old": "\np) ",
+  "new": "\nn) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 19."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/24 čl. 19",
+  "article": "čl. 20",
+  "after": 6,
+  "expect": "(6) Evidenciju",
+  "text": "(7) Plan izvođenja praktične nastave iz člana 4. stav (1) ovog pravilnika je prilog ugovora o saradnji."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/24 čl. 19",
+  "article": "čl. 20",
+  "after": 7,
+  "expect": "(7) Plan",
+  "text": "(8) Obrazac ugovora o saradnji sastavni je dio ovog pravilnika."
+ },
+ {
+  "op": "insert_article",
+  "by": "13/24 čl. 20",
+  "after": "čl. 20",
+  "article": {
+   "article": "čl. 20a",
+   "heading": "(Raspoređivanje učenika)",
+   "paragraphs": [
+    "(1) Raspoređivanje učenika na praktičnu nastavu kod poslovnog subjekta vrši koordinator praktične nastave u saradnji s nastavnikom praktične nastave i razrednim starješinom iz prethodne školske godine.",
+    "(2) Učenici se raspoređuju na praktičnu nastavu kod poslovnog subjekta u skladu s najboljim interesom učenika i poslovnog subjekta, uzimajući u obzir, ukoliko je moguće:\na) iskazane želje učenika da praktičnu nastavu obave kod određenog poslovnog subjekta;\nb) odnos učenika prema obavezama u školi tokom realizacije praktične nastave u prethodnim školskim godinama na osnovu mišljenja razrednog starješine i koordinatora praktične nastave;\nc) utisak koordinatora praktične nastave o sposobnosti učenika, njegovoj spremnosti i želji da učestvuje u realizaciji praktične nastave kod određenog poslovnog subjekta;\nd) uspjeh učenika iz prehodnih razreda;\ne) vladanje učenika u prethodnim razredima;\nf) raspoloživost prostornih kapaciteta poslovnog subjekta;\ng) blizinu stanovanja učenika u odnosu na prostorije poslovnih subjekata u kojima bi se realizovala praktična nastava;\nh) ravnomjernu rodnu zastupljenost učenika kod svih poslovnih subjekata;\ni) iskazane interese poslovnog subjekta za određenim učenicima;\nj) ravnomjerno raspoređivanje učenika s odličnim, vrlo dobrim, dobrim i dovoljnim uspjehom kod svih poslovnih subjekata;\nk) posebne obrazovne potrebe učenika;\nl) druge okolnosti koje mogu biti od značaja za učenika i poslovnog subjekta."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "nastave sadrži sljedeće:",
+  "new": "nastave sadrži minimalno sljedeće elemente:",
+  "inflected": true,
+  "note": "13/24 adds 'minimalno' after 'sadrži' and 'elemente' after 'sljedeće'."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "obveze i odgovornosti",
+  "new": "obveze i prava",
+  "added": "prava"
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "i) visinu financijske nagrade učeniku, ukoliko se ista isplaćuje sukladno ovom pravilniku;",
+  "new": "i) visinu naknade za izvođenje praktične nastave, ukoliko poslovni subjekat isplaćuje tu naknadu u skladu sa članom 15. ovog pravilnika"
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "\nj) visinu naknade za prijevoz, ukoliko se ista isplaćuje sukladno ovom pravilniku;",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "\nk) odredbu o osiguranju učenika u slučaju nezgode na radu;",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "\nl) odredbe o dodatnom osiguranju učenika od posljedica nesretnog slučaja ukoliko se učenici osiguravaju sukladno ovom pravilniku;",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "\ni) ",
+  "new": "\nj) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 21."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "\nh) ",
+  "new": "\ni) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 21."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "\ng) ",
+  "new": "\nh) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 21."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "\nf) ",
+  "new": "\ng) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 21."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "\nm) ",
+  "new": "\nk) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 21."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "\nn) ",
+  "new": "\nl) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 21."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "\no) ",
+  "new": "\nm) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 21."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "\np) ",
+  "new": "\nn) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 21."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "\nr) ",
+  "new": "\no) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 21."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "\ns) ",
+  "new": "\np) ",
+  "inflected": true,
+  "note": "Re-lettered by 13/24 čl. 21."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "\ng) mjesto i vrijeme",
+  "new": "\nf) obaveza dostavljanja dokaza o sanitarnom pregledu za zanimanja za koje je navedeni pregled potreban,\ng) mjesto i vrijeme",
+  "added": "f) obaveza dostavljanja dokaza o sanitarnom pregledu za zanimanja za koje je navedeni pregled potreban,"
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "paragraph": 2,
+  "old": "iz članka 4. stavak (3) ovog pravilnika",
+  "new": "iz člana 5b. tačka a)",
+  "added": "člana 5b. tačka a)"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/24 čl. 21",
+  "article": "čl. 21",
+  "after": 2,
+  "expect": "(2) Škola je dužna",
+  "text": "(3) Obrazac ugovora o izvođenju praktične nastave sastavni je dio ovog pravilnika."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 22",
+  "article": "čl. 23",
+  "paragraph": 1,
+  "old": "profila",
+  "new": "profila ovom pravilniku i drugim",
+  "added": "ovom pravilniku i drugim",
+  "note": "Applied word for word; the act goes on 'i važećim propisima'."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "13/24 čl. 23",
+  "article": "čl. 25",
+  "paragraph": 2,
+  "expect": "Stručni nadzor nad org",
+  "text": "(2) Škola kontinuirano prati način provođenja i nivo kvaliteta praktične nastave kod poslovnog subjekta u cilju provjere da li učenici usvajaju potrebna znanja i vještine.",
+  "note": "13/24 čl. 23 names no article; its words ('Stručni nadzor', 'sadrži', three paragraphs, item b) on mentors) fit only čl. 25."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 23",
+  "article": "čl. 25",
+  "paragraph": 3,
+  "old": "Stručni nadzor",
+  "new": "Praćenje"
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 23",
+  "article": "čl. 25",
+  "paragraph": 3,
+  "old": " sadrži:",
+  "new": " se odnosi na:",
+  "added": "se odnosi na"
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 23",
+  "article": "čl. 25",
+  "paragraph": 3,
+  "old": " i/ili drugih odgovornih osoba kod poslovnih subjekata",
+  "new": "",
+  "note": "13/24 quotes the words in another form: 'i/ili drugom odgovornom licu kod poslovnih subjekata'."
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 24",
+  "article": "*",
+  "field": "part",
+  "old": "VII. – ZAVRŠNE",
+  "new": "VII. – PRIJELAZNE I ZAVRŠNE",
+  "count": 3,
+  "added": "PRIJELAZNE I"
+ },
+ {
+  "op": "replace_article",
+  "by": "13/24 čl. 25",
+  "article": "čl. 26",
+  "expect": "(1) Program iz",
+  "paragraphs": [
+   "(1) Program iz člana 5a. tačka a) ovog pravilnika Pedagoški zavod dužan je donijeti najkasnije u roku od četiri mjeseca od dana početka primjene ovog pravilnika.",
+   "(2) Javno-važeći program iz člana 5b. tačka b) ovog pravilnika Ministarstvo je, na prijedlog Pedagoškog zavoda, dužno donijeti u roku od četiri mjeseca od dana početka primjene ovog pravilnika.",
+   "(3) Uputstvo iz člana 5b. tačka a) ovog pravilnika Ministarstvo je dužno donijeti najkasnije u roku od četiri mjeseca od dana početka primjene ovog pravilnika."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "13/24 čl. 27",
+  "after": "čl. 26",
+  "article": {
+   "article": "čl. 26a",
+   "heading": "(Prelazna rješenja)",
+   "paragraphs": [
+    "(1) U prelaznom periodu poslove mentora propisane ovim pravilnikom moći će obavljati lice koje ne posjeduje dokaz o uspješno završenoj obuci za mentore iz člana 17. stav (1) tačka c), ukoliko ispunjava ostale uslove propisane odredbama člana 17. stav (1) ovog pravilnika.",
+    "(2) U slučaju iz stava (1) ovog člana, za potrebe postupanja Komisije iz člana 10a. ovog pravilnika, smatrat će se da je ispunjen uslov predviđen članom 10. stav (2) tačka d) ovog pravilnika.",
+    "(3) Poslove master mentora može obavljati i lice koje je završilo obuku i steklo certifikat za master trenera u organizaciji međunarodne organizacije koja ima potpisan sporazum/ memorandum s Ministarstvom.",
+    "(4) Ministarstvo će rješenjem priznati obuke iz stava (3) ovog člana provedene u periodu do sticanja uslova za provođenje prve obuke master mentora u skladu sa članom 17a. stav (2) ovog pravilnika."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "17/24 čl. 1",
+  "article": "čl. 17",
+  "paragraph": 1,
+  "old": "b) ima minimalno isti nivo obrazovanja za obrazovni profil za koji se učenik školuje i radno iskustvo od najmanje tri godine na poslovima obrazovnog profila za koji se učenik školuje;",
+  "new": "b) ima minimalno III ili IV stepen obrazovanja i radno iskustvo u struci u profilu za koji se učenici obrazuju u trajanju od najmanje pet godina ili minimalno V stepen obrazovanja i radno iskustvo u struci u profilu za koji se učenici obrazuju u trajanju od najmanje tri godine;"
+ }
+]

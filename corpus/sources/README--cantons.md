@@ -184,6 +184,7 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Županija Posavska: rulebooks on pupils, documentation and adult education (MH-3199) | canton-posavski--education |
 | Recognition law, cooperatives law and the acts on school staff, directors and school boards (MH-3200) | canton-tuzlanski--education |
 | Tuzlanski kanton: pedagogical standards and norms (MH-3201) | canton-tuzlanski--education |
+| Rulebooks on pupils: assessment, discipline, matura, enrolment, special needs, exams, practical teaching (MH-3202) | canton-tuzlanski--education |
 | Tuzlanski kanton: bylaws on higher and adult education (MH-3203) | canton-tuzlanski--education |
 | Pedagogical standards and bylaws on school staff (MH-3204) | canton-zenicko-dobojski--education |
 | Pupils and recognition of foreign certificates: 19 rulebooks (MH-3205) | canton-zenicko-dobojski--education |

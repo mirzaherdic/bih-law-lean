@@ -1,0 +1,53 @@
+[
+ {
+  "op": "insert_paragraph",
+  "by": "5/20 čl. 1",
+  "article": "čl. 7",
+  "after": 3,
+  "expect": "(3) U jednoj prostoriji",
+  "text": "(4) Iznimno, za vrijeme stanja prirodnih ili drugih nesreća i vanrednog stanja ispiti se mogu održati online putem"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "11/22 čl. 1",
+  "article": "čl. 3",
+  "after": 6,
+  "expect": "(6) Jedan član mora",
+  "text": "(7) Изузетно, уколико се не може ангажовати лице из става (6) овог члана, наставничко вијеће школе ће верификовати наставу."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "11/22 čl. 1",
+  "article": "čl. 3",
+  "after": 7,
+  "expect": "(7) Изузетно",
+  "text": "(8) Накнаду за лице из става (6) овог члана, посебном одлуком утврђује министар образовања и науке Тузланског кантона"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/22 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 7,
+  "expect": "(7) Изузетно",
+  "text": "(7) Изузетно, уколико се не може ангажовати лице из става (6) овог члана, школа ће ангажовати лице сродног профила за одржавање разредног испита, а наставничко вијеће школе ће верификовати закључну оцјену."
+ },
+ {
+  "op": "replace",
+  "by": "15/24 čl. 1",
+  "article": "čl. 7",
+  "paragraph": 4,
+  "old": "vanrednog stanja",
+  "new": "vanrednog stanja, kao i u slučaju hronične bolesti učenika dok su na bolničkom liječenju, a što treba da potvrdi nadležna zdravstvena ustanova,",
+  "added": "kao i u slučaju hronične bolesti učenika dok su na bolničkom liječenju, a što treba da potvrdi nadležna zdravstvena ustanova,",
+  "note": "15/24 quotes 'vanrednog stanja,' with a comma that 5/20 does not print; the comma is added before the words."
+ },
+ {
+  "op": "replace",
+  "by": "8/26 čl. 1",
+  "article": "čl. 4",
+  "paragraph": 1,
+  "old": "c) u kolovoznom ispitnom roku.",
+  "new": "c) u kolovoznom ispitnom roku.\nд) новембарски испитни рок",
+  "note": "The full stop that closed item c) stays; 8/26 does not delete it."
+ }
+]

@@ -174,7 +174,7 @@ Main bylaws (issue/page from the registers; the Ministry posts most at `https://
 
 - **Standards**: preschool, primary, secondary, adult and higher education: **ingested in MH-3201** (section below).
 - **Staff** (all ingested, see the MH-3200 section): employment in schools 17/17 (p. 1453), amended 2022, 2023, 5/24 (p. 834), 2024, 1/25 (p. 119), 17/25 (p. 2170), 11/26; professional exam 15/18 (p. 1463), amended 2020, 2021, 2024; non-teaching staff 16/18 (p. 1595), 2023; breaches of duty in secondary schools 9/14 (p. 375); criteria for directors 2014, amended 15/21 (pp. 2096, 2097), 2022, 9/26; dismissal of directors 2/21 (pp. 483, 485), 9/26; school boards 6/21 (pp. 787, 800), 2021, 2022; assessment of teachers' work, on the Ministry's site.
-- **Pupils**: assessment, primary 16/15 (p. 1783), 2020, 2024; modular 15/13 (p. 1710), 2020, 2024; secondary, on the Ministry's site, amended 5/20 (p. 310), 15/24 (p. 1905); discipline, primary 2023, secondary 4/24 (p. 738); external matura 2/24 (p. 243), 2024; matura 2/24 (p. 250), 2024, 2025; enrolment in secondary schools 6/24 (p. 944), 2024; special needs, primary 7/19 (p. 693), secondary 17/24 (p. 2313); extra and repeat exams 2011, 8/26; practical teaching 4/24 (p. 742); supervision 2012; house rules 16/23 (pp. 2230, 2244); documentation in primary schools, amended to 7/26.
+- **Pupils**: assessment, discipline, matura, enrolment, special needs, exams and practical teaching: **ingested in MH-3202** (section below). Not ingested: supervision 2012; house rules 16/23 (pp. 2230, 2244); documentation in primary schools, amended to 7/26; others listed in that section.
 - **Higher education** and **adult education**: **ingested in MH-3203** (section below). The survey's 7/14 for the licensing of institutions was replaced in 2017.
 
 A year alone means that the register's line was read but its issue number was not legible there.
@@ -240,6 +240,43 @@ Ministry's list names a breaches rulebook in '2/11'; the registers show only 9/1
 **Found, not ingested** (the school bylaws are filed for ingestion; the publishing law and the public-sector decree are parked): the cooperatives bylaw 15/02 (item 247); publishing law 3/02 (item 53); criteria for the assessment of foreign
 qualifications 2011 (item 534, under čl. 6 of the recognition law); criteria for redundancy in schools 5/19 (pp. 454, 457); criteria for assessing directors of primary
 schools 11/16 (p. 1053); yearly instructions on hiring for tutoring (18/21 to 2026); decree on hiring in the cantonal public sector 4/19.
+
+## Rulebooks on pupils: assessment, discipline, matura, enrolment, special needs, exams, practical teaching (MH-3202)
+
+Recipe: `scripts/corpus/tk_pupils.py` (data: `tk_pupils_acts.json`; edit lists `scripts/corpus/amendments/canton-tuzlanski-<slug>.json`), on `tk_school_staff.build`.
+Read on 2027-01-02 from the whole issues on the Assembly's site; URL, date and SHA-256 of each are in the data file and in each `meta.json`.
+
+| Act | Gazette (Službene novine TK; item) | Status |
+|---|---|---|
+| Assessment, primary schools | 16/15 (807), 5/20 (437), 15/24 (1034) | **Ingested**, 2 edits; 20 articles |
+| Assessment, secondary schools | 10/96 (267), 5/20 (439), 15/24 (1035) | **Ingested**, 2 edits; 18 articles |
+| Assessment, modular curricula | 15/13 (559), 5/20 (440), 15/24 (1036) | **Ingested**, 2 edits; 15 articles |
+| Discipline, primary / secondary | 18/23 (1068) / 4/24 (320) | **Ingested** as published; 23 and 22 articles |
+| External matura, primary schools | 2/24 (225), 7/24 (493) | **Ingested**, 1 edit; 33 articles |
+| Matura in gimnazije, technical and art schools | 2/24 (226), 4/24 (322), 9/24 (572), 8/25 (494) | **Ingested**, 2 edits; 48 articles; 9/24 replaces the diploma forms only |
+| Matura and final exam, modular curricula | 6/14 (244) | **Ingested** as published; 52 articles; not in the issue's list, nothing ends it |
+| Enrolment in secondary schools | 6/24 (437), 9/24 (571) | **Ingested**, 4 edits; 14 articles |
+| Special needs, primary / secondary | 7/19 (411) / 17/24 (1103) | **Ingested** as published; 23 and 15 articles |
+| Extra, class and repeat exams | 2/11 (78), 5/20 (438), 11/22 (533), 12/22 (571), 15/24 (1033), 8/26 (613) | **Ingested**, 6 edits; 37 articles |
+| Practical teaching | 4/24 (321), 13/24 (833), 17/24 (1100) | **Ingested**, 91 edits; 34 articles |
+
+**How the versions were found.** The chronological registers 2011 to 2025 and the text of 1/26 to 14/26 were searched for acts naming each act, in both scripts (the issues print
+Bosnian, Croatian and Serbian in turn, so a Latin search alone misses 11/22, 12/22 and 8/26). 15/26 to 20/26 return 404. The amendments that later acts cite agree with the table.
+
+**What each ended**, by its closing article: 16/15 the rulebooks of 10/96, 11/00, 7/06 and 3/10; 15/13 that of 7/05; 18/23 that of 2/17; 4/24 (discipline) that of 6/14 (item 243); 2/24 (external matura) 3/16 and
+7/16; 2/24 (matura) 2/19 and 4/23; 6/24 that of 7/23; 7/19 those of 8/17 and 17/17; 2/11 the exam rulebooks of 10/96 (item 268) and 11/00. The primary standards 12/22 čl. 56 end 7/19 in the part contrary to them.
+
+**Quirks.**
+
+- 10/96 is in a Latin YU font, 16/15 has glyphs without letters, 7/19 draws nj, lj and dž on w, q and x; 9/24 types a Latin 'y' in a Cyrillic word.
+- 16/15 prints a table of schools inside čl. 2 and 2/11 the notices section between čl. 3 and 4; both are cut.
+- 13/24 čl. 23 names no article; its words fit only čl. 25. 15/24 quotes a comma that 5/20 does not print. 8/26 cites 15/24 as '15/25'.
+
+**Found, not ingested** (filed as MH-3712): house rules of primary and secondary schools 16/23 (the discipline rulebooks send violence cases to them); instruction on practical teaching with business entities 13/24 (834) and mentor training programmes
+11/24, 17/24 (1111), 3/25; pupils' competitions 1/23 and 17/24 (1101, 1102); faster progress 17/17 (735, 736); pupil of the generation 2013, 6/25; extended stay 6/25; parents' cooperation 11/25; instruction on inclusive-practice
+centres 17/22 (978); entrance exam in art schools 2012. Numbers from the registers and contents; not read.
+
+Norms: MH-3709 (assessment, exams), MH-3710 (matura, enrolment), MH-3711 (discipline, special needs, practical teaching).
 
 ## Tuzlanski kanton: bylaws on higher and adult education (MH-3203)
 
