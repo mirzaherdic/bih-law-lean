@@ -151,6 +151,11 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   (executive board; …)`, `chamber (court of honour; …)`, `chamber member (član Komore)`. Items in Cyrillic letters and dash items are norms on their paragraph ("(item а) …", "(item 3) …"). Further keys: `hours_per_day_min`,
   `hours_per_week_max`, `period_months_min`. Inspectors' measures 'ovlašćen je i dužan' are obligations.
 
+- The RS laws on transplantation (MH-3367) add `donor (davalac)`, `donor (living; živi davalac)`, `recipient (primalac)`, `Coordination Centre for Transplantation (Koordinacioni centar …)`,
+  `bank of biological material or stem cells (Banka)`, `responsible person of the bank (…)`, `employee of the bank (…)`, `medical commission (Komisija for establishing brain death)` and `health care institution
+  (that transplants or takes organs, tissues or cells)`. 'Može se izvršiti samo uz …' (only with a consent or permission) is a `prohibition` of doing it without; 'može se vršiti u ustanovi koja ispunjava uslove' a `permission`
+  with the conditions. An inspector's measure that is only 'ovlašćen' is a `competence`. Passive provisions get the body that acts, with the condition "the text names no body". Further keys: `collateral_degree_max`, `retention_years`, `hours_per_day`.
+
 - Cantonal rulebooks on sick pay, rehabilitation, waiting lists and control of devices (MH-3392, Kanton Sarajevo; `scripts/corpus/ks_health_rulebooks_norms.txt`) use the MH-3391 addressees. The refund of sick pay goes to the `employer (poslodavac /
   obveznik uplate doprinosa)`; the ministry's control body is `cantonal ministry of health (Commission for control; Komisija)`, a contracted shop `supplier of medical devices (ugovorni isporučilac)`, a veteran with device rights `disabled war veteran (RVI /
   RVI paraplegičar)`. An annex of clinical criteria has one `obligation` of the health care institution per examination and time limit; its conditions are the indications, alternatives that end in ", or". 'Odmah' is `deadline_from`

@@ -327,6 +327,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Pharmacy, health documentation and health chambers (MH-3097) | `notes/rs--health.md` |
 | Law on health documentation and records: norms (MH-3363) | `notes/rs--health.md` |
 | Law on infertility treatment: norms (MH-3366) | `notes/rs--health.md` |
+| Laws on transplantation: norms (MH-3367) | `notes/rs--health.md` |
 | Infectious diseases, infertility treatment, transplantation, transfusion and abortion (MH-3098) | `notes/rs--health.md` |
 | Law on infectious diseases, čl. 1 to 38: norms (MH-3365) | `notes/rs--health.md` |
 | Law on infectious diseases, čl. 39 to 67: norms (MH-3369) | `notes/rs--health.md` |

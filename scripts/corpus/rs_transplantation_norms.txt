@@ -1,0 +1,258 @@
+# Norms of the RS laws on transplantation of organs and of tissues and cells (14/10), written by hand after reading each article of both (MH-3367). Format and codes: rs_transplantation_norms.py.
+== both
+2.1 | o | ANY | carry out transplantation only in the manner and under the conditions this Law prescribes | the text names no body
+3@в/3@г | d | LAW | "donor (davalac)": a living or deceased person who gives {O}, or from whose body they are taken, for implantation in the body of the recipient
+3@г/3@д | d | LAW | "recipient (primalac)": a living person in whom the donor's {O} are implanted
+3@д/3@ђ | d | LAW | "donation (doniranje)": giving {O} without compensation, by a living or deceased person, for implantation in the body of another person for treatment
+3@ђ/3@е | d | LAW | "taking of {O} (uzimanje)": a medical procedure by which they are obtained by removal from the body of a living or deceased person for implantation in the body of another person
+3@е/3@ж | d | LAW | "processing (obrada)": every act carried out in preparing, manipulating, conserving and packing {O} intended for treatment
+3@ж/3@з | d | LAW | "testing (testiranje)": typing of the recipient's {O} and tests determining the compatibility of those of donor and recipient, done before transplantation
+3@з/3@и | d | LAW | "conserving (konzerviranje)": use of chemical agents, changed environmental conditions or other means in processing to prevent or slow the biological or physical decay of {O}
+3@и/3@ј | d | LAW | "isolation or quarantine (izolacija, karantin)": separating {O} physically or otherwise while a decision on accepting or rejecting them is awaited
+3@к/3@љ | d | LAW | "implantation (ugrađivanje)": a medical procedure of transferring {O} taken from one person into the body of another person
+3@л/3@м | d | LAW | "serious adverse event (ozbiljna neželjena pojava)": every unexpected event related to transplantation that may lead to transmission of infectious diseases, death or danger to life and disability, or to prolonged illness or hospitalisation of the recipient
+3@љ/3@н | d | LAW | "serious adverse reaction (ozbiljna neželjena reakcija)": an unexpected response related to transplantation that may lead to an infectious disease, death or danger to the life of the donor or recipient, disability, or prolonged illness or hospitalisation of either
+3@н/3@с | d | LAW | "traceability (sljedivost)": the possibility of identifying the donor and recipient of {O} and locating these at every stage from donation to implantation or discarding, and of locating all relevant data on the products and materials that come into contact with them
+3@њ/3@т | d | LAW | "family member (član porodice)": spouse or extramarital partner, relatives in the direct line in any degree, in the collateral line up to and including the second degree, adoptive parent, adoptee and guardian | | collateral_degree_max=2
+3@о/3@ћ | d | LAW | "promotion of transplantation (promocija)": continuously informing citizens of the possibilities and conditions of donating {O}, so that they decide in life to become donors and tell their family and legal representatives of that wish, and giving health workers the necessary information
+4 | d | LAW | grammatical terms used in one gender include both genders
+5 | o | HI | secure an equal possibility of transplantation for all recipients for whom it is the only way of treatment (principle of availability) | respecting medical justification and medical standards; the text names no body
+6 | o | HI | transplant only if it is the most favourable treatment under the rules of the medical profession, brings no unacceptable risk to the life of donor and recipient, and all medical examinations by which the safety of both and the success of the intervention can be foreseen were done beforehand (principle of medical justification) | the text names no body
+7 | o | HI | carry out the transplantation procedure in accordance with the professional standards of medical science, standardised operating procedures and ethical principles (principle of safety) | the text names no body
+8 | x | ANY | discriminate in any way when carrying out acts under this Law and the regulations based on it
+9 | o | HI | respect the identity, interests and dignity of donor and recipient in the transplantation procedure | the text names no body
+10.1 | p | HI | carry out transplantation | it meets the conditions of premises, staff and equipment for the activity of transplantation
+10.2 | p | HI | take {O} without carrying out implantation | it meets the conditions of premises, staff and equipment for the activity of taking them
+10.3 | c | M | issue the decision (rješenje) on carrying out the activity of transplantation or of taking {O} | on the basis of established conditions of st. 1 and 2; on the proposal of the Coordination Centre
+10.4 | d | LAW | the decision of st. 3 is subject to revision after four years from its issue | the text names no body that revises it | period_years=4
+10.5 | d | LAW | the Minister's decision is final | reference as printed: st. 4, which only provides for the revision of the decision issued under st. 3 | | Рјешење...коначно
+10.5 | p | HI | start an administrative dispute against the Minister's decision | reference as printed: st. 4, which only provides for the revision of the decision issued under st. 3; the text names no claimant | | против истог
+10.6 | o | HI | bear the costs of the procedure establishing that the conditions for the activity of transplantation and of taking {O} are met
+10.7 | c | M | set by decision the amount of the costs of the procedure of st. 6 | | | Висину трошкова...министар
+10.8 | c | M | prescribe by rulebook the conditions of st. 1 and 2
+11.1 | d | LAW | the carrying out of transplantation and of the taking of {O} ends | the health care institution ceases to meet the prescribed conditions for the approved activity
+11.2 | c | M | issue the decision on the ending of the activity of st. 1
+11.3 | d | LAW | the Minister's decision on the ending of the activity is final | | | Рјешење...коначно
+11.3 | p | HI | start an administrative dispute against the Minister's decision on the ending of the activity | the text names no claimant | | против истог
+12.1 | o | HT | monitor serious adverse reactions and serious adverse events in the donor and recipient | | | Здравствена установа...примаоца
+12.1 | o | HT | notify the Coordination Centre of a suspected serious adverse reaction or event at once, without delay | | | да о сумњи
+12.2 | o | HT | keep records of serious adverse reactions and serious adverse events for every donor and recipient of {O}
+12.3 | o | HT | deliver to the Coordination Centre an analysis of the data on serious adverse reactions and events for particular kinds of transplanted {O}, with a proposal of measures to prevent them | reference as printed: records of st. 1 (the records are kept under st. 2) | deadline_date=end of the calendar year
+12.4 | o | HT | secure the traceability of the {O} that are transplanted
+13.1 | c | CC | carry out the expert medical and organisational coordination and the directing of work and activities in transplantation
+13.2 | d | CC | is part of the fourth-level hospital seated in Banja Luka
+14.1 | o | CC | collect, process and exchange data important for transplantation with all health care institutions dealing with transplantation in the region and with the corresponding international organisations
+14.2@+а | c | CC | adopt and organise the transplantation programme in Republika Srpska
+14.2@+б | o | CC | secure the continuous work of its service, 24 hours a day, seven days a week | | hours_per_day=24; days_per_week=7
+14.2@+в | o | CC | keep a database of the recipients of {O}
+14.2@+г | o | CC | keep a database of persons who oppose the donation of {O} after death
+14.2@+д | o | CC | keep the Single Register of Donors of {O} who gave written consent to their being taken in the case of death, for implantation in another person for treatment
+14.2@+ђ/14.2@+е | o | CC | secure that data on the donor are passed on to the teams carrying out the transplantation
+14.2@+ж/14.2@+з | c | CC | propose the health care institutions in which {O} are taken, and the hospital coordinator
+14.2@+з/14.2@+и | o | CC | control the transplantation programme and align it with international standards
+14.2@+и/14.2@+ј | o | CC | promote transplantation
+14.2@+л/14.2@+љ | o | CC | submit to the Minister an annual report on its work, the results of the transplantation programme and the serious adverse reactions and events of transplanted {O}, with a proposal of measures to prevent them | through the fourth-level hospital seated in Banja Luka | count_per_year=1
+14.3@+а | c | M | prescribe by rulebook the manner and procedure of the work of the hospital transplantation coordinator
+14.3@+в/14.3@+б | c | M | prescribe by rulebook the manner and procedure of keeping the Single Register of Donors
+16 | d | LAW | the procedure of donating {O} is voluntary
+17.1 | o | CC | draw up a Waiting List for recipients in Republika Srpska, to secure the availability of {O} and the fairness of the transplantation procedure | the paragraph is passive, the body is that of st. 2
+17.2 | o | CC | draw up and keep the Waiting List by the kind of {O} needed
+17.3 | c | M | prescribe by rulebook the manner and procedure of drawing up and keeping the Waiting List
+18.1 | x | ANY | pay any compensation or obtain any other benefit for {O} that were taken
+18.2 | d | LAW | the ban of st. 1 does not cover compensation and payment for medical and technical services related to transplantation, nor compensation for travel costs related to the donation
+20 | x | ANY | advertise a need for {O} or an offer of them
+21 | x | ANY | trade in {O}
+22.1 | d | LAW | data on the donor and recipient of {O} are protected and are an official and professional secret
+22.2 | x | ANY | disclose data on the donor to the recipient | | | Подаци о даваоцу...примаоцу
+22.2 | x | ANY | disclose data on the recipient to the family members of the deceased donor | | | подаци о примаоцу
+22.3 | o | CC | replace certain personal data by an identification code, which the donor or recipient gets on registration and entry in the single database kept in the Coordination Centre | to protect personal data and prevent unauthorised use; the text names no body that replaces the data
+22.4 | o | authority | protect the personal data of donor and recipient in accordance with the regulation on personal data protection | the text names no body | | | Zakon o zaštiti ličnih podataka
+23 | o | HT | keep the data on donor and recipient and all medical and other documentation on transplantation and mediation in it for 30 years | the institution that took or implanted the {O} | retention_years=30 | Подаци...уградила
+23 | o | HT | destroy the documentation within one year of the expiry of the 30 years | | deadline_years=1; deadline_from=expiry of the 30-year retention period | уништава
+24.1 | o | HW | carry out all tests and procedures needed for the success of the transplantation | involved in the transplantation procedure
+24.2 | c | M | prescribe by rulebook the criteria for testing the donor for diseases that can be transmitted by transplantation
+25.2 | o | HI | obtain a consent that expresses free will formed after a full explanation of the nature and purpose of the treatment, the probability of its success, its consequences and risk, and the other possibilities of treatment | the text names no body
+27 | d | LAW | {O} are taken from a living donor if there are no suitable {O} from a deceased donor and a doctor of medicine's finding indicates that the treatment will improve the recipient's health | both conditions together
+28.1 | o | HI | obtain the living donor's consent in writing, as an expression of free will | {O} are taken from a living donor; the text names no body
+28.2 | d | LAW | the living donor's consent relates to the planned medical intervention, that is to the taking of particular {O}
+28.3 | p | LD | make the transplantation conditional on a precisely named recipient
+28.4 | o | HI | keep the written consent of st. 1 as a medical document in accordance with the law
+28.5 | o | HI | deliver a copy of the written consent to the Coordination Centre
+30.1 | p | LD | be a relative of the recipient in the direct line in any degree, or a collateral relative up to and including the second degree | | collateral_degree_max=2
+30.2 | p | LD | be the spouse or extramarital partner, adoptive parent, adoptee or guardian | exception to st. 1
+31.2 | o | EC | give its approval on the basis of an inspection of the medical documentation of the living donor and the recipient and after the written consents of the living donor and of the recipient were obtained | the consents were given in accordance with this Law
+32.1 | o | DOC | carry out appropriate medical examinations to assess the risk to the living donor's health, and take measures to reduce it, before taking {O} | the doctor takes the {O}
+32.2 | x | DOC | take {O} where the consequences for the living donor's health are disproportionate to the expected improvement of the recipient's health | the text names no body
+33.1 | o | DOC | instruct the living donor on the aim of and need for the taking and on the possible consequences and risk of the transplantation | the doctor takes the {O}
+33.2 | x | DOC | give a suggestive instruction or in any way influence by it the donor's decision to consent to the taking
+33.3 | p | LD | obtain an expert opinion from a health worker with the necessary experience in transplantation who takes no part in the taking or implantation of {O}
+34.1 | p | LD | withdraw the written consent of čl. 28 at any time until the taking of {O} begins
+35 | p | HI | take {O} from a deceased donor | brain death was established on the basis of medical criteria, in the manner and by the procedure of this Law
+36.1 | o | HOSP | establish brain death in a person in deep coma who has no spontaneous breathing | there is a clearly proven cause that can explain this condition
+36.2 | o | HOSP | report a suspicion of brain death to the Coordination Centre at once
+37.1 | c | COM | establish brain death under čl. 36 st. 1 | composed of at least three doctors of medicine | count_min=3 | Мождану смрт...доктора медицине
+37.1 | c | HEAD | appoint the Commission that establishes brain death | | | кој
+37.2 | o | COM | draw up a record of the established brain death, signed by all members, which is a medical document and is kept in accordance with the law
+37.4 | c | M | prescribe by rulebook the manner of and medical criteria for establishing brain death
+38.1 | o | HI | obtain the approval of an adult family member before taking {O} from a deceased person who gave no written consent in life but did not expressly oppose it | the text names no body
+38.2 | o | HI | inform the adult family member of the intended taking of {O} and take that member's written consent | the text names no body
+38.3 | x | HI | start the procedure of taking {O} without the written consent of the adult family member | in the case of st. 1; the text names no body
+39.1 | p | HI | take {O} from a deceased person for transplantation for treatment | a given and recorded written consent of the donor in life; and with the approval of the family
+39.2 | o | DON | give the written consent of st. 1 before the authorised person of the Coordination Centre or before the authorised person in a third-level health care institution | the text joins the two by 'i' (and) | | Писани пристанак...трећег нивоа
+39.2 | c | HEADBL | appoint the authorised person of the Coordination Centre before whom consent is given | | | пред овлаштеним лицем Координационог центра...у Бањој Луци
+39.2 | c | HEAD | appoint the authorised person in the third-level health care institution before whom consent is given | | | пред овлаштеним лицем у здравственој
+40 | p | ANY | give a written statement of not donating {O} to the chosen doctor of primary health care | adult and capable of reasoning | | Писану изјаву...здравствене заштите
+40 | o | GP | record the statement of not donating in the medical file and deliver it to the Coordination Centre at once | the text names no body, the statement is given to the chosen doctor | | која се обавезно
+41 | x | HI | take {O} from a deceased minor or a deceased adult deprived of legal capacity without the written consent of both parents or of the legal representative or guardian | the text names no body
+42/43 | x | HI | take {O}, for transplantation to another person for treatment, without the written consent of a family member from a deceased person who is not a citizen of BiH and RS, or has no permanent residence in RS | the deceased gave no written consent under this Law; the text names no body
+43@+а/44@+а | o | HW | have at disposal the proof of the deceased person's written consent, or the donor card, before starting to take {O} | authorised health worker; items а) to г) are joined by 'i' (and)
+43@+б/44@+б | o | HW | check in a talk with a family member that the deceased person did not change the consent to donation in life, before starting to take {O} | authorised health worker; items а) to г) are joined by 'i' (and)
+43@+в/44@+в | o | HW | have obtained the written consent of a family member before starting to take {O} | authorised health worker; items а) to г) are joined by 'i' (and)
+43@+г/44@+г | o | HW | obtain the data on the deceased person's entry in the Single Register of Donors before starting to take {O} | authorised health worker; items а) to г) are joined by 'i' (and)
+44/45 | x | HI | take {O} without the permission of the preliminary proceedings judge | a forensic autopsy follows from the circumstances of the death; the text names no body
+45/46 | o | ANY | treat the body of the deceased donor with respect and take all necessary measures to restore the outward appearance of the deceased | takes part in the taking of {O}
+46/47 | p | HI | offer the {O} of a deceased donor to an international transplantation organisation of which RS and BiH are a member, or to a health care institution with which an exchange agreement was concluded, for treatment | authorised under čl. 10; it established that by blood group and tissue compatibility there is no patient in RS in whom they can be implanted; on the principle of reciprocity
+47.1/62.1 | c | MIN; INS | supervise the carrying out of this Law
+47.2@+а/62.2@+а | c | INS | prohibit the activity of transplantation | the activity is carried out without the conditions for it being met; the irregularities were not removed within the period left
+47.2@+б/62.2@+б | c | INS | prohibit the activity of transplantation | the activity is carried out without the conditions for it being met; the lives and health of people are thereby endangered, or the protection of the public interest is in question
+48/63 | x | ANY | transplant or take {O} contrary to this Law (punished under the Criminal Code) | | | | Krivični zakon Republike Srpske (Službeni glasnik Republike Srpske 49/03, 108/04, 37/06 i 70/06)
+49.2/64.2 | x | RP | the offences of st. 1 (fine for the responsible person) | | FR
+53/68 | o | authority | apply the taken-over SFRY rulebooks on the conditions for the work of health organisations that take, transplant, process, type and keep parts of the human body, and on the medical criteria and procedure for establishing the death of persons whose body parts may be taken (both Službeni list SFRJ 64/91) | until the bylaws under this Law are adopted; the text names no body | | | Pravilnik o uslovima za rad zdravstvenih organizacija koje obavljaju poslove uzimanja, presađivanja, obrade – tipizacije i čuvanja dijelova ljudskog tijela (Službeni list SFRJ 64/91); Pravilnik o bližim medicinskim kriterijumima i načinu i postupku utvrđivanja smrti lica čiji se dijelovi tijela mogu uzimati radi presađivanja (Službeni list SFRJ 64/91)
+54/69 | d | LAW | the taken-over Law on the conditions for taking and transplanting parts of the human body ceases to be in force | on the day this Law enters into force | | | Zakon o uslovima za uzimanje i presađivanje dijelova ljudskog tijela (Službeni list SFRJ 63/90 i 22/91)
+55/70 | d | LAW | enters into force on the eighth day after publication in Službeni glasnik Republike Srpske | | days_after_publication=8
+52@+б/67@+б | o | M | adopt a rulebook on the manner and procedure of the work of the transplantation coordinator | | D1
+52@+г/67@+в | o | M | adopt a rulebook on the manner and procedure of keeping the Single Register of Donors | | D1
+52@+д/67@+г | o | M | adopt a rulebook on the manner and procedure of drawing up and keeping the Waiting List | | D1
+52@+ђ/67@+д | o | M | adopt a rulebook on the criteria for testing the donor for diseases that can be transmitted by transplantation | | D1
+52@+e/67@+e | o | M | adopt a rulebook on the manner of and medical criteria for establishing brain death | | D1
+49.1@+а/64.1@+a | x | HI | not establishing the brain death of the person from whom {O} were taken (offence; fine) | | FI
+49.1@+б/64.1@+б | x | HI | not establishing brain death in a person in deep coma without spontaneous breathing where there is a clearly proven cause that can explain this condition (offence; fine) | | FI
+50@+а/65@+а | x | DOC | putting a recipient on the Waiting List contrary to the order of urgency by clinical indications and to this Law (offence; fine) | | FD
+50@+б/65@+б | x | DOC | transplanting without the consent of the recipient, or of the recipient's parent or guardian where the recipient is a minor or deprived of legal capacity (offence; fine) | | FD
+50@+г/65@+г | x | DOC | not giving the donor a full explanation of the aim of and need for the taking of {O} and of the possible consequences and risk of the transplantation (offence; fine) | | FD
+51.1/66.1 | x | MEDIA | publishing an offer of or need for {O} (offence; fine) | | FM
+51.2/66.2 | x | RPM | publishing an offer of or need for {O} (fine for the responsible person) | | FR
+== organs
+1 | d | LAW | governs the transplantation of human organs or parts of organs, its principles, the organisation of the expert medical work, the procedure, the taking of organs from a living and from a deceased donor, and other matters important for transplantation
+2.2 | d | LAW | does not apply to human organs taken for research, human tissues and cells, blood and blood components, and organs, tissues and cells of animal origin
+3@а | d | LAW | "transplantation (transplantacija)": a medical procedure of taking a human organ or part of one from a living or deceased person and implanting it in another person, with all procedures of donation, taking, processing, testing, conserving, quarantine, distribution, implantation and monitoring of serious adverse events and reactions
+3@б | d | LAW | "human organ or part of an organ (ljudski organ)": a vital part of the human body composed of various tissues, with its own structure, vascularisation and ability to develop physiological functions with a significant level of autonomy
+3@ј | d | LAW | "distribution (distribucija)": transport and delivery of human organs from the place where they were taken to the place where they are implanted
+3@м | d | LAW | "standard operating procedures (standardni operativni postupci)": are carried out in accordance with written instructions that describe the steps of a process, with the materials and methods used and the expected final outcome
+10.7 | d | LAW | the costs of the procedure are revenue of the budget of Republika Srpska | | | који чине
+14.2@+е | o | CC | draw up and keep the single Waiting List for implantation by order of urgency according to clinical indications, transparently, and deliver it in time to the health care institution dealing with transplantation
+14.2@+ј | o | CC | inform the public and the medical profession of the donation of human organs and the results of the transplantation programme
+14.2@+к | o | CC | coordinate and organise the distribution of human organs to the health care institutions that transplant
+14.3@+б | c | M | prescribe by rulebook the manner and procedure of distributing human organs intended for transplantation
+15 | c | CC | propose to the Ministry that RS join an international transplantation organisation and conclude agreements with foreign legal persons and organisations on the exchange of human organs taken for treatment | through the fourth-level hospital seated in Banja Luka
+18.3 | p | DON | receive free treatment related to the donation of human organs, and treatment of any consequences caused by it
+19 | d | LAW | the funds for health care related to the transplantation procedure and for monitoring health before and after it are secured under the regulation on compulsory and voluntary health insurance | | | | Zakon o obaveznom zdravstvenom osiguranju
+25.1 | x | HI | transplant without the written consent of the recipient, or of both parents or the guardian if the recipient is a minor or deprived of legal capacity | the text names no body
+26 | o | HI | secure for the recipient and the living donor appropriate medical monitoring of their health after the transplantation, in accordance with the standards of the medical profession and this Law | the text names no body
+29 | d | LAW | a living donor of human organs must be older than 18 years and have legal capacity | | age_years_above=18
+31.1 | o | HI | have the approval of the ethics committee founded in the health care institution where the organs are taken, before taking them from a living donor | the committee is founded in accordance with the law; the text names no body
+34.2 | o | LD | withdraw the consent in writing and deliver the withdrawal to the Coordination Centre | the text names no one who delivers it
+37.3 | x | DOC | take part in the work of the Commission that establishes brain death | takes part in the taking and implantation of organs of the deceased person, or is responsible for the care of possible recipients of human organs
+39.3 | o | CC; HI | issue the potential donor a donor card in which the consent is recorded | on the basis of a given and recorded written consent; the institution is that of st. 2; the text joins the two by 'i' (and)
+49.1@+в | x | HI | refusing to record a person's express opposition to the donation of human organs, not informing the Coordination Centre of the statement, or not keeping it or not recording it in the documentation as prescribed (offence; fine) | | FI
+50@+в | x | DOC | transplanting where there is no doctor of medicine's finding that the treatment will improve the recipient's health (offence; fine) | | FD
+52@+а | o | M | adopt a rulebook on the conditions of premises, staff and equipment and the verification procedure for a health care institution that carries out transplantation for treatment | | D1
+52@+в | o | M | adopt a rulebook on the manner and procedure of distributing human organs intended for implantation | | D1
+== tissues
+1 | d | LAW | governs the transplantation of human tissues and cells, its principles, the organisation of the expert medical work, the procedure, the taking of tissues and cells from a living and from a deceased donor, the founding and organisation of the Bank of Biological Material and the Bank of Stem Cells (together: the Bank), and other matters important for transplantation
+2.2 | d | LAW | does not apply to industrial products obtained from human tissues and cells and intended for human use, autologous transplants in the same surgical procedure, human tissues and cells taken for scientific research, reproductive cells, human organs and parts of them, and blood and blood components
+3@а | d | LAW | "transplantation (transplantacija)": a medical procedure of taking human tissues and cells from a living or deceased person and implanting them in another person, with all procedures of donation, taking, processing, testing, conserving, isolation, storage, distribution, implantation and monitoring of serious adverse events and reactions
+3@б | d | LAW | "cells (ćelije)": individual human cells or groups of human cells not bound by connective tissue
+3@в | d | LAW | "tissue (tkivo)": a component of the human body made up of cells
+3@к | d | LAW | "storage (skladištenje)": keeping human tissues and cells in appropriate controlled conditions until distribution
+3@л | d | LAW | "distribution (distribucija)": transport and delivery of human tissues and cells from the place where they were taken to the place where they are implanted, directly or indirectly through the Bank
+3@њ | d | LAW | "Bank (Banka)": a kind of health care institution in which human tissues and cells are processed, tested, conserved, isolated or quarantined, stored or kept and distributed
+3@о | d | LAW | "quality system (sistem kvaliteta)": establishing responsibilities, procedures, processes and means of managing quality, with all activities that contribute to quality
+3@п | d | LAW | "standard operating procedures (standardni operativni postupci)": written instructions that describe the steps of a process, with the materials and methods used and the expected final outcome
+3@р | d | LAW | "validation (validacija)": drawing up documented evidence that gives a high degree of certainty that a process, standard operating procedures, equipment or environment consistently gives a product meeting specifications and quality characteristics set in advance, a process being validated to assess how effectively the system serves the planned purpose
+10.6 | d | LAW | the costs of the procedure are revenue of the budget of Republika Srpska | | | исти представљају
+14.2@+ђ | o | CC | keep the Single Register of Banks, in which the activity and the responsible person are entered
+14.2@+ж | o | CC | prepare the single Waiting List for transplantation by order of urgency according to clinical indications and deliver it in time to the health care institutions that take or implant
+14.2@+к | o | CC | inform the public and the medical profession of the donation of human tissues and cells and stem cells and the results of the transplantation programme
+14.2@+л | o | CC | coordinate and organise the distribution of human tissues and cells to the health care institutions that transplant and to the Banks | through the fourth-level hospital seated in Banja Luka
+15 | c | CC | propose to the Minister that RS join international transplantation organisations and conclude agreements with foreign legal persons and organisations on the exchange of human tissues and cells taken | through the fourth-level hospital seated in Banja Luka
+18.3 | p | DON | receive free health care related to giving human tissues and cells, and treatment of any consequences caused by it
+19 | d | LAW | the funds for health care related to the transplantation procedure for treatment and for monitoring health before and after it are secured under the regulations on health insurance | | | | Zakon o obaveznom zdravstvenom osiguranju
+25.1 | x | HI | implant human tissues and cells without the written consent of the recipient, or of both parents or the guardian if the recipient is a minor or deprived of legal capacity | the text names no body
+26 | o | HI | secure for the recipient and the living donor of human tissues and cells appropriate medical monitoring of their health after the transplantation, in accordance with the standards of the medical profession | the text names no body
+29.1 | x | HI | take human tissues and cells from a living minor or a living adult deprived of legal capacity | the text names no body; except under st. 2
+29.2 | p | HI | take stem cells from the umbilical cord of a newborn and store them, for personal, related and unrelated transplantation | with the written approval of the parents; exception to st. 1; the text names no body
+29.3 | c | M | prescribe by rulebook the manner and procedure of taking blood from the umbilical cord of a newborn to extract stem cells, and the conditions of storing, keeping and distributing stem cells
+31.1 | o | HI | have the approval of the ethics committee founded in the health care institution where the transplantation is carried out, before taking human tissues and cells from a living donor | the committee is founded in accordance with the law; the text names no body
+34.2 | o | LD | withdraw the consent in writing, a copy of the withdrawal being delivered to the Coordination Centre | the text names no one who delivers it
+37.3 | x | DOC | take part in the work of the commission that establishes brain death | takes part in the procedure of transplantation from the deceased person, or is responsible for the care of a possible recipient
+39.3 | o | CC; HI | issue the potential donor a donor card in which the consent is recorded | on the basis of a given and recorded written consent; the institution is that of st. 2; the text joins the two by 'ili' (or)
+42.1 | p | HI | take human tissues and cells from a dead foetus | the mother gave written consent; and there is the approval of the ethics committee; the text names no body
+42.2 | x | GYN | take part in implanting the human tissues and cells obtained by the termination of a pregnancy, or be in any way connected with and interested in the transplantation | carried out that termination of the pregnancy
+48 | c | BANK | process, test, conserve or isolate, store or keep and distribute human tissues and cells
+49 | d | LAW | the Bank is founded, organised and ceases to work in accordance with the law on health care and this Law | | | | Zakon o zdravstvenoj zaštiti
+50.1 | o | BANK | keep records of all its work with data on the kinds and quantities of human tissues and cells processed, tested, conserved, isolated, stored, distributed or otherwise disposed of, and on the origin and destination of those intended for human use
+50.2 | o | BANK | deliver to the Coordination Centre a report on the work of st. 1 at least once a year | | count_per_year_min=1
+50.3 | c | M | prescribe by rulebook the procedure and manner of keeping the records
+51.1 | o | BANK | introduce and update a quality system based on the principles of good practice
+51.2@+а | o | BANK | secure, as part of the minimum documentation of the quality system, standard operating procedures
+51.2@+б | o | BANK | secure, as part of the minimum documentation of the quality system, guidelines
+51.2@+в | o | BANK | secure, as part of the minimum documentation of the quality system, a training manual and a reference manual
+51.2@+г | o | BANK | secure, as part of the minimum documentation of the quality system, a reporting form
+51.2@+д | o | BANK | secure, as part of the minimum documentation of the quality system, records on the donor
+51.2@+ђ | o | BANK | secure, as part of the minimum documentation of the quality system, the data on the final destination of human tissues and cells
+51.2@+е | o | BANK | secure, as part of the minimum documentation of the quality system, other data for securing and managing it
+51.3 | o | BANK | keep data for the period this Law prescribes, to secure the quality system and traceability | the paragraph names no article (čl. 23 sets 30 years for the institution that took or implanted)
+52.1 | o | BANK | identify human tissues and cells by a special mark with information on their taking and registration in the Bank and data on their processing, testing, conserving, isolation, storage and distribution | the text names no body
+52.2 | o | BANK | assign a single identification code to donated human tissues and cells, for the correct identification of the donor and traceability, so as to deliver information on their most important features and properties
+52.3@+а | o | BANK | have in the single identification code at least the identification of the donation, with a single identification number and the identification of the Bank | the code must be aligned with the coding system of the countries of the European Union for human tissues and cells
+52.3@+б | o | BANK | have in the single identification code at least the identification of the product, with the product code (basic nomenclature), the number of the sub-lot (if applicable) and the expiry date | the code must be aligned with the coding system of the countries of the European Union for human tissues and cells
+53.1 | c | BANK | appoint the responsible person | who meets the conditions of items а) and б) | | Банка именује одговорно лице
+53.1@+а | o | BRP | have completed the faculty of medicine with an appropriate specialisation, or another faculty giving knowledge of medicine or biology with appropriate specialisations for human tissues and cells
+53.1@+б | o | BRP | have at least two years of experience in work with human tissues and cells | | work_experience_years_min=2
+53.2@+а | o | BRP | secure that human tissues and cells intended for transplantation are processed, tested, conserved, isolated, stored or kept and distributed in accordance with this Law
+53.2@+б | o | BRP | collect, analyse and deliver to the Coordination Centre information on serious adverse reactions and serious adverse events
+53.2@+в | o | BRP | carry out the work of assessing and selecting donors in accordance with this Law
+53.2@+г | o | BRP | control and train the Bank's employees in processing, testing, conserving, isolating, storing or keeping and distributing human tissues and cells
+53.2@+д | o | BRP | secure that the agreements between the Bank and third persons are carried out in accordance with this Law
+53.2@+ђ | o | BRP | carry out other work in accordance with this Law
+54 | o | BST | have appropriate education with additional training in transplantation | works on processing, testing, conserving, isolating, storing or keeping and distributing human tissues and cells
+55.1 | o | BANK | carry out laboratory testing of donated human tissues and cells and stem cells
+55.2 | o | BANK | confirm and record that the packaging of the donated tissues and cells and stem cells is in accordance with the procedure of donation to the Bank
+55.3 | o | BANK | reject all human tissues and cells that do not meet the requirements of st. 1
+55.4 | o | BANK | keep documentation on the acceptance or rejection of human tissues and cells
+55.5 | o | BANK | keep human tissues and cells in isolation until all conditions for their implantation are met
+56.1 | o | BANK | have standard operating procedures for every process of processing human tissues and cells, securing their quality and safety
+56.2 | o | BANK | secure that all procedures of processing human tissues and cells are carried out in controlled conditions
+56.3 | o | BANK | have standard operating procedures securing the quality and safety of human tissues and cells for every change of the processing of st. 1
+56.4 | d | LAW | the standard operating procedures of st. 1 and 2 relate to the processing of human tissues and cells, the validation and control of equipment, premises and work process, and the handling of discarded tissues and cells, to prevent contamination of other tissues and cells, processing equipment or employees
+56.5 | c | M | prescribe by rulebook the manner, procedure and conditions of processing human tissues and cells
+57.1 | o | BANK | secure that all procedures of storing or keeping human tissues and cells are documented and carried out in accordance with the standard operating procedures
+57.2 | o | BANK | secure that all procedures of storing or keeping are carried out in controlled conditions
+57.3 | o | BANK | apply all procedures of controlling packaging and storage premises, to prevent what can harm the functioning, integrity and quality of human tissues and cells
+57.4 | x | BANK | distribute processed human tissues and cells until the conditions prescribed by this Law are met | the text names no body
+57.5 | o | BANK | move the stored human tissues and cells to another Bank | the Bank ceases to work, for any reason
+57.6 | c | M | prescribe by rulebook the manner, procedure and conditions of storing human tissues and cells
+58.1 | o | BANK | secure that the procedure of donating human tissues and cells and their reception in the Bank are marked in an appropriate way and that there is appropriate documentation of it
+58.2 | o | BANK | secure appropriate packaging for human tissues and cells
+58.3 | c | M | prescribe by rulebook the conditions, manner and procedure of marking, documenting and packaging human tissues and cells
+59.1 | o | BANK | secure the quality and safety of human tissues and cells during distribution
+59.2 | c | M | prescribe by rulebook the conditions, manner and procedure of distributing human tissues and cells
+60.1@+а | o | BANK | conclude a written agreement with a third person where the Bank entrusts it with a phase of processing human tissues and cells | for all work that affects their quality and safety, done in cooperation with third persons
+60.1@+б | o | BANK | conclude a written agreement with a third person that delivers products or services affecting the quality and safety of human tissues and cells, including their distribution | for all work that affects their quality and safety, done in cooperation with third persons
+60.1@+в | o | BANK | conclude a written agreement where the Bank provides services to another Bank | for all work that affects the quality and safety of human tissues and cells, done in cooperation with third persons
+60.1@+г | o | BANK | conclude a written agreement with a third person where the Bank distributes human tissues and cells which that person processed | for all work that affects their quality and safety, done in cooperation with third persons
+60.2 | o | BANK | assess and choose the third person with whom it concludes the agreement by its ability to meet the conditions prescribed by this Law
+60.3 | o | BANK | keep a list of all agreements of st. 1
+60.4 | o | BANK | set in the agreement the obligations of the third person and the detailed standard operating procedures | the text names no body
+60.5 | o | BANK | deliver to the Minister a copy of the agreement with the third person
+61 | o | BANK; authorised distributor (ovlašteni distributer) | meet the conditions prescribed by this Law when importing and exporting human tissues and cells
+64.1@+в | x | HI | refusing to record a person's opposition (printed 'isključivo', exclusive) to the donation of human tissues and cells, not informing the Coordination Centre of the statement, or not keeping it or not recording it in the documentation as prescribed (offence; fine) | | FI
+65@+в | x | DOC | referring to transplantation or transplanting where there is no doctor of medicine's finding that the treatment will improve the recipient's health (offence; fine) | | FD
+67@+а | o | M | adopt a rulebook on the conditions of premises, staff and equipment and the verification procedure for a health care institution that carries out transplantation or the taking of human tissues and cells for treatment | | D1
+67@+ђ | o | M | adopt a rulebook on the manner and procedure of taking blood from the umbilical cord of a newborn to extract stem cells, and the conditions of storing, keeping and distributing stem cells | | D1
+67@+ж | o | M | adopt a rulebook on the manner and procedure of keeping the Bank's records | | D1
+67@+з | o | M | adopt a rulebook on the manner, procedure and conditions of processing human tissues and cells | | D1
+67@+и | o | M | adopt a rulebook on the manner, procedure and conditions of storing human tissues and cells | | D1
+67@+ј | o | M | adopt a rulebook on the manner, procedure and conditions of marking, documenting and packaging human tissues and cells | | D1
+67@+к | o | M | adopt a rulebook on the manner, procedure and conditions of distributing human tissues and cells | | D1

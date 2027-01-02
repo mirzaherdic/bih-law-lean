@@ -79,6 +79,28 @@ Act: `rs/zakon-o-lijecenju-neplodnosti-postupcima-biomedicinski-potpomognute-opl
   - Compare the fines of čl. 73 and 74 and the measure of čl. 73 st. 3 with the limits of the RS misdemeanour law, čl. 15 st. 9 to 11 with the health care law 57/22, and čl. 24, 59 with the documentation law 57/22.
 - **Wrong references as printed** are in `meta.json` (čl. 42 st. 3, 51 st. 2, 53 st. 1, 73 st. 3).
 
+## Laws on transplantation: norms (MH-3367)
+
+Acts: `rs/zakon-o-transplantaciji-ljudskih-organa` and `rs/zakon-o-transplantaciji-ljudskih-tkiva-i-celija` (both 14/10)
+
+- **All articles of both extracted**, 157 and 229 norms.
+- **Norms of the two transplantation laws** are written by `scripts/corpus/rs_transplantation_norms.py`: edit its `.txt` (shared lines under `== both`), not `norms.jsonl`.
+- **Transplantation: references as printed.** In both laws čl. 10 st. 5 calls final the decision 'of st. 4', which is issued under st. 3, and čl. 12 st. 3 cites the records 'of st. 1', kept under st. 2.
+- **Transplantation: leads seen while reading in MH-3367, not findings; not searched** (the search is MH-3371). Article numbers of the organs law, the tissues law's after the slash.
+  - Čl. 43/44 lets the taking from a deceased person start if the health worker has the deceased's written consent or donor card, and the family's consent, and the register entry (items joined by 'i'). Čl. 38 and čl. 42/43 govern
+    deceased persons who gave no written consent, with the family's consent alone: under čl. 43/44 such a taking could never start.
+  - Čl. 39 st. 1 asks for the family's approval even where the donor consented in life, while a family member's refusal is not regulated. Čl. 39 st. 2 has the consent given before the Centre's authorised person 'and' the one in a third-level institution.
+  - Čl. 41 asks for the consent of both parents 'or' the legal representative for a deceased minor; čl. 38 st. 1 speaks of any adult family member.
+  - Organs čl. 39 st. 3 has the Centre 'and' the institution issue the donor card, tissues čl. 39 st. 3 the Centre 'or' the institution.
+  - Čl. 31 st. 1: the ethics committee is that of the institution where the organs are taken, in the tissues law that where the transplantation is carried out. Čl. 10 st. 2 allows taking in an institution that does not implant.
+  - Tissues čl. 29 st. 2 allows stem cells from cord blood for unrelated transplantation; čl. 30 names only relatives and family as living donors, with no exception for it.
+  - Tissues čl. 51 st. 3 has the Bank keep data for the period 'this Law prescribes'; čl. 23 sets 30 years only for the institution that took or implanted. The retention period can be compared with the law on health documentation.
+  - Tissues čl. 35 takes tissues from a deceased donor only after brain death is established, with no rule for death by cardiac arrest; čl. 42 allows taking from a dead foetus.
+  - Čl. 47/62 st. 2 items а) and б) give the same ban with and without a period left to remedy.
+  - No misdemeanour for payment (čl. 18), trade (čl. 21), breach of secrecy (čl. 22) or a breach of the Bank's duties (tissues čl. 48 to 61). Čl. 48/63 refers to the Criminal Code of 2003: compare the code in force.
+  - Čl. 49/64 st. 1 item в) fines the institution for what čl. 40 has the chosen doctor do. Compare the fines with the limits of the misdemeanour law.
+  - Čl. 52/67 sets a year for the rulebooks; čl. 53/68 keeps the SFRY rulebooks 64/91 until then. Which rulebooks exist: MH-3383.
+
 ## Infectious diseases, infertility treatment, transplantation, transfusion and abortion (MH-3098)
 
 Acts: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20, 63/22), `rs/zakon-o-lijecenju-neplodnosti-postupcima-biomedicinski-potpomognute-oplodnje` (68/20), `rs/zakon-o-transplantaciji-ljudskih-organa` and `rs/zakon-o-transplantaciji-ljudskih-tkiva-i-celija` (14/10), `rs/zakon-o-transfuzijskoj-djelatnosti` (44/15), `rs/zakon-o-uslovima-i-postupku-za-prekid-trudnoce` (34/08). Ingested; the sections "… norms" of this file name the acts whose norms are extracted.

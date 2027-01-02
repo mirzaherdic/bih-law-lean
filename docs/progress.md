@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3367 · Extract norms: RS laws on transplantation of human organs (157 norms) and of human tissues and cells (229), both 14/10, every paragraph and list item linked; leads for the search MH-3371 in corpus/notes/rs--health.md.
 - 2027-01-02 · MH-3453 · Norms of the state law on deposit insurance (330), the Agency's statute (102) and its four decisions on coverage, premium and membership fee (16) extracted, every paragraph and item linked; notes name eight places to compare in the candidate search MH-3454
 - 2027-01-02 · MH-3420 · Extracted the norms of five FBiH Banking Agency decisions (340 norms, 76 articles, full coverage): recovery plans, external audit, disclosure, and the temporary decisions on exposures and on interest rates (the last not applied since 1. 7. 2026, said on each norm); search: MH-3422
 - 2027-01-02 · MH-3306 · Kanton 10 law on employment mediation, child and maternity allowance bylaws and the health insurance instruction searched: 24 candidates (BIH-4427 to 4450), schedule k10-zpu-29; certify: MH-3761 to MH-3766
