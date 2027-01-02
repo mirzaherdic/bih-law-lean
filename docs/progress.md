@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3977 · Cross-checked BIH-4548 to 4551 (Kanton Sarajevo, enrolment in secondary schools): BIH-4549 and BIH-4551 certified; BIH-4548 and BIH-4550 proved twice, stay candidates on open readings
 - 2027-01-02 · MH-3976 · Cross-check: BIH-4553 (birth-register extract for recognition of a foreign school certificate, Kanton Sarajevo) and BIH-4554 (exams for exchange pupils) certified; BIH-4555 (school hiring without a competition) proved twice, stays a candidate: whether a cantonal law is a 'drugi zakon' of FBiH Zakon o radu čl. 1 is open.
 - 2027-01-02 · MH-3974 · Cross-check: BIH-4479 (papers on recorded facts with family benefit requests, Zapadnohercegovački kanton) certified; BIH-4477 and BIH-4480 proved twice, stay candidates because no clause decides their readings
 - 2027-01-02 · MH-3965 · Cross-check of the West Herzegovina rules on civilian victims of war against FBiH 60/23: BIH-4452, 4453 and 4454 certified; BIH-4451 and 4464 proved twice, stay candidates

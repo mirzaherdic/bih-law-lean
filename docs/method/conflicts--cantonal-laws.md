@@ -77,6 +77,10 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **'Ne utječe na … ostala prava' (war honours law čl. 11 st. 2) against an income test** (MH-3953, BIH-4406, proved twice): whether the supplement may be counted is open. Prove both; the finding stays a `candidate`. The same words stand in
   BIH-2819, 2979, 4296, 4302, 4346, 4405 and 4485: give them one answer, unless a text of their own decides.
 
+- **A decision on enrolment against the school law of Kanton Sarajevo** (27/24 čl. 66, 68; MH-3977): 'uz saglasnost Vlade' is not met by a Government decision that leaves the change to the founder (BIH-4549, certified), and where one
+  condition of 'istim uvjetima' is open, look for a second difference that stands on every reading (BIH-4551, certified). Left candidates, proved twice: whether a rule on 'javni konkurs' reaches a second round (BIH-4548), and whether a law
+  steps back for church schools by the matter or only by their contract (čl. 11 st. 3, 4; BIH-4550).
+
 ### A cantonal law that bars criminal proceedings
 
 Decided in MH-1985 on weapons handed in voluntarily (BIH-2776, 2777, 2778, proved once):
