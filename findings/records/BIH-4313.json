@@ -3,7 +3,7 @@
   "title": "Unemployed mother in Posavina Canton who moved there less than two years ago, as did the father: no maternity benefit (Zakon o zaštiti obitelji s djecom čl. 32) vs a right of every citizen with residence in the Federation who is not employed (FBiH law on support to families with children čl. 9 st. 1, 17 st. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "high",
   "norms": [
     {
@@ -43,7 +43,7 @@
       "quote": "(2) Prava iz stava (1) ovoga člana ostvaruju se pod uslovima, na način i po postupku utvrđenim ovim zakonom."
     }
   ],
-  "explanation": "Who: an unemployed mother, a citizen registered with the employment service, who moved with the child's father from another canton a year before the claim. The federal law gives the benefit on citizenship and residence in the Federation (čl. 9), no employment (čl. 17) and proof of it (čl. 18), 'pod uslovima … utvrđenim ovim zakonom' (čl. 10 st. 2). The cantonal law asks for two years of unbroken residence in the canton of the mother or, by st. 2, of the father. One right or two, decided in MH-3743: the cantonal benefit is read as the federal one, not as an additional right of federal čl. 10 st. 3. Same person, same conditions of unemployment (čl. 33; federal čl. 18), same 55 % of the lowest pay (čl. 34; čl. 19), same 60 days to claim, same centre; the cantonal budget pays the federal right (čl. 29 st. 2); federal čl. 45 ordered the cantons to align their laws; and the cantonal law and its rulebook 12/26 know one benefit for unemployed mothers and mention no other. This is an inference, no clause; on the other reading nothing collides (no_collision_if_additional). Second doubt: federal čl. 22 st. 2 has the body decide 'u skladu s ovim zakonom i kantonalnim propisima'. It speaks of the body, while čl. 9, 10 and 17 tie the conditions to the federal law; if it let in cantonal conditions, nothing would collide (no_collision_if_cantonal_conditions). Exceptions encoded: čl. 25 (a fixed-term contract that ran out) and čl. 48 (earlier decisions). The rulebook (12/26, čl. 3) asks for a certificate on movement of residence and has no exception. Shape of BIH-2125 (certified); the same question in other cantons: BIH-4329, 4435, 4475. Priority: two legal orders and no clause by which either gives way; the federal law's order to align names the norm to apply but does not settle the pair. Proved in MH-3743 (BihLaw.Findings.Bih4313.conflict). Texts: 9/26 as published; 52/22 with 58/24 applied in the corpus, no official consolidation.",
+  "explanation": "Who: an unemployed mother, a citizen registered with the employment service, who moved with the child's father from another canton a year before the claim. The federal law gives the benefit on citizenship and residence in the Federation (čl. 9), no employment (čl. 17) and proof of it (čl. 18), 'pod uslovima … utvrđenim ovim zakonom' (čl. 10 st. 2). The cantonal law asks for two years of unbroken residence in the canton of the mother or, by st. 2, of the father. One right or two, decided in MH-3743: the cantonal benefit is read as the federal one, not as an additional right of federal čl. 10 st. 3. Same person, same conditions of unemployment (čl. 33; federal čl. 18), same 55 % of the lowest pay (čl. 34; čl. 19), same 60 days to claim, same centre; the cantonal budget pays the federal right (čl. 29 st. 2); federal čl. 45 ordered the cantons to align their laws; and the cantonal law and its rulebook 12/26 know one benefit for unemployed mothers and mention no other. This is an inference, no clause; on the other reading nothing collides (no_collision_if_additional). Second doubt: federal čl. 22 st. 2 has the body decide 'u skladu s ovim zakonom i kantonalnim propisima'. It speaks of the body, while čl. 9, 10 and 17 tie the conditions to the federal law; if it let in cantonal conditions, nothing would collide (no_collision_if_cantonal_conditions). Exceptions encoded: čl. 25 (a fixed-term contract that ran out) and čl. 48 (earlier decisions). The rulebook (12/26, čl. 3) asks for a certificate on movement of residence and has no exception. Shape of BIH-2125 (certified); the same question in other cantons: BIH-4329, 4435, 4475. Priority: two legal orders and no clause by which either gives way; the federal law's order to align names the norm to apply but does not settle the pair. Proved in MH-3743 (BihLaw.Findings.Bih4313.conflict). Texts: 9/26 as published; 52/22 with 58/24 applied in the corpus, no official consolidation. Cross-check (MH-3959, BihLaw.Findings.Bih4313CrossCheck.conflict, GenuineConflict), written from the claim and the articles and committed before the first module and this explanation were opened: the same conditions on both sides (citizenship, residence in the Federation, no employment, proof of it; citizenship and 24 months of residence in the canton, of the mother or of the father), the same exception for earlier decisions (čl. 48), the same reading that there is one benefit and not two, on the same grounds, and the same kind of witness (a couple that moved from Tuzla to Orašje, ten months before the claim instead of a year). Differences: (a) the exception of čl. 25 (a fixed-term contract that ran out) is only in the first module, rightly; it does not touch the witness. (b) The first limits the cantonal norm to mothers resident in the canton, the second to claims made there. (c) The second adds that čl. 46 st. 1 b fines a centre that lets a person use a right not theirs, which shows that the conditions of čl. 32 are closed. (d) The wide reading of federal čl. 22 st. 2 is a control in the first and is set aside in words in the second.",
   "found_in": "MH-3279",
   "found_at": "2027-01-02",
   "related": [
@@ -54,6 +54,11 @@
   ],
   "lean": {
     "module": "BihLaw.Findings.Bih4313",
-    "theorem": "BihLaw.Findings.Bih4313.conflict"
+    "theorem": "BihLaw.Findings.Bih4313.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih4313CrossCheck",
+      "theorem": "BihLaw.Findings.Bih4313CrossCheck.conflict",
+      "issue": "MH-3959"
+    }
   }
 }
