@@ -160,6 +160,14 @@ One article of a law says that a matter is laid down by another law ('Odredbama 
 - **A law that leaves 'druge kriterije' of a right to the Government** (Kanton Sarajevo social protection law čl. 164; BIH-2106, 2123, 2124, proved twice): whether these include grounds that leave out someone the law names decides the result.
   Prove both; without words that decide, the finding stays a `candidate`. So too where a framework law has a cost borne 'u skladu s odgovarajućim zakonima' of the cantons (state preschool law čl. 44; BIH-2136).
 
+## 'Dozvoljen je samo' in a law on an activity against a ban in a weapons law
+
+FBiH Zakon o lovstvu čl. 54 against a canton's list of prohibited weapons. Decided in MH-2044 (BIH-2919, rejected):
+
+- **A rule on the means of an activity ('odstrjel … dozvoljen je samo lovačkom puškom') is a limit, no right to hold the thing**, where the act punishes the use of other means, does not regulate holding the thing and speaks of the permit for it as given elsewhere.
+  Both laws then limit the person side by side. An inference: prove the rule as a free permission as a control.
+- **Show that some conduct within the activity keeps both**, not only that the person can stay away; if none does, say so and look again.
+
 ## Cantonal laws beside a federal law
 
 Decided in MH-2460 on the labour laws of two cantons:

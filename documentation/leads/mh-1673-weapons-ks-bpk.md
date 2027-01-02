@@ -32,6 +32,8 @@ The leads come from `mh-1647-weapons-public-order-ks-bpk.md`, `mh-1670-ks-weapon
 | BIH-2933 | Trophy cold weapon in Kanton Sarajevo: the owner must enclose a certificate that it was disabled, which no authorised workshop may give (čl. 34 st. 3, čl. 59 st. 1, čl. 5 st. 1 tač. a item 14) | impossible_duty |
 | BIH-2934 | Are empty cases and bullets ammunition in Kanton Sarajevo? Named as ammunition (čl. 5 st. 1 tač. b item 1) and excluded as non-explosive components (čl. 5 st. 2 tač. i) | definition_defect |
 
+Later decided: BIH-2919 rejected in MH-2044 (čl. 54 of the hunting law limits the means and gives no right to hold a weapon).
+
 ## Dropped, against federal law
 
 - **KS čl. 85 st. 2** (hand-in: not liable 'u skladu sa odredbama ovog zakona'): it lifts only liability under the canton's own law and leaves the KZ alone. As USK čl. 81 in MH-1650. For BPK čl. 84 st. 2 see the table.
@@ -81,3 +83,4 @@ The leads come from `mh-1647-weapons-public-order-ks-bpk.md`, `mh-1670-ks-weapon
 - The USK law has the same item as KS čl. 6 st. 1 tač. c item 6 (čl. 6 tač. b item 6); MH-1650 did not record it. The certify issue decides both.
 
 Wrong references (KS čl. 37 st. 2, 38 st. 14; BPK čl. 19 st. 4, 75 tač. n, 76 tač. c) are lint, not findings.
+- KS čl. 6 leaves long hunting rifles (repeating with a barrel over 60 cm; single-shot with a rifled barrel) in category A by its residual item 11, where the lists of ZDK, TK, HNK, ŽZH, BPK and Kanton 10 have an item for every other repeating long weapon: no conflict with the hunting law (MH-2044), but new purchases are prohibited by its words.
