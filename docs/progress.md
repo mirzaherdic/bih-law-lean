@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3287 · Extract norms: BPK Goražde law on veterans' supplementary rights (2/24, 3/24, 4/24; 79 articles): 271 norms, every paragraph and list item linked (193 and 66); conventions, notes and leads for the candidate search MH-3288
 - 2027-01-02 · MH-3257 · Norms of the RS law on the rights of veterans, čl. 79 to 134: 201 norms, 9 coverage records, every paragraph and item read; čl. 1 to 78 are MH-3256.
 - 2027-01-02 · MH-3265 · Extracted the norms of the Brčko laws on social protection (321), child protection (136) and parent carers (109), every paragraph and item linked; leads for MH-3266 in corpus/notes/brcko--social-security.md
 - 2027-01-02 · MH-3211 · Ingest the general inspection laws of five cantons, 820 articles (`scripts/corpus/cantonal_inspections.py`): USK 3/21 (176), Posavina 9/13 (157), Tuzla 12/20 with 1/22 and 11/22 (180), Zenica 6/11 with 15/21, 18/24 and 10/25 (125), Goražde 13/15 with 5/22 and 5/23 (182). Goražde 5/23 was missed by the survey; its 1/25 is a court judgment, not an amendment. Lint: LINT-00683 (Goražde čl. 125), LINT-00684 (USK čl. 135). Extraction filed: MH-3723 to MH-3727.

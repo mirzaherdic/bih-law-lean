@@ -261,6 +261,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Parent carers (MH-3243, FBiH 75/21) | `conventions/social-protection.md` |
 | Zenica-Doboj laws (MH-3283) | `conventions/social-protection.md` |
 | The Goražde law (MH-3286, BPK 8/22) | `conventions/social-protection.md` |
+| The Goražde law on supplementary rights of veterans (MH-3287, BPK 2/24) | `conventions/social-protection.md` |
 | The West Herzegovina law (MH-3307, ŽZH 16/01 to 8/26) | `conventions/social-protection.md` |
 | Bylaws on child and maternity allowances and on health insurance of the uninsured (MH-3302, Kanton 10) | `conventions/social-protection.md` |
 | Brčko laws on social protection, child protection and parent carers (MH-3265, 20/20 with 27/25, 7/26, 37/25) | `conventions/social-protection.md` |
