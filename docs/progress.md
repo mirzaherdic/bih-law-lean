@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3074 · Certify: FBiH Lista invaliditeta (63/21), values on the border of two ranges: BIH-2649 to BIH-2653 proved once in Lean, each resting on the shared number being in both ranges; blind cross-check filed.
 - 2027-01-02 · MH-3532 · BIH-4011 (state ZIKS čl. 162, rest of prisoners) proved once; the three readings on which nothing collides proved as controls; stays a candidate; cross-check filed
 - 2027-01-02 · MH-3529 · Proved BIH-3999 to 4003 (weapon papers and approvals after a conviction in Kanton 10, TK, USK, HNK, ZDK) once; a loss or bar a body must carry out because of a conviction is read as a legal consequence of it; cross-check filed
 - 2027-01-02 · MH-3216 · BIH-3991 (USK, election at a college on a faculty council's draft) proved once; BIH-3989 and 3990 (founder's papers for a college or university) rejected in Lean, with the founding rulebook 19/26 read

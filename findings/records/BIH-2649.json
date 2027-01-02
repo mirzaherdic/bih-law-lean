@@ -25,7 +25,11 @@
       "quote": "c) Skraćenje noge 7 cm i više (ako postoji uz skraćenje noge deformitet kosti ili kontraktura susjednih zglobova procenat se uvećava za 10-30%) | 50-60%"
     }
   ],
-  "explanation": "Who: a person whose leg is 7 cm shorter after a fracture of the thigh bone, without contracture or deformity (with them the increases could make the ranges meet). Item b) reaches 7 cm, item c) begins at 7 cm; 40 % is the most in b), 50 % the least in c). Boundary shared by two bands of one point, as in BIH-0272 and BIH-0639. Same act and day, no priority rule. The military List (41/04, points 110 and 111) shows the clean form: 'preko 3 do 6 cm', 'preko 6 cm'. Doubt: '4-7' may be meant as 'under 7', since c) says 'i više'. Record: documentation/leads/mh-1587-medical-assessment.md.",
+  "explanation": "Who: a person whose leg is 7 cm shorter after a fracture of the thigh bone, without contracture or deformity (with them the increases could make the ranges meet). Item b) reaches 7 cm, item c) begins at 7 cm; 40 % is the most in b), 50 % the least in c). Boundary shared by two bands of one point, as in BIH-0272 and BIH-0639. Same act and day, no priority rule. The military List (41/04, points 110 and 111) shows the clean form: 'preko 3 do 6 cm', 'preko 6 cm'. Doubt: '4-7' may be meant as 'under 7', since c) says 'i više'. Record: documentation/leads/mh-1587-medical-assessment.md. Proved in Lean (MH-3074; conflict, GenuineConflict within one act, without an open term). In Lean: both items on a person without earlier rights (čl. 1) and with lasting damage (čl. 2), the increases in brackets included, čl. 8 (a useless leg counts as amputated) as an exception of both. They meet at 7 cm and nowhere else (only_at_seven); with contracture and deformity together 60 % honours both (no_clash_with_both), so the witness has neither. The result rests on reading the shared number as part of both classes; if the lower one leaves it out, nothing collides (apart_if_end_excluded). Item c) names 7 cm in words ('7 cm i više'); only '4-7' needs the reading. Elsewhere too the List counts both ends of two numbers with a dash, since otherwise its classes would leave holes: MMSE '18-20', '21-22', '23-25' (points 203 to 205), curvature '25- 45 stepeni' and then 'više od 45' (point 143). Neither the List nor the rulebook 63/21 has a clause on a shared limit or on the more favourable percentage; čl. 7 (analogy) is only for damage the List does not name.",
   "found_in": "MH-1587",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2649",
+    "theorem": "BihLaw.Findings.Bih2649.conflict"
+  }
 }

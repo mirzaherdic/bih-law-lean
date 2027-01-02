@@ -18,11 +18,11 @@ the veterans' law čl. 3, 11–15, 33, 37, 42–50, 55, 69. The leads came from 
 | BIH-2646 | List point 49 c) | duty_conflict | 'više od 50%' beside 30–50 %; rejected in MH-3073 (the sentence is special) |
 | BIH-2647 | List point 183 b) vs c) | duty_conflict | compensated cirrhosis; proved once in MH-3073 |
 | BIH-2648 | List points 80 vs 204 | duty_conflict | MMSE 22 after a brain injury; proved once in MH-3073 |
-| BIH-2649 | List point 47 b) vs c) | duty_conflict | exactly 7 cm |
-| BIH-2650 | List point 39 b) | duty_conflict | exactly 7 cm |
-| BIH-2651 | List, note after point 46 | duty_conflict | exactly 60 degrees |
-| BIH-2652 | List point 115 e) vs f) | duty_conflict | exactly 70 % |
-| BIH-2653 | List points 84 vs 85 | duty_conflict | exactly 20 mm |
+| BIH-2649 | List point 47 b) vs c) | duty_conflict | exactly 7 cm; proved in MH-3074 |
+| BIH-2650 | List point 39 b) | duty_conflict | exactly 7 cm; proved in MH-3074 |
+| BIH-2651 | List, note after point 46 | duty_conflict | exactly 60 degrees; proved in MH-3074 |
+| BIH-2652 | List point 115 e) vs f) | duty_conflict | exactly 70 %; proved in MH-3074 |
+| BIH-2653 | List points 84 vs 85 | duty_conflict | exactly 20 mm; proved in MH-3074 |
 
 ## The leads of MH-1571
 

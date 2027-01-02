@@ -2,10 +2,10 @@
  "id": "BIH-2651",
  "source": {
   "title": "93adf6902f08d624",
-  "explanation": "64da4704d0ffcfd6"
+  "explanation": "a4e19cec080f980e"
  },
  "text": {
   "title": "Ukočeno koljeno kod kojeg do pune ekstenzije nedostaje tačno 60 stepeni: 40 % za '30-60 stepeni' naspram 50 % za '60-90 stepeni' (FBiH Lista invaliditeta 63/21, napomena iza tačke 46)",
-  "explanation": "Ko: osoba s ankilozom jednog koljena u nepovoljnom položaju (tačka 42 e, 40–60 %). Napomena određuje postotak unutar tog raspona prema uglu: 40 % od 30 do 60 stepeni, 50 % od 60 do 90. Na 60 stepeni primjenjuje se oboje. Granicu dijele dva raspona jedne tačke, kao u BIH-0272 i BIH-0639. Isti akt i isti dan, nema pravila o prednosti. Na 30 stepeni ništa se ne sukobljava (30–40 % i 40 % se dodiruju), a na 90 posljednji raspon glasi 'više od 90'. Dvojba: uglovi se mjere približno, pa ljekar ima prostora u činjenicama, ali ne u tekstu. Zapis: documentation/leads/mh-1587-medical-assessment.md."
+  "explanation": "Ko: osoba s ankilozom jednog koljena u nepovoljnom položaju (tačka 42 e, 40–60 %). Napomena određuje postotak unutar tog raspona prema uglu: 40 % od 30 do 60 stepeni, 50 % od 60 do 90. Na 60 stepeni primjenjuje se i jedno i drugo. Granica koju dijele dva raspona jedne tačke, kao u BIH-0272 i BIH-0639. Isti akt i isti dan, bez pravila o prednosti. Na 30 stepeni ništa se ne sukobljava (30–40 % i 40 % se sastaju), a na 90 posljednji raspon glasi 'više od 90'. Dvojba: uglovi se mjere okvirno, pa ljekar ima prostora u stvarnosti, ne u tekstu. Zapis: documentation/leads/mh-1587-medical-assessment.md. Dokazano u Leanu (MH-3074; sukob, GenuineConflict unutar jednog akta, bez otvorenog pojma). U Leanu: jedno ukočeno koljeno, uz čl. 1 i 2; 70 do 100 % iz tačke 42 e) za oba koljena i čl. 8 su izuzeci. Klase se sastaju na 60 stepeni i nigdje drugdje (only_at_sixty). Rezultat počiva na tome da se zajednički broj čita kao dio obje klase; ako ga niža izostavlja, ništa nije u sukobu (apart_if_end_excluded). Znak za to stoji u istoj rečenici: sljedeća klasa je 'više od 90', pa je 90 stepeni u '60-90' ili ni u jednoj klasi (ninety_only_in_second). I na drugim mjestima Lista ubraja oba kraja dva broja s crticom, jer bi inače njene klase ostavljale rupe: MMSE '18-20', '21-22', '23-25' (tačke 203 do 205), iskrivljenje '25- 45 stepeni' i zatim 'više od 45' (tačka 143). Ni Lista ni pravilnik 63/21 nemaju odredbu o zajedničkoj granici ili o povoljnijem postotku; čl. 7 (analogija) odnosi se samo na oštećenje koje Lista ne navodi."
  }
 }

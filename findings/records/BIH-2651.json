@@ -25,7 +25,11 @@
       "quote": "kada ekstenzija zaostaje 60-90 stepeni kada se utvrđuje procenat 50%"
     }
   ],
-  "explanation": "Who: a person with an ankylosis of one knee in an unfavourable position (point 42 e, 40–60 %). The note fixes the figure inside that range by the angle: 40 % from 30 to 60 degrees, 50 % from 60 to 90. At 60 degrees both apply. Boundary shared by two bands of one point, as in BIH-0272 and BIH-0639. Same act and day, no priority rule. At 30 degrees nothing clashes (30–40 % and 40 % meet), and at 90 the last band says 'više od 90'. Doubt: angles are measured roughly, so the physician has room in fact, not in the text. Record: documentation/leads/mh-1587-medical-assessment.md.",
+  "explanation": "Who: a person with an ankylosis of one knee in an unfavourable position (point 42 e, 40–60 %). The note fixes the figure inside that range by the angle: 40 % from 30 to 60 degrees, 50 % from 60 to 90. At 60 degrees both apply. Boundary shared by two bands of one point, as in BIH-0272 and BIH-0639. Same act and day, no priority rule. At 30 degrees nothing clashes (30–40 % and 40 % meet), and at 90 the last band says 'više od 90'. Doubt: angles are measured roughly, so the physician has room in fact, not in the text. Record: documentation/leads/mh-1587-medical-assessment.md. Proved in Lean (MH-3074; conflict, GenuineConflict within one act, without an open term). In Lean: one stiff knee, with čl. 1 and 2; the 70 to 100 % of point 42 e) for both knees and čl. 8 are exceptions. The classes meet at 60 degrees and nowhere else (only_at_sixty). The result rests on reading the shared number as part of both classes; if the lower one leaves it out, nothing collides (apart_if_end_excluded). The sign stands in the same sentence: the next class is 'više od 90', so 90 degrees is in '60-90' or in no class (ninety_only_in_second). Elsewhere too the List counts both ends of two numbers with a dash, since otherwise its classes would leave holes: MMSE '18-20', '21-22', '23-25' (points 203 to 205), curvature '25- 45 stepeni' and then 'više od 45' (point 143). Neither the List nor the rulebook 63/21 has a clause on a shared limit or on the more favourable percentage; čl. 7 (analogy) is only for damage the List does not name.",
   "found_in": "MH-1587",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2651",
+    "theorem": "BihLaw.Findings.Bih2651.conflict"
+  }
 }

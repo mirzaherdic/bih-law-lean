@@ -172,6 +172,8 @@ FBiH Zakon o lovstvu čl. 54 against a canton's list of prohibited weapons. Deci
 
 - **Certify a collision at exactly X only where the act shows that its 'do' includes the end**: classes that would otherwise leave a hole (BIH-0075), a last class 'preko' or 'više od' the same number (BIH-0270, 1308, 4431), other bands of
   the act (BIH-1663). Without such a sign (travel allowance at 80 km; MH-3980, BIH-2605, proved twice) no words decide, and the finding stays a `candidate`. Prove the reading without the end as a control.
+- **Two ranges that print one number** ('4-7 cm' beside '7 - 12 cm', FBiH Lista invaliditeta; MH-3074, BIH-2649 to 2653, proved once): the same rule. Look for the sign in the whole annex (a next class 'više od' or 'ispod' the last number, whole-number
+  classes '18-20', '21-22'), and first see whether an increase the point allows makes the two ranges meet: the witness must be a case without it.
 
 ## A body engaged to do the work of a commission
 
