@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3754 · Certify batch of Tuzlanski kanton: BIH-4398 (health data in published lists) and BIH-4399 (bar after a conviction) proved once; BIH-4394 settled by lex posterior and BIH-4396, BIH-4397 without a collision, rejected with theorems.
 - 2027-01-02 · MH-3751 · Tuzlanski kanton, social protection: BIH-4382, 4384, 4385 proved once; BIH-4383 (six months belong to the stay) and BIH-4391 (the right is referred to the federal law) rejected, after reading the amending laws of 2000 to 2022
 - 2027-01-02 · MH-3756 · BIH-4402, 4403, 4406, 4409 and 4410 proved once in Lean (Kanton Sarajevo: veterans' law and social protection rules against the acts above them); the readings not taken are proved as controls
 - 2027-01-02 · MH-3683 · Prison house rules against the FBiH law on the execution of sanctions: BIH-4233 (firearms against resistance), 4234 (solitary confinement), 4235 and 4236 (untidy bed as a light breach) proved once; cross-check filed.

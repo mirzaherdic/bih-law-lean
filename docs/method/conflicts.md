@@ -206,6 +206,9 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A condition that may belong to one place or to two** ('prebivalište odnosno boravište u posljednjih šest mjeseci', TK; MH-3751, BIH-4383, rejected): read the amending law that wrote the words. What it put in as one group
   ('odnosno boravište u posljednjih 6 mjeseci') keeps its condition to itself. An inference: prove the other reading as a control.
 
+- **Supplementary rights of veterans** (Tuzlanski kanton; MH-3754, BIH-4396, 4397, rejected): where the cantonal law gives its rights 'као допунска, уз права' of the federal laws, a condition or exclusion of 'право из става (1)' closes only the canton's
+  own right, and the federal one stays beside it. An inference: prove the exclusion of every such right as a control. It does not reach a cantonal law that regulates the federal right itself (BIH-2125), nor a power to publish or a bar after a conviction.
+
 ### A cantonal law that bars criminal proceedings
 
 Decided in MH-1985 on weapons handed in voluntarily (BIH-2776, 2777, 2778, proved once):

@@ -61,7 +61,25 @@
       "quote": "Ратни војни инвалид има право на све лијекове, санитетски материјал и дезинфекциона средства"
     }
   ],
-  "explanation": "Who: the cantonal Ministry and a war invalid who was granted medicines for an illness from the service (čl. 9). Čl. 56 st. 2 lets the bodies publish the list of persons who obtained a right, with personal data and the sums granted, on the Ministry's site and on notice boards, without consent (st. 1). A list of those granted medicines shows by name who is ill. The state law forbids processing of health data unless an exception of čl. 11 st. 2 applies. Witness: a list for a new call whose processing began after October 2025, so the transition of čl. 116 st. 2 (to 8. 3. 2027) does not cover it; whether yearly lists continue a processing already begun is a doubt. Main doubt: čl. 11 st. 2 tač. g admits processing on the basis of a law that is proportionate and has safeguards. Such a law exists, and whether čl. 56 has that quality is an open term: it names transparency as its aim and contains no safeguard. Tač. b (social protection, on the basis of a law with safeguards) raises the same question; whether publishing is necessary is open too. A list with names and sums alone may show no health data; the claim is limited to lists for rights that rest on an illness or disability. Čl. 56 st. 1 still cites the data protection law of 2006, which no longer applies. Priority: a state law against a cantonal law; čl. 116 st. 1 tells lawmakers to align other laws and suspends nothing. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition).",
+  "explanation": "Who: the cantonal Ministry and a war invalid who was granted medicines for an illness from the service (čl. 9). Čl. 56 st. 2 lets the bodies publish the list of persons who obtained a right, with personal data and the sums granted, on the Ministry's site and on notice boards, without consent (st. 1). A list of those granted medicines shows by name who is ill. The state law forbids processing of health data unless an exception of čl. 11 st. 2 applies. Witness: a list for a new call whose processing began after October 2025, so the transition of čl. 116 st. 2 (to 8. 3. 2027) does not cover it; whether yearly lists continue a processing already begun is a doubt. Main doubt: čl. 11 st. 2 tač. g admits processing on the basis of a law that is proportionate and has safeguards. Such a law exists, and whether čl. 56 has that quality is an open term: it names transparency as its aim and contains no safeguard. Tač. b (social protection, on the basis of a law with safeguards) raises the same question; whether publishing is necessary is open too. A list with names and sums alone may show no health data; the claim is limited to lists for rights that rest on an illness or disability. Čl. 56 st. 1 still cites the data protection law of 2006, which no longer applies. Priority: a state law against a cantonal law; čl. 116 st. 1 tells lawmakers to align other laws and suspends nothing. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition). Proved in MH-3754 (BihLaw.Findings.Bih4398.conflict), on the supposition that neither tač. b nor tač. g is met for the witness; both are open terms. Witness: in November 2026 the Ministry publishes, for the first time, a list of war invalids granted money for medicines against an illness from their service. The other exceptions of čl. 11 st. 2 were read one by one and do not fit; tač. h asks with st. 3 for persons bound to professional secrecy. Controls: nothing collides if čl. 56 is a law of the quality asked for and the publication necessary (no_collision_if_law_suffices), with consent, for processing begun before October 2025 until 8 March 2027 (no_collision_while_aligning), or if the list tells nothing of health (no_collision_if_nothing_on_health). One more doubt: the heading of čl. 56 speaks of the use of data 'према Закону о заштити личних података' and st. 1 of accordance with čl. 6 st. 1 tač. a of the law of 2006. It is read as naming the ground for processing without consent, not as a proviso that the data law goes first, and st. 2 has no such words; on the other reading the pair is settled for the data law (settled_if_clause_gives_way).",
   "found_in": "MH-3281",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4398",
+    "theorem": "BihLaw.Findings.Bih4398.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "ako je obrada neophodna za potrebe značajnog javnog interesa, na osnovu zakona koji je proporcionalan legitimnom cilju",
+      "article": "čl. 11 st. 2 tač. g",
+      "decided_by": "the Agency for personal data protection, under court review",
+      "why": "necessity, proportion and the sufficiency of safeguards are weighed case by case; čl. 56 names transparency and no safeguard"
+    },
+    {
+      "term": "ako je obrada neophodna radi izvršavanja obaveza i ostvarivanja posebnih prava … u oblasti … socijalne zaštite, u mjeri u kojoj je to propisano zakonom",
+      "article": "čl. 11 st. 2 tač. b",
+      "decided_by": "the Agency for personal data protection, under court review",
+      "why": "the law gives no measure for what is necessary or which safeguards suffice"
+    }
+  ]
 }

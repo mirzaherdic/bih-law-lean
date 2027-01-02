@@ -3,7 +3,7 @@
   "title": "Spa treatment for a demobilised veteran in Tuzlanski kanton who was not in hospital: only as a continuation of hospital treatment (Zakon o dopunskim pravima branilaca čl. 12 st. 3) vs on a specialist's recommendation and a commission's decision (FBiH Zakon o pravima demobiliziranih branilaca čl. 9)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -43,7 +43,12 @@
       "quote": "Pravo iz stava (1) ovog člana, ostvaruje se putem kantonalnog organa uprave nadležnog za boračko-invalidsku zaštitu."
     }
   ],
-  "explanation": "Who: the cantonal ministry for veterans, which carries out both laws, and a demobilised veteran with chronic arthritis whose specialist recommends spa treatment, who was not in hospital and is not threatened by paralysis (the exception of čl. 12 st. 4). The federal law has a commission the canton appoints decide on the recommendation and names no hospital treatment; the cantonal law gives the treatment 'искључиво као наставак болничког лијечења'. Main doubt, a strong one: cantonal rights are supplementary to the federal ones (čl. 1 st. 5), and čl. 12 st. 3 itself applies only if the right cannot be had on another ground. Then the veteran has the federal right and the cantonal limit binds only the cantonal one. Second doubt: čl. 9 regulates who recommends and who decides, and may leave the conditions open. Priority: no clause settles the pair across legal orders. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition).",
+  "explanation": "Who: the cantonal ministry for veterans, which carries out both laws, and a demobilised veteran with chronic arthritis whose specialist recommends spa treatment, who was not in hospital and is not threatened by paralysis (the exception of čl. 12 st. 4). The federal law has a commission the canton appoints decide on the recommendation and names no hospital treatment; the cantonal law gives the treatment 'искључиво као наставак болничког лијечења'. Main doubt, a strong one: cantonal rights are supplementary to the federal ones (čl. 1 st. 5), and čl. 12 st. 3 itself applies only if the right cannot be had on another ground. Then the veteran has the federal right and the cantonal limit binds only the cantonal one. Second doubt: čl. 9 regulates who recommends and who decides, and may leave the conditions open. Priority: no clause settles the pair across legal orders. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition). MH-3754 decided the main doubt: see rejected_reason.",
   "found_in": "MH-3281",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4397",
+    "theorem": "BihLaw.Findings.Bih4397.not_genuine"
+  },
+  "rejected_reason": "No common case, proved in Lean (MH-3754): BihLaw.Findings.Bih4397.no_common_case and not_genuine. The cantonal limit to treatment that continues a stay in hospital holds 'под условом да то право не може остварити по другом основу' (čl. 12 st. 3); čl. 13 st. 3 repeats it ('или неком другом основу'), and čl. 49 st. 1 says the same of every right of the law. The federal law on demobilised veterans, which čl. 1 st. 5 names, is such a ground, so whoever has the right under its čl. 9 is outside the cantonal limit. That 'други основ' takes in the federal law is an inference from čl. 1 st. 5. Without that condition the pair would be a genuine conflict (genuine_without_condition). If federal čl. 9 only says who recommends and who decides, nothing collides either."
 }

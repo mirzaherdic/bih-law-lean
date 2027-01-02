@@ -3,7 +3,7 @@
   "title": "One public job in Tuzlanski kanton, equally good candidates, one from the groups of social protection and one a veteran: priority to the first (Zakon o socijalnoj zaštiti čl. 86 st. 4) vs priority to the second (Zakon o dopunskim pravima branilaca čl. 14 st. 5)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,12 @@
       "quote": "Незапослено лице из члана 1. ставови (1) и (2) овог закона, има приоритет приликом запошљавања, у складу са прописом из става (4) овог члана."
     }
   ],
-  "explanation": "Who: a public institution founded by the canton and paid mostly from its budget, with one vacancy. Two unemployed candidates meet all conditions and have the same result: a person who grew up without parental care and a demobilised veteran. The social protection law orders priority for the first, the veterans' law for the second. Each law ranks its own groups (čl. 86 st. 2; for the veterans, the Government's regulation under čl. 14 st. 4) and neither places its groups against those of the other. One job can go to one person. Main doubt: priority may mean only priority over candidates who have none; then the laws leave the choice open and nothing collides. Second doubt: the Government's regulation under čl. 14 st. 4 was not found in the corpus and may order the groups. Order of laws: same rank; the later text and the more special law give no clear answer, since both lists are special. The same pair exists for enrolment in public secondary schools (čl. 84 st. 1 against čl. 18 st. 1, both 'pod jednakim uslovima'), eased there by the power of the Government to admit above the number of places. Texts: 18/23 with 7/24, and 8/26 (Cyrillic edition).",
+  "explanation": "Who: a public institution founded by the canton and paid mostly from its budget, with one vacancy. Two unemployed candidates meet all conditions and have the same result: a person who grew up without parental care and a demobilised veteran. The social protection law orders priority for the first, the veterans' law for the second. Each law ranks its own groups (čl. 86 st. 2; for the veterans, the Government's regulation under čl. 14 st. 4) and neither places its groups against those of the other. One job can go to one person. Main doubt: priority may mean only priority over candidates who have none; then the laws leave the choice open and nothing collides. Second doubt: the Government's regulation under čl. 14 st. 4 was not found in the corpus and may order the groups. Order of laws: same rank; the later text and the more special law give no clear answer, since both lists are special. The same pair exists for enrolment in public secondary schools (čl. 84 st. 1 against čl. 18 st. 1, both 'pod jednakim uslovima'), eased there by the power of the Government to admit above the number of places. Texts: 18/23 with 7/24, and 8/26 (Cyrillic edition). MH-3754: the order of the laws does give an answer, once the two paragraphs are dated (see rejected_reason).",
   "found_in": "MH-3281",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4394",
+    "theorem": "BihLaw.Findings.Bih4394.not_genuine"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-3754): BihLaw.Findings.Bih4394.settled, with not_genuine. Read literally the two priorities collide (collide), but both stand in laws of one canton and one rank, and neither is the narrower: each also governs a job for which no candidate of the other group applies (not_narrower). The veterans' paragraph is the later one. The social protection paragraph stands, as čl. 101, in the consolidated text 5/12 of 30 April 2012; the law in 13/16 (December 2016) added the city beside the municipality, and the later amending laws up to 7/24 leave it alone. The veterans' paragraph was written by čl. 13 of the law in 6/20 (adopted 8 May 2020, in force on publication); čl. 14 st. 1 is of 9/23. Read in the gazette issues on the Assembly's site, which are not in corpus/; the text layer of 13/16 gives no digits, so the article it changes is inferred from the words it adds. The veteran therefore goes first. If priority only means priority over candidates who have none, nothing collides at all (no_collision_if_only_over_others). The result rests on the dates: paragraphs of one day would be a genuine conflict (genuine_if_same_day). The Government's regulation under čl. 14 st. 4 was not found. Enrolment in secondary schools (čl. 84 against čl. 18) was not dated and is not decided here."
 }

@@ -238115,7 +238115,7 @@
     "title": "One public job in Tuzlanski kanton, equally good candidates, one from the groups of social protection and one a veteran: priority to the first (Zakon o socijalnoj zaštiti čl. 86 st. 4) vs priority to the second (Zakon o dopunskim pravima branilaca čl. 14 st. 5)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -238155,9 +238155,14 @@
         "quote": "Незапослено лице из члана 1. ставови (1) и (2) овог закона, има приоритет приликом запошљавања, у складу са прописом из става (4) овог члана."
       }
     ],
-    "explanation": "Who: a public institution founded by the canton and paid mostly from its budget, with one vacancy. Two unemployed candidates meet all conditions and have the same result: a person who grew up without parental care and a demobilised veteran. The social protection law orders priority for the first, the veterans' law for the second. Each law ranks its own groups (čl. 86 st. 2; for the veterans, the Government's regulation under čl. 14 st. 4) and neither places its groups against those of the other. One job can go to one person. Main doubt: priority may mean only priority over candidates who have none; then the laws leave the choice open and nothing collides. Second doubt: the Government's regulation under čl. 14 st. 4 was not found in the corpus and may order the groups. Order of laws: same rank; the later text and the more special law give no clear answer, since both lists are special. The same pair exists for enrolment in public secondary schools (čl. 84 st. 1 against čl. 18 st. 1, both 'pod jednakim uslovima'), eased there by the power of the Government to admit above the number of places. Texts: 18/23 with 7/24, and 8/26 (Cyrillic edition).",
+    "explanation": "Who: a public institution founded by the canton and paid mostly from its budget, with one vacancy. Two unemployed candidates meet all conditions and have the same result: a person who grew up without parental care and a demobilised veteran. The social protection law orders priority for the first, the veterans' law for the second. Each law ranks its own groups (čl. 86 st. 2; for the veterans, the Government's regulation under čl. 14 st. 4) and neither places its groups against those of the other. One job can go to one person. Main doubt: priority may mean only priority over candidates who have none; then the laws leave the choice open and nothing collides. Second doubt: the Government's regulation under čl. 14 st. 4 was not found in the corpus and may order the groups. Order of laws: same rank; the later text and the more special law give no clear answer, since both lists are special. The same pair exists for enrolment in public secondary schools (čl. 84 st. 1 against čl. 18 st. 1, both 'pod jednakim uslovima'), eased there by the power of the Government to admit above the number of places. Texts: 18/23 with 7/24, and 8/26 (Cyrillic edition). MH-3754: the order of the laws does give an answer, once the two paragraphs are dated (see rejected_reason).",
     "found_in": "MH-3281",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4394",
+      "theorem": "BihLaw.Findings.Bih4394.not_genuine"
+    },
+    "rejected_reason": "Settled by lex posterior, proved in Lean (MH-3754): BihLaw.Findings.Bih4394.settled, with not_genuine. Read literally the two priorities collide (collide), but both stand in laws of one canton and one rank, and neither is the narrower: each also governs a job for which no candidate of the other group applies (not_narrower). The veterans' paragraph is the later one. The social protection paragraph stands, as čl. 101, in the consolidated text 5/12 of 30 April 2012; the law in 13/16 (December 2016) added the city beside the municipality, and the later amending laws up to 7/24 leave it alone. The veterans' paragraph was written by čl. 13 of the law in 6/20 (adopted 8 May 2020, in force on publication); čl. 14 st. 1 is of 9/23. Read in the gazette issues on the Assembly's site, which are not in corpus/; the text layer of 13/16 gives no digits, so the article it changes is inferred from the words it adds. The veteran therefore goes first. If priority only means priority over candidates who have none, nothing collides at all (no_collision_if_only_over_others). The result rests on the dates: paragraphs of one day would be a genuine conflict (genuine_if_same_day). The Government's regulation under čl. 14 st. 4 was not found. Enrolment in secondary schools (čl. 84 against čl. 18) was not dated and is not decided here."
   },
   {
     "id": "BIH-4395",
@@ -238213,7 +238218,7 @@
     "title": "Demobilised veteran in Tuzlanski kanton whose earlier priority job ended with severance pay: no priority in employment (Zakon o dopunskim pravima branilaca čl. 14 st. 2) vs public employers must give priority to demobilised veterans (FBiH Zakon o pravima demobiliziranih branilaca čl. 14 st. 1, 2)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -238253,16 +238258,21 @@
         "quote": "права по овом закону остварују као допунска, уз права која су за браниоце и чланове њихових породица утврђена"
       }
     ],
-    "explanation": "Who: a cantonal public institution that hires, and an unemployed demobilised veteran who got a job through priority, lost it when the post was abolished and received severance pay. The federal law gives unemployed demobilised veterans priority and orders the public employers, the cantonal ones included, to secure it, with one condition: unemployment (and equal qualifications, st. 4). The cantonal law takes the priority away for good after severance, after dismissal through fault, or for those who draw a family pension. Main doubt: cantonal rights are supplementary (čl. 1 st. 5), so čl. 14 st. 2 may close only the cantonal priority and leave the federal one; but both concern the same priority for the same job with the same employer, and an employer cannot apply one and ignore the other. Second doubt: federal čl. 14 st. 4 has the employers adopt implementing rules; whether these may add exclusions is open. The federal law was read with its amendments to 59/26. Priority: no clause settles the pair across legal orders. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition).",
+    "explanation": "Who: a cantonal public institution that hires, and an unemployed demobilised veteran who got a job through priority, lost it when the post was abolished and received severance pay. The federal law gives unemployed demobilised veterans priority and orders the public employers, the cantonal ones included, to secure it, with one condition: unemployment (and equal qualifications, st. 4). The cantonal law takes the priority away for good after severance, after dismissal through fault, or for those who draw a family pension. Main doubt: cantonal rights are supplementary (čl. 1 st. 5), so čl. 14 st. 2 may close only the cantonal priority and leave the federal one; but both concern the same priority for the same job with the same employer, and an employer cannot apply one and ignore the other. Second doubt: federal čl. 14 st. 4 has the employers adopt implementing rules; whether these may add exclusions is open. The federal law was read with its amendments to 59/26. Priority: no clause settles the pair across legal orders. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition). MH-3754 decided the main doubt: see rejected_reason.",
     "found_in": "MH-3281",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4396",
+      "theorem": "BihLaw.Findings.Bih4396.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-3754): BihLaw.Findings.Bih4396.both_honoured and not_genuine. Cantonal čl. 14 st. 2 takes away 'Право из става (1) овог члана', the canton's own priority, and čl. 1 st. 5 says that the rights of this law are had 'као допунска, уз права' of the federal laws it names, the law on demobilised veterans among them. So the federal priority stays, and an employer that gives it on the federal ground and none on the cantonal one honours both. This is an inference from these two provisions; no clause says so in terms. On the reading not taken, that čl. 14 st. 2 forbids every priority, the pair would be a genuine conflict (genuine_if_every_priority). It differs from BIH-2125, where the cantonal law itself sets the amount, conditions and procedure of the federal allowance."
   },
   {
     "id": "BIH-4397",
     "title": "Spa treatment for a demobilised veteran in Tuzlanski kanton who was not in hospital: only as a continuation of hospital treatment (Zakon o dopunskim pravima branilaca čl. 12 st. 3) vs on a specialist's recommendation and a commission's decision (FBiH Zakon o pravima demobiliziranih branilaca čl. 9)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -238302,9 +238312,14 @@
         "quote": "Pravo iz stava (1) ovog člana, ostvaruje se putem kantonalnog organa uprave nadležnog za boračko-invalidsku zaštitu."
       }
     ],
-    "explanation": "Who: the cantonal ministry for veterans, which carries out both laws, and a demobilised veteran with chronic arthritis whose specialist recommends spa treatment, who was not in hospital and is not threatened by paralysis (the exception of čl. 12 st. 4). The federal law has a commission the canton appoints decide on the recommendation and names no hospital treatment; the cantonal law gives the treatment 'искључиво као наставак болничког лијечења'. Main doubt, a strong one: cantonal rights are supplementary to the federal ones (čl. 1 st. 5), and čl. 12 st. 3 itself applies only if the right cannot be had on another ground. Then the veteran has the federal right and the cantonal limit binds only the cantonal one. Second doubt: čl. 9 regulates who recommends and who decides, and may leave the conditions open. Priority: no clause settles the pair across legal orders. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition).",
+    "explanation": "Who: the cantonal ministry for veterans, which carries out both laws, and a demobilised veteran with chronic arthritis whose specialist recommends spa treatment, who was not in hospital and is not threatened by paralysis (the exception of čl. 12 st. 4). The federal law has a commission the canton appoints decide on the recommendation and names no hospital treatment; the cantonal law gives the treatment 'искључиво као наставак болничког лијечења'. Main doubt, a strong one: cantonal rights are supplementary to the federal ones (čl. 1 st. 5), and čl. 12 st. 3 itself applies only if the right cannot be had on another ground. Then the veteran has the federal right and the cantonal limit binds only the cantonal one. Second doubt: čl. 9 regulates who recommends and who decides, and may leave the conditions open. Priority: no clause settles the pair across legal orders. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition). MH-3754 decided the main doubt: see rejected_reason.",
     "found_in": "MH-3281",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4397",
+      "theorem": "BihLaw.Findings.Bih4397.not_genuine"
+    },
+    "rejected_reason": "No common case, proved in Lean (MH-3754): BihLaw.Findings.Bih4397.no_common_case and not_genuine. The cantonal limit to treatment that continues a stay in hospital holds 'под условом да то право не може остварити по другом основу' (čl. 12 st. 3); čl. 13 st. 3 repeats it ('или неком другом основу'), and čl. 49 st. 1 says the same of every right of the law. The federal law on demobilised veterans, which čl. 1 st. 5 names, is such a ground, so whoever has the right under its čl. 9 is outside the cantonal limit. That 'други основ' takes in the federal law is an inference from čl. 1 st. 5. Without that condition the pair would be a genuine conflict (genuine_without_condition). If federal čl. 9 only says who recommends and who decides, nothing collides either."
   },
   {
     "id": "BIH-4398",
@@ -238369,13 +238384,31 @@
         "quote": "Ратни војни инвалид има право на све лијекове, санитетски материјал и дезинфекциона средства"
       }
     ],
-    "explanation": "Who: the cantonal Ministry and a war invalid who was granted medicines for an illness from the service (čl. 9). Čl. 56 st. 2 lets the bodies publish the list of persons who obtained a right, with personal data and the sums granted, on the Ministry's site and on notice boards, without consent (st. 1). A list of those granted medicines shows by name who is ill. The state law forbids processing of health data unless an exception of čl. 11 st. 2 applies. Witness: a list for a new call whose processing began after October 2025, so the transition of čl. 116 st. 2 (to 8. 3. 2027) does not cover it; whether yearly lists continue a processing already begun is a doubt. Main doubt: čl. 11 st. 2 tač. g admits processing on the basis of a law that is proportionate and has safeguards. Such a law exists, and whether čl. 56 has that quality is an open term: it names transparency as its aim and contains no safeguard. Tač. b (social protection, on the basis of a law with safeguards) raises the same question; whether publishing is necessary is open too. A list with names and sums alone may show no health data; the claim is limited to lists for rights that rest on an illness or disability. Čl. 56 st. 1 still cites the data protection law of 2006, which no longer applies. Priority: a state law against a cantonal law; čl. 116 st. 1 tells lawmakers to align other laws and suspends nothing. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition).",
+    "explanation": "Who: the cantonal Ministry and a war invalid who was granted medicines for an illness from the service (čl. 9). Čl. 56 st. 2 lets the bodies publish the list of persons who obtained a right, with personal data and the sums granted, on the Ministry's site and on notice boards, without consent (st. 1). A list of those granted medicines shows by name who is ill. The state law forbids processing of health data unless an exception of čl. 11 st. 2 applies. Witness: a list for a new call whose processing began after October 2025, so the transition of čl. 116 st. 2 (to 8. 3. 2027) does not cover it; whether yearly lists continue a processing already begun is a doubt. Main doubt: čl. 11 st. 2 tač. g admits processing on the basis of a law that is proportionate and has safeguards. Such a law exists, and whether čl. 56 has that quality is an open term: it names transparency as its aim and contains no safeguard. Tač. b (social protection, on the basis of a law with safeguards) raises the same question; whether publishing is necessary is open too. A list with names and sums alone may show no health data; the claim is limited to lists for rights that rest on an illness or disability. Čl. 56 st. 1 still cites the data protection law of 2006, which no longer applies. Priority: a state law against a cantonal law; čl. 116 st. 1 tells lawmakers to align other laws and suspends nothing. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition). Proved in MH-3754 (BihLaw.Findings.Bih4398.conflict), on the supposition that neither tač. b nor tač. g is met for the witness; both are open terms. Witness: in November 2026 the Ministry publishes, for the first time, a list of war invalids granted money for medicines against an illness from their service. The other exceptions of čl. 11 st. 2 were read one by one and do not fit; tač. h asks with st. 3 for persons bound to professional secrecy. Controls: nothing collides if čl. 56 is a law of the quality asked for and the publication necessary (no_collision_if_law_suffices), with consent, for processing begun before October 2025 until 8 March 2027 (no_collision_while_aligning), or if the list tells nothing of health (no_collision_if_nothing_on_health). One more doubt: the heading of čl. 56 speaks of the use of data 'према Закону о заштити личних података' and st. 1 of accordance with čl. 6 st. 1 tač. a of the law of 2006. It is read as naming the ground for processing without consent, not as a proviso that the data law goes first, and st. 2 has no such words; on the other reading the pair is settled for the data law (settled_if_clause_gives_way).",
     "found_in": "MH-3281",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4398",
+      "theorem": "BihLaw.Findings.Bih4398.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "ako je obrada neophodna za potrebe značajnog javnog interesa, na osnovu zakona koji je proporcionalan legitimnom cilju",
+        "article": "čl. 11 st. 2 tač. g",
+        "decided_by": "the Agency for personal data protection, under court review",
+        "why": "necessity, proportion and the sufficiency of safeguards are weighed case by case; čl. 56 names transparency and no safeguard"
+      },
+      {
+        "term": "ako je obrada neophodna radi izvršavanja obaveza i ostvarivanja posebnih prava … u oblasti … socijalne zaštite, u mjeri u kojoj je to propisano zakonom",
+        "article": "čl. 11 st. 2 tač. b",
+        "decided_by": "the Agency for personal data protection, under court review",
+        "why": "the law gives no measure for what is necessary or which safeguards suffice"
+      }
+    ]
   },
   {
     "id": "BIH-4399",
-    "title": "Veteran once sentenced for a serious offence against the constitutional order, as claimant of supplementary rights in Tuzlanski kanton: barred without a limit of time (Zakon o dopunskim pravima branilaca čl. 50 tač. c) vs bars from a conviction last at most ten years after the punishment (FBiH Krivični zakon čl. 119 st. 2, čl. 121 st. 1)",
+    "title": "War invalid once sentenced for a serious offence against the constitutional order, whose federal rights a pardon opened again, as claimant of supplementary rights in Tuzlanski kanton: barred without a limit of time (Zakon o dopunskim pravima branilaca čl. 50 tač. c) vs bars from a conviction last at most ten years after the punishment (FBiH Krivični zakon čl. 119 st. 2, čl. 121 st. 1)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -238425,11 +238458,32 @@
         "article": "čl. 118 st. 2 tač. c",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
         "quote": "zabrana sticanja dozvola ili odobrenja koja se izdaju odlukom organa vlasti ili statusa koji se priznaje odlukom organa vlasti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o pravima branilaca i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 37 st. 3",
+        "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+        "quote": "Ratni vojni invalid kome su amnestijom ili pomilovanjem ukinute pravne posljedice osude, može ostvariti prava, prema ovom Zakonu, najranije od prvog dana narednog mjeseca poslije donošenja akta o amnestiji ili pomilovanju."
       }
     ],
-    "explanation": "Who: the municipal service that decides, and a war invalid sentenced to six years of prison for espionage (KZ čl. 157 st. 1, in the chapter on offences against the constitutional order of the Federation), who served the sentence eleven years ago and was not convicted again. The conviction is deleted only after 15 years (čl. 125 st. 1 tač. f), so the person is still one 'осуђена'. The cantonal law denies every right under it, without a time limit. Under KZ every bar on acquiring rights from the conviction ended a year ago (čl. 119 st. 2), and the person may acquire all rights (čl. 121 st. 1). Shape of BIH-4010. Doubts: (1) čl. 118 st. 2 lists the bars that are legal consequences; a bar on benefits fits only tač. c (a status recognised by a decision of an authority), and if it is none of them, čl. 121 st. 1 covers it all the more, or KZ does not speak of it at all. (2) The bar may be read as a condition of merit for a benefit, not as a consequence of the conviction. (3) The FBiH law on the rights of veterans has the same bar (čl. 36 st. 1 tač. 3), and the definition of a demobilised veteran in čl. 2 refers to it, so a demobilised veteran fails there first. A war invalid (čl. 3 st. 3 of the cantonal law) keeps the status only while a decision under the federal law stands (čl. 51 st. 1), and the federal bar may have ended it; the witness assumes that the decision on the status stands, and the cantonal bar then decides alone. The federal pair, one law against another, is not claimed here. (4) Convictions under the state code are not covered. Tač. d extends the bar to family members, who were not convicted; not claimed here either. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition).",
+    "explanation": "Who: the municipal service that decides, and a war invalid sentenced to six years of prison for espionage (KZ čl. 157 st. 1, in the chapter on offences against the constitutional order of the Federation), who served the sentence eleven years ago and was not convicted again. The conviction is deleted only after 15 years (čl. 125 st. 1 tač. f), so the person is still one 'осуђена'. The cantonal law denies every right under it, without a time limit. Under KZ every bar on acquiring rights from the conviction ended a year ago (čl. 119 st. 2), and the person may acquire all rights (čl. 121 st. 1). Shape of BIH-4010. Doubts: (1) čl. 118 st. 2 lists the bars that are legal consequences; a bar on benefits fits only tač. c (a status recognised by a decision of an authority), and if it is none of them, čl. 121 st. 1 covers it all the more, or KZ does not speak of it at all. (2) The bar may be read as a condition of merit for a benefit, not as a consequence of the conviction. (3) The FBiH law on the rights of veterans has the same bar (čl. 36 st. 1 tač. 3), and the definition of a demobilised veteran in čl. 2 refers to it, so a demobilised veteran fails there first. A war invalid (čl. 3 st. 3 of the cantonal law) keeps the status only while a decision under the federal law stands (čl. 51 st. 1), and the federal bar may have ended it; the witness assumes that the decision on the status stands, and the cantonal bar then decides alone. The federal pair, one law against another, is not claimed here. (4) Convictions under the state code are not covered. Tač. d extends the bar to family members, who were not convicted; not claimed here either. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition). Proved in MH-3754 (BihLaw.Findings.Bih4399.conflict), with a narrower witness that removes doubt (3). Without more, a convicted war invalid loses the federal rights (veterans' law čl. 36 st. 1 tač. 3, čl. 37 st. 1 tač. 2) and with the status the cantonal ones too (čl. 51 st. 1), so the cantonal bar decides nothing (no_collision_without_restoration). But čl. 37 st. 3 of that law opens the rights again where an amnesty or a pardon ended the legal consequences of the conviction; the cantonal čl. 50 has no such words, and such a pardon leaves the conviction (KZ čl. 123 st. 1 names the two apart). There čl. 50 tač. c decides alone. Witness: the war invalid above, eleven years after serving six years for espionage, after such a pardon. Doubt (2): čl. 37 st. 3 calls the effects of the same bar 'pravne posljedice osude', and the proof does not depend on it (conflict_on_either_reading). Open term: which offences are 'тежа' is not defined. Further doubt: the cantonal bar copies the federal one and might be read with its čl. 37 st. 3; its text does not say so. Within ten years after prison the proof claims nothing (no_collision_within_ten_years). If KZ did not speak to cantonal conditions, nothing would collide (no_collision_if_not_addressed); that question is the one of BIH-1792.",
     "found_in": "MH-3281",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4399",
+      "theorem": "BihLaw.Findings.Bih4399.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "тежих кривичних дјела против уставног поретка Босне и Херцеговине, уставног поретка Федерације Босне и Херцеговине",
+        "article": "čl. 50",
+        "decided_by": "the city or municipal service that decides on the right (čl. 53 st. 1), under review on appeal and by a court",
+        "why": "neither the cantonal law nor the federal veterans' law says which of these offences are serious"
+      }
+    ]
   },
   {
     "id": "BIH-4400",

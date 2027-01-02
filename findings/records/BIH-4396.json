@@ -3,7 +3,7 @@
   "title": "Demobilised veteran in Tuzlanski kanton whose earlier priority job ended with severance pay: no priority in employment (Zakon o dopunskim pravima branilaca čl. 14 st. 2) vs public employers must give priority to demobilised veterans (FBiH Zakon o pravima demobiliziranih branilaca čl. 14 st. 1, 2)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,12 @@
       "quote": "права по овом закону остварују као допунска, уз права која су за браниоце и чланове њихових породица утврђена"
     }
   ],
-  "explanation": "Who: a cantonal public institution that hires, and an unemployed demobilised veteran who got a job through priority, lost it when the post was abolished and received severance pay. The federal law gives unemployed demobilised veterans priority and orders the public employers, the cantonal ones included, to secure it, with one condition: unemployment (and equal qualifications, st. 4). The cantonal law takes the priority away for good after severance, after dismissal through fault, or for those who draw a family pension. Main doubt: cantonal rights are supplementary (čl. 1 st. 5), so čl. 14 st. 2 may close only the cantonal priority and leave the federal one; but both concern the same priority for the same job with the same employer, and an employer cannot apply one and ignore the other. Second doubt: federal čl. 14 st. 4 has the employers adopt implementing rules; whether these may add exclusions is open. The federal law was read with its amendments to 59/26. Priority: no clause settles the pair across legal orders. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition).",
+  "explanation": "Who: a cantonal public institution that hires, and an unemployed demobilised veteran who got a job through priority, lost it when the post was abolished and received severance pay. The federal law gives unemployed demobilised veterans priority and orders the public employers, the cantonal ones included, to secure it, with one condition: unemployment (and equal qualifications, st. 4). The cantonal law takes the priority away for good after severance, after dismissal through fault, or for those who draw a family pension. Main doubt: cantonal rights are supplementary (čl. 1 st. 5), so čl. 14 st. 2 may close only the cantonal priority and leave the federal one; but both concern the same priority for the same job with the same employer, and an employer cannot apply one and ignore the other. Second doubt: federal čl. 14 st. 4 has the employers adopt implementing rules; whether these may add exclusions is open. The federal law was read with its amendments to 59/26. Priority: no clause settles the pair across legal orders. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition). MH-3754 decided the main doubt: see rejected_reason.",
   "found_in": "MH-3281",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4396",
+    "theorem": "BihLaw.Findings.Bih4396.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-3754): BihLaw.Findings.Bih4396.both_honoured and not_genuine. Cantonal čl. 14 st. 2 takes away 'Право из става (1) овог члана', the canton's own priority, and čl. 1 st. 5 says that the rights of this law are had 'као допунска, уз права' of the federal laws it names, the law on demobilised veterans among them. So the federal priority stays, and an employer that gives it on the federal ground and none on the cantonal one honours both. This is an inference from these two provisions; no clause says so in terms. On the reading not taken, that čl. 14 st. 2 forbids every priority, the pair would be a genuine conflict (genuine_if_every_priority). It differs from BIH-2125, where the cantonal law itself sets the amount, conditions and procedure of the federal allowance."
 }

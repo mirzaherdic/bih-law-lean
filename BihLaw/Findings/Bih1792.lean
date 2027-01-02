@@ -135,6 +135,8 @@ inductive Post where
   | socialCareHead
   /-- Chair or member of the governing or supervisory board of a social care institution (BIH-4010). -/
   | socialCareBoard
+  /-- No post sought: supplementary rights of a war invalid (BIH-4399). -/
+  | veteransRights
   deriving Repr, DecidableEq
 
 /-- A person once convicted, by a final judgment under the criminal law of the Federation, who seeks a post. -/

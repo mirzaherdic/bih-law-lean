@@ -42,3 +42,10 @@ BIH-4382 to BIH-4400, 19 (MH-3751: BIH-4382, 4384, 4385 proved once; BIH-4383, 4
 - The FBiH laws on war honours and on material support of persons with disabilities: only the articles named above.
 - The bar of the FBiH law on veterans' rights čl. 36 st. 1 tač. 3 has the shape of BIH-4399 within one order; not recorded here (the federal law was
   not searched in this issue).
+
+## Certify (MH-3754)
+
+- BIH-4394 rejected: the veterans' paragraph (6/20, May 2020) is later than the social protection one (5/12, last changed by 13/16). Read in the gazette issues on the Assembly's site.
+- BIH-4396, BIH-4397 rejected: the canton closes only its own supplementary right (B čl. 1 st. 5, 12 st. 3, 13 st. 3, 14 st. 2, 49 st. 1).
+- BIH-4398 proved once, on two open terms; BIH-4399 proved once, for a war invalid whose federal rights a pardon opened again.
+- Not decided: enrolment in secondary schools, A čl. 84 st. 1 against B čl. 18 st. 1 (the date of čl. 18 was not looked up).
