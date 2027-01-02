@@ -1,0 +1,46 @@
+# Method: what counts as a conflict: collective agreements against laws and decrees, and the state pay law's clause on earlier pay laws
+
+Part of `docs/method/conflicts.md`, which names the other parts; moved here word for word.
+
+## The state pay law's clause on earlier pay laws
+
+State Zakon o plaćama i naknadama u institucijama BiH (50/08) čl. 58: until its bylaws, 'postojeći zakoni' on pay apply 'ako nisu u suprotnosti s ovim zakonom'. Decided in MH-1878 (BIH-2516, 2517, rejected):
+
+- **An earlier state law on pay in one institution gives way where it is contrary**, also a special one that čl. 60 does not list: write čl. 58 as an `Exception`. An inference: say so, and prove the pair without it as a control. It does not reach a rule a
+  later law wrote: date the provision.
+
+## A collective agreement against a law
+
+An agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1): it stands below the law (`rank` `bylaw`).
+Decided in MH-1070 on the Kanton Sarajevo police agreement (BIH-1543 to 1546):
+
+- **Its own clause for the most favourable right** does not settle a clash with a law: the clause stands in the lower act. Čl. 19 of the Zakon o radu
+  lets an agreement give more than **that** law only; another law needs its own clause (as the USK police law has, BIH-0392).
+- **A clause of the law** that agreements apply 'ukoliko nije drugačije određeno ovim zakonom' names the norm to apply. For an agreement made for the
+  very persons that law governs it is read like čl. 113 (`conflicts--fines-and-penalties.md`): the lower rule stays a finding. Prove the other reading (an exception) as a control.
+- **Where the law's figure is a minimum**, or the law gives more than the agreement, nothing collides.
+- **An extension agreed too late** (FBiH Zakon o radu čl. 140 st. 3, 4; MH-2775, BIH-3249, proved twice): whether it holds as a new agreement with the old text decides the result. For that: Zakon o obligacionim odnosima čl. 106 (conversion);
+  against: 'produžava se važenje' and the time limit of st. 4. Make it an `OpenTerm`; without words that decide, the finding stays a `candidate`.
+- **An agreement that gives less than the labour law, for staff with a law of their own** (ŽZH, seven days of paid leave in all against a donor's day; MH-2751, BIH-2573, proved twice): the labour law reaches them only where the staff law does not say otherwise.
+  Whether a yearly maximum there ('do sedam radnih dana', no ground named) covers the day too decides the result. Prove both; without words that decide, the finding stays a `candidate`.
+
+### The agreement for the institutions of BiH (14/25)
+
+Decided in MH-2664 (BIH-2616, 2620, proved once; BIH-2618, 2619, rejected). All are inferences: say so, and prove the other reading as a control.
+
+- **Čl. 5 st. 1 ('koja nisu uređena posebnim propisima') does not give way to the Zakon o radu u institucijama BiH**, the general law on these employment relations: the agreement writes 'zakon' where it means the laws, and a proviso of its own where one
+  rule gives way (čl. 11 st. 4). Whether a law on one matter or one service (pay, civil service, police) is such a 'poseban propis' is not decided by this: look at the agreement's own rule on that matter.
+- **Whether it gives way to the state pay law is open** (MH-2754, BIH-2615, proved twice; MH-2671 had read it as not giving way). For that: čl. 27, 28 and 33 regulate what the law regulates too, and čl. 30 sends to the law only the other allowances. Against: this law is a
+  special one on these very allowances, and the agreement's pay chapter keeps work where the law leaves an amount open or sets only a limit (čl. 24 with law čl. 7 st. 4; čl. 25, 26, 29). Prove the clause as `yields` as a control; without words that decide, the finding stays a `candidate`.
+- **'U skladu sa zakonima' (čl. 8)** orders conformity and is no priority clause.
+- **Ask whom the agreement's rule reaches**: it binds its parties (law čl. 91 st. 3, agreement čl. 52), not an entity's pension fund (BIH-2619); 'dogovorom ili medijacijom' (čl. 55) speaks of the parties' disputes (čl. 40), not of an employee's suit (BIH-2618).
+
+### A collective agreement against a decree
+
+Decided in MH-1834 on the Županija Posavska police agreement, signed by the Government whose decree gives less (BIH-2425 to 2429):
+
+- **The agreement stands below the decree too.** Čl. 141 st. 1 names 'drugi propisi' beside the law. `Rank` has one level for both, so give the decree's norm `outranks` the agreement, sourced to that
+  sentence. The agreement's clause (`overrides`) and later date point the other way: nothing settles the pair (`unsettled_of_outranks`). This is an inference: the agreement is not issued under the decree.
+  Say so in `explanation` and prove the other reading (both equal, the agreement prevails) as a control; `BihLaw/Findings/Bih2426.lean` has both lemmas (not to be opened in the cross-check of BIH-2425 to 2428).
+- **Where a law itself orders the decree's figure to be used** ('pomnoži sa koeficijentom … iz članka 93.'), the clash is with the law (`rank` `law`). A law that only leaves an amount to the Government does not raise the decree's rank.
+- **A condition for payment** (household, budget, consent) stands in the decree's amount (the sum, or none), not in its `scope`: otherwise the decree looks special only because it gives less often.

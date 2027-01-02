@@ -3,7 +3,7 @@
   "title": "Pay of the staff of the Secretariat of the High Judicial and Prosecutorial Council whom the judicial pay law does not name: decided by the Council in agreement with the Council of Ministers (state Zakon o VSTV čl. 15 st. 8) vs fixed by the grades and coefficients of the pay law (state Zakon o plaćama i naknadama u institucijama BiH čl. 1, 22, 24)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-1859. Addressee: the High Judicial and Prosecutorial Council and the director of its Secretariat. Witness: a clerk with secondary education (referent) in the Secretariat, not named in the judicial pay law. The Council and the Council of Ministers decide on a salary of coefficient 2,20; the pay law allows 1,69 to 1,79. Dates and priority: čl. 15 st. 8 is of 25/04 and special (one body's staff); the pay law (in force 1. 7. 2008) is later and general. The exception in its čl. 1 is for pay set by a special law; čl. 15 st. 8 sets none and speaks of exactly those whom that special law does not name. Pay law čl. 60 ends pay provisions of ten named laws, not this one; later amendments of the Council's law (63/23, 9/24, 50/24) left st. 8 standing. Doubts: (1) 'posebnim zakonom' in čl. 1 may be read to include the Council's law itself, which would exempt the staff; (2) the Council may decide inside the pay law's grades; (3) the judicial pay law of the state is not in the corpus, so whom it names was not checked; the witness is conditional on that; (4) pay law čl. 58 keeps earlier laws only as far as they are not contrary to it. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.",
   "found_in": "MH-1859",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2517",
+    "theorem": "BihLaw.Findings.Bih2517.not_genuine"
+  },
+  "rejected_reason": "No conflict on either reading of pay law čl. 1, proved in Lean (MH-1878): BihLaw.Findings.Bih2517.not_genuine and no_collision_if_excluded. (a) If 'posebnim zakonom' in čl. 1 means only a law that sets the pay itself, the pay law covers the Secretariat's staff whom the judicial pay law does not name. Then its čl. 58 decides: earlier laws on pay apply only 'ako nisu u suprotnosti s ovim zakonom', so čl. 15 st. 8 of the Council's law (25/04) is not applied where the decision leaves the grade (displaced_in_witness), and inside the grade both are met (no_collision_within_grade). That the clause stops a special earlier law is an inference from its condition, as in BIH-2516. (b) If 'posebnim zakonom' includes the Council's law, the pay law does not cover them. Reading not taken: (a) with čl. 58 ordering nothing; then the earlier special and the later general law disagree (conflict_without_clause). Not checked: the judicial pay law of the state is not in the corpus, so whom it names is assumed."
 }

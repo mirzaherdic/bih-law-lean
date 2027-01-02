@@ -3,7 +3,7 @@
   "title": "Salary base of ministers, deputy ministers, members of parliament and of the Presidency of BiH after a late budget: the 2024 base (state Zakon o plaćama i naknadama u institucijama BiH čl. 7c) vs the base set for the current year, from the month after the budget is adopted (čl. 7 st. 6)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1859. Addressee: the institution that calculates the salary. Witness: a minister's salary for September 2026. The 2026 budget law was not adopted by 31 December 2025; it was published in 53/26 on 28 July 2026. By čl. 7 st. 6 the base set under st. 1 for 2026 applies from the month after adoption; by čl. 7c the base of 2024 is to be used. Two bases, one salary. Every post of čl. 7c is also named in čl. 7 st. 6 (which adds advisers and heads of cabinet, for whom there is no clash). Dates: čl. 7c was inserted by 20/25 (in force 12. 4. 2025, applied from the month after the 2025 budget) and has no end date, unlike čl. 7a and 7b; čl. 7 st. 6 was written by 41/26 (in force 24. 6. 2026, applied from 1. 1. 2026), which left čl. 7c standing. Priority: čl. 7c opens 'Izuzetno od člana 7. ovog zakona', an express exception to the whole of čl. 7. Against it stands that the later law named the same officials one by one and said which base applies to them and from when; if čl. 7c still governed, st. 6 would have no effect for any of them. Doubts: (1) the strongest: a court may let the express exception win and read st. 6 as a rule on the day only, with effect once čl. 7c is repealed, or for the posts čl. 7c does not name; (2) it may instead take 41/26 as an implied repeal of čl. 7c. Either reading decides the case, but the text does not say which. The base of 2024 is 600,00 KM (Council of Ministers' decision, 52/24), that of 2026 is 690,86 KM (48/25). Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.",
   "found_in": "MH-1859",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2514",
+    "theorem": "BihLaw.Findings.Bih2514.not_genuine"
+  },
+  "rejected_reason": "Settled by an express exception, proved in Lean (MH-1878): BihLaw.Findings.Bih2514.not_genuine. Čl. 7c opens 'Izuzetno od člana 7. ovog zakona', with no limit to a paragraph or a version of čl. 7, so for the posts it lists the base of 2024 is used and čl. 7 st. 6 does not govern (displaced_in_witness). 41/26 rewrote čl. 7 st. 4 to 6 and left čl. 7c and its opening words standing. St. 6 is not emptied: it still governs the advisers and heads of cabinet, whom čl. 7c does not name (st6_keeps_adviser). Reading not taken: the later st. 6 names the same officials one by one and so ended čl. 7c for them; then the base of the current year is the only one and nothing collides either (no_collision_if_7c_ended). So the reader may doubt which base is owed, but on neither reading are two owed. Without the opening words of čl. 7c the two bases would collide and the conflict would be genuine (conflict_without_clause)."
 }

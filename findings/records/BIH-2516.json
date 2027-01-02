@@ -3,7 +3,7 @@
   "title": "Pay of the staff of the Commission for Concessions of BiH: by criteria the Commission sets in its own rulebook (state Zakon o koncesijama čl. 10 st. 1) vs only by the pay grades and coefficients of the pay law (state Zakon o plaćama i naknadama u institucijama BiH čl. 22, 24, 56 st. 1 tač. a)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Found in MH-1859. Addressee: the Commission for Concessions and its chair, who heads the staff. Witness: the Commission's rulebook sets a criterion under which an expert adviser of the Commission gets a salary of coefficient 4,00. The concessions law empowers the Commission to set the criteria; the pay law allows 2,93 to 3,48 for that post, and a decision on pay not based on it is a misdemeanour. The Commission is a budget user (concessions law čl. 11), so čl. 1 and 2 a) of the pay law cover it, and čl. 21 (A3 to A5) names its members. Dates and priority: the concessions law's rule (32/02) is earlier and special; the pay law (50/08, in force 1. 7. 2008) is later and general. Its čl. 60 ends the pay provisions of ten named laws and does not name the concessions law. The same pair for the members of the Commission (čl. 10 st. 2, the Council of Ministers sets their pay) is not claimed: the later law names those posts itself. Doubts: (1) the Commission may use its power inside the pay law, for criteria within a grade, so that both are met; the words 'kriteriji za određivanje visine plaće' reach further; (2) pay law čl. 58 keeps earlier laws only until its bylaws and only if not contrary to it, which speaks for the later law without repealing anything by name. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.",
   "found_in": "MH-1859",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2516",
+    "theorem": "BihLaw.Findings.Bih2516.not_genuine"
+  },
+  "rejected_reason": "Settled by the pay law's own clause on earlier laws, proved in Lean (MH-1878): BihLaw.Findings.Bih2516.not_genuine. Pay law čl. 58 lets 'postojeći zakoni' on pay in the institutions of BiH apply until its bylaws, and only 'ako nisu u suprotnosti s ovim zakonom'. Concessions law čl. 10 st. 1 (32/02) is such a law, so where the Commission's criteria lead out of the pay grade it is not applied (displaced_in_witness); inside the grade both laws are met (no_collision_within_grade). That the clause stops a special earlier law is an inference from its condition: no clause says so in words. The act supports it: from 2009 pay is calculated 'isključivo' by its grades (čl. 59 st. 2), its tables name the Commission's members (čl. 21), and where an institution sets its own grades the law says so (čl. 23). Against it: čl. 60 ends the pay rules of ten named laws and not this one. Reading not taken: čl. 58 orders nothing; then the earlier special and the later general law disagree and the conflict is genuine (conflict_without_clause)."
 }

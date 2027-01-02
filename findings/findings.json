@@ -137593,7 +137593,7 @@
     "title": "Salary base of ministers, deputy ministers, members of parliament and of the Presidency of BiH after a late budget: the 2024 base (state Zakon o plaćama i naknadama u institucijama BiH čl. 7c) vs the base set for the current year, from the month after the budget is adopted (čl. 7 st. 6)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "high",
     "norms": [
       {
@@ -137626,14 +137626,19 @@
     ],
     "explanation": "Found in MH-1859. Addressee: the institution that calculates the salary. Witness: a minister's salary for September 2026. The 2026 budget law was not adopted by 31 December 2025; it was published in 53/26 on 28 July 2026. By čl. 7 st. 6 the base set under st. 1 for 2026 applies from the month after adoption; by čl. 7c the base of 2024 is to be used. Two bases, one salary. Every post of čl. 7c is also named in čl. 7 st. 6 (which adds advisers and heads of cabinet, for whom there is no clash). Dates: čl. 7c was inserted by 20/25 (in force 12. 4. 2025, applied from the month after the 2025 budget) and has no end date, unlike čl. 7a and 7b; čl. 7 st. 6 was written by 41/26 (in force 24. 6. 2026, applied from 1. 1. 2026), which left čl. 7c standing. Priority: čl. 7c opens 'Izuzetno od člana 7. ovog zakona', an express exception to the whole of čl. 7. Against it stands that the later law named the same officials one by one and said which base applies to them and from when; if čl. 7c still governed, st. 6 would have no effect for any of them. Doubts: (1) the strongest: a court may let the express exception win and read st. 6 as a rule on the day only, with effect once čl. 7c is repealed, or for the posts čl. 7c does not name; (2) it may instead take 41/26 as an implied repeal of čl. 7c. Either reading decides the case, but the text does not say which. The base of 2024 is 600,00 KM (Council of Ministers' decision, 52/24), that of 2026 is 690,86 KM (48/25). Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.",
     "found_in": "MH-1859",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2514",
+      "theorem": "BihLaw.Findings.Bih2514.not_genuine"
+    },
+    "rejected_reason": "Settled by an express exception, proved in Lean (MH-1878): BihLaw.Findings.Bih2514.not_genuine. Čl. 7c opens 'Izuzetno od člana 7. ovog zakona', with no limit to a paragraph or a version of čl. 7, so for the posts it lists the base of 2024 is used and čl. 7 st. 6 does not govern (displaced_in_witness). 41/26 rewrote čl. 7 st. 4 to 6 and left čl. 7c and its opening words standing. St. 6 is not emptied: it still governs the advisers and heads of cabinet, whom čl. 7c does not name (st6_keeps_adviser). Reading not taken: the later st. 6 names the same officials one by one and so ended čl. 7c for them; then the base of the current year is the only one and nothing collides either (no_collision_if_7c_ended). So the reader may doubt which base is owed, but on neither reading are two owed. Without the opening words of čl. 7c the two bases would collide and the conflict would be genuine (conflict_without_clause)."
   },
   {
     "id": "BIH-2515",
     "title": "Civil servant who sits on a selection commission of the Civil Service Agency during working hours: right to an allowance for the work (state Zakon o državnoj službi čl. 24 st. 4) vs no right to one (state Zakon o plaćama i naknadama u institucijama BiH čl. 39 st. 3)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -137664,16 +137669,21 @@
         "quote": "komisiju za izbor sačinjava pet članova, od kojih su dva člana državni službenici iz institucije na koju se javni konkurs odnosi"
       }
     ],
-    "explanation": "Found in MH-1859. Addressee: the Agency for Civil Service, which sets and pays the allowance; the head who approves one contrary to the pay law commits a misdemeanour (pay law čl. 56 st. 2). Witness: a civil servant of a ministry, paid from the budget of the institutions of BiH, is one of the two members from the institution and the commission interviews candidates on a working day. The civil service law gives every member the right to an allowance; the pay law denies it to members employed in budget institutions for work in working hours. Outside working hours, and for members employed elsewhere, there is no clash of this kind. Dates and priority: the civil service law's rule is the earlier one (12/02 with its first amendments) and special (these commissions); the pay law's st. 3 is later (88/15, in force 25. 11. 2015) and general for all bodies. No clause orders the two: čl. 24 has no reservation for the pay law, and pay law čl. 60 a) lists the provisions of the civil service law it ends without čl. 24. 18/24 rewrote čl. 24 st. 6 and left st. 4 as it was. Doubts: (1) a selection commission may not be one of the 'drugih radnih tijela' of čl. 39, which is an open term; st. 1 leaves their allowance to the Council of Ministers, while čl. 24 st. 4 leaves it to the Agency; against this doubt, the Council of Ministers' decision under čl. 39 (19/09, 10/12) counts among the working bodies those appointed under special laws for the selection of staff by public advertisement (čl. 1 tač. d) and ties their allowance to an act of the Agency (čl. 4 st. 1 tač. d), though it speaks of bodies the head of an institution appoints, and the Agency appoints the commission; (2) a reader may prefer lex specialis (the right stays) or lex posterior (it is gone). Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.",
+    "explanation": "Found in MH-1859. Addressee: the Agency for Civil Service, which sets and pays the allowance; the head who approves one contrary to the pay law commits a misdemeanour (pay law čl. 56 st. 2). Witness: a civil servant of a ministry, paid from the budget of the institutions of BiH, is one of the two members from the institution and the commission interviews candidates on a working day. The civil service law gives every member the right to an allowance; the pay law denies it to members employed in budget institutions for work in working hours. Outside working hours, and for members employed elsewhere, there is no clash of this kind. Dates and priority: the civil service law's rule is the earlier one (12/02 with its first amendments) and special (these commissions); the pay law's st. 3 is later (88/15, in force 25. 11. 2015) and general for all bodies. No clause orders the two: čl. 24 has no reservation for the pay law, and pay law čl. 60 a) lists the provisions of the civil service law it ends without čl. 24. 18/24 inserted čl. 24 st. 6 and left st. 4 as it was. Doubts: (1) a selection commission may not be one of the 'drugih radnih tijela' of čl. 39, which is an open term; st. 1 leaves their allowance to the Council of Ministers, while čl. 24 st. 4 leaves it to the Agency; against this doubt, the Council of Ministers' decision under čl. 39 (19/09, 10/12) counts among the working bodies those appointed under special laws for the selection of staff by public advertisement (čl. 1 tač. d) and ties their allowance to an act of the Agency (čl. 4 st. 1 tač. d), though it speaks of bodies the head of an institution appoints, and the Agency appoints the commission; (2) a reader may prefer lex specialis (the right stays) or lex posterior (it is gone). Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.",
     "found_in": "MH-1859",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2515",
+      "theorem": "BihLaw.Findings.Bih2515.not_genuine"
+    },
+    "rejected_reason": "Settled for the pay law, proved in Lean (MH-1878): BihLaw.Findings.Bih2515.settled and not_genuine. The two rules collide for a civil servant on a selection commission in working hours (collide), but they are of one order and rank, pay law čl. 39 st. 3 (88/15, in force 25 November 2015) is later than civil service law čl. 24 st. 4 (12/02, 19/02), and their conditions cross: čl. 24 st. 4 covers every member, also experts no budget institution employs, and all their work; čl. 39 st. 3 covers every working body, but only budget employees in working hours (not_narrower, not_narrower'). Lex posterior decides: no allowance for that work. The right stays for the other members and outside working hours (right_remains). 18/24 inserted čl. 24 st. 6 and did not write st. 4 again. Readings not taken: comparing only the part of čl. 24 st. 4 about budget employees in working hours would make it the narrower, earlier rule and the conflict genuine (genuine_if_split), but st. 4 makes no such split; if a selection commission is no 'drugo radno tijelo' of čl. 39, nothing collides (no_collision_if_no_working_body)."
   },
   {
     "id": "BIH-2516",
     "title": "Pay of the staff of the Commission for Concessions of BiH: by criteria the Commission sets in its own rulebook (state Zakon o koncesijama čl. 10 st. 1) vs only by the pay grades and coefficients of the pay law (state Zakon o plaćama i naknadama u institucijama BiH čl. 22, 24, 56 st. 1 tač. a)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -137724,14 +137734,19 @@
     ],
     "explanation": "Found in MH-1859. Addressee: the Commission for Concessions and its chair, who heads the staff. Witness: the Commission's rulebook sets a criterion under which an expert adviser of the Commission gets a salary of coefficient 4,00. The concessions law empowers the Commission to set the criteria; the pay law allows 2,93 to 3,48 for that post, and a decision on pay not based on it is a misdemeanour. The Commission is a budget user (concessions law čl. 11), so čl. 1 and 2 a) of the pay law cover it, and čl. 21 (A3 to A5) names its members. Dates and priority: the concessions law's rule (32/02) is earlier and special; the pay law (50/08, in force 1. 7. 2008) is later and general. Its čl. 60 ends the pay provisions of ten named laws and does not name the concessions law. The same pair for the members of the Commission (čl. 10 st. 2, the Council of Ministers sets their pay) is not claimed: the later law names those posts itself. Doubts: (1) the Commission may use its power inside the pay law, for criteria within a grade, so that both are met; the words 'kriteriji za određivanje visine plaće' reach further; (2) pay law čl. 58 keeps earlier laws only until its bylaws and only if not contrary to it, which speaks for the later law without repealing anything by name. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.",
     "found_in": "MH-1859",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2516",
+      "theorem": "BihLaw.Findings.Bih2516.not_genuine"
+    },
+    "rejected_reason": "Settled by the pay law's own clause on earlier laws, proved in Lean (MH-1878): BihLaw.Findings.Bih2516.not_genuine. Pay law čl. 58 lets 'postojeći zakoni' on pay in the institutions of BiH apply until its bylaws, and only 'ako nisu u suprotnosti s ovim zakonom'. Concessions law čl. 10 st. 1 (32/02) is such a law, so where the Commission's criteria lead out of the pay grade it is not applied (displaced_in_witness); inside the grade both laws are met (no_collision_within_grade). That the clause stops a special earlier law is an inference from its condition: no clause says so in words. The act supports it: from 2009 pay is calculated 'isključivo' by its grades (čl. 59 st. 2), its tables name the Commission's members (čl. 21), and where an institution sets its own grades the law says so (čl. 23). Against it: čl. 60 ends the pay rules of ten named laws and not this one. Reading not taken: čl. 58 orders nothing; then the earlier special and the later general law disagree and the conflict is genuine (conflict_without_clause)."
   },
   {
     "id": "BIH-2517",
     "title": "Pay of the staff of the Secretariat of the High Judicial and Prosecutorial Council whom the judicial pay law does not name: decided by the Council in agreement with the Council of Ministers (state Zakon o VSTV čl. 15 st. 8) vs fixed by the grades and coefficients of the pay law (state Zakon o plaćama i naknadama u institucijama BiH čl. 1, 22, 24)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -137773,7 +137788,12 @@
     ],
     "explanation": "Found in MH-1859. Addressee: the High Judicial and Prosecutorial Council and the director of its Secretariat. Witness: a clerk with secondary education (referent) in the Secretariat, not named in the judicial pay law. The Council and the Council of Ministers decide on a salary of coefficient 2,20; the pay law allows 1,69 to 1,79. Dates and priority: čl. 15 st. 8 is of 25/04 and special (one body's staff); the pay law (in force 1. 7. 2008) is later and general. The exception in its čl. 1 is for pay set by a special law; čl. 15 st. 8 sets none and speaks of exactly those whom that special law does not name. Pay law čl. 60 ends pay provisions of ten named laws, not this one; later amendments of the Council's law (63/23, 9/24, 50/24) left st. 8 standing. Doubts: (1) 'posebnim zakonom' in čl. 1 may be read to include the Council's law itself, which would exempt the staff; (2) the Council may decide inside the pay law's grades; (3) the judicial pay law of the state is not in the corpus, so whom it names was not checked; the witness is conditional on that; (4) pay law čl. 58 keeps earlier laws only as far as they are not contrary to it. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.",
     "found_in": "MH-1859",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2517",
+      "theorem": "BihLaw.Findings.Bih2517.not_genuine"
+    },
+    "rejected_reason": "No conflict on either reading of pay law čl. 1, proved in Lean (MH-1878): BihLaw.Findings.Bih2517.not_genuine and no_collision_if_excluded. (a) If 'posebnim zakonom' in čl. 1 means only a law that sets the pay itself, the pay law covers the Secretariat's staff whom the judicial pay law does not name. Then its čl. 58 decides: earlier laws on pay apply only 'ako nisu u suprotnosti s ovim zakonom', so čl. 15 st. 8 of the Council's law (25/04) is not applied where the decision leaves the grade (displaced_in_witness), and inside the grade both are met (no_collision_within_grade). That the clause stops a special earlier law is an inference from its condition, as in BIH-2516. (b) If 'posebnim zakonom' includes the Council's law, the pay law does not cover them. Reading not taken: (a) with čl. 58 ordering nothing; then the earlier special and the later general law disagree (conflict_without_clause). Not checked: the judicial pay law of the state is not in the corpus, so whom it names is assumed."
   },
   {
     "id": "BIH-2518",
@@ -137802,13 +137822,17 @@
         "quote": "Institucija Bosne i Hercegovine, u smislu ovog zakona, predstavlja budžetskog korisnika koji se finansira iz budžeta institucija Bosne i Hercegovine i međunarodnih obaveza Bosne i Hercegovine"
       }
     ],
-    "explanation": "Found in MH-1859. Addressee: a state body with its own income, for example a regulator financed from fees. Witness: such a body on 31 December 2009. By čl. 2 a) it is not an institution of BiH 'u smislu ovog zakona', so čl. 61 has no addressee; by its own words čl. 61 is written for just these bodies. čl. 2 b) defines the budget as the budget of the institutions of BiH, so 'budžet' in čl. 61 is the same one. Doubts: (1) the obvious purpose of čl. 61 is that the word has its ordinary sense there, and a court would read it so; (2) the time limit is long past, so the duty matters only for a body that never complied. čl. 1 also limits the law to institutions financed from the budget. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.",
+    "explanation": "Found in MH-1859. Addressee: a state body with its own income, for example a regulator financed from fees. Witness: such a body on 31 December 2009. By čl. 2 a) it is not an institution of BiH 'u smislu ovog zakona', so čl. 61 has no addressee; by its own words čl. 61 is written for just these bodies. čl. 2 b) defines the budget as the budget of the institutions of BiH, so 'budžet' in čl. 61 is the same one. Doubts: (1) the obvious purpose of čl. 61 is that the word has its ordinary sense there, and a court would read it so; (2) the time limit is long past, so the duty matters only for a body that never complied. čl. 1 also limits the law to institutions financed from the budget. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project. Proved once in Lean (MH-1878): BihLaw.Findings.Bih2518.defect (DeadRule), with both terms of čl. 61 in the meaning of čl. 2. Control: with 'institucije' in the ordinary sense, any body of the state, the rule has a case (live_in_ordinary_sense); čl. 2 tač. a says 'u smislu ovog zakona' and čl. 61 has no words that depart from it.",
     "found_in": "MH-1859",
     "found_at": "2026-12-25",
     "defect": {
       "rule_norm": 1,
       "condition": "koje se ne finansiraju iz budžeta",
       "why_unsatisfiable": "čl. 2 a) defines an institution of BiH, for the whole law, as a budget user financed from the budget of the institutions of BiH; no institution in that sense is not financed from the budget"
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih2518",
+      "theorem": "BihLaw.Findings.Bih2518.defect"
     }
   },
   {

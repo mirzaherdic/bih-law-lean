@@ -25,12 +25,16 @@
       "quote": "Institucija Bosne i Hercegovine, u smislu ovog zakona, predstavlja budžetskog korisnika koji se finansira iz budžeta institucija Bosne i Hercegovine i međunarodnih obaveza Bosne i Hercegovine"
     }
   ],
-  "explanation": "Found in MH-1859. Addressee: a state body with its own income, for example a regulator financed from fees. Witness: such a body on 31 December 2009. By čl. 2 a) it is not an institution of BiH 'u smislu ovog zakona', so čl. 61 has no addressee; by its own words čl. 61 is written for just these bodies. čl. 2 b) defines the budget as the budget of the institutions of BiH, so 'budžet' in čl. 61 is the same one. Doubts: (1) the obvious purpose of čl. 61 is that the word has its ordinary sense there, and a court would read it so; (2) the time limit is long past, so the duty matters only for a body that never complied. čl. 1 also limits the law to institutions financed from the budget. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.",
+  "explanation": "Found in MH-1859. Addressee: a state body with its own income, for example a regulator financed from fees. Witness: such a body on 31 December 2009. By čl. 2 a) it is not an institution of BiH 'u smislu ovog zakona', so čl. 61 has no addressee; by its own words čl. 61 is written for just these bodies. čl. 2 b) defines the budget as the budget of the institutions of BiH, so 'budžet' in čl. 61 is the same one. Doubts: (1) the obvious purpose of čl. 61 is that the word has its ordinary sense there, and a court would read it so; (2) the time limit is long past, so the duty matters only for a body that never complied. čl. 1 also limits the law to institutions financed from the budget. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project. Proved once in Lean (MH-1878): BihLaw.Findings.Bih2518.defect (DeadRule), with both terms of čl. 61 in the meaning of čl. 2. Control: with 'institucije' in the ordinary sense, any body of the state, the rule has a case (live_in_ordinary_sense); čl. 2 tač. a says 'u smislu ovog zakona' and čl. 61 has no words that depart from it.",
   "found_in": "MH-1859",
   "found_at": "2026-12-25",
   "defect": {
     "rule_norm": 1,
     "condition": "koje se ne finansiraju iz budžeta",
     "why_unsatisfiable": "čl. 2 a) defines an institution of BiH, for the whole law, as a budget user financed from the budget of the institutions of BiH; no institution in that sense is not financed from the budget"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2518",
+    "theorem": "BihLaw.Findings.Bih2518.defect"
   }
 }

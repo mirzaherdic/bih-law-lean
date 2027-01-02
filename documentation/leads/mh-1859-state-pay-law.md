@@ -77,4 +77,4 @@ stav (1)"; čl. 7 st. 7 sends to st. 4 and 5, whose content 41/26 changed; čl. 
 
 **Not read**: the bylaws of the Council of Ministers on pay, the judicial pay law of the state and the decisions on the base; none is in `corpus/`.
 
-Certify: MH-1878 (BIH-2514 to 2518); the two gaps stay candidates. Bylaws: MH-1879.
+Certify: MH-1878 (BIH-2514 to 2517 rejected, BIH-2518 proved once); the two gaps stay candidates. Bylaws: MH-1879.
