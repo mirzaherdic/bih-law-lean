@@ -60,6 +60,8 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A cantonal list of rights that leaves one out** (BIH-4334, rejected) refuses nothing where it has no 'samo' and the canton's law has the rights carried out under the federal law too. An inference: prove the closed list as a control.
 - **A cantonal law that has the Government set a base, against a federal law that fixes it** (West Herzegovina Canton, 60/23 čl. 16; MH-3788, BIH-4456, rejected): it names who sets it, not how high; only a decision with another figure can collide.
   An inference: prove the free choice as a control. A fixed share of that base still collides with another federal share (BIH-4455, certified): give the base the federal level in the witness.
+  **The same the other way round** (a federal law has the municipal body set the working hours of restaurants, a cantonal law lets it add two hours to 24.00; MH-2077, BIH-2990, rejected): who decides is the federal rule, how far the
+  cantonal one, and a decision within the limit keeps both. An inference: prove the free choice as a control. Look whether the limit leaves the body something to decide, and for words on a free choice ('samostalno', 'slobodno').
 
 - **A cantonal rule on a federal right that is milder than the federal bar** (West Herzegovina, 60/23 čl. 4, 14 st. 1; MH-3967, BIH-4463, proved twice): whether leaving the right is one of the widenings čl. 4 leaves to the cantons is open, and no clause
   decides. Prove both; the finding stays a `candidate`. It does not reach a rule that gives less (BIH-4455) or only names another payer or recipient (BIH-4459, 4460, certified). Read a federal amount as a floor there: cantons may give more.

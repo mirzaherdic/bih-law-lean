@@ -107,7 +107,7 @@ alone (its gazette was not searched for the title). Both laws read whole, compar
 | HNK čl. 7 st. 1 and FU čl. 11 st. 2 | **No conflict**, as for K10. |
 | HNK čl. 7 st. 6 to 8 and FU čl. 66, HU čl. 64 st. 1 f) | **No conflict.** The public order law fines no breach of hours. Its čl. 8 st. 6 to 8 let the police warn, order and close for up to seven days, a measure beside the fine. |
 | HNK čl. 7 st. 1 (the municipality lays down the hours, no limit) and HU čl. 9 (hours fixed by law, two hours more by decision) | **Dropped.** Laws of one Assembly; HU is later and special for catering. Čl. 7 keeps trade and places that do no catering. Čl. 8 st. 6 speaks of the municipal 'odluka o radnom vremenu': where the hours now follow from HU itself and no decision was made, its words do not fit. A gap in the police's power, not a contradiction. |
-| FU čl. 11 st. 2 and HU čl. 9 st. 1 a), 2 | **BIH-2990.** The federal law lets the municipal body set the hours without a limit; the cantonal law lets it add two hours to 24.00. The doubts (shared competence for tourism, no clause of precedence) are in the `explanation`. |
+| FU čl. 11 st. 2 and HU čl. 9 st. 1 a), 2 | **BIH-2990.** The federal law lets the municipal body set the hours without a limit; the cantonal law lets it add two hours to 24.00. The doubts (shared competence for tourism, no clause of precedence) are in the `explanation`. Rejected in MH-2077: FU names who sets the hours, not which; a decision within HU's limit keeps both. |
 | Fines for breaking the hours: FU čl. 66 (500–5.000 KM for a company) and HU čl. 64 (1.000–10.000 KM) | **Dropped.** Laws of two bodies: two misdemeanours (`docs/method/conflicts.md`, "Two fine ranges for one act"). |
 
 ## Not decided
