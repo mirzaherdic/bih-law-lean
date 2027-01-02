@@ -277,7 +277,7 @@ No norms yet. Leads read in the texts while ingesting, not searched or decided:
 
 Acts: `brcko/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti-brcko-distrikta-bosne-i-hercegovine` (41/20), `brcko/zakon-o-zabrani-pusenja-i-drugih-oblika-upotrebe-duhana-i-duhanskih-proizvoda-na-javnim-mjestima-u-brcko-distriktu-bosne-i-hercegovine` (53/17, 32/19)
 
-Ingested, no norms. Wrong references as printed are in each `meta.json`; the linter reports none, since their targets exist. Leads read in the text while ingesting, not searched or decided:
+Norms: MH-3386 (516 and 53; `scripts/corpus/brcko_public_health_norms.py`). Wrong references as printed are in each `meta.json`; the linter reports none, since their targets exist. Leads read in the text while ingesting, not searched or decided:
 
 - **41/20, hepatitis B and refusal**: čl. 64 st. 1 tač. b fines a person who refuses vaccination against hepatitis B, st. 2 a parent who refuses a child's; for an adult who refuses another compulsory vaccination
   (čl. 32 st. 5 c, čl. 33, čl. 34 st. 1) no fine is named, although čl. 32 st. 1 allows no refusal.
@@ -290,6 +290,12 @@ Ingested, no norms. Wrong references as printed are in each `meta.json`; the lin
 - **53/17, small bars**: čl. 6 st. 2 lets premises to 50 m² choose to be for smokers 'izuzetno od stava 1', the duty to put up the sign; čl. 7, 'Izuzeci od zabrane', does not name them.
 - **53/17, duties without a fine**: warning, refusing service and calling the Police (čl. 6 st. 4, 5). The report goes to the Police, while the measures are the inspectors' (čl. 9).
 - **Fines** of both laws against čl. 12 of the misdemeanour law (`brcko/zakon-o-prekrsajima-brcko-distrikta-bih`).
+- Read while extracting norms (MH-3386), not searched or decided:
+  - **41/20, quarantine without a fine**: čl. 27 st. 5 binds the person in quarantine; čl. 64 st. 1 fines only refusing isolation (a, čl. 29) and health supervision (c, čl. 41).
+  - **41/20, fines without a duty**: čl. 62 st. 1 tač. j fines a legal person for not sterilising equipment, citing čl. 38, which binds health institutions and gives the control to the
+    Sub-department; tač. l fines not controlling the use of protective equipment, citing čl. 43, which names no such duty.
+  - **41/20, laboratories**: čl. 60 st. 1 tač. k bans laboratory testing without naming a ground; tač. l names them.
+  - **41/20, health worker's fine**: čl. 61 st. 3 joins not reporting and not taking measures with 'i'.
 
 ## Foreign exchange and payment transactions (MH-3141)
 

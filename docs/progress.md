@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3386 · Extracted the norms of the Brčko laws on infectious diseases (41/20, 516 norms) and on the smoking ban (53/17 with 32/19, 53 norms), every paragraph and item linked; the candidate search is MH-3387
 - 2027-01-02 · MH-3316 · Norms of the MEDICRIME Convention (89) and the WHO Framework Convention on Tobacco Control (131), the provisions that bind a legislator or an authority; validity dates of both; the Bosnian print compared with the English texts
 - 2027-01-02 · MH-3390 · Ingested the List of medical devices of the Sarajevo Canton decree 22/20 (Lista A to F, 203 rows) with the edits of six amending decrees; filed MH-3612 (norms) and MH-3613 (share decision 35/26).
 - 2027-01-02 · MH-3395 · Ingested the five West Herzegovina laws on the public health institute and the health centres of Ljubuški, Široki Brijeg, Grude and Posušje (35/23), 2/25 applied to two of them; filed MH-3614 (norms) and MH-3615 (search).

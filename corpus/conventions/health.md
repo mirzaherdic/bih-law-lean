@@ -43,6 +43,13 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   read as the amending act where it dates a deadline, and the condition says so. Articles printed "Član 24 brisan Zakonom o
   izmjenama …" (Brčko Zakon o zdravstvenom osiguranju 19/20) are deleted articles like "Član brisan …" (`check_norms.REPEALED`).
 
+- Brčko laws on infectious diseases and on the smoking ban (MH-3386, 41/20 and 53/17) add `Sub-department of Public Health (Pododjeljenje za javno
+  zdravstvo)`, `health care institution (JZU Zdravstveni centar Brčko)`, `authorised DDD contractor (…)` (the two together), `person under sanitary
+  supervision (…)`, `veterinary organisation (…)` and, for smoking, `owner or user of the premises (…)`. An obligatory vaccination is an `obligation` of
+  the person to be vaccinated, its refusal a `prohibition`. Items 'aa)' to 'uu)' are norms on the paragraph ("(item aa) …"). A fine whose bracket cites the wrong
+  paragraph has the condition "reference as printed: …". Value keys: `interval_months`, `interval_years`, `interval_days`, `notice_hours_min`,
+  `area_m2_max`, `days_after_publication`; `deadline_date` holds a yearly day in words ("31 March of the current year").
+
 - Health insurance bylaws (MH-126) use the MH-125 addressees and the bylaw conventions of MH-70, MH-76 and MH-113. The
   fund's or ministry's organ follows the word: `health insurance fund (director; direktor Fonda)`, `health insurance fund
   (head of branch office)`, `health insurance fund (Commission …)`, `medical commission (first-instance; …)` / `(second-

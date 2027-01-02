@@ -145,6 +145,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Foster care bylaws (MH-1568, 31/18 and 35/18) | `conventions/family.md` |
 | Training programme of foster carers (MH-1573) | `conventions/family.md` |
 | Health insurance and health care laws (MH-125) | `conventions/health.md` |
+| Brčko laws on infectious diseases and on the smoking ban (MH-3386, 41/20 and 53/17) | `conventions/health.md` |
 | Health insurance bylaws (MH-126) | `conventions/health.md` |
 | Treaties on medicines and tobacco (MH-3316, the MEDICRIME Convention and the WHO Framework Convention on Tobacco Control) | `conventions/health.md` |
 | The cantonal health care law of Kanton 10 / Hercegbosanska županija (MH-231 …) | `conventions/health.md` |
