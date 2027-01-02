@@ -1,0 +1,256 @@
+{
+ "issue": "MH-2836",
+ "kind": "sweep",
+ "title": "State, RS and Brčko criminal codes, RS and Brčko criminal procedure, RS juvenile and execution of sanctions laws: amendment regression",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "state/krivicni-zakon-bosne-i-hercegovine",
+   "fingerprint": "50b1861f7dcdf2849f283f7cc97c0d52351cd0a14a5a711863f334088f09b735",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/krivicni-zakonik-republike-srpske",
+   "fingerprint": "33c177496e327519b90719509a6aecdbf7416ea7ed0894b4f9dfa5b638c1aa95",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "040ba36f6619e42a913e3da0201f46b6113a6473a8c5da555bf17b3b9efa7cf9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-krivicnom-postupku-republike-srpske",
+   "fingerprint": "65cf423dcfc6f1b6bb68ca6b06d26bcf8b51f24e2da48ece0836e0c23be9e148",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "2fec164e6635ffe182e24a0038b22fcde8463a9f7a310e4661b6226b711f969d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+   "fingerprint": "ff836de6e5df66743890f164b0ee0c3ce2974ca7da29791833a255709f304dc8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+   "fingerprint": "929e34cff27bba5b767348f5d4638ba66aca7fb2f4b6711c0884036b9ea78e1c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "state KZ čl. 1, 53, 109, 193a, 209",
+     "RS KZ čl. 46, 46b, 70, 321a, 414",
+     "Brčko KZ čl. 2, 44, 368, 394",
+     "RS ZKP čl. 149, 200, 311, 328, 333",
+     "Brčko ZKP čl. 84, 117, 135",
+     "RS ZDM čl. 26, 51, 53, 60–62, 66–66g",
+     "RS ZIKS čl. 142, 190"
+    ],
+    "note": "Only provisions an amendment touched or that cite them, as far as a broken reference or a deleted rule could make two norms collide: the pairs are in the leads. The whole comparison is that of MH-2341, 2345, 2347, 2623, 2830, 2831.",
+    "evidence": [
+     "documentation/leads/mh-2836-amendment-regression.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "state KZ čl. 53 st. 2–5"
+    ],
+    "note": "The rules for one sentence whose letters 8/10 left behind set limits by a sum of sentences fixed by the court, a computed value no schedule holds. Other finite cases of these acts are for MH-2837 and MH-2838.",
+    "evidence": [
+     "documentation/leads/mh-2836-amendment-regression.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "state KZ čl. 53 st. 2–5"
+    ],
+    "note": "The limits are sums of the sentences fixed in the case. Other amounts and limits of these acts are for MH-2837 and MH-2838.",
+    "evidence": [
+     "documentation/leads/mh-2836-amendment-regression.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "provisions": [
+     "state KZ čl. 53 st. 2–5",
+     "RS ZDM čl. 51 st. 1"
+    ],
+    "note": "Only rules whose reference or term an amendment left behind: each keeps cases. Nothing else was searched here.",
+    "evidence": [
+     "documentation/leads/mh-2836-amendment-regression.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/krivicni-zakon-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "state KZ čl. 53 st. 3–5"
+    ],
+    "note": "Only the duties whose reference an amendment broke: the court can meet each, under the points' own conditions. Nothing else was searched here.",
+    "evidence": [
+     "documentation/leads/mh-2836-amendment-regression.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Brčko KZ čl. 2 (all)"
+    ],
+    "note": "Only the definitions 14/24 rewrote: no term defined twice; the circles are a term used beside other words of its definition. St. 12 cites the wrong paragraph for 'vojno lice', a mechanical error.",
+    "evidence": [
+     "documentation/leads/mh-2836-amendment-regression.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+     "rs/zakon-o-krivicnom-postupku-republike-srpske"
+    ],
+    "provisions": [
+     "RS ZDM čl. 51 st. 1",
+     "RS ZKP čl. 200"
+    ],
+    "note": "Only what the change of 'dugotrajni zatvor' in the code and the deletion of čl. 200 st. 4 left: no provision takes up a case without an outcome. Nothing else was searched here.",
+    "evidence": [
+     "documentation/leads/mh-2836-amendment-regression.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "provisions": [
+     "Brčko ZKP čl. 84, 117",
+     "RS ZDM čl. 51 st. 1"
+    ],
+    "note": "Only the lists and the limit that name offences or a penalty an amendment removed: they still serve acts committed before. Nothing else was searched here.",
+    "evidence": [
+     "documentation/leads/mh-2836-amendment-regression.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "state KZ čl. 53",
+     "RS KZ čl. 46",
+     "RS ZIKS čl. 190",
+     "Brčko ZKP čl. 135"
+    ],
+    "note": "The provisions the amendments broke put no several demands on one body or text.",
+    "evidence": [
+     "documentation/leads/mh-2836-amendment-regression.md"
+    ]
+   }
+  ],
+  "amendment_regression": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/lint/constitution_base.py state-kz corpus/state/krivicni-zakon-bosne-i-hercegovine/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/state/krivicni-zakon-bosne-i-hercegovine/raw/before/base.jsonl --meta corpus/state/krivicni-zakon-bosne-i-hercegovine/meta.json --edits corpus/state/krivicni-zakon-bosne-i-hercegovine/raw/before/edits.json --rel state/krivicni-zakon-bosne-i-hercegovine",
+     "python3 scripts/lint/constitution_base.py rs-kz corpus/rs/krivicni-zakonik-republike-srpske/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/rs/krivicni-zakonik-republike-srpske/raw/before/base.jsonl --meta corpus/rs/krivicni-zakonik-republike-srpske/meta.json --edits corpus/rs/krivicni-zakonik-republike-srpske/raw/before/edits.json --rel rs/krivicni-zakonik-republike-srpske",
+     "python3 scripts/lint/constitution_base.py brcko-kz corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine/raw/before/base.jsonl --meta corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine/meta.json --edits corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine/raw/before/edits.json --rel brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "python3 scripts/lint/constitution_base.py rs-zkp corpus/rs/zakon-o-krivicnom-postupku-republike-srpske/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/rs/zakon-o-krivicnom-postupku-republike-srpske/raw/before/base.jsonl --meta corpus/rs/zakon-o-krivicnom-postupku-republike-srpske/meta.json --edits corpus/rs/zakon-o-krivicnom-postupku-republike-srpske/raw/before/edits.json --rel rs/zakon-o-krivicnom-postupku-republike-srpske",
+     "python3 scripts/lint/constitution_base.py brcko-zkp corpus/brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine/raw/before/base.jsonl --meta corpus/brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine/meta.json --edits corpus/brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine/raw/before/edits.json --rel brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "python3 scripts/lint/constitution_base.py rs-zdm corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku/raw/before/base.jsonl --meta corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku/meta.json --edits corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku/raw/before/edits.json --rel rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+     "python3 scripts/lint/constitution_base.py rs-ziks corpus/rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske/raw/before/base.jsonl --meta corpus/rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske/meta.json --edits corpus/rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske/raw/before/edits.json --rel rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske"
+    ],
+    "provisions": [
+     "every edit of each act's amend.py edit list"
+    ],
+    "note": "Forward from the first text of each ingest recipe (382, 173, 83, 135, 32, 144 and 91 edits), whole and per amending act. New and stale: state KZ čl. 53 (3 letters, 8/10) and, in the steps, čl. 1, 193a (čl. 209 since put right); RS KZ čl. 46, 414 (15/21); Brčko ZKP čl. 135 (3/19); RS ZIKS čl. 190 (55/23); Brčko KZ, RS ZKP, RS ZDM none. All mechanical, none makes two norms collide.",
+    "evidence": [
+     "documentation/leads/mh-2836-amendment-regression.md"
+    ]
+   }
+  ]
+ }
+}
