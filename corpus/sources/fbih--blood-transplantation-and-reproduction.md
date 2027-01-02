@@ -18,12 +18,10 @@ Built by `scripts/corpus/fbih_blood_transplantation.py` on 2026-12-29. FMOH is `
 
 ### Bylaws not ingested, with a free text
 
+The four rulebooks on blood that stood here are ingested (next section, MH-3342).
+
 | Act | Gazette | Where |
 |---|---|---|
-| Quality and safety of blood | 78/11 | node 7594, KS `broj%252078%2520od%252011%2520sigurnost%2520krvi.pdf` |
-| Special technical requirements for blood | 78/11; 79/14 | node 7595 (old font, words run together); the amendment is linked there as `izmjena_pravilnika_o_krvi.pdf` |
-| Tracking of blood, adverse events | 78/11 | node 7593 |
-| Education of nurses in transfusion | 29/11 | node 7608, KS `23%2520broj%252029%2520od%252011.pdf`; its amendment 99/21 was not found |
 | Premises, equipment and staff for transplantation | 21/14; 22/16 | node 7550, `transpl.pdf` and `broj022.pdf_obim_za_tranplantaciju.pdf` |
 | Cooperation in exchange of organs | 101/13 | node 7557, `101.pdf` |
 | Supervision of tissue banks | 90/12 | node 7590 |
@@ -41,3 +39,28 @@ Searched on 2026-12-29: fmoh.gov.ba (laws, rulebooks, its `LISTA PROPISA` files)
 
 - Transplantation: 3/14 (four rulebooks), 9/14 (two), 15/14 (two), 25/10 (commission), 35/18 (testing criteria, amendment), 21/18 (form of the statement against donation), 9/19 (serious adverse events), 42/19 (brain death, amendment).
 - Blood: 99/21 (education of nurses, amendment). Stem cells: 88/26 of 11. 11. 2026.
+
+## FBiH bylaws on blood (MH-3342)
+
+Read on 2. 1. 2027. Recipe: `scripts/corpus/fbih_blood_bylaws.py`; the facts on each text are in the acts' `meta.json`.
+
+| Act | Gazette | File, under `https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/` |
+|---|---|---|
+| Quality and safety of blood | 78/11 | `broj%252078%2520od%252011%2520sigurnost%2520krvi.pdf` (node 7594) |
+| Special technical requirements | 78/11; 79/14 | `broj%252078%2520od%252011%2520zahtjevi%2520krvi.pdf`; `izmjena_pravilnika_o_krvi.pdf` (node 7595) |
+| Tracking of blood, adverse events | 78/11 | `broj%252078%2520od%252011%2520sistem%2520pra%25C4%2587enja.pdf` (node 7593) |
+| Education of nurses in transfusion | 29/11 | `23%2520broj%252029%2520od%252011.pdf` (node 7608) |
+
+- **The files** are gazette pages in the old "YU" font. Their annexes are pictures, stored upside down in the PDF; they were
+  transcribed by hand from renderings (`scripts/corpus/transcribed/`).
+- **Amendments.** The act lists of Službene novine FBiH 2011–2026 name only 79/14 (26. 9. 2014, technical requirements) and
+  99/21 (8. 12. 2021, education). Issues 2012/072, 2018/090, 2019/059, 061, 2022/004 and 005 are not conclusive. The lists are
+  not complete: the one of 78/11 leaves out the three rulebooks it published.
+- **Second source.** The Federal Ministry's lists of health regulations, of 17. 2. 2023
+  (`https://fmoh.gov.ba/uploads/files/17022023-LISTA PROPISA -ZDRAVSTVO.pdf`) and updated on 20. 7. 2023
+  (`https://fmoh.gov.ba/uploads/files/LISTA PROPISA - za WEB -azurirana 20072023.pdf`), give the same amendments, and none for
+  the rulebook on premises of transfusion centres (29/11).
+- **Not found: 99/21**, the amendment of the rulebook on education. Searched: two web searches by title and issue, the Federal
+  Ministry's site, the health ministry of Kanton Sarajevo (node 7608 has only 29/11) and the main and legislation pages of
+  uip-zzh.com. The act holds the text of 2011, which says so in its `meta.json`; nothing may be concluded from it
+  for the time after 8. 12. 2021.

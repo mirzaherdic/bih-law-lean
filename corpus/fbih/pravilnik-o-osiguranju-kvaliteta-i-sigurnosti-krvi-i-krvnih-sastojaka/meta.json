@@ -1,0 +1,26 @@
+{
+  "title": "Pravilnik o osiguranju kvaliteta i sigurnosti krvi i krvnih sastojaka",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 78/11",
+  "source_urls": [
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/broj%252078%2520od%252011%2520sigurnost%2520krvi.pdf"
+  ],
+  "fetched_at": "2027-01-02T05:46:06Z",
+  "consolidated": false,
+  "articles": 75,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Rulebook of the Federal Minister of Health, no. 01-37-8005-2/11, on the basis of čl. 18 st. 2 of Zakon o krvi i krvnim sastojcima (9/10); Službene novine Federacije BiH 78/11 of 16. 11. 2011, in force on the eighth day after publication (čl. 75), 24. 11. 2011.",
+    "Text: gazette pages posted by the Ministry of Health of Kanton Sarajevo, with an old Yugoslav font decoded by scripts/corpus/yu_font.py (scripts/corpus/fbih_blood_bylaws.py). Only the Bosnian text is posted, so there is no second text to compare with. The preamble and the signature are left out.",
+    "Amendments: none found. Checked in two places. (1) The Federal Ministry of Health's list of regulations, updated 20. 7. 2023 (fmoh.gov.ba, 'LISTA PROPISA - za WEB'), names the gazettes of every rulebook under the law. (2) The act lists of Službene novine FBiH 2011–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih; read 2027-01-02, MH-3342). The act lists are not complete: that of 78/11 leaves out the three rulebooks on blood printed in it, and 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 list no act. A change after July 2023 missing from the lists would not show.",
+    "The annexes are pictures in the gazette pages. They were transcribed by hand (MH-3342, scripts/corpus/transcribed/fbih-pravilnik-o-osiguranju-kvaliteta-krvi-78-11-prilozi.txt) from enlarged renderings, one paragraph per printed line or table row, cells joined by ' | ', `___` for a blank. They are forms; the drawn layout is not kept and empty cells to fill in are left out.",
+    "Corrected: the title 'V. PROSTORI', printed spaced, and the line break before '– datum' in čl. 49. Kept as printed: 'zaposlene osobe krv i krvne sastojke' without a comma (čl. 21), 'u evidenciju i člana 60.' for 'iz člana 60.' (čl. 62), 'prema kritičnosti' (čl. 71), the same paragraph twice as st. 1 and st. 6 of čl. 35, and the form 'Zaprimanje i prerada reklamacija' of čl. 71, which Prilog 2 calls 'Zaprimanje i obrada reklamacija'.",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'); list items ('–', cited as 'alineja', '1.') follow after line breaks. Titles printed between articles are in `section`."
+  ],
+  "published": {
+    "issue": "78/11",
+    "date": "2011-11-16",
+    "source": "date on the gazette pages and in the issue list on sluzbenilist.ba, whose act list of 78/11 leaves the Ministry's rulebooks out (MH-3342)"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Pravilnik o sistemu praćenja krvi i krvnih sastojaka i ozbiljnih štetnih događaja i ozbiljnih štetnih reakcija",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 78/11",
+  "source_urls": [
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/broj%252078%2520od%252011%2520sistem%2520pra%25C4%2587enja.pdf"
+  ],
+  "fetched_at": "2027-01-02T05:46:08Z",
+  "consolidated": false,
+  "articles": 18,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Rulebook of the Federal Minister of Health, no. 01-37-8005-3/11, on the basis of čl. 43 of Zakon o krvi i krvnim sastojcima (9/10); Službene novine Federacije BiH 78/11 of 16. 11. 2011, in force on the eighth day after publication (čl. 18), 24. 11. 2011.",
+    "Text: gazette pages posted by the Ministry of Health of Kanton Sarajevo, with an old Yugoslav font decoded by scripts/corpus/yu_font.py (scripts/corpus/fbih_blood_bylaws.py). Only the Bosnian text is posted, so there is no second text to compare with. The preamble and the signature are left out.",
+    "Amendments: none found. Checked in two places. (1) The Federal Ministry of Health's list of regulations, updated 20. 7. 2023 (fmoh.gov.ba, 'LISTA PROPISA - za WEB'), names the gazettes of every rulebook under the law. (2) The act lists of Službene novine FBiH 2011–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih; read 2027-01-02, MH-3342). The act lists are not complete: that of 78/11 leaves out the three rulebooks on blood printed in it, and 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 list no act. A change after July 2023 missing from the lists would not show.",
+    "The annexes are pictures in the gazette pages. They were transcribed by hand (MH-3342, scripts/corpus/transcribed/fbih-pravilnik-o-sistemu-pracenja-krvi-78-11-prilozi.txt) from enlarged renderings, one paragraph per printed line or table row, cells joined by ' | ', `___` for a blank. They are forms; the drawn layout is not kept and empty cells to fill in are left out.",
+    "Kept as printed: the letter 'O' for the level 0 in čl. 13 (the forms print '0'), 'Nivoi sumnje' there and 'Nivo sumnje' in the forms, 'kvi/krvnog' and 'JMG' in Prilog 5, 'NA' in Prilog 6 for the level that čl. 13 calls 'NE'. Čl. 9 has two paragraphs and its second refers to 'stava 2. alineja treća', though the list is in the first.",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'); list items ('–', cited as 'alineja', '1.') follow after line breaks. Titles printed between articles are in `section`."
+  ],
+  "published": {
+    "issue": "78/11",
+    "date": "2011-11-16",
+    "source": "date on the gazette pages and in the issue list on sluzbenilist.ba, whose act list of 78/11 leaves the Ministry's rulebooks out (MH-3342)"
+  }
+}
