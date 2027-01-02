@@ -3,7 +3,7 @@
   "title": "Stray dogs and cats when there is a danger of infectious disease: removal (FBiH Zakon o veterinarstvu čl. 40 st. 1 tač. 16) vs collection for a shelter and eight days for the owner (state Zakon o zaštiti i dobrobiti životinja čl. 29 st. 1, čl. 28 st. 2)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: an inspector orders the removal of strays in an area threatened by rabies, and a healthy stray is caught. By čl. 40 it is removed ('neškodljivo uklanjanje', which čl. 2 tač. 15 defines only for carcasses and waste: burial, burning, processing); by the state law it goes to a shelter, where the owner may reclaim it for eight days, and killing it needs a case of čl. 14. Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts, serious ones: (1) 'uklanjanje' of a live animal may mean only taking it off the street, and then both can be met; čl. 119 st. 1 tač. 3 sets a price for it and čl. 2 tač. 20 names it as a task of the hygiene service, neither says what happens to the dog; (2) in an outbreak čl. 14 st. 1 tač. c allows euthanasia of an animal with an infectious disease, though not of a healthy one.",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2859",
+    "theorem": "BihLaw.Findings.Bih2859.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-2015): BihLaw.Findings.Bih2859.not_genuine. 'Uklanjanje' of a stray names a result, a street without the animal, and not its death. The hygiene service that takes the dog or cat to a shelter carries out the inspector's order (FBiH čl. 40 st. 1 tač. 16) and keeps čl. 29 st. 1 of the state law, and the owner's eight days run there (čl. 28 st. 2). Signs in the FBiH law: čl. 2 tač. 20 calls the work of the hygiene service 'uklanjanje životinja, pasa lutalica'; where čl. 40 means killing it says so ('ubijanje i eutanaziju', tač. 8), and only for the sick and the suspected animal; the definition of 'neškodljivo uklanjanje' (čl. 2 tač. 15) lists carcasses and waste, no living animal. This is an inference from the words, no clause; decided as BIH-2860. If the definition of tač. 15 applied to a living stray, so that it had to be destroyed, the order would collide with both state rules for a healthy one (conflict_if_removal_means_destruction)."
 }

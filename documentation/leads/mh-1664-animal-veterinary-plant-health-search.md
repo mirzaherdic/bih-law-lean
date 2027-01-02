@@ -28,11 +28,11 @@ ZVS does not repeal ZVF (čl. 102 names three other laws). Čl. 99 names 46/00 a
 
 - **BIH-2857**: Circus with animals. ZVF čl. 29 against ZDŽ čl. 4 tač. cc. Proved once in MH-2014.
 - **BIH-2858**: Slaughter without an examination. ZVF čl. 72, 73 against ZDŽ čl. 17 st. 5. Proved once in MH-2014.
-- **BIH-2859**: Removal of strays in an outbreak. ZVF čl. 40 tač. 16 against ZDŽ čl. 28, 29. Weak.
+- **BIH-2859**: Removal of strays in an outbreak. ZVF čl. 40 tač. 16 against ZDŽ čl. 28, 29. Rejected in MH-2015.
 - **BIH-2860**: Dogs and cats in a hunting ground. ZL čl. 22, 23 against ZDŽ čl. 14, 29. Rejected in MH-2014.
 - **BIH-2861**: Raising game. ZL čl. 34a against ZDŽ čl. 23. Proved once in MH-2014.
 - **BIH-2862**: Falconry and hunting with dogs. ZL čl. 57 st. 6 against ZDŽ čl. 4 tač. f. Rejected in MH-2014.
-- **BIH-2863**: New fish species. ZSR čl. 34 st. 3 against ZDŽ čl. 20 tač. c.
+- **BIH-2863**: New fish species. ZSR čl. 34 st. 3 against ZDŽ čl. 20 tač. c. Proved once in MH-2015 (artificial lakes).
 - **BIH-2864**: Amount of compensation. ZVF čl. 46 st. 1 against ZVS čl. 47 st. 1.
 - **BIH-2865**: Cost of vaccination and tests. ZVF čl. 12, 120 against ZVS čl. 45, 49 st. 3.
 - **BIH-2866**: Time limit for an appeal against the Chamber. ZVF čl. 117 against ZVS čl. 89 st. 1.
@@ -42,12 +42,12 @@ ZVS does not repeal ZVF (čl. 102 names three other laws). Čl. 99 names 46/00 a
 - **BIH-2870**: Who prescribes the animal passport. ZVF čl. 52 st. 4 against ZVS čl. 16 st. 3. Rejected (MH-2017): two papers. ZVF's passport does the work of ZVS's certificate (čl. 16 st. 6 to 10, form by the state Ministry); an animal can carry both, so that is no candidate either.
 - **BIH-2871**: Work of technicians. ZVF čl. 111 st. 3 against ZVS čl. 52 st. 4.
 - **BIH-2872**: Cost of a second analysis. ZVF čl. 131 st. 5 against ZVS čl. 32 st. 6.
-- **BIH-2873**: Emergency slaughter outside a slaughterhouse. ZVF čl. 75 st. 2 against ZVS čl. 28. Weak: depends on a bylaw.
+- **BIH-2873**: Emergency slaughter outside a slaughterhouse. ZVF čl. 75 st. 2 against ZVS čl. 28. Proved once in MH-2015 for cases the Council has not named; rulebook 103/12 names some (`corpus/sources/state--agriculture.md`).
 - **BIH-2874**: Fine for not reporting a disease. ZVF čl. 143 tač. 14 against ZVS čl. 93 tač. 6. Rejected (MH-2018): two misdemeanours.
 - **BIH-2875**: Fine for hindering the inspector. ZVF čl. 144 tač. 34, 147 against ZVS čl. 94 tač. i. Rejected (MH-2018): two misdemeanours.
 - **BIH-2876**: Fine for a show without consent. ZVF čl. 144 tač. 8, 147 against ZVS čl. 94 tač. g. Rejected (MH-2018): two misdemeanours.
-- **BIH-2877**: Fine for cruelty. ZVF čl. 144 tač. 30 against ZDŽ čl. 42 tač. a.
-- **BIH-2878**: Special control of medicines. ZLV čl. 33 st. 2 against ZVS čl. 52 st. 2.
+- **BIH-2877**: Fine for cruelty. ZVF čl. 144 tač. 30 against ZDŽ čl. 42 tač. a. Rejected in MH-2015: two misdemeanours.
+- **BIH-2878**: Special control of medicines. ZLV čl. 33 st. 2 against ZVS čl. 52 st. 2. Proved once in MH-2015.
 
 ## Decided in MH-2016 (ZVF against ZVS)
 

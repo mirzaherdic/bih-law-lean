@@ -27,3 +27,13 @@ contrary. No FBiH act doing so was found (`corpus/fbih/zakon-o-veterinarstvu/met
 
 Lint: 34/02 čl. 93 and 23/03 čl. 84 cite a third paragraph of čl. 53 and čl. 55, which have one paragraph each in the gazette.
 Norms: MH-1661 (welfare, plant protection products), MH-1662 (plant health), MH-1663 (veterinary); candidate search: MH-1664.
+
+## Slaughter outside registered premises: what the Council of Ministers prescribed (MH-2015, 2027-01-02)
+
+Looked for because Zakon o veterinarstvu u BiH čl. 28 allows such slaughter only in cases the Council prescribes (BIH-2873). Nothing was ingested.
+
+- **Pravilnik o higijeni hrane životinjskog porijekla** (Council of Ministers, 103/12, 25. 12. 2012; amended by 28/14 and 87/15, which were not read): free act page `https://sluzbenilist.ba/page/akt/WOJGr5BPYkI=`; also fsa.gov.ba,
+  `/wp-content/uploads/2024/03/bs-Pravilnik_o_higijeni_hrane_zivotinjskog_porijekla_103-12.pdf` (link seen, file not opened). Read: čl. 1 to 5 and Prilog III Odjeljak I Poglavlje VI ('Prinudno klanje izvan klaonice'). It is issued under čl. 31 st. 8 with
+  čl. 27 st. 1 of the law, not čl. 28. Poglavlje VI says when the meat of domestic hoofed and cloven-hoofed animals slaughtered so may be eaten: an otherwise healthy animal that had an accident and could not be brought to a slaughterhouse, examined
+  by a veterinarian before slaughter. By čl. 2 st. 1 the rulebook does not cover food for the own household. Poultry, rabbits and farmed game are not in that chapter; what other chapters say of slaughter on the farm was not read through.
+- **No act issued under čl. 28 itself** was found by web search or among the 22 documents on faolex.fao.org it returned (among them the rulebooks on official controls, 103/12, and on animals at slaughter, which use the term 'prisilno klanje').

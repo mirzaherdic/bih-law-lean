@@ -288,7 +288,7 @@ Zakon o sprečavanju sukoba interesa (18/24), within itself and beside the Counc
 State Zakon o zaštiti i dobrobiti životinja (25/09) against the FBiH Zakon o lovstvu. Decided in MH-2014 (BIH-2860, 2862, rejected). Both are inferences: say so, and prove the other reading as a control.
 
 - **A hunt according to the hunting law** is an exception from the general bans of čl. 4: čl. 13 tač. a names that law for killing game, čl. 22 leaves the manner of hunting to special rules. Not from a ban that says 'u lovu' (tač. j).
-- **'Ukloniti' a dog or cat** names a result, not killing: it is met through the hygiene service.
+- **'Ukloniti' a dog or cat** names a result, not killing: it is met through the hygiene service. So too 'neškodljivo uklanjanje … lutalica' in the FBiH veterinary law (MH-2015, BIH-2859, rejected).
 - **Against the older state laws on animals and plants** (MH-2013): 25/09 is the later law and looks general, but compare the scopes before counting on *specialis*. A rule on all sick animals sent to slaughter crosses with the ban on carrying
   those suspected of infection, so the later ban prevails (BIH-2855, rejected). Čl. 14 st. 1 (euthanasia) can be one rule for every animal or a ban for those in no listed case; that decides *specialis*. Prove both; the finding stays a `candidate` (BIH-2856).
 

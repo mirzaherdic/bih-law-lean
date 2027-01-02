@@ -3,7 +3,7 @@
   "title": "Fine on a legal person for cruelty to an animal: 3.000 to 15.000 KM (FBiH Zakon o veterinarstvu čl. 144 st. 1 tač. 30), or 200 to 200.000 KM (state Zakon o zaštiti i dobrobiti životinja čl. 42 st. 1 tač. a)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a riding school beats its horses during training. A fine of 1.000 KM, or of 50.000 KM, is allowed by the state law and barred by the FBiH law; the ranges meet from 3.000 to 15.000 KM. The responsible person: 1.000 to 4.000 KM (čl. 144 st. 2) against 200 to 20.000 KM (čl. 42 st. 2). Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts: (1) two misdemeanours of two legal orders; a fine within the common part honours both; (2) the later state law regulates animal welfare whole, which speaks for its fines alone. The criminal offence of Krivični zakon FBiH čl. 318 is a separate matter: a sentence and a fine for one conduct are no contradiction in themselves.",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2877",
+    "theorem": "BihLaw.Findings.Bih2877.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-2015): BihLaw.Findings.Bih2877.not_genuine (and honours_all, every_state_fine_possible); decided as BIH-0887. The candidate assumed one fine that must lie in both ranges. The act breaks two laws of two lawmakers, so it is two misdemeanours, and each range bounds the fine fixed for its own. The FBiH Zakon o prekršajima (63/14, 19/25) čl. 12 names the laws of BiH beside those of the Federation (st. 1) and lets each body prescribe fines only for breaches of its own regulations (st. 3); the state Zakon o prekršajima covers only misdemeanours of state acts (čl. 1, 4) and has the courts apply the penal provisions of the law of BiH to them (čl. 8 st. 1). Where one act is several misdemeanours a fine is fixed for each and a single one imposed, higher than each and not above their sum (state čl. 21, FBiH čl. 24): 5.000 KM and 50.000 KM fixed, 52.000 KM imposed, honours both. This is an inference: no article says in so many words that a state and a federal misdemeanour are joined. Were they tried apart, or one to absorb the other, each fine would still have only one range. If it were one misdemeanour with one fine, the state law would allow 50.000 KM and the FBiH law forbid it (conflict_if_one_misdemeanour). The difference in the amounts stays poor coordination of the two laws, not a contradiction."
 }

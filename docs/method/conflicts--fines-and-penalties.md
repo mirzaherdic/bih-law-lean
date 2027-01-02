@@ -148,7 +148,7 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
 
 - **Laws of two bodies (canton and Federation)**: two. Each body may fine only breaches of its own regulations (čl. 12 st. 3), also where its
   own duty is worded by reference to the other's law. Each range bounds its own fine: no collision, reject with `not_genuine` (BIH-0887, BIH-0709).
-- **A law of BiH and a law of an entity** (MH-2018, BIH-2874 to 2876, rejected): two, as above. The state law covers only misdemeanours of state acts (čl. 1, 4), FBiH čl. 12 st. 3 counts the bodies of BiH among those
+- **A law of BiH and a law of an entity** (MH-2018, MH-2015, BIH-2874 to 2877, rejected): two, as above. The state law covers only misdemeanours of state acts (čl. 1, 4), FBiH čl. 12 st. 3 counts the bodies of BiH among those
   that fine only breaches of their own regulations, and both laws have the rule on several misdemeanours (state čl. 21). An inference: prove one misdemeanour as a control, and Protocol No. 7 čl. 4 (no second
   punishment) as an exception: then one range is applied alone. For an RS or Brčko act read that order's own misdemeanour law first.
 - **Two points of one act that punish the breach of the same rule by the same act of the same offender**: one misdemeanour, described twice.

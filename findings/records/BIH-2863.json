@@ -1,6 +1,6 @@
 {
   "id": "BIH-2863",
-  "title": "Putting a new species of fish into fishing waters: allowed with the federal minister's approval (FBiH Zakon o slatkovodnom ribarstvu čl. 34 st. 3), forbidden for foreign species (state Zakon o zaštiti i dobrobiti životinja čl. 20 tač. c)",
+  "title": "Putting a foreign fish species into an artificial lake with the federal minister's approval: allowed (FBiH Zakon o slatkovodnom ribarstvu čl. 34 st. 3), forbidden (state Zakon o zaštiti i dobrobiti životinja čl. 20 tač. c)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
   "status": "candidate",
@@ -25,7 +25,11 @@
       "quote": "Zabranjuju se radnje kojima se divlje životinje u prirodi, kao populacija ili jedinke, izvrgavaju mučenju ili se trajnije onemogućavaju u obavljanju fizioloških funkcija (hranjenja, napajanja, razmnožavanja) raznim zahvatima poput: … unošenja stranih životinjskih vrsta u stanište"
     }
   ],
-  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: with the minister's approval a user puts a fish species foreign to the river into it. The fishing law allows it (without approval it is an offence, čl. 53 st. 1); the state law names bringing foreign species into a habitat among the forbidden acts, with no exception for a permit (fine: čl. 42 st. 1 tač. j). The hunting law has the like rule for new game species (čl. 26), under the plans and the nature protection law. Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts: (1) the ban covers acts that expose wild animals to torment or hinder them for long, 'poput' the listed ones; if that has to be shown case by case, an approved harmless species is outside it; (2) a 'new' species need not be a foreign one, so the minister may approve only native ones and honour both.",
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md), proved once in MH-2015. Situation: a user of fishing waters puts a foreign predatory fish into an artificial lake where wild trout live. The opinion of the expert institution is obtained, the federal minister has approved it, and the environment ministry has given its permit. The newcomer takes the trout's food and eats their fry. Čl. 34 st. 3 of the FBiH fishing law allows it (only without approval is it a misdemeanour, čl. 53 st. 1); čl. 20 tač. c of the state law forbids it, with no exception for a permit (fine: čl. 42 st. 1 tač. j). Natural and near-natural waters are left out: there the later FBiH nature law (čl. 77 st. 2) forbids foreign fish without exception and prevails over the fishing law, so nothing is left to collide (no_collision_in_natural_waters). That an artificial lake is no near-natural water is an inference. The state ban is taken in its narrowest sense, for a species that lastingly hinders the animals there in feeding or breeding; if each listed act is banned by itself, the conflict is wider (conflict_if_listed_acts_banned_outright). Readings it rests on (inferences): (1) a 'new' species may be a foreign one: the law asks only whether it is new to the water, and čl. 48 speaks of 'alohtonih' species; if it meant native species only, nothing would collide (no_collision_if_new_means_native). (2) The minister may approve a species that does harm: the law asks for an opinion, not for a favourable one. If an approval were valid only for a harmless species, nothing would collide with the narrow ban (no_collision_if_approval_excludes_harm); čl. 1 st. 2, on sustainable use, speaks for that. Two legal orders, and neither provision yields to other laws, so no priority rule settles the pair; that the state law is later says which text should give way, not that they agree.",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2863",
+    "theorem": "BihLaw.Findings.Bih2863.conflict"
+  }
 }

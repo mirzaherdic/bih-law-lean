@@ -10,6 +10,10 @@ other reading as a control.
   other forbids the act until another body decides, the act is allowed and forbidden at once: a `permission_conflict` (who verifies a veterinary
   organisation, who clears an import: BIH-2867, BIH-2869, proved once). A sign that the decision is enough: the same article names the cases
   that need more ('osim odluke iz stava 1. … i koncesiju'). Encode those as exceptions of the permission.
+- **A ban until another body prescribes the cases** ('jedino u … slučajevima koje propisuje Vijeće ministara'; emergency slaughter, MH-2015, BIH-2873, proved once): write the prescribed case as an exception of the ban, look for the bylaw,
+  and choose a witness it leaves out. The conflict is only as wide as what the bylaw left open.
+- **An activity 'isključivo' of the authorities that another law has done by persons the authority chooses** (control of veterinary medicines, MH-2015, BIH-2878, proved once): look for the law's own way of passing the power on and write it as an
+  exception (BIH-2852). Prove as a control that nothing collides if the chosen person acts for the authority.
 - **Two bodies that each give the finding a decision rests on** (the damage of a civilian victim of war, West Herzegovina Canton; MH-3789, BIH-4458, proved once): both findings can be obtained, so the laws collide only where the
   findings differ. Put the established result into the conduct, and prove as a control that equal findings honour both. Where a law leaves it to a minister to name the body, whom he named on that day is a fact of the situation: date the
   witness to a day whose text was read.

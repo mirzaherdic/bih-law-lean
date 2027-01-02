@@ -1,7 +1,7 @@
 {
   "id": "BIH-2878",
   "title": "Special control of veterinary medicines: legal persons chosen by the Federal Ministry (FBiH Zakon o lijekovima koji se upotrebljavaju u veterinarstvu čl. 33 st. 2), or only the state Office and the competent bodies (state Zakon o veterinarstvu u BiH čl. 52 st. 2)",
-  "kind": "permission_conflict",
+  "kind": "duty_conflict",
   "scope": "entity_vs_state",
   "status": "candidate",
   "severity": "medium",
@@ -34,7 +34,11 @@
       "quote": "kontrola efikasnosti i štetnosti lijekova"
     }
   ],
-  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a laboratory chosen by the Federal Ministry checks the first batch of a new veterinary vaccine. The FBiH law gives it that control; the state law reserves the control of the efficacy and harmfulness of medicines (čl. 51 tač. 15) exclusively for the Office and the competent bodies. Priority: the FBiH law is of 1998, changed in 2008 (70/08), after the state law, and was to be brought into line with a state law on medicines (čl. 64); the state veterinary law does not mention it. Which yields has to be argued; the texts differ. Doubts: (1) the quality control of a batch may be something else than control of efficacy and harm; čl. 1 of the FBiH law puts 'kvaliteta, djelovanja i neškodljivosti' together; (2) the body may be said to perform the control through the laboratory it chooses; (3) čl. 57 st. 1 of the state law itself lets the institutes do tač. 15 (the candidate within that law).",
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md), proved once in MH-2015. Situation: the Federal Ministry has chosen a university laboratory to control the first batch of a new veterinary vaccine, its effect and harmlessness included. By čl. 33 st. 2 of the FBiH law the chosen legal person carries out that control; by čl. 52 st. 2 of the state law the control of the efficacy and harmfulness of medicines (čl. 51 tač. 15) is done exclusively by the Office and the competent bodies. Readings it rests on (inferences): (1) the special control is a control of effect and harm: čl. 1 of the FBiH law names 'kvaliteta, djelovanja i neškodljivosti' together, and both laws tell control from testing (tač. 14 of the state law, testing, is not reserved). Čl. 32 st. 5 and 33 st. 1 speak of quality; a control of quality alone is not reserved, and nothing collides (no_collision_if_quality_only). (2) 'Isključivo' keeps out a laboratory the Ministry has chosen: the state law lets an authority pass its powers on only to the head of a national veterinary institute below it (čl. 77 st. 3), and such an institute is an exception (no_collision_for_empowered_institute; BIH-2852). If the Ministry were taken to control through whomever it chooses, nothing would collide (no_collision_if_acts_for_ministry); that the state law knows an 'ovlaštena laboratorija' of the entity body (čl. 3 tač. 27, čl. 53) speaks for that reading. Two legal orders, and neither provision yields, so no priority rule settles the pair; čl. 64 of the FBiH law promises alignment with a state law, which is no clause on which norm applies.",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2878",
+    "theorem": "BihLaw.Findings.Bih2878.conflict"
+  }
 }

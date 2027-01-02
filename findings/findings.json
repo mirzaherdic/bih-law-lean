@@ -155440,7 +155440,7 @@
     "title": "Stray dogs and cats when there is a danger of infectious disease: removal (FBiH Zakon o veterinarstvu čl. 40 st. 1 tač. 16) vs collection for a shelter and eight days for the owner (state Zakon o zaštiti i dobrobiti životinja čl. 29 st. 1, čl. 28 st. 2)",
     "kind": "duty_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -155473,7 +155473,12 @@
     ],
     "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: an inspector orders the removal of strays in an area threatened by rabies, and a healthy stray is caught. By čl. 40 it is removed ('neškodljivo uklanjanje', which čl. 2 tač. 15 defines only for carcasses and waste: burial, burning, processing); by the state law it goes to a shelter, where the owner may reclaim it for eight days, and killing it needs a case of čl. 14. Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts, serious ones: (1) 'uklanjanje' of a live animal may mean only taking it off the street, and then both can be met; čl. 119 st. 1 tač. 3 sets a price for it and čl. 2 tač. 20 names it as a task of the hygiene service, neither says what happens to the dog; (2) in an outbreak čl. 14 st. 1 tač. c allows euthanasia of an animal with an infectious disease, though not of a healthy one.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2859",
+      "theorem": "BihLaw.Findings.Bih2859.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-2015): BihLaw.Findings.Bih2859.not_genuine. 'Uklanjanje' of a stray names a result, a street without the animal, and not its death. The hygiene service that takes the dog or cat to a shelter carries out the inspector's order (FBiH čl. 40 st. 1 tač. 16) and keeps čl. 29 st. 1 of the state law, and the owner's eight days run there (čl. 28 st. 2). Signs in the FBiH law: čl. 2 tač. 20 calls the work of the hygiene service 'uklanjanje životinja, pasa lutalica'; where čl. 40 means killing it says so ('ubijanje i eutanaziju', tač. 8), and only for the sick and the suspected animal; the definition of 'neškodljivo uklanjanje' (čl. 2 tač. 15) lists carcasses and waste, no living animal. This is an inference from the words, no clause; decided as BIH-2860. If the definition of tač. 15 applied to a living stray, so that it had to be destroyed, the order would collide with both state rules for a healthy one (conflict_if_removal_means_destruction)."
   },
   {
     "id": "BIH-2860",
@@ -155620,7 +155625,7 @@
   },
   {
     "id": "BIH-2863",
-    "title": "Putting a new species of fish into fishing waters: allowed with the federal minister's approval (FBiH Zakon o slatkovodnom ribarstvu čl. 34 st. 3), forbidden for foreign species (state Zakon o zaštiti i dobrobiti životinja čl. 20 tač. c)",
+    "title": "Putting a foreign fish species into an artificial lake with the federal minister's approval: allowed (FBiH Zakon o slatkovodnom ribarstvu čl. 34 st. 3), forbidden (state Zakon o zaštiti i dobrobiti životinja čl. 20 tač. c)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
     "status": "candidate",
@@ -155645,9 +155650,13 @@
         "quote": "Zabranjuju se radnje kojima se divlje životinje u prirodi, kao populacija ili jedinke, izvrgavaju mučenju ili se trajnije onemogućavaju u obavljanju fizioloških funkcija (hranjenja, napajanja, razmnožavanja) raznim zahvatima poput: … unošenja stranih životinjskih vrsta u stanište"
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: with the minister's approval a user puts a fish species foreign to the river into it. The fishing law allows it (without approval it is an offence, čl. 53 st. 1); the state law names bringing foreign species into a habitat among the forbidden acts, with no exception for a permit (fine: čl. 42 st. 1 tač. j). The hunting law has the like rule for new game species (čl. 26), under the plans and the nature protection law. Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts: (1) the ban covers acts that expose wild animals to torment or hinder them for long, 'poput' the listed ones; if that has to be shown case by case, an approved harmless species is outside it; (2) a 'new' species need not be a foreign one, so the minister may approve only native ones and honour both.",
+    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md), proved once in MH-2015. Situation: a user of fishing waters puts a foreign predatory fish into an artificial lake where wild trout live. The opinion of the expert institution is obtained, the federal minister has approved it, and the environment ministry has given its permit. The newcomer takes the trout's food and eats their fry. Čl. 34 st. 3 of the FBiH fishing law allows it (only without approval is it a misdemeanour, čl. 53 st. 1); čl. 20 tač. c of the state law forbids it, with no exception for a permit (fine: čl. 42 st. 1 tač. j). Natural and near-natural waters are left out: there the later FBiH nature law (čl. 77 st. 2) forbids foreign fish without exception and prevails over the fishing law, so nothing is left to collide (no_collision_in_natural_waters). That an artificial lake is no near-natural water is an inference. The state ban is taken in its narrowest sense, for a species that lastingly hinders the animals there in feeding or breeding; if each listed act is banned by itself, the conflict is wider (conflict_if_listed_acts_banned_outright). Readings it rests on (inferences): (1) a 'new' species may be a foreign one: the law asks only whether it is new to the water, and čl. 48 speaks of 'alohtonih' species; if it meant native species only, nothing would collide (no_collision_if_new_means_native). (2) The minister may approve a species that does harm: the law asks for an opinion, not for a favourable one. If an approval were valid only for a harmless species, nothing would collide with the narrow ban (no_collision_if_approval_excludes_harm); čl. 1 st. 2, on sustainable use, speaks for that. Two legal orders, and neither provision yields to other laws, so no priority rule settles the pair; that the state law is later says which text should give way, not that they agree.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2863",
+      "theorem": "BihLaw.Findings.Bih2863.conflict"
+    }
   },
   {
     "id": "BIH-2864",
@@ -156037,7 +156046,7 @@
   },
   {
     "id": "BIH-2873",
-    "title": "Emergency slaughter outside a slaughterhouse: allowed when it cannot be done there (FBiH Zakon o veterinarstvu čl. 75 st. 2), allowed only in cases prescribed by the Council of Ministers (state Zakon o veterinarstvu u BiH čl. 28)",
+    "title": "Emergency slaughter outside a slaughterhouse in a case the Council of Ministers has not named: allowed when it cannot be done there (FBiH Zakon o veterinarstvu čl. 75 st. 2), forbidden (state Zakon o veterinarstvu u BiH čl. 28)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
     "status": "candidate",
@@ -156062,9 +156071,13 @@
         "quote": "Klanje životinja i proizvodnja prehrambenih proizvoda i stočne hrane izvan registriranih objekata bit će dozvoljeni jedino u izuzetnim slučajevima koje propisuje Vijeće ministara, na prijedlog Ureda."
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: an injured cow that cannot reach a slaughterhouse is slaughtered on the farm, and the Council of Ministers has not named that case. The FBiH law allows it by itself; the state law allows slaughter outside registered premises only in the cases the Council prescribes ('jedino'), and fines the rest (čl. 93 st. 1 tač. 22). Slaughter for the own household, which the FBiH law lets go on outside a slaughterhouse (čl. 75 st. 1 speaks only of public consumption), stands the same way. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) it depends on what the Council prescribed; a decision that covers emergency slaughter closes the case, and no such act is in the corpus; (2) until it is adopted, čl. 98 st. 2 keeps bylaws, not the FBiH law's own permission. Inside the FBiH law: BIH-2774.",
+    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md), proved once in MH-2015. Situation: turkeys are hurt when the roof of their house falls in; they cannot be brought to a slaughterhouse, and no regulation of the Council of Ministers names the case. The FBiH law allows slaughter on the farm by itself; the state law allows slaughter outside registered premises only in the cases the Council prescribes ('jedino'), and fines the rest (čl. 93 st. 1 tač. 22). Main limit: where the Council has named the case nothing collides (no_collision_if_council_names_it), so the conflict is only as wide as what it left out. The Council has regulated part of it: a rulebook of 2012 on the hygiene of food of animal origin, not yet in the corpus, has a chapter on emergency slaughter outside a slaughterhouse for domestic hoofed and cloven-hoofed animals hurt in an accident (corpus/sources/state--agriculture.md). It was read only in part and its amendments not at all, so that no regulation covers the turkeys is a fact the proof assumes and not one that was established. Other reading: čl. 75 st. 2 only lifts the ban of its own st. 1 and gives no permission against other laws; then nothing collides (no_collision_if_only_lifts_own_ban). It says 'dopušteno je', which speaks against that. Two legal orders, and neither provision yields, so no priority rule settles the pair: the state law does not repeal the FBiH one, and čl. 99 orders the entities to bring it into line, which is no clause on which norm applies. Sick hoofed animals are left out (čl. 75 st. 3; BIH-2774).",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2873",
+      "theorem": "BihLaw.Findings.Bih2873.conflict"
+    }
   },
   {
     "id": "BIH-2874",
@@ -156215,7 +156228,7 @@
     "title": "Fine on a legal person for cruelty to an animal: 3.000 to 15.000 KM (FBiH Zakon o veterinarstvu čl. 144 st. 1 tač. 30), or 200 to 200.000 KM (state Zakon o zaštiti i dobrobiti životinja čl. 42 st. 1 tač. a)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -156257,12 +156270,17 @@
     ],
     "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a riding school beats its horses during training. A fine of 1.000 KM, or of 50.000 KM, is allowed by the state law and barred by the FBiH law; the ranges meet from 3.000 to 15.000 KM. The responsible person: 1.000 to 4.000 KM (čl. 144 st. 2) against 200 to 20.000 KM (čl. 42 st. 2). Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts: (1) two misdemeanours of two legal orders; a fine within the common part honours both; (2) the later state law regulates animal welfare whole, which speaks for its fines alone. The criminal offence of Krivični zakon FBiH čl. 318 is a separate matter: a sentence and a fine for one conduct are no contradiction in themselves.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2877",
+      "theorem": "BihLaw.Findings.Bih2877.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-2015): BihLaw.Findings.Bih2877.not_genuine (and honours_all, every_state_fine_possible); decided as BIH-0887. The candidate assumed one fine that must lie in both ranges. The act breaks two laws of two lawmakers, so it is two misdemeanours, and each range bounds the fine fixed for its own. The FBiH Zakon o prekršajima (63/14, 19/25) čl. 12 names the laws of BiH beside those of the Federation (st. 1) and lets each body prescribe fines only for breaches of its own regulations (st. 3); the state Zakon o prekršajima covers only misdemeanours of state acts (čl. 1, 4) and has the courts apply the penal provisions of the law of BiH to them (čl. 8 st. 1). Where one act is several misdemeanours a fine is fixed for each and a single one imposed, higher than each and not above their sum (state čl. 21, FBiH čl. 24): 5.000 KM and 50.000 KM fixed, 52.000 KM imposed, honours both. This is an inference: no article says in so many words that a state and a federal misdemeanour are joined. Were they tried apart, or one to absorb the other, each fine would still have only one range. If it were one misdemeanour with one fine, the state law would allow 50.000 KM and the FBiH law forbid it (conflict_if_one_misdemeanour). The difference in the amounts stays poor coordination of the two laws, not a contradiction."
   },
   {
     "id": "BIH-2878",
     "title": "Special control of veterinary medicines: legal persons chosen by the Federal Ministry (FBiH Zakon o lijekovima koji se upotrebljavaju u veterinarstvu čl. 33 st. 2), or only the state Office and the competent bodies (state Zakon o veterinarstvu u BiH čl. 52 st. 2)",
-    "kind": "permission_conflict",
+    "kind": "duty_conflict",
     "scope": "entity_vs_state",
     "status": "candidate",
     "severity": "medium",
@@ -156295,9 +156313,13 @@
         "quote": "kontrola efikasnosti i štetnosti lijekova"
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a laboratory chosen by the Federal Ministry checks the first batch of a new veterinary vaccine. The FBiH law gives it that control; the state law reserves the control of the efficacy and harmfulness of medicines (čl. 51 tač. 15) exclusively for the Office and the competent bodies. Priority: the FBiH law is of 1998, changed in 2008 (70/08), after the state law, and was to be brought into line with a state law on medicines (čl. 64); the state veterinary law does not mention it. Which yields has to be argued; the texts differ. Doubts: (1) the quality control of a batch may be something else than control of efficacy and harm; čl. 1 of the FBiH law puts 'kvaliteta, djelovanja i neškodljivosti' together; (2) the body may be said to perform the control through the laboratory it chooses; (3) čl. 57 st. 1 of the state law itself lets the institutes do tač. 15 (the candidate within that law).",
+    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md), proved once in MH-2015. Situation: the Federal Ministry has chosen a university laboratory to control the first batch of a new veterinary vaccine, its effect and harmlessness included. By čl. 33 st. 2 of the FBiH law the chosen legal person carries out that control; by čl. 52 st. 2 of the state law the control of the efficacy and harmfulness of medicines (čl. 51 tač. 15) is done exclusively by the Office and the competent bodies. Readings it rests on (inferences): (1) the special control is a control of effect and harm: čl. 1 of the FBiH law names 'kvaliteta, djelovanja i neškodljivosti' together, and both laws tell control from testing (tač. 14 of the state law, testing, is not reserved). Čl. 32 st. 5 and 33 st. 1 speak of quality; a control of quality alone is not reserved, and nothing collides (no_collision_if_quality_only). (2) 'Isključivo' keeps out a laboratory the Ministry has chosen: the state law lets an authority pass its powers on only to the head of a national veterinary institute below it (čl. 77 st. 3), and such an institute is an exception (no_collision_for_empowered_institute; BIH-2852). If the Ministry were taken to control through whomever it chooses, nothing would collide (no_collision_if_acts_for_ministry); that the state law knows an 'ovlaštena laboratorija' of the entity body (čl. 3 tač. 27, čl. 53) speaks for that reading. Two legal orders, and neither provision yields, so no priority rule settles the pair; čl. 64 of the FBiH law promises alignment with a state law, which is no clause on which norm applies.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2878",
+      "theorem": "BihLaw.Findings.Bih2878.conflict"
+    }
   },
   {
     "id": "BIH-2879",
