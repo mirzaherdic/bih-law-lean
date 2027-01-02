@@ -51,6 +51,8 @@ paragraph has committed no breach. Show that the item keeps a case, or it is a `
 FBiH Zakon o prekršajima čl. 10 ('ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice') against a law that fines whoever denies a right. Applied in MH-2771:
 
 - **The fining rule names the municipal body**, by a word or a definition, punishes its responsible person for the same misdemeanour, or binds no other legal person: a conflict (BIH-1512, 2138, 2507, 2588, 2595, certified).
+- **It fines the 'imalac' or 'stvaralac' of records, whom the law defines** (cantonal archive laws; MH-3661, BIH-4123 to 4126, proved once): the same, where a definition or an article on public records names the municipal bodies. Prove the strict reading as a control.
+  Look for a transitional article that leaves another law in application until an archive works (ZDK čl. 55): whether it reaches the holders' duties and fines is open, so prove both.
 - **It says only 'pravno lice' and has other addressees**: read with čl. 10 the word may leave the municipality out, and no words decide. Prove that reading as a control; the finding stays a `candidate`, also after a cross-check (BIH-2823, proved twice).
 
 ## An attempt named in a misdemeanour item

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3661 · Proved BIH-4123 to BIH-4126 once (municipalities fined as creators or holders of records by the archive laws of ZDK, USK, Kanton Sarajevo and ŽZH, against FBiH Zakon o prekršajima čl. 10); ZDK čl. 55 recorded as a second doubt
 - 2027-01-02 · MH-3643 · Kanton Sarajevo, norms for higher education: BIH-4102 (groups of 50 against the one-teacher limit) and BIH-4103 (distance study) proved once, stay candidates; both readings proved
 - 2027-01-02 · MH-3554 · BIH-4091 to 4094 proved once (bans on work for a mental illness, religious symbols in Brčko schools), resting on open terms; BIH-4095 (change of school) rejected: the two articles are two limits on one step
 - 2027-01-02 · MH-3659 · Cross-check: BIH-2972 (threat with a gun in Srednjobosanski kanton) and BIH-3352 (weapon at a public event in Kanton 10) certified

@@ -34,6 +34,15 @@
       "quote": "organa državne vlasti, organa lokalne samouprave i uprave"
     },
     {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o arhivskoj djelatnosti",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 6/99, 10/03",
+      "article": "čl. 7 st. 1",
+      "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/us/3.pdf",
+      "quote": "Stvaraoci i posjednici javne arhivske i registraturne građe dužni su: - savjesno je evidentirati i čuvati u sređenom stanju"
+    },
+    {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o prekršajima",
@@ -70,7 +79,11 @@
       "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Čl. 5 st. 1 gives the name 'stvaraoci javne arhivske i registraturne građe' first of all to the bodies of state authority and of local self-government. Čl. 48 st. 1 fines the creator that does not carry out čl. 7 to 9, st. 2 the creator that does not report a reorganisation, and st. 3 the responsible person. Witness: a municipality does not keep its records in order (čl. 7). The cantonal law says the creator shall be fined; the legal person behind the municipal body is the municipality (Zakon o principima lokalne samouprave čl. 6), which cannot be liable (čl. 10), and a body without legal personality commits no misdemeanour (čl. 2 st. 6). The first and third items even name the 'tijelo' (body) that decides to divide records or to end a holder. Shape of BIH-1512, BIH-2507 and BIH-2588. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Doubts: (1) a penal provision is read strictly, and the holder or creator to be fined may be only one that can be liable under the federal law; then nothing collides; (2) the defect may also be described as a rule that cannot be applied to a municipality. The responsible person's fine is not affected (čl. 6 of the federal law). Other cantons and the Federation (45/02 čl. 43) fine only the responsible person of the holder, which keeps to čl. 10. Text: 6/99 transcribed by hand from a scan, with 10/03 applied. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
+  "explanation": "Formalized and proved once in MH-3661 (BihLaw.Findings.Bih4124.conflict : GenuineConflict). Čl. 5 st. 1 gives the name 'stvaraoci javne arhivske i registraturne građe' first of all to the bodies of state authority and of local self-government. Čl. 48 st. 1 fines the creator and holder that does not carry out čl. 7 to 9. Witness: a municipal service culpably leaves its records unregistered and in disorder (čl. 7 st. 1). The cantonal law says the creator shall be fined. A municipal service is part of the municipality, the legal person (Zakon o principima lokalne samouprave čl. 6), which cannot be liable (čl. 10); if the fine is taken to fall on the service itself, čl. 2 st. 6 excludes it, since only natural and legal persons commit misdemeanours (conflict_body_itself). The same holds for the canton's own bodies (conflict_canton). Priority: the two laws belong to different legal orders; čl. 113 st. 2 of the misdemeanour law names the law to apply, which for a cantonal law shows subordinate illegality and leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). A mitigated fine (čl. 19) or a conditional sentence (čl. 25) is no way out, since each presupposes liability. The responsible person's fine is not affected (čl. 6 of the misdemeanour law); other cantons and the Federation (45/02 čl. 43) fine only that person. Creators with legal personality of their own, such as public institutions, can be fined (no_collision_other). Main doubt: a penal provision is read strictly, and the law may mean only creators and holders that can be liable under the misdemeanour law; then nothing collides (no_collision_if_only_liable) and the fine keeps its other addressees. Against it: the definition names these bodies, čl. 48 st. 1 also fines the 'tijelo' (body) that decides to divide records or to end a creator, and st. 3 fines the responsible person of the same creator. Text: 6/99 transcribed by hand from a scan, with 10/03 applied by the project (it did not touch čl. 5, 7 and 48). Same question and same answer in BIH-4123 to BIH-4126, on the pattern of BIH-1512, BIH-2507 and BIH-2588. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
   "found_in": "MH-2846",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4124",
+    "theorem": "BihLaw.Findings.Bih4124.conflict"
+  }
 }
