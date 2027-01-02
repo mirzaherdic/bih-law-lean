@@ -35,8 +35,8 @@ zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon
   letter whose day of receipt is not proved; before 22. 3. 2025 (19/25) nothing collides.
 - **'Vratit će se vlasniku' against confiscation without a finding of liability** (čl. 31 st. 4; criminal procedure law čl. 412; MH-2684, BIH-2927, rejected): where the same cantonal law has weapons taken in final proceedings dealt with as the court decides, the return is for
   the cases without such a ruling. An inference: prove the return article alone as a control. Look for that second article before filing.
-- **A cantonal law with its own limitation of five years against čl. 50** (officials' property, Posavina law čl. 22 st. 1; MH-3691, BIH-4262, proved once; same pattern: BIH-4251): an order to start proceedings ('obvezno se pokreće') collides once the federal time is over. The article before it starts them 'u skladu sa
-  Zakonom o prekršajima'; whether that takes in čl. 50, no words decide. It would not empty the cantonal rule (the 30 days stay, and after an interruption five years can end before the federal time), so do not argue that it would. Prove both.
+- **A cantonal law with its own limitation of five years against čl. 50** (officials' property, Posavina law čl. 22 st. 1; MH-3691, MH-3949, BIH-4262, proved twice; same pattern: BIH-4251): an order to start proceedings ('obvezno se pokreće') collides once the federal time is over. The article before it starts them 'u skladu sa
+  Zakonom o prekršajima'; whether that takes in čl. 50, no words decide. It would not empty the cantonal rule (the 30 days stay, and after an interruption five years can end before the federal time), so do not argue that it would. Prove both; the finding stays a `candidate`, also after a cross-check.
 
 ## A fine that keeps the old figure of the duty it sanctions
 
