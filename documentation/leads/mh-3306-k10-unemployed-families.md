@@ -17,6 +17,7 @@ Zakon o izvršnom postupku (čl. 6, 7, 117, 137, 138), Zakon o prekršajima (čl
 | Instruction 10/25 | BIH-4445 documents, 4447 who establishes the status, 4448 insured family members, 4449 life certificate, 4450 newborns |
 
 BIH-4435, 4436, 4437 and 4444 were proved once in MH-3763. BIH-4436 now covers permanent residents only: refugees fall under the state rulebook 43/17.
+BIH-4441, 4442 and 4446 were proved once in MH-3765; the readings that would remove each are in its explanation.
 
 ## Read and not added
 

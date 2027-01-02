@@ -19,3 +19,5 @@ prove the other reading as a control.
 - **Papers on facts in official records** (ZUP čl. 158 st. 4; BIH-1191, certified; BIH-4479, certified): see whether the list marks the papers the body
   issues or takes over itself. If it does, the others are asked of the party. Take as the witness a paper whose record the corpus shows (the registers
   of births); for the others keep the record as a condition.
+- **A cantonal act that applies the ZUP 'ako Odlukom nije drukčije određeno'** (child allowance of Kanton 10, 10/26 čl. 7 st. 6; MH-3765, BIH-4442, proved once): it cannot displace a law that gives way only to a federal law (ZUP čl. 2), where the
+  ZUP binds the body by its own force. Look whether it does: čl. 1 st. 3 names institutions whose powers come from a law or a municipal council, not from a cantonal assembly. Prove as a control that the act prevails if the ZUP applies only by the clause.

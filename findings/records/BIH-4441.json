@@ -34,12 +34,16 @@
       "quote": "Osnovnom dokumentacijom, koja se obvezno prilaže uz zahtjev za priznavanje prava na dječji doplatak"
     }
   ],
-  "explanation": "Found in MH-3306. Witness: a child of ten from Livno attends a special school in Mostar from Monday to Friday and is at home at weekends. Čl. 4 st. 3 gives the parent the allowance; the certificate of schooling in the canton, always part of the basic documents and of every yearly renewal (čl. 8 st. 5), cannot exist. Doubts: (1) čl. 4 st. 3 may mean only schools elsewhere inside the canton ('izvan mjesta prebivališta'); then the certificate can be had; (2) the certificate could be read as a condition of its own that limits čl. 4 st. 3, which has no word of it.",
+  "explanation": "Who: a parent in Kanton 10 whose child is at a special school in another canton, and the health insurance institute that decides. Witness: a child of ten from Livno attends a special school in Mostar from Monday to Friday and is at home at weekends. Čl. 4 st. 3 gives the parent the allowance. Čl. 7 st. 4 h makes a certificate of regular schooling in the canton an obligatory enclosure for every child of school age; čl. 8 st. 5 asks for it again every year and čl. 14 st. 1 asked it once of everyone who already had the right. A certificate comes from the school the child attends and must agree with its records (FBiH Zakon o upravnom postupku čl. 169 st. 2, 3; Kanton 10 Zakon o osnovnom školstvu čl. 42 st. 6, 44 st. 2), so the school in Mostar cannot certify schooling in the canton and no school in the canton has the child as a pupil. Proved once in MH-3765 (BihLaw.Findings.Bih4441.defect : ImpossibleDuty), on the letter of item h. Three readings remove the defect, each proved in the module; no words decide for any: (1) čl. 4 st. 3 is an exception from item h (no_defect_if_exception); (2) item h is a condition of the right, schooling in the canton, taken in by the words 'i ispunjava uvjete propisane Odlukom' of čl. 4 st. 1, so that who fails it has no right and owes no proof (no_defect_if_condition); then čl. 4 st. 3 covers only schools within the canton; (3) 'izvan mjesta prebivališta' means another place in the canton (no_defect_within_canton). Signs for the letter: item i of the same list asks for a note whether the child is placed 'samo tijekom radnog tjedna', the condition of čl. 4 st. 3, so the basic list was written with these children in mind, and the additional papers for special cases (st. 5) have none for special schooling; čl. 4 st. 3 has no limit to the canton, while čl. 4 st. 1 names the canton where it means it. Under every reading but the first the parent in the witness is refused or cannot complete the request. What a missing certificate leads to is not said: under the procedure law the body decides on the request even when proof is missing (čl. 135 st. 3). Whether the canton has a special school of its own was not established. Found in MH-3306. Text: 10/26 as published in the gazette.",
   "found_in": "MH-3306",
   "found_at": "2027-01-02",
   "defect": {
     "duty_norm": 1,
     "situation": "the parent of a school-age child who attends a special school in another canton during the working week (čl. 4 st. 3) applies for the allowance",
-    "why_impossible": "no school can certify regular schooling in the canton for a child who goes to school outside it"
+    "why_impossible": "the certificate comes from the school the child attends and must be true (FBiH Zakon o upravnom postupku čl. 169 st. 2, 3; Kanton 10 Zakon o osnovnom školstvu čl. 42 st. 6, 44 st. 2), so none can certify regular schooling in the canton for a child who goes to school outside it"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih4441",
+    "theorem": "BihLaw.Findings.Bih4441.defect"
   }
 }

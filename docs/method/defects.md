@@ -122,6 +122,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     rejected): the words on intent describe the case that is fined, no condition of the period. An inference: prove all conditions joined as a control. The Kanton Sarajevo law 18/19 čl. 21 had the same sentence.
   - **A statement whose content the law prints ('izjavu da nisu …') and that is untrue for some** (the same law čl. 11 st. 2; BIH-4266, proved once), **and a duty to hand over a gift that was a service** (čl. 14 st. 5; BIH-4268, proved once): owed by all or
     only where it can be met. Look for a bylaw that narrows it (Kanton Sarajevo decree čl. 10 st. 7). Prove both; without words that decide, the finding stays a `candidate`.
+  - **A certificate 'na području' the canton, and a right for children schooled 'izvan mjesta prebivališta'** (child allowance of Kanton 10, 10/26 čl. 4 st. 3, 7 st. 4 h; MH-3765, BIH-4441, proved once): impossible to the letter; met if the right is an
+    exception from the list, if the paper proves a condition of its own, or if the place is one in the canton. Prove each; without words that decide, the finding stays a `candidate`.
   - `BihLaw/DefectsDemo.lean` proves the fixtures BIH-9002 (under 18 and at least 65) and BIH-9003 (a certificate issued
     only after the entry it must be enclosed for) and their repaired versions not defective;
     `scripts/audit/test_audit.py` shows the defect proofs fail on the repaired norms.

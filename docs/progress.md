@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3765 · Certify: BIH-4441 (impossible certificate of schooling), BIH-4442 (documents from official records) and BIH-4446 (in force before publication) proved once, Kanton 10 child allowance; cross-check filed
 - 2027-01-02 · MH-3741 · BIH-4306, 4307, 4308, 4309 and 4310 (Posavina Canton: who is refused maintenance help, and which income counts) proved once; BIH-4308 rests on one of two readings of 'u skladu sa propisima o radu' and stays a candidate
 - 2027-01-02 · MH-3739 · Certify (Unsko-sanski kanton, benefits for mothers and veterans): BIH-4294, 4295, 4296, 4302 and 4304 proved once in Lean, each with its open readings as controls; all stay candidates for a cross-check
 - 2027-01-02 · MH-3717 · Cross-check: BIH-3976 and BIH-3978 certified; BIH-3980 proved twice, stays a candidate (whose offences čl. 135 st. 5 means, and when the employment must end, are open).
