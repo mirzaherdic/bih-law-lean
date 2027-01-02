@@ -52,6 +52,15 @@
       "quote": "Jedinica lokalne samouprave ima svojstvo pravnog lica."
     },
     {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/09, 18/11, 11/17",
+      "article": "čl. 4",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-011.pdf",
+      "quote": "Jedinica lokalne samouprave ima svojstvo pravne osobe."
+    },
+    {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o prekršajima",
@@ -61,7 +70,11 @@
       "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Čl. 53 fines the legal person that does not secure the rights of the law, among them the other rights of čl. 30 with priority in employment (item e). Witness: a municipality culpably hires without the priority that čl. 32 st. 2 orders it to secure. A municipality is a legal person (Zakon o principima lokalne samouprave čl. 6): the cantonal law says it shall be fined, the federal law that it cannot be liable. The counterpart of BIH-4343; shape of BIH-2823. Priority: two legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Main doubt, as in BIH-2823: 'pravna osoba' is a general word and may leave out those who cannot be liable, as the law has other addressees. For the conflict: čl. 32 st. 5 calls all those listed in st. 2, the municipalities among them, 'pravne osobe'. The amounts of čl. 53 and 54 lie within čl. 22 st. 4 and 5 of the federal law; the fine of the responsible person is not affected. Text: the cantonal law of 3/20 with 17/20, 9/22 and 22/22 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md).",
+  "explanation": "Formalized and proved in MH-3795 (BihLaw.Findings.Bih4487.conflict, GenuineConflict), as its counterpart BIH-4343. Čl. 53 fines the legal person that does not secure the rights of the law, among them housing (item c), the rights after death (item d) and priority in employment (item e, with čl. 30 b). Witness: a municipality culpably hires another candidate without the priority that čl. 32 st. 2 orders it to secure for a veteran with equal qualifications. A municipality is a legal person (Zakon o principima lokalne samouprave čl. 6; the canton's own law on local self-government, 3/09, 18/11, 11/17, čl. 4): the cantonal law says it shall be fined, the federal law that it cannot be liable. The same for a municipality that withholds a subsidy for building-land fees against its own rules (conflict_fee_subsidy); čl. 25 says 'mogu se' and leaves the subsidy to those rules, so having none is no clear breach, and the main theorem rests on hiring. The two collide wherever čl. 53 governs the canton or a municipality (always_collides); no text read calls the canton a legal person, so the witnesses are municipalities. Another legal person can be fined (no_collision_other); the fine of the responsible person (čl. 54) is not affected. Main doubt, as in BIH-2823: 'pravna osoba' is a general word and may leave out those who cannot be liable; then nothing collides (no_collision_if_only_liable), and čl. 53 as a whole keeps other addressees, such as schools, institutions and companies (others_remain_if_only_liable). Against that reading: čl. 32 st. 5 calls all those listed in st. 2, the municipalities among them, 'pravne osobe'; and items c and d would have no offender left (housing_and_death_empty_if_only_liable), since the law puts housing and the rights after death on the canton and the municipalities alone (čl. 21 to 29). No words decide. Priority: two legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The amounts of čl. 53 and 54 lie within čl. 22 st. 4 and 5 of the federal law. Same pattern: BIH-2823, 4127, 4128, 4343. Text: the cantonal law of 3/20 with 17/20, 9/22 and 22/22 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md).",
   "found_in": "MH-3311",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4487",
+    "theorem": "BihLaw.Findings.Bih4487.conflict"
+  }
 }

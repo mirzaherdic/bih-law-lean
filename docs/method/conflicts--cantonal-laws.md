@@ -202,7 +202,8 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **Herzegovina-Neretva law on veterans** (MH-3749, each proved once). Without words that decide, prove both readings; the finding stays a `candidate`.
   - **A canton's sale of its own flats to their users, against Zakon o stvarnim pravima čl. 363 st. 1** ('ako posebnim zakonom nije drugačije određeno'; BIH-4348): the question of BIH-4555, whether a cantonal law is such a law.
   - **Two paragraphs that put one payment on two budgets, by two statuses one person can have** (BIH-4342): they collide if each says which budget bears the payment, not if each only has its budget hold the money.
-  - **A fine on any 'pravno lice' where one item of its list binds only the canton and municipalities** (BIH-4343, ZP čl. 10): read down, that item has no offender left, though the article keeps others. Prove this beside the control of BIH-2823.
+  - **A fine on any 'pravno lice' where one item of its list binds only the canton and municipalities** (BIH-4343, ZP čl. 10): read down, that item has no offender left, though the article keeps others. Prove this beside the control of BIH-2823. The same in West Herzegovina
+    (MH-3795, BIH-4487, proved once; two such items).
 
 ### A cantonal law that bars criminal proceedings
 
