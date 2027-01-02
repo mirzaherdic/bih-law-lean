@@ -13,14 +13,14 @@ Acts: 2122 (1499 with extracted norms). Techniques: 10. Pairs: 21220.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 21 | 623 | 564 | 315 | 4 | 0 | 2 | 593 | 1523 |
-| finite_case | 14 | 623 | 628 | 251 | 47 | 157 | 358 | 44 | 1516 |
-| threshold_grid | 27 | 623 | 638 | 259 | 69 | 237 | 246 | 23 | 1547 |
+| finite_case | 14 | 623 | 628 | 253 | 47 | 156 | 357 | 44 | 1518 |
+| threshold_grid | 27 | 623 | 637 | 259 | 69 | 236 | 248 | 23 | 1546 |
 | dead_rule | 19 | 623 | 525 | 292 | 0 | 0 | 7 | 656 | 1459 |
 | impossible_duty | 20 | 623 | 519 | 309 | 0 | 0 | 8 | 643 | 1471 |
-| definition_defect | 17 | 0 | 1152 | 119 | 0 | 0 | 118 | 716 | 1288 |
-| gap | 20 | 623 | 528 | 391 | 0 | 0 | 16 | 544 | 1562 |
+| definition_defect | 17 | 0 | 1152 | 119 | 0 | 0 | 121 | 713 | 1288 |
+| gap | 20 | 623 | 528 | 390 | 0 | 0 | 16 | 545 | 1561 |
 | temporal_scope | 21 | 623 | 521 | 471 | 3 | 0 | 47 | 436 | 1636 |
-| joint_compliance | 12 | 623 | 633 | 86 | 24 | 51 | 684 | 9 | 1354 |
+| joint_compliance | 12 | 623 | 633 | 85 | 24 | 51 | 685 | 9 | 1353 |
 | amendment_regression | 3 | 0 | 592 | 2 | 0 | 174 | 1246 | 105 | 597 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -33,7 +33,7 @@ Acts: 2122 (1499 with extracted norms). Techniques: 10. Pairs: 21220.
 | constitutions | 13 | 24 | 176 | 17 | 8 | 40 | 60 | 142 | 230 |
 | education | 0 | 1048 | 1640 | 258 | 36 | 89 | 443 | 576 | 2946 |
 | elections | 4 | 0 | 48 | 1 | 0 | 1 | 1 | 5 | 53 |
-| health | 17 | 872 | 335 | 131 | 8 | 42 | 202 | 273 | 1355 |
+| health | 17 | 872 | 334 | 131 | 8 | 40 | 207 | 271 | 1354 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 24 | 115 | 77 | 0 | 8 | 40 | 58 | 224 |
 | other | 93 | 2512 | 3102 | 1113 | 74 | 301 | 1532 | 2233 | 6820 |
@@ -48,17 +48,17 @@ Acts: 2122 (1499 with extracted norms). Techniques: 10. Pairs: 21220.
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 3 | 64 | 302 | 82 | 12 | 36 | 92 | 219 | 451 |
-| canton-10 | 7 | 128 | 359 | 102 | 13 | 22 | 118 | 171 | 596 |
+| canton-10 | 7 | 128 | 359 | 103 | 13 | 20 | 120 | 170 | 597 |
 | canton-bosansko-podrinjski | 3 | 376 | 105 | 61 | 14 | 14 | 92 | 105 | 545 |
 | canton-hercegovacko-neretvanski | 9 | 104 | 118 | 42 | 6 | 19 | 64 | 78 | 273 |
-| canton-posavski | 0 | 456 | 202 | 51 | 13 | 17 | 131 | 170 | 709 |
+| canton-posavski | 0 | 456 | 202 | 52 | 13 | 17 | 131 | 169 | 710 |
 | canton-sarajevo | 0 | 272 | 177 | 101 | 10 | 51 | 123 | 236 | 550 |
 | canton-srednjobosanski | 3 | 40 | 312 | 139 | 8 | 17 | 107 | 124 | 494 |
 | canton-tuzlanski | 0 | 536 | 240 | 35 | 9 | 15 | 116 | 179 | 811 |
 | canton-unsko-sanski | 0 | 320 | 157 | 92 | 7 | 21 | 123 | 150 | 569 |
 | canton-zapadnohercegovacki | 19 | 352 | 331 | 96 | 7 | 43 | 179 | 213 | 798 |
 | canton-zenicko-dobojski | 3 | 424 | 292 | 50 | 10 | 21 | 130 | 160 | 769 |
-| fbih | 60 | 872 | 1083 | 577 | 19 | 132 | 555 | 792 | 2592 |
+| fbih | 60 | 872 | 1082 | 575 | 19 | 132 | 558 | 792 | 2589 |
 | rs | 14 | 712 | 1201 | 542 | 11 | 77 | 307 | 376 | 2469 |
 | state | 53 | 328 | 1421 | 525 | 8 | 134 | 595 | 796 | 2327 |
 
@@ -155,7 +155,7 @@ Acts: 2122 (1499 with extracted norms). Techniques: 10. Pairs: 21220.
 | `canton-10/zakon-o-unutarnjim-poslovima-kantona-10` | stale | unsupported | limited | partial | partial | not_applicable | partial | partial | not_applicable | searched |
 | `canton-10/zakon-o-ustanovama` | searched | unsupported | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-10/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | limited | not_applicable |
-| `canton-10/zakon-o-zdravstvenoj-zastiti` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-10/zakon-o-zdravstvenoj-zastiti` | searched | partial | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | pending |
 | `canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/odluka-o-privremenom-financiranju-bosansko-podrinjskog-kantona-gorazde-za-period-od-1-1-do-31-3-2025-godine` | partial | not_applicable | partial | partial | partial | partial | pending | partial | not_applicable | not_applicable |
@@ -240,7 +240,7 @@ Acts: 2122 (1499 with extracted norms). Techniques: 10. Pairs: 21220.
 | `canton-posavski/zakon-o-ustanovama` | searched | unsupported | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-posavski/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | limited | pending |
 | `canton-posavski/zakon-o-zastiti-obitelji-s-djecom` | searched | partial | partial | searched | searched | searched | partial | partial | not_applicable | not_applicable |
-| `canton-posavski/zakon-o-zdravstvenoj-zastiti` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | unsupported |
+| `canton-posavski/zakon-o-zdravstvenoj-zastiti` | searched | partial | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
 | `canton-sarajevo/instrukcija-o-iznosima-novcanih-davanja-po-zakonu-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` | searched | searched | unsupported | searched | searched | searched | partial | partial | unsupported | not_applicable |
 | `canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo` | partial | not_applicable | partial | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-obrazovanja-na-podrucju-kantona-sarajevo` | searched | not_applicable | limited | searched | searched | searched | partial | partial | unsupported | not_applicable |
@@ -693,7 +693,7 @@ Acts: 2122 (1499 with extracted norms). Techniques: 10. Pairs: 21220.
 | `fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama` | searched | searched | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-zastiti-prirode` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-zastiti-zraka` | searched | partial | partial | searched | searched | searched | searched | searched | partial | not_applicable |
-| `fbih/zakon-o-zdravstvenoj-zastiti` | partial | partial | pending | partial | partial | searched | partial | partial | partial | searched |
+| `fbih/zakon-o-zdravstvenoj-zastiti` | partial | partial | not_applicable | partial | partial | not_applicable | searched | partial | not_applicable | searched |
 | `fbih/zakon-o-zdravstvenom-osiguranju` | partial | pending | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | searched |
 | `rs/krivicni-zakonik-republike-srpske` | partial | limited | limited | searched | searched | searched | not_applicable | searched | not_applicable | searched |
@@ -1387,6 +1387,7 @@ Acts: 2122 (1499 with extracted norms). Techniques: 10. Pairs: 21220.
 - `documentation/screening/mh-3115.json (MH-3115)`
 - `documentation/screening/mh-3117.json (MH-3117)`
 - `documentation/screening/mh-3118.json (MH-3118)`
+- `documentation/screening/mh-3120.json (MH-3120)`
 - `documentation/screening/mh-3144.json (MH-3144)`
 - `documentation/screening/mh-3276.json (MH-3276)`
 - `documentation/screening/mh-3279.json (MH-3279)`
@@ -1522,4 +1523,4 @@ Acts: 2122 (1499 with extracted norms). Techniques: 10. Pairs: 21220.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3967.
+Findings named by `searched` entries (new or related): 3969.

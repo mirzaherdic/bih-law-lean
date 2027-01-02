@@ -149,6 +149,7 @@ Act: `fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-pr
   medicine (čl. 18 st. 5, 36 st. 1); čl. 149, cited by čl. 28 for radiotherapy, is there the definition of the general hospital.
 - **Searched (MH-1849)**: BIH-3282 to BIH-3289; dropped leads in `documentation/leads/mh-1849-fbih-private-practice.md`. Čl. 61 st. 1 (ministry) against čl. 165 st. 1 of the law (minister) is no conflict: one body under
   its head. Čl. 13 st. 4 (a second and third dentist) against čl. 168 st. 3 of the law: BIH-3290 (MH-2281).
+- **Decided (MH-3120)**: BIH-3283, 3284, 3286 proved once; BIH-3282 and 3285 rejected (`documentation/leads/mh-3120-private-practice-teams.md`).
 
 ## Law on records in health care (MH-2168)
 

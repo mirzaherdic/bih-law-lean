@@ -176570,7 +176570,7 @@
     "title": "Group private practice of health workers who have no approval for private practice: allowed (FBiH private practice rulebook 104/13 čl. 4 st. 2, as replaced by 66/15) vs only health workers 'koji obavljaju privatnu praksu' may join in one (FBiH Zakon o zdravstvenoj zaštiti čl. 169 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -176603,7 +176603,12 @@
     ],
     "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: health workers who want to start together, and the cantonal ministry. Situation: two doctors, neither with an approval for private practice, sign a partnership contract and apply for a group practice under čl. 59 st. 3 of the rulebook. The rulebook allows it as an exception to its own rule in st. 1. The law gives the right to join in a group practice to workers who carry on private practice, which nobody may do before the minister's ruling (čl. 166), and čl. 229 st. 1 tač. 4 makes it an offence to practise without meeting the conditions of čl. 169. So the rulebook allows what the law, read a contrario, does not. Čl. 4 st. 2 tač. b (one holder, one worker without approval) has the same defect. Doubts: (1) čl. 169 st. 1 is a permission, and the bar is read a contrario from its relative clause; (2) čl. 169 st. 2 lets the minister set 'uslove za grupnu privatnu praksu', which may be read as covering who can apply; (3) under čl. 59 st. 3 each applicant files all the documents of čl. 58 st. 2, so the personal conditions of čl. 162 are checked in the same ruling and only the order of steps differs.  Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: čl. 4 as written by 66/15 is in force from 5. 9. 2015; the law from 10. 8. 2010.",
     "found_in": "MH-1849",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3282",
+      "theorem": "BihLaw.Findings.Bih3282.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-3120): BihLaw.Findings.Bih3282.not_genuine. The law forbids a health worker to start in private practice before the minister's ruling finds the conditions met (čl. 165 st. 1, 166). It does not say that each member of a group needs a ruling of an earlier date or must have practised alone first. Under the rulebook the members file for each of them all the documents a single practitioner files, with the partnership contract (čl. 59 st. 3), and start only after the ruling of čl. 61. From then on they are workers 'koji obavljaju privatnu praksu', in the group, as čl. 169 st. 1 describes them; st. 2 leaves the conditions of group practice to the minister. The same holds for čl. 4 st. 2 tač. b. This is an inference from čl. 165, 166 and 169, not an express clause: if čl. 169 st. 1 asked for a private practice that existed before the group, the pair would be a genuine conflict (conflict_if_prior_practice)."
   },
   {
     "id": "BIH-3283",
@@ -176650,9 +176655,13 @@
         "quote": "obavlja privatnu praksu, a ne ispunjava uslove predviđene ovim zakonom i propisima donijetim na osnovu ovog zakona (čl. 162., 163., 164., 169. i 170. ovog zakona)"
       }
     ],
-    "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: nurses and dental technicians in private practice and the institutions that would contract them. Situation: a nurse-technician with secondary education and an approved private practice signs a contract with a health centre (dom zdravlja) to do nursing there. The rulebook opens such contracts to every worker whose private practice is approved, and čl. 2 st. 2 counts workers with secondary education among them; čl. 57 st. 1 repeats it for every private practice. The law gives this right only to private practitioners with higher education, although its čl. 164 lets workers with secondary education run a private practice, and čl. 229 st. 1 tač. 4 cites čl. 170 among the conditions whose breach is an offence. Doubts: (1) čl. 170 st. 1 is a permission; the bar for the others is read a contrario from 'sa visokom stručnom spremom', which would otherwise do nothing; (2) čl. 170 st. 2 lets the minister regulate 'uslove za obavljanje poslova iz stava 1', which refers back to st. 1 and so does not widen its circle; (3) čl. 5 st. 1 could be read down to workers the law allows, but its text gives no sign of it. A diplomirana medicinska sestra has a faculty degree and is not the case meant. Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: rulebook in force from 7. 1. 2014, the law from 10. 8. 2010.",
+    "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: nurses and dental technicians in private practice and the institutions that would contract them. Situation: a nurse-technician with secondary education and an approved private practice signs a contract with a health centre (dom zdravlja) to do nursing there. The rulebook opens such contracts to every worker whose private practice is approved, and čl. 2 st. 2 counts workers with secondary education among them; čl. 57 st. 1 repeats it for every private practice. The law gives this right only to private practitioners with higher education, although its čl. 164 lets workers with secondary education run a private practice, and čl. 229 st. 1 tač. 4 cites čl. 170 among the conditions whose breach is an offence. Doubts: (1) čl. 170 st. 1 is a permission; the bar for the others is read a contrario from 'sa visokom stručnom spremom', which would otherwise do nothing; (2) čl. 170 st. 2 lets the minister regulate 'uslove za obavljanje poslova iz stava 1', which refers back to st. 1 and so does not widen its circle; (3) čl. 5 st. 1 could be read down to workers the law allows, but its text gives no sign of it. A diplomirana medicinska sestra has a faculty degree and is not the case meant. Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: rulebook in force from 7. 1. 2014, the law from 10. 8. 2010. Proved in MH-3120 (BihLaw.Findings.Bih3283.conflict, GenuineConflict; the law prevails: law_prevails), on the reading of čl. 170 st. 1 as open only to practitioners with higher education. Grounds: the law knows practitioners without it (čl. 164), so the words 'sa visokom stručnom spremom' would do nothing otherwise, and čl. 229 st. 1 tač. 4 treats čl. 170 as a condition that can be broken. If čl. 170 only enables and says nothing of the others, nothing collides (no_collision_if_enabling). The provisions on extra work (čl. 183 to 185) are about workers employed in an institution and give the private practitioner no other way. The law on nursing and midwifery (43/13) čl. 33 leaves private practice to the rules on health care.",
     "found_in": "MH-1849",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3283",
+      "theorem": "BihLaw.Findings.Bih3283.conflict"
+    }
   },
   {
     "id": "BIH-3284",
@@ -176708,16 +176717,20 @@
         "quote": "Privatnu praksu može samostalno obavljati zdravstveni radnik sa visokom stručnom spremom pod sljedećim uslovima:"
       }
     ],
-    "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: nurses, physiotherapy and dental technicians with a private practice who employ staff, and their employees. Situation: a nurse-technician with secondary education runs a private practice and works with a team of three other nurse-technicians. The rulebook copies čl. 168 st. 5 of the law but replaces 'iz člana 162. ovog zakona' (health workers with higher education) by 'iz člana 2. ovog pravilnika', which includes workers with secondary education. Under the law only the workers of čl. 162 may practise in a team with one or more workers of secondary or higher (viša) education; a worker of čl. 164 falls under st. 3, which allows one employee of the same profession. Using the work of others 'suprotno odobrenju i zakonu' is a ground for ending the approval (čl. 176 st. 2 tač. 3). Doubts: (1) the bar is read a contrario from st. 5 and from 'jednog' in st. 3; (2) it is open whether team members have to be employees, so that st. 3 counts them; (3) čl. 164 st. 2 sends workers of čl. 164 to conditions of čl. 162, but that does not make them 'radnici iz člana 162'. Inside the rulebook čl. 13 st. 3 (one employee of the same profession) stands beside st. 6 for every worker; for higher education that repeats the law's own pair. The cantonal laws of Kanton 10 (čl. 95) and Županija Posavska (čl. 90) widen the circle in the same way and were not made findings here. Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: rulebook in force from 7. 1. 2014, the law from 10. 8. 2010.",
+    "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: nurses, physiotherapy and dental technicians with a private practice who employ staff, and their employees. Situation: a nurse-technician with secondary education runs a private practice and works with a team of three other nurse-technicians. The rulebook copies čl. 168 st. 5 of the law but replaces 'iz člana 162. ovog zakona' (health workers with higher education) by 'iz člana 2. ovog pravilnika', which includes workers with secondary education. Under the law only the workers of čl. 162 may practise in a team with one or more workers of secondary or higher (viša) education; a worker of čl. 164 falls under st. 3, which allows one employee of the same profession. Using the work of others 'suprotno odobrenju i zakonu' is a ground for ending the approval (čl. 176 st. 2 tač. 3). Doubts: (1) the bar is read a contrario from st. 5 and from 'jednog' in st. 3; (2) it is open whether team members have to be employees, so that st. 3 counts them; (3) čl. 164 st. 2 sends workers of čl. 164 to conditions of čl. 162, but that does not make them 'radnici iz člana 162'. Inside the rulebook čl. 13 st. 3 (one employee of the same profession) stands beside st. 6 for every worker; for higher education that repeats the law's own pair. The cantonal laws of Kanton 10 (čl. 95) and Županija Posavska (čl. 90) widen the circle in the same way. Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: rulebook in force from 7. 1. 2014, the law from 10. 8. 2010. Proved in MH-3120 (BihLaw.Findings.Bih3284.conflict, GenuineConflict; the law prevails: law_prevails), on the reading that čl. 168 st. 3 to 5 list the forms in which other health workers may work in a private practice. Grounds: the rule is personal work (st. 2), each of the three forms needs an approval (st. 6), st. 5 names its circle, and using others' work against the law is a ground for ending the approval. If other forms were left unregulated, nothing collides (no_collision_if_open). Doubt (2) does not matter on this reading: whether or not team members are employees, st. 3 allows one and st. 5 is not open to a nurse of čl. 164. St. 4 (two teams in shifts) is about two holders and the premises of čl. 163 and is not modelled. The same shape in the laws of Kanton 10 and Županija Posavska was recorded in MH-3120 as BIH-4594 and BIH-4595 (see documentation/leads/mh-3120-private-practice-teams.md).",
     "found_in": "MH-1849",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3284",
+      "theorem": "BihLaw.Findings.Bih3284.conflict"
+    }
   },
   {
     "id": "BIH-3285",
     "title": "New employee of the same profession in a running private practice: the cantonal ministry only records the employer's notice 'bez provođenja novog upravnog postupka' (FBiH private practice rulebook 104/13 čl. 14 st. 1-2) vs practice with such an employee needs an approval issued by the cantonal minister's ruling (FBiH Zakon o zdravstvenoj zaštiti čl. 168 st. 3 and 6)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "high",
     "norms": [
       {
@@ -176759,7 +176772,12 @@
     ],
     "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: private practitioners who take on staff, and the cantonal ministry. Situation: a doctor whose private practice was approved for work alone employs a second doctor of the same profession and reports it within eight days. The law treats practice with an employed worker of the same profession (st. 3), with two teams in shifts (st. 4) and in a team (st. 5) as forms that need an approval, given by the minister's ruling; a ruling in an administrative matter is the result of an administrative procedure, and čl. 177 gives an appeal against it. The rulebook lets the employment start first, has 'sva zaposlena lica' reported afterwards and tells the ministry to enter the notice without a new administrative procedure. The authority cannot both decide by ruling on the new form of practice and leave out any procedure. Doubts: (1) čl. 14 may be meant only for staff within an approval already given (the ruling of čl. 61 may name the staff planned), and then nothing collides; the text says 'sva zaposlena lica' and makes no such limit; (2) 'novi' upravni postupak may mean only that the whole verification of čl. 58-61 is not repeated; (3) the law names the minister, the rulebook the ministry: one body under its head, not a separate conflict. Compare BIH-1675 (new holder of a private pharmacy). Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: rulebook in force from 7. 1. 2014, the law from 10. 8. 2010.",
     "found_in": "MH-1849",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3285",
+      "theorem": "BihLaw.Findings.Bih3285.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-3120): BihLaw.Findings.Bih3285.not_genuine. Čl. 14 st. 2 of the rulebook says how the ministry treats the notice of employed staff ('evidentira navedenu prijavu … bez provođenja novog upravnog postupka'); it does not say that the notice replaces the approval of čl. 168 st. 6 of the law or that a request for it is not decided. The ministry can enter the notice and the minister can rule on the request; the holder can ask for the approval first and report the employee within eight days of the employment. Čl. 14 keeps a field of its own: staff who are no health workers, and staff an approval already covers. Without a request the law gives the minister nothing to decide, and practice with such an employee is the holder's breach (čl. 176 st. 2 tač. 3), which the rulebook does not allow. This is an inference from the object of the sentence, not an express clause: if the notice replaced any approval for new staff, the pair would be a genuine conflict (conflict_if_notice_replaces)."
   },
   {
     "id": "BIH-3286",
@@ -176795,11 +176813,24 @@
         "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
         "article": "čl. 164 st. 4",
         "quote": "Medicinske sestre - tehničari i zubni tehničari iz stava 1. ovog člana poslove privatne prakse obavljaju prema uputama i stručnom nadzoru doktora medicine ili doktora stomatologije, na način i pod uslovima utvrđenim posebnim ugovorom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sestrinstvu i primaljstvu",
+        "gazette": "Službene novine Federacije BiH 43/13",
+        "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_sestrinstvu_i_primaljstvu_43_13.pdf",
+        "article": "čl. 11 st. 4",
+        "quote": "Djelovanje i učestvovanje u dijagnostičko-terapeutskom procesu vrši se prema uputama i stručnom nadzoru doktora medicine, a sam rad zdravstvene, odnosno primaljske njege samostalno."
       }
     ],
-    "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: nurses-technicians of the general profile who want a private practice in nursing. Situation: a nurse-technician 'opšteg smjera' applies for a private practice limited to nursing patients and has no contract with a doctor. Under čl. 164 st. 3 of the law general nurses do patient nursing independently; the rulebook asks nurses of every profile, without exception, for a contract putting their work under a doctor's instructions and supervision, and without it the request is not 'uredno dokumentiran' (čl. 60 st. 1). So the practice the law allows is refused under the rulebook. Doubts: (1) it rests on 'samostalno' meaning without a doctor's instructions and supervision, the reading on which BIH-0886 (the same federal norm against the law of Kanton 10) was proved and certified; the other reading is professional independence of a licensed worker (law čl. 148 st. 2); (2) the rulebook says 'u smislu člana 164. stav 4. Zakona', so it could be read as asking for the contract only where st. 4 does, but its words are 'svih profila'; (3) st. 4 itself names nurses-technicians 'iz stava 1' without excepting st. 3, and st. 3 is read as the special rule. Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: rulebook in force from 7. 1. 2014, the law from 10. 8. 2010.",
+    "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: nurses-technicians of the general profile who want a private practice in nursing. Situation: a nurse-technician 'opšteg smjera' applies for a private practice limited to nursing patients and has no contract with a doctor. Under čl. 164 st. 3 of the law general nurses do patient nursing independently; the rulebook asks nurses of every profile, without exception, for a contract putting their work under a doctor's instructions and supervision, and without it the request is not 'uredno dokumentiran' (čl. 60 st. 1). So the practice the law allows is refused under the rulebook. Doubts: (1) it rests on 'samostalno' meaning without a doctor's instructions and supervision, the reading on which BIH-0886 (the same federal norm against the law of Kanton 10) was proved and certified; the other reading is professional independence of a licensed worker (law čl. 148 st. 2); (2) the rulebook says 'u smislu člana 164. stav 4. Zakona', so it could be read as asking for the contract only where st. 4 does, but its words are 'svih profila'; (3) st. 4 itself names nurses-technicians 'iz stava 1' without excepting st. 3, and st. 3 is read as the special rule. Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: rulebook in force from 7. 1. 2014, the law from 10. 8. 2010. Proved in MH-3120 (BihLaw.Findings.Bih3286.conflict, GenuineConflict; the law prevails: law_prevails). New ground for the reading of 'samostalno': the law on nursing and midwifery (43/13, in force 13. 6. 2013, ingested after this candidate was recorded) čl. 11 st. 4 sets nursing done 'samostalno' against work 'prema uputama i stručnom nadzoru doktora medicine', and its čl. 13 st. 1 says that nursing is carried out in private practice too; čl. 33 leaves the conditions of private practice to the rules on health care. Two controls: if 'samostalno' means only professional independence, nothing collides (no_collision_professional); nor if the words 'u smislu člana 164. stav 4. Zakona' limit the duty to enclose a contract to the cases of st. 4, st. 3 being the special rule beside it (no_collision_if_st4_limits). The second is the weaker point of the finding: the words are read as saying what contract is meant, because the same sentence says 'svih profila'. A general nurse whose practice goes beyond nursing is outside st. 3 (no_collision_other_work).",
     "found_in": "MH-1849",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3286",
+      "theorem": "BihLaw.Findings.Bih3286.conflict"
+    }
   },
   {
     "id": "BIH-3287",
@@ -246873,5 +246904,121 @@
     "explanation": "Found in MH-1664, which named the pair inside BIH-2870 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md); split off and filed on its own in MH-2017 (2. 1. 2027), when BIH-2870 was rejected. Situation: a cow is sent to a market after the state system is fully in use for cattle. The FBiH law has it marked with the mark whose form and content the federal minister prescribes; the state law leaves identification to the Council of Ministers and forbids any other way of identification for the movement without the Office's approval. Unlike two consents or two papers, a second mark does not simply add up, because the state law bans it. Priority: two legal orders; the state law does not repeal 46/00 (čl. 102), and its čl. 99 orders the entities to align it. Doubts: (1) the ban starts only 'nakon potpune implementacije', a fact the law does not date and no text read shows; (2) the Office may approve the other means; (3) the minister can prescribe the state mark, and then both are honoured; (4) 'identifikacijski modalitet' may mean the method (tag, brand, electronic) and not the form of the mark.",
     "found_in": "MH-1664",
     "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-4594",
+    "title": "Team of a private practitioner with secondary or 'viša' education in Kanton 10: every practitioner may practise with one or more health workers of secondary or 'viša' education (HBŽ Zakon o zdravstvenoj zaštiti čl. 95 with čl. 91 st. 1) vs teams only for practitioners with higher education, the others one employee of the same profession (FBiH Zakon o zdravstvenoj zaštiti čl. 168 st. 3 and 5)",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Hercegbosanske županije 11/05, 10/22",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf",
+        "article": "čl. 95",
+        "quote": "Zdravstveni djelatnici iz članka 90. i 91. ovog Zakona mogu obavljati privatnu praksu u timu s jednim ili više zdravstvenih djelatnika srednje ili više stručne spreme."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Hercegbosanske županije 11/05, 10/22",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf",
+        "article": "čl. 91 st. 1",
+        "quote": "Zdravstveni djelatnici više i srednje stručne spreme mogu obavljati privatnu praksu sukladno svom stručnom zvanju"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "article": "čl. 168 st. 5",
+        "quote": "Zdravstveni radnici iz člana 162. ovog zakona mogu obavljati privatnu praksu u timu sa jednim ili više zdravstvenih radnika srednje ili više stručne spreme."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "article": "čl. 168 st. 3",
+        "quote": "Zdravstveni radnik iz stava 1. ovog člana može primiti u radni odnos jednog zdravstvenog radnika iste struke u skladu sa djelatnosti za koju je registrovana privatna praksa."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "article": "čl. 162 st. 1",
+        "quote": "Privatnu praksu može samostalno obavljati zdravstveni radnik sa visokom stručnom spremom pod sljedećim uslovima:"
+      }
+    ],
+    "explanation": "Found in MH-3120 (documentation/leads/mh-3120-private-practice-teams.md). Situation: a nurse-technician with secondary education runs an approved private practice in Livno in a team with three other nurse-technicians. The cantonal law allows a team to the workers of its čl. 90 (higher education) and čl. 91 (secondary and 'viša'). Under the federal law only workers of čl. 162 (higher education, 'visoka stručna sprema') may practise in a team; a worker of čl. 164 may employ one health worker of the same profession (čl. 168 st. 3), and each form needs an approval (st. 6). Same shape as BIH-3284, where the federal rulebook widens the circle. Doubts: (1) the bar is read a contrario from čl. 168 st. 2 to 6, as in BIH-3284; (2) čl. 92 st. 1 grants the approval once the conditions 'propisani ovim Zakonom i važećim propisima' are met: that was read as taking in the federal conditions for private practice (MH-541, MH-232), which would settle the pair if the circle of those who may form a team is such a condition; the clause speaks of conditions for work ('uvjeti za rad'), and the team is a form of a practice already approved, so it is left open. Priority: two legal orders, so lex posterior and lex specialis do not order them; health is a shared competence (FBiH Constitution čl. III.2 tač. b, III.3) and the federal law governs health care in the whole Federation (čl. 1). Dates: cantonal text of 11/05 (čl. 95 not amended by 10/22); the federal law applies since 10. 8. 2010.",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "found_in": "MH-3120",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4595",
+    "title": "Team of a private practitioner with secondary or 'viša' education in Županija Posavska: every practitioner may practise with one or more health workers of secondary or 'viša' education (ZP Zakon o zdravstvenoj zaštiti čl. 90 st. 5 with čl. 87 st. 1) vs teams only for practitioners with higher education, the others one employee of the same profession (FBiH Zakon o zdravstvenoj zaštiti čl. 168 st. 3 and 5)",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+        "article": "čl. 90 st. 5",
+        "quote": "Zdravstveni djelatnici iz članka 86. i 87. ovoga Zakona mogu obavljati privatnu praksu u timu s jednim ili više zdravstvenih djelatnika srednje ili više stručne spreme."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+        "article": "čl. 87 st. 1",
+        "quote": "Zdravstveni djelatnici više ili srednje stručne spreme mogu obavljati privatnu praksu sukladno svom stručnom zvanju"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "article": "čl. 168 st. 5",
+        "quote": "Zdravstveni radnici iz člana 162. ovog zakona mogu obavljati privatnu praksu u timu sa jednim ili više zdravstvenih radnika srednje ili više stručne spreme."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "article": "čl. 168 st. 3",
+        "quote": "Zdravstveni radnik iz stava 1. ovog člana može primiti u radni odnos jednog zdravstvenog radnika iste struke u skladu sa djelatnosti za koju je registrovana privatna praksa."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "article": "čl. 162 st. 1",
+        "quote": "Privatnu praksu može samostalno obavljati zdravstveni radnik sa visokom stručnom spremom pod sljedećim uslovima:"
+      }
+    ],
+    "explanation": "Found in MH-3120 (documentation/leads/mh-3120-private-practice-teams.md). Situation: a nurse-technician with secondary education runs an approved private practice in Orašje in a team with three other nurse-technicians. The cantonal law allows a team to the workers of its čl. 86 (higher education) and čl. 87 (secondary and 'viša'). Under the federal law only workers of čl. 162 (higher education, 'visoka stručna sprema') may practise in a team; a worker of čl. 164 may employ one health worker of the same profession (čl. 168 st. 3), and each form needs an approval (st. 6). Same shape as BIH-3284, where the federal rulebook widens the circle. Doubts: (1) the bar is read a contrario from čl. 168 st. 2 to 6, as in BIH-3284; (2) čl. 88 st. 1 grants the approval once the conditions 'propisani ovim Zakonom i važećim propisima' are met: that was read as taking in the federal conditions for private practice (MH-541, MH-232), which would settle the pair if the circle of those who may form a team is such a condition; the clause speaks of conditions for work ('uvjeti za rad'), and the team is a form of a practice already approved, so it is left open. Priority: two legal orders, so lex posterior and lex specialis do not order them; health is a shared competence (FBiH Constitution čl. III.2 tač. b, III.3) and the federal law governs health care in the whole Federation (čl. 1). The cantonal čl. 90 st. 4 (one employee of the same profession) repeats the federal st. 3 and stands beside st. 5 for every practitioner. Dates: cantonal law 6/03 with 1/13, 13/19 and 7/26; the federal law applies since 10. 8. 2010.",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "found_in": "MH-3120",
+    "found_at": "2027-01-02"
   }
 ]

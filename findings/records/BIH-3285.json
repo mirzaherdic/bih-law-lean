@@ -3,7 +3,7 @@
   "title": "New employee of the same profession in a running private practice: the cantonal ministry only records the employer's notice 'bez provođenja novog upravnog postupka' (FBiH private practice rulebook 104/13 čl. 14 st. 1-2) vs practice with such an employee needs an approval issued by the cantonal minister's ruling (FBiH Zakon o zdravstvenoj zaštiti čl. 168 st. 3 and 6)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: private practitioners who take on staff, and the cantonal ministry. Situation: a doctor whose private practice was approved for work alone employs a second doctor of the same profession and reports it within eight days. The law treats practice with an employed worker of the same profession (st. 3), with two teams in shifts (st. 4) and in a team (st. 5) as forms that need an approval, given by the minister's ruling; a ruling in an administrative matter is the result of an administrative procedure, and čl. 177 gives an appeal against it. The rulebook lets the employment start first, has 'sva zaposlena lica' reported afterwards and tells the ministry to enter the notice without a new administrative procedure. The authority cannot both decide by ruling on the new form of practice and leave out any procedure. Doubts: (1) čl. 14 may be meant only for staff within an approval already given (the ruling of čl. 61 may name the staff planned), and then nothing collides; the text says 'sva zaposlena lica' and makes no such limit; (2) 'novi' upravni postupak may mean only that the whole verification of čl. 58-61 is not repeated; (3) the law names the minister, the rulebook the ministry: one body under its head, not a separate conflict. Compare BIH-1675 (new holder of a private pharmacy). Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: rulebook in force from 7. 1. 2014, the law from 10. 8. 2010.",
   "found_in": "MH-1849",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3285",
+    "theorem": "BihLaw.Findings.Bih3285.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-3120): BihLaw.Findings.Bih3285.not_genuine. Čl. 14 st. 2 of the rulebook says how the ministry treats the notice of employed staff ('evidentira navedenu prijavu … bez provođenja novog upravnog postupka'); it does not say that the notice replaces the approval of čl. 168 st. 6 of the law or that a request for it is not decided. The ministry can enter the notice and the minister can rule on the request; the holder can ask for the approval first and report the employee within eight days of the employment. Čl. 14 keeps a field of its own: staff who are no health workers, and staff an approval already covers. Without a request the law gives the minister nothing to decide, and practice with such an employee is the holder's breach (čl. 176 st. 2 tač. 3), which the rulebook does not allow. This is an inference from the object of the sentence, not an express clause: if the notice replaced any approval for new staff, the pair would be a genuine conflict (conflict_if_notice_replaces)."
 }

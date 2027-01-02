@@ -3,7 +3,7 @@
   "title": "Group private practice of health workers who have no approval for private practice: allowed (FBiH private practice rulebook 104/13 čl. 4 st. 2, as replaced by 66/15) vs only health workers 'koji obavljaju privatnu praksu' may join in one (FBiH Zakon o zdravstvenoj zaštiti čl. 169 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: health workers who want to start together, and the cantonal ministry. Situation: two doctors, neither with an approval for private practice, sign a partnership contract and apply for a group practice under čl. 59 st. 3 of the rulebook. The rulebook allows it as an exception to its own rule in st. 1. The law gives the right to join in a group practice to workers who carry on private practice, which nobody may do before the minister's ruling (čl. 166), and čl. 229 st. 1 tač. 4 makes it an offence to practise without meeting the conditions of čl. 169. So the rulebook allows what the law, read a contrario, does not. Čl. 4 st. 2 tač. b (one holder, one worker without approval) has the same defect. Doubts: (1) čl. 169 st. 1 is a permission, and the bar is read a contrario from its relative clause; (2) čl. 169 st. 2 lets the minister set 'uslove za grupnu privatnu praksu', which may be read as covering who can apply; (3) under čl. 59 st. 3 each applicant files all the documents of čl. 58 st. 2, so the personal conditions of čl. 162 are checked in the same ruling and only the order of steps differs.  Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: čl. 4 as written by 66/15 is in force from 5. 9. 2015; the law from 10. 8. 2010.",
   "found_in": "MH-1849",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3282",
+    "theorem": "BihLaw.Findings.Bih3282.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-3120): BihLaw.Findings.Bih3282.not_genuine. The law forbids a health worker to start in private practice before the minister's ruling finds the conditions met (čl. 165 st. 1, 166). It does not say that each member of a group needs a ruling of an earlier date or must have practised alone first. Under the rulebook the members file for each of them all the documents a single practitioner files, with the partnership contract (čl. 59 st. 3), and start only after the ruling of čl. 61. From then on they are workers 'koji obavljaju privatnu praksu', in the group, as čl. 169 st. 1 describes them; st. 2 leaves the conditions of group practice to the minister. The same holds for čl. 4 st. 2 tač. b. This is an inference from čl. 165, 166 and 169, not an express clause: if čl. 169 st. 1 asked for a private practice that existed before the group, the pair would be a genuine conflict (conflict_if_prior_practice)."
 }

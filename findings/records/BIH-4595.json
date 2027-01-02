@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4595",
+  "title": "Team of a private practitioner with secondary or 'viša' education in Županija Posavska: every practitioner may practise with one or more health workers of secondary or 'viša' education (ZP Zakon o zdravstvenoj zaštiti čl. 90 st. 5 with čl. 87 st. 1) vs teams only for practitioners with higher education, the others one employee of the same profession (FBiH Zakon o zdravstvenoj zaštiti čl. 168 st. 3 and 5)",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+      "article": "čl. 90 st. 5",
+      "quote": "Zdravstveni djelatnici iz članka 86. i 87. ovoga Zakona mogu obavljati privatnu praksu u timu s jednim ili više zdravstvenih djelatnika srednje ili više stručne spreme."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+      "article": "čl. 87 st. 1",
+      "quote": "Zdravstveni djelatnici više ili srednje stručne spreme mogu obavljati privatnu praksu sukladno svom stručnom zvanju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 168 st. 5",
+      "quote": "Zdravstveni radnici iz člana 162. ovog zakona mogu obavljati privatnu praksu u timu sa jednim ili više zdravstvenih radnika srednje ili više stručne spreme."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 168 st. 3",
+      "quote": "Zdravstveni radnik iz stava 1. ovog člana može primiti u radni odnos jednog zdravstvenog radnika iste struke u skladu sa djelatnosti za koju je registrovana privatna praksa."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 162 st. 1",
+      "quote": "Privatnu praksu može samostalno obavljati zdravstveni radnik sa visokom stručnom spremom pod sljedećim uslovima:"
+    }
+  ],
+  "explanation": "Found in MH-3120 (documentation/leads/mh-3120-private-practice-teams.md). Situation: a nurse-technician with secondary education runs an approved private practice in Orašje in a team with three other nurse-technicians. The cantonal law allows a team to the workers of its čl. 86 (higher education) and čl. 87 (secondary and 'viša'). Under the federal law only workers of čl. 162 (higher education, 'visoka stručna sprema') may practise in a team; a worker of čl. 164 may employ one health worker of the same profession (čl. 168 st. 3), and each form needs an approval (st. 6). Same shape as BIH-3284, where the federal rulebook widens the circle. Doubts: (1) the bar is read a contrario from čl. 168 st. 2 to 6, as in BIH-3284; (2) čl. 88 st. 1 grants the approval once the conditions 'propisani ovim Zakonom i važećim propisima' are met: that was read as taking in the federal conditions for private practice (MH-541, MH-232), which would settle the pair if the circle of those who may form a team is such a condition; the clause speaks of conditions for work ('uvjeti za rad'), and the team is a form of a practice already approved, so it is left open. Priority: two legal orders, so lex posterior and lex specialis do not order them; health is a shared competence (FBiH Constitution čl. III.2 tač. b, III.3) and the federal law governs health care in the whole Federation (čl. 1). The cantonal čl. 90 st. 4 (one employee of the same profession) repeats the federal st. 3 and stands beside st. 5 for every practitioner. Dates: cantonal law 6/03 with 1/13, 13/19 and 7/26; the federal law applies since 10. 8. 2010.",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "found_in": "MH-3120",
+  "found_at": "2027-01-02"
+}

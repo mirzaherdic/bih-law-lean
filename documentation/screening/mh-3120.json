@@ -1,0 +1,174 @@
+{
+ "issue": "MH-3120",
+ "kind": "sweep",
+ "title": "Certify MH-3120: teams in the private practice of health workers, the cantonal twins of BIH-3284 in Kanton 10 and Županija Posavska; the rest of the acts not searched here",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-10/zakon-o-zdravstvenoj-zastiti",
+   "fingerprint": "d879b50f5770ed64de698eb589fb61486199f167e8705258fae64bb27dae4852",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-zdravstvenoj-zastiti",
+   "fingerprint": "9c1c8e3e283363a1c5cc44932ddb3e0d11f1d180fa808344961b095e81ecf3e1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-zdravstvenoj-zastiti",
+   "fingerprint": "50972066c165a666f38af56b3794f9554963db0df7de5227a8e16bd7754a9a04",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Kanton 10 Zakon o zdravstvenoj zaštiti čl. 90–92, 94, 95",
+     "Županija Posavska Zakon o zdravstvenoj zaštiti čl. 86–88, 90",
+     "FBiH Zakon o zdravstvenoj zaštiti čl. 162, 164, 168"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3120-private-practice-teams.md"
+    ],
+    "note": "Who may run a private practice in a team: every practitioner in the two cantonal laws, only those with higher education in the federal one. The laws of Tuzlanski kanton (čl. 154) and Županija Zapadnohercegovačka (čl. 132, 138) have the federal circle. Only these provisions; the rest of the acts: the ledger and its other records.",
+    "findings": [
+     "BIH-4594",
+     "BIH-4595"
+    ],
+    "related": [
+     "BIH-3284"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Kanton 10 Zakon o zdravstvenoj zaštiti čl. 90–92, 94, 95",
+     "Županija Posavska Zakon o zdravstvenoj zaštiti čl. 86–88, 90",
+     "FBiH Zakon o zdravstvenoj zaštiti čl. 162, 164, 168"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3120-private-practice-teams.md"
+    ],
+    "note": "The workers are sorted by education (secondary, 'viša', higher). Compared by reading; no schedule was written. The certify issue formalizes the categories. Only these provisions; the rest of the acts: the ledger and its other records.",
+    "issue": "MH-3932"
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Kanton 10 Zakon o zdravstvenoj zaštiti čl. 90–92, 94, 95",
+     "Županija Posavska Zakon o zdravstvenoj zaštiti čl. 86–88, 90",
+     "FBiH Zakon o zdravstvenoj zaštiti čl. 162, 164, 168"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3120-private-practice-teams.md"
+    ],
+    "note": "The only number is the one employee of the same profession; a team has no number of its own, only 'jednim ili više'. Only these provisions; the rest of the acts: the ledger and its other records."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Kanton 10 Zakon o zdravstvenoj zaštiti čl. 90–92, 94, 95",
+     "Županija Posavska Zakon o zdravstvenoj zaštiti čl. 86–88, 90",
+     "FBiH Zakon o zdravstvenoj zaštiti čl. 162, 164, 168"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3120-private-practice-teams.md"
+    ],
+    "note": "Read: the conditions of each paragraph can hold together. Only these provisions; the rest of the acts: the ledger and its other records."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Kanton 10 Zakon o zdravstvenoj zaštiti čl. 90–92, 94, 95",
+     "Županija Posavska Zakon o zdravstvenoj zaštiti čl. 86–88, 90",
+     "FBiH Zakon o zdravstvenoj zaštiti čl. 162, 164, 168"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3120-private-practice-teams.md"
+    ],
+    "note": "Read: the duties here (personal work, one practice, approval before the start) can be met. Only these provisions; the rest of the acts: the ledger and its other records."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Kanton 10 Zakon o zdravstvenoj zaštiti čl. 90–92, 94, 95",
+     "Županija Posavska Zakon o zdravstvenoj zaštiti čl. 86–88, 90",
+     "FBiH Zakon o zdravstvenoj zaštiti čl. 162, 164, 168"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3120-private-practice-teams.md"
+    ],
+    "note": "These provisions define no term. Only these provisions; the rest of the acts: the ledger and its other records."
+   }
+  ],
+  "gap": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Kanton 10 Zakon o zdravstvenoj zaštiti čl. 90–92, 94, 95",
+     "Županija Posavska Zakon o zdravstvenoj zaštiti čl. 86–88, 90",
+     "FBiH Zakon o zdravstvenoj zaštiti čl. 162, 164, 168"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3120-private-practice-teams.md"
+    ],
+    "note": "These provisions name no domain of their own that a situation could fall out of. Only these provisions; the rest of the acts: the ledger and its other records."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Kanton 10 Zakon o zdravstvenoj zaštiti čl. 90–92, 94, 95",
+     "Županija Posavska Zakon o zdravstvenoj zaštiti čl. 86–88, 90",
+     "FBiH Zakon o zdravstvenoj zaštiti čl. 162, 164, 168"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3120-private-practice-teams.md"
+    ],
+    "note": "All the provisions are in force together since the federal law took effect on 10. 8. 2010; none has a transitional rule of its own. Only these provisions; the rest of the acts: the ledger and its other records."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Kanton 10 Zakon o zdravstvenoj zaštiti čl. 90–92, 94, 95",
+     "Županija Posavska Zakon o zdravstvenoj zaštiti čl. 86–88, 90",
+     "FBiH Zakon o zdravstvenoj zaštiti čl. 162, 164, 168"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3120-private-practice-teams.md"
+    ],
+    "note": "No duties on parts of one whole. Only these provisions; the rest of the acts: the ledger and its other records."
+   }
+  ]
+ }
+}
