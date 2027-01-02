@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3745 · BIH-4325 to 4328 (Zeničko-dobojski kanton social protection law against FBiH 36/99: fixed amount of the permanent allowance, property, car or business, training over four years) proved once; BIH-4328 narrowed to the four years; cross-check filed
 - 2027-01-02 · MH-3744 · Certified once BIH-4318, 4319, 4321, 4322, 4323 (Posavina Canton: placement of a child, veterans' law against FBiH law); controls for every competing reading; 4322 and 4323 stay candidates
 - 2027-01-02 · MH-3743 · Certify: BIH-4313 to 4317 (Posavina Canton, maternity benefits) proved once; the cantonal benefit read as the federal one; social insurance agreements found for BIH-4314
 - 2027-01-02 · MH-3673 · Certify: RS register of sexual offenders (BIH-4189 data kept for ever, BIH-4190 ban on places where children gather) and pardon law against the RS Constitution (BIH-4191): three proved once, sent to a cross-check.
