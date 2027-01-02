@@ -1,5 +1,7 @@
 # MH-3305: social protection in Kanton 10
 
+(MH-3512, 2027-01-02: the decision read here, 10/23, was already repealed. The corpus now has that of 8/25, 160 KM, with the same točke II and IV; BIH-4422 quotes it.)
+
 **Result: sixteen candidates, BIH-4411 to 4426.** Record: `documentation/screening/mh-3305.json`.
 
 Short names: **Z** the Kanton 10 Zakon o socijalnoj skrbi (5/98, 6/23); **N** the instruction (3/21, 8/21); **O** the decision on the

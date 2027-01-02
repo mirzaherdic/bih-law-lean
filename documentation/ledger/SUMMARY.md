@@ -13,13 +13,13 @@ Acts: 2111 (1372 with extracted norms). Techniques: 10. Pairs: 21110.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 21 | 739 | 439 | 315 | 4 | 0 | 2 | 591 | 1514 |
-| finite_case | 14 | 739 | 503 | 252 | 47 | 157 | 355 | 44 | 1508 |
-| threshold_grid | 27 | 739 | 513 | 259 | 68 | 236 | 246 | 23 | 1538 |
+| finite_case | 14 | 739 | 503 | 251 | 47 | 157 | 356 | 44 | 1507 |
+| threshold_grid | 27 | 739 | 513 | 259 | 67 | 237 | 246 | 23 | 1538 |
 | dead_rule | 19 | 739 | 400 | 292 | 0 | 0 | 7 | 654 | 1450 |
 | impossible_duty | 20 | 739 | 394 | 309 | 0 | 0 | 8 | 641 | 1462 |
 | definition_defect | 17 | 0 | 1143 | 119 | 0 | 0 | 118 | 714 | 1279 |
 | gap | 20 | 739 | 403 | 391 | 0 | 0 | 16 | 542 | 1553 |
-| temporal_scope | 21 | 739 | 396 | 470 | 3 | 0 | 47 | 435 | 1626 |
+| temporal_scope | 21 | 739 | 396 | 469 | 3 | 0 | 47 | 436 | 1625 |
 | joint_compliance | 12 | 739 | 508 | 84 | 24 | 51 | 684 | 9 | 1343 |
 | amendment_regression | 3 | 0 | 589 | 2 | 0 | 174 | 1238 | 105 | 594 |
 
@@ -36,7 +36,7 @@ Acts: 2111 (1372 with extracted norms). Techniques: 10. Pairs: 21110.
 | health | 17 | 880 | 327 | 131 | 8 | 42 | 202 | 273 | 1355 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 40 | 99 | 77 | 0 | 8 | 40 | 58 | 224 |
-| other | 93 | 2712 | 2884 | 1115 | 75 | 300 | 1529 | 2232 | 6804 |
+| other | 93 | 2712 | 2884 | 1113 | 74 | 301 | 1530 | 2233 | 6802 |
 | pensions | 0 | 232 | 148 | 41 | 0 | 20 | 34 | 15 | 421 |
 | procurement | 0 | 24 | 73 | 140 | 0 | 15 | 37 | 71 | 237 |
 | property | 15 | 8 | 77 | 119 | 4 | 23 | 61 | 93 | 219 |
@@ -48,7 +48,7 @@ Acts: 2111 (1372 with extracted norms). Techniques: 10. Pairs: 21110.
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 3 | 64 | 302 | 82 | 12 | 36 | 92 | 219 | 451 |
-| canton-10 | 7 | 296 | 154 | 104 | 14 | 21 | 114 | 170 | 561 |
+| canton-10 | 7 | 296 | 154 | 102 | 13 | 22 | 115 | 171 | 559 |
 | canton-bosansko-podrinjski | 3 | 376 | 123 | 57 | 12 | 14 | 90 | 95 | 559 |
 | canton-hercegovacko-neretvanski | 9 | 104 | 118 | 42 | 6 | 19 | 64 | 78 | 273 |
 | canton-posavski | 0 | 544 | 114 | 51 | 13 | 17 | 131 | 170 | 709 |
@@ -118,7 +118,7 @@ Acts: 2111 (1372 with extracted norms). Techniques: 10. Pairs: 21110.
 | `canton-10/odluka-o-pravu-na-naknadu-umjesto-place-zeni-majci` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `canton-10/odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `canton-10/odluka-o-visini-iznosa-doplatka-za-djecu` | searched | unsupported | partial | searched | searched | searched | searched | partial | not_applicable | pending |
-| `canton-10/odluka-o-visini-osnovice-pomoci-za-uzdrzavanje` | searched | partial | limited | searched | searched | searched | searched | partial | not_applicable | not_applicable |
+| `canton-10/odluka-o-visini-osnovice-pomoci-za-uzdrzavanje` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-10/pravilnik-o-broju-ucenika-u-razrednom-odjelu-u-osnovnoj-skoli` | partial | pending | pending | pending | partial | pending | pending | pending | pending | not_applicable |
 | `canton-10/pravilnik-o-broju-ucenika-u-razrednom-odjelu-u-srednjim-skolama` | partial | pending | pending | pending | partial | pending | pending | pending | pending | not_applicable |
 | `canton-10/pravilnik-o-normi-neposrednog-odgojno-obrazovnog-rada-u-osnovnoj-skoli` | partial | pending | pending | pending | partial | pending | pending | pending | pending | pending |
@@ -1409,6 +1409,7 @@ Acts: 2111 (1372 with extracted norms). Techniques: 10. Pairs: 21110.
 - `documentation/screening/mh-3494.json (MH-3494)`
 - `documentation/screening/mh-3499.json (MH-3499)`
 - `documentation/screening/mh-3509.json (MH-3509)`
+- `documentation/screening/mh-3512.json (MH-3512)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
 - `documentation/screening/mh-500.json (MH-500)`

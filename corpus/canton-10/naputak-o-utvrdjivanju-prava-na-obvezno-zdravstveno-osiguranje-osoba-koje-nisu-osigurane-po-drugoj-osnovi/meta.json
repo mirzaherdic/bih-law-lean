@@ -12,14 +12,14 @@
     "https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf",
     "https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Ispravka-Naputka.pdf"
   ],
-  "fetched_at": "2026-12-29T21:23:57Z",
+  "fetched_at": "2027-01-02T07:29:47Z",
   "consolidated": false,
   "articles": 18,
   "notes": [
     "Original text: Narodne novine Hercegbosanske županije 10/25 of 26. 11. 2025 (pp. 1333-1338; the minister, 'Broj: 09-01-02-15/25' of 27. 10. 2025); in force on the day after publication; it repeals the instruction of 6/18 (čl. 18). Corrected by the Ispravka 2/26 of 22. 1. 2026 (pp. 334-335), which moves čl. 8 st. (3) to (8) to čl. 12 and prints both articles anew: applied here. No official consolidated text.",
     "Not ingested: the forms (Obrazac Z1 to Z6, PŽ, 1 to 3; pp. 1339-1348), which are images without a text layer.",
     "Slips of the gazette's own text, the same in the ministry's file and in the archive's whole issue, are kept: 'Zl' for Z1 (čl. 3), 'C1PS', 'kojaje', 'daje poništen' (čl. 16), 'tijela., i pokrenuti' (čl. 17). Čl. 12 st. (7) as corrected speaks of the persons of st. (2) of the article who do not report a death.",
-    "Amendment check (MH-3053, 2026-12-29): the text layers of the free issues to 10/25 in the Government's gazette archive and the ministry's page (read to 12/2026) were searched for acts amending, correcting or repealing this one: only 2/26 changes it. 17 issues have no text layer and were not searched (1, 13, 14, 15/1999; 1, 2, 3, 10-13/2001; 7/2002; 15/2003; 5/2005; 2/2006; 3 and 8/2010), nor were the issues of 2026 the ministry does not post (subscription) and the announcement supplements ('oglasni dio'). Decisions of the Constitutional Court of the Federation were not searched.",
+    "Amendment check (MH-3053, 2026-12-29): the text layers of the free issues to 10/25 in the Government's gazette archive and the ministry's page (read to 12/2026) were searched for acts amending, correcting or repealing this one: only 2/26 changes it. 17 issues have no text layer and were not searched (1, 13, 14, 15/1999; 1, 2, 3, 10-13/2001; 7/2002; 15/2003; 5/2005; 2/2006; 3 and 8/2010), nor were the issues of 2026 the ministry does not post (subscription) and the announcement supplements ('oglasni dio'). Decisions of the Constitutional Court of the Federation were not searched. Repeated in MH-3512 (2027-01-02) over all issues of 2024 and 2025 (1/24 to 10/25) and the announcement supplements the archive has for them: lists of contents and text layers.",
     "Source: gazette pages on the ministry's page (https://www.vladahbz.com/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/propisi-ministarstva/): 10/25 of 2025-11-26 (SHA-256 fa0d400fc7aa…); 2/26 of 2026-01-22 (SHA-256 05310e9cdeda…). Text of 10/25 as extracted, every letter and digit compared with the pages; 31 words divided at line ends joined, compounds kept: none. Recipe: scripts/corpus/hbz_social_protection.py.",
     "Edits applied (2): 2/26 točka 1: replace_article čl. 8; 2/26 točka 1: replace_article čl. 12."
   ]

@@ -24,7 +24,7 @@ but 5/98, a scan with poor OCR, transcribed by hand against the page images.
 | 10/26 | `…/sadrzaj/slike/objave/2026/10/Odluka_o_djecjem_doplatku_.pdf` | 920ee32ee18d… |
 | 3/18 | `…/sadrzaj/slike/objave/2024/10/Odluka-o-visini-doplatka-za-djecu-NN-3-18.pdf` | ab71dd113802… |
 | 4/24 | `…/sadrzaj/slike/objave/2024/10/Odluka-o-izmjeni-Odluke-o-visini-doplatka-za-djecu-NN-4-24.pdf` | ff925ea85172… |
-| 10/23 | `…/sadrzaj/slike/objave/2024/10/Odluka-o-visini-osnovice-pomoci-za-uzdrzavanje-NN-10-23.pdf` | 4e4ef1a06117… |
+| 10/23 (replaced, MH-3512 below) | `…/sadrzaj/slike/objave/2024/10/Odluka-o-visini-osnovice-pomoci-za-uzdrzavanje-NN-10-23.pdf` | 4e4ef1a06117… |
 | 3/21 | `…/sadrzaj/slike/objave/2024/10/Naputak-za-primjenu-Zakona-NN-3-21.pdf` | 0afd1ef1de29… |
 | 8/21 | `…/sadrzaj/slike/objave/2024/10/Naputak-o-izmjeni-Naputka-o-primjeni-Zakona-NN-8-21.pdf` | 373c3a1e9c75… |
 | 10/25 | `…/sadrzaj/slike/objave/2026/01/Naputak.pdf` | fa0d400fc7aa… |
@@ -42,6 +42,25 @@ decisions of the Assembly), a decision on the amount of the child allowance afte
 **Amendment check.** The text layers of the free issues to 10/25 were searched for each act's title and number: only 6/23 amends 5/98,
 nothing amends 1/13. Without a text layer, so not searched: 1, 13, 14, 15/1999; 1, 2, 3, 10–13/2001; 7/2002; 15/2003; 5/2005; 2/2006;
 3 and 8/2010. The 'oglasni dio' supplements and the 2026 issues the ministry does not post were not read.
+
+## Kanton 10: base of the maintenance aid, and the issues of 2024 and 2025 again (MH-3512)
+
+Searched and read on 2027-01-02. MH-3053 took the decision of 10/23 (130 KM) from the ministry's page, which still lists only that one. Two later decisions
+of the same title stand in whole issues of the Government's archive (https://www.vladahbz.com/narodne-novine/):
+
+| Gazette | Act | File | SHA-256 |
+|---|---|---|---|
+| 3/25 of 14. 2. 2025, item 67, p. 437 | 01-02-29-1/24 of 27. 1. 2025: 145 KM, repeals 10/23; read, not ingested | `…/sadrzaj/slike/objave/2025/02/18-02-narodne-novine-3_compressed.pdf` (file page 17) | df0c4c85cdbf… |
+| 8/25 of 26. 9. 2025, item 389, p. 957 | 01-02-29-2/25 of 21. 7. 2025: 160 KM, repeals 3/25; in `corpus/` | `…/sadrzaj/slike/objave/2025/10/narodne-novine-8-compressed.pdf` (file page 17) | 51fd5b87e4a1… |
+
+**The other acts of MH-3053.** All 20 issues of 2024 and 2025 (1/24 to 10/24, 1/25 to 10/25), 11/23 and the 19 announcement supplements the archive has for
+11/23 to 10/25 (none for 2/24 and 1/25) were searched for each act's title, joined over line ends and hyphens, and their lists of contents for related words, decisions
+without a title and corrections: nothing beyond 4/24 (amount of the child allowance) and 10/25 (the instruction on health insurance), both already applied. The rest only
+cites the acts: the budget laws (11/23, 2/24, 1/25), staff rules on pay during maternity leave (7/24, 6/25), the yearly decisions on health insurance of
+religious officials (5/24, 3/25) and the centres rulebook (MH-3304). Many pages inside the issues are images (budgets, financial plans, annexes); the lists of
+contents show no act of these titles there.
+
+**Not read.** The issues of 2026 (subscription); the site's search and a web search found no decision of 2026 on the base.
 
 ## Kanton 10: supplementary rights of veterans (MH-3303)
 

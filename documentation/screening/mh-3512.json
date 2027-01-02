@@ -1,0 +1,155 @@
+{
+ "issue": "MH-3512",
+ "kind": "sweep",
+ "title": "Kanton 10 decision on the base of the maintenance aid, 8/25 in place of 10/23: the search of MH-3305 repeated on the new text",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-10/odluka-o-visini-osnovice-pomoci-za-uzdrzavanje",
+   "fingerprint": "0b7745a62a0cd098581131760d7c9c3b92cb2132f3958db5b5c66aa64b6ba750",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "decision točke I–IV (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "Read whole, against Zakon o socijalnoj skrbi čl. 19 and 20 and the Constitution of the canton čl. 29. Only točka I (160 KM for 130 KM) and točka III (which decision ends) differ from the text MH-3305 read; its reading of the other laws holds and was not repeated.",
+    "related": [
+     "BIH-4422"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "decision točke I–IV (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "One amount for everyone, no features or categories that sort cases.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "decision točka I"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "One constant. The law (čl. 20) sets its floor at 10% of the average pay, a computed value: not decided, as the law does not say net or gross and the corpus has no pay statistics."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "decision točke II–IV"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "No amount, count or percentage."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "decision točke I–IV (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "Read: no joined conditions. Točka III cites the decision of 3/25 by the number 01-02-29-1/25 where 3/25 prints 01-02-29-1/24; date, title and issue identify it, so the repeal has its object.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "decision točke I–IV (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "Read: the duties (carry out, publish) have no time limit and can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "decision točke I–IV (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "definitions.py finds no definition in the decision; none was found by reading.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-10/odluka-o-visini-osnovice-pomoci-za-uzdrzavanje"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "decision točke I–IV (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "Its express domain is one amount, which it gives.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "decision točke I–IV (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "In force on adoption, 21 July 2025, published 26 September 2025 (točka IV): BIH-4422, moved here from 10/23. It ends 3/25 the day it enters into force (točka III), so two bases do not apply at once by its words.",
+    "related": [
+     "BIH-4422"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "decision točke I–IV (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "No duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

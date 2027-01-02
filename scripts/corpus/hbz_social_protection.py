@@ -294,14 +294,14 @@ def build(slug: str, offline: bool, dump: bool, amending: bool) -> None:
     meta = {
         "title": act["title"], "jurisdiction": JURISDICTION, "rank": act.get("rank", "bylaw"),
         "gazette": f"{GAZETTE_NAME} " + ", ".join(n.split()[0] for n in numbers),
-        "published": {"issue": act["base"].split()[0], "date": base["date"], "source": f"{PAGE} ({base['dated_by']})"},
+        "published": {"issue": act["base"].split()[0], "date": base["date"], "source": f"{ARCHIVE if base.get('archive') else PAGE} ({base['dated_by']})"},
         "source_urls": [FILES[n]["url"] for n in numbers],
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": False, "articles": count_articles(articles),
         **({"repealed": act["repealed"]} if act.get("repealed") else {}),
         **({"paragraphs_by_position": True} if act.get("by_position") else {}),
         "notes": NOTES[slug] + [
-            f"Source: gazette pages on the ministry's page ({PAGE}): "
+            (f"Source: the gazette's whole issue in the Government's archive ({ARCHIVE}): " if base.get("archive") else f"Source: gazette pages on the ministry's page ({PAGE}): ")
             + "; ".join(f"{n.split()[0]} of {FILES[n]['date']} (SHA-256 {FILES[n]['sha256'][:12]}…{', pp. ' + '-'.join(map(str, FILES[n]['pages'])) + ' of the whole issue, ' + ARCHIVE if FILES[n].get('archive') else ''})" for n in numbers) + ". "
             + read + " Recipe: scripts/corpus/hbz_social_protection.py.",
             *([f"Edits applied ({len(log)}): " + "; ".join(log) + "."] if log else [])],

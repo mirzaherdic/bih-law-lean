@@ -14,14 +14,14 @@ Acts: `canton-10/zakon-o-socijalnoj-skrbi`, `canton-10/odluka-o-pravu-na-naknadu
   paragraphs fit only so. Točka VI st. 4 cites 'točke II. stavka 2.' for the father, whose paragraph is now st. 3.
 - **Norms (MH-3301)** of the law, its instruction and the decision on the base come from `scripts/corpus/k10_social_protection_norms/`. Where 6/23 numbers
   only some paragraphs of an article (čl. 24, 31, 37, 48, 69, 104), one without a printed number is cited as the article, its position in `conditions`.
-- **The base of 130 KM (10/23) is probably not in force**: MH-3194 found a decision in 3/25 that sets 145 KM and repeals it, to be ingested in MH-3512. Every norm of
-  the decision has a condition that says so; MH-3512 replaces them.
+- **The base is 160 KM since 21. 7. 2025 (8/25, MH-3512)**; before it 145 KM from 27. 1. 2025 (3/25) and 130 KM from 12. 10. 2023 (10/23). The corpus has only
+  the decision of 8/25; the Government changes the base about once a year, and the issues of 2026 are for subscribers, so look for a later one first.
 - **For a candidate search** (read, not assessed): čl. 31 st. 1 has the Ministry found the commissions that assess unfitness, čl. 171 st. 3 the Minister
   the assessment body; čl. 109 (6/23) sets the conditions for a 'ravnatelj podružnice' where čl. 107 and 108 have a 'predstojnik'; čl. 174a st. 5
   (review delays enforcement) stands beside the urgent decisions of čl. 174; čl. 192 st. 5 counts the 15 days for an objection from the receipt of the
   objection; čl. 196 gives 15 days for the report and 20 for its delivery; čl. 132 cites čl. 122 for services that are in čl. 125; the instruction asks
   proof of unfitness of men under 65 and women under 60, the ages of čl. 30.
-- **Searched (MH-3305)**: BIH-4411 to 4426, `documentation/leads/mh-3305-k10-social-protection.md`. BIH-4422 cites the decision of 10/23: whoever replaces it (MH-3512) rereads it on the new text.
+- **Searched (MH-3305)**: BIH-4411 to 4426, `documentation/leads/mh-3305-k10-social-protection.md`. BIH-4422 was found on the decision of 10/23 and moved to that of 8/25 (MH-3512).
 
 ## Employment mediation, child and maternity allowances, health insurance of the uninsured (MH-3302)
 

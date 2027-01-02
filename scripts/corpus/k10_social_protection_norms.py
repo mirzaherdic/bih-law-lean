@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Writes norms.jsonl and coverage.jsonl of the social protection law of Kanton 10 (5/98, 6/23), the instruction on applying it (3/21,
-8/21) and the decision on the base of maintenance aid (10/23) (MH-3301).
+8/21) and the decision on the base of maintenance aid (8/25) (MH-3301, MH-3512).
 
   python3 scripts/corpus/k10_social_protection_norms.py
 
@@ -55,8 +55,6 @@ SHORT = {
     "&ASS": "associations of persons with disability (invalidske udruge)",
     "&SUP": "MRY and MUN", "&ADS": "in administrative supervision (upravni nadzor)",
     "&CoM": "CSW or MRY",
-    "&OLD": "MH-3194 found a later decision in 3/25 (base 145 KM) that repeals this one; it is not yet in the corpus (MH-3512): do not read this as "
-            "the base in force",
     "&MA": "the request is for maintenance aid", "&OA": "the request is for one-off aid from the cantonal budget or exceptional aid",
     "&F1": "fine_min_km=500; fine_max_km=3000", "&F3": "fine_min_km=300; fine_max_km=500",
 } | {f"&P20{n}": f"st. {n} of the article by position, printed '({n + 2})'" for n in range(1, 5)} | {

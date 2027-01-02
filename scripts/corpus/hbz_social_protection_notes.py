@@ -5,7 +5,8 @@ CHECK = (
     "ministry's page (read to 12/2026) were searched for acts amending, correcting or repealing this one: {found}. 17 "
     "issues have no text layer and were not searched (1, 13, 14, 15/1999; 1, 2, 3, 10-13/2001; 7/2002; 15/2003; 5/2005; 2/2006; 3 and "
     "8/2010), nor were the issues of 2026 the ministry does not post (subscription) and the announcement supplements ('oglasni dio'). "
-    "Decisions of the Constitutional Court of the Federation were not searched.")
+    "Decisions of the Constitutional Court of the Federation were not searched. Repeated in MH-3512 (2027-01-02) over all issues of 2024 "
+    "and 2025 (1/24 to 10/25) and the announcement supplements the archive has for them: lists of contents and text layers.")
 
 LAYER = "Slips of the gazette's own text, the same in the ministry's file and in the archive's whole issue, are kept"
 
@@ -108,10 +109,13 @@ NOTES = {
         CHECK.format(found="only 4/24 amends it"),
     ],
     "odluka-o-visini-osnovice-pomoci-za-uzdrzavanje": [
-        "Original text: Narodne novine Hercegbosanske županije 10/23 of 5. 12. 2023 (p. 1055; the Government, 'Broj: 01-02-354-1/23'); in "
-        "force on adoption, 12. 10. 2023 (točka IV). It sets the base of čl. 20 of the Zakon o socijalnoj skrbi and replaces the "
-        "decision 01-02-327-1/08 of 29. 12. 2008.",
-        CHECK.format(found="none found"),
+        "Original text: Narodne novine Hercegbosanske županije 8/25 of 26. 9. 2025 (item 389, p. 957; the Government, 'Broj: "
+        "01-02-29-2/25'); in force on adoption, 21. 7. 2025 (točka IV). It sets the base of čl. 20 of the Zakon o socijalnoj skrbi: 160 KM.",
+        "Earlier decisions of the same title, read on the gazette pages and not kept here: 10/23 of 5. 12. 2023 (p. 1055; 01-02-354-1/23 of "
+        "12. 10. 2023: 130 KM), repealed by 3/25 of 14. 2. 2025 (item 67, p. 437; 01-02-29-1/24 of 27. 1. 2025: 145 KM), repealed by this "
+        "one. Each was in force on the day of its adoption. Točka III cites the decision of 3/25 as '01-02-29-1/25', where 3/25 prints "
+        "'01-02-29-1/24'; the date and the issue fit. 11/23 (item 503, p. 1086) has in its text layer only the preamble and the title of the decision of 12. 10. 2023 again.",
+        CHECK.format(found="none found; MH-3053 had missed 3/25 and 8/25"),
     ],
     "uredba-o-novcanoj-potpori-roditeljima-u-prvoj-godini-zivota-djeteta": [
         "Original text: Narodne novine Hercegbosanske županije 5/26 of 9. 4. 2026 (pp. 307-311; the Government, 'Broj: 01-02-130-1/26' of "

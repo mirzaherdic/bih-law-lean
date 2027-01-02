@@ -33,9 +33,9 @@ FILES = {
     "4/24": {"url": BASE + "/slike/objave/2024/10/Odluka-o-izmjeni-Odluke-o-visini-doplatka-za-djecu-NN-4-24.pdf",
         "date": "2024-05-03", "sha256": "ff925ea8517277a6294a73adb5d5dffc8d74d32e41c357e63b6d185b01525791",
         "dated_by": "the running header, 'Broj 4' and '3. svibnja 2024.'"},
-    "10/23": {"url": BASE + "/slike/objave/2024/10/Odluka-o-visini-osnovice-pomoci-za-uzdrzavanje-NN-10-23.pdf",
-        "date": "2023-12-05", "sha256": "4e4ef1a06117d1c44026cbe4d5a6c26289d4da174b45a631ffbff081ad6ac4b3",
-        "dated_by": "the running header, 'Broj 10' and '5. prosinca 2023.'"},
+    "8/25 osnovica": {"url": BASE + "/slike/objave/2025/10/narodne-novine-8-compressed.pdf", "archive": True,
+        "date": "2025-09-26", "sha256": "51fd5b87e4a1763c8627d1a6f48446afef0f2f4b6c05847040a3b740fc12bdf0", "pages": (17,),
+        "dated_by": "the running header, 'Broj 8' and '26. rujna 2025.'"},
     "3/21": {"url": BASE + "/slike/objave/2024/10/Naputak-za-primjenu-Zakona-NN-3-21.pdf",
         "date": "2021-04-22", "sha256": "0afd1ef1de29c82878ce62e221b7b63d7835760850df70671c4abac1bd9ef58c",
         "dated_by": "the running header, 'Broj 3' and '22. travanj 2021.'"},
@@ -106,7 +106,7 @@ ACTS = {
         "expected": numbers(3), "by_position": True,
         "amendments": {"4/24": {"title_end": "doplatka za djecu"}}},
     "odluka-o-visini-osnovice-pomoci-za-uzdrzavanje": {
-        "title": "Odluka o visini osnovice pomoći za uzdržavanje", "base": "10/23", "title_end": "o visini osnovice pomoći za uzdržavanje",
+        "title": "Odluka o visini osnovice pomoći za uzdržavanje", "base": "8/25 osnovica", "title_end": "o visini osnovice pomoći za uzdržavanje",
         "expected": ROMAN[:4], "by_position": True},
     "uredba-o-novcanoj-potpori-roditeljima-u-prvoj-godini-zivota-djeteta": {
         "title": "Uredba o novčanoj potpori roditeljima u prvoj godini života djeteta", "base": "5/26", "title_end": "DJETETA",
