@@ -12,16 +12,16 @@ Acts: 1999 (1265 with extracted norms). Techniques: 10. Pairs: 19990.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 23 | 734 | 384 | 298 | 4 | 0 | 2 | 554 | 1439 |
-| finite_case | 16 | 734 | 445 | 216 | 46 | 152 | 351 | 39 | 1411 |
+| semantic | 23 | 734 | 382 | 300 | 4 | 0 | 2 | 554 | 1439 |
+| finite_case | 16 | 734 | 444 | 217 | 46 | 152 | 351 | 39 | 1411 |
 | threshold_grid | 29 | 734 | 454 | 228 | 66 | 217 | 247 | 24 | 1445 |
 | dead_rule | 21 | 734 | 343 | 277 | 0 | 0 | 10 | 614 | 1375 |
 | impossible_duty | 22 | 734 | 337 | 294 | 0 | 0 | 11 | 601 | 1387 |
 | definition_defect | 19 | 0 | 1079 | 109 | 0 | 0 | 121 | 671 | 1207 |
 | gap | 22 | 734 | 346 | 369 | 0 | 0 | 19 | 509 | 1471 |
-| temporal_scope | 23 | 734 | 341 | 445 | 3 | 0 | 38 | 415 | 1543 |
-| joint_compliance | 14 | 734 | 451 | 75 | 24 | 52 | 640 | 9 | 1274 |
-| amendment_regression | 3 | 0 | 590 | 5 | 0 | 173 | 1153 | 75 | 598 |
+| temporal_scope | 23 | 734 | 339 | 439 | 3 | 0 | 52 | 409 | 1535 |
+| joint_compliance | 14 | 734 | 449 | 74 | 24 | 52 | 643 | 9 | 1271 |
+| amendment_regression | 3 | 0 | 576 | 5 | 0 | 173 | 1153 | 89 | 584 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
@@ -31,13 +31,13 @@ Acts: 1999 (1265 with extracted norms). Techniques: 10. Pairs: 19990.
 | banking | 0 | 464 | 240 | 110 | 0 | 11 | 76 | 39 | 814 |
 | company | 0 | 0 | 9 | 9 | 1 | 6 | 20 | 45 | 18 |
 | constitutions | 13 | 64 | 136 | 17 | 8 | 40 | 60 | 142 | 230 |
-| education | 0 | 1768 | 814 | 148 | 36 | 90 | 418 | 566 | 2730 |
+| education | 0 | 1768 | 813 | 148 | 36 | 90 | 419 | 566 | 2729 |
 | elections | 4 | 0 | 48 | 1 | 0 | 1 | 1 | 5 | 53 |
-| health | 17 | 904 | 324 | 125 | 7 | 35 | 180 | 218 | 1370 |
+| health | 17 | 904 | 320 | 126 | 7 | 35 | 182 | 219 | 1367 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 40 | 98 | 74 | 0 | 8 | 40 | 52 | 220 |
-| other | 111 | 2472 | 2747 | 1052 | 71 | 282 | 1445 | 2060 | 6382 |
-| pensions | 0 | 128 | 100 | 42 | 0 | 20 | 16 | 14 | 270 |
+| other | 111 | 2472 | 2732 | 1048 | 71 | 282 | 1458 | 2066 | 6363 |
+| pensions | 0 | 128 | 99 | 41 | 0 | 20 | 17 | 15 | 268 |
 | procurement | 0 | 24 | 73 | 140 | 0 | 15 | 37 | 71 | 237 |
 | property | 15 | 8 | 77 | 119 | 4 | 23 | 61 | 93 | 219 |
 | spatial-planning | 0 | 0 | 10 | 25 | 0 | 5 | 77 | 43 | 35 |
@@ -52,13 +52,13 @@ Acts: 1999 (1265 with extracted norms). Techniques: 10. Pairs: 19990.
 | canton-bosansko-podrinjski | 3 | 376 | 131 | 51 | 11 | 12 | 87 | 89 | 561 |
 | canton-hercegovacko-neretvanski | 9 | 48 | 120 | 27 | 6 | 19 | 63 | 78 | 204 |
 | canton-posavski | 0 | 536 | 131 | 47 | 13 | 17 | 128 | 158 | 714 |
-| canton-sarajevo | 0 | 240 | 173 | 86 | 9 | 38 | 99 | 155 | 499 |
+| canton-sarajevo | 0 | 240 | 171 | 86 | 9 | 38 | 101 | 155 | 497 |
 | canton-srednjobosanski | 3 | 240 | 135 | 86 | 9 | 19 | 117 | 141 | 464 |
 | canton-tuzlanski | 0 | 576 | 134 | 39 | 9 | 15 | 111 | 166 | 749 |
 | canton-unsko-sanski | 0 | 376 | 101 | 97 | 7 | 21 | 120 | 138 | 574 |
 | canton-zapadnohercegovacki | 19 | 392 | 177 | 76 | 6 | 41 | 156 | 173 | 664 |
 | canton-zenicko-dobojski | 3 | 440 | 93 | 46 | 10 | 21 | 109 | 148 | 582 |
-| fbih | 69 | 896 | 827 | 577 | 19 | 130 | 515 | 777 | 2369 |
+| fbih | 69 | 896 | 808 | 573 | 19 | 130 | 530 | 785 | 2346 |
 | rs | 14 | 960 | 959 | 536 | 11 | 75 | 306 | 369 | 2469 |
 | state | 53 | 480 | 1296 | 509 | 8 | 132 | 580 | 772 | 2338 |
 
@@ -232,7 +232,7 @@ Acts: 1999 (1265 with extracted norms). Techniques: 10. Pairs: 19990.
 | `canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata` | searched | not_applicable | not_applicable | searched | searched | searched | searched | not_applicable | not_applicable | not_applicable |
 | `canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/program-sufinansiranja-boravka-djece-predskolske-dobi-u-privatnim-predskolskim-ustanovama-na-podrucju-kantona-sarajevo-u-skolskoj-2026-27-godini` | partial | partial | partial | searched | searched | searched | partial | partial | not_applicable | not_applicable |
-| `canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo` | searched | not_applicable | unsupported | searched | searched | searched | searched | not_applicable | not_applicable | searched |
 | `canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
 | `canton-sarajevo/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-i-postupku-provjere-imovine-nosioca-javnih-funkcija-u-kantonu-sarajevo` | searched | partial | partial | searched | searched | partial | partial | partial | not_applicable | pending |
 | `canton-sarajevo/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-i-postupku-provjere-imovine-nosioca-javnih-funkcija-u-kantonu-sarajevo-25-19` | searched | partial | partial | searched | searched | partial | partial | partial | not_applicable | not_applicable |
@@ -257,7 +257,7 @@ Acts: 1999 (1265 with extracted norms). Techniques: 10. Pairs: 19990.
 | `canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
 | `canton-sarajevo/zakon-o-pruzanju-besplatne-pravne-pomoci` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/zakon-o-radu-u-kantonu-sarajevo` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | not_applicable |
-| `canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` | searched | limited | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` | searched | limited | unsupported | searched | searched | searched | searched | not_applicable | not_applicable | searched |
 | `canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo` | partial | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo` | partial | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo` | partial | unsupported | unsupported | partial | partial | not_applicable | partial | partial | not_applicable | pending |
@@ -491,7 +491,7 @@ Acts: 1999 (1265 with extracted norms). Techniques: 10. Pairs: 19990.
 | `fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija` | searched | unsupported | not_applicable | searched | searched | searched | searched | searched | not_applicable | partial |
 | `fbih/pravilnik-o-obrascima-maticnih-knjiga` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `fbih/pravilnik-o-obrascima-prijave-rodjenja-djeteta-i-potvrde-o-smrti` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
-| `fbih/pravilnik-o-ocjenjivanju-ostecenja-organizma-civilnih-zrtava-rata-i-nesposobnosti-za-privredjivanje-clanova-porodice-civilnih-zrtava-rata` | searched | partial | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
+| `fbih/pravilnik-o-ocjenjivanju-ostecenja-organizma-civilnih-zrtava-rata-i-nesposobnosti-za-privredjivanje-clanova-porodice-civilnih-zrtava-rata` | searched | partial | unsupported | searched | searched | searched | searched | not_applicable | not_applicable | searched |
 | `fbih/pravilnik-o-ortopedskom-dodatku-vojnih-invalida` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | unsupported |
 | `fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa` | searched | searched | not_applicable | searched | partial | searched | searched | searched | not_applicable | pending |
@@ -506,6 +506,7 @@ Acts: 1999 (1265 with extracted norms). Techniques: 10. Pairs: 19990.
 | `fbih/pravilnik-o-postupku-naplate-potrazivanja-po-osnovu-izdatih-garancija` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | partial | not_applicable |
 | `fbih/pravilnik-o-postupku-povrata-preplacenih-javnih-prihoda-i-obracunu-zatezne-kamate-u-postupcima-povrata` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom` | partial | not_applicable | not_applicable | partial | partial | searched | partial | partial | not_applicable | not_applicable |
+| `fbih/pravilnik-o-potrebnoj-dokumentaciji-za-ostvarivanje-prava-na-djeciji-dodatak` | partial | partial | pending | pending | pending | pending | pending | not_applicable | not_applicable | searched |
 | `fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit` | partial | partial | partial | partial | partial | partial | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-procedurama-prinudne-naplate-poreznih-obaveza` | searched | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
@@ -561,7 +562,7 @@ Acts: 1999 (1265 with extracted norms). Techniques: 10. Pairs: 19990.
 | `fbih/zakon-o-federalnom-pravobranilastvu-federalnom-pravobraniteljstvu` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | partial | not_applicable | not_applicable |
-| `fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine` | searched | partial | not_applicable | partial | partial | partial | partial | partial | not_applicable | pending |
+| `fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine` | searched | partial | not_applicable | partial | partial | partial | partial | not_applicable | not_applicable | searched |
 | `fbih/zakon-o-igrama-na-srecu` | searched | searched | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-imunitetu-federacije-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | partial | not_applicable | not_applicable | not_applicable |
 | `fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine` | stale | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | pending |
@@ -571,7 +572,7 @@ Acts: 1999 (1265 with extracted norms). Techniques: 10. Pairs: 19990.
 | `fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
 | `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine` | partial | limited | limited | searched | searched | searched | searched | searched | not_applicable | searched |
 | `fbih/zakon-o-izvrsnom-postupku` | searched | searched | searched | searched | searched | partial | partial | partial | not_applicable | pending |
-| `fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa-invaliditetom-u-federaciji-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
+| `fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa-invaliditetom-u-federaciji-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | searched | not_applicable | not_applicable | searched |
 | `fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa` | searched | unsupported | unsupported | searched | partial | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-koncesijama` | not_applicable | partial | partial | partial | partial | searched | partial | partial | not_applicable | searched |
 | `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine` | partial | limited | limited | searched | searched | searched | searched | searched | not_applicable | searched |
@@ -579,7 +580,7 @@ Acts: 1999 (1265 with extracted norms). Techniques: 10. Pairs: 19990.
 | `fbih/zakon-o-lijekovima-koji-se-upotrebljavaju-u-veterinarstvu` | searched | unsupported | not_applicable | searched | partial | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-likvidacionom-postupku` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/zakon-o-lovstvu` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
-| `fbih/zakon-o-materijalnoj-podrsci-porodicama-s-djecom` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
+| `fbih/zakon-o-materijalnoj-podrsci-porodicama-s-djecom` | searched | partial | partial | searched | searched | searched | searched | not_applicable | not_applicable | searched |
 | `fbih/zakon-o-maticnim-knjigama` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | searched |
 | `fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-mirnom-rjesavanju-radnih-sporova` | searched | partial | partial | searched | searched | searched | searched | partial | partial | not_applicable |
@@ -590,7 +591,8 @@ Acts: 1999 (1265 with extracted norms). Techniques: 10. Pairs: 19990.
 | `fbih/zakon-o-obligacionim-odnosima` | partial | partial | not_applicable | partial | partial | partial | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine` | searched | searched | limited | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | unsupported | not_applicable |
-| `fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom` | partial | unsupported | not_applicable | partial | partial | partial | partial | partial | not_applicable | pending |
+| `fbih/zakon-o-osnivanju-instituta-za-medicinsko-vjestacenje-zdravstvenog-stanja` | partial | pending | pending | pending | pending | pending | pending | not_applicable | not_applicable | searched |
+| `fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom` | partial | unsupported | not_applicable | partial | partial | partial | partial | not_applicable | not_applicable | searched |
 | `fbih/zakon-o-parnicnom-postupku` | searched | searched | searched | searched | searched | searched | partial | searched | not_applicable | pending |
 | `fbih/zakon-o-penzijskom-i-invalidskom-osiguranju` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | unsupported |
 | `fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine` | partial | not_applicable | limited | searched | searched | not_applicable | searched | searched | not_applicable | not_applicable |
@@ -599,21 +601,21 @@ Acts: 1999 (1265 with extracted norms). Techniques: 10. Pairs: 19990.
 | `fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-porezu-na-dobit` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-porezu-na-dohodak` | searched | partial | partial | searched | partial | searched | searched | partial | not_applicable | pending |
-| `fbih/zakon-o-posebnim-pravima-dobitnika-ratnih-priznanja-i-odlikovanja-i-clanova-njihovih-porodica` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
+| `fbih/zakon-o-posebnim-pravima-dobitnika-ratnih-priznanja-i-odlikovanja-i-clanova-njihovih-porodica` | searched | partial | partial | searched | searched | searched | searched | not_applicable | not_applicable | searched |
 | `fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
-| `fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica` | searched | partial | partial | searched | searched | searched | searched | searched | partial | pending |
-| `fbih/zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
+| `fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica` | searched | partial | partial | searched | searched | searched | searched | not_applicable | not_applicable | searched |
+| `fbih/zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica` | searched | partial | partial | searched | searched | searched | searched | not_applicable | not_applicable | searched |
 | `fbih/zakon-o-prekrsajima` | partial | limited | limited | searched | searched | searched | searched | searched | not_applicable | searched |
 | `fbih/zakon-o-premjeru-i-katastru-nekretnina` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `fbih/zakon-o-premjeru-i-katastru-zemljista` | stale | not_applicable | not_applicable | stale | stale | stale | stale | stale | not_applicable | pending |
-| `fbih/zakon-o-prijevremenom-povoljnijem-penzionisanju-branilaca-odbrambeno-oslobodilackog-rata` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
+| `fbih/zakon-o-prijevremenom-povoljnijem-penzionisanju-branilaca-odbrambeno-oslobodilackog-rata` | searched | partial | partial | searched | searched | searched | searched | not_applicable | not_applicable | searched |
 | `fbih/zakon-o-prikupljanju-proizvodnji-i-prometu-sekundarnih-sirovina-i-otpadnih-materijala` | searched | unsupported | not_applicable | searched | partial | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine` | searched | searched | unsupported | searched | searched | partial | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | not_applicable | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-privrednim-drustvima` | searched | not_applicable | unsupported | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
 | `fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
-| `fbih/zakon-o-provodjenju-kontrole-zakonitosti-koristenja-prava-iz-oblasti-branilacko-invalidske-zastite` | searched | pending | partial | searched | searched | searched | searched | partial | not_applicable | pending |
+| `fbih/zakon-o-provodjenju-kontrole-zakonitosti-koristenja-prava-iz-oblasti-branilacko-invalidske-zastite` | searched | pending | partial | searched | searched | searched | searched | not_applicable | not_applicable | searched |
 | `fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine` | searched | partial | unsupported | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-radu` | partial | unsupported | not_applicable | partial | partial | not_applicable | partial | partial | not_applicable | unsupported |
 | `fbih/zakon-o-registraciji-poslovnih-subjekata-u-federaciji-bosne-i-hercegovine` | searched | not_applicable | pending | searched | searched | searched | searched | partial | not_applicable | pending |
@@ -1328,6 +1330,7 @@ Acts: 1999 (1265 with extracted norms). Techniques: 10. Pairs: 19990.
 - `documentation/screening/mh-3022.json (MH-3022)`
 - `documentation/screening/mh-3026.json (MH-3026)`
 - `documentation/screening/mh-3064.json (MH-3064)`
+- `documentation/screening/mh-3065.json (MH-3065)`
 - `documentation/screening/mh-3115.json (MH-3115)`
 - `documentation/screening/mh-3117.json (MH-3117)`
 - `documentation/screening/mh-3118.json (MH-3118)`
@@ -1444,4 +1447,4 @@ Acts: 1999 (1265 with extracted norms). Techniques: 10. Pairs: 19990.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3652.
+Findings named by `searched` entries (new or related): 3653.

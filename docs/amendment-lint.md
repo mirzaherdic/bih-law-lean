@@ -200,7 +200,7 @@ MandateId=7&Status=-1`; each bill's page links its PDFs, mostly scans with an OC
 lists its bills under `la/akti/zakoni-u-proceduri` (ZIPs with DOCX, or legacy `.doc`, which
 `scripts/corpus/doc_text.py` reads).
 
-## A constitution or law whose edits cannot be undone (MH-2878, MH-2835, MH-2836, MH-2842, MH-3022)
+## A constitution or law whose edits cannot be undone (MH-2878, MH-2835, MH-2836, MH-2842, MH-3022, MH-3065)
 
 The first form stops at an edit that does not record the text it replaced. For the constitutions of Kanton 10, Bosansko-podrinjski, Sarajevo, Tuzlanski,
 Unsko-sanski and Zeničko-dobojski kanton `scripts/lint/constitution_base.py` takes the first text from the ingest recipe, checks that the edits applied to it give
@@ -210,5 +210,7 @@ MH-2836 added `state-kz`, `rs-kz`, `rs-zkp`, `rs-zdm`, `rs-ziks`, `brcko-kz` and
 MH-3022 added the education acts of Tuzlanski (`tk-…`) and Zeničko-dobojski kanton (`zdk-…`; list in the script's docstring; `tk-odrasli` takes about three minutes). For these laws it also writes one folder per
 amending act (`--base`, `--edits` and `--meta` in it): a shift is found word for word, so a later rewording of the same paragraph hides it from the run over all amendments.
 In the second form the articles `meta.json` calls repealed are taken as repealed only in the text after.
-MH-2842 added `fbih-zop`, `rs-zop`, `brcko-zop` (misdemeanour laws), `k10-zjrm`, `tk-zjrm` (public order) and `hnk-zjo` (gatherings). An act path in place of a key takes an act whose edits can all be
+MH-2842 added `fbih-zop`, `rs-zop`, `brcko-zop` (misdemeanour laws), `k10-zjrm`, `tk-zjrm` (public order) and `hnk-zjo` (gatherings).
+MH-3065 added fourteen acts on social protection, families, disability and veterans (the keys are in `SOCIAL`). Their recipes keep no function for the first text alone: the recipe's own `main()` is run with
+only the wanted act in its `ACTS`. An act path in place of a key takes an act whose edits can all be
 undone, to get the same folder per amending act. An amendment that prints an article whole, as a correction does, can raise a false `shifted_ref` in that article: read its new text before you believe it.

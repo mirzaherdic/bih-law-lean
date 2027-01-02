@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """The text of an act before its amendments, for the forward form of amendment.py: six cantonal constitutions (MH-2878), the
 FBiH (MH-2835), state, RS and Brčko (MH-2836) criminal codes, criminal procedure, juvenile and execution of sanctions laws, the
-misdemeanour laws of the FBiH, RS and Brčko with three cantonal laws on public order and assembly (MH-2842), and the education acts
-of Tuzlanski and Zeničko-dobojski kanton (MH-3022):
+misdemeanour laws of the FBiH, RS and Brčko with three cantonal laws on public order and assembly (MH-2842), the education acts
+of Tuzlanski and Zeničko-dobojski kanton (MH-3022), and fourteen FBiH and Kanton Sarajevo acts on social protection, families,
+disability and veterans (MH-3065; keys: SOCIAL):
 
   python3 scripts/lint/constitution_base.py k10|bpk|zdk|usk|tk|ks|fbih-kz|fbih-zkp|fbih-zdm|fbih-ziks|state-kz|rs-kz|rs-zkp|rs-zdm|
                                             rs-ziks|brcko-kz|brcko-zkp|fbih-zop|rs-zop|brcko-zop|k10-zjrm|tk-zjrm|hnk-zjo|
@@ -62,7 +63,52 @@ LAWS = {
     "k10-zjrm": ("cantonal_weapons_order_2", "canton-10/zakon-o-javnom-redu-i-miru"),
     "tk-zjrm": ("cantonal_weapons_order", "canton-tuzlanski/zakon-o-javnom-redu-i-miru"),
     "hnk-zjo": ("cantonal_gatherings_2", "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju"),
+    "fbih-czr-ostecenje": ("fbih_civilian_victims_bylaws", "fbih/pravilnik-o-ocjenjivanju-ostecenja-organizma-civilnih-zrtava-rata-i-"
+                           "nesposobnosti-za-privredjivanje-clanova-porodice-civilnih-zrtava-rata"),
+    "fbih-djeciji-dodatak": ("fbih_child_allowance_rulebook", "fbih/pravilnik-o-potrebnoj-dokumentaciji-za-ostvarivanje-prava-na-djeciji-dodatak"),
+    "fbih-hraniteljstvo": ("fbih_foster_care", "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine"),
+    "fbih-invaliditet": ("fbih_disability_support", "fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa-"
+                         "invaliditetom-u-federaciji-bosne-i-hercegovine"),
+    "fbih-porodice": ("fbih_family_support", "fbih/zakon-o-materijalnoj-podrsci-porodicama-s-djecom"),
+    "fbih-institut": ("fbih_medical_institute", "fbih/zakon-o-osnivanju-instituta-za-medicinsko-vjestacenje-zdravstvenog-stanja"),
+    "fbih-socijalna": ("fbih_social_protection", "fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom"),
+    "fbih-odlikovanja": ("fbih_veterans_pensions_honours", "fbih/zakon-o-posebnim-pravima-dobitnika-ratnih-priznanja-i-odlikovanja-i-"
+                         "clanova-njihovih-porodica"),
+    "fbih-branioci": ("fbih_veterans", "fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica"),
+    "fbih-demobilizirani": ("fbih_veterans_laws", "fbih/zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica"),
+    "fbih-penzionisanje": ("fbih_veterans_pensions_honours", "fbih/zakon-o-prijevremenom-povoljnijem-penzionisanju-branilaca-odbrambeno-"
+                           "oslobodilackog-rata"),
+    "fbih-kontrola": ("fbih_veterans_laws", "fbih/zakon-o-provodjenju-kontrole-zakonitosti-koristenja-prava-iz-oblasti-branilacko-"
+                      "invalidske-zastite"),
+    "ks-vrtici": ("ks_kindergartens", "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-"
+                  "kantona-sarajevo"),
+    "ks-socijalna": ("ks_social_protection", "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-"
+                     "sa-djecom"),
 }
+SOCIAL = ("fbih-czr-ostecenje", "fbih-djeciji-dodatak", "fbih-hraniteljstvo", "fbih-invaliditet", "fbih-porodice", "fbih-institut",
+          "fbih-socijalna", "fbih-odlikovanja", "fbih-branioci", "fbih-demobilizirani", "fbih-penzionisanje", "fbih-kontrola", "ks-vrtici",
+          "ks-socijalna")
+
+
+def run_main(key: str):
+    """The recipe's own main(), with only the act wanted left in its list of acts."""
+    def build(recipe):
+        slug = LAWS[key][1].split("/")[1]
+        acts = getattr(recipe, "ACTS", None)
+        if isinstance(acts, list):
+            recipe.ACTS = [a for a in acts if a["slug"] == slug]
+        elif acts:
+            recipe.ACTS = {name: a for name, a in acts.items() if a["slug"] == slug}
+        argv, sys.argv = sys.argv, [recipe.__name__]
+        try:
+            recipe.main()
+        finally:
+            sys.argv = argv
+            if acts:
+                recipe.ACTS = acts
+    return build
+
+
 BUILD = {   # how the recipe builds the act, where it is not procurement.build_act(recipe.ACT)
     "rs-kz": lambda recipe: recipe.rs_education.build(recipe.ACTS[0], False, False),
     "rs-zkp": lambda recipe: recipe.build("rs-zkp", False),
@@ -73,6 +119,7 @@ BUILD = {   # how the recipe builds the act, where it is not procurement.build_a
     "k10-zjrm": lambda recipe: recipe.build("ho", False, None),
     "tk-zjrm": lambda recipe: recipe.build("to", False, False),
     "hnk-zjo": lambda recipe: recipe.build("no", False, False),
+    **{key: run_main(key) for key in LAWS if key in SOCIAL},
 }
 EDUCATION = {
     "tk-istrazivaci": ("tk_research_bylaws", "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca"),
