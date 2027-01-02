@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3243 · Norms of the FBiH laws on parent carers 75/21 (94) and on the pensions of members of the armed forces 81/23 (10), and of the annulled law 25/22 as earlier law only (11); all articles and paragraphs read. Candidate search: MH-3248
 - 2027-01-01 · MH-2844 · Finite cases, thresholds and gaps settled in the rest of the ten cantonal public order laws: 14 schedules, five candidates (BIH-4056 to BIH-4060: shouting and music from a balcony in USK and TK, epidemic orders broken in a group in Kanton 10, a second ban in HNK), certify MH-3548
 - 2027-01-02 · MH-3208 · Ingested 16 rulebooks of Bosansko-podrinjski kanton on adult education (8), the fifth degree (1) and higher education (7), three amendments applied; the search found two acts missing from the inventory (4/24: new documentation rulebook, amended public documents); two wrong internal references (LINT-00636, LINT-00637); norms MH-3577 to MH-3579.
 - 2027-01-01 · MH-3209 · Ingested eight acts of Unsko-sanski kanton (232 articles): the Zakon o studentskom standardu (8/18 with 19/25 applied), the pupils' homes rulebook (3/18), two on hiring (29/21, 22/20), surplus staff (13/19 with 16/20 and 15/24 applied), two on promotion (18/25, 6/26) and the professional exam (30/12); the education inspection law 11/98 is readable and not formally repealed, recorded only; norms: MH-3563 to MH-3565

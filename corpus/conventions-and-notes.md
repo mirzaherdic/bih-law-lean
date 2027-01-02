@@ -192,6 +192,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Public order laws of Republika Srpska and the Brčko District (MH-2925, rs/zakon-o-javnom-redu-i-miru, brcko/zakon-o-javnom-redu-i-miru-brcko-distrikta-bih) | `conventions/misdemeanours.md` |
 | Pension and disability insurance laws (MH-131) | `conventions/pensions.md` |
 | Pension and disability insurance bylaws (MH-132: the four RS bylaws in corpus/; no FBiH one is ingested) | `conventions/pensions.md` |
+| Laws on the pensions of members of the armed forces (MH-3243, FBiH 81/23 and 25/22) | `conventions/pensions.md` |
 | Plant health laws (MH-1662, the state Zakon o zaštiti zdravlja bilja 23/03) | `conventions/plant-health.md` |
 | Terms and modality (MH-1662) | `conventions/plant-health.md` |
 | Lists (MH-1662) | `conventions/plant-health.md` |
@@ -231,6 +232,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | The RS law on social protection (MH-3056, 37/12) | `conventions/social-protection.md` |
 | Early retirement of veterans and holders of war honours (MH-1655, 41/13 and 70/05) | `conventions/social-protection.md` |
 | Law on one institution (MH-1954, the FBiH law on the Institute for medical assessment 70/07) | `conventions/social-protection.md` |
+| Parent carers (MH-3243, FBiH 75/21) | `conventions/social-protection.md` |
 | Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for the tax laws) | `conventions/tax.md` |
 | State law on free zones (MH-2242, 99/09) | `conventions/tax.md` |
 | Law on the Indirect Taxation Authority (MH-1514, state 89/05; Bosnian) | `conventions/tax.md` |

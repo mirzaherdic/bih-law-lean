@@ -51,3 +51,7 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   value keys: `work_experience_years_min`, `age_years_below` (an exclusive bound, 'испод 50 година'),
   `months_effective` / `months_credited_min` / `months_credited_max` (12 months counted as 13 to 18),
   `document_age_months_max`, `count_min`.
+
+- Laws on the pensions of members of the armed forces (MH-3243, FBiH 81/23 and 25/22): the beneficiary is `beneficiary (military insured person; vojni osiguranik)` in 81/23 and `beneficiary (professional military person; profesionalno vojno lice)` in 25/22.
+  An increase of the pension is a `permission` of the beneficiary with `increase_percent` (29) where the law prints a percentage and `payment_coefficient` (1.29) where it prints a coefficient. A law found unconstitutional as a whole keeps its norms for earlier
+  facts, and the first condition of every norm says that it is earlier law only and names the judgment.

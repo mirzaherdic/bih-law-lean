@@ -18,7 +18,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/fbih--labour-and-civil-service.md`: labour, safety at work, civil service and pay.
 `corpus/notes/fbih--health.md`: health institutions, pharmacies, specialisations of health workers, persons with mental disorders.
 `corpus/notes/fbih--legal-profession.md`: advocates, their chambers and discipline; civil procedure; notaries.
-`corpus/notes/fbih--social-protection.md`: support of persons with disabilities, foster care (the law on the basics of social protection is below).
+`corpus/notes/fbih--social-protection.md`: support of persons with disabilities, foster care, parent carers, pensions of members of the armed forces (the law on the basics of social protection is below).
 `corpus/notes/fbih--courts.md`: the courts, the Constitutional Court's procedure, the Federal Attorney's Office.
 `corpus/notes/fbih--civil-protection.md`: fire protection and firefighting.
 `corpus/notes/fbih--foreign-exchange.md`: implementing acts of the law on foreign exchange (the law itself: finance).

@@ -1,4 +1,4 @@
-# Notes on single acts: Federation of BiH: social protection, persons with disabilities, foster care
+# Notes on single acts: Federation of BiH: social protection, persons with disabilities, foster care, parent carers, armed forces pensions
 
 Part of `corpus/notes/fbih.md`, which names the other parts and holds the note on the law on the basics of social protection (36/99, MH-1536).
 
@@ -198,3 +198,25 @@ Acts: `fbih/pravilnik-o-potrebnoj-dokumentaciji-za-ostvarivanje-prava-na-djeciji
   bank contract and what čl. 23 (69/22: čl. 22) headed 'koje pribavljaju strani državljani' asks for. A document 'ne može biti stariji od' is a `prohibition` with `document_age_months_max`.
 - **Names.** 'Obavijest o mjestu prebivališta-boravišta' and 'Obavijest o evidenciji prebivališta-boravišta' are one document, form PBA-3.
 - **Leads, not findings**: `documentation/leads/mh-1868-child-allowance-rulebook.md`.
+
+## Zakon o roditeljima njegovateljima, 75/21 (MH-3243)
+
+Act: `fbih/zakon-o-roditeljima-njegovateljima-u-federaciji-bosne-i-hercegovine`
+
+- **Text.** The Parliament's adopted text, not the gazette page: compare the page before a finding rests on a single word. In force 30. 9. 2021, applied three months later (čl. 30).
+- **The allowance it builds on has moved.** Čl. 6 st. 1 and 2, 9 st. 5 and 10 st. 3 cite 36/99 for the care allowance. Its čl. 18a to 18p ceased to apply on 1. 3. 2025 (13/25 čl. 53); the allowance is now 13/25 čl. 19 and 20, and 13/25 does not mention parent
+  carers. The norms on these paragraphs carry a condition. That the reference follows the allowance into 13/25 is the likely reading, not one the text states.
+- **Terms.** 'Revizija' (čl. 16, 17) is the ex officio review of first-instance decisions by the Federal Ministry, which also decides appeals. 'Nadležni prvostepeni organ' (čl. 28) is the centre for social work or the municipal service (čl. 15 st. 1).
+- **Two duties set twice.** Čl. 29 repeats the 60-day duties of čl. 9 st. 6 and 21 st. 3; each has its own norm.
+- **Leads, not findings**: čl. 2 st. 1 (one basic need is enough) and čl. 6 st. 1 (100 % and the first-group allowance) describe the person cared for differently; čl. 10 st. 1 i) ends the status by the death of the person with disability, st. 2 six months later
+  as an express exception; čl. 15 st. 1 lets the place of stay decide, čl. 7 st. 1 asks for residence; 13/25 čl. 19 b) counts the blind person below 0,05 in the first group, as čl. 2 st. 1 does.
+
+## Pensions under the state law on service in the armed forces, 81/23 and 25/22 (MH-3243)
+
+Acts: `fbih/zakon-o-ujednacavanju-penzija-ostvarenih-po-zakonu-o-sluzbi-u-oruzanim-snagama-bosne-i-hercegovine`,
+`fbih/zakon-o-vanrednom-uskladjivanju-penzija-ostvarenih-po-zakonu-o-sluzbi-u-oruzanim-snagama-bosne-i-hercegovine`
+
+- **25/22 is earlier law only.** Judgment U-19/22 of 5. 4. 2023 found it unconstitutional as a whole, for its procedure. Each of its norms opens with a condition saying so: never read one as law in force. The day the judgment took effect was not found.
+- **81/23 is the law that applies**, from 1. 1. 2024 (in force 21. 10. 2023). The text is the Parliament's adopted one, not the gazette page. It does not name 25/22.
+- **What changed.** 25/22 covered pensions from 1. 1. 2006, with the coefficient 1,29 for those from 1. 3. 2018 with special service; 81/23 covers only the latter (čl. 2), with 29 %.
+- **Not in the corpus**: the state law on service in the armed forces (88/05 to 38/18), whose chapter V gives the pension. The norms on it carry the condition.
