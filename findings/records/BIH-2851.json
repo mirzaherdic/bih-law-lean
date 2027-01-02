@@ -34,7 +34,11 @@
       "quote": "Uništavanje glodara (deratizaciju) obavljaju za te poslove registrirane i osposobljene veterinarske organizacije"
     }
   ],
-  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a plant protection institute that meets the conditions of čl. 61, but is no veterinary organisation, kills rodents in a store of seed. The plant health law gives it that task; the animal welfare law gives rodent control to registered veterinary organisations, and čl. 15 st. 3 treats killing contrary to that article as cruelty, fined under čl. 42 st. 1 tač. g. Priority: one rank; the later law (25/09) is general on rodent control, the earlier (23/03) special on plant health: later general against earlier special, which no rule settles. Doubt: čl. 15 st. 2 does not say 'samo'; read as naming who may do it, not who alone may, it leaves the plant health service its task.",
+  "explanation": "Who: a provider of public plant health services, such as a plant protection institute, that is no veterinary organisation. Witness: it meets the prescribed conditions on staff, premises and equipment and destroys the mice in a store of seed. Zakon o zaštiti zdravlja bilja čl. 60 st. 4 tač. f and čl. 61 st. 1 make rodent control to protect plants a task it may do; Zakon o zaštiti i dobrobiti životinja čl. 15 st. 2 gives the destruction of rodents to registered and trained veterinary organisations, st. 3 treats killing contrary to the article as cruelty, and čl. 42 st. 1 tač. g fines it. Priority: one rank; the earlier law (23/03) is special on rodent control for plants, the later (25/09) general on all rodent control, and neither names the other, so the rules point opposite ways. Proved once (MH-2013). Doubts, each proved as a control: (1) čl. 15 st. 2 does not say 'samo'; if it reserves nothing, nothing collides (no_collision_if_not_reserved). Čl. 15 st. 3 and the fine speak for a reservation. (2) If the service had to keep to the animal welfare law as well and use a veterinary organisation, nothing collides (no_collision_if_subject_to_welfare_law); the conditions of čl. 61 are only on staff, premises and equipment. (3) The plant health law names rodent control in an item of its own, and that item is compared. If all tasks of the public service were compared whole, the conditions would cross and the later law would prevail (settled_if_compared_whole). No words of the laws decide. Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2851",
+    "theorem": "BihLaw.Findings.Bih2851.conflict"
+  }
 }

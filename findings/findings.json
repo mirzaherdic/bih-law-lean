@@ -154643,7 +154643,7 @@
     "title": "Whose permit an experiment on animals for a plant protection product needs: the Veterinary Office (Zakon o fitofarmaceutskim sredstvima BiH čl. 17 st. 6), or the ministry (Zakon o zaštiti i dobrobiti životinja čl. 31 st. 1)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -154676,7 +154676,12 @@
     ],
     "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: an applicant for registration of a plant protection product is to test it on vertebrates. The law of 2004 names the Office as the body that gives the permit, the law of 2009 the ministry. Priority: one rank; the later law is general (all experiments), the earlier special (experiments for plant protection products), and neither mentions the other: later general against earlier special, which no rule settles. Doubts: (1) an applicant can obtain both permits, so read as two conditions the laws agree; read as naming the body that decides on the one permit, they do not; (2) the Office is a body within the ministry, which may lead a court to treat the two as one.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2848",
+      "theorem": "BihLaw.Findings.Bih2848.not_genuine"
+    },
+    "rejected_reason": "Two permits add up, proved in Lean (MH-2013): BihLaw.Findings.Bih2848.not_genuine. Each law asks for the permit of its own body, and an applicant with both honours both. Zakon o fitofarmaceutskim sredstvima čl. 17 st. 6 says the Office's permit must be obtained first, not that it is enough. Zakon o zaštiti i dobrobiti životinja čl. 31 st. 1 lets legal persons with the ministry's permit experiment, but the same law asks for more, a favourable opinion of the Ethics Commission (čl. 34 st. 4) and an employed expert (čl. 32 st. 2), so that permit is one condition among several too. This is an inference from the words, no clause. The reading not taken, that each law names the only body for one permit, makes the norms collide, but the later law (25/09) would prevail (settled_if_exclusive): the conditions cross, because čl. 17 st. 6 covers every experiment on animals for a plant protection product, also one that cannot hurt, and čl. 31 every procedure that may hurt (čl. 2 tač. l), whatever it is for. Only if čl. 17 st. 6 were also confined to painful experiments would it be the special earlier law and the conflict genuine (conflict_if_exclusive_and_painful)."
   },
   {
     "id": "BIH-2849",
@@ -154819,9 +154824,13 @@
         "quote": "Uništavanje glodara (deratizaciju) obavljaju za te poslove registrirane i osposobljene veterinarske organizacije"
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a plant protection institute that meets the conditions of čl. 61, but is no veterinary organisation, kills rodents in a store of seed. The plant health law gives it that task; the animal welfare law gives rodent control to registered veterinary organisations, and čl. 15 st. 3 treats killing contrary to that article as cruelty, fined under čl. 42 st. 1 tač. g. Priority: one rank; the later law (25/09) is general on rodent control, the earlier (23/03) special on plant health: later general against earlier special, which no rule settles. Doubt: čl. 15 st. 2 does not say 'samo'; read as naming who may do it, not who alone may, it leaves the plant health service its task.",
+    "explanation": "Who: a provider of public plant health services, such as a plant protection institute, that is no veterinary organisation. Witness: it meets the prescribed conditions on staff, premises and equipment and destroys the mice in a store of seed. Zakon o zaštiti zdravlja bilja čl. 60 st. 4 tač. f and čl. 61 st. 1 make rodent control to protect plants a task it may do; Zakon o zaštiti i dobrobiti životinja čl. 15 st. 2 gives the destruction of rodents to registered and trained veterinary organisations, st. 3 treats killing contrary to the article as cruelty, and čl. 42 st. 1 tač. g fines it. Priority: one rank; the earlier law (23/03) is special on rodent control for plants, the later (25/09) general on all rodent control, and neither names the other, so the rules point opposite ways. Proved once (MH-2013). Doubts, each proved as a control: (1) čl. 15 st. 2 does not say 'samo'; if it reserves nothing, nothing collides (no_collision_if_not_reserved). Čl. 15 st. 3 and the fine speak for a reservation. (2) If the service had to keep to the animal welfare law as well and use a veterinary organisation, nothing collides (no_collision_if_subject_to_welfare_law); the conditions of čl. 61 are only on staff, premises and equipment. (3) The plant health law names rodent control in an item of its own, and that item is compared. If all tasks of the public service were compared whole, the conditions would cross and the later law would prevail (settled_if_compared_whole). No words of the laws decide. Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2851",
+      "theorem": "BihLaw.Findings.Bih2851.conflict"
+    }
   },
   {
     "id": "BIH-2852",
@@ -154999,7 +155008,7 @@
     "title": "Sick animal suspected of an infectious disease sent to a slaughterhouse: allowed with a veterinary referral (Zakon o veterinarstvu u BiH čl. 18), forbidden to transport (Zakon o zaštiti i dobrobiti životinja čl. 19 st. 1 tač. i)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -155032,7 +155041,12 @@
     ],
     "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a sick cow, suspected of an infectious disease for which slaughter is not banned, is to go to the nearest slaughterhouse under a referral that states the suspicion (čl. 18 st. 2). The veterinary law lets it be carried under the prescribed conditions; the animal welfare law forbids the transport and st. 2 calls it cruelty; čl. 42 st. 1 tač. h fines it. Priority: one rank; the later law (25/09) is general on transport, the earlier (34/02) special on transport to slaughter: later general against earlier special, which no rule settles. Doubts: (1) the opening words of čl. 19 st. 1 may limit the ban to transport that would cause suffering or disease; st. 2 treats each listed way as cruelty; (2) the 'prescribed conditions' of čl. 18 could exclude suspected infectious disease; st. 5 points the other way.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2855",
+      "theorem": "BihLaw.Findings.Bih2855.not_genuine"
+    },
+    "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2013): BihLaw.Findings.Bih2855.not_genuine. The trip of a sick animal suspected of an infectious disease to a slaughterhouse falls under both laws, which say the opposite (collide). But the conditions cross. Zakon o veterinarstvu čl. 18 st. 1 covers every sick or injured animal on its way to slaughter, also one with a broken leg and no infection; Zakon o zaštiti i dobrobiti životinja čl. 19 st. 1 tač. i covers every animal under suspicion of infection, wherever it goes. Lex specialis therefore orders neither, and the later law (25/09 against 34/02) prevails. Čl. 18 keeps its main field, sick and injured animals without such a suspicion, which čl. 19 st. 1 tač. h lets be carried with veterinary help. The same holds for čl. 18 st. 5 (settled_stable): a stable with doubtful epizootic conditions is one without the prescribed examinations or of an owner in unlawful or uncontrolled trade (čl. 3 tač. 43), which says nothing of a suspicion about this animal. The result does not depend on whether the opening words of čl. 19 st. 1 ('ako bi se prijevozom izazvale patnje …') are a condition of each point. This is an inference from the words, no clause. The readings not taken: if čl. 18 were cut down to the animal under suspicion (conflict_if_cut_to_the_suspected), or čl. 19 st. 1 were one rule on all carriage of animals (conflict_if_one_rule_for_all_carriage), čl. 18 would be special and earlier and the conflict genuine. Čl. 18 names no such animal in an item of its own, and each point of čl. 19 st. 1 has its own conditions (st. 2: 'na neki od načina')."
   },
   {
     "id": "BIH-2856",
@@ -155068,11 +155082,32 @@
         "article": "čl. 3",
         "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
         "quote": "Zabranjeno je životinju bez opravdanog razloga ubiti"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti i dobrobiti životinja",
+        "gazette": "Službeni glasnik BiH 25/09, 9/18",
+        "article": "čl. 38 tač. d",
+        "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+        "quote": "narediti usmrćivanje ili klanje životinje ako za to postoje opravdani veterinarsko-zdravstveni razlozi"
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a horse breaks no vital function in an accident but cannot be carried further; it can be cured where it is or in a stable near by. Čl. 23 st. 5 orders it killed at once. Čl. 14 st. 1 of the later law allows euthanasia only in five cases (incurable and suffering, old age, incurable or infectious disease, danger, agony), none of which holds; čl. 3 bans killing without a justified reason, and killing contrary to čl. 14 is fined (čl. 41 tač. i, čl. 42 st. 1 tač. g). Priority: later general against earlier special, which no rule settles. Doubts: (1) the order of čl. 23 st. 5 may itself be the 'justified reason' of čl. 3, but čl. 14 lists its cases; (2) 'nije sposobna za daljnji prijevoz' may be meant only for injuries past cure; the words do not say so, and st. 3 of the same article orders first aid.",
+    "explanation": "Who: carriers, owners and veterinarians after a road accident. Witness: a lorry with a riding horse overturns; the horse has a wound that can be cured in a stable near by, but it cannot be carried on. Zakon o veterinarstvu čl. 23 st. 5 has injured animals unfit for further carriage killed at once. Zakon o zaštiti i dobrobiti životinja čl. 14 st. 1 lets an animal be put down in five cases (incurable and suffering, old with failing functions, incurable or infectious disease, dangerous, in agony), and the horse is in none; čl. 3 bans killing without a justified reason, and killing contrary to čl. 14 is fined (čl. 41 tač. i, čl. 42 st. 1 tač. g). Killing in another way is no way out (čl. 13, čl. 15 st. 1). Priority: one rank; the earlier law (34/02) is special on such accidents, the later (25/09) general on all animals, and neither names the other, so the rules point opposite ways. Open term: čl. 38 tač. d lets the official veterinarian order the killing for justified veterinary or health reasons; the theorem supposes there are none, and if there are, nothing collides (no_collision_if_reasons). Proved once (MH-2013). Doubts, each proved as a control: (1) the theorem takes čl. 14 as one rule for every animal, its cases being what it demands; if the ban is a rule only for animals in none of the cases, the conditions cross and the later law prevails (settled_if_ban_only_without_ground). (2) 'Nisu sposobne za daljnji prijevoz' may mean only animals past cure (no_collision_if_past_cure); the words do not say so, and st. 3 orders first aid. (3) The order of čl. 23 st. 5 may itself be a justified reason in the sense of čl. 3 (no_collision_if_order_is_reason), but čl. 14 lists its cases. No words of the laws decide. Left out: animals for slaughter (čl. 16, 17), and shellfish and bees, which only the veterinary law surely covers. Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2856",
+      "theorem": "BihLaw.Findings.Bih2856.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "opravdani veterinarsko-zdravstveni razlozi",
+        "article": "čl. 38 tač. d",
+        "decided_by": "the official veterinarian, under court review",
+        "why": "the law does not say which reasons are justified"
+      }
+    ]
   },
   {
     "id": "BIH-2857",

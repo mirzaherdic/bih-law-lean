@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2013 · State laws on animals and plants against each other: BIH-2851 (rodent control) and BIH-2856 (injured animal after an accident) proved once; BIH-2848 (two permits add up) and BIH-2855 (conditions cross, later law prevails) rejected
 - 2027-01-02 · MH-2007 · FBiH nature protection law čl. 119 st. 2 against the hunting and fishing laws: BIH-2836, 2837, 2842 proved once, candidates (what the ban on means covers is open; each reading proved); BIH-2838 rejected (čl. 54 st. 5 only lifts its own act's ban); rule in docs/method/conflicts.md; cross-check filed
 - 2027-01-02 · MH-1992 · FBiH law on veterinary medicines: BIH-2809 (fine for a stamp only the Ministry issues) proved once as a dead rule; BIH-2803 (import without the federal consent) and BIH-2804 (stamp outside special control) rejected with theorems
 - 2027-01-02 · MH-1978 · BIH-2751, BIH-2752 and BIH-2753 rejected (no collision, proved): trainee standing in for the lawyer, deletion of a legal associate, trainee after the conditions for the bar exam are met (FBiH Zakon o advokaturi 1/25); no cross-check needed

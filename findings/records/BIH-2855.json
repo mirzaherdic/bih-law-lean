@@ -3,7 +3,7 @@
   "title": "Sick animal suspected of an infectious disease sent to a slaughterhouse: allowed with a veterinary referral (Zakon o veterinarstvu u BiH čl. 18), forbidden to transport (Zakon o zaštiti i dobrobiti životinja čl. 19 st. 1 tač. i)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a sick cow, suspected of an infectious disease for which slaughter is not banned, is to go to the nearest slaughterhouse under a referral that states the suspicion (čl. 18 st. 2). The veterinary law lets it be carried under the prescribed conditions; the animal welfare law forbids the transport and st. 2 calls it cruelty; čl. 42 st. 1 tač. h fines it. Priority: one rank; the later law (25/09) is general on transport, the earlier (34/02) special on transport to slaughter: later general against earlier special, which no rule settles. Doubts: (1) the opening words of čl. 19 st. 1 may limit the ban to transport that would cause suffering or disease; st. 2 treats each listed way as cruelty; (2) the 'prescribed conditions' of čl. 18 could exclude suspected infectious disease; st. 5 points the other way.",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2855",
+    "theorem": "BihLaw.Findings.Bih2855.not_genuine"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2013): BihLaw.Findings.Bih2855.not_genuine. The trip of a sick animal suspected of an infectious disease to a slaughterhouse falls under both laws, which say the opposite (collide). But the conditions cross. Zakon o veterinarstvu čl. 18 st. 1 covers every sick or injured animal on its way to slaughter, also one with a broken leg and no infection; Zakon o zaštiti i dobrobiti životinja čl. 19 st. 1 tač. i covers every animal under suspicion of infection, wherever it goes. Lex specialis therefore orders neither, and the later law (25/09 against 34/02) prevails. Čl. 18 keeps its main field, sick and injured animals without such a suspicion, which čl. 19 st. 1 tač. h lets be carried with veterinary help. The same holds for čl. 18 st. 5 (settled_stable): a stable with doubtful epizootic conditions is one without the prescribed examinations or of an owner in unlawful or uncontrolled trade (čl. 3 tač. 43), which says nothing of a suspicion about this animal. The result does not depend on whether the opening words of čl. 19 st. 1 ('ako bi se prijevozom izazvale patnje …') are a condition of each point. This is an inference from the words, no clause. The readings not taken: if čl. 18 were cut down to the animal under suspicion (conflict_if_cut_to_the_suspected), or čl. 19 st. 1 were one rule on all carriage of animals (conflict_if_one_rule_for_all_carriage), čl. 18 would be special and earlier and the conflict genuine. Čl. 18 names no such animal in an item of its own, and each point of čl. 19 st. 1 has its own conditions (st. 2: 'na neki od načina')."
 }

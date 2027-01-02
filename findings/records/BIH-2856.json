@@ -32,9 +32,30 @@
       "article": "čl. 3",
       "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
       "quote": "Zabranjeno je životinju bez opravdanog razloga ubiti"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 38 tač. d",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "narediti usmrćivanje ili klanje životinje ako za to postoje opravdani veterinarsko-zdravstveni razlozi"
     }
   ],
-  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a horse breaks no vital function in an accident but cannot be carried further; it can be cured where it is or in a stable near by. Čl. 23 st. 5 orders it killed at once. Čl. 14 st. 1 of the later law allows euthanasia only in five cases (incurable and suffering, old age, incurable or infectious disease, danger, agony), none of which holds; čl. 3 bans killing without a justified reason, and killing contrary to čl. 14 is fined (čl. 41 tač. i, čl. 42 st. 1 tač. g). Priority: later general against earlier special, which no rule settles. Doubts: (1) the order of čl. 23 st. 5 may itself be the 'justified reason' of čl. 3, but čl. 14 lists its cases; (2) 'nije sposobna za daljnji prijevoz' may be meant only for injuries past cure; the words do not say so, and st. 3 of the same article orders first aid.",
+  "explanation": "Who: carriers, owners and veterinarians after a road accident. Witness: a lorry with a riding horse overturns; the horse has a wound that can be cured in a stable near by, but it cannot be carried on. Zakon o veterinarstvu čl. 23 st. 5 has injured animals unfit for further carriage killed at once. Zakon o zaštiti i dobrobiti životinja čl. 14 st. 1 lets an animal be put down in five cases (incurable and suffering, old with failing functions, incurable or infectious disease, dangerous, in agony), and the horse is in none; čl. 3 bans killing without a justified reason, and killing contrary to čl. 14 is fined (čl. 41 tač. i, čl. 42 st. 1 tač. g). Killing in another way is no way out (čl. 13, čl. 15 st. 1). Priority: one rank; the earlier law (34/02) is special on such accidents, the later (25/09) general on all animals, and neither names the other, so the rules point opposite ways. Open term: čl. 38 tač. d lets the official veterinarian order the killing for justified veterinary or health reasons; the theorem supposes there are none, and if there are, nothing collides (no_collision_if_reasons). Proved once (MH-2013). Doubts, each proved as a control: (1) the theorem takes čl. 14 as one rule for every animal, its cases being what it demands; if the ban is a rule only for animals in none of the cases, the conditions cross and the later law prevails (settled_if_ban_only_without_ground). (2) 'Nisu sposobne za daljnji prijevoz' may mean only animals past cure (no_collision_if_past_cure); the words do not say so, and st. 3 orders first aid. (3) The order of čl. 23 st. 5 may itself be a justified reason in the sense of čl. 3 (no_collision_if_order_is_reason), but čl. 14 lists its cases. No words of the laws decide. Left out: animals for slaughter (čl. 16, 17), and shellfish and bees, which only the veterinary law surely covers. Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2856",
+    "theorem": "BihLaw.Findings.Bih2856.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "opravdani veterinarsko-zdravstveni razlozi",
+      "article": "čl. 38 tač. d",
+      "decided_by": "the official veterinarian, under court review",
+      "why": "the law does not say which reasons are justified"
+    }
+  ]
 }

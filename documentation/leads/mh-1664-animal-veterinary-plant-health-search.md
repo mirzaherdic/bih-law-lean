@@ -14,15 +14,15 @@ ZVS does not repeal ZVF (čl. 102 names three other laws). Čl. 99 names 46/00 a
 - **BIH-2845**: Two ranges of fines on a legal person that keeps an animal. ZDŽ čl. 41 against čl. 42 st. 1.
 - **BIH-2846**: Who prescribes transport conditions. ZDŽ čl. 18 st. 5 against čl. 40 tač. e. Weak.
 - **BIH-2847**: Who prescribes zoo conditions. ZDŽ čl. 25 st. 4 against čl. 40 tač. f. Weak.
-- **BIH-2848**: Whose permit an experiment needs. ZFFS čl. 17 st. 6 against ZDŽ čl. 31 st. 1.
+- **BIH-2848**: Whose permit an experiment needs. ZFFS čl. 17 st. 6 against ZDŽ čl. 31 st. 1. Rejected in MH-2013.
 - **BIH-2849**: Plant passport into a protected zone. ZZZB čl. 39 st. 1 against čl. 40 st. 1.
 - **BIH-2850**: Fine for not reporting a harmful organism. ZZZB čl. 84 st. 1 tač. h against čl. 85 st. 1 tač. a.
-- **BIH-2851**: Who kills rodents. ZZZB čl. 60, 61 against ZDŽ čl. 15 st. 2.
+- **BIH-2851**: Who kills rodents. ZZZB čl. 60, 61 against ZDŽ čl. 15 st. 2. Proved once in MH-2013.
 - **BIH-2852**: Activities reserved for the authorities or open to the institutes. ZVS čl. 52 st. 2 against čl. 57 st. 1.
 - **BIH-2853**: Fine for untreated carcasses. ZVS čl. 93 st. 1 tač. 34 against čl. 94 st. 1 tač. c.
 - **BIH-2854**: 'Životinja' without birds. ZVS čl. 3 tač. 63 against tač. 66.
-- **BIH-2855**: Suspected animal sent to slaughter. ZVS čl. 18 against ZDŽ čl. 19 st. 1 tač. i.
-- **BIH-2856**: Injured animal after an accident. ZVS čl. 23 st. 5 against ZDŽ čl. 14.
+- **BIH-2855**: Suspected animal sent to slaughter. ZVS čl. 18 against ZDŽ čl. 19 st. 1 tač. i. Rejected in MH-2013.
+- **BIH-2856**: Injured animal after an accident. ZVS čl. 23 st. 5 against ZDŽ čl. 14. Proved once in MH-2013.
 
 ## Candidates against FBiH law
 

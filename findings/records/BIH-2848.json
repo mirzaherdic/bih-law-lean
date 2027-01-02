@@ -3,7 +3,7 @@
   "title": "Whose permit an experiment on animals for a plant protection product needs: the Veterinary Office (Zakon o fitofarmaceutskim sredstvima BiH čl. 17 st. 6), or the ministry (Zakon o zaštiti i dobrobiti životinja čl. 31 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: an applicant for registration of a plant protection product is to test it on vertebrates. The law of 2004 names the Office as the body that gives the permit, the law of 2009 the ministry. Priority: one rank; the later law is general (all experiments), the earlier special (experiments for plant protection products), and neither mentions the other: later general against earlier special, which no rule settles. Doubts: (1) an applicant can obtain both permits, so read as two conditions the laws agree; read as naming the body that decides on the one permit, they do not; (2) the Office is a body within the ministry, which may lead a court to treat the two as one.",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2848",
+    "theorem": "BihLaw.Findings.Bih2848.not_genuine"
+  },
+  "rejected_reason": "Two permits add up, proved in Lean (MH-2013): BihLaw.Findings.Bih2848.not_genuine. Each law asks for the permit of its own body, and an applicant with both honours both. Zakon o fitofarmaceutskim sredstvima čl. 17 st. 6 says the Office's permit must be obtained first, not that it is enough. Zakon o zaštiti i dobrobiti životinja čl. 31 st. 1 lets legal persons with the ministry's permit experiment, but the same law asks for more, a favourable opinion of the Ethics Commission (čl. 34 st. 4) and an employed expert (čl. 32 st. 2), so that permit is one condition among several too. This is an inference from the words, no clause. The reading not taken, that each law names the only body for one permit, makes the norms collide, but the later law (25/09) would prevail (settled_if_exclusive): the conditions cross, because čl. 17 st. 6 covers every experiment on animals for a plant protection product, also one that cannot hurt, and čl. 31 every procedure that may hurt (čl. 2 tač. l), whatever it is for. Only if čl. 17 st. 6 were also confined to painful experiments would it be the special earlier law and the conflict genuine (conflict_if_exclusive_and_painful)."
 }
