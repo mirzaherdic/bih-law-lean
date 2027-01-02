@@ -4053,10 +4053,14 @@ import BihLaw.Findings.Bih3235CrossCheck
 import BihLaw.Findings.Bih3236
 import BihLaw.Findings.Bih3236CrossCheck
 import BihLaw.Findings.Bih3237
+import BihLaw.Findings.Bih3238
 import BihLaw.Findings.Bih3239
+import BihLaw.Findings.Bih3240
 import BihLaw.Findings.Bih3241
 import BihLaw.Findings.Bih3242
 import BihLaw.Findings.Bih3243
+import BihLaw.Findings.Bih3244
+import BihLaw.Findings.Bih3245
 import BihLaw.Findings.Bih3246
 import BihLaw.Findings.Bih3247
 import BihLaw.Findings.Bih3248

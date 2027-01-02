@@ -69,6 +69,11 @@ Decided in MH-1070 on the Kanton Sarajevo police agreement (BIH-1543 to 1546):
 - **A percentage 'naknada osnovne plaće … uvećanom za postotak' left to a decree** (BIH-2565, 4597, proved once): look for the decree before proving; where it gives a fixed sum or excludes what the law joins, it has the same defect as the agreement or shows another reading. Prove
   the decree's power ('visina i način ostvarivanja') as a control.
 
+- **Look for a day in the agreement's own term before relying on a late extension, and date each paragraph of the law** (Srednjobosanski kanton police agreement against the pay law; MH-2239, BIH-3238, 3244, 3245, proved once): a clause that lets a decree go above the law's limit
+  (čl. 17 st. 5, since 4. 8. 2026) does not reach earlier work. Where only the new text meets the agreement (čl. 20; BIH-3240, proved once), the extension is an `OpenTerm` of the theorem.
+- **'U skladu sa Kolektivnim ugovorom' beside a named body or a named number of recipients** (čl. 22 st. 3, čl. 20) is read as covering the content or the amount only; a fine for allowances set 'protivno' the law (čl. 33 tač. d) speaks against reading its sums as minimums. Both are inferences:
+  prove the other reading as a control.
+
 ### The agreement for the institutions of BiH (14/25)
 
 Decided in MH-2664 (BIH-2616, 2620, proved once; BIH-2618, 2619, rejected). All are inferences: say so, and prove the other reading as a control.
