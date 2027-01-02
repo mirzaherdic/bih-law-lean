@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4169",
+  "title": "Definitions, nomenclatures and classifications for health records: applied as prescribed by the Federal Ministry of Health on the institute's proposal (Zakon o evidencijama u oblasti zdravstva čl. 5) vs as set and published by the Federal Public Health Institute with the minister's consent (Pravilnik o individualnim izvještajnim obrascima čl. 7 st. 1)",
+  "kind": "duty_conflict",
+  "severity": "low",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o evidencijama u oblasti zdravstva",
+      "gazette": "Službene novine Federacije BiH 37/12",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_evidencijama_oblasti_zdravstva_37_12.pdf",
+      "article": "čl. 5",
+      "quote": "primjenjuju se jedinstveni metodološki principi, statistički standardi (definicije, klasifikacije, nomenklature) i standardni postupci za oblikovanje i slanje izvještaja koje propisuje Federalno ministarstvo zdravstva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o obliku, sadržaju i načinu vođenja individualnih izvještajnih obrazaca i drugih pomoćnih obrazaca za vođenje evidencija",
+      "gazette": "Službene novine Federacije BiH 61/18, 72/22",
+      "url": "https://www.zzjzfbih.ba/wp-content/uploads/2018/10/FMZ-Pravilnici-medicinska-dokumentacija-sl-N-61-18-ilovepdf-compressed.pdf",
+      "article": "čl. 7 st. 1",
+      "quote": "primjenjuju se jedinstvene definicije, nomenklature, klasifikacije i drugi elementi statističke metodologije, a koje utvrđuje i objavljuje Federalni zavod, uz prethodno pribavljenu saglasnost federalnog ministra zdravstva"
+    }
+  ],
+  "explanation": "Who: the two bodies, and every health institution that fills in the reporting forms. The law has the Ministry prescribe the statistical standards (definitions, classifications, nomenclatures) on the proposal of the Federal Public Health Institute. The rulebook has the Institute set and publish them, with the minister's prior consent; čl. 11 tač. 2 gives the Institute three months to lay them down for all medical documentation and names no consent. The roles are turned round: under the law the Institute proposes and the Ministry decides. An institution asked to apply a classification set by the Institute and not prescribed by the Ministry follows the rulebook and not the law. Both apply to the same forms (law čl. 54, 55). Priority: the law is higher, which does not settle a pair (illegality of the bylaw). Doubts to settle: (a) the minister issued the rulebook, and his consent to each set may count as the Ministry prescribing it; then only čl. 11 tač. 2 is left, if it is read without čl. 7. (b) 'propisuje' means a regulation, which a consent is not. (c) If the Ministry prescribes the same standards the Institute sets, nothing collides; the witness is a standard only the Institute has set. (d) čl. 76 of the law keeps the 1979 instruction on uniform methodological principles in use until new rules come; whether the Ministry has issued any is not known from the corpus. In force: law 11. 5. 2012; rulebook 11. 8. 2018, applied from 1. 1. 2019. Leads: documentation/leads/mh-2857-health-records.md.",
+  "found_in": "MH-2857",
+  "found_at": "2027-01-02"
+}

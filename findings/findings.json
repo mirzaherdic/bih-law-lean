@@ -224213,6 +224213,179 @@
     "found_at": "2027-01-02"
   },
   {
+    "id": "BIH-4168",
+    "title": "Findings of the social worker, psychologist, nurse and occupational therapist in the card of a user of a mental health centre: they enter them themselves (Pravilnik o obliku i sadržaju osnovne medicinske dokumentacije Prilog 1) vs only the authorised doctor of medicine enters data in a patient's health card (Zakon o evidencijama u oblasti zdravstva čl. 43 st. 3)",
+    "kind": "duty_conflict",
+    "severity": "medium",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o evidencijama u oblasti zdravstva",
+        "gazette": "Službene novine Federacije BiH 37/12",
+        "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_evidencijama_oblasti_zdravstva_37_12.pdf",
+        "article": "čl. 43 st. 3",
+        "quote": "Podatke u zdravstveni karton unosi isključivo ovlašteni doktor medicine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o obliku i sadržaju osnovne medicinske dokumentacije",
+        "gazette": "Službene novine Federacije BiH 61/18, 72/22",
+        "url": "https://www.zzjzfbih.ba/wp-content/uploads/2018/10/FMZ-Pravilnici-medicinska-dokumentacija-sl-N-61-18-ilovepdf-compressed.pdf",
+        "article": "čl. 4 st. 1 tač. a podtač. 8",
+        "quote": "karton korisnika centra za mentalno zdravlje"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o obliku i sadržaju osnovne medicinske dokumentacije",
+        "gazette": "Službene novine Federacije BiH 61/18, 72/22",
+        "url": "https://www.zzjzfbih.ba/wp-content/uploads/2018/10/FMZ-Pravilnici-medicinska-dokumentacija-sl-N-61-18-ilovepdf-compressed.pdf",
+        "article": "Prilog 1",
+        "quote": "Nalaz i mišljenje (UPISUJE PSIHOLOG)"
+      }
+    ],
+    "explanation": "Who: a psychologist in a mental health centre who has examined a patient. The rulebook lists the card of a user of such a centre as one kind of 'zdravstveni karton pacijenta' (čl. 4 st. 1 tač. a podtač. 8). Its content in Prilog 1, part of the rulebook (čl. 4 st. 2), has fields that say who writes them: the social worker, the psychologist ('UPISUJE PSIHOLOG'), the nurse and the occupational therapist. The law lets only the authorised doctor of medicine enter data in a health card (čl. 43 st. 3, 'isključivo'). If the psychologist writes the finding, the law is broken; if the doctor writes it, the rulebook. Both apply: the minister issued the rulebook under čl. 42 of the same law, for the same documentation. Priority: the law is higher, but a higher rank does not settle a pair (illegality of the bylaw). Doubts to settle: (a) čl. 7 st. 2 of the law lets health workers, associates and others enter data in medical documentation, and čl. 41 makes each answer for what they enter; those rules are general and čl. 43 st. 3 is special for the card. (b) The fields may be findings attached to the card, not entries in it; Prilog 1 prints them inside the card. (c) The direction is in capitals in the form, not in an article; čl. 4 st. 2 makes the Prilog a part of the rulebook. (d) Under čl. 43 st. 4 dentists fill in the dental card; that is another card. In force: law 11. 5. 2012; rulebook 11. 8. 2018, applied from 1. 1. 2019. Leads: documentation/leads/mh-2857-health-records.md.",
+    "found_in": "MH-2857",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4169",
+    "title": "Definitions, nomenclatures and classifications for health records: applied as prescribed by the Federal Ministry of Health on the institute's proposal (Zakon o evidencijama u oblasti zdravstva čl. 5) vs as set and published by the Federal Public Health Institute with the minister's consent (Pravilnik o individualnim izvještajnim obrascima čl. 7 st. 1)",
+    "kind": "duty_conflict",
+    "severity": "low",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o evidencijama u oblasti zdravstva",
+        "gazette": "Službene novine Federacije BiH 37/12",
+        "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_evidencijama_oblasti_zdravstva_37_12.pdf",
+        "article": "čl. 5",
+        "quote": "primjenjuju se jedinstveni metodološki principi, statistički standardi (definicije, klasifikacije, nomenklature) i standardni postupci za oblikovanje i slanje izvještaja koje propisuje Federalno ministarstvo zdravstva"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o obliku, sadržaju i načinu vođenja individualnih izvještajnih obrazaca i drugih pomoćnih obrazaca za vođenje evidencija",
+        "gazette": "Službene novine Federacije BiH 61/18, 72/22",
+        "url": "https://www.zzjzfbih.ba/wp-content/uploads/2018/10/FMZ-Pravilnici-medicinska-dokumentacija-sl-N-61-18-ilovepdf-compressed.pdf",
+        "article": "čl. 7 st. 1",
+        "quote": "primjenjuju se jedinstvene definicije, nomenklature, klasifikacije i drugi elementi statističke metodologije, a koje utvrđuje i objavljuje Federalni zavod, uz prethodno pribavljenu saglasnost federalnog ministra zdravstva"
+      }
+    ],
+    "explanation": "Who: the two bodies, and every health institution that fills in the reporting forms. The law has the Ministry prescribe the statistical standards (definitions, classifications, nomenclatures) on the proposal of the Federal Public Health Institute. The rulebook has the Institute set and publish them, with the minister's prior consent; čl. 11 tač. 2 gives the Institute three months to lay them down for all medical documentation and names no consent. The roles are turned round: under the law the Institute proposes and the Ministry decides. An institution asked to apply a classification set by the Institute and not prescribed by the Ministry follows the rulebook and not the law. Both apply to the same forms (law čl. 54, 55). Priority: the law is higher, which does not settle a pair (illegality of the bylaw). Doubts to settle: (a) the minister issued the rulebook, and his consent to each set may count as the Ministry prescribing it; then only čl. 11 tač. 2 is left, if it is read without čl. 7. (b) 'propisuje' means a regulation, which a consent is not. (c) If the Ministry prescribes the same standards the Institute sets, nothing collides; the witness is a standard only the Institute has set. (d) čl. 76 of the law keeps the 1979 instruction on uniform methodological principles in use until new rules come; whether the Ministry has issued any is not known from the corpus. In force: law 11. 5. 2012; rulebook 11. 8. 2018, applied from 1. 1. 2019. Leads: documentation/leads/mh-2857-health-records.md.",
+    "found_in": "MH-2857",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4170",
+    "title": "Health card of a patient discharged from hospital more than ten years ago who changes doctor: kept ten years after discharge (Zakon o evidencijama u oblasti zdravstva čl. 64 st. 1) vs follows the patient for life and must be sent to the new institution (čl. 43 st. 2)",
+    "kind": "permission_conflict",
+    "severity": "medium",
+    "scope": "intra_act",
+    "status": "candidate",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o evidencijama u oblasti zdravstva",
+        "gazette": "Službene novine Federacije BiH 37/12",
+        "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_evidencijama_oblasti_zdravstva_37_12.pdf",
+        "article": "čl. 64 st. 1",
+        "quote": "Medicinska dokumentacija čuva se 10 godina od posljednjeg unosa podataka, osim stomatološkog kartona koji se čuva trajno i zdravstvenog kartona i historije bolesti koji se čuvaju 10 godina nakon otpuštanja pacijenta iz bolnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o evidencijama u oblasti zdravstva",
+        "gazette": "Službene novine Federacije BiH 37/12",
+        "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_evidencijama_oblasti_zdravstva_37_12.pdf",
+        "article": "čl. 43 st. 2",
+        "quote": "Zdravstveni karton iz stava 1. ovog člana prati svakog pacijenta tokom cijelog života, a u slučaju promjene doktora medicine, zdravstvene ustanove ili mjesta stanovanja zdravstveni karton ili prijepis podataka iz zdravstvenog kartona obavezno se dostavlja novoj zdravstvenoj ustanovi"
+      }
+    ],
+    "explanation": "Who: a health centre that holds the card of a living patient who left hospital more than ten years ago and now changes doctor. Čl. 64 st. 1 has the card kept ten years after discharge, while the dental card is kept permanently; read a contrario, the centre may stop keeping it then. Čl. 43 st. 2 has the card follow the patient for life and makes the centre send it, or a copy of its data, to the new institution. A centre that used the end of the period cannot send anything. Keeping the card longer honours both, so this is a permission against a duty. The period runs from a discharge even where entries go on afterwards. Same law, so no later law or higher rank; neither article refers to the other. Each is narrower in one respect (čl. 64: after a discharge; čl. 43: a living patient who changes doctor). Doubts to settle: (a) the ten years may be only a minimum: čl. 64 permits nothing expressly, and st. 2 sends the keeping also to the archive law, under which records are destroyed only by a procedure of selection. If so, nothing collides. This is the main question. (b) čl. 43 st. 2 may be read as ordering that a living patient's card is kept, a special rule for that patient. (c) 'posljednji otpust' may be meant. Čl. 7 of Pravilnik o obliku i sadržaju osnovne medicinske dokumentacije (61/18) repeats čl. 64 st. 1 word for word. Zakon o liječništvu 56/13 čl. 44 st. 4 sets ten years after the end of outpatient services and then refers to the records rules. In force 11. 5. 2012. Leads: documentation/leads/mh-2857-health-records.md.",
+    "found_in": "MH-2857",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4171",
+    "title": "Patient's health data asked for by the chamber or ministry without consent or court case: health workers in FBiH must hand it over (Zakon o zdravstvenoj zaštiti čl. 138 st. 5) vs are released from secrecy only by consent or for a prosecutor or court (Zakon o evidencijama u oblasti zdravstva čl. 63 st. 5)",
+    "kind": "duty_conflict",
+    "severity": "medium",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "article": "čl. 138 st. 5",
+        "quote": "lica iz st. 1. i 2. ovog člana obavezna su podatke o zdravstvenom stanju pacijenta saopštiti na zahtjev nadležnog ministarstva zdravstva, drugih organa državne uprave u skladu sa posebnim propisima, nadležne komore"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o evidencijama u oblasti zdravstva",
+        "gazette": "Službene novine Federacije BiH 37/12",
+        "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_evidencijama_oblasti_zdravstva_37_12.pdf",
+        "article": "čl. 63 st. 5",
+        "quote": "Dužnosti čuvanja tajnosti podataka nadležni zdravstveni radnici i zdravstveni saradnici mogu biti oslobođeni samo na osnovu pisanog ili drugog jasno i nedvosmisleno izrečenog pristanka pacijenta ili na zahtjev tužilaštva, odnosno suda u sudskom postupku"
+      }
+    ],
+    "explanation": "Who: a doctor in the Federation whom the competent chamber, outside any court case, asks for data on a patient's health that stand in the medical documentation; the patient has not consented. The health care law obliges the doctor to hand them over. The records law releases health workers from secrecy 'samo' by the patient's clear consent or for a prosecutor or court. The doctor must speak and must keep silent. Priority: the records law is later (in force 11. 5. 2012; 46/10 of 2010, and 75/13 did not change čl. 138). Whether it prevails depends on the comparison. Čl. 63 st. 5 covers a request by anyone, čl. 138 st. 5 only some bodies; čl. 138 covers all a worker knows, čl. 63 the data in medical documentation. Compared whole, the conditions cross and the later law settles the pair; if the source of the data is no real difference, the earlier rule is the special one and the collision is genuine. This is the main question. Other doubts: (a) čl. 63 st. 5 ends 'u skladu sa' the patients' law 40/10, whose čl. 35 st. 1 lets data be delivered without consent at the request of 'drugog organa kada je to propisano zakonom'; a ministry may be such a body, a chamber is less clearly one. (b) 'u skladu sa posebnim propisima' may qualify the whole list in čl. 138 st. 5; then a bare request creates no duty. (c) For the Federal Ministry, čl. 62 st. 2 and 3 of the records law are special and later: data without identity, and personal data only where needed ('mogu'). The chamber is the cleaner witness. (d) For doctors, the later Zakon o liječništvu 56/13 čl. 44 st. 2 has them show documentation to the ministry, administration, insurance institutes, inspection, court and chamber 'u skladu sa posebnim propisima'; it may settle the case for doctors, not for other health workers, so a nurse or pharmacist is the safer witness. Cantonal twins: BIH-4047, BIH-4048. Leads: documentation/leads/mh-2857-health-records.md.",
+    "found_in": "MH-2857",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4172",
+    "title": "Birth report form in FBiH: mother's personal number is entered (Pravilnik o individualnim izvještajnim obrascima Obrazac 10) vs the number is entered in records only where a law expressly prescribes it (state Zakon o jedinstvenom matičnom broju čl. 18 st. 1)",
+    "kind": "duty_conflict",
+    "severity": "medium",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o obliku, sadržaju i načinu vođenja individualnih izvještajnih obrazaca i drugih pomoćnih obrazaca za vođenje evidencija",
+        "gazette": "Službene novine Federacije BiH 61/18, 72/22",
+        "url": "https://www.zzjzfbih.ba/wp-content/uploads/2018/10/FMZ-Pravilnici-medicinska-dokumentacija-sl-N-61-18-ilovepdf-compressed.pdf",
+        "article": "Obrazac 10",
+        "quote": "Matični broj"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o obliku, sadržaju i načinu vođenja individualnih izvještajnih obrazaca i drugih pomoćnih obrazaca za vođenje evidencija",
+        "gazette": "Službene novine Federacije BiH 61/18, 72/22",
+        "url": "https://www.zzjzfbih.ba/wp-content/uploads/2018/10/FMZ-Pravilnici-medicinska-dokumentacija-sl-N-61-18-ilovepdf-compressed.pdf",
+        "article": "čl. 2 st. 3",
+        "quote": "Oblik, sadržaj i način vođenja individualnih izvještajnih obrazaca iz stava (2) tač. a), tač. j) do m), tač. o) do u) ovog člana propisani su na Obrascima koji se nalaze u Prilogu 1. ovog pravilnika, i čine njegov sastavni dio."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o jedinstvenom matičnom broju",
+        "gazette": "Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs",
+        "article": "čl. 18 st. 1",
+        "quote": "Samo ako je to zakonom izričito propisano, JMB se upisuje u … druge evidencije i javne isprave građana."
+      }
+    ],
+    "explanation": "Who: a maternity hospital that reports a birth. Obrazac 10, part of the rulebook (čl. 2 st. 3), has in 'PODACI O MAJCI' a field 'Matični broj' after the mother's name; the form is filled in and sent to the cantonal public health institute (čl. 3, 8). The state law allows the personal number in records only where a law expressly prescribes it. The records law lists what the record of births must hold (čl. 19 st. 1): health data, no name and no number. Filling in the field meets the rulebook and breaks the number law; leaving it empty does the reverse. Two legal orders, so neither the later nor the special rule prevails. Same shape as BIH-2348 (certified). Doubts to settle: (a) the main one: čl. 39 st. 1 tač. a of the records law names the JMBG among the data of the 'osnovna medicinska dokumentacija'. That may be the express law, if it reaches the reporting forms: čl. 54 st. 1 calls them 'dijela medicinske dokumentacije', but čl. 42 does not list them as basic documentation. For the health cards themselves čl. 39 is enough, so they are not in the pair. (b) Whether a report sent to an institute is a 'record' under čl. 18. (c) 'Matični broj' is read as the personal number, not the hospital's own number; it stands right after the name and before the residence. (d) Čl. 20 of the number law says from which document the number is copied; as a general permission it would empty 'samo' (so BIH-2348). (e) The state data protection law 12/25 čl. 54 st. 1 leaves the conditions for the number to a special law and adds no prohibition of its own; its čl. 56 st. 3 (statistics without identification where possible) depends on facts not in the texts. Leads: documentation/leads/mh-2857-health-records.md.",
+    "found_in": "MH-2857",
+    "found_at": "2027-01-02"
+  },
+  {
     "id": "BIH-4173",
     "title": "Who is of poor means in the legal aid law of Kanton Sarajevo: whoever cannot pay the costs without harm to necessary support (čl. 3 tač. d) vs whoever has no more than 40% of the average net pay per household member and no property to pay from (čl. 13 st. 1)",
     "kind": "definition_defect",

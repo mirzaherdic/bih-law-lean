@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4172",
+  "title": "Birth report form in FBiH: mother's personal number is entered (Pravilnik o individualnim izvještajnim obrascima Obrazac 10) vs the number is entered in records only where a law expressly prescribes it (state Zakon o jedinstvenom matičnom broju čl. 18 st. 1)",
+  "kind": "duty_conflict",
+  "severity": "medium",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o obliku, sadržaju i načinu vođenja individualnih izvještajnih obrazaca i drugih pomoćnih obrazaca za vođenje evidencija",
+      "gazette": "Službene novine Federacije BiH 61/18, 72/22",
+      "url": "https://www.zzjzfbih.ba/wp-content/uploads/2018/10/FMZ-Pravilnici-medicinska-dokumentacija-sl-N-61-18-ilovepdf-compressed.pdf",
+      "article": "Obrazac 10",
+      "quote": "Matični broj"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o obliku, sadržaju i načinu vođenja individualnih izvještajnih obrazaca i drugih pomoćnih obrazaca za vođenje evidencija",
+      "gazette": "Službene novine Federacije BiH 61/18, 72/22",
+      "url": "https://www.zzjzfbih.ba/wp-content/uploads/2018/10/FMZ-Pravilnici-medicinska-dokumentacija-sl-N-61-18-ilovepdf-compressed.pdf",
+      "article": "čl. 2 st. 3",
+      "quote": "Oblik, sadržaj i način vođenja individualnih izvještajnih obrazaca iz stava (2) tač. a), tač. j) do m), tač. o) do u) ovog člana propisani su na Obrascima koji se nalaze u Prilogu 1. ovog pravilnika, i čine njegov sastavni dio."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o jedinstvenom matičnom broju",
+      "gazette": "Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs",
+      "article": "čl. 18 st. 1",
+      "quote": "Samo ako je to zakonom izričito propisano, JMB se upisuje u … druge evidencije i javne isprave građana."
+    }
+  ],
+  "explanation": "Who: a maternity hospital that reports a birth. Obrazac 10, part of the rulebook (čl. 2 st. 3), has in 'PODACI O MAJCI' a field 'Matični broj' after the mother's name; the form is filled in and sent to the cantonal public health institute (čl. 3, 8). The state law allows the personal number in records only where a law expressly prescribes it. The records law lists what the record of births must hold (čl. 19 st. 1): health data, no name and no number. Filling in the field meets the rulebook and breaks the number law; leaving it empty does the reverse. Two legal orders, so neither the later nor the special rule prevails. Same shape as BIH-2348 (certified). Doubts to settle: (a) the main one: čl. 39 st. 1 tač. a of the records law names the JMBG among the data of the 'osnovna medicinska dokumentacija'. That may be the express law, if it reaches the reporting forms: čl. 54 st. 1 calls them 'dijela medicinske dokumentacije', but čl. 42 does not list them as basic documentation. For the health cards themselves čl. 39 is enough, so they are not in the pair. (b) Whether a report sent to an institute is a 'record' under čl. 18. (c) 'Matični broj' is read as the personal number, not the hospital's own number; it stands right after the name and before the residence. (d) Čl. 20 of the number law says from which document the number is copied; as a general permission it would empty 'samo' (so BIH-2348). (e) The state data protection law 12/25 čl. 54 st. 1 leaves the conditions for the number to a special law and adds no prohibition of its own; its čl. 56 st. 3 (statistics without identification where possible) depends on facts not in the texts. Leads: documentation/leads/mh-2857-health-records.md.",
+  "found_in": "MH-2857",
+  "found_at": "2027-01-02"
+}

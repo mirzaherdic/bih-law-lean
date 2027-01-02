@@ -1,0 +1,275 @@
+{
+ "issue": "MH-2857",
+ "kind": "sweep",
+ "title": "FBiH law on records in health care 37/12 and its two rulebooks 61/18, 72/22: within themselves, against FBiH health law and the state data protection and personal number laws",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-evidencijama-u-oblasti-zdravstva",
+   "fingerprint": "e4f74f78fef37434dccd5ecc1846495cebaf8ef93866fb9685029675993dc78d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije",
+   "fingerprint": "7a59b4d95e87ab959e35f625f802d69b3b65fdd6f2210f8340795070d5368bcd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija",
+   "fingerprint": "906a20e69d68b819cfc54850b130b2b0775a05deae4c1265ed09e81ed7f80a00",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-evidencijama-u-oblasti-zdravstva",
+     "fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije",
+     "fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija"
+    ],
+    "provisions": [
+     "37/12 čl. 1–77",
+     "documentation rulebook čl. 1–10, Prilog 1",
+     "forms rulebook čl. 1–12, forms in the corpus"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2857-health-records.md"
+    ],
+    "note": "Every article and the forms in the corpus read, against each other and against the matching parts of the state laws on data protection and the personal number and the FBiH laws on health care, patients, doctors, pharmacy, insurance, infectious diseases and archives (the leads file lists the articles). Those other laws were not searched whole. Forms printed as images are not in the corpus and were not read.",
+    "findings": [
+     "BIH-4168",
+     "BIH-4169",
+     "BIH-4170",
+     "BIH-4171",
+     "BIH-4172"
+    ],
+    "related": [
+     "BIH-4047",
+     "BIH-4048",
+     "BIH-4049",
+     "BIH-2348"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/zakon-o-evidencijama-u-oblasti-zdravstva",
+     "fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije",
+     "fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija"
+    ],
+    "provisions": [
+     "37/12 čl. 64",
+     "documentation rulebook čl. 7"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2857-health-records.md"
+    ],
+    "note": "The periods by kind of document: the outcome for a card with no hospital stay comes from the archive law and its list of categories, which a schedule of this act cannot hold. Read by hand."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-evidencijama-u-oblasti-zdravstva",
+     "fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije",
+     "fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija"
+    ],
+    "provisions": [
+     "37/12 čl. 1–77",
+     "documentation rulebook čl. 1–10, Prilog 1",
+     "forms rulebook čl. 1–12, forms in the corpus"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2857-health-records.md"
+    ],
+    "note": "Outside čl. 64 no categories sort cases to different outcomes; the lists in čl. 36 and the forms are data to enter.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-evidencijama-u-oblasti-zdravstva",
+     "fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije",
+     "fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija"
+    ],
+    "provisions": [
+     "37/12 čl. 1–77",
+     "documentation rulebook čl. 1–10, Prilog 1",
+     "forms rulebook čl. 1–12, forms in the corpus"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2857-health-records.md"
+    ],
+    "note": "triage.py finds no group of thresholds to compare: the amounts are fines, the periods are deadlines or columns of a table (čl. 34, 44; Prilog 2).",
+    "command": [
+     "python3 scripts/bulk/triage.py fbih/zakon-o-evidencijama-u-oblasti-zdravstva fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija"
+    ],
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-evidencijama-u-oblasti-zdravstva",
+     "fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije",
+     "fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija"
+    ],
+    "provisions": [
+     "37/12 čl. 1–77",
+     "documentation rulebook čl. 1–10, Prilog 1",
+     "forms rulebook čl. 1–12, forms in the corpus"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2857-health-records.md"
+    ],
+    "note": "Every condition and reference read; each can hold. Čl. 72 and 75 and the forms rulebook čl. 11 are spent.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-evidencijama-u-oblasti-zdravstva",
+     "fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije",
+     "fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija"
+    ],
+    "provisions": [
+     "37/12 čl. 1–77",
+     "documentation rulebook čl. 1–10, Prilog 1",
+     "forms rulebook čl. 1–12, forms in the corpus"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2857-health-records.md"
+    ],
+    "note": "Every duty read with its time and what it needs; each can be met. The card for life after ten years is a pair, recorded under semantic.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-evidencijama-u-oblasti-zdravstva",
+     "fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije",
+     "fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija"
+    ],
+    "provisions": [
+     "37/12 čl. 1–77",
+     "documentation rulebook čl. 1–10, Prilog 1",
+     "forms rulebook čl. 1–12, forms in the corpus"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2857-health-records.md"
+    ],
+    "note": "6 definitions, 8 short names, no circle, no term defined twice.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-evidencijama-u-oblasti-zdravstva corpus/fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije corpus/fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-evidencijama-u-oblasti-zdravstva",
+     "fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije",
+     "fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija"
+    ],
+    "provisions": [
+     "37/12 čl. 1–77",
+     "documentation rulebook čl. 1–10, Prilog 1",
+     "forms rulebook čl. 1–12, forms in the corpus"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2857-health-records.md"
+    ],
+    "note": "Read against the domain of 37/12 čl. 1 and the rulebooks čl. 1. The period for a card with no hospital stay comes from the archive law (čl. 64 st. 2).",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-evidencijama-u-oblasti-zdravstva",
+     "fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije",
+     "fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija"
+    ],
+    "provisions": [
+     "37/12 čl. 1–77",
+     "documentation rulebook čl. 1–10, Prilog 1",
+     "forms rulebook čl. 1–12, forms in the corpus"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2857-health-records.md"
+    ],
+    "note": "37/12 čl. 72–77, the entry into force and application of 61/18 and 72/22: no replaced rule is still stated for the same case.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-evidencijama-u-oblasti-zdravstva",
+     "fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije",
+     "fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija"
+    ],
+    "provisions": [
+     "37/12 čl. 1–77",
+     "documentation rulebook čl. 1–10, Prilog 1",
+     "forms rulebook čl. 1–12, forms in the corpus"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2857-health-records.md"
+    ],
+    "note": "No quotas or numbers that several duties set for parts of one whole.",
+    "whole_act": true
+   }
+  ],
+  "amendment_regression": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije",
+     "fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija"
+    ],
+    "provisions": [
+     "the whole act, 61/18 text → 72/22"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2857-health-records.md"
+    ],
+    "command": [
+     "python3 scripts/lint/amendment.py fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije",
+     "python3 scripts/lint/amendment.py fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija"
+    ],
+    "note": "Round trip word for word; lint 0 before, 0 after, 0 new. 37/12 was never amended."
+   }
+  ]
+ }
+}

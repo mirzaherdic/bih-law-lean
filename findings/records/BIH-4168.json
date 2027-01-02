@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4168",
+  "title": "Findings of the social worker, psychologist, nurse and occupational therapist in the card of a user of a mental health centre: they enter them themselves (Pravilnik o obliku i sadržaju osnovne medicinske dokumentacije Prilog 1) vs only the authorised doctor of medicine enters data in a patient's health card (Zakon o evidencijama u oblasti zdravstva čl. 43 st. 3)",
+  "kind": "duty_conflict",
+  "severity": "medium",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o evidencijama u oblasti zdravstva",
+      "gazette": "Službene novine Federacije BiH 37/12",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_evidencijama_oblasti_zdravstva_37_12.pdf",
+      "article": "čl. 43 st. 3",
+      "quote": "Podatke u zdravstveni karton unosi isključivo ovlašteni doktor medicine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o obliku i sadržaju osnovne medicinske dokumentacije",
+      "gazette": "Službene novine Federacije BiH 61/18, 72/22",
+      "url": "https://www.zzjzfbih.ba/wp-content/uploads/2018/10/FMZ-Pravilnici-medicinska-dokumentacija-sl-N-61-18-ilovepdf-compressed.pdf",
+      "article": "čl. 4 st. 1 tač. a podtač. 8",
+      "quote": "karton korisnika centra za mentalno zdravlje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o obliku i sadržaju osnovne medicinske dokumentacije",
+      "gazette": "Službene novine Federacije BiH 61/18, 72/22",
+      "url": "https://www.zzjzfbih.ba/wp-content/uploads/2018/10/FMZ-Pravilnici-medicinska-dokumentacija-sl-N-61-18-ilovepdf-compressed.pdf",
+      "article": "Prilog 1",
+      "quote": "Nalaz i mišljenje (UPISUJE PSIHOLOG)"
+    }
+  ],
+  "explanation": "Who: a psychologist in a mental health centre who has examined a patient. The rulebook lists the card of a user of such a centre as one kind of 'zdravstveni karton pacijenta' (čl. 4 st. 1 tač. a podtač. 8). Its content in Prilog 1, part of the rulebook (čl. 4 st. 2), has fields that say who writes them: the social worker, the psychologist ('UPISUJE PSIHOLOG'), the nurse and the occupational therapist. The law lets only the authorised doctor of medicine enter data in a health card (čl. 43 st. 3, 'isključivo'). If the psychologist writes the finding, the law is broken; if the doctor writes it, the rulebook. Both apply: the minister issued the rulebook under čl. 42 of the same law, for the same documentation. Priority: the law is higher, but a higher rank does not settle a pair (illegality of the bylaw). Doubts to settle: (a) čl. 7 st. 2 of the law lets health workers, associates and others enter data in medical documentation, and čl. 41 makes each answer for what they enter; those rules are general and čl. 43 st. 3 is special for the card. (b) The fields may be findings attached to the card, not entries in it; Prilog 1 prints them inside the card. (c) The direction is in capitals in the form, not in an article; čl. 4 st. 2 makes the Prilog a part of the rulebook. (d) Under čl. 43 st. 4 dentists fill in the dental card; that is another card. In force: law 11. 5. 2012; rulebook 11. 8. 2018, applied from 1. 1. 2019. Leads: documentation/leads/mh-2857-health-records.md.",
+  "found_in": "MH-2857",
+  "found_at": "2027-01-02"
+}
