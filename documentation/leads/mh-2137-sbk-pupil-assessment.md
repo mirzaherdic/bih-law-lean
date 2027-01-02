@@ -61,5 +61,5 @@ One version of the rulebook, later than the power in 15/12 (in force 15. 12. 201
 
 | Finding | Result |
 |---|---|
-| BIH-3098 | Proved once, stays a candidate: the proviso of čl. 19 st. 1 as a condition (genuine) or as an exception (čl. 15 st. 1 prevails) |
-| BIH-3099, 3100 | Proved once, stay candidates: whether 15/12 čl. 1 st. (2) takes the matter of čl. 78 and čl. 70 st. 2 away from the school's rules |
+| BIH-3098 | Proved twice (cross-check MH-3698), stays a candidate: the proviso of čl. 19 st. 1 as a condition (genuine) or as an exception (čl. 15 st. 1 prevails) |
+| BIH-3099, 3100 | Proved twice (cross-check MH-3698), stay candidates: whether 15/12 čl. 1 st. (2) takes the matter of čl. 78 and čl. 70 st. 2 away from the school's rules |

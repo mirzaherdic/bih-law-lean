@@ -39,6 +39,8 @@ structure Grading where
   schoolRules : Option Nat
   /-- A later period, and the pupil's conduct has changed for the better (rulebook čl. 21 st. 4). -/
   repaired : Bool
+  /-- A pupil with difficulties on an individual programme (rulebook čl. 11 st. 1; added in MH-3698). -/
+  individualProgramme : Bool
 
 def law (article : String) : Source :=
   { jurisdiction := .canton "Srednjobosanski", rank := .law, act := "Zakon o srednjoj školi",
@@ -66,11 +68,17 @@ def repair : Exception Grading where
   source := rulebook "čl. 21 st. 4"
   holds s := s.repaired = true
 
+/-- Rulebook čl. 11 st. 1: 'Načine, postupke i elemente vrednovanja učenika s teškoćama, koji savladavaju individualne programe i posebne kurikulume uključujući i vladanje, nastavnici trebaju uskladiti s teškoćom i ličnošću učenika.'
+Added in the cross-check (MH-3698). -/
+def adapted : Exception Grading where
+  source := rulebook "čl. 11 st. 1"
+  holds s := s.individualProgramme = true
+
 /-- Rulebook čl. 21 st. 3: one fixed grade for each reprimand, in every school. -/
 def fixedScale : Norm Grading Nat where
   source := rulebook "čl. 21 st. 3"
   scope _ := True
-  exceptions := [repair]
+  exceptions := [repair, adapted]
   deontic := .duty fun s grade => grade = scale s.reprimand
 
 /-- A law and a bylaw, neither giving way: nothing reconciles them. -/
@@ -78,16 +86,13 @@ theorem unsettled : ¬ Settled schoolsRules fixedScale ∧ ¬ Settled fixedScale
   unsettled_of_rank_ne (fun h => Rank.noConfusion h) (fun h => h) (fun h => h)
 
 /-- A director's reprimand; the school's rules attach the grade good (3) to it; no repair yet. -/
-def witness : Grading := ⟨.director, some 3, false⟩
+def witness : Grading := ⟨.director, some 3, false, false⟩
 
 theorem law_applies : schoolsRules.applies witness :=
   Norm.applies_of_no_exceptions rfl ⟨3, rfl, by decide, by decide⟩
 
 theorem rulebook_applies : fixedScale.applies witness := by
-  refine ⟨trivial, ?_⟩
-  intro e he
-  rw [List.mem_singleton.1 he]
-  exact fun h => Bool.noConfusion h
+  exact ⟨trivial, by simp [fixedScale, repair, adapted, witness]⟩
 
 /-- The witness in words: a school's rules say that a director's reprimand brings the conduct grade to good (3). The law leaves that effect to those rules, so the class council gives a 3; the rulebook has it give a 2. A pupil has one conduct grade. -/
 theorem conflict : GenuineConflict schoolsRules fixedScale :=

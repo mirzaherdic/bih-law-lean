@@ -4019,8 +4019,11 @@ import BihLaw.Findings.Bih3094
 import BihLaw.Findings.Bih3095
 import BihLaw.Findings.Bih3097
 import BihLaw.Findings.Bih3098
+import BihLaw.Findings.Bih3098CrossCheck
 import BihLaw.Findings.Bih3099
+import BihLaw.Findings.Bih3099CrossCheck
 import BihLaw.Findings.Bih3100
+import BihLaw.Findings.Bih3100CrossCheck
 import BihLaw.Findings.Bih3102
 import BihLaw.Findings.Bih3102CrossCheck
 import BihLaw.Findings.Bih3103
@@ -4030,6 +4033,7 @@ import BihLaw.Findings.Bih3104CrossCheck
 import BihLaw.Findings.Bih3105
 import BihLaw.Findings.Bih3106
 import BihLaw.Findings.Bih3107
+import BihLaw.Findings.Bih3107CrossCheck
 import BihLaw.Findings.Bih3109
 import BihLaw.Findings.Bih3109CrossCheck
 import BihLaw.Findings.Bih3110

@@ -73,4 +73,4 @@ The power (OS čl. 43 st. 4) is from 2001, the Ministry objection (OS čl. 47 st
 
 | Finding | Result |
 |---|---|
-| BIH-3107 | Proved once, stays a candidate for the same reason as BIH-3098 (the proviso of čl. 10 st. 1) |
+| BIH-3107 | Proved twice (cross-check MH-3698), stays a candidate for the same reason as BIH-3098 (the proviso of čl. 10 st. 1) |

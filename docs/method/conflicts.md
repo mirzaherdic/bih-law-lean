@@ -118,6 +118,9 @@ So too a ban on selling fish 48 hours into the closed season beside 'može … a
 **A range beside an item and a figure outside it for one of the item's cases** (FBiH Lista invaliditeta point 49 c; MH-3073, BIH-2646, rejected): the figure is the narrower rule and prevails, where the range keeps the other cases. An inference:
 prove the range written for that case as a control.
 
+So too a minimum 'ako … nije propisano drugačije' against a ban with 'samo' in one act (SBK pupil assessment rulebooks; MH-3698, BIH-3098, 3107, proved twice): the proviso as a condition, as an exception, and 'samo' as one rule for all cases
+give three results. Prove all three; the finding stays a `candidate`.
+
 **One thing in two classes, one banned 'osim ako ovim zakonom nije drugačije propisano'** (a weapon in categories A and B; MH-1987, MH-3978, BIH-2783, proved once, BIH-2956, proved twice): whether the rule on the other class is such a provision decides the pair. Look for provisions that
 allow the banned class by name. An inference: prove the pair settled by the proviso as a control. Without words that decide, the finding stays a `candidate`, also after a cross-check.
 **Without such a proviso** (a weapon in categories B and C, Srednjobosanski kanton čl. 7; MH-3978, BIH-2949, certified): the rules on the two whole categories cross. See what the wider item would keep if the narrower description took its weapons out: almost
@@ -164,6 +167,8 @@ One article of a law says that a matter is laid down by another law ('Odredbama 
 
 - **Special laws 'koji nisu u suprotnosti sa ovim zakonom nastavljaju se primjenjivati'** (FBiH Zakon o zaštiti okoliša 15/21 čl. 147; MH-1976, BIH-2745, rejected): an earlier special law on environmental matters, the water law among them (čl. 14 st. 5),
   gives way where it is contrary, as under the state pay law's čl. 58. Write it as an `Exception`. An inference: prove the pair without it as a control. It does not reach a later law.
+
+- **A later general power of a ministry beside an older article that leaves the matter to a school's rules** (SBK law on secondary schools, 15/12 čl. 1 st. 2, čl. 70, 78; MH-3698, BIH-3099, 3100, proved twice): prove both; the finding stays a `candidate`.
 
 ## 'Do X' beside 'X i više'
 
