@@ -1,0 +1,222 @@
+{
+ "issue": "MH-3001",
+ "kind": "sweep",
+ "title": "Zenica-Doboj and Posavina laws on officials' property and the Posavina register decree, within themselves and against the FBiH and state laws they meet",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosilaca-javnih-funkcija",
+   "fingerprint": "9790b93c2db35e1929d31bea2a733ca908207a25712efcdcab88e1e0988d741a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-prijavi-i-postupku-provjere-podataka-o-imovini-nositelja-javnih-funkcija-u-zupaniji-posavskoj",
+   "fingerprint": "bb87a9f9cdfea031f4c6fe7acbab9bf3368c8b973775662568f50cc722c0f6c1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/uredba-o-uspostavljanju-i-vodjenju-registra-osobnih-podataka-o-imovini-nositelja-javnih-funkcija-u-zupaniji-posavskoj",
+   "fingerprint": "274a0cd64ba397031db0c01967cee4d2538e93d73626ac9329d90e4b4baed419",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zenica-Doboj law čl. 1–29 (all)",
+     "Posavina law čl. 1–27 and form (all)",
+     "Posavina decree čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3001-zdk-posavina-property.md"
+    ],
+    "note": "The three acts read whole, alone, the decree against its law, and each against the FBiH and state articles listed in the leads file; the criminal code and the two constitutions were searched by words and the hits read. Dropped pairs with reasons are there. The FBiH conflict-of-interest law and the acts founding the Offices are not in the corpus.",
+    "findings": [
+     "BIH-4259",
+     "BIH-4260",
+     "BIH-4261",
+     "BIH-4262",
+     "BIH-4264",
+     "BIH-4265"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zenica-Doboj law čl. 2, 8 st. 2–6, 24",
+     "Posavina law čl. 4, 17, 21",
+     "Posavina decree čl. 7, 20"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3001-zdk-posavina-property.md"
+    ],
+    "note": "Categories (offices, kinds of property, kinds of check, breaches) each have one outcome or list data to be declared. Protocol gifts against small gifts (BIH-4259) is one pair, found by reading."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Posavina law čl. 14 st. 3, 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3001-zdk-posavina-property.md",
+     "scripts/discovery/schedules/pz-imovina-14.json",
+     "BihLaw/Discovery/PzImovina14.lean"
+    ],
+    "note": "Gift up to and above 200 KM: fresh Lean search, no overlap, no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only pz-imovina-14"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Zenica-Doboj law čl. 18 st. 2–4",
+     "Posavina law čl. 14 st. 4",
+     "Posavina law čl. 22 st. 1 with FBiH Zakon o prekršajima čl. 50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3001-zdk-posavina-property.md"
+    ],
+    "note": "A share of the average pay is a computed threshold; the yearly sum of gifts is another measure than one gift's value; the periods of limitation stand in acts of two legal orders. Compared by reading (BIH-4262)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zenica-Doboj law čl. 7–14, 24, 27",
+     "Posavina law čl. 8–11, 18, 21, 25",
+     "Posavina decree čl. 7, 8, 14"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3001-zdk-posavina-property.md"
+    ],
+    "note": "The other amounts and periods are outcomes, deadlines or single conditions of different measures."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zenica-Doboj law čl. 1–29 (all)",
+     "Posavina law čl. 1–27 and form (all)",
+     "Posavina decree čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3001-zdk-posavina-property.md"
+    ],
+    "note": "Every joined condition and in-text reference read.",
+    "findings": [
+     "BIH-4267"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zenica-Doboj law čl. 1–29 (all)",
+     "Posavina law čl. 1–27 and form (all)",
+     "Posavina decree čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3001-zdk-posavina-property.md"
+    ],
+    "note": "Every duty read with its time limit, its starting event and what it asks to be given or handed over.",
+    "findings": [
+     "BIH-4266",
+     "BIH-4268"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zenica-Doboj law čl. 1–29 (all)",
+     "Posavina law čl. 1–27 and form (all)",
+     "Posavina decree čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3001-zdk-posavina-property.md"
+    ],
+    "note": "definitions.py: 7 definitions, 13 aliases, no circle, no pair in one legal order; the second definition of poklon in the Posavina law was found by hand, and the items of čl. 2 and čl. 4 were compared by reading.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosilaca-javnih-funkcija corpus/canton-posavski/zakon-o-prijavi-i-postupku-provjere-podataka-o-imovini-nositelja-javnih-funkcija-u-zupaniji-posavskoj corpus/canton-posavski/uredba-o-uspostavljanju-i-vodjenju-registra-osobnih-podataka-o-imovini-nositelja-javnih-funkcija-u-zupaniji-posavskoj"
+    ],
+    "findings": [
+     "BIH-4263"
+    ],
+    "related": [
+     "BIH-4039"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zenica-Doboj law čl. 1, 11–14, 18, 24, 27, 28",
+     "Posavina law čl. 1, 9–12, 14–16, 18, 21, 25",
+     "Posavina decree čl. 1, 12–14, 20"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3001-zdk-posavina-property.md"
+    ],
+    "note": "The scope articles name matters, and each has rules. Missing fines and periods are silence, and the Zenica-Doboj decree not made is a failure to carry out the law."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zenica-Doboj law čl. 27, 29",
+     "Posavina law čl. 23, 25, 27",
+     "Posavina decree čl. 25",
+     "12/25 čl. 116, 120"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3001-zdk-posavina-property.md"
+    ],
+    "note": "One version of each act. The Posavina acts apply from 1. 1. 2027 and their candidates need witnesses after that day; 12/25 applies since October 2025; the other acts are older and in force."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zenica-Doboj law čl. 1–29 (all)",
+     "Posavina law čl. 1–27 and form (all)",
+     "Posavina decree čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3001-zdk-posavina-property.md"
+    ],
+    "note": "No composition rule and no duties that share one limited quantity."
+   }
+  ]
+ }
+}

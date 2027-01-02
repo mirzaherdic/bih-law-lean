@@ -519163,5 +519163,63 @@
         }
       ]
     }
+  },
+  "pz-imovina-14": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c14_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c14_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                201
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c14_3 c14_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c14_5 c14_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                201
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

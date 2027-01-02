@@ -318,6 +318,7 @@ Act: `canton-zenicko-dobojski/zakon-o-prijavljivanju-i-postupku-provjere-podatak
   - Čl. 24 st. (1) e) names only the yearly declaration but cites the whole of čl. 12 st. (3): no clear fine for the supplement after a change (b) or the declaration in proceedings (c).
   - Čl. 24 st. (1) i) fines not declaring a gift 'prema propisanoj proceduri iz člana 18.', which orders the gift handed over, not declared; the institution reports it to the Office.
   - Čl. 15 st. (2) sends the Office to 'radnje iz člana 23.', a criminal offence with no action of the Office in it. Čl. 21 st. (3) and 17 st. (4) bind institutions without a fine.
+- Searched in MH-3001 (BIH-4259 to 4261); what became of each lead: `documentation/leads/mh-3001-zdk-posavina-property.md`.
 
 ## Free legal aid (MH-2945)
 

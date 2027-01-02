@@ -1,0 +1,27 @@
+{
+  "id": "BIH-4267",
+  "title": "Fifteen days to correct a declaration in Županija Posavska (law on officials' property čl. 21 st. 1): given to an official who withheld or falsified data with intent to conceal them, if the error was accidental",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prijavi i postupku provjere podataka o imovini nositelja javnih funkcija u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 10/26",
+      "url": "https://www.zupanijaposavska.ba/",
+      "article": "čl. 21 st. 1",
+      "quote": "Nositelj javne funkcije koji ne prijavi imovinu ili poklon Uredu ili daje lažne podatke o imovini ili poklonu, u namjeri da prikrije podatke o imovini i poklonu, ima rok od 15 dana da ispravi svoju prijavu ako je došlo do pogreške slučajno, u suprotnom krši obveze utvrđene ovim Zakonom"
+    }
+  ],
+  "explanation": "As written the period to correct is for the official who acts 'u namjeri da prikrije podatke' and for whom the error came about 'slučajno'. No one is both, so nobody ever gets the 15 days, although the sentence plainly means to spare honest mistakes. Doubts, which decide the finding: (1) the intent may belong only to 'daje lažne podatke'; then the rule lives for an official who by accident did not declare something. Against that: the words on intent stand after a comma and name both property and gift, as the two alternatives before them do; (2) a court may read the sentence as two rules (a fine for intent, a period for accident), which its purpose suggests; (3) čl. 18 st. 3 gives 15 days to correct material errors and incomplete declarations from the Office's notice, so in practice an accidental error has a way out there. The decree sends faulty declarations to this article (čl. 13 st. 3). The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+  "status": "candidate",
+  "found_in": "MH-3001",
+  "found_at": "2027-01-02",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "u namjeri da prikrije podatke o imovini i poklonu, ima rok od 15 dana da ispravi svoju prijavu ako je došlo do pogreške slučajno",
+    "why_unsatisfiable": "the period is given to an official who did not declare, or gave false data, with intent to conceal, on the condition that this error came about by accident; the same omission or false entry cannot be both intended and accidental"
+  }
+}

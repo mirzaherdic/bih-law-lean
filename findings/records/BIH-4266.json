@@ -1,0 +1,36 @@
+{
+  "id": "BIH-4266",
+  "title": "Former official in Županija Posavska who has begun to acquire property since leaving office: a statement that no such activities were started must be given all the same (law on officials' property čl. 11 st. 2)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prijavi i postupku provjere podataka o imovini nositelja javnih funkcija u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 10/26",
+      "url": "https://www.zupanijaposavska.ba/",
+      "article": "čl. 11 st. 2",
+      "quote": "Pored obveze iz stavka (1) ovog članka, nositelj javne funkcije dužan je dati izjavu da nisu pokrenute nikakve aktivnosti stjecanja imovine iz članka 8. ovog Zakona, po završetku javne funkcije po bilo kojem osnovu."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prijavi i postupku provjere podataka o imovini nositelja javnih funkcija u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 10/26",
+      "url": "https://www.zupanijaposavska.ba/",
+      "article": "čl. 17 st. 1 tač. j",
+      "quote": "osobnu izjavu kojom se pod punom moralnom, materijalnom i kaznenom odgovornošću potvrđuje istinitost podataka u prijavi"
+    }
+  ],
+  "explanation": "The content of the statement is fixed: that nothing was started. Whoever did start something lawful, as buying a flat or a car, cannot give it truthfully, and the law punishes false data on property (čl. 21 st. 1). Declaring the new property does not help, since the statement speaks of activities, not of undeclared property. The laws of Tuzla and Zenica-Doboj Cantons ask instead whether activities were started and which (čl. 13 st. 3 in both), and the Una-Sana decree limits the statement to property not declared. Doubts: (1) the duty may be read as owed only by those of whom it is true, or as a duty to state whether anything was started: the purpose speaks for it, the words 'dužan je dati izjavu da nisu' do not; (2) a false statement would meet the words; it is read as no compliance, because the declaration is given under criminal and material responsibility for its truth (čl. 17 st. 1 tač. j and k), which names the data of the declaration and not this statement; (3) no fine names the statement itself (čl. 21 st. 1 tač. d cites čl. 11 as a whole). The law of Kanton Sarajevo has the same sentence (čl. 11 st. 2). The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+  "status": "candidate",
+  "found_in": "MH-3001",
+  "found_at": "2027-01-02",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "an official whose term has ended signs a contract for a flat ten days later, lawfully and with declared savings, and files the declaration of čl. 11 st. 1 on the twentieth day",
+    "why_impossible": "the statement must say that no activities of acquiring property (čl. 8 st. 1 tač. a: ownership of real property) were started after the office ended; they were, so a true statement with that content cannot be given, and the declaration is made under responsibility for the truth of its data (čl. 17 st. 1 tač. j)"
+  }
+}

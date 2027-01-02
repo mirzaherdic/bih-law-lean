@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4265",
+  "title": "Relative's tax data: all bodies must give the Posavina anti-corruption Office the data it asks for (decree on the register of officials' property čl. 16 st. 2) vs tax secret, disclosed only to the listed recipients or with the taxpayer's written consent (FBiH Zakon o Poreznoj upravi čl. 3 tač. 4, čl. 7)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "bylaw",
+      "act": "Uredba o uspostavljanju i vođenju Registra osobnih podataka o imovini i postupku provjere imovine nositelja javnih funkcija u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 15/26",
+      "url": "https://www.zupanijaposavska.ba/",
+      "article": "čl. 16 st. 2",
+      "quote": "Sva tijela dužna su u roku i na način koji odredi Ured, dostaviti tražene podatke i obavještenja relevantna za kontrole imovine nositelja javnih funkcija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 3 tač. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "Porezna tajna su sve informacije ili podaci o poreznom obvezniku kojima raspolažu porezni organi, izuzev: … Porezne informacije i podaci koji se smatraju poreznom tajnom mogu se dati : … drugim licima uz pisani pristanak poreznog obveznika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 7",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "čuvaju porezne tajne, osiguraju da angažirani vještaci i stručnjaci ne otkrivaju porezne tajne i poštuju pravila o arhiviranju informacija o poreznim obveznicima;"
+    }
+  ],
+  "explanation": "Situation: an official declares the income of a spouse (law čl. 8 st. 1 tač. h, st. 2); to check it the Office asks the Tax Administration for the spouse's tax data, which the spouse has not agreed to disclose. The decree obliges all bodies to deliver the data asked for. The FBiH law makes all data on a taxpayer a tax secret, obliges the Tax Administration to keep it, and lists who may receive it; the Office is on no item of the list. The official agrees in the form to requests for data (law čl. 19 st. 4, Prilog part 12); the relative signs nothing. Same pattern as BIH-4041, but here the duty stands in a decree: the law itself (čl. 19 st. 3) only empowers the Office to ask. Doubts: (1) the list includes the cantonal Government; if the Office is a service of the Government it may be read as a recipient, though the Government may not ask about single cases (law čl. 7 st. 2); the act founding the Office was not read; (2) čl. 7 lets the Tax Administration pass on tax secrets when there is suspicion of an offence; the witness has none, only a regular check (decree čl. 14 st. 2); (3) 'sva tijela' may mean bodies of the canton only, a canton having no power over a federal administration; decree čl. 6 st. 2 has the same duty 'sukladno Zakonu', words that are missing here; (4) 'mogu se dati' is read as a closed list. The decree applies from 1. 1. 2027 (čl. 25); version 15/26 as published. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+  "status": "candidate",
+  "found_in": "MH-3001",
+  "found_at": "2027-01-02"
+}

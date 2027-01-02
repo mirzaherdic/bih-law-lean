@@ -218,6 +218,7 @@ Acts: `canton-posavski/zakon-o-prijavi-i-postupku-provjere-podataka-o-imovini-no
   - Law čl. 4 i) and 14 st. (3) (gifts to 200 KM outside the law) beside čl. 14 st. (6) (no money or securities 'bez obzira na iznos'); čl. 14 st. (1) and (2) define and forbid gifts otherwise than čl. 4 i).
   - The form (part 3) asks for all persons of the common household; law čl. 1 st. (2), 8 st. (2) and 17 st. (1) b) name only close relatives.
   - Law čl. 23: the decree was due 30 days after the entry into force (12. 10. 2026) and was made on 3. 12. 2026.
+- Searched in MH-3001 (BIH-4262 to 4268); what became of each lead: `documentation/leads/mh-3001-zdk-posavina-property.md`.
 
 ## Free legal aid (MH-2950)
 

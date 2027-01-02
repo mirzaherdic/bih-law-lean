@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3001 · Searched the Zenica-Doboj (12/26) and Posavina (10/26) laws on officials' property and the Posavina register decree (15/26) for candidates: 10 added (BIH-4259 to 4268); schedule pz-imovina-14 without a hit; certification MH-3690, MH-3691, MH-3692.
 - 2027-01-02 · MH-3213 · Certify, Unsko-sanski kanton primary and secondary schools: BIH-3976, 3978, 3980 proved once (cross-check filed); BIH-3977 and 3979 rejected with a proof that both duties can be met
 - 2027-01-02 · MH-3212 · Unsko-sanski kanton preschool law against the standards it keeps in application: BIH-3972 to BIH-3975 proved once (BIH-3973 narrowed to technical staff; BIH-3974 rests on an open reading of the daily range)
 - 2027-01-02 · MH-3203 · Ingested 17 Tuzlanski kanton bylaws on higher and adult education (accreditation and its costs, licensing, matičari, titles, public documents, registers; conditions, programmes, records and training in adult education), amendments applied to three; applied 14/26 to the higher education standards, missed in MH-3201. LINT-00681. Filed MH-3705 to 3707 (norms) and MH-3708 (pay coefficients).

@@ -1,0 +1,36 @@
+{
+  "id": "BIH-4268",
+  "title": "Free service worth more than 200 KM received by an official in Županija Posavska: the gift must be handed over to the official's body (law on officials' property čl. 14 st. 5), although a service already rendered cannot be handed over",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prijavi i postupku provjere podataka o imovini nositelja javnih funkcija u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 10/26",
+      "url": "https://www.zupanijaposavska.ba/",
+      "article": "čl. 14 st. 5",
+      "quote": "Poklone iznad vrijednosti iz stavka (3) ovog članka nositelji javne funkcije ne smiju zadržati, već su ih obvezni prijaviti i predati tijelu vlasti u čije ime vrše povjerenu javnu dužnost."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prijavi i postupku provjere podataka o imovini nositelja javnih funkcija u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 10/26",
+      "url": "https://www.zupanijaposavska.ba/",
+      "article": "čl. 14 st. 2",
+      "quote": "Poklonom u smislu ovog Zakona smatra se osobna korist u vezi s vršenjem javne dužnosti, a podrazumijeva: stvari, prava, usluge bez naknade, te neku drugu osobnu korist danu ili obećanu nositelju javne funkcije."
+    }
+  ],
+  "explanation": "The law counts free services as gifts (čl. 4 tač. i, čl. 14 st. 2) and orders every gift above 200 KM to be declared and handed over. Money and securities are banned outright (st. 6), services are not. A service once rendered can be declared, not handed over. Doubts: (1) 'predati' may be meant for things only, and for a service only the duty to declare remains; the paragraph makes no such difference; (2) the official can avoid the situation by refusing the service, or might pay its value to the giver or the body: the law does not offer payment as compliance; (3) whether the service was allowed at all depends on čl. 14 st. 1 (gifts for performing duties or that may influence them); the witness assumes neither. The law of Zenica-Doboj Canton forbids services of any value (čl. 18 st. 6), so the question does not arise there. The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+  "status": "candidate",
+  "found_in": "MH-3001",
+  "found_at": "2027-01-02",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "in connection with the office a hotel gives an official a free weekend worth 400 KM, neither for performing a duty nor able to influence one; the stay is over",
+    "why_impossible": "čl. 14 st. 2 makes the free service a gift, its value is above the 200 KM of st. 3, and st. 5 orders it to be handed over to the body; a service that has been used no longer exists and cannot be handed over"
+  }
+}

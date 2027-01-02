@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4260",
+  "title": "Check of an official's declaration of property in Zenica-Doboj Canton: not open to the public until the Office's final decision (law on officials' property čl. 8 st. 10) vs access on request unless an exemption is found case by case (FBiH Zakon o slobodi pristupa informacijama čl. 4, 5, 25 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosilaca javnih funkcija",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856",
+      "article": "čl. 8 st. 10",
+      "quote": "Postupak provjere podataka nije dostupan za javnost do trenutka dok Ured donese konačnu odluku po istom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 32/01, 48/11",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/11%20bos.htm",
+      "article": "čl. 4",
+      "quote": "Svako fizičko i pravno lice ima pravo pristupa informacijama koje su pod kontrolom javnog organa, a svaki javni organ ima odgovarajuću obavezu da te informacije saopći. Pravo pristupa informacijama može biti ograničeno samo na način i pod uvjetima utvrđenim ovim zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 32/01, 48/11",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/11%20bos.htm",
+      "article": "čl. 5",
+      "quote": "Tražena informacija bit će utvrđena izuzetom od saopćavanja na osnovu ocjene svakog pojedinačnog slučaja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 32/01, 48/11",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/11%20bos.htm",
+      "article": "čl. 25 st. 3",
+      "quote": "Zakoni koji se usvoje nakon donošenja ovog zakona, a čija svrha nije izmjena ili dopuna ovog zakona, ni na koji način ne mogu ograničiti prava i obaveze utvrđene ovim zakonom."
+    }
+  ],
+  "explanation": "Situation: while the Office checks a minister's declaration, a journalist asks it whether the check has been opened and for its records. The cantonal law closes the whole procedure to the public until the final decision, with no test. The FBiH law orders every public organ of the Federation, a canton's included (čl. 3 tač. 2), to disclose what it holds, and lets it refuse only after finding an exemption of čl. 6 to 8 for this information and weighing the public interest (čl. 5, 9). Where no exemption is found, or the public interest prevails, the Office must disclose under one law and must not under the other. Čl. 25 st. 3 says that later laws may not limit these rights; across two legal orders it names the norm to apply and does not settle the pair. Doubts: (1) whether an exemption is met (prevention and detection of crime, čl. 6 tač. 2; the decision-making process, tač. 3; privacy, čl. 8) is for the organ to find in each case, so the conflict exists only where it is not, or where čl. 9 orders disclosure all the same: open terms; (2) 'nije dostupan za javnost' may mean only that the Office publishes nothing of its own accord (čl. 22 st. 1) and leaves requests to the FBiH law; the words do not say so; (3) 'zakoni' in čl. 25 st. 3 may mean federal laws only; čl. 4, second sentence, is enough without it. Version: 12/26 as published, no amendment found to 29/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+  "status": "candidate",
+  "found_in": "MH-3001",
+  "found_at": "2027-01-02"
+}

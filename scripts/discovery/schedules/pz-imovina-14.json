@@ -1,0 +1,91 @@
+{
+  "act_dir": "canton-posavski/zakon-o-prijavi-i-postupku-provjere-podataka-o-imovini-nositelja-javnih-funkcija-u-zupaniji-posavskoj",
+  "act": "Zakon o prijavi i postupku provjere podataka o imovini nositelja javnih funkcija u Županiji Posavskoj",
+  "jurisdiction": "canton-posavski",
+  "canton_name": "Posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 10/26",
+  "version": "10/26 (corpus/, MH-2924)",
+  "id": "pz-imovina-14",
+  "module": "PzImovina14",
+  "title": "Posavina law on officials' property čl. 14: what an official does with a gift, by its value",
+  "situation": {
+    "name": "GiftValue",
+    "doc": "One gift an official received, other than money, a cheque or a security (čl. 14 st. 6) and other than a protocol gift (čl. 15), by its market value (čl. 14 st. 8)."
+  },
+  "measures": [
+    {
+      "field": "value",
+      "name": "vrijednost poklona",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 14 st. 3",
+        "quote": "Poklon u vrijednosti do 200,00 KM nositelji javne funkcije mogu zadržati i ne trebaju ga prijaviti."
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "GiftDuty",
+    "doc": "what čl. 14 lets or makes the official do with the gift",
+    "values": [
+      {
+        "ctor": "keep",
+        "label": "mogu zadržati"
+      },
+      {
+        "ctor": "handOver",
+        "label": "ne smiju zadržati"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every gift the official received that čl. 14 st. 3 and 5 sort by value",
+    "evidence": {
+      "article": "čl. 14 st. 3",
+      "quote": "Poklon u vrijednosti do 200,00 KM nositelji javne funkcije mogu zadržati i ne trebaju ga prijaviti."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 14 st. 3",
+      "norm": "canton-posavski/zakon-o-prijavi-i-postupku-provjere-podataka-o-imovini-nositelja-javnih-funkcija-u-zupaniji-posavskoj#cl-14-3",
+      "when": [
+        [
+          "le",
+          "value",
+          200
+        ]
+      ],
+      "out": "keep",
+      "evidence": "Poklon u vrijednosti do 200,00 KM nositelji javne funkcije mogu zadržati i ne trebaju ga prijaviti."
+    },
+    {
+      "cite": "čl. 14 st. 5",
+      "norm": "canton-posavski/zakon-o-prijavi-i-postupku-provjere-podataka-o-imovini-nositelja-javnih-funkcija-u-zupaniji-posavskoj#cl-14-5",
+      "when": [
+        [
+          "gt",
+          "value",
+          200,
+          {
+            "ref": "čl. 14 st. 3",
+            "quote": "Poklon u vrijednosti do 200,00 KM nositelji javne funkcije mogu zadržati i ne trebaju ga prijaviti.",
+            "words": "iznad vrijednosti iz stavka (3)"
+          }
+        ]
+      ],
+      "out": "handOver",
+      "evidence": "Poklone iznad vrijednosti iz stavka (3) ovog članka nositelji javne funkcije ne smiju zadržati, već su ih obvezni prijaviti i predati tijelu vlasti u čije ime vrše povjerenu javnu dužnost."
+    }
+  ],
+  "readings": [
+    "'do 200,00 KM' is at most 200 KM (le), as čl. 4 tač. i ('ne prelazi 200,00 KM') says for the same gifts; 'iznad vrijednosti iz stavka (3)' is above 200 KM (gt), as čl. 16 st. 1 ('većoj od 200,00 KM').",
+    "Money, cheques and securities are left out of the situation: čl. 14 st. 6 forbids them 'bez obzira na iznos' and so prevails over st. 3 by its own words.",
+    "One gift, not several in a year: čl. 14 st. 4 lets several gifts be kept up to 1.000 KM in all. It measures a yearly sum, another measure than the value of one gift, and is compared by reading.",
+    "Which benefits are gifts at all (čl. 4 tač. i and čl. 14 st. 2 differ) is not a question of value; it is a separate candidate."
+  ],
+  "outside": [],
+  "known": []
+}

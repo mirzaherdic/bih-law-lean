@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4262",
+  "title": "Breach of the Posavina law on officials' property found after more than three years: proceedings must be started up to five years after the breach (čl. 22 st. 1) vs no misdemeanour proceedings after two or three years (FBiH Zakon o prekršajima čl. 50)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prijavi i postupku provjere podataka o imovini nositelja javnih funkcija u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 10/26",
+      "url": "https://www.zupanijaposavska.ba/",
+      "article": "čl. 22 st. 1",
+      "quote": "Postupak za utvrđivanje odgovornosti zbog kršenja ovog Zakona obvezno se pokreće u roku od 30 dana od dana saznanja o slučajevima kršenja ovog Zakona, a najkasnije u roku od pet godina od dana kršenja ovog Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 50",
+      "quote": "Prekršajni postupak ne može se pokrenuti ni voditi za: … prekršaje za koje je propisana novčana kazna u iznosu većem od 3.000,00 KM kad prođu tri godine od dana kada je prekršaj izvršen, ako ovim zakonom nije drugačije propisano;"
+    }
+  ],
+  "explanation": "Situation: an official did not declare property on taking office (fine of 2.000 to 5.000 KM, čl. 21 st. 1 tač. b); the Office learns of it three and a half years later. The cantonal law obliges it to start proceedings within 30 days, since five years have not passed; the FBiH law forbids starting them after three years. For a late yearly declaration (1.000 to 2.500 KM, tač. a) the FBiH period is two years (čl. 50 tač. 1). The longer period of tač. 3 is for taxes, customs, finance, labour, safety at work, environment and concessions, and 'ako ovim zakonom nije drugačije propisano' points to that law itself only. Nothing interrupted the period in the example (čl. 52 st. 2 needs an act of prosecution). The breaches are misdemeanours by čl. 21 st. 3 of the cantonal law. Čl. 113 st. 2 of the FBiH law says that it applies where other laws are contrary; across two legal orders that is subordinate illegality, no settled pair. Doubts: (1) čl. 21 st. 3 has the Office start proceedings 'u skladu sa Zakonom o prekršajima' of the FBiH; read as a full reference it would take in čl. 50 and leave čl. 22 st. 1 without effect after the second or third year, although that article, headed 'Zastara', sets its own period; (2) 'najkasnije' may be read as an outer limit only, beside the duty to start within 30 days; the duty is still written for every breach up to that limit; (3) the field of the law might be called 'finansije' (čl. 50 tač. 3, five years); it is the integrity of public office (čl. 3). The first case can arise in 2029 (two years) or 2030 (three years). The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+  "status": "candidate",
+  "found_in": "MH-3001",
+  "found_at": "2027-01-02"
+}

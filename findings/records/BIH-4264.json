@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4264",
+  "title": "Web publication of all declared data on the property of officials' close relatives, with their names (Posavina law on officials' property čl. 20 st. 4 with 8 and 17) vs personal data limited to what is necessary for the purpose (state Zakon o zaštiti ličnih podataka čl. 7 st. 1 tač. c)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prijavi i postupku provjere podataka o imovini nositelja javnih funkcija u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 10/26",
+      "url": "https://www.zupanijaposavska.ba/",
+      "article": "čl. 20 st. 4",
+      "quote": "Podaci iz članaka 8. i 17. ovog Zakona biti će dostupni i objavljeni na web stranici."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prijavi i postupku provjere podataka o imovini nositelja javnih funkcija u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 10/26",
+      "url": "https://www.zupanijaposavska.ba/",
+      "article": "čl. 8 st. 2",
+      "quote": "Kada je imovina bliskih srodnika odvojena, prijava se obavlja posebno za svakog člana s registriranom imovinom na njegovo ime i prilaže se prijavi osobe koja ima obvezu za prijavu."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prijavi i postupku provjere podataka o imovini nositelja javnih funkcija u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 10/26",
+      "url": "https://www.zupanijaposavska.ba/",
+      "article": "čl. 17 st. 1 tač. b",
+      "quote": "ime i prezime bliskih srodnika za koje osoba iz točke a) ovog članka podnosi prijavu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 7 st. 1 tač. c",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "podaci moraju biti primjereni, relevantni i ograničeni na ono što je neophodno u odnosu na svrhe za koje se obrađuju"
+    }
+  ],
+  "explanation": "The data of čl. 8 and 17 go on the web page, and those include the name of each close relative (also a child, čl. 4 tač. d) and the relative's savings, debts and property. Only the personal number is kept back (čl. 17 st. 1 tač. c); the law of Zenica-Doboj Canton, by contrast, leaves the relatives' property out (čl. 22 st. 2). Under the state law the Office may publish only what the purpose needs (čl. 3 of the law: the principles of čl. 2, transparency, integrity of the office, prevention of corruption and unlawful enrichment). Where publishing a relative's name beside his or her savings is not necessary for that, because the Office can check the data without it, publishing breaks the state law and holding back breaks the cantonal one. Necessity is an open term, decided by the controller and on supervision by the Agency under court review: if publication is found necessary, nothing collides. Doubts: (1) the legislature itself may have judged the publication necessary; but a special law may restrict čl. 7 only as far as the measure is necessary and proportionate (čl. 25 st. 1), so the same question returns; (2) čl. 20 st. 3 speaks of publishing where the property of the official is; it says how that is shown, not that nothing else is published; (3) čl. 17 st. 3 processes Register data under the data protection law; it does not say that čl. 20 st. 4 gives way, but a court may read it so, which would settle the case. Dates: the processing begins in 2027, after the state law began to apply in October 2025 (čl. 120), so the time of čl. 116 st. 2 for processing already begun does not help; čl. 116 st. 1 tells lawmakers to align other laws and does not suspend čl. 7. Same pattern as BIH-4040 (Tuzla Canton). The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+  "status": "candidate",
+  "found_in": "MH-3001",
+  "found_at": "2027-01-02"
+}

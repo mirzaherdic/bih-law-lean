@@ -39446,6 +39446,29 @@
       "known": []
     },
     {
+      "id": "pz-imovina-14",
+      "title": "Posavina law on officials' property čl. 14: what an official does with a gift, by its value",
+      "module": "BihLaw.Discovery.PzImovina14",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "rs-amnestija-2",
       "title": "RS amnesty law čl. 2 to 4: reduction of the prison sentence, by a single sentence for several offences and by age",
       "module": "BihLaw.Discovery.RsAmnestija2",

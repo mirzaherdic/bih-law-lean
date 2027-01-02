@@ -1,0 +1,41 @@
+{
+  "id": "BIH-4263",
+  "title": "'Poklon' defined twice in the Posavina law on officials' property: čl. 4 tač. i any payment, act, service or thing of value made to the recipient without compensation, čl. 14 st. 2 only a personal benefit connected with the public duty, also a promised one",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prijavi i postupku provjere podataka o imovini nositelja javnih funkcija u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 10/26",
+      "url": "https://www.zupanijaposavska.ba/",
+      "article": "čl. 4 tač. i",
+      "quote": "\"poklon\" predstavlja svaku isplatu, djelovanje, uslugu ili predmet od vrijednosti učinjene izravno primatelju, bez naknade ili očekivanja naknade."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prijavi i postupku provjere podataka o imovini nositelja javnih funkcija u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 10/26",
+      "url": "https://www.zupanijaposavska.ba/",
+      "article": "čl. 14 st. 2",
+      "quote": "Poklonom u smislu ovog Zakona smatra se osobna korist u vezi s vršenjem javne dužnosti, a podrazumijeva: stvari, prava, usluge bez naknade, te neku drugu osobnu korist danu ili obećanu nositelju javne funkcije."
+    }
+  ],
+  "explanation": "It matters for gifts above 200 KM: the official may not keep them, declares them and hands them over (čl. 14 st. 5), and they are entered in the Register with the giver's name (čl. 16 st. 1). Under čl. 4 tač. i the friend's birthday watch falls under all of these, under čl. 14 st. 2 under none. Doubts: (1) the two may be read together, as said in the reading; (2) the last sentence of čl. 4 tač. i takes gifts of close relatives and up to 200 KM out of the law: the witness is neither. Same pattern as BIH-4039 (Tuzla Canton). The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+  "status": "candidate",
+  "found_in": "MH-3001",
+  "found_at": "2027-01-02",
+  "defect": {
+    "term": "poklon",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "Both give the meaning of the term for the whole law (čl. 4 'Izrazi korišteni u ovom Zakonu', čl. 14 st. 2 'u smislu ovog Zakona'). Witness: a friend from school, no close relative (čl. 4 tač. d), gives an official a watch worth 500 KM for a birthday, expects nothing, and the present has nothing to do with the office. By čl. 4 tač. i it is a gift; by čl. 14 st. 2 it is not, since it is no benefit 'u vezi s vršenjem javne dužnosti'. The other way round, a benefit only promised ('obećanu') is a gift by čl. 14 st. 2 and not by čl. 4 tač. i ('učinjene').",
+    "reading": "Each provision is read as a full definition of the term for the whole law, as both say ('predstavlja', 'smatra se'). Most favourable to the act: čl. 14 st. 2 narrows the term for the article on receiving gifts only, or čl. 4 tač. i is its general part; then the term has a meaning, but čl. 14 st. 2 says 'u smislu ovog Zakona', not 'ovog članka'."
+  }
+}
