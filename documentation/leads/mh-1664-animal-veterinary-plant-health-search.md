@@ -43,9 +43,9 @@ ZVS does not repeal ZVF (čl. 102 names three other laws). Čl. 99 names 46/00 a
 - **BIH-2871**: Work of technicians. ZVF čl. 111 st. 3 against ZVS čl. 52 st. 4.
 - **BIH-2872**: Cost of a second analysis. ZVF čl. 131 st. 5 against ZVS čl. 32 st. 6.
 - **BIH-2873**: Emergency slaughter outside a slaughterhouse. ZVF čl. 75 st. 2 against ZVS čl. 28. Weak: depends on a bylaw.
-- **BIH-2874**: Fine for not reporting a disease. ZVF čl. 143 tač. 14 against ZVS čl. 93 tač. 6.
-- **BIH-2875**: Fine for hindering the inspector. ZVF čl. 144 tač. 34, 147 against ZVS čl. 94 tač. i.
-- **BIH-2876**: Fine for a show without consent. ZVF čl. 144 tač. 8, 147 against ZVS čl. 94 tač. g.
+- **BIH-2874**: Fine for not reporting a disease. ZVF čl. 143 tač. 14 against ZVS čl. 93 tač. 6. Rejected (MH-2018): two misdemeanours.
+- **BIH-2875**: Fine for hindering the inspector. ZVF čl. 144 tač. 34, 147 against ZVS čl. 94 tač. i. Rejected (MH-2018): two misdemeanours.
+- **BIH-2876**: Fine for a show without consent. ZVF čl. 144 tač. 8, 147 against ZVS čl. 94 tač. g. Rejected (MH-2018): two misdemeanours.
 - **BIH-2877**: Fine for cruelty. ZVF čl. 144 tač. 30 against ZDŽ čl. 42 tač. a.
 - **BIH-2878**: Special control of medicines. ZLV čl. 33 st. 2 against ZVS čl. 52 st. 2.
 
@@ -56,6 +56,11 @@ ZVS does not repeal ZVF (čl. 102 names three other laws). Čl. 99 names 46/00 a
 - **A ZVF rule that gives way by its own words** does not collide with ZVS: the keeper's share is due only 'ukoliko se ti troškovi ne podmiruju iz budžeta' (čl. 12 st. 3), and ZVS wants the budget to pay (čl. 48, 49). Look for
   such a proviso before certifying the other pairs (BIH-2867 to 2870, 2873 to 2878).
 - **'Veterinarski asistent' (ZVS čl. 3 tač. 57)** is read as an exception of čl. 52 st. 4 for work under a veterinarian's control, an inference. ZVF čl. 111 st. 3 asks only for an order, so a conflict remains without control.
+
+## Decided in MH-2018 (fines of ZVF and ZVS for one act)
+
+- **BIH-2874, 2875, 2876** rejected: each law fines the breach of its own duties (ZP BiH čl. 1, 4, 21; FBiH ZP čl. 12 st. 3, 24), so one act is two misdemeanours and no single amount has to honour both. BIH-2877 (ZVF against ZDŽ) raises the
+  same question and is not decided here.
 
 ## Already filed
 

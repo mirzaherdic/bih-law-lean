@@ -3593,6 +3593,9 @@ import BihLaw.Findings.Bih2869
 import BihLaw.Findings.Bih2870
 import BihLaw.Findings.Bih2871
 import BihLaw.Findings.Bih2872
+import BihLaw.Findings.Bih2874
+import BihLaw.Findings.Bih2875
+import BihLaw.Findings.Bih2876
 import BihLaw.Findings.Bih2879
 import BihLaw.Findings.Bih2879CrossCheck
 import BihLaw.Findings.Bih2880
