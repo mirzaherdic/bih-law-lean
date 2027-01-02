@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3076 · Certify, FBiH veterans' law, family benefits: BIH-2692 and BIH-2693 proved once (amount after the death of an invalid with the care allowance, čl. 21 vs 21a), still candidates with their doubts; BIH-2694 and BIH-2695 rejected with theorems.
 - 2027-01-02 · MH-3077 · FBiH veterans' law against the medical rulebooks: BIH-2701 proved once (stays a candidate; two other readings proved as controls); BIH-2702 to 2705 stay open, their rulebooks' amendments were searched again and not found
 - 2027-01-02 · MH-3072 · Certify, disability assessment after 10 September 2021 (FBiH 63/21): BIH-2640, BIH-2642 and BIH-2644 rejected with theorems; BIH-2641 stays open, since the rulebook 41/25 was not found. Nothing proved, so no cross-check; this branch of work ends here until 41/25 can be read.
 - 2027-01-02 · MH-3071 · Civilian victims of war (FBiH 60/23, 5/24, 6/24): BIH-2625, 2626, 2628, 2630 proved once, each with the other readings as controls; BIH-2626 narrowed to an applicant without residence in the Federation; blind cross-check filed

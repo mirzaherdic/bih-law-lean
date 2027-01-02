@@ -3,7 +3,7 @@
   "title": "Both parents of an unmarried killed veteran who each have other income: a family benefit of 50 % of the base (FBiH Zakon o pravima branilaca čl. 22 st. 2) vs 15 % (čl. 22 st. 4)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the municipal body that fixes the benefit of a father and mother with pensions whose unmarried son was killed. Čl. 22 st. 2 gives 50 % of the base for the parents of an unmarried veteran and asks nothing about income. St. 4 gives 15 % to both parents 'koji imaju druge mjesečne prihode' and, unlike st. 3 and 5, does not say that the veteran was married. Found by the search of the schedule fbih-zpb-22 (BihLaw.Discovery.FbihZpb22.genuine_c22_2_c22_4). Priority: one act; the conditions cross (st. 2 covers parents without income, st. 4 parents of a married veteran), so no rule settles it. Doubt, and it is strong: st. 4 follows st. 3, on one parent of a married veteran with income, and may go on from it, as st. 6 goes on from st. 5 by an express reference; st. 4 has no such reference. On that reading there is no conflict. The certify session should prove both readings. Text: the law is consolidated by the project from 33/04 and every change to 6/26, not an official consolidated text. Record: documentation/leads/mh-1608-veterans-law.md.",
   "found_in": "MH-1608",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2695",
+    "theorem": "BihLaw.Findings.Bih2695.not_genuine"
+  },
+  "rejected_reason": "No parents are under both paragraphs, proved in Lean (MH-3076): BihLaw.Findings.Bih2695.not_genuine. Čl. 22 st. 4 goes on from st. 3 and speaks of the parents of a married veteran. The article is built in pairs, one parent and then both (st. 1 and 2, 3 and 4, 5 and 6); it asks about income only in the pairs on the married veteran; and st. 7 sends some of his parents, as an exception, to st. 1 and 2, the rules for the unmarried one's. On its own words st. 4 would give two parents of an unmarried veteran 15 % together, where one of them alone with the same income has 43 % under st. 1 (two_would_get_less_than_one). This is an inference: st. 4 does not repeat 'ženjenog' and does not refer back as st. 6 does. Read as covering any killed veteran it would collide with st. 2 (conflict_if_any_veteran)."
 }
