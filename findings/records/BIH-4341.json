@@ -1,0 +1,60 @@
+{
+  "id": "BIH-4341",
+  "title": "Demobilised veteran of Zeničko-dobojski kanton aged 57 to 64, without income, not registered as unemployed for a full year: outside the federal subsistence allowance (FBiH Zakon o pravima demobiliziranih branilaca čl. 19 st. 1–2), which leaves such veterans to the cantons (čl. 20), and outside the cantonal one, which ends at 57 (Zakon o dopunskim pravima branilaca čl. 30 st. 1)",
+  "kind": "gap",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+      "article": "čl. 20",
+      "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+      "quote": "Kantoni će svojim propisima urediti uslove, način i postupak za ostvarivanje prava na novčanu egzistencijalnu naknadu za demobilizirane branioce koji nisu obuhvaćeni članom 19. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+      "article": "čl. 19 st. 2",
+      "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+      "quote": "Pravo na novčanu egzistencijalnu naknadu može ostvariti demobilizirani branilac sa navršenih 57 godina života pod uslovom da je bio pripadnik Oružanih snaga najmanje 12 mjeseci, da je prijavljen kao nezaposleno lice kod nadležne službe za zapošljavanje najmanje godinu dana prije podnošenja zahtjeva za ostvarivanje prava"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+      "article": "čl. 19 st. 1",
+      "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+      "quote": "Pravo na novčanu egzistencijalnu naknadu može ostvariti demobilizirani branilac sa navršenih 65 godina života"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 15/24",
+      "article": "čl. 30 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7755",
+      "quote": "Demobilizirani branilac i supružnik umrlog demobiliziranog branioca, koji nema navršenu životnu dob od 57 godina života, može ostvariti pravo na novčanu egzistencijalnu naknadu."
+    }
+  ],
+  "explanation": "Who: a veteran of 60 with 30 months of service and no income, who lost their job four months ago and registered then. Čl. 19 st. 2 asks for a year of registration, st. 1 for 65 years, st. 3 is for returnees. Čl. 20 has the cantons regulate the allowance for demobilised veterans not covered by čl. 19; the cantonal law and its decree regulate it for those under 57 only. So the veteran has no allowance for eight months, and one who is unfit for work and never registered has none until 65. Doubts: (1) čl. 20 may mean only the age groups, since čl. 19 st. 6 does so for wives; its words are wider; (2) the age limit may be the canton's condition under čl. 20, a choice and not a hole; then the veteran is regulated and refused; (3) it may be a failure to carry out a duty rather than a gap. The federal text is that applied from 1. 1. 2027 (59/26); the ages and the year of registration were the same before. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+  "found_in": "MH-3284",
+  "found_at": "2027-01-02",
+  "defect": {
+    "domain": "the subsistence allowance of demobilised veterans not covered by čl. 19 of the federal law ('za demobilizirane branioce koji nisu obuhvaćeni članom 19. ovog zakona')",
+    "domain_norm": 1,
+    "situation": "A demobilised veteran of 60 with residence in Zenica, 30 months in the Armed Forces and no income, registered as unemployed for four months, applies for the allowance.",
+    "searched": [
+      "FBiH Zakon o pravima demobiliziranih branilaca čl. 18 to 30",
+      "Zenica-Doboj veterans' law čl. 1 to 65 (read whole)",
+      "Zenica-Doboj decree on the subsistence allowance čl. 1 to 8"
+    ],
+    "not_discretion": "Čl. 20 is a duty of the cantons ('će … urediti') for every veteran outside čl. 19; neither law tells a body to decide freely on such an application, and no provision says that these veterans have no allowance."
+  }
+}

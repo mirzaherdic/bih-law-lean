@@ -1,0 +1,95 @@
+{
+ "act_dir": "canton-zenicko-dobojski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+ "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+ "jurisdiction": "canton-zenicko-dobojski",
+ "canton_name": "Zeničko-dobojski",
+ "rank": "law",
+ "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+ "version": "the official consolidated text 4/25, as read in corpus/",
+ "id": "zdk-szz-116",
+ "module": "ZdkSzz116",
+ "title": "Zenica-Doboj Zakon o socijalnoj zaštiti čl. 116 st. 4–6: the day from which the cash aid of an unemployed mother runs, by whether the request came within the 60 days of st. 5",
+ "situation": {
+  "name": "AidRequest",
+  "doc": "A request of an unemployed mother for the cash aid of čl. 106, by whether it was made within 60 days of the birth. The mothers of čl. 116 st. 7 (single, or after a Caesarean section, and prevented) are left out."
+ },
+ "measures": [],
+ "outcome": {
+  "kind": "enum",
+  "type": "AidStart",
+  "doc": "the day from which the aid runs",
+  "values": [
+   {
+    "ctor": "birth",
+    "label": "od dana rođenja djeteta"
+   },
+   {
+    "ctor": "month",
+    "label": "od prvog dana u mjesecu u kojem je zahtjev podnesen"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every request of an unemployed mother for the cash aid",
+  "evidence": {
+   "article": "čl. 116 st. 5",
+   "quote": "stranka podnosi zahtjev u roku od 60 dana od dana porođaja"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 116 st. 4",
+   "norm": "canton-zenicko-dobojski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom#cl-116-4.2",
+   "given": [
+    [
+     "inTime",
+     true,
+     "podnesen u roku koji je propisan u stavu (5) ovog člana"
+    ]
+   ],
+   "when": [],
+   "out": "birth",
+   "evidence": "ženi-majci koja nije u radnom odnosu pravo na novčanu pomoć pripada od dana rođenja djeteta ukoliko je zahtjev podnesen u roku koji je propisan u stavu (5) ovog člana"
+  },
+  {
+   "cite": "čl. 116 st. 6",
+   "norm": "canton-zenicko-dobojski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom#cl-116-6",
+   "given": [
+    [
+     "inTime",
+     false,
+     "po isteku ovog roka"
+    ]
+   ],
+   "when": [],
+   "out": "month",
+   "evidence": "Ukoliko stranka podnese zahtjev po isteku ovog roka, pravo joj teče od prvog dana u mjesecu u kojem je zahtjev podnesen."
+  }
+ ],
+ "readings": [
+  "The limit is a yes/no feature, not a threshold: the 60 days are written in st. 5, to which st. 4 refers by number and st. 6 only by 'ovog roka'. In time means up to and with the 60th day, late means after it.",
+  "The two starting days are read as outcomes that exclude each other, also where the birth fell on the first day of the month of the request."
+ ],
+ "outside": [
+  {
+   "article": "čl. 116 st. 7",
+   "quote": "najkasnije do mjesec dana od dana isteka roka za podnošenje zahtjeva",
+   "status": "unsupported",
+   "why": "an exception for mothers who were prevented, with a month as its unit and a choice of the body ('može joj se priznati')"
+  }
+ ],
+ "known": [],
+ "features": [
+  {
+   "field": "inTime",
+   "kind": "bool",
+   "name": "zahtjev podnesen u roku od 60 dana od dana porođaja",
+   "evidence": {
+    "article": "čl. 116 st. 5",
+    "quote": "stranka podnosi zahtjev u roku od 60 dana od dana porođaja"
+   }
+  }
+ ],
+ "variants": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4332",
+  "title": "Employed mother who moved to Zeničko-dobojski kanton less than six months before the request and works for an employer seated elsewhere: no pay compensation on maternity leave (Zakon o socijalnoj zaštiti čl. 99 st. 2) vs a worker on that leave has a right to it (FBiH Zakon o radu čl. 68 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+      "article": "čl. 99 st. 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7785",
+      "quote": "Naknadu plaće iz stava (1) ovog člana ostvaruje žena-majka koja ima prebivalište na području Kantona u periodu od 6 mjeseci prije podnošenja zahtjeva ili žena-majka čiji poslodavac ima sjedište na području Kantona pod uslovom da ovo pravo nije regulisano prema mjestu prebivališta porodilje i da isto pravo ne koristi po nekom drugom propisu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 68 st. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Za vrijeme korištenja porođajnog odsustva, radnik ima pravo na naknadu plaće, u skladu sa posebnim zakonom."
+    }
+  ],
+  "explanation": "Who: a mother employed by a company seated in another canton of the Federation that pays by residence, who moved her residence to Zenica three months before the birth and applies within 60 days of it (čl. 116 st. 5). She has neither six months of residence in the canton nor an employer seated there, so čl. 99 st. 2 gives her nothing, and her former canton no longer counts her as a resident. Labour law čl. 68 st. 1 gives every worker on the leave pay compensation. Main doubt: 'u skladu sa posebnim zakonom' leaves the conditions to the special law, here the cantonal one (52/22 čl. 46), and a time of residence may be such a condition; against it, for her it leaves the right empty (the same question as in BIH-3996). Second doubt: another canton may pay by the seat of the employer; the witness is one where it does not. Third: once the six months have passed she may apply late and be paid from the first day of that month (čl. 116 st. 6), which shortens the loss but does not end it. Compare the unemployed mother of čl. 106 st. 2, whose federal right has conditions of its own. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a pair of two legal orders. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+  "found_in": "MH-3284",
+  "found_at": "2027-01-02"
+}

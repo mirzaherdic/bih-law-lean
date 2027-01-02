@@ -1,0 +1,104 @@
+{
+ "act_dir": "canton-zenicko-dobojski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+ "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+ "jurisdiction": "canton-zenicko-dobojski",
+ "canton_name": "Zeničko-dobojski",
+ "rank": "law",
+ "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+ "version": "the official consolidated text 4/25, as read in corpus/",
+ "id": "zdk-szz-50-52",
+ "module": "ZdkSzz5052",
+ "title": "Zenica-Doboj Zakon o socijalnoj zaštiti čl. 50 st. 3 and 52 st. 2: the share of their income an adult resident of an institution pays, by whether the household's income exceeds the minimum pension",
+ "situation": {
+  "name": "Resident",
+  "doc": "A person placed in a social care institution who pays for the placement, by whether they are an adult and whether the total income of their household exceeds the minimum pension in the Federation."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "adult",
+   "kind": "bool",
+   "name": "odraslo lice",
+   "evidence": {
+    "article": "čl. 52 st. 2",
+    "quote": "Odraslo lice smješteno u Ustanovu"
+   }
+  },
+  {
+   "field": "low",
+   "kind": "bool",
+   "name": "ukupan prihod domaćinstva ne prelazi iznos minimalne penzije",
+   "evidence": {
+    "article": "čl. 50 st. 3",
+    "quote": "čiji ukupan prihod domaćinstva ne prelazi iznos minimalne penzije u Federaciji BiH"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "IncomeShare",
+  "doc": "the share of the resident's income paid for the placement",
+  "values": [
+   {
+    "ctor": "half",
+    "label": "50% pripadajućeg dijela prihoda"
+   },
+   {
+    "ctor": "all",
+    "label": "svim svojim prihodima"
+   }
+  ]
+ },
+ "domain": null,
+ "rules": [
+  {
+   "cite": "čl. 50 st. 3",
+   "norm": "canton-zenicko-dobojski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom#cl-50-3.2",
+   "given": [
+    [
+     "low",
+     true,
+     "ne prelazi iznos minimalne penzije u Federaciji BiH"
+    ]
+   ],
+   "when": [],
+   "out": "half",
+   "evidence": "a lice čiji ukupan prihod domaćinstva ne prelazi iznos minimalne penzije u Federaciji BiH plaća troškove smještaja u visini 50% pripadajućeg dijela prihoda lica koje se smješta u Ustanovu"
+  },
+  {
+   "cite": "čl. 52 st. 2",
+   "norm": "canton-zenicko-dobojski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom#cl-52-2",
+   "given": [
+    [
+     "adult",
+     true,
+     "Odraslo lice smješteno u Ustanovu"
+    ]
+   ],
+   "when": [],
+   "out": "all",
+   "evidence": "Odraslo lice smješteno u Ustanovu, dužno je plaćati cijenu smještaja svim svojim prihodima i novčanim sredstvima."
+  }
+ ],
+ "readings": [
+  "'Svim svojim prihodima' is less the amount for personal needs (čl. 52 st. 4, 20 % of a pension by čl. 55 st. 2), which is not half; the grid takes the share as printed.",
+  "Čl. 50 st. 3 is special by income and covers children too ('lice koje se smješta', st. 1); čl. 52 st. 2 is special by age and covers every income. The conditions cross."
+ ],
+ "outside": [
+  {
+   "article": "čl. 50 st. 2",
+   "quote": "prelaze 15% od prosječne plaće Kantona",
+   "status": "unsupported",
+   "why": "a share of the average pay, a computed value"
+  },
+  {
+   "article": "čl. 50 st. 3",
+   "quote": "u visini od 100% pripadajućeg dijela prihoda",
+   "status": "unsupported",
+   "why": "the share of the persons above the limit: for an adult the same as čl. 52 st. 2 before the sum for personal needs, so no second outcome"
+  }
+ ],
+ "variants": [],
+ "known": [],
+ "no_domain_why": "the persons above the limit and the children are ruled by the first part of čl. 50 st. 3, a share equal to čl. 52 st. 2, which the schedule leaves out"
+}

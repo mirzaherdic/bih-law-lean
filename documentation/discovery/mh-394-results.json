@@ -58683,6 +58683,174 @@
       "known": []
     },
     {
+      "id": "zdk-szz-116",
+      "title": "Zenica-Doboj Zakon o socijalnoj zaštiti čl. 116 st. 4–6: the day from which the cash aid of an unemployed mother runs, by whether the request came within the 60 days of st. 5",
+      "module": "BihLaw.Discovery.ZdkSzz116",
+      "rules": 2,
+      "features": [
+        {
+          "field": "inTime",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 116 st. 5"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 116 st. 7",
+          "status": "unsupported",
+          "why": "an exception for mothers who were prevented, with a month as its unit and a choice of the body ('može joj se priznati')"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "zdk-szz-32",
+      "title": "Zenica-Doboj Zakon o socijalnoj zaštiti čl. 32: the care allowance, by whether aids let the old person move unaided",
+      "module": "BihLaw.Discovery.ZdkSzz32",
+      "rules": 2,
+      "features": [
+        {
+          "field": "aids",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 32 tač. a"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "zdk-szz-50-52",
+      "title": "Zenica-Doboj Zakon o socijalnoj zaštiti čl. 50 st. 3 and 52 st. 2: the share of their income an adult resident of an institution pays, by whether the household's income exceeds the minimum pension",
+      "module": "BihLaw.Discovery.ZdkSzz5052",
+      "rules": 2,
+      "features": [
+        {
+          "field": "adult",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 52 st. 2"
+        },
+        {
+          "field": "low",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 50 st. 3"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 50 st. 2",
+          "status": "unsupported",
+          "why": "a share of the average pay, a computed value"
+        },
+        {
+          "article": "čl. 50 st. 3",
+          "status": "unsupported",
+          "why": "the share of the persons above the limit: for an adult the same as čl. 52 st. 2 before the sum for personal needs, so no second outcome"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 50 st. 3",
+                "čl. 52 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "adult": true,
+                  "low": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "adult": false,
+                  "low": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "adult": true,
+                  "low": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4337",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zdk-zpnps-19",
       "title": "ZDK Zakon o plaćama i naknadama policijskih službenika čl. 19: severance of a police officer dismissed as surplus, by pensionable service and by pensionable service as a police officer",
       "module": "BihLaw.Discovery.ZdkZpnps19",

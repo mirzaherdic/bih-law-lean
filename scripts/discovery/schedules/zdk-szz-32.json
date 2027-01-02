@@ -1,0 +1,87 @@
+{
+ "act_dir": "canton-zenicko-dobojski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+ "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+ "jurisdiction": "canton-zenicko-dobojski",
+ "canton_name": "Zeničko-dobojski",
+ "rank": "law",
+ "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+ "version": "the official consolidated text 4/25, as read in corpus/",
+ "id": "zdk-szz-32",
+ "module": "ZdkSzz32",
+ "title": "Zenica-Doboj Zakon o socijalnoj zaštiti čl. 32: the care allowance, by whether aids let the old person move unaided",
+ "situation": {
+  "name": "CarePerson",
+  "doc": "An old and infirm person with the right to the care allowance (čl. 30, 31), by whether orthopaedic or prosthetic aids let them make the movements needed to meet basic needs alone."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "aids",
+   "kind": "bool",
+   "name": "uz pomagala može da vrši pokrete tijela",
+   "evidence": {
+    "article": "čl. 32 tač. a",
+    "quote": "može uz upotrebu ortopedskih ili protetičkih pomagala da vrši pokrete tijela"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "CareShare",
+  "doc": "the allowance as a share of the average pay of the canton",
+  "values": [
+   {
+    "ctor": "p5",
+    "label": "5% od prosječne plaće Kantona"
+   },
+   {
+    "ctor": "p10",
+    "label": "10% od prosječne plaće Kantona"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every old and infirm person with the right to the allowance",
+  "evidence": {
+   "article": "čl. 32",
+   "quote": "Visina novčane naknade utvrđuje se u iznosima kako slijedi"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 32 tač. a",
+   "norm": "canton-zenicko-dobojski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom#cl-32-ta",
+   "given": [
+    [
+     "aids",
+     true,
+     "može uz upotrebu ortopedskih ili protetičkih pomagala da vrši pokrete tijela"
+    ]
+   ],
+   "when": [],
+   "out": "p5",
+   "evidence": "5% od prosječne plaće Kantona za staro i nemoćno lice koje može uz upotrebu ortopedskih ili protetičkih pomagala da vrši pokrete tijela neophodne za samostalno zadovoljavanje osnovnih životnih potreba"
+  },
+  {
+   "cite": "čl. 32 tač. b",
+   "norm": "canton-zenicko-dobojski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom#cl-32-tb",
+   "given": [
+    [
+     "aids",
+     false,
+     "ne može da vrši pokrete tijela"
+    ]
+   ],
+   "when": [],
+   "out": "p10",
+   "evidence": "10% od prosječne plaće Kantona za staro i nemoćno lice koje ni uz korištenje ortopedskih ili protetičkih pomagala ne može da vrši pokrete tijela neophodne za samostalno zadovoljavanje osnovnih životnih potreba"
+  }
+ ],
+ "readings": [
+  "A person who could make the movements without any aid has no need of care by another person (čl. 30 st. 1) and is outside the situation type."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

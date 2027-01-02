@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4330",
+  "title": "Unemployed foster carer in Zeničko-dobojski kanton who uses the cash aid for a newborn: no maintenance payment for the foster child in that time (Zakon o socijalnoj zaštiti čl. 106 st. 5) vs the payment runs from the first to the last day of the placement, at least 30 % of the average pay (FBiH Zakon o hraniteljstvu čl. 34 st. 3, 5)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+      "article": "čl. 106 st. 5",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7785",
+      "quote": "Korištenje prava hranitelja na novčanu pomoć iz stava (1) ovog člana isključuje pravo na naknadu za izdržavanje hranjenika za period korištenja prava na novčanu pomoć."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+      "article": "čl. 106 st. 4",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7785",
+      "quote": "Izuzetno od stava (1) ovog člana, pod okolnostima propisanim članom 101. Kantonalnog zakona, pravo na novčanu pomoć može ostvariti i otac djeteta ukoliko nije u radnom odnosu, kao i nezaposleni hranitelj."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 34 st. 3",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "Iznos mjesečne naknade za izdržavanje hranjenika za tradicionalno hraniteljstvo iznosi najmanje 30% a za specijalizovano najmanje 50% od osnovice iz stava (2) ovog člana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 34 st. 5",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "Naknada za izdržavanje hranjenika obračunava se prvim danom smještaja i prestaje sa posljednjim danom smještaja hranjenika, a pri izračunu se smatra da mjesec ima 30 dana."
+    }
+  ],
+  "explanation": "Who: the body that pays for a newborn placed with an unemployed foster carer after the mother abandoned the child; the carer has the cash aid of čl. 106 st. 4. The cantonal law excludes the maintenance payment for the whole time of the aid. The foster law has the payment counted from the first day of the placement and ended only with the last, and sets a minimum; it knows no suspension because of another benefit. Doubts: (1) the cantonal law itself gives the carer this payment 'u skladu sa Zakonom o hraniteljstvu' (čl. 47 st. 2), so čl. 106 st. 5 is an exception inside the canton, which does not bind the federal law; (2) the carer may choose not to ask for the aid, so the exclusion follows from a choice; but the payment is for the child's costs (čl. 34 st. 1), not for the carer; (3) the aid of 1.000 KM may be more than 30 % or 50 % of the federal average pay, and then the child is not worse off, though another sum under another title is paid; (4) foster law čl. 35 st. 2 has the canton pay only where the decision on the placement says so; the witness is such a case. Federal 52/22 čl. 21 e) ends the mother's aid when the child goes to a foster family paid from a budget; it says nothing of the carer. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a pair of two legal orders. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+  "found_in": "MH-3284",
+  "found_at": "2027-01-02"
+}

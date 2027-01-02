@@ -444,6 +444,9 @@ import BihLaw.Discovery.ZdkMo12
 import BihLaw.Discovery.ZdkMo15Rok
 import BihLaw.Discovery.ZdkOs53
 import BihLaw.Discovery.ZdkSs97
+import BihLaw.Discovery.ZdkSzz116
+import BihLaw.Discovery.ZdkSzz32
+import BihLaw.Discovery.ZdkSzz5052
 import BihLaw.Discovery.ZdkZpnps19
 import BihLaw.Discovery.ZdkZps101
 import BihLaw.Discovery.ZdkZpug114

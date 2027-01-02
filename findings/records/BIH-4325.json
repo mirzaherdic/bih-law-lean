@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4325",
+  "title": "Permanent allowance in Zeničko-dobojski kanton for a household with some income: a fixed 17 % of the average pay, whatever the income (Zakon o socijalnoj zaštiti čl. 27 st. 1) vs the difference between the household's income and the lowest sufficient income (FBiH Zakon o osnovama socijalne zaštite čl. 25)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+      "article": "čl. 27 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7785",
+      "quote": "Visina stalne novčane pomoći iz člana 20. ovog Zakona, utvrđuje se za jednočlano i dvočlano domaćinstvo u iznosu od 17% od prosječne plaće Kantona, koji se za svakog sljedećeg člana domaćinstva uvećava za 10% od ovog iznosa."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+      "article": "čl. 25 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7785",
+      "quote": "Smatra se da lice nema dovoljno prihoda za izdržavanje ako ukupan prihod po članu domaćinstva mjesečno ne prelazi 10% od prosječne plaće Kantona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 25",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Stalna novčana pomoć utvrđuje se u mjesečnom iznosu u visini razlike svih prihoda članova domaćinstva i iznosa najnižeg primanja domaćinstva koji se smatra dovoljnim za izdržavanje, u smislu člana 27. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 27 st. 1",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Propisom kantona utvrđuju se iznosi stalne novčane pomoći i novčane naknade za pomoć i njegu, kao i prihodi koji se uzimaju u obzir, prilikom utvrđivanja te pomoći i naknade."
+    }
+  ],
+  "explanation": "Who: the municipal body that fixes the amount for a household of one that meets every condition. Two such persons, one without income, the other with an income of 8 % of the average pay of the canton, both under the limit of čl. 25 st. 1. The cantonal law gives both the same 17 %. The federal law has the amount found as the difference between the income and the lowest sufficient income, so the second must get less than the first by exactly that income. Whatever the lowest sufficient income is, one amount cannot be the difference for both; no figure for it is needed. Main doubt: federal čl. 27 st. 1 has the canton set the 'iznosi stalne novčane pomoći'; read widely this covers a fixed amount, and čl. 25 itself refers to čl. 27. Against it: čl. 25 then orders nothing, since it says how the amount is found and čl. 27 leaves the figures and the income that counts. Second doubt: 'iznos najnižeg primanja domaćinstva' has no figure in the cantonal law under that name; čl. 25 st. 1 gives the nearest (10 % per member). The cantonal rule gives the poor household more, so the clash is of two amounts ordered, not of a right denied. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a pair of two legal orders. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+  "found_in": "MH-3284",
+  "found_at": "2027-01-02"
+}

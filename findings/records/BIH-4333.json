@@ -1,0 +1,61 @@
+{
+  "id": "BIH-4333",
+  "title": "Employed parent in Zeničko-dobojski kanton who works half time because a child between one and three needs increased care: federal law promises pay compensation under a special law (FBiH Zakon o radu čl. 64, čl. 68 st. 3), and the cantonal law has a rule only for twins, a third child and children with severe difficulties (Zakon o socijalnoj zaštiti čl. 102, 104)",
+  "kind": "gap",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 68 st. 3",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Za vrijeme rada sa polovinom punog radnog vremena iz čl. 63. i 64. ovog zakona, radnik ima za polovinu punog radnog vremena za koje ne radi, pravo na naknadu plaće, u skladu sa posebnim zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 64",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Nakon isteka godine dana života djeteta, jedan od roditelja ima pravo da radi polovinu punog radnog vremena do tri godine života djeteta, ako je djetetu, prema nalazu nadležne zdravstvene ustanove, potrebna pojačana briga i njega."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+      "article": "čl. 102 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7785",
+      "quote": "Nakon isteka porodiljskog odsustva žena-majka koja rodi blizance, treće i svako slijedeće dijete, a koristi pravo da radi polovinu punog radnog vremena u skladu sa propisima o radu, ima pravo na naknadu plaće za polovinu do punog radnog vremena koju joj isplaćuje poslodavac u iznosu od 50 % plaće koju bi ostvarila da radi puno radno vrijeme."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+      "article": "čl. 104 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7785",
+      "quote": "Jedan od roditelja djeteta sa težim smetnjama u razvoju (teže hendikepiranog djeteta) u slučaju da se radi o samohranom roditelju ili da su oba roditelja zaposlena, a dijete nije smješteno u ustanovu socijalno - zdravstvenog zbrinjavanja, ima pravo na naknadu plaće za polovinu punog radnog vremena, kada ne radi, u iznosu od 50% od plaće koju bi ostvario za rad sa punim radnim vremenom."
+    }
+  ],
+  "explanation": "Who: a mother of one child of 18 months who by the finding of the health institution needs increased care, but has no severe developmental difficulties; she works half time under labour law čl. 64. Čl. 68 st. 3 says she has pay compensation for the other half under a special law. The cantonal law is that law for the leave and for two kinds of half-time work and says nothing of this one: neither who pays nor how much. The same holds for a mother of a first or second child who returned after a shorter leave and works half time until the child is one (labour law čl. 63 st. 1). Doubts: (1) the canton may have had the duty to regulate and not done it, a failure to implement rather than a hole in the norms; (2) the worker might claim the same 50 % by analogy with čl. 102 or 104; the amount is then found by a court, not by a norm. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+  "found_in": "MH-3284",
+  "found_at": "2027-01-02",
+  "defect": {
+    "domain": "pay compensation for the half of the working time not worked under čl. 63 and 64 of the labour law ('radnik ima za polovinu punog radnog vremena za koje ne radi, pravo na naknadu plaće, u skladu sa posebnim zakonom')",
+    "domain_norm": 1,
+    "situation": "A worker, parent of one child of 18 months that needs increased care by the finding of the health institution but has no severe developmental difficulties, works half time under čl. 64 and asks for the compensation of čl. 68 st. 3.",
+    "searched": [
+      "Zenica-Doboj law čl. 97, 99 to 105, 116, 145, 147",
+      "FBiH Zakon o radu čl. 62 to 70",
+      "FBiH law on support to families with children 52/22 čl. 10, 46",
+      "FBiH Zakon o osnovama socijalne zaštite čl. 19 (čl. 87 to 96 no longer apply, 52/22 čl. 49)"
+    ],
+    "not_discretion": "The labour law says that the worker has the right and that a special law gives its content; nobody is given a choice whether to pay or how much, and čl. 145 st. 1 of the cantonal law sends open questions to the federal social protection law, whose provisions on this right no longer apply."
+  }
+}

@@ -46059,6 +46059,66 @@
       }
     },
     {
+      "schedule": "zdk-szz-50-52",
+      "pair": [
+        "čl. 50 st. 3",
+        "čl. 52 st. 2"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "adult": true,
+          "low": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkSzz5052",
+        "theorem": "BihLaw.Discovery.ZdkSzz5052.genuine_c50_3_c52_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4337",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Zenica-Doboj Zakon o socijalnoj zaštiti čl. 50 st. 3 and 52 st. 2: čl. 50 st. 3 and čl. 52 st. 2 both apply at  (adult = true, low = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+            "article": "čl. 50 st. 3",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7785",
+            "quote": "a lice čiji ukupan prihod domaćinstva ne prelazi iznos minimalne penzije u Federaciji BiH plaća troškove smještaja u visini 50% pripadajućeg dijela prihoda lica koje se smješta u Ustanovu"
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+            "article": "čl. 52 st. 2",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7785",
+            "quote": "Odraslo lice smješteno u Ustanovu, dužno je plaćati cijenu smještaja svim svojim prihodima i novčanim sredstvima."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-szz-50-52: at  (adult = true, low = true) both čl. 50 st. 3 and čl. 52 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Svim svojim prihodima' is less the amount for personal needs (čl. 52 st. 4, 20 % of a pension by čl. 55 st. 2), which is not half; the grid takes the share as printed. Čl. 50 st. 3 is special by income and covers children too ('lice koje se smješta', st. 1); čl. 52 st. 2 is special by age and covers every income. The conditions cross. Not modelled: čl. 50 st. 2 (a share of the average pay, a computed value); čl. 50 st. 3 (the share of the persons above the limit: for an adult the same as čl. 52 st. 2 before the sum for personal needs, so no second outcome).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "zdk-zps-101",
       "pair": [
         "čl. 101 st. 2 tač. a",

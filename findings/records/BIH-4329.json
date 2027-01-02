@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4329",
+  "title": "Unemployed mother who moved to Zeničko-dobojski kanton less than six months before the request: no cash aid (Zakon o socijalnoj zaštiti čl. 106 st. 2) vs a right of every mother without employment who has residence in the Federation, with no minimum time (FBiH law on support to families with children čl. 9 st. 1, čl. 17 st. 1, čl. 18)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+      "article": "čl. 106 st. 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7785",
+      "quote": "Novčanu pomoć iz stava (1) ovog člana ostvaruje žena-majka koja ima prebivalište na području Kantona u periodu od 6 mjeseci prije podnošenja zahtjeva, ukoliko je prijavljena na evidenciji nadležne službe za zapošljavanje ili se nalazi na redovnom školovanju, odnosno ukoliko se na evidenciji Porezne uprave ne vodi kao zaposleno lice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 9 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Prava iz ovog zakona pod uslovima utvrđenim ovim zakonom ostvaruje lice koje je državljanin Bosne i Hercegovine i koje ima prebivalište na teritoriji Federacije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 17 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Pravo na novčanu pomoć nezaposlenoj porodilji, u smislu ovoga zakona, ostvaruje porodilja koja nije u radnom odnosu, a radi porođaja i njege svakog rođenog djeteta pod uslovima propisanim ovim zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 18",
+      "url": "https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Korisnik prava na novčanu pomoć nezaposlenoj porodilji iz člana 17. ovoga zakona može ostvariti pravo na novčanu pomoć ukoliko je prijavljen na evidenciji nadležne službe za zapošljavanje ili se nalazi na redovnom školovanju, odnosno ukoliko se na evidenciji Porezne uprave ne vodi kao zaposleno lice."
+    }
+  ],
+  "explanation": "Who: an unemployed mother, citizen of BiH, registered at the employment service, who moved her residence from Tuzla to Zenica three months before the birth and applied within 60 days of it, less than six months after moving. The federal law gives the aid under its own conditions: citizenship and residence in the Federation (čl. 9), no employment (čl. 17) and registration, schooling or no record as employed (čl. 18). The canton repeats čl. 18 word for word and adds six months of residence in the canton. Her first-instance body is the one of her residence, in Zenica (čl. 22 st. 2), so no other canton pays. Main doubt: the cantonal aid of 1.000 KM may be a right of its own, beside the federal one of 55 % of the lowest pay (čl. 19); then she would keep the federal amount. Against it: the canton names the same right, pays one aid and falls back on the federal amount when funds run short (čl. 106 st. 6), and no provision of the cantonal law pays the federal amount to those it excludes. Second doubt: čl. 22 st. 2 has the body decide 'u skladu s ovim zakonom i kantonalnim propisima', which could carry cantonal conditions; but it speaks of the body and procedure, and čl. 9 and 17 say 'pod uslovima propisanim ovim zakonom'. Compare BIH-2125 and 2592 (a year of residence in Kanton Sarajevo). Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a pair of two legal orders. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+  "found_in": "MH-3284",
+  "found_at": "2027-01-02"
+}

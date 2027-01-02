@@ -1,0 +1,227 @@
+{
+ "issue": "MH-3284",
+ "kind": "sweep",
+ "title": "Find candidates: Zenica-Doboj social protection law (4/25) and veterans' supplementary-rights law (15/24), within themselves, against each other and against the FBiH laws they carry out",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+   "fingerprint": "c844241e15cda06d92fbd0af2989e8529b4477ed77eaa5ec17f9bc2290caa0fe",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica",
+   "fingerprint": "00ed6d558f20b058b9be6931d631ee4774ba9d2238feba5e30e2d54d5025c8bd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "both acts whole: social protection law čl. 1–148 (156 articles), veterans' law čl. 1–65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3284-zdk-social-protection-veterans.md"
+    ],
+    "note": "Each article read against the others of both acts and against 36/99, 60/23, 52/22, 54/19, 33/04, the foster law, the labour law čl. 62–71, ZUP, the law on administrative disputes, the misdemeanour law, KZ čl. 117–121 and the state law on discrimination. Pairs dropped are in the leads file with reasons. Laws of other cantons: not read whole, only their findings and a word search for twins; differences between cantons are divergences.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4325",
+     "BIH-4326",
+     "BIH-4327",
+     "BIH-4328",
+     "BIH-4329",
+     "BIH-4330",
+     "BIH-4331",
+     "BIH-4332",
+     "BIH-4334",
+     "BIH-4335",
+     "BIH-4336",
+     "BIH-4338",
+     "BIH-4340"
+    ],
+    "related": [
+     "BIH-2126",
+     "BIH-2127",
+     "BIH-2132",
+     "BIH-3996",
+     "BIH-2707",
+     "BIH-1804",
+     "BIH-0381"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "social protection law čl. 50 st. 3, 52 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3284-zdk-social-protection-veterans.md",
+     "scripts/discovery/schedules/zdk-szz-50-52.json",
+     "BihLaw/Discovery/ZdkSzz5052.lean"
+    ],
+    "note": "An adult in a household at or below the minimum pension: one genuine collision of the shares paid.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zdk-szz-50-52"
+    ],
+    "findings": [
+     "BIH-4337"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "social protection law čl. 116 st. 4–6"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zdk-szz-116.json",
+     "BihLaw/Discovery/ZdkSzz116.lean"
+    ],
+    "note": "Start of the cash aid by whether the request came within 60 days: no overlap, no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zdk-szz-116"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "social protection law čl. 32"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zdk-szz-32.json",
+     "BihLaw/Discovery/ZdkSzz32.lean"
+    ],
+    "note": "The two amounts of the care allowance by whether aids are enough: no overlap, no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zdk-szz-32"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "social protection law čl. 6, 11, 18, 22, 69, 87, 97–98d, 101–104, 106",
+     "veterans' law čl. 4, 5, 8, 31, 48"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3284-zdk-social-protection-veterans.md"
+    ],
+    "note": "Lists of groups that have a right or are excluded. Rights never clash with each other on the grid, and the clashes found are with acts of another legal order, while a schedule takes one act. Not searched by the tool; read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "social protection law čl. 5, 22, 25–27, 30, 31, 35, 36, 39, 40, 48, 50 st. 2, 98b, 98e, 99, 100, 102, 104, 106, 119, 138–140",
+     "veterans' law čl. 5, 30, 38, 39, 49, 51, 54, 56"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3284-zdk-social-protection-veterans.md"
+    ],
+    "note": "Shares of the average pay are computed values; ages, periods and fines stand one rule each, or against a limit in another act, which a schedule of one act does not take. Not searched by the tool; read by hand (BIH-4325, 4329, 4335, 4337, 4340)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "both acts whole: social protection law čl. 1–148 (156 articles), veterans' law čl. 1–65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3284-zdk-social-protection-veterans.md"
+    ],
+    "note": "Every condition and in-text reference read. The stale references of social protection law čl. 55, 116 st. 7, 125 st. 2, 127 st. 1 g) leave a case or order nothing of their own; they are in meta.json, not findings.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4339"
+    ],
+    "related": [
+     "BIH-2509"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "both acts whole: social protection law čl. 1–148 (156 articles), veterans' law čl. 1–65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3284-zdk-social-protection-veterans.md"
+    ],
+    "note": "Every duty read with its time limit and what it needs. Requests after the 60 days of social protection law čl. 116 st. 5 are still paid from the month of the request (st. 6).",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "both acts whole: social protection law čl. 1–148 (156 articles), veterans' law čl. 1–65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3284-zdk-social-protection-veterans.md"
+    ],
+    "note": "Social protection law: no definition the tool lists, 16 short names, no circle; čl. 4, 5, 18, 22, 24, 30 st. 2, 33 read by hand. Veterans' law: one definition, by reference to the federal law, 3 short names.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "both acts whole: social protection law čl. 1–148 (156 articles), veterans' law čl. 1–65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3284-zdk-social-protection-veterans.md"
+    ],
+    "note": "Read against the domain of each act and the duties the federal laws lay on the canton. Social protection law čl. 7 and 145 and veterans' law čl. 59 send open questions to ZUP and to the federal law.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4333",
+     "BIH-4341"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "both acts whole: social protection law čl. 1–148 (156 articles), veterans' law čl. 1–65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3284-zdk-social-protection-veterans.md"
+    ],
+    "note": "Social protection law čl. 147 and 148 govern the pending cases of two different amending laws (16/22, 8/24). Veterans' law čl. 61 and 62: in force 16. 8. 2024, applied from 1. 1. 2025, with the old bylaws until the new ones. Federal texts read as applied on 1. 1. 2027 (59/26 for the demobilised veterans).",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "evidence": [
+     "documentation/leads/mh-3284-zdk-social-protection-veterans.md"
+    ],
+    "note": "No duties on parts of one whole that could be unmeetable together: the shares of čl. 127 st. 1 a) and 128 st. 1 a) (60 % and 40 %) and of čl. 54 (two thirds and one third) each add up to the whole."
+   }
+  ]
+ }
+}

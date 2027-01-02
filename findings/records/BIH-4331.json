@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4331",
+  "title": "Employed father in Zeničko-dobojski kanton who takes the maternity leave after 42 days by agreement with the mother: no pay compensation (Zakon o socijalnoj zaštiti čl. 101) vs a worker on that leave has a right to it (FBiH Zakon o radu čl. 62 st. 4, čl. 68 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+      "article": "čl. 101",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7785",
+      "quote": "Naknadu umjesto plaće iz člana 99. ovog Zakona može ostvariti i radnik - otac djeteta, odnosno njegov usvojitelj ukoliko porodiljsko odsustvo koristi zbog smrti majke djeteta ili zbog toga što je majka napustila dijete ili je iz opravdanih razloga spriječena koristiti porodiljsko odsustvo."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 62 st. 4",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Nakon 42 dana poslije porođaja pravo na porođajno odsustvo može koristiti i radnik- otac djeteta, ako se roditelji tako sporazumiju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 68 st. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Za vrijeme korištenja porođajnog odsustva, radnik ima pravo na naknadu plaće, u skladu sa posebnim zakonom."
+    }
+  ],
+  "explanation": "Who: two employed parents resident in Zenica who agree that the father takes the leave from the 43rd day; the mother goes back to work in good health. Labour law čl. 62 st. 4 gives him the leave and čl. 68 st. 1 gives every 'radnik' on it pay compensation. The cantonal law, the special law in this matter (52/22 čl. 46), names the father only in three cases, death, abandonment and the mother prevented, which are those of labour law čl. 62 st. 5, and leaves out the agreement of st. 4. Main doubt: 'u skladu sa posebnim zakonom' leaves the conditions to the special law, and the three cases may be such a condition; against it, a condition that gives nothing to every father under st. 4 empties the right of čl. 68 st. 1 for him (the same question as in BIH-3996). Second doubt: the mother's agreement might be a 'opravdan razlog' why she is prevented; but one who chooses to work is not prevented. Čl. 99 st. 1 pays 'za vrijeme korištenja porodiljskog odsustva, u skladu sa propisom o radu', but speaks of the mother; čl. 101 would be needless if it covered him. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a pair of two legal orders. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+  "found_in": "MH-3284",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4336",
+  "title": "Person who served a sentence for an offence against the constitutional order of the Federation, more than ten years ago, in Zeničko-dobojski kanton: no right to social protection without a limit of time (Zakon o socijalnoj zaštiti čl. 6 st. 1) vs bars from a conviction last at most ten years after the punishment and never follow a fine or suspended sentence (FBiH Krivični zakon čl. 119 st. 2, čl. 121 st. 1, čl. 117 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+      "article": "čl. 6 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7785",
+      "quote": "Pravo utvrđeno ovim Zakonom ne mogu ostvarivati lica koja su osuđena pravosnažnom sudskom presudom za krivična djela protiv ustavnog poretka Bosne i Hercegovine, ustavnog poretka Federacije Bosne i Hercegovine i krivična djela protiv čovječnosti i međunarodnog prava."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 121 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih",
+      "quote": "Poslije izdržane, oproštene ili zastarjele kazne zatvora ili kazne dugotrajnog zatvora, osuđene osobe uživaju sva prava utvrđena ustavom, zakonom i drugim propisima i mogu sticati sva prava, osim onih koja su im ograničena sigurnosnom mjerom ili nastupanjem pravne posljedice osude"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 119 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude koje se sastoje u zabrani sticanja određenih prava traju najduže deset godina od dana izdržane, oproštene ili zastarjele kazne, ako za pojedine pravne posljedice nije zakonom propisano kraće trajanje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+    }
+  ],
+  "explanation": "Same question as BIH-1792 to 1805 (certified; BIH-1804 for this canton) and BIH-4010, for a benefit instead of a post. Who: a person over 65, without income or relatives, who served six years of prison for an offence against the constitutional order of the Federation (the FBiH criminal code) eleven years ago. The conviction is not yet deleted (KZ čl. 125), so čl. 6 st. 1 refuses every right of the law, the permanent allowance and placement in a home included; under KZ čl. 119 st. 2 every ban from the conviction ended a year ago, and čl. 121 st. 1 lets the person acquire all rights. Second case: a suspended sentence, after which KZ čl. 117 st. 2 allows no consequence at all. Within ten years after prison the bar is one KZ allows and nothing collides. Doubts: (1) the bar may be read as a condition of a benefit and not as a legal consequence of a conviction; čl. 121 st. 1 still leaves only security measures and legal consequences as limits; (2) whether KZ speaks to cantonal laws (decided in BIH-1792); (3) convictions under the state code are outside KZ FBiH and are not claimed. The federal laws on social protection (36/99) and on support to families (52/22) have no such bar; the veterans' law (čl. 36) has one of its own, in the same legal order as KZ, which the canton's veterans' law repeats (čl. 48). Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a pair of two legal orders. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+  "found_in": "MH-3284",
+  "found_at": "2027-01-02"
+}

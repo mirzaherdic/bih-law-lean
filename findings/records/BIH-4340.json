@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4340",
+  "title": "Appeal against a first-instance decision on veterans' supplementary rights in Zeničko-dobojski kanton: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs eight days (Zakon o dopunskim pravima branilaca čl. 51 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 15/24",
+      "article": "čl. 51 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7755",
+      "quote": "Žalba na prvostepeno rješenje može se uložiti u posebnom roku od osam dana od dana prijema rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 227 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 15/24",
+      "article": "čl. 59",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7755",
+      "quote": "U postupku za ostvarivanje prava prema ovom Zakonu primjenjuju se odredbe Zakona o upravnom postupku, osim ako ovim Zakonom nije drugačije propisano."
+    }
+  ],
+  "explanation": "Who: the Ministry, second-instance body, with an appeal lodged on the tenth day after delivery of a decision that refuses a scholarship to a veteran's child. Under čl. 227 st. 1 it is in time and must be decided on the merits; under čl. 51 st. 1 it is late and must be rejected. It turns on whether 'ako zakonom nije drugačije određeno' admits a cantonal law: if it does, the pair is settled and nothing collides. The same open question as in BIH-0381, 0382, 0383, 0396 and 0606, so it stays a candidate without a theorem until that question is decided for all. The federal veterans' law also has 15 days (Zakon o pravima branilaca čl. 50), for the federal rights only. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+  "found_in": "MH-3284",
+  "found_at": "2027-01-02"
+}
