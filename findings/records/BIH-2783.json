@@ -1,6 +1,6 @@
 {
   "title": "Semi-automatic firearms for civilian use that resemble automatic weapons in Tuzlanski kanton: category A, prohibited (Zakon o oružju i municiji čl. 7 tač. a item 13, čl. 8 st. 1) vs category B, approval to be issued (čl. 7 tač. b item 9, čl. 10 st. 1)",
-  "kind": "duty_conflict",
+  "kind": "permission_conflict",
   "scope": "intra_act",
   "status": "candidate",
   "severity": "high",
@@ -42,8 +42,32 @@
       "quote": "Nadležna policijska uprava izdat će fizičkoj osobi odobrenje za nabavljanje i posjedovanje vatrenog oružja i bitnih dijelova kategorije B ukoliko ispunjava opće i posebne uvjete iz stavaka (2) i (3) ovog članka."
     }
   ],
-  "explanation": "Who: the police department and a person who asks for an approval for a semi-automatic rifle built to look like an automatic one, with a small magazine and a fixed stock (so none of category A items 8, 9 and 10). Item 13 of category A and item 9 of category B describe that rifle in the same words with the same exceptions. If all the conditions of čl. 10 are met the approval 'izdat će se'; čl. 8 st. 1 prohibits acquiring and holding the weapon. The label decides between an ordinary approval and an offence under KZ čl. 371. Specialis cannot order two identical descriptions, and both stand in one act. Doubts: (1) čl. 8 st. 1 ends 'osim ako ovim zakonom nije drugačije propisano', and čl. 10 might be that other provision; then item 13 of category A would have no effect at all; (2) the title of category B ('oružje za koje je potrebno odobrenje') could be read as an exception for the same reason. The USK law has the item in category B only (čl. 6 tač. b item 9), which suggests a slip in drafting.",
+  "explanation": "Who: a person who is given an approval for a semi-automatic rifle built to look like an automatic one, with a small magazine and a fixed stock (so none of category A items 8, 9 and 10), and the police who issue it. Item 13 of category A and item 9 of category B describe that rifle in the same words with the same exceptions. If all the conditions of čl. 10 are met the approval 'izdat će se' and the person may acquire and possess the rifle; čl. 8 st. 1 forbids exactly that. The label decides between an ordinary approval and an offence under KZ čl. 371. Formalized and proved once in MH-1987 (BihLaw.Findings.Bih2783.conflict, GenuineConflict), as a permission of the person against a ban on the same conduct (before: two duties). It rests on three determinations (open_terms). Priority: both stand in one act; the ban covers all of category A, the approval all of category B, so the conditions cross. Main objection: čl. 8 st. 1 ends 'osim ako ovim zakonom nije drugačije propisano', and čl. 10 may be that other provision; then the approval prevails and the pair is settled (settled_if_proviso_reaches_cl10). Read here as not reaching čl. 10, an inference: the act has provisions that allow weapons of category A under that name (čl. 8 st. 2, čl. 19 st. 3 'Iznimno … kategorije A', čl. 31 st. 7), while čl. 10 st. 1 speaks of category B alone; and item 12 of category B gives way to the whole of category A, while item 9 excepts only items 8, 9 and 10. That one of the two items is left without effect is true of either reading and decides nothing. Second objection: if the ban is compared through item 13 alone, the approval is the narrower rule, by the person's conditions (settled_if_item_13_alone). The USK law has the item in category B only (čl. 6 tač. b item 9), which suggests a slip in drafting. The same question in Županija Posavska (BIH-2881, whose ban čl. 8 st. 2 has no proviso) and Kanton 10 (BIH-2956). Text: 3/25 with 10/26, which changed only other items of čl. 7.",
   "found_in": "MH-1650",
   "found_at": "2026-12-25",
-  "id": "BIH-2783"
+  "id": "BIH-2783",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2783",
+    "theorem": "BihLaw.Findings.Bih2783.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "slično oružju s automatskim mehanizmom",
+      "article": "čl. 7 tač. a item 13, tač. b item 9",
+      "decided_by": "the police department that decides on the approval, under court review",
+      "why": "the law gives no test of likeness; the words are the same in both items"
+    },
+    {
+      "term": "opravdani razlog za nabavljanje i posjedovanje oružja",
+      "article": "čl. 10 st. 2 tač. c",
+      "decided_by": "the commission of čl. 10 st. 5",
+      "why": "čl. 11 st. 2 to 5 name the purposes; the commission assesses whether the request is justified"
+    },
+    {
+      "term": "da ne postoje okolnosti koje negativno utječu na javni red i mir",
+      "article": "čl. 10 st. 2 tač. f",
+      "decided_by": "the police, by a check on the spot (čl. 11 st. 8)",
+      "why": "the list of circumstances is open ('i slično')"
+    }
+  ]
 }

@@ -150908,7 +150908,7 @@
   },
   {
     "title": "Semi-automatic firearms for civilian use that resemble automatic weapons in Tuzlanski kanton: category A, prohibited (Zakon o oružju i municiji čl. 7 tač. a item 13, čl. 8 st. 1) vs category B, approval to be issued (čl. 7 tač. b item 9, čl. 10 st. 1)",
-    "kind": "duty_conflict",
+    "kind": "permission_conflict",
     "scope": "intra_act",
     "status": "candidate",
     "severity": "high",
@@ -150950,10 +150950,34 @@
         "quote": "Nadležna policijska uprava izdat će fizičkoj osobi odobrenje za nabavljanje i posjedovanje vatrenog oružja i bitnih dijelova kategorije B ukoliko ispunjava opće i posebne uvjete iz stavaka (2) i (3) ovog članka."
       }
     ],
-    "explanation": "Who: the police department and a person who asks for an approval for a semi-automatic rifle built to look like an automatic one, with a small magazine and a fixed stock (so none of category A items 8, 9 and 10). Item 13 of category A and item 9 of category B describe that rifle in the same words with the same exceptions. If all the conditions of čl. 10 are met the approval 'izdat će se'; čl. 8 st. 1 prohibits acquiring and holding the weapon. The label decides between an ordinary approval and an offence under KZ čl. 371. Specialis cannot order two identical descriptions, and both stand in one act. Doubts: (1) čl. 8 st. 1 ends 'osim ako ovim zakonom nije drugačije propisano', and čl. 10 might be that other provision; then item 13 of category A would have no effect at all; (2) the title of category B ('oružje za koje je potrebno odobrenje') could be read as an exception for the same reason. The USK law has the item in category B only (čl. 6 tač. b item 9), which suggests a slip in drafting.",
+    "explanation": "Who: a person who is given an approval for a semi-automatic rifle built to look like an automatic one, with a small magazine and a fixed stock (so none of category A items 8, 9 and 10), and the police who issue it. Item 13 of category A and item 9 of category B describe that rifle in the same words with the same exceptions. If all the conditions of čl. 10 are met the approval 'izdat će se' and the person may acquire and possess the rifle; čl. 8 st. 1 forbids exactly that. The label decides between an ordinary approval and an offence under KZ čl. 371. Formalized and proved once in MH-1987 (BihLaw.Findings.Bih2783.conflict, GenuineConflict), as a permission of the person against a ban on the same conduct (before: two duties). It rests on three determinations (open_terms). Priority: both stand in one act; the ban covers all of category A, the approval all of category B, so the conditions cross. Main objection: čl. 8 st. 1 ends 'osim ako ovim zakonom nije drugačije propisano', and čl. 10 may be that other provision; then the approval prevails and the pair is settled (settled_if_proviso_reaches_cl10). Read here as not reaching čl. 10, an inference: the act has provisions that allow weapons of category A under that name (čl. 8 st. 2, čl. 19 st. 3 'Iznimno … kategorije A', čl. 31 st. 7), while čl. 10 st. 1 speaks of category B alone; and item 12 of category B gives way to the whole of category A, while item 9 excepts only items 8, 9 and 10. That one of the two items is left without effect is true of either reading and decides nothing. Second objection: if the ban is compared through item 13 alone, the approval is the narrower rule, by the person's conditions (settled_if_item_13_alone). The USK law has the item in category B only (čl. 6 tač. b item 9), which suggests a slip in drafting. The same question in Županija Posavska (BIH-2881, whose ban čl. 8 st. 2 has no proviso) and Kanton 10 (BIH-2956). Text: 3/25 with 10/26, which changed only other items of čl. 7.",
     "found_in": "MH-1650",
     "found_at": "2026-12-25",
-    "id": "BIH-2783"
+    "id": "BIH-2783",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2783",
+      "theorem": "BihLaw.Findings.Bih2783.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "slično oružju s automatskim mehanizmom",
+        "article": "čl. 7 tač. a item 13, tač. b item 9",
+        "decided_by": "the police department that decides on the approval, under court review",
+        "why": "the law gives no test of likeness; the words are the same in both items"
+      },
+      {
+        "term": "opravdani razlog za nabavljanje i posjedovanje oružja",
+        "article": "čl. 10 st. 2 tač. c",
+        "decided_by": "the commission of čl. 10 st. 5",
+        "why": "čl. 11 st. 2 to 5 name the purposes; the commission assesses whether the request is justified"
+      },
+      {
+        "term": "da ne postoje okolnosti koje negativno utječu na javni red i mir",
+        "article": "čl. 10 st. 2 tač. f",
+        "decided_by": "the police, by a check on the spot (čl. 11 st. 8)",
+        "why": "the list of circumstances is open ('i slično')"
+      }
+    ]
   },
   {
     "title": "Owner in Tuzlanski kanton who does not ask in time for the replacement of a weapon document issued under earlier rules: fine of 1.000–1.500 KM (Zakon o oružju i municiji čl. 74 st. 1 tač. u) vs 200–500 KM (čl. 76 st. 1 item п, from 10/26)",
@@ -151008,10 +151032,14 @@
         "quote": "Vlasnik oružja, za koje su izdate isprave o oružju iz stavka (1) ovog članka, dužan je prije isteka roka važenja isprava o oružju podnijeti zahtjev za izdavanje oružnog lista."
       }
     ],
-    "explanation": "Who: the police or the misdemeanour court and a natural person whose old weapon licence expires without a request for a new one. Both points punish the breach of one duty, čl. 83 st. 2, by the same omission, so there is one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act') and both ranges bound the one fine. They have no amount in common. Tač. u also brings obligatory confiscation (čl. 74 st. 2); item п does not (čl. 76 st. 2 leaves it out). Neither point is narrower: both speak of the document's expiry date and cite čl. 83 (tač. u the whole article, item п st. 7, the misdemeanour order for the same omission). Item п was put in čl. 76 by 10/26 and tač. u was left; within one consolidated act the later amendment is no lex posterior. Doubts: that 10/26 meant item п to replace tač. u; čl. 25 st. 1 now gives new documents permanent validity, so both points concern only documents of earlier rules. If there were two misdemeanours nothing would collide (control). A mitigated fine (Zakon o prekršajima čl. 19) can go below 1.000 KM: take a witness without mitigating circumstances.",
+    "explanation": "Who: the police or the misdemeanour court and a natural person whose old weapon licence expires without a request for a new one. Both points punish the breach of one duty, čl. 83 st. 2, by the same omission, so there is one misdemeanour described twice (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act') and both ranges bound the one fine. They have no amount in common. Formalized and proved once in MH-1987 (BihLaw.Findings.Bih2784.conflict, GenuineConflict; ranges_disjoint). Witness: a licence that expired on 1. 9. 2026, no request, no mitigating circumstances. The conditions are the same: the day 'naznačen u ispravi' is the day on which the document expires (čl. 83 st. 1); tač. u cites čl. 83 as a whole, item п its st. 7, which only says what follows from the omission. Tač. u also brings obligatory confiscation (čl. 74 st. 2); item п does not (čl. 76 st. 2 leaves it out). Main objection: item п was put in čl. 76 by 10/26 (in force 18. 7. 2026) and may have been meant to replace tač. u; 10/26 does not mention tač. u, and within one act the later amendment is no lex posterior. If it counted as a later law, item п would prevail (settled_if_amendment_were_later_law). If there were two misdemeanours nothing would collide (no_collision_if_two). Mitigation (FBiH Zakon o prekršajima čl. 19) can bring a fine below 1.000 KM and is written as an exception. New licences are permanent (čl. 25 st. 1), so both points concern only documents of earlier rules; the persons of čl. 83 st. 4 (documents already expired, time limit 31. 12. 2028) fall under neither.",
     "found_in": "MH-1650",
     "found_at": "2026-12-25",
-    "id": "BIH-2784"
+    "id": "BIH-2784",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2784",
+      "theorem": "BihLaw.Findings.Bih2784.conflict"
+    }
   },
   {
     "title": "Legal person in Unsko-sanski kanton that does not ask in time for the replacement of a weapon document issued under earlier rules: fine of 3.000–5.000 KM (Zakon o oružju i municiji čl. 77 st. 1 tač. bb) vs 1.000–3.000 KM (čl. 78 st. 1 tač. r)",
@@ -151057,10 +151085,14 @@
         "quote": "ne zamjeni u propisanom roku ispravu o oružju (član 83.)"
       }
     ],
-    "explanation": "Who: the misdemeanour court and a security company whose old approval to hold weapons expires without a request for replacement. Both points cite čl. 83 and punish the same omission, so there is one misdemeanour described twice. Witness: a fine of 4.000 KM, allowed by čl. 77 and above the ceiling of čl. 78 (or 2.000 KM the other way). Read as two duties only, the ranges meet at exactly 3.000 KM and nothing collides; that doubt is the one noted in BIH-0096. The responsible person: 1.000–2.000 KM (čl. 77 st. 3) and 500–1.500 KM (čl. 78 st. 3). Specialis: 'ne podnese zahtjev … do isteka roka' and 'ne zamjeni u propisanom roku' describe the owner's one duty, since the police carry out the replacement on request (čl. 83 st. 2); if tač. r also reached a request made in time and not completed, it would be wider and tač. bb would prevail: weigh this. Čl. 78 st. 1 tač. b (čl. 24 st. 3, request in the 15 days before expiry) has the lower range too. Čl. 77 and 78 were not changed by 16/22.",
+    "explanation": "Who: the misdemeanour court and a security company whose old approval to hold weapons expires without a request for replacement. Both points cite čl. 83 and punish the same omission, so there is one misdemeanour described twice. Witness: a fine of 4.000 KM, allowed by čl. 77 and above the ceiling of čl. 78. Formalized and proved once in MH-1987 (BihLaw.Findings.Bih2785.conflict, GenuineConflict), one range as the permission to fine within it and the other as the duty to stay within it, as in BIH-0096; as two duties the ranges meet at exactly 3.000 KM and nothing collides (no_collision_as_duties). Main objection: tač. r says 'ne zamjeni u propisanom roku', and may also reach an owner who asked in time and still has no new document; then tač. bb is the narrower rule and prevails (settled_if_r_is_wider). Read here as the same omission, an inference: the police replace the document on request (čl. 83 st. 2), so the owner can only fail to ask, and the act uses both expressions for one thing (čl. 24 st. 6 'ne podnese zahtjev za zamjenu' and čl. 48 st. 4 'u roku iz člana 24. ovog zakona ne izvrši zamjenu isprave', both for taking the weapon away; also čl. 33 st. 1). If there were two misdemeanours nothing would collide (no_collision_if_two). The responsible person: 1.000–2.000 KM (čl. 77 st. 3) and 500–1.500 KM (čl. 78 st. 3), not modelled. Čl. 78 st. 1 tač. b (čl. 24 st. 3, request in the 15 days before expiry) has the lower range too. Čl. 77 st. 1 and 78 st. 1 were not changed by 16/22.",
     "found_in": "MH-1650",
     "found_at": "2026-12-25",
-    "id": "BIH-2785"
+    "id": "BIH-2785",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2785",
+      "theorem": "BihLaw.Findings.Bih2785.conflict"
+    }
   },
   {
     "title": "Legal person in Unsko-sanski kanton that entrusts a weapon to a guard, hunter or shooter without the certificate of čl. 41 st. 4: fine of 3.000–5.000 KM (Zakon o oružju i municiji čl. 77 st. 1 tač. l) vs 1.000–3.000 KM (čl. 78 st. 1 tač. k)",
@@ -151106,10 +151138,14 @@
         "quote": "ne izda potvrdu o nošenju, odnosno prenošenju oružja i municije fizičkom licu (član 41. stav (4))"
       }
     ],
-    "explanation": "Who: the misdemeanour court and a security company that gives a guard a pistol without the certificate for carrying it. Both points cite čl. 41 st. 4 and punish not issuing that certificate. Witness: a fine of 4.000 KM, allowed by čl. 77 and above the ceiling of čl. 78 (the ranges meet only at 3.000 KM, the doubt of BIH-0096). Specialis is the main doubt: tač. l joins the missing certificate and the missing notice by 'i'. If both are needed, tač. l looks narrower. But a company that issued no certificate cannot have notified the police of 'izdanoj potvrdi', so in every case of tač. k the second half of tač. l holds as well and the two points cover the same companies; if 'i' lists two breaches, tač. l is the wider one, and then tač. k, for the missing certificate alone, may be the special rule and settle the pair. The certification must decide between these readings. The TK law has one point with one range for the same breach (čl. 78 st. 1 tač. i).",
+    "explanation": "Who: the misdemeanour court and a security company that gives a guard a pistol without the certificate for carrying it. Both points cite čl. 41 st. 4 and punish not issuing that certificate. Witness: a fine of 4.000 KM, allowed by čl. 77 and above the ceiling of čl. 78 (as two duties the ranges meet only at 3.000 KM: no_collision_as_duties). Formalized and proved once in MH-1987 (BihLaw.Findings.Bih2786.conflict, GenuineConflict). The finding turns on the 'i' of tač. l, and no clause decides it. (1) Taken, the words as printed: both halves are needed, but a company that issued no certificate cannot have notified the police 'o izdanoj potvrdi', so the second half holds in every case of the first and the two points have the same cases (same_cases). (2) If 'i' lists two breaches, tač. l is the wider point, tač. k the special one, and the pair is settled for the lower range (settled_if_or). Against it: čl. 77 st. 1 writes 'ili' where it lists alternatives, for the same two duties in tač. o ('ne izda potvrdu ili … ne obavijesti') and in tač. m. For it: on reading (1) the second half adds nothing and no point fines a company that issued the certificate and did not tell the police. (3) If any message to the police took the company out of tač. l, that point would be the narrower one and prevail (settled_if_any_message); the words 'o izdanoj potvrdi' speak against it. Reading (1) is an inference from the words; this is the weakest of the four findings of MH-1987. If there were two misdemeanours nothing would collide (no_collision_if_two). The law of Tuzlanski kanton has one point with one range for the same duties and joins them by 'ili' (its čl. 78 st. 1 tač. i): a sign of what such a point is usually for, but another legal order and a later text.",
     "found_in": "MH-1650",
     "found_at": "2026-12-25",
-    "id": "BIH-2786"
+    "id": "BIH-2786",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2786",
+      "theorem": "BihLaw.Findings.Bih2786.conflict"
+    }
   },
   {
     "title": "Air weapon of 4,5 mm with a muzzle energy of 10,5 J or more but a projectile slower than 200 m/s in Zeničko-dobojski kanton: category D, free of approval and report (čl. 6a category D item 1, čl. 6b st. 1 tač. d) vs category C, not to be held or carried without a certificate of report (čl. 6a category C item 5, čl. 6b st. 4)",

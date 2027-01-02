@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-1987 · Weapons laws of Tuzlanski and Unsko-sanski kanton within themselves: BIH-2783 (one weapon in two categories), 2784, 2785, 2786 (two fine ranges for one omission) proved once in Lean, with the readings that would settle each as controls
 - 2027-01-02 · MH-2008 · FBiH nature protection law against the hunting and fishing laws, fines: BIH-2839, 2840, 2841, 2843 rejected (settled by lex posterior, proved with the readings not taken as controls); rule added to docs/method/conflicts--fines-and-penalties.md; no cross-check to file, this branch of work ends
 - 2027-01-02 · MH-3523 · Extracted the norms of three Kanton 10 acts on schools: supervision 7/18 (92), advancement of teachers 4/18 (142) and guidelines on discrimination 7/24 (86); every paragraph and item linked. Leads recorded, search filed as MH-3856.
 - 2027-01-02 · MH-3569 · Extracted the norms of the two Zeničko-dobojski kanton rulebooks on excursions and activities outside school (16/26): 174 for primary and 170 for secondary schools, every paragraph and item covered; leads noted, candidate search filed.

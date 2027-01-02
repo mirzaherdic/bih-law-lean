@@ -42,8 +42,12 @@
       "quote": "ne zamjeni u propisanom roku ispravu o oružju (član 83.)"
     }
   ],
-  "explanation": "Who: the misdemeanour court and a security company whose old approval to hold weapons expires without a request for replacement. Both points cite čl. 83 and punish the same omission, so there is one misdemeanour described twice. Witness: a fine of 4.000 KM, allowed by čl. 77 and above the ceiling of čl. 78 (or 2.000 KM the other way). Read as two duties only, the ranges meet at exactly 3.000 KM and nothing collides; that doubt is the one noted in BIH-0096. The responsible person: 1.000–2.000 KM (čl. 77 st. 3) and 500–1.500 KM (čl. 78 st. 3). Specialis: 'ne podnese zahtjev … do isteka roka' and 'ne zamjeni u propisanom roku' describe the owner's one duty, since the police carry out the replacement on request (čl. 83 st. 2); if tač. r also reached a request made in time and not completed, it would be wider and tač. bb would prevail: weigh this. Čl. 78 st. 1 tač. b (čl. 24 st. 3, request in the 15 days before expiry) has the lower range too. Čl. 77 and 78 were not changed by 16/22.",
+  "explanation": "Who: the misdemeanour court and a security company whose old approval to hold weapons expires without a request for replacement. Both points cite čl. 83 and punish the same omission, so there is one misdemeanour described twice. Witness: a fine of 4.000 KM, allowed by čl. 77 and above the ceiling of čl. 78. Formalized and proved once in MH-1987 (BihLaw.Findings.Bih2785.conflict, GenuineConflict), one range as the permission to fine within it and the other as the duty to stay within it, as in BIH-0096; as two duties the ranges meet at exactly 3.000 KM and nothing collides (no_collision_as_duties). Main objection: tač. r says 'ne zamjeni u propisanom roku', and may also reach an owner who asked in time and still has no new document; then tač. bb is the narrower rule and prevails (settled_if_r_is_wider). Read here as the same omission, an inference: the police replace the document on request (čl. 83 st. 2), so the owner can only fail to ask, and the act uses both expressions for one thing (čl. 24 st. 6 'ne podnese zahtjev za zamjenu' and čl. 48 st. 4 'u roku iz člana 24. ovog zakona ne izvrši zamjenu isprave', both for taking the weapon away; also čl. 33 st. 1). If there were two misdemeanours nothing would collide (no_collision_if_two). The responsible person: 1.000–2.000 KM (čl. 77 st. 3) and 500–1.500 KM (čl. 78 st. 3), not modelled. Čl. 78 st. 1 tač. b (čl. 24 st. 3, request in the 15 days before expiry) has the lower range too. Čl. 77 st. 1 and 78 st. 1 were not changed by 16/22.",
   "found_in": "MH-1650",
   "found_at": "2026-12-25",
-  "id": "BIH-2785"
+  "id": "BIH-2785",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2785",
+    "theorem": "BihLaw.Findings.Bih2785.conflict"
+  }
 }
