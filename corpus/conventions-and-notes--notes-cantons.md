@@ -157,6 +157,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o arhivskoj djelatnosti (MH-2134) | `notes/canton-tuzlanski.md` |
 | Zakon o pružanju besplatne pravne pomoći (MH-2945) | `notes/canton-tuzlanski.md` |
 | Ustav Tuzlanskog kantona (MH-2311) | `notes/canton-tuzlanski--constitution.md` |
+| Hiring in schools; breaches of duty in secondary schools (MH-3560) | `notes/canton-tuzlanski--education.md` |
 | Law and decree on officials' property (MH-2977) | `notes/canton-tuzlanski--officials-property-and-school-protection.md` |
 | Decree on the technical and physical protection of schools (MH-2977) | `notes/canton-tuzlanski--officials-property-and-school-protection.md` |
 | Social protection; supplementary rights of veterans (MH-3280) | `notes/canton-tuzlanski--social-protection.md` |

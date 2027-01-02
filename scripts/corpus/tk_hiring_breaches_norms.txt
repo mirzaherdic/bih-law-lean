@@ -1,0 +1,404 @@
+# Norms of two Tuzlanski kanton rulebooks on school staff, by hand after reading each article (MH-3560). Format and codes: tk_hiring_breaches_norms.py.
+@ canton-tuzlanski/pravilnik-o-uslovima-kriterijima-i-postupku-zaposljavanja-u-javnim-ustanovama-osnovnog-i-srednjeg-obrazovanja
+1 | d | RB | sets the conditions, criteria and procedure for hiring teachers, professional associates, associates, secretaries, associates for economic and financial affairs, auxiliary-technical and administrative-technical staff in the public institutions of primary and secondary education of the Canton ('škola') | c: AM 1/18
+2 | d | RB | grammatical forms for the male or female gender cover both genders
+3.1 | o | S | hires employees under this rulebook, through a public competition (konkurs) or public announcement (oglas) | c: except in the cases set by law
+3.2 | o | MIN | announces the competition and the announcement at least twice in a school year, and in any case before the school year begins and before the second half-year begins | v: count_per_year_min=2
+3.3 | o | MIN | publishes the text of the competition and announcement in a daily newspaper and on the Ministry's website, and at the same time delivers it to the Employment Service of the Canton | c: PASSIVE
+3.4 | o | MIN | states in the text of the competition or announcement: the name of the post, the number of workers needed, the general and special conditions, the period of employment (indefinite or fixed term), the time limit for applications, the list of documents to deliver, the dates of the test of professional knowledge, the interview and the practical work, and other elements the procedure needs | c: PASSIVE; the test of professional knowledge is no longer regulated: čl. 13, 14 and 28 are deleted by 17/25 | r: čl. 13; čl. 14; čl. 28
+4.1 | o | A | applies on the special application form annexed to this rulebook (Obrazac 1, 2, 3, 4, 5 and 5a), according to the post | c: AM 1/18
+4.2 | o | SC | rejects as defective an application that is not signed and made on the form of st. (1) and has no contact telephone number or email address, and eliminates the applicant from the further procedure | c: PASSIVE, the committee read from čl. 25 st. (3) | r: čl. 4 st. 1; čl. 25 st. 3
+4.3 | p | A | applies to a competition through the application software for applying and managing the competition procedure ('aplikacija') | c: APPDECISION; IN 12/23
+4.4 | o | MIN | issues an instruction on using and managing the application software | c: after the decision of st. (3) is made; IN 12/23 | r: čl. 4 st. 3
+5.1 | o | A | delivers the documents proving the conditions for employment and the scoring criteria, as originals, certified or uncertified copies, by post to the address of the school or directly to its registry, or through the application software | c: in line with this rulebook and the text of the competition; AM 1/18; AM 12/23
+5.2 | o | AS | delivers the original or certified documents before concluding the employment contract | c: the applicant delivered uncertified copies when applying
+5.3 | o | AS | delivers, before concluding the employment contract, a medical certificate of the competent health institution not older than three months and the other documents set by the text of the competition | v: document_age_months_max=3 | r: čl. 5 st. 2
+5.4 | o | AS | delivers the documents of st. (2) and (3) within three days of accepting to conclude the employment contract | c: IN 1/18 | v: deadline_days=3, deadline_from=the day of accepting to conclude the employment contract | r: čl. 5 st. 2; čl. 5 st. 3
+5.5 | d | AS | is deemed to have withdrawn from concluding the employment contract | c: the time limit of st. (4) is missed and the documents of st. (2) and (3) are not delivered; IN 1/18 | q: U slučaju propuštanja...od zaključivanja ugovora o radu | r: čl. 5 st. 4
+5.5 | o | D | calls the next-ranked applicants from the final ranking list | c: the selected applicant is deemed to have withdrawn under this paragraph; IN 1/18 | q: ravnatelj škole dužan je...ovog pravilnika
+5.6 | d | certified copy (ovjerena kopija) | is a document certified by the competent city or municipal administrative body or a notary
+6.1 | o | A | meets all general and special conditions for the post applied for
+6.2 | d | conditions for employment | are those set by law, by-laws and the general acts of the school | r: čl. 6 st. 1
+7.1 | d | SCO | for posts of teacher, professional associate and associate follows the criteria of items a to f, according to the post | c: except for these posts in a special primary school | q: ^
+7.1.a | d | SCO | (teachers, professional associates, associates) counts the time from the day of graduation or of passing the professional exam to the day the competition is announced
+7.1.b | d | SCO | (teachers, professional associates) counts a higher professional title acquired | c: not for associates
+7.1.c | d | SCO | (teachers, professional associates, associates) counts the interview
+7.1.d | d | SCO | (teachers, professional associates, associates) counts the practical work
+7.1.e | d | SCO | (teachers, professional associates, associates) counts belonging to one of the veteran categories
+7.1.f | d | SCO | (teachers, professional associates, associates) counts the work obligation (radna obaveza)
+7.2 | d | SCO | does not count the day of publication of the competition in the time of st. (1) item a) | r: čl. 7 st. 1 tač. a
+7.3 | d | level of qualification (stepen stručne spreme) | includes the corresponding level of education acquired under the Bologna system of higher education
+8.1 | d | SCO | for posts of teacher, professional associate and associate in a special primary school follows the criteria of items a to d | q: ^
+8.1.a | d | SCO | (special primary school) counts a higher professional title acquired | c: not for associates
+8.1.b | d | SCO | (special primary school) counts the interview
+8.1.c | d | SCO | (special primary school) counts belonging to one of the veteran categories
+8.1.d | d | SCO | (special primary school) counts the work obligation
+8.2 | d | special primary school (specijalna osnovna škola) | is the public institution Zavod za odgoj i obrazovanje osoba sa smetnjama u psihičkom i tjelesnom razvoju Tuzla and the public institution Centar za obrazovanje i vaspitanje i rehabilitaciju slušanja i govora Tuzla
+8a.1 | d | SCO | for the post of teaching assistant in a primary or secondary school rests on the interview alone | c: inserted by 15/22; RE 1/25
+8a.2 | o | IC | carries out for the post of teaching assistant a separate interview, independent of the interview for posts of teachers and professional associates | c: PASSIVE; IN 12/24 | q: За радно мјесто...стручних сарадника
+8a.2 | o | SC | makes a separate ranking list for the post of teaching assistant | c: PASSIVE; IN 12/24 | q: сачињава посебна ранг листа
+9.1 | d | AT | receives 0.20 points for each completed month from the day of acquiring the profile and level of qualification sought to the day the competition is announced, whether or not employed in that time | c: except for teachers of vocational-theoretical and of practical teaching; except for teachers, professional associates and associates in a special primary school | v: points=0.2, period_months=1
+9.2 | d | APT | receives 0.20 points for each completed month from the day of passing the professional exam for independent educational work, or of the recognition of the right to be exempt from it, to the day the competition is announced, whether or not employed in that time | c: AM 1/18 | v: points=0.2, period_months=1
+9.3 | d | APT | receives 0.20 points for each completed month from the day of acquiring the profile and level of qualification sought to the day the competition is announced, whether or not employed in that time | c: the profile and level of qualification sought were acquired after passing the professional exam; AM 1/18 | v: points=0.2, period_months=1 | r: čl. 7 st. 1 tač. a
+9.4 | o | A | states in writing, at the same time as applying, which diploma is to be scored | c: the post may be done with different levels of qualification; the applicant delivered two or more diplomas; AM 1/18 | q: Ukoliko je za rad...izvršiti bodovanje.
+9.4 | o | S | sets the salary coefficient by the diploma that was scored | c: the applicant who made the statement enters employment; PASSIVE | q: U slučaju eventualnog...izvršeno bodovanje.
+9.5 | o | S | scores by the diploma that gives the applicant more points under the criterion of čl. 7 st. (1) item a) | c: the applicant did not deliver the written statement of st. (4); AM 1/18 | q: Ukoliko kandidat, u smislu...ovog pravilnika. | r: čl. 9 st. 4; čl. 7 st. 1 tač. a
+9.5 | o | S | sets the salary coefficient by the same diploma | c: that applicant enters employment; PASSIVE | q: U skladu sa istom...u školi.
+10.1 | d | job applicant (for a post of teacher or professional associate) | receives one point for the title of mentor and two points for the title of adviser (savjetnik), acquired as a higher professional title in a school | v: points_mentor=1, points_adviser=2
+10.2 | d | job applicant (for a post of teacher or professional associate) | is scored on one ground only, the one more favourable to the applicant | r: čl. 10 st. 1
+11 | d | SCO | of teachers, professional associates and associates for the interview, practical work, veteran categories and work obligation follows čl. 17, 18, 19 and 21 | r: čl. 17; čl. 18; čl. 19; čl. 21
+12.1 | d | SCO | for the posts of secretary and associate for economic and financial affairs follows the criteria of items a to c | c: 17/25 deleted the test of professional knowledge; the heading and st. (2) also name the associates for legal, economic-financial and administrative affairs since 11/26, this paragraph does not | q: ^ | r: čl. 12 st. 2
+12.1.a | d | SCO | (secretary, associate for economic and financial affairs) counts the interview | c: AM 17/25
+12.1.b | d | SCO | (secretary, associate for economic and financial affairs) counts belonging to one of the veteran categories
+12.1.c | d | SCO | (secretary, associate for economic and financial affairs) counts the work obligation
+12.2 | d | SCO | of the secretary, the associate for economic and financial affairs, the associate for legal, economic and financial affairs and the associate for legal, economic-financial and administrative affairs follows čl. 17, 19 and 21 | c: AM 17/25; AM 11/26 | r: čl. 12 st. 1; čl. 17; čl. 19; čl. 21
+12a | d | SCO | for the post of clerk for administrative affairs (referent za administrativne poslove) in a primary or secondary school follows three criteria | c: IN 15/22 | q: ^
+12a | d | SCO | (item а; clerk for administrative affairs) counts the interview | c: IN 15/22 | q: @а
+12a | d | SCO | (item б; clerk for administrative affairs) counts belonging to one of the veteran categories | c: IN 15/22 | q: @б
+12a | d | SCO | (item ц; clerk for administrative affairs) counts the work obligation | c: IN 15/22 | q: @ц
+15.1 | d | SCO | for hiring auxiliary-technical staff, in special primary schools too, follows the criteria of items a to e | q: ^
+15.1.a | d | SCO | (auxiliary-technical staff) counts the number of unemployed adult members of the household
+15.1.b | d | SCO | (auxiliary-technical staff) counts the number of minor members of the household
+15.1.c | d | SCO | (auxiliary-technical staff) counts the interview
+15.1.d | d | SCO | (auxiliary-technical staff) counts belonging to one of the veteran categories
+15.1.e | d | SCO | (auxiliary-technical staff) counts the work obligation
+15.2 | d | auxiliary-technical staff (pomoćno-tehničko osoblje) | are the cleaner (higijeničar), caretaker (domar), stoker (ložač), caretaker-stoker, cleaner-stoker, assistant stoker, storekeeper (ekonom) and cook-waiter (kuhar-servirka)
+15a.1 | d | SCO | for hiring administrative-technical staff follows the criteria of items a to c | c: IN 1/18 | q: ^
+15a.1.a | d | SCO | (administrative-technical staff) counts the interview | c: IN 1/18
+15a.1.b | d | SCO | (administrative-technical staff) counts belonging to one of the veteran categories | c: IN 1/18
+15a.1.c | d | SCO | (administrative-technical staff) counts the work obligation | c: IN 1/18
+15a.2 | d | administrative-technical staff (administrativno-tehničko osoblje) | is the clerk for administrative matters (referent za administrativna pitanja) and other posts in the school for which this rulebook sets no other way of scoring | c: IN 1/18 | r: čl. 15a st. 1
+16.1 | d | SCO | of auxiliary-technical staff by the criteria of čl. 15 follows items a and b | q: ^ | r: čl. 15
+16.1.a | d | AU | receives 0.5 points for each unemployed adult member of the household | v: points=0.5
+16.1.b | d | AU | receives 0.5 points for each minor member of the household | v: points=0.5
+16.2 | d | SCO | of auxiliary-technical staff for the interview, veteran categories or work obligation follows čl. 17, 19 and 21 | r: čl. 17; čl. 19; čl. 21
+16.3 | d | unemployed adult member of the household (nezaposleni punoljetni član domaćinstva) | is a member of the household on the records of the employment service, or, if older than 65, with a certificate of the competent tax administration that they have no right to a pension, who is the applicant's spouse, child (born in or out of wedlock, adopted, stepchild), father, mother, stepfather, stepmother or adoptive parent | c: AM 1/25 | v: age_years_above=65
+16.4 | d | regular student (redovan student) | counts as an unemployed adult member of the household though not on the records of the employment service | c: not older than 26; lives in the same household as the applicant for auxiliary-technical work | v: age_years_max=26
+16.5 | d | person with the status of pensioner (penzioner) | does not count as an unemployed adult member of the household
+16a | d | SCO | of administrative-technical staff by the criteria of čl. 15a follows čl. 17, 19 and 21 | c: IN 1/18 | r: čl. 15a; čl. 17; čl. 19; čl. 21
+17.1 | d | interview (intervju) | aims to assess the professional characteristics, abilities shown and competences for the post applied for
+17.2 | o | A | takes the interview, for work as teacher, professional associate, associate, secretary, associate for economic and financial affairs, auxiliary-technical and administrative-technical staff | c: except applicants for teacher of practical teaching; AM 1/18 | q: Intervju obavljaju...tehničkog osoblja.
+17.2 | o | job applicant (for a post of teacher of practical teaching; nastavnik praktične nastave) | does practical work, not an interview | q: Kandidati za rad...ovim pravilnikom. | r: čl. 18
+17.3 | o | IC | holds the interview for teachers, professional associates and associates on topics from upbringing and education, taking into account work experience on the same or a similar post, the applicant's personality and conduct, and motivation for the post | c: PASSIVE
+17.4 | o | IC | holds the interview for secretaries and associates for economic and financial affairs on topics from the regulations applied in education, taking into account work experience on the same or a similar post, the applicant's personality and conduct, and motivation for the post | c: PASSIVE
+17.5 | o | IC | holds the interview for auxiliary-technical and administrative-technical staff on topics directly tied to the post, taking into account work experience on the same or a similar post, the applicant's personality and conduct, living circumstances and motivation for the post | c: PASSIVE; AM 1/18
+17.6 | d | A | can receive from 1.5 to 3 points for the interview | v: points_min=1.5, points_max=3 | q: Kandidat po osnovu...maksimalno 3 boda
+17.6 | o | selection committee member (komisija za intervju; interview) | gives the applicant from 0.5 to 1 point | v: points_min=0.5, points_max=1 | q: svaki član...do 1 bod
+18.1 | d | practical work (praktičan rad) | is a suitable practical task tied to the work of a teacher of practical teaching, to assess the professional characteristics, abilities shown and competences for the post
+18.2 | c | PC | sets the practical task on its own | q: Praktičan radni zadatak...komisija za praktičan rad | r: čl. 18 st. 1
+18.2 | o | PC | gives the applicant suitable explanations on carrying out the task before it is done | q: ista je prije...njegovog izvršavanja
+18.3 | d | A | can receive from 1.5 to 3 points for the practical work | v: points_min=1.5, points_max=3 | q: Kandidat po osnovu...maksimalno 3 boda
+18.3 | o | selection committee member (komisija za praktičan rad; practical work) | gives the applicant from 0.5 to 1 point | v: points_min=0.5, points_max=1 | q: svaki član...do 1 bod
+19.1 | p | A | has the right to a percentage increase of the points scored by all criteria for the post, as items a to h set | c: UNEMPLOYED; NOTLOST | q: ^ | r: čl. 19 st. 5
+19.1.a | d | A | receives an increase of 30% for the status of family member of a šehid or fallen soldier | v: bonus_percent=30
+19.1.b | d | A | receives an increase of 25% for the status of war military invalid with at least 60% military disability | v: bonus_percent=25, disability_percent_min=60
+19.1.c | d | A | receives an increase of 24% for the status of war military invalid with up to 60% military disability | v: bonus_percent=24, disability_percent_max=60
+19.1.d | d | A | receives an increase of 23% for the status of demobilised soldier with 24 months or more in the armed forces | v: bonus_percent=23, service_months_min=24
+19.1.e | d | A | receives an increase of 21% for the status of demobilised soldier with 12 to 24 months in the armed forces | v: bonus_percent=21, service_months_min=12, service_months_max=24
+19.1.f | d | A | receives an increase of 22% for the status of family member of a war military invalid | v: bonus_percent=22
+19.1.g | d | A | receives an increase of 20% for the status of family member of a demobilised soldier with at least 24 months in the armed forces | v: bonus_percent=20, service_months_min=24
+19.1.h | d | A | receives an increase of 19% for the status of family member of a demobilised soldier with 12 to 24 months in the armed forces | v: bonus_percent=19, service_months_min=12, service_months_max=24
+19.2 | d | A | can receive the percentage increase of st. (1) on one ground only | r: čl. 19 st. 1
+19.3 | d | A | receives, beside the percentage increase of st. (1), additional points on four grounds | q: ^ | r: čl. 19 st. 1
+19.3 | d | A | (item a) receives five additional points as the holder of one of the war recognitions and decorations listed, from the badge 'Zlatni ljiljan' to the 'Srebreni štit' | v: points=5 | q: @a
+19.3 | d | A | (item b) receives four additional points as the child of a holder of one of the war recognitions and decorations listed, or of a bearer of the 'Partizanska spomenica 1941' | v: points=4 | q: @b
+19.3 | d | A | (item ц) receives 15 additional points as a family member of a šehid or fallen soldier | c: IN 15/22 | v: points=15 | q: @ц
+19.3 | d | A | (item д) receives 15 additional points as a demobilised soldier with at least 12 months in the armed forces | c: IN 15/22 | v: points=15, service_months_min=12 | q: @д
+19.4 | o | SC | adds the points of st. (3) after the percentage increase of st. (1) has been made | c: PASSIVE | r: čl. 19 st. 1; čl. 19 st. 3
+19.5 | p | A | has the right to the percentage increase and the additional points of st. (1) and (3) | c: UNEMPLOYED | q: Pravo na procentualno...na koje se prijavljuje | r: čl. 19 st. 1; čl. 19 st. 3
+19.5 | x | A | receives the percentage increase and the additional points | c: the applicant's employment ended through their own fault, or they took severance pay after it ended, or they draw a family pension | q: isto ne može ostvariti...na porodičnu penziju.
+19.6 | x | A | receives the percentage increase for work obligation of čl. 21 | c: the applicant receives the percentage increase and additional points of st. (1) and (3) | r: čl. 19 st. 1; čl. 19 st. 3; čl. 21
+19.7 | d | soldier and member of the soldier's family (borac i član njegove porodice) | is a person of čl. 1 and 4 of the law on the supplementary rights of veterans, whatever their age | c: the text cites the consolidated text 5/12 with 5/14; a later consolidated text of the law is in force (8/26) | r: VETLAW čl. 1; VETLAW čl. 4
+20.1 | o | A | encloses suitable evidence for the percentage increase and additional points for belonging to a veteran category, in the way the text of the competition sets
+20.2 | d | evidence for the increase and points of čl. 19 | is that of items a to j | q: ^ | r: čl. 19
+20.2.a | d | evidence for the increase and points of čl. 19 | of a family member of a šehid is a decision or attestation of the recognised right to family disability benefit, issued by the city or municipal service for veterans and invalids | c: AM 12/23
+20.2.b | d | evidence for the increase and points of čl. 19 | of a war military invalid is a decision or attestation of the recognised status of war or peacetime military invalid, issued by the city or municipal service for veterans and invalids | c: AM 12/23
+20.2.c | d | evidence for the increase and points of čl. 19 | of a demobilised soldier is a certificate or attestation of participation in the armed forces, issued by the competent defence department or the military body for records of military obligation
+20.2.d | d | evidence for the increase and points of čl. 19 | of a holder of a war recognition or decoration is a decision or attestation of the recognised right to the monthly payment of such holders, issued by the city or municipal service for veterans and invalids | c: AM 12/23
+20.2.e | d | evidence for the increase and points of čl. 19 | of a family member of a war military invalid is a decision or attestation of the recognised right to disability benefit, issued by the city or municipal service for veterans and invalids | c: AM 12/23
+20.2.f | d | evidence for the increase and points of čl. 19 | of a family member of a demobilised soldier is a certificate or attestation of that soldier's participation in the armed forces, issued by the competent defence department or the military body for records of military obligation
+20.2.g | d | evidence for the increase and points of čl. 19 | of the child of a holder of a war recognition or decoration is a decision or attestation of the recognised right to the monthly payment of such holders, issued by the city or municipal service for veterans and invalids | c: AM 12/23
+20.2.h | d | evidence for the increase and points of čl. 19 | is an attestation of the employment service that the applicant is unemployed and on its records
+20.2.i | d | evidence for the increase and points of čl. 19 | is a document proving the kinship with the person through whom the increase or points are claimed | c: the applicant claims them as a family member
+20.2.j | d | evidence for the increase and points of čl. 19 | is a certified statement that the applicant's employment did not end through their own fault, that they took no severance pay after it ended and that they draw no family pension
+20.3 | x | A | receives the percentage increase and additional points for a veteran category | c: the applicant did not deliver all the documents the text of the competition asks for, whatever the reason; IN 1/18
+21.1 | p | A | has the right to an increase of 10%, on the points scored by all criteria, for work obligation | c: as a military conscript the applicant was assigned to work obligation between 18 September 1991 and 23 December 1996; the engagement lasted at least 24 months; UNEMPLOYED; NOTLOST | v: bonus_percent=10, service_months_min=24 | r: čl. 21 st. 4
+21.2 | d | SCO | adds the increase for work obligation to the total points scored by all criteria, for the whole time spent in work obligation
+21.3 | p | A | has the right to an increase of 8% for the work obligation of a parent | c: the conditions of this article are met | v: bonus_percent=8
+21.4 | p | A | has the right to the increase for work obligation | c: UNEMPLOYED | q: Ostvarivanje prava...za koje se prijavljuje
+21.4 | x | A | receives the increase for work obligation | c: the applicant's employment ended through their own fault, or they took severance pay after it ended, or they draw a family pension | q: isto ne može ostvariti...na porodičnu penziju.
+21.5 | x | A | receives the percentage increase and additional points of čl. 19 st. (1) and (3) | c: the applicant receives the increase for work obligation | r: čl. 19 st. 1; čl. 19 st. 3
+22.1 | o | A | encloses suitable evidence for the increase for work obligation, in the way the text of the competition sets
+22.2 | d | evidence for the increase of čl. 21 | is that of items a to e | q: ^ | r: čl. 22 st. 1
+22.2.a | d | evidence for the increase of čl. 21 | is an attestation of the body competent for records of military obligation confirming the assignment to work obligation
+22.2.b | d | evidence for the increase of čl. 21 | is an attestation of the employment service that the applicant is unemployed and on its records
+22.2.c | d | evidence for the increase of čl. 21 | is an attestation or certificate of the employer to which the person was assigned, which must state the period of engagement | q: uvjerenje ili potvrda...u radnoj obavezi
+22.2.c | d | evidence for the increase of čl. 21 | is an attestation or certificate of the competent registration court that the employer ceased work, with a certified statement of the applicant or the person assigned on the employer's name, the post and the period | c: the employer has ceased work; AM 5/24 | q: u slučaju da je...u radnoj obvezi,
+22.2.d | d | evidence for the increase of čl. 21 | is a document proving the kinship with the parent who was engaged in work obligation | c: the applicant claims the increase as the child of a person engaged in work obligation
+22.2.e | d | evidence for the increase of čl. 21 | is a certified statement that the applicant's employment did not end through their own fault, that they took no severance pay after it ended and that they draw no family pension | c: IN 1/18
+22.3 | x | A | receives the increase for work obligation | c: the applicant did not deliver all the documents the text of the competition asks for, whatever the reason; IN 1/18
+23 | c | SEL | carry out the competition or announcement procedure | c: appointed in line with this rulebook | q: ^
+23..a | c | SC | carries out its part of the procedure
+23..b | c | IC | carries out its part of the procedure
+23..c | c | PC | carries out its part of the procedure | c: AM 17/25, which deleted the committee for the test of professional knowledge
+24.1 | d | SEL | are appointed for one year, their number depending on the number of applicants and other circumstances that could affect the timely end of the procedure | v: period_years=1 | q: Komisije iz člana...oglasne procedure. | r: čl. 23
+24.1 | p | BO | dismiss a committee before its period ends | c: the committee is found unsuccessful in its work, or its work is found unlawful; PASSIVE | q: Komisije se mogu...nezakonit rad.
+24.2 | c | D | appoints the scoring committee of three members | v: count_members=3 | q: Komisiju za bodovanje, koja...direktor škole.
+24.2 | o | D | takes the members of the scoring committee from the teachers of the school employed for an indefinite term at the time of the procedure | q: Komisiju za bodovanje čine...neodređeno vrijeme.
+24.3 | c | B | appoints the interview committee of three members | v: count_members=3 | q: Komisiju za intervju, koja...školski odbor.
+24.3 | d | IC | consists of the director and two employees of the school from among teachers or professional associates employed for an indefinite term at the time of the procedure | v: count_employees=2 | q: Komisiju za intervju čine...neodređeno vrijeme.
+24.4 | c | B | appoints the practical work committee of three members | v: count_members=3 | q: Komisiju za praktičan rad, koja...školski odbor.
+24.4 | d | PC | consists of the director and two employees of the school from among teachers of vocational-theoretical or practical teaching of the relevant profession employed for an indefinite term at the time of the procedure | v: count_employees=2 | q: Komisiju za praktičan rad čine...neodređeno vrijeme.
+24.5 | o | B | appoints members of the practical work committee from another school, from among teachers of vocational-theoretical or practical teaching, on the director's proposal | c: the school has too few such teachers
+24.6 | o | D | appoints the committees of st. (3) and (4) temporarily, with the prior approval of the Ministry | c: the school board does not appoint them, and no objective reasons or circumstances account for it | q: Ukoliko školski odbor...odobrenje Ministarstva. | r: čl. 24 st. 3; čl. 24 st. 4
+24.6 | d | SEL | appointed temporarily have all powers of permanent committees and work until the permanent committee is appointed, at most one year | v: period_years_max=1 | q: Tako imenovane komisije...jedne godine.
+24.7 | x | B | appoints a permanent committee before the competition begun by the temporary one has ended, for each post | c: the temporary committee has begun the procedure; the text cites st. (7), since 17/25 the temporary committees are in st. (6) | r: čl. 24 st. 6
+24.8 | d | approval of the Ministry for a temporary committee | concerns only the need for the director to appoint the committee, not in any way the choice of its members | c: the text cites st. (7), since 17/25 the approval is in st. (6) | r: čl. 24 st. 6
+25.1 | o | SC | establishes whether the applicants' documents are timely, complete and correct, and scores the applicants | c: in line with this rulebook and the text of the competition
+25.2 | o | SC | takes over from the director and examines the documents of the applicants immediately after the competition closes
+25.3 | o | SC | rejects late applications and incomplete or otherwise defective documents and eliminates the applicant from the further procedure, recording it in the minutes with the reasons
+25.4 | o | SC | makes an alphabetical list of the applicants who meet the formal legal conditions and delivers it, without points, to the interview committee or the practical work committee, according to the post | c: AM 17/25
+25.5 | o | SC | posts on the school's notice board, at the same time as it delivers the lists to the other committees, the list of applicants who meet the formal legal conditions with their points and the list of those who do not, with the reason, marking the time of posting | c: RE 1/18 | q: Listu kandidata koji...njihovog isticanja. | r: čl. 25 st. 4
+25.5 | p | A | asks the scoring committee, with objections, to review the list within 24 hours of its posting | c: the applicant is dissatisfied; RE 1/18 | v: deadline_hours=24, deadline_from=the moment the lists were posted | q: Nezadovoljni kandidat...svoje primjedbe.
+25.6 | o | SC | examines the request for review without delay, and changes or supplements the list if it finds the objections well founded | c: RE 1/18 | q: Po zaprimanju...traženo preispitivanje. | r: čl. 25 st. 5
+25.6 | o | SC | passes the lists, after the time limit for requests or after changes, to the interview committee, the practical work committee or the committee for the test of professional knowledge, marking what was changed | c: RE 1/18; the committee for the test of professional knowledge no longer exists (17/25) | q: Nakon isteka roka...ili dopunjena. | r: čl. 25 st. 5; čl. 28
+25.7 | o* | SC | keeps minutes of its work, signed by all members, with at least the surname and name of the applicant, the address and place of residence, the points under each criterion and the total points
+25.8 | o | SC | makes a ranking list for each post, with the points under each criterion, after receiving a copy of the minutes of the interview committee or the practical work committee | c: AM 17/25 | q: Nakon zaprimanja...pojedinim kriterijem.
+25.8 | o | SC | delivers the ranking list, signed by all members, to the director | c: PASSIVE | q: Rang-lista se dostavlja...članovi komisije.
+25.9 | o | SC | exports from the application software, in pdf, prints, signs and posts in a visible place in the school the list of applicants who meet the conditions and the minutes of scoring | c: APPDECISION; PASSIVE; IN 12/23
+26.1 | o | IC | carries out the interview, a conversation with the applicant, after receiving the list of čl. 25 st. (4) | r: čl. 25 st. 4
+26.2 | o* | IC | keeps separate minutes for each applicant, signed by all members, with the applicant's surname and name and the name of one parent, the address and place of residence, the content of the interview (the questions of each member), the points given by each member, a short reasoning of each member's points and the total points | c: AM 1/18
+26.3 | o | IC | holds the interviews at the times set by the text of the competition | q: Komisija za intervju...konkursa/oglasa
+26.3 | d | A | loses the right to take part in the further procedure | c: the applicant does not come to the interview at the time set | q: kandidat koji u...oglasnoj proceduri.
+26.3 | o | A | signs, on coming to the interview, a written statement with the number, issuing body and validity of the identity card | q: Prilikom pristupanja...važenja iste.
+26.4 | o | IC | delivers one copy of its minutes to the scoring committee, for the ranking list
+26.5 | d | A | takes only one interview, whose points count for all the posts applied for | c: the applicant applied in the same school for more posts whose conditions they meet
+27.1 | o | PC | carries out the practical work after receiving the list of čl. 25 st. (4) | r: čl. 25 st. 4
+27.2 | o | PC | sets the applicant's practical task, sets and assesses its duration and the quality of the work done, and then scores the applicant
+27.3 | o* | PC | keeps separate minutes for each applicant, signed by all members, with at least the applicant's surname and name and the name of one parent, the address and place of residence, a description of the practical task done, the points given by each member, a short reasoning of each member's points and the total points
+27.4 | o | PC | holds the practical work at the times set by the text of the competition | q: Komisija za praktičan...raspisanog konkursa
+27.4 | d | A | loses the right to take part in the further procedure | c: the applicant does not come to the practical work at the time set | q: kandidat koji u...konkursnoj proceduri.
+27.4 | o | A | signs, on coming to the practical work, a written statement with the number, issuing body and validity of the identity card | q: Prilikom pristupanja...važenja iste.
+27.5 | o | PC | delivers one copy of its minutes to the scoring committee, for the ranking list
+27.6 | d | A | does only one practical work, whose points count for all the posts applied for | c: the applicant applied in the same school for more posts of teacher of practical teaching whose conditions they meet
+29.1 | d | RL | is a document made by the scoring committee for each post announced, with the applicant's points under each criterion and in total | c: AM 1/18
+29.2 | o | D | signs the ranking list beside the members of the scoring committee; the list is certified with the school's stamp | r: čl. 29 st. 1
+29.3 | o | SC | makes a ranking list for each post announced, with all applicants for it, also those who do not meet the formal legal conditions | c: PASSIVE
+29.4 | o | SC | orders the ranking list from the applicant with the most points (first-ranked) to the one with the fewest, and then lists in alphabetical order those who do not meet the formal legal conditions, with the reason for rejection | c: PASSIVE
+29.5 | o | SC | makes the ranking list on the annexed forms: Obrazac 6 (teacher, professional associate, associate), 7 (teacher of practical teaching), 8 (special primary school), 9 (secretary and the associates for economic-financial, legal and administrative affairs), 10 (auxiliary-technical staff) and 11 (administrative-technical staff) | c: AM 1/18; AM 11/26
+29.6 | o | SC | exports the ranking lists from the application software, in pdf, prints, signs and posts them in a visible place in the school, the forms of st. (5) not applying | c: APPDECISION; PASSIVE; IN 12/23 | r: čl. 29 st. 5
+30 | o | D | ensures that the ranking list is posted in a visible place at the entrance to the school, with the date of posting, and stays posted until the time limit for objections ends | c: after receiving the list from the scoring committee; AM 12/23
+31.1 | p | A | lodges an objection (prigovor) against the ranking list with the school board within three days of its posting at the entrance to the school, the day of posting not counted | c: the applicant is dissatisfied with the ranking list | v: deadline_days=3, deadline_from=the day the ranking list was posted at the entrance to the school | q: Kandidat koji je...u ovaj rok.
+31.1 | d | time limit for the objection | ends on the first following working day | c: its last day falls on a Sunday, a public holiday or another non-working day | q: Ukoliko posljednji...radni dan.
+31.2 | o | A | lodges the objection in writing, by post or directly to the school's registry | q: Prigovor se izjavljuje...protokol škole.
+31.2 | d | day of handing the objection to the post | counts as the day of handing it to the school | c: the objection is sent by registered post | q: Ukoliko je prigovor...predaje školi.
+31.3 | p | A | inspects directly the competition documents of the other applicants, in order to lodge an objection | c: the applicant is dissatisfied; the documents may not be taken out of the official room
+31.4 | o | B | considers the objections at urgent sessions called without delay after the time limit for objections ends
+32.1 | c | B | makes one of the decisions of items a to c after considering the objection against the ranking list, by a majority of all its members | v: fraction_above=1/2 | q: ^
+32.1.a | c | B | rejects (odbacuje) the objection | c: it is late, not permitted or lodged by an unauthorised person
+32.1.b | c | B | refuses (odbija) the objection | c: it is unfounded
+32.1.c | c | B | upholds the objection and returns the case for a new procedure
+32.2 | x | B | upholds the objection and alters the ranking list itself | c: after considering the objection on its merits | q: Školski odbor ne može...rang-listu
+32.2 | x | B | makes a decision by which an applicant is hired | q: niti može donijeti...u radni odnos
+32.3 | o | B | instructs the committee that carried out the disputed part, in the reasoning of the decision, how to complete the procedure | c: the board finds the objection well founded and returns the case for a new procedure | q: Ukoliko u postupku...upotpuniti postupak
+32.3 | o | AC | follows the school board's instruction in every respect | q: ista je dužna...školskog odbora
+32.4 | o | D | stays the execution of the school board's decision on the objection and asks the Ministry's opinion on the disputed legal question | c: the director considers that the decision has no legal basis | q: Ukoliko direktor...mišljenje Ministarstva.
+32.4 | o | MIN | delivers a copy of its opinion to the director and the committee concerned | q: Primjerak mišljenja...komisiji škole.
+32.5 | x | BM | takes part in the work and decision on the objection | c: the member is a close relative of the applicant who lodged it | q: U radu i odlučivanju...prigovor izjavio.
+32.5 | d | close relative (bliski srodnik) | is the spouse, child (born in or out of wedlock, adopted, stepchild), father, mother, stepfather, stepmother, adoptive parent, brother, sister, the spouse's father, mother, stepfather, stepmother, adoptive parent, brother and sister, and the child of the spouse's brother or sister | q: Pod bliskim srodnikom...bračnog partnera.
+32.6 | d | BM | includes the president of the school board
+33.1 | o | AC | completes the procedure within two days of the school board's decision upholding the objection | c: an objection of one or more applicants is upheld | v: deadline_days=2, deadline_from=the day of the school board's decision upholding the objection | q: Ukoliko se usvoji...usvojen taj prigovor
+33.1 | o | AC | completes the procedure within two days of receiving the Ministry's opinion on the disputed legal question | c: the director stayed the execution of the school board's decision under čl. 32 st. (4) | v: deadline_days=2, deadline_from=the day the Ministry's opinion was received | q: u slučaju obustavljanja...spornom pravnom pitanju | r: čl. 32 st. 4
+33.2 | o | SC | makes the final ranking list and delivers it to the director | c: the procedure after the objections has been completed
+33.3 | d | RL | also becomes final in the ways of items a and b | q: ^
+33.3.a | d | RL | becomes final when the time limit for objections ends | c: no objection was lodged
+33.3.b | d | RL | becomes final on the day of the school board's decision rejecting or refusing the objection
+33.4 | x | A | lodges an objection against the final ranking list
+34 | o | D | posts the final ranking list for each post in a visible place at the entrance to the school, with the date and hour of posting, and keeps it posted until the procedure ends | c: AM 12/23
+35.1 | c | D | makes the decision selecting the first-ranked applicant and hiring them, once the ranking list is final | q: Po konačnosti rang-liste...u radni odnos
+35.1 | o | D | posts the decision with the final ranking list in a visible place at the entrance to the school and on the school's website (if any), with the date, and keeps it posted until the procedure ends ('treba') | q: koja se, zajedno...oglasne procedure.
+35.2 | o | D | concludes the employment contract with the selected first-ranked applicant within two days of the posting of the decision, the day of posting not counted | v: deadline_days=2, deadline_from=the day the decision on selection was posted
+35.2 | o | AF | concludes the employment contract within two days of the posting of the decision, the day of posting not counted | v: deadline_days=2, deadline_from=the day the decision on selection was posted
+35.3 | o | AF | states in writing, within the time limit of st. (2), whether they accept or decline to conclude the contract | v: deadline_days=2, deadline_from=the day the decision on selection was posted | q: U roku iz stava...zaključivanja ugovora o radu | r: čl. 35 st. 2
+35.3 | o | D | offers the contract to the next-ranked applicant, in the order of the final ranking list | c: the first-ranked applicant makes no statement within the time limit | q: ukoliko se kandidat...konačne rang-liste.
+35.4 | o | AF | delivers the written statement by post, directly to the school's registry or by email
+35.5 | o | AF | scans and signs the statement sent by email and attaches it to the email | q: Pisana izjava koja...prilogu emaila.
+35.5 | d | statement not delivered in the way set by this paragraph | is not considered and counts as not delivered | q: Izjave koje nisu...nisu dostavljene.
+35.6 | p | A | lodges an objection within two days of the posting of the decision at the entrance to the school | c: the director does not select the first-ranked applicant but another from the final ranking list; the applicant took part in the procedure for that post | v: deadline_days=2, deadline_from=the day the decision was posted at the entrance to the school | q: Ukoliko direktor...na ulazu u školu
+35.6 | d | objection of čl. 35 st. (6) | stays the conclusion of the contract until the procedure on it ends | q: kojim prigovorom se...ugovora o radu
+35.7 | c | B | decides on the objection of st. (6), applying čl. 31 and 32 accordingly | r: čl. 35 st. 6; čl. 31; čl. 32
+36.1 | o | AN | states in writing, after receiving the offer, whether they enter employment and conclude the contract | c: offered the contract under čl. 35 st. (3) | r: čl. 35 st. 3
+36.2 | o | D | calls the following next-ranked applicant from the final ranking list and offers them the contract | c: the applicant makes no statement within 24 hours of the sending of the offer | v: deadline_hours=24, deadline_from=the moment the offer was sent
+36.3 | o | D | makes the offer by telephone or email | q: Ponuda direktora škole...telefona ili emaila
+36.3 | o | D | makes an official note of the offer, part of the archive of the procedure, with its date and hour | q: direktor škole dužan...ponuda učinjena.
+36.4 | o | D | has the offer sent by email scanned, signed by the director or a person the director authorises by a special decision, certified with the school's stamp and attached to the email | r: čl. 36 st. 3
+36.5 | o | D | calls the next-ranked applicants, in the order of the final ranking list, until the post is filled | c: PASSIVE
+36.6 | o | D | makes a new decision on selection, putting the earlier one out of force, before concluding the contract with an applicant who is not first-ranked | c: the applicant accepted employment | q: Prije zaključivanja...izabranog kandidata.
+36.6 | o | D | posts the new decision in a visible place at the entrance to the school and on the school's website (if any), with the day and hour, until the procedure ends | c: PASSIVE | q: Nova odluka...oglasne procedure.
+36.7 | p | A | lodges an objection against the new decision within two days of its posting | c: the applicant took part in the procedure for that post; the order of the final ranking list was not respected | v: deadline_days=2, deadline_from=the day the new decision was posted | r: čl. 36 st. 6
+36.7 | d | objection of čl. 36 st. (7) | stays the conclusion of the contract until the procedure on it ends | q: kojim se, do okončanja...ugovora o radu
+36.8 | c | B | decides on the objection of st. (7), applying čl. 31 and 32 accordingly | r: čl. 36 st. 7; čl. 31; čl. 32
+37.1 | o | S | registers the person with whom it concluded an employment contract, without delay, for pension and disability insurance, health insurance and unemployment insurance
+37.2 | d | competition procedure for a post | ends with the conclusion of the employment contract, the employee's start of work and the registration for the insurance of st. (1) | r: čl. 37 st. 1
+38.1 | o | D | concludes the contract for the post of teacher of Catholic or Orthodox religious education with an applicant from the final ranking list on the proposal of the competent church
+38.2 | d | contract for the post of teacher of Catholic or Orthodox religious education | is subject to čl. 35 and 36 accordingly | q: Odredbe članova...pravoslavnog vjeronauka | r: čl. 35; čl. 36
+38.2 | x | S | hires for the post of teacher of Catholic or Orthodox religious education an applicant the competent church does not propose | q: radni odnos u školi...nadležna crkva
+39.1 | o | D | offers the contract to the applicant with the higher average of grades during schooling or studies | c: two or more applicants have the same number of points at the end of the procedure
+39.2 | o | A | delivers the evidence for st. (1) | c: at the school's request | r: čl. 39 st. 1
+40.1 | o | S | hires a trainee as teacher, professional associate or associate in line with the law, this rulebook and other regulations in force
+40.2 | d | hiring of a trainee (prijem pripravnika) | is employment of a person who meets all conditions except the professional exam
+40.3 | x | S | hires as a trainee a person who, after acquiring the profile and level of qualification for teacher, professional associate or associate, has the length of service or work experience needed and relevant for taking the professional exam
+40.4 | o | S | hires a person with shorter service or experience than that needed for the professional exam until they meet the conditions for taking it | c: the person is to be hired as a trainee by the criteria of this rulebook; such hiring is not contrary to the decree on taking the professional exam; PASSIVE | r: Uredba o polaganju stručnog ispita u ustanovama osnovnog i srednjeg obrazovanja na području Tuzlanskog kantona
+41.1 | d | criteria for hiring a trainee | are those of items a to e | c: 12/24 deleted the average of grades and relettered the items | q: ^
+41.1.a | d | criteria for hiring a trainee | count the time from the day of graduation to the day the competition is announced
+41.1.b | d | criteria for hiring a trainee | count the interview
+41.1.c | d | criteria for hiring a trainee | count the practical work
+41.1.d | d | criteria for hiring a trainee | count belonging to one of the veteran categories
+41.1.e | d | criteria for hiring a trainee | count the work obligation
+41.2 | d | SCO | of trainees by the criteria of st. (1) items a), c), d), e) and f) follows accordingly the provisions on scoring teachers, professional associates and associates, according to the school | c: AM 1/18; since 12/24 st. (1) has no item f) and the interview is item b), which this paragraph does not name | r: čl. 41 st. 1
+41.3 | o | S | hires as a trainee the applicant with the most points by the criteria of st. (1) | c: PASSIVE | q: Za pripravnika se...ovog člana. | r: čl. 41 st. 1
+41.3 | o | S | offers the contract to the applicant with the higher average grade during studies | c: two or more applicants have the same number of points; PASSIVE | q: Ukoliko dva ili...tokom studija.
+41.4 | o | AP | delivers the evidence of the average grade during studies | c: at the school's request; IN 12/24
+42 | o | AP | delivers the documents proving the conditions and scoring criteria, in the way the text of the competition sets
+43.1 | o | S | fills the post by the criteria and in the way this rulebook sets for hiring trainees | c: the scoring committee finds that no applicant for teacher, professional associate or associate meets the conditions of the competition, or the applicants who meet them withdraw; AM 12/24
+43.2 | o | A | delivers additional documents for scoring, at the school's request, by post or directly to the school's registry | c: the case of st. (1) | q: U slučaju iz...odgovarajuće bodovanje. … Dodatna dokumentacija...protokol škole | r: čl. 43 st. 1
+43.2 | o | S | sets for the additional documents a time limit of no less than three and no more than five days from its request | v: deadline_days_min=3, deadline_days_max=5, deadline_from=the day the school asked for the documents | q: rok za dostavljanje...dostavljanje dokumentacije.
+43.3 | x | S | fills the post under this article with a person who does not meet all conditions for the post other than the professional exam for independent educational work
+44 | d | RB | its other provisions apply accordingly to matters this chapter on trainees does not regulate
+45 | d | matters this rulebook does not regulate | follow accordingly the regulations in force on primary and secondary education in the Canton
+46.1 | o | S | aligns its general acts with this rulebook within 30 days of its entry into force | v: deadline_days=30, deadline_from=the entry into force of this rulebook
+46.2 | d | law, by-laws and this rulebook | apply in place of the school's general acts on the competition procedure | c: the general acts are contrary to them
+47 | d | mandate of the scoring, interview and practical work committees appointed earlier | ends on the day this rulebook enters into force | q: Danom stupanja...praktičan rad
+47 | o | BO | appoint committees in line with this rulebook within eight days of its entry into force | v: deadline_days=8, deadline_from=the entry into force of this rulebook | q: nadležni organi škole...ovog pravilnika
+48 | o | MIN | sets the programme of the test of professional knowledge for the posts of secretary and associate for economic and financial affairs and publishes it on its website or that of the Government of the Canton | c: AM 1/18; čl. 13, 14 and 28 on the test are deleted by 17/25, this article is not | v: deadline_days=30, deadline_from=the entry into force of this rulebook | r: čl. 13; čl. 14; čl. 28
+49.1 | o | S | delivers to the Ministry, within 15 days of the entry into force of this rulebook, the email address it will use in written communication with applicants under čl. 35 and 36 | v: deadline_days=15, deadline_from=the entry into force of this rulebook | r: čl. 35; čl. 36
+49.2 | o | S | informs the Ministry without delay of a change of its email address and delivers the new one
+49.3 | o | MIN | publishes the official email address of each school on its website or that of the Government of the Canton by the day the competition closes | c: AM 1/18 | r: čl. 49 st. 1
+50 | o | MIN | publishes the forms of čl. 4 and 29 on its website or that of the Government of the Canton by the day the competition is announced | c: AM 1/18 | r: čl. 4; čl. 29
+51.1 | c | MIN | interprets this rulebook, taking into account the opinion of a commission the minister appoints for it
+51.2 | p | D; school (school board; školski odbor) | asks the Ministry for an interpretation; no one else may | q: Zahtjev za tumačenje...školski odbor
+51.2 | o | D; school (school board; školski odbor) | states in the request the facts established in the case, the reasons for asking and its own opinion on the disputed question ('treba') | q: isti treba da sadrži...spornog pitanja.
+51.3 | d | interpretation of the Ministry given at the request of one school | binds all other schools | q: Tumačenje Ministarstva...sve druge škole
+51.3 | o | MIN | publishes the interpretation on its website or delivers it to the schools in another suitable way (email, fax and the like) | c: PASSIVE | q: isto se objavljuje...i sl.).
+51.4 | o | MR | appoints the commission of st. (1), of three civil servants of the Ministry, after this rulebook enters into force | c: the minister named in st. (1); AM 1/18 | v: count_members=3 | r: čl. 51 st. 1
+52 | d | rulebook on the same matter of 2015 (Službene novine TK 9/15, 10/15, 1/16, 3/16, 9/16, 11/16) | ceases to be in force when this rulebook enters into force
+53 | d | RB | enters into force on the day it is made and is to be published in Službene novine Tuzlanskog kantona
+
+@ canton-tuzlanski/pravilnik-o-laksim-i-tezim-povredama-radnih-duznosti-u-srednjim-skolama
+1 | d | RB | regulates minor and serious breaches of work duties, the liability of employees for them, liability for damage, the starting and conduct of the procedure, the measures, the limitation periods and other matters of breaches of duty and material liability of employees in secondary schools ('škola')
+2 | d | E | acquires the rights and duties of employment on the day of starting work
+3 | o | E | carries out the duties of items а to к | q: ^
+3 | o | E | (item а) does their work conscientiously and responsibly | q: @а
+3 | o | E | (item б) carries out the tasks set on time, with discipline and quality, by the rules of the profession and professional responsibility | q: @б
+3 | o | E | (item ц) comes to and leaves work at the prescribed time, and gives the reason for any absence | q: @ц
+3 | o | E | (item д) keeps official secrets | q: @д
+3 | o | E | (item е) keeps to the measures of protection at work | q: @е
+3 | o | E | (item ф) respects the personality of the pupil | q: @ф
+3 | o | E | (item г) reports individual breaches of duty and damage done, keeps records of their work and tasks, and performs the other duties set by law and the school's acts | q: @г
+3 | o | E | (item х) respects the organisation of work of the school and its conditions and rules on contractual and other duties of employment | q: @х
+3 | o | E | (item и) informs the school of important circumstances that affect or could affect the work agreed in the employment contract | q: @и
+3 | o | E | (item ј) informs the school of every kind of potential danger to life and health and of material damage | q: @ј
+3 | o | E | (item к) performs other duties set by law and the school's general acts | q: @к
+4.1 | d | RB | sets the minor breaches of work duties and the measures imposed on a school employee | r: SECLAW
+4.2 | d | minor breaches of work duties (lakše povrede radnih dužnosti) | are those of items а to п | q: ^
+4.2 | x | E | (item а) comes late to work, leaves before working time ends or is absent without justification in the time of compulsory presence, MINOR | q: @а
+4.2 | x | E | (item б) keeps official files or data carelessly, MINOR | q: @б
+4.2 | x | E | (item ц) is absent from work without justification for one working day in a school year, MINOR | v: absence_working_days=1 | q: @ц
+4.2 | x | E | (item д) fails to report shortcomings in protection at work, MINOR | q: @д
+4.2 | x | E | (item е) conceals material damage caused by a pupil or employee, MINOR | q: @е
+4.2 | x | E | (item ф) keeps untidily the records of the work and tasks set by the job description, MINOR | q: @ф
+4.2 | x | E | (item г) has no preparation for teaching, MINOR | q: @г
+4.2 | x | E | (item х) does private work during working time, MINOR | q: @х
+4.2 | x | E | (item и) fails without justification to inform the director or management that they cannot come to work, MINOR | q: @и
+4.2 | x | E | (item ј) behaves improperly to other employees (quarrel, insult and the like), MINOR | q: @ј
+4.2 | x | E | (item к) refuses to show the results of a written test of knowledge to pupils, parents or guardians and the school's pedagogue, MINOR | q: @к
+4.2 | x | E | (item л) refuses to cooperate with parents, professional associates, teachers and other employees, MINOR | q: @л
+4.2 | x | E | (item м) gives incorrect information on the work of the school, in or outside it, MINOR | c: even if no harmful consequences followed | q: @м
+4.2 | x | E | (item н) handles and maintains the school's teaching aids carelessly, MINOR | q: @н
+4.2 | x | E | (item о) dresses unsuitably in school (short clothes and the like), MINOR | q: @о
+4.2 | x | E | (item п) breaches a duty by any other act without the mark of a serious breach, MINOR | q: @п
+5 | d | serious breaches of work duties (teže povrede radnih dužnosti) | are those of items а to з | q: ^
+5 | x | E | (item а) commits a criminal offence at work or in connection with work, SERIOUS | q: @а
+5 | x | E | (item б) endangers or injures the physical or mental integrity of a pupil (corporal punishment, moral, sexual or other abuse), SERIOUS | q: @б
+5 | x | E | (item ц) insults children, pupils or employees repeatedly or in a way that affects the process of education, SERIOUS | q: @ц
+5 | x | E | (item д) expresses national or religious intolerance, SERIOUS | q: @д
+5 | x | E | (item е) incites pupils to use alcoholic drinks, makes it possible, gives them, or does not report their acquisition and use, SERIOUS | q: @е
+5 | x | E | (item ф) incites pupils to use narcotics, makes it possible, gives them, or does not report their acquisition and use, SERIOUS | q: @ф
+5 | x | E | (item г) carries a weapon in the school or its grounds, SERIOUS | q: @г
+5 | x | E | (item х) organises or acts politically on the school's premises, SERIOUS | q: @х
+5 | x | E | (item и) changes without authority data in records or a school document by erasing, adding, crossing out or leaving out data, or misuses the stamp, SERIOUS | q: @и
+5 | x | E | (item ј) destroys, damages, hides or takes out records or a school document, SERIOUS | q: @ј
+5 | x | E | (item к) is absent from work without justification for three working days in a row or five working days in a school year, SERIOUS | v: absence_consecutive_working_days=3, absence_working_days=5 | q: @к
+5 | x | E | (item л) refuses to receive or to show the records to a person supervising the work of the school, SERIOUS | q: @л
+5 | x | E | (item м) gives private lessons (instrukcije) to their own pupils for material gain, SERIOUS | q: @м
+5 | x | E | (item н) abuses the official position or exceeds powers, SERIOUS | q: @н
+5 | x | E | (item о) commits three or more minor breaches in a school year, SERIOUS | v: count_min=3 | q: @о
+5 | x | E | (item п) refuses to carry out the work and tasks of the immediate superior, SERIOUS | q: @п
+5 | x | E | (item р) breaches the rules on protection against fire, explosion, natural disasters and harmful effects of poisonous and other dangerous materials, or does not attend fire protection training and tests, SERIOUS | q: @р
+5 | x | E | (item с) comes to work drunk or under narcotics, or uses alcohol or narcotics on the school's premises, SERIOUS | q: @с
+5 | x | E | (item т) quarrels and provokes a fight and idleness during work, SERIOUS | q: @т
+5 | x | E | (item у) does not carry out the curriculum or the activities of the school's annual work programme, SERIOUS | c: without a justified reason | q: @у
+5 | x | E | (item в) makes available files, pictures, audiovisual recordings and other objects of pornographic content, SERIOUS | q: @в
+5 | x | E | (item з) commits any other breach of a work duty set by law as a breach of duty, SERIOUS | q: @з
+6.1 | d | measures for breaches of work duties | are two | q: ^
+6.1 | d | measures for breaches of work duties | (item а) are the written warning (pismeno upozorenje) | q: @а
+6.1 | d | measures for breaches of work duties | (item б) are the termination of the employment contract (otkaz ugovora o radu) | q: @б
+6.2 | o | D | imposes a written warning for a minor breach of work duties | c: PASSIVE, the director read from čl. 9 st. (9) | r: čl. 9 st. 9
+6.3 | o | D | imposes a written warning also for a serious breach of work duties, to warn the employee that a repeated serious breach brings termination of the contract | c: PASSIVE, the director read from čl. 9 st. (9) | r: čl. 9 st. 9
+6.4 | o | D | states in the written warning the breach for which the employee is considered responsible and the intention to terminate the contract if the employee commits a breach again in the school year | c: PASSIVE, the director read from čl. 9 st. (9) | v: repeat_period=the school year | r: čl. 6 st. 2; čl. 6 st. 3
+6.5 | o | D | imposes termination of the employment contract for a serious breach of work duties | c: a written warning was imposed on the employee before; PASSIVE, the director read from čl. 9 st. (9) | r: čl. 9 st. 9
+6.6 | o | S | delivers the measures of st. (2), (3) and (5) to the employee in person or by post and publishes them on the school's notice board | c: PASSIVE | r: čl. 6 st. 2; čl. 6 st. 3; čl. 6 st. 5
+7.1 | d | organs for carrying out the procedure | are three | q: ^
+7.1 | c | DC | (item а) carries out the procedure for a breach of work duties; its five members are the school secretary as president, the school's pedagogue, the president of the school's trade union branch and two teachers proposed by the teachers' council | v: count_members=5 | c: the director's assistant is president when the procedure is against the secretary | q: @а
+7.1 | c | D | (item б) is the first-instance organ | q: @б
+7.1 | c | B | (item ц) is the second-instance organ | q: @ц
+7.2 | o | B | appoints the disciplinary commission at the beginning of the school year | r: čl. 7 st. 1
+7.3 | d | member of the disciplinary commission | has a mandate of one school year | v: period_school_years=1
+8.1 | p | INI | submits to the director a written initiative with reasons on an employee's breach of duty, on form no. 1
+8.2 | o | D | starts the procedure by submitting a report to the disciplinary commission on form no. 2 | c: after receiving an initiative or learning of the breach | r: čl. 7
+8.3 | o | D | states in the report in particular the employee's name and surname, post, the description and time of the breach and the evidence pointing to it ('treba') | r: čl. 8 st. 2
+9.1 | o | DC | calls the employee in writing, on form no. 3, to respond to the report | c: after receiving the report
+9.2 | c | DC | decides whether to continue or postpone the procedure | c: the employee did not answer the call and did not justify the absence
+9.3 | o | DC | sets the day and hour of the new hearing when it postpones the procedure | c: if possible
+9.4 | o | DCP | opens the procedure by reading the report
+9.5 | o | DCP | calls the employee against whom the report was made to respond to it and present a defence | c: after the report is read
+9.6 | o | DC | takes statements from the employee and from others who can help to end the procedure, and obtains the other documents on the breach | q: Осим узимања изјава...стране запосленика
+9.6 | p | DC | takes other evidence (inspection and the like) | q: те може изводити...увиђај и др
+9.7 | o | DC | keeps minutes of the statements, other evidence and voting on form no. 4 | c: PASSIVE
+9.8 | o | DC | delivers the case with a proposal of the measure to the director | c: after the statements are taken and the other documents obtained
+9.9 | c | D | declares the employee responsible and imposes a written warning, or makes a decision terminating the contract or discontinuing the procedure | c: on the basis of the procedure and the commission's proposal
+9.10 | o | D | takes into account in particular, when imposing a measure, the gravity of the breach and its consequences, the degree of responsibility, the employee's earlier work and conduct, and other circumstances that could affect the kind and level of the measure | c: PASSIVE, the director read from st. (9) | r: čl. 9 st. 9
+9.11 | o | D | gives reasons in the decision of st. (9) and an instruction on legal remedies | r: čl. 9 st. 9
+9.12 | p | E | lodges an objection (prigovor) with the school board within eight days of receiving the decision terminating the contract | v: deadline_days=8, deadline_from=the day the decision was received | q: Против рјешења...пријема рјешења
+9.12 | p | E | brings an action before the competent court within one year of delivery of the decision terminating the contract | v: deadline_years=1, deadline_from=the day the decision on the measure was delivered | q: а може поднијети...изреченој мјери.
+9.13 | d | written warning (pismeno upozorenje) | is valid for one school year | v: period_school_years=1
+9.14 | o | S | delivers the written warning and the decision to the employee in person or by post, puts them in the employee's file and posts them on the school's notice board | c: PASSIVE
+10 | o | D | terminates the employment contract without observing the notice period set by regulation or contract | c: the employee was sentenced by a final judgment to imprisonment for a criminal offence against the constitutional order, humanity and international law, life and body, personal dignity and morality, marriage and family, or official and other responsible duty; 'у трајању дужем од шест мјесеци' stands after the words on rehabilitation, and is read as the length of the sentence; except where rehabilitation under a special programme has occurred; PASSIVE | v: prison_months_above=6
+11.1 | o | D; disciplinary commission (Komisija) | end the procedure and the imposition of the written warning or termination within 15 days of learning of the fact for which the measure is imposed | c: PASSIVE | v: deadline_days=15, deadline_from=the day of learning of the fact for which the measure is imposed
+11.2 | d | time limit of čl. 11 st. (1) | does not run during absence from work for sick leave, paid leave or annual leave | r: čl. 11 st. 1
+12 | x | ET | does work with pupils until the authorised health institution finds that the circumstances have ceased | c: the authorised health institution finds at a medical or systematic examination that the person has an infectious disease or mental illness, is prone to alcoholism or drug addiction or has serious behavioural disorders
+13.1 | p | D | sends the employee for an assessment of working ability | c: a well-founded suspicion that the employee's psychophysical health is impaired so as to reduce working ability substantially
+13.2 | p | E | lodges an objection (prigovor) with the school board against the decision to send them for an assessment | c: the employee is dissatisfied; no time limit is set
+13.3 | d | decision of the school board on the appeal (žalba) of čl. 13 | is final | c: st. (2) calls the remedy an objection (prigovor) | r: čl. 13 st. 2
+13.4 | o | S | offers the employee suitable work by the remaining working ability, in line with the labour law | c: the assessment finds the employee unable to perform duties in education regularly for permanently impaired psychophysical health; PASSIVE | r: FLAB
+14.1 | p | D | removes the employee from work for a serious breach of duty until the procedure ends | c: PASSIVE, the director read from st. (2) | r: čl. 14 st. 2
+14.2 | p | B | makes the decision to remove the employee from work | c: the director does not remove the employee | r: čl. 14 st. 1
+14.3 | p | E | has the right to salary compensation during the removal from work, in line with the labour law and the secondary education law | r: FLAB; SECLAW
+15.1 | o | E | compensates damage caused to the school at work or in connection with work | c: intentionally or with gross negligence
+15.2 | o | E | is liable for the part of the damage they caused | c: several employees caused the damage
+15.3 | o | E | compensates the damage in equal parts with the others, all being deemed equally liable | c: the part each employee of st. (2) caused cannot be established | r: čl. 15 st. 2
+15.4 | o | E | is liable for the damage jointly and severally with the others | c: several employees caused it by a criminal offence with intent
+15.5 | o | E | reimburses the school the amount of the compensation it paid to a third person | c: the employee caused damage to the third person at work or in connection with work intentionally or with gross negligence; the school compensated it
+15.6 | p | E; employer (poslodavac) | conclude a settlement on the damage the employee did to the school
+15.7 | o | D | starts proceedings before a court for compensation of the damage | c: the employee is found liable and will not settle the damage
+15.8 | o | S | compensates the employee, in line with the law | c: the employee suffers an injury or damage at work or in connection with work
+15.9 | o | D; commission on damage (tročlana komisija) | establishes the existence and amount of the damage, the circumstances, who caused it and how it is compensated, in line with this rulebook | r: čl. 17
+16 | o | D | starts the procedure to establish the damage and the employee's liability for it | c: on a report of damage or on the director's own knowledge
+17.1 | o | DMC | establishes in minutes the existence and amount of the damage, the circumstances, who caused it and the manner of compensation | v: count_members=3 | q: Постојање штете...трочлана комисија
+17.1 | c | D | forms the commission of three members | v: count_members=3 | q: трочлана комисија...директор школе
+17.2 | c | D | makes the decision establishing the employee's material liability | c: on the basis of the commission's minutes
+17.3 | o | D | gives reasons in the decision and an instruction on legal remedies | r: čl. 17 st. 2
+18 | o | DMC | sets the amount of damage by the price list and the book value of the damaged thing | c: PASSIVE | q: Висина штете...оштећене ствари
+18 | o | DMC | assesses the damage with the help of experts | c: the price list and book value cannot be used | q: ако то није...помоћ стручњака
+19 | c | CT | decides on the compensation of damage | c: the compensation cannot be obtained under čl. 18 | r: čl. 18
+20 | d | RB | enters into force on the day it is made and is to be published in Službene novine Tuzlanskog kantona
