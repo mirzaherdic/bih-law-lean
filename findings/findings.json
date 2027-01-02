@@ -229135,7 +229135,7 @@
     "title": "Tenant of real estate the Agency for confiscated property in Republika Srpska lets out, with a defect that makes it unusable or that the Agency knew and concealed: no complaint at all (Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom čl. 78 st. 3) vs the lessor answers for defects, and an exclusion is void in these cases (Zakon o obligacionim odnosima čl. 573 st. 1, čl. 576 st. 2)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -229168,7 +229168,12 @@
     ],
     "explanation": "Who: the Agency as lessor. Situation: the Agency lets a temporarily confiscated business space after a public collection of offers; a hidden defect of the installations, which the tenant could not know, makes it unusable. The law on obligations makes the lessor answer (čl. 573 st. 1) and voids an exclusion for a defect that prevents the use, or one the lessor knew and deliberately did not mention (čl. 576 st. 2). The rulebook excludes every later complaint about quality and defects. The Agency cannot both answer and turn the complaint away. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. The confiscation law čl. 52 has the lease concluded 'po tržišnim uslovima' and says nothing on defects. Doubts: (1) 'u viđenom stanju' may cover visible defects only (compare čl. 574 st. 1 of the law), but the sentence names 'sve' complaints and 'eventualnih nedostataka'; (2) čl. 576 st. 2 speaks of a clause of the contract, not of a bylaw. The text of the law on obligations is from an unofficial copy (its meta.json). The same question for a sale is a separate finding. Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
     "found_in": "MH-2953",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4200",
+      "theorem": "BihLaw.Findings.Bih4200.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-3676): BihLaw.Findings.Bih4200.not_genuine. Čl. 573 and 576 stand in the lease chapter of the law on obligations, and čl. 568 of that chapter says: 'Odredbe ove glave neće se primenjivati na zakupe uređene posebnim propisima.' The lease of temporarily confiscated real estate is regulated by law 65/18 čl. 52 and chapter XI of rulebook 91/20, so the chapter does not reach it. The general rule on defects of a performance for consideration (čl. 121 st. 1) takes over the seller's liability, with the ban on excluding a concealed defect (čl. 486 st. 2), only 'ako za određeni slučaj nije što drugo propisano' (st. 3), and the rulebook prescribes something else (not_genuine_general); what is left of čl. 121 can be excluded by contract (čl. 20, 486 st. 1), as the Agency's lease terms do ('u viđenom stanju', rulebook čl. 81 st. 1 tač. 10, čl. 94 st. 10). The rejection rests on an inference: that 'posebni propisi' and 'propisano' take in a bylaw and not only what a law says about defects; the law on obligations writes 'zakon' where it means a law (čl. 20, 23). Read the other way, the collision would be genuine (conflict_if_only_laws_count, conflict_general_if_only_laws_count). The reason does not reach the sale of BIH-4199: the chapter on sales has no clause like čl. 568. The text of the law on obligations is from an unofficial copy (its meta.json)."
   },
   {
     "id": "BIH-4201",
@@ -229206,16 +229211,20 @@
         "quote": "Агенција обавјештава орган надлежан за предају привремено одузете непокретне имовине Агенцији да имовину преда ослобођену од лица и ствари ако: … није поднесен захтјев из става 1. овог члана"
       }
     ],
-    "explanation": "Who: the Agency. Situation: real estate is temporarily confiscated from its owner while a tenant with a lease lives or works in it; the Agency tells the tenant that they have five days to ask for a lease; the tenant asks on the sixth day, before the property is handed over, and offers the market rent. The law has the lease concluded with the existing tenant who asks (čl. 52 st. 2) and allows a public offer only where there is none (st. 3); it sets no time limit. Under the rulebook the request of st. 1 was not filed in time, so the Agency has the property handed over without people and things (st. 5 tač. 1) and may advertise it (čl. 76 st. 1). The same property cannot be let to the tenant in it and be handed over cleared. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. Doubts: (1) čl. 52 st. 1 says that the property 'može' be let: if the Agency may also decide not to let, st. 2 binds it only when it lets, which is the situation taken here; (2) a rulebook on the manner of the work (čl. 49 st. 4) may set an orderly time for a request; but losing a right the law gives is more than manner; (3) 'zahtjev iz stava 1' may be read as any request, late ones included; (4) a cleared property could be let to the former tenant again. Related: BIH-4052 (eviction by the Agency itself). Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
+    "explanation": "Who: the Agency. Situation: real estate is temporarily confiscated from its owner while a tenant with a lease lives or works in it; the Agency tells the tenant that they have five days to ask for a lease; the tenant asks on the sixth day, before the property is handed over, and offers the market rent. The law has the lease concluded with the existing tenant who asks (čl. 52 st. 2) and allows a public offer only where there is none (st. 3); it sets no time limit. Under the rulebook the request of st. 1 was not filed in time, so the Agency has the property handed over without people and things (st. 5 tač. 1) and may advertise it (čl. 76 st. 1). The same property cannot be let to the tenant in it and be handed over cleared. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. Doubts: (1) čl. 52 st. 1 says that the property 'može' be let: if the Agency may also decide not to let, st. 2 binds it only when it lets, which is the situation taken here; (2) a rulebook on the manner of the work (čl. 49 st. 4) may set an orderly time for a request; but losing a right the law gives is more than manner; (3) 'zahtjev iz stava 1' may be read as any request, late ones included; (4) a cleared property could be let to the former tenant again. Related: BIH-4052 (eviction by the Agency itself). Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md. Proved once in MH-3676 (BihLaw.Findings.Bih4201.conflict) on three readings, each with a control: 'zahtjev iz stava 1' is a request within the five days, since otherwise the time limit would have no effect (no_collision_if_any_request); a lease with the existing tenant leaves them in the property, since čl. 74 st. 5 orders the clearing exactly where no lease with the applicant comes about (both_met_if_relet); the Agency lets the property (no_collision_if_not_let). The rulebook does not say that a late tenant loses the right, as it does for an owner who does not sign in time (čl. 75 st. 2, 'smatra se da je odustao'), which speaks for the first control.",
     "found_in": "MH-2953",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4201",
+      "theorem": "BihLaw.Findings.Bih4201.conflict"
+    }
   },
   {
     "id": "BIH-4202",
     "title": "Deposit of the second-ranked bidder when confiscated movables are sold by collecting offers in Republika Srpska: kept if they do not conclude the contract within five days of being called (Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom čl. 55 st. 2 tač. 3), though the deposit must be given back within eight days of the opening of the offers (čl. 55 st. 1), before that time can have passed",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -229262,7 +229271,12 @@
     },
     "explanation": "Who: the Agency. Situation: the offers are opened and ranked on day 0, which ends the procedure of opening (čl. 60 st. 7 tač. 4). The best bidder has five days from the notice (čl. 62 st. 2) and, if they sign, five more to pay (čl. 63 st. 2); only when one of these has passed does the Agency call the second-ranked bidder (čl. 63 st. 4), who then has five days (čl. 63 st. 5). So the earliest day on which the second-ranked bidder can have failed is day 10. On day 8, when čl. 55 st. 1 requires every deposit to be back, none of the exceptions of st. 2 has occurred for that bidder, and the Agency returns it. When the bidder then fails to sign, čl. 55 st. 2 tač. 3 (and čl. 63 st. 5) forbids returning a deposit already returned. The same holds for tač. 4, and for leases in čl. 86 st. 1, 2 tač. 3, 4 with čl. 94 st. 2, 5 to 8, which are not recorded again. Doubts: (1) the main one: st. 2 may be read as an exception that lets the Agency keep the deposits of the first two until it knows; the text ties st. 1 to eight days and makes no such provision; where the second-ranked bidder is never called, keeping it past day 8 breaches st. 1; (2) 'ne vraća se' may mean that the right to the deposit is lost, so that the Agency could claim it back; (3) a best bidder who withdraws by an early declaration is not one of the cases of čl. 63 st. 1 and 3; if the Agency may still call the second one at once, the failure can come before day 8. Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
     "found_in": "MH-2953",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4202",
+      "theorem": "BihLaw.Findings.Bih4202.not_defect"
+    },
+    "rejected_reason": "The duty can be met wherever it governs, proved in Lean (MH-3676): BihLaw.Findings.Bih4202.not_defect. Čl. 55 st. 2 names cases of st. 1 in the same article and the same words ('vraća se', 'ne vraća se'), so it is its exception. Where the best bidder uses up their five days, every case of tač. 3 comes after day 8; if the deposit had to be back by then, the exception would take nothing out of st. 1 there. So it also lets the Agency hold the second-ranked bidder's deposit while the ground can still arise, and an Agency that holds it complies. St. 1 keeps the other bidders (keeps_cases). This is an inference, the one of docs/method/conflicts.md for a ban and a permission for one of its cases in one article; no words say how long the deposit may be held. Side by side, the two paragraphs would make the duty impossible (impossible_if_side_by_side). The form on losing the right to the deposit states both paragraphs together (čl. 53 st. 1 tač. 7, čl. 55 st. 3). The same holds for tač. 4 and for leases (čl. 86, 94)."
   },
   {
     "id": "BIH-4203",
@@ -229300,9 +229314,13 @@
         "quote": "Ималац легитимације враћа легитимацију у случају престанка радног односа, привременог удаљења са посла или распоређивања на радно мјесто за које се не издаје легитимација."
       }
     ],
-    "explanation": "Who: the Agency and its employee. Situation: a senior associate for the management of confiscated property is moved to another post, for instance one in charge of the Agency's store (rulebook 91/20 čl. 18 st. 3), where they still take over and keep confiscated property. The law has a card issued to all employees who do such work (čl. 7 st. 3) and leaves only its content and look to a rulebook (st. 4). The rulebook lists four posts ('i to') and has the card given back on a move to a post for which none is issued. The employee cannot both have the card and have given it back; rulebook 91/20 čl. 5 st. 3 tač. 1 has the official who takes property over show it. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. Doubts: (1) the list may only say which posts do this work under the Agency's organisation, so that no other post does; the Agency's rulebook on organisation is not in the corpus and the situation depends on it; (2) the effect is small. Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
+    "explanation": "Who: the Agency and its employee. Situation: a senior associate for the management of confiscated property is moved to another post, for instance one in charge of the Agency's store (rulebook 91/20 čl. 18 st. 3), where they still take over and keep confiscated property. The law has a card issued to all employees who do such work (čl. 7 st. 3) and leaves only its content and look to a rulebook (st. 4). The rulebook lists four posts ('i to') and has the card given back on a move to a post for which none is issued. The employee cannot both have the card and have given it back; rulebook 91/20 čl. 5 st. 3 tač. 1 has the official who takes property over show it. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. Doubts: (1) the list may only say which posts do this work under the Agency's organisation, so that no other post does; the Agency's rulebook on organisation is not in the corpus and the situation depends on it; (2) the effect is small. Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md. Proved once in MH-3676 (BihLaw.Findings.Bih4203.conflict). Storage and keeping is management by the law's own words (čl. 8 st. 2), so an employee in charge of the store does such work whatever the post is called; that somebody outside the four posts has that work remains an assumption about the Agency's organisation, and without it nothing collides (no_collision_if_only_listed_posts).",
     "found_in": "MH-2953",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4203",
+      "theorem": "BihLaw.Findings.Bih4203.conflict"
+    }
   },
   {
     "id": "BIH-4204",

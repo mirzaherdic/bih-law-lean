@@ -3,7 +3,7 @@
   "title": "Tenant of real estate the Agency for confiscated property in Republika Srpska lets out, with a defect that makes it unusable or that the Agency knew and concealed: no complaint at all (Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom čl. 78 st. 3) vs the lessor answers for defects, and an exclusion is void in these cases (Zakon o obligacionim odnosima čl. 573 st. 1, čl. 576 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Who: the Agency as lessor. Situation: the Agency lets a temporarily confiscated business space after a public collection of offers; a hidden defect of the installations, which the tenant could not know, makes it unusable. The law on obligations makes the lessor answer (čl. 573 st. 1) and voids an exclusion for a defect that prevents the use, or one the lessor knew and deliberately did not mention (čl. 576 st. 2). The rulebook excludes every later complaint about quality and defects. The Agency cannot both answer and turn the complaint away. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. The confiscation law čl. 52 has the lease concluded 'po tržišnim uslovima' and says nothing on defects. Doubts: (1) 'u viđenom stanju' may cover visible defects only (compare čl. 574 st. 1 of the law), but the sentence names 'sve' complaints and 'eventualnih nedostataka'; (2) čl. 576 st. 2 speaks of a clause of the contract, not of a bylaw. The text of the law on obligations is from an unofficial copy (its meta.json). The same question for a sale is a separate finding. Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
   "found_in": "MH-2953",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4200",
+    "theorem": "BihLaw.Findings.Bih4200.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-3676): BihLaw.Findings.Bih4200.not_genuine. Čl. 573 and 576 stand in the lease chapter of the law on obligations, and čl. 568 of that chapter says: 'Odredbe ove glave neće se primenjivati na zakupe uređene posebnim propisima.' The lease of temporarily confiscated real estate is regulated by law 65/18 čl. 52 and chapter XI of rulebook 91/20, so the chapter does not reach it. The general rule on defects of a performance for consideration (čl. 121 st. 1) takes over the seller's liability, with the ban on excluding a concealed defect (čl. 486 st. 2), only 'ako za određeni slučaj nije što drugo propisano' (st. 3), and the rulebook prescribes something else (not_genuine_general); what is left of čl. 121 can be excluded by contract (čl. 20, 486 st. 1), as the Agency's lease terms do ('u viđenom stanju', rulebook čl. 81 st. 1 tač. 10, čl. 94 st. 10). The rejection rests on an inference: that 'posebni propisi' and 'propisano' take in a bylaw and not only what a law says about defects; the law on obligations writes 'zakon' where it means a law (čl. 20, 23). Read the other way, the collision would be genuine (conflict_if_only_laws_count, conflict_general_if_only_laws_count). The reason does not reach the sale of BIH-4199: the chapter on sales has no clause like čl. 568. The text of the law on obligations is from an unofficial copy (its meta.json)."
 }

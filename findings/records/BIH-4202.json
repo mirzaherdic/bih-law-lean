@@ -3,7 +3,7 @@
   "title": "Deposit of the second-ranked bidder when confiscated movables are sold by collecting offers in Republika Srpska: kept if they do not conclude the contract within five days of being called (Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom čl. 55 st. 2 tač. 3), though the deposit must be given back within eight days of the opening of the offers (čl. 55 st. 1), before that time can have passed",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -50,5 +50,10 @@
   },
   "explanation": "Who: the Agency. Situation: the offers are opened and ranked on day 0, which ends the procedure of opening (čl. 60 st. 7 tač. 4). The best bidder has five days from the notice (čl. 62 st. 2) and, if they sign, five more to pay (čl. 63 st. 2); only when one of these has passed does the Agency call the second-ranked bidder (čl. 63 st. 4), who then has five days (čl. 63 st. 5). So the earliest day on which the second-ranked bidder can have failed is day 10. On day 8, when čl. 55 st. 1 requires every deposit to be back, none of the exceptions of st. 2 has occurred for that bidder, and the Agency returns it. When the bidder then fails to sign, čl. 55 st. 2 tač. 3 (and čl. 63 st. 5) forbids returning a deposit already returned. The same holds for tač. 4, and for leases in čl. 86 st. 1, 2 tač. 3, 4 with čl. 94 st. 2, 5 to 8, which are not recorded again. Doubts: (1) the main one: st. 2 may be read as an exception that lets the Agency keep the deposits of the first two until it knows; the text ties st. 1 to eight days and makes no such provision; where the second-ranked bidder is never called, keeping it past day 8 breaches st. 1; (2) 'ne vraća se' may mean that the right to the deposit is lost, so that the Agency could claim it back; (3) a best bidder who withdraws by an early declaration is not one of the cases of čl. 63 st. 1 and 3; if the Agency may still call the second one at once, the failure can come before day 8. Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
   "found_in": "MH-2953",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4202",
+    "theorem": "BihLaw.Findings.Bih4202.not_defect"
+  },
+  "rejected_reason": "The duty can be met wherever it governs, proved in Lean (MH-3676): BihLaw.Findings.Bih4202.not_defect. Čl. 55 st. 2 names cases of st. 1 in the same article and the same words ('vraća se', 'ne vraća se'), so it is its exception. Where the best bidder uses up their five days, every case of tač. 3 comes after day 8; if the deposit had to be back by then, the exception would take nothing out of st. 1 there. So it also lets the Agency hold the second-ranked bidder's deposit while the ground can still arise, and an Agency that holds it complies. St. 1 keeps the other bidders (keeps_cases). This is an inference, the one of docs/method/conflicts.md for a ban and a permission for one of its cases in one article; no words say how long the deposit may be held. Side by side, the two paragraphs would make the duty impossible (impossible_if_side_by_side). The form on losing the right to the deposit states both paragraphs together (čl. 53 st. 1 tač. 7, čl. 55 st. 3). The same holds for tač. 4 and for leases (čl. 86, 94)."
 }

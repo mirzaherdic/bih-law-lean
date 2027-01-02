@@ -25,6 +25,8 @@ Short names: **C** the law on the confiscation of property derived from crime (6
 | BIH-4202 | R 55(2) tač. 3 / 55(1) | `impossible_duty`: is (2) a leave to keep the deposit longer |
 | BIH-4203 | K 2(2), 6(1) / C 7(3) | do other posts manage confiscated property |
 
+Outcome of MH-3676: BIH-4200 rejected (O 568 and 121(3) give way to special regulations), BIH-4202 rejected (55(2) is an exception that covers the time until the ground is known), BIH-4201 and BIH-4203 proved once.
+
 ## The leads of the issue and of the extraction
 
 | Lead | Outcome |

@@ -75,6 +75,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     power, after which nothing is asked. Prove both; without words that decide, the finding stays a `candidate`. A deadline for deciding an appeal the act orders to be decided is another matter (BIH-3344).
   - **A duty to send something to a recipient described by a relation** (the court 'na čijem području zavještalac ima prebivalište', the institution that holds the information) is owed where there is such a recipient: no impossible duty
     where there is none (BIH-2023, 2111, 3958, rejected). An inference: prove the duty without the relation as a control. It does not reach a duty owed in every case, such as a tax, that only lacks a way to perform it (BIH-0608, 0612, 0613, certified).
+  - **Something to be returned by a day, and 'ne vraća se' on a ground that arises later** (the second-ranked bidder's deposit, RS rulebook 91/20 čl. 55; MH-3676, BIH-4202, rejected): in one article the second paragraph is an
+    exception, and where its cases come after the day it also covers the time until the ground is known. No impossible duty. An inference: prove the paragraphs side by side as a control.
   - `BihLaw/DefectsDemo.lean` proves the fixtures BIH-9002 (under 18 and at least 65) and BIH-9003 (a certificate issued
     only after the entry it must be enclosed for) and their repaired versions not defective;
     `scripts/audit/test_audit.py` shows the defect proofs fail on the repaired norms.
