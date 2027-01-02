@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3242 · Four FBiH bylaws ingested (62 articles): increased service 26/19 with 13/20 and 63/25, funeral costs 47/18 (incomplete: of 48/22 only the change quoted in Službeni glasnik BiH 43/24), the Institute's rulebook of 2020 (transcribed), aid for newborns 36/24 (24/25 not found); 2 lint entries; norms MH-3580, search MH-3581
 - 2027-01-01 · MH-2948 · Searched the free legal aid laws of Unsko-sanski, Bosansko-podrinjski and Hercegovačko-neretvanski kanton within themselves and against the FBiH procedure laws: 14 candidates (BIH-4025 to 4038), four schedules; certify MH-3538 to 3540.
 - 2027-01-02 · MH-3243 · Norms of the FBiH laws on parent carers 75/21 (94) and on the pensions of members of the armed forces 81/23 (10), and of the annulled law 25/22 as earlier law only (11); all articles and paragraphs read. Candidate search: MH-3248
 - 2027-01-01 · MH-2844 · Finite cases, thresholds and gaps settled in the rest of the ten cantonal public order laws: 14 schedules, five candidates (BIH-4056 to BIH-4060: shouting and music from a balcony in USK and TK, epidemic orders broken in a group in Kanton 10, a second ban in HNK), certify MH-3548

@@ -1,0 +1,34 @@
+{
+  "title": "Pravilnik o naknadi pogrebnih troškova u slučaju smrti korisnika mirovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 47/18, 48/22, 2/25, 21/26",
+  "source_urls": [
+    "https://www.fzmiopio.ba/wp-content/uploads/2026/01/pravilnik_pogrebni_troskovi_47_18.pdf",
+    "https://www.fzmiopio.ba/wp-content/uploads/2026/01/Odluka_ustavnog_suda_pogrebnmi_2024.pdf",
+    "https://www.fzmiopio.ba/wp-content/uploads/2026/01/pravilnik_pogrebni_troskovi_izmjena_02_25.pdf",
+    "https://www.fzmiopio.ba/wp-content/uploads/2026/03/pravilnik_pogrebni_sl_novine_21_26.pdf"
+  ],
+  "fetched_at": "2027-01-02T00:01:24Z",
+  "consolidated": false,
+  "articles": 14,
+  "notes": [
+    "**Incomplete: 48/22 was not found.** Službene novine FBiH 48/22 (17. 6. 2022) published two amending rulebooks, UOFZ-172/22 of 24. 2. 2022 ('izmjena') and UOFZ-190/22 of 4. 4. 2022 ('izmjene i dopune'). Only one change is known, from the decision of the Constitutional Court of BiH U-5/24 (Službeni glasnik BiH 43/24), point 13, which quotes čl. 2 whole and čl. 3 st. 1 in the wording with 48/22 (the Court's own unofficial consolidation): čl. 2 st. 2 now speaks of a pensioner 'koji je pravo na mirovinu ostvario u Federalnom zavodu' (47/18: 'kojem je Federalni zavod vršio isplatu mirovine') and adds payment from the single treasury account. It is applied here from that quotation. The other paragraphs of čl. 2 and čl. 3 st. 1 are quoted there as 47/18 printed them.",
+    "**Not certain, because 48/22 may have changed them**: čl. 1, 4, 5, 6, 7 (st. 1, 3, 4), 8 and 10 to 14, and the form. Čl. 3, 7 st. 2 and 9 were replaced later (2/25, 21/26), so 48/22 no longer matters there. Do not certify a finding on an uncertain provision without the text of 48/22.",
+    "Rulebook of the management board of the Federal Pension Institute under čl. 147 st. 3 of the Zakon o penzijskom i invalidskom osiguranju (13/18, corpus/fbih/zakon-o-penzijskom-i-invalidskom-osiguranju), no. UOFZ-554/18 of 27. 2. 2018, annex of the Government's consent, Službene novine Federacije BiH 47/18 (15. 6. 2018, act 884); in force on the eighth day after publication (čl. 14), by our count 23. 6. 2018. (MH-3242)",
+    "2/25 (15. 1. 2025, act 35, UOFZ-531/24) deleted čl. 2 st. 3 and replaced čl. 9; 21/26 (19. 3. 2026, act 507, UOFZ-172/26) replaced čl. 3, čl. 7 st. 2 and čl. 9 st. 1; each in force on the day of publication, without a transitional rule. Čl. 9 st. 2 of 2/25 (originals or certified copies) stays. 2/25 čl. 3: the form is to be aligned with its čl. 2.",
+    "Constitutional Court of BiH, U-5/24 of 30. 5. 2024 (Službeni glasnik BiH 43/24, 21. 6. 2024; read in MH-3242) repealed čl. 2 st. 3 (the pensioner had to reside in the Federation or Brčko at death) and the same condition in čl. 147 st. 1 of the law, as contrary to čl. II/4 of the Constitution and čl. 1 of Protocol 12. 2/25 has since deleted the paragraph, so the text here is without it.",
+    "Text: the Croatian print of the gazette issues the Pension Institute posts (PDFs with a text layer); the issue prints the rulebook of 2018 in Croatian only, its preamble in Bosnian, so the amendments are applied in their Croatian print. 2/25 and 21/26 were read in Bosnian too, where the title is 'Pravilnik o naknadi pogrebnih troškova u slučaju smrti korisnika penzije'. Differences there: the Bosnian 21/26 writes 'matični broj korisnika' (Croatian 'osobni broj korisnika', čl. 7 st. 2).",
+    "The act numbers no paragraph and cites them by position ('stavka 2. ovog članka', čl. 7).",
+    "The form (čl. 7) is not in the issue's text and not in articles.jsonl.",
+    "Act lists of Službene novine FBiH to 101/26 (gazette_toc.py --gazette fbih, MH-3037, 2026-12-29; not conclusive: 2012/072, 2018/090, 2019/059, 2019/061, 2022/004, 2022/005): 48/22, 2/25 and 21/26, no other amending act; 37/22 and 100/24 print only the Government's consents.",
+    "Printed as they are: '27.02.2018. godine godine' (preamble), 'su uzimaju' (čl. 10), the missing closing quotation mark (čl. 14 st. 2), 'broj: 38/03 i 86/15' (preamble).",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-pravilnik-o-naknadi-pogrebnih-troskova-u-slucaju-smrti-korisnika-penzije.json; every inserted text was found in the amending act's page): 48/22 (as quoted in U-5/24, Službeni glasnik BiH 43/24, point 13): replace_paragraph čl. 2; 2/25 čl. 1: delete_paragraph čl. 2; 2/25 čl. 2: replace_article čl. 9; 21/26 čl. 1: replace_article čl. 3; 21/26 čl. 2: replace_paragraph čl. 7; 21/26 čl. 3: replace_paragraph čl. 9."
+  ],
+  "published": {
+    "issue": "47/18",
+    "date": "2018-06-15",
+    "source": "act lists of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3037)"
+  },
+  "paragraphs_by_position": true
+}

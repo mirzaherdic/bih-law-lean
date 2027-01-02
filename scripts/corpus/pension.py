@@ -72,7 +72,8 @@ FBIH_NOTES = [
     "čl. 79, 80 and on 19/22 čl. 9, U-34/25 of 29. 1. 2026 (pid=1001) one on čl. 46 st. 1. "
     "Constitutional Court of BiH, U-5/24 (30 May 2024, Službeni glasnik BiH 43/24 "
     "of 21 June 2024) removed from čl. 147 st. 1 the words 'sa prebivalištem u Federaciji ili Distriktu Brčko "
-    "Bosne i Hercegovine' (the Court's overview of rulings on FBiH acts, ustavnisud.ba, read 2026-12-23); 6/26 "
+    "Bosne i Hercegovine' (the Court's overview of rulings on FBiH acts, ustavnisud.ba, read 2026-12-23; the decision "
+    "itself read in the gazette in MH-3242: it also repealed čl. 2 st. 3 of the rulebook on funeral costs, 47/18); 6/26 "
     "čl. 12 has since replaced čl. 147 st. 1 without them.",
     "Readings of 90/21: čl. 1 replaces '0,5', '0,041666' and '0,001388' in čl. 44 st. 5 by '1', '0,083332' and "
     "'0,002777', so the text reads '… iznose 1 bodova, …' (as the edit gives). čl. 2 replaces čl. 144 ('mijenja se i "

@@ -1,0 +1,30 @@
+{
+  "title": "Pravilnik o radnim mjestima na kojima se staž osiguranja računa sa uvećanim trajanjem, postupku utvrđivanja i postupku revizije radnih mjesta na kojima se staž osiguranja računa sa uvećanim trajanjem",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 26/19, 13/20, 63/25",
+  "source_urls": [
+    "https://www.fzmiopio.ba/wp-content/uploads/2026/01/pravilnik_radni_staz_uvecano_trajanje_26_19.pdf",
+    "https://www.fzmiopio.ba/wp-content/uploads/2026/01/pravilnik_radni_staz_uvecano_trajanje_13_20.pdf",
+    "https://www.fzmiopio.ba/wp-content/uploads/2026/01/pravilnik_radni_staz_uvecano_trajanje_63_25.pdf"
+  ],
+  "fetched_at": "2027-01-02T00:01:22Z",
+  "consolidated": false,
+  "articles": 27,
+  "notes": [
+    "Rulebook of the Federal Minister of Labour and Social Policy under čl. 33 st. 1 of the Zakon o penzijskom i invalidskom osiguranju (13/18, corpus/fbih/zakon-o-penzijskom-i-invalidskom-osiguranju), no. 04-02/3-514/19 of 1. 4. 2019, Službene novine Federacije BiH 26/19 (19. 4. 2019); in force on the eighth day after publication (čl. 27), by our count 27. 4. 2019. (MH-3242)",
+    "13/20 (19. 2. 2020, act 220) changed čl. 6 st. 1 and added st. 6, in force on the eighth day after publication, by our count 27. 2. 2020; 63/25 (20. 8. 2025, act 1403) added čl. 20 st. 2, in force the next day, 21. 8. 2025. Neither has a transitional rule.",
+    "Text: the Bosnian print in the gazette issues the Pension Institute posts (PDFs with a text layer), also for both amendments. No official consolidated text was found. The Serbian print of 26/19 was seen; the Croatian and Serbian prints were not compared word for word.",
+    "13/20 čl. 1 adds its first words right after 'tehničke opremljenosti' with no comma; they stand so here.",
+    "Čl. 20: the gazette prints the kinds of decision as '(1)' to '(4)' under an unnumbered sentence. They are kept as list items of that sentence, which 63/25 cites as 'stav (1)'; the paragraph it adds is the '(2)' after them.",
+    "Čl. 26 repeals only 64/12. It says nothing of the Pension Institute's own rulebook on the procedure for these jobs (96/18, 98/18), whose text was not found.",
+    "Act lists of Službene novine FBiH to 101/26 (gazette_toc.py --gazette fbih, MH-3037, 2026-12-29; not conclusive: 2012/072, 2018/090, 2019/059, 2019/061, 2022/004, 2022/005): 13/20 and 63/25, no other amending act.",
+    "Printed as they are: 'opšim i posbenim' (čl. 5 b), 'zašite' (čl. 10 c), 'obavljanju poslove' (čl. 8), 'priznavavnje' (čl. 15), 'uvećanimm' (čl. 16 st. 1), 'uvjeta za uvećanim stažom' (čl. 19 st. 3), 'instituacija' (čl. 18 st. 2), '31. aprila 1992. godine' (čl. 22 st. 1; the Serbian print has the same day).",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-pravilnik-o-radnim-mjestima-na-kojima-se-staz-osiguranja-racuna-sa-uvecanim-trajanjem-postupku-utvrdjivanja-i-postupku-revizije-radnih-mjesta.json; every inserted text was found in the amending act's page): 13/20 čl. 1 st. 1: replace čl. 6; 13/20 čl. 1 st. 1: replace čl. 6; 13/20 čl. 1 st. 1: replace čl. 6; 13/20 čl. 1 st. 2: insert_paragraph čl. 6; 63/25 čl. 1: insert_paragraph čl. 20."
+  ],
+  "published": {
+    "issue": "26/19",
+    "date": "2019-04-19",
+    "source": "act lists of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-3037)"
+  }
+}

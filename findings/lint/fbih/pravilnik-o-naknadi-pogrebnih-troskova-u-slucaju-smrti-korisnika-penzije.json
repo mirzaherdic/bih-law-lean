@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00641",
+  "category": "repeated_word",
+  "act": "fbih/pravilnik-o-naknadi-pogrebnih-troskova-u-slucaju-smrti-korisnika-penzije",
+  "article": "preambula",
+  "quote": "godine godine",
+  "target": "'godine' twice",
+  "word": "godine",
+  "paragraph": 1,
+  "offset": 424,
+  "evidence": "'godine godine' in preambula, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihPravilnikONaknadiPogrebnihTroskovaUSlucajuSmrtiKorisnika.lint_00641",
+  "found_in": "MH-3242"
+ }
+]

@@ -4,7 +4,7 @@ Part of `corpus/sources/fbih.md`, which names the other parts. The pension laws 
 
 ## Bylaws on pensions and social protection: found and not found (MH-3037)
 
-Searched on 2026-12-29. Nothing was ingested here; the texts found are for MH-3242.
+Searched on 2026-12-29. Nothing was ingested here; the texts found were ingested in MH-3242 (below).
 
 **Found.** Files of the Pension Institute are under `https://www.fzmiopio.ba/wp-content/uploads/`, listed on `https://www.fzmiopio.ba/dokumenti/propisi/`; most are whole gazette issues.
 
@@ -38,3 +38,14 @@ Searched on 2026-12-29. Nothing was ingested here; the texts found are for MH-32
 - Web searches gave none of these. The gazette's own texts need a subscription. **Not conclusive**: the Wayback Machine refused the list requests (429, not repeated); `fmbi.gov.ba` restricts its REST API (not worked around).
 - **Access**: the sites were read with a browser User-Agent. One plain `curl` request each to `fzmiopio.ba`, `fmbi.gov.ba`, `imvzs.ba` and `fbihvlada.gov.ba` the same day also answered 200, unlike earlier records. The Institute's files are listed by `/wp-json/wp/v2/media?per_page=100&page=N&media_type=application` (the first eight pages were read).
 - **Act lists** 2011 to 101/26 (`gazette_toc.py --gazette fbih`): by title, no other amendment of the five acts of the Ministry, the Institute and the Government above. Issues without a conclusive list: 2012/072, 2018/090, 2019/059, 2019/061, 2022/004, 2022/005. Decisions on increased service at single employers are many and were left out, as are the yearly adjustment decisions.
+
+## Bylaws on increased service, funeral costs and aid for newborns: ingested (MH-3242)
+
+Ingested on 2027-01-01 by `scripts/corpus/fbih_pension_bylaws.py` from the files of the table above; every PDF had the SHA-256 given there.
+
+- **`corpus/fbih/pravilnik-o-radnim-mjestima-na-kojima-se-staz-osiguranja-racuna-sa-uvecanim-trajanjem-postupku-utvrdjivanja-i-postupku-revizije-radnih-mjesta`**: 26/19, Bosnian print, with 13/20 and 63/25 applied.
+- **`corpus/fbih/pravilnik-o-naknadi-pogrebnih-troskova-u-slucaju-smrti-korisnika-penzije`**: 47/18 (Croatian; the issue has no other print of the rulebook) with the Croatian prints of 2/25 and 21/26.
+- **48/22, one change recovered.** The decision U-5/24 (Službeni glasnik BiH 43/24), point 13, quotes čl. 2 and čl. 3 st. 1 in the wording with 48/22: čl. 2 st. 2 differs from 47/18 and is applied from there. What else 48/22 changed is unknown; the `meta.json` notes list the provisions this leaves uncertain.
+- **`corpus/fbih/pravilnik-o-postupanju-instituta-za-medicinsko-vjestacenje-u-postupku-utvrdjivanja-i-revizije-radnih-mjesta-sa-uvecanim-stazom`**: transcribed from the scan (CCITT G4, `scripts/corpus/g4.py`). The address now answers 302 to `/dok/3005226f-….pdf` (`curl -L`).
+- **`corpus/fbih/uredba-o-isplati-novcane-pomoci-porodiljama-za-novorodjeno-dijete-u-federaciji-bosne-i-hercegovine`**: 36/24 from the Government's register. 24/25 is not applied.
+- **43/24 and the pension law**: the law's `meta.json` already noted the judgment from the Court's overview; the decision itself is now read. 6/26 čl. 12 has since replaced čl. 147 st. 1.

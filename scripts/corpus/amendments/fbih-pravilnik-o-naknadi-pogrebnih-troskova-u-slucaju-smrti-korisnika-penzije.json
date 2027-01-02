@@ -1,0 +1,59 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "48/22 (as quoted in U-5/24, Službeni glasnik BiH 43/24, point 13)",
+  "article": "čl. 2",
+  "paragraph": 2,
+  "expect": "Umrli korisnik po osnovi",
+  "text": "Umrli korisnik, po osnovi čije smrti se ostvaruje naknada, je korisnik mirovine koji je pravo na mirovinu ostvario u Federalnom zavodu i čija smrt je nastupila u vremenu od 01.03.2018. (dan stupanja na snagu Zakona o mirovinskom i invalidskom osiguranju - \"Službene novine Federacije BiH\", broj 13/2018), a isplata naknade se vrši sa Jedinstvenog računa riznice."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "2/25 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 3,
+  "expect": "Naknada pripada za slučaj"
+ },
+ {
+  "op": "replace_article",
+  "by": "2/25 čl. 2",
+  "article": "čl. 9",
+  "expect": "Uz zahtjev je potrebno",
+  "paragraphs": [
+   "Uz zahtjev je potrebno priložiti:\n- Izvod iz matične knjige vjenčanih - kada zahtjev podnosi supružnik umrlog korisnika\n- Odgovarajuća pravomoćna sudska odluka u kojoj se utvrđuje status izvanbračnog partnera, s naznačenom klauzulom pravomoćnosti\n- Dokaz o srodstvu s umrlim korisnikom mirovine - kada zahtjev ne podnosi supružnik umrlog korisnika, nego drugi član uže obitelji umrlog korisnika mirovine\n- Punomoć - ako se zahtjev podnosi po punomoćniku\n- Računi o troškovima pogreba (izdani od pravnog subjekta registriranog za pogrebne i srodne djelatnosti)\n- Potvrda banke o transakcijskom broju bankovnog računa podnositelja zahtjeva.",
+   "Dokumentacija iz stavka 1. ovog članka prilaže se u izvorniku ili ovjerenoj preslici."
+  ],
+  "inserts": [
+   "Uz zahtjev je potrebno priložiti:\n- Izvod iz matične knjige vjenčanih - kada zahtjev podnosi supružnik umrlog korisnika\n- Odgovarajuća pravomoćna sudska odluka u kojoj se utvrđuje status izvanbračnog partnera, s naznačenom klauzulom pravomoćnosti\n- Dokaz o srodstvu s umrlim korisnikom mirovine - kada zahtjev ne podnosi supružnik umrlog korisnika, nego drugi član uže obitelji umrlog korisnika mirovine\n- Punomoć - ako se zahtjev podnosi po punomoćniku\n- Računi o troškovima pogreba (izdani od pravnog subjekta registriranog za pogrebne i srodne djelatnosti)\n- Potvrda banke o transakcijskom broju bankovnog računa podnositelja zahtjeva.",
+   "Dokumentacija iz stavka 1. ovog članka prilaže se u izvorniku ili ovjerenoj preslici."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "21/26 čl. 1",
+  "article": "čl. 3",
+  "expect": "Pravo na naknadu ima",
+  "paragraphs": [
+   "U slučaju smrti korisnika mirovine kojemu je mirovina isplaćivana u Federaciji ili Brčko Distriktu Bosne i Hercegovine, fizičkoj osobi koja izmiri troškove pogreba pripada naknada pogrebnih troškova u visini prosječne mirovine isplaćene u mjesecu prije smrti korisnika mirovine."
+  ],
+  "inserts": [
+   "U slučaju smrti korisnika mirovine kojemu je mirovina isplaćivana u Federaciji ili Brčko Distriktu Bosne i Hercegovine, fizičkoj osobi koja izmiri troškove pogreba pripada naknada pogrebnih troškova u visini prosječne mirovine isplaćene u mjesecu prije smrti korisnika mirovine."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "21/26 čl. 2",
+  "article": "čl. 7",
+  "paragraph": 2,
+  "expect": "Zahtjev sadrži",
+  "text": "Zahtjev sadrži sljedeće elemente:\n- podaci o podnositelju zahtjeva (prezime i ime, ime roditelja, jedinstveni matični broj - JMB, adresa prebivališta, podaci o banci i računu podnositelja zahtjeva, kontakt telefon)\n- podaci o umrlom korisniku mirovine (prezime i ime, adresa prebivališta, jedinstveni matični broj - JMB, datum smrti, osobni broj korisnika)."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "21/26 čl. 3",
+  "article": "čl. 9",
+  "paragraph": 1,
+  "expect": "Uz zahtjev",
+  "text": "Uz zahtjev je potrebno priložiti:\n- Punomoć - ako se zahtjev podnosi po punomoćniku\n- Računi o troškovima pogreba/sahrane (izdan/i od pravnog subjekta registriranog/registrovanog za pogrebne i srodne djelatnosti)\n- Potvrda banke o transakcijskom broju bankovnog računa podnositelja/podnosioca zahtjeva."
+ }
+]

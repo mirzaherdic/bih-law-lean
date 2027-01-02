@@ -1,0 +1,19 @@
+[
+ {
+  "id": "LINT-00642",
+  "category": "impossible_date",
+  "act": "fbih/pravilnik-o-radnim-mjestima-na-kojima-se-staz-osiguranja-racuna-sa-uvecanim-trajanjem-postupku-utvrdjivanja-i-postupku-revizije-radnih-mjesta",
+  "article": "čl. 22",
+  "quote": "31. aprila 1992",
+  "target": "31. 4. 1992.",
+  "date": {
+   "day": 31,
+   "month": 4,
+   "year": 1992
+  },
+  "evidence": "'31. aprila 1992' reads as day 31 of month 4 of 1992; 30 days in month 4 of 1992.",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.FbihPravilnikORadnimMjestimaNaKojimaSeStazOsiguranjaRacunaSa.lint_00642",
+  "found_in": "MH-3242"
+ }
+]

@@ -49302,7 +49302,7 @@ Who: the Central Bank. Witness: it buys six-month treasury bills of the governme
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **7** · broken internal reference: **248** · impossible date: **1** · reference to a deleted provision: **52** · repeated word: **86**
+Total: broken reference to another act: **7** · broken internal reference: **248** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **87**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -50064,6 +50064,12 @@ broken internal reference: 1
 
 - LINT-00204 (probable, broken internal reference) čl. 19: “tačke f) stava (1) ovoga člana” → čl. 19 st. 1 tač. f. fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite čl. 19 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point f. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.FbihPravilnikOMinimalnimStandardimaZaPruzanjeUslugaSocijalno.lint_00204`
 
+### corpus/fbih/pravilnik-o-naknadi-pogrebnih-troskova-u-slucaju-smrti-korisnika-penzije
+
+repeated word: 1
+
+- LINT-00641 (probable, repeated word) preambula: “godine godine”. 'godine godine' in preambula, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihPravilnikONaknadiPogrebnihTroskovaUSlucajuSmrtiKorisnika.lint_00641`
+
 ### corpus/fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu
 
 repeated word: 1
@@ -50087,6 +50093,12 @@ broken internal reference: 1
 broken internal reference: 1
 
 - LINT-00182 (certain, broken internal reference) čl. 10: “članom 4. stav (3) ovog pravilnika” → čl. 4 st. 3. fbih/pravilnik-o-postupku-izdavanja-garancija čl. 4 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.FbihPravilnikOPostupkuIzdavanjaGarancija.lint_00182`
+
+### corpus/fbih/pravilnik-o-radnim-mjestima-na-kojima-se-staz-osiguranja-racuna-sa-uvecanim-trajanjem-postupku-utvrdjivanja-i-postupku-revizije-radnih-mjesta
+
+impossible date: 1
+
+- LINT-00642 (certain, impossible date) čl. 22: “31. aprila 1992”. '31. aprila 1992' reads as day 31 of month 4 of 1992; 30 days in month 4 of 1992. Lean: `BihLaw.Lint.Generated.FbihPravilnikORadnimMjestimaNaKojimaSeStazOsiguranjaRacunaSa.lint_00642`
 
 ### corpus/fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika
 
