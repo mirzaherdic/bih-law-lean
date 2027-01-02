@@ -329,6 +329,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o socijalnoj zaštiti (MH-3056) | `notes/rs--social-protection.md` |
 | Employment mediation and unemployment rights (MH-3250) | `notes/rs--social-protection.md` |
 | Veterans, war invalids and families of fallen veterans, čl. 1 to 78 (MH-3256) | `notes/rs--social-protection.md` |
+| Zakon o pravima boraca, vojnih invalida i porodica poginulih boraca, čl. 79 to 134 (MH-3257) | `notes/rs--social-protection.md` |
 | Laws on student standard, student organising and pupil standard, with six rulebooks (MH-3168) | `notes/rs--student-and-pupil-standard.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
 | Law on obligations applied in the District (MH-2320) | `notes/brcko.md` |

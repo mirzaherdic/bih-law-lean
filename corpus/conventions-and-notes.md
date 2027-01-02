@@ -265,6 +265,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Bylaws on child and maternity allowances and on health insurance of the uninsured (MH-3302, Kanton 10) | `conventions/social-protection.md` |
 | Brčko laws on social protection, child protection and parent carers (MH-3265, 20/20 with 27/25, 7/26, 37/25) | `conventions/social-protection.md` |
 | The RS veterans' law (MH-3256, 134/11 to 67/26) | `conventions/social-protection.md` |
+| The RS veterans' law, procedure and final provisions (MH-3257, 134/11) | `conventions/social-protection.md` |
 | Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for the tax laws) | `conventions/tax.md` |
 | State law on free zones (MH-2242, 99/09) | `conventions/tax.md` |
 | Law on the Indirect Taxation Authority (MH-1514, state 89/05; Bosnian) | `conventions/tax.md` |

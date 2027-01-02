@@ -117,3 +117,27 @@ Leads seen while reading, not searched and not findings:
 - **Extramarital partner**: čl. 13 st. 2 asks for children together, čl. 63 st. 2 tač. a for no spouse or a spouse without parental right; čl. 13 st. 1 tač. a names only the spouse.
 - **Child of a fallen veteran**: čl. 77 gives priority only to a beneficiary of the family disability benefit, čl. 60 tač. lj to every family member.
 - **Health insurance**: čl. 34, 51 and 68 against the insured persons and the exemptions from participation in `rs/zakon-o-obaveznom-zdravstvenom-osiguranju`; čl. 35 (double service) against `rs/zakon-o-penzijskom-i-invalidskom-osiguranju`.
+
+## Zakon o pravima boraca, vojnih invalida i porodica poginulih boraca, čl. 79 to 134 (MH-3257)
+
+Act: `rs/zakon-o-pravima-boraca-vojnih-invalida-i-porodica-poginulih-boraca-odbrambeno-otadzbinskog-rata-republike-srpske` (134/11 to 67/26); 201 norms on use and end of rights, procedure, compensation, supervision, penalties and final provisions
+(čl. 1 to 78: MH-3256). Written by `scripts/corpus/rs_veterans_norms.py` from `rs_veterans_norms/79.txt`. Čl. 105 is deleted. Every paragraph has a norm, every item of a list a norm of its own (čl. 129 st. 1: among the conditions).
+
+- **Čl. 128 has two paragraphs '(4)'**: `#cl-128-4` is the one of 31/25 (all evidence), `#cl-128` the older one (statements are not sufficient), which no `st.` reaches. The BiH Constitutional Court's decision on it (U-6/20) is known from the `meta.json` notes only.
+- **Čl. 102 st. 3**: the reference to čl. 40 st. 3 is deduced, not read (correction 9/12); the norm says so. Do not rest a finding on it.
+- **The body is often not named** ('utvrđuje se', 'odbaciće se', 'može se ukinuti'). The norm then binds the first-instance authority (for čl. 104 the supervisory or competent authority, for čl. 96 the Ministry) with the condition "the text names no actor (passive)". That addressee is our reading: do not rest a conflict on it alone.
+- **'Ovaj zakon' in čl. 126 st. 3, 130a, 131a and 131b**, written by 40/12 or 49/26, may mean the amending law; a condition says so. The time limits of čl. 130a depend on it.
+- **Three ways to remove a decision** are kept apart as the text does: `revoke (ukinuti)`, `annul (poništiti)`, `declare void (oglasiti ništavim)`.
+
+Leads seen while reading, not searched and not findings:
+
+- Čl. 128: the two paragraphs '(4)' against each other; čl. 127 st. 4 also admits statements of the party and witnesses, in the review of a certificate.
+- Čl. 124 st. 1 tač. b fines enforcement before the review, citing čl. 98 st. 3, by which review suspends enforcement only for three kinds of decision; čl. 108 st. 1 and 2 order the authority to enforce. Tač. a fines a delay 'u roku' while čl. 98 st. 6 sets no time limit.
+- Čl. 130 st. 1 rejects every claim based on military service before 17 August 1990; čl. 2 st. 4 makes fighters of the antifascist and liberation wars of the 20th century veterans under this Law.
+- Čl. 130 st. 1 (to 31 December 2005) and čl. 128 (to 19 June 1996) against the peacetime grounds of čl. 2 st. 3 and čl. 7, which have no end date.
+- References that do not fit: čl. 112 st. 3 ('rok iz stava 1', the period is in st. 2), čl. 127 st. 6 ('revidiranog uvjerenja iz stava 3', the review is in st. 1), čl. 131 st. 1 and 131a (čl. 31 st. 4, which the article no longer has).
+- Čl. 91 st. 4 gives certificates on the facts of čl. 88 st. 2, 89 and 90 to the Ministry from the day the records are taken over, st. 5 those of čl. 88 st. 2 and 89 with no such day.
+- Čl. 80 st. 2 makes a beneficiary paid through a legal representative renew an authorisation, which a legal representative does not hold; by čl. 81 st. 4 the payment stops when it is not renewed.
+- Čl. 87 st. 3, 98 st. 3, 100, 103 and 104 (effect of the appeal, no administrative dispute, reopening, removal after the time limits) against `rs/zakon-o-opstem-upravnom-postupku` and `rs/zakon-o-upravnim-sporovima`.
+- Čl. 83 and 112 (limitation) against `rs/zakon-o-obligacionim-odnosima`; čl. 114 st. 1 (up to the whole payment withheld, without consent) against the limits of `rs/zakon-o-izvrsnom-postupku`; the fines of čl. 124 against `rs/zakon-o-prekrsajima-republike-srpske`.
+- Čl. 84 st. 2 ends the rights of a spouse deprived of parental right, with no such rule for a parent, adoptive parent or stepparent.
