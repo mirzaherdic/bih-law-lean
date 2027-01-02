@@ -13,6 +13,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `docs/method/conflicts--convictions.md`: what a criminal code lets follow from a conviction (state, RS, FBiH): bars on rights and posts.
 `docs/method/conflicts--lists-of-documents.md`: a bylaw's list of papers for a request against its law or the procedure law.
 `docs/method/conflicts--taxes-and-contributions.md`: taxes and contributions: the priority clause of the indirect tax procedure law, the RS laws on contributions and on profit tax.
+`docs/method/conflicts--cantonal-laws.md`: cantonal laws beside a federal law: rights, conditions and bases, bars on criminal proceedings, appeal periods, free legal aid.
 
 ## What counts as a conflict
 
@@ -182,54 +183,6 @@ FBiH Zakon o lovstvu čl. 54 against a canton's list of prohibited weapons. Deci
   Both laws then limit the person side by side. An inference: prove the rule as a free permission as a control.
 - **Show that some conduct within the activity keeps both**, not only that the person can stay away; if none does, say so and look again.
 
-## Cantonal laws beside a federal law
-
-Decided in MH-2460 on the labour laws of two cantons:
-
-- **'Na osnovu njega donesenih propisa' in a federal law** does not take in a cantonal law where the federal law calls that 'propis kantona' (BIH-3725, 3726, rejected). An inference: prove the other reading as a control.
-- **'Do donošenja propisa' of a canton** fills a gap: it does not reach a matter an older cantonal law still regulates (BIH-3720, rejected). An inference too: the same control.
-
-- **A cantonal law on the execution of the budget against the FBiH Zakon o radu** (MH-2704, BIH-2495, proved twice, left a `candidate`): čl. 1 gives way to a 'drugi zakon'. BIH-1320 keeps a cantonal *general labour law* out of it, not
-  a cantonal special law. Whether a budget law that withholds the calculation of a salary 'drugačije određuje' its payment is open: prove the pair as settled if it does, as a control.
-
-- **A cantonal law that gives a right 'u skladu sa Zakonom o …' of the Federation, beside its own general bars** (Kanton Sarajevo social protection law čl. 6, 7, 45; MH-3070, BIH-2622, 2623, proved once): the words may bring in the federal
-  conditions or not, and no clause decides. Prove both; the finding stays a `candidate`. Look for the canton's own bylaw first: where it applies the federal rule (the base of payments, BIH-2624, rejected), that supports the reference.
-- **A federal law that gives 'sva prava propisana zakonima … kantona'** (FBiH veterans' law čl. 20a; Posavina Canton age limit and household, MH-3744, BIH-4322, 4323, proved once): the rights themselves, or with the canton's conditions.
-  No clause decides. Prove both; the finding stays a `candidate`. Date the witness: a child of a veteran killed by 23. 12. 1996 is over 25 today.
-
-- **A cantonal benefit for unemployed mothers beside the federal one** (52/22; MH-3743, BIH-4313 to 4315, proved once): where conditions, amount, time limit and centre are those of the federal law and the canton mentions no other benefit, it is the federal right (čl. 10 st. 2, 29
-  st. 2, 45), not an additional one (čl. 10 st. 3). An inference: prove the other reading as a control. Where the canton gives more, it may be one. The agreements on social insurance that čl. 9 st. 2 asks for are in `corpus/state/`; whether one covers 'isto pravo' is an `OpenTerm`.
-
-- **A federal right whose conditions are left to the canton** ('Uvjeti i postupak … uređuju se propisom kantona', FBiH 36/99 čl. 26 st. 3; MH-3776, BIH-4370, proved once): grant the canton all its ordinary conditions (income, no double right) in the federal
-  norm's `scope`, and ask only whether one of them replaces the need the federal law itself names. An inference: prove as a control that nothing collides if any condition may be added; the finding stays a `candidate`.
-- **A cantonal social protection law against a federal right** (MH-3746): a cantonal condition on a right whose conditions the federal law fixes itself collides (BIH-4329, as BIH-2125), unless the canton's payment is a further right of its own. Where the
-  federal law gives the right 'u skladu sa posebnim zakonom' (Zakon o radu čl. 68; BIH-3996, 4331, 4332), whether that law may leave a worker with nothing, and whether another payer may owe it, is open: prove each as a control. Each proved once.
-  So is whether the cantonal law is a 'drugi zakon' of its čl. 1, and, where the canton's article names only one group ('žena-majka', the time of the leave), whether its silence on the others refuses them or leaves a right
-  not carried out (MH-3777, BIH-4376, 4377, proved once): two more controls.
-- **A cantonal list of rights that leaves one out** (BIH-4334, rejected) refuses nothing where it has no 'samo' and the canton's law has the rights carried out under the federal law too. An inference: prove the closed list as a control.
-
-- **A condition that may belong to one place or to two** ('prebivalište odnosno boravište u posljednjih šest mjeseci', TK; MH-3751, BIH-4383, rejected): read the amending law that wrote the words. What it put in as one group
-  ('odnosno boravište u posljednjih 6 mjeseci') keeps its condition to itself. An inference: prove the other reading as a control.
-
-- **Supplementary rights of veterans** (Tuzlanski kanton; MH-3754, BIH-4396, 4397, rejected): where the cantonal law gives its rights 'као допунска, уз права' of the federal laws, a condition or exclusion of 'право из става (1)' closes only the canton's
-  own right, and the federal one stays beside it. An inference: prove the exclusion of every such right as a control. It does not reach a cantonal law that regulates the federal right itself (BIH-2125), nor a power to publish or a bar after a conviction.
-
-### A cantonal law that bars criminal proceedings
-
-Decided in MH-1985 on weapons handed in voluntarily (BIH-2776, 2777, 2778, proved once):
-
-- **'Osim ako zakonom nije drugačije propisano' (FBiH ZKP čl. 18) does not take in a cantonal law for an offence of the Krivični zakon**: KZ čl. 122 st. 2 leaves freeing from prosecution for those to the Parliament of the Federation, and gives
-  a canton only the offences of its own laws. So first ask whose offence it is: for the canton's own, nothing collides. An inference (a standing rule may be no 'amnestija'): prove the pair as settled if any law counts, as a control.
-- **ZKP čl. 228 st. 1 does not meet a bar on proceedings**: a report starts none. It meets only a rule that tells the police not to act on the offence.
-
-### Another appeal period in a cantonal law
-
-FBiH Zakon o upravnom postupku čl. 227 st. 1: 15 days 'ako zakonom nije drugačije određeno'. Looked at in MH-2662 (BIH-0381, 0382, 0383, 0396, 0606, all left open):
-
-- **Whether a cantonal law is such a 'zakon' is open**, and it is the whole question of these pairs. Čl. 2 and 3 said 'zakonom' in 2/98; 48/99 made it 'federalnim zakonom' there and left čl. 227 and 222 st. 2 alone. That speaks for both readings.
-- **Leave such a pair a `candidate` without `lean`** until a judgment or a lawyer's reading decides it. If yes, reject by the express clause; if no, the conflict is genuine. It is no `OpenTerm`.
-- **It does not reach** the day the period starts (čl. 227 st. 2: BIH-0934) or a conclusion (čl. 220 st. 2: BIH-0933), which have no such reservation, nor a 'prigovor' (BIH-1190).
-
 ## 'Smatra se' with and without a proviso on proof
 
 One law deems a fact ('smatra se da je …') 'ako … drugačije ne dokaže', the other deems the same fact without the proviso. Decided in MH-1627 (BIH-1324, rejected):
@@ -343,14 +296,6 @@ State Zakon o zaštiti i dobrobiti životinja (25/09) against the FBiH Zakon o l
 
 - **A hunt according to the hunting law** is an exception from the general bans of čl. 4: čl. 13 tač. a names that law for killing game, čl. 22 leaves the manner of hunting to special rules. Not from a ban that says 'u lovu' (tač. j).
 - **'Ukloniti' a dog or cat** names a result, not killing: it is met through the hygiene service.
-
-## Free legal aid in the cantons
-
-Decided in MH-3537 for Kanton 10 and Županija Posavska; other cantons have the same model text (BIH-4027, 4178, 4182; BIH-4031, 4032, 4174). Compare each law's own words first:
-
-- **Means of a household member who is the opponent** (Kanton 10 čl. 14 st. 3, 4; BIH-4021, rejected): the paragraph that leaves them out limits the bar for members of means too, since only the bar counts a member's property. An inference. If
-  it reached only the income test, the bar would stand beside it and nothing would collide either. Prove both, and the two side by side as a control.
-- **Repayment from improved means against no repayment after a lost case** (BIH-4023, 4024, proved once): losing may only give no duty by itself, or free the loser from every duty. The words point to neither for certain. Prove both as controls.
 
 ## A waiver of the act's own duty
 

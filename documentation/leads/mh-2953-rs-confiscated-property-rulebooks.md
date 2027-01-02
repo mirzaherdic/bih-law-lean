@@ -27,6 +27,8 @@ Short names: **C** the law on the confiscation of property derived from crime (6
 
 Outcome of MH-3676: BIH-4200 rejected (O 568 and 121(3) give way to special regulations), BIH-4202 rejected (55(2) is an exception that covers the time until the ground is known), BIH-4201 and BIH-4203 proved once.
 
+Outcome of MH-3944 (cross-check): BIH-4203 certified; BIH-4201 proved twice and left a candidate, since no words decide whether the lease must leave the tenant in the property.
+
 ## The leads of the issue and of the extraction
 
 | Lead | Outcome |

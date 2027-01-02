@@ -103,6 +103,7 @@ The deliver skill's step 2 says which modules each issue type reads; a tooling i
 | `docs/method/conflicts--constitutions-and-elections.md` | Its part on constitutions and the election law: read it too when a norm is of a constitution or the election law |
 | `docs/method/conflicts--data-protection.md` | Its part on the state data protection law of 2025 |
 | `docs/method/conflicts--taxes-and-contributions.md` | Its part on taxes and contributions: read it too when a norm is of a tax law or a law on contributions |
+| `docs/method/conflicts--cantonal-laws.md` | Its part on cantonal laws beside a federal law, and free legal aid in the cantons: read it too when a norm is of a cantonal law |
 | `docs/method/conflicts--two-decisions.md` | Its part on two laws that give a decision, consent or form to two bodies |
 | `docs/method/conflicts--lists-of-documents.md` | Its part on a bylaw's list of papers to enclose: read it too when a norm says what is enclosed with a request |
 | `docs/method/conflicts--convictions.md` | Its part on what a criminal code lets follow from a conviction: bars on rights and posts |

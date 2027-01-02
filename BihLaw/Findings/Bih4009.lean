@@ -22,7 +22,9 @@ that the council is bound, and in BIH-2664 the penalty comes at the end of disci
 duty and no such proceeding. It is an inference, no express clause; on the other reading nothing collides (`no_conflict_if_not_consequence`).
 
 Modelling choices.
-* 'Proglašen krivim': every judgment that finds guilt, whatever follows: prison, a fine, a suspended sentence, a court admonition, a remitted punishment.
+* 'Proglašen krivim': every judgment that finds guilt, whatever follows: prison, a fine, a suspended sentence, a remitted punishment (Zakon o krivičnom
+  postupku FBiH čl. 300). Not a court admonition: it is given by a ruling whose operative part names only the admonition and the offence (čl. 356 st. 1,
+  čl. 357 st. 2). Corrected in the cross-check MH-3947; the module first counted it in. No witness rests on it.
 * 'Zdravlja ljudi i imovine' is read as two chapters of KZ ('protiv zdravlja ljudi', 'protiv imovine'). It may mean something else (KZ also has a chapter
   'protiv opće sigurnosti ljudi i imovine'); the witness is an offence against 'život i tijelo', so nothing rests on it.
 * The duty is modelled only while the conviction is not deleted (KZ čl. 125 st. 7), in favour of no conflict.
@@ -74,12 +76,12 @@ def federalOn (r : Reading) : Norm Employee Measure := onEmployee (federalUnder 
 /-- The offences both laws list. -/
 def Listed (c : Chapter) : Prop := c ≠ .other
 
-/-- The shape of the two paragraphs (quoted above). Conditions: employed in the school; finally found guilty, whatever the sanction; an offence of a listed
-chapter of KZ; the conviction not deleted. Compliant: the employment is ended because of it. -/
+/-- The shape of the two paragraphs (quoted above). Conditions: employed in the school; finally found guilty, whatever the sanction (a court admonition
+is no such judgment); an offence of a listed chapter of KZ; the conviction not deleted. Compliant: the employment is ended because of it. -/
 def endOfEmployment (src : Source) : Norm Employee Measure :=
   { source := src
     enacted := 20240605
-    scope := fun e => e.person.employed = true ∧ Listed e.chapter ∧ ¬ e.person.conviction.Deleted
+    scope := fun e => e.person.employed = true ∧ e.person.conviction.sanction ≠ .admonition ∧ Listed e.chapter ∧ ¬ e.person.conviction.Deleted
     deontic := .duty fun _ m => EndsEmployment m }
 
 /-- Primary schools, čl. 77 st. 9. -/
@@ -94,11 +96,11 @@ def secondary : Norm Employee Measure :=
     { jurisdiction := .canton "Zapadnohercegovački", rank := .law, act := "Zakon o odgoju i obrazovanju u srednjoj školi",
       gazette := "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24, 13/24 (ispravka)", article := "čl. 86 st. 9" }
 
-/-- Every adult employee with an offence of a listed chapter, a sanction KZ čl. 117 st. 2 names and a conviction not deleted is a genuine conflict. -/
+/-- Every adult employee with an offence of a listed chapter, a sanction KZ čl. 117 st. 2 names (a court admonition aside) and a conviction not deleted is a genuine conflict. -/
 theorem genuineAt {src : Source} (canton : String) (hj : src.jurisdiction = .canton canton) (e : Employee) (he : e.person.employed = true)
-    (hl : Listed e.chapter) (hs : e.person.conviction.sanction.NoConsequence) (hd : ¬ e.person.conviction.Deleted)
+    (hg : e.person.conviction.sanction ≠ .admonition) (hl : Listed e.chapter) (hs : e.person.conviction.sanction.NoConsequence) (hd : ¬ e.person.conviction.Deleted)
     (hy : e.person.specialLawForYoung = false) : GenuineConflictAt (federalOn taken) (endOfEmployment src) e := by
-  refine ⟨⟨⟨⟨rfl, rfl, hs, .inl he⟩, ?_⟩, Norm.applies_of_no_exceptions rfl ⟨he, hl, hd⟩, ?_⟩,
+  refine ⟨⟨⟨⟨rfl, rfl, hs, .inl he⟩, ?_⟩, Norm.applies_of_no_exceptions rfl ⟨he, hg, hl, hd⟩, ?_⟩,
     unsettled_of_order_ne (by show Jurisdiction.fbih ≠ src.jurisdiction; rw [hj]; exact Jurisdiction.noConfusion) id id⟩
   · intro x hx
     simp only [federalOn, onEmployee, federalUnder, List.map_cons, List.map_nil, List.mem_cons, List.not_mem_nil, or_false] at hx
@@ -113,27 +115,27 @@ theorem genuineAt {src : Source} (canton : String) (hj : src.jurisdiction = .can
 def teacher (s : Sanction) : Employee :=
   { person := { convictedOfTheft false s with maxPrisonMonths := 12 }, chapter := .lifeAndBody }
 
-theorem teacher_genuineAt {src : Source} (hj : src.jurisdiction = .canton "Zapadnohercegovački") (s : Sanction) (hs : s.NoConsequence) :
+theorem teacher_genuineAt {src : Source} (hj : src.jurisdiction = .canton "Zapadnohercegovački") (s : Sanction) (hg : s ≠ .admonition) (hs : s.NoConsequence) :
     GenuineConflictAt (federalOn taken) (endOfEmployment src) (teacher s) :=
-  genuineAt _ hj _ rfl (by simp [Listed, teacher]) hs (convictedOfTheft_not_deleted false s) rfl
+  genuineAt _ hj _ rfl hg (by simp [Listed, teacher]) hs (convictedOfTheft_not_deleted false s) rfl
 
 /-- The witness in words: a teacher of a primary school, an adult, is fined for light bodily injury by a judgment that has just become final. They were 'pravomoćno
 proglašen krivim' for an offence against life and body, so čl. 77 st. 9 orders the school board to end the employment; KZ čl. 117 st. 2 with čl. 118 st. 1
 tač. b lets no such consequence follow a fine. -/
 theorem conflict : GenuineConflict (federalOn taken) primary :=
-  ⟨_, teacher_genuineAt rfl .fine trivial⟩
+  ⟨_, teacher_genuineAt rfl .fine (by decide) trivial⟩
 
 /-- The same teacher with a suspended sentence. -/
 theorem conflict_suspended : GenuineConflict (federalOn taken) primary :=
-  ⟨_, teacher_genuineAt rfl .suspended trivial⟩
+  ⟨_, teacher_genuineAt rfl .suspended (by decide) trivial⟩
 
 /-- The same for a teacher of a secondary school who is fined (čl. 86 st. 9). -/
 theorem conflict_secondary : GenuineConflict (federalOn taken) secondary :=
-  ⟨_, teacher_genuineAt rfl .fine trivial⟩
+  ⟨_, teacher_genuineAt rfl .fine (by decide) trivial⟩
 
 /-- And with a suspended sentence. -/
 theorem conflict_secondary_suspended : GenuineConflict (federalOn taken) secondary :=
-  ⟨_, teacher_genuineAt rfl .suspended trivial⟩
+  ⟨_, teacher_genuineAt rfl .suspended (by decide) trivial⟩
 
 /-! ## Where nothing collides, and the readings not taken -/
 

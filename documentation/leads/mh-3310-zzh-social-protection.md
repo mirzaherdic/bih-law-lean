@@ -38,6 +38,8 @@ MH-3789: BIH-4457, 4458, 4461 and 4462 are proved once, BIH-4465 is rejected (tw
 
 All pairs with 60/23 share one doubt: are 'prava utvrđena ovim Zakonom' the federal rights or separate cantonal ones (60/23 čl. 4)?
 
+Decided in MH-3788: BIH-4455, 4459, 4460, 4463 proved once, BIH-4456 rejected (čl. 136 st. 2 names who sets the base, not its height). The shared doubt is taken as 'the same rights' there, an inference with the other reading as a control.
+
 ## The leads of the issue
 
 - **Čl. 21 item 2**: BIH-4472.

@@ -3,7 +3,7 @@
   "title": "Base of the civilian war victims' allowances, West Herzegovina Canton: set by the cantonal Government (Zakon o socijalnoj zaštiti čl. 136 st. 2) vs 70 % of the base in the federal rules on veterans (FBiH Zakon o zaštiti civilnih žrtava rata čl. 16)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -54,5 +54,6 @@
   ],
   "explanation": "Who: the body that calculates the personal disability allowance, the care allowance and the family disability allowance. The federal law fixes the base by law, tied to the veterans' base; the cantonal law has the Government decide it on the Ministry's proposal, with no tie to anything. Doubt for the certify session: the Government could set the very amount of čl. 16, and then both are honoured; the collision is between leaving the base to a decision (čl. 136 st. 2) and fixing it, and it is certain only once the Government has set another amount. No decision of the Government on the base was found in the corpus. If that reading prevails, reject. Same right: the cantonal law still regulates the allowances the federal law names (its čl. 135), with no reference to 60/23. Doubt shared by all pairs with 60/23: 'prava utvrđena ovim Zakonom' may be read as separate rights the canton gives from its own means beside the federal ones (60/23 čl. 4 lets cantons widen them); then nothing collides. Against it: čl. 4 speaks of widening the federal rights, čl. 11 st. 2 has items a) to e) exercised 'po ovom zakonu', and both laws exclude drawing the same right twice (čl. 8 st. 1; 60/23 čl. 6 st. 1). Priority: a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months from 17. 8. 2023 to align their rules (čl. 56), which 8/26 did not do. That names the norm to apply but does not settle a pair across legal orders. Texts: the gazette print of 60/23; the cantonal law consolidated by the project from the gazette.",
   "found_in": "MH-3310",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "No collision, proved in Lean (MH-3788): BihLaw.Findings.Bih4456.not_genuine. Čl. 136 st. 2 of the cantonal law says who sets the base (the Government, on the Ministry's proposal) and nothing on its height; čl. 16 of 60/23 says how high it is and not by what act a canton puts it into figures. A decision that sets 70 % of the veterans' base honours both (compatible). What can collide with čl. 16 is a decision of the Government that sets another figure; none is in the corpus: the Odluka 8/08 (last amended 3/25) sets the bases of the permanent social support and of the benefit while waiting for employment, and none for čl. 136. This is an inference: 'utvrđuje' carries no words on a free choice, and a power is used within the laws. Control, the reading not taken: if st. 2 let the Government set any base, the canton would allow what the federal law rules out (conflict_if_free_choice)."
 }

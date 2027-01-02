@@ -3,7 +3,7 @@
   "title": "Rulebook on the fund for special operations of the RS Special Prosecutor's Department: an official secret (Zakon o suzbijanju korupcije čl. 17 st. 2) vs general acts of state bodies are published before they enter into force (Ustav Republike Srpske čl. 109 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -52,12 +52,17 @@
       "quote": "Javno tužilaštvo je samostalan državni organ"
     }
   ],
-  "explanation": "Formalized and proved in MH-3546 (BihLaw.Findings.Bih4051.conflict : GenuineConflict). Who: the chief public prosecutor of Republika Srpska, who issues the rulebook on the use of the cash fund for special operations. Čl. 17 and čl. 31 tač. 3 have the rulebook issued and applied; čl. 17 st. 2 makes the whole of it an official secret, so its text may not be made public (Krivični zakonik čl. 323). Čl. 109 st. 2 of the Constitution has the general acts of state bodies published in the official gazette before they enter into force. It has no exception for secret ones; the exception in st. 1 concerns only the eight days. The public prosecutor's office is a state body (čl. 128 st. 1). Doubts and how they were decided. (1) The main one: whether the rulebook is an 'opšti akt' of čl. 109. It is called a pravilnik, rests on a law and sets rules for an unlimited number of cases, but binds only the staff who use the fund. The texts do not define the words, so this is an open term and a hypothesis of the theorem; if it is no general act, nothing collides (no_collision_if_no_general_act). (2) If publishing a notice of its adoption were enough, both could be kept (no_collision_if_notice_is_enough). Not taken: the Constitution has the acts themselves published. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. The rulebook was not found, so whether and how it was issued is not known; the finding is about the two provisions. Text of the law: 39/16 with 91/17 applied in this project. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
+  "explanation": "Formalized and proved in MH-3546 (BihLaw.Findings.Bih4051.conflict : GenuineConflict). Who: the chief public prosecutor of Republika Srpska, who issues the rulebook on the use of the cash fund for special operations. Čl. 17 and čl. 31 tač. 3 have the rulebook issued and applied; čl. 17 st. 2 makes the whole of it an official secret, so its text may not be made public (Krivični zakonik čl. 323). Čl. 109 st. 2 of the Constitution has the general acts of state bodies published in the official gazette before they enter into force. It has no exception for secret ones; the exception in st. 1 concerns only the eight days. The public prosecutor's office is a state body (čl. 128 st. 1). Doubts and how they were decided. (1) The main one: whether the rulebook is an 'opšti akt' of čl. 109. It is called a pravilnik, rests on a law and sets rules for an unlimited number of cases, but binds only the staff who use the fund. The texts do not define the words, so this is an open term and a hypothesis of the theorem; if it is no general act, nothing collides (no_collision_if_no_general_act). (2) If publishing a notice of its adoption were enough, both could be kept (no_collision_if_notice_is_enough). Not taken: the Constitution has the acts themselves published. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. The rulebook was not found, so whether and how it was issued is not known; the finding is about the two provisions. Text of the law: 39/16 with 91/17 applied in this project. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md. Cross-check (MH-3937, BihLaw.Findings.Bih4051CrossCheck.conflict): certified. Independence: the module was built and committed before the first module and this explanation were opened. The second formalization proves the same conflict on the same conditions: the rulebook of čl. 17 must be issued, be in force and stay secret, and čl. 109 st. 2 lets no general act of a state body enter into force unpublished. Differences: (1) the second, as first committed, took it as a plain fact that the rulebook is a general act, and so proved the conflict without a hypothesis; that hid a question the texts leave open. The first module's open term is right, and the second now has it too. The finding is a conflict only if a court reads the words so. (2) The second makes the 90 days of čl. 31 a condition, the first does not; the first's witness gives no day, and nothing turns on it, since čl. 17 st. 1 wants the rulebook anyway. (3) The second shows that what makes the duties clash is that the rulebook must be in force: if issuing it were enough, both could be kept (no_clash_if_issuing_enough). (4) Only the first tests whether a notice of adoption would be enough; the second reads 'objavljuju se' as the text of the act too. No error was found in the first module.",
   "found_in": "MH-2890",
   "found_at": "2027-01-01",
   "lean": {
     "module": "BihLaw.Findings.Bih4051",
-    "theorem": "BihLaw.Findings.Bih4051.conflict"
+    "theorem": "BihLaw.Findings.Bih4051.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih4051CrossCheck",
+      "theorem": "BihLaw.Findings.Bih4051CrossCheck.conflict",
+      "issue": "MH-3937"
+    }
   },
   "open_terms": [
     {

@@ -79,6 +79,12 @@ Decided in MH-2479 on criminal procedure and strikes (BIH-3756 to 3759, certifie
 - **A right 'pod uslovima utvrđenim zakonom'** (strike, čl. 42): a rule on how it is used, whose breach costs only the protection of that right, is such a condition and no limit on another freedom (assembly, čl. 30). An inference too. Look first for a fine: a rule with a fine forbids the act itself.
 - **Before testing a law against čl. 30**, read the law on public assembly (118/08): it is later than the strike law, and covers every organised gathering in a suitable place.
 
+Decided in MH-3937 on the law on confiscation (BIH-4052, certified; BIH-4055, proved twice, left a candidate):
+
+- **Čl. 24 protects the home from entry, not only from searches** (an eviction by officials with no court order): st. 1 has no such limit. An inference: prove the search-only reading as a control.
+- **'Suditi' in čl. 18 st. 3** takes in a main hearing on psychiatric treatment (BIH-3761: the code calls the person the accused there and allows an acquittal). Whether it takes in a hearing that ends only in a ruling on property is open: prove both; the
+  finding stays a `candidate`.
+
 Decided in MH-2657 (BIH-3772, 3776, rejected; BIH-3773 to 3775 left open without a proof):
 
 - **Suspending 'odredbe Ustava'** (čl. 81 st. 3) is not a departure from the Convention, which goes on applying directly. An inference: prove as a control that the two collide if the suspension covers such measures.
@@ -97,7 +103,7 @@ Decided in MH-3546 on the confiscation of property (BIH-4053, rejected):
 
 ## A power the Constitution gives an organ without words on its limits
 
-Decided in MH-3673 on pardons (RS čl. 80 st. 1 tač. 5 against the pardon law; BIH-4191, proved once):
+Decided in MH-3673 and MH-3940 on pardons (RS čl. 80 st. 1 tač. 5 against the pardon law; BIH-4191, proved twice, left a candidate: no clause decides, and čl. 68 tač. 10 speaks for the other reading):
 
 - **'Daje pomilovanja'** can give the decision itself or only name the organ. Look at the neighbouring items: where they refer to a law ('utvrđena zakonom', 'u skladu sa Ustavom i zakonom') and this one does not, that is a sign for the first. An
   inference: prove as a control that nothing collides if only the organ is named. Foreign constitutional courts may be read for the arguments; they bind nobody here.
