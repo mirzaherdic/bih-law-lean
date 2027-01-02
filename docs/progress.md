@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3694 · Cross-check certifies BIH-0867, 0869, 0870 and 0874 (Kanton 10 higher education law against the state framework law): both formalizations prove each conflict on the same readings.
 - 2027-01-02 · MH-3677 · Prove BIH-4204, 4206, 4207 and 4208 once (RS correctional home for juveniles: listening to calls, visits of relatives and friends), each doubt proved as a control; reject BIH-4205 (stay with the partner).
 - 2027-01-02 · MH-3692 · BIH-4263 (two definitions of 'poklon'), BIH-4266 (statement after leaving office) and BIH-4268 (handing over a used service) proved once; BIH-4267 (15 days to correct a declaration) rejected (Posavina law on officials' property)
 - 2027-01-02 · MH-3690 · Zenica-Doboj law on officials' property: BIH-4259 rejected (protocol gifts have a rule of their own), BIH-4260 and BIH-4261 proved once; cross-check filed
