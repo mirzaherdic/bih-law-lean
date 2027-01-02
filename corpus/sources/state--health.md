@@ -31,6 +31,10 @@ Amendments and denunciations: none in the act lists of Međunarodni ugovori 2001
 Seen in the same lists and not ingested: the International Health Regulations of 2005 (ratification 8/09, consent 6/09; MH-3320), the Helsinki water convention (7/09, 8/09),
 and ILO conventions on social security and safety at work (10/26, consent 5/26).
 
+The Dutch treaty database (`https://treatydatabase.overheid.nl/en/Treaty/Details/012602_p`, `…/010032_p`, read 2027-01-02, MH-3316) has BiH's deposits: MEDICRIME 18 September 2020, tobacco 10 July 2009 (accession). It lists no declaration or
+reservation of BiH to either, which does not prove that none was made; the treaty office of the Council of Europe could not be read. English texts compared in MH-3316: MEDICRIME in an unofficial copy (en.wikisource.org; rm.coe.int refused),
+tobacco from the depositary (`https://treaties.un.org/doc/source/RecentTexts/FCTC_en.pdf`).
+
 Norms: MH-3314 (biomedicine), MH-3316 (MEDICRIME, tobacco), MH-3318 (illicit trade, water); searches that wait for them: MH-3315, MH-3317, MH-3319.
 
 ## Narcotic drugs: the law 8/06, its List and bylaws (MH-3087)

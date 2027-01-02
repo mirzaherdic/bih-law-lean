@@ -78,6 +78,11 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   column 'Израда – стандард материјала' (make and material standard) is in the quote only. The notes' norms are written by
   hand in the data file; a passive note that names no body gets the Fund with a condition saying so.
 
+- Treaties on medicines and tobacco (MH-3316, the MEDICRIME Convention and the WHO Framework Convention on Tobacco Control). 'Ugovorna strana', 'članica' and 'potpisnica' are `state party (država članica)`; a duty to make an act criminal or to ban it is an
+  `obligation` of the state, never a prohibition for the offender or the trader. The strength of the duty stays visible: 'nastoji' and 'radi na' are 'endeavours to' in `action`, 'bi trebala' (should), 'po potrebi' and 'u skladu s nacionalnim pravom' conditions; a measure
+  the list only offers as an example ('mogu uključivati') is a `permission`. Where the print departs from the English text, the norm follows the print and `action` or a condition names the difference. A time limit that runs from the entry into force
+  for the party has `deadline_years`, `deadline_from` and, reckoned for BiH, `deadline_date`. Inner points '(i)', 'i' are further norms on the outer point, the label at the end of `action`. More keys: `percent_recommended_min`. Other addressee: `Conference of the Parties (Konferencija potpisnica)`.
+
 - The cantonal health care law of Kanton 10 / Hercegbosanska županija (MH-231; `canton-10/zakon-o-zdravstvenoj-zastiti`,
   Narodne novine HBŽ 11/05 with 10/22 applied; Croatian text, 'članak', 'stavak', 'točka'; paragraphs not numbered and
   cited by position, `paragraphs_by_position`) uses the MH-125 addressees and names the canton's bodies with the Croatian

@@ -95,6 +95,12 @@ ACTS = {
              " without a 1: compare the English text before a finding rests on it. Slips of the print are kept (čl. 33 tačka f cites 'član "
              "46.'; the Convention has 33 articles). Spaces lost between two words are restored by a list in the recipe. The closing formula "
              "is left out.",
+            "The print departs from the English text (read in an unofficial copy, en.wikisource.org; the Council of Europe's site refused "
+             "automated requests): in čl. 5-10 each party 'treba da razmotri usvajanje' (should consider adopting) measures, in English it "
+             "'shall take the necessary legislative and other measures'; čl. 5 st. 2 extends the offence to 'istekli rok' (expired term), "
+             "in English to 'any adulteration'; čl. 17 st. 2 'će osigurati', in English 'shall endeavour to ensure'; čl. 20 st. 1 a "
+             "'mogućih naknada', in English 'the possible charges'; čl. 20 st. 3 on legal aid; čl. 21 is complete, its paragraphs printed 2 "
+             "to 4 are 1 to 3 in English. (MH-3316)",
             LISTS]},
     TOBACCO: {
         "title": "Okvirna konvencija Svjetske zdravstvene organizacije o kontroli duhana",
@@ -114,6 +120,10 @@ ACTS = {
             "Source: Bosnian edition in the free PDF of the whole issue, pp. 34-45, in the old YU font; words the text layer splits are "
              "joined by a list in the recipe. Left out, as not part of the treaty: the foreword, Aneks 1 (resolution SZS 56.1), Aneks 2 "
              "(history) and the closing formula. Slips of the print are kept.",
+            "The print departs from the English text (treaties.un.org, FCTC_en.pdf): čl. 5 leaves out the English paragraph 4, so its st. "
+             "4 and 5 are 5 and 6 in English; čl. 7 names 'članovima 8. i 13', in English Articles 8 to 13; čl. 13 st. 3 has the time limit "
+             "of five years, which the English paragraph does not have; čl. 16 st. 1 'na granici punoljetnosti', in English 'or eighteen'; "
+             "čl. 16 st. 7 forbids sales to minors ('licima'), in English sales by them; čl. 21 st. 1 e leaves out 13.3. (MH-3316)",
             LISTS]},
     ILLICIT: {
         "title": "Protokol o uklanjanju nezakonite trgovine duhanskim proizvodima",

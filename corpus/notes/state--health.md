@@ -24,6 +24,22 @@ Part of `corpus/notes/state.md`, which names the other parts.
   - law čl. 79 st. 2 (table I substances may be handed over) and st. 5 (which paragraphs need the decision); law čl. 80 st. 2 (committee of five named bodies) with 28/12 čl. 11 to 17;
   - 28/12 čl. 3 names the places of storage by court order, law čl. 81 leaves the place to the rulebook.
 
+## The MEDICRIME and the WHO tobacco control conventions (MH-3316)
+
+Acts: `state/konvencija-vijeca-evrope-o-krivotvorenju-medicinskih-proizvoda-i-slicnim-krivicnim-djelima`, `state/okvirna-konvencija-svjetske-zdravstvene-organizacije-o-kontroli-duhana`
+
+- **Norms** (89 and 131): written by hand in `scripts/corpus/medicrime_tobacco_norms.txt` (change them there and run the `.py` of the same name). MEDICRIME čl. 1-22, 26, 30; tobacco čl. 1-22, 26 st. 2, 30. The bodies of the treaties and the final clauses have none (`norms_partial`).
+- **Since when**: MEDICRIME 1 January 2021, tobacco 8 October 2009 (`validity`); neither counts from its publication.
+- **Whom they bind**: the state. Read `docs/method/conflicts.md`, "A treaty that binds only the state", before a pair with a law.
+- **MEDICRIME čl. 5-10, the wording decides**: the Bosnian print only asks the party to consider ('treba da razmotri usvajanje') making the acts criminal, the English text orders it. A missing offence breaches the English text, not the print's words. A finding must quote both and
+  first check the official English text, which was read only in an unofficial copy. Čl. 11-20 are orders in the print too. Čl. 5 st. 2 (adulteration) is mistranslated as 'istekli rok'.
+- **Reservations of BiH**: čl. 5 st. 3, 6 st. 2, 7 st. 2, 9 st. 3 and 10 st. 4 allow them, čl. 30 no others. The Dutch treaty database lists none of BiH; the Council of Europe's list was not readable.
+- **Tobacco, time limits that have run out**: čl. 11 st. 1 on 8 October 2012, čl. 13 st. 2 (and st. 3 by the print only) on 8 October 2014, the first report (čl. 21 st. 2) on 8 October 2011. Čl. 13 st. 4 e has five years with no starting event.
+- **Tobacco, how strong each duty is** (in the conditions): 'po potrebi', 'u skladu s nacionalnim pravom', 'bi trebala' (čl. 6 st. 2, 16 st. 7), 'nastoji' or 'radi na' (čl. 14 st. 2, 15 st. 7, 16 st. 3); the measures of čl. 16 st. 1 a to d are examples ('mogu uključivati'), so a law without one breaches nothing.
+  Firm minimums: čl. 8 st. 2 (indoor workplaces, public transport, indoor public places), 11 st. 1 b (warning of at least 30 %; 50 % is a recommendation), 13 st. 4, 16 st. 1 and 2.
+- **Stricter law is no conflict**: čl. 2 st. 1 allows it.
+- **Next**: the candidate search, MH-3317.
+
 ## The biomedicine convention with the protocols on research and cloning (MH-3314)
 
 `state/konvencija-o-ljudskim-pravima-i-biomedicini` (the Convention), `state/dodatni-protokol-uz-konvenciju-o-ljudskim-pravima-i-biomedicini-koji-se-odnosi-na-biomedicinska-istrazivanja` (the research protocol), `state/dodatni-protokol-uz-konvenciju-o-ljudskim-pravima-i-biomedicini-o-zabrani-kloniranja-ljudskih-bica` (the cloning protocol). Norm conventions: `corpus/conventions/human-rights.md`.
