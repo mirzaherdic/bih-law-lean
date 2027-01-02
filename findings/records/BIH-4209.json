@@ -3,7 +3,7 @@
   "title": "Letters and calls of a juvenile in the correctional home to the family: may be limited if they could harm the re-education (RS house rules 31/12 čl. 48 st. 2) vs a right to communicate by one's own choice at least twice a week (RS law on children and juveniles in criminal proceedings čl. 151 st. 1 tač. z)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,6 @@
   ],
   "explanation": "Who: the correctional home. Witness: the home judges that contact with a brother harms the re-education and for a month lets the juvenile neither write to nor call the brother, the only person the juvenile chooses to contact. The house rules allow limits on contact on that ground, for family, legal representatives and institutions alike; the law gives communication in writing or by telephone, by the juvenile's own choice, at least twice a week, and names no limit. Doubts: (1) the limits may be read as leaving the two weekly contacts alone, in which case nothing collides; the rules set no such floor; (2) 'po sopstvenom izboru' may mean the choice between letter and telephone, not of the person. Then a ban on one person alone breaks nothing, but a ban on all contact still does. Visits are a separate finding. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists.",
   "found_in": "MH-2964",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "Nothing collides, proved in Lean (MH-3678): BihLaw.Findings.Bih4209.not_genuine. Čl. 48 st. 2 of the house rules opens a power to limit contact and names no measure and no extent. Čl. 5 of the same rules says that only limits necessary for the purpose of the measure and 'u skladu sa Zakonom' may be applied to these juveniles, and 'Zakon' is the law on children and juveniles (čl. 2). So the power stops at the two weekly contacts the law secures; it keeps a field, since contact beyond these two may be limited (still_limits). This is an inference from čl. 5, not a clause 'osim ako'. The reading not taken, čl. 48 st. 2 alone, is proved as a control (conflict_if_unbounded). A home that stopped one of the two contacts would break the law and its own rules. Text: the house rules (31/12) are read from the page of the prison in Banja Luka, not from the gazette page."
 }

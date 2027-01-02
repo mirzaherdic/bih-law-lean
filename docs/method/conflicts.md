@@ -19,6 +19,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `docs/method/conflicts--judicial-council.md`: the law on the High Judicial and Prosecutorial Council and its rules of procedure, and the state law on conflict of interest: read it too when a norm is of one of these.
 `docs/method/conflicts--veterans.md`: FBiH laws on veterans: the supplement for a war honour and income limits, a floor beside a coefficient, final payments, the day of payment, who pays.
 `docs/method/conflicts--hunting-and-animals.md`: hunting, animal welfare and the means of catching game, with the weapons law beside the hunting law.
+`docs/method/conflicts--house-rules.md`: house rules of prisons and of the correctional home, and waiting times and limits in the laws on the execution of sanctions.
 
 ## What counts as a conflict
 
@@ -287,16 +288,6 @@ BIH-2584 (13/25 čl. 22 st. 4, 23 st. 2; MH-3067, rejected alike) and in BIH-436
 - **An exclusion under the heading 'Uslovi za ostvarivanjem prava'** whose absence the applicant must prove is a condition of the right. A choice another law gives to whoever 'ispunjava uvjete' of both laws does not reach it.
 - **'Prava iz ovog člana' where one paragraph only keeps a right given elsewhere** (36/99 čl. 26 st. 2, 4): read the law as it stood when the words were written, with articles ended since (`scripts/corpus/amendments/`). If another
   article then had its own rule for that right, the words mean the right the article itself gives.
-
-## Two waiting times, a residual word, and an implied limit
-
-Decided in MH-2634 on the RS law on the execution of sanctions (BIH-3937 to 3939, rejected). All are inferences: say so, and prove the other reading as a control.
-
-- **Two bans 'ne može … prije isteka' with different times** are two floors: waiting the longer time keeps both. They collide only with a rule that allows the act earlier ('može se … nakon'), not with one implied from the shorter ban.
-- **A minimum sum a body 'utvrđuje' beside a 'najniža suma' in the same law** (FBiH Zakon o advokaturi čl. 39 st. 4, 40; MH-1980, BIH-2759, rejected): again two floors for the insured, and the body keeps both by setting the law's sum.
-  They collide only if 'utvrđuje' is a free choice of any sum.
-- **'Drugim', 'ostalim' before a class** leaves out whoever the paragraphs before it name, also at a shared end of two bands.
-- **A limit read a contrario** ('duže od 24 sata smatra se') against a wider rule of the same act without the limit: compare the scopes before proving. The implied rule is usually the narrower one, so the pair is settled.
 
 ## One act with a strict and a mild answer to one failure
 

@@ -3,7 +3,7 @@
   "title": "Weekend visit home of a juvenile whose benefits were withdrawn as discipline: barred for 30 days to six months (RS house rules of the correctional home 31/12 čl. 104 tač. g, čl. 110) vs it may be limited only if the visit would endanger the juvenile's health or disturb the measure (RS law on children and juveniles in criminal proceedings čl. 155 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,6 @@
   ],
   "explanation": "Who: the correctional home. Witness: a juvenile who was granted weekend visits home smokes in the dormitory and is given the withdrawal of benefits for two months; the visits home endanger nobody and disturb nothing. Čl. 110 bars all benefits for that time, visits home among them (čl. 104 tač. g). The law lets that benefit be limited only on the two grounds of čl. 155 st. 2 and by a reasoned ruling of the head. Doubts: (1) a breach of discipline may itself be said to disturb the measure; the law asks whether the visit would, and 'na drugi način' ties the ground to the visit; (2) čl. 110 may cover only the benefits the commission withdrew. Within the law, čl. 155 st. 2 is the narrower rule beside st. 1 (BIH-3677, which is about visits in the home and is another question). Čl. 111 st. 3 of the house rules (benefits restricted in an epidemic or for security) has the same limit of the law over it. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists.",
   "found_in": "MH-2964",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "Nothing collides, proved in Lean (MH-3678): BihLaw.Findings.Bih4213.not_genuine. Čl. 110 of the house rules does not say what the disciplinary measure takes away, only what follows from a measure already imposed, and for how long. The measure is the law's (čl. 155 st. 1), and čl. 155 st. 2 lets it reach the weekend visits home only on two grounds and by a reasoned ruling of the head. The house rules admit for discipline only measures 'predviđene Zakonom' (čl. 93 st. 1) and know a withdrawal of one class of benefits only (čl. 75 st. 1), so the benefits of čl. 110 are those lawfully withdrawn. Čl. 110 keeps its field: every other benefit, and the visits home where the head has so ruled (still_bars). This is an inference, not a clause. The reading not taken, that the measure stops every benefit, is proved as a control (conflict_if_every_benefit). A commission that withdrew the visits home without the grounds of čl. 155 st. 2 would break the law; the two provisions do not order it. Whether a breach of discipline itself disturbs the measure need not be decided. Text: the house rules (31/12) are read from the page of the prison in Banja Luka, not from the gazette page; the rulebook on discipline (101/10) is not in the corpus."
 }

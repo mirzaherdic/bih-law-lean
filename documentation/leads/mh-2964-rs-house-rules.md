@@ -44,6 +44,8 @@ P and J are read from the site of the prison in Banja Luka, not from the gazette
 
 BIH-3677 was not filed again. Certification: MH-3677 (BIH-4204 to 4208), MH-3678 (4209 to 4213), MH-3679 (4214 to 4218), MH-3680 (4219 to 4223), MH-3681 (4224 to 4227).
 
+Outcome of MH-3678: BIH-4210, 4211 and 4212 proved once, candidates; BIH-4209 and 4213 rejected, because J 5 and J 93(1) keep limits and disciplinary measures within the law.
+
 ## Leads that gave no candidate
 
 | Lead | Outcome |
