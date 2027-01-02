@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4274",
+  "title": "Commission that replaces the dissolved board of a secondary school in the Posavski kanton: exactly three members (Posavski kanton, Zakon o srednjem školstvu čl. 45 st. 2) vs at least 40 % of each sex in management and decision bodies, which three members cannot reach (Zakon o ravnopravnosti spolova BiH čl. 20 st. 1–3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "status": "candidate",
+  "found_in": "MH-3026",
+  "found_at": "2027-01-02",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o srednjem školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 7/24",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf, 2021/Narodne novine ŽP br. 18_ .pdf, 2022/Narodne novine ŽP br. 11_ .pdf, 2024/Narodne novine ŽP br. 7.pdf)",
+      "article": "čl. 45 st. 2",
+      "quote": "Nakon raspuštanja Školskog odbora, ministar će imenovati tročlano povjerenstvo na mandat od tri mjeseca koje će imati ovlaštenja Školskog odbora, osim prava na davanje prijedloga za imenovanje ili razrješenje ravnatelja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+      "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+      "article": "čl. 20 st. 1",
+      "quote": "Državna tijela na svim nivoima organizacije vlasti, i tijela lokalne samouprave, … pravna lica koja su u vlasništvu ili pod kontrolom države, entiteta, kantona, grada ili općine … osigurat će i promovirati ravnopravnu zastupljenost spolova u upravljanju, procesu odlučivanja i predstavljanju."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+      "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+      "article": "čl. 20 st. 2",
+      "quote": "Ravnopravna zastupljenost spolova postoji u slučaju kada je jedan od spolova zastupljen najmanje u procentu 40% u tijelima iz stava (1) ovog člana."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o srednjem školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 7/24",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf, 2021/Narodne novine ŽP br. 18_ .pdf, 2022/Narodne novine ŽP br. 11_ .pdf, 2024/Narodne novine ŽP br. 7.pdf)",
+      "article": "čl. 45 st. 4",
+      "quote": "Ukoliko do isteka mandata tročlanog povjerenstva Školski odbor ne bude imenovan ministar će imenovati novo povjerenstvo na mandat od tri mjeseca. Imenovanje povjerenstva može se ponavljati sve do izbora Školskog odbora."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+      "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+      "article": "čl. 20 st. 3",
+      "quote": "Diskriminacijom po osnovu spola smatra se situacija kada ne postoji ravnopravna zastupljenost iz stava (2) ovog člana."
+    }
+  ],
+  "explanation": "Who: the minister, appointing the commission that replaces the dissolved board of a secondary school in the Posavski kanton. Situation: in 2027 the board is dissolved, and čl. 45 st. 2 requires a commission of three, which holds the powers of the board for three months, and again for three months until a board is elected (čl. 45 st. 4). The state law asks for at least 40 % of each sex in such bodies. Three members split 3 to 0 or 2 to 1, so the less represented sex has at most 33.3 %. Each norm alone can be followed, both together cannot (BihLaw.Collective.CantonalEducation.commission_not_compliable). The state law binds state bodies at every level and legal persons owned or controlled by a canton or municipality, in management and decision-making (čl. 20 st. 1); the cantonal law contains no exception from it, and a law of a lower order is no special or later exception. Same shape as BIH-4045 and BIH-4046 (health boards of three). Doubts: (1) čl. 20 st. 2 literally asks 40 % of 'jedan od spolova', which any body meets; it is read, as in BIH-3811 and 3812, as the share of the less represented sex; (2) 'osigurat će i promovirati' may be a duty to strive, and st. 4 answers a shortfall with special measures, but st. 3 calls a shortfall discrimination; (3) the one third that the Izborni zakon accepts for bodies of three (why BIH-3812 was rejected) might be applied by analogy; (4) the commission is temporary, and the share might be judged over all the bodies the minister appoints, not in each. Found in MH-3026 (documentation/leads/mh-3026-five-cantons-education.md)."
+}

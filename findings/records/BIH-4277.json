@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4277",
+  "title": "A pupil of grades V to IX who fails the same subject for the second year: may not move up and 'tada ponavlja posljednji razred' (Županija Posavska Zakon o osnovnom školstvu čl. 52 st. 2) vs is sent to a remedial exam and repeats only if it is not passed (čl. 53 st. 1–2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "severity": "low",
+  "status": "candidate",
+  "found_in": "MH-3026",
+  "found_at": "2027-01-02",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 14/22, 7/23, 7/24",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf)",
+      "article": "čl. 52 st. 2",
+      "quote": "Učenik ne može prijeći u viši razred ako ima ocjenu nedovoljan (1) iz istog predmeta, kao u prethodnoj godini i tada ponavlja posljednji razred koji je pohađao."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 14/22, 7/23, 7/24",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf)",
+      "article": "čl. 53 st. 1",
+      "quote": "Učenici V. do IX. razreda, koji na kraju nastavne godine imaju ocjenu nedovoljan (1) iz najviše dva nastavna predmeta, upućuju se na popravni ispit."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 14/22, 7/23, 7/24",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf)",
+      "article": "čl. 53 st. 2",
+      "quote": "Učenici koji ne pristupe polaganju popravnog ispita ili ne polože popravni ispit, ponavljaju razred."
+    }
+  ],
+  "explanation": "Who: the teachers' council of a primary school of the Posavski kanton and the pupil. Situation: a pupil moved up from grade IV to V with a fail in mathematics (čl. 52 st. 1, 3) and at the end of the teaching year in grade V fails only mathematics again; the same holds for a pupil moved up from V to VI. Čl. 52 st. 2: the pupil may not move up and repeats the grade. Čl. 53 st. 1: a pupil of grades V to IX with at most two fails is sent to the remedial exam in August, and repeats only without passing it (st. 2). So the same pupil repeats at once, or may still move up by passing the exam. The conditions cross: čl. 52 st. 2 also covers grades I to IV, čl. 53 also a first failure, so neither is special; one act, one text, no later rule, no clause between them. The case search over grade, number of fails, same subject and developmental difficulties gives this as the only collision of the duties of čl. 50, 52 and 53 (BihLaw.Collective.CantonalEducation.year_end_collisions; pupils of grades I to V with developmental difficulties, čl. 52 st. 5, are left out of both). Distinct from BIH-0554 (čl. 52 st. 1, 3 against čl. 53), where čl. 52 st. 2 is only the exception. Doubts: (1) 'ako ima ocjenu nedovoljan' has no moment of its own and may mean the final grade after the remedial exam, which reconciles the two; (2) st. 2 may only limit the council's power of st. 1, so that it says nothing on the remedial exam, though its last clause orders the repetition. Found in MH-3026 (documentation/leads/mh-3026-five-cantons-education.md)."
+}
