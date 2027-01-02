@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3658 · Cross-checked BIH-2894, 2895, 2912, 2961 and 2966 (a fight with brass knuckles under the items on fights and on insolent behaviour, five cantons): all proved twice, all stay candidates, since no words decide which item is the special one.
 - 2027-01-02 · MH-3540 · BIH-4028, 4029 and 4030 (two definitions of poor means, legal aid laws of three cantons) stay candidates without a formalization: whether the fixed limit is the measure of the test of need is open, and that test is an open term
 - 2027-01-02 · MH-3657 · BIH-4119 and BIH-4120 (bars on convicted persons in the Brčko social care and company laws) proved once, both readings and both comparisons as controls; they stay candidates. The text of 1/03 was not found
 - 2027-01-02 · MH-3536 · Certify, free legal aid in Županija Posavska and Kanton 10: BIH-4017 and 4018 (employment certificate asked of the applicant) proved once, stay candidates for the cross-check; BIH-4022 rejected ('od Zavoda' is a slip for the competent body, not_defect)
