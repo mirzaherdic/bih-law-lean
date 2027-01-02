@@ -3,7 +3,7 @@
   "title": "Payments to civilian war victims' beneficiaries 'resident abroad', West Herzegovina Canton: made by the Ministry (Zakon o socijalnoj zaštiti čl. 156 st. 2), but a beneficiary is by definition resident in the canton (čl. 132 st. 1)",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -32,5 +32,10 @@
     "rule_norm": 1,
     "condition": "korisnicima sa prebivalištem u inozemstvu",
     "why_unsatisfiable": "'Korisnik' is a person with residence in the canton (čl. 132 st. 1), and a person has one residence; residence abroad excludes it."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih4467",
+    "theorem": "BihLaw.Findings.Bih4467.live"
+  },
+  "rejected_reason": "Proved in Lean (MH-3790): BihLaw.Findings.Bih4467.live (¬ DeadRule): the rule has cases. The two conditions of residence belong to two times. Čl. 132 st. 1 says who has the right, for the month for which an amount is due; čl. 156 st. 2 says who pays, by where the person lives when it is paid. The law itself parts the two: the amounts are paid monthly in arrears (čl. 161), and the half withheld during custody is paid to the beneficiary after the proceedings (čl. 164 st. 2). So a victim of war who lived in the canton in March, moved abroad and is paid in April is a beneficiary with residence abroad, and the Ministry pays. This is an inference, no clause says it. On the other reading, both conditions on the day of payment and the proviso of čl. 132 st. 1 ('ako ovim Zakonom nije drukčije uređeno') left out, the rule would be dead (dead_if_same_day); if čl. 156 st. 2 is itself such a different provision it has cases even then (live_if_proviso). What remains is poor drafting: the law does not say whether a beneficiary who moves abroad keeps the right for the months after."
 }

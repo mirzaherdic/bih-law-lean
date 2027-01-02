@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3790 · West Herzegovina social protection law: BIH-4468 (foreigners in need) and BIH-4471 (notice before discharge) proved once, with controls; BIH-4467 (payments abroad) rejected with a proof that the rule has cases.
 - 2027-01-02 · MH-3737 · BIH-4285, 4286, 4287 and 4288 (Unsko-sanski kanton, who is excluded from social protection) proved once; BIH-4293 (fine for a full institution) rejected as BIH-3994
 - 2027-01-02 · MH-3774 · Civilian victims of war, Srednjobosanski kanton: BIH-4357, 4358, 4361 and 4363 proved once, BIH-4362 rejected (the cantonal law lets in federal funds)
 - 2027-01-02 · MH-3750 · Proved BIH-4345 (order of precedence for housing aid) and BIH-4346 (honour supplement and subsistence allowance) once; rejected BIH-4347 (one notice meets both laws): HNK veterans law.

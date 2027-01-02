@@ -3,12 +3,14 @@
  "source": {
   "title": "88dc9afc92c615f0",
   "explanation": "78b6859c610ed19c",
+  "rejected_reason": "b997e12bab53df5a",
   "defect.condition.0": "7d79bd8d701ca8f4",
   "defect.why_unsatisfiable.0": "0a85b0677b3a52e1"
  },
  "text": {
   "title": "Isplate korisnicima prava civilnih žrtava rata 'sa prebivalištem u inozemstvu', Zapadnohercegovački kanton: vrši ih ministarstvo (Zakon o socijalnoj zaštiti čl. 156 st. 2), ali korisnik po definiciji ima prebivalište u kantonu (čl. 132 st. 1)",
   "explanation": "Čl. 132 za potrebe poglavlja definira 'korisnik' kao državljanina BiH sa prebivalištem u kantonu; čl. 156 st. 2 vrši isplatu 'korisnicima sa prebivalištem u inozemstvu'. Prebivalište je jedno mjesto, pa niko ne može biti oboje. Nijedna druga odredba poglavlja ne daje ta prava osobama koje žive u inozemstvu. Glavna dvojba: ograda 'ako ovim Zakonom nije drukčije uređeno' mogla bi čl. 156 st. 2 učiniti upravo tim drukčijim pravilom, ili je 'korisnik' tu možda upotrijebljen u uobičajenom smislu (neko ko nastavlja primati naknadu nakon preseljenja); u tom slučaju pravilo ima slučajeve primjene. Čl. 156 st. 2 kaže ko plaća, a ne ko ima pravo, pa je slab izvor za takvo pravo. Ako sesija potvrđivanja prihvati šire značenje, odbaciti uz ¬ DeadRule.",
+  "rejected_reason": "Dokazano u Leanu (MH-3790): BihLaw.Findings.Bih4467.live (¬ DeadRule): pravilo ima slučajeve primjene. Dva uslova prebivališta odnose se na dva različita trenutka. Čl. 132 st. 1 govori o tome ko ima pravo, za mjesec za koji pripada iznos; čl. 156 st. 2 govori o tome ko plaća, prema tome gdje lice živi kada se iznos isplaćuje. Sam zakon ih razdvaja: iznosi se isplaćuju mjesečno unazad (čl. 161), a polovina koja je obustavljena za vrijeme pritvora isplaćuje se korisniku nakon postupka (čl. 164 st. 2). Dakle, žrtva rata koja je u martu živjela u kantonu, preselila u inostranstvo i kojoj se isplata vrši u aprilu jeste korisnik s prebivalištem u inostranstvu, i plaća Ministarstvo. Ovo je zaključak izveden tumačenjem, nijedna odredba to ne kaže. Prema drugom tumačenju, po kojem se oba uslova vežu za dan isplate, a izostavlja se ograda iz čl. 132 st. 1 ('ako ovim Zakonom nije drukčije uređeno'), pravilo bi bilo mrtvo (dead_if_same_day); ako je sam čl. 156 st. 2 takva drukčija odredba, pravilo i tada ima slučajeve primjene (live_if_proviso). Ono što ostaje jeste loša nomotehnika: zakon ne kaže da li korisnik koji preseli u inostranstvo zadržava pravo za mjesece koji slijede.",
   "defect.condition.0": "korisnicima sa prebivalištem u inozemstvu",
   "defect.why_unsatisfiable.0": "'Korisnik' je osoba sa prebivalištem u kantonu (čl. 132 st. 1), a osoba ima jedno prebivalište; prebivalište u inozemstvu to isključuje."
  }
