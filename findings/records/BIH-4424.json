@@ -3,7 +3,7 @@
   "title": "Exceptional aid in Kanton 10 that the founder of the centre agrees to: the centre may grant it with the prior consent of the ministry or of the founder (Zakon o socijalnoj skrbi čl. 49) vs the file must always go to the ministry for consent (Naputak za primjenu Zakona o socijalnoj skrbi čl. 4 st. 4)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "koji po kompletiranju predmeta i izradi socijalne anamneze spis dostavlja Ministarstvu na suglasnost"
     }
   ],
-  "explanation": "Witness: a centre founded by a municipality has the municipality's prior consent to an exceptional aid paid from the municipal budget and grants it. The law, in the text of 6/23, allows that; the instruction of 2021 has every such file sent to the ministry for consent. In 5/98 the founder alone consented (čl. 48); 6/23 added the ministry with 'ili', beside the founder and not in the founder's place. Priority: the law is higher, which names it as the norm to apply; the instruction was not found adapted to 6/23. Doubts, proved as controls: (1) 'ministarstva ili osnivača' may mean whoever pays, and the instruction may be meant only for aid from the canton's budget, though its čl. 4 st. 1 says so for the one-off aid alone. Nothing collides only if both hold; with one of the two the conflict stays; (2) the centre can honour both by asking the ministry as well, so the clash is only with the freedom the law gives. Texts: the law and the instruction with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md); proved in MH-3759.",
+  "explanation": "Witness: a centre founded by a municipality has the municipality's prior consent to an exceptional aid paid from the municipal budget and grants it. The law, in the text of 6/23, allows that; the instruction of 2021 has every such file sent to the ministry for consent. In 5/98 the founder alone consented (čl. 48); 6/23 added the ministry with 'ili', beside the founder and not in the founder's place. Priority: the law is higher, which names it as the norm to apply; the instruction was not found adapted to 6/23. Doubts, proved as controls: (1) 'ministarstva ili osnivača' may mean whoever pays, and the instruction may be meant only for aid from the canton's budget, though its čl. 4 st. 1 says so for the one-off aid alone. Nothing collides only if both hold; with one of the two the conflict stays; (2) the centre can honour both by asking the ministry as well, so the clash is only with the freedom the law gives. Texts: the law and the instruction with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md); proved in MH-3759. Cross-check (MH-3957, BihLaw.Findings.Bih4424CrossCheck.conflict, built and committed before the first module and this explanation were opened): proved again on the same reading and with the same witness (aid paid by the founding municipality, with its consent). The second also finds that the conflict stays if the law means the consent of whoever pays (conflict_if_payer_consents), and that it goes only if the instruction is at the same time limited to the canton's money (no_conflict_if_both_by_payer). Certified because that needs two limits at once and neither text writes either: the law says 'ili', and the instruction names the canton's budget for the one-off aid alone. Differences: (1) the second's duty asks for the ministry's consent, the first's only for sending the file; 'dostavlja … na suglasnost' means both, and the witness does neither; (2) the second writes as conditions that a centre with a founder decides and that the request is complete, which the first leaves out and its witness meets; (3) the first has the ceiling of čl. 49 st. 3 in the conduct, the second in the scope. Both note that 5/98 asked for the founder's consent alone, so the instruction of 2021 did not match the law of its day either.",
   "found_in": "MH-3305",
   "found_at": "2027-01-02",
   "lean": {
     "module": "BihLaw.Findings.Bih4424",
-    "theorem": "BihLaw.Findings.Bih4424.conflict"
+    "theorem": "BihLaw.Findings.Bih4424.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih4424CrossCheck",
+      "theorem": "BihLaw.Findings.Bih4424CrossCheck.conflict",
+      "issue": "MH-3957"
+    }
   }
 }
