@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3504 · Extracted the norms of eight Zapadnohercegovački kanton rulebooks on adult and higher education: 331 norms, every paragraph and item read; leads in documentation/leads/mh-3504-zzh-adult-higher-education.md; search filed as MH-3844.
 - 2027-01-02 · MH-3520 · Extracted the norms of five Srednjobosanski kanton rulebooks (special needs 70, register of secondary schools 40, preschool programmes of 2003 14, compulsory preschool programme 26, preschool records 57): 207 norms, every paragraph and item read; `Naputak` citable; search filed as MH-3854.
 - 2027-01-02 · MH-3501 · Extracted 377 norms of the ŽZH pedagogical standard of secondary schools (1/09), 66 articles and the annex; every paragraph and item linked or reviewed. Leads: `documentation/leads/mh-3501-zzh-secondary-standard.md`; search: MH-3842.
 - 2027-01-02 · MH-3557 · Extracted 882 norms of six Županija Posavska rulebooks on school staff: qualifications in primary (53) and secondary schools (390), assessment and promotion (113), internship and examination (193), norm of work (102), supervision (31); every paragraph and item read. Leads in documentation/leads/mh-3557-zp-school-staff.md; search MH-3863.

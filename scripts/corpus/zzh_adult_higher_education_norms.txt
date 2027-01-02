@@ -1,0 +1,341 @@
+# Norms of the eight Zapadnohercegovački kanton rulebooks on adult and higher education, by hand after reading each article (MH-3504).
+# Format and codes: zzh_adult_higher_education_norms.py.
+@ canton-zapadnohercegovacki/pravilnik-o-standardima-i-normativima-za-izvodjenje-programa-obrazovanja-odraslih
+1 | d | RB | prescribes the standards and norms, the conditions and the procedure for establishing the conditions an institution must meet to carry out programmes of formal adult education, and the criteria for the number of institutions | r: ZOO čl. 6 st. (2)
+2 | d* | RB | sets: a) the minimum technical and hygiene conditions of the premises; b) the minimum conditions of space, staff and material for carrying out adult education programmes; c) the standards for carrying out the programmes | q: ALL
+3 | d | RB | the rules on building and on other areas that matter for work and stay in educational premises apply accordingly to the premises, means and equipment the institution uses for adult education | c: unless this Rulebook provides otherwise
+4.1 | p | AP | adult education programmes may be carried out in premises built and equipped in line with the building standards and this Rulebook | c: PASSIVE
+4.2 | o | AI | the standards and norms apply in full when new buildings are built and new institutions verified | c: PASSIVE | q: Standardi i normativi se obvezno u potpunosti primjenjuju pri izgradnji novih objekata, odnosno verifikaciji novih ustanova
+4.2.a | o | AI | reaches the standards and norms gradually as regards the necessary teaching aids, within three years | c: building built earlier and institution verified earlier; PASSIVE | v: deadline_years=3, deadline_from=the day the Rulebook was adopted
+4.2.b | o | AI | reaches the standards and norms gradually as regards premises, within five years | c: building built earlier and institution verified earlier; PASSIVE | v: deadline_years=5, deadline_from=the day the Rulebook was adopted
+5 | o | AI | the premises must meet the technical and hygiene standards listed in items a) to f) | q: Prostor ustanove za obrazovanje odraslih mora zadovoljiti sljedeće tehničko-higijenske standarde
+5..a | o | AI | all rooms must have natural light
+5..b | o | AI | artificial light must suit the room and spread evenly
+5..c | o | AI | the premises must have the technical conditions for natural ventilation
+5..d | o | AI | the premises must have adequate sound insulation and at the same time acoustics that make speaking and listening clear
+5..e | o | AI | the premises must have adequate heating and cooling
+5..f | o | AI | all installations (electric, water and other), equipment and devices must have certificates under the relevant rules
+6.1.a | o | AI | has at least one general classroom with conditions for at least ten learners and working space of at least 2.5 m2 per learner | v: count_min=1, learners_min=10, area_m2_per_learner_min=2.5
+6.1.b | o | AI | has specialised classrooms for the special forms, methods and contents of teaching set by the programme
+6.1.c | o | AI | has rooms for the administrative and technical staff, the director, the teachers and all andragogical staff, and an archive room
+6.1.d | o | AI | has at least one sanitary unit with a toilet and an anteroom with washbasins | v: count_min=1
+6.2 | o | AI | each sanitary unit has a women's and a men's part with separate anterooms | q: Svaki sanitarni čvor...predprostorima.
+6.2 | o | AI | a separate toilet is to be provided for persons with physical disabilities | c: 'potrebno je osigurati'; PASSIVE | q: Za osobe s tjelesnim invaliditetom...toalet.
+6.3 | o | AI | the premises of paragraph (1) must be owned or leased by the institution | c: compare čl. 20 st. (8) c), which accepts premises owned by the founder or by members of the founder's close family | r: čl. 6 st. 1
+7.1.a | o | AI | a classroom must have a suitable desk and chair for each learner
+7.1.b | o | AI | specialised classrooms must have furniture and equipment that meet the requirements of the programme
+7.2 | o | AI | the classroom must be equipped with audio and video means, a fixed or portable board, a screen or wall for projection and, where needed, other teaching aids
+8 | p | AI | may hold professional practice, practical teaching and exercises in the premises of another legal person | c: does not itself have the conditions for that teaching; has a separate cooperation contract with that person
+8 | o | AI | must conclude a separate cooperation contract with the legal person in whose premises the teaching is held | q: s kojom mora zaključiti poseban ugovor o suradnji
+9.1 | d | AD | is the head of the institution, who plans and organises it, manages its finances and administration and does other tasks | c: unless the founding act provides otherwise
+9.2 | o | AH | organises the professional educational work | q: Stručni voditelj organizira stručne obrazovne poslove.
+9.2 | p | AH | the post may be held by a person who meets the conditions for a teacher or professional associate of a primary or a secondary school | c: depending on whether primary or secondary adult education is concerned | q: Poslove stručnog voditelja...obrazovanju odraslih.
+10 | o | AW | must meet the conditions on the level of education set in the adult education programme | r: ZOO čl. 19 st. (2) | q: Andragoški radnici moraju ispunjavati uvjete o potrebnoj razini obrazovanja utvrđenoj u programu obrazovanja odraslih
+10 | x | AP | the conditions on the level of education in the programme must not be contrary to those of the rules on primary and secondary education | q: s tim da ne smiju...srednjeg obrazovanja.
+11 | d* | APR | the programmes whose standards this Rulebook sets are: a) primary adult education; b) secondary education, which includes acquiring secondary school or vocational qualification, lower vocational qualification, retraining, additional training, specialisation, training and further training | c: ZOO čl. 5 st. (3) also counts higher education as formal adult education | q: ALL
+12.1 | c | MR | adopts the adult education programmes of čl. 11 | r: čl. 11; ZOO čl. 7 st. (3) | q: Programe iz članka...(u daljem tekstu: ministar)
+12.1 | c | AI | adopts the adult education programmes for which it asks approval | c: with the approval of the minister | r: čl. 11; ZOO čl. 7 st. (3) | q: ili ustanova za obrazovanje odraslih uz odobrenje ministra, za programe za koje traži odobrenje
+12.2 | o | APR | must be adapted to the learners' age, experience, education, knowledge, skills and abilities | q: Programi za obrazovanje odraslih...polaznika.
+12.2 | o | APR | must be adapted to adults with special needs (learning and other difficulties caused by emotional, social, language and cultural barriers, and adults with disabilities) | c: programme for persons with special needs | q: Program obrazovanja odraslih za osobe s posebnim potrebama...invaliditetom).
+12.3 | d* | APR | sets: a) its name; b) the school or vocational qualification acquired; c) the knowledge, skills and abilities acquired; d) the conditions of enrolment and completion; e) the manner or form of delivery; f) the staff, didactic, space and other conditions; g) the subjects and contents; h) the total duration and the duration by subject or content, in lessons; i) how learning outcomes are checked; it may also contain other elements that matter for its delivery | r: ZOO čl. 11 | q: ALL
+13.1 | o | AI | the programme of primary adult education is carried out on the basis of the curriculum for primary adult education, with the rules on that field applied accordingly | c: unless the law provides otherwise; PASSIVE
+13.2 | o | AE | decides which part of the programme the learner has already completed and which part is still to be completed, on the basis of the documents filed | c: learner who enrols in the programme of paragraph (1) to continue education | r: čl. 13 st. 1
+14.1 | o | AI | programmes for a secondary vocational qualification are carried out on the basis of the programmes prescribed for regular secondary education, with the rules on that field applied accordingly | c: PASSIVE
+14.2 | o | AI | learners are enrolled under the conditions of enrolment set by the curriculum | c: programme of paragraph (1); PASSIVE | r: čl. 14 st. 1
+15.1 | d | APR | retraining programmes are for learners with a vocational qualification for one occupation, to acquire one for another, and for learners with a secondary school qualification, to acquire a secondary vocational one
+15.2 | o | AL | takes examinations in the differences in the vocational subjects between the programme of the occupation already acquired and that of the new one | c: retraining within the same vocational field
+15.3 | o | AI | all differences between the programmes are established | c: retraining from one vocational field into another, or of a learner with a secondary school qualification for a secondary vocational one; PASSIVE
+16.1 | d | APR | training programmes prepare for work after primary school and give the theoretical and practical knowledge for simple and less complex tasks of an occupation | q: Programima osposobljavanja...određenog zanimanja.
+16.1 | p | AI | training may also take place after higher education or a secondary school, secondary vocational or lower vocational qualification | c: PASSIVE | q: Osposobljavanje se može...stručne spreme.
+16.2 | d | APR | further training supplements the knowledge, abilities and skills for work in the profession | r: ZOO čl. 2 st. (10) | q: Usavršavanjem se dopunjuju...u struci.
+16.2 | d | APR | a programme of further training is any education or training after basic education that helps a person improve or update knowledge or competences, gain new ones for professional advancement and develop personally and professionally | q: Program usavršavanja...usavršava.
+16.3 | c | AI | the institution that carries them out adopts the programmes of training and further training | q: Programe osposobljavanja i usavršavanja donosi ustanova koja ih izvodi
+16.3 | c | MR | approves the programmes of training and further training | q: a ministar odobrava
+17 | o | AI | the programme lasts as long as the canton's Zakon o obrazovanju odraslih sets | c: PASSIVE | r: ZOO čl. 18
+18.1 | o | AP | enrolment in an adult education programme takes place on the basis of a public competition that the provider publishes | c: except under paragraph (3); ZOO čl. 15 st. (1) also allows enrolment on request of an employer or the employment service or when learners need it, and asks for at least one daily newspaper | r: čl. 18 st. 3; ZOO čl. 15 st. (1)
+18.2 | o | AP | must publish the conditions, the manner and the time limits of enrolment
+18.3 | p | AP | may enrol learners without publication | c: only exceptionally; the programme is organised at the request and for the needs of another legal person; ZOO čl. 15 st. (1) also names the employment service and the need of learners | r: ZOO čl. 15 st. (1)
+19.1 | o | AP | an educational group of primary adult education may have at most 20 learners | v: count_max=20
+19.2 | o | AP | an educational group of primary adult education is made up of learners of the same period (grades I to III, IV and V, VI and VII, VIII and IX) | q: U osnovnom obrazovanju odraslih, obrazovna grupa...VIII./IX. razred)
+19.2 | p | AP | an educational group may be made up of learners of two periods | c: where needed | v: periods_max=2 | q: a prema potrebi...razdoblja.
+19.3 | o | AP | an educational group of secondary adult education may have at most 35 learners | v: count_max=35
+19.4 | o | AP | an educational group of secondary adult education is made up of learners of the same grade or level | c: except as the next norm says | q: U srednjoškolskom obrazovanju odraslih obrazovna grupa...iste razine
+19.4 | p | AP | an educational group may have learners of several related occupations of the same grade or level | c: exceptionally | q: a iznimno...iste razine.
+20.1 | o | AF | files the application for consent to found an adult education institution with the Ministry from 1 January to 1 March of the current year for the next school year | c: PASSIVE | v: starts_on=01-01, deadline_month_day=03-01 | r: ZOO čl. 12 st. (1)
+20.2 | o | AF | attaches to the application an elaborate on the social and economic justification of founding and proof that the fee for assessing it was paid | c: PASSIVE | r: ZOO čl. 12 st. (2) | q: Uz zahtjev se prilaže...ocjene elaborata.
+20.2 | d | AF | the fee for assessing the elaborate is not paid | c: institution founded by the Canton or a local self-government unit; financed from the budget of the Canton or of the unit | q: Naknada za troškove ocjene elaborata ne plaća se...lokalne samouprave.
+20.3 | d* | elaborate on the founding of an adult education institution (elaborat) | contains: data on the founder, the name and seat; the aims; proof of the social and economic need for the founding and for the title, occupation or training in the Canton; the duration of the programmes; the framework curriculum; the title or occupation acquired or what the learner is trained for; data on the conditions prescribed by this Rulebook; data on financing | r: čl. 20 st. 2; ZOO čl. 12 st. (3) | q: ALL
+20.4 | c | MR | appoints a commission of three members to assess the social and economic justification of the founding | v: count_members=3 | r: ZOO čl. 12 st. (4) | q: Za ocjenu društveno ekonomske opravdanosti...tri člana
+20.4 | o | C4 | gives the minister an opinion on whether the founding is socially and economically justified | q: i daje ministru mišljenje...za osnivanjem.
+20.5 | c | MR | adopts the decision of consent to the elaborate and the founding | c: the commission gave, by consensus, a reasoned opinion that the founding is justified | r: čl. 20 st. 4; ZOO čl. 12 st. (5)
+20.6 | o | MR | adopts the decision of paragraph (5) within 60 days | v: deadline_days=60, deadline_from=the filing of a proper application with a proper elaborate | r: čl. 20 st. 5; ZOO čl. 12 st. (6)
+20.7 | p | AF | the founder or a person the founder authorises may file the application for approval of carrying out the programme | c: after the minister's consent to the elaborate and the founding | r: ZOO čl. 12 st. (7)
+20.8 | o | AF | files the application for approval of carrying out the programme with the Ministry by 15 June of the current year for the next school year | c: PASSIVE | v: deadline_month_day=06-15 | r: ZOO čl. 12 st. (8) | q: Zahtjev za odobravanje izvođenja programa...školsku godinu.
+20.8 | o | AI | files by 15 June also the application for approval of new programmes, and where it changes its seat or the building it works in | c: institution already founded; PASSIVE | v: deadline_month_day=06-15 | q: Do istog roka...obavlja djelatnost.
+20.8.a | o | AF | attaches the education programme | c: the programme is not yet publicly valid; PASSIVE
+20.8.b | o | AF | attaches proof of the qualifications of the persons who will carry out the programmes | c: PASSIVE
+20.8.c | o | AF | attaches proof of the premises, equipment and teaching aids, the use permit of the building and proof of ownership or of the right to use it | c: proof of the right to use is asked where the building is not owned by the founder or by members of the founder's close family, of which proof is also filed; ZOO čl. 12 st. (8) c) names only the founder as owner; PASSIVE | r: ZOO čl. 12 st. (8) tač. c; čl. 6 st. 3
+20.8.d | o | AF | attaches proof that the fee for establishing the conditions was paid | c: not for institutions founded by the Canton or a local self-government unit and financed from their budgets; PASSIVE
+20.8.e | o | AF | attaches the act on registration with the competent body | c: PASSIVE
+20.9 | c | MR | prescribes the amount of the fees of paragraphs (2) and (8) d) by a special act | c: no such act was found (corpus notes) | r: čl. 20 st. 2; čl. 20 st. 8 tač. d; ZOO čl. 12 st. (9)
+20.10 | o | C10 | establishes the conditions for carrying out the programme and draws up a record of it | r: ZOO čl. 12 st. (10) | q: Uvjete za izvođenje programa...zapisnik.
+20.10 | c | MR | appoints the commission by a decision (rješenje) | v: count_members=3 | q: Povjerenstvo za utvrđivanje uvjeta za izvođenje programa ministar imenuje rješenjem. Ima tri člana.
+20.11 | p | members of the commissions of paragraphs (4) and (10) | have the right to a fee | r: čl. 20 st. 4; čl. 20 st. 10; ZOO čl. 12 st. (11) | q: Povjerenstvo iz stavka (4)...na naknadu
+20.11 | c | MR | sets the amount of the commissions' fee by a special act | c: no such act was found (corpus notes) | q: čiji iznos utvrđuje ministar posebnim propisom
+20.12 | c | MR | decides on the application of paragraph (7) by a decision (rješenje) | r: čl. 20 st. 7; ZOO čl. 12 st. (12)
+21 | x | MR | carrying out the same or equivalent programmes may not be approved to another adult education institution | c: in the area of the local self-government unit there is an institution approved for that kind of programme; except an institution founded by the Canton or a local self-government unit; PASSIVE | r: ZOO čl. 12 st. (13)
+22 | d | RB | enters into force on the eighth day after publication in Narodne novine Županije Zapadnohercegovačke | v: entry_into_force_days=8
+@ canton-zapadnohercegovacki/pravilnik-o-uvjetima-upisa-nacinu-izvodjenja-i-zavrsavanja-programa-obrazovanja-odraslih
+1 | d | RB | prescribes the conditions of enrolment in adult education programmes, how the programmes are carried out and how they are completed | r: ZOO čl. 16 st. (2)
+2 | p | person who meets the conditions of the law and of the programme | may enrol in an adult education programme | c: meets the conditions of the canton's law on adult education in force and of the education programme | r: ZOO čl. 14; ZOO čl. 15 st. (2)
+3 | o | adult learner (polaznik), employer, employment service or other person | bears the costs of adult education | c: in line with the law | r: ZOO čl. 30 st. (1)
+4 | o* | candidate for enrolment (kandidat) | chooses at enrolment how to master the programme: a) regular teaching; b) consultative and instructive teaching; c) correspondence and consultative teaching; d) open teaching; e) teleteaching; f) distance teaching; g) multimedia; h) practical work; i) another suitable way | r: ZOO čl. 13 st. (1) | q: ALL
+5 | d | RB | the canton's laws on primary and on secondary schooling in force apply to assessment, make-up examinations, moving to the next grade, subject and grade examinations, and the matura and final examination | c: programme carried out by regular teaching; the laws are named by their earlier titles ('Zakon o osnovnom školstvu', 'Zakon o srednjem školstvu'), replaced by the laws of 20/17 | r: Zakon o odgoju i obrazovanju u osnovnoj školi; Zakon o odgoju i obrazovanju u srednjoj školi
+6.1 | d | APR | regular teaching covers lectures, practical teaching for vocational occupations, exercises and assessment | r: čl. 4 tač. a
+6.2 | p | AP | may recognise relevant work experience as fulfilment of the obligations of practical teaching and exercises | c: on the learner's written request
+7 | o | AL | acquires adult education under čl. 4 b) to i) by taking examinations after attending the teaching the programme provides for | c: programme mastered in a way other than regular teaching | r: čl. 4
+8.1 | o | AL | examinations are taken in examination periods | q: Ispiti se polažu u ispitnim rokovima
+8.1 | c | AB | sets the examination periods | c: on the proposal of the director | q: koje određuje školski odbor na prijedlog ravnatelja
+8.2 | p | AP | may let a candidate take an examination outside the regular periods | c: for a justified reason; PASSIVE
+9.1 | o | AL | takes the examination before the subject teacher | c: the secondary school law 20/17 čl. 79 st. (3) has subject and grade examinations before a committee; čl. 5 applies it to programmes of regular teaching | r: čl. 7
+9.2 | p | AL | may take the examination in the same subject before the subject teacher at most three times | v: count_max=3
+9.3 | x | AL | may not retake an examination in the same subject before 14 days have passed since the previous one | v: waiting_days=14, deadline_from=the previous examination
+10.1 | o | AL | takes the next examination before an examination committee | c: did not pass the examination under čl. 9 | r: čl. 9 | q: Polaznik koji ne položi...ispitnim povjerenstvom
+10.1 | c | AD | appoints the examination committee | q: koje imenuje ravnatelj
+10.2 | d | EC | has a president and two members | v: count_president=1, count_members=2 | q: Ispitno povjerenstvo iz stavka (1) ovoga članka čine predsjednik i dva člana
+10.2 | x | T | may not be president or member of the committee | c: the subject teacher before whom the learner took the examination under čl. 9 | r: čl. 9 | q: od kojih ni jedan ne može biti predmetni učitelj/nastavnik iz članka 9. ovog Pravilnika
+10.3 | o | AD | appoints the programme head as president, and as members one teacher of the subject examined and one of the same or a related subject | c: PASSIVE; čl. 10 st. 1 gives the appointment to the director
+11.1 | c | T | sets the mark at the examination of čl. 9 | r: čl. 9
+11.2 | c | EC | the president and the members set the mark at the examination of čl. 10 by a majority of votes | r: čl. 10
+11.3 | o | AP | a record of the examination is kept | c: PASSIVE
+12 | o | AP | must keep the pedagogical or andragogical documentation | c: legal person that carries out adult education programmes; in line with the law | r: ZOO čl. 35
+13 | d | RB | enters into force eight days after publication in Narodne novine Županije Zapadnohercegovačke | v: entry_into_force_days=8
+@ canton-zapadnohercegovacki/pravilnik-o-registru-ustanova-za-obrazovanje-odraslih
+1 | d | RB | regulates how the conditions are established, and the contents, keeping, entry in and deletion from the Register of adult education institutions | c: the Rulebook has no provision on when an institution is deleted | r: ZOO čl. 36 st. (2)
+1 | c | MIN | keeps the Register of adult education institutions | r: ZOO čl. 36 st. (1) | q: Registra institucija/ustanova za obrazovanje odraslih...(u daljnjem tekstu: Ministarstvo)
+2 | c | MIN | establishes the conditions for the work of adult education institutions and enters them in the Register
+3.1 | o | MIN | enters the institution in the Register on the basis of the decision approving the adult education programmes | c: after the procedure that establishes the conditions for its work; PASSIVE
+3.2 | o | AFI | files the application for entry, or for additions or changes of the registration, by 31 July for the next school year | c: the programme is approved on an application due by 15 June (ZOO čl. 12 st. (8)) | v: deadline_month_day=07-31
+3.3 | o | AFI | must file with the Ministry the documents of items a) to c) with the application | q: Uz zahtjev za izdavanje rješenja...dostaviti
+3.3.a | o | AFI | files the founding act and a certified copy of the decision on entry in the court register or another act on registration
+3.3.b | o | AFI | files the data on the person authorised to represent the institution
+3.3.c | o | AFI | files the Ministry's decision approving the work or the education for the particular occupations
+4 | o* | AFI | the application for entry must contain: a) name; b) address; c) telephone; d) fax; e) e-mail; f) name and seat of the founder; g) name and place of departments, if any; h) number of the entry in the court or other register and its name; i) tax number; j) name, number and date of the founding act; k) date work began; l) number and date of the Ministry's decision approving the programmes; m) code and name of the activity; n) other important data; o) data on the director; p) list of approved programmes: name, date of the decision, the ministry that approved it, kind and duration | q: ALL
+5 | o | MIN | carries out the procedure for establishing the conditions for work | c: on registration, or on an addition to or change of the registration; PASSIVE
+6 | c | MR | adopts a decision approving the entry of the institution and its approved programmes in the Register, or a decision refusing the application for entry, addition or change | c: on the application filed, on the basis of the documents attached
+7 | o | MIN | notes in the Register of primary or secondary schools that the activity was extended to adult education | c: institution already entered in the Register of primary or of secondary schools; PASSIVE | q: Upis u Registar se vrši...Registar srednjih škola.
+7 | o | MIN | then enters all required data in the Register of adult education institutions | c: institution already entered in the Register of primary or of secondary schools; ZOO čl. 36 st. (3) spares from a new entry those that were entered in a school register and already taught adults when the law entered into force; PASSIVE | r: ZOO čl. 36 st. (3) | q: Zatim se u Registar...Pravilnikom.
+8.1 | o | KR | keeps the Register in a hard-bound book of 210 x 297 mm with numbered pages | c: PASSIVE | v: format_mm=210 x 297
+8.2 | d | RG | the form of the Register is part of this Rulebook | c: the form is not in the corpus
+8.3 | d | RG | the first page carries the text 'Bosna i Hercegovina, Federacija Bosne i Hercegovine, Županija Zapadnohercegovačka, Registar institucija/ustanova za obrazovanje odraslih'
+8.4 | d* | RG | contains: a) name of the institution; b) address; c) telephone; d) fax; e) e-mail; f) name and seat of the founder; g) name and place of departments; h) number of the entry in the court or other register; i) tax number; j) name, number and date of the founding act; k) date work began; l) date of entry; m) number and date of the decision approving the programmes; n) code and name of the activity; o) data on the end of work; p) legal successor; q) legal predecessor; r) change of founder and other important data; s) data on the director; t) change of director and other notes; u) list of approved programmes | q: ALL
+8.5 | o | KR | enters the data on the next free page under the next free number, with the institution's name and the link between the two numbers | c: the data of one institution do not fit under one number; PASSIVE
+9.1 | o | KR | writes the number of the entry in the column 'redni broj' on the second page of the first sheet | c: PASSIVE
+9.2 | o | KR | fills in the columns with the data named next to each | c: PASSIVE
+9.3 | o | KR | fills in the columns legibly, in ink or blue document pencil, from the beginning of the column | c: PASSIVE
+9.4 | x | KR | the text entered may not be corrected with the same pen or erased | c: PASSIVE
+9.5 | o | KR | strikes out smaller errors with a horizontal red line in red ballpoint and writes the correct text above or beside | c: PASSIVE
+9.6 | o | KR | makes and signs the correction
+9.7 | o | KR | puts the signature beside the corrected text | c: PASSIVE
+9.8 | o | KR | annuls the whole entry by striking the page through with a slanting red line and makes the entry on the first free page | c: larger errors; PASSIVE
+9.9 | d | RB | programmes are entered under this Rulebook only if their delivery was approved after it entered into force
+10 | d | RB | enters into force on the eighth day after publication in Narodne novine Županije Zapadnohercegovačke | v: entry_into_force_days=8
+@ canton-zapadnohercegovacki/pravilnik-o-registru-visokoskolskih-ustanova
+1 | d | RB | regulates how the conditions for entry are established, and the contents and keeping of the register of higher education institutions | r: ZVO čl. 42 st. (2)
+2 | c | MIN | establishes the conditions for the work of higher education institutions and enters them in the Register | r: ZVO čl. 42 st. (1)
+3.1 | o | MIN | establishes the conditions for work when a higher education institution, a new study or a new department is founded, and before entry in the register | c: PASSIVE
+3.2 | o | MIN | must establish the conditions again before entry in the register, and starts the procedure of its own motion | c: circumstances that indicate that the institution lacks the conditions arise after the decision that they are met
+4.1 | o | HFI | files the application for establishing the conditions by 31 March of the current year for the next academic year | c: a higher education institution, a new study or a new department is founded; ZVO čl. 19 st. (5) sets at the latest six months before the academic year | v: deadline_month_day=03-31 | r: ZVO čl. 19 st. (5)
+4.2 | d | decision that the conditions are met (rješenje o ispunjenosti uvjeta) | ceases to be valid | c: issued on founding; the procedure of čl. 3 st. (2) establishes that the conditions are not met; ZVO čl. 23 st. (2) first gives the institution at least six months to remove the defects | r: čl. 3 st. 2; ZVO čl. 23 | q: Ako se postupkom...prestaje važiti
+4.2 | o | HFI | must file the application again with all documents of čl. 5 | c: wants a new decision that the conditions are met | r: čl. 5 | q: a osnivač ili visokoškolska ustanova ukoliko žele...pravilnika.
+4.3 | o | MIN | records in the Register the changes of status, on the basis of the founder's decision, and changes of name, seat and address | c: PASSIVE
+5 | o* | HFI | must attach to the application: 1. the founding act; 2. proof that the founder has the means to meet the conditions and how they are secured; 3. proof that the conditions of the higher education law are met; 4. proof that the canton's standards and norms for higher education are met; 5. the licence; 6. the annual plan and programme of work; 7. the land register extract; 8. the ownership sheet; 9. the building permit; 10. the location permit; 11. the use permit of the building | c: item 5 asks for the licence, which ZVO čl. 21 st. (1) has the minister issue only after the decision that the conditions are met and the founding act; PASSIVE | r: ZVO čl. 21 st. (1) | q: ALL
+6.1 | c | MIN | appoints an expert commission each time before the conditions are established | c: ZVO čl. 19 st. (1) has the minister appoint it | r: ZVO čl. 19 st. (1)
+6.1 | o | HC | establishes whether the conditions for work are met | q: Ispunjavanje uvjeta za rad visokoškolske ustanove utvrđuje stručno povjerenstvo
+6.2 | c | MR | appoints a special commission | c: case of čl. 3 st. (2) | r: čl. 3 st. 2 | q: U slučaju iz članka 3. stavka (2) ministar imenuje posebno Povjerenstvo
+6.2 | o | HC2 | has a president and two members: one member is a university teacher of the scientific and professional field of the institution, the president and the other member are from the Ministry | c: case of čl. 3 st. (2); in the founding procedure ZVO čl. 19 st. (2) has one member from the Ministry and one representative of the founder | v: count_president=1, count_members=2 | r: ZVO čl. 19 st. (2) | q: koje ima predsjednika i dva člana...iz Ministarstva.
+7 | o | HC | considers the application, assesses the evidence, establishes the conditions on the spot and draws up a record
+8 | o | MIN | adopts a decision that the conditions are met | c: it is established that the conditions for work are met | r: ZVO čl. 19 st. (3) | q: Kada se utvrdi...ispunjenosti uvjeta
+8 | o | HF | then files the application for entry in the Register | q: nakon kojeg osnivač podnosi prijavu za upis visokoškolske ustanove u Registar
+9.1 | o* | HF | the application for entry contains: a) name, seat and address of the institution; b) name of the founder, number and date of the founding act; c) kinds of organisational units; d) day, month and year work began | c: item d) asks for the day work began, while ZVO čl. 42 st. (4) lets the institution begin only after entry in the court register and the register | r: ZVO čl. 42 st. (4) | q: ALL
+9.2 | o* | HF | attaches to the application: a) the decision that the conditions are met; b) the work permit (licence); c) the land register extract; d) the ownership sheet; e) the building permit; f) the location permit; g) the use permit of the building | c: PASSIVE | q: ALL
+10.1 | o | MIN | makes the entry and issues the institution a decision on entry in the Register | c: the application has all necessary data and the documents of čl. 9 st. (2) | r: čl. 9 st. 2
+10.2 | o | MIN | calls on the applicant to complete the application within 15 days | c: data are missing or a document of čl. 9 st. (2) was not filed; what follows if it is not completed is not said | v: deadline_days=15 | r: čl. 9 st. 2
+10.3 | o | MIN | publishes the list of verified higher education institutions by the beginning of the next academic year | c: on the basis of the decisions on entry issued
+11 | d* | RG | contains: 1. serial number; 2. date of entry; 3. name, seat and address of the institution or of the department outside its seat; 4. name of the founder, number and date of the founding act or of the consent to organise the department; 5. the Ministry's decision on the work permit (licence); 6. kinds of organisational units; 7. changes of status; 8. end of work, the body, number and date of the act on it; 9. notes | q: ALL
+12.1 | o | MIN | keeps the Register in a hard-bound book with numbered pages and columns for the data of čl. 11 | c: PASSIVE | r: čl. 11
+12.2 | o | MIN | the book is certified on the inside of the front cover by the signature of an authorised employee of the Ministry | c: PASSIVE
+12.3 | d | RG | the form of the Register is part of this Rulebook | c: the form is not in the corpus
+13.1 | o | MIN | enters the data in ink | c: PASSIVE
+13.2 | o | MIN | corrects a wrong entry by striking it out so that it stays legible and writing the correct text below | c: PASSIVE
+13.3 | o | MIN | changes data by striking the text out in red pencil, writing the new text below and the reason in the column 'Napomene' | c: PASSIVE
+14.1 | o | MIN | deletes the institution from the Register | c: the institution ceases to exist or its work is prohibited; PASSIVE
+14.2 | o | MIN | deletes the institution or kind of unit by circling the number in red pencil, striking the columns with the data of čl. 11 items 2 to 6 through diagonally and writing the reason in 'Napomene' | c: cites 'članka 11. stavka (1)', but čl. 11 has one unnumbered paragraph; PASSIVE | r: čl. 11
+15 | d | RB | the rulebook on the register of higher education institutions of 6/2001 ceases to apply when this Rulebook enters into force
+16 | d | RB | enters into force on the eighth day after publication in Narodne novine Županije Zapadnohercegovačke | v: entry_into_force_days=8
+@ canton-zapadnohercegovacki/pravilnik-o-postupku-akreditacije-visokoskolskih-ustanova-i-studijskih-programa
+1 | d | RB | sets the procedure for accrediting higher education institutions and study programmes and regulates its principles, rights and duties, course and follow-up
+2.1 | d | ACC | is the formal recognition of the quality of a higher education institution or study programme, issued in the name of the state by the Ministry on the basis of an independent external assessment, which establishes that the standards and criteria are met | r: ZVO čl. 29 st. (1)
+2.2 | d | ACC | the standards are the Standards and guidelines for quality assurance in higher education in Bosnia and Herzegovina (Službeni glasnik BiH 13/08) and the criteria those for accrediting institutions (75/10) or study programmes of the first and second cycle | c: the criteria of 75/10 were later replaced (corpus notes)
+2.3 | o | ACC | study programmes of the third cycle are accredited by special standards and criteria | q: Akreditacija studijskih programa trećeg ciklusa (doktorski studij) obavljat će se po posebnim standardima i kriterijima … i odredbama ovoga Pravilnika
+2.3 | c | AG | adopts the special standards and criteria for the third cycle | q: koje će donijeti Agencija...(nadalje u tekstu: Agencija)
+2.4 | o | ACC | is carried out on the principles of the Bologna process, under the state framework law and the canton's higher education law, and is aligned with the European standards and guidelines of Bergen 2005 | r: OZVO; ZVO | q: Akreditacija u Županiji Zapandohercegovačkoj provodi se na načelima bolonjskog procesa … a na temelju Okvirnog zakona … i Zakona o visokom obrazovanju Županije Zapandohercegovačke
+2.5 | o | MIN | the procedure follows the principles of a special administrative procedure | c: PASSIVE
+3 | p | HEI | has the right to seek and obtain institutional accreditation, and programme accreditation for each study programme it carries out | c: institution in the Canton, or with its seat outside it and the Canton as founder or co-founder | q: Sve visokoškolske ustanove u Županiji...imaju pravo i obvezu zatražiti i dobiti akreditaciju
+3 | o | HEI | (indent 1) must seek and obtain institutional accreditation | c: institution in the Canton, or with its seat outside it and the Canton as founder or co-founder; ZVO čl. 30 st. (1) says the institution 'može' apply, while čl. 152 st. (1) b) fines starting work without accreditation | r: ZVO čl. 30 st. (1); ZVO čl. 152 st. (1) tač. b | q: imaju pravo i obvezu zatražiti i dobiti akreditaciju … institucionalnu akreditaciju
+3 | o | HEI | (indent 2) must seek and obtain programme accreditation for each study programme it carries out | c: institution in the Canton, or with its seat outside it and the Canton as founder or co-founder | q: imaju pravo i obvezu zatražiti i dobiti akreditaciju … programsku akreditaciju za svaki studijski program koji izvode
+4.1 | d* | ACC | those who take part in the procedure are: a) higher education institutions; b) the Agency; c) the Ministry | q: ALL
+4.2 | d | ACC | the powers of those who take part are set by the state framework law, the canton's higher education law and this Rulebook | r: OZVO; ZVO
+4.3 | o | HEI | is responsible for the internal quality system and carries out a self-evaluation independently, which results in a self-evaluation report
+4.4 | o | AG | is responsible for the external evaluation, which results in a recommendation on accreditation
+5.1 | d | ACC | the subject of institutional accreditation is the higher education institution: its management, processes, internal quality system, capacities, resources and potential, and capacity for change and reform, under chapter I of the Standards and the Criteria
+5.2 | d | ACC | the subject of programme accreditation is a study programme of the first or second cycle: its academic content, learning outcomes and the institution's capacity to carry it out
+5.3 | d | HEI | the holder of the accreditation is the higher education institution as a whole | r: OZVO čl. 10 | q: Nositelj akreditacije je visokoškolska ustanova u cijelosti, sukladno članku 10. Okvirnog zakona
+5.3 | x | organisational unit (ustrojbena jedinica) | a part of the institution (organisational unit, faculty, department) may not hold the accreditation | q: i nositelj akreditacije ne može biti...i sl.)
+5.3 | o | MIN | takes the work and processes of the organisational units into account in institutional accreditation | c: institution with organisational units; PASSIVE | q: a institucionalna akreditacija...na njima.
+6.1 | d | ACC | the first accreditation cycle begins when this Rulebook enters into force and lasts until accreditation is completed at all institutions in the Canton
+6.2 | o | HEI | must apply for accreditation in the first accreditation cycle | c: every higher education institution in the Canton
+7.1 | d | ACC | is issued for five years | c: ZVO čl. 30 st. (3) allows at most four years | v: period_years=5 | r: ZVO čl. 30 st. (3)
+7.2 | o | HEI | must apply for renewal six months before the accreditation expires | c: accreditation obtained in the first accreditation cycle; čl. 23 says at least six months; ZVO čl. 30 st. (1) sets at least a year before the date accreditation is sought for | v: deadline_months_before=6, deadline_from=counted back from the expiry of the accreditation | r: čl. 23; ZVO čl. 30 st. (1)
+8.1 | o | MIN | accreditation is carried out within at most six months | c: PASSIVE | v: deadline_months=6, deadline_from=the filing of the application for accreditation
+8.2 | o | higher education institution, accreditation agency and ministry | must coordinate all activities so that the time limit of paragraph (1) is kept | r: čl. 8 st. 1
+9.1 | o | HEI | carries out a self-evaluation that results in a self-evaluation report | c: before it applies for accreditation
+9.2 | c | AG | prescribes the form of the self-evaluation report by its own act
+9.3 | o | HEI | must draw up the self-evaluation report in full by the form of paragraph (2) | r: čl. 9 st. 2
+9.4 | c | SEN | adopts the self-evaluation report
+9.5 | o | HEI | draws up the report in one of the official languages of Bosnia and Herzegovina and in English | c: PASSIVE
+10.1 | o | HEI | files the application for accreditation with the Ministry | c: ZVO čl. 30 st. (1) and (5) also allows a domestic or international agency | r: ZVO čl. 30 st. (1); ZVO čl. 30 st. (5)
+10.2 | o | HEI | attaches the self-evaluation report and a copy of the work permit (the Ministry's act permitting the activity or the Assembly's act on founding) | c: PASSIVE
+11 | o | HEI | must apply for accreditation in the first accreditation cycle within six months | c: every higher education institution in the Canton | v: deadline_months=6, deadline_from=the entry into force of this Rulebook
+12.1 | o | MIN | assesses whether the application is complete as regards the documents attached | c: on receipt of the application
+12.2 | o | MIN | asks the institution by a conclusion (zaključak) to complete the application | c: it finds the application incomplete; no time limit is set
+13.1 | c | MIN | draws up the proposal for appointing the expert commission for the external evaluation | c: after establishing that the application is complete
+13.2 | o | MIN | may propose only experts from the list of experts adopted under čl. 49 of the state framework law | r: OZVO čl. 49
+13.3 | o | MIN | proposes a commission of at least five members: two domestic experts from the academic community of Bosnia and Herzegovina, one international expert, one expert from business and practice and one student | c: institutional accreditation of a university; PASSIVE | v: count_min=5, count_academic=2, count_international=1, count_business=1, count_students=1
+13.4 | o | MIN | proposes a commission of at least four members: one domestic expert from the academic community of Bosnia and Herzegovina, one international expert, one expert from business and practice and one student | c: institutional accreditation of a college; PASSIVE | v: count_min=4, count_academic=1, count_international=1, count_business=1, count_students=1
+13.5 | o | MIN | proposes a commission of at least four members from the field of the study programme: one domestic expert from the academic community of Bosnia and Herzegovina, one international expert, one expert from business and practice and one student | c: programme accreditation; PASSIVE | v: count_min=4, count_academic=1, count_international=1, count_business=1, count_students=1
+13.6 | p | MIN | may propose a commission of more experts | c: finds it necessary because of the specific features of the institution; in consultation with the Agency | q: Ukoliko ocijeni potrebnim...većeg broja stručnjaka
+13.6 | o | MIN | the larger commission must have at least one representative of each of four groups: academic community of Bosnia and Herzegovina, international experts, business and practice, students | v: count_min_per_group=1, groups=4 | q: ali u svakom slučaju...i studenti.
+13.7 | o | MIN | draws up a proposal with twice the number of experts, by the structure of paragraphs (3), (4) and (5) | c: because of possible conflicts of interest and the availability of experts | v: multiplier=2 | r: čl. 13 st. 3; čl. 13 st. 4; čl. 13 st. 5
+13.8 | o | MIN | experts who went through the Agency's training programme are proposed and appointed | c: RULE; PASSIVE
+13.9 | o | MIN | prefers experts with experience in managing higher education (rector, vice-rector or dean) and in quality assurance in higher education | c: commission for institutional accreditation; 'preferiraju se'; PASSIVE | r: čl. 13 st. 3; čl. 13 st. 4
+14 | o | MIN | sends the Agency a request for a recommendation on accreditation, with the self-evaluation report and the proposal for appointing the expert commission | c: after drawing up the proposal of experts
+15.1 | c | AG | appoints the expert commission | c: on the basis of the Ministry's proposal | r: OZVO čl. 49 | q: Agencija imenuje povjerenstvo stručnjaka na temelju prijedloga Ministarstva
+15.1 | o | EX | carries out the external evaluation of the institution | q: koji provode eksternu evaluaciju visokoškolske ustanove
+15.2 | o | AG | organises and carries out the external evaluation independently of the influence of political authorities and of the institution
+16.1 | o | AG | adopts a recommendation on accreditation and sends it to the Ministry | c: after the external evaluation; on the basis of the expert commission's opinion | r: OZVO čl. 49
+16.2 | o | AG | sends the Ministry with the recommendation a copy of the expert commission's report on the external evaluation, which contains recommendations for improving quality
+17.1 | c* | MIN | adopts the decision on accreditation with one of three outcomes: a) accredited; b) conditionally accredited; c) not accredited | c: on the basis of the expert commission's report and the Agency's recommendation; ZVO čl. 30 st. (2) has accreditation, a time limit for removing defects, or refusal | r: ZVO čl. 30 st. (2) | q: ALL
+17.2 | d | ACC | the decision that the institution or programme is accredited is issued for five years | c: ZVO čl. 30 st. (3) allows at most four years | v: period_years=5 | r: ZVO čl. 30 st. (3) | q: Rješenje kojim se utvrđuje...na rok od pet godina
+17.2 | d | ACC | the decision that the institution or programme is conditionally accredited is issued for two years | v: period_years=2 | q: a rješenje kojim se utvrđuje...dvije godine.
+17.3 | o | MIN | the decision on conditional accreditation must contain the recommendations and the defects | c: PASSIVE | q: Rješenje kojim se utvrđuje...preporuke i nedostatke
+17.3 | o | HEI | must remove the defects within the time limit set by the decision | c: conditionally accredited | q: koje je visokoškolska ustanova obvezna otkloniti u roku utvrđenim rješenjem
+17.4 | c | MR | signs the decision on accreditation
+17.5 | o | MIN | delivers a copy of the decision to the institution, and to the Agency for entry in the State Register of accredited higher education institutions | c: PASSIVE
+18 | x | HEI | no appeal is allowed against the decision on accreditation | q: Rješenje o akreditaciji je upravni akt protiv kojeg nije dopuštena žalba
+18 | p | HEI | may start an administrative dispute before the competent court against the decision on accreditation | q: ali se protiv njega može pokrenuti upravni spor pred nadležnim sudom
+19.1 | o | HEI | must apply for accreditation two years after receiving the decision | c: obtained conditional accreditation; the conditional accreditation lasts two years (čl. 17 st. 2), so that the new application is due when it ends | v: deadline_years=2, deadline_from=the receipt of the decision on accreditation | r: čl. 17 st. 2
+19.2 | o | HEI | files with the application a report on the measures carried out | c: PASSIVE
+19.3 | o | MIN | sends the application and the report on the measures to the Agency
+19.4 | o | AG | organises the assessment of the quality review and of whether the measures of the decision were carried out, and gives the Ministry a recommendation on accreditation
+19.5 | o | MIN | issues a decision with the outcome accredited or not accredited, for five years | c: on the basis of the Agency's recommendation; the five years are also said of the outcome 'not accredited'; ZVO čl. 30 st. (3) allows at most four years | v: period_years=5 | r: ZVO čl. 30 st. (3)
+20.1 | o | HEA | draws up an action plan for improving quality and sends it to the Ministry, three months after receiving the decision on institutional or programme accreditation | v: deadline_months=3, deadline_from=the receipt of the decision on accreditation
+20.2 | d | action plan (akcijski plan) | contains the list of activities by the experts' recommendations, the time frame and the persons responsible
+20.3 | c | MIN | follows the carrying out of the action plan
+20.4 | p | MIN | may revoke the decision on accreditation of the institution or study programme | c: no action plan drawn up under paragraph (2) was filed within the time limit of paragraph (1) | r: čl. 20 st. 1; čl. 20 st. 2
+21.1 | o | HEA | reports to the Ministry once a year on the activities taken to carry out the action plans, for the institutional and each programme accreditation | v: count_per_year=1
+21.2 | o | HEA | the report must contain the activities taken, the degree of completion, any departures from the action plan and their reasons
+21.3 | p | MIN | may revoke the decision on accreditation of an institution that does not file the annual progress report drawn up under paragraph (2) | r: čl. 21 st. 2 | q: Ministarstvo može ukinuti rješenje...sukladno stavku (2)
+21.3 | p | MIN | may revoke the decision on accreditation where the institution did not take the activities for improving quality under the action plan | c: it is established | q: Ministarstvo može ukinuti rješenje o akerditaciji … te ukoliko se utvrdi...akcijskom planu.
+22 | o | HEI | must file a new application for accreditation within six months | c: its decision on accreditation was revoked; the text cites čl. 21 and 22, where čl. 20 st. (4) and čl. 21 st. (3) give the grounds; from when the six months run is not said; ZVO čl. 30 st. (4) lets an institution whose application was refused apply again only after a year | v: deadline_months=6 | r: čl. 20 st. 4; čl. 21 st. 3; ZVO čl. 30 st. (4)
+23 | o | HEI | must file a new application for accreditation at least six months before the decision expires | c: decision on accreditation in the first cycle; ZVO čl. 30 st. (1) sets at least a year before the date accreditation is sought for | v: deadline_months_before=6, deadline_from=counted back from the expiry of the decision on accreditation | r: čl. 7 st. 2; ZVO čl. 30 st. (1)
+24 | d | RB | the FBiH Zakon o upravnom postupku applies to acts and time limits not defined by this Rulebook | r: Zakon o upravnom postupku
+25 | d | RB | enters into force on the eighth day after publication in Narodne novine Županije Zapadnohercegovačke | v: entry_into_force_days=8
+@ canton-zapadnohercegovacki/pravilnik-o-naknadi-troskova-postupka-osnivanja-visokoskolskih-ustanova
+1 | d | RB | sets the amount of the fee for the costs of founding higher education institutions in the Canton and how it is spent | r: ZVO čl. 16 st. (14)
+2 | d | costs of the founding procedure | consist of the costs paid for the work of the commissions and of the administrative fees
+3 | o | HF | bears the costs set by this Rulebook
+4 | o | HF | (indent 1) pays 3,000 KM per study programme for the expert commission that considers the application and gives an opinion on the social justification of the founding | v: amount_km=3000 | r: ZVO čl. 16 st. (6) | q: Za ekspertno povjerenstavo...studijskom programu
+4 | o | HF | (indent 2) pays 3,000 KM per study programme for the special expert commission | c: the founder asked for it after consent to the elaborate was refused | v: amount_km=3000 | r: ZVO čl. 16 st. (10) | q: Za posebno ekspertno povjerenstvo...studijskom programu
+4 | o | HF | (indent 3) pays 3,000 KM per study programme for the commission that establishes the conditions for beginning work and carrying out higher education | v: amount_km=3000 | r: ZVO čl. 19 st. (1) | q: Za povjerenstvo za utvrđivanje postojanja uvjeta...studijskom programu
+5.1 | o* | HF | pays administrative fees for: consent to the elaborate; the decision approving the activity of higher education; the licence; the decision on a change of status; the decision on the end of work; the decision on entry in the Register of higher education institutions | c: PASSIVE | q: ALL
+5.2 | d | administrative fees (pristojbe) | are prescribed, with their amounts, by the law on cantonal administrative fees | r: Zakon o upravnim pristojbama s tarifom upravnih pristojbi Županije Zapadnohercegovačke
+6.1 | o | MIN | calls on the founder to pay the costs
+6.2 | o | HF | pays the fee of čl. 4 to the deposit account of public revenues of the cantonal budget named in the text | c: PASSIVE | r: čl. 4
+6.3 | o | MIN | uses the revenue of čl. 4 for the Ministry's material costs and the gross fees of the commission members in the ratio 10:90 | c: PASSIVE | v: percent_ministry=10, percent_members=90 | r: čl. 4
+6.4 | o | MIN | the members of the commissions receive the fee in equal amounts | c: PASSIVE | q: Naknada članovima povjerenstava pripada u jednakim iznosima
+6.4 | o | MIN | the secretary of the commission receives 500 KM | c: PASSIVE; whether it is per study programme, and whether it comes out of the 90 %, is not said | v: amount_km=500 | q: a tajniku povjerenstva u iznosu 500,00 KM
+6.5 | x | MIN | the founding procedure may go on only when the founder files proof that the costs were paid | c: PASSIVE
+7 | d | RB | enters into force on the day it is adopted and will be published in Narodne novine Županije Zapadnohercegovačke | c: adopted 26. 3. 2013, published 4. 4. 2013
+@ canton-zapadnohercegovacki/pravilnik-o-sastavu-i-radu-povjerenstva-maticara
+1 | d | RB | prescribes the composition and work of the registrar commission, which is appointed when a higher education institution is founded in the Canton and prepares the beginning of its work | r: ZVO čl. 17 st. (3)
+2.1 | c | MIN | appoints the registrar commission | c: a higher education institution is founded as a public institution; after the decision of consent to the elaborate; ZVO čl. 16 st. (4) says the founder appoints it after adopting the elaborate | r: ZVO čl. 17 st. (1); ZVO čl. 16 st. (4)
+2.2 | c | founder (osnivač) of a private higher education institution | appoints the registrar commission | c: a private higher education institution is founded; after the decision of consent to the elaborate; ZVO čl. 17 st. (1) speaks of an institution founded by natural persons | r: ZVO čl. 17 st. (1)
+3.1 | d* | act on the appointment of the registrar commission | contains: a) name and seat of the institution being founded, the cycles and the professional or academic titles acquired there; b) number, names, titles and posts of the members; c) tasks of the commission and time limits for them; d) name, title and post of the secretary; e) the time limit for the report that the conditions for beginning work are met | r: čl. 2 | q: ALL
+3.2 | o | HF | sends the Ministry one copy of the act of appointment within eight days | c: for a public institution čl. 2 st. (1) has the Ministry itself adopt the act | v: deadline_days=8, deadline_from=the adoption of the act of appointment | r: čl. 2
+4.1 | d | RC | has five to eleven members | v: count_min=5, count_max=11
+4.2 | o | body that appoints the registrar commission (čl. 2) | appoints its members from among full and associate professors, scientists and recognised experts of various fields | c: depending on the nature of the studies and the titles acquired at the institution; PASSIVE | r: čl. 2
+4.3 | o | RS | does the professional and administrative work of the commission
+4.4 | c | HF | appoints the secretary in the act on the appointment of the commission, from among graduate lawyers (VSS, VII/1, or master of laws, 300 ECTS) | c: for a public institution čl. 2 st. (1) has the Ministry adopt that act | v: ects_credits=300 | r: čl. 2 st. 1
+5 | c | RC | does the preparatory work and sets up the procedures for founding the institution, listed in items a) to h) | c: after consent to the elaborate and before the Ministry's decision approving the activity | r: ZVO čl. 17 st. (2) | q: Nakon dobivanja suglasnosti...procedure za osnivanje visokoškolske ustanove
+5..a | c | RC | adopts the general act on the rules of study
+5..b | c | RC | publishes the competition and elects teachers and associates for the narrow scientific or artistic field or for the subjects of the first cycle
+5..c | c | RC | proposes the number of students to be enrolled in the first year
+5..d | c | RC | adopts the curriculum
+5..e | c | RC | sets the proposal of the statute
+5..f | c | RC | publishes the competition and elects the members of the governing board
+5..g | o | RC | follows the meeting of the other conditions necessary for beginning and continuing the work of the institution
+5..h | o | RC | sends the founder and the Ministry a report that the conditions for beginning and continuing work are met, with a reasoned calendar of activities
+6 | c | RC | adopts the general act on the rules of study in line with the higher education law | r: čl. 5 tač. a; ZVO | q: Povjerenstvo matičara donosi, sukladno Zakonu o visokom obrazovanju opći akt o pravilima studija
+6 | d | general act on the rules of study | applies until the managing body of the institution adopts the statute | c: ZVO čl. 58 st. (1) b) has the senate adopt the statute | r: ZVO čl. 58 st. (1) tač. b | q: koju se primjenjuje...visokoškolske ustanove.
+7.1 | c | RC | decides to announce the public competition for the first teachers and associates, for employment of indefinite or fixed duration under the higher education law | r: ZVO
+7.2 | o | RC | appoints special expert commissions of three to five members to prepare the proposals for election | v: count_min=3, count_max=5
+7.3 | o | RC | assesses for each candidate whether the general and special conditions of the competition are met | c: on the basis of the expert commissions' proposals | r: čl. 7 st. 2
+7.4 | c | RC | decides to elect the candidate as teacher or associate of the subject, in the title whose special conditions the candidate meets | c: the candidate meets the general conditions of the competition
+8 | d | curricula and rules of study adopted by the registrar commission | are temporary and apply until the statute and the curricula for all study cycles of the institution are adopted
+9.1 | o | RC | does also other tasks the founder sets | c: in line with the law, other rules and the act of appointment
+9.2 | o | RC | must do its tasks within the time limit of the act of appointment, and at the latest two months before the new academic year | c: ZVO čl. 19 st. (5) has the application for the decision that follows the commission's report filed six months before the academic year | v: deadline_months_before=2, deadline_from=counted back from the beginning of the new academic year | r: ZVO čl. 19 st. (5)
+9.3 | o | RC | files with the founder a report on the tasks done within the time limit of the act of appointment, and at the latest within fifteen days | v: deadline_days=15, deadline_from=the end of all tasks
+9.4 | o | RC | files with the founder a report on its work | c: after the work is finished
+9.5 | d | RC | ceases to work when its report is accepted
+10.1 | o | RC | works in meetings
+10.2 | o | registrar commission (oldest member) | calls the first meeting and chairs it until the president is elected | q: Prvi sastanak...izbora predsjednika
+10.2 | c | RC | the members elect the president by a majority of votes of all members | v: fraction_above=1/2 | q: kojeg biraju članovi povjerenstva većinom glasova svih članova
+10.3 | o | RC | a meeting may be held only if a majority of the members is present | v: fraction_above=1/2
+10.4 | o | RC | decides by a majority of votes of all members | v: fraction_above=1/2
+10.5 | o | RC | a record of the work at the meeting is kept | c: PASSIVE
+10.6 | o | RC | a copy of the material considered at the meeting is attached to the record | c: PASSIVE
+11 | o | HF | provides the means for the work of the registrar commission
+12 | d | RB | enters into force on the eighth day after publication in Narodne novine Županije Zapadnohercegovačke | v: entry_into_force_days=8
+@ canton-zapadnohercegovacki/pravilnik-o-formi-i-sadrzaju-diplome-i-dodatka-diplomi
+1 | d | RB | prescribes the form and contents of the diploma of higher education and of the diploma supplement issued by accredited higher education institutions | c: ZVO čl. 38 st. (3) leaves the closer rules on both to 'nadležno državno tijelo' | r: ZVO čl. 38 st. (3)
+2 | o | HEA | issues diplomas and diploma supplements within the binding framework of this Rulebook
+3.1 | d | DI | the diploma and the diploma supplement are public documents issued by accredited higher education institutions, which prove that an academic or professional title of higher education was acquired
+3.2 | d | DI | the diploma and the diploma supplement are valid in legal transactions in the whole territory of Bosnia and Herzegovina and internationally
+4.1 | o | HEI | issues a diploma of an academic or professional title of the first cycle, of the academic title of master (second cycle) and of doctor (third cycle) | q: Visokoškolska ustanova izdaje...trećeg ciklusa studija.
+4.1 | p | COL | may issue diplomas only for titles of the first cycle | q: Visoka škola može...prvog ciklusa.
+4.1 | p | UNI | may issue diplomas for qualifications of all three cycles | q: Sveučilište može...sva tri ciklusa.
+4.2 | o | HEI | may issue diplomas only for qualifications of cycles acquired in accredited study programmes | q: Visokoškolske ustanove mogu...studijskim programima.
+4.2 | x | HEI | may not issue diplomas for any other form of education (lifelong learning, further training, specialisation, study programmes that are not accredited) | q: Isključuje se...i sl.).
+4.3 | o | HEI | the diploma is made in one of the official scripts and one of the official languages of Bosnia and Herzegovina | c: RULE; PASSIVE | q: Diploma se u pravilu izrađuje...Bosni i Hercegovini
+4.3 | p | HEI | the diploma may also be in several languages | c: especially for study programmes carried out in several languages or in a foreign language; PASSIVE | q: a može biti i višejezična...svjetskih jezika).
+5.1 | o* | DI | contains: 1. the name Bosna i Hercegovina; 2. name and seat of the institution; 3. name of the organisational unit; 4. the word DIPLOMA; 5. name of the holder and the name of one parent; 6. name of the study programme completed; 7. the academic title of the first, second or third cycle, aligned with the rulebook on academic titles (čl. 6 of the state framework law); 8. the official length of the programme in years and the ECTS credits; 9. number, place and date of issue; 10. signatures of the rector and the dean, or of the director; 11. the dry seal | c: the state instruction on diplomas, čl. 7, has no name of the state, organisational unit or parent's name among its minimum data | r: OZVO čl. 6; Uputstvo o formi i sadržaju diplome i dodatka diplome koju izdaju akreditirane visokoškolske ustanove | q: ALL
+5.2 | x | HEA | diplomas may not contain qualifications that are not in line with the Bologna process, the state framework law, the framework for higher education qualifications and the rulebook on academic titles | r: OZVO čl. 6
+6.1 | p | HEI | a joint diploma may be issued for study programmes carried out by several institutions | c: PASSIVE | r: ZVO čl. 128 | q: Za studijske programe...zajedničku diplomu.
+6.1 | p | HEI | the joint diploma may be in several languages | c: foreign institutions take part in the programme; PASSIVE | q: Za slučaj ako...višejezična.
+6.2 | o | DI | a joint diploma should contain the elements of čl. 5 (treba) | c: issued or co-issued by an accredited institution in Bosnia and Herzegovina | r: čl. 5
+7.1 | c | HEI | sets by its own rules the graphic standards of diplomas (format, kind and colour of paper, design, printing, other graphic and protective elements) and their detailed contents, in line with čl. 5 | r: čl. 5
+7.2 | c | HEI | prescribes by its own act the form and contents of the diploma it issues to students who complete professional studies
+8.1 | o | HEI | must issue with the diploma, automatically and free of charge, a diploma supplement certified with its seal
+8.2 | o | HEI | the supplement is issued with diplomas of all cycles, to improve international transparency and ease the recognition of qualifications | c: PASSIVE
+8.3 | o | HEI | the supplement must be made in English | c: PASSIVE | q: Dodatak diplomi se obvezno izrađuje na engleskom jeziku
+8.3 | p | HEI | the supplement may be made in two or more languages (English with an official language of Bosnia and Herzegovina or another widespread language) | c: PASSIVE | q: a može biti izrađen...drugom jeziku).
+8.4 | o | HEI | the supplement is issued on paper, in bound sheets of A4 | c: PASSIVE | v: format_mm=210 x 297
+9 | o* | DS | contains at least: 1. the holder (1.1 surname, 1.2 name, 1.3 date, place and country of birth, 1.4 file number); 2. the qualification (2.1 name of the qualification and title, 2.2 main fields of study, 2.3 the institution that awards it and its status, 2.4 the institution that runs the study and its status, 2.5 languages of teaching and examination); 3. its level (3.1 level, 3.2 official length and workload, 3.3 access requirements); 4. contents and results (4.1 mode of study, 4.2 programme requirements, 4.3 details, 4.4 grading scheme, 4.5 overall classification); 5. its function (5.1 access to further study, 5.2 professional status); 6. additional information (6.1, 6.2 sources); 7. certification (7.1 date, 7.2 signature, 7.3 function, 7.4 seal); 8. the higher education system (8.1 access, 8.2 degrees and qualifications, 8.3 credits and grading) | r: Uputstvo o formi i sadržaju diplome i dodatka diplome koju izdaju akreditirane visokoškolske ustanove | q: ALL
+10 | c | AG | sets the information of chapter 8 once a year and publishes it on its website | c: the state instruction on diplomas, čl. 11 st. (1), gives this to the Centre for information and recognition of documents (CIP) | v: count_per_year=1 | r: čl. 9; Uputstvo o formi i sadržaju diplome i dodatka diplome koju izdaju akreditirane visokoškolske ustanove | q: Informacije koje se unose...svojoj web stranici
+10 | o | HEI | takes the information of chapter 8 from the Agency's website when it makes diploma supplements | q: odakle je preuzimaju visokoškolske ustanove prilikom izrade dodataka diplomi
+11 | d | RB | forms 1 to 4 are part of this Rulebook | c: the forms are not in the corpus
+12.1 | d | RB | does not apply to public documents issued under the rules in force before the state framework law entered into force | r: OZVO
+12.2 | o | HEI | awards a diploma under the rules in force until this Rulebook entered into force, at the latest until 2015 | c: student enrolled under the old curriculum (before the Bologna process), student of a postgraduate scientific master's study, or candidate who has only the defence of the doctoral dissertation left; PASSIVE | v: applies_until_year=2015
+13 | o | HEI | must align its acts with this Rulebook within 30 days | v: deadline_days=30, deadline_from=the entry into force of this Rulebook
+14 | d | RB | enters into force 8 days after publication in Narodne novine Županije Zapadnohercegovačke | v: entry_into_force_days=8

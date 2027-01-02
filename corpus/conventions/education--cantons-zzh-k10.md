@@ -46,6 +46,12 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   `kinship_degree_max`, `percent_above`, `period_days_max`, `duration_years_min`, `grade_average_max`, `fraction`,
   `fraction_min`, `fraction_below` (strings, '2/3'), `waiting_period_years`, `period_school_years_max`. Leads noticed
   while reading: `documentation/leads/mh-211-zzh-education.md`.
+- The Zapadnohercegovački kanton rulebooks on adult and higher education (MH-3504; 1/18, 23/17 (two), 15/12, 2/13, 6/13, 10/14, 14/09; text in `scripts/corpus/zzh_adult_higher_education_norms.txt`) use the
+  MH-211 and MH-795 addressees, and `adult education institution (director; ravnatelj)`, `(programme head; stručni voditelj)`, `(school board; školski odbor)`, `teacher (subject teacher; …)`, `examination committee (…)`, `person authorised to
+  keep the Register (…)`, `expert commission (povjerenstvo stručnjaka)` (accreditation), `registrar commission (…)` with `(secretary; …)` and `(oldest member)`, `accreditation (akreditacija)`, `diploma (…)` and `diploma supplement (…)` for what
+  they are or contain. A provision that repeats the law has the law's article in `refs`; where it departs from it, a condition says what the law has. The contents of a register, application or diploma are one norm
+  and a `covered` record. Value keys: `starts_on`, `deadline_month_day`, `deadline_months_before`, `waiting_days`, `learners_min`, `area_m2_per_learner_min`, `periods_max`, `period_years` (of an accreditation),
+  `count_academic` / `_international` / `_business` / `_students`, `count_min_per_group`, `percent_ministry` / `percent_members`, `fraction_above`, `applies_until_year`, `entry_into_force_days`.
 - Cantonal preschool, adult education, recognition and education inspection laws of Zapadnohercegovački kanton (MH-795:
   Zakon o predškolskom odgoju i naobrazbi 7/98, Zakon o obrazovanju odraslih 17/15, Zakon o priznavanju inozemnih
   obrazovnih kvalifikacija 17/18 and Zakon o prosvjetnoj inspekciji 7/14, all as published) use the MH-211 addressees where

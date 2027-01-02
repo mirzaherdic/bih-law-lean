@@ -34,6 +34,7 @@ Acts: `canton-zapadnohercegovacki/pravilnik-o-tjednim-poslovima-ucitelja-i-struc
 - Register of higher education institutions: čl. 14 st. (2) cites 'članka 11. stavka (1)', but čl. 11 has one unnumbered paragraph.
 - Accreditation (2/13): a conditional accreditation lasts two years (čl. 17 st. (2)) and the new application is due two years after receipt (čl. 19 st. (1)); čl. 22 cites čl. 21 and 22 where čl. 20 and 21 are meant; čl. 11 gives every institution six months from the entry into force.
   The state's criteria it names (75/10) were replaced (96/16, 47/17: `state/odluka-o-kriterijima-…`).
+- The norms of the eight rulebooks on adult and higher education (MH-3504) name in their conditions where the canton's law differs; the leads are in `documentation/leads/mh-3504-zzh-adult-higher-education.md`.
 - Founding costs (6/13) and mentors (15/26, čl. 20) enter into force on adoption, before their publication.
 - Diplomas (14/09): čl. 12 st. 2 ended 'najkasnije do 2015. godine'; the act rests on the state framework law.
 - County expert groups (15/24): čl. 6 st. (1) against st. (3) (who dismisses the head), st. (4) cites st. (1) and (2), st. (5) cites st. (3).
