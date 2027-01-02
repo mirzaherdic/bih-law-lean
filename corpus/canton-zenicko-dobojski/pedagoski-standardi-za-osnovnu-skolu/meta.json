@@ -1,0 +1,36 @@
+{
+  "title": "Pedagoški standardi za osnovnu školu",
+  "jurisdiction": "canton-zenicko-dobojski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Zeničko-dobojskog kantona 18/24, 22/24",
+  "source_urls": [
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7761",
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7769",
+    "https://zdk.ba/preuzimanja/sluzbene-novine"
+  ],
+  "fetched_at": "2027-01-01T23:42:30Z",
+  "consolidated": false,
+  "articles": 54,
+  "source_files": {
+    "18/24": {
+      "date": "2024-09-26",
+      "sha256": "d9bb9912f9f4c2cf03b1658e094edbdaf25531f54f3b3ad52b7daae7f1caf082"
+    },
+    "22/24": {
+      "date": "2024-11-26",
+      "sha256": "c1114187acff4f4447ef89032d56984431708ddebcc250106c5e6c81a0822e59"
+    }
+  },
+  "notes": [
+    "No official consolidated text. The base is the act as the Ministry of Education, Science, Culture and Sport of the canton adopted it with the Government's consent under čl. 12 st. (6) of the Zakon o osnovnoj školi 3/18 (Broj: 10-34-8879-03/24, 12. 8. 2024) and published it in 18/24 (item 866, pp. 1643–1663), in force on 27. 9. 2024; it replaced the standards of 9/04, 11/13, 18/22 and 14/23. Applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-zenicko-dobojski-pedagoski-standardi-za-osnovnu-skolu.json: the amending standards in 22/24 (item 1044, p. 2096, Broj: 10-34-8879-1-03/24, in force on 27. 11. 2024) and the correction of printing errors in the same issue (item 1046, p. 2100).",
+    "22/24 as applied: čl. 6 new st. (4) (groups); čl. 7 st. (3), the table of teaching hours, replaced (class I 16 hours for 14, II and III 18 for 17; new names of subjects); čl. 8 replaced; čl. 17 new st. (3); čl. 49 st. (4) replaced. The printed new čl. 6 st. (4) ends without a full stop inside the quotation mark; the full stop after the mark is not taken.",
+    "The correction as applied: in čl. 37 the items 'q)' and 'r)' are 'r)' and 's)', so no item q) is printed; the tables of čl. 42 and čl. 43, printed in each other's place in 18/24, are exchanged. The correction letters the list it puts into čl. 43 from g) to l) (18/24 had it, in čl. 42, from a) to f)): kept as the correction prints it.",
+    "Source: the whole issue of Službene novine Zeničko-dobojskog kantona on zdk.ba (one PDF per issue, Bosnian edition, text layer), read by scripts/corpus/zdk_school_standards.py; the letters kept are, in order, the letters of the pages. Running heads, the enacting clause, the title and the signature are left out. Tables: one line per row, the cells parted by ' | ', an empty cell left empty; a boxed list of tasks keeps its title line and its items. Printed so and kept: čl. 40 has no item d) and čl. 46 no item e); čl. 2 st. (2) 'osnov cjelokupnog'; čl. 7 st. (3) row 9 names its subjects one under another without commas; čl. 27 st. (4) 'na nivou školu'; čl. 37 the item before the last without a semicolon.",
+    "Amendment check (2027-01-01, MH-3204): the text of the issues of 2018 to 30/26 and the gazette's yearly registers 2015 to 2025, searched for the act's name: only the two texts of 22/24 change it (22/26 changes the secondary standards alone)."
+  ],
+  "published": {
+    "issue": "18/24",
+    "date": "2024-09-26",
+    "source": "the masthead of the issue ('Godina XXIX - Broj 18 ZENICA, četvrtak, 26.09.2024.god.')"
+  }
+}

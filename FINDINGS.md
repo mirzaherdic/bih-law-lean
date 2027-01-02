@@ -49302,7 +49302,7 @@ Who: the Central Bank. Witness: it buys six-month treasury bills of the governme
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **7** · broken internal reference: **248** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **87**
+Total: broken reference to another act: **7** · broken internal reference: **248** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **88**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -49986,6 +49986,12 @@ repeated word: 1
 broken internal reference: 1
 
 - LINT-00177 (probable, broken internal reference) čl. 9: “članka 7. stavka 1. točka 4. ovog Zakona” → čl. 7 st. 1 tač. 4. canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc čl. 7 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 4; its list has 6 lettered points (a, b, c, d, e, f). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOZupanijskomZavoduZaPravnuPomo.lint_00177`
+
+### corpus/canton-zenicko-dobojski/pravilnik-o-pedagosko-strucnom-nadzoru-u-srednjoj-skoli
+
+repeated word: 1
+
+- LINT-00635 (probable, repeated word) čl. 8: “srednje srednje”. 'srednje srednje' in čl. 8 st. 3, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonZenickoDobojskiPravilnikOPedagoskoStrucnomNadzoruUSred.lint_00635`
 
 ### corpus/canton-zenicko-dobojski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije
 

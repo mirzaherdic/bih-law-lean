@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3204 · Ingested eleven education bylaws of Zeničko-dobojski kanton: the pedagogical standards of primary and secondary schools (18/24 with 22/24, its printing corrections and 22/26 applied), criteria for hiring (8/25), discipline (3/20), professional exam (7/24), directors (10/21), supervision and assessment (20/24); forms left out and recorded. Norms: MH-3571, MH-3572.
 - 2027-01-02 · MH-3250 · Norms of the RS law on employment mediation and unemployment rights (272) and its rulebook 6/26 with three forms (66); every paragraph and item read. The 30/10 gazette text still could not be compared.
 - 2027-01-02 · MH-3242 · Four FBiH bylaws ingested (62 articles): increased service 26/19 with 13/20 and 63/25, funeral costs 47/18 (incomplete: of 48/22 only the change quoted in Službeni glasnik BiH 43/24), the Institute's rulebook of 2020 (transcribed), aid for newborns 36/24 (24/25 not found); 2 lint entries; norms MH-3580, search MH-3581
 - 2027-01-01 · MH-2948 · Searched the free legal aid laws of Unsko-sanski, Bosansko-podrinjski and Hercegovačko-neretvanski kanton within themselves and against the FBiH procedure laws: 14 candidates (BIH-4025 to 4038), four schedules; certify MH-3538 to 3540.
