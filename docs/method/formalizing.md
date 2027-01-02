@@ -88,6 +88,9 @@ exception of the permission only under the four conditions of `conflicts.md`, "A
   `outranks` when it changes the result (`settled_without_hierarchy` in BIH-0632). Why not a finer rank: a rank
   belongs to an act, the priority to a delegation; a ministry's rulebook issued under a law is not shown to be
   below an unrelated decree, and splitting `.bylaw` would reclassify 477 sources without a clause for each.
+- **A Government's decision founding one body, against its own decree on such bodies** (Srednjobosanski kanton, fees of the Commission for appeals; MH-2079, BIH-2991 to 2993, proved once): the decision counts as issued under the decree where it
+  names the decree as its basis and the decree wants the founding act to be 'u skladu sa ovom Uredbom'. An inference, since one body made both: prove the pair without `outranks` as a control, and with the decree
+  giving way where a law leaves the matter to the single act. Without words that decide, the finding stays a `candidate`, also after a cross-check.
 - Two bylaws of one legal order, **neither issued under the other** (two rulebooks under one law, BIH-0592), stay
   equal: `posterior` and `specialis` apply across their issuers as across any two acts; set no `outranks`.
 - If the higher bylaw's norm is also strictly narrower than the lower one, or its act later (a new decree that keeps

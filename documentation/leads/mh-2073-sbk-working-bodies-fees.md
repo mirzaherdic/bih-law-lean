@@ -16,6 +16,9 @@ Acts: `corpus/canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-vi
 
 **Priority**, the same in all three: the decision is later and special; the decree is the general rule for founding acts and wants their fee clause 'u skladu sa ovom Uredbom'. Left open.
 
+**Certifying (MH-2079).** All three proved once (`BihLaw/Findings/Bih2991.lean` to `Bih2993.lean`), on the reading that the decision is issued under the decree. As equals, the later decision prevails. Whether the Commission is a body 'u skladu sa
+posebnim propisom' (BIH-2992) was not settled by any words: čl. 3 item 1 speaks against it, the fee by the case and the decision's own reference to čl. 10 for it. So BIH-2992 was neither rejected nor freed of that doubt.
+
 ## The pay law
 
 Ingested and compared since then: `mh-2078-sbk-pay-law.md`. What follows is the state in MH-2073.

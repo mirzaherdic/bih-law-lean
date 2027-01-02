@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2079 · BIH-2991, 2992 and 2993 (fees of the Srednjobosanski kanton Commission for appeals, decree 4/26 against decision 7/26) proved once; they stay candidates, cross-check filed
 - 2027-01-02 · MH-2090 · BIH-3010, 3011 and 3012 proved once (Srednjobosanski kanton: commission fee above the maximum, officials' sick pay of 70 % and its 12-month limit); the health fund's rulebook on sick pay read with them; cross-check filed
 - 2027-01-02 · MH-2018 · Certify: BIH-2874, 2875, 2876 (fines of the FBiH and the state veterinary law for one act) rejected with theorems: two misdemeanours, each with the fine of its own law; rule added to `conflicts--fines-and-penalties.md`.
 - 2027-01-02 · MH-3989 · Cross-check certifies BIH-2567 (ŽZH interior ministry, increase for a vacant post, 30% vs 50%) and BIH-4597 (ŽZH decree on allowances, overtime at night, one increase vs both); the first text of BIH-4597 corrected on school staff
