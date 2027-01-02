@@ -1,0 +1,69 @@
+{
+  "id": "BIH-4472",
+  "title": "Person over 65 who cannot live without another person's care asks for the care allowance, West Herzegovina Canton: the law lists the allowance among the rights (Zakon o socijalnoj zaštiti čl. 21), but 13/14 deleted every article that said who gets it and how much",
+  "kind": "gap",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji sa djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/01, 11/02, 4/04, 9/05, 21/12, 13/14, 14/16, 9/22, 22/22, 8/26",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 21",
+      "quote": "Novčana i druga materijalna potpora sastoji se od: 1) stalne novčane potpore, 2) novčane naknade za potporu i njegu od strane druge osobe"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji sa djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/01, 11/02, 4/04, 9/05, 21/12, 13/14, 14/16, 9/22, 22/22, 8/26",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 1",
+      "quote": "socijalna zaštita građana i njihovih obitelji, članova obitelji i pojedinca, prava iz socijalne zaštite i korisnici prava iz socijalne zaštite"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "article": "čl. 26 st. 1",
+      "quote": "Novčanu naknadu za pomoć i njegu od drugog lica mogu ostvariti lica iznad 65 godina života"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "article": "čl. 26 st. 3",
+      "quote": "Uvjeti i postupak u vezi sa ostvarivanjem prava iz stava 1. ovog člana uređuju se propisom kantona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "article": "čl. 27 st. 1",
+      "quote": "Propisom kantona utvrđuju se iznosi stalne novčane pomoći i novčane naknade za pomoć i njegu"
+    }
+  ],
+  "explanation": "The law says it governs the rights of social protection and who has them (čl. 1), and names the care allowance as one (čl. 21 item 2). Its section on that allowance (čl. 33 to 40a) was deleted by 13/14 čl. 1 and nothing took its place; the title of the section still stands. The federal law gives the right to persons over 65 and leaves the conditions, the procedure and the amount to the canton, so it gives no amount either. For persons with disabilities another federal law applies (13/25), not for the old and infirm who first need care after 65. Doubts: (1) the deletion may have been meant to end the allowance, with čl. 21 item 2 left behind by mistake; then it is an unmet duty under federal čl. 26 and 27 rather than a hole, but the law still promises the right; (2) a cantonal act outside the corpus may regulate it: none was met in the sources of MH-3052. Candidate only: a gap has no proof predicate. Lead of MH-3052.",
+  "found_in": "MH-3310",
+  "found_at": "2027-01-02",
+  "defect": {
+    "domain": "the rights of social protection and who has them, the care allowance among them (čl. 21 item 2)",
+    "domain_norm": 2,
+    "situation": "A person of 70, old and infirm, resident in the canton, who cannot meet basic needs without another person's care and asks the centre for the allowance: whether they get it, and how much.",
+    "searched": [
+      "the cantonal law, whole (čl. 1 to 203, with the deletion of čl. 33 to 40a by 13/14 čl. 1)",
+      "36/99 čl. 19, 21, 26, 27, 105",
+      "the cantonal acts in the corpus: the law on families with children 22/22 (another matter)"
+    ],
+    "not_discretion": "The centre decides the request (čl. 118), but no provision leaves it to choose the conditions or the amount; both federal provisions send to a cantonal rule that no longer exists. The law does not exclude the right: it lists it."
+  }
+}

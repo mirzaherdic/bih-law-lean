@@ -48584,6 +48584,58 @@
       }
     },
     {
+      "schedule": "zzh-szz-127-rok",
+      "pair": [
+        "čl. 32 st. 1",
+        "čl. 127"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "benefit": "permanent"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhSzz127Rok",
+        "theorem": "BihLaw.Discovery.ZzhSzz127Rok.settled_c32_1_c127"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "West Herzegovina Zakon o socijalnoj zaštiti čl. 32, 127, 167: čl. 32 st. 1 and čl. 127 both apply at  (benefit = permanent)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji sa djecom",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 16/01, 11/02, 4/04, 9/05, 21/12, 13/14, 14/16, 9/22, 22/22, 8/26",
+            "article": "čl. 32 st. 1",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "ostvaruje stalnu novčanu potporu dužan je u roku od 8 dana prijaviti nadležnom centru za socijalni rad svaku promjenu"
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji sa djecom",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 16/01, 11/02, 4/04, 9/05, 21/12, 13/14, 14/16, 9/22, 22/22, 8/26",
+            "article": "čl. 127",
+            "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+            "quote": "Korisnik socijalne skrbi dužan je u roku od 15 dana prijaviti svaku promjenu koja je od utjecaja za ostvarivanje određenog prava."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-szz-127-rok: at  (benefit = permanent) both čl. 32 st. 1 and čl. 127 apply and fix different outcomes. Priority: settled by lex specialis (čl. 32 st. 1 is strictly narrower): not a candidate. Readings taken as input: The period is the outcome, not a threshold. 'Korisnik socijalne skrbi' (čl. 127) is every beneficiary of chapter II, so also one who draws the permanent cash support (čl. 32): the two rules overlap there, and čl. 32 is the narrower one. 'Korisnici prava' in čl. 167, in the chapter on civilian victims of war, are the beneficiaries of that chapter (čl. 132 st. 1). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "zzh-zds-65",
       "pair": [
         "čl. 65 st. 3 tač. a",

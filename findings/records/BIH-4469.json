@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4469",
+  "title": "Full-time student aged 22 without income or relatives able to maintain them, West Herzegovina Canton: counted as prevented from working only until 19, so no permanent cash support (Zakon o socijalnoj zaštiti čl. 23 st. 1, 22) vs until 27 (FBiH Zakon o osnovama socijalne zaštite čl. 23, 22)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji sa djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/01, 11/02, 4/04, 9/05, 21/12, 13/14, 14/16, 9/22, 22/22, 8/26",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 23 st. 1 tač. 5",
+      "quote": "dijete do navršene 15. godine života, a ako je na redovnom školovanju do navršene 19. godine života"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji sa djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/01, 11/02, 4/04, 9/05, 21/12, 13/14, 14/16, 9/22, 22/22, 8/26",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 22 st. 1",
+      "quote": "Pravo na stalnu novčanu i drugu materijalnu potporu imaju osobe i obitelji, pod slijedećim uvjetima: 1) da su nesposobne za rad, odnosno spriječene u ostvarivanju prava na rad"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "article": "čl. 23 tač. 5",
+      "quote": "dijete do navršene 15 godine života, a ako je na redovnom školovanju do navršene 27 godine života"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "article": "čl. 22 st. 1",
+      "quote": "Pravo na stalnu novčanu i drugu materijalnu pomoć imaju lica i porodice, pod sljedećim uvjetima: 1) da su nesposobni za rad, odnosno spriječeni u ostvarivanju prava na rad"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "article": "čl. 19 st. 2",
+      "quote": "uvjeti i postupak za sticanje tih prava i njihovo korištenje, ukoliko to nije uređeno ovim zakonom"
+    }
+  ],
+  "explanation": "Who: a healthy student of 22 in regular schooling, resident in the canton, with no income and no relative able to maintain them. Both laws give the permanent cash support on the same three conditions; the first is being unfit for work or prevented from working, which each law defines by a list. The federal list counts a person in regular schooling until 27, the cantonal one until 19. None of the other items covers the witness. Doubt: 'dijete' in the federal item; čl. 6 st. 2 takes persons of 18 to 27 as children only for the child allowance and for scholarships, but the item's own words set the age. Main doubt: čl. 19 st. 2 of the federal law leaves the conditions to the canton, but only 'ukoliko to nije uređeno ovim zakonom'; on the reading taken for BIH-2125 to 2127, where a federal article itself states the conditions the canton cannot add one that takes the right away. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (čl. 8). That names the norm to apply but does not settle a pair across legal orders. Texts: 36/99 as amended by the project (the 1999 register page has no diacritics; they were restored); the cantonal law consolidated by the project from the gazette.",
+  "found_in": "MH-3310",
+  "found_at": "2027-01-02"
+}

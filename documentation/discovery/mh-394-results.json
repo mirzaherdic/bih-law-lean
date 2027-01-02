@@ -64624,6 +64624,67 @@
       "known": []
     },
     {
+      "id": "zzh-szz-127-rok",
+      "title": "West Herzegovina Zakon o socijalnoj zaštiti čl. 32, 127, 167: how soon a beneficiary reports a change, by the benefit",
+      "module": "BihLaw.Discovery.ZzhSzz127Rok",
+      "rules": 3,
+      "features": [
+        {
+          "field": "benefit",
+          "kind": "enum",
+          "values": [
+            "permanent",
+            "otherSocial",
+            "civilVictim"
+          ],
+          "article": "čl. 127"
+        }
+      ],
+      "assignments": 3,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 32 st. 1",
+                "čl. 127"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "benefit": "permanent"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 32 st. 1",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "benefit": "otherSocial"
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zzh-zds-65",
       "title": "ŽZH Zakon o državnim službenicima čl. 65 st. 3 a) and 65a st. 3: pay of a suspended civil servant, by the ground of the suspension",
       "module": "BihLaw.Discovery.ZzhZds65",

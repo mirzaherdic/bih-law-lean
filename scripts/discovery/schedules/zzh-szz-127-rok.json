@@ -1,0 +1,141 @@
+{
+ "act_dir": "canton-zapadnohercegovacki/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-obitelji-sa-djecom",
+ "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji sa djecom",
+ "jurisdiction": "canton-zapadnohercegovacki",
+ "canton_name": "Zapadnohercegovački",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Zapadnohercegovačke 16/01, 11/02, 4/04, 9/05, 21/12, 13/14, 14/16, 9/22, 22/22, 8/26",
+ "version": "the corpus text of 16/01 with the amendments to 8/26 applied",
+ "id": "zzh-szz-127-rok",
+ "module": "ZzhSzz127Rok",
+ "title": "West Herzegovina Zakon o socijalnoj zaštiti čl. 32, 127, 167: how soon a beneficiary reports a change, by the benefit",
+ "situation": {
+  "name": "Change",
+  "doc": "A change that bears on a right already in use, by the benefit the person draws."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "benefit",
+   "kind": "enum",
+   "type": "Benefit",
+   "name": "the benefit the person draws",
+   "evidence": {
+    "article": "čl. 127",
+    "quote": "Korisnik socijalne skrbi"
+   },
+   "values": [
+    {
+     "ctor": "permanent",
+     "label": "stalnu novčanu potporu",
+     "evidence": {
+      "article": "čl. 32 st. 1",
+      "quote": "ostvaruje stalnu novčanu potporu"
+     }
+    },
+    {
+     "ctor": "otherSocial",
+     "label": "socijalne skrbi",
+     "evidence": {
+      "article": "čl. 127",
+      "quote": "Korisnik socijalne skrbi"
+     }
+    },
+    {
+     "ctor": "civilVictim",
+     "label": "Korisnici prava",
+     "evidence": {
+      "article": "čl. 167",
+      "quote": "Korisnici prava dužni su"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "ReportPeriod",
+  "doc": "the period for reporting the change",
+  "values": [
+   {
+    "ctor": "d8",
+    "label": "8 dana"
+   },
+   {
+    "ctor": "d15",
+    "label": "15 dana"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every change that bears on a right in use under chapters II and III",
+  "evidence": {
+   "article": "čl. 127",
+   "quote": "svaku promjenu koja je od utjecaja za ostvarivanje određenog prava"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 32 st. 1",
+   "norm": "canton-zapadnohercegovacki/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-obitelji-sa-djecom#cl-32-1",
+   "given": [
+    [
+     "benefit",
+     "permanent",
+     "ostvaruje stalnu novčanu potporu"
+    ]
+   ],
+   "when": [],
+   "out": "d8",
+   "evidence": "ostvaruje stalnu novčanu potporu dužan je u roku od 8 dana prijaviti nadležnom centru za socijalni rad svaku promjenu"
+  },
+  {
+   "cite": "čl. 127",
+   "norm": "canton-zapadnohercegovacki/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-obitelji-sa-djecom#cl-127",
+   "given": [
+    [
+     "benefit",
+     "otherSocial",
+     "Korisnik socijalne skrbi"
+    ]
+   ],
+   "when": [],
+   "out": "d15",
+   "evidence": "Korisnik socijalne skrbi dužan je u roku od 15 dana prijaviti svaku promjenu koja je od utjecaja za ostvarivanje određenog prava.",
+   "or": [
+    {
+     "given": [
+      [
+       "benefit",
+       "permanent",
+       "Korisnik socijalne skrbi"
+      ]
+     ],
+     "when": [],
+     "evidence": "Korisnik socijalne skrbi dužan je u roku od 15 dana prijaviti svaku promjenu koja je od utjecaja za ostvarivanje određenog prava."
+    }
+   ]
+  },
+  {
+   "cite": "čl. 167",
+   "norm": "canton-zapadnohercegovacki/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-obitelji-sa-djecom#cl-167",
+   "given": [
+    [
+     "benefit",
+     "civilVictim",
+     "Korisnici prava"
+    ]
+   ],
+   "when": [],
+   "out": "d15",
+   "evidence": "Korisnici prava dužni su u roku od 15 dana od dana nastale promjene prijaviti nadležnom tijelu svaku promjenu od utjecaja na gubitak prava ili smanjenje obima tog prava."
+  }
+ ],
+ "readings": [
+  "The period is the outcome, not a threshold. 'Korisnik socijalne skrbi' (čl. 127) is every beneficiary of chapter II, so also one who draws the permanent cash support (čl. 32): the two rules overlap there, and čl. 32 is the narrower one.",
+  "'Korisnici prava' in čl. 167, in the chapter on civilian victims of war, are the beneficiaries of that chapter (čl. 132 st. 1)."
+ ],
+ "outside": [],
+ "known": []
+}

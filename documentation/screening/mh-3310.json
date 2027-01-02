@@ -1,0 +1,197 @@
+{
+ "issue": "MH-3310",
+ "kind": "sweep",
+ "title": "Find candidates: West Herzegovina Canton law on social protection and civilian war victims, within itself and against the FBiH laws 36/99, 60/23 and 19/17 and the cantonal law on families with children",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-obitelji-sa-djecom",
+   "fingerprint": "5875c40825aa451575c7c9cc1a2c39d617dce2d80bacaa042b6b226a83057a83",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–203 (the whole law in force)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3310-zzh-social-protection.md"
+    ],
+    "note": "Every article read, within the law and against 36/99, 60/23, 14/09, the foster care law 19/17 and the cantonal law 22/22. Dropped pairs have their reasons in the leads file. The cantonal bylaws and the domestic violence law are not in the corpus.",
+    "findings": [
+     "BIH-4451",
+     "BIH-4452",
+     "BIH-4453",
+     "BIH-4454",
+     "BIH-4455",
+     "BIH-4456",
+     "BIH-4457",
+     "BIH-4458",
+     "BIH-4459",
+     "BIH-4460",
+     "BIH-4461",
+     "BIH-4462",
+     "BIH-4463",
+     "BIH-4464",
+     "BIH-4465",
+     "BIH-4468",
+     "BIH-4469",
+     "BIH-4470",
+     "BIH-4471",
+     "BIH-4473"
+    ],
+    "related": [
+     "BIH-2591",
+     "BIH-2593",
+     "BIH-2594",
+     "BIH-2596"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 32 st. 1, 127, 167"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3310-zzh-social-protection.md",
+     "scripts/discovery/schedules/zzh-szz-127-rok.json",
+     "BihLaw/Discovery/ZzhSzz127Rok.lean"
+    ],
+    "note": "The period for reporting a change, by the benefit: fresh Lean search, one raw collision (čl. 32 and 127, permanent cash support), settled by specialis; no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zzh-szz-127-rok"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 12–18, 23, 80, 119–121, 131, 137"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3310-zzh-social-protection.md"
+    ],
+    "note": "Lists of groups whose members overlap, and venue rules on open facts ('uobičajeno boravište', 'zatekla'): no fixed outcome per case that a schedule takes. Read by hand only."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 26 st. 3, 30 st. 2, 43 st. 2, 50, 58, 128, 129, 136, 138, 142"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3310-zzh-social-protection.md"
+    ],
+    "note": "Percentages of bodily damage and shares of a base the Government sets: the tool has no such unit. Read by hand; the hole between the groups of čl. 129 is listed under gap."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 6, 16, 23, 44, 73, 84 st. 5, 93, 140, 141, 149, 164, 195"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3310-zzh-social-protection.md"
+    ],
+    "note": "Single limits of age, time and amount, each with one outcome; no second provision of the law sorts the same measure. triage.py: 6 groups, none eligible. Their clashes with federal limits are pairs of two acts, which one schedule cannot hold (semantic)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–203 (the whole law in force)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3310-zzh-social-protection.md"
+    ],
+    "note": "Joined conditions and references read. Čl. 156 st. 2 pays beneficiaries resident abroad, whom čl. 132 st. 1 leaves out.",
+    "findings": [
+     "BIH-4467"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–203 (the whole law in force)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3310-zzh-social-protection.md"
+    ],
+    "note": "Every duty read with its time and papers; čl. 83 and 84 (registration and permit) can be met in the order the law gives (leads file).",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–203 (the whole law in force)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3310-zzh-social-protection.md"
+    ],
+    "note": "definitions.py: no definition it reads as such, 7 aliases, no circle. Read by hand: čl. 5, 6, 11–18a, 23, 128, 131. Family and child have one meaning per scope; the age of a child is the same in čl. 6 and 23.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-obitelji-sa-djecom"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–203 (the whole law in force)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3310-zzh-social-protection.md"
+    ],
+    "note": "Read against the domain of čl. 1 and the rights listed in čl. 19, 21 and 135, with 36/99 and 60/23 as the other acts that could give an outcome.",
+    "findings": [
+     "BIH-4466",
+     "BIH-4472"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 149, 159, 197–203",
+     "36/99 čl. 103, 107",
+     "60/23 čl. 54–58",
+     "19/17 čl. 57, 59–61"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3310-zzh-social-protection.md"
+    ],
+    "note": "The transitional rules of 2001 are spent. The federal laws the candidates cite apply today beside the cantonal law: 60/23 since 1. 1. 2024, with the six months for alignment (čl. 56) over. 36/99 on civilian victims, foster care and families no longer applies and is not cited for them. The transitional articles of the amending laws (9/22 čl. 11, 12; 22/22 čl. 11, 12; 8/26 čl. 8, 9) are known from the act's notes only."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-3310-zzh-social-protection.md"
+    ],
+    "note": "No quotas or composition rules; the shares of čl. 142 and 143 divide one amount equally."
+   }
+  ]
+ }
+}

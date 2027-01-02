@@ -1,0 +1,60 @@
+{
+  "id": "BIH-4466",
+  "title": "Civilian victim of war with 50 % damage, or with 100 % and no need of care, West Herzegovina Canton: a victim and an invalid from 40 % (Zakon o socijalnoj zaštiti čl. 128 st. 1), but no group of čl. 129 and so no amount of the disability allowance (čl. 136)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji sa djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/01, 11/02, 4/04, 9/05, 21/12, 13/14, 14/16, 9/22, 22/22, 8/26",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 128 st. 1",
+      "quote": "Civilna žrtva rata glede ovog zakona, je osoba kod koje je nastupilo tjelesno oštećenje od najmanje 40%"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji sa djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/01, 11/02, 4/04, 9/05, 21/12, 13/14, 14/16, 9/22, 22/22, 8/26",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 129 st. 1",
+      "quote": "I grupa - invalidi sa 100% tjelesnog oštećenja kojima je za redovan život potrebna njega i pomoć druge osobe, II grupa - invalidi sa 90% tjelesnog oštećenja, … V grupa - invalidi sa 60% tjelesnog oštećenja, VI grupa - invalidi sa 40% tjelesnog oštećenja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji sa djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/01, 11/02, 4/04, 9/05, 21/12, 13/14, 14/16, 9/22, 22/22, 8/26",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 135",
+      "quote": "Civilne žrtve rata imaju po ovom zakonu slijedeća prava: 1. osobnu invalidninu,"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji sa djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/01, 11/02, 4/04, 9/05, 21/12, 13/14, 14/16, 9/22, 22/22, 8/26",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 136 st. 3",
+      "quote": "Mjesečna svota osobne invalidnine civilnih žrtava rata I. do VI. grupe, određuje se u postotku od osnovice"
+    }
+  ],
+  "explanation": "Čl. 128 makes everyone with at least 40 % an invalid and čl. 135 gives every civilian victim the personal disability allowance, but the amount depends on a group and čl. 129 lists exact percentages: 100 (with a need of care), 90, 80, 70, 60 and 40. Two ordinary results of an assessment fall out: 50 %, and 100 % without the need of another person's care, for which the federal law has a group of its own (60/23 čl. 19, group II). Doubts: 'VI grupa' may be read as reaching from 40 to under 60 %, and group II as taking in 100 % without care; the text says neither. For 60 % and more the federal groups now give an outcome (60/23 čl. 19, 23), so for 100 % the gap is in the cantonal law only; for 50 % no federal amount exists (čl. 18: from 60 %). Related: BIH-2598, the federal law's own holes between its groups. Candidate only: a gap has no proof predicate.",
+  "found_in": "MH-3310",
+  "found_at": "2027-01-02",
+  "defect": {
+    "domain": "the personal disability allowance of every civilian victim of war, that is of everyone with bodily damage of at least 40 %",
+    "domain_norm": 3,
+    "situation": "A civilian wounded by shelling with 50 % bodily damage asks for the personal disability allowance.",
+    "searched": [
+      "the cantonal law čl. 128 to 167, whole",
+      "60/23 čl. 10, 11, 18 to 23",
+      "36/99: its chapter on civilian victims no longer applies (60/23 čl. 57)"
+    ],
+    "not_discretion": "No provision lets the medical commission or the centre choose the group: čl. 129 ties it to the percentage found and čl. 136 ties the amount to the group. Čl. 129 st. 2 only says which of several damages counts."
+  }
+}

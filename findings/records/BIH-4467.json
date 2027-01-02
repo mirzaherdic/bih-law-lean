@@ -1,0 +1,36 @@
+{
+  "id": "BIH-4467",
+  "title": "Payments to civilian war victims' beneficiaries 'resident abroad', West Herzegovina Canton: made by the Ministry (Zakon o socijalnoj zaštiti čl. 156 st. 2), but a beneficiary is by definition resident in the canton (čl. 132 st. 1)",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji sa djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/01, 11/02, 4/04, 9/05, 21/12, 13/14, 14/16, 9/22, 22/22, 8/26",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 156 st. 2",
+      "quote": "Iznimno, novčana primanja korisnicima sa prebivalištem u inozemstvu isplate obavlja Ministarstvo."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji sa djecom",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/01, 11/02, 4/04, 9/05, 21/12, 13/14, 14/16, 9/22, 22/22, 8/26",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 132 st. 1",
+      "quote": "Prava utvrđena ovim zakonom, ostvaruju i koriste državljani Bosne i Hercegovine sa prebivalištem u Županiji (u daljnjem tekstu: korisnik), ako ovim Zakonom nije drukčije uređeno."
+    }
+  ],
+  "explanation": "Čl. 132 defines 'korisnik' for the chapter as a citizen of BiH with residence in the canton; čl. 156 st. 2 pays 'korisnicima sa prebivalištem u inozemstvu'. Residence is one place, so no one is both. No other provision of the chapter gives the rights to persons living abroad. Main doubt: the proviso 'ako ovim Zakonom nije drukčije uređeno' may make čl. 156 st. 2 itself the different rule, or 'korisnik' may be used there in the ordinary sense (someone who keeps drawing the allowance after moving); then the rule has cases. Čl. 156 st. 2 says who pays, not who has a right, so it is a weak source for such a right. If the certify session takes the wider sense, reject with ¬ DeadRule.",
+  "found_in": "MH-3310",
+  "found_at": "2027-01-02",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "korisnicima sa prebivalištem u inozemstvu",
+    "why_unsatisfiable": "'Korisnik' is a person with residence in the canton (čl. 132 st. 1), and a person has one residence; residence abroad excludes it."
+  }
+}
