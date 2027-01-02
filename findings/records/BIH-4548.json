@@ -1,11 +1,20 @@
 {
   "id": "BIH-4548",
-  "title": "Second competition for the first grade of secondary schools in Kanton Sarajevo: published up to 15 days before the school year (Odluka 11/25 čl. 4 st. 4, 5) vs pupils enrol on a competition published at least two months before the school year (Zakon 27/24 čl. 66 st. 1)",
-  "kind": "permission_conflict",
+  "title": "Second competition for the first grade of secondary schools in Kanton Sarajevo: the Ministry must call it for places left free after the first one, published up to 15 days before the school year (Odluka 11/25 čl. 4 st. 4, 5) vs pupils enrol on a competition published at least two months before the school year (Zakon 27/24 čl. 66 st. 1)",
+  "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
   "severity": "low",
   "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 11/25, 37/25",
+      "article": "čl. 4 st. 2",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf",
+      "quote": "najkasnije dva mjeseca prije početka naredne školske godine i otvoren je najmanje pet radnih dana."
+    },
     {
       "jurisdiction": "canton:Sarajevo",
       "rank": "bylaw",
@@ -34,8 +43,12 @@
       "quote": "Učenici se upisuju u prvi razred srednje škole na osnovu javnog konkursa koji se objavljuje najkasnije dva mjeseca prije početka školske godine."
     }
   ],
-  "explanation": "Found in MH-3483. Addressee: the Ministry, which publishes the competition, and the schools that enrol on it. Witness: places stay free after the first round and the second competition is published on 10 August for the school year that begins on 1 September. The decision allows it, the law lets pupils enrol only on a competition published by 1 July. Priority: law over the Government's decision. Doubts: (1) the law may speak only of the first competition, though it names one competition without saying so; (2) čl. 67 st. 3 of the law provides another way to fill free places, for those who did not compete. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
-  "explanation_bs": "Zakon traži da konkurs bude objavljen najkasnije dva mjeseca prije školske godine, a odluka drugi konkurs dopušta i 15 dana prije.",
+  "explanation": "Found in MH-3483, proved in MH-3827. Addressee: the Ministry, which publishes the competition, and the schools that enrol on it. Witness: the first competition is published on 1 July, the last day both acts allow for a school year that begins on 1 September, and is open five working days; a public school has places left. The decision obliges the Ministry to call a second competition, which can only follow the close of the first; the law has pupils enrol on a competition published by 1 July. No day for the second one keeps both, so the kind is now duty_conflict. The two limits alone would not collide: after an early first competition a second one could also be published two months ahead (no_collision_if_first_early). If čl. 4 st. 5 is read as leave to publish late, the pair collides then too (conflict_as_permission). Priority: law over the Government's decision, which does not settle the pair. Doubt: the law may speak only of the regular, first competition; then nothing collides (no_collision_if_first_only). For the reading taken: čl. 66 names one competition and no second, while čl. 65 st. 5 and 10 name a later term for primary schools, and čl. 67 st. 3 fills free places without a competition, only for those who had not applied. For the other: secondary school is compulsory (čl. 63 st. 7), and a second round serves pupils who were not admitted. No clause decides. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Zakon traži da konkurs za upis u prvi razred srednje škole bude objavljen najkasnije dva mjeseca prije početka školske godine. Odluka obavezuje Ministarstvo da za nepopunjena mjesta raspiše drugi konkurs, najkasnije 15 dana prije školske godine. Kada je prvi konkurs objavljen pred kraj zakonskog roka, drugi se više ne može objaviti dva mjeseca ranije. Otvoreno je da li zakon govori samo o prvom konkursu.",
   "found_in": "MH-3483",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4548",
+    "theorem": "BihLaw.Findings.Bih4548.conflict"
+  }
 }

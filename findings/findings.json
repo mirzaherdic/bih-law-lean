@@ -246217,12 +246217,21 @@
   },
   {
     "id": "BIH-4548",
-    "title": "Second competition for the first grade of secondary schools in Kanton Sarajevo: published up to 15 days before the school year (Odluka 11/25 čl. 4 st. 4, 5) vs pupils enrol on a competition published at least two months before the school year (Zakon 27/24 čl. 66 st. 1)",
-    "kind": "permission_conflict",
+    "title": "Second competition for the first grade of secondary schools in Kanton Sarajevo: the Ministry must call it for places left free after the first one, published up to 15 days before the school year (Odluka 11/25 čl. 4 st. 4, 5) vs pupils enrol on a competition published at least two months before the school year (Zakon 27/24 čl. 66 st. 1)",
+    "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
     "status": "candidate",
     "severity": "low",
     "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 11/25, 37/25",
+        "article": "čl. 4 st. 2",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf",
+        "quote": "najkasnije dva mjeseca prije početka naredne školske godine i otvoren je najmanje pet radnih dana."
+      },
       {
         "jurisdiction": "canton:Sarajevo",
         "rank": "bylaw",
@@ -246251,10 +246260,14 @@
         "quote": "Učenici se upisuju u prvi razred srednje škole na osnovu javnog konkursa koji se objavljuje najkasnije dva mjeseca prije početka školske godine."
       }
     ],
-    "explanation": "Found in MH-3483. Addressee: the Ministry, which publishes the competition, and the schools that enrol on it. Witness: places stay free after the first round and the second competition is published on 10 August for the school year that begins on 1 September. The decision allows it, the law lets pupils enrol only on a competition published by 1 July. Priority: law over the Government's decision. Doubts: (1) the law may speak only of the first competition, though it names one competition without saying so; (2) čl. 67 st. 3 of the law provides another way to fill free places, for those who did not compete. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
-    "explanation_bs": "Zakon traži da konkurs bude objavljen najkasnije dva mjeseca prije školske godine, a odluka drugi konkurs dopušta i 15 dana prije.",
+    "explanation": "Found in MH-3483, proved in MH-3827. Addressee: the Ministry, which publishes the competition, and the schools that enrol on it. Witness: the first competition is published on 1 July, the last day both acts allow for a school year that begins on 1 September, and is open five working days; a public school has places left. The decision obliges the Ministry to call a second competition, which can only follow the close of the first; the law has pupils enrol on a competition published by 1 July. No day for the second one keeps both, so the kind is now duty_conflict. The two limits alone would not collide: after an early first competition a second one could also be published two months ahead (no_collision_if_first_early). If čl. 4 st. 5 is read as leave to publish late, the pair collides then too (conflict_as_permission). Priority: law over the Government's decision, which does not settle the pair. Doubt: the law may speak only of the regular, first competition; then nothing collides (no_collision_if_first_only). For the reading taken: čl. 66 names one competition and no second, while čl. 65 st. 5 and 10 name a later term for primary schools, and čl. 67 st. 3 fills free places without a competition, only for those who had not applied. For the other: secondary school is compulsory (čl. 63 st. 7), and a second round serves pupils who were not admitted. No clause decides. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+    "explanation_bs": "Zakon traži da konkurs za upis u prvi razred srednje škole bude objavljen najkasnije dva mjeseca prije početka školske godine. Odluka obavezuje Ministarstvo da za nepopunjena mjesta raspiše drugi konkurs, najkasnije 15 dana prije školske godine. Kada je prvi konkurs objavljen pred kraj zakonskog roka, drugi se više ne može objaviti dva mjeseca ranije. Otvoreno je da li zakon govori samo o prvom konkursu.",
     "found_in": "MH-3483",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4548",
+      "theorem": "BihLaw.Findings.Bih4548.conflict"
+    }
   },
   {
     "id": "BIH-4549",
@@ -246290,17 +246303,30 @@
         "article": "čl. 66 st. 2 tač. a",
         "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
         "quote": "plan upisa u prvi razred srednje škole (broj kandidata po školama i zanimanjima)"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 27/24",
+        "article": "čl. 11 st. 3",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+        "quote": "kao i druga pitanja koja su specifična za ovu vrstu škola, uređuje se posebnim ugovorom koji zaključuju Vlada i vjerska zajednica ili crkva"
       }
     ],
-    "explanation": "Found in MH-3483. Addressee: the founder of a private secondary school. Witness: in June the founder adds one class of 24 pupils to the plan without asking the Government. The decision lets the founder decide, the law allows a change only with the Government's consent. Priority: law over the Government's decision. Doubts: (1) the plan of čl. 2 st. 1 is the plan for public schools, so private schools may not be in it at all, but the exception of st. 3 would then except nothing, and the law speaks of \"broj kandidata po školama\" without limiting it to public ones; (2) the Government adopted the decision and might be said to have consented in advance, without knowing the change. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
-    "explanation_bs": "Zakon izmjenu plana upisa dopušta samo uz saglasnost Vlade, a odluka je za privatne i vjerske škole prepušta osnivaču.",
+    "explanation": "Found in MH-3483, proved in MH-3827. Addressee: the founder of a private secondary school. Witness: in June the founder of a private gymnasium adds one class of 24 pupils to the plan, within the criteria and standards, without asking the Government. The decision leaves the change to the founder, the law allows it only with the Government's consent. Priority: law over the Government's decision, which does not settle the pair. Doubts, each proved as a control: (1) the plan of čl. 2 st. 1 of the decision is the plan for schools that are public institutions; if the plan of the law is that one too, nothing collides for a private school (no_collision_if_public_only). Against it: the law says 'broj kandidata po školama' without a limit, and the exception of st. 3 would except nothing for private schools. Even then a church school that is a public institution remains (conflict_church). (2) The Government adopted the decision and might be said to have consented in advance (no_collision_if_consent_in_advance); against it, it does not know the change, and the law has no words that let it pass the power on. (3) For schools founded by a church or religious community, law čl. 11 st. 3, 4 leaves questions specific to them to a contract with the Government and takes them out of the rest of the law; where that contract regulates the plan, nothing collides (no_collision_if_contract). No such contract is in the corpus (a web search in MH-3827 found none), so the witness is a private school. No clause decides (1) and (2). Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+    "explanation_bs": "Zakon izmjenu plana upisa dopušta samo uz saglasnost Vlade, a odluka je za privatne i vjerske škole prepušta osnivaču. Otvoreno je da li plan iz zakona obuhvata privatne škole i da li se sama odluka može smatrati saglasnošću unaprijed. Za škole čiji je osnivač vjerska zajednica ili crkva važan je i poseban ugovor iz člana 11. stav (3) zakona, koji nije pronađen.",
     "found_in": "MH-3483",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4549",
+      "theorem": "BihLaw.Findings.Bih4549.conflict"
+    }
   },
   {
     "id": "BIH-4550",
     "title": "Enrolment in the Catholic school centre and the Gazi Husrev-begova medresa in Kanton Sarajevo: by special criteria the founder adopts (Odluka 11/25 čl. 2 st. 5, čl. 7 st. 1) vs the criteria for the first grade of secondary school are set by the Government (Zakon 27/24 čl. 66 st. 2 tač. b, st. 3)",
-    "kind": "permission_conflict",
+    "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
     "status": "candidate",
     "severity": "medium",
@@ -246349,16 +246375,37 @@
         "article": "čl. 67 st. 1",
         "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
         "quote": "Pravo upisa u prvi razred srednje škole imaju učenici koji se nalaze na rang listi primljenih učenika škole nakon realizacije prijava za upis u prvi razred srednje škole putem informacionog sistema EMIS."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 27/24",
+        "article": "čl. 11 st. 3",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+        "quote": "kao i druga pitanja koja su specifična za ovu vrstu škola, uređuje se posebnim ugovorom koji zaključuju Vlada i vjerska zajednica ili crkva"
       }
     ],
-    "explanation": "Found in MH-3483. Addressee: the school that enrols. Witness: a pupil of the Catholic primary school applies to the Catholic gymnasium; the founder's criteria, seen by the Ministry but adopted by no public body, decide alone (\"isključivo\"). Under the law criteria the Government has set decide, and the right to enrol comes from the ranking list after applications in EMIS. Priority: law over the Government's decision. Doubts: (1) the Government set the criteria by referring to those of the founder; the law gives it the power to set them and no power to pass it on; (2) čl. 66 may concern public schools only, but it speaks of the secondary school without a limit and the decision itself claims to cover public and private schools (čl. 4 st. 1); (3) agreements with the churches may give the founder this right; the text of the law names none here. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
-    "explanation_bs": "Zakon kriterije za upis povjerava Vladi, a odluka dio upisa prepušta posebnim kriterijima osnivača.",
+    "explanation": "Found in MH-3483, proved in MH-3827 under a hypothesis (open_terms). Addressee: the school that enrols. Witness: a pupil of the primary school of the Catholic school centre applies to its gymnasium and to no other school; the founder's criteria, which the Ministry only receives for inspection, decide alone ('isključivo'). Under the law the criteria the Government has set decide. The school cannot apply only the founder's and also the Government's, so the kind is now duty_conflict. Priority: law over the Government's decision, which does not settle the pair. The main doubt, not seen in MH-3483: law čl. 11 st. 3, 4 leaves 'druga pitanja koja su specifična za ovu vrstu škola' to a contract between the Government and the church, and applies the rest of the law to these schools except in those parts. If the enrolment of the church's own pupils and boarders is such a question, čl. 66 does not apply and nothing collides (no_collision_if_specific); the theorem assumes that it is not. For that: the list names organs, hiring, curricula, textbooks and public documents, not enrolment. If the centre is no public institution, čl. 11 st. 3 does not reach it and the assumption is not needed. The contract is not in the corpus (a web search in MH-3827 found none). Other doubts: (1) the Government set the criteria by sending to those of the founder (no_collision_if_by_reference); against it, it does not know them, and the law gives it no power to pass this on; (2) čl. 66 may concern public schools only, but it speaks of the secondary school without a limit, and čl. 4 st. 1 of the decision covers public and private schools. The proof uses čl. 7 st. 1; čl. 2 st. 5, which also covers the Gazi Husrev-begova medresa, says it of a part of the enrolment without 'isključivo'. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+    "explanation_bs": "Zakon kriterije za upis povjerava Vladi, a odluka upis dijela kandidata u Katolički školski centar prepušta isključivo posebnim kriterijima osnivača. Sukob postoji samo ako upis tih učenika nije pitanje specifično za vjerske škole, koje član 11. stav (3) zakona ostavlja posebnom ugovoru Vlade i crkve ili vjerske zajednice. Taj ugovor nije pronađen.",
     "found_in": "MH-3483",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "open_terms": [
+      {
+        "term": "druga pitanja koja su specifična za ovu vrstu škola",
+        "article": "čl. 11 st. 3",
+        "decided_by": "the Government and the church or religious community in their contract, under court review",
+        "why": "the law names examples and gives no test for what else is specific to church schools; the theorem assumes that the enrolment of these pupils is not such a question"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih4550",
+      "theorem": "BihLaw.Findings.Bih4550.conflict"
+    }
   },
   {
     "id": "BIH-4551",
-    "title": "Pupil from another canton or entity without an external matura and secondary school in Kanton Sarajevo: may be enrolled only behind the last ranked pupil, with no points in place of the matura (Odluka 11/25 čl. 18 st. 3) vs enrolled under the same conditions as pupils of the Canton (Zakon 27/24 čl. 68 st. 1)",
+    "title": "Pupil from another canton or entity without an external matura and secondary school in Kanton Sarajevo: may be enrolled only with at least the points of the last ranked pupil, with no points in place of the matura (Odluka 11/25 čl. 18 st. 3) vs enrolled under the same conditions as pupils of the Canton (Zakon 27/24 čl. 68 st. 1)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
     "status": "candidate",
@@ -246419,10 +246466,14 @@
         "quote": "Učenici po završetku osnovnog obrazovanja imaju pravo konkurirati za prijem u bilo koju srednju školu u Bosni i Hercegovini. Upis u ove škole zasnivat će se na uslovima jednakopravnog natjecanja."
       }
     ],
-    "explanation": "Found in MH-3483. Addressee: the secondary school that enrols. Witness: two pupils with top marks; the matura was not held where the first went to school, in another canton, and the second, of Kanton Sarajevo, missed it for a good reason. The second gets an equivalent of up to 30 points (čl. 18 st. 4), as do pupils from abroad and from schools with foreign programmes (st. 2); the first gets none, is compared with the last admitted pupil without them and even then only \"may\" be enrolled. The law orders the same conditions. Priority: law over the Government's decision; the decision repeats the rule in čl. 22 st. 1, so the clash is also inside it, and the state framework law asks for equal competition. Doubts: (1) \"iste uvjete\" may mean the same formula for all, with zero for an exam not taken; the equivalent for others speaks against it; (2) st. 3 may be an extra way in after the lists are closed, beside an ordinary application. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
-    "explanation_bs": "Učenik izvan Kantona bez mature ne dobija ekvivalent bodova koji dobijaju ostali, iako zakon traži upis pod istim uvjetima.",
+    "explanation": "Found in MH-3483, proved in MH-3827. Addressee: the secondary school that enrols. Witness: a citizen with top marks in every subject and year, from a place in BiH outside the Canton where no external matura was held, applies to a gymnasium whose last place went to a candidate with 90 points. Čl. 12 gives this pupil 52 + 24 = 76 points and nothing for the matura, below the minimum of 78 (čl. 17 st. 4), so the decision bars the enrolment; without other points no pupil in this position reaches a gymnasium (gymnasium_out_of_reach). A pupil of the Canton gets an equivalent when no matura is held there or it was missed for a good reason (čl. 18 st. 4): up to 30 matura points, 24 on the list after the coefficient of čl. 12 c), so 100 in all. So do pupils from abroad and from schools with foreign programmes (st. 2). The law orders the same conditions, under which this pupil is enrolled. Priority: law over the Government's decision, which does not settle the pair; the decision repeats the rule in čl. 22 st. 1, and the state framework law asks for equal competition. Doubts, each proved as a control: (1) the same conditions may mean one formula for all, with zero for an examination not taken (no_collision_if_same_formula); the equivalent for others speaks against it; (2) čl. 22 st. 1 might give the equivalent to pupils from outside too (no_collision_if_art22_gives_equivalent); čl. 18 st. 4 says 'kandidat sa područja Kantona Sarajevo' and st. 3 has its own rule for the others; (3) st. 3 may be an extra way in after the lists are closed; no other provision gives these pupils points in place of the matura in an ordinary application either, so the result is the same. Not known: whether pupils from outside may sit the matura in the Canton; the rulebook on it (Službene novine Kantona Sarajevo 25/18, 17/19, 24/19) is not in the corpus. No clause decides (1). Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+    "explanation_bs": "Učenik koji je osnovnu školu završio izvan Kantona, gdje eksterna matura nije organizirana, ne dobija ekvivalent bodova koji u istom položaju dobija učenik s područja Kantona. Ni sa svim peticama ne doseže minimum za gimnaziju (76 od potrebnih 78 bodova). Zakon traži upis pod istim uvjetima. Otvoreno je da li isti uvjeti znače samo istu formulu za sve.",
     "found_in": "MH-3483",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4551",
+      "theorem": "BihLaw.Findings.Bih4551.conflict"
+    }
   },
   {
     "id": "BIH-4552",
