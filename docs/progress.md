@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3937 · Cross-check of BIH-4051, 4052, 4054 and 4055: three certified (4051 with the open term 'opšti akti državnih organa'), BIH-4055 proved twice and left a candidate because 'suditi' may not take in a confiscation hearing
 - 2027-01-02 · MH-3945 · Cross-check of BIH-4243, 4244, 4246 (house rules of the prison in Zenica: who pays for teeth, telephone ban by the educator, riot damage without fault): all three certified; in BIH-4244 on the open term 'zloupotreba telefona'.
 - 2027-01-02 · MH-3792 · BIH-4474, 4475, 4476 and 4481 proved once in Lean (Zapadnohercegovački kanton: families law against the FBiH labour and families laws and the state discrimination law); the readings not taken are proved as controls
 - 2027-01-02 · MH-3943 · Cross-check certifies BIH-4233 to BIH-4236 (prison house rules of Sarajevo and Zenica against the FBiH law on the execution of sanctions)
