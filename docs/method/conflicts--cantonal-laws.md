@@ -150,8 +150,12 @@ the reasoning of BIH-1190):
 
 ## Free legal aid in the cantons
 
-Decided in MH-3537 for Kanton 10 and Županija Posavska; other cantons have the same model text (BIH-4027, 4178, 4182; BIH-4031, 4032, 4174). Compare each law's own words first:
+Decided in MH-3537 for Kanton 10 and Županija Posavska, and in MH-3538 for Unsko-sanski, Bosansko-podrinjski and Hercegovačko-neretvanski kanton; other cantons have the same model text (BIH-4178, 4182; BIH-4174). Compare each law's own words first:
 
-- **Means of a household member who is the opponent** (Kanton 10 čl. 14 st. 3, 4; BIH-4021, rejected): the paragraph that leaves them out limits the bar for members of means too, since only the bar counts a member's property. An inference. If
+- **Means of a household member who is the opponent** (Kanton 10 and Unsko-sanski kanton čl. 14 st. 3, 4; BIH-4021, 4027, rejected): the paragraph that leaves them out limits the bar for members of means too, since only the bar counts a member's property. An inference. If
   it reached only the income test, the bar would stand beside it and nothing would collide either. Prove both, and the two side by side as a control.
-- **Repayment from improved means against no repayment after a lost case** (BIH-4023, 4024, proved once): losing may only give no duty by itself, or free the loser from every duty. The words point to neither for certain. Prove both as controls.
+- **Repayment from improved means against no repayment after a lost case** (BIH-4023, 4024, 4031, 4032, proved once): losing may only give no duty by itself, or free the loser from every duty. The words point to neither for certain. Prove both as controls.
+- **Refusal 'ako nisu ispunjeni kriteriji' of the article on status alone, beside an own article on poor means** (Unsko-sanski kanton čl. 14 st. 1, 16 st. 1 a; BIH-4026, rejected): the right by means adds something only for those without a status, whom
+  the refusal would all shut out, so it is the special ground and prevails. An inference: prove the two side by side as a control. Not where the refusal names both articles.
+- **No appeal for refusal and withdrawal, and an appeal of the 'korisnik' against the same decisions** (Unsko-sanski kanton čl. 16 st. 4, 19 st. 2; BIH-4025, proved once): with 'korisnik' as the law defines it (aid was granted) the conditions cross; with anyone
+  the decision addresses, or with the ban compared for withdrawals alone, the ban is narrower and prevails. Prove all three; without words that decide, the finding stays a `candidate`.

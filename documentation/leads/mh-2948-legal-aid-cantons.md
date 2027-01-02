@@ -16,6 +16,8 @@ The laws of two cantons are never compared with each other. BIH-1538 to 1541 and
 | BIH-4033, 4034, 4035 | appeal in eight days (USK čl. 19, BPK čl. 17, HNK čl. 18) vs 15 days (ZUP čl. 227 st. 1) | duty conflict, the open question of BIH-0396: no certify issue |
 | BIH-4036, 4037, 4038 | the applicant encloses proof (USK čl. 17, BPK čl. 15, HNK čl. 12, 16) vs ZUP čl. 158 st. 4 | duty conflict |
 
+Decided in MH-3538: BIH-4025, 4031 and 4032 proved once (cross-check MH-4034), BIH-4026 and 4027 rejected.
+
 Certify issues: MH-3538 (BIH-4025, 4026, 4027, 4031, 4032), MH-3539 (BIH-4036 to 4038), MH-3540 (BIH-4028 to 4030).
 
 ## Schedules

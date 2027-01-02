@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3538 · Free legal aid in three cantons: BIH-4025, 4031 and 4032 proved once (cross-check MH-4034); BIH-4026 and 4027 rejected with theorems.
 - 2027-01-02 · MH-3528 · BIH-3998 (Brčko, offences abroad: code čl. 13 against procedure law čl. 210) proved once, with the readings that settle or remove it as controls; both articles date from 1 July 2003; cross-check MH-4030
 - 2027-01-02 · MH-3078 · BIH-2709, 2710 and 2711 (FBiH rulebook 96/23 on institutions of social protection) proved once, cross-check filed; BIH-2712 and 2713 rejected with theorems
 - 2027-01-02 · MH-3534 · Cross-check of BIH-2900, 2963, 2964, 2968 and 2969 (noise from a balcony, ŽZH, HNK, Kanton 10): all proved twice, all stay candidates, since no words decide how the item on flats stands to the definition of a public place. New: for BIH-2964 and 2968 comparing the sentence on flats alone settles the pair only if the music item is divided too.
