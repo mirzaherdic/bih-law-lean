@@ -312,6 +312,8 @@ Acts: `canton-10/zakon-o-pruzanju-besplatne-pravne-pomoci` (9/16; 189 norms), `c
 - **Matura 7/05.** 10/17 put a new čl. 29 in and moved the former čl. 29–32 to 30–33; 12/17 names a 'stavak 5.' of čl. 6 that does not exist (the fifth sentence is meant).
 - **Enrolment in secondary schools 7/25.** Čl. 7 weighs the subjects underlined in čl. 6; the underlining is only in `meta.json`.
 - **Enrolment in primary school.** The rulebook of 5/05 and the age limit decision of 5/25 are read together; 5/25 čl. 3 cites 5/05 as in force.
+- **Norms of enrolment, gifted pupils and art schools (MH-3524).** A reference printed one paragraph off is kept in the quote; a condition names the provision meant, and `refs` has that one. The secondary rulebook on
+  gifted pupils cites the law by its 12/04 numbers (čl. 92 and čl. 76 st. 3, now čl. 91 and čl. 75 st. 3). The forms and the list of diseases (Prilozi 1 to 6 of the enrolment rulebook) are not in the corpus.
 - **Supervision 7/18.** An act of a public institution of two cantons; the date it entered into force was not found.
 - **Norms of assessment, matura, make-up (MH-3521).** Two references to the secondary law keep the numbers of 12/04: čl. 83 in the assessment rulebook čl. 13 (4) (now čl. 82) and čl. 86 in the matura rulebook čl. 13 (now čl. 85); the
   norms quote them as printed with a condition. Čl. 54 of the primary law is right. Čl. 13 (4) and 14 (8) put the subject teacher on the committee and exclude the one whose grade is contested.

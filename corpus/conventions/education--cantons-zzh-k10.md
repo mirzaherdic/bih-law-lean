@@ -199,6 +199,12 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   `(supervision commission; povjerenstvo)`, `(professional council; Stručno vijeće)`, `institution (managing body; organ upravljanja)`. Boards: `candidate for appointment (school board member; …)`, one `obligation`
   per criterion and kind of member. Value keys: `count_per_period_min` / `_max` (an education period, obrazovno razdoblje), `absence_hours` (a bare number in the table), `weeks_before_end_of_period`,
   `weeks_before_end_of_teaching_year`, `deadline_teaching_days`, `working_days_max` / `_above`, `level`. Leads: `documentation/leads/mh-3497-zzh-school-rulebooks.md`.
+- The Kanton 10 acts on enrolment, gifted pupils and primary art schools (MH-3524: 5/05 (two), 7/05 (two), 5/25, 7/25; text in `scripts/corpus/hbz_enrolment_gifted_norms.txt`) use the
+  MH-229 addressees and: `enrolment commission (komisija koja utvrđuje psihofizičko stanje djeteta)` with `(second-instance; …)`, `health organisation (zdravstvena organizacija)`, `school (where the pedagogical
+  observation is held; …)`, `school (primary art; osnovna umjetnička škola)`, `(primary music; …)`, `(primary dance; …)`, `(secondary art; …)`, `(secondary music; …)`, `school (examination committee; komisija)`, `school
+  (professional team; stručni tim)`, `pupil (gifted; daroviti učenik)`, `visiting artist (…)`. The subjects scored on enrolment are one `definition` per school or programme, `elements for choosing pupils (…)`, the underlined ones
+  (from `meta.json`) in a condition. What a school 'će omogućiti' is one `obligation` per item. Value keys: `subjects_count`, `decisive_subjects_count`, `points` / `_min` / `_max`, `instruments_min`, `professions_min`,
+  `grades_per_school_year`, `grade_completed_min` / `_max`, `classrooms_group_min`, `classrooms_individual_min`, `extension_years`, `members_min`. Leads: `documentation/leads/mh-3524-k10-enrolment-gifted-art.md`.
 - The Kanton 10 rulebooks on assessment, matura and make-up examinations (MH-3521; 6/11 with 9/21, 7/05 with 5/11, 10/17 and 12/17, 7/10; text in
   `scripts/corpus/hbz_school_examinations_norms.txt`) use the MH-229 bodies and the MH-3497 rules for assessment (a limit on checks is a `prohibition` of more). The committee of a repeated or make-up examination is
   `examination committee (ispitno povjerenstvo)` with `(examiner; ispitivač)` and `(president; …)`; at the matura `examination board (ispitni odbor)` and `examination committee (ispitna komisija)`. A composition the council

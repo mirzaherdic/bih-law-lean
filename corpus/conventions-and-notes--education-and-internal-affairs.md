@@ -71,6 +71,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | The Zapadnohercegovački kanton rulebooks on professional teams, advisory councils, practical teaching and mentors (MH-3505 …) | `conventions/education--cantons-zzh-k10.md` |
 | The preschool pedagogical standards of Zapadnohercegovački kanton (MH-3502: 8/07; text in scripts/corpus/zzh_preschool_standards_norms.txt) | `conventions/education--cantons-zzh-k10.md` |
 | The Zapadnohercegovački kanton rulebooks on assessment, supervision and school boards (MH-3497; 15/18 with 24/26, 15/18, 12/18 with 13/18; text in scripts/corpus/zzh_school_rulebooks_norms.txt) | `conventions/education--cantons-zzh-k10.md` |
+| The Kanton 10 acts on enrolment, gifted pupils and primary art schools (MH-3524: 5/05 (two), 7/05 (two), 5/25, 7/25; text in scripts/corpus/hbz_enrolment_gifted_norms.txt) | `conventions/education--cantons-zzh-k10.md` |
 | The Kanton 10 rulebooks on assessment, matura and make-up examinations (MH-3521; 6/11 with 9/21, 7/05 with 5/11, 10/17 and 12/17, 7/10; text in scripts/corpus/hbz_school_examinations_norms.txt) | `conventions/education--cantons-zzh-k10.md` |
 | Cantonal internal affairs laws (MH-152, the USK Zakon o unutrašnjim poslovima and Zakon o policijskim službenicima) | `conventions/internal-affairs.md` |
 | State police officers' law (MH-1906, 27/04 to 7/12; Bosnian) | `conventions/internal-affairs.md` |

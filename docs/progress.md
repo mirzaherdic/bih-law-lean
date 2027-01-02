@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3524 · Kanton 10, norms of six acts on enrolment in primary and secondary schools, gifted pupils and primary art schools: 307 norms, every paragraph read; leads in `documentation/leads/mh-3524-k10-enrolment-gifted-art.md` (first: age limit 1 September against 1 April of the framework law); search MH-3859
 - 2027-01-02 · MH-3500 · Extract norms, ŽZH pedagogical standard of primary schools (1/09): 444 norms over the 51 articles and the annex, no unread paragraph; conventions, notes, leads in documentation/leads/mh-3500-zzh-primary-standard.md. Filed MH-3841 (find candidates).
 - 2027-01-02 · MH-3516 · Extracted the norms of the SBK adult education standards 2/19 (101) and of the rulebook on the organiser's procedure 2/25 (36); every paragraph and item read; leads recorded; candidate search filed as MH-3850
 - 2027-01-02 · MH-3518 · Norms of two Srednjobosanski kanton rulebooks: professional exam (3/14 to 12/26; 109) and subject and grade exams (10/03; 34), every paragraph and item read; leads in `documentation/leads/mh-3518-sbk-exam-rulebooks.md`; candidate search MH-3851.

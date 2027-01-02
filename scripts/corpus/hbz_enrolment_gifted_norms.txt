@@ -1,0 +1,317 @@
+# Norms of six Kanton 10 acts on enrolment, gifted pupils and primary art schools, by hand after reading each article (MH-3524).
+# Format: hbz_school_standards_norms.py; codes: hbz_enrolment_gifted_norms.py.
+@ canton-10/pravilnik-o-upisu-djece-u-osnovnu-skolu
+1 | d | RB | regulates the procedure of establishing the psychophysical condition of children before enrolment in primary school, the reasons for which enrolment may be deferred in that year, and the procedure of establishing suitable education for children with difficulties in development
+2.1 | o | COM | the child's psychophysical condition must be established before enrolment in primary school | c: PASSIVE, st. 2 names the commission
+2.2 | o | COM | consists of a doctor, a psychologist or pedagogue, a special educator (defektolog) and a teacher, and establishes the child's psychophysical condition | c: ZOS čl. 41 st. 2 names a doctor, a psychologist-pedagogue and a teacher, no special educator | v: members_min=4
+2.3 | c | MOH | found the commission | c: ZOS čl. 41 st. 3: the founder of the school appoints it | v: bodies_count=2
+2.4 | o | COM | establishes the psychophysical condition of children who have reached the age for enrolment between 1 April and 30 June of each year | v: starts_on=04-01, ends_on=06-30
+2.5 | o | COM | establishes the child's condition at the health organisation that provides health care for the pupils of the school in which the child is to be enrolled | c: RULE | q: Komisija utvrđuje...upisati.
+2.5 | o | PAR | must bring the commission a certificate that the child cannot attend the commission's examination | c: between 1 April and 30 June the child is in hospital treatment, or in rehabilitation in a health organisation, a social care organisation or the family home; the child cannot attend the examination | v: starts_on=04-01, ends_on=06-30 | q: Ako je dijete...osnovnu školu.
+3.1 | o | MOH | must determine where the children's psychophysical condition is to be established, having regard to their place of residence
+3.2 | o | MO | informs the parents and guardians of the place, time and schedule of the child's examination | q: Općinski organ...pregleda djeteta.
+3.2 | o | MO | delivers the list of children who have reached the age for enrolment, on form 1, to the health organisation at which the commission will work | c: NOFORM | q: Popis djece...psihofizičko stanje djece.
+3.3 | p | MIN | may allow the child's education to start one year earlier or later | c: on the initiative of the parent, guardian or adoptive parent; after consultations with other professional and competent institutions; it is in the best interest of the child | v: period_years=1 | q: Na inicijativu...djeteta.
+3.3 | o | PAR | the parent or guardian, or the person who takes care of the child, must be present at the commission's examination | q: Komisijskom pregledu...brine za dijete.
+4.1 | o | preschool programme provider (realizator predškolskog programa) | delivers an opinion on the child's developmental needs | c: the child was in any form of preschool education; st. 3: the parent brings it
+4.2 | o | PAR | documentation is also delivered to the commission | c: the child was in a health, rehabilitation or social procedure; PASSIVE, st. 3 names the parent | r: čl. 4 st. 3
+4.3 | o | PAR | the parent or guardian, or the person who takes care of the child, brings the documentation of st. 1 and 2 | r: čl. 4 st. 1; čl. 4 st. 2
+5 | o | COM | children not examined on the appointed day should be examined by 31 August at the latest | c: SHOULD; PASSIVE; the child was not examined on the appointed day | v: deadline_date=08-31
+6.1 | o | HO | issues a certificate, on form 2, that the child is psychophysically able to enrol in school | c: the commission works at that organisation; NOFORM
+6.2 | o | COM | the results are given to the parent or guardian | c: PASSIVE | q: O ishodu...ili staratelju
+6.2 | o | COM | instructions on the pedagogical procedures and measures the child's condition requires must be entered for the school in the column 'Napomena' | c: PASSIVE | q: a za školu...psihofizičko stanje djeteta.
+7.1 | p | CH | (item 1) is temporarily exempt from attending primary school, for one school year at most: child ill with an infectious disease or convalescent after one | c: attending school could worsen the child's health or pass the disease to other children; item 1 is printed without its number | v: period_school_years_max=1 | q: Privremeno...drugu djecu,
+7.1 | p | CH | (item 2) is temporarily exempt from attending primary school, for one school year at most: child ill with another disease or convalescent after one | c: attending school could worsen the child's health although the conditions of ZOS čl. 43 are secured, or intensive treatment is needed and the child cannot attend for more than three months from the start of teaching | v: period_school_years_max=1, absence_months_above=3 | r: ZOS čl. 43 | q: Privremeno...osnovne škole: … djeca koja boluju od drugih...početka nastave.
+7.2 | d | indicative list of diseases (Orijentacijska lista bolesti; Prilog 3) | is part of the rulebook, for items 1 and 2 of st. 1 | c: the annex is not in the corpus | r: čl. 7 st. 1
+8.1 | o | COM | the proposal that the child be exempt from the duty to attend school for one school year at most is entered in the column of the list of children | c: the commission finds before enrolment that the child cannot attend school for the reasons of čl. 7 st. 1; PASSIVE; the text cites 'članka 3. stavka 3.', the list is in čl. 3 st. 2 | v: period_school_years_max=1 | r: čl. 7 st. 1; čl. 3 st. 2 | q: Kad komisija...ovoga Pravilnika.
+8.1 | o | COM | a repeated examination during August is compulsory | c: no final decision can be made for the child between 1 April and 1 July (printed 'od 1. travnja od 1. srpnja'); PASSIVE | v: starts_on=08-01, ends_on=08-31 | q: Za djecu...kolovoza.
+8.2 | o | COM | gives the proposal of temporary exemption on form 3 | c: NOFORM
+8.3 | c | MO | decides by a decision (rješenje) on exempting the child from the duty to attend school, on the proposal of the commission | q: Općinski organ...komisije.
+8.3 | o | CH | attends the commission's examination again the next year | c: was temporarily exempt from the duty to attend school | q: Djeca...pregledu.
+9.1 | o | COM | starts the procedure for establishing a suitable form of education and informs the municipal body for education | c: the commission holds that because of psychophysical difficulties the child cannot be included in regular teaching for more than a year | v: period_years_above=1
+9.2 | o | COM | sends the child to specialist examinations in health organisations, as it sees fit or in agreement with the parent or guardian | c: to establish the condition of a child of st. 1 | r: čl. 9 st. 1
+9.3 | o | COM | directs the parent to the competent centre for social work to obtain the documentation | c: the commission judges that the family's social circumstances or the child's difficulties will require schooling outside the residence or in a special organisation, or the exercise of social care rights
+9.4 | o | PAR | delivers the health and social documentation to the commission by 15 July at the latest | v: deadline_date=07-15
+10 | o | COM | proposes to the municipal body for education a suitable form of education on form 3, or sends the child to pedagogical observation | c: on the basis of the documentation collected; NOFORM
+11.1 | o | COM | delivers form 4 to the parent or guardian, to the school where the observation will be held and to the municipal body for education | c: it sends the child to pedagogical observation; NOFORM | q: Ako komisija...poslove školstva.
+11.1 | o | OBS | the observation is held in the school nearest to the child's residence | c: RULE; PASSIVE | q: U pravilu...prebivalištu djeteta
+11.1 | x | OBS | the observation may not last longer than three months | v: period_months_max=3 | q: U pravilu pedagoška...provodi … a može trajati najduže tri mjeseca.
+11.2 | o | OBS | (item 1) must have a pedagogue or psychologist and secured cooperation of a special educator, a doctor and a social worker | q: Škola u kojoj...radnika,
+11.2 | o | OBS | (item 2) must have the space, equipment, specific teaching means and aids | c: depending on the kind of the child's difficulty | q: Škola u kojoj...mora imati: … prostor, opremu...teškoće djeteta,
+11.2 | o | OBS | (item 3) must have secured transport and escort | c: the child's difficulty requires it | q: Škola u kojoj...mora imati: … osiguran prijevoz...teškoća djeteta.
+11.2 | o | T | a teacher who is not a beginner carries out the pedagogical observation, in cooperation with the experts of item 1 | c: the text cites 'stavka 3. točke 1.', the experts are in item 1 of this paragraph | q: Pedagošku opservaciju provodi...članka.
+12.1 | o | OBS | must draw up the programme of the observation
+12.2 | o | OBS | the programme is drawn up jointly by a member of the commission that sent the child, a special educator, a pedagogue or psychologist, a teacher of the school and a primary health care doctor, and, where that doctor finds it needed, a specialist doctor, a social worker and others
+13 | d | programme of the observation (program opservacije) | comprises monitoring the child's success in mastering the contents, the choice of specific methods and forms of work, monitoring of the child's mental, physical, emotional and social features, cooperation of parents or guardians and the teacher, and the duration of the observation | q: Program opservacije...trajanja opservacije.
+13 | o | PI | draws up professional instructions for carrying out the pedagogical observation | q: Stručne upute...školstvo.
+14 | o | OBS | draws up a report and expert opinion on the child's educational possibilities and gives a reasoned proposal of education on form 5 | c: on the basis of the documentation and records it keeps; NOFORM | q: Na osnovu...(Prilog 6).
+14 | o | OBS | delivers the report, the expert opinion and the reasoned proposal to the commission that sent the child to observation | c: PASSIVE | q: Izvješće, stručno mišljenje...opservaciju.
+15.1 | o | COM | proposes to the municipal body for education, on form 5, a suitable form of education and the school or organisation in which the child will continue | c: on the basis of the complete documentation; NOFORM
+15.2 | o | COM | must consult the child's parent or guardian before proposing a suitable form of education
+15.3 | p | COM | proposes the suitable form of education on its own | c: the parent or guardian does not respond to the call for consultation
+16 | c | MO | decides by a decision (rješenje) on the suitable form of education, on the commission's proposal | r: čl. 15
+17.1 | p | PAR | may appeal to the Ministry against the decision of the municipal body for education within 15 days | c: PASSIVE, the text does not name the appellant nor say from when the time runs | v: deadline_days=15
+17.2 | c | MIN | founds, with the cooperation of the ministry of labour, health, social care and displaced persons, a second-instance commission that gives an expert opinion on an appeal | r: čl. 17 st. 1 | q: Ministarstvo znanosti...ovoga članka.
+17.2 | o | COM2 | consists of a doctor of the relevant specialty, a pedagogue, a psychologist, a special educator, a social worker and a teacher | v: members_min=6 | q: Komisiju čine...učitelj.
+17.3 | c | MIN | decides on the appeal by a decision, after obtaining the second-instance commission's opinion | r: čl. 17 st. 2
+18 | o | HO | the documentation and records on children with difficulties in development are kept at the health organisation at which the commission works | c: PASSIVE
+19 | o | MO | unfinished cases without a first-instance or second-instance decision continue under this rulebook | c: no first-instance or second-instance decision was made when the rulebook entered into force; PASSIVE
+20 | d | RB | the expert opinion of the ministry of labour, health, social care and displaced persons was obtained, No 09-01-02-19/05 of 26 May 2005 | c: the signature of the rulebook is dated 27 January 2005
+21 | d | RB | the rulebook on enrolment of children in primary school of 13/99 ceases to apply on the day this rulebook enters into force
+22 | d | RB | enters into force on the day of publication in Narodne novine HBŽ | v: in_force_days_after_publication=0
+@ canton-10/odluka-o-dobnoj-granici-upisa-djece-u-osnovnu-skolu
+1 | o | S | children who have turned six by 1 September of the current year are enrolled in the first grade of primary school | c: PASSIVE; the state framework law čl. 16 st. 2 has the calendar year in which the child turns six by 1 April | v: age_years_min=6, age_reckoned_on=09-01
+2 | p | MIN | may also allow an earlier or a deferred start of compulsory education | c: on the initiative or with the consent of the parents, guardians or adoptive parents; with consultations with other professional and competent institutions; it is in the best interest of the children; the text sets no limit of one year
+3 | o | FO | carries out the further organisation of enrolment and the procedure of establishing the children's psychophysical condition before enrolment in the first grade, in line with its powers under ZOS čl. 41 and the rulebook on enrolment 5/05 | r: ZOS čl. 41; Pravilnik o upisu djece u osnovnu školu
+4 | d | DE | enters into force on the day of adoption and will be published in Narodne novine Hercegbosanske županije | c: adopted on 25 March 2025, published on 16 April 2025
+@ canton-10/odluka-o-elementima-i-kriterijima-za-izbor-kandidata-za-upis-u-srednje-skole
+1.1 | d | DE | sets the common, special and additional elements and criteria for choosing candidates for enrolment in the first grade of secondary schools, for the regular education of young people, and the special criteria and enrolment procedures of particular kinds and groups of schools
+1.2 | o | SS | chooses candidates under this Decision, on the basis of success in earlier schooling and of their inclinations and abilities | c: depending on the kind of school and programme in which they wish to enrol; PASSIVE
+2 | o | CE | regular pupils enrol in the first grade at the age of up to 17 | v: age_years_max=17 | q: Redoviti učenici...17 godina
+2 | p | CE | may by way of exception enrol in the first grade at the age of up to 18 | c: with the approval of the school board | v: age_years_max=18 | q: Redoviti učenici...prvi razred … iznimno do 18 godina...odbora.
+3.1 | o | SS | pupils are chosen electronically, on the basis of their success in primary school and, where the nature of the programme requires it, of shown inclinations and abilities | c: PASSIVE
+3.2 | d | success in primary school (uspjeh iz osnovne škole) | comprises the general success in grades VIII and IX and the success in the relevant subjects in grades VIII and IX | c: ZSS čl. 17 st. 3 and čl. 32 st. 3 take the general success in the four final grades for gymnasia and art schools | v: grades_count=2
+3.3 | d | points for enrolment (gymnasia, technical and related four-year schools) | are 60 at most (excellent general success and the mark excellent in five relevant subjects in grades VIII and IX) and 24 at least (all 12 marks sufficient) | v: points_max=60, points_min=24, subjects_count=5
+3.4 | d | points for enrolment (three-year programmes) | are 50 at most (excellent general success and the mark excellent in four relevant subjects in grades VIII and IX) and 20 at least (all 10 marks sufficient) | v: points_max=50, points_min=20, subjects_count=4
+3.5 | o | SS | gives priority to the pupil with better success in the one or two most important subjects for the kind of school or programme | c: two or more pupils have an equal sum of marks; čl. 6 underlines up to three subjects | v: subjects_count_max=2
+3.6 | p | SS | may express the general success in grades VIII and IX in decimals and then also assess the success of grade VII | c: for further differentiation of the pupils
+4.1 | d | additional points (dodatno bodovanje) | are the points a competition brings, besides the success in primary school under čl. 3 | r: čl. 3
+4.2 | o | SS | gives 3 points for the first place at a federal competition | c: in a subject scored on enrolment in that kind of school or programme | v: points=3 | q: Učenik...ostvaruje : … =3 boda
+4.2 | o | SS | gives 2 points for the second place at a federal competition | c: in a subject scored on enrolment in that kind of school or programme | v: points=2 | q: Učenik...ostvaruje : … =2 boda
+4.2 | o | SS | gives 1 point for the third place at a federal competition | c: in a subject scored on enrolment in that kind of school or programme | v: points=1 | q: Učenik...ostvaruje : … =1 boda
+4.3 | d | proof of results at a competition | is a certificate, letter of thanks or other documentation from the federal competition, verified by the coordinator of the primary school with the prior consent of its director, on the basis of the records on the pupil's participation | r: čl. 4 st. 2
+4.4 | o | SS | scores each result separately | c: the pupil took part in several competitions, or in competitions in several fields relevant to the programme
+5 | p | CE | pupils with difficulties and greater difficulties in development have the right to direct enrolment in the first grade of secondary schools or programmes suited to their possibilities | c: on the basis of the assessment of the First-instance expert commission (Prvostupanjsko stručno povjerenstvo), under the decision in force
+6.1 | d | elements for choosing pupils (general gymnasium; opća gimnazija) | are the subjects Croatian, foreign language, mathematics, history and geography | c: underlined (decisive): Croatian, foreign language, mathematics | v: subjects_count=5, decisive_subjects_count=3 | q: =1. OPĆA
+6.1 | d | elements for choosing pupils (language gymnasium; jezična gimnazija) | are the subjects Croatian, first foreign language, mathematics, history and geography | c: underlined (decisive): Croatian, first foreign language | v: subjects_count=5, decisive_subjects_count=2 | q: =2. JEZIČNA
+6.1 | d | elements for choosing pupils (science and mathematics gymnasium; prirodoslovno-matematička gimnazija) | are the subjects Croatian, foreign language, mathematics, history and geography | c: underlined (decisive): Croatian, mathematics | v: subjects_count=5, decisive_subjects_count=2 | q: =3. PRIRODOSLOVNO
+6.1 | d | elements for choosing pupils (technical and related schools: mechanical engineering; strojarstvo) | are the subjects Croatian, mathematics, physics, foreign language and technical education | c: underlined (decisive): mathematics, physics | v: subjects_count=5, decisive_subjects_count=2 | q: =strojarstvo:
+6.1 | d | elements for choosing pupils (technical and related schools: electrical engineering; elektrotehnika) | are the subjects Croatian, foreign language, mathematics, physics and technical education | c: underlined (decisive): mathematics, physics | v: subjects_count=5, decisive_subjects_count=2 | q: =elektrotehnika:
+6.1 | d | elements for choosing pupils (technical and related schools: economics and trade; ekonomija i trgovina) | are the subjects Croatian, foreign language, mathematics, history and geography | c: underlined (decisive): foreign language, mathematics | v: subjects_count=5, decisive_subjects_count=2 | q: =ekonomija i trgovina:
+6.1 | d | elements for choosing pupils (technical and related schools: catering and tourism; ugostiteljstvo i turizam) | are the subjects Croatian, foreign language, mathematics, history and geography | c: underlined (decisive): Croatian, foreign language | v: subjects_count=5, decisive_subjects_count=2 | q: =ugostiteljstvo i turizam:
+6.1 | d | elements for choosing pupils (technical and related schools: agriculture; poljoprivreda) | are the subjects Croatian, mathematics, chemistry, biology and physics | c: underlined (decisive): chemistry, biology | v: subjects_count=5, decisive_subjects_count=2 | q: =poljoprivreda:
+6.1 | d | elements for choosing pupils (technical and related schools: food processing; prehrana) | are the subjects Croatian, mathematics, physics, chemistry and biology | c: underlined (decisive): mathematics | v: subjects_count=5, decisive_subjects_count=1 | q: =prehrana:
+6.1 | d | elements for choosing pupils (technical and related schools: wood processing; obrada drva) | are the subjects Croatian, mathematics, physics, chemistry and biology | c: underlined (decisive): chemistry | v: subjects_count=5, decisive_subjects_count=1 | q: =obrada drva:
+6.1 | d | elements for choosing pupils (technical and related schools: forestry technician; šumarski tehničar) | are the subjects Croatian, mathematics, physics, chemistry and biology | c: underlined (decisive): mathematics, physics | v: subjects_count=5, decisive_subjects_count=2 | q: =šumarski tehničar:
+6.1 | d | elements for choosing pupils (technical and related schools: construction; graditeljstvo) | are the subjects Croatian, foreign language, mathematics, physics and technical education | c: underlined (decisive): mathematics, physics | v: subjects_count=5, decisive_subjects_count=2 | q: =graditeljstvo:
+6.1 | d | elements for choosing pupils (technical and related schools: textiles and clothing; tekstil i odjeća) | are the subjects Croatian, mathematics, physics, chemistry and technical education | c: underlined (decisive): mathematics | v: subjects_count=5, decisive_subjects_count=1 | q: =tekstil i odjeća:
+6.1 | d | elements for choosing pupils (technical and related schools: health care; zdravstvo) | are the subjects Croatian, foreign language, biology, chemistry and mathematics | c: underlined (decisive): biology, chemistry | v: subjects_count=5, decisive_subjects_count=2 | q: =zdravstvo:
+6.1 | d | elements for choosing pupils (technical and related schools: chemical technician; kemijski tehničar) | are the subjects Croatian, biology, chemistry, mathematics and physics | c: underlined (decisive): chemistry, mathematics, physics | v: subjects_count=5, decisive_subjects_count=3 | q: =kemijski tehničar:
+6.2 | d | elements for choosing pupils (three-year schools: mechanical engineering; strojarstvo) | are the subjects Croatian, mathematics, physics and technical education | c: underlined (decisive): mathematics, physics | v: subjects_count=4, decisive_subjects_count=2 | q: strojarstvo: hrvatski jezik, matematika, fizika, tehnička kultura;
+6.2 | d | elements for choosing pupils (three-year schools: car mechanic; automehaničar) | are the subjects Croatian, mathematics, physics and technical education | c: underlined (decisive): technical education | v: subjects_count=4, decisive_subjects_count=1 | q: =automehaničar:
+6.2 | d | elements for choosing pupils (three-year schools: electrical engineering; elektrotehnika) | are the subjects Croatian, mathematics, physics and technical education | c: underlined (decisive): mathematics, physics | v: subjects_count=4, decisive_subjects_count=2 | q: =elektrotehnika:
+6.2 | d | elements for choosing pupils (three-year schools: economics and trade; ekonomija i trgovina) | are the subjects Croatian, foreign language, mathematics and geography | c: underlined (decisive): Croatian, foreign language | v: subjects_count=4, decisive_subjects_count=2 | q: =ekonomija i trgovina:
+6.2 | d | elements for choosing pupils (three-year schools: agriculture; poljoprivreda) | are the subjects Croatian, mathematics, chemistry and biology | c: underlined (decisive): chemistry, biology | v: subjects_count=4, decisive_subjects_count=2 | q: =poljoprivreda:
+6.2 | d | elements for choosing pupils (three-year schools: food processing; prehrana) | are the subjects Croatian, mathematics, chemistry and biology | c: underlined (decisive): mathematics, chemistry | v: subjects_count=4, decisive_subjects_count=2 | q: =prehrana:
+6.2 | d | elements for choosing pupils (three-year schools: wood processing; obrada drva) | are the subjects Croatian, mathematics, physics and chemistry | c: underlined (decisive): mathematics | v: subjects_count=4, decisive_subjects_count=1 | q: =obrada drva:
+6.2 | d | elements for choosing pupils (three-year schools: construction; graditeljstvo) | are the subjects Croatian, mathematics, physics and technical education | c: underlined (decisive): mathematics, physics | v: subjects_count=4, decisive_subjects_count=2 | q: =graditeljstvo:
+6.2 | d | elements for choosing pupils (three-year schools: chemical technology; kemijska tehnologija) | are the subjects Croatian, mathematics, physics and chemistry | c: underlined (decisive): mathematics, physics, chemistry | v: subjects_count=4, decisive_subjects_count=3 | q: =kemijska tehnologija:
+6.2 | d | elements for choosing pupils (three-year schools: textiles and clothing; tekstil i odjeća) | are the subjects Croatian, mathematics, technical education and chemistry | c: underlined (decisive): mathematics, chemistry | v: subjects_count=4, decisive_subjects_count=2 | q: =tekstil i odjeća:
+6.2 | d | elements for choosing pupils (three-year schools: health care; zdravstvo) | are the subjects Croatian, foreign language, biology and chemistry | c: underlined (decisive): biology, chemistry | v: subjects_count=4, decisive_subjects_count=2 | q: =zdravstvo:
+6.2 | d | elements for choosing pupils (three-year schools: road transport; cestovni promet) | are the subjects Croatian, mathematics and technical education | c: underlined (decisive): mathematics, technical education; three subjects, where čl. 3 st. 4 counts four | v: subjects_count=3, decisive_subjects_count=2 | q: =cestovni promet:
+6.2 | d | elements for choosing pupils (three-year schools: catering and tourism; ugostiteljstvo i turizam) | are the subjects Croatian, foreign language, biology and chemistry | c: underlined (decisive): Croatian, foreign language | v: subjects_count=4, decisive_subjects_count=2 | q: =ugostiteljstvo i turizam:
+6.2 | d | elements for choosing pupils (three-year schools: car electrician; autoelektričar) | are the subjects Croatian, mathematics, physics and technical education | c: underlined (decisive): physics, technical education | v: subjects_count=4, decisive_subjects_count=2 | q: =autoelektričar:
+6.3 | d | elements for choosing pupils (personal services: hairdresser; frizer) | are the subjects Croatian, chemistry, art and biology | c: underlined (decisive): chemistry, art; the duration of the programme is not stated | v: subjects_count=4, decisive_subjects_count=2 | q: =frizer:
+6.3 | d | elements for choosing pupils (personal services: beautician; kozmetičar) | are the subjects biology, chemistry, Croatian, mathematics and physics | c: underlined (decisive): biology, chemistry; the duration of the programme is not stated | v: subjects_count=5, decisive_subjects_count=2 | q: =kozmetičar:
+6.4 | d | elements for choosing pupils (craft schools: mechanical and power engineering, mechanics, metallurgy, electronics and construction; obrtničke škole) | are the subjects mathematics, physics and technical education | c: no subject is underlined; the duration of the programme is not stated | v: subjects_count=3, decisive_subjects_count=0
+6.5 | d | elements for choosing pupils (other services: textiles and clothing; ostale usluge) | are the subjects physics, chemistry and technical education | c: no subject is underlined; the duration of the programme is not stated | v: subjects_count=3, decisive_subjects_count=0
+7 | o | SS | scores the listed subjects when choosing pupils | c: PASSIVE | r: čl. 6 | q: Navedeni se predmeti boduju pri izboru učenika
+7 | o | SS | the underlined subjects are decisive | c: two or more pupils have an equal number of points; the underlining is only in meta.json, read on the scan | r: čl. 6 | q: podvučeni predmeti...bodova.
+8 | d | DE | the earlier decisions on the elements and criteria for choosing candidates for enrolment in secondary schools cease to apply on the day this Decision enters into force
+9 | d | DE | enters into force on the day of adoption and will be published in Narodne novine HBŽ | c: adopted on 9 June 2025, published on 8 August 2025
+@ canton-10/pravilnik-o-osnovnom-umjetnickom-skolovanju
+1.1 | d | RB | sets the conditions for carrying out the special programmes of primary music and stage schooling (osnovno umjetničko školovanje)
+1.2 | c | MIN | adopts the content of the special programmes of st. 1 | r: čl. 1 st. 1
+2.1 | d | primary art schooling (osnovno umjetničko školovanje) | takes place in special primary music and dance schools independently, under a special programme within a primary school, and in other educational and cultural institutions (secondary art schools)
+2.2 | o | PA | masters primary art schooling alongside compulsory primary schooling | c: FACT
+3 | d | SA | the provisions of ZOS apply accordingly to the work of primary art schools | r: ZOS
+4.1 | d | primary music programme (compulsory part) | contains the basic subject (instrument), solfeggio and group music-making | v: subjects_count=3 | r: čl. 1 st. 1 | q: Obvezni dio...muziciranje.
+4.1 | d | primary music programme (elective part) | may be a second instrument, music theory or playing in an ensemble | q: Izborni dio...ansamblu.
+4.2 | d | functional music pedagogy programme (funkcionalna glazbena pedagogija) | has a compulsory part (basic subject (instrument), solfeggio and music theory) and an elective part (second instrument and group music-making)
+4.3 | d | primary dance programme (compulsory part) | contains rhythmics and dance, or ballet, musical culture and piano | r: čl. 1 st. 1 | q: Obvezni dio...glasovir.
+4.3 | d | primary dance programme (elective part) | may contain other professional subjects | q: Izborni dio...struke.
+5.1 | d | primary music programme | lasts six years | c: RULE | v: duration_years=6 | q: Program osnovnog glazbenog...šest godina.
+5.1 | d | primary dance programme | lasts four years | c: RULE | v: duration_years=4 | q: Program osnovnog plesnog...četiri godine.
+5.2 | p | PG | primary art schooling may by way of exception be extended by one year | c: gifted pupil who will continue secondary art education; depending on the completion of compulsory primary schooling; PASSIVE; 'stavka 1. i 2.' are the two sentences of st. 1 | v: extension_years=1 | r: čl. 5 st. 1
+5.3 | d | PA | a pupil whose primary art schooling was extended by one year has the status of a regular pupil of the art school | v: extension_years=1
+5.4 | c | SB | decides on extending primary art schooling, on the proposal of the teachers' council and with the written consent of the parents | c: 'iz stavka 3. ovoga članka' as printed, the extension is in st. 2 | r: čl. 5 st. 2
+6.1 | d | network of primary art schools (mreža osnovnih umjetničkih škola) | is set under ZOS čl. 14 | r: ZOS čl. 14
+6.2 | p | SA | may found branch classes (područni odjeli)
+6.3 | o | SA | the largest number of pupils should be in line with ZOS čl. 17 | c: SHOULD | r: ZOS čl. 17
+7.1 | o | SM | must carry out a teaching programme in at least three instruments | c: besides the conditions of ZOS čl. 15 | v: instruments_min=3 | r: ZOS čl. 15
+7.2 | d | SM | the optimal scope of work is a teaching programme in five or more instruments | v: instruments_min_optimal=5
+8.1 | o | SM | teaching is held individually, in groups, in a class and in larger ensembles (choir, orchestra) | c: FACT
+8.2 | o | T | (indent 1) the weekly norm of work with pupils is 24 hours in individual teaching | c: primary music school | v: hours_per_week=24 | q: Tjedna norma...utvrđuje se: … rad u individualnoj nastavi 24 sata
+8.2 | o | T | (indent 2) the weekly norm of work with pupils is 22 hours in a class of solfeggio and music theory | c: primary music school | v: hours_per_week=22 | q: Tjedna norma...utvrđuje se: … rad u odjelu solfeggia i teorije glazbe 22 sata
+8.3 | o | SM | a lesson lasts 30 minutes in the first three grades | c: ZOS čl. 37 st. 2 has a lesson of 45 minutes | v: lesson_minutes=30 | q: Kod izvođenja...30 minuta
+8.3 | o | SM | a lesson lasts 45 minutes in the other three grades | v: lesson_minutes=45 | q: Kod izvođenja...glazbene škole … u ostala tri razreda...45 minuta.
+9.1 | o | SM | a section of individual teaching has 12 to 17 pupils | c: RULE | v: count_min=12, count_max=17
+9.2 | o | SM | a class for solfeggio and music theory has 12 to 17 pupils | c: RULE; D902 čl. 27 st. 2 gives up to 15, as a rule, in a group for theory subjects | v: count_min=12, count_max=17
+9.3 | o | SM | a group in group teaching has 2 to 8 pupils, depending on the programme | v: count_min=2, count_max=8
+9.4 | o | SM | the choir has at least 25 pupils | v: count_min=25 | q: Zbor...25 učenika
+9.4 | o | SM | the orchestra has at least 10 pupils | v: count_min=10 | q: orkestar najmanje 10 učenika.
+10.1 | o | SD | must carry out the programme of ballet or the programme of rhythmics and dance, or both | c: besides the conditions of ZOS čl. 15 | r: ZOS čl. 15
+10.2 | d | SD | the optimal scope of work is eight or more classes | v: classes_min_optimal=8
+11 | o | SD | teaching is held in a class or individually | c: FACT
+12 | o | SD | a class has 12 to 17 pupils | c: RULE; D902 čl. 28 st. 2 gives 15 to 20 in grades I and II and 8 to 15 in grades III and IV | v: count_min=12, count_max=17
+13.1 | o | SM | has at least one classroom for group teaching, five classrooms equipped for individual teaching, and its own space or space secured by contract for public performances | c: as the suitable space of ZOS čl. 15 | v: classrooms_group_min=1, classrooms_individual_min=5 | r: ZOS čl. 15
+13.2 | d | SM | the space of st. 1 corresponds to 150 pupils | c: RULE | v: pupils_count=150 | r: čl. 13 st. 1
+13.3 | o | SM | larger space is secured in proportion to the number of pupils | c: PASSIVE
+13.4 | o | SM | branch classes, and music departments within the institutions of čl. 2, should have at least one classroom for group teaching and three for individual teaching | c: SHOULD | v: classrooms_group_min=1, classrooms_individual_min=3 | r: čl. 2
+14.1 | o | SD | has two halls for dance teaching, a suitable number of rooms equipped for other forms of group or individual teaching, and secured space for public performances | c: as the suitable space of ZOS čl. 15 | v: halls_count=2 | r: ZOS čl. 15
+14.2 | o | SD | larger space is secured in proportion to the number of pupils | c: PASSIVE
+14.3 | o | SD | branch classes, and dance departments within the institutions of čl. 2, should have at least one hall for dance teaching | c: SHOULD | v: halls_min=1 | r: čl. 2
+15 | o | SA | uses funds from charitable funds, gifts of domestic and foreign persons, income from public performances, parents' shares, and examinations and schooling for personal needs, to improve the conditions of its work | c: PASSIVE
+16.1 | c | SA | sets the enrolment plan for each school year on the basis of the approved work programme | q: Plan upisa...rada.
+16.1 | o | SM | should secure numerically balanced enrolment for each instrument | c: SHOULD | q: Osnovna glazbena škola...glazbalo.
+16.2 | o | SA | asks the Ministry for consent | c: to extend its work, that is to introduce new instruments or increase the number of pupils
+16.3 | o | SA | enables pupils to enrol also for personal needs (prema osobnim potrebama)
+16.4 | c | SB | sets the price of art schooling for personal needs, with the consent of the Ministry | r: čl. 16 st. 3
+17.1 | o | SA | enrols children after the completed first or second grade of primary school | c: RULE; PASSIVE | v: grade_completed_min=1, grade_completed_max=2
+17.2 | o | SA | carries out enrolment in line with the programme it offers | c: PASSIVE
+18.1 | p | SM | may carry out a music kindergarten, a music playroom, a small school of singing, a preparatory programme for music schooling and the like
+18.2 | p | SD | may carry out a dance kindergarten, a dance playroom, a preparatory programme for dance schooling and the like
+19.1 | d | assessment and monitoring of pupils (primary art school) | follow ZOS čl. 45, 46, 47 and 48 | r: ZOS čl. 45; ZOS čl. 46; ZOS čl. 47; ZOS čl. 48
+19.2 | o | EX | pupils of art schools are also assessed by a commission, besides the regular assessment by the subject teacher | c: PASSIVE
+19.3 | o | EX | the assessment by the commission takes place after the end of the grade, as a subject or final examination | c: PASSIVE
+19.4 | o | EX | has three members: the subject teacher and two experts who teach the same subject or a similar kind of instrument | v: members_count=3
+19.5 | o | SA | founds the commission in cooperation with the nearest primary art school | c: does not have enough teachers of the same subject or a similar kind of instrument; 'komisiju iz stavka 3.' as printed, its members are in st. 4 | r: čl. 19 st. 4
+20.1 | p | P | may take a grade or final examination at a primary art school, for personal needs | c: was taught privately; did not attend an art school
+20.2 | c | SB | sets the price of the examination of st. 1, with the consent of the Ministry | r: čl. 20 st. 1 | q: Cijenu ispita...Ministarstva.
+20.2 | o | SA | organises a review of earlier achievement by a commission, on the basis of which the pupil joins the suitable grade | c: the pupil moves from one school to another, or was taught privately (st. 1) and wishes to join the primary art school; PASSIVE | r: čl. 20 st. 1 | q: Za učenike...razreda.
+21.1 | o | S | must recognise art schooling as fulfilling the obligations of elective subjects and of extracurricular and out-of-school activities | c: pupil of a primary music or dance school; PASSIVE | q: Učenicima osnovnih...osnovnoj školi
+21.1 | o | S | must recognise art schooling as fulfilling the subject of physical and health education | c: pupil of grade III or IV of a primary dance school; PASSIVE | q: Učenicima osnovnih...školovanje … predmeta tjelesne...plesne škole.
+21.2 | o | S | a general primary school must enable regular attendance of teaching in art schools | q: Općeobrazovna...umjetničkim školama
+21.2 | o | S | a general primary school must group the pupils of an art school in separate classes | c: it has a larger number of such pupils | q: Općeobrazovna osnovna škola dužna je … ako ima veći broj...odjelima.
+21.3 | o | SA | agrees with the primary school how st. 1 and 2 are carried out | r: čl. 21 st. 1; čl. 21 st. 2
+22 | p | ARTIST | may temporarily teach in primary art schooling | c: at the invitation of the school; with the consent of the Ministry; besides the employees and conditions set by ZOS | r: ZOS
+23 | o | SA | primary art schools found professional bodies that set common teaching criteria and programmes of public performances and, where needed, put together common examination commissions
+24 | o | SA | uses the textbooks the Ministry approves under ZOS čl. 32 | c: PASSIVE | r: ZOS čl. 32
+25 | o | SA | keeps pedagogical documentation and records on pupils under ZOS čl. 92 and 93, and separate records on the pupils of čl. 20 | r: ZOS čl. 92; ZOS čl. 93; čl. 20
+26.1 | o | SM | uses the pupil's booklet (učenička knjižica) of ZOS čl. 53 in grades I to IV | c: PASSIVE; no document is named for grades V and VI | v: grade_min=1, grade_max=4 | r: ZOS čl. 53 | q: Učenička knjižica...glazbene škole.
+26.1 | o | SD | issues an annual certificate (svjedodžba) of the success achieved | q: Plesne škole...uspjehu.
+26.2 | o | SA | a certificate (svjedodžba) is issued as a public document on the completion of primary music or dance school | c: at the end of primary art schooling, also where it was extended; PASSIVE; 'iz članka 5. stavak 3.' as printed | r: čl. 5 st. 3
+26.3 | o | SA | the documents of ZOS čl. 53 must contain data on the experts of čl. 22 who took part in the programme, and on competitions and the most important public performances at home and abroad | c: PASSIVE | r: ZOS čl. 53; čl. 22
+27 | d | SA | the rulebook on the primary education of gifted pupils applies accordingly in primary art schools | r: Pravilnik o osnovnoškolskom odgoju i obrazovanju darovitih učenika
+28 | d | RB | the rulebook on primary art schooling of 13/99 ceases to apply on the entry into force of this rulebook
+29 | d | RB | enters into force on the day of publication in Narodne novine Hercegbosanske županije | v: in_force_days_after_publication=0
+@ canton-10/pravilnik-o-osnovnoskolskom-odgoju-i-obrazovanju-darovitih-ucenika
+1 | d | RB | regulates how gifted pupils are identified, schooled, encouraged and monitored, and the conditions and procedure under which a pupil may finish primary school in less than the prescribed time
+2.1 | d | GIFT | is a set of features that enables a pupil to achieve above-average results lastingly in one or more fields of human activity, conditioned by highly developed abilities, personal motivation and outside encouragement
+2.2 | d | GIFT | joins three basic groups of features: above-average general or specific abilities, motivation and a high degree of creativity
+2.3 | d | fields of giftedness (područja darovitosti) | are by ability: 1. general intellectual abilities; 2. creative abilities; 3. abilities for particular teaching and scientific fields; 4. social and leadership abilities; 5. abilities for particular fields of art; 6. psychomotor abilities | q: ALL
+2.3 | + | Read: the action names all six items.
+3 | d | identification of gifted pupils (uočavanje i utvrđivanje darovitih učenika) | is a professional and continuous process that covers all pupils at all ages of the whole educational development
+4.1 | o | TA | identify and assess the features of gifted pupils | c: primary school | q: Uočavanje...škole.
+4.1 | o | S | uses the data and opinions of parents, educators in kindergartens and other experts who run programmes the pupil attends outside school | q: Škola će...izvan škole.
+4.2 | o | TEAM | a pupil's giftedness for a particular field is established on the basis of identification and assessment | c: PASSIVE, st. 3 speaks of 'stručni tim iz stavka 2.' | r: čl. 2 st. 3
+4.3 | c | TC | founds the professional team, formed as needed from teachers of class and subject teaching, a psychologist, a pedagogue and other experts | r: čl. 4 st. 2
+4.4 | o | PI | draws up professional instructions and instruments for identifying gifted pupils (assessment scales for teachers, questionnaires for parents, sociometric techniques, psychometrically valid tests and the like)
+5 | o | S | (item 1) enables work under programmes of different difficulty and complexity for all pupils | c: for the development of gifted pupils | q: U cilju...omogućiti: … rad po programima...učenike
+5 | o | S | (item 2) enables elective programmes | c: for the development of gifted pupils | q: U cilju...omogućiti: … izborne programe
+5 | o | S | (item 3) enables group and individual work | c: for the development of gifted pupils | q: U cilju...omogućiti: … grupni i individualni rad
+5 | o | S | (item 4) enables work with a mentor | c: for the development of gifted pupils | q: U cilju...omogućiti: … rad s mentorom
+5 | o | S | (item 5) enables earlier enrolment | c: for the development of gifted pupils; ZOS čl. 41 st. 4: the Ministry allows an earlier start | r: ZOS čl. 41 | q: U cilju...omogućiti: … raniji upis
+5 | o | S | (item 6) enables finishing primary education in less than the prescribed time | c: for the development of gifted pupils | r: čl. 8 | q: U cilju...omogućiti: … završavanje...propisanog
+5 | o | S | (item 7) enables extracurricular and out-of-school activities | c: for the development of gifted pupils | q: U cilju...omogućiti: … izvannastavne i izvanškolske aktivnosti
+5 | o | S | (item 8) enables contacts with experts in the field of interest | c: for the development of gifted pupils | q: U cilju...omogućiti: … kontakte...interesa
+5 | o | S | (item 9) enables access to sources of specific knowledge | c: for the development of gifted pupils | q: U cilju...omogućiti: … pristup...znanja
+6.1 | o | PG | masters the regular or the differentiated programme in the class, in a special educational group and individually | c: established as gifted; FACT
+6.2 | d | differentiated programme (diferencirani program) | is enriched with contents and methods important for the development of giftedness and the pupil's progress | r: čl. 6 st. 1
+6.3 | o | S | carries out in the educational group the parts of the programme for which the pupils have abilities and show interest | c: PASSIVE | r: čl. 6 st. 1 | q: U odgojno-obrazovnoj...interes.
+6.3 | o | S | the educational group consists of pupils of a similar educational level | c: FACT | q: Odgojno-obrazovnu grupu...razine.
+6.4 | o | S | organises individual work for the pupil and secures a mentor | c: the pupil shows marked abilities for a particular field
+6.5 | x | S | the educational group may not have more than 5 pupils | v: count_max=5 | r: čl. 6 st. 1
+6.6 | o | S | work in the educational group and individual work take place in regular teaching, within the pupil's weekly load under ZOS čl. 37 | c: FACT | r: ZOS čl. 37
+6.7 | c | MO | sets the criteria for forming separate classes of gifted pupils from several schools | c: ZOS čl. 17: the number of pupils and classes is set by the pedagogical standards
+7 | o | S | draws up the differentiated programmes for all subjects and fields and the programmes of extracurricular and out-of-school activities | c: on the basis of the framework programme for gifted pupils the Ministry adopts | q: ALL
+7 | c | MIN | adopts the framework programme for gifted pupils | q: okvirnog programa za darovite učenike koji donosi Ministarstvo
+8.1 | p | P | may finish two grades in one school year | v: grades_per_school_year=2 | q: Učenici...dva razreda.
+8.1 | p | P | a pupil of grades I to III may finish two grades in one school year | c: an objective test of reading with understanding, literacy, mathematics and other subjects shows that the pupil's knowledge is higher than or equal to that of pupils in the grade one year older | v: grade_min=1, grade_max=3, grades_per_school_year=2 | q: Učenik od I. do III. razreda...starijem razredu.
+8.2 | p | P | a pupil of grades IV to VIII may finish two grades in one year by taking a grade examination (razredni ispit) | v: grade_min=4, grade_max=8, grades_per_school_year=2
+8.3 | p | P | does not take the grade examination in a subject | c: in the differentiated programme the pupil mastered the contents of the grade into which he moves in that subject; 'iz stavka 3.' as printed, the examination is in st. 2 | r: čl. 8 st. 2
+8.4 | c | TC | makes the decision on the basis of the documentation on encouraging and monitoring the pupil's giftedness | c: 'odluku iz stavka 4.' as printed, apparently the exemption of st. 3 | r: čl. 8 st. 3
+9.1 | c | TC | decides on finishing primary school in less than the prescribed time, at the request of the pupil, the parent or guardian, or the class teacher, after obtaining the commission's opinion | c: 'članka 8. stavka 2. i 3.' as printed, apparently the second sentence of st. 1 and st. 2 | r: čl. 8 st. 1; čl. 8 st. 2
+9.2 | c | TC | founds the commission of st. 1 | r: čl. 9 st. 1 | q: Komisiju iz stavka 1. ovoga članka osniva učiteljsko vijeće
+9.2 | o | FC | consists of a pedagogue, a psychologist and the class teacher and, where needed, a doctor | v: members_min=3 | q: čine je...liječnik.
+9.2 | o | FC | establishes whether the request is justified on health, psychological and pedagogical grounds | q: Komisija utvrđuje...zahtjeva.
+10.1 | o | TC | decides on finishing primary school in less than the prescribed time only with the consent of the parents or guardian | q: Odluku...uz pristanak … roditelja, odnosno staratelja.
+10.1 | o | TC | decides in the presence of the parents or guardian | c: RULE | q: Odluku...učiteljsko vijeće … u pravilu, prisustvo...staratelja.
+10.2 | o | TC | must decide on finishing primary school in less than the prescribed time within a month of the request | v: deadline_months=1, deadline_from=filing of the request
+10.3 | o | S | must inform the pupil and the parent or guardian in writing of the decision of the teachers' council
+11.1 | o | S | must keep records and documentation on gifted pupils who finished primary school in less than the prescribed time
+11.2 | o | MO | keeps records of gifted pupils
+11.3 | o | PI | draws up the elements of monitoring, the content of the documentation and the way of keeping the records | r: čl. 11 st. 1; čl. 11 st. 2
+11.4 | o | S | data on mastering the programme for gifted pupils and on finishing primary school in less than the prescribed time are entered in the public documents of ZOS čl. 92 | c: PASSIVE | r: ZOS čl. 92
+12.1 | o | S | should allow the vocational guidance services to inspect the documentation of čl. 11 st. 1 | c: SHOULD | r: ZOS čl. 16; čl. 11 st. 1
+12.2 | o | S | passes the documentation of čl. 11 st. 1 on to the secondary school in which the pupil continues education | r: čl. 11 st. 1
+13 | d | RB | the rulebook on the primary education of gifted pupils of 13/99 ceases to apply on the entry into force of this rulebook
+14 | d | RB | enters into force on the day of publication in Narodne novine Hercegbosanske županije | v: in_force_days_after_publication=0
+@ canton-10/pravilnik-o-srednjoskolskom-obrazovanju-darovitih-ucenika
+1 | d | RB | sets the conditions and manner of educating gifted pupils in secondary school
+2.1 | d | GIFT | is a set of features that enables a pupil to achieve above-average results lastingly in one or more fields of human activity, conditioned by highly developed abilities, personal motivation and outside encouragement
+2.2 | d | fields of giftedness (područja darovitosti) | are by ability: general intellectual abilities; creative abilities; abilities for particular teaching and scientific fields; social and leadership abilities; abilities for particular fields of art; psychomotor abilities | q: ALL
+2.2 | + | Read: the action names all six indents.
+3.1 | d | identification of gifted pupils (uočavanje i utvrđivanje darovitih učenika) | is a professional and continuous process that covers all pupils at all ages of the whole educational development
+3.2 | o | TAS | identify gifted pupils in secondary school
+3.3 | o | SS | must use the primary school documentation on gifted pupils and on pupils who finished primary school in less than the prescribed time, and the opinions of parents and of other experts who run programmes the pupil attends outside school
+3.4 | o | TEAM | establishes a pupil's giftedness for a particular field of čl. 2 st. 2, on the basis of identification | r: čl. 2 st. 2
+3.5 | c | TCS | founds the professional team of teachers of subject teaching, a psychologist, other professional associates and experts | c: 'stručni tim iz stavka 3.' as printed, the team is in st. 4 | r: čl. 3 st. 4
+3.6 | c | MIN | adopts professional instructions, criteria and instruments for identifying gifted pupils
+4 | o | SS | (item 1) enables the gifted pupil to follow differentiated programmes suited to his giftedness | c: for encouragement | q: U svrhu...omogućit će: … razlikovne programe...učenika
+4 | o | SS | (item 2) enables elective and optional programmes by abilities and inclinations | c: for encouragement | q: U svrhu...omogućit će: … izborne i fakultativne...sklonostima
+4 | o | SS | (item 3) enables group and individual work | c: for encouragement | q: U svrhu...omogućit će: … grupni i individualni rad
+4 | o | SS | (item 4) enables work with a mentor | c: for encouragement | q: U svrhu...omogućit će: … rad s mentorom
+4 | o | SS | (item 5) enables secured enrolment by the established field of giftedness | c: proved by results at state and international knowledge competitions; in line with the elements and criteria of enrolment, which in 7/25 čl. 4 score federal competitions only | r: Odluka o elementima i kriterijima za izbor kandidata za upis u srednje škole | q: U svrhu...omogućit će: … osiguran upis...upisa
+4 | o | SS | (item 6) enables earlier enrolment in art schools (music, dance) on the basis of established giftedness | c: ZSS čl. 32 st. 1 and čl. 76 st. 1 ask for finished primary education | r: ZSS čl. 32; ZSS čl. 76 | q: U svrhu...omogućit će: … raniji upis...darovitosti
+4 | o | SS | (item 7) enables finishing secondary education in less than the prescribed time | c: for encouragement | r: čl. 7 | q: U svrhu...omogućit će: … završavanje...propisanog
+4 | o | SS | (item 8) enables free activities | c: for encouragement | q: U svrhu...omogućit će: … slobodne aktivnosti
+4 | o | SS | (item 9) enables contacts with experts in the field of interest | c: for encouragement | q: U svrhu...omogućit će: … kontakte...interesa
+4 | o | SS | (item 10) enables access to sources of specific knowledge | c: for encouragement | q: U svrhu...omogućit će: … pristup...znanja
+4 | o | SS | (item 11) enables programmes on the choice of profession and career | c: for encouragement | q: U svrhu...omogućit će: … programe o izboru profesije i karijere
+4 | o | SS | (item 12) enables out-of-school programmes (summer schools, schools of creativity of several days and the like) | c: for encouragement | q: U svrhu...omogućit će: … izvanškolske programe...dr.).
+5.1 | o | PG | masters the regular or the differentiated programme in the class, in an educational group and individually | c: established as gifted; FACT
+5.2 | d | differentiated programme (razlikovni program) | is enriched with contents and methods important for the development of giftedness and the pupil's progress | r: čl. 5 st. 1
+5.3 | o | SS | carries out in the educational group the parts of the programme for which the pupils have abilities and show interest | c: PASSIVE | r: čl. 5 st. 1 | q: U obrazovnoj grupi...interes.
+5.3 | o | SS | the educational group consists of pupils of a similar educational level | c: FACT | q: Obrazovnu grupu...razine.
+5.4 | o | SS | organises individual work for the pupil and secures a mentor | c: the pupil shows marked abilities for a particular field
+5.5 | x | SS | the educational group may not have more than 5 pupils | c: C521 čl. 8 gives up to 20 in a group for additional teaching of gifted pupils | v: count_max=5 | r: čl. 5 st. 1
+6 | o | SS | draws up the differentiated programmes for all subjects and fields, in cooperation with higher education institutions and other scientific and artistic institutions | c: on the basis of the Ministry's professional instructions
+7.1 | p | PG | may finish two grades in one year by taking a grade examination (razredni ispit) | v: grades_per_school_year=2
+7.2 | p | PG | does not take the grade examination in a subject whose contents of the next grade were mastered in the differentiated programme, or in the part of the programme for which the pupil was marked during the year in the grade he leaves | r: čl. 7 st. 1
+7.3 | c | TCS | makes the decision of st. 2 on the basis of the documentation on encouraging and monitoring the gifted pupil | r: čl. 7 st. 2
+8.1 | c | TCS | decides on finishing secondary school in less than the prescribed time, at the request of the pupil, the parent or guardian, or the class teacher, after obtaining the commission's opinion | r: čl. 7 st. 1
+8.2 | c | TCS | founds the commission of st. 1 | r: čl. 8 st. 1 | q: Komisiju iz stavka 1. ovoga članka osniva nastavničko vijeće
+8.2 | o | FC | consists of the class teacher, a psychologist, other professional associates and, where needed, a doctor | v: members_min=3 | q: čine je...liječnik.
+8.2 | o | FC | establishes whether the request is justified on psychological, pedagogical and health grounds | q: Komisija utvrđuje...zahtjeva.
+9.1 | o | TCS | decides on finishing secondary school in less than the prescribed time only with the consent of the parents or guardian | q: Odluku...uz pristanak … roditelja odnosno staratelja.
+9.1 | o | TCS | decides in the presence of the parents or guardian | c: RULE | q: Odluku...nastavničko vijeće … u pravilu, prisustvo...staratelja.
+9.2 | o | TCS | must decide on finishing secondary school in less than the prescribed time within a month of the request | v: deadline_months=1, deadline_from=filing of the request
+9.3 | o | SS | must inform the pupil and the parent or guardian in writing of the decision of the teachers' council
+10.1 | o | SS | must keep records and documentation on gifted pupils and on pupils who finish secondary school in less than the prescribed time
+10.2 | o | MIN | draws up the elements of monitoring, the content of the documentation and the way of keeping the records | c: 'iz stavka 1. i 2.' as printed, the records are in st. 1 | r: čl. 10 st. 1
+10.3 | o | SS | data on mastering the programme for gifted pupils and on finishing secondary school in less than the prescribed time are entered in the public documents of ZSS čl. 92 | c: PASSIVE; 'članka 92.' is the OLDNO, now čl. 91 | r: ZSS čl. 91
+11.1 | d | education in the fields of art (umjetnička područja darovitosti) | takes place in secondary art schools (music, dance, fine arts and others) | c: 'točke 5.' is the fifth indent of čl. 2 st. 2 | r: čl. 2 st. 2
+11.2 | o | SSA | checks giftedness for the particular field of art on enrolment | c: PASSIVE
+12 | o | SSA | teaching is held in a class, in an educational group and individually | c: FACT
+13 | o | SSM | must carry out a teaching programme in at least five professions or instruments | v: instruments_min=5
+14.1 | o | SSM | a class has 12 to 17 pupils | c: RULE; C521 čl. 2 st. 2 gives 14 to 28 | v: count_min=12, count_max=17
+14.2 | o | SSM | an educational group has 2 to 8 pupils, depending on the programme | v: count_min=2, count_max=8
+14.3 | o | SSM | the choir has at least 25 pupils | v: count_min=25 | q: Zbor...25 učenika
+14.3 | o | SSM | the orchestra has at least 15 pupils | v: count_min=15 | q: orkestar najmanje 15 učenika.
+15.1 | o | SSD | must carry out the programme of ballet, of rhythmics and dance or of folk dances, or two or three of them
+15.2 | o | SSD | a class has 10 to 15 pupils | c: RULE; the text says 'srednje škole' without 'plesne'; C521 čl. 2 st. 2 gives 14 to 28 | v: count_min=10, count_max=15
+16.1 | o | SSF | must carry out a programme in at least four fine arts professions | v: professions_min=4 | q: Srednja škola...likovne struke.
+16.1 | p | SSA | another art school may carry out a programme in at least two fine arts professions | v: professions_min=2 | q: U okviru drugih...likovne struke.
+16.2 | o | SSF | an educational group has 8 to 15 pupils, depending on the complexity of the programme | v: count_min=8, count_max=15
+17 | d | teaching of art subjects (nastava iz umjetničkih predmeta) | has the status of theoretical teaching in art schools
+18.1 | o | EX | pupils of art schools are also assessed by a commission, besides the regular assessment by the subject teacher in the class | c: PASSIVE
+18.2 | o | EX | has three members: the subject teacher and two experts in the same subject | v: members_count=3
+18.3 | o | SSA | founds the commission in cooperation with the nearest secondary art school | c: does not have enough teachers of the same subject | r: čl. 18 st. 2
+18.4 | c | MIN | sets the criteria for the work of the commission | r: čl. 18 st. 2
+19 | o | SS | art schooling is recognised as fulfilling the obligations of the elective and optional programme in the other school | c: pupil of a secondary art school with the status of a regular pupil in two schools; PASSIVE; 'članku 76. stavku 3.' is the OLDNO, now čl. 75 st. 3 | r: ZSS čl. 75 st. 3
+20 | p | ARTIST | may temporarily teach in secondary art schools | c: at the invitation of the school with the consent of the Ministry, or within international cultural and educational cooperation; besides the employees and conditions set by ZSS | r: ZSS
+21 | o | SSA | secondary art schools found professional bodies that set common teaching criteria and programmes of public performances and, where needed, put together common examination commissions
+22 | o | SSA | the public documents of ZSS čl. 92 must contain data on the artists of čl. 20 who took part in the programme, and on competitions and the most important public performances or exhibitions at home and abroad | c: PASSIVE; 'članka 92.' is the OLDNO, now čl. 91 | r: ZSS čl. 91; čl. 20
+23 | d | RB | the rulebook on the secondary education of gifted pupils of 13/99 ceases to apply on the entry into force of this rulebook
+24 | d | RB | enters into force on the day of publication in Narodne novine Hercegbosanske županije | v: in_force_days_after_publication=0
