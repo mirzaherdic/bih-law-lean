@@ -24,6 +24,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Social protection and maternity acts (MH-3053) | `notes/canton-10.md` |
 | Employment mediation, child and maternity allowances, health insurance of the uninsured (MH-3302) | `notes/canton-10.md` |
 | School rulebooks: assessment, special needs, matura, enrolment (MH-3195) | `notes/canton-10.md` |
+| Health insurance law and pharmacy rulebooks (MH-3388) | `notes/canton-10.md` |
 | Internal affairs laws (MH-188) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde (MH-190) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o Kantonalnom zavodu zdravstvenog osiguranja (MH-758) | `notes/canton-bosansko-podrinjski.md` |
@@ -57,6 +58,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o pružanju besplatne pravne pomoći (MH-2947) | `notes/canton-hercegovacko-neretvanski.md` |
 | Statut Grada Mostara (MH-2933) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o dopunskim pravima branilaca i članova njihovih porodica (MH-3051, MH-3291) | `notes/canton-hercegovacko-neretvanski.md` |
+| Rulebook on the free choice of doctor (MH-3388) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o osnovnom odgoju i obrazovanju (MH-778) | `notes/canton-hercegovacko-neretvanski--education.md` |
 | Secondary school law (MH-779) | `notes/canton-hercegovacko-neretvanski--education.md` |
 | Preschool, education inspection, recognition and adult education laws (MH-780) | `notes/canton-hercegovacko-neretvanski--education.md` |

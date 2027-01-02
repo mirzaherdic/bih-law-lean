@@ -148,6 +148,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Health insurance bylaws (MH-126) | `conventions/health.md` |
 | The cantonal health care law of Kanton 10 / Hercegbosanska županija (MH-231 …) | `conventions/health.md` |
 | The FBiH rulebook on leasing the capacities of health care institutions (MH-1508, 28/12) | `conventions/health.md` |
+| The cantonal health insurance law of Kanton 10 and its pharmacy rulebooks (MH-3388, 12/05, 11/17, 8/17, 6/14) | `conventions/health.md` |
 | The RS laws on pharmacy and on health chambers (MH-3362) | `conventions/health.md` |
 | General human rights treaties (MH-2071, the Covenant on Civil and Political Rights, the European Convention and Protocols 1, 4, 7, 12, 16) | `conventions/human-rights.md` |
 | Discrimination against women (MH-2873, CEDAW) | `conventions/human-rights.md` |

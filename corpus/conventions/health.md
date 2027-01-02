@@ -101,6 +101,14 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   (lessor; zakupodavac)` and `Commission for selecting the most favourable bidder (Komisija)`; a contract both sides must conclude has both as
   addressee. Dash items are norms on their paragraph ("(item k) …"). An amount printed 'do najmanje 50.000 KM' is `amount_km_max` with a condition quoting it.
 
+- The cantonal health insurance law of Kanton 10 and its pharmacy rulebooks (MH-3388, 12/05, 11/17, 8/17, 6/14) and the HNK rulebook on the free choice of
+  doctor (10/18) use the MH-125 addressees with the Croatian term in parentheses. 'Pravna odnosno fizička osoba' is `employer` where it pays compensation for
+  its own employee and `legal or natural person` elsewhere. They add `voluntary health insurance institute`, `insurance company`, `health care institution
+  (pharmacy; …)`, `expert commission` and, in the HNK, `cantonal health insurance institute (Commission appointed by the director; Povjerenstvo)`. Insured groups and the forms of care
+  have one norm per item. Further keys: `age_years_min_woman` / `_man` (and `_max_`), `age_years_max_in_education`, `period_days_disabled_worker`, `period_months_interrupted`,
+  `population`, `population_per_further_pharmacy`, `distance_m_min`, `opening_hour` / `closing_hour`, `days_per_week`. Words the HNK scan cuts off are
+  named in a condition and never guessed.
+
 - The RS laws on pharmacy and on health chambers (MH-3362) add `health worker (pharmacist; magistar farmacije)`, `health worker (pharmacy technician; farmaceutski tehničar)`, `health worker (pharmacy
   worker; apotekarski radnik)` where both are meant, `pharmaceutical inspector (farmaceutski inspektor)`, `specialised shop`, `galenic laboratory`, and for the Chambers' bodies `chamber (assembly; …)`, `chamber
   (executive board; …)`, `chamber (court of honour; …)`, `chamber member (član Komore)`. Items in Cyrillic letters and dash items are norms on their paragraph ("(item а) …", "(item 3) …"). Further keys: `hours_per_day_min`,

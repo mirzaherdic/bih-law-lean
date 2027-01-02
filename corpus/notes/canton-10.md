@@ -328,3 +328,19 @@ Value keys and addressees: `corpus/conventions/labour.md` and `social-protection
 - **Enrolment in secondary schools 7/25.** Čl. 7 weighs the subjects underlined in čl. 6; the underlining is only in `meta.json`.
 - **Enrolment in primary school.** The rulebook of 5/05 and the age limit decision of 5/25 are read together; 5/25 čl. 3 cites 5/05 as in force.
 - **Supervision 7/18.** An act of a public institution of two cantons; the date it entered into force was not found.
+
+## Health insurance law and pharmacy rulebooks (MH-3388)
+
+`zakon-o-zdravstvenom-osiguranju` (12/05) and the rulebooks on founding pharmacies (11/17, 2/19), on their working time (8/17) and on the register of verified
+pharmacies (6/14). Norms: `scripts/corpus/hbz_health_insurance_norms.py` writes them from its `.txt` file; run it again after a rebuild.
+Value keys and addressees: `corpus/conventions/health.md`, MH-3388.
+
+- **References as printed.** Čl. 50 st. 1 cites čl. 16 items 1 and 2 for the pay compensation (čl. 36 st. 1 presumably meant); čl. 76 st. 1 item 9 prints 'članka 16. točka 15. i
+  članka 16.' without the second item; čl. 48 st. 4 speaks of a decision on appeal that no paragraph before it provides for (čl. 56 has two instances).
+- **Two managers.** Čl. 86 st. 1 and čl. 88 st. 1 both say 'Zavodom upravlja': the governing board and the director.
+- **Offence of the insured person.** Čl. 101 item 1 fines 'svjesno prekoračila' (exceeded) where čl. 39 st. 1 has 'svjesno prouzroči' (caused); the items are printed 1, 2, 4.
+- **Čl. 19 st. 4 and 5.** 'Potpuno ili trajno' in st. 4, 'potpuno i trajno' in st. 5.
+- **Pharmacies.** 2/19 wrote čl. 5 st. 3 (from 12. 3. 2019). In the rulebook the minister issues the decision of čl. 4 st. 2, while čl. 12 names the Ministry. The working time
+  rulebook allows more than two shifts in čl. 2 and one or two in čl. 5 st. 3; čl. 4 asks for availability on all days of the week, čl. 5 st. 1 for work from Monday to Saturday.
+- **Federal rulebook.** The 'federalni Pravilnik' of čl. 9 and 10 st. 3 of the pharmacy rulebook is in the corpus under its Bosnian title ('apotekarske djelatnosti').
+- **Form of the register (Prilog 1).** It has no norms of its own: it repeats the data of čl. 2 st. 1 as fields, and the norm on čl. 2 st. 2 names it.

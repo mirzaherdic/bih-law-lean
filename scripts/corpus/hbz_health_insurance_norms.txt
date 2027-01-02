@@ -1,0 +1,525 @@
+# Norms of the Kanton 10 health insurance law and pharmacy rulebooks and of the HNK rulebook on the free choice of doctor, by hand after
+# reading each article (MH-3388). Format and codes: scripts/corpus/hbz_health_insurance_norms.py.
+@ law
+1.1 | d | LAW | health insurance, as part of the social insurance of citizens, is a single system in which citizens, by contributing funds on the principles of mutuality and solidarity, compulsorily within the Canton, secure health care and other forms of insurance | c: in the manner set by this Law, other laws and regulations adopted under the law
+1.2 | p | ACI | contribute funds for health insurance in the Canton also on a voluntary basis
+2 | d | LAW | citizens of the Canton have insurance that comprises: (item 1) compulsory, (item 2) extended and (item 3) voluntary health insurance | c: under the conditions of this Law and other acts adopted under the law
+= 2 | the three kinds of insurance are all in the action
+3.1 | p | any person (employed persons and other persons performing certain activities or having a certain status covered by this Law) | have the right to compulsory health insurance under this Law | c: the person is in employment, or performs certain activities or has a certain status, and is covered by this Law
+3.2 | d | LAW | compulsory health insurance covers all persons of paragraph 1, called insured persons (osiguranici) | r: čl. 3 st. 1
+4 | p | FAM | have the right to compulsory health insurance | c: when this Law so provides
+5.1 | p | OSO | have, through compulsory health insurance, the right to use health care and the right to cash compensations and aid under this Law | c: insured persons (osiguranici) and their family members, together called 'osigurane osobe'
+5.2 | d | LAW | the scope of rights from compulsory health insurance is set by this Law and the regulations adopted under it
+6.1 | d | LAW | compulsory health insurance rests on the mutuality and solidarity of insured persons within the Canton and the Federation | c: in the cases and under the conditions of this Law
+6.2 | p | canton (Županija) | compulsory health insurance may rest on the mutuality and solidarity of insured persons within two or more cantons | c: under the conditions of this Law;PASSIVE
+7.1 | x | OSO | change by contract, transfer to other persons or inherit the rights that belong to insured persons under this Law | c: PASSIVE;exception in paragraph 2 for cash benefits due and unpaid | r: čl. 7 st. 2
+7.2 | p | any person (heir of the insured person) | inherit cash benefits from compulsory health insurance | c: the benefits fell due for payment;they remained unpaid because of the insured person's death | r: čl. 7 st. 1
+8 | d | LAW | rights from compulsory health insurance are exercised at the cost of the funds of compulsory health insurance | c: their use is in line with the manner set by the law and the regulations adopted under it
+9 | o | OSO | take part in paying the costs when using certain forms of health care | c: when this Law and the regulations adopted under the law so provide | r: čl. 80
+10 | p | OSO | have an equal position in exercising rights from compulsory health insurance
+11.1 | d | funds for rights from compulsory health insurance | are secured from contributions, which form the compulsory health insurance fund at the Institute of the Canton | c: in accordance with this Law and the regulations adopted under the law
+11.2 | d | funds of federal solidarity (sredstva federalne solidarnosti) | are secured at the health insurance and reinsurance institute of the Federation, where they form the solidarity fund of the Federation, for priority vertical health care programmes of interest to the Federation and for the priority most complex forms of health care of certain specialist activities | c: to achieve equal conditions of compulsory health insurance in all cantons
+11.3 | d | funds of federal solidarity (sredstva federalne solidarnosti) | are secured from the contributions for compulsory health insurance | r: čl. 11 st. 2
+11.4 | p | canton (Županija) | the funds of paragraphs 1 and 2 may also be secured from other sources set by the law and other regulations (taxes, donations, premiums, the budget of the Canton and the municipalities, the personal share of insured persons and so on) | c: PASSIVE | r: čl. 11 st. 1;čl. 11 st. 2
+12 | d | ZAV | is founded for the exercise of rights and the securing of funds from compulsory health insurance
+13.1 | o | ZAV | organise, within a single information system, the monitoring of the exercise and use of rights from compulsory health insurance, of payments and spending by contribution payer, of other funds, and personally for each insured person
+13.2 | o | VOL | organise the monitoring of paragraph 1, which applies to them as appropriate | r: čl. 13 st. 1
+14.1 | p | ASM | introduce extended health insurance | c: to secure health care rights, or a scope of rights, not covered by compulsory health insurance
+14.2 | o | ASM | determine by decision the forms of health care, rights and benefits secured by extended health insurance, the contribution for it, the conditions and manner of joining it and the manner of its operation | c: if it introduces extended health insurance under paragraph 1 | r: čl. 14 st. 1
+14.3 | d | funds for rights from extended health insurance | are secured by an additional contribution | c: in accordance with the regulations of the Canton
+14.4 | o | canton (Županija) | form special funds for extended health insurance, whose operation is kept separate from that of the other funds | c: PASSIVE
+15.1 | p | ACI | secure by voluntary health insurance the forms of health care and rights not secured by compulsory and extended health insurance
+15.2 | p | INS | secure by voluntary health insurance, for themselves and their family members, additional health care rights not covered by compulsory health insurance
+15.3 | d | funds for voluntary health insurance | are secured by citizens personally, through companies or institutions, or in another way they choose themselves
+15.4 | p | ACI | found one or more voluntary health insurance institutes or other forms of organisation | c: in accordance with the law;PASSIVE
+15.5 | c | VOL | set the conditions and manner of using rights from voluntary health insurance
+15.6 | d | VOL | are financed from the voluntary health insurance premiums paid by citizens, companies or other legal persons | r: čl. 15 st. 5
+16 | d | INS | (item 1) persons employed by a legal or natural person in the territory of the Canton | q: @1
+16 | d | INS | (item 2) persons employed by a legal or natural person with its seat in the Canton who are sent abroad to work or for professional training, and persons working in the household of an insured person who works abroad | c: citizens of the Federation ('ako su državljani Federacije') | q: @2
+16 | d | INS | (item 3) persons appointed or elected to permanent duties in certain bodies of state or judicial power or administration in the Canton | c: they receive pay for that work | q: @3
+16 | d | INS | (item 4) citizens of the Federation employed by foreign or international organisations and institutions or foreign consular or diplomatic missions | c: RESC;the employer's seat is in the territory of the Federation | q: @4
+16 | d | INS | (item 5) persons employed abroad by a foreign employer | c: RESC;no health insurance with a foreign health insurance carrier | q: @5
+16 | d | INS | (item 6) persons in compulsory traineeship after finishing school | c: they work full time | q: @6
+16 | d | INS | (item 7) persons who carry out an economic or non-economic activity by personal work in the territory of the Canton | q: @7
+16 | d | INS | (item 8) owners of private companies with their seat in the Canton, and persons employed by owners of private companies that operate in the Canton but have their seat outside it | c: NOB | q: @8
+16 | d | INS | (item 9) persons whose only and main occupation in the Canton is farming, persons who leased out their farmland and persons who took farmland on lease | c: they cannot obtain health insurance on another basis | q: @9
+16 | d | INS | (item 10) pension beneficiaries and beneficiaries of the right to professional rehabilitation and employment under the regulations on pension and disability insurance in the Federation | q: @10 | r: ZPIO
+16 | d | INS | (item 11) beneficiaries of pensions and disability benefits who receive them only from a foreign pension and disability insurance carrier | c: RESC;unless an international treaty provides otherwise | q: @11
+16 | d | INS | (item 12 a) unemployed persons registered with the employment institute | c: registered within 30 days after the employment or activity ended, or after the pay compensation they were entitled to under this Law ended;'prijavile L roku' as printed (u roku) | v: deadline_days=30, deadline_from=end of the employment, activity or pay compensation | q: @12-13
+16 | d | INS | (item 12 b) unemployed persons registered with the employment institute | c: registered within 30 days after military service, or after the end of the incapacity for work for which they were discharged from it | v: deadline_days=30, deadline_from=end of military service or of the incapacity | q: @14
+16 | d | INS | (item 12 c) unemployed persons registered with the employment institute | c: registered within 30 days after release from an institution for the execution of criminal and misdemeanour sanctions, or from a health care or other specialised institution where a measure of compulsory psychiatric treatment or of compulsory treatment of alcoholics and drug addicts was applied | v: deadline_days=30, deadline_from=release from the institution | q: @15
+16 | d | INS | (item 12 d) unemployed persons registered with the employment institute | c: in professional training or retraining organised by the employment institute | q: @16
+16 | d | INS | (item 12 e) unemployed persons registered with the employment institute | c: registered within 30 days after return from abroad;they had health insurance before going abroad | v: deadline_days=30, deadline_from=return from abroad | q: @17
+16 | d | INS | (item 12 f) unemployed persons registered with the employment institute | c: registered within 90 days after the end of the school year in which they finished regular schooling, or from the day of the exam passed if they lost the right to health care before that | v: deadline_days=90, deadline_from=end of the school year or day of the exam | q: @18
+16 | d | INS | (item 12 g) unemployed persons registered with the employment institute | c: registered within 90 days after military service, or from the end of the incapacity through illness for which they were discharged;they entered military service within 60 days from finishing school;'vojnog ;-oka' as printed (vojnog roka) | v: deadline_days=90, deadline_from=end of military service or of the incapacity, period_days_max=60 | q: @19
+16 | d | INS | (item 13) children over 15 who did not finish primary school, or did not find employment after finishing it | c: registered with the employment institute within 30 days from turning 15 or from the end of the school year | v: age_years_min=15, deadline_days=30, deadline_from=the 15th birthday or the end of the school year | q: @20
+16 | d | INS | (item 14) persons who lost the status of pupil or regular student or interrupted regular schooling keep the right to health care for one year from the interruption | c: registered with the employment institute within 30 days from the interruption;no right to health care on another basis | v: period_years=1, deadline_days=30, deadline_from=interruption of schooling | q: @21
+16 | d | INS | (item 15) persons recognised as war, peacetime or civilian invalids of war, or as beneficiaries of family disability benefit | c: RESC;NOB | q: @22
+16 | d | INS | (item 16) members of the army and the police | c: RESC;NOB | q: @23
+16 | d | INS | (item 17) persons who interrupted work because a legal person sent them to professional training or postgraduate studies | q: @24
+16 | d | INS | (item 18) persons whom a legal person, before employing them, sent as its scholarship holders to practical work or to another legal person for training | q: @25
+16 | d | INS | (item 19) persons sent abroad within international educational, technical and cultural cooperation | q: @26
+16 | d | INS | (item 20) top athletes: national team members and Olympians | c: NOB | q: @27
+= 16 | one norm for each of the twenty items, item 12 by its letters a) to g)
+17.1 | d | FAM | (item 1) the spouse, married or unmarried | c: in accordance with the regulations on marriage and family | q: @1
+17.1 | d | FAM | (item 2) children (born in or out of marriage, adopted, stepchildren), and other children without parents | c: other children without parents: the insured person supports them | q: @2
+17.1 | d | FAM | (item 3) parents (father, mother, stepfather, stepmother, adoptive parent of the insured person) | c: the insured person supports them | q: @3
+17.1 | d | FAM | (item 4) grandchildren, brothers, sisters, grandfather and grandmother | c: unfit for independent life and work;without means of support;so the insured person supports them | q: @4
+= 17.1 | one norm for each of the four items
+17.2 | p | FAM | acquire the right to compulsory health insurance under this Law | c: they do not have the same right through employment, an economic or non-economic activity by personal work, or farming | r: čl. 17 st. 1
+18 | p | SPO | (item 1) is insured as the surviving spouse of a deceased insured person | c: did not acquire a family pension because the required age was not reached;at the time of death was older than 40 (woman) or 55 (man) | v: age_years_min_woman=40, age_years_min_man=55 | q: @1
+18 | p | SPO | (item 1) the surviving spouse below 40 or 55 goes on using the rights while registered with the employment institute | c: registered there within 90 days after the spouse's death;unless the regulations on pension and disability insurance provide otherwise | v: age_years_max_woman=40, age_years_max_man=55, deadline_days=90, deadline_from=death of the spouse | q: @2
+18 | p | SPO | (item 2) is insured as a divorced spouse who acquired maintenance by court decision | c: at the time of divorce was older than 45 (woman) or 60 (man) | v: age_years_min_woman=45, age_years_min_man=60 | q: @3
+18 | p | SPO | (item 2) the divorced spouse who was below 45 or 60 at the time of divorce goes on using the rights | c: fully and permanently unfit for work under the regulations on pension and disability insurance | v: age_years_max_woman=45, age_years_max_man=60 | q: @4 | r: ZPIO
+18 | p | SPO | (item 3) is insured as a divorced spouse below 45 (woman) or 60 (man) to whom the children were entrusted by court decision | c: while registered with the employment institute;registered there within 90 days after the divorce;while the children have the right to maintenance | v: age_years_max_woman=45, age_years_max_man=60, deadline_days=90, deadline_from=divorce | q: @5
+= 18 | items 1 to 3 and the two sentences printed between them each have a norm
+19.1 | p | CHI | are insured until they turn 15, and if in secondary or higher education until the end of regular schooling, but at most until 26 | c: 'do navršene 15 godine života … najduže do 26 godine života' | v: age_years_max=15, age_years_max_in_education=26
+19.2 | p | CHI | have the right to health insurance also while the illness or injury lasts | c: interrupted regular schooling because of the illness or injury
+19.3 | p | CHI | go on using the rights while the regular schooling is continued, for as long as its interruption lasted | c: children of paragraph 2, and children who interrupted regular schooling for military service | r: čl. 19 st. 2
+19.4 | p | CHI | have the right to health insurance while the incapacity lasts | c: became 'potpuno ili trajno' (fully or permanently) unfit for work under special regulations;before turning 15 or during regular schooling | v: age_years_max=15
+19.5 | p | CHI | have the right to health insurance while the incapacity lasts | c: became 'potpuno i trajno' (fully and permanently) unfit for work after the period of paragraph 4;the insured person supports them | r: čl. 19 st. 4
+19.6 | p | CHI | taken into support by the insured person, have the right to health insurance | c: without parents
+19.7 | p | CHI | taken into support by the insured person, with one or both parents, have the right to health insurance | c: the parents cannot care for them and support them because of their health or for other reasons
+20 | o | any person (resident of the Canton employed abroad by a foreign employer) | insure their family members (spouse and children) | c: the family members are not insured with a foreign health insurance carrier;they had health insurance before the person went abroad
+21 | p | any person (participant in public works) | (item 1) has the right to health care in the scope of insured persons | c: takes part in organised public works in the Canton | q: @1
+21 | p | any person (civil protection or observation service) | (item 2) has the right to health care in the scope of insured persons | c: fulfils the duty to take part in civil protection or in the observation and notification service | q: @2
+21 | p | any person (volunteer firefighter) | (item 3) has the right to health care in the scope of insured persons | c: performs duties under the fire protection regulations as a member of an operational unit of a voluntary fire brigade | q: @3
+= 21 | one norm for each of the three items
+22.1 | p | any person (secondary school pupil or regular student) | has the right to health care in the same scope as family members of insured persons | c: citizen of the Federation;RESC;not insured as a family member of an insured person
+22.2 | p | any person (spouse or child of the pupil or student) | has the right to health care in the scope set for family members | c: no health care on another basis | r: čl. 22 st. 1
+22.3 | d | LAW | the right of paragraphs 1 and 2 lasts while the person has the status of pupil or regular student | r: čl. 22 st. 1;čl. 22 st. 2
+23 | p | any person (unfit for independent life and work and without means of support) | is compulsorily insured for health care in the scope set for family members of insured persons | c: RESC;under the regulations on social welfare;no health care on another basis
+24.1 | o | any person (resident with means of support) | insure themselves for health care in the scope set for family members of insured persons (personal compulsory health insurance, osobno obvezno zdravstveno osiguranje) | c: RESC;no health care on another basis
+24.2 | p | any person (resident with means of support) | exercises the right to health care | c: the contribution is paid from the day the status of insured person on the earlier basis ended, or for at least the last 6 months | v: period_months_min=6 | r: čl. 24 st. 1
+25.1 | p | pupil or student | (item 1) has the right to health care for an injury at work and an occupational disease | c: takes part in practical classes, practical work or study trips | q: @1
+25.1 | p | any person (in practical work after finishing school) | (item 2) has the right to health care for an injury at work and an occupational disease | c: whether or not paid | q: @2
+25.1 | p | any person (child or young person with developmental difficulties) | (item 3) has the right to health care for an injury at work and an occupational disease | c: in practical classes or compulsory practical work at a legal person for training | q: @3
+25.1 | p | any person (helping police services) | (item 4) has the right to health care for an injury at work and an occupational disease | c: helps police services in tasks within their competence | q: @4
+25.1 | p | any person (taking part in rescue or protection) | (item 5) has the right to health care for an injury at work and an occupational disease | c: takes part in organised rescue or protection actions or in rescue in natural and other disasters | q: @5
+25.1 | p | any person (called to duty) | (item 6) has the right to health care for an injury at work and an occupational disease | c: performs duties at the call of state and other competent bodies | q: @6
+25.1 | p | athlete, coach or organiser | (item 7) has the right to health care for an injury at work and an occupational disease | c: within an organised sports activity, or taking part in sports actions | q: @7
+25.1 | p | any person (mountain rescue member or diver) | (item 8) has the right to health care for an injury at work and an occupational disease | c: saves lives, or removes or prevents dangers that directly threaten the life or property of citizens | q: @8
+25.1 | p | any person (member of a field unit) | (item 9) has the right to health care for an injury at work and an occupational disease | c: takes part in rescue and health protection in natural and other disasters (floods, earthquakes, mine accidents and the like) | q: @9
+= 25.1 | one norm for each of the nine items
+25.2 | d | injury at work and occupational disease | an injury or disease that is such under the regulations on pension and disability insurance | r: ZPIO
+25.3 | o | PFO | report to the Institute every injury at work and occupational disease of a worker | v: deadline_days=3, deadline_from=day of the injury or of the establishment of the occupational disease
+26 | p | any person (beneficiary of cash compensation for bodily damage) | has the right to health care only in connection with the injury or illness that caused the bodily damage for which the compensation is due | c: no right to health care on another basis | r: ZPIO
+27 | p | INS | (item 1) secures by compulsory health insurance: a) health care, b) pay compensation (naknada plaća), c) compensation of travel costs connected with using health care | c: in the cases and under the conditions of this Law | q: @1-4
+27 | p | FAM | (item 2) secures by compulsory health insurance: a) health care, b) compensation of travel costs connected with using health care | c: in the cases and under the conditions of this Law | q: @5-6
+= 27 | the two items and their letters are all in the actions of the two norms
+28 | d | health care secured by this Law | covers: (item 1) emergency medical aid | q: @1
+28 | d | health care secured by this Law | covers: (item 2) treatment of infectious diseases | q: @2
+28 | d | health care secured by this Law | covers: (item 3) treatment of acute and chronic diseases | c: in cases and conditions where they threaten life | q: @3
+28 | d | health care secured by this Law | covers: (item 4) health care of children until they turn 15 | v: age_years_max=15 | q: @4
+28 | d | health care secured by this Law | covers: (item 5) health care of regular pupils and students | q: @5
+28 | d | health care secured by this Law | covers: (item 6) removal and treatment of endemic nephropathy | q: @6
+28 | d | health care secured by this Law | covers: (item 7) treatment of malignant diseases and insulin-dependent diabetes | q: @7
+28 | d | health care secured by this Law | covers: (item 8) health care in pregnancy and maternity | q: @8
+28 | d | health care secured by this Law | covers: (item 9) health care of mentally ill persons | c: by the nature and state of the illness they may endanger their own life or the life of others or damage property | q: @9
+28 | d | health care secured by this Law | covers: (item 10) health care of persons with progressive neuromuscular diseases, paraplegia, quadriplegia, cerebral palsy and multiple sclerosis | q: @10
+28 | d | health care secured by this Law | covers: (item 11) compulsory immunisation against children's infectious diseases | q: @11
+28 | d | health care secured by this Law | covers: (item 12) treatment of injuries at work and occupational diseases | q: @12
+28 | d | health care secured by this Law | covers: (item 13) health care of citizens over 65 | c: the income per household member is not higher than the average pay in the Federation in the last month | v: age_years_min=65 | q: @13
+28 | d | health care secured by this Law | covers: (item 14) treatment of drug addiction | q: @14
+28 | d | health care secured by this Law | covers: (item 15) the blood collection service | q: @15
+= 28 | one norm for each of the fifteen indents
+29.1 | p | OSO | besides the rights of čl. 28, have the right to orthopaedic and other aids, dental prosthetic help and dental prosthetic replacements, and to medicines whose marketing the Government of the Federation approved and which are on the list of medicines that may be prescribed at the Institute's cost | c: in accordance with the established medical indication | r: čl. 28
+29.2 | o | ZAV | set the scope of the rights of paragraph 1 | c: with the consent of the cantonal ministry of health | r: čl. 29 st. 1
+30 | d | health care secured by this Law | is carried out as (item 1) primary, (item 2) specialist-advisory and (item 3) hospital health care
+= 30 | the three levels are all in the action
+31 | p | INS | (item 1) has compulsorily secured, for an injury at work or an occupational disease: health care and measures of detecting and preventing injuries at work and occupational diseases | q: @1
+31 | p | INS | (item 2) has compulsorily secured, for an injury at work or an occupational disease: appropriate medical help and the right to orthopaedic aids for treatment and medical rehabilitation from its consequences | c: undertaken to restore fitness for work | q: @2
+31 | p | INS | (item 3) has compulsorily secured: compensation of the travel costs of health care and rehabilitation caused by the injury at work or the occupational disease | q: @3
+31 | p | INS | (item 4) has compulsorily secured: pay compensation for the whole time of temporary incapacity for work caused by the injury at work or the occupational disease | q: @4 | r: čl. 52
+= 31 | one norm for each of the four items
+32.1 | o | health care provider (zdravstvene ustanove i privatni zdravstveni djelatnici) | provide the health care of čl. 30 to insured persons | c: the Institute concluded a contract on providing health care with the provider | r: čl. 30
+32.2 | o | health care institution (contracted by the Federal Institute) | provide health care to the Institute's insured persons too | c: the Federal Institute of insurance and reinsurance concluded with it a contract on health services financed from federal solidarity
+33.1 | o | ZAV | set in the contracts of čl. 32 st. 1, with the provider, the kind, scope and quality of the services, the compensation the Institute pays, the manner of calculating and paying the services and other mutual rights and duties | c: PASSIVE: the parties to the contract are meant | r: čl. 32 st. 1
+33.2 | c | GOV | set the bases, criteria and measures for concluding the contracts of čl. 32 st. 1 | c: on the proposal of the cantonal minister of health | r: čl. 32 st. 1
+33.3 | d | basis for contracts with health care institutions and private health workers | is the plan and programme of health care measures of the Canton for each calendar year, the standards and norms of health care from compulsory health insurance, the funds available for the programme and the rights of insured persons, the price of the work team and the price of the single health service
+33.4 | o | ZAV | conclude the contracts for the next year at the latest by 31 December of the current year | c: PASSIVE: the parties to the contract are meant | v: deadline_date=31 December of the current year
+34 | p | ZAV | pay from its funds, to health care institutions it has no contract with, only the costs of medical help given to insured persons in emergencies and other costs connected with that help | c: the Institute has no contract on health care with the institution
+35.1 | p | OSO | have the right to treatment abroad | c: the disease cannot be treated in the Federation;successful treatment is possible in the country of referral;under the conditions and in the manner of special regulations
+35.2 | p | OSO | have the right to use health care abroad while working or staying abroad | c: under the conditions and in the manner of special regulations
+36.1 | p | insured person (čl. 16 items 1 to 7, 16 and 17) | (item 1) has the right to pay compensation (naknada plaće) during temporary incapacity for work because of illness or injury, or while placed in a health care institution for treatment or medical examination | q: @1 | r: čl. 16
+36.1 | p | insured person (čl. 16 items 1 to 7, 16 and 17) | (item 2) has the right to pay compensation when unable to work because of certain treatment or medical examination | c: it cannot be done outside the insured person's working hours | q: @2 | r: čl. 16
+36.1 | p | insured person (čl. 16 items 1 to 7, 16 and 17) | (item 3) has the right to pay compensation when isolated as a carrier of infection or because of an infection in the surroundings | q: @3 | r: čl. 16
+36.1 | p | insured person (čl. 16 items 1 to 7, 16 and 17) | (item 4) has the right to pay compensation when designated to accompany a patient sent for treatment or a medical examination to the nearest place | q: @4 | r: čl. 16
+36.1 | p | insured person (čl. 16 items 1 to 7, 16 and 17) | (item 5) has the right to pay compensation when designated to nurse a sick spouse or child | c: under the conditions prescribed by this Law | q: @5 | r: čl. 16
+= 36.1 | one norm for each of the five items
+36.2 | d | INS | pay compensation belongs only for the days for which pay or pay compensation would be due under the labour regulations
+36.3 | p | insured person (on unpaid leave) | is entitled to pay compensation only after the unpaid leave ends | c: the incapacity began during the unpaid leave;it still exists when the leave ends
+37 | p | INS | has the right to the pay compensation of čl. 36 from the first day of the temporary incapacity for work and for as long as it lasts | q: Naknada plaće...spriječenost traje. | r: čl. 36
+37 | d | temporary incapacity for work (privremena spriječenost za rad) | lasts until the chosen doctor or the medical commission finds that fitness for work is restored, or until a final decision of the competent body under the pension and disability insurance regulations establishes disability | q: Privremena spriječenost za rad traje...postoji invalidnost. | r: ZPIO
+38.1 | p | INS | is entitled to pay compensation for at most 30 days after the employment or the activity by personal work ended | c: the employment or activity ended during the temporary incapacity for work;exception in paragraph 2 | v: period_days_max=30 | r: čl. 38 st. 2
+38.2 | p | INS | is entitled to pay compensation also after the employment ended, until fitness for work is restored or a final assessment of fitness for work or disability is given, but not longer than 12 months | c: the incapacity is caused by an injury at work or an occupational disease | v: period_months_max=12 | r: čl. 38 st. 1
+39.1 | d | INS | has no right to pay compensation if the insured person: (item 1) knowingly causes the temporary incapacity for work | q: @1
+39.1 | d | INS | has no right to pay compensation if the insured person: (item 2) deliberately prevents recovery or training | q: @2
+39.1 | d | INS | has no right to pay compensation if the insured person: (item 3) receives pay or performs another activity | q: @3
+39.1 | d | INS | has no right to pay compensation if the insured person: (item 4) without good reason does not answer the call for a medical examination by the chosen doctor | q: @4
+39.1 | d | INS | has no right to pay compensation if: (item 5) the chosen doctor or the Institute's controller or other authorised person finds that the insured person does not follow the instructions for treatment, or the insured person leaves the place of residence without the chosen doctor's approval | q: @5
+39.1 | d | INS | has no right to pay compensation if the insured person: (item 6) does not tell the chosen doctor of the illness within three days after it began | v: deadline_days=3, deadline_from=beginning of the illness | q: @6
+= 39.1 | one norm for each of the six indents
+39.2 | d | INS | is not entitled to pay compensation from the moment the circumstances of paragraph 1 arose and for as long as they last | r: čl. 39 st. 1
+40.1 | d | base for pay compensation (osnovica za naknadu) | is the pay paid to the insured person for the month before the month in which the case giving the right occurred
+40.2 | d | base for pay compensation (osnovica za naknadu) | is the average pay paid in the Canton for the corresponding month | c: the insured person had no pay in the month before the month of the case
+40.3 | o | EMP | adjust the base of paragraphs 1 and 2 to the average rise of pay of those employed by the employer | c: the insured person has received pay compensation without interruption for more than three months;the rise is greater than 5 %;PASSIVE | v: period_months_min=3, percent_min=5 | r: čl. 40 st. 1;čl. 40 st. 2
+40.4 | p | INS | is entitled to the adjusted pay compensation of paragraph 3 from the first day of the month after three months of uninterrupted compensation | c: the condition for raising the compensation is met | r: čl. 40 st. 3
+40.5 | o | UV | prescribe by a general act more closely how the base of paragraph 3 is assessed | r: čl. 40 st. 3
+41.1 | d | pay compensation (naknada plaće) | is at least 80 % of the base and not lower than the minimum pay valid for the month for which it is assessed | v: percent_min=80
+41.2 | d | pay compensation (naknada plaće) | is 100 % of the base: (item 1) during temporary incapacity for work because of an injury at work or an occupational disease | v: percent=100 | q: @1
+41.2 | d | pay compensation (naknada plaće) | is 100 % of the base: (item 2) during temporary incapacity for work because of illness and complications caused by pregnancy and childbirth | v: percent=100 | q: @2
+41.2 | d | pay compensation (naknada plaće) | is 100 % of the base: (item 3) during temporary incapacity for work because of a transplantation of living tissue and organs for the benefit of another person | v: percent=100 | q: @3
+= 41.2 | one norm for each of the three items
+41.3 | c | UV | set the amount and the highest amount of the pay compensation paid from the Institute's funds
+42.1 | p | OSO | have the right to compensation of the travel costs connected with using health care
+42.2 | d | travel costs of čl. 42 st. 1 | do not include transport by ambulance | r: čl. 42 st. 1
+43 | p | OSO | (item 1) have the right to compensation of travel costs when sent to a doctor or a health care institution in the nearest place | c: the place where they work or have residence or stay has no doctor of the right specialty or no health care institution | q: @1 | r: čl. 42
+43 | p | OSO | (item 2) have the right to compensation of travel costs when the chosen doctor sends or calls them to a place outside the place of work, residence or stay | q: @2 | r: čl. 42
+= 43 | one norm for each of the two indents
+44.1 | d | compensation of travel costs (naknada putnih troškova) | is due for the shortest distance to the doctor or the health care institution, in the amount of the cost of public transport | r: čl. 42 st. 1
+44.2 | p | OSO | is approved appropriate transport or compensation for its use | c: there is no public transport, or the insured person's health requires another kind of transport
+44.3 | o | UV | adopt implementing regulations on the amount, criteria and manner of using the compensation of travel costs of paragraphs 1 and 2 | r: čl. 44 st. 1;čl. 44 st. 2
+45.1 | p | companion of the insured person (pratitelj) | has the right to compensation of travel costs | c: in the doctor's assessment the insured person urgently needs a companion during the journey;in the case of čl. 43 | r: čl. 43
+45.2 | d | LAW | children up to 15 years of age are taken to need a companion | v: age_years_max=15
+46.1 | p | INS | have the right to compensation for funeral costs
+46.2 | o | UV | adopt implementing regulations on the amount, conditions and manner of using the compensation for funeral costs
+47.1 | d | rights from compulsory health insurance | can be exercised only by a person whose status of insured person is established
+47.2 | c | ZAV | establish the status of insured person, which is proved by a duly certified health card (zdravstvena iskaznica)
+48.1 | o | any person (all natural and legal persons) | deliver to the Institute all data on the registration and deregistration of insured persons | c: for the exercise of rights and duties from compulsory health insurance and the issue of the health card | r: čl. 47 st. 2
+48.2 | p | any person (not registered) | request the Institute to establish the status of insured person | c: the legal or natural person did not file the registration of paragraph 1 | r: čl. 48 st. 1
+48.3 | o | ZAV | issue a written decision (rješenje) and deliver it to the person who filed the registration and to the interested person | c: the Institute does not accept the registration, or establishes the status of insured person on another basis
+48.4 | p | party | start an administrative dispute (upravni spor) against the decision on appeal | c: 'rješenja donesenog po žalbi': the article mentions no appeal before this paragraph;čl. 56 provides for two instances within the Institute | r: čl. 56
+48.5 | d | status of insured person | is lost when the circumstances on which it was acquired cease
+49.1 | c | DOC | establish temporary incapacity for work
+49.2 | o | DOC | report the assessment of paragraph 1 to the insured person, the employer and the Institute | r: čl. 49 st. 1
+49.3 | p | insured person, employer, and controller or other authorised person of the Institute | object (prigovor) to the chosen doctor's assessment | v: deadline_hours=48, deadline_from=notification of the assessment | r: čl. 49 st. 1
+49.4 | c | MCO | decide on the objection, by a decision that is final (konačno) | r: čl. 49 st. 3
+49.5 | o | competent supervisor of čl. 49 st. 6 | supervise during the temporary incapacity for work and while pay compensation is used | r: čl. 49 st. 6
+49.6 | c | CON | carry out the supervision of the previous paragraph | q: Nadzor iz prethodnog stavka vrši kontrolor ili druga ovlaštena osoba Zavoda | r: čl. 49 st. 5
+49.6 | c | EMP | carry out the supervision for the time for which it pays the compensation from its own funds | q: pravna odnosno fizička osoba za vrijeme za koje ona isplaćuje naknadu plaće na teret svojih sredstava. | r: čl. 49 st. 5
+50.1 | o | EMP | (item 1) calculate and pay pay compensation from its own funds for the first 42 days of sick leave, and while the insured person is abroad where the employer sent them | c: reference as printed: 'iz članka 16. točke 1. i 2.' (presumably čl. 36 st. 1 items 1 and 2, which regulate pay compensation) | v: period_days=42 | q: @1 | r: čl. 16
+50.1 | o | company for the professional rehabilitation and employment of disabled persons, or legal or natural person | (item 2) calculate and pay pay compensation from its own funds for the work of an insured person who is a disabled worker, for the first seven days of sick leave | c: reference as printed: 'iz članka 16. točke 1. i 2.' (presumably čl. 36 st. 1 items 1 and 2, which regulate pay compensation) | v: period_days=7 | q: @2 | r: čl. 16
+= 50.1 | one norm for each of the two items
+50.2 | c | employer (competent body) | set the amount of the pay compensation of paragraph 1 by a general act | r: čl. 50 st. 1
+50.3 | o | EMP | calculate and pay the compensation also after 42 or 7 days of sick leave, at the cost of the Institute | v: period_days=42, period_days_disabled_worker=7 | r: čl. 50 st. 1
+50.4 | o | ZAV | refund the pay compensation paid under paragraph 3 | v: deadline_days=45, deadline_from=receipt of the request for a refund | r: čl. 50 st. 3
+51.1 | o | ZAV | bear the pay compensation of čl. 36 items 3 to 5 from the first day the right is used | r: čl. 36 st. 1
+51.2 | o | EMP | calculate and pay the pay compensation of paragraph 1 | q: Naknadu plaće iz stavka 1. ovog članka obračunava i isplaćuje pravna, odnosno fizička osoba | r: čl. 51 st. 1
+51.2 | o | ZAV | refund the compensation paid | v: deadline_days=45, deadline_from=receipt of the request for a refund | q: Zavod obvezan vratiti...zahtjeva za povrat.
+51.3 | o | UV | adopt implementing regulations on the manner of exercising the right to the pay compensation of paragraph 1 | r: čl. 51 st. 1
+52 | o | EMP | calculate and pay from its own funds the pay compensation for an injury at work or an occupational disease, until the insured person is fit for work or a final decision on disability is given | c: except in bankruptcy, when the Institute pays | q: Naknadu plaće...invalidnosti osiguranika
+52 | o | ZAV | pay the compensation for an injury at work or an occupational disease | c: bankruptcy proceedings (stečajni postupak) over the employer | q: u slučaju stečajnog postupka kada naknadu isplaćuje Zavod.
+53.1 | o | employer and cantonal health insurance institute | decide on the right to pay compensation without a formal decision, after the assessment of the chosen doctor or the medical commission of the Institute | q: O pravu na naknadu plaće...bez donošenja formalnog rješenja
+53.1 | o | employer and cantonal health insurance institute | issue a written decision (rješenje) | c: the insured person asks for it | q: dužni izdati pismeno rješenje ako to osiguranik traži.
+53.2 | p | INS | object (prigovor) to the competent body of the Institute | c: the employer did not set the pay compensation in the manner, amount and time limits of this Law and its implementing regulations
+53.3 | o | ZAV | secure the payment of the compensation until the final decision | q: Do donošenja konačne odluke...stavak 2. ovog zakona | r: čl. 40 st. 2
+53.3 | o | EMP | return the compensation paid | v: deadline_days=30, deadline_from=receipt of the compensation for temporary incapacity for work | q: pravna odnosno fizička osoba dužna vratiti isplaćenu naknadu...spriječenost za rad.
+54.1 | o | DOC | send the insured person to the competent body of pension and disability insurance | c: the sick leave lasts 6 months without interruption, or 12 months in total with interruptions for the same illness within two calendar years | v: period_months=6, period_months_interrupted=12, period_years=2 | q: Ako bolovanje traje...invalidskog osiguranja
+54.1 | o | PIO | give the assessment of fitness for work and disability | v: deadline_days=60, deadline_from=receipt of the chosen doctor's proposal | q: donosi ocjenu radne sposobnosti...izabranog doktora medicine.
+54.2 | p | INS | has the right to pay compensation until 14 months of uninterrupted temporary incapacity for work, at the cost of the Institute, or of the employer in the case of čl. 52 | v: period_months_max=14 | r: čl. 52
+54.3 | o | ZAV | go on paying the pay compensation | c: the pension and disability insurance body did not give the assessment within the time limit of paragraph 1 | q: Ako nadležno tijelo...naknadu plaće osiguraniku | r: čl. 54 st. 1
+54.3 | o | PIO | refund the compensation paid to the Institute | c: it did not give the assessment within the time limit of paragraph 1 | v: deadline_days=30, deadline_from=receipt of the request for a refund | q: nadležno tijelo mirovinskog i invalidskog osiguranja obvezno vratiti...zahtjeva za povrat. | r: čl. 54 st. 1
+54.4 | p | cantonal health insurance institute (representative; predstavnik Zavoda) | take part as a member in the work of the pension and disability insurance body for the assessment of fitness for work and disability
+55.1 | o | Institute or employer paying the compensation | stop the payment of the pay compensation | c: the facts of čl. 39 are found to exist | r: čl. 39
+55.2 | c | controller or other authorised person of the Institute or of the employer paying the compensation | issue the act stopping the payment, on the basis of the opinion of the chosen doctor who established the incapacity | r: čl. 55 st. 1
+55.3 | o | controller or other authorised person of the Institute or of the employer paying the compensation | issue the act in writing in two copies, one handed to the insured person and one, with a report, to the Institute or to the employer paying the compensation | v: count=2 | r: čl. 55 st. 2
+55.4 | p | INS | request that the Institute or the employer that paid the compensation settle the matter by a decision (rješenje) | c: the payment was stopped by the act of paragraph 2 | v: deadline_days=3, deadline_from=service of the act | r: čl. 55 st. 2
+55.5 | c | competent body of the Institute, or employer that paid the compensation | decide on resuming the payment | c: at the request of the insured person;the conditions for it are met
+56.1 | p | OSO | have a two-instance decision procedure within the Institute, to protect the rights from this Law | c: in a procedure the insured person started
+56.2 | d | second-instance decision of the Institute | is final (konačno) | q: Drugostupanjsko rješenje Zavoda je konačno
+56.2 | p | party | start an administrative dispute before the competent court against the second-instance decision | q: protiv njega se može pokrenuti upravi spor pred nadležnim sudom.
+57 | o | authority | apply the administrative procedure act when deciding on rights from health insurance | c: unless this Law provides otherwise | r: ZUP
+58.1 | p | OSO | have the right to a free choice of doctor of medicine and doctor of dentistry of primary health care | c: in exercising the right to health care from compulsory health insurance under this Law
+58.2 | p | INS | have the right to a free choice of the insurance institute for extended health insurance | c: in accordance with the law;with the prior consent of the contribution payer and of the insurance institute that carries out extended health insurance
+58.3 | o | OSO | choose the doctor of medicine and the doctor of dentistry of primary health care for at least one year | v: period_years_min=1
+58.4 | o | cantonal minister of health (županijski ministar zdravstva) | adopt implementing regulations on the manner of exercising the right to a free choice of doctor of medicine and doctor of dentistry of primary health care
+59 | o | OSO | (item 1) compensate the Institute for damage | c: received benefits on the basis of untrue or inaccurate data that the person knew or had to know to be such, or in another unlawful way, or in a larger scope than due | q: @1
+59 | o | OSO | (item 2) compensate the Institute for damage | c: received benefits because a change affecting the loss or scope of the right was not reported;the person knew or had to know of the change ('jemorala' as printed) | q: @2
+= 59 | one norm for each of the two items
+60.1 | o | ZAV | claim compensation for the damage from the person who caused the illness, injury or death of the insured person
+60.2 | o | PFO | answer for damage that a worker caused to the Institute at work or in connection with work | c: in the cases of paragraph 1;unless it is proved that the worker acted as was due | r: čl. 60 st. 1
+60.3 | o | ZAV | claim the damage also directly from the worker | c: in the cases of paragraph 2;the damage was caused deliberately | r: čl. 60 st. 2
+60.4 | o | legal or natural person and its worker | answer for the damage jointly and severally (solidarno) | c: the Institute claims the damage from both
+61 | o | OSO | return a sum paid from the Institute's funds that the person had no right to | c: in accordance with the Law on Obligations | r: ZOO
+62.1 | o | ZAV | claim compensation for damage from the legal or natural person: (item 1) data on facts on which the acquisition or scope of rights depends were not given, or were untrue or inaccurate | q: @1
+62.1 | o | ZAV | claim compensation for damage from the legal or natural person: (item 2) the payment was made on untrue or inaccurate data in the report of a worker's start of work | q: @2
+62.1 | o | ZAV | claim compensation for damage from the legal or natural person: (item 3) the payment was made because changes affecting a worker's rights, or the worker's end of work, were not reported, or were reported after the time limit | q: @3
+= 62.1 | one norm for each of the three items
+62.2 | o | insured person (who must file reports or give data themselves) | compensate the Institute for the damage | c: in the cases of paragraph 1;the report was not filed or untrue data were given | r: čl. 62 st. 1
+62.3 | o | PFO | answer for the damage of paragraph 1 | c: unless they prove that in the circumstances they acted as was due | q: Za štetu u slučajevima iz stavka 1. ovog članka odgovaraju...kako je trebalo | r: čl. 62 st. 1
+62.3 | o | insured person (who must file reports or give data themselves) | answer for the damage of paragraph 2 | c: knew or had to know that the data were untrue or inaccurate, or knew or had to know of a change affecting the loss or scope of rights and did not report it | q: osigurane osobe u slučajevima iz stavka 2. ovog članka odgovaraju...nisu prijavile. | r: čl. 62 st. 2
+63.1 | o | ZAV | claim compensation for damage from the legal or natural person | c: the illness, injury or death of a worker arose because measures of safety at work or other measures protecting citizens were not taken
+63.2 | o | ZAV | claim compensation for damage from the legal or natural person | c: a worker started work without the prescribed prior medical examination;an examination later finds that the person was not fit for the job
+64 | o | ZAV | claim the damage of čl. 60 also directly from the insurance company with which the persons are insured against liability for damage to third parties | c: under the regulations on compulsory insurance of this risk | r: čl. 60
+65.1 | o | ZAV | claim the damage of čl. 60 caused by the use of a motor vehicle directly from the insurance company with which the person who caused it has compulsory liability insurance | r: čl. 60
+65.2 | o | ZAV | claim the damage caused by a vehicle used or driven by a person who had no authority for it
+65.3 | o | ZAV | claim the damage from the insurance company that carries out motor liability insurance in the place where the damage arose | c: the damage was caused by a vehicle with no insurance contract or by an unknown vehicle
+65.4 | o | OSG | pay the compensation as if an insurance contract had been concluded | c: in the case of paragraph 3 | r: čl. 65 st. 3
+66.1 | o | ZAV | claim the damage caused by a vehicle with foreign registration from any insurance company with its seat in the Canton | c: there is a valid international document or proof of insurance for the vehicle
+66.2 | o | insurance company (seat in the place where the damage arose) | compensate damage caused by a vehicle of foreign registration | c: the vehicle is not covered by motor liability insurance
+67 | o | ZAV | claim compensation for damage in the cases of this Law even if the damage arose by paying benefits that belong to the insured person by right from the Institute's funds
+68 | o | authority | apply the Law on Obligations and the special regulations on compensation for damage when establishing the right to compensation for damage caused to the Institute | c: PASSIVE | r: ZOO
+69.1 | d | claims for damages under this Law | become time-barred with the time limits of the Law on Obligations | r: ZOO
+69.2 | d | limitation period (rokovi zastare) | (item 1) in the cases of čl. 59 and čl. 62 st. 1 runs from the day the decision establishing that the benefit paid was not due, or was due in a smaller scope, became final (konačno) | q: @1 | r: čl. 59;čl. 62 st. 1
+69.2 | d | limitation period (rokovi zastare) | (item 2) in the cases of čl. 60 and 63 runs from the day the decision recognising the right to the benefit became enforceable (izvršno) | q: @2 | r: čl. 60;čl. 63
+69.2 | d | limitation period (rokovi zastare) | (item 3) in other cases, where compensation is claimed for single benefits of čl. 65, runs from the day each benefit was paid | q: @3 | r: čl. 65
+= 69.2 | one norm for each of the three items
+70.1 | o | ZAV | call the person who must compensate the damage, stating the evidence, to compensate it within a set time limit | c: it is established that damage arose
+70.2 | o | ZAV | realise the claim by a lawsuit before the competent court | c: the damage is not compensated within the set time limit
+70.3 | p | ZAV | charge default interest at the rate prescribed by the Law on Obligations from the day the damage arose | r: ZOO
+70.4 | x | ZAV | recover damages by stopping or withholding a cash compensation the insured person is entitled to in connection with rights from health insurance | c: without the express consent of the insured person
+71.1 | d | funds for rights from compulsory health insurance | are secured from: (item 1) contributions from the pay of workers employed by a legal or natural person | q: @1
+71.1 | d | funds for rights from compulsory health insurance | are secured from: (item 2) contributions on the income of persons carrying out an economic or non-economic activity by personal work | q: @2
+71.1 | d | funds for rights from compulsory health insurance | are secured from: (item 3) contributions from pensions, disability benefits and other compensations of pension and disability insurance | q: @3
+71.1 | d | funds for rights from compulsory health insurance | are secured from: (item 4) contributions for unemployed persons | q: @4
+71.1 | d | funds for rights from compulsory health insurance | are secured from: (item 5) the contribution paid on permanent cash aid and for persons placed in social protection institutions | q: @5
+71.1 | d | funds for rights from compulsory health insurance | are secured from: (item 6) contributions from income from independent show business, issuing records, audio and video cassettes, and on tickets of sports, show and other public cultural events | q: @6
+71.1 | d | funds for rights from compulsory health insurance | are secured from: (item 7) contributions on income from copyright, patents and technical improvements | q: @7
+71.1 | d | funds for rights from compulsory health insurance | are secured from: (item 8) the additional contribution for using health care abroad | q: @8
+71.1 | d | funds for rights from compulsory health insurance | are secured from: (item 9) contributions from farming income, other income from farming and rent for farmland | q: @9
+71.1 | d | funds for rights from compulsory health insurance | are secured from: (item 10) contributions of persons who pay the contribution themselves | q: @10
+71.1 | d | funds for rights from compulsory health insurance | are secured from: (item 11) compensations for the health care of family members of workers employed abroad and of foreign pensioners and their family members | q: @11
+71.1 | d | funds for rights from compulsory health insurance | are secured from: (item 12) the budget of the Canton and the municipalities | q: @12 | r: čl. 79
+71.1 | d | funds for rights from compulsory health insurance | are secured from: (item 13) the personal share of insured persons in the costs of health care | q: @13 | r: čl. 80
+71.1 | d | funds for rights from compulsory health insurance | are secured from: (item 14) income from donations, aid, fees, interest, premiums and other income | q: @14
+= 71.1 | one norm for each of the fourteen items
+71.2 | o | ZAV | keep and record the funds of paragraph 1 separately | c: PASSIVE | r: čl. 71 st. 1
+72.1 | o | PFO | secure in full the funds for the rights of čl. 31 for an injury at work and an occupational disease of the insured person | r: čl. 31
+72.2 | o | PFO | reinsure against the risk of paragraph 1 | r: čl. 72 st. 1
+73.1 | d | funds of compulsory health insurance | are secured at the Institute and at the Federal Institute of insurance and reinsurance, in line with their purposes
+73.2 | o | UV | set the yearly plan of income and expenditure for compulsory health insurance, starting from the funds available, the health care standard and the programme of measures | c: with the consent of the cantonal minister
+73.3 | o | ZAV | take the measures needed to secure additional funds | c: the funds available are not enough to cover the expenditure of compulsory health insurance
+74.1 | o | CP | apply the regulations on citizens' taxes to the base and the manner of calculating and paying the contribution from the pay of workers and insured persons equated with them | c: PASSIVE
+74.2 | c | ASM | set by its regulations the base and the manner of calculating and paying the contributions of čl. 71 st. 1 items 3 to 14 | c: on the proposal of the Institute | r: čl. 71 st. 1
+75.1 | c | ASM | set the rates of the contributions of čl. 71 | c: on the proposal of the Institute;with the consent of the Government of the Canton | r: čl. 71
+75.2 | o | UV | set the plan of funds needed for compulsory health insurance, which is the basis for the decision of paragraph 1, starting from the health care standard and the programme of measures | r: čl. 75 st. 1
+76.1 | o | contribution payer (company or other legal or natural person carrying out an economic or non-economic activity) | (item 1) calculate and pay the contribution for employed workers and insured persons equated with them, persons elected or appointed to functions in bodies of state or judicial power in the Federation, the Canton or a municipality, persons working under a contract under the labour regulations, persons sent to school, professional training, postgraduate or doctoral studies or practical work, persons in professional functions in religious and other registered associations, volunteers, and the additional contribution for health care abroad | q: @1
+76.1 | o | contribution payer (pension and disability insurance institute) | (item 2) calculate and pay the contribution for beneficiaries of pensions and of other rights from pension and disability insurance | q: @2
+76.1 | o | contribution payer (employment institute) | (item 3) calculate and pay the contribution for persons temporarily unemployed and registered with it | q: @3
+76.1 | o | contribution payer (social protection institute; Zavod za socijalnu zaštitu) | (item 4) calculate and pay the contribution for persons receiving permanent cash aid and persons placed in social protection institutions | q: @4
+76.1 | o | contribution payer (company, other legal person or investor of the works) | (item 5) calculate and pay the contribution for persons in public and other works | q: @5
+76.1 | o | contribution payer (person employed abroad) | (item 6) calculate and pay the contribution for family members with residence in the Canton | c: NOB | q: @6
+76.1 | o | contribution payer (competent administrative body in the Federation or the Canton) | (item 7) calculate and pay the contribution for members of the Army of the Federation, of the Federal Ministry of Internal Affairs (FMUP) and of the cantonal police | q: @7
+76.1 | o | contribution payer (competent body of the cantonal administration) | (item 8) calculate and pay the contribution for students ('sudionike odnosno studente' as printed) not insured on another basis, and for pupils and students doing practical work connected with classes | q: @8
+76.1 | o | contribution payer (competent administrative body of the Canton or the municipality) | (item 9) calculate and pay the contribution for socially endangered persons not insured on another basis, and for the persons of čl. 16 item 15 and čl. 21 items 1, 2 and 3 | c: reference as printed: 'članka 16. točka 15. i članka 16.' (the item meant by the second 'članka 16.' is not printed) | q: @9 | r: čl. 16;čl. 21
+76.1 | o | contribution payer (giver of the scholarship) | (item 10) calculate and pay the contribution for foreign citizens and stateless persons in schooling or professional training | c: unless the scholarship contract provides that they pay it themselves | q: @10
+76.1 | o | contribution payer (insured farmer who heads the farming household) | (item 11) pay the contribution for themselves and the members of the farming household | q: @11
+76.1 | o | contribution payer (copyright agency, citizens' or professional association, sports federation or event organiser) | (item 12) calculate and pay the contribution for participants in sports, cultural and other public events, for members of their associations who carry out a professional or other activity or earn income through them, and for top athletes ranked by the Olympic Committee or an association of athletes at the level of the Federation | q: @12
+= 76.1 | one norm for each of the twelve items
+76.2 | o | contribution payer (other persons) | pay the contribution themselves on the basis of the Institute's calculation
+77.1 | p | ZAV | inspect the business books, financial documents and other records of contribution payers | c: to check that the funds for compulsory health insurance are calculated and paid correctly
+77.2 | o | ZAV | monitor the regular collection of the contribution from all contribution payers
+77.3 | o | ZAV | set by its general act how the control of paragraphs 1 and 2 is carried out | r: čl. 77 st. 1;čl. 77 st. 2
+77.4 | d | CP | has the further use of health care under this Law interrupted, except emergency medical aid | c: it is established that the payer did not pay the contribution
+77.5 | d | right to use health care | is fully restored on the day all due and unpaid funds are settled with the Institute | c: in accordance with the Law on Obligations | r: ZOO
+77.6.1 | o | Tax Administration (Porezna uprava) | order the contribution payer by a decision (rješenje) to pay the contribution, and set the time limit | c: established debts of the contribution;one of the two ways of paragraph 6 | q: obvezniku obračuna i uplate doprinosa se rješenjem...treba izvršiti.
+77.6.1 | d | decision of the Tax Administration ordering the payment of the contribution | is an enforceable document for the collection of monetary claims, and an appeal does not postpone its enforcement | q: Žalba na rješenje...novčanih potraživanja.
+77.6.2 | o | ZAV | call the contribution payer to pay the due and unpaid funds within a set time limit | c: established debts of the contribution;one of the two ways of paragraph 6 | q: Zavod poziva obveznika...sredstva Zavodu
+77.6.2 | o | ZAV | realise the claim by a lawsuit before the competent court | c: the funds are not paid within the time limit asked for | q: ukoliko ista ne budu...nadležnog suda.
+78.1 | o | organisation authorised for payment operations (organizacija ovlaštena za obavljanje platnog prometa) | collect the unpaid contribution with interest by transfer from the payer's account to the Institute's account | c: at the Institute's request;on the basis of an enforceable payment order or an enforceable court decision
+78.2 | d | collection of the contribution | becomes time-barred in five years, not counting the year in which the duty to pay fell due until its end | v: period_years=5
+79.1 | c | ASM | approve the funds from the budget of the Canton of čl. 71 st. 1 item 12, and the legislative body of the municipality those from its budget, on the request set by the governing board of the Institute | c: starting from the plan of funds needed for compulsory health insurance | r: čl. 71 st. 1
+79.2 | d | funds of čl. 79 st. 1 | secure: (item 1) the cover of increased costs of health care caused by larger deviations from the planned funds | c: because of certain extraordinary or other aggravated conditions | q: @1 | r: čl. 79 st. 1
+79.2 | d | funds of čl. 79 st. 1 | secure: (item 2) the cover of health care costs of persons over 65 outside the level of compulsory health insurance | c: because of certain extraordinary or other aggravated conditions | v: age_years_min=65 | q: @2 | r: čl. 79 st. 1
+79.2 | d | funds of čl. 79 st. 1 | secure: (item 3) the cover of the pay compensation of čl. 51 st. 1 | q: @3 | r: čl. 51 st. 1
+79.2 | d | funds of čl. 79 st. 1 | secure: (item 4) the cover of health care costs of persons whose residence is unknown | q: @4 | r: čl. 79 st. 1
+79.2 | d | funds of čl. 79 st. 1 | secure: (item 5) the cover of the costs of treating drug addiction and of emergency medical aid | c: where the increased costs are justified | q: @5 | r: čl. 79 st. 1
+79.2 | d | funds of čl. 79 st. 1 | secure: (item 6) funds for scientific research and statistical research in health of interest to the Canton and for the health information system of the Canton | q: @6 | r: čl. 79 st. 1
+= 79.2 | one norm for each of the six indents
+80.1 | p | UV | set by regulations the personal share of insured persons for certain forms of using health care | c: with the consent of the cantonal ministry of health | r: čl. 71 st. 1
+80.2 | o | UV | take into account, when adopting the regulations on the amount, criteria and manner of the share, the social circumstances of insured persons, their contribution to compulsory health insurance and the funds available | c: PASSIVE: the body that adopts the regulations under paragraph 1 | r: čl. 80 st. 1
+81.1 | d | ZAV | is a legal person with the rights, duties and responsibility prescribed by this Law and its statute
+81.2 | p | ZAV | associate with other cantonal health insurance institutes | c: with the prior consent of the Government of the Canton and the Government of the Federation
+82.1 | d | statute of the Institute | prescribes in particular the organisation of the Institute, the rights, duties and responsibilities of the management bodies, the publicity of work, the manner of doing expert administrative, legal and similar work, and other matters prescribed by the law that matter for its work
+82.2 | c | UV | adopt the statute of the Institute | c: with the consent of the legislative body of the Canton
+83.1 | o | ZAV | set up an expert service for expert, administrative and other work
+83.2 | o | ZAV | organise the expert service so that the Institute's activity runs undisturbed, rationally and successfully | r: čl. 83 st. 1
+83.3 | c | RAV | adopt the rulebook on the internal organisation of the expert service | c: with the consent of the Government of the Canton
+84 | d | ZAV | has a giro account (žiro-račun)
+85 | c | ZAV | (item 1) carry out the policy of developing and improving the health care secured by compulsory health insurance | q: @1
+85 | c | ZAV | (item 2) plan and collect the funds of compulsory health insurance and pay the services to health care institutions and private health workers | q: @2
+85 | c | ZAV | (item 3) do the work connected with the rights of insured persons, see to their lawful and timely exercise and give expert help | q: @3
+85 | c | ZAV | (item 4) contract with health care institutions and private health workers | q: @4 | r: čl. 32
+85 | c | ZAV | (item 5) set the criteria, manner of use and amount of the compensation of travel costs and of funeral costs | q: @5 | r: čl. 44;čl. 46
+85 | c | ZAV | (item 6) set the amount and the highest amount of the pay compensation at the Institute's cost, and how its base is adjusted during temporary incapacity for work | q: @6 | r: čl. 40;čl. 41 st. 3
+85 | c | ZAV | (item 7) take part in drafting, and carry out, international social insurance treaties in the part on compulsory health insurance | q: @7
+85 | c | ZAV | (item 8) calculate the debts and claims of health insurance costs and do other work under these treaties | q: @8
+85 | c | ZAV | (item 9) do the work connected with health care abroad | q: @9 | r: čl. 35
+85 | c | ZAV | (item 10) supervise and financially control the operation of health care institutions and private health workers | q: @10
+85 | c | ZAV | (item 11) draft the bylaws and general acts on rights from compulsory health insurance that the competent bodies of the Canton or the Institute adopt | q: @11
+85 | c | ZAV | (item 12) give the cantonal minister of health an opinion on the founding of health care institutions and the start of private practices of health workers, for their inclusion in the basic network of health care | q: @12
+85 | c | ZAV | (item 13) regulate other questions connected with rights from compulsory health insurance | q: @13
+= 85 | one norm for each of the thirteen indents
+86.1 | c | UV | manage the Institute | c: čl. 88 st. 1 says in the same words that the director manages it | r: čl. 88 st. 1
+86.2 | c | GOV | appoint the governing board of the Institute, which has five members | c: on the proposal of the cantonal minister of health | v: count=5
+86.3 | o | GOV | elect and appoint the members of the governing board on the basis of a competition | c: in accordance with the federal law on ministerial, government and other appointments;PASSIVE | r: ZMI
+86.4 | c | GOV | appoint the president of the governing board when appointing its other members
+86.5 | o | UV | take decisions within its competence by more than half of the total number of members
+86.6 | d | statute of the Institute | sets the scope of work, powers and responsibilities of the governing board
+87.1 | c | UV | (item 1) set the programme of activity and of measures promoting compulsory health insurance, set the policy of using its funds, and give guidelines for the expert service | q: @1
+87.1 | c | UV | (item 2) adopt the statute, with the consent of the legislative body of the Canton, and other general acts the law empowers it to adopt ('olašteno' as printed) | q: @2 | r: čl. 82 st. 2
+87.1 | c | UV | (item 3) propose the contribution rates for compulsory health insurance | c: in accordance with the law | q: @3 | r: čl. 75 st. 1
+87.1 | c | UV | (item 4) adopt the financial plan and the final account | q: @4
+87.1 | c | UV | (item 5) decide on securing supplementary funds and on covering possible losses | q: @5
+87.1 | c | UV | (item 6) discuss the yearly report on the work of the Institute and its expert service | q: @6
+87.1 | c | UV | (item 7) consider the report on the control of the kind, scope and quality of the health services provided | q: @7
+87.1 | c | UV | (item 8) carry out extended health insurance | c: it was introduced by a decision of the legislative body of the Canton | q: @8 | r: čl. 14
+87.1 | c | UV | (item 9) cooperate with other cantonal insurance institutes, the Federal Institute of insurance and reinsurance and other bodies and organisations, and appoint representatives in other organisations | q: @9
+87.1 | c | UV | (item 10) do other work for which the law, bylaws, general and other acts empower it | q: @10
+= 87.1 | one norm for each of the ten indents
+87.2 | p | UV | set up boards and commissions for certain tasks
+88.1 | c | RAV | manage the Institute | c: čl. 86 st. 1 says in the same words that the governing board manages it | r: čl. 86 st. 1
+88.2 | c | GOV | appoint and dismiss the director of the Institute | c: on the proposal of the cantonal minister of health;in accordance with the law on ministerial, government and other appointments | r: ZMI
+89 | o | ZAV | have a reserve formed by setting aside at least 5 % of the total expenditure of the past year | v: percent_min=5 | q: Zavod ima pričuvu...protekloj godini.
+89 | c | UV | supervise the use of the reserve | q: Nadzor nad korištenjem pričuve obavlja Upravno vijeće Zavoda.
+90 | d | reserve of the Institute (pričuva) | serves current liquidity and the cover of losses | q: Sredstva pričuve služe...pokriće gubitaka
+90 | p | ZAV | use the reserve for commercial loans | c: PASSIVE | q: mogu biti korištena za komercijalne pozajmice.
+91 | o | canton (Županija) | cover the losses of the Institute from its budget, as liquidity aid, in the missing amount | c: the Government of the Canton finds that the losses arose from objective circumstances
+92.1 | o | ZAV | keep records, to secure the data needed for compulsory health insurance and for the supervision of the exercise of its rights
+92.2 | o | UV | adopt implementing regulations on the manner and place of keeping, form, content and time limits of the records and on those who must keep them
+93 | c | competent body of the cantonal administration (nadležno tijelo uprave Županije) | supervise the legality of the Institute's work
+94.1 | o | ZAV | submit to the Government and the Assembly of the Canton a report on its work for the past year, at least once a year | v: deadline_date=30 April of the current year, count_per_year_min=1
+94.2 | o | ZAV | deliver a report on its work also during the year | c: at the request of the Government or the Assembly of the Canton
+95 | x | PFO | (item 1) not calculate or not pay the contribution for compulsory health insurance from the pay of workers | c: OFF | v: fine_min_km=500, fine_max_km=2000 | q: @1 | r: čl. 76 st. 1
+95 | x | PFO | (item 2) not calculate or not pay the additional contribution for health care abroad | c: OFF | v: fine_min_km=500, fine_max_km=2000 | q: @2 | r: čl. 76 st. 1
+95 | x | PFO | (item 3) not report to the Institute an injury at work or an occupational disease of a worker within the time limit prescribed by the law | c: OFF | v: fine_min_km=500, fine_max_km=2000 | q: @3 | r: čl. 25 st. 3
+95 | x | PFO | (item 4) prevent the inspection and supervision and the financial control of operation | c: OFF | v: fine_min_km=500, fine_max_km=2000 | q: @4 | r: čl. 77 st. 1
+= 95 | one norm for each of the four items
+96.1 | x | legal person (pravna osoba) | (item 1) not calculate or not pay the contribution for beneficiaries of pensions and of other rights from pension and disability insurance | c: OFF | v: fine_min_km=500, fine_max_km=2000 | q: @1 | r: čl. 76 st. 1
+96.1 | x | legal person (pravna osoba) | (item 2) not calculate or not pay the contribution for unemployed persons who are duly registered | c: OFF | v: fine_min_km=500, fine_max_km=2000 | q: @2 | r: čl. 76 st. 1
+96.1 | x | legal person (pravna osoba) | (item 3) not calculate or not pay the contribution for persons placed in social protection institutions and persons receiving permanent cash aid | c: OFF | v: fine_min_km=500, fine_max_km=2000 | q: @3 | r: čl. 76 st. 1
+= 96.1 | one norm for each of the three items
+96.2 | x | responsible person (odgovorna osoba u pravnoj osobi) | commit the offences of paragraph 1 | c: OFF | v: fine_min_km=250, fine_max_km=500 | r: čl. 96 st. 1
+97 | x | natural person (fizička osoba) | (item 1) not pay the contribution for compulsory health insurance that the person must pay themselves | c: OFF | v: fine_min_km=500, fine_max_km=2000 | q: @1 | r: čl. 76 st. 2
+97 | x | natural person (fizička osoba) | (item 2) prevent the inspection and supervision and the financial control of operation | c: OFF | v: fine_min_km=500, fine_max_km=2000 | q: @2 | r: čl. 77 st. 1
+= 97 | one norm for each of the two items
+98 | x | insured person (farmer or farming household; poljoprivrednik, odnosno poljoprivredno kućanstvo) | (item 1) not pay the contribution for compulsory health insurance | c: OFF | v: fine_min_km=250, fine_max_km=400 | q: @1 | r: čl. 76 st. 1
+98 | x | insured person (farmer or farming household; poljoprivrednik, odnosno poljoprivredno kućanstvo) | (item 2) not deliver to the competent legal person the data on the registration and deregistration of the insured person | c: OFF | v: fine_min_km=250, fine_max_km=400 | q: @2 | r: čl. 48
+= 98 | one norm for each of the two items
+99.1 | x | PFO | (item 1) not deliver to the Institute all data on the registration and deregistration of the insured person | c: OFF;the list has only this item | v: fine_min_km=300, fine_max_km=1500 | q: @1 | r: čl. 48
+= 99.1 | the list has one item, which the norm carries
+99.2 | x | responsible person (odgovorna osoba u pravnoj osobi) | commit the offence of paragraph 1 | c: OFF | v: fine_min_km=250, fine_max_km=500 | r: čl. 99 st. 1
+100 | x | DOC | (item 1) find that an insured person has the right to sick leave when there is no basis for it | c: OFF | v: fine_min_km=1000, fine_max_km=2000 | q: @1 | r: čl. 49 st. 1
+100 | x | DOC | (item 2) not send the insured person to the competent body of pension and disability insurance for the assessment of fitness for work and disability | c: OFF | v: fine_min_km=1000, fine_max_km=2000 | q: @2 | r: čl. 54 st. 1
+= 100 | one norm for each of the two indents
+101 | x | OSO | (item 1) knowingly exceed the temporary incapacity for work ('svjesno prekoračila'), deliberately prevent recovery or training, perform another activity, without good reason not answer the call for a medical examination by the chosen doctor, not follow the instructions for treatment, leave the place of residence without the doctor's permission, or not tell the chosen doctor of the illness within three days after it began | c: OFF;čl. 39 st. 1 has 'svjesno prouzroči' (knowingly causes) where this item has 'prekoračila' (exceeded) | v: fine_min_km=250, fine_max_km=400, deadline_days=3, deadline_from=beginning of the illness | q: @1 | r: čl. 39
+101 | x | OSO | (item 2) obtain compensation of travel costs connected with treatment without a legal basis | c: OFF | v: fine_min_km=250, fine_max_km=400 | q: @2 | r: čl. 43
+101 | x | OSO | (item 4, as printed; there is no item 3) use the document proving the status of insured person contrary to this Law and the regulations adopted under it | c: OFF | v: fine_min_km=250, fine_max_km=400 | q: @3 | r: čl. 47
+= 101 | one norm for each of the three items, printed 1, 2 and 4
+102 | o | competent authority (mjerodavni organi) | adopt the regulations needed to carry out this Law | v: deadline_months=6, deadline_from=entry into force of this Law
+103.1 | d | OSO | persons who began to exercise rights before this Law entered into force exercise them under this Law from the day it enters into force | c: transitional
+103.2 | p | OSO | go on using the right recognised under the earlier regulations, as if they met the conditions of this Law, for as long as the illness and the need for treatment last | c: transitional;persons of paragraph 1 who do not meet the conditions of this Law for the right | r: čl. 103 st. 1
+104 | o | any person (all legal and natural persons exercising rights and duties from compulsory health insurance) | bring their operation into line with this Law | v: deadline_months=6, deadline_from=entry into force of this Law
+105 | d | LAW | enters into force on the eighth day from its publication in Narodne novine Hercegbosanske županije
+@ criteria
+1 | d | RB | sets closer criteria for founding a pharmacy as a health care institution in primary health care in the Canton
+2.1 | p | municipality, canton, domestic or foreign natural or legal person | found a pharmacy as a health care institution, in all forms of ownership
+2.2 | c | Assembly (županijska Skupština) | found a pharmacy health care institution owned by the Canton
+2.3 | c | municipal council (općinsko vijeće) | found a pharmacy health care institution owned by the municipality
+3 | p | PHI | organise within it these organisational units: a branch (ogranak ljekarne), a depot (depo), a galenic laboratory (galenska laboratorija)
+4.1 | x | PHI | start work before the Ministry issues a decision that the prescribed conditions of premises, equipment and staff are met
+4.2 | c | MR | issue the decision of paragraph 1 | r: čl. 4 st. 1
+5.1 | o | FOU | found a pharmacy in accordance with geographic and demographic criteria | c: PASSIVE;exception in čl. 7 | r: čl. 7
+5.2 | p | FOU | found one pharmacy for the supply of medicines per 3,000 inhabitants | c: PASSIVE | v: population=3000, count_max=1
+5.3 | p | FOU | found two pharmacies for the supply of medicines | c: in municipalities, towns or urban and rural areas with more than 3,000 and fewer than 8,000 inhabitants;AMD;PASSIVE | v: population_min=3000, population_max=8000, count_max=2, applies_from=2019-03-12 | q: U općinama...osnivanje dvije ljekarne
+5.3 | p | FOU | found each further pharmacy for every further 4,000 inhabitants, starting from 8,000 inhabitants | c: AMD;PASSIVE | v: population_per_further_pharmacy=4000, population_min=8000, applies_from=2019-03-12 | q: svaka sljedeća ljekarna...8.000 stanovnika.
+6.1 | x | FOU | place two pharmacies of čl. 5 less than 400 metres apart by the nearest road connection | c: PASSIVE;exception in čl. 7 st. 1 | v: distance_m_min=400 | r: čl. 5;čl. 7 st. 1
+6.2 | o | authorised person for geodetic work (ovlaštena osoba za obavljanje geodetskih poslova) | establish the distance between pharmacies by a geodetic measurement | c: in accordance with the regulations in force in this field | r: čl. 6 st. 1
+6.3 | o | FOU | obtain the geodetic measurement only if there is already a pharmacy in the same municipality or urban and rural area | c: PASSIVE | r: čl. 6 st. 2
+6.4 | d | RB | the geodetic measurement is not needed for the pharmacies of čl. 7 st. 1 | r: čl. 6 st. 2;čl. 7 st. 1
+7.1 | d | RB | the demographic and geographic criteria of čl. 5 and 6 do not apply to pharmacy health care institutions founded under čl. 2 st. 2 and 3 | r: čl. 5;čl. 6;čl. 2 st. 2;čl. 2 st. 3
+7.2 | d | RB | the exception of paragraph 1 does not cover branches of a pharmacy health care institution | r: čl. 7 st. 1
+8.1 | o | MZ | determine every calendar year the free locations in the Canton where pharmacies will be founded under the criteria of čl. 5 and 6, and the number of free locations for the pharmacies exempt from them under čl. 7 | v: deadline_date=1 February of the current year | r: čl. 5;čl. 6;čl. 7
+8.2 | c | MZ | give consent that a pharmacy may be founded at a location | c: after the locations of paragraph 1 are determined;on the prior request of the founder of the future pharmacy | r: čl. 8 st. 1
+8.3 | d | consent of čl. 8 st. 2 | is a precondition for starting the procedure of approving the work of the pharmacy | r: čl. 8 st. 2
+8.4 | x | FOU | found a pharmacy at a location without the prior consent of the Ministry given under paragraphs 1 and 2 | c: whether or not the pharmacy will be a contracted pharmacy under the health insurance law;PASSIVE | r: čl. 8 st. 1;čl. 8 st. 2;ZZO
+9 | d | RB | the federal rulebook on premises, equipment and staff of pharmacies applies as appropriate to the conditions of premises, equipment, expert literature and staff of the pharmacy health care institution and its organisational forms | c: as far as its provisions are not contrary to this Rulebook | r: FPR
+10.1 | c | MZ | establish whether the conditions of premises, equipment and staff for the work of the pharmacy health care institution are met | c: on a documented request
+10.2 | o | FOU | file the request for establishing that the conditions are met with the Ministry
+10.3 | d | RB | the provisions of the federal rulebook on the procedure and manner of verification apply as appropriate to the verification of the pharmacy health care institution | r: FPR;čl. 1
+11.1 | o | MR | appoint an expert commission of at least 3 members, which makes an on-site inspection at the applicant and assesses whether the conditions of premises, equipment and staff are met | c: after receipt of a duly documented request | v: count_min=3
+11.2 | o | EXC | consist of masters of pharmacy (magistri farmacije) | c: except the member appointed on behalf of the Ministry | r: čl. 11 st. 1
+11.3 | o | EXC | draw up a record (zapisnik), which is part of the documents on which the decision that the conditions are met is issued | r: čl. 11 st. 1
+11.4 | o | EXC | answer for the truth of the data in the record | r: čl. 11 st. 3
+11.5 | p | EXC | have the right to compensation for their work (the members) | q: Članovima stručnog povjerenstva pripada naknada za rad
+11.5 | c | MR | set the amount of the compensation of the commission's members by a decision | q: čiju visinu rješenjem utvrđuje Ministar.
+12 | c | MZ | issue the decision establishing that the conditions of premises, equipment and staff are met, or the decision refusing the request if it is unfounded | c: on a documented request;after the procedure set by the rulebook
+13.1 | o | PHI | notify the Ministry of changes in meeting the conditions on which the decision was issued | c: the changes arise while the pharmacy activity is carried out | v: deadline_days=30, deadline_from=day the change arose
+13.2 | o | MR | issue a decision establishing that the pharmacy health care institution ceases to work by force of law | c: it no longer meets the conditions of this Rulebook;in the case of paragraph 1 | r: čl. 13 st. 1
+14 | o | PHI | pharmacies are entered in the Register of verified pharmacies | c: PASSIVE;in accordance with the rulebook on the register | r: REG
+15 | d | RB | requests started at the Ministry before this Rulebook entered into force are completed under this Rulebook | c: transitional
+16 | d | RB | enters into force on the eighth day from its publication in Narodne novine Hercegbosanske županije
+@ hours
+1 | d | RB | regulates the beginning, end and distribution of working time in pharmacies that are health care institutions and in private-practice pharmacies with a contract with the health insurance institute of the Canton (together: ljekarne)
+2 | o | PH | provide health care by work in one, two or more shifts, by shifted working time, by stand-by (pripravnost) and by duty (dežurstvo)
+3.1 | d | full working time of the employee | is 40 hours a week | v: hours_per_week=40
+3.2 | d | weekly working time | is spread over six days, from Monday to Saturday | c: unless otherwise determined | v: days_per_week=6
+4 | o | PH | set the distribution of working time, or of the monthly total of hours, so that health care is available to insured persons on all days of the week
+5.1 | o | PH | organise work from Monday to Saturday, beginning at 8.00 and ending at 20.00 | c: PASSIVE | v: opening_hour=8, closing_hour=20
+5.2 | d | work on Saturday | counts into the weekly norm of 40 hours or the monthly total of hours and is organised by redistributing regular working time within one month | v: hours_per_week=40
+5.3 | o | PH | organise work in one or two shifts, with split working time according to the needs of insured persons | c: PASSIVE;čl. 2 also names more than two shifts | r: čl. 2
+6 | o | PH | set the working time by a general act in line with this Rulebook and other regulations, having regard to the activity of the pharmacy and its parts, the season and the needs of insured persons, and respecting the continuity, efficiency and availability of health care
+7.1 | o | PH | mark the beginning and end of its working time visibly and legibly on the entrance door | c: PASSIVE
+7.2 | o | head of the pharmacy (ravnatelj ljekarne) | check regularly that the working time is kept to
+7.3 | o | manager, head and holder of the private practice of the pharmacy (voditelj, ravnatelj i nositelj privatne prakse) | answer for keeping the working time records and for keeping to the working time set
+7.4 | x | health worker (zdravstveni radnik) | not keep to the working time set, which is a serious breach of work duty (teža povreda radne dužnosti)
+8.1 | c | head or holder of the private practice of the pharmacy (ravnatelj, odnosno nositelj privatne prakse) | determine the need for duty and stand-by of workers by the criteria of securing emergency medical aid or care in life-threatening conditions | c: taking into account the category of the health care institution, the kind of activity and the capacities available
+8.2 | d | stand-by (pripravnost) | is the time in which the worker is ready to answer the employer's call to work if the need arises, while not being at the workplace or at another place the employer set | q: Pripravnost je vrijeme...odredio poslodavac.
+8.2 | o | worker on stand-by (radnik u pripravnosti) | answer the employer's call without delay and come to the workplace at the latest within one hour | v: deadline_hours=1, deadline_from=the employer's call | q: Radnik koji je u pripravnosti...jednog sata.
+9 | o | PH | adopt a general act and a decision on the beginning, end and redistribution of working time | v: deadline_days=15, deadline_from=entry into force of this Rulebook
+10 | d | RB | enters into force on the eighth day from its publication in Narodne novine Hercegbosanske županije
+@ register
+1 | d | RB | regulates the content and keeping of the Register of verified pharmacies that are health care institutions and of pharmacies in private practice in the Canton (Registar)
+2.1 | d | Register of verified pharmacies (Registar) | contains: the name of the pharmacy health care institution, the name of the private-practice pharmacy, the address, municipality, telephone or fax and e-mail address, the number of the decision (on approval of work, on temporary suspension of work, on cessation of work), a remark, data on the responsible person (name, licence number, licence validity, working time), and the employed persons (name, professional qualification, licence number, licence validity)
+= 2.1 | the action holds every bullet of both levels of the list
+2.2 | d | form for entering data in the Register (Prilog 1) | is part of this Rulebook; it has a field for each item of paragraph 1 | r: čl. 2 st. 1;Prilog 1
+3 | o | MZ | keep the Register in electronic form
+4 | c | official (službenik Ministarstva rada, zdravstva, socijalne skrbi i prognanih) | enter, change, supplement and delete data in the Register
+5 | o | MZ | publish the Register on the official website of the Government of the Canton | c: PASSIVE | q: Registar se objavljuje...Hercegbosanske županije.
+5 | o | MZ | update the data in the Register every three months | c: PASSIVE | v: period_months=3 | q: Podaci u Registru ažuriraju se svaka tri mjeseca.
+6 | d | RB | enters into force on the eighth day from its publication in Narodne novine Hercegbosanske županije
+@ choice
+1.1 | d | RB | regulates how insured persons with residence in the Canton exercise the right to a free choice of doctor of medicine and doctor of dentistry of primary health care (izabrani doktor)
+1.2 | d | free choice of doctor (slobodan izbor doktora) | is the choice of a doctor, or the change of the chosen doctor, in line with the territorial organisation of health care and in the manner of this Rulebook
+2 | p | OSO | exercise the right to health care in the Canton in contracted health care institutions, under the health insurance law, the health care law, the law on patients' rights, duties and responsibilities and the regulations adopted under them | c: on the basis of modern medical doctrine, professional standards and norms, and in line with planned possibilities;the insured person fulfils their duties and responsibilities under those regulations;CUT: '[…]' stands for words that cannot be read | r: ZZO;ZZZ;ZPP
+3 | d | IZD | is: (item 1) a specialist in family medicine | c: CUT: the label of the item | q: @1 | r: čl. 1 st. 1
+3 | d | IZD | is: (item 2) a doctor of medicine or a specialist in another branch of medicine with special training in family medicine | c: CUT: the label of the item | q: @2 | r: čl. 1 st. 1
+3 | d | IZD | is: (item 3) a doctor of medicine or a specialist in general medicine | c: until the family medicine model is finally established;CUT: the label of the item | q: @3 | r: čl. 1 st. 1
+3 | d | IZD | is: (item 4) a specialist paediatrician for children up to 6 years of age | c: in areas where paediatricians are available;CUT: the label of the item | v: age_years_max=6 | q: @4 | r: čl. 1 st. 1
+4.1 | o | OSO | opt for only one chosen doctor of čl. 3 | v: count_max=1 | r: čl. 3
+4.2 | c | parent, guardian or social welfare institution in which the insured person is placed | choose the doctor for a minor or a person under guardianship | c: in accordance with this Rulebook | r: čl. 4 st. 1
+5.1 | p | OSO | choose a doctor of medicine in that doctor's surgery | c: has no chosen doctor of medicine;the highest number of insured persons prescribed by the general act on health care standards and norms and by the general act of the Institute is not yet filled;CUT
+5.2 | p | OSO | change the chosen doctor of medicine by filling in data on the statement on the choice or change of doctor (Izjava), in the surgery of the doctor they opt for | c: the earlier choice was made before the period the text states ('prije […]d godine dana': the scan cuts off the word before 'godine dana');čl. 8 st. 1 allows the change after one year from the choice | r: čl. 8 st. 1
+6 | o | nurse or medical technician (medicinska sestra/tehničar) | enter the insured person's data in the integrated health information system (IZIS), and give one copy of the completed and certified statement to the insured person, the second to the chosen doctor and the third to the competent regional office of the Institute | v: count=3 | q: Medicinska sestra/tehničar...tekstu: Zavod).
+6.2 | o | OSO | confirm by signature that the data entered are accurate, and when changing the chosen doctor state the reasons for the change
+6.3 | o | IZD | certify the statement by signature and facsimile and by the stamp of the contracted health care institution
+6.4 | o | cantonal health insurance institute (competent regional office; nadležni područni ured Zavoda) | deliver a copy of the statement to the contracted health care institution of the earlier chosen doctor at once after receiving the statement | c: by changing the chosen doctor the insured person also changes the contracted health care institution
+6.5 | o | UZU | organise the official transfer of the health record from the earlier to the newly chosen doctor at once, and at the latest within three days | v: deadline_days=3, deadline_from=receipt of the copy of the statement
+6.6 | o | competent person (nadležna osoba) | inform the insured person at once, explain the reasons and direct the person on further steps | c: the completed and certified statement cannot be recorded in IZIS
+7 | p | OSO | receive health care from the newly chosen doctor from the date the data of the statement are recorded and certified | c: the circumstances of čl. 6 st. 6 did not arise | r: čl. 6 st. 6
+8.1 | p | OSO | change the chosen doctor after one year from the day of the choice, by filling in data on the statement taken from the contracted health care institution | v: period_years_min=1
+8.2.a | p | OSO | change the chosen doctor also within one year | c: only in the cases of items a) to f): changes the place of residence or stay (proof: extract from CIPS) | v: period_years_max=1
+8.2.b | p | OSO | change the chosen doctor also within one year | c: the chosen doctor stops working in the surgery or stops being a contracted doctor | v: period_years_max=1
+8.2.c | p | OSO | change the chosen doctor also within one year | c: the relations between the insured person and the chosen doctor are disturbed so that further treatment is not possible | v: period_years_max=1
+8.2.d | p | OSO | change the chosen doctor also within one year | c: the insured person opted for a chosen doctor who has more registered persons than the highest number set by special regulations | v: period_years_max=1
+8.2.e | p | OSO | change the chosen doctor also within one year | c: the insured person states in a written submission that they were recorded with the chosen doctor without their knowledge | v: period_years_max=1
+8.2.f | p | OSO | change the chosen doctor also within one year | c: the newly offered surgery is nearer to the place of residence than the surgery of the chosen doctor;paragraphs 3 and 4 name no procedure for this case | v: period_years_max=1 | r: čl. 8 st. 3;čl. 8 st. 4
+8.3 | d | change of the chosen doctor in the cases of čl. 8 st. 2 items a), b) and d) | is carried out in the manner of čl. 5 and 6 | r: čl. 8 st. 2;čl. 5;čl. 6
+8.4 | c | COM | decide whether the reasons for changing the chosen doctor are founded | c: in the cases of paragraph 2 items c) and e) | q: O osnovanosti razloga...direktor Zavoda. | r: čl. 8 st. 2
+8.4 | o | DHN | appoint to the Commission also a representative of the health care institution in which the chosen doctor is employed | q: Za člana Povjerenstva...izabrani doktor.
+8.4 | x | IZD | be a member of the Commission when it is the doctor who is being changed | c: in the sense of čl. 8 st. 2 and čl. 9 st. 1 b) | q: Član Povjerenstva ne može biti...alineja b). | r: čl. 8 st. 2;čl. 9 st. 1
+8.5 | o | COM | report its decision to the Institute | q: Povjerenstvo o svojoj odluci izvještava Zavod
+8.5 | o | ZHN | make the change of the chosen doctor in IZIS after receiving the decision | c: 'a sve u roku od osam dana': the eight days cover the Commission's decision too | v: deadline_days=8, deadline_from=receipt of the request | q: dužan po prijemu Odluke...prijema zahtjeva.
+8.6 | d | change of the chosen doctor | is carried out in the manner of čl. 5 and 6 | c: the reason for the change is found to be founded | r: čl. 5;čl. 6
+8.7 | p | OSO | appeal or object (žalba/prigovor) to the director of the Institute against the Commission's decision | v: deadline_days=15, deadline_from=receipt of the decision | q: U roku od 15 dana...direktoru Zavoda.
+8.7 | c | DHN | decide on the appeal, by a decision that is final and enforceable (konačna i izvršna) | q: U ovom postupku, odluka direktora je konačna i izvršna.
+9.1.a | p | IZD | refuse the insured person's choice | c: only in the cases of items a) and b): the number of insured persons who opted for the doctor exceeds the highest number set by a special regulation
+9.1.b | p | IZD | refuse the insured person's choice | c: only in the cases of items a) and b): the relations between the chosen doctor and the insured person are disturbed so that further treatment is not possible
+9.2 | o | IZD | enter the reason for the refusal in the column for it on the statement form, attach a signed statement explaining all the reasons, and inform the head of the contracted health care institution | c: refusal under paragraph 1 b) | r: čl. 9 st. 1 tač. b
+9.3 | x | IZD | refuse the choice only because the insured person is old, ill, immobile, an addict or mentally ill, or for other reasons not named in paragraph 1 | r: čl. 9 st. 1
+9.4 | c | COM | decide at first instance whether the reasons for the refusal are founded in the case of paragraph 1 b), and on the insured person's objection in the cases of paragraph 3; the director of the Institute decides at second instance | c: in accordance with čl. 8 st. 4 to 7 | r: čl. 9 st. 1 tač. b;čl. 9 st. 3;čl. 8 st. 4;čl. 8 st. 7
+9.5 | p | OSO | choose another doctor of medicine in the surgery in the manner and under the conditions of this Rulebook | c: the reasons for the refusal are founded under paragraph 4 | r: čl. 9 st. 4
+10 | d | OSO | is not taken to have changed the chosen doctor when a doctor who temporarily replaces the chosen doctor provides the health care | c: in line with the organisation within the contracted health care institution;during the chosen doctor's annual leave, sick leave, official travel or other temporary absence
+11 | d | RB | on its entry into force the rulebook on the free choice of doctor of medicine and doctor of dentistry, or family doctor, 7/07 and 9/12 is repealed
+12 | d | RB | enters into force on the eighth day from its publication in Narodne novine Hercegovačko-neretvanske županije

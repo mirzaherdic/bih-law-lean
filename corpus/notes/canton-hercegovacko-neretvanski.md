@@ -329,3 +329,12 @@ priority, `exemption_percent`, `unemployed_months_min`, `budget_share_percent_mi
   - children without parents (čl. 39a st. (3)): no amount is stated, and st. (5) names only st. (1) and (2);
   - fines of 20.000 to 50.000 KM and 3.000 to 7.000 KM (čl. 50, 51) beside the limits of the misdemeanour law; čl. 50 also fines a failure to secure rights that čl. 4, 10, 35 and 37 tie to the available funds;
   - the unique personal number in the register (čl. 47 tač. d) beside the data protection law.
+
+## Rulebook on the free choice of doctor (MH-3388)
+
+`pravilnik-o-nacinu-ostvarivanja-prava-na-slobodan-izbor-doktora-medicine-i-doktora-stomatologije` (10/18). Norms: `scripts/corpus/hbz_health_insurance_norms.py`; conventions:
+`corpus/conventions/health.md`, MH-3388.
+
+- **Cut-off text.** Quotes of čl. 2 to 6 keep the `[ ]` and `[…]` of the transcription. In čl. 5 st. 2 the word before 'godine dana' is lost, so its norm has no period; čl. 8 st. 1 has one year.
+  The four items of čl. 3 are counted by position, as their labels are lost.
+- **Procedure.** Čl. 8 st. 3 covers the cases a), b), d) and st. 4 the cases c), e); no paragraph names a procedure for case f) (a nearer surgery).
