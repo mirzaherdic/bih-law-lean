@@ -11,6 +11,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `docs/method/conflicts--two-decisions.md`: two laws that each ask for the decision, consent or form of another body.
 `docs/method/conflicts--pay-and-collective-agreements.md`: collective agreements against laws and decrees, and the state pay law's clause on earlier pay laws.
 `docs/method/conflicts--convictions.md`: what a criminal code lets follow from a conviction (state, RS, FBiH): bars on rights and posts.
+`docs/method/conflicts--lists-of-documents.md`: a bylaw's list of papers for a request against its law or the procedure law.
 `docs/method/conflicts--taxes-and-contributions.md`: taxes and contributions: the priority clause of the indirect tax procedure law, the RS laws on contributions and on profit tax.
 
 ## What counts as a conflict
