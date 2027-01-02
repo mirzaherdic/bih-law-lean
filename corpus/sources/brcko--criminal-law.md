@@ -65,3 +65,14 @@ Built by `scripts/corpus/brcko_judicial_commission_bylaws.py`; read on 2026-12-2
   (about half answer with an error), two web searches. The Assembly's register (skupstinabd.ba) has laws, resolutions and decisions, no bylaws of the Commission. The gazette's site (sg.skupstinabd.ba) asks for a login; bdcentral.net did not answer.
 - **Not found**: the instruction on the register and personal file of convicts (rulebook 4/12, čl. 27, 34); the other pages of 1/13.
 - **Left out**: the commissioners' pay (1/13, act no. 22, in 138020): money between the Commission and its helpers, no right of the convict.
+
+## First texts of the code and the procedure law, to date two articles (MH-3528)
+
+Read on 2027-01-02, not ingested. Both laws of 10/03 entered into force on 1 July 2003 (code čl. 395 of the consolidated text; procedure law čl. 434).
+
+- **Code 10/03 and its amendments** 6/05, 21/10, 9/13, 26/16, 13/17, 50/18: the Assembly's register, same folder as the consolidated text ('000 10-03 …', '0000 6-05 …', '0001 21-10 …', '0002 9-13 …', '001 26-16 …', '003 13-17 …', '004 50-18 …').
+  The file of 10/03 has the first articles of the procedure law at its end. 45/04 (High Representative, čl. 123) and the correction 52/11: the Prosecutor's Office of BiH.
+- **Procedure law 10/03 and its amendments** 48/04, 6/05 (two), 12/07, 14/07, 21/07: `tuzilastvobih.gov.ba/files/docs/zakoni/ZKP_BD/` (`ZKP_BD_10_03_bos.pdf`, `ZKP_BD_izmjene_i_dopune_48_04_bos.pdf` and so on), listed at
+  `?opcija=sadrzaj&kat=4&id=37` to `45`. **Not found there or in the register**: 19/07, 2/08, 17/09, 9/13.
+- **Code čl. 13 and procedure law čl. 210** have had the same rules since 10/03 (BIH-3998); only the wording of čl. 210 was edited by 33/13.
+- **Access**: the Prosecutor's Office refuses a bare `Mozilla/5.0` with 406; the `USER_AGENT` of `fetch_act.py` works.

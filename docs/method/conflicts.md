@@ -313,6 +313,8 @@ State Zakon o zaštiti i dobrobiti životinja (25/09) against the FBiH Zakon o l
 what another act (here the procurement law) forbids. An inference: prove the free permission as a control. It does not reach a provision that itself lets the other act's procedure be left out (BIH-0725).
 Nor 'Izuzetno od stava (1) … može izvršiti' where the article regulates the allowed act itself: whose certificate, by what procedure, how long (electricity law čl. 78; MH-2195, BIH-2390 to 2394, certified).
 An inference: prove the bare waiver as a control.
+So too 'bez obzira na zakon države' in a procedure law beside a code that lifts the same condition only for some cases (Brčko, offences abroad, čl. 210 st. 3 against čl. 13 st. 5, 6; MH-3528, BIH-3998, proved once): the power may lift only its own law's
+condition, and *specialis* points either way with what is compared. Prove each; without words that decide, the finding stays a `candidate`.
 
 ## The ban on means of catching in the FBiH nature law
 

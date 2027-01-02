@@ -96,5 +96,5 @@ investigative measures are no longer open for child pornography. A regression of
 
 ## 6. Next
 
-- Certification of BIH-3998: MH-3528.
+- Certification of BIH-3998: MH-3528 (proved once; cross-check MH-4030).
 - Execution against procedure, and the state code: MH-2831. K against the penal provisions of other Brčko laws: MH-2832.
