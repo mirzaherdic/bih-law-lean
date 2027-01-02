@@ -14,3 +14,12 @@ Act: `canton-sarajevo/odluka-o-pedagoskim-standardima-i-normativima-za-predskols
 - čl. 17 st. (1) cites 'tačka 5.3', which the act does not have. čl. 14 is headed 'od 6 mjeseci do 3 godine' but also covers older groups.
 - čl. 23 st. (1) and čl. 25 apply the act from the day it was made (10. 11. 2016), a week before its publication; 12/21 does the same.
 - čl. 15 st. (3) and (5) rest on the Pravilnik o sadržaju javnih isprava (46/23; its ingest is MH-3176) and the rulebook on the professional examination (12/00, 10/01, 22/04; not looked for).
+
+Norms (MH-3484): 242, every paragraph and item read. Read while extracting, also leads only:
+
+- Against the reduction by 2 of čl. 14 st. (2), the tables with a child with difficulties agree in most rows, but not in these: st. (3), 6th year of life, maximum 31+1 where the rule gives 30; st. (3), mixed group from 3 years, 20 (16-26+1) where it gives
+  21 (16-28); st. (6), 4th, 5th and 6th year of life, 3 fewer instead of 2.
+- čl. 15 st. (1) lets two nurses and no educator staff a group under 3 years with full-day stay; st. (6) speaks of nurses 'pored odgajatelja'. Compare the preschool law on who leads a group.
+- čl. 18 st. (1) b) and c): one server for 5 groups and one cleaner for 3, but also one 'should' be in every separate building.
+- čl. 20 st. (1) g) and st. (3) f), g) have no hours; the other items already add up to 40. čl. 22 st. (2) lets the work be redistributed.
+- čl. 21 names the Ministry of Education, Science and Youth, čl. 23 st. (1) the Ministry of Education and Science; the law has the Ministarstvo za odgoj i obrazovanje.

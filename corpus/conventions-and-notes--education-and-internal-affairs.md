@@ -30,6 +30,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | The Srednjobosanski kanton rulebook on the assessment of secondary school pupils (MH-2137; canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Cantonal education laws of Kanton Sarajevo (MH-220 …) | `conventions/education--cantons-ks-tk.md` |
 | Cantonal preschool and adult education laws of Kanton Sarajevo (MH-808 …) | `conventions/education--cantons-ks-tk.md` |
+| The Kanton Sarajevo standards of preschool education (MH-3484 …) | `conventions/education--cantons-ks-tk.md` |
 | Textbook, scientific research and student organisation laws of Kanton Sarajevo (MH-874 …) | `conventions/education--cantons-ks-tk.md` |
 | Cantonal education laws of Tuzlanski kanton (MH-166 …) | `conventions/education--cantons-ks-tk.md` |
 | The Tuzlanski kanton research bylaws (MH-1265: Službene novine TK 15/18 with 18/22, 16/18, 17/18 with 20/22 and 4/26, 18/18 with 3/26) | `conventions/education--cantons-ks-tk.md` |

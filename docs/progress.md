@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3484 · Extracted the norms of the Kanton Sarajevo preschool standards (46/16 with four amendments): 242 norms, all 82 paragraphs and 162 items read; candidate search filed as MH-3830.
 - 2027-01-02 · MH-3494 · Candidate search in the Bosansko-podrinjski kanton pedagogical standards for preschool education, within the act and against the preschool law and the state framework law: 12 candidates, BIH-4580 to 4591; certify MH-3836 to MH-3838
 - 2027-01-02 · MH-3497 · Extracted the norms of three Zapadnohercegovački kanton rulebooks: assessment of pupils (15/18, 24/26; 329), professional-pedagogical supervision (15/18; 92) and members of school boards (12/18, 13/18; 26); every paragraph, list item and table row has a norm. Leads in documentation/leads/mh-3497-zzh-school-rulebooks.md; candidate search filed.
 - 2027-01-02 · MH-3491 · Extracted the norms of the two Kanton Sarajevo rulebooks on adult education 12/26 (public documents 151, documentation and records 339), all 34 printed forms included; check_norms.py takes the forms' names. Search: MH-3833.

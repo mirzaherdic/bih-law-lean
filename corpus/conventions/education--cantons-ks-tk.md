@@ -57,6 +57,12 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   dashes, and the unlabelled definitions of the adult education law's čl. 4, are one norm per item on the paragraph; the
   contents of one document (a programme, a notice, a contract, a founding decision) are one norm with a `covered` record.
   Leads: `documentation/leads/mh-808-ks-education.md`.
+- The Kanton Sarajevo standards of preschool education (MH-3484: Odluka 46/16 with 12/21, 20/22, 35/24, 3/25; text in `scripts/corpus/ks_preschool_standards_norms.txt`, written by the script of the BPK ones, MH-3184) follow the preschool law (MH-808) and the
+  standards of USK and BPK (MH-435, MH-3184): group sizes are one `obligation` per row, with `count_special_needs*` for the column with a child with difficulties. A 40-hour week is one norm for the whole (`hours_per_week`) and one per item or field of work with its
+  hours (`hours_per_week_<task>`), every duty listed under it named in `action`, with a `covered` record; an item without printed hours has a condition. A qualification worded 'mogu biti / mogu obavljati lica' is a `definition`, one worded 'mora imati' an `obligation`.
+  Managing and centre staff the text only allows ('može imati', 'mogu se angažovati') is a `permission`. Further addressees: `these Standards (standardi i normativi)`, `preschool institution (home for children without parental care; …)`, `(institution for special
+  education; …)`, `(centre; centar)`, `(educational group; …)`, `assistant in the group (asistent u grupi)`, `educator (retrained; …)`. Value keys: `educator_count_alternative` / `nurse_count_alternative` (the second of two ways to staff a group),
+  `pedagogue_or_psychologist_count` (`_per_group`), `units_min` / `_above`, `workers_min`, `technical_workers_above`, `budget_km_above`, `sanitary_unit_count`, `<item>_count` with `groups`, `programme_hours_min` / `_max`, `percent_max`, `study_cycle_min`.
 - Textbook, scientific research and student organisation laws of Kanton Sarajevo (MH-874: Zakon o udžbenicima 31/19 with 34/20,
   33/21; Zakon o naučnoistraživačkoj djelatnosti 26/16; Zakon o studentskom organizovanju 11/10; Bosnian, Latin) use the
   MH-808 addressees, the ministry as each law names it (`ministry (Ministarstvo obrazovanja i nauke Kantona Sarajevo)` in the
