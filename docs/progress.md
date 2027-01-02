@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3508 · Extracted 427 norms of the seven HNK bylaws on higher education, scholarships and the education inspectors' card, every paragraph and item read; check_norms.py takes forms such as 'Obrazac UVUR-1'; candidate search filed as MH-3647.
 - 2027-01-02 · MH-3466 · RS rulebook on the Register of secondary schools 70/23: not ingested, recorded as unavailable. The Wayback Machine refused the one request for the Ministry's copy (HTTP 429), vladars.rs timed out, web search found no other copy, and the RS electronic register lists it as in force but not free. No retry or extraction issue.
 - 2027-01-02 · MH-3480 · Kanton Sarajevo: searched the norms for higher education 41/26 and the co-financing law 17/24; candidates BIH-4102 (groups of 50 against the one-teacher limit) and BIH-4103 (distance study), one schedule (ks-nvo-21).
 - 2027-01-02 · MH-3409 · Norms of the three conventions on money laundering and the financing of terrorism: UN 1999 (112), Council of Europe 141 (175) and 198 (297), every unit read; each duty says whether it binds the legislator, the authorities or only the relations between parties; further departures of the print from the English texts recorded in meta.json. Next: MH-3410

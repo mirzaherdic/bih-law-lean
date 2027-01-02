@@ -20,6 +20,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | Cantonal preschool, adult education and recognition laws of Srednjobosanski kanton (MH-767 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | The Srednjobosanski kanton rulebook on assessing teachers (MH-1222: 7/21 with 4/22, 6/23, 2/25; Bosnian, Latin) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| HNK bylaws on higher education, scholarships and the inspectors' card (MH-3508; text in scripts/corpus/hnk_higher_education_bylaws_norms.txt) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | HNK secondary school law (MH-779 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Cantonal education laws of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-211 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Cantonal preschool, adult education, recognition and education inspection laws of Zapadnohercegovački kanton (MH-795 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |

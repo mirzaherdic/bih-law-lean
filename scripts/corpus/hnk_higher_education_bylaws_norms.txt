@@ -1,0 +1,442 @@
+# Norms of seven HNK bylaws on higher education, scholarships and the inspectors' card, written by hand after reading each article (MH-3508).
+# Format and codes: scripts/corpus/hnk_higher_education_bylaws_norms.py.
+@ uredba-o-kriterijima-standardima-i-normativima-u-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu
+1 | o | HEI | comply with and meet the technical norms, work equipment, pedagogical standards and other provisions of the decree that set the criteria, standards and norms for higher education | c: it works in the territory of the canton | r: HEL čl. 18
+2.1 | d | DE | applies to all higher education institutions working in the territory of the canton, with their seat in the canton or outside it
+2.2 | o | HEI | use the premises, equipment and means intended for higher education in line with didactic conditions, the cantonal law on higher education and other regulations in force | c: PASSIVE | r: HEL
+3.1 | o | HEI | have premises that meet the requirements of hygienic and technical air conditioning, lighting, installations, protection against fire and lightning and the like laid down by general and special regulations | c: for carrying out higher education in the territory of the canton
+3.2 | o | HEI | secure for persons with disabilities (invalidne osobe) unhindered access and conditions for using the premises
+4 | o | HEI | own, rent or have been given for use the premises for higher education for as long as the cycles of study last and for at least two years after the end of the cycle of education | v: period_years_min=2
+5 | p | HEI | carry out parts of the curriculum in the premises of other institutions | c: regulated by a contract and established by the realisation of the study plan
+6 | o | HEI | secure at least 2.5 m² of space per student for the curricula of social sciences and humanities | q: =1 … =3 | v: area_m2_per_student_min=2.5
+6 | o | HEI | secure at least 3.5 m² of space per student for the curricula of natural, technical and biotechnical sciences | q: =1 … =4 | v: area_m2_per_student_min=3.5
+6 | o | HEI | secure at least 5 m² of space per student for the curricula of biomedicine and health | q: =1 … =5 | v: area_m2_per_student_min=5
+6 | o | HEI | secure at least 7 m² of space per student for the curricula of arts and sport | q: =1 … =6 | v: area_m2_per_student_min=7
+6 | o | HEI | secure at least 7 m² of space per employed member of the academic staff | c: employed with full working time by the norm | q: =1 … =7 … =8 | v: area_m2_per_employee_min=7
+6 | o | HEI | secure at least 7 m² of space per employed member of the administrative staff | c: employed with full working time | q: =1 … =9 … =10 | v: area_m2_per_employee_min=7
+6 | o | HEI | secure at least 0.5 m² of common multi-purpose space per student and employee | q: =1 … =11 … =12 | v: area_m2_per_person_min=0.5
+7 | o | HEI | secure the teaching aids and whatever else is needed to carry out the curriculum | q: Ustanova je obavezna...plana i programa.
+7 | o | HEI | set in the curriculum the list of teaching aids and equipment for teaching, on the basis of which the realisation of the study plan is established | q: Nastavnim planom i programom se obavezno...plana studija.
+8 | o | HEI | secure specially equipped space, in particular specialised workshops and laboratories | c: for carrying out specific contents of the curriculum
+9 | o | HEI | secure at least one computer and one projector in every classroom | q: =1 … =2 | v: computers_per_classroom_min=1, projectors_per_classroom_min=1
+9 | o | HEI | secure at least one computer per 300 students in the reading-room space | q: =1 … =3 | v: computers_min=1, per_students=300
+9 | o | HEI | secure at least one computer with internet access in an accessible place per 1000 students | q: =1 … =4 | v: computers_min=1, per_students=1000
+9 | o | HEI | secure at least one computer in the room of the representatives of the student body | q: =1 … =5 | v: computers_min=1
+9 | o | HEI | secure for the academic staff at least one computer with internet per person employed for an indefinite period and with full working time | q: =1 … =6 | v: computers_per_employee_min=1
+10.1 | o | HEI | secure a permanent internet connection, a network or a wireless connection
+10.2 | o | HEI | have the computers in computer classrooms, in the rooms for academic and non-academic staff and in the rooms of the students' representative bodies networked and with access to broadband internet
+10.3 | o | HEI | secure at the institution and each organisational unit at least three access points giving internet access to devices for wireless communication: in a suitable space in the building, in the room of the institution's body and in the reading-room space | c: PASSIVE | v: count_min=3
+10.4 | o | HEI | secure properly licensed system software on all computers
+11.1 | o | HEI | secure the rooms and equipment of the library and the library material needed for teaching, scientific research and artistic work
+11.2 | o | HEI | make the compulsory and additional literature available to students in the library
+11.3 | o | HEI | have in the library a publicly accessible catalogue of the library material and data on access to digital libraries and scientific databases
+11.4 | o | HEI | secure professional and scientific journals, at least two copies each from the fields of study for the cycles of study it carries out | v: count_min=2
+11.5 | o | HEI | secure in the library at least 5,000 library units per cycle of study | v: library_units_per_cycle_min=5000
+12 | o | HEI | have sanitary facilities for men and for women, with at least one cubicle per fifty students in one shift | v: cubicles_min=1, per_students=50
+13.1 | o | HEI | elect the academic staff in line with the provisions of the cantonal law on higher education | c: PASSIVE | r: HEL
+13.2 | o | HEI | have in permanent employment 50% of the teachers and associates for the compulsory and professional subjects closely tied to the field of study | v: percent=50
+13.3 | p | HEI | set by its own act the number of teachers and professional associates in permanent employment | c: for the study of medical and health sciences
+13.4 | o | HEI | enter into employment relationships in line with the law and its general acts | c: PASSIVE
+14.1.a | o | academic staff member (university; full professor, associate professor, docent) | teach 4 to 6 hours a week in lectures and other forms of teaching | c: within the 40-hour working week | v: hours_per_week_min=4, hours_per_week_max=6, working_week_hours=40 | q: =2
+14.1.a | o | academic staff member (university; lector, senior assistant, assistant) | teach 8 to 12 hours a week in lectures and other forms of teaching | c: within the 40-hour working week | v: hours_per_week_min=8, hours_per_week_max=12, working_week_hours=40 | q: =3
+14.1.b | o | academic staff member (college; professor, lecturer) | teach 4 to 8 hours a week in lectures and other forms of teaching | c: within the 40-hour working week | v: hours_per_week_min=4, hours_per_week_max=8, working_week_hours=40 | q: =2
+14.1.b | o | academic staff member (college; assistant) | teach 10 to 14 hours a week in lectures and other forms of teaching | c: within the 40-hour working week | v: hours_per_week_min=10, hours_per_week_max=14, working_week_hours=40 | q: =3
+14.2 | o | HEI | set by its act the distribution of work in the 40-hour working week (preparation, consultations, work in professional bodies, professional development and other) | v: working_week_hours=40
+15.1 | o | HEI | secure at least one worker for the library for every 500 students | c: except where čl. 15 st. 3 applies | v: count_min=1, per_students=500 | q: =1 … =2
+15.1 | o | HEI | secure at least one worker for administration for every 300 students | c: except where čl. 15 st. 3 applies | v: count_min=1, per_students=300 | q: =1 … =3
+15.2 | o | HEI | set by its act the number of workers and their competences for library, administrative, accounting and financial, technical and other work
+15.3 | p | HEI | set the number of workers of st. 1 by its own act, but not fewer than one worker each | c: in exceptional cases | v: count_min=1 | r: čl. 15 st. 1
+16.1 | o | HEI | keep groups at lectures to at most 80 students in the first and second year and 40 in the other years | c: subjects of natural, biotechnical and technical sciences;first and second cycle | v: students_max_years_1_2=80, students_max_other_years=40 | q: =2
+16.1 | o | HEI | keep groups at lectures to at most 70 students in the first and second year and 40 in the other years | c: subjects of biomedicine and health;first and second cycle | v: students_max_years_1_2=70, students_max_other_years=40 | q: =3
+16.1 | o | HEI | keep groups at lectures to at most 100 students in the first and second year and 80 in the other years | c: subjects of social sciences, humanities and sport;first and second cycle | v: students_max_years_1_2=100, students_max_other_years=80 | q: =4
+16.1 | o | HEI | keep groups at lectures to at most 30 students in the first and second year and 20 in the other years | c: subjects of arts;first and second cycle | v: students_max_years_1_2=30, students_max_other_years=20 | q: =5
+16.2 | o | HEI | keep groups at auditory or seminar exercises to at most 35 students | c: first and second cycle | v: students_max=35 | q: =2
+16.2 | o | HEI | keep groups at practical exercises to at most 20 students | c: first and second cycle | v: students_max=20 | q: =3
+16.2 | o | HEI | keep groups at practical exercises to at most 10 students and at clinical lectures to at most 5 | c: studies of biomedicine and health;first and second cycle | v: students_max=10, students_max_clinical=5 | q: =4
+16.2 | o | HEI | keep groups at exercises to at most 10 students | c: study of arts;first and second cycle | v: students_max=10 | q: =5
+16.2 | o | HEI | keep groups at exercises to at most 30 students | c: study of sport;first and second cycle | v: students_max=30 | q: =6
+17.1 | d | academic year (akademska godina) | consists of a winter and a summer semester, or of trimesters
+17.2 | o | HEI | carry out teaching in one semester for at least 15 weeks | c: PASSIVE | v: teaching_weeks_min_semester=15
+17.3 | o | HEI | keep the weekly load of full-time students at 20 hours at least and 30 hours at most in lectures and other forms of teaching | v: hours_per_week_min=20, hours_per_week_max=30
+17.4 | o | HEI | carry out for part-time students lectures and other forms of teaching of at least 20% of the obligations of full-time students set by the curriculum | c: PASSIVE | v: percent_min=20
+18.1 | o | HEI | regulate by its general act and the rulebook on the rules of study the conditions of transfer from a professional to a university study, from another institution and from one study to another within the institution
+18.2 | o | HEI | regulate in the same way as in st. 1 the transfer to a study from a university to a college | r: čl. 18 st. 1
+19.1 | o | HEI | set by its general act and the rulebook of study the criteria of direct enrolment or of holding an entrance examination
+19.2 | o | STF | enrol in a higher year of study by 1 October of the academic year | c: except where the senate allows enrolment until 15 October | v: deadline_date=10-01 | q: Upis redovnih studenata...1. oktobra akademske godine
+19.2 | c | SEN | decides on enrolment in a higher year of study until 15 October | c: exceptionally | v: deadline_date=10-15 | q: iznimno do 15. oktobra...senat Ustanove
+20 | o | HEI | carry out the study by a curriculum that it adopts and publishes before teaching starts | c: PASSIVE for carrying out the study | q: Studij se izvodi...početka izvođenja nastave
+20 | o | HEI | state in the curriculum the list of academic staff who teach, the place, start and end of teaching, the forms of teaching, the examination periods, the list of literature and other facts relevant for teaching | q: a obavezno sadrži popis...nastavni proces
+21 | p | HEI | allow top athletes and artists parts of the study of full-time students in the way its act prescribes for part-time students
+22 | p | HEI | set and allow by its general act and rulebook of study that exceptionally successful students finish the study in a time shorter than the prescribed length
+23 | d | teaching hour (nastavni sat) | lasts 45 minutes | v: lesson_minutes=45 | q: Nastavni sat traje 45 minuta
+23 | o | HEI | set the students' load by the curriculum | q: opterećenje studenata utvrđuje se nastavnim planom
+24.1 | o | HEI | check and grade knowledge during teaching and set the final grade at the examination | c: PASSIVE
+24.2 | x | academic staff member (senior assistant or assistant; viši asistent, asistent) | give lectures independently or hold examinations
+24.3 | o | HEI | regulate by the rulebook of study the taking of examinations (written, oral, practical and other), the system of preconditions, complaints against a grade, the procedure of repeating, the right to inspect examination results and other matters
+24.4 | d | examination periods (rokovi za polaganje ispita) | are the winter, summer and autumn examinations | v: count_per_year=3
+24.5 | p | HEI | set extraordinary examination periods by its general act
+24.6 | o | HEI | hold regular examination periods lasting up to 30 days, with at least two examination dates at least 14 days apart | c: PASSIVE | v: period_days_max=30, count_min=2, interval_days_min=14
+25.1 | o | HEI | set the final grade at the examination in numbers and in words | c: PASSIVE
+25.2 | p | ST | take the examination for the final grade four times | v: count_max=4
+25.3 | o | ST | take the examination the fourth time before an examination committee | v: attempt=4
+25.4 | d | grade (brojčana ocjena) | excellent (5), very good (4), good (3), sufficient (2) and insufficient (1) | c: alternative to the scale from ten to five | v: grade_min=1, grade_max=5 | q: =2
+25.4 | d | grade (brojčana ocjena) | ten (10), nine (9), eight (8), seven (7), six (6) and five (5) | c: alternative to the scale from five to one | v: grade_min=5, grade_max=10 | q: =3
+25.5 | d | ST | a student graded insufficient (1) or five (5) has not passed the examination | v: failing_grade_scale_5=1, failing_grade_scale_10=5 | q: Student ocijenjen nedovoljan (1) ili pet (5) nije položio ispit
+25.5 | x | HEI | enter the grade insufficient (1) or five (5) in the student's record book (indeks) | c: PASSIVE | q: ocjena se ne upisuje u indeks
+25.6 | d* | grade (brojčana ocjena) | compares with the ECTS system thus: excellent (5) A, very good (4) B, good (3) C, sufficient (2) D, insufficient (1) F or FX | c: the scale from five to one
+25.7 | p* | HEI | assess the students' success at examinations and other checks of knowledge by a system comparable with the ECTS system thus: a) excellent (10) A, b) above average (9) B, c) average (8) C, d) generally good (7) D, e) satisfactory (6) E, f) insufficient (5) F or FX | c: the scale from ten to five;PASSIVE
+25.8 | o | HEI | regulate in more detail by its general act and the rulebook of study the taking of examinations, the transfer of credits and of examinations not passed, the registration for examinations, the list of examinations taken and the final examinations
+26 | o | HEI | align its acts and regulate in them in more detail the criteria, standards and norms in line with the decree within ninety days of its entry into force | v: deadline_days=90, deadline_from=entry into force of the decree (2012-07-17)
+27 | d | DE | from its entry into force all earlier regulations on criteria, standards and norms for higher education cease to have effect in the canton | c: the text names none of them
+28 | d | DE | enters into force on the day of publication | c: published in 7/12 of 17. 7. 2012
+
+@ pravilnik-o-radu-komisije-maticara
+1 | d | RB | regulates the appointment of the registrar commission, the calendar of activities for adopting the founding act of a higher education institution, the time limit for checking the conditions, the date the institution starts work, the carrying out of tasks and the submission of the report | r: HEL čl. 15
+2 | c | MIN | decides on giving consent to the elaborate on the founding of a higher education institution | q: Ministarstvo obrazovanja...visokoškolske ustanove
+2 | o | FO | appoint the registrar commission | c: after the elaborate has been adopted | q: nakon usvojenog elaborata osnivač/i imenuje/u Komisiju
+3 | o | FO | appoint the registrar commission within thirty days at the latest | c: PASSIVE, čl. 2 and 5 name the founder | v: deadline_days=30, deadline_from=decision of the ministry giving consent to the elaborate
+4 | o* | FO | state in the act appointing the commission: 1. the name of the institution being founded; 2. the names of the commission's members with their title and occupation; 3. the time limit for adopting the founding act; 4. the commission's tasks; 5. the time limit for submitting the report | r: HEL čl. 15 st. 2
+5.1 | o | FO | appoint the commission with five members | v: count_members=5
+5.2 | o | FO | appoint the members from among teachers of a university or college in the scientific and professional field for which the institution is founded | c: PASSIVE, st. 1 names the founder | q: Članovi Komisije imenuju se...osniva visokoškolska ustanova
+5.2 | o | FO | appoint as one member, as a rule, a lawyer, who takes special care of legality | c: as a rule (u pravilu) | v: count=1 | q: jedan član Komisije je...provođenju zakonitosti
+6 | o | FO | adopt the founding act of the institution within sixty days at the latest | v: deadline_days=60, deadline_from=adoption of the elaborate on the founding | r: HEL čl. 16
+7 | o* | FO | state in the founding act: a) the founder or co-founder; b) the institution's name and seat; c) its activity; d) the funds for founding and starting work and how they are secured; e) the sources of and way of securing funds for work; f) adequate premises; g) the academic staff needed; h) the use of surplus income and the covering of a deficit; i) the institution's rights, obligations and liability in legal transactions; j) the person who represents it until a head is appointed, with powers and responsibilities; k) the time limit for adopting the statute and appointing the governing and managing bodies; l) other matters of importance for its work | r: HEL čl. 16 st. 2
+8.1 | o | FO | provide the rooms in which the commission holds its sessions
+8.2 | o | registrar commission member (oldest; najstariji član) | call the constituent session | q: Konstituirajuću sjednicu saziva najstariji član Komisije
+8.2 | o | RC | elect its president and deputy president at the constituent session | q: na istoj se bira predsjednik i njegov zamjenik
+9 | o | RC | adopt rules of procedure on the calling of and work at sessions, the pace of the work, the adoption of the report on its work and other matters
+10..a | c | RC | adopts the curriculum | r: HEL čl. 15 st. 3 tač. a
+10..b | c | RC | adopts the general act on the rules of study | r: HEL čl. 15 st. 3 tač. b
+10..c | c | RC | publishes the competition for and elects the teachers and associates for all narrower scientific or artistic fields or subjects for the planned years of study | c: in line with STD;čl. 15 st. 3 c) of the law names the uniform criteria for election adopted by the ministry besides the standards and norms | r: HEL čl. 15 st. 3 tač. c;STD
+10..d | c | RC | establishes the draft statute | r: HEL čl. 15 st. 3 tač. d
+10..e | c | RC | publishes the competition for and elects the members of the governing board | r: HEL čl. 15 st. 3 tač. e
+10..f | c | RC | proposes the number of students to be enrolled in the first year of study | r: HEL čl. 15 st. 3 tač. f
+10..g | c | RC | follows the fulfilment of the other conditions needed for the start and further work of the institution being founded | r: HEL čl. 15 st. 3 tač. g
+11 | o | RC | carry out the procedure of election, and apply the conditions, for scientific-teaching and artistic-teaching titles at a university and teaching and artistic titles at a college in line with čl. 62, 64, 69, 70, 71 and 74 of the law | c: PASSIVE, čl. 10 c) names the commission | r: HEL čl. 62;HEL čl. 64;HEL čl. 69;HEL čl. 70;HEL čl. 71;HEL čl. 74
+12.1 | o | RC | keep minutes of its work | c: PASSIVE
+12.2 | o | RC | state in the minutes the number, day and start of the session, the agenda, the names of absent members, the decisions, conclusions and whatever else matters for the founding and start of work of the institution
+13.1 | p | RC | work if a majority of all its members attends the session | v: fraction_above=1/2
+13.2 | d | decision of the registrar commission (odluka) | is valid when a majority of all the commission's members has voted for it | v: fraction_above=1/2
+14.1 | o | RC | submit a report when its tasks are done
+14.2 | o* | RC | state in the report: the curricula adopted; the rules of study; the list of teachers and associates elected; the draft statute; the proposed enrolment plan; how the conditions of STD are met; the proposed date for checking the conditions for work and of the start of work; whatever else matters for the founding and start of work | r: STD
+15.1 | o | RC | deliver the report on its work within sixty days at the latest | c: PASSIVE, čl. 14 names the commission | v: deadline_days=60, deadline_from=appointment of the commission
+15.2 | d | RC | ceases to work when the founder adopts the report on its work | r: HEL čl. 15 st. 4
+16 | o | FO | secure the funds for the commission's work | c: in line with financial regulations and special decisions of the ministry
+17 | d | RB | from its entry into force all earlier regulations on the work of the commission cease to have effect in the canton | c: the text names none of them
+18 | d | RB | enters into force on the eighth day after publication | v: in_force_days_after_publication=8 | c: published in 1/13 of 22. 2. 2013, in force 2013-03-02
+
+@ pravilnik-o-sadrzaju-i-nacinu-vodjenja-registra-visokoskolskih-ustanova-u-hercegovacko-neretvanskom-kantonu
+1 | d | RB | prescribes the contents and keeping of the Register of higher education institutions in the canton, its form, the procedure of entry, deletion and other matters of importance for keeping it | r: HEL čl. 38
+2.1 | d | REG | contains data on the licensed and accredited higher education institutions in the canton
+2.2 | c | MIN | keeps the Register | r: HEL čl. 38 st. 1
+3.1 | o | MIN | keep the Register in written and in electronic form | c: PASSIVE, čl. 2 names the ministry
+3.2 | o | MIN | issue an extract from the Register | c: on a written request
+4 | o | MIN | publish in the cantonal gazette, on the basis of the Register, the list of licensed and accredited higher education institutions and study programmes in the canton | c: PASSIVE
+5.1 | o | MIN | keep the written Register in a hard-bound book of A-4 format | c: PASSIVE, čl. 2 names the ministry | v: format=A-4
+5.2 | o | MIN | write on the label of the front page Bosna i Hercegovina, the ministry's name, the number under which the institution is kept, starting from the Roman number I and going on with II, III and so on for each following book, and the date from which the Register is kept | c: PASSIVE, čl. 2 names the ministry
+5.3 | d* | REG | contains data on: the serial number and date of keeping; the instructions for filling it in; the responsible persons and those who keep it; the ruling on entry in the Register; the ruling on entry in the court register; the institution; the changes to be entered; the organisational units; the founding act; the ruling that the conditions for the start of work are met; the work permit (licence); the consent to study outside the seat; the consent to organise study in the canton for an institution with its seat outside it; the code and name of the activity; the scientific fields; the study programmes; the ruling or certificate on the accreditation of the institution or study programme; status changes; the ruling withdrawing the licence; the finality of the ruling on a permanent ban of the institution, unit or programme; the deletion of the institution; notes; the dates of entry
+6.1 | o | HEI | submit to the ministry the request for entry in the Register on form UVUR-1 | c: it works in the territory of the canton | r: Obrazac UVUR-1
+6.2 | o* | HEI | attach to the request one certified copy each of the ruling on entry in the court register, the founding act, the statute and the list of study programmes with ECTS credits
+7.1 | o | MIN | enter institutions in the Register on the basis of the ruling that the conditions for starting work and carrying out higher education are met and of the work permit or licence obtained | c: PASSIVE, čl. 2 names the ministry | r: HEL čl. 17;HEL čl. 24;HEL čl. 25
+7.2 | o | MIN | enter a new study, study outside the seat and the founding of organisational units on the basis of the ruling that the conditions for starting work are met and of the work permit (licence) | c: PASSIVE, čl. 2 names the ministry | q: Upis novog studija...dozvole za rad-licence
+7.2 | o | HEI | submit the request for such an entry on form UPPVUR-2 | c: a new study, study outside the seat or a new organisational unit is to be entered;PASSIVE | r: Obrazac UPPVUR-2 | q: zahtjev za upis podnosi se...sastavni dio ovog Pravilnika
+7.3 | o | MIN | issue a ruling on entry in the Register to an institution that meets the conditions and has the acts of st. 1 | r: čl. 7 st. 1
+7.4 | o | MIN | issue a ruling refusing the request | c: the institution does not meet the conditions for entry | q: Ukoliko visokoškolska ustanova...odbijanju zahtjeva
+7.4 | d | ruling refusing entry in the Register (rješenje o odbijanju zahtjeva) | is final in the administrative procedure (konačno) | q: koje je konačno u upravnom postupku
+8 | o | HEI | enter the activity of higher education in the court register on the basis of the ruling that the conditions for carrying out higher education are met and of the work permit (licence)
+9 | o | HEI | inform the ministry of a change of the data the Register contains, on the form for entering changes, within thirty days at the latest | c: it is entered in the Register;the text does not say from when the time limit runs | v: deadline_days=30 | r: Obrazac UPPVUR-2
+10 | o | MIN | enter data in the Register in indelible documental ink or with a documental ballpoint pen | c: PASSIVE, čl. 2 names the ministry | q: Upis podataka...hemijskom olovkom.
+10 | o | MIN | enter the data for each institution separately | c: PASSIVE, čl. 2 names the ministry | q: Podaci za svaku...posebno.
+11.1 | o | MIN | correct an entry by crossing out the wrong text with a red pencil so that it stays legible and writing the correct text in the free space above or below it | c: PASSIVE, čl. 2 names the ministry
+11.2 | o | REO | certify the correction by signature, writing the date of the correction beside the corrected text or in the column for notes
+12 | o | MIN | delete from the Register on the basis of a decision to cease carrying out the activity | c: PASSIVE, čl. 2 names the ministry | q: =1 … =2
+12 | o | MIN | delete from the Register on the basis of a ruling on deletion from the court register | c: PASSIVE, čl. 2 names the ministry | q: =1 … =3
+12 | o | MIN | delete from the Register on the basis of a ruling withdrawing the work permit (licence) | c: PASSIVE, čl. 2 names the ministry | q: =1 … =4
+13 | o | MIN | delete the entry of an institution or study programme by crossing out all its data with two parallel diagonal lines | c: PASSIVE, čl. 2 names the ministry | q: Brisanje upisa...studijski program.
+13 | o | MIN | write in the column for notes that the institution has been deleted and the number and date of the ruling on which the deletion rests | c: PASSIVE, čl. 2 names the ministry | q: U rubriku „napomena“...izvršeno brisanje.
+14 | d | RB | from its entry into force all earlier regulations on the contents and keeping of the Register cease to have effect in the canton | c: the text names none of them
+15 | o | MIN | set up the Register within six months of the rulebook's entry into force | v: deadline_months=6, deadline_from=entry into force of the rulebook (2013-02-22)
+16 | d | RB | enters into force on the day of publication | c: published in 1/13 of 22. 2. 2013
+F: | d | form (Obrazac; the book of the Register) | label: the Register's name, its number and the period from and to which it is kept | q: #1
+F: | o | REO | enter the data in the Register | q: 1. Upis podataka...ovlaštena osoba. | r: čl. 11 st. 2
+F: | o | REO | enter the data in indelible documental ink or with a ballpoint pen | c: čl. 10 asks for a documental ballpoint pen;PASSIVE | q: #4 | r: čl. 10
+F: | o | REO | correct an entry by crossing out the wrong text with a red pencil so that it stays legible and writing the correct text above or below it, with signature and date beside the corrected text | c: where space is lacking, in the column for notes | q: #5 | r: čl. 11
+F: | o | REO | write on the label of the front page I, and II, III and so on once a book has been filled, and the date from which the Register is kept | c: PASSIVE | q: #6 | r: čl. 5 st. 2
+F: | o | REO | enter in the data on certification of the Register the number and date from the ministry's register of documents | c: PASSIVE | q: #7
+F: | d | serial number in the Register (redni broj) | differs from page to page and is a single one for each higher education institution | q: #8
+F: | o | REO | write in the column for the name of an act the name of the act the institution has delivered | c: the act fits by its contents (number, date and name of the institution that issued it);PASSIVE | q: #9
+F: | o | REO | enter the data on accreditation in the order in which they arose | c: PASSIVE | q: #10
+F: | o | REO | enter in the column for notes particulars and data that do not fit in the other columns | c: PASSIVE | q: #11
+F: | o | REO | enter in the column for the date the dates of the institution's entry and of changes in the Register | c: PASSIVE | q: #12
+F: | x | any person | tear pages out of the Register | c: PASSIVE | q: #13
+F: | d | form (Obrazac; the book of the Register) | data on certification: document number and date; table of responsible persons: serial number, minister, start and end of the term of office, signature; table of persons who keep the Register: serial number, person, dates from and to which they keep it, signature | q: #14 … #18 … #20
+F: | d | form (Obrazac; the book of the Register) | nineteen headings on pages 1 to 9: 1. ruling on entry in the Register; 2. ruling on entry in the court register; 3. general data on the institution (name, short name, address, telephone, fax, e-mail, web page, entry in the court register, whether public, private or private-public) and the changes to be entered; 4. organisational units; 5. founding act; 6. ruling that the conditions for starting work are met; 7. licence; 8. consent to study outside the seat; 9. consent to organise study in the canton for an institution seated outside it; 10. code and name of the activity; 11. scientific fields; 12. study programmes and ECTS; 13. ruling or certificate on accreditation; 14. status changes; 15. ruling withdrawing the licence; 16. final ruling on a permanent ban; 17. deletion; 18. notes; 19. date of entry | r: čl. 5 st. 3 | q: #22 … #24 … #26 … #36 … #38-39 … #41 … #44 … #46 … #48 … #50 … #52 … #54 … #57 … #60 … #63 … #65 … #67 … #69 … #71
+F:UVUR-1 | o | HEI | state on form UVUR-1 the general data on the institution: name, short name, address of the seat, telephone, fax, e-mail, web page, ruling, number and date of entry in the court register, and whether it is public, private or private-public | r: čl. 6 st. 1 | q: #1-10
+F:UVUR-1 | o | HEI | state on form UVUR-1 the head of the institution: name, function, scientific-teaching title and term of office | r: čl. 6 st. 1 | q: #11-15
+F:UVUR-1 | o | HEI | state on form UVUR-1 the name and address of the founder, the code and name of the activity, the organisational units and the scientific fields | c: the form prints the fields for organisational units and scientific fields twice | r: čl. 6 st. 1 | q: #16-21 … #34-35
+F:UVUR-1 | o | HEI | state on form UVUR-1 the name, number and date of the founding act, the ruling that the conditions for starting work are met, the work permit (licence), the consent to study outside the seat, the consent to organise study in the canton for an institution seated outside it, and the ruling or certificate on accreditation | r: čl. 6 st. 1 | q: #22-33
+F:UVUR-1 | o | HEI | give a contact person with telephone, the place and date, the stamp and the signature of the head | r: čl. 6 st. 1 | q: #36-39
+F:UVUR-1 | o | HEI | attach the ruling on entry in the court register, the founding act, the statute and the list of study programmes with ECTS credits | r: čl. 6 st. 2 | q: #40
+F:UPPVUR-2 | o | HEI | state on form UPPVUR-2 the general data on the institution: name, short name, address of the seat, telephone, fax, e-mail, web page, and the ruling, number and date of entry in the ministry's Register | r: čl. 7 st. 2;čl. 9 | q: #1-9
+F:UPPVUR-2 | o | HEI | state on form UPPVUR-2 the head of the institution: name, function, scientific-teaching title and term of office | r: čl. 7 st. 2;čl. 9 | q: #10-14
+F:UPPVUR-2 | o | HEI | state on form UPPVUR-2 the changes to be entered in the ministry's Register, with the place and date, the stamp and the signature of the head, and the attachments | c: the form names no attachment | r: čl. 7 st. 2;čl. 9 | q: #15-17
+
+@ pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa
+1 | d | RB | regulates in more detail the procedure of institutional accreditation and accreditation of study programmes, the application of the principles, standards and criteria, the rights and duties of those taking part, pre-accreditation and follow-up activities and the forming and conduct of the expert commission | r: HEL čl. 27 st. 5
+2.1 | d | ACC | is the ruling that the accreditation criteria prescribed by the Agency are met, made by the minister after an independent external evaluation of quality and the Agency's recommendation
+2.2 | d | licensing (licenciranje) | is the process of checking the conditions for the founding and work of a higher education institution in order to give a permit (licence) to carry out higher education
+2.3 | d | HEI | is an institution that carries out higher education in line with the law
+2.4 | d | European Higher Education Area (Evropski prostor visokog obrazovanja) | is the proclaimed aim of the signatories of the Bologna Declaration (1999) leading to a single higher education area that enables greater mobility of students and academic staff, strengthens international competitiveness and establishes a common framework of mutually understandable and comparable diplomas
+2.5 | d | State register of higher education institutions in Bosnia and Herzegovina (Državni registar) | is the official record, written and electronic, of accredited higher education institutions in Bosnia and Herzegovina kept by the Agency
+3.1 | d | accreditation standards (Standardi) | are the standards of the Decision on norms setting minimum standards in higher education in Bosnia and Herzegovina (Službeni glasnik BiH 100/11) | r: Odluka o normama kojima se određuju minimalni standardi u području visokog obrazovanja u Bosni i Hercegovini (100/11)
+3.2 | d | accreditation criteria (Kriteriji) | are the criteria of the Decision on criteria for accreditation of higher education institutions in Bosnia and Herzegovina (Službeni glasnik BiH 75/10, 44/13) | r: Odluka o kriterijima za akreditaciju visokoškolskih ustanova u Bosni i Hercegovini (75/10, 44/13)
+3.3 | o | MIN | carry out accreditation in the canton on the basis of the framework law, the cantonal law on higher education and the rulebook | c: PASSIVE, čl. 6 st. (6) names the ministry | r: FHEL;HEL
+3.4 | o | MIN | carry out accreditation of study programmes of the third cycle (doctoral study) by special standards and criteria that the Agency will adopt and by the rulebook | c: PASSIVE
+4.1 | d | ACC | is carried out on the principles of the Bologna process and is aligned with the Standards and Guidelines for Quality Assurance in the European Higher Education Area adopted in Bergen in 2005
+4.2 | d | ACC | is carried out with the aim of improving the quality systems at higher education institutions and permanently raising the quality standards of higher education, following the positive practice of European states and ENQA agencies
+5 | o | HEI | apply for institutional accreditation (a right and a duty) | c: it is registered in the canton | q: Sve registrovane...i to za: … institucionalnu akreditaciju
+5 | o | HEI | apply for accreditation of study programmes for every study programme it carries out (a right and a duty) | c: it is registered in the canton | q: Sve registrovane...i to za: … akreditaciju studijskih programa za svaki studijski program koji izvode
+6.1 | d* | accreditation procedure (postupak akreditacije) | the participants are a) the higher education institution (university or college), b) the ministry, c) the Agency and d) the expert commission
+6.2 | d | participants in the accreditation procedure (učesnici akreditacije) | have the competences prescribed by the framework law, the cantonal law on higher education and the rulebook | r: FHEL;HEL
+6.3 | o | HEI | answer for its internal quality system and carry out, independently, a self-evaluation that results in a self-evaluation report
+6.4 | o | AG | answer for carrying out the external evaluation, independently of the influence of the competent education authorities and of the institution, that results in a recommendation on accreditation
+6.5 | o | KO | answer for an independent review of the institution or study programme on the basis of the self-evaluation report and the activities carried out
+6.6 | c | MIN | answers for carrying out the accreditation procedure that results in a ruling on the request
+6.7 | d* | accreditation procedure (postupak akreditacije) | as a rule comprises these phases: a) the self-evaluation report; b) the request for accreditation; c) the appointment of the commission; d) the visit to the institution; e) the drawing up and publication of the external evaluation report; f) the ruling on accreditation; g) follow-up activities | c: as a rule (u pravilu)
+7.1 | d | institutional accreditation (institucionalna akreditacija) | has as its object the registered higher education institution and includes its governance procedures, processes, internal quality system, capacities, resources and potential for change and reform, in line with the standards and criteria
+7.2 | d | accreditation of study programmes (akreditacija studijskih programa) | has as its object the study programme the institution carries out and includes a review of the academic contents, the learning outcomes and the institution's capacity to carry out the programme
+7.3 | d | holder of accreditation (nositelj akreditacije) | is the higher education institution | q: Nositelj akreditacije je visokoškolska ustanova.
+7.3 | x | faculty, academy or research institute (organisational unit) | be the holder of accreditation | c: the accreditation of an institution with organisational units takes into account their work and processes | q: Nositelj akreditacije ne može biti...odvijaju na njima.
+8.1 | d | first accreditation cycle (prvi akreditacijski ciklus) | starts on the rulebook's entry into force and comprises the accreditation of all institutions registered in the canton and of all their registered study programmes
+8.2 | o | HEI | apply for institutional accreditation within six months at the latest of the rulebook's entry into force | c: it is registered in the canton for carrying out higher education;first accreditation cycle | v: deadline_months=6, deadline_from=entry into force of the rulebook (2014-04-28)
+9.1 | d | ACC | is issued for a period of four years at the longest | v: period_years_max=4 | r: HEL čl. 27 st. 3
+9.2 | o | HEI | apply for the renewal of accreditation six months before the accreditation expires | v: deadline_months_before=6, deadline_from=counted back from the expiry of the accreditation
+10.1 | o | MIN | carry out the accreditation within six months at most of the day the request was submitted | c: PASSIVE, čl. 6 st. (6) names the ministry;unless extended under st. (3) | v: deadline_months=6, deadline_from=submission of the request
+10.2 | o | participants in the accreditation procedure (učesnici akreditacije) | coordinate all activities so that the time limit of st. (1) is kept | r: čl. 10 st. 1
+10.3 | p | MIN | extend the time limit by 12 months at most | c: the procedure is not finished in the time limit;justified reasons;ADDED | v: extension_months_max=12 | r: čl. 10 st. 1
+10.4.a | d | justified reasons for extension (opravdani razlozi) | may be a lack of experts on the Agency's list of experts | c: ADDED
+10.4.b | d | justified reasons for extension (opravdani razlozi) | may be the impossibility of the expert commission's visit (withdrawal from the commission, bad weather and other) | c: ADDED
+10.4.c | d | justified reasons for extension (opravdani razlozi) | may be the outbreak of a pandemic (measures restricting movement) | c: ADDED
+10.4.d | d | justified reasons for extension (opravdani razlozi) | may be various restrictive measures of competent institutions, which can be caused by institutional (court) proceedings or force majeure | c: ADDED
+10.5 | p | MIN | issue a supplementary ruling setting a new period of validity of the accreditation, not longer than 18 months from the expiry of the previous accreditation | c: the procedure is not finished in the prescribed time limit for objective reasons;the institution has already gone through accreditation;ADDED | v: extension_months_max=18
+11.1 | o | HEI | bear the costs of the accreditation procedure
+11.2 | o | HEI | deliver with the request proof of payment of the amount for carrying out the accreditation
+11.3 | c | GOV | decides on the costs of the procedure of accreditation of institutions and study programmes registered in the canton | r: Odluka o troškovima provođenja postupka institucionalne akreditacije i akreditacije studijskih programa (9/14)
+12.1 | o | HEI | carry out a self-evaluation that results in a self-evaluation report | c: before it applies for accreditation
+12.2 | c | AG | prescribes by its act the form of the self-evaluation report, so that the procedure is uniform at all institutions in Bosnia and Herzegovina
+12.3 | o | HEI | draw up the self-evaluation report in all respects by the form of st. (2) | r: čl. 12 st. 2
+12.4 | c | SEN | adopts the self-evaluation report
+12.5 | o | HEI | draw up the self-evaluation report in one of the official languages in Bosnia and Herzegovina and in English | c: PASSIVE
+13.1 | o | HEI | submit the request for accreditation to the ministry | r: HEL čl. 27 st. 1
+13.2.a | o | HEI | attach to the request the self-evaluation report in written and electronic form
+13.2.b | o | HEI | attach to the request the ruling on entry in the register
+13.2.c | o | HEI | attach to the request the decision or act on the election of the managing body, or a power of attorney | c: power of attorney where a person authorised by the managing body submits the request
+13.2.d | o | HEI | attach to the request the name, address, e-mail address and telephone number of the person authorised for communication with the ministry, the Agency and the commission
+13.2.e | o | HEI | attach to the request proof of payment of the funds for the accreditation procedure | r: čl. 11 st. 2
+14.1 | o | MIN | assess on receipt whether the request is complete as to the documents attached and in line with the rulebook
+14.2 | o | MIN | ask the institution by a conclusion (zaključak) to complete the request within a set time limit | c: it finds that the request is incomplete
+14.3 | d | HEI | is taken to have withdrawn the request | c: it does not complete the request as the ministry asked within the time limit of st. (2) | r: čl. 14 st. 2
+15.1 | o | MIN | establish the proposal for the appointment of the commission within thirty days at the latest and deliver it to the Agency with the request, the self-evaluation report in written and electronic form and the laws and bylaws needed for the procedure | c: it has found the request complete | v: deadline_days=30, deadline_from=finding that the request is complete | q: Nakon što utvrdi...dostavlja Agenciji
+15.1 | o | AG | pass the ministry's proposal and the documents on to the commission | q: koja je obavezna proslijediti ih Komisiji
+15.2 | x | MIN | propose for the commission persons who are not on the list established by the Agency in line with the framework law | r: FHEL
+15.3 | o* | KO | have at least five members: a) two domestic experts, representatives of the academic community in Bosnia and Herzegovina; b) one international expert; c) one expert from the economy and practice; d) one representative of students | c: institutional accreditation of a university | v: count_min=5, count_academic=2, count_international=1, count_business=1, count_students=1
+15.4 | o* | KO | have at least four members: a) one domestic expert, a representative of the academic community in Bosnia and Herzegovina; b) one international expert; c) one expert from the economy and practice; d) one representative of students | c: institutional accreditation of a college | v: count_min=4, count_academic=1, count_international=1, count_business=1, count_students=1
+15.5 | o* | KO | have at least four members from the field of the study programme: a) one domestic expert, a representative of the academic community in Bosnia and Herzegovina; b) one international expert; c) one expert from the economy and practice; d) one representative of students | c: accreditation of a study programme | v: count_min=4, count_academic=1, count_international=1, count_business=1, count_students=1
+15.6 | p | MIN | propose, in consultation with the Agency, a commission of a larger number of members, taking care that all categories of experts are represented | c: it finds this necessary because of the particular nature of the institution to be accredited
+15.7 | o | MIN | include proposed substitute members in the proposal for the appointment of the commission | c: because of possible conflicts of interest and the availability of experts
+15.8 | o | MIN | propose experts who have gone through the Agency's training programme for experts | c: as a rule (u pravilu);PASSIVE, for the appointment the Agency (st. 9)
+15.9 | o | AG | issue the ruling appointing the commission within fifteen days of receiving the ministry's proposal | v: deadline_days=15, deadline_from=receipt of the ministry's proposal | r: čl. 15 st. 1
+15.10 | d | KOP | is as a rule a representative of the academic community in Bosnia and Herzegovina | c: as a rule (u pravilu) | q: Predsjednik Komisije je u pravilu...u BiH.
+15.10 | o | KOM | elect from among themselves, on the president's proposal, the secretary of the commission | q: Članovi Komisije će, na prijedlog predsjednika, između sebe izabrati sekretara Komisije
+15.10 | o | KOS | see to official communication with the institution that applied and to the correspondence and coordination of the commission's whole work | c: until the final report is submitted to the Agency | q: koji će biti zadužen...izvještaja Agenciji.
+15.11 | o | AG | regulate in more detail in the ruling on appointment the obligations and the time limits for carrying them out
+15.12 | o | AG | deliver a copy of the ruling on appointment to the ministry for the conclusion of contracts | q: Agencija primjerak rješenja o imenovanju Komisije dostavlja Ministarstvu
+15.12 | o | MIN | conclude a contract with each member of the commission that sets out in more detail the rights and obligations of the ministry and the members and the time limits, and sets the exact fee for the work in line with the decision of the cantonal government | q: radi sklapanja...Odlukom Vlade HNK. | r: Odluka o troškovima provođenja postupka institucionalne akreditacije i akreditacije studijskih programa (9/14)
+15.13 | o | KOM | be guided by the laws and bylaws that regulate the accreditation procedure, during the work and after the commission's report has been submitted to the Agency
+15.14 | o | MIN | give preference to experts with experience in the management of higher education (who have been or are rectors, vice-rectors or deans) and experts with experience in quality assurance in higher education | c: a commission for institutional accreditation under st. (3) and (4);PASSIVE | r: čl. 15 st. 3;čl. 15 st. 4
+16.1 | o | KOM | exchange views and findings by electronic means after analysing the institution's documents | q: Članovi Komisije nakon analize...elektronskim putem
+16.1 | o | KOS | draw up the programme of the visit to the institution | c: after the members have exchanged views | q: sekretar Komisije izrađuje program posjete visokoškolskoj ustanovi.
+16.1 | o | KOS | inform the institution of the programme of visits and agree the commission's detailed schedule with the responsible person | q: Sekretar Komisije obavještava...rada Komisije.
+16.2 | o | KO | draw up a draft report, which the secretary passes on to the institution for consideration | q: Komisija sačinjava prijedlog izvještaja...na razmatranje.
+16.2 | p | HEI | deliver an objection to the commission | c: it finds material failings in the commission's work that can affect the opinion on accreditation, or that certain statements need more detailed explanation;the text sets no time limit for the objection | q: Ukoliko visokoškolska ustanova...dostavlja prigovor Komisiji
+16.2 | o | KO | draw up the final report with an opinion on the outcome of accreditation within fifteen days, after considering the objection, and deliver it to the Agency | v: deadline_days=15 | c: the text does not say from when the time limit runs | q: koja nakon razmatranja...dostavlja ga Agenciji.
+17.1 | o | AG | issue a recommendation on accreditation on the basis of the commission's report or opinion and deliver it to the ministry | c: after the external evaluation has ended
+17.2 | o | AG | deliver to the ministry with the recommendation a copy of the external evaluation report drawn up by the commission
+18.1.a | c | MIN | rules that the institution or study programme is accredited | c: on the basis of the Agency's recommendation and the commission's report | r: HEL čl. 27 st. 2 tač. a
+18.1.b | c | MIN | rules that the institution or study programme is conditionally accredited | c: on the basis of the Agency's recommendation and the commission's report | r: HEL čl. 27 st. 2 tač. b
+18.1.c | c | MIN | rules that the institution or study programme is not accredited | c: on the basis of the Agency's recommendation and the commission's report | r: HEL čl. 27 st. 2 tač. c
+18.2 | o | MIN | issue the ruling that the institution or study programme is accredited for four years | c: PASSIVE, st. (1) names the ministry | v: period_years=4 | q: Rješenje kojim se utvrđuje...četiri (4) godine
+18.2 | o | MIN | issue the ruling that the institution or study programme is conditionally accredited for two years | c: PASSIVE, st. (1) names the ministry | v: period_years=2 | q: rješenje kojim se utvrđuje da su visokoškolska ustanova...dvije (2) godine.
+18.3 | o | MIN | state in the ruling on conditional accreditation the recommendations and the defects to be removed | c: PASSIVE, st. (1) names the ministry | q: Rješenje kojim se utvrđuje...preporuke i nedostatke
+18.3 | o | HEI | remove the defects within the time limit set by the ruling | c: it or its study programme is conditionally accredited | q: nedostatke koje je visokoškolska ustanova obavezna otkloniti u roku utvrđenim rješenjem
+18.4 | c | MR | makes the ruling on accreditation
+18.5 | p | party to the accreditation ruling (stranka) | appeal to the cantonal government, through the ministry, within thirty days of receiving the ruling | c: PASSIVE | v: deadline_days=30, deadline_from=receipt of the ruling
+18.6 | o | MIN | deliver a copy of the signed ruling to the institution and to the Agency for the measures prescribed by the framework law and the cantonal law | r: FHEL;HEL
+19.1 | o | HEI | apply for accreditation again six months before the time limit expires | c: it has obtained a conditional accreditation in institutional accreditation or the accreditation of a study programme | v: deadline_months_before=6, deadline_from=counted back from the expiry of the conditional accreditation
+19.2 | o | HEI | submit with the request proof that it has acted in line with the recommendations stated in the ruling on conditional accreditation | c: PASSIVE, st. (1) names the institution
+19.3 | o | MIN | deliver the request with the proof of the measures carried out to the Agency
+19.4 | o | MIN | carry out the procedure on the request of st. (1) in the same way as on the first request | c: PASSIVE | r: čl. 19 st. 1
+19.5.a | c | MIN | rules that the institution is accredited for four years | c: after a conditional accreditation;on the basis of the Agency's recommendation | v: period_years=4
+19.5.b | c | MIN | rules that the institution is not accredited | c: after a conditional accreditation;on the basis of the Agency's recommendation | q: visokoškolska ustanova nije akreditovana
+19.5.b | p | HEI | apply for accreditation again after one year has passed from the ruling refusing the request | c: it was not accredited after a conditional accreditation | v: waiting_period_years=1 | q: s mogućnošću podnošenja...zahtjev odbijen | r: HEL čl. 27 st. 4
+20.1 | o | HEA | draw up an action plan for improving the quality system three months after receiving the ruling on accreditation and publish it on its web page | v: deadline_months=3, deadline_from=receipt of the ruling on accreditation
+20.2 | o | HEA | state in the action plan the list of activities aligned with the recommendations of the ruling contained in the commission's report, the time frame for carrying them out and those who carry them out
+20.3 | p | MIN | revoke the ruling on institutional accreditation or the accreditation of a study programme, on its own or of its own motion | c: the institution does not draw up the action plan in the way and time limit of st. (1) and (2) | r: čl. 20 st. 1;čl. 20 st. 2
+21.1 | o | HEA | draw up once a year a report on the activities undertaken to carry out the action plan | v: count_per_year=1
+21.2 | o | HEA | state in the report the activities undertaken, the degree of realisation, and reasoned departures from the action plan with the circumstances that led to them
+21.3 | o | HEA | deliver the report to the ministry and publish it on its web page | c: PASSIVE
+21.4 | p | MIN | revoke the ruling on accreditation | c: the institution does not deliver an annual progress report drawn up in line with st. (2);and it is established that it has not undertaken activities to improve quality in line with the action plan | r: čl. 21 st. 2
+22 | o | HEI | submit a new request for accreditation within six months of taking over the ruling revoking the accreditation | c: its ruling on accreditation was revoked in line with the rulebook | v: deadline_months=6, deadline_from=taking over the ruling on revocation | r: čl. 20 st. 3;čl. 21 st. 4
+23.1 | o | MIN | apply the Federation's law on administrative procedure to actions and time limits the rulebook does not define | c: PASSIVE | r: Zakon o upravnom postupku Federacije Bosne i Hercegovine
+23.2 | o | MIN | amend the rulebook in the way and by the procedure that applied to its adoption | c: PASSIVE
+24 | d | RB | enters into force on the day of publication | c: published in 4/14 of 28. 4. 2014
+
+@ odluka-o-troskovima-provodjenja-postupka-institucionalne-akreditacije-i-akreditacije-studijskih-programa
+I | o | HEI | pay 20,000 KM for the institutional accreditation procedure | c: a university with ten or more organisational units | v: amount_km=20000, units_min=10 | q: =1 … =2 | r: Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa (4/14) čl. 11
+I | o | HEI | pay 15,000 KM for the institutional accreditation procedure | c: a university with fewer than ten organisational units | v: amount_km=15000, units_below=10 | q: =1 … =3
+I | o | HEI | pay 15,000 KM for the institutional accreditation procedure | c: a college | v: amount_km=15000 | q: =1 … =4
+I | o | HEI | pay 10,000 KM for the accreditation procedure of a study programme | v: amount_km=10000 | q: =1 … =5
+I | o | HEI | pay 13,000 KM for the accreditation procedure of an integrated study programme of the first and second cycle | v: amount_km=13000 | q: =1 … =6
+II.1 | d | funds of point I (sredstva iz tačke I.) | serve for the fees of the president and members of the expert commission and other costs arising during the accreditation procedure | r: čl. I
+II.2 | o | MIN | pay the president of the expert commission a net fee of 10% of the amount paid | c: PASSIVE, paid by order of the minister (st. 4) | v: percent=10 | q: =1 … =2
+II.2 | o | MIN | pay a member of the expert commission a net fee of 7.5% of the amount paid | c: PASSIVE, paid by order of the minister (st. 4) | v: percent=7.5 | q: =1 … =3
+II.2 | o | MIN | pay the secretary of the expert commission a further 20% of the amount set as the fee of a member | c: PASSIVE, paid by order of the minister (st. 4) | v: percent_of_member_fee=20 | q: =1 … =4
+II.3 | d | other costs of the expert commission's work (ostali troškovi) | are travel costs, costs of accommodation and other costs that enable the commission's unhindered work
+II.4 | o | MR | order the payment on the basis of the contracts concluded
+III | o | HEI | pay the funds for the accreditation procedure to the canton's deposit account at the bank named, type of income 722 612, with the code of the budget organisation and of the municipality | c: PASSIVE, the rulebook's čl. 11 names the institution | r: Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa (4/14) čl. 11
+IV | d | DC | enters into force on the day it is adopted and is to be published in the cantonal gazette | c: adopted on 4. 11. 2014, published in 9/14 of 26. 11. 2014
+
+@ pravilnik-o-dodjeli-stipendija
+1.1 | d | RB | prescribes the general conditions, procedure and criteria for awarding scholarships to full-time students and other matters on the rights and obligations of scholarship holders
+1.2 | d | RB | its expressions cover the male and female gender equally
+2.1.a | p | ST | apply in the competition for the basic scholarship
+2.1.b | p | ST | apply in the competition for a supplement to the scholarship | c: with or without the basic scholarship (i/ili)
+3.1 | o | ST | have the status of a full-time student | c: general condition for a scholarship | q: =1 … =2
+3.1 | o | ST | be a citizen of Bosnia and Herzegovina | c: general condition for a scholarship | q: =1 … =3
+3.1 | o | ST | have, like the parent, permanent residence in the canton for at least one year before the competition is announced, shown by certificates of residence not older than six months | c: general condition for a scholarship | v: residence_years_min=1, document_age_months_max=6 | q: =1 … =4
+3.1 | o | ST | not be older than 21 when enrolling in the first year of study | c: general condition for a scholarship | v: age_years_max=21 | q: =1 … =5
+3.1 | o | ST | have no non-repayable financial aid of another provider from the budget or extra-budgetary funds of any level of government in Bosnia and Herzegovina, public enterprises or public institutions | c: general condition for a scholarship | q: =1 … =6
+3.1 | o | ST | not study outside the canton if such a study in the mother tongue exists in the canton | c: general condition for a scholarship | q: =1 … =7
+3.1 | o | ST | not repeat the year in which they compete for the scholarship | c: general condition for a scholarship | q: =1 … =8
+3.1 | o | ST | study at a public higher education institution in Bosnia and Herzegovina | c: general condition for a scholarship | q: =1 … =9
+4 | p | ST | apply for a supplement to the basic scholarship of group a), success in school or study | c: applies in the competition for a scholarship, or holds one from earlier years with a contract | q: =1 … =2
+4 | p | ST | apply for a supplement to the basic scholarship of group b), social and material status | c: applies in the competition for a scholarship, or holds one from earlier years with a contract | q: =1 … =3
+4 | p | ST | apply for a supplement to the basic scholarship of group c), occupation in short supply | c: applies in the competition for a scholarship, or holds one from earlier years with a contract | q: =1 … =4
+4 | p | ST | apply for a supplement to the basic scholarship of group d), accommodation in a student residence | c: applies in the competition for a scholarship, or holds one from earlier years with a contract | q: =1 … =5
+5.1 | p | ST | apply for each of the groups of supplement of čl. 4 | r: čl. 4 | q: Student se može prijaviti...ovog Pravilnika
+5.1 | o | ST | deliver the documents for each group in separate envelopes | q: za svaku grupu dostavlja...odvojenim kovertama
+5.2 | p | ST | obtain one supplement to the scholarship, the one more favourable to them | v: count_max=1
+5.3 | d | supplement to the basic scholarship (dodatak na osnovnu stipendiju) | is not the object of the contract, covers only the academic year in which it was obtained and is not carried over | q: Dodatak na osnovnu stipendiju...u sljedeću godinu
+5.3 | o | ST | apply for the supplement again each year in line with st. (1) | c: PASSIVE | r: čl. 5 st. 1 | q: potrebno vršiti prijavu u skladu sa stavom (1) ovog člana
+5.4 | c | MR | decides on the recipients of the supplement by groups on the basis of the list of čl. 12 st. (4) | r: čl. 12 st. 4
+6.1 | c | MR | sets by decisions for each academic year, from the budget funds set, the amount of the basic scholarship, the amount of the supplement for each group and the way the supplement is paid
+6.2 | o | CAN | secure the funds for scholarships in the budget at the item of the ministry | c: PASSIVE
+7 | p | STF | use the basic scholarship during the first and second cycle of higher education, or until the end of an integrated study | c: in line with the signed contract
+8.1 | p | ST | take part in the competition for the basic scholarship or a supplement | c: meets the conditions of čl. 3 | r: čl. 3
+8.2 | p | ST | apply when enrolling in the first year of study for the first time | q: =1 … =2
+8.2 | p | ST | apply as a student of a higher year | c: does not repeat the year in which they apply | q: =1 … =3
+9.1 | o | SH | enrol regularly (treba), without falling behind, in the winter and summer semester and deliver proof to the ministry | c: otherwise loses the right to the scholarship
+9.2 | o | SH | submit the scanned certificate of enrolment through their profile at the start of each semester and then deliver the original to the ministry | c: otherwise loses the right obtained
+9.3 | o | SH | deliver a certificate of residence with the certificate of enrolment in the year
+10.1 | c | MIN | decides on announcing the competition for scholarships
+10.2 | o | MIN | publish the competition on the official pages of the ministry and the cantonal government, with a notice in the daily media | c: PASSIVE
+10.3 | o | MIN | state in the competition the general conditions for the basic scholarship, the criteria and points for the supplement, the time limit for applying, the list of documents that prove the conditions, the name and address of the ministry and other data in line with the rulebook
+10.4 | p | MIN | set additional criteria by a decision | c: before the competition is announced
+11.1 | o | CA | register on the scholarship portal of the ministry's official page and, once registered by e-mail address, log in and apply by entering the data in the online form
+11.2 | o | CA | fill in, print and sign the online form and deliver it to the ministry with the other documents needed, by post or in person
+11.3 | o | CA | take a unique code when filling in the online form
+11.4 | o | MIN | offer the candidate on the portal the option of applying for a supplement | c: after successful registration and application for the basic scholarship;PASSIVE
+11.5 | o | ST | use the same portal to enter the scanned certificates of enrolment in the semester or year
+11.6 | p | CA | apply for the basic scholarship and for the supplement of čl. 4 | r: čl. 4
+11.7 | o | MIN | offer scholarship holders of earlier years already registered on the portal the option of applying for a supplement | c: after they log in to their profile;PASSIVE
+11.8 | o | CA | declare in the online form, under material and criminal liability, that the data entered and the evidence delivered are true
+12.1 | c | SC | carries out the competition procedure | q: Konkursnu proceduru provodi komisija
+12.1 | o | MR | appoint the commission with at least five members | v: count_min=5 | q: komisija od najmanje pet (5) članova, koju imenuje Ministar
+12.2 | o | SC | consider all applications received, refuse the late and incomplete ones and check the validity of the documents of the timely and complete ones
+12.3 | o | SC | draw up the list of students who meet the conditions of čl. 3 and deliver it to the ministry within the time limit the minister sets in the ruling appointing the commission | r: čl. 3
+12.4 | o | SC | draw up the lists of applicants by groups, score groups a) and b), and deliver them to the minister | r: čl. 16;čl. 17
+12.5 | p | SC | ask candidates and institutions for further data or a check of evidence | c: anything is unclear
+13 | o | MIN | publish the list of students awarded the basic scholarship on the official pages of the cantonal government and the ministry and on the ministry's notice board | c: PASSIVE
+14.1 | p | ST | object within five days of the publication of the list of čl. 13 | v: deadline_days=5, deadline_from=publication of the list of čl. 13 | r: čl. 13
+14.2 | o | ST | submit the objection to the minister | c: PASSIVE, st. (1) names the students
+14.3 | c | MR | makes the final decision on awarding the basic scholarship | c: after any objections have been decided
+14.4 | o | MIN | conclude a contract with the student on the basis of the decision of st. 3 | r: čl. 14 st. 3
+14.5 | o | MIN | set out in the contract the rights and obligations of the parties | c: PASSIVE
+15.1 | p | MR | award a one-off money payment to a student residing in the canton on the student's request | c: specific circumstances (sports results, taking part in scientific projects, extraordinary circumstances that caused the student's hard social situation and the like)
+15.2 | x | MR | award a one-off payment higher than the basic yearly scholarship paid for that academic year | c: PASSIVE, st. (1) names the minister
+15.3 | x | MR | award one-off payments that together exceed 3% of the funds planned for scholarships in the budget for that year | c: PASSIVE, st. (1) names the minister | v: percent_max=3
+16.1 | p | ST | obtain the supplement to the basic scholarship as a first-year student | c: finished secondary school with an average grade of 5.00 | v: grade_average=5.00 | q: Student prve godine studija...prosječnom ocjenom 5,00 … ostvaruje pravo na dodatak na osnovnu stipendiju
+16.1 | p | ST | obtain the supplement to the basic scholarship as a student of a higher year | c: average grade of 10.00 or 5.00 | v: grade_average=10.00, grade_average_scale_5=5.00 | q: student viših godina studija s prosjekom...osnovnu stipendiju
+16.2.a | d | success in school, first-year students (group a) | is set by the average grade of the general success in grades I to IV and the matura or final examination of secondary education | c: the student does not have the average of st. (1) | r: čl. 16 st. 1 | q: =1
+16.2.a | d | success in school, first-year students (group a) | an average of 4.8 gives 30 points | c: the table gives the single figure, not a range | v: grade_average=4.8, points=30 | q: =3
+16.2.a | d | success in school, first-year students (group a) | an average of 4.6 gives 20 points | c: the table gives the single figure, not a range | v: grade_average=4.6, points=20 | q: =4
+16.2.b | d | success in study, students of higher years (group a) | is set by the arithmetic mean of all examinations of the previous completed year of study, rounded to two decimals | c: the student does not have the average of st. (1) | v: decimals=2 | r: čl. 16 st. 1 | q: =1
+16.2.b | d | success in study, students of higher years (group a) | an average of 9.25 to 9.99, or 4.5 to 4.99, gives 50 points | v: average_min=9.25, average_max=9.99, average_min_scale_5=4.5, average_max_scale_5=4.99, points=50 | q: =3
+16.2.b | d | success in study, students of higher years (group a) | an average of 8.6 to 9.24, or 4.0 to 4.49, gives 40 points | v: average_min=8.6, average_max=9.24, average_min_scale_5=4.0, average_max_scale_5=4.49, points=40 | q: =4
+16.2.b | d | success in study, students of higher years (group a) | an average of 7.95 to 8.59, or 3.5 to 3.99, gives 30 points | v: average_min=7.95, average_max=8.59, average_min_scale_5=3.5, average_max_scale_5=3.99, points=30 | q: =5
+16.2.b | d | success in study, students of higher years (group a) | an average of 7.3 to 7.94, or 3.0 to 3.49, gives 20 points | v: average_min=7.3, average_max=7.94, average_min_scale_5=3.0, average_max_scale_5=3.49, points=20 | q: =6
+17.1 | p | ST | obtain the supplement for social and material status automatically | c: has neither parent
+17.2 | p | ST | obtain points for the parent's belonging to the population of defenders on one ground only, the one more favourable to them | v: count_max=1
+17.3 | d | single parent (samohrani roditelj) | is a parent who does not live in a marriage or a non-marital union and alone takes care of their children | q: Samohranim roditeljem...za svoju djecu.
+17.3 | o | ST | prove the status of a single parent by an extract from the register of deaths (for a deceased parent) or from the register of births (the name of one parent) | c: PASSIVE | q: Status samohranog roditelja...jednog roditelja).
+17 | d | social and material status (group b) | a student with an established bodily impairment of 70% or more gets 50 points | c: proof: ruling of the competent body on the degree of impairment;table after st. (3), printed without a number | v: percent_min=70, points=50 | q: za studenta sa utvrđenim tjelesnim oštećenjem od 70% i više
+17 | d | social and material status (group b) | a student with an established bodily impairment of 30% to 70% gets 40 points | c: proof: ruling of the competent body on the degree of impairment;table after st. (3);the row above also covers exactly 70% | v: percent_min=30, percent_max=70, points=40 | q: za studenta sa utvrđenim tjelesnim oštećenjem od 30% do 70%
+17 | d | social and material status (group b) | a student who is a parent gets 30 points | c: proof: the child's birth certificate;table after st. (3) | v: points=30 | q: za studenta koji je roditelj
+17 | d | social and material status (group b) | a student gets 5 points for each brother or sister of preschool age or in regular primary, secondary or higher education | c: proof: birth certificate and certificate of the educational institution;table after st. (3) | v: points_per_sibling=5 | q: za studenta kojem su brat ili sestra...(za svakog brata/sestru)
+17 | d | social and material status (group b) | a student both of whose parents are unemployed gets 30 points | c: proof: certificate of the employment service;table after st. (3) | v: points=30 | q: za studenta kojem su oba roditelja nezaposlena
+17 | d | social and material status (group b) | a student one of whose parents is unemployed gets 10 points | c: proof: certificate of the employment service;table after st. (3) | v: points=10 | q: za studenta čiji je jedan roditelj nezaposlen
+17 | d | social and material status (group b) | a student who receives social assistance or uses a public kitchen gets 30 points | c: proof: certificate of the competent institution;table after st. (3) | v: points=30 | q: za studenta koji je korisnik socijalne pomoći ili korisnik narodne kuhinje
+17 | d | social and material status (group b) | a student supported by a single parent (one parent dead, missing or unknown) gets 15 points | c: that parent is not of the category 'umrlog demobilisanog borca RVI' (as printed);proof: extracts from the civil registers;table after st. (3) | v: points=15 | q: za studenta kojeg izdržava samohrani roditelj...borca RVI
+17 | d | social and material status (group b) | a child of a holder of a war decoration of group I, II or III gets 10 points | c: proof: certificate of the municipal or city body for military records;table after st. (3) | v: points=10 | q: student dijete dobitnika ratnog priznanja I, II, III grupe
+17 | d | social and material status (group b) | a child of a war-disabled veteran (RVI) of group I, II or III gets 15 points | c: proof: certificate of the municipal or city body for veterans' and disability protection, not older than six months;table after st. (3) | v: points=15, document_age_months_max=6 | q: student dijete RVI I,II,III grupe
+17 | d | social and material status (group b) | a child of a war-disabled veteran (RVI) of group IV, V or VI gets 10 points | c: proof: certificate of the municipal or city body for veterans' and disability protection, not older than six months;table after st. (3) | v: points=10, document_age_months_max=6 | q: student dijete RVI IV, V i VI grupe
+17 | d | social and material status (group b) | a child of a war-disabled veteran (RVI) of group VII, VIII, IX or X gets 5 points | c: proof: certificate of the municipal or city body for veterans' and disability protection, not older than six months;table after st. (3) | v: points=5, document_age_months_max=6 | q: student dijete RVI VII, VIII, IX i X grupe
+17 | d | social and material status (group b) | a child of a demobilised soldier gets 5 points | c: proof: certificate of the municipal or city body for military records;table after st. (3) | v: points=5 | q: student dijete demobilisanog borca
+17 | d | social and material status (group b) | a student at an institution whose seat is outside the city or municipality of their residence gets 5 points | c: proof: certificates of residence and of the higher education institution;table after st. (3) | v: points=5 | q: student studira na visokoškolskoj ustanovi...ima prebivalište
+18.1 | c | MIN | decides for each academic year which occupations are in short supply
+18.2 | p | ST | obtain the supplement for an occupation in short supply by applying and delivering a certificate of the higher education institution that they study at a study the decision names for that academic year | r: čl. 18 st. 1
+19.1 | p | ST | obtain the supplement for accommodation in a student residence by applying and delivering the student centre's certificate that they use the services of one of the public student centres in Bosnia and Herzegovina
+19.2 | d | basic scholarship and supplement for accommodation (osnovna stipendija i dodatak za smještaj) | count as a subsidy of the accommodation | c: the student obtained the supplement for accommodation in a student residence | q: Za studente koji ostvare...subvencijom smještaja
+19.2 | o | MIN | pay them to the student centre's account on a monthly request or invoice with the list of users attached | c: the student obtained the supplement for accommodation in a student residence;PASSIVE | q: vršit će se na račun studentskog centra...spiskom korisnika
+19.3 | o | SH | inform the ministry, so that the payment of the subsidy to the student centre is stopped and the basic scholarship is paid on to the student's account | c: stops using the services of the student centre during the academic year in which they obtained the supplement
+20.1 | p | SH | keep their status as holders of the basic scholarship in line with the rulebook | c: has a scholarship contract from the years before its entry into force (2024-10-01)
+20.2 | p | ST | keep their status as holders of the basic scholarship | c: has a contract with the ministry on subsidised accommodation in a student residence from the years before the rulebook's entry into force (2024-10-01) | q: Studenti koji imaju sklopljen ugovor...osnovne stipendije
+20.2 | o | MIN | conclude an annex to the contract on that status | c: with the students of the subsidised accommodation contracts;PASSIVE | q: o čemu će se zaključiti aneks ugovora
+20.2 | p | ST | obtain the supplement for accommodation in a student residence too, by applying for the supplement (group d) and delivering the documents needed | c: has a contract on subsidised accommodation from earlier years | q: na osnovu prijave za dodatak...u studentski dom
+21.1 | d | MIN | has no obligation to secure a job for the scholarship holder after the end of the study
+21.2 | o | SH | work in the canton's administrative bodies for as many years as they received the scholarship | c: when it is needed;with the ministry's consent
+22.1 | d | SH | is released from the obligations towards the ministry arising from the scholarship | c: was not offered employment in their profession in the canton within one year of finishing the study | v: deadline_years=1, deadline_from=end of the study
+22.2 | o | SH | return the whole amount of the scholarship received within a time limit agreed with the ministry | c: enters into employment outside the canton within a year of finishing the study;without the ministry's consent | v: period_years=1
+23 | o | SH | inform the ministry of the termination of the contract within thirty days | c: wishes to use a scholarship of another provider from the budget or extra-budgetary funds of any level of government, public enterprises or public institutions;the text does not say from when the time limit runs | v: deadline_days=30 | q: U slučaju da korisnik stipendije...raskidu ugovora
+23 | o | SH | return the whole amount of the scholarship received within a time limit agreed with the ministry | c: uses a scholarship of one of those providers | q: ako koristi stipendiju...sa Ministarstvom
+24 | d | RB | from its entry into force the Pravilnik o dodjeljivanju stipendija i subvencioniranju smještaja u studentski dom (10/17) ceases to have effect
+25 | d | RB | enters into force on the day after publication | c: published in 15/24 of 30. 9. 2024, in force 2024-10-01 | v: in_force_days_after_publication=1
+
+@ pravilnik-o-obliku-i-sadrzaju-iskaznice-glavnog-prosvjetnog-inspektora-i-prosvjetnog-inspektora
+1 | d | RB | prescribes the form and contents of the official card of the educational inspector and the chief educational inspector, its issue and replacement and the records of cards issued or replaced | r: INL čl. 5
+2.1 | d | CARD | is a public document by which the inspector proves the official function, identity and powers laid down by law
+2.2 | o | INS | carry the card during inspection and show it when carrying out an inspection for which the law authorises them
+3.1 | d | CARD | is made on thicker white paper of 95 x 60 mm and protected by a cover of transparent material | v: format_mm=95 x 60
+3.2 | d | CARD | contains data on the inspector's identity, the inspector's photograph, the canton's coat of arms and other data of the form: for the chief educational inspector form number 1 | v: form_number=1 | r: Obrazac broj 1 | q: =1 … =2
+3.2 | d | CARD | contains data on the inspector's identity, the inspector's photograph, the canton's coat of arms and other data of the form: for the educational inspector form number 2 | v: form_number=2 | r: Obrazac broj 2 | q: =1 … =3
+3.3 | d | form (obrasci iskaznice) | are annexed to the rulebook and are part of it | c: the text refers to st. 1, the forms are listed in st. 2 | r: čl. 3 st. 2
+4 | c | minister (of the ministry competent for the Educational Inspection) | issues the card to the inspector | c: the Educational Inspection is a separate sector of the ministry, the Inspectorate
+5.1 | o | INS | inform the minister in writing within three days and ask for a new card | c: the card is lost or considerably damaged | v: deadline_days=3
+5.2 | x | minister (of the ministry competent for the Educational Inspection) | issue a new card before the lost or considerably damaged one has been declared invalid in the cantonal gazette | c: PASSIVE, čl. 4 names the minister
+6.1 | o | INS | return the card to the minister within seven days of losing the status of inspector | c: loses the status on any ground | v: deadline_days=7, deadline_from=loss of the status
+6.2 | o | minister (of the ministry competent for the Educational Inspection) | declare the card invalid in the cantonal gazette | c: the inspector does not return it in the time limit of st. 1 | r: čl. 6 st. 1
+7.1 | o* | MIN | keep records of cards issued or replaced in the Book of records, which contains: serial number, name of the educational inspector, number and date of the ruling on appointment, serial number of the card, date of issue, date of the lost or damaged card, date of issue and serial number of the new card, date of return and notes
+7.2 | d | form (Obrazac broj 3 and 4; Knjiga evidencije) | is annexed to the rulebook and is part of it | r: Obrazac broj 3;Obrazac broj 4
+8 | o | Ministry of Justice, Administration and Local Self-Government (Ministarstvo pravosuđa, uprave i lokalne samouprave) | keep separate duplicate records of the cards issued for each administrative body | q: Dvojne evidencije...lokalne samouprave
+8 | o | head of authority (rukovodilac organa uprave) | deliver every change entered in the records of cards issued and replaced to the Ministry of Justice, Administration and Local Self-Government within eight days | v: deadline_days=8 | q: svaku promjenu upisanu...lokalne samouprave
+9 | o | MIN | replace cards issued under earlier regulations within sixty days of the rulebook's entry into force | c: PASSIVE | v: deadline_days=60, deadline_from=entry into force of the rulebook (2005-12-23)
+10 | d | RB | enters into force on the day after publication | c: published in 6/05 of 22. 12. 2005, in force 2005-12-23 | v: in_force_days_after_publication=1
+F:broj 1 | d | form (Obrazac broj 1; card of the chief educational inspector) | shows the state, the Federation, the canton and the ministry, the coat of arms and a photograph of 25x30, the name, serial number, signature, record number, stamp, date and place of issue and the signature of the authorised person | c: the form does not say that 25x30 is the photograph | r: čl. 3 st. 2 | q: #1-6
+F:broj 1 | c | chief educational inspector (glavni prosvjetni inspektor) | is authorised under the law on educational inspection (4/04) to carry out supervision and take measures within their competence, and has the right to inspect business premises and official and other documents, hear persons, establish a person's identity, copy where needed and carry out other acts in line with the law, by examining individual and general acts and the conditions and manner of work in institutions in the canton | r: INL (4/04) | q: #7
+F:broj 2 | d | form (Obrazac broj 2; card of the educational inspector) | shows the state, the Federation, the canton and the ministry, the coat of arms and a photograph of 25x30, the name, serial number, signature, record number, stamp, date and place of issue and the signature of the authorised person | c: the form does not say that 25x30 is the photograph | r: čl. 3 st. 2 | q: #1-6
+F:broj 2 | c | educational inspector (prosvjetni inspektor) | is authorised under the law on educational inspection (4/04) to carry out supervision and take measures within their competence, and has the right to inspect business premises and official and other documents, hear persons, establish a person's identity, copy where needed and carry out other acts in line with the law, by examining individual and general acts and the conditions and manner of work in institutions in the canton | r: INL (4/04) | q: #7
+F:broj 3 | d | form (Obrazac broj 3; cover of the Book of records) | has the format A-3 | v: format=A-3 | r: čl. 7 st. 2 | q: #1
+F:broj 3 | d | form (Obrazac broj 3; cover of the Book of records) | names the state, the Federation, the canton and the ministry | r: čl. 7 st. 2 | q: #2
+F:broj 4 | d | form (Obrazac broj 4; page of the Book of records) | has nine columns: serial number, name of the educational inspector, number and date of the ruling on appointment, serial number of the card, date of issue, date when the card was lost or damaged, date of issue of the new card and its serial number, date of return, note | v: count_columns=9 | r: čl. 7 st. 1 | q: #2
+F:broj 4 napomena | d | form (Obrazac broj 4; page of the Book of records) | has the format A-3 | v: format=A-3 | r: čl. 7 st. 2 | q: #1
+F:broj 4 tač. 1 | d | form (Obrazac broj 4; page of the Book of records) | has its columns numbered 1 to 9 | v: count_columns=9 | r: čl. 7 st. 1 | q: #3

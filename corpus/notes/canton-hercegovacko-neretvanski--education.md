@@ -64,11 +64,18 @@ Acts, all under `canton-hercegovacko-neretvanski/`: `uredba-o-kriterijima-standa
 
 - **Citing.** All but the rulebooks on accreditation and scholarships number no paragraph (`paragraphs_by_position`). The decision on costs has points: `čl. I` to `čl. IV`. Uredba čl. 16
   has two entries ('1.' lectures, '2.' exercises) with their '1.1.' … as lines. In the scholarship rulebook the tables are lines of čl. 16 st. (2) and the last entry of čl. 17, which has no number.
-- **Forms.** `Obrazac` is the register book, its instructions included; `Obrazac UVUR-1` and `Obrazac UPPVUR-2` need their digit added to `ANNEX` in `scripts/corpus/check_norms.py` before a norm cites them;
-  `Obrazac broj 1` to `4` are those of the card.
+- **Forms.** `Obrazac` is the register book, its instructions included; `Obrazac UVUR-1` and `Obrazac UPPVUR-2` are cited whole (`#obrazac-UVUR-1`, MH-3508);
+  `Obrazac broj 1` to `4` are those of the card. `check_norms.py` reads form 4 as a table: its format is `Obrazac broj 4 napomena`, its row of column numbers `tač. 1`.
 - **In force**: 17. 7. 2012, 2. 3. 2013 (matičari), 22. 2. 2013 (Registar), 28. 4. 2014 (čl. 10 st. (3) to (5): 15. 5. 2024), 4. 11. 2014, 1. 10. 2024, 23. 12. 2005.
 - **Leads, not findings**, seen while comparing with the Zakon o visokom obrazovanju (4/12):
   - accreditation čl. 10 st. (5) lets the Ministry extend an accreditation by up to 18 months after it ends; the law's čl. 27 st. (3) issues it for at most four years;
   - accreditation čl. 18 and 19 know a conditional accreditation of two years; the law's čl. 27 st. (2) b) has the Ministry set a time limit for removing defects and then decide;
   - matičari čl. 15 sets 60 days for the report from the appointment, čl. 4 item 5 and the law's čl. 15 st. (2) leave the time limit to the act of appointment;
   - scholarships čl. 3 st. (1) asks for study at a public institution and for the residence of the student and the parent in the canton (equal treatment).
+  - scholarships čl. 16 st. (2) a) gives points to first-year students for an average of 4,8 and of 4,6 only, not for ranges: 4,7, 4,9 and anything below 4,6 have no rule
+    (b), for higher years, has ranges); čl. 17 gives 50 points from 70% impairment and 40 points 'od 30% do 70%', so exactly 70% falls in both rows;
+  - accreditation čl. 22 asks for a new request within six months after a revocation, čl. 19 st. (5) b) and the law's čl. 27 st. (4) let an institution whose request was refused apply only
+    after a year: different cases, to be read together;
+  - Uredba čl. 25 fixes the grades in numbers and words; the law's čl. 112 st. (4) leaves them to the statute or another general act of the institution;
+  - Register čl. 9 (30 days), scholarships čl. 23 (30 days) and accreditation čl. 16 st. (2) (15 days; no time limit for the objection) do not say from when the time runs.
+- **Norms** (MH-3508): 427 in the seven acts, every paragraph and item read. Čl. 10 st. (3) to (5) of the accreditation rulebook carry 'inserted by 8/24' as a condition.

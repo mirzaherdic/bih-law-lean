@@ -130,6 +130,13 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   provision opens `action` with '(fined)'. A right that is also a duty ('ima pravo i dužnosti') is an `obligation` that says so.
   Further value keys: `count_per_year_min`, `issued_until`, `work_experience_years_min_social_activities`, `count_above`. Leads:
   `documentation/leads/mh-780-hnk-education.md`.
+- HNK bylaws on higher education, scholarships and the inspectors' card (MH-3508; text in `scripts/corpus/hnk_higher_education_bylaws_norms.txt`) use the MH-202
+  and MH-780 bodies and: `accreditation commission (Komisija stručnjaka)` with `member`, `(president; …)`, `(secretary; …)`, `higher education institution (accredited)`,
+  `student (scholarship holder; korisnik stipendije)`, `candidate for a scholarship (kandidat)`, `scholarship commission (komisija)`, `Register of higher education
+  institutions (…)`, `inspector's card (iskaznica)`. The contents of an act, report or register are one norm and a `covered` record; each row of a table of points is one
+  `definition` norm. A space, equipment or staff norm is an `obligation` of the institution. Value keys: `area_m2_per_student_min`, `per_students` (the number of students
+  one unit serves), `students_max` (`_years_1_2`, `_other_years`, `_clinical`), `library_units_per_cycle_min`, `interval_days_min`, `deadline_months_before`,
+  `extension_months_max`, `waiting_period_years`, `points`, `average_min` / `_max` (`_scale_5`), `document_age_months_max`, `percent_of_member_fee`.
 - HNK secondary school law (MH-779: Zakon o srednjoškolskom odgoju i obrazovanju 8/00, 4/04, 5/04, 8/06, the Ministry's
   unofficial consolidation, Bosnian; `corpus/notes/canton-hercegovacko-neretvanski.md`) uses the MH-202 bodies (`ministry
   (Ministarstvo obrazovanja, nauke, kulture i sporta)`, `government (Vlada Kantona)`, `Assembly (Skupština Kantona)`) and the
