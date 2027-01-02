@@ -4,7 +4,7 @@ Part of `corpus/sources/state.md`, which names the other parts.
 
 ## Health treaties (MH-3088)
 
-Recipe: `scripts/corpus/health_treaties.py` (`--offline` uses `raw/`), with the notes and word fixes in `health_treaties_data.py`. Six texts come from the
+Recipe: `scripts/corpus/health_treaties.py` (`--offline` uses `raw/`), with the notes and word fixes in `health_treaties_data.py`. Seven texts come from the
 free PDF of a whole issue of Službeni glasnik BiH – Međunarodni ugovori
 (`https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=<no>&NivoIzdavanja_FK=7&GodinaIzdanja=<year>`), Bosnian edition. The CEFTA agreements on
 doctors and nurses, in the same inventory row, are in `state--education.md` (MH-3007). All read on 2026-12-29.
@@ -28,7 +28,7 @@ reached from here, nor through the Wayback Machine, which was offline. The text 
 The treaty office of the Council of Europe refuses automated requests; its charts were found as PDFs on rm.coe.int.
 
 Amendments and denunciations: none in the act lists of Međunarodni ugovori 2001-2026; not checked: 2002: 9; 2003: 6; 2008: 4, 5, 10, 11; 2012: 1, 3, 4; 2022: 9.
-Seen in the same lists and not ingested: the International Health Regulations of 2005 (ratification 8/09, consent 6/09; MH-3320), the Helsinki water convention (7/09, 8/09),
+Seen in the same lists and not ingested: the Helsinki water convention (7/09, 8/09),
 and ILO conventions on social security and safety at work (10/26, consent 5/26).
 
 The Dutch treaty database (`https://treatydatabase.overheid.nl/en/Treaty/Details/012602_p`, `…/010032_p`, read 2027-01-02, MH-3316) has BiH's deposits: MEDICRIME 18 September 2020, tobacco 10 July 2009 (accession). It lists no declaration or
@@ -39,6 +39,18 @@ The same database (`…/012149_p`, `…/009183_p`, read 2027-01-02, MH-3318) giv
 illicit trade in the Official Journal of the EU L 268 of 1 October 2016 (`https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:22016A1001(01)`); water in the UNECE document MP.WAT/2000/1 (unece.org answers 403; its copy of `unece.org/fileadmin/DAM/env/documents/2000/wat/mp.wat.2000.1.e.pdf` on web.archive.org).
 
 Norms: MH-3314 (biomedicine), MH-3316 (MEDICRIME, tobacco), MH-3318 (illicit trade, water); searches that wait for them: MH-3315, MH-3317, MH-3319.
+
+## The International Health Regulations (2005) (MH-3320)
+
+Same recipe, read on 2027-01-02. **Ingested**: `state/medjunarodni-zdravstveni-propisi-2005` (66 articles, Aneksi 1-9), from Međunarodni ugovori 8/09 of 3 September 2009 (consent 6/09).
+
+- **The free PDF of 8/09 is whole** (520 pages): Croatian pp. 39-73, Serbian 74-109, Bosnian 110-145. The annexes (pp. 125-144) are images without a text layer, mirrored or turned; they were rendered upright and transcribed by hand from the Bosnian edition.
+- **Status**: WHO, IHR (2005) as amended in 2014, 2022 and 2024 (`https://apps.who.int/gb/bd/pdf_files/IHR_2014-2022-2024-en.pdf`), Appendix 1 as at 19 June 2026. BiH: Regulations 15 June 2007; amendments of 2014 (WHA67.13) 11 July 2016, of 2022 (WHA75.12)
+  31 May 2024, of 2024 (WHA77.17) 19 September 2025. Its lists of rejections and reservations do not name BiH.
+- **Amendments are not in the gazette**: act lists of Međunarodni ugovori 2005-2026, word ZDRAVSTVEN; not checked: 2008: 4, 5, 10, 11; 2012: 1, 3, 4; 2022: 9. No official Bosnian text of them was found, so only the 2005 wording is ingested.
+- **English texts compared**: WHA58.3 (`WHA58_3-en.pdf`, the text of 2005) with the edition above, word by word; the Bosnian print against WHA58.3 only where it reads oddly.
+- Norms: MH-3800; the search that waits for them: MH-3801.
+- **Seen, not ingested**: Declaration on strengthening national and regional capacities for preparedness and response to epidemics and for implementing the IHR, Međunarodni ugovori 10/09 of 11 November 2009 (consent and ratification).
 
 ## Narcotic drugs: the law 8/06, its List and bylaws (MH-3087)
 

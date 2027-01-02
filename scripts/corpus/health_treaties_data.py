@@ -11,10 +11,11 @@ MEDICRIME = "konvencija-vijeca-evrope-o-krivotvorenju-medicinskih-proizvoda-i-sl
 TOBACCO = "okvirna-konvencija-svjetske-zdravstvene-organizacije-o-kontroli-duhana"
 ILLICIT = "protokol-o-uklanjanju-nezakonite-trgovine-duhanskim-proizvodima"
 WATER = "protokol-o-vodi-i-zdravlju"
+IHR = "medjunarodni-zdravstveni-propisi-2005"
 
 
-def published(issue: str, date: str) -> dict:
-    return {"issue": f"Međunarodni ugovori {issue}", "date": date, "source": "the header of the issue's pages (sluzbenilist.ba PDF, MH-3088)"}
+def published(issue: str, date: str, read_in: str = "MH-3088") -> dict:
+    return {"issue": f"Međunarodni ugovori {issue}", "date": date, "source": f"the header of the issue's pages (sluzbenilist.ba PDF, {read_in})"}
 
 
 ACTS = {
@@ -180,6 +181,38 @@ ACTS = {
              "prikladan način' for 'as appropriate'; čl. 8 st. 2 other emergencies, in English 'other matters'; čl. 13 st. 2 leaves out "
              "'which are transboundary impacts'. (MH-3318)",
             LISTS]},
+    IHR: {
+        "title": "Međunarodni zdravstveni propisi (2005)",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/09", "url": ISSUE.format(8, 2009), "file": "issue.pdf", "pages": (110, 145), "yu": True, "hung": True, "lead": 9.0,
+        "titled": True, "plain_parts": True, "indent": 14.2, "no_preamble": True, "annexes": "state-medjunarodni-zdravstveni-propisi-aneksi-8-09.txt",
+        "start": "Na osnovu člana V", "consent": "372/09", "stop": "Broj 01-", "preamble": "DIO I. -",
+        "part": r"DIO [IVX]+\. -|Poglavlje [IVX]+\. -", "chapter": "Poglavlje",
+        "decision": "Odluka o ratifikaciji (Predsjedništvo BiH, broj 01-011-1970-22/09, 27. jula 2009. godine)", "articles": 66,
+        "published": published("8/09", "2009-09-03", "MH-3320"), "as_printed": {"Aneks 1": [1, 2, 3, 4, 5, 6, 1, 2], "Aneks 4": [1, 2, 1, 2]},
+        "notes": [
+            TREATY + "It is the International Health Regulations (2005), adopted by the World Health Assembly on 23 May 2005 (WHA58.3). Entry 'odluka' is "
+             "the Presidency's ratification decision (consent of the Parliamentary Assembly 372/09 of 18 June 2009, in Međunarodni ugovori 6/09). (MH-3320)",
+            "In force for BiH since 15 June 2007, before the ratification was decided and printed: the Regulations bind a member of the WHO that does not "
+             "reject them in time (čl. 59). Source: WHO, IHR (2005) as amended in 2014, 2022 and 2024, Appendix 1, as at 19 June 2026. Time limits by "
+             "reckoning from that day: Aneks 1 dio A st. 2 (assessment, two years) 15 June 2009; čl. 5 st. 1 and čl. 13 st. 1 (core capacities, "
+             "five years) 15 June 2012, extensions apart.",
+            "THIS IS THE 2005 TEXT, NO LONGER THE ONE IN FORCE. By the same Appendix 1 the amendments are in force for BiH: Aneks 7 (WHA67.13) since "
+             "11 July 2016; čl. 55, 59, 61, 62, 63 (WHA75.12) since 31 May 2024; čl. 1-6, 8, 10-13, 15-21, 23, 24, 27, 28, 35, 37, 43-45, 48, 49, 54, "
+             "new Articles 44 bis and 54 bis, and Aneksi 1-4, 6, 8 (WHA77.17) since 19 September 2025. Unchanged: čl. 7, 9, 14, 22, 25, 26, 29-34, 36, 38-42, "
+             "46, 47, 50-53, 56-58, 60, 64-66, Aneks 5. In Aneks 9 the WHO's edition has the newer form of the "
+             "International Civil Aviation Organization, in force since 15 July 2007. No amendment is printed in the act lists of Međunarodni ugovori to 2026, and no official "
+             "Bosnian translation was found. Read the changed provisions in the WHO's English text "
+             "(apps.who.int/gb/bd/pdf_files/IHR_2014-2022-2024-en.pdf) before a norm or a finding rests on them; main changes: corpus/notes/state--health.md.",
+            "Source: Bosnian edition in the free PDF of the whole issue, pp. 110-145, in the old YU font. Aneksi 1-9 (pp. 125-144) are printed as "
+             "images and were transcribed by hand (scripts/corpus/transcribed/state-medjunarodni-zdravstveni-propisi-aneksi-8-09.txt): ___ is a "
+             "blank to fill in, ' | ' parts the cells of a table, '-' is an empty cell, [a] or [1] a footnote mark. The authentic texts are Arabic, "
+             "Chinese, English, French, Russian and Spanish (čl. 66), not the Bosnian one.",
+            "The print departs from the English text (WHA58.3), kept as printed: čl. 39 st. 6 lets the authority issue the exemption certificate 'ako nije "
+             "zadovoljan' that the ship is free of infection, in English 'if it is satisfied'; čl. 62 st. 5 deems a reservation accepted if a third of the "
+             "states object, in English unless they do; čl. 45 st. 2 d 'ne budu duži', in English 'not kept longer'; čl. 43 st. 3 leaves out conveyances; "
+             "Aneks 1 B st. 2 b leaves out laboratories and the analysis of samples; Aneks 5 st. 1 'dezinfekcija', in English disinsection; Aneks 7 st. 2 c "
+             "'moraju se primjenjivati', in English 'may be applied'. Other slips ('aerodrome', 'reackije', 'Propipsa', 'navedebug') are kept.",
+            LISTS.replace("Amendments and denunciation: none in", "Amendments and denunciation: none printed in").replace("2001-2026 (read 2026-12-29)", "2005-2026 (read 2027-01-02)").replace("2002: 9; 2003: 6; ", "")]},
 }
 
 FIXES: dict[str, list[tuple[str, str, int]]] = {
@@ -227,6 +260,11 @@ FIXES: dict[str, list[tuple[str, str, int]]] = {
         ("u sigurnoj\ue0001\ue001 razmjeni", "u sigurnoj [fusnota 1: Sigurna razmjena informacija između dviju strana otporna je na presretanje i neovlašteno mijenjanje (krivotvorenje). Drugim riječima, informacije razmijenjene između dviju strana ne može pročitati ili izmijeniti treća strana.] razmjeni", 1),
         ("učestvovalа", "učestvovala", 1),
         ("\nProtokol o uklanjanju nezakonite trgovine duhanskim proizvodima 4. Kako", "\n4. Kako", 1)],
+    IHR: [
+        ('države-potpisnice; "lični podaci"', 'države-potpisnice;\n"lični podaci"', 1),
+        ("iz potparagrafa (b); te (b) u slučaju broda", "iz potparagrafa (b); te\n(b) u slučaju broda", 1),
+        ("akoganabroduima", "ako ga na brodu ima", 1), ("državepotpisnice", "države-potpisnice", 1), ("obaveznuu odnosu", "obaveznu u odnosu", 1),
+        ("SvakadržavakojaniječlanicaSZOakojajepostala", "Svaka država koja nije članica SZO a koja je postala", 1)],
     WATER: [
         ("SАRADNJA", "SARADNJA", 1),
         ("te n) Pri", "te\nn) Pri", 1),

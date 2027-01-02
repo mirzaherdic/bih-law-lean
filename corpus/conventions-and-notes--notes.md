@@ -56,6 +56,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | The MEDICRIME and the WHO tobacco control conventions (MH-3316) | `notes/state--health.md` |
 | The protocols on illicit tobacco trade and on water and health (MH-3318) | `notes/state--health.md` |
 | The biomedicine convention with the protocols on research and cloning (MH-3314) | `notes/state--health.md` |
+| The International Health Regulations (2005) (MH-3320) | `notes/state--health.md` |
 | Rulebooks on the authorisation and classification of medicines (MH-3321) | `notes/state--health.md` |
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `notes/state--human-rights.md` |
 | The conventions on the rights of the child, against torture and on racial discrimination, with protocols (MH-2871) | `notes/state--human-rights.md` |

@@ -6,7 +6,8 @@
 The Convention on Human Rights and Biomedicine with its protocol on biomedical research (Službeni glasnik BiH – Međunarodni ugovori 11/07),
 its protocol against cloning (2/15), the MEDICRIME Convention (12/20), the WHO Framework Convention on Tobacco Control (4/09) and its
 protocol on illicit trade (10/26), all from the free PDFs of whole issues, Bosnian edition; and the Protocol on Water and Health, whose issue
-(7/10) is not free, from a Bosnian text on the site of the Aarhus Centre in Sarajevo.
+(7/10) is not free, from a Bosnian text on the site of the Aarhus Centre in Sarajevo. MH-3320 added the International Health Regulations (2005)
+from 8/09, whose annexes the gazette prints as images: they are read from a transcription (`annexes`, a file of transcribed/).
 
 Lines are read by their place on the page and by font: "Član N." opens an article, a title over an article is its `part`, a number opens
 a paragraph, points go on lines of their own in it. `lead` is the distance between two lines of one paragraph where a wider one shows a new
@@ -71,7 +72,7 @@ def read_lines(raw: bytes, act: dict) -> list[Line]:
 
 def decision(lines: list[Line], act: dict) -> tuple[dict, list[Line]]:
     """The ratification decision, and the lines of the treaty that its čl. 2 quotes."""
-    says = next(i for i, ln in enumerate(lines) if ln.text.endswith("glasi:"))
+    says = next(i for i, ln in enumerate(lines) if ln.text.endswith(("glasi:", "glase:")))
     after = max(i for i, ln in enumerate(lines) if ln.text == "Član 3.")
     tail = [i for i in range(after, len(lines)) if HEAD.match(lines[i].text)] + [len(lines)]
     head = [ln.text for ln in lines[:says + 1]]
@@ -124,11 +125,14 @@ def closed_item(before: str) -> bool:
 def articles(lines: list[Line], act: dict) -> list[dict]:
     out: list[dict] = [{"article": "preambula", "lines": []}]
     part: list[str] = []
+    above: list[str] = []      # the part a chapter ("Poglavlje I.") stands in
     for ln in lines:
         entry = out[-1]
-        if head := HEAD.match(ln.text) or (ln.bold and TITLED.match(ln.text)):
-            out.append({"article": f"čl. {head[1]}", "part": joined(part) if part else None, "title": [head[2]] if head[2] else [], "lines": [], "open": True})
+        if head := HEAD.match(ln.text) or ((ln.bold or act.get("titled")) and TITLED.match(ln.text)):
+            out.append({"article": f"čl. {head[1]}", "part": " / ".join(joined(x) for x in (above, part) if x) or None, "title": [head[2]] if head[2] else [], "lines": [], "open": True})
         elif re.match(act["part"], ln.text) and (ln.bold or act.get("plain_parts")):
+            if "chapter" in act:
+                above = (above or part) if re.match(act["chapter"], ln.text) else []
             part, entry["open"] = [ln.text], "part"
         elif entry.get("open") == "part" and (ln.bold or (act.get("plain_parts") and ln.text.isupper())):
             part.append(ln.text)
@@ -169,6 +173,26 @@ def appendix(lines: list[Line], act: dict) -> dict:
     return entry
 
 
+def annexes(name: str) -> list[dict]:
+    """The annexes from a transcription: "## name | title" opens one, an empty line a paragraph, a new line a line in it."""
+    out: list[dict] = []
+    fresh = True
+    for line in (HERE / "transcribed" / name).read_text(encoding="utf8").splitlines():
+        if line.startswith("## "):
+            article, _, title = line[3:].partition(" | ")
+            out.append({"article": article} | ({"heading": title} if title else {}) | {"paragraphs": []})
+            fresh = True
+        elif not line:
+            fresh = True
+        elif out and not line.startswith("=== str."):
+            if fresh:
+                out[-1]["paragraphs"].append(line)
+            else:
+                out[-1]["paragraphs"][-1] += "\n" + line
+            fresh = False
+    return out
+
+
 def build(slug: str, offline: bool) -> list[str]:
     act, folder, problems = ACTS[slug], ROOT / "corpus" / "state" / slug, []
     original = folder / "raw" / act["file"]
@@ -181,12 +205,14 @@ def build(slug: str, offline: bool) -> list[str]:
         first, lines = decision(lines, act)
         entries.append(first)
     begin = next(i for i, ln in enumerate(lines) if ln.text.startswith(act["preamble"]) and i >= act.get("skip", 0))
-    end = next(i for i, ln in enumerate(lines) if i > begin and ln.text.startswith(act["closing"]))
+    end = next(i for i, ln in enumerate(lines) if i > begin and ln.text.startswith(act["closing"])) if "closing" in act else len(lines)
     for ln in lines[begin:end]:
         ln.text = act.get("lines", {}).get(ln.text, ln.text)      # a line read as another one: an article printed with the number of the next
-    entries += articles(lines[begin:end], act)
+    entries += [e for e in articles(lines[begin:end], act) if e["paragraphs"] or e["article"] != "preambula" or not act.get("no_preamble")]
     if "appendix" in act:
         entries.append(appendix(lines[next(i for i, ln in enumerate(lines) if ln.text.startswith(act["appendix"])):], act))
+    if "annexes" in act:
+        entries += annexes(act["annexes"])
     text = "".join(json.dumps(e, ensure_ascii=False) + "\n" for e in entries)
     for old, new, times in FIXES[slug]:
         old, new = (json.dumps(x, ensure_ascii=False)[1:-1] for x in (old, new))

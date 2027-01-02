@@ -74,6 +74,29 @@ Acts: `state/protokol-o-uklanjanju-nezakonite-trgovine-duhanskim-proizvodima`, `
 - The English text of the Convention and of the cloning protocol was not read.
 - The search for candidates is MH-3315. The domestic laws to compare that had no norms when this was written: FBiH laws on transplantation and on patients' rights, RS law on transplantation of organs.
 
+## The International Health Regulations (2005) (MH-3320)
+
+`state/medjunarodni-zdravstveni-propisi-2005` ('IHR'; 8/09, 66 articles, Aneksi 1-9). Sources: `corpus/sources/state--health.md`.
+
+- **The corpus has the 2005 text, and much of it has changed.** In force for BiH: the Regulations since 15. 6. 2007, amendments of Aneks 7 since 11. 7. 2016, of čl. 55, 59, 61-63 since 31. 5. 2024, and of 2024 since 19. 9. 2025. `meta.json` lists the changed provisions. None was printed in BiH:
+  whether an amendment binds inside BiH without publication is open; it binds the state toward the others (čl. 59, WHO constitution art. 22).
+- **What changed, by the English text** (WHO edition, not in the corpus):
+  - Aneks 7 st. 2 a: a yellow fever certificate is valid for life, not 10 years;
+  - čl. 1: new terms 'pandemic emergency', 'relevant health products', 'National IHR Authority'; čl. 12: the Director-General also declares a pandemic emergency;
+  - čl. 4: each state names one or two bodies as National IHR Authority and Focal Point, and adjusts its law for that;
+  - čl. 5, 13, Aneks 1: capacities also for prevention and preparedness; a list for the intermediate level; risk communication, access to health services;
+  - čl. 6: IAEA or another competent organisation; čl. 10: WHO 'should' share information if an offer is refused;
+  - čl. 13 st. 7-9, 15-18, 44, 44 bis, 54 bis: access to health products, money, a committee of the states;
+  - čl. 23, 24, 27, 28: measures on board, quarantine named beside isolation; čl. 35, Aneks 6: digital documents; čl. 37, Aneks 8: 'Ship Declaration of Health';
+  - čl. 43 st. 7: consultations may go through the Director-General and are confidential;
+  - čl. 59: amendments enter into force after 12 months, and may be rejected within 10.
+- **Firm for BiH in both texts**: čl. 4 (a focal point reachable at all times), 6 (notice to WHO within 24 hours), 23 st. 3 and 31 (consent of the traveller; compulsion only on evidence of an imminent risk), 32 (treatment of travellers), 40 and 41 (no charges, one public tariff), 43 (limits of stricter measures, report within 48 hours), 45 (personal data).
+- **`validity` is not set**: `validity.py` refuses an act in force (15. 6. 2007) before it was published (3. 9. 2009). MH-3800 decides how to record it: the ratification decision is in force from its publication (its čl. 3), the Regulations bound the state earlier.
+- **Time limits by reckoning**: assessment (Aneks 1 A st. 2) 15. 6. 2009, capacities (čl. 5 st. 1, 13 st. 1) 15. 6. 2012.
+- **Never build a finding on these mistranslations**: čl. 39 st. 6 ('ako nije zadovoljan', English 'if it is satisfied'), čl. 62 st. 5 (reservation accepted if a third objects, English unless), Aneks 5 st. 1 (dezinfekcija, English disinsection), Aneks 7 st. 2 c ('moraju', English 'may'). The authentic texts do not include Bosnian (čl. 66).
+- **Citing**: annexes are `Aneks 1` to `Aneks 9`; in 1 and 4 the paragraph numbers start again in part B.
+- **Next**: norms MH-3800, then the search MH-3801.
+
 ## Rulebooks on the authorisation and classification of medicines (MH-3321)
 
 `state/pravilnik-o-postupku-i-nacinu-davanja-dozvole-za-stavljanje-lijeka-u-promet` (75/11, by the Minister of Civil Affairs), `state/pravilnik-o-nacinu-i-postupku-razvrstavanja-lijekova` (50/25, by the Agency's Expert Council). Both under the medicines law 58/08; sources: `corpus/sources/state--medicines.md`.
