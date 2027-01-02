@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3556 · BIH-4101 proved once (Brčko law on banks: fine up to twenty times the damage vs the highest fines of the misdemeanour law), stays a candidate; BIH-4099 and BIH-4100 rejected (consent of a regulatory body of Brčko District: no impossible duty)
 - 2027-01-02 · MH-3555 · BIH-4096 and BIH-4097 (Central Bank law: Governor's term, reserve assets) proved once; BIH-4098 (money market) rejected with a theorem
 - 2027-01-02 · MH-3553 · Brčko adult and preschool education: BIH-4082, 4083, 4085 and 4086 proved once; BIH-4084 rejected (a fee charged for a 17-year-old can be borne by another)
 - 2027-01-02 · MH-3552 · Proved BIH-4087, 4088, 4089 and 4090 once (Brčko higher education law against the state framework law: arts university, rector from the own staff, subject programmes adopted by the faculty, study rules approved by the board), each on a stated reading with the other reading as a control; they stay candidates for the blind cross-check.

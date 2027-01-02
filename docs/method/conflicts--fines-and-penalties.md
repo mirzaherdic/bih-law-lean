@@ -123,6 +123,8 @@ Brčko Zakon o prekršajima (24/07 to 6/22) čl. 12 st. 4 to 7; no clause like t
 
 - **Date each figure**: 30 KM for a natural person is from 6/22 (20 KM before), 500 KM for a legal person from 2007 (BIH-3738, rejected).
 - **An earlier special law below the 30 KM**: a candidate (MH-2660, BIH-3804, certified). That st. 4 reaches the court rests on st. 3, which bounds a mitigated fine by it. An inference: prove the limit for the legislator only as a control.
+- **An earlier special law above the highest fine** (a multiple of the damage without a cap, law on banks čl. 19 st. 4; MH-3556, BIH-4101, proved once): a candidate too. St. 5 has no sentence like st. 3 that ties the court to it, so the inference rests on
+  the same words in st. 4 and on st. 7, and is weaker: same control. The amounts are from 6/22; in 24/07 they were 1.500, 3.000 and 15.000 KM. Čl. 93 st. 2 ends only proceedings before other bodies.
 
 ## The milder later law and misdemeanours
 
