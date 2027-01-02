@@ -64,6 +64,9 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     meets the conditions) or `¬ ImpossibleDuty n` (`not_impossibleDuty_of_meetable`).
   - **Before a dead rule, read the act's definitions of the terms its conditions use**: they may separate two articles whose words run together (MH-2447, BIH-3690, 3694 and MH-2478, BIH-3795, rejected: 'organizacioni dio' for the
     centre of business in one article and for a unit in the next).
+  - **'Samo' in a definition against a rule of the same act on the case it leaves out** ('recenzija … samo … u sklopu akreditacije', 'proces recenzije koji nije u sklopu akreditacije', accreditation rulebook of Kanton Sarajevo čl. 2, 22;
+    MH-3650, BIH-4111, rejected): where the act writes the two cases as a pair with different steps, and 'samo' still shuts something out (there the other models of accreditation), it does not reach the second case. An inference: prove the
+    definition to the letter as a control.
   - **'Navedeno u' another item, with a number that item seems to exclude** (a weapon listed by a magazine for more than 10 rounds that holds at most three; weapons law of Kanton Sarajevo čl. 6, the same item in five other cantons; MH-2047,
     BIH-2929, rejected): see whether the two numbers can be about two states or parts of one thing (two removable magazines). An inference: prove both measured at one moment as a control.
   - **A formula that has lost a word** ('zbir aritmetičkih svih pojedinačnih ocjena', FBiH training programme for foster carers, point 23.4; MH-3080, BIH-2728, rejected): where a word left standing has a meaning only with the lost one, and

@@ -37,7 +37,8 @@ year of HEL čl. 49 st. 3 is counted from the entry in the Register, an inferenc
 a clause by which the law gives way and not taken: it would leave čl. 49 st. 3 and čl. 78 st. 1 without effect. BIH-4110 is rejected: čl. 34 read with čl. 29 st. 2
 means the legally binding refusal.
 
-Next stage: MH-3649 (BIH-4104 to 4107, 4110) and MH-3650 (BIH-4108, 4109, 4111, 4113).
+**Decided in MH-3650.** BIH-4108, 4109 and 4113 are proved once, each on a stated reading with the others as controls; no words decide between the readings. BIH-4113 also takes as a hypothesis that the state titles
+rulebook does not provide the title. Cross-check: MH-4049. BIH-4111 is rejected: 'samo' says in which accreditation a review is used, and čl. 22 st. 7 is about a review that is part of none.
 
 ## Pairs dropped
 

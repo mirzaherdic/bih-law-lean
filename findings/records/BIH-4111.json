@@ -3,7 +3,7 @@
   "title": "Review (recenzija) of a study programme outside the accreditation of an institution in Kanton Sarajevo: its steps are laid down (accreditation rulebook 48/23 čl. 22 st. 7), although review is by definition carried out only within that accreditation (čl. 2 tač. d, čl. 22 st. 1)",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -34,12 +34,17 @@
       "quote": "Recenzija studijskih programa se provodi samo za pojedinačne studijske programe u sklopu akreditacije visokoškolske ustanove, kao postupak koji prethodi posjeti Komisije."
     }
   ],
-  "explanation": "Candidate only, not formalized. Found in MH-3481. The definition and čl. 22 st. 1 say twice that a review is carried out only for single study programmes within the accreditation of the institution; st. 7 lays down the steps of a review that is not within it. As defined, no process is both a review and outside the accreditation, so st. 7 has no case. Čl. 16 st. 1 tač. c agrees with the definition: it names the instrument only for programmes accredited within the institution's accreditation. Doubts: (1) 'samo' may limit the kind of programme ('pojedinačne', not a cluster) and not the setting; st. 7 then has its cases, and the words 'u sklopu akreditacije' in st. 1 merely describe the first kind. (2) St. 7 may be meant as an exception or a second, voluntary kind of review; the act does not say so. (3) The state standards (Prilog, as amended by 26/19) count review among the mechanisms for study programmes without tying it to the institution, which explains st. 7 but does not change the definition. The reading of 'samo' decides the finding. Text: the accreditation rulebook is read as published in 48/23, in force from 17. 11. 2023; the amendments in 21/25 (29. 5. 2025) could not be found, so the finding holds for the time up to 29. 5. 2025 and is not claimed for later. The law 36/22 was amended by 28/25, which did not touch the articles cited.",
+  "explanation": "Found in MH-3481. The definition and čl. 22 st. 1 say twice that a review is carried out only for single study programmes within the accreditation of the institution; st. 7 lays down the steps of a review that is not within it. As defined, no process is both a review and outside the accreditation, so st. 7 has no case. Čl. 16 st. 1 tač. c agrees with the definition: it names the instrument only for programmes accredited within the institution's accreditation. Doubts: (1) 'samo' may limit the kind of programme ('pojedinačne', not a cluster) and not the setting; st. 7 then has its cases, and the words 'u sklopu akreditacije' in st. 1 merely describe the first kind. (2) St. 7 may be meant as an exception or a second, voluntary kind of review; the act does not say so. (3) The state standards (Prilog, as amended by 26/19) count review among the mechanisms for study programmes without tying it to the institution, which explains st. 7 but does not change the definition. The reading of 'samo' decides the finding. Text: the accreditation rulebook is read as published in 48/23, in force from 17. 11. 2023; the amendments in 21/25 (29. 5. 2025) could not be found, so the finding holds for the time up to 29. 5. 2025 and is not claimed for later. The law 36/22 was amended by 28/25, which did not touch the articles cited. Decided in MH-3650: rejected, see the reason.",
   "found_in": "MH-3481",
   "found_at": "2027-01-02",
   "defect": {
     "rule_norm": 1,
     "condition": "koji nije u sklopu akreditacije visokoškolske ustanove",
     "why_unsatisfiable": "čl. 2 tač. d defines a review of study programmes as an instrument carried out only ('samo') within the accreditation of an institution, and čl. 22 st. 1 repeats it; a 'proces recenzije' that is not within the accreditation of an institution is therefore no review in the sense of the act"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih4111",
+    "theorem": "BihLaw.Findings.Bih4111.not_dead"
+  },
+  "rejected_reason": "Not a dead rule, proved in Lean (MH-3650): BihLaw.Findings.Bih4111.not_dead. 'Samo' in čl. 2 tač. d and čl. 22 st. 1 says in which accreditation the instrument is used: that of a single programme within the accreditation of the institution, not that of a cluster and not a separate one, which both include a visit (čl. 16 st. 1, 20 st. 1 tač. f). Čl. 22 st. 7 is about a review that is part of no accreditation: its steps have no request, no commission and no decision, only a self-evaluation report, independent reviewers and a plan for improvement. So st. 7 has its cases, and 'samo' keeps its own (samo_bars_cluster). This is an inference from the act's structure, not a clause: st. 2 ('u sklopu akreditacije') and st. 7 ('koji nije u sklopu akreditacije') are written as a pair with different steps, so the act knows both. Read to the letter, the definition would leave the whole of st. 7 without a case (control: dead_if_literal)."
 }
