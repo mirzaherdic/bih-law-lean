@@ -23,6 +23,8 @@ other reading as a control.
 - **An order to the entities to align a named law** within a time limit (34/02 čl. 99) is no clause on which norm applies: it sets no `yields`.
 - **Two paragraphs of one article, one body 'ustanovljava', another 'naređuje' the same thing 'iz stava 1.'** (closed season for fish, FBiH freshwater fishing law čl. 37; MH-1990, BIH-2769, rejected): two steps, both can be taken. An inference: prove one decision
   for two bodies as a control. It does not reach two articles that use one verb for one named act (BIH-0267).
+- **One law names two acts of two kinds on one matter**, a decision of the Council that defines the rules of exchange and a rulebook of the director on it with the Council's consent (law on the Agency for identification documents čl. 21, 23 st. 2; MH-2862,
+  BIH-3028, rejected): both can be adopted. An inference: prove one act only as a control. It does not reach two articles that give all questions of one subject, in the same words, to one author each (čl. 5 st. 4, 23 st. 3; BIH-3027, proved once).
 
 ## Two inspectorates over one place
 

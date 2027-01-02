@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2862 · BIH-3027, 3029, 3030, 3034 (registers of the Agency for identification documents) proved once, still candidates; BIH-3028 rejected (two acts can stand together)
 - 2027-01-02 · MH-2297 · Cross-check certifies BIH-2499 (carry-over of appropriations below 500.000 KM in Bosansko-podrinjski kanton), BIH-2501 and BIH-2503 (first operational plans due before the law was in force)
 - 2027-01-02 · MH-2295 · Cross-check: BIH-2498 certified; BIH-2496 and BIH-2497 proved twice and left candidates (whether the Government chooses the holiday allowance or only states the 50% of the pay law is open)
 - 2027-01-02 · MH-2293 · Cross-check: BIH-2476 and BIH-2477 certified (quarterly plans due before the budget execution laws for 2026 and 2025 were in force); BIH-2481 proved twice, stays a candidate (debt law čl. 19 st. 1 and the reach of čl. 50 leave the result open)

@@ -3,7 +3,7 @@
   "title": "Rules on the exchange of data from the Agency's registers: defined by a special decision of the Council of Ministers (state Zakon o Agenciji za identifikacione dokumente čl. 21 tač. e) vs in a rulebook of the director with the Council's consent (čl. 23 st. 2 tač. b)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "The rules by which data of the Agency's registers are exchanged are to be changed. Čl. 21 tač. e has them defined by a special decision of the Council of Ministers on the director's proposal; čl. 23 st. 2 tač. b has them in a rulebook that the director adopts with the Council's consent. The shape is that of the certified BIH-1083 (adopted by the Government on a proposal, or by the Ministry with consent). One law, one date, no clause. Practice follows čl. 23: the rulebook 35/09, amended by 55/15, is the director's, and the Council's rulebook on the content of the registers (55/15), issued under čl. 21, leaves the rules of exchange out of the subjects its čl. 1 st. 1 lists. Doubts: (1) the Council's decision could set the frame and the director's rulebook the details, and then both are met; the law does not say so; (2) both bodies take part in both procedures, so the practical effect is small. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).",
   "found_in": "MH-1721",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "The law names two acts of two kinds, and both can be adopted: a special decision of the Council of Ministers that defines eight matters for each register, the manner and rules of exchange among them (čl. 21), and a rulebook of the director on access and exchange (čl. 23 st. 2 tač. b). Neither provision says that its act is the only one, and the Council's consent to the rulebook keeps the two in line. Proved: BihLaw.Findings.Bih3028.not_genuine. This is an inference from the names of the acts, not a clause; if the exchange had to be regulated in one act only, the conflict would be genuine (conflict_if_one_act). It differs from BIH-1083, where one article cites the very act of the other, and from BIH-3027, where both provisions give all questions of one subject, in the same words, to one author.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3028",
+    "theorem": "BihLaw.Findings.Bih3028.not_genuine"
+  }
 }

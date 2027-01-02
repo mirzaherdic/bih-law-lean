@@ -27,6 +27,10 @@ Sarajevo; none of these copies is a gazette page. The data protection law gives 
 | BIH-3036 | travel documents law čl. 19 st. 5 vs Agency law čl. 4 st. 3 | duty_conflict, price of urgent issue |
 | BIH-3037 | road traffic law čl. 10 st. 3 vs content čl. 27, 33 | duty_conflict, who fixes the content of the registers of drivers and vehicles |
 
+**MH-2862**: BIH-3027, 3029, 3030 and 3034 proved once (still candidates, a blind cross-check follows); BIH-3028 rejected, because the Council's decision and the director's rulebook can both be adopted. For
+BIH-3029 the example moved from registered vehicles to identity card data: road traffic law čl. 244 st. 3 opens the records on vehicles and drivers to 'državni organi'. For BIH-3034 no law prescribing the number was
+found; searched: the laws in corpus/, and copies (no gazette pages) of the RS law on road traffic safety and the compulsory traffic insurance laws of the FBiH (2020) and RS.
+
 ## Leads that became no candidate
 
 | Lead | Result |
