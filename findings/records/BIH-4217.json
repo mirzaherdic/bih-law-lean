@@ -34,7 +34,19 @@
       "quote": "Licima iz stava 2. ovog člana neće biti nametnuto nijedno ograničenje koje nije predviđeno zakonom"
     }
   ],
-  "explanation": "Who: the prison director. Witness: an epidemic breaks out, no health authority has ordered measures on visits, and the director forbids all visits for two months. The house rules allow it. The law gives two family visits a month and forbids limits not provided by law; the limit it does provide, čl. 96 st. 4, is for reasons of security only, and the house rules name the epidemic beside the security reasons, not among them. Doubts: (1) an epidemic in a prison may be a reason of security in the sense of čl. 96 st. 4; then the ban has its ground in the law and nothing collides; (2) čl. 97 st. 6 leaves the time and manner of visits to the house rules; a ban for months is more than that; (3) measures ordered under the law on infectious diseases (čl. 43, 44) would be a ground of their own. The ban for security is not at issue. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
+  "explanation": "Who: the prison director. Witness: an epidemic breaks out, no health authority has ordered measures on visits, and the director forbids all visits for two months. The house rules allow it. The law gives two family visits a month and forbids limits not provided by law; the limit it does provide, čl. 96 st. 4, is for reasons of security only, and the house rules name the epidemic beside the security reasons, not among them. Doubts: (1) an epidemic in a prison may be a reason of security in the sense of čl. 96 st. 4; then the ban has its ground in the law and nothing collides; (2) čl. 97 st. 6 leaves the time and manner of visits to the house rules; a ban for months is more than that; (3) measures ordered under the law on infectious diseases (čl. 43, 44) would be a ground of their own. The ban for security is not at issue. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Proved once in MH-3679 (BihLaw.Findings.Bih4217.conflict), on the assumption that the epidemic is no reason of security in the sense of čl. 96 st. 4 (an open term). If it is one, the law itself allows the ban and nothing collides (no_collision_if_security); the same where a health body has ordered a measure that stops visits (no_collision_if_ordered). Against the assumption: an infection in a closed institution may endanger the persons in it. For it: the house rules name the epidemic beside the security reasons. Čl. 97 st. 6 leaves to the house rules the time, manner and length of visits; if it also left them whether there are visits, they would prevail (no_conflict_if_left). The bylaw ranks below its law, so nothing else settles the pair (law_prevails).",
   "found_in": "MH-2964",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4217",
+    "theorem": "BihLaw.Findings.Bih4217.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "iz razloga bezbjednosti",
+      "article": "čl. 96 st. 4",
+      "decided_by": "the director of the prison, who may withhold visits on that ground",
+      "why": "the law does not say what counts as a reason of security, nor whether the danger of an infection is one"
+    }
+  ]
 }

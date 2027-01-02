@@ -48,6 +48,8 @@ Outcome of MH-3677: BIH-4204, 4206, 4207 and 4208 proved once, candidates; BIH-4
 
 Outcome of MH-3678: BIH-4210, 4211 and 4212 proved once, candidates; BIH-4209 and 4213 rejected, because J 5 and J 93(1) keep limits and disciplinary measures within the law.
 
+Outcome of MH-3679: BIH-4215, 4217 and 4218 proved once, candidates; BIH-4214 rejected, because no provision sends a parcel back and no ordinary number of parcels is set; BIH-4216 rejected, because J 72(3) sends the disposal of pay to the law.
+
 ## Leads that gave no candidate
 
 | Lead | Outcome |

@@ -3,6 +3,10 @@
 One line per finished issue, newest first: date, issue, what changed.
 
 - 2027-01-02 · MH-3752 · BIH-4387, 4388 (narrowed to rights outside the cantonal reference), 4389 and 4390 proved once; BIH-4386 rejected (Tuzlanski kanton, social protection)
+- 2027-01-02 · MH-3717 · Cross-check: BIH-3976 and BIH-3978 certified; BIH-3980 proved twice, stays a candidate (whose offences čl. 135 st. 5 means, and when the employment must end, are open).
+- 2027-01-02 · MH-3696 · Proved BIH-4273 to 4276 once (commissions of exactly three in place of a school board, Posavski and Zapadnohercegovački kanton, vs 40 % of each sex), as BIH-4045 and 4046; rejected BIH-4277 (a repeated fail means the grade after the remedial exam); cross-check MH-4075
+- 2027-01-02 · MH-3662 · Proved BIH-4130, 4131, 4132 and 4133 once (an inspector must file a request where a misdemeanour order is possible; FBiH parent caregivers and social protection institutions, Kanton 10 and Posavina social care); 4132 and 4133 stay candidates because the cantonal laws also let the inspector impose the penalty
+- 2027-01-02 · MH-3679 · BIH-4215, 4217 and 4218 proved once (RS prison house rules); BIH-4214 and 4216 rejected
 - 2027-01-02 · MH-3704 · Certify: BIH-4284 (FBiH demobilised veterans čl. 21 st. 2 / čl. 26 st. 1 b) proved once, stays a candidate; entry-only, one-income and shared-cases readings proved as controls; cross-check MH-4076
 - 2027-01-02 · MH-3716 · Cross-check certifies BIH-3972 (pay in extended stay) and BIH-3973 (cleaners of private institutions), Unsko-sanski kanton preschool law against the older standards; BIH-3974 and BIH-3975 proved twice, stay candidates
 - 2027-01-02 · MH-3701 · Cross-check: BIH-0798, 0799, 0801 and 0802 certified (health care law of West Herzegovina Canton against the federal one); BIH-0165 proved twice, stays a candidate (who 'lice' is in čl. 90 of the Brčko health insurance law).

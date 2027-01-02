@@ -3,7 +3,7 @@
 Part of the method (`docs/method.md`). Read for every issue that searches, certifies or cross-checks findings.
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
-`docs/method/conflicts--fines-and-penalties.md`: fines, misdemeanour laws and penalties: čl. 113 of the FBiH misdemeanour law, the limits of the state one, the milder later law, two fine ranges for one act; `docs/method/conflicts--penalty-bands.md`: two penalty bands for one act.
+`docs/method/conflicts--fines-and-penalties.md`: fines, misdemeanour laws and penalties: čl. 113 of the FBiH misdemeanour law, the limits of the state one, the milder later law; `docs/method/conflicts--two-fine-ranges.md`: two fine ranges for one act; `docs/method/conflicts--penalty-bands.md`: two penalty bands for one act.
 `docs/method/conflicts--companies-and-registration.md`: company laws and the registration of businesses.
 `docs/method/conflicts--enforcement.md`: enforcement procedure laws.
 `docs/method/conflicts--constitutions-and-elections.md`: constitutions (state, entity, cantonal) and the election law: duties and limits they set, the quorum of the Constitutional Court, seats kept for the constituent peoples, vital national interests.
@@ -21,6 +21,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `docs/method/conflicts--hunting-and-animals.md`: hunting, animal welfare and the means of catching game, with the weapons law beside the hunting law.
 `docs/method/conflicts--criminal-procedure.md`: criminal procedure, witness protection and amnesty: expert costs, periods of a seizure, the presumption of innocence, data kept from the defence or from the public.
 `docs/method/conflicts--house-rules.md`: house rules of prisons and of the correctional home, and waiting times and limits in the laws on the execution of sanctions.
+`docs/method/conflicts--equality.md`: the state laws on discrimination and on gender equality: the priority clause of the discrimination law, and boards or commissions of exactly three against 40 % of each sex.
 
 ## What counts as a conflict
 
@@ -229,27 +230,6 @@ Two laws of one legal order and rank, each with a clause that it applies where o
   without one stays a finding (BIH-1600).
 - Applied in MH-1770 to the budget law (102/13 čl. 105) against the courts law (38/05): BIH-1987 settled for the budget law, BIH-1988 certified (the courts law's norm is the narrower).
 
-## The priority clause of the state discrimination law
-
-State Zakon o zabrani diskriminacije (59/09, 66/16) čl. 24 st. 1: 'U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon.' Used in MH-2190:
-
-- **It reaches only proceedings under that law**: the lawsuit of čl. 12 and, on the law's own usage (čl. 7 st. 2 tač. j, čl. 15 st. 1 with st. 8), misdemeanour proceedings for its čl. 19 to 21. The second is an inference: say so.
-  It does not reach what an employer or a superior decides before any proceeding: leave the clause out of `overrides` there.
-- **Dates**: čl. 19 to 23 and 24 st. 1 to 3 are from 59/09 (in force 5. 8. 2009). An older state law whose conditions cross with it gives way by *posterior* alone (BIH-3166, 3171, rejected).
-- **A later state law** in such proceedings: the clause and the later date point opposite ways, as in BIH-1600.
-- **The gender equality law** (32/10; MH-2482): its fines (čl. 30) are of 16/03 and give way to čl. 19 (BIH-3821, rejected); its čl. 20 and 29 are of 102/09, so later. 'Jedan od spolova … 40%' (čl. 20 st. 2) means the less represented
-  sex, an inference (BIH-3811, rejected). For election commissions and polling boards of three read Izborni zakon čl. 2.14 and 2.19 (BIH-3812, rejected).
-
-## A body of exactly three and 40 % of each sex
-
-State Zakon o ravnopravnosti spolova čl. 20 against a law that fixes a board or commission at three members. Formalized in MH-3545 for boards of municipal health institutions (BIH-4045, 4046, proved once); the school commissions of three
-(BIH-4269 to 4276) raise the same question.
-
-- **Čl. 20 st. 1 is a duty**: its second sentence says 'Ova obaveza'; st. 3 calls a shortfall discrimination, and st. 4 adds measures without replacing the duty. Prove the duty to strive as a control.
-- **Look for a rule of one third for this very body**, as the Izborni zakon has for election commissions and polling boards (BIH-3812, rejected). Without one, prove the analogy as a control.
-- **Look who is bound** (st. 1: owned, controlled, with public powers) and whether the law fixes the number: 'najmanje tri' leaves room for five.
-- **A clause of the lower law that asks for equal representation in some of its boards only** is no exception from the state law: prove it as a control.
-
 ## The principles clause of the administrative procedure laws
 
 'Pojedina pitanja postupka … mogu se samo izuzetno, posebnim zakonom, urediti drugačije …, s tim da ne mogu biti suprotna načelima ovog zakona' (čl. 2 of the FBiH and Brčko laws; the state law has 'protivna'). Decided in MH-2431 for Brčko
@@ -305,6 +285,11 @@ only after selection and a ruling. The end of that duty is no leave to destroy. 
 
 Decided in MH-3550 (BIH-4079, rejected): 'Pacijent ima pravo da odbije …, izuzev lica oboljelih od mentalnih bolesti' gives these persons no right there; it is no ban and no licence to treat them. Look for the act's general rule that still covers them (consent of every patient)
 and the special law that governs them. An inference: prove the a contrario reading as a control.
+
+## A failing grade before and after the remedial exam
+
+Decided in MH-3696 on the primary school law of Posavski kanton (BIH-4277, rejected): a rule that a pupil who 'ima ocjenu nedovoljan' repeats the grade, without naming the moment, means the grade still standing after the exam, where the act decides the move
+at the end of the *school* year (31 August) and writes 'na kraju nastavne godine' where it means June. An inference: prove the result fixed in June as a control. A power to move a pupil up with the fail standing is another matter (BIH-0554).
 
 ## A waiver of the act's own duty
 

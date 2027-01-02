@@ -217884,7 +217884,7 @@
     "title": "Other tasks of a primary school teacher in Unsko-sanski kanton: six hours of the 40-hour week (Pedagoški standardi i normativi za osnovno obrazovanje čl. 9 st. 2, table) vs items that add up to eight and a half hours (čl. 9 st. 2 tač. f)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -217906,13 +217906,18 @@
         "quote": "Dodatna, dopunska i fakultativna nastava 1,5 sat Slobodne aktivnosti i drugi poslovi utvrđeni godišnjim programom rada 1,5 sat Rad u stručnim organima, stručno usavršavanje i inovacije 2,5 sati Dežurstvo izvan nastave 2,0 sata e-škola/digitalizacija 1 sat"
       }
     ],
-    "explanation": "Proved once in MH-3213 (BihLaw.Findings.Bih3976.conflict, GenuineConflict; one paragraph, the same condition, no clause on priority). Tač. f is read as the parts of row 3 of the table, as tač. c gives the parts of row 2, which add up to its three hours exactly: an inference from the structure. If the figures of f were only the most that can be recorded for each task, six hours could be picked and nothing collides (no_collision_if_maxima); the secondary standards say that in words, this act does not. Addressee: a teacher with a full teaching norm. The table gives 31 hours to teaching with its preparation and support, 3 to the class-teacher's work and 6 to other tasks, 40 in all. Item f lists the same other tasks with their hours: 1,5 + 1,5 + 2,5 + 2,0 + 1 = 8,5. Witness: a class teacher of mathematics with 16 lessons; doing every item of f gives 42,5 hours, and a week of 40 leaves 2,5 of them undone. The secondary standards have the same shape but cap the sum at six hours (čl. 13 st. 9), which this act does not. Doubt: item a has the other tasks recorded 'kao prosječan broj sati sedmično'; an average of each item still adds up to an average of 8,5. A reading of f as the maximum of each item, from which the school picks six, would remove the collision, but nothing in the text says so. Lead: documentation/leads/mh-3020-usk-education.md.",
+    "explanation": "Proved twice, in MH-3213 and blind in MH-3717 (BihLaw.Findings.Bih3976CrossCheck.conflict). First proof (BihLaw.Findings.Bih3976.conflict, GenuineConflict; one paragraph, the same condition, no clause on priority). Tač. f is read as the parts of row 3 of the table, as tač. c gives the parts of row 2, which add up to its three hours exactly: an inference from the structure. If the figures of f were only the most that can be recorded for each task, six hours could be picked and nothing collides (no_collision_if_maxima); the secondary standards say that in words, this act does not. Addressee: a teacher with a full teaching norm. The table gives 31 hours to teaching with its preparation and support, 3 to the class-teacher's work and 6 to other tasks, 40 in all. Item f lists the same other tasks with their hours: 1,5 + 1,5 + 2,5 + 2,0 + 1 = 8,5. Witness: a class teacher of mathematics with 16 lessons; doing every item of f gives 42,5 hours, and a week of 40 leaves 2,5 of them undone. The secondary standards have the same shape but cap the sum at six hours (čl. 13 st. 9), which this act does not. Doubt: item a has the other tasks recorded 'kao prosječan broj sati sedmično'; an average of each item still adds up to an average of 8,5. A reading of f as the maximum of each item, from which the school picks six, would remove the collision, but nothing in the text says so. Lead: documentation/leads/mh-3020-usk-education.md. Cross-check (MH-3717): both modules take the same condition (a teacher with a full teaching norm), the same totals and the same reading of item f, for the same reason (item c adds up to row 2 exactly), and both prove that ceilings would remove the collision. One difference: the second takes teachers of combined classes out of both norms, since item h recognises an increased engagement for them; the first leaves item h unmodelled. The witness has no combined class, so the result is the same. The second also shows that without the duty outside lessons (item g, grades one to three) the items still take 6,5 hours.",
     "explanation_bs": "Tabela u čl. 9 st. 2 ostalim poslovima nastavnika daje šest sati u 40-satnoj sedmici. Tačka f) nabraja te poslove sa satima koji zajedno iznose osam i po. Ko izvrši sve stavke, radi 42,5 sata.",
     "found_in": "MH-3020",
     "found_at": "2026-12-29",
     "lean": {
       "module": "BihLaw.Findings.Bih3976",
-      "theorem": "BihLaw.Findings.Bih3976.conflict"
+      "theorem": "BihLaw.Findings.Bih3976.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3976CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3976CrossCheck.conflict",
+        "issue": "MH-3717"
+      }
     }
   },
   {
@@ -217957,7 +217962,7 @@
     "title": "Transport of a primary school pupil with developmental difficulties enrolled outside the school area in Unsko-sanski kanton: the founder need not pay (Zakon o osnovnom odgoju i obrazovanju čl. 107 st. 2) vs the founder must organise and pay it whatever the school (Pedagoški standardi i normativi za osnovno obrazovanje čl. 50 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -217997,13 +218002,18 @@
         "quote": "Za učenike sa teškoćama u razvoju besplatan prijevoz organizira i potrebna sredstva osigurava osnivač, neovisno od njihovog mjesta stanovanja i škole koju pohađaju."
       }
     ],
-    "explanation": "Proved once in MH-3213 (BihLaw.Findings.Bih3978.conflict, GenuineConflict, a permission against a duty; law_prevails: the law is the norm to apply). It rests on reading 'nije dužan snositi' as leaving the founder free to refuse: čl. 107 st. 2 takes the case out of the right of st. 1, and st. 5 leaves a subsidy to the founder's choice. If the sentence only says that čl. 107 creates no duty and leaves room for one from another act, nothing collides (no_collision_if_room_left). Čl. 38 st. 2 tač. l lets the standards regulate 'učenički standard'; it is no clause by which čl. 107 gives way. Čl. 107 st. 3 is written as an exception of st. 2 (the founder provides those funds, st. 8), in favour of no conflict. Addressee: the founder of a primary school. The law frees the founder from the cost of transporting a pupil who lives more than three kilometres away and enrols outside the school area; its exception for pupils with greater mobility problems or a greater disability concerns the distance and binds the school. The standards bind the founder for every pupil with developmental difficulties, whatever the home and the school. Witness: a pupil with a speech disorder, without mobility problems or a greater disability, lives five kilometres from a school outside the area and attends it: the law lets the founder refuse the cost, the standards forbid refusing. Doubts: (1) 'nije dužan' only removes the law's own duty, and a bylaw may add one; it is read as a permission not to pay, as elsewhere in this project; (2) the standards' rule is narrower in persons, but specialis does not reach across ranks. The standards' 1 km of čl. 50 st. 1 against the law's 3 km is not claimed: the law does not deny transport to nearer pupils. Lead: documentation/leads/mh-3020-usk-education.md.",
+    "explanation": "Proved twice, in MH-3213 and blind in MH-3717 (BihLaw.Findings.Bih3978CrossCheck.conflict). First proof (BihLaw.Findings.Bih3978.conflict, GenuineConflict, a permission against a duty; law_prevails: the law is the norm to apply). It rests on reading 'nije dužan snositi' as leaving the founder free to refuse: čl. 107 st. 2 takes the case out of the right of st. 1, and st. 5 leaves a subsidy to the founder's choice. If the sentence only says that čl. 107 creates no duty and leaves room for one from another act, nothing collides (no_collision_if_room_left). Čl. 38 st. 2 tač. l lets the standards regulate 'učenički standard'; it is no clause by which čl. 107 gives way. Čl. 107 st. 3 is written as an exception of st. 2 (the founder provides those funds, st. 8), in favour of no conflict. Addressee: the founder of a primary school. The law frees the founder from the cost of transporting a pupil who lives more than three kilometres away and enrols outside the school area; its exception for pupils with greater mobility problems or a greater disability concerns the distance and binds the school. The standards bind the founder for every pupil with developmental difficulties, whatever the home and the school. Witness: a pupil with a speech disorder, without mobility problems or a greater disability, lives five kilometres from a school outside the area and attends it: the law lets the founder refuse the cost, the standards forbid refusing. Doubts: (1) 'nije dužan' only removes the law's own duty, and a bylaw may add one; it is read as a permission not to pay, as elsewhere in this project; (2) the standards' rule is narrower in persons, but specialis does not reach across ranks. The standards' 1 km of čl. 50 st. 1 against the law's 3 km is not claimed: the law does not deny transport to nearer pupils. Lead: documentation/leads/mh-3020-usk-education.md. Cross-check (MH-3717): both modules take the same conditions (more than three kilometres, outside the school area, developmental difficulties), the same exception of čl. 107 st. 3, the same kind of witness and the same reading of 'nije dužan', and both prove as a control that nothing collides if the sentence leaves room for a duty from another act. That reading is not taken: st. 2 speaks of the costs of the pupil's transport as such, st. 5 leaves a subsidy to the founder's choice, and the standards are a bylaw that carries out this very law (čl. 38). This is an inference, no clause says it. Differences: the second names 'pupil of a primary school' as a condition of both norms and models the duty to organise the transport beside the duty to pay, which changes nothing. The second session also looked at čl. 37 st. 1 of the law, by which the founder funds 'osnivanje i rad škole u skladu sa Pedagoškim standardima i normativima': if that reached pupils' transport, the law itself would let the standards decide and nothing would collide (no_conflict_if_standards_set_the_funds); it is read as being about the school's own work, beside the law's special rule on transport in čl. 107.",
     "explanation_bs": "Zakon osnivača oslobađa troškova prijevoza učenika koji se upiše u školu izvan školskog područja. Standardi osnivača obavezuju da učenicima sa teškoćama u razvoju osigura besplatan prijevoz neovisno o mjestu stanovanja i školi koju pohađaju.",
     "found_in": "MH-3020",
     "found_at": "2026-12-29",
     "lean": {
       "module": "BihLaw.Findings.Bih3978",
-      "theorem": "BihLaw.Findings.Bih3978.conflict"
+      "theorem": "BihLaw.Findings.Bih3978.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3978CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3978CrossCheck.conflict",
+        "issue": "MH-3717"
+      }
     }
   },
   {
@@ -218088,7 +218098,7 @@
         "quote": "kao i djela za koje se može izreći kazna zatvora u trajanju od tri mjeseca i više, škola je obavezna donijeti odluku o suspenziji tih lica do okončanja krivičnog postupka"
       }
     ],
-    "explanation": "Proved once in MH-3213 (BihLaw.Findings.Bih3980.conflict, GenuineConflict, two duties of one act with crossing conditions). Two questions the text leaves open decide the result, so the finding stays a candidate, also after a cross-check that proves it, unless words are found that decide them. (1) When must the school end the employment? Čl. 135 st. 7 names no day. The theorem reads it as due once the judgment is final, since the suspension of st. 5 lasts only 'do okončanja krivičnog postupka'. If the school may wait until the sentence is served, it can let the rights rest first and end the employment later (no_collision_if_it_may_wait). (2) Whose offences? Čl. 135 st. 5 is broken as printed and names only the Krivični zakon of the Federation, where čl. 142, 145, 151 and 154 of the same law name the code of BiH beside it; then a short sentence under another code falls under čl. 137 st. 4 alone and the conditions cross. If its last words take in the offences of every code, čl. 137 st. 4 is strictly narrower and prevails: the rights rest (rest_settled_if_any_code). That would end the employment of a teacher who was fined and keep that of one in prison. Offences are taken as punishable by three months or more: the lowest greatest sentence found in the Krivični zakon is three months (čl. 236 st. 2, čl. 307 st. 3). Once the employment has ended nothing collides (no_collision_once_ended). Addressee: the school. Čl. 135 st. 7 has it end the employment of a teacher or other employee finally convicted of an offence of st. 5, which takes in every offence for which three months of prison or more can be imposed. Čl. 137 st. 4–5 has it issue a decision that the rights of an employee serving up to three months rest, so the employment goes on. The first looks at the penalty that can be imposed, the second at the one being served. Witness: a teacher indicted and finally sentenced to two months of prison for an offence punishable by up to one year begins serving it: the school must end the employment and must let it rest. Doubts: (1) čl. 137 st. 4 may be read as covering only persons still employed after čl. 135 st. 7, such as those convicted of an offence with a lower maximum; then it is almost empty; (2) čl. 135 st. 7 may be the special rule for school staff, but st. 4 too speaks only of school employees, and neither circle holds the other. Kin: BIH-2659 (čl. 135 st. 7 against the Krivični zakon). Lead: documentation/leads/mh-3020-usk-education.md.",
+    "explanation": "Proved twice, in MH-3213 and blind in MH-3717 (BihLaw.Findings.Bih3980CrossCheck.conflict), and left a candidate. First proof (BihLaw.Findings.Bih3980.conflict, GenuineConflict, two duties of one act with crossing conditions). Two questions the text leaves open decide the result, so the finding stays a candidate. (1) When must the school end the employment? Čl. 135 st. 7 names no day. The theorem reads it as due once the judgment is final, since the suspension of st. 5 lasts only 'do okončanja krivičnog postupka'. If the school may wait until the sentence is served, it can let the rights rest first and end the employment later (no_collision_if_it_may_wait). (2) Whose offences? Čl. 135 st. 5 is broken as printed and names only the Krivični zakon of the Federation, where čl. 142, 145, 151 and 154 of the same law name the code of BiH beside it; then a short sentence under another code falls under čl. 137 st. 4 alone and the conditions cross. If its last words take in the offences of every code, čl. 137 st. 4 is strictly narrower and prevails: the rights rest (rest_settled_if_any_code). That would end the employment of a teacher who was fined and keep that of one in prison. Offences are taken as punishable by three months or more: the lowest greatest sentence found in the Krivični zakon is three months (čl. 236 st. 2, čl. 307 st. 3). Once the employment has ended nothing collides (no_collision_once_ended). Addressee: the school. Čl. 135 st. 7 has it end the employment of a teacher or other employee finally convicted of an offence of st. 5, which takes in every offence for which three months of prison or more can be imposed. Čl. 137 st. 4–5 has it issue a decision that the rights of an employee serving up to three months rest, so the employment goes on. The first looks at the penalty that can be imposed, the second at the one being served. Witness: a teacher indicted and finally sentenced to two months of prison for an offence punishable by up to one year begins serving it: the school must end the employment and must let it rest. Doubts: (1) čl. 137 st. 4 may be read as covering only persons still employed after čl. 135 st. 7, such as those convicted of an offence with a lower maximum; then it is almost empty; (2) čl. 135 st. 7 may be the special rule for school staff, but st. 4 too speaks only of school employees, and neither circle holds the other. Kin: BIH-2659 (čl. 135 st. 7 against the Krivični zakon). Lead: documentation/leads/mh-3020-usk-education.md. Cross-check (MH-3717): the second module proves the conflict on the same two readings, the school's duty due on the final conviction and the offences of the Krivični zakon of the Federation only. It gives the same ground for the first (the suspension ends with the criminal proceedings) and the same control if the school may wait. It took the second reading from the words without seeing the other one; the comparison shows that there the order of the two rules turns on it, and no words were found that decide: the naming of the code of BiH in čl. 142, 145, 151 and 154 is a sign for the narrow reading, the last group of čl. 135 st. 5, which names no code, a sign against. Other differences: the second also writes the offences named in st. 5 (marriage, family and youth, grave offences) as a ground beside the three months, and its witness is sentenced to exactly three months, so that the pair collides even if 'tri mjeseca i više' meant the sentence imposed; the first builds into the situation that whoever serves prison was indicted and convicted, which the second leaves as conditions of čl. 135 st. 7. None of this changes the result.",
     "explanation_bs": "Škola mora prekinuti radni odnos uposleniku koji je pravosnažno osuđen za djelo za koje se može izreći najmanje tri mjeseca zatvora. Istom uposleniku, ako izdržava kaznu do tri mjeseca, prava iz radnog odnosa po čl. 137 samo miruju, pa radni odnos traje.",
     "found_in": "MH-3020",
     "found_at": "2026-12-29",
@@ -227467,7 +227477,16 @@
         "gazette": "Službene novine Federacije BiH 75/21",
         "article": "čl. 27 st. 1",
         "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20roditeljima%20njegovateljima%20(B).pdf",
-        "quote": "Ako nadležni federalni inspektori posumnjaju da je povredom propisa učinjen prekršaj ili krivično djelo obavezni su"
+        "quote": "Ako nadležni federalni inspektori posumnjaju da je povredom propisa učinjen prekršaj ili krivično djelo obavezni su … podnijeti zahtjev za pokretanje prekršajnog"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o roditeljima njegovateljima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/21",
+        "article": "čl. 23",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20roditeljima%20njegovateljima%20(B).pdf",
+        "quote": "te kroz poduzimanje drugih mjera i radnji utvrđenih Zakonom o inspekcijama Federacije Bosne i Hercegovine"
       },
       {
         "jurisdiction": "fbih",
@@ -227513,11 +227532,24 @@
         "article": "čl. 113 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "article": "čl. 62 st. 1 tač. 16",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "quote": "izdati prekršajni nalog i podnijeti zahtjev za pokretanje prekršajnog postupka"
       }
     ],
-    "explanation": "Witness: a federal inspector sees in an inspection that a centre for social work, a legal person, keeps no records of parent caregivers (čl. 28 st. 1 tač. d) and decides that the minimum fine of 10.000 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). Čl. 27 st. 1 obliges the same inspector to 'podnijeti zahtjev za pokretanje prekršajnog' postupka within 15 days of the end of the inspection and names no order. Twin of the certified BIH-2506, with the same words in another law. Priority: the law is later than 63/14 and special for its field, while čl. 113 st. 2 says the misdemeanour law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. Text: 75/21 as adopted by the Parliament; its gazette page was not read. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
+    "explanation": "Witness: a federal inspector sees in an inspection that a centre for social work, a legal person, keeps no records of parent caregivers (čl. 28 st. 1 tač. d) and decides that the minimum fine of 10.000 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). Čl. 27 st. 1 obliges the same inspector to 'podnijeti zahtjev za pokretanje prekršajnog' postupka within 15 days of the end of the inspection and names no order. Twin of the certified BIH-2506, with the same words in another law. Priority: the law is later than 63/14 and special for its field, while čl. 113 st. 2 says the misdemeanour law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. Text: 75/21 as adopted by the Parliament; its gazette page was not read. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md). Proved once in MH-3662 (BihLaw.Findings.Bih4130.conflict). The two priority rules that point opposite ways are both proved (later_special_law, clause_for_misdemeanour_law); if the clause of čl. 113 st. 2 did not bind a later legislator, this law would prevail (settled_if_clause_not_prospective). The doubt on the form of the proceedings is decided as in BIH-2506, since the words are the same: čl. 53 st. 1 of the misdemeanour law uses the words of čl. 27 st. 1 for the second way only; on the other reading nothing collides (no_collision_if_any_form). Čl. 23 and 25 st. 1 of this law leave the inspectors their tasks under the Zakon o inspekcijama (73/14, 19/17). That law's čl. 62 st. 1 tač. 16 is a power to take either step and does not say when; it takes nothing from the duty of čl. 27 st. 1. An inference: read as a choice that stands beside the duty, it removes the conflict (no_conflict_if_inspections_law_gives_the_choice). Where an order is not possible the request keeps both laws (no_collision_without_order). If the choice of the minimum fine is the inspector's own conduct and not a fact, the duty to file takes away the order the misdemeanour law gives, which is a conflict too (conflict_as_power).",
     "found_in": "MH-2846",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4130",
+      "theorem": "BihLaw.Findings.Bih4130.conflict"
+    }
   },
   {
     "id": "BIH-4131",
@@ -227534,7 +227566,16 @@
         "gazette": "Službene novine Federacije BiH 64/22",
         "article": "čl. 82 st. 1",
         "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
-        "quote": "Ako nadležni federalni i kantonalni inspektori posumnjaju da je povredom propisa učinjen prekršaj ili krivično djelo obavezni su"
+        "quote": "Ako nadležni federalni i kantonalni inspektori posumnjaju da je povredom propisa učinjen prekršaj ili krivično djelo obavezni su … podnijeti zahtjev za pokretanje prekršajnog"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 86 st. 9",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "Na sva pitanja koja se odnose na inspekcijski nadzor nad federalnim ustanovama socijalne zaštite primjenjuju se odredbe Zakona o inspekcijama Federacije Bosne i Hercegovine"
       },
       {
         "jurisdiction": "fbih",
@@ -227580,11 +227621,24 @@
         "article": "čl. 113 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "article": "čl. 62 st. 1 tač. 16",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "quote": "izdati prekršajni nalog i podnijeti zahtjev za pokretanje prekršajnog postupka"
       }
     ],
-    "explanation": "Witness: an inspector sees that a federal institution keeps no record of the persons placed there (čl. 83 tač. d) and decides that the minimum fine of 2.000 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). Čl. 82 st. 1 obliges the same inspector to 'podnijeti zahtjev za pokretanje prekršajnog' postupka within 15 days of the end of the inspection and names no order. Twin of the certified BIH-2506, with the same words in another law. Priority: the law is later than 63/14 and special for its field, while čl. 113 st. 2 says the misdemeanour law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. Text: 64/22, gazette pages. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
+    "explanation": "Witness: an inspector sees that a federal institution keeps no record of the persons placed there (čl. 83 tač. d) and decides that the minimum fine of 2.000 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). Čl. 82 st. 1 obliges the same inspector to 'podnijeti zahtjev za pokretanje prekršajnog' postupka within 15 days of the end of the inspection and names no order. Twin of the certified BIH-2506, with the same words in another law. Priority: the law is later than 63/14 and special for its field, while čl. 113 st. 2 says the misdemeanour law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. Text: 64/22, gazette pages. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md). Proved once in MH-3662 (BihLaw.Findings.Bih4131.conflict). The two priority rules that point opposite ways are both proved (later_special_law, clause_for_misdemeanour_law); if the clause of čl. 113 st. 2 did not bind a later legislator, this law would prevail (settled_if_clause_not_prospective). The doubt on the form of the proceedings is decided as in BIH-2506, since the words are the same: čl. 53 st. 1 of the misdemeanour law uses the words of čl. 82 st. 1 for the second way only; on the other reading nothing collides (no_collision_if_any_form). Čl. 86 st. 9 of this law applies the Zakon o inspekcijama (73/14, 19/17) to every question of inspection of the federal institutions, without the words 'koja nisu uređena ovim zakonom' of its other paragraphs; BIH-2506 has no such article. That law's čl. 62 st. 1 tač. 16 is a power to take either step and does not say when; it takes nothing from the duty of čl. 82 st. 1. An inference: read as a choice that stands beside the duty, it removes the conflict (no_conflict_if_inspections_law_gives_the_choice). Where an order is not possible the request keeps both laws (no_collision_without_order). If the choice of the minimum fine is the inspector's own conduct and not a fact, the duty to file takes away the order the misdemeanour law gives, which is a conflict too (conflict_as_power).",
     "found_in": "MH-2846",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4131",
+      "theorem": "BihLaw.Findings.Bih4131.conflict"
+    }
   },
   {
     "id": "BIH-4132",
@@ -227613,6 +227667,15 @@
         "quote": "podnijeti zahtjev za pokretanje prekršajnog postupka ako ocijeni da je povrijeđen zakon ili drugi propis iz djelatnosti socijalne skrbi"
       },
       {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 203 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "U provedbi inspekcijskog nadzora inspektor je ovlašten rješenjem narediti ove mjere: … odnosno izreći zakonom ili drugim propisom utvrđenu prekršajnu kaznu"
+      },
+      {
         "jurisdiction": "fbih",
         "rank": "law",
         "act": "Zakon o prekršajima",
@@ -227658,9 +227721,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Witness: an inspector sees in an inspection that a home for social care does not keep the prescribed records (čl. 231 st. 1) and decides that the minimum fine of 500 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). The cantonal law makes it the inspector's 'pravo i dužnost' to file the request whenever they judge that the law was broken and the breach is a misdemeanour; it names no order. Shape of BIH-2395 and BIH-2506. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. 'Ako ocijeni' leaves the inspector to judge whether the law was broken, not whether to file. A second doubt: 'pravo i dužnost' may be read as a list of powers. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
+    "explanation": "Witness: an inspector sees in an inspection that a home for social care does not keep the prescribed records (čl. 231 st. 1) and decides that the minimum fine of 500 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). The cantonal law makes it the inspector's 'pravo i dužnost' to file the request whenever they judge that the law was broken and the breach is a misdemeanour; the article names no order. Shape of BIH-2395 and BIH-2506. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. 'Ako ocijeni' leaves the inspector to judge whether the law was broken, not whether to file. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md). Proved once in MH-3662 (BihLaw.Findings.Bih4132.conflict), on the letter of čl. 205. The finding stays a candidate, also after a cross-check, because of this law's own words in čl. 203 st. 2, which the laws of BIH-2395, 2506, 4130 and 4131 do not have: the inspector is 'ovlašten rješenjem narediti' measures, among them 'podnijeti prijavu nadležnom državnom tijelu zbog kaznenog djela, odnosno izreći zakonom ili drugim propisom utvrđenu prekršajnu kaznu'. If the penalty the inspector imposes is the other answer to the same breach, the duty to file the request is for the cases where the inspector does not impose it, and nothing collides (no_conflict_if_penalty_is_the_other_way). For that reading: a penalty and a request for one breach would prosecute it twice, and a duty to file in every case would leave the power no use of its own. Against it: čl. 205 has no exception and names every breach that is a misdemeanour, and the power is exercised by a ruling, which is not the misdemeanour order of čl. 54 and 55 of the federal law. No words decide. What would decide it: an amendment or an official interpretation that says when the inspector files and when they impose the penalty, or a court decision on the article. The other doubts do not remove the conflict: 'pravo i dužnost' read as a list of powers collides too, since the federal law forbids the request the power allows (conflict_if_power); so does the choice of the minimum fine read as the inspector's conduct (conflict_as_power). Nothing collides if the article only means proceedings in any form (no_collision_if_any_form; not taken, as in BIH-2506), or where an order is not possible (no_collision_without_order).",
     "found_in": "MH-2846",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4132",
+      "theorem": "BihLaw.Findings.Bih4132.conflict"
+    }
   },
   {
     "id": "BIH-4133",
@@ -227689,6 +227756,15 @@
         "quote": "podnijeti zahtjev za pokretanje prekršajnog postupka ako ocijeni da je povrijeđen zakon ili drugi propis iz djelatnosti socijalne zaštite"
       },
       {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o socijalnoj zaštiti",
+        "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+        "article": "čl. 150 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "U provedbi inspekcijskog nadzora inspektor je ovlašten rješenjem naložiti ove mjere: … odnosno izreći zakonom ili drugim propisom utvrđenu prekršajnu kaznu"
+      },
+      {
         "jurisdiction": "fbih",
         "rank": "law",
         "act": "Zakon o prekršajima",
@@ -227734,9 +227810,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Witness: an inspector sees in an inspection that a home for social protection does not keep the prescribed records (čl. 161 st. 1 tač. 2) and decides that the minimum fine of 500 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). The cantonal law makes it the inspector's 'pravo i dužnost' to file the request whenever they judge that the law was broken and the breach is a misdemeanour; it names no order. Shape of BIH-2395 and BIH-2506. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. 'Ako ocijeni' leaves the inspector to judge whether the law was broken, not whether to file. A second doubt: 'pravo i dužnost' may be read as a list of powers. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
+    "explanation": "Witness: an inspector sees in an inspection that a home for social protection does not keep the prescribed records (čl. 161 st. 1 tač. 2) and decides that the minimum fine of 500 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). The cantonal law makes it the inspector's 'pravo i dužnost' to file the request whenever they judge that the law was broken and the breach is a misdemeanour; the article names no order. Shape of BIH-2395 and BIH-2506. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. 'Ako ocijeni' leaves the inspector to judge whether the law was broken, not whether to file. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md). Proved once in MH-3662 (BihLaw.Findings.Bih4133.conflict), on the letter of čl. 152 st. 1 tač. 2. The finding stays a candidate, also after a cross-check, because of this law's own words in čl. 150 st. 2 tač. 2, which the laws of BIH-2395, 2506, 4130 and 4131 do not have: the inspector is 'ovlašten rješenjem naložiti' measures, among them 'podnijeti prijavu nadležnom državnom tijelu zbog kaznenog djela, odnosno izreći zakonom ili drugim propisom utvrđenu prekršajnu kaznu'. If the penalty the inspector imposes is the other answer to the same breach, the duty to file the request is for the cases where the inspector does not impose it, and nothing collides (no_conflict_if_penalty_is_the_other_way). For that reading: a penalty and a request for one breach would prosecute it twice, and a duty to file in every case would leave the power no use of its own. Against it: čl. 152 st. 1 tač. 2 has no exception and names every breach that is a misdemeanour, and the power is exercised by a ruling, which is not the misdemeanour order of čl. 54 and 55 of the federal law. No words decide. What would decide it: an amendment or an official interpretation that says when the inspector files and when they impose the penalty, or a court decision on the article. The other doubts do not remove the conflict: 'pravo i dužnost' read as a list of powers collides too, since the federal law forbids the request the power allows (conflict_if_power); so does the choice of the minimum fine read as the inspector's conduct (conflict_as_power). Nothing collides if the article only means proceedings in any form (no_collision_if_any_form; not taken, as in BIH-2506), or where an order is not possible (no_collision_without_order).",
     "found_in": "MH-2846",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4133",
+      "theorem": "BihLaw.Findings.Bih4133.conflict"
+    }
   },
   {
     "id": "BIH-4134",
@@ -232881,7 +232961,7 @@
     "title": "Parcel sent to a juvenile in the correctional home by someone outside the close family, or one more than usual: no right, more frequent parcels being a benefit (RS house rules 31/12 čl. 58 st. 1, čl. 103 tač. d) vs an unlimited right to receive parcels (RS law on children and juveniles in criminal proceedings čl. 151 st. 1 tač. ž)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -232914,7 +232994,12 @@
     ],
     "explanation": "Who: the correctional home. Witness: a friend sends a parcel of allowed weight and contents, and the home sends it back; or a juvenile who has not been granted the benefit gets a second parcel from home in a short time. The house rules give the right only for parcels of the close family and make receiving parcels more often a benefit the head may grant or refuse; the law gives unlimited receipt and leaves to the house rules only weight and contents. Doubt: čl. 58 st. 1 does not say that other parcels are refused; that is read from the limited right and from the benefit. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists.",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "rejected_reason": "No provision of the house rules has a parcel sent back (MH-3679, BihLaw.Findings.Bih4214.not_genuine). Čl. 58 st. 1 gives a right for the parcels of the close family and sets no number; it is silent on other senders. The house rules elsewhere let juveniles receive shipments without naming a sender (čl. 48 st. 1) and have shipments handed over on the day they arrive (čl. 59 st. 3), so the home that hands over a friend's parcel keeps both texts. The benefit of čl. 103 st. 1 tač. d, 'чешће примање посјета и пакета', needs an ordinary number to go beyond: for visits there is one (one a week, čl. 51 st. 1), and there the benefit keeps its effect; for parcels there is none, so no parcel is 'more often' and the head has nothing to refuse. Both steps are inferences. The readings not taken are proved as controls: a genuine conflict if čl. 58 st. 1 shut out other senders (conflict_if_family_only), or if the house rules set any ordinary number of parcels (conflict_if_ordinary_number). A home that sent such parcels back would act against the law, but not because these provisions tell it to. The house rules (31/12) are read from the prison's site, not from the gazette page.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4214",
+      "theorem": "BihLaw.Findings.Bih4214.not_genuine"
+    }
   },
   {
     "id": "BIH-4215",
@@ -232952,16 +233037,20 @@
         "quote": "право, ако жели, да учествује у вјерској служби и у вези с тим да посједује и задржи потребне вјерске књиге и предмете за вјероисповиједање"
       }
     ],
-    "explanation": "Who: the head of the unit. Witness: a juvenile keeps a rosary used in worship, and the head has not approved it. The list of things a juvenile may keep has books but no religious objects, and other things need approval; the law gives the right to have and keep the objects needed for worship. Doubts: (1) the head may be bound to approve what the law gives, in which case the approval is only a formality; the text says 'may'; (2) an object that is dangerous in itself is another matter. Čl. 89 says the same as čl. 9 but is not quoted, because the page lost a number there. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists.",
+    "explanation": "Who: the head of the unit. Witness: a juvenile keeps a rosary used in worship, and the head has not approved it. The list of things a juvenile may keep has books but no religious objects, and other things need approval; the law gives the right to have and keep the objects needed for worship. Doubts: (1) the head may be bound to approve what the law gives, in which case the approval is only a formality; the text says 'may'; (2) an object that is dangerous in itself is another matter. Čl. 89 says the same as čl. 9 but is not quoted, because the page lost a number there. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists. Proved once in MH-3679 (BihLaw.Findings.Bih4215.conflict), for an object the juvenile needs for worship, which is neither dangerous in itself nor approved. That the list of čl. 9 st. 2 is closed follows from st. 3 and is said outright in čl. 89 st. 1. Religious books are on the list ('књиге') and do not collide, nor does an object the head has approved (no_collision_if_listed_or_approved). Doubt (1) is a control: if what the law gives needed no further decision, nothing would collide (no_conflict_if_approval_is_formality). For it speak čl. 5 of the house rules (only limits that are necessary, in accordance with the law) and čl. 60 st. 1 (the right to satisfy religious needs); but čl. 60 names only religious literature, and no words make the approval a duty. The bylaw ranks below its law, so nothing settles the pair (law_prevails).",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4215",
+      "theorem": "BihLaw.Findings.Bih4215.conflict"
+    }
   },
   {
     "id": "BIH-4216",
     "title": "Half of a juvenile's pay for work in the correctional home, spent on something other than the canteen: only with the head's approval (RS house rules 31/12 čl. 64 st. 2) vs the juvenile disposes of it freely (RS law on children and juveniles in criminal proceedings čl. 151 st. 1 tač. n)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -232994,7 +233083,12 @@
     ],
     "explanation": "Who: the head of the institution. Witness: a juvenile wants to send half of the month's pay to a sister; the head does not approve. The house rules put the pay on the deposit and, outside the canteen, let it be used only with approval; the law gives free disposal of one half and asks for approval only for the other. Čl. 72 st. 3 of the house rules says that pay is disposed of 'u skladu sa Zakonom', which may be read as putting the pay outside čl. 64 st. 2; but čl. 64 st. 2 speaks of all the money on the deposit, and its examples (needs of the family) are what free disposal means. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists.",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "rejected_reason": "The house rules' own rule on pay sends to the law (MH-3679, BihLaw.Findings.Bih4216.not_genuine). Čl. 72 st. 3: 'Новцем оствареним од накнаде и награде за рад малољетник располаже у складу са Законом', and 'Закон' is the law on children and juveniles in criminal proceedings (čl. 2), whose čl. 151 st. 1 tač. n is exactly the rule on disposing of pay: half freely, the rest saved. Čl. 64 st. 2 is on all money of the deposit, so čl. 72 st. 3 is the narrower rule of the same act and prevails (pay_rule_settled). The reference does not empty čl. 64 st. 2, which keeps its approval for money brought, sent or given on a visit (keeps_cases). No words say 'осим', so this is an inference. The reading not taken, čl. 64 st. 2 for pay too because čl. 62 st. 2 puts pay on the deposit, is a genuine conflict with the law and is proved as a control (conflict_without_reference). The house rules (31/12) are read from the prison's site, not from the gazette page.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4216",
+      "theorem": "BihLaw.Findings.Bih4216.not_genuine"
+    }
   },
   {
     "id": "BIH-4217",
@@ -233032,9 +233126,21 @@
         "quote": "Licima iz stava 2. ovog člana neće biti nametnuto nijedno ograničenje koje nije predviđeno zakonom"
       }
     ],
-    "explanation": "Who: the prison director. Witness: an epidemic breaks out, no health authority has ordered measures on visits, and the director forbids all visits for two months. The house rules allow it. The law gives two family visits a month and forbids limits not provided by law; the limit it does provide, čl. 96 st. 4, is for reasons of security only, and the house rules name the epidemic beside the security reasons, not among them. Doubts: (1) an epidemic in a prison may be a reason of security in the sense of čl. 96 st. 4; then the ban has its ground in the law and nothing collides; (2) čl. 97 st. 6 leaves the time and manner of visits to the house rules; a ban for months is more than that; (3) measures ordered under the law on infectious diseases (čl. 43, 44) would be a ground of their own. The ban for security is not at issue. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
+    "explanation": "Who: the prison director. Witness: an epidemic breaks out, no health authority has ordered measures on visits, and the director forbids all visits for two months. The house rules allow it. The law gives two family visits a month and forbids limits not provided by law; the limit it does provide, čl. 96 st. 4, is for reasons of security only, and the house rules name the epidemic beside the security reasons, not among them. Doubts: (1) an epidemic in a prison may be a reason of security in the sense of čl. 96 st. 4; then the ban has its ground in the law and nothing collides; (2) čl. 97 st. 6 leaves the time and manner of visits to the house rules; a ban for months is more than that; (3) measures ordered under the law on infectious diseases (čl. 43, 44) would be a ground of their own. The ban for security is not at issue. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Proved once in MH-3679 (BihLaw.Findings.Bih4217.conflict), on the assumption that the epidemic is no reason of security in the sense of čl. 96 st. 4 (an open term). If it is one, the law itself allows the ban and nothing collides (no_collision_if_security); the same where a health body has ordered a measure that stops visits (no_collision_if_ordered). Against the assumption: an infection in a closed institution may endanger the persons in it. For it: the house rules name the epidemic beside the security reasons. Čl. 97 st. 6 leaves to the house rules the time, manner and length of visits; if it also left them whether there are visits, they would prevail (no_conflict_if_left). The bylaw ranks below its law, so nothing else settles the pair (law_prevails).",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4217",
+      "theorem": "BihLaw.Findings.Bih4217.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "iz razloga bezbjednosti",
+        "article": "čl. 96 st. 4",
+        "decided_by": "the director of the prison, who may withhold visits on that ground",
+        "why": "the law does not say what counts as a reason of security, nor whether the danger of an infection is one"
+      }
+    ]
   },
   {
     "id": "BIH-4218",
@@ -233072,9 +233178,13 @@
         "quote": "Posjeta iz stava 1. ovog člana, na zajednički prijedlog službe tretmana i službe obezbjeđenja, može se odobriti zatvoreniku koji izdržava kaznu doživotnog zatvora, najviše dva puta u klasifikacionom periodu, u trajanju do dva sata"
       }
     ],
-    "explanation": "Who: the prison director. Witness: the director lets a prisoner serving life have an intimate visit of five hours. The house rules allow up to five hours for every prisoner; the law allows at most two for this prisoner. 55/23 added st. 4 to čl. 98 three years after the house rules, which were not adapted. Čl. 72 to 196 of the law, and with them the house rules, apply to life imprisonment (čl. 196). Doubt: čl. 55 st. 1 of the house rules has benefits used 'u skladu sa Zakonom', and čl. 60 tač. 9 lists this stay among the benefits; read so, čl. 19 would give way by itself. Čl. 19 st. 4 has no such words. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
+    "explanation": "Who: the prison director. Witness: the director lets a prisoner serving life have an intimate visit of five hours. The house rules allow up to five hours for every prisoner whose classification group allows the visit; the law allows at most two for this prisoner. 55/23 added st. 4 to čl. 98 three years after the house rules, which were not adapted. Čl. 72 to 196 of the law, and with them the house rules, apply to life imprisonment (čl. 196). Doubt: čl. 55 st. 1 of the house rules has benefits used 'u skladu sa Zakonom', and čl. 60 tač. 9 lists this stay among the benefits; read so, čl. 19 would give way by itself. Čl. 19 st. 4 has no such words. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Proved once in MH-3679 (BihLaw.Findings.Bih4218.conflict): the first visit of the period, with every condition of čl. 98 st. 4 met, approved for five hours. A third visit in one period collides as well, whatever its length (third_visit). Other prisoners are not touched (no_collision_if_not_life); for them čl. 98 st. 1 has the same five hours once a month. Two readings under which nothing is left are controls: čl. 55 st. 1 of the house rules ('у складу са Законом') as a reference that lets the law's own rule in for life imprisonment (no_conflict_if_reference), where the clause may as well only say who approves and that the law must be kept; and the five hours as an upper limit alone, no power to approve them (no_conflict_if_only_limit). No words decide the first. The bylaw ranks below its law, so its date does not matter (law_prevails).",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4218",
+      "theorem": "BihLaw.Findings.Bih4218.conflict"
+    }
   },
   {
     "id": "BIH-4219",
@@ -235896,7 +236006,11 @@
         "quote": "Diskriminacijom po osnovu spola smatra se situacija kada ne postoji ravnopravna zastupljenost iz stava (2) ovog člana."
       }
     ],
-    "explanation": "Who: the minister, appointing the commission that replaces the dissolved board of a primary school in the Posavski kanton. Situation: in 2027 the board is dissolved, and čl. 84 st. 2 requires a commission of three, which holds the powers of the board for three months, and again for three months until a board is elected (čl. 84 st. 4). The state law asks for at least 40 % of each sex in such bodies. Three members split 3 to 0 or 2 to 1, so the less represented sex has at most 33.3 %. Each norm alone can be followed, both together cannot (BihLaw.Collective.CantonalEducation.commission_not_compliable). The state law binds state bodies at every level and legal persons owned or controlled by a canton or municipality, in management and decision-making (čl. 20 st. 1); the cantonal law contains no exception from it, and a law of a lower order is no special or later exception. Same shape as BIH-4045 and BIH-4046 (health boards of three). Doubts: (1) čl. 20 st. 2 literally asks 40 % of 'jedan od spolova', which any body meets; it is read, as in BIH-3811 and 3812, as the share of the less represented sex; (2) 'osigurat će i promovirati' may be a duty to strive, and st. 4 answers a shortfall with special measures, but st. 3 calls a shortfall discrimination; (3) the one third that the Izborni zakon accepts for bodies of three (why BIH-3812 was rejected) might be applied by analogy; (4) the commission is temporary, and the share might be judged over all the bodies the minister appoints, not in each. Found in MH-3026 (documentation/leads/mh-3026-five-cantons-education.md)."
+    "explanation": "Who: the minister, appointing the commission that replaces the dissolved board of a primary school in the Posavski kanton. Situation: in 2027 the board is dissolved, and čl. 84 st. 2 requires a commission of three, which holds the powers of the board for three months, and again for three months until a board is elected (čl. 84 st. 4). The state law asks for at least 40 % of each sex in such bodies. Three members split 3 to 0 or 2 to 1, so the less represented sex has at most 33.3 %. Each norm alone can be followed, both together cannot (BihLaw.Collective.CantonalEducation.commission_not_compliable). The state law binds state bodies at every level and legal persons owned or controlled by a canton or municipality, in management and decision-making (čl. 20 st. 1); the commission has the powers of the board, so it manages the school, and no exception is made for a temporary body. The legal question and the answer are those of BIH-4045 and BIH-4046 (health boards of three). Is čl. 20 st. 1 a duty? Yes, on its own words: after 'osigurat će i promovirati' it goes on 'Ova obaveza postoji i za sve ovlaštene predlagače'; st. 3 calls every shortfall discrimination, which čl. 2 st. 3 forbids; the special measures of st. 4 are a second duty 'u cilju ostvarivanja' of the first. One third is enough only for election commissions of three (Izborni zakon čl. 2.14 st. 1, why BIH-3812 was rejected); no such rule covers schools. Priority: two legal orders, so lex specialis and lex posterior do not order the norms, and neither yields; čl. 32 st. 2 of the state law orders other laws to be aligned with it, an order to lawmakers. That the state law may be the one to apply does not make the collision disappear. Doubts, each proved as a control in the module: nothing collides (1) if 'osigurat će i promovirati' asked only for special measures (no_collision_if_strive); (2) if the one third of the Izborni zakon were applied by analogy (no_collision_if_one_third); (3) if 40 % of either sex, whichever, were enough, the literal wording of st. 2, rejected in BIH-3811 (no_collision_if_literal); (4) if the share were counted with the head of the school, two of four (no_collision_if_with_head), or over all the commissions the minister appoints (no_collision_if_over_all): st. 2 counts 'u tijelima'. Čl. 2 st. 5 of the state law (a norm that can be objectively justified is no discrimination) could bear on st. 3, not on the duty of st. 1. Not checked: court practice and opinions of the Gender Centre. Found in MH-3026 (documentation/leads/mh-3026-five-cantons-education.md). Formalized in MH-3696 (GenuineConflict); every such commission in a school the state law binds collides, not only the witness (collide_of).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4273",
+      "theorem": "BihLaw.Findings.Bih4273.conflict"
+    }
   },
   {
     "id": "BIH-4274",
@@ -235954,7 +236068,11 @@
         "quote": "Diskriminacijom po osnovu spola smatra se situacija kada ne postoji ravnopravna zastupljenost iz stava (2) ovog člana."
       }
     ],
-    "explanation": "Who: the minister, appointing the commission that replaces the dissolved board of a secondary school in the Posavski kanton. Situation: in 2027 the board is dissolved, and čl. 45 st. 2 requires a commission of three, which holds the powers of the board for three months, and again for three months until a board is elected (čl. 45 st. 4). The state law asks for at least 40 % of each sex in such bodies. Three members split 3 to 0 or 2 to 1, so the less represented sex has at most 33.3 %. Each norm alone can be followed, both together cannot (BihLaw.Collective.CantonalEducation.commission_not_compliable). The state law binds state bodies at every level and legal persons owned or controlled by a canton or municipality, in management and decision-making (čl. 20 st. 1); the cantonal law contains no exception from it, and a law of a lower order is no special or later exception. Same shape as BIH-4045 and BIH-4046 (health boards of three). Doubts: (1) čl. 20 st. 2 literally asks 40 % of 'jedan od spolova', which any body meets; it is read, as in BIH-3811 and 3812, as the share of the less represented sex; (2) 'osigurat će i promovirati' may be a duty to strive, and st. 4 answers a shortfall with special measures, but st. 3 calls a shortfall discrimination; (3) the one third that the Izborni zakon accepts for bodies of three (why BIH-3812 was rejected) might be applied by analogy; (4) the commission is temporary, and the share might be judged over all the bodies the minister appoints, not in each. Found in MH-3026 (documentation/leads/mh-3026-five-cantons-education.md)."
+    "explanation": "Who: the minister, appointing the commission that replaces the dissolved board of a secondary school in the Posavski kanton. Situation: in 2027 the board is dissolved, and čl. 45 st. 2 requires a commission of three, which holds the powers of the board for three months, and again for three months until a board is elected (čl. 45 st. 4). The state law asks for at least 40 % of each sex in such bodies. Three members split 3 to 0 or 2 to 1, so the less represented sex has at most 33.3 %. Each norm alone can be followed, both together cannot (BihLaw.Collective.CantonalEducation.commission_not_compliable). The state law binds state bodies at every level and legal persons owned or controlled by a canton or municipality, in management and decision-making (čl. 20 st. 1); the commission has the powers of the board, so it manages the school, and no exception is made for a temporary body. The legal question and the answer are those of BIH-4045 and BIH-4046 (health boards of three). Is čl. 20 st. 1 a duty? Yes, on its own words: after 'osigurat će i promovirati' it goes on 'Ova obaveza postoji i za sve ovlaštene predlagače'; st. 3 calls every shortfall discrimination, which čl. 2 st. 3 forbids; the special measures of st. 4 are a second duty 'u cilju ostvarivanja' of the first. One third is enough only for election commissions of three (Izborni zakon čl. 2.14 st. 1, why BIH-3812 was rejected); no such rule covers schools. Priority: two legal orders, so lex specialis and lex posterior do not order the norms, and neither yields; čl. 32 st. 2 of the state law orders other laws to be aligned with it, an order to lawmakers. That the state law may be the one to apply does not make the collision disappear. Doubts, each proved as a control in the module: nothing collides (1) if 'osigurat će i promovirati' asked only for special measures (no_collision_if_strive); (2) if the one third of the Izborni zakon were applied by analogy (no_collision_if_one_third); (3) if 40 % of either sex, whichever, were enough, the literal wording of st. 2, rejected in BIH-3811 (no_collision_if_literal); (4) if the share were counted with the head of the school, two of four (no_collision_if_with_head), or over all the commissions the minister appoints (no_collision_if_over_all): st. 2 counts 'u tijelima'. Čl. 2 st. 5 of the state law (a norm that can be objectively justified is no discrimination) could bear on st. 3, not on the duty of st. 1. Not checked: court practice and opinions of the Gender Centre. Found in MH-3026 (documentation/leads/mh-3026-five-cantons-education.md). Formalized in MH-3696 (GenuineConflict); every such commission in a school the state law binds collides, not only the witness (collide_of).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4274",
+      "theorem": "BihLaw.Findings.Bih4274.conflict"
+    }
   },
   {
     "id": "BIH-4275",
@@ -235970,7 +236088,7 @@
         "jurisdiction": "canton:Zapadnohercegovački",
         "rank": "law",
         "act": "Zakon o odgoju i obrazovanju u osnovnoj školi",
-        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24, 17/24",
         "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli.pdf",
         "article": "čl. 94 st. 2",
         "quote": "Nakon razrješenja školskog odbora ili u slučaju isteka mandata školskog odbora, a ako novi nije imenovan, ministar imenuje tročlano povjerenstvo, koje ima ovlaštenja školskog odbora, osim prava na imenovanje ili razrješenje ravnatelja."
@@ -235997,7 +236115,7 @@
         "jurisdiction": "canton:Zapadnohercegovački",
         "rank": "law",
         "act": "Zakon o odgoju i obrazovanju u osnovnoj školi",
-        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24, 17/24",
         "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli.pdf",
         "article": "čl. 94 st. 3",
         "quote": "Ovlaštenja povjerenstva su privremena i traju do izbora novog školskog odbora, a najduže šest mjeseci."
@@ -236012,7 +236130,11 @@
         "quote": "Diskriminacijom po osnovu spola smatra se situacija kada ne postoji ravnopravna zastupljenost iz stava (2) ovog člana."
       }
     ],
-    "explanation": "Who: the minister, appointing the commission that replaces the dissolved board of a primary school in the Zapadnohercegovački kanton. Situation: in 2027 the board is dismissed, or its term ends with no new one appointed, and čl. 94 st. 2 requires a commission of three, which holds the powers of the board for at most six months (čl. 94 st. 3). The state law asks for at least 40 % of each sex in such bodies. Three members split 3 to 0 or 2 to 1, so the less represented sex has at most 33.3 %. Each norm alone can be followed, both together cannot (BihLaw.Collective.CantonalEducation.commission_not_compliable). The state law binds state bodies at every level and legal persons owned or controlled by a canton or municipality, in management and decision-making (čl. 20 st. 1); the cantonal law contains no exception from it, and a law of a lower order is no special or later exception. The same law asks the board itself to respect the equality of the sexes (čl. 93 st. 13), which a board of five can. Same shape as BIH-4045 and BIH-4046 (health boards of three). Doubts: (1) čl. 20 st. 2 literally asks 40 % of 'jedan od spolova', which any body meets; it is read, as in BIH-3811 and 3812, as the share of the less represented sex; (2) 'osigurat će i promovirati' may be a duty to strive, and st. 4 answers a shortfall with special measures, but st. 3 calls a shortfall discrimination; (3) the one third that the Izborni zakon accepts for bodies of three (why BIH-3812 was rejected) might be applied by analogy; (4) the commission is temporary, and the share might be judged over all the bodies the minister appoints, not in each. Found in MH-3026 (documentation/leads/mh-3026-five-cantons-education.md)."
+    "explanation": "Who: the minister, appointing the commission that replaces the dissolved board of a primary school in the Zapadnohercegovački kanton. Situation: in 2027 the board is dismissed, or its term ends with no new one appointed, and čl. 94 st. 2 requires a commission of three, which holds the powers of the board for at most six months (čl. 94 st. 3). The state law asks for at least 40 % of each sex in such bodies. Three members split 3 to 0 or 2 to 1, so the less represented sex has at most 33.3 %. Each norm alone can be followed, both together cannot (BihLaw.Collective.CantonalEducation.commission_not_compliable). The state law binds state bodies at every level and legal persons owned or controlled by a canton or municipality, in management and decision-making (čl. 20 st. 1); the commission has the powers of the board, so it manages the school, and no exception is made for a temporary body. The same law asks the board of five to respect the equality of the sexes (čl. 93 st. 13) and is silent on the commission; that silence is no exception from the state law (if it were one, nothing would collide: no_collision_if_exempt). The legal question and the answer are those of BIH-4045 and BIH-4046 (health boards of three). Is čl. 20 st. 1 a duty? Yes, on its own words: after 'osigurat će i promovirati' it goes on 'Ova obaveza postoji i za sve ovlaštene predlagače'; st. 3 calls every shortfall discrimination, which čl. 2 st. 3 forbids; the special measures of st. 4 are a second duty 'u cilju ostvarivanja' of the first. One third is enough only for election commissions of three (Izborni zakon čl. 2.14 st. 1, why BIH-3812 was rejected); no such rule covers schools. Priority: two legal orders, so lex specialis and lex posterior do not order the norms, and neither yields; čl. 32 st. 2 of the state law orders other laws to be aligned with it, an order to lawmakers. That the state law may be the one to apply does not make the collision disappear. Doubts, each proved as a control in the module: nothing collides (1) if 'osigurat će i promovirati' asked only for special measures (no_collision_if_strive); (2) if the one third of the Izborni zakon were applied by analogy (no_collision_if_one_third); (3) if 40 % of either sex, whichever, were enough, the literal wording of st. 2, rejected in BIH-3811 (no_collision_if_literal); (4) if the share were counted with the head of the school, two of four (no_collision_if_with_head), or over all the commissions the minister appoints (no_collision_if_over_all): st. 2 counts 'u tijelima'. Čl. 2 st. 5 of the state law (a norm that can be objectively justified is no discrimination) could bear on st. 3, not on the duty of st. 1. Not checked: court practice and opinions of the Gender Centre. Found in MH-3026 (documentation/leads/mh-3026-five-cantons-education.md). Formalized in MH-3696 (GenuineConflict); every such commission in a school the state law binds collides, not only the witness (collide_of).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4275",
+      "theorem": "BihLaw.Findings.Bih4275.conflict"
+    }
   },
   {
     "id": "BIH-4276",
@@ -236028,7 +236150,7 @@
         "jurisdiction": "canton:Zapadnohercegovački",
         "rank": "law",
         "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
-        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24, 13/24 (ispravka)",
         "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
         "article": "čl. 103 st. 2",
         "quote": "Nakon razrješenja školskog odbora ili u slučaju isteka mandata školskog odbora, a u slučaju da novi nije imenovan, ministar imenuje tročlano povjerenstvo, koje ima ovlaštenja školskog odbora, osim prava na davanje prijedloga za imenovanje ili razrješenje ravnatelja."
@@ -236055,7 +236177,7 @@
         "jurisdiction": "canton:Zapadnohercegovački",
         "rank": "law",
         "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
-        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24, 13/24 (ispravka)",
         "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
         "article": "čl. 103 st. 3",
         "quote": "Ovlaštenja povjerenstva su privremena i traju do izbora novog školskog odbora, a najduže šest mjeseci."
@@ -236070,7 +236192,11 @@
         "quote": "Diskriminacijom po osnovu spola smatra se situacija kada ne postoji ravnopravna zastupljenost iz stava (2) ovog člana."
       }
     ],
-    "explanation": "Who: the minister, appointing the commission that replaces the dissolved board of a secondary school in the Zapadnohercegovački kanton. Situation: in 2027 the board is dismissed, or its term ends with no new one appointed, and čl. 103 st. 2 requires a commission of three, which holds the powers of the board for at most six months (čl. 103 st. 3). The state law asks for at least 40 % of each sex in such bodies. Three members split 3 to 0 or 2 to 1, so the less represented sex has at most 33.3 %. Each norm alone can be followed, both together cannot (BihLaw.Collective.CantonalEducation.commission_not_compliable). The state law binds state bodies at every level and legal persons owned or controlled by a canton or municipality, in management and decision-making (čl. 20 st. 1); the cantonal law contains no exception from it, and a law of a lower order is no special or later exception. The same law asks the board itself to respect the equality of the sexes (čl. 102 st. 13), which a board of five can. Same shape as BIH-4045 and BIH-4046 (health boards of three). Doubts: (1) čl. 20 st. 2 literally asks 40 % of 'jedan od spolova', which any body meets; it is read, as in BIH-3811 and 3812, as the share of the less represented sex; (2) 'osigurat će i promovirati' may be a duty to strive, and st. 4 answers a shortfall with special measures, but st. 3 calls a shortfall discrimination; (3) the one third that the Izborni zakon accepts for bodies of three (why BIH-3812 was rejected) might be applied by analogy; (4) the commission is temporary, and the share might be judged over all the bodies the minister appoints, not in each. Found in MH-3026 (documentation/leads/mh-3026-five-cantons-education.md)."
+    "explanation": "Who: the minister, appointing the commission that replaces the dissolved board of a secondary school in the Zapadnohercegovački kanton. Situation: in 2027 the board is dismissed, or its term ends with no new one appointed, and čl. 103 st. 2 requires a commission of three, which holds the powers of the board for at most six months (čl. 103 st. 3). The state law asks for at least 40 % of each sex in such bodies. Three members split 3 to 0 or 2 to 1, so the less represented sex has at most 33.3 %. Each norm alone can be followed, both together cannot (BihLaw.Collective.CantonalEducation.commission_not_compliable). The state law binds state bodies at every level and legal persons owned or controlled by a canton or municipality, in management and decision-making (čl. 20 st. 1); the commission has the powers of the board, so it manages the school, and no exception is made for a temporary body. The same law asks the board of five to respect the equality of the sexes (čl. 102 st. 13) and is silent on the commission; that silence is no exception from the state law (if it were one, nothing would collide: no_collision_if_exempt). The legal question and the answer are those of BIH-4045 and BIH-4046 (health boards of three). Is čl. 20 st. 1 a duty? Yes, on its own words: after 'osigurat će i promovirati' it goes on 'Ova obaveza postoji i za sve ovlaštene predlagače'; st. 3 calls every shortfall discrimination, which čl. 2 st. 3 forbids; the special measures of st. 4 are a second duty 'u cilju ostvarivanja' of the first. One third is enough only for election commissions of three (Izborni zakon čl. 2.14 st. 1, why BIH-3812 was rejected); no such rule covers schools. Priority: two legal orders, so lex specialis and lex posterior do not order the norms, and neither yields; čl. 32 st. 2 of the state law orders other laws to be aligned with it, an order to lawmakers. That the state law may be the one to apply does not make the collision disappear. Doubts, each proved as a control in the module: nothing collides (1) if 'osigurat će i promovirati' asked only for special measures (no_collision_if_strive); (2) if the one third of the Izborni zakon were applied by analogy (no_collision_if_one_third); (3) if 40 % of either sex, whichever, were enough, the literal wording of st. 2, rejected in BIH-3811 (no_collision_if_literal); (4) if the share were counted with the head of the school, two of four (no_collision_if_with_head), or over all the commissions the minister appoints (no_collision_if_over_all): st. 2 counts 'u tijelima'. Čl. 2 st. 5 of the state law (a norm that can be objectively justified is no discrimination) could bear on st. 3, not on the duty of st. 1. Not checked: court practice and opinions of the Gender Centre. Found in MH-3026 (documentation/leads/mh-3026-five-cantons-education.md). Formalized in MH-3696 (GenuineConflict); every such commission in a school the state law binds collides, not only the witness (collide_of).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4276",
+      "theorem": "BihLaw.Findings.Bih4276.conflict"
+    }
   },
   {
     "id": "BIH-4277",
@@ -236078,7 +236204,7 @@
     "kind": "duty_conflict",
     "scope": "intra_act",
     "severity": "low",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-3026",
     "found_at": "2027-01-02",
     "norms": [
@@ -236110,7 +236236,12 @@
         "quote": "Učenici koji ne pristupe polaganju popravnog ispita ili ne polože popravni ispit, ponavljaju razred."
       }
     ],
-    "explanation": "Who: the teachers' council of a primary school of the Posavski kanton and the pupil. Situation: a pupil moved up from grade IV to V with a fail in mathematics (čl. 52 st. 1, 3) and at the end of the teaching year in grade V fails only mathematics again; the same holds for a pupil moved up from V to VI. Čl. 52 st. 2: the pupil may not move up and repeats the grade. Čl. 53 st. 1: a pupil of grades V to IX with at most two fails is sent to the remedial exam in August, and repeats only without passing it (st. 2). So the same pupil repeats at once, or may still move up by passing the exam. The conditions cross: čl. 52 st. 2 also covers grades I to IV, čl. 53 also a first failure, so neither is special; one act, one text, no later rule, no clause between them. The case search over grade, number of fails, same subject and developmental difficulties gives this as the only collision of the duties of čl. 50, 52 and 53 (BihLaw.Collective.CantonalEducation.year_end_collisions; pupils of grades I to V with developmental difficulties, čl. 52 st. 5, are left out of both). Distinct from BIH-0554 (čl. 52 st. 1, 3 against čl. 53), where čl. 52 st. 2 is only the exception. Doubts: (1) 'ako ima ocjenu nedovoljan' has no moment of its own and may mean the final grade after the remedial exam, which reconciles the two; (2) st. 2 may only limit the council's power of st. 1, so that it says nothing on the remedial exam, though its last clause orders the repetition. Found in MH-3026 (documentation/leads/mh-3026-five-cantons-education.md)."
+    "explanation": "Who: the teachers' council of a primary school of the Posavski kanton and the pupil. Situation: a pupil moved up from grade IV to V with a fail in mathematics (čl. 52 st. 1, 3) and at the end of the teaching year in grade V fails only mathematics again; the same holds for a pupil moved up from V to VI. Čl. 52 st. 2: the pupil may not move up and repeats the grade. Čl. 53 st. 1: a pupil of grades V to IX with at most two fails is sent to the remedial exam in August, and repeats only without passing it (st. 2). So the same pupil repeats at once, or may still move up by passing the exam. The conditions cross: čl. 52 st. 2 also covers grades I to IV, čl. 53 also a first failure, so neither is special; one act, one text, no later rule, no clause between them. The case search over grade, number of fails, same subject and developmental difficulties gives this as the only collision of the duties of čl. 50, 52 and 53 (BihLaw.Collective.CantonalEducation.year_end_collisions; pupils of grades I to V with developmental difficulties, čl. 52 st. 5, are left out of both). Distinct from BIH-0554 (čl. 52 st. 1, 3 against čl. 53), where čl. 52 st. 2 is only the exception. Doubts: (1) 'ako ima ocjenu nedovoljan' has no moment of its own and may mean the final grade after the remedial exam, which reconciles the two; (2) st. 2 may only limit the council's power of st. 1, so that it says nothing on the remedial exam, though its last clause orders the repetition. Found in MH-3026 (documentation/leads/mh-3026-five-cantons-education.md).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4277",
+      "theorem": "BihLaw.Findings.Bih4277.not_genuine"
+    },
+    "rejected_reason": "Proved in Lean (MH-3696): BihLaw.Findings.Bih4277.not_genuine (¬ GenuineConflict). Čl. 52 st. 2 speaks of a pupil who has the failing grade when the move to the next grade is decided, so for a pupil sent to the remedial exam, of one who still has it after the exam. The school honours both articles by sending the pupil to the exam in August: the pupil who passes moves up, the one who does not repeats, under čl. 52 st. 2 and čl. 53 st. 2 alike. The act points to this reading: čl. 52 st. 1 and čl. 53 st. 1 and 4 say 'na kraju nastavne godine' where they mean June, and čl. 52 st. 2 names no moment; by čl. 50 the move is decided on the grades 'na kraju školske godine', which ends on 31 August (čl. 38 st. 1), and a pupil who passed the exam then has passing grades in every subject; čl. 52 only widens čl. 50 to pupils with a failing grade, and st. 2 limits that widening. It keeps its use: it bars the council from moving up a pupil of grades I to V with the same subject failed again (first_grades_bite). This is an inference from the act's words, not a clause. If st. 2 fixed the repetition already at the end of the teaching year, the two would collide and no rule would order them (genuine_if_fixed_in_june). BIH-0554 is not affected: there the council moves a pupil up with the failing grade standing, without the exam."
   },
   {
     "id": "BIH-4279",
