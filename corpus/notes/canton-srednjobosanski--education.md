@@ -192,6 +192,8 @@ Acts: `canton-srednjobosanski/pravilnik-o-strucno-pedagoskom-nadzoru-u-odgojno-o
 - **Own revenue, two rulebooks**: 13/15 (Ministry of Education) leaves 30 % to the cantonal budget (čl. 11, 14); 6/24 (Ministry of Finance, later,
   all budget users) gives the users 100 % (čl. 6) and repeals nothing in words. The decree 13/15 rests on is no longer in force.
 - **Supervision**: after 5/22 čl. 5 asks for no years of experience; čl. 6 st. (4) and (5) still refer to them.
+- **Norms of supervision, boards and experimental programmes (MH-3517).** In the boards rulebook čl. 20 and čl. 23 print '(2)' twice: the second one is cited `čl. 20` and `čl. 23`, with a condition giving its position. Supervision čl. 12
+  st. (1) 'iz članova 9. i 10.' means čl. 10 and 11, čl. 6 st. (2) 'u članu 7.' means čl. 5, boards čl. 24 st. (5) 'u stavu (4)' means st. (5): kept as printed, the norm says so. A passive provision names the body of a neighbouring one in a condition.
 - **Subject and grade exams** 10/03 are written for the eight-year school.
 - **Repealed bases**: several preschool rules rest on the law 11/01; čl. 79 st. (2) of 10/17 keeps them where they do not contradict it.
 - **In force before publication**: 6/15, 8/15, 13/15, 4/16, 6/19 and every amendment take effect on adoption; 13/14 from a school year already begun.

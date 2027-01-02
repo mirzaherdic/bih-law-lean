@@ -1,0 +1,265 @@
+# Norms of three Srednjobosanski kanton rulebooks: supervision (6/15, 5/22, 7/26), governing boards of schools (8/15), experimental
+# programmes (4/03), written by hand after reading each article (MH-3517). Format: sbk_school_standards_norms.py; codes: sbk_supervision_boards_norms.py.
+@ canton-srednjobosanski/pravilnik-o-strucno-pedagoskom-nadzoru-u-odgojno-obrazovnim-ustanovama
+1 | d | RB | regulates professional-pedagogical supervision in preschool institutions, primary and secondary schools ('institutions') in the canton, the conditions and way of carrying it out, and the powers of the adviser or another person who carries it out
+2 | d | SUP | is the systematic and organised professional following of the carrying out of the prescribed curricula, the organisation and holding of lessons and other educational work in institutions, and of the professional and pedagogical work of educators, teachers and professional associates
+3 | d | SUP | is carried out in institutions and other legal persons that carry out the activity of education, within the competence of the ministry of education
+4.1 | c | ADV | carries out the supervision | c: the person has the Ministry's decision on election to the title of adviser for professional-pedagogical supervision, under the separate regulation on assessing and advancing educational staff | r: the separate regulation on assessing and advancing educators, teachers and professional associates
+4.2 | p | PER | carries out the supervision | c: the person meets the conditions for an adviser under this Rulebook | r: čl. 5;čl. 6
+4.3 | c | MR | authorises the persons of st. (1) and (2) to carry out the supervision, by a separate decision | r: čl. 4 st. 1;čl. 4 st. 2
+4.4 | o | MR | regulates more closely, by the decision of st. (3) and a corresponding act, the powers and position, that is the rights, duties and responsibility, of the persons of st. (1) and (2) | c: PASSIVE, st. (3) names the minister for the decision | r: čl. 4 st. 1;čl. 4 st. 2;čl. 4 st. 3
+4.5 | d | professional-theological supervision (stručno-teološki nadzor) | is carried out in schools besides the professional-pedagogical supervision, to ensure good and consistent teaching of religious norms | c: I26
+4.6 | c | THE | carries out the professional-theological supervision, under the cooperation agreement signed with the religious institution or community | c: the person has the consent of the minister;the competent church or religious community proposed the person;I26 | r: Sporazum o saradnji with the religious institutions or communities | q: Poslove stručno-teološkog nadzora...institucijama / zajednicama
+4.6 | p | MIN | defines the particularities of the professional-theological supervision by an instruction | c: where needed;I26 | q: a posebnosti obavljanja...Instrukcijom Ministarstva
+5.1.a | o | ADC | has the appropriate university education, pedagogical and psychological education and a passed professional examination, besides the general conditions | c: D22 | r: čl. 4
+5.2 | d | ADC | the kind of education is determined by the regulations on the education of educators, teachers and professional associates in institutions | r: the regulations on the professional, pedagogical and psychological education of educators, teachers and professional associates
+6.1 | d | EDU | is the education prescribed for an educator, teacher or professional associate of a given profession
+6.2 | d | EDU | is a completed one-subject or two-subject study or course for university education (VII/1) or the second cycle of higher education (300 ECTS) | c: the text cites 'propisa spomenutih u članu 7.'; the Croatian edition cites čl. 5, which names the regulations | v: ects_credits=300 | r: čl. 5 st. 2
+6.3 | d | EDU | for supervising teachers of practical teaching, is secondary or higher (viša) education or the first cycle of higher education (180 or 240 ECTS) | c: only if it is the highest degree of education in that professional or artistic field | v: ects_credits_min=180, ects_credits_max=240
+6.4 | d | EDU | for supervising educators in a kindergarten or class teachers in a primary school, is at least the higher (viša, VI/1) education prescribed for that work, with at least twenty years of work experience in education after graduation | c: no person with the university education of st. (2) and the 'necessary work experience' can be provided;NOEXP | v: work_experience_years_min=20 | r: čl. 6 st. 2 | q: Odgovarajuća stručna sprema...nakon diplomiranja ako za … nije moguće osigurati...nakon diplomiranja.
+6.5 | d | EDU | for supervising subject teachers in primary schools, is at least higher (viša, VI/1) education for certain subjects, with pedagogical and psychological education and at least twenty years of work experience in education after graduation | c: by way of exception;the person meets the other general conditions;no person with the university education of st. (2) and the 'necessary work experience' can be provided;NOEXP | v: work_experience_years_min=20 | r: čl. 6 st. 2 | q: Iznimno, odgovarajuća...nakon diplomiranja, ako za … nije moguće osigurati...nakon diplomiranja.
+7.1 | d | ADV | is independent in carrying out the supervision
+7.2 | o | ADV | answers to the minister and the assistant minister for education and science for failing to carry out a supervision or for exceeding the powers set by this Rulebook | c: until a separate organisational unit for the supervision is formed in line with the law
+8.1 | d | ADV | has a card (iskaznica) that proves the official capacity and powers
+8.2 | o* | MIN | keeps records of the issue, exchange and return of the advisers' official cards, which contain: a) on the front the canton's coat of arms, its name and seat, a photograph of 28 x 32 mm, the title of the card and the adviser's name; b) on the back the authorisation to supervise, propose measures and act within the adviser's competence, the number of the card, the place and date of issue, the signatures of the adviser and the minister and the seal | c: the items describe the card, as st. (5) says ('prema obrascu iz stava (2)') | v: photo_mm=28 x 32 | q: Ministarstvo vodi evidenciju...koja sadrži:
+8.3 | x | ADV | uses the card for anything but the supervision within the adviser's competence | q: Iskaznicom se savjetnik...okviru nadležnosti
+8.3 | d | ADV | using the card for other purposes entails disciplinary and criminal liability | q: Upotreba iskaznice u druge...krivičnu odgovornost
+8.4 | x | ADV | gives the card to another person | c: PASSIVE
+8.5 | o | MIN | has the card made on thicker white paper of 90 x 60 mm and protected by a transparent cover | c: PASSIVE, st. (2) names the Ministry for the records of cards | v: format_mm=90 x 60 | r: čl. 8 st. 2
+9.1 | c | DEP | organises and coordinates the supervision carried out by the advisers of čl. 4 | c: under a separate authorisation of the minister;until a separate organisational unit for the supervision is formed | r: čl. 4
+9.2 | p | persons authorised to carry out the supervision and authorised persons of the Department for education and science (ovlaštene osobe) | receive a fee for the supervision and for its organisation and coordination, under a separate decision of the government of the canton on the proposal of the minister | r: čl. 9 st. 1
+9.3 | o | MIN | uses also the services of the Pedagogical Institute of Sarajevo and the Institute for Schools of Mostar in the work of st. (1), in line with the law | r: čl. 9 st. 1;ZSS čl. 98 st. 4
+10..a | o | ADV | carries out the supervision by inspecting the carrying out of the institution's annual plan and programme of work | c: BYADV
+10..b | o | ADV | carries out the supervision by directly following lessons and other educational work | c: BYADV
+10..c | o | ADV | carries out the supervision by inspecting pedagogical records and documents | c: BYADV
+10..d | o | ADV | carries out the supervision by talking to children or pupils, parents, teachers and members of the institution's professional bodies | c: BYADV
+11..a | o | ADV | supervises the performance and carrying out of the institution's annual plan and programme
+11..b | o | ADV | supervises the organisation and planning of lessons and other educational work
+11..c | o | ADV | supervises the professional use of textbooks, teaching aids and equipment
+11..d | o | ADV | supervises whether the pedagogical, methodical and didactic requirements and standards of teaching are met
+11..e | o | ADV | supervises the holding of examinations and the grading of pupils in primary and secondary schools
++ besides the work 'iz članova 9. i 10.', as printed; the adviser's work is listed in čl. 10 and 11
+12.1.a | o | ADV | proposes measures to improve the educational system
+12.1.b | o | ADV | proposes measures to improve the organisation, planning and methods of work of the institution
+12.1.c | o | ADV | gives professional help to educators or teachers and cares for their professional and pedagogical development
+12.1.d | o | ADV | follows the results of the educational work of the preschool institution or school and the level of knowledge and skills of children and pupils
+12.1.e | o | ADV | encourages pupils' competitions and follows the carrying out of experimental programmes
+12.1.f | o | ADV | assesses the functionality of premises and equipment and proposes measures to modernise them
+12.1.g | o | ADV | follows the work of the professional bodies of the institution
++
+12.2 | o | ADV | takes part in the assessment of teachers and professional associates in institutions | r: čl. 12 st. 1
+13.1 | o | ADV | informs the director of the institution in good time of the time of the supervision | c: st. (2) makes an exception
+13.2 | p | ADV | carries out the supervision without notice | c: by way of exception;the purpose of the supervision requires it | r: čl. 13 st. 1
+13.3 | o | director of the institution and the person whose work is supervised (direktor i lice čiji se rad nadzire) | give the adviser for inspection the documents and records asked for and other data and information needed for the supervision, and ensure other conditions for undisturbed supervision
+14.1 | o | ADV | draws up a record (zapisnik) and a report (izvještaj) on the supervision carried out
+14.2.a | o | ADV | states in the record and report the situation found | r: čl. 14 st. 1
+14.2.b | o | ADV | states in the record and report the measures to be taken in the institution to remove the irregularities and shortcomings found | r: čl. 14 st. 1
+14.2.c | o | ADV | states in the record and report the measures proposed to the Ministry | r: čl. 14 st. 1
+14.2.d | o | ADV | states in the record and report the time limits for carrying out the measures | r: čl. 14 st. 1
+14.3 | o | ADV | makes the record and report clear | q: Zapisnik i izvještaj moraju biti jasni
+14.3 | o | ADV | discusses the situation found with the director, the professional associate (pedagogue) and the person whose work it concerns or the professional body of the institution | c: before the record is established | q: Prije utvrđivanja zapisnika...utvrđeno stanje
+14.4 | o | ADV | sends the report, with the record always attached, to the Ministry, the director of the institution and the person whose work it concerns | c: PASSIVE, st. (1) names the adviser as author of the report
+14.5 | p | persons and professional body of čl. 14 st. (3) (direktor, pedagog, lice na čiji se rad odnosi, stručno tijelo) | submit objections to the adviser's record to the minister | c: the text sets no time limit | r: čl. 14 st. 3
+14.6 | o | MIN | publishes the forms of the record and report on its website | c: PASSIVE, the forms are published on the website of the Ministry | v: deadline_days=30, deadline_from=entry into force of the Rulebook | r: čl. 14 st. 1
+15 | d | RB | enters into force on the day of its adoption | c: adopted on 2015-03-17 and published on 2015-04-30 (6/15) | v: in_force_days_after_adoption=0 | q: Ovaj pravilnik stupa na snagu danom donošenja
+15 | o | MIN | publishes the Rulebook in the canton's gazette | c: PASSIVE | q: objavit će se...kantona
+@ canton-srednjobosanski/pravilnik-o-izboru-imenovanju-i-radu-upravnih-odbora-osnovnih-i-srednjih-skola
+1.1 | d | RB | regulates the choice, appointment and work of the governing boards of primary and secondary schools in the canton
+1.2 | d | RB | the use of terms in the masculine or feminine gender includes both genders
+2.1 | d | SB | is the managing body of the school
+2.2 | o | SB | ensures the effective and efficient use of all resources of the school
+2.3 | d | SB | its competence is prescribed by the Zakon o osnovnoj školi for a primary school and by the Zakon o srednjoj školi for a secondary school | r: ZOS čl. 73;ZSS čl. 100
+2.4 | d | SBM | performs the duty voluntarily and without pay | r: ZOS čl. 72 st. 8;ZSS čl. 99 st. 3
+3.1.a | c | SB | adopts the statute of the school | r: čl. 2 st. 3
+3.1.b | c | SB | adopts the school's annual programme of work for the current school year and the report on the carrying out of the programme of the previous one | r: čl. 2 st. 3
+3.1.c | c | SB | adopts the financial plan and the annual account | r: čl. 2 st. 3
+3.1.d | c | SB | adopts the general act on the internal organisation and classification of jobs in the school | r: čl. 2 st. 3
+3.1.e | o | SB | submits to the founder of the school as a public institution, through the Ministry, a report on the school's operation at least once a year | c: school as a public institution (javna ustanova) | v: count_per_year_min=1 | r: čl. 2 st. 3
+3.2 | c | SB | adopts other acts also, in line with the regulations in force and the acts of the Ministry
++ decides in the first instance
+4.1.a | c | SB | chooses, appoints and dismisses the director of the school | r: čl. 2 st. 3
+4.1.b | c | SB | decides to announce a competition for the choice of staff for vacant posts in the school | r: čl. 2 st. 3
+4.1.c | c | SB | decides on the appointment of the assistant director of the school | c: on the proposal of the director | r: čl. 2 st. 3
+4.1.d | c | SB | appoints the commission that establishes the proposal for the choice of employees and other commissions for work within its competence | r: čl. 2 st. 3
+4.1.e | c | SB | decides on the use of funds above the amount set by the relevant regulations | r: čl. 2 st. 3
+4.1.f | c | SB | decides on appeals of a pupil, or of the pupil's parent or guardian, against a decision imposing an educational-disciplinary measure | r: čl. 2 st. 3
+4.1.g | c | SB | decides on objections of pupils' parents to the work of teachers and professional associates | r: čl. 2 st. 3
+4.1.h | c | SB | decides on appeals and objections that concern the work of the director | r: čl. 2 st. 3
+4.2 | c | SB | decides also in another case | c: regulations in force and acts of the Ministry give it that competence
++ decides in the second instance
+5.1.a | c | SB | decides on appeals and objections to decisions of the director against which an appeal or objection is allowed | r: čl. 2 st. 3
+5.1.b | c | SB | decides on appeals and objections of school employees to the decision on the grade of their work and on other rights, duties and responsibilities from employment | r: čl. 2 st. 3
+5.1.c | c | SB | decides on appeals that concern the announced public competition | r: čl. 2 st. 3
+5.2 | c | SB | decides also in another case | c: regulations in force and acts of the Ministry give it that competence
++
+6.1 | d | rules of procedure of the governing board (poslovnik o radu) | regulate the way the governing board works
+6.2 | o | SB | adopts the rules of procedure at the latest 30 days after its first session | v: deadline_days=30, deadline_from=first session of the governing board | r: čl. 6 st. 1
+7.1 | d | SB | has five members | v: count_members=5 | q: Upravni odbor škole ima pet članova
+7.1.a | d | SB | one member is from the staff of the school | v: count=1
+7.1.b | d | SB | one member is from the founder of the school | v: count=1
+7.1.c | d | SB | one member is from the local community | v: count=1
+7.1.d | d | SB | two members are from the parents' council of the school | v: count=2
+7.2 | o | SB | its composition reflects the national structure of the pupils, pupils' parents, school staff and local community, in line with the law | r: ZOS čl. 72 st. 2;ZSS čl. 99 st. 2
+8.1 | c | GOV | decides to announce the public competition for the choice of governing board members | c: PUB;on the proposal of the Ministry | q: Odluku o raspisivanju...Vlada Kantona)
+8.1 | c | FO | decides to announce the public competition for the choice of governing board members | c: INS | q: Odluku o raspisivanju...upravnih odbora škola … a u školama kao ustanovama donosi osnivač škole
+8.2 | o | MIN | publishes the public competition at the same time in the canton's gazette, in one daily newspaper and on the official websites of the Ministry and the government of the canton | c: PASSIVE | v: newspapers_min=1
+8.3 | o | GF | announces the public competition at the latest 60 days before the term of the governing board members expires | c: PASSIVE, st. (1) names the government or the founder | v: deadline_days_before=60, deadline_from=counted back from the expiry of the members' term
+8.4 | o | CAND | applies within 15 days of the publication of the public competition in the daily newspaper | v: deadline_days=15, deadline_from=publication in the daily newspaper
+8.5 | o | CAND | submits the application to the address of the Ministry
+8.6 | c | GOV | appoints the commission for the choice and appointment of the governing board | c: PUB;on the proposal of the Ministry | q: Vlada Kantona...kao javne ustanove
+8.6 | c | FO | appoints the commission for the choice and appointment of the governing board, in line with the law | c: INS | q: imenuje komisiju za izbor...u skladu sa zakonom
++ general condition, proved by the document the item names
+9..a | o | CAND | is a citizen of Bosnia and Herzegovina | c: proof: certificate of citizenship
+9..b | o | CAND | is older than 18 | c: proof: certified copy of the identity card | v: age_years_above=18
+9..c | o | CAND | was not dismissed from the civil service as a disciplinary measure at any level in Bosnia and Herzegovina in the three years before the day the public competition was published | c: STAT | v: period_years=3 | q: da nije otpušten...javnoga konkursa
+9..c | o | CAND | is not a person to whom Article IX.1 of the Constitution of Bosnia and Herzegovina applies | c: STAT | r: Ustav Bosne i Hercegovine čl. IX st. 1 | q: da se na njega ne odnosi...općinskoj službi)
++ special condition, besides the general ones of čl. 9
+10.1.a | o | CAND | is not an employee of the school | c: REPF | q: da nije zaposlenik škole
+10.1.a | o | CAND | has university education of the VII degree or the second cycle of higher education | c: REPF;proof: certified copy of the diploma | v: degree_min=7, cycle_min=2 | q: da ima visoku...visokom obrazovanju)
+10.1.b | o | CAND | is not an employee of the school | c: REPL | q: da nije zaposlenik škole
+10.1.b | o | CAND | has at least higher (viša) education or at least the first cycle of higher education | c: REPL;proof: certified copy of the diploma | v: cycle_min=1 | q: da ima najmanje višu...visokom obrazovanju)
+10.1.c | o | CAND | has university education, at least the first cycle of higher education with at least 240 ECTS | c: REPE;proof: certified copy of the diploma | v: cycle_min=1, ects_credits_min=240 | q: da ima visoku stručnu spremu...240 ECTS bodova
+10.1.c | p | CAND | has at least higher (viša) education of the VI degree instead | c: REPE;by way of exception;governing board of a primary school;proof: certified copy of the diploma | v: degree_min=6 | q: a izuzetno...višem obrazovanju)
+10.1.c | o | CAND | was proposed for member of the governing board at an extended session of the teachers' council | c: REPE;proof: extract from the minutes of the extended session | q: da je za člana...sjednice nastavničkog vijeća)
+10.1.d | o | CAND | is not an employee of the school | c: REPP | q: da nije zaposlenik škole
+10.1.d | o | CAND | has at least secondary education of the IV degree | c: REPP;proof: diploma or certificate of the completed education | v: degree_min=4 | q: da ima najmanje srednju...školskoj spremi)
+10.1.d | o | CAND | was proposed for member of the governing board at a session of the parents' council | c: REPP;proof: extract from the minutes of the session | q: da je za člana...vijeća roditelja učenika)
+10.1.e | o | CAND | is not an elected official, holder of an executive office or adviser in the sense of the FBiH law on conflict of interest in government bodies | c: every member;STAT | r: Zakon o sukobu interesa u organima vlasti u Federaciji Bosne i Hercegovine (70/08)
+10.1.f | o | CAND | is not the subject of criminal proceedings for a criminal offence incompatible with the duty in the governing board | c: every member;STAT
+10.1.g | o | CAND | is not a member of more than one governing board of a school or supervisory board | c: every member;STAT | v: boards_max=1
+10.1.h | o | CAND | has no private financial interest in the school to whose governing board the person is appointed | c: every member;STAT
++
+10.2 | o | CAND | submits with the application, besides the proofs of the general and special conditions, a statement of any matter or possibility that could lead to a conflict of interest if the person is finally appointed
+10.3 | o | CAND | encloses one statement certified by the competent municipal service that covers čl. 9 item c), čl. 10 st. (1) items e) to h) and st. (2) | c: the text cites 'stava (1) člana 9', whose paragraph is not numbered | r: čl. 9 tač. c;čl. 10 st. 1 tač. e;čl. 10 st. 1 tač. f;čl. 10 st. 1 tač. g;čl. 10 st. 1 tač. h;čl. 10 st. 2
+11.1 | c | GOV | appoints the commission of at least three civil servants and the needed number of other staff (namještenici) | c: on the proposal of the minister | v: count_min_civil_servants=3
+11.2 | c | COM | carries out the procedure of the public competition
+11.3 | o | GOV | takes care that the members of the commission, if possible, are persons who have shown that they know the law on ministerial, government and other appointments, have expert knowledge and know the regulations on primary and secondary schools | c: PASSIVE, st. (1) names the government;'po mogućnosti' | r: Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine
+11.4 | p | COMM | receives a fee for work in the commission | q: Članovima komisije pripada naknada za rad u komisiji
+11.4 | c | GOV | sets the amount of the fee for work in the commission | q: u iznosu koji utvrdi Vlada Kantona
+12.1 | o | COM | processes all applications received, establishes whether they are complete and in time and keeps minutes of it | c: after the public competition ended
+12.2 | o | COM | informs in writing the candidates who do not meet the conditions of the public competition
+12.3.a | o | COM | draws up the list of candidates from the founder who meet the conditions
+12.3.b | o | COM | draws up the list of candidates from the local community who meet the conditions and sends it to the competent municipal council, which establishes the proposal of candidates enclosed with the final list for the government | r: čl. 14 st. 1
+12.3.c | o | COM | draws up the list of candidates from the employees of the school who meet the conditions, with the extract from the minutes of the extended meeting of the teachers' council on the choice of the candidate
+12.3.d | o | COM | draws up the list of candidates from the parents' council who meet the conditions, with the extract from the minutes of the meeting of the parents' council on the choice of the candidate
+12.4 | o | COM | draws up a single list of candidates for members of the governing boards, by municipality and school, and sends it with the minutes to the government of the canton for appointment | c: after the final lists of st. (3), in alphabetical order, are established | r: čl. 12 st. 3
+12.5 | x | COM | considers incomplete and late applications | c: PASSIVE, st. (1) names the commission
+13.1 | d | SBM | is chosen in the way prescribed by this Rulebook and the law | c: REPF
+13.2 | o | COM | draws up the list of candidates from the founder who meet the conditions of the public competition, in alphabetical order
+13.3 | o | COM | keeps minutes of the establishing of the list | r: čl. 13 st. 2 | q: O utvrđivanju liste...vodi zapisnik
+13.3 | o | COMM | signs the minutes, with the president | q: Zapisnik potpisuju predsjednik i svi članovi komisije
+13.3 | o | COMP | signs the list alone | q: a listu potpisuje samo predsjednik komisije
+14.1 | o | MC | establishes the proposal of candidates for the member from the local community and sends it to the Ministry within seven days of receiving the list of candidates | c: the school is in the area of the municipality | v: deadline_days=7, deadline_from=receipt of the list of candidates | r: čl. 12 st. 3 tač. b
+14.2 | o | COM | sends the complete list of candidates from the local community to the government of the canton for choice and appointment | c: the municipal council does not send the proposal of st. (1) within the time limit | r: čl. 14 st. 1
+14.3 | c | MC | chooses the governing board members from the local community in the way prescribed by this Rulebook, the law and the regulations on the work of municipal councils | c: the school is in the area of the municipality
+15.1 | o | PC | establishes at a session the proposal of candidates for the members from the parents' council and gives them the extract from the minutes | c: after the public competition was published in the daily newspaper | q: Vijeće roditelja učenika škole će...izvod iz zapisnika
+15.1 | o | CAND | applies to the public competition | c: REPP;proposed by the parents' council | q: uz obavezu da se predloženi kandidati jave na javni konkurs
+15.2 | d | SBM | is chosen in the way prescribed by this Rulebook, the law and the rules of procedure of the parents' council | c: REPP
+16.1 | o | SD | convenes in time an extended session of the teachers' council | c: after the public competition was published in the daily newspaper | q: Nakon objave...nastavničkog vijeća škole
+16.1 | o | TC | establishes at the extended session the proposal of the candidate for the member from the employees and gives the candidate the extract from the minutes | c: the sentence names no body, the session is the teachers' council's | q: na kojem će utvrditi...izvod iz zapisnika
+16.1 | o | CAND | applies to the competition | c: REPE;proposed at the extended session of the teachers' council | q: uz obavezu da se predloženi kandidat javi na konkurs
+16.2 | d | SBM | is chosen in the way prescribed by this Rulebook, the law and the rules of procedure of the teachers' council | c: REPE
+17.1 | c | GOV | appoints the members of the governing board on behalf of the founder | c: PUB | r: ZOS čl. 72 st. 5 | q: Članove upravnog odbora...Vlada Kantona
+17.1 | c | FO | appoints the members of the governing board | c: INS | r: ZOS čl. 72 st. 3 | q: a škole kao ustanove imenuje osnivač škole
+17.2 | d | SB | is appointed for four years | v: period_years=4 | r: ZOS čl. 72 st. 6
+17.3 | o | GF | applies the procedures of this Rulebook, for the time until the final appointment of a member in line with the law | c: a member was dismissed during the term for any reason, or the member's mandate to represent a structure ended;PASSIVE, st. (1) names the government or the founder
+17.4 | o | GF | publishes the decisions on the appointment and dismissal of governing board members in the canton's gazette | c: PASSIVE, st. (1) names the government or the founder
++ PASSIVE, čl. 17 st. (1) names the government or the founder
+18.1.a | x | GF | appoints to the governing board the director or assistant director of a public school registered in the canton
+18.1.b | x | GF | appoints to the governing board a person related, up to the second degree, to any member of the governing board or any employee of the public school in which the board is active | v: kinship_degree_max=2
+18.1.c | x | GF | appoints to the governing board a person found in a procedure prescribed by law, on relevant medical documents, to be an alcoholic, a drug addict or a person with a mental illness
+18.1.d | x | GF | appoints to the governing board a person employed in another elective position that can influence a possible conflict of interest
+18.1.e | x | GF | appoints to the governing board a person dismissed from the civil service as a disciplinary measure at any level in Bosnia and Herzegovina within three years of the day the vacant position was published | v: period_years=3
+18.1.f | x | GF | appoints to the governing board a person to whom Article IX.1 of the Constitution of Bosnia and Herzegovina applies | r: Ustav Bosne i Hercegovine čl. IX st. 1
+18.1.g | x | GF | appoints to the governing board a person who has a private financial interest in the public institution whose board the person applied for
+18.1.h | x | GF | appoints to the governing board a person convicted of a criminal offence and an economic offence incompatible with the duties of a governing board member
+18.1.i | x | GF | appoints to the governing board a person forbidden by a court judgment to carry out activities within the competence of the body for which the person stands
+18.1.j | x | GF | appoints to the governing board a person who holds an office in a political party | r: Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine (34/03) čl. 5
+18.1.k | x | GF | appoints to the governing board an elected official, holder of an executive office or adviser in the sense of the state law on conflict of interest | r: Zakon o sukobu interesa u institucijama vlasti Bosne i Hercegovine (16/02, 14/03, 12/04)
+18.1.l | x | GF | appoints to the governing board a person who is already an appointed member of the governing board of another school in the canton, or a member of more than one managing or supervisory body of any legal person | v: other_school_boards_max=0, boards_max=1
+18.1.m | x | GF | appoints to the governing board a nominated person against whom an indictment is confirmed for criminal offences for which the FBiH criminal code allows a prison sentence of six months or more | v: sentence_months_min=6 | r: Krivični zakon Federacije Bosne i Hercegovine
+18.1.n | x | GF | appoints to the governing board a nominated person against whom a final judgment or measure was passed for one or more criminal offences for which the FBiH criminal code allows a prison sentence of three months or more | v: sentence_months_min=3 | r: Krivični zakon Federacije Bosne i Hercegovine
++
+18.2 | o | SD | informs the founder of the school, for a decision on suspending the member until the criminal proceedings end | c: an indictment against a governing board member is confirmed for criminal offences for which the FBiH criminal code allows a prison sentence of six months or more | v: sentence_months_min=6 | r: Krivični zakon Federacije Bosne i Hercegovine
+19.1 | o | MR | starts before the government of the canton the initiative for the appointment of new governing board members at the latest two months before the term of the current members expires | c: PUB | v: deadline_months_before=2, deadline_from=counted back from the expiry of the members' term | q: Za škole kao javne ustanove...odredbama ovoga pravilnika
+19.1 | o | FO | starts the initiative for the appointment of new governing board members at the latest two months before the term of the current members expires | c: INS | v: deadline_months_before=2, deadline_from=counted back from the expiry of the members' term | q: najkasnije dva mjeseca...a za škole kao ustanove, osnivač
+19.2 | o | GF | announces the public competition for the appointment of governing board members at the latest two months before the term of the current members expires | c: PASSIVE, čl. 8 st. (1) names the government or the founder | v: deadline_months_before=2, deadline_from=counted back from the expiry of the members' term | r: čl. 8 st. 1
+19.3 | o | GF | completes the appointment of governing board members at the latest seven days before the term of the current members expires | c: re-election procedure (reizbor);PASSIVE, čl. 17 st. (1) names the government or the founder | v: deadline_days_before=7, deadline_from=counted back from the expiry of the members' term
++ the text says that the duty 'can' end ('može prestati')
+20.1.a | d | SBM | the duty ends when the term expires
+20.1.b | d | SBM | the duty ends when the member asks to stop taking part in the work of the governing board
+20.1.c | d | SBM | the duty ends when the parents' council, the employees (extended teachers' council), the local community (municipal council) or the founder (the government, on the proposal of the minister) decides to end the duty of its representative | c: the member does not represent the interests of the structure
+20.1.d | d | SBM | the duty ends when the governing board finds by a majority of votes that the member is not able to perform the duties or does not perform them
+20.1.e | d | SBM | the duty ends when an elective office taken on leads to a conflict of interest in line with the law, or in other cases that can be defined as a conflict of interest
+20.1.f | d | SBM | the duty ends in other cases set by law
++
+20.2.a | p | parent (roditelj) | starts the initiative to end the duty of the parents' representative and sends it to the parents' council | q: roditelji učenika škole...vijeću roditelja učenika škole
+20.2.a | c | PC | takes the final decision on ending the duty of the parents' representative by a majority of the votes of all its members | v: fraction_above=1/2 | q: koje donosi konačnu...vijeća roditelja učenika škole
+20.2.b | p | school employee (zaposlenik) | starts the initiative to end the duty of the employees' representative and sends it to the teachers' council | q: zaposlenici škole za...nastavničkom vijeću
+20.2.b | c | TC | carries out the procedure for ending the duty of the employees' representative | q: nastavničkom vijeću koje provodi postupak
+20.2.b | c | school employees (svi zaposlenici škole) | take the final decision on ending the duty of the employees' representative by a majority of the votes of all employees of the school | v: fraction_above=1/2 | q: konačna odluka...svih zaposlenika škole
+20 | d | SBM | the term ends at the latest 60 days after the child stops being a regular pupil of the school (parents' member) or the member stops being an employee of the school (employees' member) | c: the third paragraph, printed '(2)' a second time;REPP or REPE | v: deadline_days=60, deadline_from=end of the status of regular pupil or of employee | q: Mandat člana upravnog odbora...u danoj školi
++ on the proposal of the minister
+21 | o | GF | dismisses the governing board if it does not act in line with the law | q: Na prijedlog ministra...u skladu sa zakonom, a naročito
+21..a | o | GF | dismisses the governing board that does not appoint the director in line with the law
+21..b | o | GF | dismisses the governing board that does not adopt the annual report and account in time
+21..c | o | GF | dismisses the governing board that takes unlawful decisions or by its work prevents the work of the school and its employees
+21..d | o | GF | dismisses the governing board in the case of a breach of the law, professional incompetence or negligence
+21..e | o | GF | dismisses the governing board in cases established by an inspection in line with the law
++
+22.1 | o | SB | takes all its decisions at sessions, by a public or secret vote, as its rules of procedure regulate more precisely
+22.2 | o | SB | takes decisions with at least three votes in favour, out of the total number of its members | v: votes_min=3
+22.3 | o | SB | publishes its decisions, conclusions and positions on the notice board at once and at the latest three days after the session ended | c: PASSIVE | v: deadline_days=3, deadline_from=end of the session | q: Odluke, zaključci...okončanja sjednice
+22.3 | o | SB | sends the decision or conclusion in writing to the person who made the request | c: the decision or conclusion was taken on the written request of a third person | q: Ako je upravni odbor...podnosiocu zahtjeva
+22.4 | p | SBM | asks for a separate opinion to be entered in the minutes | c: the member does not agree with the decision
+22.5 | x | SBM | takes decisions outside a session of the governing board; members can act only as a collective body
+22.6 | o | SB | starts the initiative to replace a member | c: the member does not come to at least three consecutive sessions that consider the same item of the agenda | v: count_consecutive=3
+23.1 | o | SD | convenes the constituting session of the governing board in writing at the latest seven days after the government's decision on the appointment was delivered | v: deadline_days=7, deadline_from=delivery of the government's decision on the appointment
+23.2 | o | SD | hands the president and members of the governing board their decisions on appointment at the constituting session
+23.3 | d | SBP | is as a rule the member from the founder of the school | c: PUB;'u pravilu'
+23.4 | c | SBP | calls the sessions of the governing board, as the rules of procedure regulate | c: the text calls the president 'the representative of the founder' | q: Sjednice upravnog odbora...osnivača škole
+23.4 | c | SBD | calls the session, as the rules of procedure regulate | c: the president is absent | q: a ako je predsjednik...poslovnikom o radu upravnog odbora škole
+23.5 | o* | SBPD | calls a session at once, and at the latest within seven days, and puts on its agenda the matters raised by: a) the founder, b) the director, c) at least three members of the governing board, d) the Ministry and the government of the canton, e) the municipality, f) the parents' council, g) the trade union, h) other interested structures, as the rules of procedure regulate | c: urgent reasons | v: deadline_days=7, count_min_members_requesting=3
+23 | o | SBM | convenes the constituting session | c: the sixth paragraph, printed '(2)' a second time;the director does not convene it within the time limit of st. (1);REPF | r: čl. 23 st. 1 | q: U slučaju da direktor škole u propisanom...iz reda osnivača škole
+24.1 | c | SBP | proposes the agenda of the session, in agreement with the director | q: Predsjednik upravnog...sjednicu upravnog odbora
+24.1 | c | SB | establishes the final agenda | q: a konačni dnevni red utvrđuje upravni odbor škole
+24.2 | o | SBP | informs the members in writing of the proposed agenda, date, time and place of the session | c: before the session
+24.3 | o | SBP | has the written materials on the items of the agenda delivered to the members at least two days before the session | c: PASSIVE, st. (2) names the president for the notice of the session | v: deadline_days_before=2, deadline_from=counted back from the session
+24.4 | p | SB | calls and holds a session by telephone or in another suitable way | c: by way of exception;urgent cases;PASSIVE | q: Izuzetno, u hitnim...odgovarajući način
+24.4 | o | SBP | makes a note of the session held by telephone or in another way and confirms it at the next session | q: o čemu je predsjednik...sjednici upravnog odbora škole
+24.5 | c | SBP | decides, with the deputy president and the other structures of čl. 23, whether an urgent session is needed | c: the text cites čl. 23 st. (4), the structures are listed in st. (5) | r: čl. 23 st. 5
+24.6 | o | SBP | has the agenda with the date of the session put on the school's notice board | c: PASSIVE, st. (2) names the president for the notice of the session
+25.1 | o | school employee (zaposlenik) or person authorised to do certain work for the school | is present at the session of the governing board | c: the governing board asks for the person's presence;an expert opinion is sought, or the person must explain further a matter on the agenda | q: Prisustvo sjednici upravnog...razmatra na sjednici
+25.1 | x | any person | is present at the sessions without the approval of the governing board | q: Prisustvo sjednicama dopušteno...upravni odbor škole
+25.2 | o | SBP | invites the trade union representative of the school in writing to the sessions | c: on the request of the trade union representative;the proposed agenda has matters that concern the employees' position in employment law and their economic and social position
+26.1 | o | SB | keeps minutes of every session | c: PASSIVE, st. (2) names the secretary of the school
+26.2 | o | SS | keeps the minutes of the governing board | q: Zapisnik upravnog odbora škole vodi sekretar škole
+26.2 | x | SS | decides, or takes part in the discussion without the approval of the president of the governing board | q: nema pravo odlučivanja...upravnog odbora škole
+26.3 | o | SS | takes part in preparing and holding the session (invitations, minutes, conclusions, decisions and other), does the administrative work for the governing board, and updates and keeps its archive and other documents
+26.4 | o | SS | keeps the minutes in the book of minutes during the session | c: PASSIVE, st. (2) names the secretary of the school | r: čl. 26 st. 3
+26.5 | o | president of the governing board or chair of the session, and the keeper of the minutes | sign the minutes
+27.1 | o | SS | keeps the book of minutes in a hardbound notebook of 200 leaves, 22.5 x 30 cm | c: PASSIVE, čl. 26 st. (2) names the secretary of the school | v: leaves_count=200, format_cm=22.5 x 30
+27.2 | o | SS | enters in the book of minutes the date, the names of the members present and absent and of other persons present, the agenda, the report on the carrying out of the conclusions of the previous session, a short account of the session by item and the conclusions on each item, short and precise | c: PASSIVE, čl. 26 st. (2) names the secretary of the school | q: U knjigu zapisnika...precizno formulisani
+27.2 | o | keeper of the minutes and president of the governing board | sign the entry in the book of minutes | q: te ga potpisuju zapisničar i predsjednik upravnog odbora
+28 | d | rules of procedure of the governing board (poslovnik o radu) | regulate other matters of the work of the governing board that this Rulebook does not regulate
+29.1 | d | RB | enters into force on the day of its adoption | c: adopted on 2015-06-03, before its publication in 8/15 (June 2015, the day is not printed) | v: in_force_days_after_adoption=0 | q: Ovaj pravilnik stupa na snagu danom donošenja
+29.1 | o | MIN | publishes the Rulebook in the canton's gazette | c: PASSIVE | q: objavit će se...kantona
+29.2 | d | RB | the entry into force ends the Rulebook on the choice, organisation and work of governing boards of schools | r: Pravilnik o izboru, organizovanju i radu upravnih odbora škola (SBK, 5/05, 9/07, 7/11, 8/11)
+@ canton-srednjobosanski/pravilnik-o-eksperimentalnim-programima-u-osnovnim-skolama
+1 | d | RB | sets the conditions and way of carrying out experimental programmes to introduce new forms and content of work in primary schools
+2 | o* | EP | contains its aim, task and content, the time needed, the place and way of carrying it out, the conditions of premises, staff and other conditions, the way of professional supervision, the time of reporting on results and the financial needs | q: Eksperimentalni program mora sadržavati:
+3 | p | Institute for schools (Zavod za školstvo), international and domestic institutions and individuals | propose experimental programmes for primary schools | q: Eksperimentalne programe...te pojedinci
+3 | c | MIN3 | approves the experimental programmes | q: a odobrava ih...i športa
+4 | c | MIN3 | determines the primary schools in which experimental programmes are carried out | c: with the opinion of the director;on a competition by invitation in the daily press, or at the request of the school
+5 | o | SCH | encloses proofs that it meets the conditions for carrying out the experimental programme | c: application to the competition or request of čl. 4;'treba' | r: čl. 4 | q: Prijavi na natječaj...treba priložiti: … ~dokaze da škola
+5 | o | SCH | encloses the decision of the school board accepting the experimental programme, taken with the consent of the parents and the school | c: application to the competition or request of čl. 4;'treba' | r: čl. 4 | q: Prijavi na natječaj...treba priložiti: … ~odluku školskog odbora
+6 | p | SCH | departs in certain ways from the regular curriculum and organisation of work | c: the school carries out an experimental programme;the experimental programme requires it;the Ministry approves it | r: ZOS čl. 30 st. 2
+7 | o | MIN3 | issues a decision (rješenje) on introducing the experimental programme in a given school
+8 | c | Institute for schools (Zavod za školstvo) or expert authorised by the Ministry | follows and evaluates the results of the experimental programme
+9 | o | SCH | is open to the professional and pedagogical public for the training of teachers and professional associates | c: the school carries out an experimental programme;this does not disturb the carrying out of the programme
+10 | p | SCH | organises an extended or whole-day stay of pupils, under the rulebook on pedagogical criteria for primary schools | c: in line with the possibilities and needs | r: Pravilnik o pedagoškim mjerilima za osnovne škole (SBK, 15/2002)
+11 | p | SCH | receives additional funds for specific teaching materials, aids and equipment | c: ADDF | q: Osnovnoj školi...financijska sredstva: … ~za specifična
+11 | p | SCH | receives additional funds for higher material costs | c: ADDF | q: Osnovnoj školi...financijska sredstva: … ~za povećane
+11 | p | SCH | receives additional funds for incentives to teachers and professional associates | c: ADDF | q: Osnovnoj školi...financijska sredstva: … ~za stimulaciju
+11 | p | SCH | receives additional funds for founding a centre for the training and development of teachers and professional associates | c: ADDF | q: Osnovnoj školi...financijska sredstva: … ~za osnivanje
+12 | d | RB | enters into force on the eighth day after its publication in the canton's gazette | c: adopted on 2003-04-08, the day of publication in 4/03 is not known | v: in_force_days_after_publication=8

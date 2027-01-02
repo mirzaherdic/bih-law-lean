@@ -116,8 +116,8 @@ def read(source: Path) -> dict[str, tuple[list, list]]:
     return acts
 
 
-def main() -> int:
-    for act, written in read(Path(__file__).with_suffix(".txt")).items():
+def main(source: Path = Path(__file__).with_suffix(".txt")) -> int:
+    for act, written in read(source).items():
         for file, rows in zip(("norms", "coverage"), written):
             path = writer.CORPUS / act / f"{file}.jsonl"
             if rows:

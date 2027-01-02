@@ -95,6 +95,11 @@ Those of Zapadnohercegovački kanton and Kanton 10 are in `corpus/conventions/ed
   per kind of member and, where the amount differs, per case with and without integrated programmes. A norm the interpretation binds says so in a condition. Value keys: `extension_months_max`, `waiting_years` (`_min`),
   `deadline_months_before_min` / `_max`, `programmes_min` / `_max` / `_above`, `amount_km_increase_integrated`, `percent_reduction`, `fraction_above`, `count_absent_max`, `in_force_days_after_adoption`. Leads:
   `documentation/leads/mh-3513-sbk-accreditation.md`.
+- Srednjobosanski kanton rulebooks on supervision, governing boards of schools and experimental programmes (MH-3517: 6/15 with 5/22 and 7/26, 8/15, Bosnian; 4/03, Croatian; text in
+  `scripts/corpus/sbk_supervision_boards_norms.txt`) use the addressees of the canton's school laws and the MH-3497 forms, and: `adviser for professional-pedagogical supervision (…)`, `appropriate education of an adviser (…)`;
+  `candidate for appointment (governing board member; …)`, `school (governing board; member; …)`, `(governing board; president; …)`, `commission for the choice and appointment of the governing board (komisija)` with `member` and
+  `president`, `government (Vlada Kantona) or founder (osnivač)` where the body depends on who founded the school. A condition for a member is an `obligation` of the candidate, a ground for not choosing one (čl. 18) a `prohibition` of the
+  appointing body. Value keys: `boards_max`, `cycle_min`, `degree_min`, `sentence_months_min` (the sentence the code allows), `votes_min`, `count_min_civil_servants`, `deadline_months_before`. Leads: `documentation/leads/mh-3517-sbk-supervision-boards.md`.
 - The Srednjobosanski kanton textbook standard, criteria on redundant teachers and preschool standards (MH-3506; text in `scripts/corpus/sbk_school_standards_norms.txt`)
   use the addressees of the canton's school laws and of the MH-865 textbook law, and: `textbook (electronic textbook or electronic part; …)`, `textbook (printed; …)`,
   `expert commission (member; …)`, `educational partners (obrazovni partneri)`, `applicant for textbook assessment (…)`; `teacher (redundant; tehnološki višak)`, `teacher (short of part of
