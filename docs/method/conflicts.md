@@ -349,6 +349,11 @@ State Zakon o zaštiti i dobrobiti životinja (25/09) against the FBiH Zakon o l
 'Oglašavanje … iz stava (2) ovog člana, nije potrebno' (FBiH private practice rulebook čl. 57 st. 3; MH-3121, BIH-3289, rejected): a waiver that names the paragraph it lifts is an exception of that duty alone. It does not allow
 what another act (here the procurement law) forbids. An inference: prove the free permission as a control. It does not reach a provision that itself lets the other act's procedure be left out (BIH-0725).
 
+## The ban on means of catching in the FBiH nature law
+
+Zakon o zaštiti prirode čl. 119 st. 2 against the older hunting and fishing laws (MH-2007). 'Svih sredstava …, a posebno' can mean every means, the listed ones, or only those with the effect named: prove each. Without words that decide, an approval the older law
+grants ('može odobriti', 'može se obavljati'; BIH-2836, 2837, 2842, proved once) stays a `candidate`. 'Odredbe stava 3. … ne odnose se na' only lifts the act's own ban (BIH-2838, rejected).
+
 ## When a permit ends, and one rule displaced by several
 
 Decided in MH-1975 on the FBiH Zakon o vodama. All are inferences: say so, and prove the other reading as a control.

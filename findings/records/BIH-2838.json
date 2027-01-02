@@ -3,7 +3,7 @@
   "title": "Semi-automatic weapon for reared feathered game: exempt from the ban (Zakon o lovstvu čl. 54 st. 5) vs banned with a magazine of more than two rounds (Zakon o zaštiti prirode čl. 119 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Addressee: the hunter. Witness: at a ground meant for rearing, a hunter shoots reared pheasants with a semi-automatic shotgun holding four rounds. čl. 54 st. 5 lifts the ban of st. 3 for reared feathered game, and čl. 57 st. 1 al. 5 bans only semi-automatic weapons with more than five rounds; čl. 119 st. 2 bans every magazine that can hold more than two. Both are federal laws of one legislature. The Zakon o lovstvu (4/06) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. čl. 70 st. 1 of the nature law counts reared specimens among wild species. Doubts: st. 5 lifts a ban and does not say in words that the weapon is allowed; whether reared pheasants are a 'divlja vrsta' under čl. 119 rests on čl. 70.",
   "found_in": "MH-1653",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "No collision, proved in Lean (MH-2007): BihLaw.Findings.Bih2838.not_genuine. Čl. 54 st. 5 of the hunting law only takes the hunt for reared feathered game out of the ban of its own st. 3 ('ne odnose se'); it names no weapon as allowed and grants nothing, unlike čl. 59 and čl. 29 st. 2 ('može odobriti'). What the nature law forbids stays forbidden, and a hunter with a two-round shotgun that is not semi-automatic keeps both laws. That čl. 57 st. 1 al. 5 bans semi-automatic weapons only from six rounds on does not allow three to five: two bans with different limits can both be kept (not_genuine_five). Inference from the words, no clause. The reading not taken: if st. 5 granted a right to use such weapons, it would be the special and earlier rule and the conflict genuine (genuine_if_free_permission). That reared birds count as a wild species (nature law čl. 70 st. 1) does not change the result.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2838",
+    "theorem": "BihLaw.Findings.Bih2838.not_genuine"
+  }
 }

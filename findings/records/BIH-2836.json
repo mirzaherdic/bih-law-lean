@@ -25,7 +25,19 @@
       "quote": "Zabranjena je upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja te upotreba svih sredstava koja mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta, a posebno: … zamke; … otrovi i otrovni ili omamljujući mamci;"
     }
   ],
-  "explanation": "Addressee: the user of a hunting ground. Witness: the minister approves the catching of live hares with traps to stock another hunting ground, and the user sets the traps. The hunting law allows it for science, breeding, moving game, zoos and export; the nature law bans 'upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja', traps first, and gives no exception (the exceptions of čl. 84 and 112 are from čl. 80 to 83 and from čl. 111). Both are federal laws of one legislature. The Zakon o lovstvu (4/06) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails: čl. 119 st. 1 says game is used and protected under this law and special regulations alike. Doubts: st. 2 may be read as banning only means that can cause local disappearance or serious disturbance; 'posebnih propisa' in st. 1 may be read as letting the hunting law decide.",
+  "explanation": "Addressee: the user of a hunting ground. Witness: with the federal minister's approval the user catches wild boar with stupefying bait to move them to another hunting ground. The hunting law lets the minister approve this for science, breeding, moving game, zoos and export; the nature law bans the means, 'omamljujući mamci' among them, and has no exception (those of čl. 84 and 112 are from čl. 80 to 83 and from čl. 111). Both are laws of one Parliament. The hunting law (4/06) is earlier and narrower, the nature law (66/13) later and wider, so lex specialis and lex posterior point opposite ways. Formalized and proved once in MH-2007 (BihLaw.Findings.Bih2836.conflict, GenuineConflict), on the words of the ban. What čl. 119 st. 2 bans is read alike in BIH-2836, 2837 and 2842. By the words of its first limb it bans every means of catching and killing wild animals; that would include the ordinary hunting rifle, though the same act lets wild animals be hunted (čl. 75 st. 1, čl. 93), so the words can hardly be meant so widely. Doubts, each proved as a control: (1) if the ban reaches the listed means and others with the effect, čl. 59 compared whole also covers means not on the list (nets for mammals, darts), so the conditions cross and the later nature law prevails (settled_by_list_whole, for a net without the effect); čl. 59 on stupefying baits compared alone stays the special and earlier rule and the conflict is genuine (genuine_by_list_baits_alone); (2) if only means that can cause local disappearance or serious disturbance are banned and the list gives examples, the conditions cross and the later nature law prevails, and a use without that effect is not banned at all (settled_if_effect, with the hypothesis that some approved use has no such effect); (3) if 'posebnih propisa' in čl. 119 st. 1 leaves the approved use to the special law, nothing collides (no_collision_if_referred); the paragraph says 'ovog Zakona i posebnih propisa', both side by side, and speaks only of protected species. No words decide between these readings. The hunting law names snares ('zamke') and traps ('klopke') apart, so whether the nature law's 'zamke' covers 'klopke' is open too; the witness does not use them.",
   "found_in": "MH-1653",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2836",
+    "theorem": "BihLaw.Findings.Bih2836.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta",
+      "article": "Zakon o zaštiti prirode čl. 119 st. 2",
+      "decided_by": "the nature protection inspector or the misdemeanour court",
+      "why": "the law gives no measure; it depends on the means, the place and the species. Only the controls on the narrower reading use it, the theorem conflict does not."
+    }
+  ]
 }

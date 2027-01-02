@@ -25,7 +25,19 @@
       "quote": "Zabranjena je upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja te upotreba svih sredstava koja mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta, a posebno: … električne ubojite ili omamljujuće naprave;"
     }
   ],
-  "explanation": "Addressee: the user of a fishing area or a research institute. Witness: with the ministry's permit, trained staff count the fish of a river section by electric fishing. The fishing law allows it to catch fish for stocking, to remove less valuable species and to survey the stock; the nature law bans the use of electric stunning devices for catching wild animals and gives no exception. Both are federal laws of one legislature. The Zakon o slatkovodnom ribarstvu (64/04) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. čl. 119 st. 1 of the nature law names fishing species among those it covers, so fish are not outside it. Doubts: st. 2 may be read as banning only means that can cause local disappearance or serious disturbance; 'posebnih propisa' in st. 1 may be read as letting the fishing law decide.",
+  "explanation": "Addressee: the user of a fishing area or a research institute. Witness: with the Federal ministry's permit, trained staff stun the fish of a river section with electricity to count them. The fishing law allows this to catch fish for restocking, to remove less valuable species and to survey the stock; the nature law bans electric killing or stunning devices for catching wild animals and has no exception. Fish are wild animals there: čl. 8 counts fishing as 'hvatanje', čl. 119 st. 1 names fishing species. Both are laws of one Parliament. The fishing law (64/04; 10/25 left čl. 32 alone) is earlier and narrower, the nature law (66/13) later and wider, so lex specialis and lex posterior point opposite ways. Formalized and proved once in MH-2007 (BihLaw.Findings.Bih2842.conflict, GenuineConflict). The permit, written in the third item of čl. 32 st. 1, is read as a condition of all three cases (čl. 33). What čl. 119 st. 2 bans is read alike in BIH-2836, 2837 and 2842. By the words of its first limb it bans every means of catching and killing wild animals; that would include the ordinary hunting rifle, though the same act lets wild animals be hunted (čl. 75 st. 1, čl. 93), so the words can hardly be meant so widely. Electric devices are on the list by name, so the result is the same if the ban reaches only the listed means (genuine_by_list). Doubts: (1) if only means that can cause local disappearance or serious disturbance are banned and the list gives examples, the conditions cross and the later nature law prevails, and a use without that effect is not banned at all (settled_if_effect, with the hypothesis that some approved use has no such effect); this weighs more here, since a survey is meant to leave the stock alive; (2) if 'posebnih propisa' in čl. 119 st. 1 leaves the approved use to the special law, nothing collides (no_collision_if_referred); the paragraph says 'ovog Zakona i posebnih propisa', both side by side, and speaks only of protected species. No words decide between these readings.",
   "found_in": "MH-1653",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2842",
+    "theorem": "BihLaw.Findings.Bih2842.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta",
+      "article": "Zakon o zaštiti prirode čl. 119 st. 2",
+      "decided_by": "the nature protection inspector or the misdemeanour court",
+      "why": "the law gives no measure; it depends on the means, the place and the species. Only the controls on the narrower reading use it, the theorem conflict does not."
+    }
+  ]
 }

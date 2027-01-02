@@ -154099,13 +154099,25 @@
         "quote": "Zabranjena je upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja te upotreba svih sredstava koja mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta, a posebno: … zamke; … otrovi i otrovni ili omamljujući mamci;"
       }
     ],
-    "explanation": "Addressee: the user of a hunting ground. Witness: the minister approves the catching of live hares with traps to stock another hunting ground, and the user sets the traps. The hunting law allows it for science, breeding, moving game, zoos and export; the nature law bans 'upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja', traps first, and gives no exception (the exceptions of čl. 84 and 112 are from čl. 80 to 83 and from čl. 111). Both are federal laws of one legislature. The Zakon o lovstvu (4/06) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails: čl. 119 st. 1 says game is used and protected under this law and special regulations alike. Doubts: st. 2 may be read as banning only means that can cause local disappearance or serious disturbance; 'posebnih propisa' in st. 1 may be read as letting the hunting law decide.",
+    "explanation": "Addressee: the user of a hunting ground. Witness: with the federal minister's approval the user catches wild boar with stupefying bait to move them to another hunting ground. The hunting law lets the minister approve this for science, breeding, moving game, zoos and export; the nature law bans the means, 'omamljujući mamci' among them, and has no exception (those of čl. 84 and 112 are from čl. 80 to 83 and from čl. 111). Both are laws of one Parliament. The hunting law (4/06) is earlier and narrower, the nature law (66/13) later and wider, so lex specialis and lex posterior point opposite ways. Formalized and proved once in MH-2007 (BihLaw.Findings.Bih2836.conflict, GenuineConflict), on the words of the ban. What čl. 119 st. 2 bans is read alike in BIH-2836, 2837 and 2842. By the words of its first limb it bans every means of catching and killing wild animals; that would include the ordinary hunting rifle, though the same act lets wild animals be hunted (čl. 75 st. 1, čl. 93), so the words can hardly be meant so widely. Doubts, each proved as a control: (1) if the ban reaches the listed means and others with the effect, čl. 59 compared whole also covers means not on the list (nets for mammals, darts), so the conditions cross and the later nature law prevails (settled_by_list_whole, for a net without the effect); čl. 59 on stupefying baits compared alone stays the special and earlier rule and the conflict is genuine (genuine_by_list_baits_alone); (2) if only means that can cause local disappearance or serious disturbance are banned and the list gives examples, the conditions cross and the later nature law prevails, and a use without that effect is not banned at all (settled_if_effect, with the hypothesis that some approved use has no such effect); (3) if 'posebnih propisa' in čl. 119 st. 1 leaves the approved use to the special law, nothing collides (no_collision_if_referred); the paragraph says 'ovog Zakona i posebnih propisa', both side by side, and speaks only of protected species. No words decide between these readings. The hunting law names snares ('zamke') and traps ('klopke') apart, so whether the nature law's 'zamke' covers 'klopke' is open too; the witness does not use them.",
     "found_in": "MH-1653",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2836",
+      "theorem": "BihLaw.Findings.Bih2836.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta",
+        "article": "Zakon o zaštiti prirode čl. 119 st. 2",
+        "decided_by": "the nature protection inspector or the misdemeanour court",
+        "why": "the law gives no measure; it depends on the means, the place and the species. Only the controls on the narrower reading use it, the theorem conflict does not."
+      }
+    ]
   },
   {
     "id": "BIH-2837",
-    "title": "Poisoning game with the federal minister's approval where it threatens protected game or domestic animals (Zakon o lovstvu čl. 29 st. 2) vs a ban on poisons for killing wild animals (Zakon o zaštiti prirode čl. 119 st. 2)",
+    "title": "Poisoning game with the federal minister's approval where it threatens the survival of protected game (Zakon o lovstvu čl. 29 st. 2) vs a ban on poisons for killing wild animals (Zakon o zaštiti prirode čl. 119 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
     "status": "candidate",
@@ -154130,16 +154142,28 @@
         "quote": "Zabranjena je upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja te upotreba svih sredstava koja mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta, a posebno: … otrovi i otrovni ili omamljujući mamci;"
       }
     ],
-    "explanation": "Addressee: the person named in the approval. Witness: the minister approves poisoning of jackals that threaten the survival of protected game, and the person responsible lays the poison. The nature law bans the use of poisons for killing wild animals without an exception for approval. Both are federal laws of one legislature. The Zakon o lovstvu (4/06) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. The witness is a danger to protected game because čl. 7 of the nature law lifts that law while an immediate danger to human life or health or to property is averted; it does not name the survival of game. Doubt: 'posebnih propisa' in čl. 119 st. 1 may be read as letting the hunting law decide.",
+    "explanation": "Addressee: the person named in the approval. Witness: jackals threaten the survival of the protected roe deer of a hunting ground, the minister approves poisoning them, and the person named lays the poison. The nature law bans poisons for killing wild animals, with no exception for an approval. Both are laws of one Parliament. The hunting law (4/06) is earlier and narrower, the nature law (66/13) later and wider, so lex specialis and lex posterior point opposite ways. Formalized and proved once in MH-2007 (BihLaw.Findings.Bih2837.conflict, GenuineConflict). What čl. 119 st. 2 bans is read alike in BIH-2836, 2837 and 2842. By the words of its first limb it bans every means of catching and killing wild animals; that would include the ordinary hunting rifle, though the same act lets wild animals be hunted (čl. 75 st. 1, čl. 93), so the words can hardly be meant so widely. Poison is on the list by name, so the result is the same if the ban reaches only the listed means (genuine_by_list). Only the danger to protected game is left: čl. 7 lifts the nature law while an immediate danger to human life or health or to property, domestic animals included, is averted (no_collision_if_averting). Doubts: (1) if only means that can cause local disappearance or serious disturbance are banned and the list gives examples, the conditions cross and the later nature law prevails, and a use without that effect is not banned at all (settled_if_effect, with the hypothesis that some approved use has no such effect); (2) if 'posebnih propisa' in čl. 119 st. 1 leaves the approved use to the special law, nothing collides (no_collision_if_referred); the paragraph says 'ovog Zakona i posebnih propisa', both side by side, and speaks only of protected species; (3) game is state property (hunting law čl. 3 st. 1), so a danger to its survival might count as a danger to property under čl. 7; not taken, because čl. 7 is about emergencies. No words decide between these readings.",
     "found_in": "MH-1653",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2837",
+      "theorem": "BihLaw.Findings.Bih2837.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta",
+        "article": "Zakon o zaštiti prirode čl. 119 st. 2",
+        "decided_by": "the nature protection inspector or the misdemeanour court",
+        "why": "the law gives no measure; it depends on the means, the place and the species. Only the controls on the narrower reading use it, the theorem conflict does not."
+      }
+    ]
   },
   {
     "id": "BIH-2838",
     "title": "Semi-automatic weapon for reared feathered game: exempt from the ban (Zakon o lovstvu čl. 54 st. 5) vs banned with a magazine of more than two rounds (Zakon o zaštiti prirode čl. 119 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -154172,7 +154196,12 @@
     ],
     "explanation": "Addressee: the hunter. Witness: at a ground meant for rearing, a hunter shoots reared pheasants with a semi-automatic shotgun holding four rounds. čl. 54 st. 5 lifts the ban of st. 3 for reared feathered game, and čl. 57 st. 1 al. 5 bans only semi-automatic weapons with more than five rounds; čl. 119 st. 2 bans every magazine that can hold more than two. Both are federal laws of one legislature. The Zakon o lovstvu (4/06) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. čl. 70 st. 1 of the nature law counts reared specimens among wild species. Doubts: st. 5 lifts a ban and does not say in words that the weapon is allowed; whether reared pheasants are a 'divlja vrsta' under čl. 119 rests on čl. 70.",
     "found_in": "MH-1653",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No collision, proved in Lean (MH-2007): BihLaw.Findings.Bih2838.not_genuine. Čl. 54 st. 5 of the hunting law only takes the hunt for reared feathered game out of the ban of its own st. 3 ('ne odnose se'); it names no weapon as allowed and grants nothing, unlike čl. 59 and čl. 29 st. 2 ('može odobriti'). What the nature law forbids stays forbidden, and a hunter with a two-round shotgun that is not semi-automatic keeps both laws. That čl. 57 st. 1 al. 5 bans semi-automatic weapons only from six rounds on does not allow three to five: two bans with different limits can both be kept (not_genuine_five). Inference from the words, no clause. The reading not taken: if st. 5 granted a right to use such weapons, it would be the special and earlier rule and the conflict genuine (genuine_if_free_permission). That reared birds count as a wild species (nature law čl. 70 st. 1) does not change the result.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2838",
+      "theorem": "BihLaw.Findings.Bih2838.not_genuine"
+    }
   },
   {
     "id": "BIH-2839",
@@ -154371,9 +154400,21 @@
         "quote": "Zabranjena je upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja te upotreba svih sredstava koja mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta, a posebno: … električne ubojite ili omamljujuće naprave;"
       }
     ],
-    "explanation": "Addressee: the user of a fishing area or a research institute. Witness: with the ministry's permit, trained staff count the fish of a river section by electric fishing. The fishing law allows it to catch fish for stocking, to remove less valuable species and to survey the stock; the nature law bans the use of electric stunning devices for catching wild animals and gives no exception. Both are federal laws of one legislature. The Zakon o slatkovodnom ribarstvu (64/04) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. čl. 119 st. 1 of the nature law names fishing species among those it covers, so fish are not outside it. Doubts: st. 2 may be read as banning only means that can cause local disappearance or serious disturbance; 'posebnih propisa' in st. 1 may be read as letting the fishing law decide.",
+    "explanation": "Addressee: the user of a fishing area or a research institute. Witness: with the Federal ministry's permit, trained staff stun the fish of a river section with electricity to count them. The fishing law allows this to catch fish for restocking, to remove less valuable species and to survey the stock; the nature law bans electric killing or stunning devices for catching wild animals and has no exception. Fish are wild animals there: čl. 8 counts fishing as 'hvatanje', čl. 119 st. 1 names fishing species. Both are laws of one Parliament. The fishing law (64/04; 10/25 left čl. 32 alone) is earlier and narrower, the nature law (66/13) later and wider, so lex specialis and lex posterior point opposite ways. Formalized and proved once in MH-2007 (BihLaw.Findings.Bih2842.conflict, GenuineConflict). The permit, written in the third item of čl. 32 st. 1, is read as a condition of all three cases (čl. 33). What čl. 119 st. 2 bans is read alike in BIH-2836, 2837 and 2842. By the words of its first limb it bans every means of catching and killing wild animals; that would include the ordinary hunting rifle, though the same act lets wild animals be hunted (čl. 75 st. 1, čl. 93), so the words can hardly be meant so widely. Electric devices are on the list by name, so the result is the same if the ban reaches only the listed means (genuine_by_list). Doubts: (1) if only means that can cause local disappearance or serious disturbance are banned and the list gives examples, the conditions cross and the later nature law prevails, and a use without that effect is not banned at all (settled_if_effect, with the hypothesis that some approved use has no such effect); this weighs more here, since a survey is meant to leave the stock alive; (2) if 'posebnih propisa' in čl. 119 st. 1 leaves the approved use to the special law, nothing collides (no_collision_if_referred); the paragraph says 'ovog Zakona i posebnih propisa', both side by side, and speaks only of protected species. No words decide between these readings.",
     "found_in": "MH-1653",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2842",
+      "theorem": "BihLaw.Findings.Bih2842.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta",
+        "article": "Zakon o zaštiti prirode čl. 119 st. 2",
+        "decided_by": "the nature protection inspector or the misdemeanour court",
+        "why": "the law gives no measure; it depends on the means, the place and the species. Only the controls on the narrower reading use it, the theorem conflict does not."
+      }
+    ]
   },
   {
     "id": "BIH-2843",
