@@ -224,3 +224,5 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
 - **The FBiH nature law's fines (čl. 232, amounts of 10/25) against the older hunting and fishing laws** (MH-2008, BIH-2839 to 2841, 2843, rejected): one rule, but the conditions cross, so the later nature law prevails. Čl. 232 fines less than čl. 119 bans ('**zaštićenih**
   životinja', means that 'mogu prouzročiti …', an `OpenTerm`), while the older laws fine for all game and all fish; 'nova vrsta' may be a native one; 'suprotno odredbama člana 26' also covers a breach of the plans. An inference: prove the class divided (or the
   list of čl. 119 alone) as a control, where the older law is special and the conflict genuine.
+- **One point of a ban that joins two descriptions with 'odnosno', and a penal item for each** (air law čl. 49 tač. c, 74, 76; MH-1974, BIH-2736, proved once): read as one ban, the items cross. Prove two bans, and each item divided alone (the pair is then settled, in either
+  direction), as controls. No words decide; the finding stays a `candidate`, also after a cross-check.

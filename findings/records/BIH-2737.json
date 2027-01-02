@@ -3,7 +3,7 @@
   "title": "Permit for measuring emissions held by a laboratory that no longer meets the conditions: it is withdrawn (FBiH Zakon o zaštiti zraka čl. 55 st. 3) vs the ministry may withdraw it (čl. 57 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the Federal Ministry of the environment. Witness: on an inspector's initiative the ministry establishes that a laboratory has lost its accredited equipment and measures against the rules; it leaves the permit in force with a warning. Čl. 57 st. 1 ('može') allows that; čl. 55 st. 3 ('oduzet će se') does not. Doubts: (1) 'može' in čl. 57 may only give the power and the procedure, the duty coming from čl. 55 (main objection); (2) čl. 57 speaks of a founded suspicion, čl. 55 of an established fact; once the ministry has established that the suspicion is founded, the two are hard to keep apart; (3) čl. 55 joins two conditions with 'i', so the duty may arise only where both are met, as in the witness. The corpus text is the bill as passed on to the Parliament, not the gazette page.",
   "found_in": "MH-1640",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2737",
+    "theorem": "BihLaw.Findings.Bih2737.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1974): BihLaw.Findings.Bih2737.not_genuine, and not_genuine_either if one of the two conditions of čl. 55 st. 3 were enough. 'Može oduzeti' in čl. 57 st. 1 gives the Federal Ministry the power to withdraw the permit and says on whose initiative and after what finding; it gives no leave to keep in force a permit that čl. 55 st. 3 orders withdrawn. A withdrawal honours both. Decided as BIH-3421 ('može odbiti' beside 'odbit će') and BIH-0359. This is an inference from the act's words, not a clause. Čl. 57 keeps a use of its own: it also covers the operators' permits of čl. 56, for which no article orders the withdrawal. The reading not taken, a choice to withdraw or not, is proved as a control: the conflict would be genuine if the inspector's initiative is a condition of čl. 57 (conflict_if_choice), and settled for čl. 55 st. 3 as the narrower rule if it is only a step of the procedure (settled_if_initiative_is_procedure). Text of the air law: the Parliament's PDF of the adopted law; a second public copy published as 72/24 has the same words, no gazette page was found (MH-2674)."
 }

@@ -71,6 +71,9 @@ in MH-1626 for dismissal during pregnancy and maternity leave (BIH-0054, 0066, 1
 - **It does not settle** where one of the four is missing. That a norm protects someone is no priority rule by itself: without point 4 the finding
   stays a `candidate` with the doubt in `explanation`. A permission that names the protected person or the ban is read as an exception to the ban. Two acts, ranks
   or legal orders follow the ordinary rules. A ban on acting only for a certain reason has its own rule (`formalizing.md`, "Priority data").
+- **Applied to noise** (FBiH Zakon o zaštiti od buke čl. 17 st. 2; MH-1974): events 'i kada postoji mogućnost prekoračenja dozvoljenog nivoa buke' name what čl. 19 bans, so nothing collides (BIH-2738, rejected). They do not name the night's rest of
+  čl. 20 st. 1: prove as controls the decision bound by it and the night events alone; the finding stays a `candidate`, also after a cross-check (BIH-2739, proved once).
+- **'Može oduzeti' beside 'oduzet će se'** in one act (air law čl. 55, 57; MH-1974, BIH-2737, rejected; BIH-3421): the power gives no leave to refrain. An inference: prove the choice as a control.
 - **Treaties**: FBiH and Kanton 10 čl. 1 give way to a treaty that provides otherwise. None does (MH-1970, `documentation/leads/mh-1970-maternity-treaties.md`): the
   revised European Social Charter čl. 8 st. 2 forbids the dismissal too, and its Dodatak lets a state lay down an exception for misconduct but makes none; ILO
   Convention 183 čl. 8 and CEDAW čl. 11 st. 2 a are minimum standards, and more favourable national law is kept (Charter čl. H, CEDAW čl. 23). Going below the

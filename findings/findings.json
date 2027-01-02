@@ -149050,16 +149050,20 @@
         "quote": "c) stavljanje u promet na malo supstanci koje oštećuju ozonski omotač i zamjenskih supstanci, odnosno zabrana prodaje kupcima koji nemaju pribavljenu dozvolu iz člana 47. ovog Zakona,"
       }
     ],
-    "explanation": "Who: the court that fines the responsible person of a shop. Witness: a shop sells a cylinder of refrigerant over the counter to a customer without the permit of čl. 47. The sale is one breach of one ban (čl. 49 tač. c) and matches both items. For the responsible person the least fine is 2,000 KM under čl. 74 st. 4 and the greatest 1,000 KM under čl. 76 st. 2: no fine keeps both. For the company the bands meet only from 4,000 to 10,000 KM. The conditions cross: čl. 74 tač. c is any sale (also wholesale) to a buyer without a permit, čl. 76 tač. f any retail trade. Same act and day. Doubts: (1) čl. 49 tač. c may contain two bans, retail trade as such and sale to a person without a permit, and the shop then breaks both, two offences by one act (main objection); 'odnosno' reads more naturally as an explanation of one ban; (2) čl. 76 tač. f could be kept for retail sale to buyers who do have a permit, but čl. 49 would then forbid all retail trade. The corpus text is the bill as passed on to the Parliament, not the gazette page.",
+    "explanation": "Formalized and proved in MH-1974 (BihLaw.Findings.Bih2736.conflict : GenuineConflict). Who: the court that fines the responsible person of a shop. Witness: a shop sells a cylinder of refrigerant over the counter to a customer without the permit of čl. 47, and there are no mitigating circumstances. The sale breaches čl. 49 tač. c and matches both items. For the responsible person the least fine is 2,000 KM under čl. 74 st. 4 and the greatest 1,000 KM under čl. 76 st. 2: no fine keeps both. For the company a fine from 4,000 to 10,000 KM keeps both (company_ranges_meet), and a craftsman is under neither item (čl. 78). Priority: one act, no clause. Each item compared whole, the conditions cross: čl. 74 tač. c is any sale, also wholesale, to a buyer without a permit; čl. 76 tač. f any retail trade, also with a buyer who has one. Left open by the text, so the finding stays a candidate, also after a cross-check. All turn on 'odnosno' in čl. 49 tač. c: (1) the point may hold two bans, retail trade as such and sale without the permit; then there are two misdemeanours, each with its own fine (FBiH Zakon o prekršajima čl. 24), and nothing collides (no_collision_if_two; main objection). The conflict rests on reading it as one ban described twice. (2) The retail sales of čl. 74 tač. c taken alone are narrower than čl. 76 tač. f, and 2,000 to 10,000 KM prevails (settled_if_retail_limb_alone). (3) If the missing permit is part of the banned retail trade, čl. 76 tač. f is the narrower item and 500 to 1,000 KM prevails (settled_if_item_f_without_permit). (4) Čl. 76 tač. f kept for buyers who have the permit leaves nothing to collide (no_collision_if_retail_to_permit_holders). What would decide it: a judgment applying either item, or the explanatory note of the law. Text of the air law: the Parliament's PDF of the adopted law; a second public copy published as 72/24 has the same words, no gazette page was found (MH-2674).",
     "found_in": "MH-1640",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2736",
+      "theorem": "BihLaw.Findings.Bih2736.conflict"
+    }
   },
   {
     "id": "BIH-2737",
     "title": "Permit for measuring emissions held by a laboratory that no longer meets the conditions: it is withdrawn (FBiH Zakon o zaštiti zraka čl. 55 st. 3) vs the ministry may withdraw it (čl. 57 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -149083,14 +149087,19 @@
     ],
     "explanation": "Who: the Federal Ministry of the environment. Witness: on an inspector's initiative the ministry establishes that a laboratory has lost its accredited equipment and measures against the rules; it leaves the permit in force with a warning. Čl. 57 st. 1 ('može') allows that; čl. 55 st. 3 ('oduzet će se') does not. Doubts: (1) 'može' in čl. 57 may only give the power and the procedure, the duty coming from čl. 55 (main objection); (2) čl. 57 speaks of a founded suspicion, čl. 55 of an established fact; once the ministry has established that the suspicion is founded, the two are hard to keep apart; (3) čl. 55 joins two conditions with 'i', so the duty may arise only where both are met, as in the witness. The corpus text is the bill as passed on to the Parliament, not the gazette page.",
     "found_in": "MH-1640",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2737",
+      "theorem": "BihLaw.Findings.Bih2737.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-1974): BihLaw.Findings.Bih2737.not_genuine, and not_genuine_either if one of the two conditions of čl. 55 st. 3 were enough. 'Može oduzeti' in čl. 57 st. 1 gives the Federal Ministry the power to withdraw the permit and says on whose initiative and after what finding; it gives no leave to keep in force a permit that čl. 55 st. 3 orders withdrawn. A withdrawal honours both. Decided as BIH-3421 ('može odbiti' beside 'odbit će') and BIH-0359. This is an inference from the act's words, not a clause. Čl. 57 keeps a use of its own: it also covers the operators' permits of čl. 56, for which no article orders the withdrawal. The reading not taken, a choice to withdraw or not, is proved as a control: the conflict would be genuine if the inspector's initiative is a condition of čl. 57 (conflict_if_choice), and settled for čl. 55 st. 3 as the narrower rule if it is only a step of the procedure (settled_if_initiative_is_procedure). Text of the air law: the Parliament's PDF of the adopted law; a second public copy published as 72/24 has the same words, no gazette page was found (MH-2674)."
   },
   {
     "id": "BIH-2738",
     "title": "Outdoor event louder than the permitted level at a place and time fixed by the authority: provided for (FBiH Zakon o zaštiti od buke čl. 17 st. 2) vs exceeding the level only after disasters and on building sites (čl. 19)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -149114,7 +149123,12 @@
     ],
     "explanation": "Who: the organiser of an outdoor event. Witness: a town fixes a square and the hours 19 to 22 for a concert whose loudspeakers exceed the level of table 2 for the zone; the organiser keeps to the decision. Čl. 17 st. 2 has the authority provide for such events also where the level may be exceeded, which makes sense only if the event may then be held. Čl. 19 lets a source exceed the level 'samo' in two cases, and its cross-reference names čl. 12 st. 2 and not čl. 17 st. 2. The organiser can be fined under čl. 30 for čl. 17. Doubts: (1) čl. 17 st. 2 as the special rule for events may prevail over čl. 19 (main objection); against it, čl. 19 is itself written as the closed list of exceptions; (2) čl. 17 st. 2 may only steer place and time so that the level is kept, the permission being inferred and not stated.",
     "found_in": "MH-1640",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2738",
+      "theorem": "BihLaw.Findings.Bih2738.not_genuine"
+    },
+    "rejected_reason": "No genuine conflict, proved in Lean (MH-1974): BihLaw.Findings.Bih2738.not_genuine, with čl. 17 st. 2 as an exception of čl. 19. Čl. 17 st. 2 has the authority fix the place and time of outdoor events 'i kada postoji mogućnost prekoračenja dozvoljenog nivoa buke'. If that lets an event be held above the level, it names the very thing čl. 19 bans, and a permission that names the ban is its exception (docs/method/conflicts.md, 'A ban on using a power the same act gives'); were čl. 19 to hold there too, these words would allow nothing (excess_words_empty_otherwise), while čl. 19 keeps every other source of noise (ban_keeps_cases). If čl. 17 st. 2 only steers the place and time so that the level is kept, it allows nothing above it and nothing collides either (no_collision_if_only_steers). Both are inferences, not a clause: čl. 19 says 'samo' and names čl. 12 st. 2, not čl. 17 st. 2. The reading not taken is proved as a control: with the articles side by side and čl. 17 st. 2 compared whole, also with events that keep the level, the conflict would be genuine (conflict_if_side_by_side); compared on the events above the level alone, čl. 17 st. 2 is the narrower rule and prevails (settled_if_excess_alone). The rejection does not reach the night's rest (čl. 20 st. 1): BIH-2739."
   },
   {
     "id": "BIH-2739",
@@ -149152,9 +149166,13 @@
         "quote": "Zabrana iz stava 1. ovog člana ne odnosi se na obavljanje radova na uklanjanju posljedica elementarnih nepogoda i stanja koja bi mogla izazvati veće materijalne štete ili ugroziti zdravlje ljudi i njihovu okolinu."
       }
     ],
-    "explanation": "Who: the organiser of an outdoor event and the authority. Witness: a municipality fixes 20 to 01 h for a summer festival in the town centre; the music exceeds the night level and keeps the neighbours awake. Čl. 17 st. 2 leaves the time to the authority's decision and sets no end hour; čl. 20 st. 1 forbids exactly this, music included, and its two exceptions (st. 2 disasters, st. 3 continuous processes) do not name such events. Doubts: (1) the authority's power under čl. 17 st. 2 may be bound by čl. 20, so that it may fix only hours before 22; the act does not say so, and then nothing collides (main objection); (2) čl. 17 st. 2 as the special rule for events may prevail. The cantonal public order laws punish public music without or against an approval at any hour (e.g. HNK čl. 5 st. 4 tač. h, TK čl. 3 tač. 21) and set no other night hours for noise, except Kanton 10 čl. 8 st. 4 and čl. 9, which also use 22 to 06.",
+    "explanation": "Formalized and proved in MH-1974 (BihLaw.Findings.Bih2739.conflict : GenuineConflict). Who: the organiser of an outdoor event and the authority. Witness: a municipality fixes 20 to 01 h for a summer festival in the town centre; at midnight its amplified music exceeds the night level and keeps the neighbours awake. Čl. 17 st. 2 leaves the time to the authority's decision, also where the level may be exceeded, and sets no last hour; čl. 20 st. 1 forbids activities whose excessive noise, music included, disturbs the night's rest from 22 to 06 h, and its two exceptions (st. 2 disasters, st. 3 continuous processes) do not name such events. Čl. 30 fines breaches of both articles. Priority: one act, no clause; čl. 17 st. 2 also covers events by day, čl. 20 st. 1 also works and other music, so the conditions cross. That an event within the decision may be held is inferred from čl. 17 st. 2, not stated. Left open by the text, so the finding stays a candidate, also after a cross-check: (1) the authority's power may be bound by čl. 20, so that its decision lets nobody disturb the night's rest; then nothing collides (no_collision_if_decision_bound; main objection). The act does not say so. (2) The night events of čl. 17 st. 2 taken alone are narrower than čl. 20 st. 1, and the event may go on (settled_if_night_events_alone). Unlike towards čl. 19 (BIH-2738, rejected), čl. 17 st. 2 does not name what čl. 20 bans: it speaks of the level of noise, not of the night or its rest. (3) An event may be no 'djelatnost': čl. 28 writes 'djelatnosti i ostalih aktivnosti' and čl. 17 st. 2 'aktivnosti'; then čl. 20 st. 1 does not reach it (no_collision_if_event_is_no_activity). Against that, čl. 20 st. 1 includes the reproduction of music. The cantonal public order laws punish public music without or against an approval at any hour (e.g. HNK čl. 5 st. 4 tač. h, TK čl. 3 tač. 21) and set no other night hours for noise, except Kanton 10 čl. 8 st. 4 and čl. 9, which also use 22 to 06.",
     "found_in": "MH-1640",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2739",
+      "theorem": "BihLaw.Findings.Bih2739.conflict"
+    }
   },
   {
     "id": "BIH-2740",

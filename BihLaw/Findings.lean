@@ -3463,6 +3463,10 @@ import BihLaw.Findings.Bih2733
 import BihLaw.Findings.Bih2734
 import BihLaw.Findings.Bih2735
 import BihLaw.Findings.Bih2735CrossCheck
+import BihLaw.Findings.Bih2736
+import BihLaw.Findings.Bih2737
+import BihLaw.Findings.Bih2738
+import BihLaw.Findings.Bih2739
 import BihLaw.Findings.Bih2740
 import BihLaw.Findings.Bih2741
 import BihLaw.Findings.Bih2742
