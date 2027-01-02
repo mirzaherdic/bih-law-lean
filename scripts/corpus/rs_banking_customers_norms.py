@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Writes norms.jsonl and coverage.jsonl of eight acts of the RS Banking Agency on bank customers and the ombudsman (rs_banking_customers.py; MH-3423).
+"""Writes norms.jsonl and coverage.jsonl of eight acts of the RS Banking Agency on bank customers and the ombudsman (rs_banking_customers.py; MH-3423)
+and of six on reports, interbank fees, the register, the statement of assets and the Investment-Development Bank (MH-3424).
 
   python3 scripts/corpus/rs_banking_customers_norms.py
 
-The norms are written by hand, after reading each article, in rs_banking_customers_norms.txt: '@ <slug> <issue>' starts an act, then one line
+The norms are written by hand, after reading each article, in rs_banking_customers_norms.txt and rs_banking_reports_norms.txt: '@ <slug> <issue>' starts an act, then one line
 per norm: cite | modality | addressee | action | conditions | values | quote | refs, as in recognition_treaties_norms.py ('4/2' is čl. 4 st. 2,
 '5//1' čl. 5 tač. 1); 'P1/3' is row 3 of Prilog 1, 'O' the entry Obrazac. A `*` after the modality also writes a `covered` record: the norm
 names every item of the list. `cite* | - | note | id-suffixes` writes a `covered` record for a list that several norms carry. The quote: empty,
@@ -21,12 +22,15 @@ from human_rights_treaties_norms import MODALITY  # noqa: E402
 from recognition_treaties_norms import SENTENCE, split  # noqa: E402
 from recognition_treaties_norms import cite as article_cite  # noqa: E402
 
-SOURCE = Path(__file__).with_suffix(".txt")
+SOURCES = [Path(__file__).with_name(f"rs_banking_{part}_norms.txt") for part in ("customers", "reports")]
 RS = Path(__file__).resolve().parents[2] / "corpus" / "rs"
 WHO = {
     "BK": "bank (banka)", "AG": "banking agency (Agencija za bankarstvo RS)", "AB": "Agency's management board (Upravni odbor Agencije)",
     "OMB": "ombudsman for banking (Ombudsman za bankarski sistem)", "CL": "client (klijent)", "USR": "client (korisnik)",
     "PRO": "financial service provider (davalac usluge)", "PAR": "party to the mediation (stranka u postupku posredovanja)",
+    "ORG": "organisational unit in RS of a bank seated in the FBiH or Brčko District (organizacioni dio)",
+    "MEM": "member of a bank's organ (član uprave / nadzornog odbora)", "DIR": "Agency's director (direktor Agencije)",
+    "EMP": "Agency employee (ovlašćena lica Agencije)", "IRB": "Investment-Development Bank of RS (Investiciono-razvojna banka)",
 }
 LABEL = re.compile(r"^(\(\d+\)|\d+[.)])\s+")
 
@@ -86,7 +90,7 @@ def value(text: str) -> int | float | str:
 
 def main() -> int:
     acts: dict[str, tuple[str, list[list[str]]]] = {}
-    for line in SOURCE.read_text(encoding="utf-8").splitlines():
+    for line in (x for source in SOURCES for x in source.read_text(encoding="utf-8").splitlines()):
         if line.startswith("@ "):
             slug, issue = line[2:].split()
             rows = acts.setdefault(slug, (issue, []))[1]

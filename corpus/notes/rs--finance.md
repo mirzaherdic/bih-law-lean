@@ -203,3 +203,19 @@ Leads seen while reading, none examined (candidate search: MH-3415):
 - Insolvency decision čl. 2 st. 1: a bank whose assets equal its liabilities is neither solvent nor insolvent.
 - Write-down decision čl. 11: st. 1 tač. 6 allows a contribution instead of write-down, st. 3 forbids direct use of the funds for covering losses or recapitalisation.
 - Control decision: čl. 9 st. 14 gives an appeal against conclusions interrupting the control, čl. 10 st. 5 none against the conclusion rejecting remarks.
+
+## Banking Agency's acts on reports, interbank fees, the register, the statement of assets and the Investment-Development Bank: norms (MH-3424)
+
+All six acts are extracted, 127 norms (`scripts/corpus/rs_banking_reports_norms.txt`, written by `rs_banking_customers_norms.py`); source record: `corpus/sources/rs--banking.md` (MH-3130); conventions: `corpus/conventions/banking.md`.
+
+- Bank reports čl. 3 cites points "овог члана" that are in čl. 2; the norms cite čl. 2. Čl. 2 st. 2 says "из става 1. ове одлуке" for st. 1 of that article.
+- The supervision decision (43/25) repeats much of the law on banks čl. 190 to 194. Čl. 14 st. 4 says "овим законом" in a decision.
+
+Leads seen while reading, none examined (candidate search: MH-3426):
+
+- Bank reports čl. 3: for the last quarter, st. 1 gives until 5 March (final data), st. 2 until 31 January (preliminary data), and st. 3 gives 30 days for its quarterly reports, which include tač. 1, 2 and 27 of both.
+- Register: čl. 1 (and the law on banks čl. 27 st. 1) covers representative offices, but čl. 2 and 3 prescribe no data on them; the law's st. 2 asks for the address, which čl. 2 does not name.
+- Statement of assets: čl. 3 st. 2 makes the data a business secret; compare the delivery to the general meeting, čl. 5 st. 1 (law on banks čl. 75 st. 3).
+- Supervision decision čl. 5 st. 1: minutes of off-site supervision 'only when' irregularities are established; the law on banks čl. 193 st. 2 excepts irregularities the bank itself reported.
+- Supervision decision čl. 10: no act is prescribed when the objection is unfounded (law on banks čl. 194 st. 3: a conclusion); čl. 10 st. 2 counts from the delivery of the objection, the law from its receipt.
+- Supervision decision čl. 14 st. 3 to 5: a bylaw limits the administrative dispute (no delay of enforcement, no full jurisdiction, compensation only); compare the law on administrative disputes.
