@@ -55,3 +55,9 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
 - Laws on the pensions of members of the armed forces (MH-3243, FBiH 81/23 and 25/22): the beneficiary is `beneficiary (military insured person; vojni osiguranik)` in 81/23 and `beneficiary (professional military person; profesionalno vojno lice)` in 25/22.
   An increase of the pension is a `permission` of the beneficiary with `increase_percent` (29) where the law prints a percentage and `payment_coefficient` (1.29) where it prints a coefficient. A law found unconstitutional as a whole keeps its norms for earlier
   facts, and the first condition of every norm says that it is earlier law only and names the judgment.
+
+- Voluntary pension fund laws (MH-3244, FBiH 104/16) use the securities market addressees of MH-2067 (`corpus/conventions/contracts.md`) and `management company (društvo za upravljanje)`, `voluntary pension fund (dobrovoljni penzijski fond)`,
+  `open voluntary pension fund (otvoreni fond)`, `closed voluntary pension fund (zatvoreni fond)`, `fund member (član fonda)`, `contribution payer (obveznik uplate)`, `organiser of the pension programme (organizator penzijskog programa)`,
+  `founder of the management company (osnivač)`, `intended acquirer (namjeravani stjecalac)`, `Insurance Supervision Agency of FBiH (Agencija za nadzor osiguranja)`, `external auditor (eksterni revizor)`, `insurance company`, `pension beneficiary`.
+  An investment limit ('najviše N% … može biti uloženo') is a `prohibition` of the fund with `percent_max`, its exceptions in `conditions`; an asset the fund may hold is a `permission` with the item's requirements numbered in `conditions`.
+  Rules on the contents of a contract, prospectus or rules of operation are one `obligation` per item. Further keys: `percent_above`, `percent_per_year_max`, `assets_km_above`, `circulation_min`, `retention_years_min`, `reports_per_year_min`.

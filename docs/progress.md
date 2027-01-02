@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3244 · Extracted the norms of the FBiH law on voluntary pension funds (104/16): 874 norms on all 129 articles, every paragraph and item linked; conventions, notes and leads for the candidate search (MH-3249)
 - 2027-01-02 · MH-3065 · Searched the amendments of fourteen FBiH and Kanton Sarajevo acts on social protection, families, disability and veterans for defects they caused. One new candidate, BIH-4284 (certify: MH-3704): the care allowance of a demobilised veteran is not income when the subsistence allowance is granted, but can end it. The rest is recorded, settled or a wrong number (documentation/leads/mh-3065-amendment-regression.md). The forward lint now takes these acts.
 - 2027-01-02 · MH-3202 · Ingested 13 rulebooks on pupils of Tuzlanski kanton (assessment, discipline, external matura, matura and its modular counterpart, enrolment, special needs, exams, practical teaching; 110 edits) with scripts/corpus/tk_pupils.py; norms filed as MH-3709 to MH-3711, further school bylaws as MH-3712.
 - 2027-01-02 · MH-3199 · Ingested 20 by-laws on education of Županija Posavska (403 articles): pupils (assessment, matura, enrolment, gifted, difficulties), violence, discrimination, school and preschool documentation, preschool register, adult education; amendments applied, among them two of 16/19 and three of 2022 the issue did not list; norms: MH-3713 to MH-3715

@@ -206,6 +206,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Pension and disability insurance laws (MH-131) | `conventions/pensions.md` |
 | Pension and disability insurance bylaws (MH-132: the four RS bylaws in corpus/; no FBiH one is ingested) | `conventions/pensions.md` |
 | Laws on the pensions of members of the armed forces (MH-3243, FBiH 81/23 and 25/22) | `conventions/pensions.md` |
+| Voluntary pension fund laws (MH-3244, FBiH 104/16) | `conventions/pensions.md` |
 | Plant health laws (MH-1662, the state Zakon o zaštiti zdravlja bilja 23/03) | `conventions/plant-health.md` |
 | Terms and modality (MH-1662) | `conventions/plant-health.md` |
 | Lists (MH-1662) | `conventions/plant-health.md` |

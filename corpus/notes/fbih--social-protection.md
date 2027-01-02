@@ -1,4 +1,4 @@
-# Notes on single acts: Federation of BiH: social protection, persons with disabilities, foster care, parent carers, armed forces pensions
+# Notes on single acts: Federation of BiH: social protection, persons with disabilities, foster care, parent carers, armed forces pensions, voluntary pension funds
 
 Part of `corpus/notes/fbih.md`, which names the other parts and holds the note on the law on the basics of social protection (36/99, MH-1536).
 
@@ -220,3 +220,23 @@ Acts: `fbih/zakon-o-ujednacavanju-penzija-ostvarenih-po-zakonu-o-sluzbi-u-oruzan
 - **81/23 is the law that applies**, from 1. 1. 2024 (in force 21. 10. 2023). The text is the Parliament's adopted one, not the gazette page. It does not name 25/22.
 - **What changed.** 25/22 covered pensions from 1. 1. 2006, with the coefficient 1,29 for those from 1. 3. 2018 with special service; 81/23 covers only the latter (čl. 2), with 29 %.
 - **Not in the corpus**: the state law on service in the armed forces (88/05 to 38/18), whose chapter V gives the pension. The norms on it carry the condition.
+
+## Zakon o dobrovoljnim penzijskim fondovima, 104/16 (MH-3244)
+
+Act: `fbih/zakon-o-dobrovoljnim-penzijskim-fondovima`. All 129 articles are extracted (`scripts/corpus/fbih_pension_funds_norms.py`). In force 7. 1. 2017, applied six months later (čl. 129).
+
+- **Citing.** Čl. 85 prints two paragraphs (3): `st. 3` is the first (the list of inequalities); the norm on the second (the organiser pays together with the members) sits on `čl. 85`. Čl. 43 has no st. 4. Čl. 3 items aa) and bb) and čl. 31 st. 1 aa) have
+  no `tač.` form: their norms sit on the article or paragraph. The offence without a letter in čl. 122 st. 1 (the return not published) sits on the paragraph. Points '1)' under a letter are further norms on the letter.
+- **Readings.** Where the text names no actor, the management company is the addressee by our reading, with the condition 'the text names no actor (passive)'. Čl. 102 st. 2 names no holder of the right to a pension after a death.
+- **References that miss as printed**, kept with a condition: čl. 36 st. 8 (st. 7 for st. 6), čl. 47 tač. a point 1 and tač. l, čl. 53 st. 1 (the techniques are in čl. 48), čl. 110 st. 5 (the three official texts differ), čl. 113 (čl. 111 for čl. 112),
+  čl. 122 st. 1 tač. j (čl. 104 st. 4 defines the variable pension, which the insurance company pays).
+- **Leads, read while extracting, not searched or decided** (search: MH-3249):
+  - **Who may pay in**: čl. 90 st. 2 lets only members and employers pay contributions; čl. 3 tač. g and čl. 64 also let third persons and organisers (trade unions) pay.
+  - **Refusing a member**: čl. 65 st. 3 gives two grounds; čl. 86 st. 3 a discretionary right, except for a pension programme in a predetermined fund.
+  - **Transfer of the account**: čl. 93 st. 3 forbids any transfer of the accumulated amount; čl. 69 and 70 regulate it, čl. 92 distributes it on death.
+  - **Who may join**: čl. 43 st. 5 asks for residence in BiH; čl. 63 st. 1 admits domestic and foreign natural persons.
+  - **Derivatives**: čl. 47 tač. d limits counterparty risk from OTC derivatives to 5 %, čl. 51 st. 2 tač. c the exposure to one person from derivatives to 10 %. Čl. 47 tač. k and čl. 49 are limits for one fund and for all funds of a company together.
+  - **Serious breach**: čl. 116 st. 1 tač. e obliges the Commission to withdraw the licence, st. 2 tač. a leaves it a choice for illegality that endangers the members.
+  - **Duties without a fine**: čl. 121 st. 1 tač. b fines legal persons only, though čl. 16 binds every acquirer.
+  - **Statute of the fund**: čl. 31 and 33 cite it; no article says who adopts it, and the fund has no legal personality (čl. 43 st. 3).
+  - **Other laws**: čl. 81 st. 4 (report to the FOO) with the state law on money laundering; the fine bands of čl. 121 to 127 with the FBiH law on misdemeanours.

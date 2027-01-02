@@ -1,0 +1,933 @@
+# Norms of the FBiH law on voluntary pension funds, 104/16 (MH-3244); format: fbih_pension_funds_norms.py
+1 | d | LAW | governs the founding, activity and operation of companies managing voluntary pension funds, the organisation and management of the funds, pension programmes, the work and duties of the depositary bank, the right to a pension and ways of payment, the Securities Commission's supervision of management companies, the Insurance Supervision Agency's supervision of insurance companies under this Law, and other questions of the funds
+%2 | d | FUND | voluntary pension funds rest on the principle of {}
++ a | voluntary membership
++ b | spreading of investment risk
++ c | equality of the members
++ d | public operation
++ e | accumulation and investment of the assets
+3.ta | d | MC | a management company is a joint-stock company seated in the Federation of BiH that has the Commission's licences to found and manage voluntary pension funds under this Law
+3.tb | d | FUND | a voluntary pension fund is an institution of collective investment in which pension contributions are collected and invested in various kinds of assets to earn income and reduce investment risk
+3.tc | d | DB | a depositary bank is a bank that keeps the fund's account and performs other depositary (custody) services for the fund's account, and as to the fund's assets acts only on orders of the management company that accord with the law and the fund's prospectus
+3.td | d | MEM | a fund member is a domestic or foreign natural person who joins the fund directly or through the organiser of a pension programme
+3.te | d | FUND | an investment unit is a proportional accounting share in the fund's total net assets
+3.tf | d | EMP | an employer is an employer under the laws governing employment
+3.tg | d | PAY | a contribution payer is a domestic or foreign legal or natural person who pays the pension contribution for the account of a fund member; it may be the employer, a third person or the member
+3.th | d | organiser (sponsor) of a voluntary pension fund (organizator, pokrovitelj) | an organiser (sponsor) is a legal or natural person, including trade unions and employers, that in any way takes part in founding the fund (sponsored fund), paying contributions into it or choosing a pension programme (sponsored programme) in the name of the members | as printed: "određenog penzijskog dobrovoljnog penzijskog programa"
+3.ti | d | PAY | a pension contribution is money the contribution payer pays into the fund
+3.tj | d | BEN | a pension is the payment of accumulated money from the member's account under a special contract
+3.tk | d | ORG | a pension programme is a contract in favour of third persons, a part of the fund, between an employer, employers' association, professional association or trade union (organiser) and the management company, by which the organiser undertakes to pay the contribution for its employees or members and the company invests the money
+3.tl | d | ANY | a holding (udjel) is a non-qualifying, qualifying or significant holding
+3.tm | d | ANY | a non-qualifying holding exists when one person has, directly or indirectly, the right or possibility to exercise less than 10% of the voting rights or owns less than 10% of the capital of a legal person, or has no possibility of effective influence on its management or business policy | | percent_below=10
+3.tn | d | ANY | a qualifying holding exists when one person has, directly or indirectly, the right or possibility to exercise at least 10% of the voting rights or owns at least 10% of the capital of a legal person | the two indents are not joined by 'and' or 'or' | percent_min=10 | neposredno ili posredno...kapitala tog pravnog lica
+3.tn | d | ANY | a qualifying holding exists when one person has the possibility of effective influence on the management of a legal person or on its business policy | the two indents are not joined by 'and' or 'or' | | mogućnost efektivnog
+3.to | d | ANY | a significant holding exists when one person has, directly or indirectly, the right or possibility to exercise at least 20% of the voting rights or owns at least 20% of the capital of a legal person | the two indents are not joined by 'and' or 'or' | percent_min=20 | neposredno ili posredno...kapitala tog pravnog lica
+3.to | d | ANY | a significant holding exists when one person has the possibility of effective significant influence on the management of a legal person or on its business policy | the two indents are not joined by 'and' or 'or' | | mogućnost efektivnog
+3.tp | d | ANY | connected persons (povezana lica) are legal persons connected by management, capital or otherwise to reach common business goals, so that the business or results of one can significantly affect those of the other | | | pravna lica koja su...drugog lica
+3.tp | d | ANY | connected persons are also persons connected with each other as family members | | | kao članovi porodice
+3.tp | d | ANY | connected persons are also persons connected so that one person, or persons deemed connected under this article, together take part in another person, directly or indirectly | | | tako da jedno lice...u drugom licu
+3.tp | d | ANY | connected persons are also persons in both of which the same person, or persons deemed connected under this article, have a qualifying holding | | | tako da u oba lica...sa ovim članom | čl. 3 tač. n
+3.tp | d | ANY | connected persons are also persons connected in the way the company law prescribes for connected persons | | | na način propisan...privrednih društava | law on companies
+3.tp | d | ANY | connected persons are also persons connected as members of the management or supervisory board and the family members of those persons | | | kao članovi uprave...tih lica
+3.tr | d | ANY | connected persons count as one person | when a holding in the capital or a share in management is assessed | | | čl. 3 tač. p
+3.ts | d | family member (član porodice) | family members are spouses or persons living in an extramarital union | for the purposes of this Law | | supružnici...zajednici
+3.ts | d | family member (član porodice) | family members are descendants and ancestors in the direct line without limit | for the purposes of this Law | | potomci i preci...neograničeno
+3.ts | d | family member (član porodice) | family members are collateral relatives to the third degree, including relatives by marriage | for the purposes of this Law | kinship_degree_max=3 | srodnici do...tazbini
+3.ts | d | family member (član porodice) | family members are the adopter, adoptees and the adoptees' descendants | for the purposes of this Law | | usvojilac i...usvojenika
+3.ts | d | family member (član porodice) | family members are the guardian, wards and the wards' descendants | for the purposes of this Law | | staralac i...štićenika
+3.tt | d | ANY | a market-recognisable legal person is one quoted on a stock exchange in an OECD country, or with a given rating of credit rating agencies: ranked last by Standard and Poor's and Fitch-IBCA at least BBB- or by Moody's at least Baa3
+3.tu | d | ANY | transferable securities are kinds of securities transferable on the capital market, such as 1) shares and securities of the same significance representing a share in capital or membership rights, and depositary receipts for shares, 2) bonds and other securitised debt, including depositary receipts, and 3) all other securities that give the right to acquire or sell such securities or on which a cash payment set by securities, currencies, interest rates or yields, goods, indices or other measures can be made | | | su one vrste...mjernih veličina
+3.tu | d | ANY | instruments of payment are not transferable securities | | | Instrumenti plaćanja ne
+3.tv | d | ANY | money market instruments are financial instruments, except instruments of payment, usually traded on the money market (treasury bills, treasurer's and commercial papers, certificates of deposit, bankers' acceptances), that are liquid and whose value can be precisely set at any moment
+3.tz | d | INS | an insurance company is a joint-stock company entered in the court register on the Agency's approval to carry out insurance, and a branch of an insurance company not from the Federation that is founded or operates in the Federation under the insurance regulations
+3.taa | c | AGN | supervises insurance companies for the purposes of this Law | | | vrši nadzor nad društvima
+3.tbb | d | ANY | a member state is a state that is a member of the European Union or a party to the agreement on the European Economic Area
+4.1 | d | MC | a management company is a legal person founded as a joint-stock company whose business is founding and managing voluntary pension funds, that is, investing money in its own name and for the account of the fund members, and other work set by this Law
+4.2 | d | MC | the company law applies to management companies | unless this Law provides otherwise | | | law on companies
+4.3 | p | domestic or foreign natural or legal person | may found a management company
+4.4 | p | natural person (fizičko lice) | may have only a non-qualifying holding in a management company | | | | čl. 3 tač. m
+4.5 | o | SH | a legal person engaged in banking, insurance or the activity of pension funds, or a person that holds more than 50% of the capital or votes in such a person, must hold more than 50% of the capital or of the voting rights in the management company | | percent_above=50
+4.6 | o | SH | the largest shareholders that together hold more than 50% of the capital or voting rights must be persons of st. 5 | no single person holds more than 50% of the capital or voting rights | percent_above=50
+4.7 | x | domestic legal person with majority state capital, or a person connected with it | must not be a founder of a management company | except banks and insurance companies with majority state capital (st. 8) | | | čl. 4 st. 8
+4.8 | p | bank or insurance company with majority state capital | may be a founder of a management company
+4.9 | x | MC | must not issue preference shares
+4.10 | o | MC | must ensure equal treatment of all shareholders | | | Društvo za upravljanje je dužno...svim dioničarima
+4.10 | x | MC | must not grant shareholders additional rights or privileges, limit their rights or impose additional responsibilities on them | | | te im ne smije
+4.11 | p | SH | a legal or natural person may be a shareholder in only one management company | | count_max=1
+5.1.ta | d | MC | the basic activities of a management company are 1) founding and managing (voluntary pension) funds and 2) founding and managing investment funds
+5.1.tb | d | MC | the activities of a management company include auxiliary activities | | | | čl. 5 st. 4
+%5.2 | d | MC | managing funds covers {}
++ a | founding funds
++ b | managing the funds' assets
++ c | administrative work
+%5.3 | d | MC | administrative work in managing funds covers {}
++ a | legal and accounting services connected with managing the funds
++ b | sales and promotion of voluntary pension insurance
++ c | receiving and processing members' inquiries
++ d | valuing the assets and setting the price of the funds' units
++ e | monitoring compliance with the regulations
++ f | settling contracted obligations
++ g | keeping business records
++ h | keeping the register of members | where applicable
++ i | transferring members' personal assets | under the conditions of this Law
++ j | publications and informing the members
+5.4 | d | MC | auxiliary activities are safekeeping and administration connected with units in an open fund
+5.5 | x | MC | must not carry out activities other than those listed in st. 1
+5.6 | p | MC | may delegate to third persons only the administrative work of st. 3 tač. b, c and i | in accordance with this Law
+5.7 | o | MC | must carry out its activity so that it does not put its own interests or those of its founders or connected persons before the interests of the fund members, with good business practice and the care of a good businessman, in the members' best interest
+5.8 | p | MC | may organise and manage several voluntary pension funds
+6.1 | o | MC | its business name must contain the words "društvo za upravljanje dobrovoljnim penzijskim fondom"
+6.2 | x | legal person without a management company's licence | must not use in legal dealings the name "društvo za upravljanje dobrovoljnim penzijskim fondom" or a similar name
+6.3 | o | MC | must at once change its business name by deleting the words of st. 1 | its approval to operate ceases to be valid
+7.1 | o | MC | the cash part of the basic share capital must be at least 3,000,000 KM at founding, paid in full to a temporary account with a bank before entry in the register of business entities | at founding | capital_km_min=3000000
+7.2 | x | MC | the cash part of the basic share capital must not come from loans or credits nor be encumbered in any way
+7.3 | o | MC | must ensure in its operation that the share capital is always not lower than the amount of st. 1 | | capital_km_min=3000000
+7.4 | o | MC | must inform the Commission without delay of a fall of the share capital below the level of st. 3 | the share capital falls below it
+7.5 | o | COM | withdraws the operating licence | the share capital is not increased to the prescribed amount within the period the Commission sets, not shorter than three and not longer than 12 months | deadline_months_min=3; deadline_months_max=12
+7.6 | o | MC | must increase the basic share capital by 1,000,000 KM within 60 days | the total assets of the funds it manages exceed 50,000,000 KM, and for every further increase by that amount | capital_increase_km=1000000; assets_km_above=50000000; deadline_days=60
+7.7 | x | MC | must not increase the basic share capital by a public call
+7.8 | o | MC | must ensure that share capital of at least 50% of the amount of st. 1 or st. 6 is always held as a deposit with a bank operating in BiH or in debt securities issued by BiH, the Federation, RS, Brčko District, local self-government units in BiH or other legal persons guaranteed by BiH, the Federation, RS or Brčko District | under the law on public debt | percent_min=50
+7.9 | c | COM | prescribes the structure and calculation of the capital and the minimum basic share capital of the management company in relation to the net assets it manages
+8.1 | o | MC | must employ for an indefinite period at least one investment adviser for each fund it manages | | count_min=1 | Društvo za upravljanje je dužno zaposliti...kojim upravlja
+8.1 | o | MC | must employ one authorised internal auditor | | count=1 | zaposliti jednog ovlaštenog
+8.2 | o | MC | must meet the minimum staffing, organisational and technical conditions the Commission prescribes
+8.3 | o | MC | must employ at least one further investment adviser for an indefinite period | the total assets of the funds it manages exceed 50,000,000 KM, and for every further increase by that amount | count_min=1; assets_km_above=50000000
+9.1 | o | FOU | must submit to the Commission an application for a licence to operate a management company (operating licence) | it intends to found a management company
+9.2 | o | FOU | submits at the same time an application for a licence to organise and manage a fund (fund licence)
+%10 | x | SH | must not be a shareholder: {}
++ a | a person that in the three years before acquiring ownership in the management company held more than 10% of the capital of a management company, depositary bank, investment fund, professional intermediary or bank authorised to trade in financial instruments, company managing investment or mandatory pension funds, or insurance company when that company's approval was withdrawn | | | | percent_above=10; lookback_years=3
++ b | a company or craftsman over whose property bankruptcy proceedings are opened or completed
++ c | a person who held a leading position in a company over which bankruptcy proceedings were opened or whose approval was withdrawn
++ d | an elected official, holder of an executive office or adviser in the authorities in BiH
++ e | a person who lost membership in a professional association for not keeping its rules, or whose licence for work on the financial market the competent authority withdrew
++ f | a person finally convicted of criminal offences in finance, the capital market, money laundering or financing of terrorist activities
++ g | a person under a security measure banning a profession, activity or duty wholly or partly covered by the management company's business | while the ban lasts
++ h | a person with a valid Commission licence for the work of a broker or investment adviser, or a corresponding approval, who actually does that work as an employee of another investment fund management company, brokerage or bank authorised for securities
++ i | a member of a body or employee of another management company in the Federation
++ j | a member of a body or employee of the depositary bank or brokerage with which the management company has a contract
++ k | a person connected with the persons of tač. i and j | | | čl. 10 tač. i; čl. 10 tač. j
+%11.1 | o | FOU | submit with the application for the operating licence {}
++ a | the founding act and statute
++ b | proof that the cash part of the basic capital is paid to a temporary account with a bank, with a statement on the origin of the funds under čl. 7 st. 2
++ c | a list of shareholders by surname, name and address or business name, with the total nominal amount of shares and the percentage of the basic capital
+11.1.td | o | FOU | submit with the application for the operating licence 1) the decision on entry in the register, or a certified translation of the register extract for foreign legal persons, also for their owners up to natural persons or market-recognisable legal persons | for shareholders that are legal persons | | rješenje o upisu...pravnih lica
+11.1.td | o | FOU | submit with the application for the operating licence 2) a copy of the shareholder list issued by the competent authority or proof from another public register | for shareholders that are legal persons; the shareholder is a joint-stock company | | prepis liste...dioničarsko društvo
+11.1.td | o | FOU | submit with the application for the operating licence 3) financial reports with the opinion of an authorised auditor for the last three years, or audited reports for the period of operation where the person has operated for less than three years | for shareholders that are legal persons | period_years=3 | finansijski izvještaji, sa...period poslovanja
+11.1.td | o | FOU | submit with the application for the operating licence 4) proof of settled taxes and contributions from the competent authority, not older than 30 days | for shareholders that are legal persons | document_age_days_max=30 | dokaz nadležnog...30 dana
+11.1.td | o | FOU | submit with the application for the operating licence 5) a list of the legal persons deemed connected persons under this Law | for shareholders that are legal persons | | spisak pravnih...ovog zakona | čl. 3 tač. p
+11.1.td | o | FOU | submit with the application for the operating licence 6) the proofs of tač. e points 1, 2 and 4 for the qualifying owners and the members of the management | for shareholders that are legal persons | | dokaze iz tačke e)...članove uprave | čl. 11 st. 1 tač. e
+11.1.te | o | FOU | submit with the application for the operating licence 1) proof that the person was not in the last three years a member of the management or supervisory board or holder of special powers in a legal person subject to compulsory liquidation or bankruptcy | for shareholders that are natural persons | lookback_years=3 | dokaz da to lice u...stečaja
+11.1.te | o | FOU | submit with the application for the operating licence 2) proof that the person has not been finally convicted of criminal offences against labour relations, the economy, property, the judiciary, public order and legal transactions or official duty, of criminal offences and economic offences under the laws on the securities market, privatisation, insurance and banks, or of other punishable acts that make the person unfit for the function | for shareholders that are natural persons | | dokaz da to lice nije...te funkcije
+11.1.te | o | FOU | submit with the application for the operating licence 3) proof of settled taxes and contributions from the competent authority, not older than 30 days | for shareholders that are natural persons | document_age_days_max=30 | dokaz nadležnog...30 dana
+11.1.te | o | FOU | submit with the application for the operating licence 4) a list of the legal persons in which the person has a share of ownership | for shareholders that are natural persons | | spisak pravnih...vlasništvu
+%11.1 | o | FOU | submit with the application for the operating licence {}
++ f | the management company's rules of operation
++ g | a business plan for the first three years with a clearly set business strategy | | | | period_years=3
++ h | a list of the proposed members of the management with CVs, statements of consent and proof that the conditions of čl. 23 are met
++ i | proof of the organisational and technical capacity of čl. 8, with a list of the persons who will do that work, their CVs and proofs of their titles
++ j | proof that the conditions for managing risks in the management company are met
+%11.2 | o | FOU | submit with the application for the fund licence {}
++ a | a draft standardised contract on membership in the fund
++ b | a draft prospectus and short prospectus
++ c | a draft contract with the depositary bank
++ d | a list of the persons who will be investment adviser and internal auditor of the fund, with CVs
++ e | a draft rulebook on the tariff
+11.3 | c | COM | prescribes the more detailed content of the acts of st. 2
+11.4 | c | COM | gives consent to the acts of st. 2 and to all their amendments
+12.1 | c | COM | may request other proofs significant for deciding on the applications within 15 days of receiving the application for the operating licence and the fund licence | | deadline_days=15; deadline_from=receipt of the application | U roku od...o tim zahtjevima
+12.1 | o | FOU | must submit the requested proofs within the period the Commission sets, not longer than 30 days from receipt of its letter | the Commission requested other proofs | deadline_days_max=30; deadline_from=receipt of the Commission's letter | koje su osnivači...dopisa
+12.2 | o | COM | cooperates with other authorities and organisations and collects documents and information relevant to deciding on the application for the operating licence
+13 | o | COM | approves or refuses the application for the operating licence and the fund licence within 30 days of receiving a proper application, or the last document or information or the hearing held | | deadline_days=30; deadline_from=receipt of the proper application, last document or information, or the hearing
+%14.1 | o | COM | issues the operating licence when it finds the application of čl. 11 st. 1 valid and assesses that {} | together with the other items of st. 1 | | | čl. 11 st. 1
++ a | the origin of the basic capital is clear and beyond doubt
++ b | the founders and all connected persons have a good business reputation, suitable qualifications and experience in managing entrusted assets, and a financial position not expected to harm the management company
++ c | the structure of connected persons does not prevent effective supervision
++ d | the proposed business name does not mislead future members and others
++ e | the founders gave data that can be checked and accord with the Commission's acts
++ f | the founders' business activities cannot cause a significant risk for the safe and lawful management of the fund
++ g | no application of the founders for an operating licence and fund licence was dismissed or refused in the last year | | | | lookback_years=1
++ h | a suitable risk management system will be set up in the management company
+%14.2 | o | COM | issues the fund licence when it finds the application of čl. 11 st. 2 valid and, considering the fund's goals, size and other essential features, assesses that {} | together with the other items of st. 2 | | | čl. 11 st. 2
++ a | the management company's basic capital allows sustainable management of the fund
++ b | the investment advisers who will manage the fund hold a licence under the law on the securities market | | | law on the securities market
++ c | the interests of the fund members will be suitably protected
+14.3 | x | COM | must not issue the fund licence without a granted application for the operating licence
+14.4 | o | MC | submits only an application for the fund licence | it intends to organise a further voluntary pension fund
+14.5 | o | MC | must submit the fund's prospectus and short prospectus to the Commission for consent after concluding the contract with the depositary bank and before concluding contracts on membership or on a pension programme
+14.6 | c | COM | prescribes the detailed conditions and manner of issuing the licences of st. 1 and 2
+15.1 | o | COM | issues a decision stating the reasons for refusal | it refuses the application for the operating licence
+15.2 | d | COM | the decision of st. 1 is final
+15.3 | p | FOU | may bring an administrative dispute against the Commission's decision
+16.1 | o | ACQ | must first apply to the Commission for approval to acquire or increase, directly or indirectly, alone or acting jointly, a holding in a management company | the holding in capital or votes would reach or exceed 10%, 20%, 30% or 50%, or the management company would become the acquirer's dependent company | percent_1=10; percent_2=20; percent_3=30; percent_4=50
+%16.2 | o | ACQ | the application must contain {}
++ a | data on the size of the holding to be acquired
++ b | the documentation of čl. 20 st. 4 | as printed: "podatke o … dokumentaciju"
+17.1 | o | QH | must inform the Commission in writing at least seven days in advance of the intention to dispose, directly or indirectly, of a qualifying holding, stating its size | it intends to dispose of the holding | deadline_days_before=7
+17.2 | o | QH | must inform the Commission at least seven days in advance of the intention to reduce the holding | the holding in capital or votes would fall below 10%, 20%, 30% or 50%, or the management company would cease to be its dependent company | deadline_days_before=7; percent_1=10; percent_2=20; percent_3=30; percent_4=50
+18 | o | COM | carries out the assessment of čl. 20 and decides within 60 days of a proper application for approval to acquire or increase a qualifying holding and of every additional item of data of čl. 19 (assessment period) | | deadline_days=60; deadline_from=submission of the proper application and every additional item of data
+19.1 | c | COM | may during the assessment period, no later than its fiftieth day, request additional data or explanations needed to complete the assessment | where necessary | deadline_days=50; deadline_from=start of the assessment period | Komisija može, ako...dovršenje procjene
+19.1 | d | COM | the 60 days for the decision run from receipt of all requested data or explanations | additional data were requested | deadline_days=60; deadline_from=receipt of all requested data or explanations | tom slučaju se rok | čl. 18
+19.2 | c | COM | may set in the approving decision a final date by which the acquisition must be carried out, and extend it later for justified reasons
+19.3 | o | COM | annuls the whole decision approving the acquisition | the intended acquirer does not acquire the holding within the period of st. 2
+%20.1 | o | COM | assesses the suitability of the intended acquirer and the financial soundness of the acquisition by all the criteria of st. 1, among them {} | when it assesses the application of čl. 16 st. 1 and the data of čl. 19 st. 1 | | | čl. 16 st. 1; čl. 19 st. 1
++ a | the acquirer's reputation
++ b | the professional reputation and experience of the person who will run the management company as a result of the acquisition
++ c | the acquirer's financial soundness, especially in relation to the management company's business
++ d | whether the management company can meet and go on meeting the requirements of this and other laws, on an individual and consolidated basis where applicable, and whether the group it joins has a structure that allows effective supervision, exchange of data between competent bodies and division of their competences
++ e | whether there are grounds to suspect that money laundering or financing of terrorist activities was committed, attempted or could occur
+20.2 | c | COM | may refuse the application for approval of the acquisition | the conditions of st. 1 are not met, or the acquirer gave incomplete, inaccurate or misleading data
+20.3 | o | COM | the documentation to be submitted for the assessment must be adapted and appropriate to the acquirer and the acquisition | the addressee is our reading: the Commission prescribes the documentation (st. 4) | | | čl. 20 st. 4
+20.4 | o | COM | prescribes the documentation of st. 3 in more detail
+20.5 | o | COM | treats all intended acquirers equally | it received two or more applications to acquire or increase qualifying holdings in the same management company
+20.6 | o | MC | must inform the Commission without delay | it learns of an acquisition or disposal of a qualifying holding by which a person passes or falls below 10%, 20%, 30% or 50% | percent_1=10; percent_2=20; percent_3=30; percent_4=50
+20.7 | o | MC | must submit to the Commission once a year, by 31 March, a list of all shareholders and holders of qualifying holdings with their sizes, as of 1 January of the current year | | reports_per_year_min=1; deadline_date=31 March
+21.1 | x | person who acquired a qualifying holding contrary to this Law | has no voting right from shares acquired without approval
+21.2 | o | COM | orders the disposal of the shares so acquired and sets a time limit | a person acquired a qualifying holding contrary to this Law
+%21.3 | c | COM | may withdraw the approval to acquire a qualifying holding {}
++ a | because the holder obtained it by giving untrue, inaccurate or misleading data, concealing essential data or otherwise by deceit
++ b | because the conditions on which it was issued have ceased
+21.4 | x | person whose approval to acquire a qualifying holding was withdrawn | has no voting right from the shares for which the approval was withdrawn | | | U slučaju iz...ukinuto odobrenje.
+21.4 | o | COM | orders the disposal of the shares for which the approval was withdrawn and sets a time limit | | | Komisija će naložiti
+21.5 | o | QH | bears the costs of disposing of the shares of st. 2 and 4
+22.1 | c | COM | is authorised to take suitable measures to prevent the influence | the improper influence of a holder of a qualifying holding calls into question the management of the company with the care of a good expert
+22.2 | c | COM | its measures include, besides supervisory measures, a request to the competent court for provisional measures on the use of voting rights attached to the holdings of the holders of st. 1
+23.1 | d | MC | the company law applies accordingly to the bodies of the management company | unless this Law provides otherwise | | | law on companies
+23.2 | o | MC | its management has at least two members | | count_min=2
+23.3 | d | MB | a person who obtained the Commission's prior consent to the function may be appointed a member of the management
+%23.4 | o | MB | must meet, besides the general conditions of the company law, the condition of {} | | | | law on companies
++ a | university education (VSS, VII degree) or higher education of the first cycle (valued at 240 ECTS) or of the second or third Bologna cycle; at least one member of the management must be of the economic or legal profession | | | | ects=240; count_min_economist_or_lawyer=1
++ b | at least three years of work experience in leading positions, or six years in work comparable with a management company's, after gaining that education | | | | work_experience_years_min=3; comparable_experience_years=6
+23.5 | o | MB | must be employed in the management company full-time
+%23.6 | o | SB | must meet, besides the conditions of the company law, the condition of {} | | | | law on companies
++ a | university education (VSS, VII degree) or higher education of the first cycle (valued at 240 ECTS) or of the second or third Bologna cycle; at least one member must be of the economic or legal profession | as printed: "od kojih najmanje jedan član uprave", in a paragraph on the supervisory board | | | ects=240; count_min_economist_or_lawyer=1
++ b | expert knowledge and experience in managing a company of similar size and kind of business
+23.7 | o | MC | must dismiss a member of the management | it learns that the person no longer meets the conditions of st. 4
+23.8 | c | COM | may set additional conditions for the function of a member of the management, including criteria of required expert knowledge and how it is established
+24.1 | c | COM | gives consent to the choice of the proposed members of the management and supervisory board
+24.2 | o | COM | issues the decision giving consent when it finds the conditions of čl. 23 met and assesses that the proposed member has a business reputation pointing to proper work and a financial position not expected to harm the company, and that the choice ensures suitable protection of the members' interests
+24.3 | c | COM | may ask the proposed members of the management or supervisory board or directors to come to an interview in person | when deciding on the consent of st. 1
+24.4 | o | COM | decides at the same time on the consent to the proposed members of the management | when it decides on the application of čl. 11 st. 1
+24.5 | c | COM | prescribes the detailed conditions and manner of giving the consent of st. 1
+%25.1 | o | COM | withdraws the consent for a member of the management or supervisory board when it finds that {}
++ a | the decision was made on untrue and inaccurate data
++ b | the member has meanwhile ceased to meet the conditions of čl. 23 and 24
++ c | the member breached this Law or another law supervised by the Commission, business morals, conscientious business or risk management rules, or otherwise seriously endangered the members' interests
++ d | the member was declared legally incapable by a final decision | as printed: "poslovno nesposobnim"
+25.2 | x | MB; SB | must not perform any function in the management company from the day the decision withdrawing the consent is served
+25.3 | o | BRD | convenes as soon as possible, at the latest within 15 days of service of the decision of st. 2, a session at which it proposes a new member of the management | | deadline_days=15; deadline_from=service of the decision withdrawing the consent
+%26.1 | o | members of the management and supervisory board, employees of the management company and its connected persons | must keep as a business secret and must not give information on {} | except under st. 2 | | | čl. 26 st. 2
++ a | the fund or its management company that could create a false picture of the business of the company or fund
++ b | the management company's future activities and business plans | except in cases provided by law
++ c | the balance and movements on the accounts of the fund and its members
++ d | other data significant for the fund's business learned in work for the management company
+26.2 | p | members of the management and supervisory board, employees of the management company and its connected persons | may disclose the data and give third persons access to them only in supervision of the business, on the order of a court or competent administrative authority, or on the basis of a law
+27.1 | o | MC | must file the registration application within 15 days of receiving the decisions on the operating licence and the fund licence and the consent to the choice of the members of the management | | deadline_days=15; deadline_from=receipt of the decisions | | law on registration of business entities
+27.2 | o | MC | must submit the register extract to the Commission within seven days of receiving the decision on entry | | deadline_days=7; deadline_from=receipt of the decision on entry in the register
+27.3 | x | MC | must not organise and manage a voluntary pension fund before that activity is entered in the Register of business entities
+28.1 | d | MC | its acts are the founding act, statute, rules of operation, business plan and other acts
+%28.2 | o | MC | its rules of operation govern {}
++ a | the work it performs and the conditions and manner of performing it
++ b | the relations between the management company and the fund members
++ c | criteria for forming the fund's portfolio, and the investment policy aimed at increasing the value of the assets
++ d | how the members are informed of 1) changes of the investment policy, 2) the value of the fund's assets and of the investment units, 3) special investment risks, 4) changes of the tariff rulebook and 5) other essential questions
++ e | how and when members of bodies and employees of the management company may invest in a fund it manages
++ f | administrative and accounting procedures
++ g | control and security measures for processing and keeping data
++ h | the internal control system
++ i | measures to prevent conflicts of interest and the use of managed assets for own account
++ j | measures to prevent misuse of inside information
++ k | other questions significant for its work
+29.1 | o | MC | must inform the Commission of amendments of the acts of čl. 28 st. 1 in accordance with the Commission's act on the submission of those acts
+29.2 | o | MC | must inform the Commission of amendments of the rules of operation at least 30 days before they start to apply | | deadline_days_before=30
+29.3 | o | MC | states when submitting the notice of st. 2 whether it is sending the amendments to all fund members or contribution payers concerned
+29.4 | o | MC | must send the amendments of the rules of operation to the persons of st. 3 | the parts of čl. 28 st. 2 tač. c and d are changed, or the amendments can affect the member's clear picture of the fund and a sensible decision on membership
+29.5 | c | COM | may require the management company to amend the rules of operation | it finds that they do not sufficiently secure the members' interests
+29.6 | o | MC | must publish the amendments of the rules of operation on its website and notice board at least 30 days before they start to apply | | deadline_days_before=30
+29.7 | c | COM | may require the management company to send the amendments to all fund members or contribution payers concerned, at the latest 20 days before they start to apply | it judges this to be in their best interest | deadline_days_before=20
+30.1 | o | MEM | pays the fee for the management company's services and the fee for the transfer of the member's account, under the company's tariff rulebook | except the fee of st. 3 tač. a in a pension programme (st. 7) | | | čl. 30 st. 7
+30.2 | o | MC | must acquaint the member with the amount of the fees of st. 1 before the contract is signed
+%30.3 | d | MC | the fee for its services consists of {}
++ a | a fee on payment of contributions, at most 3% of the value of the payments | | | | percent_max=3
++ b | a fee for managing the fund, at most 2% a year of the fund's net asset value | | | | percent_per_year_max=2
+30.4 | d | MC | the management fee of st. 3 tač. b is calculated daily and charged monthly
+30.5 | d | FUND | the costs of buying, selling and transferring the securities of the fund and of the depositary bank's services are charged to the fund's assets | | | Troškovi u vezi...penzijskog fonda,
+30.5 | o | MC | bears the other costs | | | a druge troškove
+30.6 | o | MC | charges the transfer of a member's account to a fund of another management company at the actual costs, not above the amount the Commission prescribes
+30.7 | o | ORG | pays the fee of st. 3 tač. a under the contract on managing the pension programme
+30.8 | o | MC | the fee of st. 3 tač. a is calculated before the payments are converted into accounting units | PASS
+30.9 | o | MC | must inform the members of an increase of the fees charged to them at least 60 days before it applies | | deadline_days_before=60
+30.10 | c | COM | regulates the calculation of the fees in detail
+%31.1 | o | MC | must {}
++ a | keep to conscientiousness and honesty in entering into obligations and exercising the rights and duties from them
++ b | act in performing its obligations with increased care, under the rules of the profession, good business customs and the regulations of the Federation
++ c | be able to meet due obligations (liquidity) and permanently able to meet all its obligations (solvency)
++ d | answer for the timely, conscientious and efficient fulfilment of all rights and obligations under the law, the prospectus and/or statute of the fund | regardless of whether it entrusted some of them to another
+31.1.te | o | MC | must keep data on members, the number of investment units, payments in and out as a business secret | | | da podatke o...poslovnu tajnu
+31.1.te | p | MC | may disclose the data only on a court order, at the request of the member concerned, to the depositary bank and at the Commission's request | | | a može ih
+%31.1 | o | MC | must {}
++ f | monitor whether third persons keep to this Law and the prospectus and/or statute of the fund | it entrusted work and duties to third persons
++ g | adopt, with the Commission's consent, an act on conflicts of interest with the funds it manages, as to managing third persons' assets and as to investment advice | as printed: "saglasnot"
++ h | ensure control systems that clearly show that it acts long-term in accordance with this Law and the prospectus and/or statute of the fund, and that allow all decisions, orders and transactions with the fund's assets to be followed
++ i | ensure that advertising and promotional content, notices and reports to members are clear, accurate, not misleading and in accordance with the Commission's requirements
++ j | buy assets for the funds only in its own name and for the account of the fund or its members, depositing them with the depositary bank
++ k | submit to the depositary bank copies of all original documents on transactions with the funds' assets at once on their drawing up or receipt, and all other documents important for the bank's work and duties
++ l | keep the records of each fund's transactions separate from its own records and accounts and from those of other funds, and reconcile them at regular intervals with the depositary bank's records
++ m | keep business books and other documentation as a special regulation sets
++ n | publish data on itself and the funds it manages in accordance with this Law and the regulations
++ o | submit regular reports to the Commission under the procedure of the Commission's regulations
++ p | report to the Commission every change under this Law, changes of members of the management and supervisory board or of the membership of the company, and every change of the capital, relations or shares in the basic capital compared with what the Commission approved
++ r | introduce, keep and make available completely, on time, accurately and truthfully all records the Commission sets by its regulation
++ s | give the Commission timely access to all its records and allow interviews with persons working in the company
+31.1.tt | x | MC | must not conclude any contract aimed at reducing or changing the responsibilities set by this Law | | | da ne sklapa...ovim zakonom
+31.1.tt | d | MC | every such contractual provision is void | | | pri čemu se
+%31.1 | o | MC | must {}
++ u | charge one member of the management with monitoring compliance with this Law and other regulations and with contacts with the Commission
++ v | manage the fund in accordance with the investment goals of each fund it manages
++ z | give the depositary bank orders to exercise the rights attached to the fund's assets
+31.1.taa | o | MC | must ensure that the fair value estimates of the fund's assets and liabilities are accurate and the price of the investment unit is accurately set
+31.2 | o | COM | regulates the operation of management companies in detail
+%32 | x | MC | must not {}
++ a | act as intermediary in buying and selling financial instruments
++ b | acquire or dispose of the assets of the funds it manages for its own account or the account of relevant persons
++ c | buy with the fund's money assets, or conclude deals, not provided for by this Law
++ d | carry out transactions that breach this Law, regulations under it or the fund's prospectus, including the investment limits
++ e | dispose of the fund's assets without payment
++ f | acquire or dispose of the assets of the funds it manages at a price less favourable than their fair value
++ g | arrange, directly or indirectly, at once or deferred, a sale, purchase or transfer of assets between two funds it manages under conditions different from the market's or favouring one fund
++ h | assume obligations on assets not owned by the fund when they are assumed | except 1) transactions with financial instruments on a regulated or other market whose rules allow delivery against simultaneous payment and 2) transactions for which simultaneous delivery is impossible or not usual through settlement systems against payment, where the company must set up procedures and measures to control settlement risk
+33.1 | d | MC | answers to the fund members for the proper and conscientious performance of the work set by this Law, regulations under it, the prospectus and/or statute of the fund
+33.2 | o | MC | answers to the members for damage to the fund's assets caused by its failure | it does not perform, omits wholly or partly or improperly performs work or a duty set by this Law, the prospectus or statute of the fund
+33.3 | o | MC | must provide in the fund's statute suitable procedures and a model of compensation for members for a wrong calculation of the unit price and for a breach of the investment limits of čl. 55, covering the making and checking of a compensation plan and the compensation measures
+33.4 | o | auditor (revizor) | the procedures and model of compensation must be audited in the audit of the fund's annual reports
+33.5 | o | MC | must set up a system of internal controls at all levels, with procedures and actions suited to the nature, complexity and risk of the work, for continuous management of risks and prevention of irregularities and illegality
+33.6 | o | BRD | is responsible for setting up, continuously monitoring and improving the risk management system of the company and the fund
+33.7 | c | COM | prescribes the minimum conditions for setting up the internal control system and sets the risk management rules of st. 5 and 6
+*33.8 | o | COM | works out in detail the procedure and model of compensation and its carrying out: a) details of the procedure, the minimum wrong calculation that starts it and a simplified procedure below the amount set, b) measures towards the members or fund and de minimis limits, c) duties to report to the Commission, d) duties to inform the members, e) content and making of the compensation plan and details of the measures, f) content and extent of the audit of the plan and measures
+34 | o | MC | must inform the Commission and the fund members of a change of business name and seat and obtain the Commission's consent before applying for entry of the change in the register | it changes its business name and seat
+35.1 | o | MC | its business books are kept and its financial reports drawn up in accordance with the law on accounting and auditing and the Commission's regulation | PASS | | | law on accounting and auditing
+35.2 | o | MC | must keep business books and draw up financial reports for the fund it manages separately from its own
+35.3 | o | MC | must show the data of each fund it manages separately in the business books and financial reports
+35.4 | o | MC | must ensure an external audit of the financial reports
+35.5.ta | o | MC | must submit to the Commission by 31 March the annual financial reports of the company for the previous year, showing the fund's report separately, with the external auditor's report | | deadline_date=31 March
+35.5.tb | o | MC | must submit to the Commission by the tenth day of the month monthly reports on the fund and the company for the previous month, with data on 1) securities of the fund traded, by kind and issuer, 2) real estate of the fund traded, by kind and place, 3) cash deposits by institution, 4) dates and prices of securities transactions, 5) brokerage, depositary and other transaction costs, 6) the value of the fund's assets and the number and value of units on the last working day of the month, 7) the number of members on that day and 8) other data at the Commission's request | | deadline_day_of_month=10; reports_per_year_min=12
+35.6 | o | MC | must keep permanently the documentation and data on electronic media concerning the fund members
+35.7 | o | MC | must submit other reports, information and data | at the Commission's request
+35.8 | o | COM | prescribes the structure, content, manner and time limits of other reports the management companies must draw up for it
+36.1 | o | MC | informs the Commission of the choice of the external auditor within seven days of the choice and submits the data on which it decided | | deadline_days=7; deadline_from=choice of the external auditor
+36.2 | c | COM | may require the management company to change the external auditor within 15 days of receiving the notice | on the truth and objectivity of earlier reports and other information it judges that there is no sufficient certainty that the audit will accord with the audit law and international auditing standards | deadline_days=15; deadline_from=receipt of the notice of st. 1
+36.3 | x | AUD | must not in the same year audit the financial reports of the management company or fund and provide the company other services, nor audit a business year in which it provided those services
+36.4 | c | COM | sets the basic content of the external auditor's report and the conditions of the external audit
+36.5 | o | COM | requires the management company to engage, within the period it sets, another external auditor who repeats the audit at the company's expense | it finds that the audit was not done in accordance with the audit law and international auditing standards
+%36.6 | o | AUD | must inform the management of the company and the Commission, at once on learning of it, of every fact that is {}
++ a | a breach of the law and the Commission's acts
++ b | a materially significant change of the financial result shown in the unaudited annual reports
++ c | a breach of the company's internal procedures or acts
++ d | a circumstance that could cause the company a material loss or endanger the continuity of its business
+36.7 | d | AUD | the notice of st. 6 is not a breach of the confidentiality of the company's data, and the auditor bears no responsibility for it
+36.8 | o | COM | prescribes the detailed conditions and manner of giving the notice of st. 7 | as printed: st. 7, though the notice is that of st. 6 | | | čl. 36 st. 6
+36.9 | c | COM | may require additional information on the audit from external auditors
+36.10 | o | MC | must remove the irregularities and inform the Commission | the external auditor's report found irregularities in its business
+36.11 | o | COM | takes the measures of this Law against the management company | the company does not remove the irregularities of st. 10
+36.12 | o | MC | sends the Commission written notice of the termination of the contract with the external auditor, with a statement of reasons, at the latest 15 days after the termination | | deadline_days=15; deadline_from=termination of the contract
+37.1 | o | MC | must obtain the Commission's approval for the status change | it takes part in a merger by acquisition, merger or division
+37.2 | d | COM | the provisions of this Law on approval to operate a management company apply accordingly to deciding on approval of status changes
+37.3 | o | new company arising from a status change of a management company | must obtain the approval to operate from the Commission before the status change is entered in the court register | to be able to work as a management company
+38.1 | p | MC | may transfer its right to manage a fund by contract to another management company | with the Commission's prior consent
+38.2 | o | management company to which the right of management was transferred | must apply to the Commission for the fund licence within 15 days of the consent, with the documentation of čl. 11 st. 2 and other documentation under the Commission's regulation | | deadline_days=15; deadline_from=the Commission's consent to the transfer
+38.3 | o | COM | issues the fund licence to the management company of st. 2 within 30 days of the application | | deadline_days=30; deadline_from=submission of the application
+38.4 | o | COM | withdraws from the transferring management company, at the same time as it issues the licence of st. 3, the licence for that fund, or its operating licence if it manages no other fund | | | Istovremeno sa...penzijskim fondom,
+38.4 | o | MC | starts voluntary liquidation under čl. 39 | its operating licence is withdrawn because it manages no other fund after the transfer | | u kom slučaju
+38.5 | d | MC | the transfer of the right of management does not need the consent of the fund members, organisers of pension plans and contribution payers
+38.6 | d | MC | the right to manage the fund passes to the management company on the day the licence of st. 3 is issued to it
+38.7 | o | management company to which the right of management was transferred | informs the fund members within eight days of receiving the decision on the licence of their right to transfer their account to a fund of another management company | | deadline_days=8; deadline_from=receipt of the decision on the licence | Društvo za upravljanje na koje...drugo društvo za upravljanje
+38.7 | p | MEM | may transfer the account to a fund managed by another management company within 60 days of receiving the notice | the member no longer wishes to belong to the fund whose management was transferred | deadline_days=60; deadline_from=receipt of the notice | ako više ne žele...tog obavještenja
+38.7 | o | management company to which the right of management was transferred | bears the costs of this transfer of the account | | | pri čemu troškove
+38.8 | d | management company to which the right of management was transferred | becomes party to the ceded contracts on membership and on the pension programme, with all rights and obligations, on the day the decision on the licence of st. 3 is made
+38.9 | c | COM | regulates the transfer of the right of management in detail
+39.1 | o | MC | liquidation or bankruptcy of the company is opened | its operating licence is withdrawn; PASS
+39.2 | d | MC | the laws on liquidation and bankruptcy of companies apply to the procedure of st. 1 | unless this Law provides otherwise | | | law on liquidation and bankruptcy of companies
+39.3 | p | MC | may start its voluntary liquidation only if it first transferred its right to manage the fund to another management company under čl. 38
+39.4 | d | MC | ceases to manage the fund | its operating licence is withdrawn | | U slučaju oduzimanja...penzijskim fondom,
+39.4 | o | DB | must perform only urgent work connected with the management, that is, work whose omission would harm the fund | the management company's operating licence is withdrawn | | a banka depozitar
+39.5 | c | COM | prescribes the procedure of the ending of a management company in detail
+40.1 | o | COM | issues a public call to existing management companies, on the day the management ceases, to submit within 15 days an offer to manage or absorb the fund | a management company ceases to manage under čl. 39 | deadline_days=15; deadline_from=the public call
+40.2 | o | COM | decides on the most favourable offer within 30 days of the end of the period of st. 1 | | deadline_days=30; deadline_from=end of the 15 days of st. 1
+40.3 | c | COM | prescribes the conditions and manner of choosing the most favourable offer
+41.1 | o | COM | informs the fund members and authorises the depositary bank to turn the fund's assets into cash and transfer the members' accounts to another voluntary pension fund | no management company submits an offer on the public call
+41.2 | o | DB | turns the fund's assets into cash in the members' best interest within six months of receiving the authorisation | | deadline_months=6; deadline_from=receipt of the authorisation
+41.3 | o | MEM | chooses another voluntary pension fund and informs the depositary bank within 30 days of receiving the notice of st. 1 | | deadline_days=30; deadline_from=receipt of the Commission's notice
+41.4 | o | MC | bears the costs of the work connected with the management, turning the assets into cash and transferring the accounts | | | Troškovi poslova...društva za upravljanje,
+41.4 | d | FUND | the costs are borne by the assets of the fund being dissolved | the management company cannot bear them | | a ukoliko to
+41.5 | o | COM | regulates the dissolution of a voluntary pension fund in detail
+42.1 | o | DB | submits to the Commission a report on turning the fund's assets into cash and transferring the accounts under čl. 41 st. 1 and 2
+42.2 | o | COM | deletes the fund from the register of voluntary pension funds on the basis of the report of st. 1
+42.3 | o | DB | keeps the business books and documentation of the dissolved fund for at least 10 years, in accordance with the archive regulations | | retention_years_min=10
+43.1 | d | FUND | is organised to collect money by contribution payers' pension contributions and to invest it with the aim of increasing the value of the fund's assets
+43.2 | o | MC | manages the voluntary pension fund in accordance with this Law
+43.3 | d | FUND | is a fund of a special kind, that is, separate property without legal personality
+43.5 | p | FUND | may be an open fund, which accepts membership applications from any person who resides in BiH and accepts the voluntary pension programme | the article prints no st. 4
+43.6 | p | FUND | may be a closed fund, founded for the needs of certain employers and trade unions | | | Dobrovoljni penzijski fond može...poslodavaca i sindikata
+43.6 | o | CF | must be managed by a management company and must offer one or more voluntary pension programmes under this Law | | | njime mora
+43.7 | p | MC | may organise one or more voluntary pension programmes
+44.1 | d | FUND | its assets are owned by the fund members in proportion to their share in the assets
+44.2 | d | FUND | its assets are separate from the assets of the management company
+44.3 | o | FUND | its assets must be kept on an account with the depositary bank
+44.4 | x | ANY | the fund's assets must not be subject to enforced collection, pledge or mortgage, be included in the liquidation or bankruptcy estate of the management company, depositary bank or others, or be used to settle obligations of a member or others towards third persons
+44.5 | c | MC | exercises the voting right from shares that are assets of the fund it organises and manages | | | Pravo glasa na...tim fondom.
+44.5 | o | MC | must use the voting right from the fund's shares only in the interest of the fund members | | | Društvo za upravljanje će
+%45.1 | o | MC | invests the fund's assets to increase the total return for the members in accordance with the principle of {} | PASS
++ a | safety of the fund's assets: the portfolio holds securities of issuers with a high credit rating
++ b | diversification of the portfolio: it holds securities that differ by kind, issuer and other features
++ c | suitable liquidity: the portfolio holds securities that can be bought and sold quickly and efficiently at a relatively even and stable price
+45.2 | o | MC | its rules of operation set the fund's investment policy
+%45.3 | o | MC | the investment policy sets {}
++ a | how the principles of st. 1 are carried out
++ b | the largest and smallest part of the fund's assets that may be invested in particular securities and real estate | as printed: "u pojedine vrijednosni papiri"
++ c | the largest part of the fund's assets that may be invested in cash deposits
++ d | the bodies of the management company that decide on investments and the procedure for such decisions
++ e | how the investment policy is changed
+45.4 | o | MC | the assets must be invested in the best interest of the fund members | PASS
+45.5 | o | MC | must ensure that the assets are invested only in the interest of the fund members | a potential conflict of interest exists
+45.6 | o | INS | assets covering technical reserves must also be invested in accordance with st. 1 to 5 | the text names no actor; that the insurance company is meant is our reading
+46.1.ta | p | FUND | its assets may consist only of the assets of st. 1, among them transferable securities or money market instruments 1) listed or traded on a regulated market under the capital market regulations in BiH, a member state and/or an OECD member state | | | prenosivih vrijednosnih papira ili...državi članici OECD-a i
+46.1.ta | p | FUND | its assets may consist only of the assets of st. 1, among them transferable securities or money market instruments 2) traded on another regulated market in BiH, a member state and/or an OECD member state that operates regularly, is recognised and is open to the public | points 1 and 2 are joined by 'i' (and) | | kojima se trguje na drugom
+46.1.tb | p | FUND | its assets may consist only of the assets of st. 1, among them recently issued transferable securities | 1) the issue prospectus includes the obligation that the issuer will apply for listing on a stock exchange or another regulated market that operates regularly, is recognised and is open to the public; 2) the investment is provided for in the fund's prospectus; 3) the listing is carried out within one year of the issue, otherwise the securities are deemed unlisted | listing_deadline_years=1
+46.1.tc | p | FUND | its assets may consist only of the assets of st. 1, among them units or shares of investment funds approved in BiH, a member state or an OECD member state | 1) the investment funds are approved by the Commission or the competent body of a member or OECD state with which cooperation with the Commission is ensured, and supervision and investor protection equal those of the investment funds regulation; 2) rules on separation of assets, borrowing, lending and uncovered sale equal the requirements of that regulation; 3) their business is reported in half-yearly and audited annual reports; 4) their prospectus provides that at most 10% of their assets in total may be invested in units or shares of other investment funds | percent_max_in_other_funds=10
+46.1.td | p | FUND | its assets may consist only of the assets of st. 1, among them bank deposits repayable on demand and maturing in at most 12 months | the bank has its registered seat in BiH, a member state or an OECD member state; supervision of the bank and depositor protection equal those under the banking regulation | maturity_months_max=12
+46.1.te | p | FUND | its assets may consist only of the assets of st. 1, among them derivative financial instruments traded on the regulated markets of tač. a or outside them (unlisted OTC derivatives) | 1) the underlying assets are instruments of tač. a and b, financial indices, interest rates, exchange rates or currencies in which the fund may invest under its prospectus and this Law; 2) the counterparties in OTC transactions are institutions under prudential supervision in categories the Commission's rulebook of st. 7 prescribes; 3) OTC derivatives are valued daily, reliably and verifiably and can at any moment be sold, liquidated or closed by an offsetting transaction at fair value at the fund's request; 4) the fund's prospectus provides for such investment and shows its effect on the fund's risk | | | čl. 46 st. 7
+46.1.tf | p | FUND | its assets may consist only of the assets of st. 1, among them money market instruments not traded on the regulated markets of tač. a | 1) issued or guaranteed by BiH, the Federation, RS, Brčko District, local self-government units in BiH or other legal persons guaranteed by them under the public debt regulation, a member state, its local or regional self-governments, the central bank of a member or OECD state, the European Central Bank, European Union, European Investment Bank or a public international body to which a member or OECD state belongs | | instrumenata tržišta novca kojima...članica OECD-a
+46.1.tf | p | FUND | its assets may consist only of the assets of st. 1, among them money market instruments not traded on the regulated markets of tač. a | 2) issued by a company whose securities are traded on the regulated markets of tač. a | | izdalo ih je društvo...ovog stava
+46.1.tf | p | FUND | its assets may consist only of the assets of st. 1, among them money market instruments not traded on the regulated markets of tač. a | 3) issued or guaranteed by an entity under prudential supervision of a competent body of a member state, or subject to or meeting the supervision rules of an OECD member state's supervisory body | | izdao ih je
+46.1.tf | p | FUND | its assets may consist only of the assets of st. 1, among them money market instruments not traded on the regulated markets of tač. a | 4) issued by another person with the Commission's approval; investments in them enjoy investor protection equal to that of points 2 or 3; the issuer is a company with capital and reserves of at least 20,000,000 KM that publishes its annual reports under the accounting regulations, or an entity that finances a group including a company with listed shares, or an entity whose business is financing securitisation vehicles that use bank credit lines | capital_and_reserves_km_min=20000000 | izdalo ih je drugo lice
+46.1.tg | p | FUND | its assets may consist only of the assets of st. 1, among them money on the fund's account with the depositary, and on other accounts where needed to carry out investments
+46.1.th | p | FUND | its assets may consist only of the assets of st. 1, among them other kinds of assets that arose from the assets of tač. a to g
+46.1.ti | p | FUND | its assets may consist only of the assets of st. 1, among them real estate in the territory of BiH
+46.2 | p | FUND | may invest in land, buildings (business, residential, mixed, farm and other) and separate parts of buildings entered in the public books on real estate | the transfer of ownership is not restricted; no pledge, usufruct, right of use, right of habitation or real burden exists on them
+46.3 | o | MC | the fund's real estate is entered in the books of st. 2 as property of the fund with the name of the management company, and recorded with the depositary bank | PASS
+46.4 | o | authorised appraiser (ovlašteni procjenilac) | must appraise the value of real estate in which the fund's assets are invested | | | Vrijednost nekretnina...procjenilac.
+46.4 | o | MC | the real estate must be insured against all risks as long as the fund owns it | PASS | | Nekretnine moraju
+46.5 | x | MEM | has no right of pre-emption in the sale of real estate
+46.6 | c | COM | regulates the manner and frequency of appraising the assets of st. 1 tač. i in detail | as printed: "iz stava (1) tačka i) ovog zakona" | | | =čl. 46 st. 1 tač. i
+46.7 | o | COM | sets in more detail the permitted investments, the markets it considers regulated, the institutions considered counterparties and the money market instruments in which investment is allowed
+47.ta | x | FUND | must not invest more than 10% of its net asset value in transferable securities or money market instruments of one issuer | except points 1 to 3 of tač. a | percent_max=10 | najviše 10% neto vrijednosti imovine fonda može biti uloženo u prenosive vrijednosne papire ili instrumente tržišta novca jednog izdavaoca
+47.ta | x | FUND | the sum of its investments in all issuers in which it invested more than 5% each must not exceed 40% of its net asset value | the securities or instruments of one issuer exceed 5% of the net asset value; the instruments of points 1 and 2 are not counted (tač. b) | percent_above=5; percent_max=40 | pod uslovom da ako je...40% neto vrijednosti imovine fonda | čl. 47 tač. b
+47.ta | p | FUND | 1) may invest without limit in transferable securities or money market instruments issued or guaranteed by BiH, the Federation, RS or a local self-government unit in BiH under the public debt regulation, a member state or its local or regional unit, an OECD member state or a public international body to which a member or OECD state belongs | the prospectus and promotional content clearly name the member states, units or international bodies in whose instruments the fund may invest more than 35% of net assets; the fund's assets consist of at least six different securities or instruments; no single security or instrument exceeds 30% of net assets; as printed: the last indent cites "tačke b) podtačke 1) prve alineje ovog članka" | percent_above_to_disclose=35; count_min_different_instruments=6; percent_max_single_instrument=30 | u prenosive vrijednosne papire ili instrumente tržišta novca čiji je...30% neto vrijednosti imovine fonda | =čl. 47 tač. b
+47.ta | x | FUND | 2) must not invest more than 25% of its net asset value in bonds approved by the Commission and issued by banks seated in BiH or a member state under special public supervision protecting the investors | | percent_max=25 | najviše 25% neto...u te obveznice.
+47.ta | o | bank issuing the bonds | the proceeds of such bonds must be invested under a special regulation in assets that until maturity allow the obligations from the bonds to be met and that would be used first to pay the principal and accrued interest in case of default | | | Sredstva od izdavanja...iz tih obveznica.
+47.ta | x | FUND | the total of its investments in such bank bonds that each exceed 5% must not exceed 80% of its net asset value | more than 5% of net assets is invested in such bonds of one issuer | percent_above=5; percent_max=80 | Ako je više od 5%...80% neto vrijednosti imovine fonda
+47.ta | x | FUND | 3) must not invest more than 10% of its net asset value in securities or money market instruments whose issuers are persons forming connected companies under the company regulation and this Law | | percent_max=10 | najviše 10% neto vrijednosti imovine fonda može biti uloženo u vrijednosne papire...i ovog zakona.
+47.ta | d | ANY | persons forming connected companies count as one person in calculating the limit of tač. e | | | Lica koja čine povezana društva u
+47.tb | d | FUND | the securities and instruments of tač. a points 1 and 2 are not included in the calculation of the 40% limit of tač. a | | percent=40
+47.tc | x | FUND | must not invest more than 5% of its net asset value in deposits with one and the same bank | | percent_max=5
+47.td | x | FUND | its exposure to counterparty risk in transactions with unlisted (OTC) derivatives must not exceed 5% of its net asset value | | percent_max=5
+47.te | x | FUND | the total of its investments in securities or money market instruments of one person, deposits with that person and exposures from OTC derivative transactions with that person must not exceed 15% of its net asset value | | percent_max=15
+47.tf | x | FUND | must not invest more than 10% of its net asset value in units or shares of the investment funds of čl. 46 st. 1 tač. c | | percent_max=10
+47.tg | d | FUND | investments in units or shares of investment funds are not included in calculating the limits of tač. a to e
+47.th | x | MC | it or the other company must not charge an entry or exit fee when the fund invests in units or shares of investment funds | the investment funds are managed by the same management company or one connected with it by common management, control or a significant direct or indirect mutual holding
+47.ti | o | MC | the fund's prospectus must clearly state the maximum management fee that can be charged from the assets of the investment funds in which it intends to invest, and the audited annual reports the maximum percentage of the management fee charged from the assets of the fund and of the investment fund | the fund invests in units or shares of investment funds; PASS
+47.tj | x | CF | must not invest more than 5% of its net assets in transferable securities or money market instruments issued by its sponsor | except bonds of BiH, the Federation or RS and/or a member state | percent_max=5 | ulaganja zatvorenog fonda...imovine fonda.
+47.tj | x | CF | must not invest more than 10% of its net assets in undertakings belonging to the same group | the sponsor belongs to a group; except bonds of BiH, the Federation or RS and/or a member state | percent_max=10 | Ako pokrovitelj...istoj grupi.
+47.tj | o | CF | investments in the sponsoring undertakings must be prudent and suitably diversified | the closed fund has several sponsors | | Ako zatvoreni fond...diverzificirana.
+47.tj | d | CF | the investments of tač. j do not include investments in bonds of BiH, the Federation or RS and/or a member state | | | Izuzetno, ulaganja
+47.tk | x | FUND | must not acquire more than 1) 10% of the voting shares of one issuer | except instruments issued or guaranteed by the issuers of point 6 | percent_max=10 | 10% dionica s pravom
+47.tk | x | FUND | must not acquire more than 2) 10% of the non-voting shares of one issuer | except instruments issued or guaranteed by the issuers of point 6 | percent_max=10 | 10% dionica bez prava
+47.tk | x | FUND | must not acquire more than 3) 10% of the debt securities of one issuer | except instruments issued or guaranteed by the issuers of point 6 | percent_max=10 | 10% dužničkih
+47.tk | x | FUND | must not acquire more than 4) 25% of the units or shares of a single investment fund | | percent_max=25 | 25% udjela
+47.tk | x | FUND | must not acquire more than 5) 10% of the money market instruments of one issuer | except instruments issued or guaranteed by the issuers of point 6 | percent_max=10 | 10% instrumenata
+47.tk | d | FUND | 6) the limits of tač. k do not apply to transferable securities and money market instruments issued or guaranteed by BiH, the Federation or RS, a member state, an OECD member state or public international bodies to which a member state belongs | | | ograničenja iz ove tačke ne
+47.tk | p | FUND | 7) may disregard the limits of points 3, 4 and 5 at the moment of acquisition | the total number or value of the instruments in circulation cannot then be calculated | | ograničenja iz podtačaka
+47.tl | x | FUND | its total exposure to financial derivatives must in no case exceed its net asset value | | percent_max=100 | ukupna izloženost fonda...imovine fonda.
+47.tl | o | MC | the exposure is calculated taking into account the current value of the underlying assets, counterparty risk, future market movements and the time available to liquidate positions | PASS | | Izloženost se izračunava...pozicija.
+47.tl | p | FUND | may invest in derivative financial instruments in accordance with its investment policy and limits | the total exposure to the underlying assets does not exceed the limits of čl. 47; as printed: "ograničenjima iz tačke 1. ovog stava" | | Fond može ulagati...iz ovog člana.
+47.tl | o | MC | a derivative embedded in a transferable security or money market instrument is taken into account in calculating the investment limits | PASS | | Kada prenosivi
+47.tm | x | FUND | its total investments in real estate must not exceed 30% of its assets | | percent_max=30
+47.tn | x | FUND | must not invest in precious metals or certificates representing them, nor create exposure to precious metals and other commodity exchanges
+48 | p | MC | may use techniques and instruments connected with transferable securities and money market instruments | for the efficient management of the fund's portfolio
+%49.1 | x | FUND | together with other funds managed by the same management company must not hold in total more than {} | except debt securities and money market instruments of the issuers of st. 2 | | | čl. 49 st. 2
++ a | 25% of the voting shares of one and the same issuer | | | | percent_max=25
++ b | 10% of the non-voting shares of one and the same issuer | | | | percent_max=10
++ c | 10% of the debt securities issued by one and the same issuer | | | | percent_max=10
++ d | 25% of the units of a single investment fund | | | | percent_max=25
++ e | 10% of the money market instruments issued by one and the same issuer | | | | percent_max=10
+49.2 | d | FUND | the limits of st. 1 do not apply to debt securities and money market instruments issued by BiH, the Federation or RS, a member state, an OECD member state or international public organisations of which such a state is a member
+50.1 | p | OF | may borrow money from third persons up to 5% of its net asset value in total, only through repo deals and sale and repurchase transactions and for not longer than three months | | percent_max=5; period_months_max=3
+50.2 | p | OF | may lend to third persons at most 5% of its net asset value and at most 50% of each single investment | | percent_max=5; percent_max_of_single_investment=50 | Najviše 5%...trećim licima.
+50.2 | o | OF | may lend its assets only on a written contract or within organised securities lending systems working in the settlement system | | | Imovina otvorenog fonda može...poravnanje i namiru.
+50.2 | p | OF | may lend only for the exclusive benefit of the open fund, to increase its return, without an undue increase of risk | | | Pozajmljivanje je...rizika.
+50.2 | o | OF | the lent securities must be suitably secured by collateral | | | U tom smislu...kolateralom.
+50.2 | o | OF | the loan contracts must contain a provision allowing the lent securities to be withdrawn on call within 15 working days | | deadline_working_days=15; deadline_from=the call | Ugovori o zajmu
+50.3 | p | CF | may borrow money from third persons up to 5% of its net asset value in total, only to secure liquidity and for not longer than three months | | percent_max=5; period_months_max=3
+%51.1 | p | MC | may use financial derivatives in its own name and for the account of the fund only for {}
++ a | protecting the fund's assets
++ b | efficient management of the fund's assets and liabilities
+51.2.ta | x | MC | the total exposure to financial derivatives must not exceed the fund's net asset value | when contracting financial derivatives | percent_max=100
+51.2.tb | o | MC | the underlying assets of a financial derivative must be assets permitted for the fund's investments under čl. 46 | when contracting financial derivatives
+51.2.tc | x | MC | the exposure to one person from derivatives contracted with that person must not exceed 10% of the fund's net asset value | when contracting financial derivatives | percent_max=10
+51.2.td | x | MC | must not by investing in derivatives or instruments of čl. 46 st. 1 with an embedded derivative create an exposure exceeding the investment limits of the investment strategy, the prospectus, this Law or the Commission's bylaws, nor an exposure to the assets of čl. 54 | when contracting financial derivatives
+52.1 | o | MC | the fund's assets must be invested so that their currency matches the fund's obligations | PASS
+52.2 | o | CF | at least 70% of its net asset value must be invested in assets traded or settled in the currency in which pensions of voluntary pension insurance based on individual capitalised savings are paid | | percent_min=70
+53.1 | o | COM | prescribes additional limits for the funds' investments, conditions and limits for the techniques and instruments, dealing with the funds' assets and the calculation of exposure | as printed: techniques and instruments "iz člana 47.", which are regulated in čl. 48 | | | čl. 48
+53.2 | c | COM | may prohibit or additionally limit investments in particular forms of assets | a significant disturbance on the financial market endangers the value of the fund's assets
+54.ta | x | FUND | its assets must not be invested in assets that are inalienable by law or encumbered or pledged to secure claims
+54.tb | x | FUND | its assets must not be invested in securities issued by the fund's depositary, any shareholder of the management company or a person connected with them | except securities issued by BiH, the Federation or RS, a member state or OECD member state, or the sponsor of a closed fund | | vrijednosne papire izdate...navedenim licima.
+54.tb | d | FUND | the limit does not apply to securities issued by BiH, the Federation or RS, a member state or OECD member state, nor to those issued by the sponsor of a closed fund, for which the limits of čl. 47 tač. j apply | | | Navedeno ograničenje | čl. 47 tač. j
+55.1 | p | FUND | may exceed the investment limits of čl. 47 to 53 | it exercises rights of pre-emptive subscription or subscription arising from transferable securities or money market instruments among its assets
+*55.2 | o | MC | must bring the fund's investments into line within a reasonable period not longer than three months, making transactions primarily for that purpose, considering the members' interests and keeping any loss as small as possible | the excess over the limits of čl. 47 to 53 results from a) circumstances the company could not influence, b) the exercise of subscription rights of st. 1 or c) acquisition of the assets of čl. 46 st. 1 tač. h; except where bankruptcy or liquidation of the bank or issuer is opened | deadline_months=3
+55.3 | c | COM | may extend the period of st. 2 by three further months at the management company's request | it is in the members' interest | extension_months=3
+55.4 | o | MC | must bring the fund's investments into line at once on learning of the excess | the excess over the limits of čl. 47 to 53 results from a transaction it concluded that exceeded the limits when concluded or increased the excess, and st. 2 does not cover it | | Ako su prekoračenja...prekoračenje ograničenja.
+55.4 | o | MC | must compensate the fund for the damage so caused | | | Društvo za upravljanje dužno je fondu
+55.5 | p | FUND | may exceed the investment limits of čl. 47 to 53 in the first six months from its founding | with due respect for risk spreading and protection of the members' interests | period_months_max=6
+56.1 | x | MC | must not contract transactions in its own name and for the account of the fund with members of its management or supervisory board
+*56.2 | o | MC | must keep records of transactions for the account of the fund and submit them to the Commission without delay at its request | the counterparties are a) shareholders of the management company, b) the fund's depositary, c) the sponsor of a closed fund or d) another person connected with these persons
+56.3 | c | COM | may prohibit the management company from concluding transactions in its own name and for the account of the fund with a connected person or through one, for a period or permanently | where it finds it necessary, especially to protect the members' property interests
+56.4 | x | MC | must not give a loan or guarantee from the fund's assets to any legal or natural person
+%57.1 | o | MC | must draw up for closed funds a statement of investment principles containing at least {}
++ a | the strategic allocation of assets given the nature and duration of the pension obligations
++ b | the methods and techniques of measuring investment risk
++ c | the risk tolerance
++ d | the implemented strategies, procedures and measures for managing risks
+57.2 | o | MC | must revise the statement of st. 1 before every significant change of the investment policy, and at least every three years | | interval_years_max=3
+57.3 | o | MC | must make the statement of st. 1 available to all members and potential members of the fund and to the Commission
+57.4 | o | COM | prescribes the content and the manner and place of publishing the statement of investment principles in more detail
+58.1 | d | FUND | has a name
+58.2 | o | FUND | its name must contain the words "dobrovoljni penzijski fond"
+58.3 | x | legal person or entrepreneur | must not use the term "dobrovoljni penzijski fond" or a term derived from it in its business name, name, or the name of its product or service | unless used on the basis of this Law
+59.1 | o | MC | must submit to the Commission a separate application for the fund licence for each fund, with the documentation of čl. 11 st. 2 | it intends to organise and manage several voluntary pension funds
+59.2 | o | COM | issues the fund licence within 30 days of the application | | deadline_days=30; deadline_from=submission of the application
+60.1 | o | COM | issues the fund licence in the manner of čl. 14 st. 2
+60.2 | o | COM | keeps the Register of voluntary pension funds
+61.1 | o | FUND | has a prospectus and a short prospectus
+61.2 | o | MC | the short prospectus is used only for advertising the fund and must correspond to the content of the prospectus | PASS
+61.3 | o | MC | the prospectus must contain information from which interested persons can gain a clear picture of the fund and make a prudent decision | PASS
+61.4 | o | MC | gives the prospectus for inspection to every interested person at the person's request
+61.5 | o | MC | must submit the prospectus and short prospectus to the Commission for consent by 31 March of the current year, with data as of 31 December of the previous year | | deadline_date=31 March
+61.6 | o | MC | must submit the changed prospectus and short prospectus to the Commission for consent within eight days of the circumstances arising | significant changes occur | deadline_days=8; deadline_from=the change of circumstances
+61.7 | d | ANY | significant changes are changes by which the data in the prospectus or short prospectus depart essentially from the real state, especially changes of the rules of operation and the tariff rulebook, of the value and structure of the fund's assets, and others that essentially affect the member's precise knowledge of the fund and a sensible decision on membership | for the purposes of čl. 61
+61.8 | o | MC | must publish the short prospectus within 15 days of the consent in at least one daily newspaper distributed in the whole territory of the Federation or BiH with a circulation of at least 10,000, and on its website | | deadline_days=15; deadline_from=the Commission's consent; circulation_min=10000
+%62.1 | o | MC | the fund's prospectus contains {}
++ a | data on the fund | | | čl. 62 st. 2
++ b | data on the management company | | | čl. 62 st. 3
++ c | the business name and seat of the depositary bank
++ d | the date of issue of the prospectus
+%62.2 | o | MC | the data on the fund in the prospectus are {}
++ a | the fund's name and date of founding
++ b | the investment policy and its main risks
++ c | the minimum amount of pension contributions
++ d | the tax treatment of the fund and its members: tax rates and bases and how they are calculated
++ e | the fund's net asset value
++ f | the structure of the fund's assets: 1) the percentage of securities by kind, issuer and organised market where they exceed 1% of the total value, 2) the percentage of cash deposits by financial institution where they exceed 1% of the total value, and 3) the percentage of real estate by kind and place | | | | percent_above=1
++ g | the fund's net return under čl. 73
++ h | the fees and costs under the tariff: 1) the fee on payment of contributions, 2) the management fee for the previous year as a percentage of the assets, 3) costs of buying, selling and transferring securities, of the depositary bank and other costs for the previous year as a percentage of the assets, 4) the management fee for the current year as a percentage of the assets and 5) the maximum of the costs of point 3 for the current year as a percentage of the assets
++ i | the grounds for terminating the membership contract and the rights and obligations of the company and the members on termination
++ j | the time, place and manner of paying contributions
++ k | the time and place of publishing the value of the investment units and how they are calculated
++ l | the conditions for withdrawing and disposing of the accumulated assets
++ m | the schedule and calculation of programmed payments
+%62.3 | o | MC | the data on the management company in the prospectus are {}
++ a | its business name and seat
++ b | the names and powers of the members of its management
++ c | the business names and seats or names and addresses of shareholders with 10% or more of the capital | | | | percent_min=10
++ d | the amount of its capital
++ e | a list and the kind of all funds it manages | it manages several funds
++ f | the business name and seat of the external auditor of the company and the fund
++ g | the time and place where its acts and financial reports can be inspected
+62.4 | o | MC | the data of st. 2 tač. e to g are shown as known on the day the prospectus is submitted for consent or at the end of the month before, and in the case of čl. 61 st. 5 as of 31 December of the previous year | PASS
+62.5 | d | MC | the prospectus does not contain the data of st. 2 tač. e to g | when the fund is being organised
+62.6 | c | COM | prescribes the detailed content and standardised format of the prospectus and short prospectus
+63.1 | p | domestic or foreign natural person | may be a member of one or more voluntary pension funds
+63.2 | o | person joining the fund | signs a statement confirming full understanding of the prospectus and the fees charged
+63.3 | o | MEM | must conclude a separate membership contract for each voluntary pension fund | the same person is a member of several funds
+63.4 | d | MEM | remains a member of the fund | the member stops paying contributions
+%64 | d | PAY | the pension contribution is paid into the fund by {}
++ a | a natural person, or another natural or legal person for that person's account
++ b | the organiser, in its own name and for the account of the employee or trade union member, under the pension programme
++ c | the employer, in the name and for the account of the employee, under the membership contract between the member and the management company
+65.1 | d | MEM | membership in the fund is acquired by concluding the membership contract | | | Član dobrovoljnog penzijskog fonda postaje...ugovora o članstvu
+65.1 | o | MC | undertakes by the contract to invest the money collected as pension contributions for the member's account in the fund and to allow the accumulated assets to be withdrawn under this Law | | | kojim se društvo...ovim zakonom
+65.1 | o | MEM | undertakes by the contract to pay the pension contribution and the fees to the management company and to bear other costs | | | a član dobrovoljnog
+%65.2 | o | MC; MEM | the membership contract is concluded in standardised written form and contains at least {}
++ a | the name or business name of the contribution payer
++ b | the minimum amount of the pension contribution
++ c | the date of joining
+%65.3 | p | MC | may refuse to conclude the membership contract if {} | čl. 86 st. 3 words the same power as a discretionary right, with an exception | | | čl. 86 st. 3
++ a | its relations with the potential member are seriously disturbed (e.g. a court or other dispute exists)
++ b | there are grounds to suspect that money laundering or financing of terrorist activities was committed, attempted or could occur
+65.4 | o | MC | must inform the potential member | it refuses to conclude the membership contract
+65.5 | p | MEM | may terminate the membership contract by a written statement to the management company without giving special reasons within 15 days of the first payment to the personal account | | deadline_days=15; deadline_from=first payment to the personal account
+65.6 | o | MC | returns to the payer the amount paid less the entry fee and the fees charged to the fund's assets, corrected for the fund's return | the member terminated the contract under st. 5
+65.7 | o | MC | must make the payment of st. 6 within seven days of receiving the statement of st. 5 | | deadline_days=7; deadline_from=receipt of the statement of termination
+65.8 | c | COM | prescribes the detailed content and standardised format of the membership contract
+66.1 | d | client of the management company (klijent) | a client is a person who uses or used the management company's services, or who turned to it to use them and whom it identified as such
+66.2 | p | client of the management company (klijent) | has the right of access to all data and services that by law must be available to the client | | | Klijent društva...biti dostupni
+66.2 | o | MC | must ensure this access at the client's request | | | a društvo za
+66.3 | c | COM | prescribes the detailed conditions and manner of exercising the right of st. 2
+67.1 | p | MEM; PAY | may send a complaint to the competent body of the management company | the person considers that the management company does not keep to the obligations of the contract
+67.2 | o | MC | must answer the complainant within a period not longer than 30 days of receiving the complaint | | deadline_days=30; deadline_from=receipt of the complaint
+67.3 | p | MEM; PAY | may also submit the complaint to the Commission | the person does not receive a satisfactory answer within the period of st. 2
+67.4 | o | COM | considers the complaint of st. 3, mediates to prevent a dispute between the complainant and the management company and protects the rights and interests of those persons
+67.5 | c | COM | prescribes how the rights and interests of the persons of st. 1 are protected
+68.1 | o | MC | must keep individual accounts of the fund members
+%68.2 | o | MC | the individual accounts contain at least {}
++ a | the member's name and surname
++ b | the number of investment units the member owns
++ c | records of contributions paid and programmed payments
+68.3 | c | COM | prescribes in detail the opening and keeping of individual accounts, the giving of statements, the keeping of records on the members' investment units and the giving of data from them
+69.1 | o | MEM | must submit the transfer application to the management company that manages the existing fund | the member intends to transfer the assets of the individual account to another fund
+69.2.ta | o | MC | must within 15 days of receiving the application transfer all the assets or the stated part from the individual account | the same company organises and manages the existing and the other fund | deadline_days=15; deadline_from=receipt of the transfer application
+69.2.tb | o | MC | must within 15 days of receiving the application conclude with the other management company a contract on the transfer of all the assets or the stated part | the other fund is managed by another management company | deadline_days=15; deadline_from=receipt of the transfer application
+69.3 | o | MEM | terminates the membership contract with the existing fund and concludes one with the other fund when the assets are transferred | except where only a part of the assets is transferred
+69.4 | x | MEM | the assets on the member's account must not be transferred to a third person | except in the case of čl. 92
+69.5 | c | COM | regulates in detail how assets of an individual account are transferred from the existing fund to another
+70.ta | o | MC | must, before concluding the contract of čl. 69 st. 2 tač. b, submit to the company managing the other fund 1) a draft contract on the transfer of the assets and 2) a report on the member's assets being transferred | it manages the existing fund
+70.tb | o | MC | must submit to the depositary bank the order to transfer the assets from the individual account within eight days of concluding the contract of čl. 69 st. 2 tač. b | it manages the existing fund | deadline_days=8; deadline_from=conclusion of the contract
+71.1 | d | FUND | the value of its assets is the sum of the values of the securities in the portfolio, its real estate, its cash deposits with banks, money on the account with the depositary bank and its claims
+71.2 | o | MC | the value of the fund's assets is calculated at market value | PASS
+71.3 | d | FUND | its net asset value is the value of the assets less the amount of the obligations
+71.4 | o | MC | calculates the fund's net asset value daily and submits the data to the depositary bank that keeps the fund's account
+71.5 | o | DB | checks and confirms the calculated net asset value and submits the data to the Commission
+71.6 | c | COM | prescribes the manner and frequency of calculating the market value by category of assets and the net asset value, in accordance with internationally recognised standards
+72.1 | d | FUND | the total value of all its investment units equals its net asset value
+72.2 | o | MC | the contributions paid are converted into investment units on the day they are paid, by recording the units on the member's individual account | PASS | deadline_days=0; deadline_from=payment of the contribution
+72.3 | d | FUND | investment units may be expressed in fractions
+72.4 | c | COM | sets the uniform initial value of the investment unit for all funds
+%72.5 | p | acquirer of an investment unit (stjecalac) | has the right to {}
++ a | withdraw and dispose of the accumulated assets
++ b | a proportional part of the investment return
++ c | a proportional part of the fund's assets | the fund is dissolved
++ d | other rights under this Law
+72.6 | x | acquirer of an investment unit (stjecalac) | has no voting right on that basis
+72.7 | o | MC | the investment unit is recorded on the member's individual account as an electronic record in its information system | PASS
+72.8 | o | MC | publishes at least once a week the value of the investment units calculated for each day of the previous period in a daily newspaper distributed in the whole territory of the Federation or BiH with a circulation of at least 10,000, and daily on its website or the fund's | | times_per_week_min=1; circulation_min=10000
+73.1 | o | MC | must publish the fund's return at the latest 15 days after the end of the quarters ending 31 March, 30 June, 30 September and 31 December | except for the first year of operation (st. 4) | deadline_days=15; deadline_from=end of the quarter | | čl. 73 st. 4
+73.2 | o | MC | the return is calculated for the last 12 months up to the day of publication, and cumulatively for five years and from the start of operation | PASS | period_months=12; cumulative_period_years=5
+73.3 | o | MC | the return is calculated as net return, after deducting fees and costs | PASS
+73.4 | x | MC | the investment returns during the whole first year of the funds' operation are not advertised | PASS
+73.5 | o | MC | the return is published in at least one daily newspaper distributed in the whole territory of the Federation or BiH with a circulation of at least 10,000, and on the website of the management company or the fund | PASS | circulation_min=10000
+73.6 | c | COM | prescribes how the fund's return is calculated, including the rounding principles
+74.1 | x | MC | must not offer privileges with the aim of concluding a membership contract | except benefits from waiving its own income (st. 2) | | | čl. 74 st. 2
+74.2 | d | MC | privileges do not include benefits it offers by waiving part or all of the income it earns or is entitled to
+74.3 | x | MC | must not offer privileges to an employer or a person connected with the employer to encourage employees to join a particular pension programme
+74.4 | x | MC | must not offer privileges to a trade union or other form of organisation of employees to encourage its members to join a particular fund
+75.1 | p | MC; INT; employees of the management company; persons connected with them | only they may advertise the fund the company manages and publicly call for the conclusion of membership contracts | with the Commission's prior consent to the text of the advertisement or public call
+75.2 | x | MC; INT; employees of the management company; persons connected with them | the text of the advertisement or call must not contain inaccurate information or information that can create a false picture of the investment conditions and the fund's business
+75.3 | o | MC; INT; employees of the management company; persons connected with them | a copy of the material to be published is enclosed with the application for consent of st. 1 | PASS
+75.4 | o | COM | issues the decision consenting to the publication within 15 days of receiving the application | it finds the legal conditions met | deadline_days=15; deadline_from=receipt of the application | Komisija, najkasnije...utvrđeni zakonom.
+75.4 | d | COM | consent is deemed given | the Commission does not give consent within the period | | Ukoliko Komisija
+75.5 | p | MC; INT; employees of the management company; persons connected with them | may advertise by comparison only if it is concrete, objective, true and complete
+75.6 | o | MC | must give a clear picture of the fund it advertises and of the other voluntary pension funds | it compares the fund with other funds
+75.7 | c | COM | regulates the advertising of voluntary pension funds and its minimum elements in detail
+76.1 | p | MC | may directly or through intermediaries provide information on membership in the fund, otherwise inform interested persons of the fund's business and distribute prospectuses
+76.2 | c | COM | sets the kinds of financial institutions that may be intermediaries
+76.3 | o | MC; INT | the management company answers, besides the intermediaries, for the acts of and the damage caused by intermediaries in providing these services
+76.4 | c | COM | keeps records of intermediaries, regulates how they are kept and regulates in detail the conditions for consent to act as intermediary in providing the information of st. 1
+%77.1 | o | MC | must send each fund member once a year, by 31 March for the previous year, as of the last day of that year, a notice of {} | | reports_per_year_min=1; deadline_date=31 March
++ a | the dates and amounts of contributions paid
++ b | the number of investment units the member owns and their individual value when the contribution was paid
++ c | the service fees paid from the member's account
++ d | the value of the fund's assets
+77.2 | o | MC | must send the member the notice of st. 1 within three days of the request | at the member's request | deadline_days=3; deadline_from=submission of the request
+77.3 | p | MC | may send the data of st. 1 to the employer instead of the employee | the employer signed a contract with the management company on paying contributions for its employees | | Ako poslodavac...umjesto zaposlenom.
+77.3 | o | EMP | is responsible for forwarding the information to the employees who are fund members in the shortest possible time | the data are sent to the employer | | U tom slučaju
+78.1 | p | FUND | may be divided, and two or more funds may merge by acquisition or merge | with the Commission's prior approval
+78.2 | p | CF | may be transformed into an open fund | with the Commission's prior approval | | Zatvoreni dobrovoljni...odobrenje Komisije.
+78.2 | x | OF | must not be transformed into a closed fund | | | Otvoreni dobrovoljni
+78.3 | x | FUND | must not merge by acquisition, merge, be divided or transformed | the status change weakens the economic position of the members of the funds taking part
+78.4 | o | CF | must undergo a status change | it has one sponsor; bankruptcy or liquidation of the sponsor is opened, the sponsor ceases to exist or a reason arises that permanently prevents payments to the members | | Ako zatvoreni...zatvorenog fonda.
+78.4 | o | CF | the Commission's prior approval of the status change is needed here too | | | Prethodno odobrenje
+78.5 | o | COM | prescribes in more detail the procedure, conditions and manner of carrying out the funds' status changes
+79.1 | d | FUND | a merger by acquisition is possible only by transferring all the assets of one or more funds (transferring fund) to another existing fund (acquiring fund)
+79.2 | d | FUND | a merger is possible only by transferring all the assets of two or more funds (transferring funds) to a new fund created by the merger (acquiring fund) | | count_min=2
+79.3 | p | FUND | several transferring funds but only one acquiring fund may take part in a merger by acquisition or merger | | count_acquiring=1
+79.4 | d | FUND | the transferring fund ceases to exist without liquidation, and all its assets, rights and obligations pass to the acquiring fund | the merger by acquisition or merger is carried out
+79.5 | d | MC | the company managing the acquiring fund enters, in its own name and for the account of that fund, all legal relations of the company that managed the transferring fund
+79.6 | o | FUND | the net asset value of the acquiring or new fund must be at least equal to that of the transferring fund, or the sum of those of the transferring funds, before the status change | after a merger by acquisition or merger
+79.7 | o | FUND | the total value of all units a member holds in the acquiring or new fund must be at least equal to the total value of the units the member held in the transferring fund before the status change | after a merger by acquisition or merger
+80.1 | d | FUND | may be divided by transferring all its assets to two or more funds with its ending (razdvajanje), or a part of its assets to two or more funds without its ending (odvajanje) | | count_min=2
+80.2 | d | FUND | may be divided into two or more existing funds (division by acquisition) or two or more funds founded for the division (division by founding) | | count_min=2
+80.3 | p | OF | may be divided only into two or more open funds | | count_min=2 | Otvoreni dobrovoljni...penzijska fonda
+80.3 | p | CF | may be divided into open and closed funds | | | dok se zatvoreni
+80.4 | o | FUND | the net asset value of the acquiring or new funds must be at least equal to that of the divided fund before the status change | after a division with ending of the fund (razdvajanje)
+80.5 | o | FUND | the total value of all units a member holds in the funds that received the assets must be at least equal to the total value of the units the member held in the divided fund before the status change | after a division
+81.1 | o | MC; INT; INS | must act in accordance with the regulation on prevention of money laundering and financing of terrorist activities, its implementing acts and the Commission's implementing regulations, and ensure that all their business is done so | | | | law on prevention of money laundering and financing of terrorist activities
+81.2 | o | MC; INT; INS | must adopt effective internal programmes setting the procedures for checking clients, assessing risk and recognising clients and transactions with grounds to suspect money laundering or financing of terrorist activities
+81.3 | x | MC; INT; INS | must not establish a business relationship or carry out a transaction | the client's identity cannot be established or verified and the client cannot be monitored; as printed: "obveznik" | | U slučaju kada...obaviti transakciju
+81.3 | o | MC; INT; INS | must end all existing business relationships with the client | the client's identity cannot be established or verified and the client cannot be monitored; as printed: "obveznik" | | odnosno mora
+81.4 | o | MC; INT; INS | inform the Financial Intelligence Department of the State Investigation and Protection Agency (FOO) of refusing or ending the business relationship and refusing the transaction, and send it all data collected on the client or transaction | the case of st. 3
+82.1 | p | EMP; employers' association; professional association; trade union | may organise a pension programme and conclude a contract with a management company | | | Poslodavac, udruženje...društvom za upravljanje
+82.1 | o | ORG | undertakes by the contract to pay pension contributions for the account of the employees or trade union members (programme members) and the fee for the services to the management company | | | kojim se organizator...usluge društvu za upravljanje
+82.1 | o | MC | undertakes by the contract to invest the money collected and to allow the programme members to withdraw and dispose of the accumulated assets | | | a društvo za upravljanje se
+82.2 | p | EMP | may organise a pension programme only for its own employees
+82.3 | x | ORG | must not be a person connected with the management company
+82.4 | p | EMP; employers' association; professional association; trade union | may organise a pension programme and conclude contracts with several management companies | it offers its employees or members the choice of membership in the funds managed by the companies with which the contracts are concluded
+82.5 | p | ORG | several organisers may organise or join one pension programme
+%82.6 | p | CF | may accept membership applications only from persons who are {} | the fund was founded as a closed fund
++ a | employees of the employer that is the fund's sponsor
++ b | members of the trade union that is the fund's sponsor
+%83.1 | o | ORG; MC | the contract on the pension programme is concluded in written form and contains at least {}
++ a | the business name of the management company
++ b | the date in the current month by which the employer pays the contribution for the previous month
++ c | the amount of the contribution per programme member, nominal or as a percentage
++ d | the name, surname, address and identity number (JMB) of the programme members
++ e | the date and place of conclusion and the signatures of the parties
+83.2 | o | MC | must establish the identity of the programme members when concluding the contract on the pension programme
+84 | o | EMP | must send the management company a notice of the end of the employment of a programme member
+85.1 | o | ORG | must ensure the employees equal conditions for membership in the pension programme
+85.2 | x | ORG; MC | must not, directly or indirectly, act contrary to the equal treatment of women and men or make possible an inequality based on sex in the rights from supplementary pension insurance
+%85.3 | d | ORG; MC | the inequality of st. 2 concerns in particular {} | based on sex; the article prints two paragraphs (3): this is the first | | | čl. 85 st. 2
++ a | acquiring membership in the fund
++ b | compulsory or voluntary membership in the fund
++ c | different conditions for acquiring membership in the fund
++ d | a different length of membership needed to exercise rights
++ e | different conditions when membership is interrupted as to keeping or using rights under this Law, in case of maternity leave or raising children
++ f | different conditions or provisions applying only to members of the same sex as to expected rights after membership ends
++ g | setting different amounts of the pension
++ h | setting different amounts of the workers' contributions
++ i | setting different amounts of the employers' contributions | except in closed funds where the purpose is to equalise or nearly equalise the final pension for both sexes
++ j | setting different amounts of the employer's contribution | printed beside tač. i, which has an exception for closed funds | | čl. 85 st. 3 tač. i
++ k | different criteria applying only to workers of one sex as to guaranteeing or keeping the right to deferred pensions after the worker leaves the pension programme
+85#4 | p | ORG | may together with the programme members pay contributions into the fund for the members' account | the article prints two paragraphs (3): this is the second
+85.5 | x | EMP | must not deduct the pension contribution for the pension programme from pay without the employees' approval | PASS
+85.6 | x | ORG; EMP | membership in the pension programme must not be a condition for employment or for membership in a trade union or other forms of organisation of employees | PASS
+86.1 | d | MEM | a person becomes a member of the fund by signing the contract with the management company | | | Osoba postaje...društvom za upravljanje.
+86.1 | d | MEM | accepts by signing the membership contract the rules of the pension fund, or the rules of the pension programme when joining one | | | Potpisivanjem ugovora
+86.2 | d | LAW | the provisions of čl. 86 apply whether or not the employer's predetermined pension fund is concerned
+86.3 | p | MC | has the discretionary right to refuse membership in the pension fund it manages | except where the person joins a pension programme in a predetermined pension fund
+87.1 | o | MC | uses the same form of membership contract for all members of the pension fund
+87.2 | o | MC | provides the member with a copy of the contract after it is signed
+87.3 | o | EMP | must provide the necessary documents to the employees or members | the pension programme was set up by the employer under a contract with the management company as described in čl. 82 to 93
+88 | o | EMP; employee (zaposlenik) | must join by signing the membership contract of čl. 65, which must state that the person joined a pension programme within the pension fund | it joins a pension programme within a pension fund
+89 | p | employee who is a fund member (zaposlenik) | may remain a member of the pension fund, but must conclude a new membership contract or transfer the account under čl. 69 | the employee's employment with the employer ends | | Ako zaposlenik prekine...ovog zakona.
+89 | x | MC | must not refuse such a request | | | Društvo za upravljanje penzijskim
+90.1 | o | MC | the rules of the pension fund set the minimum contribution a member may pay | PASS | | U pravilima penzijskog...član penzijskog fonda.
+90.1 | p | MEM | may pay a higher contribution | | | Članu penzijskog fonda
+90.2 | o | MC | the rules of the pension programme set the minimum contribution an employer may pay in the name of the member under the programme | PASS | | U pravilima penzijskog...programu.
+90.2 | x | persons other than fund members and employers | must not pay contributions into the pension fund | another rule on who may pay: čl. 3 tač. g and čl. 64 | | Osim članova | čl. 3 tač. g; čl. 64
+90.3 | o | MC | must take all measures provided for by this and other laws, in the members' interest, to ensure that employers meet the obligation to pay contributions into the pension programme | | | Društvo za upravljanje penzijskim...poslodavaca.
+90.3 | p | MC | may legally represent the interests of the members without their consent | the obligations are not met | | U slučajevima
+91 | d | MEM | remains a member of the pension fund and keeps the same rights as the other members | the member temporarily stops paying contributions
+92.1 | o | MC | the assets accumulated on the member's account are distributed under the member's written statement in accordance with the membership contract | the member dies before retirement; PASS
+92.2 | d | ANY | the assets accumulated on the account are subject to probate proceedings | the member died before retirement and there is no written statement of st. 1
+93.1 | d | MEM | does not acquire rights to the whole amount accumulated on the account before meeting the conditions for retirement | the acquisition of rights is set by this Law
+93.2 | x | ANY | the amount accumulated on the member's account must not be subject to enforcement, including court enforcement, nor part of the property taken in liquidation
+93.3 | x | MEM | the amount accumulated on the member's account must not be transferred or pledged | as printed without an exception: compare the transfers of čl. 69 and 92 | | Iznos kumuliran...zaloga. | čl. 69; čl. 92
+93.3 | d | ANY | every claim on that basis is void | | | Svako potraživanje
+%94.1 | o | DB | may be a bank registered in the Federation that meets the condition: {} | together with the other items
++ a | it holds the Commission's licence for depositary work
++ b | it has no employees or members of the management or supervisory board who are members of the management or supervisory board or employees of the company managing the pension fund whose assets are entrusted to it
++ c | it has no members of the management or supervisory board or employees in persons connected with the company managing the pension fund whose assets are entrusted to it
++ d | it meets the other conditions set by a special regulation of the Commission
+95.1 | o | MC | must conclude a contract with a depositary bank on depositary services, separately for each fund, within eight days of receiving the decision on entry in the register of business entities or of obtaining the fund licence | | deadline_days=8; deadline_from=receipt of the decision on entry in the register, or the fund licence
+95.2 | o | DB | undertakes by the contract to open and keep the fund's account and perform the work of čl. 97 | | | Ugovorom iz stava (1)...članom 97. ovog zakona
+95.2 | o | MC | undertakes by the contract to pay the fee to the depositary bank | | | a društvo za upravljanje se
+95.3 | o | DB | depositary services for a fund are performed by one depositary bank only | | count=1
+95.4 | p | DB | may work for several voluntary pension funds
+95.5 | x | DB | must not be a person connected with the management company
+95.6 | o | MC | submits to the Commission a copy of the concluded contract of st. 1 and copies of its amendments
+95.7 | o | COM | must approve the choice and the change of the depositary bank
+95.8 | o | COM | prescribes special conditions and rules for depositary work for voluntary pension funds and the maximum fees for depositary services
+%96.1 | o | DB; MC | the contract on depositary services must cover {}
++ a | the work and responsibility of the depositary bank
++ b | how the obligations are performed
++ c | the fee for depositary services and the calculation of costs
++ d | the conditions and manner of terminating the contract
++ e | other elements the Commission prescribes | as printed: "ostale elementima"
+96.2 | o | DB | is liable for damage resulting from not performing or improperly performing the contracted work
+96.3 | x | DB; MC | the liability of st. 2 must not be limited or excluded by the contract on depositary services or by entrusting the depositary's duties to another | | | Odgovornost iz...drugom licu.
+96.3 | d | DB; MC | every such attempt is void | | | Svaki takav
+%97.1 | o | DB | performs the service: {}
++ a | opens and keeps the accounts of the fund's securities with the Securities Registry in the Federation in its own name and for the account of the fund members (purpose account)
++ b | opens the fund's cash account, collects pension contributions, transfers the fund's cash to deposits and pays out the accumulated assets for each member
++ c | informs the management company of necessary corporate actions connected with the fund's assets
++ d | carries out the management company's orders to buy and sell assets | the orders are not contrary to the law and the fund's prospectus
++ e | checks, confirms and reports daily to the Commission the fund's net asset value and the value of the investment unit calculated by the management company, and at its request submits other data on the fund's assets
++ f | checks the fund's return calculated by the management company
++ g | informs the Commission of irregularities noticed in the management company's business at once on noticing them
++ h | informs the management company of orders carried out and other actions taken on the fund's assets
++ i | files with the Commission and other competent authorities, in the fund's name, submissions against the management company for damage caused to the fund
++ j | performs other work it is authorised for by the contract with the management company | the work accords with this Law and the law on the securities market | | law on the securities market
+97.2 | c | COM | regulates in detail the frequency, manner and standard form of the depositary bank's reports and how differences between the management company's and the depositary bank's calculations of the net asset value, the unit value and the return are reconciled
+98.1 | o | MC; DB | must inform the other party at least 30 days before terminating the contract | it intends to terminate the contract of čl. 95 st. 1 | deadline_days_before=30
+98.2 | d | MC; DB | the contract is deemed terminated at the moment the contract with the new depositary bank is concluded
+98.3 | o | DB | informs the Commission of the termination of the contract and the reasons for it
+98.4 | o | DB | must hand over all documentation and the archive to the new depositary bank and transfer all the fund's assets to it within eight days of the termination | | deadline_days=8; deadline_from=termination of the contract
+99.1 | o | MC | must at once terminate the contract and at once inform the Commission of the contract concluded with another depositary bank | bankruptcy proceedings are started over the depositary bank
+99.2 | o | DB | must hand over all documentation and the archive to the new depositary bank and transfer all the fund's assets to it within eight days of the termination of the contract of st. 1 | | deadline_days=8; deadline_from=termination of the contract
+99.3 | o | COM | designates another depositary bank by decision | the management company does not act under st. 1
+99.4 | c | COM | may propose to the management company to change the depositary bank | the depositary bank's business significantly endangers the members' interests
+99.5 | o | Banking Agency of FBiH (Agencija za bankarstvo) | informs the Commission of every case that by its criteria could cause an essential weakening of the depositary's financial or organisational structure
+100 | p | DB | may engage sub-depositaries with the Commission's written approval and by agreement with the management company | for investments outside the territory of BiH | | Banka depozitar može...teritorija BiH.
+100 | d | DB | such an agreement does not limit the depositary bank's liability, and every attempt to limit it is void | | | Ovakav sporazum
+101 | d | FUND | its assets entrusted to the depositary bank do not enter the bank's bankruptcy estate and cannot be subject to enforcement for the bank's obligations
+102.1 | p | MEM | may exercise the rights from voluntary pension insurance (right to a pension) at the earliest on completing 58 years of age | | age_years_min=58
+102.2 | p | person entitled on the member's death | the right to a pension may be exercised earlier in case of death | under the conditions of the contract of čl. 65 and of čl. 92; the text names no holder of the right: the addressee is our reading
+102.3 | o | AGN | prescribes in detail the conditions for exercising the right to a pension and the conditions and options of payment
+103.1 | p | MEM | chooses the manner of payment of the pension | the member exercises the right to a pension under čl. 102 st. 1
+%103.2 | d | BEN | the payment of the pension may be {}
++ a | temporary
++ b | for life
+103.3 | o | INS | pays the pension | it has the Insurance Supervision Agency's approval for life insurance and consent for a part of the work in voluntary pensions
+103.4 | o | MC | the member's assets are transferred from the fund's account to the account of the insurance company the member chooses, which pays the pension for life or temporarily | the right to a pension under čl. 102 is exercised; PASS
+104.1 | o | INS | must offer a life old-age pension | it pays pensions within voluntary pension insurance | | Društvo za osiguranje koje...doživotnu starosnu penziju
+104.1 | p | INS | may also offer a temporary old-age pension, a variable pension, partial lump-sum payments and other kinds of pension under its pension programme | | | a može nuditi
+104.2 | p | BEN | may exercise the life and the temporary old-age pension at the earliest on completing 58 years of age | | age_years_min=58
+104.3 | d | INS | the temporary old-age pension is a payment in instalments in money to the beneficiary under the pension contract | | | Privremena starosna penzija...ugovora o penziji
+104.3 | x | INS; BEN | the temporary old-age pension must not be contracted for a period shorter than five years | | period_years_min=5 | a koja ne može
+104.4 | d | INS | a variable pension is a monthly payment in money, for life or temporary, under the pension contract, that changes with the value of the technical reserves intended for paying these pensions
+104.5 | d | INS | a partial lump-sum payment is a payment in money to the beneficiary under the pension contract of at most 30% of the total remittance received before deduction of the insurance company's fee | | percent_max=30
+105 | o | INS | must have a standard form of pension contract for each kind of pension it pays
+106 | o | INS | must conclude a pension contract with every fund member who chooses it | it pays pensions within voluntary pension insurance
+%107.1 | o | INS | the pension contract must be in written form and contain at least {}
++ a | the name and seat of the insurance company and the names of the persons representing it
++ b | the name, address and identity number of the pension beneficiary
++ c | the name, address and identity number of the spouse and the named beneficiary | where needed under this Law
++ d | the amount of the pension and guaranteed payments, the length of the guaranteed period, and where needed under this Law the amount paid to the spouse or named beneficiary on the beneficiary's death
++ e | how the pension is adjusted | where needed under this Law
++ f | the bank account numbers of the beneficiary, the spouse and the named beneficiary
++ g | the manner of paying the pension
++ h | the amount of the company's fee
++ i | the procedure of out-of-court dispute settlement
++ j | other data significant for paying the pension
+107.2 | d | INS | its written rules on pension contracts are a part of the pension contract
+107.3 | o | INS | the pension contract must contain a provision that the beneficiary received the insurance company's written rules on that contract
+107.4 | x | person who concluded a pension contract | must not terminate it nor conclude a pension contract with another insurance company | unless this Law provides otherwise
+107.5 | p | person who concluded a pension contract | may choose another form of payment by amending the pension contract | with the insurance company's consent
+108.1 | o | INS | submits to the Insurance Supervision Agency a copy of the standard form of the pension contract with its written rules at least 60 days before it starts using the form | | deadline_days_before=60
+108.2 | c | AGN | may make written objections to the insurance company at the latest 30 days after receiving the standard form | the form misleads potential beneficiaries or does not meet the conditions of this Law and the company's written rules on the contracts | deadline_days=30; deadline_from=receipt of the standard form
+108.3 | o | AGN | requests in writing that the insurance company change or supplement the form | the case of st. 2
+108.4 | x | INS | must not use a form of pension contract to which the Agency made objections | | | Društvo ne smije...primjedbe.
+108.4 | o | INS | must act on the Agency's objections | | | Društvo za osiguranje je
+108.5 | d | ANY | the pension contract is void | the insurance company acts contrary to st. 4
+108.6 | p | INS | may use the form of the pension contract | the Agency makes no objections within the period of st. 2
+109 | o | INS | must report to the Insurance Supervision Agency every change of the standard form of the pension contract | | | Društvo za osiguranje je...ugovora o penziji.
+109 | p | INS | may issue contracts on the changed form | the Agency makes no objections to the changes within 30 days of receiving them | deadline_days=30; deadline_from=receipt of the changes | Ako Agencija
+110.1 | c | COM | supervises the carrying out of this Law, adopts the bylaws it is authorised to adopt and keeps the Register of voluntary pension funds
+110.2 | o | persons who work or worked for the Commission, and auditors and experts acting in its name | are bound by professional secrecy | | | Lica koja rade...profesionalnom tajnom.
+110.2 | x | persons who work or worked for the Commission, and auditors and experts acting in its name | must not pass on confidential data received in their duties to any person or authority | except in summary or aggregate form that does not allow a company to be identified; without prejudice to cases under criminal law | | Nijedan povjerljivi
+110.3 | p | COM | may disclose the data and give third persons access to them only in accordance with the regulations on processing data and giving information of the Commission
+110.4 | o | MC | pays the Commission a supervision fee
+110.5 | o | COM | prescribes by a bylaw the amount, calculation and manner of payment of the supervision fee | as printed in Bosnian: the fee "iz stava (1)" (the Croatian text cites st. 2), though st. 4 sets the fee | | | čl. 110 st. 4
+%111.1 | c | COM | supervises by {}
++ a | indirect control: collecting, following and checking the reports and notices submitted to it under this Law
++ b | direct control
+111.2 | o | COM | prohibits their work and takes other measures in accordance with the law | it finds legal persons carrying out the activity of a management company or operating as voluntary pension funds without a licence or registration under this Law
+111.3 | c | SUP | supervision is carried out by authorised persons, employees of the Commission | | | Nadzor provode...zaposlenici Komisije.
+111.3 | c | COM | may engage other experts to take part in the supervision with its authorised persons | needed because of the complexity of the supervision | | Komisija može angažovati...nadzora.
+111.3 | c | COM | prescribes the conditions and procedure of choosing the experts | | | Uslove i postupak
+%111.4 | c | SUP | may in direct supervision {}
++ a | inspect the general acts, business books, account statements and other documents of the management company and depositary bank and make copies
++ b | request information on particular questions significant for the business of the management company and depositary bank
+111.5 | c | COM | has the right to inspect the business books and other documentation of legal persons connected with the supervised management company and may require them to submit other data significant for the supervision
+111.6 | o | COM | a record is drawn up of the supervision of the management company's business | PASS
+%112.1 | o | COM | takes one or more measures, among them: {} | it finds in the supervision of the management company and depositary bank illegality or irregularities under this or another law it supervises, or breach of the risk management rules
++ a | issues a written warning
++ b | orders the irregularities found to be removed
++ c | withdraws the consent to the appointment of a member of the management of the management company
++ d | withdraws the management company's operating licence
+%112.2 | o | COM | decides on the measures by the seriousness of the irregularities or the degree of danger to the members' interests, assessing in particular {}
++ a | the financial position of the management company and the fund
++ b | the degree of exposure of the management company and the fund to risks
++ c | the number of irregularities found and their connection
++ d | the duration and frequency of the irregularities
++ e | the effects of the irregularities on the members' interests and the management company
++ f | the readiness and ability of the company's management to remove the irregularities
++ g | the degree to which the management company endangers the smooth functioning of the system of voluntary pension funds
+112.3 | c | COM | prescribes the manner of supervision, the procedure of issuing orders and taking measures, the periods for carrying out orders and the duration of measures
+113 | o | COM | orders the management company by a decision on a provisional measure to take one or more of the actions of čl. 115 st. 2 tač. k to o | it judges in direct control or on reports from indirect control that the company committed serious irregularities, or that its or the fund's financial state significantly worsened and a significant worsening of liquidity is possible, or that this is necessary to protect the members' assets; as printed: an exception from čl. 111, though the measures are in čl. 112 | | | čl. 112
+114.1 | o | COM | a written warning is sent to the management company | less significant irregularities that do not essentially and directly affect the business of the company or fund; PASS
+114.2 | c | COM | its written warning may contain an order and a date by which the management company must inform it of the actions taken to remove the irregularities of st. 1
+115.1 | o | COM | an order to remove irregularities is sent to the management company | supervision found significant irregularities in its business or breach of the risk management rules; PASS
+%115.2 | o | COM | orders the management company by decision to take within a set period one or more actions, among them to {} | | | | čl. 115 st. 1
++ a | bring its business into line with the regulations
++ b | improve the risk management system or the internal control system
++ c | bring the investment of the fund's assets into line with the regulations and its internal acts
++ d | improve its organisational and technical capacity
++ e | stop distributing profit, reducing capital or paying dividends to some or all shareholders
++ f | stop concluding deals with particular shareholders, members of the management or supervisory board, connected persons or other legal persons
++ g | publish data on its business or inform the members of them | it is in the members' interest
++ h | make the structure of connected persons transparent
++ i | engage another external auditor
++ j | propose a new member of the management
++ k | not manage the fund's assets or dispose of its own property without the Commission's prior consent
++ l | temporarily stop concluding new contracts on membership or on a pension programme
++ m | temporarily stop charging fees
++ n | stop carrying out decisions of the management and general meeting without the Commission's consent
++ o | stop receiving new payments under contracts already concluded
++ p | take or stop other actions under the Commission's regulation on the actions for removing irregularities
+115.3 | o | COM | the order sets the periods in which the management company is to remove the irregularities and inform it, and may set how they are to be removed
+%116.1 | o | COM | issues a decision withdrawing the management company's operating licence if {}
++ a | the company does not manage a fund for longer than six months | | | | inactivity_months_over=6
++ b | the operating licence was given on the basis of untrue or inaccurate data
++ c | the company ceases to meet the conditions prescribed for the operating licence
++ d | the company for unjustified reasons does not conclude the contract with the depositary bank within the period of čl. 95 st. 1
++ e | the company commits a serious breach of this Law and of the law on the securities market | | | law on the securities market
+%116.2 | c | COM | may issue the decision of st. 1 {} | | | | čl. 116 st. 1
++ a | if it finds illegality, irregularities or breach of the risk management rules in the company's business and its further activity would endanger the members' interests
++ b | if the company does not carry out the order of čl. 112 st. 1 tač. b in the set period or remove its cause, and this could seriously endanger the members' interests
++ c | if the company does not perform the obligations of the law on prevention of money laundering and financing of terrorist activities | | | law on prevention of money laundering and financing of terrorist activities
+116.3 | d | MC | all licences issued to it to manage voluntary pension funds cease to be valid when the decision of st. 1 or 2 is made
+117.1 | c | COM | decides by decision on issuing and withdrawing licences and consents, on measures in supervision and on other questions in its competence
+117.2 | o | COM | the decision of st. 1 is made in written form
+117.3 | d | COM | the decision of st. 1 is final | | | Rješenje iz stava (1) ovog člana je konačno
+117.3 | p | party | may bring an administrative dispute against the decision of st. 1 | the text names no actor | | protiv njega se
+118 | c | AGN | supervises the insurance companies of čl. 103 in accordance with this Law and the insurance regulations
+119.1 | x | ANY | criminal offence: with intent to deceive the public, publishing in the fund's prospectus, short prospectus, annual or half-yearly report untrue data on the fund's legal and financial position or business prospects and other untrue facts relevant to an investment decision, or not publishing complete data on them | | prison_max_years=3
+119.2 | x | ANY | criminal offence: with intent to deceive the public, not publishing a supplement to the prospectus or a report on essential events that can more significantly influence the decision to join | | prison_max_years=3
+120 | x | responsible person in a legal person | criminal offence: the legal person carries out the activity of a management company or operates as a voluntary pension fund without an operating licence or registration under the law | | prison_max_years=3
+%121.1 | x | management company or other legal person | (fined) {} | | fine_min_km=50000; fine_max_km=200000
++ a | using in legal dealings the name "društvo za upravljanje dobrovoljnim penzijskim fondom" or a similar name without a management company's licence | | | čl. 6 st. 2
++ b | not obtaining the Commission's consent to acquire a qualifying holding in a management company
++ c | not dismissing a member of the management although it knew or had to know that the person no longer meets the conditions of čl. 23 | | | čl. 23 st. 7
++ d | carrying out a merger by acquisition, merger or division of the management company without the Commission's licence | | | čl. 37 st. 1
++ e | calculating fees contrary to čl. 30 and thereby seriously endangering the members' interests
++ f | acting contrary to čl. 32
++ g | not keeping documentation and data in the prescribed way
++ h | investing the fund's assets contrary to čl. 45 to 57 and thereby seriously endangering the members' interests
++ i | using the name "dobrovoljni penzijski fond" or a derived term contrary to čl. 58 | | | čl. 58 st. 3
++ j | starting to manage a fund before the Commission issues the fund licence
++ k | acting contrary to čl. 81
++ l | preventing the Commission's supervision of the lawfulness of the business of the management company and the fund
+121.2 | x | responsible person of the management company or other legal person | (fined) the acts of st. 1 | | fine_min_km=5000; fine_max_km=20000
+%122.1 | x | MC | (fined) {} | | fine_min_km=10000; fine_max_km=200000
++ a | not acting under čl. 29 when amending its acts
++ b | not obtaining the Commission's consent to a change of business name and seat under čl. 34
++ c | not drawing up and submitting financial reports under čl. 35 st. 1 and 5
++ d | not submitting the prospectus or short prospectus for the Commission's consent in the period set
+122.1.te | x | MC | (fined) not transferring assets in accordance with čl. 69 st. 2 and čl. 70 | | fine_min_km=10000; fine_max_km=200000 | sredstva ne prenese
+122.1 | x | MC | (fined) not publishing the fund's return in accordance with čl. 73 st. 1 | printed between tač. e and f without a letter | fine_min_km=10000; fine_max_km=200000 | ne objavi prinos
+%122.1 | x | MC | (fined) {} | | fine_min_km=10000; fine_max_km=200000
++ f | offering privileges contrary to čl. 74
++ g | publishing an advertisement or public call or giving information contrary to čl. 75 st. 1, 2, 5 and 6
++ h | not sending the members notices in accordance with čl. 77
++ i | concluding a membership contract or a contract on a pension programme before the contract with the depositary bank on keeping the fund's account
++ j | not performing the contract on withdrawing accumulated assets in accordance with čl. 104 st. 4 | as printed: čl. 104 st. 4 defines the variable pension paid by the insurance company; the transfer of the assets is in čl. 103 st. 4 | | čl. 103 st. 4
+122.2 | x | responsible person of the management company | (fined) the acts of st. 1 | | fine_min_km=1000; fine_max_km=20000
+%123.1 | x | DB | (fined) {} | | fine_min_km=10000; fine_max_km=200000
++ a | not informing the management company of necessary corporate actions connected with the fund's assets
++ b | not carrying out the management company's orders that accord with the law and the prospectus, or carrying out orders to buy and sell assets contrary to them
++ c | not checking, confirming and reporting daily to the Commission the calculated net asset value of the fund and the value of the investment units
++ d | not checking the fund's return
++ e | not informing the Commission of irregularities noticed in the management company's business at once on noticing them
++ f | not filing with the Commission and other competent authorities, in the fund's name, submissions against the management company for damage caused to the fund
++ g | not informing the Commission of the termination of the contract and the reasons for it
+123.2 | x | responsible person of the depositary bank | (fined) the acts of st. 1 | | fine_min_km=1000; fine_max_km=20000
+124.1 | x | ORG legal person | (fined) not ensuring the employees equal conditions for membership in the pension programme under čl. 85 st. 1 | | fine_min_km=10000; fine_max_km=200000
+124.2 | x | ORG natural person, entrepreneur | (fined) the acts of st. 1 | | fine_min_km=1000; fine_max_km=10000
+124.3 | x | responsible person of the organiser of the pension programme | (fined) the acts of st. 1 | | fine_min_km=1000; fine_max_km=20000
+%125.1 | x | audit firm (revizorsko društvo) auditing the management company's financial reports | (fined) {} | | fine_min_km=10000; fine_max_km=50000
++ a | not auditing the compensation procedures in accordance with čl. 33 st. 4
++ b | carrying out the audit contrary to čl. 36
+125.2 | x | responsible person of the audit firm | (fined) the offence of st. 1 | | fine_min_km=1000; fine_max_km=10000
+125.3 | x | authorised auditor (ovlašteni revizor) | (fined) the offence of st. 1 | | fine_min_km=1000; fine_max_km=10000
+%126.1 | x | INS | (fined) {} | | fine_min_km=10000; fine_max_km=200000
++ a | acting contrary to čl. 81
++ b | paying the pension contrary to čl. 103
++ c | offering kinds of pension contrary to čl. 104
++ d | not having a standard form of pension contract in accordance with čl. 105
++ e | not concluding a pension contract with every fund member in accordance with čl. 106
++ f | using a form of pension contract contrary to čl. 108
++ g | not reporting to the Agency every change of the standard form in accordance with čl. 109 | as printed: "ne izvijestiti"
+126.2 | x | responsible person of the insurance company | (fined) the acts of st. 1 | | fine_min_km=1000; fine_max_km=20000
+127.1 | x | MB; SB; employee of the management company | (fined) acting contrary to čl. 26 | as printed: "član prave" (uprave) | fine_min_km=1000; fine_max_km=10000
+128 | o | COM; AGN | must adopt the regulations for carrying out this Law within three months of its entry into force | | deadline_months=3; deadline_from=entry into force of this Law
+129 | d | LAW | enters into force on the eighth day after publication in "Službene novine Federacije BiH" | | | Ovaj zakon stupa...Federacije BiH"
+129 | d | LAW | applies after six months from its entry into force | | months_after_entry_into_force=6 | a primjenjivat će

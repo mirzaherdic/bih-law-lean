@@ -255,6 +255,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Rulebooks on documents for the child allowance, 71/24 with 4/25 and 69/22 (MH-1868) | `notes/fbih--social-protection.md` |
 | Zakon o roditeljima njegovateljima, 75/21 (MH-3243) | `notes/fbih--social-protection.md` |
 | Pensions under the state law on service in the armed forces, 81/23 and 25/22 (MH-3243) | `notes/fbih--social-protection.md` |
+| Zakon o dobrovoljnim penzijskim fondovima, 104/16 (MH-3244) | `notes/fbih--social-protection.md` |
 | FBiH decrees on state aid (MH-2206) | `notes/fbih--state-aid.md` |
 | Decree on the purpose, criteria and conditions of state aid: norms (MH-2252) | `notes/fbih--state-aid.md` |
 | Zakon o ugostiteljskoj djelatnosti (MH-2075) | `notes/fbih--trade-and-tourism.md` |
