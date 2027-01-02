@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3884 · Certify, Labour: BIH-2541, 2542, 2543, 2544 and 2606 (Council of Ministers' decisions on board allowances, the pay base and overtime against the state pay law) each proved once in Lean with controls for the readings not taken; none rejected; cross-check filed.
 - 2027-01-02 · MH-3880 · Police and internal affairs: BIH-2949, 2956 (weapon categories, SBK and Kanton 10), 0600 (Posavski police director) and 2945 (fine for reactivating a firearm, SBK) proved once; BIH-2947 rejected, čl. 71 st. 1 tač. d is the special rule (settled).
 - 2027-01-02 · MH-3793 · ŽZH Naputak on family benefits: BIH-4477, 4479 and 4480 proved once, BIH-4478 rejected; rule on lists of documents in bylaws
 - 2027-01-02 · MH-2644 · Website: the findings register in English and Bosnian (https://mirzaherdic.github.io/bih-law-lean/bs/) from the same data, with a language switch that keeps search, filters and the finding; Bosnian text of all findings in findings/translations/bs/ (machine translated, mechanically checked, not lawyer-reviewed), renewed by scripts/site/translate.py --changed in the delivery skill
