@@ -19,18 +19,11 @@ Every block of the conventions for education, internal affairs, police and the c
 | Cantonal education laws of Srednjobosanski kanton (MH-193 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Cantonal preschool, adult education and recognition laws of Srednjobosanski kanton (MH-767 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | The Srednjobosanski kanton rulebook on assessing teachers (MH-1222: 7/21 with 4/22, 6/23, 2/25; Bosnian, Latin) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| The Srednjobosanski kanton textbook standard, criteria on redundant teachers and preschool standards (MH-3506; text in scripts/corpus/sbk_school_standards_norms.txt) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | HNK bylaws on higher education, scholarships and the inspectors' card (MH-3508; text in scripts/corpus/hnk_higher_education_bylaws_norms.txt) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | HNK secondary school law (MH-779 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
-| Cantonal education laws of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-211 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
-| Cantonal preschool, adult education, recognition and education inspection laws of Zapadnohercegovački kanton (MH-795 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
-| The vocational secondary education law of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-794: Zakon o srednjem strukovnom obrazovanju i obuci 2/25, as published; Croatian) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
-| The textbook law of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-865: Zakon o udžbenicima i drugim nastavnim sredstvima za osnovne i srednje škole 3/09 with 11/24 applied; Croatian) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
-| Cantonal education laws of Kanton 10 / Hercegbosanska županija (MH-229 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
-| The Kanton 10 / Hercegbosanska županija preschool, adult education, recognition, education inspection and research laws (MH-827 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | The Srednjobosanski kanton rulebook on the assessment of secondary school pupils (MH-2137; canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
-| The Kanton 10 bylaws on school standards, workload and class size (MH-3509: 9/02, 12/03, 7/06 (two), 5/21 (two); text in scripts/corpus/hbz_school_standards_norms.txt) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
-| The research law of Zapadnohercegovački kanton and its rulebooks on the register and on the classification of sciences (MH-3496; 7/98, 22/15, 14/17) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Cantonal education laws of Kanton Sarajevo (MH-220 …) | `conventions/education--cantons-ks-tk.md` |
 | Cantonal preschool and adult education laws of Kanton Sarajevo (MH-808 …) | `conventions/education--cantons-ks-tk.md` |
 | Textbook, scientific research and student organisation laws of Kanton Sarajevo (MH-874 …) | `conventions/education--cantons-ks-tk.md` |
@@ -52,6 +45,14 @@ Every block of the conventions for education, internal affairs, police and the c
 | Standards of Bosansko-podrinjski kanton for secondary and higher education (MH-3183 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Pedagogical standards for preschool education of Bosansko-podrinjski kanton (MH-3184: 9/10 with 12/14, 4/18, 1/22; text in scripts/corpus/bpk_preschool_standards_norms.txt) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Pedagogical standards for primary education of Bosansko-podrinjski kanton Goražde (MH-3182: 10/23 with 7/24 to 10/26; text in scripts/corpus/bpk_primary_standards_norms.txt) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
+| Cantonal education laws of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-211 …) | `conventions/education--cantons-zzh-k10.md` |
+| Cantonal preschool, adult education, recognition and education inspection laws of Zapadnohercegovački kanton (MH-795 …) | `conventions/education--cantons-zzh-k10.md` |
+| The vocational secondary education law of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-794: Zakon o srednjem strukovnom obrazovanju i obuci 2/25, as published; Croatian) | `conventions/education--cantons-zzh-k10.md` |
+| The textbook law of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-865: Zakon o udžbenicima i drugim nastavnim sredstvima za osnovne i srednje škole 3/09 with 11/24 applied; Croatian) | `conventions/education--cantons-zzh-k10.md` |
+| Cantonal education laws of Kanton 10 / Hercegbosanska županija (MH-229 …) | `conventions/education--cantons-zzh-k10.md` |
+| The Kanton 10 / Hercegbosanska županija preschool, adult education, recognition, education inspection and research laws (MH-827 …) | `conventions/education--cantons-zzh-k10.md` |
+| The Kanton 10 bylaws on school standards, workload and class size (MH-3509: 9/02, 12/03, 7/06 (two), 5/21 (two); text in scripts/corpus/hbz_school_standards_norms.txt) | `conventions/education--cantons-zzh-k10.md` |
+| The research law of Zapadnohercegovački kanton and its rulebooks on the register and on the classification of sciences (MH-3496; 7/98, 22/15, 14/17) | `conventions/education--cantons-zzh-k10.md` |
 | Cantonal internal affairs laws (MH-152, the USK Zakon o unutrašnjim poslovima and Zakon o policijskim službenicima) | `conventions/internal-affairs.md` |
 | State police officers' law (MH-1906, 27/04 to 7/12; Bosnian) | `conventions/internal-affairs.md` |
 | Županija Posavska internal affairs laws (MH-161, the Zakon o unutarnjim poslovima 14/21 and the Zakon o policijskim službenicima 17/25, in Croatian) | `conventions/internal-affairs.md` |

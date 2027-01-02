@@ -129,6 +129,10 @@ Acts: `canton-srednjobosanski/pravilnik-o-udzbenickom-standardu`, `canton-srednj
 - **Silence proves nothing** in the preschool standards after čl. 16 item 5, nor at a `[…]` in the secondary standards; `meta.json` has what the Croatian column says there.
 - **Preschool standards** rest on the law of 11/01, repealed by 10/17; the gazette still cites them as in force in 2025 and 2026.
 - **Class sizes of 2020/2021**: 11/20, item 660, allowed other numbers for that school year only. Not in the text.
+- **Norms** (MH-3506) of the textbook standard, the criteria and the preschool standards: every norm of the last carries the condition that it applies only so far as
+  it does not contradict the law 10/17 (its čl. 79 st. 2); read nothing from it without that law beside it.
+- **Two meanings of redundancy** in the criteria: 'tehnološki višak' has no lessons left at all (čl. 3), while 'prekobrojan' is the one with the fewest points (čl. 13 st. 1).
+- **Right of priority** has three grounds (čl. 6 st. 2): redundant, left without part of a full norm, or permanently employed on an incomplete norm; čl. 5 st. 3 ranks the last two.
 
 ## Higher education and adult education bylaws (MH-3192)
 

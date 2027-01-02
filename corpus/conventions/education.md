@@ -5,7 +5,8 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
 `corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
-`corpus/conventions/education--cantons-hnk-zzh-sbk-k10.md`: cantonal laws of Hercegovačko-neretvanski, Zapadnohercegovački and Srednjobosanski kanton and Kanton 10.
+`corpus/conventions/education--cantons-hnk-zzh-sbk-k10.md`: cantonal acts of Hercegovačko-neretvanski and Srednjobosanski kanton (Zapadnohercegovački kanton and Kanton 10, still in the file's name: the next part).
+`corpus/conventions/education--cantons-zzh-k10.md`: cantonal acts of Zapadnohercegovački kanton and Kanton 10.
 `corpus/conventions/education--cantons-ks-tk.md`: cantonal laws of Kanton Sarajevo and Tuzlanski kanton.
 `corpus/conventions/education--cantons-zdk-bpk-usk-zp.md`: cantonal laws of Zeničko-dobojski, Bosansko-podrinjski and Unsko-sanski kanton and Županija Posavska.
 

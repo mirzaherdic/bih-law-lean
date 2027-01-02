@@ -1,0 +1,313 @@
+# Norms of three acts of Srednjobosanski kanton, written by hand after reading each article (MH-3506).
+# Format and codes: scripts/corpus/sbk_school_standards_norms.py.
+@ canton-srednjobosanski/pravilnik-o-udzbenickom-standardu
+1.1 | d | RB | implementing regulation setting the standards for textbooks: legal and other bases; scientific, pedagogical-psychological and didactic-methodical standards and requirements; ethical, linguistic and visual-graphic requirements; technical standards for making textbooks; the notion of electronic textbook; special requirements for textbooks for members of national minorities and for pupils with special needs (pupils with difficulties and gifted pupils) | q: provedbeni je propis kojim se utvrđuju standardi za udžbenik
+1.2 | d | RB | also prescribes the method of work, the procedure and the criteria for choosing members of the expert commissions that establish whether textbooks (and other educational materials) conform to curricula, educational aims and the standards and requirements of this Rulebook | c: čl. 17 st. 12 leaves the procedure of choosing members and other questions of the commission's work to a separate rulebook of the minister | r: čl. 17 | q: propisuje se i način rada, postupak te kriteriji za odabir članova stručnih komisija
+2.1 | d | TB | serves pupils as one of the sources of knowledge for the educational aims set by the general and subject curriculum | q: Udžbenik služi učenicima...predmetnim kurikulumom
+2.1 | o | TB | is compulsory educational material in all subjects | c: except subjects with a mainly educational (odgojna) component, defined in čl. 11 | r: čl. 11 | q: Udžbenik je obavezan obrazovni materijal...ovog Pravilnika
+2.1 | o | TB | by content and structure enable pupils to learn independently, to acquire different levels and kinds of competences, and enable assessment of outcomes and of expectations of cross-curricular topics | q: Sadržaj i struktura udžbenika mora omogućavati...međupredmetnih tema
+2.2 | p | TB | be printed and/or electronic, and consist of a printed and an electronic part | q: Udžbenik može biti...elektronskog dijela
+2.2 | o | PTB | be shaped so that it does not require writing in solutions or answers, and be meant for use over several years | c: except textbooks of a working character (čl. 2 st. 4) | r: čl. 2 st. 4 | q: Štampani oblik udžbenika...višegodišnje korištenje
+2.3 | o | ETB | contain at least one of three functions: dynamic presentation, simulation (virtual experiment), interaction (pupil – content, pupil – teacher and/or pupil – pupil) | v: functions_min=1 | q: mora sadržavati barem jednu od sljedećih triju funkcija...učenik – učenik)
+2.3 | p | ETB | be changed for technical and methodical improvement | c: after the end of the teaching year in which the textbook is in use; before the beginning of the new school year | q: elektronski udžbenik ili elektronski dio udžbenika može se izmijeniti...nove školske godine
+2.4 | p | PTB | be of a working character, shaped so that solutions or answers can be written in | c: in class teaching (razredna nastava) of primary school; only for the grades and subjects set in čl. 10; exception from čl. 2 st. 2 | r: čl. 2 st. 2; čl. 10 | q: štampani udžbenik može biti radnog karaktera...članom 10. ovog Pravilnika
+2.4 | p | TB | textbooks adapted for pupils with difficulties may also be of a working character | q: Udžbenici prilagođeni za učenike s poteškoćama također mogu biti radnog karaktera
+2.5 | p | S | use, besides textbooks, teaching aids (printed, digital or physical) that help reach outcomes of the subject curriculum and expectations of cross-curricular topics, and encourage interaction and research and/or group work ('other educational materials') | c: primary and secondary schools | q: Osim udžbenika...nastavna sredstva (štampana, digitalna ili fizička)
+3.1 | o | TB | rest on scientifically verified and generally accepted theories, facts and interpretations of laws, phenomena and processes
+3.2 | o | TB | say clearly and suitably that assumptions are unproven | c: where the textbook presents unproven assumptions
+3.3 | o | TB | rest on scientific theories the pupil can fully understand and whose practical application suits the pupil's stage of psychophysical development
+3.4 | o | TB | rest on scientific theories that accord with ethical principles
+4.1 | o | TB | suit the pupils' developmental possibilities, cognitive abilities and prior knowledge and encourage their interests
+4.2 | o | TB | accord with the aims, principles and outcomes of the subject curriculum and related curricular documents and be directed at basic competences for lifelong learning
+4.3 | o | TB | contribute to functional knowledge, to problem-solving and decision-making skills, and encourage creativity, innovation, critical thinking and metacognition
+4.4 | o | TB | encourage independent learning and train for research
+5.1 | o | TB | contribute to the competences and outcomes of curricular documents in the subject and enable links between subjects and with cross-curricular topics
+5.2 | o | TB | be structured in accordance with the findings and methodology of the parent science, modern pedagogical, psychological and didactic knowledge and the methodology of the field or subject
+5.3 | o | TB | cover all educational outcomes of the subject in the grade
+5.4 | o | TB | clearly point out the educational outcomes and the expectations of cross-curricular topics that the contents, activities or methods serve
+5.5 | o | TB | assessment activities (as learning, for learning, of what was learned) cover all levels of attainment defined by the curriculum's outcomes and contribute to generic competences and higher cognitive processes
+5.6 | o | TB | encourage active learning methods and varied teaching strategies, refer to further sources and encourage widening and deepening of knowledge
+6.1 | d | TB | the ethical requirements rest on truthfulness, verifiability and objectivity of contents, human rights, democracy, the rule of law and patriotism, under the criteria of the Constitutions of BiH, of the Federation and of the Canton, European Union law and international law, including the European Convention on Human Rights, the European Social Charter and the Convention on the Rights of the Child | q: Etički zahtjevi temelje se na istinitosti...patriotizmu | r: Ustav Bosne i Hercegovine; Ustav Federacije Bosne i Hercegovine; Ustav Srednjobosanskog kantona; Evropska konvencija za zaštitu ljudskih prava; Evropska socijalna povelja; Konvencija o pravima djeteta
+6.2.a | o | TB | point to the moral sides, achievements and consequences of scientific and technological development | r: čl. 6 st. 1
+6.2.b | o | TB | support, cherish and promote sustainable development | r: čl. 6 st. 1
+6.2.c | o | TB | cherish national identity | r: čl. 6 st. 1
+6.2.d | o | TB | reflect the diversity of Bosnian-Herzegovinian society, enable knowledge of the equality of individuals and groups and promote the right to difference | r: čl. 6 st. 1
+6.2.e | o | TB | support the equality of the sexes by using nouns of both genders, above all for titles and occupations, without harming communication and the naturalness of the Bosnian language, and prepare both sexes for active and equal participation in all areas of life | c: the text names only the Bosnian language | r: čl. 6 st. 1
+6.2.f | o | TB | present cultures, religions and civilisations and ethnic and religious groups objectively and credibly | r: čl. 6 st. 1
+6.2.g | o | TB | promote knowledge of and respect for the values of national minorities in BiH and of other peoples and cultures in Europe and the world | r: čl. 6 st. 1
+6.2.h | o | TB | all textbooks accord with these requirements, whether they express them directly (social subjects and humanities) or indirectly (natural sciences, technical and other subjects) | r: čl. 6 st. 1
+7.1 | o | TB | be written in the standard language, Bosnian, Croatian or Serbian, in which the educational institution carries out the general and subject curricula | q: Udžbenik je pisan na bosanskom standardnom jeziku...izvode na srpskom jeziku
+7.1 | o | TB | keep systematically to the chosen variants in accordance with the standard language in which the textbook is written | c: where there are language variants | q: U slučaju jezičkih varijanti...udžbenik piše
+7.2 | o | TB | be written according to the orthography of the standard language in which it is written
+7.3 | o | TB | use the abbreviations, symbols and signs normed in its standard language and the prescribed units of measure and their abbreviations
+7.4 | o | TB | take over names that have no variants in the standardised language and are not normed in the form accepted in the profession
+7.5 | o | TB | texts enable pupils to master the mother tongue, above all its standard form
+7.6 | d | TB | textbooks in the language of national minorities, textbooks of foreign languages and textbooks with examples of original texts depart from the use of the standard language
+7.7 | o | TB | texts, above all examples, suit the pupils' prior knowledge, cognitive abilities, age and surroundings and are clear and well arranged
+7.8 | o | TB | the language of texts accords with general psycholinguistic laws on semantic, syntactic and morphological complexity and their relation
+7.9 | o | TB | texts systematically enrich the pupil's vocabulary with new words without harming intelligibility
+7.10 | o | TB | avoid unnecessary foreign words
+7.11 | o | TB | avoid definitions by negation and questions put in the negative
+7.12 | x | TB | let illustrations and graphic-technical design harm the legibility of the text
+8.1 | o | TB | elements of visual design encourage further use and learning, help understanding without distracting, are made by the standards of the profession and suit the pupil's developmental age
+8.2 | o | TB | static and dynamic elements are of high quality (at least 300 dpi), clear, linked in content, named and, where needed, explained by text | v: dpi_min=300 | q: Statični (slike...popratnim tekstom
+8.2 | o | TB | sound accompanying the content is clear and sound recordings are of good quality and correct in language and pronunciation | q: Zvuk koji prati sadržaj...pravilni
+8.3 | o | ETB | multimedia content is optimised for use on the web (shortest loading time) or on the user's device (best quality with the least disk space)
+8.4 | o | ETB | the visual interface is structurally consistent, gives stimulating cognitive content and contributes to a good user experience, and is used intuitively, without needless study of instructions or trial and error in simple actions
+8.5 | o | ETB | secure a description of images (alternative text in the code for screen readers, or an audio description) for pupils with impaired sight | c: as a rule (u pravilu)
+8.6 | o | ETB | the shaping of text and tables can be adapted to pupils with dyslexia and other difficulties (font, free right margin, line spacing, contrast, shorter passages) | c: as a rule (u pravilu)
+8.7 | o | ETB | the content of audio recordings is also visible as text (transcript) and video material has subtitles, for pupils with difficulties | c: as a rule (po pravilu)
+9.1 | o | ETB | contain at least one of the features of items a) to c) | v: functions_min=1 | q: Elektronski dio udžbenika mora sadržavati barem jednu od sljedećih odlika
+9.1.a | d | ETB | feature: dynamic presentation (sound recordings, animations, video, animations with sound and the like)
+9.1.b | d | ETB | feature: simulation (virtual experiment, simulations with entry of parameters, interactive video and the like)
+9.1.c | d | ETB | feature: interaction between pupil and pupil / teacher and between pupil and content | q: interakciju na relaciji učenik – učenik / nastavnik i učenik – sadržaj
+9.1.c | o | ETB | interaction between pupil and content serves assessment (interactive quizzes with feedback) and learning (didactic games, interactive maps, interaction with the physical surroundings and the like) | q: Interakcija na relaciji učenik – sadržaj mora biti za vrednovanje...i dr.]
+9.2 | o | ETB | be available in an accepted standard format, in the versions and specifications valid when it is made, so that it can be used on different platforms or e-book applications | c: an electronic textbook in the form of an e-book meant for download
+9.3 | o | ETB | be shown well on different devices whatever their type | q: kvalitetno se prikazuje na različitim uređajima
+9.3 | o | ETB | text is visible and clear, of suitable size, type and colour, adapts to the user's display and can be marked and searched | q: Tekst je vidljiv i jasan...pretraživati
+9.3 | o | ETB | content adapts itself automatically to a changed screen size without overlapping or leaving the screen | q: Sadržaj je izrađen tako...okvira ekrana
+9.4 | o | ETB | be made in accordance with W3C standards | c: web-served content
+9.5 | o | ETB | be prepared in HTML format, for easier access by screen readers and other assistive technologies | c: as a rule (u pravilu)
+9.6 | o | ETB | secure a safe transmission channel | c: the electronic part is used through communication with the producer's infrastructure | q: Ako se elektronski dio udžbenika koristi...prijenosni kanal
+9.6 | o | ETB | secure protection of personal data under the legal rules in force | c: the users' personal data are used | q: ako se koriste lični podaci...regulativom
+9.7 | o | PTB | be made in standard A4 or B5 format or in the range between them | q: Štampani dio udžbenika...navedenih formata
+9.7 | p | PTB | other formats may be used for historical and geographical atlases | q: Ostali formati mogu se koristiti za historijske i geografske atlase
+9.8 | o | TB | size of letters and line spacing suit the best legibility for the pupils' age or stage of education
+9.9 | o | PTB | have a soft, glued or sewn binding, good and consistent, that allows use over several years, at least 3 | v: period_years_min=3
+9.10 | p | workbook (radna sveska) | workbooks for one year's use may only be glued, stapled or spiral-bound
+9.11 | o | textbook or workbook (udžbenik i radna sveska kao dopunsko nastavno sredstvo) | be printed on matt paper of at least 60 g/m2 | v: paper_weight_g_per_m2_min=60 | q: Udžbenici i radne sveske...60 g/ m2
+9.11 | p | TB | be printed on coated paper of at most 115 g/m2 | c: exceptionally; where special reasons require it (art, geography) | v: paper_weight_g_per_m2_max=115 | q: Izuzetno, kad to zahtijevaju...geografija)
+9.12 | o | atlas as a supplementary teaching aid (atlas) | have paper of the same quality as the textbook, of at least 115 and at most 135 g/m2 | v: paper_weight_g_per_m2_min=115, paper_weight_g_per_m2_max=135
+10.1 | d | TB | a textbook of a working character is used in grades I, II and III of primary school for Croatian, Bosnian, Mathematics, Nature and Society (Priroda i društvo) and the foreign language | c: R26; before 4/26 the paragraph named the first grade only (meta.json); Serbian is not named | v: grade_level_min=1, grade_level_max=3
+10.2 | o | TB | the textbooks of čl. 10 st. 1 contain working materials for all foreseen outcomes and expectations of cross-curricular topics for the grade | r: čl. 10 st. 1
+10.3 | p | TB | a textbook of a working character may be used for foreign languages in all grades of primary and secondary school | c: čl. 2 st. 4 allows such printed textbooks in class teaching of primary school only | r: čl. 2 st. 4
+10.4 | p | TB | cover the contents of two teaching years | c: in the higher grades of primary school and in secondary school | v: teaching_years_max=2
+10.5 | o | TB | the Mathematics textbook contains enough exercises for all foreseen outcomes and expectations of cross-curricular topics for the grade | c: subject teaching (predmetna nastava) in primary school
+10.6 | o | TB | the Bosnian and the Croatian language textbook contains language and literature, together in one volume or separately in two | c: subject teaching (predmetna nastava) in primary school | v: volumes_max=2
+10.7 | d | TB | it is advisable (uputno) to include in every suitable teaching unit or topic a number of contents and requirements for gifted pupils | c: a recommendation by its words
+11.1 | c | MIN | approve textbooks for Music in grades 1 to 9 of primary school | c: PASSIVE; primary school law čl. 31 has the Ministry approve textbooks | v: grade_level_min=1, grade_level_max=9 | r: ZOS
+11.2 | c | MIN | approve textbooks for Art in grades 6 to 9 of primary school | c: PASSIVE; primary school law čl. 31 has the Ministry approve textbooks | v: grade_level_min=6, grade_level_max=9 | r: ZOS
+11.3 | c | MIN | approve textbooks for Religious Education in grades 1 to 9 of primary school | c: PASSIVE; primary school law čl. 31 has the Ministry approve textbooks | v: grade_level_min=1, grade_level_max=9 | r: ZOS
+11.4 | x | MIN | approve textbooks for Physical and Health Education in any grade of primary and secondary schools | c: PASSIVE; primary school law čl. 31 and secondary school law čl. 38 have the Ministry approve textbooks | r: ZOS; ZSS
+12 | o | textbook (of national minorities; udžbenik nacionalnih manjina) | also include contents needed to understand the national and cultural values of Bosniaks, Croats and Serbs | c: textbooks that promote the national and cultural values of national minorities
+13.1.a | o | textbook (for pupils with developmental difficulties; za učenike s poteškoćama u razvoju) | heed the differences in the level of content for each specific field | c: PASSIVE
+13.1.b | o | textbook (for pupils with developmental difficulties; za učenike s poteškoćama u razvoju) | heed the differences in psycholinguistic and pedagogical characteristics (developmental, motivational-emotional, psycholinguistic) | c: PASSIVE
+13.1.c | o | textbook (for pupils with developmental difficulties; za učenike s poteškoćama u razvoju) | heed the differences in visual-graphic standards | c: PASSIVE
+13.1.d | o | textbook (for pupils with developmental difficulties; za učenike s poteškoćama u razvoju) | heed the differences in technical standards | c: PASSIVE | q: u tehničkim standardima
+13.1 | d | textbook (for pupils with developmental difficulties; za učenike s poteškoćama u razvoju) | the requirements and standards also rest on the methods of educational-rehabilitation disciplines | c: an unnumbered sentence after the items | q: Zahtjevi i standardi za udžbenike...disciplinama
+14.1 | d | ETB | the price of the electronic part may be at most 10 % of the whole price of the textbook | c: it applies one of the functions of čl. 9 st. 1 in a didactically and methodically effective way | v: functions=1, percent_max=10 | r: čl. 9 st. 1 | q: Cijena elektronskog dijela...cijene udžbenika
+14.1 | o | ETB | the function is applied consistently and continuously through all organisational units of the electronic part | c: 'treba' | q: Pritom, funkcija treba...dijela udžbenika
+14.2 | d | ETB | the price of the electronic part may be at most 20 % of the whole price of the textbook | c: it applies two of the functions in a didactically and methodically effective way; the text cites 'stav 1. ovog člana', which lists no functions; čl. 9 st. 1, cited by čl. 14 st. 1 and 3, seems meant | v: functions=2, percent_max=20 | r: čl. 14 st. 1; čl. 9 st. 1 | q: Cijena elektronskog dijela...cijene udžbenika
+14.2 | o | ETB | the functions are applied consistently and continuously through all organisational units of the electronic part | c: 'trebaju' | q: Pritom, funkcije trebaju...dijela udžbenika
+14.3 | d | ETB | the price of the electronic part may be at most 30 % of the whole price of the textbook | c: it applies all three functions of čl. 9 st. 1 in a didactically and methodically effective way | v: functions=3, percent_max=30 | r: čl. 9 st. 1 | q: Cijena elektronskog dijela...cijene udžbenika
+14.3 | o | ETB | the functions are applied consistently and continuously through all organisational units of the electronic part | c: 'trebaju' | q: Pritom, funkcije trebaju...dijela udžbenika
+14.4 | c | independent experts (nezavisni stručnjaci) appointed by the minister | establish the category of the electronic part under čl. 14 st. 1 to 3 | r: čl. 14 st. 1; čl. 14 st. 2; čl. 14 st. 3 | q: Kategorizaciju elektronskog dijela...nezavisni stručnjaci
+14.4 | c | MR | appoint the independent experts who establish the category of the electronic part | q: nezavisni stručnjaci koje imenuje ministar obrazovanja, nauke, mladih, kulture i sporta
+15.1 | o | TB | not exceed the mass (weekly hours of the subject / total weekly hours) x m, where m, the greatest mass of all compulsory textbooks, is 3 kg for grades 1 to 4, 5 kg for grades 5 to 7 and 6 kg for grades 8 and 9 | c: primary school | v: mass_kg_max_grades_1_4=3, mass_kg_max_grades_5_7=5, mass_kg_max_grades_8_9=6 | q: Najveća dopuštena masa udžbenika u osnovnoj školi...iznosi 6 kg
+15.1 | d | TB | the total weekly hours in the formula are those of the compulsory subjects in the grade | q: Ukupna satnica u formulama...osnovne škole
+15.2 | d | TB | the greatest permitted mass does not apply to textbooks adapted for pupils with difficulties | r: čl. 15 st. 1
+15.3 | d | TB | the greatest permitted mass does not apply to textbooks for teaching in the language and script of national minorities imported from the state of the kin nation | r: čl. 15 st. 1
+16.1 | p | MIN | cooperate with competent education ministries and/or institutes for education and/or other education bodies ('educational partners') to make textbooks, follow this Rulebook and arrange textbook policy in the Canton | c: in accordance with the standard language in which the curriculum and teaching are carried out | q: Ministarstvo obrazovanja, nauke, mladih, kulture i sporta...drugim obrazovnim tijelima
+16.2 | p | MIN | found with one or more educational partners a joint council to make textbooks, follow the textbook standard and arrange a common textbook policy | c: regulated by an agreement
+16.3 | p | COU | have between five and eleven members | v: count_min=5, count_max=11 | r: čl. 16 st. 2 | q: može imati između pet i jedanaest članova
+16.3 | c | MR | appoint the members of the joint council, minding that it has experts for various teaching fields and textbook questions, teachers and university professors | c: under the agreement with the educational partners | r: čl. 16 st. 2 | q: članova koje imenuje ministar...univerzitetski profesori
+16.4 | c | MR | prescribe by a separate rulebook the appointment and dismissal of council members and other questions of the council's work | r: čl. 16 st. 3
+16.5 | p | MIN | authorise educational partners, on the basis of an agreement, to do the work of čl. 17 and 18 | c: the joint council of čl. 16 st. 2 has not been founded | r: čl. 16 st. 2; čl. 17; čl. 18
+17.1 | c | MIN | appoint the members of the expert commission for the assessment of textbooks and other educational materials | c: čl. 17 st. 4 and 8 and čl. 18 st. 7 give the minister powers over the commission
+17.2 | o | EC | have three members | v: count=3 | q: ima tri člana
+17.2.a | p | ECM | be a methodologist, scientist or expert for the subject or field of the textbook
+17.2.b | p | ECM | be a teacher (učitelj or nastavnik) of the subject with at least five years of teaching experience | v: work_experience_years_min=5
+17.3.a | p | ECM | for textbooks in the language and script of national minorities, be an expert of the field or subject and a methodologist who knows that language and script, and a teacher of the subject in that language and script | c: exception from čl. 17 st. 2 | r: čl. 17 st. 2
+17.3.b | p | ECM | for textbooks for pupils with developmental difficulties, be a scientist or expert of the educational-rehabilitation profile | c: exception from čl. 17 st. 2 | r: čl. 17 st. 2
+17.4 | p | MR | include independent experts in visual design, linguistics and/or digital technology in the assessment, who help the commission by an expert opinion within their field | c: where there is a need
+17.5 | o | MIN | appoint the expert commission for a particular subject or field and kind of school | c: PASSIVE; čl. 17 st. 1 names the Ministry
+17.6 | p | EC | assess several textbooks of the subject or field for which it is appointed
+17.7 | p | ECM | the same person may be a member of several expert commissions | c: where there is a need
+17.8 | p | MR | appoint, together with competent ministers of one or more cantons, an expert commission that establishes whether textbooks and other materials conform to the textbook standard | c: laid down by a mutual agreement
+17.9 | o | ECM | sign a statement before beginning work of not being the author of the textbook and its supplementary teaching aid, nor linked by kinship or business with the author or with any publisher of textbooks
+17.10 | d | ECM | is deemed linked by kinship with the author or publisher: marriage or extramarital union, blood relatives in direct line, adopter and adoptee, collateral relatives to the second degree, relatives by marriage to the second degree | v: kinship_degree_max=2 | r: čl. 17 st. 9
+17.11 | d | ECM | is deemed linked by business with the publisher or author if the member or a person linked to the member by kinship holds shares or a business share, is employed by the publisher or author, or stands in any business dependence on them | c: kinship is defined in čl. 17 st. 10, the text cites st. 9 | r: čl. 17 st. 9; čl. 17 st. 10 | q: smatrat će se da je član stručne komisije poslovno povezan...odnosno autoru
+17.12 | c | MR | adopt a rulebook on the choice and appointment of members, the way of deciding and other questions of the expert commission's work
+18.1 | o | EC | establish whether textbooks and other educational materials for primary and secondary school conform to the subject curriculum, related curricular documents and the standards and requirements of this Rulebook
+18.2 | o | ECM | give an individual expert opinion and deliver it electronically to the Ministry within 15 days | v: deadline_days=15, deadline_from=receipt of the application for assessment
+18.3 | d | individual expert opinion (pojedinačno stručno mišljenje) | contains information meant for the applicant and information meant for the Ministry | r: čl. 18 st. 2
+18.4 | o | EC | forward to the applicant, through the Ministry, the information meant for the applicant | r: čl. 18 st. 3 | q: Informacije iz stava (3)...prosljeđuje podnosiocu
+18.4 | o | SUB | correct the shortcomings and deliver the textbook to the Ministry with an answer to all comments of each member, within 15 days | v: deadline_days=15, deadline_from=receipt of the last individual expert opinion | q: dužan u roku od 15 dana...člana stručne komisije
+18.5 | o | EC | analyse together the revised textbook and the comments | q: Dorađeni udžbenik...zajednički analizira
+18.5 | o | EC | adopt a final expert opinion with reasons within seven days | v: deadline_days=7, deadline_from=receipt of the revised textbook | q: u roku od sedam dana...stručnog mišljenja
+18.6 | o | EC | adopt the final opinion by a majority of all its members | v: fraction_above=1/2
+18.7 | p | MR | dismiss a member and appoint a substitute | c: the member cannot for any reason make the assessment in time, or is found to have a conflict of interest
+19.1 | x | S | use textbooks and other educational materials (manuals) that are not on the list of approved textbooks | c: primary and secondary schools in the Canton | q: mogu se koristiti samo oni udžbenici...popisu odobrenih udžbenika
+19.2 | o | educational partners (obrazovni partneri), or the education ministry, institute or other education body authorised by the Ministry | propose the list of approved textbooks and manuals, with title, author, kind of school, subject, grade and publisher, and deliver it to the Ministry | r: čl. 16 | q: predlaže popis odobrenih udžbenika...Ministarstvu
+19.3 | o | MIN | adopt the decision on the list of approved textbooks and manuals for the next school year and publish it on its website by the end of June of the current school year | v: deadline_annual=06-30
+19.4 | p | MIN | supplement the decision on the list until the end of September | c: PASSIVE | v: deadline_annual=09-30 | r: čl. 19 st. 3
+20 | d | RB | enters into force on the day of adoption | v: in_force_days_after_adoption=0 | q: stupa na snagu danom donošenja
+20 | o | MIN | publish the Rulebook in the official gazette and on the Ministry's website | c: PASSIVE | q: bit će objavljen...stranici Ministarstva
+
+@ canton-srednjobosanski/kriteriji-i-procedure-zbrinjavanja-nastavnika
+1..a | d | CR | regulate the reasons for which the need for the work of a number of teachers ends in primary and secondary schools of the Canton
+1..b | d | CR | regulate the measures the school as employer must take before it states that the need for teachers' work has ended
+1..c | d | CR | regulate the admission of teachers left without part of the teaching norm, the reduction of the norm and the declaration of redundancy
+1..d | d | CR | regulate the criteria for stating that the need for teachers' work has ended
+1..e | d | CR | regulate the competent body (working body) that carries out the placement of teachers
+1..f | d | CR | regulate the forming of a list for the database
+1..g | d | CR | regulate the employment status of teachers being placed and of those not placed within the set period
+2..a | d | T | reason for the end of the need: less work because of new curricula
+2..b | d | T | reason for the end of the need: a changed enrolment plan compared with the year before
+2..c | d | T | reason for the end of the need: application of new pedagogical standards and norms
+2..d | d | T | reason for the end of the need: fewer pupils
+2..e | d | T | reason for the end of the need: fewer classes
+2..f | d | T | reason for the end of the need: organisational changes caused by education reform (rationalisation of schools)
+2..g | d | T | reason for the end of the need: other objective reasons
+3 | d | TR | a redundant teacher (tehnološki višak) is one left wholly without a teaching norm | c: čl. 13 st. 1 declares redundant (prekobrojan) the teacher with the fewest points | r: čl. 13 st. 1 | q: Tehnološkim viškom smatra se nastavnik koji u potpunosti ostane bez norme
+3 | p | TR | receive severance pay (otpremnina) | c: the prescribed procedure was carried out; the ruling was issued | q: ima pravo na otpremninu...izdano rješenje
+4.1 | o | S | review the existing organisation of the school's work and consider engaging the employee on other work for which the employee meets the conditions | c: before establishing that the need for the teacher's work has ended; in accordance with the law, the collective agreement and the school's general acts
+4.2 | o | S | analyse, establish and propose in good time a programme of further education (retraining and additional qualification) to prevent redundancy | c: PASSIVE; čl. 1 tač. b names the school
+4.3 | o | SD | assign a redundant teacher to work that requires lower qualifications only with the teacher's written consent
+4.4 | o | S | engage and employ the teacher in another educational institution on work that fits the teacher's qualifications | c: PASSIVE; čl. 1 tač. b names the school; the verb has no subject or object, the teacher of čl. 4 st. 3 is meant
+4.5 | o | S | pension the teacher off early | c: in accordance with the law; with the employee's consent; PASSIVE
+5.1 | o | TA | state in the application to the public competition: personal data (name, address, telephone and, where possible, e-mail); the name of the post; the ruling on redundancy or the certificate of an incomplete norm with the number of lessons missing; the certified list of points from the school concerned | q: U prijavi na javni konkurs...nastavne norme
+5.2 | o | TA | enclose the ruling on redundancy or the certificate of an incomplete norm and the list of points, in a certified copy or in the original, from the school concerned
+5.3 | o | S | prefer the teacher left without part of a full norm to the teacher hired for an indefinite time on an incomplete norm | c: several teachers with a right of priority apply; PASSIVE
+5.4 | o | TA | enclose the list of points, from which the choice for topping up is made | c: teachers in the same status, left without part of a full norm, apply to top up the norm; in accordance with the decree on hiring in the public sector of the Canton (7/19) | r: Uredba o postupku prijema u radni odnos u javnom sektoru u Srednjobosanskom kantonu | q: nastavnici prilažu bodovnu listu...(„Službene novine Srednjobosanskog kantona“, broj 7/19)
+6.1 | o | SD | make an agreement between the schools that regulates the rights and duties of the schools and of the teacher | c: the teacher works in two or more schools, for a definite or an indefinite time
+6.2 | x | S | employ a new employee | c: a teacher with a right of priority applies (redundant, left without part of a full norm in permanent employment, or permanently employed on an incomplete norm), acquired in schools of the Canton within the curriculum (NPP) under which the contract was made | q: Škole na području Kantona...ugovor sklopljen
+6.2 | o | S | prefer the teacher from a school of the Canton that works under the same curriculum (NPP) | c: a teacher with a right of priority applies from a school that teaches in Bosnian or in Croatian; the second, unnumbered part of the paragraph | q: Ako se na konkurs, a s pravom prioriteta...po istom NPP-u
+6.2 | o | S | prefer the teacher with the longer service in education after graduation or after gaining the prescribed qualification | c: several teachers apply from schools under the same curriculum; the second, unnumbered part of the paragraph | q: ako je više takvih nastavnika iz škole...radno mjesto
+6.3 | p | TP | have a right and priority to employment in another school on work within the teacher's profession | c: declared redundant or left without part of the norm in the school of permanent employment; in accordance with these Criteria; under a published competition
+6.4 | o | S | make a contract of employment for an indefinite time with the teacher who tops up the norm in this other school | c: the teacher has a contract for an indefinite time in another school; under a published competition; on the basis of a request, within the curriculum (NPP) of the existing contract
+6.5 | d | TP | the contract for an indefinite time under čl. 6 st. 4 does not depend on whether the competition says 'for a definite or an indefinite time' | c: teachers with a contract for an indefinite time in one school who apply in another under čl. 6 st. 3 | r: čl. 6 st. 3; čl. 6 st. 4
+6.6 | o | school (primary; osnovna škola) | prefer the teacher from a primary school of the Canton under the curriculum by which the school teaches | c: teachers with a right of priority apply from a primary and a secondary school | q: Ako se na konkurs u osnovnoj školi...izvodi nastavu
+6.6 | o | school (primary; osnovna škola) | prefer the teacher with the longer service in education after graduation or the prescribed qualification | c: several teachers from primary schools apply | q: ako je više takvih nastavnika iz osnovne škole...radno mjesto
+6.7 | o | school (secondary; srednja škola) | prefer the teacher from a secondary school of the Canton under the curriculum by which the school teaches | c: teachers with a right of priority apply from a primary and a secondary school | q: Ako se na konkurs u srednjoj školi...izvodi nastavu
+6.7 | o | school (secondary; srednja škola) | prefer the teacher with the longer service in education after graduation or the prescribed qualification | c: several teachers from secondary schools apply | q: ako je više takvih nastavnika iz srednje škole...radno mjesto
+6.8 | o | S | assign surplus lessons with priority to the teacher who works in the school for an indefinite time on an incomplete norm, without a competition | c: surplus lessons arise in the school; for every subject for which the teacher has the needed competences (qualification)
+7.1 | o | S | issue a ruling on redundancy | c: to a teacher declared redundant | q: Nastavniku koji je proglašen...o tehnološkom višku
+7.1 | o | S | issue a certificate stating the lessons the teacher gives and the lessons missing to a full norm | c: to a teacher with a contract for an indefinite time without a full norm | q: nastavniku koji ima sklopljen ugovor...do pune norme
+7.2 | d | topping up the teaching norm (dopuna nastavne norme) | the lessons needed to reach a full norm
+7.3 | o | TA | enclose the ruling or certificate of čl. 7 st. 1 | c: when applying as redundant or to top up the norm | r: čl. 7 st. 1
+7.4 | o | S | show the surplus of lessons as overtime in the school where the last contract of employment was made | c: the teacher is employed in two or more schools; the number of lessons exceeds 40 | v: lessons_above=40
+7.5 | o | S | apply the reduction of lessons to the lessons that were the subject of topping up | c: lessons are reduced for objective reasons
+7.6 | p | teacher or professional associate (nastavnik i stručni saradnik) | end by agreement the other employment and keep the employment in the school that can secure work in a full norm | c: tops up the norm in one or more schools; has contracts for an indefinite time with all of them; the volume of work has grown in the meantime
+7.7 | o | S | apply the reduction of lessons in the chosen school to the employee who used the right of čl. 7 st. 6 | c: lessons are reduced in the chosen school | r: čl. 7 st. 6
+7.8 | o | teacher or professional associate (nastavnik i stručni saradnik) | declare to the school director on the right of čl. 7 st. 6 seven days before the period for publishing the competition expires | v: deadline_days_before=7, deadline_from=counted back from the end of the period for publishing the competition | r: čl. 7 st. 6
+8.1 | o | S | prefer the candidate with rights under the three laws on veterans, holders of war decorations, demobilised veterans and members of their families | c: candidates with the same conditions apply on the basis of priority; the candidate delivers evidence from the institution competent by law | r: Zakon o pravima branilaca i članova njihovih porodica; Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica; Zakon o pravima demobilisanih branilaca i članova njihovih porodica
+8.2 | d | TA | the additional criterion covers all candidates of the competition who meet the general and special conditions
+9.1 | c | SC | establish and state that the need for teachers' work has ended
+9.2 | o* | SC | consist of three members: the school director; a trade union representative; one member of the governing board from among the teachers | v: count=3
+9.3 | o | SC | adopt its rules of procedure at the constituting session
+9.4 | o | SC | keep minutes of its work | c: PASSIVE
+9.5 | o | SC | draw up, with the school's professional services, a preliminary ranking list, post it on the school's notice board with the period for appeal, and send it to the governing board | q: komisija je obavezna...upravnom odboru škole
+9.5 | p | T | appeal against the preliminary ranking list within five working days | v: deadline_working_days=5, deadline_from=publication of the points | q: rok žalbe u trajanju od pet radnih dana od dana objavljivanja bodovanja
+10.1 | o | SB | adopt before the school year begins the decision on the final ranking list of teachers left partly or wholly without work | v: deadline_from=counted back from the beginning of the school year
+10.2 | o | SB | include in the decision the instruction on appeal, rights and how to exercise them, and have it delivered to the teacher | r: čl. 10 st. 1
+10.3 | o | SB | consider objections and establish the ranking list within eight days | v: deadline_days=8, deadline_from=expiry of the period for appeal | q: Upravni odbor škole je obavezan...utvrditi rang-listu
+10.3 | p | T | object to the Ministry against the ranking list within eight days | v: deadline_days=8, deadline_from=receipt of the decision | q: na koju se može podnijeti prigovor...prijema odluke
+10.4 | o | T | submit the objection in writing | c: PASSIVE
+10.5 | c | MIN | decide finally on the objection
+11.1 | o | S | deliver to the Ministry the list of candidates not accepted for topping up the norm | c: after the competition procedure ends
+11.2 | o | MIN | form a database of potential candidates for topping up during the teaching year from the lists of all schools that work under the same curriculum (NPP) | c: PASSIVE; čl. 11 st. 1 sends the lists to the Ministry | r: čl. 11 st. 1
+12.1 | o | S | reduce first the norm of permanently employed teachers who were employed by topping up their norm with the right of priority from another school | c: redundancy is declared or the norm reduced for a post; PASSIVE; čl. 13 st. 1 declares redundant the teacher with the fewest points | r: čl. 13 st. 1
+12.2 | d | CR | apply to the placement of teachers who become wholly redundant or are left without part of the norm, heeding the protection of employees and their rights under contracts for an indefinite time and giving priority to those so employed | c: in the situations of čl. 2 | r: čl. 2 | q: primjenjivat će se za zbrinjavanje nastavnika...radnicima koji su zasnovali radni odnos na neodređeno vrijeme
+12.3 | p | teacher (with at least 35 years of pension service; najmanje 35 godina penzijskog staža) | have absolute priority | c: cannot be pensioned | v: service_years_min=35 | q: Nastavnik koji ima najmanje 35 godina...apsolutni prioritet
+12.3 | p | teacher (with at least 35 years of pension service; najmanje 35 godina penzijskog staža) | top up the norm with other work without a norm, up to 6 lessons | c: cannot be pensioned; has no possibility to top up the norm in another school; with the consent of the minister | v: service_years_min=35, lessons_max=6 | q: ako nema mogućnost nadopune norme...kulture i sporta
+12.4.a | d | RL | criterion for ending the need and for the order on the list: qualification
+12.4.b | d | RL | criterion for ending the need and for the order on the list: length of service
+12.4.c | d | RL | criterion for ending the need and for the order on the list: participation in the defence of Bosnia and Herzegovina
+12.4.d | d | RL | criterion for ending the need and for the order on the list: state of health | c: čl. 12 st. 5 gives points for invalidity only | r: čl. 12 st. 5
+12.4.e | d | RL | criterion for ending the need and for the order on the list: social situation
+12.4.f | d | RL | criterion for ending the need and for the order on the list: assessment of work and commitment
+12.5 | d | RL | (row: qualification) fulfilled conditions of the primary or secondary school law, the curriculum and the pedagogical standards; no number of points is given | q: ~Stručna sprema nastavnika | r: ZOS; ZSS
+12.5 | d | RL | (row: service in education) after gaining the qualification, the period of training for independent work included: 1 point for each completed year | v: points=1, period_years=1 | q: ~Nastavnici i stručni saradnici
+12.5 | d | RL | (row: work outside education) 0.51 points for each completed year | v: points=0.51, period_years=1 | q: ~Rad van obrazovanja
+12.5 | d | RL | (row: participation in the defence of BiH for longer than two years) 2 points | v: points=2, service_years_above=2 | q: ~Učešće u odbrani
+12.5 | d | RL | (row: invalidity) 0.1 points for each per cent of invalidity | c: evidence from the competent health institution | v: points=0.1, percent=1 | q: ~Invalidnost
+12.5 | d | RL | (row: the only earner in a family of four or more) 4 points | v: points=4, household_members_min=4 | q: ~Radnik koji jedini ostvaruje prihode a živi u četveročlanoj
+12.5 | d | RL | (row: the only earner in a family of three) 3 points | v: points=3, household_members=3 | q: ~Radnik koji jedini ostvaruje prihode a živi u tročlanoj
+12.5 | d | RL | (row: the only earner in a family of two) 2 points | v: points=2, household_members=2 | q: ~Radnik koji jedini ostvaruje prihode a živi u dvočlanoj
+12.5 | d | RL | (row: single parent) 3 points | v: points=3 | q: ~Samohrani roditelj
+12.5 | d | RL | (row: parent of a severely disabled child) 3 points | v: points=3 | q: ~Roditelj teže
+12.5 | d | RL | (row) single criteria named before do not exclude each other; family means the narrower family (spouses and children, children in regular schooling) | c: the parenthesis is not closed in the print | q: ~Pojedini prethodno
+12.5 | c | SC | (row: excellence / assessment of work and commitment) give 1 to 3 points | v: points_min=1, points_max=3 | r: čl. 9 | q: ~Izvrsnost
+= 12.5 | each row of the points table has its norm; the lines 'Na osnovu radnog staža' and 'Na osnovu socijalnog stanja' are titles.
+12.6 | o | SD | settle by a ruling, within the 40-hour working week, the position of teachers who were hired for a full norm and lack 1 or 2 lessons | c: with the consent of the Ministry | v: lessons_missing_min=1, lessons_missing_max=2, hours_per_week=40
+13.1 | d | RL | the place on the ranking list is set by the sum of all the teacher's points | q: Mjesto na rang-listi...Kriterija i procedura
+13.1 | o | SC | declare redundant (prekobrojan) the teacher with the fewest points | c: PASSIVE; čl. 9 st. 1 has the commission state the end of the need | r: čl. 9 st. 1 | q: prekobrojnim proglašava nastavnik s najmanjim brojem bodova
+13.2 | p | TR | keep the right of priority in accordance with the labour law | r: Zakon o radu | q: Nastavnik proglašen tehnološkim viškom...Zakonom o radu
+13.2 | p | TS | keep the status until the lost status is regained | c: had a full norm; applies to competitions regularly, which is obligatory | q: Nastavnik koji je imao punu normu...prijavljivanja na konkurs
+14..a | o | T | prove qualification by a certified copy of the diploma | c: čl. 14 names no evidence for participation in defence or for the assessment of work | r: čl. 12 st. 4
+14..b | o | T | prove service by a certified list of the competent pension and invalidity insurance body | r: čl. 12 st. 4
+14..c | o | T | prove the number of household members and their status by a certificate, ruling or other legal act of the competent body (birth and marriage extracts, certificates of pupil or student status, of pension insurance, of the employment service and other) | r: čl. 12 st. 4
+14..d | o | T | prove invalidity by a ruling or certificate of the competent health institution | r: čl. 12 st. 4
+15.1 | o | S | bring its rulebooks and other acts into line with these Criteria within 30 days | v: deadline_days=30, deadline_from=adoption of these Criteria
+15.2 | x | S | fill posts any further | c: the rulebook and other acts that clearly prescribe the conditions, procedure and points for filling posts, reducing the norm and declaring redundancy have not been brought into line with the law and these Criteria
+15.3 | o | S | apply these Criteria directly | c: until its acts are brought into line; PASSIVE | r: čl. 15 st. 1
+16 | d | earlier criteria and internal documents of schools (prethodni kriteriji i interni dokumenti) | cease to apply, where they concern filling vacant posts, reducing and topping up the norm and declaring redundancy | c: on the day these Criteria enter into force
+17 | d | CR | enter into force on the day of adoption | v: in_force_days_after_adoption=0 | q: stupaju na snagu danom donošenja
+17 | o | MIN | publish the Criteria in the official gazette | c: PASSIVE | q: objavit će se u „Službenim novinama Srednjobosanskog kantona“
+
+@ canton-srednjobosanski/pedagoski-standardi-za-predskolski-odgoj-i-obrazovanje
++ adopted under the preschool law 11/01, repealed by 10/17, whose čl. 79 st. 2 keeps earlier bylaws in force only so far as they do not contradict it, until new ones are adopted
+1 | d | PS | regulate the role of pedagogical standards, forms of educational work, organisational forms of preschool institutions, programmes, the content of standards and norms, premises and the number of children per group, the number of educators, professional associates and auxiliary technical staff, and the structure and description of tasks within the 40-hour working week | q: uređuje se uloga pedagoških standarda...40-satne radne sedmice
+2 | d* | PS | contribute to: optimal pedagogical rationalisation of the system; encouragement of the whole development of the child's functions, abilities and possibilities; development of preschool education as an integral part of the Canton's education system on a humanist approach; better quality and modern educational work; introduction of general and didactic equipment and new methods; a stronger professional-pedagogical process in carrying out programmes
+3 | d | form of work with preschool children (oblik rada) | institutional forms of work in the system of preschool institutions | q: ~institucionalni
+3 | d | form of work with preschool children (oblik rada) | shorter programmes that can be organised as non-institutional forms at preschool institutions, within other institutions, in all forms of ownership | q: ~kraći programi
+3 | d | form of work with preschool children (oblik rada) | other organised programme forms of work with children | q: ~drugi organizirani
+4.1 | d | nursery (jaslice) | organisational form for children aged 1 to 3 | v: age_years_min=1, age_years_max=3 | q: ~jaslice
+4.1 | d | kindergarten (vrtić) | organisational form for children from age 3 to school | v: age_years_min=3 | q: ~vrtić
+4.1 | d | playroom (igraonica) | organisational form for work with children from age 3 to school | v: age_years_min=3 | q: ~igraonica
+4.1 | d | combined preschool institution (kombinirana predškolska ustanova) | organisational form for children of nursery and kindergarten age | q: ~kombinirane
+4.2 | p* | PI | keep children for: a full-day stay; a half-day stay; a flexible stay depending on the parents' need
+5.1 | o | PI | carry out primary, special, shorter and specialised programmes of educational work | c: in accordance with čl. 21 of the preschool law 11/01; PASSIVE | r: ZPO
+5.2 | d | programme of educational work (program odgojno-obrazovnog rada) | sets the aims and tasks, content and kind, scope, forms and duration of the work and the profile and qualifications of the staff who carry it out | r: čl. 5 st. 1
+! 6.1 | the lead-in 'Programi predškolskog odgoja mogu se ostvarivati:'.
+6.2 | p* | school (regular primary, founded by the Canton; redovna osnovna škola) | carry out preschool programmes for children from age three to primary school | v: age_years_min=3 | c: the local self-government unit, with the consent of the Canton, establishes the need; a kindergarten cannot be founded because there are too few children (not more than the prescribed number for one group); children cannot be taken into the nearest kindergarten; the Ministry consents, at the request of the school and of the local self-government unit; funds are secured; the Ministry consents to the draft contract of the local self-government unit and the school on financing; the text does not say whether the conditions are cumulative
+6.3 | p | school (private primary; privatna osnovna škola) | carry out preschool programmes for children from age three to school | v: age_years_min=3 | c: the Ministry consents to the school's request
+6.4 | p* | school (art, giving primary education, founded by the Canton; umjetnička škola) | carry out preschool programmes for children from age three to primary school | v: age_years_min=3 | c: the local self-government unit, with the consent of the Canton, establishes the need; the Ministry consents, at the request of the school and of the local self-government unit; funds are secured; the Ministry consents to the draft contract of the local self-government unit and the school on financing
+6.5 | p* | special institution for primary education of children with developmental difficulties, founded by the Canton – Ministry of Education (posebna ustanova) | carry out preschool programmes for children with developmental difficulties | c: the Ministry consents, at the request of the institution and of the local self-government unit; there is at least one group of children with rulings of the first-instance commission on the kind and degree of difficulty; the prescribed conditions for the programme are secured; funds are secured in the cantonal budget, on the Ministry's position | v: groups_min=1
+6.6 | d | special institution for children with developmental difficulties (posebna ustanova) | the criteria for organising preschool programmes are the same as for programmes in kindergartens
+6.7 | p* | special institution for primary education of children with developmental difficulties, founded by the Canton – Ministry of Health and Social Policy (posebna ustanova) | carry out preschool programmes for children with developmental difficulties | c: the competent ministry consents, at the request of the institution and of the local self-government unit; there is at least one group of children with rulings of the first-instance commission on the kind and degree of difficulty; the Ministry of Education has stated that the prescribed conditions for the kind and degree of difficulty are met; funds are secured in the cantonal budget | v: groups_min=1
+7 | d* | PS | set common criteria for: 1. the premises of preschool institutions; 2. the number of children in groups; 3. the number of educators, professional associates and associates; 4. the number of managing, administrative and auxiliary staff; 5. the structure and volume of work within the 40-hour working week
+8.1.a | o | PI | secure a built area of at least 3 m2 and 8 m3 per child of nursery age (1 to 3 years) | v: area_m2_per_child_min=3, volume_m3_per_child_min=8, age_years_min=1, age_years_max=3
+8.1.b | o | PI | secure a built area of at least 2.2 m2 and 6 m3 per child of kindergarten age (3 to 6 years) | v: area_m2_per_child_min=2.2, volume_m3_per_child_min=6, age_years_min=3, age_years_max=6
+8.2 | o | PI | secure a sanitary room, kitchen, service room, common room, isolation room, cloakroom, auxiliary rooms, fire escape routes and other rooms important for the work | c: suited to the number of children; the text says 'odgojno-obrazovne ustanove'
+9.1 | o | nursery (jaslice) | group of children aged 1 to 2: 12 to 16 children | v: age_years_min=1, age_years_max=2, count_min=12, count_max=16 | q: ~odgojna grupa djece uzrasta od 1
+9.1 | o | nursery (jaslice) | group of children aged 2 to 3: 16 to 21 children | v: age_years_min=2, age_years_max=3, count_min=16, count_max=21 | q: ~odgojna grupa djece uzrasta od 2
+9.1 | o | nursery (jaslice) | mixed group: 14 to 18 children | v: count_min=14, count_max=18 | q: ~mješovita
+9.2 | o | kindergarten (vrtić) | group of children in the 4th year of life: 18 to 23 children | v: year_of_life=4, count_min=18, count_max=23 | q: ~odgojna grupa djece u 4.
+9.2 | o | kindergarten (vrtić) | group of children in the 5th year of life: 20 to 25 children | v: year_of_life=5, count_min=20, count_max=25 | q: ~odgojna grupa djece u 5.
+9.2 | o | kindergarten (vrtić) | group of children in the 6th year of life: 25 to 32 children | v: year_of_life=6, count_min=25, count_max=32 | q: ~odgojna grupa djece u 6.
+9.2 | o | kindergarten (vrtić) | mixed group from age 3 to school (three year groups): 22 to 28 children | v: age_years_min=3, count_min=22, count_max=28 | q: ~mješovita
+9.3 | o | playroom (igraonica) | 22 to 28 children | v: count_min=22, count_max=28
+9.4 | o | kindergarten (special group; specijalna odgojna grupa) | special group of children with developmental impairments: 6 to 8 children | v: count_min=6, count_max=8 | q: ~specijalna grupa djece sa smetnjama
+9.4 | o | kindergarten (special group; specijalna odgojna grupa) | special group of children with combined impairments: 4 to 6 children | v: count_min=4, count_max=6 | q: ~specijalna grupa djece s kombiniranim
+10.1 | o | PI | shorter programmes or groups of programmes for children of the same age (compensatory, rehabilitation): 25 to 32 children | v: count_min=25, count_max=32
+10.2 | o | PI | shorter programmes for children of different ages (whole developmental programme, intervention): 20 to 25 children | v: count_min=20, count_max=25
+11.1 | o | nursery (jaslice) | full-day stay, group of the same age or mixed (1 to 3 years): 2 workers, 1 carer and 1 educator | v: staff_count=2, carer_count=1, educator_count=1, groups=1 | q: ~odgojna grupa djece iste dobi
+11.1 | o | nursery (jaslice) | half-day stay, group of the same or mixed age: 1 worker, half a carer and half an educator | v: staff_count=1, carer_count=0.5, educator_count=0.5, groups=1 | q: ~odgojna grupa djece istog
+11.2 | o | kindergarten (vrtić) | group in a full-day stay: 2 workers (educators) | c: the line was written by 8/06 (in force on publication, 3. 7. 2006) | v: educator_count=2, groups=1 | q: ~odgojna grupa djece u cjelodnevnom
+11.2 | o | kindergarten (vrtić) | group in a half-day stay: 0.5 workers | v: staff_count=0.5, groups=1 | q: ~odgojna grupa djece u poludnevnom
+11.3 | o | playroom (igraonica) | group staying up to 5 hours: 1 worker | v: staff_count=1, groups=1, hours_per_day_max=5 | q: ~odgojna grupa djece u boravku
+11.4 | o | kindergarten (special group; specijalna odgojna grupa) | full-day stay of children of kindergarten age with developmental impairments: 1 worker (defectologist) | v: defectologist_count=1, groups=1 | q: ~cjelodnevni
+11.4 | o | kindergarten (special group; specijalna odgojna grupa) | half-day stay of children with developmental impairments: 0.5 workers (defectologist) | v: defectologist_count=0.5, groups=1 | q: ~poludnevni
+12.1.a | o | PI | have 0.5 of a pedagogue (pedagogue-psychologist, pedagogue) for up to 10 groups | c: exactly 10 groups fall under item b) too | v: pedagogue_count=0.5, groups_max=10
+12.1.b | o | PI | have 1 pedagogue (pedagogue-psychologist, pedagogue) for 10 groups and more | c: exactly 10 groups fall under item a) too | v: pedagogue_count=1, groups_min=10
+12.2 | d* | professional associate (stručni saradnik) | in a preschool institution can be: a paediatrician; a dentist; a speech therapist; a psychologist; a teacher of foreign languages; a teacher of art, music and physical education; teachers of other educational fields
+12.3 | o | PI | regulate the conditions and norms of work of professional associates by a separate contract, with the founder's consent
+13 | p | PI | have other professional associates and associates (librarian, administrative-financial worker, medical technician and the like) | c: in accordance with a contract with the founder
+14 | o | PI | have a director | v: director_count=1
+15.1 | o | PI | have 1 worker for stewardship, purchase and storage of food | v: economist_count=1
+15.2 | o | PI | have for up to 50 children 1 cook | v: children_max=50, staff_count=1 | q: ~do 50
+15.2 | o | PI | have for up to 100 children 2 workers: a cook and a servery worker | v: children_max=100, staff_count=2 | q: ~do 100
+15.2 | o | PI | have for up to 200 children 3 workers: a cook, an assistant cook and a servery worker | v: children_max=200, staff_count=3 | q: ~do 200
+15.3 | o | PI | have 1 cleaner for 250 m2 | v: cleaner_count=1, area_m2=250
+15.4 | o | PI | have 1 caretaker-stoker for up to 1,000 m2 | v: caretaker_stoker_count=1, area_m2_max=1000
+16.1 | d | PD | the director is the employer
+16.2 | o | PD | manage the institution's work and care for the carrying out of the programme, its general interest and the conditions in which children stay and employees work
++ adopted under the preschool law 11/01, repealed by 10/17, whose čl. 79 st. 2 keeps earlier bylaws in force only so far as they do not contradict it, until new ones are adopted; the list of tasks breaks off after its fifth item, where the only copy found ends
+16.3 | o | PD | respect and carry out laws and regulations on the activity | q: ~poštovati i provoditi
+16.3 | o | PD | organise and coordinate the institution's work | q: ~organizirati
+16.3 | o | PD | answer for the lawfulness of the institution's work | q: ~odgovarati
+16.3 | o | PD | cooperate with state bodies, the local community, schools and the like | q: ~sarađivati
+16.3 | o | PD | respect the duties of čl. 45 of the preschool law 11/01 | r: ZPO | q: ~poštovati obaveze
+= 16.3 | the five items the scan shows each have a norm; the rest is missing.

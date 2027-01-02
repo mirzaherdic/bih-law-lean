@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3506 · Extracted the norms of the Srednjobosanski kanton textbook standard (142), criteria on redundant teachers (99) and preschool standards (60; the source text breaks off in čl. 16); every paragraph and item read. Leads in documentation/leads/mh-3506-sbk-school-standards.md; the candidate search is MH-3645.
 - 2027-01-02 · MH-2953 · Candidate search of the RS rulebooks on the management of confiscated property (91/20, 21/19, 100/18) against the law 65/18 and the procedure, misdemeanour and obligations laws: BIH-4196 to BIH-4203, schedule rs-puoi-41 (no overlap); certify batches MH-3675, MH-3676
 - 2027-01-02 · MH-2946 · Searched the free legal aid laws and rulebooks of Kanton Sarajevo, Zeničko-dobojski, Tuzlanski and Zapadnohercegovački kanton within themselves and against the FBiH procedure laws: 12 candidates (BIH-4173 to 4184), schedule ks-zbpp-21, ten leads settled; certify MH-3669, MH-3670, MH-3671.
 - 2027-01-02 · MH-2851 · Certify, public order laws of ŽZH, HNK and Kanton 10: BIH-2898 and 2965 (notices), 2901 and 2971 (a parent who urges a minor) proved once; BIH-2970 (craftsman) rejected, settled by lex specialis. Method: three notes under "Two fine ranges for one act".
