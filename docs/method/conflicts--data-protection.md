@@ -39,3 +39,6 @@ State Zakon o zaštiti ličnih podataka (12/25), applied since the beginning of 
   it acts like *lex superior* and does not settle. An inference: prove the clause as reconciling as a control.
 - **Lists of persons granted a right that tells of an illness** (Tuzla law on veterans' supplementary rights čl. 56; MH-3754, MH-3954, BIH-4398, certified): a heading 'према Закону о заштити личних података' and a paragraph that cites one ground of the law of 2006 for processing
   without consent are no clause that gives way. An inference: prove the other reading as a control. Čl. 11 st. 2 tač. b and g are two `OpenTerm`s; čl. 53 st. 1 is no exception of čl. 11 ('u skladu s ovim zakonom').
+- **A register a law orders by name and whose content it leaves to a minister** (FBiH foster care law čl. 51 st. 1, 4, rulebook 35/18; MH-3665, BIH-4160, 4161, 4163, proved once): for a special category not named in the law, čl. 11 st. 2 tač. b, g and h
+  (with st. 3) are three `OpenTerm`s, and no words decide. Prove the law as sufficient as a control. Also read whether the register as a whole is a processing already begun (čl. 116 st. 2): prove the conflict for a day after 8. 3. 2027 too. The personal number needs no open term: a power to
+  prescribe the content is not 'izričito' (BIH-4162).

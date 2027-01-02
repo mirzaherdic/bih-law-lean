@@ -17,6 +17,10 @@ Belonging to a people, not citizenship. Register čl. 5 tač. 2 and čl. 7 tač.
 
 Common question of BIH-4160, 4161 and 4163: whether foster law čl. 51, which orders the register and leaves its content to the minister, is the law that čl. 11 st. 2 tač. b, g or h asks for. Written as open terms.
 
+## Outcome (MH-3665)
+
+All four proved once, left candidates; cross-check MH-4054. Foster law čl. 51 is a law and orders the register; whether it has the quality data law čl. 11 st. 2 tač. b, g or h asks for, no words decide: three open terms, with the other reading as a control. BIH-4162 rests on no open term.
+
 ## Dropped
 
 - **Ordinary data of the register against data law čl. 8 st. 1 and 2** (names, address, education, occupation, work and marital status, kinship, payments). Unlike BIH-2347, a law orders this very register, its keeper and its source (foster law čl. 51 st. 1, 2). That it leaves the kinds of data to the minister is a question about that law
