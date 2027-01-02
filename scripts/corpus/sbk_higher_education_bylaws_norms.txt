@@ -1,0 +1,258 @@
+# Norms of four rulebooks of Srednjobosanski kanton on higher education, written by hand after reading each article (MH-3515).
+# Format: scripts/corpus/sbk_school_standards_norms.py; codes: sbk_higher_education_bylaws_norms.py. Prilog 1 of the scientific fields: sbk_scientific_fields.txt.
+@ canton-srednjobosanski/pravilnik-o-registru-visokoskolskih-ustanova-i-studijskih-programa
+1 | d* | RB | regulates the setting up and keeping of the Register of higher education institutions with valid work permits of the ministry (active institutions), of units of institutions with their seat outside the canton and of study programmes, its form and content, the procedure of entry, change of data and deletion, the consequence of not submitting a request, the forms and contents of the requests for entry and for an extract, the availability of data and the transitional provisions on the previous register | q: Ovim Pravilnikom uređuje se uspostavljanje...vođenje Registra.
+2.1 | c | MIN | keeps the Register, a document of permanent value | q: Registar je dokument trajne vrijednosti koji vodi Ministarstvo | v: retention=permanent
+2.1 | d | REG | holds the higher education institutions founded or working in the canton on the basis of the law | c: they have the prescribed permits, licences or decisions for work issued by the ministry; they have approved study programmes; they have a current accreditation | q: u koji se upisuju visokoškolske ustanove...aktuelnu akreditaciju.
+2.2 | o | MIN | keep the Register in written and electronic form
+3.1 | p | HEI | start work, enrol students and carry out higher education, a right acquired by entry in the ministry's Register | c: it has a decision, licence or work permit issued by the ministry; as prescribed by LAW; LAW čl. 26 st. (3) asks for entry in the court register as well | r: LAW čl. 26
+3.2 | p | organisational unit (organizaciona jedinica) or study programme (studijski program) of a higher education institution | carry out the activity, a right acquired by entry in the ministry's Register | c: it has a decision, licence or work permit issued by the ministry
+4 | o | HEI | be entered in the court register too, besides the ministry's Register | q: Osim u Registar Ministarstva...u sudski registar | r: LAW čl. 26
+4 | d | HEI | acquires legal personality by entry in the court register | q: u sudski registar, čime stiče svojstvo pravnog lica, kako je to propisano Zakonom | r: LAW čl. 26
+5..a | d | REG | holds the universities and colleges with a permit, decision or licence for work: those founded and accredited before this Rulebook was adopted and those founded after it entered into force
+5..b | d | REG | holds the organisational units of universities
+5..c | d | REG | holds the approved or licensed study programmes
+5..d | d | REG | holds the rectors, directors and deans
+5..e | d | REG | holds the teaching and research bases and the agreements with other teaching bases for study programmes | c: depending on the field of study
+5..f | d | REG | holds the units of higher education institutions of the canton that work outside their seat
+5..g | d | REG | holds the accreditations, of institutions and of study programmes
+5..h | d | REG | holds all changes of status and changes of data
+5..i | d | REG | holds prohibitions of work, cessation of work and withdrawal of the licence or permit and of accreditation
+5..j | d | REG | holds the units of higher education institutions with their seat outside the canton
+5..k | d | REG | holds notes and other data in line with the law
+6.1 | d | REG | holds two groups of institutions: (1) active and accredited institutions founded in the canton and active units of institutions with their seat outside the canton, entered in the previous register before this Rulebook was adopted, and (2) institutions founded after this Rulebook was adopted, entered for the first time
+6.2 | o | MIN | transfer and confirm in this Register the entry of institutions already in the previous register, with the data updated and the new data of this Rulebook entered | c: the institution has verification and accreditation from the previous period; PASSIVE
+6.3.a | o | HEP | submit a request for confirmation or transfer of the data and for their updating and completion in the new register | c: TWO
+6.3.b | o | HEP | enclose proof of the previous accreditation, the decision on founding, the decisions approving study programmes with the elements prescribed by this Rulebook, and other proof the ministry asks for | c: TWO
+6.3.c | o | MIN | check administratively the relevance and completeness of the proof and data and record the institutions in the new register as active | c: institutions of st. (2), already in the previous register
+6.4.a | o | HEN | submit a request for entry in the Register | c: first entry
+6.4.b | o | HEN | enclose the complete documentation of čl. 17 | c: first entry | r: čl. 17
+6.4.c | o | MIN | carry out the entry in the Register and check the documentation and proof enclosed with the request | c: newly founded institutions, first entry
+6.5 | o | HEI | start the entry by a request on the prescribed form | c: PASSIVE | r: čl. 22
+6.6 | o | MIN | issue a decision on entry in the Register | c: čl. 19 has the minister adopt it | r: čl. 19
+7..a | x | HEI | carry out the activity, and is held to have no legal legitimacy to work | c: NOREQ; if entry is a condition under the law
+7..b | d | change of data (promjena) | has no legal effect | c: NOREQ; the request for that change was not submitted
+7..c | x | MIN | consider new requests for entry, alterations or changes until the earlier compulsory entry is carried out | c: NOREQ; PASSIVE
+7..d | d | HEI | is responsible for the consequences of a discrepancy between the real state and the data in the Register until the change of data is entered | c: NOREQ
+8.1 | o | MIN | keep the written Register in a hardbound book with numbered pages and columns for the data of čl. 13 | c: PASSIVE | r: čl. 13
+8.2 | o | electronic Register (elektronski registar) | contain the same forms and data as the written version
+8.3 | o* | MIN | keep the written Register as a book of A-3 format, hardbound with dark grey covers, with the names of the state, the FBiH and the ministry in both languages and the logo of the canton in large golden letters in the middle of the upper half, and the title 'Registar visokoškolskih ustanova', Knjiga II, in the middle of the cover | c: PASSIVE | v: format=A-3, book_number=2
+8.4 | o | MIN | have the sheets of the book made of white paper, the pages numbered except the title page and the first inner page, and the tables marked in black | c: PASSIVE
+8.5 | o | MIN | enter on the first page of the first sheet the data on the minister (name and period of appointment, in several numbered columns) and on the inner page the instruction for keeping the Register and the name and post of the person authorised to keep it | c: PASSIVE
+8.6 | o | MR | certify the Register with signature and the ministry's stamp before the first entry, writing on the first page that it contains 440 pages in total | v: page_count=440
+9.1 | o | MIN | keep the written Register so that each institution has its own number and separate pages and the data are entered by hand | c: PASSIVE
+9.2 | o | MIN | keep the electronic form in the ministry's official database | q: ^
+9.2.a | o | EREG | contain all data of the written form, with additional technical marks
+9.2.b | o | EREG | allow search, filtering and the making of reports and certificates
+9.2.c | p | ministry (authorised officials: administrator and operators) | have access to the electronic Register
+9.2.d | o | MIN | make a backup copy of the database every month | c: PASSIVE | q: sigurnosna kopija baze se pravi mjesečno | v: interval_months=1
+9.2.d | o | MIN | make a backup copy of the database every week | c: when needed or by an assessment of risk; PASSIVE | q: sigurnosna kopija baze se pravi … ili po potrebi / procjeni rizika, na sedmičnom nivou | v: interval_weeks=1
+10.1 | o | MIN | make the basic data of the Register (name of the institution, work permit, accreditation, study programmes) available to the public on its web page | c: PASSIVE
+10.2 | p | any person | obtain the detailed data of the Register on request | c: in line with the law on freedom of access to information and the rules on protection of personal data | r: Zakon o slobodi pristupa informacijama
+10.3 | o | EREG | be technically protected against unauthorised access
+11.1 | p | HEI | have an unlimited number of linked entries in the electronic Register, not limited to one page
+11.2 | o | EREG | allow viewing by institution, cycle, study programme, accreditation, mode of delivery and so on
+12.1 | o | EREG | allow the entry of all data of čl. 13 | r: čl. 13
+12.2.a | o | EREG | allow the search and filtering of data by name, cycle, status and other criteria
+12.2.b | o | EREG | allow the export of data to PDF and to tabular formats (CSV/XLSX)
+12.2.c | o | EREG | produce certificates of entry automatically
+12.2.d | o | EREG | assign an internal mark to institutions transferred from the previous register
+13.1 | d | REG | (A, general data) contains: 1) name, name in English if so registered, and abbreviation; 2) registration number and, for accredited institutions of the first book, the former number with the date of entry; 3) decision on entry, its date and number, and the date of entry; 4) registration number and number of the decision on entry in the court register; 5) title, number and date of the founding act; 6) the ministry's decision on the conditions for founding, starting work and carrying out the activity; 7) rector or director (name, title, function, date of taking office, term); 8) name and seat (address, telephone, e-mail); 9) name and address of the founder; 10) public or private; 11) code and name of the activity by the national classification, from the court register; 12) tax identification number; 13) number given by the Federal Institute of Statistics | q: A) OPĆI PODACI: … 1) Naziv visokoškolske ustanove...za statistiku za SBK / KSB. | v: data_count=13
+13.1 | d | REG | (B, decisions, permits, licences, accreditation) contains: 1) number and date of the ministry's decision on the conditions for founding and starting work, date of the start of work; 2) other permits of the ministry prescribed by law; 3) number and date of the permit for a distance learning study; 4) data on accreditation (decision, status and other data); 5) work permit of institutions registered in the canton for units outside their seat; 6) work permit of an institution with its seat outside the canton; 7) decision on abolition and date of cessation of the activity; 8) decisions on withdrawal of the approval, decision or licence, on prohibition of work and on abolition of accreditation | q: B) RJEŠENJA / DOZVOLE / LICENCE, AKREDITACIJA:...rješenja o ukidanju akreditacije; | v: data_count=8
+13.1 | d | REG | (C, organisational units) contains: (1) name; (2) seat; 3) number and date of the decision or permit for founding the unit; 4) data on deans or directors | q: C) ORGANIZACIONE JEDINICE:...podaci o dekanima / direktorima. | v: data_count=4
+13.1 | d | REG | (D, changes of status and of other data) contains: 1) changes of status; 2) other changes of data | q: D) STATUSNE I OSTALE PROMJENE PODATAKA:...2) Ostale promjene podataka. | v: data_count=2
+13.1 | d | REG | (E, deletion from the register) contains the decisions on deletion, their date and number | q: E) BRISANJE IZ REGISTRA:...datum i broj. | v: data_count=1
+13.1 | d | REG | (F) contains notes | q: F) NAPOMENE
+13.1 | d | REG | (G, study programmes) contains: 1) name, in one of the official languages and in English; 2) organisational unit; 3) place of delivery; 4) number and date of the decision or approval on the conditions for the programme; 5) year from which it is delivered; 6) year and period in which it ceased to be active; 7) scientific area and field; 8) language; 9) mode of delivery; 10) practical teaching and its period; 11) teaching and research base, date and term, and agreements if any; 12) number and date of the approval or licence; 13) decision on accreditation; 14) withdrawal of accreditation or approval; 15) title acquired; 16) cycle, duration in years and number of ECTS credits; 17) link to the web page with the description or catalogue; 18) consent for delivery outside the canton and approval of the competent body there; 19) data on programmes of units of institutions with their seat outside the canton | q: G) STUDIJSKI PROGRAMI: … 1) Naziv studijskog programa...čije je sjedište izvan Kantona. | v: data_count=19
+= 13.1 | the seven norms A) to G) list every item of the group in the action
+14.1 | o | MIN | place the instruction for keeping the Register on the first inner page of the first sheet | c: PASSIVE | q: ^
+14.1.1 | o | MIN | assign each subject on entry a registration number, used on all acts of the Register on that subject and entered in form R-VŠU | q: U rubriku Obrasca R-VŠU...prilikom upisa subjekta u Registar
+14.1.1 | x | MIN | assign the same registration number to more than one higher education institution | q: može se dodijeliti samo jednoj visokoškolskoj ustanovi
+14.1.2 | d | registration number (matični redni broj upisa) | has two digits, starts from 01 and goes on in the order of entry, with the page number of three digits, starting from 001, added | c: accredited higher education institutions | q: Matični redni broj upisa...po upisu novog pravnog subjekta. | v: digits=2, page_digits=3
+14.1.2 | x | MIN | change the registration number assigned to a subject, or assign it to another subject after the first is deleted | c: PASSIVE | q: Dodijeljeni registarski broj...drugom subjektu upisa.
+14.1.3 | d | registration number (registarski broj subjekta upisa) | contains the base registration number, the marks of the column of organisational units and a separate mark and number of the study programme
+14.1.4 | o | MIN | enter the data of čl. 13 in the order given there, each group A) to F) on two pages and group G) (study programmes) on the following 10 pages, and then start the next number of an institution in the same way | c: PASSIVE | r: čl. 13 | v: pages_per_group=2, pages_study_programmes=10
+14.2 | d | form (R-VŠU) | shows the look of the pages of the Register and is part of this Rulebook | c: FORM
+15.1 | o | HEN | submit a request for entry in the ministry's Register, for the institution or for a new study programme | c: after it obtains the decision, permit or licence prescribed by LAW
+15.2 | o | HER | start the procedure by submitting the request for entry to the ministry
+15.3 | o | HEN | submit the request for entry within 30 days of obtaining the decision, permit or licence | c: a newly founded institution or a new study programme; čl. 18 st. (2) asks for a new study programme to be reported at once and at the latest within 15 days | v: deadline_days=30, deadline_from=obtaining the decision / permit / licence | r: čl. 18 st. 2
+16 | o | HEP | submit a request for renewed entry within 30 days of the entry into force of this Rulebook and the setting up of the book and the electronic form, with the documentation the ministry determines and asks for | c: accredited institutions entered in the previous register and active units of institutions with their seat outside the canton | v: deadline_days=30, deadline_from=entry into force of this Rulebook and setting up of the Register | r: čl. 30 st. 2; čl. 31
+17.1.a | o | HEI | enclose the decision, permit or licence for the institution and for the study programme (separately for a distance learning study), permits for work outside the seat in the canton and permits of the education authorities of the other territory | c: ENC
+17.1.b | o | HEX | enclose the work permit for an institution with its seat outside the canton | c: ENC
+17.1.c | o | HEI | enclose the founding act | c: ENC
+17.1.d | o | HEI | enclose the ministry's decision on the conditions for founding, starting work and carrying out the activity | c: ENC
+17.1.e | o | HEI | enclose the decision on entry in the court register and all its changes | c: ENC
+17.1.f | o | HEI | enclose the decisions on accreditation | c: ENC
+17.1.g | o | HEI | enclose the decisions on changes of status and other data (founder, name, address, founding or abolition of organisational units, new study programmes, interruption or prohibition of work) | c: ENC
+17.1.h | o | HEI | enclose the decisions appointing the rector, director and deans, with proof of election to a title, the term, dismissals or new appointments | c: ENC
+17.1.i | o | HEI | enclose, for study programmes, proof of a teaching and research base | c: ENC; for the field of medicine and health | q: Za studijske programe, dokaz o nastavno-naučnoj bazi za područje medicine i zdravstva
+17.1.i | o | HEI | enclose, for study programmes, other agreements on delivery | c: ENC; depending on the field of study | q: Za studijske programe … drugi sporazumi o realizaciji zavisno o području studija
+17.1.j | o | HEI | enclose a valid agreement with another accredited institution with similar or the same programmes for students to continue their studies, or a bank guarantee | c: ENC; for the case that the institution or the study programmes cease to work
+17.2 | o | MIN | notify the applicant to complete the request within 30 days | c: the request is not complete | v: applicant_deadline_days=30
+17.3 | o | MR | refuse entry in the Register by a decision final in the administrative procedure | c: the applicant does not complete the request within the time of st. (2) | r: čl. 17 st. 2
+17.4.a | o | MIN | check the data in the previous register and identify what is missing | c: PREV
+17.4.b | o | MIN | draw up a draft act asking the institution to deliver what is missing | c: PREV | q: Sačiniti prijedlog akta visokoškolskoj ustanovi da dostavi ono što nedostaje
+17.4.b | c | MR | signs the act asking the institution to deliver what is missing | c: PREV | q: akta visokoškolskoj ustanovi … koji potpisuje ministar
+17.4.c | o | MIN | draw up a record and a recommendation for entry in the register | c: PREV
+17.5.a | o | MIN | carry out an administrative check | c: after the institution delivers the data asked for
+17.5.b | o | MIN | adopt a decision on entry in the new register, with both registration numbers and a note that it is a confirmation or transfer of data and a record of new ones | c: after the institution delivers the data asked for; čl. 19 has the minister adopt it
+17.5.c | o | MIN | enter the data in the Register, the written Knjiga II and the electronic one | c: after the institution delivers the data asked for
+18.1 | o | HEI | submit a request for entry also for changes of status and of other data entered in the Register, with all necessary proof
+18.2 | o | HEI | report every change of data and state at once and at the latest within 15 days: in particular decisions on prohibition of work or withdrawal of the permit, licence or accreditation, extension of the activity, branches outside the seat, a new study programme or organisational unit or their abolition, change of founder, address or status, dismissal and appointment of the rector, director and deans | c: čl. 15 st. (3) gives 30 days for the request to enter a new study programme | v: deadline_days=15 | r: čl. 15 st. 3
+18.3 | d | change of data (promjena podataka) | takes effect on the date written on the decision on that change | c: changes of st. (2); čl. 7 tač. b) denies effect to a change for which no request was submitted | r: čl. 18 st. 2; čl. 7
+19 | c | MR | adopts the decision on entry in the Register, final in the administrative procedure
+20.1 | o | MIN | use the data collected on entry and change only for keeping the official register, monitoring the legality and legitimacy of the institutions' work, and for statistics and analysis within the competent body | c: PASSIVE
+20.2 | o | MIN | process the data with protection of personal and confidential information | c: in line with the law; PASSIVE
+20.3 | x | MIN | use the data for other purposes or give them to third persons | c: except where the law expressly prescribes it; PASSIVE
+21.1 | o | OFF | enter the data in the written Register in the corresponding columns with indelible ink or a blue ball-point pen | c: PASSIVE
+21.2 | o | OFF | enter the data in the electronic Register through the ministry's official application, in a way that secures their accuracy, completeness and protection
+22.1 | o* | HEI | submit the request for entry on form R-VŠU-ZU with: the ministry's name, number and date, applicant's name, subject of entry, list of all prescribed enclosures, signature of the responsible person and the amount of the administrative fee | c: FORM
+22.2 | o | MIN | make the form available for download on its web page | c: PASSIVE
+23.1 | o* | applicant for an extract from the Register (podnosilac zahtjeva za izvod) | submit the request on form R-VŠU-IZ with: the ministry's name, number and date, data on the applicant, reason and purpose of use, the own signature of a natural person or that of the responsible person of a legal person, and the amount of the administrative fee | c: FORM
+23.2 | o | MIN | make the form available for download on its web page | c: PASSIVE
+24.1 | o | OFF | correct data in the written Register by crossing out the wrong text with two parallel lines in red ball-point pen and writing the right text in the free space | c: PASSIVE | q: Ispravka podataka u pisanom Registru...ispravan tekst.
+24.1 | o | OFF | certify the correction with signature and its date | q: Ispravku ovjerava...izvršene ispravke.
+24.2 | x | any person | tear or pull out the sheets of the written Register | c: PASSIVE
+24.3 | o | MIN | delete in the electronic Register by changing the subject's status to 'obrisano / neaktivno', naming the decision on deletion and keeping the original record in the database permanently | c: PASSIVE | q: U elektronskom Registru brisanje...u bazi podataka. | v: retention=permanent
+24.3 | o | EREG | allow the view and history of all deletions | q: Sistem mora omogućiti...svih brisanja.
+25.1.a | o | MIN | delete the entry of an institution, organisational unit or study programme | c: a decision to cease the activity
+25.1.b | o | MIN | delete the entry of an institution, organisational unit or study programme | c: a decision deleting the institution from the court register
+25.1.c | o | MIN | delete the entry of an institution, organisational unit or study programme | c: a decision withdrawing the permit, licence or accreditation
+25.1.d | o | MIN | delete the entry of an institution, organisational unit or study programme | c: a final decision (konačno rješenje) on prohibition of work
+25.1.e | o | MIN | delete the entry of an institution, organisational unit or study programme | c: the activity has not begun two years after entry in the previous or this register | q: ako nakon dvije godine...visokog obrazovanja | v: period_years=2
+25.1.e | o | MIN | delete the entry of an institution, organisational unit or study programme | c: it ceases to carry out the activity for two academic years | q: ili prestane obavljati djelatnost u periodu od dvije akademske godine | v: period_academic_years=2
+25.1.f | o | MIN | delete the entry of an institution, organisational unit or study programme | c: its status has changed (end of the legal subject, merger, joining and so on), or it is in bankruptcy or liquidation proceedings
+25.2 | o | MIN | record the deletion of institutions entered in the previous register in that register, in the same way, so that they stay recorded only in the archive book of the previous registers | c: PASSIVE
+26.1 | c | MIN | decides on the deletion of an institution, organisational unit or study programme, by a decision final in the administrative procedure
+26.2 | o | MIN | deliver the decision on deletion to the founder within 15 days of its adoption | c: PASSIVE | q: Rješenje o brisanju...od dana donošenja | v: deadline_days=15, deadline_from=adoption of the decision
+26.2 | o | MIN | publish the decision on deletion in the canton's official gazette and on its web page | c: PASSIVE | q: Rješenje o brisanju … a objavljuje se u...web stranici Ministarstva.
+27.1 | o | OFF | delete in the written Register by crossing out all data on the subject with two parallel diagonal lines in red ball-point pen, naming the decision on deletion | c: PASSIVE
+27.2 | o | MIN | delete in the electronic Register by changing the subject's status to 'obrisano' or 'neaktivno', recording the decision on deletion and keeping the original record in the database permanently | c: PASSIVE | q: U elektronskom Registru brisanje...u bazi podataka. | v: retention=permanent
+27.2 | o | EREG | allow the view of the history of all deletions | q: Sistem mora omogućiti...svih brisanja.
+28 | o | MIN | enter for existing accredited and active institutions both the former registration number and the new one assigned | c: PASSIVE
+29 | d | registration number of a study programme (registarski broj za studijski program) | is the subject's registration number with the mark G, the number of the organisational unit (for faculties), the number of the study programme and the date of entry added
+30.1 | o | HEI | be entered in this Register: all accredited institutions founded before this Rulebook entered into force that have permits and accreditation, study programmes and institutions founded after it, and units or branches of institutions with their seat outside the canton
+30.2 | o | HEI | submit the request for entry within 30 days of the entry into force of this Rulebook and the setting up of the book and the electronic form | c: čl. 31 gives the ministry 60 days to set the Register up | v: deadline_days=30, deadline_from=entry into force of this Rulebook and setting up of the Register | r: čl. 31
+31 | o | MIN | set up the Register, written and electronic, within 60 days of the entry into force of this Rulebook | v: deadline_days=60, deadline_from=entry into force of this Rulebook (2026-04-18)
+32.1 | d | rulebook on the conditions for entry in the Register of higher education institutions and on its content and keeping (8/06) | ceases to be in force when this Rulebook enters into force
+32.2 | o | MR | close the previous book of the Register with signature on the first free page | c: PASSIVE for the crossing out of the sheet with two parallel red lines and the ministry's stamp
+32.3 | p | MIN | enter in the previous book only data that arose before the Register (Knjiga II) was set up, and after that only the deletion of an institution | c: PASSIVE
+32.4 | o | MIN | keep the previous book of the Register, documentation of permanent value, in a safe place in the ministry, as the new book | v: retention=permanent
+32.5 | o | MIN | digitise the previous book of the Register and keep the scanned version in the electronic archive
+32.6 | o | MIN | make regular backup copies of the electronic Register and keep them in a separate location | c: in line with the rules on information security and data protection; PASSIVE
+33 | d | RB | enters into force on the eighth day after publication in the canton's official gazette | v: in_force_days_after_publication=8
+@ canton-srednjobosanski/pravilnik-o-sadrzaju-diplome-i-dodatka-diplomi-koje-izdaju-visokoskolske-ustanove
+1 | d | RB | prescribes the content of the diploma and of the diploma supplement issued by higher education institutions in the canton on the basis of the official records | r: LAW čl. 45
+2.1 | d | DIP | is a public document issued by accredited institutions for each cycle of higher education, proving that the qualification is the result of a successfully completed cycle based on the model of the European higher education area
+2.2 | d | SUP | is a public document with a more detailed insight into the level, nature, content, system and rules of study and the results of the student to whom the diploma is issued
+3.1 | c | HEA | issues the diploma and the diploma supplement for each cycle of higher education | c: on the basis of the official records and documentation | r: LAW čl. 38
+3.2 | o | HEI | issue to every person to whom it issues a diploma, at the same time and free of charge, a diploma supplement certified with its stamp
+3.3 | d | SUP | is a complementary part of each diploma
+3.4 | o | HEI | issue the diploma supplement with the diploma of each cycle, to improve international transparency and ease academic and professional recognition | c: PASSIVE
+4 | p | UNI | issue diplomas for the qualifications of all three cycles | q: Univerzitet može izdavati diplome za kvalifikaciju sva tri ciklusa studija (prvog, drugog i trećeg) | v: cycles=3
+4 | p | COL | issue diplomas only for the academic or professional title of the first cycle | q: a visoka škola samo...prvog ciklusa. | v: cycles=1
+5.1.a | d | DIP | is, with the supplement, a diploma of the completed first cycle
+5.1.b | d | DIP | is, with the supplement, a diploma of the completed second cycle
+5.1.c | d | DIP | is, with the supplement, a diploma of the completed integrated study programme
+5.1.d | d | DIP | is, with the supplement, a diploma of the completed third cycle
+5.2 | p | HEI | issue a joint diploma | c: in the cases prescribed by LAW | r: LAW čl. 125
+6.1 | d | JSP | is a programme organised and delivered by two or more higher education institutions | c: they have a work permit for that study programme; LAW čl. 125 st. (1) asks for accreditation | r: LAW čl. 125
+6.2 | p | JSP | be delivered once the competent bodies of the institutions organising it adopt it
+6.3 | c | higher education institutions delivering a joint study programme | set the look and content of the joint diploma | c: with the consent of their competent bodies; keeping to the prescribed basic content of diplomas | r: LAW čl. 125
+7.1 | x | HEI | issue diplomas for academic or professional titles not acquired at accredited institutions and in approved study programmes | q: Visokoškolska ustanova ne može izdavati...odobrenim studijskim programima
+7.1 | x | HEI | issue diplomas for any other form of education (lifelong learning, professional training, specialisation, non-accredited or non-approved study programmes and the like) | q: isključuje se izdavanje...studijski programi i sl.) | c: PASSIVE
+7.2 | x | HEI | issue diplomas for study programmes that are not accredited in line with LAW | c: after the accreditation of study programmes; PASSIVE
+8 | o* | HEI | regulate in its own rules the form and graphic standards of the diploma: size, kind and colour of paper, design, way of printing, other graphic and possible security elements, and details of the form of its content | c: the content must comply with čl. 9 | r: čl. 9
+9.1 | o* | DIP | contain at least: a) the name Bosna i Hercegovina and the coat of arms; b) name and seat of the institution, name of the faculty, sign of the institution; c) the title 'diploma'; d) name of the holder; e) name of the completed study programme; f) the academic or professional title acquired, in line with the rulebook on titles; g) duration in years and total ECTS credits; h) record number, place and date of issue; i) signature of the rector and dean, or of the director; j) dry seal | c: diplomas of the first, second and third cycle and of integrated study; A26 | v: data_count_min=10 | r: TIT
+9.2 | x | DIP | contain qualifications not in line with the Bologna process, FHEL, the qualifications framework, LAW and TIT | c: diploma issued by an accredited institution | r: FHEL; LAW; TIT
+10.1 | o | HEI | issue the diploma in one of the official languages and official scripts of Bosnia and Herzegovina | c: PASSIVE
+10.2 | o | HEI | issue the diploma on a form printed in two languages | c: for study programmes delivered in a foreign language; PASSIVE | q: Ukoliko se diploma izdaje...štampanom dvojezično
+10.2 | p | HEI | issue the diploma separately in one of the languages of the constituent peoples and in the foreign language | c: for study programmes delivered in a foreign language; at the student's request; in the way set by the institution's statute; PASSIVE | q: na zahtjev studenta...i na stranom jeziku.
+11.1 | o | HEI | make the diploma supplement in English | c: PASSIVE | q: Dodatak diplomi se obavezno izrađuje na engleskom jeziku
+11.1 | p | HEI | make the diploma supplement in two or more languages: English and one of the official languages of the peoples of Bosnia and Herzegovina and/or another widespread language | c: PASSIVE | q: može biti izrađen...drugom jeziku).
+11.2 | o | HEI | issue the diploma supplement on paper in bound sheets of A4 format | c: PASSIVE | v: format_mm=210 x 297
+11.3 | o | HEI | make the diploma supplement on form 5, part of this Rulebook | c: FORM; PASSIVE
+12.1 | o* | SUP | contain at least eight sections: 1. identity of the holder (surname, name, date of birth, identification number or code); 2. identity of the qualification (name and title awarded, main field, name and status of the awarding institution and of the institution where it differs, languages of teaching); 3. level and duration (level, official duration in years and ECTS, access requirements); 4. completed programme and results (mode of study, learning outcomes, details of the programme with credits and grades, grading system and distribution of grades, overall classification); 5. function of the qualification (access to further study, access to a regulated profession if needed); 6. additional information (entry in the state register of accredited institutions kept by the state Agency, other sources); 7. certification (date, name and signature, function, official stamp or seal); 8. higher education in Bosnia and Herzegovina (access, degrees and qualifications, credit system and grading) | v: sections_count=8
+12.2 | o | HEI | make the diploma supplement on form 5, (A) general form and (B) explanation for filling it in | c: FORM; PASSIVE
+13.1 | c | CIP | sets, regularly updates and publishes on its web page the information entered in section 8 of the supplement (higher education in Bosnia and Herzegovina) | r: čl. 12
+13.2 | o | HEI | take the information of st. (1) from the web page of the recognition centre when making diploma supplements | r: čl. 13 st. 1
+14 | o | HEI | issue a diploma with the content of čl. 9 to a person who completes all duties of a first cycle study programme | c: the programme is worth 180 or 240 ECTS credits; FORM | v: ects_credits=180, ects_credits_alt=240 | r: čl. 9
+15 | o | HEI | issue a diploma with the content of čl. 9 to a person who completes all duties of a second cycle study programme | c: the programme is worth 60 or 120 ECTS credits, 300 in total with the first cycle; FORM | v: ects_credits=60, ects_credits_alt=120, ects_credits_total=300 | r: čl. 9
+16 | o | HEI | issue a diploma with the content of čl. 9 to a person who completes all duties of an integrated study programme | c: the programme is worth 300 or 360 ECTS credits; FORM | v: ects_credits=300, ects_credits_alt=360 | r: čl. 9
+17 | o | HEI | issue a diploma of doctor of science with the content of čl. 9 to a person who completes all duties of a third cycle study programme | c: the programme is worth 180 ECTS credits, 480 in total ('s drugim ciklusom', which adds up only with the first cycle too); FORM | v: ects_credits=180, ects_credits_total=480 | r: čl. 9
+18 | o | HEI | note in the preamble of the diploma and in the diploma supplement that the student completed an individualised and individual programme | c: a cycle of study carried out by an individualised and individual programme; the title of the article speaks of students with disabilities; PASSIVE
+19.1 | o | HEI | certify original diplomas with its dry seal | c: PASSIVE
+19.2 | o | HEI | certify the diploma supplement with its stamp | c: PASSIVE
+20.1 | o | RD | sign the diploma and the diploma supplement, on the right side | q: Diplomu i dodatak diplomi potpisuje rukovodilac visokoškolske ustanove...na desnoj strani)
+20.1 | o | DEAN | sign the diploma and the diploma supplement, on the left side | q: Diplomu i dodatak diplomi potpisuje … rukovodilac organizacione jedinice (dekan fakulteta, na lijevoj strani)
+20.2 | o | RD | sign the joint diploma and its supplement | c: the heads of all institutions where the programme for the joint diploma is delivered
+21 | o | HEI | issue a certificate of completed study on form 6 to a person who completes all duties of a first, second, integrated or third cycle programme, until the diploma is issued | c: FORM
+22.1 | o | HEI | issue a duplicate of the diploma only after the original is declared invalid in the canton's official gazette
+22.2 | o | HEI | state on the duplicate that it is a duplicate issued after the original was declared invalid in the canton's official gazette | c: PASSIVE
+22.3 | c | HEI | sets the costs of issuing a duplicate and the form of the request
+23 | d | RB | uses the masculine or feminine gender for both
+24 | o | HEI | bring its general acts and other rules into line with this Rulebook, and issue the diploma and the supplement in line with it | c: no time limit is given
+25 | d | RB | enters into force on the day of its adoption and is published in the canton's official gazette | v: in_force_days_after_adoption=0
+@ canton-srednjobosanski/pravilnik-o-sticanju-i-koristenju-akademskih-titula-naucnih-i-strucnih-zvanja-na-visokoskolskim-ustanovama
+1 | d | RB | regulates how academic degrees and scientific and professional titles are acquired, awarded and used at higher education institutions in the canton | r: LAW čl. 123
+2.1 | p | student | acquire the right to an academic degree and a scientific and professional title by completing a cycle of study | c: in line with LAW and this Rulebook | r: LAW čl. 123
+2.2 | d | TTL | are acquired by completing the first, the second, the integrated first and second, and the third cycle | c: in line with the rules on higher education
+2.3 | x | HEI | award academic degrees and scientific and professional titles not provided for by LAW | c: except the honorary doctorate (honoris causa) in line with LAW; PASSIVE | r: LAW čl. 123
+3.1 | d | cycles of study (ciklusi studija) | are the first cycle (dodiplomski studij), the second cycle (diplomski studij) and the third cycle (doktorski studij) | v: cycles=3
+3.2 | p | UNI | organise all three cycles | c: PASSIVE | q: Na univerzitetima se organizuju sva tri ciklusa studija | v: cycles=3
+3.2 | p | COL | organise only the first cycle | c: PASSIVE | q: a na visokim školama samo prvi ciklus. | v: cycles=1
+4.1 | o | student | fulfil all duties of the approved study programme or curriculum to complete a cycle of study | c: the programme was adopted in line with LAW
+4.2 | d | cycle of study (ciklus studija) | has a number of ECTS credits set by LAW, by earning which a degree or title is acquired | r: LAW čl. 122
++ applied compulsorily from 2025-10-01 (čl. 14 st. 1)
+5.1 | d | study of the first cycle (dodiplomski / preddiplomski studij) | lasts at least three years with 180 ECTS credits or four years with 240, at a university or college, and leads to the title bakalaureat/bachelor or an equivalent for the professional field, with the orientation named | c: the orientation only when the approved programme names it | v: study_years_min=3, ects_credits=180, study_years_alt=4, ects_credits_alt=240 | r: LAW čl. 122
+5.2 | p | HEI | add the degree inžinjer for the professional field to the title bakalaureat/bachelor | c: study of the technical sciences; with the orientation by the curriculum; PASSIVE
+5.3 | d | title bakalaureat/bachelor at a college | was also used besides the title of st. (1) | c: first cycle organised at a college; when the approved programme so named it; the sentence speaks of past use ('korišteno je')
+6.1 | d | study of the second cycle (diplomski studij) | lasts two years with 120 ECTS credits after a first cycle of three years, at a university, and leads to the title magistar/master for the professional field, with the orientation named | c: total of 300 ECTS credits with the first cycle; the orientation only when the approved programme names it | q: Diplomski studij ili drugi ciklus...koji je trajao tri godine … sa prvim ciklusom nosi ukupno 300 ECTS bodova i vodi do akademskog stručnog zvanja magistar/master | v: study_years=2, ects_credits=120, ects_credits_total=300 | r: LAW čl. 122
+6.1 | d | study of the second cycle (diplomski studij) | lasts one year with 60 ECTS credits after a first cycle of four years, at a university, and leads to the title magistar/master for the professional field, with the orientation named | c: total of 300 ECTS credits with the first cycle; the orientation only when the approved programme names it | q: u trajanju od jedne godine...koji je trajao četiri godine … sa prvim ciklusom nosi ukupno 300 ECTS bodova i vodi do akademskog stručnog zvanja magistar/master | v: study_years=1, ects_credits=60, ects_credits_total=300 | r: LAW čl. 122
+6.2 | p | UNI | add the degree diplomirani inžinjer for the professional field to the title magistar/master | c: study of the technical sciences; with the orientation by the approved programme; PASSIVE
+7 | d | study of the third cycle (doktorski studij) | lasts three years with 180 ECTS credits, at a university, and leads to the title doktor nauka or doktor umjetnosti with the scientific or artistic field named | c: total of 480 ECTS credits with the first and second cycle (the text says 'sa prvim, drugim i trećim ciklusom'); the orientation only when the approved programme names it | v: study_years=3, ects_credits=180, ects_credits_total=480 | r: LAW čl. 122
+8 | p | GRAD | acquire the title magistar/master in line with čl. 6 | c: integrated university study of the first and second cycle of at least five years, worth at least 300 ECTS credits | v: study_years_min=5, ects_credits_min=300 | r: čl. 6
+9.1 | p | GRAD | acquire the title 'doktor medicine' | c: integrated study of the first and second cycle of medicine of six years, worth 360 ECTS credits; LAW čl. 122 st. (3) puts 360 credits for the medical group of sciences in the first cycle | v: study_years=6, ects_credits=360 | r: LAW čl. 122
+9.2 | p | GRAD | acquire the title 'doktor stomatologije' / 'doktor dentalne medicine' | c: integrated study of the first and second cycle of dentistry of at least five years, worth at least 300 ECTS credits | v: study_years_min=5, ects_credits_min=300 | r: LAW čl. 122
+9.3 | p | GRAD | acquire the title 'doktor veterine' | c: integrated study of the first and second cycle of veterinary medicine of five years, worth 300 ECTS credits | v: study_years=5, ects_credits=300 | r: LAW čl. 122
++
+10.1 | o | HOLD | use the abbreviation 'BA' for bakalaureat/bachelor, 'BA ing.' for technical studies, after the name | c: PASSIVE
+10.2 | o | HOLD | use the abbreviation 'MA' for magistar/master, 'MA dipl. ing.' for technical studies, after the name | c: PASSIVE
+10.3 | o | HOLD | use the abbreviation 'mr. ph.' for magistar/master of pharmacy, after the name | c: PASSIVE
+10.4 | o | HOLD | use the abbreviation 'dr. med.' for doktor medicine, 'dr. stom.' / 'dr. dent.' for doktor stomatologije / dentalne medicine and 'dr. vet.' for doktor veterine, after the name | c: PASSIVE | q: Skraćenice zvanja iz člana 9. Pravilnika...koje ih je steklo | r: čl. 9
+10.4 | o | HOLD | use the abbreviation 'dr.' before the name | c: titles of čl. 9; used without the mark of the professional field; PASSIVE | q: ako se koriste...ispred imena i prezimena. | r: čl. 9
+10.5 | o | HOLD | use the abbreviation 'dr. sc.' or 'dr. sci' for doktor nauka and 'dr. art.' for doktor umjetnosti, before the name | c: PASSIVE
+10.6 | o | HOLD | use the abbreviation 'mr. sc.' or 'mr. sci' for the scientific title magistar nauka of the system before Bologna, before the name | c: PASSIVE
+11 | o | HEI | enter the degrees and titles acquired in the public documents it issues, such as the diploma, the diploma supplement and the certificate of a completed cycle | c: PASSIVE
+12.1 | d | LIST | contains the degrees and titles acquired and awarded at higher education institutions in the canton and is part of this Rulebook | c: NOLIST
+12.2 | o | MIN | publish in the canton's official gazette, at the beginning of every academic year, the changes and additions to the List | c: on the basis of the data of the institutions; only under st. (3) | q: Ministarstvo će početkom...iz stava (1) ovog člana | r: čl. 12 st. 3
+12.2 | o | HEI | deliver the data for the changes and additions to the List by 1 October at the latest | q: na osnovu podataka...do 1. oktobra. | v: deadline_date=10-01
+12.3 | o | HEI | deliver the changes and additions to the List | c: in that year new study programmes or orientations were introduced, or existing ones revised in line with LAW so that the title awarded has changed; PASSIVE | r: čl. 12 st. 2
+13 | d | RB | uses the masculine or feminine gender for both
+14.1 | o | HEI | apply the acquisition of degrees and titles of čl. 5 to 9 from 1 October 2025 | c: PASSIVE | v: applies_from=2025-10-01 | r: čl. 5; čl. 6; čl. 7; čl. 8; čl. 9
+14.2 | p | HEI | apply the degrees and titles of the List of čl. 12 | c: until 1 October 2025; PASSIVE; NOLIST | v: applies_until=2025-10-01 | r: čl. 12
+14.3 | o | HEI | bring its acts into line with this Rulebook by 1 August 2025 at the latest | v: deadline_date=2025-08-01
+15 | d | RB | enters into force on the day of its adoption and is published in the canton's official gazette | v: in_force_days_after_adoption=0
+@ canton-srednjobosanski/pravilnik-o-naucnim-podrucjima-poljima-i-granama
+1.1.a | d | RB | sets the scientific areas, fields and branches (narrower fields) with their classification marks | r: LAW čl. 11
+1.1.b | d | RB | sets the interdisciplinary scientific area
+1.2 | d | names of the scientific areas, fields and branches | are aligned as far as possible with the revised classification of fields of science and technology of the Frascati manual (2002 and 2015) and with the instruction of the Ministry of Civil Affairs on classifying scientific areas, fields and branches
+1.3 | d | RB | achieves a minimum level of comparability of data on research and development at the international level
+2.1 | d | scientific area (naučno područje / oblast) | systematises scientific fields
+2.2 | d | scientific field (naučno polje) | systematises several narrower scientific fields
+2.3 | d | scientific branch (naučna grana) | systematises several scientific disciplines or separate individual sciences
+2.4 | d | scientific discipline (naučna disciplina) | is a system of knowledge, procedures and methods that determines an individual area of science, and corresponds to 'individual science'
+3.1 | d* | scientific areas (naučna područja) | are six: 1. natural sciences; 2. technical and technological sciences (engineering and technology); 3. medical and health sciences; 4. agricultural sciences; 5. social sciences; 6. humanities | c: LAW čl. 11 st. (2) names natural, technical, social, biomedicine and health, biotechnical and humanistic sciences | v: count=6 | r: LAW čl. 11
+3.2 | d | art (umjetnost) | is defined within the humanities | r: Prilog 1
+3.3 | d | areas, fields and branches | are aligned as far as possible with the first, second (areas and fields) and third (branches) level of the classification of čl. 1 st. (2) | r: čl. 1 st. 2
+3.4 | p | MIN | extend the nomenclature, also with lower levels of classification of narrower scientific fields | c: depending on need; PASSIVE
+4 | d | nomenclature of scientific fields and branches (nomenklatura) | is in Prilog 1, part of this Rulebook | r: Prilog 1
+5.1 | d | interdisciplinary scientific area (interdisciplinarna naučna oblast) | allows scientists and research institutions of several scientific areas to work together on linked projects
+5.2 | d | interdisciplinary scientific area (interdisciplinarna naučna oblast) | can be set only in principle, as an area of different areas, fields and narrower fields of science and technology | r: čl. 5 st. 1
+5.3 | d | fields within the interdisciplinary area | are set up in each single case | c: PASSIVE
+5.4 | o | any person interested in setting up a field within the interdisciplinary area (zainteresovani subjekti) | deliver a reasoned request to the ministry
+6.1 | o | HEI | bring its general acts and other rules fully into line with this Rulebook | c: no time limit is given
+6.2 | o | SEN | bring the lists of scientific areas, fields and branches into line with this Rulebook within 30 days of its entry into force | q: Senat visokoškolske ustanove dužan je...s ovim Pravilnikom | v: deadline_days=30, deadline_from=entry into force of this Rulebook
+6.2 | o | SEN | draw up a revised list of parent fields (matične oblasti) and of the subjects in them within 30 days of the entry into force of this Rulebook | q: Senat visokoškolske ustanove dužan je u roku od 30 dana … i sačiniti revidiranu listu...unutar matičnih oblasti. | v: deadline_days=30, deadline_from=entry into force of this Rulebook
+7 | o | MIN | amend this Rulebook by the same procedure and in the same way as it was adopted | c: PASSIVE
+8 | d | RB | enters into force on the day of its adoption and is published in the canton's official gazette | v: in_force_days_after_adoption=0

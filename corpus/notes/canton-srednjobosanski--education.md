@@ -154,6 +154,8 @@ Acts: `canton-srednjobosanski/pravilnik-o-postupku-akreditacije-visokoskolskih-u
 - **Diploma**: čl. 9 st. 1 has the letters of 6/26; 'tač. h' is the record number, not the student's status.
 - **Citation**: čl. 2 and 3 of the diploma rulebook are cited `st. 1` and on; in čl. 13 C) of the register '(1)' and '(2)' are list items.
 - **Tables** (11/13, and Prilog 1 of the fields): cells divided by ' | '; a row is a line of its paragraph.
+- **Norms of the register, diploma, titles and fields (MH-3515)**: čl. 5 to 9 of the titles rulebook carry that they apply from 1. 10. 2025 (its čl. 14 st. 1). A norm that names a form or the List says that it was not read.
+  'Ministarstvo' and 'ministar' are kept apart as printed (register čl. 6 st. 6 and čl. 19). Čl. 30 st. 2 and 16 of the register count 30 days from entry into force *and* the setting up of the Register, which čl. 31 puts within 60 days. Leads: `documentation/leads/mh-3515-sbk-higher-education-bylaws.md`.
 - **Reading of the norms of 11/13 and 9/13 (MH-3514).** In 11/13 the areas and group sizes are optimum values; the minimum area is 70% of them (čl. 14 st. (3)). The division of hours in čl. 24 is, by its own note, transitional.
   Čl. 35 ends the standards when state ones are adopted: settle that (state decision 100/11, 26/19, 36/26) before resting a finding on them. In 9/13 the last paragraph of čl. 11, printed '(3)', is cited `čl. 11`.
 
