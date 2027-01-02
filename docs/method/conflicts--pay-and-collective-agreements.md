@@ -25,6 +25,16 @@ Decided in MH-3884 (BIH-2541 to 2544, 2606; certified in MH-3979) and MH-3885 (B
 - **An exception of the law that names a reason and not a person** (security of protected persons, čl. 37 st. 3; MH-1904, BIH-2579, proved once): prove the collision also with the exception at its widest, and the cases it then takes away.
 - **Two rates that may meet in one hour** (čl. 36 st. 1): ask of the law only what the sum and the highest rate share, at least each item's own rate.
 
+## A decree that adds conditions to an allowance the law gives
+
+Srednjobosanski kanton decree on allowances against the pay law 12/25 čl. 33, 34. Decided in MH-2131 (BIH-3090 to 3093, proved once; as BIH-1669, certified, in the Federation). The twins for the institutions of BiH are BIH-2609 and 2610. All are
+inferences: say so, and prove the other reading as a control.
+
+- **'Iznos i način ostvarivanja' leaves no condition of the right to the decree** where the law itself names 'način' and 'uslovi' apart (there čl. 15, 38 st. 2, 41). Look for such a place in each law; grant the decree its manner (request, time limit, papers) in
+  the law norm's `scope`. A paper the person cannot truthfully give is a condition.
+- **'Jednokratna' pays one event once, not one person once**, where the same law uses the word for something that can recur (there čl. 30 st. 2, 'trećeg i svakog sljedećeg djeteta'; the death of a family member in the state law čl. 42 st. 1).
+- **A limit to one family member that the law writes for one payment only** (čl. 35 st. 5, funeral costs) speaks against it for the others.
+
 ## Sick pay of officials against the health insurance law; fees for commissions
 
 Decided in MH-2090 on Srednjobosanski kanton (BIH-3010 to 3012, proved once; twins BIH-1520, 1527). All are inferences: say so, and prove the other reading as a control.

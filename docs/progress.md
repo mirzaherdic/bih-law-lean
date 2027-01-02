@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2131 · Certify: BIH-3090, 3091, 3092 and 3093 (Srednjobosanski kanton decree on allowances against the pay law 12/25) proved once, stay candidates until the cross-check; the death case taken out of BIH-3092
 - 2027-01-02 · MH-2145 · BIH-2305 proved once (receipt stamp of Zapadnohercegovački kanton: field for values vs form 12), stays a candidate; the situation is the making of the one stamp, the reading by document is a control
 - 2027-01-02 · MH-2121 · State rulebook on the entry and stay of foreigners against the aliens law: BIH-3058 (where a pupil's first residence is applied for) and BIH-3062 (late application saved by the law) proved once and stay candidates, each with an open reading as a control; BIH-3063 (representative at a mission) rejected
 - 2027-01-02 · MH-2095 · Cross-check certifies BIH-2270 (Kanton 10 police officers law čl. 96: supplement fixed at 30 % and set by the post)

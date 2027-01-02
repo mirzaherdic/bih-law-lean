@@ -32,9 +32,22 @@
       "article": "čl. 35 st. 5",
       "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2012%20slz.pdf",
       "quote": "Ako u organu državne službe istog nivoa vlasti rade dva člana ili više članova porodice, troškovi ukopa iz stava (3) isplaćuju se samo jednom zaposlenom članu porodice."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o platama i naknadama u organima vlasti Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/25",
+      "article": "čl. 24",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2012%20slz.pdf",
+      "quote": "Državni službenik i namještenik imaju pravo na naknade utvrđene odredbama članova od 25. do 38. ovog Zakona."
     }
   ],
-  "explanation": "Addressee: the body that decides on the aid. Witness: both parents work in cantonal bodies and their child falls seriously ill. One parent receives the aid; the other asks for it. The decree makes it a condition that no family member employed in the cantonal bodies has used the right on the same ground, so the request is refused. The law gives the aid in the case of a serious illness of a member of the family of 'državnog službenika ili namještenika' and has no such limit. That the law knows the limit is shown by čl. 35 st. 5, which sets it for funeral costs only; for a death the decree therefore agrees with the law and is not part of this finding. Priority: the law is the higher act; by the project's method a bylaw against its law stays a conflict while both are in force. Common period: the law from 4 December 2025, the decree from 19 January 2026. Doubts: (1) the strongest: 'jednokratna novčana pomoć' for one case of illness may be read as one aid for the case, however many of the family are employed; (2) the Government may set the way of realising the right (čl. 34 st. 4), which may be read to include a rule against double payment. Related: BIH-2609, BIH-2610. Record: documentation/leads/mh-2091-sbk-pay-bylaws.md.",
+  "explanation": "Addressee: the body that decides on the aid. Witness: both parents work in cantonal bodies and their child falls seriously ill. One parent receives the aid; the other asks for it. The decree makes it a condition that no family member employed in the cantonal bodies has used the right on the same ground, so the request is refused. The law gives the aid in the case of a serious illness of a member of the family of 'državnog službenika ili namještenika' and has no such limit. That the law knows the limit is shown by čl. 35 st. 5, which sets it for funeral costs only; for a death the decree therefore agrees with the law and is not part of this finding. Priority: the law is the higher act; by the project's method a bylaw against its law stays a conflict while both are in force. Common period: the law from 4 December 2025, the decree from 19 January 2026. Doubts: (1) the strongest: 'jednokratna novčana pomoć' for one case of illness may be read as one aid for the case, however many of the family are employed; (2) the Government may set the way of realising the right (čl. 34 st. 4), which may be read to include a rule against double payment. Related: BIH-2609, BIH-2610. Record: documentation/leads/mh-2091-sbk-pay-bylaws.md. Formalized in MH-2131: BihLaw.Findings.Bih3091.conflict, a GenuineConflict. 'Način ostvarivanja' is not read as covering conditions of the right, because the law names the two apart: čl. 15 ('na način i pod uslovima utvrđenim u članovima 34. i 35.'), čl. 38 st. 2 and čl. 41. That is an inference; if the words leave conditions to the decree, nothing collides (no_collision_if_conditions_left_to_decree). On doubt (1): each civil servant and employee is read as having the right, because čl. 24 gives the allowances of čl. 25 to 38 to 'državni službenik i namještenik' and čl. 35 st. 5 writes the limit to one family member for funeral costs only. Also an inference; read as one aid for one case of illness, nothing collides (no_collision_if_once_for_case). The collective agreement to which the law binds the decree (čl. 34 st. 2, 4) is not in the corpus; it stands below the law, so a like limit in it would not remove the conflict.",
   "found_in": "MH-2091",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3091",
+    "theorem": "BihLaw.Findings.Bih3091.conflict"
+  }
 }

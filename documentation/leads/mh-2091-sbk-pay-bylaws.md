@@ -17,6 +17,8 @@ Constitution of the canton čl. 34. The FBiH pay law 45/10 does not bind the can
 | BIH-3094 | Officials' tasks within the canton are no official travel (travel čl. 3 st. 2, 17 st. 1) vs all work outside the seat (law čl. 18) | permission_conflict |
 | BIH-3095 | Fees for members of the Kolegij (decision čl. 2) vs only for external members and non-professional deputies (law čl. 17 st. 1) | permission_conflict |
 
+BIH-3090 to 3093 were proved once in MH-2131; BIH-3092 no longer includes the payment on a death, which the opening words of čl. 7 do not name.
+
 ## Read and dropped
 
 | Question | Reason |
