@@ -44,6 +44,9 @@ structure Referral where
   returneeOf1992 : Bool
   /-- A centre for social work has decided on the placement (FZ čl. 41, 42 st. 1) and refers the person. -/
   referredByCentre : Bool
+  /-- Barred from the rights of the federal law: not a citizen of BiH, convicted of a crime named in FZ čl. 7 st. 1, or with the same right under other
+  regulations (FZ čl. 7 st. 1, 2, 4). Added after the cross-check (MH-3084). -/
+  barredByArt7 : Bool
   /-- The institution can, given its activity, provide the services the person needs (FZ čl. 43 st. 3). -/
   canServe : Bool
 
@@ -69,13 +72,14 @@ def WithinQuota (s : Referral) : Prop := 100 * (s.takenFromOutside + 1) ≤ 3 * 
 def Full (s : Referral) : Prop := s.places ≤ s.taken
 
 /-- FZ čl. 43 st. 2 (quoted above). Condition encoded: referred by a centre for social work. Exceptions: the two of st. 3, `full` being the reading of
-'popunjenost kapaciteta'. -/
+'popunjenost kapaciteta', and FZ čl. 7. -/
 def mustAdmitWith (full : Referral → Prop) : Norm Referral Act :=
   { source := federal "čl. 43 st. 2"
     scope := fun s => s.referredByCentre = true
     exceptions :=
       [ { source := federal "čl. 43 st. 3", holds := full },
-        { source := federal "čl. 43 st. 3", holds := fun s => s.canServe = false } ]
+        { source := federal "čl. 43 st. 3", holds := fun s => s.canServe = false },
+        { source := federal "čl. 7 st. 1, 2, 4", holds := fun s => s.barredByArt7 = true } ]
     deontic := .duty fun _ a => a = .takeIn }
 
 /-- The reading adopted: the capacity is full when every place is taken. -/
@@ -93,17 +97,19 @@ def quota : Norm Referral Act :=
 /-- Witness: a home for old persons in Sarajevo with 100 places, 80 taken, 3 of them by residents of other cantons. The centre for social work in Zenica places a
 person who lives there and refers them to the home, which can give the care needed. -/
 def witness : Referral :=
-  { places := 100, taken := 80, takenFromOutside := 3, residesOutside := true, returneeOf1992 := false, referredByCentre := true, canServe := true }
+  { places := 100, taken := 80, takenFromOutside := 3, residesOutside := true, returneeOf1992 := false, referredByCentre := true,
+    barredByArt7 := false, canServe := true }
 
 /-- Wherever a place is free, the home can serve the person and the quota is used up, the two duties cannot both be met. -/
 theorem collide (s : Referral) (hr : s.referredByCentre = true) (ho : s.residesOutside = true) (hn : s.returneeOf1992 = false)
-    (hc : s.canServe = true) (hf : ¬ Full s) (hq : ¬ WithinQuota s) : Collide mustAdmit quota s := by
+    (hb : s.barredByArt7 = false) (hc : s.canServe = true) (hf : ¬ Full s) (hq : ¬ WithinQuota s) : Collide mustAdmit quota s := by
   refine ⟨⟨hr, ?_⟩, ⟨⟨ho, hr⟩, ?_⟩, fun a h => hq (h.2 h.1)⟩
   · intro e h
     simp only [mustAdmit, mustAdmitWith, List.mem_cons, List.not_mem_nil, or_false] at h
-    rcases h with h | h <;> subst h
+    rcases h with h | h | h <;> subst h
     · exact hf
     · simp [hc]
+    · simp [hb]
   · intro e h
     cases List.mem_singleton.1 h
     simp [hn]
@@ -111,7 +117,7 @@ theorem collide (s : Referral) (hr : s.referredByCentre = true) (ho : s.residesO
 /-- The home must admit the person, because a centre referred them and 20 places are free; under the cantonal law it may not, because a fourth resident of
 another canton would be more than 3 of 100. -/
 theorem conflict : GenuineConflict mustAdmit quota :=
-  ⟨witness, collide witness rfl rfl rfl rfl (by unfold Full witness; decide) (by unfold WithinQuota witness; decide),
+  ⟨witness, collide witness rfl rfl rfl rfl rfl (by unfold Full witness; decide) (by unfold WithinQuota witness; decide),
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
 
 /-- Control: if a used-up quota counted as 'popunjenost kapaciteta', nothing would collide. -/

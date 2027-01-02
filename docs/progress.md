@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3084 · Cross-checked BIH-2125, 2126, 2127, 2128 and 2132 (Kanton Sarajevo social protection law against the federal one): all five certified. BIH-2126 now rests on the gift of property (čl. 21 st. 2), which needs no open term; the bars of federal čl. 7 added to the first module of BIH-2128.
 - 2027-01-02 · MH-3076 · Certify, FBiH veterans' law, family benefits: BIH-2692 and BIH-2693 proved once (amount after the death of an invalid with the care allowance, čl. 21 vs 21a), still candidates with their doubts; BIH-2694 and BIH-2695 rejected with theorems.
 - 2027-01-02 · MH-3077 · FBiH veterans' law against the medical rulebooks: BIH-2701 proved once (stays a candidate; two other readings proved as controls); BIH-2702 to 2705 stay open, their rulebooks' amendments were searched again and not found
 - 2027-01-02 · MH-3072 · Certify, disability assessment after 10 September 2021 (FBiH 63/21): BIH-2640, BIH-2642 and BIH-2644 rejected with theorems; BIH-2641 stays open, since the rulebook 41/25 was not found. Nothing proved, so no cross-check; this branch of work ends here until 41/25 can be read.

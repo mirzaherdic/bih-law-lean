@@ -82,10 +82,18 @@ theorem conflict (j : Joined) (h : Determined [exceedsNeeds, couldGiveMeans] wit
       .exercise, rfl, fun hd => hd rfl⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
 
+/-- If 'odnosno' joins alternatives, the size of the house is enough for the bar, also where nobody would buy or rent it (MH-3084). Then no reading of
+FZ čl. 15 ('ne može osigurati sredstva za život po nekom drugom osnovu') takes the federal right away. -/
+theorem conflict_size (h : exceedsNeeds.Holds witness) : GenuineConflict allowance (noLargeProperty .either) :=
+  ⟨witness, ⟨allowance_applies rfl rfl (by decide) rfl rfl rfl rfl, Norm.applies_of_no_exceptions rfl ⟨rfl, .inl h⟩,
+      .exercise, rfl, fun hd => hd rfl⟩,
+    unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
+
 /-- The same person after giving the house to a neighbour, during the period of KZ čl. 21 st. 2. -/
 def donor : Applicant := { witness with ownsRealProperty := false, disposalPeriodRuns := true }
 
-/-- St. 2 collides without any open term: a gift brings no income, so the federal conditions are met. -/
+/-- St. 2 collides without any open term: a gift brings no income, so the federal conditions are met. The finding's main theorem since the cross-check
+(MH-3084). -/
 theorem conflict_disposal : GenuineConflict allowance noDisposal :=
   ⟨donor, ⟨allowance_applies rfl rfl (by decide) rfl rfl rfl rfl, Norm.applies_of_no_exceptions rfl rfl,
       .exercise, rfl, fun hd => hd rfl⟩,
