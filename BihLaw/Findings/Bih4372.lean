@@ -11,6 +11,10 @@ Formalized in MH-3777, decided like BIH-2707. The result rests on the two open t
 **All the ways to the benefit** (`commonGround`), each the same for both sexes: 'nesposobni za privređivanje' (čl. 112 st. 1 tač. 1), together with a child who has the right (st. 3), the spouse of an invalid who had the care supplement (st. 4).
 Only the age differs.
 
+**Čl. 122 st. 1 and the federal law** (added in MH-3964). The cantonal right is not for whoever 'zadovoljava kriterije za ostvarenje prava prema nekim drugim propisima'. The federal law 60/23 gives the same benefit to a widow from 50 and a
+widower from 60 for deaths from 30. 4. 1991 to 14. 2. 1996 or from left-over war material (čl. 8, 34 tač. a), so by these words the widow of 57 has no cantonal benefit there. The witness is therefore a death only the cantonal law covers: a terrorist
+attack after the war (čl. 103 st. 1 tač. 4, without a period). See `no_collision_for_federal_victim` in the second module.
+
 **Priority.** Two legal orders, so neither *specialis* nor *posterior* reaches across. The cantonal law has no clause that it gives way to another law: čl. 11 is on the procedure. ZZD čl. 24 st. 1 puts the state law first 'u postupcima po
 ovom zakonu'; a decision on the benefit is no such proceeding. The federal law 60/23 (čl. 34 tač. a: 50 and 60 years) keeps a difference of ten years too; the ages themselves are BIH-4354.
 
@@ -74,10 +78,10 @@ def equalTreatment : Norm TwoSpouses Granted :=
       { source := stateSource "čl. 5 tač. a do h", holds := fun s => (proportionate TwoSpouses).Holds s }]
     deontic := .duty fun _ c => c.widow = c.widower }
 
-/-- Both 57 years old, able to earn, without a child who has the benefit. -/
+/-- Both 57 years old, able to earn, without a child who has the benefit; the federal law 60/23 does not cover the deaths, so čl. 122 bars neither. -/
 def witness : TwoSpouses := { age := 57, incapable := false, withEntitledChild := false, spouseOfCaredInvalid := false, barred := false }
 
-/-- The witness in words: a widow and a widower of civilians killed in the war, both 57, able to earn, whose children are grown, claim the family benefit from the centre. Čl. 112 gives it to her, who is over 55, and not to him, who is under
+/-- The witness in words: a widow and a widower of civilians killed in a terrorist attack after the war, both 57, able to earn, whose children are grown, claim the family benefit from the centre. Čl. 112 gives it to her, who is over 55, and not to him, who is under
 65. The state law binds the centre and forbids it to treat them differently because of sex, unless a court finds the difference justified or proportionate under čl. 5. Whatever the centre decides breaks one of the two laws. -/
 theorem conflict (h1 : ¬ (justified TwoSpouses).Holds witness) (h2 : ¬ (proportionate TwoSpouses).Holds witness) :
     GenuineConflict benefitByAge equalTreatment := by

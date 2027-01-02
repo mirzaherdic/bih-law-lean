@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3964 · Cross-check: BIH-4371 and BIH-4372 certified (4372 with its witness moved to a death only the cantonal law covers, čl. 122 st. 1); BIH-4376 and BIH-4377 proved twice, stay candidates (readings no words decide)
 - 2027-01-02 · MH-3953 · Cross-check: BIH-4402 and BIH-4409 certified; BIH-4403, 4406 and 4410 proved twice and left candidates (no clause decides between two readings)
 - 2027-01-02 · MH-3952 · Cross-checked BIH-4318, 4319, 4321, 4322, 4323 (Posavina Canton family and veterans laws): 4318, 4319 and 4321 certified; 4322 and 4323 proved twice and left candidates, because no words decide whether FBiH Zakon o pravima branilaca čl. 20a takes over the canton's own conditions (4323 also whether the household condition reaches families of the killed). First module of 4319 corrected: the cantonal terms bind whoever writes the rulebooks too (conflict_in_rulemaking). No follow-up: the open readings wait for a judgment or a lawyer.
 - 2027-01-02 · MH-3960 · Cross-check of BIH-4435, 4436, 4437 and 4444 (Kanton 10 cash aid to an unemployed mother): all four proved a second time; BIH-4435 and 4444 certified; BIH-4436 (equal treatment in the agreements) and BIH-4437 (the decision's own list of papers) stay candidates.
