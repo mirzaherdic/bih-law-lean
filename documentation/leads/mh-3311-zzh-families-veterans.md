@@ -85,3 +85,8 @@ MH-3974 (cross-check): BIH-4479 certified; BIH-4477 and 4480 proved twice, stay 
 - **BIH-4484, rejected** as BIH-4396: Z čl. 32 st. 3 closes only the canton's own priority (Z čl. 2, 12, 30 b, 49 st. 1).
 - **Lead, not recorded as a finding**: one post, a demobilised member of the HVO who used the priority once against a demobilised member of the HOS who did not. Z čl. 32 st. 2 prefers the second (the HOS is in Z čl. 3 a), DL čl. 14 st. 2 the first
   (the HOS is not in DL čl. 2). Compare BIH-4321 first: whether a cantonal order may rank persons whom federal law does not name.
+
+## 6. Cross-checked in MH-3975
+
+- **BIH-4482, certified.** Both modules prove it for a rule-maker under Z, so on the narrow reading of VL čl. 2 st. 5 too.
+- **BIH-4483, proved twice, stays a candidate**: whether HL čl. 3 st. 1 ('sva prava') makes every holder a person entitled under Z is open; items 1 and 4 of the same paragraph speak against it.

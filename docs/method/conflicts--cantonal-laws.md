@@ -22,6 +22,11 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A federal law that gives 'sva prava propisana zakonima … kantona'** (FBiH veterans' law čl. 20a; Posavina Canton age limit and household, MH-3744, BIH-4322, 4323, proved once): the rights themselves, or with the canton's conditions.
   No clause decides. Prove both; the finding stays a `candidate`. Date the witness: a child of a veteran killed by 23. 12. 1996 is over 25 today.
 
+- **A federal definition 'koriste se i primjenjuju kod regulisanja prava … u svim … nivoima vlasti'** (FBiH veterans' law čl. 2 st. 5; West Herzegovina, MH-3975, BIH-4482, certified): take as witness a body that makes further rules under the
+  cantonal law; a body that only decides a claim is bound on the wide reading alone. Prove both.
+- **'Imaju pravo na sva prava regulirana … drugim propisima'** (FBiH war honours law čl. 3 st. 1; MH-3975, BIH-4483, proved twice): it may put every holder among the persons entitled by a cantonal law, or only say that the special rights come beside
+  the others. No clause decides. Prove both; the finding stays a `candidate`.
+
 - **A cantonal benefit for unemployed mothers beside the federal one** (52/22; MH-3743, BIH-4313 to 4315, 4475, 4476, certified): where conditions, amount, time limit and centre are those of the federal law and the canton mentions no other benefit, it is the federal right (čl. 10 st. 2, 29
   st. 2, 45), not an additional one (čl. 10 st. 3). An inference: prove the other reading as a control. Where the canton gives more, it may be one. The agreements on social insurance that čl. 9 st. 2 asks for are in `corpus/state/`; whether one covers 'isto pravo' is an `OpenTerm`.
 - **The same aid in Kanton 10** (decision 6/23; MH-3960): a preamble that cites both čl. 10 st. 3 and 45 does not make it an additional right where another benefit of the act (a one-off 300 KM) explains st. 3 (BIH-4435, certified).

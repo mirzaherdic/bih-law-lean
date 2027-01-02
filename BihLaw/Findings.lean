@@ -5352,7 +5352,9 @@ import BihLaw.Findings.Bih4480CrossCheck
 import BihLaw.Findings.Bih4481
 import BihLaw.Findings.Bih4481CrossCheck
 import BihLaw.Findings.Bih4482
+import BihLaw.Findings.Bih4482CrossCheck
 import BihLaw.Findings.Bih4483
+import BihLaw.Findings.Bih4483CrossCheck
 import BihLaw.Findings.Bih4484
 import BihLaw.Findings.Bih4548
 import BihLaw.Findings.Bih4548CrossCheck
