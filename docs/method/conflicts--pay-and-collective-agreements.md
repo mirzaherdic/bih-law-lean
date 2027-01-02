@@ -92,6 +92,13 @@ Decided in MH-1834 on the Županija Posavska police agreement, signed by the Gov
 - **Where a law itself orders the decree's figure to be used** ('pomnoži sa koeficijentom … iz članka 93.'), the clash is with the law (`rank` `law`). A law that only leaves an amount to the Government does not raise the decree's rank.
 - **A condition for payment** (household, budget, consent) stands in the decree's amount (the sum, or none), not in its `scope`: otherwise the decree looks special only because it gives less often.
 
+## A decree or decision on officials' fees against the canton's pay law
+
+Srednjobosanski kanton, pay law 12/25. Looked at in MH-2132 (BIH-3094, 3095, proved once). Both are inferences: prove the other reading as a control; without words that decide, the finding stays a `candidate`.
+
+- **'U skladu s odredbom člana 18. Zakona …, odredbe ove Uredbe primjenjuju se i na …'**: the article named may hold a definition of its own for these persons. Whether the decree then takes the term from the law, or brings its own, is open.
+- **A group the bylaw adds to the law's list of who has a fee** (members of the Kolegij): read the body's rules of procedure for who belongs to it. A member whom the law's list cannot cover (the secretary) speaks against reading the addition as a repetition of the law.
+
 ## A fixed supplement that the minister sets by the post
 
 'Ima pravo na … dodatak na plaću od 30%' beside 'Dodatak iz stavka (1) … utvrđuje ministar … zavisno od rizika … na određenim radnim mjestima' (Kanton 10 police laws; BIH-0961 and, in MH-2095, BIH-2270, certified):

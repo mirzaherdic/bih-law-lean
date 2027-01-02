@@ -55,3 +55,10 @@ BIH-3090 to 3093 were proved once in MH-2131; BIH-3092 no longer includes the pa
 - **Definitions** (`definitions.py`): one definition read (serious illness), no circle. The list of čl. 4 st. 2 leaves the other illnesses to an act of the federal ministry of health, not in the corpus.
 - **Dates**: the law governs from 4. 12. 2025, the decision from 21. 1. 2026, the allowances decree from 19. 1. 2026, the travel decree from 6. 2. 2026. Transitional rules (allowances čl. 16, travel čl. 21) keep the earlier decree for what had begun; they meet the repeal without a hole.
 - **Later act**: 14/26 (item 1153, 3. 12. 2026) sets the table of the daily transport allowance from 1. 1. 2027 under čl. 2 st. 6. Until then the table of 9/25 applies (čl. 16 st. 2). Neither table is in the corpus.
+
+## Certification of BIH-3094 and BIH-3095 (MH-2132)
+
+Both proved once, both left candidates.
+
+- **BIH-3094**: čl. 17 st. 1 of the travel decree opens 'U skladu s odredbom člana 18.' of the law, which the search had not weighed. Whether it takes the term 'službeno putovanje' from that article or only names the basis decides the result.
+- **BIH-3095**: the Assembly's rules of procedure are now in the corpus. Their čl. 15 puts the secretary of the Assembly, a civil servant, in the Kolegij, so the decision's words on the Kolegij have a case of their own beside the non-professional deputies. That weakens the reading that they only repeat the law. Who of the members holds the office professionally was not found.

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2132 · Certify BIH-3094 and BIH-3095 (Srednjobosanski kanton, officials' travel and fees of the Kolegij): both proved once, left candidates with the open reading named; the Assembly's rules of procedure ingested (237 articles)
 - 2027-01-02 · MH-2179 · BIH-3161 and BIH-3163 proved once, stay candidates (3163 on the open term 'minimalan'); BIH-3162 rejected (settled: čl. 32m st. 3 is the special rule)
 - 2027-01-02 · MH-2150 · Cross-check certifies BIH-1964 (review of a harmful but lawful decision, Unsko-sanski kanton) and BIH-1965 (preschool and primary education suspended as municipal competences)
 - 2027-01-02 · MH-2194 · Cross-check certifies BIH-2384 (two fine ranges for one omission) and BIH-2385 (a producer without a licence: may or must be disconnected) of the FBiH electricity law and its general conditions; BIH-2386 and BIH-2387 proved twice, stay candidates (readings the text leaves open)

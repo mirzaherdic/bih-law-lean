@@ -1,0 +1,60 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "6/13 čl. 1",
+  "article": "čl. 86",
+  "paragraph": 1,
+  "expect": "Ako postoji sumnja",
+  "text": "Ako postoji sumnja u rezultat glasanja, do sljedeće tačke dnevnoga reda pristupa se pojedinačnom izjašnjavanju zastupnika.",
+  "inserts": [
+   "Ako postoji sumnja u rezultat glasanja, do sljedeće tačke dnevnoga reda pristupa se pojedinačnom izjašnjavanju zastupnika."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/13 čl. 1",
+  "article": "čl. 86",
+  "paragraph": 2,
+  "old": "predsjedavajući Skupštine,",
+  "new": "predsjedavajući Skupštine, zamjenici predsjedavajućeg Skupštine,",
+  "inserts": [
+   "zamjenici predsjedavajućeg Skupštine,"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "16/20 čl. 1",
+  "article": "čl. 33",
+  "paragraph": 1,
+  "old": "\nl) Komisija za kontrolu rada policije",
+  "new": "\nl) Komisija za kontrolu rada policije\nm) Komisija za evropske integracije;",
+  "inserts": [
+   "m) Komisija za evropske integracije;"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "16/20 čl. 2",
+  "after": "čl. 45",
+  "article": {
+   "article": "čl. 45a",
+   "paragraphs": [
+    "Komisija za evropske integracije:\na) razmatra pitanja koja su u vezi s evropskim integracijama i njihov odnos s organima vlasti u Bosni i Hercegovini;\nb) prati usklađivanja propisa iz nadležnosti Kantona s pravnom stečevinom Europske unije;\nc) uspostavlja i ostvaruje saradnju s komisijama i tijelima skupština ostalih kantona te nadležnim komisijama parlamenata viših nivoa vlasti u Bosni Hercegovini, u vezi s pitanjima evropskih integracija;\nd) prati ostvarivanje prava i izvršavanje obveza Kantona proizašlih iz međunarodnih ugovora koji se odnose na evropski put Bosne i Hercegovine;\ne) razmatra ostala pitanja u vezi s evropskim integracijama i regionalnom saradnjom te druga pitanja prema zaključku Skupštine Kantona iz oblasti evropskih integracija i regionalne saradnje."
+   ]
+  },
+  "inserts": [
+   "Komisija za evropske integracije:\na) razmatra pitanja koja su u vezi s evropskim integracijama i njihov odnos s organima vlasti u Bosni i Hercegovini;\nb) prati usklađivanja propisa iz nadležnosti Kantona s pravnom stečevinom Europske unije;\nc) uspostavlja i ostvaruje saradnju s komisijama i tijelima skupština ostalih kantona te nadležnim komisijama parlamenata viših nivoa vlasti u Bosni Hercegovini, u vezi s pitanjima evropskih integracija;\nd) prati ostvarivanje prava i izvršavanje obveza Kantona proizašlih iz međunarodnih ugovora koji se odnose na evropski put Bosne i Hercegovine;\ne) razmatra ostala pitanja u vezi s evropskim integracijama i regionalnom saradnjom te druga pitanja prema zaključku Skupštine Kantona iz oblasti evropskih integracija i regionalne saradnje."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "16/20 čl. 3",
+  "article": "čl. 84",
+  "paragraph": 1,
+  "old": "se glasa podizanjem",
+  "new": "se glasa elektronski, podizanjem",
+  "inserts": [
+   "elektronski,"
+  ]
+ }
+]

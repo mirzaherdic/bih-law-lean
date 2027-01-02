@@ -132,6 +132,7 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Zeničko-dobojski kanton: law on archival material (MH-2111) | canton-zenicko-dobojski |
 | Hercegovačko-neretvanski kanton: law on archival material (MH-2112) | canton-hercegovacko-neretvanski |
 | Tuzlanski kanton: law on archival activity (MH-2112) | canton-tuzlanski |
+| SBK: rules of procedure of the Assembly (MH-2132) | canton-srednjobosanski--government-and-pay |
 | SBK: police allowances: the Government's decree and the police collective agreement (MH-2217) | canton-srednjobosanski--government-and-pay |
 | Kanton 10: Constitution (MH-2241) | canton-10 |
 | Županija Posavska: Constitution (MH-2241) | canton-posavski |

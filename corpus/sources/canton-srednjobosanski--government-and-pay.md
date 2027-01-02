@@ -91,3 +91,11 @@ Recipe: `scripts/corpus/sbk_police_allowances.py`. Searched on 2026-12-26, for t
 - **Where the rest was looked for**: the texts of the issues of 2013 to 15/26 on the Government's site (about 225 files to 13/26, then 14/26 and 15/26); the Ministry's pages 'Zakoni', 'Pravilnici' and 'Ostalo' (`https://www.mupsbk-ksb.gov.ba/zakoni/?prikaz=zakoni`) and the site's list of uploaded files, searched for 'plat', 'pravilnik', 'naknad', 'kolektiv'.
 - **What could not be read**: the issues of 2012 and most of 2013 are on no free official site (of 2013 only 1, 2, 4 and 5 are posted); parts II and III of 2/17 have no text layer. A minister's rulebook under čl. 29 or 17 st. 4 may be there, or never have been published.
 - **Amendment check**: 14/26 and 15/26 hold no act on the decree or the agreement.
+
+## SBK: rules of procedure of the Assembly (MH-2132)
+
+Recipe: `scripts/corpus/sbk_assembly_rules.py`. Read on 2027-01-02, for who sits in the Kolegij (BIH-3095).
+
+- **Text**: `https://skupstina.sabor.sbk-ksb.gov.ba/images/Poslovnici/bosanski_jezik_poslovnik_skupstine_final.pdf` (SHA-256 `906cc3de…efafb4b`, 56 pages, 'Travnik, novembra 2026. godine'), linked from the Assembly's page 'Poslovnik'. It prints the rules of 3/04 and the decisions of 6/13 and 16/20 one after the other; the recipe applies the two. The Assembly's page 'Javnost rada' names the same three issues.
+- **Not checked**: the gazette's own pages, and the gazette's issues for a later decision. The Croatian and Serbian editions were not compared.
+- **Members of the Kolegij by name**: the Assembly's page 'Kolegij' lists nine, without saying who holds the office professionally.

@@ -42,7 +42,7 @@ ACTS = {
         "by_position": ("čl. 1",),
         "notes": [
             "Published in 2/26 (29. 1. 2026, item 27, p. 709; adopted by the Assembly's Administrative Commission on 21. 1. 2026, Broj: 04-02-20/26). In force on the day of its adoption, 21. 1. 2026 (čl. 4), eight days before it was published.",
-            "Legal basis printed above the title: čl. 40 tač. d) and e) of the Assembly's Rules of Procedure (3/04, 6/13, 16/20; not in the corpus) and čl. 8 and 17 of the pay law 12/25.",
+            "Legal basis printed above the title: čl. 40 tač. d) and e) of the Assembly's Rules of Procedure (3/04, 6/13, 16/20) and čl. 8 and 17 of the pay law 12/25.",
             "Čl. 3 ends the Commission's earlier acts on the same rights without naming them.",
             "Printed as published: čl. 1 'u daljnjem tekst'; čl. 4 'slupa na snagu' for 'stupa na snagu'. Paragraphs are not numbered; čl. 1 cites them by position ('stava 1. ovoga člana').",
             CHECK, EDITION],
