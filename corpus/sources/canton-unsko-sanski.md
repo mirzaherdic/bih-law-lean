@@ -280,3 +280,10 @@ Amendment check (2026-12-29): the text of ids 520 to 739 (to 29/26, 23. 12. 2026
 669 to 672 (scans of 1995). 1/24 (639) and 14/26 (724) are plans printed as scans; their contents pages list nothing else. 11/14, 23/18, 15/20 and 7/01 (id 317) were not compared with 9/26.
 
 Not ingested: the bylaws under both laws (rulebooks and decisions of the Government and the ministers, e.g. in ids 697, 713 and 728).
+
+## Unsko-sanski kanton: general inspection law (MH-3211)
+
+`scripts/corpus/cantonal_inspections.py --only usk` (`zakon-o-inspekcijama-unsko-sanskog-kantona`). 3/21 of 18. 1. 2021, item 18: the archive's id 530
+(`do.php?form=download&id=530`), PDF pp. 1–46, text layer; every letter of the articles was compared with the pages. Checked on 2027-01-02:
+the archive gives no issue after id 739 (29/26), and the contents searched by MH-3011 hold no later act on the law. The law it ended
+(Zakon o kantonalnim inspekcijama, 12/11 and 3/13) was not read.

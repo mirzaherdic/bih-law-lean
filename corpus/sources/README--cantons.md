@@ -193,6 +193,11 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | BPK Goražde: rulebooks on adult education, the fifth degree and higher education (MH-3208) | canton-bosansko-podrinjski--education |
 | Student standard, pupils' homes and school staff (MH-3209) | canton-unsko-sanski--education |
 | Rulebooks on pupils, financing, higher and adult education (MH-3210) | canton-unsko-sanski--education |
+| BPK Goražde: general inspection law (MH-3211) | canton-bosansko-podrinjski |
+| Tuzlanski kanton: general inspection law (MH-3211) | canton-tuzlanski |
+| Unsko-sanski kanton: general inspection law (MH-3211) | canton-unsko-sanski |
+| Zeničko-dobojski kanton: general inspection law (MH-3211) | canton-zenicko-dobojski |
+| Županija Posavska: general inspection law (MH-3211) | canton-posavski |
 | Županija Posavska: bylaws on families with children, veterans and social protection (MH-3277) | canton-posavski--social |
 | Tuzlanski kanton: bylaws on social protection and veterans not yet in the corpus (MH-3282) | canton-tuzlanski--social-protection |
 | Zeničko-dobojski kanton: bylaws on veterans' rights, maternity pay, health insurance, funeral costs (MH-3285) | canton-zenicko-dobojski--social-protection |

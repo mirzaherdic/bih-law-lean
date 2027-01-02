@@ -1,0 +1,29 @@
+{
+  "title": "Zakon o inspekcijama u Bosansko-podrinjskom kantonu Goražde",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/15, 5/22, 5/23",
+  "published": {
+    "issue": "13/15",
+    "date": "2015-12-31",
+    "source": "the issue's masthead ('Godina XVIII–Broj 13, 31.decembar/prosinac 2015.')"
+  },
+  "source_urls": [
+    "https://bpkg.gov.ba/media/images/2011/07/novine-13-151.pdf",
+    "https://www.bpkg.gov.ba/dokumenti/novine-05-22.pdf",
+    "https://www.bpkg.gov.ba/media/images/2023/05/Broj-5.pdf"
+  ],
+  "fetched_at": "2027-01-02T04:18:35Z",
+  "consolidated": false,
+  "articles": 182,
+  "notes": [
+    "Original text: 13/15 of 31. 12. 2015 (item 688, p. 2143, Croatian; adopted 30. 12. 2015, Broj: 01-02-1011/15); in force on the eighth day after publication (čl. 181: 8. 1. 2016). It ends 'svi kantonalni zakoni koji reguliraju inspekcijski nadzor' (čl. 179). Amended by 5/22 of 3. 6. 2022 (item 374, Serbian, Cyrillic; adopted 31. 5. 2022, Broj: 01-02-284/22; čl. 3: next day, 4. 6. 2022), which inserts čl. 124a, and 5/23 of 5. 5. 2023 (item 297, Serbian, Cyrillic; adopted 25. 4. 2023, Broj: 01-02-289/23; čl. 2: eighth day, 13. 5. 2023), which adds st. (3) to čl. 169. Both keep the script of their issue.",
+    "1/25 is not an amendment: it prints the judgment of the Constitutional Court of the Federation U-55/23 of 13. 12. 2024, on another law, which quotes čl. 6 and 53 and the amendment in 5/23.",
+    "Provision of 5/22 that changes no text, kept out of the articles: čl. 2: 'Директор Кантоналне управе дужан је у року од 30 (тридесет) дана од дана ступања на снагу овог Закона донијети пропис о начину печаћења и начинима других облика затварања пословних просторија у којима је одређена забрана рада, који ће се ускладити са одредбама овог Закона.'",
+    "Numbering as printed: two parts are 'DIO DEVETI' (čl. 142 to 159 and 160 to 166); čl. 169 has an unnumbered paragraph before st. (1) to (3), and st. (1) cites 'stavka (1) ovog članka', by which it means that first one; čl. 35 st. (8) cites 'stavka 8.' for the special programme of st. (7). čl. 124.a of 5/22 is čl. 124a here; the sentence on the appeal under its st. (2) has no number.",
+    "Printed as published: čl. 35 st. (5) 'stanju u oblastima' (without 'O'); čl. 123 st. (2) 'djelašnošću'; čl. 169 st. (2) 'spekcijski nadzor'; 'izviješće' beside 'izvješće'; čl. 32 'veterinsrsko-zdravstvenih'.",
+    "Amendment check (2027-01-02, MH-3211): the full text of all 163 issues the gazette's page links, 13/15 to 16/26, was searched for titles of acts on this law: 13/15, 5/22 and 5/23 only.",
+    "Text layer as extracted (scripts/corpus/cantonal_inspections.py), every letter and digit of the articles compared with the pages; running headers, enacting clause and signature left out. Files: 13/15, PDF pp. 7–60, SHA-256 3d987065e080…; 5/22, PDF pp. 1–3, SHA-256 c9fe8d963625…; 5/23, PDF pp. 1–3, SHA-256 d7548f5942fd…. Lines rejoined at column and page ends: 33. Words divided at line ends joined: 1070. Hyphens at line ends kept: Bosansko-podrinjskog, zdravstveno-farmaceutska.",
+    "Edits applied (2): 5/22 čl. 1: insert_article čl. 124a; 5/23 čl. 1: insert_paragraph čl. 169."
+  ]
+}

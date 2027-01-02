@@ -371,3 +371,9 @@ Recipe: `scripts/corpus/zdk_zp_officials_property.py zdk`. File: the Bosnian iss
 | Decree on the Register (čl. 6 st. (5), 25) | due by 4. 9. 2026 | In no issue to 29/26: **check later issues** |
 
 Norms: MH-2979 (done). Amendment check (2026-12-29): the text of 13/26 to 29/26 (fileId 7860 to 7892, even numbers; 29/26 is the last posted). Not ingested: the rulebook on the internal organisation of the Office for the fight against corruption (18/26), a rule of one body.
+
+## Zeničko-dobojski kanton: general inspection law (MH-3211)
+
+`scripts/corpus/cantonal_inspections.py --only zdk` (`zakon-o-inspekcijama-zenicko-dobojskog-kantona`), Bosnian editions on zdk.ba (fileId): 6/11 of 13. 5. 2011, item
+131 (7241, PDF pp. 1–20); 15/21, item 435 (7617); 18/24, item 835 (7761); 10/25, item 665 (7799). The gazette divides words at line ends; each hyphen was
+dropped unless the word is a compound. Checked on 2027-01-02: the texts of 2007 to 30/26 hold no other act on the law.

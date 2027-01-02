@@ -292,3 +292,9 @@ Recipe: `scripts/corpus/zdk_zp_officials_property.py zp` and `zpu`. Files: whole
 
 The form is ruled tables: the rows and blank cells were read from the rules' positions, and every printed line is compared with the page.
 Norms: MH-2979 (done). Amendment check (2026-12-29): the text of 11/26 to 15/26 (15/26 is the last in the share). Not ingested: the rulebook on the Office for the fight against corruption (12/26), a rule of one body.
+
+## Županija Posavska: general inspection law (MH-3211)
+
+`scripts/corpus/cantonal_inspections.py --only zp` (`zakon-o-inspekcijama-zupanije-posavske`). 9/13 of 20. 11. 2013: the archive's share, folder
+`2010-2019/2013`, `Narodne Novine NN Broj 9-13.pdf`, PDF pp. 35–62 (from p. 581), text layer. The law numbers no paragraph and brackets no article title. No
+amendment: MH-3011 searched every issue of the share to 14/26; 15/26 was read on 2027-01-02. The law names no act it ends.

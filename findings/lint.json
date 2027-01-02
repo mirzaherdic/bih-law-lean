@@ -7034,5 +7034,39 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonZenickoDobojskiPravilnikOStandardimaINormativimaZaObra.lint_00682",
   "found_in": "MH-3206"
+ },
+ {
+  "id": "LINT-00683",
+  "category": "broken_internal_ref",
+  "act": "canton-bosansko-podrinjski/zakon-o-inspekcijama-u-bosansko-podrinjskom-kantonu-gorazde",
+  "article": "čl. 125",
+  "quote": "članku 121. stavak (1) točke 2. ovog Zakona",
+  "target": "čl. 121 st. 1 tač. 2",
+  "target_act": "canton-bosansko-podrinjski/zakon-o-inspekcijama-u-bosansko-podrinjskom-kantonu-gorazde",
+  "target_article": "čl. 121",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "2"
+  },
+  "evidence": "canton-bosansko-podrinjski/zakon-o-inspekcijama-u-bosansko-podrinjskom-kantonu-gorazde čl. 121 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 2. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOInspekcijamaUBosanskoPodrinjsk.lint_00683",
+  "found_in": "MH-3211"
+ },
+ {
+  "id": "LINT-00684",
+  "category": "broken_internal_ref",
+  "act": "canton-unsko-sanski/zakon-o-inspekcijama-unsko-sanskog-kantona",
+  "article": "čl. 135",
+  "quote": "člana 111. stav (2) ovog Zakona",
+  "target": "čl. 111 st. 2",
+  "target_act": "canton-unsko-sanski/zakon-o-inspekcijama-unsko-sanskog-kantona",
+  "target_article": "čl. 111",
+  "target_paragraph": 2,
+  "evidence": "canton-unsko-sanski/zakon-o-inspekcijama-unsko-sanskog-kantona čl. 111 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiZakonOInspekcijamaUnskoSanskogKantona.lint_00684",
+  "found_in": "MH-3211"
  }
 ]

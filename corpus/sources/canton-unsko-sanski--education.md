@@ -16,7 +16,7 @@ Older issues (to about 2006) have a broken font ('uèenik'). The Ministry's regi
 | Student standard | Zakon o studentskom standardu | 8/18 (431), 19/25 (698, item 927) | in the corpus (MH-3209); missing from the Ministry's register |
 | Pupil standard | no law found; Pravilnik o radu doma učenika … | 3/18 (417) | bylaw, in the corpus (MH-3209) |
 | Inspection | Zakon o odgojno-obrazovnoj i nastavno-naučnoj inspekciji | 11/98 (355), item 393 | vector outlines, readable on the page; not ingested, effect open: see MH-3209 below |
-| Inspection, general | Zakon o inspekcijama Unsko-sanskog kantona | 3/21 (530) | in force; čl. 175 repeals Zakon o kantonalnim inspekcijama 12/11, 3/13 |
+| Inspection, general | Zakon o inspekcijama Unsko-sanskog kantona | 3/21 (530) | in force; čl. 175 repeals Zakon o kantonalnim inspekcijama 12/11, 3/13; ingested (MH-3211) |
 | Textbooks | no law | – | none in any contents list. Pedagoški standardi i normativi za osnovno obrazovanje (20/24) name a 'Zakon o udžb…' without a gazette; the school laws themselves leave textbooks to the Ministry's decision |
 | Recognition | Zakon o priznavanju inostranih obrazovnih kvalifikacija 4/21 | in the corpus | replaced 23/11 |
 | Recognition, one school | Zakon o verifikaciji školskih svjedodžbi/diploma … Katolički školski centar 'Ivan Pavao II' Bihać | 12/17 (391) | certificates of 2013/14 to 2016/17 only; spent, not to be ingested |

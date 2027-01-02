@@ -52193,7 +52193,7 @@ Who: the teachers' council of a primary school of the Posavski kanton and the pu
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **9** · broken internal reference: **270** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **99**
+Total: broken reference to another act: **9** · broken internal reference: **272** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **99**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -52410,6 +52410,12 @@ broken internal reference: 2
 
 - LINT-00636 (certain, broken internal reference) čl. 10: “става (13) овог члана” → čl. 10 st. 13. canton-bosansko-podrinjski/pravilnik-o-postupku-licenciranja-studijskih-programa čl. 10 has 12 paragraph(s) (numbered 1 to 12). Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiPravilnikOPostupkuLicenciranjaStudij.lint_00636`
 - LINT-00637 (certain, broken internal reference) čl. 22: “чланом 1. став (2) овог Правилника” → čl. 1 st. 2. canton-bosansko-podrinjski/pravilnik-o-postupku-licenciranja-studijskih-programa čl. 1 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiPravilnikOPostupkuLicenciranjaStudij.lint_00637`
+
+### corpus/canton-bosansko-podrinjski/zakon-o-inspekcijama-u-bosansko-podrinjskom-kantonu-gorazde
+
+broken internal reference: 1
+
+- LINT-00683 (probable, broken internal reference) čl. 125: “članku 121. stavak (1) točke 2. ovog Zakona” → čl. 121 st. 1 tač. 2. canton-bosansko-podrinjski/zakon-o-inspekcijama-u-bosansko-podrinjskom-kantonu-gorazde čl. 121 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 2. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOInspekcijamaUBosanskoPodrinjsk.lint_00683`
 
 ### corpus/canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu
 
@@ -52881,6 +52887,12 @@ broken reference to another act: 1
 broken internal reference: 1
 
 - LINT-00077 (probable, broken internal reference) čl. 91: “stava 1. tačka d) ovog člana” → čl. 91 st. 1 tač. d. canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice čl. 91 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point d. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOUvjetimaZaRadKantonalneBolnice.lint_00077`
+
+### corpus/canton-unsko-sanski/zakon-o-inspekcijama-unsko-sanskog-kantona
+
+broken internal reference: 1
+
+- LINT-00684 (certain, broken internal reference) čl. 135: “člana 111. stav (2) ovog Zakona” → čl. 111 st. 2. canton-unsko-sanski/zakon-o-inspekcijama-unsko-sanskog-kantona čl. 111 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOInspekcijamaUnskoSanskogKantona.lint_00684`
 
 ### corpus/canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona
 

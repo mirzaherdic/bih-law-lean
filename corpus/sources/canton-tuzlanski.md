@@ -288,3 +288,17 @@ Quirks:
   articles, kept.
 - 15/23: the masthead drawn on the first page falls between čl. 5 and 6 in the text layer; dropped.
 - 22/21: the form's boxes are drawn; its fields are listed in the recipe and compared with the text layer.
+
+## Tuzlanski kanton: general inspection law (MH-3211)
+
+`scripts/corpus/cantonal_inspections.py --only tk` (`zakon-o-inspekcijama-tuzlanskog-kantona`), from skupstinatk.gov.ba, `Dokumenti/sl_novine/`:
+
+| Issue | File | What it holds |
+|---|---|---|
+| 12/20, 7. 8. 2020 | `2020/Sluzbene%20noviniTKbr12avgust2020.pdf`, PDF pp. 1–25 | the law, item 735, Serbian edition; the first page's own masthead says 7/20, the running headers 12/20 |
+| 1/22, 18. 2. 2022 | `2022/SluzbenenovineTKbr.1-22.pdf`, pp. 1–6 | amendments, item 1, Croatian edition |
+| 5/22, 31. 3. 2022 | `2022/SluzbennovineTKBR5-2022.pdf`, pp. 12–13 | correction of the preamble of 1/22 (the session's date); no text changes |
+| 11/22, 16. 6. 2022 | `2022/Sluzbenenovine11-22%D1%98uni2022WEB.pdf`, pp. 6–7 | amendment of čl. 34, item 483, Serbian edition |
+
+Each issue is posted in one language only, so the consolidated reading mixes the editions. Checked on 2027-01-02: the yearly registers for 2022 to 2025
+and the issues 1/26 to 14/26 (the latest posted) hold no other act on the law.

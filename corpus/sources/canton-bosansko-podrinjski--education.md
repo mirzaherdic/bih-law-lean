@@ -95,7 +95,7 @@ Searched on 2026-12-29. A survey: titles and numbers come from the gazettes' con
 |---|---|---|---|
 | Recognition | Zakon o priznavanju inostranih (inozemnih) visokoškolskih obrazovnih kvalifikacija | 4/21, item 280, p. 721 (`novine-4-21.pdf`) | **Ingested** (MH-3207) |
 | Inspection, education | Zakon o inspekciji za obrazovanje | 17/99 | **Unavailable**: named as legal basis in 5/21 (inspector's identity card); the issue is neither among the gazette's PDFs nor in the site's scans for 1997 to 2004 |
-| Inspection, general | Zakon o inspekcijama u Bosansko-podrinjskom kantonu Goražde | 13/15 (item 688, p. 2143), 5/22, 1/25 | in force |
+| Inspection, general | Zakon o inspekcijama u Bosansko-podrinjskom kantonu Goražde | 13/15 (item 688, p. 2143), 5/22, 5/23 (1/25 is a judgment that quotes the law) | in force; ingested (MH-3211) |
 | Research | none | – | no title in any issue from 2009 |
 | Textbooks | none | – | no title in any issue from 2009 |
 | Pupils' and students' cooperatives | planned only | – | in the Assembly's programmes of 2012 and 2021, never printed |

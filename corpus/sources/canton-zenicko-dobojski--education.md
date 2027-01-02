@@ -10,7 +10,7 @@ Searched on 2026-12-29. A survey: titles and numbers come from the gazettes' con
 
 | Subject | Act | Gazette | State |
 |---|---|---|---|
-| Inspection, general | Zakon o inspekcijama Zeničko-dobojskog kantona | 6/11 (p. 433), 15/21 (p. 1331), 18/24 (p. 1579), 10/25 (p. 1595) | in force; 'inspekcija za obrazovanje i nauku' works under it |
+| Inspection, general | Zakon o inspekcijama Zeničko-dobojskog kantona | 6/11 (p. 433), 15/21 (p. 1331), 18/24 (p. 1579), 10/25 (p. 1595) | in force; 'inspekcija za obrazovanje i nauku' works under it; ingested (MH-3211) |
 | Inspection, education | no cantonal law found | – | a decision printed in 11/25 cites čl. 10 of a 'Zakon o inspekciji za obrazovanje' without a gazette; no register from 2007 names one |
 | Textbooks | none | – | no title in the registers or issues |
 

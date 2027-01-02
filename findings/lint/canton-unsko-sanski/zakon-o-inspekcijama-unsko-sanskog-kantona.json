@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00684",
+  "category": "broken_internal_ref",
+  "act": "canton-unsko-sanski/zakon-o-inspekcijama-unsko-sanskog-kantona",
+  "article": "čl. 135",
+  "quote": "člana 111. stav (2) ovog Zakona",
+  "target": "čl. 111 st. 2",
+  "target_act": "canton-unsko-sanski/zakon-o-inspekcijama-unsko-sanskog-kantona",
+  "target_article": "čl. 111",
+  "target_paragraph": 2,
+  "evidence": "canton-unsko-sanski/zakon-o-inspekcijama-unsko-sanskog-kantona čl. 111 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiZakonOInspekcijamaUnskoSanskogKantona.lint_00684",
+  "found_in": "MH-3211"
+ }
+]

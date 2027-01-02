@@ -165,7 +165,7 @@ Searched on 2026-12-29. A survey: titles and numbers come from the gazettes' con
 |---|---|---|---|
 | Recognition | Zakon o priznavanju inostranih obrazovnih isprava | 11/11 (item 331, p. 1196), 8/18 (item 389, p. 547), 16/24 (item 1049, p. 2274) | **Ingested** (MH-3200). The law before it: 12/97 |
 | Inspection, education | Zakon o inspekciji za obrazovanje (1996) | ended by the Zakon o prestanku važenja …, 15/11 (item 541, p. 1478) | not in force |
-| Inspection, general | Zakon o inspekcijama Tuzlanskog kantona | 12/20 (p. 1183), 1/22 (p. 1), 11/22 (item 483, p. 1218); correction 5/22 (p. 508) | in force |
+| Inspection, general | Zakon o inspekcijama Tuzlanskog kantona | 12/20 (p. 1183), 1/22 (p. 1), 11/22 (item 483, p. 1218); correction 5/22 (p. 508) | in force; ingested (MH-3211) |
 | Pupils' and students' cooperatives | Zakon o učeničkim i studentskim zadrugama | 3/02 (item 54, p. 169) | **Ingested** (MH-3200) |
 | Textbooks | Zakon o izdavačkoj djelatnosti (publishing; a law on textbooks only was not found) | 3/02 (item 53) | found in MH-3200, not read |
 | Student organising, student and pupil standard | none | – | no title in the registers |

@@ -83,7 +83,7 @@ Searched on 2026-12-29. A survey: titles and numbers come from the gazettes' con
 | Subject | Act | Gazette (file) | State |
 |---|---|---|---|
 | Inspection | Zakon o prosvjetnoj inspekciji | 5/01, p. 133 (`2000-2009/2001/Broj 5-01.DOC`) | **Exists**; still the legal basis of bylaws of 2018 and 2022; no amendment or repeal found |
-| Inspection, general | Zakon o inspekcijama Županije Posavske | 9/13, p. 581 (`Narodne Novine NN Broj 9-13.pdf`) | in force as far as found; does not name 5/01 among the acts it ends |
+| Inspection, general | Zakon o inspekcijama Županije Posavske | 9/13, p. 581 (`Narodne Novine NN Broj 9-13.pdf`) | in force as far as found; does not name 5/01 among the acts it ends; ingested (MH-3211) |
 | Recognition | Zakon o priznavanju inozemnih obrazovnih kvalifikacija | 8/17 (`2017/Narodne novine ŽP broj 8_.pdf`) | **Exists**; čl. 35 repeals 7/98, 2/08; no amendment found |
 | Textbooks | Zakon o udžbenicima i drugim nastavnim sredstvima za osnovne i srednje škole | 1/10, p. 29 (`Godina 15 NN ŽP 1-10.pdf`), 7/24, p. 348 | **Exists**; later decisions misprint 1/10 as '11/10' |
 | Research | Zakon o znanstvenoistraživačkoj djelatnosti | 17/25 (`2025/Narodne novine ŽP br. 17.pdf`) | **Exists** |

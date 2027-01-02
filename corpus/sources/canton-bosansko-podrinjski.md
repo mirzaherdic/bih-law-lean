@@ -342,3 +342,17 @@ contents and single last pages). Also read: the Archive's lists of the site's fo
 list of the whole domain did not answer. **Unavailable**: a known limit of v1.0 (owner's decision, 2026-12-27; MH-2342 closed). It is not asked for again.
 
 Amendment check (2026-12-26): later acts cite '8/98, 10/00, 5/03 i 8/04'; 9/26 has no amendment. **Not checked:** the registers after 2004.
+
+## BPK Goražde: general inspection law (MH-3211)
+
+`scripts/corpus/cantonal_inspections.py --only bpk` (`zakon-o-inspekcijama-u-bosansko-podrinjskom-kantonu-gorazde`), from bpkg.gov.ba:
+
+| Issue | File | What it holds |
+|---|---|---|
+| 13/15, 31. 12. 2015 | `media/images/2011/07/novine-13-151.pdf`, PDF pp. 7–60 | the law, item 688, Croatian |
+| 5/22, 3. 6. 2022 | `dokumenti/novine-05-22.pdf`, pp. 1–3 | new čl. 124.a, item 374, Serbian |
+| 5/23, 5. 5. 2023 | `media/images/2023/05/Broj-5.pdf`, pp. 1–3 | new st. (3) of čl. 169, item 297, Serbian; **missed by MH-3011** |
+
+MH-3011 listed 1/25 as an amendment; it is the judgment U-55/23 of the FBiH Constitutional Court (13. 12. 2024), which quotes the law and its
+amendment in 5/23. Checked on 2027-01-02: the full text of all 163 issues
+linked on the gazette's page from 13/15 to 16/26 holds no other act on the law.
