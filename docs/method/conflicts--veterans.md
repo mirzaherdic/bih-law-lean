@@ -20,6 +20,19 @@ FBiH law on the early retirement of veterans (MH-3082). All are inferences: say 
 - **A rule in two limbs (half until a day, the difference after) beside one rule for all** (čl. 16 st. 1, 2; BIH-2974, proved once): compared whole the conditions are equal; the first limb alone is the narrower rule, but the
   other rule would then have no case left. Without words that decide, both findings stay a `candidate`.
 
+## A cantonal veterans' law within itself
+
+Unsko-sanski kanton (MH-3740). Without words that decide, a finding stays a `candidate`, also after a cross-check.
+
+- **A condition that has lost its negation** ('pod uslovom da ne mogu ostvariti … ili da je ovo pravo već ostvarilo po drugom osnovu', čl. 9 st. 1; BIH-4303, rejected): read the paragraph as first published. Where it had the
+  negation and the letter would reward whom the law's general bar (čl. 45) shuts out, read it with the negation. An inference: prove the letter as a control, whole and for the limb alone.
+- **Two sizes for one exemption, in an article on one fee and an article on all fees** (čl. 31 st. 2, 33 st. 1; BIH-4300, rejected): the rule on the one fee is narrower, even if the other is a limit, and would else lose the cases
+  above the smaller size. An inference: prove as a control a ban drawn a contrario for larger buildings alone.
+- **The return of one benefit 'primljeni iznos' beside a general article with grounds and a limit of three years** (čl. 40 st. 15, 52; BIH-4301, proved once): take a witness who owes under both (false data, more than three years).
+  That a faultless person owes nothing, or that the authority pays in their place, needs a further reading. Prove the principle carried out elsewhere, the general article for that benefit alone, and the general article as one rule on all payments.
+- **A status kept after the benefit ends beside a list of the rights kept** (čl. 3 st. 2, 46 st. 3; BIH-4298, proved once): prove the list brought in by 'na način propisan Zakonom', the status that never ends, and the single right compared alone.
+- **'Isključivo kao nastavak bolničkog liječenja' beside a right to continue any treatment** (čl. 19 st. 2, 4; BIH-4299, proved once): a limit, or a further right. Not decided by BIH-4397, where the other right was of a federal law.
+
 ## Income not counted on entry, and the income that ends the right
 
 FBiH law on demobilised veterans čl. 21 st. 2, 26 st. 1 tač. b (a care allowance and the income limit; MH-3704, BIH-4284, proved once): prove as controls the exception for the proof on entry only, with and without a change after the

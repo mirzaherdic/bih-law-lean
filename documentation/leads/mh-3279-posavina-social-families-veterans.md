@@ -26,6 +26,8 @@ Federal partners. Read whole: the basics of social protection (36/99 …, **FSP*
 
 Decided in MH-3744: BIH-4318, 4319, 4321, 4322 and 4323 proved once, each with the readings on which nothing collides; 4322 and 4323 stay candidates whatever a cross-check proves. The canton's rulebook 12/26 on the family law and the veterans' rulebooks (14/20, 15/23, 6/26) were read for them.
 
+Decided in MH-3742: BIH-4311 rejected (two upper limits); BIH-4305, 4312 and 4324 proved once, each with the readings on which nothing collides, so they stay candidates whatever a cross-check proves. A second text of 36/99 (retyped, Croatian) has 'najviše' in čl. 44 too; the gazette page was not found.
+
 Already recorded: BIH-4133 (SP čl. 152 tač. 2).
 
 Decided in MH-3741: BIH-4306 to 4310 proved once, with the reading of FSP čl. 19 st. 2 used for BIH-2125 to 2127. BIH-4308 rests on one of two readings of 'u skladu sa propisima o radu' and stays a candidate whatever a cross-check proves.

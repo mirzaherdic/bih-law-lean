@@ -41,9 +41,22 @@
       "article": "čl. 46",
       "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_8-2026.pdf",
       "quote": "Влада Кантона ће посебним прописом утврдити услове, ограничења, критерије, висину накнаде и начин остваривања права из члана 44. овог закона."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
     }
   ],
-  "explanation": "Who: the Government of the canton when it writes a regulation under the law, and the municipal service that applies it. Čl. 55 applies the administrative procedure act only so far as the law 'или прописом донесеним на основу овог закона' does not provide otherwise. Witness: a Government regulation under čl. 46 lays down that requests for the subsistence allowance are decided without hearing the party on facts it disputes. Čl. 55 lets that rule displace the act; ZUP čl. 2 lets single questions be regulated differently only by a special federal law. Main doubt: čl. 55 may be read as allowing only rules that fill in what ZUP leaves open; its word 'другачије' means a different rule. Second doubt: the collision lies in the power; an actual regulation that departs from ZUP was not looked for. Priority: ZUP čl. 2 denies the power in words, but no clause settles the pair across legal orders. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition).",
+  "explanation": "Who: the Government of the canton when it writes a regulation under the law, and the municipal service that applies it. Čl. 55 applies the administrative procedure act (ZUP) only so far as the law 'или прописом донесеним на основу овог закона' does not provide otherwise. Witness: a Government regulation on the subsistence allowance (čl. 46) lays down that requests are decided without hearing the party on facts it disputes, which ZUP čl. 8 allows only where a law does. Čl. 55 lets that rule displace the act; ZUP čl. 2 lets single questions be regulated differently only by a special federal law, and čl. 1 st. 2 lets the cantons' bodies make only supplementary rules that conform to it. Formalized and proved in MH-3753 (BihLaw.Findings.Bih4395.conflict : GenuineConflict). Main doubt: čl. 55 is in form a rule on when ZUP applies, and that it permits a different rule is an inference from 'другачије' and from the effect it gives to such a rule. If it only lets regulations fill in what ZUP leaves open, nothing collides (apart_if_only_supplements). No words decide, so the finding stays a candidate. Second doubt: the collision lies in the power; no regulation under the law is in the corpus, so no actual departure is claimed. What the cantonal law itself provides differently is not part of this finding. A question ZUP does not regulate is outside it (apart_if_zup_silent). Priority: ZUP čl. 2 denies the power in words, but no clause settles the pair across legal orders. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition). Found in MH-3281 (documentation/leads/mh-3281-tuzla-social-veterans.md).",
   "found_in": "MH-3281",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4395",
+    "theorem": "BihLaw.Findings.Bih4395.conflict"
+  }
 }

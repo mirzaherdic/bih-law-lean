@@ -25,12 +25,16 @@
       "quote": "Nalaz i mišljenje o nesposobnosti za rad lica iz člana 23. tačka 1. federalnog zakona u prvom i drugom stepenu daje Institut za medicinsko vještačenje zdravstvenog stanja."
     }
   ],
-  "explanation": "Who: a child or adult with a disability who asks for training for life and work (federal čl. 19 st. 1 item 2). The grounds are to be established by the commission of čl. 9. Čl. 9 st. 2, the expert commission for children, was deleted by čl. 2 of 13/26, and the article now gives one task to one body, the Institute: the opinion on unfitness for work. Nobody can carry out the step, and the right depends on it. Doubts: (1) the reference may be read as meaning the Institute; but čl. 9 gives it only the opinion on unfitness for work, not on whether a person can be trained; (2) 'vrši' may be read as a rule of competence rather than a duty, and with the body gone as a gap; (3) the expert commission of federal čl. 24 st. 2 may exist under another regulation, but it is not the one 'iz člana 9.'. Related: čl. 115, a separate finding. Text: the official consolidated text 9/26 with the amendments of 13/26 applied in the corpus. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
+  "explanation": "Who: a child or adult with a disability who asks for training for life and work (federal čl. 19 st. 1 item 2). The grounds are to be established by the commission of čl. 9. Čl. 9 st. 2, the expert commission for children, was deleted by čl. 2 of 13/26, and the article now gives one task to one body, the Institute: the opinion on unfitness for work. Nobody can carry out the step, and the right depends on it. Doubts: (1) the reference may be read as meaning the Institute; but čl. 9 gives it only the opinion on unfitness for work, not on whether a person can be trained; in Tuzlanski kanton the law itself gives the Institute this finding for adults (čl. 8), and an expert commission for children (čl. 9); (2) 'vrši' may be read as a rule of competence rather than a duty, and with the body gone as a gap; (3) the expert commission of federal čl. 24 st. 2 may exist under another regulation, but it is not the one 'iz člana 9.'. Related: čl. 115, a separate finding. Text: the official consolidated text 9/26 with the amendments of 13/26 applied in the corpus. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md). Proved once in MH-3738 (defect, ImpossibleDuty): on the letter of čl. 25 st. 1, for children and adults alike, since 1 September 2026 (impossible_since_september); before that day the commission for children existed (meetable_before; text of 9/26 reread in the gazette). Controls: the duty can be met if the reference now means the Institute (meetable_by_institute), or if an expert commission under another regulation counts (meetable_by_other_commission), for which čl. 25 st. 2 ('način rada stručne i ljekarske komisije' left to a rulebook) and federal čl. 24 st. 2 speak. No words choose one of them. BIH-4290 (čl. 115) was rejected on the first reading: there the law asks for the very opinion čl. 9 gives, here for another finding.",
   "found_in": "MH-3276",
   "found_at": "2027-01-02",
   "defect": {
     "duty_norm": 1,
-    "situation": "in December 2026 the parents of a child with a hearing impairment ask for training for life and work",
+    "situation": "in December 2026 the parents of a child with an intellectual disability ask for training for life and work",
     "why_impossible": "čl. 25 st. 1 has the grounds established by the commission of čl. 9; čl. 9 as amended by 13/26 sets up no commission, so the body that must act does not exist"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih4291",
+    "theorem": "BihLaw.Findings.Bih4291.defect"
   }
 }

@@ -61,6 +61,15 @@
       "quote": "Jedinica lokalne samouprave ima svojstvo pravnog lica."
     },
     {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o Vladi Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 3/07, 5/09",
+      "article": "čl. 3 st. 1",
+      "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/hnk/17.pdf",
+      "quote": "Vlada zastupa Kanton kao pravno lice"
+    },
+    {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o prekršajima",
@@ -70,7 +79,11 @@
       "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Čl. 50 fines the legal person that does not secure the rights of the law, among them priority in hiring (tač. c) and the rights after death (tač. f). Witness: a municipality culpably refuses to secure the funeral costs of a war invalid, which čl. 31 st. 2 puts on its budget. A municipality is a legal person (Zakon o principima lokalne samouprave čl. 6): the cantonal law says it shall be fined, the federal law that it cannot be liable. Shape of BIH-2823, with BIH-4127 and 4128 for other cantons. Priority: two legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Main doubt, as in BIH-2823: 'pravno lice' is a general word and may leave out those who cannot be liable, as the law has other addressees (public institutions, companies, schools). For the conflict: čl. 18 st. 3 calls all those listed in st. 2, the municipalities among them, 'pravna lica', and the duty of čl. 31 st. 2 falls on a municipality alone. The amounts themselves (čl. 50 and 51) lie within čl. 22 st. 4 and 5 of the federal law; the fine of the responsible person is not affected. Text: the cantonal law of 6/18 with 4/21, 7/22 and 11/23 applied in the corpus, no official consolidated text. Found in MH-3294 (documentation/leads/mh-3294-hnk-veterans-law.md).",
+  "explanation": "Formalized and proved in MH-3749 (BihLaw.Findings.Bih4343.conflict, GenuineConflict). Čl. 50 fines the legal person that does not secure the rights of the law, among them priority in hiring (item c), housing (item e) and the rights after death (item f). Witness: a municipality culpably puts no money for the funeral costs of war invalids in its budget, which čl. 31 st. 2 requires of it. A municipality is a legal person (Zakon o principima lokalne samouprave čl. 6): the cantonal law says it shall be fined, the federal law that it cannot be liable. The same for a municipality that hires without the priority of čl. 18 st. 2 (conflict_hiring) and for the canton, which its law on the Government čl. 3 st. 1 calls a legal person, when it does not secure housing (conflict_canton). They collide wherever čl. 50 governs one of the two (always_collides). Another legal person can be fined (no_collision_other); the fine of the responsible person (čl. 51) is not affected. Main doubt, as in BIH-2823: 'pravno lice' is a general word and may leave out those who cannot be liable; then nothing collides (no_collision_if_only_liable), and čl. 50 as a whole keeps other addressees, such as schools, public institutions and companies (others_remain_if_only_liable). Against that reading, and more than in BIH-2823: čl. 18 st. 3 calls all those listed in st. 2, the municipalities among them, 'pravna lica'; and item e would have no offender left (housing_empty_if_only_liable), since the law puts housing on the canton and the municipalities alone (čl. 25 to 28), which is the ground on which BIH-1512 was certified. Whether that is enough for the whole article, the cross-check has to say. Not every shortfall is a breach: the law gives its rights within the available funds (čl. 4), which 'na način propisan ovim Zakonom' takes in. Priority: two legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The amounts (čl. 50 and 51) lie within čl. 22 st. 4 and 5 of the federal law. Same pattern: BIH-2823, 4127, 4128. Text: the cantonal law of 6/18 with 4/21, 7/22 and 11/23 applied in the corpus, no official consolidated text. Found in MH-3294 (documentation/leads/mh-3294-hnk-veterans-law.md).",
   "found_in": "MH-3294",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4343",
+    "theorem": "BihLaw.Findings.Bih4343.conflict"
+  }
 }

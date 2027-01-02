@@ -3,7 +3,7 @@
   "title": "Veteran in Unsko-sanski kanton who already has health insurance on another ground, e.g. through employment: has the right to health protection under the law (Zakon o dopunskim pravima branilaca čl. 9 st. 1, last limb) vs has none of its rights (čl. 45 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the ministry, which pays the contribution (čl. 9 st. 2), and a veteran insured through an employer. The second condition of čl. 9 st. 1, joined by 'ili', is that the person 'has already obtained this right on another ground'; whoever meets it has the right again under this law. Čl. 45 st. 1 denies every right of the law to those who can obtain it on another ground. Priority: čl. 9 is the special article and may prevail over čl. 45, which would settle the pair with an absurd result; same rank, one law. Main doubt: the limb is probably a slip for 'niti je ovo pravo već ostvarilo', and with that reading nothing collides; the finding is about the text as written. Second doubt: the limb may mean those whose insurance on another ground is the one the ministry already pays. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
   "found_in": "MH-3276",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4303",
+    "theorem": "BihLaw.Findings.Bih4303.not_genuine"
+  },
+  "rejected_reason": "No case falls under both, proved in Lean (MH-3740): BihLaw.Findings.Bih4303.no_common_case and not_genuine. The last limb of čl. 9 st. 1 ('ili da je ovo pravo već ostvarilo po drugom osnovu') has lost its negation: the right is given to whoever can not be insured on another ground and has not already obtained the right on one. This is an inference, no clause. Grounds: until 15/25 wrote the article again, the paragraph had the negation: 'pod uslovom da pravo ne ostvaruje po drugom osnovu' (31/20, gazette text); to the letter the ministry would pay the contribution for whoever is insured already and refuse it to whoever only could be; čl. 45 st. 1 and čl. 47 b shut out the same persons from every right of the law. To the letter the conflict would be genuine if the whole condition is compared (genuine_if_letter), and čl. 9 would prevail if the limb is compared alone (settled_if_limb_alone)."
 }

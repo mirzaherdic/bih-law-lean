@@ -35,6 +35,8 @@ VB = Zakon o dopunskim pravima branilaca i članova njihovih porodica (31/20 to 
 | BIH-4303 | VB čl. 9 st. 1 vs 45 st. 1 | Health insurance already held on another ground | MH-3740 |
 | BIH-4304 | VB čl. 1 st. 4 vs 33/04 čl. 2 | Service between 23 April and 23 December 1996 | MH-3739 |
 
+**Certify MH-3738:** BIH-4289, 4291, 4292 and 4297 proved once, each with the other readings as controls; BIH-4290 rejected (the commissions of čl. 9 are read as the Institute's).
+
 ## 3. Compared and dropped
 
 ### Social protection law
@@ -84,3 +86,15 @@ VB = Zakon o dopunskim pravima branilaca i članova njihovih porodica (31/20 to 
 ### The two acts against each other
 
 No collision: SS counts veterans' benefits as income, VB exempts nobody from that and gives no right of SS.
+
+## 4. Decided in MH-3740
+
+Read for it: the gazette text of 31/20, 27/23 and 15/25 (the wording before the amendments is not in the corpus).
+
+| Finding | Result | Why |
+|---|---|---|
+| BIH-4298 | Proved once, candidate | Status kept (čl. 3 st. 2) and the list of čl. 46 st. 3 concern the same child; 'na način propisan Zakonom' may or may not bring in the list |
+| BIH-4299 | Proved once, candidate | 'Isključivo' in čl. 19 st. 4: a limit on every stay in a spa resort, or a further right (čl. 20 st. 1) |
+| BIH-4300 | Rejected, settled | Čl. 31 st. 2 is the rule on one fee, čl. 33 st. 1 on all of them |
+| BIH-4301 | Proved once, candidate | Whole amount or three years; claim restated, since the authority's error needs a further reading |
+| BIH-4303 | Rejected, no common case | The last limb of čl. 9 st. 1 lost its negation in 15/25; 31/20 had 'pod uslovom da pravo ne ostvaruje po drugom osnovu' |
