@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3549 · RS weapons law: BIH-4067 (two fines on a shooting organisation) and BIH-4069 (six months from seizure or from finality) proved once, stay candidates; BIH-4068 (seizure ordered or left to the police) rejected as settled, BIH-4070 (the heir's four acts) rejected as meetable.
 - 2027-01-02 · MH-3551 · Proved BIH-4078 and BIH-4081 once (Brčko health insurance law: appeal on insured status; pay during an occupational cancer); both stay candidates until the blind cross-check
 - 2027-01-02 · MH-3548 · Proved once BIH-4056 to 4060 (public order laws of USK, TK, Kanton 10, HNK: noise from a balcony, a group in a place closed by an epidemic order, a ban after the breach of a ban), with the other readings as controls; cross-check filed.
 - 2027-01-02 · MH-3547 · RS hunting and nature protection laws: BIH-4061, 4072, 4074 proved once; BIH-4062, 4063 rejected (the clause 'u kom slučaju nema odgovornosti' of hunting čl. 66 st. 6 is an exception)

@@ -223448,17 +223448,21 @@
         "quote": "Лицу које користи спортско оружје стрељачка организација издаје исправу."
       }
     ],
-    "explanation": "Who: the court that fines a shooting organisation. Witness: the organisation lends a member a sports rifle to take to the range and issues no document. Both items punish the breach of the same rule, čl. 49 st. 2, by the same act. Under čl. 73 a fine of 12.000 KM may be imposed and one of 6.000 KM may not; under čl. 74 the other way round. The ranges meet only at 10.000 KM. Čl. 73 also carries a ban on activity (st. 4) and 2.000 to 3.000 KM for the responsible person (st. 3), čl. 74 none and 1.000 to 3.000 KM (st. 2). Priority: both items stand since 26/16. Doubts: (1) the strongest: 'do strelišta' may make čl. 74 the narrower rule (carrying to a range) beside čl. 73 (any carrying), so that it prevails for the witness; against it, čl. 49 st. 2 knows only one document, and čl. 74 also covers hunting associations. (2) 'Isprava' and 'potvrda' may be two papers; both items cite the one paragraph that lays down one. (3) The court can pick 10.000 KM and honour both; the permission to fix another amount still collides. The like pair for hunting weapons (čl. 73 st. 1 tač. 11 and čl. 74 st. 1 tač. 10, both with čl. 48 st. 2, since 67/26 st. 4) is weaker, because tač. 11 joins the missing paper with the missing records, and is not claimed. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
+    "explanation": "Formalized and proved in MH-3549 (BihLaw.Findings.Bih4067.conflict : GenuineConflict). Who: the court that fines a shooting organisation. Witness: the organisation lends a member a sports rifle to take to the range and issues no document. Both items punish the breach of the same rule, čl. 49 st. 2, by the same omission. Čl. 73 allows a fine of 12.000 KM; čl. 74 has a ceiling of 10.000 KM. Each item is compared whole: čl. 73 st. 1 tač. 12 covers every transport of the sports weapon, also to a repairer; čl. 74 st. 1 tač. 10 names hunting associations too, but only the way to a range. The conditions cross, in one act, without a clause between them. Open doubt, lex specialis: two offenders joined by 'ili' are different facts, often compared one by one. Then for a shooting organisation čl. 74 is the narrower rule, by 'do strelišta', and its lighter fine prevails (settled_if_offender_alone). If these words only describe the breach of čl. 49 st. 2, since a sports weapon may be used on ranges only (čl. 42 st. 2), the conditions are equal and the conflict stays (conflict_if_range_describes). No clause decides, so the finding stays a candidate, also after a cross-check. Second objection: two misdemeanours, each with its own fine (RS Zakon o prekršajima čl. 48), and then nothing collides (no_collision_if_two). They are read as one; an inference. 'Isprava' and 'potvrda' are read as one paper: čl. 49 st. 2 knows one only, and both items cite it. Read as two duties only, the ranges share exactly 10.000 KM (shared_amount). Mitigation (čl. 46) lowers minimums, not ceilings. Not modelled: čl. 73 also carries a ban on activity (st. 4) and 2.000 to 3.000 KM for the responsible person (st. 3), čl. 74 none and 1.000 to 3.000 KM (st. 2). The like pair for hunting weapons (čl. 73 st. 1 tač. 11) is weaker, because tač. 11 joins the missing paper with the missing records, and is not claimed. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
     "explanation_bs": "Streljačka organizacija ne izda ispravu za sportsko oružje: dvije kazne za isti prekršaj istog pravila.",
     "found_in": "MH-2904",
-    "found_at": "2027-01-01"
+    "found_at": "2027-01-01",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4067",
+      "theorem": "BihLaw.Findings.Bih4067.conflict"
+    }
   },
   {
     "id": "BIH-4068",
     "title": "Weapon owner in Republika Srpska who commits a minor misdemeanour under the weapons law, such as not reporting a change of residence: the police must seize weapon and papers (Zakon o oružju i municiji čl. 54 st. 1 tač. 8) vs they may (čl. 54 st. 3)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -223501,7 +223505,12 @@
     "explanation": "Who: the police department. Witness: a hunter moves and does not report the new residence within 15 days (čl. 39), a misdemeanour under čl. 72 st. 1 tač. 5. Čl. 54 st. 1 tač. 8 orders the seizure from whoever does not act under 'other provisions of this law'. St. 3 leaves it to the department ('može') for whoever committed 'a misdemeanour laid down by this law'. Čl. 72 st. 2 fits the milder rule: for this item the court does not order seizure as a protective measure. Priority: both were written by 58/19 čl. 7. Tač. 8 covers breaches that no penal article names, and st. 3 covers breaches already in tač. 1 to 7 and misdemeanours of other laws, so the conditions cross. Doubts: (1) st. 3, for misdemeanours, may be taken as special to tač. 8, for breaches; then tač. 8 is left with breaches that nobody fines. (2) Tač. 8 is so wide that it may be read as covering only breaches of the conditions for holding a weapon, like tač. 1 to 7; the text says 'other provisions'. (3) St. 3 may ask for a misdemeanour already found by a court; the witness is then one who has been fined. Čl. 54 st. 2 (use of a weapon or a threat, 'će') against st. 3 is general and special and not claimed. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
     "explanation_bs": "Za manji prekršaj iz zakona o oružju policija po tač. 8 mora, a po st. 3 može oduzeti oružje.",
     "found_in": "MH-2904",
-    "found_at": "2027-01-01"
+    "found_at": "2027-01-01",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4068",
+      "theorem": "BihLaw.Findings.Bih4068.not_genuine"
+    },
+    "rejected_reason": "Settled within the act, proved in Lean (MH-3549): BihLaw.Findings.Bih4068.not_genuine (settled). Čl. 54 st. 3 is the exception to st. 1 tač. 8 for misdemeanours, so the police may seize the weapon and need not. Every misdemeanour under this law is a breach of one of its provisions. Where st. 1 tač. 1 to 7 or st. 2 order the seizure, they apply (others_cover_the_rest); every other case of 'prekršaj propisan ovim zakonom' is a case of tač. 8. If the seizure were ordered there too, these words of st. 3 would never do anything (never_usable_otherwise). Read as the exception, tač. 8 keeps the breaches no penal item names, such as a hunter who carries a licensed rifle without the licence on them (čl. 45 st. 1) (item_8_keeps_a_use). The act grades the seizure itself: tač. 2 with čl. 11 st. 3 tač. 5 orders it for whoever was punished for a misdemeanour with an obligatory protective measure, and čl. 72 st. 2 excludes that measure for a move not reported. This is an inference, not a clause: st. 1 has no 'osim'. Decided as BIH-2746. Reading not taken: st. 3 compared whole, with misdemeanours of other laws, crosses with tač. 8 and would collide (conflict_if_compared_whole). If 'može' gave only the power and no leave to refrain, as in BIH-2737, nothing would collide either (no_collision_if_power_only)."
   },
   {
     "id": "BIH-4069",
@@ -223548,17 +223557,21 @@
         "quote": "Оружје, муницију и исправе о оружју одузеће надлежна полицијска управа правном лицу и предузетнику уколико утврди да су престали разлози за држање оружја прописани овим законом"
       }
     ],
-    "explanation": "Who: a security company whose weapons were seized, and the body that keeps them. Witness: temporary seizure on 1 January; the decision of čl. 55 st. 1 is final on 1 June after an appeal; on 1 September the company has found a buyer. By čl. 55 st. 4 the weapons have been the Republic's since 1 July. By čl. 56, which names the decision of čl. 55 st. 1 in words, the company may sell until 1 December, and only then does the weapon pass to the Republic. Priority: both rules stand since 26/16. Čl. 55 st. 4 is only for legal persons and entrepreneurs but also for a temporary seizure no decision follows; čl. 56 is for natural persons as well but only after a final decision. The conditions cross. Doubts: (1) 'privremeno oduzimanje' in čl. 55 st. 4 may be a loose name for the seizure of st. 1 itself; the two six months then still begin on different days (seizure and finality). (2) Čl. 55 st. 4 may be read as special for legal persons; but čl. 56 st. 1 makes the decision itself tell them that they have six months from finality. (3) An appeal by a legal person is not said to have no suspensive effect, so the temporary seizure is the only one before finality. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
+    "explanation": "Formalized and proved in MH-3549 (BihLaw.Findings.Bih4069.conflict : GenuineConflict). Who: a security company whose weapons were seized, and the body that keeps them. Witness: temporary seizure (čl. 57) in month 0; the decision of čl. 55 st. 1 is final in month 5, after an appeal; in month 8 the company finds a buyer. By čl. 55 st. 4 the weapons have been the Republic's since the end of month 6, so the company can no longer sell them. By čl. 56, which names the decision of čl. 55 st. 1, it may sell until month 11, and only then do they pass to the Republic. Čl. 55 st. 4 is only for legal persons and entrepreneurs, but also covers a temporary seizure that no final decision has followed; čl. 56 covers natural persons as well, but only after a final decision. The conditions cross, in one act, without a clause between them. Open doubt, how the two articles divide the field: (1) čl. 55 st. 4 may speak only for the time until a decision is final; then čl. 56 takes over and nothing collides (no_conflict_if_until_decision). (2) 'Privremeno oduzimanje' in čl. 55 st. 4 may be a loose name for the seizure of st. 1 itself; then it is the special rule for legal persons and prevails if čl. 56 is compared whole (settled_if_seizure_itself), while against the decision of čl. 55 st. 1 alone, which čl. 56 names, the conditions are equal and the conflict stays (conflict_if_art55_decision_alone). No words decide, so the finding stays a candidate, also after a cross-check. That a passed ownership bars the former owner's sale is read from the words 'postaje vlasništvo Republike Srpske'. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
     "explanation_bs": "Oduzeto oružje pravnog lica prelazi u svojinu Republike šest mjeseci od privremenog oduzimanja, a po čl. 56 vlasnik ima šest mjeseci od pravosnažnosti.",
     "found_in": "MH-2904",
-    "found_at": "2027-01-01"
+    "found_at": "2027-01-01",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4069",
+      "theorem": "BihLaw.Findings.Bih4069.conflict"
+    }
   },
   {
     "id": "BIH-4070",
     "title": "Heir of a weapon in Republika Srpska: must within six months apply for a weapon licence, sell the weapon, turn it into a trophy and hand it over to the Republic (Zakon o oružju i municiji čl. 52 st. 1)",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -223615,7 +223628,12 @@
       "duty_norm": 1,
       "situation": "An heir of a hunting rifle, in the six months after the inheritance decision became final.",
       "why_impossible": "Handing the weapon into the Republic's ownership (tač. 4) excludes selling it to a buyer (tač. 2) and keeping it on a licence (tač. 1) or as a trophy (tač. 3); the text joins the four with 'i'."
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4070",
+      "theorem": "BihLaw.Findings.Bih4070.not_impossible"
+    },
+    "rejected_reason": "The duty can be met, proved in Lean (MH-3549): BihLaw.Findings.Bih4070.not_impossible. The four acts of čl. 52 st. 1 are alternatives; the 'i' before the last point closes the list. The act writes its lists of alternatives so: čl. 54 st. 1 (grounds of seizure) and čl. 70 to 72 and 74 (misdemeanours) put 'i' before the last point although each point is enough alone. The four are ways to end the same state, a weapon held without a paper for it: keep it on a licence, sell it, keep it as a trophy, give it up. Each makes the others pointless, and tač. 1 asks for proof of conditions not every heir meets. Read so, every heir can comply, at least by handing the weapon over (tač. 4). This is an inference: no 'ili' is printed. Reading not taken: all four at once could be met by no heir (impossible_if_all_four)."
   },
   {
     "id": "BIH-4071",

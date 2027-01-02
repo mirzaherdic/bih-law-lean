@@ -3,12 +3,14 @@
  "source": {
   "title": "f925e01c1782c0ba",
   "explanation": "76583b7ebed52c68",
+  "rejected_reason": "1a28fe45b3f2ec4b",
   "defect.situation.0": "e4fb757cd8c2b4dc",
   "defect.why_impossible.0": "53473a1325e5cd14"
  },
  "text": {
   "title": "Nasljednik oružja u Republici Srpskoj: mora u roku od šest mjeseci podnijeti zahtjev za oružni list, prodati oružje, pretvoriti ga u trofej i predati ga Republici (Zakon o oružju i municiji čl. 52 st. 1)",
   "explanation": "Ko: lice koje je proglašeno nasljednikom oružja. Četiri radnje spojene su veznikom 'i', pod jednim 'dužno je da'. Oružje prodato kupcu ne može se ujedno dati i Republici, a oružje pretvoreno u trofej za nasljednika ne može se prodati kao ispravno oružje, pa niko ne može izvršiti sve četiri radnje u roku od šest mjeseci; za propuštanje slijedi novčana kazna od 500 do 1.000 KM (čl. 72 st. 1 tač. 8). Onako kako je propisana, obavezu ne može ispuniti nijedan nasljednik. Dvojbe: (1) najjača: četiri radnje su očigledno alternative, a 'i' je omaška umjesto 'ili', ili samo zatvara nabrajanje; svaki organ će to tako čitati, i tada nedostatka nema. (2) Nasljednik bi mogao prvo prodati, zatim otkupiti i tako dalje; to je apsurdno u okviru jedne obaveze. Nalaz se odnosi na tekst i male je težine: evidentiran je kako bi se o formulaciji odlučilo jednom, a sasvim je moguće da bude odbačen po tumačenju (1). Trag: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
+  "rejected_reason": "Obaveza se može ispuniti, dokazano u Leanu (MH-3549): BihLaw.Findings.Bih4070.not_impossible. Četiri radnje iz čl. 52 st. 1 su alternative; veznik 'i' ispred posljednje tačke zaključuje nabrajanje. Akt tako piše svoja nabrajanja alternativa: čl. 54 st. 1 (razlozi za oduzimanje) i čl. 70 do 72 i 74 (prekršaji) stavljaju 'i' ispred posljednje tačke iako je svaka tačka dovoljna sama za sebe. Te četiri radnje su načini da se okonča isto stanje, tj. držanje oružja bez isprave za njega: zadržati ga na osnovu odobrenja, prodati ga, zadržati ga kao trofej, predati ga. Svaka od njih čini ostale besmislenim, a tač. 1 traži dokaz o uslovima koje ne ispunjava svaki nasljednik. Ako se tako tumači, svaki nasljednik može postupiti po odredbi, barem tako što će predati oružje (tač. 4). Ovo je izvođenje zaključka: nigdje nije odštampano 'ili'. Tumačenje koje nije prihvaćeno: sve četiri radnje odjednom ne bi mogao ispuniti nijedan nasljednik (impossible_if_all_four).",
   "defect.situation.0": "Nasljednik lovačke puške, u šest mjeseci nakon što je rješenje o nasljeđivanju postalo pravosnažno.",
   "defect.why_impossible.0": "Predaja oružja u vlasništvo Republike (tač. 4) isključuje njegovu prodaju kupcu (tač. 2) i njegovo zadržavanje na osnovu oružnog lista (tač. 1) ili kao trofeja (tač. 3); tekst spaja te četiri radnje veznikom 'i'."
  }

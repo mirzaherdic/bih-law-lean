@@ -101,6 +101,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     exception, and where its cases come after the day it also covers the time until the ground is known. No impossible duty. An inference: prove the paragraphs side by side as a control.
   - **A list 'čuva se do isteka' a time, and a later duty to take someone from it** (reserve list, state civil service law čl. 28 st. 5, 29 st. 5; MH-2290, BIH-2485, proved twice): the end of the list, or the least time of keeping it. With
     'najduže' it is an upper limit (BIH-1426, 1446, certified). Prove both; without words that decide, the finding stays a `candidate`.
+  - **Several acts joined by 'i' under one 'dužno je da'** that exclude each other (keep, sell, give up an inherited weapon; RS weapons law čl. 52 st. 1; MH-3549, BIH-4070, rejected): see whether the act puts 'i' before the last point
+    of lists whose points are each enough alone. Then they are alternatives. An inference: prove all of them owed at once as a control.
   - `BihLaw/DefectsDemo.lean` proves the fixtures BIH-9002 (under 18 and at least 65) and BIH-9003 (a certificate issued
     only after the entry it must be enclosed for) and their repaired versions not defective;
     `scripts/audit/test_audit.py` shows the defect proofs fail on the repaired norms.

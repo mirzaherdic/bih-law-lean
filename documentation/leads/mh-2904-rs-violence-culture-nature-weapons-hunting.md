@@ -15,10 +15,10 @@ Short names: DV (domestic violence, 102/12 to 84/19), CG (cultural goods, 38/22)
 | BIH-4064 | H čl. 50 st. 4, 4 tač. 1, 2 | gap | five game species neither big nor small |
 | BIH-4065 | H čl. 26, 27 st. 2 | gap | ground without 70% in one altitude band; as BIH-2767 |
 | BIH-4066 | H čl. 63 | gap | no payer for temporarily protected game |
-| BIH-4067 | W čl. 73 tač. 12 / 74 tač. 10 | permission_conflict | two fines for one breach of čl. 49 st. 2 |
-| BIH-4068 | W čl. 54 st. 1 tač. 8 / st. 3 | permission_conflict | seizure must or may follow |
-| BIH-4069 | W čl. 55 st. 4 / 56 st. 1, 3 | permission_conflict | six months from seizure or from finality |
-| BIH-4070 | W čl. 52 st. 1 | impossible_duty | the heir's four duties joined by 'i'; weak |
+| BIH-4067 | W čl. 73 tač. 12 / 74 tač. 10 | permission_conflict | two fines for one breach of čl. 49 st. 2; proved once (MH-3549), readings open |
+| BIH-4068 | W čl. 54 st. 1 tač. 8 / st. 3 | permission_conflict | seizure must or may follow; rejected (MH-3549) |
+| BIH-4069 | W čl. 55 st. 4 / 56 st. 1, 3 | permission_conflict | six months from seizure or from finality; proved once (MH-3549), readings open |
+| BIH-4070 | W čl. 52 st. 1 | impossible_duty | the heir's four duties joined by 'i'; rejected (MH-3549) |
 | BIH-4071 | W čl. 7 tač. 3, 4 | gap | air weapons in neither category C nor D |
 | BIH-4072 | N čl. 49 st. 3 / 59 st. 3 | permission_conflict | visit in degree Ia of a strict reserve |
 | BIH-4073 | N čl. 51 st. 2 / 73 st. 6 | competence | who adopts a national park's plan |

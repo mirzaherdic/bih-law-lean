@@ -3,7 +3,7 @@
   "title": "Weapon owner in Republika Srpska who commits a minor misdemeanour under the weapons law, such as not reporting a change of residence: the police must seize weapon and papers (Zakon o oružju i municiji čl. 54 st. 1 tač. 8) vs they may (čl. 54 st. 3)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -46,5 +46,10 @@
   "explanation": "Who: the police department. Witness: a hunter moves and does not report the new residence within 15 days (čl. 39), a misdemeanour under čl. 72 st. 1 tač. 5. Čl. 54 st. 1 tač. 8 orders the seizure from whoever does not act under 'other provisions of this law'. St. 3 leaves it to the department ('može') for whoever committed 'a misdemeanour laid down by this law'. Čl. 72 st. 2 fits the milder rule: for this item the court does not order seizure as a protective measure. Priority: both were written by 58/19 čl. 7. Tač. 8 covers breaches that no penal article names, and st. 3 covers breaches already in tač. 1 to 7 and misdemeanours of other laws, so the conditions cross. Doubts: (1) st. 3, for misdemeanours, may be taken as special to tač. 8, for breaches; then tač. 8 is left with breaches that nobody fines. (2) Tač. 8 is so wide that it may be read as covering only breaches of the conditions for holding a weapon, like tač. 1 to 7; the text says 'other provisions'. (3) St. 3 may ask for a misdemeanour already found by a court; the witness is then one who has been fined. Čl. 54 st. 2 (use of a weapon or a threat, 'će') against st. 3 is general and special and not claimed. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
   "explanation_bs": "Za manji prekršaj iz zakona o oružju policija po tač. 8 mora, a po st. 3 može oduzeti oružje.",
   "found_in": "MH-2904",
-  "found_at": "2027-01-01"
+  "found_at": "2027-01-01",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4068",
+    "theorem": "BihLaw.Findings.Bih4068.not_genuine"
+  },
+  "rejected_reason": "Settled within the act, proved in Lean (MH-3549): BihLaw.Findings.Bih4068.not_genuine (settled). Čl. 54 st. 3 is the exception to st. 1 tač. 8 for misdemeanours, so the police may seize the weapon and need not. Every misdemeanour under this law is a breach of one of its provisions. Where st. 1 tač. 1 to 7 or st. 2 order the seizure, they apply (others_cover_the_rest); every other case of 'prekršaj propisan ovim zakonom' is a case of tač. 8. If the seizure were ordered there too, these words of st. 3 would never do anything (never_usable_otherwise). Read as the exception, tač. 8 keeps the breaches no penal item names, such as a hunter who carries a licensed rifle without the licence on them (čl. 45 st. 1) (item_8_keeps_a_use). The act grades the seizure itself: tač. 2 with čl. 11 st. 3 tač. 5 orders it for whoever was punished for a misdemeanour with an obligatory protective measure, and čl. 72 st. 2 excludes that measure for a move not reported. This is an inference, not a clause: st. 1 has no 'osim'. Decided as BIH-2746. Reading not taken: st. 3 compared whole, with misdemeanours of other laws, crosses with tač. 8 and would collide (conflict_if_compared_whole). If 'može' gave only the power and no leave to refrain, as in BIH-2737, nothing would collide either (no_collision_if_power_only)."
 }

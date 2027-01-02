@@ -78,6 +78,7 @@ in MH-1626 for dismissal during pregnancy and maternity leave (BIH-0054, 0066, 1
 - **Applied to noise** (FBiH Zakon o zaštiti od buke čl. 17 st. 2; MH-1974): events 'i kada postoji mogućnost prekoračenja dozvoljenog nivoa buke' name what čl. 19 bans, so nothing collides (BIH-2738, rejected). They do not name the night's rest of
   čl. 20 st. 1: prove as controls the decision bound by it and the night events alone; the finding stays a `candidate`, also after a cross-check (BIH-2739, proved once).
 - **'Može oduzeti' beside 'oduzet će se'** in one act (air law čl. 55, 57; MH-1974, BIH-2737, rejected; BIH-3421): the power gives no leave to refrain. An inference: prove the choice as a control.
+- **'Može oduzeti' for a misdemeanour beside 'će oduzeti' for acting against 'drugim odredbama ovog zakona'** (RS weapons law čl. 54; MH-3549, BIH-4068, rejected): each such misdemeanour is a breach, so the power is the exception. Show what the order keeps. An inference: prove the power compared whole as a control.
 - **Treaties**: FBiH and Kanton 10 čl. 1 give way to a treaty that provides otherwise. None does (MH-1970, `documentation/leads/mh-1970-maternity-treaties.md`): the
   revised European Social Charter čl. 8 st. 2 forbids the dismissal too, and its Dodatak lets a state lay down an exception for misconduct but makes none; ILO
   Convention 183 čl. 8 and CEDAW čl. 11 st. 2 a are minimum standards, and more favourable national law is kept (Charter čl. H, CEDAW čl. 23). Going below the
@@ -180,6 +181,10 @@ FBiH Zakon o lovstvu čl. 54 against a canton's list of prohibited weapons. Deci
 
 - **A body engaged 'za vršenje poslova' of a commission whose composition the law fixes** (FBiH veterans' law čl. 47 st. 1, 8; MH-3941, BIH-2701, proved twice): whether the composition binds it or it replaces the commission decides the
   result. Prove both; without words that decide, the finding stays a `candidate`.
+
+## Six months from a temporary seizure, six months from the final decision
+
+RS weapons law čl. 55 st. 4, 56 (MH-3549, BIH-4069, proved once): prove as controls the first period only until the decision, and as the special rule for legal persons. No words decide; the finding stays a `candidate`, also after a cross-check.
 
 ## Trainees and associates in a law on a profession
 

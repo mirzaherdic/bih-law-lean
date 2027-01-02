@@ -3,7 +3,7 @@
   "title": "Heir of a weapon in Republika Srpska: must within six months apply for a weapon licence, sell the weapon, turn it into a trophy and hand it over to the Republic (Zakon o oružju i municiji čl. 52 st. 1)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -60,5 +60,10 @@
     "duty_norm": 1,
     "situation": "An heir of a hunting rifle, in the six months after the inheritance decision became final.",
     "why_impossible": "Handing the weapon into the Republic's ownership (tač. 4) excludes selling it to a buyer (tač. 2) and keeping it on a licence (tač. 1) or as a trophy (tač. 3); the text joins the four with 'i'."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih4070",
+    "theorem": "BihLaw.Findings.Bih4070.not_impossible"
+  },
+  "rejected_reason": "The duty can be met, proved in Lean (MH-3549): BihLaw.Findings.Bih4070.not_impossible. The four acts of čl. 52 st. 1 are alternatives; the 'i' before the last point closes the list. The act writes its lists of alternatives so: čl. 54 st. 1 (grounds of seizure) and čl. 70 to 72 and 74 (misdemeanours) put 'i' before the last point although each point is enough alone. The four are ways to end the same state, a weapon held without a paper for it: keep it on a licence, sell it, keep it as a trophy, give it up. Each makes the others pointless, and tač. 1 asks for proof of conditions not every heir meets. Read so, every heir can comply, at least by handing the weapon over (tač. 4). This is an inference: no 'ili' is printed. Reading not taken: all four at once could be met by no heir (impossible_if_all_four)."
 }
