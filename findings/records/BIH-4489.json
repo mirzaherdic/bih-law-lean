@@ -1,0 +1,36 @@
+{
+  "id": "BIH-4489",
+  "status": "candidate",
+  "found_in": "MH-3404",
+  "found_at": "2027-01-02",
+  "scope": "intra_act",
+  "title": "Electroconvulsive treatment of a person placed involuntarily, given without consent: the written consent must always be entered in the medical file (Brčko Zakon o zaštiti lica s mentalnim poremećajima čl. 11 st. 3 with st. 2)",
+  "kind": "impossible_duty",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zaštiti lica s mentalnim poremećajima",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/06",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem/000%2012-06%20Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem.pdf",
+      "article": "čl. 11 st. 3",
+      "quote": "Primjena liječenja iz stavova 1 i 2 ovog člana mora se uvijek upisati u ljekarsku dokumentaciju zajedno s pismenim pristankom navedenih lica i mišljenjem drugog ljekara."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zaštiti lica s mentalnim poremećajima",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/06",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem/000%2012-06%20Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem.pdf",
+      "article": "čl. 11 st. 2",
+      "quote": "Prema licu s mentalnim poremećajima koje je prisilno zadržano ili prisilno smješteno u zdravstvenoj ustanovi može se primijeniti elektrokonvulzivno liječenje i bez pristanka tog lica ili lica navedenih u članu 6 stavovima 3 i 4 ovog zakona samo uz odobrenje komisije"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a person placed involuntarily gets electroconvulsive treatment under st. 2 with the commission's approval and with no consent of that person or of a representative",
+    "why_impossible": "st. 3 asks for the written consent of the named persons in the file also for treatment under st. 2, and in this case no such consent was given"
+  },
+  "explanation": "Čl. 11 st. 3 names both st. 1 and st. 2 and says 'uvijek'. Treatment under st. 2 needs the commission's approval in place of consent, so there is no written consent to enter, though the treatment itself is lawful. Doubt: st. 3 may be read as asking for the consent only where there is one; the text makes no such exception. The FBiH law has the same text in čl. 15 (a different legal order, its own finding)."
+}

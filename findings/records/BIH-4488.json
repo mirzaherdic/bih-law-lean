@@ -1,0 +1,36 @@
+{
+  "id": "BIH-4488",
+  "status": "candidate",
+  "found_in": "MH-3404",
+  "found_at": "2027-01-02",
+  "scope": "intra_act",
+  "title": "Electroconvulsive treatment of a person placed involuntarily, given without consent: the written consent must always be entered in the medical file (FBiH Zakon o zaštiti osoba sa duševnim smetnjama čl. 15 st. 3 with st. 2)",
+  "kind": "impossible_duty",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti osoba sa duševnim smetnjama",
+      "gazette": "Službene novine Federacije BiH 37/01, 40/02, 52/11, 14/13",
+      "url": "https://fmoh.gov.ba/uploads/files/Izmjene_zastita_osoba_sa_dusevnim_smetnjama_52_11.pdf",
+      "article": "čl. 15 st. 3",
+      "quote": "Primjena liječenja iz st. 1. i 2. ovog člana mora se uvijek upisati u liječničku dokumentaciju zajedno sa pismenim pristankom navedenih osoba i mišljenjem drugog liječnika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti osoba sa duševnim smetnjama",
+      "gazette": "Službene novine Federacije BiH 37/01, 40/02, 52/11, 14/13",
+      "url": "https://fmoh.gov.ba/uploads/files/Izmjene_zastita_osoba_sa_dusevnim_smetnjama_52_11.pdf",
+      "article": "čl. 15 st. 2",
+      "quote": "Prema osobi sa težim duševnim smetnjama koja je prisilno zadržana ili prisilno smještena u zdravstvenoj ustanovi može se primijeniti elektrostimulativno (EST) liječenje i bez pristanka te osobe ili osoba navedenih u članu 8. st. 4. i 5. ovog zakona samo uz odobrenje komisije"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a person with a severe mental disorder is placed involuntarily and gets electroconvulsive treatment under st. 2 with the commission's approval and with no consent of that person or of a representative",
+    "why_impossible": "st. 3 asks for the written consent of the named persons in the file also for treatment under st. 2, and in this case no such consent was given"
+  },
+  "explanation": "Čl. 15 st. 3 names both st. 1 and st. 2 and says 'uvijek'. Treatment under st. 2 needs the commission's approval in place of consent, so there is no written consent to enter, though the treatment itself is lawful. Doubt: st. 3 may be read as asking for the consent only where there is one; the text makes no such exception. The approval of the commission, which st. 2 does require, is not among what st. 3 has entered. The Brčko law has the same text in čl. 11 (a different legal order, its own finding)."
+}

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3404 · Searched the laws on persons with mental disorders of FBiH, RS and Brčko within themselves and against the criminal, non-contentious and misdemeanour laws: four candidates (BIH-4488 to BIH-4491), two consent schedules without a defect; Brčko's rule on insane offenders gives way to the later ZKP čl. 389.
 - 2027-01-02 · MH-3417 · Extract norms: eight FBiH Banking Agency decisions (documenting credit, credit framework, sale of placements, support measures, financial inclusion 91/26 and 85/23, insolvency, declaration of assets): 526 norms, every paragraph and item linked
 - 2027-01-02 · MH-3343 · Ingested six FBiH bylaws on transplantation (247 articles, 2 annexes): premises 21/14 with 22/16, brain death 59/13 (42/19 not found), tissue 69/12, supervision of tissue banks 90/12, exchange of organs 101/13, stem cells 69/12 with 37/18 (88/26 not found); no lint errors; norms MH-3806, search MH-3807
 - 2027-01-02 · MH-3369 · Extracted the norms of the RS law on infectious diseases, čl. 39 to 67 (213 norms; the law now has 598 and is complete, `norms_partial` removed). Provisions worded by the decree 42/20 are marked as not the Serbian text; three more references that miss their target are noted. Next: candidate search MH-3370.

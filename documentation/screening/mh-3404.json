@@ -1,0 +1,265 @@
+{
+ "issue": "MH-3404",
+ "kind": "sweep",
+ "title": "Laws on persons with mental disorders of FBiH, RS and Brčko: within themselves and against the criminal, non-contentious and misdemeanour laws of their order",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+   "fingerprint": "c9f953be0b60623cb4b49946e72ec964135559b5c128fa1bbc76f61f7b885635",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-zastiti-mentalnog-zdravlja",
+   "fingerprint": "092092409492426a1fc9922b792f7aacbd2ee72e21bf47404c0334d35c49d29b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima",
+   "fingerprint": "d30b5a41ecf01b7db381785cfb993f70fa967651641b39a2796bbf440ab83887",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZZO čl. 1–58 (all)",
+     "ZZMZ čl. 1–68 (all)",
+     "ZZL čl. 1–43 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3404-mental-disorders.md"
+    ],
+    "note": "ZZO = FBiH, ZZMZ = RS, ZZL = Brčko act. Every article read within its act and against the criminal procedure, execution of sanctions, non-contentious procedure and misdemeanour provisions named in the leads file, where the dropped pairs stand. Not compared: health care, patients' rights, family and data protection laws.",
+    "findings": [
+     "BIH-4490",
+     "BIH-4491"
+    ],
+    "related": [
+     "BIH-4079",
+     "BIH-4080",
+     "BIH-3825"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-2456"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZO čl. 8 st. 1, 4, 5, čl. 9 st. 1, 3",
+     "ZZL čl. 6 st. 1, 3, 4, čl. 7 st. 1, 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3404-mental-disorders.md",
+     "scripts/discovery/schedules/fbih-zzo-8.json",
+     "scripts/discovery/schedules/brcko-zzl-6.json"
+    ],
+    "note": "Whose consent a procedure needs, 32 cases in each act: no collision, no case without a rule.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zzo-8 brcko-zzl-6"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "replaces": [
+     "MH-2456"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZZMZ čl. 31, 32, 35, 40"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3404-mental-disorders.md"
+    ],
+    "note": "Consent in the RS act turns on an assessed ability to consent and a trusted person's advice, open terms; no schedule was written. Read by hand: one rule for each case.",
+    "acts": [
+     "rs/zakon-o-zastiti-mentalnog-zdravlja"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles of the three acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3404-mental-disorders.md"
+    ],
+    "note": "Procedures and rights with one outcome each; no list of cases with an outcome each.",
+    "replaces": [
+     "MH-2456"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZZO čl. 54",
+     "ZZMZ čl. 63, 64",
+     "ZZL čl. 41"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3404-mental-disorders.md"
+    ],
+    "note": "Ranges of fines against the limits of another act: the tool takes cases of one measure, not a range within a range. Compared by hand: all within the limits.",
+    "replaces": [
+     "MH-2456"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the time limits of the three acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3404-mental-disorders.md"
+    ],
+    "note": "Each belongs to its own step; none sorts cases by one measure.",
+    "replaces": [
+     "MH-2456"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZO čl. 1–58 (all)",
+     "ZZMZ čl. 1–68 (all)",
+     "ZZL čl. 1–43 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3404-mental-disorders.md"
+    ],
+    "note": "Every joined condition and reference read; each can hold. Wrong references are mechanical and noted.",
+    "whole_act": true,
+    "replaces": [
+     "MH-2456"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZZO čl. 1–58 (all)",
+     "ZZMZ čl. 1–68 (all)",
+     "ZZL čl. 1–43 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3404-mental-disorders.md"
+    ],
+    "note": "Every duty read with the rules it depends on: the written consent to be filed for treatment given without consent, in FBiH and Brčko.",
+    "findings": [
+     "BIH-4488",
+     "BIH-4489"
+    ],
+    "related": [
+     "BIH-3826",
+     "BIH-3827",
+     "BIH-3963"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-2456"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the definitions of the three acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3404-mental-disorders.md"
+    ],
+    "note": "53 definitions; two circles reported in the RS act, both from a mention of the term, harmless on reading; no term defined twice in one legal order.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama corpus/rs/zakon-o-zastiti-mentalnog-zdravlja corpus/brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-2456"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZO čl. 1–58 (all)",
+     "ZZMZ čl. 1–68 (all)",
+     "ZZL čl. 1–43 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3404-mental-disorders.md"
+    ],
+    "note": "The matters each act says it regulates read against its provisions and the laws it refers to. Early release of insane offenders (ZZO čl. 44 st. 3) and treatment beside a suspended sentence (Brčko) are filled by other laws.",
+    "whole_act": true,
+    "replaces": [
+     "MH-2456"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZO čl. 55–58, 52/11, 14/13",
+     "ZZMZ čl. 65–68",
+     "ZZL čl. 42, 43"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3404-mental-disorders.md"
+    ],
+    "note": "Every article read; only these have rules on time of application. The norms of each candidate stand in one act and govern together. The Brčko rule on insane offenders was dated: ZKP čl. 389 st. 3 is later than ZZL.",
+    "whole_act": true,
+    "replaces": [
+     "MH-2456"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZZO čl. 1–58 (all)",
+     "ZZMZ čl. 1–68 (all)",
+     "ZZL čl. 1–43 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3404-mental-disorders.md"
+    ],
+    "note": "No set of duties with shared quantities that could fail only together; the composition of the commissions is a single rule each.",
+    "replaces": [
+     "MH-2456"
+    ]
+   }
+  ]
+ }
+}

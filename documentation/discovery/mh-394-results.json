@@ -12194,6 +12194,707 @@
       "known": []
     },
     {
+      "id": "brcko-zzl-6",
+      "title": "Brčko Zakon o zaštiti lica s mentalnim poremećajima čl. 6, 7: whose consent a medical procedure needs",
+      "module": "BihLaw.Discovery.BrckoZzl6",
+      "rules": 6,
+      "features": [
+        {
+          "field": "able",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 6 st. 1"
+        },
+        {
+          "field": "minor",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 6 st. 3"
+        },
+        {
+          "field": "alone",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 6 st. 4"
+        },
+        {
+          "field": "danger",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 7 st. 1"
+        },
+        {
+          "field": "placed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 7 st. 3"
+        }
+      ],
+      "assignments": 32,
+      "exceptions": [
+        {
+          "rule": "čl. 6 st. 1",
+          "exception": "čl. 7 st. 1",
+          "when": {
+            "danger": true
+          },
+          "reading": "st. 1 names the paragraphs on consent and frees from them while the danger lasts"
+        },
+        {
+          "rule": "čl. 6 st. 1",
+          "exception": "čl. 7 st. 3",
+          "when": {
+            "placed": true
+          },
+          "reading": "'i bez … pristanka' makes this the special rule for the treatment of a person placed involuntarily"
+        },
+        {
+          "rule": "čl. 6 st. 3",
+          "exception": "čl. 7 st. 1",
+          "when": {
+            "danger": true
+          },
+          "reading": "st. 1 names the paragraphs on consent and frees from them while the danger lasts"
+        },
+        {
+          "rule": "čl. 6 st. 3",
+          "exception": "čl. 7 st. 3",
+          "when": {
+            "placed": true
+          },
+          "reading": "'i bez … pristanka' makes this the special rule for the treatment of a person placed involuntarily"
+        },
+        {
+          "rule": "čl. 6 st. 4 clause 1",
+          "exception": "čl. 7 st. 1",
+          "when": {
+            "danger": true
+          },
+          "reading": "st. 1 names the paragraphs on consent and frees from them while the danger lasts"
+        },
+        {
+          "rule": "čl. 6 st. 4 clause 1",
+          "exception": "čl. 7 st. 3",
+          "when": {
+            "placed": true
+          },
+          "reading": "'i bez … pristanka' makes this the special rule for the treatment of a person placed involuntarily"
+        },
+        {
+          "rule": "čl. 6 st. 4 clause 1",
+          "exception": "čl. 6 st. 4 clause 2",
+          "when": {
+            "alone": true
+          },
+          "reading": "the same sentence gives the commission's consent where there is no representative"
+        },
+        {
+          "rule": "čl. 6 st. 4",
+          "exception": "čl. 7 st. 1",
+          "when": {
+            "danger": true
+          },
+          "reading": "st. 1 names the paragraphs on consent and frees from them while the danger lasts"
+        },
+        {
+          "rule": "čl. 6 st. 4",
+          "exception": "čl. 7 st. 3",
+          "when": {
+            "placed": true
+          },
+          "reading": "'i bez … pristanka' makes this the special rule for the treatment of a person placed involuntarily"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 6 st. 4 clause 1",
+                "čl. 7 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 9,
+                "features": {
+                  "able": false,
+                  "minor": true,
+                  "alone": false,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 6 st. 4 clause 1",
+                "čl. 7 st. 1"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 10,
+                "features": {
+                  "able": false,
+                  "minor": true,
+                  "alone": false,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 6 st. 4 clause 1",
+                "čl. 6 st. 4"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": true,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 6 st. 4",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 6 st. 4",
+                "čl. 7 st. 3"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": true,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": true,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 6 st. 4",
+                "čl. 7 st. 1"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": true,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": true,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 6 st. 3",
+                "čl. 7 st. 3"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "able": false,
+                  "minor": true,
+                  "alone": false,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "able": false,
+                  "minor": true,
+                  "alone": false,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 6 st. 3",
+                "čl. 7 st. 1"
+              ],
+              "witness": {
+                "assignment": 10,
+                "features": {
+                  "able": false,
+                  "minor": true,
+                  "alone": false,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "able": false,
+                  "minor": true,
+                  "alone": false,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 6 st. 1",
+                "čl. 7 st. 3"
+              ],
+              "witness": {
+                "assignment": 17,
+                "features": {
+                  "able": true,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 16,
+                "features": {
+                  "able": true,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 6 st. 1",
+                "čl. 7 st. 1"
+              ],
+              "witness": {
+                "assignment": 18,
+                "features": {
+                  "able": true,
+                  "minor": false,
+                  "alone": false,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 16,
+                "features": {
+                  "able": true,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 6 st. 4 clause 1",
+            "čl. 7 st. 3"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "able": false,
+              "minor": false,
+              "alone": false,
+              "danger": false,
+              "placed": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 6 st. 4 clause 1",
+            "čl. 7 st. 1"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "able": false,
+              "minor": false,
+              "alone": false,
+              "danger": true,
+              "placed": false
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 6 st. 4 clause 1",
+            "čl. 6 st. 4"
+          ],
+          "witness": {
+            "assignment": 4,
+            "features": {
+              "able": false,
+              "minor": false,
+              "alone": true,
+              "danger": false,
+              "placed": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 6 st. 4",
+            "čl. 7 st. 3"
+          ],
+          "witness": {
+            "assignment": 5,
+            "features": {
+              "able": false,
+              "minor": false,
+              "alone": true,
+              "danger": false,
+              "placed": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 6 st. 4",
+            "čl. 7 st. 1"
+          ],
+          "witness": {
+            "assignment": 6,
+            "features": {
+              "able": false,
+              "minor": false,
+              "alone": true,
+              "danger": true,
+              "placed": false
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 6 st. 3",
+            "čl. 7 st. 3"
+          ],
+          "witness": {
+            "assignment": 9,
+            "features": {
+              "able": false,
+              "minor": true,
+              "alone": false,
+              "danger": false,
+              "placed": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 6 st. 3",
+            "čl. 7 st. 1"
+          ],
+          "witness": {
+            "assignment": 10,
+            "features": {
+              "able": false,
+              "minor": true,
+              "alone": false,
+              "danger": true,
+              "placed": false
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 6 st. 1",
+            "čl. 7 st. 3"
+          ],
+          "witness": {
+            "assignment": 17,
+            "features": {
+              "able": true,
+              "minor": false,
+              "alone": false,
+              "danger": false,
+              "placed": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 6 st. 1",
+            "čl. 7 st. 1"
+          ],
+          "witness": {
+            "assignment": 18,
+            "features": {
+              "able": true,
+              "minor": false,
+              "alone": false,
+              "danger": true,
+              "placed": false
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "brcko-zzo-33",
       "title": "Brčko Zakon o zdravstvenom osiguranju čl. 33 st. 1, 48 st. 1 and 49: who bears the salary compensation, by the part of the absence and its ground",
       "module": "BihLaw.Discovery.BrckoZzo33",
@@ -28810,6 +29511,707 @@
             "point": []
           },
           "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "fbih-zzo-8",
+      "title": "FBiH Zakon o zaštiti osoba sa duševnim smetnjama čl. 8, 9: whose consent a medical procedure needs",
+      "module": "BihLaw.Discovery.FbihZzo8",
+      "rules": 6,
+      "features": [
+        {
+          "field": "able",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 8 st. 1"
+        },
+        {
+          "field": "minor",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 8 st. 4"
+        },
+        {
+          "field": "alone",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 8 st. 5"
+        },
+        {
+          "field": "danger",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 9 st. 1"
+        },
+        {
+          "field": "placed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 9 st. 3"
+        }
+      ],
+      "assignments": 32,
+      "exceptions": [
+        {
+          "rule": "čl. 8 st. 1",
+          "exception": "čl. 9 st. 1",
+          "when": {
+            "danger": true
+          },
+          "reading": "st. 1 names the paragraphs on consent and frees from them while the danger lasts"
+        },
+        {
+          "rule": "čl. 8 st. 1",
+          "exception": "čl. 9 st. 3",
+          "when": {
+            "placed": true
+          },
+          "reading": "'i bez … pristanka' makes this the special rule for the treatment of a person placed involuntarily"
+        },
+        {
+          "rule": "čl. 8 st. 4",
+          "exception": "čl. 9 st. 1",
+          "when": {
+            "danger": true
+          },
+          "reading": "st. 1 names the paragraphs on consent and frees from them while the danger lasts"
+        },
+        {
+          "rule": "čl. 8 st. 4",
+          "exception": "čl. 9 st. 3",
+          "when": {
+            "placed": true
+          },
+          "reading": "'i bez … pristanka' makes this the special rule for the treatment of a person placed involuntarily"
+        },
+        {
+          "rule": "čl. 8 st. 5 clause 1",
+          "exception": "čl. 9 st. 1",
+          "when": {
+            "danger": true
+          },
+          "reading": "st. 1 names the paragraphs on consent and frees from them while the danger lasts"
+        },
+        {
+          "rule": "čl. 8 st. 5 clause 1",
+          "exception": "čl. 9 st. 3",
+          "when": {
+            "placed": true
+          },
+          "reading": "'i bez … pristanka' makes this the special rule for the treatment of a person placed involuntarily"
+        },
+        {
+          "rule": "čl. 8 st. 5 clause 1",
+          "exception": "čl. 8 st. 5 clause 2",
+          "when": {
+            "alone": true
+          },
+          "reading": "the same sentence gives the commission's consent where there is no representative"
+        },
+        {
+          "rule": "čl. 8 st. 5",
+          "exception": "čl. 9 st. 1",
+          "when": {
+            "danger": true
+          },
+          "reading": "st. 1 names the paragraphs on consent and frees from them while the danger lasts"
+        },
+        {
+          "rule": "čl. 8 st. 5",
+          "exception": "čl. 9 st. 3",
+          "when": {
+            "placed": true
+          },
+          "reading": "'i bez … pristanka' makes this the special rule for the treatment of a person placed involuntarily"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 8 st. 5 clause 1",
+                "čl. 9 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 9,
+                "features": {
+                  "able": false,
+                  "minor": true,
+                  "alone": false,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 8 st. 5 clause 1",
+                "čl. 9 st. 1"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 10,
+                "features": {
+                  "able": false,
+                  "minor": true,
+                  "alone": false,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 8 st. 5 clause 1",
+                "čl. 8 st. 5"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": true,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 8 st. 5",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 8 st. 5",
+                "čl. 9 st. 3"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": true,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": true,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 8 st. 5",
+                "čl. 9 st. 1"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": true,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": true,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 8 st. 4",
+                "čl. 9 st. 3"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "able": false,
+                  "minor": true,
+                  "alone": false,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "able": false,
+                  "minor": true,
+                  "alone": false,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 8 st. 4",
+                "čl. 9 st. 1"
+              ],
+              "witness": {
+                "assignment": 10,
+                "features": {
+                  "able": false,
+                  "minor": true,
+                  "alone": false,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "able": false,
+                  "minor": true,
+                  "alone": false,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 8 st. 1",
+                "čl. 9 st. 3"
+              ],
+              "witness": {
+                "assignment": 17,
+                "features": {
+                  "able": true,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 16,
+                "features": {
+                  "able": true,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 8 st. 1",
+                "čl. 9 st. 1"
+              ],
+              "witness": {
+                "assignment": 18,
+                "features": {
+                  "able": true,
+                  "minor": false,
+                  "alone": false,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 16,
+                "features": {
+                  "able": true,
+                  "minor": false,
+                  "alone": false,
+                  "danger": false,
+                  "placed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "able": false,
+                  "minor": false,
+                  "alone": false,
+                  "danger": true,
+                  "placed": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 8 st. 5 clause 1",
+            "čl. 9 st. 3"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "able": false,
+              "minor": false,
+              "alone": false,
+              "danger": false,
+              "placed": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 8 st. 5 clause 1",
+            "čl. 9 st. 1"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "able": false,
+              "minor": false,
+              "alone": false,
+              "danger": true,
+              "placed": false
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 8 st. 5 clause 1",
+            "čl. 8 st. 5"
+          ],
+          "witness": {
+            "assignment": 4,
+            "features": {
+              "able": false,
+              "minor": false,
+              "alone": true,
+              "danger": false,
+              "placed": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 8 st. 5",
+            "čl. 9 st. 3"
+          ],
+          "witness": {
+            "assignment": 5,
+            "features": {
+              "able": false,
+              "minor": false,
+              "alone": true,
+              "danger": false,
+              "placed": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 8 st. 5",
+            "čl. 9 st. 1"
+          ],
+          "witness": {
+            "assignment": 6,
+            "features": {
+              "able": false,
+              "minor": false,
+              "alone": true,
+              "danger": true,
+              "placed": false
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 8 st. 4",
+            "čl. 9 st. 3"
+          ],
+          "witness": {
+            "assignment": 9,
+            "features": {
+              "able": false,
+              "minor": true,
+              "alone": false,
+              "danger": false,
+              "placed": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 8 st. 4",
+            "čl. 9 st. 1"
+          ],
+          "witness": {
+            "assignment": 10,
+            "features": {
+              "able": false,
+              "minor": true,
+              "alone": false,
+              "danger": true,
+              "placed": false
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 8 st. 1",
+            "čl. 9 st. 3"
+          ],
+          "witness": {
+            "assignment": 17,
+            "features": {
+              "able": true,
+              "minor": false,
+              "alone": false,
+              "danger": false,
+              "placed": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 8 st. 1",
+            "čl. 9 st. 1"
+          ],
+          "witness": {
+            "assignment": 18,
+            "features": {
+              "able": true,
+              "minor": false,
+              "alone": false,
+              "danger": true,
+              "placed": false
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
         }
       ],
       "known": []

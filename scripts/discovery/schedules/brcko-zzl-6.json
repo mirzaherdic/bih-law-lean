@@ -1,0 +1,287 @@
+{
+ "act_dir": "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima",
+ "act": "Zakon o zaštiti lica s mentalnim poremećajima",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 12/06",
+ "version": "12/06 as published",
+ "id": "brcko-zzl-6",
+ "module": "BrckoZzl6",
+ "title": "Brčko Zakon o zaštiti lica s mentalnim poremećajima čl. 6, 7: whose consent a medical procedure needs",
+ "situation": {
+  "name": "Consent",
+  "doc": "A medical procedure on a person with mental disorders, by who can consent."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "able",
+   "kind": "bool",
+   "name": "the person can understand the procedure and decide",
+   "evidence": {
+    "article": "čl. 6 st. 1",
+    "quote": "koje može razumjeti prirodu, posljedice i opasnost predloženog ljekarskog postupka"
+   }
+  },
+  {
+   "field": "minor",
+   "kind": "bool",
+   "name": "a child or a minor",
+   "evidence": {
+    "article": "čl. 6 st. 3",
+    "quote": "Dijete ili maloljetno lice"
+   }
+  },
+  {
+   "field": "alone",
+   "kind": "bool",
+   "name": "an adult without a representative",
+   "evidence": {
+    "article": "čl. 6 st. 4",
+    "quote": "ako ga nema"
+   }
+  },
+  {
+   "field": "danger",
+   "kind": "bool",
+   "name": "obtaining consent would endanger life or health",
+   "evidence": {
+    "article": "čl. 7 st. 1",
+    "quote": "ako bi zbog njegovog pribavljanja bio neposredno ugrožen život"
+   }
+  },
+  {
+   "field": "placed",
+   "kind": "bool",
+   "name": "involuntarily placed, treated for the disorder, grave harm without the procedure",
+   "evidence": {
+    "article": "čl. 7 st. 3",
+    "quote": "koje je prisilno smješteno u zdravstvenu ustanovu"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Who",
+  "doc": "whose consent the procedure needs",
+  "values": [
+   {
+    "ctor": "own",
+    "label": "njegov pismeni pristanak"
+   },
+   {
+    "ctor": "rep",
+    "label": "pristanak njegovog zakonskog zastupnika",
+    "spellings": [
+     "pristanak njegovog zakonskog zastupnika",
+     "pristanak njegovog staraoca"
+    ]
+   },
+   {
+    "ctor": "com",
+    "label": "saglasnost komisije"
+   },
+   {
+    "ctor": "none",
+    "label": "nije obavezno",
+    "spellings": [
+     "nije obavezno",
+     "bez njegovog pristanka"
+    ]
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every medical procedure on a person with mental disorders",
+  "evidence": {
+   "article": "čl. 6 st. 1",
+   "quote": "Lice s mentalnim poremećajima"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 6 st. 1",
+   "norm": "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima#cl-6-1",
+   "given": [
+    [
+     "able",
+     true,
+     "koje može razumjeti prirodu, posljedice i opasnost predloženog ljekarskog postupka"
+    ]
+   ],
+   "when": [],
+   "out": "own",
+   "evidence": "Lice s mentalnim poremećajima koje može razumjeti prirodu, posljedice i opasnost predloženog ljekarskog postupka i koje na osnovu toga može donijeti odluku i izraziti svoju volju, može se pregledati ili podvrgnuti ljekarskom postupku samo uz njegov pismeni pristanak i potpisivanje ugovora o liječenju.",
+   "unless": [
+    {
+     "field": "danger",
+     "is": true,
+     "cite": "čl. 7 st. 1",
+     "words": "ako bi zbog njegovog pribavljanja bio neposredno ugrožen život",
+     "reading": "st. 1 names the paragraphs on consent and frees from them while the danger lasts"
+    },
+    {
+     "field": "placed",
+     "is": true,
+     "cite": "čl. 7 st. 3",
+     "words": "koje je prisilno smješteno u zdravstvenu ustanovu",
+     "reading": "'i bez … pristanka' makes this the special rule for the treatment of a person placed involuntarily"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 6 st. 3",
+   "norm": "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima#cl-6-3",
+   "given": [
+    [
+     "able",
+     false,
+     "koje nije sposobno dati pristanak"
+    ],
+    [
+     "minor",
+     true,
+     "Dijete ili maloljetno lice"
+    ]
+   ],
+   "when": [],
+   "out": "rep",
+   "evidence": "Dijete ili maloljetno lice s mentalnim poremećajima koje nije sposobno dati pristanak može se podvrgnuti pregledu ili drugom ljekarskom postupku samo uz pristanak njegovog zakonskog zastupnika.",
+   "unless": [
+    {
+     "field": "danger",
+     "is": true,
+     "cite": "čl. 7 st. 1",
+     "words": "ako bi zbog njegovog pribavljanja bio neposredno ugrožen život",
+     "reading": "st. 1 names the paragraphs on consent and frees from them while the danger lasts"
+    },
+    {
+     "field": "placed",
+     "is": true,
+     "cite": "čl. 7 st. 3",
+     "words": "koje je prisilno smješteno u zdravstvenu ustanovu",
+     "reading": "'i bez … pristanka' makes this the special rule for the treatment of a person placed involuntarily"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 6 st. 4 clause 1",
+   "norm": "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima#cl-6-4",
+   "given": [
+    [
+     "able",
+     false,
+     "koje nije sposobno dati pristanak"
+    ],
+    [
+     "minor",
+     false,
+     "Punoljetno lice"
+    ]
+   ],
+   "when": [],
+   "out": "rep",
+   "evidence": "Punoljetno lice s mentalnim poremećajima koje nije sposobno dati pristanak može se podvrgnuti pregledu ili drugom ljekarskom postupku samo uz pristanak njegovog staraoca",
+   "unless": [
+    {
+     "field": "danger",
+     "is": true,
+     "cite": "čl. 7 st. 1",
+     "words": "ako bi zbog njegovog pribavljanja bio neposredno ugrožen život",
+     "reading": "st. 1 names the paragraphs on consent and frees from them while the danger lasts"
+    },
+    {
+     "field": "placed",
+     "is": true,
+     "cite": "čl. 7 st. 3",
+     "words": "koje je prisilno smješteno u zdravstvenu ustanovu",
+     "reading": "'i bez … pristanka' makes this the special rule for the treatment of a person placed involuntarily"
+    },
+    {
+     "field": "alone",
+     "is": true,
+     "cite": "čl. 6 st. 4 clause 2",
+     "words": "ako ga nema onda uz saglasnost komisije",
+     "reading": "the same sentence gives the commission's consent where there is no representative"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 6 st. 4",
+   "norm": "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima#cl-6-4",
+   "given": [
+    [
+     "alone",
+     true,
+     "ako ga nema"
+    ],
+    [
+     "minor",
+     false,
+     "Punoljetno lice"
+    ],
+    [
+     "able",
+     false,
+     "koje nije sposobno dati pristanak"
+    ]
+   ],
+   "when": [],
+   "out": "com",
+   "evidence": "Punoljetno lice s mentalnim poremećajima koje nije sposobno dati pristanak može se podvrgnuti pregledu ili drugom ljekarskom postupku samo uz pristanak njegovog staraoca, a ako ga nema onda uz saglasnost komisije za zaštitu lica s mentalnim poremećajima, ukoliko se ne radi o hitnom slučaju.",
+   "unless": [
+    {
+     "field": "danger",
+     "is": true,
+     "cite": "čl. 7 st. 1",
+     "words": "ako bi zbog njegovog pribavljanja bio neposredno ugrožen život",
+     "reading": "st. 1 names the paragraphs on consent and frees from them while the danger lasts"
+    },
+    {
+     "field": "placed",
+     "is": true,
+     "cite": "čl. 7 st. 3",
+     "words": "koje je prisilno smješteno u zdravstvenu ustanovu",
+     "reading": "'i bez … pristanka' makes this the special rule for the treatment of a person placed involuntarily"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 7 st. 1",
+   "norm": "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima#cl-7-1",
+   "given": [
+    [
+     "danger",
+     true,
+     "ako bi zbog njegovog pribavljanja bio neposredno ugrožen život"
+    ]
+   ],
+   "when": [],
+   "out": "none",
+   "evidence": "Traženje pristanka iz člana 6 stavova 1, 3 i 4 nije obavezno ako bi zbog njegovog pribavljanja bio neposredno ugrožen život lica s mentalnim poremećajima ili bi prijetila ozbiljna i neposredna opasnost od težeg narušavanja njegovog zdravlja."
+  },
+  {
+   "cite": "čl. 7 st. 3",
+   "norm": "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima#cl-7-3",
+   "given": [
+    [
+     "placed",
+     true,
+     "koje je prisilno smješteno u zdravstvenu ustanovu"
+    ]
+   ],
+   "when": [],
+   "out": "none",
+   "evidence": "Lice s mentalnim poremećajima koje je prisilno smješteno u zdravstvenu ustanovu može se i bez njegovog pristanka podvrgnuti pregledu ili drugom ljekarskom postupku koji služi liječenju mentalnih poremećaja zbog kojih je prisilno smješteno u zdravstvenu ustanovu samo ako bi bez provođenja tog postupka nastupilo teško oštećenje zdravlja tog lica."
+  }
+ ],
+ "readings": [
+  "Consent is needed from the person who can give it; the age does not matter for st. 1, whose words cover every person who can decide.",
+  "'I bez pristanka' of the person placed involuntarily is read as freeing the procedure from consent altogether. Whether a representative's consent is still needed for a person who cannot consent is not written; the exception is therefore a reading.",
+  "'Ukoliko se ne radi o hitnom slučaju' (čl. 6 st. 4) is read as the urgent case of čl. 7 st. 1."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

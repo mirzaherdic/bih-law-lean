@@ -17,7 +17,7 @@ Act: `rs/zakon-o-zastiti-mentalnog-zdravlja` (67/20, no amendment); all 68 artic
   - Čl. 63 st. 1 item 11 fines a legal person that 'prohibits' unlawful acts, the words of the inspector's power in čl. 57 st. 1 item 7.
   - No fine for a breach of čl. 36 (when restraint is allowed), 40 (electroconvulsive treatment) or 51 to 54 (prohibitions); čl. 57 st. 2 has the inspector file a criminal report for the latter.
   - Compare the fines of čl. 63 and 64 with the limits of the RS misdemeanour law, and čl. 16 st. 1 item 14 with the abortion law 34/08.
-- **Used for** BIH-3963. **Not searched** for candidates: neither within itself nor against čl. 44 to 59, the health care law or the criminal laws.
+- **Used for** BIH-3963. **Searched in MH-3404** (`documentation/leads/mh-3404-mental-disorders.md`) within itself, against čl. 44 to 59, criminal procedure, execution of sanctions and the limits of fines: BIH-4490 (čl. 16 st. 5 vs 17 st. 1), BIH-4491 (čl. 61 vs 63 st. 1 item 11). Not compared: the health care law, family law.
 - **Wrong references as printed** are in `meta.json`.
 
 ## Pharmacy, health documentation and health chambers (MH-3097)

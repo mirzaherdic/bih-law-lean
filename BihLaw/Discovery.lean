@@ -89,6 +89,7 @@ import BihLaw.Discovery.BrckoZpp422
 import BihLaw.Discovery.BrckoZus17
 import BihLaw.Discovery.BrckoZvo82
 import BihLaw.Discovery.BrckoZvp16
+import BihLaw.Discovery.BrckoZzl6
 import BihLaw.Discovery.BrckoZzo33
 import BihLaw.Discovery.BrckoZzz153
 import BihLaw.Discovery.FbihIgreOdobrenje
@@ -215,6 +216,7 @@ import BihLaw.Discovery.FbihZrsup20
 import BihLaw.Discovery.FbihZuf26
 import BihLaw.Discovery.FbihZus18
 import BihLaw.Discovery.FbihZvp18
+import BihLaw.Discovery.FbihZzo8
 import BihLaw.Discovery.FbihZzpv151
 import BihLaw.Discovery.Fpio140
 import BihLaw.Discovery.Fpio81

@@ -222,7 +222,7 @@ Acts: `fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama` (37/01, 40/02, 52/11, 1
   What it leaves open, the ZVP fills (seven days for the whole procedure, consent before witnesses).
 - **Paragraphs carry no numbers** and are cited by position; items are '1.', '2.', so their norms stay on the paragraph.
 - **Searched in MH-2456** (`documentation/leads/mh-2456-mental-disorders.md`): BIH-3825 (čl. 34 vs the fine of čl. 54 st. 1 tač. 9, which 52/11 left at 30 days; rejected in MH-3123: the fine only sanctions čl. 34), BIH-3826 (proved once in MH-3123).
-- **Not searched:** čl. 43a and 44 (insane offenders) against the criminal laws; the articles outside placement.
+- **Searched in MH-3404** (`documentation/leads/mh-3404-mental-disorders.md`): the rest of the act, also against criminal procedure, execution of sanctions and the limits of fines. BIH-4488 (čl. 15 st. 3 with st. 2). Not compared: the health care and patients' rights laws, family law.
 - **Conditions in lists** (čl. 15 st. 1, 16 st. 1) are one norm whose conditions hold all items. The fines of čl. 54 are prohibitions, one per item.
 - **Leads seen while reading in MH-3107, not findings.**
   - Čl. 8 st. 3 lets a person unable to consent have the procedure in his or her best interest; st. 4 and 5 ask for the representative's or the commission's consent.

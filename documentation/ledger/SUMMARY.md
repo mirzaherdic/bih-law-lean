@@ -12,15 +12,15 @@ Acts: 2111 (1307 with extracted norms). Techniques: 10. Pairs: 21110.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 23 | 804 | 405 | 313 | 4 | 0 | 2 | 560 | 1545 |
-| finite_case | 16 | 804 | 467 | 241 | 46 | 149 | 346 | 42 | 1528 |
-| threshold_grid | 29 | 804 | 477 | 250 | 64 | 223 | 241 | 23 | 1560 |
-| dead_rule | 21 | 804 | 366 | 290 | 0 | 0 | 10 | 620 | 1481 |
-| impossible_duty | 22 | 804 | 360 | 307 | 0 | 0 | 11 | 607 | 1493 |
-| definition_defect | 19 | 0 | 1172 | 117 | 0 | 0 | 120 | 683 | 1308 |
-| gap | 22 | 804 | 369 | 389 | 0 | 0 | 19 | 508 | 1584 |
-| temporal_scope | 23 | 804 | 362 | 458 | 3 | 0 | 52 | 409 | 1647 |
-| joint_compliance | 14 | 804 | 472 | 84 | 24 | 51 | 653 | 9 | 1374 |
+| semantic | 21 | 804 | 404 | 313 | 4 | 0 | 2 | 563 | 1542 |
+| finite_case | 14 | 804 | 466 | 241 | 46 | 150 | 346 | 44 | 1525 |
+| threshold_grid | 27 | 804 | 476 | 250 | 64 | 226 | 241 | 23 | 1557 |
+| dead_rule | 19 | 804 | 365 | 290 | 0 | 0 | 10 | 623 | 1478 |
+| impossible_duty | 20 | 804 | 359 | 307 | 0 | 0 | 11 | 610 | 1490 |
+| definition_defect | 17 | 0 | 1171 | 117 | 0 | 0 | 120 | 686 | 1305 |
+| gap | 20 | 804 | 368 | 389 | 0 | 0 | 19 | 511 | 1581 |
+| temporal_scope | 21 | 804 | 361 | 458 | 3 | 0 | 52 | 412 | 1644 |
+| joint_compliance | 12 | 804 | 471 | 84 | 24 | 51 | 656 | 9 | 1371 |
 | amendment_regression | 3 | 0 | 589 | 2 | 0 | 174 | 1238 | 105 | 594 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 2111 (1307 with extracted norms). Techniques: 10. Pairs: 21110.
 | health | 17 | 888 | 400 | 126 | 7 | 36 | 187 | 219 | 1431 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 40 | 108 | 74 | 0 | 8 | 40 | 52 | 230 |
-| other | 111 | 2920 | 2761 | 1097 | 72 | 294 | 1518 | 2167 | 6889 |
+| other | 93 | 2920 | 2752 | 1097 | 72 | 298 | 1521 | 2187 | 6862 |
 | pensions | 0 | 232 | 148 | 41 | 0 | 20 | 34 | 15 | 421 |
 | procurement | 0 | 24 | 73 | 140 | 0 | 15 | 37 | 71 | 237 |
 | property | 15 | 8 | 77 | 119 | 4 | 23 | 61 | 93 | 219 |
@@ -47,7 +47,7 @@ Acts: 2111 (1307 with extracted norms). Techniques: 10. Pairs: 21110.
 
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| brcko | 12 | 64 | 302 | 82 | 12 | 35 | 91 | 212 | 460 |
+| brcko | 3 | 64 | 302 | 82 | 12 | 36 | 92 | 219 | 451 |
 | canton-10 | 7 | 296 | 235 | 87 | 11 | 19 | 109 | 116 | 625 |
 | canton-bosansko-podrinjski | 3 | 376 | 141 | 51 | 11 | 12 | 87 | 89 | 571 |
 | canton-hercegovacko-neretvanski | 9 | 104 | 118 | 42 | 6 | 19 | 64 | 78 | 273 |
@@ -58,8 +58,8 @@ Acts: 2111 (1307 with extracted norms). Techniques: 10. Pairs: 21110.
 | canton-unsko-sanski | 0 | 384 | 93 | 92 | 7 | 21 | 123 | 150 | 569 |
 | canton-zapadnohercegovacki | 19 | 552 | 131 | 112 | 7 | 39 | 183 | 197 | 814 |
 | canton-zenicko-dobojski | 3 | 616 | 100 | 50 | 10 | 21 | 130 | 160 | 769 |
-| fbih | 69 | 1040 | 919 | 573 | 19 | 131 | 554 | 785 | 2601 |
-| rs | 14 | 864 | 1064 | 536 | 11 | 75 | 307 | 369 | 2478 |
+| fbih | 60 | 1040 | 919 | 573 | 19 | 132 | 555 | 792 | 2592 |
+| rs | 14 | 864 | 1055 | 536 | 11 | 77 | 308 | 375 | 2469 |
 | state | 53 | 440 | 1363 | 509 | 8 | 132 | 583 | 772 | 2365 |
 
 ## Acts with recorded analysis
@@ -107,7 +107,7 @@ Acts: 2111 (1307 with extracted norms). Techniques: 10. Pairs: 21110.
 | `brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine` | searched | not_applicable | limited | searched | searched | searched | searched | searched | unsupported | searched |
 | `brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima` | limited | pending | pending | searched | searched | searched | searched | partial | not_applicable | unsupported |
 | `brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine` | searched | limited | limited | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
+| `brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima` | searched | searched | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `brcko/zakon-o-zastiti-od-klevete-brcko-distrikta-bosne-i-hercegovine` | searched | unsupported | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine` | searched | limited | unsupported | searched | searched | searched | searched | searched | unsupported | unsupported |
 | `brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine` | searched | limited | unsupported | searched | searched | searched | searched | searched | not_applicable | searched |
@@ -666,7 +666,7 @@ Acts: 2111 (1307 with extracted norms). Techniques: 10. Pairs: 21110.
 | `fbih/zakon-o-zastiti-od-klevete-federacije-bosne-i-hercegovine` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-zastiti-od-pozara-i-vatrogastvu` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-zastiti-okolisa` | searched | partial | partial | searched | searched | searched | searched | searched | partial | not_applicable |
-| `fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
+| `fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama` | searched | searched | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-zastiti-prirode` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-zastiti-zraka` | searched | partial | partial | searched | searched | searched | searched | searched | partial | not_applicable |
 | `fbih/zakon-o-zdravstvenoj-zastiti` | partial | partial | pending | partial | partial | searched | partial | partial | partial | searched |
@@ -809,6 +809,7 @@ Acts: 2111 (1307 with extracted norms). Techniques: 10. Pairs: 21110.
 | `rs/zakon-o-vanparnicnom-postupku` | limited | partial | pending | searched | searched | searched | searched | partial | not_applicable | unsupported |
 | `rs/zakon-o-visokom-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku` | searched | limited | limited | searched | searched | searched | searched | searched | not_applicable | searched |
+| `rs/zakon-o-zastiti-mentalnog-zdravlja` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `rs/zakon-o-zastiti-na-radu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `rs/zakon-o-zastiti-od-klevete` | searched | unsupported | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `rs/zakon-o-zastiti-od-nasilja-u-porodici` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -1364,6 +1365,7 @@ Acts: 2111 (1307 with extracted norms). Techniques: 10. Pairs: 21110.
 - `documentation/screening/mh-3300.json (MH-3300)`
 - `documentation/screening/mh-3310.json (MH-3310)`
 - `documentation/screening/mh-3311.json (MH-3311)`
+- `documentation/screening/mh-3404.json (MH-3404)`
 - `documentation/screening/mh-3480.json (MH-3480)`
 - `documentation/screening/mh-3481.json (MH-3481)`
 - `documentation/screening/mh-3509.json (MH-3509)`
@@ -1476,4 +1478,4 @@ Acts: 2111 (1307 with extracted norms). Techniques: 10. Pairs: 21110.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3822.
+Findings named by `searched` entries (new or related): 3826.

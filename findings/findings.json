@@ -239511,5 +239511,166 @@
     "explanation": "Čl. 53 fines the legal person that does not secure the rights of the law, among them the other rights of čl. 30 with priority in employment (item e). Witness: a municipality culpably hires without the priority that čl. 32 st. 2 orders it to secure. A municipality is a legal person (Zakon o principima lokalne samouprave čl. 6): the cantonal law says it shall be fined, the federal law that it cannot be liable. The counterpart of BIH-4343; shape of BIH-2823. Priority: two legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Main doubt, as in BIH-2823: 'pravna osoba' is a general word and may leave out those who cannot be liable, as the law has other addressees. For the conflict: čl. 32 st. 5 calls all those listed in st. 2, the municipalities among them, 'pravne osobe'. The amounts of čl. 53 and 54 lie within čl. 22 st. 4 and 5 of the federal law; the fine of the responsible person is not affected. Text: the cantonal law of 3/20 with 17/20, 9/22 and 22/22 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md).",
     "found_in": "MH-3311",
     "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4488",
+    "status": "candidate",
+    "found_in": "MH-3404",
+    "found_at": "2027-01-02",
+    "scope": "intra_act",
+    "title": "Electroconvulsive treatment of a person placed involuntarily, given without consent: the written consent must always be entered in the medical file (FBiH Zakon o zaštiti osoba sa duševnim smetnjama čl. 15 st. 3 with st. 2)",
+    "kind": "impossible_duty",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti osoba sa duševnim smetnjama",
+        "gazette": "Službene novine Federacije BiH 37/01, 40/02, 52/11, 14/13",
+        "url": "https://fmoh.gov.ba/uploads/files/Izmjene_zastita_osoba_sa_dusevnim_smetnjama_52_11.pdf",
+        "article": "čl. 15 st. 3",
+        "quote": "Primjena liječenja iz st. 1. i 2. ovog člana mora se uvijek upisati u liječničku dokumentaciju zajedno sa pismenim pristankom navedenih osoba i mišljenjem drugog liječnika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti osoba sa duševnim smetnjama",
+        "gazette": "Službene novine Federacije BiH 37/01, 40/02, 52/11, 14/13",
+        "url": "https://fmoh.gov.ba/uploads/files/Izmjene_zastita_osoba_sa_dusevnim_smetnjama_52_11.pdf",
+        "article": "čl. 15 st. 2",
+        "quote": "Prema osobi sa težim duševnim smetnjama koja je prisilno zadržana ili prisilno smještena u zdravstvenoj ustanovi može se primijeniti elektrostimulativno (EST) liječenje i bez pristanka te osobe ili osoba navedenih u članu 8. st. 4. i 5. ovog zakona samo uz odobrenje komisije"
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a person with a severe mental disorder is placed involuntarily and gets electroconvulsive treatment under st. 2 with the commission's approval and with no consent of that person or of a representative",
+      "why_impossible": "st. 3 asks for the written consent of the named persons in the file also for treatment under st. 2, and in this case no such consent was given"
+    },
+    "explanation": "Čl. 15 st. 3 names both st. 1 and st. 2 and says 'uvijek'. Treatment under st. 2 needs the commission's approval in place of consent, so there is no written consent to enter, though the treatment itself is lawful. Doubt: st. 3 may be read as asking for the consent only where there is one; the text makes no such exception. The approval of the commission, which st. 2 does require, is not among what st. 3 has entered. The Brčko law has the same text in čl. 11 (a different legal order, its own finding)."
+  },
+  {
+    "id": "BIH-4489",
+    "status": "candidate",
+    "found_in": "MH-3404",
+    "found_at": "2027-01-02",
+    "scope": "intra_act",
+    "title": "Electroconvulsive treatment of a person placed involuntarily, given without consent: the written consent must always be entered in the medical file (Brčko Zakon o zaštiti lica s mentalnim poremećajima čl. 11 st. 3 with st. 2)",
+    "kind": "impossible_duty",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o zaštiti lica s mentalnim poremećajima",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 12/06",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem/000%2012-06%20Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem.pdf",
+        "article": "čl. 11 st. 3",
+        "quote": "Primjena liječenja iz stavova 1 i 2 ovog člana mora se uvijek upisati u ljekarsku dokumentaciju zajedno s pismenim pristankom navedenih lica i mišljenjem drugog ljekara."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o zaštiti lica s mentalnim poremećajima",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 12/06",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem/000%2012-06%20Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem.pdf",
+        "article": "čl. 11 st. 2",
+        "quote": "Prema licu s mentalnim poremećajima koje je prisilno zadržano ili prisilno smješteno u zdravstvenoj ustanovi može se primijeniti elektrokonvulzivno liječenje i bez pristanka tog lica ili lica navedenih u članu 6 stavovima 3 i 4 ovog zakona samo uz odobrenje komisije"
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a person placed involuntarily gets electroconvulsive treatment under st. 2 with the commission's approval and with no consent of that person or of a representative",
+      "why_impossible": "st. 3 asks for the written consent of the named persons in the file also for treatment under st. 2, and in this case no such consent was given"
+    },
+    "explanation": "Čl. 11 st. 3 names both st. 1 and st. 2 and says 'uvijek'. Treatment under st. 2 needs the commission's approval in place of consent, so there is no written consent to enter, though the treatment itself is lawful. Doubt: st. 3 may be read as asking for the consent only where there is one; the text makes no such exception. The FBiH law has the same text in čl. 15 (a different legal order, its own finding)."
+  },
+  {
+    "id": "BIH-4490",
+    "status": "candidate",
+    "found_in": "MH-3404",
+    "found_at": "2027-01-02",
+    "scope": "intra_act",
+    "title": "Diagnosis of a child with a mental health disorder: the parent's right to be told (RS Zakon o zaštiti mentalnog zdravlja čl. 16 st. 5) vs the child's right to decide with whom information on their mental health is shared (čl. 17 st. 1)",
+    "kind": "permission_conflict",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o zaštiti mentalnog zdravlja",
+        "gazette": "Službeni glasnik Republike Srpske 67/20",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20zastiti%20mentalnog%20zdravlja...lat__la.zip",
+        "article": "čl. 16 st. 5",
+        "quote": "Pravo na informacije iz st. 1. i 2. ovog člana ima roditelj, odnosno staratelj za dijete sa smetnjama u mentalnom zdravlju."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o zaštiti mentalnog zdravlja",
+        "gazette": "Službeni glasnik Republike Srpske 67/20",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20zastiti%20mentalnog%20zdravlja...lat__la.zip",
+        "article": "čl. 17 st. 1",
+        "quote": "Dijete sa smetnjama u mentalnom zdravlju ima pravo da dā informaciju o svom mentalnom zdravlju i faktorima rizika koji mogu narušiti mentalno zdravlje, te da odluči s kim će tu informaciju podijeliti."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o zaštiti mentalnog zdravlja",
+        "gazette": "Službeni glasnik Republike Srpske 67/20",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20zastiti%20mentalnog%20zdravlja...lat__la.zip",
+        "article": "čl. 16 st. 1",
+        "quote": "Lice sa smetnjama u mentalnom zdravlju ima pravo na informaciju o:\n1) stanju svog zdravlja,\n2) dijagnozi,"
+      }
+    ],
+    "explanation": "Situation: a child of 16 treated for a mental health disorder decides that a parent is not to learn of it; the parent asks the doctor for the diagnosis; there is no suspicion of violence or danger (the exceptions of čl. 17 st. 2). Čl. 16 st. 5 gives the parent the information of st. 1, which includes the state of health and the diagnosis, and čl. 63 st. 1 tač. 1 fines the institution that denies the rights of čl. 16. Čl. 17 st. 1 lets the child decide with whom information on their mental health is shared; a child is anyone under 18 (st. 3), with no age or maturity limit. Both stand in one act of one date. Doubts: (1) 'tu informaciju' may mean only what the child told, not the doctor's diagnosis; then both can be kept. (2) Čl. 16 st. 5 may be the special rule for what the institution tells the parent, or čl. 17 the special rule for children; the act does not say. Family law and the health care law were not compared."
+  },
+  {
+    "id": "BIH-4491",
+    "status": "candidate",
+    "found_in": "MH-3404",
+    "found_at": "2027-01-02",
+    "scope": "intra_act",
+    "title": "Health institution ordered to stop an act contrary to the law: must carry out the minister's measures (RS Zakon o zaštiti mentalnog zdravlja čl. 61 st. 5, 6) vs a fine for an institution that 'prohibits' acts contrary to the law (čl. 63 st. 1 tač. 11)",
+    "kind": "duty_conflict",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o zaštiti mentalnog zdravlja",
+        "gazette": "Službeni glasnik Republike Srpske 67/20",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20zastiti%20mentalnog%20zdravlja...lat__la.zip",
+        "article": "čl. 61 st. 5",
+        "quote": "Ministar donosi rješenje sa rokom za sprovođenje mjera iz stava 4. ovog člana."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o zaštiti mentalnog zdravlja",
+        "gazette": "Službeni glasnik Republike Srpske 67/20",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20zastiti%20mentalnog%20zdravlja...lat__la.zip",
+        "article": "čl. 63 st. 1 tač. 11",
+        "quote": "zabrani druge radnje koje su suprotne ovom zakonu i propisima donesenim na osnovu ovog zakona"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o zaštiti mentalnog zdravlja",
+        "gazette": "Službeni glasnik Republike Srpske 67/20",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20zastiti%20mentalnog%20zdravlja...lat__la.zip",
+        "article": "čl. 61 st. 6",
+        "quote": "Ministar može privremeno zabraniti obavljanje djelatnosti psihijatrije u zdravstvenoj ustanovi, ukoliko u predviđenom roku ne sprovede naložene mjere."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o zaštiti mentalnog zdravlja",
+        "gazette": "Službeni glasnik Republike Srpske 67/20",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20zastiti%20mentalnog%20zdravlja...lat__la.zip",
+        "article": "čl. 57 st. 1 tač. 7",
+        "quote": "zabrani druge radnje koje su suprotne ovom zakonu i propisima donesenim na osnovu ovog zakona"
+      }
+    ],
+    "explanation": "Situation: after professional supervision the minister orders a hospital to forbid on its wards a practice contrary to the act. The hospital must do so in the time set or may have its psychiatric work suspended; by the words of čl. 63 st. 1 tač. 11 a legal person that 'zabrani' acts contrary to the act is fined 10,000 to 100,000 KM. The words are those of the inspector's power in čl. 57 st. 1 tač. 7, so this is almost surely a drafting slip for 'preduzima' (undertakes). Doubt: a court would likely read the item that way or not apply it; but a fine cannot be widened by analogy, so as written the item fines the lawful act and leaves the unlawful one without a fine. That the measure ordered is a ban is an assumed case: čl. 61 st. 4 leaves the measures open."
   }
 ]
