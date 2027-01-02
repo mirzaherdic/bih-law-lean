@@ -138,6 +138,10 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A cantonal decree that leaves one of two ways a federal law gives every legal person** (own guards or an agency, FBiH 78/08 čl. 37 st. 1; MH-3543, BIH-4044, proved once): take a school whose founder is not the canton, so that the founder's direction
   decides nothing. Prove as a control that nothing collides if the decree regulates only whoever chose that way.
 
+- **Older standards that a new cantonal law keeps in application 'do donošenja' of new ones** (Unsko-sanski kanton preschool law čl. 96 st. 2; MH-3716, as BIH-0286): the clause keeps both norms in force and gives the standards no priority; prove the law stepping back
+  behind them as a control. Where the law's own words shut the difference out ('isključivo'), or both fix who pays, the pair is certified (BIH-3972, 3973). Where the law names a range ('od jedan do četiri sata') or a qualification that the standards narrow, it
+  may give the whole of it or only a frame (BIH-3974, 3975, proved twice): prove both; without words that decide, the finding stays a `candidate`.
+
 ### Norms for higher education in Kanton Sarajevo
 
 41/26, decided in MH-3643. No words decide either pair: prove the readings; without words that decide, the finding stays a `candidate`.

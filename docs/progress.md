@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3716 · Cross-check certifies BIH-3972 (pay in extended stay) and BIH-3973 (cleaners of private institutions), Unsko-sanski kanton preschool law against the older standards; BIH-3974 and BIH-3975 proved twice, stay candidates
 - 2027-01-02 · MH-3701 · Cross-check: BIH-0798, 0799, 0801 and 0802 certified (health care law of West Herzegovina Canton against the federal one); BIH-0165 proved twice, stays a candidate (who 'lice' is in čl. 90 of the Brčko health insurance law).
 - 2027-01-02 · MH-3698 · Cross-check: BIH-3098, 3099, 3100 and 3107 (pupil assessment in Srednjobosanski kanton) proved a second time, blind; all four stay candidates, each on a reading the words leave open and both modules prove
 - 2027-01-02 · MH-3703 · BIH-4279, BIH-4280 (school boards in Kanton 10) and BIH-4281 (certificate of a pupil who moves) rejected with Lean proofs; BIH-4282 (general success of a first-grade pupil) proved once, stays a candidate for its cross-check
