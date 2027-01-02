@@ -1,0 +1,395 @@
+# Norms of three Unsko-sanski kanton rulebooks on surplus staff and hiring in schools, by hand after reading each article (MH-3564).
+# Format and codes: usk_school_staff_norms.py.
+@ canton-unsko-sanski/pravilnik-o-kriterijima-za-prestanak-potrebe-za-radom-uposlenika | adopted under the secondary education law 17/12, repealed from 1. 1. 2026 (29/25 čl. 197 st. 1): whether it applies until the new rulebook of 29/25 čl. 194 st. 1 ii) is open
+1.1 | d | RB | sets the procedures and conditions for showing that the need for employees has ceased in preschool institutions, primary and secondary schools as public institutions in Unsko-sanski kanton (together 'škola'), for employees with an employment contract for an indefinite term (full or part time) who have passed the professional examination | r: ZOR; Zakon o predškolstvu (USK 3/97, 6/05, 23/11); Zakon o osnovnom i općem srednjem odgoju i obrazovanju (USK 5/04, 7/10, 11/15); Zakon o srednjem obrazovanju (USK 17/12)
+1.2 | d | RB | provides for persons whose engagement is no longer needed, that is employees whose work is partly or wholly no longer needed compared with the contract they concluded with the employer on the basis of a public competition
+2..a | d | RB | regulates how surplus staff (tehnološki višak) arises and how it is resolved
+2..b | d | RB | regulates the criteria and procedure for establishing surplus staff
+2..c | d | RB | regulates the rights and duties of employees whose engagement is no longer needed
+2..d | d | RB | regulates the length of the notice period (otkazni rok) | c: no article of the rulebook states a length
+3 | d | gendered words in the Rulebook | include both genders
+4..a | d | surplus of staff in a school (tehnološki višak) | arises from a fall in the number of pupils
+4..b | d | surplus of staff in a school (tehnološki višak) | arises from a fall in the number of classes
+4..c | d | surplus of staff in a school (tehnološki višak) | arises from the introduction of a new curriculum
+4..d | d | surplus of staff in a school (tehnološki višak) | arises from a cut in the number of teaching lessons
+4..e | d | surplus of staff in a school (tehnološki višak) | arises from the application of new pedagogical standards and norms
+4..f | d | surplus of staff in a school (tehnološki višak) | arises from organisational changes caused by the education reform
+4..g | d | surplus of staff in a school (tehnološki višak) | arises from the creation of a new network of schools
+4..h | d | surplus of staff in a school (tehnološki višak) | arises from a new way of doing administrative and financial work and the like (i sl.)
+5.1 | o | E | files a request for takeover by agreement with the director of the school the employee leaves and with the director of the school the takeover is asked of | c: the employee seeks a takeover by agreement
+5.2 | p | S | takes over an employee from another school | c: a written agreement with the other school; the employee is needed; with the consent or on the written request of the employee; the employee meets the conditions of the vacant post in profile and qualification, in line with the law, the curriculum, the pedagogical standards and the rulebook on internal organisation; A20 | r: čl. 5 st. 4
+5.3 | o | HEAD | takes account of staffing needs, that is of whether the takeover is justified | c: I20
+5.4 | o | S | makes the takeover of st. 2 by a written agreement between the schools with the consent of the Ministry | c: a takeover under st. 2 | r: čl. 5 st. 2
+6..a | o | S | resolves surplus staff by transfer to other work in the school in line with the qualification
+6..b | o | S | resolves surplus staff by retraining or further qualification for other work | c: the prior consent of the employee
+6..c | o | S | resolves surplus staff by early retirement | c: in line with the law; the consent of the employee
+6..d | o | S | resolves surplus staff by redistributing the work of other employees of the school and setting part-time work or a part teaching norm for some employees
+6..e | o | S | resolves surplus staff by priority engagement and employment in another education institution on work that matches the employee's qualification
+6..f | o | S | resolves surplus staff by filling up the norm in another school
+6..g | o | S | resolves surplus staff in another way proposed by the school board or the director | c: the consent of the employee; the consent of the commission of the Ministry (čl. 22) | r: čl. 22
+7..a | o | S | re-examines the organisation of work and the possibility of engaging employees on other work whose conditions they meet | c: before establishing that the need for an employee's work has ceased; in line with the pedagogical standards and norms and the rulebook on internal organisation
+7..b | o | S | analyses, establishes and proposes in good time a programme of additional education to prevent surplus staff | c: before establishing that the need for an employee's work has ceased
+7..c | o | S | informs employees of the surplus that has arisen | c: before establishing that the need for an employee's work has ceased | v: deadline_days=90, deadline_from=counted back from the start of activities to resolve the surplus
+7..d | o | S | starts the procedure and calls on employees to hand in the documents for scoring under the criteria of the Rulebook | c: before establishing that the need for an employee's work has ceased | v: deadline_days=30, deadline_from=counted back from the establishment of the school's ranking list
+8..a | d | SCORE | counts length of service by qualification | r: čl. 9
+8..b | d | SCORE | counts participation in the defence of Bosnia and Herzegovina | r: čl. 10
+8..c | d | SCORE | counts points for further training and professional development | r: čl. 11
+8..d | d | SCORE | counts state of health | r: čl. 12
+8..e | d | SCORE | counts social situation | r: čl. 13
+9.1 | d | ET | receives points for length of service by qualification as the table of st. 1 sets | c: group I of the table, teaching assistants added by 15/24 (in force on adoption, signed 14. 5. 2024) | q: Bodovi po osnovu...kako slijedi: … =I. Nastavnici
+9.1 | d | ET | receives 0.11 points per month of work in the education process with completed secondary school (SSS) | c: with the appropriate qualification and in the appropriate post; each level of qualification is scored from the moment it is acquired; employees found in service in line with the law, e.g. expert music teachers | v: points=0.11, period_months=1 | q: a) Rad u odgojno-obrazovnom procesu sa...tog nivoa): … =- SSS (zatečeni
+9.1 | d | ET | receives 0.12 points per month of work in the education process with a two-year post-secondary qualification (VŠS) | c: with the appropriate qualification and in the appropriate post; each level of qualification is scored from the moment it is acquired | v: points=0.12, period_months=1 | q: =- VŠS#1
+9.1 | d | ET | receives 0.13 points per month of work in the education process with a first-cycle degree of 180 ECTS | c: with the appropriate qualification and in the appropriate post; each level of qualification is scored from the moment it is acquired | v: points=0.13, period_months=1, ects_credits=180 | q: =- I ciklus – 180#1
+9.1 | d | ET | receives 0.14 points per month of work in the education process with a first-cycle degree of 240 ECTS or a university degree (VSS) | c: with the appropriate qualification and in the appropriate post; each level of qualification is scored from the moment it is acquired | v: points=0.14, period_months=1, ects_credits=240 | q: =- I ciklus – 240#1
+9.1 | d | ET | receives per month half the points of service in education with the appropriate qualification for work outside the institutions covered by the Rulebook | c: with the appropriate qualification; the work is tied to the subject being ranked; the text reads 'izvan ustanova i institucija koje nisu obuhvaćene' | v: percent=50, period_months=1 | q: =b) Rad sa odgovarajućom
+9.1 | d | EA | receives 0.11 points per month of service with completed secondary school (SSS) | c: group II of the table; with the appropriate qualification in the appropriate post | v: points=0.11, period_months=1 | q: =II. Sekretari … =a) Za nenastavna radna mjesta – sekretar … =- SSS ¦
+9.1 | d | EA | receives 0.12 points per month of service with a two-year post-secondary qualification (VŠS) | c: group II of the table; with the appropriate qualification in the appropriate post | v: points=0.12, period_months=1 | q: =- VŠS#2
+9.1 | d | EA | receives 0.13 points per month of service with a first-cycle degree of 180 ECTS | c: group II of the table; with the appropriate qualification in the appropriate post | v: points=0.13, period_months=1, ects_credits=180 | q: =- I ciklus – 180#2
+9.1 | d | EA | receives 0.14 points per month of service with a first-cycle degree of 240 ECTS or a university degree (VSS) | c: group II of the table; with the appropriate qualification in the appropriate post | v: points=0.14, period_months=1, ects_credits=240 | q: =- I ciklus – 240#2
+9.1 | d | EA | receives per month half the points of service in education with the appropriate qualification for work in a post that is not the subject of scoring, outside the institutions covered by the Rulebook | c: group II of the table; with the appropriate level of qualification | v: percent=50, period_months=1 | q: =b) Za nenastavna radna mjesta – sekretar
+9.1 | d | EC | receives 0.10 points per month of service with the third level of qualification | c: group III of the table; with the appropriate qualification in the appropriate post | v: points=0.10, period_months=1 | q: =III. Domari … =a) Za nenastavna radna mjesta domar … =- III stepen
+9.1 | d | EC | receives 0.11 points per month of service with the fourth level of qualification | c: group III of the table; with the appropriate qualification in the appropriate post | v: points=0.11, period_months=1 | q: =- IV stepen
+9.1 | d | EC | receives 0.12 points per month of service with the fifth level of qualification | c: group III of the table; with the appropriate qualification in the appropriate post | v: points=0.12, period_months=1 | q: =- V stepen
+9.1 | d | EC | receives per month half the points of service in education with the appropriate qualification for work in a post that is not the subject of scoring, outside the institutions covered by the Rulebook | c: group III of the table; with the appropriate level of qualification | v: percent=50, period_months=1 | q: =b) Za nenastavna radna mjesta – domar
+9.1 | d | EK | receives 0.09 points per month of service | c: group IV of the table; with the appropriate qualification in the appropriate post | v: points=0.09, period_months=1 | q: =IV. Radnici … =a) Za nenastavna radna mjesta – radnici
+9.1 | d | EK | receives per month half the points of service in education with the appropriate qualification for work in a post that is not the subject of scoring, outside the institutions covered by the Rulebook | c: group IV of the table; with the appropriate level of qualification | v: percent=50, period_months=1 | q: =b) Za nenastavna radna mjesta – radnici
+9.1 | d | school employee (teacher, educator, professional associate or head of an institution) | receives 0.05 points per month of work in the education process without the appropriate qualification | c: group V of the table, to which 15/24 added no teaching assistants | v: points=0.05, period_months=1 | q: =V. Nastavnici … =a) Rad u odgojno-obrazovnom procesu bez
+9.1 | + | Read: the norms give every row of the table, group by group; the heads of the groups are in the conditions.
+9.2 | o | SC | converts part-time work into full-time work | c: the employee worked part time; PASSIVE
+9.3 | d | SCORE | counts service on several bases (regular, with increased duration, special and other) only once, on the basis more favourable to the employee
+9.4 | d | SCORE | counts the service in full | c: the employee was employed for several subject areas for which the employee is qualified
+9.5 | d | SCORE | counts the time served as director by the qualification the employee had while holding the office | c: the employee held the office of director | r: čl. 9 st. 1
+10..a | d | E | receives 0.20 points for every month in the armed forces of Bosnia and Herzegovina | v: points=0.20, period_months=1
+10..b | d | E | receives 9 points as a member of the family of a šehid or killed soldier | v: points=9
+10..c | d | E | receives 0.10 points for every percent of disability as a war military invalid | v: points=0.10, percent=1
+10.2 | d | SCORE | does not recognise points for length of service for the period for which points for the armed forces are given | r: čl. 10 tač. a; čl. 9
+11.1.a | d | ET | receives 1 point for a master's degree of 300 ECTS | c: education tied exclusively to the post being ranked; the text of this table names no teaching assistants | v: points=1, ects_credits=300 | q: ^ … =- master
+11.1.a | d | ET | receives 1.5 points for the title of magistar of science | c: education tied exclusively to the post being ranked; the text of this table names no teaching assistants | v: points=1.5 | q: =- magistar
+11.1.a | d | ET | receives 2 points for a doctorate | c: education tied exclusively to the post being ranked; the text of this table names no teaching assistants | v: points=2 | q: =- doktor
+11.1.b | d | ET | receives 2 points for each textbook as its author | c: the textbook is used in regular teaching | v: points=2
+11.1.c | d | ET | receives 1 point for each textbook as a member of its group of authors | c: the textbook is used in regular teaching | v: points=1
+11.1.d | d | ET | receives 0.5 points for reviews of textbooks, whatever their number | c: the textbooks are used in teaching | v: points=0.5
+11.1.e | d | ET | receives 1 point as author of a workbook, collection, manual or other didactic material, whatever their number | c: the Pedagoški zavod gave a positive opinion or recommendation; used in regular teaching | v: points=1
+11.1.f | d | ET | receives 0.5 points as a member of a group of authors of a workbook, collection, manual or other didactic material, whatever their number | c: the Pedagoški zavod gave a positive opinion or recommendation; used in regular teaching | v: points=0.5
+11.1.g | d | ET | receives 0.5 points as author of professional articles, whatever their number | c: published in professional pedagogical journals of public education institutions in BiH or of other institutions with the consent of the education authorities for the journal | v: points=0.5
+12..a | d | E | receives 0.05 points for every percent of disability as a civilian war victim | v: points=0.05, percent=1
+12..b | d | E | receives 0.05 points for every percent of disability as a work invalid or invalid of civil protection | v: points=0.05, percent=1
+12..c | d | E | receives 1 point for a severe chronic illness with complications | c: on the list of severe illnesses published by the competent Ministry | v: points=1
+13.1.a | d | E | receives 1.5 points as the only one working in a family of four or more | r: čl. 13 st. 3 | v: points=1.5, family_members_min=4
+13.1.b | d | E | receives 1 point as the only one working in a family of three | r: čl. 13 st. 3 | v: points=1, family_members=3
+13.1.c | d | E | receives 0.5 points as the only one working in a family of two | r: čl. 13 st. 3 | v: points=0.5, family_members=2
+13.1.d | d | E | receives 0.5 points as the parent of a child with severe developmental difficulties | v: points=0.5
+13.2 | d | SCORE | gives points for only one of the items of st. 1, except item d, which adds to the others | r: čl. 13 st. 1
+13.3 | d | family (porodica) | means the spouses, a child up to 26 years of age in regular schooling, and parents in the common household without financial income | c: in the sense of st. 1 | v: age_years_max=26 | r: čl. 13 st. 1
+14.1.a | o | E | proves the qualification by a copy of the diploma | c: A24 (the original asked for a certified copy)
+14.1.b | o | E | proves length of service by a certified list of the pension body (PIO/MIO) and a copy of the employer's certificate | c: A24
+14.1.b | o | employer (issuer of the certificate of service) | states precisely and in detail the work done, the name of the post and the qualification, the period, and whether the work was full or part time | c: 'mora biti precizno', 'treba da stoje podaci' | q: uvjerenja poslodavca, koje...nepuno radno vrijeme
+14.1.c | o | E | proves participation in the defence of Bosnia and Herzegovina by a certificate of the competent state body
+14.1.d | o | E | proves the state of health by a certificate or decision of the competent state body
+14.1.e | o | E | proves the number and status of household members by a certificate, decision or other legal act of the Tax Administration, extracts from the registers of births and marriages, a certificate of pupil or student status, a certificate of PIO/MIO and a certificate of the employment service
+14.1.e | o | E | hands in a certificate of the employment service stating that the person was registered as unemployed for at least three months before it was issued | v: period_months_min=3 | q: potvrdom službe za zapošljavanje...izdavanja istog
+14.1.f | o | E | proves the status of a child with severe developmental difficulties by a decision, certificate or finding and opinion of the competent state body
+15..a | x | S | takes sex as a criterion for establishing surplus staff
+15..b | x | S | takes sexual orientation as a criterion for establishing surplus staff
+15..c | x | S | takes marital status as a criterion for establishing surplus staff
+15..d | x | S | takes family duties as a criterion for establishing surplus staff | c: čl. 13 gives points for a family in which only the employee works | r: čl. 13
+15..e | x | S | takes age as a criterion for establishing surplus staff
+15..f | x | S | takes pregnancy as a criterion for establishing surplus staff
+15..g | x | S | takes language as a criterion for establishing surplus staff
+15..h | x | S | takes religion as a criterion for establishing surplus staff
+15..i | x | S | takes political or other opinion as a criterion for establishing surplus staff
+15..j | x | S | takes national affiliation as a criterion for establishing surplus staff
+15..k | x | S | takes social origin as a criterion for establishing surplus staff
+15..l | x | S | takes property (imovno stanje) as a criterion for establishing surplus staff
+15..m | x | S | takes birth, race or skin colour as a criterion for establishing surplus staff
+15..n | x | S | takes membership or non-membership in political parties and trade unions as a criterion for establishing surplus staff
+15..o | x | S | takes any other personal characteristic as a criterion for establishing surplus staff
+16..a | d | ranking lists of employees (rang-liste) | include the ranking list of the school | r: čl. 17
+16..b | d | ranking lists of employees (rang-liste) | include the official cantonal list of the Ministry | r: čl. 23
+17.1 | o | S | scores all employees employed for an indefinite term who do the same work | c: the volume of work in the school falls under čl. 4 and a number of employees is no longer needed; PASSIVE | r: čl. 4
+17.2 | d | LIST | contains separate ranking lists for employees who do the same work
+17.3 | o | S | ranks the employees by the criteria of čl. 8 | c: PASSIVE | r: čl. 8
+17.4 | o | S | sets each employee's position on the ranking list clearly | c: after scoring by the criteria of čl. 8; PASSIVE | r: čl. 8
+17.5 | o | S | declares the employee with the fewest points on the ranking list partly or wholly without work | c: PASSIVE
+18.1 | c | SB | appoints a five-member commission for recording employees whose work is no longer needed (Komisija škole) | v: count_members=5
+18.2 | d | SC | consists of two representatives of the school's trade union, chosen at its meeting, two representatives of the teachers' council, chosen at its session, and the school secretary | v: count_trade_union=2, count_teachers_council=2, count_secretary=1
+18.3 | d | SC | has a term of two school years | v: period_school_years=2
+18.4 | o | SC | adopts rules of procedure at its constituent session
+18.5 | o | SC | keeps minutes of its work | c: PASSIVE
+18.6 | x | any person | attends the work of the school commission | c: not a member of the commission
+18.7 | o | SC | drafts the school's ranking list by the criteria of čl. 8 with the director and professional services and publishes it on the notice board, stating the time limit for objections | v: deadline_working_days=3, deadline_from=the expiry of the time limit of čl. 7 item d | r: čl. 7 tač. d; čl. 8
+18.7 | p | E | files an objection to the draft ranking list | v: deadline_working_days=3, deadline_from=publication of the draft on the notice board | q: rok dostavljanja prigovora tri radna dana od dana objavljivanja
+18.8 | o | SC | considers the objection, gives its opinion and delivers it to the director | v: deadline_days=2, deadline_from=the expiry of the time limit for objections | r: čl. 18 st. 7
+18.9 | o | DIR | decides on the ranking list of employees left partly or wholly without work | v: deadline_days=3, deadline_from=receipt of the opinion of the school commission
+18.10 | p | E | files an objection with the school board against the director's decision | v: deadline_days=8, deadline_from=receipt of the decision
+18.11 | o | SB | sends the objection with the complete documents to the Ministry for an opinion | q: Školski odbor prigovor...na mišljenje | r: čl. 18 st. 10
+18.11 | d | opinion of the Ministry on the objection (mišljenje Ministarstva) | is binding | q: koje je obavezujuće
+18.12 | o | SB | takes the final decision, delivers it with the Ministry's opinion to the employee and informs the Ministry | c: after the Ministry's opinion; no time limit is stated | r: čl. 18 st. 11
+19.1 | d | LIST | places each employee by the number of points under the criteria of čl. 8 | r: čl. 8
+19.2 | o | S | declares surplus the employees with the fewest points on the school's ranking list | c: PASSIVE
+19.3 | o | S | gives preference to the employee under the law on supplementary rights of defenders | c: two or more employees have the same number of points under the criteria of čl. 8; PASSIVE | r: čl. 8; ZDP
+20.1 | p | E | asks the school board to approve further qualification or retraining | c: declared surplus, or informed under čl. 7 items c and d (printed 'stav c) i d)') of being a candidate for the surplus list; the school needs it | r: čl. 7 tač. c; čl. 7 tač. d
+20.2 | o | SB | decides on the request for further qualification or retraining | v: deadline_days=8, deadline_from=receipt of the request | q: Školski odbor donosi...prijema zahtjeva.
+20.2 | o | SB | consults the director before deciding | q: Odluka se donosi...škole.
+20.3 | o | SB | gives preference to the candidate with more points for further training and professional development | c: several employees ask for further qualification or retraining for the same post | r: čl. 11
+20.4 | o | SB | gives preference to the employee with more points for length of service | c: equal points under st. 3 | r: čl. 20 st. 3; čl. 9
+20.5 | o | SB | approves further qualification or retraining for the period the plan and programme of that qualification prescribes | c: PASSIVE
+20.6 | o | S | concludes with the employee a special contract on further qualification or retraining | c: PASSIVE
+20.7 | o | S | assigns the employee to the work of the post for which the employee is being retrained or further qualified, for the approved period and at most five years | c: PASSIVE | v: period_years_max=5
+20.8 | d | employment contract of the employee in retraining or further qualification | ends | c: the employee does not complete it in the period of the contract through the employee's own fault; printed 'iz stava (6) ovog Pravilnika', of this article is meant | r: čl. 20 st. 6
+21 | o | DIR | delivers to the Ministry the data on surplus employees on Obrazac 1 and on staffing needs on Obrazac 2 for the next school year | c: after the final ranking list is established and the school board has decided; A24 (before: by 30 June); NOFORM | v: deadline_day=07-05 | q: Po utvrđivanju...05.07. tekuće godine
+21 | o | DIR | informs the Ministry in good time of all changes of the school's ranking list during the school year | q: te o svim promjenama...obavijestiti Ministarstvo
+21.2 | o | S | delivers the data of st. 1 electronically through the application the Ministry approves | c: I20 | r: čl. 21
+22.1 | c | MR | appoints by decision the commission for recording and placing employees whose work is no longer needed in preschools, primary and secondary schools | c: in consultation with the trade unions
+22.2 | d | MC | has five members, three representatives of the Ministry and two of the trade unions | v: count_members=5, count_ministry=3, count_trade_union=2
+22.3 | d | MC | is chaired by a representative of the Ministry | r: čl. 22 st. 2
+22.4 | d | MC | has a term of two school years | v: period_school_years=2
+22.5 | d | MC | has its seat in Bihać, Alije Đerzeleza br. 6
+22.6 | o | MC | adopts rules of procedure at its constituent session
+22.7 | o | MC | keeps minutes of its work | c: PASSIVE
+22.8 | o | MC | decides by consensus | c: the text says only 'Komisija'
+23.1 | o | MC | carries out the procedure of the Rulebook, with the basic task of helping to place employees no longer needed in schools
+23.2.a | o | MC | takes over the documents the schools send to the Ministry on staffing needs and on the end of the need for employees
+23.2.b | o | MC | considers the documents of item a | r: čl. 23 st. 2 tač. a
+23.2.c | o | MC | gives the minister a recommendation on objections to a school's ranking list | c: before the Ministry's final opinion | r: čl. 18 st. 11
+23.2.d | o | MC | establishes the official cantonal list of surplus employees and the collective lists of staffing needs of all schools, for each subject and each other post, taking account of the schools' scoring lists | q: utvrđuje zvaničnu...dostavile škole
+23.2.d | p | SUR | is engaged at any level of education | c: on the official cantonal list | q: svaki uposlenik sa liste može biti angažiran na svim nivoima obrazovanja
+23.2.e | o | MC | delivers the lists of item d to the minister | c: A24 (before: to the minister and the schools) | v: deadline_day=07-15 | r: čl. 23 st. 2 tač. d
+23.2.f | o | MC | publishes the lists of item d on the Ministry's website | r: čl. 23 st. 2 tač. d
+23.2.g | o | MC | gives the minister recommendations on the decision on permanent placement of employees | c: the school has a permanent need
+23.2.h | o | MC | gives preference to the employee under the law on supplementary rights of defenders | c: two or more employees appear on the official cantonal list; the text does not say for the same post or with equal points | r: ZDP
+23.2.i | o | MC | reports continuously on its work to the Ministry
+24.1 | o | MR | publishes the official list of surplus employees and the collective lists of staffing needs | c: on the proposal of the commission of the Ministry; R24 | v: deadline_day=07-15
+24.2 | o | MR | publishes updated official lists of surplus employees and collective lists of staffing needs | c: on the proposal of the commission of the Ministry; R24 | v: deadline_day=08-10
+24.3 | d | CLIST | serves for the takeover of the employees on it and for employment | c: R24
+25.1 | o | S | makes the lists available to employees by publishing them on the school's notice board
+25.2 | o | S | takes over employees no longer needed from the official cantonal list | c: they have the appropriate qualification and level of education and meet the other general and special conditions of the post; A24
+25.3 | o | S | keeps in its records the employee it first declared surplus until the employee's status is finally resolved
+25.4 | o | S | announces a public competition for new employees by 15 August | c: A24 (before: 1 August) | v: deadline_day=08-15 | q: Do 15.08. tekuće godine, škole moraju raspisati javni konkurs za prijem novih uposlenika
+25.4 | o | S | completes the competition procedure by the start of the school year | v: deadline_from=the start of the school year | q: škole moraju...i završiti konkursnu proceduru do početka školske godine
+25.5 | o | S | delivers to the Ministry in electronic form the place of publication and the text of the competition of st. 4 | c: A24 (before: 1 August) | v: deadline_day=08-15 | r: čl. 25 st. 4
+25.6 | o | MR | issues on the employee's request a certificate that the employee was declared surplus, for exercising the employee's personal rights | c: I24 | q: Na zahtjev...prava uposlenika
+25.6 | d | certificate of being declared surplus (Uvjerenje) | is valid for the school year for which the employee was declared surplus | c: I24 | q: a koje vrijedi...viškom
+26.1 | o | SUR | resolves the employment status by direct engagement by a school, in writing or electronically, and by applying to the competitions of schools | c: A24
+26.2 | o | S | offers the post to employees from the official cantonal list before announcing a competition
+26.3 | o | SUR | files an application for engagement with the school | c: R24 | v: deadline_working_days=5, deadline_from=publication of the official list of the Ministry
+26.4 | o | S | informs the employees who applied and publishes the ranking list of applicants on the school's notice board | c: I24 | v: deadline_working_days=2, deadline_from=the expiry of the time limit of st. 3 | r: čl. 26 st. 3
+26.5 | o | SUR | states whether the engagement is accepted | c: I24 | v: deadline_working_days=3, deadline_from=receipt of the school's notice of engagement | q: Uposlenik nakon...angažmana.
+26.5 | d | silence of the employee on the engagement | counts as not accepting it | c: no statement within the time limit; I24 | q: Ukoliko se...angažman.
+26.6 | o | MC | deletes from the official cantonal list the employee who accepts the engagement with the number of lessons for which the employee was declared surplus | c: I24; PASSIVE | q: Uposlenik koji...kantonalne liste
+26.6 | x | SUR | applies again | c: accepted an engagement with the number of lessons for which the employee was declared surplus; I24 | q: Uposlenik koji se izjasni...apliciranja.
+26.7 | o | SNEW | informs the home school that the employee accepted the engagement | c: I24 | v: deadline_days=3 | q: Škola u kojoj...prihvatio angažman, a
+26.7 | o | SOLD | deletes the employee from the surplus list and delivers the updated list to the Ministry | c: I24 | v: deadline_day=08-05 | q: matična škola je...5. 8. tekuće godine
+26.8 | c | DIR | engages employees directly from the official cantonal list
+26.9 | o | S | engages the employee from the official cantonal list with the most points | c: several employees apply to the school for the same post
+26.10 | o | SUR | delivers a written notice of the employee's status to the school that first declared the employee surplus | c: the status was not resolved under čl. 25 st. 2 | r: čl. 25 st. 2
+27.1 | o | S | announces a public competition for new employees | c: the school did not fill the posts by direct engagement; PASSIVE | r: čl. 26
+27.2 | o | S | delivers to the Ministry for consent the place of publication and the text of the competition of st. 1 | q: Mjesto objavljivanja...na davanje saglasnosti | r: čl. 27 st. 1
+27.2 | c | MR | decides on the consent to the competition | q: ministar donosi odluku
+27.2 | o | DIR | sends the request for consent | q: Zahtjev za saglasnost upućuje direktor škole.
+27.3 | o | S | publishes the competition | v: deadline_days=5, deadline_from=receipt of the decision on consent | q: Škola je...saglasnosti.
+27.3 | o | S | publishes the competition also on the Ministry's website and on the school's website, if it has one | c: PASSIVE | q: Konkurs se objavljuje...postoji).
+27.4 | o | S | asks for the Ministry's consent for every new employment after the competition of st. 1 | r: čl. 27 st. 1
+28.1 | o | S | files with the Ministry a request to announce a competition for every new employment during the school year | c: after 1 September | v: applies_after_day=09-01
+28.2 | o | MIN | issues consent to announce the competition | c: it finds the request in line with the law | r: čl. 28 st. 1
+28.3 | o | S | delivers the text of the competition to the Ministry in electronic form | c: a competition under st. 2 | q: Škola je...elektronskoj formi | r: čl. 28 st. 2
+28.3 | o | MIN | publishes the text of the competition on its website | c: a competition under st. 2 | q: a Ministarstvo isti...stranici. | r: čl. 28 st. 2
+29.1 | o | S | issues a decision on assignment (Rješenje o zaduženju) for the current school year with the number of lessons left to the employee | c: an employee of čl. 1; not assigned to other work, not employed in another education institution and not otherwise employed under the Rulebook; PASSIVE; A24 (before: dismissal with a notice period) | q: Uposleniku iz člana 1...koji su radniku preostali | r: čl. 1
+29.1 | x | S | changes the employment contract of the employee with a decision on assignment | c: at most three years; PASSIVE; A24 | v: period_years_max=3 | q: ne mijenja se ugovor o radu najduže tri godine
+29.2 | o | S | terminates the employment contract and offers an employment contract for the remaining part of the norm | c: the employee was declared partly surplus; not assigned to other work, not employed in another education institution and the norm not otherwise filled up; PASSIVE
+29.3 | o | S | gives the dismissal in writing with reasons and instruction on legal remedies | c: PASSIVE
+29.4 | o | S | terminates the employment contract wholly or for the missing number of lessons | c: an employee no longer needed who refuses employment under the Rulebook; PASSIVE
+29.5.a | o | S | obtains the prior consent of the employees' council or trade union | c: before deciding to dismiss a member of the employees' council or trade union | q: ALL
+29.5.b | o | S | obtains the prior consent of the employees' council or trade union | c: before deciding to dismiss an employee (uposlenik) of 55 years or a female employee over 50 | v: age_years=55, age_years_above_women=50 | q: ALL
+29.5.c | o | S | obtains the prior consent of the employees' council or trade union | c: before deciding to collect, process, use or deliver to third persons data on an employee | q: ALL
+30.1 | x | S | ends the employment of a worker without the worker's fault | c: the worker is five years short of the conditions for a pension | v: years_to_pension=5
+30.2 | o | S | offers the worker in writing a new employment contract for work the worker is capable of | c: the body for medical assessment finds a changed working capacity (invalid of the second category); such work exists, or assignment to other work is possible with retraining or further qualification
+30.3 | o | S | secures adequate work without cutting the pay earned before the circumstance arose | c: working capacity reduced by an occupational disease, an injury at work or disability; PASSIVE
+31.1 | d | duties of schools under the Rulebook | relate to the number of lessons or percentage of the norm for which the employee was employed on the basis of a public competition
+31.2 | o | S | offers employment to employees from the official cantonal list before announcing a competition | c: the school needs new employees during the school year | r: čl. 25 st. 2; čl. 25 st. 3
+31.3 | o | S | offers employment to the employees whose contracts were terminated before employing others | c: within one year of the termination; the school announces a competition and employs new employees with the same qualifications and level of education; not for persons of čl. 29 st. 4; they were employees of čl. 1 st. 2 | v: period_years=1 | r: čl. 29 st. 4; čl. 1 st. 2
+31.4 | o | MIN | keeps a list of the employees of st. 3 on the data of the schools | r: čl. 31 st. 3
+31.5 | o | S | gives preference to the employee with more points on the scoring list established when the contract was terminated | c: the case of st. 2, as printed, though the list of a terminated contract belongs to st. 3 | r: čl. 31 st. 2
+31.6 | d | CLIST | keeps the employee whose contract was terminated for three years from the termination | c: the employee finds no employment in another school, with another legal person or otherwise | v: period_years=3 | q: Uposlenik kome...vodi Ministarstvo
+31.6 | x | school employee (dismissed as surplus) | exercises again the rights already exercised under the labour law (severance pay) | q: ponovo ne može...(otpremnina) | r: ZOR
+32.1 | o | FO | provides for the employees found at the merger of schools | c: a merger of schools
+32.2 | o | S | makes joint lists of surplus employees and an overview of staffing needs for the five school years after the merger | c: a merger of schools | v: period_school_years=5 | r: čl. 32 st. 1
+33 | p | SUR | receives severance pay in line with the labour law, the collective agreement or the agreement in force | c: the employment contract is terminated because the employee was declared surplus | r: ZOR
+34 | d | earlier rulebook on surplus employees (09/14, 12/14) | ceases to be in force on the adoption of this Rulebook
+34a.1 | p | S | uses the documents of čl. 14 by which the candidate was scored in the previous year as evidence for establishing surplus | c: in extraordinary circumstances; PASSIVE; I20 | r: čl. 14
+34a.2 | o | E | delivers a certificate of length of service issued by the school | c: in extraordinary circumstances, as an exception to st. 1; I20 | r: čl. 34a st. 1; čl. 14 st. 1 tač. b
+34a.3 | o | SECDIR | answer for the accuracy of the data | c: printed 'navedenih u stavu (3) ovog člana', the paragraph itself, st. 2 appears to be meant; I20 | r: čl. 34a st. 3
+35 | d | RB | enters into force on the day of its adoption
+@ canton-unsko-sanski/pravilnik-za-prijem-u-radni-odnos-u-osnovnim-i-srednjim-skolama | adopted under the secondary education law 17/12, repealed from 1. 1. 2026 (29/25 čl. 197 st. 1): whether it applies until the new rulebook of 29/25 čl. 194 st. 1 jj) is open
+1 | d | RB | regulates the criteria for scoring candidates for employment on public competitions in primary and secondary schools of Unsko-sanski kanton, and the procedures, conditions and manner of scoring
+2 | d | gendered words in the Rulebook | include both genders
+3.1.a | o | SH | has carried out the procedure of the rulebook on surplus employees | c: before starting an admission procedure by public competition | r: SURB
+3.1.b | o | SH | has obtained the prior consent of the minister | c: before starting an admission procedure by public competition
+3.2 | o | SH | fills vacant posts first from the single ranking list of employees whose work is wholly or partly no longer needed, kept by the Ministry | c: compared with their contract for an indefinite term concluded on the basis of a public competition; PASSIVE
+3.3 | o | SH | takes over first a person from the list of st. 2 who meets all general and special conditions of the post | c: the school has a vacant post; in line with the rulebook on surplus employees | r: čl. 3 st. 2; SURB
+3.4 | p | SH | announces a public competition | c: only after the prior consent of the minister; the post cannot be filled under st. 2 and 3; no internal notice (interni oglas) is mentioned | r: čl. 3 st. 2; čl. 3 st. 3
+3.5 | o | SH | announces the public competition | v: deadline_days=8, deadline_from=receipt of the consent
+3.6 | o | SH | publishes the competition in one daily newspaper distributed in the Federation of BiH, on the website of the cantonal employment service, on the Ministry's website and on the school's website, if it has one | v: newspapers_min=1
+3.7 | o | SH | publishes the full text of the public competition on the websites | c: PASSIVE | q: Na internet...javnog konkursa,
+3.7 | p | SH | publishes in the daily newspaper only a notice of the competition saying where the full text is published | c: PASSIVE | q: u dnevnim novinama se može...konkursa.
+3.8 | o | SH | keeps the competition published on the websites for the whole application period | c: PASSIVE
+3.9 | d | time limit for applications | is at least seven days from publication in the daily newspaper | v: deadline_days_min=7, deadline_from=publication in the daily newspaper
+4..a | o | SH | states in the competition the name, seat and website, if any, of the school
+4..b | o | SH | states in the competition the name of the post and the number of persons sought
+4..c | o | SH | states in the competition the description of the work and the required conditions
+4..d | o | SH | states in the competition whether employment is for an indefinite or a fixed term, and the length of the fixed term
+4..e | o | SH | states in the competition the length of probationary work
+4..f | o | SH | states in the competition the place of work and working time
+4..g | o | SH | states in the competition the time limit for applications
+4..h | o | SH | states in the competition the telephone contact of the person who gives further information
+4..i | o | SH | states in the competition the address for applications
+4..j | o | APP | hands in the documents with the application in the original or a certified copy not older than six months | c: the competition states it; čl. 5 st. 2 sets the age only for the certificate of citizenship | v: document_age_months_max=6 | r: čl. 5 st. 2
+4..k | o | SH | states in the competition the manner of handing in the documents
+5.1 | o | SH | names in the text of the competition the documents candidates must deliver in time | r: čl. 4
+5.2.a | o | APP | delivers a handwritten-signed application with a short biography, contact data, the post applied for and a list of the documents enclosed
+5.2.b | o | APP | delivers a certified copy of the diploma or certificate of qualification or academic title
+5.2.c | o | APP | delivers the birth certificate, original or certified copy | c: čl. 4 item j says that no document may be older than six months | r: čl. 4 tač. j
+5.2.d | o | APP | delivers a certificate of citizenship not older than six months | v: document_age_months_max=6, deadline_from=counted back from publication of the competition
+5.2.e | o | APP | delivers other evidence of the conditions of the post set by the law, the curriculum, the pedagogical standards and the rulebook on internal organisation
+5.2.f | o | APP | delivers the decision or certificate of the competent cantonal or municipal body on the status of a member of the family of a killed, missing or deceased defender, holder of a war decoration, prisoner of war, demobilised defender, war military invalid, civilian war victim or member of their families | c: for a candidate with such a status, though the text does not say so
+5.3 | o | APP | files the application with the committee through the school that announced the competition, in a closed envelope marked 'NE OTVARAJ-PRIJAVA NA JAVNI KONKURS'
+6.1 | c | selection committee (for teachers and professional associates) | scores the candidates for posts of teacher and professional associate
+6.2 | c | selection committee (for the secretary and bookkeeper) | scores the candidates for the post of secretary and bookkeeper
+6.3 | c | selection committee (for support and technical staff; pomoćno-tehničko osoblje) | scores the candidates for posts of support and technical staff
+6.4 | c | SB | chooses and appoints the committees of st. 1, 2 and 3 | q: Izbor i imenovanje...Školski odbor. | r: čl. 6 st. 1; čl. 6 st. 2; čl. 6 st. 3
+6.4 | d | SEL | has a term of 12 months from its appointment | v: period_months=12 | q: Mandat Komisija...imenovanja.
+6.5 | d | SEL | has three members, one of them a representative of the representative trade union | v: count_members=3, count_trade_union=1
+6.6 | d | selection committee (for teachers and professional associates) | consists of the director and two teachers | v: count_members=3, count_teachers=2 | r: čl. 6 st. 1
+6.7 | o | SB | chooses also deputies for the members of the committee of st. 1 | c: for when a member is prevented | r: čl. 6 st. 1
+6.8 | d | selection committee (for the secretary and bookkeeper) | consists of the director and two employees of the school with at least the same level of qualification as the post, who are not members of the school board | v: count_members=3 | r: čl. 6 st. 2
+6.9 | d | selection committee (for support and technical staff; pomoćno-tehničko osoblje) | consists of the director, the secretary and a representative of the employees with at least the same level of qualification as the post | v: count_members=3 | r: čl. 6 st. 3
+6.10 | d | CSEC | does the administrative and technical work and has no right to vote
+7.1 | o | CMM | asks to be recused | c: related to a candidate in the direct or collateral line to the fourth degree or by marriage to the second degree | v: kinship_degree_collateral_max=4, kinship_degree_by_marriage_max=2
+7.2 | p | APP | asks for the recusal of a committee member for the reason of st. 1 | v: deadline_from=before taking the professional examination (stručni ispit) | r: čl. 7 st. 1
+7.3 | o | DIR | decides on the request for recusal | c: the director is a member of every committee (čl. 6 st. 6, 8 and 9) | v: deadline_days=3, deadline_from=the filing of the request | q: O zahtjevu...podnošenja zahtjeva | r: čl. 7 st. 1; čl. 7 st. 2
+7.3 | x | any person | appeals against the decision on recusal | q: protiv ove odluke žalba nije dopuštena
+8.1 | o | SEL | opens and considers the applications | v: deadline_days=5, deadline_from=the expiry of the time limit for applications
+8.2 | o | SEL | rejects irregular, incomplete and late applications and sends the candidates a written notice
+8.3 | p | APP | files an objection with the school against the notice of st. 2 | v: deadline_days=3, deadline_from=receipt of the notice | r: čl. 8 st. 2
+8.4 | o | APP | files the objection with the school board | c: PASSIVE | r: čl. 8 st. 3
+8.5 | o | SB | sends the objection with the complete documents of the competition to the Ministry for an opinion | v: deadline_days=2, deadline_from=receipt of the objection
+8.6 | o | SB | takes the final decision 'on the admission of the candidate' when deciding on the objection of st. 3 | c: after the binding opinion of the Ministry; the objection concerns a rejected application, before any selection | v: deadline_days=3 | r: čl. 8 st. 3
+8.6 | d | opinion of the Ministry on the objection (mišljenje Ministarstva) | is binding | q: mišljenja Ministarstva koje je obavezujuće
+8.7 | o | SH | suspends the admission procedure until the objections to the notices of st. 2 are decided | c: PASSIVE | r: čl. 8 st. 2
+8.8 | d | decision on the objection | is final
+9.1 | o | SEL | makes the list of candidates who meet the conditions of the competition on Obrazac I and calls them to the selection procedure | c: NOFORM | v: deadline_days=5, deadline_from=the final decision of čl. 8 st. 8 | r: čl. 6; čl. 8 st. 8
+9.2 | o | SEL | informs the candidates of the time of the selection procedure by telephone and publishes the list with the time on the school's notice board | c: PASSIVE
+9.3 | o | SEL | schedules the selection procedure at least three days ahead | c: PASSIVE | v: deadline_days_min=3, deadline_from=counted back from the selection procedure | q: Postupak izbora...dana ranije
+9.3 | o | SEL | carries out the selection procedure | c: PASSIVE | v: deadline_days=8, deadline_from=publication of the list of candidates who meet the conditions | q: mora se obaviti...konkursa.
+9.4 | o | SEL | carries out the selection procedure on the premises of the school | c: PASSIVE
+9.5 | o | SEL | carries out the selection procedure in writing and orally for teachers, professional associates, the secretary and the bookkeeper, and orally for support and technical staff | c: PASSIVE; čl. 10 st. 6 holds the oral part only on a tie | r: čl. 10 st. 6
+9.6 | o | SEL | sets ten questions in the written part, five on the legislation on schools in Unsko-sanski kanton and five on the profession closely tied to the post | c: PASSIVE | v: count_questions=10, count_questions_legislation=5, count_questions_profession=5
+9.7 | o | SEL | chooses the questions no earlier than two hours before the written part begins | c: the committees of čl. 6 st. 1 and 2 | v: hours_before_max=2 | q: Izbor pitanja...postupka. | r: čl. 6 st. 1; čl. 6 st. 2
+9.7 | o | SEL | gives the same questions to all candidates for the same post | q: Pitanja su...radno mjesto.
+9.8 | o | SEL | prepares enough copies of the questions and certifies them with the school's seal
+10.1 | d | TEST | lasts at most 60 minutes | v: duration_minutes_max=60
+10.2 | o | SEL | attends the written part, which the candidates take at the same time | q: Komisija prisustvuje...istovremeno.
+10.2 | p | CMM | supervises one group of candidates | c: a large number of candidates | q: U slučaju...kandidata.
+10.3 | o | SEL | gives one point for each correct answer and marks an answer as correct or incorrect | v: points=1
+10.4 | o | SEL | announces the results of the written part right after the ranking list signed by all members is established | c: PASSIVE | q: Rezultati pismenog...članovi Komisije.
+10.4 | o | SEL | announces the results orally and in writing on the notice board on Obrazac II | c: PASSIVE; NOFORM | q: Rezultati se saopćavaju...Pravilnika.
+10.5 | d | APP | passes the written part with at least 70 % of the points | v: percent_min=70
+10.6 | o | SEL | holds the oral part only where two or more of the best candidates have equal points in the written part | c: PASSIVE; čl. 9 st. 5 prescribes only an oral procedure for support and technical staff | v: count_min=2 | r: čl. 9 st. 5
+10.7 | o | SEL | informs the best candidates of the time of the oral part by telephone and publishes their list with the time on the notice board | c: PASSIVE
+10.8 | o | SEL | keeps the oral part to at most fifteen minutes per candidate | v: duration_minutes_max=15
+10.9 | o | CPRES | reads the basic data of the candidate, who then presents the candidate's own motives, abilities and ambitions for the post | q: Usmeni dio...konkuriše.
+10.9 | p | CMM | puts questions to the candidate | q: Članovi Komisije...kandidatu.
+10.10 | o | SEL | establishes the candidate's profile in direct contact and assesses professional characteristics, abilities, affinities and personal professional competences
+10.11 | o | CSEC | keeps minutes of how the candidate presented themself to the committee | q: Sekretar Komisije...predstavio Komisiji.
+10.11 | d | minutes of the oral part (zapisnik) | are part of the documents of the selection procedure | q: Zapisnik je...kandidata.
+10.12 | o | CMM | gives each candidate 1 to 2 points on Obrazac III, by the member's own assessment and comparison with the other candidates for the post | c: after the oral part; NOFORM | v: points_min=1, points_max=2
+11.1 | o | SEL | establishes the ranking list of successful candidates and delivers it to the director or the school board on Obrazac IV | c: after the written and oral part; NOFORM
+11.2 | o | SEL | publishes the ranking lists on the notice board | c: PASSIVE | v: deadline_hours=24, deadline_from=the end of the selection procedure for all posts of the competition
+11.3 | o | DIR | decides to choose the candidate ranked first | v: deadline_days=3, deadline_from=receipt of the ranking list
+11.4 | o | DIR | decides to employ the next candidate on the ranking list | c: the chosen candidate does not accept employment, for any reason, within 10 days of receiving the decision | v: waiting_days=10 | r: čl. 11 st. 3
+11.5 | o | SEL | gives preference to the candidate with more work experience in the work of the post | c: two or more candidates have equal points after the written and oral part; PASSIVE
+11.6 | o | SEL | gives preference to the candidate covered by the cantonal law on supplementary rights of defenders | c: equal points and equal work experience; PASSIVE | r: čl. 11 st. 5; ZDP
+12..a | p | SH | annuls the public competition no later than the end of the application period | c: a change of the school's status (merger, accession, division and others); PASSIVE | v: deadline_from=before the expiry of the time limit for applications
+12..b | p | SH | annuls the public competition no later than the end of the application period | c: essential defects found in the text of the competition that are not obvious technical errors; PASSIVE | v: deadline_from=before the expiry of the time limit for applications
+13.1 | o | SH | informs the candidates on the ranking list of the decision on employment | v: deadline_days=3, deadline_from=the decision
+13.2 | o | SH | encloses the decision on the employment of the chosen candidate and the ranking list with the points | c: PASSIVE | r: čl. 13 st. 1
+14.1 | p | APP | files an objection against the director's decision of čl. 11 st. 3 | r: čl. 11 st. 3
+14.2 | o | APP | files the objection with the school board | c: PASSIVE
+14.3 | o | APP | files the objection in writing at the school's address | c: PASSIVE | v: deadline_days=7, deadline_from=receipt of the notice of the choice of the best candidate
+14.4 | o | SB | sends the objection with the complete documents of the competition to the Ministry for an opinion | v: deadline_days=2, deadline_from=receipt of the objection
+14.5 | o | SB | takes the final decision on the admission of the candidate | c: after the binding opinion of the Ministry | v: deadline_days=7 | r: čl. 14 st. 1
+14.5 | d | opinion of the Ministry on the objection (mišljenje Ministarstva) | is binding | q: mišljenja Ministarstva koje je obavezujuće
+15.1 | o | WIN | delivers a medical certificate of the competent health institution not older than six months | c: before starting work | v: document_age_months_max=6
+15.2 | o | WIN | delivers a certificate of no convictions issued by the Ministry of the Interior of the place of birth | c: before starting work
+16 | d | earlier rulebook with criteria for scoring candidates (7/17, 19/17, 2/20) | ceases to be in force on the entry into force of this Rulebook
+17 | o | SH | aligns all its internal general acts with the Rulebook | v: deadline_days=30, deadline_from=the entry into force of the Rulebook
+18 | d | RB | enters into force on the day of its adoption
+@ canton-unsko-sanski/pravilnik-za-prijem-u-radni-odnos-u-predskolskim-ustanovama | adopted in connection with the preschool law 3/97, replaced by 5/26: whether it applies until the new rulebook of 5/26 čl. 43 st. 10 and čl. 91 st. 2 k) is open
+1 | d | RB | regulates the criteria for scoring candidates for employment on public competitions in preschool institutions of Unsko-sanski kanton, and the procedures, conditions and manner of scoring | r: Zakon o predškolstvu; ZOR
+2 | d | gendered words in the Rulebook | include both genders
+3.1.a | o | PS | has obtained the prior consent of the minister | c: before starting an admission procedure by public competition
+3.1.b | o | PS | has carried out the procedure of the rulebook on surplus employees | c: before starting an admission procedure by public competition | r: SURB
+3.2 | o | PS | fills vacant posts first from the single ranking list of employees whose work is wholly or partly no longer needed, kept by the Ministry | c: compared with their contract for an indefinite term concluded on the basis of a public competition; PASSIVE
+3.3 | o | PS | takes over first a person from the list of st. 2 who meets all general and special conditions of the post | c: the institution has a vacant post; in line with the rulebook on surplus employees | r: čl. 3 st. 2; SURB
+3.4 | p | PS | announces a public competition | c: only after the prior consent of the minister; the post cannot be filled under st. 2; no internal notice (interni oglas) is mentioned | r: čl. 3 st. 2
+3.5 | o | PS | announces the public competition | v: deadline_days=8, deadline_from=receipt of the consent
+3.6 | o | PS | publishes the competition in one daily newspaper distributed in the Federation of BiH and on the Ministry's website | v: newspapers_min=1
+3.7 | o | PS | publishes the full text of the public competition on the Ministry's website | c: PASSIVE | q: Na web stranici...javnog konkursa,
+3.7 | p | PS | publishes in the daily newspaper only a notice of the competition saying where the full text is published | c: PASSIVE | q: u dnevnim novinama se može...tekst javnog konkursa.
+3.7 | o | PS | keeps the competition published on the websites for the whole application period | c: PASSIVE | q: Konkurs ostaje...prijave.
+3.8 | d | time limit for applications | is at least seven days from publication in the daily newspaper | v: deadline_days_min=7, deadline_from=publication in the daily newspaper
+4.1 | o | PS | names in the text of the competition the documents candidates must deliver in time
+4.2.a | o | APP | delivers a handwritten-signed application with a short biography, contact data, the post applied for and a list of the documents enclosed
+4.2.b | o | APP | delivers a certified copy of the diploma or certificate of qualification or academic title
+4.2.c | o | APP | delivers the birth certificate, original or certified copy
+4.2.d | o | APP | delivers a certificate of citizenship not older than six months | v: document_age_months_max=6, deadline_from=counted back from publication of the competition
+4.2.e | o | APP | delivers other evidence of the conditions of the post set by the rulebook on internal organisation | q: druge dokaze...radnih mjesta
+4.2.f | o | APP | delivers the decision or certificate of the competent cantonal or municipal body on the status of a member of the family of a killed, missing or deceased defender, holder of a war decoration, prisoner of war, demobilised defender, war military invalid, civilian war victim or member of their families | c: for a candidate with such a status, though the text does not say so | q: rješenje / uvjerenje...žrtava rata
+5.1 | c | selection committee (for educators and associates; stručni radnici-odgajatelji i saradnici) | scores the candidates for posts of educator and associate
+5.2 | c | selection committee (for the secretary-cashier, bookkeeper and nurse) | scores the candidates for the posts of secretary-cashier, bookkeeper and nurse or medical technician
+5.3 | c | selection committee (for support and technical staff; pomoćno-tehničko osoblje) | scores the candidates for posts of support and technical staff
+5.4 | c | GB | chooses and appoints the committees of st. 1, 2 and 3 | q: Izbor i imenovanje...Upravni odbor. | r: čl. 5 st. 1; čl. 5 st. 2; čl. 5 st. 3
+5.4 | d | SEL | has a term of 12 months from its appointment | v: period_months=12 | q: Mandat komisija...imenovanja.
+5.5 | d | SEL | has three members, one of them a representative of the representative trade union | v: count_members=3, count_trade_union=1
+5.6 | d | selection committee (for educators and associates; stručni radnici-odgajatelji i saradnici) | consists of the director and two educators or associates | v: count_members=3 | r: čl. 5 st. 1
+5.7 | o | GB | chooses also deputies for the members of the committee of st. 1 | c: for when a member is prevented | r: čl. 5 st. 1
+5.8 | d | selection committee (for the secretary-cashier, bookkeeper and nurse, and for support and technical staff) | consists of the director and two professional workers (stručni radnici) | v: count_members=3 | r: čl. 5 st. 2; čl. 5 st. 3
+5.9 | d | CSEC | does the administrative and technical work and has no right to vote
+6.1 | o | SEL | makes the list of candidates who meet the conditions of the competition on Obrazac 1 and calls them to the selection procedure | c: NOFORM; no remedy for a candidate left off the list is stated | v: deadline_days=3, deadline_from=the close of the competition | r: čl. 5
+6.2 | o | SEL | informs the candidates of the time of the selection procedure by telephone and publishes the list on the notice board | c: PASSIVE
+6.3 | o | SEL | schedules the selection procedure at least three days ahead | c: PASSIVE | v: deadline_days_min=3, deadline_from=counted back from the selection procedure | q: Postupak izbora...dana ranije
+6.3 | o | SEL | carries out the selection procedure | c: PASSIVE | v: deadline_days=8, deadline_from=publication of the list of candidates who meet the conditions | q: mora se obaviti...konkursa.
+6.4 | o | SEL | carries out the selection procedure on the premises of the institution | c: PASSIVE
+6.5 | o | SEL | carries out the selection procedure in writing and orally for professional workers, professional associates, the secretary and the bookkeeper, and orally for support and technical staff | c: PASSIVE
+6.6 | o | SEL | sets ten questions in the written part, five on the legislation on preschool institutions in Unsko-sanski kanton and five on the profession closely tied to the post | c: PASSIVE | v: count_questions=10, count_questions_legislation=5, count_questions_profession=5
+6.7 | o | SEL | chooses the questions right before the written part begins | c: the committees of čl. 5 st. 1 and 2 | q: Izbor pitanja...postupka. | r: čl. 5 st. 1; čl. 5 st. 2
+6.7 | o | SEL | gives the same questions to all candidates for the same post | q: Pitanja su...radno mjesto.
+6.7 | o | SEL | prepares enough copies of the questions and certifies them with the institution's seal | q: Komisija je dužna...ustanove.
+7.1 | d | TEST | lasts at most 60 minutes | v: duration_minutes_max=60
+7.2 | o | SEL | attends the written part, which the candidates take at the same time | q: Komisija prisustvuje...istovremeno.
+7.2 | p | CMM | supervises one group of candidates | c: a large number of candidates | q: U slučaju...kandidata.
+7.3 | o | SEL | gives two points for each correct answer in the written part | c: PASSIVE | v: points=2
+7.4 | o | SEL | announces the results of the written part right after the ranking list signed by all members is established | c: PASSIVE | q: Rezultati pismenog...članovi komisije.
+7.4 | o | SEL | announces the results orally and in writing on the notice board on Obrazac 2 | c: PASSIVE; NOFORM | q: Rezultati se saopćavaju...Pravilnika.
+7.5 | p | APP | takes the oral part | c: won 70 % or more of the points in the written part | v: percent_min=70
+7.6 | o | SEL | keeps the oral part to at most ten minutes per candidate | v: duration_minutes_max=10
+7.7 | o | CPRES | reads the basic data of the candidate, who then presents the candidate's own motives, abilities and ambitions for the post | q: Usmeni dio...konkuriše.
+7.7 | p | CMM | puts questions to the candidate | q: Članovi Komisije...kandidatu.
+7.8 | o | SEL | establishes the candidate's profile in direct contact and assesses professional characteristics, abilities, affinities and personal professional competences
+7.9 | o | CSEC | keeps minutes of how the candidate presented themself to the committee | q: Sekretar Komisije...predstavio Komisiji.
+7.9 | d | minutes of the oral part (zapisnik) | are part of the documents of the selection procedure | q: Zapisnik je...kandidata.
+7.10 | o | CMM | gives each candidate 1 to 2 points on Obrazac 3, by the member's own assessment and comparison with the other candidates for the post | c: after the oral part; NOFORM | v: points_min=1, points_max=2
+8.1 | o | SEL | establishes the ranking list of successful candidates and delivers it to the director or the governing board on Obrazac 4 | c: after the written and oral part; NOFORM; no rule for equal points is stated
+8.2 | o | SEL | publishes the ranking lists on the notice board | c: PASSIVE; printed 'najduže 24 sata nakon', at the latest is meant | v: deadline_hours=24, deadline_from=the end of the selection procedure for all posts of the competition
+8.3 | o | PDIR | decides to choose the best candidate from the ranking list | c: no time limit is stated
+9.1 | p | APP | files an objection against the director's decision of čl. 8 st. 3 | c: printed 'člana (8)' | r: čl. 8 st. 3
+9.2 | o | APP | files the objection with the governing board | c: PASSIVE
+9.3 | o | APP | files the objection in writing at the institution's address | c: PASSIVE; no article orders a notice to the candidates | v: deadline_days=7, deadline_from=receipt of the notice of the choice of the best candidate
+9.4 | o | GB | sends the objection with the complete documents of the competition to the Ministry for an opinion | v: deadline_days=2, deadline_from=receipt of the objection
+9.5 | o | GB | takes the final decision on the admission of the candidate | c: after the binding opinion of the Ministry | v: deadline_days=8 | r: čl. 9 st. 1
+9.5 | d | opinion of the Ministry on the objection (mišljenje Ministarstva) | is binding | q: mišljenja Ministarstva koje je obavezujuće
+10.1 | o | WIN | delivers a medical certificate of the competent health institution not older than six months | c: before starting work | v: document_age_months_max=6
+10.2 | o | WIN | delivers a certificate of no convictions issued by the Ministry of the Interior of the place of birth | c: before starting work
+11 | d | earlier rulebook with criteria for scoring candidates (7/17, 19/17, printed '19717', 2/20), its provisions on preschool institutions | ceases to be in force on the entry into force of this Rulebook
+12 | o | PS | aligns all its general acts with the Rulebook | v: deadline_days=30, deadline_from=the entry into force of the Rulebook
+13 | d | RB | enters into force on the day of its adoption

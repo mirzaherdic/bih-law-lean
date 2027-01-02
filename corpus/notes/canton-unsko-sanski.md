@@ -227,3 +227,14 @@ Acts: `canton-unsko-sanski/zakon-o-studentskom-standardu` (453 norms), `canton-u
   (a record the article does not order), 77 st. 1 b and c (a founder's consent that čl. 17 to 20 do not contain).
 - **Two names.** The law says 'Unija studenata Univerziteta u Bihaću' and, in čl. 43 st. 3 and 69 st. 5, 'Unija studenata Unsko-sanskog kantona'; each norm keeps the name printed.
 - **Rulebook.** Its closing part has no article number and so no norm: in force on adoption (27. 12. 2017), repeals 21/13 and the rulebook of 14. 6. 2017. Whether it still applies after 29/25 is open (`meta.json`).
+
+## Rulebooks on surplus staff and hiring in schools (MH-3564)
+
+Acts: `canton-unsko-sanski/pravilnik-o-kriterijima-za-prestanak-potrebe-za-radom-uposlenika` (13/19, 16/20, 15/24; 218 norms), `canton-unsko-sanski/pravilnik-za-prijem-u-radni-odnos-u-osnovnim-i-srednjim-skolama` (29/21; 103), `canton-unsko-sanski/pravilnik-za-prijem-u-radni-odnos-u-predskolskim-ustanovama`
+(22/20; 68). Every paragraph and item is read; the forms (Obrasci) are not in the corpus.
+
+- **Basis repealed.** The laws they were adopted under are gone (29/25 čl. 197 st. 1; 5/26). 29/25 čl. 194 st. 3 and 5/26 čl. 91 st. 4 keep earlier rules for procedures already begun, where not contrary to the law; whether the rulebooks apply
+  to new ones is open, and every norm says so in its last condition.
+- **Surplus rulebook after 15/24.** Čl. 29 st. 1 no longer orders a dismissal but a decision on assignment for the school year, with the contract unchanged for up to three years; st. 2 to 5, čl. 31 and čl. 33 still speak of termination. Čl. 23 st. 2 e)
+  no longer sends the lists to the schools.
+- **Citations.** Čl. 10 and 21 print no '(1)' on their first paragraph: cited `čl. 10 tač. a` and `čl. 21`. Printed slips in references are kept in the quote; a condition names the provision meant.

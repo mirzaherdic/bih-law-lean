@@ -265,6 +265,12 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   operator and EMIS officer; …)`, `school employee (caretaker-stoker; …)`, `(cleaner; …)`, `(cook; …)`, `(driver; …)`, `(porter; …)`. Value keys: `count_opt`,
   `classes_min` / `_opt` / `_max`, `<post>_count_per_class` (0.03), `preparation_hours_per_lesson`, `lessons_per_week_per_pupil_above_max`, `lesson_minutes_<grades>`,
   `hours_per_week_total` (the whole week on the last part of a split table), `corridor_width_cm_min_<case>`; decimals are JSON numbers.
+- Rulebooks of Unsko-sanski kanton on surplus staff and hiring in schools (MH-3564: 13/19 with 16/20 and 15/24; 29/21; 22/20; text in `scripts/corpus/usk_school_staff_norms.txt`) use the MH-148 and MH-422 bodies and the hiring forms of MH-145.
+  The surplus rulebook's 'škola' is `school (preschool institution, primary or secondary school; škola)` (its čl. 1); further addressees: `school commission for surplus staff (Komisija škole)`, `commission of the Ministry for surplus staff (Komisija
+  Ministarstva)`, `school employee (declared surplus; …)`, `school (the employee's home school; matična škola)`, `ranking list of the school (…)`, `official cantonal list (…)`, `scoring of surplus staff (bodovanje)`, `selection committee (for …)`, `job applicant
+  (chosen; izabrani kandidat)`. The table of čl. 9 repeats its letters group by group, so each row is a norm on `čl. 9 st. 1`, the group in a condition, with a `covered` record. Points are a `definition`. The last condition of every norm says that the law the
+  act rests on is repealed. Value keys: `points` with `percent` (per percent of disability), `family_members` / `_min`, `deadline_day` ("07-05"), `deadline_working_days`, `count_trade_union`, `count_questions`, `years_to_pension`. Leads:
+  `documentation/leads/mh-3564-usk-school-staff.md`.
 - Županija Posavska rulebooks on school staff (MH-3557: qualifications in primary and in secondary schools, assessment and promotion, internship and professional examination, norm of work,
   pedagogical supervision; text in `scripts/corpus/zp_school_staff_norms.txt` and `zp_school_staff_qualifications_norms.txt`) follow the MH-3013 rule for lists of qualifications: one norm per numbered
   point, the subject in English and as printed, every qualification as printed in `action`, the point's number and the field of work in the conditions, and a `covered` record. A point whose
