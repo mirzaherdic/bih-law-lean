@@ -147,6 +147,11 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A definition that names a class of persons** ('sistem edukacije samofinansirajućih studenata', the law čl. 3 tač. lll; BIH-4103, proved once): it may limit who takes part, or only give a meaning. Look for an article that uses the term to
   regulate access or payment. A bylaw's 'ako za to postoje uslovi' is an `OpenTerm`.
 
+- **Seats of a school board the founder 'bira'** (Kanton 10 primary law čl. 84, secondary law čl. 60, against framework law čl. 51 st. 3; MH-3703, BIH-4279, 4280, rejected): words that say who chooses a member do not say whom the member represents, where
+  another paragraph of the article names the local community among the groups. The founder can give it a seat. An inference: prove both seats as the founder's own as a control. It does not reach seats tied to a structure ('predstavnik osnivača', BIH-0785, 0787).
+- **A certificate issued 'u roku sedam dana od … obavijesti o upisu' against a fine for enrolling without it** (Kanton 10 čl. 42, 44, 95; MH-3703, BIH-4281, rejected): the days are the last ones for issuing it, not the first, where the law owes it to a pupil
+  who is moving. An inference: prove the certificate that exists only after the enrolment as a control.
+
 ### A cantonal law that bars criminal proceedings
 
 Decided in MH-1985 on weapons handed in voluntarily (BIH-2776, 2777, 2778, proved once):
