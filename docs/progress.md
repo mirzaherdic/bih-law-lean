@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3496 · Extracted the norms of the Zapadnohercegovački kanton research law 7/98 (132) and its rulebooks on the register of research organisations 22/15 (51) and the classification of sciences 14/17 (65); leads documented; search filed as MH-3644.
 - 2027-01-02 · MH-3508 · Extracted 427 norms of the seven HNK bylaws on higher education, scholarships and the education inspectors' card, every paragraph and item read; check_norms.py takes forms such as 'Obrazac UVUR-1'; candidate search filed as MH-3647.
 - 2027-01-02 · MH-3466 · RS rulebook on the Register of secondary schools 70/23: not ingested, recorded as unavailable. The Wayback Machine refused the one request for the Ministry's copy (HTTP 429), vladars.rs timed out, web search found no other copy, and the RS electronic register lists it as in force but not free. No retry or extraction issue.
 - 2027-01-02 · MH-3480 · Kanton Sarajevo: searched the norms for higher education 41/26 and the co-financing law 17/24; candidates BIH-4102 (groups of 50 against the one-teacher limit) and BIH-4103 (distance study), one schedule (ks-nvo-21).

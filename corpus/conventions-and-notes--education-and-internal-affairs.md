@@ -29,6 +29,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | Cantonal education laws of Kanton 10 / Hercegbosanska županija (MH-229 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | The Kanton 10 / Hercegbosanska županija preschool, adult education, recognition, education inspection and research laws (MH-827 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | The Srednjobosanski kanton rulebook on the assessment of secondary school pupils (MH-2137; canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| The research law of Zapadnohercegovački kanton and its rulebooks on the register and on the classification of sciences (MH-3496; 7/98, 22/15, 14/17) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Cantonal education laws of Kanton Sarajevo (MH-220 …) | `conventions/education--cantons-ks-tk.md` |
 | Cantonal preschool and adult education laws of Kanton Sarajevo (MH-808 …) | `conventions/education--cantons-ks-tk.md` |
 | Textbook, scientific research and student organisation laws of Kanton Sarajevo (MH-874 …) | `conventions/education--cantons-ks-tk.md` |

@@ -310,3 +310,8 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   value keys: `count_per_half_year` / `_min`, `count_per_day_max`, `count_per_week` / `_max`, `count_consecutive`, `lessons_per_year` / `_above`,
   `lessons_per_week_min` / `_max`, `minutes_max` / `_above`, `written_tests_per_half_year_min`, `oral_tests_per_half_year_min`, `deadline_weeks`,
   `deadline_days_before`, `deadline_teaching_days_before`, `deadline_months_before`, `grades_completed`, `grade_min` / `_max`.
+- The research law of Zapadnohercegovački kanton and its rulebooks on the register and on the classification of sciences (MH-3496; 7/98, 22/15, 14/17) use the MH-827
+  research addressees with `ministry (Ministarstvo prosvjete, znanosti, kulture i športa Županije Zapadnohercegovačke)` in the law and the MH-211 name in the rulebooks.
+  'Područje' is area, 'polje' field, 'grana' branch. Register: `research organisation (znanstvena organizacija)`, `applicant for entry in the Register (…)`, `expert commission (stručno
+  povjerenstvo)`, `person keeping the Register (čl. 10)`. Classification: one `definition` norm per area (čl. 2) and per field (čl. 3, area N is `st. N`), the branches as
+  printed in `action`, `count_branches`. Fines in DEM: `fine_min_dm` / `fine_max_dm`.

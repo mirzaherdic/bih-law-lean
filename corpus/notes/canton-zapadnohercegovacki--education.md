@@ -42,3 +42,15 @@ Recipe `scripts/corpus/zzh_school_rulebooks.py`; the misprints kept are in each 
   (čl. 22: the day it was posted on the notice board).
 - **School boards.** Item d) of čl. 2 as first published (elected officials and holders of public office excluded) was deleted by 13/18
   a week after adoption; items d) and e) are the former e) and f). 'čl. 2 tač. d' of 12/18 is another rule than today's.
+
+## Research law and its rulebooks (MH-3496)
+
+Acts: `canton-zapadnohercegovacki/zakon-o-znanstvenoistrazivackoj-djelatnosti`, `canton-zapadnohercegovacki/pravilnik-o-postupku-utvrdjivanja-uvjeta-sadrzaju-i-nacinu-vodjenja-registra-znanstvenih-organizacija`, `canton-zapadnohercegovacki/pravilnik-o-klasifikaciji-znanstvenih-podrucja-polja-i-grana`
+
+- The law (7/98) has nearly the same words as that of Kanton 10 (5/99), compared word for word: it splits čl. 13, 16, 20, 30 and 36 into more
+  paragraphs (so čl. 46 cites paragraphs that exist here), asks in čl. 24 st. 2 for papers from the 'područje' of the doctorate (Kanton 10: 'polje'), and fines in DEM.
+- Čl. 28 st. 2 'može se sklopiti najdalje do kraja kalendarske godine u kojoj … navršava 70 godina' can set the last day for concluding the
+  contract or its longest duration; it names the 'znanstveni suradnik', st. 1 the 'znanstveni savjetnik'. Both doubts are conditions of the norm.
+- Register rulebook: passive clauses are addressed to the Ministry (čl. 4) or the person keeping the Register (čl. 10), with a condition. The form repeats
+  čl. 8 row by row and has no norms of its own; čl. 9 st. (4) describes it. Čl. 7 does not say from when the 15 days run.
+- Classification: čl. 3 is cited by area (`st. 1` to `st. 8`); fields 8.1 to 8.3 and 8.5 list sciences without marks, 8.4 nothing.

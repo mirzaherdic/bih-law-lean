@@ -187,6 +187,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Preschool, adult education, recognition and education inspection laws (MH-795) | `notes/canton-zapadnohercegovacki--education.md` |
 | Textbook law (MH-865) | `notes/canton-zapadnohercegovacki--education.md` |
 | Rulebooks on assessment, supervision and school boards (MH-3188) | `notes/canton-zapadnohercegovacki--education.md` |
+| Research law and its rulebooks (MH-3496) | `notes/canton-zapadnohercegovacki--education.md` |
 | Rulebooks on school workload, registers, textbooks, adult, higher and vocational education (MH-3189) | `notes/canton-zapadnohercegovacki--education-bylaws.md` |
 | Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji sa djecom (MH-3307) | `notes/canton-zapadnohercegovacki--social-protection.md` |
 | Families with children; supplementary rights of veterans (MH-3308) | `notes/canton-zapadnohercegovacki--social-protection.md` |
