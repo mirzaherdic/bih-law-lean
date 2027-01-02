@@ -3,7 +3,7 @@
   "title": "Reactivating a deactivated firearm in Srednjobosanski kanton: fine of 100–500 KM (Zakon o nabavci, držanju i nošenju oružja i municije čl. 73 st. 1 tač. c with čl. 27 st. 8) vs 50–500 KM (čl. 74 st. 1 tač. e with čl. 29 st. 12)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -61,11 +61,16 @@
       "quote": "Ne smije se osposobljavati vatreno oružje koje je onesposobljeno za upotrebu."
     }
   ],
-  "explanation": "Formalized and proved once in MH-3880 (BihLaw.Findings.Bih2945.conflict, GenuineConflict). Who: the misdemeanour court and a natural person who makes a deactivated pistol fire again. Čl. 27 st. 8 and čl. 29 st. 12 are the same sentence, and the penal chapter punishes the breach of each with its own range. One prohibition is stated in two articles, so its breach is one misdemeanour (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act') and both ranges bound the one fine. Witness: a fine of 60 KM without mitigating circumstances, allowed by čl. 74 and below the minimum of čl. 73. Main objection: čl. 27 is about old and trophy weapons, and were its st. 8 limited to them, čl. 73 tač. c would be the special rule for them and nothing would collide for others (settled_if_old_weapons_only). Not taken, an inference: st. 7 writes 'Oružje iz stava (1)' where it means them, st. 8 'vatreno oružje' without more, and tač. c repeats that. Second: čl. 74 tač. e names other paragraphs of čl. 29 too; they are different rules, compared one by one; compared whole, tač. c would prevail (settled_if_compared_whole). Third: as two misdemeanours each range bounds its own fine (no_collision_if_two; FBiH Zakon o prekršajima čl. 24). Read as two duties only, the ranges share 100 to 500 KM (shared_range), the doubt weighed in BIH-0096. Mitigation (čl. 19) goes below both floors and is an exception of both. For legal persons čl. 75 st. 1 tač. d and f cite the same two paragraphs under one range, so nothing collides there.",
+  "explanation": "Proved in MH-3880 (BihLaw.Findings.Bih2945.conflict, GenuineConflict). Who: the misdemeanour court and a natural person who makes a deactivated pistol fire again. Čl. 27 st. 8 and čl. 29 st. 12 are the same sentence, and the penal chapter punishes the breach of each with its own range. One prohibition is stated in two articles, so its breach is one misdemeanour (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act') and both ranges bound the one fine. Witness: a fine of 60 KM without mitigating circumstances, allowed by čl. 74 and below the minimum of čl. 73. Main objection: čl. 27 is about old and trophy weapons, and were its st. 8 limited to them, čl. 73 tač. c would be the special rule for them and nothing would collide for others (settled_if_old_weapons_only). Not taken, an inference: st. 7 writes 'Oružje iz stava (1)' where it means them, st. 8 'vatreno oružje' without more, and tač. c repeats that. Second: čl. 74 tač. e names other paragraphs of čl. 29 too; they are different rules, compared one by one; compared whole, tač. c would prevail (settled_if_compared_whole). Third: as two misdemeanours each range bounds its own fine (no_collision_if_two; FBiH Zakon o prekršajima čl. 24). Read as two duties only, the ranges share 100 to 500 KM (shared_range), the doubt weighed in BIH-0096. Mitigation (čl. 19) goes below both floors and is an exception of both. For legal persons čl. 75 st. 1 tač. d and f cite the same two paragraphs under one range, so nothing collides there. Cross-check (MH-3978): certified. The second formalization (BihLaw.Findings.Bih2945CrossCheck.conflict, committed before the first module was opened) proves the same conflict: a natural person, a deactivated firearm made fit for use, one misdemeanour, čl. 73 as a duty to stay within 100 to 500 KM against čl. 74 as the power to fine from 50 KM, a fine of 60 KM, the same conditions on both sides. It found the same three objections on its own and answers them alike (settled_if_collections_only, settled_if_list_whole, no_collision_if_two). On the first it adds st. 5 of čl. 27, which like st. 7 names the weapons held under the approval where it means only them. Differences, none of which removes the collision: (1) mitigation is an exception of both ranges in the first and a condition of both in the second; the witness has none. (2) The second counts in fening, the first in KM. (3) 'Old or trophy' is a feature of the weapon in the first; in the second it is whether the weapon is held under the approval of čl. 27. The reference of čl. 74 tač. e to st. 12 was checked against the amendments: 10/22 added only st. 13 after it, so the number did not shift.",
   "found_in": "MH-1680",
   "found_at": "2026-12-25",
   "lean": {
     "module": "BihLaw.Findings.Bih2945",
-    "theorem": "BihLaw.Findings.Bih2945.conflict"
+    "theorem": "BihLaw.Findings.Bih2945.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2945CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2945CrossCheck.conflict",
+      "issue": "MH-3978"
+    }
   }
 }

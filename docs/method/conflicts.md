@@ -136,8 +136,10 @@ So too an article that ends a right at the age limits of another and leaves out 
 No words decide; the finding stays a `candidate`, also after a cross-check.
 So too a definition with several grounds against 'samo' on one of them (FBiH veterans' law čl. 3 st. 1, 9 st. 3, illness and wound; MH-3950, BIH-2691, proved twice): prove the one ground alone, the 'samo' confined to its own ground, and the 'samo' as a limit.
 
-**One thing in two classes, one banned 'osim ako ovim zakonom nije drugačije propisano'** (a weapon in categories A and B; MH-1987, BIH-2783, proved once): whether the rule on the other class is such a provision decides the pair. Look for provisions that
-allow the banned class by name. An inference: prove the pair settled by the proviso as a control.
+**One thing in two classes, one banned 'osim ako ovim zakonom nije drugačije propisano'** (a weapon in categories A and B; MH-1987, MH-3978, BIH-2783, proved once, BIH-2956, proved twice): whether the rule on the other class is such a provision decides the pair. Look for provisions that
+allow the banned class by name. An inference: prove the pair settled by the proviso as a control. Without words that decide, the finding stays a `candidate`, also after a cross-check.
+**Without such a proviso** (a weapon in categories B and C, Srednjobosanski kanton čl. 7; MH-3978, BIH-2949, certified): the rules on the two whole categories cross. See what the wider item would keep if the narrower description took its weapons out: almost
+nothing there, and the act writes 'osim onog navedenog' where one category gives way.
 
 **A duty to hand a thing to an authority and a duty to apply for its registration** (weapons law of Kanton Sarajevo čl. 85, 86; MH-2046, BIH-2925, rejected) can both be kept unless 'predati' means giving it up for good. See how the act uses the word:
 where it means that, it may add 'na uništenje', 'bez prava na naknadu'. An inference: prove the giving up as a control.
