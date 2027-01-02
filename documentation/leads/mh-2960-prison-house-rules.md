@@ -40,7 +40,7 @@ item 19) and the 'visina' of the annual rest (79 st. 3). A rule inside that room
 | BIH-4248 | Ze 193, 7/14 čl. 176 st. 1 | juvenile prison inside a prison for adults |
 | BIH-4249 | Ze 74 st. 5 | return to a sender who is not named |
 
-Certify: MH-3682 (BIH-4228 to 4232, all proved once), MH-3683 (4233 to 4236), MH-3684 (4237 to 4241), MH-3685 (4243 to 4246), MH-3686 (4247 to 4249). BIH-4242 is a gap,
+Certify: MH-3682 (BIH-4228 to 4232, all proved once), MH-3683 (4233 to 4236, all proved once), MH-3684 (4237 to 4241), MH-3685 (4243 to 4246), MH-3686 (4247 to 4249). BIH-4242 is a gap,
 which stays a candidate.
 
 ## Decided in MH-3684

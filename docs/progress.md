@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3683 · Prison house rules against the FBiH law on the execution of sanctions: BIH-4233 (firearms against resistance), 4234 (solitary confinement), 4235 and 4236 (untidy bed as a light breach) proved once; cross-check filed.
 - 2027-01-02 · MH-3746 · Certify Zeničko-dobojski kanton against FBiH laws: BIH-4329 (newcomer mother's cash aid), 4330 (maintenance payment in foster care), 4331 (father on leave by agreement), 4332 (newcomer employed mother) proved once; BIH-4334 (priority in employment of the close family) rejected with a theorem.
 - 2027-01-02 · MH-3745 · BIH-4325 to 4328 (Zeničko-dobojski kanton social protection law against FBiH 36/99: fixed amount of the permanent allowance, property, car or business, training over four years) proved once; BIH-4328 narrowed to the four years; cross-check filed
 - 2027-01-02 · MH-3744 · Certified once BIH-4318, 4319, 4321, 4322, 4323 (Posavina Canton: placement of a child, veterans' law against FBiH law); controls for every competing reading; 4322 and 4323 stay candidates
