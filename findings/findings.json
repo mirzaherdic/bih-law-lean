@@ -240390,10 +240390,14 @@
         "quote": "Korisniku prava, osuđenom pravomoćnom sudskom presudom na kaznu zatvora u trajanju od šest mjeseci i duže, ne pripadaju ta prava za vrijeme dok se nalazi na izdržavanju kazne."
       }
     ],
-    "explanation": "Who: a beneficiary sentenced to exactly six months, in prison. The federal law stops the rights during the sentence. The cantonal law stops them only for a longer sentence, and its čl. 170 has rights last while their conditions exist, so here they go on. Doubts: (1) the continued payment is drawn from silence (a contrario) and čl. 170; (2) the canton may extend rights (60/23 čl. 4), and paying through the sentence could be read as such an extension. One boundary value, hence low. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+    "explanation": "Who: a beneficiary sentenced to exactly six months, in prison. The federal law stops the rights during the sentence. The cantonal law stops them only for a longer sentence, and its čl. 170 has rights last while their conditions exist, so here they go on. Doubts: (1) the continued payment is drawn from silence (a contrario) and čl. 170; (2) the canton may extend rights (60/23 čl. 4), and paying through the sentence could be read as such an extension. One boundary value, hence low. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Proved once in MH-3775 (Bih4359.conflict), as its twin BIH-4463 for West Herzegovina. The cantonal side does not rest on an argument a contrario alone: čl. 107 gives the allowances, čl. 123 has them paid monthly and čl. 170 lets them last while their conditions exist, and čl. 126 st. 1 is an exception that begins above six months. Taken only as two bars, the articles would not clash (bars_do_not_clash). The laws part at no other length of the sentence (collide_length). Two readings stay open and no clause decides them. (1) Leaving the allowance to the prisoner may be a widening of the rights under 60/23 čl. 4; then the federal rule gives way (settled_if_widening). Against it: čl. 14 has no word on another rule of a canton, and čl. 56 orders the cantons to align their rules. (2) The cantonal chapter may speak only of allowances of the canton's own: 60/23 čl. 11 st. 2 has the federal ones exercised 'po ovom zakonu', and cantonal čl. 122 st. 1 refuses its rights to whoever meets the conditions under other rules; then the federal bar does not reach them (no_collision_if_separate), as in BIH-4354. The proof reads the chapter as regulating the allowances 60/23 names.",
     "status": "candidate",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4359",
+      "theorem": "BihLaw.Findings.Bih4359.conflict"
+    }
   },
   {
     "id": "BIH-4360",
@@ -240431,9 +240435,10 @@
       }
     ],
     "explanation": "Who: the centre that pays the benefits of a victim in custody on a war crimes charge, whose spouse he maintains. Čl. 126 st. 2 covers custody on any charge and has half paid to the family; čl. 127 st. 2 covers the named charges, in custody or free, and stops payment. Neither case contains the other, so specialis does not order them; same law, same date. Main doubt, as in the federal twin BIH-2596: čl. 127 st. 2 may forbid payment only to the accused person and leave the family's half. Against it: the family of an accused who is free would then get nothing. Treat as BIH-2596 is treated. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "rejected_reason": "No collision: one payment honours both articles (theorem BihLaw.Findings.Bih4360.not_genuine, proved in MH-3775), as in the twins BIH-2596 and BIH-4465. Čl. 127 st. 2 stops payment to the persons under criminal proceedings ('Licima … ne uplaćuju se'); čl. 126 st. 2 orders half paid to the members of the family the person maintains. Half to the family and nothing to the person meets both. This is an inference from the words, not a clause. For it: the dative names the recipient, as in 60/23 čl. 13 st. 4; čl. 127 st. 1 takes the rights from family members only when they themselves are convicted, so the article follows each person's own charge; čl. 126 st. 2 covers custody whatever the charge; and the FBiH veterans' law (33/04) čl. 37 st. 2 pays half to the family in custody precisely where the charge is for the crimes that exclude the right. That the family of an accused at liberty gets nothing is a difference, not a contradiction. The reading not taken, a stop of the benefits whoever receives them, is the control conflict_if_full_stop. The text is read as it stands in the corpus; the amending law 2/06 was not found."
   },
   {
     "id": "BIH-4361",
@@ -240616,7 +240621,7 @@
         "quote": "Rok iz stava (1) ovog člana ne odnosi se na osobe kod kojih je oštećenje organizma nastalo kao posljedica zaostalog ratnog materijala nakon završetka rata."
       }
     ],
-    "explanation": "Čl. 131 st. 1 binds everyone hurt in the circumstances of čl. 103 st. 1 and 2, and point 3 of that paragraph covers explosions of leftover material after the war, with no end date. The period runs from the entry into force of the law published in 9/02. A person hurt in 2010 was bound to file in 2002 the records of a treatment that had not happened. The federal law saw the case: its own deadline does not apply to these victims. Doubt: the three months may be read as meant only for persons hurt before the law; the text makes no such difference. 60/23 čl. 20 st. 2 now gives the way out for federal rights, but does not change the cantonal duty. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+    "explanation": "Čl. 131 st. 1 binds everyone hurt in the circumstances of čl. 103 st. 1 and 2, and point 3 of that paragraph covers explosions of leftover material after the war, with no end date. The period runs from the entry into force of the law published in 9/02. A person hurt in 2010 was bound to file in 2002 the records of a treatment that had not happened. The federal law saw the case: its own deadline does not apply to these victims. Doubt: the three months may be read as meant only for persons hurt before the law; the text makes no such difference. 60/23 čl. 20 st. 2 now gives the way out for federal rights, but does not change the cantonal duty. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Proved once in MH-3775 on the letter of the article (Bih4365.defect : ImpossibleDuty). To the letter the duty cannot be met exactly when the person was hurt after the last day (impossible_iff). The issue 9/02 is not in the corpus, so the day of entry into force is not known; the result is the same whatever it was (defect_any_day). Open question: which reading of čl. 131 st. 1 holds. (1) To the letter, one last day for everyone hurt in the circumstances of čl. 103 st. 1 and 2; for it speak the words, which name both paragraphs whole, and the gazette number. (2) The last day is meant only for persons hurt before the law (not_defect_if_hurt_before); for it speaks a transitional sense, as in čl. 187; against it, the article stands among the rules on procedure and not among the transitional ones. (3) For later injuries the three months run from the injury (not_defect_if_from_injury), as the sister law of West Herzegovina says in its article on the same duty (čl. 149: 'a osobe iz članka 128. stavak 1. točka 3. i 4. u roku od 3 (tri) mjeseca od dana nastanka povrede', the same two items) and this one does not; the missing words may be an oversight, but the reader cannot put them in. No words decide. Who is still bound: cantonal čl. 122 st. 1 may leave victims of leftover material to 60/23 since 2024; a victim of a terrorist attack after the war (čl. 103 st. 1 item 4), whom 60/23 čl. 8 and 10 do not cover, is bound by the cantonal article alone, and the duty is as impossible for them (defect_attack).",
     "status": "candidate",
     "found_in": "MH-3290",
     "found_at": "2027-01-02",
@@ -240624,6 +240629,10 @@
       "duty_norm": 1,
       "situation": "a person loses a leg in a mine explosion in 2010 and then applies for recognition as a civilian victim of war",
       "why_impossible": "the last day for filing the records fell in 2002, three months after the law of 9/02 entered into force, before the injury and the treatment the records describe"
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4365",
+      "theorem": "BihLaw.Findings.Bih4365.defect"
     }
   },
   {
@@ -240661,7 +240670,7 @@
         "quote": "Lična invalidnina određuje se u mjesečnom novčanom iznosu prema grupi tjelesnog oštećenja iz člana 105. ovoga zakona"
       }
     ],
-    "explanation": "Čl. 103 makes a victim of everyone with damage 'od najmanje 60%'; čl. 105 sorts by five exact percentages and čl. 108 gives an amount per group. A finding of 65 % meets čl. 103 and no group. The twin of BIH-2598 in the federal law, with the same doubts: totals may in practice always be tens, and the natural reading is that a group reaches up to the next. Low: a drafting slip with a ready reading. Candidate only: a gap has no proof predicate. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+    "explanation": "Čl. 103 makes a victim of everyone with damage 'od najmanje 60%'; čl. 105 sorts by five exact percentages and čl. 108 gives an amount per group. A finding of 65 % meets čl. 103 and no group. The twin of BIH-2598 in the federal law, with the same doubts: totals may in practice always be tens, and the natural reading is that a group reaches up to the next. Low: a drafting slip with a ready reading. Candidate only: a gap has no proof predicate. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Examined in MH-3775: left a candidate, as BIH-2598. The rules on finding the percentage do not close the gap. Čl. 132 st. 1 sends to the rules for war invalids: for several damages the greatest one is raised 'za 10% do 30%' (41/04 čl. 4 st. 1), or by up to 20 (Lista invaliditeta 63/21 čl. 6), with no rule that the result ends in a multiple of ten. Čl. 105 st. 2 narrows the case: where the damages come from different circumstances, the group follows the greatest single one and no total is formed. The case of 65 % so needs several damages from one event, or a single damage for which a list gives a range. The doubts stand: in practice percentages may always be set in tens, and a group may be read as reaching up to the next.",
     "status": "candidate",
     "found_in": "MH-3290",
     "found_at": "2027-01-02",
@@ -240671,7 +240680,9 @@
       "situation": "bodily damage found at 65 %",
       "searched": [
         "SBK Zakon o socijalnoj zaštiti čl. 103 to 110, 132, 133, 138",
-        "FBiH Zakon o zaštiti civilnih žrtava rata čl. 18, 19, 23"
+        "FBiH Zakon o zaštiti civilnih žrtava rata čl. 18, 19, 23",
+        "FBiH Pravilnik o utvrđivanju procenta vojnog invaliditeta 41/04 čl. 1 to 12 (the rules for war invalids to which SBK čl. 132 st. 1 sends; its amendments 17/13 and 34/18 were not found)",
+        "FBiH Lista invaliditeta 63/21 čl. 1 to 12"
       ],
       "not_discretion": "The percentage is found by the commission, but no provision lets it or the centre choose the group: čl. 105 ties the group to the percentage and čl. 108 the amount to the group."
     }

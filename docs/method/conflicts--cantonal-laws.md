@@ -73,7 +73,7 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **Articles an amendment puts into a range another article names ('100. do 103.')** (Unsko-sanski kanton čl. 101b, 107; MH-3738, BIH-4289, proved once): one act, so the later date does not decide. The old range, the inserted article as a complete rule of its
   own, and the older rule compared for the new right alone give three results. Prove each; without words that decide, the finding stays a `candidate`.
 
-- **A cantonal rule on a federal right that is milder than the federal bar** (West Herzegovina, 60/23 čl. 4, 14 st. 1; MH-3967, BIH-4463, proved twice): whether leaving the right is one of the widenings čl. 4 leaves to the cantons is open, and no clause
+- **A cantonal rule on a federal right that is milder than the federal bar** (West Herzegovina, 60/23 čl. 4, 14 st. 1; MH-3967, BIH-4463, proved twice; Srednjobosanski kanton, MH-3775, BIH-4359, proved once): whether leaving the right is one of the widenings čl. 4 leaves to the cantons is open, and no clause
   decides. Prove both; the finding stays a `candidate`. It does not reach a rule that gives less (BIH-4455) or only names another payer or recipient (BIH-4459, 4460, certified). Read a federal amount as a floor there: cantons may give more.
 
 - **A cantonal paragraph 'pravo … imaju osobe koje ispunjavaju uvjete iz članka …' after one that opens the same place to more persons ('mogu ostvariti')** (West Herzegovina čl. 70, a place in a social care institution; MH-3970, BIH-4470, proved

@@ -256,8 +256,8 @@ second limit and no leave at any time of the year, or the first limit would stop
 ## Nothing paid to the accused, half paid to the family
 
 'Osobi … ne isplaćuju se novčana primanja' while proceedings for a war crime last, against half of the benefits paid to the family during custody (FBiH law on civilian victims of war čl. 13 st. 4, 14 st. 2; MH-3068, BIH-2596, rejected): two recipients, so one
-payment honours both. An inference: prove the full stop, whoever receives, as a control. Decided alike for West Herzegovina Canton (MH-3789, BIH-4465). The same pair stands in
-BIH-2584 (13/25 čl. 22 st. 4, 23 st. 2; MH-3067, rejected alike) and in BIH-4360: read there whether the words name the recipient.
+payment honours both. An inference: prove the full stop, whoever receives, as a control. Decided alike for West Herzegovina Canton (MH-3789, BIH-4465), Srednjobosanski kanton (MH-3775, BIH-4360) and
+BIH-2584 (13/25 čl. 22 st. 4, 23 st. 2; MH-3067). Read in each text whether the words name the recipient.
 
 ## The FBiH law on persons with disabilities beside itself and older laws
 

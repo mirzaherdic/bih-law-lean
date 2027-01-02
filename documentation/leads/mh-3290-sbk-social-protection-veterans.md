@@ -47,6 +47,8 @@ administrative procedure (by words); state discrimination law (čl. 2, 5, 6), ge
 
 Proved once in MH-3779: BIH-4378 to 4381. For 4378 (property or claim), 4379 (right or payment) and 4380 (*lex specialis* within the act) both readings are proved; they stay candidates. Proved twice in MH-3981: BIH-4381 certified, the other three stay candidates.
 
+Decided in MH-3775: BIH-4359 and 4365 proved once (both rest on readings no words decide), BIH-4360 rejected as its twins BIH-2596 and 4465, BIH-4366 left a candidate as BIH-2598 (a gap has no predicate).
+
 ## Leads of the issue and how they ended
 
 - **Group IV twice, no VI (SOC čl. 105, 108)**: a misprint of the web copy, mechanical. The gap between the groups (65 %) is the last candidate on the civilian victims' chapter.
