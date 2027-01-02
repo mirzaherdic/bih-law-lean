@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2150 · Cross-check certifies BIH-1964 (review of a harmful but lawful decision, Unsko-sanski kanton) and BIH-1965 (preschool and primary education suspended as municipal competences)
 - 2027-01-02 · MH-2194 · Cross-check certifies BIH-2384 (two fine ranges for one omission) and BIH-2385 (a producer without a licence: may or must be disconnected) of the FBiH electricity law and its general conditions; BIH-2386 and BIH-2387 proved twice, stay candidates (readings the text leaves open)
 - 2027-01-02 · MH-2195 · Cross-check certifies BIH-2390, 2391, 2392, 2393 (federal temporary electricity connection against the cantonal bans of ZDK, Posavina, TK, USK) and BIH-2394 (inhabited dwelling, BPK against the federal law)
 - 2027-01-02 · MH-2118 · FBiH fire protection law: BIH-3038 (who prescribes for extinguisher firms), BIH-3043 (who pays for an owner's water), BIH-3046 and BIH-3047 (two inspectorates over one place) proved once, stay candidates; rule on two inspectorates in docs/method/conflicts--two-decisions.md; cross-check filed

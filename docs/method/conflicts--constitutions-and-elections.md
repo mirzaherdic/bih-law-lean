@@ -122,6 +122,8 @@ Decided in MH-2689 on 49/06 čl. 58 st. 2 against čl. V.2 of the FBiH Constitut
 
 - **'Može prenijeti …, a dužan je to učiniti ako …'** leaves the canton free to keep the power outside the case named. An inference: prove as a control that nothing collides if 'može' only empowers.
 - **The Constitutional Court of FBiH applies čl. 58 to 60 against a canton** (U-14/09, 12. 10. 2010) without discussing čl. III.4 or V.2. That names a norm to apply and does not settle the pair.
+- **A cantonal law that suspends such a transfer** (Unsko-sanski kanton čl. 99 st. 2; MH-2150, BIH-1965, certified): prove the conflict also for a municipality whose majority is not the canton's. There čl. V.2 st. 2
+  orders the transfer too, so the doubt of BIH-2281 does not reach it. 'Osim u slučajevima … utvrđenim ustavom i zakonom' (čl. 8 st. 2) does not take in the canton's own law: an inference, prove the other reading as a control.
 
 ## A judge's pay stopped after a conviction at first instance
 
