@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3981 · Cross-check of BIH-4378 to 4381, all proved twice: BIH-4381 certified; BIH-4378 (property or claim), 4379 (right or payment) and 4380 (priority and proviso within the act) stay candidates, readings open
 - 2027-01-02 · MH-1973 · Certify: BIH-2731, 2732, 2733 (FBiH environmental law) proved once; BIH-2734 rejected (two notice duties, two misdemeanours); BIH-4596 (closing of a plant) added and proved once
 - 2027-01-02 · MH-1975 · Certify FBiH Zakon o vodama within itself: BIH-2741, 2742 proved once (stay candidates); BIH-2743, 2744, 2747 rejected with theorems; three reading rules in conflicts.md
 - 2027-01-02 · MH-1976 · Rejected BIH-2745 (environment law čl. 147 and the later date settle it) and BIH-2746 with its flood-works twin (the narrower item of čl. 139 prevails), each proved in Lean; no cross-check needed.
