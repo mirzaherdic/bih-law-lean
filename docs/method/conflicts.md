@@ -146,6 +146,9 @@ One article of a law says that a matter is laid down by another law ('Odredbama 
 
 - **Look for such an article before certifying**, and read the law's own rule with it: write the reference as an `Exception` where the rule keeps a field of its own beside it. It is no clause 'osim ako', so an
   inference: say so and prove the conflict without the reference as a control.
+- **A right gained 'pod uslovima i na način propisan' another law** (FBiH war honours law čl. 13 st. 1, 16; MH-3083, BIH-2977, rejected): that law's article on the day from which the right is gained comes with the reference, and the
+  first law's own rule on the first day keeps its other benefits. An inference: prove the conflict without the reference as a control. It does not reach the return of sums paid, for which čl. 17 st. 5 names a third law (BIH-2978, proved
+  once): there prove the rule for the pension alone, compared with all benefits, and for the supplement only; without words that decide, the finding stays a `candidate`.
 - **Not where the reference would empty the rule**: then the law says two things, and the conflict stays, with the other reading as a control.
 - **A clause that only asks for conformity** ('prijem, raspoređivanje i prestanak rada … vrši se u skladu sa zakonima', collective agreement 14/25 čl. 8; MH-2745, BIH-2620, proved twice): it may be such a reference or only repeat that
   the lower act must keep to the laws, and no clause decides. Prove both; the finding stays a `candidate`.

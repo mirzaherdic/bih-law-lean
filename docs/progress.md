@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3083 · BIH-2978 proved once (stays a candidate, cross-check filed); BIH-2977 rejected (čl. 13 of the war honours law sends the gaining of the pension to the pension law) and BIH-2979 rejected (the later federal income limit prevails, as BIH-2819)
 - 2027-01-02 · MH-3082 · BIH-2973, 2974 and 2980 (FBiH law on the early retirement of veterans) proved once; BIH-2975 and 2976 rejected with a proof
 - 2027-01-02 · MH-2940 · BIH-3967 to 3970 proved once (war crimes bars of Kanton 10 and Posavina against the election law; founding of the municipal courts of HNK and the cantonal court of ŽZH); cross-check filed as MH-4015
 - 2027-01-02 · MH-3073 · Lista invaliditeta, two points for one condition: BIH-2645, 2647 and 2648 proved once, stay candidates; BIH-2646 rejected (the sentence on the worst case is special to the range)

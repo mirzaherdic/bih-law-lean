@@ -95,6 +95,7 @@ Decided in MH-2460 on the labour laws of two cantons:
   itself, or only add to it, and the prescribing may include conditions. No clause decides. Prove the readings as controls; the finding stays a `candidate`.
 - **'Ne utječe na … ostala prava' (war honours law čl. 11 st. 2) against an income test** (MH-3953, BIH-4406, proved twice): whether the supplement may be counted is open. Prove both; the finding stays a `candidate`. The same words stand in
   BIH-2819, 2979, 4296, 4302, 4346, 4405 and 4485: give them one answer, unless a text of their own decides.
+  Against a later *federal* income limit the later law prevails, since the conditions cross (MH-3083, BIH-2979, rejected, as BIH-2819 in MH-3081); that does not decide the pairs with a canton's law.
 
 - **A cantonal rule in the words of a federal article that was later replaced** (carry-over of appropriations, Bosansko-podrinjski kanton čl. 24 st. 3, FBiH budgets law čl. 58 st. 3; MH-2297, BIH-2499, certified): read the federal article as first
   published before asking whether the canton's term means the one the federal law now defines. Where the canton kept the older words and the amendment brought in another term with its own definition, it does not. An inference: prove the federal term as a control.

@@ -2,7 +2,7 @@
   "title": "Holder of a war honour whose employment ended and who claims the pension within three months: the right runs from the first day of the month after the claim (FBiH law on holders of war honours čl. 16) vs from the day after the insurance ended (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 106 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   "explanation": "Who: the Federal pension institute. Witness: a holder of a war honour of 57 with 36 years of service whose insurance ends on 10 March and who applies on 1 April. The pension is a right under the honours law (čl. 3 item 15, čl. 13), so čl. 16 gives it from 1 May; the pension insurance law gives it from 11 March. Priority: the honours law is special for these persons (čl. 16 is of 2005), the pension insurance law is later (2018) and general, so the two rules point opposite ways. Main doubt: čl. 13 st. 1, in its words of 29/22 and 6/26, sends to the pension insurance law for the 'conditions and manner'; if that includes the day the right begins, čl. 106 applies as part of the special rule of čl. 13 and čl. 16 is left with the supplement. Čl. 17 st. 2 shows that the law's common rules do name the right of čl. 13 where they mean it. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
   "found_in": "MH-1682",
   "found_at": "2026-12-25",
-  "id": "BIH-2977"
+  "id": "BIH-2977",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2977",
+    "theorem": "BihLaw.Findings.Bih2977.not_genuine"
+  },
+  "rejected_reason": "The honours law itself sends the gaining of this pension to the pension insurance law, proved in Lean (MH-3083): BihLaw.Findings.Bih2977.not_genuine. Its čl. 13 st. 1 gives the right to the old-age pension 'pod uslovima i na način propisan Zakonom o penzijskom i invalidskom osiguranju', and čl. 106 of that law says from when that right is gained ('stiče od …') and under which condition. So čl. 13 is an exception of čl. 16, and čl. 106 alone fixes the first day; čl. 16 keeps the monthly supplement (supplement_keeps_rule). This is an inference: čl. 13 does not say that it departs from čl. 16. The readings not taken: without that reference and with čl. 16 compared for this pension only, the earlier special rule meets the later general one and the conflict would be genuine (genuine_without_reference); without it, but with čl. 16 compared as written, for every right of the law, the conditions cross and the pension law of 2018 prevails (settled_compared_whole)."
 }

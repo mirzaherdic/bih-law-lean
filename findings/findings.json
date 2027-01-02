@@ -162068,7 +162068,7 @@
     "title": "Holder of a war honour whose employment ended and who claims the pension within three months: the right runs from the first day of the month after the claim (FBiH law on holders of war honours čl. 16) vs from the day after the insurance ended (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 106 st. 1)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -162102,7 +162102,12 @@
     "explanation": "Who: the Federal pension institute. Witness: a holder of a war honour of 57 with 36 years of service whose insurance ends on 10 March and who applies on 1 April. The pension is a right under the honours law (čl. 3 item 15, čl. 13), so čl. 16 gives it from 1 May; the pension insurance law gives it from 11 March. Priority: the honours law is special for these persons (čl. 16 is of 2005), the pension insurance law is later (2018) and general, so the two rules point opposite ways. Main doubt: čl. 13 st. 1, in its words of 29/22 and 6/26, sends to the pension insurance law for the 'conditions and manner'; if that includes the day the right begins, čl. 106 applies as part of the special rule of čl. 13 and čl. 16 is left with the supplement. Čl. 17 st. 2 shows that the law's common rules do name the right of čl. 13 where they mean it. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
     "found_in": "MH-1682",
     "found_at": "2026-12-25",
-    "id": "BIH-2977"
+    "id": "BIH-2977",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2977",
+      "theorem": "BihLaw.Findings.Bih2977.not_genuine"
+    },
+    "rejected_reason": "The honours law itself sends the gaining of this pension to the pension insurance law, proved in Lean (MH-3083): BihLaw.Findings.Bih2977.not_genuine. Its čl. 13 st. 1 gives the right to the old-age pension 'pod uslovima i na način propisan Zakonom o penzijskom i invalidskom osiguranju', and čl. 106 of that law says from when that right is gained ('stiče od …') and under which condition. So čl. 13 is an exception of čl. 16, and čl. 106 alone fixes the first day; čl. 16 keeps the monthly supplement (supplement_keeps_rule). This is an inference: čl. 13 does not say that it departs from čl. 16. The readings not taken: without that reference and with čl. 16 compared for this pension only, the earlier special rule meets the later general one and the conflict would be genuine (genuine_without_reference); without it, but with čl. 16 compared as written, for every right of the law, the conditions cross and the pension law of 2018 prevails (settled_compared_whole)."
   },
   {
     "title": "Holder of a war honour who gained the early pension with false data and drew it for five years: must return at most the last three years (FBiH law on holders of war honours čl. 17 st. 5 with the law on the rights of veterans čl. 56 st. 3) vs must return the sum received (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 134 st. 1)",
@@ -162148,16 +162153,20 @@
         "quote": "Dobitnik ratnog priznanja ili odlikovanja iz člana 2. stav (1) ovog zakona stiče pravo na starosnu penziju"
       }
     ],
-    "explanation": "Who: the beneficiary, and the Federal pension institute that fixes the sum to be returned (pension law čl. 134 st. 2). Witness: a pension under čl. 13 obtained with a false record of service and paid for five years. The honours law limits the return to the last three years; the pension insurance law asks for all of it, and its limitation (čl. 136: five years from the year in which the institute learns of the payment) takes nothing away here. The same clash arises for a person in good faith who had no right to the pension at all: čl. 56 st. 1 asks for a return only on the grounds it lists. Priority: the honours law is special and earlier (čl. 17 of 2005), the pension insurance law general and later (2018), so the rules point opposite ways. Doubts: (1) 'novčano primanje prema ovom Zakonu' may mean only the supplement; against it, čl. 13 gives the pension as a right of this law and čl. 17 st. 2 treats it together with the supplement; (2) 'na način propisan' in čl. 13 may bring in čl. 134 as well; (3) 'na teret nosioca osiguranja': these pensions are financed from the budget (čl. 13 st. 2) but paid by the institute. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "explanation": "Proved once in Lean (MH-3083, BihLaw.Findings.Bih2978.conflict : GenuineConflict), on a reading the text leaves open; see 'Readings'. Who: the beneficiary, and the Federal pension institute that fixes the sum to be returned (pension law čl. 134 st. 2). Witness: a pension under čl. 13 obtained with a false record of service and paid for five years. The honours law limits the return to the last three years; the pension insurance law asks for all of it, and its limitation (čl. 136: five years from the year in which the institute learns of the payment) takes nothing away here. The same clash arises for a person in good faith who had no right to the pension at all: čl. 56 st. 1 asks for a return only on the grounds it lists. Priority: the honours law is special and earlier (čl. 17 of 2005), the pension insurance law general and later (2018), so the rules point opposite ways. Readings: (1) The proof compares čl. 17 st. 5 for the pension of čl. 13 by itself. Compared as written, with the monthly supplement, its conditions cross with those of čl. 134 and the later pension insurance law prevails (settled_compared_whole); čl. 17 st. 5 does not name the pension. (2) 'Novčano primanje prema ovom Zakonu' may mean only the supplement, and then nothing collides (no_collision_if_supplement_only); against it, čl. 13 gives the pension as a right of this law and čl. 17 st. 2 names it together with the supplement. (3) 'Na način propisan' in čl. 13 may bring in čl. 134 as well, and then nothing collides (no_collision_if_reference_covers_return); against it, čl. 13 speaks of how the right is gained, and for the return čl. 17 st. 5 names another law, the one on the rights of veterans. This differs from BIH-2977, where the pension law's article is itself on gaining the right. (4) 'Na teret nosioca osiguranja': the means come from the budget (čl. 13 st. 2), but the budget gives them to the institute to cover its obligations (pension law čl. 129 st. 1 item a), so the payment is read as the institute's. No clause decides (1) to (3), so the finding stays a candidate. Payments that all fall in the last three years are returned in full under both laws (no_collision_within_three_years). Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
     "found_in": "MH-1682",
     "found_at": "2026-12-25",
-    "id": "BIH-2978"
+    "id": "BIH-2978",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2978",
+      "theorem": "BihLaw.Findings.Bih2978.conflict"
+    }
   },
   {
     "title": "Family of a holder of a war honour whose income passes the limit for the child allowance only with the monthly supplement: the supplement does not affect other rights (FBiH law on holders of war honours čl. 11 st. 2) vs benefits under the rules on veterans' protection are counted in the income (FBiH law on support to families with children čl. 5 st. 3 item c, čl. 13 st. 1 item a)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -162191,7 +162200,12 @@
     "explanation": "Who: the social protection service that decides on the child allowance. Witness: a child of a killed holder of a war honour receives the supplement (honours law čl. 6 st. 2); without it the family's income per member is below 40 % of the lowest wage, with it above. The law on support to families counts the supplement and refuses the allowance; the honours law says that the supplement does not affect the other rights of the holder and the family. The honours law belongs to the rules on veterans' protection: its čl. 3 speaks of 'drugim propisima iz oblasti boračko-invalidske zaštite', and the control law 82/09 čl. 1 lists it there. Priority: the conditions cross (most families have no supplement; the supplement meets many other rights). The law of 2022 is later than that of 2005, which may settle the pair by date: the same question as in BIH-2819, to be decided first and alike. Doubts: (1) čl. 11 st. 2 protects rights of 'lica iz člana 2'; the allowance is the child's right (čl. 12 st. 1), so the witness is a child who is itself a family member of čl. 2 st. 2; (2) 'ne utječe' may be read as addressed to rights already held. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
     "found_in": "MH-1682",
     "found_at": "2026-12-25",
-    "id": "BIH-2979"
+    "id": "BIH-2979",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2979",
+      "theorem": "BihLaw.Findings.Bih2979.not_genuine"
+    },
+    "rejected_reason": "Settled for the later law, proved in Lean (MH-3083): BihLaw.Findings.Bih2979.not_genuine (settled). Decided as BIH-2819 in MH-3081, where the same paragraph meets another later federal income limit. Both are federal laws without a clause on priority. The conditions cross: čl. 11 st. 2 of the honours law (in force 23. 12. 2005, never amended) is on every right under other rules, čl. 5 and 13 of the law on support to families with children (52/22, both articles written again by 58/24, in force 3. 8. 2024) on every family over the limit, with or without a supplement. So neither is special and the later law prevails; it lists the veterans' benefits among the income without leaving out the supplement. This is an inference from how the scopes are compared: cut down to the child allowance and to the cases in which the supplement alone passes the limit, the earlier rule would be special and the conflict genuine (genuine_if_cut_down), but čl. 11 st. 2 does not name that allowance. If 'ne utječe' did not speak of income tests, or the allowance were no right of a person of čl. 2, nothing would collide either."
   },
   {
     "title": "Federal pension institute that denies the ministry insight into a case of early retirement of a veteran: fined 500–5.000 KM (FBiH law on early retirement of veterans čl. 21 st. 1 item 7) vs 2.000–10.000 KM (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 139 st. 1 item b)",

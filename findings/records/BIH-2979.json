@@ -2,7 +2,7 @@
   "title": "Family of a holder of a war honour whose income passes the limit for the child allowance only with the monthly supplement: the supplement does not affect other rights (FBiH law on holders of war honours čl. 11 st. 2) vs benefits under the rules on veterans' protection are counted in the income (FBiH law on support to families with children čl. 5 st. 3 item c, čl. 13 st. 1 item a)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   "explanation": "Who: the social protection service that decides on the child allowance. Witness: a child of a killed holder of a war honour receives the supplement (honours law čl. 6 st. 2); without it the family's income per member is below 40 % of the lowest wage, with it above. The law on support to families counts the supplement and refuses the allowance; the honours law says that the supplement does not affect the other rights of the holder and the family. The honours law belongs to the rules on veterans' protection: its čl. 3 speaks of 'drugim propisima iz oblasti boračko-invalidske zaštite', and the control law 82/09 čl. 1 lists it there. Priority: the conditions cross (most families have no supplement; the supplement meets many other rights). The law of 2022 is later than that of 2005, which may settle the pair by date: the same question as in BIH-2819, to be decided first and alike. Doubts: (1) čl. 11 st. 2 protects rights of 'lica iz člana 2'; the allowance is the child's right (čl. 12 st. 1), so the witness is a child who is itself a family member of čl. 2 st. 2; (2) 'ne utječe' may be read as addressed to rights already held. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
   "found_in": "MH-1682",
   "found_at": "2026-12-25",
-  "id": "BIH-2979"
+  "id": "BIH-2979",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2979",
+    "theorem": "BihLaw.Findings.Bih2979.not_genuine"
+  },
+  "rejected_reason": "Settled for the later law, proved in Lean (MH-3083): BihLaw.Findings.Bih2979.not_genuine (settled). Decided as BIH-2819 in MH-3081, where the same paragraph meets another later federal income limit. Both are federal laws without a clause on priority. The conditions cross: čl. 11 st. 2 of the honours law (in force 23. 12. 2005, never amended) is on every right under other rules, čl. 5 and 13 of the law on support to families with children (52/22, both articles written again by 58/24, in force 3. 8. 2024) on every family over the limit, with or without a supplement. So neither is special and the later law prevails; it lists the veterans' benefits among the income without leaving out the supplement. This is an inference from how the scopes are compared: cut down to the child allowance and to the cases in which the supplement alone passes the limit, the earlier rule would be special and the conflict genuine (genuine_if_cut_down), but čl. 11 st. 2 does not name that allowance. If 'ne utječe' did not speak of income tests, or the allowance were no right of a person of čl. 2, nothing would collide either."
 }
