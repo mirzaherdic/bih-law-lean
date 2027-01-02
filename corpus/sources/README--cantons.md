@@ -192,3 +192,4 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Županija Posavska: bylaws on families with children, veterans and social protection (MH-3277) | canton-posavski--social |
 | Tuzlanski kanton: bylaws on social protection and veterans not yet in the corpus (MH-3282) | canton-tuzlanski--social-protection |
 | Zeničko-dobojski kanton: bylaws on veterans' rights, maternity pay, health insurance, funeral costs (MH-3285) | canton-zenicko-dobojski--social-protection |
+| By-laws on veterans of Hercegovačko-neretvanski kanton, part 1 (MH-3292) | canton-hercegovacko-neretvanski--social-protection |

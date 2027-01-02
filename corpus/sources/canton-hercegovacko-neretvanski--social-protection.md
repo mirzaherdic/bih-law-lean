@@ -38,3 +38,21 @@ Tier 2, Pensions and social security (inventory `documentation/tier2/mh-2790.md`
 - Commercial and law-office copies turned up by the web search were not opened: they are no source.
 
 To try again: the static host from another network, or a new home for the Ministry's files on the `hnzk.ba` host.
+
+## By-laws on veterans of Hercegovačko-neretvanski kanton, part 1 (MH-3292)
+
+Recipe: `scripts/corpus/hnk_veterans_bylaws.py` (files, SHA-256 and notes in `hnk_veterans_bylaws_notes.py`). Read on 2027-01-02 from the same lists (`mbhnz-akti-4`, `-5`),
+Bosnian editions; each has a Croatian one beside it, not read.
+
+| Act | Gazette | File |
+|---|---|---|
+| Uredba o jedinstvenim kriterijima i pravilima za zapošljavanje branilaca | 1/24, 5/25, 6/26 | 1/24 a scan; 5/25, 6/26 and the unofficial consolidated text of 26. 5. 2026 with a layer |
+| Instrukcija o bližoj primjeni odredbi i kriterija vrednovanja | 8/26 | layer; the form of Prilog 1 is printed turned |
+| Pravilnik o ostvarivanju prava na stambeno zbrinjavanje | 12/25, item 558 | scan, turned by 180° |
+| Pravilnik o postupku ostvarivanja prava na pomoć u projektima samozapošljavanja | 12/25, item 559 | scan, turned by 180° |
+| Pravilnik o ostvarivanju prava na olakšice kod plaćanja naknada u obrazovnim ustanovama | 14/25 | layer that loses c, ć, š and ž; the last page an image |
+| Pravilnik o kriterijima i postupku ostvarivanja prava na medicinsku prevenciju i rehabilitaciju | 10/24 | layer that runs words together |
+
+- Not found: the Minister's first instruction on the regulation (8. 4. 2025, broj 01-02-890/25-10; on neither list, ended by 8/26), and the days on which the Government consented to the two rulebooks
+  of 12/25, on which their entry into force depends (they apply from 7. 8. 2025 in any case).
+- Superseded and not ingested: the rulebooks on housing 2/19, 7/21, 2/23, self-employment 7/23, fees 10/22 and rehabilitation 2/19, 6/22. The other by-laws on the lists: MH-3293.

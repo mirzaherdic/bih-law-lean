@@ -1,0 +1,100 @@
+[
+ {
+  "op": "replace",
+  "by": "5/25 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 2,
+  "old": "jedinice lokalne samouprave",
+  "new": "jedinica lokalne samouprave",
+  "count": 1
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/25 čl. 2",
+  "article": "čl. 3",
+  "paragraph": 4,
+  "expect": "(3) Korisnici prava po ovoj Uredbi",
+  "text": "(4) Korisnici prava po ovoj Uredbi su lica iz stava (1), (2) i (3) ovog člana koji imaju prijavljeno prebivalište u Kantonu i najmanje pet godina prije objave konkursa na koji se prijavljuje."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/25 čl. 3",
+  "article": "čl. 4",
+  "paragraph": 4,
+  "expect": "(4) Pravna lica utvrđena",
+  "text": "(4) Pravna lica utvrđena članom 1. ove Uredbe obavezne su prilikom raspisivanja konkursa kao dokaz o ispunjavanja uslova tražiti dostavljanje dokumentacije koja je propisana u prilogu 1. ove Uredbe i čini njen sastavni dio."
+ },
+ {
+  "op": "set_title",
+  "by": "5/25 čl. 4",
+  "article": "čl. 5",
+  "field": "heading",
+  "text": "(Vrednovanje)"
+ },
+ {
+  "op": "replace_article",
+  "by": "5/25 čl. 4",
+  "article": "čl. 5",
+  "expect": "(1) Utvrđivanje prioriteta",
+  "paragraphs": [
+   "(1) Utvrđivanje prioriteta iz ove Uredbe vrši se na način da se licu iz člana 3. stav (1), (2) i (3) ove Uredbe bodovanjem ostvarenim na osnovu općih i posebnih kriterija, nakon provedene kompletne procedure testiranja uključujući i intervju, a koje se nađe na Listi/Popisu uspješnih kandidata, na ukupan broj tako ostvarenih bodova, u zavisnosti od pripadnosti branilačkoj populaciji dodaju dodatni bodovi primjenom postotka u tabelarnom prikazu, i to za:\nR.b | Branilački status | Postotak\n1. | Dijete poginulog, umrlog, nestalog branioca bez oba roditelja | 40%\n2. | Dijete poginulog, umrlog, nestalog branioca | 25%\n3. | Supružnik poginulog, umrlog i nestalog branioca | 20%\n4. | Lica u statusu ratnog vojnog invalida od X grupe kao i njegovi supružnici i djeca: 15,5 % + 0,3 % za svaku narednu grupu invalidnosti do I grupe | 15,5 – 18,2 %\n5. | Lica u statusu demobilisanog branioca kao i njegovi supružnici i djeca: za 1 godinu učešća 10 % + 0,1% za svaki mjesec učešća branioca u Oružanim snagama | 11,2 % - 15,5 %\n6. | Dobitnici ratnog priznanja i odlikovanja I grupe kao i njegovi supružnici i djeca: dodatno (na osnovu statusa iz prethodnih tačaka) | 3 %\n7. | Dobitnici ratnog priznanja i odlikovanja II grupe kao i njegovi supružnici i djeca: dodatno (na osnovu statusa iz prethodnih tačaka) | 2 %\n8. | Dobitnici ratnog priznanja i odlikovanja III grupe kao i njegovi supružnici i djeca: dodatno (na osnovu statusa iz prethodnih tačaka) | 1 %\n9. | Lica u statusu maloljetnih branilaca: dodatno (na osnovu statusa iz prethodnih tačaka) | 3%\n10. | Djeca umrlog ratnog vojnog invalida i demobilisanog branioca dodatno na osnovu statusa umrlog roditelja (na osnovu statusa iz prethodnih tačaka). | 1%",
+   "(2) Ukoliko oba roditelja imaju status lica iz člana 3. ove Uredbe vrednuje se prioritet koji je povoljniji za korisnika prava.",
+   "(3) U slučajevima kada se primjenom prioriteta iz stava (1) ovog člana za dva ili više lica utvrdi jednak broj bodova, imaju se primijeniti prioriteti na osnovu reda kategorija pobrojanih u stavu (1) ovog člana."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "5/25 čl. 5",
+  "article": "čl. 6",
+  "expect": "Upravni nadzor",
+  "paragraphs": [
+   "Upravni nadzor nad primjenom ove Uredbe vrši Upravna inspekcija Ministarstva pravosuđa, uprave i lokalne samouprave Hercegovačko-neretvanskog kantona ukoliko se radi o kantonalnim organima uprave, kantonalnima upravnim organizacijama, jedinicama lokalne samouprave i Ministarstvo zdravstva rada i socijalne zaštite – Inspekcija rada ukoliko se radi o pravnim licima čiji je osnivač Kanton, jedinica lokalne samouprave, odnosno koje se finansiraju iz Budžeta sa učešćem od najmanje 25%."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 6",
+  "article": "čl. 8",
+  "paragraph": 1,
+  "old": "dužna su propisati",
+  "new": "dužna su u općim aktima kojima se reguliše zapošljavanje propisati",
+  "added": "u općim aktima kojima se reguliše zapošljavanje"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 6",
+  "article": "čl. 8",
+  "after": 2,
+  "text": "(3) U roku od 15 dana od dana stupanja na snagu ove Uredbe, ministar za pitanja boraca u Hercegovačko-neretvanskom kantonu donijet će propis o primjeni članova 3., 4. i 5. Uredbe."
+ },
+ {
+  "op": "set_title",
+  "by": "5/25 čl. 7",
+  "article": "Prilog 1",
+  "field": "heading",
+  "text": "POPIS DOKUMENTACIJE KOJOM SE DOKAZUJE ISPUNJAVANJE USLOVA ZA KORIŠTENJE PRAVA IZ OVE UREDBE"
+ },
+ {
+  "op": "replace_article",
+  "by": "5/25 čl. 7",
+  "article": "Prilog 1",
+  "paragraphs": [
+   "(1) Dokaz o statusu lica iz člana 3. Uredbe:\na) Dokazivanje učešća u Oružanim snagama R BiH za demobilisanog branioca (člana porodice demobilisanog branioca i umrlog demobilisanog branioca) utvrđuje se na osnovu:\n- Uvjerenja koje izdaje nadležna Gradska / Općinska Grupa za pitanja evidencija iz oblasti vojne obaveze, izdato nakon objave Javnog oglasa;\nb) Dokaz za člana porodice poginulog branioca, ratnog vojnog invalida (člana porodice ratnog vojnog invalida i umrlog ratnog vojnog invalida) i dobitnika ratnog priznanja i odlikovanja (člana porodice dobitnika ratnog priznanja i odlikovanja i umrlog dobitnika ratnog priznanja i odlikovanja) utvrđuje se na osnovu:\n- Uvjerenja koje izdaje nadležna Gradska / Općinska služba za boračko-invalidsku zaštitu prema mjestu prebivališta, izdato nakon objave Javnog oglasa;",
+   "(2) Dokaz o srodstvu sa licem iz člana 3. stav 2. Uredbe:\na) Dokazi za djecu:\n- Izvod iz matične knjige rođenih korisnika prava (ako se radi o djetetu živog roditelja);\n- Izvod iz matične knjige umrlih (ako se radi o poginulom ili umrlom roditelju) po osnovu kojeg ostvaruje prioritet pri zapošljavanju;\nb) Dokazi za supružnike:\n- Izvod iz matične knjige vjenčanih i Izvod iz matične knjige umrlih (ako se radi o poginulom ili umrlom supružniku);",
+   "(3) Dokaz o prebivalištu korisnika prava:\n- Uvjerenje o kretanju korisnika prava – kao dokaz o prebivalištu (PBA - 4A obrazac) koji izdaje MUP HNK, izdato nakon objave Javnog oglasa;",
+   "(4) Dokaz da korisnik prava nije bio zaposlen na neodređeno vrijeme u stečenoj stručnoj spremi:\na) Za lica koja nisu bila u radnom odnosu:\n- Potvrdu Federalnog zavoda MIO/PIO da se isti ne nalaze u bazi podataka matične evidencije aktivnih osiguranika kod Federalnog zavoda MIO/PIO, ne starije od dana objave Javnog oglasa;\nb) Za lica koja su bila ili su u radnom odnosu:\n- Potvrdu Federalnog zavoda MIO/PIO (AM obrazac) i Uvjerenje/Potvrda svih poslodavaca kod kojih je korisnik prava imao/ima zasnovan radni odnos, sa jasno naznačenom dužinom trajanja ugovora (određeno/neodređeno vrijeme) i naznakom stepena stručne spreme s kojom je radnik zasnovao radni odnos kod poslodavca, ne starije od dana objave Javnog oglasa."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/26 čl. 1",
+  "article": "Prilog 1",
+  "expect": "(1) Dokaz o statusu",
+  "paragraphs": [
+   "(1) Dokaz o statusu lica iz člana 3. Uredbe:\na) Dokazivanje učešća u Oružanim snagama za demobilisanog branioca (člana porodice demobilisanog branioca i umrlog demobilisanog branioca) utvrđuje se na osnovu:\n- Uvjerenja koje izdaje nadležna općinska Grupa za pitanja evidencija iz oblasti vojne obaveze, izdato nakon objave Javnog poziva;\nb) Dokaz za člana porodice poginulog branioca, ratnog vojnog invalida (člana porodice ratnog vojnog invalida i umrlog ratnog vojnog invalida) i dobitnika ratnog priznanja i odlikovanja (člana porodice dobitnika ratnog priznanja i odlikovanja i umrlog dobitnika ratnog priznanja i odlikovanja) utvrđuje se na osnovu:\n- Uvjerenja koje izdaje nadležna općinska Služba za boračko-invalidsku zaštitu prema mjestu prebivališta, izdato nakon objave Javnog poziva;",
+   "(2) Dokaz o srodstvu sa licem iz člana 3. stav (2) Uredbe:\na) Dokazi za djecu:\n- Izvod iz matične knjige rođenih i Izvod iz matične knjige umrlih (ako se radi o poginulom ili umrlom roditelju);\nb) Dokazi za supružnike:\n- Izvod iz matične knjige vjenčanih i Izvod iz matične knjige umrlih (ako se radi o poginulom ili umrlom supružniku);",
+   "(3) Dokaz o prebivalištu korisnika prava:\n- Uvjerenje o kretanju korisnika prava – kao dokaz o prebivalištu (PBA - 4A obrazac) koji izdaje MUP HNK, izdato nakon objave Javnog poziva;",
+   "(4) Dokaz da korisnik prava nije bio zaposlen na neodređeno vrijeme u stečenoj stručnoj spremi:\na) Za lica koja nisu bila u radnom odnosu:\n- Potvrdu Federalnog zavoda MIO/PIO da se ista ne nalaze u bazi podataka matične evidencije aktivnih osiguranika kod Federalnog zavoda MIO/PIO, izdatu nakon objave Javnog poziva;\nb) Za lica koja su bila ili su u radnom odnosu:\n- Potvrdu Federalnog zavoda MIO/PIO (AM obrazac) izdatu nakon objave Javnog poziva i Uvjerenja/Potvrde svih poslodavaca kod kojih je korisnik prava imao/ima zasnovan radni odnos, sa jasno naznačenom dužinom trajanja ugovora (određeno/neodređeno vrijeme) i naznakom stepena stručne spreme sa kojom je radnik zasnovao radni odnos kod poslodavca;\n- Ako neki od prethodnih poslodavaca više ne postoji ili objektivno nije moguće pribaviti navedena Uvjerenja/Potvrde, kandidat je, uz navedenu Potvrdu Federalnog zavoda MIO/PIO (AM obrazac), dužan dostaviti Izjavu u kojoj će biti navedeno da pod punom materijalnom i krivičnom odgovornošću izjavljuje da prethodni poslodavac više ne postoji ili kojom navodi činjenice zbog kojih nije u mogućnosti pribaviti tražena Uvjerenja/Potvrde, ovjerena nakon objave Javnog poziva."
+  ]
+ }
+]
