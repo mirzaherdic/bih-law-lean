@@ -1,9 +1,9 @@
 {
   "id": "BIH-4062",
   "title": "Driver who breaks the traffic rules and hits game driven onto the road by a hunt in Republika Srpska: the driver is liable (Zakon o lovstvu čl. 66 st. 5) vs the hunting ground user pays and the driver is not liable (čl. 66 st. 6)",
-  "kind": "permission_conflict",
+  "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -28,5 +28,10 @@
   "explanation": "Who: the driver. Witness: a hunt drives a wild boar onto the road, and a driver going faster than the signs allow hits it; the damage is found to be a consequence of the hunt. St. 5 makes the driver liable because of the speeding. St. 6 makes the user pay and says that in this case the driver is not liable. Priority: one act of one date. St. 5 covers speeding with no hunt, st. 6 a hunt with a careful driver, so the conditions cross and neither is the special rule. St. 9 treats both as cases of the same accident report. Doubts: (1) the speeding may break the causal link, so that the damage is no longer 'a consequence of the hunt'; the witness takes both causes as found, which st. 5 and 6 allow. (2) The general rules on shared fault in the law on obligations might divide the damage, but st. 6 excludes the driver's liability in words. Between st. 6 and 7 (the road manager) the second is the narrower, so that pair is not claimed. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
   "explanation_bs": "Vozač prekorači brzinu, a divljač je na put istjerana lovom: po st. 5 odgovara vozač, po st. 6 nema njegove odgovornosti.",
   "found_in": "MH-2904",
-  "found_at": "2027-01-01"
+  "found_at": "2027-01-01",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4062",
+    "theorem": "BihLaw.Findings.Bih4062.not_genuine"
+  },
+  "rejected_reason": "No collision on the reading taken, proved in Lean (MH-3547): BihLaw.Findings.Bih4062.not_genuine. St. 6 names one case, damage that is a consequence of a hunt, and says that 'in that case there is no liability of the driver' ('у ком случају нема одговорности возача моторног возила'). The one liability of the driver that this article lays down is that of st. 5, for driving against the rules, so the clause is an exception of st. 5: the user of the hunting ground pays and the driver does not. St. 5 keeps every accident that no hunt caused (st5_keeps_its_field). St. 5 itself has no 'osim', so this is a reading of the words of st. 6. Reading not taken: the two paragraphs side by side, the clause not reaching the driver who broke the rules; then the conditions cross and the conflict would be genuine (conflict_side_by_side). If the breach takes the damage out of the consequences of the hunt, nothing collides either (apart_if_breach_breaks_causation)."
 }

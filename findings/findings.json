@@ -223059,17 +223059,21 @@
         "quote": "обавезан је да критично подручје обиљежи одговарајућом саобраћајном сигнализацијом"
       }
     ],
-    "explanation": "Who: the manager of a public road, the Republic and the user of the hunting ground. Witness: the user told the road manager of a crossing point and asked for signs, none were put up, and no hunt took place; a driver who keeps every traffic rule hits a deer. St. 4 makes the road manager liable for the damage. St. 8 has the same damage paid by the Republic and the user, half each, the whole of it. The damage is paid once, so both cannot be carried out. Priority: one act of one date. St. 4 asks that the road manager failed and says nothing of the driver; st. 8 asks that the driver was careful and says nothing of the road manager. Each covers cases the other does not (a careless driver; a marked road), so neither is the special rule. Doubts: (1) st. 8 may be meant only for the case where nobody is at fault, so that st. 4 goes first; the text has no such words, although st. 7 shows that the law names the road manager's failure where it wants it to count. (2) St. 4 cites st. 1, a duty of the user and not of the road manager; its reference to st. 3 is enough. (3) On a motorway st. 10 applies as well; the witness is on another public road. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
+    "explanation": "Who: the manager of a public road, the Republic and the user of the hunting ground. Witness: the user told the road manager of a crossing point and asked for signs, none were put up, and no hunt took place; a driver who keeps every traffic rule hits a deer. St. 4 makes the road manager liable for the damage. St. 8 has the same damage paid by the Republic and the user, half each, the whole of it. The damage is paid once, so both cannot be carried out. Priority: one act of one date. St. 4 asks that the road manager failed and says nothing of the driver; st. 8 asks that the driver was careful and says nothing of the road manager. Each covers cases the other does not (a careless driver; a marked road), so neither is the special rule. Doubts: (1) st. 8 may be meant only for the case where nobody is at fault, so that st. 4 goes first; the text has no such words, although st. 7 shows that the law names the road manager's failure where it wants it to count. (2) St. 4 cites st. 1, a duty of the user and not of the road manager; its reference to st. 3 is enough. (3) On a motorway st. 10 applies as well; the witness is on another public road. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md. Proved once in MH-3547 (conflict). 'Odgovoran je' and 'plaća' are taken as one thing, since st. 7 has the road manager who failed 'pay' half and st. 9 speaks of liability for compensation; so st. 4 is not read as a claim of the payers against the road manager afterwards. Two other readings are proved as controls, and no words decide: if st. 8 is only for accidents in which nobody failed, nothing collides (apart_if_nobody_at_fault); if st. 5 alone governs the careless driver and both paragraphs mean the same by 'no hunt', st. 4 is the narrower rule and prevails (settled_if_driver_alone_answers).",
     "explanation_bs": "Nalet na divljač bez lova, uz pažljivog vozača i neobilježen put: po st. 4 odgovara upravljač puta, po st. 8 štetu dijele Republika i korisnik lovišta.",
     "found_in": "MH-2904",
-    "found_at": "2027-01-01"
+    "found_at": "2027-01-01",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4061",
+      "theorem": "BihLaw.Findings.Bih4061.conflict"
+    }
   },
   {
     "id": "BIH-4062",
     "title": "Driver who breaks the traffic rules and hits game driven onto the road by a hunt in Republika Srpska: the driver is liable (Zakon o lovstvu čl. 66 st. 5) vs the hunting ground user pays and the driver is not liable (čl. 66 st. 6)",
-    "kind": "permission_conflict",
+    "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -223094,14 +223098,19 @@
     "explanation": "Who: the driver. Witness: a hunt drives a wild boar onto the road, and a driver going faster than the signs allow hits it; the damage is found to be a consequence of the hunt. St. 5 makes the driver liable because of the speeding. St. 6 makes the user pay and says that in this case the driver is not liable. Priority: one act of one date. St. 5 covers speeding with no hunt, st. 6 a hunt with a careful driver, so the conditions cross and neither is the special rule. St. 9 treats both as cases of the same accident report. Doubts: (1) the speeding may break the causal link, so that the damage is no longer 'a consequence of the hunt'; the witness takes both causes as found, which st. 5 and 6 allow. (2) The general rules on shared fault in the law on obligations might divide the damage, but st. 6 excludes the driver's liability in words. Between st. 6 and 7 (the road manager) the second is the narrower, so that pair is not claimed. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
     "explanation_bs": "Vozač prekorači brzinu, a divljač je na put istjerana lovom: po st. 5 odgovara vozač, po st. 6 nema njegove odgovornosti.",
     "found_in": "MH-2904",
-    "found_at": "2027-01-01"
+    "found_at": "2027-01-01",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4062",
+      "theorem": "BihLaw.Findings.Bih4062.not_genuine"
+    },
+    "rejected_reason": "No collision on the reading taken, proved in Lean (MH-3547): BihLaw.Findings.Bih4062.not_genuine. St. 6 names one case, damage that is a consequence of a hunt, and says that 'in that case there is no liability of the driver' ('у ком случају нема одговорности возача моторног возила'). The one liability of the driver that this article lays down is that of st. 5, for driving against the rules, so the clause is an exception of st. 5: the user of the hunting ground pays and the driver does not. St. 5 keeps every accident that no hunt caused (st5_keeps_its_field). St. 5 itself has no 'osim', so this is a reading of the words of st. 6. Reading not taken: the two paragraphs side by side, the clause not reaching the driver who broke the rules; then the conditions cross and the conflict would be genuine (conflict_side_by_side). If the breach takes the damage out of the consequences of the hunt, nothing collides either (apart_if_breach_breaks_causation)."
   },
   {
     "id": "BIH-4063",
     "title": "Vehicle hits game on a motorway in Republika Srpska because of a hunt, the driver being careful: the road manager is not liable (Zakon o lovstvu čl. 66 st. 6) vs the motorway manager is liable (čl. 66 st. 10)",
-    "kind": "permission_conflict",
+    "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -223126,7 +223135,12 @@
     "explanation": "Who: the manager of a motorway. Witness: a hunt beside the motorway drives game onto it, and a driver who keeps every traffic rule hits it. St. 6: the user pays, and the manager of the public road is not liable. St. 10: the motorway manager is liable. Priority: one act of one date. St. 6 asks for a hunt on any public road, st. 10 for a motorway and a careful driver with or without a hunt, so the conditions cross. Doubts: (1) the strongest: st. 10 repeats the words of st. 8 on the careful driver and may be only the motorway's version of st. 8, for accidents without a hunt; then st. 6 alone applies. St. 8 says 'a korisnik lovišta nije sprovodio lov', st. 10 leaves that out. (2) The opposite reading, that a fenced motorway answers for every animal on it, makes st. 10 the special rule. (3) A motorway manager may be thought not to be an 'upravljač javnog puta'; a motorway is a public road. The pair st. 8 and 10 is not claimed: there st. 10 is the rule for motorways. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
     "explanation_bs": "Lov istjera divljač na auto-put: po st. 6 nema odgovornosti upravljača puta, po st. 10 odgovara upravljač auto-puta.",
     "found_in": "MH-2904",
-    "found_at": "2027-01-01"
+    "found_at": "2027-01-01",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4063",
+      "theorem": "BihLaw.Findings.Bih4063.not_genuine"
+    },
+    "rejected_reason": "No collision on the reading taken, proved in Lean (MH-3547): BihLaw.Findings.Bih4063.not_genuine. As in BIH-4062, the clause of st. 6 ('у ком случају нема одговорности … управљача јавног пута') is an exception: where a hunt caused the damage, the manager of a public road is not liable. A motorway is a public road in this law (čl. 20 st. 1 lists it first among 'јавних путева'), so the clause reaches the motorway manager of st. 10. St. 10 keeps every motorway accident that no hunt caused, where it displaces st. 8. This is a reading, not a proof of what the law means. Two other readings also leave no collision: st. 10 as the motorway's version of st. 8 (apart_if_version_of_st8), and st. 10 as the whole rule for motorways, hunt or not, though then the motorway manager pays (apart_if_motorway_regime). Only the two paragraphs side by side, neither limiting the other, would give a genuine conflict (conflict_side_by_side)."
   },
   {
     "id": "BIH-4064",
@@ -223688,10 +223702,14 @@
         "quote": "Посјете строгом и посебном резервату природе у циљу образовања могу се вршити на основу дозволе коју издаје Управљач."
       }
     ],
-    "explanation": "Who: a visitor, and the manager of the reserve. Witness: a walker enters, for recreation and not for a course, the part of a strict nature reserve that is under degree Ia. Čl. 49 st. 3 allows a visit in a strict reserve; čl. 59 st. 3 excludes every use of the space and every activity but three, and a recreational visit is none of them. A legal person that breaks čl. 49 to 59 is fined, and so is a natural person (čl. 107 st. 1 tač. 13, st. 4). Priority: one act of one date. A strict reserve may also have other zones (čl. 59 st. 1 to 3 speak of a part of the area), and degree Ia may be set in a national park or another area, so the conditions cross. Doubts: (1) 'posjeta' may be read as a visit for research or controlled education only, since čl. 50 st. 4 speaks of visits to a strict reserve for education with the manager's permit; but čl. 49 st. 3 lists the visit beside research and names no purpose, and čl. 77 st. 2 opens protected areas to everybody. The manager may ban or limit visits (čl. 77 st. 3), and the act of protection may set details (čl. 50 st. 5); the witness is a reserve where neither has been done. (2) Passing through may be thought no 'korišćenje prostora' or 'aktivnost'. (3) Čl. 59 may be seen as the more detailed rule for the zone, or čl. 49 for the kind of area: each is narrower in one respect. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
+    "explanation": "Who: a visitor, and the manager of the reserve. Witness: a walker enters, for recreation and not for a course, the part of a strict nature reserve that is under degree Ia. Čl. 49 st. 3 allows a visit in a strict reserve; čl. 59 st. 3 excludes every use of the space and every activity but three, and a recreational visit is none of them. A legal person that breaks čl. 49 to 59 is fined, and so is a natural person (čl. 107 st. 1 tač. 13, st. 4). Priority: one act of one date. A strict reserve may also have other zones (čl. 59 st. 1 to 3 speak of a part of the area), and degree Ia may be set in a national park or another area, so the conditions cross. Doubts: (1) 'posjeta' may be read as a visit for research or controlled education only, since čl. 50 st. 4 speaks of visits to a strict reserve for education with the manager's permit; but čl. 49 st. 3 lists the visit beside research and names no purpose, and čl. 77 st. 2 opens protected areas to everybody. The manager may ban or limit visits (čl. 77 st. 3), and the act of protection may set details (čl. 50 st. 5); the witness is a reserve where neither has been done. (2) Passing through may be thought no 'korišćenje prostora' or 'aktivnost'. (3) Čl. 59 may be seen as the more detailed rule for the zone, or čl. 49 for the kind of area: each is narrower in one respect. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md. Proved once in MH-3547 (conflict). Čl. 102 st. 4 and 5 answer doubt (2) and weaken doubt (1): a visitor is one who comes to see the area, to rest or for recreation, and is counted among those who use it. Čl. 50 st. 4 and čl. 77 st. 1 and 3 are written as exceptions of the permission. Three other readings are proved as controls, and no words decide: visits only within the regime of the zone, from 'in accordance with this law' and 'the carrying out of protection measures' in čl. 77 (apart_if_bound_by_zone; the main objection, but degree Ib allows no visit either, so čl. 49 st. 3 would be left almost without a case in an area of unaltered nature); the visit as an exception of the regime in strict reserves (apart_if_visit_is_exception); a visit only for research or controlled education (apart_if_visit_for_listed_purposes).",
     "explanation_bs": "U strogom rezervatu dozvoljena je posjeta (čl. 49), a režim Ia stepena isključuje sve osim istraživanja, kontrolisane edukacije i hitnih radnji (čl. 59).",
     "found_in": "MH-2904",
-    "found_at": "2027-01-01"
+    "found_at": "2027-01-01",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4072",
+      "theorem": "BihLaw.Findings.Bih4072.conflict"
+    }
   },
   {
     "id": "BIH-4073",
@@ -223788,10 +223806,14 @@
         "quote": "Информације о подручјима Еколошке мреже објављује Завод на својој службеној интернет страници."
       }
     ],
-    "explanation": "Who: the Institute (Zavod), which organises the monitoring (čl. 96 st. 1). Witness: it has counts of a common marsh bird, none of the exceptions of st. 5; the Ministry of Agriculture has given no consent, and a citizen or a university asks for the data. By st. 5 the data are public; by st. 4 the Institute may neither publish them nor hand them to another institution. Čl. 24 st. 4 even orders it to publish information on the areas of the ecological network, which it monitors (čl. 24 st. 3), without naming a consent. Priority: one act of one date. St. 4 covers also the data excepted by st. 5, st. 5 also data in other hands, so the conditions cross. Doubts: (1) 'public' may mean open to a request and not that the Institute must publish; but st. 4 also forbids giving them to another institution. (2) The consent may be a step and not a veto: where it is given both are met, so the collision is in the time before it and where it is refused; no ground for a refusal is named. (3) The data of st. 3 may be fewer than those of st. 5; both paragraphs speak of data collected by the monitoring of this article. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md.",
+    "explanation": "Who: the Institute (Zavod), which organises the monitoring (čl. 96 st. 1). Witness: it has counts of a common marsh bird, none of the exceptions of st. 5; the Ministry of Agriculture has given no consent, and a citizen or a university asks for the data. By st. 5 the data are public; by st. 4 the Institute may neither publish them nor hand them to another institution. Čl. 24 st. 4 even orders it to publish information on the areas of the ecological network, which it monitors (čl. 24 st. 3), without naming a consent. Priority: one act of one date. St. 4 covers also the data excepted by st. 5, st. 5 also data in other hands, so the conditions cross. Doubts: (1) 'public' may mean open to a request and not that the Institute must publish; but st. 4 also forbids giving them to another institution. (2) The consent may be a step and not a veto: where it is given both are met, so the collision is in the time before it and where it is refused; no ground for a refusal is named. (3) The data of st. 3 may be fewer than those of st. 5; both paragraphs speak of data collected by the monitoring of this article. Lead: documentation/leads/mh-2904-rs-violence-culture-nature-weapons-hunting.md. Proved once in MH-3547 (conflict; the witness is a university's request, which st. 4 names, 'drugoj instituciji'). The result depends on how the two are compared, and no words decide. Controls: if all monitoring data are the Institute's (st. 6), st. 5 is the narrower rule and prevails, so that consent is needed for the sensitive data only (settled_if_all_data_at_institute); if the exceptions of st. 5 are left out of the comparison, st. 4 is the narrower rule and prevails (settled_if_exceptions_apart); if 'public' means public once the Ministry has agreed (apart_if_public_after_consent), or public through the bodies of čl. 97 st. 1, which does not name the Institute (apart_if_public_elsewhere), nothing collides. Čl. 97 st. 1 also shows that other bodies hold such data, which speaks for crossing conditions.",
     "explanation_bs": "Podaci monitoringa prirode su javni (st. 5), a Zavod ih ne smije objaviti ni dati bez saglasnosti Ministarstva poljoprivrede (st. 4).",
     "found_in": "MH-2904",
-    "found_at": "2027-01-01"
+    "found_at": "2027-01-01",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4074",
+      "theorem": "BihLaw.Findings.Bih4074.conflict"
+    }
   },
   {
     "id": "BIH-4075",

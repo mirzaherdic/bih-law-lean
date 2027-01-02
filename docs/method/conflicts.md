@@ -331,6 +331,16 @@ condition, and *specialis* points either way with what is compared. Prove each; 
 Zakon o zaštiti prirode čl. 119 st. 2 against the older hunting and fishing laws (MH-2007). 'Svih sredstava …, a posebno' can mean every means, the listed ones, or only those with the effect named: prove each. Without words that decide, an approval the older law
 grants ('može odobriti', 'može se obavljati'; BIH-2836, 2837, 2842, proved once) stays a `candidate`. 'Odredbe stava 3. … ne odnose se na' only lifts the act's own ban (BIH-2838, rejected).
 
+## 'U kom slučaju nema odgovornosti'
+
+RS Zakon o lovstvu čl. 66 (MH-3547): a paragraph that names a case and says that in it a named person is not liable is an exception of the paragraphs of the same article that make this person liable (the driver, BIH-4062; the motorway manager, BIH-4063,
+rejected). An inference: prove the two side by side as a control. It does not reach paragraphs that only name different payers (st. 4, 8; BIH-4061, proved once): prove the one for cases where nobody failed, and the one left with the careful driver; without words
+that decide, the finding stays a `candidate`.
+
+## Public data beside a ban on passing them on
+
+RS Zakon o zaštiti prirode čl. 96 st. 4, 5 (MH-3547, BIH-4074, proved once): who holds the data, and whether the exceptions of 'javni' count as its conditions, decide *specialis* in either direction. Prove both; without words that decide, the finding stays a `candidate`.
+
 ## When a permit ends, and one rule displaced by several
 
 Decided in MH-1975 on the FBiH Zakon o vodama. All are inferences: say so, and prove the other reading as a control.

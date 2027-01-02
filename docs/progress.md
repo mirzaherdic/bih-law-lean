@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3547 · RS hunting and nature protection laws: BIH-4061, 4072, 4074 proved once; BIH-4062, 4063 rejected (the clause 'u kom slučaju nema odgovornosti' of hunting čl. 66 st. 6 is an exception)
 - 2027-01-02 · MH-3543 · BIH-4042, 4043 and 4044 (Tuzla decree on the protection of schools against the school laws and the FBiH security agencies law) proved once; cross-check filed.
 - 2027-01-02 · MH-3545 · Proved BIH-4045 and BIH-4046 once (boards of exactly three in municipal health institutions, FBiH and Tuzlanski kanton, vs 40 % of each sex): čl. 20 st. 1 of the gender equality law is a duty and no one-third rule covers these boards; cross-check MH-4037
 - 2027-01-02 · MH-3542 · BIH-4039, 4040 and 4041 (Tuzla law on officials' property: gifts defined twice, relatives' data on the web, relatives' tax data) proved once; cross-check filed
