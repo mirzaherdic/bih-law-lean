@@ -36770,6 +36770,54 @@
       "known": []
     },
     {
+      "id": "rs-ozoi-19",
+      "title": "RS law on the confiscation of property derived from crime čl. 19, 24, 34, 46 and 77: time for an appeal, by the ruling appealed against",
+      "module": "BihLaw.Discovery.RsOzoi19",
+      "rules": 5,
+      "features": [
+        {
+          "field": "ruling",
+          "kind": "enum",
+          "values": [
+            "temp",
+            "measure",
+            "act",
+            "permanent",
+            "foreign",
+            "refusal"
+          ],
+          "article": "čl. 19 st. 1"
+        }
+      ],
+      "assignments": 6,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 20 st. 6",
+          "status": "not a case",
+          "why": "names an appeal and its effect but no period; čl. 3 st. 4 leads to the criminal procedure law"
+        },
+        {
+          "article": "čl. 21 st. 5",
+          "status": "not a case",
+          "why": "excludes the appeal"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "rs-pkng-13",
       "title": "RS Pravilnik o koncesionim naknadama i garancijama čl. 13 st. 1: the performance guarantee, by the value of the investment",
       "module": "BihLaw.Discovery.RsPkng13",

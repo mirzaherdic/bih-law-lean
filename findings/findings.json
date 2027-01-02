@@ -218463,6 +218463,298 @@
     "found_at": "2027-01-01"
   },
   {
+    "id": "BIH-4050",
+    "title": "Bank account of a person whose property may derive from crime, in Republika Srpska: the security measure orders the bank to pay the money out (Zakon o oduzimanju imovine čl. 22 tač. 4) vs such a measure is to secure permanent confiscation (čl. 21 st. 4)",
+    "kind": "inverted_rule",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+        "gazette": "Službeni glasnik Republike Srpske 65/18",
+        "article": "čl. 21 st. 4",
+        "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+        "quote": "том мјером може обезбиједити трајно одузимање имовине"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+        "gazette": "Službeni glasnik Republike Srpske 65/18",
+        "article": "čl. 22 tač. 4",
+        "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+        "quote": "налог банци или другој финансијској организацији и другом правном лицу да власнику или другом лицу на које је имовина пренесена или трећем лицу на основу налога власника или другог лица на које је имовина пренесена, изврши исплату новчаних средстава са њиховог рачуна у вриједности за коју је одређена привремена мјера обезбјеђења"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+        "gazette": "Službeni glasnik Republike Srpske 65/18",
+        "article": "čl. 22",
+        "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+        "quote": "Ако постоји опасност да ће власник располагати имовином за коју постоје основи сумње да је проистекла извршењем кривичног дјела"
+      }
+    ],
+    "explanation": "Who: the court and the bank. The security measures of čl. 22 are ordered where there is a danger that the owner will dispose of property suspected to derive from crime. Five of the six are bans. Tač. 4 is an order to the bank 'da vlasniku … ili trećem licu na osnovu naloga vlasnika … izvrši isplatu novčanih sredstava sa njihovog računa u vrijednosti za koju je određena privremena mjera obezbjeđenja': to pay out, on the owner's order, the very sum that is to be secured. Carried out as written, the measure empties the account it should freeze. The word 'uskrati' seems to be missing: the same measure in the FBiH law (71/14 čl. 17 st. 2 tač. e) and the Brčko law (čl. 17 st. 2 tač. e) is an order to the bank to refuse ('uskrati da na osnovu njihovog naloga izvrši isplatu'); they are other legal orders and only show what was meant. Purpose: čl. 21 st. 4 says what a measure of čl. 22 must be able to do, secure permanent confiscation. Doubts: (1) that sentence speaks of a measure that replaces temporary confiscation, not of every measure of čl. 22; the lead-in of čl. 22 states the same aim as a condition (the danger that the owner will dispose of the property); (2) a court will probably read the slip right, or use tač. 3, which bans the owner's debtor from paying and may cover a bank; (3) the text is the gazette's as ingested from the Agency's PDF; the Assembly's adopted text could not be compared. No proof predicate: stays a candidate. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
+    "found_in": "MH-2890",
+    "found_at": "2027-01-01",
+    "defect": {
+      "purpose_norm": 1,
+      "purpose": "том мјером може обезбиједити трајно одузимање имовине",
+      "rule_norm": 2,
+      "situation": "a suspect has 300,000 KM in a bank account, suspected to come from drug sales, and is about to send it abroad; the prosecutor proposes the measure of tač. 4 and the court orders it",
+      "why_inverted": "the order makes the bank pay the secured sum out on the owner's instruction, so the measure itself brings about the disposal it is meant to prevent; without it the money would at least not have to leave the account"
+    }
+  },
+  {
+    "id": "BIH-4051",
+    "title": "Rulebook on the fund for special operations of the RS Special Prosecutor's Department: an official secret (Zakon o suzbijanju korupcije čl. 17 st. 2) vs general acts of state bodies are published before they enter into force (Ustav Republike Srpske čl. 109 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o suzbijanju korupcije, organizovanog i najtežih oblika privrednog kriminala",
+        "gazette": "Službeni glasnik Republike Srpske 39/16, 91/17",
+        "article": "čl. 17 st. 1",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/41330",
+        "quote": "чије се коришћење уређује посебним правилником који доноси главни републички јавни тужилац, на приједлог специјалног тужиоца"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o suzbijanju korupcije, organizovanog i najtežih oblika privrednog kriminala",
+        "gazette": "Službeni glasnik Republike Srpske 39/16, 91/17",
+        "article": "čl. 17 st. 2",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/41330",
+        "quote": "Правилник из става 1. овог члана представља службену тајну"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+        "article": "čl. 109 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Prije stupanja na snagu, zakoni, drugi propisi i opšti akti državnih organa objavljuju se u odgovarajućem službenom glasilu."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+        "article": "čl. 128 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Javno tužilaštvo je samostalan državni organ"
+      }
+    ],
+    "explanation": "Who: the chief public prosecutor of Republika Srpska, who issues the rulebook on the use of the cash fund for special operations. Čl. 17 st. 2 of the law makes the whole rulebook an official secret, so its text may not be made public (giving out an official secret is an offence, Krivični zakonik čl. 323). Čl. 109 st. 2 of the Constitution has the general acts of state bodies published in the official gazette before they enter into force, with no exception for secret ones; the exception in st. 1 concerns only the eight days. The public prosecutor's office is a state body (čl. 128). No conduct keeps the rulebook secret and publishes it before it applies. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not cure the law. Doubts: (1) whether the rulebook is an 'opšti akt' in the sense of čl. 109 or an internal instruction that concerns only the department; it is called a pravilnik, is based on a law and sets general rules, but binds only staff; (2) whether publishing its title or the fact of its adoption would be enough; the text says the acts themselves are published; (3) nothing would collide if the rulebook never entered into force, but čl. 31 tač. 3 orders it within 90 days. The rulebook itself was not read and was not found. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
+    "found_in": "MH-2890",
+    "found_at": "2027-01-01"
+  },
+  {
+    "id": "BIH-4052",
+    "title": "Tenant of a temporarily confiscated flat in Republika Srpska who does not leave after notice: the Agency evicts them itself within 72 hours, with no court order (Zakon o oduzimanju imovine čl. 52 st. 5) vs officials enter a home against the holder's will only on a court order, or to catch an offender or save people and property (Ustav Republike Srpske čl. 24)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+        "gazette": "Službeni glasnik Republike Srpske 65/18",
+        "article": "čl. 52 st. 5",
+        "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+        "quote": "исељење закупца непосредно спроводи Агенција, по потреби, уз асистенцију полицијских службеника Министарства унутрашњих послова, а најкасније у року од 72 часа од истека отказног рока"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+        "article": "čl. 24 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Stan je nepovrediv."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+        "article": "čl. 24 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Zakonom se može propisati da službeno lice na osnovu naloga suda može ući u stan ili druge prostorije protiv volje njihovog držaoca i izvršiti pretres."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+        "article": "čl. 24 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Službeno lice može, pod uslovima utvrđenim zakonom, ući u tuđi stan ili druge prostorije i bez odluke suda izvršiti pretres ako je to neophodno radi hvatanja učinioca krivičnog djela ili radi spasavanja ljudi i imovine."
+      }
+    ],
+    "explanation": "Who: the Agency for the Management of Confiscated Property and the police who assist it. Situation: a flat was temporarily confiscated from its owner and let to the person who lives in it (čl. 52 st. 2 gives the lease to the existing tenant or to the owner); the Agency ends the lease; the tenant stays in the flat and lets nobody in. Čl. 52 st. 5 has the Agency carry out the eviction 'neposredno', if needed with the police, at the latest 72 hours after the notice period. It names no court decision, and none of the law's other articles asks for one. To put a person out of a flat they hold, the officials must enter it against that person's will. The Constitution declares the home inviolable and lets a law allow such entry only on a court order, or without one where it is necessary to catch the perpetrator of a criminal offence or to save people and property; an eviction is neither. Nothing collides for land, offices or an empty flat as far as they are no 'stan ili druge prostorije' held against the officials, nor where the tenant opens the door. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and that does not cure the law. Doubts: (1) čl. 24 may be read as limiting searches only ('ući … i izvršiti pretres'), not an entry to evict; compare BIH-3941 and BIH-3758, where a mere entry was treated apart from a search; (2) after the lease has ended the tenant may be thought no longer a 'držalac', though the word points to possession and not to a right; (3) 'neposredno sprovodi' may be read with čl. 3 st. 4 as leaving room for a court order taken from the procedure law, which has none for evictions; (4) whether an employee of the Agency is a 'službeno lice': the police who assist are. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
+    "found_in": "MH-2890",
+    "found_at": "2027-01-01"
+  },
+  {
+    "id": "BIH-4053",
+    "title": "Property a court in Republika Srpska has ordered to be given back and the owner has not collected within a year: becomes property of the Republic, with no compensation (Zakon o oduzimanju imovine čl. 64 st. 1) vs ownership may be taken by law only with fair compensation (Ustav Republike Srpske čl. 56 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+        "gazette": "Službeni glasnik Republike Srpske 65/18",
+        "article": "čl. 64 st. 1",
+        "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+        "quote": "Ако власник, односно лице којем је судском одлуком одређено враћање привремено одузете имовине не преузме имовину у року од годину дана од дана уредног достављања правоснажне судске одлуке којом је одређено враћање одузете имовине, суд ће рјешењем утврдити да имовина постаје својина Републике Српске."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+        "article": "čl. 56 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Zakonom se može ograničiti ili oduzeti pravo svojine, uz pravičnu naknadu."
+      }
+    ],
+    "explanation": "Who: the court that ordered the return. Situation: property was temporarily confiscated; the request for permanent confiscation was refused, or never filed, and the court finally ordered the property back to its owner; the decision was duly served; the owner, for instance working abroad, does not collect it within a year. Čl. 64 st. 1 orders the court to rule that the property becomes that of Republika Srpska. The owner's right ends by a state decision under a law, though nothing unlawful was established about the property, and neither čl. 64 nor čl. 65 and 66, to which st. 3 sends, gives any compensation; čl. 63 gives damages to an owner to whom the property was returned. Čl. 56 st. 1 of the Constitution lets a law take ownership only 'uz pravičnu naknadu'. A ruling with the content čl. 64 prescribes takes the property without it. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and that does not cure the law. Doubts: (1) the main one: not collecting one's property for a year after a served decision may be read as giving it up, so that the law only settles an abandoned thing and takes nothing; the law does not say so and asks for no intent; (2) čl. 56 may concern expropriation in the public interest only, as confiscation of proceeds of crime is surely outside it; (3) the silence on compensation may leave room for a claim under the Constitution directly (čl. 49 st. 1), in which case both can be honoured. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
+    "found_in": "MH-2890",
+    "found_at": "2027-01-01"
+  },
+  {
+    "id": "BIH-4054",
+    "title": "Document marked secret under the state law, asked for in a financial investigation in Republika Srpska by officers without a clearance: must be shown and handed over, secrecy is no ground to refuse (Zakon o oduzimanju imovine čl. 13 st. 3, 4) vs access only on the conditions of the state law (Zakon o zaštiti tajnih podataka čl. 10, 34 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+        "gazette": "Službeni glasnik Republike Srpske 65/18",
+        "article": "čl. 13 st. 3",
+        "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+        "quote": "те други органи и организације, дужни су да Јединици омогуће увид, приступ и преузимање података из њихових електронских база, као и увид и доставу евиденција, докумената, података и других предмета"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+        "gazette": "Službeni glasnik Republike Srpske 65/18",
+        "article": "čl. 13 st. 4",
+        "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+        "quote": "Увид и достава из става 3. овог члана не може се ускратити позивањем на обавезу чувања пословне, службене, државне, односно војне тајне."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti tajnih podataka",
+        "gazette": "Službeni glasnik BiH 54/05, 12/09",
+        "article": "čl. 10",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+        "quote": "Pristup tajnim podacima moguć je samo uz uslove utvrđene Zakonom i drugim podzakonskim propisima izdatim na osnovu Zakona"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti tajnih podataka",
+        "gazette": "Službeni glasnik BiH 54/05, 12/09",
+        "article": "čl. 34 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+        "quote": "Za pristup tajnim podacima stepena: POVJERLJIVO, TAJNO i VRLO TAJNO izdaje se dozvola u skladu sa Zakonom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti tajnih podataka",
+        "gazette": "Službeni glasnik BiH 54/05, 12/09",
+        "article": "čl. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+        "quote": "dužni su ih se pridržavati državni i entitetski organi, vršioci javnih dužnosti, organi lokalne uprave, organi uprave na svim drugim nivoima vlasti"
+      }
+    ],
+    "explanation": "Who: a ministry, company or other body in Republika Srpska that holds a document an authorised person has marked POVJERLJIVO, TAJNO or VRLO TAJNO under the state law, for instance a contract for police equipment that shows payments to the owner under investigation. The Unit of the Ministry of the Interior asks for it; its officer has no clearance for that degree. Čl. 13 st. 3 of the RS law obliges the body to give insight and hand the document over, and st. 4 says that this cannot be refused by relying on a duty to keep a business, official, state or military secret. The state law binds entity bodies, companies and their staff (čl. 2); access is possible only on its conditions (čl. 10), and for these degrees that is a clearance (čl. 34 st. 1). The persons who need none are listed in čl. 5 and 6: judges and prosecutors are, police officers of the Unit are not (čl. 33 only says who checks the police). So the body must hand over and may not. Nothing collides for data marked INTERNO requested by staff of the body itself, for an officer with the clearance, or where the prosecutor takes the document in person (čl. 5 st. 1 tač. h). Doubts: (1) st. 4 excludes reliance on the duty of secrecy; whether it also excludes the objection that this officer lacks a clearance is a question of reading; if not, the body can ask for a cleared officer and both laws are kept; (2) čl. 10 st. 2 of the RS law treats the data of the investigation as secret under the law on secrecy of data, which shows that it reckons with that law; (3) the state law's čl. 87 st. 2 prefers its rules over the regulations in force in 2005, not over a law of 2018 (as in BIH-1753). Different legal orders; the priority rules of one order do not settle the pair. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
+    "found_in": "MH-2890",
+    "found_at": "2027-01-01"
+  },
+  {
+    "id": "BIH-4055",
+    "title": "Confiscation hearing against an accused too mentally ill to take part, in Republika Srpska: held in their absence, and the court finds that they committed the unlawful act (Zakon o oduzimanju imovine čl. 32 st. 5, čl. 33 st. 1) vs an accused may not be tried in their absence (Ustav Republike Srpske čl. 18 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+        "gazette": "Službeni glasnik Republike Srpske 65/18",
+        "article": "čl. 32 st. 5",
+        "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+        "quote": "Ако суд након испитивања вјештака утврди да је лице из члана 30. став 1. тачка 1) овог закона неспособно да учествује у поступку, рочиште ће се одржати у његовом одсуству."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+        "gazette": "Službeni glasnik Republike Srpske 65/18",
+        "article": "čl. 33 st. 1",
+        "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+        "quote": "суд након спроведеног рочишта утврди да је лице из члана 30. став 1. тачка 1) овог закона починило противправно дјело и да је тим дјелом стекло имовину, доноси рјешење"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+        "gazette": "Službeni glasnik Republike Srpske 65/18",
+        "article": "čl. 30 st. 1 tač. 1",
+        "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+        "quote": "ако лице против којег је покренут кривични поступак није способно да учествује у поступку због наступања душевне болести"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+        "article": "čl. 18 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Optuženom licu ne može se suditi u njegovoj odsutnosti."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+        "article": "čl. 18 st. 4",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Optuženom koji nije dostupan sudu može se suditi u odsutnosti samo u zakonom određenim slučajevima."
+      }
+    ],
+    "explanation": "Who: the court. Situation: after the indictment was confirmed the accused fell mentally ill and cannot take part, so the criminal proceedings are interrupted (Zakon o krivičnom postupku čl. 217); the prosecutor asks for confiscation under čl. 31; the expert finds the person unfit; their address is known. Čl. 32 st. 5 orders the hearing to be held in their absence, and čl. 33 has the court establish there that the person committed an act the law defines as a criminal offence and gained property by it, and order them to hand it over. The Constitution forbids trying an accused in their absence (čl. 18 st. 3) and lets a law allow it only for one who is not available to the court (st. 4). The same question on compulsory psychiatric treatment is BIH-3761 (certified, on an open term). Doubts: (1) the main one, heavier than in BIH-3761: this is a hearing on property and ends in a ruling on an unlawful act, not in a judgment; the criminal proceedings stand still, so it may be no trial ('suditi') of an accused at all; on the other side, čl. 30 st. 5 and 34 st. 2 measure the parties' rights by those of a suspect or accused and the appeal by that against a judgment; (2) whether a person too ill to take part is 'nije dostupan sudu'; then st. 4 covers the law (an open term, as in BIH-3761); (3) counsel is mandatory (čl. 30 st. 4), which softens the breach and does not make the person present. The case of an accused who cannot be found (čl. 35) is covered by st. 4 and is not claimed. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and that does not cure the law. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
+    "found_in": "MH-2890",
+    "found_at": "2027-01-01"
+  },
+  {
     "id": "BIH-4061",
     "title": "Vehicle hits game in Republika Srpska with no hunt under way, a careful driver and a road manager who did not put up the signs: the road manager is liable (Zakon o lovstvu čl. 66 st. 4) vs the Republic and the hunting ground user pay 50% each (čl. 66 st. 8)",
     "kind": "duty_conflict",

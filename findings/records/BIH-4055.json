@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4055",
+  "title": "Confiscation hearing against an accused too mentally ill to take part, in Republika Srpska: held in their absence, and the court finds that they committed the unlawful act (Zakon o oduzimanju imovine čl. 32 st. 5, čl. 33 st. 1) vs an accused may not be tried in their absence (Ustav Republike Srpske čl. 18 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+      "gazette": "Službeni glasnik Republike Srpske 65/18",
+      "article": "čl. 32 st. 5",
+      "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+      "quote": "Ако суд након испитивања вјештака утврди да је лице из члана 30. став 1. тачка 1) овог закона неспособно да учествује у поступку, рочиште ће се одржати у његовом одсуству."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+      "gazette": "Službeni glasnik Republike Srpske 65/18",
+      "article": "čl. 33 st. 1",
+      "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+      "quote": "суд након спроведеног рочишта утврди да је лице из члана 30. став 1. тачка 1) овог закона починило противправно дјело и да је тим дјелом стекло имовину, доноси рјешење"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+      "gazette": "Službeni glasnik Republike Srpske 65/18",
+      "article": "čl. 30 st. 1 tač. 1",
+      "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+      "quote": "ако лице против којег је покренут кривични поступак није способно да учествује у поступку због наступања душевне болести"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+      "article": "čl. 18 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "Optuženom licu ne može se suditi u njegovoj odsutnosti."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+      "article": "čl. 18 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "Optuženom koji nije dostupan sudu može se suditi u odsutnosti samo u zakonom određenim slučajevima."
+    }
+  ],
+  "explanation": "Who: the court. Situation: after the indictment was confirmed the accused fell mentally ill and cannot take part, so the criminal proceedings are interrupted (Zakon o krivičnom postupku čl. 217); the prosecutor asks for confiscation under čl. 31; the expert finds the person unfit; their address is known. Čl. 32 st. 5 orders the hearing to be held in their absence, and čl. 33 has the court establish there that the person committed an act the law defines as a criminal offence and gained property by it, and order them to hand it over. The Constitution forbids trying an accused in their absence (čl. 18 st. 3) and lets a law allow it only for one who is not available to the court (st. 4). The same question on compulsory psychiatric treatment is BIH-3761 (certified, on an open term). Doubts: (1) the main one, heavier than in BIH-3761: this is a hearing on property and ends in a ruling on an unlawful act, not in a judgment; the criminal proceedings stand still, so it may be no trial ('suditi') of an accused at all; on the other side, čl. 30 st. 5 and 34 st. 2 measure the parties' rights by those of a suspect or accused and the appeal by that against a judgment; (2) whether a person too ill to take part is 'nije dostupan sudu'; then st. 4 covers the law (an open term, as in BIH-3761); (3) counsel is mandatory (čl. 30 st. 4), which softens the breach and does not make the person present. The case of an accused who cannot be found (čl. 35) is covered by st. 4 and is not claimed. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and that does not cure the law. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
+  "found_in": "MH-2890",
+  "found_at": "2027-01-01"
+}

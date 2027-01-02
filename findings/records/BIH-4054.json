@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4054",
+  "title": "Document marked secret under the state law, asked for in a financial investigation in Republika Srpska by officers without a clearance: must be shown and handed over, secrecy is no ground to refuse (Zakon o oduzimanju imovine čl. 13 st. 3, 4) vs access only on the conditions of the state law (Zakon o zaštiti tajnih podataka čl. 10, 34 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+      "gazette": "Službeni glasnik Republike Srpske 65/18",
+      "article": "čl. 13 st. 3",
+      "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+      "quote": "те други органи и организације, дужни су да Јединици омогуће увид, приступ и преузимање података из њихових електронских база, као и увид и доставу евиденција, докумената, података и других предмета"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+      "gazette": "Službeni glasnik Republike Srpske 65/18",
+      "article": "čl. 13 st. 4",
+      "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+      "quote": "Увид и достава из става 3. овог члана не може се ускратити позивањем на обавезу чувања пословне, службене, државне, односно војне тајне."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti tajnih podataka",
+      "gazette": "Službeni glasnik BiH 54/05, 12/09",
+      "article": "čl. 10",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+      "quote": "Pristup tajnim podacima moguć je samo uz uslove utvrđene Zakonom i drugim podzakonskim propisima izdatim na osnovu Zakona"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti tajnih podataka",
+      "gazette": "Službeni glasnik BiH 54/05, 12/09",
+      "article": "čl. 34 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+      "quote": "Za pristup tajnim podacima stepena: POVJERLJIVO, TAJNO i VRLO TAJNO izdaje se dozvola u skladu sa Zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti tajnih podataka",
+      "gazette": "Službeni glasnik BiH 54/05, 12/09",
+      "article": "čl. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+      "quote": "dužni su ih se pridržavati državni i entitetski organi, vršioci javnih dužnosti, organi lokalne uprave, organi uprave na svim drugim nivoima vlasti"
+    }
+  ],
+  "explanation": "Who: a ministry, company or other body in Republika Srpska that holds a document an authorised person has marked POVJERLJIVO, TAJNO or VRLO TAJNO under the state law, for instance a contract for police equipment that shows payments to the owner under investigation. The Unit of the Ministry of the Interior asks for it; its officer has no clearance for that degree. Čl. 13 st. 3 of the RS law obliges the body to give insight and hand the document over, and st. 4 says that this cannot be refused by relying on a duty to keep a business, official, state or military secret. The state law binds entity bodies, companies and their staff (čl. 2); access is possible only on its conditions (čl. 10), and for these degrees that is a clearance (čl. 34 st. 1). The persons who need none are listed in čl. 5 and 6: judges and prosecutors are, police officers of the Unit are not (čl. 33 only says who checks the police). So the body must hand over and may not. Nothing collides for data marked INTERNO requested by staff of the body itself, for an officer with the clearance, or where the prosecutor takes the document in person (čl. 5 st. 1 tač. h). Doubts: (1) st. 4 excludes reliance on the duty of secrecy; whether it also excludes the objection that this officer lacks a clearance is a question of reading; if not, the body can ask for a cleared officer and both laws are kept; (2) čl. 10 st. 2 of the RS law treats the data of the investigation as secret under the law on secrecy of data, which shows that it reckons with that law; (3) the state law's čl. 87 st. 2 prefers its rules over the regulations in force in 2005, not over a law of 2018 (as in BIH-1753). Different legal orders; the priority rules of one order do not settle the pair. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
+  "found_in": "MH-2890",
+  "found_at": "2027-01-01"
+}

@@ -1,0 +1,175 @@
+{
+ "issue": "MH-2890",
+ "kind": "sweep",
+ "title": "RS laws on the confiscation of property derived from crime (65/18) and on the suppression of corruption, organised and economic crime (39/16, 91/17), within themselves and against the laws they work with",
+ "date": "2027-01-01",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-djela",
+   "fingerprint": "7d950d6c94b821cb9e3d9bd9c6f0419f9dfa74fcd00ad5e12956aec80c751db1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-suzbijanju-korupcije-organizovanog-i-najtezih-oblika-privrednog-kriminala",
+   "fingerprint": "24cb96697bd9e5e055878cda03577ac4bb2af01ddf376c7dbd6361a5fd6ea5aa",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "65/18 čl. 1–84",
+     "39/16 with 91/17 čl. 1–35"
+    ],
+    "note": "Both laws read whole, within themselves and against the criminal code, the procedure, courts, enforcement and bankruptcy laws, the RS Constitution and the state law on secret data on the points listed in the leads file. One inverted rule and five conflicts; every dropped pair has its reason there. Not compared, as not in corpus/: the RS laws on public prosecution and on the salaries of judges and prosecutors. Not searched: the state law on the High Judicial and Prosecutorial Council.",
+    "findings": [
+     "BIH-4050",
+     "BIH-4051",
+     "BIH-4052",
+     "BIH-4053",
+     "BIH-4054",
+     "BIH-4055"
+    ],
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2890-rs-confiscation-corruption.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "65/18 čl. 19 st. 1, 24 st. 1, 34 st. 2, 46 st. 1, 77 st. 1"
+    ],
+    "note": "The time for an appeal by the ruling appealed against: no ruling has two periods. Rulings without a period of their own fall to the procedure law (čl. 3 st. 4), so no gap search.",
+    "evidence": [
+     "scripts/discovery/schedules/rs-ozoi-19.json",
+     "BihLaw/Discovery/RsOzoi19.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-ozoi-19"
+    ],
+    "acts": [
+     "rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-djela"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "offences listed in 65/18 čl. 2 st. 1 and 39/16 čl. 13 st. 1 against the criminal code",
+     "comparisons across two acts"
+    ],
+    "note": "One schedule takes one act. The numbers and names of the offences were compared with the code by a script, and the jurisdiction rules by hand; the result is in the leads file."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "Amounts: 65/18 čl. 2 st. 2 (over 50.000 KM) and 39/16 čl. 13 st. 1 tač. 8 (over 200.000 KM) are each the only rule on their measure."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "65/18 čl. 20, 22, 27, 28, 36, 40, 78"
+    ],
+    "note": "Periods that run from an event, are extended, or end with a later decision: computed times. Compared by hand; the one-year periods agree (leads file).",
+    "acts": [
+     "rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-djela"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "65/18 čl. 1–84",
+     "39/16 with 91/17 čl. 1–35"
+    ],
+    "note": "Read for conditions that exclude each other. Čl. 35 of 65/18 names itself, which empties nothing.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2890-rs-confiscation-corruption.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "65/18 čl. 1–84",
+     "39/16 with 91/17 čl. 1–35"
+    ],
+    "note": "Looked at closely: 65/18 čl. 43 st. 2 tač. 2 (the offence from a judgment not yet given: the court can wait) and 39/16 čl. 25 st. 2 (a step before entry into force).",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2890-rs-confiscation-corruption.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "65/18 čl. 1–84",
+     "39/16 with 91/17 čl. 1–35"
+    ],
+    "note": "2 definitions, 16 short names, no circle found by the tool. By reading, 65/18 čl. 4 st. 1 tač. 2, 4 and 7 refer to each other (proceeds are the owner's property, a third person is an owner, and is the one to whom proceeds were moved): built step by step from the suspect, harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-djela corpus/rs/zakon-o-suzbijanju-korupcije-organizovanog-i-najtezih-oblika-privrednog-kriminala"
+    ],
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2890-rs-confiscation-corruption.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "65/18 čl. 1–84",
+     "39/16 with 91/17 čl. 1–35"
+    ],
+    "note": "Looked at closely: a request filed between the first judgment and finality (65/18 čl. 36, 37), a foreign-request ruling nobody appealed (čl. 79), damage where nothing was returned (čl. 59, 62, 63), a ruling with no appeal period. Each has an outcome in another article or in the procedure law.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2890-rs-confiscation-corruption.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "65/18 čl. 1–84",
+     "39/16 with 91/17 čl. 1–35"
+    ],
+    "note": "39/16 čl. 27 with 91/17 čl. 4, 65/18 čl. 81 and 82: pending cases and earlier bylaws are divided without overlap. The dates of the laws were used for priority in the dropped pairs. The code was compared as amended to 78/26.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2890-rs-confiscation-corruption.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "No quotas or shares of one whole."
+   }
+  ]
+ }
+}

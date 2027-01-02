@@ -1,0 +1,47 @@
+{
+  "id": "BIH-4050",
+  "title": "Bank account of a person whose property may derive from crime, in Republika Srpska: the security measure orders the bank to pay the money out (Zakon o oduzimanju imovine čl. 22 tač. 4) vs such a measure is to secure permanent confiscation (čl. 21 st. 4)",
+  "kind": "inverted_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+      "gazette": "Službeni glasnik Republike Srpske 65/18",
+      "article": "čl. 21 st. 4",
+      "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+      "quote": "том мјером може обезбиједити трајно одузимање имовине"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+      "gazette": "Službeni glasnik Republike Srpske 65/18",
+      "article": "čl. 22 tač. 4",
+      "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+      "quote": "налог банци или другој финансијској организацији и другом правном лицу да власнику или другом лицу на које је имовина пренесена или трећем лицу на основу налога власника или другог лица на које је имовина пренесена, изврши исплату новчаних средстава са њиховог рачуна у вриједности за коју је одређена привремена мјера обезбјеђења"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+      "gazette": "Službeni glasnik Republike Srpske 65/18",
+      "article": "čl. 22",
+      "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+      "quote": "Ако постоји опасност да ће власник располагати имовином за коју постоје основи сумње да је проистекла извршењем кривичног дјела"
+    }
+  ],
+  "explanation": "Who: the court and the bank. The security measures of čl. 22 are ordered where there is a danger that the owner will dispose of property suspected to derive from crime. Five of the six are bans. Tač. 4 is an order to the bank 'da vlasniku … ili trećem licu na osnovu naloga vlasnika … izvrši isplatu novčanih sredstava sa njihovog računa u vrijednosti za koju je određena privremena mjera obezbjeđenja': to pay out, on the owner's order, the very sum that is to be secured. Carried out as written, the measure empties the account it should freeze. The word 'uskrati' seems to be missing: the same measure in the FBiH law (71/14 čl. 17 st. 2 tač. e) and the Brčko law (čl. 17 st. 2 tač. e) is an order to the bank to refuse ('uskrati da na osnovu njihovog naloga izvrši isplatu'); they are other legal orders and only show what was meant. Purpose: čl. 21 st. 4 says what a measure of čl. 22 must be able to do, secure permanent confiscation. Doubts: (1) that sentence speaks of a measure that replaces temporary confiscation, not of every measure of čl. 22; the lead-in of čl. 22 states the same aim as a condition (the danger that the owner will dispose of the property); (2) a court will probably read the slip right, or use tač. 3, which bans the owner's debtor from paying and may cover a bank; (3) the text is the gazette's as ingested from the Agency's PDF; the Assembly's adopted text could not be compared. No proof predicate: stays a candidate. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
+  "found_in": "MH-2890",
+  "found_at": "2027-01-01",
+  "defect": {
+    "purpose_norm": 1,
+    "purpose": "том мјером може обезбиједити трајно одузимање имовине",
+    "rule_norm": 2,
+    "situation": "a suspect has 300,000 KM in a bank account, suspected to come from drug sales, and is about to send it abroad; the prosecutor proposes the measure of tač. 4 and the court orders it",
+    "why_inverted": "the order makes the bank pay the secured sum out on the owner's instruction, so the measure itself brings about the disposal it is meant to prevent; without it the money would at least not have to leave the account"
+  }
+}

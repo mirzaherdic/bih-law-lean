@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4053",
+  "title": "Property a court in Republika Srpska has ordered to be given back and the owner has not collected within a year: becomes property of the Republic, with no compensation (Zakon o oduzimanju imovine čl. 64 st. 1) vs ownership may be taken by law only with fair compensation (Ustav Republike Srpske čl. 56 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+      "gazette": "Službeni glasnik Republike Srpske 65/18",
+      "article": "čl. 64 st. 1",
+      "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+      "quote": "Ако власник, односно лице којем је судском одлуком одређено враћање привремено одузете имовине не преузме имовину у року од годину дана од дана уредног достављања правоснажне судске одлуке којом је одређено враћање одузете имовине, суд ће рјешењем утврдити да имовина постаје својина Републике Српске."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
+      "article": "čl. 56 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "Zakonom se može ograničiti ili oduzeti pravo svojine, uz pravičnu naknadu."
+    }
+  ],
+  "explanation": "Who: the court that ordered the return. Situation: property was temporarily confiscated; the request for permanent confiscation was refused, or never filed, and the court finally ordered the property back to its owner; the decision was duly served; the owner, for instance working abroad, does not collect it within a year. Čl. 64 st. 1 orders the court to rule that the property becomes that of Republika Srpska. The owner's right ends by a state decision under a law, though nothing unlawful was established about the property, and neither čl. 64 nor čl. 65 and 66, to which st. 3 sends, gives any compensation; čl. 63 gives damages to an owner to whom the property was returned. Čl. 56 st. 1 of the Constitution lets a law take ownership only 'uz pravičnu naknadu'. A ruling with the content čl. 64 prescribes takes the property without it. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and that does not cure the law. Doubts: (1) the main one: not collecting one's property for a year after a served decision may be read as giving it up, so that the law only settles an abandoned thing and takes nothing; the law does not say so and asks for no intent; (2) čl. 56 may concern expropriation in the public interest only, as confiscation of proceeds of crime is surely outside it; (3) the silence on compensation may leave room for a claim under the Constitution directly (čl. 49 st. 1), in which case both can be honoured. Lead: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
+  "found_in": "MH-2890",
+  "found_at": "2027-01-01"
+}

@@ -1,0 +1,190 @@
+{
+ "act_dir": "rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-djela",
+ "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 65/18",
+ "version": "65/18 as published; no amendment found",
+ "id": "rs-ozoi-19",
+ "module": "RsOzoi19",
+ "title": "RS law on the confiscation of property derived from crime čl. 19, 24, 34, 46 and 77: time for an appeal, by the ruling appealed against",
+ "situation": {
+  "name": "ConfiscationRuling",
+  "doc": "A court's ruling under the law, by the provision it is made under."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "ruling",
+   "kind": "enum",
+   "type": "RulingKind",
+   "name": "the ruling appealed against",
+   "evidence": {
+    "article": "čl. 19 st. 1",
+    "quote": "Против рјешења из члана 18. став 1. овог закона, може се изјавити жалба у року од осам дана од дана достављања рјешења"
+   },
+   "values": [
+    {
+     "ctor": "temp",
+     "label": "рјешења из члана 18. став 1. овог закона",
+     "evidence": {
+      "article": "čl. 19 st. 1",
+      "quote": "Против рјешења из члана 18. став 1. овог закона, може се изјавити жалба у року од осам дана од дана достављања рјешења"
+     }
+    },
+    {
+     "ctor": "measure",
+     "label": "рјешења из члана 23. став 1. овог закона",
+     "evidence": {
+      "article": "čl. 24 st. 1",
+      "quote": "Против рјешења из члана 23. став 1. овог закона може се изјавити жалба ванпретресном вијећу у року од три дана од дана пријема"
+     }
+    },
+    {
+     "ctor": "act",
+     "label": "рјешења из члана 33. став 1. овог закона",
+     "evidence": {
+      "article": "čl. 34 st. 2",
+      "quote": "Против рјешења из члана 33. став 1. овог закона жалбу могу изјавити сва лица која имају право на изјављивање жалбе против пресуде, у року од 15 дана од дана пријема рјешења"
+     }
+    },
+    {
+     "ctor": "permanent",
+     "label": "рјешења из члана 43. овог закона",
+     "evidence": {
+      "article": "čl. 46 st. 1",
+      "quote": "Против рјешења из члана 43. овог закона, овлаштена лица могу изјавити жалбу у року од осам дана од дана достављања рјешења"
+     }
+    },
+    {
+     "ctor": "foreign",
+     "label": "рјешења из члана 76. став 1. овог закона",
+     "evidence": {
+      "article": "čl. 77 st. 1",
+      "quote": "Против рјешења из члана 76. став 1. овог закона може се изјавити жалба у року од осам дана од дана достављања рјешења"
+     }
+    },
+    {
+     "ctor": "refusal",
+     "label": "рјешењем ће одбити захтјев из члана 31. став 1. овог закона",
+     "evidence": {
+      "article": "čl. 33 st. 3",
+      "quote": "рјешењем ће одбити захтјев из члана 31. став 1. овог закона"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "AppealDays",
+  "doc": "time for the appeal",
+  "values": [
+   {
+    "ctor": "d3",
+    "label": "у року од три дана"
+   },
+   {
+    "ctor": "d8",
+    "label": "у року од осам дана"
+   },
+   {
+    "ctor": "d15",
+    "label": "у року од 15 дана"
+   }
+  ]
+ },
+ "no_domain_why": "the law does not say that it gives an appeal period for every ruling; where it gives none, čl. 3 st. 4 applies the criminal procedure law, whose čl. 334 and 335 give an appeal within three days, so a gap search over this act alone would report covered cases",
+ "rules": [
+  {
+   "cite": "čl. 19 st. 1",
+   "norm": "rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-djela#cl-19-1",
+   "given": [
+    [
+     "ruling",
+     "temp",
+     "рјешења из члана 18. став 1. овог закона"
+    ]
+   ],
+   "when": [],
+   "out": "d8",
+   "evidence": "Против рјешења из члана 18. став 1. овог закона, може се изјавити жалба у року од осам дана од дана достављања рјешења"
+  },
+  {
+   "cite": "čl. 24 st. 1",
+   "norm": "rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-djela#cl-24-1",
+   "given": [
+    [
+     "ruling",
+     "measure",
+     "рјешења из члана 23. став 1. овог закона"
+    ]
+   ],
+   "when": [],
+   "out": "d3",
+   "evidence": "Против рјешења из члана 23. став 1. овог закона може се изјавити жалба ванпретресном вијећу у року од три дана од дана пријема"
+  },
+  {
+   "cite": "čl. 34 st. 2",
+   "norm": "rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-djela#cl-34-2",
+   "given": [
+    [
+     "ruling",
+     "act",
+     "рјешења из члана 33. став 1. овог закона"
+    ]
+   ],
+   "when": [],
+   "out": "d15",
+   "evidence": "Против рјешења из члана 33. став 1. овог закона жалбу могу изјавити сва лица која имају право на изјављивање жалбе против пресуде, у року од 15 дана од дана пријема рјешења"
+  },
+  {
+   "cite": "čl. 46 st. 1",
+   "norm": "rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-djela#cl-46-1",
+   "given": [
+    [
+     "ruling",
+     "permanent",
+     "рјешења из члана 43. овог закона"
+    ]
+   ],
+   "when": [],
+   "out": "d8",
+   "evidence": "Против рјешења из члана 43. овог закона, овлаштена лица могу изјавити жалбу у року од осам дана од дана достављања рјешења"
+  },
+  {
+   "cite": "čl. 77 st. 1",
+   "norm": "rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-djela#cl-77-1",
+   "given": [
+    [
+     "ruling",
+     "foreign",
+     "рјешења из члана 76. став 1. овог закона"
+    ]
+   ],
+   "when": [],
+   "out": "d8",
+   "evidence": "Против рјешења из члана 76. став 1. овог закона може се изјавити жалба у року од осам дана од дана достављања рјешења"
+  }
+ ],
+ "readings": [
+  "Each appeal provision names the ruling it concerns by its article. A ruling on a foreign request is made under čl. 76 st. 1, also where it orders a security measure, so čl. 24 (rulings under čl. 23 st. 1) does not reach it.",
+  "Čl. 35 extends čl. 30 to 34 to the unavailable and the dead; the appeal period of čl. 34 st. 2 is the same for them."
+ ],
+ "outside": [
+  {
+   "article": "čl. 20 st. 6",
+   "quote": "Жалба против рјешења из става 3. овог члана не одгађа извршење рјешења",
+   "status": "not a case",
+   "why": "names an appeal and its effect but no period; čl. 3 st. 4 leads to the criminal procedure law"
+  },
+  {
+   "article": "čl. 21 st. 5",
+   "quote": "жалба није дозвољена",
+   "status": "not a case",
+   "why": "excludes the appeal"
+  }
+ ],
+ "variants": [],
+ "known": []
+}
