@@ -21,6 +21,8 @@ The defect they describe (no shortest time, so the day may lie before the ruling
 | BIH-3826 | ZZO čl. 34 st. 1 with čl. 33 st. 1 | The 15th day before the end of a placement shorter than 15 days |
 | BIH-3827 | ZZL čl. 25 with čl. 24 st. 1 | The same with 7 days |
 
+Decided in MH-3123: BIH-3825 rejected, BIH-3826 and BIH-3827 proved once.
+
 They cite no core act, so `queue.py add` refused a certify issue; they are parked (`documentation/leads/out-of-scope/mh-2456.jsonl`).
 
 ## 4. The rules side by side

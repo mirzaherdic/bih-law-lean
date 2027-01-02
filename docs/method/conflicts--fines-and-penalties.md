@@ -31,6 +31,11 @@ zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon
 - **'Vratit će se vlasniku' against confiscation without a finding of liability** (čl. 31 st. 4; criminal procedure law čl. 412; MH-2684, BIH-2927, rejected): where the same cantonal law has weapons taken in final proceedings dealt with as the court decides, the return is for
   the cases without such a ruling. An inference: prove the return article alone as a control. Look for that second article before filing.
 
+## A fine that keeps the old figure of the duty it sanctions
+
+An amendment changes the time in the duty and leaves the old one in the penal item, which names the duty in brackets ('u roku od 30 dana prije isteka … (član 34. stav 1.)'; MH-3123, BIH-3825, rejected): the item
+punishes the breach of that duty, so who keeps the duty's new time has committed none. An inference: say so, and prove the item as a duty of its own as a control.
+
 ## A fine for a body of a municipality
 
 FBiH Zakon o prekršajima čl. 10 ('ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice') against a law that fines whoever denies a right. Applied in MH-2771:

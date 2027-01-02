@@ -34,7 +34,12 @@
     }
   ],
   "explanation": "Found in MH-2456 (documentation/leads/mh-2456-mental-disorders.md). Who: a health institution that holds an insane offender whose placement should go on. Čl. 44 st. 3 applies čl. 34 to that placement. Čl. 34 st. 1 has the institution propose the extension 15 days before the end; čl. 54 st. 1 tač. 9 fines it 5.000 to 15.000 KM (and the responsible person 500 to 3.000 KM) if it does not ask the court 'u roku od 30 dana prije isteka', and cites čl. 34 st. 1. How it arose: in 37/01 both said 30 days; 52/11 čl. 13 changed čl. 34 to 15 days and 52/11 čl. 24, which reworked čl. 54, changed the amounts and two other items and left item 9 (read on the gazette page). Witness: the proposal is made on the 15th day before the end, as čl. 34 says; if item 9 means the 30th day at the latest, the institution is fined for it. Priority: one act, so neither provision is later or higher; item 9 names the case but only sanctions čl. 34. Doubts: (1) 'u roku od 30 dana prije isteka' can be read as 'at any time within the last 30 days'; the 15th day is then in time and nothing collides, and a penal provision is read narrowly; (2) as item 9 only sanctions čl. 34 st. 1, it may be held to follow its new period; (3) whether čl. 34 fixes one day or only the latest day: if the latest, a proposal on the 30th day meets both under either reading of item 9. In the Brčko law of the same model both provisions say 7 days.",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-2456",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3825",
+    "theorem": "BihLaw.Findings.Bih3825.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-3123): BihLaw.Findings.Bih3825.not_genuine (¬ GenuineConflict). Item 9 of čl. 54 st. 1 is the sanction of čl. 34 st. 1, which it names in brackets: it punishes the breach of that duty, and an institution that proposed the extension 15 days before the end has committed none. That is an inference from the bracket; no clause says it. By its words, too, 'u roku od 30 dana prije isteka' can be the last 30 days, and the 15th day lies in them, so a proposal made then is in time even if item 9 were a duty of its own (no_collision_if_window). The reading not taken: only if item 9 were a duty of its own and meant the 30th day at the latest would an institution that follows čl. 34 be fined (collide_if_own_last_day). Even then a proposal by the 30th day meets both where the need is found by then and čl. 34 names only a last day (both_met_if_found_early), and item 9, which speaks of insane offenders only, would be the narrower rule of the same act (settled_if_own_duty). For the last-day reading speaks that until 52/11 both provisions said 30 days; 52/11 changed the figure in čl. 34 and not in item 9. So a slip of drafting remains, not a conflict. Placements in which the 15 days of čl. 34 cannot be met at all are BIH-3826."
 }

@@ -221,7 +221,7 @@ Acts: `fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama` (37/01, 40/02, 52/11, 1
 - **It goes before the law on non-contentious procedure** (ZVP čl. 45–59) where both have a rule: later and narrower. Six months, not one year (čl. 33); extension proposed 15 days, not 30, before the end (čl. 34).
   What it leaves open, the ZVP fills (seven days for the whole procedure, consent before witnesses).
 - **Paragraphs carry no numbers** and are cited by position; items are '1.', '2.', so their norms stay on the paragraph.
-- **Searched in MH-2456** (`documentation/leads/mh-2456-mental-disorders.md`): BIH-3825 (čl. 34 vs the fine of čl. 54 st. 1 tač. 9, which 52/11 left at 30 days), BIH-3826.
+- **Searched in MH-2456** (`documentation/leads/mh-2456-mental-disorders.md`): BIH-3825 (čl. 34 vs the fine of čl. 54 st. 1 tač. 9, which 52/11 left at 30 days; rejected in MH-3123: the fine only sanctions čl. 34), BIH-3826 (proved once in MH-3123).
 - **Not searched:** čl. 43a and 44 (insane offenders) against the criminal laws; the articles outside placement.
 - **Conditions in lists** (čl. 15 st. 1, 16 st. 1) are one norm whose conditions hold all items. The fines of čl. 54 are prohibitions, one per item.
 - **Leads seen while reading in MH-3107, not findings.**
