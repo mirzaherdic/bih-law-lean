@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2940 · BIH-3967 to 3970 proved once (war crimes bars of Kanton 10 and Posavina against the election law; founding of the municipal courts of HNK and the cantonal court of ŽZH); cross-check filed as MH-4015
 - 2027-01-02 · MH-3073 · Lista invaliditeta, two points for one condition: BIH-2645, 2647 and 2648 proved once, stay candidates; BIH-2646 rejected (the sentence on the worst case is special to the range)
 - 2027-01-02 · MH-2879 · Cross-check certifies BIH-2273, 2274, 2294 and 2296; BIH-2280 (a city of one municipality) proved twice, stays a candidate: no clause decides whether čl. VI.A of the FBiH Constitution is closed
 - 2027-01-02 · MH-2279 · Cross-check certifies BIH-2441, BIH-2444 and BIH-2450 (BPK police collective agreement 2/26 against the canton's police law: seniority increase, the point in the basic salary, severance); BIH-2442 (against the federal 0,5%) proved twice, stays a candidate on 'usklađen' and 'kantonalni propis'

@@ -29,7 +29,7 @@ Decided in MH-2528 on čl. VI st. 2 tač. a of the Constitution ('Većina svih �
 
 ## Cantonal constitutions against the election law
 
-Decided in MH-2426 and MH-2504 (BIH-3507, proved once; 3470, 3471, certified in MH-2570) and, for the terms, in MH-2480 and MH-2504 (BIH-3769, 3770, certified in MH-2565; 3472, 3473, certified in MH-2570):
+Decided in MH-2426 and MH-2504 (BIH-3507, certified in MH-2507; 3470, 3471, certified in MH-2570; the twins of Kanton 10 and Posavina, BIH-3967, 3968, in MH-2940) and, for the terms, in MH-2480 and MH-2504 (BIH-3769, 3770, certified in MH-2565; 3472, 3473, certified in MH-2570):
 
 - **A bar on candidates that the election law does not have**: čl. 1.4 st. 1 gives the right to be elected 'u skladu s odredbama ovog zakona', so with that law's own limits only. An inference: prove as a control that nothing collides if cantons
   might add bars. For appointed offices it grants nothing.
