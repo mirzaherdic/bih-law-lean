@@ -1,0 +1,149 @@
+# Norms of the Srednjobosanski kanton rulebooks on the professional exam and on subject and grade exams, written by hand after reading each
+# article (MH-3518). Format: ks_higher_education_rulebooks_norms.py; codes: sbk_exam_rulebooks_norms.py.
+@ canton-srednjobosanski/pravilnik-o-polaganju-strucnog-ispita-odgojitelja-ucitelja-nastavnika-i-strucnih-saradnika
++ for preschool staff only so far as it does not contradict Zakon o predškolskom odgoju i obrazovanju 10/17 (its čl. 79 st. (2))
+1 | d | RB | prescribes the procedure, manner and conditions of taking the professional exam by educators and professional associates in preschool institutions, teachers (učitelj, nastavnik) and professional associates in primary schools, and teachers (nastavnik, profesor) and professional associates in secondary schools
+2 | c | MIN | conducts the professional exams | r: čl. 1
+3 | d | PE | its purpose is to enable educators, teachers and professional associates to perform the work in educational institutions successfully, professionally and independently
+4.1 | o | ST | passes the professional exam for independent educational work after at least one and at most two years of direct work in educational institutions | c: enters an employment relationship in an educational institution for the first time | v: work_experience_years_min=1, deadline_years=2, deadline_from=the start of direct work in educational institutions | r: LAWP čl. 59;LAWS čl. 89;LAWD čl. 47
+4.2 | o | ST | passes the professional exam within one year of the publication of this Rulebook | c: has work experience in education;has not passed the professional exam | v: deadline_years=1, deadline_from=the day this Rulebook was published
+4.3 | d | ST | the employment relationship ends | c: does not pass the professional exam within the prescribed time | r: čl. 4 st. 1;čl. 4 st. 2
+5 | p | VO | may take the professional exam after one teaching year of volunteer work, under the same conditions as the persons of čl. 4 | c: admitted at the request of a public institution to professional training for independent work without an employment relationship (volunteer work);funds approved beforehand in the Budget of the canton;prior written consent of the Ministry to the admission | v: volunteer_teaching_years_min=1 | r: čl. 4
+6 | c* | MIN | adopts the framework programme of the traineeship, on which the preparation for the professional exam rests and which covers: a) the constitutions of BiH, FBiH and the canton; b) the Universal Declaration of Human Rights; c) the Convention against Discrimination in Education; d) the Convention on the Rights of the Child; e) the canton's laws and bylaws on education; f) the activity, organisation and role of the institution; g) the duties and rights of staff; h) planning and programming of content; i) organising, preparing and carrying out the educational process; j) use of modern teaching aids, textbooks, literature and other sources; k) communication with pupils and other participants; l) systematic following, evaluation and grading of pupils' achievements; m) the work of a class teacher and cooperation with parents; n) the features, needs and development of the preschool child; o) pedagogical documentation and records; p) the work of professional bodies; r) the particularities of the profession; s) forms of professional development
+7.1 | o | INST | appoints, to prepare the educator, teacher or professional associate for the professional exam, a mentor who has passed the professional exam in the same profession as that person
+7.2 | o | INST | has the mentor appointed from another educational institution | c: a mentor cannot be appointed in the institution where the person does the traineeship;PASSIVE
+8..a | o | INST | appoints the mentor of čl. 7 in line with the law | c: after the educator, teacher or professional associate starts work | r: čl. 7
+8..b | o | INST | registers the educator, teacher or professional associate with the Ministry for the traineeship (form SI-1) | c: after the person starts work | v: deadline_days=30, deadline_from=the day the person started work
+8..c | o | INST | draws up the person's traineeship programme on the basis of čl. 6 and sends it to the Ministry | c: after the person starts work | v: deadline_days=30, deadline_from=the day the person started work | r: čl. 6
+8..d | o | INST | sends a copy of the candidate's diploma | c: after the person starts work
+8..e | o | INST | sends an extract from the register of births | c: after the person starts work
+8..f | o | INST | gives the educator, teacher or professional associate constant professional-pedagogical, methodical and other necessary help | c: after the person starts work
+8..g | o | INST | follows and evaluates the person's progress in carrying out the programme of preparation for the professional exam | c: after the person starts work
+9.1 | o | ST | chooses one teaching subject for the traineeship and the professional exam | c: completed a two-subject study | v: count_subjects=1
+9.2 | o | person who teaches professional-theoretical subjects in a secondary school | chooses one teaching subject for the traineeship and the professional exam | c: completed a non-teaching study | v: count_subjects=1 | r: čl. 9 st. 1
+10.1 | o | teacher (class teaching; učitelj razredne nastave) | carries out the traineeship programme in all teaching subjects | q: Učitelj razredne nastave ostvaruje program stažiranja u svim nastavnim predmetima
+10.1 | o | teacher (class teaching; učitelj razredne nastave) | chooses two subjects for the professional exam, one of Bosnian, Croatian or Serbian language and literature, mathematics, or nature and society, the other of art, music, or physical and health education | v: count_subjects=2 | q: a za stručni ispit odabire...zdravstvena kultura
+10.2 | o | EC | determines which one of the two chosen subjects is examined and informs the teacher of class teaching | v: count_subjects=1, deadline_days_before=15, deadline_from=counted back from the exam | r: čl. 10 st. 1
+11.1 | o | ST | attends 10 to 15 lessons of the mentor's work during the traineeship | v: lessons_min=10, lessons_max=15 | q: Odgojitelj, učitelj...10 – 15 časova
+11.1 | o | ME | attends 10 lessons of the work of the educator, teacher or professional associate during the traineeship | v: lessons=10 | q: a mentor je obavezan...stručnog saradnika
+11.2 | o | ST | has the compulsory preparation during the traineeship cover all forms of educational work, evenly distributed | c: 'trebaju';PASSIVE
+12.1 | o | VO | attends the mentor's lessons during the teaching year, at least two lessons a week (in one day) or at least 70 lessons | v: lessons_per_week_min=2, lessons_min=70 | q: Volonter iz člana...najmanje 70 nastavnih časova | r: čl. 5
+12.1 | o | VO | holds at least 35 of those lessons independently, in the mentor's presence | v: lessons_min=35 | q: te samostalno...mentorovo prisustvo | r: čl. 5
+12.2 | o | VO | spends with the mentor, in the school or preschool institution, on the work of a professional associate or educator at least two days a month during the teaching year, or 140 hours | c: volunteer professional associate or educator | v: days_per_month_min=2, hours_total=140
+13 | o | ME | keeps the record of how the traineeship programme is carried out
+14.1 | d | traineeship (stažiranje) | continues in the institution to which the person moved | c: the educator, teacher or professional associate moves to another educational institution during the preparation for the professional exam
+14.2 | o | INST | draws up a report on the results of the traineeship (form SI-2) | c: a part of the traineeship was done in it;the person moved to another institution
+14.3 | o | INST | sends one copy of the report with the accompanying documents to the institution to which the person moved and gives the other to the person in person | c: PASSIVE | v: copies_count=2 | r: čl. 14 st. 2
+14.4 | d | traineeship (stažiranje) | is interrupted, and continues when the reasons cease | c: longer sick leave, civil protection, maternity leave and the like | q: U slučajevima...razlozi prestanu
+14.4 | o | INST | informs the Ministry of the interruption and continuation of the traineeship | c: longer sick leave, civil protection, maternity leave and the like | q: o čemu odgojno-obrazovna...Ministarstvo
+15..a | o | ST | may take the professional exam only with the profile, level and qualification set by law and by the curricula
+15..b | o | ST | may take the professional exam only with the pedagogical-psychological-methodical-didactic group of subjects passed at a higher education institution for the education of educators, teachers or professional associates
+15..c | o | ST | may take the professional exam only with the traineeship programme completed
+16.1 | o | ST | passes the pedagogical-psychological-methodical-didactic group of subjects | c: did not pass that group of subjects during the study | v: deadline_years=1, deadline_from=the day the employment relationship began
+16.2 | d | time limit for the professional exam (rok za polaganje stručnog ispita) | runs from the day the pedagogical-psychological-methodical-didactic group of subjects was passed | c: the person did not pass that group of subjects during the study | r: čl. 16 st. 1;čl. 4
+17 | o | MIN | adopts a traineeship programme for teachers of religion that contains the guidelines proposed by the competent religious communities or churches recognised by law
+18.1 | o | school (škola) | registers the candidate for the professional exam | c: the traineeship programme is completed | v: deadline_days_before=15, deadline_from=counted back from the start of the exam period
+18.2 | o | school (škola) | sends the registration for the professional exam to the Ministry (form SI-3) | c: PASSIVE
+18.3.a | o | school (škola) | encloses with the registration the institution's report on the results of the traineeship, signed by the mentor and the director (form SI-2) | c: PASSIVE
+18.3.b | o | school (škola) | encloses with the registration a copy of the diploma | c: PASSIVE
+18.3.c | o | school (škola) | encloses with the registration a copy of the document on the passed pedagogical-psychological-methodical-didactic group of subjects and on education | c: the candidate completed a non-teaching study;PASSIVE
+18.3.d | o | school (škola) | encloses with the registration the record of how the programme of preparation for the professional exam was carried out | c: PASSIVE
+19.1.a | o | MIN | informs the candidate and the school in writing of the date and place of the professional exam | c: all conditions of čl. 18 are met | r: čl. 18
+19.1.b | o | MIN | informs the candidate and the school in writing of the duties on the content of the exam, with the task and the practical part | c: all conditions of čl. 18 are met | r: čl. 18
+19.1.c | o | MIN | informs the candidate and the school in writing of the duties of the school where the exams are held: the technical side of the exam and the conditions for the committee's work | c: all conditions of čl. 18 are met | r: čl. 18
+19.2 | o | MIN | delivers the written notice before the date set for the exam | c: PASSIVE | v: deadline_days_before=15, deadline_from=counted back from the date set for the exam | r: čl. 19 st. 1
+20.1 | c | EC | may exempt the candidate from a part of the professional exam by decision, on the basis of a suitable document and the programme under which the candidate passed the professional exam in the original profession | c: the candidate completed a non-teaching study
+20.2 | o | CA | encloses the original or a certified copy of the document of st. (1) with the registration for the exam | c: seeks exemption from a part of the exam | r: čl. 20 st. 1
+21.1 | d | exam periods of the professional exam (ispitni rokovi) | may be regular and extraordinary | c: TEACH;A16
+21.2.a | d | exam periods of the professional exam (redovni ispitni rokovi) | the first regular one is from 1 March to 30 April | c: TEACH;A16 | v: starts_on=03-01, ends_on=04-30
+21.2.b | d | exam periods of the professional exam (redovni ispitni rokovi) | the second regular one is from 1 October to 30 November | c: TEACH;A16 | v: starts_on=10-01, ends_on=11-30
+21.3 | c | MR | sets extraordinary exam periods | c: a need caused by unforeseen circumstances or another reason;TEACH;A16
+21.4 | o | MR | adopts a decision on organising an extraordinary exam period, which sets precisely the time of the exam and the procedure and manner of taking it, in line with the circumstances in which it is held and the situation in the institutions | c: an extraordinary exam period is set;A16 | r: čl. 21 st. 3
+22.1 | c | MR | appoints the professional examination committee of three members, in line with the curricula and the language of instruction, before which the exam is taken | v: count_members=3 | q: Stručni ispit polaže se...nastava izvodi
+22.1.a | d | ECP | is a member of the committee and the examiner in the field of regulations | c: A2
+22.1.b | o | examination committee (examiner; ispitivač; professional exam) | is a university professor of methodology of the candidate's profession, or an educator, teacher or professional associate of the candidate's profession with at least 11 years of work experience in the profession after passing the professional exam | v: work_experience_years_min=11
+22.1.c | d | ME | is a member of the committee who takes part in its work without the right to decide
+22.2 | o | MR | appoints the examiner in methodology on the proposal of the competent religious community or church recognised by law | c: the trainee is a teacher of religion;PASSIVE
+22.3 | o | MIN | assigns one administrative worker to give the committee administrative and technical help | c: PASSIVE;A2 | v: count=1 | r: čl. 22 st. 1
+23 | c | MIN | adopts the rules of procedure (poslovnik) that prescribe how the examination committee works
+24 | c | MRN | determines the examination committees, their composition and members, and the list of institutions where the professional exam is taken | c: A12
+25.1 | c | ECP | directs the work of the committee
+25.2 | o | ECP | organises the work of the committee in all phases of the preparation and taking of the exam
+26.1 | o | ECP | takes over the candidate's documents and checks that the conditions for taking the exam are met | q: Predsjednik ispitne komisije...polaganje ispita
+26.1 | d | ECP | is responsible for all of the candidate's documents | q: te je odgovoran...dokumentaciju
+26.2 | o | MIN | keeps the documents on the professional exam | c: PASSIVE
+27..a | d | PE | covers, for an educator, written work (a written preparation), practical work with children and an oral exam
+27..b | d | PE | covers, for a teacher (učitelj, nastavnik, profesor), written work (a written preparation for a lesson), the holding of a lesson and an oral exam
+27..c | d | PE | covers, for a professional associate, written work, practical work suited to the associate's tasks and an oral exam
+27..d | d | PE | covers, for an associate in teaching (saradnik u nastavi), written work (a written preparation), a methodical presentation of one lesson of practical teaching or an exercise and an oral exam
+28.1 | d | written work of the professional exam (pisani rad) | tests a teacher's ability to plan and prepare a teaching unit well in line with the curriculum, and the ability of educators and professional associates to solve the pedagogical problem set by a topic of the pedagogical-psychological-methodical-didactic group of subjects
+28.2 | d | holding of a teaching unit (izvođenje nastavne jedinice) | is one lesson, or the time needed for one demonstrated exercise or rehearsal in practical teaching | v: count_lessons=1
+28.3 | x | EC | lets the oral part last longer than 45 minutes, the professional part longer than 30 and the general part longer than 15 | c: PASSIVE | v: duration_minutes_max=45, duration_minutes_max_professional=30, duration_minutes_max_general=15 | q: Usmeni dio ispita može...15 minuta)
+28.3 | d | oral part of the professional exam (usmeni dio) | tests the candidate's ability in the matter of the traineeship programme | q: njime se provjerava...stažiranja kandidata
+29 | o | EC | expresses success in a part of the exam and in the whole as "passed" (položio) or "not passed" (nije položio) | c: PASSIVE
+30.1 | d | CA | is directed to take the exam again | c: graded "not passed" in the written work, the holding of the lesson or the practical work
+30.2 | d | CA | is directed to take the oral part again | c: did not pass the oral part
+31.1 | d | CA | is deemed not to have taken the exam | c: does not come to the exam, or states before the lesson begins that he or she withdraws
+31.2 | d | CA | is deemed not to have passed the exam | c: withdraws from an exam already begun
+31.3 | p | EC | may postpone an exam that is scheduled or begun | c: the candidate is prevented by illness or other justified reasons from continuing the exam;PASSIVE
+32 | o | EC | keeps minutes of the exam (forms SI-4 and SI-4a), signed by the president and the members | c: PASSIVE
+33.1 | o | MIN | keeps the record of educators, teachers and professional associates who passed the professional exam
+33.2 | d | record of those who passed the professional exam (knjiga evidencije) | its data are of permanent value | v: retention=permanent | q: Podaci u knjizi...trajne su vrijednosti | r: čl. 33 st. 1
+33.2 | o | MIN | enters in the record the name, date of birth, unique identification number, qualification, title, date of the exam, file number of the decision on the exam, and date and place of issue of the certificate | c: PASSIVE | q: U knjigu evidencije...izdavanja potvrde
+34 | o | MIN | issues a certificate of the passed professional exam (form SI-5) to the educator, teacher or professional associate who passed | c: PASSIVE
+35.1 | d | costs of the professional exam (troškovi) | those of the first taking are paid from the Budget of the canton | c: the person is employed in an educational institution in the canton
+35.2 | o | CA | bears the costs of taking the exam again | c: did not pass the professional exam
+35.3 | o | VO | bears the costs of the professional exam, as set by the volunteering contract | c: did not work as an assistant to children with special needs included in regular education in a preschool institution, primary or secondary school;A3 | q: Volonter iz člana...ugovorom o volontiranju | r: čl. 5
+35.3 | d | costs of the professional exam (troškovi) | those of the first taking by a volunteer are paid in line with st. (1), from the Budget of the canton | c: the volunteer worked as an assistant in regular education;A3 | q: Volonteru koji je...ovoga člana | r: čl. 35 st. 1
+35.4 | o | CA | bears 70 % of the whole price of the professional exam | c: did not pass the oral part in the methodology of the subject | v: percent=70
+35.5 | o | CA | bears 50 % of the whole price of the professional exam | c: did not pass the oral general part (regulations) | v: percent=50
+36.1 | p | ME | has the right to payment for work with the educator, teacher, professional associate or volunteer during the traineeship | r: čl. 5 | q: Mentor koji radi...naknadu za rad
+36.1.a | p | ME | is paid for one lesson a week within the 40-hour working week | v: lessons_per_week=1, hours_per_week=40
+36.1.b | o | INST | settles the payment by a contract for services (ugovor o djelu), at the price set for a fee-paid lesson of a teacher or associate | c: the mentor has to be engaged from another school;PASSIVE
+36.2 | p | examination committee member (ispitna komisija; professional exam) | has, like the president, the right to payment for work in the examination committee
+36.3 | c | MR | sets the criteria and the amount of the payments of st. (1) and (2) by a separate decision | r: čl. 36 st. 1;čl. 36 st. 2
+37 | d | form (tiskanice SI-1 to SI-5) | the forms of čl. 8, 14, 18, 32 and 34 are a part of this Rulebook | r: čl. 8;čl. 14;čl. 18;čl. 32;čl. 34
+38 | o | MIN | recognises under this Rulebook a professional exam for educator, teacher or professional associate passed outside the canton or outside BiH | c: the candidate first passes a supplementary exam, if any, which the Ministry sets at the candidate's request;PASSIVE
+39.1 | o | school (škola) | recognises the professional exam of a teacher or professional associate who passed it in primary or secondary education | c: on entering an employment relationship in a primary or secondary school;PASSIVE
+39.2 | o | school (škola) | recognises the general part of the professional exam | c: the teacher or professional associate changed the profile of the profession while working in the school;PASSIVE | q: Nastavniku, profesoru...opći dio stručnog ispita
+39.2 | o | teacher or professional associate (nastavnik, profesor, stručni saradnik) | passes the written work or the holding of a lesson, or the practical work, in the newly acquired profession | c: changed the profile of the profession while working in the school | q: ali je dužan...nove struke
+39.3 | o | CA | takes the professional exam for the other post too, as teacher or as professional associate | c: has the qualification and profile for both teacher and professional associate;passed the professional exam for one of them only
+39.4 | o | INST | bears the costs of the professional exam in full | c: the candidate works in it;read as the exams of čl. 39 (the text says only 'troškove stručnog ispita'), since čl. 35 governs the costs of the others
+40.1 | d | RB | on its entry into force ends the Rulebook of 16/04, 3/11, 7/11 and 17/12
+40.2 | d | RB | enters into force on the day of its publication
+@ canton-srednjobosanski/pravilnik-o-polaganju-predmetnih-i-razrednih-ispita-u-osnovnoj-skoli
++
+1 | d | RB | sets the reasons, manner and time of taking subject and grade exams in the primary school
+2 | p | PP | may take subject and grade exams | c: in grades I to VIII;did not attend lessons regularly because of illness and other justified reasons, or stayed ungraded in some or all subjects;EIGHT | v: grade_level_min=1, grade_level_max=8
+3 | o | PP | takes subject and grade exams before an examination committee, in line with the primary school curriculum | c: PASSIVE
+4 | o | SCH | organises subject and grade exams in two regular periods, at the end of June and of August | v: periods_per_year=2 | q: Predmetne i razredne ispite...lipnja i kolovoza
+4 | p | SCH | may organise subject and grade exams outside the two regular periods | c: in exceptional cases | q: a u iznimnim slučajevima i izvan tih rokova
+5 | x | PP | attends regular lessons of the next grade | c: has not passed the whole grade exam by 1 September, or in exceptional cases by 30 September | v: deadline_date=09-01, deadline_date_exceptional=09-30
+6.1 | c | TC | appoints the examination committee before which subject and grade exams are taken | q: Predmetni i razredni ispiti...osnovne škole
+6.1 | d* | EX | has three members: the president (the class teacher, razrednik), the examiner (the teacher of the subject, or the teacher of the class where the exam is for pupils of class teaching) and a permanent member | v: count_members=3 | q: Povjerenstvo se sastoji...stalni član povjerenstva
+6.2 | o | PP | takes the grade exam separately for each grade | c: grades IV to VIII;EIGHT | v: grade_level_min=4, grade_level_max=8
+7 | p | PP | may take the grade exam for two grades at the same time | c: only for grades I, II and III | v: grades_count=2, grade_level_min=1, grade_level_max=3
+8 | o | DIR | directly supervises the work of the examination committee, with the cooperation of the pedagogue or psychologist
+9 | o | SCH | checks the candidate's identity and looks into the pedagogical documents on which the exam was approved, before the exam | c: PASSIVE
+10 | o | PP | applies to the school for a subject or grade exam | c: wishes to take the exam | v: deadline_days_before=15, deadline_from=counted back from the exam periods of čl. 4 | r: čl. 4 | q: Učenik koji želi...ovoga pravilnika
+10 | o | PP | states in the application the grade and the subjects to be examined | c: 'treba' | q: U prijavi za polaganje...želi polagati
+10 | o | PP | encloses the pupil's booklet or the certificate of the completed grade, and documents that show that the exam is taken for justified reasons | q: Uz prijavu za polaganje...polaganju ispita
+11 | c | TC | determines the exam periods on the basis of the documents | q: Učiteljsko vijeće...ispitne rokove
+11 | o | EXP | determines the place and time of the exam in the school and informs the pupil | q: predsjednik ispitnog povjerenstva...izvješćuje učenika
+12 | o | EX | holds the exams in two or more days | c: the exams have a written and an oral part;'u pravilu' (as a rule);PASSIVE | v: exam_days_min=2
+13 | d | written part of the exam (pismeni dio ispita) | lasts 80 minutes as a rule | c: 'u pravilu' (as a rule) | v: duration_minutes=80 | q: Pismeni dio ispita u pravilu traje 80 minuta
+13 | x | EX | lets the oral part last longer than 15 minutes for one candidate in one subject | c: PASSIVE | v: duration_minutes_max=15 | q: Usmeni dio ispita...15 minuta
+14 | o | EXM | keeps minutes for each pupil during the exam | q: Tijekom ispita...ispitnog povjerenstva
+14 | o | EXP | signs the minutes, with the other member of the committee | q: a potpisuje ga...povjerenstva
+15 | o | EXM | enters in the minutes the pupil's personal data, the questions of the oral and written parts and the grades of those parts or of the subjects examined | c: PASSIVE | q: U zapisnik se upisuju...učenik polagao | r: čl. 14
+15 | o | EXM | encloses the pupil's written papers with the minutes | c: PASSIVE | q: Zapisniku se prilažu...radovi učenika
+15 | o | SCH | keeps the minutes of the exams and the pupils' written papers in the school archive | c: PASSIVE | q: Zapisnici o ispitima...pismohranu škole
+16 | c | EX | determines the grade in each subject on the proposal of the examiner | q: Ispitno povjerenstvo...prijedlog ispitivača
+16 | o | EX | takes account, in the final grade, of the grade of the written part beside the results of the oral part | c: PASSIVE | q: Pri zaključivanju...dijela ispita
+17 | o | EXP | announces the results on the day the examination ends, or at the latest one day after the grade exam ends | v: deadline_days=1, deadline_from=the end of the grade exam
+18 | p | PP | may object to the school | c: not satisfied with the grade determined by the examination committee | v: deadline_days=3, deadline_from=receipt of the notice | q: Ako učenik nije zadovoljan...primitka obavijesti | r: LAWP čl. 47
+18 | o | SCH | organises another exam before a different examination committee | c: the teachers' council finds the objection justified | v: deadline_days=3, deadline_from=the acceptance of the objection | q: Ako učiteljsko vijeće...uvažavanja prigovora | r: LAWP čl. 47
+18 | x | PP | objects to the decision of the second examination committee | c: 'nema pravo prigovora' | q: Na odluku drugog...pravo prigovora | r: LAWP čl. 47
+19 | o | SCH | enters the grades in the subjects and the general success in the main register (matična knjiga) and in the pupil's booklet or certificate | c: the pupil passed the grade exam;PASSIVE
+20 | d | RB | on its adoption ends the earlier rulebooks on grade and subject exams in primary schools
+21 | d | RB | enters into force on the eighth day after its publication in Službene novine Županije Središnja Bosna | v: in_force_days_after_publication=8

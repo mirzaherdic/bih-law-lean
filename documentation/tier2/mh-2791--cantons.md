@@ -100,6 +100,8 @@ Pedagogical standards for preschool, primary and secondary schools: MH-3010. The
 
 Amendment regression: MH-3024 (done, no candidate). Rest of the searches: MH-3026. No law on research, inspection or textbooks was found (MH-3012); bylaws: school standards, textbook standard and redundancy criteria ingested in MH-3190, norms MH-3506 (done; search MH-3645), MH-3507 (136 and 151 norms; search MH-3646); higher and adult education bylaws ingested in MH-3192, norms MH-3513 to MH-3516 (MH-3514: 255 and 47 norms; search MH-3846; MH-3515: 291 norms, search MH-3849); school rulebooks in MH-3191, norms MH-3517–MH-3520. čl. 6–12 and 92–99 of the primary school law are missing (11/01, pages 466 and 482); the search is parked in MH-851. Candidates: MH-3030, MH-3031.
 
+Norms of the professional exam and the subject and grade exam rulebooks: MH-3518 (done: 109 and 34 norms; search MH-3851).
+
 ### Hercegovačko-neretvanski kanton
 
 | Act | Gazettes in the text | Norms | Findings: certified / open / rejected | Techniques still open in the ledger |

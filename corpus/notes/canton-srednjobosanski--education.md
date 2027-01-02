@@ -186,3 +186,6 @@ Acts: `canton-srednjobosanski/pravilnik-o-strucno-pedagoskom-nadzoru-u-odgojno-o
 - **Subject and grade exams** 10/03 are written for the eight-year school.
 - **Repealed bases**: several preschool rules rest on the law 11/01; čl. 79 st. (2) of 10/17 keeps them where they do not contradict it.
 - **In force before publication**: 6/15, 8/15, 13/15, 4/16, 6/19 and every amendment take effect on adoption; 13/14 from a school year already begun.
+- **Professional exam, norms** (MH-3518): every norm carries the condition that it binds preschool staff only so far as it does not contradict 10/17 (čl. 79 st. (2)), whose čl. 47 st. (3) gives these rules to the
+  Government. Čl. 39 st. (4) (the institution pays 'in full') is read as the exams of čl. 39 only, beside čl. 35. 'Ispitna komisija' here examines staff, 'ispitno povjerenstvo' of 10/03 pupils.
+- **Subject and grade exams, norms** (MH-3518): čl. 6 has two paragraphs; its members stand as dashes in the first and are one norm. Objections: read čl. 18 with the law's čl. 47.

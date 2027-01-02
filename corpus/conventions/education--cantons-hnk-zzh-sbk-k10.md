@@ -112,6 +112,12 @@ Those of Zapadnohercegovački kanton and Kanton 10 are in `corpus/conventions/ed
   'osigurava') is an `obligation` with a condition saying so. The European standards of čl. 3 to 6 are norms with a condition on whom they bind. Further keys: `students_per_line_years_1_2` /
   `_other_years` (`_max_…` where the row says 'do'), `hours_teaching_max` (no unit of time printed), `hours_per_week_overtime_max`, `hours_per_week_teaching_and_preparation`,
   `librarian_secondary_count`, `head_of_student_service_count`, `clerk_count`, `area_m2_per_reader`, `library_units_per_student_min`, `copies_min`. Leads: `documentation/leads/mh-3514-sbk-higher-education-standards.md`.
+- The Srednjobosanski kanton rulebooks on the professional exam and on subject and grade exams (MH-3518: 3/14 with 16/20, 2/22, 3/22, 12/26; 10/03, Croatian; text in
+  `scripts/corpus/sbk_exam_rulebooks_norms.txt`) use the bodies above and: `educator, teacher or professional associate (…)` where the text lists all of them, `candidate for the professional exam
+  (kandidat)`, `volunteer (volonter; čl. 5)`, `mentor`, `examination committee (…; professional exam)` with `(president; …)`, and for pupils `school (examination committee; …)` with `; president`,
+  `; permanent member`. A condition of admission ('pod uvjetom da ima') is an `obligation` ("only with"). Value keys: `volunteer_teaching_years_min`, `lessons` (`_min`, `_max`), `days_per_month_min`,
+  `hours_total`, `duration_minutes` (`_max`, `_max_professional`, `_max_general`), `exam_days_min`, `periods_per_year`, `deadline_date_exceptional`, `grade_level_min` / `_max`, `starts_on` / `ends_on`.
+  Leads: `documentation/leads/mh-3518-sbk-exam-rulebooks.md`.
 - Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202: Zakon o visokom obrazovanju u
   Hercegovačko-neretvanskom kantonu 4/12, as published, the Bosnian edition, Latin script; the primary school
   law was ingested from an unofficial consolidation, MH-778, `corpus/notes/canton-hercegovacko-neretvanski.md`; the secondary

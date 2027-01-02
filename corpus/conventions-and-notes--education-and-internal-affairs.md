@@ -27,6 +27,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | Standards of primary and secondary schools of Srednjobosanski kanton (MH-3507: 8/05, Croatian; 15/02, Bosnian; text in scripts/corpus/sbk_primary_secondary_standards_norms.txt) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Higher education rulebooks of Srednjobosanski kanton on the register, diploma, titles and scientific fields (MH-3515 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | The Srednjobosanski kanton higher education standards and the rulebook on the founding commission (MH-3514: 11/13 and 9/13, Croatian; text in scripts/corpus/sbk_higher_education_standards_norms.txt) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| The Srednjobosanski kanton rulebooks on the professional exam and on subject and grade exams (MH-3518 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | HNK bylaws on higher education, scholarships and the inspectors' card (MH-3508; text in scripts/corpus/hnk_higher_education_bylaws_norms.txt) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | HNK secondary school law (MH-779 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
