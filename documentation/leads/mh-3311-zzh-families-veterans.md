@@ -29,7 +29,7 @@ support to families with children; DL = FBiH law on demobilised veterans; VL = F
 | BIH-4486 | Z čl. 22 c, d vs VL čl. 29 st. 2, HL čl. 3 st. 2 | Housing: decorated veteran before an invalid (as BIH-4345) | MH-3795 |
 | BIH-4487 | Z čl. 53 vs ZP čl. 10 | Fine on a municipality (as BIH-4343) | MH-3795 |
 
-MH-3792 proved BIH-4474, 4475, 4476 and 4481 once; each rests on readings, with the others proved as controls (the findings' explanations).
+MH-3792 proved BIH-4474, 4475, 4476 and 4481 once; each rests on readings, with the others proved as controls (the findings' explanations). MH-3973 proved them again: 4475, 4476 and 4481 certified, 4474 a candidate (whether a cantonal special law is a 'drugi zakon' of Zakon o radu čl. 1).
 
 MH-3793: BIH-4477, 4479 and 4480 proved once; BIH-4478 rejected (N čl. 15 st. 2 states the law's condition itself).
 

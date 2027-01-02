@@ -17,10 +17,12 @@ Decided in MH-2460 on the labour laws of two cantons:
 
 - **A cantonal law that gives a right 'u skladu sa Zakonom o …' of the Federation, beside its own general bars** (Kanton Sarajevo social protection law čl. 6, 7, 45; MH-3070, BIH-2622, 2623, proved once): the words may bring in the federal
   conditions or not, and no clause decides. Prove both; the finding stays a `candidate`. Look for the canton's own bylaw first: where it applies the federal rule (the base of payments, BIH-2624, rejected), that supports the reference.
+- **A cantonal cap on the leave after the loss of a child** (West Herzegovina čl. 24 'najviše 45 dana', Posavina; against Zakon o radu čl. 66 'najmanje 45 dana'; BIH-4474, 4316, each proved twice): the same question of čl. 1 for a special
+  cantonal law. Prove both; the finding stays a `candidate`.
 - **A federal law that gives 'sva prava propisana zakonima … kantona'** (FBiH veterans' law čl. 20a; Posavina Canton age limit and household, MH-3744, BIH-4322, 4323, proved once): the rights themselves, or with the canton's conditions.
   No clause decides. Prove both; the finding stays a `candidate`. Date the witness: a child of a veteran killed by 23. 12. 1996 is over 25 today.
 
-- **A cantonal benefit for unemployed mothers beside the federal one** (52/22; MH-3743, BIH-4313 to 4315, proved once): where conditions, amount, time limit and centre are those of the federal law and the canton mentions no other benefit, it is the federal right (čl. 10 st. 2, 29
+- **A cantonal benefit for unemployed mothers beside the federal one** (52/22; MH-3743, BIH-4313 to 4315, 4475, 4476, certified): where conditions, amount, time limit and centre are those of the federal law and the canton mentions no other benefit, it is the federal right (čl. 10 st. 2, 29
   st. 2, 45), not an additional one (čl. 10 st. 3). An inference: prove the other reading as a control. Where the canton gives more, it may be one. The agreements on social insurance that čl. 9 st. 2 asks for are in `corpus/state/`; whether one covers 'isto pravo' is an `OpenTerm`.
 - **The same aid in Kanton 10** (decision 6/23; MH-3960): a preamble that cites both čl. 10 st. 3 and 45 does not make it an additional right where another benefit of the act (a one-off 300 KM) explains st. 3 (BIH-4435, certified).
   **A condition of BiH citizenship against čl. 9 st. 2** (BIH-4436, proved twice): every agreement in the corpus equates the other state's citizens with those of BiH (čl. 4), so where the agreement covers 'isto pravo' it may also make her a citizen for

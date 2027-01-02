@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3973 · Cross-check: BIH-4475, 4476 and 4481 certified (family support in Zapadnohercegovački kanton); BIH-4474 proved twice, stays a candidate (is a special cantonal law a 'drugi zakon' of Zakon o radu čl. 1).
 - 2027-01-02 · MH-3972 · Cross-check of five Kanton 10 social care findings: BIH-4412 and 4413 certified; BIH-4411, 4414 and 4415 proved twice, stay candidates (open readings; 4415 waits for FBiH 9/10, MH-3969)
 - 2027-01-02 · MH-3971 · Cross-check of four Brčko health law findings: BIH-4075, BIH-4076 and BIH-4077 certified (BIH-4077 on the open term of insurance coverage); BIH-4080 proved twice, stays a candidate (the priority turns on how the two articles are compared).
 - 2027-01-02 · MH-3967 · Cross-check: BIH-4455, BIH-4459 and BIH-4460 certified; BIH-4463 proved twice, stays a candidate (60/23 čl. 4 may cover the milder cantonal rule)
