@@ -97,6 +97,12 @@ Decided in MH-2460 on the labour laws of two cantons:
   BIH-2819, 2979, 4296, 4302, 4346, 4405 and 4485: give them one answer, unless a text of their own decides.
   Against a later *federal* income limit the later law prevails, since the conditions cross (MH-3083, BIH-2979, rejected, as BIH-2819 in MH-3081); that does not decide the pairs with a canton's law.
 
+- **Unsko-sanski kanton, five pairs proved once** (MH-3739). Each rests on a reading no words decide: prove the readings; without words that decide, the finding stays a `candidate`.
+  - A lower pay compensation after a stillbirth against 'sva prava po osnovu porođajnog odsustva' (Zakon o radu čl. 66; BIH-4294): the amount, or only some compensation, and what 'u skladu sa posebnim zakonom' leaves to the canton.
+  - 'Nije prijavio nastale promjene' without words on knowledge (BIH-4295), beside an item of the same paragraph that asks for knowledge: the closed list is read as in BIH-2139 (certified); that the silence means any change is an inference.
+  - 'Ne utječe na … ostala prava' (BIH-4296, 4302): as BIH-4406.
+  - A general definition with an earlier end of the war than the definition of the status in the next article of the same law (BIH-4304): the special definition may keep its own date. Take as witness the minister who makes the rules on status.
+
 - **A cantonal rule in the words of a federal article that was later replaced** (carry-over of appropriations, Bosansko-podrinjski kanton čl. 24 st. 3, FBiH budgets law čl. 58 st. 3; MH-2297, BIH-2499, certified): read the federal article as first
   published before asking whether the canton's term means the one the federal law now defines. Where the canton kept the older words and the amendment brought in another term with its own definition, it does not. An inference: prove the federal term as a control.
 
