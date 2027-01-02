@@ -24,6 +24,10 @@ measure, and no body weighs the conviction. KZ čl. 118 st. 1 tač. c speaks of 
 main objection: each act has a separate ground for that, which the police may use. The refusal eleven years after prison stands on both readings. The shared model is in module `Bih3999`; BIH-4004 to 4008 (MH-3530) can use it
 (`loss`, `refusal`, `NotMet`), with another `NotMet` for the two laws that list offences.
 
+**Answer for BIH-4004 to 4008 (MH-3530, all proved once): yes**, for the same reasons: 'oduzima se', 'donosi rješenje', 'ће донијети рјешење' and 'oduzet će se' are orders. Two laws give some room: BPK čl. 25 st. 1 (a
+commission finds whether the case has arisen, read as a question of fact; the claim rests on čl. 50 st. 1) and Posavina čl. 42 st. 2 (the police weigh milder results of somebody who is no repeat offender; there nothing collides, and
+the claim rests on čl. 20 st. 1). The model for a law with a list of offences is in module `Bih4007` (`onOffender`, `lift`).
+
 ## Candidates
 
 | Id | Act | Condition | Approval taken | Weapon and papers taken | Refusal |

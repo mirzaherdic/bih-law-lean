@@ -28,5 +28,7 @@ alike; a bylaw (BIH-2218) and a cantonal law (another legal order: BIH-2184, 219
 **A loss or bar a body must carry out** (weapon papers and approvals in five cantons, BIH-3999 to 4003, MH-3529, proved once; before them BIH-2216, 2657, 4009): it is a legal consequence when the law attaches it to the conviction alone and leaves the
 body nothing to weigh; čl. 118 st. 1 tač. c itself names permits that only a decision can take. An inference: prove as controls that nothing collides if it is a mere condition of fitness, and that the bar after ten years stands even so (čl. 121 st. 1).
 Look for a word of duty and for a proceeding of its own beside the judgment (BIH-2656, 2664, left open).
+Decided alike for five more cantons (BIH-4004 to 4008, MH-3530, proved once). Look for a clause that lets the body weigh milder cases (Posavina čl. 42 st. 2): where it holds nothing collides, so write it as an `Exception` and rest the claim on the paper it
+does not reach. A list of offences is no defect (čl. 117 st. 1); the missing limit of sanction and time is.
 
 The Brčko code (in force 1 July 2003) čl. 117 to 121: the same rules, ten years at most. An older Brčko law with such a bar (BIH-4119, BIH-4120) is treated alike. Date the bar in the original act: consolidated texts do not show which amendment wrote it.

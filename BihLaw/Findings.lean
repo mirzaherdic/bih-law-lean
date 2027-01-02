@@ -5393,6 +5393,11 @@ import BihLaw.Findings.Bih4000
 import BihLaw.Findings.Bih4001
 import BihLaw.Findings.Bih4002
 import BihLaw.Findings.Bih4003
+import BihLaw.Findings.Bih4004
+import BihLaw.Findings.Bih4005
+import BihLaw.Findings.Bih4006
+import BihLaw.Findings.Bih4007
+import BihLaw.Findings.Bih4008
 import BihLaw.Findings.Bih4009
 import BihLaw.Findings.Bih4009CrossCheck
 import BihLaw.Findings.Bih4010
