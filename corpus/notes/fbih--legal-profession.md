@@ -18,6 +18,9 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-prof
   st. 7, 116 and 118; the norms name the term where a period runs from it.
 - The bylaws of čl. 125 and the Statute, Code and Tariff are not in the corpus. The law leaves to them, among others, the minor breaches (čl. 111 st. 4)
   and the period for deciding on an appeal against a temporary ban (čl. 48 st. 2).
+- **The earlier law** (25/02, 40/02, 29/03, 18/05, 68/05, 42/11; ended by čl. 129) is not in the corpus. Read in MH-1979 for its disciplinary measures only: the High Representative's translation of 25/02 (ohr.int, legal
+  department, 'Attorney's Profession') and copies of the consolidated text (advokomfbih.ba, advokat-prnjavorac.com). Its čl. 59 has no permanent measure. The law before 2002 was not found by web search (the Internet Archive refused
+  requests). The new Statute (66/26) and disciplinary rulebook (2026) are on advokat-prnjavorac.com; not ingested.
 - **Candidate search done** (MH-1642): BIH-2749 to 2761; dropped pairs in `documentation/leads/mh-1642-legal-profession-search.md`. The laws on civil procedure and
   notaries (below) are still to be compared (MH-1982).
 

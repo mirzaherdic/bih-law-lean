@@ -2,13 +2,13 @@
  "id": "BIH-2756",
  "source": {
   "title": "ed2ac5c8e914d816",
-  "explanation": "9b24cf87cd8902b5",
+  "explanation": "69a8b5efc875fab1",
   "defect.condition.0": "7ea6e3cb1ecafb18",
   "defect.why_unsatisfiable.0": "00885fbd621d6120"
  },
  "text": {
   "title": "Zabrana novog upisa za advokata kojem je izrečena 'disciplinska mjera trajnog gubitka prava na obavljanje advokature' (FBiH Zakon o advokaturi čl. 44 st. 1): zakon nema takvu mjeru, njegova najduža zabrana traje pet godina (čl. 114 st. 1 i 6)",
-  "explanation": "Na koga se odnosi: na advokate koje je disciplinski sud brisao. Drugi slučaj iz čl. 44 st. 1 pretpostavlja mjeru trajnog gubitka prava. Lista sankcija u čl. 114 st. 1 je zatvorena (opomena, javna opomena, novčana kazna, zabrana uz brisanje), a st. 6 ograničava zabranu na trajanje od šest mjeseci do pet godina, nakon čega je moguć novi zahtjev (čl. 114 st. 8, 44 st. 2). Po ovom zakonu niko ne može ispuniti taj uslov. Misli se samo na drugu polovinu rečenice; prva (osuda) ima vlastite slučajeve. Dvojbe: (1) trajna mjera izrečena po ranijem zakonu (40/02 i izmjene, nisu u korpusu), ili u postupcima dovršenim po njemu (čl. 127), dala bi toj odredbi slučaj primjene; nije provjereno je li taj zakon imao takvu mjeru, a ako ju je imao, pravilo nije mrtvo; (2) Statut ili disciplinski pravilnik ne mogu dodati sankciju na zakonsku listu (čl. 105 st. 2), a nijedan od njih nije pročitan. Tekst je kopija zakona u verziji u kojoj ga je usvojio Parlament, a ne stranica službenog glasila.",
+  "explanation": "Ko: advokati koje je disciplinski sud brisao. Drugi slučaj iz čl. 44 st. 1 pretpostavlja mjeru trajnog gubitka prava. Lista sankcija u čl. 114 st. 1 je zatvorena (opomena, javna opomena, novčana kazna, zabrana uz brisanje), a st. 6 ograničava zabranu na period od šest mjeseci do pet godina, nakon čega je moguće podnijeti novi zahtjev (čl. 114 st. 8, 44 st. 2). Po ovom zakonu niko ne može ispuniti taj uslov. Misli se samo na drugu polovinu rečenice; prva (osuda) ima svoje slučajeve (whole_sentence_live). Dokazano jednom u MH-1979, za mjere iz ovog zakona. Ni raniji zakon, koji čl. 127 zadržava za postupke pokrenute prije, nije imao trajnu mjeru: njegov tekst je pročitan u MH-1979 izvan korpusa (prijevod Visokog predstavnika od 25/02 i primjerci prečišćenog teksta), a njegove najteže mjere su zabrana od šest mjeseci do pet godina i brisanje za vrijeme trajanja zabrane (dead_with_earlier_law). Dvojba koja ostaje: ako 'disciplinska mjera' znači i mjeru po drugom zakonu, kao što je onaj koji je bio na snazi prije 2002. godine, čiji tekst nije pronađen, ili po stranom zakonu, odredba može imati slučaj primjene (live_if_any_law). Statut i disciplinski pravilnik ne mogu dodati sankciju na listu iz zakona (čl. 105 st. 2). Tekst je primjerak Parlamenta zakona u obliku u kojem je usvojen, a ne stranica službenog glasila.",
   "defect.condition.0": "izrečena disciplinska mjera trajnog gubitka prava na obavljanje advokature",
   "defect.why_unsatisfiable.0": "Sankcije iz čl. 114 st. 1 čine zatvorenu listu bez trajnog gubitka, a čl. 114 st. 6 ograničava zabranu uz brisanje na pet godina."
  }

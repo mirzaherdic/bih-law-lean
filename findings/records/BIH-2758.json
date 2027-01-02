@@ -3,7 +3,7 @@
   "title": "Lawyer elected or appointed to a public office: the right to practise ceases temporarily and revives after the office (FBiH Zakon o advokaturi čl. 45 st. 3) vs it ends and the lawyer is deleted within 15 days (čl. 42 st. 1 tač. k and st. 3 with čl. 25 st. 1)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,18 @@
   ],
   "explanation": "Who: lawyers who become ministers, mayors, judges or members of other public bodies. Witness: a lawyer is appointed minister in a cantonal government, an office that cannot be held beside legal practice. By čl. 45 st. 3 the right ceases for the time of the office, a temporary stand-in is named (čl. 46), and the lawyer is deleted only if no request to go on follows within 30 days after the office (čl. 45 st. 6). By čl. 42 st. 1 tač. k with čl. 25 st. 1, performing an incompatible public duty ends the right, and the regional association deletes the lawyer within 15 days; a new entry then needs a new procedure (čl. 44 st. 3). Neither rule is narrower: čl. 45 st. 3 covers every public office in the bodies it names, also a compatible one; čl. 25 covers posts in companies, banks and other bodies too. Doubts: (1) čl. 45 st. 3 may be meant as the special rule for public office, which leaves čl. 25 for a lawyer who takes the office and goes on practising; the words of čl. 42 st. 1 tač. k ('obavljanja djelatnosti') do not ask for that; (2) which public duties are incompatible is left to the Statute and the Code (čl. 25 st. 2), not read; the certify session may need an open term. The text is the Parliament's copy of the law as adopted, not the gazette page.",
   "found_in": "MH-1642",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2758",
+    "theorem": "BihLaw.Findings.Bih2758.not_genuine"
+  },
+  "open_terms": [
+    {
+      "term": "javnu dužnost koja je nespojiva s advokatskom djelatnošću",
+      "article": "čl. 25 st. 1",
+      "decided_by": "the bar association under its Statute and Code (čl. 25 st. 2), under court review",
+      "why": "the law does not list the incompatible public duties"
+    }
+  ],
+  "rejected_reason": "Proved in Lean (MH-1979): BihLaw.Findings.Bih2758.not_genuine (¬ GenuineConflict), whichever public duties are incompatible (open term). Čl. 25 st. 1 speaks to an 'advokat', by čl. 2 st. 1 tač. a one who is entered 'i obavlja advokaturu'. By čl. 45 st. 3 the right ceases for the time with the election or appointment, and by st. 4 the request is filed before the office begins. Who then stops practising performs no public duty beside legal practice, so čl. 25 and čl. 42 st. 1 tač. k do not reach them, and čl. 45 st. 6 deletes them only after the office if they do not ask to go on. Čl. 42 st. 1 tač. k keeps its cases: who performs the office and goes on practising, and the posts in companies and banks; there it is a ground of its own, from which čl. 45 st. 3 does not protect. This is an inference from the definition and from čl. 45 st. 4 and 6; no clause says it. By the words of čl. 42 st. 1 tač. k alone the two would collide for an incompatible office, if some public office is compatible (conflict_by_words_alone); if every one is incompatible, čl. 45 st. 3 is the narrower rule and prevails (settled_if_every_office_incompatible)."
 }

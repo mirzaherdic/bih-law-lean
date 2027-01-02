@@ -77,6 +77,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     kinds. An inference: prove the letter of the duty as a control.
   - **A last hour for a ban that a late report itself brings about** ('mora se donijeti najkasnije 24 sata prije', RS law on public assembly čl. 13; MH-2658, MH-2729, BIH-3801, proved twice): a duty that remains, or the limit of the
     power, after which nothing is asked. Prove both; without words that decide, the finding stays a `candidate`. A deadline for deciding an appeal the act orders to be decided is another matter (BIH-3344).
+  - **A period that runs back from the use of a right** ('najkasnije 30 dana prije početka korištenja prava', FBiH Zakon o advokaturi čl. 45 st. 2; MH-1979, BIH-2757, rejected) is no impossible duty for a sudden event where the person
+    chooses the day of use. Prove as a control the reading that the use begins with the event.
   - **A duty to send something to a recipient described by a relation** (the court 'na čijem području zavještalac ima prebivalište', the institution that holds the information) is owed where there is such a recipient: no impossible duty
     where there is none (BIH-2023, 2111, 3958, rejected). An inference: prove the duty without the relation as a control. It does not reach a duty owed in every case, such as a tax, that only lacks a way to perform it (BIH-0608, 0612, 0613, certified).
   - **Something to be returned by a day, and 'ne vraća se' on a ground that arises later** (the second-ranked bidder's deposit, RS rulebook 91/20 čl. 55; MH-3676, BIH-4202, rejected): in one article the second paragraph is an

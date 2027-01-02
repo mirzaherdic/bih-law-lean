@@ -14,11 +14,11 @@ rulebooks of the Bar Association are not either.
 | BIH-2751 | čl. 26 st. 1, čl. 84 st. 2 | trainee standing in for the lawyer (rejected in MH-1978: no collision) |
 | BIH-2752 | čl. 42 st. 3 and 6, čl. 73 st. 2, čl. 99 st. 1 tač. d | who deletes an associate (rejected in MH-1978: no collision) |
 | BIH-2753 | čl. 76 st. 3, čl. 79 tač. l, čl. 86 st. 2 and 3 | trainee after the conditions for the bar exam are met (rejected in MH-1978: no collision) |
-| BIH-2754 | čl. 42 st. 3, čl. 120 st. 2 and 3 | deletion in 15 days against the delaying effect of an appeal |
-| BIH-2755 | čl. 44 st. 1 and 2, čl. 7 st. 2 | new entry after a security measure |
-| BIH-2756 (`dead_rule`) | čl. 44 st. 1, čl. 114 st. 1 and 6 | a permanent measure that does not exist |
-| BIH-2757 (`impossible_duty`, weak) | čl. 45 st. 1, 2 and 5 | request 30 days ahead for a sudden impediment |
-| BIH-2758 | čl. 45 st. 3, čl. 42 st. 1 tač. k, čl. 25 st. 1 | public office: suspension or end of the right |
+| BIH-2754 | čl. 42 st. 3, čl. 120 st. 2 and 3 | deletion in 15 days against the delaying effect of an appeal (proved once, MH-1979) |
+| BIH-2755 | čl. 44 st. 1 and 2, čl. 7 st. 2 | new entry after a security measure (proved once, MH-1979) |
+| BIH-2756 (`dead_rule`) | čl. 44 st. 1, čl. 114 st. 1 and 6 | a permanent measure that does not exist (proved once, MH-1979) |
+| BIH-2757 (`impossible_duty`, weak) | čl. 45 st. 1, 2 and 5 | request 30 days ahead for a sudden impediment (rejected in MH-1979: the period runs to the use of the right) |
+| BIH-2758 | čl. 45 st. 3, čl. 42 st. 1 tač. k, čl. 25 st. 1 | public office: suspension or end of the right (rejected in MH-1979: čl. 25 reaches who practises, čl. 2) |
 | BIH-2759 (weak) | čl. 39 st. 4, čl. 40 st. 1, čl. 15 st. 1 | who fixes the minimum insurance |
 | BIH-2760 (`gap`) | čl. 42 st. 4, čl. 7 st. 3 | day the right ends without a court decision |
 | BIH-2761 | ZKP čl. 61 st. 1, čl. 38 st. 1 and 2 | file during the investigation |

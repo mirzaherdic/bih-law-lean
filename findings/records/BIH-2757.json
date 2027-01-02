@@ -3,7 +3,7 @@
   "title": "Lawyer prevented from working by a sudden event other than illness or care: the request for temporary cessation is due 30 days before it begins (FBiH Zakon o advokaturi čl. 45 st. 2 with st. 1 tač. a)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -41,5 +41,10 @@
     "duty_norm": 1,
     "situation": "A flood on 1 June cuts a lawyer off from the office and the courts for six weeks. The lawyer uses the right to temporary cessation 'za vrijeme privremene spriječenosti' from that day.",
     "why_impossible": "The request was due on 2 May at the latest, when nothing was known of the impediment; every request after the event is late, and čl. 45 st. 2 allows a later one only for the causes of item b)."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2757",
+    "theorem": "BihLaw.Findings.Bih2757.not_impossible"
+  },
+  "rejected_reason": "Proved in Lean (MH-1979): BihLaw.Findings.Bih2757.not_impossible (¬ ImpossibleDuty). For item a) the 30 days of čl. 45 st. 2 run to 'početak korištenja prava', the day from which the lawyer uses the right, not to the beginning of the impediment; the same paragraph counts 'od nastanka privremene spriječenosti' where it means that, in item b). So whoever is suddenly prevented applies at once and uses the right from the 31st day (right_can_be_used); whoever is prevented for a shorter time does not use it and owes no request. The days before cost nothing by themselves: čl. 42 st. 1 tač. j ends the right only after more than six months without practice. That the lawyer chooses the day is read from 'korištenje prava'. Only if the right were used from the first day of the impediment would every request be late (impossible_if_use_begins_with_impediment). That a short sudden impediment outside item b) stays without the right is a question of policy, no impossible duty."
 }

@@ -3,12 +3,14 @@
  "source": {
   "title": "be2a86bdb0b2744c",
   "explanation": "edcb10eb233e367b",
+  "rejected_reason": "096b21fac1e1647e",
   "defect.situation.0": "b3826d175293373b",
   "defect.why_impossible.0": "447a587fd0a42f08"
  },
  "text": {
   "title": "Advokat kojeg iznenadni događaj, a ne bolest ili njega, sprečava u radu: zahtjev za privremeni prestanak podnosi se 30 dana prije njegovog početka (FBiH Zakon o advokaturi čl. 45 st. 2 u vezi sa st. 1 tač. a)",
   "explanation": "Ko: advokati koji iznenada ne mogu raditi. 'Privremena spriječenost' stoji u obje tačke čl. 45 st. 1. Za razloge iz tačke b) (bolest, porodiljsko odsustvo, njega) zahtjev se može podnijeti naknadno u roku od 30 dana. Za svaki drugi razlog primjenjuje se tačka a), te se zahtjev podnosi 30 dana prije korištenja prava, iako se za iznenadni događaj ne zna 30 dana unaprijed; ko propusti rok, briše se iz Imenika (st. 5). Dvojbe: (1) rok se računa do početka korištenja prava, a ne do početka spriječenosti: advokat može zahtjev podnijeti odmah i pravo koristiti od 31. dana; tada se obaveza može ispuniti, a bez prava ostaje samo spriječenost kraća od 30 dana, odnosno njenih prvih 30 dana; sesija za potvrđivanje treba odbaciti nalaz ako prihvati to tumačenje; (2) nabrajanje u tački b) može se čitati kao primjeri, tako da svaka iznenadna spriječenost potpada pod nju. Tekst je primjerak zakona kako je usvojen, kojim raspolaže Parlament, a ne stranica službenog glasila.",
+  "rejected_reason": "Dokazano u Leanu (MH-1979): BihLaw.Findings.Bih2757.not_impossible (¬ ImpossibleDuty). Za tačku a), 30 dana iz čl. 45 st. 2 teče do 'početak korištenja prava', dana od kojeg advokat koristi pravo, a ne do početka spriječenosti; isti stav računa 'od nastanka privremene spriječenosti' tamo gdje to želi reći, u tački b). Prema tome, ko je iznenada spriječen, odmah podnosi zahtjev i koristi pravo od 31. dana (right_can_be_used); ko je spriječen kraće vrijeme, ne koristi ga i ne duguje nikakav zahtjev. Dani prije toga sami po sebi ne povlače nikakvu posljedicu: čl. 42 st. 1 tač. j dovodi do prestanka prava tek nakon više od šest mjeseci neobavljanja advokatske djelatnosti. Da advokat bira dan, iščitava se iz 'korištenje prava'. Samo kada bi se pravo koristilo od prvog dana spriječenosti, svaki bi zahtjev bio zakašnjeli (impossible_if_use_begins_with_impediment). To što kratka iznenadna spriječenost izvan tačke b) ostaje bez tog prava pitanje je pravne politike, a ne nemoguća obaveza.",
   "defect.situation.0": "Poplava 1. juna na šest sedmica odsiječe advokata od kancelarije i sudova. Advokat od tog dana koristi pravo na privremeni prestanak 'za vrijeme privremene spriječenosti'.",
   "defect.why_impossible.0": "Zahtjev je trebalo podnijeti najkasnije 2. maja, kada se o spriječenosti ništa nije znalo; svaki zahtjev nakon događaja je zakašnjeli, a čl. 45 st. 2 dopušta kasniji zahtjev samo za razloge iz tačke b)."
  }

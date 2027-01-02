@@ -150053,9 +150053,13 @@
         "quote": "U svim ostalim slučajevima pravo na obavljanje advokatske djelatnosti prestaje danom kada je odluka postala konačna, odnosno s danom koji je u njoj naznačen"
       }
     ],
-    "explanation": "Who: lawyers whose right to practise ends, and the regional bar association. Witness: on 1 March the regional association finds that a lawyer has not practised for more than six months (čl. 42 st. 1 tač. j); it decides on 5 March, the lawyer appeals on 10 March, and the Bar Association has not decided by 16 March. Čl. 42 st. 3 orders the deletion by 16 March; čl. 120 st. 3 forbids enforcing the decision while the appeal runs, and by čl. 42 st. 4 the right itself has not ended before the decision is final. Even without an appeal the period for it, counted from service, runs out only after the 15 days counted from the ground. Doubts: (1) 'osim ako ovim zakonom nije drugačije propisano': čl. 42 st. 3 could be such a provision, but where the law takes away the delaying effect it says so (čl. 48 st. 1, temporary ban); (2) 'provede brisanje' may mean only that the procedure is to be opened and decided in 15 days; (3) the grounds of items c), g) and h) rest on a final court decision (čl. 42 st. 4) and are left out. The Zakon o upravnom postupku čl. 228 st. 1 has the same rule on delay. The text is the Parliament's copy of the law as adopted, not the gazette page.",
+    "explanation": "Who: lawyers whose right to practise ends, and the regional bar association. Witness: a lawyer takes a job outside the profession (čl. 42 st. 1 tač. m). The decision is served on day 4, the lawyer appeals the same day, and the appeal is decided on day 40. Čl. 42 st. 3 orders the deletion by day 15; čl. 120 st. 3 forbids carrying out the decision from day 4 to day 40. By čl. 42 st. 4 the right itself has not ended before the decision is final. Each rule has other cases (a deletion nobody appeals against, an appeal against another decision), so neither is the special one. Proved once in MH-1979. Two readings decide the result, and no clause settles them: (1) 'osim ako ovim zakonom nije drugačije propisano' (čl. 120 st. 3). The proof takes it that čl. 42 st. 3 is no such provision: it does not mention the appeal, where the law takes the delaying effect away it says so (čl. 48 st. 1, temporary ban), and čl. 42 st. 4 waits for the final decision. If it is one, nothing collides (no_conflict_if_provision_otherwise). (2) 'u roku od 15 dana … provede brisanje'. The proof takes the deletion itself to be due. If only the first decision is due in 15 days, the deletion can wait (no_collision_if_first_decision); čl. 47 st. 2 tač. c, which bans the lawyer while the deletion procedure runs, gives this some support. An appeal decided within the 15 days also leaves a day that keeps both (no_collision_if_decided_in_time). The Zakon o upravnom postupku čl. 228 st. 1 has the same rule on delay and extends it to the period for the appeal. The text is the Parliament's copy of the law as adopted, not the gazette page.",
     "found_in": "MH-1642",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2754",
+      "theorem": "BihLaw.Findings.Bih2754.conflict"
+    }
   },
   {
     "id": "BIH-2755",
@@ -150093,9 +150097,13 @@
         "quote": "Nije dostojna za obavljanje advokature osoba kojoj je pravosnažnom presudom utvrđena krivnja za krivično djelo povezano s njezinim radom u advokaturi"
       }
     ],
-    "explanation": "Who: a lawyer whose right ended because a criminal court banned them from practising. Such a measure may be imposed only for an offence connected with the person's profession (Krivični zakon FBiH čl. 76 st. 1), and guilt of an offence connected with work in the profession makes a person unworthy (čl. 7 st. 2). So whoever čl. 44 st. 2 names for a security measure falls under čl. 44 st. 1 too: the one opens a new application when the measure runs out, the other shuts out entry without a time limit. Neither is narrower: st. 1 also covers convictions without a measure, st. 2 also disciplinary measures. Doubts: (1) st. 2 gives a right to apply, not to be entered; an application that must be refused is an empty right, but the words can both be followed; (2) čl. 125 of the Krivični zakon deletes a conviction after three to 15 years, and st. 1 can be read to end then: the finding claims the time before that; (3) for the security-measure half alone st. 2 can be called the special rule. The text is the Parliament's copy of the law as adopted, not the gazette page.",
+    "explanation": "Who: a lawyer whose right ended because a criminal court banned them from practising. Such a measure may be imposed only for an offence connected with the person's profession (Krivični zakon FBiH čl. 76 st. 1), and guilt of such an offence makes a person unworthy (čl. 7 st. 2). So whoever čl. 44 st. 2 names for a security measure falls under čl. 44 st. 1 too: the one opens the way back when the measure runs out, the other shuts out entry without a time limit. Witness: one year in prison and a ban of one year; the ban runs out a year after release, the conviction is erased three years after it (Krivični zakon čl. 125 st. 1 tač. c), and the conflict is claimed for the time between. Proved once in MH-1979. Two readings decide the result, and no words settle them: (1) what st. 2 gives. The proof takes it that entry is open again, as in st. 3. By its words st. 2 gives a right to apply; then a refusal honours both paragraphs (no_conflict_if_application_only), and after a ban longer than the period for erasure the application can even succeed at once (Krivični zakon čl. 125 st. 6 and 7). (2) how the paragraphs are compared. St. 2 as written also covers disciplinary measures, so the conditions cross; its half on the security measure alone is narrower than st. 1 and would prevail (settled_if_measure_alone). Once the conviction is erased nothing collides on the reading that the person then counts as not convicted (no_collision_without_conviction). The text is the Parliament's copy of the law as adopted, not the gazette page.",
     "found_in": "MH-1642",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2755",
+      "theorem": "BihLaw.Findings.Bih2755.conflict"
+    }
   },
   {
     "id": "BIH-2756",
@@ -150133,13 +150141,17 @@
         "quote": "Disciplinska kazna, zabrana obavljanja djelatnosti i brisanje iz Imenika advokata može se izreći u trajanju od šest mjeseci do pet godina."
       }
     ],
-    "explanation": "Who: lawyers struck off by a disciplinary court. The second case of čl. 44 st. 1 supposes a measure of permanent loss of the right. The list of sanctions in čl. 114 st. 1 is closed (warning, public warning, fine, ban with deletion), and st. 6 limits the ban to between six months and five years, after which a new application is open (čl. 114 st. 8, 44 st. 2). Under this law nobody can meet the condition. Only the second half of the sentence is meant; the first (conviction) has its own cases. Doubts: (1) a permanent measure imposed under the earlier law (40/02 and amendments, not in the corpus), or in proceedings finished under it (čl. 127), would give the clause a case; whether that law had one was not checked, and if it had, the rule is not dead; (2) the Statute or the disciplinary rulebook cannot add a sanction to the law's list (čl. 105 st. 2), and neither was read. The text is the Parliament's copy of the law as adopted, not the gazette page.",
+    "explanation": "Who: lawyers struck off by a disciplinary court. The second case of čl. 44 st. 1 supposes a measure of permanent loss of the right. The list of sanctions in čl. 114 st. 1 is closed (warning, public warning, fine, ban with deletion), and st. 6 limits the ban to between six months and five years, after which a new application is open (čl. 114 st. 8, 44 st. 2). Under this law nobody can meet the condition. Only the second half of the sentence is meant; the first (conviction) has its own cases (whole_sentence_live). Proved once in MH-1979, for measures of this law. The earlier law, which čl. 127 keeps for proceedings begun before, had no permanent measure either: its text was read in MH-1979 outside the corpus (the High Representative's translation of 25/02, and copies of the consolidated text), and its heaviest measures are a ban of six months to five years and deletion for the time of the ban (dead_with_earlier_law). Doubt that remains: if 'disciplinska mjera' also means a measure under another law, such as one in force before 2002, whose text was not found, or a foreign one, the clause can have a case (live_if_any_law). The Statute and the disciplinary rulebook cannot add a sanction to the law's list (čl. 105 st. 2). The text is the Parliament's copy of the law as adopted, not the gazette page.",
     "found_in": "MH-1642",
     "found_at": "2026-12-25",
     "defect": {
       "rule_norm": 1,
       "condition": "izrečena disciplinska mjera trajnog gubitka prava na obavljanje advokature",
       "why_unsatisfiable": "The sanctions of čl. 114 st. 1 are a closed list without a permanent loss, and čl. 114 st. 6 limits the ban with deletion to five years."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih2756",
+      "theorem": "BihLaw.Findings.Bih2756.defect"
     }
   },
   {
@@ -150147,7 +150159,7 @@
     "title": "Lawyer prevented from working by a sudden event other than illness or care: the request for temporary cessation is due 30 days before it begins (FBiH Zakon o advokaturi čl. 45 st. 2 with st. 1 tač. a)",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -150185,14 +150197,19 @@
       "duty_norm": 1,
       "situation": "A flood on 1 June cuts a lawyer off from the office and the courts for six weeks. The lawyer uses the right to temporary cessation 'za vrijeme privremene spriječenosti' from that day.",
       "why_impossible": "The request was due on 2 May at the latest, when nothing was known of the impediment; every request after the event is late, and čl. 45 st. 2 allows a later one only for the causes of item b)."
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih2757",
+      "theorem": "BihLaw.Findings.Bih2757.not_impossible"
+    },
+    "rejected_reason": "Proved in Lean (MH-1979): BihLaw.Findings.Bih2757.not_impossible (¬ ImpossibleDuty). For item a) the 30 days of čl. 45 st. 2 run to 'početak korištenja prava', the day from which the lawyer uses the right, not to the beginning of the impediment; the same paragraph counts 'od nastanka privremene spriječenosti' where it means that, in item b). So whoever is suddenly prevented applies at once and uses the right from the 31st day (right_can_be_used); whoever is prevented for a shorter time does not use it and owes no request. The days before cost nothing by themselves: čl. 42 st. 1 tač. j ends the right only after more than six months without practice. That the lawyer chooses the day is read from 'korištenje prava'. Only if the right were used from the first day of the impediment would every request be late (impossible_if_use_begins_with_impediment). That a short sudden impediment outside item b) stays without the right is a question of policy, no impossible duty."
   },
   {
     "id": "BIH-2758",
     "title": "Lawyer elected or appointed to a public office: the right to practise ceases temporarily and revives after the office (FBiH Zakon o advokaturi čl. 45 st. 3) vs it ends and the lawyer is deleted within 15 days (čl. 42 st. 1 tač. k and st. 3 with čl. 25 st. 1)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -150234,7 +150251,20 @@
     ],
     "explanation": "Who: lawyers who become ministers, mayors, judges or members of other public bodies. Witness: a lawyer is appointed minister in a cantonal government, an office that cannot be held beside legal practice. By čl. 45 st. 3 the right ceases for the time of the office, a temporary stand-in is named (čl. 46), and the lawyer is deleted only if no request to go on follows within 30 days after the office (čl. 45 st. 6). By čl. 42 st. 1 tač. k with čl. 25 st. 1, performing an incompatible public duty ends the right, and the regional association deletes the lawyer within 15 days; a new entry then needs a new procedure (čl. 44 st. 3). Neither rule is narrower: čl. 45 st. 3 covers every public office in the bodies it names, also a compatible one; čl. 25 covers posts in companies, banks and other bodies too. Doubts: (1) čl. 45 st. 3 may be meant as the special rule for public office, which leaves čl. 25 for a lawyer who takes the office and goes on practising; the words of čl. 42 st. 1 tač. k ('obavljanja djelatnosti') do not ask for that; (2) which public duties are incompatible is left to the Statute and the Code (čl. 25 st. 2), not read; the certify session may need an open term. The text is the Parliament's copy of the law as adopted, not the gazette page.",
     "found_in": "MH-1642",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2758",
+      "theorem": "BihLaw.Findings.Bih2758.not_genuine"
+    },
+    "open_terms": [
+      {
+        "term": "javnu dužnost koja je nespojiva s advokatskom djelatnošću",
+        "article": "čl. 25 st. 1",
+        "decided_by": "the bar association under its Statute and Code (čl. 25 st. 2), under court review",
+        "why": "the law does not list the incompatible public duties"
+      }
+    ],
+    "rejected_reason": "Proved in Lean (MH-1979): BihLaw.Findings.Bih2758.not_genuine (¬ GenuineConflict), whichever public duties are incompatible (open term). Čl. 25 st. 1 speaks to an 'advokat', by čl. 2 st. 1 tač. a one who is entered 'i obavlja advokaturu'. By čl. 45 st. 3 the right ceases for the time with the election or appointment, and by st. 4 the request is filed before the office begins. Who then stops practising performs no public duty beside legal practice, so čl. 25 and čl. 42 st. 1 tač. k do not reach them, and čl. 45 st. 6 deletes them only after the office if they do not ask to go on. Čl. 42 st. 1 tač. k keeps its cases: who performs the office and goes on practising, and the posts in companies and banks; there it is a ground of its own, from which čl. 45 st. 3 does not protect. This is an inference from the definition and from čl. 45 st. 4 and 6; no clause says it. By the words of čl. 42 st. 1 tač. k alone the two would collide for an incompatible office, if some public office is compatible (conflict_by_words_alone); if every one is incompatible, čl. 45 st. 3 is the narrower rule and prevails (settled_if_every_office_incompatible)."
   },
   {
     "id": "BIH-2759",

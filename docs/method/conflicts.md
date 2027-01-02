@@ -115,6 +115,9 @@ never apply unless it is the exception. It is the narrower rule and prevails (`S
 So too an article that ends a right at the age limits of another and leaves out its exception for the incapable (FBiH veterans' law čl. 20, 37; MH-3076, BIH-2694, rejected): below the limits that exception adds nothing, so those are no other cases of it.
 So too an item of a list of competences whose other cases an earlier item of the same list already covers (FBiH water law čl. 139 st. 1 tač. 7, 9; MH-1976, BIH-2746, rejected): compare only what the item adds.
 
+So too a list of posts an 'advokat' may not hold beside a rule that suspends the right of one who takes public office (FBiH Zakon o advokaturi čl. 25, 42, 45; MH-1979, BIH-2758, rejected): read the act's definition of the person first; who has stopped practising is no longer
+one the list speaks to. An inference: prove the words alone as a control.
+
 **Not where the permission keeps other cases** (pistols may not be lent, sports weapons may, and these include pistols; MH-2038, BIH-2890, proved once): the conditions cross. Prove as controls the permission for the shared case alone, and the ban as its limit.
 No words decide; the finding stays a `candidate`, also after a cross-check.
 So too emergency slaughter outside a slaughterhouse against sick hoofed animals 'samo u klaonici' (FBiH veterinary law čl. 75 st. 2, 3; MH-1991, BIH-2774, proved once): an exception that names only st. 1 does not say whether it reaches st. 3.
