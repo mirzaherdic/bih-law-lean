@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3963 · Cross-check of four Srednjobosanski kanton social protection findings: BIH-4367 and BIH-4369 certified; BIH-4368 and BIH-4370 proved twice and left candidates, each on a reading no words decide
 - 2027-01-02 · MH-3961 · Cross-check: BIH-4329 and BIH-4330 certified; BIH-4331 and BIH-4332 proved twice and left candidates, since no words decide what 'u skladu sa posebnim zakonom' (FBiH Zakon o radu čl. 68) leaves to the canton
 - 2027-01-02 · MH-3964 · Cross-check: BIH-4371 and BIH-4372 certified (4372 with its witness moved to a death only the cantonal law covers, čl. 122 st. 1); BIH-4376 and BIH-4377 proved twice, stay candidates (readings no words decide)
 - 2027-01-02 · MH-3953 · Cross-check: BIH-4402 and BIH-4409 certified; BIH-4403, 4406 and 4410 proved twice and left candidates (no clause decides between two readings)
