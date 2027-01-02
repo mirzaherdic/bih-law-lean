@@ -22,7 +22,7 @@ Act: `rs/zakon-o-zastiti-mentalnog-zdravlja` (67/20, no amendment); all 68 artic
 
 ## Pharmacy, health documentation and health chambers (MH-3097)
 
-Acts: `rs/zakon-o-apotekarskoj-djelatnosti` (119/08, 1/12, 33/14, 90/23), `rs/zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva` (57/22), `rs/zakon-o-zdravstvenim-komorama` (35/03). All articles of the pharmacy and the chambers law extracted in MH-3362 (220 and 71 norms); the documentation law has no norms yet (MH-3363).
+Acts: `rs/zakon-o-apotekarskoj-djelatnosti` (119/08, 1/12, 33/14, 90/23), `rs/zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva` (57/22), `rs/zakon-o-zdravstvenim-komorama` (35/03). All articles of the pharmacy and the chambers law extracted in MH-3362 (220 and 71 norms); all articles of the documentation law in MH-3363 (211 norms, below).
 
 - **Bachelor pharmacists (180 ECTS)** were added by 1/12 and removed by 33/14; the text has no trace of them. čl. 21а, 33, 34 and 35 are deleted.
 - **Penalties of the pharmacy law** (čl. 49 to 52) were rewritten by 90/23; the numbers of items there follow the relettering.
@@ -40,6 +40,23 @@ Acts: `rs/zakon-o-apotekarskoj-djelatnosti` (119/08, 1/12, 33/14, 90/23), `rs/za
   - No fine for a breach of čl. 30 (duty or stand-by), 40 (waste procedures) or 47 (duties towards the inspector).
   - Chambers čl. 1 st. 3 obliges 'health workers' to join on entering employment; čl. 6 names only doctors of medicine, doctors of dentistry and graduate pharmacists.
   - Chambers čl. 8 st. 1 renews the licence every fifth year by a check of knowledge; st. 4 holds the check only for members without continuous education. Čl. 5 item 8 has the Chambers set the prices of health services with the Fund: compare the insurance law.
+
+## Law on health documentation and records: norms (MH-3363)
+
+Act: `rs/zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva` (57/22)
+
+- **All 58 articles extracted** by `scripts/corpus/rs_health_records_norms.py` (rerun it after a rebuild). Lists of contents (čl. 3, 4, 14, 15, 18, 22, 26 to 30, 32, 33, 36, 41) are one norm naming every item, with a
+  `covered` record; definitions (čl. 10), contents of the documentation (čl. 16), time limits (čl. 35 st. 4, 45, 55), inspection powers (čl. 51) and misdemeanours (čl. 52 st. 1) are one norm per item.
+- **Addressees.** Those of MH-125; `health care institution and other legal person` for the bodies of čl. 2. A passive provision has a condition saying that it names no body.
+- **Earlier bylaws** apply until the new ones are adopted (čl. 56), and the year for aligning (čl. 53, 54) runs from the new rulebooks. The law entered into force on 24. 6. 2022.
+- **Leads, not findings** (search: MH-3364).
+  - Čl. 36 st. 2 items 13 to 15 (congenital anomalies, cystic fibrosis, cerebral palsy): st. 5 to 9 name no keeper of these registers.
+  - Čl. 52 st. 1 item 14 fines an institution for not keeping the registers that čl. 36 st. 5 to 8 give to the Ministry, the Institute, the Fund and the institute for occupational medicine.
+  - Čl. 13 st. 3 allows electronic 'and/or' written form; st. 4 says that documentation is kept, or exchanged, in electronic form. Čl. 52 st. 1 item 2 cites st. 4 for the paper form, which is in st. 5.
+  - Čl. 52 st. 1 item 21 fines not handing the documentation to an institution or archive; čl. 44 st. 2 only refers to the archive regulations. Item 16 fines health insurance records under čl. 37, which does not name them.
+  - No fine for a breach of secrecy (čl. 47) or for giving the Ministry personal data against čl. 49 st. 2.
+  - Čl. 35 st. 5 sets half-yearly collective reports and cites no month; st. 6 to 8 except from 'st. 4' instead of st. 5.
+  - Compare the fines of čl. 52 with the limits of the RS misdemeanour law and with the health care law for the same acts; čl. 45 with the archive, pharmacy and IZIS rules on storage; čl. 41 st. 2 items 2, 3 and 5 (registers in IZIS) with čl. 36 st. 5 and 6.
 
 ## Infectious diseases, infertility treatment, transplantation, transfusion and abortion (MH-3098)
 

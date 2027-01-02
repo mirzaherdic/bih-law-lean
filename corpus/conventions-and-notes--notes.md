@@ -304,6 +304,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakoni o mikrokreditnim organizacijama, lizingu, faktoringu, štedno-kreditnim organizacijama i Investiciono-razvojnoj banci (MH-3151) | `notes/rs--finance.md` |
 | Zakon o zaštiti mentalnog zdravlja (MH-2783) | `notes/rs--health.md` |
 | Pharmacy, health documentation and health chambers (MH-3097) | `notes/rs--health.md` |
+| Law on health documentation and records: norms (MH-3363) | `notes/rs--health.md` |
 | Infectious diseases, infertility treatment, transplantation, transfusion and abortion (MH-3098) | `notes/rs--health.md` |
 | Smoking, tobacco advertising, tobacco and minors; spas (MH-3099) | `notes/rs--health.md` |
 | Bylaws on health institutions, health workers, IZIS and services (MH-3100) | `notes/rs--health.md` |

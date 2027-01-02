@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3363 · Norms of the RS law on health documentation and records (57/22): all 58 articles, 211 norms, every paragraph and list item covered; leads for the search MH-3364 in corpus/notes/rs--health.md
 - 2027-01-02 · MH-3275 · Norms of the Una-Sana Canton social protection law (317) and law on supplementary rights of veterans (291), every paragraph and list item read; conventions and notes. Candidate search: MH-3276.
 - 2027-01-02 · MH-3307 · Norms of the West Herzegovina law on social protection and civilian war victims (16/01 to 8/26) read whole: 395 norms on 163 articles in force, every paragraph and item linked; the provisions known only from the bill of 8/26 say so; notes and conventions added. The candidate search is MH-3310.
 - 2027-01-02 · MH-3326 · Norms of the FBiH laws on doctors (56/13: 198) and on nursing and midwifery (43/13: 163), every paragraph and item linked; leads for the search MH-3328 in corpus/notes/fbih--health.md
