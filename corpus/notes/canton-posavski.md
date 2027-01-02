@@ -299,3 +299,15 @@ Acts: `canton-posavski/pravilnik-o-postupku-ostvarivanja-prava-iz-zakona-o-zasti
   - home care, čl. 3: the conditions of points a) to f) are not joined by 'and' or 'or';
   - trainees, čl. 19 st. (1) cites 'čl. (1)'; čl. 21 cites čl. 136 and 137 of the law;
   - centres, čl. 11 to 15: staff per case, against the law's čl. 73 and the decision for the Orašje centre.
+
+## Health insurance bylaws (MH-3397)
+
+Acts: `canton-posavski/odluka-o-sudjelovanju-osiguranih-osoba-u-troskovima-zdravstvene-zastite-na-prostoru-zupanije-posavske`, `canton-posavski/odluka-o-sudjelovanju-osiguranih-osoba-u-troskovima-zdravstvene-zastite-izvan-zupanije-posavske-i-inozemstvu`, `canton-posavski/odluka-o-refundaciji-troskova-lijecenja-izvan-zupanije-posavske-i-inozemstvu`, `canton-posavski/pravilnik-o-nacinu-i-uvjetima-upucivanja-osiguranih-osoba-na-lijecenje-izvan-zupanije-posavske`, `canton-posavski/odluka-o-nadoknadi-place-za-vrijeme-privremene-sprijecenosti-za-rad`, `canton-posavski/odluka-o-listi-ortopedskih-i-drugih-pomagala-koja-se-financiraju-iz-sredstava-zavoda-zdravstvenog-osiguranja`, `canton-posavski/odluka-o-uvjetima-i-nacinu-ostvarivanja-prava-na-sufinanciranje-lijecenja-medicinskom-rehabilitacijom`, `canton-posavski/pravilnik-o-sadrzaju-i-nacinu-vodjenja-registra-verificiranih-ljekarni`, `canton-posavski/pravilnik-o-nacinu-ostvarivanja-prava-osiguranih-osoba-na-slobodan-izbor-doktora-medicine-i-stomatologije`, `canton-posavski/pravilnik-o-troskovima-prijevoza-sanitetskim-vozilom`
+(sources: `corpus/sources/canton-posavski--health.md`). No norms yet (MH-3631); candidates: MH-3632. Leads seen while reading, **not findings**:
+
+- **Co-payment** (3/19): 'Cjenik' is an annex of about 1,530 rows, one paragraph each: one norm for the whole list, with rows cited where a rule needs them. Čl. 9 leaves care outside the canton to the board of the institute (8/20), the Assembly decides under čl. 80 and 84 of the federal law. Čl. 5 st. 3 and 4 free only veterans and their spouses from the daily 10 KM; compare the other groups of čl. 10 to 12. Čl. 12 tač. 5 no longer names children, whom čl. 10 tač. 7 now frees to 18.
+- **Referral** (17/25): appeal within 8 days (čl. 10), compare the administrative procedure law; čl. 6 cites the request of 'članak 4.', which is in čl. 5.
+- **Sick pay** (7/05): time limits for the employer's claim in čl. 6 and the 12 months of čl. 8; six months' work before the claim (čl. 5); compare čl. 42 to 58 of the federal law on health insurance.
+- **Devices** (8/22): row 16.1 (1.500 KM) beside čl. 7 st. 6 (750 KM per jaw); čl. 7 st. 3 and the periods of the list.
+- **Rehabilitation** (14/22): appeal to the director (čl. 7), as in the refund decision (čl. 5); in the referral rulebook a second commission decides.
+- **Ambulance transport** (19/23): čl. 2 (35% of a litre of fuel per km) and who pays it (čl. 3, 9, 10).

@@ -1,0 +1,53 @@
+{
+  "title": "Odluka o sudjelovanju osiguranih osoba u troškovima zdravstvene zaštite na prostoru Županije Posavske",
+  "jurisdiction": "canton-posavski",
+  "rank": "bylaw",
+  "gazette": "Narodne novine Županije Posavske 3/19, 14/20, 17/23, 10/26",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2027-01-02T01:48:25Z",
+  "consolidated": false,
+  "articles": 20,
+  "paragraphs_by_position": true,
+  "published": {
+    "issue": "3/19",
+    "date": "2019-06-03",
+    "source": "the issue's masthead ('Godina 24 Broj 3 Orašje, 03. lipanj 2019. godine')"
+  },
+  "source_files": {
+    "3/19": {
+      "folder": "2010-2019/2019",
+      "name": "Narodne novine ŽP broj 3_.pdf",
+      "sha256": "eacf846e8a59bba5b45be6856e232036eed225e2ff1c67823cfac9e6618bd1e2"
+    },
+    "14/20": {
+      "folder": "2020",
+      "name": "Narodne novine ŽP br. 14_ .pdf",
+      "sha256": "e093b596e17555bc8f2e56b22e0d9584f514a2dd1757e7eb65819befaba4c951"
+    },
+    "17/23": {
+      "folder": "2023",
+      "name": "Narodne novine ŽP br. 17_.pdf",
+      "sha256": "9db1af9e72cb7009568053ebefc7f519cd46b24cd50b48c7ce446cdeffdc1be2"
+    },
+    "10/26": {
+      "folder": "2026",
+      "name": "Narodne novine ŽP br.10.pdf",
+      "sha256": "97851ec1adb071a1c69afa5f34b61640d7bb38074c69cec1585c55572a155d0e"
+    }
+  },
+  "notes": [
+    "Source: whole issues of Narodne novine Županije Posavske in the Government's Proton Drive share, read 2027-01-02 (names and SHA-256 in source_files). The issues of 2005 and 2007 are Word files, the later ones PDFs with a text layer. Word text and text layer only, no page images compared. The health insurance institute's site lists the same acts and changes; its copies were not compared.",
+    "3/19 of 3. 6. 2019 (pp. 98-100; Broj: 01-02-67/19, the Assembly, 22. 5. 2019), in force on the eighth day after publication. Čl. 19 ends the decision of 6/06. Changed by 14/20 of 9. 12. 2020 (p. 1006), 17/23 of 16. 11. 2023 (pp. 952-955) and 10/26 of 4. 9. 2026 (p. 628), each in force on the eighth day after publication. Applied by scripts/corpus/amendments/canton-posavski-<slug>.json; no consolidated text holds them.",
+    "'Cjenik' is the price list printed after the signature (PDF pp. 33-79), by čl. 4 st. 3 part of the decision: one paragraph per row, cells joined by ' | ', amounts in KM, a row of two cells is a group title. Names of several lines were put together by their position beside the code; the words of every page were compared with its rows.",
+    "Price list as printed: words broken by a space ('SANITARN OG'), 215061 before 215060; the names of 216151 to 216158 run into each other (the titles of the next groups stand in the rows before them); row 209225 prints no points, entered as '–'.",
+    "14/20 čl. 3 changes only the participation; its slightly different names ('PODPOMOGNUTE', 'BIOPOLARNA') are not taken over. Rows added by 17/23 čl. 4 stand in the order of their codes, which the act does not say.",
+    "Čl. 12: 10/26 adds 'točka 7.' but prints its text without the number; the number is entered here (čl. 5 st. 4 cites it as točka 7).",
+    "Lines that start without an indent after a short last line are entered as paragraphs of their own (čl. 5 st. 2, čl. 14 st. 3 and 4, čl. 18 st. 2): 14/20 adds to čl. 5 a 'stavak 3.', and čl. 18 cites its third as 'stava 3.'.",
+    "Čl. 10 item 1: the sentence 'Doktor medicine …' with a) to c) stands inside the item. As printed: 'inzulo ovisnog' (čl. 11), 'iz stavke 1.' (čl. 15), 'ureduju' (čl. 17).",
+    "Amendment check (2027-01-02): the text of every issue in the share from 2000 to 15/26, the last in it, was searched for the act's title, for the enacting clauses of the institute and for amendments and repeals. Nothing beyond the issues named here. Judgments published only in Službene novine FBiH were not searched.",
+    "Edits applied: 68."
+  ]
+}

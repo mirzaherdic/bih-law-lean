@@ -1,0 +1,27 @@
+[
+  {
+    "op": "replace_article",
+    "by": "6/13 čl. 1",
+    "article": "čl. 4",
+    "expect": "Pravno odnosno fizičko lice",
+    "paragraphs": [
+      "Pravno odnosno fizičko lice zahtjev za refundaciju podnosi za bruto naknadu koja se sastoji iz doprinosa iz osnovice i neto naknade, a doprinosi iz članka 4 stavak 2 točka 2 Zakona o doprinosima idu na teret poslodavca.",
+      "Na neto plaću za vrijeme privremene spriječenosti za rad ne obračunava se i ne refundira porez na dohodak.",
+      "Obveza plaćanja doprinosa uz nadoknadu plaće za privremenu spriječenost za rad preko 42 dana je na pravnom odnosno fizičkom licu kod kojih je osiguranik uposlen."
+    ]
+  },
+  {
+    "op": "replace",
+    "by": "14/19 čl. 1",
+    "article": "čl. 6",
+    "old": "15 dana",
+    "new": "6 mjeseci"
+  },
+  {
+    "op": "replace",
+    "by": "15/24 čl. 1",
+    "article": "čl. 6",
+    "old": "6 mjeseci",
+    "new": "15 mjeseci"
+  }
+]

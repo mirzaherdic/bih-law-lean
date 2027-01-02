@@ -42,6 +42,7 @@ ITEM = re.compile(r"^(?:- |[a-zčćžšđ]\) |\d+[.)] )")
 DASH = re.compile("^(?:[–\uf0b7\u2212•]\\s*|-\\s*(?=[^\\d\\s-]))")
 SIGNATURE = re.compile(r"^Bosna i Hercegovina$", re.I)
 RUNNING = re.compile(r"^(?:Stranica \| \d+|Broj \d+ .*NARODNE NOVINE)")
+HEADS = ("pravi", "odluk")      # how the line above a title starts
 GUTTER = 300.0
 INDENT = 24.0        # a first-line indent is 35 points, a hanging line at most 21
 
@@ -56,7 +57,7 @@ def read_issue(slug: str, number: str) -> bytes:
         path.write_bytes(share.download(share.find(issue["folder"].split("/") + [issue["name"]])))
     raw = path.read_bytes()
     if hashlib.sha256(raw).hexdigest() != issue["sha256"]:
-        raise SystemExit(f"{path}: not the file read in MH-3277")
+        raise SystemExit(f"{path}: not the file the act was read from")
     return raw
 
 
@@ -81,7 +82,7 @@ def cut(lines: list, text_of, act: dict, number: str) -> list:
         while j < len(lines) and len(have) < len(want):
             have += squeezed(text_of(lines[j]))
             j += 1
-        if have == want and squeezed(text_of(lines[i - 1]))[:5] in ("pravi", "odluk"):
+        if have == want and squeezed(text_of(lines[i - 1]))[:5] in HEADS:
             end = act.get("end") if number == next(iter(act["issues"])) else None
             for k in range(j, len(lines)):
                 if SIGNATURE.match(text_of(lines[k])) or (end and text_of(lines[k]).startswith(end)):

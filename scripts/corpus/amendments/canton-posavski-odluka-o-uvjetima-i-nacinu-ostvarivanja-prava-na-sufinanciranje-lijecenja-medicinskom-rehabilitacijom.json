@@ -1,0 +1,18 @@
+[
+  {
+    "op": "replace_article",
+    "by": "7/24 čl. 1",
+    "article": "čl. 4",
+    "expect": "Osigurane osobe Zavoda",
+    "paragraphs": [
+      "Osigurane osobe Zavoda se mogu upućivati na medicinsku rehabilitaciju samo u slučajevima kada je takvo liječenje neophodno kao nastavak bolničkog liječenja na osnovu sljedećih medicinskih indikacija:\n- stanja nakon kirurških zahvata na srcu,\n- teža oštećenja perifernog i centralnog živčanog sustava,\n- teškim posttraumatskim stanjima,\n- stanja nakon implementacije totalne endoproteze,\n- sve endoproteze - rame, kuk, koljeno\n- sve frakture drugih kostiju- podlaktica, nadlaktica, podkoljenica, nadkoljenica\n- svi endozahvati velikih zglobova –rame, koljeno, lakat\n- stanja teških moždanih i srčanih udara."
+    ]
+  },
+  {
+    "op": "insert_paragraph",
+    "by": "7/25 čl. 1",
+    "article": "čl. 5",
+    "after": 1,
+    "text": "Iznimno, osigurana osoba može ostvariti pravo na sufinanciranje i duže od propisanog u stavku 1. ovog članka, a nakon uobičajene medicinske rehabilitacije kao nedovoljne, kade u medicinski opravdanim slučajevima postoji potreba za dodatnom medicinskom rehabilitacijom na osnovu konzilijarnog mišljenja odnosno kada medicinska dokumentacija jasno upućuje na ostvarene značajnije pomake u liječenju ili prijetnju daljeg ugrožavanja zdravlja."
+  }
+]

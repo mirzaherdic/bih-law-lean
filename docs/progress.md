@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3397 · Ingested 10 health insurance bylaws of Posavina Canton (co-payment with its price list of about 1,530 rows, refund, referral, sick pay, devices, rehabilitation, pharmacies, free choice of doctor, ambulance transport), four with later acts applied (82 edits); survey of MH-3105 corrected; 6 lint entries; follow-ups MH-3631 (norms), MH-3632 (candidates), MH-3633 (rest of the survey)
 - 2027-01-02 · MH-3401 · Ingested 16 Tuzla Canton health insurance bylaws (rehabilitation with its list of indications, transport, co-financing, care abroad, CT/MR, eye tests, mammography, papa test, control, medical commission, medicines decree, own insurance, electronic card, statute) in the version in force; norms MH-3636, MH-3637, search MH-3638.
 - 2027-01-02 · MH-3419 · Ingested the FBiH law on payment accounts 59/26 (70 articles), its rulebook 99/26 (52) and the Banking Agency's fee-data decision 31/21 (9); 48/15 and 52/00 got repealed_by records; the five fee decisions of 96/26 recorded as unavailable. Next: MH-3634 (norms), MH-3635 (search)
 - 2027-01-02 · MH-3402 · Ingested 13 Una-Sana acts on health insurance and health care (co-payment, devices and their list, treatment outside the canton, travel, refunds, sick leave and sick pay, spas, free choice of doctor, pharmacy register, examination of the dead); corrected the survey of MH-3105; the device instruction 29/18 is MH-3639, norms MH-3640, search MH-3641.
