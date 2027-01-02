@@ -237,9 +237,8 @@ Ministry's list names a breaches rulebook in '2/11'; the registers show only 9/1
 - 17/25 and 11/26 omit 1/25 from the amendments they name, 20/22 cites 15/21 as '5/21', 5/24 names the wrong paragraph of čl. 22: each `meta.json` or edit says so.
 - Words quoted in another language than the issue that printed the act replace the corresponding words (a `note` in the edit list where this is not plain).
 
-**Found, not ingested** (the school bylaws are filed for ingestion; the publishing law and the public-sector decree are parked): the cooperatives bylaw 15/02 (item 247); publishing law 3/02 (item 53); criteria for the assessment of foreign
-qualifications 2011 (item 534, under čl. 6 of the recognition law); criteria for redundancy in schools 5/19 (pp. 454, 457); criteria for assessing directors of primary
-schools 11/16 (p. 1053); yearly instructions on hiring for tutoring (18/21 to 2026); decree on hiring in the cantonal public sector 4/19.
+**Found, not ingested** (parked): publishing law 3/02 (item 53); decree on hiring in the cantonal public sector 4/19. The school bylaws found with them (cooperatives, foreign qualifications, redundancy, directors,
+tutoring) are ingested: section MH-3562 below.
 
 ## Rulebooks on pupils: assessment, discipline, matura, enrolment, special needs, exams, practical teaching (MH-3202)
 
@@ -313,3 +312,30 @@ not transcribed. Transitional duties of an amending act (4/26 čl. 3, 9/26 čl. 
 amended 2/18; the students' scholarship and stipend acts.
 
 Extraction of the norms: MH-3705, MH-3706, MH-3707.
+
+## School bylaws on redundancy, tutoring, assessment of directors, cooperatives and foreign qualifications (MH-3562)
+
+Recipe: `scripts/corpus/tk_school_bylaws.py` (data: `tk_school_bylaws_acts.json`; edit lists `scripts/corpus/amendments/canton-tuzlanski-<slug>.json`), on `tk_school_staff.build`.
+Read on 2027-01-02 from the whole issues on the Assembly's site; URL, date and SHA-256 of each are in the data file and in each `meta.json`.
+
+| Act | Gazette (Službene novine TK; item) | Status |
+|---|---|---|
+| Assessment of foreign qualifications (criteria) | 14/11 (534) | **Ingested** as published; 18 points |
+| Conditions for the work of pupils' and students' cooperatives | 15/02 (247) | **Ingested** as published (the Bosnian text); 11 articles |
+| Redundancy of staff, primary / secondary (criteria agreed with the unions) | 5/19 (315 / 316) | **Ingested** as published; 10 articles each; they end the criteria of 2009 and their amendments |
+| Assessment of directors of primary schools (criteria) | 11/16 (869) | **Ingested** as published; 8 articles |
+| Hiring for tutoring, primary schools (instruction) | 18/21 (1012), 16/23 (968), 3/25 (244), 3/26 (285) | **Ingested**, 9 edits; 9 articles |
+| Hiring for tutoring, secondary schools (instruction) | 18/21 (1013), 2/22 (268), 4/24 (323), 12/24 (796), 3/25 (245), 14/25 (882), 3/26 (286) | **Ingested**, 13 edits; 9 articles |
+
+**The instructions on tutoring are not yearly acts**: each later one amends those of 18/21, which ended the instructions of 14/20 (amended 3/21).
+
+**No counterpart for directors of secondary schools** was found, though čl. 133 st. (3) of the secondary law tells the minister to make one.
+
+**How the versions were found.** The chronological registers 1994 to 2025 and the text of 1/26 to 14/26 were searched, in both scripts, for 'instruktivn', 'iskazivanj', 'višk', 'zbrinjavanj', 'zadrug', 'kvalifikacij', 'vrednovanj' and for
+'ocjenjivanj' with 'direktor' or 'ravnatelj'. 15/26 to 27/26 return 404. Some registers of 2000 to 2004 are poor scans. The gazette does not print every agreement with the unions (the criteria of 5/19 name two of 2013 that the registers lack), so a later
+unpublished change of the redundancy criteria cannot be excluded.
+
+**Quirks.** 5/19 draws nj, lj and dž on w, q and x; 15/02 is in a Latin YU font; 11/16 has fonts without letters. 14/25 and 3/26 cite the amendment of 3/25 by a number (10/1-30-002616/25) that the gazette prints otherwise
+(10/1-34-002616-1/25); 12/24 omits 4/24. 3/26 deletes the word 'redovan', which the primary instruction prints as 'redovitog'.
+
+Norms: MH-3869.

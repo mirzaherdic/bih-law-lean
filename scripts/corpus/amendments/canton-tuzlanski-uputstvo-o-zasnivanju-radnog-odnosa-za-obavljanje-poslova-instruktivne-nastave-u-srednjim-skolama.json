@@ -1,0 +1,135 @@
+[
+ {
+  "op": "replace",
+  "by": "2/22 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "old": "odnosno oglasu, ",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "2/22 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "old": "odnosno oglasa ",
+  "new": ""
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "2/22 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 3,
+  "expect": "(3) U stručno-teorijskoj",
+  "text": "(3) U stručno-teorijskoj i praktičnoj nastavi, škola može angažirati nastavnika koji ima sličan ili srodan stručni profil i odgovarajući stupanj stručne spreme propisan NPiP i koji je tijekom naobrazbe imao najmanje 50% programskih sadržaja kao i stručni profil i stručna sprema propisana NPiP za tu nastavu."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "4/24 čl. 1",
+  "article": "čl. 3",
+  "after": 4,
+  "text": "(5) Ukoliko za nastavu islamskog vjeronauka nije moguće angažirati osobe iz stavaka (2) i (4) ovog članka škola može angažirati osobu sa završenim fakultetom društvenog smjera i prethodno završenom medresom, a uz suglasnost Islamske zajednice u Bosni i Hercegovini."
+ },
+ {
+  "op": "replace",
+  "by": "4/24 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 6,
+  "old": "(5) Ukoliko posebnim",
+  "new": "(6) Ukoliko posebnim",
+  "inflected": true,
+  "renumber": {
+   "clause": "Dosadašnji stavak (5) postaje stavak (6).",
+   "unit": "paragraph",
+   "from": [
+    5
+   ],
+   "to": [
+    6
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/24 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 2,
+  "expect": "(2) U općeobrazovnoj",
+  "text": "(2) У општеобразовној групи предмета, школа може ангажовати наставника који, сходно закону и наставном плану и програму, посједује одговарајући степен стручне спреме прописан за тај предмет, има положен стручни испит за самосталан одгојно-образовни рад и који је током студија имао предмете који су сродни и у вези су с предметом на чијој реализацији се ангажује."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "3/25 čl. 1",
+  "article": "čl. 3",
+  "after": 4,
+  "text": "(5) Ukoliko za nastavu glazbenih instrumenata, glazbene kulture ili likovne kulture nije moguće angažirati osobe iz stavaka (2), (3) ili (4) ove upute, škola može angažirati studenta studijskog programa čijim završetkom se stječe odgovarajuće stručno zvanje i razina naobrazbe propisani NPP-om, za taj predmet ili osoba sa završenim IV. stupnjem stručne spreme istog ili sličnog profila."
+ },
+ {
+  "op": "replace",
+  "by": "3/25 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 7,
+  "old": "(6) Ukoliko posebnim",
+  "new": "(7) Ukoliko posebnim",
+  "inflected": true,
+  "renumber": {
+   "clause": "Dosadašnji stavci (5) i (6) postaju stavci (6) i (7).",
+   "unit": "paragraph",
+   "from": [
+    5,
+    6
+   ],
+   "to": [
+    6,
+    7
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "3/25 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 6,
+  "old": "(5) Ukoliko za nastavu islamskog",
+  "new": "(6) Ukoliko za nastavu islamskog",
+  "inflected": true
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "14/25 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 4,
+  "expect": "(4) Izuzetno",
+  "text": "(4) Izuzetno, ukoliko škola ne može angažovati nastavnika iz stavova (2) ili (3) ovog člana, škola može angažovati studenta, studenta apsoloventa ili studenta imatrikulanta na studijskom programu čijim završetkom se stiče odgovarajuće stručno zvanje propisano NPP-om za taj predmet, ili na studijskom programu čijim završetkom se stiče srodno stručno zvanje propisano NPP-om.",
+  "added": "Izuzetno, ukoliko škola ne može angažovati nastavnika iz stavova (2) ili (3) ovog člana, škola može angažovati studenta, studenta apsoloventa ili studenta imatrikulanta na studijskom programu čijim završetkom se stiče odgovarajuće stručno zvanje propisano NPP-om za taj predmet, ili na studijskom programu čijim završetkom se stiče srodno stručno zvanje propisano NPP-om"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "3/26 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 2,
+  "expect": "(2) У општеобразовној",
+  "text": "(2) U općeobrazovnoj grupi predmeta, škola može angažirati nastavnika koji shodno zakonu i nastavnom planu i programu, posjeduje najmanje višu stručnu spremu ili prvi ciklus bolonjskog studiranja u trajanju od najmanje 180 ECTS bodova, sa ili bez položenog stručnog ispita za samostalan odgojno-obrazovni rad i koji je tijekom studija imao predmete koji su srodni i u svezi su sa predmetom na čijoj realizaciji se angažira."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "3/26 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 3,
+  "expect": "(3) U stručno-teorijskoj",
+  "text": "(3) U stručno-teorijskoj i praktičnoj nastavi, škola može angažirati nastavnika koji je završio odgovarajući studijski program bez stručnog ispita, koji ima sličan ili srodan stručni profil i odgovarajući stupanj stručne spreme propisan NPP-om i koji je tijekom studija imao predmete za koje se angažira ili koji je imao slične ili srodne predmete na čijoj realizacije se angažira.",
+  "added": "U stručno-teorijskoj i praktičnoj nastavi, škola može angažirati nastavnika koji je završio odgovarajući studijski program bez stručnog ispita, koji ima sličan ili srodan stručni profil i odgovarajući stupanj stručne spreme propisan NPP-om i koji je tijekom studija imao predmete za koje se angažira ili koji je imao slične ili srodne predmete na čijoj realizacije se angažira"
+ },
+ {
+  "op": "insert_article",
+  "by": "3/26 čl. 2",
+  "after": "čl. 4",
+  "article": {
+   "article": "čl. 4a",
+   "heading": "(Obračun plaće)",
+   "paragraphs": [
+    "Uposlenicima primljenim u radni odnos za obavljanje poslova instruktivne nastave sukladno ovoj uputi plaća se obračunava na sljedeći način:\na) uposlenicima sa završenim dodiplomskim studijem u četverogodišnjem trajanju (VII. stupanj stručne spreme), ili završenim prvim (I.) odnosno prvim (I.) i drugim (II.) ciklusom visoke naobrazbe u najmanje četverogodišnjem trajanju, koji se boduju sa najmanje 240 ECTS bodova, angažiranim na poslovima instruktivne nastave obračun plaće se vrši po koeficijentu trećeg platnog razreda, utvrđenom Kolektivnim ugovorom za djelatnost srednje naobrazbe u Tuzlanskom kantonu, umanjenom za 10%;\nb) uposlenicima sa završenim prvim (I.) ciklusom visoke naobrazbe u trogodišnjem trajanju koji se boduje sa 180 ECTS bodova, angažiranim na poslovima instruktivne nastave obračun plaće se vrši po koeficijentu četvrtog platnog razreda, utvrđenom Kolektivnim ugovorom za djelatnost srednje naobrazbe u Tuzlanskom kantonu, umanjenom za 10%;\nc) uposlenicima sa završenim VI. stupnjem stručne spreme kao i uposlenicima sa završenim IV. stupnjem stručne spreme, angažiranim na poslovima instruktivne nastave obračun plaće se vrši po koeficijentu petog platnog razreda, utvrđenom Kolektivnim ugovorom za djelatnost srednje naobrazbe u Tuzlanskom kantonu, umanjenom za 10%."
+   ]
+  }
+ }
+]

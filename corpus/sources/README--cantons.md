@@ -219,3 +219,4 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Tuzlanski kanton: health insurance bylaws, the rest (MH-3401) | canton-tuzlanski--health |
 | Unsko-sanski kanton: health insurance and health care bylaws, ingested (MH-3402) | canton-unsko-sanski--health |
 | Kanton 10: base of the maintenance aid, and the issues of 2024 and 2025 again (MH-3512) | canton-10--social-protection |
+| School bylaws on redundancy, tutoring, assessment of directors, cooperatives and foreign qualifications (MH-3562) | canton-tuzlanski--education |

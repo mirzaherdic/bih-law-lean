@@ -1,0 +1,91 @@
+[
+ {
+  "op": "replace",
+  "by": "16/23 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 4,
+  "old": "muzičkih instrumenata nije",
+  "new": "muzičkih instrumenata, muzičke kulture i likovne kulture nije",
+  "note": "Printed with the space before the comma: „ ,muzičke kulture i likovne kulture“.",
+  "added": "muzičke kulture i likovne kulture"
+ },
+ {
+  "op": "replace",
+  "by": "16/23 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 4,
+  "old": "(3) ovog uputstva",
+  "new": "(3) ovog člana"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "16/23 čl. 1",
+  "article": "čl. 3",
+  "after": 4,
+  "text": "(5) Ukoliko za nastavu islamske vjeronauke nije moguće angažovati lica iz stavova (2) i (3) ovog člana škola može angažovati lice sa završenim fakultetom društvenog smjera i prethodno završenom medresom, a uz saglasnost Islamske zajednice u Bosni i Hercegovini."
+ },
+ {
+  "op": "replace",
+  "by": "16/23 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 6,
+  "old": "(5) Ukoliko posebnim",
+  "new": "(6) Ukoliko posebnim",
+  "inflected": true,
+  "renumber": {
+   "clause": "Dosadašnji stav (5) postaje stav (6).",
+   "unit": "paragraph",
+   "from": [
+    5
+   ],
+   "to": [
+    6
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "3/25 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 2,
+  "old": "dva semestra",
+  "new": "jedan semestar"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "3/25 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 3,
+  "expect": "(3) Izuzetno, ukoliko škola",
+  "text": "(3) Ukoliko škola ne može angažirati nastavnika iz stavka (2) ovog članka, škola može angažirati redovitog studenta, studenta apsoloventa ili studenta imatrikulanta na studijskom programu čijim završetkom se stječe odgovarajuće stručno zvanje i razina naobrazbe propisana NPP-om za taj predmet ili na studijskom programu čijim završetkom se stječe srodno stručno zvanje i razina naobrazbe propisana NPP-om."
+ },
+ {
+  "op": "replace",
+  "by": "3/26 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 2,
+  "old": "završio sličan",
+  "new": "završio odgovarajući studijski program bez stručnog ispita, sličan"
+ },
+ {
+  "op": "replace",
+  "by": "3/26 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 3,
+  "old": "redovitog studenta, ",
+  "new": "studenta, ",
+  "note": "3/26 deletes the word 'redovan', which the paragraph prints as 'redovitog'."
+ },
+ {
+  "op": "insert_article",
+  "by": "3/26 čl. 2",
+  "after": "čl. 4",
+  "article": {
+   "article": "čl. 4a",
+   "heading": "(Obračun plaće)",
+   "paragraphs": [
+    "Uposlenicima primljenim u radni odnos za obavljanje poslova instruktivne nastave sukladno ovoj uputi plaća se obračunava na sljedeći način:\na) uposlenicima sa završenim dodiplomskim studijem u četverogodišnjem trajanju (VII. stupanj stručne spreme), ili završenim prvim (I.) odnosno prvim (I.) i drugim (II.) ciklusom visoke naobrazbe u najmanje četverogodišnjem trajanju koji se boduju sa najmanje 240 ECTS bodova, angažiranim na poslovima instruktivne nastave obračun plaće se vrši po koeficijentu trećeg platnog razreda, utvrđenom Kolektivnim ugovorom za djelatnost osnovne naobrazbe u Tuzlanskom kantonu, umanjenom za 10%;\nb) uposlenicima sa završenim prvim (I.) ciklusom visoke naobrazbe u trogodišnjem trajanju koji se boduje sa 180 ECTS bodova, angažiranim na poslovima instruktivne nastave obračun plaće se vrši po koeficijentu četvrtog platnog razreda, utvrđenom Kolektivnim ugovorom za djelatnost osnovne naobrazbe u Tuzlanskom kantonu, umanjenom za 10%;\nc) uposlenicima sa završenim VI. stupnjem stručne spreme kao i uposlenicima sa završenim IV. stupnjem stručne spreme, angažiranim na poslovima instruktivne nastave obračun plaće se vrši po koeficijentu petog platnog razreda, utvrđenom Kolektivnim ugovorom za djelatnost osnovne naobrazbe u Tuzlanskom kantonu, umanjenom za 10%."
+   ]
+  }
+ }
+]
