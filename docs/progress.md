@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2879 · Cross-check certifies BIH-2273, 2274, 2294 and 2296; BIH-2280 (a city of one municipality) proved twice, stays a candidate: no clause decides whether čl. VI.A of the FBiH Constitution is closed
 - 2027-01-02 · MH-2279 · Cross-check certifies BIH-2441, BIH-2444 and BIH-2450 (BPK police collective agreement 2/26 against the canton's police law: seniority increase, the point in the basic salary, severance); BIH-2442 (against the federal 0,5%) proved twice, stays a candidate on 'usklađen' and 'kantonalni propis'
 - 2027-01-02 · MH-2863 · BIH-3036 (price of a travel document issued within a shorter time) proved once, stays a candidate; BIH-3037 (Central Register of drivers and vehicles) and BIH-3172 (age group at 65 in discrimination records) rejected with a proof that nothing collides
 - 2027-01-02 · MH-3069 · BIH-2599, 2632 and 2720 proved once (FBiH social protection institutions and foster care); BIH-2603 and 2633 rejected with a proof that the duty can be met

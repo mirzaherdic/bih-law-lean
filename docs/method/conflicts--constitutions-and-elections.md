@@ -132,3 +132,12 @@ Decided in MH-2700 on the state law on the High Judicial and Prosecutorial Counc
 - **An order of a disciplinary commission is not for that reason a 'posljedica disciplinskog postupka'**: see what the order rests on (here a criminal judgment, no disciplinary offence). An inference: prove the other reading as a control.
 - **A stop is a reduction** in the month it is withheld. If only the loss of the claim counts, look at when the law gives the pay back.
 - **A one-off exception for a law passed by a given date** (FBiH čl. IX.11f, RS čl. 138a) covers a reduction that law itself makes, not every order under a law of that age. An inference too: the same control.
+
+## A municipal mayor the voters elect under a cantonal law written for one the council elected
+
+Decided in MH-2879 on the laws on local self-government of Kanton 10 and Kanton Sarajevo against the FBiH law on mayors 19/08 (BIH-2273, 2274, 2294, certified):
+
+- **'Općinski načelnik' in a paragraph on dismissal or replacement** has no limit to a mayor the council elected, though the act elects the mayor so. An inference: prove the limit as a control.
+- **Recall only by the citizens** (19/08 čl. 6) has no 'samo'. Use a witness in which the citizens voted against the recall: čl. 6 st. 5 binds the council, so the conflict needs no 'only'.
+
+**A city of one municipality** (49/06 čl. 5 st. 2, 4 against the Constitution čl. VI.A st. 1; BIH-2280, proved twice): closed, silent on one municipality, or leaving it to the federal law. No clause decides. Prove all three; the finding stays a `candidate`.
