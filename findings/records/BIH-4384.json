@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4384",
+  "title": "Income counted for the permanent allowance in Tuzlanski kanton: a war invalid's personal disability allowance is counted (Zakon o socijalnoj zaštiti čl. 15 st. 1 tač. 4, st. 4) vs benefits for damage to the body are not counted (FBiH Zakon o osnovama socijalne zaštite čl. 27 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+      "article": "čl. 15 st. 1 tač. 4",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+      "quote": "primanja po propisima o boračko-invalidskoj zaštiti i zaštiti civilnih žrtava rata"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+      "article": "čl. 15 st. 4",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+      "quote": "Prihodom se ne smatraju: lična invalidnina, novčana naknada za pomoć i njegu od strane drugog lica, ortopedski dodatak, stalna novčana pomoć, dječiji dodatak i stipendije učenika i studenata ostvareni u skladu sa Federalnim zakonom, Zakonom o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine i ovim zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 27 st. 3",
+      "url": "https://centar.ba/upload/modules/documents/2023/921353dd00a761bbca5aa293e5054ae3.pdf",
+      "quote": "Kod utvrđivanja prihoda domaćinstva, u smislu stava 1. ovog člana, ne uzimaju se u obzir prihodi ostvareni na ime novčane naknade, odnosno invalidnine za oštećenje organizma, novčane naknade za pomoć i njegu od strane drugog lica, dodatka na djecu i stipendije učenika i studenata."
+    }
+  ],
+  "explanation": "Who: the centre for social work that adds up the income of a household. Witness: a war invalid whose only income is the personal disability allowance (lična invalidnina) under the FBiH law on the rights of veterans. Čl. 15 st. 1 tač. 4 counts 'primanja po propisima o boračko-invalidskoj zaštiti'. St. 4 takes out the personal disability allowance, but only one 'ostvareni u skladu sa Federalnim zakonom' (36/99), the law on families with children and this law; the veterans' law is not named, so the exception does not reach it. Federal čl. 27 st. 3 forbids counting an 'invalidnina za oštećenje organizma' whatever its source. Shape of BIH-2130. Main doubt: 'ostvareni' (plural masculine) may belong only to the last items of st. 4, such as the scholarships; then the allowance is excluded whatever its source and nothing collides for it. On that reading st. 1 tač. 4 still has content (the family disability allowance, supplements for war honours). The canton sets 'prihodi koji se uzimaju u obzir' (čl. 27 st. 1), but st. 3 limits that power in words. Priority: the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (36/99 čl. 8); that names the norm to apply but does not settle a pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
+  "found_in": "MH-3281",
+  "found_at": "2027-01-02"
+}

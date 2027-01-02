@@ -1,0 +1,209 @@
+{
+ "issue": "MH-3281",
+ "kind": "sweep",
+ "title": "Tuzlanski kanton: social protection and veterans' supplementary rights, with the federal laws on the same matters",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-tuzlanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+   "fingerprint": "e4b71c331a1a0e9f1b8081decbbd0c2d438f054943540fe4c75170eaaab5bd17",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica",
+   "fingerprint": "2bba979ced3954d8ca2590026fc2c20692c4a137ee34af72f2474cb28ddc7b48",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "A čl. 1–124",
+     "B čl. 1–68",
+     "both against the federal and state laws the leads file lists"
+    ],
+    "note": "Both acts read whole, 36/99, 52/22, 60/23 and 54/19 whole, the other laws in the articles the leads file lists. Dropped pairs are there with their reasons.",
+    "evidence": [
+     "documentation/leads/mh-3281-tuzla-social-veterans.md"
+    ],
+    "findings": [
+     "BIH-4382",
+     "BIH-4383",
+     "BIH-4384",
+     "BIH-4385",
+     "BIH-4386",
+     "BIH-4387",
+     "BIH-4388",
+     "BIH-4389",
+     "BIH-4390",
+     "BIH-4391",
+     "BIH-4392",
+     "BIH-4393",
+     "BIH-4394",
+     "BIH-4395",
+     "BIH-4396",
+     "BIH-4397",
+     "BIH-4398",
+     "BIH-4399",
+     "BIH-4400"
+    ],
+    "related": [
+     "BIH-4128"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "B čl. 54 st. 2",
+     "B čl. 54 st. 3"
+    ],
+    "note": "Which body decides the appeal, by the body of first instance: no overlap and no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/tk-zdpb-54.json",
+     "BihLaw/Discovery/TkZdpb54.lean",
+     "documentation/leads/mh-3281-tuzla-social-veterans.md"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only tk-zdpb-54"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "A čl. 31 st. 2–5",
+     "A čl. 108",
+     "B čl. 12 st. 1–4",
+     "B čl. 24",
+     "B čl. 63"
+    ],
+    "note": "Conditions joined by 'ili' whose scope is the question (čl. 31), a ranking, rights without rival outcomes, and fine ranges. Not searched by the tool; read by hand (BIH-4386 comes from that reading).",
+    "evidence": [
+     "documentation/leads/mh-3281-tuzla-social-veterans.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "A čl. 13",
+     "A čl. 14",
+     "A čl. 16",
+     "A čl. 18",
+     "A čl. 31",
+     "A čl. 80",
+     "B čl. 3 st. 2, 4, 6",
+     "B čl. 20 st. 2",
+     "B čl. 45"
+    ],
+    "note": "Shares of the average pay or of a pension are computed values; the ages and months are limits of one right each, with no second outcome to collide. Not searched by the tool; read by hand: the age limits within each act join without a collision.",
+    "evidence": [
+     "documentation/leads/mh-3281-tuzla-social-veterans.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "A čl. 1–124",
+     "B čl. 1–68"
+    ],
+    "note": "Conditions read against the provisions they cite. Čl. 117 of A is spent by its terms; the wrong references (A čl. 108, 121, 122; B čl. 65) are mechanical.",
+    "evidence": [
+     "documentation/leads/mh-3281-tuzla-social-veterans.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "A čl. 1–124",
+     "B čl. 1–68"
+    ],
+    "note": "Time limits and duties read (A čl. 67, 68, 92, 96, 99; B čl. 51, 54, 65): all can be met.",
+    "evidence": [
+     "documentation/leads/mh-3281-tuzla-social-veterans.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "A čl. 19, 23, 58, 71",
+     "B čl. 2, 3, 44"
+    ],
+    "note": "definitions.py: nine definitions, no pair of one term; its one circle (A čl. 23 st. 2) is the defined term repeated for civilian victims with a reference to the federal law, not a circle.",
+    "evidence": [
+     "documentation/leads/mh-3281-tuzla-social-veterans.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom corpus/canton-tuzlanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "A čl. 1–124",
+     "B čl. 1–68"
+    ],
+    "note": "Read against the subjects of čl. 1 of each act. Procedure not regulated is left to the administrative procedure law (B čl. 55), amounts to Government decisions. The missing care allowance is recorded as a conflict with the federal law (BIH-4385), not as a gap.",
+    "evidence": [
+     "documentation/leads/mh-3281-tuzla-social-veterans.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "A čl. 109–124",
+     "7/24 čl. 7",
+     "B čl. 64–68"
+    ],
+    "note": "Transitional rules and the retroactive application of čl. 71–73 read: benefits for the past, no norm against it in the acts read.",
+    "evidence": [
+     "documentation/leads/mh-3281-tuzla-social-veterans.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No shares or quotas that several duties set for parts of one whole; 70 % and 30 % in A čl. 73 st. 2 add up to the whole.",
+    "evidence": [
+     "documentation/leads/mh-3281-tuzla-social-veterans.md"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}

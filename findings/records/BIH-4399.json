@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4399",
+  "title": "Veteran once sentenced for a serious offence against the constitutional order, as claimant of supplementary rights in Tuzlanski kanton: barred without a limit of time (Zakon o dopunskim pravima branilaca čl. 50 tač. c) vs bars from a conviction last at most ten years after the punishment (FBiH Krivični zakon čl. 119 st. 2, čl. 121 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о допунским правима бранилаца и чланова њихових породица",
+      "gazette": "Službene novine Tuzlanskog kantona 8/26 – treći prečišćeni tekst",
+      "article": "čl. 50",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_8-2026.pdf",
+      "quote": "лица која су осуђена правоснажном судском пресудом због извршења тежих кривичних дјела против уставног поретка Босне и Херцеговине, уставног поретка Федерације Босне и Херцеговине"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 119 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude koje se sastoje u zabrani sticanja određenih prava traju najduže deset godina od dana izdržane, oproštene ili zastarjele kazne, ako za pojedine pravne posljedice nije zakonom propisano kraće trajanje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 121 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih",
+      "quote": "osuđene osobe uživaju sva prava utvrđena ustavom, zakonom i drugim propisima i mogu sticati sva prava, osim onih koja su im ograničena sigurnosnom mjerom ili nastupanjem pravne posljedice osude"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Osude za određena krivična djela mogu imati za pravnu posljedicu prestanak ili gubitak određenih prava ili zabranu sticanja određenih prava."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 118 st. 2 tač. c",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "zabrana sticanja dozvola ili odobrenja koja se izdaju odlukom organa vlasti ili statusa koji se priznaje odlukom organa vlasti"
+    }
+  ],
+  "explanation": "Who: the municipal service that decides, and a war invalid sentenced to six years of prison for espionage (KZ čl. 157 st. 1, in the chapter on offences against the constitutional order of the Federation), who served the sentence eleven years ago and was not convicted again. The conviction is deleted only after 15 years (čl. 125 st. 1 tač. f), so the person is still one 'осуђена'. The cantonal law denies every right under it, without a time limit. Under KZ every bar on acquiring rights from the conviction ended a year ago (čl. 119 st. 2), and the person may acquire all rights (čl. 121 st. 1). Shape of BIH-4010. Doubts: (1) čl. 118 st. 2 lists the bars that are legal consequences; a bar on benefits fits only tač. c (a status recognised by a decision of an authority), and if it is none of them, čl. 121 st. 1 covers it all the more, or KZ does not speak of it at all. (2) The bar may be read as a condition of merit for a benefit, not as a consequence of the conviction. (3) The FBiH law on the rights of veterans has the same bar (čl. 36 st. 1 tač. 3), and the definition of a demobilised veteran in čl. 2 refers to it, so a demobilised veteran fails there first. A war invalid (čl. 3 st. 3 of the cantonal law) keeps the status only while a decision under the federal law stands (čl. 51 st. 1), and the federal bar may have ended it; the witness assumes that the decision on the status stands, and the cantonal bar then decides alone. The federal pair, one law against another, is not claimed here. (4) Convictions under the state code are not covered. Tač. d extends the bar to family members, who were not convicted; not claimed here either. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition).",
+  "found_in": "MH-3281",
+  "found_at": "2027-01-02"
+}

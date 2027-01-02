@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4389",
+  "title": "Unemployed mother's aid paid without a right through an unlawful procedure of the centre, the mother in good faith, Tuzlanski kanton: the centre returns the money (Zakon o socijalnoj zaštiti čl. 102 st. 3) vs the beneficiary must return it (FBiH Zakon o materijalnoj podršci porodicama s djecom čl. 28 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+      "article": "čl. 102 st. 3",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+      "quote": "Ukoliko su korisniku priznata ili isplaćena primanja na koja nije imao pravo po ovom zakonu ili mu ne pripadaju u tom obimu zbog nezakonito provedenog postupka od strane centra za socijalni rad, a za koja korisnik nije znao ili nije bio dužan znati, povrat tog iznosa u budžet Kantona obavezan je izvršiti centar za socijalni rad koji je priznao navedena prava."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 28 st. 1",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Korisnik za kojega nadležni prvostepeni ili drugostepeni organ utvrdi da su mu isplaćena sredstva na koja nije imao pravo po ovom zakonu ili mu nisu pripadala u tom obimu, dužan je vratiti primljeni iznos"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 10 st. 1 tač. b",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Novčana pomoć nezaposlenoj porodilji"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+      "article": "čl. 79 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+      "quote": "Pravo na novčanu pomoć nezaposlenoj porodilji ostvaruje se na način i pod uslovima utvrđenim Zakonom o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine."
+    }
+  ],
+  "explanation": "Who: a mother who drew the aid for the unemployed for six months. She gave true data; the centre skipped a prescribed check and granted a right she did not have, and she could not know it. The cantonal law has the centre pay the amount back to the canton's budget; the federal law has the beneficiary return it, without asking about fault. The same amount is owed back once to the same budget (the canton pays this aid, 52/22 čl. 29 st. 2), so either the mother or the centre is the one who returns it. Main doubt: čl. 102 st. 3 does not say in words that the beneficiary is free; that follows from its place after st. 1, whose case it takes out. If both owed the amount, the money would be collected twice. Second doubt: čl. 79 st. 1 refers to the federal law for the manner and conditions of this right; on a wide reading that takes in the return, and čl. 102 gives way. čl. 102 itself speaks of rights 'po ovom zakonu', among them the aid (čl. 74). Priority: no clause settles the pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
+  "found_in": "MH-3281",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,94 @@
+{
+ "act_dir": "canton-tuzlanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica",
+ "act": "Закон о допунским правима бранилаца и чланова њихових породица",
+ "jurisdiction": "canton-tuzlanski",
+ "canton_name": "Tuzlanski",
+ "rank": "law",
+ "gazette": "Službene novine Tuzlanskog kantona 8/26 – treći prečišćeni tekst",
+ "version": "the third consolidated text 8/26 (Cyrillic edition)",
+ "id": "tk-zdpb-54",
+ "module": "TkZdpb54",
+ "title": "Tuzlanski kanton law on veterans' supplementary rights čl. 54: which body decides the appeal, by the body that decided in the first instance",
+ "situation": {
+  "name": "SupplementaryAppeal",
+  "doc": "An appeal against a first-instance decision on a right of the law, by the body that made the decision."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "first",
+   "kind": "enum",
+   "type": "FirstInstance",
+   "name": "the body that decided in the first instance",
+   "evidence": {
+    "article": "čl. 53 st. 1",
+    "quote": "рјешава у првом степену о правима из овог закона, уколико овим законом или прописом донесеним на основу овог закона није другачије утврђено"
+   },
+   "values": [
+    {
+     "ctor": "service",
+     "label": "надлежне градске односно општинске службе",
+     "evidence": {
+      "article": "čl. 54 st. 2",
+      "quote": "изјављеној против рјешења надлежне градске односно општинске службе, донесеног у првом степену"
+     }
+    },
+    {
+     "ctor": "ministry",
+     "label": "рјешења Министарства",
+     "evidence": {
+      "article": "čl. 54 st. 3",
+      "quote": "изјављеној против рјешења Министарства, донесеног у првом степену"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "SecondInstance",
+  "doc": "the body that decides the appeal",
+  "values": [
+   {"ctor": "ministryDecides", "label": "рјешава Министарство"},
+   {"ctor": "commission", "label": "рјешава Комисија за другостепено управно рјешавање Владе Кантона"}
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every appeal against a first-instance decision of the municipal service or the Ministry",
+  "evidence": {
+   "article": "čl. 54 st. 1",
+   "quote": "Жалба на првостепено рјешење може се уложити у року од 15 дана од дана пријема рјешења."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 54 st. 2",
+   "norm": "canton-tuzlanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica#cl-54-2",
+   "given": [["first", "service", "рјешења надлежне градске односно општинске службе"]],
+   "when": [],
+   "out": "ministryDecides",
+   "evidence": "По жалби, изјављеној против рјешења надлежне градске односно општинске службе, донесеног у првом степену, рјешава Министарство."
+  },
+  {
+   "cite": "čl. 54 st. 3",
+   "norm": "canton-tuzlanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica#cl-54-3",
+   "given": [["first", "ministry", "рјешења Министарства"]],
+   "when": [],
+   "out": "commission",
+   "evidence": "По жалби изјављеној против рјешења Министарства, донесеног у првом степену, рјешава Комисија за другостепено управно рјешавање Владе Кантона."
+  }
+ ],
+ "readings": [
+  "The law names two bodies that decide in the first instance: the municipal service (čl. 53 st. 1) and the Ministry (čl. 54 st. 3). Decisions of the Government on single matters (čl. 25 st. 5, allotment of flats) are left out: the law names no appeal against them."
+ ],
+ "outside": [
+  {
+   "article": "čl. 25 st. 5",
+   "quote": "Појединачни акт о додјели стана у власништво доноси Влада Кантона.",
+   "status": "not a case",
+   "why": "an act of the Government, not a decision of a first-instance body of čl. 54; whether an appeal lies is left to the administrative procedure law"
+  }
+ ],
+ "known": []
+}

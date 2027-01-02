@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4385",
+  "title": "Care allowance for a frail person over 65 in Tuzlanski kanton: not among the benefits in money (Zakon o socijalnoj zaštiti čl. 5) vs one of them, paid from the cantonal budget (FBiH Zakon o osnovama socijalne zaštite čl. 21, 26)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+      "article": "čl. 5",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+      "quote": "Novčana i druga materijalna pomoć sastoji se od: a) stalne novčane pomoći; b) novčane pomoći licima sa smetnjama u fizičkom ili psihičkom razvoju; c) novčane pomoći za djecu oboljelu od celijakije, TBC-a, leukemije, karcinoma i šećerne bolesti; d) druge materijalne pomoći."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 21",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Novčana i druga materijalna pomoć sastoji se od: 1) stalne novčane pomoći, 2) novčane naknade za pomoć i njegu od strane drugog lica, 3) druge materijalne pomoći."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 26 st. 1",
+      "url": "https://centar.ba/upload/modules/documents/2023/921353dd00a761bbca5aa293e5054ae3.pdf",
+      "quote": "Novčanu naknadu za pomoć i njegu od drugog lica mogu ostvariti lica iznad 65 godina života, ako su stara i nemoćna lica kojima je zbog trajnih promjena u zdravstvenom stanju prijeko potrebna pomoć i njega od drugog lica za zadovoljavanje njihovih osnovnih životnih potreba."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 26 st. 4",
+      "url": "https://centar.ba/upload/modules/documents/2023/921353dd00a761bbca5aa293e5054ae3.pdf",
+      "quote": "Sredstva za ostvarivanje prava iz ovog člana osiguravaju se u budžetu kantona."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+      "article": "čl. 117 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+      "quote": "donijeti rješenja o prestanku prava korisnicima koji su ostvarili pravo na novčanu naknadu za pomoć i njegu od strane drugog lica"
+    }
+  ],
+  "explanation": "Who: a person of 72 in Tuzla, frail, who because of lasting changes in health needs another person's care for basic needs and draws no such allowance under other rules. Federal čl. 26 st. 1 lets the person obtain the allowance, čl. 21 counts it among the benefits in money and čl. 26 st. 4 has the canton's budget pay for it. The cantonal law lists what the benefits in money consist of and leaves the allowance out; its čl. 117 st. 1 had every allowance then paid ended after the amending law 7/14. A centre that applies the cantonal list refuses what the federal law lets the person obtain. Main doubt: this may be only a right the canton has failed to carry out (čl. 26 st. 3 leaves the conditions and procedure to a cantonal regulation), not a norm that forbids it; for a conflict, čl. 5 must be read as a closed list ('sastoji se od'). čl. 6 st. 1 refers to the 'uslovima utvrđenim Federalnim zakonom', which speaks of conditions, not of further benefits. čl. 8 still has commissions give opinions on the need for care, without a benefit that uses them. Second doubt: an allowance under the FBiH law on material support of persons with disabilities is another right with its own conditions. Čl. 117 is a spent transitional rule and is cited only to show that the omission is deliberate. Priority: the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (36/99 čl. 8); that names the norm to apply but does not settle a pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
+  "found_in": "MH-3281",
+  "found_at": "2027-01-02"
+}

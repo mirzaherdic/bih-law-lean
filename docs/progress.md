@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3281 · Tuzlanski kanton, social protection and veterans' supplementary rights searched with the federal laws: 19 candidates (BIH-4382 to 4400), one schedule without a defect (tk-zdpb-54), four certify batches filed.
 - 2027-01-02 · MH-3310 · Searched the West Herzegovina law on social protection and civilian war victims: 23 candidates (BIH-4451 to 4473), most against the FBiH laws 60/23 and 36/99; certify batches MH-3787 to 3791
 - 2027-01-02 · MH-3318 · Norms of the protocol on illicit tobacco trade (265; applies to BiH from 3 February 2027) and the protocol on water and health (149), with validity dates and the differences from the English texts
 - 2027-01-02 · MH-3304 · Ingested five Kanton 10 bylaws under the social protection law (training for independent life and its commissions 2/12 with 8/18, centres 2/13 with 4/24 and 8/25, homes 2/19, fees 2/19, public call 5/15; 108 articles, 2 annexes, 1 form); 1 lint entry; norms and search filed

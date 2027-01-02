@@ -1,0 +1,67 @@
+{
+  "id": "BIH-4398",
+  "title": "List of persons granted veterans' supplementary rights in Tuzlanski kanton, from which an illness or disability can be read: may be published by name on the internet without consent (Zakon o dopunskim pravima branilaca čl. 56 st. 2) vs processing of health data is forbidden outside the listed exceptions (state Zakon o zaštiti ličnih podataka čl. 11)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о допунским правима бранилаца и чланова њихових породица",
+      "gazette": "Službene novine Tuzlanskog kantona 8/26 – treći prečišćeni tekst",
+      "article": "čl. 56 st. 2",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_8-2026.pdf",
+      "quote": "могу вршити објаву листа лица која су остварила право по овом закону са личним подацима и одобреним износима на службеној интернет страници Министарства"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о допунским правима бранилаца и чланова њихових породица",
+      "gazette": "Službene novine Tuzlanskog kantona 8/26 – treći prečišćeni tekst",
+      "article": "čl. 56 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_8-2026.pdf",
+      "quote": "могу се без претходних сагласности носиоца података објављивати лични подаци"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 11 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "podataka o zdravlju ili podataka o spolnom životu ili seksualnoj orijentaciji lica je zabranjena"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 11 st. 2 tač. g",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "ako je obrada neophodna za potrebe značajnog javnog interesa, na osnovu zakona koji je proporcionalan legitimnom cilju i kojim se poštuje suština prava na zaštitu ličnih podataka i osiguravaju primjerene i posebne mjere za zaštitu osnovnih prava i interesa nosioca podataka"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 116 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Kontrolori podataka i obrađivači koji su započeli obrade ličnih podataka dužni su te obrade uskladiti s ovim zakonom u roku od dvije godine od njegovog stupanja na snagu."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о допунским правима бранилаца и чланова њихових породица",
+      "gazette": "Službene novine Tuzlanskog kantona 8/26 – treći prečišćeni tekst",
+      "article": "čl. 9",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_8-2026.pdf",
+      "quote": "Ратни војни инвалид има право на све лијекове, санитетски материјал и дезинфекциона средства"
+    }
+  ],
+  "explanation": "Who: the cantonal Ministry and a war invalid who was granted medicines for an illness from the service (čl. 9). Čl. 56 st. 2 lets the bodies publish the list of persons who obtained a right, with personal data and the sums granted, on the Ministry's site and on notice boards, without consent (st. 1). A list of those granted medicines shows by name who is ill. The state law forbids processing of health data unless an exception of čl. 11 st. 2 applies. Witness: a list for a new call whose processing began after October 2025, so the transition of čl. 116 st. 2 (to 8. 3. 2027) does not cover it; whether yearly lists continue a processing already begun is a doubt. Main doubt: čl. 11 st. 2 tač. g admits processing on the basis of a law that is proportionate and has safeguards. Such a law exists, and whether čl. 56 has that quality is an open term: it names transparency as its aim and contains no safeguard. Tač. b (social protection, on the basis of a law with safeguards) raises the same question; whether publishing is necessary is open too. A list with names and sums alone may show no health data; the claim is limited to lists for rights that rest on an illness or disability. Čl. 56 st. 1 still cites the data protection law of 2006, which no longer applies. Priority: a state law against a cantonal law; čl. 116 st. 1 tells lawmakers to align other laws and suspends nothing. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition).",
+  "found_in": "MH-3281",
+  "found_at": "2027-01-02"
+}

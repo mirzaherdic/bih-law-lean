@@ -53472,6 +53472,45 @@
       "known": []
     },
     {
+      "id": "tk-zdpb-54",
+      "title": "Tuzlanski kanton law on veterans' supplementary rights čl. 54: which body decides the appeal, by the body that decided in the first instance",
+      "module": "BihLaw.Discovery.TkZdpb54",
+      "rules": 2,
+      "features": [
+        {
+          "field": "first",
+          "kind": "enum",
+          "values": [
+            "service",
+            "ministry"
+          ],
+          "article": "čl. 53 st. 1"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 25 st. 5",
+          "status": "not a case",
+          "why": "an act of the Government, not a decision of a first-instance body of čl. 54; whether an appeal lies is left to the administrative procedure law"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "tk-zds-53",
       "title": "Tuzlanski kanton Zakon o državnoj službi čl. 53 st. 1, 4: on which list of grounds a civil servant's unpaid leave may be granted, by its length",
       "module": "BihLaw.Discovery.TkZds53",

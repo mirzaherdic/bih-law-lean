@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4382",
+  "title": "Amount of the permanent allowance in Tuzlanski kanton: a fixed 16 % of the average pay (Zakon o socijalnoj zaštiti čl. 14 st. 1) vs the difference between the household's income and the lowest sufficient income (FBiH Zakon o osnovama socijalne zaštite čl. 25)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+      "article": "čl. 14 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+      "quote": "Stalna novčana pomoć utvrđuje se u mjesečnom iznosu u visini od 16% od prosječne plaće."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 25",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Stalna novčana pomoć utvrđuje se u mjesečnom iznosu u visini razlike svih prihoda članova domaćinstva i iznosa najnižeg primanja domaćinstva koji se smatra dovoljnim za izdržavanje, u smislu člana 27. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 27 st. 1",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Propisom kantona utvrđuju se iznosi stalne novčane pomoći i novčane naknade za pomoć i njegu, kao i prihodi koji se uzimaju u obzir, prilikom utvrđivanja te pomoći i naknade."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+      "article": "čl. 13 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+      "quote": "Domaćinstvu, u smislu člana 12. ovog zakona, prihodi nisu dovoljni za izdržavanje ako ukupna primanja po jednom članu domaćinstva mjesečno ne prelaze 7% prosječne plaće."
+    }
+  ],
+  "explanation": "Who: the centre for social work that sets the allowance. Witness: a person living alone, unfit for work and without relatives, whose countable income is 5 % of the average pay. The cantonal law calls income sufficient above 7 % per member (čl. 13 st. 1), so the difference of federal čl. 25 is 2 %; čl. 14 st. 1 sets 16 %. For a household without income the difference is 7 % and the canton still sets 16 %. One monthly amount is determined, so both cannot be applied. Main doubt: čl. 27 st. 1 lets the canton set the 'iznosi' of the allowance. Read with čl. 25, which ends 'u smislu člana 27. ovog zakona', the canton sets the sufficient income and čl. 25 the method; on the other reading the canton may set the amount itself and nothing collides. Second doubt: the income counted as sufficient under čl. 13 is the limit for the right, and the law does not say that it is also the amount čl. 25 speaks of; with any one such amount, though, the federal benefit falls as income rises and the cantonal one does not. Priority: the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (36/99 čl. 8); that names the norm to apply but does not settle a pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
+  "found_in": "MH-3281",
+  "found_at": "2027-01-02"
+}

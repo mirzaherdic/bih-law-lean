@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4383",
+  "title": "Permanent allowance in Tuzlanski kanton for a person who moved to the municipality less than six months ago: claimed where the person has had residence or stay in the last six months (Zakon o socijalnoj zaštiti čl. 6 st. 2) vs claimed in the municipality of residence, with no length of residence (FBiH Zakon o osnovama socijalne zaštite čl. 22)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+      "article": "čl. 6 st. 2",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+      "quote": "Pravo na pomoć iz stava 1. ovog člana ostvaruje se kod nadležnog organa općine/grada na čijem području lice i porodica imaju prebivalište odnosno boravište u posljednjih šest mjeseci"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 22 st. 1",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Pravo na stalnu novčanu i drugu materijalnu pomoć imaju lica i porodice, pod sljedećim uvjetima: 1) da su nesposobni za rad, odnosno spriječeni u ostvarivanju prava na rad, 2) da nemaju dovoljno prihoda za izdržavanje, 3) da nemaju članova porodice"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 22 st. 2",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Pravo na pomoć iz stava 1. ovog člana ostvaruje se kod nadležnog organa općine na čijem području lice i porodica imaju prebivalište."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 19 st. 2",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Propisom kantona utvrđuju se iznosi novčanih i drugih davanja, iz stava 1. ovog člana, uvjeti i postupak za sticanje tih prava i njihovo korištenje, ukoliko to nije uređeno ovim zakonom."
+    }
+  ],
+  "explanation": "Who: a person unfit for work, without enough income and without relatives able to maintain them, who moved their residence from another canton to Tuzla two months ago. Federal čl. 22 gives the right under three conditions and has it claimed where the person has residence. The canton has it claimed in the municipality where the person has had residence or stay 'u posljednjih šest mjeseci'; no municipality of the canton is one for this person, so the request in Tuzla must be refused. The exception of čl. 6 st. 3 is for returnees only. The former municipality no longer has the residence federal čl. 22 st. 2 asks for. Shape of BIH-2125 (a year in Kanton Sarajevo). Doubts: (1) 'u posljednjih šest mjeseci' may be read only as settling which municipality is competent; the result for the witness is the same. (2) 36/99 čl. 19 st. 2 leaves conditions to the canton only 'ukoliko to nije uređeno ovim zakonom'; whether čl. 22 exhausts them is the open question of BIH-2125 to 2127. (3) čl. 97 and 98 give other forms of help to persons from another canton and to persons without a residence; neither gives this right. Priority: the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (36/99 čl. 8); that names the norm to apply but does not settle a pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
+  "found_in": "MH-3281",
+  "found_at": "2027-01-02"
+}

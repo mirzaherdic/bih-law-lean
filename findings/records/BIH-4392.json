@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4392",
+  "title": "Request for a social protection right in Tuzlanski kanton: the party must attach all the documents needed (Zakon o socijalnoj zaštiti čl. 92 st. 2) vs a party may not be required to obtain public documents on facts in official records (FBiH Zakon o upravnom postupku čl. 158 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+      "article": "čl. 92 st. 2",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+      "quote": "Lica, odnosno članovi domaćinstva, dužni su, uz zahtjev za ostvarivanje prava utvrđenih ovim zakonom, priložiti svu dokumentaciju neophodno potrebnu za ostvarenje konkretnog prava."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    }
+  ],
+  "explanation": "Who: the centre for social work and a person who asks for the permanent allowance without a certificate of residence or of unemployment, both facts on which public bodies keep official records. Under čl. 92 st. 2 the person must attach all the documents the right needs, and the centre has to ask for what is missing; under ZUP čl. 158 st. 4 the centre may not require the party to obtain such certificates and gets the data itself. Shape of BIH-2315. Only a special federal law may depart from ZUP (čl. 2), and this is a cantonal one. Doubts: (1) the duty binds the party in words; that the centre must require the documents is an inference. (2) 'neophodno potrebnu' may be read as leaving out what the centre must obtain itself; then nothing collides. (3) Where the party already holds the document, attaching it is no 'pribavljanje'; the witness holds none. The same question for the veterans' law of the canton is a separate finding of this issue. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
+  "found_in": "MH-3281",
+  "found_at": "2027-01-02"
+}
