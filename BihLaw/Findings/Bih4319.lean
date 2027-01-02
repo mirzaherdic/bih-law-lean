@@ -23,7 +23,8 @@ Posavina Canton, Zakon o dopunskim pravima branitelja (7/09 to 14/23):
 
 **The reading.** A definition says who is and who is not called so. St. 5 is taken to bind whoever uses the terms for rights of veterans at any level, a
 body that applies the cantonal law and keeps its register (čl. 27) among them. An inference: read as an order to those who make rules only, it leaves the body no
-second duty (`no_collision_if_for_rulemakers`), and the canton's law would still be out of line with it. 'Dragovoljac' and 'dobrovoljac' are taken
+second duty (`no_collision_if_for_rulemakers`). The conflict does not need the inference: the minister who writes the rulebooks of the cantonal law on rights
+(čl. 9, 13 st. 3, 18 st. 2, 23 st. 2) makes rules, and the terms of both laws bind him (`conflict_in_rulemaking`, added in MH-3952). 'Dragovoljac' and 'dobrovoljac' are taken
 as one term in two standards; the clash on 'veteran' does not need that (`conflict_on_veteran`).
 
 **Priority.** Two legal orders; neither law yields ('u smislu ovog Zakona' fixes the use of a word and is no clause on priority).
@@ -80,10 +81,11 @@ def federalTerms : Norm Member Naming :=
     scope := fun _ => True
     deontic := .duty fun s n => n.veteran = s.longService ∧ n.volunteer = s.federalVolunteer }
 
-/-- Čl. 2 st. 3 and 4: the terms of the cantonal law, for its rights. -/
+/-- Čl. 2 st. 3 and 4: the terms of the cantonal law, for its rights, whether a body applies the law or writes a rulebook under it. (Before MH-3952 the
+scope left out the writing of rules; no words of the law do.) -/
 def cantonalTerms : Norm Member Naming :=
   { source := cantonal "čl. 2 st. 3 i 4"
-    scope := fun s => s.inRulemaking = false
+    scope := fun _ => True
     deontic := .duty fun s n => n.veteran = s.cantonalVeteran ∧ n.volunteer = s.longService }
 
 /-- Witness: liable for service, joined the HVO on 12. 10. 1992 and stayed to 23. 12. 1995; the canton enters the person in its register. -/
@@ -95,7 +97,7 @@ theorem unsettled : ¬ Settled cantonalTerms federalTerms ∧ ¬ Settled federal
 
 /-- The canton has to call the person a volunteer and no veteran, the federal law a veteran and no volunteer. -/
 theorem conflict : GenuineConflict cantonalTerms federalTerms := by
-  refine ⟨witness, ⟨Norm.applies_of_no_exceptions rfl rfl, Norm.applies_of_no_exceptions rfl trivial, ?_⟩, unsettled⟩
+  refine ⟨witness, ⟨Norm.applies_of_no_exceptions rfl trivial, Norm.applies_of_no_exceptions rfl trivial, ?_⟩, unsettled⟩
   intro n ⟨hc, hf⟩
   have h := hc.1.symm.trans hf.1
   exact absurd h (by decide)
@@ -104,7 +106,7 @@ theorem conflict : GenuineConflict cantonalTerms federalTerms := by
 theorem conflict_on_veteran :
     GenuineConflict { cantonalTerms with deontic := .duty fun (s : Member) (n : Naming) => n.veteran = s.cantonalVeteran }
       { federalTerms with deontic := .duty fun (s : Member) (n : Naming) => n.veteran = s.longService } := by
-  refine ⟨witness, ⟨Norm.applies_of_no_exceptions rfl rfl, Norm.applies_of_no_exceptions rfl trivial, ?_⟩,
+  refine ⟨witness, ⟨Norm.applies_of_no_exceptions rfl trivial, Norm.applies_of_no_exceptions rfl trivial, ?_⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
   intro n ⟨hc, hf⟩
   exact absurd (hc.symm.trans hf) (by decide)
@@ -127,10 +129,17 @@ theorem no_collision_for_first_joiners (s : Member) (h1 : 19910918 ≤ s.joined)
 /-- St. 5 if it speaks only to those who make the rules ('kod regulisanja'). -/
 def termsForRulemakers : Norm Member Naming := { federalTerms with scope := fun s => s.inRulemaking = true }
 
-/-- Control: on that reading the body that applies the cantonal law has one duty. -/
-theorem no_collision_if_for_rulemakers (s : Member) : ¬ Collide cantonalTerms termsForRulemakers s := by
+/-- On that reading too the terms clash for the minister who writes a rulebook on rights of the cantonal law. -/
+theorem conflict_in_rulemaking : GenuineConflict cantonalTerms termsForRulemakers := by
+  refine ⟨{ witness with inRulemaking := true },
+    ⟨Norm.applies_of_no_exceptions rfl trivial, Norm.applies_of_no_exceptions rfl rfl, ?_⟩,
+    unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
+  intro n ⟨hc, hf⟩
+  exact absurd (hc.1.symm.trans hf.1) (by decide)
+
+/-- Control: on that reading a body that only applies the cantonal law has one duty. -/
+theorem no_collision_if_for_rulemakers (s : Member) (h1 : s.inRulemaking = false) : ¬ Collide cantonalTerms termsForRulemakers s := by
   intro hc
-  have h1 : s.inRulemaking = false := hc.1.1
   have h2 : s.inRulemaking = true := hc.2.1.1
   rw [h1] at h2
   cases h2

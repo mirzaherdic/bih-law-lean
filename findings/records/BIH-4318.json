@@ -3,7 +3,7 @@
   "title": "Unemployed mother in Posavina Canton whose child is placed in a home or a foster family at no cost to a public budget: the maternity benefit ends (Zakon o zaštiti obitelji s djecom čl. 36) vs it ends only if a budget bears the cost of the placement, in whole or in part (FBiH law on support to families with children čl. 21)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "e) smještajem djeteta u hraniteljsku porodicu ili ustanovu socijalne zaštite, ukoliko se troškovi smještaja djelimično ili u potpunosti obezbjeđuju iz budžetskih sredstava"
     }
   ],
-  "explanation": "Who: an unemployed mother whose child of four months is in a home for some weeks at her own cost. The federal aid lasts up to twelve months while its conditions last (čl. 20 st. 4) and ends with a placement only if a budget bears some of the cost (čl. 21 tač. e); no other ground of čl. 21 is met. The cantonal law ends the benefit with any placement (čl. 36 tač. e). The case is narrow but real: the canton's social protection law has the parent, among others, pay for care outside the family (čl. 64 st. 3). Main doubt: the cantonal benefit may be a further right (federal čl. 10 st. 3) beside the federal aid; then both can be honoured (no_collision_if_additional). It is read as the federal aid itself, an inference: the same persons, 55 %, 60 days and 12 months, the cantons pay the federal aid (čl. 29 st. 2) and had to align their rules with the law (čl. 45), and the cantonal law provides no other aid for unemployed mothers. Where a budget pays, nothing collides (no_collision_if_budget_pays). The canton's rulebook 12/26 (čl. 3) is silent on placement. Text: 9/26 as published; the federal law with 58/24 applied by the project. Priority: two legal orders, no clause by which the federal law yields. Proved in MH-3744.",
+  "explanation": "Who: an unemployed mother whose child of four months is in a home for some weeks at her own cost. The federal aid lasts up to twelve months while its conditions last (čl. 20 st. 4) and ends with a placement only if a budget bears some of the cost (čl. 21 tač. e); no other ground of čl. 21 is met. The cantonal law ends the benefit with any placement (čl. 36 tač. e). The case is narrow but real: the canton's social protection law has the parent, among others, pay for care outside the family (čl. 64 st. 3). Main doubt: the cantonal benefit may be a further right (federal čl. 10 st. 3) beside the federal aid; then both can be honoured (no_collision_if_additional). It is read as the federal aid itself, an inference: the same persons, 55 %, 60 days and 12 months, the cantons pay the federal aid (čl. 29 st. 2) and had to align their rules with the law (čl. 45), and the cantonal law provides no other aid for unemployed mothers. Where a budget pays, nothing collides (no_collision_if_budget_pays). The canton's rulebook 12/26 (čl. 3) is silent on placement. Text: 9/26 as published; the federal law with 58/24 applied by the project. Priority: two legal orders, no clause by which the federal law yields. Proved in MH-3744. Cross-check (MH-3952, BihLaw.Findings.Bih4318CrossCheck.conflict, GenuineConflict): a second formalization, written from the claim and corpus/ and committed before the first module or this explanation was opened, proves the same conflict. The conditions agree: an unemployed mother, citizen, two years in the canton, a child under twelve months, a placement no budget pays for, and none of the other grounds of federal čl. 21. Differences, none of which removes the conflict: (1) the second leaves out mothers whose benefit was granted before 23. 7. 2026 and goes on under the old decision (cantonal čl. 48), which the first does not mention, so the clash is for benefits granted under the new law; (2) the second has the cantonal limit of twelve months in the norm, the first only the federal one; (3) the second looks at a month after that of the placement, since both laws still pay for the month in which the right ends (cantonal čl. 35 st. 4, federal čl. 20 st. 5). Each witness falls under both norms of the other module (a new benefit taken). On the main doubt both read alike: one benefit, by the same signs, with the two-benefit reading as a control (no_collision_if_two_benefits). Federal čl. 35 st. 1 of the law on foster care (19/17) also has the parent or a relative pay first.",
   "found_in": "MH-3279",
   "found_at": "2027-01-02",
   "lean": {
     "module": "BihLaw.Findings.Bih4318",
-    "theorem": "BihLaw.Findings.Bih4318.conflict"
+    "theorem": "BihLaw.Findings.Bih4318.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih4318CrossCheck",
+      "theorem": "BihLaw.Findings.Bih4318CrossCheck.conflict",
+      "issue": "MH-3952"
+    }
   }
 }

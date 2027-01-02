@@ -43,7 +43,7 @@ structure Hiring where
   widowExcluded : Bool
   /-- She has entered a new marriage or union. -/
   widowRemarried : Bool
-  /-- The unemployed child of a living veteran (cantonal čl. 2) applies, meets the conditions and those of čl. 5. -/
+  /-- The unemployed child of a living veteran (cantonal čl. 2) without disability (the family of a disabled one is in FVET čl. 1) applies, meets the conditions and those of čl. 5. -/
   childQualifies : Bool
   /-- Months the child's parent took part in the war. -/
   parentMonths : Nat
