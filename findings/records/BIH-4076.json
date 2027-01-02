@@ -3,7 +3,7 @@
   "title": "Expert bodies of a health institution (expert council, ethics committee, medicines and quality committees): the institution may set them up (Brčko Zakon o zdravstvenoj zaštiti čl. 70, 90) vs a fine of up to 15.000 KM for not setting them up (čl. 176 st. 1 tač. v)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,11 +43,16 @@
       "quote": "Novčanom kaznom do 15.000 KM kaznit će se zdravstvena ustanova za prekršaj ako:"
     }
   ],
-  "explanation": "Situation: a health institution, for instance a small private clinic, has set up none of the four bodies. Čl. 70 and 90 leave that to it ('može', 'mogu se uspostaviti'); čl. 176 st. 1 tač. v makes the omission a misdemeanour. What the law allows it also punishes. Proved in MH-3550 (BihLaw.Findings.Bih4076.conflict); the same if the fine is only for an institution with none of the bodies (conflict_if_one_body_enough). One act and rank; both provisions concern every health institution, so no priority rule orders them. 'Može' is read as a choice, as the act uses it for the organs: a public institution's managing board 'sastoji se od pet članova', a private institution 'može imati upravni odbor' (čl. 71 st. 1, 2). That is an inference. The fine's bracket names čl. 91 to 94, which describe the bodies and order nobody to set them up, so unlike in BIH-0166 and BIH-1872 (rejected) it cannot bound the fine without emptying it. Doubts, each with a control theorem: (1) 'može' may only give the power, with the duty presupposed by the fine; then nothing collides (no_collision_if_power_only), but čl. 70 and 90 leave nothing open. (2) The fine may reach only an institution that must have the bodies on another ground: its statute or founding act provides for them (čl. 58 tač. j, 90 st. 2), or it carries out trials its ethics committee decides on (čl. 36 st. 11); the text does not say so (no_collision_if_only_where_required).",
+  "explanation": "Situation: a health institution, for instance a small private clinic, has set up none of the four bodies. Čl. 70 and 90 leave that to it ('može', 'mogu se uspostaviti'); čl. 176 st. 1 tač. v makes the omission a misdemeanour. What the law allows it also punishes. Proved in MH-3550 (BihLaw.Findings.Bih4076.conflict); the same if the fine is only for an institution with none of the bodies (conflict_if_one_body_enough). One act and rank; both provisions concern every health institution, so no priority rule orders them. 'Može' is read as a choice, as the act uses it for the organs: a public institution's managing board 'sastoji se od pet članova', a private institution 'može imati upravni odbor' (čl. 71 st. 1, 2). That is an inference. The fine's bracket names čl. 91 to 94, which describe the bodies and order nobody to set them up, so unlike in BIH-0166 and BIH-1872 (rejected) it cannot bound the fine without emptying it. Doubts, each with a control theorem: (1) 'može' may only give the power, with the duty presupposed by the fine; then nothing collides (no_collision_if_power_only), but čl. 70 and 90 leave nothing open. (2) The fine may reach only an institution that must have the bodies on another ground: its statute or founding act provides for them (čl. 58 tač. j, 90 st. 2), or it carries out trials its ethics committee decides on (čl. 36 st. 11); the text does not say so (no_collision_if_only_where_required). Cross-check (MH-3971, BihLaw.Findings.Bih4076CrossCheck.conflict, written and built before the first module and this explanation were opened; committed unchanged just after, because a first commit command failed): proved again, with the same scope (every health institution, čl. 2 tač. b), the same conduct (the four bodies, own or joint) and a like witness (an institution without trials that has none of the bodies). Differences: (1) the first's duty asks for all four bodies, the second's for at least one; each proves the other's version too, so the reading of 'ne formira stručna tijela' does not matter; (2) for 'može' as a choice the first points to čl. 71 st. 1 and 2, the second to čl. 69, which gives every institution its organs without 'može'; (3) the narrower fine: the first takes institutions whose own acts provide for the bodies or that carry out trials, the second only those with trials; on both nothing is left of the conflict. The first also names čl. 58 tač. j, which the second did not: a founding act contains the expert bodies. That speaks for a duty to have them, so it deepens the contradiction with 'može' and does not remove it. Both prove that nothing collides if 'može' gives only the power. Certified because čl. 70 and 90 would then say nothing of the choice they name, and the fine, whose bracket cites only articles without a duty to set the bodies up, would have to supply the duty against their words.",
   "found_in": "MH-3115",
   "found_at": "2027-01-01",
   "lean": {
     "module": "BihLaw.Findings.Bih4076",
-    "theorem": "BihLaw.Findings.Bih4076.conflict"
+    "theorem": "BihLaw.Findings.Bih4076.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih4076CrossCheck",
+      "theorem": "BihLaw.Findings.Bih4076CrossCheck.conflict",
+      "issue": "MH-3971"
+    }
   }
 }
