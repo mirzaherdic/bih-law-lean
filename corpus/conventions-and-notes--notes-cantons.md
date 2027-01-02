@@ -23,6 +23,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Ustav Hercegbosanske županije (MH-2253) | `notes/canton-10.md` |
 | Free legal aid (MH-2950) | `notes/canton-10.md` |
 | School rulebooks: assessment, special needs, matura, enrolment (MH-3195) | `notes/canton-10.md` |
+| Adult education rulebooks (MH-3526) | `notes/canton-10.md` |
 | Health insurance law and pharmacy rulebooks (MH-3388) | `notes/canton-10.md` |
 | Social protection and maternity acts (MH-3053) | `notes/canton-10--social-protection.md` |
 | Employment mediation, child and maternity allowances, health insurance of the uninsured (MH-3302) | `notes/canton-10--social-protection.md` |

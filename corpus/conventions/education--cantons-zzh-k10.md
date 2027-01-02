@@ -176,6 +176,11 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   / `_6_to_9`, `measure_months_max`, `members_min` / `_max`, `year_starts_on`, `year_ends_on`, `traineeship_years`,
   `term_months_max`, `doctors_min`, `masters_min`, `employees_max`, `elections_max_associate_assistant`,
   `elections_max_senior_assistant_researcher`. Leads: `documentation/leads/mh-827-kanton-10-education.md`.
+- The Kanton 10 rulebooks on adult education (MH-3526: 3/22 (four), 4/22; text in `scripts/corpus/hbz_adult_education_norms.txt`) use the MH-229 and MH-827 addressees with the rulebooks' own word `adult education
+  institution (ustanova za obrazovanje odraslih)` and its `…; director; ravnatelj)`, `…; professional body set by its rules; stručno tijelo)`, `…; general act; opći akt)`, `…; public; javna)`, `…; private; privatna)`; `adult education
+  provider (…)` only where the text says 'organizator' or is passive. The contents of a register, log, application, minutes or certificate are one `obligation` with every item in `action` and a `covered` record, its addressee the thing:
+  `register of … (evidencija)`, `document of … (andragoška dokumentacija)`, `public document (javna isprava)`, `form of a public document (…)`. Each norm of the two rulebooks on public documents has a condition naming the article of the
+  other and the difference. 'Ne može biti manji od 50%' is a `prohibition` with `percent_min`. Value keys: `area_m2_per_learner_min`, `classrooms_min`, `periods_max`, `deadline_days_before`, `failures`, `format`, `format_cm`.
 - The Kanton 10 bylaws on school standards, workload and class size (MH-3509: 9/02, 12/03, 7/06 (two), 5/21 (two); text in
   `scripts/corpus/hbz_school_standards_norms.txt`) use the MH-229 addressees and the MH-3182 rules for tables. A class size and a teacher's weekly norm are an
   `obligation`; 'treba', 'valja' stand as a condition. A table of weekly hours is one norm with every task in `action`; where the printed total is not the sum,

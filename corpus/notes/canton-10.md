@@ -318,6 +318,17 @@ Acts: `canton-10/zakon-o-pruzanju-besplatne-pravne-pomoci` (9/16; 189 norms), `c
 - **Norms of assessment, matura, make-up (MH-3521).** Two references to the secondary law keep the numbers of 12/04: čl. 83 in the assessment rulebook čl. 13 (4) (now čl. 82) and čl. 86 in the matura rulebook čl. 13 (now čl. 85); the
   norms quote them as printed with a condition. Čl. 54 of the primary law is right. Čl. 13 (4) and 14 (8) put the subject teacher on the committee and exclude the one whose grade is contested.
 
+## Adult education rulebooks (MH-3526)
+
+`pravilnik-o-standardima-i-normativima-za-organizatore-obrazovanja-odraslih`, `pravilnik-o-evidencijama-u-obrazovanju-odraslih`, `pravilnik-o-trajanju-izvodjenja-programa-za-obrazovanje-odraslih`,
+`pravilnik-o-nazivu-sadrzaju-i-obliku-javnih-isprava-iz-podrucja-obrazovanja-odraslih` (3/22), `pravilnik-o-sadrzaju-i-postupku-izdavanja-javnih-isprava-u-obrazovanju-odraslih` (4/22). Norms: run
+`scripts/corpus/hbz_adult_education_norms.py` again after a rebuild of the text.
+
+- **Two rulebooks on public documents.** Both are kept as in force; the conditions of their norms say where they differ.
+- **Citation.** The standards and the duration are cited by position, the others by the printed number: public documents 3/22 čl. 11 has st. 3 to 5, records čl. 17 st. 1, 2 and 4; records čl. 11, printed '2)', is cited whole.
+- **Transitional limits.** Standards čl. 31 st. 2 counts from the adoption, 30. 12. 2021: equipment until 30. 12. 2024, space until 30. 12. 2026.
+- **Leads**: `documentation/leads/mh-3526-k10-adult-education.md`.
+
 ## Health insurance law and pharmacy rulebooks (MH-3388)
 
 `zakon-o-zdravstvenom-osiguranju` (12/05) and the rulebooks on founding pharmacies (11/17, 2/19), on their working time (8/17) and on the register of verified
