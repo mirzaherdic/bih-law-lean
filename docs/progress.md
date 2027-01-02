@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-1902 · Cross-check of BIH-2123 and 2124 closed as a duplicate of MH-3032, which had already done it: both proved twice, left candidates; no finding or module changed
 - 2027-01-02 · MH-3975 · Cross-check: BIH-4482 certified (Army of the Republic of BiH left out of Zapadnohercegovački kanton's veterans' law); BIH-4483 (war honours left out) proved twice, stays a candidate: the reading of 'sva prava' in the federal honours law is open.
 - 2027-01-02 · MH-1914 · Certify: BIH-2617 (probation of a civil servant prolonged by absence, collective agreement 14/25 against the state civil service law) proved once; whether čl. 5 st. 1 of the agreement gives way to that law stays open
 - 2027-01-02 · MH-1885 · ŽZH interior ministry's agreement 20/24, police pay: BIH-2521, 2523, 2524 proved once, BIH-2522 proved once on two open terms; BIH-2531 stays open (pages of 14/26 and the amendment 16/26 not readable)
