@@ -3,7 +3,7 @@
   "title": "Review of first-instance decisions in Unsko-sanski kanton: the ministry must ask the opinion of 'the commissions of čl. 9' (Zakon o socijalnoj zaštiti čl. 115), which no longer names any commission",
   "kind": "impossible_duty",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -32,5 +32,10 @@
     "duty_norm": 1,
     "situation": "on 1 December 2026 the ministry reviews a first-instance decision on the permanent allowance",
     "why_impossible": "čl. 115 orders it to obtain the opinion of the commissions of čl. 9; čl. 9 as amended by 13/26 sets up no commission and names only the Institute for medical expertise, so there is no addressee of the request"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih4290",
+    "theorem": "BihLaw.Findings.Bih4290.meetable"
+  },
+  "rejected_reason": "The duty can be met, proved in Lean (MH-3738): BihLaw.Findings.Bih4290.meetable (¬ ImpossibleDuty). 'Komisije iz člana 9.' are read as those who give the 'nalaz i mišljenje' of čl. 9, today the Institute for medical expertise, which the ministry can ask in every review. Grounds: čl. 115 and čl. 9 use the same words, and čl. 9 has the opinion given 'u prvom i drugom stepenu'; the Institute works through commissions of its departments for the two instances (FBiH law founding the Institute, čl. 5 st. 1 and 6), and the social protection law of Tuzlanski kanton (čl. 8) calls them 'ljekarske komisije Instituta za medicinsko vještačenje zdravstvenog stanja'; in the text of 9/26 the only body čl. 9 called a commission was the one for children with difficulties in development, to which a review of, say, a permanent allowance cannot have been meant to go (letter_before). This is an inference from the words; no clause says it. By the letter (a body that čl. 9 itself calls a commission) the duty would be impossible since 1 September 2026 (impossible_by_letter). The reading does not reach čl. 25 st. 1 (BIH-4291), which asks for a finding čl. 9 does not give."
 }
