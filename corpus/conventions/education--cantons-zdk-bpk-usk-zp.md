@@ -192,6 +192,11 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   ustanova)`, `Assembly (Skupština Kantona)`, `government (Vlada Kantona)`, `ministry (resorno ministarstvo)` (the law does
   not name it). Keys `count_from_founder` / `count_from_employees` / `count_from_students`, `terms_consecutive_max`,
   `term_years`, `count_activities`, `count_matters`, `balance_date`, `diameter_mm`, `deadline_months_before_term_end`.
+- Zeničko-dobojski kanton rulebooks on excursions and activities outside school, primary and secondary (MH-3569: both 16/26; text in `scripts/corpus/zdk_excursions_norms.txt`) use the MH-175 addressees and:
+  `out-of-school educational activity (aktivnost izvan škole)`, each form by its name (`school trip (izlet)`, `excursion (ekskurzija)`, `camping (logorovanje)`), `leader of the journey (vođa putovanja)`, `accompanying teacher (nastavnik
+  pratilac)`, `service provider (davatelj usluga)`, `travel agency (putnička agencija)`, `school (commission for the choice of the agency; Komisija škole)`. A passive provision has the school as addressee and the condition 'the text names no
+  actor'. What the school's code of ethics must contain is one norm; its bans are norms of their own with a condition saying so. Value keys: `pupils_per_companion` (`_min`, `_max`), `duration_teaching_days_max`, `duration_working_days_max`,
+  `duration_hours_max` / `_above`, `vehicle_age_years_max`, `distance_km_above`, `deadline_days_before_min` (`_one_day`, `_multi_day`), `instalments_min`. Leads: `documentation/leads/mh-3569-zdk-excursions.md`.
 - Cantonal education laws of Bosansko-podrinjski kanton Goražde (MH-184: Zakon o osnovnom odgoju i obrazovanju 5/16
   with 9/20, 8/23 and 6/25, Zakon o srednjem obrazovanju i odgoju 10/11 with 5/16, 9/20, 4/24 and 6/25, and Zakon o
   visokom obrazovanju 3/26; the Serbian edition, in Cyrillic, ijekavian, the articles 6/25 adds (čl. 26a, 41a) in

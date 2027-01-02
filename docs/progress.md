@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3569 · Extracted the norms of the two Zeničko-dobojski kanton rulebooks on excursions and activities outside school (16/26): 174 for primary and 170 for secondary schools, every paragraph and item covered; leads noted, candidate search filed.
 - 2027-01-02 · MH-1878 · State pay law: BIH-2514 to 2517 rejected with Lean theorems (express exception of čl. 7c, later law on crossing conditions, čl. 58 on earlier pay laws); BIH-2518 (dead rule) proved once and sent to cross-check; method part on pay and collective agreements split off conflicts.md
 - 2027-01-02 · MH-1903 · Certify: BIH-2574 to 2578 (travel, sick pay, rewards and temporary assignment in the institutions of BiH vs the state pay law) proved once; collective agreement 14/25 čl. 27 and labour law čl. 50 read for them; cross-check filed
 - 2027-01-02 · MH-3560 · Extracted the norms of two Tuzlanski kanton rulebooks, on hiring in public schools 17/17 with eight amendments (283) and on breaches of duty in secondary schools 9/14 (117); every paragraph and item read; leads recorded; candidate search filed as MH-3866

@@ -2,6 +2,15 @@
 
 Part of `corpus/notes/canton-zenicko-dobojski.md`, which names the other parts.
 
+## Excursions and activities outside school, primary and secondary (MH-3569)
+
+Acts: `canton-zenicko-dobojski/pravilnik-o-organizaciji-izvodjenja-izvanskolskih-aktivnosti` (174 norms) and
+`canton-zenicko-dobojski/pravilnik-o-organizaciji-i-izvodjenju-ekskurzija-logorovanja-i-jednodnevnih-izleta-u-srednjoj-skoli` (170 norms), both 16/26; every article, paragraph and item read.
+
+- The texts are nearly word for word the same. The secondary one has no article on school in nature (primary čl. 7), so from there on its article N is the primary one's N + 1; in čl. 12 (primary 13) the paragraph on pupils with difficulties is missing and the later ones move up, and čl. 15 (primary 16) differs.
+- Primary čl. 37 st. (6) and secondary čl. 36 st. (6) cite the report 'iz stava (2)', which is that of st. (1): kept as printed, the norm says so.
+- In force on 1. 8. 2026, applied from 1. 9. 2026: an earlier activity is outside them.
+
 ## Matura, modular assessment and recognition of certificates: norms (MH-3567)
 
 Six rulebooks: matura in the gymnasium (11/26) and by modular curricula (9/20), modular assessment (6/17), nostrification of primary and of secondary
