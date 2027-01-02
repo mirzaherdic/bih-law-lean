@@ -287,6 +287,8 @@ BIH-2584 and 4360: read there whether the words name the recipient.
 Decided in MH-2634 on the RS law on the execution of sanctions (BIH-3937 to 3939, rejected). All are inferences: say so, and prove the other reading as a control.
 
 - **Two bans 'ne može … prije isteka' with different times** are two floors: waiting the longer time keeps both. They collide only with a rule that allows the act earlier ('može se … nakon'), not with one implied from the shorter ban.
+- **A minimum sum a body 'utvrđuje' beside a 'najniža suma' in the same law** (FBiH Zakon o advokaturi čl. 39 st. 4, 40; MH-1980, BIH-2759, rejected): again two floors for the insured, and the body keeps both by setting the law's sum.
+  They collide only if 'utvrđuje' is a free choice of any sum.
 - **'Drugim', 'ostalim' before a class** leaves out whoever the paragraphs before it name, also at a shared end of two bands.
 - **A limit read a contrario** ('duže od 24 sata smatra se') against a wider rule of the same act without the limit: compare the scopes before proving. The implied rule is usually the narrower one, so the pair is settled.
 

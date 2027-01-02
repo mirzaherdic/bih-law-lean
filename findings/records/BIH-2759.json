@@ -3,7 +3,7 @@
   "title": "Minimum sum of a lawyer's liability insurance: set by the Bar Association (FBiH Zakon o advokaturi čl. 39 st. 4) vs fixed by the law at 250,000 and 1,000,000 KM (čl. 40 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,6 @@
   ],
   "explanation": "Who: lawyers, insurers and the Bar Association. Čl. 39 st. 4 empowers the Bar Association to determine the minimum sum insured; čl. 40 st. 1 states the lowest sum itself ('Najniža suma osiguranja … iznosi'), and čl. 15 st. 1 binds the lawyer to the minimum fixed by the law. Witness: the Bar Association sets 400,000 KM and a lawyer insures for 250,000: enough under čl. 40 and 15, not under the sum that čl. 39 lets it set. Doubts: (1) the two can be joined: the law's sum is a floor and the Bar Association may go above it; then only the wording 'najniža' and čl. 15 st. 1 stand against it; (2) čl. 39 st. 4 is a power, and nothing collides until it is used for another sum; (3) if the Bar Association only repeats the law's sums, both are met. The text is the Parliament's copy of the law as adopted, not the gazette page.",
   "found_in": "MH-1642",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "Nothing collides, proved in Lean (MH-1980): BihLaw.Findings.Bih2759.insured_not_genuine and association_not_genuine. For the insured, every one of these sums is a lowest sum ('minimalna', 'najniža', 'ne manju od'), and two floors never clash: insurance for the higher one keeps both, whatever sum the Bar Association sets; no article says that a lawyer may insure for no more than 250,000 KM. For the Bar Association, čl. 39 st. 4 tells it to set a minimum sum, not that it may choose any: a decision with the law's own sum does that and keeps čl. 40, whether čl. 40 is a floor for the decision or fixes the sum exactly (association_not_genuine_if_exact). Both are inferences from the words. If čl. 39 st. 4 were a free choice of any sum for the insured named in čl. 40, the conflict would be genuine, proved as controls (conflict_if_free_choice, conflict_if_free_choice_and_exact); if it also covered an insured for whom čl. 40 names no sum (the joint office, which čl. 39 st. 6 asks for proof of insurance), čl. 40 would be the narrower rule and prevail (settled_if_wider). What remains is a drafting fault: the law does not say whether the Bar Association may go above its sums."
 }

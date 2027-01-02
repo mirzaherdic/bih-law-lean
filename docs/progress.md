@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-1980 · BIH-2759 rejected with a Lean proof: the lawyer's insurance minimum set by the Bar Association and the one in the law are two floors (FBiH Zakon o advokaturi čl. 39, 40); no cross-check needed
 - 2027-01-02 · MH-1913 · Labour: BIH-2612, 2613 and 2614 (collective agreement 14/25 against the state pay law: severance, sick pay over 30 days, Sunday work) proved once, with the open readings as controls.
 - 2027-01-02 · MH-3981 · Cross-check of BIH-4378 to 4381, all proved twice: BIH-4381 certified; BIH-4378 (property or claim), 4379 (right or payment) and 4380 (priority and proviso within the act) stay candidates, readings open
 - 2027-01-02 · MH-1973 · Certify: BIH-2731, 2732, 2733 (FBiH environmental law) proved once; BIH-2734 rejected (two notice duties, two misdemeanours); BIH-4596 (closing of a plant) added and proved once
