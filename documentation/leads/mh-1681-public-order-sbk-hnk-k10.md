@@ -26,6 +26,8 @@ the search added. The readings are those of `mh-1651-public-order.md` and `mh-16
 | BIH-2971 | K10 čl. 5 st. 1 and 31 st. 3 | parent who urges a minor to fight: up to 400 KM, or up to 800 KM |
 | BIH-2972 | SBK čl. 4 c), 8 ć) and nj) | threat with a gun in public: up to 1.000 KM, or up to 1.500 KM |
 
+MH-2852: BIH-2972 proved once.
+
 The parent pairs and the pairs of items within one act rest on reading the act as one misdemeanour described twice; the doubt is in each `explanation`. In BIH-2962, 2965, 2970 and 2972 the certifying session decides first whether
 one item is only the special one.
 

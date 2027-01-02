@@ -3,7 +3,7 @@
   "title": "'Javna priredba' in the Kanton 10 law on public events: an event organised in accordance with the law (čl. 2 tač. a) vs a gathering for income that needs security measures (čl. 4 st. 1)",
   "kind": "definition_defect",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -46,5 +46,10 @@
     "failure": "unsatisfiable",
     "why": "A concert for profit that needs security measures and is held without a notice is a 'javna priredba' by the second definition and is not one by the first; no meaning of the term satisfies both.",
     "reading": "'Organised in accordance with this law' is read by its words: the organiser kept the duties of the law. On the loose reading, an event the law regulates, there is no defect; for the first speaks the plain meaning of the words, for the second that the fines would otherwise be empty."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3346",
+    "theorem": "BihLaw.Findings.Bih3346.governed_satisfiable"
+  },
+  "rejected_reason": "Proved in Lean (MH-2852): BihLaw.Findings.Bih3346.governed_satisfiable (and governed_determined). On the candidate's reading, 'u skladu s ovim zakonom' a condition of the term, the definitions have no meaning (condition_unsatisfiable: a concert for profit held without a notice). But the law does not use the words as a condition. It calls an event held against its rules a 'javna priredba' wherever it deals with one: an event not notified in time is banned (čl. 8 st. 1 tač. a) and broken up (čl. 14 st. 1 tač. e), and whoever 'održi javnu priredbu bez prijave', 'suprotno prijavi' or one 'koja je zabranjena rješenjem policijske postaje' is fined (čl. 17 st. 1 tač. a, b, d); with the condition in the term these rules would reach nobody (breach_empty). And where it means only events that keep to it, it says so beside the term (čl. 13 st. 2: 'ometanje ili onemogućavanje održavanja javne priredbe koja se održava skladno odredbama ovog Zakona'), words that would otherwise add nothing (clause_idle). So čl. 2 names the events this law governs, and čl. 4 st. 1 says which they are: one meaning. This is an inference from the law's own use of the term, no clause. The same answer for the three cantons with these words (BIH-3346, 3347, 3348)."
 }
