@@ -1,0 +1,403 @@
+# Norms of the RS law on infectious diseases, čl. 1 to 38 (MH-3365); format and codes: rs_infectious_diseases_norms.py
+1 | d | LAW | lays down the system of protecting the population from infectious diseases, the measures that must be carried out to prevent and suppress, eliminate and eradicate them, the rights and duties of bodies of Republika Srpska and of local self-government units, health care institutions, other legal persons, entrepreneurs and natural persons in carrying them out, and other questions of importance
+2.1 | d | protection of the population from infectious diseases | is of general interest for Republika Srpska
+2.2 | d | protection of the population from infectious diseases | is an organised and comprehensive activity of society to prevent and suppress, eliminate and eradicate infectious diseases
+3.1 | o | BODIES; LP; ENT; NP | plan and take the measures of this Law for preventing and suppressing, eliminating and eradicating infectious diseases
+3.2 | d | health care institutions, health workers and health associates; veterinary organisations and veterinary workers | have a special role in protecting the population from infectious diseases, the veterinary ones in preventing zoonoses
+3.3 | o | citizen of Republika Srpska (građanin) | be treated for an infectious disease that can endanger the health of others | | | Сваки грађанин...здравље других лица
+3.3 | o | citizen of Republika Srpska (građanin) | take measures to protect others, and allow and take part in the measures of this Law and the regulations under it | the measures to protect others follow the recommendations of the competent institutions and health care institutions | | да у складу са препорукама...на основу овог закона
+3.4 | o | SICK; carrier (nosilac uzročnika) | give true data during the epidemiological examination | | | Лице обољело...епидемиолошког испитивања
+3.4 | o | SICK; carrier (nosilac uzročnika) | keep to the measures and instructions of the health care institution and the orders of a doctor of medicine, especially those on preventing transmission | | | да се придржава одређених мјера
+3.5 | o | institutions and organisations of st. 2 (health care institution; veterinary organisation) | collect, process and record all data on sick persons, carriers and contacts broken down by sex and age
+%4.1 | d | LAW | {}
++ 1 | infectious disease (zarazna bolest): a disease caused by a specific agent, arising from transmission of the agent or its toxic products from an infected person or other reservoir or source to a susceptible host, directly from person to person or indirectly through contaminated food, water, objects of general use, an intermediate host, a vector or the inanimate environment, and by exchange of fluid contaminated with the agent
++ 2 | agent of an infectious disease (uzročnik): a microorganism or its toxic product, a parasite, virus or prion
++ 3 | contact (kontakt): a person exposed to a case of an infectious disease, an animal or a contaminated environment in a way that made infection possible
++ 4 | reservoir of infection (rezervoar infekcije): a person, animal, insect or other arthropod, plant, soil, water or substance, or a combination of them, in which the agent normally lives and multiplies, on which its survival primarily depends, and where it multiplies so that it can be transmitted to a susceptible person
++ 5 | source of infection (izvor infekcije): a person, animal, object or substance from which the agent is transmitted to a susceptible person
++ 6 | carrier (nosilac uzročnika, kliconoša): a person or animal that carries agents of an infectious disease without symptoms and signs and is a reservoir of infection
++ 7 | especially dangerous infectious diseases (posebno opasne zarazne bolesti): those that, because of mass illness and/or high mortality, can be a serious and direct danger to public health in Republika Srpska and internationally, such as influenza caused by a new virus subtype, severe acute respiratory syndrome, poliomyelitis caused by wild polio virus, smallpox, yellow fever, plague and viral haemorrhagic fevers except haemorrhagic fever with renal syndrome, and new unknown infectious diseases
++ 8 | zoonosis (zoonoza): an infectious disease of animals that in natural conditions can be transmitted directly or indirectly from people to animals or, as an anthropozoonosis, from animals to people
++ *9 | epidemic of an infectious disease (epidemija): illness that is 1. unusual in the number of cases, time, place and population affected; 2. an unusual increase in cases with complications or a fatal outcome; 3. two or more connected cases of an infectious disease that has never, or not for several years, appeared in an area; 4. a larger number of persons with a febrile condition of unknown cause
++ 10 | epidemic of greater epidemiological importance (epidemija od većeg epidemiološkog značaja): the appearance of severe clinical forms of, and/or death from, an infectious disease, with a danger of more severe economic and social consequences, cross-border transmission and the renewed appearance of cases of an eliminated or eradicated disease
++ 11 | pandemic (pandemija): illness from an infectious disease that crosses state borders and spreads to a large part of the world or the whole world, endangering people in all affected areas
++ 12 | early warning system (sistem ranog uzbunjivanja): a comprehensive system of surveillance of infectious diseases and syndromes of infectious aetiology, to detect new cases quickly, warn and take urgent measures under the International Health Regulations
++ 13 | antimicrobial resistance, including resistance to antibiotics (antimikrobna rezistencija): resistance of a microorganism to one or more groups of antimicrobial medicines used to prevent and/or treat the infection it causes, innate or acquired
++ 14 | infection connected with health care (intrahospitalna infekcija): an infection of a patient, staff member or other person in a health care institution by an agent that was not present at admission, the person not having been in incubation
++ 15 | epidemiological surveillance (epidemiološki nadzor): comprehensive and constant systematic collection of data on infectious diseases, infections connected with health care, antimicrobial resistance and the factors contributing to them
++ 16 | surveillance under item 15 also covers processing, analysing and interpreting the data, feedback to those who collect them, considering the effects of measures, and informing the professional and other public | | | čl. 4 st. 1 tač. 15
++ 17 | infected area (zaraženo područje): an area with one or more sources of infection and conditions for infection to arise and spread
++ 18 | endangered area (ugroženo područje): an area to which an infectious disease can be carried from an infected area and with conditions for its spread
++ 19 | epidemiological examination of infectious diseases (epidemiološko ispitivanje): collecting and analysing data on the factors that contributed to an established infectious disease
++ 20 | epidemiological investigation (epidemiološko istraživanje): applying epidemiological methods to establish the circumstances that led to an infectious disease, its reservoir, sources and routes of transmission and the risk of further spread in the population
++ 21 | investigation of an epidemic (istraživanje epidemije): epidemiological work to clarify and suppress the spread of an epidemic
++ 22 | tracing of contacts (traženje kontakata): a measure to find persons at risk of developing, or who have already developed, an infectious disease
++ 23 | health supervision (zdravstveni nadzor): health examinations and epidemiological examination of persons who were in contact with a sick person and/or a carrier, or stayed in the focus of an infectious disease
++ 24 | immunisation (imunizacija): a preventive measure carried out by giving vaccines and/or immunoglobulins of human origin, immunobiological preparations with specific antibodies, and monoclonal antibodies
++ 25 | chemoprophylaxis (hemioprofilaksa): a preventive measure carried out by giving medicines to healthy persons to prevent an infectious disease
++ 26 | isolation (izolacija): an anti-epidemic measure of separating an infected person, during the infectious period, in a place and in conditions that prevent or limit direct or indirect transmission
++ 27 | quarantine (karantin): a measure limiting the movement of healthy persons who were in contact with a sick person for the period of maximum incubation or, in certain cases of a great burden of the disease, for the period that covers the average length of incubation, on the recommendation of the Institute | A
++ 28 | declaration of an epidemic (proglašavanje epidemije): a measure by which, because of an epidemic of greater epidemiological importance, the infected and endangered area, the public health measures and those who carry them out are determined and funds are set aside for them
++ 29 | elimination of an infectious disease (odstranjivanje, eliminacija): absence of clinical forms of the disease in a territory where its agent exists, achieved by surveillance for import from other countries and measures against transmission
++ 30 | eradication of an infectious disease (iskorjenjivanje, eradikacija): complete absence of the disease and its agent in a territory, with surveillance for import from other countries
++ 31 | prevention of an infectious disease (sprečavanje pojave): measures carried out constantly to forestall an infection or infectious disease
++ 32 | suppression of an infectious disease (suzbijanje): measures carried out against a disease already present, to reduce its frequency
++ 33 | case definition (definicija slučaja): agreed clinical, epidemiological and laboratory criteria that must be met for a person to be marked as a suspected, probable or confirmed case in a population
++ 34 | reference laboratory for microbiological testing (referentna laboratorija): a laboratory that performs health care tasks of general interest laid down by law: diagnosing, confirming and typing agents, established to support the system of surveillance, warning and response
++ 35 | International Health Regulations (2005): regulations of the World Health Organization adopted to improve the monitoring of, and response to, international public health threats
++ 36 | vaccination of travellers in international traffic: vaccination against yellow fever, cholera, meningococcal meningitis or other vaccine-preventable diseases as required by the country of destination or by the recommendations for that country | A
++ 37 | serious cross-border threat to health (ozbiljna prekogranična prijetnja zdravlju): a life-threatening or otherwise serious danger to health of biological, chemical, ecological or unknown origin that spreads, or carries a significant risk of spreading, across borders and may require a coordinated international response
++ 38 | disinfection (dezinfekcija): measures to destroy, or slow the growth and multiplication of, pathogenic and other microorganisms on the body, objects, materials, equipment or in a space
++ 39 | disinsection (dezinsekcija): procedures to reduce the population of harmful insects at least to the biologically tolerable minimum, by stopping growth and multiplication or fully destroying insects that carry agents, live as parasites on the human body, cause allergic reactions, are toxic, a nuisance or storage pests
++ 40 | rodent control (deratizacija): procedures that keep harmful rodents from entering, staying, feeding and multiplying, and/or reduce their number, in housing and business premises and their immediate surroundings
++ 41 | preventive measures of disinfection, disinsection and rodent control: measures taken to prevent an infectious disease from arising
++ 42 | anti-epidemic measures of disinfection, disinsection and rodent control: measures taken to suppress an infectious disease or epidemic that has arisen
++ 43 | authorised DDD contractor (ovlašćeni izvođač): a health care institution or other legal person with a decision of the minister of health and social welfare that it meets the prescribed conditions for disinfection, disinsection and rodent control
++ 44 | fumigation (fumigacija): applying chemicals and biocides that act as a gas, to prevent and stop the spread of infectious diseases and prevent damage by harmful insects and rodents on surfaces, in spaces or facilities
++ 45 | emergency situation (vanredna situacija): one whose risks, threats or consequences for the population, environment and goods cannot be prevented or removed by the regular work of the competent bodies and services, so that special measures, forces and means with an intensified regime of activity are needed
++ 46 | health education (zdravstveno obrazovanje): a process by which individuals and groups are educated about improving health
++ 47 | objects of general use (predmeti opšte upotrebe): materials and objects in direct contact with food, consumer goods, children's toys and detergents
++ 48 | public health measure (javnozdravstvena mjera): a decision or activity to monitor, prevent or suppress epidemiologically important risks to health or mitigate their effect
++ 49 | sanitary-technical and hygienic conditions: conditions that facilities and special-purpose vehicles should meet to protect the population from infectious disease
++ 50 | special education (posebna edukacija): education on regulations and recommendations on hygiene of the living and working environment, food, nutrition and the person, on infectious and parasitic diseases, hazard analysis and critical control points, and good manufacturing and hygienic practice, to protect the population from infectious diseases
++ 51 | care and beauty salon (salon za njegu i uljepšavanje): a facility for hairdressing and barber, cosmetic, manicure, pedicure and massage services, improvement of psychophysical condition, fitness clubs and gyms, solariums, relaxation salons, salt baths and saunas, and tattoo and piercing salons
+4.2 | d | LAW | grammatical expressions of male or female gender cover both sexes
+%5 | d | criteria for choosing infectious diseases important for epidemiological surveillance | {}
++ 1 | diseases that lead or can lead to significant illness and/or death, especially those whose prevention needs coordination of the wider community
++ 2 | diseases where exchange of information can give early warning of a threat to public health
++ 3 | rare and serious infectious diseases that would not be recognised at the level of Republika Srpska, where grouping data can point to the factors responsible
++ 4 | diseases for which effective measures of prevention and suppression exist, to preserve the health of the population
++ 5 | diseases where comparing frequency with other areas can help to assess and improve the protection programme
+%6.1 | d | infectious diseases and conditions important for epidemiological surveillance | {}
++ *1 | diseases preventable by immunisation: 1. diphtheria, 2. Haemophilus influenzae type b infections, 3. influenza, 4. measles, 5. mumps, 6. pertussis, 7. poliomyelitis, 8. rubella, 9. tetanus | as amended by the law 63/22 (published 5. 7. 2022), which removed smallpox
++ *2 | sexually transmitted diseases: 1. chlamydia, 2. gonococcal infections, 3. HIV infection, 4. syphilis
++ *3 | viral hepatitis: 1. A, 2. B, 3. C, 4. D, 5. E, 6. non-specified viral hepatitis | A
++ *4 | diseases transmitted by food and water or caused by the environment: 1. anthrax, 2. botulism, 3. campylobacteriosis, 4. cryptosporidiosis, 5. giardiasis, 6. enteropathogenic E. coli infection, 7. leptospirosis, 8. listeriosis, 9. salmonellosis, 10. shigellosis, 11. toxoplasmosis, 12. trichinellosis, 13. yersiniosis
++ *5 | other infectious diseases: 1. transmissible spongiform encephalopathies (variant Creutzfeldt-Jakob disease), 2. legionellosis, 3. meningococcal disease (invasive), 4. pneumococcal infections (invasive), 5. tuberculosis, 6. severe acute respiratory syndrome, 7. chickenpox, 8. brucellosis, 9. echinococcosis, 10. rabies, 11. Q fever, 12. tularaemia, 13. avian influenza in humans, 14. West Nile virus infection, 15. haemorrhagic fever with renal syndrome, 16. cholera, 17. malaria, 18. plague, 19. viral haemorrhagic fevers, 20. tick-borne encephalitis, 21. Lyme borreliosis, 22. other intestinal infections, 23. food poisoning, 24. viral meningitis, 25. other arbovirus infections, 26. COVID-19 (SARS-CoV-2), 27. non-specified sepsis, 28. infectious mononucleosis, 29. leishmaniasis | A
+6.2 | c | M | decides (rješenje) that other infectious diseases and conditions, not named in st. 1, must also be reported | on the proposal of the Institute; in accordance with čl. 5; they can endanger or endanger the population of Republika Srpska
+7.1 | d | measures for protecting the population from infectious diseases | are all activities planned, organised and carried out for that purpose by bodies of Republika Srpska and of local self-government units, economic entities and other legal persons, entrepreneurs, health care institutions, health workers and associates and natural persons
+7.2 | d | protection of the population from infectious diseases | is carried out by epidemiological surveillance, by planning, organising and applying the prescribed measures, by control of them and by ensuring material and other means
+%7.3 | d | protection of the population from infectious diseases | is carried out by {} | in accordance with law
++ 1 | general measures (opšte mjere)
++ 2 | special measures (posebne mjere)
++ 3 | emergency measures (vanredne mjere)
++ 4 | other measures for preventing and suppressing infectious diseases (ostale mjere)
+8 | o | bodies, institutions and persons who carry out the general measures | carry out the general measures for preventing and suppressing infectious diseases continuously | PASS | | Опште мјере...континуирано
+%8 | d | general measures (opšte mjere) | cover {}
++ 1 | ensuring sanitary-technical conditions for personal and general hygiene and the removal of waste in households, on private property, in facilities where a business activity is carried on and their surroundings, in means of transport and all places of public gathering
++ 2 | ensuring safe water for drinking and for technical, sanitary, sports and recreational and therapeutic needs
++ 3 | ensuring the microbiological safety of food, objects of general use, medicines, medical devices and other products, and the cleanliness of equipment, devices, working clothes, surfaces and the hands of workers who make or trade in them
++ 4 | disinfection, rodent control and disinsection (DDD) on public surfaces, in settlements, drinking water facilities, facilities for making and trading in food, objects of general use and their raw materials, the vehicles for them, waste disposal facilities, health care institutions, facilities and means of public transport, housing and yards, places where people gather and stay, and other facilities of enterprises and other legal and natural persons
++ 5 | ensuring reserves of medicines, disinfectants, protective and other medical means and equipment for use in an epidemic
++ 6 | removing human and animal excreta, corpses, organs and tissues, waste water and other waste in a way that does not endanger health, drinking water sources and the environment
++ 7 | veterinary-sanitary measures against zoonoses in animals under special regulations
+9.1 | o | BODIES; LP; ENT; NP | ensure the basic conditions for personal and general hygiene in public places and workplaces | | | Републички органи...радним мјестима
+9.1 | o | citizen (građanin) | maintain personal and general hygiene | | | сваки грађанин...општу хигијену
+9.2 | o | BODIES; LP; ENT; NP | ensure the prescribed sanitary-technical conditions in their facilities and surroundings, maintain hygiene, and remove waste, human and animal excreta, corpses, organs, tissues and waste water | in a way that does not endanger health, drinking water sources and the environment
+%9.3 | o | those who run public surfaces and the business facilities listed | meet the sanitary-technical and hygienic conditions on public surfaces and in the business facility: {} | PASS
++ 1 | facility where a health care activity is carried on
++ 2 | facility for making and trading in medicines and medical devices
++ 3 | facility of an educational institution
++ 4 | facility of a social protection institution
++ 5 | facility of an institution of pupil and student standard
++ 6 | facility for making and trading in food and objects of general use | exception, st. 5: for facilities making and trading in food the conditions are also laid down by food regulations | | čl. 9 st. 5
++ 7 | drinking water supply facility
++ 8 | bathing pool facility and bathing places
++ 9 | care and beauty salon
++ 10 | catering and tourist facility
++ 11 | sports and recreational facility
++ 12 | facility and means of public transport
+9.4 | o | management body of the business facility of st. 3 (organ upravljanja) | adopt a Plan for maintaining the hygiene of the facility
+9.5 | d | sanitary-technical and hygienic conditions for facilities making and trading in food | are laid down also by food regulations | exception to st. 3
+9.6 | c | IPH | carries out laboratory analyses of pool water, gives an opinion on it and keeps the register of pool water in Republika Srpska | | | Институт врши...базенској води у Републици
+9.6 | o | IPH | send the Ministry a report on the state of pools in Republika Srpska for the past year by 31 March of the current year | | deadline_date=31 March of the current year | најкасније до 31. марта
+9.7 | o | management body of the pool (organ upravljanja bazena) | draw up a Plan of the pool's work and appoint a responsible person of the pool | to maintain hygienic conditions of all parts of the pool and the safety of the water continuously and take corrective and other measures in time
+9.8 | c | M | adopts the rulebook on sanitary-technical and hygienic conditions for public surfaces and the business facilities of st. 3
+10.1 | o | LP; ENT; NP | ensure the safety of drinking water or of water for technical, sanitary, sports and recreational and therapeutic needs | their activity is connected with a system supplying such water
+10.2 | o | LSG | take care of the safety of the water used in its area | no person is designated to manage the water supply system
+11.1 | x | ANY | have pathogenic agents of infectious diseases in food, water, objects of general use, medicines, medical devices or any other product or object for human use | PASS
+11.2 | o | LP; ENT | ensure the microbiological safety of the food, objects of general use, medicines, medical devices and other products they make, trade in and use | according to the place and time of their connection with the product
+%11.3 | o | those who run the facilities listed | have equipment, devices, vehicles, air, working surfaces, working clothes and workers' hands meet the prescribed criteria of microbiological cleanliness in facilities for {} | PASS; air was added by the amending law 63/22 (published 5. 7. 2022)
++ 1 | making and trading in food
++ 2 | making cosmetic products
++ 3 | face and body care and beauty services, and in pools and saunas
++ 4 | education
++ 5 | health services
++ 6 | accommodation in social protection
++ 7 | collective accommodation of pupils and students
+11.4 | c | IPH | tests the microbiological criteria of cleanliness in the facilities of st. 3 in its laboratory | exceptions: st. 5, 6 and 7
+11.5 | p | VI | test the microbiological criteria of cleanliness in facilities for making and trading in food | exception to st. 4; A | | | čl. 11 st. 3 tač. 1
+11.6 | p | health care institution (public, with its own microbiological laboratory) | check the microbiological criteria of cleanliness for its own needs | exception to st. 4 | | Изузетно...критеријума чистоће
+11.6 | o | health care institution (public, with its own microbiological laboratory) | keep records of the checks and inform the Institute | it checks for its own needs | | о томе је дужна
+11.7 | p | facility for making and trading in food | carry out internal control of microbiological cleanliness in its own facility | exception to st. 4; it has introduced a system of hazard analysis and critical control points and does so within it
+11.8 | c | M | adopts the Rulebook on the procedure for establishing the criteria of microbiological cleanliness for equipment, devices, vehicles, air, working surfaces, working clothes and workers' hands in making and trading in food, water, objects of general use, medicines, medical devices and other products or objects for human use
+12.1 | p | HI; other legal person (drugo pravno lice) | carry out disinfection, disinsection and rodent control (DDD) as an authorised contractor | meets the prescribed conditions on staff, premises and equipment
+12.2 | c | M | adopts the Rulebook on the conditions on staff, premises and equipment, the procedure for establishing them and the costs of establishing that an authorised contractor meets them
+12.3 | c | M | establishes by decision (rješenje) that the contractor meets the conditions for DDD work
+12.4 | c | Commission for establishing the conditions for an authorised DDD contractor (Komisija) | carries out the procedure of establishing that the conditions on staff, premises and equipment are met | | | Поступак за утврђивање...за овлашћеног извођача, коју
+12.4 | c | M | appoints the Commission by decision, separately for each request submitted | | | коју рјешењем именује
+12.5 | c | M | sets the composition and number of members of the Commission and its task in the decision appointing it
+12.6 | o | M | review (revizija) the decision of st. 3 after four years | PASS | interval_years=4; deadline_from=the day the decision of st. 3 became final (pravosnažnost)
+12.7 | o | DDD | submit a request for review of the decision | the period of st. 6 has expired
+12.8 | o | applicant (podnosilac zahtjeva) | bear the costs of the procedure for establishing the conditions and of the review of the decision | | | Трошкове поступка...подносилац захтјева
+12.8 | d | funds paid for the costs of the procedure and the review | are revenue of the budget of Republika Srpska | | | та средства представљају
+12.9 | o | DDD | inform the Ministry in writing within 15 days of ceasing DDD work | it ceases DDD work | deadline_days=15; deadline_from=the day DDD work ceased
+12.10 | d | minister's decision of st. 3 | is final in administrative procedure (konačno) | | | Рјешење министра...је коначно
+12.10 | p | party | start an administrative dispute against the minister's decision of st. 3 | PASS | | против њега
+13.1 | o | those who run the facilities and vehicles of čl. 8 item 4 | have preventive DDD measures carried out in them | PASS
+13.2 | o | USER; owner of the vehicles of čl. 8 item 4 | adopt an own plan of preventive disinfection, disinsection and rodent control, as part of the Plan for maintaining the hygiene of the facility
+13.3 | o | DDD | issue the user of the facility a certificate of the measures carried out | | | Овлашћени извођач...о спроведеним мјерама
+13.3 | o | DDD | send the Institute a yearly report on the DDD carried out in the past year by 28 February of the current year | | deadline_date=28 February of the current year | најкасније до 28. фебруара
+13.4 | o | USER; DDD | keep the records of DDD measures for at least one year | | retention_years_min=1
+13.5 | o | DDD | inform the competent health care institution with emergency medical aid, the competent health inspectorate, the competent police administration and the owner of the fumigated facility at least 24 hours before a fumigation | | notice_hours_min=24
+13.6 | o | DDD | inform the population or the persons staying in the space that DDD will be carried out | before beginning DDD work
+14.1 | o | LP; ENT | carry out preventive disinfection continuously | according to their own plan
+14.2 | o | DDD | carry out preventive disinfection | before the first use of a facility, surfaces and objects after the facility was long unused, and after several repeated unsatisfactory laboratory findings of microbiological cleanliness
+15.1 | o | USER | carry out preventive disinsection and rodent control in the facilities of čl. 8 item 4 | according to the plan of čl. 13 st. 2; in cooperation with the authorised DDD contractor
+15.2 | o | USER | carry out preventive disinsection, adulticidal and larvicidal, once a year | A | count_per_year=1 | Превентивна дезинсекција...ларвицидни третман
+15.2 | o | USER | carry out preventive disinsection more than once in the year | harmful insects multiply more, or the health inspector orders it; A | | а у случају повећаног
+15.3 | o | USER | carry out preventive rodent control at least twice a year, in spring and autumn | | count_per_year_min=2 | Превентивна дератизација...јесења
+15.3 | o | USER | carry out preventive rodent control more often in the year | harmful rodents appear more, or the health inspector orders it | | односно у случају
+15.4 | o | LSG; DDD | carry out systematic preventive disinsection and rodent control on the basis of a contract between them | in accordance with the Programme of measures, and the yearly Plan, of systematic preventive disinsection and rodent control of the local self-government unit
+%15.5 | o | LSG | {}
++ 1 | organise systematic preventive disinsection and rodent control for its area
++ 2 | choose in the current year the contractor for the next year | printed as an item after 'организује:', though it has its own verb
++ 3 | finance systematic preventive disinsection and rodent control in public places | printed as an item after 'организује:', though it has its own verb
+15.6 | o | LSG; DDD | carry out systematic preventive rodent control in two periods, spring and autumn | in accordance with the biology and activity of the target pests; PASS | count_per_year=2
+15.7 | c | M | adopts the Rulebook on the manner of disinfection, disinsection and rodent control
+16.1 | o | LSA | draw up the yearly Programme of measures, and the yearly Plan, of systematic preventive disinsection and rodent control for its area | in line with its own yearly Programme of measures for preventing and suppressing, eliminating and eradicating infectious diseases
+16.2 | p | LSA | adopt a joint plan of systematic preventive disinsection with one or more other assemblies for their area
+16.3 | o | LSG | obtain, at its own expense, the consent of the Institute to the plan of systematic preventive disinsection and rodent control
+16.4 | o | IPH | draw up the yearly Programme of measures of systematic preventive disinsection and rodent control | in line with the yearly Programme of measures for preventing and suppressing, eliminating and eradicating infectious diseases for Republika Srpska
+16.5 | c | IPH | controls and evaluates systematic preventive disinsection and rodent control
+16.6 | o | DDD | obtain from the Institute, at its own expense, an assessment of the success of the systematic preventive disinsection and rodent control carried out
+17.1 | o | HI | ensure reserves of medicines, disinfectants, protective and other medical means and equipment | for regular work and for use in an epidemic
+17.2 | o | legal person, entrepreneur and natural person carrying on a business activity | ensure reserves of disinfectants for preventing and suppressing an infectious disease | for a declared epidemic or emergency situation
+17.3 | o | LSG | ensure reserves of means for disinsection and rodent control | for a declared epidemic or emergency situation
+%18 | o | HI; LP; NP | carry out special measures for preventing and suppressing infectious diseases: {}
++ 1 | epidemiological surveillance, health education and continuous informing of employees, patients and the population on the movement and features of infectious diseases, protective measures and the current situation
++ 2 | sanitary supervision of persons employed on certain jobs, and their special education
++ 3 | epidemiological investigation in the field to detect sources and routes of transmission early and find persons exposed to the primary source and in contact with the sick, and health supervision of them
++ 4 | laboratory testing and rapid diagnosis of the disease, and verification of the agent in a reference laboratory for microbiological testing
++ 5 | measures of quarantine and placing in quarantine a person who was in contact with a person sick from an especially dangerous infectious disease | in accordance with the recommendations of the Institute
++ 6 | special conditions for accommodating persons in isolation and treating them in a health care institution, and their transport by ambulance
++ 7 | records, reporting, notification and reports to the Institute on infectious diseases
++ 8 | immunisation and chemoprophylaxis against the infectious diseases set by this Law and other regulations
++ 9 | testing blood, tissues, cells, organs and other human material of voluntary blood donors
++ 10 | organisational, technical, diagnostic, therapeutic, hygienic and other measures against hospital infections in health care institutions
++ 11 | adequate management of medical waste
++ 12 | disinfection, disinsection and rodent control during and after an infectious disease
++ 13 | health supervision of carriers of certain infectious diseases and of travellers in international traffic from an area infected or endangered by an especially dangerous infectious disease, cholera or malaria
++ 14 | safe transport of infectious biological material
+19.1 | o | HI | carry out epidemiological surveillance and health education, and inform employees, patients and the population on the movement and features of infectious diseases, protective measures and the current situation
+19.2 | d | health education and informing | is done through courses, seminars, workshops, lectures, electronic and printed media, professional literature, brochures, leaflets and direct talks
+19.3 | o | bodies that adopt the programmes, plans and instructions | determine the carrying out of measures against infectious diseases by special programmes, plans and professional-methodological instructions | in accordance with law; PASS
+%20 | o | persons working in the jobs listed | be placed under sanitary supervision (sanitarni nadzor), to prevent transmission of infectious diseases: {} | PASS
++ 1 | persons who work in the production, processing and trade of food | except persons employed in producing spirits, wine, vinegar and acetic acid, and persons employed in facilities that trade only in originally packed food, including those who transport only originally packed food; A
++ 2 | persons who maintain the drinking water supply system
++ 3 | persons who work in the production of cosmetics
++ 4 | persons who work with preschool children in education and pupil standard
++ 5 | persons who work in playrooms
++ 6 | persons who provide face and body care and beauty services
++ 7 | persons who produce, pack and dispense medicines and medical devices
++ 8 | health workers, health associates and other workers in a unit or institution that provides services of intensive care, neonatal care, paediatric inpatient wards, inpatient treatment of burns, transplantation, cardiac surgery, neurosurgery, vascular surgery, abdominal surgery, orthopaedics, traumatology, urology, obstetrics, gynaecology with inpatient treatment, maxillofacial surgery, otorhinolaryngology with inpatient treatment, ophthalmology with inpatient treatment, thoracic surgery, plastic and reconstructive surgery, paediatric surgery, general surgery, haemodialysis, dentistry, and oncology and haematology
++ 9 | persons who give direct support, nursing, direct help and care to users in social protection institutions | A
+21.1 | d | sanitary supervision (sanitarni nadzor) | is the health examination of persons employed in certain jobs to detect, prevent and suppress an infectious disease
+21.2 | o | SUP | undergo sanitary supervision (sanitary examination and monitoring of a carrier state found by it) on employment and then every six months | the persons of čl. 20; PASS | interval_months=6 | Санитарни надзор...шест мјесеци
+21.2 | o | SUP | undergo sanitary supervision more often than every six months | epidemiological indications exist; PASS | | а ако постоје
+21.3 | d | sanitary examination (sanitarni pregled) | covers a clinical examination by a specialist in epidemiology or a doctor of medicine and laboratory testing of biological material | | | Санитарни преглед...биолошког материјала
+21.3 | o | SUP | undergo the sanitary examination immediately after entering employment, and periodically during work | PASS | | а обавезно се врши
+21.4 | c | HES; IPH | carry out the clinical examination | | | Клинички преглед...и Институт
+21.4 | c | IPH | carries out the laboratory testing of biological material | exception: st. 5 | | лабораторијско испитивање
+21.5 | p | health care institution (clinical centre or hospital with organised microbiological services) | carry out laboratory testing of biological material of health workers and health associates | exception to st. 4; only for its own needs
+21.6 | o | EMP | bear the costs of the sanitary supervision of st. 2 | | | | čl. 20 tač. 2; čl. 20 tač. 3; čl. 20 tač. 4; čl. 20 tač. 5; čl. 20 tač. 6
+21.6 | o | person doing practical training (lice koje obavlja praktičnu nastavu) | bear the costs of the sanitary supervision of st. 2 | for the person's own needs; in the jobs of čl. 20 items 1 to 6; čl. 20 no longer lists persons doing practical training, whom item 9 named before the amending law 63/22 | | за своје потребе | čl. 20 tač. 2; čl. 20 tač. 3; čl. 20 tač. 4; čl. 20 tač. 5; čl. 20 tač. 6
+21.7 | c | M | adopts the Rulebook on the manner of carrying out sanitary supervision
+22.1 | o | HI | inform the competent inspectorate and the employer within 24 hours | its sanitary examination has established an infectious disease or carrier state in a person of čl. 20 | deadline_hours=24
+22.2 | x | SUP | work in the jobs of čl. 20 | an infectious disease or carrier state was established; the person is a risk of infecting others at that workplace; until a sanitary examination establishes that the person is cured or no longer a carrier
+23.1 | o | IPH; DZ | organise special education under the basic and the extended programme | the text names no actor (passive), st. 3 does | | | čl. 23 st. 3
+23.2 | o | SUP | attend special education under the basic programme | persons of čl. 20 items 1, 2, 3, 4, 5, 6 and 9; item 9 was added here by the amending law 63/22 (published 5. 7. 2022) | | Лица из члана 20...по основном програму
+23.2 | o | SUP | attend special education under the extended programme | persons of čl. 20 item 1 who work in facilities with a system of hazard analysis and critical control points and have already attended special education | | док лица из члана 20
+23.3 | c | IPH; DZ | carry out the special education and provide its material
+23.4 | o | SUP | take the exam organised by the Institute or the dom zdravlja after attending the special education | persons of st. 2
+23.5 | c | head of the Institute or of the dom zdravlja (direktor) | appoints the Commission for the special education exam
+23.6 | o | EXAM | adopt rules of procedure | | | Комисија из става 5...Пословник о раду
+23.6 | d | EXAM | has three members | | count=3 | а Комисију чине три члана
+%23.6 | d | EXAM | {}
++ 1 | two members are doctors of medicine, specialists in hygiene and health ecology or in epidemiology | exception in item 3 | | čl. 23 st. 6 tač. 3
++ 2 | one member is a graduate lawyer with five years of work experience in the profession, or a person with a university degree and five years of work experience as a health inspector
++ 3 | one of the members of item 1 is a graduate engineer or master of food technology | for persons of čl. 20 item 1 attending the extended programme | | čl. 23 st. 6 tač. 1
+23.7.t1 | p | person taking the exam | postpone an exam applied for by up to 60 days | on a request to the Commission of st. 5; prevented by illness or other justified reasons | deadline_days_max=60
+23.7.t2 | p | person taking the exam | take the exam again within the period set by the Commission of st. 5, at the latest 60 days from the day of the exam | | deadline_days_max=60; deadline_from=the day of the exam
+23.8 | o | SUP | attend special education again and take the exam every four years | persons of st. 2 | interval_years=4; deadline_from=the special education passed
+23.9 | o | EMP | bear the costs of special education
+23.10 | c | M | adopts the Rulebook on the content and manner of special education
+24.1 | o | DZ | carry out an epidemiological investigation in the field for early detection of the source and routes of transmission, rapid diagnosis, isolation, treatment and other measures to prevent or reduce further spread | an infectious disease appeared in its area
+24.2 | c | health worker (doctor of medicine, specialist in epidemiology) | carries out the epidemiological investigation in cooperation with the doctor who reported the disease under the case definition, specialists of other branches and health associates
+%24.3 | o | DZ | carry out an epidemiological investigation | the text names no actor here (passive), st. 1 does
++ 1 || an epidemic of an infectious disease appears
++ 2 || a risk of an especially dangerous infectious disease is suspected, or a serious cross-border threat to health appears
++ 3 || an infectious disease that must be reported under this Law appears
++ 4 || an infectious disease of unknown aetiology that can endanger the population of Republika Srpska appears
+24.4 | o | IPH | give the dom zdravlja expert help for the epidemiological investigation | at its request
+24.5 | o | DZ; IPH; INSP | send each other notices of the measures taken | an infectious disease or an epidemic of it appears
+25.1 | o | PHI | carry out laboratory testing to establish and type the agent and determine the specific response of the organism to it | an infectious disease appears or is suspected, or an epidemic appears, where establishing the agent is necessary for the diagnosis, or an epidemic appears or threatens; the text names no actor here (passive), st. 2 does | | | čl. 25 st. 2
+25.2 | c | PHI | carries out laboratory testing | in accordance with the case definition or the recommendations of the Institute
+%25.3 | o | PHI | inform of the results {} | it carried out the laboratory testing
++ 1 | the applicant for the testing
++ 2 | the hygienic-epidemiological service of the dom zdravlja
++ 3 | the health or other competent inspectorate | it applied for the results
+25.4 | o | those who carry biological material | carry it in accordance with the guidelines laid down by the Institute | PASS
+25.4 | c | IPH | lays down the guidelines for carrying biological material | | | смјерницама које прописује Институт
+26.1 | p | laboratories abroad | carry out laboratory testing to identify and type an agent | laboratories in Republika Srpska have no conditions for the diagnostics; in accordance with the recommendations of the World Health Organization
+26.2 | c | REF in Republika Srpska or abroad | checks the laboratory testing of the institutions of čl. 25 st. 2, confirms and types agents, and takes part in surveillance of infectious diseases and hospital infections, monitoring of antimicrobial resistance and international surveillance networks
+26.3 | o | head of the laboratory of the public health care institution (rukovodilac) | answer for the internal quality check of the laboratory's work | | | За унутрашњу провјеру...њен руководилац
+26.3 | c | REF | carries out the external control of the laboratory as to its methods of identifying agents | | | спољашњу контролу
+26.4 | o | REF | be included in a yearly system of external quality control, in cooperation with international or other organisations specialised in interlaboratory testing and quality assurance
+%26.5 | o | REF in Republika Srpska | inform of the results of laboratory testing {}
++ 1 | the applicant for checking the identification of an agent
++ 2 | the Institute
++ 3 | the health or other competent inspectorate | it applied for the results
+26.6 | o | body that designates the reference laboratories | designate them in accordance with the law on health care | PASS; st. 9 gives the decision to the minister | | | čl. 26 st. 9; Zakon o zdravstvenoj zaštiti
+%26.7 | p | M | designate a reference laboratory for {} | the text names no actor here (passive), st. 9 does
++ 1 | bacterial intestinal infections
++ 2 | influenza and other viral respiratory infections
++ 3 | tuberculosis and infections caused by mycobacteria
++ 4 | registering and monitoring strains resistant to antimicrobial medicines
++ 5 | bacterial, viral and parasitic zoonoses
++ 6 | measles and rubella
++ 7 | syphilis, leptospirosis and Lyme borreliosis
++ 8 | infections caused by enteroviruses
++ 9 | infections caused by staphylococci and streptococci
++ 10 | agents of invasive meningococcal and pneumococcal disease and Haemophilus influenzae
++ 11 | viral hepatitis
++ 12 | HIV infections
++ 13 | sexually transmitted diseases and perinatal infections
++ 14 | mycoses
++ 15 | diphtheria and pertussis
++ 16 | viral haemorrhagic fevers
++ 17 | anaerobic infections, including tetanus and botulism
+26.8 | c | M | adopts the Rulebook on the manner of designating a reference laboratory for testing agents of infectious diseases
+26.9 | c | M | establishes by decision (rješenje) the reference laboratory in Republika Srpska
+26.10 | d | minister's decision of st. 9 | is final in administrative procedure (konačno) | | | Рјешење министра...је коначно
+26.10 | p | party | start an administrative dispute against the minister's decision of st. 9 | PASS | | против њега
+27.1 | o | bodies that carry out quarantine | carry out quarantine in facilities that meet the conditions for it according to epidemiological indications and international recommendations | an especially dangerous infectious disease appears, or another infectious disease established to be a danger to the population; PASS
+27.2 | c | M | issues the Order (Naredba) on organising and carrying out quarantine | on the proposal of the Institute
+27.3 | c | IPH | establishes which person must be placed in quarantine | for the period of maximum incubation or, in certain cases of a great burden of the disease, for the period that covers the average length of incubation of the disease; the second period was added by the amending law 63/22 (published 5. 7. 2022)
+27.4 | o | INSP | serve its decision (rješenje) on the person for whom quarantine is ordered | PASS
+27.5 | o | person served with the inspector's decision on quarantine | keep to the measures ordered by the decision | under threat of forced placing in quarantine
+27.6 | c | team of health workers, health associates and other workers | carries out health supervision of the person in quarantine | | | Здравствени надзор...других радника
+27.6 | c | body competent for internal affairs (organ nadležan za unutrašnje poslove) | secures the quarantine | | | обезбјеђење обавља
+27.7 | p | persons who carry out health supervision and security of quarantine | have, besides pay, the rights under the act on risk assessment at the workplace and in the working environment of the institution they come from
+27.8 | o | RS | plan the funds for organising and carrying out quarantine in its budget | PASS
+27.9 | p | bodies that carry out quarantine | carry out quarantine also at home | on the proposal of the Institute; in accordance with epidemiological indications and international recommendations; the conditions for it exist; PASS
+28.1 | c | M | designates by order (naredba) the facilities for quarantine of čl. 27 st. 1 | on the proposal of the Institute
+28.2 | o | LP; ENT; NP | give up their facility for use temporarily | the facility is designated under st. 1; to suppress an especially dangerous infectious disease or another established to be a danger to the population
+28.3 | p | owner or user of the facility used for quarantine | receive an adequate monetary compensation in the amount of the actual costs, from the budget of Republika Srpska
+28.4 | o | owner or user of the facility used for quarantine | submit the request for compensation within 30 days | | deadline_days=30; deadline_from=the day the use of the facility for quarantine ended
+28.5 | c | M | appoints the commission for considering requests for compensation | | | Министар именује...става 4. овог члана
+28.5 | c | M | decides on the request for compensation submitted | on the proposal of the commission; st. 6 has the Government decide on the amount | | на чији приједлог | čl. 28 st. 6
+28.6 | c | GOV | adopts a decision (odluka) on the amount of compensation to owners of facilities | st. 5 has the minister decide on the request | | | čl. 28 st. 5
+29.1 | p | SICK | be treated and take measures to protect others from the disease | the text makes this a right and a duty | | Лице обољело...других лица од заразне болести
+29.1 | o | SICK | be treated and take measures to protect others from the disease | the text makes this a right and a duty | | Лице обољело...других лица од заразне болести
+29.1 | o | SICK | isolate in adequate conditions | at the request of a doctor of medicine | | по захтјеву доктора
+29.2 | o | health care institution that treats a person in isolation | establish the procedures and conditions for the service so as to ensure the safety of health workers and associates
+29.3 | o | those who transport the sick or isolated person | transport persons with especially dangerous infectious diseases, and persons recommended isolation, only by ambulance | PASS | | Лица обољела...санитетским возилом
+29.3 | o | those who transport the sick or isolated person | disinfect and disinsect the ambulance after every transport of a sick person | PASS | | у којем се мора
+%30.1 | o | HI | report, notify and record {} | PASS; the duty is laid out in st. 2, 4 and 5
++ 1 | every case of an infectious disease under čl. 6
++ 2 | death from an infectious disease
++ 3 | an epidemic of an infectious disease
++ 4 | suspicion of an especially dangerous infectious disease, or of one that is a public health threat of international importance under the International Health Regulations
++ 5 | contact of a person with a rabid animal or one suspected of rabies
++ 6 | an established case of antimicrobial resistance | under the case definition
++ 7 | an infection connected with health care (hospital infection) | under the case definition
++ 8 | acute respiratory infections, influenza-like infections and severe acute respiratory infections | from week 40 of the current year to week 20 of the next
++ 9 | a case of acute flaccid paralysis | A
++ 10 | excretion of the agents of typhoid fever, paratyphoid, other salmonelloses, shigellosis, yersiniosis and campylobacteriosis, carriage of the hepatitis B antigen, antibodies to hepatitis C and HIV, and carriage of malaria parasites
++ 11 | every unusual event, and an event that may point to misuse of biological agents or an epidemic caused by an unknown agent
++ 12 | an adverse event after immunisation and chemoprophylaxis
+30.2 | o | HI | record and at once report the agent of an infectious disease, or death, of st. 1 items 1 and 2 to the competent hygienic-epidemiological service of the dom zdravlja | established by a clinical or microbiological examination by a doctor of medicine | deadline_from=the finding (at once)
+30.3 | o | HES | send the Institute the individual reports of st. 2 and report an epidemic
+30.4 | o | HI | record and at once report to the Institute the agent or condition of st. 1 items 4 to 10 and 12 | established by a clinical or other examination by a doctor of medicine | deadline_from=the finding (at once)
+30.5 | o | health care or other institution; DOC | inform the Institute of an event of st. 1 item 11 at once | it has established the event; reference as printed: 'става 1. тачке 11) овог закона' (this article is meant) | deadline_from=learning that there is a danger of the event (at once) | | čl. 30 st. 1 tač. 11
+30.6 | o | IPH | send the Ministry the yearly report on the overall movement of infectious diseases in Republika Srpska for the previous year by 31 March of the current year | | deadline_date=31 March of the current year
+30.7 | c | M | adopts the Rulebook on the manner of reporting, the content of the records and the content of the report on infectious diseases
+31.1 | o | HI; VET | continuously send each other notices on the appearance and movement of zoonoses transmitted to people
+31.2 | c | M | appoints the Commission for the control of zoonoses of Republika Srpska | with the consent of the minister of agriculture, water management and forestry
+31.3 | d | ZOO | has eight members | | count=8 | Комисију за контролу...осам чланова
+31.3 | o | ZOO | adopt rules of procedure | | | они доносе Пословник
+31.4 | o | IPH; VI | propose a harmonised Programme of monitoring and mutual notification on a zoonosis and its agent | to assess the risk of, and respond to, a zoonosis or its agent
+31.5 | o | IPH; VI | prepare and send the Commission of st. 2 a joint report on the appearance and movement of zoonoses for the previous year by 31 March of the current year | on the basis of the mutual notices of st. 1 | deadline_date=31 March of the current year
+31.6 | o | IPH; VI | send the Commission of st. 2 weekly reports on the epidemic | an epidemic caused by the agent of a zoonosis; from the declaration of the epidemic to the announcement of its end | interval_days=7
+31.7 | c | M | adopts the Rulebook on mutual notification of health care institutions and veterinary organisations on zoonoses | with the consent of the minister of agriculture, forestry and water management
+32.1 | d | obligatory immunisation (obavezna imunizacija) | is immunisation of persons of a certain age and other persons, which cannot be refused | | | Обавезна имунизација...не може одбити
+32.1 | x | person to be immunised; parent or guardian (roditelj, odnosno staratelj) | refuse obligatory immunisation | exception: a medical contraindication established by a doctor of medicine of the relevant speciality or by the Commission for monitoring adverse events | | коју не може одбити
+32.2 | c | M | appoints by decision the Commission for monitoring adverse events of immunisation and chemoprophylaxis
+32.3 | d | COM | has five members | | count=5 | Комисију за праћење...пет чланова
+%32.3 | c | COM | {}
++ 1 | analyses the cause of reported adverse events after vaccination
++ 2 | proposes the response to adverse events after vaccination
++ 3 | establishes permanent contraindications for a particular immunological preparation
++ 4 | gives an opinion on vaccinating children with special needs
++ 5 | does other tasks connected with immunisation and chemoprophylaxis
+32.4 | p | health worker (doctor who carries out the immunisation) | ask the Commission for monitoring adverse events for a written opinion | suspects a permanent contraindication; sends the medical documentation
+32.5.t1 | o | children and young people of a certain age | be vaccinated against hepatitis B, tuberculosis, diphtheria, tetanus, pertussis, poliomyelitis, Haemophilus influenzae type b, measles, rubella and mumps, as systematic immunisation
+32.5.t2 | o | health workers and health associates; pupils and students of the health professions; other persons of a health care institution in contact with infectious material; other persons at increased risk of the disease | be vaccinated against hepatitis B
+32.5.t3 | o | persons at increased risk of these diseases | be vaccinated against rabies, tetanus, pneumococcus and meningococcus
+32.6.t1 | p | persons of a certain age and with clinical indications | be vaccinated, as recommended, against influenza and COVID-19 | in accordance with the Programme of measures for preventing and suppressing, eliminating and eradicating infectious diseases; A
+32.6.t2 | p | persons with clinical or epidemiological indications | be vaccinated, as recommended, against pneumococcus and meningococcus | in accordance with the Programme of measures for preventing and suppressing, eliminating and eradicating infectious diseases; A
+32.6.t3 | p | persons of a certain age | be vaccinated, as recommended, against human papillomavirus | in accordance with the Programme of measures for preventing and suppressing, eliminating and eradicating infectious diseases; A
+32.6.t4 | p | traveller in international traffic (putnik) | be vaccinated, as recommended | in accordance with the epidemiological situation of the state of destination; A
+32.6.t5 | p | user of the service (korisnik usluge) | be vaccinated, as recommended, against hepatitis A and B, pneumococcus, human papillomavirus, chickenpox and other infectious diseases | recommended by a doctor of medicine or specialist of the relevant branch, or at the user's personal request; A
+32.7 | o | children in preschool and school institutions and in institutions for children without parental care | meet the conditions of st. 5 item 1 (systematic immunisation) in order to stay there | exception: a medical contraindication established by the Commission for monitoring adverse events (st. 1 also lets a doctor of medicine establish one) | | | čl. 32 st. 5 tač. 1; čl. 32 st. 1
+32.8 | o | HW | be vaccinated against hepatitis B and tested for antibodies after vaccination in order to be employed in a health care institution | exception: a medical contraindication established by the Commission for monitoring adverse events (st. 1 also lets a doctor of medicine establish one); the test for antibodies was added by the amending law 63/22 (published 5. 7. 2022) | | | čl. 32 st. 1
+32.9 | p | HI | carry out immunisation also against other infectious diseases | recommended by a doctor of medicine or specialist of the relevant branch, or at the personal request of the user of the service; PASS
+32.10 | o | HI | inform the health inspectorate in writing | a person, parent or guardian refuses obligatory immunisation
+33.1 | o | all persons or certain categories of persons | undergo obligatory emergency vaccination against an infectious disease | an epidemic of that disease appears; a danger of its spread is established; it is ordered by the minister (st. 2) | | | čl. 33 st. 2
+33.2 | c | M | orders (naredba) obligatory emergency vaccination | on the proposal of the Institute
+34.1 | o | persons who need post-exposure protection against tetanus, rabies and hepatitis B and after a snake bite | be immunised with specific immunoglobulin | according to epidemiological indications; A
+34.2 | o | HI | carry out chemoprophylaxis in persons at increased risk of infection with tuberculosis, meningococcal disease and malaria | PASS | | Хемиопрофилакса се спроводи...маларије
+34.2 | o | HI | carry out chemoprophylaxis in persons exposed to other infectious diseases | on the recommendation of the Institute; in accordance with epidemiological indications; PASS | | а према препоруци
+34.3 | c | INF | assesses the risk of blood-borne infections | PASS
+35.1 | o | health care institution where the child was born | begin systematic immunisation | A | | Систематску имунизацију...дијете рођено
+35.1 | o | health care institution (competent unit of the dom zdravlja in whose area the child has permanent residence, prebivalište) | continue systematic immunisation | A | | а наставља
+35.2 | c | family medicine clinic or other unit of the health care institution treating the injured person | immunises against tetanus | in case of an injury; A
+35.3 | c | IPH; DZ | immunise persons at increased risk of hepatitis B | exception: st. 4; A
+35.4 | p | INF; hospital providing dialysis to patients with terminal kidney disease | immunise their employees and patients | exception to st. 3; they meet the conditions for transporting and keeping immunological preparations; the health worker who immunises has a certificate of additional education in immunisation issued by the Institute; A
+35.5 | c | IPH | keeps and issues the vaccines for the vaccinations of čl. 32 st. 5 and 6 | A | | Институт чува...овог закона
+35.5 | c | IPH | vaccinates travellers in international traffic, and persons on the recommendation of a specialist of the relevant branch or at the personal request of the user of the service | A | | те обавља вакцинацију путника
+35.6 | o | health care institution designated for obligatory immunisation | take over the planned quantities of immunological preparations from the Institute monthly, ensuring the maintenance and control of the cold chain and keeping records of it daily | A | interval_months=1
+35.7 | c | INF | examines the person and begins anti-rabies protection | a specialist in infectology assesses the need for it; A | | Организациона јединица...потребу за тим
+35.7 | o | DZ | take over from the Institute and give the remaining vaccines needed against rabies | in accordance with the recommendation of the specialist in infectology; A | | надлежни дом здравља
+35.8 | o | health worker who immunises | attend additional education in immunisation organised by the Institute and obtain a certificate, renewed every four years | at the expense of the worker's health care institution; A | interval_years=4
+35.9 | o | DZ | adopt, by July of the current year for the next year, its own yearly plans of obligatory systematic immunisation and of immunisation by indications for the area of the local self-government unit for which it was founded | A | deadline_date=July of the current year | Домови здравља...за коју су основани
+35.9 | o | DZ | inform the Institute of the carrying out of the plans by 31 January of the next year for the past year | A | deadline_date=31 January of the next year | о реализацији тих планова
+35.10 | o | other health care institutions that vaccinate | adopt, by July of the current year for the next year, their own yearly plans of immunisation and send them to the Institute | A | deadline_date=July of the current year
+35.11 | o | health care institutions that do not vaccinate | send the dom zdravlja, by June of the current year for the next year, a plan of the yearly needs for vaccines for their registered users | their registered users are subject to obligatory systematic immunisation carried out in that dom zdravlja; A | deadline_date=June of the current year
+35.12 | o | IPH | draw up the yearly plan of needs for immunological preparations for Republika Srpska | in accordance with the plans of st. 9 and 10 and its own yearly plan of immunisation; A | | Институт, у складу...за Републику
+35.12 | c | GOV | gives consent to the yearly plan of needs for immunological preparations | A | | на који сагласност...даје Влада
+35.12 | o | IPH | inform the Government of the carrying out of the plan by 31 March of the next year for the past year | A | deadline_date=31 March of the next year | о реализацији плана
+35.13 | o | IPH | procure, keep and issue the immunological preparations to health care institutions | in accordance with the yearly plan of st. 12; A
+35.14 | o | IPH | bear the costs of procuring the immunological preparations of st. 12 | A | | Трошкове набавке...сноси Институт
+35.14 | o | RS | secure the funds for immunological preparations in its budget | PASS; A | | средства се обезбјеђују
+35.15 | c | M | adopts the Rulebook on the manner of carrying out immunisation and chemoprophylaxis against infectious diseases | A
+36.1 | c | health worker (doctor of medicine or specialist of the relevant branch) | examines the person, checks vaccination status, establishes contraindications and keeps the prescribed records of immunisations | the specialist was added by the amending law 63/22 (published 5. 7. 2022)
+36.2 | c | HW | applies immunological preparations | has a certificate of additional education in immunisation; under the supervision of a doctor of medicine, specialist of the relevant branch; A
+37 | o | HI | test blood, tissues, cells, organs and other biological material of voluntary donors | in accordance with the regulations on transfusion and on the transplantation of tissues, cells and organs | | | Zakon o transfuzijskoj djelatnosti; Zakon o transplantaciji ljudskih tkiva i ćelija; Zakon o transplantaciji ljudskih organa
+38.1 | o | HI | take organisational, technical, hygienic and other measures against infections connected with health care
+38.2 | o | HI | adopt a Programme of measures against infections connected with health care | except a pharmacy
+38.3 | o | all employees of the health care institution | take the measures laid down under st. 1
+38.4 | o | HEAD | form an organisational unit, or appoint a competent body or a competent person, against infections connected with health care, in the way items 1 to 4 set for each kind of institution | | | Директор...на сљедећи начин
+38.4.t1 | o | health care institution (clinical centre; klinički centar) | form an organisational unit and a Commission against infections connected with health care | the lead-in gives the forming to the head of the institution
+38.4.t2 | o | health care institution (hospitals and institutes, zavodi); IPH | organise a Commission against infections connected with health care | except the institute for forensic medicine (Zavod za sudsku medicinu); the lead-in gives the forming to the head of the institution
+38.4.t3 | o | health care institution (dom zdravlja, special hospitals, specialist centre) | organise a Team against infections connected with health care | the lead-in gives the forming to the head of the institution
+38.4.t4 | o | health care institution (ambulanta) | appoint a competent person against infections connected with health care | the lead-in gives the appointing to the head of the institution
+38.5 | o | organisational unit, competent body or competent person for infections connected with health care | send the head of the institution the yearly report on the programme of measures against infections connected with health care for the past year by 28 February of the current year | reference as printed: 'из става 3. овог члана' (st. 4 is the paragraph that names them) | deadline_date=28 February of the current year
+38.6 | o | HEAD | ensure continuous education of employees on measures against infections connected with health care
+38.7 | o | IPH | give health care institutions expert help against infections connected with health care
+38.8 | p | health care institution (secondary and tertiary level) | ban visits to patients | in accordance with epidemiological indications
+38.9 | c | IPH | carries out biological control of sterilisation in health care institutions, institutions for the old and infirm and other facilities whose services break the integrity of skin or mucous membrane | exception: st. 10
+38.10 | p | HI | carry out biological control of sterilisation for its own needs | exception to st. 9; it ensures adequate conditions for it | | Изузетно...контролу стерилизације
+38.10 | o | HI | keep records of its biological control of sterilisation and inform the Institute | it carries out the control itself | | о томе је дужна
+38.11 | c | M | adopts the Rulebook on measures against infections connected with health care

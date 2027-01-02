@@ -60,7 +60,7 @@ Act: `rs/zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva` 
 
 ## Infectious diseases, infertility treatment, transplantation, transfusion and abortion (MH-3098)
 
-Acts: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20, 63/22), `rs/zakon-o-lijecenju-neplodnosti-postupcima-biomedicinski-potpomognute-oplodnje` (68/20), `rs/zakon-o-transplantaciji-ljudskih-organa` and `rs/zakon-o-transplantaciji-ljudskih-tkiva-i-celija` (14/10), `rs/zakon-o-transfuzijskoj-djelatnosti` (44/15), `rs/zakon-o-uslovima-i-postupku-za-prekid-trudnoce` (34/08). Ingested, no norms.
+Acts: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20, 63/22), `rs/zakon-o-lijecenju-neplodnosti-postupcima-biomedicinski-potpomognute-oplodnje` (68/20), `rs/zakon-o-transplantaciji-ljudskih-organa` and `rs/zakon-o-transplantaciji-ljudskih-tkiva-i-celija` (14/10), `rs/zakon-o-transfuzijskoj-djelatnosti` (44/15), `rs/zakon-o-uslovima-i-postupku-za-prekid-trudnoce` (34/08). Ingested; norms only of the infectious diseases law, čl. 1 to 38 (MH-3365, next section).
 
 - **Infectious diseases: the decree's words** (42/20) come from the gazette's edition in the language of the Bosniak people. čl. 58 st. 3 to 5, čl. 61 st. 2 and čl. 63 have them. Do not quote them as the Serbian text.
 - **Infectious diseases: penalties lag behind the duties.** čl. 60 st. 1 t. 15 and čl. 61 st. 1 t. 12 cite čl. 55 st. 1 for the employer's hepatitis B vaccination; since 63/22 that paragraph is on the budget and the employer is in st. 2.
@@ -69,6 +69,25 @@ Acts: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20
 - **The two transplantation laws are parallel**: the same divisions to čl. 47; the tissues law then adds the bank (čl. 48 to 62). A finding in one often has a twin in the other.
 - **Abortion**: čl. 10 gives the time limits to the bodies that decide, čl. 11 the grounds, čl. 14 the institutions. Weeks are gestational.
 - **Wrong references as printed** are in each `meta.json`; LINT-00556 (infertility čl. 42) is linted.
+
+## Law on infectious diseases, čl. 1 to 38: norms (MH-3365)
+
+Act: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20, 63/22). 385 norms; čl. 39 to 67 wait for MH-3369 (`norms_partial`).
+
+- **Written by** `scripts/corpus/rs_infectious_diseases_norms.py` from its `.txt`: edit the `.txt`, not `norms.jsonl`; part 2 adds its lines there.
+- **No words of the decree 42/20 are left in čl. 1 to 38**: its only edit here, COVID-19 in čl. 6, was rewritten by 63/22. All quotes are the Serbian text.
+- **Provisions 63/22 wrote** have a condition with its day of publication (5. 7. 2022) and no `applies_from`: its final article, with the entry into force, is not in the corpus and could not be read again (web.archive.org answered 429).
+- **Leads seen while reading, not findings; not searched** (the search is MH-3370).
+  - Contraindication to immunisation: čl. 32 st. 1 lets a doctor of the relevant speciality or the Commission establish it; st. 7 and 8 (stay in preschool and school, employment of health workers) only the Commission; čl. 36 st. 1 a doctor or specialist.
+  - Čl. 21 st. 6 has persons doing practical training pay for sanitary supervision, but since 63/22 čl. 20 no longer lists them (old item 9).
+  - Čl. 21 st. 2 sets the first sanitary examination on employment, st. 3 immediately after the employment relationship begins. Compare the labour law and the food regulations.
+  - Čl. 23 st. 1 to 4 and 8 require special education; čl. 20 items 7 and 8 (medicines, health workers) are outside it. Čl. 23 st. 6 item 3 replaces one of the two doctors on the Commission.
+  - Smallpox was removed from čl. 6 by 63/22 but stays an especially dangerous disease in čl. 4 st. 1 item 7, so it is reported under čl. 30 st. 1 item 4.
+  - Čl. 28 st. 5 has the minister decide on the request for compensation, st. 6 the Government on the amount; st. 3 already sets it at the actual costs.
+  - Čl. 38 st. 5 cites st. 3 for the bodies named in st. 4; čl. 30 st. 5 says 'овог закона' for this article.
+  - Čl. 35 st. 9 and 10 set plans by July, st. 11 by June; čl. 16 st. 2 allows a joint plan for disinsection only, not rodent control.
+  - Čl. 31 st. 3 gives the zoonoses Commission eight members: an even number; čl. 31 has no rule on a tie.
+  - Quarantine (čl. 27 st. 3 to 5) is by an inspector's decision; its longest time is the incubation period, and čl. 27 gives no number of days and no word on an appeal. Compare čl. 58 and 59 and the administrative procedure law.
 
 ## Smoking, tobacco advertising, tobacco and minors; spas (MH-3099)
 

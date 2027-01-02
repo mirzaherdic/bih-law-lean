@@ -50,6 +50,10 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   paragraph has the condition "reference as printed: …". Value keys: `interval_months`, `interval_years`, `interval_days`, `notice_hours_min`,
   `area_m2_max`, `days_after_publication`; `deadline_date` holds a yearly day in words ("31 March of the current year").
 
+- The RS law on infectious diseases (MH-3365, čl. 1 to 38) follows the Brčko one (MH-3386), so that the two parallel laws compare article by article: same actions and value keys, with `institute of public health (Institut za javno
+  zdravstvo RS)`, `health care institution (dom zdravlja)` and `minister (…)` in the places of the Sub-department, JZU and the head of the Department. 'Hemioprofilaksa' is `chemoprophylaxis` (the Brčko norms have 'hemoprophylaxis', as that text prints it).
+  A recommended vaccination is a `permission` of the person. A right that is also a duty (čl. 29 st. 1) has one norm of each modality.
+
 - Health insurance bylaws (MH-126) use the MH-125 addressees and the bylaw conventions of MH-70, MH-76 and MH-113. The
   fund's or ministry's organ follows the word: `health insurance fund (director; direktor Fonda)`, `health insurance fund
   (head of branch office)`, `health insurance fund (Commission …)`, `medical commission (first-instance; …)` / `(second-
