@@ -317,18 +317,12 @@ Act: `canton-hercegovacko-neretvanski/statut-grada-mostara` (4/04 with 8/09; 302
 ## Zakon o dopunskim pravima branilaca i članova njihovih porodica (MH-3051, MH-3291)
 
 Act: `canton-hercegovacko-neretvanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica` (6/18 with 4/21, 7/22, 11/23; 199 norms). Conventions: `corpus/conventions/social-protection.md`, with `priority` for the place in an order of
-priority, `exemption_percent`, `unemployed_months_min`, `budget_share_percent_min` and `multiple_of_insurance_amount_max`. No bylaw under the law is in the corpus.
+priority, `exemption_percent`, `unemployed_months_min`, `budget_share_percent_min` and `multiple_of_insurance_amount_max`. Bylaws: ingested in MH-3292, norms in MH-3607.
 
 - **Citing.** The grounds 'a.'–'e.' of čl. 39a have no `tač.` form: they are conditions of the norm on the paragraph. Items a) to c) inside čl. 3 st. (1) tač. 7) and 8) are further norms on that item.
 - **Read with care.** Čl. 25 st. (3): the four years run from the entry into force of 'ovog Zakona', of 2018 or of 4/21 (not stated). Čl. 25 st. (6): the place of the words inserted by 4/21 čl. 9 is our reading. Both are in the norms' `conditions`.
   Čl. 37 st. (3) and čl. 27 st. (2) name no body.
-- **Leads for the candidate search**, seen while extracting, not searched or decided:
-  - time to appeal: eight days in čl. 44 st. (3), 15 in čl. 39b st. (3) for the subsistence allowance; both beside the law on administrative procedure;
-  - who decides the appeal: the minister (čl. 44 st. (3), čl. 3 st. (1) tač. 8) a)) or the Ministry (čl. 44 st. (4), čl. 39b st. (4));
-  - income: below 50% of the minimum pension to obtain the allowance (čl. 39a st. (1) d.), above 50% to lose it (čl. 39c st. (1) b)), so exactly 50% only keeps it; an income from property of exactly 50% meets e. but not d.;
-  - children without parents (čl. 39a st. (3)): no amount is stated, and st. (5) names only st. (1) and (2);
-  - fines of 20.000 to 50.000 KM and 3.000 to 7.000 KM (čl. 50, 51) beside the limits of the misdemeanour law; čl. 50 also fines a failure to secure rights that čl. 4, 10, 35 and 37 tie to the available funds;
-  - the unique personal number in the register (čl. 47 tač. d) beside the data protection law.
+- **Candidate search:** done in MH-3294, BIH-4342 to 4348; pairs dropped and the leads for the bylaws are in `documentation/leads/mh-3294-hnk-veterans-law.md` (section 4: read it when searching the bylaws).
 
 ## Rulebook on the free choice of doctor (MH-3388)
 

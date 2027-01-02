@@ -1,0 +1,76 @@
+{
+  "id": "BIH-4343",
+  "title": "Municipality that does not secure the funeral costs or hiring priority of veterans, Hercegovačko-neretvanski kanton: the legal person is fined 20.000–50.000 KM (Zakon o dopunskim pravima branilaca čl. 50) vs a municipality or canton cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 6/18, 4/21, 7/22, 11/23",
+      "article": "čl. 50",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsxps500f2012sa8oavfbh/assets/2026-05-26/zakon-o-dopunskim-pravima-branilaca-i-lanova-njihovih-porodi-d171ac2e.pdf",
+      "quote": "Novčanom kaznom od 20.000,00 KM do 50.000,00 KM bit će kažnjeno za prekršaj pravno lice, ako na način propisan ovim Zakonom ne osigura pravo:"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 6/18, 4/21, 7/22, 11/23",
+      "article": "čl. 31 st. 2",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsxps500f2012sa8oavfbh/assets/2026-05-26/zakon-o-dopunskim-pravima-branilaca-i-lanova-njihovih-porodi-d171ac2e.pdf",
+      "quote": "osiguravaju se u Budžetu jedinica lokalne samouprave"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 6/18, 4/21, 7/22, 11/23",
+      "article": "čl. 18 st. 2",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsxps500f2012sa8oavfbh/assets/2026-05-26/zakon-o-dopunskim-pravima-branilaca-i-lanova-njihovih-porodi-d171ac2e.pdf",
+      "quote": "jedinice lokalne samouprave kao i sva pravna lica čiji je osnivač Kanton"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 6/18, 4/21, 7/22, 11/23",
+      "article": "čl. 18 st. 3",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsxps500f2012sa8oavfbh/assets/2026-05-26/zakon-o-dopunskim-pravima-branilaca-i-lanova-njihovih-porodi-d171ac2e.pdf",
+      "quote": "Pravna lica iz stava (2) ovog člana imaju stalnu obavezu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "article": "čl. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "quote": "Jedinica lokalne samouprave ima svojstvo pravnog lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Čl. 50 fines the legal person that does not secure the rights of the law, among them priority in hiring (tač. c) and the rights after death (tač. f). Witness: a municipality culpably refuses to secure the funeral costs of a war invalid, which čl. 31 st. 2 puts on its budget. A municipality is a legal person (Zakon o principima lokalne samouprave čl. 6): the cantonal law says it shall be fined, the federal law that it cannot be liable. Shape of BIH-2823, with BIH-4127 and 4128 for other cantons. Priority: two legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Main doubt, as in BIH-2823: 'pravno lice' is a general word and may leave out those who cannot be liable, as the law has other addressees (public institutions, companies, schools). For the conflict: čl. 18 st. 3 calls all those listed in st. 2, the municipalities among them, 'pravna lica', and the duty of čl. 31 st. 2 falls on a municipality alone. The amounts themselves (čl. 50 and 51) lie within čl. 22 st. 4 and 5 of the federal law; the fine of the responsible person is not affected. Text: the cantonal law of 6/18 with 4/21, 7/22 and 11/23 applied in the corpus, no official consolidated text. Found in MH-3294 (documentation/leads/mh-3294-hnk-veterans-law.md).",
+  "found_in": "MH-3294",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,192 @@
+{
+ "issue": "MH-3294",
+ "kind": "sweep",
+ "title": "Herzegovina-Neretva Canton law on the supplementary rights of veterans, within itself and against the FBiH veterans' laws and the general FBiH laws it meets",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica",
+   "fingerprint": "f162a8170c8b6d6adfbc223d457a520b007d36b947d91ee289ec05512254da41",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–58 with 39a–39d (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3294-hnk-veterans-law.md"
+    ],
+    "note": "The act read whole, alone and against the federal articles listed in the leads file; dropped pairs with reasons are there. Its by-laws have no norms yet (MH-3607) and were not searched; the Constitutional Court's overview of decisions could not be read.",
+    "findings": [
+     "BIH-4342",
+     "BIH-4343",
+     "BIH-4344",
+     "BIH-4345",
+     "BIH-4346",
+     "BIH-4347",
+     "BIH-4348"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 31 st. 1, 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3294-hnk-veterans-law.md",
+     "scripts/discovery/schedules/hnk-branioci-31-sahrana.json",
+     "BihLaw/Discovery/HnkBranioci31Sahrana.lean"
+    ],
+    "note": "Status of the deceased against the budget that pays: fresh Lean search, the two paragraphs overlap.",
+    "findings": [
+     "BIH-4342"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only hnk-branioci-31-sahrana"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 44 st. 3",
+     "čl. 39b st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3294-hnk-veterans-law.md",
+     "scripts/discovery/schedules/hnk-branioci-44-zalba.json",
+     "BihLaw/Discovery/HnkBranioci44Zalba.lean"
+    ],
+    "note": "Appeal period by kind of decision: fresh Lean search, one overlap, settled by the narrower rule; no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only hnk-branioci-44-zalba"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 2, 3, 24, 25, 26, 36, 47, 50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3294-hnk-veterans-law.md"
+    ],
+    "note": "The other lists give an order, one outcome for all items, or data; compared with the federal lists by reading."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 39a st. 1, 2",
+     "čl. 39c st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3294-hnk-veterans-law.md"
+    ],
+    "note": "Shares of the lowest pension are computed thresholds that no schedule holds; entry and end compared by reading, also at exactly 50 %."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 18, 24, 30, 39b, 44, 50, 51"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3294-hnk-veterans-law.md"
+    ],
+    "note": "The other numbers are amounts, deadlines, degrees of disability in an order of precedence, or single conditions. The age of 40 in čl. 31 is a measure of the schedule under finite_case."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–58 with 39a–39d (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3294-hnk-veterans-law.md"
+    ],
+    "note": "Every joined condition and reference read; none that no case can meet.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–58 with 39a–39d (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3294-hnk-veterans-law.md"
+    ],
+    "note": "Every duty read with its time limit and what it asks; each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–58 with 39a–39d (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3294-hnk-veterans-law.md"
+    ],
+    "note": "definitions.py: 8 definitions, 2 aliases, no circle, no second definition of a term; the items of čl. 2 and 3 read.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-hercegovacko-neretvanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–58 with 39a–39d (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3294-hnk-veterans-law.md"
+    ],
+    "note": "Domains the law states read for a case without a rule: appeal periods, end of the allowance, children without parents, budget for exhumation. Each has a rule or a general one.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–58 with 39a–39d (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3294-hnk-veterans-law.md"
+    ],
+    "note": "Entry into force, the amendments of 4/21, 7/22 and 11/23 and the periods read; the start of the four years in čl. 25 st. 3 is unclear but has run out on both readings.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–58 with 39a–39d (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3294-hnk-veterans-law.md"
+    ],
+    "note": "No set of three or more duties on one addressee that could fail only together.",
+    "whole_act": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4348",
+  "title": "Flats of the canton sold to veterans who use them, Hercegovačko-neretvanski kanton: without a competition, at the average building price or for nothing (Zakon o dopunskim pravima branilaca čl. 25 st. 2, 3) vs real property of a canton may be disposed of only by public competition and at the market price (FBiH Zakon o stvarnim pravima čl. 363 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 6/18, 4/21, 7/22, 11/23",
+      "article": "čl. 25 st. 2",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsxps500f2012sa8oavfbh/assets/2026-05-26/zakon-o-dopunskim-pravima-branilaca-i-lanova-njihovih-porodi-d171ac2e.pdf",
+      "quote": "vrijednost istih se utvrđuje u visini prosječne građevinske cijene 1m2, s tim da se od tako utvrđene cijene u cijelosti oslobađaju plaćanja slijedeće kategorije:"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 6/18, 4/21, 7/22, 11/23",
+      "article": "čl. 25 st. 3",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsxps500f2012sa8oavfbh/assets/2026-05-26/zakon-o-dopunskim-pravima-branilaca-i-lanova-njihovih-porodi-d171ac2e.pdf",
+      "quote": "Pravo na kupovinu stana ima korisnik na čije ime glasi rješenje o dodijeli stana na korištenje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stvarnim pravima",
+      "gazette": "Službene novine Federacije BiH 66/13, 100/13, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 363 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/26bos.html",
+      "quote": "Nekretninama u vlasništvu Federacije, kantona i jedinica lokalne samouprave mogu raspolagati nadležna tijela tih jedinica samo na osnovu javnog konkursa i uz naknadu utvrđenu po tržišnoj cijeni, ako posebnim zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stvarnim pravima",
+      "gazette": "Službene novine Federacije BiH 66/13, 100/13, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 363 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/26bos.html",
+      "quote": "Pravni poslovi sklopljeni protivno odredbama ovoga člana ništavi su."
+    }
+  ],
+  "explanation": "Who: the canton's Ministry, owner of flats given to veterans for use under earlier rules. Witness: the user of such a flat asked in time to buy it, and the Ministry sells it to that user without a competition, at the average building price, below the market price. The cantonal law allows this; the federal law allows disposal only by public competition and at the market price, and makes a contrary contract void (st. 6). Priority: two legal orders. The whole question is the reservation 'ako posebnim zakonom nije drugačije određeno': if a cantonal law is such a 'poseban zakon', the clause settles the pair and the finding is to be rejected; if it means a federal law, the pair is genuine. Čl. 363 does not say which; the open question is of the kind of BIH-0381 (FBiH Zakon o upravnom postupku čl. 227), and the finding waits for a judgment or a lawyer's reading. Čl. 363 st. 3 lists the cases of direct agreement, and housing is not among them. The time to ask to buy, four years from the entry into force of 'ovog Zakona' (of 2018 or of 4/21), has run out on both readings, so the pair concerns requests made in time. Čl. 25 st. 6 lets municipalities adopt the same for their flats. Text: the cantonal law of 6/18 with 4/21, 7/22 and 11/23 applied in the corpus, no official consolidated text. Found in MH-3294 (documentation/leads/mh-3294-hnk-veterans-law.md).",
+  "found_in": "MH-3294",
+  "found_at": "2027-01-02"
+}

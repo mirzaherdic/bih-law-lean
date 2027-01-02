@@ -1,0 +1,170 @@
+{
+ "act_dir": "canton-hercegovacko-neretvanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica",
+ "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica u Hercegovačko-neretvanskom kantonu",
+ "jurisdiction": "canton-hercegovacko-neretvanski",
+ "canton_name": "Hercegovačko-neretvanski",
+ "rank": "law",
+ "gazette": "Službene novine Hercegovačko-neretvanskog kantona 6/18, 4/21, 7/22, 11/23",
+ "version": "Službene novine Hercegovačko-neretvanskog kantona 6/18, 4/21, 7/22, 11/23, as read in corpus/",
+ "id": "hnk-branioci-31-sahrana",
+ "module": "HnkBranioci31Sahrana",
+ "title": "HNK veterans law čl. 31: whose budget pays the funeral costs, by the status of the deceased",
+ "situation": {
+  "name": "Case",
+  "doc": "The death of a person whose funeral costs are covered under čl. 30 st. 1, by the statuses the person had; one person may have several."
+ },
+ "measures": [
+  {
+   "field": "godine",
+   "name": "starost djeteta",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 31 st. 1",
+    "quote": "a koje nije starije od 40 godina"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "rvi",
+   "kind": "bool",
+   "name": "ratni vojni invalid",
+   "evidence": {
+    "article": "čl. 31 st. 2",
+    "quote": "ratnog vojnog invalida"
+   }
+  },
+  {
+   "field": "demob",
+   "kind": "bool",
+   "name": "nezaposleni demobilisani branilac",
+   "evidence": {
+    "article": "čl. 31 st. 2",
+    "quote": "nezaposlenog demobilisanog branioca"
+   }
+  },
+  {
+   "field": "dobitnik",
+   "kind": "bool",
+   "name": "dobitnik ratnih priznanja i odlikovanja",
+   "evidence": {
+    "article": "čl. 31 st. 1",
+    "quote": "dobitnika ratnih priznanja i odlikovanja"
+   }
+  },
+  {
+   "field": "clan",
+   "kind": "bool",
+   "name": "član porodice, korisnik porodične invalidnine",
+   "evidence": {
+    "article": "čl. 31 st. 1",
+    "quote": "umrlog člana porodice poginulog šehida/branioca korisnika porodične invalidnine"
+   }
+  },
+  {
+   "field": "dijete",
+   "kind": "bool",
+   "name": "dijete poginulog branioca koje nije korisnik porodične invalidnine",
+   "evidence": {
+    "article": "čl. 31 st. 1",
+    "quote": "djeteta poginulog branioca koji nije korisnik porodične invalidnine"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Budget",
+  "doc": "the budget that secures the funds",
+  "values": [
+   {
+    "ctor": "kanton",
+    "label": "Budžetu Kantona"
+   },
+   {
+    "ctor": "jls",
+    "label": "Budžetu jedinica lokalne samouprave"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "cite": "čl. 31 st. 1",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica#cl-31-1",
+   "given": [
+    [
+     "clan",
+     true,
+     "umrlog člana porodice poginulog šehida/branioca korisnika porodične invalidnine"
+    ]
+   ],
+   "when": [],
+   "or": [
+    {
+     "given": [
+      [
+       "dijete",
+       true,
+       "djeteta poginulog branioca koji nije korisnik porodične invalidnine"
+      ]
+     ],
+     "when": [
+      [
+       "le",
+       "godine",
+       40
+      ]
+     ],
+     "evidence": "Novčana sredstva za pokrivanje troškova sahrane/dženaze umrlog člana porodice poginulog šehida/branioca korisnika porodične invalidnine, kao i u slučaju smrti djeteta poginulog branioca koji nije korisnik porodične invalidnine, a koje nije starije od 40 godina i dobitnika ratnih priznanja i odlikovanja osiguravaju se u Budžetu Kantona."
+    },
+    {
+     "given": [
+      [
+       "dobitnik",
+       true,
+       "dobitnika ratnih priznanja i odlikovanja"
+      ]
+     ],
+     "when": [],
+     "evidence": "Novčana sredstva za pokrivanje troškova sahrane/dženaze umrlog člana porodice poginulog šehida/branioca korisnika porodične invalidnine, kao i u slučaju smrti djeteta poginulog branioca koji nije korisnik porodične invalidnine, a koje nije starije od 40 godina i dobitnika ratnih priznanja i odlikovanja osiguravaju se u Budžetu Kantona."
+    }
+   ],
+   "out": "kanton",
+   "evidence": "Novčana sredstva za pokrivanje troškova sahrane/dženaze umrlog člana porodice poginulog šehida/branioca korisnika porodične invalidnine, kao i u slučaju smrti djeteta poginulog branioca koji nije korisnik porodične invalidnine, a koje nije starije od 40 godina i dobitnika ratnih priznanja i odlikovanja osiguravaju se u Budžetu Kantona."
+  },
+  {
+   "cite": "čl. 31 st. 2",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica#cl-31-2",
+   "given": [
+    [
+     "rvi",
+     true,
+     "umrlog ratnog vojnog invalida"
+    ]
+   ],
+   "when": [],
+   "or": [
+    {
+     "given": [
+      [
+       "demob",
+       true,
+       "nezaposlenog demobilisanog branioca"
+      ]
+     ],
+     "when": [],
+     "evidence": "Novčana sredstva za pokrivanje troškova sahrane/dženaze umrlog ratnog vojnog invalida i nezaposlenog demobilisanog branioca, osiguravaju se u Budžetu jedinica lokalne samouprave."
+    }
+   ],
+   "out": "jls",
+   "evidence": "Novčana sredstva za pokrivanje troškova sahrane/dženaze umrlog ratnog vojnog invalida i nezaposlenog demobilisanog branioca, osiguravaju se u Budžetu jedinica lokalne samouprave."
+  }
+ ],
+ "readings": [
+  "Each paragraph lists persons joined by 'i', 'kao i': each listed status is enough. The law does not say that the statuses exclude each other, and čl. 3 and 24 treat them as separate statuses of veterans.",
+  "No gap is searched: čl. 30 st. 2 (burial after exhumation) has no paragraph of its own in čl. 31 and is read under čl. 52."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": [],
+ "no_domain_why": "the persons of čl. 30 are the domain, and the grid cannot leave out a case with none of the statuses; what čl. 31 does not name falls under čl. 52, read by hand"
+}

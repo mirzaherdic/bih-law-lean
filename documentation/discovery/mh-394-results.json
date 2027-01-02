@@ -29040,6 +29040,193 @@
       "known": []
     },
     {
+      "id": "hnk-branioci-31-sahrana",
+      "title": "HNK veterans law čl. 31: whose budget pays the funeral costs, by the status of the deceased",
+      "module": "BihLaw.Discovery.HnkBranioci31Sahrana",
+      "rules": 2,
+      "features": [
+        {
+          "field": "rvi",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 31 st. 2"
+        },
+        {
+          "field": "demob",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 31 st. 2"
+        },
+        {
+          "field": "dobitnik",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 31 st. 1"
+        },
+        {
+          "field": "clan",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 31 st. 1"
+        },
+        {
+          "field": "dijete",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 31 st. 1"
+        }
+      ],
+      "assignments": 32,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 31 st. 1",
+                "čl. 31 st. 2"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "rvi": false,
+                  "demob": true,
+                  "dobitnik": false,
+                  "clan": false,
+                  "dijete": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "rvi": false,
+                  "demob": false,
+                  "dobitnik": false,
+                  "clan": false,
+                  "dijete": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 8,
+                "features": {
+                  "rvi": false,
+                  "demob": true,
+                  "dobitnik": false,
+                  "clan": false,
+                  "dijete": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4342",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "hnk-branioci-44-zalba",
+      "title": "HNK veterans law čl. 44 st. 3, 39b st. 3: the period for the appeal, by the right decided on",
+      "module": "BihLaw.Discovery.HnkBranioci44Zalba",
+      "rules": 2,
+      "features": [
+        {
+          "field": "egzist",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 39b st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 44 st. 3",
+                "čl. 39b st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "egzist": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 39b st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "egzist": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "hnk-jrm-11",
       "title": "HNK public order law čl. 11 st. 1 to 3: a ban on the activity, by a repeated offence and by the breach of an earlier ban",
       "module": "BihLaw.Discovery.HnkJrm11",

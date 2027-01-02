@@ -1,0 +1,81 @@
+{
+ "act_dir": "canton-hercegovacko-neretvanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica",
+ "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica u Hercegovačko-neretvanskom kantonu",
+ "jurisdiction": "canton-hercegovacko-neretvanski",
+ "canton_name": "Hercegovačko-neretvanski",
+ "rank": "law",
+ "gazette": "Službene novine Hercegovačko-neretvanskog kantona 6/18, 4/21, 7/22, 11/23",
+ "version": "Službene novine Hercegovačko-neretvanskog kantona 6/18, 4/21, 7/22, 11/23, as read in corpus/",
+ "id": "hnk-branioci-44-zalba",
+ "module": "HnkBranioci44Zalba",
+ "title": "HNK veterans law čl. 44 st. 3, 39b st. 3: the period for the appeal, by the right decided on",
+ "situation": {
+  "name": "Case",
+  "doc": "A first-instance decision on a right under the law, by whether it is the subsistence allowance."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "egzist",
+   "kind": "bool",
+   "name": "rješenje o novčanoj egzistencijalnoj naknadi",
+   "evidence": {
+    "article": "čl. 39b st. 3",
+    "quote": "Protiv prvostepenog rješenja o pravu na novčanu egzistencijalnu naknadu"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Period",
+  "doc": "the period for the appeal",
+  "values": [
+   {
+    "ctor": "osam",
+    "label": "osam dana"
+   },
+   {
+    "ctor": "petnaest",
+    "label": "15 dana"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every first-instance decision",
+  "evidence": {
+   "article": "čl. 44 st. 3",
+   "quote": "na prvostepena rješenja"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 44 st. 3",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica#cl-44-3",
+   "given": [],
+   "when": [],
+   "out": "osam",
+   "evidence": "Zaštita prava po osnovi ovog Zakona osigurava se podnošenjem žalbe koja se može izjaviti u roku osam dana na prvostepena rješenja"
+  },
+  {
+   "cite": "čl. 39b st. 3",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica#cl-39b-3",
+   "given": [
+    [
+     "egzist",
+     true,
+     "Protiv prvostepenog rješenja o pravu na novčanu egzistencijalnu naknadu"
+    ]
+   ],
+   "when": [],
+   "out": "petnaest",
+   "evidence": "Protiv prvostepenog rješenja o pravu na novčanu egzistencijalnu naknadu dopuštena je žalba, koja se izjavljuje Ministarstvu u roku od 15 dana od dana dostave rješenja."
+  }
+ ],
+ "readings": [
+  "The number is the outcome, not a threshold. Čl. 39b is the narrower case, so the pair is settled by specialis."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

@@ -218,6 +218,8 @@ import BihLaw.Discovery.FbihZvp18
 import BihLaw.Discovery.FbihZzpv151
 import BihLaw.Discovery.Fpio140
 import BihLaw.Discovery.Fpio81
+import BihLaw.Discovery.HnkBranioci31Sahrana
+import BihLaw.Discovery.HnkBranioci44Zalba
 import BihLaw.Discovery.HnkJrm11
 import BihLaw.Discovery.HnkOs62
 import BihLaw.Discovery.HnkZbpp21

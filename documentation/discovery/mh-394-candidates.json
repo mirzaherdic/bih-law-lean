@@ -23352,6 +23352,123 @@
       }
     },
     {
+      "schedule": "hnk-branioci-31-sahrana",
+      "pair": [
+        "čl. 31 st. 1",
+        "čl. 31 st. 2"
+      ],
+      "witness": {
+        "assignment": 9,
+        "features": {
+          "rvi": false,
+          "demob": true,
+          "dobitnik": false,
+          "clan": false,
+          "dijete": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkBranioci31Sahrana",
+        "theorem": "BihLaw.Discovery.HnkBranioci31Sahrana.genuine_c31_1_c31_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4342",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "HNK veterans law čl. 31: čl. 31 st. 1 and čl. 31 st. 2 both apply at starost djeteta = 0 godina (rvi = false, demob = true, dobitnik = false, clan = false, dijete = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica u Hercegovačko-neretvanskom kantonu",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 6/18, 4/21, 7/22, 11/23",
+            "article": "čl. 31 st. 1",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsxps500f2012sa8oavfbh/assets/2026-05-26/zakon-o-dopunskim-pravima-branilaca-i-lanova-njihovih-porodi-d171ac2e.pdf",
+            "quote": "Novčana sredstva za pokrivanje troškova sahrane/dženaze umrlog člana porodice poginulog šehida/branioca korisnika porodične invalidnine, kao i u slučaju smrti djeteta poginulog branioca koji nije korisnik porodične invalidnine, a koje nije starije od 40 godina i dobitnika ratnih priznanja i odlikovanja osiguravaju se u Budžetu Kantona."
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica u Hercegovačko-neretvanskom kantonu",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 6/18, 4/21, 7/22, 11/23",
+            "article": "čl. 31 st. 2",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsxps500f2012sa8oavfbh/assets/2026-05-26/zakon-o-dopunskim-pravima-branilaca-i-lanova-njihovih-porodi-d171ac2e.pdf",
+            "quote": "Novčana sredstva za pokrivanje troškova sahrane/dženaze umrlog ratnog vojnog invalida i nezaposlenog demobilisanog branioca, osiguravaju se u Budžetu jedinica lokalne samouprave."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-branioci-31-sahrana: at starost djeteta = 0 godina (rvi = false, demob = true, dobitnik = false, clan = false, dijete = true) both čl. 31 st. 1 and čl. 31 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Each paragraph lists persons joined by 'i', 'kao i': each listed status is enough. The law does not say that the statuses exclude each other, and čl. 3 and 24 treat them as separate statuses of veterans. No gap is searched: čl. 30 st. 2 (burial after exhumation) has no paragraph of its own in čl. 31 and is read under čl. 52. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "hnk-branioci-44-zalba",
+      "pair": [
+        "čl. 44 st. 3",
+        "čl. 39b st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "egzist": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkBranioci44Zalba",
+        "theorem": "BihLaw.Discovery.HnkBranioci44Zalba.settled_c44_3_c39b_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "HNK veterans law čl. 44 st. 3, 39b st. 3: čl. 44 st. 3 and čl. 39b st. 3 both apply at  (egzist = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica u Hercegovačko-neretvanskom kantonu",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 6/18, 4/21, 7/22, 11/23",
+            "article": "čl. 44 st. 3",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsxps500f2012sa8oavfbh/assets/2026-05-26/zakon-o-dopunskim-pravima-branilaca-i-lanova-njihovih-porodi-d171ac2e.pdf",
+            "quote": "Zaštita prava po osnovi ovog Zakona osigurava se podnošenjem žalbe koja se može izjaviti u roku osam dana na prvostepena rješenja"
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica u Hercegovačko-neretvanskom kantonu",
+            "gazette": "Službene novine Hercegovačko-neretvanskog kantona 6/18, 4/21, 7/22, 11/23",
+            "article": "čl. 39b st. 3",
+            "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsxps500f2012sa8oavfbh/assets/2026-05-26/zakon-o-dopunskim-pravima-branilaca-i-lanova-njihovih-porodi-d171ac2e.pdf",
+            "quote": "Protiv prvostepenog rješenja o pravu na novčanu egzistencijalnu naknadu dopuštena je žalba, koja se izjavljuje Ministarstvu u roku od 15 dana od dana dostave rješenja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-branioci-44-zalba: at  (egzist = true) both čl. 44 st. 3 and čl. 39b st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 39b st. 3 is strictly narrower): not a candidate. Readings taken as input: The number is the outcome, not a threshold. Čl. 39b is the narrower case, so the pair is settled by specialis. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "hnk-jrm-11",
       "pair": [
         "čl. 11 st. 1",
