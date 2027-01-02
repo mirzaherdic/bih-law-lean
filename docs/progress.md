@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2276 · Cross-check certifies BIH-2433, 2434, 2435 (refund to an investor by releasing him from the fee for the use of building land, against čl. 63 st. 6 of 67/05) and BIH-2437 (who sets the manner of payment in Srednjobosanski kanton)
 - 2027-01-02 · MH-2275 · BPK police collective agreement: BIH-2446, 2449 proved once (one reading of ZPS čl. 108, the twin BIH-2528 alike); gazette 16/26 read: no successor, applied to 31. 3. 2027 at most
 - 2027-01-02 · MH-2271 · Cross-check certifies BIH-2425 and BIH-2430; BIH-2426, 2427 and 2428 proved twice, stay candidates (whether a decree stands above a more favourable collective agreement is open)
 - 2027-01-02 · MH-2274 · Cross-check: BIH-2445, 2448, 2451 and 2452 certified; BIH-2447 rejected (the BPK police agreement's most favourable clause gives way where the law gives more)

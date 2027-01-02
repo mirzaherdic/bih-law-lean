@@ -99,6 +99,10 @@ Decided in MH-2460 on the labour laws of two cantons:
   condition of 'istim uvjetima' is open, look for a second difference that stands on every reading (BIH-4551, certified). Left candidates, proved twice: whether a rule on 'javni konkurs' reaches a second round (BIH-4548), and whether a law
   steps back for church schools by the matter or only by their contract (čl. 11 st. 3, 4; BIH-4550).
 
+- **A refund 'kroz … oslobađanje od obaveze uplate naknade' against 'niko se ne može osloboditi obaveze plaćanja'** (planning laws of three cantons, FBiH 67/05 čl. 63 st. 6; MH-2276, BIH-2433 to 2435, certified): read as a release, not as a set-off,
+  since the federal law itself lists the crediting of an earlier payment (čl. 91) among the exceptions of its ban. An inference: prove the set-off as a control. 'U skladu sa Zakonom o građevinskom zemljištu' in the article on the financing speaks of the
+  sources of the money and does not bring the federal rules into the later articles (also BIH-2086, 2437): prove the other reading as a control.
+
 ### A cantonal law that bars criminal proceedings
 
 Decided in MH-1985 on weapons handed in voluntarily (BIH-2776, 2777, 2778, proved once):
