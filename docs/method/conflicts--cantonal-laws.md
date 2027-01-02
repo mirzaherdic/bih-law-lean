@@ -162,6 +162,11 @@ Decided in MH-2460 on the labour laws of two cantons:
   behind them as a control. Where the law's own words shut the difference out ('isključivo'), or both fix who pays, the pair is certified (BIH-3972, 3973). Where the law names a range ('od jedan do četiri sata') or a qualification that the standards narrow, it
   may give the whole of it or only a frame (BIH-3974, 3975, proved twice): prove both; without words that decide, the finding stays a `candidate`.
 
+- **'Уколико … прописом донесеним на основу овог закона није другачије одређено' against ZUP čl. 2** (Tuzlanski kanton veterans' law čl. 55; MH-3753, BIH-4395, proved once): the clause may let a cantonal regulation depart from the ZUP, or only fill what
+  the ZUP leaves open (čl. 1 st. 2). Prove both; without words that decide, the finding stays a `candidate`. Claim only the power, unless a regulation that departs is in the corpus.
+- **A decision contrary to the law 'ništavo je', and in the review 'ukida, odnosno poništava i vraća'** (the same canton's social protection law čl. 94, 100; MH-3753, BIH-4393, proved once): compared whole the conditions cross (the review also covers breaches
+  of other laws), compared by the breach the review is special. Prove too the declaration as a proceeding of its own under the ZUP, and the annulment as enough. Without words that decide, the finding stays a `candidate`.
+
 ### Norms for higher education in Kanton Sarajevo
 
 41/26, decided in MH-3643. No words decide either pair: prove the readings; without words that decide, the finding stays a `candidate`.

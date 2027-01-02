@@ -49,3 +49,9 @@ BIH-4382 to BIH-4400, 19 (MH-3751: BIH-4382, 4384, 4385 proved once; BIH-4383, 4
 - BIH-4396, BIH-4397 rejected: the canton closes only its own supplementary right (B čl. 1 st. 5, 12 st. 3, 13 st. 3, 14 st. 2, 49 st. 1).
 - BIH-4398 proved once, on two open terms; BIH-4399 proved once, for a war invalid whose federal rights a pardon opened again.
 - Not decided: enrolment in secondary schools, A čl. 84 st. 1 against B čl. 18 st. 1 (the date of čl. 18 was not looked up).
+
+## Certify (MH-3753)
+
+- BIH-4392, BIH-4400 proved once (ZUP čl. 158 st. 4), for a fact on an official record whose document the party does not hold: residence; the status of a war invalid who draws the disability allowance.
+- BIH-4393 proved once: voidness against annulment in the review; three other readings remove the collision.
+- BIH-4395 proved once, on the power alone: no regulation under B is in the corpus.

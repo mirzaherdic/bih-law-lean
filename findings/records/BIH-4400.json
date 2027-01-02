@@ -41,9 +41,31 @@
       "article": "čl. 53 st. 2",
       "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_8-2026.pdf",
       "quote": "Службену евиденцију о корисницима права по овом закону води надлежна градска, односно општинска служба."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о допунским правима бранилаца и чланова њихових породица",
+      "gazette": "Službene novine Tuzlanskog kantona 8/26 – treći prečišćeni tekst",
+      "article": "čl. 55",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_8-2026.pdf",
+      "quote": "У поступку за остваривање права према овом закону примјењују се одредбе Закона о управном поступку, уколико овим законом или прописом донесеним на основу овог закона није другачије одређено."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "article": "čl. 40 st. 1",
+      "url": "https://web.archive.org/web/20240714092316id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/1.osnovni-tekst-Zakon-o-pravima-branilaca-i-cl.nj_.porodica-Sl.novine-FBiH-broj-33-iz-2004.pdf",
+      "quote": "Prvostepeni organ vodi kompletnu evidenciju o korisnicima i izvršenim isplatama, prema ovom Zakonu"
     }
   ],
-  "explanation": "Who: the municipal service that decides on a supplementary right, and a war invalid who no longer has the decision on the status. The status stands in official records: the service itself keeps those of the beneficiaries under this law (čl. 53 st. 2). Čl. 52 has the party prove the status by a decision or certificate, so the service has to ask for it; ZUP čl. 158 st. 4 forbids requiring the party to obtain it and has the service get the data itself. Shape of BIH-2315. Only a special federal law may depart from ZUP (čl. 2). Doubts: (1) čl. 52 may regulate only what counts as proof, leaving open who obtains it; then nothing collides. (2) A party who holds the document need not obtain it; the witness holds none. (3) Čl. 55 of the cantonal law applies ZUP only so far as the law does not provide otherwise; that a cantonal law may do so is denied by ZUP čl. 2. Proof attached to a job application (čl. 14 st. 3) is not part of this: hiring is not read as an administrative proceeding. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition).",
+  "explanation": "Who: the municipal service that decides on a supplementary right, and a war invalid who draws the personal disability allowance and has lost the decision on the status. The status stands in official records: the first-instance body keeps those of the beneficiaries of the federal veterans' law (čl. 40 st. 1), and the service those of the beneficiaries under this law (čl. 53 st. 2). Čl. 52 has the party prove the status by a decision or certificate, so the service has to ask for it; ZUP čl. 158 st. 4 forbids requiring the party to obtain it and has the service get the data itself (also čl. 14, 134 st. 3, 135 st. 2). Formalized and proved in MH-3753 (BihLaw.Findings.Bih4400.conflict : GenuineConflict), in the shape of BIH-2315 (certified) and BIH-4392. Main doubt: čl. 52 may regulate only what counts as proof and leave open who brings it; then nothing collides (apart_if_anyone_may_supply). For that reading: its heading is 'Доказивање статуса' and it has no 'дужни су', unlike čl. 14 st. 3 of the same law and the rules in BIH-2315 and BIH-4392. Against it: the persons themselves 'свој статус доказују', and no clause has the service obtain the document. No words decide, so the finding stays a candidate. Second doubt: čl. 55 applies ZUP so far as the law does not provide otherwise. If čl. 52 is no such different rule for recorded facts, they stay with ZUP and nothing collides (apart_if_recorded_facts_left_to_zup); if it is, it is the canton's own claim to depart, which ZUP čl. 2 leaves to a special federal law. Outside the conflict: a party who holds the document (apart_if_held), a status on no official record (apart_without_record), and a status that has probably changed since (ZUP čl. 164 st. 2; apart_if_changed). Proof attached to a job application (čl. 14 st. 3) is not part of this: hiring is not read as an administrative proceeding. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition). Found in MH-3281 (documentation/leads/mh-3281-tuzla-social-veterans.md).",
   "found_in": "MH-3281",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4400",
+    "theorem": "BihLaw.Findings.Bih4400.conflict"
+  }
 }
