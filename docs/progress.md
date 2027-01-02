@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3787 · Certify, West Herzegovina Canton social protection law against FBiH 60/23: BIH-4451, 4452, 4453, 4454 and 4464 proved once, on one reading settled for the batch (the cantonal chapter regulates the federal rights; the separate-rights reading is a control in each module); rule added to `docs/method/conflicts.md`; blind cross-check filed as MH-3965.
 - 2027-01-02 · MH-3949 · Cross-check of the Posavina law on officials' property: BIH-4265 (a relative's tax data) certified; BIH-4262 (five years against the FBiH limitation) and BIH-4264 (relatives' data on the web) proved twice, both stay candidates on a reference the text leaves open
 - 2027-01-02 · MH-3946 · Cross-checked BIH-4237, 4238, 4239 and 4241 (house rules of the prisons in Sarajevo and Zenica): 4237 and 4238 certified; 4239 and 4241 proved twice, left candidates on open readings
 - 2027-01-02 · MH-3948 · Cross-check (Sarajevo law on officials' property): BIH-4250, 4252 and 4253 certified; BIH-4251 proved twice, stays a candidate (whether the law's reference to the FBiH misdemeanour law brings in its limitation)

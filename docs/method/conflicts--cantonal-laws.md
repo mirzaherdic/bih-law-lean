@@ -26,6 +26,9 @@ Decided in MH-2460 on the labour laws of two cantons:
   federal law gives the right 'u skladu sa posebnim zakonom' (Zakon o radu čl. 68; BIH-3996, 4331, 4332), whether that law may leave a worker with nothing, and whether another payer may owe it, is open: prove each as a control. Each proved once.
   So is whether the cantonal law is a 'drugi zakon' of its čl. 1, and, where the canton's article names only one group ('žena-majka', the time of the leave), whether its silence on the others refuses them or leaves a right
   not carried out (MH-3777, BIH-4376, 4377, proved once): two more controls.
+- **A cantonal chapter with the rights of 60/23 on civilian victims of war under the same names** (West Herzegovina, MH-3787, BIH-4451 to 4454, 4464, proved once; Kanton Sarajevo BIH-2592, 2593): read as the federal rights, which
+  the canton regulates and may only widen (60/23 čl. 3, 4, 6, 56). An inference, no clause decides: prove a separate cantonal right as a control. Items f) to m) are left to cantonal rules (čl. 11 st. 3): how they are carried
+  out, not who has them; the same control. Choosing and dating the witness: `documentation/leads/mh-3310-zzh-social-protection.md`.
 - **A cantonal list of rights that leaves one out** (BIH-4334, rejected) refuses nothing where it has no 'samo' and the canton's law has the rights carried out under the federal law too. An inference: prove the closed list as a control.
 - **A cantonal law that has the Government set a base, against a federal law that fixes it** (West Herzegovina Canton, 60/23 čl. 16; MH-3788, BIH-4456, rejected): it names who sets it, not how high; only a decision with another figure can collide.
   An inference: prove the free choice as a control. A fixed share of that base still collides with another federal share (BIH-4455, proved once): give the base the federal level in the witness.

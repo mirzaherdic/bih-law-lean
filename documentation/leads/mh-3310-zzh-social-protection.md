@@ -49,6 +49,16 @@ Decided in MH-3788: BIH-4455, 4459, 4460, 4463 proved once, BIH-4456 rejected (�
 - **Čl. 58, 59**: refer to čl. 26 and to each other; both stand. No rule was lost by the deletions.
 - **Emptied sections**: nothing in force refers to čl. 33 to 40a, 63 to 69 or 168 to 192, except the list in čl. 21. Čl. 145 and 159 st. 2 send to the rules on child allowance, now federal.
 
+## Certifying (MH-3787)
+
+BIH-4451 to 4454 and 4464 are proved once. 'Prava utvrđena ovim Zakonom' are read as the federal rights, with the other reading as a control; grounds in `BihLaw/Findings/Bih4452.lean` (not to be opened before
+a cross-check of these findings). For the other pairs with 60/23, also of other cantons:
+
+- The canton regulates the federal rights and may only widen them (60/23 čl. 3, 4, 6, 56). An inference, no clause decides: prove the separate right as a control.
+- Items f) to m) of čl. 11 st. 1 are left to cantonal rules (st. 3): how they are carried out, not who has them. An inference too: the same control.
+- Choose a witness whom every reading of the cantonal condition refuses ('ako su nesposobni', 'najmanje pet godina').
+- Date a request for the status on damage of the body by 17. 2. 2024, or take a victim of leftover war material (čl. 20).
+
 ## Pairs read and dropped
 
 - **Čl. 32 st. 1 and 127** (8 and 15 days to report a change): the grid's raw collision (`zzh-szz-127-rok`), settled: čl. 32 is the special rule for the permanent cash support. Against 14/09 čl. 24 st. 2 (15 days): reporting within 8 days keeps both.
