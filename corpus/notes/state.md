@@ -11,7 +11,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/state--criminal-law.md`: the criminal code of BiH.
 `corpus/notes/state--health.md`: narcotic drugs, their List and bylaws; the MEDICRIME and tobacco control conventions.
 `corpus/notes/state--education.md`: education: the treaties on recognition of qualifications, the Western Balkans agreements on higher education and the CEFTA agreements on professional qualifications; the Agency for higher education's minimum standards and its acts on experts for accreditation.
-`corpus/notes/state--labour.md`: treaties on work and social rights, the social security agreements with Croatia, Slovenia and Montenegro.
+`corpus/notes/state--labour.md`: treaties on work and social rights, the social security agreements with Croatia, Slovenia, Montenegro and North Macedonia.
 `corpus/notes/state--human-rights.md`: general human rights treaties.
 `corpus/notes/state--registers-and-travel.md`: personal documents, registers, travel documents, citizenship, aliens and the Agency for identification documents.
 `corpus/notes/state--pay.md`: pay in the institutions of BiH: the pay law and the Council of Ministers' bylaws under it.

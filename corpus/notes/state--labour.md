@@ -66,3 +66,20 @@ Part of `corpus/notes/state.md`, which names the other parts.
   under čl. 8 st. 1 and 2 (posted workers, self-employed persons), whom st. 1 names nowhere. The BiH–FRY agreement has the same slip (its čl. 11 and 7).
 - The administrative agreement names no liaison body for pension insurance in the Brčko District (čl. 2 st. 1, BiH item 2).
 - Where a sentence in the passive names no actor, a condition or the addressee says so. The day of entry into force is not a value of any norm (`meta.json`: it comes from a liaison body's page only).
+
+## Social security agreement with North Macedonia and its administrative agreement (MH-3223)
+
+- Acts: `state/ugovor-izmedju-bosne-i-hercegovine-i-republike-makedonije-o-socijalnom-osiguranju` (171 norms) and
+  `state/administrativni-sporazum-za-provodjenje-ugovora-izmedju-bosne-i-hercegovine-i-republike-makedonije-o-socijalnom-osiguranju` (67),
+  with the addressees of the BiH–FRY agreement (MH-438, MH-441). The administrative agreement cites the main one as `Ugovor čl. N`.
+  Lists printed "1." or with dashes stay on their paragraph, one norm per item or body.
+- **Against the BiH–FRY agreement**: čl. 6 (equal effect of facts) is new, so čl. 6 to 26 there are čl. 7 to 27 here; there is no
+  death grant. Čl. 17 st. 3 counts periods in a third state with which *that* state has an agreement (FRY: both states). Čl. 40 st. 4, 42 and
+  43 use 1 January 1992 (FRY: 6 March 1992). Čl. 41 st. 2 divides the JNA periods by nationality, up to 6 March 1992 (BiH) and
+  31 March 1992 (Macedonia). Čl. 42 st. 2 applies the legislation of the day the re-determination starts (FRY: of the insured event).
+  Čl. 5 st. 4 excepts three benefits only. Life certificates are due by the end of March, statistics at the end of April (FRY: the reverse).
+- **Read as printed**, with a condition or note in the norm: Ugovor čl. 12 st. 1 item 2 cites čl. 9 (diplomatic staff), while st. 2 speaks of
+  families of posted workers (čl. 8); čl. 38 st. 1 'prima nadoknadu za štetu' where the FRY text has 'davanje'; čl. 41 st. 3 'lice iz st. 1. i
+  2.', though st. 1 names no person. In the administrative agreement čl. 3 st. 1 names Ugovor čl. 7 and 8, not čl. 9; čl. 5 st. 5
+  'Sporazuma' is the Ugovor; čl. 8 st. 1 'članom 5. ovog ugovora' is its own čl. 5.
+- The day of entry into force (1 April 2006) comes only from a liaison body's page; no norm carries it as a value.

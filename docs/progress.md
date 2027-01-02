@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3223 · Extract norms: the social security agreement with North Macedonia (45 articles, 171 norms) and its administrative agreement (24 articles, 67 norms), coverage complete by paragraph and item. Notes: corpus/notes/state--labour.md. Search: MH-3224 (already filed).
 - 2027-01-02 · MH-3287 · Extract norms: BPK Goražde law on veterans' supplementary rights (2/24, 3/24, 4/24; 79 articles): 271 norms, every paragraph and list item linked (193 and 66); conventions, notes and leads for the candidate search MH-3288
 - 2027-01-02 · MH-3257 · Norms of the RS law on the rights of veterans, čl. 79 to 134: 201 norms, 9 coverage records, every paragraph and item read; čl. 1 to 78 are MH-3256.
 - 2027-01-02 · MH-3265 · Extracted the norms of the Brčko laws on social protection (321), child protection (136) and parent carers (109), every paragraph and item linked; leads for MH-3266 in corpus/notes/brcko--social-security.md
