@@ -67,6 +67,8 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **Supplementary rights of veterans** (Tuzlanski kanton; MH-3754, BIH-4396, 4397, rejected): where the cantonal law gives its rights 'као допунска, уз права' of the federal laws, a condition or exclusion of 'право из става (1)' closes only the canton's
   own right, and the federal one stays beside it. An inference: prove the exclusion of every such right as a control. It does not reach a cantonal law that regulates the federal right itself (BIH-2125), nor a power to publish or a bar after a conviction.
 
+- **The same chapter after a cross-check** (rights of 60/23 in Srednjobosanski kanton; MH-3962, BIH-4349, 4354, 4355, 4356, 4364, proved twice): the findings stay `candidate`s. Both proofs rest on the reading that the chapter governs the federal
+  rights, and a separate cantonal right removes the collision. Look whether the canton's law refuses its rights to whoever meets the conditions 'prema drugim propisima' (there čl. 122 st. 1): that speaks for the separate right.
 - **The same words where the federal law has the canton prescribe the right** ('propisat će kantoni', war honours law čl. 3, 4, against ten years of residence in Kanton Sarajevo; MH-3953, BIH-4403, proved twice): the cantonal law may regulate the federal right
   itself, or only add to it, and the prescribing may include conditions. No clause decides. Prove the readings as controls; the finding stays a `candidate`.
 - **'Ne utječe na … ostala prava' (war honours law čl. 11 st. 2) against an income test** (MH-3953, BIH-4406, proved twice): whether the supplement may be counted is open. Prove both; the finding stays a `candidate`. The same words stand in
