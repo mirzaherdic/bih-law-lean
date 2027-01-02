@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3400 · Ingested eight Tuzla health insurance acts: co-payment decision 10/23 with its price list, premium refund 11/23 and 15/23, devices decree 11/22 with three amendments, the list of devices for 2026, sick pay rulebook 7/22 with three amendments, lowest-pay decision 10/22 and control instruction 17/17; corrected the MH-3105 survey. Follow-ups: MH-3622 (norms) and the candidate search blocked by it.
 - 2027-01-02 · MH-3394 · Ingested the Central Bosnia health insurance law (current text not fully established: five changes unavailable), the rulebooks on sick pay and medical devices, the co-payment decision and the insurance institute's statute, with their changes to 12/26. Follow-ups MH-3616, MH-3617, MH-3618.
 - 2027-01-02 · MH-3386 · Extracted the norms of the Brčko laws on infectious diseases (41/20, 516 norms) and on the smoking ban (53/17 with 32/19, 53 norms), every paragraph and item linked; the candidate search is MH-3387
 - 2027-01-02 · MH-3316 · Norms of the MEDICRIME Convention (89) and the WHO Framework Convention on Tobacco Control (131), the provisions that bind a legislator or an authority; validity dates of both; the Bosnian print compared with the English texts

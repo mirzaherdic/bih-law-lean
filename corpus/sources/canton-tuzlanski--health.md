@@ -110,17 +110,17 @@ Quirks:
 
 ## Tuzlanski kanton: health insurance bylaws not yet in the corpus (MH-3105)
 
-Searched on 2026-12-30. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses and from the institute's site; the acts below are **not in the corpus** and may not be cited until ingested. 'Site only' means that no gazette number was found: the ingest looks for one first.
+Searched on 2026-12-30. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses and from the institute's site; the acts below, except those marked 'In the corpus', are **not in the corpus** and may not be cited until ingested. 'Site only' means that no gazette number was found: the ingest looks for one first.
 
 **Basis.** The institute posts the gazette pages of its acts at `https://zzotk.ba/odluke-i-uredbe/`, `/pravilnici/` and `/zakoni/`; the gazette is at `https://skupstinatk.gov.ba/Dokumenti/sl_novine/YYYY/` (read to 14/26; later issues answered 404). Both sites refuse the bare agent `Mozilla/5.0` with 406 and serve plain `curl`. Ingest: MH-3400 (co-payment, devices, sick pay), MH-3401 (the rest).
 
 | Subject | Act | Gazette (Službene novine TK) | State |
 |---|---|---|---|
-| Co-payment | Decision | 10/23 (item 629, p. 1466); earlier 17/17 (item 677, p. 1423) | Readable |
-| Refund of the premium | Instruction | 11/23, 15/23; earlier 5/18, 18/18, 2/19, 7/21, 20/22 | Readable |
-| Medical devices | Decree | 11/22 (item 487, p. 1220), changes 17/22 (item 897), 2/24 (item 108, p. 166), 3/26 (p. 265); earlier 13/18, 18/13 | Readable |
-| Medical devices, list | List for 2026 | 1/26; earlier 18/13, 14/14, 15/15, 5/17, 14/18, 11/19, 1/22, 2/23, 16/23, 2/24 (corrected 3/24), 1/25 | Readable |
-| Sick pay | Rulebook | 7/22 (item 390, p. 713), changes 17/23 (item 1123), 8/25 (item 503, p. 1036), 18/25 (item 1053, p. 2574); control 17/17 (item 747) | Readable; lowest amount, decision of 28. 4. 2022, site only |
+| Co-payment | Decision | 10/23 (item 629, p. 1466); earlier 17/17 (item 677, p. 1423) | In the corpus (MH-3400) |
+| Refund of the premium | Instruction 11/23; 15/23 is a Government decision paying the institute, not an instruction (MH-3400) | 11/23 (item 731, p. 1668), 15/23 (item 846, p. 2140); earlier 5/18, 18/18, 2/19, 7/21, 20/22 | In the corpus (MH-3400) |
+| Medical devices | Decree | 11/22 (item 487, p. 1220), changes 17/22 (item 897), 2/24 (item 108, p. 166), 3/26 (item 262, p. 265); earlier 13/18, 18/13 | In the corpus (MH-3400) |
+| Medical devices, list | List for 2026 | 1/26 (item 27, p. 19); earlier 18/13, 14/14, 15/15, 5/17, 14/18, 11/19, 1/22, 2/23, 16/23, 2/24 (corrected 3/24), 1/25 | In the corpus (MH-3400) |
+| Sick pay | Rulebook | 7/22 (item 390, p. 713), changes 19/23 (item 1123, p. 2758; not 17/23, MH-3400), 8/25 (item 503, p. 1036), 18/25 (item 1053, p. 2574); control 17/17 (item 747) | In the corpus (MH-3400), with the lowest-pay decision of 28. 4. 2022: 10/22 (item 478, p. 1207), not site only |
 | Rehabilitation | Rulebook | 7/21 (item 431, p. 969), changes 18/21 (p. 2234), 4/24 (p. 755, corrected 5/24) | Readable |
 | Co-financing of services | Decision | 2/24 (item 233, p. 271) | Readable |
 | Transport costs | Decision | 18/18 (p. 1926), change 2/24 (item 232) | Readable |
@@ -137,3 +137,13 @@ Searched on 2026-12-30. A survey: titles and numbers come from the gazettes' con
 - **Site only**: procedure for services in short supply (20. 6. 2025).
 - **Treatment outside the canton**: no separate act found besides the co-payment, transport and co-financing decisions.
 - **Waiting lists**: no act of the canton found. The federal rules apply where they exist; nothing further to search.
+
+## Tuzlanski kanton: co-payment, medical devices and sick pay (MH-3400)
+
+Read on 2027-01-02. Eight acts ingested by `scripts/corpus/tk_health_insurance.py` (issues, pages and notes in `tk_health_insurance_acts.json`) from the whole issues at `https://skupstinatk.gov.ba/Dokumenti/sl_novine/YYYY/`: 17/17, 7/22, 10/22, 11/22, 17/22, 10/23, 11/23, 15/23, 19/23, 2/24, 8/25, 18/25, 1/26, 3/26. SHA-256 of each file in the acts' `meta.json`.
+
+- **Every act is in the gazette.** None had to be taken from the institute's site.
+- **Later changes.** The yearly registers 2017 to 2025, the text of the issues 1/22 to 14/26 and the institute's pages name no other act on these subjects. 15/26 and later are not on the gazette's site. The text of 1/23 was not searched (`pdf_text.py` stops on that file with `StopIteration`); the register of 2023 lists nothing in it on these subjects.
+- **Annexes.** The co-payment price list and the list of devices are ruled tables, read by their lines. The text layer of 1/26 calls the table's letters white and holds rows cut off at a page's foot a second time; the recipe drops them by height (`BOTTOM`).
+- **Not ingested.** Lists of devices before 1/26 and the decree of 13/18, ended and not needed by a later act; the forms after the signatures (11/22, 11/23); the yearly agreement between the Government and the institute on the premium (co-payment decision čl. 4), which is not in the gazette under its own title.
+- **Called for, not found.** The managing board's decision on permanent medical conditions (devices decree čl. 15a st. (2), added by 3/26) is not in the issues to 14/26 or on the institute's pages.

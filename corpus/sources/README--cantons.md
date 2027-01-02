@@ -196,3 +196,4 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Kanton Sarajevo: bylaws under the veterans' law (MH-3297) | canton-sarajevo--social-protection |
 | SBK: health insurance law and bylaws ingested (MH-3394) | canton-srednjobosanski--health |
 | ŽZH: laws on the public health institute and the four health centres (MH-3395) | canton-zapadnohercegovacki--health-and-planning |
+| Tuzlanski kanton: co-payment, medical devices and sick pay (MH-3400) | canton-tuzlanski--health |
