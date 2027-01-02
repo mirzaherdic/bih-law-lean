@@ -1,0 +1,111 @@
+{
+ "act_dir": "canton-unsko-sanski/zakon-o-pruzanju-besplatne-pravne-pomoci",
+ "act": "Zakon o pružanju besplatne pravne pomoći",
+ "jurisdiction": "canton-unsko-sanski",
+ "canton_name": "Unsko-sanski",
+ "rank": "law",
+ "gazette": "Službeni glasnik Unsko-sanskog kantona 22/12, 3/16, 7/24",
+ "version": "22/12 with 3/16 and 7/24 applied here (no official consolidated text)",
+ "id": "usk-zbpp-16",
+ "module": "UskZbpp16",
+ "title": "USK Zakon o pružanju besplatne pravne pomoći čl. 13, 14, 16: free legal aid granted or refused, by status and by means",
+ "situation": {
+  "name": "Applicant16",
+  "doc": "An applicant for free legal aid, by whether the criteria of čl. 13 are met and whether the applicant is of poor means (čl. 14)."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "status",
+   "kind": "bool",
+   "name": "meets the criteria of čl. 13",
+   "evidence": {
+    "article": "čl. 13 st. 1",
+    "quote": "(1) Pravo na besplatnu pravnu pomoć na osnovu statusa ostvaruje:"
+   }
+  },
+  {
+   "field": "poor",
+   "kind": "bool",
+   "name": "of poor means, as the Institute has established",
+   "evidence": {
+    "article": "čl. 14 st. 1",
+    "quote": "ostvaruje lice lošeg imovinskog stanja kada to utvrdi nadležni organ"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Aid16",
+  "doc": "whether free legal aid is given",
+  "values": [
+   {
+    "ctor": "granted",
+    "label": "Pravo na besplatnu pravnu pomoć"
+   },
+   {
+    "ctor": "refused",
+    "label": "neće se pružiti"
+   }
+  ]
+ },
+ "domain": null,
+ "no_domain_why": "whoever has neither status nor poor means is refused (čl. 16 st. 1 a); every combination has an outcome",
+ "rules": [
+  {
+   "cite": "čl. 13 st. 1",
+   "norm": "canton-unsko-sanski/zakon-o-pruzanju-besplatne-pravne-pomoci#cl-13-1",
+   "given": [
+    [
+     "status",
+     true,
+     "na osnovu statusa"
+    ]
+   ],
+   "when": [],
+   "out": "granted",
+   "evidence": "(1) Pravo na besplatnu pravnu pomoć na osnovu statusa ostvaruje:"
+  },
+  {
+   "cite": "čl. 14 st. 1",
+   "norm": "canton-unsko-sanski/zakon-o-pruzanju-besplatne-pravne-pomoci#cl-14-1",
+   "given": [
+    [
+     "poor",
+     true,
+     "lice lošeg imovinskog stanja"
+    ]
+   ],
+   "when": [],
+   "out": "granted",
+   "evidence": "(1) Pravo na besplatnu pravnu pomoć ostvaruje lice lošeg imovinskog stanja kada to utvrdi nadležni organ."
+  },
+  {
+   "cite": "čl. 16 st. 1 tač. a",
+   "norm": "canton-unsko-sanski/zakon-o-pruzanju-besplatne-pravne-pomoci#cl-16-1-ta",
+   "given": [
+    [
+     "status",
+     false,
+     "ako nisu ispunjeni kriteriji iz člana 13. ovog zakona"
+    ]
+   ],
+   "when": [],
+   "out": "refused",
+   "evidence": "a) ako nisu ispunjeni kriteriji iz člana 13. ovog zakona"
+  }
+ ],
+ "readings": [
+  "'Kriteriji iz člana 13.' are the statuses of čl. 13, as printed; the text names čl. 13 only and not čl. 14."
+ ],
+ "outside": [
+  {
+   "article": "čl. 16 st. 1 tač. b",
+   "quote": "ako se radi o neopravdanom vođenju postupka",
+   "status": "unsupported",
+   "why": "an open term; an express limit on both grounds of čl. 13 and 14, read by hand"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

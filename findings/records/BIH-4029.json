@@ -1,0 +1,50 @@
+{
+  "id": "BIH-4029",
+  "title": "Who is of poor means in the legal aid law of Bosansko-podrinjski kanton Goražde: whoever cannot pay the costs without harm to necessary support (čl. 3 tač. d) vs whoever has no more than 35% of the average net pay per household member and no property to pay from (čl. 12 st. 1)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/13",
+      "article": "čl. 3 tač. d",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/Zakon-o-pru%C5%BEanju-besplatne-pravne-pomo%C4%87i-u-BPK.pdf",
+      "quote": "Licem lošeg imovinskog stanja smatra se lice koje, prema svom općem imovinskom stanju i stanju članova svog porodičnog domaćinstva, nema sredstava da plati punomoćnika i/ili radnje punomoćnika te troškove postupka bez štete za nužno izdržavanje sebe i članova svog porodičnog domaćinstva;"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/13",
+      "article": "čl. 12 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/Zakon-o-pru%C5%BEanju-besplatne-pravne-pomo%C4%87i-u-BPK.pdf",
+      "quote": "Licem lošeg imovinskog stanja, koje ima pravo na besplatnu pravnu pomoć, smatra se lice čiji mjesečni prihodi po članu domaćinstva ne prelaze iznos od 35% prosječne isplaćene mjesečne neto plaće zaposlenih u Federaciji Bosne i Hercegovine u prethodnoj kalendarskoj godini"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/13",
+      "article": "čl. 11 st. 2",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/Zakon-o-pru%C5%BEanju-besplatne-pravne-pomo%C4%87i-u-BPK.pdf",
+      "quote": "Pravo na besplatnu pravnu pomoć ostvaruje i lice lošeg imovinskog stanja kada to utvrdi nadležni organ."
+    }
+  ],
+  "defect": {
+    "term": "Licem lošeg imovinskog stanja",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "A person in a household with slightly more than 35% of the average net pay per member, no property, and a case with costly expert evidence cannot pay the costs without harm to necessary support: of poor means under čl. 3 tač. d, not under čl. 12 st. 1. No meaning of the term agrees with both.",
+    "reading": "The second definition speaks of a person 'koje ima pravo na besplatnu pravnu pomoć'; since čl. 11 st. 2 gives the right to whoever is of poor means, this is read as describing the same persons, not a smaller group. Both definitions are read as full ones ('smatra se'), each naming everyone of poor means, and not one as a guide to the other."
+  },
+  "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2948-legal-aid-cantons.md. Who: an applicant just above the income limit whose case is dear. čl. 11 st. 2 gives the right to aid to whoever is of poor means, and the act says twice who that is, by a test of need (čl. 3 tač. d) and by a fixed limit (čl. 12 st. 1). Čl. 13 (partial payment by an applicant whose money is not enough for the costs) shows that the act has persons between the two tests in mind. Doubts: (1) the later article may be meant as the exact measure of the general definition (lex specialis within one act), so that only the limit counts; the text has no clause to that effect, and a fixed limit leaves the general test no case of its own. (2) 'Bez štete za nužno izdržavanje' is an open term the Institute determines; where it finds that everyone above the limit can pay, nothing collides. Definitions that rest on an open term cannot be proved with BihLaw/Definitions.lean as they stand (docs/method/defects.md), so the finding may have to stay a candidate. scripts/corpus/definitions.py does not list the pair: it does not recognise either sentence as a definition of the term; found by reading. The same wording is in the sister laws of the other two cantons of MH-2948; these are separate legal orders, and nothing is compared between them.",
+  "status": "candidate",
+  "found_in": "MH-2948",
+  "found_at": "2027-01-01"
+}

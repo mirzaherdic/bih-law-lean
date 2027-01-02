@@ -1,0 +1,50 @@
+{
+  "id": "BIH-4028",
+  "title": "Who is of poor means in the legal aid law of Unsko-sanski kanton: whoever cannot pay the costs without harm to necessary support (čl. 4 st. 1 tač. f) vs whoever has no more than 25% of the average net pay per household member and no property to pay from (čl. 14 st. 2)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 22/12, 3/16, 7/24",
+      "article": "čl. 4 st. 1 tač. f",
+      "url": "https://www.zbpp-usk.ba/files/media/676e76b5160b5.pdf",
+      "quote": "Osobom lošeg imovinskog stanja smatra se osoba koja, prema svom općem imovinskom stanju i stanju članova svog porodičnog domaćinstva, nema sredstava da plati punomoćnika i/ili radnje punomoćnika, te troškove postupka, bez štete za nužno izdržavanje sebe i svoje porodice;"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 22/12, 3/16, 7/24",
+      "article": "čl. 14 st. 2",
+      "url": "https://www.zbpp-usk.ba/files/media/676e76b5160b5.pdf",
+      "quote": "Građaninom slabog imovinskog stanja se, po odredbama ovog Zakona, smatra lice čija ukupna redovna primanja i prihodi po članu domaćinstva ne prelaze iznos od 25% prosječne isplaćene mjesečne neto plaće zaposlenih u Federaciji Bosne i Hercegovine u prethodnoj kalendarskoj godini"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 22/12, 3/16, 7/24",
+      "article": "čl. 14 st. 1",
+      "url": "https://www.zbpp-usk.ba/files/media/676e76b5160b5.pdf",
+      "quote": "Pravo na besplatnu pravnu pomoć ostvaruje lice lošeg imovinskog stanja kada to utvrdi nadležni organ."
+    }
+  ],
+  "defect": {
+    "term": "lošeg imovinskog stanja",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "A person in a household with slightly more than 25% of the average net pay per member, no property, and a case with costly expert evidence cannot pay the costs without harm to necessary support: of poor means under čl. 4 st. 1 tač. f, not under čl. 14 st. 2. No meaning of the term agrees with both.",
+    "reading": "The two articles use different words, 'lošeg' in čl. 4 and in the heading and st. 1 of čl. 14, 'slabog' in čl. 14 st. 2; they are read as one term, because čl. 14 st. 1 gives the right to the person 'lošeg imovinskog stanja' and st. 2 to 4, under the same heading, say who that is. Both definitions are read as full ones ('smatra se'), each naming everyone of poor means, and not one as a guide to the other."
+  },
+  "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2948-legal-aid-cantons.md. Who: an applicant just above the income limit whose case is dear. čl. 14 st. 1 gives the right to aid to whoever is of poor means, and the act says twice who that is, by a test of need (čl. 4 st. 1 tač. f) and by a fixed limit (čl. 14 st. 2). Doubts: (1) the later article may be meant as the exact measure of the general definition (lex specialis within one act), so that only the limit counts; the text has no clause to that effect, and a fixed limit leaves the general test no case of its own. (2) 'Bez štete za nužno izdržavanje' is an open term the Institute determines; where it finds that everyone above the limit can pay, nothing collides. Definitions that rest on an open term cannot be proved with BihLaw/Definitions.lean as they stand (docs/method/defects.md), so the finding may have to stay a candidate. scripts/corpus/definitions.py does not list the pair: it does not recognise either sentence as a definition of the term; found by reading. The same wording is in the sister laws of the other two cantons of MH-2948; these are separate legal orders, and nothing is compared between them.",
+  "status": "candidate",
+  "found_in": "MH-2948",
+  "found_at": "2027-01-01"
+}

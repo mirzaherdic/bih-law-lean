@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4026",
+  "title": "Free legal aid for a person of poor means without a listed status in Unsko-sanski kanton: a right (Zakon o pružanju besplatne pravne pomoći čl. 14 st. 1) vs refusal of everyone who does not meet the criteria of čl. 13 (čl. 16 st. 1 a)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 22/12, 3/16, 7/24",
+      "article": "čl. 14 st. 1",
+      "url": "https://www.zbpp-usk.ba/files/media/676e76b5160b5.pdf",
+      "quote": "Pravo na besplatnu pravnu pomoć ostvaruje lice lošeg imovinskog stanja kada to utvrdi nadležni organ."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 22/12, 3/16, 7/24",
+      "article": "čl. 16 st. 1 tač. a",
+      "url": "https://www.zbpp-usk.ba/files/media/676e76b5160b5.pdf",
+      "quote": "Besplatnu pravnu pomoć podnosiocu zahtjeva neće se pružiti ili će biti uskraćena: … ako nisu ispunjeni kriteriji iz člana 13. ovog zakona"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 22/12, 3/16, 7/24",
+      "article": "čl. 13 st. 1",
+      "url": "https://www.zbpp-usk.ba/files/media/676e76b5160b5.pdf",
+      "quote": "Pravo na besplatnu pravnu pomoć na osnovu statusa ostvaruje:"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2948-legal-aid-cantons.md. Addressee: the Institute deciding a request. Čl. 13 gives the right by status (welfare beneficiary, lowest pension, victim of violence …), čl. 14 st. 1 by poor means, as a ground of its own with its own heading. Čl. 16 st. 1 a) has the Institute refuse aid 'ako nisu ispunjeni kriteriji iz člana 13.', and names čl. 13 only. Witness: an unemployed person with no income and no property, in none of the groups of čl. 13: čl. 14 gives the right, čl. 16 st. 1 a) orders refusal. Found by the schedule usk-zbpp-16 and by reading. Priority: one act, and both texts are of 22/12 (7/24 only replaced the list of čl. 13). The conditions cross: čl. 16 covers everyone without a status, čl. 14 also covers poor persons with one, so neither is special. Doubts: the missing 'i 14.' is very probably a slip, and as written čl. 16 would leave čl. 14 no effect except for those who already have a status, which speaks for reading 'kriteriji' as those of čl. 13 or 14; čl. 16 st. 6 speaks of 'kriterija iz ovog zakona'. No clause says so. The number is no wrong reference in the linter's sense: čl. 13 exists and lays down criteria. Text: no official consolidated text; the Institute's gazette pages with 3/16 and 7/24 applied.",
+  "status": "candidate",
+  "found_in": "MH-2948",
+  "found_at": "2027-01-01"
+}

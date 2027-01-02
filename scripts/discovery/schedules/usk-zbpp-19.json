@@ -1,0 +1,83 @@
+{
+ "act_dir": "canton-unsko-sanski/zakon-o-pruzanju-besplatne-pravne-pomoci",
+ "act": "Zakon o pružanju besplatne pravne pomoći",
+ "jurisdiction": "canton-unsko-sanski",
+ "canton_name": "Unsko-sanski",
+ "rank": "law",
+ "gazette": "Službeni glasnik Unsko-sanskog kantona 22/12, 3/16, 7/24",
+ "version": "22/12 with 3/16 and 7/24 applied here (no official consolidated text)",
+ "id": "usk-zbpp-19",
+ "module": "UskZbpp19",
+ "title": "USK Zakon o pružanju besplatne pravne pomoći čl. 16 st. 4 and 19 st. 2: appeal against the director's decision, by its ground",
+ "situation": {
+  "name": "Decision19",
+  "doc": "A decision of the head of the Institute on a request or on the withdrawal of granted aid, by whether it refuses or withdraws aid on a ground of čl. 16 st. 1 or 2."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "ground16",
+   "kind": "bool",
+   "name": "a decision that refuses or withdraws aid on a ground of čl. 16",
+   "evidence": {
+    "article": "čl. 16 st. 3",
+    "quote": "U slučaju iz stava (1) i (2) ovog člana, direktor Zavoda će rješenjem odbiti ili uskratiti dalje pružanje pravne pomoći."
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Appeal19",
+  "doc": "whether an appeal lies",
+  "values": [
+   {
+    "ctor": "open",
+    "label": "ima pravo uložiti žalbu"
+   },
+   {
+    "ctor": "barred",
+    "label": "nije dopuštena žalba"
+   }
+  ]
+ },
+ "domain": null,
+ "no_domain_why": "čl. 19 st. 2 covers every decision of st. 1",
+ "rules": [
+  {
+   "cite": "čl. 16 st. 4",
+   "norm": "canton-unsko-sanski/zakon-o-pruzanju-besplatne-pravne-pomoci#cl-16-4",
+   "given": [
+    [
+     "ground16",
+     true,
+     "Rješenja iz stava (3) ovog člana"
+    ]
+   ],
+   "when": [],
+   "out": "barred",
+   "evidence": "Rješenja iz stava (3) ovog člana su konačna i protiv njih nije dopuštena žalba"
+  },
+  {
+   "cite": "čl. 19 st. 2",
+   "norm": "canton-unsko-sanski/zakon-o-pruzanju-besplatne-pravne-pomoci#cl-19-2",
+   "given": [],
+   "when": [],
+   "out": "open",
+   "evidence": "Protiv rješenja iz stava (1) ovog člana korisnik ima pravo uložiti žalbu"
+  }
+ ],
+ "readings": [
+  "The decision of čl. 16 st. 3 is read as one of those of čl. 19 st. 1: the same head of the Institute decides 'o zahtjevu' and 'o otkazivanju odobrene pravne pomoći'.",
+  "'Korisnik' in čl. 19 st. 2 is read as the addressee of the decision, as čl. 19 st. 1 also covers the decision that refuses a request."
+ ],
+ "outside": [
+  {
+   "article": "čl. 20 st. 3",
+   "quote": "primjenjuju se odredbe člana 19.ovog zakona",
+   "status": "unsupported",
+   "why": "a reference to the whole of čl. 19, no outcome of its own"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

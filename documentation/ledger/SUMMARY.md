@@ -12,15 +12,15 @@ Acts: 1718 (1137 with extracted norms). Techniques: 10. Pairs: 17180.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 23 | 581 | 304 | 301 | 4 | 0 | 2 | 503 | 1209 |
-| finite_case | 16 | 581 | 362 | 209 | 31 | 134 | 345 | 40 | 1168 |
-| threshold_grid | 30 | 581 | 369 | 223 | 58 | 197 | 236 | 24 | 1203 |
-| dead_rule | 21 | 581 | 258 | 268 | 0 | 0 | 10 | 580 | 1128 |
-| impossible_duty | 22 | 581 | 258 | 278 | 0 | 0 | 12 | 567 | 1139 |
-| definition_defect | 19 | 0 | 841 | 92 | 0 | 0 | 114 | 652 | 952 |
-| gap | 22 | 581 | 261 | 365 | 0 | 0 | 17 | 472 | 1229 |
-| temporal_scope | 23 | 581 | 256 | 434 | 3 | 0 | 33 | 388 | 1294 |
-| joint_compliance | 14 | 581 | 367 | 95 | 9 | 50 | 593 | 9 | 1057 |
+| semantic | 23 | 581 | 301 | 301 | 4 | 0 | 2 | 506 | 1206 |
+| finite_case | 16 | 581 | 359 | 212 | 31 | 134 | 345 | 40 | 1168 |
+| threshold_grid | 30 | 581 | 366 | 226 | 58 | 197 | 236 | 24 | 1203 |
+| dead_rule | 21 | 581 | 255 | 268 | 0 | 0 | 10 | 583 | 1125 |
+| impossible_duty | 22 | 581 | 255 | 278 | 0 | 0 | 12 | 570 | 1136 |
+| definition_defect | 19 | 0 | 838 | 92 | 0 | 0 | 114 | 655 | 949 |
+| gap | 22 | 581 | 258 | 365 | 0 | 0 | 17 | 475 | 1226 |
+| temporal_scope | 23 | 581 | 253 | 434 | 3 | 0 | 33 | 391 | 1291 |
+| joint_compliance | 14 | 581 | 364 | 95 | 9 | 50 | 596 | 9 | 1054 |
 | amendment_regression | 3 | 0 | 536 | 3 | 0 | 170 | 963 | 43 | 542 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 1718 (1137 with extracted norms). Techniques: 10. Pairs: 17180.
 | health | 17 | 600 | 191 | 124 | 7 | 32 | 153 | 206 | 932 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 56 | 82 | 74 | 0 | 8 | 40 | 52 | 220 |
-| other | 112 | 2048 | 2344 | 990 | 47 | 250 | 1300 | 1879 | 5494 |
+| other | 112 | 2048 | 2317 | 996 | 47 | 250 | 1303 | 1897 | 5473 |
 | pensions | 0 | 152 | 57 | 42 | 0 | 20 | 15 | 14 | 251 |
 | procurement | 0 | 16 | 62 | 140 | 0 | 15 | 36 | 71 | 218 |
 | property | 15 | 0 | 76 | 119 | 4 | 23 | 60 | 93 | 210 |
@@ -49,13 +49,13 @@ Acts: 1718 (1137 with extracted norms). Techniques: 10. Pairs: 17180.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 12 | 88 | 208 | 86 | 10 | 33 | 82 | 211 | 394 |
 | canton-10 | 7 | 360 | 81 | 48 | 9 | 16 | 106 | 133 | 496 |
-| canton-bosansko-podrinjski | 3 | 144 | 92 | 53 | 10 | 11 | 66 | 81 | 292 |
-| canton-hercegovacko-neretvanski | 9 | 72 | 51 | 33 | 2 | 18 | 57 | 68 | 165 |
+| canton-bosansko-podrinjski | 3 | 144 | 83 | 55 | 10 | 11 | 67 | 87 | 285 |
+| canton-hercegovacko-neretvanski | 9 | 72 | 42 | 35 | 2 | 18 | 58 | 74 | 158 |
 | canton-posavski | 0 | 112 | 66 | 49 | 6 | 13 | 77 | 147 | 227 |
 | canton-sarajevo | 0 | 176 | 223 | 56 | 6 | 27 | 84 | 108 | 455 |
 | canton-srednjobosanski | 3 | 256 | 69 | 104 | 5 | 16 | 115 | 132 | 432 |
 | canton-tuzlanski | 0 | 120 | 65 | 32 | 11 | 17 | 66 | 149 | 217 |
-| canton-unsko-sanski | 0 | 80 | 65 | 84 | 5 | 19 | 85 | 132 | 229 |
+| canton-unsko-sanski | 0 | 80 | 56 | 86 | 5 | 19 | 86 | 138 | 222 |
 | canton-zapadnohercegovacki | 19 | 304 | 79 | 88 | 3 | 34 | 141 | 162 | 490 |
 | canton-zenicko-dobojski | 3 | 168 | 84 | 35 | 8 | 19 | 71 | 122 | 290 |
 | fbih | 69 | 936 | 779 | 580 | 16 | 122 | 499 | 739 | 2364 |
@@ -161,6 +161,7 @@ Acts: 1718 (1137 with extracted norms). Techniques: 10. Pairs: 17180.
 | `canton-bosansko-podrinjski/zakon-o-predskolskom-odgoju-i-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira` | searched | limited | limited | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | pending |
+| `canton-bosansko-podrinjski/zakon-o-pruzanju-besplatne-pravne-pomoci` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju` | partial | limited | limited | partial | partial | not_applicable | partial | searched | not_applicable | pending |
 | `canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde` | partial | unsupported | unsupported | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju` | partial | limited | limited | partial | partial | not_applicable | partial | searched | not_applicable | not_applicable |
@@ -178,6 +179,7 @@ Acts: 1718 (1137 with extracted norms). Techniques: 10. Pairs: 17180.
 | `canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | unsupported | not_applicable |
 | `canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju` | searched | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | not_applicable | pending |
 | `canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | unsupported | pending |
+| `canton-hercegovacko-neretvanski/zakon-o-pruzanju-besplatne-pravne-pomoci` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | partial | unsupported |
 | `canton-hercegovacko-neretvanski/zakon-o-ugostiteljskoj-djelatnosti` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
 | `canton-hercegovacko-neretvanski/zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona` | partial | unsupported | limited | partial | partial | searched | partial | partial | not_applicable | pending |
@@ -333,6 +335,7 @@ Acts: 1718 (1137 with extracted norms). Techniques: 10. Pairs: 17180.
 | `canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu` | searched | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
+| `canton-unsko-sanski/zakon-o-pruzanju-besplatne-pravne-pomoci` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-srednjem-obrazovanju` | searched | not_applicable | searched | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | unsupported |
@@ -1256,6 +1259,7 @@ Acts: 1718 (1137 with extracted norms). Techniques: 10. Pairs: 17180.
 - `documentation/screening/mh-2878.json (MH-2878)`
 - `documentation/screening/mh-2890.json (MH-2890)`
 - `documentation/screening/mh-2904.json (MH-2904)`
+- `documentation/screening/mh-2948.json (MH-2948)`
 - `documentation/screening/mh-2951.json (MH-2951)`
 - `documentation/screening/mh-2998.json (MH-2998)`
 - `documentation/screening/mh-2999.json (MH-2999)`
@@ -1377,4 +1381,4 @@ Acts: 1718 (1137 with extracted norms). Techniques: 10. Pairs: 17180.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3476.
+Findings named by `searched` entries (new or related): 3490.

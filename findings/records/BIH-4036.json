@@ -1,0 +1,67 @@
+{
+  "id": "BIH-4036",
+  "title": "Proof of a status for free legal aid in Unsko-sanski kanton: the applicant encloses it (Zakon o pružanju besplatne pravne pomoći čl. 17 st. 1) vs a party may not be required to obtain public documents on facts in official records (FBiH Zakon o upravnom postupku čl. 158 st. 4, 14)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 22/12, 3/16, 7/24",
+      "article": "čl. 17 st. 1",
+      "url": "https://www.zbpp-usk.ba/files/media/676e76b5160b5.pdf",
+      "quote": "uz priložene dokaze o ispunjavanju uslova propisanih ovim zakonom, podnosi se nadležnom organu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 22/12, 3/16, 7/24",
+      "article": "čl. 13 st. 1 tač. a",
+      "url": "https://www.zbpp-usk.ba/files/media/676e76b5160b5.pdf",
+      "quote": "korisnik stalne novčane pomoći ostvarene prema propisu o socijalnoj zaštiti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 14",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2948-legal-aid-cantons.md. Who: the Institute and an applicant whose right rests on a status another body has recognised and keeps on record. Witness: a beneficiary of permanent social assistance, on the records of the centre for social work, files a request without the certificate and does not have it. The cantonal law has the request filed with the proofs enclosed; ZUP forbids requiring the party to obtain such a document and has the body obtain the data itself. The shape of BIH-1575 and BIH-2315 (both certified) and BIH-1191. Priority: a cantonal law against a federal law; only a special federal law may depart from ZUP (čl. 2). Doubts: (1) the cantonal article puts the proof on the applicant; that the Institute must require it is an inference, weaker than in BIH-1575, where the rulebook names the documents, because the law says only dokazi. Where the proof may come from anyone, an Institute that obtains it keeps both. (2) Čl. 158 st. 4 speaks of obtaining ('pribavljaju'): an applicant who already holds the document is outside it. (3) čl. 18 st. 2 has other bodies give the Institute their data, but only on the facts in the statement of means, so it does not reach a status. (4) The decision is made 'u skladu' with the federal law on administrative procedure; this may be read as letting ZUP govern the proof too.",
+  "status": "candidate",
+  "found_in": "MH-2948",
+  "found_at": "2027-01-01"
+}

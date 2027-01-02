@@ -1,0 +1,254 @@
+{
+ "issue": "MH-2948",
+ "kind": "sweep",
+ "title": "Free legal aid laws of Unsko-sanski, Bosansko-podrinjski and Hercegovačko-neretvanski kanton: within themselves and against the FBiH procedure laws and the law on advocates",
+ "date": "2027-01-01",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-pruzanju-besplatne-pravne-pomoci",
+   "fingerprint": "24e8418e1224dce177a7d91d41754844ea9438d275730541a48ed49882377fb0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-pruzanju-besplatne-pravne-pomoci",
+   "fingerprint": "737a2207f88423c9cc08df63b29d0bcb62905020fa02494e716ff0b807d36293",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-pruzanju-besplatne-pravne-pomoci",
+   "fingerprint": "0ab4408235219340b25c2a13d82fa590c1f5fcca911f22487673c0f5a9e016bd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "every article of the three laws",
+     "FBiH ZKP čl. 5, 53-64, 199-205",
+     "FBiH ZZPDM čl. 77, 115 and its other paragraphs on counsel and costs",
+     "FBiH ZPP čl. 300-312, 383-404",
+     "FBiH Zakon o advokaturi čl. 1-28",
+     "FBiH ZUP čl. 1-3, 11, 12, 14, 158, 216, 221-228, 244"
+    ],
+    "note": "Each law read whole, within itself and against the listed federal provisions; the pairs read and dropped are in the note. Three leads on other acts (pay, municipal finance, party membership) are named there and were not searched.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4025",
+     "BIH-4026",
+     "BIH-4027",
+     "BIH-4031",
+     "BIH-4032",
+     "BIH-4033",
+     "BIH-4034",
+     "BIH-4035",
+     "BIH-4036",
+     "BIH-4037",
+     "BIH-4038"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2948-legal-aid-cantons.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK čl. 13 st. 1, 14 st. 1, 16 st. 1 a)",
+     "USK čl. 16 st. 4, 19 st. 2"
+    ],
+    "note": "Status and means; the ground of the decision. The second overlap is settled by lex specialis on the schedule's reading of 'korisnik' and open on the other.",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-pruzanju-besplatne-pravne-pomoci"
+    ],
+    "related": [
+     "BIH-4025",
+     "BIH-4026"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/usk-zbpp-16.json",
+     "scripts/discovery/schedules/usk-zbpp-19.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2948-legal-aid-cantons.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only usk-zbpp-16 usk-zbpp-19"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "BPK čl. 19, 20, 22"
+    ],
+    "note": "Outcome of the case and change of means against the duty to return the cost.",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-pruzanju-besplatne-pravne-pomoci"
+    ],
+    "related": [
+     "BIH-4031"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bpk-zbpp-20.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2948-legal-aid-cantons.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bpk-zbpp-20"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "HNK čl. 20, 21, 23"
+    ],
+    "note": "Outcome of the case and change of means against the duty to return the cost.",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-pruzanju-besplatne-pravne-pomoci"
+    ],
+    "related": [
+     "BIH-4032"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/hnk-zbpp-21.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2948-legal-aid-cantons.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only hnk-zbpp-21"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK čl. 7, 8, 14 st. 2 to 4, 16 st. 1 b), c), 36, 37",
+     "BPK čl. 6, 7, 12, 14, 28, 29",
+     "HNK čl. 6, 7, 11, 13, 15, 30, 31"
+    ],
+    "note": "Lists with written exceptions, references to other laws, and grounds that rest on open terms (neopravdano vođenje postupka, zloupotreba, sredstva za nužno izdržavanje). Read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK čl. 14 st. 2",
+     "BPK čl. 12 st. 1",
+     "HNK čl. 13 st. 1"
+    ],
+    "note": "The limit is a share (25, 35, 40%) of an average pay published each year, a computed value; each law has one such limit. Read by hand against the general definition (BIH-4028 to 4030)."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK čl. 19, 26, 29, 31, 37",
+     "BPK čl. 17, 25, 29, 44",
+     "HNK čl. 18, 26, 31, 50"
+    ],
+    "note": "Single time limits and years of work, no two thresholds on one measure within a law. The pairs with the federal acts (eight and 15 days, three years) lie in two legal orders, which a schedule does not take; read by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every article of the three laws"
+    ],
+    "note": "Read for conditions that cannot hold together. The 30 days after the mandate is given up (USK čl. 37 st. 2, BPK čl. 29 st. 2, HNK čl. 31 st. 2) are oddly limited as printed, but the rule keeps cases.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2948-legal-aid-cantons.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every article of the three laws"
+    ],
+    "note": "Read for duties that depend on a later document or a time limit already past: the enclosures of a request, the times for deciding, the rulebooks and the reports. None found.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2948-legal-aid-cantons.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK čl. 3, 4, 10, 14",
+     "BPK čl. 2, 3, 9, 12",
+     "HNK čl. 2, 3, 9, 13"
+    ],
+    "note": "The run lists one circle (legal aid and the body that gives it: harmless) and six pairs of one term in one scope: 'korisnik' (the later article says under which conditions; USK 'građanin' is used for a person) and 'pravo na besplatnu pravnu pomoć' (the earlier article adds what the right covers), no defect. It does not list the two definitions of poor means, found by reading.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4028",
+     "BIH-4029",
+     "BIH-4030"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2948-legal-aid-cantons.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-pruzanju-besplatne-pravne-pomoci corpus/canton-bosansko-podrinjski/zakon-o-pruzanju-besplatne-pravne-pomoci corpus/canton-hercegovacko-neretvanski/zakon-o-pruzanju-besplatne-pravne-pomoci"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 1, 13-24",
+     "BPK čl. 1, 11-22",
+     "HNK čl. 1, 11-23"
+    ],
+    "note": "Read from the scope articles: whoever has neither status nor poor means is refused, and every decision has a remedy or an administrative dispute. The articles USK deleted in 2016 (partial payment, costs after success or loss) leave the general rule that aid is free (čl. 6) and čl. 22, no case without an outcome. ZUP applies besides.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2948-legal-aid-cantons.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 48, 3/16 čl. 9, 7/24 čl. 1 (čl. 13)",
+     "BPK čl. 43-45",
+     "HNK čl. 51, 3/26 čl. 1-6"
+    ],
+    "note": "The laws of USK and HNK apply from the day the institute began to work, a date not found; 3/16, 7/24 and 3/26 changed single articles without a transitional clause. In each pair within a law both texts are in force today, and no collision turns on a date.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2948-legal-aid-cantons.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No quotas, shares of one whole or composition rules in the three laws."
+   }
+  ]
+ }
+}

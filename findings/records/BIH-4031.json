@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4031",
+  "title": "Cost of free legal aid in Bosansko-podrinjski kanton Goražde when the means improved during the proceedings and the case was then lost: the beneficiary returns it (Zakon o pružanju besplatne pravne pomoći čl. 20 st. 1) vs does not have to (the same law, čl. 22)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/13",
+      "article": "čl. 20 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/Zakon-o-pru%C5%BEanju-besplatne-pravne-pomo%C4%87i-u-BPK.pdf",
+      "quote": "korisnik je dužan vratiti u Budžet Kantona sredstva utrošena na pružanje pravne pomoći, o čemu se donosi posebno rješenje."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/13",
+      "article": "čl. 22",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/Zakon-o-pru%C5%BEanju-besplatne-pravne-pomo%C4%87i-u-BPK.pdf",
+      "quote": "Kada korisnik izgubi spor za čije vođenje mu je odobrena besplatna pravna pomoć, nije dužan nadoknaditi troškove pravne pomoći."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2948-legal-aid-cantons.md. Who: a beneficiary of legal aid and the Institute that decides on the return of its cost. čl. 20 st. 1 orders the return where aid is cancelled for abuse during the proceedings, or the means of the beneficiary or the household have changed so that the costs can be returned. čl. 22 frees whoever loses the case from paying the costs of the legal aid, without an exception. Witness: a beneficiary inherits money during a lawsuit, does not pay at once, and loses the case: under čl. 20 st. 1 the cost of the aid is owed, under čl. 22 it is not. Found by the schedule bpk-zbpp-20 and by reading. Priority: one act, one date; the conditions (means changed or abuse; case lost) cross, so neither is special. Doubts: (1) čl. 22 may only complete čl. 19, which has the winner return the aid out of the costs awarded: then it says that losing gives no ground of return, and leaves the ground of čl. 20 st. 1 alone. Its words are general and no clause says so. (2) čl. 20 st. 1 speaks of a decision made during the proceedings, čl. 22 of their end: a debt already fixed by a final decision may be untouched by the later loss. The witness has the change established during the proceedings and the decision made after the loss, or still unpaid. Unsko-sanski kanton had the same pair and deleted its article on the lost case in 2016 (3/16 čl. 7).",
+  "status": "candidate",
+  "found_in": "MH-2948",
+  "found_at": "2027-01-01"
+}

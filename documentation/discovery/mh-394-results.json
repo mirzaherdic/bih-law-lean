@@ -3768,6 +3768,109 @@
       "known": []
     },
     {
+      "id": "bpk-zbpp-20",
+      "title": "BPK Zakon o pružanju besplatne pravne pomoći čl. 19, 20, 22: whether the beneficiary returns the cost of the aid, by the outcome of the case and a change of means",
+      "module": "BihLaw.Discovery.BpkZbpp20",
+      "rules": 3,
+      "features": [
+        {
+          "field": "lost",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 22"
+        },
+        {
+          "field": "changed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 20 st. 1"
+        },
+        {
+          "field": "won",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 19 st. 1"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 20 st. 2",
+          "status": "unsupported",
+          "why": "a reference to the article on decisions, no outcome of its own"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 20 st. 1",
+                "čl. 22"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "lost": true,
+                  "changed": true,
+                  "won": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "lost": false,
+                  "changed": true,
+                  "won": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "lost": true,
+                  "changed": false,
+                  "won": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4031",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bpk-zds-50",
       "title": "BPK Goražde Zakon o državnoj službi čl. 50 st. 1, 5: on which list of grounds a civil servant's unpaid leave may be granted, by its length",
       "module": "BihLaw.Discovery.BpkZds50",
@@ -26847,6 +26950,109 @@
       "known": []
     },
     {
+      "id": "hnk-zbpp-21",
+      "title": "HNK Zakon o pružanju besplatne pravne pomoći čl. 20, 21, 23: whether the beneficiary returns the cost of the aid, by the outcome of the case and a change of means",
+      "module": "BihLaw.Discovery.HnkZbpp21",
+      "rules": 3,
+      "features": [
+        {
+          "field": "lost",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 23"
+        },
+        {
+          "field": "changed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 21 st. 1"
+        },
+        {
+          "field": "won",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 20 st. 1"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 21 st. 2",
+          "status": "unsupported",
+          "why": "a reference to the article on decisions, no outcome of its own"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 21 st. 1",
+                "čl. 23"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "lost": true,
+                  "changed": true,
+                  "won": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "lost": false,
+                  "changed": true,
+                  "won": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "lost": true,
+                  "changed": false,
+                  "won": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4032",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "hnk-zg-17",
       "title": "HNK Zakon o gradnji čl. 17 st. 2 and 4, čl. 20 st. 4: who may carry out the professional supervision of the building of a small residential building that an engineer builds for his or her own needs, by the engineer's years of experience in the profession",
       "module": "BihLaw.Discovery.HnkZg17",
@@ -46147,6 +46353,170 @@
           "verdict": "genuine"
         }
       ]
+    },
+    {
+      "id": "usk-zbpp-16",
+      "title": "USK Zakon o pružanju besplatne pravne pomoći čl. 13, 14, 16: free legal aid granted or refused, by status and by means",
+      "module": "BihLaw.Discovery.UskZbpp16",
+      "rules": 3,
+      "features": [
+        {
+          "field": "status",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 13 st. 1"
+        },
+        {
+          "field": "poor",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 14 st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 16 st. 1 tač. b",
+          "status": "unsupported",
+          "why": "an open term; an express limit on both grounds of čl. 13 and 14, read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 14 st. 1",
+                "čl. 16 st. 1 tač. a"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "status": false,
+                  "poor": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 3,
+                "features": {
+                  "status": true,
+                  "poor": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "status": false,
+                  "poor": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4026",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "usk-zbpp-19",
+      "title": "USK Zakon o pružanju besplatne pravne pomoći čl. 16 st. 4 and 19 st. 2: appeal against the director's decision, by its ground",
+      "module": "BihLaw.Discovery.UskZbpp19",
+      "rules": 2,
+      "features": [
+        {
+          "field": "ground16",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 16 st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 20 st. 3",
+          "status": "unsupported",
+          "why": "a reference to the whole of čl. 19, no outcome of its own"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 16 st. 4",
+                "čl. 19 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "ground16": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 16 st. 4",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "ground16": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4025",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
     },
     {
       "id": "usk-zds-52",

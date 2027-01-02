@@ -1,0 +1,130 @@
+{
+ "act_dir": "canton-hercegovacko-neretvanski/zakon-o-pruzanju-besplatne-pravne-pomoci",
+ "act": "Zakon o pružanju besplatne pravne pomoći",
+ "jurisdiction": "canton-hercegovacko-neretvanski",
+ "canton_name": "Hercegovačko-neretvanski",
+ "rank": "law",
+ "gazette": "Službene novine Hercegovačko-neretvanskog kantona 7/13, 3/26",
+ "version": "7/13 with 3/26 applied here (no official consolidated text)",
+ "id": "hnk-zbpp-21",
+ "module": "HnkZbpp21",
+ "title": "HNK Zakon o pružanju besplatne pravne pomoći čl. 20, 21, 23: whether the beneficiary returns the cost of the aid, by the outcome of the case and a change of means",
+ "situation": {
+  "name": "Return21",
+  "doc": "A beneficiary of free legal aid, by whether the case was lost and whether the aid was cancelled for abuse or the means changed during the proceedings."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "lost",
+   "kind": "bool",
+   "name": "the case was lost",
+   "evidence": {
+    "article": "čl. 23",
+    "quote": "Kada korisnik izgubi spor za čije vođenje mu je odobrena besplatna pravna pomoć"
+   }
+  },
+  {
+   "field": "changed",
+   "kind": "bool",
+   "name": "aid cancelled for abuse, or means changed so that the costs can be returned",
+   "evidence": {
+    "article": "čl. 21 st. 1",
+    "quote": "Kada se u toku postupka donese rješenje o otkazivanju besplatne pravne pomoći zbog zloupotrebe prava na besplatnu pravnu pomoć ili se utvrdi da su se finansijske prilike korisnika ili članova njegovog porodičnog domaćinstva bitno izmijenile"
+   }
+  },
+  {
+   "field": "won",
+   "kind": "bool",
+   "name": "the case was won, wholly or in part, and costs were awarded",
+   "evidence": {
+    "article": "čl. 20 st. 1",
+    "quote": "Kada je korisnik potpuno ili djelimično uspio u postupku i dosuđeni mu troškovi postupka"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Pay21",
+  "doc": "whether the beneficiary has to pay for the aid",
+  "values": [
+   {
+    "ctor": "pays",
+    "label": "dužan vratiti",
+    "spellings": [
+     "dužan vratiti",
+     "dužan je da vrati"
+    ]
+   },
+   {
+    "ctor": "free",
+    "label": "nije dužan nadoknaditi"
+   }
+  ]
+ },
+ "domain": null,
+ "no_domain_why": "the acts say when the beneficiary pays and that the loser does not; a case neither won nor lost (a settlement) falls under the general rule that the aid is free (čl. 5 st. 4)",
+ "rules": [
+  {
+   "cite": "čl. 20 st. 1",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-pruzanju-besplatne-pravne-pomoci#cl-20-1",
+   "given": [
+    [
+     "won",
+     true,
+     "uspio u postupku i dosuđeni mu troškovi postupka"
+    ],
+    [
+     "lost",
+     false,
+     "potpuno ili djelimično uspio u postupku"
+    ]
+   ],
+   "when": [],
+   "out": "pays",
+   "evidence": "Kada je korisnik potpuno ili djelimično uspio u postupku i dosuđeni mu troškovi postupka, na zahtjev nadležnog organa dužan je da vrati u budžet Kantona"
+  },
+  {
+   "cite": "čl. 21 st. 1",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-pruzanju-besplatne-pravne-pomoci#cl-21-1",
+   "given": [
+    [
+     "changed",
+     true,
+     "bitno izmijenile"
+    ]
+   ],
+   "when": [],
+   "out": "pays",
+   "evidence": "(1) Kada se u toku postupka donese rješenje o otkazivanju besplatne pravne pomoći zbog zloupotrebe prava na besplatnu pravnu pomoć ili se utvrdi da su se finansijske prilike korisnika ili članova njegovog porodičnog domaćinstva bitno izmijenile tako da je isti u mogućnosti potpuno ili djelimično vratiti troškove za pruženu pravnu pomoć, korisnik je dužan vratiti u budžet Kantona sredstva utrošena na pružanje pravne pomoći, o čemu se donosi posebno rješenje."
+  },
+  {
+   "cite": "čl. 23",
+   "norm": "canton-hercegovacko-neretvanski/zakon-o-pruzanju-besplatne-pravne-pomoci#cl-23",
+   "given": [
+    [
+     "lost",
+     true,
+     "Kada korisnik izgubi spor"
+    ]
+   ],
+   "when": [],
+   "out": "free",
+   "evidence": "Kada korisnik izgubi spor za čije vođenje mu je odobrena besplatna pravna pomoć, nije dužan nadoknaditi troškove pravne pomoći."
+  }
+ ],
+ "readings": [
+  "'Izgubi spor' is losing it wholly; who succeeds in part has succeeded 'djelimično' and falls under the article on success.",
+  "'Troškove pravne pomoći' (čl. 23) and 'sredstva utrošena na pružanje pravne pomoći' (čl. 21) are the same money: both are what the aid cost the canton."
+ ],
+ "outside": [
+  {
+   "article": "čl. 21 st. 2",
+   "quote": "Na rješenje iz stava (1) ovog člana primjenjuju se odredbe člana 18. ovog Zakona.",
+   "status": "unsupported",
+   "why": "a reference to the article on decisions, no outcome of its own"
+  }
+ ],
+ "variants": [],
+ "known": []
+}
