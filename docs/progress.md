@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3691 · Posavina law and decree on officials' property: BIH-4262 (limitation), BIH-4264 (relatives' data on the web, two open terms) and BIH-4265 (relative's tax data) proved once; cross-check filed
 - 2027-01-02 · MH-3687 · Certify, Tier 2 personal data: BIH-4250 to 4253 (Kanton Sarajevo officials' property: fines, limitation, delivery, electronic form) proved once; BIH-4252 narrowed to a day of receipt not proved, after U-18/22
 - 2027-01-02 · MH-3684 · Prison house rules of Sarajevo and Zenica against the FBiH law on the execution of sanctions: BIH-4237, 4238, 4239 and 4241 proved once, BIH-4240 rejected (the patients' law has the same duty to follow a therapy)
 - 2027-01-02 · MH-3676 · RS confiscated property rulebooks: BIH-4201 and BIH-4203 proved once; BIH-4200 and BIH-4202 rejected with theorems

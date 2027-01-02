@@ -42,8 +42,26 @@
       "quote": "podaci moraju biti primjereni, relevantni i ograničeni na ono što je neophodno u odnosu na svrhe za koje se obrađuju"
     }
   ],
-  "explanation": "The data of čl. 8 and 17 go on the web page, and those include the name of each close relative (also a child, čl. 4 tač. d) and the relative's savings, debts and property. Only the personal number is kept back (čl. 17 st. 1 tač. c); the law of Zenica-Doboj Canton, by contrast, leaves the relatives' property out (čl. 22 st. 2). Under the state law the Office may publish only what the purpose needs (čl. 3 of the law: the principles of čl. 2, transparency, integrity of the office, prevention of corruption and unlawful enrichment). Where publishing a relative's name beside his or her savings is not necessary for that, because the Office can check the data without it, publishing breaks the state law and holding back breaks the cantonal one. Necessity is an open term, decided by the controller and on supervision by the Agency under court review: if publication is found necessary, nothing collides. Doubts: (1) the legislature itself may have judged the publication necessary; but a special law may restrict čl. 7 only as far as the measure is necessary and proportionate (čl. 25 st. 1), so the same question returns; (2) čl. 20 st. 3 speaks of publishing where the property of the official is; it says how that is shown, not that nothing else is published; (3) čl. 17 st. 3 processes Register data under the data protection law; it does not say that čl. 20 st. 4 gives way, but a court may read it so, which would settle the case. Dates: the processing begins in 2027, after the state law began to apply in October 2025 (čl. 120), so the time of čl. 116 st. 2 for processing already begun does not help; čl. 116 st. 1 tells lawmakers to align other laws and does not suspend čl. 7. Same pattern as BIH-4040 (Tuzla Canton). The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+  "explanation": "Proved once in MH-3691 (BihLaw.Findings.Bih4264.conflict), on two open terms. A municipal councillor takes office in February 2027 and declares, separately, the savings of a mother who lives on her own. The data of čl. 8 and 17 go on the web page, and those include the name of each close relative (also a child, čl. 4 tač. d) and the relative's savings, debts and property; only the personal number is kept back (čl. 17 st. 1 tač. c). The law of Zenica-Doboj Canton, by contrast, leaves the relatives' property out (čl. 22 st. 2). Under the state law the Office may publish only what the purpose needs (čl. 3 of the cantonal law: transparency, integrity of the office, prevention of corruption and unlawful enrichment). If naming the mother beside her savings is not necessary for that, because the Office can check the data without it, publishing breaks the state law and holding back breaks the cantonal one. Nothing collides if the publication is necessary (no_collision_if_necessary), nor if the cantonal law is a restriction of čl. 7 that čl. 25 st. 1 admits (no_collision_if_restriction); both are judgments for the Agency and the courts. Doubts: (1) the main one: čl. 17 st. 3 of the cantonal law has 'svaka obrada osobnih podataka iz Registra' done in accordance with the state data protection law, and publishing is processing. If these words make čl. 20 st. 4 give way, the pair is settled (settled_if_processing_clause_orders), and the official's own data would still be published; if they only repeat that the state law binds, the conflict stands. No clause decides. (2) Čl. 20 st. 3 speaks of publishing where the official's property is; were that all that has to be published, nothing would collide (no_collision_if_places_only), but st. 4 names all data of čl. 8 and 17. (3) The legislature may have judged the publication necessary; that is the question of čl. 25 st. 1. Dates: the processing begins in 2027, after the state law began to apply in October 2025 (čl. 120), so the time of čl. 116 st. 2 for processing already begun does not help; čl. 116 st. 1 tells lawmakers to align other laws and does not suspend čl. 7. Same pattern as BIH-4040 (Tuzla Canton) and BIH-4256 (Kanton Sarajevo). The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
   "status": "candidate",
   "found_in": "MH-3001",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4264",
+    "theorem": "BihLaw.Findings.Bih4264.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "ograničeni na ono što je neophodno u odnosu na svrhe za koje se obrađuju",
+      "article": "čl. 7 st. 1 tač. c",
+      "decided_by": "the Office as controller, on supervision the Agency for personal data protection, under court review",
+      "why": "the law gives no measure of necessity; the Office can check the data without publishing them, but the cantonal law also names transparency as a purpose"
+    },
+    {
+      "term": "neophodnu i proporcionalnu mjeru u demokratskom društvu",
+      "article": "čl. 25 st. 1",
+      "decided_by": "the Agency for personal data protection and the courts",
+      "why": "a judgment on necessity and proportionality; the law only lists the aims"
+    }
+  ]
 }
