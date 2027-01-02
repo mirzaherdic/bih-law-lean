@@ -1,6 +1,6 @@
 {
   "id": "BIH-4357",
-  "title": "Degree of bodily damage of a civilian victim of war in Srednjobosanski kanton: found by the commission for war invalids or civilian victims (SBK Zakon o socijalnoj zaštiti čl. 132 st. 1) vs by the institution the federal minister names (FBiH Zakon o zaštiti civilnih žrtava rata čl. 21)",
+  "title": "Degree of bodily damage of a civilian victim of war in Srednjobosanski kanton, decided in September 2024 (before the rulebook's amendment 7/25) where the findings differ: found by the commission for war invalids or civilian victims (SBK Zakon o socijalnoj zaštiti čl. 132 st. 1, 168 st. 3) vs by the federal Institut za medicinsko vještačenje (FBiH Zakon o zaštiti civilnih žrtava rata čl. 21 with the rulebook 27/24 čl. 2)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "severity": "medium",
@@ -31,10 +31,23 @@
       "article": "čl. 21",
       "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
       "quote": "utvrđuju se na osnovu nalaza i mišljenja nadležne institucije iz područja medicine i medicinskog vještačenja, određene propisom federalnog ministra rada i socijalne politike"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o ocjenjivanju oštećenja organizma civilnih žrtava rata i nesposobnosti za privređivanje članova porodice civilnih žrtava rata",
+      "gazette": "Službene novine Federacije BiH 27/24, 53/24 (7/25 not included)",
+      "url": "https://api.fmrsp.gov.ba/files/632b2259-b29f-411d-bc55-87d0d8630559",
+      "article": "čl. 2",
+      "quote": "donosi Institut za medicinsko vještačenje zdravstvenog stanja (u daljnjem tekstu: Institut)."
     }
   ],
-  "explanation": "Who: the centre that decides on the personal benefit, the care supplement or the orthopaedic supplement and needs a medical finding. The cantonal law bases the decision on the finding of a commission, which for civilian victims the centre itself and the cantonal Ministry set up; the federal law on that of the institution named by the federal minister. A decision can rest on one finding only. The same shape as BIH-2594 (Kanton Sarajevo), whose record reads the minister's bylaw. Doubt: both findings could be obtained, and then the clash appears only when they differ. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "explanation": "Who: the centre that decides on the personal benefit, the care supplement or the orthopaedic supplement and needs a medical finding. The cantonal law bases the decision on the finding of a commission, which for civilian victims the centre itself and the cantonal Ministry set up; the federal law on that of the institution named by the federal minister. A decision can rest on one finding only. The same shape as BIH-2594 (Kanton Sarajevo), whose record reads the minister's bylaw. Doubt: both findings could be obtained, and then the clash appears only when they differ. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Proved once in MH-3774 (Bih4357.conflict). The proof rests on čl. 21 of the law: the finding of the institution the minister has named. Whom he named is a fact of the case, taken from the rulebook 27/24 with 53/24 for a decision of 20 September 2024; its amendment 7/25 (31. 1. 2025) was not found, so later decisions are open (conflict_whenever_named_is_no_commission says when they collide). The collision needs findings that differ (in the witness 50 % and 60 %); with equal findings both laws are honoured (both_honoured_if_findings_agree). The main doubt: čl. 132 also accepts the commission for war invalids. The FBiH veterans' law čl. 47 st. 8 lets a medical institution be engaged for the work of that commission, and the Institut works in that field. Where it has been engaged, and if it then counts as the 'komisija' of čl. 132, its finding honours both laws (no_collision_if_institute_does_war_invalids). Whether it is engaged in this canton was not established; the witness assumes it is not. The proof takes the cantonal benefit as the one the federal law gives: čl. 1 'bliže' regulates the basic rights of civilian victims, the names and grounds are the same (čl. 107; 60/23 čl. 11 st. 1), the same centre decides, and 60/23 čl. 4 and 56 have the cantons widen and align 'prava utvrđenih ovim zakonom'. Against it: 60/23 čl. 11 st. 2 has its benefits exercised 'po ovom zakonu', and cantonal čl. 122 st. 1 gives no right to whoever meets the conditions under other rules. No clause decides; if the cantonal law spoke only of benefits of the canton's own, nothing would collide (no_collision_if_separate). BIH-4349, 4354 to 4356 and 4364 turn on the same question and were left candidates after the cross-check (MH-3962).",
   "status": "candidate",
   "found_in": "MH-3290",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4357",
+    "theorem": "BihLaw.Findings.Bih4357.conflict"
+  }
 }

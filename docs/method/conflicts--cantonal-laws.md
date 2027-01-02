@@ -108,6 +108,9 @@ Decided in MH-2460 on the labour laws of two cantons:
 
 - **The same chapter after a cross-check** (rights of 60/23 in Srednjobosanski kanton; MH-3962, BIH-4349, 4354, 4355, 4356, 4364, proved twice): the findings stay `candidate`s. Both proofs rest on the reading that the chapter governs the federal
   rights, and a separate cantonal right removes the collision. Look whether the canton's law refuses its rights to whoever meets the conditions 'prema drugim propisima' (there čl. 122 st. 1): that speaks for the separate right.
+  **Procedure and payment in the same chapter** (MH-3774, BIH-4357, 4358, 4361, 4363, proved once): the same control. Where the canton accepts the commission for *war invalids* too, prove as a control that the Institut does its work (veterans' law čl. 47
+  st. 8). Costs put on the body against a share of the applicant: take a refused request, since a refund honours both. **'Iz kantonalnog budžeta finansiraju se svi oblici' against 70 % federal** (BIH-4362, rejected): no collision where the act also lists
+  sources 'u skladu s propisima … Federacije' (čl. 161). An inference: prove the article read alone as a control.
 - **The same words where the federal law has the canton prescribe the right** ('propisat će kantoni', war honours law čl. 3, 4, against ten years of residence in Kanton Sarajevo; MH-3953, BIH-4403, proved twice): the cantonal law may regulate the federal right
   itself, or only add to it, and the prescribing may include conditions. No clause decides. Prove the readings as controls; the finding stays a `candidate`.
 - **'Ne utječe na … ostala prava' (war honours law čl. 11 st. 2) against an income test** (MH-3953, BIH-4406, proved twice): whether the supplement may be counted is open. Prove both; the finding stays a `candidate`. The same words stand in

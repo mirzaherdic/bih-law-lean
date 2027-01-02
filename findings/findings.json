@@ -240365,7 +240365,7 @@
   },
   {
     "id": "BIH-4357",
-    "title": "Degree of bodily damage of a civilian victim of war in Srednjobosanski kanton: found by the commission for war invalids or civilian victims (SBK Zakon o socijalnoj zaštiti čl. 132 st. 1) vs by the institution the federal minister names (FBiH Zakon o zaštiti civilnih žrtava rata čl. 21)",
+    "title": "Degree of bodily damage of a civilian victim of war in Srednjobosanski kanton, decided in September 2024 (before the rulebook's amendment 7/25) where the findings differ: found by the commission for war invalids or civilian victims (SBK Zakon o socijalnoj zaštiti čl. 132 st. 1, 168 st. 3) vs by the federal Institut za medicinsko vještačenje (FBiH Zakon o zaštiti civilnih žrtava rata čl. 21 with the rulebook 27/24 čl. 2)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "severity": "medium",
@@ -240396,12 +240396,25 @@
         "article": "čl. 21",
         "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
         "quote": "utvrđuju se na osnovu nalaza i mišljenja nadležne institucije iz područja medicine i medicinskog vještačenja, određene propisom federalnog ministra rada i socijalne politike"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o ocjenjivanju oštećenja organizma civilnih žrtava rata i nesposobnosti za privređivanje članova porodice civilnih žrtava rata",
+        "gazette": "Službene novine Federacije BiH 27/24, 53/24 (7/25 not included)",
+        "url": "https://api.fmrsp.gov.ba/files/632b2259-b29f-411d-bc55-87d0d8630559",
+        "article": "čl. 2",
+        "quote": "donosi Institut za medicinsko vještačenje zdravstvenog stanja (u daljnjem tekstu: Institut)."
       }
     ],
-    "explanation": "Who: the centre that decides on the personal benefit, the care supplement or the orthopaedic supplement and needs a medical finding. The cantonal law bases the decision on the finding of a commission, which for civilian victims the centre itself and the cantonal Ministry set up; the federal law on that of the institution named by the federal minister. A decision can rest on one finding only. The same shape as BIH-2594 (Kanton Sarajevo), whose record reads the minister's bylaw. Doubt: both findings could be obtained, and then the clash appears only when they differ. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+    "explanation": "Who: the centre that decides on the personal benefit, the care supplement or the orthopaedic supplement and needs a medical finding. The cantonal law bases the decision on the finding of a commission, which for civilian victims the centre itself and the cantonal Ministry set up; the federal law on that of the institution named by the federal minister. A decision can rest on one finding only. The same shape as BIH-2594 (Kanton Sarajevo), whose record reads the minister's bylaw. Doubt: both findings could be obtained, and then the clash appears only when they differ. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Proved once in MH-3774 (Bih4357.conflict). The proof rests on čl. 21 of the law: the finding of the institution the minister has named. Whom he named is a fact of the case, taken from the rulebook 27/24 with 53/24 for a decision of 20 September 2024; its amendment 7/25 (31. 1. 2025) was not found, so later decisions are open (conflict_whenever_named_is_no_commission says when they collide). The collision needs findings that differ (in the witness 50 % and 60 %); with equal findings both laws are honoured (both_honoured_if_findings_agree). The main doubt: čl. 132 also accepts the commission for war invalids. The FBiH veterans' law čl. 47 st. 8 lets a medical institution be engaged for the work of that commission, and the Institut works in that field. Where it has been engaged, and if it then counts as the 'komisija' of čl. 132, its finding honours both laws (no_collision_if_institute_does_war_invalids). Whether it is engaged in this canton was not established; the witness assumes it is not. The proof takes the cantonal benefit as the one the federal law gives: čl. 1 'bliže' regulates the basic rights of civilian victims, the names and grounds are the same (čl. 107; 60/23 čl. 11 st. 1), the same centre decides, and 60/23 čl. 4 and 56 have the cantons widen and align 'prava utvrđenih ovim zakonom'. Against it: 60/23 čl. 11 st. 2 has its benefits exercised 'po ovom zakonu', and cantonal čl. 122 st. 1 gives no right to whoever meets the conditions under other rules. No clause decides; if the cantonal law spoke only of benefits of the canton's own, nothing would collide (no_collision_if_separate). BIH-4349, 4354 to 4356 and 4364 turn on the same question and were left candidates after the cross-check (MH-3962).",
     "status": "candidate",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4357",
+      "theorem": "BihLaw.Findings.Bih4357.conflict"
+    }
   },
   {
     "id": "BIH-4358",
@@ -240429,10 +240442,14 @@
         "quote": "Dospjeli, a neisplaćeni iznosi novčanih primanja utvrđenih na osnovu ovog zakona za civilne žrtve rata, čine dio ostavinske mase i isplaćuju se u skladu sa odlukom koja je donesena u ostavinskom postupku."
       }
     ],
-    "explanation": "Who: the body that holds two months of benefit due to a victim who died, leaving a sister in the household and a son living elsewhere, who is the heir. The cantonal law pays the sister; the federal law puts the sum in the estate and pays whoever the probate decision names, here the son. The same sum cannot go to both. Where the members of the household are the only heirs and take equal parts nothing collides, apart from the need to wait for the probate decision. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+    "explanation": "Who: the body that holds two months of benefit due to a victim who died, leaving a sister in the household and a son living elsewhere, who is the heir. The cantonal law pays the sister; the federal law puts the sum in the estate and pays whoever the probate decision names, here the son. The same sum cannot go to both. Where the members of the household are the only heirs and take equal parts nothing collides, apart from the need to wait for the probate decision. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Proved once in MH-3774 (Bih4358.conflict), with another witness: the household member is the mother, a member of the family under čl. 6 st. 1 and st. 2 alike (a sister is one only under st. 1), and the only heir by the probate decision is a daughter who lives elsewhere (FBiH Zakon o nasljeđivanju čl. 10 st. 1, 12 st. 1). The laws collide whenever the decision gives something to a person outside the household (clash_of_outsider), and not where it gives all to its members (no_collision_if_household_inherits). 'Isplaćuju se članovima porodice' is read as naming whose the money is, an inference: if the household only collected it for the estate, nothing would collide (no_collision_if_collected_for_estate). Twin of BIH-4460 (West Herzegovina Canton, certified). The proof takes the cantonal benefit as the one the federal law gives: čl. 1 'bliže' regulates the basic rights of civilian victims, the names and grounds are the same (čl. 107; 60/23 čl. 11 st. 1), the same centre decides, and 60/23 čl. 4 and 56 have the cantons widen and align 'prava utvrđenih ovim zakonom'. Against it: 60/23 čl. 11 st. 2 has its benefits exercised 'po ovom zakonu', and cantonal čl. 122 st. 1 gives no right to whoever meets the conditions under other rules. No clause decides; if the cantonal law spoke only of benefits of the canton's own, nothing would collide (no_collision_if_separate). BIH-4349, 4354 to 4356 and 4364 turn on the same question and were left candidates after the cross-check (MH-3962).",
     "status": "candidate",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4358",
+      "theorem": "BihLaw.Findings.Bih4358.conflict"
+    }
   },
   {
     "id": "BIH-4359",
@@ -240516,7 +240533,7 @@
   },
   {
     "id": "BIH-4361",
-    "title": "Cost of the medical commission for a person who applies as a civilian victim of war in Srednjobosanski kanton: the applicant pays 30 % (SBK Zakon o socijalnoj zaštiti čl. 172 st. 1) vs the body that conducts the procedure bears the costs (FBiH Zakon o zaštiti civilnih žrtava rata čl. 42 st. 1)",
+    "title": "Cost of the medical commission for a person whose first request as a civilian victim of war is refused, Srednjobosanski kanton: the applicant pays 30 % (SBK Zakon o socijalnoj zaštiti čl. 172 st. 1) vs the body that conducts the procedure bears the costs (FBiH Zakon o zaštiti civilnih žrtava rata čl. 42 st. 1)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "severity": "medium",
@@ -240549,10 +240566,14 @@
         "quote": "Troškovi postupka za ostvarivanje prava po ovom zakonu padaju na teret organa koji vodi postupak."
       }
     ],
-    "explanation": "Who: a person examined for a first claim to the status whose claim is refused. Under the cantonal law the person pays 30 % of the commission's fee and does not get it back; under the federal law the costs of the procedure fall on the body. The federal exception (čl. 42 st. 2) is a new claim because of a change in health, where the applicant pays all and is refunded after success; outside it the pair stands. Even a successful applicant must advance the money in the canton. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+    "explanation": "Who: a person examined for a first claim to the status whose claim is refused. Under the cantonal law the person pays 30 % of the commission's fee and does not get it back; under the federal law the costs of the procedure fall on the body. The federal exception (čl. 42 st. 2) is a new claim because of a change in health, where the applicant pays all and is refunded after success; outside it the pair stands. Even a successful applicant must advance the money in the canton. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Proved once in MH-3774 (Bih4361.conflict). Witness: a first request decided in September 2024, damage of 10 %, refused under both laws. Corrected: a successful applicant gets the money back, and čl. 42 st. 1 says who bears the costs in the end, so the advance alone does not collide (no_collision_if_granted); it would only if the federal law barred the advance too (conflict_if_advance_barred). The commission's fee is read as a cost of the procedure, since the administrative procedure law čl. 111 st. 1 counts the outlays for experts among them and the law on the Institut čl. 11 st. 2 puts the first-instance examination on the cantonal ministries; if it were none, nothing would collide (no_collision_if_fee_is_no_cost). Čl. 172 ties the contribution to the status 'prema članu 103. Zakona', the canton's own definition: one more argument for the separate reading. The proof takes the cantonal benefit as the one the federal law gives: čl. 1 'bliže' regulates the basic rights of civilian victims, the names and grounds are the same (čl. 107; 60/23 čl. 11 st. 1), the same centre decides, and 60/23 čl. 4 and 56 have the cantons widen and align 'prava utvrđenih ovim zakonom'. Against it: 60/23 čl. 11 st. 2 has its benefits exercised 'po ovom zakonu', and cantonal čl. 122 st. 1 gives no right to whoever meets the conditions under other rules. No clause decides; if the cantonal law spoke only of benefits of the canton's own, nothing would collide (no_collision_if_separate). BIH-4349, 4354 to 4356 and 4364 turn on the same question and were left candidates after the cross-check (MH-3962).",
     "status": "candidate",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4361",
+      "theorem": "BihLaw.Findings.Bih4361.conflict"
+    }
   },
   {
     "id": "BIH-4362",
@@ -240581,9 +240602,14 @@
       }
     ],
     "explanation": "Who: the cantonal Government planning the personal, care, orthopaedic and family benefits of civilian victims. The cantonal law charges all of them to the cantonal budget, the federal law 30 %. One benefit cannot be borne wholly by the canton and 70 % by the Federation. Doubt: SBK čl. 161 lists among the sources 'drugi izvori u skladu s propisima Kantona i Federacije', so the federal share can be taken as money passing through the cantonal budget (60/23 čl. 46 st. 2 sends it to the cantonal body); then čl. 162 names the paying budget and both can be kept. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "rejected_reason": "No collision, proved in Lean (MH-3774): BihLaw.Findings.Bih4362.not_genuine. The cantonal law itself lists among the funds for the protection of civilian victims those 'iz drugih izvora u skladu s propisima Kantona i Federacije' (čl. 161). 60/23 čl. 11 st. 2 is such a rule, and the 70 % from the federal budget such a source. Čl. 162 st. 1 has the forms of protection financed from the cantonal budget 'u skladu s ovim zakonom', so together with čl. 161, and has no 'samo' or 'isključivo'; čl. 163 st. 1 lets the municipal budget finance wider forms of the same protection. So the canton bears what no such rule puts on another source, here 30 %, and one financing plan honours both laws (no_collision). This is an inference, no clause 'osim ako': čl. 162 st. 1 read alone, with the whole on the canton, would collide (conflict_if_read_alone). If it names only the budget through which the money is paid, nothing collides either (no_collision_if_paid_through; 60/23 čl. 46 st. 2 sends the federal part to the cantonal body).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4362",
+      "theorem": "BihLaw.Findings.Bih4362.not_genuine"
+    }
   },
   {
     "id": "BIH-4363",
@@ -240611,10 +240637,14 @@
         "quote": "Isplate novčanih naknada po ovom zakonu za civilne žrtve rata vrši nadležni kantonalni organ uprave."
       }
     ],
-    "explanation": "Who: the cantonal Ministry and the centres, for one monthly payment. Each law names one payer, and a benefit is paid once. The centre is an institution founded by a municipality (SBK čl. 163), not a cantonal administrative body. Doubt: the canton could pay through the centre as its technical agent (SBK čl. 162 st. 1 'obavljaju se preko centra'), which would keep the spirit of both. Low: the victim gets the same money. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+    "explanation": "Who: the cantonal Ministry and the centres, for one monthly payment. Each law names one payer, and a benefit is paid once. The centre is an institution founded by a municipality (SBK čl. 163), not a cantonal administrative body. Doubt: the canton could pay through the centre as its technical agent (SBK čl. 162 st. 1 'obavljaju se preko centra'), which would keep the spirit of both. Low: the victim gets the same money. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Proved once in MH-3774 (Bih4363.conflict). Witness: the personal benefit for March 2024. The two bodies are not one: 60/23 čl. 12 st. 6 calls the centre a 'nadležni općinski organ' and has the cantonal body decide on appeals against it (čl. 38). 'Obavlja' and 'vrši isplate' are read as making the payment to the beneficiary, since both laws use 'doznačiti' for sending the money (cantonal čl. 169 st. 1, 60/23 čl. 46 st. 2). An inference: if the federal law only asked that the cantonal body provide the money, or let it pay by the hand of the centre, both would be honoured (no_collision_if_funding_enough). Twin of BIH-4459 (West Herzegovina Canton, certified). The proof takes the cantonal benefit as the one the federal law gives: čl. 1 'bliže' regulates the basic rights of civilian victims, the names and grounds are the same (čl. 107; 60/23 čl. 11 st. 1), the same centre decides, and 60/23 čl. 4 and 56 have the cantons widen and align 'prava utvrđenih ovim zakonom'. Against it: 60/23 čl. 11 st. 2 has its benefits exercised 'po ovom zakonu', and cantonal čl. 122 st. 1 gives no right to whoever meets the conditions under other rules. No clause decides; if the cantonal law spoke only of benefits of the canton's own, nothing would collide (no_collision_if_separate). BIH-4349, 4354 to 4356 and 4364 turn on the same question and were left candidates after the cross-check (MH-3962).",
     "status": "candidate",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4363",
+      "theorem": "BihLaw.Findings.Bih4363.conflict"
+    }
   },
   {
     "id": "BIH-4364",
