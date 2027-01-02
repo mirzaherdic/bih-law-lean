@@ -16,12 +16,17 @@
     }
   ],
   "explanation": "As written the period to correct is for the official who acts 'u namjeri da prikrije podatke' and for whom the error came about 'slučajno'. No one is both, so nobody ever gets the 15 days, although the sentence plainly means to spare honest mistakes. Doubts, which decide the finding: (1) the intent may belong only to 'daje lažne podatke'; then the rule lives for an official who by accident did not declare something. Against that: the words on intent stand after a comma and name both property and gift, as the two alternatives before them do; (2) a court may read the sentence as two rules (a fine for intent, a period for accident), which its purpose suggests; (3) čl. 18 st. 3 gives 15 days to correct material errors and incomplete declarations from the Office's notice, so in practice an accidental error has a way out there. The decree sends faulty declarations to this article (čl. 13 st. 3). The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-3001",
   "found_at": "2027-01-02",
   "defect": {
     "rule_norm": 1,
     "condition": "u namjeri da prikrije podatke o imovini i poklonu, ima rok od 15 dana da ispravi svoju prijavu ako je došlo do pogreške slučajno",
     "why_unsatisfiable": "the period is given to an official who did not declare, or gave false data, with intent to conceal, on the condition that this error came about by accident; the same omission or false entry cannot be both intended and accidental"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih4267",
+    "theorem": "BihLaw.Findings.Bih4267.live"
+  },
+  "rejected_reason": "Proved in Lean (MH-3692): BihLaw.Findings.Bih4267.live (¬ DeadRule): the period has cases. Čl. 21 st. 1 sets two cases against each other: 'ako je došlo do pogreške slučajno' the official may correct the declaration, 'u suprotnom' the official is in breach and is fined. The words 'u namjeri da prikrije podatke' describe the opposite case, the one that is fined, and are no further condition of the period: otherwise 'ako … slučajno' and 'u suprotnom' would part nothing. Two other texts take the period as working: čl. 18 st. 3 gives the same 15 days for errors and incomplete declarations, and the decree on the Register (15/26) čl. 13 st. 3 sends such declarations to čl. 21. This is an inference from a badly built sentence, not a clause. The period has cases also if the intent belongs only to 'daje lažne podatke', the limb it stands next to (live_if_intent_only_with_false_data). Only with the intent joined to both limbs and to the accident does nobody get it (control: dead_if_all_joined)."
 }

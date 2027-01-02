@@ -235136,7 +235136,7 @@
         "quote": "Poklonom u smislu ovog Zakona smatra se osobna korist u vezi s vršenjem javne dužnosti, a podrazumijeva: stvari, prava, usluge bez naknade, te neku drugu osobnu korist danu ili obećanu nositelju javne funkcije."
       }
     ],
-    "explanation": "It matters for gifts above 200 KM: the official may not keep them, declares them and hands them over (čl. 14 st. 5), and they are entered in the Register with the giver's name (čl. 16 st. 1). Under čl. 4 tač. i the friend's birthday watch falls under all of these, under čl. 14 st. 2 under none. Doubts: (1) the two may be read together, as said in the reading; (2) the last sentence of čl. 4 tač. i takes gifts of close relatives and up to 200 KM out of the law: the witness is neither. Same pattern as BIH-4039 (Tuzla Canton). The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+    "explanation": "Proved once in MH-3692 (BihLaw.Findings.Bih4263.defect), on the reading that both provisions are full definitions for the whole law. It matters for gifts above 200 KM: the official may not keep them, declares them and hands them over (čl. 14 st. 5), and they are entered in the Register with the giver's name (čl. 16 st. 1). Under čl. 4 tač. i the friend's birthday watch falls under all of these, under čl. 14 st. 2 under none. The two texts differ in both directions: a benefit only promised in connection with the office is a gift by čl. 14 st. 2 alone (promise_fails), so neither is the other in short. Doubts: (1) čl. 14 st. 2 may only describe the usual gift, or čl. 4 tač. i be only the general part that čl. 14 st. 2 makes precise; on either reading one meaning remains (glossary_determined, article_determined). Unlike in BIH-4016, no rule of the law on gifts covers only what one of the two leaves out, so the law does not choose. Signs point both ways: čl. 1 st. 1 has officials declare the gifts received 'u toku obavljanja javne funkcije', a time and not a connection, and čl. 4 tač. i leaves out gifts of close relatives, hardly needed if only benefits connected with the office were gifts; čl. 14 st. 5 has the gift handed to the authority in whose name the duty is performed, which fits such benefits. (2) The last sentence of čl. 4 tač. i takes gifts of close relatives and up to 200 KM out of the law: the witness is neither (witness_is_covered). (3) The term 'protokolarni poklon' (čl. 4 tač. j, 15) is built on 'poklon' and is left out of the set. Same pattern as BIH-4039 (Tuzla Canton) and BIH-4254 (Kanton Sarajevo). The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
     "status": "candidate",
     "found_in": "MH-3001",
     "found_at": "2027-01-02",
@@ -235149,6 +235149,10 @@
       "failure": "unsatisfiable",
       "why": "Both give the meaning of the term for the whole law (čl. 4 'Izrazi korišteni u ovom Zakonu', čl. 14 st. 2 'u smislu ovog Zakona'). Witness: a friend from school, no close relative (čl. 4 tač. d), gives an official a watch worth 500 KM for a birthday, expects nothing, and the present has nothing to do with the office. By čl. 4 tač. i it is a gift; by čl. 14 st. 2 it is not, since it is no benefit 'u vezi s vršenjem javne dužnosti'. The other way round, a benefit only promised ('obećanu') is a gift by čl. 14 st. 2 and not by čl. 4 tač. i ('učinjene').",
       "reading": "Each provision is read as a full definition of the term for the whole law, as both say ('predstavlja', 'smatra se'). Most favourable to the act: čl. 14 st. 2 narrows the term for the article on receiving gifts only, or čl. 4 tač. i is its general part; then the term has a meaning, but čl. 14 st. 2 says 'u smislu ovog Zakona', not 'ovog članka'."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4263",
+      "theorem": "BihLaw.Findings.Bih4263.defect"
     }
   },
   {
@@ -235293,7 +235297,7 @@
         "quote": "osobnu izjavu kojom se pod punom moralnom, materijalnom i kaznenom odgovornošću potvrđuje istinitost podataka u prijavi"
       }
     ],
-    "explanation": "The content of the statement is fixed: that nothing was started. Whoever did start something lawful, as buying a flat or a car, cannot give it truthfully, and the law punishes false data on property (čl. 21 st. 1). Declaring the new property does not help, since the statement speaks of activities, not of undeclared property. The laws of Tuzla and Zenica-Doboj Cantons ask instead whether activities were started and which (čl. 13 st. 3 in both), and the Una-Sana decree limits the statement to property not declared. Doubts: (1) the duty may be read as owed only by those of whom it is true, or as a duty to state whether anything was started: the purpose speaks for it, the words 'dužan je dati izjavu da nisu' do not; (2) a false statement would meet the words; it is read as no compliance, because the declaration is given under criminal and material responsibility for its truth (čl. 17 st. 1 tač. j and k), which names the data of the declaration and not this statement; (3) no fine names the statement itself (čl. 21 st. 1 tač. d cites čl. 11 as a whole). The law of Kanton Sarajevo has the same sentence (čl. 11 st. 2). The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+    "explanation": "Proved once in MH-3692 (BihLaw.Findings.Bih4266.defect), on the reading that the statement is owed by everyone whose office has ended, has the one content čl. 11 st. 2 prints, and must be true. Whoever has started something lawful since, as buying a flat or a car, cannot give it. No provision forbids a former official to acquire property. Doubts, each proved as a control: (1) the duty may be owed only by those of whom the statement is true (possible_if_owed_only_when_true), or be one to state whether anything was started (possible_if_whether): the purpose (čl. 3) speaks for it, the words 'dužan je dati izjavu da nisu' do not. The laws of Tuzla and Zenica-Doboj Cantons say 'da li su pokrenute … i ako jesu, navesti koje' (čl. 13 st. 3 in both). (2) The statement may speak only of property not declared (possible_if_undeclared_only). The decrees of Kanton Sarajevo (čl. 10 st. 7) and Una-Sana Canton (čl. 8 st. 3) say so for the same sentence in their laws; the Posavina decree (15/26) does not mention the statement. (3) The printed words may suffice, true or not (possible_if_words_suffice). That only a true statement complies is an inference: the responsibility for truth in čl. 17 st. 1 tač. j and k names the data of the declaration and not this statement. (4) The law sets no day for the statement, so an official who gives it before starting anything meets the duty (possible_when_nothing_started); the witness started first. (5) No fine names the statement itself (čl. 21 st. 1 tač. d cites čl. 11 as a whole, for not declaring property). No words of the law choose between the readings. The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
     "status": "candidate",
     "found_in": "MH-3001",
     "found_at": "2027-01-02",
@@ -235301,6 +235305,10 @@
       "duty_norm": 1,
       "situation": "an official whose term has ended signs a contract for a flat ten days later, lawfully and with declared savings, and files the declaration of čl. 11 st. 1 on the twentieth day",
       "why_impossible": "the statement must say that no activities of acquiring property (čl. 8 st. 1 tač. a: ownership of real property) were started after the office ended; they were, so a true statement with that content cannot be given, and the declaration is made under responsibility for the truth of its data (čl. 17 st. 1 tač. j)"
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4266",
+      "theorem": "BihLaw.Findings.Bih4266.defect"
     }
   },
   {
@@ -235321,14 +235329,19 @@
       }
     ],
     "explanation": "As written the period to correct is for the official who acts 'u namjeri da prikrije podatke' and for whom the error came about 'slučajno'. No one is both, so nobody ever gets the 15 days, although the sentence plainly means to spare honest mistakes. Doubts, which decide the finding: (1) the intent may belong only to 'daje lažne podatke'; then the rule lives for an official who by accident did not declare something. Against that: the words on intent stand after a comma and name both property and gift, as the two alternatives before them do; (2) a court may read the sentence as two rules (a fine for intent, a period for accident), which its purpose suggests; (3) čl. 18 st. 3 gives 15 days to correct material errors and incomplete declarations from the Office's notice, so in practice an accidental error has a way out there. The decree sends faulty declarations to this article (čl. 13 st. 3). The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-3001",
     "found_at": "2027-01-02",
     "defect": {
       "rule_norm": 1,
       "condition": "u namjeri da prikrije podatke o imovini i poklonu, ima rok od 15 dana da ispravi svoju prijavu ako je došlo do pogreške slučajno",
       "why_unsatisfiable": "the period is given to an official who did not declare, or gave false data, with intent to conceal, on the condition that this error came about by accident; the same omission or false entry cannot be both intended and accidental"
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4267",
+      "theorem": "BihLaw.Findings.Bih4267.live"
+    },
+    "rejected_reason": "Proved in Lean (MH-3692): BihLaw.Findings.Bih4267.live (¬ DeadRule): the period has cases. Čl. 21 st. 1 sets two cases against each other: 'ako je došlo do pogreške slučajno' the official may correct the declaration, 'u suprotnom' the official is in breach and is fined. The words 'u namjeri da prikrije podatke' describe the opposite case, the one that is fined, and are no further condition of the period: otherwise 'ako … slučajno' and 'u suprotnom' would part nothing. Two other texts take the period as working: čl. 18 st. 3 gives the same 15 days for errors and incomplete declarations, and the decree on the Register (15/26) čl. 13 st. 3 sends such declarations to čl. 21. This is an inference from a badly built sentence, not a clause. The period has cases also if the intent belongs only to 'daje lažne podatke', the limb it stands next to (live_if_intent_only_with_false_data). Only with the intent joined to both limbs and to the accident does nobody get it (control: dead_if_all_joined)."
   },
   {
     "id": "BIH-4268",
@@ -235356,7 +235369,7 @@
         "quote": "Poklonom u smislu ovog Zakona smatra se osobna korist u vezi s vršenjem javne dužnosti, a podrazumijeva: stvari, prava, usluge bez naknade, te neku drugu osobnu korist danu ili obećanu nositelju javne funkcije."
       }
     ],
-    "explanation": "The law counts free services as gifts (čl. 4 tač. i, čl. 14 st. 2) and orders every gift above 200 KM to be declared and handed over. Money and securities are banned outright (st. 6), services are not. A service once rendered can be declared, not handed over. Doubts: (1) 'predati' may be meant for things only, and for a service only the duty to declare remains; the paragraph makes no such difference; (2) the official can avoid the situation by refusing the service, or might pay its value to the giver or the body: the law does not offer payment as compliance; (3) whether the service was allowed at all depends on čl. 14 st. 1 (gifts for performing duties or that may influence them); the witness assumes neither. The law of Zenica-Doboj Canton forbids services of any value (čl. 18 st. 6), so the question does not arise there. The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+    "explanation": "Proved once in MH-3692 (BihLaw.Findings.Bih4268.defect), on the reading that the gift itself is to be handed over, whatever its kind. The law counts free services as gifts (čl. 4 tač. i, čl. 14 st. 2) and orders every gift above 200 KM to be declared and handed over. Money and securities are banned outright (st. 6), services are not. A service once used can be declared, not handed over. Doubts, the first two proved as controls: (1) 'predati' may be asked only of what can be handed over, so that for a used service only the duty to declare remains (possible_if_only_what_can_be_handed); the paragraph makes no such difference. (2) Paying the value to the authority may count (possible_if_value_counts); the law does not offer it. (3) The official can avoid the situation by refusing the service, and one not yet used can still be passed on (possible_when_not_used): the witness has used it. (4) Whether the service could be accepted at all depends on čl. 14 st. 1 (gifts for performing duties or that may influence them); the witness assumes neither. The witness is a gift by both definitions, so BIH-4263 does not touch it. The law of Zenica-Doboj Canton forbids services of any value (čl. 18 st. 6), so the question does not arise there; the Tuzla law has the same duty (čl. 17 st. 5). The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
     "status": "candidate",
     "found_in": "MH-3001",
     "found_at": "2027-01-02",
@@ -235364,6 +235377,10 @@
       "duty_norm": 1,
       "situation": "in connection with the office a hotel gives an official a free weekend worth 400 KM, neither for performing a duty nor able to influence one; the stay is over",
       "why_impossible": "čl. 14 st. 2 makes the free service a gift, its value is above the 200 KM of st. 3, and st. 5 orders it to be handed over to the body; a service that has been used no longer exists and cannot be handed over"
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4268",
+      "theorem": "BihLaw.Findings.Bih4268.defect"
     }
   },
   {

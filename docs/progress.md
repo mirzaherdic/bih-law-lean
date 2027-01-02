@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3692 · BIH-4263 (two definitions of 'poklon'), BIH-4266 (statement after leaving office) and BIH-4268 (handing over a used service) proved once; BIH-4267 (15 days to correct a declaration) rejected (Posavina law on officials' property)
 - 2027-01-02 · MH-3690 · Zenica-Doboj law on officials' property: BIH-4259 rejected (protocol gifts have a rule of their own), BIH-4260 and BIH-4261 proved once; cross-check filed
 - 2027-01-02 · MH-3686 · BIH-4247 and BIH-4248 proved once (house rules of the prison in Zenica: reward leave, juvenile department; the second stays a candidate); BIH-4249 rejected (parcel without the sender's name).
 - 2027-01-02 · MH-3680 · RS prison house rules (58/20): BIH-4220 (religious signs, open term) and BIH-4222 (pay sent to the family) proved once, stay candidates; BIH-4219, BIH-4221 and BIH-4223 rejected with theorems

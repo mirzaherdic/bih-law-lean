@@ -24,7 +24,7 @@
       "quote": "Poklonom u smislu ovog Zakona smatra se osobna korist u vezi s vršenjem javne dužnosti, a podrazumijeva: stvari, prava, usluge bez naknade, te neku drugu osobnu korist danu ili obećanu nositelju javne funkcije."
     }
   ],
-  "explanation": "The law counts free services as gifts (čl. 4 tač. i, čl. 14 st. 2) and orders every gift above 200 KM to be declared and handed over. Money and securities are banned outright (st. 6), services are not. A service once rendered can be declared, not handed over. Doubts: (1) 'predati' may be meant for things only, and for a service only the duty to declare remains; the paragraph makes no such difference; (2) the official can avoid the situation by refusing the service, or might pay its value to the giver or the body: the law does not offer payment as compliance; (3) whether the service was allowed at all depends on čl. 14 st. 1 (gifts for performing duties or that may influence them); the witness assumes neither. The law of Zenica-Doboj Canton forbids services of any value (čl. 18 st. 6), so the question does not arise there. The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+  "explanation": "Proved once in MH-3692 (BihLaw.Findings.Bih4268.defect), on the reading that the gift itself is to be handed over, whatever its kind. The law counts free services as gifts (čl. 4 tač. i, čl. 14 st. 2) and orders every gift above 200 KM to be declared and handed over. Money and securities are banned outright (st. 6), services are not. A service once used can be declared, not handed over. Doubts, the first two proved as controls: (1) 'predati' may be asked only of what can be handed over, so that for a used service only the duty to declare remains (possible_if_only_what_can_be_handed); the paragraph makes no such difference. (2) Paying the value to the authority may count (possible_if_value_counts); the law does not offer it. (3) The official can avoid the situation by refusing the service, and one not yet used can still be passed on (possible_when_not_used): the witness has used it. (4) Whether the service could be accepted at all depends on čl. 14 st. 1 (gifts for performing duties or that may influence them); the witness assumes neither. The witness is a gift by both definitions, so BIH-4263 does not touch it. The law of Zenica-Doboj Canton forbids services of any value (čl. 18 st. 6), so the question does not arise there; the Tuzla law has the same duty (čl. 17 st. 5). The law applies from 1. 1. 2027 (čl. 27); version 10/26 as published, no amendment found to 15/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
   "status": "candidate",
   "found_in": "MH-3001",
   "found_at": "2027-01-02",
@@ -32,5 +32,9 @@
     "duty_norm": 1,
     "situation": "in connection with the office a hotel gives an official a free weekend worth 400 KM, neither for performing a duty nor able to influence one; the stay is over",
     "why_impossible": "čl. 14 st. 2 makes the free service a gift, its value is above the 200 KM of st. 3, and st. 5 orders it to be handed over to the body; a service that has been used no longer exists and cannot be handed over"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih4268",
+    "theorem": "BihLaw.Findings.Bih4268.defect"
   }
 }

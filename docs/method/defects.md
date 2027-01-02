@@ -116,6 +116,10 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     'najduže' it is an upper limit (BIH-1426, 1446, certified). Prove both; without words that decide, the finding stays a `candidate`.
   - **Several acts joined by 'i' under one 'dužno je da'** that exclude each other (keep, sell, give up an inherited weapon; RS weapons law čl. 52 st. 1; MH-3549, BIH-4070, rejected): see whether the act puts 'i' before the last point
     of lists whose points are each enough alone. Then they are alternatives. An inference: prove all of them owed at once as a control.
+  - **Intent and accident in one sentence, parted by 'u suprotnom'** ('u namjeri da prikrije …, ima rok od 15 dana da ispravi … ako je došlo do pogreške slučajno, u suprotnom krši obveze', Posavina law on officials' property čl. 21; MH-3692, BIH-4267,
+    rejected): the words on intent describe the case that is fined, no condition of the period. An inference: prove all conditions joined as a control. The Kanton Sarajevo law 18/19 čl. 21 had the same sentence.
+  - **A statement whose content the law prints ('izjavu da nisu …') and that is untrue for some** (the same law čl. 11 st. 2; BIH-4266, proved once), **and a duty to hand over a gift that was a service** (čl. 14 st. 5; BIH-4268, proved once): owed by all or
+    only where it can be met. Look for a bylaw that narrows it (Kanton Sarajevo decree čl. 10 st. 7). Prove both; without words that decide, the finding stays a `candidate`.
   - `BihLaw/DefectsDemo.lean` proves the fixtures BIH-9002 (under 18 and at least 65) and BIH-9003 (a certificate issued
     only after the entry it must be enclosed for) and their repaired versions not defective;
     `scripts/audit/test_audit.py` shows the defect proofs fail on the repaired norms.
