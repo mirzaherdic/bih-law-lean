@@ -1,0 +1,208 @@
+{
+ "issue": "MH-2859",
+ "kind": "sweep",
+ "title": "FBiH rulebook on the central foster care register 35/18, with čl. 51 of the foster care law 19/17, against the state data protection law 12/25 and the state personal number law",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "814dfc22de91e2dc8fa30e819d853e27767e32109f7e7252c8ff5a19750299b0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-zastiti-licnih-podataka",
+   "fingerprint": "f0ab127a565d32a1f9e9e13631c89597a96b896a6c13969c703e7f7ba49d84ba",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-jedinstvenom-maticnom-broju",
+   "fingerprint": "12e6081647b0dda50ec8412e05cec0b10987a76756133496a3f3dd1a3a818030",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "3579fb6e91e51963d999ab96a91a4d9400c7d56194d3d585fe073dd9ba28e3cb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "35/18 čl. 1-8",
+     "19/17 čl. 51",
+     "12/25 čl. 1-16, 19, 25, 26, 32, 33, 37, 53-56, 116-120",
+     "Number law čl. 17-20"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2859-foster-care-register-data-protection.md"
+    ],
+    "note": "Every datum and every duty of the register compared with the data law and the number law. Nationality of carers and of persons in care, personal numbers and the whole individual plan are candidates; the other data, deletion, information and notices were dropped with reasons in the leads file.",
+    "findings": [
+     "BIH-4160",
+     "BIH-4161",
+     "BIH-4162",
+     "BIH-4163"
+    ],
+    "related": [
+     "BIH-2347",
+     "BIH-2348",
+     "BIH-3031",
+     "BIH-3034",
+     "BIH-3175"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "35/18 čl. 1-8",
+     "19/17 čl. 51",
+     "12/25 čl. 1-16, 19, 25, 26, 32, 33, 37, 53-56, 116-120",
+     "Number law čl. 17-20"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2859-foster-care-register-data-protection.md"
+    ],
+    "note": "The lists of čl. 5 to 7 are data fields, not cases with one fixed outcome, and the exceptions of data law čl. 11 st. 2 rest on open terms; the comparison needs two acts, where a schedule takes one. Read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "35/18 čl. 1-8",
+     "19/17 čl. 51",
+     "12/25 čl. 1-16, 19, 25, 26, 32, 33, 37, 53-56, 116-120",
+     "Number law čl. 17-20"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2859-foster-care-register-data-protection.md"
+    ],
+    "note": "No amounts, counts or ages on both sides. The eight days and three days of the register (čl. 3, 4) and the 30 days of the data law (čl. 14, 16) are time limits for different acts."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "35/18 čl. 1-8",
+     "19/17 čl. 51",
+     "12/25 čl. 1-16, 19, 25, 26, 32, 33, 37, 53-56, 116-120",
+     "Number law čl. 17-20"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2859-foster-care-register-data-protection.md"
+    ],
+    "note": "Read: the register sets no condition that the data law or the number law makes impossible; the register within itself was read in MH-1574."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "35/18 čl. 1-8",
+     "19/17 čl. 51",
+     "12/25 čl. 1-16, 19, 25, 26, 32, 33, 37, 53-56, 116-120",
+     "Number law čl. 17-20"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2859-foster-care-register-data-protection.md"
+    ],
+    "note": "Read against the data law. A datum the law forbids to enter is a collision of two duties, recorded as such, not a duty nobody can meet. The late notice of čl. 3 st. 5 is BIH-2633."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "35/18 čl. 1-8",
+     "19/17 čl. 51",
+     "12/25 čl. 1-16, 19, 25, 26, 32, 33, 37, 53-56, 116-120",
+     "Number law čl. 17-20"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2859-foster-care-register-data-protection.md"
+    ],
+    "note": "The register has no definition and the number law one. The one circle of the data law (controller, competent body) is harmless recursion. No term is defined twice in one scope; nacionalnost is defined in none of the acts and was settled by reading.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine",
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-zastiti-licnih-podataka",
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-jedinstvenom-maticnom-broju"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine",
+     "state/zakon-o-zastiti-licnih-podataka",
+     "state/zakon-o-jedinstvenom-maticnom-broju"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "35/18 čl. 1-8",
+     "19/17 čl. 51",
+     "12/25 čl. 1-16, 19, 25, 26, 32, 33, 37, 53-56, 116-120",
+     "Number law čl. 17-20"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2859-foster-care-register-data-protection.md"
+    ],
+    "note": "The register names its content and way of keeping as its domain (čl. 1) and gives both. That it says nothing on how long data of persons in care are kept or on safeguards is filled by the data law, which applies directly."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "35/18 čl. 1-8",
+     "19/17 čl. 51",
+     "12/25 čl. 1-16, 19, 25, 26, 32, 33, 37, 53-56, 116-120",
+     "Number law čl. 17-20"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2859-foster-care-register-data-protection.md"
+    ],
+    "note": "Register in force since 17. 5. 2018; data law applied since the beginning of October 2025; no end of either found. Čl. 116 st. 2 covers processing already begun, so each candidate has a witness first entered in June 2026. No pair is settled by dates."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "35/18 čl. 1-8",
+     "19/17 čl. 51",
+     "12/25 čl. 1-16, 19, 25, 26, 32, 33, 37, 53-56, 116-120",
+     "Number law čl. 17-20"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2859-foster-care-register-data-protection.md"
+    ],
+    "note": "No quotas, shares or composition rules on parts of one whole."
+   }
+  ]
+ }
+}

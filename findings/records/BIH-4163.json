@@ -1,0 +1,114 @@
+{
+  "id": "BIH-4163",
+  "title": "Individual plan of a person in foster care that shows their state of health: entered whole in the central register (FBiH Pravilnik 35/18 čl. 7 tač. 3 c) vs processing of health data is forbidden outside the listed exceptions (state Zakon o zaštiti ličnih podataka čl. 11 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o centralnom registru u oblasti hraniteljstva u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/18",
+      "article": "čl. 7 tač. 3",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/35_18.pdf",
+      "quote": "c) Individualni plan"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o centralnom registru u oblasti hraniteljstva u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/18",
+      "article": "čl. 3 st. 4",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/35_18.pdf",
+      "quote": "Za područje svoje mjesne nadležnosti centar podatke o potencijalnim hraniteljima, hraniteljima i hranjenicima unosi u Bazu podataka"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 11 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "podataka o zdravlju ili podataka o spolnom životu ili seksualnoj orijentaciji lica je zabranjena"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 11 st. 2 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "u oblasti radnog prava i prava socijalnog osiguranja i socijalne zaštite, u mjeri u kojoj je to propisano zakonom ili kolektivnim ugovorom u skladu s posebnim zakonom kojim se propisuju odgovarajuće mjere zaštite osnovnih prava i interesa nosioca podataka"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 11 st. 2 tač. g",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "na osnovu zakona koji je proporcionalan legitimnom cilju i kojim se poštuje suština prava na zaštitu ličnih podataka i osiguravaju primjerene i posebne mjere za zaštitu osnovnih prava i interesa nosioca podataka"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 11 st. 2 tač. h",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "pružanja zdravstvene ili socijalne zaštite ili tretmana ili upravljanja sistemima i uslugama zdravstvene ili socijalne zaštite na osnovu posebnog zakona"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 11 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Lični podaci iz stava (1) ovog člana mogu se obrađivati u svrhe navedene u stavu (2) tačka h) ovog člana kada te podatke obrađuje stručno lice"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 51 st. 4",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "Sadržaj i način vođenja registra i evidencije iz stava (1) ovog člana propisuje federalni ministar."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 44 st. 3",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "Individualni plan sastavlja se u pisanom obliku i sadrži planirane ciljeve, aktivnosti, rokove i nosioce izvršenja aktivnosti kojima se ostvaruje svrha smještaja u hraniteljsku porodicu"
+    }
+  ],
+  "explanation": "A child with a serious illness is placed in specialised foster care in June 2026 (law čl. 10 st. 1: 'teže zdravstveno stanje ili invaliditet'), and its plan names the treatment and care it needs. Nobody has consented to further processing. The rulebook has entered not only the number and date of the plan (tač. 3 a, b) but the plan itself, so the health data go into the federal register. The data law forbids processing health data (čl. 4 tač. s, čl. 11 st. 1) outside st. 2. Left are tač. b, g and h, each on the basis of a law, b and g with safeguards in that law, h with professional secrecy (st. 3). That law orders the register (st. 1), leaves its content to the federal minister (st. 4) and has the data sorted by sex (st. 5). That article names no individual plan, no special category of data and no safeguard for the register; its rule on secrecy binds the carer (čl. 36 st. 6). The law has the centre's professionals draw up and follow the plan with the person, the family and the carer (čl. 2 tač. f, j, čl. 44), and has the centre send the Ministry data on the decision and the contract (čl. 51 st. 3), not the plan. Whether the exceptions hold is a judgment, so the result rests on open terms. Priority: the data law is the higher and the later norm; that names the norm to apply and does not cure the rulebook. Dates: the data law applies since the beginning of October 2025 (čl. 120). Čl. 116 st. 1 orders other laws to be aligned by 8. 3. 2027, names no bylaws and suspends nothing; st. 2 gives controllers that time for processing already begun, so the witness is a person first entered in June 2026. Doubts: (1) the main one: running social protection services (tač. h) is the closest exception of all four candidates of this search, and a register ordered by a law may be enough for it; then nothing collides. What is doubtful is the need for the whole plan beside its number and date, and who in the Ministry is bound by professional secrecy; (2) a plan need not name an illness: law čl. 44 st. 3 asks for goals, activities, time limits and persons. A plan that says nothing on health gives no collision, so the witness has to have such a plan; (3) a centre could leave the health data out of the copy it enters; the rulebook asks for the plan, not an extract. Found in MH-2859 (documentation/leads/mh-2859-foster-care-register-data-protection.md).",
+  "open_terms": [
+    {
+      "term": "u mjeri u kojoj je to propisano zakonom … kojim se propisuju odgovarajuće mjere zaštite",
+      "article": "čl. 11 st. 2 tač. b",
+      "decided_by": "the Personal Data Protection Agency of BiH, under court review",
+      "why": "necessity, proportion and the sufficiency of safeguards are weighed case by case; čl. 51 of the foster care law orders the register and leaves its content to a rulebook"
+    },
+    {
+      "term": "neophodna za potrebe značajnog javnog interesa, na osnovu zakona koji je proporcionalan legitimnom cilju",
+      "article": "čl. 11 st. 2 tač. g",
+      "decided_by": "the Personal Data Protection Agency of BiH, under court review",
+      "why": "necessity, proportion and the sufficiency of safeguards are weighed case by case; čl. 51 of the foster care law orders the register and leaves its content to a rulebook"
+    },
+    {
+      "term": "neophodna za potrebe … upravljanja sistemima i uslugama zdravstvene ili socijalne zaštite na osnovu posebnog zakona",
+      "article": "čl. 11 st. 2 tač. h",
+      "decided_by": "the Personal Data Protection Agency of BiH, under court review",
+      "why": "necessity, proportion and the sufficiency of safeguards are weighed case by case; čl. 51 of the foster care law orders the register and leaves its content to a rulebook"
+    }
+  ],
+  "found_in": "MH-2859",
+  "found_at": "2027-01-02"
+}

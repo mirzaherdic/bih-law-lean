@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2859 · FBiH foster care register 35/18, with čl. 51 of the law 19/17, searched against the state data protection law 12/25 and the personal number law: 4 candidates (BIH-4160 nationality of carers, BIH-4161 nationality of persons in care, BIH-4162 personal numbers, BIH-4163 whole individual plan); certify: MH-3665
 - 2027-01-02 · MH-2846 · Penal provisions of 184 later acts searched against the four misdemeanour laws: 13 candidates (BIH-4121 to BIH-4133) on lowest fines, public bodies as offenders and requests where an order is due; a real case found for BIH-3874.
 - 2027-01-02 · MH-2852 · Weapons in public in SBK and Kanton 10: BIH-2972 and BIH-3352 proved once; 'javna priredba' defined twice in three cantons: BIH-3346, 3347, 3348 rejected (the laws use the term for events that break their rules too); one cross-check filed
 - 2027-01-02 · MH-3509 · Norms of six Kanton 10 bylaws on school standards, workload and class size (395 norms, every unit covered); five candidates from the leads (BIH-4114 to 4118), the other leads dismissed with reasons; search MH-3648

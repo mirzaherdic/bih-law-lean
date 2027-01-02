@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4162",
+  "title": "Personal number of foster carers and persons in care: entered in the central register (FBiH Pravilnik 35/18 čl. 5 tač. 2 e, čl. 6 tač. d, čl. 7 tač. 2 f) vs the number is entered in records only where a law expressly prescribes it (state Zakon o jedinstvenom matičnom broju čl. 18 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o centralnom registru u oblasti hraniteljstva u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/18",
+      "article": "čl. 5 tač. 2",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/35_18.pdf",
+      "quote": "e) JMB"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o centralnom registru u oblasti hraniteljstva u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/18",
+      "article": "čl. 6 tač. d",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/35_18.pdf",
+      "quote": "JMB smještenog hranjenika"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o centralnom registru u oblasti hraniteljstva u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/18",
+      "article": "čl. 7 tač. 2",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/35_18.pdf",
+      "quote": "f) JMB"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o jedinstvenom matičnom broju",
+      "gazette": "Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15",
+      "article": "čl. 18 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs",
+      "quote": "Samo ako je to zakonom izričito propisano, JMB se upisuje u … druge evidencije i javne isprave građana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 51 st. 4",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "Sadržaj i način vođenja registra i evidencije iz stava (1) ovog člana propisuje federalni ministar."
+    }
+  ],
+  "explanation": "The rulebook has the personal number of every potential carer, carer and person in care entered in the central register. The state number law allows the number in records of citizens only where a law expressly prescribes it. The foster care law orders the register (čl. 51 st. 1) and leaves its content to the minister (st. 4); it does not mention the number anywhere (read for 'JMB', 'matični broj'). A rulebook is not a law, and a power to prescribe the content is not an express rule on the number. Entering it meets the rulebook and breaks the number law. Same shape as BIH-2348 (certified) and BIH-3034. Where the FBiH legislator wanted the number in records of social protection it said so: law on institutions of social protection čl. 38 st. 4 tač. c (list of requests for a place), law on support for persons with disabilities 13/25 čl. 46 st. 3 (electronic database of the same Ministry). The pair is set against the number law and not against the data law čl. 54 st. 1, which speaks to the lawmaker (MH-1769). Čl. 18 st. 1 has no time for alignment; the number law is the higher norm, and the later date of the rulebook does not help it. Doubts: (1) the law 13/25 covers the same database for a person in care who also receives a disability benefit: its number may then stand in the database by law, though for that benefit's record; the witness is a person without one; (2) čl. 18 st. 2 leaves the way the number is processed in records to the authority that regulates them, but only in the records of st. 1, where a law prescribes the number; čl. 20 says from which document it is copied; (3) another law not in the corpus may prescribe it for this register. Found in MH-2859 (documentation/leads/mh-2859-foster-care-register-data-protection.md).",
+  "found_in": "MH-2859",
+  "found_at": "2027-01-02"
+}
