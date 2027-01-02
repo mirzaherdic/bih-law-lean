@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00662",
+  "category": "repeated_word",
+  "act": "canton-zenicko-dobojski/odluka-o-utvrdjivanju-kriterija-za-upucivanje-na-banjsko-klimatsko-lijecenje",
+  "article": "čl. XI",
+  "quote": "liječenje liječenje",
+  "target": "'liječenje' twice",
+  "word": "liječenje",
+  "paragraph": 1,
+  "offset": 62,
+  "evidence": "'liječenje liječenje' in čl. XI, the same word twice in a row. Checked: the gazette page of Službene novine Zeničko-dobojskog kantona 1/26 prints 'na banjsko-klimatsko liječenje liječenje su:' (text layer of the issue on zdk.ba, read in MH-3398).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonZenickoDobojskiOdlukaOUtvrdjivanjuKriterijaZaUpucivanj.lint_00662",
+  "found_in": "MH-3398"
+ }
+]

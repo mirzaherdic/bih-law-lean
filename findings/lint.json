@@ -6777,5 +6777,35 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiOdlukaONacinuIPostupkuKoristenjaZdra.lint_00660",
   "found_in": "MH-3399"
+ },
+ {
+  "id": "LINT-00661",
+  "category": "broken_internal_ref",
+  "act": "canton-zenicko-dobojski/odluka-o-obimu-prava-na-koristenje-ortopedskih-i-drugih-pomagala-i-stomatolosko-protetske-pomoci",
+  "article": "čl. 23",
+  "quote": "člana 5. stav (3) ove Odluke",
+  "target": "čl. 5 st. 3",
+  "target_act": "canton-zenicko-dobojski/odluka-o-obimu-prava-na-koristenje-ortopedskih-i-drugih-pomagala-i-stomatolosko-protetske-pomoci",
+  "target_article": "čl. 5",
+  "target_paragraph": 3,
+  "evidence": "canton-zenicko-dobojski/odluka-o-obimu-prava-na-koristenje-ortopedskih-i-drugih-pomagala-i-stomatolosko-protetske-pomoci čl. 5 has 2 paragraph(s) (numbered 1 to 2).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonZenickoDobojskiOdlukaOObimuPravaNaKoristenjeOrtopedski.lint_00661",
+  "found_in": "MH-3398"
+ },
+ {
+  "id": "LINT-00662",
+  "category": "repeated_word",
+  "act": "canton-zenicko-dobojski/odluka-o-utvrdjivanju-kriterija-za-upucivanje-na-banjsko-klimatsko-lijecenje",
+  "article": "čl. XI",
+  "quote": "liječenje liječenje",
+  "target": "'liječenje' twice",
+  "word": "liječenje",
+  "paragraph": 1,
+  "offset": 62,
+  "evidence": "'liječenje liječenje' in čl. XI, the same word twice in a row. Checked: the gazette page of Službene novine Zeničko-dobojskog kantona 1/26 prints 'na banjsko-klimatsko liječenje liječenje su:' (text layer of the issue on zdk.ba, read in MH-3398).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonZenickoDobojskiOdlukaOUtvrdjivanjuKriterijaZaUpucivanj.lint_00662",
+  "found_in": "MH-3398"
  }
 ]
