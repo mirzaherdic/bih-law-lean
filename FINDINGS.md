@@ -49302,7 +49302,7 @@ Who: the Central Bank. Witness: it buys six-month treasury bills of the governme
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **9** · broken internal reference: **258** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **95**
+Total: broken reference to another act: **9** · broken internal reference: **259** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **95**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -49500,6 +49500,12 @@ broken internal reference: 2
 
 - LINT-00153 (probable, broken internal reference) čl. 46: “članka 13. stavka 3., članka 34. stavka 2. i članka 36. stavka 2. ovog Zakona” → čl. 13 st. 3. canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti čl. 13 has 2 paragraph(s) (not numbered; the act cites its paragraphs by position and they are the entries of articles.jsonl, meta.json 'paragraphs_by_position'). Lean: `BihLaw.Lint.Generated.Canton10ZakonOZnanstvenoistrazivackojDjelatnosti.lint_00153`
 - LINT-00154 (certain, broken internal reference) čl. 46: “članka 13. stavka 3., članka 34. stavka 2. i članka 36. stavka 2. ovog Zakona” → čl. 36 st. 2. canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti čl. 36 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.Canton10ZakonOZnanstvenoistrazivackojDjelatnosti.lint_00154`
+
+### corpus/canton-bosansko-podrinjski/odluka-o-nacinu-i-postupku-koristenja-zdravstvene-zastite-osiguranih-lica-iz-federacije-bih-na-teritoriji-drugog-entiteta-odnosno-distrikta-brcko-bih
+
+broken internal reference: 1
+
+- LINT-00660 (probable, broken internal reference) čl. 4: “člana 2. stav 1. tačka a) ove Odluke” → čl. 2 st. 1 tač. a. canton-bosansko-podrinjski/odluka-o-nacinu-i-postupku-koristenja-zdravstvene-zastite-osiguranih-lica-iz-federacije-bih-na-teritoriji-drugog-entiteta-odnosno-distrikta-brcko-bih čl. 2 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point a; its list has 1 indents (1). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiOdlukaONacinuIPostupkuKoristenjaZdra.lint_00660`
 
 ### corpus/canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje-i-odgoj
 

@@ -6,7 +6,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/canton-bosansko-podrinjski--education.md`: BPK Goražde: pedagogical standards for preschool, primary, secondary and higher education; education laws and bylaws found by survey, to ingest.
 `corpus/sources/canton-bosansko-podrinjski--police-and-pay.md`: BPK Goražde: internal affairs laws, police and authorities' pay, civil service, weapons and public order.
 `corpus/sources/canton-bosansko-podrinjski--social-protection.md`: BPK Goražde: social protection law and law on veterans' supplementary rights.
-`corpus/sources/canton-bosansko-podrinjski--health.md`: health insurance bylaws found by survey, to ingest.
+`corpus/sources/canton-bosansko-podrinjski--health.md`: health insurance bylaws: survey, and the acts of the institute ingested in MH-3399.
 
 ## BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759)
 
