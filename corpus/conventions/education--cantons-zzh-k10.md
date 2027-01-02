@@ -65,6 +65,13 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   are norms on the paragraph ("(item lj) …"), the others `tač. a`. Each state of affairs of čl. 8 and each case of čl. 14 to
   16 is one norm of the inspector. Further value keys: `age_years_below`, `residence_years_min`, `leave_days_min`,
   `acquired_until` (a date). Leads noticed while reading: `documentation/leads/mh-795-zzh-education.md`.
+- The pedagogical standard of primary schools of Zapadnohercegovački kanton (MH-3500: 1/09; text in `scripts/corpus/zzh_primary_standard_norms.txt`) uses the MH-211 addressees and the MH-3182 rules for
+  tables. Who builds and equips is not said: čl. 21 and 23 are addressed to the founder, čl. 24 and 25 to the school. 'Treba', 'potrebno je' stand as a condition. What a class or group may count is an
+  `obligation` of `class (razredni odjel)`, `combined class (…)`, `class with a special programme (…)` or `educational group (…)`; an optimum is a `definition` with `count_opt`. Rooms (čl. 22) are one norm per numbered group.
+  The annex is cited whole (`Prilog`), one norm per coefficient and per row: an `obligation` with `deadline_date` where the coefficient sets a day, else a `definition`. Provisions with a later entry into force (čl. 51) or a coefficient
+  other than 0 carry both as a condition, every norm the condition of law 20/17 čl. 103 st. 3. Further addressees: `network of primary schools (…)`, `enrolment area (…)`, `branch school (…)`, `training school (…)`,
+  `school with aggravated working conditions (…)`, `coefficient of feasibility (…)`. Value keys: `accompanying_persons` with `pupils_max` / `per_pupils`, `count_reduction`, `area_m2_per_pupil`, `area_m2_per_employee_min`,
+  `<post>_count`, `hall_length_m`, `temperature_c`, `coefficient`.
 - The vocational secondary education law of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-794: Zakon o srednjem
   strukovnom obrazovanju i obuci 2/25, as published; Croatian) uses the MH-211 cantonal bodies and school organs and adds: `school
   (vocational; ustanova za srednje strukovno obrazovanje i obuku)`, `business entity (poslovni subjekt)`, `mentor (at the business

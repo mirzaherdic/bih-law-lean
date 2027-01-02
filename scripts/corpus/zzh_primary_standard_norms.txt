@@ -1,0 +1,450 @@
+# Norms of the ŽZH pedagogical standard of primary schools (1/09), by hand after reading each article (MH-3500).
+# Format and codes: zzh_primary_standard_norms.py.
+1.1 | d | ST | lays down the minimum infrastructural, financial and staffing conditions for carrying out and developing primary schooling, and equal conditions for its even development in the whole territory of the canton
+1.2 | d | ST | applies to all primary schools in the canton, except schools that work by an alternative programme | c: except schools that work by an alternative programme
+2 | d | school (škola) | educational institution in which official education is carried out | q: =- Škola –
+2 | d | S | educational institution that carries out education and has at least one class in each of grades I to IX | v: classes_min=9 | q: =- Osnovna škola –
+2 | d | BS | educational branch of a school, outside the seat of the main school, with which it is connected in programme and staff; it is organised if the enrolment quota secures pupils for at least one class in each of grades I to V, or VI to IX, and if it meets the Standard for the activity | c: čl. 5 st. 3 speaks only of grades I to V | q: =- Područna škola – | r: čl. 5 st. 3
+2 | d | BC | dislocated class or classes formed outside the seat of the main school that do not meet the conditions for founding a branch school | q: =- Područni odjel – | r: čl. 5 st. 4
+2 | d | SH | educational institutions in hilly and mountainous areas with weak transport links, and schools that have or get that status by special regulations of the ministry competent for education | c: čl. 28 st. 1 names only the first group | q: =- Osnovne škole s otežanim | r: čl. 28 st. 1; čl. 28 st. 3
+2 | d | NET | set of primary school institutions, main and branch schools and branch classes that carry out primary schooling in a local area, determined by defining the enrolment area | q: =- Mreža osnovnih škola –
+2 | d | AREA | area from which pupils with registered residence or stay there have the right to attend a certain school or institution that carries out primary schooling | q: =- Upisno područje – | r: čl. 3 st. 9
+2 | d | P | participant in education, formally enrolled in a primary or secondary school, who acquires knowledge and develops abilities, skills, habits and educational values by attending compulsory and non-compulsory primary school | q: =- Učenik – sudionik
+2 | d | PS | pupil with difficulties or potentially gifted pupil | q: =- Učenik s posebnim
+2 | d | PD | pupil with a degree and kind of difficulties established under social care regulations (impaired sight or hearing, disorder of speech, voice and language communication and specific learning difficulties, motor disturbances, reduced intellectual abilities, behavioural disorder, autism, or several kinds and degrees of difficulties in psychophysical development), included in a regular or special primary school institution, who follows teaching by a regular, individualised or special programme depending on the kind and degree of the impairment | q: =- učenik s teškoćama –
+2 | d | PG | pupil of above-average intellectual, academic, creative or psychomotor abilities | q: =- darovit učenik –
+2 | d | T | professionally qualified person for teaching and educating pupils in an educational institution | q: =- Učitelj –
+2 | d | TS | professionally qualified person of the educational-rehabilitation profile for teaching and educating pupils with difficulties | q: =- Učitelj za provođenje
+2 | d | TM | professionally qualified person who leads students during the practical training of students of a higher institution for the education of teachers, or teacher for work with potentially gifted pupils in primary school | q: =- Učitelj-mentor –
+2 | d | CL | group of pupils of the same grade, of similar age and educational and emotional maturity | q: =- Razredni odjel –
+2 | d | CS | group of pupils of the same grade and similar age, with special educational needs, included in a special programme for pupils with greater learning difficulties | q: =- Posebni razredni odjel –
+2 | d | CC | group of pupils made up of two, three or four grades, usual in schools with a small number of pupils | v: grades_count_min=2, grades_count_max=4 | q: =- Kombinirani razredni odjel –
+2 | d | GR | certain number of pupils, relatively stable in composition, of one, two or more grades, formed for elective, supplementary and additional teaching, extracurricular activities or another form of school work | q: =- Odgojno-obrazovna skupina – | r: čl. 11 st. 1
+2 | d | classroom (učionica) | school room in which class teaching or subject teaching and other forms of school work are held | q: =- Učionica –
+2 | d | teaching plan (nastavni plan) | document that prescribes the names and number of subjects and other school activities, and the weekly and yearly number of hours for each subject and grade | q: =- Nastavni plan – | r: čl. 16 st. 2
+2 | d | teaching programme (nastavni program) | document that prescribes the aim, content and scope of each subject and the content and scope of all other teaching and school activities | q: =- Nastavni program –
+2 | d | alternative programme (alternativni program) | another available teaching plan and programme | q: =- Alternativni program – | r: čl. 1 st. 2
+2 | d | teaching (nastava) | planned and organised educational activity in a school or other educational institution | q: =- Nastava –
+2 | d | regular teaching (redovita nastava) | educational activity in school that binds to attendance or participation by the prescribed teaching plan and programme, defined by the school year in its full length | q: =- Redovita nastava –
+2 | d | subject teaching (predmetna nastava) | teaching organised by subjects composed by educational areas | q: =- Predmetna nastava –
+2 | d | extracurricular activity (izvannastavna aktivnost) | form of activity that the school plans, organises and carries out and that the pupil joins independently, without obligation and voluntarily | q: =- Izvannastavna aktivnost –
+2 | d | supplementary teaching (dopunska nastava) | individualised work in groups for pupils who do not follow the regular programme with the expected success | q: =- Dopunska nastava – | r: čl. 11 st. 5
+2 | d | additional teaching (dodatna nastava) | individualised work for potentially gifted pupils | q: =- Dodatna nastava – | r: čl. 11 st. 4
+2 | d | shift (smjena) | organisation of the daily timetable in two or three terms so that teaching can be held for all pupils of the enrolment area | c: čl. 3 st. 12 allows at most two shifts | v: shifts_min=2, shifts_max=3 | q: =- Smjena – | r: čl. 3 st. 12
+2 | d | half-day teaching (poludnevna nastava) | teaching organised in one shift | q: =- Poludnevna nastava –
+2 | d | all-day teaching (cjelodnevna nastava) | teaching held during the day, as a rule from 9 to 16 hours for the same pupils, with intervals of out-of-school and extracurricular activities | c: RULE | v: starts_at_hour=9, ends_at_hour=16 | q: =- Cjelodnevna nastava –
+2 | d | ES | organised stay of children in school after regular compulsory teaching and school activities, with meals | q: =- Produženi boravak – | r: čl. 11 st. 8
+2 | d | EP | programme of professional help to pupils with special educational needs: help in mastering educational content, rehabilitation programmes and interest groups for stimulating creativity | q: =- Produženi stručni postupak – | r: čl. 11 st. 6
+2 | d | PA | professionally qualified person for help in teaching and school work, who does the work that arises from or is connected with pedagogical work and gives educational-rehabilitation support | q: =- Stručni suradnik –
+2 | d | hospital teaching (nastava u bolnici) | temporary or permanent form of the primary school programme for a pupil placed in hospital and prevented for a longer time from regular attendance at the main school | q: =- Rad s djecom smještenom | r: čl. 34
+2 | o | S | organise hospital teaching | c: the nearest primary school; čl. 34 st. 1 has the institution in which the pupil is placed or the nearest primary school | q: =- Rad s djecom smještenom | r: čl. 34 st. 1
+2 | d | home teaching (nastava u kući) | form of the primary school programme for a pupil prevented by illness for a longer time from attending teaching regularly | q: =- Rad s djecom oboljelom | r: čl. 35
+2 | o | S | organise home teaching | c: the nearest primary school; čl. 35 has the school the pupil attends, which may organise it | q: =- Rad s djecom oboljelom | r: čl. 35
+2 | d | professional development of teachers and professional associates (stručno usavršavanje) | permanent professional development through official and unofficial, group or individual forms of education, to improve personal abilities and skills of the profession and the whole of educational work | q: =- Stručno usavršavanje | r: čl. 18
+2 | d | advancement of teachers and professional associates (napredovanje) | possibility of acquiring higher titles of teacher, mentor and teacher adviser through evaluation of the success of work with pupils, professional work outside teaching and professional development | q: =- Napredovanje učitelja | r: čl. 19
+2 | d | TB | basic educational aid that contains a system of knowledge of a subject, suited pedagogically, psychologically, didactically and methodically to learning and teaching, and sets out the content established by the teaching plan and programme | q: =- Udžbenik – | r: čl. 39
+2 | d | class teaching (razredna nastava) | form of teaching in the lower grades of primary school in which one teacher teaches most of the content | q: =- Razredna nastava –
+3.1 | d | NET | covers the institutions that carry out primary schooling, with all buildings of main and branch schools and relocated buildings in which compulsory primary schooling is carried out, with the enrolment area of each from which children may attend
+3.2 | d* | NET | comprises: schools for pupils with special educational needs; schools with special classes; schools in the language and script of national minorities and schools with special classes in their languages; art schools (music and dance); sports schools; schools with extended stay; schools for adult education; schools with a classical group of subjects; schools without spatial obstacles; schools with a sports ground; schools with swimming pools; schools open during the summer holidays; model schools | q: ALL | r: čl. 3 st. 1
+3.3 | o | NET | is organised so that it meets the needs established by systematic monitoring and forecasting of demographic, economic and urban movements in the canton, the requirements of accessibility and rational organisation of enrolment areas, and the conditions and criteria of this Standard
+3.4 | d | accessibility (dostupnost) | every child of compulsory school age is given the possibility of regular primary schooling in a primary school, another authorised institution or a school building, at a suitable distance from the place of residence and with transport links that do not endanger the pupils' safety | r: čl. 3 st. 3
+3.5 | o | NET | schooling is secured in a building whose distance from the place of residence requires no transport | c: pupils of class teaching (razredna nastava); whenever possible; PASSIVE
+3.6 | d | suitable distance (primjerena udaljenost) for pupils with difficulties | distance that does not require separation from the family | q: Za učenike s teškoćama...iz obitelji.
+3.6 | p | competent body (not named) | send a pupil to a special educational institution outside the place of residence | c: exceptional cases; pupil with difficulties; rehabilitation cannot be achieved in the nearest primary school; PASSIVE | q: U iznimnim...osnovnoj školi.
+3.7 | o | NET | schools that carry out non-compulsory programmes of primary schooling (music, dance, sports, adult education) must be accessible so that the interests and needs of the population of the area are met
+3.8 | d | rational organisation of enrolment areas (racionalni ustroj upisnih područja) | organisation that enables the pupils' needs to be met optimally, having regard to the existing school capacities | r: čl. 3 st. 3
+3.9 | d | AREA | area from which pupils with registered residence or stay there have the right to attend a certain school or institution | q: Upisno područje je...osnovnoškolsku djelatnost.
+3.9 | o | NET | the enrolment area is established for every primary school institution and includes all its branches and buildings | c: PASSIVE | q: Upisno se područje...te ustanove.
+3.10 | p | F | establish a joint enrolment area for two primary school institutions by uniting the whole or parts of their enrolment areas | c: the two institutions have the same founder; their enrolment areas border on each other; demographic data on future school children or the number of enrolled pupils show that an even distribution would use the capacities of both more rationally or make work in one shift possible; the text names no actor (passive), st. 11 has the founder decide on the distribution | v: count_institutions=2 | r: čl. 3 st. 11
+3.11 | c | F | decides on the distribution among schools of the children of compulsory school age from the joint enrolment area | c: at the latest one year before the children's enrolment in the first grade | v: deadline_years_before=1, deadline_from=counted back from enrolment in the first grade | q: O rasporedu...u prvi razred
+3.11 | o | F | inform the parents or guardians of the decision on the distribution | c: joint enrolment area | q: O rasporedu...skrbnike obveznika.
+3.11 | x | F | the requirements of accessibility may not be impaired by establishing a joint enrolment area | c: PASSIVE | q: Utvrđivanjem...dostupnosti. | r: čl. 3 st. 4
+3.12 | d | AREA | its size is determined by the accommodation capacity of the school (established on the possibility of working in one and at most two shifts), demographic indicators and transport links | v: shifts_max=2
+3.13 | p | parent (roditelj/skrbnik) | enrol a child of compulsory school age in a school to which the child does not belong by enrolment area | c: within the possibilities of the school
+3.14 | x | S | the enrolment of children from other enrolment areas may not impair the optimal organisation of the school's work or prevent the enrolment of children who belong to the school's enrolment area
+4.1 | d | S | may be regular, special, art schools and schools in the language and script of national minorities
+4.2 | d | SR | work by the regular teaching plan and programme for children whose chronological, educational, social and emotional age corresponds to the grade
+4.3 | d | SP | work by special teaching plans and programmes and are organised for the compulsory primary schooling of children with difficulties
+4.4 | p | SR | carry out special programmes as a part of its activity | q: Posebne programe...svoje djelatnosti.
+4.4 | p | S | organise classes for pupils with difficulties | q: Škola može ustrojiti...s teškoćama.
+4.5 | c | SR | carry out primary education of adults as a part of their activity | q: Osnovno obrazovanje odraslih...kao dio djelatnosti
+4.5 | c | public institution (authorised; druga ovlaštena javna ustanova) | carry out primary education of adults as the primary activity or as a part of the activity | q: ^
+5.1 | d* | S | institution that: carries out the whole regular or special teaching plan and programme prescribed for compulsory, or in art schools non-compulsory, primary schooling; and meets the staffing, space, technical and other conditions established by regulations | q: ALL
+5.2 | p | S | have branch schools and branch classes
+5.3 | d | BS | organisational unit outside the seat of the school | q: Područna škola...sjedišta škole
+5.3 | o | BS | is organised only if it has an enrolment area that secures at least one class in each of grades I to V and meets the basic staffing, space and technical conditions | c: čl. 2 also allows grades VI to IX | v: classes_min=5 | q: a ustrojava se...obavljanje djelatnosti. | r: čl. 2
+5.4 | d | BC | are dislocated in buildings in which teaching is held outside the seat of the school, and do not meet the conditions for a branch school except the staffing, space and technical conditions necessary for the activity
+6.1 | o | S | have at least nine classes, at least one in each of grades I to IX | c: exception: st. 2 | v: classes_min=9 | r: čl. 6 st. 2
+6.2 | p | S | have fewer grades or organise combined classes | c: exceptionally, because of special circumstances; school with aggravated working conditions or special educational institution
+6.3 | d | optimal school (optimalna škola) | primary school that works in one shift and has 16 to 20 classes | v: classes_min=16, classes_max=20, shifts=1
+6.4 | o | S | work in one shift: half-day, extended or all-day | c: čl. 6 st. 5, čl. 3 st. 12 and čl. 21 st. 2 allow two shifts | v: shifts=1 | q: Rad osnovne...cjelodnevno. | r: čl. 6 st. 5
+6.4 | d | work in one shift | enables the educational aims to be achieved optimally by different forms of teaching, extracurricular and free activities, supplementary and additional teaching, and a proper alternation of work, rest and meals | q: Taj rad...prehrane učenika.
+6.5 | o | S | have at most 32 classes | c: educational work is carried out in two shifts | v: classes_max=32, shifts=2
+7.1 | d | teaching (nastava) | is held, depending on the subject, in a regular, special or combined class or in educational groups
+7.2 | d | teaching (nastava) | is held in the school space and outside it
+7.3 | o | S | have one accompanying person, a teacher or professional associate of the school, for a group of at most 14 pupils | c: teaching outside the school space; 'potreban je' | v: accompanying_persons=1, pupils_max=14
+7.4 | o | S | secure an accompanying person for 1 pupil with impaired sight or hearing, motor impairment, autism, considerably reduced intellectual abilities or organically caused behavioural disorders | c: teaching outside the school space; 'potrebno je osigurati' | v: accompanying_persons=1, pupils_max=1 | q: ^ … =- 1 učenika
+7.4 | o | S | secure an accompanying person for up to 5 pupils of reduced intellectual abilities | c: teaching outside the school space; 'potrebno je osigurati' | v: accompanying_persons=1, pupils_max=5 | q: ^ … =- do 5 učenika sniženih
+7.4 | o | S | secure an accompanying person for up to 5 pupils with behavioural disorders placed in educational homes | c: teaching outside the school space; 'potrebno je osigurati' | v: accompanying_persons=1, pupils_max=5 | q: ^ … =- do 5 učenika s poremećajima
+8.1 | d | CL | the optimal number of pupils is 20 | v: count_opt=20 | q: Optimalan je...odjelu 20
+8.1 | o | CL | have at least 14 and at most 28 pupils | c: exceptions: čl. 8 st. 3 to 5, čl. 9, čl. 10 and čl. 28 st. 2; the annex applies the maximum 'počevši od prvih razreda' | v: count_min=14, count_max=28 | q: ^ | r: čl. 8 st. 3; čl. 8 st. 4; čl. 28 st. 2; Prilog
+8.2 | d | CL | is formed of pupils of the same grade, a combined class of pupils of two or exceptionally more grades, for regular teaching by a regular or special teaching plan and programme | r: čl. 10
+8.3 | p | CL | be formed with fewer pupils than st. 1 | c: teaching in the language and script of national minorities | r: čl. 8 st. 1
+8.4 | o | CL | include at most 3 pupils with difficulties | v: pupils_with_difficulties_max=3 | q: U razredni odjel...s teškoćama
+8.4 | o | CL | have at most 20 pupils in all | c: the class includes pupils with difficulties (1 to 3); the text does not say whether the limit depends on their number | v: count_max=20 | q: ^
+8.5 | o | CL | the number of pupils is reduced by 2 | c: for the inclusion of one pupil with other special educational needs | v: count_reduction=2, per_pupils=1
+9 | o | CS | have at most 7 pupils with impaired sight or hearing, voice, speech and language difficulties, motor disorders or organically caused behavioural disorders, or pupils with behavioural disorders placed in educational homes | v: count_max=7 | q: ^ … =- 7 učenika
+9 | o | CS | have at most 9 pupils of reduced intellectual abilities | v: count_max=9 | q: ^ … =- 9 učenika
+9 | o | CS | have at most 3 to 5 pupils with autism and considerably reduced intellectual abilities | c: 'najviše 3-5' | v: count_max_lower=3, count_max=5 | q: ^ … =- 3-5 učenika
+10.1 | d | CC | is organised for pupils of class teaching (razredna nastava) | c: exception: st. 2 | q: Kombinirani razredni odjel ustrojava...razredne nastave.
+10.1 | o | CC | have at most 16 pupils | c: two grades | v: grades_count=2, count_max=16 | q: Kombinirani razredni odjel od dva...16 učenika
+10.1 | o | CC | have at most 14 pupils | c: three grades | v: grades_count=3, count_max=14 | q: kombinirani razredni odjel od tri razreda najviše 14 učenika
+10.1 | o | CC | have at most 12 pupils | c: four grades | v: grades_count=4, count_max=12 | q: kombinirani razredni odjel od tri...12 učenika.
+10.2 | p | S | organise a combined class for pupils of subject teaching, with at most 10 pupils | c: exceptionally; RULE (for the number) | v: count_max=10
+10.3 | p | S | organise a combined class of two grades that includes one pupil with impaired sight or hearing, motor disorders or an organically caused behavioural disorder, with at most 10 pupils | c: RULE (for the number); st. 4 reduces the number by 4 for each pupil with difficulties, which gives 12 for two grades | v: grades_count=2, count_max=10, pupils_with_difficulties=1 | r: čl. 10 st. 4
+10.4 | o | CC | the number of pupils is reduced by 4 for each pupil with difficulties | v: count_reduction=4, per_pupils=1 | r: čl. 10 st. 1
+10.5 | x | CC | pupils with difficulties may not be included | c: combined class of three or four grades | v: grades_count_min=3, grades_count_max=4
+11.1 | d | GR | is formed of pupils of the same or of two or more grades for elective, supplementary and additional teaching, extracurricular activities or another form of direct educational work
+11.2 | o | GR | elective teaching of informatics, religious education and a second foreign language is held by the criteria of regular teaching | q: Odgojno-obrazovni rad...redovite nastave | r: čl. 8 st. 1
+11.2 | p | GR | elective religious education is held also in groups of fewer than 14 pupils | v: count_below=14 | q: izborna nastava iz vjeronauka...14 učenika.
+11.3 | o | GR | is organised for class teaching and subject teaching for pupils of national minorities who learn the mother tongue and culture (model C) | r: čl. 30 st. 3
+11.4 | d | additional teaching (dodatna nastava) | individualised work in groups of up to 8 pupils | c: RULE | v: count_max=8
+11.5 | d | supplementary teaching (dopunska nastava) | individualised work in groups of up to 8 pupils | c: RULE; st. 7 has at most 5 for pupils with difficulties | v: count_max=8 | r: čl. 11 st. 7
+11.6 | o | EP | is carried out in a group of at most 10 pupils with the same kind and degree of difficulties | v: count_max=10 | q: Produženi...stupnjem teškoća
+11.6 | o | EP | is carried out in a group of at most 5 pupils with different kinds and degrees of difficulties | v: count_max=5 | q: ^
+11.7 | o | S | organise supplementary teaching in a group of at most 5 pupils for all pupils with difficulties | c: the pupils are schooled by a regular or individualised programme; 'obvezno se organizira' | v: count_max=5
+11.8 | d | ES | form of educational work for pupils of class teaching, transitional towards all-day educational work | q: Produženi boravak oblik...odgojno-obrazovnom radu.
+11.8 | o | ES | is organised with at least 14 pupils, as a rule with 20 | c: RULE (for the 20) | v: count_min=14, count_opt=20 | q: Organizira se...20 učenika.
+11.8 | o | competent body (not named) | regulate the extended stay of pupils by a special regulation | q: Produženi boravak učenika...propisom.
+12.1 | o | S | have a suitable number of employees for teaching and other work | c: in accordance with existing regulations
+12.2 | o | teacher (učitelj), professional associate (stručni suradnik) and director (ravnatelj) | enter into employment in accordance with the regulations on work in primary school
+13.1 | o | S | establish the number of teachers on the basis of the number of hours of direct educational work prescribed by the teaching plan | c: in accordance with the implementing regulation of the competent ministry; PASSIVE
+13.2 | d | educational work (odgojno-obrazovni rad) | covers regular teaching, elective teaching, supplementary and additional teaching, extracurricular activities and the class teacher's hour
+13.3 | o | S | establish the weekly load of a teacher with educational work in accordance with the implementing regulation of the competent ministry | c: PASSIVE
+13.4 | o | S | establish the total weekly number of hours of additional and supplementary teaching and extracurricular activities in the school's annual plan and programme
+14.1 | d | PA | those needed for the educational work of a primary school are: pedagogue, psychologist, expert of the educational-rehabilitation profile, librarian and health worker
+14.2 | o | SR | employ 2 professional associates, one of whom must be a pedagogue | c: up to 180 pupils | v: pupils_max=180, professional_associate_count=2, pedagogue_count=1
+14.3 | o | S | employ 3 professional associates | c: more than 180 and fewer than 500 pupils; no provision for exactly 500 pupils | v: pupils_above=180, pupils_below=500, professional_associate_count=3 | q: Osnovna škola...3 stručna suradnika.
+14.3 | o | S | employ 4 professional associates | c: more than 500 pupils; no provision for exactly 500 pupils | v: pupils_above=500, professional_associate_count=4 | q: Škola koja...4 stručna suradnika.
+14.4 | p | S | have a professional associate of the educational-rehabilitation profile | c: 15 to 20 pupils with a decision on the suitable form of schooling, integrated in regular classes; 'ima pravo'; no provision for more than 20 such pupils | v: pupils_with_difficulties_min=15, pupils_with_difficulties_max=20
+14.5 | o | S | a health worker is employed in accordance with the needs of the school's pupils, with the approval of the ministry competent for education
+15.1 | o | S | employ a secretary and a head of accounting | q: Osnovna škola...računovodstva.
+15.1 | o | MIN | establish by an implementing regulation the list and description of their work, the number of posts and the working hours | c: NM | q: Popis i opis...ministarstva.
+15.2 | o | S | establish the number of employees for auxiliary and technical work on the basis of the available indoor and outdoor space of the school, the kind of heating and the number of pupils' meals | c: PASSIVE
+15.3 | o | S | establish the number of cleaners by the area of the indoor space and the outdoor surroundings in use, with at least 450 m² per cleaner | c: schools heated with solid fuel or fuel oil; PASSIVE | v: area_m2_per_employee_min=450 | q: Broj izvršitelja...loživo ulje
+15.3 | o | S | establish the number of cleaners by the area of the indoor space and the outdoor surroundings in use, with at least 600 m² per cleaner | c: schools with central heating; PASSIVE | v: area_m2_per_employee_min=600 | q: Broj izvršitelja...centralnim grijanjem.
+15.3 | o | S | establish the number of cleaners in the corresponding proportion | c: the school's space is 25% larger or smaller than that established before; PASSIVE | v: percent_difference=25 | q: Ukoliko je...omjeru.
+15.4 | o | S | establish the number of caretakers, stokers or school craftsmen by the total area of the indoor space, 3000 m² per post, and by the number of branch schools and dislocated buildings and the needs of the school's work | c: PASSIVE | v: area_m2_per_employee=3000 | q: Broj izvršitelja...rada škole.
+15.4 | o | S | establish the number of caretakers, stokers or school craftsmen in the corresponding proportion | c: the school's space is 25% larger or smaller than that established before; PASSIVE | v: percent_difference=25 | q: Ukoliko je...omjeru.
+15.5 | o | S | establish the number of cooks by the quantity of lunches or milk meals prepared for pupils, at least 70 lunches or 270 milk meals a day per cook | c: PASSIVE | v: lunches_per_day_per_employee_min=70, milk_meals_per_day_per_employee_min=270 | q: Broj izvršitelja...dnevno.
+15.5 | o | S | establish the number of cooks in the corresponding proportion | c: the number of meals is 25% larger or smaller than that established before; PASSIVE | v: percent_difference=25 | q: Za broj obroka...omjeru.
+15.6 | p | S | have a driver | c: regular primary school or special educational institution that carries out primary schooling for pupils with difficulties; it has its own vehicle for the transport of pupils; 'imaju pravo'
+15.7 | p | S | secure a teaching assistant, a sign language interpreter and a personal assistant | c: for pupils who by the decision on the suitable form of schooling need help in learning, moving and carrying out school activities and tasks
+16.1 | o | S | carry out primary schooling on the basis of the teaching plan and programme for primary school | c: PASSIVE
+16.2 | d* | teaching plan (nastavni plan) | prescribes the weekly and yearly number of hours by grade for: compulsory and elective subjects; other forms of direct educational work such as supplementary teaching and additional work, extracurricular activities and the class teacher's hour; the extended professional procedure for pupils with special educational needs | q: ALL
+16.3 | d | extracurricular activity (izvannastavna aktivnost) | its scope, content and realisation depend on the organisation of teaching in the school and on the possibilities of all-day educational work
+16.4 | o | S | secure the conditions for the programme and activities of extracurricular content, in cooperation with the bodies of local and regional self-government, civil society, parents or guardians and others | c: in accordance with the possibilities of the school and the interests of the pupils; PASSIVE
+17.1 | o | SR | a teaching hour lasts 45 minutes | c: RULE | v: lesson_minutes=45
+17.2 | o | S | give a break of at least five minutes between two teaching hours | v: break_minutes_min=5 | q: Odmor između...pet minuta
+17.2 | o | S | give a long break of at least 15 minutes | v: long_break_minutes_min=15 | q: veliki odmor najmanje 15 minuta
+17.2 | o | S | give the long break after two teaching hours | c: pupils of class teaching | v: lessons_before_long_break=2 | q: veliki odmor...razredne nastave.
+17.2 | o | S | adapt the breaks to the forms of work, stay and meals of the pupils | c: all-day educational work | q: Odmori u provedbi...prehrane učenika.
+17.3 | o | S | load pupils of class teaching with at most 25 hours a week of regular, elective, additional and supplementary teaching and the class teacher's hour, evenly distributed | v: lessons_per_week_max=25 | q: Učenici razredne nastave mogu...tjedno
+17.3 | o | S | load pupils of subject teaching with at most 30 hours a week of regular, elective, additional and supplementary teaching and the class teacher's hour, evenly distributed | v: lessons_per_week_max=30 | q: Učenici razredne nastave mogu...30 sati, ravnomjerno raspoređenih tjedno.
+17.3 | p | S | load pupils of class and subject teaching with five further hours | c: teaching in the language and script of national minorities | v: lessons_per_week_increase_max=5 | q: Učenici razredne i predmetne...pet sati.
+17.4 | c | MIN | prescribes the breaks between the educational periods | c: MQ
+18.1 | o | TPA | take part in professional development at state level at least once in two years | v: count_min=1, period_years=2 | q: ^ … =- najmanje jednom
+18.1 | o | TPA | take part in professional development at cantonal level at least three times a year | v: count_per_year_min=3 | q: ^ … =- najmanje tri puta
+18.1 | o | TPA | take part regularly in professional development in the school in which they work | q: ^ … =- redovito
+18.1 | o | TPA | develop personally in accordance with the work and duties entrusted to them | q: ^ … =- osobno
+18.2 | c | MIN | approves the contents of compulsory professional development | c: MQ; in accordance with the strategy of the education system | q: Sadržaje...sustava
+18.2 | c | competent educational institutions and other approved entities (nadležne ustanove za odgoj i obrazovanje i drugi subjekti) | organise and carry out professional development | c: the other entities need the approval of the ministry competent for education | q: organiziraju ih...obrazovanje.
+18.3 | o | MIN | publish the programmes of professional development at state and cantonal level for the next school year, at the latest by the end of the current teaching year | c: MQ | v: deadline_annual=end of the current teaching year
+18.4 | o | TC | adopt each year the plan of permanent professional development | q: Učiteljsko vijeće...usavršavanja
+18.4 | o | educational staff (odgojno-obrazovni radnici) | comply with the plan of permanent professional development | c: adopted by the teachers' council | q: ^
+18.5 | d | annual plan and programme of professional development of the teacher and professional associate | is a part of the school's annual plan and programme of work
+18.6 | d | annual plan and programme of professional development of the teacher and professional associate | states for each teacher and professional associate the forms of professional development and the number of hours planned for each form
+18.7 | o | TA | submit a report on their professional development at least once a year | v: count_per_year_min=1
+18.8 | o | organiser of professional development (not named) | issue a certificate of professional development to participants at state and cantonal level | c: PASSIVE | q: Sudionicima...usavršavanju.
+18.8 | o | MIN | the participation of teachers and professional associates in professional development is evaluated by the implementing regulations of the ministry | c: NM | q: Sudjelovanje na...ministarstva.
+19 | c | MR | prescribes the procedure, manner and conditions of advancement to teachers' titles | c: 'ministar nadležan za obrazovanje'
+20.1 | o | EMP | undergo training and professional development, which is also their right | c: the other employees who work in the school; 'pravo i obvezu' | q: Pravo i obvezu...u školi
+20.1 | o | CB | secure funds for the training and professional development of the other employees | c: 'u proračunu', which budget is not said; PASSIVE | q: ^
+20.2 | o | S | carry out the training and professional development of the other employees (secretary, accountant, caretaker, person in charge of safety at work and fire protection, kitchen staff and others) in accordance with the law | c: PASSIVE
+21.1 | o | F | build and equip primary schools according to this Standard, the norms for building and equipping primary school space and all laws, rulebooks and technical regulations on construction and other fields important for work and stay in school space | c: PASSIVE | r: čl. 21 st. 6
+21.2 | o | F | the basic standard of school space should secure the school's work in one shift, exceptionally in two | c: RULE; 'treba'; 'do stvaranja potrebnih uvjeta' | v: shifts=1, shifts_max=2 | r: čl. 6 st. 4
+21.3 | o | F | the school building should secure a functional organisation of space suited to modern forms of teaching and meet all hygienic and technical requirements and the basic ecological and aesthetic criteria | c: 'treba'
+21.4 | o | F | the land for building the school and the school hall and for the school square, playgrounds, recreation space, school garden, green areas and other is 30 to 40 m² per pupil | c: exception: 20 m² | v: land_m2_per_pupil_min=30, land_m2_per_pupil_max=40 | q: Površina...30-40 m2
+21.4 | p | F | the land may be 20 m² per pupil | c: exceptionally, because of dense building in the settlement | v: land_m2_per_pupil=20 | q: iznimno...po učeniku.
+21.5 | o | S | the outdoor school space must be fenced | c: for the safety of pupils and for maintenance and guarding
+21.6 | c | MIN | adopts the norms for building and equipping primary school space in accordance with this Standard | c: MQ
+22 | d | SPACE | 1.1 class teaching: classrooms of grades I to V; cabinet | q: 1.1. RAZREDNA NASTAVA...- kabinet.
+22 | d | SPACE | 1.2.1 subject teaching, language and art: classroom and cabinet each for Croatian, a minority language, a foreign language, music and visual arts | q: 1.2.1. Jezično-umjetničko...kabinet za likovnu kulturu.
+22 | d | SPACE | 1.2.2 subject teaching, natural sciences and mathematics: classroom and cabinet for mathematics; informatics classroom and cabinet; classroom and cabinet for physics and chemistry; store for chemicals; classroom for nature and biology with a vivarium and its cabinet; store for natural science collections | q: 1.2.2. Prirodoslovno-matematičko...prirodoslovne zbirke.
+22 | d | SPACE | 1.2.3 subject teaching, social sciences: classroom and cabinet for history; classroom and cabinet for geography; geographical observatory | q: 1.2.3. Društveno...promatračnica.
+22 | d | SPACE | 1.2.4 subject teaching, work and technology: classroom for technical culture (workshop); cabinet; store | q: 1.2.4. Radno-tehničko...- spremište.
+22 | d | SPACE | 1.2.5 elective teaching: classroom for elective subjects | q: 1.2.5. Izborna nastava...izborne predmete.
+22 | d | SPACE | 1.2.6 rooms for educational-rehabilitation programmes for pupils with difficulties | q: 1.2.6. Prostorije...s teškoćama.
+22 | d | SPACE | 2.1 hall for physical and health education: one-part, two-part or three-part hall; hall for corrective gymnastics; indoor pool; store of apparatus; group changing room; group washroom with WCs; cabinet; surgery for the health worker; changing rooms of the teachers with sanitary facilities; air-conditioning room; room for cleaning equipment; entrance for outside users with club space and sanitary facilities; spectators' space and control room with a two-part or three-part hall; store of apparatus and props for outdoor grounds | q: 2.0. TJELESNA...vanjske terene.
+22 | d | SPACE | 3.0 common rooms: multi-purpose space; school library; space for the pupils' club; dining room | q: 3.0. DRUŠTVENI...- blagovaonica.
+22 | d | SPACE | 4.0 rooms for organising and coordinating the school's work: staff room; rooms of the director and the secretary; rooms for professional associates (pedagogue, psychologist, special educator, social worker); programme leader, informatics specialist, timetabler; administration; accounting; room for receiving parents or guardians; archive; tea kitchen | q: 4.0 PROSTORI...čajna kuhinja.
+22 | d | SPACE | 5.1 kitchen: kitchen with store; stores; sanitary facilities and cloakroom of the kitchen staff | q: 5.0. GOSPODARSKI...kuhinjskog osoblja.
+22 | d | SPACE | 5.2 energy and technical block: boiler room for central heating; caretaker's workshop; cloakroom and sanitary facilities of the technical staff; general store; cloakroom and sanitary facilities of the cleaners; space for waste | q: 5.2. Energetsko-tehnički...odlaganje smeća.
+22 | d | SPACE | 6.1 entrance: porch; windbreak; entrance space; porter's lodge; pupils' cloakroom (lockers in the corridors) | q: 6.0. OSTALI...komunikacijskim prostorima.
+22 | d | SPACE | 6.2 communications: corridors; staircases | q: 6.2. Komunikacije...- stubišta.
+22 | d | SPACE | 6.3 sanitary facilities: for pupils; adapted to pupils with greater motor disturbances; for teachers | q: 6.3. Sanitarije...za učitelje.
+22 | d | SPACE | 7.1 outdoor, general: pedestrian access; school square; car park for the school bus and cars; service yard | q: 7.0. VANJSKI...gospodarsko dvorište.
+22 | d | SPACE | 7.2 outdoor, teaching: class teaching in the open; didactic space; school yard and park; sports ground for physical and health education; other park areas as the location allows | q: 7.2. Prostori...mogućnošću lokacije.
+22 | + | Read: seventeen norms, one per numbered group of rooms; each action names every room of its group.
+23.1 | o | F | the classroom must secure the conditions for a teacher's work with at least 14, optimally 20 and at most 28 pupils | v: count_min=14, count_opt=20, count_max=28 | q: Učionica mora...razrednog odjela. | r: čl. 8 st. 1
+23.1 | o | F | the classroom must be adapted to the organisation of modern teaching, group work, project teaching, exercises and other forms of teaching | q: Prostor učionice...oblicima nastave.
+23.1 | o | F | the classroom has 2.5 m² per pupil, 60 m² for the calculated number of 24 pupils, and a height of 3.0 to 3.2 m | v: area_m2_per_pupil=2.5, area_m2=60, pupils_calculated=24, height_m_min=3.0, height_m_max=3.2 | q: Površina učionice...3,0-3,2 m.
+23.1 | o | S | the prescribed standard is achieved by adapting the number of pupils | c: existing schools | q: Propisani standard...broja učenika.
+23.2 | o | F | the classroom for class teaching enables the educational tasks in space, function and form, and secures freedom of movement and alternation of forms of work
+23.3 | o | F | classrooms for subject teaching with their cabinets must be suitably equipped by teaching area
+23.4 | o | F | specialised classrooms (visual arts, music, informatics, nature, biology, chemistry, physics, technical culture) have 3.5 m² per pupil, 84 m² for the calculated number of 24 pupils | v: area_m2_per_pupil=3.5, area_m2=84, pupils_calculated=24
+23.5 | o | F | the space for physical and health education is determined, organised and equipped by the teaching plan and programme of the subject and the standards of schooling and sport | q: Prostor za...i športu.
+23.5 | o | S | have a hall for physical and health education suited to the number of pupils | q: Škola mora imati...broju učenika.
+23.5 | o | S | have a one-part school hall of 15x27x6 m with all ancillary rooms | c: school of 8 classes; čl. 6 st. 1 asks for at least nine; no hall is named for 9 to 11 classes | v: classes=8, hall_width_m=15, hall_length_m=27, hall_height_m=6 | q: Škola od 8...pratećim prostorima. | r: čl. 6 st. 1
+23.5 | o | S | have a two-part school hall of 30x20x7 m with all ancillary rooms | c: school of 12 classes; no hall is named for 13 to 15 classes | v: classes=12, hall_length_m=30, hall_width_m=20, hall_height_m=7 | q: Škola od 12...pratećim prostorima.
+23.5 | o | S | have a three-part sports hall of 45x27x8 m with all ancillary rooms | c: school of 16 classes or up to 800 pupils | v: classes=16, pupils_max=800, hall_length_m=45, hall_width_m=27, hall_height_m=8 | q: Škola od 16...pratećim prostorima.
+23.5 | o | MLG | secure the funds for three-part sports halls | c: MQ; such halls also serve the sports needs of the local community; čl. 47 names the budgets of the canton, the founder and local communities and donors | q: Za športske trodijelne...lokalne zajednice. | r: čl. 47
+23.5 | d | outdoor sports grounds for physical and health education | their number and kind are defined by norms | q: Broj i vrsta...normativima. | r: čl. 21 st. 6
+23.5 | o | NET | determine the schools with an indoor pool at the level of the canton | q: Mrežom škola...zatvorenim bazenom. | r: čl. 3 st. 2
+23.5 | o | S | the school pool is at least 8x16.67 m, with a depth of 0.60 to 1.30 m, and has ancillary rooms: individual, group and teachers' changing rooms, sanitary block with showers, rooms for supervising the plant and for air and water conditioning, waiting space and a room for cleaning agents | c: schools with a pool | v: pool_width_m_min=8, pool_length_m_min=16.67, depth_m_min=0.60, depth_m_max=1.30 | q: Školski bazen...za čišćenje.
+23.5 | o | MLG | secure the funds for larger pools | c: MQ; area larger than 8x16.67 m; such pools also serve the sports needs of the local community | q: Za bazene...lokalne zajednice. | r: čl. 47
+23.6 | d | multi-purpose space (višenamjenski prostor) | serves for the stay and rest of pupils and occasionally for events and certain teaching and extracurricular activities | q: Višenamjenski...aktivnosti.
+23.6 | o | F | the multi-purpose space has 0.50 m² per pupil and may not be smaller than 90 m² | v: area_m2_per_pupil=0.50, area_m2_min=90 | q: Dimenzionira...90 m².
+23.7 | o | F | the dining room has 1.0 m² per pupil | v: area_m2_per_pupil=1.0
+23.8 | d | pupils' club (učenički klub) | serves for pupils' company, the work of the pupils' council, the stay of pupils who travel and the like
+23.9 | d | LIBR | is a part of the education system, directly included in teaching and extracurricular activities, and is at the disposal of pupils, teaching staff and other users | q: Školska knjižnica...korisnicima.
+23.9 | o | LIBR | its space should enable adaptation to changes in the school programme and to new technologies | c: 'treba' | q: Prostor knjižnice...tehnologija.
+23.9 | o | F | the size of the library depends on the number of pupils or classes; 5% of the school's pupils are reckoned to be in the reading room at the same time, with 2 m² per user | c: 'treba računati' | v: percent=5, area_m2_per_user=2 | q: Veličina prostora...iznosi 2 m².
+23.9 | o | LIBR | may not be smaller than 60 m² | v: area_m2_min=60 | q: Knjižnica ne može...60 m².
+23.9 | o | LIBR | consists of: space for the librarian's work with users and materials, up to 15 m²; space for the holdings in open access, 5.5 m² per 1000 books, reckoning 15 books per user; computer places, 15 m² for 3 to 5 places; space for the teachers' holdings, at least 5 m²; reading space for individual and group work; exhibition space; store for library materials | v: librarian_area_m2_max=15, area_m2_per_1000_books=5.5, books_per_user=15, computer_places_min=3, computer_places_max=5, computer_area_m2=15, teachers_holdings_area_m2_min=5 | q: Knjižnica se sastoji...knjižničnu građu.
+23.9 | o | LIBR | has a multimedia classroom for 20 users x 3 m² = 60 m² | c: school of optimal size; printed '3 m' | v: users=20, area_m2_per_user=3, area_m2=60 | q: U sklopu knjižnice, u školi...= 60 m². | r: čl. 6 st. 3
+23.9 | o | LIBR | has a librarian's cabinet of at least 15 m² | v: area_m2_min=15 | q: U sklopu knjižnice nalazi...15 m².
+23.10 | d | rooms for administration, organisation and coordination | bring together the pedagogical and administrative service of the school | q: Prostori za upravu...službu škole.
+23.10 | p | F | the rooms for administration are desirably connected simply and clearly with the entrance space | c: 'poželjno je' | q: Poželjno je...prostorom škole.
+23.11 | d | staff room (zbornica) | space used by all teachers of the school for gathering, exchange of experience and results, and rest between teaching hours; the teachers' councils are held and teaching and other administration is kept in it | q: Zbornica je prostor...administracija.
+23.11 | o | F | the staff room should have 30 seats, as a rule around joined tables, and has 60 to 80 m² | c: school with 16 classes; 'treba' | v: classes=16, seats=30, area_m2_min=60, area_m2_max=80 | q: U školi sa 16...80 m².
+23.11 | p | F | the staff room may be extended by space for rest and conversation | q: Zbornica može...razgovor.
+23.12 | o | F | the director's room must by its size also make smaller meetings possible; it serves for work and contacts with teachers, pupils, parents or guardians and third persons
+23.13 | o | F | the service rooms are dimensioned by the kind of school, the capacity of the building, the manner of supply and the energy needs
+23.14 | o | F | the total width of the outer entrance doors is dimensioned by the number of pupils | q: Ukupna širina...broju učenika.
+23.14 | o | F | the entrance doors are at least 110 cm wide (single) or 180 cm (double) and must open outwards | v: door_width_cm_min_single=110, door_width_cm_min_double=180 | q: Najmanja širina jednokrilnih...prema van.
+23.14 | o | F | the windbreak is at least 240 cm deep | v: windbreak_depth_cm_min=240 | q: Dubina vjetrobrana...240 cm.
+23.14 | o | F | a corridor with classrooms on one side is at least 180 cm wide for two classrooms and 240 cm for four | c: corridors are dimensioned by the number of pupils or classrooms | v: corridor_width_cm_min_2_classrooms=180, corridor_width_cm_min_4_classrooms=240 | q: Hodnici se...učionice 240 cm
+23.14 | o | F | a corridor with classrooms on both sides is at least 300 cm wide | v: corridor_width_cm_min_both_sides=300 | q: najmanja širina hodnika s učionicama postavljenim obostrano iznosi 300 cm
+23.14 | o | F | the corridor is widened by the depth of the lockers | c: the cloakroom is in the corridors | q: Ako se garderoba...ormarića.
+23.14 | o | F | a flight of stairs is at least 120 cm wide for two classrooms and 30 cm wider for the next two | v: stair_width_cm_min_2_classrooms=120, stair_width_cm_increase=30 | q: Najmanja širina stubišnog...za 30 cm.
+23.14 | o | F | a step may not be higher than 15 cm and its tread must be at least 33 cm wide | v: step_height_cm_max=15, tread_width_cm_min=33 | q: Visina stube...33 cm.
+23.14 | p | F | the pupils' cloakroom may be organised as a central one in the entrance space or as lockers along the corridors | q: Garderoba učenika...hodnicima.
+23.14 | o | F | every sanitary block consists of a women's and a men's part with separate anterooms; the pupils' facilities are a space with WC cubicles and an anteroom with washbasins | q: Sanitarije za učenike...pretprostorima.
+23.14 | o | F | secure two WC cubicles for 30 girls | c: 'potrebno je osigurati' | v: per_pupils=30, wc_count=2 | q: =- za 30 učenica
+23.14 | o | F | secure one WC cubicle and 1.5 urinals for 30 boys | c: 'potrebno je osigurati' | v: per_pupils=30, wc_count=1, urinal_count=1.5 | q: =- za 30 učenika
+23.14 | o | F | secure one washbasin in the anteroom for the same number of pupils | c: 'potrebno je osigurati' | v: per_pupils=30, washbasin_count=1 | q: =- za isti broj
+23.14 | o | F | secure one WC cubicle for pupils with motor disorders and a space for changing and washing incontinent pupils | c: 'potrebno je osigurati' | v: wc_count=1 | q: =- potrebno je osigurati
+23.15 | d | school sports ground (školsko vježbalište) | outdoor space for physical and health education; its size and the number of courts depend on the number of classes, the programme, elective activities and the sports activities of the local community
+24.1 | o | S | meet the hygienic and technical requirements on lighting, sunlight, ventilation, thermal protection, protection from noise and acoustics, heating and cooling, water supply, waste water, electrical and informatics installations, fire protection and burglary protection | c: 'potrebno je'
+24.2 | o | S | secure a suitable quality and strength of natural lighting, depending on the form of teaching | q: Prirodno osvjetljenje...jačinu osvjetljenja.
+24.2 | d | quality of natural lighting in the classroom | is determined by the orientation of the classroom, technical means of diffusing daylight and control of the reflection of inner surfaces | q: Kvaliteta prirodnog...površina.
+24.2 | o | S | secure darkening in all working rooms | q: U svim radnim...zamračenje.
+24.2 | o | S | classrooms of class teaching should have optimal sunlight; those of subject teaching and the library are lit by the content and form of teaching | c: 'trebaju' | q: Učionice razredne...nastave.
+24.2 | o | S | protection from direct sunlight must not reduce the real area of the windows | q: Zaštita od izravnog...prozora.
+24.2 | o | S | secure additional lighting for pupils with weak sight, by the individual needs of each | c: 'potrebno je' | q: Za slabovidne...učenika.
+24.3 | o | S | all rooms for work and stay should be naturally ventilated | c: 'trebaju' | q: Svi prostori...prozračivati.
+24.3 | o | S | secure four changes of air an hour with air speed of at most 0.2 m/s, or 25 to 30 m³ of air an hour per pupil | c: teaching rooms; 'treba' | v: air_changes_per_hour=4, air_speed_m_per_s_max=0.2, air_m3_per_hour_per_pupil_min=25, air_m3_per_hour_per_pupil_max=30 | q: U nastavnim...po učeniku.
+24.4 | o | S | secure a relative humidity of 45 to 55% in classrooms | c: 'treba' | v: humidity_percent_min=45, humidity_percent_max=55
+24.5 | o | S | thermal protection, protection from noise and acoustics of walls and ceilings must accord with the regulations and standards in force | q: Toplinska zaštita...standardima.
+24.5 | o | S | protection from noise and acoustics should make speech well audible and clear and give the optimal echo for listening to music | c: 'trebaju' | q: Zaštita od buke i akustika trebaju...glazbe.
+24.6 | p | S | use all kinds of central systems for heating, cooling and hot water | q: Za grijanje...sustava.
+24.6 | o | S | heat the air evenly to 20 °C | c: rooms for work and stay, classrooms, rooms for organisation and coordination, staff room | v: temperature_c=20 | q: U prostorima za rad...20˚C, a: … =- u učionicama … =- u prostorijama
+24.6 | o | S | heat the sports hall to 16 to 18 °C and the changing rooms and washrooms to 20 to 22 °C | v: temperature_c_min_hall=16, temperature_c_max_hall=18, temperature_c_min_changing_rooms=20, temperature_c_max_changing_rooms=22 | q: =- u športskoj dvorani
+24.6 | o | S | heat corridors and staircases to 18 °C | v: temperature_c=18 | q: =- u hodnicima
+24.6 | o | S | secure the optimal temperature, 5 °C below the outdoor one | c: period of high outdoor temperatures; 'treba' | v: temperature_c_below_outdoor=5 | q: U razdoblju...od vanjske.
+24.6 | + | Read: the norms on the paragraph name every temperature of the list, classrooms and rooms for organisation together (20 °C).
+24.7 | o | S | have water supplied by a mains installation with drinking water safe for health
+24.8 | o | S | waste water is drained by the house sewer connected to the municipal sewer, or in another way, by the regulations and standards in force
+24.9 | o | S | the electrical installation must be protected and secured | q: Električna...osigurana.
+24.9 | o | S | installations for TV reception, internet and intranet should be provided | c: 'treba' | q: Treba predvidjeti...intraneta.
+24.10 | o | S | fire protection is carried out with suitable building materials, defined evacuation routes and exits, and fire protection equipment and signs
+24.11 | o | S | burglary protection is carried out with alarms and video surveillance
+25.1 | o | S | the equipment must suit the purpose of the space and make educational work with pupils possible | q: ^
+25.1 | o | S | equipment at school level: telephone installation, internet, intranet; public address system with school bell; school clock; alarm system; video surveillance; digital camcorder; digital camera; photocopier; interactive board; LCD projector (ceiling) with screen; notice board; display cases and tables; equipment by the school's plan and programme | q: Oprema na razini škole:...programu škole.
+25.1 | o | S | equipment at classroom level: pupils' desks for two; pupils' desks for one; pupils' chairs with backs; teacher's desk with computer; teacher's chair with back; three-part board; audio system; wall area for exhibitions (soft board and magnetic board); cupboards, display cases and shelves; first aid kit | q: Oprema na razini učionice:...komplet.
+25.1 | + | Read: the second and the third norm name every item of the two lists.
+25.2 | o | S | equipment and furniture must be functional and safe, portable, stable, of quality material (natural if possible) that is easy to maintain, of lasting colours, aesthetic and suited to the pupils' age | q: Oprema i namještaj...učeničkoj dobi.
+25.2 | o | S | furniture should be dimensioned by height and age and meet ergonomic requirements | c: 'treba' | q: Sav namještaj...zahtjeve.
+25.2 | o | S | adapted furniture and the necessary aids should be secured for pupils with special educational needs | c: 'treba' | q: Za učenike...pomagala.
+26 | d | main criteria for acquiring didactic material | developmental suitability, durability, ease of use, ergodidactic quality, technological modernity, adaptation to pupils with difficulties in development and attractiveness
+27.1 | d | special educational needs in primary schooling (posebne odgojno-obrazovne potrebe) | cover all cases in which, for the specific needs of pupils, the size of the school or class, the conditions of life and work of teachers, the scope and complexity of work and the forms of organisation, the criteria for regular schools working in regular, standard conditions cannot be applied
+27.2 | c | MIN | assesses whether the independence of the institution is expedient, in view of the total number of pupils, the number of branch classes, transport links, the size of the building, the wholeness of the community and other specific features | c: MQ; when a school is organised; in agreement with the bodies of local self-government
+28.1 | d | SH | schools in hilly and mountainous areas with weak transport links | c: čl. 2 also names schools that get the status by special regulations | r: čl. 2
+28.2 | p | SH | not meet the minimum of the standards of čl. 6 to 10 on the number of pupils or classes | r: čl. 6; čl. 7; čl. 8; čl. 9; čl. 10
+28.3 | o | competent body (not named) | establish the status of a school with aggravated working conditions by special regulations | r: čl. 2
+28.4 | o | NET | the network should be organised so that pupils of the first three grades do not walk more than one kilometre to the place of teaching or the means of transport | c: 'treba' | v: distance_km_max=1, grade_level_max=3
+28.5 | o | SH | the number of employees is secured as in schools that work in regular conditions | c: RULE | q: Broj radnika...redovitim uvjetima | r: čl. 12; čl. 13; čl. 14; čl. 15
+28.5 | p | SH | the criteria for the number of employees may be lower than those prescribed for schools in regular conditions | c: when necessary | q: kada je to nužno...redovitim uvjetima.
+29.1 | p | ART | be founded with fewer classes than this Standard provides | c: primary music and dance schools; decided on the basis of special regulations | r: čl. 6 st. 1
+29.2 | o | ART | determine the number of pupils in a class and group by the specific features of the teaching
+29.3 | o | MUS | teach instruments, solo singing and accompaniment (korepeticija) individually | v: count=1 | q: ^ … =- pojedinačno
+29.3 | o | MUS | teach score reading, conducting and the basics of vocal technique with 2 to 4 pupils | v: count_min=2, count_max=4 | q: ^ … =- od 2 do 4
+29.3 | o | MUS | teach harmony, polyphony, musical folklore, methods of music teaching and work with children's instruments with 4 to 6 pupils | v: count_min=4, count_max=6 | q: ^ … =- od 4 do 6
+29.3 | o | MUS | teach chamber music with 2 to 8 pupils | v: count_min=2, count_max=8 | q: ^ … =- od 2 do 8
+29.3 | o | MUS | teach solfeggio, music theory, history of music, musical forms and knowledge of instruments in a class of 10 to 15 pupils | v: count_min=10, count_max=15 | q: ^ … =- u razrednome odjelu
+29.3 | o | MUS | teach orchestra in a group of at least 12 to 15 pupils and choir with at least 20 | c: 'minimalno od 12 do 15' | v: count_min_orchestra=12, count_min_orchestra_upper=15, count_min_choir=20 | q: ^ … =- skupno
+29.4 | o | BAL | teach instruments individually | v: count=1 | q: ^ … =- pojedinačno
+29.4 | o | BAL | teach the subjects set by the plan and programme in a class of 3 to 10 pupils | v: count_min=3, count_max=10 | q: ^ … =- u razrednome odjelu
+29.5 | o | DAN | teach instruments individually | v: count=1 | q: ^ … =- pojedinačno
+29.5 | o | DAN | teach methods of dance teaching and the basics of choreography in groups of 3 to 5 pupils | v: count_min=3, count_max=5 | q: ^ … =- grupno
+29.5 | o | DAN | teach the subjects set by the plan and programme in a class of 8 to 12 pupils | v: count_min=8, count_max=12 | q: ^ … =- u razrednome odjelu
+29.6 | o | ART | teach the general education subjects in classes of 24 to 28 pupils | c: music, ballet and contemporary dance school; čl. 8 st. 1 has 14 to 28 for a regular class | v: count_min=24, count_max=28 | r: čl. 8 st. 1
+29.7 | o | ART | a teaching hour lasts 45 minutes | c: RULE; except for specific subjects | v: lesson_minutes=45 | q: Trajanje...nastavnih predmeta.
+29.7 | o | MUS | a teaching hour of compulsory piano and accompaniment lasts 30 minutes | c: up to the second grade of secondary school; for pupils of solo singing up to the fourth grade | v: lesson_minutes=30 | q: U glazbenoj školi: … =- nastavni sat obveznog
+29.7 | o | MUS | a teaching hour of solfeggio, analysis of musical forms and conducting lasts 60 minutes | c: by the teaching plan and programme of Functional Music Pedagogy | v: lesson_minutes=60 | q: U glazbenoj školi: … =- prema nastavnom planu
+29.8 | o | ART | have classrooms suited to individual and group teaching, teaching in a class and teaching of group music-making | c: 'potrebne su'
+29.9 | o | MUS | have a hall with about 80 seats for pupils' concerts | c: 'oko' | v: seats_about=80
+29.10 | o | DAN2 | have a dance hall of about 100 m² with a vibrating floor and other equipment | c: 'oko' | v: area_m2_about=100
+30.1 | p | NM1 | be educated in the language and script they use | c: in accordance with Zakon o pravima nacionalnih manjina u Bosni i Hercegovini | r: Zakon o pravima nacionalnih manjina u Bosni i Hercegovini (Službeni glasnik BiH 12/03)
+30.2 | o | S | educate members of a national minority in primary schools with teaching in the language and script they use | c: under the conditions and in the manner prescribed by the programme of the competent ministry on education in the language and script of national minorities; PASSIVE
+30.3 | o | S | model A: hold all teaching in the language and script of the national minority, with compulsory Croatian in the same number of hours as the minority language | q: Model A...jezik manjine.
+30.3 | o | pupil (national minority, model A) | learn additional content important for the minority community, which is also their right | c: 'pravo i obvezu' | q: Učenici imaju...zajednicu.
+30.3 | p | S | carry out model A in a special institution, or in special classes of institutions that teach in Croatian | q: Ovaj se model...pismu manjine.
+30.3 | o | S | model B: teach bilingually, natural sciences in Croatian and social subjects in the language of the national minority, in special classes of an institution that teaches in Croatian | q: Model B...posebnim odjelima.
+30.3 | o | S | model C: teach in Croatian with two to five further school hours for the language and culture of the national minority | v: lessons_per_week_added_min=2, lessons_per_week_added_max=5 | q: Model C...nacionalne manjine.
+30.3 | o | S | model C: the additional five school hours a week cover the language and literature of the national minority, geography, history, music and visual arts | c: the sentence before has two to five hours | v: lessons_per_week_added=5 | q: Dodatna satnica...umjetnosti.
+30.3 | + | Read: the norms on the paragraph state each of the three models.
+30.4 | o | S | organise special forms of teaching (seminars, summer and winter schools and other) | c: for pupils for whom regular teaching by model A, B or C cannot be organised; PASSIVE | q: Posebni oblici...B ili C. | r: čl. 30 st. 3
+30.4 | o | MIN | co-finance the organisation and holding of special forms of teaching | c: NM | q: Nadležno ministarstvo...nastave.
+30.5 | d | teaching plan and programme in the language and script of a national minority | contains, besides the general part, content on the specific features of the national minority: mother tongue, literature, history, geography, visual arts and music
+30.6 | o | F | secure the material conditions and the space for the work of school institutions and for teaching | r: čl. 47
+31.1 | o | competent body (not named) | organise supplementary teaching in Croatian for children of citizens of the canton abroad, by a special programme | c: in accordance with the law, an international treaty and the regulations of the country in which the teaching is held
+31.2 | o | competent body (not named) | secure free of charge one textbook and workbook for each level of teaching | c: for pupils and teachers of the supplementary teaching abroad; PASSIVE
+31.3 | o | CB | secure the didactic means needed for teaching Croatian, nature and society, history, geography and music | c: schools that teach children of citizens of the canton abroad
+32.1 | o | S | identify gifted pupils systematically during the school year, work with them by a special programme, monitor their progress and draw up a report on it | c: on the basis of the assessment of the school's professional team
+32.2 | o | S | work with gifted pupils by programmes of different difficulty and complexity: differentiated programme in class or groups, creative or research workshops, elective programmes (group or individual), special extracurricular activities, parallel and deepened programmes, or access to sources of specific knowledge
+32.3 | p | S | approve exceptionally an absence of a gifted pupil from teaching longer than prescribed, and adapt the manner of examination and assessment to the needs of such pupils
+32.4 | d* | programme of work with gifted pupils | covers: increased work of teachers with gifted pupils; acquisition of the necessary equipment and literature; access to special sources of knowledge; state and international competitions of gifted pupils organised by the competent ministry and other approved entities; incentive funds for pupils for scholarships, awards and other | q: ALL
+33.1 | o | SR | educate pupils with difficulties in a regular school with full or partial integration by the degree and kind of the difficulty, by regular, individualised and special programmes | c: PASSIVE | q: Odgoj i obrazovanje...nastavnim programima
+33.1 | o | SP | educate pupils with difficulties | c: exceptionally; the pupils also need additional health and social care; PASSIVE | q: ili iznimno...ustanovama.
+33.2 | o | SR | carry out an individualised or special programme with teachers suitably qualified for work with these pupils | q: S istim se učenicima provodi individualizirani...s tim učenicima.
+33.2 | o | SR | carry out with these pupils the extended professional procedure or an educational-rehabilitation procedure, and counselling with their parents or guardians | q: S istim se učenicima provodi i produženi...savjetodavni rad.
+33.3 | o | S | carry out the special programme in a class with a special programme in the regular primary school nearest to the pupil's residence | c: in accordance with the suitable programme of schooling that was established; PASSIVE | q: Provođenje posebnog...stanovanja učenika
+33.3 | o | SP | carry out the special programme | c: the nearest special institution; the kind and degree of the pupil's difficulties also require additional rehabilitation or health procedures and treatment | q: u najbližoj posebnoj...tretmane.
+33.3 | d | conditions for organising a class with a special programme | number of pupils with an established suitable programme of schooling, secured suitable teaching means and aids, and secured teachers and professional associates suitably qualified for work with these pupils | q: Uvjeti za ustroj...s tim učenicima. | r: čl. 9
+33.4 | o | S | secure working space for additional help, rehabilitation treatment and special forms of educational work | c: pupils with difficulties integrated in regular primary schools; by the needs established in the school; PASSIVE | q: Za učenike...rada.
+33.4 | o | S | the space is secured in the school building | c: more than 10 classes | v: classes_above=10 | q: U školama s više...školskoj zgradi
+33.4 | o | NET | space is secured in one school for several smaller schools, by the network of schools | q: za više manjih...mreži škola.
+33.5 | o | S | secure 30 m² of working area for the extended professional procedure for a group of up to 10 pupils | c: PUPILS5; by the needs established in the school | v: area_m2=30, count_max=10 | q: Za učenike...od 30 m² | r: čl. 11 st. 6
+33.5 | o | S | secure 15 m² of working area for rehabilitation and special forms of educational work for a group of up to 5 pupils | c: PUPILS5; by the needs established in the school | v: area_m2=15, count_max=5 | q: ^
+33.6 | o | S | secure 30 m² of working area for the extended professional procedure | c: pupils with organically caused behavioural disorders; by the needs established in the school | v: area_m2=30 | q: Za učenike...od 30 m²
+33.6 | o | S | secure 15 m² of working space for special forms of educational work | c: pupils with organically caused behavioural disorders; by the needs established in the school | v: area_m2=15 | q: ^
+34.1 | o | competent body (not named) | organise primary schooling by regular or special conditions for pupils with chronic illness or conditions that require stay or placement in health institutions | c: PASSIVE | q: Za učenike...uvjetima.
+34.1 | o | institution in which the pupil is placed, or the nearest primary school | carry out the educational work with such a pupil | q: Odgojno-obrazovni...osnovna škola.
+34.2 | o | S | secure special professional development for teachers who carry out the programme in health institutions, by the needs of their pupils | c: 'potrebno je osigurati'; PASSIVE
+35 | p | S | organise instructive teaching at the pupil's home | c: the school the pupil attends; the pupil cannot attend teaching, temporarily or permanently; čl. 2 has the nearest primary school organise it | r: čl. 2
+36.1 | p | competent body (not named) | secure transport for pupils regardless of distance | c: for the greater safety of pupils in special traffic conditions, in settlements without public transport, with roads without a pavement; PASSIVE
+36.2 | o | competent body (not named) | secure transport for pupils with difficulties regardless of the distance from residence to school | c: PASSIVE | q: Za učenike...do škole
+36.2 | o | competent body (not named) | secure an accompanying person for a pupil with difficulties | c: when necessary because of the kind and degree of the difficulty; PASSIVE | q: ^
+37.1 | o | S | the time a pupil spends daily in transport from home to school and back may not be longer than 2 hours | c: PASSIVE | v: hours_per_day_max=2
+37.2 | o | S | secure an organised stay for pupils who for objective reasons come to school early or wait in school for transport home
+37.3 | p | S | have its own vehicle for the transport of pupils | c: to rationalise the transport of pupils | r: čl. 15 st. 6
+38.1 | p | S | secure meals for its pupils
+38.2 | o | S | publish the weekly menu on the school notice board | c: PASSIVE | q: Tjedni jelovnik...ploči.
+38.2 | o | S | serve meals in the dining room | q: Prehrana se izvodi u blagovaonici.
+38.2 | x | S | offer fast food and carbonated drinks in school | c: to preserve the pupils' health | q: U cilju...pića.
+38.3 | o | S | secure at least 30 minutes for lunch | c: pupils included in the extended stay or all-day teaching; 'potrebno je osigurati' | v: minutes_min=30
+38.4 | c | F | establishes the nutritional requirements, conditions and manner of organising meals
+38.5 | c | sanitary inspection (nadležna sanitarna inspekcija) | supervises the hygienic and sanitary conditions
+39.1 | o | competent body (not named) | approve and acquire textbooks by a special regulation | r: Zakon o udžbenicima i drugim nastavnim sredstvima za osnovne i srednje škole
+39.2 | d* | TB | is issued for: regular primary schools; teaching in the language and script of national minorities; pupils with special educational needs; teaching for children of Croatian citizens abroad | c: čl. 31 speaks of children of citizens of the canton | q: ALL | r: čl. 31
+39.3 | o | TB | meet the scientific, ethical, didactic and methodical, language and technical standards prescribed by the ministry competent for education | q: ^
+39.3 | c | MIN | prescribes the scientific, ethical, didactic and methodical, language and technical standards of textbooks | c: MQ | q: ^
+39.4 | o | TB | is based on the teaching programme and is changed in content when the programme changes or the profession establishes the need to bring in new knowledge
+40.1 | o | S | enable swimming lessons for all pupils during primary schooling
+40.2 | c | MIN | prescribes the programme of swimming lessons, held during grade II or III | c: MQ | v: grade_level_min=2, grade_level_max=3
+40.3 | o | S | the minimum programme of swimming lessons lasts 20 hours and is held in groups of at most 12 pupils | c: st. 8 has one accompanying person for every 14 pupils | v: lessons_min=20, count_max=12 | r: čl. 40 st. 8
+40.4 | o | S | secure an adult helper for pupils with special educational needs, by the kind and degree of the difficulty | c: 'treba'; swimming lessons
+40.5 | o | S | secure swimming lessons only for the pupils who have not learned to swim | c: higher grades
+40.6 | o | teacher (swimming trainer; učitelj trener na bazenu) | carry out the programme of the swimming school | q: Izvršitelji...na bazenima
+40.6 | o | S | organise the programme of the swimming school | q: ^
+40.7 | p | association of school sports clubs (savez školskih športskih klubova) | organise swimming lessons, besides schools
+40.8 | o | S | secure one accompanying person for every 14 pupils and supervision at the pool | c: swimming lessons | v: accompanying_persons=1, per_pupils=14 | q: Škola je...na bazenu.
+40.8 | c | DIR | determines the accompanying person | c: swimming lessons | q: Pratitelj je osoba koju odredi ravnatelj.
+41.1 | o | S | organise cycling lessons on the school sports ground | c: RULE; PASSIVE
+41.2 | o | teacher (technical culture; učitelj tehničke kulture) | teach cycling
+42 | o | S | the forms and manner of health care of primary school pupils follow the health care regulations | c: PASSIVE
+43 | o | S | be open to pupils during the breaks between two educational periods and two teaching years, for programmes, events and activities for interested pupils | q: Osnovna je škola...učenike.
+43 | p | parent (roditelj/skrbnik), local community, interested associations, legal persons and individuals | take part in organising and carrying out the programme, besides teachers, professional associates and the director | c: the programme is a part of the school's annual plan and programme of work | q: U organizaciji...pojedinci.
+44.1 | p | S | be declared a training school for the practical training of students of a higher institution for the education of teachers | c: it has the material and staffing conditions and the equipment
+44.2 | o | TRS | have a group of at most 10 students at one teaching hour | v: students_max=10 | q: U vježbaonici...10 studenata
+44.2 | o | TRS | have 2 to 5 students in a special class | v: students_min=2, students_max=5 | q: ^
+44.3 | o | TRS | the classroom in which teaching is held with students must have the equipment needed for placing them and for their work
+45.1 | p | S | take part in research for the improvement of teaching and other forms of the school's work carried out by research institutions, individuals or state bodies
+45.2 | o | RES | have the approval of the director | q: ^ … =- odobrenje ravnatelja
+45.2 | o | RES | have the written consent of the parents or guardians of the pupils covered by the research | q: ^ … =- pisana suglasnost
+45.2 | o | RES | have the approval of the ministry competent for education | q: ^ … =- odobrenje ministarstva
+45.3 | p | S | be reimbursed for the costs of the research | c: the school takes part in the research; 'ima pravo' | q: Škola koja...istraživanja
+45.3 | o | RES | bear the costs of the research | q: ^
+46.1 | o | S | monitor the quality of work in accordance with a by-law | c: also institutions in which primary schooling is carried out
+46.2 | c | institution competent for external evaluation of education (not named) | carries out external evaluation
+46.3 | o | S | carry out self-evaluation
+47 | o | canton (Županija; its budget), founder, local communities and donors | funds for implementing this Standard are secured from the budgets of the canton, the founder and local communities and from donors | c: the text does not say in what shares
+48.1 | d | ST | is implemented gradually | r: Prilog
+48.2 | o | GOV | establish once a year, by the action plan of measures for the current year, the pace of implementation of this Standard | c: by the available funds; in accordance with the Coefficient of feasibility in the annex, which is a part of this Standard | v: count_per_year=1 | r: Prilog
+48.3 | c | MIN | supervises the implementation of the measures of this Standard and draws up the overall annual report | c: 'Ministarstva prosvjete, znanosti, kulture i športa', its name in 2009
+48.4 | o | MIN | submit the annual report on the implementation of this Standard to the Government | c: NM | v: count_per_year=1 | q: Godišnje izvješće...Zapadnohercegovačke
+48.4 | o | GOV | submit the annual report to the Assembly (Skupština Županije Zapadnohercegovačke) | v: count_per_year=1 | q: a Vlada...Skupštini Županije Zapadnohercegovačke.
+49 | o | MIN | adopt the implementing regulations under the powers of this Standard within one year of its entry into force | c: 'ministar, odnosno Ministarstvo' | v: deadline_years=1, deadline_from=entry into force of this Standard
+50 | d | ST | puts out of force, on its entry into force, the pedagogical standard of primary schools of 15/08
+51 | d | ST | enters into force on the eighth day after publication in Narodne novine | c: exceptions: the provisions with a later date | v: entry_into_force_days=8 | q: Ovaj Standard...»Narodnim novinama«
+51 | d | ST | čl. 20 and 29 enter into force on 1. 1. 2011 | v: applies_from=2011-01-01 | q: odredaba članka 20. i 29...siječnja 2011. | r: čl. 20; čl. 29
+51 | d | ST | čl. 11 st. 7 and čl. 14 st. 2 and 3 enter into force on 1. 1. 2013 | v: applies_from=2013-01-01 | q: odredaba članka 11...siječnja 2013. | r: čl. 11 st. 7; čl. 14 st. 2; čl. 14 st. 3
+51 | d | ST | čl. 6 st. 4 enters into force on 1. 1. 2015 | v: applies_from=2015-01-01 | q: odredbe članka 6. stavka 4...siječnja 2015. | r: čl. 6 st. 4
+51 | d | ST | čl. 3 st. 2, čl. 6 st. 3 and čl. 21 to 26 enter into force on 1. 1. 2017 | v: applies_from=2017-01-01 | q: odredbe članka 3...siječnja 2017. | r: čl. 3 st. 2; čl. 6 st. 3; čl. 21; čl. 22; čl. 23; čl. 24; čl. 25; čl. 26
+A | d | KI | mark of the gradual time limits, up to and including 2017, in which each standard is to be achieved | v: deadline_year=2017 | q: =1) Koeficijent
+A | d | KI | 0: the standard enters into force at once after the adoption of this Standard | v: coefficient=0 | q: =Ki = 0 =
+A | o | KI | 1: the standard must be achieved by the end of 2010 | v: coefficient=1, deadline_date=2010-12-31 | q: =Ki = 1 =
+A | o | KI | 2: the standard must be achieved by the end of 2012 | v: coefficient=2, deadline_date=2012-12-31 | q: =Ki = 2 =
+A | o | KI | 3: the standard must be achieved by the end of 2015 | v: coefficient=3, deadline_date=2015-12-31 | q: =Ki = 3 =
+A | o | KI | 4: the standard must be achieved within nine years of the adoption of this Standard, by the end of 2017 | c: printed 'Ki = 0*', the text names the coefficient '4' | v: coefficient=4, deadline_years=9, deadline_date=2017-12-31 | q: =Ki = 0* = Svi
+A | o | KI | with *: the standard is achieved in the time limit of its coefficient, but must first be established by the network of schools in cooperation with local self-government | q: =Ki = 0* odnosno
+A | d | KI | 0 for: network of primary schools (čl. 3) | c: čl. 51 brings čl. 3 st. 2 into force only on 1. 1. 2017 | v: coefficient=0 | q: =Mreža osnovnih škola (članak 3.) ¦ 0 | r: čl. 3
+A | d | KI | 0 for: criteria for organising the primary school as a public institution and the branch school (čl. 4 and 5) | v: coefficient=0 | q: =Mjerila za ustroj osnovne škole kao javne ustanove, za ustroj područne škole (članci 4. i 5.) ¦ 0 | r: čl. 4; čl. 5
+A | d | KI | 0 for: at most 28 pupils in a regular class, starting with the first grades (čl. 8 st. 1) | v: coefficient=0 | q: =Najviše 28 učenika u redovitome razrednom odjelu – počevši od prvih razreda osnovne škole (članak 8. stavak 1.) ¦ 0 | r: čl. 8 st. 1
+A | o | KI | 4 for: optimal school with 20 pupils in a class, working in one shift (čl. 6 st. 3) | v: coefficient=4, deadline_date=2017-12-31 | q: =Optimalna škola s po 20 učenika u razrednom odjelu koja radi u jednoj smjeni (članak 6. stavak 3.) ¦ 4 | r: čl. 6 st. 3
+A | o | KI | 3 for: work of the primary school in one shift (čl. 6 st. 4) | v: coefficient=3, deadline_date=2015-12-31 | q: =Rad osnovne škole u jednoj smjeni (članak 6. stavak 4.) ¦ 3 | r: čl. 6 st. 4
+A | d | KI | 0 for: one accompanying teacher for 14 pupils in teaching outside school (čl. 7 st. 3) | v: coefficient=0 | q: =Jedan učitelj – pratitelj za izvođenje nastave izvan škole na 14 učenika (članak 7. stavak 3.) ¦ 0 | r: čl. 7 st. 3
+A | d | KI | 0 for: one accompanying teacher for pupils with difficulties in teaching outside school (čl. 7 st. 4) | v: coefficient=0 | q: =Jedan učitelj – pratitelj za izvođenje nastave za učenike s teškoćama izvan škole (članak 7. stavak 4.) ¦ 0 | r: čl. 7 st. 4
+A | d | KI | 0 for: largest number of pupils with difficulties in a regular class (čl. 8 st. 3 and 4) | v: coefficient=0 | q: =Najveći broj učenika s teškoćama u redovitome razrednom odjelu (članak 8. stavci 3. i 4.) ¦ 0 | r: čl. 8 st. 3; čl. 8 st. 4
+A | d | KI | 0 for: number of pupils in a class with a special programme (čl. 9) | v: coefficient=0 | q: =Broj učenika u razrednom odjelu posebnog programa (članak 9.) ¦ 0 | r: čl. 9
+A | d | KI | 0 for: number of pupils in a combined class (čl. 10) | v: coefficient=0 | q: =Broj učenika u kombiniranome razrednom odjelu (članak 10.) ¦ 0 | r: čl. 10
+A | d | KI | 0 for: number of pupils in additional and supplementary teaching (čl. 11 st. 4 and 5) | v: coefficient=0 | q: =Broj učenika u dodatnoj i dopunskoj nastavi (članak 11. stavci 4. i 5.) ¦ 0 | r: čl. 11 st. 4; čl. 11 st. 5
+A | d | KI | 0 for: extended professional procedure (čl. 11 st. 6) | v: coefficient=0 | q: =Produženi stručni postupak (članak 11. stavak 6.) ¦ 0 | r: čl. 11 st. 6
+A | d | KI | 0 for: supplementary teaching for pupils with difficulties (čl. 11 st. 7) | c: čl. 51 brings the paragraph into force only on 1. 1. 2013 | v: coefficient=0 | q: =Dopunska nastava za učenike s teškoćama (članak 11. stavak 7.) ¦ 0 | r: čl. 11 st. 7
+A | o | KI | 2 for: extended stay (čl. 11 st. 8) | v: coefficient=2, deadline_date=2012-12-31 | q: =Produženi boravak (članak 11. stavak 8.) ¦ 2 | r: čl. 11 st. 8
+A | o | KI | 2 for: professional associates: pedagogue, psychologist, librarian and health worker (čl. 14 st. 2 and 3) | c: the row does not name the expert of the educational-rehabilitation profile of čl. 14 st. 1 | v: coefficient=2, deadline_date=2012-12-31 | q: =Stručni suradnici: pedagog, psiholog i knjižničar i zdravstveni radnik (članak 14. stavci 2. i 3.) ¦ 2 | r: čl. 14 st. 2; čl. 14 st. 3
+A | d | KI | 0 for: professional development of teachers and professional associates (čl. 18) | v: coefficient=0 | q: =Trajno profesionalno usavršavanje učitelja i stručnih suradnika (članak 18.) ¦ 0 | r: čl. 18
+A | o | KI | 1 for: professional development of the other employees (čl. 20) | c: čl. 51 brings the article into force only on 1. 1. 2011 | v: coefficient=1, deadline_date=2010-12-31 | q: =Stručno usavršavanje ostalih radnika u školi (članak 20.) ¦ 1 | r: čl. 20
+A | d | KI | 0 for: criteria for space and equipment (čl. 21 to 26), new schools | c: čl. 51 brings the articles into force only on 1. 1. 2017 | v: coefficient=0 | q: =Mjerila za prostor i opremu u osnovnoj školi (članci od 21. do 26.) – za nove škole ¦ 0 | r: čl. 21; čl. 22; čl. 23; čl. 24; čl. 25; čl. 26
+A | d | KI | 0 for: criteria for space and equipment (čl. 21 to 26), extension and reconstruction of existing schools | c: čl. 51 brings the articles into force only on 1. 1. 2017 | v: coefficient=0 | q: =Mjerila za prostor i opremu u osnovnoj školi (članci od 21. do 26.) – za dogradnju i rekonstrukciju postojećih škola ¦ 0 | r: čl. 21; čl. 22; čl. 23; čl. 24; čl. 25; čl. 26
+A | o | KI | 4 for: criteria for space and equipment (čl. 21 to 26), all schools in the canton | v: coefficient=4, deadline_date=2017-12-31 | q: =Mjerila za prostor i opremu u osnovnoj školi (članci od 21. do 26.) – za sve škole u Županiji Zapadnohercegovačkoj ¦ 4 | r: čl. 21; čl. 22; čl. 23; čl. 24; čl. 25; čl. 26
+A | o | KI | 4 for: network of schools with an indoor pool (čl. 3 st. 2) | v: coefficient=4, deadline_date=2017-12-31 | q: =Mreža škola sa zatvorenim bazenom (članak 3. stavak 2.) ¦ 4 | r: čl. 3 st. 2
+A | o | KI | 4 for: network of schools with a sports ground (čl. 3 st. 2) | v: coefficient=4, deadline_date=2017-12-31 | q: =Mreža škola sa športskim vježbalištem (članak 3. stavak 2.) ¦ 4 | r: čl. 3 st. 2
+A | d | KI | 0 for: criteria for schools with aggravated working conditions (čl. 28) | v: coefficient=0 | q: =Mjerila za škole s otežanim uvjetima rada (članak 28.) ¦ 0 | r: čl. 28
+A | o | KI | 1 for: education in art schools (čl. 29) | c: čl. 51 brings the article into force only on 1. 1. 2011 | v: coefficient=1, deadline_date=2010-12-31 | q: =Odgoj i obrazovanje učenika u umjetničkim školama (članak 29.) ¦ 1 | r: čl. 29
+A | d | KI | 0 for: education of children of national minorities (čl. 30) | v: coefficient=0 | q: =Odgoj i obrazovanje djece nacionalnih manjina (članak 30.) ¦ 0 | r: čl. 30
+A | d | KI | 0 for: supplementary teaching for children of citizens of the canton abroad (čl. 31) | v: coefficient=0 | q: =Osnovno školovanje u dopunskoj nastavi za djecu građana Županije Zapadnohercegovačke u inozemstvu (članak 31.) ¦ 0 | r: čl. 31
+A | d | KI | 0 for: education of gifted pupils (čl. 32) | v: coefficient=0 | q: =Odgoj i obrazovanje darovitih učenika (članak 32.) ¦ 0 | r: čl. 32
+A | d | KI | 0 for: education of pupils with difficulties (čl. 33) | v: coefficient=0 | q: =Odgoj i obrazovanje učenika s teškoćama (članak 33.) ¦ 0 | r: čl. 33
+A | d | KI | 0* for: education of pupils with chronic illness (čl. 34) | c: must first be established by the network of schools in cooperation with local self-government (*) | v: coefficient=0 | q: =Odgoj i obrazovanje učenika koji boluju od kroničnih bolesti (članak 34.) ¦ 0* | r: čl. 34
+A | d | KI | 0 for: transport of pupils (čl. 36 and 37) | v: coefficient=0 | q: =Prijevoz učenika (članci 36. i 37.) ¦ 0 | r: čl. 36; čl. 37
+A | d | KI | 0 for: meals of pupils (čl. 38) | v: coefficient=0 | q: =Prehrana učenika (članak 38.) ¦ 0 | r: čl. 38
+A | d | KI | 0 for: textbooks (čl. 39) | v: coefficient=0 | q: =Udžbenici (članak 39.) ¦ 0 | r: čl. 39
+A | d | KI | 0 for: swimming and cycling lessons (čl. 40 and 41) | v: coefficient=0 | q: =Poduka plivanja i vožnje biciklom (članci 40. i 41.) ¦ 0 | r: čl. 40; čl. 41
+A | d | KI | 0* for: school open to pupils during the breaks (čl. 43) | c: must first be established by the network of schools in cooperation with local self-government (*) | v: coefficient=0 | q: =Škola otvorena učenicima tijekom odmora između obrazovnih razdoblja (članak 43.) ¦ 0* | r: čl. 43
+A | d | KI | 0 for: training school (čl. 44) | v: coefficient=0 | q: =Škola vježbaonica (članak 44.) ¦ 0 | r: čl. 44
+A | d | KI | 0 for: research in the school (čl. 45) | v: coefficient=0 | q: =Znanstvena i druga istraživanja u školi (članak 45.) ¦ 0 | r: čl. 45
+A | d | KI | 0 for: quality system of primary schooling (čl. 46) | v: coefficient=0 | q: =Sustav kvalitete osnovnog školstva (članak 46.) ¦ 0 | r: čl. 46
+A | o | competent body (not named) | align the system of primary schooling with this Standard at the latest in 2017, optimally in 2015 | c: PASSIVE | v: deadline_year=2017, optimal_year=2015 | q: =2) Krajnji

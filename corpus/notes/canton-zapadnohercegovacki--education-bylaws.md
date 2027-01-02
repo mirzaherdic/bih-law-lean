@@ -2,6 +2,16 @@
 
 Part of `corpus/notes/canton-zapadnohercegovacki.md`, which names the other parts.
 
+## Pedagogical standard of primary schools (MH-3500)
+
+Act: `canton-zapadnohercegovacki/pedagoski-standard-osnovnoskolskog-sustava-odgoja-i-obrazovanja` (1/09). Every paragraph has a norm.
+
+- **Force.** Made under the law of 6/04; it applies under law 20/17 čl. 103 st. 3 only so far as it is not contrary to that law (a condition of every norm). Čl. 51 brings several provisions into force between 2011 and 2017;
+  the annex sets days for reaching the standards that do not always agree with čl. 51.
+- **Lists with dashes** (čl. 2, 3, 22, 29 …) have no `tač.` form: the norms stand on the paragraph, in the order of the list. Čl. 2 defines 40 terms; its two entries on hospital and home teaching also command, so each has two norms.
+- **Readings.** Čl. 23 st. 9 '20 korisnika x 3 m' is read as 3 m². Čl. 23 st. 14 'za isti broj učenika' (washbasin) is read as 30. Čl. 9 'najviše 3-5' is kept as both numbers.
+- Leads: `documentation/leads/mh-3500-zzh-primary-standard.md`.
+
 ## Rulebooks on school workload, registers, textbooks, adult, higher and vocational education (MH-3189)
 
 Acts: `canton-zapadnohercegovacki/pravilnik-o-tjednim-poslovima-ucitelja-i-strucnih-suradnika-u-osnovnoj-skoli`, `canton-zapadnohercegovacki/pravilnik-o-djelokrugu-rada-tajnika-i-pomocnim-poslovima-u-osnovnoj-skoli`, `canton-zapadnohercegovacki/pravilnik-o-tjednim-poslovima-nastavnika-strucnih-suradnika-strukovnih-ucitelja-i-suradnika-u-nastavi-u-srednjoj-skoli`, `canton-zapadnohercegovacki/pravilnik-o-djelokrugu-rada-tajnika-i-pomocnim-poslovima-u-srednjoj-skoli`, `canton-zapadnohercegovacki/pravilnik-o-registru-osnovnih-skola`, `canton-zapadnohercegovacki/pravilnik-o-registru-srednjih-skola`, `canton-zapadnohercegovacki/pravilnik-o-obveznim-udzbenicima-i-pripadajucim-dopunskim-nastavnim-sredstvima`, `canton-zapadnohercegovacki/pravilnik-o-standardima-i-normativima-za-izvodjenje-programa-obrazovanja-odraslih`, `canton-zapadnohercegovacki/pravilnik-o-uvjetima-upisa-nacinu-izvodjenja-i-zavrsavanja-programa-obrazovanja-odraslih`, `canton-zapadnohercegovacki/pravilnik-o-registru-ustanova-za-obrazovanje-odraslih`, `canton-zapadnohercegovacki/pravilnik-o-registru-visokoskolskih-ustanova`, `canton-zapadnohercegovacki/pravilnik-o-postupku-akreditacije-visokoskolskih-ustanova-i-studijskih-programa`, `canton-zapadnohercegovacki/pravilnik-o-naknadi-troskova-postupka-osnivanja-visokoskolskih-ustanova`, `canton-zapadnohercegovacki/pravilnik-o-sastavu-i-radu-povjerenstva-maticara`, `canton-zapadnohercegovacki/pravilnik-o-formi-i-sadrzaju-diplome-i-dodatka-diplomi`, `canton-zapadnohercegovacki/pravilnik-o-zupanijskim-strucnim-aktivima`, `canton-zapadnohercegovacki/pravilnik-o-savjetodavnom-vijecu-za-srednje-strukovno-obrazovanje-i-obuku`, `canton-zapadnohercegovacki/pravilnik-o-provedbi-prakticne-nastave`, `canton-zapadnohercegovacki/pravilnik-o-programu-obuke-mentora`. For the extraction and the search; leads, not findings:
