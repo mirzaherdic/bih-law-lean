@@ -1,0 +1,33 @@
+{
+  "title": "Pravilnik o sadržaju i načinu vođenja evidencije obrazovanja odraslih",
+  "jurisdiction": "canton-posavski",
+  "rank": "bylaw",
+  "gazette": "Narodne novine Županije Posavske 7/21",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2027-01-02T04:05:16Z",
+  "consolidated": false,
+  "articles": 23,
+  "published": {
+    "issue": "7/21",
+    "date": "2021-05-21",
+    "source": "the issue's masthead ('Godina 26 Broj 7 Orašje, 21. svibnja 2021. godine')"
+  },
+  "source_files": {
+    "7/21": {
+      "folder": "2021",
+      "name": "Narodne novine ŽP br. 7_ .pdf",
+      "sha256": "383923f6fb8f95b83228d0cd2aa470a288d77c5e2f4eb1050682f524281138cd"
+    }
+  },
+  "notes": [
+    "Source: whole issues of Narodne novine Županije Posavske in the Government's Proton Drive share, read 2027-01-02 (names and SHA-256 in source_files). The issues of 1998 and 1999 are Word files, the later ones PDFs with a text layer. Text layer and Word text only, no page images compared.",
+    "Base: 7/21 of 21. 5. 2021 (pp. 249-253; Broj: 06-34-680-3/20, 22. 4. 2021; in force the day after publication).",
+    "Amendment check (2027-01-02): the yearly registers in the share (1998 to 2010 and later) and the text of every issue from 1/10 to 15/26, the last in the share, were searched for the act's title. Nothing beyond the issues named here. Judgments published only in Službene novine FBiH were not searched.",
+    "The blank forms printed after the act (EOO1 to EOO4, PU OO, PI OO, ZI OO and others) are not in articles.jsonl.",
+    "As printed: čl. 14 st. (3), on the matura, speaks of the final exam. Words the text layer runs together are kept ('sudužni', 'Pravilnikao', 'vodena', 'asadrži').",
+    "Hyphens at line ends were kept (compounds): polaznika-Imenik."
+  ]
+}

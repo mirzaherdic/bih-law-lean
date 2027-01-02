@@ -1,0 +1,12 @@
+[
+  {"op": "insert_paragraph", "by": "2/26 čl. 1", "article": "čl. 6", "after": 4, "expect": "(4) Učenik koji je završio", "text": "(5) Učenik koji je završio obrazovanje po programu za pomoćno zanimanje završni ispit prijavljuje na Obrascu PZ."},
+  {"op": "replace", "by": "2/26 čl. 1", "article": "čl. 6", "paragraph": 6, "old": "(3) i (4) ovoga članka", "new": "(3), (4) i (5) ovoga članka", "added": ", (4) i (5)"},
+  {"op": "replace", "by": "2/26 čl. 1", "article": "čl. 6", "paragraph": 6, "old": "strukovne škole.", "new": "strukovne škole ili svjedodžbu o završnom razredu za pomoćno zanimanje.", "added": "ili svjedodžbu o završnom razredu za pomoćno zanimanje"},
+  {"op": "replace", "by": "2/26 čl. 1", "article": "čl. 6", "paragraph": 6, "old": "(5) Matura", "new": "(6) Matura", "added": "(6)", "renumber": "Dosadašnji stavak (5) postaje stavak (6)."},
+  {"op": "insert_paragraph", "by": "2/26 čl. 2", "article": "čl. 11", "after": 2, "expect": "(2) Završni ispit za", "text": "(3) Završni ispit za učenike koji su završili obrazovanje po programu za pomoćno zanimanje sastoji se od provjere strukovnog znanja, vještina te pripadajuće samostalnosti i odgovornosti, provjera se provodi izradom i pisanom ili usmenom obranom završnoga praktičnog rada, ovisno o sposobnostima učenika, a o tijeku polaganja vodi se Zapisnik koji je sastavni dio Obrasca PZ.", "renumber": "Dosadašnji stavci (3), (4), (5) i (6), postaju stavci (4), (5), (6) i (7)."},
+  {"op": "replace", "by": "2/26 čl. 2", "article": "čl. 11", "paragraph": 7, "old": "(6) ", "new": "(7) ", "added": "(7)"},
+  {"op": "replace", "by": "2/26 čl. 2", "article": "čl. 11", "paragraph": 6, "old": "(5) ", "new": "(6) ", "added": "(6)"},
+  {"op": "replace", "by": "2/26 čl. 2", "article": "čl. 11", "paragraph": 5, "old": "(4) ", "new": "(5) ", "added": "(5)"},
+  {"op": "replace", "by": "2/26 čl. 2", "article": "čl. 11", "paragraph": 4, "old": "(3) ", "new": "(4) ", "added": "(4)"},
+  {"op": "replace", "by": "2/26 čl. 3", "article": "čl. 19", "paragraph": 1, "old": "19A i 19B", "new": "19A, PZ i 19B", "added": ", PZ"}
+]

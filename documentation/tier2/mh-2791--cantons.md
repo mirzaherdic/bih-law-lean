@@ -35,7 +35,7 @@ Rest of the searches: MH-3020; MH-3021 is done (the five laws on higher and adul
 | `canton-posavski/zakon-o-ustanovama` | 5/98 | 186 | 3 / 0 / 2 | `gap` |
 | `canton-posavski/zakon-o-visokom-obrazovanju` | 1/10, 4/11 | 664 | 2 / 0 / 0 | `finite_case`, `joint_compliance`, `amendment_regression` |
 
-Amendment regression: MH-3023. Rest of the searches: MH-3026. Surveyed in MH-3011: laws on inspection, recognition, textbooks and research exist, none on student standard; ingest MH-3197, MH-3198, MH-3199. Candidate: MH-3029.
+Amendment regression: MH-3023. Rest of the searches: MH-3026. Surveyed in MH-3011: laws on inspection, recognition, textbooks and research exist, none on student standard; ingest MH-3197, MH-3198, MH-3199 (done: 20 acts; norms MH-3713 to MH-3715). Candidate: MH-3029.
 
 ### Tuzlanski kanton
 

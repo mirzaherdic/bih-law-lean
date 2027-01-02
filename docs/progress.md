@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3199 · Ingested 20 by-laws on education of Županija Posavska (403 articles): pupils (assessment, matura, enrolment, gifted, difficulties), violence, discrimination, school and preschool documentation, preschool register, adult education; amendments applied, among them two of 16/19 and three of 2022 the issue did not list; norms: MH-3713 to MH-3715
 - 2027-01-02 · MH-3221 · Extract norms: the social security agreement with Montenegro (42 articles, 143 norms) and its administrative agreement (22 articles, 58 norms), coverage complete by paragraph and item. Notes: corpus/notes/state--labour.md. Search: MH-3222 (already filed).
 - 2027-01-02 · MH-3001 · Searched the Zenica-Doboj (12/26) and Posavina (10/26) laws on officials' property and the Posavina register decree (15/26) for candidates: 10 added (BIH-4259 to 4268); schedule pz-imovina-14 without a hit; certification MH-3690, MH-3691, MH-3692.
 - 2027-01-02 · MH-3213 · Certify, Unsko-sanski kanton primary and secondary schools: BIH-3976, 3978, 3980 proved once (cross-check filed); BIH-3977 and 3979 rejected with a proof that both duties can be met

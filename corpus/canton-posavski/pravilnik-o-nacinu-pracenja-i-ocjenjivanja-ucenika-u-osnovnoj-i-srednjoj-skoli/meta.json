@@ -1,0 +1,53 @@
+{
+  "title": "Pravilnik o načinu praćenja i ocjenjivanja učenika u osnovnoj i srednjoj školi",
+  "jurisdiction": "canton-posavski",
+  "rank": "bylaw",
+  "gazette": "Narodne novine Županije Posavske 5/99, 16/19, 4/20, 7/26",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2027-01-02T04:05:15Z",
+  "consolidated": false,
+  "articles": 30,
+  "paragraphs_by_position": true,
+  "published": {
+    "issue": "5/99",
+    "date": "1999-09-22",
+    "source": "the issue's masthead ('Godina 4 Broj 5 Orašje, 22. rujna 1999. godine')"
+  },
+  "source_files": {
+    "5/99": {
+      "folder": "1996-1999/1999",
+      "name": "Broj 5-99.doc",
+      "sha256": "3a2e02232478cbe7a457475d49fc76bd1f2adecc047a4fa5c0db2e69ae5a37f2"
+    },
+    "16/19": {
+      "folder": "2010-2019/2019",
+      "name": "Narodne novine ŽP br. 16_",
+      "sha256": "f548234e2b07fa35424e09d99616230495f5375fd81646fe2807ae4d8c8f28f5"
+    },
+    "4/20": {
+      "folder": "2020",
+      "name": "Narodne novine ŽP br. 4_ .pdf",
+      "sha256": "2c25de49203d0cae5423db0a5b64050cda59ce1671f5edf72b237e2c75078769"
+    },
+    "7/26": {
+      "folder": "2026",
+      "name": "Narodne novine ŽP br. 7.pdf",
+      "sha256": "2e5e81807432f73dcd6f4e2bf18ab7adf94624e975c05cde898982fb94a3f661"
+    }
+  },
+  "notes": [
+    "Source: whole issues of Narodne novine Županije Posavske in the Government's Proton Drive share, read 2027-01-02 (names and SHA-256 in source_files). The issues of 1998 and 1999 are Word files, the later ones PDFs with a text layer. Text layer and Word text only, no page images compared.",
+    "Base: 5/99 (Broj: 09-38-255/99, 21. 9. 1999; in force on the eighth day after publication). Applied: 16/19 (pp. 977-978; 28. 11. 2019; in force on the eighth day after publication), 4/20 (p. 163; in force on adoption, 2. 4. 2020) and 7/26 (p. 366; in force on adoption, 20. 5. 2026, applied from the school year 2026/2027). Applied by scripts/corpus/amendments/canton-posavski-<slug>.json; no consolidated text holds them.",
+    "Amendment check (2027-01-02): the yearly registers in the share (1998 to 2010 and later) and the text of every issue from 1/10 to 15/26, the last in the share, were searched for the act's title. Nothing beyond the issues named here. Judgments published only in Službene novine FBiH were not searched.",
+    "The act numbers no paragraph and cites them by position ('stavak 2.'); points and dashes are joined to their paragraph.",
+    "The Word file of 5/99 types 'đ' as '/' and 'Đ' as '\\'; they are read as 'đ' and 'Đ'. The act prints no slash between letters otherwise.",
+    "16/19 replaces 'U prvom polugodištu prvog' in čl. 10 by 'U prvom razredu i prvom polugodištu drugog razreda.'; the sentence goes on with 'razreda osnovne škole', so the last word and the full stop of the quotation are not written twice.",
+    "7/26 deletes from čl. 6 the words 'najmanje dva puta u jednom polugodištu'. The article printed 'u pojedinom polugodištu'; the words are deleted all the same, since nothing else in it fits. The second article of 7/26 is numbered 5.",
+    "4/20 takes teaching at a distance out of the rulebook; the Ministry's instruction (Naputak) it refers to is not in corpus/.",
+    "As printed: 'podrazumjeva', 'upisiju', 'polugodiđta' (čl. 21), 'stupanja usvojenost' (čl. 19). Čl. 24 and 25 cite čl. 52 and 54 of the school laws of their time. Full stops standing alone on a line after čl. 16 and čl. 24 are joined to the line before.",
+    "Edits applied: 4."
+  ]
+}

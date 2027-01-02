@@ -1,0 +1,57 @@
+{
+  "title": "Pravilnik o pedagoškoj dokumentaciji i evidenciji u osnovnoj školi",
+  "jurisdiction": "canton-posavski",
+  "rank": "bylaw",
+  "gazette": "Narodne novine Županije Posavske 5/22, 7/22, 14/22, 15/22, 7/23",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2027-01-02T04:05:16Z",
+  "consolidated": false,
+  "articles": 39,
+  "published": {
+    "issue": "5/22",
+    "date": "2022-04-14",
+    "source": "the issue's masthead ('Godina 27 Broj 5 Orašje, 14. Travanj 2022. godine')"
+  },
+  "source_files": {
+    "5/22": {
+      "folder": "2022",
+      "name": "Narodne novine ŽP br. 5_ .pdf",
+      "sha256": "456890ec59c8f8807274bfc0e62aacf1cfa9205e0143b8914bd9382bf5a531a3"
+    },
+    "7/22": {
+      "folder": "2022",
+      "name": "Narodne novine ŽP br. 7_ .pdf",
+      "sha256": "4e385d984a83cf0165f3422add52f7f38e701150877e454ff5a2d5c222a1cd20"
+    },
+    "14/22": {
+      "folder": "2022",
+      "name": "Narodne novine ŽP br. 14_ .pdf",
+      "sha256": "24b1c4f7c2802bb07552c18ddc7a9b359e7efae7032a280e7e94f5f82379fece"
+    },
+    "15/22": {
+      "folder": "2022",
+      "name": "Narodne novine ŽP br. 15_ .pdf",
+      "sha256": "d35b87a6fe6cf7858bcb607465e04ac2fe735c927bd11fa337d60dd68ef47b40"
+    },
+    "7/23": {
+      "folder": "2023",
+      "name": "Narodne novine ŽP br. 7_.pdf",
+      "sha256": "2c4aa1c0adaf48ddc9cb4b4fc10e1b8a619a8183ee969995c635d91cc4ea0a79"
+    }
+  },
+  "notes": [
+    "Source: whole issues of Narodne novine Županije Posavske in the Government's Proton Drive share, read 2027-01-02 (names and SHA-256 in source_files). The issues of 1998 and 1999 are Word files, the later ones PDFs with a text layer. Text layer and Word text only, no page images compared.",
+    "Base: 5/22 of 14. 4. 2022 (to p. 306; Broj: 06-34-166-4/22; in force on adoption, 21. 3. 2022). Applied: 7/22 (p. 688; 10. 5. 2022), 14/22 (p. 1201; 30. 8. 2022) and 7/23 (pp. 328-329; 12. 6. 2023), each in force on adoption. 15/22 (p. 1257) prints the amending rulebook of 14/22 again, with the same number and the form Obrazac 8A; it is applied once. Applied by scripts/corpus/amendments/canton-posavski-<slug>.json; no consolidated text holds them.",
+    "Amendment check (2027-01-02): the yearly registers in the share (1998 to 2010 and later) and the text of every issue from 1/10 to 15/26, the last in the share, were searched for the act's title. Nothing beyond the issues named here. Judgments published only in Službene novine FBiH were not searched.",
+    "7/22 also changes the forms themselves (Obrazac 6, Obrazac 14); the articles naming them read the same.",
+    "14/22 čl. 3 deletes point 1 of čl. 31 (the pupil's booklet, Obrazac 16) and renumbers points 2 and 3, but čl. 35 st. (2) still names 'članak 31. stavak 1. točka 2.', which was the certificate of a finished class and is now the transfer certificate. Obrazac 16 is since 7/23 a form of certificate (čl. 32).",
+    "7/23 čl. 2 puts three paragraphs before the old st. (2) of čl. 19, whose 'rok iz prethodnog stavka' was that of st. (1).",
+    "7/23 čl. 4 prints the new čl. 32 without a title; the title of 5/22 is kept.",
+    "The blank forms printed after the act (Obrazac 1 to 18, eduID, PIS, O, OO and others) are not in articles.jsonl.",
+    "Words the text layer runs together are kept ('prijavaza', 'učenikai', 'priškolama', 'ovladanju').",
+    "Edits applied: 24."
+  ]
+}

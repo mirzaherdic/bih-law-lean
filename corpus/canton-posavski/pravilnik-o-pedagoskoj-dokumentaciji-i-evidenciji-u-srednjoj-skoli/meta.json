@@ -1,0 +1,57 @@
+{
+  "title": "Pravilnik o pedagoškoj dokumentaciji i evidenciji u srednjoj školi",
+  "jurisdiction": "canton-posavski",
+  "rank": "bylaw",
+  "gazette": "Narodne novine Županije Posavske 5/22, 7/22, 6/23, 5/25, 2/26",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2027-01-02T04:05:16Z",
+  "consolidated": false,
+  "articles": 42,
+  "published": {
+    "issue": "5/22",
+    "date": "2022-04-14",
+    "source": "the issue's masthead ('Godina 27 Broj 5 Orašje, 14. Travanj 2022. godine')"
+  },
+  "source_files": {
+    "5/22": {
+      "folder": "2022",
+      "name": "Narodne novine ŽP br. 5_ .pdf",
+      "sha256": "456890ec59c8f8807274bfc0e62aacf1cfa9205e0143b8914bd9382bf5a531a3"
+    },
+    "7/22": {
+      "folder": "2022",
+      "name": "Narodne novine ŽP br. 7_ .pdf",
+      "sha256": "4e385d984a83cf0165f3422add52f7f38e701150877e454ff5a2d5c222a1cd20"
+    },
+    "6/23": {
+      "folder": "2023",
+      "name": "Narodne novine ŽP br. 6_.pdf",
+      "sha256": "2302449afa08b04ef96985951b76f0763138c6e09e522b3781e69269728b0629"
+    },
+    "5/25": {
+      "folder": "2025",
+      "name": "Narodne novine ŽP br. 5.pdf",
+      "sha256": "3e6d6fd60aa1beebba80ac00dd5058ac25612cb52529497bc2d735dfa36b3d96"
+    },
+    "2/26": {
+      "folder": "2026",
+      "name": "Narodne novine ŽP br. 2.pdf",
+      "sha256": "3aff5aa0b951c75de6ccd3908da7922229099d0fe4fc9f9dd5174d4d0d8af8ed"
+    }
+  },
+  "notes": [
+    "Source: whole issues of Narodne novine Županije Posavske in the Government's Proton Drive share, read 2027-01-02 (names and SHA-256 in source_files). The issues of 1998 and 1999 are Word files, the later ones PDFs with a text layer. Text layer and Word text only, no page images compared.",
+    "Base: 5/22 of 14. 4. 2022 (pp. 471-477; Broj: 06-34-167-4/22; in force on adoption, 30. 3. 2022). Applied: 6/23 (pp. 194-195; 11. 5. 2023), 5/25 (p. 271; 9. 4. 2025) and 2/26 (p. 119; 23. 1. 2026), each in force on adoption. 7/22 (p. 691; 12. 5. 2022) replaces forms only; no article reads otherwise. Applied by scripts/corpus/amendments/canton-posavski-<slug>.json; no consolidated text holds them.",
+    "Amendment check (2027-01-02): the yearly registers in the share (1998 to 2010 and later) and the text of every issue from 1/10 to 15/26, the last in the share, were searched for the act's title. Nothing beyond the issues named here. Judgments published only in Službene novine FBiH were not searched.",
+    "5/25 čl. 1 replaces 'Obrazac 12 i Obrazac 12A' in čl. 21 st. (4) and (5) by 'Obrazac 12A i Obrazac 12': four-year occupations now have 12A, three-year ones 12. Čl. 11 st. (6) of the rulebook on the matura still has them the other way round.",
+    "6/23 čl. 2 puts three paragraphs before the old st. (2) of čl. 13, whose 'rok iz prethodnog stavka' was that of st. (1).",
+    "6/23 adds point 17 in čl. 3 after a point that ends with a full stop. Čl. 17a st. (1) gives the short name 'Ministarstvo' a second time.",
+    "As printed: čl. 17a st. (1) 'prvi (I.) razredu', st. (4) 'dodijelit'; čl. 25 st. (2) names čl. 25 itself. Words the text layer runs together are kept ('izavršnom', 'matureipolaganje', 'polaganjuzavršnog', 'apodaci').",
+    "The blank forms printed after the act (Obrazac 1A to 21, PZ and eduID) are not in articles.jsonl.",
+    "Hyphens at line ends were kept (compounds): ispitu-maturi,.",
+    "Edits applied: 24."
+  ]
+}
