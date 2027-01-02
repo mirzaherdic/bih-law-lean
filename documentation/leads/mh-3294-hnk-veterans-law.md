@@ -15,13 +15,13 @@ demobilised veterans; ZP = FBiH Zakon o prekršajima; ZUP = FBiH Zakon o upravno
 
 | Finding | Provisions | In short | Certify |
 |---|---|---|---|
-| BIH-4342 | Z čl. 31 st. 1 vs st. 2 | Funeral of a war invalid with a war honour: canton's or municipal budget | MH-3749 |
-| BIH-4343 | Z čl. 50 vs ZP čl. 10 | Fine on a legal person, a municipality among them | MH-3749 |
+| BIH-4342 | Z čl. 31 st. 1 vs st. 2 | Funeral of a war invalid with a war honour: canton's or municipal budget | MH-3749: proved once |
+| BIH-4343 | Z čl. 50 vs ZP čl. 10 | Fine on a legal person, a municipality among them | MH-3749: proved once |
 | BIH-4344 | Z čl. 44 st. 3 vs ZUP čl. 227 st. 1 | Appeal in eight or 15 days | none: waits like BIH-0381 (`docs/method/conflicts.md`) |
 | BIH-4345 | Z čl. 24 c, d vs VL čl. 29 st. 2, HL čl. 3 st. 2 | Housing: decorated veteran before an invalid | MH-3750 |
 | BIH-4346 | Z čl. 39c st. 1 b vs HL čl. 11 st. 2 | Honour supplement ends the allowance | MH-3750 |
 | BIH-4347 | Z čl. 36 vs VL čl. 27 st. 5 | Notice on priority: whom it names | MH-3750 |
-| BIH-4348 | Z čl. 25 st. 2, 3 vs Zakon o stvarnim pravima čl. 363 | Flats sold without a competition | MH-3749 |
+| BIH-4348 | Z čl. 25 st. 2, 3 vs Zakon o stvarnim pravima čl. 363 | Flats sold without a competition | MH-3749: proved once |
 
 ## 3. Compared and dropped
 
