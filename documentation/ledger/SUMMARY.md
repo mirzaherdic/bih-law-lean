@@ -13,15 +13,15 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 23 | 686 | 385 | 309 | 4 | 0 | 2 | 540 | 1403 |
-| finite_case | 16 | 686 | 446 | 237 | 34 | 146 | 345 | 39 | 1385 |
-| threshold_grid | 29 | 686 | 455 | 247 | 62 | 203 | 243 | 24 | 1417 |
+| finite_case | 16 | 686 | 446 | 237 | 33 | 144 | 348 | 39 | 1385 |
+| threshold_grid | 29 | 686 | 455 | 247 | 60 | 201 | 247 | 24 | 1417 |
 | dead_rule | 21 | 686 | 344 | 281 | 0 | 0 | 10 | 607 | 1332 |
 | impossible_duty | 22 | 686 | 338 | 297 | 0 | 0 | 12 | 594 | 1343 |
 | definition_defect | 19 | 0 | 1032 | 111 | 0 | 0 | 121 | 666 | 1162 |
 | gap | 22 | 686 | 347 | 380 | 0 | 0 | 19 | 495 | 1435 |
 | temporal_scope | 23 | 686 | 342 | 445 | 3 | 0 | 41 | 409 | 1496 |
-| joint_compliance | 14 | 686 | 452 | 77 | 24 | 52 | 635 | 9 | 1229 |
-| amendment_regression | 3 | 0 | 588 | 5 | 0 | 172 | 1120 | 61 | 596 |
+| joint_compliance | 14 | 686 | 452 | 75 | 24 | 52 | 637 | 9 | 1227 |
+| amendment_regression | 3 | 0 | 574 | 5 | 0 | 172 | 1120 | 75 | 582 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
@@ -31,12 +31,12 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | banking | 0 | 464 | 240 | 110 | 0 | 11 | 76 | 39 | 814 |
 | company | 0 | 0 | 9 | 9 | 1 | 6 | 20 | 45 | 18 |
 | constitutions | 13 | 64 | 136 | 17 | 8 | 40 | 60 | 142 | 230 |
-| education | 0 | 1448 | 772 | 150 | 39 | 93 | 384 | 554 | 2370 |
+| education | 0 | 1448 | 760 | 148 | 36 | 89 | 393 | 566 | 2356 |
 | elections | 4 | 0 | 48 | 1 | 0 | 1 | 1 | 5 | 53 |
 | health | 17 | 904 | 324 | 125 | 7 | 35 | 180 | 218 | 1370 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 40 | 98 | 74 | 0 | 8 | 40 | 52 | 220 |
-| other | 111 | 2392 | 2764 | 1123 | 52 | 258 | 1435 | 2005 | 6390 |
+| other | 111 | 2392 | 2762 | 1123 | 52 | 258 | 1435 | 2007 | 6388 |
 | pensions | 0 | 144 | 84 | 42 | 0 | 20 | 16 | 14 | 270 |
 | procurement | 0 | 24 | 73 | 140 | 0 | 15 | 37 | 71 | 237 |
 | property | 15 | 8 | 77 | 119 | 4 | 23 | 61 | 93 | 219 |
@@ -54,10 +54,10 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | canton-posavski | 0 | 376 | 124 | 51 | 10 | 13 | 110 | 146 | 551 |
 | canton-sarajevo | 0 | 240 | 173 | 90 | 8 | 37 | 100 | 152 | 503 |
 | canton-srednjobosanski | 3 | 240 | 135 | 94 | 8 | 16 | 117 | 137 | 472 |
-| canton-tuzlanski | 0 | 336 | 103 | 42 | 11 | 17 | 86 | 155 | 481 |
+| canton-tuzlanski | 0 | 336 | 93 | 41 | 8 | 14 | 93 | 165 | 470 |
 | canton-unsko-sanski | 0 | 376 | 101 | 101 | 5 | 19 | 120 | 138 | 578 |
 | canton-zapadnohercegovacki | 19 | 392 | 177 | 84 | 5 | 38 | 156 | 169 | 672 |
-| canton-zenicko-dobojski | 3 | 440 | 106 | 49 | 8 | 19 | 105 | 140 | 598 |
+| canton-zenicko-dobojski | 3 | 440 | 102 | 48 | 8 | 18 | 107 | 144 | 593 |
 | fbih | 69 | 896 | 827 | 589 | 19 | 127 | 515 | 768 | 2381 |
 | rs | 14 | 960 | 959 | 538 | 9 | 76 | 307 | 367 | 2471 |
 | state | 53 | 496 | 1280 | 516 | 6 | 132 | 580 | 767 | 2345 |
@@ -299,9 +299,9 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | `canton-srednjobosanski/zakon-o-visokom-obrazovanju` | searched | searched | unsupported | searched | searched | searched | searched | searched | limited | not_applicable |
 | `canton-srednjobosanski/zakon-o-zastiti-od-pozara-i-vatrogastvu` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | not_applicable |
-| `canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
-| `canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
-| `canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | searched |
+| `canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | searched |
+| `canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | searched |
 | `canton-tuzlanski/uredba-o-osiguranju-i-provodjenju-odgovarajuce-tehnicke-i-fizicke-zastite-u-osnovnim-i-srednjim-skolama-tuzlanskog-kantona` | searched | not_applicable | searched | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `canton-tuzlanski/uredba-o-sadrzaju-i-nacinu-vodjenja-registra-podataka-o-nositeljima-javnih-funkcija-i-imovini-u-tuzlanskom-kantonu` | searched | not_applicable | searched | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `canton-tuzlanski/ustav-tuzlanskog-kantona` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | limited | searched |
@@ -309,24 +309,24 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | `canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu` | partial | unsupported | limited | searched | searched | not_applicable | partial | partial | not_applicable | not_applicable |
 | `canton-tuzlanski/zakon-o-javnom-okupljanju` | searched | partial | partial | searched | searched | searched | searched | not_applicable | not_applicable | searched |
 | `canton-tuzlanski/zakon-o-javnom-redu-i-miru` | searched | unsupported | unsupported | searched | searched | searched | searched | not_applicable | not_applicable | searched |
-| `canton-tuzlanski/zakon-o-naucnoistrazivackom-radu` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
-| `canton-tuzlanski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
+| `canton-tuzlanski/zakon-o-naucnoistrazivackom-radu` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | searched |
+| `canton-tuzlanski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | searched |
 | `canton-tuzlanski/zakon-o-oruzju-i-municiji` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
-| `canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju` | partial | limited | limited | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | searched |
 | `canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona` | partial | not_applicable | limited | searched | searched | partial | partial | partial | not_applicable | pending |
 | `canton-tuzlanski/zakon-o-placama-i-naknadama-u-organima-vlasti-tuzlanskog-kantona` | searched | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona` | partial | unsupported | limited | partial | partial | not_applicable | partial | partial | not_applicable | pending |
-| `canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | partial | unsupported | limited | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | searched |
 | `canton-tuzlanski/zakon-o-preuzimanju-dijela-osnivackih-prava-i-obaveza-nad-centrom-za-rehabilitaciju-ovisnika-o-psihoaktivnim-supstancama-smoluca` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | searched | not_applicable |
 | `canton-tuzlanski/zakon-o-preuzimanju-prava-osnivaca-nad-javnom-zdravstvenom-ustanovom-klinicki-centar-tuzla` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | searched | pending |
 | `canton-tuzlanski/zakon-o-prijavljivanju-porijeklu-i-kontroli-imovine-izabranih-duznosnika-nosilaca-izvrsnih-funkcija-i-savjetnika-u-tuzlanskom-kantonu` | searched | not_applicable | searched | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | pending |
 | `canton-tuzlanski/zakon-o-pruzanju-besplatne-pravne-pomoci` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju` | partial | limited | limited | searched | searched | searched | searched | searched | not_applicable | pending |
-| `canton-tuzlanski/zakon-o-univerzitetu-u-tuzli` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
+| `canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju` | partial | limited | limited | searched | searched | searched | searched | searched | not_applicable | searched |
+| `canton-tuzlanski/zakon-o-univerzitetu-u-tuzli` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | searched |
 | `canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona` | partial | unsupported | unsupported | partial | partial | not_applicable | partial | partial | not_applicable | pending |
 | `canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `canton-tuzlanski/zakon-o-visokom-obrazovanju` | partial | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-tuzlanski/zakon-o-visokom-obrazovanju` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | searched |
 | `canton-tuzlanski/zakon-o-zavodu-zdravstvenog-osiguranja-tuzlanskog-kantona` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | searched | pending |
 | `canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona` | searched | limited | limited | searched | searched | not_applicable | searched | not_applicable | searched | pending |
 | `canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
@@ -417,13 +417,13 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu` | partial | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-javnim-priredbama` | searched | partial | partial | searched | searched | searched | searched | limited | not_applicable | not_applicable |
-| `canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | pending |
+| `canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | searched |
 | `canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru` | searched | unsupported | unsupported | searched | searched | searched | searched | not_applicable | not_applicable | searched |
 | `canton-zenicko-dobojski/zakon-o-lokalnoj-samoupravi` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-mirnom-okupljanju` | searched | partial | partial | searched | searched | searched | searched | limited | not_applicable | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
-| `canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
-| `canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
+| `canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | searched |
+| `canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | searched |
 | `canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-institut-za-zdravlje-i-sigurnost-hrane-zenica` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | searched | pending |
 | `canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-kantonalni-zavod-za-zdravstveno-osiguranje` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | searched | pending |
 | `canton-zenicko-dobojski/zakon-o-osnovnoj-skoli` | partial | limited | limited | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -437,7 +437,7 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 | `canton-zenicko-dobojski/zakon-o-srednjoj-skoli` | partial | unsupported | limited | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona` | partial | unsupported | unsupported | partial | partial | not_applicable | partial | partial | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-uvjetima-koje-treba-ispunjavati-kantonalna-bolnica` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | searched | not_applicable |
-| `canton-zenicko-dobojski/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
+| `canton-zenicko-dobojski/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | searched |
 | `fbih/krivicni-zakon-federacije-bosne-i-hercegovine` | partial | partial | limited | partial | partial | searched | partial | partial | not_applicable | searched |
 | `fbih/lista-invaliditeta` | searched | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma` | partial | searched | unsupported | partial | partial | partial | partial | partial | partial | not_applicable |
@@ -1320,6 +1320,7 @@ Acts: 1949 (1263 with extracted norms). Techniques: 10. Pairs: 19490.
 - `documentation/screening/mh-3019.json (MH-3019)`
 - `documentation/screening/mh-3020.json (MH-3020)`
 - `documentation/screening/mh-3021.json (MH-3021)`
+- `documentation/screening/mh-3022.json (MH-3022)`
 - `documentation/screening/mh-3026.json (MH-3026)`
 - `documentation/screening/mh-3064.json (MH-3064)`
 - `documentation/screening/mh-3115.json (MH-3115)`

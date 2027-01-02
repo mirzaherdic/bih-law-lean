@@ -42,33 +42,33 @@ Amendment regression: MH-3023. Rest of the searches: MH-3026. Surveyed in MH-301
 | Act | Gazettes in the text | Norms | Findings: certified / open / rejected | Techniques still open in the ledger |
 |---|---|---:|---|---|
 | `canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija` | 16/18 | 43 | 0 / 0 / 0 | none |
-| `canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija` | 18/18, 3/26 | 104 | 0 / 0 / 0 | `amendment_regression` |
-| `canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca` | 17/18, 20/22, 4/26 | 61 | 0 / 0 / 0 | `amendment_regression` |
-| `canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija` | 15/18, 18/22 | 68 | 4 / 0 / 0 | `amendment_regression` |
+| `canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija` | 18/18, 3/26 | 104 | 0 / 0 / 0 | none |
+| `canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca` | 17/18, 20/22, 4/26 | 61 | 0 / 0 / 0 | none |
+| `canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija` | 15/18, 18/22 | 68 | 4 / 0 / 0 | none |
 | `canton-tuzlanski/uredba-o-osiguranju-i-provodjenju-odgovarajuce-tehnicke-i-fizicke-zastite-u-osnovnim-i-srednjim-skolama-tuzlanskog-kantona` | 15/23 | 0 | 0 / 0 / 0 | all (blocked: norms missing) |
-| `canton-tuzlanski/zakon-o-naucnoistrazivackom-radu` | 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25 | 410 | 4 / 1 / 1 | `amendment_regression` |
-| `canton-tuzlanski/zakon-o-obrazovanju-odraslih` | 9/15, 5/22 | 309 | 2 / 0 / 0 | `joint_compliance`, `amendment_regression` |
-| `canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju` | 10/20 – prečišćeni tekst, 8/21, 11/21, 22/21, 5/22, 6/22 – presuda Ustavnog suda FBiH U-31/21, 10/22, 11/22, 9/23 – presuda Ustavnog suda FBiH U-25/22, 12/23, 5/25 | 943 | 5 / 1 / 0 | `semantic`, `amendment_regression` |
-| `canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | 10/20 – prečišćeni tekst, 5/22, 5/25, 18/25 | 451 | 6 / 0 / 1 | `semantic`, `amendment_regression` |
-| `canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju` | 10/20 – prečišćeni tekst, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25 | 1052 | 5 / 1 / 0 | `semantic`, `amendment_regression` |
-| `canton-tuzlanski/zakon-o-univerzitetu-u-tuzli` | 9/08, 8/10, 7/11, 13/24 | 247 | 0 / 0 / 1 | `joint_compliance`, `amendment_regression` |
-| `canton-tuzlanski/zakon-o-visokom-obrazovanju` | 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25 | 1172 | 7 / 3 / 2 | `semantic`, `amendment_regression` |
+| `canton-tuzlanski/zakon-o-naucnoistrazivackom-radu` | 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25 | 410 | 4 / 1 / 1 | none |
+| `canton-tuzlanski/zakon-o-obrazovanju-odraslih` | 9/15, 5/22 | 309 | 2 / 0 / 0 | `joint_compliance` |
+| `canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju` | 10/20 – prečišćeni tekst, 8/21, 11/21, 22/21, 5/22, 6/22 – presuda Ustavnog suda FBiH U-31/21, 10/22, 11/22, 9/23 – presuda Ustavnog suda FBiH U-25/22, 12/23, 5/25 | 943 | 5 / 1 / 0 | `semantic` |
+| `canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | 10/20 – prečišćeni tekst, 5/22, 5/25, 18/25 | 451 | 6 / 0 / 1 | `semantic` |
+| `canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju` | 10/20 – prečišćeni tekst, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25 | 1052 | 5 / 1 / 0 | `semantic` |
+| `canton-tuzlanski/zakon-o-univerzitetu-u-tuzli` | 9/08, 8/10, 7/11, 13/24 | 247 | 0 / 0 / 1 | `joint_compliance` |
+| `canton-tuzlanski/zakon-o-visokom-obrazovanju` | 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25 | 1172 | 7 / 3 / 2 | `semantic` |
 
-Amendment regression: MH-3022. Rest of the searches: MH-3025. Surveyed in MH-3011: a recognition law exists, the education inspection law ended in 2011, none on textbooks or student standard; ingest MH-3200 to MH-3203. Candidate: MH-3032.
+Amendment regression: MH-3022 (done, no candidate). Rest of the searches: MH-3025. Surveyed in MH-3011: a recognition law exists, the education inspection law ended in 2011, none on textbooks or student standard; ingest MH-3200 to MH-3203. Candidate: MH-3032.
 
 ### Zeničko-dobojski kanton
 
 | Act | Gazettes in the text | Norms | Findings: certified / open / rejected | Techniques still open in the ledger |
 |---|---|---:|---|---|
-| `canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici` | 1/18 – prečišćeni tekst, 10/18, 13/21, 12/26 | 227 | 1 / 0 / 4 | `finite_case`, `joint_compliance`, `amendment_regression` |
-| `canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti` | 11/17, 16/22 | 248 | 2 / 0 / 3 | `amendment_regression` |
-| `canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih` | 5/14, 13/18 | 261 | 1 / 1 / 3 | `joint_compliance`, `amendment_regression` |
+| `canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici` | 1/18 – prečišćeni tekst, 10/18, 13/21, 12/26 | 227 | 1 / 0 / 4 | `finite_case`, `joint_compliance` |
+| `canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti` | 11/17, 16/22 | 248 | 2 / 0 / 3 | none |
+| `canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih` | 5/14, 13/18 | 261 | 1 / 1 / 3 | `joint_compliance` |
 | `canton-zenicko-dobojski/zakon-o-osnovnoj-skoli` | 3/18 | 825 | 5 / 2 / 0 | `semantic` |
 | `canton-zenicko-dobojski/zakon-o-predskolskom-odgoju-i-obrazovanju` | 12/26 | 404 | 6 / 0 / 0 | `joint_compliance` |
 | `canton-zenicko-dobojski/zakon-o-srednjoj-skoli` | 9/17 | 959 | 4 / 1 / 1 | `semantic` |
-| `canton-zenicko-dobojski/zakon-o-visokom-obrazovanju` | 12/22, 15/24 – autentično tumačenje, 5/25, 12/26, 19/26 | 894 | 9 / 0 / 3 | `joint_compliance`, `amendment_regression` |
+| `canton-zenicko-dobojski/zakon-o-visokom-obrazovanju` | 12/22, 15/24 – autentično tumačenje, 5/25, 12/26, 19/26 | 894 | 9 / 0 / 3 | `joint_compliance` |
 
-Amendment regression: MH-3022. Rest of the searches: MH-3025. Surveyed in MH-3011: no cantonal law on recognition, education inspection or textbooks found, recognition by rulebooks; ingest MH-3204 (standards, staff: done; norms MH-3571, MH-3572), MH-3205 (19 rulebooks on pupils and recognition ingested; norms MH-3566 to MH-3570), MH-3206.
+Amendment regression: MH-3022 (done, no candidate). Rest of the searches: MH-3025. Surveyed in MH-3011: no cantonal law on recognition, education inspection or textbooks found, recognition by rulebooks; ingest MH-3204 (standards, staff: done; norms MH-3571, MH-3572), MH-3205 (19 rulebooks on pupils and recognition ingested; norms MH-3566 to MH-3570), MH-3206.
 
 ### Bosansko-podrinjski kanton
 

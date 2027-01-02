@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3022 · Amendment regression searched in 14 education acts of Tuzlanski and Zeničko-dobojski kanton (749 edits): no candidate; the references left behind are wrong numbers (documentation/leads/mh-3022-amendment-regression.md)
 - 2027-01-02 · MH-3026 · Education acts of Posavina, SBK, HNK, ZZH and Kanton 10: open techniques closed (23 acts); school-board commissions of three against 40 % of each sex in four cantons (BIH-4269 to 4276), repeated failure in the Posavina primary school law (BIH-4277); certify in MH-3695, MH-3696
 - 2027-01-02 · MH-3029 · Certify, Kanton 10 higher education and research and Posavina preschool board: BIH-0871, 0873 and 0567 proved once (cross-check MH-3697), BIH-0872 rejected by lex specialis, BIH-1719 stays a candidate (the text leaves the reading open)
 - 2027-01-02 · MH-2997 · Kanton Sarajevo law and decree on officials' property, two versions each, searched: nine candidates BIH-4250 to 4258 (fines, limitation, presumed delivery, electronic form, two definitions, relatives' data, personal number, a gap); certify MH-3687, MH-3688

@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """The text of an act before its amendments, for the forward form of amendment.py: six cantonal constitutions (MH-2878), the
-FBiH (MH-2835), state, RS and Brčko (MH-2836) criminal codes, criminal procedure, juvenile and execution of sanctions laws, and the
-misdemeanour laws of the FBiH, RS and Brčko with three cantonal laws on public order and assembly (MH-2842):
+FBiH (MH-2835), state, RS and Brčko (MH-2836) criminal codes, criminal procedure, juvenile and execution of sanctions laws, the
+misdemeanour laws of the FBiH, RS and Brčko with three cantonal laws on public order and assembly (MH-2842), and the education acts
+of Tuzlanski and Zeničko-dobojski kanton (MH-3022):
 
   python3 scripts/lint/constitution_base.py k10|bpk|zdk|usk|tk|ks|fbih-kz|fbih-zkp|fbih-zdm|fbih-ziks|state-kz|rs-kz|rs-zkp|rs-zdm|
-                                            rs-ziks|brcko-kz|brcko-zkp|fbih-zop|rs-zop|brcko-zop|k10-zjrm|tk-zjrm|hnk-zjo OUT_DIR
+                                            rs-ziks|brcko-kz|brcko-zkp|fbih-zop|rs-zop|brcko-zop|k10-zjrm|tk-zjrm|hnk-zjo|
+                                            tk-istrazivaci|tk-organizacije|tk-nauka|tk-odrasli|tk-osnovna|tk-predskolski|tk-srednja|tk-untz|
+                                            tk-visoko|zdk-unze|zdk-nauka|zdk-odrasli|zdk-visoko OUT_DIR
 
 amendment.py ACT_PATH rebuilds the text before by undoing the edits, which these acts do not allow: some edits do not record the
 text they replaced. Their ingest recipes hold the first text anyway, so this runs the recipe up to the point where it applies the
@@ -71,6 +74,38 @@ BUILD = {   # how the recipe builds the act, where it is not procurement.build_a
     "tk-zjrm": lambda recipe: recipe.build("to", False, False),
     "hnk-zjo": lambda recipe: recipe.build("no", False, False),
 }
+EDUCATION = {
+    "tk-istrazivaci": ("tk_research_bylaws", "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca"),
+    "tk-organizacije": ("tk_research_bylaws", "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-"
+                                              "u-registar-naucnoistrazivackih-organizacija"),
+    "tk-nauka": ("tk_education", "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"),
+    "tk-odrasli": ("tk_education", "canton-tuzlanski/zakon-o-obrazovanju-odraslih"),
+    "tk-osnovna": ("tk_education", "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju"),
+    "tk-predskolski": ("tk_education", "canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju"),
+    "tk-srednja": ("tk_education", "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju"),
+    "tk-untz": ("tk_education", "canton-tuzlanski/zakon-o-univerzitetu-u-tuzli"),
+    "tk-visoko": ("tk_education", "canton-tuzlanski/zakon-o-visokom-obrazovanju"),
+    "zdk-unze": ("zdk_education", "canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici"),
+    "zdk-nauka": ("zdk_education", "canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti"),
+    "zdk-odrasli": ("zdk_education", "canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih"),
+    "zdk-visoko": ("zdk_education", "canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"),
+}
+
+
+def education_first_text(rel: str):
+    """The education recipes read the first text with act_articles; the research bylaws' recipe only inside its build."""
+    slug = rel.split("/")[1]
+
+    def build(recipe):
+        act = recipe.ACTS[slug]
+        if not hasattr(recipe, "act_articles"):
+            return recipe.build(slug, act, False)
+        raise Reached(recipe.act_articles(recipe.fetch(act["issue"], ROOT / "corpus" / rel, False), act)[0])
+    return build
+
+
+BUILD.update({key: education_first_text(rel) for key, (_, rel) in EDUCATION.items()})
+LAWS.update(EDUCATION)
 RECIPES.update(LAWS)
 
 
