@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-1989 · Certify: BIH-2762 to 2766 (FBiH hunting law: cost of the plan, two definitions of a trophy and of a top trophy, two double fines) proved once; each keeps an open reading as a control
 - 2027-01-02 · MH-2001 · Certify state Zakon o komunikacijama: BIH-2814, 2815 (time limits from 'ovog zakona' in inserted paragraphs) proved once as impossible duties; cross-check filed
 - 2027-01-02 · MH-2013 · State laws on animals and plants against each other: BIH-2851 (rodent control) and BIH-2856 (injured animal after an accident) proved once; BIH-2848 (two permits add up) and BIH-2855 (conditions cross, later law prevails) rejected
 - 2027-01-02 · MH-2007 · FBiH nature protection law čl. 119 st. 2 against the hunting and fishing laws: BIH-2836, 2837, 2842 proved once, candidates (what the ban on means covers is open; each reading proved); BIH-2838 rejected (čl. 54 st. 5 only lifts its own act's ban); rule in docs/method/conflicts.md; cross-check filed

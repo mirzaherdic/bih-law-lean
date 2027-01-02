@@ -25,7 +25,7 @@
       "quote": "Trofejima od divljači, u smislu ovog Zakona, smatraju se rogovi srndaća, jelena, jelena lopatara, divojarca, divokoze, muflona i alpskog kozoroga, kljove divljeg vepra, lubanja i krzno medvjeda, vuka i divlje mačke, lubanja jazavca i lisice, kao i cijeli primjerak velikog i malog tetrijeba."
     }
   ],
-  "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). The horns of a roebuck just shot, not yet processed, are a trophy by čl. 64 st. 1 and not by čl. 2 st. 11. It matters when they are carried out of the ground: a trophy needs the trophy sheet (čl. 64 st. 2, fine čl. 84 st. 1 tač. 13), other parts of game only the user's certificate of origin (čl. 63 st. 1). Čl. 2 was replaced whole by 81/14 čl. 2, čl. 64 is of 2006. Doubts: čl. 64 may be read as naming which parts can be trophies and čl. 2 as adding that they must be processed; then the term has one meaning, both conditions together, but čl. 64 st. 1 says 'u smislu ovog Zakona' and asks for no processing. The effect is small, since some paper is needed either way.",
+  "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). The horns of a roebuck just shot, not yet processed, are a trophy by čl. 64 st. 1 and not by čl. 2 st. 11. It matters when they are carried out of the ground: a trophy needs the trophy sheet (čl. 64 st. 2, fine čl. 84 st. 1 tač. 13), other parts of game only the user's certificate of origin (čl. 63 st. 1). Čl. 2 was replaced whole by 81/14 čl. 2, čl. 64 is of 2006. Doubts: čl. 64 may be read as naming which parts can be trophies and čl. 2 as adding that they must be processed; then the term has one meaning, both conditions together, but čl. 64 st. 1 says 'u smislu ovog Zakona' and asks for no processing. The effect is small, since some paper is needed either way. Proved in MH-1989 on the reading that both are full definitions (defect). Read together, or if one article decides, the term has one meaning (together_satisfiable, glossary_satisfiable, list_satisfiable). Čl. 67 st. 3 takes the trophy's medal value from the trophy sheet, which supposes a scored and so a processed trophy: a sign for reading them together, but no clause. No words decide.",
   "found_in": "MH-1641",
   "found_at": "2026-12-25",
   "defect": {
@@ -37,5 +37,9 @@
     "failure": "unsatisfiable",
     "why": "Both provisions define the term for the whole law ('U ovom zakonu u upotrebi su pojmovi', čl. 2 st. 1; 'u smislu ovog Zakona', čl. 64 st. 1). Unprocessed horns of a roebuck are a trophy by čl. 64 st. 1 and, for want of processing, not by čl. 2 st. 11; no meaning of the term agrees with both.",
     "reading": "'Obrađen na odgovarajući način' is read as a condition of being a trophy, and the list of čl. 64 st. 1 as complete in itself. If the two are read together (a listed part, once processed), the term has one meaning and there is no defect."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2764",
+    "theorem": "BihLaw.Findings.Bih2764.defect"
   }
 }

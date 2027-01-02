@@ -169,6 +169,9 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
   Prove as controls the responsible person *at* a craftsman, two fines side by side, and only the second paragraph divided by person.
 - **Carrying 'bez odobrenja' beside carrying 'bez oružnog lista'** (MH-2045, BIH-2922, rejected): where the first item cites the article on the approval to acquire, it is the narrower rule. Read which document each item means in the law's own list;
   an inference, so prove the letters alone as a control.
+- **Two items of the FBiH hunting law on one hunt** (MH-1989, BIH-2765, 2766, proved once). 'Ne osigura odobrenje' beside 'postupi protivno odredbama člana 56.': the first may speak to the user who issues the paper, the second to who hunts; prove the
+  two addressees and the item that reaches both as controls. 'Nedozvoljenim sredstvima, na nepropisan način i izvan određenog vremena' beside the closed season: whole, they cross; one by one it turns on whether the 'time' is also the hour. No words
+  decide; the findings stay `candidate`s, also after a cross-check.
 - **Two laws of one body**: čl. 12 st. 3 does not separate them. Apply the same-rule test; if they are one, specialis and posterior come next.
 - **Two points of one weapons law on one omission** (MH-1987, BIH-2784 to 2786, proved once). All are inferences: say so, and prove the other reading as a control. A point an amendment added beside an older one it does not mention: no *posterior* inside one act.
   'Ne zamijeni ispravu' beside 'ne podnese zahtjev za zamjenu': the same omission where the police replace the document on request and the act uses both for one thing. 'Ne izda potvrdu i o izdanoj potvrdi ne obavijesti': joined as printed, the
