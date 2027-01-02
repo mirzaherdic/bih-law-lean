@@ -3,7 +3,7 @@
   "title": "Prisoner who keeps the dormitory or the bed untidy: a light breach (House rules of the prison in Zenica čl. 94 tač. 3), so at most a public reprimand (FBiH law on the execution of sanctions čl. 96 st. 1) vs a serious breach punishable with a fine (čl. 93 st. 4 tač. 13, 96 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,11 +43,16 @@
       "quote": "Za teške disciplinske prekršaje mogu se izreći kazne:\n1) novčana kazna;\n2) upućivanje u samicu do 20 dana."
     }
   ],
-  "explanation": "Who: the disciplinary council of the prison. Witness: a prisoner keeps the dormitory and the bed untidy. The house rules list this among the light breaches, and for those the law allows only a reprimand or a public reprimand; the law itself lists it among the serious ones, for which a fine may be imposed. The house rules have no list of penalties of their own and refer to the law (čl. 95, 100), so the clash runs through čl. 96 of the law: the same conduct is under st. 1 by the house rules and under st. 2 by the law. Čl. 93 st. 5 leaves the light breaches to the house rules; it does not let them move a breach st. 4 lists as serious. Doubt: st. 5 may be read as letting the house rules treat slight cases as light; then nothing collides (`no_collision_if_carved_out`). Against it: st. 4 lets house rules add serious breaches (item 19) and has no word for taking one off, and item 3 is not limited to slight cases. Items 2 (hygiene) and 9 (being where it is not allowed) come close to items 13 and 15 of the law and are less exact matches. Twin: the same question in the Sarajevo rules, another prison. Proved once (MH-3683) on the model of the Sarajevo case. Inference: the penalties čl. 96 st. 1 lists for light breaches are the only ones for them; if it limited nothing, nothing would collide (`no_collision_if_only_granted`). Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+  "explanation": "Who: the disciplinary council of the prison. Witness: a prisoner keeps the dormitory and the bed untidy. The house rules list this among the light breaches, and for those the law allows only a reprimand or a public reprimand; the law itself lists it among the serious ones, for which a fine may be imposed. The house rules have no list of penalties of their own and refer to the law (čl. 95, 100), so the clash runs through čl. 96 of the law: the same conduct is under st. 1 by the house rules and under st. 2 by the law. Čl. 93 st. 5 leaves the light breaches to the house rules; it does not let them move a breach st. 4 lists as serious. Doubt: st. 5 may be read as letting the house rules treat slight cases as light; then nothing collides (`no_collision_if_carved_out`). Against it: st. 4 lets house rules add serious breaches (item 19) and has no word for taking one off, and item 3 is not limited to slight cases. Items 2 (hygiene) and 9 (being where it is not allowed) come close to items 13 and 15 of the law and are less exact matches. Twin: the same question in the Sarajevo rules, another prison. Proved twice (MH-3683, on the model of the Sarajevo case, and MH-3943). Inference: the penalties čl. 96 st. 1 lists for light breaches are the only ones for them; if it limited nothing, nothing would collide (`no_collision_if_only_granted`). Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md. Cross-check (MH-3943): the second formalization has the same witness (dormitory, bed and bedding untidy) and the same reading, with čl. 93 st. 5 as a control (`no_conflict_if_reclassified`). Differences: it reads 'neurednost spavaonice i kreveta' as either of the two, the first as both together; the claim and the list of the law speak for either, and the witness has both. It counts the dormitory as a 'prostorija za boravak' of item 13, and an untidy bed as untidy bedding; the first rests item 13 on the bedding alone, the narrower and safer ground, which the witness meets. It also writes the 15% limit of the fine (čl. 96 st. 3).",
   "found_in": "MH-2960",
   "found_at": "2027-01-02",
   "lean": {
     "module": "BihLaw.Findings.Bih4236",
-    "theorem": "BihLaw.Findings.Bih4236.conflict"
+    "theorem": "BihLaw.Findings.Bih4236.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih4236CrossCheck",
+      "theorem": "BihLaw.Findings.Bih4236CrossCheck.conflict",
+      "issue": "MH-3943"
+    }
   }
 }
