@@ -1,0 +1,29 @@
+{
+  "title": "Zakon o plaćama i naknadama u javnim ustanovama iz oblasti socijalne zaštite u Kantonu Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 17/15, 18/22",
+  "published": {
+    "issue": "17/15",
+    "date": "2015-05-07",
+    "source": "the gazette page and the act list of the issue (scripts/corpus/gazette_toc.py --gazette ks)"
+  },
+  "source_urls": [
+    "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/17_15_0.pdf",
+    "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_o_placama_u_ju_.pdf"
+  ],
+  "fetched_at": "2027-01-02T05:10:21Z",
+  "consolidated": false,
+  "articles": 32,
+  "notes": [
+    "Passed by the Assembly of Kanton Sarajevo on 29. 4. 2015 (Broj 01-02-8117/15), published on 7. 5. 2015, in force on the first day after publication (čl. 31).",
+    "Amendment applied: 18/22 (29. 4. 2022; Broj 01-02-18552/22), published on 10. 5. 2022, applied from the first month after its entry into force. Its čl. 6 gives the directors 30 days to adapt the rulebooks on work, which must state why a post counts as difficult working conditions.",
+    "Left by the amendment: 18/22 čl. 2 speaks of čl. 8 st. (1), which carries no number in 17/15; its new paragraph is printed with (2), and the table begins with row 2. 18/22 čl. 5 puts 'lice na stručnom osposobljavanju bez zasnivanja radnog odnosa' for 'volontere' and 'volonteri' in the title of Odjeljak C and in čl. 23 st. (1); applied word for word, so the case and number do not fit, and the title of čl. 23, which it does not name, keeps 'volontere'.",
+    "Kept as printed: 'obračunava se se' (18/22 čl. 2), 'osnovice iz člana 2.' (čl. 20), the same letters (VŠS) in rows 6 and 7 of the table of čl. 8. The table of čl. 8 has one line per row, cells divided by ' | '.",
+    "Amendment check (2027-01-02, MH-3298): the act lists of every issue of Službene novine Kantona Sarajevo from the base issue to 17. 12. 2026 that could be read (the unread ones: corpus/sources/canton-sarajevo--social-protection.md) and the Ministry's own list (https://mrsri.ks.gov.ba/propisi): no amendments but those applied.",
+    "Typed from the page image, without a text layer to check it against: 18/22.",
+    "Extracted by scripts/corpus/ks_social_protection_bylaws.py; enacting clause, title, running headers and signature left out.",
+    "Edits applied: 18/22 čl. 1: replace čl. 5; 18/22 čl. 2: replace čl. 8; 18/22 čl. 2: insert_paragraph čl. 8; 18/22 čl. 3: insert_article čl. 10a; 18/22 čl. 4: replace čl. 18; 18/22 čl. 5: replace čl. 22; 18/22 čl. 5: replace čl. 23; 18/22 čl. 5: replace čl. 23.",
+    "Read 2027-01-02. SHA-256: 17/15 565546dd46d033cce3a52f7b350bd7ef01bd388c51a1286a7c62342173abfcfb; 18/22 9d785ec343becf2993757aef1ae7aacc8d2539ede08b0b8bbfb524457f30253a."
+  ]
+}

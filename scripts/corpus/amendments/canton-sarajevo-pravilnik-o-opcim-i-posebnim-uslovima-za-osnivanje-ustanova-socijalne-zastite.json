@@ -1,0 +1,45 @@
+[
+ {
+  "op": "replace",
+  "by": "46/15 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 2,
+  "old": "- Pravilnik o protivpožarnoj zaštiti.",
+  "new": "- Pravilnik o protivpožarnoj zaštiti.\n- Rješenje Ministarstva zdravstva Kantona Sarajevo o ispunjavanju uslova za pružanje zdravstvene zaštite u ustanovama socijalne zaštite.",
+  "added": "- Rješenje Ministarstva zdravstva Kantona Sarajevo o ispunjavanju uslova za pružanje zdravstvene zaštite u ustanovama socijalne zaštite."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "46/15 čl. 2",
+  "article": "čl. 7",
+  "paragraph": 10,
+  "expect": "Garažni prostor",
+  "text": "U sklopu građevinskog objekta mora postojati parking prostor."
+ },
+ {
+  "op": "replace",
+  "by": "9/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 2,
+  "old": "\n- Rješenje Ministarstva zdravstva Kantona Sarajevo o ispunjavanju uslova za pružanje zdravstvene zaštite u ustanovama socijalne zaštite.",
+  "new": ""
+ },
+ {
+  "op": "insert_article",
+  "by": "9/16 čl. 2",
+  "after": "čl. 2",
+  "article": {
+   "article": "čl. 2a",
+   "paragraphs": [
+    "Nakon dobijanja rješenja o ispunjenosti općih i posebnih uslova za osnivanje ustanova socijalne zaštite, ustanove su dužne prije upisa u sudski registar kod nadležnog suda, od strane Ministarstva zdravstva Kantona Sarajevo pribaviti rješenje o ispunjenosti uslova u pogledu prostora, opreme i kadra kojima se osiguravaju mjere zdravstvene zaštite za obavljanje zdravstvene njege i rehabilitacije u ustanovama socijalne zaštite na području Kantona Sarajevo."
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "9/22 čl. 1",
+  "article": "čl. 2",
+  "after": 2,
+  "text": "Podnosilac zahtjeva za osnivanje ustanove pored dokaza navedenih u st. 1. i 2. ovog člana dužan je dostaviti Stručno mišljenje o primijenjenosti mjera zaštite od požara u objektu, izdato od pravnog lica registrovanog za djelatnost zaštite od požara (u daljem tekstu: Stručno mišljenje)."
+ }
+]

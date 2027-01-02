@@ -1,0 +1,92 @@
+[
+ {
+  "op": "replace",
+  "by": "1/22 čl. 1",
+  "article": "čl. 9",
+  "paragraph": 3,
+  "old": "400,00",
+  "new": "800,00"
+ },
+ {
+  "op": "replace",
+  "by": "1/22 čl. 1",
+  "article": "čl. 9",
+  "paragraph": 3,
+  "old": "četiristotinekonvertibilnihmaraka",
+  "new": "osamstotina - konvertibilnihmaraka"
+ },
+ {
+  "op": "replace",
+  "by": "21/23 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "pogrebnih djelatnosti ili",
+  "new": "pogrebnih djelatnosti, Javna ustanova \"Kantonalni centar za socijalni rad\" (u daljem tekstu: Centar) po službenoj dužnosti ili",
+  "added": "Javna ustanova \"Kantonalni centar za socijalni rad\" (u daljem tekstu: Centar) po službenoj dužnosti"
+ },
+ {
+  "op": "replace_article",
+  "by": "21/23 čl. 2",
+  "article": "čl. 3",
+  "expect": "Plaćanje troškova ostvaruje se",
+  "paragraphs": [
+   "Plaćanje troškova ostvaruje se pod uslovom:\na) da je preminulo lice ili član porodice preminulog lica evidentiran kao korisnik prava na stalnu novčanu pomoć,\nb) da je preminulo lice, neposredno prije smrti, bilo smješteno u ustanovu socijalne zaštite putem Centra i za koje je Centar u cijelosti ili djelimično snosio troškove smještaja"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "21/23 čl. 3",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "expect": "(1) Član porodice ili lice",
+  "text": "(1) U slučaju da je član porodice preminulog lica ili drugo lice, o svom trošku obavilo dženazu/sahranu/ukop preminulog lica iz člana 3. ove uredbe, isto ima pravo na refundaciju plaćenih troškova u skladu sa ovom uredbom. Zahtjev se podnosi Centru u roku od 60 dana od dana obavljanja dženaze/sahrane/ukopa."
+ },
+ {
+  "op": "replace",
+  "by": "28/23 čl. 1",
+  "article": "čl. 9",
+  "paragraph": 3,
+  "old": "800,00",
+  "new": "960,00"
+ },
+ {
+  "op": "replace",
+  "by": "28/23 čl. 1",
+  "article": "čl. 9",
+  "paragraph": 3,
+  "old": "osamstotina - konvertibilnihmaraka",
+  "new": "devet stotina šezdeset konvertibilnih maraka"
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 1",
+  "article": "čl. 9",
+  "paragraph": 3,
+  "old": "960,00",
+  "new": "1.200,00"
+ },
+ {
+  "op": "replace",
+  "by": "13/24 čl. 1",
+  "article": "čl. 9",
+  "paragraph": 3,
+  "old": "devet stotina šezdeset konvertibilnih maraka",
+  "new": "hiljadu i dvije stotine konvertibilnih maraka"
+ },
+ {
+  "op": "replace",
+  "by": "16/26 čl. 1",
+  "article": "čl. 8",
+  "paragraph": 1,
+  "old": "1.170,00",
+  "new": "1.950,00"
+ },
+ {
+  "op": "replace",
+  "by": "16/26 čl. 1",
+  "article": "čl. 8",
+  "paragraph": 1,
+  "old": "hiljadustotinusedamdeset-konvertibilnihmaraka",
+  "new": "hiljadudevetstotinapedeset - konvertibilnih maraka"
+ }
+]

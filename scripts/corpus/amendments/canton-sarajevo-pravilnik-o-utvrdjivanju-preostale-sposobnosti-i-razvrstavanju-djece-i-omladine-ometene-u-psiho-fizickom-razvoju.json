@@ -1,0 +1,56 @@
+[
+ {
+  "op": "replace_article",
+  "by": "5/12 čl. 1",
+  "article": "čl. 4",
+  "expect": "Stručne komisije",
+  "paragraphs": [
+   "Stručne komisije za utvrđivanje preostalih sposobnosti i razvrstavanje djece i omladine ometene u psiho-fizičkom razvoju obrazuje u prvom stepenu JU \"Kantonalni centar za socijalni rad\" Sarajevo (u daljem tekstu: Kantonalni centar), a u drugom stepenu komisiju obrazuje Institut za medicinsko vještačenje zdravstvenog stanja Sarajevo."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "5/12 čl. 2",
+  "article": "čl. 6",
+  "expect": "Drugostepena stručna",
+  "paragraphs": [
+   "Drugostepena stručna komisija se sastoji od 5 (pet) članova i to: neuropsihijatra, psihologa, specijaliste opće medicine i 2 člana ljekara specijalista u zavisnosti od prirode oboljenja."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "4/15 čl. 1",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "zbog ostvarivanja prava",
+  "new": "zbog ostvarivanja prava na dodatak na djecu i prava",
+  "added": "prava na dodatak na djecu i"
+ },
+ {
+  "op": "replace_article",
+  "by": "4/18 čl. 1",
+  "article": "čl. 4",
+  "expect": "Stručne komisije",
+  "paragraphs": [
+   "Stručne komisije za utvrđivanje preostalih sposobnosti i razvrstavanje djece i omladine ometene u psiho-fizičkom razvoju obrazuje u prvom stepenu JU \"Kantonalni centar za socijalni rad\" Sarajevo (u daljem tekstu: Kantonalni centar), a u drugom stepenu komisiju obrazuje Ministarstvo za rad, socijalnu politiku, raseljena lica i izbjeglice Kantona Sarajevo."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "36/22 čl. 1",
+  "article": "čl. 4",
+  "expect": "Stručne komisije",
+  "paragraphs": [
+   "Poslove stručne komisije za utvrđivanje preostalih sposobnosti i razvrstavanje djece i omladine ometene u psiho-fizičkom razvoju u prvom stepenu obavlja komisija koju obrazuje Javna ustanova \"Kantonalni centar za socijalni rad\", a u drugom stepenu poslove komisije obavlja Odjeljenje za drugostepeni postupak medicinskog vještačenja zdravstvenog stanja Instituta za medicinsko vještačenje zdravstvenog stanja."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "36/22 čl. 2",
+  "article": "čl. 6",
+  "expect": "Drugostepena",
+  "paragraphs": [
+   "Sastav stručne komisije za utvrđivanje preostalih sposobnosti i razvrstavanje djece i omladine ometene u psiho-fizičkom razvoju u drugom stepenu utvrđuje se u skladu sa važećim propisima koji uređuju osnivanje i rad Instituta za medicinsko vještačenje zdravstvenog stanja i Odjeljenja za drugostepeni postupak medicinskog vještačenja zdravstvenog stanja."
+  ]
+ }
+]

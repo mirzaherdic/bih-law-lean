@@ -7083,5 +7083,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.Canton10PravilnikOUvjetimaINacinuOstvarivanjaPravaNaOsposobl.lint_00685",
   "found_in": "MH-3304"
+ },
+ {
+  "id": "LINT-00686",
+  "category": "repeated_word",
+  "act": "canton-sarajevo/zakon-o-placama-i-naknadama-u-javnim-ustanovama-iz-oblasti-socijalne-zastite-u-kantonu-sarajevo",
+  "article": "čl. 8",
+  "quote": "se se",
+  "target": "'se' twice",
+  "word": "se",
+  "paragraph": 2,
+  "offset": 46,
+  "evidence": "'se se' in čl. 8 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOPlacamaINaknadamaUJavnimUstanovamaIzObla.lint_00686",
+  "found_in": "MH-3298"
  }
 ]

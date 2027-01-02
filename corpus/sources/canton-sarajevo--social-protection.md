@@ -18,12 +18,12 @@ Recipe: `scripts/corpus/ks_veterans.py`; edit lists `scripts/corpus/amendments/c
 - **Later amendments**: act lists of every issue 2022 to the end of 2026 (`gazette_toc.py --gazette ks`; 'BRANIL', 'BORAC', 'BORACA', 'BRANITELJ', 'RADIONIC', 'INVALIDITET', 'IZNOSIMA NOVČANIH DAVANJA', 'ISPRAVK'): none.
 - Linter: one entry, a false one (the residence day of čl. 40 read as a deadline), recorded in `scripts/lint/text.py` `PERIOD_ENDS`.
 
-**Instructions on documents.** None in force was found in the ministry's list or in the act lists. Instrukcija 12/22 (what a report on a placement must contain, social protection law čl. 58 st. 5; `…/mrsri.ks.gov.ba/files/`, text drawn as images) and 27/26 (supervision fee for 2026) were seen and left to the follow-up.
+**Instructions on documents.** None in force was found in the ministry's list or in the act lists. Instrukcija 12/22 (what a report on a placement must contain, social protection law čl. 58 st. 5; `…/mrsri.ks.gov.ba/files/`, text drawn as images) and 27/26 (supervision fee for 2026) were ingested by MH-3298.
 
 **Found and left to follow-up issues** (MH-3297, MH-3298, MH-3299, in this order)
 
 - *Under the veterans' law*: see the section on MH-3297 below.
-- *Under the social protection law* (`https://mrsri.ks.gov.ba/propisi?page=2`, `5`, `6`, `7`): decrees on funeral costs (31/17, 1/22, 21/23, 28/23, 13/24, 16/26), heating (4/05 to 50/20; amounts 44/26), hot meals (10/17, 22/19, 19/22, 5/26), pocket money (29/14, 31/21), rent (9/20); rulebooks on supervision (31/24), founding institutions (24/10, 46/15, 9/16, 9/22), their directors (49/18, 22/19), relatives' contributions (22/13, 34/14, 8/15), personal documents (4/17), classification of children (26/08, 5/12, 4/15, 4/18, 36/22), medical assessment (1/03, 26/03); instructions 12/22, 34/05, 27/26. Also the law on pay in social protection institutions (17/15, 18/22).
+- *Under the social protection law*, and the law on pay in its institutions: see the section on MH-3298 below.
 - *The unemployed*: the canton has a **law on employment mediation and the social security of the unemployed** (4/04, 29/09, 18/13, 23/24; files on `szks.ba/zakoni/`), which the inventory of MH-2790 missed.
 
 ## Kanton Sarajevo: bylaws under the veterans' law (MH-3297)
@@ -57,6 +57,43 @@ Recipe: `scripts/corpus/ks_veterans_bylaws.py`, with each act's issues, files, S
 - free transport: instruction 50/22 (OCR, readable with errors);
 - the Government's decisions on amounts of 12/26 (OCR copies), as far as they contain rules;
 - older items of the list, whose force is unchecked: decrees 31/06, 20/09, 20/11, 16/14 on jobs, instructions 4/04, 16/07, the instruction on non-governmental organisations 12/23, 3/24, 9/24, and three unidentified scans.
+
+## Kanton Sarajevo: bylaws under the social protection law, and pay in its institutions (MH-3298)
+
+Recipe: `scripts/corpus/ks_social_protection_bylaws.py`, with each act's issues, files, SHA-256 and notes in `ks_social_protection_bylaws.json`; the text of every issue in `scripts/corpus/transcribed/ks-social-protection/<act>-<issue>.txt`; edit lists `scripts/corpus/amendments/canton-sarajevo-<act>.json`. Read on 2027-01-02. All from the gazette pages on the ministry's list (`https://mrsri.ks.gov.ba/propisi`, `?page=0` onwards).
+
+| Act | Gazette (Službene novine KS) | Ingested |
+|---|---|---|
+| Zakon o plaćama i naknadama u javnim ustanovama iz oblasti socijalne zaštite u Kantonu Sarajevo | 17/15 (7. 5. 2015), 18/22 | 8 edits, 32 articles |
+| Uredba o plaćanju troškova dženaze/sahrane/ukopa za socijalne kategorije | 31/17 (10. 8. 2017), 1/22, 21/23, 28/23, 13/24, 16/26 | 11 edits, 15 articles |
+| Uredba o subvencioniranju troškova grijanja | 4/05 (10. 2. 2005), 7/08, 37/13, 51/14, 8/18, 9/19, 50/20 | 25 edits, 18 articles |
+| Uredba o priznavanju prava na topli obrok u javnim kuhinjama Kantona Sarajevo | 10/17 (9. 3. 2017), 22/19, 19/22, 5/26 | 9 edits, 21 articles |
+| Uredba o dodjeli novčanog iznosa namijenjenog za lične potrebe lica koja su smještena u ustanove socijalne zaštite | 29/14 (24. 7. 2014), 31/21 | 1 edits, 7 articles |
+| Uredba o sufinansiranju troškova podstanarstva | 9/20 (12. 3. 2020) | As published, 11 articles |
+| Pravilnik o provođenju supervizije u ustanovama socijalne zaštite u Kantonu Sarajevo | 31/24 (8. 8. 2024) | As published, 17 articles |
+| Pravilnik o općim i posebnim uslovima za osnivanje ustanova socijalne zaštite | 24/10 (16. 9. 2010), 46/15, 9/16, 9/22 | 5 edits, 24 articles |
+| Pravilnik o vrsti stručne spreme i proceduri izbora i imenovanja direktora javnih ustanova iz oblasti socijalne zaštite | 49/18 (29. 11. 2018), 22/19 | 1 edits, 21 articles |
+| Pravilnik o učešću u troškovima smještaja korisnika smještenih u ustanove socijalne zaštite i srodnika obaveznih na izdržavanje | 22/13 (6. 6. 2013), 34/14, 8/15 | 3 edits, 16 articles |
+| Pravilnik o plaćanju troškova izdavanja ličnih dokumenata | 4/17 (26. 1. 2017) | As published, 5 articles |
+| Pravilnik o utvrđivanju preostale sposobnosti i razvrstavanju djece i omladine ometene u psiho-fizičkom razvoju | 26/08 (24. 7. 2008), 5/12, 4/15, 4/18, 36/22 | 6 edits, 42 articles |
+| Pravilnik o postupku i načinu rada organa medicinskog vještačenja u vezi sa ostvarivanjem prava iz oblasti socijalne zaštite i zaštite civilnih žrtava rata | 1/03 (21. 1. 2003), 25/03 | 1 edits, 21 articles |
+| Instrukcija o načinu dostavljanja i sadržaju Izvještaja o smještaju korisnika u ustanove socijalne zaštite i institucije koje nisu ustanove socijalne zaštite | 12/22 (24. 3. 2022) | As published, 5 articles |
+| Uputstvo o vođenju evidencije o korisnicima i pruženim uslugama u javnim ustanovama | 34/05 (29. 11. 2005) | As published, 23 articles |
+| Instrukcija o visini naknade za obavljanje supervizije za 2026. godinu | 27/26 (9. 7. 2026) | As published, 3 articles |
+
+- **The ministry's list is unstable**: its pages repeat rows and drop others from one request to the next. Repeated requests in several sort orders gave 311 rows together; one pass misses some.
+- **Dates and numbers on the list can be wrong**: what it calls 26/03 (medical assessment) is 25/03 of 13. 11. 2003.
+- **Text layers**: where a file has a whole one, the recipe compares the transcription with it letter by letter. These issues have none, or only part, and were typed from the page image with one reading: pay 18/22; funeral 1/22, 21/23; heating 4/05, 7/08, 51/14, 9/19, 50/20; hot meals 22/19, 19/22; pocket money 31/21; rent 9/20; founding 24/10, 9/22; directors 49/18, 22/19; relatives' contributions 34/14; personal documents 4/17; classification 5/12, 4/15, 36/22; report 12/22; records 34/05. In 9/20 and 50/20 part of each page is text and part outlines: neither alone is complete.
+- **Left out**: the forms of the rulebooks on directors (1), classification (1 to 4) and medical assessment (1), and of the instructions on the report (1 to 4) and on records (3).
+- **Later amendments**: act lists of every issue 2003 to 17. 12. 2026 (`gazette_toc.py --gazette ks`; 'SOCIJALN', 'DŽENAZ', 'SAHRAN', 'GRIJANJ', 'TOPLI OBROK', 'TOPLOG OBROKA', 'JAVN.. KUHINJ', 'LIČNE POTREBE', 'PODSTANAR', 'SUPERVIZ', 'LIČNIH DOKUMENATA', 'RAZVRSTAVANJ', 'VJEŠTAČENJ', 'IZVJEŠTAJA O SMJEŠTAJU', 'PRUŽENIM USLUGAMA', 'SRODNIKA', 'ISPRAVK'): none but those applied. They agree with the ministry's list.
+- **Issues without an act list**: 9/03, 21/03, 12/05, 15/06, 9/07, 18/08, 14/09, 15/09, 17/09, 31/10, 14/13, part of 26/14 to 53/14, 5/15, 27/15, 36/15 to 43/15, 45/15, 46/15, 49/15, 28/16, 29/16, 20/17, 28/17, 40/17, 28/18, 43/18, 8/19, 3/21. An entry that says only 'Ispravka' does not name its act (21/05, 40/08, 29/10, 30/11, 24/13, 36/13, 54/18).
+
+**Seen on the list and not ingested** (MH-3784 takes those with rules):
+
+- *public kitchens*: criteria for financing them 46/19, 10/20, 20/23, 27/26 (the hot meals decree, čl. 13, relies on them); food norm 21/17, 50/19, 31/22; meal card 37/17; financing 18/07;
+- *heating*: instructions on the decree 15/05 and on proof of solid fuel 40/13; the yearly amounts (8/15 to 13/26, 44/26) are orders without rules;
+- *applying the law*: instructions 13/03 and 26/04; supplement for utilities 23/02, 52/18, 40/19;
+- *institutions*: decision on supervisory boards 22/21, decision on standards for boards; institutions for professional rehabilitation 11/11, 9/22 and their supervision 11/11; young people leaving care and housing 28/22; the founding decisions of single institutions (not general rules).
 
 ## Kanton Sarajevo: law on employment mediation and the unemployed (MH-3299)
 
