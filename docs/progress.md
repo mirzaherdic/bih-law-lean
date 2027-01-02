@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2273 · Cross-check: BIH-2440 (USK police supplement for special working conditions, rulebook 30% vs law 35%) proved by a second, blind module and certified
 - 2027-01-02 · MH-3572 · Extracted the norms of eight Zeničko-dobojski kanton rulebooks on school staff (discipline 3/20, professional examination 7/24, directors 10/21, supervision and assessment 20/24): 824 norms, coverage complete; the candidate search is filed as MH-3909.
 - 2027-01-02 · MH-3565 · Extracted 489 norms of three Unsko-sanski kanton rulebooks on school staff: promotion in preschools and primary schools (193) and in secondary schools (194), professional exam (102); every paragraph and item read. Leads in documentation/leads/mh-3565-usk-staff-promotion-exam.md; search MH-3870.
 - 2027-01-02 · MH-2017 · Certify: FBiH veterinary law 46/00 vs the state one 34/02: BIH-2867 (who verifies a veterinary organisation) and BIH-2869 (who clears an import) proved once as permission conflicts; BIH-2868 (consent to the Chamber's statute) and BIH-2870 (form of the animal passport) rejected with a theorem; the mark of animals filed as candidate BIH-4593; method note conflicts--two-decisions.md
