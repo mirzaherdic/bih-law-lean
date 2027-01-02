@@ -34,6 +34,8 @@ Certify: MH-2005 (BIH-2825, BIH-2826, BIH-2827, BIH-2828, BIH-2829, BIH-2833); M
 
 Decided in MH-2008: BIH-2839, 2840, 2841, 2843 rejected. On the fines the conditions cross (unprotected game or fish, native new species, breach of the plans), so the later ZZP prevails.
 
+Decided in MH-2006: BIH-2830, 2834 (the narrower rule of the same act prevails) and BIH-2835 (two permits, both can be had) rejected; BIH-2831, 2832 proved once, on the reading that both provisions are full definitions (cross-check: MH-3996).
+
 Decided in MH-2007: BIH-2838 rejected (čl. 54 st. 5 only lifts the ban of its own st. 3); BIH-2836, 2837, 2842 proved once, candidates: what čl. 119 st. 2 bans (every means, the listed ones, only those with the effect) is open, and each reading is proved.
 
 Order between the acts: ZL (2006) and ZSR (2004) are earlier and on these points narrower, ZZP (2013) later and broader, so the two priority rules disagree. 10/25 raised ZZP's fines

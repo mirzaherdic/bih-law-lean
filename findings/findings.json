@@ -153882,7 +153882,7 @@
     "title": "Cave found during works and no ruling within 90 days: the works may go on (čl. 44 st. 8) and must stay stopped until a ruling allows them (čl. 44a st. 1, 4, 6), FBiH Zakon o zaštiti prirode",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -153924,7 +153924,12 @@
     ],
     "explanation": "Addressee: whoever carries out the works. Witness: a contractor finds a cave while digging a tunnel, stops and reports it; the ministry sets up no commission and issues nothing for 90 days. čl. 44 st. 8 says it is then taken that research and protection are not needed and the person may go on with the works. čl. 44a st. 1 obliges them to stop the works at the site and lets them resume only when the ministry allows it by a ruling (st. 4, 6); it attaches no permission to silence. One amending law (10/25 čl. 13, 14) brought st. 8 into line with the new st. 7 and added čl. 44a, so neither is later. The conditions cross: čl. 44 st. 6 to 8 cover every find but only the case of silence, čl. 44a every stage but only finds during works. Doubt: čl. 44 st. 8 speaks itself of continuing works, so it can be read as the general answer to silence that čl. 44a leaves out; then the two fit together, and čl. 44a merely fails to say so.",
     "found_in": "MH-1653",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "Settled by lex specialis, proved in Lean (MH-2006): BihLaw.Findings.Bih2830.settled and not_genuine. Čl. 44 st. 8 itself says what follows when the ministries stay silent: the person 'može nastaviti s izvođenjem radova'. One can only go on with works that were under way and were broken off, and the article on caves that has works broken off is čl. 44a st. 1. So every case of the permission (a find during works, reported, 90 days gone, no ruling) is a case of the duty to stop, which keeps the whole time before; the permission is the narrower rule, and read the other way it would never apply to the works it names. Two more signs: the steps of čl. 44a take at most 20 + 10 + 30 + 15 = 75 days, so the 90 days run out only when the ministry has missed them (procedure_fits); and the law that added čl. 44a (10/25 čl. 13, 14) kept st. 8 and only corrected the paragraph it refers to (st. 7 instead of st. 6). An inference from the words, no clause. The reading not taken: st. 8 as a rule on every find, also one not made during works; then the conditions cross and the conflict would be genuine (genuine_if_any_find). A ruling that stops the works (čl. 44a st. 4) is no silence, so with it they stay stopped.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2830",
+      "theorem": "BihLaw.Findings.Bih2830.not_genuine"
+    }
   },
   {
     "id": "BIH-2831",
@@ -153953,7 +153958,7 @@
         "quote": "Sistem međusobno povezanih ili prostorno bliskih ekološki značajnih područja, koja uravnoteženom biogeografskom raspoređenošću značajno doprinose očuvanju prirodne ravnoteže i biološke raznolikosti, čini ekološku mrežu. Unutar ekološke mreže njeni dijelovi povezuju se prirodnim ili umjetnim ekološkim koridorima."
       }
     ],
-    "explanation": "čl. 8 (as replaced by 10/25 čl. 3) makes the ecological network a coherent European network of areas with habitat types and species of interest to the European Union. čl. 67 st. 3, left as it was in 2013, makes it the system of connected or neighbouring ecologically significant areas, and st. 1 counts among those also preserved forest complexes, migration routes and other areas with no link to EU interest; st. 2 treats the areas important to the EU as a separate kind. Witness: a preserved forest complex linked by a corridor to others, with no habitat or species of interest to the EU, belongs to the network under čl. 67 and not under čl. 8. čl. 67 st. 4 has the Government prescribe the network, so it matters which areas it must hold. Doubt: čl. 67 may be read as the domestic network and čl. 8 as Natura 2000, two things under one name. Until 10/25 the item of čl. 8 repeated čl. 67 st. 3 word for word; the amendment replaced one of the two texts.",
+    "explanation": "Proved once in MH-2006 (BihLaw.Findings.Bih2831.defect), on the reading that both sentences are full definitions. čl. 8 (as replaced by 10/25 čl. 3) makes the ecological network a coherent European network of areas with habitat types and species of interest to the European Union. čl. 67 st. 3, left as it was in 2013, makes it the system of connected or neighbouring ecologically significant areas, and st. 1 counts among those also preserved forest complexes, migration routes and other areas with no link to EU interest; st. 2 treats the areas important to the EU as a separate kind. Witness: a preserved forest complex linked by a corridor to others, with no habitat or species of interest to the EU, belongs to the network under čl. 67 and not under čl. 8. čl. 67 st. 4 has the Government prescribe the network, so it matters which areas it must hold. A second witness, on which the theorem rests: a site with a habitat type of interest to the EU that lies apart from every other significant area is in the network under čl. 8, and not in a 'sistem međusobno povezanih ili prostorno bliskih' areas. It needs no judgment on whether an area contributes 'značajno' to the natural balance (čl. 67 st. 3), which the law does not measure; the forest does (defect_forest takes it as a hypothesis). It matters because the assessment of čl. 25 to 28 is owed for interventions in the area of the network. Doubts: (1) čl. 67 may be read as the domestic network and čl. 8 as Natura 2000, two things under one name; (2) a court may hold that the replaced text of čl. 8 decides and čl. 67 st. 3 was left behind, or that čl. 8 only names the European part; on either reading one meaning remains (glossary_satisfiable, article_satisfiable). Signs in the act point both ways: čl. 1, 58 st. 1 and the assessment of čl. 25 to 28 fit čl. 8; čl. 67 st. 4, čl. 246 ('ekološki značajnih područja kao dijelova ekološke mreže') and čl. 58 st. 6, added by 10/25 and counting wetlands of international importance, fit čl. 67. (3) 'Koherentna' in čl. 8 is read of the network as a whole, so that an isolated site can belong to it. Until 10/25 the item of čl. 8 repeated čl. 67 st. 3 almost word for word; the amendment replaced one of the two texts.",
     "found_in": "MH-1653",
     "found_at": "2026-12-25",
     "defect": {
@@ -153963,8 +153968,12 @@
         2
       ],
       "failure": "unsatisfiable",
-      "why": "An area that is ecologically significant and connected with others but holds no habitat type or species of interest to the European Union is part of the network by čl. 67 st. 3 and is not by čl. 8. No single meaning satisfies both.",
+      "why": "Since 10/25 the two differ in both directions. A site with a habitat type of interest to the European Union that is neither connected with nor near any other ecologically significant area is in the network by čl. 8 and not by čl. 67 st. 3. A preserved forest complex connected with others, without a habitat type or species of interest to the European Union, is in it by čl. 67 st. 3 and not by čl. 8. No single meaning satisfies both.",
       "reading": "Both sentences are read as full definitions for the whole act, each saying what the network consists of; čl. 8 is not limited to the phrase 'Natura 2000' and čl. 67 not to its own article."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih2831",
+      "theorem": "BihLaw.Findings.Bih2831.defect"
     }
   },
   {
@@ -154003,7 +154012,7 @@
         "quote": "Područja ugroženih i rijetkih tipova staništa su ekološki značajna područja u smislu ovog Zakona."
       }
     ],
-    "explanation": "Two defining provisions with no scope of their own ('u smislu ovog člana' is absent). čl. 64 st. 2 defines endangered habitat types by the Red list and by three alternative groups, the third being habitats that are specific examples of typical natural values, whatever their state. čl. 65 st. 2 defines them as those not in a favourable state and threatened with disappearance. Witness: a stable and growing habitat type entered on the Red list as a specific example of a natural value is endangered under čl. 64 and not under čl. 65. čl. 65 st. 3 makes areas of endangered types ecologically significant areas, where čl. 68 restricts works, so the difference has effects. Doubt: a reader may take čl. 65 st. 2 as the test for entry on the list and the groups of čl. 64 st. 2 as mere description.",
+    "explanation": "Proved once in MH-2006 (BihLaw.Findings.Bih2832.defect), on the reading that both sentences define one term in full. Two defining provisions with no scope of their own ('u smislu ovog člana' is absent). čl. 64 st. 2 defines endangered habitat types by the Red list and by three alternative groups, the third being habitats that are specific examples of typical natural values, whatever their state. čl. 65 st. 2 defines them as those not in a favourable state and threatened with disappearance. Witness: a stable and growing habitat type entered on the Red list as a specific example of a natural value is endangered under čl. 64 and not under čl. 65. čl. 65 st. 3 makes areas of endangered types ecologically significant areas, where čl. 68 restricts works, so the difference has effects. The favourable state is taken from the tests of čl. 64 st. 3 and čl. 8 st. 3, which are the same. It also fails the other way: a type that is failing and threatened but not yet on the list is endangered by čl. 65 only (unlisted_differs). Doubts: (1) a reader may take čl. 65 st. 2 as the test and the groups of čl. 64 st. 2 as a description of what the Red list holds; (2) 'tipovi ugroženih staništa' (čl. 64) and 'ugroženi tipovi staništa' (čl. 65) may be two expressions; on both readings one meaning remains (state_satisfiable), as it does if the list alone decides (list_satisfiable). Čl. 65 st. 3 and 4, čl. 38 st. 2 and čl. 67 st. 1 name the rare types beside the endangered ones, while čl. 64 st. 2 counts types with a small range among them: a sign for the narrow sense of čl. 65. But čl. 64 st. 2 is worded as a definition, and no provision says which holds.",
     "found_in": "MH-1653",
     "found_at": "2026-12-25",
     "defect": {
@@ -154015,6 +154024,10 @@
       "failure": "unsatisfiable",
       "why": "A habitat type in a favourable state listed as a specific example of a typical natural value satisfies čl. 64 st. 2 and fails both conditions of čl. 65 st. 2. No single meaning satisfies both.",
       "reading": "'Tipovi ugroženih staništa' (čl. 64) and 'ugroženi tipovi staništa' (čl. 65) are read as one term, and the three groups of čl. 64 st. 2 as alternatives, each enough for entry on the list."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih2832",
+      "theorem": "BihLaw.Findings.Bih2832.defect"
     }
   },
   {
@@ -154053,7 +154066,7 @@
     "title": "Red list of endangered species: to be revised every fifth year or sooner (čl. 239 st. 2) and every ten years, after five only if needed (čl. 108 st. 3), both written by 10/25, FBiH Zakon o zaštiti prirode",
     "kind": "permission_conflict",
     "scope": "amendment",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -154077,14 +154090,19 @@
     ],
     "explanation": "Addressee: the Federal minister. Witness: five years after the list was adopted its status is analysed and no need for change is found. čl. 108 st. 3 lets the minister leave the list until the tenth year; čl. 239 st. 2 has it revised every fifth year, or sooner if needed. One amending law wrote both texts (10/25 čl. 25 and čl. 79), so neither is later, and both cover the same list, so neither is narrower. Doubts: 'revidiranje' in čl. 239 may be read as the analysis of status that čl. 108 st. 3 orders after five years; čl. 239 is a transitional provision, though 'svake pete godine' looks past the first adoption.",
     "found_in": "MH-1653",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "Settled by lex specialis, proved in Lean (MH-2006): BihLaw.Findings.Bih2834.settled and not_genuine. Čl. 239 st. 2 speaks of all Red lists the minister adopts ('Crvene liste će donijeti Federalni ministar'). The law has two kinds: the list of habitats (čl. 64 st. 4, which also calls it just 'Crvena lista') and the lists of species (čl. 108 st. 2). Čl. 108 st. 3 speaks of species alone ('status vrsta na Crvenoj listi'). So it is the narrower rule and prevails for them: a revision every ten years, and after five an analysis, with a revision if needed. Čl. 239 st. 2 keeps the list of habitats, for which the law has no other period. Comparing single cases gives the same: čl. 108 st. 3 has its own sentence on what is done after five years. As two duties nothing collides, since a revision every fifth year also keeps the tenth (both_as_duties). An inference from the words, no clause. The reading not taken: 'Crvene liste' in čl. 239 means the lists of species only (čl. 8 defines 'Crvena lista-popis ugroženih vrsta/podvrsta'; čl. 108 st. 2 has the plural too) and the rules are compared whole; then the scopes are equal and the conflict would be genuine (genuine_if_species_only).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2834",
+      "theorem": "BihLaw.Findings.Bih2834.not_genuine"
+    }
   },
   {
     "id": "BIH-2835",
     "title": "Use of or research in a cave in protected areas I and II with the managing body's permit (čl. 46 st. 1): still a misdemeanour without the ministry's permit (čl. 232), FBiH Zakon o zaštiti prirode",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -154108,7 +154126,12 @@
     ],
     "explanation": "Addressee: a researcher or organiser of visits. Witness: a caving society explores a cave in a national park with a permit of the body that manages the park. čl. 46 st. 1 asks for that body's permit and no other; the fine item, which cites čl. 46, punishes whoever 'ne traži dozvolu ministarstva' for the same activities. The item on čl. 47 has the same mismatch (programme of the ministry against that of the managing body). One act; the scopes are equal, since the item refers to čl. 46. Doubt: the item enforces čl. 46 and can be read as meaning the permit čl. 46 requires, with the ministry named by mistake.",
     "found_in": "MH-1653",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "Nothing collides, proved in Lean (MH-2006): BihLaw.Findings.Bih2835.not_genuine. Čl. 46 st. 1 is a requirement, no freedom: from the managing body 'je potrebno dobiti dozvolu'. It does not say that this permit is enough. Čl. 232 fines whoever does not ask the ministry for one. Whoever gets both permits keeps both norms, and the law knows a ministry's permit for the same areas (čl. 159 st. 2: for categories Ia, Ib and II it is given by the Federalno ministarstvo). If the item means the permit of čl. 46, which it cites, with the wrong body named, nothing collides either (no_collision_if_same_permit). An inference from the words, no clause. The reading not taken: the managing body's permit allows the activity by itself; then the scopes are equal and the conflict would be genuine (genuine_if_enough). What remains is a drafting slip: the item cites čl. 46 for a permit that article does not name; the item on čl. 47 has the same mismatch (programme of the ministry).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2835",
+      "theorem": "BihLaw.Findings.Bih2835.not_genuine"
+    }
   },
   {
     "id": "BIH-2836",

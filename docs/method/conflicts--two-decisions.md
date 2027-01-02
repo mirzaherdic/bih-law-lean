@@ -23,3 +23,10 @@ other reading as a control.
 One act sends an appeal to the Ministry, the act above it to the Minister (house rules of the prison in Zenica čl. 133, law on the execution of sanctions čl. 99; MH-3685, BIH-4245, rejected). In
 the FBiH the head of a body of administration makes its individual acts (Zakon o organizaciji organa uprave 35/05 čl. 56, 70), so the Minister's ruling is the Ministry's and honours both. An
 inference: prove as a control the reading where the Ministry means an official and not the Minister. It does not reach an act that names the official, nor two ministries.
+
+## One act: the silence of an authority; a permit named in a fine
+
+Decided in MH-2006 on the FBiH nature protection law (BIH-2830, 2835, rejected). Both are inferences: say so, and prove the other reading as a control.
+
+- **'Može nastaviti s izvođenjem radova' when no ruling comes in time** is the exception to the act's duty to break the works off: only works that were broken off can go on. Check that the steps the duty starts fit into the time limit for silence.
+- **'Potrebno je dobiti dozvolu' of one body is a requirement, no freedom**: a fine for not asking another body collides with it only if the first permit is enough. Look for a provision on the second permit.

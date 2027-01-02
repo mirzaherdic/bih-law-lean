@@ -3,7 +3,7 @@
   "title": "Cave found during works and no ruling within 90 days: the works may go on (čl. 44 st. 8) and must stay stopped until a ruling allows them (čl. 44a st. 1, 4, 6), FBiH Zakon o zaštiti prirode",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Addressee: whoever carries out the works. Witness: a contractor finds a cave while digging a tunnel, stops and reports it; the ministry sets up no commission and issues nothing for 90 days. čl. 44 st. 8 says it is then taken that research and protection are not needed and the person may go on with the works. čl. 44a st. 1 obliges them to stop the works at the site and lets them resume only when the ministry allows it by a ruling (st. 4, 6); it attaches no permission to silence. One amending law (10/25 čl. 13, 14) brought st. 8 into line with the new st. 7 and added čl. 44a, so neither is later. The conditions cross: čl. 44 st. 6 to 8 cover every find but only the case of silence, čl. 44a every stage but only finds during works. Doubt: čl. 44 st. 8 speaks itself of continuing works, so it can be read as the general answer to silence that čl. 44a leaves out; then the two fit together, and čl. 44a merely fails to say so.",
   "found_in": "MH-1653",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "Settled by lex specialis, proved in Lean (MH-2006): BihLaw.Findings.Bih2830.settled and not_genuine. Čl. 44 st. 8 itself says what follows when the ministries stay silent: the person 'može nastaviti s izvođenjem radova'. One can only go on with works that were under way and were broken off, and the article on caves that has works broken off is čl. 44a st. 1. So every case of the permission (a find during works, reported, 90 days gone, no ruling) is a case of the duty to stop, which keeps the whole time before; the permission is the narrower rule, and read the other way it would never apply to the works it names. Two more signs: the steps of čl. 44a take at most 20 + 10 + 30 + 15 = 75 days, so the 90 days run out only when the ministry has missed them (procedure_fits); and the law that added čl. 44a (10/25 čl. 13, 14) kept st. 8 and only corrected the paragraph it refers to (st. 7 instead of st. 6). An inference from the words, no clause. The reading not taken: st. 8 as a rule on every find, also one not made during works; then the conditions cross and the conflict would be genuine (genuine_if_any_find). A ruling that stops the works (čl. 44a st. 4) is no silence, so with it they stay stopped.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2830",
+    "theorem": "BihLaw.Findings.Bih2830.not_genuine"
+  }
 }

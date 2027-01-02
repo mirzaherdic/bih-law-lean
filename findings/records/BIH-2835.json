@@ -3,7 +3,7 @@
   "title": "Use of or research in a cave in protected areas I and II with the managing body's permit (čl. 46 st. 1): still a misdemeanour without the ministry's permit (čl. 232), FBiH Zakon o zaštiti prirode",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Addressee: a researcher or organiser of visits. Witness: a caving society explores a cave in a national park with a permit of the body that manages the park. čl. 46 st. 1 asks for that body's permit and no other; the fine item, which cites čl. 46, punishes whoever 'ne traži dozvolu ministarstva' for the same activities. The item on čl. 47 has the same mismatch (programme of the ministry against that of the managing body). One act; the scopes are equal, since the item refers to čl. 46. Doubt: the item enforces čl. 46 and can be read as meaning the permit čl. 46 requires, with the ministry named by mistake.",
   "found_in": "MH-1653",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "Nothing collides, proved in Lean (MH-2006): BihLaw.Findings.Bih2835.not_genuine. Čl. 46 st. 1 is a requirement, no freedom: from the managing body 'je potrebno dobiti dozvolu'. It does not say that this permit is enough. Čl. 232 fines whoever does not ask the ministry for one. Whoever gets both permits keeps both norms, and the law knows a ministry's permit for the same areas (čl. 159 st. 2: for categories Ia, Ib and II it is given by the Federalno ministarstvo). If the item means the permit of čl. 46, which it cites, with the wrong body named, nothing collides either (no_collision_if_same_permit). An inference from the words, no clause. The reading not taken: the managing body's permit allows the activity by itself; then the scopes are equal and the conflict would be genuine (genuine_if_enough). What remains is a drafting slip: the item cites čl. 46 for a permit that article does not name; the item on čl. 47 has the same mismatch (programme of the ministry).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2835",
+    "theorem": "BihLaw.Findings.Bih2835.not_genuine"
+  }
 }

@@ -34,7 +34,7 @@
       "quote": "Područja ugroženih i rijetkih tipova staništa su ekološki značajna područja u smislu ovog Zakona."
     }
   ],
-  "explanation": "Two defining provisions with no scope of their own ('u smislu ovog člana' is absent). čl. 64 st. 2 defines endangered habitat types by the Red list and by three alternative groups, the third being habitats that are specific examples of typical natural values, whatever their state. čl. 65 st. 2 defines them as those not in a favourable state and threatened with disappearance. Witness: a stable and growing habitat type entered on the Red list as a specific example of a natural value is endangered under čl. 64 and not under čl. 65. čl. 65 st. 3 makes areas of endangered types ecologically significant areas, where čl. 68 restricts works, so the difference has effects. Doubt: a reader may take čl. 65 st. 2 as the test for entry on the list and the groups of čl. 64 st. 2 as mere description.",
+  "explanation": "Proved once in MH-2006 (BihLaw.Findings.Bih2832.defect), on the reading that both sentences define one term in full. Two defining provisions with no scope of their own ('u smislu ovog člana' is absent). čl. 64 st. 2 defines endangered habitat types by the Red list and by three alternative groups, the third being habitats that are specific examples of typical natural values, whatever their state. čl. 65 st. 2 defines them as those not in a favourable state and threatened with disappearance. Witness: a stable and growing habitat type entered on the Red list as a specific example of a natural value is endangered under čl. 64 and not under čl. 65. čl. 65 st. 3 makes areas of endangered types ecologically significant areas, where čl. 68 restricts works, so the difference has effects. The favourable state is taken from the tests of čl. 64 st. 3 and čl. 8 st. 3, which are the same. It also fails the other way: a type that is failing and threatened but not yet on the list is endangered by čl. 65 only (unlisted_differs). Doubts: (1) a reader may take čl. 65 st. 2 as the test and the groups of čl. 64 st. 2 as a description of what the Red list holds; (2) 'tipovi ugroženih staništa' (čl. 64) and 'ugroženi tipovi staništa' (čl. 65) may be two expressions; on both readings one meaning remains (state_satisfiable), as it does if the list alone decides (list_satisfiable). Čl. 65 st. 3 and 4, čl. 38 st. 2 and čl. 67 st. 1 name the rare types beside the endangered ones, while čl. 64 st. 2 counts types with a small range among them: a sign for the narrow sense of čl. 65. But čl. 64 st. 2 is worded as a definition, and no provision says which holds.",
   "found_in": "MH-1653",
   "found_at": "2026-12-25",
   "defect": {
@@ -46,5 +46,9 @@
     "failure": "unsatisfiable",
     "why": "A habitat type in a favourable state listed as a specific example of a typical natural value satisfies čl. 64 st. 2 and fails both conditions of čl. 65 st. 2. No single meaning satisfies both.",
     "reading": "'Tipovi ugroženih staništa' (čl. 64) and 'ugroženi tipovi staništa' (čl. 65) are read as one term, and the three groups of čl. 64 st. 2 as alternatives, each enough for entry on the list."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2832",
+    "theorem": "BihLaw.Findings.Bih2832.defect"
   }
 }
