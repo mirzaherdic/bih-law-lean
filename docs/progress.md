@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3697 · Cross-check certifies BIH-0871 and BIH-0873 (Kanton 10 higher education law) and BIH-0567 (Posavina preschool law)
 - 2027-01-02 · MH-3695 · Proved BIH-4269 to 4272 once (commissions of three in place of school boards, Kanton 10 and HNK, vs 40 % of each sex), as BIH-4045 and 4046; cross-check filed
 - 2027-01-02 · MH-3674 · RS amnesty and witness protection laws: BIH-4192 and BIH-4194 proved once (stay candidates), BIH-4193 and BIH-4195 rejected with theorems; method notes in docs/method/conflicts--criminal-procedure.md
 - 2027-01-02 · MH-3693 · Cross-check: BIH-0862, BIH-0863 and BIH-0865 certified; BIH-0864 proved twice, stays a candidate (whether Kanton 10 čl. 41 st. 4 allows more than one year is open)
